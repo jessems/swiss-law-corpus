@@ -4,8 +4,8 @@ sr: "817.022.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/797"
 title: "Verordnung des EDI vom 23. November 2005 über Speziallebensmittel"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.104
 
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -168,6 +168,11 @@ Kennzeichnung
 zu den Angaben nach Artikel 2 der Verordnung des EDI vom
 23. November 20052 über die Kennzeichnung und Anpreisung von Lebensmitteln
 (LKV) sind anzugeben:
+
+2
+
+2
+
 a.
 
 ein Hinweis auf die Besonderheiten der qualitativen und quantitativen
@@ -178,20 +183,16 @@ b.
 
 die Nährwertkennzeichnung nach den Artikeln 22–29 LKV.
 
-2 Zusätzlich zu den Angaben nach Absatz 1 kann der Hinweis «10 g Kohlenhydrate
-
-(einschliesslich Zuckeraustauschstoffe) sind in X g oder ml enthalten» aufgeführt
-werden.
-2
-
-2
-
 SR 817.022.21
 
 Speziallebensmittel
 
 817.022.104
 
+2 Zusätzlich zu den Angaben nach Absatz 1 kann der Hinweis «10 g Kohlenhydrate
+
+(einschliesslich mehrwertige Alkohole) sind in X g oder ml enthalten» aufgeführt
+werden.3
 3 Speziallebensmittel dürfen durch den Hinweis «diätetisch» gekennzeichnet wer-
 
 den. Ausgenommen sind Säuglingsanfangs- und Folgenahrungen sowie Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder.
@@ -224,8 +225,9 @@ b.
 
 höchstens 2 g pro 100 g Trockenmasse beträgt.
 
-2 Ein Lebensmittel gilt als lactosefrei, wenn es keine Lactose enthält.
+2 Ein Lebensmittel gilt als lactosefrei, wenn es weniger als 0,5 g Lactose pro 100 g
 
+oder 100 ml im genussfertigen Produkt enthält.4
 Art. 6
 
 Natriumarme, kochsalzarme, streng natriumarme und streng
@@ -243,29 +245,35 @@ Natriumgehalt oder ihr gleichwertiger Gehalt an Kochsalz nicht mehr als 0,36 g p
 
 100 g genussfertigem Produkt nicht mehr als 0,04 g Natrium enthält oder den
 gleichwertigen Gehalt an Kochsalz aufweist.
-4 Streuwürzen, Würzen und Senf gelten als streng natriumarm oder streng kochsalz-
+3
+4
 
-arm, wenn ihr Natriumgehalt oder ihr gleichwertiger Gehalt an Kochsalz nicht mehr
-als 0,12 g pro 100 g beträgt.
-5 Der Natriumgehalt des genussfertigen Produktes sind in Gramm pro 100 g oder
-
-100 ml anzugeben.
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
 
 3
 
 817.022.104
-Art. 7
 
 Lebensmittel und Gebrauchsgegenstände
 
+4 Streuwürzen, Würzen und Senf gelten als streng natriumarm oder streng kochsalz-
+
+arm, wenn ihr Natriumgehalt oder ihr gleichwertiger Gehalt an Kochsalz nicht mehr
+als 0,12 g pro 100 g beträgt.
+5 Der Natriumgehalt des genussfertigen Produktes ist in Gramm pro 100 g oder
+
+100 ml anzugeben.5
+Art. 7
+
 Speisesalzersatz, Diätsalz
 
-1 Speisesalzersatz
+1 Speisesalzersatz und Diätsalz sind Salzmischungen aus Kaliumsulfat, Kalium-,
 
-und Diätsalz sind Salzmischungen aus Kaliumsulfat, Kalium,
 Magnesium-, Ammonium-, Calcium- und Cholinsalz von organischen und anorganischen Säuren wie Glutamin-, Adipin-, Kohlen-, Bernstein-, Milch-, Zitronen-,
-Apfel-, Wein-, Essig-, Salz- oder Orthophosphorsäure.
-
+Apfel-, Wein-, Essig-, Salz- oder Orthophosphorsäure.6
 2 Der Natriumgehalt darf 0,12 g pro 100 g nicht übersteigen.
 3 Der Natrium- und der Kaliumgehalt des genussfertigen Produktes sind in Gramm
 
@@ -274,7 +282,9 @@ Art. 8
 
 Eiweissarme Lebensmittel
 
-Ein Lebensmittel gilt als eiweissarm, wenn der Eiweissgehalt im genussfertigen Produkt:
+1 Ein Lebensmittel gilt als eiweissarm, wenn der Eiweissgehalt im genussfertigen
+
+Produkt:
 a.
 
 im Vergleich zum entsprechenden Normalerzeugnis mindestens um die
@@ -284,6 +294,9 @@ b.
 
 höchstens 1 g pro 100 g Trockenmasse beträgt.
 
+2 Eiweissarme Teigwaren können, in Abweichung von Teigwaren gemäss der Ver-
+
+ordnung des EDI vom 23. November 20057 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse, auch wechselnde Anteile an Stärke enthalten.8
 Art. 9
 
 Glutenfreie Lebensmittel
@@ -296,6 +309,32 @@ gemachten Rohstoff ersetzt worden ist.
 2 Der Gehalt an Prolamin (Gliadin) darf 10 mg pro 100 g Trockenmasse nicht über-
 
 steigen.
+
+5
+6
+7
+8
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+SR 817.022.109
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+
+Speziallebensmittel
+
+817.022.104
+
+3 Glutenfreie Teigwaren können, in Abweichung von Teigwaren gemäss der Ver-
+
+ordnung des EDI vom 23. November 20059 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse, ganz oder teilweise aus Stärke hergestellt sein.10
+4 Bestehen glutenfreie Teigwaren vorwiegend aus Stärke, so ist dies in der Sach-
+
+bezeichnung entsprechend anzugeben (z.B. Stärketeigwaren).11
 Art. 10
 
 Energieverminderte und energiearme Lebensmittel
@@ -323,13 +362,8 @@ Art. 11
 Kohlenhydratverminderte Lebensmittel
 
 Ein Lebensmittel gilt als kohlenhydratvermindert, wenn der Gehalt an verwertbaren
-Kohlenhydraten (inkl. Zuckeraustauschstoffen) im genussfertigen Produkt im Vergleich zum entsprechenden Normalerzeugnis wie folgt herabgesetzt ist:
-4
-
-Speziallebensmittel
-
-817.022.104
-
+Kohlenhydraten (einschliesslich mehrwertige Alkohole) im genussfertigen Produkt
+im Vergleich zum entsprechenden Normalerzeugnis wie folgt herabgesetzt ist:12
 a.
 
 bei Brot, Back- und Dauerbackwaren sowie Teigwaren: um mindestens
@@ -345,6 +379,11 @@ Zuckerfreie Lebensmittel
 
 1 Ein Lebensmittel gilt als zuckerfrei, wenn:
 
+9
+10
+11
+12
+
 a.
 
 die Zuckerarten im Vergleich zum entsprechenden Normalerzeugnis weggelassen und allenfalls durch Süssungsmittel ersetzt worden sind; und
@@ -353,6 +392,20 @@ b.
 
 der Gehalt an Zuckerarten, die natürlicherweise enthalten sind, 1 g pro 100 g
 Trockenmasse nicht überschreitet.
+
+SR 817.022.109
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+
+5
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
 
 2 Ein Hinweis wie «zahnschonend» oder «zahnfreundlich» ist nur erlaubt, wenn die
 
@@ -397,13 +450,7 @@ fertigen Produkt im Vergleich zum entsprechenden Normalerzeugnis um mindestens
 2 Der Eiweissgehalt muss mit mindestens 10 g ernährungsphysiologisch gleichwer-
 
 tigem Eiweiss je 100 g Trockenmasse erhöht werden.
-
-5
-
-817.022.104
-Art. 15
-
-Lebensmittel und Gebrauchsgegenstände
+Art. 1513
 
 Nahrungsfaserreiche (ballaststoffreiche) Lebensmittel
 
@@ -412,22 +459,34 @@ Nahrungsfaserreiche (ballaststoffreiche) Lebensmittel
 a.
 
 der Gehalt an natürlichen oder zugegebenen Nahrungsfasern (Ballaststoffe)
-im genussfertigen Produkt mindestens 10 Massenprozent beträgt; und
+im genussfertigen Produkt mindestens 6 Massenprozent beträgt; und
 
 b.
 
-in der Tagesration mindestens 10 g dieser Nahrungsfasern enthalten sind.
+in der Tagesration mindestens 6 g dieser Nahrungsfasern enthalten sind.
 
-2 Bei nahrungsfaserreichen Getränken genügt ein Gehalt von 10 g in der Tages-
+2 Bei nahrungsfaserreichen Getränken genügt ein Gehalt von 6 g in der Tagesration.
 
-ration.
 Art. 16
 
 Lebensmittel für eine gewichtskontrollierende Ernährung
 
 1 Lebensmittel für eine gewichtskontrollierende Ernährung sind Lebensmittel mit
 
-einer besonderen Zusammensetzung, die bei Verwendung entsprechend den Anweisungen der Herstellerin die tägliche Nahrungsmittelration ganz oder teilweise ersetzen.
+einer besonderen Zusammensetzung, die bei Verwendung entsprechend den Anwei-
+
+13
+
+6
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+
+Speziallebensmittel
+
+817.022.104
+
+sungen der Herstellerin die tägliche Nahrungsmittelration ganz oder teilweise ersetzen.
 2 Es
 
 sind zwei Kategorien von Lebensmitteln für eine gewichtskontrollierende
@@ -458,16 +517,14 @@ eine gewichtskontrollierende Ernährung».
 
 6 Der Energiewert und der Gehalt an Eiweiss, Kohlenhydraten, Fett sowie an Vita-
 
-minen und Mineralstoffen nach Anhang 1 sind, abweichend von Artikel 29 LKV3, je
-angegebene Menge des genussfertigen, zum Verbrauch angebotenen Erzeugnisses
+minen und Mineralstoffen nach Anhang 1 sind, abweichend von Artikel 29 LKV14,
+je angegebene Menge des genussfertigen, zum Verbrauch angebotenen Erzeugnisses
 anzugeben. Im Falle der Erzeugnisse zum Ersatz einer oder mehrerer Mahlzeiten ist
 bei Vitaminen und Mineralstoffen zusätzlich zur Gehaltsangabe der prozentuale
 Anteil an der empfohlenen Tagesdosis nach Anhang 1 aufzuführen.
 7 Zusätzlich zu den Angaben nach Artikel 4 Absatz 1 sind anzugeben:
 
-3
-
-6
+14
 
 a.
 
@@ -478,12 +535,6 @@ b.
 
 wenn bei vorschriftsgemässer Zubereitung pro Tag mehr als 20 g mehrwertige Alkohole zugeführt werden: ein Hinweis auf eine mögliche laxative
 Wirkung;
-
-SR 817.022.21
-
-Speziallebensmittel
-
-817.022.104
 
 c.
 
@@ -503,6 +554,14 @@ bei Erzeugnissen zum Ersatz einer oder mehrerer Mahlzeiten der Hinweis,
 dass die Erzeugnisse nur im Rahmen einer kalorienarmen Ernährung den
 angestrebten Zweck erfüllen und andere Lebensmittel Teil dieser Ernährung
 sein müssen.
+
+SR 817.022.21
+
+7
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
 
 8 Verboten sind Hinweise darauf, innerhalb welcher Frist oder in welchem Ausmass
 
@@ -551,12 +610,6 @@ Sachbezeichnung lautet «Säuglingsanfangsnahrung». Säuglingsanfangsnahrung, d
 erforderlichen Informationen über die richtige Verwendung vermitteln. Zusätzlich
 zu den Angaben nach Artikel 4 Absatz 1 ist aufzuführen:
 
-7
-
-817.022.104
-
-Lebensmittel und Gebrauchsgegenstände
-
 a.
 
 eine Angabe wie «Wichtiger Hinweis», gefolgt von einem Hinweis auf die
@@ -570,13 +623,22 @@ b.
 bei nicht mit Eisen angereichertem Erzeugnis: die Angabe, dass der Gesamteisenbedarf bei Verabreichung an Säuglinge über 4 Monate aus andern
 zusätzlichen Quellen gedeckt werden muss;
 
-c.
+c.15 die durchschnittliche Menge aller in Anhang 2 enthaltenen Mineralstoffe
+und Vitamine und gegebenenfalls an Cholin, Inositol, L-Carnitin und Taurin
+je 100 ml der genussfertigen Zubereitung;
 
-die durchschnittliche Menge aller im Anhang 2 enthaltenen Mineralstoffe
-und Vitamine und gegebenenfalls an Cholin, Inositol, Carnitin und Taurin je
-100 ml der genussfertigen Zubereitung;
+15
+
+8
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+
+Speziallebensmittel
 
 d.
+
+817.022.104
 
 eine Anleitung zur richtigen Zubereitung sowie die Warnung, dass eine
 unangemessene Zubereitung gesundheitsschädlich sein kann.
@@ -629,29 +691,30 @@ aus Milchproteinen hergestellt ist, muss als «Folgemilch» bezeichnet werden.
 
 erforderlichen Informationen über die richtige Verwendung vermitteln. Zusätzlich
 zu den Angaben nach Artikel 4 Absatz 1 ist aufzuführen:
-
-8
-
-Speziallebensmittel
-
-817.022.104
-
 a.
 
 die Angabe, dass das Erzeugnis nur Teil einer Mischkost sein soll und dass
 es nicht als Ersatz für Muttermilch während der ersten vier Lebensmonate
 verwendet werden darf;
 
-b.
-
-die durchschnittliche Menge aller im Anhang 5 enthaltenen Mineralstoffe
-und Vitamine und gegebenenfalls an Cholin, Inositol, Carnitin und Taurin je
-100 ml der genussfertigen Zubereitung;
-
+b.16 die durchschnittliche Menge aller in Anhang 5 enthaltenen Mineralstoffe
+und Vitamine und gegebenenfalls an Cholin, Inositol, L-Carnitin und Taurin
+je 100 ml der genussfertigen Zubereitung;
 c.
+
+16
 
 eine Anleitung zur richtigen Zubereitung sowie die Warnung, dass eine
 unangemessene Zubereitung gesundheitsschädlich sein kann.
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+
+9
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
 
 5 Zusätzlich zur Angabe der Menge der Vitamine und Mineralstoffe kann der pro-
 
@@ -710,17 +773,13 @@ werden.
 
 Vitamine, Mineralstoffe und Spurenelemente zugesetzt, so gelten die Höchstmengen
 nach Anhang 10.
-
-9
-
-817.022.104
-
-Lebensmittel und Gebrauchsgegenstände
-
 7 Die
 
 Angaben auf der Packung, der Etikette oder den Beipackzetteln müssen
 zusätzlich zu den Angaben nach Artikel 4 Absatz 1 folgende Informationen enthalten:
+
+10
+
 a.
 
 einen Hinweis, ab welchem Alter das Erzeugnis unter Berücksichtigung seiner Zusammensetzung, Beschaffenheit oder anderer besonderer Merkmale
@@ -730,6 +789,10 @@ b.
 
 Informationen über Glutengehalt (z. B. «glutenhaltig») oder Glutenfreiheit,
 wenn das empfohlene Alter unter sechs Monaten liegt;
+
+Speziallebensmittel
+
+817.022.104
 
 c.
 
@@ -784,12 +847,6 @@ Ziffer I erfüllen.
 4 Produkte mit Vitaminen, Mineralstoffen (Mengen- oder Spurenelementen) oder
 
 anderen Stoffen, die für Personen mit erhöhtem Energie- oder Nährstoffbedarf
-10
-
-Speziallebensmittel
-
-817.022.104
-
 relevant sind, müssen dem bei diesen Personen typischen Verlust an Nährstoffen
 Rechnung tragen. Elektrolythaltige Getränke müssen die wichtigsten im Schweiss
 vorhandenen Mineralstoffe wie Natrium, Kalium, Calcium oder Magnesium enthalten.
@@ -797,21 +854,30 @@ vorhandenen Mineralstoffe wie Natrium, Kalium, Calcium oder Magnesium enthalten.
 
 tierischen oder pflanzlichen Proteinen zulässig. Mischungen müssen die Anforderungen nach Anhang 11 Ziffer II erfüllen.
 6 Kombinationspräparate sind Mischformen der Erzeugnisse nach den Absätzen 3–5.
+
+11
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
+
 7 Die Zulässigkeit der Zusätze sowie deren Höchstmengen richten sich nach den
 
 Anhängen 12, 13 und 14.
 8 Um den spezifischen ernährungsphysiologischen Bedürfnissen bestimmter Bevöl-
 
-kerungsgruppen gerecht zu werden, darf der Vitamingehalt bis zu 300 Prozent des
-Gehalts nach Anhang 13 betragen. Bei Vitamin A ist nur eine Überdosierung bis zu
-200 Prozent der empfohlenen Tagesdosis, bei Vitamin D bis zu 150 Prozent der
-empfohlenen Tagesdosis erlaubt.
-9 Bei der Herstellung dürfen nur die Nährstoffe nach Anhang 14 verwendet werden
+kerungsgruppen gerecht zu werden, darf der Vitamingehalt in der Tagesration bis zu
+300 Prozent des Gehalts nach Anhang 13 betragen. Bei Vitamin A ist nur eine
+Überdosierung bis zu 200 Prozent der empfohlenen Tagesdosis, bei Vitamin D bis
+zu 150 Prozent der empfohlenen Tagesdosis erlaubt.17
+9 Bei der Herstellung dürfen von den zugelassenen Nährstoffen nur die Verbindun-
+
+gen nach Anhang 14 verwendet werden.18
 10 Das Bundesamt für Gesundheit (BAG) kann auf Gesuch hin weitere Zusätze
 bewilligen. Es prüft die gesundheitliche Unbedenklichkeit, die Zweckmässigkeit, die
-Kennzeichnung sowie die Anpreisung der betreffenden Zusätze. Artikel 4 Absätze 1
-und 4 LGV gilt sinngemäss.
-11 Die Sachbezeichnung richtet sich nach Artikel 3 Absatz 3 Buchstabe a LKV4.
+Kennzeichnung sowie die Anpreisung der betreffenden Zusätze. Artikel 6 Absätze 1
+und 4 LGV gilt sinngemäss.19
+11 Die Sachbezeichnung richtet sich nach Artikel 3 Absatz 3 Buchstabe a LKV20.
 12 Nahrungsmittel für Personen mit erhöhtem Energie- oder Nährstoffbedarf müssen
 zusätzlich zu den Angaben nach Artikel 4 Absatz 1 aufweisen:
 
@@ -829,6 +895,174 @@ hinzuweisen.
 15 Getränke mit einer Osmolarität von 250–340 mOsmol pro Liter können als isoton
 bezeichnet werden.
 
+Art. 20a21
+
+Diätetische Lebensmittel für besondere medizinische Zwecke
+
+1 Diätetische Lebensmittel für besondere medizinische Zwecke sind Lebensmittel,
+
+die für die besonderen Ernährungserfordernisse folgender Personen bestimmt sind:
+
+17
+18
+19
+20
+21
+
+12
+
+a.
+
+Patientinnen und Patienten mit eingeschränkter, behinderter oder gestörter
+Fähigkeit zur Aufnahme, Verdauung, Resorption, Verstoffwechslung oder
+Ausscheidung gewöhnlicher Lebensmittel oder bestimmter darin enthaltener
+Nährstoffe (einschliesslich deren Metaboliten);
+
+b.
+
+Patientinnen und Patienten mit einem sonstigen medizinisch bedingten
+Nährstoffbedarf, für die eine Modifizierung der normalen Ernährung, andere
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Fassung des zweiten und dritten Satzes gemäss Ziff. I der V des EDI vom 15. Nov. 2006,
+in Kraft seit 1. Jan. 2007 (AS 2006 4919).
+SR 817.022.21
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+
+Speziallebensmittel
+
+817.022.104
+
+Speziallebensmittel oder eine Kombination von beiden den Bedürfnissen
+nicht entspricht.
+2 Es sind drei Kategorien zu unterscheiden:
+
+a.
+
+diätetisch vollständige Lebensmittel mit einer Nährstoff-Standardformulierung, die als einzige Nahrungsquelle verwendet werden können;
+
+b.
+
+diätetisch vollständige Lebensmittel mit einer für eine bestimmte Krankheit
+oder Störung oder für bestimmte Beschwerden spezifischen angepassten
+Nährstoffformulierung, die als einzige Nahrungsquelle verwendet werden
+können;
+
+c.
+
+diätetisch unvollständige Lebensmittel mit einer Standardformulierung oder
+einer für eine bestimmte Krankheit oder Störung oder für bestimmte
+Beschwerden spezifischen angepassten Nährstoffformulierung, die sich nicht
+als einzige Nahrungsquelle eignen.
+
+3 Die unter Absatz 2 Buchstaben a und b umschriebenen Lebensmittel können die
+
+Ernährung einer Patientin oder eines Patienten auch teilweise ersetzen oder ergänzen.
+4 Die Formulierung von Lebensmitteln für besondere medizinische Zwecke hat auf
+
+vernünftigen medizinischen und diätetischen Grundsätzen zu beruhen. Sie müssen
+sich gemäss den Anweisungen des Herstellers sicher und nutzbringend verwenden
+lassen. Sie müssen wirksam sein in dem Sinne, dass sie den besonderen Ernährungserfordernissen der Personen, für die sie bestimmt sind, entsprechen; dies ist durch
+allgemein fundierte wissenschaftliche Daten zu belegen. Sie müssen den in Anhang
+14a aufgeführten Kriterien entsprechen und dürfen die Nährstoffe nach Anhang 14
+enthalten.
+5 Wer als Hersteller oder Importeur ein diätetisches Lebensmittel für besondere
+
+medizinische Zwecke in den Verkehr bringen will, welches die Anforderungen nach
+Anhang 14a erfüllt, muss dies dem BAG melden. Er hat dazu dem BAG eine Originalpackung oder -etikette beziehungsweise deren Laserandrucke mit Rezeptur
+einzureichen.
+6 Wer als Hersteller oder Importeur ein diätetisches Lebensmittel für besondere
+
+medizinische Zwecke in den Verkehr bringen will, welches die Anforderungen nach
+Anhang 14a nicht erfüllt, bedarf einer Bewilligung des BAG. Dieses prüft die
+gesundheitliche Unbedenklichkeit, die Zweckmässigkeit, die Kennzeichnung sowie
+die Anpreisung.
+7 Die Sachbezeichnung lautet «Diätetisches Lebensmittel für besondere medizinische Zwecke (bilanzierte Diät)».
+8 Zusätzlich zu den Angaben nach Artikel 2 der Verordnung des EDI vom 23. No-
+
+vember 200522 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV)
+sind anzugeben:
+a.
+
+22
+
+der verfügbaren Brennwert in kJ und kcal, der Gehalt an Proteinen, Kohlenhydraten und Fetten sowie die durchschnittliche Menge sämtlicher in dem
+SR 817.022.21
+
+13
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
+
+Erzeugnis enthaltener und in Anhang 14a aufgeführter Mineralstoffe und
+Vitamine je 100 g oder 100 ml bei Verkauf und gegebenenfalls pro 100 g
+oder 100 ml des gemäss den Anweisungen des Herstellers gebrauchsfertig
+zubereiteten Erzeugnisses; diese Information kann zusätzlich pro Verabreichung angegeben werden;
+b.
+
+wahlweise der Gehalt an Bestandteilen von Proteinen, Kohlenhydraten und
+Fetten oder an sonstigen Nährstoffen und deren Bestandteilen, sofern diese
+Information zur zweckentsprechenden Verwendung des Erzeugnisses erforderlich ist, je 100 g oder 100 ml bei Verkauf und gegebenenfalls pro 100 g
+oder 100 ml des gemäss den Anweisungen des Herstellers gebrauchsfertig
+zubereiteten Erzeugnisses; diese Information kann zusätzlich pro Verabreichung angegeben werden;
+
+c.
+
+gegebenenfalls Angaben zur Osmolalität oder Osmolarität des Erzeugnisses;
+
+d.
+
+Angaben zu Ursprung und Art der in dem Erzeugnis enthaltenen Proteine
+oder Proteinhydrolysate;
+
+e.
+
+der Hinweis «für besondere Ernährungsbedürfnisse bei …» ergänzt durch
+die Krankheit(en), Störung(en) oder Beschwerden, für die das Produkt
+bestimmt ist;
+
+f.
+
+gegebenenfalls ein Hinweis auf Vorsichtsmassnamen und Kontraindikationen;
+
+g.
+
+eine Beschreibung der Eigenschaften oder Merkmale, denen das Erzeugnis
+seine Zweckdienlichkeit verdankt, gegebenenfalls mit Angaben zu Nährstoffen, die vermehrt, vermindert, eliminiert oder auf andere Weise verändert
+wurden, sowie die Begründung für die Verwendung des Erzeugnisses;
+
+h.
+
+gegebenenfalls eine Warnung, dass das Erzeugnis nicht parenteral verwendet
+werden darf.
+
+9 Die Packungen oder Etiketten müssen unter den Worten «Wichtiger Hinweis»
+(oder einer gleichbedeutenden Formulierung) folgende Angaben aufweisen:
+
+a.
+
+einen Hinweis, dass das Erzeugnis unter ärztlicher Aufsicht verwendet werden muss;
+
+b.
+
+einen Hinweis, ob das Erzeugnis zur Verwendung als einzige Nahrungsquelle geeignet ist;
+
+c.
+
+gegebenenfalls einen Hinweis, dass das Erzeugnis für eine bestimmte
+Altersgruppe bestimmt ist;
+
+d.
+
+gegebenenfalls einen Hinweis, dass das Erzeugnis die Gesundheit gefährden
+kann, wenn es von Personen konsumiert wird, die nicht an der Krankheit
+(den Krankheiten), der Störung (den Störungen) oder den Beschwerden leiden, für die es bestimmt ist.
+
 Art. 21
 
 Malzextrakthaltige Nahrungsmittel
@@ -836,6 +1070,12 @@ Malzextrakthaltige Nahrungsmittel
 1 Malzextrakthaltige Nahrungsmittel dienen der Ergänzung der Ernährung mit Malz-
 
 extrakt.
+14
+
+817.022.104
+
+Speziallebensmittel
+
 2 Sie müssen, bezogen auf die Trockenmasse, mindestens 30 Massenprozent Malz-
 
 extrakt und in der Tagesration mindestens 10 g Malzextrakt enthalten.
@@ -843,20 +1083,12 @@ extrakt und in der Tagesration mindestens 10 g Malzextrakt enthalten.
 
 ten und mit Wasser anzurühren sind, bezieht sich der Mindestgehalt an Malzextrakt
 auf die Trockenmasse ohne die Milchbestandteile.
-4
-
-SR 817.022.21
-
-11
-
-817.022.104
-
-Lebensmittel und Gebrauchsgegenstände
-
 4 Malzextrakthaltige Nahrungsmittel dürfen die in Anhang 13 aufgeführten Vitamine
 
 und Mineralstoffe in den dort aufgeführten Mengen enthalten.
-5 Bei der Herstellung dürfen nur die Nährstoffe nach Anhang 14 verwendet werden.
+5 Bei der Herstellung dürfen von den zugelassenen Nährstoffen nur die Verbindun-
+
+gen nach Anhang 14 verwendet werden.23
 6 Bei malzextrakthaltigen Nahrungsmitteln ist die Tagesration auf der Verpackung
 
 oder der Etikette anzugeben.
@@ -870,7 +1102,9 @@ sind Erzeugnisse, die Vitamine, Mineralstoffe oder
 andere Substanzen in konzentrierter Form enthalten und zur Ergänzung der Nahrung
 mit diesen Stoffen dienen.
 
-2 Sie werden in Form von Kapseln, Tabletten, Flüssigkeiten oder Pulvern angeboten.
+2 Sie werden in Darreichungsformen wie Kapseln, Tabletten, Flüssigkeiten oder
+
+Pulvern angeboten.24
 3 Sie dürfen nur die in Anhang 13 aufgeführten Vitamine, Mineralstoffe und anderen
 
 Substanzen enthalten.
@@ -881,19 +1115,39 @@ davon, ob die Vitamine, Mineralstoffe und anderen Substanzen direkt zugesetzt si
 oder aus Zutaten mit einem natürlichen Gehalt stammen.
 5 Um den spezifischen ernährungsphysiologischen Bedürfnissen bestimmter Bevöl-
 
-kerungsgruppen gerecht zu werden, darf der Vitamingehalt bis zu 300 Prozent des
-Gehalts nach Anhang 13 betragen. Bei Vitamin A ist nur eine Überdosierung bis zu
-200 Prozent der empfohlenen Tagesdosis, bei Vitamin D bis zu 150 Prozent der
-empfohlenen Tagesdosis erlaubt.
-6 Bei der Herstellung dürfen nur die Nährstoffe nach Anhang 14 verwendet werden.
+kerungsgruppen gerecht zu werden, darf der Vitamingehalt in der Tagesration bis zu
+300 Prozent des Gehalts nach Anhang 13 betragen. Bei Vitamin A ist nur eine
+Überdosierung bis zu 200 Prozent der empfohlenen Tagesdosis, bei Vitamin D bis
+zu 150 Prozent der empfohlenen Tagesdosis erlaubt.25
+6 Bei der Herstellung dürfen von den zugelassenen Nährstoffen nur die Verbindun-
+
+gen nach Anhang 14 verwendet werden.26
 7 Nahrungsergänzungsmittel
 
 müssen zusätzlich zu den Angaben nach Artikel 4
 
 Absatz 1 aufweisen:
 a.
+23
+24
+25
+26
 
 einen Hinweis, dass es sich beim betreffenden Erzeugnis um ein Nahrungsergänzungsmittel handelt;
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+
+15
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
 
 b.
 
@@ -904,23 +1158,73 @@ c.
 
 bei selenhaltigen Nahrungsergänzungsmitteln: einen Hinweis, dass die empfohlene Tagesdosis von 50 μg Selen nicht überschritten werden sollte.
 
-8 Abweichend von den Artikeln 26 Absatz 4 und 29 Absatz 3 LKV5 sind bei Nahrungsergänzungsmitteln der Energiewert und der Gehalt an Nährstoffen oder Nährstoffbestandteilen sowie deren prozentuale Anteile an der empfohlenen Tagesdosis
+8 Abweichend von den Artikeln 26 Absatz 4 und 29 Absatz 3 LKV27 sind bei Nahrungsergänzungsmitteln der Energiewert und der Gehalt an Nährstoffen oder Nährstoffbestandteilen sowie deren prozentuale Anteile an der empfohlenen Tagesdosis
 pro Tagesration anzugeben.
 9 Bei der Kennzeichnung ist auf den Vitamingehalt am Ende der Haltbarkeitsfrist
 
 hinzuweisen.
+Art. 22a28
 
-5
+Nährhefe
 
-12
+1 Nährhefe ist ein Erzeugnis aus Hefen wie Saccharomyces cerevisiae und Candida
+
+utilis, welche für die menschliche Ernährung geeignet sind. Sie werden mit oder
+ohne Aufbereitung (z.B. Entbitterung, Inaktivierung, Zellwandaufschluss) abgegeben.
+2 Auf den Packungen und Etiketten ist die Hefeart anzugeben. Gibt es keine übliche
+
+Bezeichnung oder ist sie nicht eindeutig, so muss die lateinische Bezeichnung angegeben werden. Die Behandlungsart muss angegeben werden.
+3 Nährhefen, die bei ihrer Herstellung gezielt mit Vitaminen oder Mineralstoffen
+
+angereichert werden, müssen entsprechend gekennzeichnet sein (z.B. Selenhefe).
+4 Nährhefen dürfen die in Anhang 13 aufgeführten Vitamine, Mineralstoffe und
+
+anderen Nährstoffe in den dort aufgeführten Mengen enthalten.
+5 Bei der Herstellung dürfen von den zugelassenen Nährstoffen nur die Verbindun-
+
+gen nach Anhang 14 verwendet werden.
+Art. 22b29
+
+Mikroalgen
+
+1 Die
+
+Chlorella-Algenarten Chlorella vulgaris und Chlorella pyrenoidosa sind
+mikroskopisch kleine, einzellige Grünalgen (Mikroalgen), welche sich als Nahrungsmittel eignen.
+
+2 Die Spirulina-Algenart Spirulina platensis (Spirulina pacifica) ist eine mikroskopisch kleine einzellige Blaualge (Mikroalge), welche sich als Nahrungsmittel eignet.
+3 Auf den Packungen und Etiketten ist die Algenart anzugeben. Gibt es keine übliche
+
+Bezeichnung oder ist sie nicht eindeutig, so muss die lateinische Bezeichnung des
+Algenstammes angegeben werden.
+
+27
+28
+29
+
+16
 
 SR 817.022.21
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
 
 Speziallebensmittel
 
-Art. 23
-
 817.022.104
+
+4 Chlorella- oder Spirulina-Algen, die bei ihrer Herstellung gezielt mit Vitaminen
+
+oder Mineralstoffen angereichert werden, müssen entsprechend gekennzeichnet
+werden
+5 Mikroalgen dürfen die in Anhang 13 aufgeführten Vitamine, Mineralstoffe und
+
+anderen Nährstoffe in den dort aufgeführten Mengen enthalten.
+6 Bei der Herstellung dürfen von den zugelassenen Nährstoffen nur die Verbindun-
+
+gen nach Anhang 14 verwendet werden.
+Art. 23
 
 Coffeinhaltige Spezialgetränke
 
@@ -963,10 +1267,25 @@ d.
 den Gehalt an Coffein, Taurin und Glucuronolacton in mg pro 100 ml oder
 deren prozentualen Anteil.
 
-5 Bei coffeinhaltigen Spezialgetränken ist die Bezeichnung «Energy Drink» erlaubt.
+5 Bei
+
+coffeinhaltigen Spezialgetränken ist die Sachbezeichnung «Energy Drink»
+erlaubt.30
+
 6 Bei der Kennzeichnung ist auf den Vitamingehalt am Ende der Haltbarkeitsfrist
 
 hinzuweisen.
+
+30
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4919).
+
+17
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
 
 3. Abschnitt: Anpassung der Anhänge
 Art. 24
@@ -977,11 +1296,20 @@ Schweiz an.
 Art. 25
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-13
+Schlussbestimmung der Änderungen vom 15. Nov. 200631
+Die von den Änderungen nach den Ziffern I und II betroffenen Lebensmittel dürfen
+noch bis zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und
+gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+31
+
+18
+
+AS 2006 4919
 
 817.022.104
 
-Lebensmittel und Gebrauchsgegenstände
+Speziallebensmittel
 
 Anhang 1
 (Art. 16 Abs. 3 und 6)
@@ -1023,11 +1351,9 @@ mehrerer Mahlzeiten mehr als 125 g Proteine enthalten.
 Die Vorschriften nach Ziffer 21 beziehen sich auf ein Protein, dessen chemischer Index demjenigen des nachfolgend genannten Referenzproteins der
 FAO/WHO (1985) entspricht.
 
-6
+32
 
-14
-
-Referenzprotein6
+Referenzprotein32
 
 g/100 g Protein
 
@@ -1055,9 +1381,11 @@ Weltgesundheitsorganisation. Energy and protein requirements (Brennwert- und
 Proteinanforderungen). Bericht einer gemeinsamen FAO/WHO/UNU-Tagung. Genf:
 Weltgesundheitsorganisation, 1985 (WHO Technical Report Series: 724).
 
+19
+
 817.022.104
 
-Speziallebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
 23
 
@@ -1122,6 +1450,8 @@ Vitamin B1 (Thiamin)
 Vitamin B2 (Riboflavin)
 Niacin
 
+20
+
 (μg Retinol-Äquivalent)
 (μg)
 (mg Tocopherol-Äquivalent)
@@ -1137,9 +1467,11 @@ Niacin
 1,1
 1,6
 18
-15
 
 817.022.104
+
+Speziallebensmittel
+
 Vitamin B6
 Folsäure/Folacin
 Vitamin B12
@@ -1156,10 +1488,6 @@ Selen
 Natrium
 Magnesium
 Mangan
-
-16
-
-Lebensmittel und Gebrauchsgegenstände
 
 (mg)
 (μg)
@@ -1195,9 +1523,11 @@ Lebensmittel und Gebrauchsgegenstände
 150
 1
 
+21
+
 817.022.104
 
-Speziallebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 2
 (Art. 17 Abs. 2 Bst. a, b und c)
@@ -1256,11 +1586,11 @@ Höchstens
 
 Bei gleichem Brennwert muss die Fertignahrung jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein (Muttermilch nach Ziff. 26); bei dieser
 
-17
+22
 
 817.022.104
 
-Lebensmittel und Gebrauchsgegenstände
+Speziallebensmittel
 
 Berechnung können jedoch der Methionin- und Cystingehalt zusammengerechnet werden.
 Der Proteinwirksamkeitskoeffizient (protein efficiency ratio, PER) und die
@@ -1294,7 +1624,7 @@ Nährwertes der Proteine in den hiefür notwendigen Mengen gestattet.
 
 26
 
-Für die Aminosäurezusammensetzung von Muttermilchprotein gelten folgende Werte (g/100 g Protein)7
+Für die Aminosäurezusammensetzung von Muttermilchprotein gelten folgende Werte (g/100 g Protein)33
 Arginin
 Cystin
 Histidin
@@ -1308,9 +1638,7 @@ Tryptophan
 Tyrosin
 Valin
 
-7
-
-18
+33
 
 3,8
 1,3
@@ -1328,10 +1656,9 @@ Valin
 Aminosäuregehalt von Nahrungsmitteln und biologische Daten über Protein. FAO
 ernährungswissenschaftliche Studien, Nr. 24, Rom 1970, Art. 375 und 383.
 
+23
+
 817.022.104
-
-Speziallebensmittel
-
 27
 
 Für die essenziellen und halbessenziellen Aminosäuren in Muttermilch gelten folgende Werte:
@@ -1349,6 +1676,8 @@ Tyrosin
 Valin
 
 3
+
+Lebensmittel und Gebrauchsgegenstände
 
 mg/100 kJ
 
@@ -1431,11 +1760,11 @@ Der Alphalinolsäure-Gehalt muss mindestens 12 mg/100 kJ (50 mg/
 Das Verhältnis Linolsäure/Alphalinolsäure muss mindestens 5 und darf
 höchstens 15 betragen.
 
-19
+24
 
 817.022.104
 
-Lebensmittel und Gebrauchsgegenstände
+Speziallebensmittel
 
 36
 
@@ -1504,16 +1833,15 @@ Saccharose
 Mindestens
 –
 
-20
-
 Höchstens
 20 Massenprozent des Gesamtkohlenhydratgehalts
 
+25
+
 817.022.104
-
-Speziallebensmittel
-
 44
+
+Lebensmittel und Gebrauchsgegenstände
 
 Vorgekochte Stärke und/oder gelatinierte Stärke
 Mindestens
@@ -1537,11 +1865,11 @@ Chlor (mg)
 Calcium (mg)
 Phosphor (mg)
 Magnesium (mg)
-Eisen (mg)8
+Eisen (mg)34
 Zink (mg)
 Kupfer (μg)
 Jod (μg)
-Selen (μg)9
+Selen (μg)35
 
 je 100 kcal
 
@@ -1612,8 +1940,10 @@ je 100 kJ
 Eisen (mg)
 Zink (mg)
 
-8
-9
+34
+35
+
+26
 
 je 100 kcal
 
@@ -1640,13 +1970,11 @@ Höchstens
 Die Grenzwerte gelten für mit Eisen angereicherte Fertignahrungen.
 Grenzwerte gelten für Nahrung mit Selenzusatz.
 
-21
-
 817.022.104
 
-6
+Speziallebensmittel
 
-Lebensmittel und Gebrauchsgegenstände
+6
 
 Vitamine
 je 100 kJ
@@ -1655,8 +1983,8 @@ Mindestens
 je 100 kcal
 Höchstens
 
-Vitamin A (μg-RE)10
-Vitamin D (μg)11
+Vitamin A (μg-RE)36
+Vitamin D (μg)37
 
 14
 43
@@ -1667,7 +1995,7 @@ Vitamin B1 (Thiamin) (μg)
 –
 –
 Vitamin B2 (Riboflavin) (μg) 14
-Niacin (mg-NE)12
+Niacin (mg-NE)38
 0,2
 –
 Pantothensäure (μg)
@@ -1691,7 +2019,7 @@ Vitamin C (mg)
 Vitamin K (μg)
 1
 –
-13
+39
 0,5/g
 –
 Vitamin E (mg-α-TE)
@@ -1708,9 +2036,7 @@ verfügbare kJ
 
 7
 
-15
-
-22
+41
 
 Höchstens
 
@@ -1760,17 +2086,17 @@ Adenosin-5’monophosphat
 Guanosin-5’monophosphat
 Inosin-5’monophosphat
 
-10
-11
-12
-13
-14
+36
+37
+38
+39
+40
 
 Mindestens
 
-Höchstwert14
+Höchstwert40
 
-Höchstwert15
+Höchstwert41
 
 (mg/100 kJ)
 
@@ -1797,9 +2123,11 @@ Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 überschreiten.
 
+27
+
 817.022.104
 
-Speziallebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 3
 (Art. 17 Abs. 2 Bst. e und Art. 18 Abs. 2 Bst. d)
@@ -1881,11 +2209,11 @@ Vitamin K
 
 Phyllochinon (Phytomenadion)
 
-23
+28
 
 817.022.104
 
-Lebensmittel und Gebrauchsgegenstände
+Speziallebensmittel
 
 2. Mineralstoffe
 Mineralstoffe
@@ -1948,11 +2276,11 @@ Zinkcitrat
 Zinkgluconat
 Zinkoxid
 
-24
+29
 
 817.022.104
 
-Speziallebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
 Mineralstoffe
 
@@ -2006,11 +2334,11 @@ L-Phenylalanin
 L-Threonin
 L-Tryptophan
 L-Tyrosin
-25
+30
+
+Speziallebensmittel
 
 817.022.104
-
-Lebensmittel und Gebrauchsgegenstände
 
 L-Valin
 L-Carnitin und sein Hydrochlorid
@@ -2028,17 +2356,17 @@ Cholincitrate
 Cholintartrate
 Inositol
 
-26
+31
 
 817.022.104
 
-Speziallebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
-Anhang 4
+Anhang 442
 (Art. 17 Abs. 6)
 
-Kriterien für die Zusammensetzung von
-Säuglingsanfangs- und Folgennahrung, die eine entsprechende
+Kriterien für die Zusammensetzung
+von Säuglingsanfangsnahrung, die eine entsprechende
 Werbebehauptung rechtfertigen
 Werbebehauptung
 
@@ -2075,7 +2403,7 @@ Lactose ist das einzige vorhandene Kohlenhydrat.
 
 lactosefrei
 
-Lactose ist nicht enthalten16.
+Lactose ist nicht enthalten43.
 
 6.
 
@@ -2111,18 +2439,20 @@ mehr als 90 Prozent (Vertrauensbereich
 95 Prozent) der Fälle erbracht wurde, in
 denen Säuglinge unter einer Überempfindlichkeit gegenüber den Proteinen leiden,
 aus denen das Hydrolysat hergestellt ist.
+42
+43
 
-16
+32
 
+Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan.
+2007 (AS 2006 4919).
 Sofern mit einem Verfahren bestimmt, dessen Nachweisgrenze später festgelegt wird.
-
-27
 
 817.022.104
 
-Werbebehauptung
+Speziallebensmittel
 
-Lebensmittel und Gebrauchsgegenstände
+Werbebehauptung
 
 Voraussetzung für die Werbebehauptung
 
@@ -2133,11 +2463,11 @@ wird, hervorrufen.
 d. Zum Nachweis der behaupteten Eigenschaften müssen objektive und wissenschaftlich
 nachgewiesene Angaben vorliegen.
 
-28
+33
 
 817.022.104
 
-Speziallebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 5
 (Art. 18 Abs. 2 Bst. a , b und c)
@@ -2171,7 +2501,7 @@ Höchstens
 (4,5 g/100 kcal)
 
 Der chemische Index der enthaltenen Proteine beträgt mindestens 80 Prozent
-desjenigen des Referenzproteins (Kasein oder Muttermilch). Für die Aminosäurezusammensetzung gelten folgende Werte (g/100 g Protein)17:
+desjenigen des Referenzproteins (Kasein oder Muttermilch). Für die Aminosäurezusammensetzung gelten folgende Werte (g/100 g Protein)44:
 
 Arginin
 Cystin
@@ -2186,7 +2516,9 @@ Tryptophan
 Tyrosin
 Valin
 
-17
+44
+
+34
 
 Casein
 
@@ -2221,11 +2553,9 @@ Muttermilch
 Aminosäuregehalt von Nahrungsmitteln und biologische Daten über Protein. FAO
 ernährungswissenschaftliche Studien, Nr. 24, Rom 1970, Art. 375 und 383.
 
-29
-
 817.022.104
 
-Lebensmittel und Gebrauchsgegenstände
+Speziallebensmittel
 
 Der chemische Index ist das kleinste Verhältnis zwischen der Menge der
 einzelnen essenziellen Aminosäuren des Testproteins und der Menge der
@@ -2293,11 +2623,9 @@ Der Gehalt an Trans-Fettsäuren darf nicht über 4 Prozent des gesamten Fettgeha
 Der Erucasäure-Gehalt darf nicht über 1 Prozent des gesamten Fettgehalts
 liegen.
 
-30
+35
 
 817.022.104
-
-Speziallebensmittel
 
 4
 
@@ -2308,6 +2636,8 @@ Mindestens
 
 41
 42
+
+Lebensmittel und Gebrauchsgegenstände
 
 Höchstens
 3,4 g/100 kJ
@@ -2381,23 +2711,24 @@ Mindestens
 
 522
 
-Höchstens
-–
-
 Sojaproteine enthaltende Folgenahrung, pur oder mit Milch gemischt
 Mindestens
 0,18 mg/100 kJ
 (0,75 mg/100 kcal)
 
+36
+
 Höchstens
 –
 
-31
+Höchstens
+–
 
 817.022.104
-53
 
-Lebensmittel und Gebrauchsgegenstände
+Speziallebensmittel
+
+53
 
 Sonstige Mineralstoffe
 Der Gehalt muss mindestens den normalerweise in Milch festgestellten
@@ -2444,17 +2775,15 @@ Vitamine
 je 100 kJ
 Mindestens
 
-Vitamin A (μg-RE)18
-Vitamin D (μg)19
+Vitamin A (μg-RE)45
+Vitamin D (μg)46
 
 Vitamin C (mg)
-Vitamin E (mg-α-TE)20
+Vitamin E (mg-α-TE)47
 
-18
-19
-20
-
-32
+45
+46
+47
 
 je 100 kcal
 Höchstens
@@ -2506,9 +2835,9 @@ RE = Retinoläquivalent, all-trans.
 In Form von Cholecalciferol oder Ergocalciferol, davon 10 μg = 400 IE Vitamin D.
 α-TE = d-α-Tocopheroläquivalent.
 
-817.022.104
+37
 
-Speziallebensmittel
+817.022.104
 
 7
 
@@ -2520,12 +2849,16 @@ Adenosin-5’monophosphat
 Guanosin-5’monophosphat
 Inosin-5’monophosphat
 
-21
-22
+48
+49
 
-Höchstwert21
+38
 
-Höchstwert22
+Lebensmittel und Gebrauchsgegenstände
+
+Höchstwert48
+
+Höchstwert49
 
 (mg/100 kJ)
 
@@ -2548,11 +2881,9 @@ Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 überschreiten.
 
-33
-
 817.022.104
 
-Lebensmittel und Gebrauchsgegenstände
+Speziallebensmittel
 
 Anhang 6
 (Art. 18 Abs. 5 und Art. 19 Abs. 10)
@@ -2596,8 +2927,6 @@ Kupfer
 (μg)
 (mg)
 
-34
-
 400
 10
 25
@@ -2614,9 +2943,12 @@ Kupfer
 10
 0,4
 
-Speziallebensmittel
+39
 
 817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 7
 (Art. 19 Abs. 5 Bst. a und Abs. 7 Bst. c)
 
@@ -2661,12 +2993,13 @@ Referenzproteins betragen. In allen Fällen ist der Zusatz von Aminosäuren
 nur zur Verbesserung des Nährwerts der Proteinmischung und nur in dem
 dafür notwendigen Verhältnis zulässig.
 
-35
+40
 
 817.022.104
-25
 
-Lebensmittel und Gebrauchsgegenstände
+Speziallebensmittel
+
+25
 
 Aminosäurenzusammensetzung von Kasein
 (g je 100 g Protein)
@@ -2736,12 +3069,11 @@ b. Der Myristinsäuregehalt darf höchstens 15 Prozent des Gesamtfettgehalts bet
 c. Der Linolsäuregehalt (in Form von Glyceriden = Linoleaten) muss
 einen Wert zwischen 70 mg/100 kJ (300 mg/100 kcal) und darf
 285 mg/100 kJ (1200 mg/100 kcal) haben.
-
-36
+41
 
 817.022.104
 
-Speziallebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
 5
 
@@ -2787,6 +3119,8 @@ Vitamin D (μg)[2]
 
 63
 
+42
+
 je 100 kcal
 
 min.
@@ -2816,12 +3150,9 @@ Vitamin D.
 Die Höchstwerte gelten auch, wenn Vitamin A oder Vitamin D anderer
 Getreidebeikost zugesetzt wird.
 
-37
+Speziallebensmittel
 
 817.022.104
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 8
 (Art. 19 Abs. 5 Bst. b und Abs. 7 Bst. c)
 
@@ -2868,13 +3199,12 @@ b. der jeweils genannte Anteil an diesen Eiweissquellen insgesamt mindestens 25 
 c. der Gehalt an Protein aus den genannten Quellen mindestens 0,5 g/
 100 kJ (2,2 g/100 kcal) betragen;
 
-38
-
-Speziallebensmittel
-
-d.
+43
 
 817.022.104
+d.
+
+Lebensmittel und Gebrauchsgegenstände
 
 der Gesamtgehalt des Produkts an Protein jeglicher Art mindestens
 0,7 g/100 kJ (3 g/100 kcal) betragen.
@@ -2935,11 +3265,12 @@ Sind bei Erzeugnissen nach Ziffer 11 Fleisch oder Käse die einzigen in der
 Produktbezeichnung genannten Zutaten oder stehen sie an erster Stelle, so
 darf der Gesamtgehalt an Fett aus allen Quellen höchstens 1,4 g/100 kJ
 (6 g/100 kcal) betragen.
-39
+
+44
+
+Speziallebensmittel
 
 817.022.104
-
-Lebensmittel und Gebrauchsgegenstände
 
 32
 
@@ -2974,7 +3305,7 @@ des Fertigprodukts mindestens 6 mg/100 kJ (25 mg/100 kcal) bzw. 25 mg/
 52
 
 Vitamin A
-Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 μg RE/100 kJ (100 μg RE/100 kcal)23 betragen. Anderer Beikost
+Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 μg RE/100 kJ (100 μg RE/100 kcal)50 betragen. Anderer Beikost
 darf Vitamin A nicht zugesetzt werden.
 
 53
@@ -2982,15 +3313,16 @@ darf Vitamin A nicht zugesetzt werden.
 Vitamin D
 Vitamin D darf anderer Beikost nicht zugesetzt werden.
 
-23
-
-40
+50
 
 RE = Retinoläquivalent, all-trans.
 
-Speziallebensmittel
+45
 
 817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 9
 (Art. 19 Abs. 5 Bst. c, Abs. 9 und 10)
 
@@ -3025,11 +3357,11 @@ Dexpanthenol
 Folat
 Folsäure
 
-41
+46
+
+Speziallebensmittel
 
 817.022.104
-
-Lebensmittel und Gebrauchsgegenstände
 
 Vitamin B12
 Cyanocobalamin
@@ -3065,11 +3397,11 @@ L-Tryptophan
 L-Tyrosin
 L-Valin
 
-42
-
-Speziallebensmittel
+47
 
 817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
 
 3. Mineralstoffe (Mengenelemente und Spurenelemente)
 Calcium
@@ -3112,9 +3444,12 @@ Eisen-(III)-saccharat
 Eisennatriumdiphosphat
 Eisen-(II)-carbonat
 
-43
+48
+
+Speziallebensmittel
 
 817.022.104
+
 Kupfer
 Kupfer-Lysin-Komplex
 Kupfer-(II)-carbonat
@@ -3151,13 +3486,11 @@ Inositol
 L-Carnitin
 L-Carnitinhydrochlorid
 
-44
-
-Lebensmittel und Gebrauchsgegenstände
+49
 
 817.022.104
 
-Speziallebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 10
 (Art. 19 Abs. 6)
@@ -3223,6 +3556,8 @@ Mangan (mg)
 [5]
 [6]
 
+50
+
 Im Einklang mit den Bestimmungen der Anhänge 5 und 6.
 Dieser Höchstwert gilt für mit Eisen angereicherte Erzeugnisse.
 Dieser Höchstwert gilt für Gerichte auf Fruchtbasis, Fruchtsäfte, Fruchtnektare und
@@ -3233,11 +3568,9 @@ Erzeugnisse.
 Dieser Höchstwert gilt für die in Artikel 19 Absatz 3 Buchstabe d genannten
 Erzeugnisse.
 
-45
-
 817.022.104
 
-Lebensmittel und Gebrauchsgegenstände
+Speziallebensmittel
 
 Anhang 11
 (Art. 20 Abs. 3 und 5)
@@ -3298,27 +3631,19 @@ Darf einschliesslich des mit der üblichen
 Ernährung aufgenommenen Eiweisses 2 g/kg
 Körpergewicht pro Tag nicht überschreiten.
 
-46
+51
 
-in mg pro Tagesration
+52
 
-in mg pro Tagesration
+51
 
-L-Ornithin
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4919).
 
-Taurin
+max 200 mg pro 100 ml
 
-max 1 g/Portion
+D-Ribose
 
-max 2 g/Tag
-
-max 2 g/Tag
-
-in mg pro Tagesration
-
-L-Arginin
-
-47
+in mg pro 100 ml
 
 Dient als Transportmolekül der Fettsäuren
 in die Mitochondrien und
@@ -3329,8 +3654,8 @@ optimale Verbrennung
 Anpreisung
 
 Initialdosis: bis 20 g/Tag, Leistungssteigerung bei
-Kurzzeitleistungen im
 während 7 Tagen
+Kurzzeitleistungen im
 Erhaltensdosis: 2–4 g/Tag anaeroben Bereich.
 
 300–1000 mg/Tag
@@ -3375,8 +3700,9 @@ werden.
 
 Auflage
 
-817.022.104
-Anhang 12
+AS 2006
+
+Anhang 1251
 (Art. 20 Abs. 7 und 13)
 
 Es ist darauf hinzuweisen, dass eine
@@ -3390,14 +3716,44 @@ Zulässige Substanzen in Nahrungsmitteln für Personen mit erhöhtem Energie- od
 
 Speziallebensmittel
 
-48
+in mg pro Tagesration
+in g pro Tagesration
+In g pro Tagesration
+
+in mg pro Tagesration
+
+in mg pro Tagesration
+oder mg/100 g Eiweiss
+
+L-Ornithin
+L-Glutamin
+L-Glycin
+
+Taurin
 
 Aminosäuren
 
-Substanz
+53
+
+in mg pro Tagesration
+
+L-Arginin
+
+Deklaration
+
+in mg pro 100 ml oder
+prozentualer Anteil
 
 Salze
 
+Coffein
+
+Substanz
+
+Speziallebensmittel
+
+minimaler Tagesbedarf
+(optimaler Bedarf liegt ca.
 2 mal höher):
 L-Lysin 700 mg
 L-Leucin 1,1 g
@@ -3407,37 +3763,49 @@ L-Valin 800 mg
 L-Phenylalanin 1,1 g
 L-Isoleucin 700 mg
 
+max 1 g/Portion
+
+max 2 g/Tag
+max 10 g/Tag
+max 5 g/Tag
+
+max 2 g/Tag
+
+max 32 mg pro 100 ml
+
 Anforderungen
-
-in mg pro Tagesration oder minimaler Tagesbedarf
-mg/100 g Eiweiss
-(optimaler Bedarf liegt ca.
-
-Deklaration
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anpreisung
 
 Auflage
 
+Hinweise:Wegen
+des erhöhten
+Coffeingehaltes
+nur in begrenzten
+Mengen geniessen.
+Für Kinder,
+Schwangere und
+coffeinempfindliche Personen nicht
+geeignet.
+
 Bemerkungen
 
-817.022.104
+AS 2006
 
 817.022.104
 
-Speziallebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
-Anhang 13
-(Art. 20 Abs. 7 und 8, Art. 21 Abs. 4 und Art. 22 Abs. 2, und 3)
+Anhang 1352
+(Art. 20 Abs. 7 und 8, 21 Abs. 4, 22 Abs. 3, 4 und 5, 22a Abs. 4 und 22b Abs. 5)
 
-Vitamine und Mineralstoffe
+Vitamine, Mineralstoffe und andere Nährstoffe
 in den für Erwachsene zugelassenen Tagesdosen
-Vitamin/Mineralstoff
+Vitamin/Mineralstoff/andere Nährstoffe
 
 für Erwachsene zugelassene Tagesdosen
 
+Vitamine
 Vitamin A
 β-Carotin (Provitamin A)
 Vitamin D
@@ -3452,20 +3820,6 @@ Folsäure/Folacin
 Vitamin B12
 Biotin
 Pantothensäure
-Calcium
-Phosphor
-Eisen
-Magnesium
-Zink
-Jod
-Selen
-Kupfer
-Mangan
-Chrom
-Molybdän
-Natrium
-Kalium
-Chlor
 
 800 μg
 4,8 mg
@@ -3481,6 +3835,23 @@ Chlor
 1 μg
 150 μg
 6 mg
+
+Mineralstoffe und Spurenelemente
+Calcium
+Phosphor
+Eisen
+Magnesium
+Zink
+Jod
+Selen
+Kupfer
+Mangan
+Chrom
+Molybdän
+Natrium
+Kalium
+Chlor
+
 800 mg
 800 mg
 14 mg
@@ -3496,16 +3867,53 @@ Chlor
 4000 mg
 3500 mg
 
-49
+andere Nährstoffe
+Coenzym Q 10
+Isoflavone
+52
+
+54
+
+30 mg
+50 mg
+
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan.
+2007(AS 2006 4919).
+
+817.022.104
+
+Speziallebensmittel
+
+Vitamin/Mineralstoff/andere Nährstoffe
+
+Carotinoid Lutein
+Carotinoid Zeaxanthin
+Carotinoid Lycopin
+Omega-3 Fettsäuren
+Langkettige Omega-3 Fettsäuren EPA + DHA
+(als Summe)a
+a
+
+für Erwachsene zugelassene Tagesdosen
+
+10 mg
+0,5 mg
+6 mg
+1700 mg
+500 mg
+
+EPA: Eicosapantaensäure; DHA: Docosahexaensäure
+
+55
 
 817.022.104
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 14
-(Art. 20 Abs. 9, Art. 21 Abs. 5 und Art. 22 Abs. 4)
+Anhang 1453
+(Art. 20 Abs. 7 und 9, 21 Abs. 5, 22 Abs. 6, 22a Abs. 5 und 22b Abs. 6)
 
-Zulässige Nährstoffe
+Zulässige Verbindungen der Nährstoffe
 Kategorie 1: Vitamine
 Vitamin A
 Retinol
@@ -3533,22 +3941,29 @@ Riboflavin-5’-phosphat-Natrium
 Niacin
 Nicotinsäure
 Nicotinamid
-Pantothensäure
-Calcium-D-pantothenat
-Natrium-D-pantothenat
-D-Panthenol
-50
+
+53
+
+56
+
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan.
+2007 (AS 2006 4919).
 
 Speziallebensmittel
 
 817.022.104
 
+Pantothensäure
+Calcium-D-pantothenat
+Natrium-D-pantothenat
+D-Panthenol
 Vitamin B6
 Pyridoxinhydrochlorid
 Pyridoxin-5’-phosphat
 Pyridoxindipalmitat
-Folsäure
+Folate
 Pteroylglutaminsäure
+Calcium-L-methylfolat
 Vitamin B12
 Cyanocobalamin
 Hydroxocobalamin
@@ -3574,6 +3989,13 @@ Hydroxid
 Oxid
 Aminosäurechelat
 Pidolat
+
+57
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
+
 Magnesium
 Acetat
 Carbonat
@@ -3582,18 +4004,13 @@ Salze der Zitronensäure
 Gluconat
 Glycerophosphat
 Salze der Orthophosphorsäure
-51
-
-817.022.104
-
-Lebensmittel und Gebrauchsgegenstände
-
 Lactat
 Hydroxid
 Oxid
 Sulfat
 Aminosäurechelat
 Pidolat
+L-aspartat (nur für Lebensmittel für besondere medizinische Zwecke)
 Eisen
 Eisencarbonat
 Eisencitrat
@@ -3609,6 +4026,7 @@ elementares Eisen (Carbonyl + elektrolytisch + wasserstoffreduziert)
 Eisendihydroxid
 Eisenpidolat
 Aminosäurechelat
+Eisenbisglycinat
 Kupfer
 Kupfercarbonat
 Kupfercitrat
@@ -3621,6 +4039,12 @@ Kaliumiodid
 Kaliumiodat
 Natriumiodid
 Natriumiodat
+58
+
+Speziallebensmittel
+
+817.022.104
+
 Zink
 Acetat
 Chlorid
@@ -3631,12 +4055,6 @@ Oxid
 Carbonat
 Sulfat
 Aminosäurechelat
-52
-
-Speziallebensmittel
-
-817.022.104
-
 Mangan
 Carbonat
 Chlorid
@@ -3669,44 +4087,58 @@ Natriumselenat
 Natriumhydrogenselenit
 Natriumselenit
 angereicherte Hefe
-Chrom (III) und seine Hexahydrate
-Chlorid
-Sulfat
-Aminosäurechelat
-Molybdän (VI)
-Ammoniummolybdat
-Natriummolybdat
-
-53
+59
 
 817.022.104
 
 Lebensmittel und Gebrauchsgegenstände
+
+Chrom (III) und seine Hexahydrate
+Chlorid
+Sulfat
+Aminosäurechelat
+
+Molybdän (VI)
+Ammoniummolybdat
+Natriummolybdat
 
 Kategorie 3: Aminosäuren
 Anmerkung: Bei zugelassenen Aminosäuren können auch die Natrium-, Kalium-,
 Calcium- und Magnesiumsalze sowie ihre Hydrochloride verwendet werden.
 L-Alanin
 L-Arginin
-L-Asparaginsäure
+L-Arginin-L-Aspartat (nur für Lebensmittel für besondere medizinische Zwecke)
+L-Asparaginsäure (nur für Lebensmittel für besondere medizinische Zwecke)
+L-Citrullin (nur für Lebensmittel für besondere medizinische Zwecke)
 L-Cystein
 L-Cystin
 L-Histidin
 L-Glutaminsäure
 L-Glutamin
-Glycin
+L-Glycin
 L-Isoleucin
 L-Leucin
 L-Lysin
+L-Lysin-L-Aspartat (nur für Lebensmittel für besondere medizinische Zwecke)
+L-Lysin-L-Glutamat (nur für Lebensmittel für besondere medizinische Zwecke)
 L-Lysinacetat
 L-Methionin
 L-Ornithin
 L-Phenylalanin
 L-Prolin
+L-Serin
 L-Threonin
 L-Tryptophan
 L-Tyrosin
 L-Valin
+N-Acetyl-L-Cystein (nur für Lebensmittel für besondere medizinische Zwecke)
+N-Acetyl-L-Methionin (nur für Lebensmittel für besondere medizinische Zwecke)
+
+60
+
+Speziallebensmittel
+
+817.022.104
 
 Kategorie 4: Sonstige
 Cholin
@@ -3714,8 +4146,762 @@ Cholinchlorid
 Cholintartrate
 Cholincitrat
 Inositol
+Coenzym Q10
+Isoflavone aus Soja- und/oder aus Rotkleeextrakten
+Lutein aus Tagetes
+Zeaxanthin aus Tagetes
+Lycopin aus Tomaten
+EPA aus Fischöl oder Algenöl
+DHA aus Fischöl oder Algenöl
+
+61
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 14a54
+(Art. 20a)
+
+Wesentliche Zusammensetzung von diätetischen Lebensmitteln
+für besondere medizinische Zwecke
+Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
+solches im Handel oder nach den Anweisungen des Herstellers zubereitet.
 
 54
+
+62
+
+1.
+
+Erzeugnisse im Sinne von Artikel 20a Absatz 2 Buchstabe a, die eigens für
+Säuglinge bestimmt sind, enthalten Vitamine und Mineralstoffe gemäss
+Tabelle 1.
+
+2.
+
+Erzeugnisse im Sinne von Artikel 20a Absatz 2 Buchstabe b, die eigens für
+Säuglinge bestimmt sind, enthalten Vitamine und Mineralstoffe gemäss
+Tabelle 1; hiervon bleiben Änderungen hinsichtlich eines oder mehrerer dieser Nährstoffe unberührt, sofern sie aufgrund der Zweckbestimmung des
+Erzeugnisses erforderlich sind.
+
+3.
+
+Vitamine und Mineralstoffe dürfen in Erzeugnissen im Sinne von Artikel 20a Absatz 2 Buchstabe c, die eigens für Säuglinge bestimmt sind, nicht
+in höheren als den in Tabelle 1 angegebenen Höchstmengen enthalten sein;
+hiervon bleiben Änderungen hinsichtlich eines oder mehrerer dieser Nährstoffe unberührt, sofern sie aufgrund der Zweckbestimmung des Erzeugnisses erforderlich sind.
+
+4.
+
+Sofern dies nicht den aus der Zweckbestimmung resultierenden Erfordernissen zuwiderläuft, sind Lebensmittel für besondere medizinische Zwecke, die
+eigens für Säuglinge bestimmt sind, mit den Vorschriften über andere Nährstoffe konform, die für Säuglingsanfangsnahrung bzw. Folgenahrung gelten.
+
+5.
+
+Erzeugnisse im Sinne von Artikel 20a Absatz 2 Buchstabe a, die nicht
+eigens für Säuglinge bestimmt sind, enthalten Vitamine und Mineralstoffe
+gemäss Tabelle 2.
+
+6.
+
+Erzeugnisse im Sinne von Artikel 20a Absatz 2 Buchstabe b, die nicht
+eigens für Säuglinge bestimmt sind, enthalten Vitamine und Mineralstoffe
+gemäss Tabelle 2; hiervon bleiben Änderungen hinsichtlich eines oder mehrerer dieser Nährstoffe unberührt, sofern sie aufgrund der Zweckbestimmung
+des Erzeugnisses erforderlich sind.
+
+7.
+
+Vitamine und Mineralstoffe dürfen in Erzeugnissen im Sinne von Artikel 20a Absatz 2 Buchstabe c, die nicht eigens für Säuglinge bestimmt sind,
+nicht in höheren als den in Tabelle 2 angegebenen Höchstmengen enthalten
+sein; hiervon bleiben Änderungen hinsichtlich eines oder mehrerer dieser
+Nährstoffe unberührt, sofern sie aufgrund der Zweckbestimmung des Erzeugnisses erforderlich sind.
+
+Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan.
+2007 (AS 2006 4919).
+
+817.022.104
+
+Speziallebensmittel
+
+Tabelle 1
+
+Werte für Vitamine, Mineralstoffe und Spurenelemente in
+diätetisch vollständigen Lebensmitteln für Säuglinge
+Vitamine
+Pro 100 kJ
+
+Pro 100 kcal
+
+Minimum
+
+Maximum
+
+Minimum
+
+Maximum
+
+Vitamin A (μg RE)
+
+14
+
+43
+
+60
+
+180
+
+Vitamin D (μg)
+
+0,25
+
+0,75
+
+1
+
+3
+
+Vitamin K (μg)
+
+1
+
+5
+
+4
+
+20
+
+Vitamin C (mg)
+
+1,9
+
+6
+
+8
+
+25
+
+Thiamin (mg)
+
+0,01
+
+0,075
+
+0,04
+
+0,3
+
+Riboflavin (mg)
+
+0,014
+
+0,1
+
+0,06
+
+0,45
+
+Vitamin B6 (mg)
+
+0,009
+
+0,075
+
+0,035
+
+0,3
+
+Niacin (mg NE)
+
+0,2
+
+0,75
+
+0,8
+
+3
+
+Folsäure (μg)
+
+1
+
+6
+
+4
+
+25
+
+Vitamin B12 (μg)
+
+0,025
+
+0,12
+
+0,1
+
+0,5
+
+Pantothensäure (mg)
+
+0,07
+
+0,5
+
+0,3
+
+2
+
+Biotin (μg)
+
+0,4
+
+5
+
+1,5
+
+20
+
+Vitamin E
+(mg α-TE)
+
+0,5/g mehrfach 0,75
+ungesättigter
+Fettsäuren,
+ausgedrückt
+als Linolsäure,
+keinesfalls
+jedoch weniger
+als 0,1 mg pro
+100 verwertbare kJ
+
+0,5/g mehrfach
+ungesättigter
+Fettsäuren,
+ausgedrückt
+als Linolsäure,
+keinesfalls
+jedoch weniger
+als 0,5 mg pro
+100 verwertbare kcal
+
+3
+
+63
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
+
+Mineralstoffe
+Pro 100 kJ
+
+Pro 100 kcal
+
+Minimum
+
+Maximum
+
+Minimum
+
+Maximum
+
+Natrium (mg)
+
+5
+
+14
+
+20
+
+60
+
+Chlorid (mg)
+
+12
+
+29
+
+50
+
+125
+
+Kalium (mg)
+
+15
+
+35
+
+60
+
+145
+
+Calcium (mg)
+
+12
+
+60
+
+50
+
+250
+
+Phosphor (mg)a
+
+6
+
+22
+
+25
+
+90
+
+Magnesium (mg)
+
+1,2
+
+3,6
+
+5
+
+15
+
+Eisen (mg)
+
+0,12
+
+0,5
+
+0,5
+
+2
+
+Zink (mg)
+
+0,12
+
+0,6
+
+0,5
+
+2,4
+
+Kupfer (μg)
+
+4,8
+
+29
+
+20
+
+120
+
+Jod (μg)
+
+1,2
+
+8,4
+
+5
+
+35
+
+Selen (μg)
+
+0,25
+
+0,7
+
+1
+
+3
+
+Mangan (mg)
+
+0,012
+
+0,05
+
+0,05
+
+0,2
+
+Chrom (μg)
+
+–
+
+2,5
+
+–
+
+10
+
+Molybdän (μg)
+
+–
+
+2,5
+
+–
+
+10
+
+Fluorid (mg)
+
+–
+
+0,05
+
+–
+
+0,2
+
+a
+
+64
+
+Das Calcium/Phosphor-Verhältnis darf nicht weniger als 1.2 und nicht mehr als 2.0
+betragen.
+
+817.022.104
+
+Speziallebensmittel
+
+Tabelle 2
+
+Werte für Vitamine, Mineralstoffe und Spurenelemente in diätetisch
+vollständigen Lebensmitteln, die nicht für Säuglinge bestimmt sind
+Vitamine
+Pro 100 kJ
+
+Pro 100 kcal
+
+Minimum
+
+Maximum
+
+Minimum
+
+Maximum
+
+Vitamin A (μg RE)
+
+8,4
+
+43
+
+35
+
+180
+
+Vitamin D (μg)
+
+0,12
+
+0,65/0,75a
+
+0,5
+
+2,5/3a
+
+Vitamin K (μg)
+
+0,85
+
+5
+
+3,5
+
+20
+
+Vitamin C (mg)
+
+0,54
+
+5,25
+
+2,25
+
+22
+
+Thiamin (mg)
+
+0,015
+
+0,12
+
+0,06
+
+0,5
+
+Riboflavin (mg)
+
+0,02
+
+0,12
+
+0,08
+
+0,5
+
+Vitamin B6 (mg)
+
+0,02
+
+0,12
+
+0,08
+
+0,5
+
+Niacin (mg NE)
+
+0,22
+
+0,75
+
+0,9
+
+3
+
+Folsäure (μg)
+
+2,5
+
+12,5
+
+10
+
+50
+
+Vitamin B12 (μg)
+
+0,017
+
+0,17
+
+0,07
+
+0,7
+
+Pantothensäure (mg)
+
+0,035
+
+0,35
+
+0,15
+
+1,5
+
+Biotin (μg)
+
+0,18
+
+1,8
+
+0,75
+
+7,5
+
+Vitamin E (mg α-TE)
+
+0,5/g mehrfach 0,75
+ungesättigter
+Fettsäuren,
+ausgedrückt
+als Linolsäure,
+keinesfalls
+jedoch weniger
+als 0,1 mg pro
+100 verwertbare kJ
+
+0,5/g mehrfach
+ungesättigter
+Fettsäuren,
+ausgedrückt
+als Linolsäure,
+keinesfalls
+jedoch weniger
+als 0.5 mg pro
+100 verwertbare kcal
+
+3
+
+a
+
+Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
+
+65
+
+817.022.104
+
+Lebensmittel und Gebrauchsgegenstände
+
+Mineralstoffe
+Pro 100 kJ
+Minimum
+
+Pro 100 kcal
+Maximum
+
+Minimum
+
+Maximum
+
+Natrium (mg)
+
+7,2
+
+42
+
+30
+
+175
+
+Chlorid (mg)
+
+7,2
+
+42
+
+30
+
+175
+
+Kalium (mg)
+
+19
+
+70
+
+80
+
+295
+
+Calcium (mg)
+
+8,4/12a
+
+42/60a
+
+35/50
+
+175/250a
+
+Phosphor (mg)1
+
+7,2
+
+19
+
+30
+
+80
+
+Magnesium (mg)
+
+1,8
+
+6
+
+7,5
+
+25
+
+Eisen (mg)
+
+0,12
+
+0,5
+
+0,5
+
+2,0
+
+Zink (mg)
+
+0,12
+
+0,36
+
+0,5
+
+1,5
+
+Kupfer (μg)
+
+15
+
+125
+
+60
+
+500
+
+Jod (μg)
+
+1,55
+
+8,4
+
+6,5
+
+35
+
+Selen (μg)
+
+0,6
+
+2,5
+
+2,5
+
+10
+
+Mangan (mg)
+
+0,012
+
+0,12
+
+0,05
+
+0,5
+
+Chrom (μg)
+
+0,3
+
+3,6
+
+1,25
+
+15
+
+Molybdän (μg)
+
+0,72
+
+4,3
+
+3,5
+
+18
+
+Fluorid (mg)
+
+–
+
+0,05
+
+–
+
+0,2
+
+a
+
+66
+
+Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
 
 817.022.104
 
@@ -3748,10 +4934,10 @@ Vitamin B12
 2 mg
 0,002 mg
 
-55
+67
 
 817.022.104
 
-56
+68
 
 Lebensmittel und Gebrauchsgegenstände
