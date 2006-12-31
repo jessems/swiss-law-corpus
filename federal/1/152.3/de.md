@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Bundesgesetz vom 17. Dezember 2004 über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz, BGÖ)"
 short: "BGÖ"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -416,22 +416,16 @@ gewähren will.
 
 Verfügung ist innert 20 Tagen nach Empfang der Empfehlung oder nach
 Eingang des Gesuches nach Absatz 1 zu erlassen.
-Art. 16
+Art. 167
 
 Beschwerde
 
-1 Gegen die Verfügung der Behörde kann bei der Eidgenössischen Datenschutz- und
+1 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über
 
-Öffentlichkeitskommission nach Artikel 33 Datenschutzgesetz 7 (Kommission)
-Beschwerde geführt werden.
-2 Als Verfügung gilt auch das Verweigern oder Verzögern einer Verfügung.
-3 Die Kommission hat im Beschwerdeverfahren auch Zugang zu amtlichen Doku-
+die Bundesrechtspflege.
+2 Die Beschwerdeinstanzen haben auch Zugang zu amtlichen Dokumenten, die der
 
-menten, die der Geheimhaltung unterliegen.
-4 Die Kommission erlässt ihren Entscheid innerhalb von zwei Monaten.
-5 Im Übrigen richtet sich das Beschwerdeverfahren nach den allgemeinen Bestim-
-
-mungen über die Bundesrechtspflege.
+Geheimhaltung unterliegen.
 Art. 17
 
 Gebühren
@@ -458,16 +452,6 @@ Abweichende Gebührenregelungen durch die Spezialgesetzgebung bleiben vorbehalte
 
 mationsträgern kann in jedem Fall eine Gebühr erhoben werden.
 
-7
-
-6
-
-SR 235.1
-
-Öffentlichkeitsgesetz
-
-152.3
-
 4. Abschnitt:
 Die oder der Eidgenössische Datenschutz- und
 Öffentlichkeitsbeauftragte
@@ -479,8 +463,21 @@ Die oder der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (die o
 der Beauftragte) nach Artikel 26 des Datenschutzgesetzes8 hat nach dem vorliegenden Gesetz insbesondere folgende Aufgaben und Kompetenzen:
 a.
 
+7
+8
+
+6
+
 Sie oder er leitet das Schlichtungsverfahren (Art. 13) und gibt, für den Fall,
 dass es zu keiner Schlichtung kommt, eine Empfehlung ab (Art. 14).
+
+Fassung gemäss Anhang Ziff. 7 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 235.1
+
+Öffentlichkeitsgesetz
+
+152.3
 
 b.
 
@@ -523,9 +520,6 @@ Art. 21
 Vollzug
 
 Der Bundesrat kann insbesondere Vorschriften erlassen über:
-
-8
-
 a.
 
 die Bewirtschaftung amtlicher Dokumente;
@@ -537,14 +531,8 @@ die Information über amtliche Dokumente;
 c.
 
 die Publikation amtlicher Dokumente.
-SR 235.1
 
-7
-
-152.3
 Art. 22
-
-Grundrechte
 
 Änderung bisherigen Rechts
 
@@ -555,7 +543,13 @@ Art. 23
 
 Dieses Gesetz ist auf amtliche Dokumente anwendbar, die nach seinem Inkrafttreten
 von einer Behörde erstellt oder empfangen wurden.
+
+7
+
+152.3
 Art. 24
+
+Grundrechte
 
 Referendum und Inkrafttreten
 
@@ -581,36 +575,40 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 
 1. Bundesgesetz vom 21. März 199710 über Massnahmen zur Wahrung
 der inneren Sicherheit
-Art. 18 Abs. 1–4
+Art. 18 Abs. 1–411
 ...
 
-2. Bundesrechtspflegegesetz vom 16. Dezember 194311
+2. Bundesrechtspflegegesetz vom 16. Dezember 194312
 Art. 17a
 ...
 
-3. Strafgerichtsgesetz vom 4. Oktober 200212
+3. Strafgerichtsgesetz vom 4. Oktober 200213
 Art. 25a
 ...
-
-4. Bundesgesetz vom 19. Juni 199213 über den Datenschutz
-Ersatz von Ausdrücken:
-In den Artikeln 6 Absatz 2, 11 Absätze 1 und 2 und im Gliederungstitel vor Artikel 26
-wird der Ausdruck «Eidgenössischer Datenschutzbeauftragter» durch «...» ersetzt; die
-unmittelbar mit der Begriffsänderung zusammenhängenden grammatikalischen
-Änderungen sind vorzunehmen.
-In den Artikeln 27 Absätze 1 und 2, 28, 29 Absätze 1, 3 und 4, 30 Absatz 1, 32
-Absätze 1 und 3, 33 Absatz 1 Buchstabe a und Absatz 2 sowie 34 Absatz 2 Buchstabe
-b wird der Ausdruck «Datenschutzbeauftragter» durch «...» ersetzt.
 
 10
 11
 12
+
 13
 
-SR 120. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 173.110. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+SR 120. Die hiernach aufgeführte Änd.ist eingefügt im genannten BG.
+Abs. 2 zweiter und dritter Satz haben heute eine neue Fassung.
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767,
+1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42,
+1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13,
+1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II,
+1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288,
+1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang
+Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155
+Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2,
+1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505
+Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11
+Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133
+Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985
+Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205
+Art. 131 Abs. 1]
 SR 173.71. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 235.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 9
 
@@ -618,8 +616,16 @@ SR 235.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Grundrechte
 
+4. Bundesgesetz vom 19. Juni 199214 über den Datenschutz
+Ersatz von Ausdrücken:
+In den Artikeln 6 Absatz 2, 11 Absätze 1 und 2 und im Gliederungstitel vor Artikel 26
+wird der Ausdruck «Eidgenössischer Datenschutzbeauftragter» durch «...» ersetzt; die
+unmittelbar mit der Begriffsänderung zusammenhängenden grammatikalischen
+Änderungen sind vorzunehmen.
+In den Artikeln 27 Absätze 1 und 2, 28, 29 Absätze 1, 3 und 4, 30 Absatz 1, 32
+Absätze 1 und 3, 33 Absatz 1 Buchstabe a15 und Absatz 2 sowie 34 Absatz 2 Buchstabe b wird der Ausdruck «Datenschutzbeauftragter» durch «...» ersetzt.
 In den Artikeln 25 Absatz 5, 29 Absatz 4, 30 Absatz 2, 32 Absatz 3, 33 Absätze 1 und
-2 und im Gliederungstitel vor Artikel 33 wird der Ausdruck «Datenschutzkommission» durch «...» ersetzt; die unmittelbar mit der Begriffsänderung zusammenhängenden grammatikalischen Änderungen sind vorzunehmen.
+2 und im Gliederungstitel vor Artikel 33 wird der Ausdruck «Datenschutzkommission» durch «...» ersetzt; die unmittelbar mit der Begriffsänderung zusammenhängenden grammatikalischen Änderungen sind vorzunehmen.16
 Art. 19 Abs. 1bis und 3bis
 ...
 Art. 20 Abs. 3
@@ -631,13 +637,18 @@ Art. 26 Abs. 1
 Art. 31 Abs. 1 Einleitungssatz und Bst. e
 ...
 
-5. Bundesgesetz vom 7. Oktober 199414 über kriminalpolizeiliche
+5. Bundesgesetz vom 7. Oktober 199417 über kriminalpolizeiliche
 Zentralstellen des Bundes
 Art. 14 Abs. 2 und 3
 ...
-
 14
+15
+16
+17
 
 10
 
+SR 235.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Dieser Art. hat heute eine neue Fassung.
+Diese Bestimmungen haben heute eine neue Fassung.
 SR 360. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.

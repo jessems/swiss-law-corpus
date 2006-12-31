@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Legge federale del 17 dicembre 2004 sul principio di trasparenza dell'amministrazione (Legge sulla trasparenza, LTras)"
 short: "LTras"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20060701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -399,21 +399,16 @@ Diritti fondamentali
 3 La decisione è pronunciata entro venti giorni dalla ricezione della raccomanda-
 
 zione o dalla ricezione della richiesta di decisione ai sensi del capoverso 1.
-Art. 16
+Art. 167
 
 Ricorso
 
-1 La decisione può essere impugnata presso la Commissione federale della protezio-
+1 La procedura di ricorso è retta dalle disposizioni generali della procedura ammini-
 
-ne dei dati e della trasparenza (Commissione) secondo l’articolo 33 LPD7.
-2 Il diniego di giustizia e la ritardata giustizia sono assimilati a una decisione.
-3 Nell’ambito della procedura di ricorso, la Commissione ha anche accesso ai docu-
+strativa federale.
+2 Le autorità di ricorso hanno anche accesso ai documenti ufficiali sottoposti al
 
-menti ufficiali sottoposti al segreto d’ufficio.
-4 La Commissione decide entro due mesi.
-5 Per il resto, la procedura di ricorso è retta dalle disposizioni generali della proce-
-
-dura amministrativa federale.
+segreto d’ufficio.
 Art. 17
 
 Emolumenti
@@ -465,18 +460,20 @@ b.
 
 d’ufficio o su richiesta, informa i privati e le autorità sulle modalità di accesso ai documenti ufficiali;
 
-RS 235.1
+c.
+
+si pronuncia in merito ai progetti di atti legislativi federali e ai provvedimenti federali che concernono in misura considerevole il principio della trasparenza.
+
+Nuovo testo giusta il n. 7 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173 32).
 RS 235.1
 
 L sulla trasparenza
-
-c.
 
 Art. 19
 
 152.3
 
-si pronuncia in merito ai progetti di atti legislativi federali e ai provvedimenti federali che concernono in misura considerevole il principio della trasparenza.
 Valutazione
 
 1 L’Incaricato valuta l’applicazione, gli effetti e, in particolare, i costi provocati
@@ -527,30 +524,25 @@ Disposizione transitoria
 
 La presente legge è applicabile ai documenti ufficiali stilati o ricevuti da un’autorità
 dopo la sua entrata in vigore.
-
-7
-
-152.3
 Art. 24
-
-Diritti fondamentali
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° luglio 20069
+Data dell’entrata in vigore: 1° luglio 20069
 
 9
 
-8
-
 DCF del 24 mag. 2006 (RU 2006 2326).
 
-L sulla trasparenza
+7
 
 152.3
+
+Diritti fondamentali
+
 Allegato
 (art. 22)
 
@@ -583,16 +575,16 @@ l’espressione «Incaricato della protezione dei dati» è sostituita con «Inc
 12
 13
 
+8
+
 RS 120. La modifica qui appresso è stata inserita nella LF menzionata.
 RS 173.110. La modifica qui appresso è stata inserita nella LF menzionata.
 RS 173.71. La modifica qui appresso è stata inserita nella LF menzionata.
 RS 235.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
-9
+L sulla trasparenza
 
 152.3
-
-Diritti fondamentali
 
 Negli articoli 25 capoverso 5, 29 capoverso 4, 30 capoverso 2, 32 capoverso 3 e 33
 capoverso 1, nonché nel titolo precedente l’articolo 33 l’espressione «Commissione
@@ -616,6 +608,12 @@ Art. 14 cpv. 2 e 3
 
 14
 
+RS 360. La modifica qui appresso è stata inserita nella LF menzionata.
+
+9
+
+152.3
+
 10
 
-RS 360. La modifica qui appresso è stata inserita nella LF menzionata.
+Diritti fondamentali
