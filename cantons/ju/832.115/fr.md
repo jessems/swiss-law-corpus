@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/48419/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ vu l'article 9 de l'ordonnance fédérale du 27 juin 1995 sur l'assurance-maladi
 vu l'ordonnance fédérale du 12 avril 1995 sur les subsides fédéraux destinés
 à la réduction de primes dans l'assurance-maladie3),
 vu l'article 20, alinéa 3, de l'ordonnance du 21 novembre 1995 portant
-introduction de la loi fédérale sur l'assurance-maladie,
+introduction de la loi fédérale sur l'assurance-maladie22),
 arrête :
 
 SECTION 1 : Dispositions générales
@@ -101,7 +101,6 @@ lors de leurs démarches visant à obtenir une réduction des primes.
 
 Elles tiennent des formules de demande de réduction des primes à la
 disposition des assurés.
-
 SECTION 3 : Calcul des réductions
 Principes
 
@@ -112,14 +111,13 @@ cercle des bénéficiaires et les montants des réductions.
 Sous réserve de l'article 10, la réduction maximale correspond au
 pourcentage ci-dessous de la prime de l'assureur qui offre, sur l'ensemble du
 territoire cantonal, la prime la plus avantageuse :
-
-− pour les adultes
-− pour les adultes de moins de 25 ans révolus
-− pour les enfants de moins de 18 ans révolus
+pour les adultes
+pour les adultes de moins de 25 ans révolus
+pour les enfants de moins de 18 ans révolus
 
 65 %
 65 %
-70 %.13)
+100 %.13)
 
 2
 
@@ -130,7 +128,6 @@ territoire cantonal, la prime la plus avantageuse :
 La prime selon l'alinéa 2 est calculée séparément pour les adultes, les
 adultes de moins de 25 ans révolus et les enfants de moins de 18 ans
 révolus.5)
-
 3bis
 
 La prime est réduite, pour les enfants de moins 18 ans révolus et les
@@ -189,7 +186,6 @@ réductions.
 
 Le revenu déterminant pour les parents est également valable pour les
 enfants dont ils assument la charge.
-
 Calcul des
 réductions
 a) En général
@@ -310,25 +306,18 @@ demande.6)
 
 L'attestation indique le revenu déterminant et le montant de la réduction de
 la prime mensuelle ou annuelle.
-
 4
 
 Ne reçoivent pas d'attestation :
-
-−
-−
-−
-−
-−
-
 les personnes imposées à la source;
 les assurés âgés de moins de 25 ans;
 les personnes bénéficiant de l'aide sociale;
 les personnes taxées à titre provisoire;
 les personnes assujetties à l'impôt à titre partiel et domiciliées dans le
 Canton;
-− les personnes arrivées dans le Canton durant l'année qui précède l'année
+les personnes arrivées dans le Canton durant l'année qui précède l'année
 d'assurance.21)
+
 5
 
 L'attestation des parents est également valable pour les enfants dont ils
@@ -422,7 +411,6 @@ déterminant.
 
 Les parents peuvent prétendre à une réduction de primes pour les enfants
 dont ils commencent d'assumer la charge au cours de l'année.
-
 4
 
 Les assurés en provenance de l'étranger peuvent déposer une demande en
@@ -625,7 +613,9 @@ Nouvelle teneur selon le ch. I de l'ordonnance du 14 novembre 2000, en vigueur d
 vigueur depuis le 1er janvier 2002. Nouvelle teneur selon le ch. I de l'ordonnance du 19
 novembre 2002, en vigueur depuis le 1er janvier 2003. Nouvelle teneur selon le ch. I de
 l'ordonnance du 4 novembre 2003, en vigueur depuis le 1er janvier 2004. Nouvelle teneur
-selon le ch. l de l'ordonnance du 26 octobre 2004, en vigueur depuis le 1er janvier 2005
+selon le ch. l de l'ordonnance du 26 octobre 2004, en vigueur depuis le 1er janvier 2005.
+Nouvelle teneur selon le ch. l de l'ordonnance du 24 octobre 2006, en vigueur depuis le 1er
+janvier 2007
 14)
 Nouvelle teneur selon le ch. I de l'ordonnance du 6 novembre 2001, en vigueur depuis le
 1er janvier 2002
@@ -654,6 +644,9 @@ Introduit par le ch. l de l'ordonnance du 15 novembre 2005, en vigueur depuis le
 21)
 Nouvelle teneur selon le ch. l de l'ordonnance du 15 novembre 2005, en vigueur depuis le
 1er janvier 2006
+22)
+Cette ordonnance a été remplacée par la loi du 20 décembre 1996 portant introduction de
+la loi fédérale sur l'assurance-maladie (LiLAMal) (RSJU 832.10)
 12)
 
 11
