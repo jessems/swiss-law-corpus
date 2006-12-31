@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "857.1"
 title: "Décret sur la répartition des dépenses de l’action sociale"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/46562/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8733"
 format: "pdf"
 ---
@@ -49,13 +49,13 @@ institutions subventionnées par l’Etat.
 Dépenses de
 l’Etat
 
-Art. 4 L’Etat porte à la répartition des dépenses de l’action sociale les frais
+Art. 44) L’Etat porte à la répartition des dépenses de l’action sociale les frais
 de rémunération de son personnel directement affecté au traitement des
 demandes d’aide sociale individuelles, des contrats d’insertion, des
 demandes d’aide aux victimes d’infraction, ainsi que de son personnel chargé
-de mesures de patronage, de la lutte contre l’alcoolisme et les autres
-dépendances, des procédures d’adoption et de la surveillance des enfants
-placés.
+de mesures d'assistance de probation, de la lutte contre l’alcoolisme et les
+autres dépendances, des procédures d’adoption et de la surveillance des
+enfants placés.
 
 1
 
@@ -95,6 +95,7 @@ versées par ces dernières.
 Les communes qui sont en retard dans le versement des acomptes ou dans
 le règlement du décompte final sont tenues de verser un intérêt moratoire
 dont le taux est fixé par le Gouvernement au début de chaque année.
+
 SECTION 3 : Dispositions finales
 Clause
 abrogatoire
@@ -119,11 +120,15 @@ Le vice-chancelier : Jean-Claude Montavon
 
 1)
 2)
+
 3)
+4)
 
 RSJU 850.1
 Nouvelle teneur selon l'article 43, alinéa 14, de la loi du 20 octobre 2004 concernant la
 péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
 RSJU 651
+Nouvelle teneur selon le ch. XXV de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 
 3
