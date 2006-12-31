@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/177"
 title: "Loi fédérale du 20 juin 2003 sur l'investigation secrète (LFIS)"
 short: "LFIS"
 lang: "fr"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20061201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -224,10 +224,22 @@ Procédure d’autorisation
 1 La décision désignant l’agent infiltré, dûment motivée et accompagnée des pièces
 
 nécessaires, est transmise aux autorités suivantes:
-a.
+a.13 pour les autorités civiles de la Confédération: au président de la cour des
+plaintes du Tribunal pénal fédéral;
 
-pour les autorités de la Confédération: au président de la Chambre d’accusation du Tribunal fédéral;
+13
 
+Nouvelle teneur selon le ch. 29 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+3
+
+312.8
+
+Procédure pénale fédérale
+
+abis.14 pour les juges d’instruction militaires: au président du Tribunal militaire de
+cassation;
 b.
 
 pour les autorités cantonales: à l’autorité judiciaire désignée par le canton.
@@ -236,13 +248,6 @@ pour les autorités cantonales: à l’autorité judiciaire désignée par le ca
 
 indiquant brièvement les motifs. Elle peut autoriser la désignation à titre provisoire
 ou sous condition, demander que le dossier soit complété ou exiger d’autres éclaircissements.
-
-3
-
-312.8
-
-Procédure pénale fédérale
-
 3 L’autorisation est accordée pour un an au plus. Avant l’échéance de l’autorisation,
 le commandement de la police fait un rapport sur le déroulement de l’investigation
 secrète et demande si nécessaire une prolongation de l’autorisation.
@@ -283,7 +288,19 @@ ment autorisé à effectuer des achats probatoires et à démontrer sa capacité
 
 compte de manière appropriée lors de la fixation de la peine et peut libérer de toute
 peine la personne influencée.
+
+14
+
+4
+
+Introduite par le ch. 29 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+Investigation secrète - LF
+
 Art. 11
+
+312.8
 
 Personne de contact
 
@@ -295,9 +312,6 @@ aussi par l’intermédiaire de la personne de contact.
 2 La personne de contact a la compétence d’un supérieur hiérarchique pour donner
 
 des instructions et accomplit notamment les tâches suivantes:
-
-4
-
 a.
 
 elle instruit précisément l’agent infiltré sur sa mission, ses attributions et la
@@ -307,10 +321,6 @@ b.
 
 elle dirige et soutient l’agent infiltré pendant toute la durée de l’intervention
 et évalue constamment les risques;
-
-Investigation secrète - LF
-
-312.8
 
 c.
 
@@ -365,16 +375,16 @@ ni d’autres personnes impliquées dans l’investigation à des dangers inutil
 3 Dès que l’identité d’emprunt de l’agent infiltré n’est plus nécessaire, le comman-
 
 dement de la police met en lieu sûr les titres qui ont servi à l’attester.
-4 Lorsqu’un agent infiltré est relevé de ses fonctions, le commandement de la police
-
-veille, si nécessaire, à ce qu’un soutien adéquat lui soit apporté après coup. Il en va
-de même pour les tiers impliqués dans l’enquête.
-
 5
 
 312.8
 
 Procédure pénale fédérale
+
+4 Lorsqu’un agent infiltré est relevé de ses fonctions, le commandement de la police
+
+veille, si nécessaire, à ce qu’un soutien adéquat lui soit apporté après coup. Il en va
+de même pour les tiers impliqués dans l’enquête.
 
 Section 2
 
@@ -390,12 +400,11 @@ a.
 
 le procureur général de la Confédération et les juges d’instruction fédéraux;
 
+abis.15 les juges d’instruction militaires;
 b.
-
-les autorités cantonales compétentes de poursuite pénale.
-
 Art. 15
 
+les autorités cantonales compétentes de poursuite pénale.
 Possibilité d’intervention
 
 Un agent infiltré d’un autre corps de police que celui rattaché à l’autorité de poursuite pénale compétente ou d’un corps de police étranger peut également intervenir
@@ -407,7 +416,7 @@ Art. 16
 Impunité pour les délits en matière de stupéfiants
 
 L’agent infiltré qui agit conformément aux dispositions de la présente loi n’est pas
-punissable en vertu des art. 19 et 20 à 22 de la loi du 3 octobre 1951 sur les stupéfiants13.
+punissable en vertu des art. 19 et 20 à 22 de la loi du 3 octobre 1951 sur les stupéfiants16.
 Art. 17
 
 Autorisation d’un juge
@@ -425,6 +434,12 @@ Procédure d’autorisation
 1 L’autorité qui ordonne une investigation secrète transmet dans les 48 heures à
 
 l’autorité chargée de l’autoriser:
+
+15
+16
+
+6
+
 a.
 
 la décision ordonnant l’investigation secrète;
@@ -433,6 +448,14 @@ b.
 
 un exposé des motifs accompagné des pièces nécessaires.
 
+Introduite par le ch. 29 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+RS 812.121
+
+Investigation secrète - LF
+
+312.8
+
 2 L’autorité qui autorise l’investigation secrète rend une décision dans les cinq jours
 
 à compter du moment où l’investigation secrète a été ordonnée, en indiquant brièvement les motifs. Elle peut autoriser l’investigation secrète à titre provisoire ou
@@ -440,16 +463,6 @@ sous condition, demander que le dossier soit complété ou exiger d’autres éc
 3 L’autorisation est accordée pour un an au plus. Avant l’échéance de l’autorisation,
 l’autorité qui a ordonné l’investigation fait un rapport sur le déroulement de
 l’investigation secrète et demande si nécessaire une prolongation de l’autorisation.
-13
-
-6
-
-RS 812.121
-
-Investigation secrète - LF
-
-312.8
-
 4 Lorsque l’intervention d’un agent infiltré étranger est ordonnée, l’autorité chargée
 
 de l’autoriser examine si les conditions prévues à l’art. 5 relatives à la désignation
@@ -496,6 +509,13 @@ Constatations fortuites
 
 apprend l’existence d’actes punissables ne figurant pas dans l’autorisation ordonnant
 l’investigation secrète, il en informe la personne de contact.
+
+7
+
+312.8
+
+Procédure pénale fédérale
+
 2 Les informations ainsi recueillies peuvent être utilisées à l’encontre des personnes
 
 mentionnées dans l’autorisation ordonnant l’investigation secrète lorsque le soupçon
@@ -506,13 +526,6 @@ commis par des personnes qui ne figurent pas dans l’autorisation ordonnant
 l’investigation secrète, les informations recueillies peuvent être utilisées pour autant
 qu’une investigation secrète puisse également être ordonnée contre la personne
 soupçonnée.
-
-7
-
-312.8
-
-Procédure pénale fédérale
-
 4 La personne de contact rapporte les faits énumérés aux al. 2 et 3 à l’autorité qui a
 
 ordonné l’investigation secrète; les faits visés à l’al. 3 sont en même temps rapportés
@@ -568,11 +581,16 @@ pas dévoilée non plus durant la procédure judiciaire et ne figure pas au doss
 
 de l’agent infiltré et détermine si celui-ci est intervenu dans la procédure. Pour cela,
 il peut interroger lui-même l’agent infiltré.
+
+8
+
+Investigation secrète - LF
+
+312.8
+
 3 Si l’interrogatoire de l’agent infiltré est nécessaire, l’autorité qui dirige la procédure prend les mesures de protection indispensables pour respecter la promesse de
 discrétion.
 4 Les mesures de protection suivantes peuvent notamment être ordonnées:
-
-8
 
 a.
 
@@ -591,10 +609,6 @@ d.
 l’exclusion de l’accusé, si la confrontation devait constituer une menace
 considérable pour l’agent infiltré.
 
-Investigation secrète - LF
-
-312.8
-
 5 Les mêmes mesures sont prises si nécessaire en faveur de tiers ayant collaboré à
 
 l’investigation secrète.
@@ -608,10 +622,10 @@ Art. 24
 Modification du droit en vigueur
 
 Les textes législatifs ci-après sont modifiés comme suit:
-1. Code pénal14
+1. Code pénal17
 Art. 317bis
 ...
-2. Loi du 3 octobre 1951 sur les stupéfiants15
+2. Loi du 3 octobre 1951 sur les stupéfiants18
 Art. 23, al. 2
 ...
 Art. 25
@@ -627,27 +641,29 @@ sente loi peut être menée à terme selon l’ancien droit.
 3 Tant qu’un canton n’a pas désigné les autorités qui ordonnent et autorisent les
 
 investigations secrètes, les compétences valables pour la surveillance de la correspondance postale et des télécommunications sont applicables par analogie.
+
+17
+18
+
+RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code.
+RS 812.121. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+9
+
+312.8
 Art. 26
+
+Procédure pénale fédérale
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200516
+Date de l’entrée en vigueur: 1er janvier 200519
 
-14
-15
-16
-
-RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code.
-RS 812.121. La modification mentionnée ci-dessous est insérée dans ladite loi.
-ACF du 26 fév. 2004 (RO 2004 1418)
-
-9
-
-312.8
+19
 
 10
 
-Procédure pénale fédérale
+ACF du 26 fév. 2004 (RO 2004 1418)

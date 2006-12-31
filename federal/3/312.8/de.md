@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/177"
 title: "Bundesgesetz vom 20. Juni 2003 über die verdeckte Ermittlung (BVE)"
 short: "BVE"
 lang: "de"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20061201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -48,8 +48,7 @@ der Sachverhalt ermittelt werden kann; und
 
 b.
 
-der Anspruch der Betroffenen auf ein faires Verfahren, insbesondere auf
-eine wirksame Verteidigung, gewahrt wird.
+der Anspruch der Betroffenen auf ein faires Verfahren, insbesondere auf eine wirksame Verteidigung, gewahrt wird.
 
 Art. 4
 
@@ -64,7 +63,7 @@ seien begangen worden oder sollen voraussichtlich begangen werden und
 
 b.
 
-andere Untersuchungshandlungen erfolgslos geblieben sind, oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+andere Untersuchungshandlungen erfolglos geblieben sind, oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
 
 AS 2004 1409
 1
@@ -220,25 +219,21 @@ Genehmigungsverfahren
 1 Die begründete Ernennungsverfügung und die für die Genehmigung wesentlichen
 
 Akten müssen folgenden Behörden unterbreitet werden:
-a.
-
-von Behörden des Bundes: der Präsidentin oder dem Präsidenten der Anklagekammer des Bundesgerichts;
-
+a.13 von zivilen Behörden des Bundes: der Präsidentin oder dem Präsidenten der
+Beschwerdekammer des Bundesstrafgerichts;
+abis.14 von den militärischen Untersuchungsrichterinnen oder Untersuchungsrichtern: der Präsidentin oder dem Präsidenten des Militärkassationsgerichts;
 b.
+
+13
+14
 
 von den kantonalen Behörden: der vom Kanton bezeichneten richterlichen
 Genehmigungsbehörde.
 
-2 Die
-
-Genehmigungsbehörde entscheidet mit kurzer Begründung. Sie kann die
-Ernennung zur Ermittlerin oder zum Ermittler vorläufig oder unter Auflagen
-genehmigen, eine Ergänzung der Akten oder weitere Abklärungen verlangen.
-
-3 Die
-
-Genehmigung wird für höchstens ein Jahr erteilt. Das Polizeikommando
-berichtet vor Ablauf der bewilligten Dauer über den Verlauf der verdeckten Ermittlung und stellt wenn nötig einen Verlängerungsantrag.
+Fassung gemäss Anhang Ziff. 29 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 29 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 3
 
@@ -246,6 +241,15 @@ berichtet vor Ablauf der bewilligten Dauer über den Verlauf der verdeckten Ermi
 
 Bundesstrafprozess
 
+2 Die
+
+Genehmigungsbehörde entscheidet mit kurzer Begründung. Sie kann die
+Ernennung zur Ermittlerin oder zum Ermittler vorläufig oder unter Auflagen genehmigen, eine Ergänzung der Akten oder weitere Abklärungen verlangen.
+
+3 Die Genehmigung wird für höchstens ein Jahr erteilt. Das Polizeikommando be-
+
+richtet vor Ablauf der bewilligten Dauer über den Verlauf der verdeckten Ermittlung
+und stellt wenn nötig einen Verlängerungsantrag.
 Art. 9
 
 Rechte und Pflichten
@@ -293,13 +297,15 @@ Strafverfahren über die Führungsperson.
 2 Die Führungsperson hat die Weisungsbefugnisse einer dienstlichen Vorgesetzten
 
 und erfüllt insbesondere folgende Aufgaben:
-
 4
+
+Verdeckte Ermittlung - BG
+
+312.8
 
 a.
 
-sie instruiert die Ermittlerin oder den Ermittler genau über Auftrag und
-Befugnisse sowie über den Umgang mit der Legende;
+sie instruiert die Ermittlerin oder den Ermittler genau über Auftrag und Befugnisse sowie über den Umgang mit der Legende;
 
 b.
 
@@ -310,10 +316,6 @@ c.
 
 sie hält allfällige mündliche Berichte schriftlich fest und führt das Dossier
 gemäss Artikel 9 Absatz 2;
-
-Verdeckte Ermittlung - BG
-
-312.8
 
 d.
 
@@ -361,11 +363,21 @@ nicht erfüllt.
 achten, dass weder die Ermittlerin oder der Ermittler noch in die Ermittlung einbezogene Drittpersonen einer abwendbaren Gefahr ausgesetzt werden.
 3 Sobald die Legende nicht mehr notwendig ist, stellt das Polizeikommando die sie
 
-stützenden Ausweisschriften13 sicher.
+stützenden Ausweisschriften15 sicher.
 4 Wird eine Ermittlerin oder ein Ermittler von den Aufgaben entbunden, so sorgt das
 
 Polizeikommando, wenn nötig, für eine geeignete Nachbetreuung. Dies gilt auch für
 Drittpersonen, die in die Ermittlung einbezogen waren.
+
+15
+
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10)
+
+5
+
+312.8
+
+Bundesstrafprozess
 
 2. Abschnitt: Einsatz in Strafverfahren
 Art. 14
@@ -374,27 +386,15 @@ Anordnende Behörden
 
 Den Einsatz von Ermittlerinnen oder Ermittlern in einem Strafverfahren können
 anordnen:
-
-13
-
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10)
-
-5
-
-312.8
-
-Bundesstrafprozess
-
 a.
 
 die Bundesanwältin oder der Bundesanwalt und die eidgenössischen Untersuchungsrichterinnen oder Untersuchungsrichter;
 
+abis.16 die militärischen Untersuchungsrichterinnen oder Untersuchungsrichter;
 b.
-
-die zuständigen kantonalen Strafuntersuchungsbehörden.
-
 Art. 15
 
+die zuständigen kantonalen Strafuntersuchungsbehörden.
 Einsatzmöglichkeit
 
 In einem Strafverfahren können ausser den verdeckten Ermittlerinnen und Ermittlern
@@ -406,7 +406,7 @@ Art. 16
 
 Straflosigkeit von Betäubungsmitteldelikten
 
-Ermittlerinnen und Ermittler, die nach diesem Gesetz handeln, sind nach den Artikeln 19 sowie 20–22 des Betäubungsmittelgesetzes vom 3. Oktober 195114 nicht
+Ermittlerinnen und Ermittler, die nach diesem Gesetz handeln, sind nach den Artikeln 19 sowie 20–22 des Betäubungsmittelgesetzes vom 3. Oktober 195117 nicht
 strafbar.
 Art. 17
 
@@ -431,6 +431,19 @@ b. die Begründung und die für die Genehmigung wesentlichen Verfahrensakten.
 2 Die Genehmigungsbehörde entscheidet mit kurzer Begründung innert fünf Tagen
 
 seit der Anordnung. Sie kann die Genehmigung vorläufig oder unter Auflagen erteilen oder eine Ergänzung der Akten oder weitere Abklärungen verlangen.
+16
+17
+
+6
+
+Eingefügt durch Anhang Ziff. 29 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 812.121
+
+Verdeckte Ermittlung - BG
+
+312.8
+
 3 Die Genehmigung wird für höchstens ein Jahr erteilt. Die anordnende Behörde
 
 berichtet vor Ablauf der bewilligten Dauer über den Verlauf der verdeckten Ermittlung und stellt wenn nötig einen Verlängerungsantrag.
@@ -438,17 +451,6 @@ berichtet vor Ablauf der bewilligten Dauer über den Verlauf der verdeckten Ermi
 
 die Genehmigungsbehörde auch, ob die Voraussetzungen für die Ernennung nach
 Artikel 5 erfüllt sind.
-
-14
-
-6
-
-SR 812.121
-
-Verdeckte Ermittlung - BG
-
-312.8
-
 5 Wird der Einsatz nicht genehmigt oder wurde keine Genehmigung eingeholt, so
 
 muss die anordnende Behörde den Einsatz beenden und die betreffenden Aufzeichnungen sofort aus den Verfahrensakten aussondern. Durch die verdeckte Ermittlung
@@ -499,21 +501,21 @@ gegen die auch eine verdeckte Ermittlung angeordnet werden könnte.
 
 taten von Personen, die in der Anordnung nicht genannt sind, so dürfen die Erkenntnisse verwendet werden, wenn gegen die verdächtigen Personen auch eine verdeckte
 Ermittlung angeordnet werden könnte.
+
+7
+
+312.8
+
+Bundesstrafprozess
+
 4 Die Führungsperson zeigt Erkenntnisse nach den Absätzen 2 und 3 der anordnen-
 
 den Behörde an, die Erkenntnisse nach Absatz 3 unter gleichzeitiger Information der
 Genehmigungsbehörde.
 5 Die Anzeige kann mit dem Antrag verbunden werden, vorerst auf erkennbare
 
-Ermittlungshandlungen zu verzichten, um nicht eine Gefahr für die verdeckte
-Ermittlung zu schaffen.
-
-7
-
-312.8
+Ermittlungshandlungen zu verzichten, um nicht eine Gefahr für die verdeckte Ermittlung zu schaffen.
 Art. 22
-
-Bundesstrafprozess
 
 Mitteilung
 
@@ -527,8 +529,7 @@ gungsbehörde die Mitteilung länger aufschieben oder von ihr absehen, wenn die
 Erkenntnisse nicht zu Beweiszwecken verwendet werden und:
 a.
 
-für die Ermittlerin oder den Ermittler schwere Nachteile zu befürchten
-wären;
+für die Ermittlerin oder den Ermittler schwere Nachteile zu befürchten wären;
 
 b.
 
@@ -553,7 +554,7 @@ Schutzmassnahmen
 1 Die Identität der Ermittlerinnen oder Ermittler, denen nach Artikel 17 Absatz 2
 
 Schutzmassnahmen zugesichert wurden, wird auch nach Abschluss ihres Einsatzes
-geheimgehalten. In diesem Fall werden ihre Personalien im Verfahren nicht preisgegeben und nicht in die Verfahrensakten aufgenommen.
+geheim gehalten. In diesem Fall werden ihre Personalien im Verfahren nicht preisgegeben und nicht in die Verfahrensakten aufgenommen.
 2 Die zuständige Richterin oder der zuständige Richter verlangt wenn nötig Angaben
 
 über die Identität der Ermittlerin oder des Ermittlers und stellt fest, ob sie oder er im
@@ -564,6 +565,8 @@ Ermittler selber einvernehmen.
 verfahrensleitende Behörde in Würdigung der Vertraulichkeitszusage die notwendigen Schutzmassnahmen.
 4 Als Schutzmassnahmen können namentlich angeordnet werden:
 
+8
+
 a.
 
 die Veränderung von Aussehen und Stimme der Ermittlerin oder des Ermittlers;
@@ -571,6 +574,10 @@ die Veränderung von Aussehen und Stimme der Ermittlerin oder des Ermittlers;
 b.
 
 die räumlich getrennte Einvernahme;
+
+Verdeckte Ermittlung - BG
+
+312.8
 
 c.
 
@@ -583,11 +590,6 @@ der Ausschluss der beschuldigten Personen, wenn durch eine Gegenüberstellung ei
 5 Für Drittpersonen, die an der verdeckten Ermittlung mitgewirkt haben, werden
 
 wenn nötig die gleichen Schutzmassnahmen getroffen.
-8
-
-Verdeckte Ermittlung - BG
-
-312.8
 
 3. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -595,10 +597,10 @@ Art. 24
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-1. Strafgesetzbuch15
+1. Strafgesetzbuch18
 Art. 317bis
 ...
-2. Betäubungsmittelgesetz vom 3. Oktober 195116
+2. Betäubungsmittelgesetz vom 3. Oktober 195119
 Art. 23 Abs. 2
 ...
 Art. 25
@@ -615,27 +617,29 @@ angewendeten Verfahrensrecht abgeschlossen werden.
 3 Solange ein Kanton die Behörden noch nicht bezeichnet hat, welche die verdeckte
 
 Ermittlung anordnen und genehmigen, gelten die Zuständigkeiten für die Überwachung des Post- und Fernmeldeverkehrs sinngemäss.
+
+18
+19
+
+SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 812.121. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+9
+
+312.8
 Art. 26
+
+Bundesstrafprozess
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200517
+Datum des Inkrafttretens: 1. Januar 200520
 
-15
-16
-17
-
-SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 812.121. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-BRB vom 26. Febr. 2004 (AS 2004 1418)
-
-9
-
-312.8
+20
 
 10
 
-Bundesstrafprozess
+BRB vom 26. Febr. 2004 (AS 2004 1418)
