@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20060529-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ e i suoi Stati membri nonché gli Stati membri dell’Associazione europea
 di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 23 maggio 2006)
+del 22 maggio 2002 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 4 e 25 capoverso 1 della legge federale del
@@ -146,7 +146,7 @@ Art. 4
 Permesso per dimoranti temporanei CE/AELS, permesso di dimora
 CE/AELS e permesso per frontalieri CE/AELS
 (art. 6, 7, 12, 13, 20, 24, 28 e 32 allegato I dell’Accordo sulla libera circolazione delle persone
-e art. 6, 7, 11, 12, 19, 23, 27 e 31 Allegato K - Appendice 1 della Convenzione AELS)
+e art. 6, 7, 11, 12, 19, 23, 27 e 31 Allegato K Appendice 1 della Convenzione AELS)
 
 1 Ai cittadini della CE e dell’AELS è rilasciato, giusta le disposizioni dell’Accordo
 sulla libera circolazione delle persone o della Convenzione AELS, un permesso per
@@ -171,13 +171,6 @@ Ai cittadini della CE e dell’AELS e ai loro familiari è rilasciato un permess
 domicilio CE/AELS illimitato giusta l’articolo 6 LDDS e l’articolo 11 della relativa
 ordinanza d’esecuzione del 1° marzo 194918 (ODDS), nonché giusta gli accordi di
 domicilio conclusi dalla Svizzera.
-Art. 6
-
-Documenti di legittimazione
-
-1 Ai cittadini della CE e dell’AELS e ai loro familiari, nonché ai prestatori di servizi
-
-giusta l’articolo 2 capoverso 3 titolari di un permesso giusta l’Accordo sulla libera
 
 14
 
@@ -199,9 +192,15 @@ RS 142.201
 3
 
 142.203
+Art. 6
 
 Cittadinanza. Domicilio. Dimora
 
+Documenti di legittimazione
+
+1 Ai cittadini della CE e dell’AELS e ai loro familiari, nonché ai prestatori di servizi
+
+giusta l’articolo 2 capoverso 3 titolari di un permesso giusta l’Accordo sulla libera
 circolazione delle persone o la Convenzione AELS è rilasciato un libretto per stranieri.
 2 Il libretto per stranieri quale prova del permesso di domicilio CE/AELS è rilasciato
 
@@ -227,7 +226,7 @@ Art. 8
 Assicurazione del permesso di dimora
 (art. 1 par. 1 e art. 27 par. 2 allegato I dell’Accordo sulla libera circolazione delle persone in
 combinazione con l’art. 10 par. 2 dell’Accordo sulla libera circolazione delle persone e art. 1
-cpv. 1 e 26. cpv. 2 Allegato K - Appendice 1 in combinazione. con l’art. 10 cpv. 2 Allegato K
+cpv. 1 e 26. cpv. 2 Allegato K Appendice 1 in combinazione. con l’art. 10 cpv. 2 Allegato K
 della Convenzione AELS)
 
 Per l’entrata in vista di esercitare un’attività lucrativa che necessita un permesso di
@@ -236,13 +235,12 @@ Art. 9
 
 Procedura di notificazione e di permesso
 (art. 2 par. 4 allegato I dell’Accordo sulla libera circolazione delle persone e art. 2 cpv. 4
-Allegato K - Appendice 1 della Convenzione AELS)
+Allegato K Appendice 1 della Convenzione AELS)
 
 1 Per la procedura di notificazione e di permesso vigono gli obblighi e i termini pre-
 
 visti negli articoli 2 e 3 LDDS, negli articoli 1 e 2 ODDS22, nell’articolo 6 della
 legge federale dell’8 ottobre 199923 sui lavoratori distaccati in Svizzera nonché
-
 19
 20
 21
@@ -316,7 +314,7 @@ RS 823.201
 Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° giu. 2004
 (RU 2004 1569).
 RS 142.513
-Nuovo testo giusta il n. 2 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+Nuovo testo giusta il n. 2 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
 d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
@@ -343,8 +341,7 @@ AELS sono eccettuati dai contingenti massimi.
 3 I contingenti massimi non si applicano ai cittadini della CE e dell’AELS che svol-
 
 gono un’attività lucrativa in qualità di dottorandi o postdottorandi presso università,
-scuole universitarie o scuole universitarie professionali svizzere anche quando
-cambiano posto o professione.30
+scuole universitarie o scuole universitarie professionali svizzere anche quando cambiano posto o professione.30
 4I
 
 contingenti massimi secondo l’articolo 10 dell’Allegato K alla Convenzione
@@ -365,8 +362,7 @@ della Convenzione AELS)
 
 Le persone che forniscono un servizio transfrontaliero nel contesto di un accordo di
 prestazione di servizi tra la Svizzera e la CE35 o l’AELS non necessitano di un permesso per dimoranti temporanei per i soggiorni fino a 90 giorni lavorativi per anno
-civile. Se il servizio supera i 90 giorni lavorativi, è rilasciato un permesso per dimoranti temporanei CE/AELS o un permesso di dimora CE/AELS per la durata del
-servizio.
+civile. Se il servizio supera i 90 giorni lavorativi, è rilasciato un permesso per dimoranti temporanei CE/AELS o un permesso di dimora CE/AELS per la durata del servizio.
 
 29
 30
@@ -417,7 +413,8 @@ lavorative nonché le condizioni in materia di qualifiche giusta l’articolo 8 
 Art. 15
 
 Prestazioni di servizi di oltre 90 giorni lavorativi
-(art. 20 allegato I dell’Accordo sulla libera circolazione delle persone e art. 19 Allegato K Appendice 1 della Convenzione AELS)
+(art. 20 allegato I dell’Accordo sulla libera circolazione delle persone e art. 19 Allegato K
+Appendice 1 della Convenzione AELS)
 
 1 In assenza di un accordo sulla prestazione di servizi e se la durata del servizio
 
@@ -472,13 +469,15 @@ l’invalidità.
 Art. 17
 
 Rinnovo del permesso di dimora CE/AELS
-(art. 24 allegato I dell’Accordo sulla libera circolazione delle persone e art. 23 Allegato K Appendice 1 della Convenzione AELS)
+(art. 24 allegato I dell’Accordo sulla libera circolazione delle persone e art. 23 Allegato K
+Appendice 1 della Convenzione AELS)
 
 Già dopo i primi due anni, le autorità competenti possono, se lo ritengono necessario, esigere il rinnovo del permesso di dimora CE/AELS per i soggiorni senza attività lucrativa.
 Art. 18
 
 Soggiorni dedicati alla ricerca di un impiego
-(art. 2 allegato I dell’Accordo sulla libera circolazione delle persone e art. 2 Allegato K Appendice 1 della Convenzione AELS)
+(art. 2 allegato I dell’Accordo sulla libera circolazione delle persone e art. 2 Allegato K
+Appendice 1 della Convenzione AELS)
 
 1 Per la ricerca di un impiego, i cittadini della CE e dell’AELS non necessitano di un
 
@@ -494,8 +493,8 @@ impiego.
 Art. 19
 
 Destinatari di servizi
-(art. 23 allegato I dell’Accordo sulla libera circolazione e art. 22 Allegato K - Appendice 1
-della Convenzione AELS)
+(art. 23 allegato I dell’Accordo sulla libera circolazione e art. 22 Allegato K
+Appendice 1 della Convenzione AELS)
 
 1 Se il soggiorno non supera tre mesi, i cittadini della CE e dell’AELS che entrano in
 
@@ -539,7 +538,8 @@ b.
 i figli minori di 21 anni o a carico.
 
 Sezione 8: Diritto di rimanere in Svizzera
-(art. 4 allegato I dell’Accordo sulla libera circolazione delle persone e art. 4 Allegato K Appendice 1 della Convenzione AELS)
+(art. 4 allegato I dell’Accordo sulla libera circolazione delle persone e art. 4 Allegato K
+Appendice 1 della Convenzione AELS)
 
 Art. 22
 Ai cittadini della CE e dell’AELS o ai loro familiari che possono prevalersi di un
@@ -551,7 +551,7 @@ Art. 23
 
 Cessazione delle condizioni per il diritto di soggiorno
 (art. 6 par. 6 allegato I dell’Accordo sulla libera circolazione delle persone e art. 6 cpv. 6
-Allegato K - Appendice 1 della Convenzione AELS)
+Allegato K Appendice 1 della Convenzione AELS)
 
 1 I permessi per dimoranti temporanei CE/AELS, i permessi di dimora CE/AELS e i
 
@@ -562,7 +562,8 @@ non sono più adempite le condizioni per il loro rilascio.
 Art. 24
 
 Ordine di espulsione o rinvio
-(art. 5 allegato I dell’Accordo sulla libera circolazione delle persone e art. 5 Allegato K Appendice 1 della Convenzione AELS)
+(art. 5 allegato I dell’Accordo sulla libera circolazione delle persone e art. 5 Allegato K
+Appendice 1 della Convenzione AELS)
 
 Le misure di allontanamento o di respingimento disposte dalle competenti autorità
 federali o cantonali giusta gli articoli 9–13 LDDS valgono per tutto il territorio della
@@ -581,7 +582,8 @@ Art. 25
 Cittadinanza. Domicilio. Dimora
 
 Competenza in caso di cambiamento di Cantone
-(art. 5 allegato I dell’Accordo sulla libera circolazione delle persone e art. 5 Allegato K Appendice 1 della Convenzione AELS)
+(art. 5 allegato I dell’Accordo sulla libera circolazione delle persone e art. 5 Allegato K
+Appendice 1 della Convenzione AELS)
 
 Dopo il cambiamento di Cantone, il nuovo Cantone è competente in materia di
 misure di allontanamento o di respingimento.
@@ -614,8 +616,7 @@ Competenza dell’UFM
 L’UFM è competente per:
 a.
 
-i casi giusta l’articolo 12 capoverso 1 non computati sui contingenti
-massimi;
+i casi giusta l’articolo 12 capoverso 1 non computati sui contingenti massimi;
 
 b.
 
@@ -643,16 +644,12 @@ Introduzione della libera circolazione delle persone
 
 142.203
 
-Sezione 11: Rimedi giuridici
+Sezione 11:47 ...
 Art. 31
-1 La procedura delle autorità federali è retta dalla legge federale del 20 dicembre
-196847 sulla procedura amministrativa e dalla legge federale del 16 dicembre 194348
-sull’organizzazione giudiziaria.
-2 La procedura delle autorità cantonali è retta dal diritto cantonale.
 
 Sezione 12: Sanzioni amministrative
 Art. 32
-Le sanzioni amministrative sono rette dall’articolo 55 OLS49.
+Le sanzioni amministrative sono rette dall’articolo 55 OLS48.
 
 Sezione 13: Esecuzione
 Art. 33
@@ -660,22 +657,29 @@ L’UFM sorveglia l’esecuzione della presente ordinanza.
 
 Sezione 14: Abrogazione del diritto previgente
 Art. 34
-L’ordinanza del 23 maggio 200150 sull’introduzione della libera circolazione delle
+L’ordinanza del 23 maggio 200149 sull’introduzione della libera circolazione delle
 persone è abrogata.
 
 Sezione 15: Modifica del diritto vigente
 Art. 35
 Le seguenti ordinanze sono modificate come segue:
+1. Ordinanza del 19 gennaio 196550 concernente l’assicurazione d’un permesso di
+dimora per l’assunzione d’impiego
+Art. 1 cpv. 2 e 3
+...
 
 47
+
 48
 49
 50
 
-RS 172.021
-RS 173.110
+Abrogata dal n. II 3 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
 RS 823.21
 [RU 2002 1729]
+RS 142.261. La modifica menzionata è stata inserita nella detta ordinanza.
 
 11
 
@@ -683,41 +687,20 @@ RS 823.21
 
 Cittadinanza. Domicilio. Dimora
 
-1. Ordinanza del 19 gennaio 196551 concernente l’assicurazione d’un permesso
-di dimora per l’assunzione d’impiego
-Art. 1 cpv. 2 e 3
-...
-2. Ordinanza d’esecuzione del 1° marzo 194952 della legge federale concernente
-la dimora e il domicilio degli stranieri
+2. Ordinanza d’esecuzione del 1° marzo 194951 della legge federale concernente la
+dimora e il domicilio degli stranieri
 Art. 2 cpv. 6, secondo periodo
 ...
-3. Ordinanza del 23 novembre 199453 sul Registro centrale degli stranieri
+3. Ordinanza del 23 novembre 199452 sul Registro centrale degli stranieri
 Art. 2 cpv. 1 lett. a
 ...
 Art. 4 cpv. 1 lett. e
 ...
-4. Ordinanza del 31 agosto 198354 sull’assicurazione contro la disoccupazione
+4. Ordinanza del 31 agosto 198353 sull’assicurazione contro la disoccupazione
 Art. 20a
 ...
 Art. 119 cpv. 1 lett. f
 ...
-
-51
-52
-53
-54
-
-12
-
-RS 142.261. La modifica menzionata è stata inserita nella detta ordinanza.
-RS 142.201. La modifica menzionata è stata inserita nella detta ordinanza.
-[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2003 1380 art. 18 n. 1, 2004 1569 n. II
-3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23].
-RS 837.02. Le modifiche menzionate sono state inserite nella detta ordinanza.
-
-Introduzione della libera circolazione delle persone
-
-142.203
 
 Sezione 16: Disposizioni transitorie
 Art. 36
@@ -738,18 +721,33 @@ Procedure
 
 Per le procedure pendenti al momento dell’entrata in vigore della presente ordinanza
 è applicabile il nuovo diritto.
+
+51
+52
+53
+
+12
+
+RS 142.201. La modifica menzionata è stata inserita nella detta ordinanza.
+[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2003 1380 art. 18 n. 1, 2004 1569
+n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23].
+RS 837.02. Le modifiche menzionate sono state inserite nella detta ordinanza.
+
+Introduzione della libera circolazione delle persone
+
 Art. 38
+
+142.203
 
 Disciplinamento transitorio
 (art. 10 dell’Accordo sulla libera circolazione delle persone e art. 26–33 Allegato I
 dell’Accordo sulla libera circolazione delle persone nonché art. 10 Allegato K della
-Convenzione AELS e art. 25–32 Allegato K - Appendice 1 della Convenzione AELS)
+Convenzione AELS e art. 25–32 Allegato K Appendice 1 della Convenzione AELS)
 
-1 ...55
-2 Le norme previste dall’Accordo sulla libera circolazione delle persone e dalla
+1 ...54
+2 Le norme previste dall’Accordo sulla libera circolazione delle persone e dalla Con-
 
-Convenzione AELS relative ai contingenti massimi, alle prescrizioni speciali per i
-lavoratori indipendenti (periodo di preparazione e mobilità professionale), alle zone
+venzione AELS relative ai contingenti massimi, alle prescrizioni speciali per i lavoratori indipendenti (periodo di preparazione e mobilità professionale), alle zone
 frontaliere, al rinnovo e alla trasformazione dei permessi nonché al diritto al ritorno
 si applicano solo durante i primi cinque anni dopo l’entrata in vigore della presente
 ordinanza.
@@ -758,14 +756,14 @@ ordinanza.
 norme previste nel Protocollo del 26 ottobre 2004 relativo all’estensione
 dell’Accordo sulla libera circolazione delle persone ai nuovi Stati membri della CE e
 relative alla priorità dei lavoratori indigeni, ai controlli delle condizioni salariali e
-lavorative e ai contingenti progressivi si applicano fino al 30 aprile 2011.56
+lavorative e ai contingenti progressivi si applicano fino al 30 aprile 2011.55
 
 Sezione 17: Entrata in vigore
 Art. 39
 La presente ordinanza entra in vigore il 1° giugno 2002.
 
+54
 55
-56
 
 Abrogato dal n. I dell’O del 18 feb. 2004, con effetto dal 1° giu. 2004 (RU 2004 1569).
 Introdotto dal n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 923).

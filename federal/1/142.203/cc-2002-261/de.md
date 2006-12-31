@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20060529-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft und deren Mitgliedstaaten sowie unter
 den Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 23. Mai 2006)
+vom 22. Mai 2002 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes vom
@@ -133,8 +133,9 @@ Einführung des freien Personenverkehrs
 3 Für Angehörige von Estland, Lettland, Litauen, Polen, Slowenien, Ungarn, der
 
 Slowakei und der Tschechischen Republik (neue EG-Mitgliedstaaten)14, die unter
-die Regelung von Artikel 4 Absatz 1 Buchstaben e–g BVO fallen, gelten die Bestimmungen über die Höchstzahlen, den Vorrang der inländischen Arbeitskräfte und
-die Kontrolle der Lohn- und Arbeitsbedingungen des Protokolls zum Freizügigkeitsabkommen nicht.15
+die Regelung von Artikel 4 Absatz 1 Buchstaben e–g BVO fallen, gelten die
+Bestimmungen über die Höchstzahlen, den Vorrang der inländischen Arbeitskräfte
+und die Kontrolle der Lohn- und Arbeitsbedingungen des Protokolls zum Freizügigkeitsabkommen nicht.15
 
 2. Abschnitt: Bewilligungsarten und Ausweis
 Art. 4
@@ -142,7 +143,7 @@ Art. 4
 Kurzaufenthaltsbewilligung EG/EFTA, Aufenthaltsbewilligung
 EG/EFTA und Grenzgängerbewilligung EG/EFTA
 (Art. 6, 7, 12, 13, 20, 24, 28 und 32 Anhang I Freizügigkeitsabkommen und Art. 6, 7, 11, 12,
-19, 23, 27 und 31 Anhang K - Anlage 1 EFTA-Übereinkommen)
+19, 23, 27 und 31 Anhang K Anlage 1 EFTA-Übereinkommen)
 
 1 EG- und EFTA-Angehörigen wird nach den Bestimmungen des Freizügigkeits-
 
@@ -234,7 +235,7 @@ eine Zusicherung nach den Bestimmungen der Verordnung vom 19. Januar 196521
 Art. 9
 
 Melde- und Bewilligungsverfahren
-(Art. 2 Abs. 4 Anhang I Freizügigkeitsabkommen und Art. 2 Abs. 4 Anhang K - Anlage 1
+(Art. 2 Abs. 4 Anhang I Freizügigkeitsabkommen und Art. 2 Abs. 4 Anhang K Anlage 1
 EFTA-Übereinkommen)
 
 1 Für das Melde- und Bewilligungsverfahren gelten die Verpflichtungen und Fristen,
@@ -412,7 +413,7 @@ Artikel 8 Absatz 3 BVO37 eingehalten werden.
 Art. 15
 
 Dienstleistungen über 90 Arbeitstagen
-(Art. 20 Anhang I Freizügigkeitsabkommen und Art. 19 Anhang K - Anlage 1
+(Art. 20 Anhang I Freizügigkeitsabkommen und Art. 19 Anhang K Anlage 1
 EFTA-Übereinkommen)
 
 1 Besteht kein Dienstleistungsabkommen und übersteigt die Dauer der Dienstleis-
@@ -430,7 +431,8 @@ Finanzielle Mittel
 
 1 Die finanziellen Mittel von EG- und EFTA-Angehörigen sowie ihren Familienangehörigen sind ausreichend, wenn sie die Fürsorgeleistungen übersteigen, die
 einem schweizerischen Antragsteller oder einer schweizerischen Antragstellerin und
-allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)41 gewährt werden.
+allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der
+Sozialhilfe (SKOS-Richtlinien)41 gewährt werden.
 36
 37
 38
@@ -464,7 +466,7 @@ Alters-, Hinterlassenen- und Invalidenversicherung berechtigt.
 Art. 17
 
 Erneuerung der Aufenthaltsbewilligung EG/EFTA
-(Art. 24 Anhang I Freizügigkeitsabkommen und Art. 23 Anhang K - Anlage 1
+(Art. 24 Anhang I Freizügigkeitsabkommen und Art. 23 Anhang K Anlage 1
 EFTA-Übereinkommen)
 
 Die zuständigen Behörden können bei Aufenthalten ohne Erwerbstätigkeit schon
@@ -473,7 +475,7 @@ EFTA verlangen, sofern sie dies für erforderlich erachten.
 Art. 18
 
 Aufenthalte zur Stellensuche
-(Art. 2 Anhang I Freizügigkeitsabkommen und Art. 2 Anhang K - Anlage 1
+(Art. 2 Anhang I Freizügigkeitsabkommen und Art. 2 Anhang K Anlage 1
 EFTA-Übereinkommen)
 
 1 EG- und EFTA-Angehörige benötigen zur Stellensuche bis zu einem Aufenthalt
@@ -488,7 +490,7 @@ Beschäftigung besteht.
 Art. 19
 
 Dienstleistungsempfängerinnen und Dienstleistungsempfänger
-(Art. 23 Anhang I Freizügigkeitsabkommen und Art. 22 Anhang K - Anlage 1
+(Art. 23 Anhang I Freizügigkeitsabkommen und Art. 22 Anhang K Anlage 1
 EFTA-Übereinkommen)
 
 1 EG-
@@ -556,7 +558,7 @@ Aufenthaltsbewilligungen EG/EFTA und Grenzgängerbewilligungen EG/EFTA können w
 Art. 24
 
 Anordnung der Entfernungs- und Fernhaltemassnahmen
-(Art. 5 Anhang I Freizügigkeitsabkommen und Art. 5 Anhang K - Anlage 1
+(Art. 5 Anhang I Freizügigkeitsabkommen und Art. 5 Anhang K Anlage 1
 EFTA-Übereinkommen)
 
 Die von den zuständigen Behörden des Bundes oder der Kantone jeweils verfügten
@@ -576,7 +578,7 @@ Art. 25
 Bürgerrecht. Niederlassung. Aufenthalt
 
 Zuständigkeit nach einem Kantonswechsel
-(Art. 5 Anhang I Freizügigkeitsabkommen und Art. 5 Anhang K - Anlage 1
+(Art. 5 Anhang I Freizügigkeitsabkommen und Art. 5 Anhang K Anlage 1
 EFTA-Übereinkommen)
 
 Für Fernhalte- und Entfernungsmassnahmen ist nach einem Kantonswechsel der
@@ -638,17 +640,12 @@ Einführung des freien Personenverkehrs
 
 142.203
 
-11. Abschnitt: Rechtsschutz
+11. Abschnitt:47 ...
 Art. 31
-1 Das Verfahren der Bundesbehörden richtet sich nach dem Verwaltungsverfah-
-
-rensgesetz vom 20. Dezember 196847 und dem Bundesrechtspflegegesetz vom
-16. Dezember 194348.
-2 Das Verfahren der kantonalen Behörden richtet sich nach kantonalem Recht.
 
 12. Abschnitt: Administrative Sanktionen
 Art. 32
-Die administrativen Sanktionen richten sich nach Artikel 55 BVO49.
+Die administrativen Sanktionen richten sich nach Artikel 55 BVO48.
 
 13. Abschnitt: Vollzug
 Art. 33
@@ -656,21 +653,26 @@ Das BFM beaufsichtigt den Vollzug dieser Verordnung.
 
 14. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
-Die Verordnung vom 23. Mai 200150 über die Einführung des freien Personenverkehrs wird aufgehoben.
+Die Verordnung vom 23. Mai 200149 über die Einführung des freien Personenverkehrs wird aufgehoben.
 
 15. Abschnitt: Änderung bisherigen Rechts
 Art. 35
 Die nachstehenden Erlasse werden wie folgt geändert:
+1. Verordnung vom 19. Januar 196550 über die Zusicherung
+der Aufenthaltsbewilligung zum Stellenantritt
+Art. 1 Abs. 2 und 3
+...
 
 47
 48
 49
 50
 
-SR 172.021
-SR 173.110
+Aufgehoben durch Ziff. II 3 der V über die Anpassung von Bundesratsverordnungen an
+die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
 SR 823.21
 [AS 2002 1729]
+SR 142.261. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 11
 
@@ -678,20 +680,16 @@ SR 823.21
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-1. Verordnung vom 19. Januar 196551 über die Zusicherung
-der Aufenthaltsbewilligung zum Stellenantritt
-Art. 1 Abs. 2 und 3
-...
-2. Die Vollziehungsverordnung vom 1. März 194952 zum Bundesgesetz
+2. Die Vollziehungsverordnung vom 1. März 194951 zum Bundesgesetz
 über Aufenthalt und Niederlassung der Ausländer
 Art. 2 Abs. 6 zweiter Satz
 ...
-3. Verordnung vom 23. November 199453 über das Zentrale Ausländerregister
+3. Verordnung vom 23. November 199452 über das Zentrale Ausländerregister
 Art. 2 Abs. 1 Bst. a
 ...
 Art. 4 Abs. 1 Bst. e
 ...
-4. Arbeitslosenversicherungsverordnung vom 31. August 198354
+4. Arbeitslosenversicherungsverordnung vom 31. August 198353
 Art. 20a
 ...
 Art. 119 Abs. 1 Bst. f
@@ -706,23 +704,6 @@ Bewilligungen nach bisherigem Recht
 1 Die nach bisherigem Recht ausgestellten Bewilligungen bleiben bis zum Ablauf-
 
 datum gültig.
-51
-52
-53
-54
-
-12
-
-SR 142.261. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 142.201. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-[AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2003 1380 Art. 18 Ziff. 1,
-2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945 Art. 23]
-SR 837.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Einführung des freien Personenverkehrs
-
-142.203
-
 2 Die Rechte und Pflichten der betroffenen Personen richten sich nach dem Frei-
 
 zügigkeitsabkommen oder dem EFTA-Übereinkommen.
@@ -732,14 +713,30 @@ Verfahren
 
 Für Verfahren, die bei Inkrafttreten dieser Verordnung hängig sind, gilt das neue
 Recht.
+
+51
+52
+53
+
+12
+
+SR 142.201. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2003 1380 Art. 18 Ziff. 1,
+2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945 Art. 23]
+SR 837.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+Einführung des freien Personenverkehrs
+
 Art. 38
+
+142.203
 
 Übergangsregelung
 (Art. 10 Freizügigkeitsabkommen und Art. 26–33 Anhang I Freizügigkeitsabkommen
-sowie Art. 10 Anhang K EFTA-Übereinkommen und Art. 25–32 Anhang K - Anlage 1
+sowie Art. 10 Anhang K EFTA-Übereinkommen und Art. 25–32 Anhang K Anlage 1
 EFTA-Übereinkommen)
 
-1 ...55
+1 ...54
 2 Die
 
 im Freizügigkeitsabkommen und im EFTA-Übereinkommen vorgesehenen
@@ -749,16 +746,17 @@ während der ersten fünf Jahre ab Inkrafttreten dieser Verordnung.
 
 3 Die im Protokoll vom 26. Oktober 2004 über die Ausdehnung des Freizügigkeits-
 
-abkommens auf die neuen EG-Mitgliedstaaten vorgesehenen Regelungen im Zusammenhang mit dem Vorrang der inländischen Arbeitskräfte, der Kontrolle der
+abkommens auf die neuen EG-Mitgliedstaaten vorgesehenen Regelungen im
+Zusammenhang mit dem Vorrang der inländischen Arbeitskräfte, der Kontrolle der
 Lohn- und Arbeitsbedingungen und den aufsteigenden Kontingenten finden bis am
-30. April 2011 Anwendung.56
+30. April 2011 Anwendung.55
 
 17. Abschnitt: Inkrafttreten
 Art. 39
 Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
+54
 55
-56
 
 Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
 (AS 2004 1569).
