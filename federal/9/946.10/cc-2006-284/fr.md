@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/284"
 title: "Loi fédérale du 16 décembre 2005 sur l'Assurance suisse contre les risques à l'exportation (LASRE)"
 short: "LASRE"
 lang: "fr"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20060601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20060601-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur l’Assurance suisse contre les risques
 946.10
 
 (LASRE)
-du 16 décembre 2005 (Etat le 16 mai 2006)
+du 16 décembre 2005 (Etat le 1er janvier 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 100, al. 1, et 101, al. 1, de la Constitution1,
@@ -685,26 +685,31 @@ Section 6
 Dispositions pénales
 
 Art. 36
-1 Est puni d’une peine d’emprisonnement d’un an au plus ou d’une amende de
+1 Est puni d’une peine privative de liberté d'un an au plus ou d’une peine pécuniaire
 
-200 000 francs au plus quiconque, intentionnellement:
+quiconque, intentionnellement:9
 a.
+
+9
 
 obtient, pour lui-même ou pour une autre personne, par des renseignements
 inexacts ou incomplets, la conclusion d’une assurance ou les prestations
 d’une assurance;
 
-b.
-
-se soustrait, par des renseignements inexacts ou incomplets, aux obligations
-de verser ou de rembourser mentionnées aux art. 19, al. 2, deuxième phrase,
-et 20;
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 
 9
 
 946.10
 
 Commerce extérieur
+
+b.
+
+se soustrait, par des renseignements inexacts ou incomplets, aux obligations
+de verser ou de rembourser mentionnées aux art. 19, al. 2, deuxième phrase,
+et 20;
 
 c.
 
@@ -716,7 +721,9 @@ d.
 contrevient à l’obligation d’aider l’ASRE à recouvrer la créance et de valoriser au mieux les biens qui n’ont pas été livrés figurant à l’art. 19, al. 2, première phrase.
 
 2 L’acte commis à l’étranger est également punissable.
-3 La poursuite pénale sur la base des dispositions spéciales du code pénal9 est réservée dans tous les cas.
+3 La poursuite pénale sur la base des dispositions spéciales du code pénal10 est réser-
+
+vée dans tous les cas.
 4 La poursuite pénale incombe aux cantons. Tous les jugements et ordonnances de
 
 non-lieu doivent être transmis dans leur intégralité et sans délai au Ministère public
@@ -732,22 +739,19 @@ Abrogation et modification du droit en vigueur
 
 1 La loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’exporta-
 
-tion10 est abrogée.
+tion11 est abrogée.
 2 La loi fédérale du 24 mars 2000 concernant la conclusion d’accords relatifs à la
 
-consolidation de dettes11 est modifiée comme suit:
+consolidation de dettes12 est modifiée comme suit:
 Art. 1, al. 1
-1 Le Conseil fédéral est autorisé à conclure des accords relatifs à la consolidation de
-
-dettes, réduction de créances suisses incluse, dues à la Confédération et à contracter
-les engagements financiers nécessaires.
+...
 Art. 38
 
 Dispositions transitoires
 
 1 La loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’expor-
 
-tation12 reste applicable aux garanties accordées avant l’entrée en vigueur de la présente loi.
+tation13 reste applicable aux garanties accordées avant l’entrée en vigueur de la présente loi.
 2 L’al. 1 s’applique également aux promesses de garantie, à condition que celles-ci
 
 n’aient pas été accordées sous réserve de dispositions du nouveau droit.
@@ -758,17 +762,16 @@ Institution de l’ASRE
 1 L’ASRE acquiert la personnalité juridique à l’entrée en vigueur de la présente loi.
 
 Elle remplace le fonds de garantie contre les risques à l’exportation.
-
-9
 10
 11
 12
+13
 
 10
 
 RS 311.0
 [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
-RS 973.20
+RS 973.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
 
 Assurance suisse contre les risques à l’exportation
@@ -777,7 +780,7 @@ Assurance suisse contre les risques à l’exportation
 
 2 Elle reprend les actifs et les passifs du fonds ainsi que les droits et obligations du
 Bureau pour la garantie contre les risques à l’exportation institué par la loi fédérale
-du 26 septembre 1958 sur la garantie contre les risques à l’exportation13.
+du 26 septembre 1958 sur la garantie contre les risques à l’exportation14.
 3 Le Conseil fédéral prend les dispositions suivantes:
 
 a.
@@ -804,14 +807,14 @@ Transfert des rapports de travail
 
 Les rapports de travail des employés du Bureau pour la garantie contre les risques à
 l’exportation passent à l’ASRE à l’entrée en vigueur de la présente loi. La nomination du directeur est réservée, conformément à l’art. 24, al. 3, let. a, de la présente loi
-et à l’art. 333 du code des obligations14.
+et à l’art. 333 du code des obligations15.
 Art. 41
 
 Disposition transitoire relative aux voies de droit
 
 Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs,
 jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral15, les voies de droit sont réglées comme suit:
+fédéral16, les voies de droit sont réglées comme suit:
 La commission de recours du DFE statue:
 1. en tant que commission arbitrale, sur les litiges résultant de contrats
 d’assurance;
@@ -823,17 +826,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:16 1er janvier 2007
+Date de l’entrée en vigueur:17 1er janvier 2007
 Art. 3 et 22 à 27: 1er juin 2006
 
-13
 14
 15
 16
+17
 
 [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
 RS 220
-RS 173.32; FF 2005 3875
+RS 173.32
 ACF du 12 avril 2006 (RO 2006 1812)
 
 11

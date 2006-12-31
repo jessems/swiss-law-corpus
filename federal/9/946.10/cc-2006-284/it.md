@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/284"
 title: "Legge federale del 16 dicembre 2005 concernente l'Assicurazione svizzera contro i rischi delle esportazioni (Legge sull'assicurazione contro i rischi delle esportazioni, LARE)"
 short: "LARE"
 lang: "it"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20060601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20060601-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ contro i rischi delle esportazioni
 946.10
 
 (Legge sull’assicurazione contro i rischi delle esportazioni, LARE)
-del 16 dicembre 2005 (Stato 16 maggio 2006)
+del 16 dicembre 2005 (Stato 1° gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 100 capoverso 1 e 101 capoverso 1 della Costituzione federale1;
@@ -656,9 +656,12 @@ secondo l’articolo 6 siano valutati periodicamente.
 
 Sezione 6: Disposizioni penali
 Art. 36
-1 È punito con la detenzione fino a un anno o con la multa fino a 200 000 franchi
+1 È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque
 
-chiunque intenzionalmente:
+intenzionalmente:9
+
+9
+
 a.
 
 ottiene, per sé o per altri, mediante indicazioni inesatte o incomplete, la stipulazione di un’assicurazione o le prestazioni della stessa;
@@ -668,17 +671,21 @@ b.
 si sottrae, mediante indicazioni inesatte o incomplete, all’obbligo di cessione
 o di rimborso secondo gli articoli 19 capoverso 2 secondo periodo e 20;
 
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+
+9
+
+946.10
+
+Commercio con l'estero
+
 c.
 
 contravviene al proprio obbligo di prendere provvedimenti per evitare perdite
 secondo l’articolo 16 capoverso 2;
 
-9
-
-946.10
 d.
-
-Commercio con l'estero
 
 contravviene al proprio obbligo di coadiuvare l’ASRE a riscuotere il credito e
 a valorizzare al meglio i beni non ancora forniti secondo l’articolo 19
@@ -687,7 +694,7 @@ capoverso 2 primo periodo.
 2 È punibile anche il fatto commesso all’estero.
 3 È fatto salvo in tutti i casi il perseguimento penale conformemente alle disposizioni
 
-speciali del Codice penale9.
+speciali del Codice penale10.
 4 Il perseguimento penale spetta ai Cantoni. Tutte le sentenze e tutti i decreti di
 
 abbandono devono essere comunicati integralmente e senza indugio al Ministero
@@ -698,22 +705,19 @@ Art. 37
 
 Abrogazione e modifica del diritto vigente
 
-1 La legge federale del 26 settembre 195810 concernente la garanzia dei rischi delle
+1 La legge federale del 26 settembre 195811 concernente la garanzia dei rischi delle
 
 esportazioni è abrogata.
-2 La legge federale del 24 marzo 200011 sulla conclusione di accordi di consolida-
+2 La legge federale del 24 marzo 200012 sulla conclusione di accordi di consolida-
 
 mento di debiti è modificata come segue:
 Art. 1 cpv. 1
-1 Il Consiglio federale è autorizzato a concludere accordi di consolidamento, riduzioni
-
-incluse, di crediti svizzeri dovuti alla Confederazione e a contrarre gli impegni
-finanziari necessari.
+...
 Art. 38
 
 Disposizioni transitorie
 
-1 La legge federale del 26 settembre 195812 concernente la garanzia dei rischi delle
+1 La legge federale del 26 settembre 195813 concernente la garanzia dei rischi delle
 
 esportazioni rimane applicabile alle garanzie accordate prima dell’entrata in vigore
 della presente legge.
@@ -730,18 +734,18 @@ legge. Essa sostituisce il Fondo per la garanzia dei rischi delle esportazioni.
 2 L’ASRE riprende gli attivi e i passivi del Fondo come anche i diritti e gli obblighi
 
 della Garanzia dei rischi delle esportazioni (GRE) istituita dalla pertinente legge
-federale del 26 settembre 195813.
-9
+federale del 26 settembre 195814.
 10
 11
 12
 13
+14
 
 10
 
 RS 311.0
 [RU 1959 385, 1973 1022. 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444]
-RS 973.20
+RS 973.20. La modificazione qui appresso é stata inserita nella L menzionata.
 [RU 1959 385, 1973 1022. 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444]
 [RU 1959 385, 1973 1022. 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444]
 
@@ -775,12 +779,12 @@ Trasferimento dei rapporti di lavoro
 
 I rapporti di lavoro degli impiegati dell’ex Ufficio di gestione della GRE sono trasferiti all’ASRE al momento dell’entrata in vigore della presente legge. Sono fatti
 salvi l’elezione del direttore secondo l’articolo 24 capoverso 3 lettera a della presente
-legge e l’articolo 333 del Codice delle obbligazioni14.
+legge e l’articolo 333 del Codice delle obbligazioni15.
 Art. 41
 
 Disposizione transitoria riguardo alla protezione giuridica
 
-Sino all’entrata in vigore della legge del 17 giugno 200515 sul Tribunale amministrativo federale e in complemento alle disposizioni generali della procedura federale, la
+Sino all’entrata in vigore della legge del 17 giugno 200516 sul Tribunale amministrativo federale e in complemento alle disposizioni generali della procedura federale, la
 protezione giuridica è disciplinata come segue:
 La Commissione di ricorso DFE giudica:
 1. come commissione arbitrale, le controversie risultanti da contratti assicurativi;
@@ -792,15 +796,15 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:16 1° gennaio 2007
+Data dell’entrata in vigore:17 1° gennaio 2007
 art. 3 e 22–27: 1° giugno 2006
 
-14
 15
 16
+17
 
 RS 220
-RS 173.32; FF 2005 3689
+RS 173.32
 DCF del 12 apr. 2006 (RU 2006 1812)
 
 11
