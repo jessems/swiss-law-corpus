@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/44429/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Art.
 
 2
 
-Unterstützungsrelevanter Lebensbedarf
+Unterstützungs-relevanter Lebensbedarf
 
 In die Berechnung des für die Bemessung der Unterstützung massgebenden Lebensbedarfs sind folgende Kosten
 einzubeziehen:
@@ -76,73 +76,65 @@ Pauschale pro Monat
 
 1 Person
 
-Fr.
-
-960.–
+Fr. 960.–
 
 2 Personen
 
-Fr.
-
-1 469.–
+Fr. 1 469.–
 
 3 Personen
 
-Fr.
-
-1 786.–
+Fr. 1 786.–
 
 pro weitere Person
 
-Fr.
-
-269.–
+Fr. 269.–
 
 Art.
+1
 
 4
 
 Einkommensfreibetrag
 
-1 Wird während der Unterstützung eine bezahlte Erwerbstätigkeit ausgeübt, aufgenommen oder der Umfang der
+3 Wird während der Unterstützung eine bezahlte Erwerbstätigkeit ausgeübt, aufgenommen oder der Umfang der
 
-Erwerbstätigkeit ausgeweitet, ist das durch die Erwerbstätigkeit erzielte Erwerbseinkommen in folgendem Umfang nicht
+Erwerbstätigkeit ausgeweitet, ist das durch die Erwerbstätigkeit erzielte Einkommen nicht in folgendem Umfang
 anzurechnen:
+10% - 19%
+
+Arbeitsleistung
+
+Fr. 100.–
+
 20% - 39%
 
 Arbeitsleistung
 
-Fr.
-
-200.–
+Fr. 200.–
 
 40% - 59%
 
 Arbeitsleistung
 
-Fr.
-
-300.–
+Fr. 300.–
 
 60% - 79%
 
 Arbeitsleistung
 
-Fr.
-
-400.–
+Fr. 400.–
 
 80%
 
 und mehr Arbeitsleistung
 
-Fr.
-
-500.–
+Fr. 500.–
 
 2 Der Einkommensfreibetrag ist, nachdem die unterstützte Person an sich aus eigenen Mitteln für ihren Lebensunterhalt
 
 und den ihrer Familienangehörigen aufkommen kann, bei der Berechnung der Unterstützungsbedürftigkeit vom
+
 Erwerbseinkommen während sechs Monaten weiterhin in Abzug zu bringen.
 Art.
 
@@ -153,30 +145,21 @@ Vermögensfreibetrag
 1 Folgende Vermögensbeträge sind bei der Berechnung der Unterstützungsbedürftigkeit und der Bemessung der
 
 Unterstützung nicht anzurechnen:
-
 Einzelpersonen
 
-Fr.
-
-4 000.–
+Fr. 4 000.–
 
 Ehepaare
 
-Fr.
-
-8 000.–
+Fr. 8 000.–
 
 Minderjährige Kinder
 
-Fr.
-
-2 000.–
+Fr. 2 000.–
 
 Maximal pro Familie
 
-Fr.
-
-10 000.–
+Fr. 10 000.–
 
 2 Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
 
@@ -190,8 +173,6 @@ Integrationszulage
 
 a)
 
-b)
-
 wenn sie an einem von der Gemeinde anerkannten Beschäftigungs-, Einsatz- oder Aus-, Fort- und
 Weiterbildungsprogramm teilnehmen
 –
@@ -202,27 +183,32 @@ Weiterbildungsprogramm teilnehmen
 
 300 Franken monatlich bei einem Umfang von fünf Tagen pro Woche.
 
-wenn sie nachweislich eine von der zuständigen Gemeinde zugewiesene oder anerkannte gemeinnützige Arbeit
+4 wenn sie nachweislich eine von der zuständigen Gemeinde zugewiesene oder anerkannte gemeinnützige Arbeit
+
+b)
+
 ausüben
 –
 
-100 Franken bei einer Tätigkeit von 20 bis 35 Stunden pro Monat;
+100 Franken bei einer Tätigkeit von 20 bis 40 Stunden pro Monat;
 
 –
 
-200 Franken bei einer Tätigkeit von 36 bis 50 Stunden pro Monat;
+200 Franken bei einer Tätigkeit von 41 bis 70 Stunden pro Monat;
 
 –
 
-300 Franken bei einer Tätigkeit von mehr als 50 Stunden pro Monat.
+300 Franken bei einer Tätigkeit von mehr als 70 Stunden pro Monat.
 
 2 Personen, denen trotz ausgewiesener Bereitschaft von der zuständigen Gemeinde kein ihren physischen und
 
 psychischen Fähigkeiten entsprechendes Integrationsangebot unterbreitet werden kann, ist eine Integrationszulage von
 100 Franken pro Monat auszurichten.
-3 Die Betreuung eigener Kinder durch eine allein erziehende Person begründet für sich allein keinen Anspruch auf eine
+3
 
-Integrationszulage.
+5 Allein erziehenden Personen ist bis zum vollendeten dritten Altersjahr des jüngsten Kindes eine Integrationszulage
+
+von 200 Franken pro Monat auszurichten.
 Art.
 
 7
@@ -264,9 +250,36 @@ separaten Wohnkosten für Jugendliche und jugendliche Erwachsene einzubeziehen.
 oder das Wohnen im elterlichen Haushalt unzumutbar ist. Für die Berechnung des Unterstützungsanspruches von
 Jugendlichen und jungen Erwachsenen mit einem selbständigen Unterstützungsanspruch sind die effektiven Kosten,
 maximal aber die Ansätze für den Zweipersonenhaushalt umgerechnet auf die Einzelperson anzuwenden.
+
 3 Die zuständige Gemeinde kann Leistungen der unterhaltspflichtigen Eltern und Verwandten, die sich weigern ihren
 
 Pflichten nachzukommen, bevorschussen.
+Art.
+
+10a 6
+
+Personen des Asylbereichs
+
+Personen im Asylverfahren oder mit abgewiesenem Asylgesuch sowie vorläufig Aufgenommenen werden die
+notwendigen Unterstützungsleistungen durch das Amt für Polizeiwesen und Zivilrecht ausgerichtet. Es wird maximal die
+vom Bund den Kantonen ausbezahlte Sozialhilfepauschale gewährt.
+Art.
+
+10b 7
+
+Personen mit rechtskräftigem Nichteintretensentscheid
+
+1 Personen mit einem rechtskräftigem Nichteintretensentscheid wird vom Amt für Polizeiwesen und Zivilrecht lediglich
+
+minimale Nothilfe gemäss Artikel 12 der Bundesverfassung gewährt.
+2
+
+Die Nothilfe wird im Rahmen der vom Kanton bereit gestellten Nothilfestruktur ausgerichtet und beinhaltet Obdach,
+Nahrung, bei Bedarf medizinische Notfallversorgung und elementare persönliche Unterstützung.
+3
+
+Darüber hinaus besteht kein Anspruch auf Unterstützungsleistungen gemäss diesen Ausführungsbestimmungen.
+
 Art.
 
 11
@@ -275,11 +288,13 @@ Kürzung von Unterstützungsleistungen
 
 Der Grundbedarf für den Lebensunterhalt ist von der zuständigen Gemeinde für die Dauer von maximal zwölf Monaten
 um fünf bis 15 Prozent zu kürzen:
+8 bei ungenügenden Integrationsanstrengungen, insbesondere wenn eine Person nicht bereit ist, eine von der
 
 a)
 
-bei ungenügenden Integrationsanstrengungen;
-
+Gemeinde zugewiesene, ihren physischen und psychischen Fähigkeiten entsprechende Arbeit auszuführen oder
+an einem von der Gemeinde angeordneten Beschäftigungs-, Einsatz- oder Aus-, Fort- und
+Weiterbildungsprogramm teilzunehmen.
 b)
 
 bei grober Pflichtverletzung;
@@ -313,3 +328,27 @@ BR 110.100
 2
 
 BR 546.250
+
+3
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+4
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+5
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+6
+
+Einfügung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+7
+
+Einfügung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+8
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
