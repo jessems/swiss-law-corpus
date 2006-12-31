@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.11"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2005-02-26"
-source: "https://www.lexfind.ch/tolv/103158/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/103162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19921"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ beschliesst:
 I. Rechtsstellung und Organisation
 §1
 Rechtsstellung
-Die «Gebäudeversicherung Zug3)», im Nachfolgenden Gebäudeversicherung genannt, ist eine selbständige Anstalt des öffentlichen Rechts mit
+Die «Gebäudeversicherung Zug3)», im Nachfolgenden Gebäudeversicherung genannt, ist eine selbstständige Anstalt des öffentlichen Rechts mit
 eigener Rechtspersönlichkeit und Sitz in Zug.
 §2
 Organisation
@@ -28,6 +28,25 @@ Die Gebäudeversicherung steht unter der Aufsicht des Regierungsrates
 und ist administrativ der Sicherheitsdirektion4) unterstellt.
 2
 Die Geschäftsführung obliegt dem Verwalter.
+§ 2bis 5)
+Rechnungsmodell
+Der Regierungsrat kann für die Gebäudeversicherung ein vom Finanzhaushaltgesetz abweichendes Rechnungsmodell festlegen.
+
+GS 21, 369
+BGS 111.1
+3)
+Fassung gemäss Änderung EG ZGB vom 16. Dez. 2004 (GS 28, 303); in Kraft am 26. Febr. 2005.
+4)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+5)
+Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
+1)
+2)
+
+1
+2. A. – 1. 1. 2007 – 0
+
+722.11
 II. Versicherungspflicht
 §3
 Obligatorische Versicherung
@@ -35,22 +54,8 @@ Obligatorische Versicherung
 Sämtliche Gebäude im Kanton Zug sind, unter Vorbehalt von Absatz 2,
 ausschliesslich bei der Gebäudeversicherung für die bei ihr versicherbaren
 Gefahren zu versichern.
-GS 21, 369
-BGS 111.1
-3)
-Fassung gemäss Änderung EG ZGB vom 16. Dez. 2004 (GS 28, 303); in Kraft am 26. Febr. 2005.
-4)
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-1)
-2)
-
-1
-1. 8. 2005 - 29
-
-722.11
 2
 Der Regierungsrat umschreibt den Gebäudebegriff und bestimmt, welche Gebäude von der Versicherung ausgenommen sind.
-
 §4
 Beginn der Versicherungspflicht
 Neubauten und wesentliche bauliche Änderungen des Gebäudes sind vom
@@ -78,6 +83,9 @@ Ausnahmen von der Neuwertversicherung / Zeitwert / Abbruchwert
 1
 Die Gebäudeversicherung kann beim Vorliegen wichtiger Gründe ein
 Gebäude zum Zeitwert versichern oder mit dem Eigentümer einen anderen
+2
+
+722.11
 Versicherungswert festlegen. Dieser darf die Hypothekar-Belastung unter angemessener Berücksichtigung des Grundstückwertes nicht unterschreiten.
 2
 Als Zeitwert gilt der Neuwert abzüglich der Wertverminderung, die seit
@@ -85,9 +93,6 @@ der Erstellung des Gebäudes zufolge Alters und Abnützung eingetreten ist.
 3
 Als Abbruchwert gilt die Kostensumme, die im Schadenfall erforderlich
 ist, um das Gebäude abzubrechen und das Grundstück zu räumen.
-2
-
-722.11
 §9
 Ermittlung der Versicherungswerte
 Die Gebäudeversicherung ermittelt die Versicherungswerte. Sie stellt dabei auf mittlere ortsübliche Preise ab. Eigenleistungen werden zum gleichen
@@ -99,7 +104,6 @@ Die Gebäudeversicherung eröffnet dem Eigentümer den ermittelten Versicherungs
 Anpassung der Versicherungswerte
 Die Gebäudeversicherung passt die Versicherungswerte auf Beginn eines
 jeden Jahres den jeweiligen Baukosten an.
-
 IV. Finanzierung
 § 11
 Prämien
@@ -112,18 +116,18 @@ Die Prämien sind so anzusetzen, dass die Prämieneinnahmen ausreichen, um die S
 Grundprämie, Zuschläge und Rabatte
 1
 Die einheitliche Grundprämie bis zum Ansatz von einem Promille des
-Versicherungswertes wird vom Regierungsrat festgesetzt. Die Festsetzung einer höheren Grundprämie bedarf eines einfachen Kantonsratsbeschlusses.
+Versicherungswertes wird vom Regierungsrat festgesetzt. Die Festsetzung
+einer höheren Grundprämie bedarf eines einfachen Kantonsratsbeschlusses.
 2
 Der Regierungsrat kann nach allgemeinen versicherungstechnischen
-Grundsätzen festlegen, für welche einzelnen Gebäude zufolge ausserordentlicher Schadengefahr Prämienzuschläge zu entrichten sind und die Höhe dieser Zuschläge bestimmen. Auf diese Zuschläge können in dem Masse Rabatte gewährt werden, als zufolge geeigneter Schutzmassnahmen die ausserordentliche Schadengefahr vermindert worden ist.
-3
-1. 8. 2005 - 29
+Grundsätzen festlegen, für welche einzelnen Gebäude zufolge ausserordent3
+2. A. – 1. 1. 2007 – 0
 
 722.11
+licher Schadengefahr Prämienzuschläge zu entrichten sind und die Höhe dieser Zuschläge bestimmen. Auf diese Zuschläge können in dem Masse Rabatte gewährt werden, als zufolge geeigneter Schutzmassnahmen die ausserordentliche Schadengefahr vermindert worden ist.
 3
 Die Einteilung der Gebäude in Risikoklassen nach Bau- und Betriebsart und die Festsetzung der Prämienansätze für die einzelnen Klassen bedarf
 eines einfachen Kantonsratsbeschlusses.
-
 § 13
 Gefahrenerhöhung und -verminderung
 1
@@ -154,7 +158,6 @@ Fällige Prämien können mit Schadenvergütungen verrechnet werden.
 Gesetzliches Grundpfandrecht
 Für die Prämienbeträge besteht am versicherten Gebäude ein gesetzliches Grundpfandrecht im Sinne von Art. 137 des Einführungsgesetzes zum
 ZGB1).
-
 1)
 
 4
@@ -201,7 +204,7 @@ SR 281.1
 Fassung gemäss Änderung vom 27. Nov. 1997 (GS 26, 3); in Kraft am 1. Jan. 1998.
 
 5
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 722.11
 § 22
@@ -258,21 +261,25 @@ Bei Schäden an unvollendeten Gebäuden sind nur die zur Zeit des Schadenereigni
 Teile und Einrichtungen zu vergüten.
 § 27
 Leistung bei Ausnahme von der Neuwertversicherung
-1Für Gebäude, die gemäss § 8 zum Zeitwert versichert sind, beschränkt
+1
+Für Gebäude, die gemäss § 8 zum Zeitwert versichert sind, beschränkt
 sich die Entschädigung bei Wiederherstellung auf den Zeitwert.
-2Bei Gebäuden, für die gemäss § 8 eine andere Versicherungssumme vereinbart worden ist, beschränkt sich die Entschädigung bei Totalschaden auf
+2
+Bei Gebäuden, für die gemäss § 8 eine andere Versicherungssumme vereinbart worden ist, beschränkt sich die Entschädigung bei Totalschaden auf
 die vereinbarte Versicherungssumme; bei Teilschaden wird diese Summe entsprechend gekürzt.
 § 28
 Abbruchobjekte
-1Bei Abbruchobjekten beschränkt sich die Entschädigung auf den Abbruchwert, selbst wenn die Gebäude wiederhergestellt werden.
-2Bei Teilschaden an solchen Objekten vergütet die Gebäudeversicherung
+1
+Bei Abbruchobjekten beschränkt sich die Entschädigung auf den Abbruchwert, selbst wenn die Gebäude wiederhergestellt werden.
+2
+Bei Teilschaden an solchen Objekten vergütet die Gebäudeversicherung
 die Kosten einer behelfsmässigen Reparatur, sofern sich eine solche lohnt,
 höchstens jedoch den Abbruchwert.
 § 29
 Nichtwiederherstellung
 1
 Ist ein Gebäude nach einem Schadenfall innert drei Jahren nicht wiederhergestellt worden, so darf die Entschädigung den Verkehrswert des Gebäudes nicht übersteigen. Beim Vorliegen besonderer Umstände, die der Versi7
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 722.11
 cherte nicht zu vertreten hat, ist die Wiederherstellungsfrist angemessen zu
@@ -345,7 +352,7 @@ ist in der Regel ein amtlicher Untersuch durchzuführen.
 Schadenschätzung
 Die Gebäudeversicherung schätzt den Schaden auf ihre Kosten.
 9
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 722.11
 § 39
@@ -400,7 +407,7 @@ der Eigentümer des Entschädigungsanspruches verlustig geht; vorbehalten
 bleibt § 43.
 2
 Der Eigentümer hat der Gebäudeversicherung die Leistungen, die sie
-den Grundpfandgläubigern gemäss Absatz 1 erbracht hat, zurückzuerstatten.
+den Grundpfandgläubigern gemäss Abs. 1 erbracht hat, zurückzuerstatten.
 
 X. Ausschluss
 § 43
@@ -417,12 +424,16 @@ werden, wenn der Eigentümer erfolglos aufgefordert worden ist, den Ausschlussgr
 3
 Sobald der Eigentümer den Nachweis erbracht hat, dass der Ausschlussgrund beseitigt ist, hat die Gebäudeversicherung das Gebäude in die Versicherung aufzunehmen.
 4
-Der Ausschluss und die Aufnahme sind dem Eigentümer, den Grundpfandgläubigern und dem Grundbuchamt schriftlich mitzuteilen.
+Der Ausschluss und die Aufnahme sind dem Eigentümer, den Grundpfandgläubigern und dem Grundbuch- und Vermessungsamt1) schriftlich mitzuteilen.
 5
 Bei vollem oder teilweisem Ausschluss eines Gebäudes von der Versicherung bleiben die Rechte des Grundpfandgläubigers bis zur Höhe der versichert gewesenen Leistungen noch für die Dauer eines Jahres gewahrt. Für
 diese Zeit ist die Prämie auch bei vollem Ausschluss ganz geschuldet.
+1)
+
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
+
 11
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 722.11
 XI. Freiwillige Versicherung
@@ -438,11 +449,11 @@ Monate.
 Aus wichtigen Gründen kann die Gebäudeversicherung das Begehren
 um eine freiwillige Versicherung ablehnen.
 4
-Im übrigen finden die Bestimmungen dieses Gesetzes sinngemäss Anwendung.
+Im Übrigen finden die Bestimmungen dieses Gesetzes sinngemäss Anwendung.
 XII. Feuerschutzbeiträge
 § 45
 Löschbeiträge der Gebäudeversicherung
-An die Brandverhütung und Brandbekämpfung leistet die Gebäudeversicherung Beiträge nach Massgabe des Feuerpolizeigesetzes1) und der dazu erlassenen Verordnung2).
+An die Brandverhütung und Brandbekämpfung leistet die Gebäudeversicherung Beiträge nach Massgabe des Feuerpolizeigesetzes1) und der dazu erlassenen Verordnung.
 § 46
 Löschbeiträge privater Versicherungsgesellschaften
 1
@@ -452,6 +463,7 @@ vom Regierungsrat, gestützt auf die Empfehlung der Vereinigung kantonaler
 Feuerversicherungen, festgelegten Ansätze.
 2
 Die Löschbeiträge sind für die Schadenverhütung und die Schadenbekämpfung zu verwenden.
+
 XIII. Rechtsmittel
 § 47
 Einsprache und Beschwerde
@@ -459,18 +471,14 @@ Einsprache und Beschwerde
 Gegen Verfügungen der Gebäudeversicherung kann innert 20 Tagen seit
 der Mitteilung bei der Gebäudeversicherung Einsprache erhoben werden.
 1)
-2)
 
-Siehe §§ 61 ff. G über den Feuerschutz vom 15. Dez. 1994 (BGS 722.21).
-Siehe V vom 19. Nov. 1974 über die Beiträge an das Feuerlöschwesen und den vorbeugenden Brandschutz
-(BGS 722.212).
+Aufgehoben. Es gilt G über den Feuerschutz vom 15. Dez. 1994 (BGS 722.21).
 
 12
 
 722.11
-2
-Gegen Einspracheentscheide der Gebäudeversicherung kann innert 20
-Tagen seit der Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
+Gegen Einspracheentscheide der Gebäudeversicherung kann innert 20 Tagen seit der Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben
+werden.
 3
 Gegen Entscheide des Regierungsrates kann innert 30 Tagen seit der
 Mitteilung beim Verwaltungsgericht Verwaltungsgerichtsbeschwerde erhoben werden.
@@ -478,16 +486,20 @@ Mitteilung beim Verwaltungsgericht Verwaltungsgerichtsbeschwerde erhoben werden.
 Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den
 Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)1).
 
+2
+
 § 48
 Zivilrechtliche Streitigkeiten
 Die Zuständigkeit der Zivilgerichte zur Beurteilung von Streitigkeiten aus
 § 41 Abs. 1 dieses Gesetzes bleibt vorbehalten.
+
 XIV. Strafbestimmung
 § 49
 Widerhandlungen
 Widerhandlungen gegen die Vorschriften dieses Gesetzes und die gestützt
 darauf erlassenen Ausführungsvorschriften werden gemäss Art. 292 des
 Strafgesetzbuches2) sowie § 8 des Polizeistrafgesetzes3) geahndet.
+
 XV. Schlussbestimmungen
 § 50
 Übergangsrecht
@@ -510,26 +522,24 @@ BGS 311.1
 2)
 
 13
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 722.11
 § 51
 Inkrafttreten
 1
 Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der
-Kantonsverfassung1) auf den 1. Januar 1980 in Kraft.
+Kantonsverfassung auf den 1. Januar 1980 in Kraft.
 2
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 3
 Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden
-Bestimmungen aufgehoben, insbesondere das Gesetz betreffend die Brandversicherung der Gebäude im Kanton Zug vom 26. Juli 19262), das Gesetz betreffend die Versicherung von Elementarschäden an Gebäuden vom 3. Dezember 19343), das Gesetz über die Mietverlustversicherung für Wohnräume
-vom 21. Januar 19434) sowie die dazugehörenden Verordnungen und Regierungsratsbeschlüsse.
+Bestimmungen aufgehoben, insbesondere das Gesetz betreffend die Brandversicherung der Gebäude im Kanton Zug vom 26. Juli 19261), das Gesetz betreffend die Versicherung von Elementarschäden an Gebäuden vom 3. Dezember 19342), das Gesetz über die Mietverlustversicherung für Wohnräume
+vom 21. Januar 19433) sowie die dazugehörenden Verordnungen und Regierungsratsbeschlüsse.
 
-BGS 111.1
 GS 12, 179
-3)
 GS 13, 239
-4)
+3)
 GS 15, 35
 1)
 2)
