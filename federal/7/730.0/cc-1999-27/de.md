@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Energiegesetz vom 26. Juni 1998 (EnG)"
 short: "EnG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energiegesetz
 730.0
 
 (EnG)
-vom 26. Juni 1998 (Stand am 30. November 2004)
+vom 26. Juni 1998 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24septies und 24octies der Bundesverfassung1,
@@ -49,25 +49,21 @@ Art. 2
 Zusammenarbeit mit den Kantonen, der Wirtschaft und anderen
 Organisationen
 
-1 Bund
+1 Bund und Kantone koordinieren ihre Energiepolitik und berücksichtigen die An-
 
-und Kantone koordinieren ihre Energiepolitik und berücksichtigen die
-Anstrengungen der Wirtschaft. Der Bundesrat kann in Zusammenarbeit mit den
-Kantonen und den betroffenen Organisationen Massnahmen zur Zielerreichung
-festlegen.
-
+strengungen der Wirtschaft. Der Bundesrat kann in Zusammenarbeit mit den Kantonen und den betroffenen Organisationen Massnahmen zur Zielerreichung festlegen.
 2 Der Bund und, im Rahmen ihrer Zuständigkeit, die Kantone arbeiten für den Voll-
 
 zug dieses Gesetzes mit den Organisationen der Wirtschaft zusammen.
 3 Vor dem Erlass von Ausführungsvorschriften prüfen sie freiwillige Massnahmen
 
 der Wirtschaft. Soweit möglich und notwendig, übernehmen sie Vereinbarungen
-ganz oder teilweise in das Ausführungsrecht. Vorbehalten bleiben das Kartellgesetz3
-und das Bundesgesetz vom 6. Oktober 19954 über die technischen Handelshemmnisse.
+ganz oder teilweise in das Ausführungsrecht. Vorbehalten bleiben das Kartellgesetz
+vom 6. Oktober 19953 und das Bundesgesetz vom 6. Oktober 19954 über die technischen Handelshemmnisse.
 
 AS 1999 197
 1
-SR 101
+[BS 1 3]
 2
 BBl 1996 IV 1005
 3
@@ -455,8 +451,7 @@ Vereinbarung und Durchführung von Programmen zur Förderung der sparsamen und r
 
 f.
 
-Vermittlung der Dritt-Finanzierung von Anlagen zur umweltschonenden
-Erzeugung sowie sparsamen und rationellen Verwendung von Energie, insbesondere mittels Information, Beratung und Bürgschaften;
+Vermittlung der Dritt-Finanzierung von Anlagen zur umweltschonenden Erzeugung sowie sparsamen und rationellen Verwendung von Energie, insbesondere mittels Information, Beratung und Bürgschaften;
 
 g.
 
@@ -576,10 +571,9 @@ Art. 25
 
 Rechtspflege
 
-1 Das Verfahren und der Rechtsschutz richten sich nach dem Verwaltungsverfah-
+1 Das Verfahren und der Rechtsschutz richten sich nach den allgemeinen Bestim-
 
-rensgesetz vom 20. Dezember 19687 und dem Bundesrechtspflegegesetz vom
-16. Dezember 19438.
+mungen über die Bundesrechtspflege.7
 2 Streitigkeiten im Zusammenhang mit der Abrechnung der Heiz- und Warmwasser-
 
 kosten (Art. 9 Abs. 3) beurteilt das Zivilgericht. Bei Mietverhältnissen gilt das
@@ -599,11 +593,11 @@ Enteignung
 
 stoffen oder zur Nutzung von Abwärme, welche im öffentlichen Interesse stehen,
 können die Kantone enteignen oder dieses Recht Dritten übertragen.
-7
-8
 
-SR 172.021
-SR 173.110
+7
+
+Fassung gemäss Anhang Ziff. 69 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 9
 
@@ -611,7 +605,7 @@ SR 173.110
 
 Energie
 
-2 Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 19309
+2 Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 19308
 über die Enteignung für anwendbar erklären. Sie sehen vor, dass:
 
 a.
@@ -628,7 +622,7 @@ genau bestimmen lassen.
 
 das eidgenössische Enteignungsrecht.
 
-7. Kapitel: Strafbestimmung
+7. Kapitel: Strafbestimmung9
 Art. 28
 1 Mit Haft oder Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
 
@@ -651,7 +645,8 @@ an ihn gerichtete Verfügung verstösst.
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 10 000 Franken.
 3 Die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz richtet
 
-sich nach dem Verwaltungsstrafrechtsgesetz11. Zuständige Behörde ist das Bundesamt.
+sich nach dem Bundesgesetz vom 22. März 197411 über das Verwaltungsstrafrecht.
+Zuständige Behörde ist das Bundesamt.
 
 8. Kapitel: Schlussbestimmungen
 Art. 29
@@ -660,7 +655,9 @@ Aufhebung bisherigen Rechts
 
 Der Energienutzungsbeschluss vom 14. Dezember 199012 wird aufgehoben.
 
+8
 9
+
 10
 11
 12
@@ -668,6 +665,9 @@ Der Energienutzungsbeschluss vom 14. Dezember 199012 wird aufgehoben.
 10
 
 SR 711
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 Eingefügt durch Anhang Ziff. II 6 des Kernenergiegesetzes vom 21. März 2003, in Kraft
 seit 1. Jan. 2005 (SR 732.1).
 SR 313.0
@@ -689,7 +689,7 @@ Artikel 15: 1. Januar 2000
 
 13
 
-BRB vom 7. Dez. 1998 (AS 1999 206)
+BRB vom 7. Dez. 1998 (AS 1999 206).
 
 11
 
