@@ -1,210 +1,132 @@
 ---
 jurisdiction: "UR"
 number: "3.9323"
-title: "VERORDNUNG über das Strafregister, die Leumundsberichte und die Leumundszeugnisse"
+title: "Verordnung über das Strafregister, die Leumundsberichte und die Leumundszeugnisse"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/89011/de"
+version: "2007-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.9323/versions/1083/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17994"
-format: "pdf"
+format: "lexwork"
 ---
 
 3.9323
-VERORDNUNG
-über das Strafregister, die Leumundsberichte
-und die Leumundszeugnisse
-(vom 28. September 1994 1 ; Stand am 1. Januar 2007)
+
+Verordnung<br>über das Strafregister, die Leumundsberichte und die Leumundszeugnisse
+
+Vom 28.09.1994 (Stand 01.01.2007)
 
 Der Landrat des Kantons Uri,
-gestützt auf die Verordnung vom 1. Dezember 1999 über das automatisierte
-Strafregister 2 und auf Artikel 90 Absatz 2 der Kantonsverfassung 3 ,
-beschliesst: 4
 
-1. Abschnitt:
+gestützt auf die Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister[^1] und auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101), \*
 
-Allgemeine Bestimmungen
+beschliesst:
 
-Artikel 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
+###### Artikel 1 Zweck
 
-1 Diese Verordnung bezweckt, die Bestimmungen des Bundesrechts über
+<sup>1</sup> Diese Verordnung bezweckt, die Bestimmungen des Bundesrechts über das Strafregister zu vollziehen.
 
-das Strafregister zu vollziehen.
-2 Sie regelt die Leumundsberichte und die Leumundszeugnisse.
+<sup>2</sup> Sie regelt die Leumundsberichte und die Leumundszeugnisse.
 
-Artikel 2
+###### Artikel 2 Aufsicht
 
-Aufsicht
+<sup>1</sup> Die zuständige Direktion[^2] beaufsichtigt den Vollzug dieser Verordnung.
 
-Die zuständige Direktion 5 beaufsichtigt den Vollzug dieser Verordnung.
+# 2 Strafregister
 
-___________
-1
+###### Artikel 3 \* Zuständigkeit
 
-AB vom 7. Oktober 1994.
-Jetzt Verordnung vom 29. September 2006 über das Strafregister
-(VOSTRA-Verordnung; SR 331)
-3
-RB 1.1101
-4
-Fassung gemäss LRB vom 9. Februar 2000, in Kraft gesetzt auf den 1. Juli 2000
-(AB vom 18. Februar 2000).
-5
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-2
+<sup>1</sup> Das zuständige Amt[^3] ist die kantonale Koordinationsstelle.
 
-1
+<sup>2</sup> Es bearbeitet Personendaten im automatisierten Strafregister.
 
-3.9323
-2. Abschnitt:
+<sup>3</sup> … \*
 
-Strafregister
+###### Artikel 4 \* Datenbearbeitung und Einsicht
 
-Artikel 3 6
+<sup>1</sup> Die Bearbeitung der Personendaten und die Einsichtnahme ins automatisierte Strafregister richten sich nach den Bestimmungen des Bundesrechts.
 
-Zuständigkeit
+###### Artikel 5 \* …
 
-1 Das zuständige Amt 7 ist die kantonale Koordinationsstelle.
-2 Es bearbeitet Personendaten im automatisierten Strafregister.
-3 …8
+# 3 Leumundsbericht und Leumundszeugnis
 
-Artikel 4 9
+###### Artikel 6 Begriff
 
-Datenbearbeitung und Einsicht
+<sup>1</sup> Der Leumundsbericht gibt Auskunft über Tatsachen, die das Vorleben und die persönlichen Verhältnisse der gefragten Person betreffen.
 
-Die Bearbeitung der Personendaten und die Einsichtnahme ins automatisierte Strafregister richten sich nach den Bestimmungen des Bundesrechts.
-Artikel 5 10
-3. Abschnitt:
+<sup>2</sup> Das Leumundszeugnis nennt die Personalien der gefragten Person und äussert sich zur Frage, ob diese einen unbescholtenen Leumund hat. In der Regel genügt hiefür der Auszug aus dem automatisierten Strafregister. \*
 
-Leumundsbericht und Leumundszeugnis
+###### Artikel 7 Ausstellung
 
-Artikel 6
+<sup>1</sup> Das Polizeikommando stellt die Leumundsberichte aus.
 
-Begriff
+<sup>2</sup> Die zuständige Behörde oder Amtsstelle der Wohnsitzgemeinde stellt für ihre Einwohner Leumundszeugnisse aus. Die frühere Wohnsitzgemeinde oder die Heimatgemeinde ist zur Mithilfe verpflichtet.
 
-1 Der Leumundsbericht gibt Auskunft über Tatsachen, die das Vorleben und
+###### Artikel 8 Bezugsberechtigung
 
-die persönlichen Verhältnisse der gefragten Person betreffen.
-2 Das Leumundszeugnis nennt die Personalien der gefragten Person und
+<sup>1</sup> Leumundsberichte können auf schriftliches Gesuch hin von den Strafuntersuchungsbehörden, den richterlichen Behörden und den Verwaltungsinstanzen im Zusammenhang mit einem Administrativverfahren im Sinne des Strassenverkehrsgesetzes (SR 741.01) sowie von weiteren Amtsstellen und Behörden, die sich über eine entsprechende Rechtsgrundlage ausweisen, bezogen werden.
 
-äussert sich zur Frage, ob diese einen unbescholtenen Leumund hat. In der
-Regel genügt hiefür der Auszug aus dem automatisierten Strafregister. 11
-Artikel 7
+<sup>2</sup> Leumundszeugnisse können auf schriftliches Gesuch hin beziehen:
 
-Ausstellung
+- a) Behörden und Amtsstellen
+- b) Privatpersonen über sich selbst
 
-1 Das Polizeikommando stellt die Leumundsberichte aus.
-2 Die zuständige Behörde oder Amtsstelle der Wohnsitzgemeinde stellt für
+<sup>3</sup> Die ersuchende Behörde oder Amtsstelle hat einen genügenden Grund für ihr Begehren nachzuweisen. Privatpersonen haben sich nur über ihre Person auszuweisen.
 
-ihre Einwohner Leumundszeugnisse aus. Die frühere Wohnsitzgemeinde
-oder die Heimatgemeinde ist zur Mithilfe verpflichtet.
+###### Artikel 9 Verwendung
 
-___________
-6
+<sup>1</sup> Leumundsberichte und Leumundszeugnisse dürfen nur für den Zweck verwendet werden, für den sie verlangt und ausgestellt worden sind.
 
-Fassung gemäss LRB vom 9. Februar 2000, in Kraft gesetzt auf den 1. Juli 2000
-(AB vom 18. Februar 2000).
-7
-Amt für Justiz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-8
-Aufgehoben durch LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 7. Juli 2006).
-9
-Fassung gemäss LRB vom 9. Februar 2000, in Kraft gesetzt auf den 1. Juli 2000
-(AB vom 18. Februar 2000).
-10
-Aufgehoben durch LRB vom 9. Februar 2000, in Kraft gesetzt auf den 1. Juli 2000
-(AB vom 18. Februar 2000).
-11
-Fassung gemäss LRB vom 9. Februar 2000, in Kraft gesetzt auf den 1. Juli 2000
-(AB vom 18. Februar 2000).
+###### Artikel 10 Einsichtsrecht
 
-2
+<sup>1</sup> Jede Person, über die ein Leumundsbericht bzw. ein Leumundszeugnis ausgestellt wurde, hat das Recht, diese einzusehen und dazu Stellung zu nehmen. Das Polizeikommando beziehungsweise die Wohnsitzgemeinde hat ihr das mitzuteilen. Ihre Ergänzungen und Berichtigungen sind auf dem Leumundsbericht bzw. dem Leumundszeugnis schriftlich festzuhalten.
 
-3.9323
-Artikel 8
+###### Artikel 11
 
-Bezugsberechtigung
+<sup>1</sup> Die Gebühren für Amtshandlungen des Kantons richten sich nach der Gebührenverordnung (RB 3.2512) und dem Gebührenreglement (RB 3.2521).
 
-1 Leumundsberichte
+<sup>2</sup> Die Einwohnergemeinden erheben die Gebühren nach den Bestimmungen der Gemeindesatzung.
 
-können auf schriftliches Gesuch hin von den Strafuntersuchungsbehörden, den richterlichen Behörden und den Verwaltungsinstanzen im Zusammenhang mit einem Administrativverfahren im Sinne
-des Strassenverkehrsgesetzes 12 sowie von weiteren Amtsstellen und
-Behörden, die sich über eine entsprechende Rechtsgrundlage ausweisen,
-bezogen werden.
-2 Leumundszeugnisse können auf schriftliches Gesuch hin beziehen:
-a) Behörden und Amtsstellen;
-b) Privatpersonen über sich selbst.
-3 Die ersuchende Behörde oder Amtsstelle hat einen genügenden Grund für
-ihr Begehren nachzuweisen. Privatpersonen haben sich nur über ihre Person auszuweisen.
-Artikel 9
+# 4 Schlussbestimmungen
 
-Verwendung
+###### Artikel 12 Aufhebung bisherigen Rechts
 
-Leumundsberichte und Leumundszeugnisse dürfen nur für den Zweck verwendet werden, für den sie verlangt und ausgestellt worden sind.
-Artikel 10
+<sup>1</sup> Die Verordnung vom 24. März 1943 über das kantonale Strafregister, die Strafkontrolle und die Ausstellung von Leumundszeugnissen wird aufgehoben.
 
-Einsichtsrecht
+###### Artikel 13 Änderung bisherigen Rechts[^4]
 
-Jede Person, über die ein Leumundsbericht bzw. ein Leumundszeugnis
-ausgestellt wurde, hat das Recht, diese einzusehen und dazu Stellung zu
-nehmen. Das Polizeikommando beziehungsweise die Wohnsitzgemeinde
-hat ihr das mitzuteilen. Ihre Ergänzungen und Berichtigungen sind auf dem
-Leumundsbericht bzw. dem Leumundszeugnis schriftlich festzuhalten.
-Artikel 11
-1 Die Gebühren für Amtshandlungen des Kantons richten sich nach der Ge-
+###### Artikel 14 Inkrafttreten
 
-bührenverordnung 13 und dem Gebührenreglement 14 .
-2 Die Einwohnergemeinden erheben die Gebühren nach den Bestimmungen
-der Gemeindesatzung.
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum. Sie tritt am 1. Januar 1995 in Kraft.
 
-___________
-12
-13
-14
+AB 07.10.1994
 
-SR 741.01
-RB 3.2512
-RB 3.2521
+# Änderungstabelle - Nach Beschluss
 
-3
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 28.09.1994 | 01.01.1995 | Erlass | Erstfassung | AB 07.10.1994 |
+| 09.02.2000 | 01.07.2000 | Artikel 3 | totalrevidiert | AB 18.02.2000 |
+| 09.02.2000 | 01.07.2000 | Artikel 4 | totalrevidiert | AB 18.02.2000 |
+| 09.02.2000 | 01.07.2000 | Artikel 5 | aufgehoben | AB 18.02.2000 |
+| 09.02.2000 | 01.07.2000 | Artikel 6 Abs. 2 | geändert | AB 18.02.2000 |
+| 14.06.2006 | 01.01.2007 | Ingress | geändert | AB 07.07.2006 |
+| 14.06.2006 | 01.01.2007 | Artikel 3 Abs. 3 | aufgehoben | AB 07.07.2006 |
 
-3.9323
-4. Abschnitt:
+# Änderungstabelle - Nach Artikel
 
-Schlussbestimmungen
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.09.1994 | 01.01.1995 | Erstfassung | AB 07.10.1994 |
+| Ingress | 14.06.2006 | 01.01.2007 | geändert | AB 07.07.2006 |
+| Artikel 3 | 09.02.2000 | 01.07.2000 | totalrevidiert | AB 18.02.2000 |
+| Artikel 3 Abs. 3 | 14.06.2006 | 01.01.2007 | aufgehoben | AB 07.07.2006 |
+| Artikel 4 | 09.02.2000 | 01.07.2000 | totalrevidiert | AB 18.02.2000 |
+| Artikel 5 | 09.02.2000 | 01.07.2000 | aufgehoben | AB 18.02.2000 |
+| Artikel 6 Abs. 2 | 09.02.2000 | 01.07.2000 | geändert | AB 18.02.2000 |
 
-Artikel 12
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 24. März 1943 über das kantonale Strafregister, die
-Strafkontrolle und die Ausstellung von Leumundszeugnissen 15 wird
-aufgehoben.
-Artikel 13
-...
-
-Änderung bisherigen Rechts
-
-16
-
-Artikel 14
-
-Inkrafttreten
-
-Diese Verordnung untersteht dem fakultativen Referendum. Sie tritt am
-1. Januar 1985 in Kraft.
-
-Im Namen des Landrates
-Der Präsident: Stefan Küttel
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-15
-16
-
-4
-
-RB 3.9323
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+[^1]: Jetzt Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung; SR 331).
+[^2]: Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Amt für Justiz; siehe Organisationsreglement (RB 2.3322).
+[^4]: Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
