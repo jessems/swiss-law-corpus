@@ -4,8 +4,8 @@ sr: "742.141.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/565_565_565"
 title: "Bundesgesetz vom 5. Oktober 1990 über die Anschlussgleise"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/565_565_565/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-565_565_565-20010101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/565_565_565/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-565_565_565-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 742.141.5
 
-vom 5. Oktober 1990 (Stand am 3. Oktober 2000)
+vom 5. Oktober 1990 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22ter, 26 und 64 der Bundesverfassung1,2
@@ -55,7 +55,8 @@ oder dem Stammgleis und dem Gleis eines Nachanschliessers liegt;
 
 c.
 
-Nachanschliesser: der Anschliesser, der das Gleis eines Voranschliessers benützen muss, um zum Bahnnetz oder zum Stammgleis zu gelangen;
+Nachanschliesser: der Anschliesser, der das Gleis eines Voranschliessers
+benützen muss, um zum Bahnnetz oder zum Stammgleis zu gelangen;
 
 d.
 
@@ -74,18 +75,13 @@ g.
 
 Stammgleise: die Gleise, die vom Bahnnetz aus verschiedene Verbindungsgleise erschliessen;
 
-h.
-
-Verbindungsgleise: die Gleise, die den Anschliesser mit dem Bahnnetz, mit
-dem Stammgleis oder mit dem Gleis eines Voranschliessers verbinden;
-
 AS 1992 565
 1
-[BS 1 3; AS 1969 1249]. Den genannten Bestimmungen entsprechen heute Art. 26, 36,
-87 und 122 der BV vom 18. April 1999 (SR 101).
+[BS 1 3; AS 1969 1249]. Den genannten Bestimmungen entsprechen heute Art. 26, 36, 87
+und 122 der BV vom 18. April 1999 (SR 101).
 2
 Fassung gemäss Anhang Ziff. 19 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan.2001 (SR 272).
+seit 1. Jan. 2001 (SR 272).
 3
 BBl 1988 III 1438
 
@@ -95,9 +91,15 @@ BBl 1988 III 1438
 
 Eisenbahnen
 
+h.
+
+Verbindungsgleise: die Gleise, die den Anschliesser mit dem Bahnnetz, mit
+dem Stammgleis oder mit dem Gleis eines Voranschliessers verbinden;
+
 i.
 
-Ladegleise: die Gleise auf Bahngebiet, die von einem oder mehreren Anschliessern benützt werden und nicht der Bahn gehören;
+Ladegleise: die Gleise auf Bahngebiet, die von einem oder mehreren
+Anschliessern benützt werden und nicht der Bahn gehören;
 
 k.
 
@@ -114,7 +116,8 @@ Art. 3
 Pflicht zur Anschlussgewährung
 
 Die Bahn muss den Anschluss an ihr Netz gewähren, wenn dieser weder Abwicklung
-und Sicherheit des Bahnbetriebes noch den künftigen Ausbau der Bahnanlagen beeinträchtigt und ein Bedürfnis ausgewiesen ist. Sie darf daran keine unverhältnismässigen Bedingungen knüpfen.
+und Sicherheit des Bahnbetriebes noch den künftigen Ausbau der Bahnanlagen
+beeinträchtigt und ein Bedürfnis ausgewiesen ist. Sie darf daran keine unverhältnismässigen Bedingungen knüpfen.
 Art. 4
 
 Eigentumsverhältnisse
@@ -125,12 +128,12 @@ tümer haben.
 2 Das Recht, ein Anschlussgleis zu erstellen und zu benützen, kann als Dienstbarkeit
 
 im Grundbuch eingetragen werden.
-3 Ist das Recht, ein Anschlussgleis zu erstellen und zu benützen, als Dienstbarkeit er-
+3 Ist das Recht, ein Anschlussgleis zu erstellen und zu benützen, als Dienstbarkeit
 
-richtet und ist der belastete Grundeigentümer selbst nicht Anschliesser, so wird vermutet, dass der Berechtigte Eigentümer des Anschlussgleises ist.
-4 Haben mehrere Personen
+errichtet und ist der belastete Grundeigentümer selbst nicht Anschliesser, so wird
+vermutet, dass der Berechtigte Eigentümer des Anschlussgleises ist.
+4 Haben mehrere Personen Eigentum an einem Anschlussgleis, so sind sie daran
 
-Eigentum an einem Anschlussgleis, so sind sie daran
 Miteigentümer zu gleichen Teilen, wenn nichts anderes vereinbart oder vom Richter
 festgelegt ist und wenn nicht von Gesetzes wegen Gesamteigentum besteht.
 Art. 5
@@ -142,17 +145,9 @@ Erschliessung
 men der Raumplanung dafür, dass die Industrie- und Gewerbezonen mit Anschlussgleisen erschlossen werden.
 2 Muss ein bestehender Nutzungsplan zu diesem Zwecke ergänzt werden, so ent-
 
-scheidet über die Linienführung der Anschlussgleise die für den Erlass von Planungszonen (Art. 27 des Raumplanungsgesetzes4 zuständige kantonale Behörde.
+scheidet über die Linienführung der Anschlussgleise die für den Erlass von Planungszonen (Art. 27 des Raumplanungsgesetzes vom 22. Juni 19794) zuständige
+kantonale Behörde.
 
-2. Abschnitt:
-Beziehungen zwischen Bahn, Anschliessern und Mitbenützern
-Art. 6
-
-Anschlussvertrag
-
-1 Bahn und Anschliesser regeln ihre Beziehungen in einem Anschlussvertrag, na-
-
-mentlich über den Bau, den Betrieb und die Instandhaltung des Anschlussgleises.
 4
 
 2
@@ -162,6 +157,17 @@ SR 700
 Anschlussgleisegesetz
 
 742.141.5
+
+2. Abschnitt:
+Beziehungen zwischen Bahn, Anschliessern und Mitbenützern
+Art. 6
+
+Anschlussvertrag
+
+1 Bahn
+
+und Anschliesser regeln ihre Beziehungen in einem Anschlussvertrag,
+namentlich über den Bau, den Betrieb und die Instandhaltung des Anschlussgleises.
 
 2 Dem Anschlussgleisvertrag ist ein Situationsplan beizufügen, der über die von der
 
@@ -211,15 +217,21 @@ Art. 10
 
 Pflichten der Voranschliesser
 
-1 Jeder
+1 Jeder Anschliesser muss Nachanschlüsse und die Benützung seines Anschluss-
 
-Anschliesser muss Nachanschlüsse und die Benützung seines Anschlussgleises durch die Bahn und Nachanschliesser gegen volle Entschädigung dulden,
+gleises durch die Bahn und Nachanschliesser gegen volle Entschädigung dulden,
 wenn sich der Anschluss an das Bahnnetz nicht auf andere Weise zweckmässiger
 herstellen lässt.
-
 2 Rechtfertigen es die Umstände und ist es zumutbar, so sind die Anschlussgleise so
 
 zu bauen, dass Nachanschlüsse möglich bleiben.
+
+3
+
+742.141.5
+
+Eisenbahnen
+
 3 Der Voranschliesser muss sein Anschlussgleis für die Durchfahrt von Rollmaterial,
 
 das für die Nachanschliesser bestimmt ist, anpassen. Die Nachanschliesser tragen die
@@ -230,12 +242,6 @@ Art. 11
 Kosten
 
 1 Wird nichts anderes vereinbart, so trägt der Anschliesser die Kosten von:
-
-3
-
-742.141.5
-
-Eisenbahnen
 
 a.
 
@@ -263,7 +269,7 @@ der Gesetzgebung über die Eisenbahnen und über die elektrischen Anlagen auch f
 den Bau, den Betrieb und die Instandhaltung von Anschlussgleisen.
 2 Das Bundesgesetz vom 28. März 19056 betreffend die Haftpflicht der Eisenbahn-
 
-und Dampfschiffahrtsunternehmungen und der Post gilt auch für die Anschlussgleise.
+und Dampfschifffahrtsunternehmungen und der Post gilt auch für die Anschlussgleise.
 3 Die bundesrechtlichen und die internationalen Vorschriften über den Transport auf
 
 Eisenbahnen sowie die Vorschriften für den Eisenbahnverkehr gelten auch für den
@@ -276,24 +282,8 @@ Kreuzungen eines Anschlussgleises mit Strassen und andern Anlagen
 
 nalisierung und Betrieb von Bahnübergängen gelten sinngemäss für Kreuzungen von
 Anschlussgleisen mit Strassen und andern Anlagen.
-2 Anschlussgleise
-
-auf privaten Strassen und Plätzen müssen signalisiert werden,
+2 Anschlussgleise auf privaten Strassen und Plätzen müssen signalisiert werden,
 wenn die Sicherheit des Verkehrs oder besondere örtliche Verhältnisse es verlangen.
-Art. 14
-
-Aufgaben und Befugnisse der Bahn
-
-1 Die Bahn kann das Anschlussgleis und die Betriebsmittel jederzeit kontrollieren
-
-und wenn nötig Anpassungen oder Ergänzungen verlangen.
-2 Sie kann die Anschlussvorrichtungen auf Kosten des Anschliessers selbst instand-
-
-halten.
-3 Die Bahn regelt und überwacht die bahnbetriebliche Ausbildung des Personals des
-
-Anschliessers und der Mitbenützer. Sie kontrolliert periodisch, ob das Personal die
-Bahnbetriebs- und -sicherheitsvorschriften einhält.
 
 5
 6
@@ -301,15 +291,29 @@ Bahnbetriebs- und -sicherheitsvorschriften einhält.
 4
 
 SR 725.116.2
-SR 221.112.742. Heute: BG über die Haftpflicht der Eisenbahn- und Dampfschiffahrtsunternehmungen und der Schweizerischen Post
+SR 221.112.742. Heute: BG über die Haftpflicht der Eisenbahn- und Dampfschifffahrtsunternehmungen und der Schweizerischen Post.
 
 Anschlussgleisegesetz
 
+Art. 14
+
 742.141.5
 
-4 Gefährdet oder verletzt ein Anschliesser die betrieblichen oder die Sicherheitsin-
+Aufgaben und Befugnisse der Bahn
 
-teressen der Bahn, eines anderen Anschliessers oder eines Mitbenützers, so ordnet
+1 Die Bahn kann das Anschlussgleis und die Betriebsmittel jederzeit kontrollieren
+
+und wenn nötig Anpassungen oder Ergänzungen verlangen.
+2 Sie kann die Anschlussvorrichtungen auf Kosten des Anschliessers selbst instand
+
+halten.
+3 Die Bahn regelt und überwacht die bahnbetriebliche Ausbildung des Personals des
+
+Anschliessers und der Mitbenützer. Sie kontrolliert periodisch, ob das Personal die
+Bahnbetriebs- und -sicherheitsvorschriften einhält.
+4 Gefährdet oder verletzt ein Anschliesser die betrieblichen oder die Sicherheits-
+
+interessen der Bahn, eines anderen Anschliessers oder eines Mitbenützers, so ordnet
 die Aufsichtsbehörde die notwendigen Massnahmen an.
 Art. 15
 
@@ -327,7 +331,8 @@ die Sicherheit des Bahnbetriebes es bedingt;
 
 c.
 
-das Anschlussgleis seit fünf Jahren nicht mehr betrieben wird und sein Betrieb auch in naher Zukunft nicht wahrscheinlich erscheint.
+das Anschlussgleis seit fünf Jahren nicht mehr betrieben wird und sein
+Betrieb auch in naher Zukunft nicht wahrscheinlich erscheint.
 
 2 Der Anschliesser beteiligt sich an den Kosten, soweit ihm daraus Vorteile erwach-
 
@@ -337,12 +342,24 @@ sen.
 Art. 16
 1 Mit der Genehmigung des Nutzungsplans (Art. 5) ist das Enteignungsrecht (Art. 1
 
-des Enteignungsgesetzes7 für Anschlussgleise erteilt.
+des Enteignungsgesetzes vom 20. Juni 19307, EntG) für Anschlussgleise erteilt.
 2 Enteignungsberechtigt ist das für die Nutzungsplanung zuständige Gemeinwesen.
+
 Es kann sein Enteignungsrecht mit schriftlicher Erklärung einem Anschliesser übertragen.
 3 Das Enteignungsverfahren beschränkt sich auf die Behandlung der angemeldeten
-Forderungen (Art. 30 Abs. 1 Bst. c des Enteignungsgesetzes). Einsprachen gegen die
-Enteignung sowie Begehren, die eine Planänderung bezwecken, sind ausgeschlossen.
+
+Forderungen (Art. 30 Abs. 1 Bst. c des EntG). Einsprachen gegen die Enteignung
+sowie Begehren, die eine Planänderung bezwecken, sind ausgeschlossen.
+
+7
+
+SR 711
+
+5
+
+742.141.5
+
+Eisenbahnen
 
 5. Abschnitt: Verfahren
 Art. 17
@@ -355,28 +372,12 @@ Netz anschliessen. Das Bundesamt für Verkehr beaufsichtigt alle übrigen Anschl
 2 Können sich die Schweizerischen Bundesbahnen mit den beteiligten Dritten nicht
 
 verständigen, so entscheidet das Bundesamt für Verkehr.
-3 Die Aufsichtsbehörde kann jederzeit verlangen, dass der Vertrag, die Pläne oder
+3 Die Aufsichtsbehörde kann jederzeit verlangen, dass der Vertrag, die Pläne oder die
 
-die Dienstvorschriften geändert oder angepasst werden.8 Sie kann jederzeit Bau, Be-
+Dienstvorschriften geändert oder angepasst werden.8 Sie kann jederzeit Bau, Betrieb
+und Instandhaltung des Anschlussgleises kontrollieren und die notwendigen Massnahmen anordnen.
+4 Bahn und Anschliesser müssen der Aufsichtsbehörde kostenlos das notwendige
 
-7
-8
-
-SR 711
-Fassung gemäss Ziff. I 13 des BG vom 24. März 1995 über die Sanierungsmassnahmen
-1994, in Kraft seit 1. Jan. 1996 (AS 1995 3517 5365; BBl 1995 I 89).
-
-5
-
-742.141.5
-
-Eisenbahnen
-
-trieb und Instandhaltung des Anschlussgleises kontrollieren und die notwendigen
-Massnahmen anordnen.
-4 Bahn
-
-und Anschliesser müssen der Aufsichtsbehörde kostenlos das notwendige
 Personal und Material zur Verfügung stellen und ihr alle erforderlichen Auskünfte
 erteilen.
 Art. 18
@@ -407,7 +408,26 @@ Art. 20
 Betriebsbewilligung
 
 Das Anschlussgleis und die Betriebsmittel dürfen nur mit der Bewilligung der Aufsichtsbehörde in Betrieb genommen werden.
+
+8
+9
+10
+11
+
+6
+
+Fassung gemäss Ziff. I 13 des BG vom 24. März 1995 über die Sanierungsmassnahmen
+1994, in Kraft seit 1. Jan. 1996 (AS 1995 3517 5365; BBl 1995 I 89).
+SR 742.101
+Fassung gemäss Ziff. I 13 des BG vom 24. März 1995 über die Sanierungsmassnahmen
+1994, in Kraft seit 1. Jan. 1996 (AS 1995 3517 5365; BBl 1995 I 89).
+SR 742.101
+
+Anschlussgleisegesetz
+
 Art. 21
+
+742.141.5
 
 Rechtsschutz
 
@@ -428,39 +448,22 @@ Strassen und andern Anlagen sowie auf die Fahrzeuge;
 
 d.
 
-die Erfordernisse der Sicherheit bei Bau, Betrieb und Instandhaltung des Anschlussgleises;
+die Erfordernisse der Sicherheit bei Bau, Betrieb und Instandhaltung des
+Anschlussgleises;
 
 e.
 
 die Anpassung und die Beseitigung des Anschlussgleises.
 
-2 Das Verfahren richtet sich nach der Gesetzgebung über die Organisation der Bun-
+2 Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundes-
 
-desrechtspflege.
-9
-10
-11
-12
-
-6
-
-SR 742.101
-Fassung gemäss Ziff. I 13 des BG vom 24. März 1995 über die Sanierungsmassnahmen
-1994, in Kraft seit 1. Jan. 1996 (AS 1995 3517 5365; BBl 1995 I 89).
-SR 742.101
-SR 742.101
-
-Anschlussgleisegesetz
-
-742.141.5
-
+rechtspflege.13
 3 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Enteignungsverfah-
 
-ren nach dem Enteignungsgesetz13. Wird mit der Genehmigung des Nutzungsplans
-über Einsprachen gegen die Enteignung entschieden, so unterliegt der Entscheid der
-Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+ren nach dem EntG14. ...15
 4 Über Streitigkeiten zwischen Bahn, Anschliessern und Mitbenützern entscheidet
-der Zivilrichter.14
+
+der Zivilrichter.16
 
 6. Abschnitt: Schlussbestimmungen
 Art. 22
@@ -472,7 +475,7 @@ Art. 23
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 19. Dezember 187415 über die Rechtsverhältnisse der Verbindungsgleise zwischen dem Schweizerischen Eisenbahnnetz und gewerblichen
+Das Bundesgesetz vom 19. Dezember 187417 über die Rechtsverhältnisse der Verbindungsgleise zwischen dem Schweizerischen Eisenbahnnetz und gewerblichen
 Anstalten wird aufgehoben.
 Art. 24
 
@@ -480,30 +483,40 @@ Art. 24
 
 Die bestehenden Verträge über die Anschlussgleise müssen innert fünf Jahren nach
 Inkrafttreten dieses Gesetzes angepasst werden.
+
+12
+13
+14
+15
+16
+17
+
+SR 742.101
+Fassung gemäss Anhang Ziff. 76 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 711
+Satz aufgehoben durch Anhang Ziff. 76 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 19 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
+seit 1. Jan. 2001 (SR 272).
+[BS 7 23]
+
+7
+
+742.141.5
 Art. 25
+
+Eisenbahnen
 
 Referendum, Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 15. März 199216
+Datum des Inkrafttretens: 15. März 199218
 
-13
-14
-15
-16
-
-SR 711
-Fassung gemäss Anhang Ziff. 19 des Gerichtsstandsgesetzes vom 24. März 2000, in
-Kraft seit 1. Jan. 2001 (SR 272).
-[BS 7 23]
-BRB vom 26. Febr. 1992 (AS 1992 572).
-
-7
-
-742.141.5
+18
 
 8
 
-Eisenbahnen
+BRB vom 26. Febr. 1992 (AS 1992 572).
