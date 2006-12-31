@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Loi fédérale du 3 octobre 2003 sur la Banque nationale suisse (Loi sur la Banque nationale, LBN)"
 short: "LBN"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la Banque nationale suisse
 951.11
 
 (Loi sur la Banque nationale, LBN)
-du 3 octobre 2003 (Etat le 13 avril 2004)
+du 3 octobre 2003 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 99, 100 et 123 de la Constitution1,
@@ -489,7 +489,7 @@ autre manière à la connaissance du public; une telle mesure doit être précé
 
 Art. 24
 
-Disposition pénale
+Disposition pénale5
 
 1 Sera punie des arrêts ou d’une amende de 200 000 francs au plus toute personne
 
@@ -509,7 +509,7 @@ aura fait obstruction à un contrôle effectué ou ordonné par la Banque nation
 plus.
 3 Les infractions sont poursuivies et jugées par le département conformément aux
 
-dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif5.
+dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif6.
 4 La poursuite des infractions se prescrit par cinq ans.
 
 Chapitre 4
@@ -526,21 +526,26 @@ Capital-actions et forme des actions
 
 en 100 000 actions nominatives d’une valeur nominale de 250 francs. Les actions
 sont entièrement libérées.
-2 En lieu et place d’actions, la Banque nationale peut émettre des certificats portant
-
-sur plusieurs actions. Elle peut en outre renoncer à l’impression et à la livraison de
-titres d’actions. Le conseil de banque règle les modalités.
 5
+
+6
 
 8
 
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 RS 313.0
 
 Loi sur la Banque nationale
 
-Art. 26
-
 951.11
+
+2 En lieu et place d’actions, la Banque nationale peut émettre des certificats portant
+
+sur plusieurs actions. Elle peut en outre renoncer à l’impression et à la livraison de
+titres d’actions. Le conseil de banque règle les modalités.
+Art. 26
 
 Registre des actions et restrictions à la transmissibilité
 
@@ -551,7 +556,7 @@ au registre des actions. Le conseil de banque règle les modalités de l’inscr
 
 d’un actionnaire est limitée à 100 actions. Cette restriction ne
 s’applique pas aux collectivités et aux établissements suisses de droit public ni aux
-banques cantonales au sens de l’art. 3a de la loi du 8 novembre 1934 sur les banques6.
+banques cantonales au sens de l’art. 3a de la loi du 8 novembre 1934 sur les banques7.
 3 L’inscription est refusée si l’acquéreur, en dépit de la demande de la Banque natio-
 
 nale, ne déclare pas expressément qu’il a acquis et qu’il détient les actions en son
@@ -592,23 +597,22 @@ ves monétaires au niveau requis par la politique monétaire. Ce faisant, elle s
 sur l’évolution de l’économie suisse.
 2 Le produit restant représente le bénéfice pouvant être versé.
 
-Art. 31
-
-Répartition du bénéfice
-
-1 Sur le bénéfice porté au bilan, un dividende représentant au maximum 6 % du
-
-capital-actions est versé.
-6
+7
 
 RS 952.0
 
 9
 
 951.11
+Art. 31
 
 Crédit
 
+Répartition du bénéfice
+
+1 Sur le bénéfice porté au bilan, un dividende représentant au maximum 6 % du
+
+capital-actions est versé.
 2 La part du bénéfice qui dépasse le dividende revient pour un tiers à la Confédéra-
 
 tion et pour deux tiers aux cantons. Le département et la Banque nationale conviennent pour une période donnée du montant annuel du bénéfice versé à la Confédération et aux cantons, dans le but d’assurer une répartition constante à moyen terme.
@@ -654,7 +658,14 @@ Fonctionnement
 de banque, sur demande de l’organe de révision ou si des actionnaires représentant
 ensemble 10 % au moins du capital-actions le requièrent par écrit en indiquant les
 objets à inscrire à l’ordre du jour ainsi que leurs propositions.
+
+10
+
+Loi sur la Banque nationale
+
 Art. 35
+
+951.11
 
 Convocation et ordre du jour
 
@@ -665,13 +676,7 @@ président du conseil de banque convoque l’assemblée générale, par écrit,
 
 2 La convocation précise les objets portés à l’ordre du jour et les propositions du
 
-conseil de banque. Sont également portées à l’ordre du jour les propositions présentées par 20 actionnaires au moins, pour autant que ces propositions aient été soumi10
-
-Loi sur la Banque nationale
-
-951.11
-
-ses au président du conseil de banque par écrit et suffisamment tôt avant l’envoi de
+conseil de banque. Sont également portées à l’ordre du jour les propositions présentées par 20 actionnaires au moins, pour autant que ces propositions aient été soumises au président du conseil de banque par écrit et suffisamment tôt avant l’envoi de
 la convocation.
 3 Aucune décision ne peut être prise sur des objets qui n’ont pas été portés à l’ordre
 du jour.
@@ -728,6 +733,12 @@ président a voix prépondérante.
 2 Les votes et les élections ont lieu à main levée. Ils ont lieu au scrutin secret sur
 décision du président ou sur demande de 20 actionnaires présents.
 
+11
+
+951.11
+
+Crédit
+
 Section 3
 
 Conseil de banque
@@ -744,12 +755,7 @@ membres et l’assemblée générale en élit cinq.
 4 Le mandat des membres du conseil de banque est renouvelable. La durée totale de
 
 leur mandat ne peut excéder douze ans.
-11
-
-951.11
 Art. 40
-
-Crédit
 
 Conditions
 
@@ -798,6 +804,10 @@ b.
 il décide de la création ou de la suppression de succursales, d’agences et de
 représentations;
 
+Loi sur la Banque nationale
+
+951.11
+
 c.
 
 il peut constituer des conseils consultatifs auprès des comptoirs de la Banque
@@ -822,13 +832,7 @@ il prépare l’assemblée générale et exécute ses décisions;
 
 h.
 
-il établit les propositions de nomination des membres de la direction
-générale et de leurs suppléants et peut proposer des révocations au Conseil
-fédéral;
-
-Loi sur la Banque nationale
-
-951.11
+il établit les propositions de nomination des membres de la direction générale et de leurs suppléants et peut proposer des révocations au Conseil fédéral;
 
 i.
 
@@ -839,7 +843,7 @@ j.
 
 il fixe dans un règlement le montant des indemnités de ses membres ainsi
 que le salaire des membres de la direction générale; l’art. 6a, al. 1 à 6, de la
-loi du 24 mars 2000 sur le personnel de la Confédération7 est applicable par
+loi du 24 mars 2000 sur le personnel de la Confédération8 est applicable par
 analogie;
 
 k.
@@ -880,6 +884,17 @@ Conditions
 
 chable et avoir une expérience reconnue dans les domaines monétaire, bancaire et
 financier. Ils doivent être de nationalité suisse et avoir leur domicile en Suisse.
+
+8
+
+RS 172.220.1
+
+13
+
+951.11
+
+Crédit
+
 2 Ils ne peuvent exercer aucune autre activité professionnelle ou commerciale ni
 
 aucune fonction au service de la Confédération ou d’un canton. Le conseil de banque peut autoriser des exceptions si l’exercice de tels mandats est utile à
@@ -895,16 +910,6 @@ Révocation et nomination d’un remplaçant
 
 Conseil fédéral pendant la durée de son mandat, sur proposition du conseil de banque, s’il ne remplit plus les conditions nécessaires à l’exercice de son mandat ou s’il
 a commis une faute grave.
-7
-
-RS 172.220.1
-
-13
-
-951.11
-
-Crédit
-
 2 En pareil cas, le Conseil fédéral nomme un remplaçant conformément à l’art. 43.
 
 Le remplaçant est nommé pour le reste de la durée du mandat.
@@ -952,6 +957,10 @@ commercial.
 
 3 La répartition des tâches est fixée dans le règlement d’organisation.
 
+14
+
+Loi sur la Banque nationale
+
 Section 5
 
 Organe de révision
@@ -960,12 +969,14 @@ Art. 47
 
 Election et conditions
 
+951.11
+
 1 L’assemblée générale élit l’organe de révision. Cet organe peut être constitué
 
 d’une ou de plusieurs personnes physiques ou morales. Les réviseurs sont élus pour
 un an. Leur mandat est renouvelable.
 2 Les réviseurs doivent avoir les qualifications professionnelles particulières définies
-à l’art. 727b CO8; ils doivent être indépendants du conseil de banque, de la direction
+à l’art. 727b CO9; ils doivent être indépendants du conseil de banque, de la direction
 générale et des principaux actionnaires.
 
 Art. 48
@@ -975,17 +986,6 @@ Tâches
 1 L’organe de révision vérifie si la comptabilité, les comptes annuels et la proposi-
 
 tion d’affectation du bénéfice porté au bilan sont conformes aux exigences légales.
-
-8
-
-14
-
-RS 220
-
-Loi sur la Banque nationale
-
-951.11
-
 2 L’organe de révision peut se renseigner en tout temps sur la gestion de la Banque
 
 nationale. Celle-ci tient tous les documents usuels à sa disposition et lui donne toutes
@@ -1016,13 +1016,24 @@ Echange d’informations
 
 La Banque nationale est autorisée à transmettre aux autorités suisses chargées de la
 surveillance des marchés financiers les renseignements et les documents non accessibles au public dont elles ont besoin pour s’acquitter de leurs tâches.
+
+9
+
+RS 220
+
+15
+
+951.11
+
+Crédit
+
 Art. 51
 
 Responsabilité
 
 1 La responsabilité de la Banque nationale, de ses organes et de ses employés est
 
-régie par la loi du 14 mars 1958 sur la responsabilité9.
+régie par la loi du 14 mars 1958 sur la responsabilité10.
 2 Pour les actes relevant du droit privé, la responsabilité de la Banque nationale, de
 
 ses organes et de ses employés est régie par le droit privé.
@@ -1041,24 +1052,12 @@ sont rendues sous la forme de décisions sujettes à recours.
 2 Les décisions entrées en force qui ordonnent le paiement d’une somme d’argent
 
 sont assimilées à des jugements exécutoires au sens de l’art. 80 de la loi fédérale du
-11 avril 1889 sur la poursuite pour dettes et la faillite10.
-9
-10
+11 avril 1889 sur la poursuite pour dettes et la faillite11.
+Art. 5312
 
-RS 170.32
-RS 281.1
+Voies de droit
 
-15
-
-951.11
-
-Crédit
-
-Art. 53
-
-Juridiction administrative
-
-1 Un recours de droit administratif peut être déposé au Tribunal fédéral contre:
+1 Un recours peut être formé devant le Tribunal administratif fédéral contre:
 
 a.
 
@@ -1070,10 +1069,10 @@ les décisions de révocation d’un membre du conseil de banque ou de la
 direction générale ou d’un suppléant prises par le Conseil fédéral en vertu
 des art. 41 et 45.
 
-2 Une action de droit administratif peut être portée devant le Tribunal fédéral en cas
+2 Une action peut être portée devant le Tribunal fédéral en cas de contestation oppo-
 
-de contestation opposant la Confédération à la Banque nationale, ou la Confédération aux cantons, au sujet des conventions sur les services bancaires visés à l’art. 11
-ou de la convention sur la répartition du bénéfice visée à l’art. 31.
+sant la Confédération aux cantons au sujet de la convention sur la répartition du
+bénéfice visée à l’art. 31.
 Art. 54
 
 Juridiction civile
@@ -1089,6 +1088,20 @@ Abrogation et modification du droit en vigueur
 
 Art. 55
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
+10
+11
+12
+
+16
+
+RS 170.32
+RS 281.1
+Nouvelle teneur selon le ch. 142 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+Loi sur la Banque nationale
+
+951.11
 
 Section 2
 
@@ -1105,22 +1118,12 @@ Art. 57
 
 Réduction du capital-actions et transfert du fonds de réserve
 
-1 Les art. 732 à 735 CO11 ne sont pas applicables à la réduction du capital-actions de
+1 Les art. 732 à 735 CO13 ne sont pas applicables à la réduction du capital-actions de
 
 la Banque nationale, qui passe de 50 millions à 25 millions de francs (art. 25).
 2 Le fonds de réserve est transféré aux provisions visées à l’art. 30, al. 1.
 
-11
-
-16
-
-RS 220
-
-Loi sur la Banque nationale
-
 Art. 58
-
-951.11
 
 Créances inscrites au livre de la dette
 
@@ -1144,11 +1147,13 @@ Art. 59
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:12 1er mai 2004
+Date de l’entrée en vigueur:14 1er mai 2004
 Annexe ch. II/5 art. 4: 1er janvier 2005
 
-12
+13
+14
 
+RS 220
 ACF du 24 mars 2004 (RO 2004 2002)
 
 17
@@ -1165,42 +1170,36 @@ I
 Les actes mentionnés ci-après sont abrogés:
 1.
 
-la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération13;
+la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération15;
 
 2.
 
-la loi du 23 décembre 1953 sur la Banque nationale14;
+la loi du 23 décembre 1953 sur la Banque nationale16;
 
 3.
 
 l’arrêté fédéral du 26 juin 1930 sur la participation de la Banque nationale
-suisse à la Banque des Règlements Internationaux15;
+suisse à la Banque des Règlements Internationaux17;
 
 4.
 
 l’arrêté fédéral du 28 novembre 1996 renouvelant le privilège d’émission de
-la Banque nationale suisse16.
+la Banque nationale suisse18.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194317
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194319
 Art. 98, let. abis
 ...
 Art. 116, let. d
 ...
 
-2. Code des obligations18
-Art. 1028, al. 2
-...
-Art. 1118
-...
-13
-14
 15
 16
 17
 18
+19
 
 18
 
@@ -1209,30 +1208,66 @@ Art. 1118
 2000 1144 annexe ch. 4]
 [RS 6 102]
 [FF 1997 I 792]
-RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 220. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
 
 Loi sur la Banque nationale
 
 951.11
 
-3. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération19
+2. Code des obligations20
+Art. 1028, al. 2
+...
+Art. 1118
+...
+
+3. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération21
 Art. 36, al. 3
 ...
 
-4. Loi fédérale du 18 mars 1994 sur les fonds de placement20
+4. Loi fédérale du 18 mars 1994 sur les fonds de placement22
 Art. 64
 Abrogé
 Art. 70, al. 1, let. d
 Abrogée
 
-5. Loi du 8 novembre 1934 sur les banques21
+5. Loi du 8 novembre 1934 sur les banques23
 Art. 1bis
 ...
 Art. 4
 ...
 Chapitre V (art. 7 à 9)
 Abrogé
+20
+21
+
+22
+23
+
+RS 220. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
+2004 1633 ch. I 6 2143]
+RS 951.31
+RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+19
+
+951.11
+
+Crédit
+
 Art. 23bis, al. 3 et 4
 ...
 Art. 46, al. 1
@@ -1246,30 +1281,17 @@ i.
 
 Art. 48
 ...
-19
-20
-21
-
-RS 611.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 951.31
-RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-19
-
-951.11
 Art. 49, al. 1, let. e
 ...
 
-6. Loi du 24 mars 1995 sur les bourses22
+6. Loi du 24 mars 1995 sur les bourses24
 Art. 10bis
 ...
 Art. 34bis
 ...
 
-22
+24
 
 20
 
 RS 954.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Crédit
