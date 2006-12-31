@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2004-04-09"
-source: "https://www.lexfind.ch/tolv/113714/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/113719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ GS 22, 95. Angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
 BGS 111.1
 
 1
-1. 8. 2004 - 26
+2. A. – 1. 1. 2007 – 0
 
 171.1
 §3
@@ -56,13 +56,37 @@ Kanton und Gemeinden
 Die Gemeinden unterstehen der Aufsicht des Kantons.
 2
 Der Kanton unterstützt die Zusammenarbeit unter den Gemeinden.
+
 2. Abschnitt: Wahl der Gemeindeorgane
-§5
-Wahlverfahren
-Die Wahlen an der Urne oder in der Gemeindeversammlung werden nach
-den Bestimmungen des Gesetzes über die Wahlen und Abstimmungen1)
-durchgeführt, die Wahlen durch Behörden nach der Geschäftsordnung dieser
-Behörden.
+§ 51)
+Anwendbares Recht
+Die Wahlen an der Urne werden nach den Bestimmungen des Gesetzes
+über die Wahlen und Abstimmungen durchgeführt, die übrigen Wahlen nach
+diesem Gesetz und den besonderen Geschäftsordnungen der Behörden.
+§ 5bis 1)
+Stimmregister
+Die Bürger-, Kirch- und Korporationsgemeinden führen eigene Stimmregister. Grundlage ist das Stimmregister der Einwohnergemeinde.
+§ 5ter 1)
+Verfahren
+1
+Soweit die Kantonsverfassung nicht die Urnenwahl vorschreibt (§ 78
+Abs. 1 lit. c), gilt das offene Handmehr.
+2
+Die Wahlen sind für jedes Behördemitglied gesondert vorzunehmen.
+Wenn nicht mehr Kandidaten vorgeschlagen werden als Mandate zu vergeben
+sind, können die Vorgeschlagenen in einer gemeinsamen Abstimmung gewählt werden, sofern kein Stimmberechtigter die Einzelabstimmung verlangt.
+3
+Die Bürger-, Kirch- und Korporationsgemeinden können die Urnenwahl
+durch Gemeindebeschluss einführen. Sie können beschliessen, dass in diesem
+1)
+
+2
+
+Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 903); in Kraft am 16. Dez. 2006.
+
+171.1
+Fall das Stimmmaterial den Stimmberechtigten erst im Abstimmungslokal
+ausgehändigt wird. Das Stimmbüro ist dafür verantwortlich, dass die Stimmabgabe frei und unbeeinflusst erfolgen kann und das Stimmgeheimnis gewahrt bleibt.
 §6
 Wahlfähigkeit
 Wählbar ist:
@@ -77,35 +101,34 @@ Ein Mitglied des Grossen Gemeinderates, des Gemeinderates oder der
 Rechnungsprüfungskommission kann nicht gleichzeitig Mitglied einer anderen dieser Behörden sein. Beamte und Angestellte einer Gemeinde können
 nicht Mitglied der Rechnungsprüfungskommission sein. Die Mitglieder des
 Gemeinderates und der Rechnungsprüfungskommission dürfen in keinem der
-in § 20 der Kantonsverfassung2) aufgezählten Verwandtschaftsverhältnisse
+in § 20 der Kantonsverfassung1) aufgezählten Verwandtschaftsverhältnisse
 stehen.
-1)
-2)
-
-2
-
-BGS 131.1
-BGS 111.1
-
-171.1
 2
 Die Mitglieder des Regierungsrates und der Landschreiber dürfen nach
 ihrer Wahl noch längstens zwei Jahre einem Gemeinderat oder einer Rechnungsprüfungskommission angehören.
 3
 Durch Gemeindebeschluss können weitere Unvereinbarkeiten festgelegt
 werden.
-
 §8
 b) Innerhalb einer Behörde
 1
 Die Mitglieder einer Gemeindebehörde, mit Ausnahme des Grossen Gemeinderates, dürfen in keinem der in § 20 der Kantonsverfassung1) aufgezählten Verwandtschaftsverhältnisse stehen.
 2
-Werden Personen gewählt, die nicht gleichzeitig der betreffenden Behörde angehören dürfen, gilt § 67 des Wahlgesetzes2).
+Werden Personen gewählt, die nicht gleichzeitig der betreffenden Behörde angehören dürfen, gilt § 41 des Wahlgesetzes2).
 §9
 Amtsart
 Die Mitglieder der Gemeindebehörden üben ihre Tätigkeit im Nebenamt
 aus, soweit die Gemeinde nichts anderes beschliesst.
+1)
+2)
 
+BGS 111.1
+BGS 131.1
+
+3
+2. A. – 1. 1. 2007 – 0
+
+171.1
 3. Abschnitt: Grundsätze der Geschäftsführung
 § 10
 Ausstandspflicht
@@ -122,21 +145,10 @@ bestellten Vertreter der in Abs. 1 genannten Personen.
 3
 Die Ausstandspflicht der Mitglieder des Grossen Gemeinderates wird
 durch die Gemeindeordnung geregelt.
-1)
-2)
-
-BGS 111.1
-BGS 131.1
-
-3
-1. 8. 2004 - 26
-
-171.1
 4
 Ein unter Verletzung der Ausstandspflicht gefasster Beschluss einer Gemeindebehörde oder eine getroffene Verfügung eines Gemeindebeamten ist
 vom Regierungsrat auf Beschwerde hin aufzuheben. Vorbehalten bleibt das
 Einschreiten der Aufsichtsbehörde von Amtes wegen.
-
 § 11
 Protokollführung
 1
@@ -151,10 +163,18 @@ Teilnehmer; bei Sitzungen die Namen aller Anwesenden;
 5. die Erwägungen, soweit ein Beschluss nach Verwaltungsrechtspflegegesetz zu begründen ist.
 3
 Die Mitglieder der Gemeindebehörden und die stimmberechtigten Teilnehmer der Gemeindeversammlung können Erklärungen zu Protokoll geben.
+1)
+
 4
+
+BGS 111.1
+
+171.1
 Das Protokoll ist vom Protokollführer zu unterzeichnen.
-5
 Die Gemeindeorgane beschliessen über die Genehmigung des Protokolls gemäss der Gemeindeordnung, nach einem besonderen Gemeindeversammlungsbeschluss oder nach ihrer Geschäftsordnung.
+4
+5
+
 § 12
 Akteneinsicht
 1
@@ -169,10 +189,7 @@ Protokolle und Akten sind auf der Gemeindekanzlei einzusehen.
 Schweigepflicht
 1
 Die gemeindlichen Organe haben über Wahrnehmungen, die sie in ihrer
-amtlichen Eigenschaft gemacht haben und die nicht zur Veröffentlichung be4
-
-171.1
-stimmt sind, gegenüber Unberechtigten zu schweigen. Die Schweigepflicht
+amtlichen Eigenschaft gemacht haben und die nicht zur Veröffentlichung bestimmt sind, gegenüber Unberechtigten zu schweigen. Die Schweigepflicht
 dauert nach Beendigung des amtlichen oder dienstlichen Verhältnisses fort.
 2
 Der Gemeinderat kann in Einzelfällen die Schweigepflicht aufheben. Er
@@ -191,136 +208,95 @@ Neugewählte Behördemitglieder und Beamte werden in der Regel in
 Gegenwart der bisherigen Amtsinhaber von einem Beauftragten des Gemeinderates in ihr Amt eingeführt.
 2
 Über die Amtsübergabe ist ein Protokoll zu erstellen.
+5
+2. A. – 1. 1. 2007 – 0
+
+171.1
 § 16
 Verantwortlichkeit
 Die disziplinarische und zivilrechtliche Verantwortlichkeit ist im Verantwortlichkeitsgesetz1) geregelt.
 § 17
 Rechtsschutz
 1
-Gemeindeversammlungsbeschlüsse und Beschlüsse des Grossen Gemeinderates können innert acht Tagen beim Regierungsrat angefochten werden.
+Gemeindeversammlungsbeschlüsse, Beschlüsse des Grossen Gemeinderates und des Gemeinderates können beim Regierungsrat angefochten werden.2)
 2
 Entscheide einzelner Mitglieder des Gemeinderates sowie Verfügungen
 von Kommissionen und Beamten können mit Verwaltungsbeschwerde beim
 Gemeinderat angefochten werden.
 3
-Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes2).
+Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes3).
+§ 17bis 2)
+Stimmrechtsbeschwerde
+1
+Wegen Verletzung des Stimmrechts und wegen Unregelmässigkeiten bei
+der Vorbereitung und Durchführung von Wahlen und Abstimmungen kann
+beim Regierungsrat Beschwerde geführt werden.
+2
+Frist, Form und Verfahren richten sich nach den §§ 67 – 69 des Gesetzes
+über die Wahlen und Abstimmungen.
+
 § 18
 Vertretung im Beschwerdeverfahren
 1
 Im Beschwerdeverfahren wird die Gemeinde vom Gemeinderat vertreten.
-1)
-2)
-
-BGS 154.11
-BGS 162.1
-
-5
-1. 8. 2004 - 26
-
-171.1
 2
 Wird gegen einen Beschluss der Gemeindeversammlung oder des Grossen Gemeinderates Beschwerde geführt, kann die Gemeindeversammlung
 bzw. der Grosse Gemeinderat die Vertretung anders ordnen.
 
-4. Abschnitt: Gemeindehaushalt und Rechnungswesen
-§ 19
-Gemeindevermögen
-Das Gemeindevermögen besteht aus dem Finanzvermögen und dem Verwaltungsvermögen, nach Abzug der Passiven.
-§ 20
-Einnahmen
-Einnahmen der Gemeinde sind:
-1. Gemeindesteuern gemäss dem Gesetz über die Kantons- und Gemeindesteuern1);
-2. Gebühren für besondere Besorgungen und Bewilligungen gemäss Gesetzen, Gemeindereglementen und Gemeindebeschlüssen;
-3. Sonderbeiträge der Begünstigten an Aufwendungen, Einrichtungen und
-Vorkehren, die einem wesentlichen Teil der Gemeindeangehörigen nicht
-oder nur in geringem Masse zugute kommen;
-4. Beiträge des Bundes und des Kantons sowie ihrer Anstalten und von
-Fonds;
-5. Leistungen aus dem Finanzausgleich;
-6. Vermögensertrag und Ertrag aus eigener wirtschaftlicher Tätigkeit;
-7. Schenkungen und Legate;
-8. andere Einnahmen.
-§ 21
-Verwendung der Einnahmen
-Die Einnahmen sind zur Erfüllung der Gemeindeaufgaben zu verwenden.
-§ 22
-Finanzplanung
-Die Gemeinden, die Steuern beziehen, stellen einen Finanzplan auf.
-
+BGS 154.11
+Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
+3)
+BGS 162.1
 1)
+2)
 
 6
 
-BGS 632.1
-
 171.1
-§ 23
-Voranschlag
+4. Abschnitt: Gemeindehaushalt
+§ 191)
+Ausgabenkompetenz des Gemeinderates
+Die Ausgabenkompetenz des Gemeinderates ausserhalb des Budgets wird
+durch Gemeindebeschluss festgelegt.
+
+§ 201)
+Budget
 1
-Die Einwohnergemeinden haben bis Ende Januar, die übrigen Gemeinden, die Steuern erheben, bis Ende März den Voranschlag für das Rechnungsjahr zu beschliessen und den Steuerfuss festzulegen.
+Die Gemeinden haben das genehmigte Budget der Direktion des Innern
+einzureichen.
+2
+Nach zweimaliger Rückweisung des Budgets entscheidet der Regierungsrat über die Genehmigung.
+
+§ 211)
+Steuerfuss
+1
+Die Gemeinden legen im Rahmen der Beschlussfassung über das Budget je für ein Jahr den Steuerfuss für die Gemeindesteuer in Prozenten der einfachen Steuer fest.
 2
 Wird der Steuerfuss nicht bis zum 1. April festgelegt, gilt der Steuerfuss
 des Vorjahres. Wird vor diesem Zeitpunkt eine Urnenabstimmung über den
 Steuerfuss verlangt, verlängert sich die Frist bis zu deren Durchführung.
-§ 24
-Steuerfuss
-Der Steuerfuss ist so festzulegen, dass der Aufwand, soweit er nicht aktivierbar ist, längerfristig durch die Erträge gedeckt wird.
-§ 25
-Neue Aufwendungen
+
+§ 221)
+Jahresrechnung
 1
-Neue einmalige oder neue jährlich wiederkehrende Aufwendungen sind
-gesondert und schriftlich zu begründen.
+Die Gemeinden haben die genehmigte Jahresrechnung der Direktion des
+Innern einzureichen.
 2
-Durch Gemeindebeschluss werden Höchstbeträge für neue Aufwendungen, die mit dem Voranschlag beschlossen werden können, festgelegt.
-§ 26
-Finanzkompetenzen des Gemeinderates
-1
-Der Gemeinderat bestimmt im Rahmen des Voranschlages über die Verwendung der Mittel.
-2
-Die Finanzkompetenz des Gemeinderates ausserhalb des Voranschlages
-wird durch Gemeindebeschluss festgelegt.
-§ 27
-Nachtragskredite
-1
-Werden im Laufe des Rechnungsjahres Aufwendungen nötig, die im
-Voranschlag nicht vorgesehen sind, oder welche die veranschlagten Beträge
-wesentlich übersteigen, ist ein Nachtragskredit zu verlangen.
-2
-Bei gebundenen Ausgaben ist kein Nachtragskredit nötig.
-§ 28
-Rechnungsabschluss
-1
-Die Gemeinderechnungen sind auf das Ende des Kalenderjahres abzuschliessen und innerhalb des folgenden halben Jahres dem zuständigen Organ
-zur Genehmigung vorzulegen.
+Bei Rückweisung der Jahresrechnung hat der Gemeinderat die Rechnung mit einem Ergänzungsbericht der Rechnungsprüfungskommission
+innert zwei Monaten der Gemeindeversammlung bzw. dem Grossen Gemeinderat nochmals vorzulegen.
+3
+Nach zweimaliger Rückweisung entscheidet der Regierungsrat über die
+Genehmigung.
+
+1)
+
+Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
+
 7
-1. 8. 2004 - 26
+2. A. – 1. 1. 2007 – 0
 
 171.1
-2
-Für Anstalten, Unternehmungen, Fonds und Stiftungen ist gesondert
-Rechnung zu führen.
-3
-Genehmigte Rechnungen sind der Direktion des Innern einzureichen.
-
-§ 29
-Rückweisung der Rechnung
-1
-Bei Rückweisung der Rechnung hat der Gemeinderat die Rechnung mit
-einem Ergänzungsbericht und einem Mitbericht der Rechnungsprüfungskommission innert zwei Monaten der Gemeindeversammlung bzw. dem
-Grossen Gemeinderat nochmals vorzulegen.
-2
-Bei nochmaliger Rückweisung entscheidet der Regierungsrat über die
-Genehmigung.
-§ 30
-Besondere Abrechnungen
-Schlussabrechnungen über Bauten und andere Aufwendungen, bei denen
-sich der Rechnungsverkehr über ein Rechnungsjahr hinaus erstreckt, sind so
-früh wie möglich zu erstellen.
-§ 31
-Finanzhaushalt
-Die Finanzplanung, das Rechnungswesen, die Vermögensverwaltung sowie die Tilgung der aktivierten Aufwendungen und der Schulden der Einwohner-, Bürger- und Kirchgemeinden richten sich nach den Vorschriften der
-entsprechenden Erlasse.
-§ 32
+§ 231)
 Finanzaufsicht
 1
 Wenn die Finanzbeschlüsse und die Vermögensverwaltung einer Gemeinde mit den Grundsätzen einer gesunden Finanzverwaltung unvereinbar
@@ -332,17 +308,15 @@ des Gemeinderates oder einen Gemeindebeschluss erhebliche Vermögenswerte gefäh
 3
 Bei Korporationsgemeinden kann der Regierungsrat nur eingreifen,
 wenn die Erhaltung des Korporationsgutes gefährdet ist.
+§§ 22 – 32 …2)
+
 5. Abschnitt: Aufsicht des Kantons
 § 33
 Zuständigkeit zur Aufsicht
 1
 Die Aufsicht des Kantons über die Gemeinden steht dem Regierungsrat zu.
-8
-
-171.1
 2
 Die Direktion des Innern übt die Aufsicht aus, sofern keine andere Direktion zuständig ist.
-
 § 34
 Auskunftspflicht der Gemeinden
 Der Aufsichtsbehörde sind alle verlangten Akten vorzulegen und alle verlangten Auskünfte zu erteilen.
@@ -352,6 +326,16 @@ Beistandspflicht der Aufsichtsbehörden
 Benötigt der Gemeinderat als Vollzugsbehörde Weisungen oder Beistand, hat er sich an die Aufsichtsbehörde zu wenden.
 2
 Auf Verlangen des Gemeinderates kann die Aufsichtsbehörde an Sitzungen einer Gemeindebehörde teilnehmen oder sich vertreten lassen.
+
+1)
+2)
+
+8
+
+Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
+Aufgehoben durch § 54 FHG vom 31. Aug. 2006.
+
+171.1
 § 36
 Genehmigungsvorbehalt
 1
@@ -371,14 +355,6 @@ Die Prüfung des Regierungsrates beschränkt sich auf die Gesetzmässigkeit, sow
 willkürlich oder unverhältnismässig ist.
 3
 Ausführungsbestimmungen zu genehmigten Reglementen bedürfen keiner Genehmigung.
-1)
-
-Fassung gemäss § 3 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000
-
-9
-1. 8. 2004 - 26
-
-171.1
 § 37
 Ermahnung der Gemeindebehörde
 Stellt die Aufsichtsbehörde einen Missstand in der Gemeindeverwaltung
@@ -390,6 +366,15 @@ Der Regierungsrat ordnet nötigenfalls eine Untersuchung an. Er teilt seinen Bes
 2
 Nach Abschluss der Untersuchung erhalten die betroffenen Gemeindeorgane, in jedem Falle der Gemeinderat, Gelegenheit, sich zum Ergebnis der
 Untersuchung zu äussern.
+
+1)
+
+Fassung gemäss § 3 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+
+9
+2. A. – 1. 1. 2007 – 0
+
+171.1
 § 39
 Massnahmen der Aufsichtsbehörde
 1
@@ -411,19 +396,13 @@ Bestehen Verdachtsgründe für strafbare Handlungen, erstattet der Regierungsrat
 4
 Die Kosten der Untersuchung und der angeordneten Massnahmen hat
 die Gemeinde zu tragen, die hiefür Anlass gegeben hat.
+
 6. Abschnitt: Gemeinsame Erfüllung von Aufgaben
 A. Allgemeine Bestimmungen
 § 40
 Formen
 1
 Die Gemeinden können zur gemeinsamen Erfüllung ihrer Aufgaben:
-1)
-
-Fassung gemäss § 3 Bst. c DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000
-
-10
-
-171.1
 1. Zweckverbände errichten;
 2. Aufgaben einer andern Gemeinde übertragen;
 3. gemeinsame Verwaltungsstellen, Einrichtungen und öffentlich-rechtliche
@@ -432,6 +411,13 @@ Anstalten schaffen;
 5. sich an gemeinsam begründeten Unternehmungen des privaten Rechts beteiligen.
 2
 Die Gemeinden begründen eine solche Zusammenarbeit durch den Abschluss entsprechender Verträge.
+1)
+
+Fassung gemäss § 3 Bst. c DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+
+10
+
+171.1
 § 41
 Beteiligung des Kantons
 Der Kanton kann sich an der Zusammenarbeit der Gemeinden beteiligen.
@@ -444,6 +430,7 @@ Beteiligung an ausserkantonalen Einrichtungen
 Die Gemeinden können sich an Zweckverbänden anderer Kantone beteiligen und Verträge über die Benützung von Einrichtungen und die Beanspruchung von Personal ausserkantonaler Gemeinden abschliessen.
 2
 Die entsprechenden Vereinbarungen bedürfen der Genehmigung des Regierungsrates.
+
 B. Zweckverband
 § 44
 Rechtsnatur
@@ -454,10 +441,6 @@ Das Recht des Zweckverbandes wird bestimmt durch den Gründungsvertrag und die V
 3
 Der Zweckverband tritt im Umfang der ihm übertragenen Aufgabe an
 die Stelle der betreffenden Gemeinde. Sein Recht geht demjenigen der Gemeinden vor.
-11
-1. 8. 2004 - 26
-
-171.1
 § 45
 Gründung
 1
@@ -466,7 +449,10 @@ Gemeinden und durch Genehmigung der Verbandsordnung begründet.
 2
 Die Vereinbarung und die Verbandsordnung bedürfen der Genehmigung
 des Regierungsrates.
+11
+2. A. – 1. 1. 2007 – 0
 
+171.1
 § 46
 Verbandsordnung
 1
@@ -495,9 +481,7 @@ Der Zweckverband kann Gebühren und Vorzugslasten erheben. Das
 Recht zur Erhebung von Steuern steht ihm dagegen nicht zu.
 3
 Der Zweckverband untersteht den Vorschriften über den Gemeindehaushalt und das Rechnungswesen (§§ 19 ff.).
-12
 
-171.1
 § 48
 Haftung
 1
@@ -507,6 +491,9 @@ Subsidiär haften die Vertragsparteien entsprechend ihrem Anteilsverhältnis bei
 3
 Die Verantwortlichkeit der Organe des Zweckverbandes richtet sich
 nach den kantonalen Bestimmungen.
+12
+
+171.1
 § 49
 Reglemente und Verfügungen
 1
@@ -534,14 +521,6 @@ entscheidet das Verwaltungsgericht als einzige Instanz.
 Eine austretende Gemeinde hat keinen Anspruch auf das Vermögen des
 Verbandes. Die durch den Austritt einer Gemeinde dem Verband entstehenden
 Kosten gehen zulasten der austretenden Gemeinde.
-1)
-
-BGS 162.1
-
-13
-1. 8. 2004 - 26
-
-171.1
 § 52
 Auflösung
 1
@@ -551,6 +530,14 @@ Der Zweckverband wird aufgelöst:
 unbedeutend geworden ist oder zweckmässiger ohne Verband erfüllt werden kann. Der Beschluss bedarf der Genehmigung des Kantonsrates.
 2
 Die Liquidation obliegt den Verbandsorganen.
+1)
+
+BGS 162.1
+
+13
+2. A. – 1. 1. 2007 – 0
+
+171.1
 C. Übrige Formen der Zusammenarbeit
 § 53
 Vertragsinhalt
@@ -569,6 +556,7 @@ Die Aufsicht über gemeinsame Verwaltungsstellen und Einrichtungen
 wird von den beteiligten Gemeinden gemeinsam geführt. Gegenüber den Angehörigen einer Gemeinde ist deren Gemeinderat verantwortlich.
 3
 Bei der Benützung von Einrichtungen und der Beanspruchung von Personal einer anderen Gemeinde bleibt die auftraggebende Gemeinde verantwortlich.
+
 2. TITEL
 Die Einwohnergemeinden
 1. Abschnitt: Allgemeine Bestimmungen
@@ -576,25 +564,23 @@ A. Bestand
 § 55
 Gliederung
 Der Kanton Zug ist in folgende Einwohnergemeinden gegliedert:
-14
-
-171.1
 1. Zug;
-2. Oberägeri;
-3. Unterägeri;
-4. Menzingen;
-5. Baar;
-6. Cham;
-
 7. Hünenberg;
+2. Oberägeri;
 8. Steinhausen;
+3. Unterägeri;
 9. Risch;
+4. Menzingen;
 10. Walchwil;
+5. Baar;
 11. Neuheim.
-
+6. Cham;
 § 56
 Änderung der Gemeindegrenzen
 Die Gemeinden können ihre Grenzen durch Vereinbarung ändern.
+14
+
+171.1
 § 57
 Einwohner
 1
@@ -618,17 +604,6 @@ Einwohnerkontrolle lediglich die Niederlassung. Angaben über ihren Ruf hat
 die interessierte Person selber beizubringen.
 4
 Vorbehalten bleiben die Bestimmungen über den Pass und die Identitätskarte.
-
-1)
-2)
-
-BGS 111.1
-Eingefügt durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
-
-15
-1. 8. 2004 - 26
-
-171.1
 B. Aufgaben
 § 58
 Grundsatz
@@ -640,6 +615,16 @@ Einzelne Aufgaben
 Der Einwohnergemeinde obliegt im Rahmen der Gesetze insbesondere:
 1. die Durchführung von Wahlen und Abstimmungen;
 2. die Sicherstellung der elementaren Lebensbedürfnisse;
+1)
+2)
+
+BGS 111.1
+Eingefügt durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
+
+15
+2. A. – 1. 1. 2007 – 0
+
+171.1
 3. die Aufrechterhaltung von Ruhe und Ordnung sowie die Gewährleistung
 der öffentlichen Sicherheit;
 4. das Volksschulwesen;
@@ -667,9 +652,7 @@ Die Einwohnergemeinde kann die Erfüllung einzelner Aufgaben durch
 Vertrag einer gemischtwirtschaftlichen oder privaten Unternehmung oder Organisation übertragen.
 2
 Die Aufsicht über die übertragene Tätigkeit führt der Gemeinderat.
-16
 
-171.1
 2. Abschnitt: Organisation
 A. Geltungsbereich
 § 62
@@ -679,43 +662,34 @@ Die Bestimmungen dieses Abschnittes gelten für alle Einwohnergemeinden, die nic
 2
 Für Einwohnergemeinden mit Grossem Gemeinderat gelten die Bestimmungen dieses Abschnittes unter dem Vorbehalt der Vorschriften des dritten
 Abschnittes.
+16
+
+171.1
 § 63
 Stimmrecht
-Stimmberechtigt sind die gemäss § 27 der Kantonsverfassung1) stimmfähigen und in der Gemeinde wohnhaften Schweizer Bürger und Bürgerinnen
-(§ 3 Ziff. 1 Wahlgesetz2)).
+Stimmberechtigt sind die gemäss § 27 der Kantonsverfassung1) stimmfähigen und in der Gemeinde wohnhaften Schweizer Bürger und Bürgerinnen.
 § 64
 Organe
 1
 Oberstes Organ der Gemeinde sind die Stimmberechtigten, die ihre
 Rechte an der Urne oder in der Gemeindeversammlung ausüben.
 2
-Gewählte Organe der Einwohnergemeinden sind:
+Organe der Einwohnergemeinden sind:2)
 1. der Gemeinderat;
 2. der Gemeindepräsident;
 3. der Gemeindeschreiber;
 4. die Rechnungsprüfungskommission;
 5. weitere Kommissionen;
-6. die Beamten und Angestellten.
+6. die Angestellten.2)
 3
 Bei der Gemeindeorganisation mit Grossem Gemeinderat tritt der
 Grosse Gemeinderat an die Stelle der Gemeindeversammlung.
+
 B. Urnenabstimmung
-§ 65
+§ 652)
 Wahlen
-Die Stimmberechtigten wählen an der Urne (§ 78 Abs. 1 Kantonsverfassung1)):
-1. den Gemeinderat und den Gemeindepräsidenten;
-2. den Gemeindeschreiber;
-3. die Rechnungsprüfungskommission und deren Präsidenten.
-1)
-2)
-
-BGS 111.1
-BGS 131.1
-
-17
-1. 8. 2004 - 26
-
-171.1
+Die Organe, die von den Stimmberechtigten an der Urne gewählt werden,
+bestimmt die Kantonsverfassung (§ 78 Abs. 1 Kantonsverfassung).
 § 66
 Sachabstimmungen
 1
@@ -724,46 +698,40 @@ Der Gemeinderat kann einen Antrag direkt der Urnenabstimmung unterstellen.
 Der Urnenabstimmung unterliegt unter Vorbehalt von Absatz 3 ein Geschäft der Gemeindeversammlung:
 1. wenn ein entsprechendes Begehren von einem Zwanzigstel der Stimmberechtigten spätestens 3 Tage vor der Gemeindeversammlung bis 18 Uhr
 der Gemeindekanzlei eingereicht wird;
+1)
+2)
+
+BGS 111.1
+Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
+
+17
+2. A. – 1. 1. 2007 – 0
+
+171.1
 2. wenn in der Gemeindeversammlung spätestens unmittelbar nach der
 Schlussabstimmung ein Drittel der anwesenden Stimmberechtigten eine
 Urnenabstimmung verlangt.
 3
 Der Urnenabstimmung können nicht unterstellt werden: Der Voranschlag, mit Ausnahme des Steuerfusses, die Jahresrechnung sowie die Ausgaben- und Kreditbeschlüsse, die einen durch Gemeindebeschluss festgelegten Mindestbetrag nicht erreichen.
 4
-Abgestimmt wird über den Antrag des Gemeinderates an die Gemeindeversammlung. Hat die Gemeindeversammlung einen abweichenden Beschluss gefasst, wird dieser Beschluss dem Antrag des Gemeinderates gegenübergestellt. Das Urnenabstimmungsverfahren richtet sich je nach Art der
-Abstimmung nach den Grundsätzen von § 67 Abs. 3 Bst. a oder b. Verzichtet
-der Gemeinderat auf seinen Antrag, wird nur über den Beschluss der Gemeindeversammlung abgestimmt.1)
+Abgestimmt wird über den Antrag des Gemeinderates an die Gemeindeversammlung. Hat die Gemeindeversammlung einen abweichenden Beschluss gefasst, wird dieser Beschluss dem Antrag des Gemeinderates gegenübergestellt. Das Urnenabstimmungsverfahren richtet sich nach § 67. Verzichtet der Gemeinderat auf seinen Antrag, wird nur über den Beschluss der
+Gemeindeversammlung abgestimmt.1)
 5
 Die Urnenabstimmung ist in der Regel innert zwei Monaten nach der
 Gemeindeversammlung durchzuführen.
 6
 Für die Durchführung der Urnenabstimmung ist das Gesetz über die
 Wahlen und Abstimmungen2) massgebend.
+
 § 671)
-Vorlage von Varianten
+Abstimmung über Varianten
 1
 Den Stimmberechtigten können zur selben Sache Varianten unterbreitet
-werden.
+werden. Es sind höchstens zwei Varianten zulässig.
 2
-Die Zahl zulässiger Varianten bestimmt sich nach § 95quater Abs. 2 des
-Wahl- und Abstimmungsgesetzes.
-3
-Der Gemeinderat legt für jede Variantenabstimmung das Abstimmungsverfahren fest. Er hält sich dabei sinngemäss an folgende Bestimmungen des
-Wahl- und Abstimmungsgesetzes:
-a) für Abstimmungen über zwei Varianten mit Einbezug der geltenden Ordnung an § 95quinquies;
-1)
-2)
+Der Gemeinderat legt nach Massgabe von § 28 des Gesetzes über die
+Wahlen und Abstimmungen das Abstimmungsverfahren fest.
 
-Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 211).
-BGS 131.1
-
-18
-
-171.1
-b) für Abstimmungen über zwei Varianten ohne Einbezug der geltenden Ordnung an § 95sexies;
-c) für Abstimmungen über drei Varianten mit Einbezug der geltenden Ordnung an § 95septies und § 95octies;
-d) für Abstimmungen über drei Varianten ohne Einbezug der geltenden Ordnung an § 95septies und § 95novies;
-e) für unechte Doppelabstimmungen an § 95decies.
 § 68
 Konsultativabstimmungen
 1
@@ -771,32 +739,52 @@ Konsultativabstimmungen
 an der Urne durchführen.
 2
 An das Ergebnis sind weder die Stimmbürger noch die Behörden gebunden.
+
+1)
+2)
+
+Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
+BGS 131.1
+
+18
+
+171.1
 C. Gemeindeversammlung
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+
 § 69
 Befugnisse
 Die Gemeindeversammlung hat die folgenden Befugnisse:
-1. Erlass der Gemeindeordnung;
-2. Erlass von allgemeinverbindlichen Gemeindereglementen;
-3. Beschlussfassung über den Zusammenschluss mit einer andern Gemeinde und über Änderungen der Gemeindegrenzen, sofern es sich nicht um
+Erlass der Gemeindeordnung;
+Erlass von allgemeinverbindlichen Gemeindereglementen;
+Beschlussfassung über den Zusammenschluss mit einer andern Gemeinde und über Änderungen der Gemeindegrenzen, sofern es sich nicht um
 kleine Grenzbereinigungen handelt;
-4. Beschlussfassung über den Voranschlag, den Steuerfuss und die übrigen
+Beschlussfassung über den Voranschlag, den Steuerfuss und die übrigen
 Gemeindesteuern;
-5. Genehmigung der Jahresrechnung und allfälliger Separatrechnungen;
-6. Beschlussfassung über neue Ausgaben und Kredite, soweit nicht der Gemeinderat zuständig ist;
-7. Beschlussfassung über die Errichtung öffentlich-rechtlicher Anstalten
+Genehmigung der Jahresrechnung und allfälliger Separatrechnungen;
+Beschlussfassung über neue Ausgaben und Kredite, soweit nicht der Gemeinderat zuständig ist;
+Beschlussfassung über die Errichtung öffentlich-rechtlicher Anstalten
 oder Beteiligung an solchen;
-8. Beschlussfassung über die Gründung von oder Beteiligung an privaten
+Beschlussfassung über die Gründung von oder Beteiligung an privaten
 Unternehmungen oder Organisationen sowie über die Gewährung von
 Darlehen an solche;
-9. Bewilligung von Kauf und Verkauf von Grundstücken, soweit nicht der
+Bewilligung von Kauf und Verkauf von Grundstücken, soweit nicht der
 Gemeinderat durch Gemeindebeschluss zuständig erklärt wird;
-10. Aufsicht über die Tätigkeit des Gemeinderates und Oberaufsicht über
+Aufsicht über die Tätigkeit des Gemeinderates und Oberaufsicht über
 die Gemeindeverwaltung;
-11. die in Spezialgesetzen umschriebenen Befugnisse.
-19
-1. 8. 2004 - 26
+die in Spezialgesetzen umschriebenen Befugnisse.
 
-171.1
 § 70
 Einberufung
 1
@@ -811,7 +799,11 @@ Der Gemeinderat hat die Gemeindeversammlung innert drei Monaten durchzuführen.
 Vorlagen
 1
 Der Gemeinderat bereitet die Geschäfte der Gemeindeversammlung vor.
-Er erstattet zu jedem Geschäft einen Bericht und stellt einen Antrag. Der Bericht hat insbesondere über die finanziellen Auswirkungen des Antrages Aufschluss zu geben.
+Er erstattet zu jedem Geschäft einen Bericht und stellt einen Antrag. Der Be19
+2. A. – 1. 1. 2007 – 0
+
+171.1
+richt hat insbesondere über die finanziellen Auswirkungen des Antrages Aufschluss zu geben.
 2
 Der Gemeinderat kann zur selben Sache Varianten vorschlagen.
 § 72
@@ -838,9 +830,6 @@ Berichterstattung zu den Vorlagen
 Der Gemeindepräsident trägt der Versammlung die Verhandlungsgegenstände selbst vor oder lässt sie von Berichterstattern vortragen. Das Wort kann
 zu diesem Zwecke und zu späteren ergänzenden Auskünften ausnahmsweise
 auch Personen ohne Stimmrecht erteilt werden.
-20
-
-171.1
 § 75
 Verhandlungsordnung
 1
@@ -854,7 +843,9 @@ beschränken. Eine Beschränkung der Redezeit gilt nicht für die Berichterstatt
 Beratung verlangt hat oder noch verlangt, kann zur Sache noch sprechen.
 4
 Der Präsident kann einem Redner nach erfolgter Mahnung das Wort entziehen, wenn dieser offensichtlich nicht zur Sache oder ungebührlich spricht.
+20
 
+171.1
 § 76
 Anträge der Stimmberechtigten
 1
@@ -881,10 +872,6 @@ Wenn ein Sechstel der anwesenden Stimmberechtigten es verlangt, ist
 geheim zu wählen bzw. abzustimmen.
 4
 Stehen sich mehrere Anträge gegenüber, bestimmt der Präsident die Abstimmungsfolge. Wird ein Einwand erhoben, entscheidet die Gemeindeversammlung.
-21
-1. 8. 2004 - 26
-
-171.1
 § 78
 Stimmrecht der Mitglieder des Gemeinderates
 1
@@ -901,6 +888,10 @@ dazwischen eine Beratung durchgeführt wird.
 2
 Ergibt auch die Wiederholung Stimmengleichheit, ist der Beschluss
 nicht zustandegekommen.
+21
+2. A. – 1. 1. 2007 – 0
+
+171.1
 § 80
 Motionsrecht
 1
@@ -920,14 +911,7 @@ dem Motionär, dem Erstunterzeichner der Motion oder der Gemeindeversammlung ang
 eine Fristerstreckung ab, ist das Geschäft auf die Traktandenliste der folgenden Gemeindeversammlung zu setzen, damit über die Erheblicherklärung abgestimmt werden kann.
 5
 Der Gemeinderat hat eine Frist anzugeben, innerhalb welcher er das Geschäft nach Erheblicherklärung der Motion behandeln will. Über diese Frist
-entscheidet in jedem Fall die Gemeindeversammlung. Erweist sich die Einhaltung der Frist im nachhinein als unmöglich, kann die Gemeindeversammlung diese aufgrund eines Zwischenberichtes des Gemeinderates verlängern.1)
-1)
-
-Eingefügt durch Änderung vom 27. April 1989 (GS 23, 309). Siehe dazu die Übergangsregelung in: GS 23, 309.
-
-22
-
-171.1
+entscheidet in jedem Fall die Gemeindeversammlung. Erweist sich die Einhaltung der Frist im Nachhinein als unmöglich, kann die Gemeindeversammlung diese aufgrund eines Zwischenberichtes des Gemeinderates verlängern.1)
 § 81
 Interpellationsrecht
 1
@@ -938,7 +922,17 @@ anderer mit gemeindlichen Aufgaben betrauten Personen verlangen, soweit
 hiefür ein öffentliches Interesse besteht.
 2
 Werden solche Anfragen spätestens zehn Tage vor der Gemeindeversammlung schriftlich dem Gemeinderat eingereicht, sind sie sofort zu beantworten. Bei kurzfristigeren Anfragen steht dem Gemeinderat die sofortige
-Beantwortung frei.1)
+Beantwortung frei.2)
+
+1)
+2)
+
+Eingefügt durch Änderung vom 27. April 1989 (GS 23, 309). Siehe dazu die Übergangsregelung in: GS 23, 309.
+Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 211).
+
+22
+
+171.1
 § 82
 Konsultativabstimmungen
 1
@@ -946,6 +940,7 @@ Konsultativabstimmungen
 an der Gemeindeversammlung durchführen.
 2
 An das Ergebnis sind weder die Stimmbürger noch die Behörden gebunden.
+
 D. Gemeinderat
 § 83
 Mitgliederzahl
@@ -962,7 +957,7 @@ nicht durch Gesetz oder Gemeindebeschluss einem andern Organ zugewiesen
 sind.
 2
 Der Gemeinderat regelt im Rahmen des Gesetzes die Organisation der
-Gemeindeverwaltung.
+Gemeindeverwaltung. Der Gemeinderat stellt den Gemeindeschreiber an.1)
 3
 Der Gemeinderat vollzieht die Gemeindebeschlüsse.
 4
@@ -971,21 +966,21 @@ Er erlässt in der Regel Benützungs- und Gebührenordnungen für öffentliche G
 Vertretung der Gemeinde nach aussen
 1
 Der Gemeinderat vertritt die Einwohnergemeinde nach aussen. Ratsbeschlüsse sind kollektiv zu unterzeichnen, in der Regel vom Gemeindepräsidenten und vom Gemeindeschreiber.
-1)
-
-Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 211).
-
-23
-1. 8. 2004 - 26
-
-171.1
 2
-Der Gemeinderat ist selbständig zur Wahrung der Interessen der Gemeinde vor allen Gerichten und anderen Behörden befugt, insbesondere zur
+Der Gemeinderat ist selbstständig zur Wahrung der Interessen der Gemeinde vor allen Gerichten und anderen Behörden befugt, insbesondere zur
 Erhebung von Klagen und Beschwerden sowie von Rechtsmitteln.
 3
 Zur Anhebung einer zivilrechtlichen Klage bedarf er einer Vollmacht der
 Gemeindeversammlung. Diese erstreckt sich auch auf allfällige Rechtsmittel.
 
+1)
+
+Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
+
+23
+2. A. – 1. 1. 2007 – 0
+
+171.1
 § 86
 Unaufschiebbare Geschäfte
 1
@@ -998,7 +993,7 @@ ausser Kraft, wenn sie nicht innert dieser Frist von der Gemeindeversammlung bes
 Bestimmung und Aufteilung der Amtsbereiche
 1
 Der Gemeinderat legt vorbehältlich einer anderen Regelung die Amtsbereiche fest und teilt diese unter seine Mitglieder auf. Er regelt überdies die
-Zeichnungbefugnis in den einzelnen Amtsbereichen.
+Zeichnungsbefugnis in den einzelnen Amtsbereichen.
 2
 Der Gemeinderat kann die Besorgung bestimmter Geschäfte einem
 Ratsausschuss oder einzelnen seiner Mitglieder übertragen.
@@ -1016,14 +1011,14 @@ verpflichtet.
 ist. Für die Zurücknahme oder Änderung eines schon gefassten Beschlusses ist eine Stimme mehr als diejenige des Mehrs der Mitglieder erforderlich.
 5. Der Präsident leitet die Verhandlungen und wacht über die Einhaltung der
 Geschäftsordnung.
-6. Zu Beginn einer Sitzung werden dem Rat Sitzungsprotokolle und Präsidialverfügungen gemäss § 90 zur Genehmigung vorgelegt. Dann behan24
-
-171.1
-delt der Rat die neuen Geschäfte in der vom Präsidenten bestimmten
+6. Zu Beginn einer Sitzung werden dem Rat Sitzungsprotokolle und Präsidialverfügungen gemäss § 90 zur Genehmigung vorgelegt. Dann behandelt der Rat die neuen Geschäfte in der vom Präsidenten bestimmten
 Reihenfolge.
 7. Bei Abstimmungen und Wahlen entscheidet unter Vorbehalt von Ziff. 4
 das einfache Mehr, bei Stimmengleichheit entscheidet die Stimme des
 Präsidenten.
+24
+
+171.1
 8. Auf ein Geschäft, das dem Präsidenten und den Mitgliedern vor der Sitzung nicht bekannt war, darf nur eingetreten werden, wenn kein Mitglied
 Einsprache erhebt oder wenn der Rat die Behandlung dringlich erklärt.
 9. Ein ausstandspflichtiges Mitglied hat den Sitzungsraum vor Behandlung
@@ -1050,14 +1045,14 @@ durch Präsidialverfügung erledigen.
 Der Gemeindepräsident handelt für den Gemeinderat, wenn unverzüglich Massnahmen zu treffen sind. Er tut dies wenn möglich im Einvernehmen
 mit dem Ratsmitglied, dessen Amtsbereich betroffen ist. Er orientiert den Rat
 an der nächsten Sitzung über die getroffenen Massnahmen.
-25
-1. 8. 2004 - 26
 
-171.1
 § 91
 Stellvertretung
 Der Gemeinderat bestimmt den Vizepräsidenten. Ist auch dieser verhindert, vertritt das amtsälteste Mitglied den Gemeindepräsidenten.
+25
+2. A. – 1. 1. 2007 – 0
 
+171.1
 F. Gemeindeschreiber
 § 92
 Aufgaben
@@ -1081,13 +1076,6 @@ Die Rechnungsprüfungskommission hat folgende Aufgaben:
 beantragen;
 2. sie prüft, ob der Voranschlag den Vorschriften über den Gemeindehaushalt
 und das Rechnungswesen entspricht.
-1)
-
-Fassung gemäss § 22 Bst. c Archivgesetz vom 29. Jan. 2004 (GS 28, 55); in Kraft am 9. April 2004.
-
-26
-
-171.1
 § 95
 Akteneinsicht
 1
@@ -1095,6 +1083,13 @@ Die Rechnungsprüfungskommission kann zur Erfüllung ihrer Aufgaben
 Einsicht in Protokolle und Akten der Gemeinde nehmen.
 2
 Die Organe der Gemeinde sind verpflichtet, der Rechnungsprüfungskommission zur Erfüllung ihrer Aufgabe Auskunft zu erteilen.
+1)
+
+Fassung gemäss § 22 Bst. c Archivgesetz vom 29. Jan. 2004 (GS 28, 55); in Kraft am 9. April 2004.
+
+26
+
+171.1
 § 96
 Berichterstattung
 1
@@ -1118,18 +1113,20 @@ Der Gemeinderat kann für besondere Aufgaben Kommissionen einsetzen. Sie haben i
 § 98
 Aufsicht
 Die Kommissionen stehen unter der Aufsicht des Gemeinderates und haben diesem auf Verlangen über ihre Tätigkeit zu berichten.
-27
-1. 8. 2004 - 26
 
-171.1
 I. Gemeindebeamte und Angestellte
 § 99
 Grundsatz
 1
 Die Rechte und Pflichten der Gemeindebeamten und Angestellten richten sich nach dem Gesetz und nach dem Dienst- und Besoldungsreglement
 der Gemeinde.
+27
+2. A. – 1. 1. 2007 – 0
+
+171.1
 2
 Soweit Bestimmungen fehlen, werden die kantonalen Vorschriften sinngemäss angewendet.
+
 § 100
 Besondere Funktionen:
 a) Rechnungsführer
@@ -1146,6 +1143,7 @@ Dem Gemeindeweibel obliegen:
 2. die amtliche Zustellung von Mitteilungen und Vorladungen, die Vollstreckung von Verfügungen und Gerichtsbefehlen;
 3. Tatbestandsaufnahmen, soweit hierzu nicht eine richterliche Anordnung
 erforderlich ist.
+
 3. Abschnitt: Einwohnergemeinden mit Grossem Gemeinderat
 A. Einführung
 § 102
@@ -1195,7 +1193,7 @@ Grosse Gemeinderat eine ständige Geschäftsprüfungskommission sowie besondere 
 Sofern der Grosse Gemeinderat eine ständige Geschäftsprüfungskommission eingesetzt hat, prüft diese die Geschäftsführung des Gemeinderates
 und an Stelle der Rechnungsprüfungskommission den Voranschlag.
 29
-1. 8. 2004 - 26
+2. A. – 1. 1. 2007 – 0
 
 171.1
 3
@@ -1259,34 +1257,33 @@ Stimmt er der Initiative nicht zu, muss sie den Stimmberechtigten zum Entscheid 
 2
 Fällt die Entscheidung in die Zuständigkeit der Stimmberechtigten gemäss § 109, kann der Grosse Gemeinderat Zustimmung oder Ablehnung beantragen.
 3
-Lehnt der Grosse Gemeinderat eine Initiative ab, kann er einen Gegenvorschlag ausarbeiten und diesen gleichzeitig mit der Initiative der Urnenabstimmung unterstellen. Die Abstimmung ist innert sechs Monaten seit Einreichung der Initiative bei der Gemeindekanzlei durchzuführen. Dabei gelten
-§ 67 Abs. 1 und 2 sowie
-a) Abs. 3 Bst. a für Abstimmungen über zwei einander ausschliessende Initiativen oder über eine Initiative und den Gegenvorschlag;
-b) Abs. 3 Bst. c für Abstimmungen über drei einander ausschliessende Initiativen oder über zwei einander ausschliessende Initiativen und den
-Gegenvorschlag.1)
-1)
-
-Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 211).
-
-31
-1. 8. 2004 - 26
-
-171.1
+Lehnt der Grosse Gemeinderat eine Initiative ab, kann er einen Gegenvorschlag ausarbeiten und diesen gleichzeitig mit der Initiative der Urnenabstimmung unterstellen. Die Abstimmung ist innert sechs Monaten seit Einreichung der Initiative durchzuführen. Das Verfahren richtet sich nach § 67.2)
 § 115
 c) Einzelinitiative
 1
 Jeder Stimmberechtigte kann ein Initiativbegehren im Sinne von § 113
 einreichen. Ein solches Begehren ist unter dem Vorbehalt von § 114 Abs.1
+1)
+2)
+
+Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 211).
+Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
+
+31
+2. A. – 1. 1. 2007 – 0
+
+171.1
 nur dann der Urnenabstimmung zu unterstellen, wenn es vom Grossen Gemeinderat beschlossen wird. In diesem Falle ist § 114 Abs. 2 und 3 anwendbar.
 2
 Der Grosse Gemeinderat hat innert Jahresfrist über die Durchführung
 einer Urnenabstimmung zu beschliessen.
 § 116
 Verfahren
-Im übrigen regelt die Gemeindeordnung das Verfahren für das Referendum und die Initiative.
+Im Übrigen regelt die Gemeindeordnung das Verfahren für das Referendum und die Initiative.
 § 117
 Anwendbares Recht bei Wahlen und Varianten
 Die Bestimmungen betreffend die Wahlen (§ 65) und betreffend Abstimmung über Varianten (§ 67) gelten auch für die Gemeinden mit Grossem Gemeinderat.
+
 D. Rechnungsprüfungskommission
 § 118
 Befugnisse
@@ -1326,12 +1323,12 @@ Die Bürgergemeinde kann zur Deckung des Aufwandes von den im Kanton wohnhaften 
 § 122
 Stimmrecht
 Stimmberechtigt sind die im Kanton Zug wohnhaften und aufgrund des
-Bürgerrechtes steuerpflichtigen, gemäss § 27 der Kantonsverfassung1) stimmfähigen Bürger und Bürgerinnen (§ 3 Ziff. 2 Wahlgesetz2)).
+Bürgerrechtes steuerpflichtigen, gemäss § 27 der Kantonsverfassung1) stimmfähigen Bürger und Bürgerinnen.
 § 123
 Organisation
 Die Bestimmungen über die Organisation der Einwohnergemeinde gelten
 sinngemäss auch für die Bürgergemeinde, mit Ausnahme von § 65 und soweit
-dieses Gesetz nichts anderes bestimmt.
+dieses Gesetz nichts Anderes bestimmt.
 § 124
 Bürgerrat
 Der Bürgerrat besteht aus mindestens drei Mitgliedern und dem Bürgerschreiber mit beratender Stimme.
@@ -1340,13 +1337,11 @@ Der Bürgerrat besteht aus mindestens drei Mitgliedern und dem Bürgerschreiber 
 Die Bürgergemeinde kann einzelne Aufgaben der Einwohnergemeinde
 übertragen.
 1)
-2)
 
 BGS 111.1
-BGS 131.1
 
 33
-1. 8. 2004 - 26
+2. A. – 1. 1. 2007 – 0
 
 171.1
 § 126
@@ -1393,21 +1388,19 @@ erheben.
 Stimmrecht
 Stimmberechtigt sind die auf dem Gebiet der betreffenden Kirchgemeinde wohnhaften, gemäss § 27 der Kantonsverfassung1) stimmfähigen Personen
 der gleichen Konfession, unter Vorbehalt des Ausländerstimmrechtes gemäss
-§ 133 (§ 3 Ziff. 3 Wahlgesetz2)).
+§ 133.
 § 132
 Organisation
 1
-Die Bestimmungen über die Organisation der Einwohnergemeinde gelten sinngemäss auch für die Kirchgemeinde, mit Ausnahme von § 65 und soweit dieses Gesetz nichts anderes bestimmt.
+Die Bestimmungen über die Organisation der Einwohnergemeinde
+gelten sinngemäss auch für die Kirchgemeinde, mit Ausnahme von § 65 und
+soweit dieses Gesetz nichts Anderes bestimmt.
 2
 Die Kirchgemeinde kann den Grossen Gemeinderat einführen.
-§ 133
+§ 1332)
 Ausländerstimmrecht
-1
-Die Kirchgemeinde kann durch Gemeindebeschluss das Stimmrecht
-auch Personen ausländischer Nationalität verleihen, die ununterbrochen während 5 Jahren in der Schweiz Wohnsitz gehabt haben, wovon unmittelbar vor
-der Erteilung des Stimmrechtes 2 Jahre im Kanton Zug.
-2
-Dieser Beschluss ist der Urnenabstimmung zu unterstellen.
+Die Kirchgemeinde kann durch Gemeindebeschluss das Stimmrecht auch
+Personen ausländischer Nationalität mit Niederlassungsbewilligung verleihen.
 § 134
 Kirchenrat
 Der Kirchenrat besteht aus mindestens drei und höchstens elf Mitgliedern
@@ -1416,6 +1409,7 @@ wegen angehören sollen.
 § 135
 Pfarrwahl
 Die Kirchgemeindeversammlung wählt die Pfarrer.
+
 5. TITEL
 Die Korporationsgemeinden
 § 136
@@ -1427,10 +1421,10 @@ Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde
 2)
 
 BGS 111.1
-BGS 131.1
+Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 905); in Kraft am 16. Dez. 2006.
 
 35
-1. 8. 2004 - 26
+2. A. – 1. 1. 2007 – 0
 
 171.1
 2
@@ -1451,7 +1445,7 @@ Sie kann auch weitere Aufgaben im Gemeinwohl erfüllen.
 Stimmrecht
 Stimmberechtigt sind die nach § 27 der Kantonsverfassung1) und den Satzungen stimmfähigen Genossen, die in der Schweiz Wohnsitz haben, oder,
 wo Realnutzungsberechtigungen bestehen, die stimmfähigen Inhaber dieser
-Realrechte oder deren Bevollmächtigte (§ 3 Ziff. 4 Wahlgesetz2)).
+Realrechte oder deren Bevollmächtigte.
 § 139
 Erhaltung des Korporationsgutes
 1
@@ -1464,12 +1458,12 @@ Eine unentgeltliche Abtretung von Grundeigentum oder Grundnutzungsrechten an Gen
 Organisation
 1
 Die Bestimmungen über die Organisation der Einwohnergemeinde gelten sinngemäss auch für die Korporationsgemeinde, mit Ausnahme von § 65
-und soweit dieses Gesetz oder die Satzungen nichts anderes bestimmen.
+und soweit dieses Gesetz oder die Satzungen nichts Anderes bestimmen.
 2
 Der Korporationsrat besteht aus mindestens drei Mitgliedern und dem
 Korporationsschreiber mit beratender Stimme.
 3
-Auf die Korporationsgemeinden Inwil, Deinikon, Blikkensdorf und Grüt
+Auf die Korporationsgemeinden Inwil, Deinikon, Blickensdorf und Grüt
 finden die Bestimmungen über die Organisation der Einwohnergemeinden
 sowie die §§ 7 und 8 keine Anwendung.
 1)
@@ -1477,10 +1471,6 @@ sowie die §§ 7 und 8 keine Anwendung.
 BGS 111.1
 
 36
-
-2)
-
-BGS 131.1
 
 171.1
 § 141
@@ -1517,7 +1507,7 @@ BGS 632.1
 Die Änderungen sind im Beurkundungsgesetz eingebaut (vgl. BGS 223.1).
 
 37
-1. 8. 2004 - 26
+2. A. – 1. 1. 2007 – 0
 
 171.1
 2. Abschnitt: Aufgehobene Erlasse
@@ -1540,12 +1530,11 @@ Gemeindliches Recht
 Mit dem Inkrafttreten dieses Gesetzes sind alle mit ihm in Widerspruch
 stehenden gemeindlichen Vorschriften aufgehoben.
 
-3. Abschnitt: Übergangbestimmungen
+3. Abschnitt: Übergangsbestimmungen
 § 146
 Rechtsanwendung
-Nach bisherigem Recht entstandene Verhältnisse unterstehen in bezug auf
-ihre materielle Wirkung dem neuen Recht, in bezug auf das Zustandekommen
-dem bisherigen Recht und bisheriger Übung.
+Nach bisherigem Recht entstandene Verhältnisse unterstehen in Bezug auf
+ihre materielle Wirkung dem neuen Recht, in Bezug auf das Zustandekommen dem bisherigen Recht und bisheriger Übung.
 GS 5, 295
 GS 6, 65
 3)
@@ -1588,4 +1577,8 @@ Der Regierungsrat beschliesst den Zeitpunkt des Inkrafttretens1).
 In Kraft seit 1. Jan. 1982 (GS 22, 137).
 
 39
-1. 8. 2004 - 26
+2. A. – 1. 1. 2007 – 0
+
+171.1
+
+40
