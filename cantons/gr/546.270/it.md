@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/44429/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44430/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -76,7 +76,7 @@ Forfait per mese
 
 1 persona
 
-fr. 960.–
+fr.
 
 2 persone
 
@@ -88,17 +88,26 @@ fr. 1 786.–
 
 per ogni persona supplementare
 
-fr. 269.–
+fr.
 
 Art.
 
 4
 
+960.–
+
+269.–
+
 Parte non computabile del reddito
 
-1 Se durante l'assistenza viene esercitata o iniziata un'attività lavorativa remunerata o viene incrementato il volume
-
+3 Se durante l'assistenza viene esercitata o iniziata un'attività lavorativa remunerata o viene incrementato il volume
 dell'attività lavorativa, il reddito proveniente dall'attività lavorativa non deve essere computato nella misura seguente:
+1
+
+prestazione lavorativa del 10% - 19%
+
+fr. 100.–
+
 prestazione lavorativa del 20% - 39%
 
 fr. 200.–
@@ -128,7 +137,6 @@ Quota di sostanza lasciata a libera disposizione
 1 Le seguenti quote di sostanza non devono essere computate nel calcolo del bisogno di assistenza e della valutazione
 
 dell'assistenza:
-
 persone sole
 
 fr. 4 000.–
@@ -157,8 +165,6 @@ Assegno integrativo
 
 a)
 
-b)
-
 se partecipano ad un programma occupazionale, di inserimento o di formazione, di formazione continua e di
 perfezionamento professionale riconosciuto dal comune
 –
@@ -169,25 +175,31 @@ perfezionamento professionale riconosciuto dal comune
 
 300 franchi mensili con un volume di cinque giornate alla settimana.
 
-se comprovano di svolgere un lavoro di pubblica utilità assegnato o riconosciuto dal comune competente
-–
+4 se comprovano di svolgere un lavoro di pubblica utilità assegnato o riconosciuto dal comune competente
 
-100 franchi con un'attività di 20 fino a 35 ore al mese;
-
-–
-
-200 franchi con un'attività di 36 fino a 50 ore al mese;
+b)
 
 –
 
-300 franchi con un'attività di più di 50 ore al mese.
+100 franchi con un'attività di 20 fino a 40 ore al mese;
+
+–
+
+200 franchi con un'attività di 41 fino a 70 ore al mese;
+
+–
+
+300 franchi con un'attività di più di 70 ore al mese.
 
 2 Alle persone alle quali, malgrado la comprovata disponibilità, il comune competente non può presentare un'offerta
 
 integrativa corrispondente alle loro capacità fisiche o psichiche, deve essere versato un assegno integrativo di 100
 franchi al mese.
-3 La cura di propri figli in caso di famiglia monoparentale non motiva di per sè un diritto ad un assegno integrativo.
+3
 
+5 Alle famiglie monoparentali deve essere versato un assegno integrativo di 200 franchi al mese fino al compimento del
+
+terzo anno d'età del bambino più piccolo.
 Art.
 
 7
@@ -233,6 +245,31 @@ di due persone calcolate per una persona.
 3 Il comune competente può anticipare le prestazioni dei genitori e dei parenti tenuti al mantenimento che si rifiutano di
 
 ottemperare ai propri obblighi.
+
+Art.
+
+10a 6
+
+Persone del settore dell'asilo
+
+L'Ufficio per questioni di polizia e di diritto civile versa le prestazioni assistenziali necessarie alle persone con una
+procedura d'asilo pendente o la cui domanda d'asilo è stata respinta, nonché agli stranieri ammessi provvisoriamente.
+Viene concessa al massimo la forfettaria di assistenza sociale versata dalla Confederazione ai Cantoni.
+Art.
+
+10b 7
+
+Persone con una decisione di non entrata nel merito
+
+1 L'Ufficio per questioni di polizia e di diritto civile concede alle persone la cui domanda d'asilo è stata oggetto di una
+
+decisione di non entrata nel merito passata in giudicato unicamente l'aiuto minimo d'urgenza conformemente all'articolo
+12 della Costituzione federale.
+2 L'aiuto d'urgenza viene offerto nei limiti delle strutture d'aiuto d'urgenza messe a disposizione dal Cantone e
+
+comprende un tetto sotto cui vivere, cibo, assistenza medica d'emergenza e assistenza personale di base.
+3 Oltre a ciò non esiste alcun diritto a prestazioni assistenziali conformemente alle presenti disposizioni esecutive.
+
 Art.
 
 11
@@ -241,11 +278,13 @@ Riduzione delle prestazioni assistenziali
 
 Il forfait per il mantenimento deve essere ridotto dal comune competente dal 5 al 15 percento per la durata di al massimo
 dodici mesi:
+8 in caso di sforzi di integrazione insufficienti, in particolare quando una persona non è disposta a svolgere un
 
 a)
 
-in caso di sforzi di integrazione insufficienti;
-
+lavoro assegnato dal comune, corrispondente alle sue capacità fisiche e psichiche, o a partecipare a un
+programma occupazionale, di inserimento o di formazione, di formazione continua e di perfezionamento
+professionale ordinato dal comune;
 b)
 
 in caso di inadempienza grave ai doveri personali;
@@ -279,3 +318,27 @@ CSC 110.100
 2
 
 CSC 546.250
+
+3
+
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+
+4
+
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+
+5
+
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+
+6
+
+Introduzione giusta DG del 12 dic. 2006; entrata in vigore il 1° gen. 2007
+
+7
+
+Introduzione giusta DG del 12 dic. 2006; entrata in vigore il 1° gen. 2007
+
+8
+
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
