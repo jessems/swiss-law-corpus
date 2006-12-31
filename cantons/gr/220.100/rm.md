@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "220.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "rm"
-version: "1999-10-05"
-source: "https://www.lexfind.ch/tolv/48660/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48664/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9186"
 format: "pdf"
 ---
@@ -89,7 +89,7 @@ singulas proceduras.
 
 3 L'autoritad da surveglianza po fixar directivas davart il gener e davart l'autezza da las indemnisaziuns e relaschar – en
 
-cas da l'alinea 2 – directivas obligatorias davart las indemnisaziuns minimalas.
+cas da l'alinea 2 – directivas obligatoricas davart las indemnisaziuns minimalas.
 Art.
 
 7
@@ -230,7 +230,7 @@ Art.
 
 concurs e prenda las mesiras adattadas per impedir u per eliminar stadis incunvegnents u cuntraris a l'urden.
 2 Ella procura che l'uffizi vegnia surdà en moda regulara.
-3 Ella po organisar curs d'introducziun u da perfecziunament e declerar la participaziun sco obligatoria.
+3 Ella po organisar curs d'introducziun u da perfecziunament e declerar la participaziun sco obligatorica.
 4 Ella po manar in servetsch da cussegliaziun che cusseglia ils uffizis da scussiun e da concurs en dumondas da la
 
 gestiun generala ed en cas singuls concrets.
@@ -266,7 +266,7 @@ artitgel 85, aboliziun u suspensiun da la scussiun;
 
 4.
 
-artitgel 85a alinea 2, suspensiun provisoria da la scussiun;
+artitgel 85a alinea 2, suspensiun provisorica da la scussiun;
 
 5.
 
@@ -431,9 +431,11 @@ a) sco autoritad da surveglianza
 1 Recurs tenor l'artitgel 17 da la lescha federala 32 sco er dumondas e denunzias ston vegnir inoltradas en scrit.
 2 L'autoritad da surveglianza procura per las consultaziuns necessarias e sclerescha d'uffizi ils fatgs.
 3 Las partidas na vegnan betg convocadas.
-4 Dal rest vegnan applitgadas las disposiziuns davart la procedura chantunala en fatgs administrativs tenor ils artitgels 3
+4
 
-ss. LPAC 33 confurm al senn.
+33 Dal rest vegnan applitgadas las disposiziuns davart la procedura chantunala en fatgs administrativs confurm al
+
+senn.
 Art.
 
 23
@@ -446,9 +448,11 @@ b) sco autoritad disciplinara
 
 sto vegnir fatga ina tractativa a bucca.
 4 La decisiun disciplinara vegn communitgada en scrit cun inditgar ils fatgs e las ponderaziuns essenzialas.
-5 Dal rest vegnan applitgadas las disposiziuns davart la procedura chantunala en fatgs administrativs tenor ils artitgels 3
+4
 
-ss. LPAC 34 confurm al senn.
+34 Dal rest vegnan applitgadas las disposiziuns davart la procedura chantunala en fatgs administrativs confurm al
+
+senn.
 Art.
 
 24
@@ -545,7 +549,7 @@ autonoms da dretg public chantunal è l'uffiziala ordinaria u l'uffizial ordinar
 chantunala da surveglianza l'uffizi da scussiun cumpetent.
 3 Sch'i vegnan inoltradas dumondas da sequestraziun, sto l'uffizi da scussiun communitgar quai a l'inspecturat chantunal
 
-da vischnancas.
+da vischnancas 42 .
 Art.
 
 31
@@ -563,7 +567,7 @@ Conservaziun da las actas
 1 Ils uffizis da scussiun e da concurs èn obligads d'archivar confurm a l'urden las actas che na vegnan betg pli duvradas.
 2
 
-42 Per quest intent ston ils circuls ed ils districts metter a disposiziun las localitads adattadas.
+43 Per quest intent ston ils circuls ed ils districts metter a disposiziun las localitads adattadas.
 
 VI.
 Art.
@@ -576,12 +580,12 @@ Aboliziun dal dretg vertent
 Ils suandants relaschs dal cussegl grond vegnan abolids:
 1.
 
-ordinaziun executiva tar la lescha federala davart scussiun e concurs dals 23 da november 1954 43 ;
+ordinaziun executiva tar la lescha federala davart scussiun e concurs dals 23 da november 1954 44 ;
 
 2.
 
 disposiziuns executivas tar l'artitgel 4 da la lescha federala dals 4 da december 1947 davart la scussiun cunter
-vischnancas e cunter autras corporaziuns da dretg public chantunal dals 23 da matg 1950 44 .
+vischnancas e cunter autras corporaziuns da dretg public chantunal dals 23 da matg 1950 45 .
 
 Art.
 
@@ -590,14 +594,14 @@ Art.
 Durada da la perioda d'uffizi da las uffizialas e dals uffizials da scussiun e da concurs
 
 1 A partir dal 1. da schaner 1997 cumenza per tut las persunas d'uffizi ina nova perioda d'uffizi da dus onns.
-2 Uschenavant che las uffizialas e ch'ils uffizials da fin uss n'èn betg elegids per la perioda d'uffizi dals onns 1997/98 u èn
+2 Uschenavant che las uffizialas e ch'ils uffizials da fin ussa n'èn betg elegids per la perioda d'uffizi dals onns 1997/98
 
-elegids mo per ina part da quella, fan las dretgiras cirquitalas las elecziuns per la nova perioda d'uffizi.
+u èn elegids mo per ina part da quella, fan las dretgiras cirquitalas las elecziuns per la nova perioda d'uffizi.
 Art.
 
 35
 
-Dretg transitori
+Dretg transitoric
 
 1 Las disposiziuns da questa ordinaziun vegnan er applitgadas per proceduras ch'èn pendentas il mument da l'entrada
 
@@ -620,8 +624,8 @@ Art.
 
 Entrada en vigur
 
-La regenza fixescha il termin da l'entrada en vigur 45 da questa ordinaziun suenter l'approvaziun tras la
-confederaziun 46 .
+La regenza fixescha il termin da l'entrada en vigur 46 da questa ordinaziun suenter l'approvaziun tras la
+confederaziun 47 .
 annotaziun finala
 1
 
@@ -754,11 +758,13 @@ CS 281.1
 
 33
 
-DG 370.500
+versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5015; entrà en vigur il 1. da schaner 2007
 
 34
 
-DG 370.500
+versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5015; entrà en vigur il 1. da schaner 2007
 
 35
 
@@ -790,20 +796,24 @@ CS 281.1
 
 42
 
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 1
+ussa uffizi da vischnancas
 
 43
 
-vDG 409; CUL 1975, 875; CUL 1978, 381; CUL 1985, 1573
+versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 1
 
 44
 
-vDG 414
+vDG 409; CUL 1975, 875; CUL 1978, 381; CUL 1985, 1573
 
 45
 
-messa en vigur cun CR dals 25 da november 1996 per il 1. da schaner 1997
+vDG 414
 
 46
+
+messa en vigur cun CR dals 25 da november 1996 per il 1. da schaner 1997
+
+47
 
 approvada dal DFGP ils 19 da november 1996
