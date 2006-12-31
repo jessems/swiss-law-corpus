@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Loi fédérale du 13 décembre 2002 sur l'élimination des inégalités frappant les personnes handicapées (Loi sur l'égalité pour les handicapés, LHand)"
 short: "LHand"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ handicapées
 151.3
 
 (Loi sur l’égalité pour les handicapés, LHand)
-du 13 décembre 2002 (Etat le 22 décembre 2003)
+du 13 décembre 2002 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 8, al. 4, 87, 92, al. 1, et 112, al. 6, de la Constitution1,
+vu les art. 8, al. 4, 87, 92, al. 1, et 112, al. 6, de la Constitution (Cst.)1,
 vu le message du Conseil fédéral du 11 décembre 20002,
 arrête:
 
@@ -312,7 +312,7 @@ Gratuité de la procédure
 téméraire ou témoigne de légèreté.
 3 Pour la procédure devant le Tribunal fédéral, les frais judiciaires sont régis par la
 
-loi fédérale d’organisation judiciaire du 16 décembre 194318. L’émolument judiciaire est fixé entre 200 et 1000 francs, indépendamment de la valeur litigieuse.
+loi du 17 juin 2005 sur le Tribunal fédéral18.19
 
 Section 3
 
@@ -344,10 +344,13 @@ L’indemnité est de 5000 francs au maximum.
 16
 17
 18
+19
 
 RS 784.10
 RS 784.40
 RS 173.110
+Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 5
 
@@ -389,7 +392,7 @@ mesures propres à mettre en œuvre la présente loi dans les rapports de travai
 les échelons, en particulier lors de l’engagement de son personnel.
 2 L’al. 1 s’applique aux employeurs au sens de l’art. 3 de la loi fédérale du 24 mars
 
-2000 sur le personnel de la Confédération19.
+2000 sur le personnel de la Confédération20.
 Art. 14
 
 Mesures en faveur des personnes handicapées de la parole,
@@ -406,7 +409,7 @@ normes techniques établies par des organisations privées.
 
 a.
 
-19
+20
 
 6
 
@@ -620,10 +623,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur20: 1er janvier 2004
+Date de l’entrée en vigueur21: 1er janvier 2004
 Annexe ch. 2 et 3: 1er janvier 2005
 
-20
+21
 
 ACF du 25 juin 2003 (RO 2003 4496).
 
@@ -639,29 +642,29 @@ Annexe
 Modification du droit en vigueur
 Les lois suivantes sont modifiées comme suit:
 
-1. Loi du 9 octobre 1992 sur la statistique fédérale21
+1. Loi du 9 octobre 1992 sur la statistique fédérale22
 Art. 3, al. 2, let. d
 ...
 
-2. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct22
+2. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct23
 Art. 33, al. 1, let. h et hbis
 ...
 
 3. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes23
+directs des cantons et des communes24
 Art. 9, al. 2, let. h et hbis
 ...
 
-4. Loi fédérale du 19 décembre 1958 sur la circulation routière24
+4. Loi fédérale du 19 décembre 1958 sur la circulation routière25
 Art. 3, al. 4, 1re phrase
 ...
 Art. 8, al. 2, 2e phrase
 ...
 
-21
 22
 23
 24
+25
 
 10
 
@@ -674,7 +677,7 @@ Egalité pour les handicapés - Loi
 
 151.3
 
-5. Loi fédérale du 30 avril 1997 sur les télécommunications25
+5. Loi fédérale du 30 avril 1997 sur les télécommunications26
 Art. 16, al. 1, let. e, et al. 1bis
 e.
 
@@ -682,7 +685,7 @@ abrogée
 
 ...
 
-25
+26
 
 RS 784.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
