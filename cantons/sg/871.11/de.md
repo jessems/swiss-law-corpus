@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.11"
 title: "Vollzugsverordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/78379/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/78380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15722"
 format: "pdf"
 ---
@@ -1225,8 +1225,8 @@ Berichterstattung
 Art. 113.133
 1 Über den Verlauf eines Feuerwehreinsatzes hat der Kommandant innert
 
-zehn Tagen den zuständigen Gemeindebehörden, dem Bezirksamt und dem
-kantonalen Amt für Feuerschutz den Einsatzrapport zu erstatten.
+zehn Tagen den zuständigen Gemeindebehörden und dem kantonalen Amt für
+Feuerschutz den Einsatzrapport zu erstatten.
 2 Das kantonale Amt für Feuerschutz leitet den Rapport im Bedarfsfall an die
 zuständigen Stellen weiter.
 k) Verschiedene Vorschriften
@@ -1513,7 +1513,9 @@ V. Nachtrag vom 19. November 1991, nGS 26-149; Art. 14 der
 Wasserwehrverordnung vom 23. November 1993, nGS 28-100 (sGS
 734.211); VI. Nachtrag vom 27. August 1996, nGS 31-131; VII. Nachtrag
 vom 18. November 1997, nGS 32-110; VIII. Nachtrag vom 7. November
-2000, nGS 35-65; IX. Nachtrag vom 17. Dezember 2002, nGS 38-26.
+2000, nGS 35-65; IX. Nachtrag vom 17. Dezember 2002, nGS 38-26;
+Abschnitt II Ziff. 4 des III. Nachtrags zur StPV vom 12. Dezember 2006, nGS
+42-32 (sGS 962.11).
 2 sGS 871.1.
 3 Fassung von Abs. 1 gemäss V. Nachtrag.
 4 Fassung gemäss V. Nachtrag.
@@ -1573,9 +1575,9 @@ Februar 1991, SR 814.012.
 57 Eingefügt durch V. Nachtrag.
 58 Vgl. Schweizerische Richtlinien für die Feuerwehren.
 59 Eingefügt durch V. Nachtrag.
+
 60 Fassung gemäss IX. Nachtrag.
 61 Vgl. Anhang 1.
-
 62 Übereinkommen über den Schutz des Bodensees gegen Verunreinigung
 vom 27. Oktober 1960, SR 0.814.283.
 63 Eingefügt durch V. Nachtrag.
@@ -1646,9 +1648,9 @@ Stützpunkt, sGS 871.15.
 124 Fassung gemäss V. Nachtrag.
 125 Technische Information für die Herstellung, Typenprüfung, Abnahme
 von Feuerwehr-Motorspritzen und Pumpen von Tanklöschfahrzeugen (TLF)
+
 vom Oktober 1989; zu beziehen beim Schweizerischen Feuerwehrverband,
 Bern.
-
 126 Eingefügt durch V. Nachtrag.
 127 Eingefügt durch V. Nachtrag.
 128 Fassung gemäss V. Nachtrag.
@@ -1656,7 +1658,7 @@ Bern.
 130 Abs. 3 eingefügt durch V. Nachtrag.
 131 Fassung gemäss V. Nachtrag.
 132 Vgl. Art. 46 Abs. 2 FSG, sGS 871.1.
-133 Fassung gemäss V. Nachtrag.
+133 Geändert durch III. Nachtrag StPV.
 134 Fassung gemäss V. Nachtrag.
 135 Fassung gemäss V. Nachtrag.
 136 Fassung von Abs. 2 gemäss V. Nachtrag.
