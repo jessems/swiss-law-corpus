@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "950.100"
 title: "Gesetz über die Feier der Sonn- und Festtage"
 lang: "de"
-version: "1998-05-01"
-source: "https://www.lexfind.ch/tolv/203/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/40"
 format: "pdf"
 ---
@@ -75,7 +75,7 @@ Widerhandlungen gegen die Vorschriften dieses Gesetzes, die nicht einer
 einer Busse von Fr. 2.– bis 15.– und, soweit das Wirtschaftsgesetz
 anwendbar ist, nach Mitgabe desselben zu bestrafen.
 2
-Wiederholungsfälle sind mit der doppelten Busse und je nach Umständen mit Haftstrafe zu belegen.
+Wiederholungsfälle sind mit der doppelten Busse zu belegen. 1)
 3
 Diejenigen Widerhandlungen, auf welche eine die gemeinderätliche
 Kompetenz nicht übersteigende Busse gesetzt ist, werden vom Gemeinderat, die übrigen vom Bezirksgericht beurteilt.
@@ -83,29 +83,39 @@ Kompetenz nicht übersteigende Busse gesetzt ist, werden vom Gemeinderat, die ü
 
 § 9
 Fällt die Übertretung einer öffentlichen Behörde oder Beamtung als solcher zur Last, so sind die Fehlbaren von ihrer gesetzlichen Aufsichtsbehörde mit Ordnungsbussen zu belegen.
-§ 10
-1
-Von den Geldbussen fällt ein Drittel dem Verleider zu.
-2
-Können die erkannten Bussen nicht in Geld erlegt werden, so sind sie in
-Haft umzuwandeln.
+
+1) Fassung gemäss Ziffer I./21. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 333).
+
 2
 
 Sonn- und Festtage
 
 950.100
 
+§ 10
+1
+Von den Geldbussen fällt ein Drittel dem Verleider zu.
+2
+… 1)
 § 11
 Bezüglich der Festtage findet dieses Gesetz, mit Ausnahme der §§ 2 und
 4, nur auf die Glieder derjenigen Konfession und der Gemeinde Anwendung, welche das Fest feiert.
 § 12
-1
 Durch gegenwärtiges Gesetz wird die Regierungsverordnung vom
 19. April 1819 und der § 71 des Wirtschaftsgesetzes vom 14. Christmonat
 1853 aufgehoben.
 2
 Der Regierungsrat ist mit der Bekanntmachung und Vollziehung beauftragt.
+1
 
 Inkrafttreten: 1. Dezember 1861
+
+1) Aufgehoben durch Ziffer I./21. der Übergangsverordnung über die Umsetzung
+
+der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 333).
 
 3
