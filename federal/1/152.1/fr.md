@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Loi fédérale du 26 juin 1998 sur l'archivage (LAr)"
 short: "LAr"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20030801-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur l’archivage
 152.1
 
 (LAr)
-du 26 juin 1998 (Etat le 22 juillet 2003)
+du 26 juin 1998 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 85, ch. 1, de la constitution fédérale1;
+vu l’art. 85, ch. 1, de la constitution1,
 vu le message du Conseil fédéral du 26 février 19972,
 arrête:
 
@@ -46,8 +46,7 @@ c.
 
 des représentations diplomatiques et consulaires suisses;
 
-d.4 du Tribunal pénal fédéral ainsi que des commissions fédérales de recours et
-d’arbitrage;
+d.4 du Tribunal pénal fédéral et du Tribunal administratif fédéral;
 e.
 
 des établissements fédéraux autonomes;
@@ -71,7 +70,10 @@ des services fédéraux qui ont été dissous.
 2 Elle règle en outre l’utilisation des archives de la Confédération par les organes de
 
 la Confédération ou par des tiers.
+3 Le Tribunal fédéral et le Tribunal fédéral des assurances règlent l’archivage de
 
+leurs documents conformément aux principes de la présente loi et après consultation
+des Archives fédérales.
 RO 1999 2243
 1
 [RS 1 3]
@@ -80,20 +82,15 @@ FF 1997 II 829
 3
 RS 172.010
 4
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er août 2003 (RS 173.71).
+Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 1
 
 152.1
+Art. 2
 
 Droits fondamentaux
-
-3 Le Tribunal fédéral et le Tribunal fédéral des assurances règlent l’archivage de
-
-leurs documents conformément aux principes de la présente loi et après consultation
-des Archives fédérales.
-Art. 2
 
 Principes
 
@@ -101,9 +98,9 @@ Principes
 
 économique, historique, sociale ou culturelle sont archivés.
 2 L’archivage contribue à assurer la sécurité du droit, ainsi que la continuité et la
+
 rationalité de la gestion de l’administration. Il crée, en particulier, les conditions
 nécessaires aux recherches historiques et sociales.
-
 Art. 3
 
 Définitions
@@ -119,7 +116,6 @@ l’utilisation de ces informations.
 servent ou que d’autres services archivent eux-mêmes selon les principes énoncés
 dans la présente loi.
 3 Ont une valeur archivistique les documents qui ont une importance juridique ou
-
 administrative ou qui ont une grande valeur d’information.
 
 Section 2
@@ -132,27 +128,18 @@ Compétence en matière d’archivage
 
 1 Les Archives fédérales archivent les documents de la Confédération.
 2 L’archivage des documents résultant des tâches effectuées par les cantons pour le
+
 compte de la Confédération est de la compétence de ceux-ci, pour autant qu’aucune
 loi fédérale n’en dispose autrement.
 3 La Banque nationale suisse ainsi que les établissements fédéraux autonomes dési-
 
 gnés par le Conseil fédéral archivent eux-mêmes leurs documents conformément aux
 principes de la présente loi.
-4 Le Tribunal pénal fédéral et les commissions fédérales de recours et d’arbitrage
+4 Le
 
-proposent leurs documents aux Archives fédérales s’ils ne peuvent pas les archiver
-eux-mêmes conformément aux principes de la présente loi.5
-
-5
-
-2
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er août 2003 (RS 173.71).
-
-152.1
-
-Archivage - LF
+Tribunal pénal fédéral et le Tribunal administratif fédéral proposent leurs
+documents aux Archives fédérales s’ils ne peuvent pas les archiver eux-mêmes
+conformément aux principes de la présente loi.5
 
 5 Les autres personnes de droit public ou de droit privé, dans la mesure où elles
 
@@ -160,6 +147,18 @@ effectuent des tâches d’exécution que la Confédération leur a déléguées
 elles-mêmes leurs documents conformément aux principes de la présente loi ou les
 proposent aux Archives fédérales. Le Conseil fédéral règle les modalités dans une
 ordonnance.
+
+5
+
+2
+
+Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+152.1
+
+Archivage – LF
+
 Art. 5
 
 Gestion de l’information et tenue des dossiers
@@ -216,12 +215,6 @@ Destruction de documents
 
 versant.
 
-3
-
-152.1
-
-Droits fondamentaux
-
 Section 3
 
 Accès aux archives
@@ -234,8 +227,16 @@ Principe de la libre consultation et délai de protection
 
 par le public après l’expiration d’un délai de protection de 30 ans, sous réserve des
 art. 11 et 12.
-2 Les documents consultables par le public avant d’être versés aux Archives fédérales le restent par la suite.
 
+3
+
+152.1
+
+Droits fondamentaux
+
+2 Les documents consultables par le public avant d’être versés aux Archives fédé-
+
+rales le restent par la suite.
 Art. 10
 
 Calcul du délai de protection
@@ -267,10 +268,10 @@ certaines catégories d’archives soient consultées par des tiers, le Conseil 
 en restreindre ou en interdire la consultation par voie d’ordonnance et pour une
 durée limitée après l’expiration du délai de protection.
 2 Si un intérêt public ou privé prépondérant, digne de protection, s’oppose dans un
+
 cas particulier à ce que des archives soient consultées par des tiers, le service versant
 ou les Archives fédérales peuvent en limiter ou en interdire la consultation pour une
 durée limitée après l’expiration du délai de protection.
-
 Art. 13
 
 Consultation pendant le délai de protection
@@ -279,13 +280,6 @@ Consultation pendant le délai de protection
 
 les-ci à rendre leurs archives accessibles au public ou à accorder à certaines personnes le droit de les consulter pendant le délai de protection fixé aux art. 9, 11 et 12,
 al. 1, aux conditions suivantes:
-
-4
-
-152.1
-
-Archivage - LF
-
 a.
 
 aucune disposition légale n’en dispose autrement;
@@ -296,9 +290,19 @@ aucun intérêt public ou privé prépondérant, digne de protection, ne s’y
 oppose.
 
 2 L’autorisation est accordée, aux mêmes conditions, à toutes les personnes qui en
+
 font la demande.
-3 L’autorisation précise comment les archives peuvent être consultées. La consultation peut être assortie de charges et de conditions; il peut en particulier être exigé
+3 L’autorisation précise comment les archives peuvent être consultées. La consulta-
+
+tion peut être assortie de charges et de conditions; il peut en particulier être exigé
 que les données personnelles soient rendues anonymes.
+
+4
+
+152.1
+
+Archivage – LF
+
 4 Le Conseil fédéral règle les modalités de la procédure d’autorisation et les condi-
 
 tions posées à la consultation des archives à moins que les dispositions générales du
@@ -311,8 +315,8 @@ Consultation par les services versants
 
 délai de protection.
 2 Lorsqu’il s’agit de données personnelles, les services qui ont versé des documents
-ne peuvent les consulter pendant le délai de protection que dans les buts suivants:
 
+ne peuvent les consulter pendant le délai de protection que dans les buts suivants:
 a.
 
 comme moyens de preuve;
@@ -350,18 +354,7 @@ rationnelle.
 3 Les personnes concernées ne peuvent pas exiger la destruction ni la rectification de
 
 données; elles ne peuvent qu’en faire mentionner le caractère litigieux ou inexact.
-
-6
-
-RS 235.1
-
-5
-
-152.1
-
 Art. 16
-
-Droits fondamentaux
 
 Consultation de legs et de dépôts
 
@@ -371,6 +364,16 @@ morales est régie par les contrats de reprise.
 2 Si un tel contrat fait défaut, la législation relative aux archives de la Confédération
 
 est applicable.
+
+6
+
+RS 235.1
+
+5
+
+152.1
+
+Droits fondamentaux
 
 Section 4
 
@@ -387,7 +390,9 @@ tique, de l’époque de la Médiation et de la période de la Diète.
 
 personnes de droit privé ou de droit public et qui sont d’importance nationale. Elles
 peuvent conclure des contrats réglant la reprise de telles archives.
-3 Elles veillent à ce que les archives soient conservées en sûreté et de manière adéquate, qu’elles soient mises en valeur et communiquées et elles participent à leur
+3 Elles veillent à ce que les archives soient conservées en sûreté et de manière adé-
+
+quate, qu’elles soient mises en valeur et communiquées et elles participent à leur
 exploitation.
 4 Elles collaborent avec les autres services de la Confédération, avec les cantons et
 
@@ -402,26 +407,21 @@ Prestations de service spéciales
 
 dat de prestations, le droit d’effectuer, dans le domaine relevant de leurs compétences, diverses prestations de service pour des tiers, notamment des travaux de restauration et de conservation, et celui de prodiguer des conseils en matière de gestion de
 l’information. Ces prestations sont réglées par des contrats de droit privé.
-2 Ces prestations peuvent être fournies à titre d’activité accessoire lors de l’accomplissement des tâches légales et ne peuvent être offertes en dessous du prix coûtant.
+2 Ces prestations peuvent être fournies à titre d’activité accessoire lors de l’accom-
 
+plissement des tâches légales et ne peuvent être offertes en dessous du prix coûtant.
 Art. 19
 
 Utilisation des archives à des fins commerciales
 
 1 L’utilisation des archives à des fins commerciales nécessite une autorisation.
-2 Cette autorisation peut être subordonnée à la conclusion d’un contrat circonscrivant l’utilisation des archives et mentionnant une éventuelle participation de la
-Confédération aux gains.
+2 Cette autorisation peut être subordonnée à la conclusion d’un contrat circonscrivant
+
+l’utilisation des archives et mentionnant une éventuelle participation de la Confédération aux gains.
 3 Le Conseil fédéral règle les conditions, la procédure et les compétences d’octroi de
 
 l’autorisation et de la conclusion du contrat d’utilisation des archives à des fins
 commerciales.
-
-6
-
-152.1
-
-Archivage - LF
-
 Art. 20
 
 Inaliénabilité et imprescriptibilité
@@ -430,6 +430,12 @@ Inaliénabilité et imprescriptibilité
 
 des exceptions dans une ordonnance.
 2 Les tiers ne peuvent acquérir les archives par prescription.
+
+6
+
+152.1
+
+Archivage – LF
 
 Art. 21
 
@@ -447,7 +453,7 @@ Archives fédérales.
 
 Section 5
 
-Disposition pénale
+Disposition pénale7
 
 Art. 23
 Quiconque aura dévoilé des informations tirées des archives soumises au délai de
@@ -464,35 +470,41 @@ Exécution
 
 1 Le Conseil fédéral édicte les dispositions d’exécution.
 2 Il règle les modalités du versement et de l’archivage des documents de service des
+
 personnes qui, en vertu d’un mandat, exercent, pour le compte de la Confédération,
 une activité relevant du droit privé.
-
 Art. 25
 
 Modifications du droit en vigueur
 
-La loi fédérale du 19 juin 1992 sur la protection des données7 est modifiée comme
-suit:
+La loi fédérale du 19 juin 1992 sur la protection des données8 est modifiée
+comme suit:
 Art. 36, al. 2
 Abrogé
-
-7
-
-RS 235.1
-
-7
-
-152.1
-
 Art. 26
-
-Droits fondamentaux
 
 Dispositions transitoires
 
 1 La présente loi remplace l’arrêté fédéral du 9 octobre 1992 sur la consultation des
 
-documents du Ministère public de la Confédération8, après expiration de ce dernier.
+documents du Ministère public de la Confédération9, après expiration de ce dernier.
+7
+
+8
+9
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+RS 235.1
+[RO 1993 375, 1995 4093 annexe ch. 3. RO 2001 189 art. 1].
+
+7
+
+152.1
+
+Droits fondamentaux
+
 2 Les documents au sens de l’arrêté ne peuvent plus être consultés par l’administra-
 
 tion pendant 50 ans à partir de la date du dernier document d’une affaire ou d’un
@@ -504,12 +516,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 19999
+Date de l’entrée en vigueur: 1er octobre 199910
+
+10
 
 8
-9
 
-8
-
-[RO 1993 375, 1995 4093 annexe ch. 3. RO 2001 189 art. 1].
 ACF du 8 sept. 1999 (RO 1999 2250)
