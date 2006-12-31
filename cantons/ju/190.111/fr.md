@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.111"
 title: "Décret sur les communes"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/47783/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47785/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8996"
 format: "pdf"
 ---
@@ -133,6 +133,10 @@ L'organe compétent de la commune sera informé des
 conséquences financières prévisibles découlant, pour la commune, de
 l'adoption d'un règlement.
 
+2
+
+190.111
+
 6. Certificats
 
 Art. 10 1 Le président et le secrétaire de l'organe qui a arrêté le
@@ -140,11 +144,6 @@ règlement certifient qu'il a été adopté en apposant leur signature au bas
 du document; le secrétaire certifie en outre que la procédure de dépôt a
 eu lieu et indique, sur une feuille séparée au besoin, le nombre et les
 auteurs des oppositions.
-
-2
-
-190.111
-
 2
 
 Le secrétaire du syndicat de communes ou le secrétaire de la
@@ -195,6 +194,11 @@ réservées les dispositions cantonales y dérogeant.
 
 La décision portant approbation ne couvre pas d'éventuels vices
 juridiques.
+
+3
+
+190.111
+
 10. Décision sur
 opposition
 
@@ -212,11 +216,6 @@ des règlements
 Art. 15
 Les règlements approuvés sont modifiés ou abrogés
 conformément à la procédure prévue aux articles 4 et suivants.
-
-3
-
-190.111
-
 2
 
 Est réservé l'article 138 de l'ordonnance sur les constructions3) pour les
@@ -259,6 +258,11 @@ l'approbation des règlements.
 Un émolument pouvant aller jusqu'à 2 000 francs peut être perçu si la
 procédure cause un travail considérable, lorsque par exemple les
 oppositions sont nombreuses ou difficiles à liquider.
+
+4
+
+190.111
+
 15. Publication
 
 Art. 19 Le conseil communal publie (art. 6, al. 1) :
@@ -272,12 +276,8 @@ c) le refus d'approuver les règlements arrêtés;
 d) la renonciation de l'autorité communale à poursuivre la procédure
 visant à l'établissement des prescriptions qui ont fait l'objet d'un dépôt
 public, notamment celles qui ont un effet anticipé.
-
-4
-
-190.111
-
 Section 2 : Procès-verbaux
+
 1. Procès-verbal
 obligatoire,
 instructions du
@@ -325,6 +325,11 @@ avertissements voulus.
 
 Il prend les mesures dictées par les circonstances sur la base des lois
 spéciales qui l'y autorisent.
+
+5
+
+190.111
+
 3
 
 Lorsque le Service des communes n'arrive pas à remédier à l'état de
@@ -341,11 +346,6 @@ contraires à des dispositions légales.
 Il porte les faits à la connaissance du Département de la Justice et de
 l'Intérieur si ses mesures n'atteignent pas leur but ou s'il estime indiqué
 d'infliger une peine disciplinaire.
-
-5
-
-190.111
-
 c) Mesures des
 départements
 
@@ -388,6 +388,11 @@ la procédure d'enquête.
 
 Il n'est pas ouvert d'enquête officielle lorsqu'une procédure judiciaire a
 été introduite qui permettra d'éclaircir suffisamment les irrégularités.
+
+6
+
+190.111
+
 3. Suspension
 de la procédure
 
@@ -404,10 +409,6 @@ durant le dépôt public mais au plus tard jusqu'à expiration du délai de
 recours de trente jours, auprès du conseil communal, contre la teneur du
 règlement et pour violation des règles de la procédure en matière
 d'établissement d'un règlement (art. 6, al. 2 et 3).
-
-6
-
-190.111
 
 b) Recours
 
@@ -454,6 +455,10 @@ Art. 32 Si le juge administratif annule une élection faite par les ayants
 droit au vote ou une décision prise par ces derniers, le conseil communal
 veille à la publication immédiate de la décision (art. 6, al. 1).
 
+7
+
+190.111
+
 3. Péremption du
 droit de contester
 
@@ -468,11 +473,6 @@ communal par les participants ou membres de l'organe respectif.
 
 Sera notamment attaquée dans ce délai la violation des prescriptions
 en matière de compétence et de procédure.
-
-7
-
-190.111
-
 Section 5 : Dispositions pénales
 1. Droit
 communal
@@ -496,15 +496,19 @@ réserve du référendum facultatif, l'amende peut atteindre 1 000 francs.
 à une décision
 de l'autorité
 
-Art. 35 1 Pour autant qu'une décision ait pour objet un état de fait
+Art. 356) 1 Pour autant qu'une décision ait pour objet un état de fait
 concret, l'autorité communale peut, lorsque ni le droit fédéral, ni le droit
 cantonal, ni le droit communal n'en sanctionne la violation, l'assortir des
-suites pénales de l'article 292 du Code pénal suisse4) (arrêts ou amende
-pour insoumission à une décision de l'autorité).
+suites pénales de l'article 292 du Code pénal suisse4) (amende pour
+insoumission à une décision de l'autorité).
 2
 
-Les suites pénales (arrêts ou amende) sont mentionnées dans la
-décision.
+Les suites pénales (amende) sont mentionnées dans la décision.
+
+8
+
+190.111
+
 Section 6 : Dispositions transitoires et finales
 Dispositions
 transitoires
@@ -526,20 +530,20 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-8
-
-190.111
-
 1)
+2)
+3)
+4)
+5)
+6)
 
 Ordonnance du 30 novembre 1977 sur les communes (RSB 170.111)
 RSJU 190.11
-3)
 RSJU 701.11
-4)
 RS 311.0
-5) er
-1 janvier 1979
-2)
+1er janvier 1979
+Nouvelle teneur selon le ch. Vlll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
 
 9
