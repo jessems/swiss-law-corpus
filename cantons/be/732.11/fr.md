@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.11"
 title: "Gesetz über Bau und Unterhalt der Strassen"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/107350/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107371/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20332"
 format: "pdf"
 ---
@@ -1805,13 +1805,12 @@ immédiatement exécutoire.
 
 Art. 85
 2. Peines [Titre marginal selon teneur du 12. 2. 1985]
-1 Sont punies d'une amende les infractions aux dispositions des quatrième et cinquième chapitres de la
+1 Sont punies d’une amende les infractions aux dispositions des quatrième et cinquième chapitres de la
 
-présente loi, aux ordonnances d'exécution et règlements communaux s'y rapportant, ainsi que les
-infractions aux autorisations données et aux décisions prises en vertu de la législation précitée. L'amende
-est comprise entre 1000 et 40 000 francs. Dans les cas graves et en cas de récidive elle peut être portée à
-100 000 francs au plus; une peine d'arrêt peut en outre être prononcée. Dans les cas de peu de gravité,
-l'amende est comprise entre 50 et 1000 francs. [Deuxième et troisième phrases selon teneur du 12. 2. 1985]
+présente loi, aux ordonnances d’exécution et règlements communaux s’y rapportant, ainsi que les
+infractions aux autorisations données et aux décisions prises en vertu de la législation précitée. L’amende
+est comprise entre 1000 et 40 000 francs. Dans les cas graves et en cas de récidive, elle peut être portée
+à 100 000 francs au plus. [Teneur du 14. 12. 2004]
 2 Sont également punissables le maître de l'ouvrage, le surveillant des travaux, l'entrepreneur et le chef
 
 hiérarchique qui ont incité le contrevenant à commettre l'infraction ou qui ont toléré celle-ci.
@@ -1861,8 +1860,8 @@ couvertes par les recettes générales, au besoin par voie d'emprunt.
 
 construction et l'entretien des routes communales, non comprises les routes nationales urbaines, est
 assuré de la façon suivante:
-
 1. 15% du produit de l'imposition annuelle des véhicules à moteur;
+
 2. 50% au maximum de la subvention fédérale annuelle octroyée à des fins routières, provenant du
 produit net des droits de douane sur les carburants pour véhicules à moteur;
 3. au besoin, un crédit budgétaire supplémentaire.
@@ -1914,8 +1913,8 @@ Modifications
 29.9.1968 L
 BL 1968/195; L concernant la compensation financière et portant modification des prescriptions relatives
 aux subventions et aux redevances (art. 14); en vigueur dès le 1. 1. 1969
-
 7.6.1970 L
+
 BL 1970/168; L sur les constructions (art. 115); en vigueur dès le 1. 1. 1971
 7.6.1970 L
 BL 1970/218; L fixant les principes de la procédure administrative interne et portant délégation
@@ -1969,3 +1968,5 @@ l'énergie; en vigueur dès le 1. 1. 2005
 ROB 05–14 (II.); L sur les communes (LCo); en vigueur dès le 1. 5. 2005
 25.11.2004 L
 ROB 05–49 (II.); L sur les constructions (LC); en vigueur dès le 1. 8. 2005
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007

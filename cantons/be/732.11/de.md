@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.11"
 title: "Gesetz über Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/107350/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20332"
 format: "pdf"
 ---
@@ -612,8 +612,8 @@ Verwaltungsrechtspflegegesetzes [BSG 155.21] zuständige Behörde, in denen nach
 Enteignungsrichter. [Fassung vom 12. 2. 1985]
 Art. 29
 6. Übergabe an den Verkehr
-Öffentliche Strassen dürfen dem Verkehr erst übergeben werden, wenn der Stand der Bauarbeiten und die
-getroffenen Sicherheitsvorkehren dies gestatten.
+Öffentliche Strassen dürfen dem Verkehr erst übergeben werden, wenn der Stand der Bauarbeiten und
+die getroffenen Sicherheitsvorkehren dies gestatten.
 Art. 30
 II. Neuanlage und Ausbau von Nationalstrassen
 1 Die Vorschriften dieses Gesetzes über die Neuanlage und den Ausbau von Hauptstrassen finden auf die
@@ -1396,9 +1396,9 @@ Strassenwasser verursacht wird. Streitigkeiten entscheidet der Enteignungsrichte
 Strassenentwässerungsanlage bedarf der Bewilligung nach Artikel 53.
 Art. 62
 III. Anlagen längs öffentlicher Strassen
-Bauten und andere Anlagen längs öffentlicher Strassen, wie Mauern, Sockel, Zäune, Keller, Leitungen und
-dergleichen, sind so zu erstellen, dass sie dem Erddruck und den Beanspruchungen des Verkehrs und
-Strassenunterhalts, insbesondere auch den Einwirkungen der Schneeräumung, standhalten.
+Bauten und andere Anlagen längs öffentlicher Strassen, wie Mauern, Sockel, Zäune, Keller, Leitungen
+und dergleichen, sind so zu erstellen, dass sie dem Erddruck und den Beanspruchungen des Verkehrs
+und Strassenunterhalts, insbesondere auch den Einwirkungen der Schneeräumung, standhalten.
 Art. 63
 IV. Abstände der baulichen Anlagen von öffentlichen Strassen
 1. Im allgemeinen
@@ -1787,10 +1787,8 @@ Art. 85
 
 dazugehörenden Ausführungsbestimmungen sowie gegen gestützt darauf erlassene
 Gemeindereglemente, Bewilligungen und Einzelverfügungen werden mit Busse bestraft. Die Busse beträgt
-1000–40 000 Franken. In schweren Fällen und bei Rückfall kann sie bis auf 100 000 Franken erhöht und
-überdies auf Haft erkannt werden. Für leichte Fälle beträgt die Busse 50–1000 Franken. [Fassung vom 12.
-2. 1985]
-
+1000 bis 40 000 Franken. In schweren Fällen und im Wiederholungsfall kann auf Busse bis zu 100 000
+Franken erkannt werden. [Fassung vom 14. 12. 2004]
 2 Strafbar sind auch Bauherr, Bauleiter und Unternehmer sowie Vorgesetzte, welche die Widerhandlung
 
 durch den Täter veranlasst oder pflichtwidrig geduldet haben.
@@ -1853,7 +1851,6 @@ Kosten zu tragen.
 2 Das Dekret über die Erhebung von Grundeigentümerbeiträgen an die Strassenbaukosten der
 
 Gemeinden bleibt bis auf weiteres in Kraft, soweit es diesem Gesetz nicht widerspricht.
-
 3 Eine von der Gemeinde vor dem Inkrafttreten von Artikel 70 a auf Grund bisheriger Rechtsübung
 
 festgesetzte, vom Bauherrn aber noch nicht entrichtete Ablösungssumme bleibt geschuldet. Das Mass
@@ -1943,3 +1940,5 @@ BAG 04–72, in Kraft am 1. 1. 2005
 Gemeindegesetz, BAG 05–14 (II.), in Kraft am 1. 5. 2005
 25.11.2004 G
 Baugesetz, BAG 05–49 (II.), in Kraft am 1. 8. 2005
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
