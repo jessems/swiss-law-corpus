@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.300"
 title: "Submissionsgesetz"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/41960/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7961"
 format: "pdf"
 ---
@@ -720,9 +720,10 @@ Anzeigen seitens der Arbeitnehmer, von paritätischen Kommissionen oder von ande
 den Grundsatz der Gleichbehandlung von Mann und Frau kann die Regierung oder die gemäss Spezialerlassen
 bezeichnete Behörde den fehlbaren Anbieter verwarnen oder für die Dauer von bis zu fünf Jahren von künftigen
 Vergaben ausschliessen.
-3 Soweit keine anderen spezialgesetzlichen Regelungen bestehen, kann dieser Entscheid innert 20 Tagen mittels Rekurs
+7 Soweit keine anderen spezialgesetzlichen Regelungen bestehen, kann dieser Entscheid innert 30 Tagen mittels
+Beschwerde beim Verwaltungsgericht angefochten werden.
+3
 
-beim Verwaltungsgericht angefochten werden.
 4 Das Departement führt eine Liste der vom öffentlichen Beschaffungswesen ausgeschlossenen Anbieter. Diese Liste ist
 
 den Auftraggebern sowie den Kontrollorganen zugänglich und gibt Auskunft über die Dauer der Sperre.
@@ -778,8 +779,8 @@ zuständigen Departement mit.
 2 Im von Staatsverträgen nicht erfassten Bereich sind sämtliche Aufträge, die im offenen und selektiven Verfahren sowie
 
 im Einladungsverfahren vergeben werden, dem für den Vollzug zuständigen Departement mitzuteilen. Gleichermassen
-sind alle Aufträge im freihändigen Verfahren zu melden, deren Vergabesumme 50'000 Franken übersteigt oder die
 
+sind alle Aufträge im freihändigen Verfahren zu melden, deren Vergabesumme 50'000 Franken übersteigt oder die
 aufgrund einer Ausnahmeregelung vergeben werden.
 3 Die Statistik enthält mindestens folgende Angaben:
 
@@ -837,12 +838,12 @@ Aufhebung bisherigen Rechts
 
 a)
 
-das Submissionsgesetz vom 7. Juni 1998 7 ;
+das Submissionsgesetz vom 7. Juni 1998 8 ;
 
 b)
 
 die Ziffern 2 bis 5 des Beitrittsbeschlusses des Kantons Graubünden zur Interkantonalen Vereinbarung über
-das öffentliche Beschaffungswesen vom 25. November 1994 8 .
+das öffentliche Beschaffungswesen vom 25. November 1994 9 .
 
 2 Verweisen geltende Erlasse auf Bestimmungen, welche mit diesem Gesetz oder den dazugehörigen
 
@@ -863,7 +864,7 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 9 dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 10 dieses Gesetzes.
 
 Endnoten
 1
@@ -892,13 +893,18 @@ BR 320.000
 
 7
 
-AGS 1998, 4081
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3324, am 1. Januar 2007
+in Kraft getreten.
 
 8
 
-BR 803.400
+AGS 1998, 4081
 
 9
+
+BR 803.400
+
+10
 
 Die Referendumsfrist ist am 19. Mai 2004 unbenutzt abgelaufen. Mit RB vom 25. Mai 2004 auf den 1. Juli 2004 in Kraft
 gesetzt.
