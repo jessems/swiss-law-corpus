@@ -3,26 +3,27 @@ jurisdiction: "AI"
 number: "814.300"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2004-04-25"
-source: "https://www.lexfind.ch/tolv/187749/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/5481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1462"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-721
+814.300
 
 Einführungsgesetz
 zum Bundesgesetz über den Schutz der Gewässer
 (EG GSchG)
 vom 25. April 19931
+
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 45 des Bundesgesetzes über den Schutz der Gewässer vom
-24. Januar 1991 (GSchG) und auf Art. 20 Abs. 1 der Kantonsverfassung vom
-24. Wintermonat 1872,2
+24. Januar 1991 (GSchG) und Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
+
 l. Allgemeine Zuständigkeiten
 Art. 1
 1
@@ -30,27 +31,30 @@ Art. 1
 Soweit nichts anderes festgelegt ist, liegt der Vollzug des Bundesgesetzes über
 den Gewässerschutz beim Kanton.
 
-Vollzug durch
+Vollzug
+durch
 den Kanton
 
 2
 
 Die Standeskommission bezeichnet das zuständige Departement und die Fachstelle für Gewässerschutz.
 Art. 23
-...
 Art. 3
 Die Vollzugsbehörden können für bestimmte Aufgaben öffentlich-rechtliche Körperschaften oder fachlich ausgewiesene Private beiziehen.
 
-Vollzug durch
+Vollzug
 Private
 
 II. Ableitung und Behandlung des Abwassers
 Art. 44
-Die Ableitung und Behandlung des Abwassers richtet sich nach folgenden
-Grundsätzen:
+Die Ableitung und Behandlung des Abwassers richtet sich nach folgenden Grundsätzen:
+a)
+
+verschmutztes Abwasser wird zur Behandlung in Abwasserreinigungsanlagen
+abgeleitet.
 
 1 Mit Revisionen vom 28. April 1996 (Inkrafttreten: 1. Januar 1997), 30. April 2000 (Inkrafttreten:
-1. Januar 2002) und 25. April 2004.
+1. Januar 2002), 25. April 2004 und 24. April 2005 (Inkrafttreten: 1. Januar 2007).
 2 Ingress abgeändert durch LdsgB vom 25. April 2004.
 3 Aufgehoben durch LdsgB vom 28. April 1996.
 4 Geändert (Abs. 1 lit. b) und aufgehoben (Abs. 2) durch LdsgB vom 30. April 2000. Neue Fassung
@@ -58,18 +62,22 @@ durch LdsgB vom 25. April 2004.
 
 Grundsätze
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+durch
 
-721
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+814.300
+
+b)
 
 2
 
-a) verschmutztes Abwasser wird zur Behandlung in Abwasserreinigungsanlagen
-abgeleitet.
-b) nicht verschmutztes Abwasser ist versickern zu lassen; wo dies nicht möglich
+nicht verschmutztes Abwasser ist versickern zu lassen; wo dies nicht möglich
 ist, wird es in ein oberirdisches Gewässer geleitet. Nach Möglichkeit und gemäss Weisung des Departementes ist mit Rückhaltemassnahmen ein gleichmässiger Abfluss auch bei grossem Anfall sicherzustellen.
 Art. 51
-Generelle Entwässerungspläne
+
+Generelle
+Entwässerungspläne
 
 1
 
@@ -81,8 +89,10 @@ wenn die Verhältnisse es erfordern.
 
 Der Grosse Rat legt den Mindestinhalt der Pläne und das Verfahren zu deren Erlass fest.
 Art. 62
-Erstellen der
+Erstellen
 Abwasseranlagen
+
+der
 
 1
 
@@ -97,8 +107,8 @@ Anschlusspflicht
 
 1
 
-Verschmutztes Abwasser muss im Bereich öffentlicher Kanalisationen in diese eingeleitet werden. Ausserhalb des Bereichs öffentlicher Kanalisationen ist es nach den
-Weisungen der zuständigen Behörden abzuleiten bzw. zu behandeln.
+Verschmutztes Abwasser muss im Bereich öffentlicher Kanalisationen in diese eingeleitet werden. Ausserhalb des Bereichs öffentlicher Kanalisationen ist es nach
+den Weisungen der zuständigen Behörden abzuleiten bzw. zu behandeln.
 2
 
 Nicht verschmutztes Abwasser ist nach den Weisungen der Behörden versickern
@@ -110,36 +120,36 @@ Eine Gewässerschutzbewilligung muss eingeholt werden für die Errichtung oder
 Änderung von Bauten und Anlagen sowie für andere Vorkehren, welche
 a) dem Schutz der Gewässer dienen oder
 b) nachteilige Einwirkungen auf Gewässer haben können.
-
-1 Abgeändert durch LdsgB vom 28. April 1996 und LdsgB vom 30. April 2000 (Abs. 1).
-2 Abgeändert (Abs. 2) durch LdsgB vom 28. April 1996 und 30. April 2000 (Abs. 1).
-3 Abs. 2 aufgehoben durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-3
-
-721
-
-Art. 91
-Gewässerschutzbewilligungen werden vom Departement erteilt.
+Art. 94
 
 Bewilligungsbehörden
 
+Gewässerschutzbewilligungen werden vom Departement erteilt.
+
+1 Abgeändert durch LdsgB vom 28. April 1996 und LdsgB vom 30. April 2000 (Abs. 1).
+2 Abgeändert (Abs. 2) durch LdsgB vom 28. April 1996 und 30. April 2000 (Abs. 1).
+3 Aufgehoben (Abs. 2) durch LdsgB vom 25. April 2004.
+4 Neue Fassung durch LdsgB vom 28. April 1996.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+3
+
+814.300
+
 III. Weitere Massnahmen zum Schutz der Gewässer
 Art. 10
-Für die Einteilung des Kantonsgebietes in Gewässerschutzbereiche ist das Departement zuständig. Es hört die Bezirke und die Eigentümer von öffentlichen Grundwasserfassungen an.
+Für die Einteilung des Kantonsgebietes in Gewässerschutzbereiche ist das Departement zuständig. Es hört die Bezirke und die Eigentümer* von öffentlichen Grundwasserfassungen an.
 
 Planerischer
 Schutz
-a) Gewässerschutzbereiche
+a)
+Gewässerschutzbereiche
 
-Art. 112
+Art. 111
 1
 
-Die Eigentümer von Grundwasserfassungen (einschliesslich Quellen), die im öffentlichen Interesse liegen, erarbeiten einen Plan mit den zum Schutz der bestehenden
-Fassungen erforderlichen Schutzzonen und ein Reglement mit den notwendigen
-Schutzmassnahmen. Die Entwürfe für Plan und Reglement sind dem Departement
-zur Vorprüfung vorzulegen und vom Fassungseigentümer gegebenenfalls zu überarbeiten.
+Die Eigentümer von Grundwasserfassungen (einschliesslich Quellen), die im öffentlichen Interesse liegen, erarbeiten einen Plan mit den zum Schutz der bestehenden Fassungen erforderlichen Schutzzonen und ein Reglement mit den notwendigen Schutzmassnahmen. Die Entwürfe für Plan und Reglement sind dem
+Departement zur Vorprüfung vorzulegen und vom Fassungseigentümer gegebenenfalls zu überarbeiten.
 
 b) Grundwasserschutzzonen
 
@@ -149,31 +159,33 @@ Schutzzonenplan und -reglement werden vom Departement erlassen. Die betroffenen 
 von 30 Tagen schriftlich über die vorgesehenen Eigentumsbeschränkungen zu benachrichtigen.
 3
 
-Sobald die Schutzzonen rechtskräftig sind, haben die Fassungseigentümer die erforderlichen dinglichen Rechte zur Sicherung der Schutzzonen zu erwerben. Kommt
-zwischen dem Fassungseigentümer und den betroffenen Grundeigentümern bezüglich der zu leistenden Entschädigung keine Einigung zustande, wird darüber gemäss
-kantonalem Enteignungsgesetz entschieden.
+Sobald die Schutzzonen rechtskräftig sind, haben die Fassungseigentümer die
+erforderlichen dinglichen Rechte zur Sicherung der Schutzzonen zu erwerben.
+Kommt zwischen dem Fassungseigentümer und den betroffenen Grundeigentümern bezüglich der zu leistenden Entschädigung keine Einigung zustande, wird
+darüber gemäss kantonalem Enteignungsgesetz entschieden.
 4
 
 Die Schutzzonen werden auf Kosten des Fassungseigentümers als öffentlichrechtliche Eigentumsbeschränkungen im Grundbuch angemerkt.
-Art. 123
+Art. 122
 1
 
 Für die Abgrenzung der Grundwasserschutzareale sowie den Erlass der zu ihrem
 Schutz erforderlichen Schutzzonen und -reglemente ist das Departement zuständig.
 2
 
-Die Bestimmungen von Art. 11 Abs. 2–4 dieses Gesetzes sind sinngemäss anwendbar. Liegt noch kein an einer künftigen Fassung Interessierter vor, tritt der Kanton an dessen Stelle. Allfällige Entschädigungen für Eigentumsbeschränkungen sind
-sobald als möglich auf die späteren Fassungseigentümer zu überwälzen.
+Die Bestimmungen von Art. 11 Abs. 2–4 dieses Gesetzes sind sinngemäss anwendbar. Liegt noch kein an einer künftigen Fassung Interessierter vor, tritt der
+Kanton an dessen Stelle. Allfällige Entschädigungen für Eigentumsbeschränkungen
+sind sobald als möglich auf die späteren Fassungseigentümer zu überwälzen.
 
-1 Neue Fassung durch LdsgB vom 28. April 1996.
-2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
-3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
 c) Grundwasserschutzareale
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-721
+814.300
 
 4
 
@@ -210,28 +222,28 @@ Erschliessungsbeiträge
 
 1
 
-Grundeigentümer, deren Grundstücke durch den Bau oder Ausbau einer öffentlichen Abwasseranlage einen wirtschaftlichen Sondervorteil (Mehrwert) erfahren, haben Erschliessungsbeiträge zu leisten.
+Grundeigentümer, deren Grundstücke durch den Bau oder Ausbau einer öffentlichen Abwasseranlage einen wirtschaftlichen Sondervorteil (Mehrwert) erfahren,
+haben Erschliessungsbeiträge zu leisten.
 2
 
 Die Beiträge dürfen den Mehrwert des Grundstücks nicht übersteigen. Die beim
 Erschliessungsträger anfallenden Erstellungskosten werden nach Massgabe der
 anrechenbaren Grundstücksfläche und des Sondervorteils im Perimeterverfahren
 auf die Grundeigentümer überwälzt.
+3
 
-1 Abs. 1 lit. b neu eingefügt durch LdsgB vom 30. April 2000. Abs. 1 lit. d und f abgeändert durch
+Im Gebiet ausserhalb der Bauzonen können im Perimeterverfahren weitere Bemessungskriterien berücksichtigt werden wie die Lage der angeschlossenen Liegenschaft oder die Benutzungslänge an der den Beitrag auslösenden Anlage.
+1 Neu eingefügt (Abs. 1 lit. b) durch LdsgB vom 30. April 2000. Abgeändert (Abs. 1 lit. d und f) durch
 LdsgB vom 25. April 2004.
 2 Abgeändert durch LdsgB vom 28. April 1996. Berichtigt durch LdsgB vom 30. April 2000. Abgeändert durch LdsgB vom 25. April 2004.
 3 Abgeändert (Abs. 2) und ergänzt (Abs. 3) durch LdsgB vom 30. April 2000.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 5
 
-721
+814.300
 
-3
-
-Im Gebiet ausserhalb der Bauzonen können im Perimeterverfahren weitere Bemessungskriterien berücksichtigt werden wie die Lage der angeschlossenen Liegenschaft oder die Benutzungslänge an der den Beitrag auslösenden Anlage.
-Art. 15bis 1
+Art. 15bis1
 1
 
 Grundeigentümer können nachträglich zu Beiträgen nach Art. 15 dieses Gesetzes
@@ -262,18 +274,22 @@ Kauf eine zusätzliche Fläche zugeschieden, für welche noch keine Anschlussgeb
 Grundeigentümer zu entrichten.
 3
 
-Wird ein bereits abgeschlossenes, ausserhalb der Bauzone gelegenes, Grundstück
-durch Erweiterung des umbauten Raumes vergrössert, so ist für den Mehrraum die
-Anschlussgebühr zu entrichten.
+Wird ein bereits abgeschlossenes, ausserhalb der Bauzone gelegenes, Grundstück durch Erweiterung des umbauten Raumes vergrössert, so ist für den Mehrraum die Anschlussgebühr zu entrichten.
 4
 
 Die Anschlussgebühr wird aufgrund der anrechenbaren, nach Zonenarten gewichteten Grundstücksfläche der Liegenschaft bemessen. Ausserhalb der Bauzonen
-wird für die Bemessung auf den umbauten Raum in m3, gewichtet nach der tatsächlichen Nutzung der Liegenschaft, abgestellt. Veranlagt werden ausschliesslich die zu
-Wohn- und Gewerbezwecken genutzten Räume. Für die Gewichtung der Bemessungsgrundlagen werden in der Verordnung Faktoren zwischen 0.5 und 2 festgelegt.
+wird für die Bemessung auf den umbauten Raum in m3, gewichtet nach der tatsächlichen Nutzung der Liegenschaft, abgestellt. Veranlagt werden ausschliesslich die
+zu Wohn- und Gewerbezwecken genutzten Räume. Für die Gewichtung der Bemessungsgrundlagen werden in der Verordnung Faktoren zwischen 0.5 und 2 festgelegt.
 5
 
 Die Anschlussgebühr beträgt Fr. 15.— bis maximal Fr. 25.— je m2 gewichtete
 Grundstücksfläche bzw. m3 umbauten Raumes.
+6
+
+Die Gebührenpflicht entsteht bei Neubauten mit Rechtskraft der Baubewilligung,
+bei bestehenden Bauten und Anlagen mit Vollzug des Anschlusses. Im Falle von
+Abs. 2 dieses Artikels wird die Anschlussgebühr mit dem Eintrag des Kaufvertrages
+im Grundbuch fällig.
 
 1 Eingefügt durch LdsgB vom 30. April 2000. Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
 2 Eingefügt durch LdsgB vom 30. April 2000.
@@ -281,18 +297,12 @@ Grundstücksfläche bzw. m3 umbauten Raumes.
 
 Anschlussgebühren
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-721
-
-6
+814.300
 
 6
 
-Die Gebührenpflicht entsteht bei Neubauten mit Rechtskraft der Baubewilligung, bei
-bestehenden Bauten und Anlagen mit Vollzug des Anschlusses. Im Falle von Abs. 2
-dieses Gesetzes wird die Anschlussgebühr mit dem Eintrag des Kaufvertrages im
-Grundbuch fällig.
 Art. 171
 Benützungsgebühr
 
@@ -334,6 +344,12 @@ Mittel auf dem Budgetweg bereit.
 4
 
 Weitere Einzelheiten regelt der Grosse Rat.
+Art. 204
+
+Bezirksbeiträge
+
+Ein Kantonsbeitrag nach Art. 19 Abs. 2 dieses Gesetzes wird nur gewährt, wenn
+der Bezirk der gelegenen Sache einen gleich hohen Beitrag leistet.
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 28. April 1996. Abgeändert (Abs. 1 und 2) und angefügt
 (Abs. 3) durch LdsgB vom 30. April 2000.
@@ -341,26 +357,21 @@ Weitere Einzelheiten regelt der Grosse Rat.
 Abgeändert durch LdsgB vom 25. April 2004.
 3 Abgeändert (Abs. 1 und 2) durch LdsgB vom 30. April 2000. Abgeändert (Abs. 3) durch LdsgB vom
 25. April 2004.
+4 Neue Fassung durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 7
 
-721
+814.300
 
-Art. 201
-Ein Kantonsbeitrag nach Art. 19 Abs. 2 dieses Gesetzes wird nur gewährt, wenn der
-Bezirk der gelegenen Sache einen gleich hohen Beitrag leistet.
-
-Bezirksbeiträge
-
-Art. 212
+Art. 211
 Die Aufwendungen des Kantons für Beiträge nach Art. 19 Abs. 1 dieses Gesetzes
 sind gebundene Ausgaben.
 
 Gebundene
 Ausgaben
 
-Art. 21bis 3
+Art. 21bis2
 Für Bewilligungen, Kontrollen und besondere Dienstleistungen nach eidgenössischem oder kantonalem Gewässerschutzrecht werden Gebühren bis höchstens
 Fr. 5'000.— erhoben. Die Kosten für die öffentliche Auflage bzw. Publikation von
 Gesuchen, für Kontrollen und allfällige Gutachten etc. hat der Gesuchsteller zu tragen.
@@ -368,60 +379,60 @@ Gesuchen, für Kontrollen und allfällige Gutachten etc. hat der Gesuchsteller z
 Bewilligungsund Kontrollgebühren
 
 V. Verschiedene Bestimmungen
-Art. 224
+Art. 223
 Den mit dem Vollzug der eidgenössischen und kantonalen Gewässerschutzgesetzgebung betrauten Behörden und den Eigentümern von öffentlichen Wasserfassungen steht das Enteignungsrecht gemäss kantonalem Enteignungsgesetz zu.
 
 Enteignung
 
-Art. 235
-Art. 246
+Art. 234
+Art. 245
 1
 
-Widerhandlungen gegen Vorschriften der kantonalen Gewässerschutzgesetzgebung und der gestützt darauf erlassenen Verfügungen werden mit Haft oder Busse
-bestraft. Das Strafverfahren richtet sich nach den Bestimmungen der kantonalen
-Strafprozessordnung.
+Widerhandlungen gegen Vorschriften der kantonalen Gewässerschutzgesetzgebung und der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft.
+Das Strafverfahren richtet sich nach den Bestimmungen der kantonalen Strafprozessordnung.
+
+Strafbestimmungen
+
 2
 
 Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben
 oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung der juristischen Person oder der Gesellschaft.
-1 Neue Fassung durch LdsgB vom 25. April 2004.
-2 Abgeändert durch LdsgB vom 30. April 2000 und 25. April 2004.
-3 Eingefügt durch LdsgB vom 30. April 2000.
-4 Abgeändert durch LdsgB vom 25. April 2004.
-5 Aufgehoben durch VerwVG vom 30. April 2000.
-6 Abs. 3 aufgehoben durch LdsgB vom 25. April 2004.
-
-Strafbestimmungen
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-721
-
-8
-
 Art. 25
-Ersatzvornahme
-
 1
 
 Wird eine gestützt auf die eidgenössische oder kantonale Gewässerschutzgesetzgebung erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen Massnahmen auf Kosten des Pflichtigen ergreifen oder von einem Dritten
 durchführen lassen.
+1 Abgeändert durch LdsgB vom 30. April 2000 und 25. April 2004.
+2 Eingefügt durch LdsgB vom 30. April 2000.
+3 Abgeändert durch LdsgB vom 25. April 2004.
+4 Aufgehoben durch VerwVG vom 30. April 2000.
+5 Aufgehoben (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom 24.
+April 2005 (Inkrafttreten: 1. Januar 2007).
+
+Ersatzvornahme
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+814.300
+
+8
+
 2
 
-Für die Kosten der Ersatzvornahme besteht ein gesetzliches Grundpfandrecht ohne
-Eintragung im Grundbuch.
+Für die Kosten der Ersatzvornahme besteht ein gesetzliches Grundpfandrecht ohne Eintragung im Grundbuch.
 3
 
 Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung
 einer angemessenen Frist und unter Angabe der zu erwartenden Kosten angedroht
 werden.
 Art. 26
-Ausführungsbestimmngen
+Ausführungsbestimmungen
 
-Der Grosse Rat erlässt auf dem Verordnungsweg die erforderlichen Ausführungsbestimmungen. Er kann allgemein anerkannte technische Richtlinien verbindlich erklären.
+Der Grosse Rat erlässt auf dem Verordnungsweg die erforderlichen Ausführungsbestimmungen. Er kann allgemein anerkannte technische Richtlinien verbindlich
+erklären.
 Art. 271
 
-Übergangsbestimmunen zur
+Übergangsbestimmungen zur
 Anschlussgebühr
 
 1
