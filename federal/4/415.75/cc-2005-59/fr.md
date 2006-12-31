@@ -4,8 +4,8 @@ sr: "415.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/59"
 title: "Ordonnance du DDPS du 14 janvier 2005 sur les filières d'études bachelor et master en sport de la Haute école fédérale de sport"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20050201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les filières d’études HES en sport
 
 415.75
 
-du 14 janvier 2005 (Etat le 1er février 2005)
+du 14 janvier 2005 (Etat le 5 décembre 2006)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -205,9 +205,9 @@ Art. 9
 
 Diplôme et certificat pour les prestations réalisées
 
-1 Lorsque la filière bachelor est achevée avec succès, le lauréat obtient un diplôme
+1 Lorsque la filière bachelor est achevée avec succès, le lauréat obtient un diplôme et
 
-’et un certificat indiquant les prestations réalisées.
+un certificat indiquant les prestations réalisées.
 2 Le candidat qui ne remplit pas les conditions d’obtention du diplôme n’obtient que
 
 le certificat.
@@ -476,15 +476,15 @@ RS 231.1
 
 Filières d’études HES en sport
 
-Art. 25
+Art. 253
 
 415.75
 
-Taxes et émoluments
+Emoluments
 
-Les taxes et émoluments concernant les études, les examens et les autres prestations
-sont fixés conformément à l’ordonnance du DDPS du 8 novembre 2001 sur les taxes
-et émoluments perçus par l’Office fédéral du sport3.
+Les émoluments concernant les études, les examens et les autres prestations sont
+fixés conformément à l’ordonnance du 8 novembre 2006 sur les émoluments du
+DDPS4.
 
 Section 8
 
@@ -494,14 +494,14 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS du 20 mai 1998 concernant les études de diplôme en sport4
+L’ordonnance du DDPS du 20 mai 1998 concernant les études de diplôme en sport5
 HES est abrogée.
 Art. 27
 
 Modification du droit en vigueur
 
 L’ordonnance du DDPS du 8 novembre 2001 sur les taxes et émoluments perçus par
-l’Office fédéral du sport5 est modifiée conformément à l’appendice.
+l’Office fédéral du sport6 est modifiée conformément à l’appendice.
 Art. 28
 
 Dispositions transitoires
@@ -517,10 +517,13 @@ La présente ordonnance entre en vigueur le 1er février 2005.
 3
 4
 5
+6
 
-RS 510.464
+Nouvelle teneur selon le ch. II de l’O du DDPS du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4787).
+RS 172.045.103
 [RO 1998 1504, 2000 1551 ch. I et II, 2003 3675 ch. I et II]
-RS 510.464. La modification mentionnée dans l'appendice est insérée dans ladite
+RS 510.464. La modification mentionnée dans l’appendice est insérée dans ladite
 ordonnance.
 
 7
@@ -597,12 +600,10 @@ Ce groupe comporte notamment les modules suivants: bases d’anglais, bases
 de management du sport, informatique, structures du sport, technique de travail.
 
 2
-
-Formation pratique et méthodologique propre aux disciplines
-sportives
-
 2.1
 
+Formation pratique et méthodologique propre aux
+disciplines sportives
 Groupe de modules «Sports collectifs»
 Parmi les modules à option obligatoires suivants, 9 crédits doivent être
 obtenus: basketball, football, handball, jeux de hockey, sports de glace, volleyball.
@@ -685,11 +686,9 @@ Annexe 2
 
 Modules de la filière master
 1
-
-Formation scientifique
-
 1.1
 
+Formation scientifique
 Groupe de modules «Formation en sciences de l’éducation»
 Parmi les modules à option obligatoires suivants, 12 crédits doivent être
 obtenus: communication et relations avec les médias, éthique-dopageprévention, encadrement de la relève, formation des adultes.

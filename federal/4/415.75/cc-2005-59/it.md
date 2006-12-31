@@ -4,8 +4,8 @@ sr: "415.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/59"
 title: "Ordinanza del DDPS del 14 gennaio 2005 sui cicli di studi di bachelor e di master presso la Scuola universitaria federale dello sport"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20050201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ nel campo dello sport
 
 415.75
 
-del 14 gennaio 2005 (Stato 1° febbraio 2005)
+del 14 gennaio 2005 (Stato 5 dicembre 2006)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
-visto l’articolo 37 capoverso 3 dell’ordinanza del 21 ottobre 19871 sul
-promovimento della ginnastica e dello sport,
+visto l’articolo 37 capoverso 3 dell’ordinanza del 21 ottobre 19871 sul promovimento
+della ginnastica e dello sport,
 ordina:
 
 Sezione 1: Cicli di studi di bachelor e di master
@@ -228,8 +228,7 @@ Ammissione al corso di master
 Science» nel campo dello sport.
 2 Se il corso di master integra una specializzazione per la quale non sono state
 
-acquisite le basi nel corso di bachelor, l’ammissione può essere subordinata al
-superamento a posteriori dei pertinenti moduli.
+acquisite le basi nel corso di bachelor, l’ammissione può essere subordinata al superamento a posteriori dei pertinenti moduli.
 
 3
 
@@ -444,10 +443,9 @@ d’autore.
 2 I lavori di studio scritti possono essere archiviati dalle unità organizzative compe-
 
 tenti dell’UFSPO.
-3 Gli elaborati degli esami scritti e i verbali degli esami orali sono conservati per 6
+3 Gli elaborati degli esami scritti e i verbali degli esami orali sono conservati per
 
-mesi dalla data di delibera dei risultati e in seguito distrutti. Sono fatte salve eccezioni
-per i procedimenti pendenti.
+6 mesi dalla data di delibera dei risultati e in seguito distrutti. Sono fatte salve eccezioni per i procedimenti pendenti.
 Art. 24
 
 Titolo «Maestro di sport SUP»
@@ -465,28 +463,27 @@ RS 231.1
 
 Cicli di studi universitari professionali nel campo dello sport
 
-Art. 25
+Art. 253
 
 415.75
 
 Tasse ed emolumenti
 
 Le tasse e gli emolumenti per gli studi, gli esami o altre prestazioni si fondano
-sull’ordinanza del DDPS dell’8 novembre 2001 3 sugli emolumenti dell’Ufficio
-federale dello sport.
+sull’ordinanza dell’8 novembre 20064 sugli emolumenti del DDPS.
 
 Sezione 8: Disposizioni finali
 Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 20 maggio 19984 sugli studi universitari professionali di
+L’ordinanza del DDPS del 20 maggio 19985 sugli studi universitari professionali di
 diploma nel campo dello sport è abrogata.
 Art. 27
 
 Modifica del diritto vigente
 
-L’ordinanza del DDPS dell’8 novembre 20015 sugli emolumenti dell’Ufficio federale
+L’ordinanza del DDPS dell’8 novembre 20016 sugli emolumenti dell’Ufficio federale
 dello sport è modificata secondo la versione qui annessa.
 Art. 28
 
@@ -503,10 +500,13 @@ La presente ordinanza entra in vigore il 1° febbraio 2005.
 3
 4
 5
+6
 
-RS 510.464
+Nuovo testo giusta il n. I dell’O del DDPS del 20 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4787).
+RS 172.045.103
 [RU 1998 1504, 2000 1551, 2003 3675]
-RS 510.464. La modificazione menzionata nell'appendice é stata inserita nell'O
+RS 510.464. La modifica menzionata nell’appendice é stata inserita nell’O
 menzionata.
 
 7
@@ -592,18 +592,16 @@ basi di inglese, informatica, basi di management dello sport, strutture sportive
 Cicli di studi universitari professionali nel campo dello sport
 
 2
-
-Formazione pratica e metodologica in discipline sportive
-
 2.1
-
-Gruppo di moduli «Giochi di squadra»
 
 415.75
 
+Formazione pratica e metodologica in discipline sportive
+Gruppo di moduli «Giochi di squadra»
 Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
 9 punti di credito: pallacanestro, sport su ghiaccio, calcio, pallamano, giochi
 di hockey, pallavolo.
+
 2.2
 
 Gruppo di moduli «Giochi di racchetta»
@@ -667,6 +665,7 @@ competizione.
 
 Specializzazione «Management dello sport» (Sports Management): sport e
 turismo, management dello sport.
+
 9
 
 415.75
@@ -678,11 +677,9 @@ Allegato 2
 
 Moduli del corso di master
 1
-
-Formazione scientifica
-
 1.1
 
+Formazione scientifica
 Gruppo di moduli «Formazione in scienze dell’educazione»
 Tra i moduli obbligatori a scelta indicati qui di seguito devono essere ottenuti
 12 punti di credito: formazione degli adulti, etica-doping-prevenzione,
@@ -739,7 +736,7 @@ Promotion)
 Cicli di studi universitari professionali nel campo dello sport
 
 415.75
-Annesso
+Appendice
 Allegato
 (art. 2)
 
