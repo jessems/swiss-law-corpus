@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "rm"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/44052/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44054/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -17,14 +17,15 @@ I.
 Direcziun ed organisaziun
 
 Art.
+1
 
 1
 
 Subordinaziun, direcziun e cumposiziun
 
-1 La polizia chantunala è subordinada al departament da giustia, polizia e sanitad. Ella vegn manada da la cumandanta u
+2 La polizia chantunala è subordinada al departament da giustia, segirezza e sanadad. Ella vegn manada da la
 
-dal cumandant da polizia.
+cumandanta u dal cumandant da polizia.
 2 La polizia chantunala sa cumpona da commembras e da commembers dal corp (polizistas e polizists), d'assistentas e
 
 d'assistents da segirezza e da persunal civil.
@@ -306,13 +307,7 @@ scolaziun.
 2 L'obligaziun da restituziun importa tar l'extrada:
 
 durant la scola da polizia fin a la terminaziun dal servetsch pratic
-
-fr. 5 000.–
-
 alura fin a la terminaziun da la scola da polizia
-
-fr. 25 000.–
-
 entaifer il 1. onn da servetsch
 
 fr. 35 000.–
@@ -328,6 +323,10 @@ fr. 20 000.–
 entaifer il 4. onn da servetsch
 
 fr. 10 000.–
+
+fr. 5 000.–
+
+fr. 25 000.–
 
 3 Cur ch'il 4. onn da servetsch è cumplenì, scada l'obligaziun da restituziun.
 4 Suenter avair tadlà l'uffizi da persunal e d'organisaziun po il departament permetter excepziuns da l'obligaziun da
@@ -355,7 +354,7 @@ Art.
 
 Surpigliada dal grad
 
-1 Las candidatas ed ils candidats ch'entran tenor l'artitgel 23 pon mo salvar in grad ch'ellas e ch'els han gì fin uss u pli
+1 Las candidatas ed ils candidats ch'entran tenor l'artitgel 23 pon mo salvar in grad ch'ellas e ch'els han gì fin ussa u pli
 
 baud, sch'i vegn surpigliada ina funcziun correspundenta.
 2 Ils onns da servetsch prestads en in auter corp da polizia pon vegnir mess a quint per la promoziun. Sche onns da
@@ -415,7 +414,6 @@ Art.
 Chastis e cumpetenza penala
 
 Suenter avair sclerì ils fatgs e tadlà la persuna pertutgada, po la cumandanta u il cumandant da polizia pronunziar
-
 reprimandas a bucca ed en scrit sco chasti disciplinar u disponer ina translocaziun disciplinara.
 Art.
 
@@ -424,14 +422,14 @@ Art.
 Sustegn da polizia
 
 Davart il sustegn da polizia da maximalmain 250 dis da lavur d'ina persuna en il senn da l'artitgel 4 alineas 2 e 3 da la
-lescha da polizia 2 decida la cumandanta u il cumandant da polizia.
+lescha da polizia 3 decida la cumandanta u il cumandant da polizia.
 Art.
 
 31
 
 Sustegn tras forzas polizialas d'ordaifer
 
-Sche polizistas e sche polizists prestan agid tenor l'artitgel 4 da la lescha da polizia 3 , èn ellas ed els suttamess al
+Sche polizistas e sche polizists prestan agid tenor l'artitgel 4 da la lescha da polizia 4 , èn ellas ed els suttamess al
 commando da polizia mo en il rom da quest agid sin il territori chantunal. En quest cas han ellas ed els las medemas
 cumpetenzas ed obligaziuns sco las collavuraturas ed ils collavuraturs da la polizia chantunala. Areguard il dretg da
 persunal ed areguard il dretg d'assicuranzas restan ellas ed els suttamess a lur corp d'origin.
@@ -441,7 +439,7 @@ Art.
 
 Collavuraziun da la polizia cun las vischnancas
 
-1 Davart il sustegn vicendaivel en il senn da l'artitgel 5 alineas 1 e 2 da la lescha da polizia 4 decida la cumandanta u il
+1 Davart il sustegn vicendaivel en il senn da l'artitgel 5 alineas 1 e 2 da la lescha da polizia 5 decida la cumandanta u il
 
 cumandant da polizia.
 2 Ina indemnisaziun dals custs tenor l'artitgel 5 alinea 1 da la lescha da polizia è exclusa, uschenavant ch'igl exista ina
@@ -456,7 +454,7 @@ Mesiras da polizia
 Davart las suandantas mesiras da polizia decida l'uffiziera u l'uffizier da pichet:
 a)
 
-fermar tenor l'artitgel 9 alinea 4 da la lescha da polizia 5 ;
+fermar tenor l'artitgel 9 alinea 4 da la lescha da polizia 6 ;
 
 b)
 
@@ -480,7 +478,7 @@ Art.
 
 Indemnisaziun da custs
 
-Las taxas per las prestaziuns da la polizia chantunala vegnan regladas en in'ordinaziun da taxas 6 separada.
+Las taxas per las prestaziuns da la polizia chantunala vegnan regladas en in'ordinaziun da taxas 7 separada.
 VI.
 
 Incumbensas da las vischnancas
@@ -498,7 +496,7 @@ communal da polizia pli grond.
 2 Sch'il servetsch vegn fatg cun arma, basegna quai la scolaziun da polizista u da polizist cun certificat professiunal
 
 federal.
-3 I valan las medemas disposiziuns transitorias sco tar l'introducziun da l'examen professiunal federal 7 .
+3 I valan las medemas disposiziuns transitoricas sco tar l'introducziun da l'examen professiunal federal 8 .
 
 Art.
 
@@ -522,9 +520,10 @@ Champ d'applicaziun
 1 Las disposiziuns da questa part valan per datas che vegnan elavuradas da la polizia chantunala e che sa refereschan
 
 a persunas, a cas ed a fatgs, uschenavant che la polizia chantunala n'è betg activa sco polizia giudiziala.
-2 L'elavuraziun da datas da la polizia giudiziala è suttamessa a la procedura penala 8 . Quai pertutga tut las datas che
+2 L'elavuraziun da datas da la polizia giudiziala è suttamessa a la procedura penala 9 . Quai pertutga tut las datas che
 
 vegnan retschertgadas per sclerir in act chastiabel.
+
 3 Per datas che vegnan elavuradas en sistems da la confederaziun valan las disposiziuns federalas.
 
 Art.
@@ -548,7 +547,7 @@ Art.
 
 Datas davart persunas ch'èn prontas d'utilisar violenza
 
-1 Datas davart persunas ch'èn prontas d'utilisar violenza tenor l'artitgel 28 da la lescha da polizia 9 vegnan elavuradas,
+1 Datas davart persunas ch'èn prontas d'utilisar violenza tenor l'artitgel 28 da la lescha da polizia 10 vegnan elavuradas,
 
 sch'igl exista in suspect d'in act chastiabel.
 2 L'examinaziun da la prontezza d'utilisar violenza succeda tras la polizia giudiziala.
@@ -580,7 +579,7 @@ Dretg da prender invista
 
 1 Tar la polizia chantunala ha mintga persuna il dretg da prender invista da las datas che concernan sasezza. Las
 
-restricziuns sa drizzan tenor la lescha chantunala davart la protecziun da datas 10 .
+restricziuns sa drizzan tenor la lescha chantunala davart la protecziun da datas 11 .
 2 La persuna pertutgada po pretender che las datas vegnian rectifitgadas, sch'igl èn arcunadas datas faussas.
 3 La persuna pertutgada po pretender che las datas che la concernan vegnian extinguidas, sch'ella po motivar, pertge
 
@@ -612,8 +611,8 @@ Art.
 Entrada en vigur, aboliziun dal dretg vertent
 
 Questa ordinaziun entra en vigur il 1. da fanadur 2005. A medem temp vegnan abolids il reglament da servetsch e
-d'organisaziun da la polizia chantunala dals 24 d'avust 1987 11 ed il reglament da recrutaziun e da promoziun da la
-polizia chantunala dal Grischun dals 27 d'october 1998 12 .
+d'organisaziun da la polizia chantunala dals 24 d'avust 1987 12 ed il reglament da recrutaziun e da promoziun da la
+polizia chantunala dal Grischun dals 27 d'october 1998 13 .
 annotaziun finala
 1
 
@@ -621,7 +620,7 @@ DG 613.000
 
 2
 
-DG 613.000
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4299; entrà en vigur il 1. da schaner 2007
 
 3
 
@@ -637,28 +636,32 @@ DG 613.000
 
 6
 
-DG 613.140
+DG 613.000
 
 7
 
-art. 30 dal reglament dal ISP davart l'examen professiunal per la polizista/per il polizist, approvà dal DFE
+DG 613.140
 
 8
 
-DG 350.000
+art. 30 dal reglament dal ISP davart l'examen professiunal per la polizista/per il polizist, approvà dal DFE
 
 9
 
-DG 613.000
+DG 350.000
 
 10
 
-DG 171.100
+DG 613.000
 
 11
 
-CUL 1987, 1827 e midadas tenor il register da la CUL
+DG 171.100
 
 12
+
+CUL 1987, 1827 e midadas tenor il register da la CUL
+
+13
 
 CUL 1998, 4270 e CUL 2000, 4582
