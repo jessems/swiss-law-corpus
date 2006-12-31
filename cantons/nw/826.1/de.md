@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "826.1"
 title: "Gesetz über das Veterinärwesen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/63809/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12190"
 format: "pdf"
 ---
@@ -252,14 +252,14 @@ Art. 17
 
 Anpassung des Medizinalgesetzes
 
-Das Medizinalgesetz vom 5. Oktober 1904 5 wird wie folgt geändert:
-...
+Das Medizinalgesetz vom 5. Oktober 1904 5 wird wie folgt geändert: ...
 Art. 18
 
 Straf- und Disziplinarbestimmung 7
 
 1 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse und Verfügungen
-werden, soweit nicht die Bundesgesetzgebung Anwendung findet, mit Haft oder Busse bestraft.
+
+werden, soweit nicht die Bundesgesetzgebung Anwendung findet, mit Busse 12 bestraft.
 2 Das Disziplinarverfahren im Sinne der Bundesgesetzgebung ist auf dem Verordnungsweg zu regeln.
 
 Art. 19
@@ -282,6 +282,7 @@ Rechtskraft
 1965 über die Bekämpfung von Tierseuchen.
 
 Endnoten
+
 1
 
 A 1969, 507; vom Bundesrat genehmigt am 8. Februar 1971
@@ -325,3 +326,7 @@ Fassung gemäss Landratsbeschluss vom 4. Februar 1998, A 1998, 197, 699; in Kraf
 11
 
 Fassung gemäss Landratsbeschluss vom 4. Februar 2004, A 2004, 255, 2035; in Kraft seit 1. Januar 2005
+
+12
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
