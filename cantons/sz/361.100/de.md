@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.100"
 title: "Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/85399/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17365"
 format: "pdf-layout"
 ---
@@ -136,13 +136,13 @@ Das Gesetz regelt nach Massgabe des Bundesrechts:
 
 # V. Schlussbestimmungen
 
-###### § 14 1. Strafbestimmungen
+###### § 14[^12] 1. Strafbestimmungen
 
-<sup>1</sup> Mit Haft oder Busse wird bestraft, wer vorsätzlich in Verletzung seiner Auskunftspflicht gemäss § 2 Abs. 1 dieses Gesetzes unwahre Angaben macht.
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich in Verletzung seiner Auskunftspflicht gemäss § 2 Abs. 1 dieses Gesetzes unwahre Angaben macht.
 
-<sup>2</sup> Vorbehalten bleiben die Straftatbestände des Schweizerischen Strafgesetzbuches,[^12] des Bundesgesetzes über die Krankenversicherung und der Steuergesetzgebung.
+<sup>2</sup> Vorbehalten bleiben die Straftatbestände des Schweizerischen Strafgesetzbuches,[^13] des Bundesgesetzes über die Krankenversicherung und der Steuergesetzgebung.
 
-###### § 15[^13] 2. Rückforderung, Zinsen
+###### § 15[^14] 2. Rückforderung, Zinsen
 
 <sup>1</sup> Leistungen nach diesem Gesetz, die zu Unrecht ausgerichtet wurden, sind zurückzufordern. Bei gutem Glauben und gleichzeitigem Vorliegen einer grossen Härte kann von der Rückforderung abgesehen werden.
 
@@ -154,13 +154,13 @@ Das Gesetz regelt nach Massgabe des Bundesrechts:
 
 <sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden folgende Erlasse rückwirkend auf den 1. Januar 1995 aufgehoben:
 
-- a) das Gesetz über Kantonsbeiträge an die Krankenkassen vom 23. Januar 1991;[^14]
-- b) die Verordnung betreffend Verwendung der kantonalen Subvention an das Krankenkassenwesen vom 15. Januar 1919;[^15]
-- c) § 18 des Vollziehungsgesetzes zum Bundesgesetz über die Kranken- und Unfallversicherung vom 12. September 1917;[^16]
+- a) das Gesetz über Kantonsbeiträge an die Krankenkassen vom 23. Januar 1991;[^15]
+- b) die Verordnung betreffend Verwendung der kantonalen Subvention an das Krankenkassenwesen vom 15. Januar 1919;[^16]
+- c) § 18 des Vollziehungsgesetzes zum Bundesgesetz über die Kranken- und Unfallversicherung vom 12. September 1917;[^17]
 
-<sup>2</sup> Mit Inkrafttreten dieses Gesetzes werden das Vollziehungsgesetz zum Bundesgesetz über die Kranken- und Unfallversicherung vom 12. September 1917[^17] vollumfänglich und die dazugehörende Ausführungsverordnung vom 28. Februar 1919[^18] aufgehoben.
+<sup>2</sup> Mit Inkrafttreten dieses Gesetzes werden das Vollziehungsgesetz zum Bundesgesetz über die Kranken- und Unfallversicherung vom 12. September 1917[^18] vollumfänglich und die dazugehörende Ausführungsverordnung vom 28. Februar 1919[^19] aufgehoben.
 
-###### § 17[^19] 4. Abänderung dieses Gesetzes
+###### § 17[^20] 4. Abänderung dieses Gesetzes
 
 Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
 
@@ -170,9 +170,9 @@ Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen R
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt mit dem Inkrafttreten des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^20] in Kraft.
+<sup>3</sup> Es tritt mit dem Inkrafttreten des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^21] in Kraft.
 
-[^1]: AbI 1995 1491 mit Änderungen vom 9. Februar 2000 (Steuergesetz, Abl 2000 1123) und vom 30. Mai 2001 (Abl 2001 1468).
+[^1]: GS 19-51 mit Änderungen vom 9. Februar 2000 (Steuergesetz, GS 19-557), vom 30. Mai 2001 (GS 20-186) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61j).
 [^2]: Angenommen in der Volksabstimmung vom 17. Dezember 1995 mit 14 987 Ja gegen 6600 Nein (AbI 1995 1802).
 [^3]: AS 1994 S. 258 ff.
 [^4]: Referendumsvorlage in Bbl 1994 II 236.
@@ -183,12 +183,13 @@ Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen R
 [^9]: Fassung vom 30. Mai 2001.
 [^10]: Abs. 4 in der Fassung vom und Abs. 5 neu eingefügt am 30. Mai 2001.
 [^11]: SRSZ 234.110.
-[^12]: SR 311.0.
-[^13]: Abs. 1 in der Fassung vom 30. Mai 2001.
-[^14]: GS 18-124.
-[^15]: GS 9-486.
-[^16]: GS 9-174.
+[^12]: Fassung vom 15. Februar 2006.
+[^13]: SR 311.0.
+[^14]: Abs. 1 in der Fassung vom 30. Mai 2001.
+[^15]: GS 18-124.
+[^16]: GS 9-486.
 [^17]: GS 9-174.
-[^18]: GS 9-493.
-[^19]: Fassung vom 30. Mai 2001.
-[^20]: Referendumsvorlage in Bbl 1994 II 236; in Kraft getreten am 1. Januar 1996 (AbI 1996 31); die Änderungen vom 9. Februar 2000 am 1. Januar 2001 (Abl 2000 1529) und vom 30. Mai 2001 am 1. Januar 2002 (Abl 2002 11).
+[^18]: GS 9-174.
+[^19]: GS 9-493.
+[^20]: Fassung vom 30. Mai 2001.
+[^21]: Referendumsvorlage in Bbl 1994 II 236; in Kraft getreten am 1. Januar 1996 (AbI 1996 31). Änderungen vom 9. Februar 2000 sind am 1. Januar 2001 (Abl 2000 1529), vom 30. Mai 2001 am 1. Januar 2002 (Abl 2002 11) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) in Kraft getreten.
