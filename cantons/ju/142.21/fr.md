@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "142.21"
 title: "Ordonnance concernant le séjour et l’établissement des étrangers"
 lang: "fr"
-version: "1995-12-01"
-source: "https://www.lexfind.ch/tolv/48554/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9165"
 format: "pdf"
 ---
@@ -57,6 +57,11 @@ pour lesquels elle a établi une assurance d’autorisation de séjour.
 
 La Section de l’état civil et des habitants est seule compétente s’il s’agit
 de décisions de refus ou de décisions soumises à l’approbation fédérale.
+
+1
+
+142.21
+
 Droit de préavis
 et de proposition
 des communes
@@ -64,10 +69,6 @@ des communes
 Art. 3 1 La Section de l’état civil et des habitants doit demander l’avis de
 la commune de séjour du requérant avant de statuer dans une procédure
 d’autorisation. La commune concernée a un droit de proposition.
-1
-
-142.21
-
 2
 
 La Section de l’état civil et des habitants n’est toutefois pas tenue de
@@ -100,7 +101,7 @@ dispose d’un logement convenable à tous égards; sont
 déterminantes: d’une part, l’ordonnance sur les constructions et
 l’aménagement du territoire5); d’autre part, les circulaires que le
 Gouvernement adresse aux autorités communales concernant les
-conditions de logement de la main-d’oeuvre étrangère.
+conditions de logement de la main-d’œuvre étrangère.
 2
 
 Le contrôle des étrangers a les attributions suivantes :
@@ -120,15 +121,13 @@ que dans son état civil (par exemple mariage, naissance d’un enfant,
 divorce, décès);
 g) il veille à ce que les instructions et décisions de la Section de l’état
 civil et des habitants soient appliquées;
+2
+
+142.21
 h) il transmet le plus rapidement possible à la Section de l’état civil et
 des habitants toutes les demandes qui lui parviennent et la renseigne
 en même temps sur toutes les circonstances pouvant être
 déterminantes pour la décision à prendre.
-
-2
-
-142.21
-
 Responsabilité
 
 Art. 6 Les communes sont responsables de tout dommage résultant
@@ -166,10 +165,10 @@ infractions aux prescriptions et décisions relevant de la police des
 3
 
 Les autorités administratives signaleront toutes les mesures prises à
-l’égard d’étrangers en vertu de la loi du 26 octobre 1978 sur les mesures
-éducatives et de placement7) ou en vertu des dispositions du Code pénal
-suisse8) ou du Code civil suisse9). II en sera de même des libérations
-conditionnelles, mises sous patronage, etc.
+l’égard d’étrangers en vertu de la loi du 24 octobre 1985 sur les mesures
+d'assistance et la privation de liberté7) ou en vertu des dispositions du
+Code pénal suisse8) ou du Code civil suisse9). II en sera de même des
+libérations conditionnelles, mesures d'assistance de probation, etc.20)
 Art. 9 Les offices de l’état civil sont tenus d’annoncer dans les huit jours
 au contrôle des étrangers de la commune tous les changements
 survenus dans l’état civil d’un étranger.
@@ -177,16 +176,16 @@ Fréquentation
 des écoles
 
 Art. 10 1 ...10)
-2
-
-Le contrôle des étrangers annonce aux autorités scolaires la présence
-de tous les enfants étrangers en âge de scolarité, au fur et à mesure que
-lui parviennent les déclarations d’arrivée.
 
 3
 
 142.21
 
+2
+
+Le contrôle des étrangers annonce aux autorités scolaires la présence
+de tous les enfants étrangers en âge de scolarité, au fur et à mesure que
+lui parviennent les déclarations d’arrivée.
 SECTION 2 : Avis d’arrivée et de départ, obligation de s’annoncer
 Avis d'arrivée
 
@@ -236,18 +235,18 @@ Art. 14 L’employeur et le logeur sont tenus de déclarer au contrôle des
 et le départ d’un étranger. A cet égard, il y a lieu de se référer à
 l’ordonnance cantonale du 6 décembre 1978 concernant la déclaration
 du départ des étrangers12).
-SECTION 3 : Dispositions spéciales
 
+4
+
+142.21
+
+SECTION 3 : Dispositions spéciales
 Sûretés
 
 Art. 15 Les apatrides, les étrangers sans papiers, ainsi que les
 étrangers tolérés, sont tenus de déposer des sûretés. L’ordonnance
 cantonale du 6 décembre 1978 concernant la garantie exigée des
 étrangers13) fixe le montant et la nature de ces dernières.
-
-4
-
-142.21
 
 Autorisations de
 police du
@@ -301,6 +300,17 @@ du recours
 
 3
 
+Les décisions fondées sur une opposition peuvent être portées par voie
+de recours devant la Cour administrative, dans les trente jours dès leur
+notification.
+Les oppositions et recours seront présentés en double exemplaire et
+contiendront les conclusions, l’exposé des motifs et la mention des
+moyens de preuve éventuels.
+
+5
+
+142.21
+
 Qualité pour
 former opposition
 et pour recourir
@@ -318,17 +328,6 @@ Effet suspensif
 Art. 21 L’opposition et le recours ont un effet suspensif qui peut toutefois
 être refusé dans la décision elle-même ou par l’autorité statuant sur
 I’opposition ou le recours.
-
-Les décisions fondées sur une opposition peuvent être portées par voie
-de recours devant la Cour administrative, dans les trente jours dès leur
-notification.
-Les oppositions et recours seront présentés en double exemplaire et
-contiendront les conclusions, l’exposé des motifs et la mention des
-moyens de preuve éventuels.
-
-5
-
-142.21
 
 Consultation du
 dossier
@@ -365,6 +364,10 @@ contravention ou de délit en rapport avec les prescriptions de police des
 étrangers. On peut s’abstenir de dénoncer les étrangers qui sont l’objet
 de mesures spéciales en matière de police des étrangers.
 
+6
+
+142.21
+
 Mesures de
 contrainte
 
@@ -391,9 +394,6 @@ AU NOM DE L’ASSEMBLEE CONSTITUANTE
 DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
-6
-
-142.21
 
 Approuvée par le Conseil fédéral le 27 décembre 1979
 
@@ -416,46 +416,49 @@ l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier
 RSJU 701.11
 RSJU 190.11
 
-Abrogée. Remplacée par la loi du 24 octobre 1985 sur les mesures d’assistance et la
-privation de liberté, en vigueur depuis le 15 janvier 1986 (RSJU 213.32)
-8)
+RSJU 213.32
 RS 311.0
 9)
 RS 210
 10)
 Abrogé par l’art. 273 de l’ordonnance scolaire du 29 juin 1993, en vigueur depuis le
-er
-1 août 1993 (RSJU 410.111)
+1er août 1993 (RSJU 410.111)
 11)
 RSJU 935.113
 12)
 RSJU 142.22
 13)
 RSJU 142.25
+8)
+
+7
+
+142.21
+
 14)
+
 RSJU 175.1
-15)
 Nouvelle teneur selon l’art. 17 de l’ordonnance du 24 octobre 1995 concernant les
-er
-mesures de contrainte en matière de droit des étrangers, en vigueur depuis le 1
+mesures de contrainte en matière de droit des étrangers, en vigueur depuis le 1er
 décembre 1995 (RSJU 142.41)
 16)
-er
-Introduit par le ch. I de l’ordonnance du 9 février 1988, en vigueur depuis le 1 mars
+Introduit par le ch. I de l’ordonnance du 9 février 1988, en vigueur depuis le 1er mars
 1988. Nouvelle teneur selon l’art. 17 de l’ordonnance du 24 octobre 1995 concernant
-er
-les mesures de contrainte en matière de droit des étrangers, en vigueur depuis le 1
+les mesures de contrainte en matière de droit des étrangers, en vigueur depuis le 1er
 décembre 1995 (RSJU 142.41)
 17)
 RO 1995 146
 18)
-er
-Introduit par le ch. I de l’ordonnance du 9 février 1988, en vigueur depuis le 1 mars
+Introduit par le ch. I de l’ordonnance du 9 février 1988, en vigueur depuis le 1er mars
 1988. Abrogé par l’art. 17 de l’ordonnance du 24 octobre 1995 concernant les
-er
-mesures de contrainte en matière de droit des étrangers, en vigueur depuis le 1
+mesures de contrainte en matière de droit des étrangers, en vigueur depuis le 1er
 décembre 1995 (RSJU 142.41)
 19) er
 1 janvier 1979
+20)
+Nouvelle teneur selon le ch. l de l'ordonnance du 6 mars 2007 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
+15)
 
-7
+8
