@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "710.100"
 title: "Legge di espropriazione"
 lang: "it"
-version: "2006-07-14"
-source: "https://www.lexfind.ch/tolv/114660/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/114664/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21078"
 format: "pdf"
 ---
@@ -189,7 +189,8 @@ Art. 18
 Pretese derivanti da atti di disposizione illeciti o abusivi compiuti durante il bando di
 espropriazione senza il consenso dell’espropriante o pretese create al solo scopo di ottenere un
 risarcimento non danno diritto a nessuna indennità.
-Momento determinante per la valutazione dell’indennità
+Momento determinante
+per la valutazione dell’indennità
 Art. 19
 Ai ﬁni della valutazione dell’indennità di espropriazione è determinante il momento dell’anticipata
 immissione in possesso (art. 51). Se non v’è presa di possesso anticipata, sarà determinante il momento
@@ -320,55 +321,54 @@ Art. 34
 2L’esistenza e l’importanza del danno vengono stabilite insieme con l’indennità di espropriazione.
 Capitolo IV
 Autorità e procedura di stima
-Tribunale di espropriazione:
 
+Tribunale di espropriazione:
 organizzazione8)
 1
 Art. 359)
 È istituito il Tribunale di espropriazione, con sede a Lugano e avente giurisdizione sull’intero
 territorio del Cantone; esso è presieduto da un magistrato.
 2
-Il Tribunale è composto dal presidente, da due supplenti e da dodici periti, eletti dal Gran Consiglio per un
-periodo di sei anni.
+Il Tribunale è composto dal presidente, da due supplenti e da dodici periti, eletti dal Gran Consiglio. 10)
 3
 I requisiti di elezione del presidente e dei supplenti corrispondono a quelli ﬁssati dall’art. 17 cpv. 1 della
 legge sull’organizzazione giudiziaria; i requisiti di elezione dei periti corrispondono a quelli degli assessorigiurati; i periti devono appartenere ai diversi gruppi professionali ed avere le conoscenze necessarie in
-materia di stima.10)
+materia di stima.11)
 4
 Al Tribunale di espropriazione sono assegnati un segretario giurista e un segretario, nominati dal Consiglio
 di Stato.
-Funzionamento11)
+Funzionamento12)
 1
 Art. 36
 Il Tribunale di espropriazione giudica con tre membri: il presidente e due periti da esso
-designati.12)
+designati.13)
 2
-Il collegio giudicante viene costituito per ciascuna procedura mediante decreto presidenziale. 13)
+Il collegio giudicante viene costituito per ciascuna procedura mediante decreto presidenziale. 14)
 3
 Qualora si manifesti presso il Tribunale di espropriazione un aggravio di lavoro di carattere durevole, tale
 da pregiudicarne la regolare attività e da non garantire l’evasione delle procedure pendenti entro un termine
-ragionevole, il presidente può devolverne una parte ai supplenti.14)
+ragionevole, il presidente può devolverne una parte ai supplenti.15)
 4
 Il Consiglio di Stato emana un regolamento circa le ulteriori supplenze e l’organizzazione in genere del
-Tribunale di espropriazione; fissa pure per regolamento le indennità per i supplenti e i periti .15)
-5 16)
+Tribunale di espropriazione; fissa pure per regolamento le indennità per i supplenti e i periti .16)
+5 17)
 ...
-Competenze del Tribunale 17)
+Competenze del Tribunale 18)
 1
 Art. 37
-Il Tribunale di espropriazione decide:18)
+Il Tribunale di espropriazione decide:19)
 a) sulle indennità d’espropriazione;
 b) sulle domande di ampliamento dell’espropriazione;
 c) sulle opposizioni all’espropriazione e sulle domande di modificazione dei piani;
 d) sulle domande di risarcimento derivanti da rinuncia all’espropriazione e del bando di espropriazione;
 e) sul risarcimento dei danni derivanti da atti preparatori;
 f) sull’immissione anticipata, in possesso e sulle richieste relative;
-g) su tutte le altre questioni che la legge federale deferisce al suo giudizio. 19).
-2L’esecutività delle decisioni sull’immissione anticipata in possesso è regolata dall’art. 53 20).
+g) su tutte le altre questioni che la legge federale deferisce al suo giudizio. 20).
+2L’esecutività delle decisioni sull’immissione anticipata in possesso è regolata dall’art. 53 21).
 Competenze del presidente
 1
 Art. 38
-Il presidente del Tribunale di espropriazione decide: 21)
+Il presidente del Tribunale di espropriazione decide: 22)
 a) sulla proponibilità di notificazioni tardive;
 b) sull’esenzione dall’obbligo di pubblicazione degli atti d’espropriazione;
 c) sulle domande di retrocessione e le richieste relative;
@@ -381,7 +381,7 @@ Espropriazione materiale
 1Le pretese derivanti da vincoli che conﬁgurano gli estremi dell’espropriazione materiale, devono
 Art. 39
 essere fatte valere entro il termine di 10 anni dal giorno in cui è entrato in vigore il provvedimento dal quale
-si vogliono far derivare le pretese22).
+si vogliono far derivare le pretese23).
 2La notiﬁcazione delle pretese deve essere trasmessa all’ente a favore del quale la restrizione legale della
 proprietà è stata sancita. Può essere validamente sostituita da una notiﬁcazione diretta al Tribunale
 d’espropriazione.
@@ -389,7 +389,7 @@ d’espropriazione.
 richiesta di una delle parti ad avviare la procedura di stima.
 4Il Tribunale d’espropriazione decide se ricorrono gli estremi dell’espropriazione materiale e, dato il caso,
 sull’indennità d’espropriazione.
-5Il pagamento d’indennità per espropriazione materiale è menzionato a registro fondiario 23).
+5Il pagamento d’indennità per espropriazione materiale è menzionato a registro fondiario 24).
 
 Inizio della procedura di stima
 Art. 40
@@ -426,7 +426,7 @@ procedura di stima segua il suo corso.
 2Ogni accordo concluso dopo il deposito dei piani d’espropriazione rimane soggetto alla disciplina della
 presente legge segnatamente per quanto attiene all’esecuzione ed ha forza di decisione.
 Sospensione della procedura di stima
-Art. 4524) 1Se l’udienza di conciliazione non permette di togliere una opposizione all’espropriazione o una
+Art. 4525) 1Se l’udienza di conciliazione non permette di togliere una opposizione all’espropriazione o una
 domanda di modiﬁca dei piani, la procedura di stima rimane sospesa limitatamente al caso del ricorrente
 fino alla decisione di tali questioni.
 2Se è da prevedere che l’opposizione possa essere accolta o che si giunga a notevoli modiﬁcazioni del
@@ -452,7 +452,7 @@ presente articolo.
 4La contestazione di un diritto non sospende la procedura di stima con oggetto le altre pretese.
 
 Istruzione. Massima ufficiale
-Art. 4725) 1Il Tribunale d’espropriazione ha facoltà indagatoria nell’assunzione delle prove. L’istruzione è
+Art. 4726) 1Il Tribunale d’espropriazione ha facoltà indagatoria nell’assunzione delle prove. L’istruzione è
 diretta dal presidente.
 2Il Tribunale non è vincolato dalle domande di prova delle parti.
 Scambio di allegati scritti
@@ -463,12 +463,12 @@ di allegati per l’esposizione delle loro ragioni e l’indicazione dei mezzi p
 3Prima della decisione il Tribunale d’espropriazione tiene un’udienza ﬁnale di discussione orale tra le parti,
 con facoltà di presentare delle conclusioni scritte.
 Intimazione della decisione
-Art. 4926) 1La decisione del Tribunale d’espropriazione deve essere motivata e notiﬁcata alle parti. Nel
+Art. 4927) 1La decisione del Tribunale d’espropriazione deve essere motivata e notiﬁcata alle parti. Nel
 fissare l’importo dell’indennità, il Tribunale di espropriazione non è vincolato dalle conclusioni delle parti.
 2L’intimazione deve avvenire al più tardi entro 30 giorni dalla decisione.
 Ricorso
 1Contro le decisioni del Tribunale d’espropriazione o del suo presidente è dato ricorso al
-Art. 5027)
+Art. 5028)
 Tribunale cantonale amministrativo, il quale apprezza liberamente il fatto e il diritto.
 2Sono eccettuate le decisioni espressamente dichiarate come definitive dalla presente legge.
 3Il ricorso deve essere presentato entro 30 giorni dall’intimazione della decisione e secondo le norme della
@@ -477,7 +477,7 @@ Capitolo V
 Anticipata immissione in possesso
 Requisiti
 1L’espropriante può chiedere l’immissione in possesso prima della stima e prima del
-Art. 5128)
+Art. 5129)
 pagamento dell’indennità, qualora renda verosimile che un ritardo nell’inizio dei lavori sarebbe di pregiudizio
 all’opera. Fintanto che sulle opposizioni all’espropriazione e sulle domande di modiﬁca dei piani non sia
 stata presa alcuna decisione deﬁnitiva, l’immissione in possesso può essere tuttavia data solo nella misura
@@ -496,7 +496,7 @@ presumibile indennità di espropriazione.
 3Dalla data dell’anticipata immissione in possesso decorrono gli interessi al saggio usuale sull’indennità
 definitiva.
 Esecutività
-Art. 5329)
+Art. 5330)
 I decreti relativi all’anticipata immissione in possesso sono immediatamente esecutivi, ma
 appellabili al Tribunale cantonale amministrativo; il presidente dell’autorità di ricorso ne può sospendere
 l’esecutività in via provvisionale.
@@ -537,7 +537,7 @@ misurazione deﬁnitiva, se l’espropriante dimostra un interesse e oﬀre su�
 delle proprie prestazioni.
 Ripartizione
 1L’indennità al proprietario espropriato non può essere versata se non con il consenso dei
-Art. 5830)
+Art. 5831)
 titolari di diritti reali limitati o diritti personali annotati sul medesimo fondo.
 2In mancanza di accordo tra gli interessati l’Uﬃcio del registro fondiario deferisce la decisione delle
 contestazioni al Tribunale di espropriazione il quale decide inappellabilmente. Fino a che essa non sia stata
@@ -613,7 +613,7 @@ stessa e sull’importo da restituire, riservato l’art. 38 cpv. 2.
 Capitolo VIII
 Disposizioni diverse
 Vigilanza
-Art. 6831)
+Art. 6832)
 
 Il Tribunale d’appello esercita la vigilanza sul Tribunale di espropriazione.
 
@@ -621,11 +621,11 @@ Regolamento d’esecuzione
 Art. 69
 Il Consiglio di Stato emana un regolamento d’esecuzione della presente legge.
 Norme generali di procedura
-Art. 7032) Per quanto la presente legge non dispone diversamente, è applicabile la legge di procedura per
+Art. 7033) Per quanto la presente legge non dispone diversamente, è applicabile la legge di procedura per
 le cause amministrative.
 Art. 71
 
-...33)
+...34)
 
 Esecuzione di prestazioni in natura
 Art. 72
@@ -650,14 +650,14 @@ la legge precedente.
 anche alle espropriazioni in corso, in quanto non sia già stata eﬀettuata la convocazione davanti alla
 Commissione distrettuale d’espropriazione (art. 32 della legge precedente).
 Unificazione dei Tribunali di espropriazione
-Art. 74a34) Entro tre mesi dall’entrata in vigore della riforma che istituisce il Tribunale di espropriazione
+Art. 74a35) Entro tre mesi dall’entrata in vigore della riforma che istituisce il Tribunale di espropriazione
 unificato, il Gran Consiglio procede all’elezione del Presidente, dei supplenti e dei periti.
 Disposizioni abrogate
 1Con la presente legge è abrogata la legge di espropriazione del 16 gennaio 1940, salvo il
 Art. 75
 Capitolo VI.
 2Il termine di 10 anni di cui all’art. 39 cpv. 1 della presente legge decorre dalla sua entrata in vigore per tutti i
-vincoli preesistenti35).
+vincoli preesistenti36).
 Modificazioni di leggi esistenti
 Art. 76
 Gli articoli 2 del decreto legislativo sulla protezione delle bellezze naturali e del paesaggio del 16
@@ -666,16 +666,16 @@ laghi del 20 novembre 1961; 14 e 16 della legge sulla costruzione, sulla manuten
 strade cantonali del 17 gennaio 1951 sono abrogati e sostituiti dai seguenti:
 A. Decreto legislativo sulla protezione delle bellezze naturali
 e del paesaggio
-Art. 236)
+Art. 237)
 B. Legge sulla delimitazione delle acque pubbliche
 e la protezione delle rive dei laghi
-Art. 2337)
-Art. 2438)
+Art. 2338)
+Art. 2439)
 C. Legge sulla costruzione, sulla manutenzione e sull’uso
 delle strade cantonali
-Art. 1439)
-Art. 1640)
-Art. 7741)
+Art. 1440)
+Art. 1641)
+Art. 7742)
 segue:
 
 L’art. 1 cifra 3 della legge sugli onorari dei magistrati del 9 novembre 1954 è modiﬁcato come
@@ -684,7 +684,7 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 78
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 42)
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 43)
 
 Pubblicata nel BU 1971, 460.
 
@@ -726,15 +726,15 @@ Art. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 
 10)
 
-Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
 
 11)
 
-Nota marginale modificata dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
+Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
 
 12)
 
-Cpv. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
+Nota marginale modificata dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 
 13)
 
@@ -749,30 +749,30 @@ Cpv. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 Cpv. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 
 16)
+
+Cpv. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
+
+17)
 Cpv. abrogato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282; introdotto dalla L
 25.2.1985 - BU 1985, 167.
-17)
+18)
 
 Nota marginale modificata dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 
-18)
+19)
 
 Frase modificata dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 
-19)
+20)
 Lett. modiﬁcata dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282; precedente modiﬁca:
 BU 1978, 125.
-20)
+21)
 
 Cpv. modificato dalla L 21.2.1978; in vigore dal 1.1.1979 - BU 1978, 125.
 
-21)
-
-Frase modificata dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
-
 22)
 
-Cpv. modificato dalla L 21.3.1988; in vigore dal 6.5.1988 - BU 1988, 133.
+Frase modificata dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 
 23)
 
@@ -780,7 +780,7 @@ Cpv. modificato dalla L 21.3.1988; in vigore dal 6.5.1988 - BU 1988, 133.
 
 24)
 
-Art. modificato dalla L 21.2.1978; in vigore dal 1.1.1979 - BU 1978, 125.
+Cpv. modificato dalla L 21.3.1988; in vigore dal 6.5.1988 - BU 1988, 133.
 
 25)
 
@@ -808,27 +808,27 @@ Art. modificato dalla L 21.2.1978; in vigore dal 1.1.1979 - BU 1978, 125.
 
 31)
 
-Art. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
+Art. modificato dalla L 21.2.1978; in vigore dal 1.1.1979 - BU 1978, 125.
 
 32)
 
-Art. modificato dalla L 21.2.1978; in vigore dal 1.1.1979 - BU 1978, 125.
+Art. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 
 33)
 
-Art. abrogato dalla L 21.2.1978; in vigore dal 1.1.1979 - BU 1978, 125.
+Art. modificato dalla L 21.2.1978; in vigore dal 1.1.1979 - BU 1978, 125.
 
 34)
 
-Art. introdotto dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
+Art. abrogato dalla L 21.2.1978; in vigore dal 1.1.1979 - BU 1978, 125.
 
 35)
 
-Cpv. introdotto dalla L 21.3.1988; in vigore dal 6.5.1988 - BU 1988, 133.
+Art. introdotto dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 
 36)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Cpv. introdotto dalla L 21.3.1988; in vigore dal 6.5.1988 - BU 1988, 133.
 
 37)
 
@@ -851,5 +851,9 @@ Le modifiche qui appresse sono inserite nella L menzionata.
 Le modifiche qui appresse sono inserite nella L menzionata.
 
 42)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+43)
 
 Entrata in vigore: 1° aprile 1972 - BU 1971, 460.
