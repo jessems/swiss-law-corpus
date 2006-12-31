@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.111"
 title: "Verordnung über Produktion und Vermarktung in der Landwirtschaft"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/101190/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19740"
 format: "pdf"
 ---
@@ -15,8 +15,9 @@ format: "pdf"
 Verordnung
 über Produktion und Vermarktung in der Landwirtschaft (PVLV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 14 Absatz 3 und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 [BSG
-910.1] (KLwG),
+gestützt auf Artikel 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG [BSG 910.1]),
+[Ingress Fassung vom 25. 10. 2006]
+
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 1. Gegenstand
@@ -137,153 +138,37 @@ Rücksprache mit dem Amt für Berner Wirtschaft bzw. dem Amt für Gemeinden und 
 3 Soweit Investitionsvorhaben betroffen sind, ist die Möglichkeit der Unterstützung durch die Bernische
 
 Stiftung für Agrarkredite und die Instrumente der Investitionshilfegesetzgebung zu prüfen.
-3. Qualitätssicherung in der Milchwirtschaft
-Art. 6
-Aufgaben des kantonalen Milchwirtschaftlichen Inspektions- und Beratungsdienstes [Fassung vom 6. 9.
-2000]
-1 Dem Kantonalen Milchwirtschaftlichen Inspektions- und Beratungsdienst (MIBD) obliegen die Beratung,
+3. Kontrolle der Milchproduktion und Beratung für Milchproduktion und -verarbeitung [Titel Fassung
+vom 25. 10. 2006]
 
-die Qualitätskontrolle der Milch sowie die Überwachung der Qualitätssicherung in den Milchproduktions-,
-in den Milchverarbeitungs- und in den Käsereifungsbetrieben im vertraglich zugeteilten Gebiet nach den
-Vorschriften der eidgenössischen Verordnung vom 7. Dezember 1998 über die Qualitätssicherung und
-Qualitätskontrolle in der Milchwirtschaft (Milchqualitätsverordnung, MQV [SR 916.351.0]). [Fassung vom 27.
-1. 1999]
-2 ... [Aufgehoben am 6. 9. 2000]
-3 Der MIBD nimmt ferner folgende Aufgaben wahr:
+Art. 6 [Fassung vom 25. 10. 2006]
+Kontrolle von Tierhaltungen und Tieren
+1 Die Kontrollen nach Artikel 12 Absatz 1 der eidgenössischen Milchqualitätsverordnung vom 23.
 
-a
+November 2005 (MQV [SR 916.351.0]) sowie die Sanktionen nach Artikel 14 MQV obliegen dem
+Kantonalen Laboratorium. Dieses wird auch auf Anfrage der amtlichen Tierärztinnen und Tierärzte tätig.
+2 Das Kantonale Laboratorium teilt die Milchliefersperren nach Artikel 14 MQV auch den Milchkäuferinnen
 
-die Berichterstattung über seine Tätigkeit an die beteiligten Kantone, die milchwirtschaftlichen
-Organisationen sowie die Eidgenössische Zentralstelle für den Milchwirtschaftlichen Inspektionsund Beratungsdienst (Eidgenössische Zentralstelle),
+und Milchkäufern mit.
+3 Die Kontrollen durch amtliche Tierärztinnen und Tierärzte nach Artikel 12 Absatz 2 MQV obliegen den
 
-b
+tierärztlichen Organen des Kantonalen Veterinärdienstes. Diese veranlassen die nach Artikel 12 Absatz 3
+MQV erforderlichen tierärztlichen Untersuchungen und werden auch auf Anfrage des Kantonalen
+Laboratoriums tätig.
+Art. 6a [Fassung vom 25. 10. 2006]
+Beratung für die Milchproduktion und -verarbeitung
+1 Der Kanton bietet eine Beratung für Milchproduktion und -verarbeitung an, falls eine entsprechende
 
-die Ausarbeitung des Jahresbudgets zuhanden der Aufsichtskommission, [Fassung vom 6. 9.
-2000]
+Vereinbarung mit der Branche und dem Bund nach Artikel 13 MQV zustande kommt.
+2 Er kann die Kosten für die kantonale Beratung bis zu einem Anteil von höchstens 30 Prozent
 
-c
+übernehmen; dieser Anteil berechnet sich aufgrund der Vollkosten nach Abzug des Bundesbeitrags nach
+Artikel 13 MQV.
 
-die Rechnungsführung,
+3 Die Beratung der einzelnen Marktteilnehmerinnen und -teilnehmer erfolgt im Auftragsverhältnis.
 
-d
-
-die Beaufsichtigung der Probenehmerinnen und Probenehmer. [Fassung vom 6. 9. 2000]
-
-4 ... [Aufgehoben am 6. 9. 2000]
-
-Art. 6a [Eingefügt am 6. 9. 2000]
-Organisatorische Eingliederung des MIBD
-1 Die Qualitätskontrolle der Verkehrsmilch, die Durchführung analytischer Untersuchungen sowie die
-
-Beratung werden durch das LANAT [Fassung vom 19. 5. 2004] wahrgenommen.
-2 Die Inspektion der Qualitätssicherung wird durch das Kantonale Laboratorium wahrgenommen.
-
-Art. 7 [Fassung vom 6. 9. 2000]
-Aufsichtskommission
-1. Aufgaben
-1 Die Aufsichtskommission nach Artikel 7 MQV [SR 916.351.0] verabschiedet das Budget des MIBD
-
-zuhanden der Volkswirtschaftsdirektion sowie der Gesundheits- und Fürsorgedirektion und setzt die
-Beiträge nach den Artikeln 10 und 11 fest.
-2 Sie hat das Recht, der Volkswirtschaftsdirektion sowie der Gesundheits- und Fürsorgedirektion in allen
-
-den MIBD betreffenden Angelegenheiten Antrag zu stellen.
-Art. 8
-2. Zusammensetzung
-1 Der Aufsichtskommission nach Artikel 7 MQV [SR 916.351.0] gehören folgende Personen an [Fassung
-
-vom 27. 1. 1999]:
-
-a
-
-die Vorsteherin oder der Vorsteher des LANAT [Fassung vom 22. 10. 2003] als Präsidentin oder
-Präsident,
-
-b
-
-die Kantonstierärztin oder der Kantonstierarzt,
-
-c
-
-die Kantonschemikerin oder der Kantonschemiker,
-
-d
-
-... [Aufgehoben am 22. 10. 2003]
-
-e
-
-je eine Vertreterin oder je ein Vertreter der Milchproduzentinnen und -produzenten, der
-gewerblichen Milchverarbeitungsbetriebe, der Milch verarbeitenden Industrie sowie der
-Käsereifungsbetriebe, [Fassung vom 6. 9. 2000]
-
-f
-
-die oder der Vorsitzende des Koordinationsausschusses des MIBD, [Eingefügt am 6. 9. 2000]
-
-g
-
-eine Vertreterin oder ein Vertreter der Alpkäseproduzentinnen und -produzenten. [Eingefügt am 6.
-9. 2000]
-
-2 Werden durch Vereinbarung Gebiete anderer Kantone dem MIBD angeschlossen, so ist darauf zu
-
-achten, dass diese Gebiete in der Aufsichtskommission vertreten sind.
-3 Eine Vertreterin oder ein Vertreter der Eidgenössischen Zentralstelle kann mit beratender Stimme an
-
-den Sitzungen teilnehmen. Der MIBD stellt die Protokollführerin oder den Protokollführer. [Fassung vom 6.
-9. 2000]
-
-Art. 9 [Fassung vom 6. 9. 2000]
-3. Wahl
-Die Mitglieder der Aufsichtskommission werden vom Regierungsrat nach Anhörung der
-milchwirtschaftlichen Organisationen gewählt, soweit sie der Kommission nicht von Amtes wegen
-angehören.
-Art. 9a [Eingefügt am 6. 9. 2000]
-Koordinationsausschuss
-1 Der Koordinationsausschuss des MIBD setzt sich aus den Leiterinnen und Leitern der Inspektionsstelle,
-
-der Analytik und der Beratungsstelle zusammen.
-2 Er koordiniert die Abläufe innerhalb des MIBD und stellt einen sachgerechten Informationsaustausch
-
-zwischen den Fachbereichen sicher.
-3 Die Aufsichtskommission überträgt den Vorsitz des Koordinationsausschusses auf dessen Vorschlag
-
-einem der Ausschussmitglieder; die oder der Vorsitzende vertritt den MIBD in fachübergreifenden
-Belangen. Im Übrigen konstituiert sich der Koordinationsausschuss selbst.
-
-Art. 10
-Kostentragung
-1. Beitragspflicht
-1 Die nach Abzug des Bundesbeitrages verbleibenden Inspektionskosten, vermindert um die Erträge aus
-
-Gebühren für Nachinspektionen, trägt der Kanton.
-2 Die Kosten für die Beratung, die nach Abzug des Bundesbeitrages und der Erträge aus Gebühren für
-
-die Beratung verbleiben, trägt der Kanton. [Fassung vom 20. 10. 2000]
-3 Die Kosten für die Qualitätskontrolle der Milch, die nach Abzug der Erträge aus Gebühren und
-
-vertraglich vereinbarten Dienstleistungen sowie des Bundesbeitrages verbleiben, tragen die
-Produzentinnen und Produzenten und Verwerterinnen und Verwerter oder ihre Organisationen sowie zu
-mindestens einem Viertel der Kanton (vorbehalten bleiben die Kosten der Probenahme, die von den
-Milchkäuferinnen oder Milchkäufern sowie den Produzentinnen oder Produzenten, welche die Milch oder
-daraus hergestellte Produkte direkt in den Verkehr bringen, zu tragen sind). [Fassung vom 27. 1. 1999]
-4 ... [Aufgehoben am 20. 10. 2000]
-
-Art. 11
-2. Verteilschlüssel
-1 Die nach Artikel 10 Absatz 3 beitragspflichtigen Personen oder Organisationen erbringen ihren Beitrag
-
-nach der Anzahl untersuchter Qualitätskontrollproben. [Fassung vom 20. 10. 2000]
-2 Sofern keine gesamtschweizerische Vereinbarung Abweichendes vorsieht, leisten die
-
-Käsereifungsbetriebe einen Beitrag von zwanzig Prozent an die Kosten der Gruppenberatung für die
-Käsereien.
-Art. 12
-3. Rechnungswesen
-1 Der MIBD löst den Bundesbeitrag aus.
-2 Der MIBD stellt den Beitragspflichtigen nach Artikel 10 Absätze 2 und 3 jährlich Rechnung.
-
+Art. 7 bis 12
+... [Aufgehoben am 25. 10. 2006]
 Art. 13
 ... [Aufgehoben am 19. 5. 2004]
 Art. 14
@@ -311,7 +196,6 @@ vom 7. Dezember 1998 über die Tierzucht [SR 916.310] einen Kantonsbeitrag vorau
 
 der anerkannten Zuchtorganisationen für Dienstleistungen, die im besonderen Interesse der bernischen
 Landwirtschaft liegen, bis zu einem Totalbetrag von der Hälfte der nach Absatz 1 insgesamt
-
 ausgerichteten Kantonsbeiträge unterstützen.
 4 ... [Aufgehoben am 19. 5. 2004]
 
@@ -346,6 +230,7 @@ Rechnung und Gefahr im Sinne von Artikel 6 der eidgenössischen Verordnung vom 7
 Art. 16 [Fassung vom 19. 5. 2004]
 Förderung überwachter öffentlicher Viehmärkte
 1. Vermarktungsbeiträge
+
 1 Den Produzentinnen und Produzenten von beitragsberechtigten Schlachttieren der Rinder- und
 
 Schafgattung oder Mastremonten können Beiträge in Form von Grund- und Transportbeiträgen
@@ -402,7 +287,6 @@ d
 die offiziellen Annahme- bzw. Abrechnungsprotokolle.
 
 Art. 17 [Fassung vom 19. 5. 2004]
-
 2. Betriebskostenbeiträge
 1 Den Trägerinnen und Trägern von anerkannten Marktorten gemäss Artikel 6 Absatz 2 SV können
 
@@ -439,6 +323,7 @@ Vollzug
 
 des Beitragsjahres bzw. des Anlasses beim LANAT einzureichen. Gesuche gemäss Artikel 17 Absatz 3
 müssen ein Budget sowie eine detaillierte Abrechnung der Aufwendungen enthalten.
+
 3 Beitragsgesuche nach den Artikeln 15b und 16 Absatz 2 Buchstabe b sind bis spätestens 60 Tage nach
 
 Ablauf der Haltefrist gemäss Artikel 11 Absatz 1 Buchstabe b MKV bzw. 30 Tage nach dem Schlachttag
@@ -474,7 +359,6 @@ Direktzahlungen des Bundes beziehenden Betrieben, welche weder integriert noch b
 und für die Anerkennung als entsprechend produzierender Betrieb auch nicht angemeldet sind, zieht das
 LANAT [Fassung vom 19. 5. 2004] die KUL bei.
 Art. 20 [Fassung vom 27. 1. 1999]
-
 2. Auszahlung
 1 Das LANAT [Fassung vom 19. 5. 2004] richtet die Beiträge aus, wenn die Voraussetzungen des
 
@@ -500,6 +384,7 @@ Art. 23 [Fassung vom 19. 5. 2004]
 Fachkommission für Obst und Beeren
 Das LANAT wählt eine Fachkommission für Obst und Beeren von höchstens sieben Mitgliedern als
 beratendes Organ.
+
 Art. 23a
 ... [Aufgehoben am 19. 5. 2004]
 6. Datenzugriff und Rechtspflege
@@ -535,19 +420,15 @@ Rechtspflege
 1 Gegen Beitragsverfügungen des LANAT nach den Artikeln 15 und 20 kann innert 30 Tagen bei diesem
 
 Einsprache erhoben werden. [Fassung vom 19. 5. 2004]
-2 Gegen Verwaltungsmassnahmen nach Artikel 30 MQV [SR 916.351.0] und Milchliefersperren nach
+2 Verfügungen des Kantonalen Laboratoriums können innert 30 Tagen mit Verwaltungsbeschwerde bei
 
-Artikel 31 MQV kann innert zehn Tagen beim MIBD Einsprache erhoben werden. [Fassung vom 27. 1.
+der Gesundheits- und Fürsorgedirektion angefochten werden. [Fassung vom 25. 10. 2006]
+3 Verfügungen und Einspracheverfügungen des LANAT können innert 30 Tagen mit
 
-1999]
-3 Verfügungen der Aufsichtskommission für den MIBD sowie Verfügungen und Einspracheverfügungen
-
-des LANAT können innert 30 Tagen mit Verwaltungsbeschwerde bei der Volkswirtschaftsdirektion
-angefochten werden. [Fassung vom 19. 5. 2004]
+Verwaltungsbeschwerde bei der Volkswirtschaftsdirektion angefochten werden. [Fassung vom 25. 10. 2006]
 4 Das Verfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die
 
-Verwaltungsrechtspflege [BSG 155.21]; vorbehalten bleibt die Beschwerde ans Bundesamt für
-Veterinärwesen gegen Einspracheentscheide des MIBD (Art. 32 Abs. 2 MQV). [Fassung vom 27. 1. 1999]
+Verwaltungsrechtspflege (VRPG [BSG 155.21]). [Fassung vom 25. 10. 2006]
 7. Übergangs- und Schlussbestimmungen
 Art. 26
 ... [Aufgehoben am 27. 1. 1999]
@@ -567,6 +448,7 @@ Aufhebung von Erlassen
 
 1. Verordnung vom 17. November 1993 über die Ausrichtung von Direktzahlungen für die
 Landwirtschaft,
+
 2. Reglement vom 23. April 1954 für die Kantonale Zentralstelle für Obstbau,
 3. Verordnung vom 9. November 1965 zum Bundesgesetz vom 2. Oktober 1964 betreffend die
 Änderung des Milchbeschlusses,
@@ -589,7 +471,6 @@ BAG 97–110, in Kraft am 1. 1. 1998
 BAG 99–17, in Kraft am 1. 1. 1999, bzw. 1. 5. 1999
 II.
 Diese Änderung tritt mit Ausnahme der Artikel 6 Absätze 1 und 2, 7 Absatz 1, 8 Absatz 1, 10 Absatz 3
-
 sowie 25 Absätze 2 und 4 rückwirkend auf den 1. Januar 1999 in Kraft. Die Artikel 6 Absätze 1 und 2, 7
 Absatz 1, 8 Absatz 1, 10 Absatz 3 sowie 25 Absätze 2 und 4 treten am 1. Mai 1999 in Kraft.
 28.6.2000 V
@@ -607,3 +488,17 @@ GebührenV, BAG 00–114 (II.), in Kraft am 1. 1. 2001
 BAG 03–97, in Kraft am 1. 1. 2004
 19.5.2004 V
 BAG 04–41, in Kraft am 1. 8. 2004
+25.10.2006 V
+BAG 06–117, in Kraft am 1. 1. 2007
+Übergangsbestimmungen
+1. Bis Ende 2009 kann der Kantonsanteil nach Artikel 6a Absatz 2 bis zu 40 Prozent der
+Beratungskosten nach Abzug des Bundesbeitrags betragen.
+2. Die Kundendaten des per 1. Januar 2007 aufgehobenen Milchwirtschaftlichen Inspektions- und
+Beratungsdienstes (MIBD) über die Qualitätskontrolle der Verkehrsmilch werden zum Zweck der
+bundesrechtlich vorgeschriebenen Kontrollen an die vom Bund beauftragten
+Nachfolgeorganisationen übertragen.
+
+3. Die Kundendaten des MIBD über die milchwirtschaftliche Beratung werden zum Zweck der
+Beratung für Milchproduktion und -verarbeitung an die von der Milchwirtschaft beauftragten
+Nachfolgeorganisationen übertragen. Den Betroffenen ist vor der Übertragung Gelegenheit zu
+geben, die Vernichtung ihrer Daten zu verlangen.
