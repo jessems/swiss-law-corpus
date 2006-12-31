@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.4328"
 title: "REGLEMENT über die Entschädigung der Schadenwehr"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/86516/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/86518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17593"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 REGLEMENT
 über die Entschädigung der Schadenwehr
 (Schadenwehrreglement)
-(vom 2. Dezember 19961; Stand am 1. Januar 2007)
+(vom 2. Dezember 1996 1 ; Stand am 1. Januar 2007)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 26 der Verordnung vom 5. April 1995 über die Schadenwehr2,
+gestützt auf Artikel 26 der Verordnung vom 5. April 1995 über die Schadenwehr 2 ,
 beschliesst:
 1. Abschnitt:
 
@@ -28,51 +28,52 @@ Artikel 1
 
 1 Der Kanton entrichtet im Rahmen der vom Landrat bewilligten Kredite für
 
-die vom zuständigen Amt3 angeordneten Schadenwehrkurse Entschädigungen:4
+die vom zuständigen Amt 3 angeordneten Schadenwehrkurse Entschädigungen: 4
 a) an die Teilnehmer kantonaler Kurse ein Taggeld von Fr. 30.–;
 b) an die Teilnehmer auswärtiger Kurse ein Taggeld von Fr. 90.–;
 c) an die Instruktoren ein Taggeld von Fr. 90.–.
 2 Der Kanton entrichtet im Rahmen der vom Landrat bewilligten Kredite für
-die vom zuständigen Amt5 angeordneten Übungen, Demonstrationen und
-kombinierten Übungen Entschädigungen:6
+die vom zuständigen Amt 5 angeordneten Übungen, Demonstrationen und
+kombinierten Übungen Entschädigungen: 6
 a) an die Arbeitgeber gemäss den Abgeltungen nach der Erwerbsersatzordnung des Bundes;
 b) an die Teilnehmer Fr. 30.– pro Stunde;
 c) an die Instruktoren Fr. 30.– pro Stunde.
-Die Kosten für Pflichtübungen sowie weitere, nicht vom zuständigen Amt7
+Die Kosten für Pflichtübungen sowie weitere, nicht vom zuständigen Amt 7
 angeordnete Ausbildungen tragen die Gemeinden.
 ___________
 1
 
-AB vom 13. Dezember 1996.
+AB vom 13. Dezember 1996
 RB 40.4325
 3
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 4
 Fassung gemäss RRB vom 12. November 2002, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 29. November 2002).
 5
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 6
 Fassung gemäss RRB vom 12. November 2002, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 29. November 2002).
 7
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 2
 
 1
 
 40.4328
-3 Das zuständige Amt8 vergütet dem Einsatzpersonal und den Arbeitgebern
+3 Das zuständige Amt 8 vergütet dem Einsatzpersonal und den Arbeitgebern
 
 ihre Aufwendungen gemäss den Absätzen 1 und 2 dieses Artikels.
-Artikel 29
+Artikel 2 9
 
 Pikettdienst
 
 Der Kanton entrichtet im Rahmen der vom Landrat bewilligten Kredite für
-den vom zuständigen Amt10 angeordneten Pikettdienst des Chemiewehrhauptstützpunktes Entschädigungen an das Personal des Pikettdienstes:
+den vom zuständigen Amt 10 angeordneten Pikettdienst des Chemiewehrhauptstützpunktes Entschädigungen an das Personal des Pikettdienstes:
 a) Fr. 525.– pro Woche;
-b) Fr. 525.– pro Woche abzüglich eine bereits von Dritten ausgerichtete Pikettentschädigung, soweit gleichzeitig bereits ein anderer Pikettdienst
+b) Fr. 525.– pro Woche abzüglich eine bereits von Dritten ausgerichtete
+Pikettentschädigung, soweit gleichzeitig bereits ein anderer Pikettdienst
 geleistet wird.
 2. Abschnitt:
 
@@ -82,12 +83,11 @@ Artikel 3
 
 Schadenwehreinsatz
 
-1 Für
+1 Für den Einsatz der Schadenwehr werden dem Verursacher folgende Kos-
 
-den Einsatz der Schadenwehr werden dem Verursacher folgende
-Kosten verrechnet:11
-a) an den Arbeitgeber (während der Arbeitszeit): den Lohnausfall nach
-Rechnung des Arbeitgebers;
+ten verrechnet: 11
+a) an den Arbeitgeber (während der Arbeitszeit):
+den Lohnausfall nach Rechnung des Arbeitgebers;
 b) an das Einsatzpersonal als Sold und Gefahrenzulage
 (während der Arbeitszeit):
 je Einsatzstunde
@@ -96,7 +96,7 @@ c) an das Einsatzpersonal als Sold und Gefahrenzulage
 (ausserhalb der Arbeitszeit):
 je Einsatzstunde
 Fr. 120.–
-2 Für den Einsatz der Schadenwehr werden dem Verursacher folgende Materialgebühren für die Fahrzeuge und die Ausrüstung der eingesetzten Wehren verrechnet:12
+2 Für den Einsatz der Schadenwehr werden dem Verursacher folgende Materialgebühren für die Fahrzeuge und die Ausrüstung der eingesetzten Wehren verrechnet: 12
 a) Universallöschfahrzeug
 je Einsatzstunde
 Fr. 450.–
@@ -121,11 +121,11 @@ Fr. 150.–
 ___________
 8
 
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 Fassung gemäss RRB vom 12. November 2002, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 29. November 2002).
 10
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 11
 Fassung gemäss RRB vom 12. November 2002, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 29. November 2002).
@@ -148,27 +148,30 @@ je Einsatzstunde
 Fr. 200.–
 l) Anhänger
 je Einsatzstunde
-Fr. 75.–
+Fr.
+75.–
 m) private Personenfahrzeuge
 je km
 Fr. 0.70
 n) Motorboote je nach Grösse
-je EinsatzstundeFr. 250.–/Fr.800.–
+je Einsatzstunde Fr. 250.–/Fr. 800.–
 o) Ölsperren auf Wasser
 je Meter pro Tag
-Fr. 20.–
+Fr.
+20.–
 p) Ölsperren auf Wasser
 ab 8. Tag
 je Meter pro Tag
-Fr. 10.–
+Fr.
+10.–
 q) Chemieauffangbehälter
-(< 30 m3)
 je Einsatztag
 Fr. 300.–
+(< 30 m3)
 r) Chemieauffangbehälter
-(> 30 m3)
 je Einsatztag
 Fr. 600.–
+(> 30 m3)
 s) Pumpen, Aggregate,
 Motorspritzen
 je Einsatzstunde
@@ -195,55 +198,53 @@ Spesen des Einsatzpersonals gemäss Anordnung des Einsatzleiters werden
 nach Aufwand mit einem Unkostenzuschlag von 20 Prozent dem Verursacher verrechnet.
 7 Die Vergütung für den Einsatz von Personal, Fahrzeugen, Geräten und
 Material Dritter wird gemäss separater Rechnung des Dritten dem Verursacher weiterverrechnet.
-8 Für ein Teilaufgebot des Chemiewehrhauptstützpunktes wird dem Verursacher zusätzlich zu den hievor aufgeführten Kosten eine Grundpauschale
-von Fr. 1 000.– verrechnet.13
-___________
-13
-
-Fassung gemäss RRB vom 12. November 2002, in Kraft gesetzt auf den 1. Januar 2003
 
 3
 
 40.4328
-9 Für
+8 Für ein Teilaufgebot des Chemiewehrhauptstützpunktes wird dem Verur-
 
-das Gesamtaufgebot des Chemiewehrhauptstützpunktes wird dem
-Verursacher zusätzlich zu den hievor aufgeführten Kosten eine Grundpauschale von Fr. 5 000.– verrechnet.14
-10 In begründeten Fällen kann das zuständige Amt15 von Absatz 2 dieses
+sacher zusätzlich zu den hievor aufgeführten Kosten eine Grundpauschale
+von Fr. 1 000.– verrechnet. 13
+9 Für das Gesamtaufgebot des Chemiewehrhauptstützpunktes wird dem
+Verursacher zusätzlich zu den hievor aufgeführten Kosten eine Grundpauschale von Fr. 5 000.– verrechnet. 14
+10 In begründeten Fällen kann das zuständige Amt 15 von Absatz 2 dieses
 Artikels abweichende Ansätze festlegen, insbesondere wenn die Ansätze im
 Einzelfall die Kosten nachgewiesenermassen nicht zu decken vermögen
 oder deutlich übersteigen.
 11 Über die Verrechnung spezieller Aufwendungen, welche aus den Absätzen 1 bis 8 dieses Artikels nicht hervorgehen, entscheidet das zuständige
-Amt16. Es hat die entsprechenden Aufwendungen nachzuweisen.
-Artikel 417
+Amt 16 . Es hat die entsprechenden Aufwendungen nachzuweisen.
+Artikel 4 17
 
 Einsatz von Experten und kantonalen Beamten
 
 Für den Einsatz von Experten, Fachberatern und kantonalen Angestellten
 im Bereich der Schadenwehr hat der Verursacher eine Vergütung nach SIATarif 103B, zuzüglich allfälliger Spesen, zu entrichten.
-Artikel 518
+Artikel 5 18
 
 Kostenabrechnung
 
 1 Beim alleinigen Einsatz einer Gemeindeölwehr oder Betriebsölwehr sind
+
 die Kosten durch die Gemeinde gemäss dem vorliegenden Reglement abzurechnen und dem Verursacher mit Verfügung direkt in Rechnung zu stellen.
 2 Beim Einsatz der regionalen Ölwehrstützpunkte, des Chemiewehrhauptstützpunktes oder des Strahlenwehrstützpunktes sind die Kosten durch das
-zuständige Amt19 gemäss dem vorliegenden Reglement abzurechnen und
+zuständige Amt 19 gemäss dem vorliegenden Reglement abzurechnen und
 dem Verursacher mit Verfügung in Rechnung zu stellen.
 3 Beim Einsatz des regionalen Chemiewehrstützpunktes Gotthard sind die
-Kosten durch das zuständige Amt20 gemäss dem vorliegenden Reglement
+Kosten durch das zuständige Amt 20 gemäss dem vorliegenden Reglement
 abzurechnen und dem Verursacher mit Verfügung in Rechnung zu stellen.
-4 Beim Einsatz der Schadenwehr auf den Nationalstrassen sind die Kosten
-durch das zuständige Amt21 gemäss dem vorliegenden Reglement abzurechnen und dem Verursacher mit Verfügung in Rechnung zu stellen.
+___________
+13
 
+Fassung gemäss RRB vom 12. November 2002, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 29. November 2002).
 14
 Fassung gemäss RRB vom 12. November 2002, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 29. November 2002).
 15
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 16
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 17
 Fassung gemäss LRB vom 15. Dezember 1999, in Kraft gesetzt auf den 1. Januar 2001
 (AB vom 24. Dezember 1999).
@@ -251,20 +252,20 @@ Fassung gemäss LRB vom 15. Dezember 1999, in Kraft gesetzt auf den 1. Januar 20
 Fassung gemäss RRB vom 21. Dezember 1999, in Kraft gesetzt auf den 1. Januar 2000
 (AB vom 7. Januar 2000).
 19
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 20
-Amt für Tiefbau; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-21
-Amt für Tiefbau; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Tiefbau; siehe Organisationsreglement (RB 2.3322).
 
 4
 
 40.4328
-5 Die Gemeinde respektive das zuständige Amt22 vergüten dem Einsatzpersonal und den Arbeitgebern ihre Aufwendungen gemäss dem vorliegenden
+4 Beim Einsatz der Schadenwehr auf den Nationalstrassen sind die Kosten
+
+durch das zuständige Amt 21 gemäss dem vorliegenden Reglement abzurechnen und dem Verursacher mit Verfügung in Rechnung zu stellen.
+5 Die Gemeinde respektive das zuständige Amt 22 vergüten dem Einsatzpersonal und den Arbeitgebern ihre Aufwendungen gemäss dem vorliegenden
 Reglement.
 6 Verfügungen der Gemeinden respektive des zuständigen Amtes, die sich
-auf dieses Reglement stützen, können nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege23 angefochten werden.
-
+auf dieses Reglement stützen, können nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege 23 angefochten werden.
 3. Abschnitt:
 
 Schlussbestimmungen
@@ -274,15 +275,18 @@ Artikel 6
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 1997 in Kraft.
+
 Im Namen des Regierungsrates
 Der Landammann: Dr. Hansruedi Stadler
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
+21
 22
 23
 
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Tiefbau; siehe Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 RB 2.2345
 
 5
