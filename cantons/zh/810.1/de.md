@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/124158/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/124160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "pdf"
 ---
@@ -38,14 +38,15 @@ den Berufen der Gesundheitspflege.
 2 Die Sanitätskommission kann Fachleute mit beratender Stimme
 beiziehen.
 3 Für besondere Aufgaben, namentlich für die Beaufsichtigung der
-kantonalen Krankenhäuser, kann der Regierungsrat weitere Kommissionen bestellen.
+kantonalen Krankenhäuser ohne eigene Rechtspersönlichkeit, kann
+der Regierungsrat weitere Kommissionen bestellen.37
 § 4. 1 Der Regierungsrat wählt für jeden Bezirk einen Bezirksarzt Bezirksärzte
 und einen Adjunkten, die der Direktion des Gesundheitswesens unterstehen. Er kann ihre Zahl nach Bedarf erhöhen.
 2 Die Bezirksärzte erfüllen die Aufgaben, die ihnen die Gesetzgebung überträgt. Sie beraten die Gesundheitsbehörden der Gemeinden.
 3 Sofern Gemeinden eigene amtsärztliche Dienste unterhalten,
 kann der Regierungsrat diesen Diensten bezirksärztliche Funktionen
 übertragen.
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 1
 
@@ -134,7 +135,7 @@ der Notfalldienste, wo solche noch nicht bestehen.
 § 13.32 1 Auskündungen von Berufen der Gesundheitspflege dür- Auskündungen
 fen nicht aufdringlich sein und nicht zu Täuschungen Anlass geben.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 3
 
@@ -233,7 +234,7 @@ b. die im in- und ausländischen Grenzgebiet zum Kanton Zürich
 niedergelassenen und dort praxisberechtigten Zahnärzte mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Diplom für die Berufstätigkeit, die sie von ihrem Wohnort aus in den
 Grenzgebieten des Kantons Zürich ausüben.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 5
 
@@ -321,7 +322,7 @@ betrieb der Apotheke im Namen und auf Rechnung des Inhabers oder oder Tod
 der Erben gestattet werden, sofern die Leitung einem Inhaber eines des Apothekers
 eidgenössischen oder eidgenössisch anerkannten ausländischen Apothekerdiploms übertragen wird. Solche Bewilligungen werden in der
 Regel auf höchstens 15 Jahre befristet.
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 7
 
@@ -425,7 +426,7 @@ tierarzt und einen Adjunkten, die der zuständigen Direktion25 unterstehen. Er k
 zuständigen Direktion erforderlich. Die Bewilligung zur selbstständigen tierärztlichen Tätigkeit wird Inhabern eines eidgenössischen oder
 eidgenössisch anerkannten ausländischen Tierarztdiploms erteilt.
 2 Zur selbstständigen tierärztlichen Tätigkeit sind ohne Bewilligung und ohne Anzeigepflicht berechtigt:
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 9
 
@@ -489,7 +490,11 @@ der Spital- und Pflegeheimlisten in Vereinbarungen mit den Leistungserbringern s
 Stande, setzt die Direktion die Detaillierung der Leistungsaufträge in
 einer anfechtbaren Verfügung fest.
 § 40.23 1 Der Staat leistet Kostenanteile an die Investitionen und Staatsbeiträge
-den Betrieb der den Bedürfnissen der Bevölkerung dienenden Krankenhäuser. Die Kostenanteile richten sich nach der finanziellen Leistungsfähigkeit der Gesuchsteller. Sie betragen:
+den Betrieb der den Bedürfnissen der Bevölkerung dienenden Kran- und Beiträge an
+kenhäuser. Die Kostenanteile richten sich nach der finanziellen Leis- Krankenhäuser
+mit kantonaler
+tungsfähigkeit der Gesuchsteller. Sie betragen:
+Trägerschaft37
 a. bis zu 90% der beitragsberechtigten Ausgaben der Gemeinden für
 kommunale und regionale Krankenhäuser,
 b. bis zu 100% der beitragsberechtigten Ausgaben für überregionale
@@ -511,7 +516,7 @@ werden, in gesundheitspolizeilicher Beziehung der Aufsicht der Gemeinden. Vorbeh
 Gesetze.
 § 42 a.33
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 11
 
@@ -602,7 +607,7 @@ Krankheiten
 2 Einschneidende Massnahmen, wie Einweisung von Kranken in
 Krankenhäuser, Schliessung von Betrieben, Verbot von Massenveranstaltungen, dürfen nur angeordnet werden, wenn sich die Ausbreitung
 einer übertragbaren Krankheit auf andere Art nicht wirksam bekämpfen lässt.
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 13
 
@@ -698,7 +703,7 @@ unter Rezeptpflicht stellen.
 keine Gefährdung der Gesundheit zu erwarten ist.
 3 Die Direktion des Gesundheitswesens trifft ihre Entscheidungen
 nach Anhören von Fachärzten.
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 15
 
@@ -776,7 +781,7 @@ XV. Schlussbestimmungen
 der Wissenschaft und der unmittelbar beteiligten Berufsverbände wei- Ausführungstere Bestimmungen zum Vollzug und zur Ausführung dieses Gesetzes bestimmungen
 zu erlassen.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 17
 
@@ -867,7 +872,7 @@ LS 131.1.
 13 SR 210.
 2
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 19
 
@@ -913,6 +918,7 @@ seit 1. Januar 2005 (OS 59, 498).
 seit 1. Januar 2005 (OS 59, 498).
 36 Eingefügt durch G vom 19. Dezember 2005 (OS 61, 141). In Kraft seit 1. Juli
 2006.
+37 Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
 15
 
 20
