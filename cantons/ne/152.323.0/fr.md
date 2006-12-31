@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.323.0"
 title: "Loi instituant des pensions en faveur des membres du Conseil d'Etat et de leurs familles"
 lang: "fr"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/58274/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/58275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11021"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mai
 Loi
 instituant des pensions en faveur des membres
 du Conseil d'Etat et de leurs familles
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 15 avril 1987,
@@ -33,6 +37,7 @@ la loi concernant la Caisse de pensions de l'Etat de Neuchâtel, du 21 octobre
 spéciaux
 
 19801):
+
 1. de l'employeur, dans le premier cas;
 2. de l'assuré, dans le second cas.
 2
@@ -161,12 +166,12 @@ le solde des versements étant restitué à l'Etat avec intérêts simples;
 c) si le membre du Conseil d'Etat sortant a droit à une pension d'invalidité
 partielle en vertu de la présente loi, l'indemnité prévue en sa faveur sous
 lettre b ci-devant est réduite d'une façon inversement proportionnelle au
+degré de l'invalidité et le solde des versements est restitué à l'Etat avec
+intérêts simples.
 
 2
 
 152.323.0
-degré de l'invalidité et le solde des versements est restitué à l'Etat avec
-intérêts simples.
 II. Pensions
 1. Pension de
 retraite
@@ -209,15 +214,20 @@ Art. 11 Les membres du Conseil d'Etat sortant pour cause d'invalidité
 partielle ont droit à une pension calculée conformément à l'article 10 et
 proportionnelle au degré de l'invalidité.
 
-3. Pensions de
+3a.Pensions de
 conjoint
-survivant et
-d'orphelin
+survivant, de
+partenaire
+enregistré
+survivant selon
+LPart et
+d’orphelin
 
-Art. 12 1Au décès d'un membre du Conseil d'Etat en fonction ou pensionné,
-le conjoint survivant a droit à une pension calculée conformément à l'article 9,
-alinéas 1 et 2, et à l'article 10, alinéa 2, mais ne pouvant dépasser le 35% du
-traitement.
+Art. 123) 1Au décès d’un membre du Conseil d’Etat en fonction ou pensionné,
+le conjoint survivant ou le partenaire enregistré survivant au sens de la loi
+fédérale sur le partenariat, a droit à une pension calculée conformément à
+l’article 9, alinéas 1 et 2, et à l’article 10, alinéa 2, mais ne pouvant dépasser le
+35% du traitement.
 2
 
 Une pension égale au 10% du traitement est en outre versée à chaque enfant
@@ -226,6 +236,16 @@ de l'intéressé.
 
 La pension d'orphelin est doublée dans les cas prévus à l'article 63 de la loi
 concernant la Caisse de pensions de l'Etat de Neuchâtel, du 21 octobre 1980.
+3b.Autres
+bénéficiaires
+
+Art. 12a4) 1Au décès d’un membre du Conseil d’Etat en fonction ou
+pensionné, la personne qui a formé avec ce dernier une communauté de vie
+ininterrompue d’au moins cinq ans immédiatement avant le décès de celui-ci
+ou qui doit subvenir à l’entretien d’un ou de plusieurs enfants communs a droit
+à une pension calculée conformément à l’article 9, alinéas 1 et 2, et à l’article
+10, alinéa 2, mais ne pouvant dépasser le 35% du traitement.
+
 4. Pensions de
 besoin
 
@@ -234,32 +254,33 @@ ses enfants infirmes majeurs et ses parents du premier et du deuxième degré
 ont droit à une pension dans la mesure et aux conditions prévues à l'article 72
 de la loi concernant la Caisse de pensions de l'Etat de Neuchâtel, du 21
 octobre 1980.
-
-5. Dispositions
-communes
-
-Art. 14 1Les pensions sont calculées sur la base du traitement que touchent
-les membres du Conseil d'Etat en activité en vertu des articles 52 et 69 de la
-loi concernant le statut général du personnel relevant du budget de l'Etat, du 4
-février 19813), déduction faite d'un montant égal aux sept douzième de la rente
-
 3)
+4)
 
-RSN 152.510
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
 
 3
 
 152.323.0
+5. Dispositions
+communes
+
+Art. 145) 1Les pensions sont calculées sur la base du traitement que touchent
+les membres du Conseil d'Etat en activité en vertu des articles 52 et 69 de la
+loi concernant le statut général du personnel relevant du budget de l'Etat, du 4
+février 19816), déduction faite d'un montant égal aux sept douzième de la rente
 simple maximale de vieillesse versée en vertu de l'article 34 de la loi fédérale
-sur l'assurance-vieillesse et survivants, du 20 décembre 19464).
+sur l'assurance-vieillesse et survivants, du 20 décembre 19467).
 2
 
 Les pensions sont réduites dans la mesure où le total représenté par leur
-montant et par le gain provenant d'une activité lucrative dépasse le traitement
+montant et par le gain provenant d’une activité lucrative dépasse le traitement
 calculé conformément aux articles 52 et 69 de la loi concernant le statut
-général du personnel relevant du budget de l'Etat, du 4 février 1981, le 75% de
-ce traitement si le pensionné est un conjoint survivant n'ayant pas d'enfant à
-sa charge ou un orphelin.
+général du personnel relevant du budget de l’Etat, du 4 février 1981, le 75% de
+ce traitement si le pensionné est un conjoint survivant ou un partenaire
+enregistré survivant au sens de la loi fédérale sur le partenariat, n’ayant pas
+d’enfant à sa charge ou un orphelin.
 3
 
 Les articles premier, 9, 14, 22, 39 à 41, 47, 48, 53, 54, alinéas 2 et 3, 57 à 62,
@@ -294,38 +315,41 @@ transitoire
 Art. 17 Les comptes spéciaux constitués conformément à l'arrêté pris par le
 Conseil d'Etat avec effet au 1er janvier 1985 en vertu du décret concernant les
 pensions créées en faveur des membres du Conseil d'Etat et de leurs familles,
-du 25 février 19855), ont le sort prévu à l'article 8 de la présente loi.
+du 25 février 19858), ont le sort prévu à l'article 8 de la présente loi.
 
 VI. Dispositions
 abrogées
 
 Art. 18 Sont abrogés à partir de l'entrée en vigueur de la présente loi:
 a) la loi instituant des pensions en faveur des membres du Conseil d'Etat et de
-leurs familles, du 24 février 19696);
+leurs familles, du 24 février 19699);
+
+5)
+6)
+7)
+8)
+9)
+
+4
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+RSN 152.510
+RS 831.10
+RLN XI 6
+RLN IV 222
+
+152.323.0
 b) le décret concernant les pensions créées en faveur des membres du
-Conseil d'Etat et de leurs familles, du 25 février 19857), et ses mesures
+Conseil d'Etat et de leurs familles, du 25 février 198510), et ses mesures
 d'application;
 c) toutes autres dispositions contraires.
-
 VII. Entrée en
 vigueur
 
 Art. 19 La présente loi entrera en vigueur avec effet:
 a) au 1er janvier 1987, dans le cas des articles premier et 2, alinéa 1;
 b) à la date fixée par le Conseil d'Etat dans le cas des autres articles.
-4)
-5)
-6)
-7)
 
-4
-
-RS 831.10
-RLN XI 6
-RLN IV 222
-RLN XI 6
-
-152.323.0
 VIII. Promulgation Art. 20
 
 1
@@ -338,5 +362,9 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 19 août 1987.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1987.
+
+10)
+
+RLN XI 6
 
 5
