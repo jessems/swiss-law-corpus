@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/123056/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ jeden Bezirk fest.
 Schätzungen vorgenommen werden, Gelegenheit, sich durch einen
 Abgeordneten vertreten zu lassen. Dieser hat beratende Stimme.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 1
 
@@ -116,7 +116,7 @@ ZGB18),
 im Falle von Art. 261 Abs. 2 a. E. ZGB18 die Vaterschaftsklage zu richten hat.
 66
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 3
 
@@ -195,7 +195,7 @@ Instanz (§ 75), soweit nicht der Rekurs an das Obergericht gegeben ist (§ 44 a
 11.42
 65
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 5
 
@@ -265,7 +265,7 @@ Mitglied zustehen.
 § 56. Bei der Auflösung wird das Vermögen der Korporation an
 die Mitglieder verteilt nach Massgabe ihrer Teilrechte.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 7
 
@@ -338,7 +338,7 @@ und im Rahmen ihrer Zuständigkeit die Schulpflege vor der endgültigen Erledigu
 2 Von der Art der Erledigung ist demjenigen, der die Anzeige
 erstattet hat, auf sein Verlangen Kenntnis zu geben.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 9
 
@@ -405,7 +405,7 @@ Familie zurückzustellen und eine Abschrift in dem Archiv des Bezirksrates aufzu
 Rücksicht auf den Inhalt des Inventars zur Pflicht gemacht. Die Vorschriften über die Mitteilungspflicht der Vormundschaftsbehörden
 gegenüber den Steuerbehörden39 gelten indessen auch für die Fälle der
 Familienvormundschaft.
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 11
 
@@ -474,7 +474,7 @@ Aktiven und Passiven genau verzeichnet, geschätzt und in klare Übersicht gebra
 § 94. Das Inventar ist, sofern Liegenschaften vorhanden sind,
 dem Grundbuchamt zur Revision mitzuteilen.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 13
 
@@ -483,8 +483,9 @@ dem Grundbuchamt zur Revision mitzuteilen.
 EG zum ZGB
 
 § 95. 1 Wenn von der zu bevormundenden Person nach der Einleitung des vormundschaftlichen Verfahrens oder von dem Vögtling
-Vermögensstücke beseitigt oder bei der Inventarisation des Vermögens verheimlicht oder unredlicherweise Schulden vorgespiegelt werden, so ist der Fehlbare mit Ordnungsbusse, in schweren Fällen wegen
-Übertretung der Vorschriften betreffend das vormundschaftliche Inventar mit Busse bis auf Fr. 1000 oder mit Haft zu bestrafen.
+Vermögensstücke beseitigt oder bei der Inventarisation des Vermögens verheimlicht oder unredlicherweise Schulden vorgespiegelt
+werden, so ist der Fehlbare mit Ordnungsbusse, in schweren Fällen
+wegen Übertretung der Vorschriften betreffend das vormundschaftliche Inventar mit Busse bis zu Fr. 1000 zu bestrafen.71
 2 Den nämlichen Strafen unterliegen auch Dritte, welche sich solcher Handlungen schuldig machen oder sich daran beteiligen. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches21.
 § 96. Die zur Aufnahme des Inventars zugezogenen Personen
 sind auf die Bestimmungen des § 95 aufmerksam zu machen.
@@ -542,7 +543,7 @@ dasselbe einen Empfangsschein auszustellen; ebenso ist ihm die Aushingabe durch 
 § 105. Alljährlich wenigstens einmal hat die Vormundschaftsbehörde eine Durchsicht der Schirmlade vorzunehmen, den Inhalt
 derselben mit dem Schirmbuch zu vergleichen und über das Resultat
 dieser Untersuchung an den Bezirksrat Bericht zu erstatten.
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 15
 
@@ -613,7 +614,7 @@ Einweisung einer Person in eine Anstalt (Art. 397a Abs. 1 ZGB18).
 die Anstaltseinweisung zu Unrecht, entscheiden an ihrer Stelle die vormundschaftlichen Aufsichtsbehörden entweder kraft ihrer Aufsichtsbefugnis oder auf Rekurs einer nahestehenden Person.
 3 Ist die Person psychisch krank oder droht Gefahr, ist für die Einweisung auch der Arzt zuständig (Art. 397 b Abs. 2, Art. 405 a Abs. 2
 und Art. 314 a Abs. 3 ZGB18).
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 17
 
@@ -687,7 +688,7 @@ ihr nahestehende Person innert zehn Tagen beim Einzelrichter gerichtliche Beurte
 § 117 m.55 Die unentgeltliche Rechtsvertretung richtet sich nach
 den Bestimmungen der Zivilprozessordnung.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 19
 
@@ -754,7 +755,7 @@ die Siegelung beim Einzelrichter beantragen.36
 § 127. 1 Das Erbschaftsinventar enthält ein Verzeichnis der Erbschaftsgegenstände mit Schätzung sowie der Verpflichtungen des Erblassers.
 2 Die Bestimmungen der §§ 94–97 finden entsprechende Anwendung.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 21
 
@@ -830,7 +831,7 @@ Pflanzen und dergleichen,
 Fasslager, Gestelle und dergleichen,
 Löschgerätschaften,
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 23
 
@@ -898,7 +899,7 @@ kleinere Zierbäume, Zwergobstbäume und Sträucher nicht näher als
 derselben so unter der Schere gehalten werden, dass ihre Höhe nie
 mehr als das Doppelte ihrer Entfernung beträgt.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 25
 
@@ -971,7 +972,7 @@ Spaliere ziehen. Wenn die Einfriedigungen aber jene Höhe überschreiten, so kan
 von Grenzmauern darf der Eigentümer, insoweit das Bedürfnis ihn
 dazu nötigt, den Boden des Nachbars betreten, nachdem er ihn hievon
 in Kenntnis gesetzt hat. Entsteht dem Nachbar ein Schaden, so ist dafür Ersatz zu leisten.
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 27
 
@@ -1042,7 +1043,7 @@ von Martini bis Mitte März und nur, wenn der Boden mit Schnee bedeckt oder gefr
 milden Wintern bis Mitte Februar dazu keine Gelegenheit bietet, von
 da an auch über offenen (apern) Boden mit Wagen gefahren werden,
 insofern kein anderer Weg ohne namhafte Erschwerung benutzt werden kann.
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 29
 
@@ -1113,7 +1114,7 @@ Grundbuch voraussetzt, seit der Wahrnehmung durch die für die Einschätzung zus
 lit. g erlöschen, wenn sie nicht innerhalb von zwei Jahren nach der
 Fälligkeit des Anspruchs eingetragen werden.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 31
 
@@ -1187,7 +1188,7 @@ Pfand bestellt, so ist der Verpfänder berechtigt, die Reihenfolge zu
 bestimmen, in welcher sie auf die Gant zu bringen sind.
 2 Der Verkauf ist auf Verlangen des Verpfänders einzustellen, sobald ein Betrag erlöst ist, welcher hinreicht, die Forderung des Pfandleihers an Kapital, Zins und Kosten zu decken.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 33
 
@@ -1225,10 +1226,9 @@ EG zum ZGB
 
 230
 
-§ 216.68 1 Wer als Bewilligungspflichtiger das Gewerbe des Pfandleihers, Feilträgers, Kreditgebers oder Kreditvermittlers ohne Bewilligung
-ausübt, oder wer als Pfandleiher oder Feilträger die Vorschriften über die
-Geschäftsführung verletzt, wird mit Busse von 200 bis 100 000 Franken,
-in schweren Fällen mit Haft bestraft. Die beiden Strafen können verbunden werden. Die Strafverfolgung ist Sache der Statthalterämter.
+§ 216. 1 Wer als Bewilligungspflichtiger das Gewerbe des Pfandleihers, Feilträgers, Kreditgebers oder Kreditvermittlers ohne Bewilligung ausübt, oder wer als Pfandleiher oder Feilträger die Vorschriften
+über die Geschäftsführung verletzt, wird mit Busse von 200 bis 100 000
+Franken bestraft. Die Strafverfolgung ist Sache der Statthalterämter.71
 2 Gesellschaften haften solidarisch für Bussen und Kosten, die den
 an ihrer Geschäftsführung beteiligten Personen auferlegt werden.
 
@@ -1250,7 +1250,7 @@ dem Notariatsgesetz4.
 Regierungsrat eine Verordnung8, durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie
 die Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 35
 
@@ -1311,7 +1311,7 @@ Kaufleuten.
 
 D.57
 § 235 a.57
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 37
 
@@ -1387,7 +1387,7 @@ und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.62
 Gegenwart des Beamten vollzogen oder vom Aussteller persönlich
 anerkannt worden ist.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 39
 
@@ -1449,7 +1449,7 @@ gleichgestellt: die Schuldbriefe sowie diejenigen Kaufschuldbriefe, welche die B
 § 260. 1 Gülten, die unter dem früheren Rechte errichtet worden
 sind, können, auch wo ursprünglich an eine ewige Gült gedacht war,
 nach den für Schuldbriefe geltenden Aufkündigungsfristen und Terminen abgelöst werden.
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 41
 
@@ -1518,7 +1518,7 @@ ordentlichen Verfahren gewiesen.
 für die Einführung des Grundbuches8. Diese Vorschriften unterliegen
 der Genehmigung des Kantonsrates.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 43
 
@@ -1592,20 +1592,20 @@ LS 231.1.
 17 LS 954.2.
 18 SR 210.
 19 SR 220.
+20 SR 221.214.1.
 2
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 45
 
 230
-20
+21
 
 EG zum ZGB
 
-SR 221.214.1.
 SR 311.0.
-22 SR 831.40.
+SR 831.40.
 23 SR 921.0; 921.01.
 24 Direktion der Justiz und des Innern.
 25 Sicherheitsdirektion (LS 954.3).
@@ -1645,7 +1645,9 @@ Kraft seit 1. Januar 1993 (OS 52, 255).
 410).
 49 Eingefügt durch V Personen- und Familienrecht vom 17. März 1993 (OS 52,
 410).
-21
+50 Fassung gemäss V Personen- und Familienrecht vom 17. März 1993 (OS 52,
+410).
+22
 
 46
 
@@ -1653,11 +1655,9 @@ EG zum ZGB
 
 230
 
-50
+51
 
-Fassung gemäss V Personen- und Familienrecht vom 17. März 1993 (OS 52,
-410).
-51 Fassung gemäss G vom 8. Dezember 1991 (OS 52, 53). In Kraft seit 1. November 1993 (OS 52, 477).
+Fassung gemäss G vom 8. Dezember 1991 (OS 52, 53). In Kraft seit 1. November 1993 (OS 52, 477).
 52 Eingefügt durch G über das Sozialversicherungsgericht vom 7. März 1993 (OS
 52, 420). In Kraft seit 1. November 1993 (OS 52, 554).
 53 Fassung gemäss G über das Sozialversicherungsgericht vom 7. März 1993 (OS
@@ -1696,7 +1696,10 @@ seit 1. Juni 2005 (OS 60, 159).
 seit 1. Juni 2005 (OS 60, 159).
 70 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 21. August 2006 (OS 61, 219).
+71 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
+des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
+(OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 47
