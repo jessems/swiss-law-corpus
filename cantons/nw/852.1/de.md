@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "852.1"
 title: "Gesetz über die Gewinnung mineralischer Rohstoffe"
 lang: "de"
-version: "1990-04-29"
-source: "https://www.lexfind.ch/tolv/63416/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12084"
 format: "pdf"
 ---
@@ -19,11 +19,10 @@ I.
 ALLGEMEINE BESTIMMUNGEN
 
 Art. 1
-1
 
 Bergregal
 
-Dem Kanton steht allein das Recht zum Aufsuchen und Gewinnen folgender mineralischer Rohstoffe zu:
+1 Dem Kanton steht allein das Recht zum Aufsuchen und Gewinnen folgender mineralischer Rohstoffe zu:
 
 1.
 
@@ -64,14 +63,12 @@ durch Bewilligung oder Verleihung an Dritte übertragen.
 
 Art. 2a
 
-Abwehr von Beeinträchtigungen 2
+Abwehr von Beeinträchtigungen 6
 
-1 Das Betreiben von Atomanlagen, insbesondere von Lagerstätten für radioaktive Abfälle, in Stollen oder Kavernen
-ist nach diesem Gesetz verleihungspflichtig, wenn dadurch das Aufsuchen und Gewinnen von Mineralien eingeschränkt
+1 Das Betreiben von Atomanlagen, insbesondere von Lagerstätten für radioaktive Abfälle, in Stollen oder Kavernen ist
+nach diesem Gesetz verleihungspflichtig, wenn dadurch das Aufsuchen und Gewinnen von Mineralien eingeschränkt
 wird.
-2
-
-Für das Verfahren finden die Art. 39 ff dieses Gesetzes sinngemäss Anwendung.
+2 Für das Verfahren finden die Art. 39 ff dieses Gesetzes sinngemäss Anwendung.
 
 Art. 3
 
@@ -83,9 +80,9 @@ geochemischen und seismischen Untersuchungen; das Schürfen ist bewilligungspfli
 2 Unter den Begriff «Erschliessen» fallen Tiefbohrungen und alle damit in Zusammenhang stehenden Arbeiten zur
 Auffindung von Rohstoffen gemäss Art. 1 Absatz 1 Ziffer 4 sowie zur Abklärung der Ausdehnung und der
 Ausbeutungsmöglichkeiten solcher Lagerstätten; das Erschliessen ist bewilligungspflichtig.
-3 Unter den Begriff «Ausbeuten» fallen die Förderungen von Rohstoffen gemäss Art. 1 Absatz 1 an die
-Erdoberfläche, die Gewinnung der Rohstoffe im Tagbau sowie die Fortleitung von Erdöl oder Erdgas zu Tankanlagen
-innerhalb eines Ausbeutungsfeldes; das Ausbeuten bedarf einer Verleihung.
+3 Unter den Begriff «Ausbeuten» fallen die Förderungen von Rohstoffen gemäss Art. 1 Absatz 1 an die Erdoberfläche,
+die Gewinnung der Rohstoffe im Tagbau sowie die Fortleitung von Erdöl oder Erdgas zu Tankanlagen innerhalb eines
+Ausbeutungsfeldes; das Ausbeuten bedarf einer Verleihung.
 
 Art. 4
 
@@ -100,15 +97,10 @@ Personengemeinschaft muss die Mehrheit der Mitglieder diese Forderungen erfülle
 die Mehrheit der Mitglieder der Verwaltung muss aus Schweizerbürgern bestehen, die ihren Wohnsitz in der Schweiz
 
 während der ganzen Dauer der Bewilligung oder Verleihung beibehalten.
-4 Das Gesellschaftskapital muss mehrheitlich in schweizerischem Eigentum stehen; wenn das öffentliche Interesse
-es erfordert, kann der Regierungsrat Ausnahmen bewilligen.
-5
-
-Aktiengesellschaften haben vinkulierte Namenaktien auszugeben.
-
-6
-
-Politische Gemeinden des Kantons können als Bewerber auftreten.
+4 Das Gesellschaftskapital muss mehrheitlich in schweizerischem Eigentum stehen; wenn das öffentliche Interesse es
+erfordert, kann der Regierungsrat Ausnahmen bewilligen.
+5 Aktiengesellschaften haben vinkulierte Namenaktien auszugeben.
+6 Politische Gemeinden des Kantons können als Bewerber auftreten.
 
 Art. 5
 
@@ -120,17 +112,16 @@ beteiligen, die sich um eine Bewilligung oder Verleihung bewirbt.
 2 Dem Kanton ist auf Verlangen eine Beteiligung am Aktienkapital bis zu einem Drittel mit den gleichen Rechten wie
 den übrigen Aktienzeichnern einzuräumen; der Kanton hat dieses Recht spätestens binnen Jahresfrist seit der Erteilung
 der Verleihung geltend zu machen.
-3 Dem Kanton ist in den Statuten von Aktiengesellschaften ein Vorkaufsrecht im Ausmass von Absatz 2
-einzuräumen.
+3 Dem Kanton ist in den Statuten von Aktiengesellschaften ein Vorkaufsrecht im Ausmass von Absatz 2 einzuräumen.
 
 Art. 6
 
 2. an der Verwaltung
 
-1 Die Statuten von Aktiengesellschaften, die eine Ausbeutungsverleihung erwerben, müssen im Sinne von Art. 762
-des Schweizerischen Obligationenrechts 3 für den Kanton eine angemessene Vertretung im Verwaltungsrat vorsehen.
-2 Vorbehalten bleibt der Anspruch des Kantons auf eine Vertretung im Verwaltungsrat entsprechend seiner
-finanziellen Beteiligung.
+1 Die Statuten von Aktiengesellschaften, die eine Ausbeutungsverleihung erwerben, müssen im Sinne von Art. 762 des
+Schweizerischen Obligationenrechts 2 für den Kanton eine angemessene Vertretung im Verwaltungsrat vorsehen.
+2 Vorbehalten bleibt der Anspruch des Kantons auf eine Vertretung im Verwaltungsrat entsprechend seiner finanziellen
+Beteiligung.
 
 Art. 7
 
@@ -138,11 +129,9 @@ Entschädigung der Grundeigentümer
 
 1 Der Grundeigentümer hat Anspruch auf volle Vergütung des Sachschadens, des Ertragsausfalles sowie weiterer
 Nachteile, die ihm aus Schürfungs-, Erschliessungs- oder Ausbeutungsarbeiten erwachsen.
+2 Im Streitfall erfolgt die endgültige Festsetzung der Entschädigung nach den Vorschriften über die materielle
 
-Im Streitfall erfolgt die endgültige Festsetzung der Entschädigung nach den Vorschriften über die materielle
-Enteignung der kantonalen Enteignungsgesetzgebung 4 .
-2
-
+Enteignung der kantonalen Enteignungsgesetzgebung 3 .
 Art. 8
 
 Enteignungsrecht
@@ -152,11 +141,11 @@ Art. 9
 
 Pflicht zum Erwerb eines Grundstückes
 
-1 Der Grundeigentümer kann vom Inhaber einer Ausbeutungsverleihung die käufliche Übernahme eines
-Grundstückes verlangen, wenn ihm die Nutzung des Bodens länger als drei Jahre entzogen wird, oder wenn der Boden
-zur bisherigen Bewirtschaftung dauernd unbrauchbar geworden ist.
-2 Im Streitfall über die Pflicht zur Übernahme des Grundstückes sowie über die Höhe des Erwerbspreises ist nach
-den Vorschriften der kantonalen Enteignungsgesetzgebung zu entscheiden.
+1 Der Grundeigentümer kann vom Inhaber einer Ausbeutungsverleihung die käufliche Übernahme eines Grundstückes
+verlangen, wenn ihm die Nutzung des Bodens länger als drei Jahre entzogen wird, oder wenn der Boden zur bisherigen
+Bewirtschaftung dauernd unbrauchbar geworden ist.
+2 Im Streitfall über die Pflicht zur Übernahme des Grundstückes sowie über die Höhe des Erwerbspreises ist nach den
+Vorschriften der kantonalen Enteignungsgesetzgebung zu entscheiden.
 
 Art. 10
 
@@ -166,36 +155,30 @@ Sicherheitsmassnahmen
 Belegschaft, der Sicherheit der Bevölkerung sowie des öffentlichen Verkehrs genügen.
 2 Sie müssen in technisch richtiger Weise unter Anwendung aller nach dem jeweiligen Stand der Technik gebotenen
 Vorsichtsmassregeln und Vorkehren angelegt, betrieben und unterhalten werden.
-3
-
-In der Bewilligung beziehungsweise Verleihung können entsprechende Betriebsvorschriften festgesetzt werden.
+3 In der Bewilligung beziehungsweise Verleihung können entsprechende Betriebsvorschriften festgesetzt werden.
 
 Art. 11
 
 Wiederherstellung des früheren Zustandes
 
-1 Nach Abschluss der Schürf-, Erschliessungs- und Ausbeutungsarbeiten ist der frühere Zustand des Grundstückes
-so rasch und so weit möglich wieder herzustellen.
-2
-
-Die im einzelnen zu treffenden Massnahmen werden durch den Regierungsrat bestimmt.
+1 Nach Abschluss der Schürf-, Erschliessungs- und Ausbeutungsarbeiten ist der frühere Zustand des Grundstückes so
+rasch und so weit möglich wieder herzustellen.
+2 Die im einzelnen zu treffenden Massnahmen werden durch den Regierungsrat bestimmt.
 
 Art. 12
-1
 
 Haftung
 
-Der Inhaber einer Bewilligung oder Verleihung haftet für allen durch den Bau, Bestand und Betrieb des Werkes
-
+1 Der Inhaber einer Bewilligung oder Verleihung haftet für allen durch den Bau, Bestand und Betrieb des Werkes
 entstehenden Schaden; der Kanton kann hiefür von keiner Seite in Anspruch genommen werden.
-2 Der Inhaber einer Bewilligung oder Verleihung hat dem Kanton gegenüber keinerlei Entschädigungsanspruch,
-wenn er durch äussere Ereignisse oder das Verhalten Dritter geschädigt oder in der Ausübung seiner Tätigkeit behindert
-wird.
+
+2 Der Inhaber einer Bewilligung oder Verleihung hat dem Kanton gegenüber keinerlei Entschädigungsanspruch, wenn
+er durch äussere Ereignisse oder das Verhalten Dritter geschädigt oder in der Ausübung seiner Tätigkeit behindert wird.
 3 Absatz 2 gilt auch dann, wenn die Arbeiten des Inhabers einer Bewilligung oder Verleihung wegen dringender
 wasserbaulicher Arbeiten oder wegen Vorkehren des Gewässerschutzes vorübergehend erschwert oder unterbrochen
 werden.
-4 Eine Bewilligung oder Verleihung darf erst erteilt werden, nachdem der Bewerber den Nachweis über den
-Abschluss einer ausreichenden Haftpflichtversicherung erbracht hat; erweist sich im Laufe der Zeit die
+4 Eine Bewilligung oder Verleihung darf erst erteilt werden, nachdem der Bewerber den Nachweis über den Abschluss
+einer ausreichenden Haftpflichtversicherung erbracht hat; erweist sich im Laufe der Zeit die
 Haftpflichtversicherungssumme als unzureichend, kann der Regierungsrat jederzeit deren Erhöhung vorschreiben.
 
 Art. 13
@@ -231,25 +214,20 @@ Gemeinderates Ausnahmebewilligungen erteilen; kommt zwischen Regierungsrat und G
 Übereinstimmung zustande, entscheidet der Landrat endgültig.
 
 Art. 16
-1
 
 Wissenschaftliche Forschung, Funde
 
-Die wissenschaftliche Forschung darf vom Inhaber einer Bewilligung oder Verleihung nicht eingeschränkt werden.
+1 Die wissenschaftliche Forschung darf vom Inhaber einer Bewilligung oder Verleihung nicht eingeschränkt werden.
+2 Funde von wissenschaftlicher oder kulturhistorischer Bedeutung sind dem zuständigen Departement unverzüglich zu
 
-Funde von wissenschaftlicher oder kulturhistorischer Bedeutung sind dem zuständigen Departement unverzüglich
-zu melden (Art. 724 ZGB 5 ).
-2
-
+melden (Art. 724 ZGB 4 ).
 Art. 17
 
 Abtretung und Verpfändung
 
-1 Die Abtretung oder Verpfändung einer Bewilligung oder Verleihung bedarf in jedem Fall der Genehmigung durch
-den Regierungsrat.
-2
-
-Die Genehmigung kann mit neuen Bedingungen und Auflagen verbunden werden.
+1 Die Abtretung oder Verpfändung einer Bewilligung oder Verleihung bedarf in jedem Fall der Genehmigung durch den
+Regierungsrat.
+2 Die Genehmigung kann mit neuen Bedingungen und Auflagen verbunden werden.
 
 Art. 18
 
@@ -266,12 +244,11 @@ Bewilligung oder Verleihung ganz oder teilweise verzichten; bei einem teilweisen
 restlichen Schürf-, Erschliessungs- oder Ausbeutungsgebietes der Genehmigung des Regierungsrates.
 2 Verzichtet der Bewilligungsinhaber auf einen Teil eines Erschliessungsgebietes, ist für dieses Teilgebiet auch die
 Schürfbewilligung aufgehoben.
-
 3 Wenn der Inhaber einer Ausbeutungsverleihung die fortlaufende Ausbeutung unterbricht und trotz Mahnung und
 Fristansetzung nicht wieder aufnimmt, gilt die Verleihung als aufgehoben, wie wenn er schriftlich darauf verzichtet hätte;
+
 der Inhaber der Verleihung kann in einem solchen Falle keinerlei Entschädigungsansprüche dem Kanton gegenüber
 geltend machen.
-
 Art. 20
 
 3. Entzug
@@ -283,9 +260,9 @@ Art. 21
 
 4. Widerruf
 
-1 Eine Bewilligung oder Verleihung kann vom Regierungsrat jederzeit ganz oder teilweise widerrufen oder
-abgeändert werden, wenn sie an wesentlichen Mängeln leidet, insbesondere, wenn sie gegen zwingendes Recht
-verstösst oder auf Irrtum oder Täuschung beruht.
+1 Eine Bewilligung oder Verleihung kann vom Regierungsrat jederzeit ganz oder teilweise widerrufen oder abgeändert
+werden, wenn sie an wesentlichen Mängeln leidet, insbesondere, wenn sie gegen zwingendes Recht verstösst oder auf
+Irrtum oder Täuschung beruht.
 2 Für den Widerruf oder die Änderung hat der Kanton keine Entschädigung zu bezahlen, wenn der Inhaber die
 wesentlichen Mängel verursacht hat oder wenn die jeweils geltende Gesetzgebung die Ursache ist.
 
@@ -293,17 +270,16 @@ Art. 22
 
 Schweigepflicht
 
-1 Behörden, Beamte und Experten sind zur Geheimhaltung ihrer Wahrnehmungen und Kenntnisse im
-Zusammenhang mit der Tätigkeit von Inhabern einer Bewilligung oder Verleihung verpflichtet, soweit eine Bekanntgabe
-deren berechtigte Interessen beeinträchtigen könnte.
+1 Behörden, Beamte und Experten sind zur Geheimhaltung ihrer Wahrnehmungen und Kenntnisse im Zusammenhang
+mit der Tätigkeit von Inhabern einer Bewilligung oder Verleihung verpflichtet, soweit eine Bekanntgabe deren berechtigte
+Interessen beeinträchtigen könnte.
 2 Diese Schweigepflicht erlischt drei Jahre nach dem Wegfall einer Schürf- oder Erschliessungsbewilligung, sofern
 nicht für den gleichen Gegenstand eine Verleihung erteilt wurde; auf jeden Fall erlischt die Schweigepflicht drei Jahre
 nach dem Wegfall der Verleihung.
-3
+3 Die Schweigepflicht gilt nicht für Feststellungen an Grundwasservorkommen.
 
 II.
 
-Die Schweigepflicht gilt nicht für Feststellungen an Grundwasservorkommen.
 SCHÜRFUNG UND ERSCHLIESSUNG
 
 Art. 23
@@ -330,14 +306,8 @@ Art. 25
 
 3. Dauer
 
-1
-
-Die Schürfbewilligung wird für die Dauer von höchstens drei Jahren erteilt.
-
-2
-
-Sie kann auf begründetes Gesuch hin jeweils um ein Jahr verlängert werden.
-
+1 Die Schürfbewilligung wird für die Dauer von höchstens drei Jahren erteilt.
+2 Sie kann auf begründetes Gesuch hin jeweils um ein Jahr verlängert werden.
 3 Die Verlängerung ist zu verweigern, wenn der Bewilligungsinhaber seine Obliegenheiten absichtlich oder
 grobfahrlässig verletzt hat.
 
@@ -353,10 +323,9 @@ Verbot von Schürfarbeiten
 
 1 Das Schürfen ist verboten in dicht besiedelten Gebieten, auf öffentlichen Strassen, Plätzen und Bahnanlagen sowie
 im Bereich von öffentlichen Zwecken dienenden Wasserversorgungen und Naturschutzgebieten.
+2 In der Nähe von Gebäuden und andern Werken sowie in Gärten darf nur geschürft werden, wenn überwiegende
 
-2 In der Nähe von Gebäuden und andern Werken sowie in Gärten darf nur geschürft werden, wenn
-überwiegende öffentliche Interessen dies erfordern.
-
+öffentliche Interessen dies erfordern.
 Art. 28
 
 Pflichten des Schürfers
@@ -364,10 +333,7 @@ Pflichten des Schürfers
 1 Von der Aufnahme der Schürfarbeiten hat der Schürfer dem zuständigen Departement das detaillierte
 Schürfprogramm zur Genehmigung einzureichen und die betroffenen Grundeigentümer zu orientieren; die Genehmigung
 darf erst nach Anhören der betroffenen Gemeinden erteilt werden.
-2
-
-Der Schürfer hat dem zuständigen Departement ferner Beginn und Einstellung der Schürfarbeiten anzuzeigen.
-
+2 Der Schürfer hat dem zuständigen Departement ferner Beginn und Einstellung der Schürfarbeiten anzuzeigen.
 3 Bei Schürfbohrungen, die das Grundwasser erreichen, hat der Schürfer die genaue Meereshöhe des ruhenden
 Grundwasserspiegels einzumessen und die Resultate der Messungen dem zuständigen Departement schriftlich
 bekanntzugeben.
@@ -384,9 +350,9 @@ Berichterstattung
 
 1 Der Schürfer hat dem zuständigen Departement jährlich eingehende Berichte mit genauen Angaben über die
 ausgeführten und die noch geplanten Schürfarbeiten sowie über die gewonnenen Resultate zu erstatten.
-2 Spätestens ein Jahr nach Erlöschen der Schürfbewilligung ist ein Schlussbericht abzugeben, der über die
-Ergebnisse sämtlicher Arbeiten Aufschluss gibt; mit dem Schlussbericht sind Pläne, Karten, Profile sowie repräsentative
-Muster aller bei den Schürfarbeiten festgestellten Gesteine und Flüssigkeiten abzuliefern.
+2 Spätestens ein Jahr nach Erlöschen der Schürfbewilligung ist ein Schlussbericht abzugeben, der über die Ergebnisse
+sämtlicher Arbeiten Aufschluss gibt; mit dem Schlussbericht sind Pläne, Karten, Profile sowie repräsentative Muster aller
+bei den Schürfarbeiten festgestellten Gesteine und Flüssigkeiten abzuliefern.
 3 Über Inhalt und Form der Zwischen- und Schlussberichte erteilt das zuständige Departement dem Schürfer
 besondere Weisungen.
 
@@ -406,7 +372,7 @@ Vorrecht des Schürfers
 1 Der Schürfer hat Anrecht auf die Erteilung einer Erschliessungsbewilligung für einen oder mehrere Abschnitte des
 Schürfgebietes; für das durch die Erschliessungsbewilligung nicht erfasste Gebiet gilt die Schürfbewilligung weiter.
 2 Kann der Schürfer ein abbauwürdiges Vorkommen des in der Schürfbewilligung bezeichneten mineralischen
-Rohstoffes ohne Erschlies-sungsarbeiten nachweisen, hat er Anspruch auf Erteilung der Ausbeutungsverleihung, sofern
+Rohstoffes ohne Erschliessungsarbeiten nachweisen, hat er Anspruch auf Erteilung der Ausbeutungsverleihung, sofern
 er die übrigen gesetzlichen Voraussetzungen erfüllt; für das durch die Ausbeutungsverleihung nicht erfasste Gebiet
 behält die Schürfbewilligung ihre Gültigkeit.
 3 Werden innerhalb des Schürf- und Verleihungsgebietes andere mineralische Rohstoffe entdeckt, ist das zuständige
@@ -432,18 +398,13 @@ Art. 34
 2. Erteilung
 
 Bezüglich der Erteilung einer Erschliessungsbewilligung gelten die Bestimmungen von Art. 24 sinngemäss.
+
 Art. 35
 
 3. Dauer
 
-1
-
-Die Erschliessungsbewilligung wird für die Dauer von höchstens drei Jahren erteilt.
-
-2
-
-Sie kann auf begründetes Gesuch hin jeweils um ein Jahr verlängert werden.
-
+1 Die Erschliessungsbewilligung wird für die Dauer von höchstens drei Jahren erteilt.
+2 Sie kann auf begründetes Gesuch hin jeweils um ein Jahr verlängert werden.
 3 Die Verlängerung ist zu verweigern, wenn der Bewilligungsinhaber seine Obliegenheiten absichtlich oder
 grobfahrlässig verletzt hat.
 
@@ -456,9 +417,7 @@ Zusammenhang stehenden Massnahmen auszuführen; die Bohrung ist binnen Jahresfri
 zu beginnen und bis in die voraussichtlich als Ölhorizont in Frage kommenden Schichten abzuteufen.
 2 Die Erschliessungsarbeiten dürfen nur aus wichtigen Gründen aufgeschoben oder unterbrochen werden; dem
 zuständigen Departement sind die Gründe unaufgefordert bekanntzugeben.
-3
-
-Die Bestimmungen von Art. 30 gelten sinngemäss.
+3 Die Bestimmungen von Art. 30 gelten sinngemäss.
 
 Art. 37
 
@@ -472,11 +431,10 @@ Anspruch auf eine Ausbeutungsverleihung
 1 Kann der Inhaber einer Erschliessungsbewilligung ein abbauwürdiges Rohstoffvorkommen gemäss Art. 1 Absatz 1
 Ziffer 4 nachweisen, hat er Anspruch auf Erteilung einer Ausbeutungsverleihung, gegebenenfalls nach erfolgter
 Gründung einer Aktiengesellschaft.
-2
+2 Für das von der Verleihung nicht erfasste Gebiet gilt die Erschliessungsbewilligung weiter.
 
 III.
 
-Für das von der Verleihung nicht erfasste Gebiet gilt die Erschliessungsbewilligung weiter.
 AUSBEUTUNG
 
 Art. 39
@@ -489,8 +447,8 @@ Art. 40
 
 Verleihungsgesuch
 
-1 Bewerber um eine Ausbeutungsverleihung haben beim zuständigen Departement zuhanden des Regierungsrates
-ein Verleihungsgesuch einzureichen.
+1 Bewerber um eine Ausbeutungsverleihung haben beim zuständigen Departement zuhanden des Regierungsrates ein
+Verleihungsgesuch einzureichen.
 2 Über Form und Inhalt des Gesuches sowie die erforderlichen Gesuchsbeilagen erlässt der Landrat in der
 Vollziehungsverordnung Vorschriften.
 
@@ -520,41 +478,39 @@ Ausbeutungsverleihung
 
 Die Ausbeutungsverleihung verschafft dem Inhaber nach Massgabe ihres Inhalts sowie der gegenwärtigen und
 zukünftigen Gesetzgebung das ausschliessliche Recht, innerhalb eines bestimmten Gebietes (Ausbeutungsgebiet) dem
-
 Hoheitsrecht des Kantons unterliegende mineralische Rohstoffe zu gewinnen.
+
 Art. 44
 
 2. Erteilung
 
-1 Die Verleihung wird vom Regierungsrat mit Zustimmung des zuständigen Gemeinderates in der Form einer
-Urkunde erteilt, die alle erforderlichen Angaben über die Art und das Ausmass der Ausbeutung sowie die Bedingungen
-und Auflagen enthält; kommt zwischen Regierungsrat und Gemeinderat keine Übereinstimmung zustande, entscheidet
-der Landrat endgültig.
+1 Die Verleihung wird vom Regierungsrat mit Zustimmung des zuständigen Gemeinderates in der Form einer Urkunde
+erteilt, die alle erforderlichen Angaben über die Art und das Ausmass der Ausbeutung sowie die Bedingungen und
+Auflagen enthält; kommt zwischen Regierungsrat und Gemeinderat keine Übereinstimmung zustande, entscheidet der
+Landrat endgültig.
 2 Eine Ausbeutungsverleihung kann nur dem Schürfer beziehungsweise Erschliesser erteilt werden, sofern er sein
 Verleihungsgesuch vor Ablauf der Schürf- beziehungsweise Erschliessungsbewilligung einreicht.
 3 Wird die Verleihung erteilt, bevor alle privatrechtlichen Einsprachen behoben sind, bleibt deren Erledigung
 vorbehalten.
 
 Art. 45
-1
 
 3. Entscheid über öffentlichrechtliche Einsprachen
 
-Der Regierungsrat entscheidet über die öffentlichrechtlichen Einsprachen.
-
-2 Er hat in die Verleihung Vorschriften zur Wahrung öffentlicher Inte-ressen aufzunehmen, insbesondere über den
+1 Der Regierungsrat entscheidet über die öffentlichrechtlichen Einsprachen.
+2 Er hat in die Verleihung Vorschriften zur Wahrung öffentlicher Interessen aufzunehmen, insbesondere über den
 Schutz des Grundwassers und den Umweltschutz.
-3 Die Verleihung hat im Rahmen der Gesetzgebung Rückkauf und Heimfall zu regeln, wobei Bestimmungen über
-den frühesten Zeitpunkt des Rückkaufes und dessen Voranzeige sowie über die zu leistenden Kostennachweise, die an
-den Kanton übergehenden Anlageteile und die hiefür massgebenden Abtretungsbedingungen in die Verleihung
+3 Die Verleihung hat im Rahmen der Gesetzgebung Rückkauf und Heimfall zu regeln, wobei Bestimmungen über den
+frühesten Zeitpunkt des Rückkaufes und dessen Voranzeige sowie über die zu leistenden Kostennachweise, die an den
+Kanton übergehenden Anlageteile und die hiefür massgebenden Abtretungsbedingungen in die Verleihung
 aufgenommen werden müssen.
 
 Art. 46
 
 4. Dauer
 
-1 Die Verleihungsdauer beträgt höchstens 50 Jahre; ein auf wenigstens 30 Jahre verliehenes Ausbeutungsrecht
-kann als selbständiges und dauerndes Recht in das Grundbuch eingetragen werden.
+1 Die Verleihungsdauer beträgt höchstens 50 Jahre; ein auf wenigstens 30 Jahre verliehenes Ausbeutungsrecht kann
+als selbständiges und dauerndes Recht in das Grundbuch eingetragen werden.
 2 Der Regierungsrat kann unter Einhaltung der Bestimmungen von Art. 44 Absatz 1 eine Verleihung auf Gesuch hin
 erneuern, wenn vom Heimfall nicht Gebrauch gemacht wird und keine überwiegenden Gründe des öffentlichen Wohls
 entgegenstehen; das Gesuch für die Erneuerung ist mindestens drei Jahre vor Ablauf der Verleihungsdauer beim
@@ -568,9 +524,7 @@ Art. 47
 
 1 Die Verleihung kann nur mit Zustimmung des Regierungsrates übertragen werden, der vorher den zuständigen
 Gemeinderat anzuhören hat; die Übertragung ist gebührenpflichtig.
-2
-
-An die Genehmigung der Übertragung können neue Bedingungen und Auflagen geknüpft werden.
+2 An die Genehmigung der Übertragung können neue Bedingungen und Auflagen geknüpft werden.
 
 Art. 48
 
@@ -583,35 +537,24 @@ Art. 49
 
 Pflichten des Beliehenen
 
-1 Der Beliehene hat die Fördertätigkeit binnen Jahresfrist nach Erteilung der Ausbeutungsverleihung aufzunehmen
-und so lange fortzusetzen, als dies technisch durchführbar und wirtschaftlich zumutbar ist.
+1 Der Beliehene hat die Fördertätigkeit binnen Jahresfrist nach Erteilung der Ausbeutungsverleihung aufzunehmen und
+so lange fortzusetzen, als dies technisch durchführbar und wirtschaftlich zumutbar ist.
 2 Die Förderung darf nur mit Einwilligung des Regierungsrates aufgeschoben, ausgesetzt oder wesentlich
 eingeschränkt werden.
 3 Muss die Förderung infolge nicht voraussehbarer Ereignisse sofort ausgesetzt oder wesentlich eingeschränkt
 werden, ist das zuständige Departement unverzüglich zu benachrichtigen.
-4
-
-Die Stillegung ist nur bei Verzicht auf die Verleihung zulässig.
-
-5 Der Beliehene hat dem zuständigen Departement für jedes Kalenderjahr einen Monat zum voraus einen
-Betriebsplan vorzulegen und jährlich über die ausgeführten Arbeiten einen Bericht abzuliefern.
+4 Die Stillegung ist nur bei Verzicht auf die Verleihung zulässig.
+5 Der Beliehene hat dem zuständigen Departement für jedes Kalenderjahr einen Monat zum voraus einen Betriebsplan
+vorzulegen und jährlich über die ausgeführten Arbeiten einen Bericht abzuliefern.
 
 Art. 50
 
 Meldung über die Produktion
 
-1
+1 Der Beliehene ist verpflichtet, Produktionskontrollen zu führen.
 
-Der Beliehene ist verpflichtet, Produktionskontrollen zu führen.
-
-2
-
-Die Produktion und ihre Verwendung sind dem zuständigen Departement vierteljährlich zu melden.
-
-3
-
-Das zuständige Departement ist befugt, jederzeit in die Produktionskontrollen Einsicht zu nehmen.
-
+2 Die Produktion und ihre Verwendung sind dem zuständigen Departement vierteljährlich zu melden.
+3 Das zuständige Departement ist befugt, jederzeit in die Produktionskontrollen Einsicht zu nehmen.
 4 Werden wegen ungenügender Auskunftserteilung Kontrollen durch kantonale Organe nötig, hat der Beliehene die
 damit verbundenen Kosten zu tragen.
 
@@ -623,9 +566,7 @@ Heimfall
 beanspruchen; diese sind in einem Zustand zu übergeben, der die Fortführung des Betriebes ermöglicht.
 2 Das Übernahmerecht muss spätestens bei Beendigung der Ausbeutungsverleihung schriftlich beim Beliehenen
 geltend gemacht werden.
-3
-
-Macht der Kanton von diesem Übernahmerecht Gebrauch, sind ihm:
+3 Macht der Kanton von diesem Übernahmerecht Gebrauch, sind ihm:
 
 1.
 
@@ -638,16 +579,14 @@ gegen Entschädigungen abzutreten.
 
 4 Macht der Kanton vom Übernahmerecht keinen Gebrauch, hat der Beliehene auf seine Kosten die Betriebsanlagen
 zu beseitigen und den früheren Zustand wieder herzustellen, soweit dies der Regierungsrat verlangt.
-5
-
-Streitigkeiten über die Abtretungspflicht und über die Höhe der Entschädigung entscheidet das Verwaltungsgericht.
+5 Streitigkeiten über die Abtretungspflicht und über die Höhe der Entschädigung entscheidet das Verwaltungsgericht.
 
 Art. 52
 
 Verzicht auf die Verwendung einzelner geförderter Materialien
 
-1 Verzichtet der Beliehene auf die Verwendung einzelner geförderter Materialien, kann der Kanton diese
-unentgeltlich für sich beanspruchen.
+1 Verzichtet der Beliehene auf die Verwendung einzelner geförderter Materialien, kann der Kanton diese unentgeltlich
+für sich beanspruchen.
 2 Der Kanton ist in diesem Falle berechtigt, entschädigungslos die erforderlichen Vorrichtungen anzubringen und zu
 betreiben.
 
@@ -676,13 +615,8 @@ Art. 55
 
 Höhe der Abgaben
 
-1
-
-Die Höhe der Verleihungsabgaben setzt der Landrat in der Vollziehungsverordnung fest.
-
-2
-
-Die jährliche Produktionsabgabe beträgt:
+1 Die Höhe der Verleihungsabgaben setzt der Landrat in der Vollziehungsverordnung fest.
+2 Die jährliche Produktionsabgabe beträgt:
 
 1.
 
@@ -700,18 +634,17 @@ Gemeindeanteil
 
 1 Vom Ertrag der Produktionsabgabe für feste mineralische Rohstoffe sind insgesamt 30 Prozent jenen politischen
 Gemeinden auszurichten, auf deren Gebiet die Rohstoffe gefördert werden; die Aufteilung unter den Gemeinden erfolgt
-
 im Verhältnis zu den auf den Gemeindegebieten geförderten Rohstoffmengen.
-2
 
-Der übrige Ertrag von Gebühren und Abgaben fällt dem Kanton zu.
+2 Der übrige Ertrag von Gebühren und Abgaben fällt dem Kanton zu.
 
 Art. 57
 
 Gesetzliches Pfandrecht
 
 1 Für sämtliche Forderungen aus den Bewilligungen und Verleihungen besitzt der Kanton ein gesetzliches
-Grundpfandrecht im Sinne von Art. 152 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 6 .
+
+Grundpfandrecht im Sinne von Art. 152 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 5 .
 2 Die Forderungen werden, sofern in der Bewilligungs- oder Verleihungsurkunde kein anderer Zeitpunkt bestimmt ist,
 mit der Rechnungsstellung fällig.
 
@@ -723,8 +656,8 @@ Art. 58
 
 Rechtsmittel
 
-1 Verfügungen des zuständigen Departements können binnen 20 Tagen nach erfolgter Zustellung beim
-Regierungsrat angefochten werden.
+1 Verfügungen des zuständigen Departements können binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat
+angefochten werden.
 2 Verfügungen und Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beim
 Verwaltungsgericht angefochten werden.
 
@@ -735,9 +668,7 @@ Streitigkeiten
 1 Streitigkeiten zwischen dem Kanton einerseits und Inhabern von Bewilligungen oder Verleihungen anderseits oder
 zwischen Inhabern von Bewilligungen oder Verleihungen unter sich entscheidet das Verwaltungsgericht, soweit sie sich
 auf Rechte und Pflichten beziehen, die sich aus einer Bewilligung oder Verleihung ergeben.
-2
-
-Streitigkeiten unter Nutzungsberechtigten über den Umfang ihrer Nutzungsrechte beurteilen die Zivilgerichte.
+2 Streitigkeiten unter Nutzungsberechtigten über den Umfang ihrer Nutzungsrechte beurteilen die Zivilgerichte.
 
 Art. 60
 
@@ -745,7 +676,8 @@ Art. 60
 1. Strafen
 
 1 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse und Verfügungen
-werden mit Busse oder Haft bestraft.
+
+werden mit Busse 7 bestraft.
 2 Wird die Widerhandlung im Geschäftsbetrieb einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft
 begangen, finden die Strafbestimmungen auf die Personen Anwendung, die für jene gehandelt haben oder hätten
 handeln sollen; juristische Personen sowie Kollektiv- oder Kommanditgesellschaften sind für Bussen und Kosten
@@ -770,24 +702,18 @@ Abschluss von Konkordaten
 1 Der Landrat ist unter Vorbehalt des fakultativen Referendums ermächtigt, mit andern Kantonen Konkordate
 abzuschliessen, die für das Schürfen, die Erschliessung und die Ausbeutung von mineralischen Rohstoffen gemäss Art.
 1 Absatz 1 Bestimmungen enthalten, die von diesem Gesetz und der zugehörigen Vollziehungsverordnung abweichen.
-2
+2 Die Kündigung solcher Konkordate fällt in die Zuständigkeit des Landrates.
 
 VII.
 
-Die Kündigung solcher Konkordate fällt in die Zuständigkeit des Landrates.
 SCHLUSSBESTIMMUNGEN
 
 Art. 63
 
 Vollzug
 
-1
-
-Der Landrat erlässt zu diesem Gesetz eine Vollziehungsverordnung.
-
-2
-
-Er ist insbesondere ermächtigt, die Organisation, die Aufsicht und das Verfahren zu ordnen.
+1 Der Landrat erlässt zu diesem Gesetz eine Vollziehungsverordnung.
+2 Er ist insbesondere ermächtigt, die Organisation, die Aufsicht und das Verfahren zu ordnen.
 
 Art. 64
 
@@ -795,6 +721,34 @@ Rechtskraft
 
 1 Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft; es ist im Amtsblatt zu veröffentlichen und in
 die Gesetzessammlung aufzunehmen.
-
 2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April
 1933 betreffend das Bergregal.
+
+Endnoten
+1
+
+A 1979, 680
+
+2
+
+SR 220
+
+3
+
+NG 266
+
+4
+
+SR 210
+
+5
+
+NG 211.1
+
+6
+
+Fassung gemäss Landsgemeindebeschluss vom 29. April 1990, A 1990, 828
+
+7
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
