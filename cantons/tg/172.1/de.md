@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/87302/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/87304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ rechtzeitig an.
 
 Abwesenheiten
 
-2/2006
+1/2007
 
 1
 
@@ -113,7 +113,7 @@ oder Gegenstandslosigkeit, wird das Geschäft am Protokoll abgeschrieben.
 
 2
 
-2/2006
+1/2007
 
 Geschäftsreglement des Regierungsrates
 
@@ -173,7 +173,7 @@ zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 
 3) Fassung gemäss R des Regierungsrates vom 21. Dezember 1993.
 
-2/2006
+1/2007
 
 3
 
@@ -237,7 +237,7 @@ Der Regierungsrat kann der Staatskanzlei weitere Aufgaben übertragen.
 
 4
 
-2/2006
+1/2007
 
 Geschäftsreglement des Regierungsrates
 
@@ -277,7 +277,7 @@ Inkrafttreten
 2) Jetzt Generalsekretäre.
 3) Aufhebung bisherigen Rechtes, ABl. 1990, Seite 6.
 
-2/2006
+1/2007
 
 5
 
@@ -329,7 +329,7 @@ Claudius Graf-Schelling, Dr. iur.
 
 6
 
-2/2006
+1/2007
 
 172.1
 
@@ -343,10 +343,10 @@ Gliederung der Staatskanzlei und der Departemente
 Staatskanzlei (SK)
 Rechtsdienst; Dienststelle für Aussenbeziehungen; Informationsdienst;
 Parlamentsdienste; Regierungskanzlei; Dienststelle für Statistik; Büromaterial-, Lehrmittel- und Drucksachenzentrale.
-Die Staatskanzlei amtet als kantonales Wahl- und Abstimmungsbüro, führt
-das Protokoll des Grossen Rates, koordiniert und überwacht innerhalb der
-Verwaltung die Rechtsetzung und instruiert im Beschwerdeverfahren des
-Regierungsrates.
+Die Staatskanzlei amtet auch als kantonales Wahl- und Abstimmungsbüro,
+führt das Protokoll des Grossen Rates, koordiniert und überwacht
+innerhalb der Verwaltung die Rechtsetzung und instruiert im
+Beschwerdeverfahren des Regierungsrates.
 
 Departement für Inneres und Volkswirtschaft (DIV)
 Generalsekretariat;
@@ -363,12 +363,10 @@ Hochschulen; Amt für Berufsbildung und Berufsberatung; Sportamt;
 Kultur: Kantonsbibliothek; Kulturamt; Amt für Archäologie.
 Das Departement ist auch für die Verwaltung des Lotterie- und des SportToto-Fonds zuständig und verkehrt mit der Pädagogischen Hochschule
 Thurgau.
-1) Fassung
 
-gemäss RRB vom 29. November 2005, in Kraft gesetzt auf den
-1. Januar 2006.
+1) Fassung gemäss RRB vom 19. Dezember 2006.
 
-2/2006
+1/2007
 
 7
 
@@ -380,7 +378,7 @@ Departement für Justiz und Sicherheit (DJS)
 Generalsekretariat;
 Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und
 Notariatsinspektorat; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Jugendanwaltschaft; Kantonales Untersuchungsrichteramt;
-Bezirksämter; Massnahmezentrum für junge Erwachsene, Kalchrain;
+Bezirksämter; Kalchrain Massnahmenzentrum für junge Erwachsene;
 Strassenverkehrsamt; Eichamt; Migrationsamt; Jagd- und Fischereiverwaltung;
 Sicherheit: Kantonspolizei; Amt für Bevölkerungsschutz und Armee;
 Feuerschutzamt.
@@ -402,9 +400,9 @@ Finanzen: Personalamt; Amt für Informatik; Finanzkontrolle/Datenschutz;
 Finanzverwaltung; Steuerverwaltung;
 Soziales: Fürsorgeamt; Gesundheitsamt; Kantonsarzt; Kantonsapotheker;
 Kantonales Laboratorium.
-Das Departement ist auch zuständig für Fragen der sozialen Krankenversicherung und die Betreuung der Regalien. Es verkehrt mit der
-Thurgauer Kantonalbank und der Spital Thurgau AG.
+Das Departement verkehrt mit der Thurgauer Kantonalbank und der Spital
+Thurgau AG. Es ist auch zuständig für das Salzregal.
 
 8
 
-2/2006
+1/2007
