@@ -3,15 +3,15 @@ jurisdiction: "GR"
 number: "710.500"
 title: "Verordnung über den Sport-Fonds"
 lang: "it"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/43516/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43517/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8121"
 format: "pdf"
 ---
 
 710.500 Ordinanza concernente il Fondo per lo sport
 emanata dal Governo il 16 dicembre 2003
-visto l’art. 13 cpv. 1 della legge sulla gestione finanziaria del Cantone dei Grigioni1
+visto l’art. 13 cpv. 1 della legge sulla gestione finanziaria del Cantone dei Grigioni 1
 I.
 Art.
 
@@ -162,7 +162,9 @@ Art.
 Competenza per le spese
 
 1 Il Dipartimento decide in merito al versamento di sussidi fino a 5 000 franchi.
-2 Il Governo decide in via definitiva sul versamento di sussidi annui forfettari e di sussidi superiori a 5 000 franchi.
+2
+
+3 Il Governo decide sul versamento di sussidi annui forfettari e di sussidi superiori a 5 000 franchi.
 
 Art.
 
@@ -201,10 +203,7 @@ Art.
 
 13
 
-Ricorso
-
-Contro le decisioni del Dipartimento i diretti interessati possono presentare ricorso entro 20 giorni alla Commissione per
-la promozione dello sport. Quest’ultima decide in via definitiva.
+... 4
 III.
 Art.
 
@@ -221,7 +220,7 @@ Art.
 Abrogazione del diritto previgente
 
 Con l’entrata in vigore della presente ordinanza viene abrogato il Regolamento sull'amministrazione e la ripartizione delle
-quote di partecipazione agli utili dello Sport-Toto del 25 maggio 1987 3 .
+quote di partecipazione agli utili dello Sport-Toto del 25 maggio 1987 5 .
 Art.
 
 16
@@ -236,8 +235,8 @@ Art.
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
-
 Note finali
+
 1
 
 CSC 710.100
@@ -247,5 +246,15 @@ CSC 710.100
 CSC 170.420
 
 3
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5028; entrato in vigore il 1° gen. 2007
+
+4
+
+Abrogazione giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS
+2006, FUC 2006_5028; entrata in vigore il 1° gen. 2007
+
+5
 
 AGS 1987, 1809; AGS 1992, 2679 e AGS 1995, 3328
