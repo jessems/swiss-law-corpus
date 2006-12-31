@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.500"
 title: "Einführungsgesetz zum Ausländerrecht"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/965/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/302"
 format: "pdf"
 ---
@@ -77,6 +77,9 @@ fremdenpolizeilich angeordneten Festnahmen, Weg- und Ausweisungen
 sowie Personen-, Sach- und Hausdurchsuchungen.
 2
 Sie gewährt der Fremdenpolizei die erforderliche Unterstützung. Insbesondere trifft sie Abklärungen im Auftrag der Fremdenpolizei.
+3
+Der Regierungsrat kann Vorschriften über die zwangsweise Überführung
+von ausländischen Personen in ihr Bestimmungsland erlassen. 1)
 1
 
 § 5
@@ -89,8 +92,6 @@ C. Rechtsschutz
 
 Einsprache
 
-2
-
 § 7
 1
 Gegen Verfügungen der Fremdenpolizei oder einer anderen vom Regierungsrat gemäss § 3 Abs. 4 bezeichneten Behörde kann unter Vorbehalt
@@ -98,14 +99,22 @@ von § 21 Abs. 2 und 4 sowie von § 31 bei der verfügenden Behörde
 schriftlich Einsprache erhoben werden.
 2
 Die Einsprachefrist beträgt 20 Tage ab Zustellung.
-3
-Die Einsprache hat aufschiebende Wirkung, wenn nicht durch besondere
-Vorschrift oder aus wichtigen Gründen in den Verfügungen selbst etwas
-anderes bestimmt wird.
+1) Eingefügt
+
+durch § 64 Abs. 3 des Gesetzes über die Gewährleistung der
+öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 98).
+
+2
 
 EG Ausländerrecht (EGAR)
 
 122.500
+
+3
+Die Einsprache hat aufschiebende Wirkung, wenn nicht durch besondere
+Vorschrift oder aus wichtigen Gründen in den Verfügungen selbst etwas
+anderes bestimmt wird.
 
 § 8
 1
@@ -134,15 +143,6 @@ Ausländerrecht und vor der Präsidentin oder dem Präsidenten des
 Rekursgerichts im Ausländerrecht können nur Anwältinnen und Anwälte
 auftreten. 1)
 
-D. Besondere Bestimmungen zum Bundesgesetz über
-Zwangsmassnahmen im Ausländerrecht
-I. Massnahmen und Verfahren
-§ 12
-1
-Die Kantonspolizei kann Personen ausländischer Nationalität, deren Anhaltung
-die
-Identität und Aufenthaltsberechtigung nicht durch amtliche Ausweis- durch
-Kantonspolizei
 1) Fassung gemäss Einführungsgesetz zum Bundesgesetz über die Freizügigkeit
 
 der Anwältinnen und Anwälte (EG BGFA) vom 2. November 2004, in Kraft seit
@@ -154,16 +154,13 @@ der Anwältinnen und Anwälte (EG BGFA) vom 2. November 2004, in Kraft seit
 
 EG Ausländerrecht (EGAR)
 
-schriften belegt ist, zur Vornahme der notwendigen Abklärungen anhalten
-und einem Polizeiposten zuführen.
-2
-Sie ordnet die notwendigen erkennungsdienstlichen Massnahmen an.
-3
-Bis zum Entscheid der Fremdenpolizei über eine vorläufige Festnahme,
-längstens während 24 Stunden, können die angehaltenen Personen auf
-Anordnung der Mitarbeiterin oder des Mitarbeiters der Kantonspolizei,
-welche oder welcher die Funktion des Pikettoffiziers ausübt, festgehalten
-werden.
+D. Besondere Bestimmungen zum Bundesgesetz über
+Zwangsmassnahmen im Ausländerrecht
+I. Massnahmen und Verfahren
+
+Anhaltung
+durch die
+Kantonspolizei
 
 Vorläufige
 Festnahme
@@ -178,21 +175,54 @@ Haftanordnung
 und Antrag auf
 Haftverlängerung
 
-Benachrichtigung
-einer Bezugsperson
-
-4
-
+§ 12
+1
+Die Kantonspolizei kann Personen ausländischer Nationalität, deren
+Identität und Aufenthaltsberechtigung nicht durch amtliche Ausweisschriften belegt ist, zur Vornahme der notwendigen Abklärungen anhalten
+und einem Polizeiposten zuführen.
+2
+Sie ordnet die notwendigen erkennungsdienstlichen Massnahmen an.
+3
+Bis zum Entscheid der Fremdenpolizei über eine vorläufige Festnahme,
+längstens während 24 Stunden, können die angehaltenen Personen auf
+Anordnung der Mitarbeiterin oder des Mitarbeiters der Kantonspolizei,
+welche oder welcher die Funktion des Pikettoffiziers ausübt, festgehalten
+werden.
 § 13
 Liegt ein Haftgrund im Sinne des BGZ vor, kann die Fremdenpolizei die
 vorläufige Festnahme der betreffenden Person durch die Kantonspolizei
 anordnen.
+2
+Das Migrationsamt kann die vorläufige Festnahme auch anordnen, um
+die förmliche Eröffnung einer Ein- oder Ausgrenzungsverfügung zu
+ermöglichen oder um dringende Amtshandlungen sicherzustellen.
+Darunter fallen namentlich die Identitätsabklärungen, die Beschaffung
+von Reisedokumenten sowie die Durchführung des Weg- oder
+Ausweisungsvollzugs. 1)
+1
+
 § 14
 Die Fremdenpolizei erlässt die Haftanordnungen und stellt Antrag auf
 Verlängerung der Vorbereitungs- oder Ausschaffungshaft.
 § 15
 Vor der Haftanordnung oder der Stellung des Antrags auf Verlängerung
-der Vorbereitungs- oder Ausschaffungshaft gewährt eine besonders ermächtigte Beamtin oder ein besonders ermächtigter Beamter der Fremdenpolizei der betroffenen Person das rechtliche Gehör.
+der Vorbereitungs- oder Ausschaffungshaft gewährt eine besonders er-
+
+1
+
+1) Eingefügt
+
+durch § 64 Abs. 3 des Gesetzes über die Gewährleistung der
+öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 98).
+
+4
+
+EG Ausländerrecht (EGAR)
+
+122.500
+
+mächtigte Beamtin oder ein besonders ermächtigter Beamter der Fremdenpolizei der betroffenen Person das rechtliche Gehör.
 2
 Zu diesem Zweck kann die Person ausländischer Nationalität, die sich
 nicht bereits in Vorbereitungs- oder Ausschaffungshaft befindet, von der
@@ -206,17 +236,11 @@ erstinstanzliche Wegweisungsentscheid, eröffnet die Fremdenpolizei diesen Entsc
 Befindet sich die Person ausländischer Nationalität in Untersuchungshaft
 oder im Strafvollzug, ist in der Regel vor der Entlassung das rechtliche
 Gehör zu gewähren und über die Haftanordnung zu entscheiden.
-1
-
 § 16
-Die Fremdenpolizei benachrichtigt umgehend eine von der inhaftierten
-Ausländerin beziehungsweise vom inhaftierten Ausländer bezeichnete
+Die Fremdenpolizei benachrichtigt umgehend eine von der inhaftierten Benachrichtigung
+BezugsAusländerin beziehungsweise vom inhaftierten Ausländer bezeichnete einer
+person
 Person in der Schweiz.
-
-EG Ausländerrecht (EGAR)
-
-122.500
-
 § 17
 1
 Die Präsidentin oder der Präsident des Rekursgerichts im Ausländerrecht Haftüberprüfung
@@ -244,20 +268,35 @@ Haftentlassungsgesuche sind bei der Fremdenpolizei einzureichen.
 Antrag auf
 Haftentlassung
 
+5
+
+122.500
+
+EG Ausländerrecht (EGAR)
+
+Entscheid über
+Haftentlassungsgesuch
+
 § 19
 1
-Die Präsidentin oder der Präsident des Rekursgerichts im Ausländerrecht Entscheid über
-entscheidet innert acht Arbeitstagen nach Einreichung bei der Haftentlassungsgesuch
+Die Präsidentin oder der Präsident des Rekursgerichts im Ausländerrecht
+entscheidet innert acht Arbeitstagen nach Einreichung bei der
 Fremdenpolizei über den Antrag auf Haftentlassung.
 2
 Das Verfahren richtet sich sinngemäss nach § 17.
+
+Ausschaffungshaft gemäss
+Art. 47 Abs. 2bis
+AsylG
+
+Ein- und
+Ausgrenzung
+
 § 20
 1
-Ist die Wegweisung einer abgewiesenen Asylbewerberin oder eines Ausschaffungsgemäss
-abgewiesenen Asylbewerbers sofort vollziehbar, kann die Fremdenpolizei haft
-Art. 47 Abs. 2bis
+Ist die Wegweisung einer abgewiesenen Asylbewerberin oder eines
+abgewiesenen Asylbewerbers sofort vollziehbar, kann die Fremdenpolizei
 die Kantonspolizei mit deren oder dessen Festnahme beauftragen.
-AsylG
 2
 Die Fremdenpolizei gewährt der betroffenen Person anlässlich der Hafteröffnung das rechtliche Gehör und weist sie auf die Rechte gemäss Art.
 47 Abs. 1 des Asylgesetzes 1) hin.
@@ -265,17 +304,8 @@ Die Fremdenpolizei gewährt der betroffenen Person anlässlich der Hafteröffnun
 Eine richterliche Haftüberprüfung findet nicht statt.
 § 21
 1
-Sind die Voraussetzungen des BGZ erfüllt, kann die Fremdenpolizei Ein- und
-gegenüber einer Person ausländischer Nationalität die Auflage machen, Ausgrenzung
-
-1) SR 142.31
-
-5
-
-122.500
-
-EG Ausländerrecht (EGAR)
-
+Sind die Voraussetzungen des BGZ erfüllt, kann die Fremdenpolizei
+gegenüber einer Person ausländischer Nationalität die Auflage machen,
 ein bestimmtes Gebiet nicht zu verlassen (Eingrenzung) oder nicht zu
 betreten (Ausgrenzung).
 2
@@ -296,20 +326,24 @@ Die Präsidentin oder der Präsident des Rekursgerichts im Ausländerrecht
 entscheidet in der Regel auf Grund der Akten. Sie oder er kann weitere
 Beweise abnehmen und eine Verhandlung durchführen.
 
-Durchsuchung
-von Personen
-und Sachen
-
-Hausdurchsuchungen
+1) SR 142.31
 
 6
 
+EG Ausländerrecht (EGAR)
+
+122.500
+
 § 22
-Sind die Voraussetzungen des BGZ erfüllt, kann die Fremdenpolizei die
-Kantonspolizei mit der Durchführung einer Personen- oder Sachdurchsuchung beauftragen.
+Sind die Voraussetzungen des BGZ erfüllt, kann die Fremdenpolizei die Durchsuchung
+Personen
+Kantonspolizei mit der Durchführung einer Personen- oder Sachdurch- von
+und Sachen
+suchung beauftragen.
 § 23
-Sind die Voraussetzungen des BGZ erfüllt, kann die Fremdenpolizei bei
-der Präsidentin oder beim Präsidenten des Rekursgerichts im Ausländerrecht den Antrag auf Anordnung einer Hausdurchsuchung stellen.
+1
+Sind die Voraussetzungen des BGZ erfüllt, kann die Fremdenpolizei bei Hausder Präsidentin oder beim Präsidenten des Rekursgerichts im Aus- durchsuchungen
+länderrecht den Antrag auf Anordnung einer Hausdurchsuchung stellen.
 Die Präsidentin oder der Präsident entscheidet in der Regel auf Grund der
 Akten.
 2
@@ -321,11 +355,6 @@ Bei vom Kanton gemieteten Wohnungen für die Unterbringung von
 Ausländerinnen und Ausländern ist an Stelle der Vertretung der Gemeinde
 eine Vertreterin oder ein Vertreter des kantonalen Sozialdienstes
 beizuziehen.
-1
-
-EG Ausländerrecht (EGAR)
-
-122.500
 
 II. Vollzug der Vorbereitungs- und Ausschaffungshaft
 § 24
@@ -346,18 +375,32 @@ d) in der Regel drei Mal eine Stunde pro Woche unbeaufsichtigte Besuche von Pers
 e) nicht überwachte Telefongespräche im Rahmen der Hausordnung mit
 Personen gemäss litera c;
 f) ärztliche und seelsorgerische Betreuung;
+7
+
+122.500
+
+EG Ausländerrecht (EGAR)
+
 g) möglichst uneingeschränkte soziale Kontakte mit anderen inhaftierten
 Personen, die sich in der gleichen Vollzugsanstalt in Vorbereitungsoder Ausschaffungshaft befinden.
 2
 Die Kosten für Schreibmaterial, Porto und Telefongespräche gehen zu
 Lasten der inhaftierten Person. Bei Mittellosigkeit kann das Bezirksamt
 Ausnahmen bewilligen, um angemessene Aussenkontakte zu ermöglichen.
-§ 26
-1
-Einschränkungen der garantierten Rechte sind durch die Fremdenpolizei Einschränkung
-garantierten
-mit Verfügung anzuordnen. Sie sind unter Vorbehalt von § 28 nur so weit der
+
+Einschränkung
+der garantierten
 Rechte
+
+Beschäftigung
+
+Disziplinarwesen
+
+8
+
+§ 26
+Einschränkungen der garantierten Rechte sind durch die Fremdenpolizei
+mit Verfügung anzuordnen. Sie sind unter Vorbehalt von § 28 nur so weit
 zulässig, als es die Sicherheit, insbesondere die Fluchtverhinderung,
 erfordert.
 2
@@ -365,18 +408,7 @@ Das Bezirksamt kann Besucherinnen und Besucher sowie Pakete und
 Briefe auf Gegenstände überprüfen lassen, welche die Sicherheit der
 inhaftierten Personen und des Personals gefährden oder zur Flucht dienen
 können.
-
-7
-
-122.500
-
-Beschäftigung
-
-Disziplinarwesen
-
-Vollzugskosten
-
-EG Ausländerrecht (EGAR)
+1
 
 § 27
 1
@@ -404,34 +436,28 @@ Die gleichzeitige Anordnung mehrerer Disziplinarmassnahmen oder
 -strafen ist zulässig.
 1
 
+EG Ausländerrecht (EGAR)
+
+122.500
+
 § 29
 1
-Die nach Abzug von Bundesbeiträgen verbleibenden Vollzugskosten der
+Die nach Abzug von Bundesbeiträgen verbleibenden Vollzugskosten der Vollzugskosten
 Vorbereitungs- und Ausschaffungshaft trägt in der Regel der Kanton.
 2
 Verfügt die inhaftierte Person über die entsprechenden finanziellen
 Mittel, sind ihr die Vollzugskosten ganz oder teilweise aufzuerlegen.
 
 III. Rechtsschutz im Rahmen des Haftvollzuges
-
-Beschwerde bei
-der Fremdenpolizei
-
-8
-
 § 30
 1
-Gegen Verfügungen, Handlungen und Unterlassungen des Bezirksamtes
-und des Vollzugspersonals kann die inhaftierte Person innert zehn Tagen
+Gegen Verfügungen, Handlungen und Unterlassungen des Bezirksamtes Beschwerde bei
+Fremdenund des Vollzugspersonals kann die inhaftierte Person innert zehn Tagen der
+polizei
 bei der Fremdenpolizei Beschwerde führen.
 2
 Die Fremdenpolizei holt eine Stellungnahme des Bezirksamtes ein und
 entscheidet unter Vorbehalt von § 31 endgültig.
-
-EG Ausländerrecht (EGAR)
-
-122.500
-
 § 31
 1
 Gegen Verfügungen und Beschwerdeentscheide der Fremdenpolizei, die Beschwerde bei
@@ -464,28 +490,29 @@ Eine amtliche Rechtsvertreterin oder ein amtlicher Rechtsvertreter muss
 dann bestellt werden, wenn die Fremdenpolizei eine Haftanordnung für
 eine Dauer von mehr als 20 Tagen erlässt oder eine Haftverlängerung
 beantragt.
-3
-Die Entschädigung der amtlichen Rechtsvertreterin oder des amtlichen
-Rechtsvertreters richtet sich nach den Bestimmungen des Anwaltstarifs 1)
-über das Honorar in Verwaltungssachen. Sie kann von der betroffenen
-Person ganz oder teilweise zurückgefordert werden, falls sie in günstigen
-finanziellen Verhältnissen lebt und sich die Freiheitsbeschränkung als
-rechtmässig erweist.
-§ 33
-1
-Erstinstanzliche Verfahren im Bereich des BGZ, einschliesslich Haft- Verfahrenskosten
-überprüfungen durch die Präsidentin oder den Präsidenten des Rekursgerichts im Ausländerrecht, sind unentgeltlich.
-2
-Bei Haftentlassungsgesuchen und in Beschwerdeverfahren kann von der
-Erhebung von Verfahrenskosten abgesehen werden, wenn die Einbringlichkeit der Forderung zum Vornherein unmöglich erscheint.
-
-1) SAR 291.150
 
 9
 
 122.500
 
 EG Ausländerrecht (EGAR)
+
+Die Entschädigung der amtlichen Rechtsvertreterin oder des amtlichen
+Rechtsvertreters richtet sich nach den Bestimmungen des Anwaltstarifs 1)
+über das Honorar in Verwaltungssachen. Sie kann von der betroffenen
+Person ganz oder teilweise zurückgefordert werden, falls sie in günstigen
+finanziellen Verhältnissen lebt und sich die Freiheitsbeschränkung als
+rechtmässig erweist.
+3
+
+Verfahrenskosten
+
+§ 33
+1
+Erstinstanzliche Verfahren im Bereich des BGZ, einschliesslich Haftüberprüfungen durch die Präsidentin oder den Präsidenten des Rekursgerichts im Ausländerrecht, sind unentgeltlich.
+2
+Bei Haftentlassungsgesuchen und in Beschwerdeverfahren kann von der
+Erhebung von Verfahrenskosten abgesehen werden, wenn die Einbringlichkeit der Forderung zum Vornherein unmöglich erscheint.
 
 E. Rekursgericht im Ausländerrecht
 
@@ -498,9 +525,6 @@ Präsidenten
 
 Wahlbehörde
 
-Wählbarkeit und
-Unvereinbarkeit
-
 § 34
 1
 Mitglieder des Rekursgerichts im Ausländerrecht sind eine hauptamtliche Präsidentin oder ein hauptamtlicher Präsident, zwei nebenamtliche
@@ -508,7 +532,7 @@ Richterinnen oder Richter sowie zwei Ersatzrichterinnen oder Ersatzrichter.
 2
 Unter Vorbehalt abweichender Bestimmungen in diesem Gesetz urteilt
 das Rekursgericht mit drei Richterinnen oder Richtern.
-§ 35 1)
+§ 35 2)
 Bei Verhinderung der Präsidentin oder des Präsidenten amtet an deren
 beziehungsweise dessen Stelle ein Mitglied des Rekursgerichts, das über
 einen Fähigkeitsausweis zur Ausübung des Anwaltsberufs verfügt, oder
@@ -516,25 +540,11 @@ eine Präsidentin beziehungsweise ein Präsident der anderen
 Spezialverwaltungsgerichte.
 § 36
 Der Grosse Rat wählt die Mitglieder des Rekursgerichts auf vier Jahre.
-2
-Er kann bei Bedarf die Zahl der nebenamtlichen Richterinnen oder
-Richter und der Ersatzrichterinnen oder Ersatzrichter erhöhen beziehungsweise wieder auf die Anzahl gemäss § 34 Abs. 1 reduzieren.
+
 1
 
-§ 37
-1
-Als Präsidentin oder Präsident sind alle Bürgerinnen und Bürger wählbar, die einen Fähigkeitsausweis für die Ausübung des Anwaltsberufes
-besitzen.
-2
-Als nebenamtliche Richterinnen oder Richter und als Ersatzrichterinnen
-oder Ersatzrichter sind alle Bürgerinnen und Bürger wählbar, wobei
-mindestens eine oder einer von ihnen einen Fähigkeitsausweis für die
-Ausübung des Anwaltsberufes besitzen muss.
-3
-Mitglieder des Grossen Rates sowie Beamtinnen, Beamte und Angestellte der kantonalen Verwaltung dürfen dem Rekursgericht weder als
-haupt- noch als nebenamtliche Richterinnen oder Richter angehören.
-
-1) Fassung gemäss Gerichtsorganisationsgesetz (Gesetz über die Organisation der
+1) SAR 291.150
+2) Fassung gemäss Gerichtsorganisationsgesetz (Gesetz über die Organisation der
 
 ordentlichen richterlichen Behörden) (GOG) vom 18. Oktober 2005, in Kraft
 seit 1. März 2006 (AGS 2006 S. 19).
@@ -545,6 +555,23 @@ EG Ausländerrecht (EGAR)
 
 122.500
 
+Er kann bei Bedarf die Zahl der nebenamtlichen Richterinnen oder
+Richter und der Ersatzrichterinnen oder Ersatzrichter erhöhen beziehungsweise wieder auf die Anzahl gemäss § 34 Abs. 1 reduzieren.
+2
+
+§ 37
+1
+Als Präsidentin oder Präsident sind alle Bürgerinnen und Bürger wähl- Wählbarkeit und
+bar, die einen Fähigkeitsausweis für die Ausübung des Anwaltsberufes Unvereinbarkeit
+besitzen.
+2
+Als nebenamtliche Richterinnen oder Richter und als Ersatzrichterinnen
+oder Ersatzrichter sind alle Bürgerinnen und Bürger wählbar, wobei
+mindestens eine oder einer von ihnen einen Fähigkeitsausweis für die
+Ausübung des Anwaltsberufes besitzen muss.
+3
+Mitglieder des Grossen Rates sowie Beamtinnen, Beamte und Angestellte der kantonalen Verwaltung dürfen dem Rekursgericht weder als
+haupt- noch als nebenamtliche Richterinnen oder Richter angehören.
 § 38
 Die Mitglieder des Rekursgerichts müssen im Kanton Aargau Wohnsitz Wohnsitz
 haben.
@@ -564,22 +591,7 @@ der Aufsicht des Grossen Rates.
 … 2)
 § 41
 Der Grosse Rat eröffnet von Amtes wegen oder auf Beschwerde hin ein DisziplinarDisziplinarverfahren gegen ein Mitglied des Rekursgerichts, wenn aufsicht
-Anzeichen für eine Verletzung von Amtspflichten, insbesondere für eine
-Rechtsverweigerung oder Rechtsverzögerung, vorliegen.
-2
-Der Grosse Rat kann ein Mitglied des Rekursgerichts bei schwerer
-Pflichtverletzung seines Amtes entheben.
 1
-
-§ 42
-1
-Die grossrätliche Justizkommission entscheidet über das Gesuch der Beurlaubung
-Präsidentin, des Präsidenten, einer nebenamtlichen Richterin oder eines
-nebenamtlichen Richters um Beurlaubung und teilt die Bewilligung dem
-Grossen Rat mit.
-2
-Dem Gesuch kann entsprochen werden, wenn wichtige Gründe vorliegen
-und die Stellvertretung geregelt ist.
 
 1) Aufgehoben
 
@@ -595,6 +607,24 @@ seit 1. August 2005 (AGS 2005 S. 226).
 122.500
 
 EG Ausländerrecht (EGAR)
+
+Anzeichen für eine Verletzung von Amtspflichten, insbesondere für eine
+Rechtsverweigerung oder Rechtsverzögerung, vorliegen.
+2
+Der Grosse Rat kann ein Mitglied des Rekursgerichts bei schwerer
+Pflichtverletzung seines Amtes entheben.
+§ 42
+Die grossrätliche Justizkommission entscheidet über das Gesuch der
+Präsidentin, des Präsidenten, einer nebenamtlichen Richterin oder eines
+nebenamtlichen Richters um Beurlaubung und teilt die Bewilligung dem
+Grossen Rat mit.
+2
+Dem Gesuch kann entsprochen werden, wenn wichtige Gründe vorliegen
+und die Stellvertretung geregelt ist.
+
+Beurlaubung
+
+1
 
 Altersgrenze
 
@@ -619,30 +649,8 @@ dem Rekursgericht im Ausländerrecht ab.
 4
 Die Disziplinaraufsicht über das Kanzleipersonal obliegt dem Rekursgericht. Dieses kann die in § 81 des Gerichtsorganisationsgesetzes vom
 11. Dezember 1984 (GOG) 1) genannten Massnahmen anordnen.
-§ 45 2)
-
-F. Schluss- und Übergangsbestimmungen
-
-Hängige
-Verfahren
-
-Änderung
-geltenden Rechts
-
-§ 46
-Hängige Verfahren werden nach bisherigem Recht zu Ende geführt. Für
-erstinstanzliche Verfügungen, die nach dem Inkrafttreten dieses Gesetzes
-zugestellt werden, richten sich die Weiterziehbarkeit und das Verfahren
-vor der Rechtsmittelinstanz nach neuem Recht.
-§ 47
-Das Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD)
-vom 24. November 1987 1) wird wie folgt geändert:
 
 1) SAR 155.100
-2) Aufgehoben durch Gerichtsorganisationsgesetz (Gesetz über die Organisation
-
-der ordentlichen richterlichen Behörden) (GOG) vom 18. Oktober 2005, in
-Kraft seit 1. März 2006 (AGS 2006 S. 19).
 
 12
 
@@ -650,6 +658,18 @@ Kraft seit 1. März 2006 (AGS 2006 S. 19).
 
 EG Ausländerrecht (EGAR)
 
+§ 45 1)
+
+F. Schluss- und Übergangsbestimmungen
+§ 46
+Hängige Verfahren werden nach bisherigem Recht zu Ende geführt. Für Hängige
+erstinstanzliche Verfügungen, die nach dem Inkrafttreten dieses Gesetzes Verfahren
+zugestellt werden, richten sich die Weiterziehbarkeit und das Verfahren
+vor der Rechtsmittelinstanz nach neuem Recht.
+§ 47
+Das Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) Änderung
+geltenden Rechts
+vom 24. November 1987 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 48
 Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat Inkraftsetzung
@@ -657,14 +677,18 @@ durch den Regiein Kraft gesetzt und ist in der Gesetzessammlung zu publizieren.
 rungsrat
 
 Angenommen in der Volksabstimmung vom 8. Juni 1997.
-Inkrafttreten: 2)
+Inkrafttreten: 3)
 – auf den 1. August 1997
 – auf den 1. Oktober 1997
 
 die §§ 1–4, 6, 10–48;
 die §§ 5, 7–9.
 
-1) AGS Bd. 12 S. 473; Bd. 14 S. 271 (SAR 221.150)
-2) RRB vom 18. Juni 1997 (AGS 1997 S. 162).
+1) Aufgehoben durch Gerichtsorganisationsgesetz (Gesetz über die Organisation
+
+der ordentlichen richterlichen Behörden) (GOG) vom 18. Oktober 2005, in
+Kraft seit 1. März 2006 (AGS 2006 S. 19).
+2) AGS Bd. 12 S. 473; Bd. 14 S. 271 (SAR 221.150)
+3) RRB vom 18. Juni 1997 (AGS 1997 S. 162).
 
 13
