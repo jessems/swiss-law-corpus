@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.700"
 title: "Gesetz über die Einigungsämter"
 lang: "de"
-version: "1945-01-01"
-source: "https://www.lexfind.ch/tolv/1830/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/701"
 format: "pdf"
 ---
@@ -81,19 +81,35 @@ Stellvertreter des Obmannes ergänzt.
 1
 
 § 5
-Ein Obmann, Beisitzer oder Aktuar darf an einer Verhandlung nicht teilnehmen und ist von Amtes wegen zum Austritt verhalten:
+Der Obmann, Beisitzer oder Aktuar darf an einer Verhandlung nicht
+teilnehmen und ist von Amtes wegen zum Austritt verhalten 1):
 a) in Streitsachen, an deren Ausgang er ein persönliches Interesse hat,
-b) in Streitsachen seiner Verwandten und Verschwägerten bis und mit
-dem Grade von Geschwisterkindern und des Ehemannes der
-Schwester seiner Ehefrau,
+b) 2) in Streitsachen seines Ehegatten bzw. Partners sowie seiner
+Verwandten und Verschwägerten bis und mit dem Grade von
+Geschwisterkindern,
 c) in Streitsachen, in denen er ein Gutachten abgegeben hat oder in
 denen er als Zeuge einvernommen worden oder noch einzuvernehmen ist.
-
 1
 
 Austrittsgründe sind dem Aktuar des Einigungsamtes nach Erhalt der
 Einladung zu einer Verhandlung sofort mitzuteilen.
-3
+2
+
+1) Fassung
+
+des Einleitungssatzes gemäss Ziffer 12 der Verordnung über den
+Vollzug des Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar
+2007 (AGS 2006 S. 117).
+2) Fassung gemäss Ziffer 12 der Verordnung über den Vollzug des
+Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 117).
+
+2
+
+G Einigungsämter
+
+961.700
+
 Die Parteien sind berechtigt, gesetzliche Ablehnungsgründe geltend zu
 machen. Zu diesem Zwecke ist ihnen die Zusammensetzung des Einigungsamtes mit der Vorladung zur Verhandlung bekannt zu geben.
 4
@@ -101,13 +117,7 @@ Ist es strittig, ob ein Austrittsfall vorliegt oder ob ein Mitglied abgelehnt
 werden kann, so entscheidet endgültig der Obmann, wenn es sich um
 einen Beisitzer oder den Aktuar handelt; der Regierungsrat, wenn es sich
 um einen Obmann handelt.
-2
-
-2
-
-G Einigungsämter
-
-961.700
+3
 
 § 6
 Das Einigungsamt lässt seine Vermittlung auf Begehren der Beteiligten, Verfahren
@@ -137,25 +147,16 @@ einzuräumen.
 Der Obmann kann in jedem Stadium der Verhandlung den Parteien einen VermittlungsVorschlag machen oder sie zu einer Präsidialverhandlung vorladen. verfahren
 Kommt eine Einigung nicht zu Stande, so stellt das Einigungsamt nach
 Abschluss der Verhandlungen einen Vermittlungsvorschlag auf und
-eröffnet ihn den Parteien unter Einräumung einer angemessenen Frist zur
-Abgabe einer Erklärung über Annahme oder Ablehnung.
-§ 11
-1
-Sind die Vermittlungsverhandlungen gescheitert, so sind die Parteien zu Schiedsverfahren
-befragen, ob sie sich in Bezug auf die unerledigten, vom Einigungsamt
-genau zu umschreibenden Streitpunkte einem verbindlichen Schieds-
-
 3
 
 961.700
 
 G Einigungsämter
 
-spruch unterziehen wollen. Erklären sich beide Parteien hiezu bereit, so
-wird sofort das Schiedsverfahren eingeleitet.
-2
-Der Schiedsspruch ist für beide Parteien verbindlich und kann nicht
-weitergezogen werden.
+eröffnet ihn den Parteien unter Einräumung einer angemessenen Frist zur
+Abgabe einer Erklärung über Annahme oder Ablehnung.
+
+Schiedsverfahren
 
 Beschlussfassung
 
@@ -163,6 +164,15 @@ Kosten
 
 Aufsicht
 
+§ 11
+1
+Sind die Vermittlungsverhandlungen gescheitert, so sind die Parteien zu
+befragen, ob sie sich in Bezug auf die unerledigten, vom Einigungsamt
+genau zu umschreibenden Streitpunkte einem verbindlichen Schiedsspruch unterziehen wollen. Erklären sich beide Parteien hiezu bereit, so
+wird sofort das Schiedsverfahren eingeleitet.
+2
+Der Schiedsspruch ist für beide Parteien verbindlich und kann nicht
+weitergezogen werden.
 § 12
 1
 Die Beschlüsse und Schiedssprüche des Einigungsamtes werden mit
@@ -190,32 +200,29 @@ Beschwerden gegen seine Amtsführung und gegen seine Bussenverfügungen sind inn
 Verbandsmässige
 Einigungsstelle
 
-Verbindliche
-Schiedssprüche
-
-Besetzung der
-Einigungsstellen
-
 4
 
 § 15
 Errichten mehrere Arbeitgeber und die Arbeitnehmer desselben Wirtschaftszweiges eine Einigungsstelle, so tritt diese statt des kantonalen
 Einigungsamtes in Tätigkeit.
-§ 16
-Die Parteien können der verbandsmässigen Einigungsstelle allgemein die
-Befugnis übertragen, verbindliche Schiedssprüche zu fällen.
-§ 17
-1
-Bei der Besetzung der Einigungsstellen sind die Arbeitgeber und Arbeitnehmer gleichmässig zu berücksichtigen.
 
 G Einigungsämter
 
 961.700
 
+§ 16
+Die Parteien können der verbandsmässigen Einigungsstelle allgemein die Verbindliche
+Schiedssprüche
+Befugnis übertragen, verbindliche Schiedssprüche zu fällen.
+§ 17
+1
+Bei der Besetzung der Einigungsstellen sind die Arbeitgeber und Arbeit- Besetzung der
+Einigungsstellen
+nehmer gleichmässig zu berücksichtigen.
+2
 Wenn die Parteien über die Zusammensetzung oder Tätigkeit der Einigungsstelle keine oder ungenügende Vereinbarungen getroffen haben oder
 wenn die Einigungsstelle nicht oder nicht rechtzeitig amtet, kann der
 Regierungsrat auf Antrag einer Partei den Streitfall dem kantonalen Einigungsamt überweisen.
-2
 
 3. Schlussbestimmungen
 § 18
