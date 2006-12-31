@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/76396/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/76398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 413.121.1
 Vollzugsverordnung zum
 Volksschulgesetz
-RRB vom 5. Mai 1970 (Stand 1. August 2006)
+RRB vom 5. Mai 1970 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
 1
@@ -845,15 +845,24 @@ bis
 § 53 . ) 2 . Sonderregelung
 Erwachsen einer Schulgemeinde durch Übernahme von Schülern aus andern Gemeinden während mehrerer Jahre wesentliche Mehrkosten, so
 kann das Departement die Maxima des subventionierten Besoldungskostenanteils nach § 53 Absatz 1 angemessen erhöhen.
-§ 54. 3. Unkostenbeitrag für Vorkurs in Latein
-Für Primarschüler, die den Vorkurs in Latein ausserhalb ihres Bezirksschulkreises besuchen, bezahlt der Bezirksschulkreis ihres Wohnortes einen
-Unkostenbeitrag von 50 Franken.
+3
+
+§ 54. ) Schulgeld für progymnasialen Unterricht (G § 34)
+Das Schulgeld für die Progymnasien deckt den Betriebs- und Besoldungskostenanteil pro Schüler ab.
+2
+Das Schulgeld pro Schüler entspricht dem Schulgeldansatz für den gymnasialen Unterricht während der Schulpflicht des Regionalen Schulabkommens der Nordwestschweizerischen Erziehungsdirektorenkonferenz.
+3
+Das Schulgeld wird nach Massgabe der Verordnung über die Gemeindebeiträge an die Kosten der progymnasialen und gymnasialen Ausbildung
+während der obligatorischen Schulzeit subventioniert.
+1
+
 § 55. Ausbildungskosten von Kindern in Heimen
 An die Ausbildungskosten von Kindern und Jugendlichen, die aus einem
 Heim oder aus einer Anstalt die öffentliche Schule am Aufenthaltsort
 besuchen, haben die entlasteten Schulgemeinden Beiträge nach den §§ 52
 und 53 zu leisten.
 § 56. Sonderregelung für einzelne Schüler G § 46
+1
 Ein besonderer Fall im Sinne des Gesetzes liegt namentlich vor, wenn der
 Weg zum Schulhaus einer Nachbargemeinde wesentlich kürzer, weniger
 beschwerlich oder weniger gefährlich als zum Schulhaus des Wohnortes ist
@@ -861,59 +870,61 @@ oder die Eltern des Schülers in einer anderen Gemeinde ein Geschäft führen un
 2
 Die Eltern haben Gesuche für den auswärtigen Schulbesuch nach diesen
 Bestimmungen beim Schulleiter schriftlich einzureichen. Dieser leitet das
-Gesuch mit seiner Stellungnahme an die kantonale Aufsichtsbehörde wei3
+Gesuch mit seiner Stellungnahme an die kantonale Aufsichtsbehörde wei4
 ter. )
 3
 Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Kinder eines ganzen Quartiers einer Gemeinde, hat die zuständige
 kommunale Aufsichtsbehörde bei der kantonalen Aufsichtsbehörde
-4
+5
 schriftlich um die generelle Bewilligung nachzusuchen. )
 4
-Werden gesundheitliche oder soziale Gründe für den auswärtigen Schulbesuch geltend gemacht, kann die kantonale Aufsichtsbehörde eine Stellungnahme des Schulpsychologischen Dienstes oder des Schularztes ein5
+Werden gesundheitliche oder soziale Gründe für den auswärtigen Schulbesuch geltend gemacht, kann die kantonale Aufsichtsbehörde eine Stellungnahme des Schulpsychologischen Dienstes oder des Schularztes ein6
 holen. )
-1
-
-bis 6
-
-§ 56 . ) Tragung des Schulgeldes
-Mit der Bewilligung des Schulbesuchs in einer anderen Gemeinde entscheidet die kantonale Aufsichtsbehörde namens des Departements auch
-darüber, wer für ein allfälliges Schulgeld aufzukommen hat.
-
 ________________
 1
 
 )
 )
 )
-4
-)
-5
-)
-6
-)
+
 2
 3
+
+4
+
+)
+)
+)
+
+5
+6
 
 14
 
 § 43 Absatz 4 Fassung vom 4. April 2006.
 bis
 § 53 Fassung vom 4. April 2006.
+§ 54 Fassung vom 6. Juni 2006 Verordnung über die Gemeindebeiträge an die
+Kosten der progymn. und gymn. Ausbildung während der oblig. Schulzeit.
 § 56 Absatz 2 Fassung vom 4. April 2006.
 § 56 Absatz 3 Fassung vom 4. April 2006.
 § 56 Absatz 4 Fassung vom 4. April 2006.
-bis
-§ 56 Fassung vom 4. April 2006.
 
 413.121.1
+bis 1
+
+§ 56 . ) Tragung des Schulgeldes
+Mit der Bewilligung des Schulbesuchs in einer anderen Gemeinde entscheidet die kantonale Aufsichtsbehörde namens des Departements auch
+darüber, wer für ein allfälliges Schulgeld aufzukommen hat.
 § 57.
 
 Unkostenbeitrag aus besonderen Gründen.
 1. Voraussetzungen G §§ 46 ff.
+1
 Wird die Bewilligung zum auswärtigen Schulbesuch wegen eines wesentlich kürzeren, weniger beschwerlichen oder weniger gefährlichen Weges,
 wegen des Geschäftsdomizils der Eltern in einer andern Gemeinde oder
 aus andern Gründen erteilt, ist von der entlasteten Schulgemeinde des
-1
+2
 Schülers jährlich nur ein Unkostenbeitrag zu entrichten: )
 a) für das erste bis sechste Schuljahr
 250 Franken
@@ -928,10 +939,8 @@ Besoldungskostenanteile einen Beitrag nach Klassifikation zur Berechnung
 der Staatsanteile an den Lehrerbesoldungen.
 3
 Für die Berechnung der Materialkosten für den Arbeitsschul-Unterricht
-2
+3
 und den Hauswirtschaftsschul-Unterricht gilt § 52 Absatz 2. )
-1
-
 § 58. 2. Sonderregelung
 Erwachsen einer Schulgemeinde durch Übernahme von Schülern aus andern Gemeinden wesentliche Mehrkosten, kann der Regierungsrat eine
 besondere Regelung treffen.
@@ -943,7 +952,7 @@ Transport-, Unterkunfts- und Verpflegungskosten.
 Der Transport hat in der Regel als Sammeltransport zu erfolgen.
 2
 Begehren um Entrichtung eines Staatsbeitrages sind dem Departement
-3
+4
 für Bildung und Kultur ) innert 4 Wochen nach Beginn des Schuljahres
 unter Angabe der mutmasslichen Kosten anzumelden.
 § 60. 2. Bestimmungen über die Subventionsgrenze
@@ -955,11 +964,15 @@ ________________
 
 )
 )
-)
-
-2
 3
+)
+4
+)
+2
 
+bis
+
+§ 56 Fassung vom 4. April 2006.
 § 57 Absatz 1 Fassung vom 18. Oktober 1983; GS 89, 336.
 § 57 Absatz 3 Fassung vom 30. Oktober 1973; GS 86, 243.
 neue Departementsbezeichnung ab 1. August 2000.
@@ -1131,12 +1144,43 @@ Staatspersonal.
 Der Schulleiter bzw. die zuständige Fachperson der kantonalen Aufsichtsbehörde erstattet der kantonalen und kommunalen Aufsichtsbehörde
 Meldung. Die kantonale Aufsichtsbehörde leitet ein Verfahren um Entzug
 der Lehrberechtigung ein.
+bis 4
+
+§ 73 . ) Zweck
+Die Weiterbildung der Lehrer der Volksschule und der Kindergärtnerinnen ist Teil der Lehrerinnen- und Lehrerbildung.
+2
+Sie unterstützt die Lehrer während der Phase der Berufseinführung sowie
+während der ganzen Dauer ihrer Berufstätigkeit.
+3
+Sie dient der Sicherung, Erweiterung und Vertiefung der beruflichen
+Kompetenz der Lehrer und Kindergärtnerinnen, fördert die Fähigkeit,
+Neuerungen in der Schule bzw. im Kindergarten einzuführen und mit
+anderen Lehrern bzw. Kindergärtnerinnen, Schulbehörden, Erziehungsberechtigten sowie Ausbildungspartnern zusammenzuarbeiten.
 4
-
-§§ 74. - 79. ... )
+Sie dient der Zusatzausbildung neuer Lehrer für andere Stufen sowie für
+besondere Schularten, zusätzliche Fächer und spezielle Aufgaben innerhalb der Schule.
 5
+Sie dient der Steuerung und Weiterentwicklung der Schulen.
+1
 
-§§ 80. - 83. ... )
+ter 5
+
+§ 73 . ) Rechte und Pflichten der Lehrer und Kindergärtnerinnen
+Rechte und Pflichten der Lehrer und Kindergärtnerinnen zur Weiterbildung, insbesondere Umfang, Planung und Ausrichtung der persönlichen
+Weiterbildung sowie die Kostenbeteiligung der Lehrer und Kindergärtnerinnen richten sich nach den Bestimmungen des GAV.
+quater 6
+
+§ 73
+. ) Kostenverteilung
+Die Kosten der Weiterbildung der Lehrer und der Kindergärtnerinnen
+sind vom Kanton, von den Einwohnergemeinden als Arbeitgeberinnen und
+den Lehrern und Kindergärtnerinnen aufzubringen.
+2
+Die Kostenbeteiligung der Lehrer und Kindergärtnerinnen richtet sich
+nach den Bestimmungen des GAV. Soweit der GAV die anteilsmässige
+Auferlegung der Kosten auf den Lehrer bzw. die Kindergärtnerin unter
+Berücksichtigung des Interessengrades vorsieht, legt die kantonale Aufsichtsbehörde den Kostenanteil des Lehrers bzw. der Kindergärtnerin fest.
+1
 
 ________________
 1
@@ -1148,6 +1192,8 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
@@ -1156,8 +1202,66 @@ ________________
 § 71 Absatz 2 Buchstabe b aufgehoben am 22. Dezember 1998.
 § 72 Fassung vom 27. März 2001.
 § 73 Fassung vom 4. April 2006.
+bis
+§ 73 eingefügt am 12. Dezember 2005.
+ter
+§ 73 eingefügt am 12. Dezember 2005.
+quater
+§ 73
+eingefügt am 12. Dezember 2005.
+
+413.121.1
+3
+
+Kanton und Schulgemeinden bzw. Schulträger leisten je einen hälftigen
+Beitrag der nach Abzug der Kostenbeteiligung der Lehrer und Kindergärtnerinnen verbleibenden jährlichen Weiterbildungskosten. Die Absätze 4
+und 5 werden vorbehalten.
+4
+Die Kosten für Weiterbildungskurse und –veranstaltungen, deren Besuch
+die kantonale Aufsichtsbehörde als obligatorisch erklärt, werden vom
+Kanton getragen.
+5
+Der Kanton leistet Beiträge nur an die vom Departement für Bildung und
+Kultur anerkannten Veranstaltungen.
+quinquies 1
+
+§ 73
+. ) Weiterbildungsplanung, Personalführung
+Der Schulleiter begleitet und überprüft die Planung, Ausrichtung und
+Dokumentation der persönlichen Weiterbildung der Lehrer und Kindergärtnerinnen im Rahmen der Personalführung.
+sexies 2
+
+§ 73 . ) Leistungsauftrag
+Das kantonale Weiterbildungsangebot für die Lehrer und Kindergärtnerinnen wird durch den Leistungsauftrag an die Pädagogische Fachhochschule festgelegt.
+3
+
+§§ 74. - 79. ... )
+4
+
+§§ 80. - 83. ... )
+
+________________
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+quinquies
+
+§ 73
+eingefügt am 12. Dezember 2005.
+sexies
+§ 73
+eingefügt am 12. Dezember 2005.
 §§ 74-79 aufgehoben am 4. April 2006.
 §§ 80-83 aufgehoben am 22. Dezember 1998.
+
+19
 
 413.121.1
 VI. Teil
@@ -1231,6 +1335,8 @@ ________________
 5
 6
 
+20
+
 § 84 Fassung vom 4. April 2006.
 § 85 Fassung vom 4. April 2006.
 § 86 Absatz 2 und 3 aufgehoben durch § 93 VRG vom 15. November 1970;
@@ -1239,8 +1345,6 @@ GS 85, 244.
 § 90 Fassung vom 4. April 2006.
 §§ 91-94 aufgehoben am 3. September 1985; GS 90, 117.
 § 95 aufgehoben am 4. Juli 2000.
-
-19
 
 413.121.1
 VII. Teil
@@ -1304,14 +1408,14 @@ ________________
 2
 3
 
-20
-
 neue Departementsbezeichnung ab 1. August 2000.
 § 97 Fassung vom 22. Dezember 1998.
 neue Departementsbezeichnung ab 1. August 2000.
 bis
 § 97 aufgehoben am 22. Dezember 1998.
 neue Departementsbezeichnung ab 1. August 2000.
+
+21
 
 413.121.1
 § 100. Inkrafttreten
@@ -1323,6 +1427,8 @@ ________________
 1
 
 )
+
+22
 
 Inkrafttreten der Änderungen vom:
 - 10. März 1972 am 15. April 1972;
@@ -1365,6 +1471,6 @@ und 97 auf den 1. Januar 1999.
 - 4. Juli 2000 am 1. August 2000;
 - 27. März 2001 am 1. August 2001;
 - 23. September 2002 am 1. Januar 2003;
-- 4. April 2006 am 1. August 2006.
-
-21
+- 4. April 2006 am 1. August 2006;
+- 12. Dezember 2005 am 1. Januar 2007;
+- 6. Juni 2006 am 1. Januar 2007.
