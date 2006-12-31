@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "416.31"
 title: "Loi sur les bourses et prêts d’études"
 lang: "fr"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/48140/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9064"
 format: "pdf"
 ---
@@ -123,7 +123,6 @@ supplémentaire d’un an au maximum.
 Si, sans raison de force majeure, le bénéficiaire change l’orientation de
 ses études avant de les avoir terminées, le temps de formation utilisé
 sera déduit de la durée de la nouvelle formation.
-
 3
 
 En règle générale, les subsides ne sont pas alloués avec effet
@@ -200,6 +199,7 @@ remplies.
 3
 
 416.31
+
 2
 
 De tels prêts sont alloués notamment :
@@ -261,7 +261,6 @@ Pour les citoyens suisses dont les parents ne sont pas domiciliés en
 Suisse ou qui sont orphelins et demeurent à l’étranger (Suisses de
 I’étranger), le domicile juridique en matière de bourses est celui de leur
 canton d’origine.
-
 3
 
 Pour les réfugiés et les apatrides majeurs au bénéfice du droit d’asile et
@@ -284,13 +283,17 @@ Généralités
 
 Art. 17 1 Pour déterminer le droit aux bourses et prêts d’études, les
 éléments suivants sont pris en considération :
-a) la situation matérielle (revenus, prestations sociales, fortune) du
-requérant et de son conjoint;
-b) la situation matérielle et le nombre d’enfants des parents et des
-autres responsables légaux;
-c) les frais de formation et d’entretien directement imputables, à
-I’exception des écolages que I’Etat rembourse au requérant en vertu
-de I’article 10a.2)
+a)14) la situation matérielle (revenus, prestations sociales, fortune) du
+requérant et de son conjoint ou de son partenaire enregistré;
+14)
+b)
+la situation matérielle et le nombre d’enfants des parents et des
+autres responsables légaux, notamment du conjoint ou du
+partenaire enregistré;
+c)
+les frais de formation et d’entretien directement imputables, à
+I’exception des écolages que I’Etat rembourse au requérant en
+vertu de I’article 10a.2)
 2
 
 Lorsque le détenteur de l’autorité parentale doit assumer
@@ -303,9 +306,9 @@ voies de formation.
 Situations
 particulières
 
-Art. 18 1 Pour le requérant marié, ou célibataire âgé de plus de 25 ans,
-la situation financière des parents n’est que partiellement prise en
-considération.
+Art. 1814) 1 Pour le requérant marié, lié par un partenariat enregistré ou,
+s'il est âgé de plus de 25 ans, célibataire, la situation financière des
+parents n’est que partiellement prise en considération.
 
 5
 
@@ -313,8 +316,9 @@ considération.
 
 2
 
-Pour le requérant marié, il est présumé que le conjoint perçoit un
-salaire approprié, à moins que des raisons impérieuses ne l’excluent.
+Pour le requérant marié ou lié par un partenariat enregistré, il est
+présumé que le conjoint ou le partenaire perçoit un salaire approprié, à
+moins que des raisons impérieuses ne l’excluent.
 SECTION 5 : Restitution et cas de rigueur10)
 Restitution des
 subsides
@@ -390,21 +394,21 @@ Le Gouvernement prend, par voie d’ordonnance, les
 dispositions d’exécution de la présente loi relatives, notamment, aux
 points suivants :
 
-− les conditions requises pour bénéficier d’un subside;
-− l’énumération des formations reconnues qui permettent d’être mis au
+les conditions requises pour bénéficier d’un subside;
+l’énumération des formations reconnues qui permettent d’être mis au
 bénéfice des subsides;
-− la procédure relative à la présentation des demandes;
-− les bases de calcul;
-− le système de calcul;
-− le montant des subsides;
-− les conditions relatives à l’octroi de prêts et à leur conversion éventuelle
+la procédure relative à la présentation des demandes;
+les bases de calcul;
+le système de calcul;
+le montant des subsides;
+les conditions relatives à l’octroi de prêts et à leur conversion éventuelle
 en bourses;
-− les conditions de remboursement et d’intérêt des prêts;
-− les conditions de la restitution;
-− les règles d’utilisation de la rubrique budgétaire destinée à atténuer les
+les conditions de remboursement et d’intérêt des prêts;
+les conditions de la restitution;
+les règles d’utilisation de la rubrique budgétaire destinée à atténuer les
 cas de rigueur;13)
-− l’information sur les possibilités d’octroi de bourses et de prêts;
-− les principes relatifs à la collaboration avec d’autres organes (écoles,
+l’information sur les possibilités d’octroi de bourses et de prêts;
+les principes relatifs à la collaboration avec d’autres organes (écoles,
 orientation professionnelle, etc.).
 2
 
@@ -466,6 +470,10 @@ depuis le 1er mars 2005
 13)
 Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er
 mars 2005
+14)
+Nouvelle teneur selon le ch. XXlll de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
 2)
 
 8
