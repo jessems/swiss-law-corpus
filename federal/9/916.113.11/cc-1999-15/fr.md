@@ -4,8 +4,8 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Ordonnance du 7 décembre 1998 concernant la mise en valeur ainsi que l'importation et l'exportation de pommes de terre (Ordonnance sur les pommes de terre)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant la mise en valeur ainsi que l’importation
 et l’exportation de pommes de terre
 (Ordonnance sur les pommes de terre)
-du 7 décembre 1998 (Etat le 7 décembre 2004)
+du 7 décembre 1998 (Etat le 2 août 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 21, al. 2 et 4, 24, al. 1, 177, al. 1, et 180, al. 3, de la loi du 29 avril 1998
@@ -80,9 +80,10 @@ Demandes
 
 1 Les demandes envoyées par fax sont licites, à condition que l’original ou le support
 
-électronique autorisé par l’autorité compétente parvienne à cette dernière le jour ouvrable suivant (le cachet de la poste fait foi, ou, en cas de remise personnelle, la date
-de réception). Pour déterminer si le fax ou l’E-Mail a été remis à temps, la date et
-l’heure de la transmission imprimées sur le fax ou la date et l’heure de réception
+électronique autorisé par l’autorité compétente parvienne à cette dernière le jour
+ouvrable suivant (le cachet de la poste fait foi, ou, en cas de remise personnelle, la
+date de réception). Pour déterminer si le fax ou l’E-Mail a été remis à temps, la date
+et l’heure de la transmission imprimées sur le fax ou la date et l’heure de réception
 figurant sur l’E-Mail font foi.
 2 Si la demande est incomplète ou erronée, l’autorité compétente accorde au requé-
 
@@ -403,7 +404,7 @@ pommes de terre destinées à la transformation.
 chandises comme suit:
 a.
 
-produits semi-finis destinés à la fabrication de produits des positions tarifaires 2103.9000 et 2104.1000;
+produits semi-finis destinés à la fabrication de produits des positions tarifaires11 2103.9000 et 2104.1000;
 
 b.
 
@@ -411,16 +412,18 @@ produits semi-finis, autres;
 
 c.
 
-produits finis.11
+produits finis.12
 
 4 L’attribution des numéros du tarif douanier aux catégories de marchandises est
 
 réglementée dans l’annexe.
 
 11
+12
 
 6
 
+RS 632.10 annexe.
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4907).
 
@@ -522,8 +525,8 @@ buées par adjudication.
 2 Concernant les produits semi-finis visés à l’art. 18, al. 3, let. a, seules peuvent
 
 obtenir des parts de contingent tarifaire les personnes qui transforment ces produits
-dans leur propre entreprise.12
-Art. 2613
+dans leur propre entreprise.13
+Art. 2614
 
 Chapitre 4
 
@@ -535,15 +538,15 @@ Exécution
 
 L’office est chargé de l’exécution de la présente ordonnance, dans la mesure où
 celle-ci n’en dispose pas autrement.
-Art. 2814
+Art. 2815
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
-12
 13
 14
+15
 
 8
 
@@ -556,10 +559,10 @@ Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 
 
 Pommes de terre
 
-Annexe
+Annexe16
 (art. 18, al. 4)
 Numéro du tarif
-douanier15
+douanier
 
 Désignation de la marchandise
 
@@ -604,7 +607,7 @@ Produits finis
 2004.9028, 9051
 2005.2021, 2022
 
-15
+16
 
 Produits de pommes de terre, préparés ou conservés au vinaigre,
 importés dans les limites du contingent tarifaire no 14
@@ -619,7 +622,8 @@ frites dans la graisse ou l’huile et les produits extrudés, non congelés,
 importés dans les limites du contingent tarifaire no 14
 (autres que les produits confits au sucre)
 
-RS 632.10 annexe
+Mise à jour selon le ch. II 13 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 2995).
 
 9
 
@@ -645,6 +649,6 @@ non congelés, contenant des pommes de terre importées dans les limites
 du contingent tarifaire no 14 (autres que les légumes homogénéisés
 du numéro 2005.1000 et que les produits confits au sucre)
 
-2005.9021, 9051
+2005.9921, 9951
 
 10

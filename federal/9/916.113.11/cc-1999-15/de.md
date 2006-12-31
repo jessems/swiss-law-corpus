@@ -4,8 +4,8 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Verordnung vom 7. Dezember 1998 über die Verwertung sowie die Ein- und Ausfuhr von Kartoffeln (Kartoffelverordnung)"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ von Kartoffeln
 916.113.11
 
 (Kartoffelverordnung)
-vom 7. Dezember 1998 (Stand am 7. Dezember 2004)
+vom 7. Dezember 1998 (Stand am 2. August 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absätze 2 und 4, 24 Absatz 1, 177 Absatz 1 und 180
-Absatz 3 des Landwirtschaftsgesetzes1,
+Absatz 3 des Landwirtschaftsgesetzes vom 29. April 19981,
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -71,9 +71,10 @@ Gesuche
 
 1 Per Telefax übermittelte Gesuche sind zulässig, sofern das Original oder der von
 
-der zuständigen Behörde bewilligte Datenträger am darauffolgenden Werktag (massgebend ist der Poststempel oder der Eingangsvermerk bei persönlicher Übergabe)
-nachgereicht wird. Massgebend für die Rechtzeitigkeit der Telefax- oder der E-MailGesuche ist der Aufdruck der Übermittlungszeit auf dem Fax bzw. die Eingangszeit
-des E-Mails.
+der zuständigen Behörde bewilligte Datenträger am darauf folgenden Werktag
+(massgebend ist der Poststempel oder der Eingangsvermerk bei persönlicher Übergabe) nachgereicht wird. Massgebend für die Rechtzeitigkeit der Telefax- oder der
+E-Mail-Gesuche ist der Aufdruck der Übermittlungszeit auf dem Fax bzw. die
+Eingangszeit des E-Mails.
 2 Ist ein Gesuch unvollständig oder nicht korrekt ausgefüllt, so räumt die zuständige
 
 Behörde eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
@@ -362,7 +363,7 @@ Veredlungskartoffeln.
 geteilt:
 a.
 
-Halbfabrikate zur Herstellung von Produkten der Tarifnummern 2103.9000
+Halbfabrikate zur Herstellung von Produkten der Tarifnummern10 2103.9000
 und 2104.1000;
 
 b.
@@ -371,7 +372,7 @@ Halbfabrikate, andere;
 
 c.
 
-Fertigprodukte.10
+Fertigprodukte.11
 
 4 Die Zuordnung der Zolltarifnummern zu den einzelnen Warenkategorien ist im
 
@@ -397,9 +398,11 @@ Kartoffeln und Kartoffelprodukte bei ungenügender Versorgung des inländischen
 Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.
 
 10
+11
 
 6
 
+SR 632.10 Anhang
 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4907).
 
@@ -478,8 +481,8 @@ Landwirtschaft
 
 2 Für Halbfabrikate nach Artikel 18 Absatz 3 Buchstabe a sind nur Personen zoll-
 
-kontingentanteilsberechtigt, welche diese Produkte im eigenen Betrieb weiterverarbeiten.11
-Art. 2612
+kontingentanteilsberechtigt, welche diese Produkte im eigenen Betrieb weiterverarbeiten.12
+Art. 2613
 
 4. Kapitel: Schlussbestimmungen
 Art. 27
@@ -488,16 +491,16 @@ Vollzug
 
 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
 betraut sind.
-Art. 2813
+Art. 2814
 Art. 29
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-11
 12
 13
+14
 
 8
 
@@ -511,10 +514,10 @@ Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 Kartoffelverordnung
 
 916.113.11
-Anhang
+Anhang15
 (Art. 18 Abs. 4)
 
-Tarifnummer14
+Tarifnummer
 
 Warenbezeichnung
 
@@ -545,7 +548,7 @@ Fertigprodukte
 2005.2021, 2022
 2005.2092, 2093
 
-14
+15
 
 Kartoffeln, auch in Wasser oder Dampf gekocht, gefroren, innerhalb des
 Zollkontingents Nr. 14 eingeführt
@@ -574,7 +577,8 @@ in Form von Mehl, Griess oder Flocken und Kartoffeln, in dünnen
 Scheiben oder feinen Stäbchen, in Fett oder Öl gebacken, extrudierte
 Erzeugnisse sowie mit Zucker haltbar gemacht)
 
-SR 632.10 Anhang
+Bereinigt gemäss Anhang 4 Ziff. II 13 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2995).
 
 9
 
@@ -586,7 +590,7 @@ Tarifnummer
 
 Warenbezeichnung
 
-2005.9021, 9051
+2005. 9921, 9951
 
 Mischungen von Gemüsen, ohne Essig zubereitet oder haltbar gemacht,
 ungefroren, Kartoffeln enthaltend, innerhalb des Zollkontingents Nr. 14
