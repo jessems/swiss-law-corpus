@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "471.1"
 title: "Loi concernant les rapports entre les Eglises et I’Etat"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/50069/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9462"
 format: "pdf"
 ---
@@ -31,7 +31,6 @@ dotées de la personnalité juridique.
 
 Le Parlement peut reconnaître comme telles d'autres Eglises
 importantes et durables.
-
 Autres
 collectivités
 religieuses
@@ -66,7 +65,6 @@ Dans les limites de leur autonomie, les Eglises reconnues peuvent
 Dans les mêmes limites, elles peuvent également conclure des
 conventions de droit public. Sont réservés les articles 35 et 36 de la
 présente loi.
-
 Approbation et
 entrée en
 vigueur des
@@ -133,8 +131,7 @@ Art. 9 Les Constitutions ecclésiastiques déterminent les conditions
 d'appartenance aux Eglises reconnues.
 
 Sortie et nonappartenance
-4)
-a) Procédure
+a) Procédure4)
 
 Art. 10 1 Tout membre peut, s'il est âgé de seize ans révolus et capable
 de discernement, sortir d'une Eglise reconnue ou déclarer sa non
@@ -149,12 +146,12 @@ l'appartenance des enfants et adolescents de moins de seize ans.
 
 Sous réserve de l'alinéa 2, nul n'est autorisé à faire une déclaration de
 sortie ou de non-appartenance au nom d'autrui.
-
 4
 
 L'autorité exécutive de l'Eglise reconnue ou de la paroisse remet à
 l'intéressé, de même qu'au contrôle des habitants de la commune de
 domicile, une attestation de sortie.5)
+
 b) Effet
 
 Art. 10a5) 1 La sortie de l'Eglise reconnue prend effet dès le jour où est
@@ -272,19 +269,20 @@ n'excédant pas la moyenne pondérée des taux respectifs pratiqués par
 les paroisses pour les personnes physiques et par les Eglises reconnues
 pour les personnes physiques; le taux est annuellement fixé d'entente
 entre les Eglises reconnues et ratifié par leurs organes délibératifs.
-
 3
 
 Faute d'accord entre les Eglises reconnues, le Gouvernement fixe le
 taux d'imposition des personnes morales.
-
 Répartition
 interconfessionnelle
 
-Art. 19 1 Lorsque les conjoints appartiennent à des Eglises reconnues
-différentes ou lorsque l'un d'eux seulement est membre d'une de ces
-Eglises, la part d'impôts ecclésiastiques de l'Eglise reconnue ou de la
-paroisse se calcule sur la moitié de l'impôt de l'Etat.
+1
+Art. 19
+Lorsque les conjoints ou les partenaires enregistrés
+appartiennent à des Eglises reconnues différentes ou lorsque l'un d'eux
+seulement est membre d'une de ces Eglises, la part d'impôts
+ecclésiastiques de l'Eglise reconnue ou de la paroisse se calcule sur la
+moitié de l'impôt de l'Etat.8)
 2
 
 La part d'une Eglise reconnue aux impôts ecclésiastiques perçus
@@ -380,7 +378,6 @@ cloches, tours, églises, maisons paroissiales, etc.
 
 Le juge administratif statue sur les litiges relatifs aux conventions
 visées à l'alinéa 2.
-
 4
 
 Les prestations dues à une paroisse par des communes, en vertu des
@@ -408,7 +405,6 @@ contributions des paroisses qui lui sont affiliées.
 
 Les contributions des diverses paroisses sont fixées d'après des
 critères de calcul uniformes.
-
 3
 
 L'organe supérieur de l'Eglise reconnue est compétent pour décider la
@@ -425,11 +421,10 @@ bénéfices curiaux et autres fondations semblables sont exonérés de
 l'impôt cantonal et communal conformément aux dispositions de la
 législation fiscale cantonale.
 CHAPITRE lll : Subsides
-Art. 264) 1 L'Etat verse un subside annuel aux Eglises reconnues.
-
 Subsides
 annuels
 
+Art. 264) 1 L'Etat verse un subside annuel aux Eglises reconnues.
 2
 
 Le montant du subside annuel se calcule sur la base du nombre des
@@ -442,7 +437,6 @@ souverainement, par voie d'arrêté, au préalable et tous les quatre ans, le
 taux des subsides annuels, le nombre maximum de postes admis et la
 charge brute maximale admise par poste, adaptée en fonction du
 renchérissement et des annuités.
-
 4
 
 Le taux du subside annuel se situe entre 45 % et 55 % de la masse
@@ -457,10 +451,7 @@ financière de l'Etat.
 Le subside annuel est octroyé par le Gouvernement dans les limites
 des disponibilités budgétaires, sous forme de quatre acomptes
 trimestriels. Un décompte annuel est établi.
-
-4)
-
-Autres subsides
+Autres subsides4)
 
 Art. 274) En dehors des subsides annuels, l'Etat et les communes
 peuvent verser les contributions financières suivantes aux Eglises
@@ -489,11 +480,11 @@ tâches supraparoissiales.
 
 Elles peuvent prélever en particulier des contributions financières
 auprès des paroisses.
-
 3
 
 Le montant de ces contributions est fixé en fonction des besoins à
 satisfaire et de la capacité financière des paroisses.
+
 CHAPITRE V : Administration patrimoniale
 
 Autonomie
@@ -557,7 +548,6 @@ voisins d'autre part, après consultation des paroisses intéressées.
 A défaut d'accord, la législation jurassienne ne s'applique qu'à la partie
 du territoire des paroisses située dans le canton du Jura.
 TITRE QUATRIEME : Voies de droit
-
 Compétences
 juridictionnelles
 
@@ -637,9 +627,13 @@ Le secrétaire général : Joseph Boinay
 2)
 3)
 4)
+
 5)
+
 6)
+
 7)
+8)
 
 Nouvelle teneur (modifications formelles) du 6 décembre 1978
 RSJU 641.11
@@ -651,5 +645,8 @@ Introduit par le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1er ja
 Abrogé(s) par le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1er janvier
 2003
 RSJU 190.614.1
+Nouvelle teneur selon le ch. XXlV de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
 
 12
