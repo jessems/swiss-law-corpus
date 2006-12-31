@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.000"
 title: "Gesetz über die Mittelschulen im Kanton Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/47430/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8908"
 format: "pdf"
 ---
@@ -26,17 +26,17 @@ Zweck
 
 2 Er unterstützt ferner die Ausbildung in den privaten Mittelschulen im Kanton Graubünden durch besondere Beiträge.
 
-Art.
-
 1bis 3
+
+Art.
 
 Gleichstellung der Geschlechter
 
 Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz beziehen sich auf beide Geschlechter, soweit sich
 aus dem Sinn des Gesetzes nicht etwas anderes ergibt.
-Art.
-
 2 4
+
+Art.
 
 Aufsicht und Koordination
 
@@ -44,7 +44,7 @@ Aufsicht und Koordination
 
 1.
 
-5 die Aufsichtskommission im Mittelschulwesen,
+5 derAufsichtskommission im Mittelschulwesen,
 
 2.
 
@@ -57,21 +57,37 @@ der Regierung.
 2 Die Koordination zwischen den privaten Mittelschulen sowie zwischen diesen und der Kantonsschule obliegt dem
 
 Erziehungsdepartement, welches der Bündner Gymnasialrektorenkonferenz Aufgaben überträgt.
+2bis 6
+
+Art.
+
+Entzug der Unterrichtsberechtigung
+
+1 Das Departement kann die Unterrichtsberechtigung entziehen und den Entzug im Lehrdiplom vermerken, wenn die
+
+Eignung für die Lehrtätigkeit fehlt. Bei wesentlicher Änderung der Verhältnisse kann das Departement den Entzug
+widerrufen und der betroffenen Person ein Lehrdiplom ohne Vermerk ausstellen.
+2 Das Departement kann den Entzug und die Wiedereinräumung der Unterrichtsberechtigung den innerkantonalen
+
+schulischen Anstellungsbehörden bekannt geben und meldet diese der mit der Führung einer gesamtschweizerischen
+Liste über Lehrpersonen ohne Unterrichtsberechtigung betrauten Stelle.
+3 … 7
+
 Art.
 
 3
 
 Schularztdienst
 
-Der schulärztliche Dienst wird in allen Mittelschulen nach den Vorschriften des Bundes und des Kantons durchgeführt. 6
-Kontrolluntersuchungen sind obligatorisch.
+Der schulärztliche Dienst wird in allen Mittelschulen nach den Vorschrif
+ten des Bundes und des Kantons durchgeführt. 8 Kontrolluntersuchungen sind obligatorisch.
 II.
 
 Die Bündner Kantonsschule
 
 Art.
 
-4 7
+4 9
 
 Zweck
 
@@ -92,14 +108,15 @@ können.
 Art.
 1
 
+5
+
 Organisation
 
-8 Die Kantonsschule umfasst:
+10 Die Kantonsschule umfasst:
 
-1. 9
+1. 11
 
 Folgende Mittelschulabteilungen:
-a)
 
 das Gymnasium;
 
@@ -109,21 +126,21 @@ die Handelsmittelschule und die Verkehrsabteilung;
 
 c)
 
-die Diplommittelschule 10 .
+die Diplommittelschule 12 .
 
-… 11
+… 13
 
 2.
 2
 
-5
+a)
 
-12 Über die Führung der Verkehrsabteilung an der Handelsmittelschule und der Diplommittelschule entscheidet der
+14 Über die Führung der Verkehrsabteilung an der Handelsmittelschule und der Diplommittelschule entscheidet der
 
 Grosse Rat.
 Art.
 
-6 13
+6 15
 
 Ziel des Gymnasiums
 
@@ -139,21 +156,22 @@ Art.
 
 Ziel der Handelsmittelschule und der Verkehrsabteilung
 
-14 Die Handelsmittelschule bereitet die Schüler auf den kaufmännischen Beruf und den Verwaltungsdienst vor und
+16 Die Handelsmittelschule bereitet die Schüler auf den kaufmännischen Beruf und den Verwaltungsdienst vor und
 
 vermittelt ihnen ausser den grundlegenden Fachkenntnissen eine angemessene Allgemeinbildung. Sie schliesst mit dem
-Diplom 15 ab.
-16 Die Verkehrsabteilung bereitet auf eine Berufslaufbahn in Verkehrs- und Verwaltungsbetrieben vor. Die Ausbildung
-schliesst mit einem Diplom ab.
+Diplom 17 ab.
 2
 
+18 Die Verkehrsabteilung bereitet auf eine Berufslaufbahn in Verkehrs- und Verwaltungsbetrieben vor. Die Ausbildung
+
+schliesst mit einem Diplom ab.
 Art.
 
-7bis 17
+7bis 19
 
 Ziel der Diplommittelschule
 
-1 Die Diplommittelschule 18 vermittelt eine gute Allgemeinbildung als Vorbereitung auf die anschliessende
+1 Die Diplommittelschule 20 vermittelt eine gute Allgemeinbildung als Vorbereitung auf die anschliessende
 
 Berufsausbildung im Bereich sozialer und erzieherischer Tätigkeit sowie im Bereich medizinischer Hilfsberufe. Die
 Ausbildung schliesst mit einem Diplom ab.
@@ -161,11 +179,11 @@ Ausbildung schliesst mit einem Diplom ab.
 
 Art.
 
-8 19
+8 21
 
 Art.
 
-9 20
+9 22
 
 Art.
 
@@ -174,20 +192,20 @@ Art.
 Schulgeld
 
 Die Schüler entrichten ein Schulgeld, dessen Höhe die Regierung festsetzt. Es kann abgestuft werden. Bedürftigen
-Schülern kann das Schulgeld erlassen werden. 21
+Schülern kann das Schulgeld erlassen werden. 23
 Art.
 
-11 22
+11 24
 
 Konvikt
 
 Der Kanton unterhält oder unterstützt ein oder mehrere Kosthäuser (Konvikte), in welchen Kantonsschüler in häuslicher
-Gemeinschaft Kost und Unterkunft zu angemessenen Preisen erhalten. 23
+Gemeinschaft Kost und Unterkunft zu angemessenen Preisen erhalten. 25
 Art.
 III.
 Art.
 
-12 24
+12 26
 Die privaten Mittelschulen
 13
 
@@ -195,32 +213,33 @@ Begriff
 
 Private Mittelschulen im Sinne dieses Gesetzes sind alle nicht vom Kanton geführten Mittelschulen.
 Art.
+1
 
 14
 
 Anerkennung von Ausweisen
 
-25 Die Regierung kann Maturitäts-, Handelsdiplom- und Diplommittelschulausweise privater Mittelschulen im Kanton
+27 Die Regierung kann Maturitäts-, Handelsdiplom- und Diplommittelschulausweise privater Mittelschulen im Kanton
+
 Graubünden anerkennen, wenn eine ausgewogene regionale Verteilung der Mittelschulen und deren Bestand
 gewährleistet sind, die Schule Gewähr für gute Erziehung und Ausbildung bietet und die Aufnahme- und
 Promotionsbedingungen sowie die Lehrpläne den Bestimmungen für die Kantonsschule entsprechen. Lehrpläne und
 Prüfungsordnungen bedürfen der Genehmigung der Regierung.
-1
-
 2
 
-26 Die Abschlussprüfungen finden an den privaten Mittelschulen statt. Das Erziehungsdepartement ordnet kantonale
+28 Die Abschlussprüfungen finden an den privaten Mittelschulen statt. Das Erziehungsdepartement ordnet kantonale
 
 Experten zu den Prüfungen ab.
+
 3 Die vom Kanton anerkannten Ausweise werden vom Vorsteher des Erziehungsdepartementes mitunterzeichnet.
 4
 
-27 Die Regierung kann den zuständigen Instanzen beantragen, kantonal anerkannten Ausweisen die Anerkennung zu
+29 Die Regierung kann den zuständigen Instanzen beantragen, kantonal anerkannten Ausweisen die Anerkennung zu
 
 verleihen.
 Art.
 
-15 28
+15 30
 
 Beiträge
 a) Grundsatz
@@ -230,7 +249,7 @@ anerkannt sind oder für die das Anerkennungsverfahren eingeleitet wurde, durch 
 solche Schulen.
 Art.
 
-16 29
+16 31
 
 b) Voraussetzungen
 
@@ -249,7 +268,7 @@ Art.
 
 c) Bemessung
 
-30 Der Beitrag an die einzelne private Mittelschule wird jährlich je Schüler im Sinne von Artikel 16 ausgerichtet. Er
+32 Der Beitrag an die einzelne private Mittelschule wird jährlich je Schüler im Sinne von Artikel 16 ausgerichtet. Er
 
 entspricht in seiner Höhe den Nettokosten, welche dem Kanton für einen Schüler der Bündner Kantonsschule entstehen.
 Bei der Kostenberechnung werden Aufwendungen für den Neubau, den umfassenden Umbau und die Erweiterung von
@@ -260,7 +279,7 @@ Kosten erfolgt jährlich.
 jedoch Absatz 1.
 Art.
 
-17bis 31
+17bis 33
 
 Beiträge an Maturitätsschulen für Erwachsene
 
@@ -269,7 +288,7 @@ anerkannte Maturitätsschulen für Erwachsene gewähren. Die Beiträge werden im
 bereitgestellten Mittel gewährt.
 Art.
 
-17ter 32
+17ter 34
 
 Beiträge an Mittelschulen im Kanton Tessin
 
@@ -289,11 +308,11 @@ kann der Grosse Rat in diesen Talschaften die Beitragsleistungen an private Mitt
 
 IV.
 
-Rechtsweg 33
+Rechtsweg 35
 
 Art.
 
-18bis 34
+18bis 36
 
 Rechtsweg
 
@@ -311,14 +330,14 @@ c)
 
 Entscheide betreffend Nichtbestehen der Abschlussprüfung an Bündner Mittelschulen.
 
-2 Die Beschwerdefrist beträgt 14 Tage.
-3 Der Entscheid des Departementes ist endgültig.
+2
 
-Vollzug und In-Kraft-Treten 35
+37 Die Beschwerdefrist beträgt zehn Tage. Der Entscheid des Departementes ist endgültig.
 
 V.
 Art.
 
+Vollzug und In-Kraft-Treten 38
 19
 
 Vollzug
@@ -326,7 +345,7 @@ Vollzug
 Die Regierung regelt den Vollzug dieses Gesetzes.
 Art.
 
-20 36
+20 39
 
 Inkrafttreten
 
@@ -340,7 +359,8 @@ B vom 26. März 1962, 7; GRP 1962, 114
 
 2
 
-Fassung gemäss Art. 23 des Gesetzes über die Pädagogische Fachhochschule (PFHG); BR 427.200
+Fassung gemäss Art. 23 des Gesetzes über die Pädagogische Fachhochschule (PFHG); AGS 2000; 4631; in Kraft
+getreten am 1. September 2005, AGS 2005, KA 2724
 
 3
 
@@ -356,103 +376,109 @@ Fassung gemäss Art. 59a des kantonalen Schulgesetzes; BR 421.000
 
 6
 
-Vgl. dazu RV über den schulärztlichen Dienst, BR 421.800
+Einfügung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 25. April 2006; AGS 2006, KA 2006_1797; am 1. Januar 2007 in Kraft
+getreten.
 
 7
 
-Fassung gemäss Art. 58 kantonales Berufsbildungsgesetz, BR 430.000
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten.
 
 8
 
-Fassung gemäss Volksbeschluss vom 28. September 1986; B vom 17. Februar 1986, 50; GRP 1986/87, 61
+Vgl. dazu RV über den schulärztlichen Dienst, BR 421.800
 
 9
 
-Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
+Fassung gemäss Art. 58 kantonales Berufsbildungsgesetz, AGS 1995, 3366
 
 10
 
-Nunmehr Fachmittelschule
+Fassung gemäss Volksbeschluss vom 28. September 1986; B vom 17. Februar 1986, 50; GRP 1986/87, 61
 
 11
 
-Aufgehoben gemäss Art. 23 des Gesetzes über die Pädagogische Fachhochschule (PFHG); BR 427.200
+Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
 
 12
 
-Einfügung gemäss Art. 58 Kantonales Berufsbildungsgesetz; BR 430.000
+Nunmehr Fachmittelschule
 
 13
 
-Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
+Aufgehoben gemäss Art. 23 des Gesetzes über die Pädagogische Fachhochschule (PFHG); AGS 2000; 4631; in Kraft
+getreten am 1. September 2005, AGS 2005, KA 2724
 
 14
 
-Fassung gemäss Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
+Einfügung gemäss Art. 58 Kantonales Berufsbildungsgesetz; AGS 1995, 3366
 
 15
 
-Nunmehr Fachmittelschulausweis
+Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
 
 16
 
-Einfügung gemäss Art. 58 Kantonales Berufsbildungsgesetz; BR 430.000
+Fassung gemäss Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
 
 17
 
-Einfügung gemäss Art. 58 Kantonales Berufsbildungsgesetz; BR 430.000
+Nunmehr Fachmittelschulausweis
 
 18
 
-Nunmehr Fachmittelschule
+Einfügung gemäss Art. 58 Kantonales Berufsbildungsgesetz; AGS 1995, 3366
 
 19
 
-Aufgehoben gemäss Art. 23 des Gesetzes über die Pädagogische Fachhochschule (PFHG); BR 427.200
+Einfügung gemäss Art. 58 Kantonales Berufsbildungsgesetz; AGS 1995, 3366
 
 20
 
-Aufgehoben gemäss Art. 59a des kantonalen Schulgesetzes; BR 421.000
+Nunmehr Fachmittelschule
 
 21
 
-Siehe RV über Schulgeld und Gebühren der Kantonsschule, BR 425.120
+Aufgehoben gemäss Art. 23 des Gesetzes über die Pädagogische Fachhochschule (PFHG); AGS 2000; 4631; in Kraft
+getreten am 1. September 2005, AGS 2005, KA 2724
 
 22
 
-Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
+Aufgehoben gemäss Art. 59a des kantonalen Schulgesetzes; BR 421.000
 
 23
 
-Vgl. dazu RV über die Wohnheime der kantonalen Schulen, BR 420.200
+Siehe RV über Schulgeld und Gebühren der Kantonsschule, BR 425.120
 
 24
 
-Aufgehoben durch Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
+Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
 
 25
 
-Fassung gemäss Art. 23 des Gesetzes über die Pädagogische Fachhochschule (PFHG); BR 427.200
+Vgl. dazu RV über die Wohnheime der kantonalen Schulen, BR 420.200
 
 26
 
-Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
+Aufgehoben durch Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
 
 27
 
-Fassung gemäss Art. 58 Kantonales Berufsbildungsgesetz; BR 430.000
+Fassung gemäss Art. 23 des Gesetzes über die Pädagogische Fachhochschule (PFHG); AGS 2000; 4631; in Kraft
+getreten am 1. September 2005, AGS 2005, KA 2724
 
 28
 
-Fassung gemäss Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
+Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
 
 29
 
-Fassung gemäss Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
+Fassung gemäss Art. 58 Kantonales Berufsbildungsgesetz; AGS 1995, 3366
 
 30
 
-Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
+Fassung gemäss Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
 
 31
 
@@ -462,6 +488,19 @@ Fassung gemäss Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
 
 Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
 
-36
+33
+
+Fassung gemäss Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
+
+34
+
+Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
+
+37
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten.
+
+39
 
 Die Teilrevision vom 28. September 1986 tritt auf das Schuljahr 1987/88 in Kraft
