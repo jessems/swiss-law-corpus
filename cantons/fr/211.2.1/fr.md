@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.1"
 title: "Zivilstandsgesetz"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/18646/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4354"
 format: "pdf"
 ---
@@ -141,15 +141,17 @@ Les officiers et officières de l’état civil désignés à cet effet assument
 gestion administrative de l’office de l’arrondissement pour lequel ils ont
 été nommés.
 Art. 12
-Salles des mariages
-1 Les mariages sont en principe célébrés dans la salle des mariages de
-l’office d’état civil concerné.
-2 Les mariages peuvent aussi être célébrés dans d’autres salles des
-mariages qui, sur la proposition d’une commune, ont été préalablement
-agréées par le Service. Le coût de telles salles reste à la charge de leur
-propriétaire, lequel peut percevoir des débours auprès des fiancés.
-3 Les mariages peuvent être célébrés ailleurs que dans une salle des
-mariages, aux conditions fixées par le règlement d'exécution.
+Salles des mariages et des partenariats enregistrés
+1 Les mariages et les enregistrements des partenariats ont en principe lieu
+dans la salle de l’office d’état civil choisi.
+2 Les mariages et les enregistrements des partenariats peuvent aussi avoir
+lieu dans d’autres salles officielles qui, sur la proposition d’une commune,
+ont été préalablement agréées par le Service. Le coût de telles salles reste à
+la charge de leur propriétaire, lequel peut percevoir des débours auprès des
+futurs mariés ou partenaires enregistrés.
+3 Les mariages et les enregistrements des partenariats peuvent avoir lieu
+ailleurs que dans une salle officielle, aux conditions fixées par le règlement
+d’exécution.
 CHAPITRE 3
 Personnel
 1. En général
@@ -163,16 +165,17 @@ Champ d’application
 L’officier ou l’officière cantonal-e de l’état civil et les personnes
 employées dans les offices de l’état civil peuvent faire l’objet des mesures
 disciplinaires prévues par le droit fédéral.
-Art. 15
-Compétences
-1 La Direction est compétente pour prononcer le blâme et l’amende.
-2 Le Conseil d’Etat est compétent pour prononcer la révocation.
+
 4
 
 Etat civil – L
 
 211.2.1
 
+Art. 15
+Compétences
+1 La Direction est compétente pour prononcer le blâme et l’amende.
+2 Le Conseil d’Etat est compétent pour prononcer la révocation.
 Art. 16
 
 Enquête
@@ -181,6 +184,7 @@ a) Principe et compétence
 ouverte au plus tard dans les six mois dès la découverte du manquement
 reproché.
 2 L’enquête est ouverte et instruite par la Direction.
+
 Art. 17
 b) Ouverture de l’enquête
 L’ouverture de l’enquête disciplinaire fait l’objet d’une communication
@@ -210,24 +214,26 @@ indiquant le lieu où elle peut consulter le dossier.
 a) si un intérêt public ou privé prépondérant requiert qu’un document soit
 tenu secret à l’égard de la personne concernée ;
 b) si l’intérêt d’une autre enquête l’exige.
-4 Une pièce dont la consultation a été refusée à la personne concernée ne
-peut être utilisée à son détriment que si l’autorité lui en a communiqué le
-contenu essentiel et lui a donné l’occasion de se déterminer à son sujet.
-
 5
 
 Etat civil – L
 
 211.2.1
 
+4 Une pièce dont la consultation a été refusée à la personne concernée ne
+
+peut être utilisée à son détriment que si l’autorité lui en a communiqué le
+contenu essentiel et lui a donné l’occasion de se déterminer à son sujet.
 Art. 20
 b) Mémoire justificatif et complément d’enquête
-1 Dans les trente jours dès réception de l’avis de clôture d’enquête, la
+Dans les trente jours dès réception de l’avis de clôture d’enquête, la
 personne concernée peut adresser un mémoire justificatif à l’autorité
 disciplinaire ou demander un complément d’enquête.
 2 Si l’autorité disciplinaire décide de faire droit à la demande de
 complément d’enquête, la personne concernée jouit des mêmes droits que
 lors de l’instruction et de la clôture d’enquête.
+1
+
 Art. 21
 Prononcé disciplinaire
 Le prononcé disciplinaire est notifié par écrit, avec indication des motifs.
@@ -251,22 +257,23 @@ qui fait l’objet d’un prononcé de mesures disciplinaires.
 les frais peuvent être mis à la charge de la personne qui, par sa faute ou sa
 légèreté, a provoqué l’ouverture de l’enquête ou a rendu celle-ci plus
 difficile.
+
 Art. 24
 b) Contenu
 Constituent des frais, au sens de l’article 23, les dépenses occasionnées
 spécialement par l’enquête, notamment les honoraires de tiers, les frais de
 traduction et de publication, ainsi que les indemnités de déplacement et de
 subsistance.
-Art. 25
-Indemnité de partie
-1 Lorsque l’instruction ne révèle aucun manquement aux devoirs de service
-et que la personne concernée n’a pas donné lieu à l’enquête par sa faute ou
 6
 
 Etat civil – L
 
 211.2.1
 
+Art. 25
+Indemnité de partie
+1 Lorsque l’instruction ne révèle aucun manquement aux devoirs de service
+et que la personne concernée n’a pas donné lieu à l’enquête par sa faute ou
 sa légèreté, celle-ci a droit à une indemnité pour les frais nécessaires
 qu’elle a engagés pour la défense de ses intérêts.
 2 Une indemnité complémentaire est allouée à la personne concernée
@@ -286,8 +293,8 @@ Le Conseil d’Etat peut prescrire la tenue d’autres répertoires que ceux qui
 sont prévus par le droit fédéral.
 Art. 28
 Moments pour la célébration des mariages
-1 Le Conseil d’Etat fixe les moments durant lesquels les mariages peuvent
-être célébrés.
+1 Le Conseil d’Etat fixe les moments durant lesquels les mariages et les
+enregistrements des partenariats peuvent avoir lieu.
 2 Ce faisant, il tient équitablement compte des attentes de la population.
 Art. 29
 Cas avec élément d’extranéité
@@ -298,11 +305,6 @@ Enfant trouvé
 1 La personne qui trouve un enfant de filiation inconnue en informe la
 Direction.
 2 Cette autorité procède selon le prescrit du droit fédéral.
-Art. 31
-Inhumation, incinération ou transport de corps
-1 Le préfet est l’autorité compétente pour autoriser exceptionnellement
-l’inhumation, l’incinération ou le transport d’un corps avant la déclaration
-à l’état civil du décès ou de la découverte du corps.
 
 7
 
@@ -310,8 +312,12 @@ Etat civil – L
 
 211.2.1
 
+Art. 31
+Inhumation, incinération ou transport de corps
+1 Le préfet est l’autorité compétente pour autoriser exceptionnellement
+l’inhumation, l’incinération ou le transport d’un corps avant la déclaration
+à l’état civil du décès ou de la découverte du corps.
 2 Le ou la juge d’instruction a la même compétence dans le cadre des
-
 procédures pénales qu’il ou elle instruit.
 Art. 32
 Classement et dépôt des pièces justificatives
@@ -337,6 +343,13 @@ En général
 La procédure à suivre devant les autorités compétentes en matière d’état
 civil et leurs autorités de recours est régie par le code de procédure et de
 juridiction administrative.
+
+8
+
+211.2.1
+
+Etat civil – L
+
 Art. 36
 Voies de droit
 1 Les décisions des officiers et officières de l’état civil, celles de l’officier
@@ -344,16 +357,12 @@ ou de l’officière cantonal-e de l’état civil ainsi que celles du Service
 peuvent faire l’objet d’un recours auprès de la Direction.
 2 Les décisions rendues par la Direction peuvent faire l’objet d’un recours
 au Tribunal administratif.
-
-8
-
-Etat civil – L
-
-211.2.1
-
 Art. 37
+
 Collaboration avec d’autres autorités
+
 1 En sus des communications prévues par le droit fédéral, les officiers et
+
 officières de l’état civil communiquent :
 a) au Service et à l’autorité cantonale de police des étrangers 1), les faits
 d’état civil concernant les personnes étrangères ;
@@ -381,11 +390,6 @@ a) de l’action en inscription, en rectification ou en radiation de données
 litigieuses relatives à l’état civil (art. 42 CC) ;
 b) de l’action générale en constatation en matière d’état civil.
 2 Le code de procédure civile est applicable.
-3. Procédure pénale
-Art. 39
-Contraventions
-La poursuite et le jugement des contraventions prévues par le droit fédéral
-ont lieu conformément au code de procédure pénale.
 
 9
 
@@ -393,6 +397,11 @@ Etat civil – L
 
 211.2.1
 
+3. Procédure pénale
+Art. 39
+Contraventions
+La poursuite et le jugement des contraventions prévues par le droit fédéral
+ont lieu conformément au code de procédure pénale.
 Art. 40
 Dénonciation obligatoire
 1 Les officiers et officières de l’état civil annoncent à la Direction les
@@ -424,6 +433,13 @@ b) Loi sur le contrôle des habitants
 La loi du 23 mai 1986 sur le contrôle des habitants (RSF 114.21.1) est
 modifiée comme il suit :
 …
+
+10
+
+Etat civil – L
+
+211.2.1
+
 Art. 44
 Abrogation
 La loi du 27 février 1986 sur l’état civil (RSF 211.2.1) est abrogée.
@@ -431,12 +447,6 @@ Art. 45
 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 1) Date d’entrée en vigueur : 1er janvier 2004 (ACE 26.10.2004).
-
-10
-
-Etat civil – L
-
-211.2.1
 
 Approbation
 Cette loi a été approuvée par le Département fédéral de justice et police le
