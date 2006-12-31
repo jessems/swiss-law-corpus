@@ -4,18 +4,18 @@ sr: "211.432.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/881_881_881"
 title: "Verordnung vom 16. November 1994 über das eidgenössische Patent für Ingenieur-Geometerinnen und -Geometer"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/881_881_881/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-881_881_881-20050301-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/881_881_881/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-881_881_881-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
 über das eidgenössische Patent
-für Ingenieur-Geometerinnen und - Geometer
+für Ingenieur-Geometerinnen und -Geometer
 
 211.432.261
 
-vom 16. November 1994 (Stand am 1. März 2005)
+vom 16. November 1994 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 950 Absatz 2 des Zivilgesetzbuches1,
@@ -112,9 +112,9 @@ Prüfungsanforderungen und Bewertung
 1 Als Anforderungen der theoretischen Prüfung gelten in der Regel die Lehrinhalte
 
 und Anforderungen der ETH für vergleichbare Fächer. Die Eidgenössische Prüfungskommission für Ingenieur-Geometerinnen und -Geometer (Prüfungskommission) kann in einzelnen Fächern Stoffinhalte und Vertiefung festlegen.4
-2 Die Leistungen in den einzelnen Prüfungen werden nach der folgenden Skala be-
+2 Die Leistungen in den einzelnen Prüfungen werden nach der folgenden Skala
 
-wertet, wobei halbe Noten zulässig sind:
+bewertet, wobei halbe Noten zulässig sind:
 6 = sehr gut
 
 3 = ungenügend
@@ -139,13 +139,11 @@ Anerkennung von ETH-Prüfungen
 
 absolvierte Prüfungen gelten als theoretische Prüfungen nach den Artikeln 3 und 4
 im entsprechenden Fachgebiet.
-2 Die Prüfungskommission legt in einer Konkordanzliste fest, welche Prüfungsfächer
+2 Die
 
-der ETH und welche anderen an der ETH absolvierten Prüfungen den Fachgebieten
-1–12 nach Artikel 3 entsprechen und wie die ETH-Noten in die Notenskala nach
-Artikel 4 Absatz 2 umgerechnet werden. Sie kann für einzelne ETH-Wahlfächer eine
-mit einem Kolloquium verbundene Bewertung der Semesterleistungen ebenfalls als
-ETH-Prüfung anerkennen.
+Prüfungskommission legt in einer Konkordanzliste fest, welche Prüfungsfächer der ETH und welche anderen an der ETH absolvierten Prüfungen den Fachgebieten 1–12 nach Artikel 3 entsprechen und wie die ETH-Noten in die Notenskala
+nach Artikel 4 Absatz 2 umgerechnet werden. Sie kann für einzelne ETH-Wahlfächer eine mit einem Kolloquium verbundene Bewertung der Semesterleistungen
+ebenfalls als ETH-Prüfung anerkennen.
 
 4
 
@@ -173,10 +171,13 @@ Befreiung von theoretischen Prüfungen
 schule besitzt, kann von einzelnen theoretischen Prüfungen befreit werden, wenn
 Gewähr besteht, dass im entsprechenden Fachgebiet eine den Anforderungen entsprechende theoretische Vorbildung vorliegt, und wenn das erworbene Diplom dem
 entsprechenden ETH-Diplom gleichwertig ist.
-2 In Zusammenarbeit mit den ETH und den schweizerischen Fachhochschulen er-
+2 In
 
-lässt die Prüfungskommission Weisungen über die Bedingungen, zu denen die Inhaberinnen und Inhaber eines Fachhochschul-Diploms geodätischer Richtung von
+Zusammenarbeit mit den ETH und den schweizerischen Fachhochschulen
+erlässt die Prüfungskommission Weisungen über die Bedingungen, zu denen die
+Inhaberinnen und Inhaber eines Fachhochschul-Diploms geodätischer Richtung von
 Prüfungen in bestimmten Bereichen befreit werden können.
+
 3 Wer
 
 einen schweizerischen gymnasialen Maturitätsausweis besitzt, ist von der
@@ -195,13 +196,14 @@ Durchführung
 
 durch. Die Prüfungsreglemente der ETH gelten sinngemäss, soweit die nachfolgenden Bestimmungen nichts anderes vorschreiben.
 2 Die Prüfungskommission kann die theoretischen Prüfungen anderen Expertinnen
-
 oder Experten anvertrauen.
+
 Art. 8
 
 Ausschreibung
 
-Die theoretische Prüfung wird mit dem Anmeldetermin im Bundesblatt und in geeigneten Fachorganen ausgeschrieben.
+Die theoretische Prüfung wird mit dem Anmeldetermin im Bundesblatt und in
+geeigneten Fachorganen ausgeschrieben.
 Art. 9
 
 Anmeldung
@@ -209,7 +211,6 @@ Anmeldung
 1 Die Anmeldung hat schriftlich bei der Eidgenössischen Vermessungsdirektion zu
 
 erfolgen.
-2 Der Anmeldung sind beizulegen:
 
 5
 
@@ -218,9 +219,12 @@ Fassung gemäss Ziff. I der V vom 13. Aug. 1997 (AS 1997 1678).
 3
 
 211.432.261
-a.
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+2 Der Anmeldung sind beizulegen:
+
+a.
 
 die Ausweise aller absolvierten Vordiplom-, Schlussdiplom- oder anderen
 Prüfungen der ETH; oder
@@ -230,10 +234,7 @@ c.
 
 der Ausweis eines anderen Hochschulabschlusses; und
 
-d.7
-
-allenfalls der schweizerische gymnasiale Maturitätsausweis.
-
+d.7 allenfalls der schweizerische gymnasiale Maturitätsausweis.
 3 Wer nach Artikel 5 Absatz 3 nur einen Teil der an der ETH absolvierten Prüfungen
 
 anerkennen lassen will, muss dies bei der Anmeldung schriftlich beantragen.
@@ -241,14 +242,17 @@ Art. 10
 
 Zulassung
 
-Die Prüfungskommission verfügt über die Zulassung zur theoretischen Prüfung, anerkennt bzw. erlässt bereits absolvierte Prüfungen und bestimmt die noch abzulegenden Prüfungen.
+Die Prüfungskommission verfügt über die Zulassung zur theoretischen Prüfung,
+anerkennt bzw. erlässt bereits absolvierte Prüfungen und bestimmt die noch abzulegenden Prüfungen.
 Art. 11
 
 Ergebnis
 
-1 Die Examinatorinnen und Examinatoren, welche die Prüfungen abgenommen ha-
+1 Die
 
-ben, stellen das Prüfungsergebnis in den einzelnen Fächern zuhanden der Prüfungskommission fest.
+Examinatorinnen und Examinatoren, welche die Prüfungen abgenommen
+haben, stellen das Prüfungsergebnis in den einzelnen Fächern zuhanden der Prüfungskommission fest.
+
 2 Nach Vorliegen aller erforderlichen Noten eröffnet die Prüfungskommission den
 
 geprüften Personen das Ergebnis.
@@ -260,10 +264,9 @@ Wiederholung
 
 einzelne Fachgebiete einmal wiederholt werden.
 2 Die erlassenen Prüfungen gelten bei der Wiederholung wieder als erlassen.
-3 Die
+3 Die anerkannten ETH-Prüfungen werden bei der Wiederholung wieder berück-
 
-anerkannten ETH-Prüfungen werden bei der Wiederholung wieder berücksichtigt.
-
+sichtigt.
 4 Es sind diejenigen Fachgebiete zu wiederholen, welche mit weniger als 4,0 bewer-
 
 tet wurden.
@@ -271,15 +274,12 @@ Art. 138
 
 Prüfungsgebühr
 
-1 Es
+1 Es wird eine Prüfungsgebühr von 180 Franken pro Fachgebiet erhoben. Die gesam-
 
-wird eine Prüfungsgebühr von 180 Franken pro Fachgebiet erhoben. Die
-gesamte Prüfungsgebühr darf 1800 Franken nicht übersteigen.
-
+te Prüfungsgebühr darf 1800 Franken nicht übersteigen.
 2 Die Prüfungsgebühr muss innerhalb einer Frist von 30 Tagen ab Rechnungstellung
 
 bezahlt werden. Das Sekretariat der Prüfungskommission ist für das Inkasso zuständig.
-
 6
 7
 8
@@ -358,20 +358,24 @@ Anmeldung
 1 Die Anmeldung hat schriftlich bei der Eidgenössischen Vermessungsdirektion zu
 
 erfolgen.
-2 Der Anmeldung sind beizulegen:
 
-a.
 9
 
-der Lebenslauf, einschliesslich Angaben über die Berufspraxis; und
 Fassung gemäss Ziff. I der V vom 13. Aug. 1997 (AS 1997 1678).
 
 5
 
 211.432.261
-b.
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+2 Der Anmeldung sind beizulegen:
+
+a.
+
+der Lebenslauf, einschliesslich Angaben über die Berufspraxis; und
+
+b.
 
 der Nachweis über die theoretische Vorbildung.
 
@@ -406,19 +410,17 @@ vor oder während der Prüfung ist die Eidgenössische Vermessungsdirektion unve
 wichtiger Grund vorliegt und ob die Prüfung allenfalls fortgesetzt werden kann. Die
 Prüfungskommission entscheidet, wieweit Prüfungsergebnisse und die Prüfungsgebühr angerechnet werden.
 3 Bei unentschuldigter Abwesenheit oder grundlosem Abbruch gilt die Prüfung als
-
 nicht bestanden.
+
 Art. 22
 
 Ergebnis
 
-1 Die
+1 Die Mitglieder der Prüfungskommission und die Sachverständigen, die bei der
 
-Mitglieder der Prüfungskommission und die Sachverständigen, die bei der
 Patentprüfung mitgewirkt haben, stellen für jeden Themenkreis fest, ob die Prüfung
 bestanden oder nicht bestanden ist. Die Patentprüfung gilt als bestanden, wenn jeder
 der vier Themenkreise bestanden ist.
-
 2 Die Prüfungskommission eröffnet den geprüften Personen das Ergebnis schriftlich.
 
 Sie begründet ihren Entscheid schriftlich, wenn die Patentprüfung nicht bestanden
@@ -427,20 +429,21 @@ Art. 23
 
 Unlauterkeit
 
-Wurden die Zulassung zur Patentprüfung durch unrichtige oder unvollständige Angaben erwirkt oder bei der Patentprüfung unerlaubte Mittel verwendet, so kann die
-Prüfungskommission die Patentprüfung als nicht bestanden erklären.
-Art. 24
-
-Wiederholung
-
-1 Die Patentprüfung kann einmal wiederholt werden.
+Wurden die Zulassung zur Patentprüfung durch unrichtige oder unvollständige
+Angaben erwirkt oder bei der Patentprüfung unerlaubte Mittel verwendet, so kann
+die Prüfungskommission die Patentprüfung als nicht bestanden erklären.
 
 6
 
 Eidgenössisches Patent für Ingenieur-Geometer
 
+Art. 24
+
 211.432.261
 
+Wiederholung
+
+1 Die Patentprüfung kann einmal wiederholt werden.
 2 Die Wiederholung beschränkt sich auf die Themenkreise, welche nicht bestanden
 
 wurden.
@@ -475,26 +478,13 @@ Patentinhaber unter Androhung des Patententzuges.
 2 Bei Wiederholung und in schweren Fällen wird das Patent vom Departement ent-
 
 zogen.
-3 Der
+3 Der erstmalige Patententzug ist zu befristen. Die Wiedererteilung des Patentes
 
-erstmalige Patententzug ist zu befristen. Die Wiedererteilung des Patentes
 kann an den Nachweis der fachlichen Fähigkeiten durch die Patentinhaberin oder
 den Patentinhaber gebunden werden.
-
 4 Die oder der Betroffene und die zuständige Behörde sind vor der Anordnung von
 
 Massnahmen nach den Absätzen 1 und 2 anzuhören.
-
-6. Abschnitt: Prüfungsbehörden
-Art. 28
-
-Prüfungskommission
-
-1 Die
-
-Prüfungskommission besteht aus neun Mitgliedern. Als Mitglieder können
-ETH-Professorinnen und -Professoren oder patentierte Ingenieur-Geometerinnen
-und -Geometer bezeichnet werden.
 
 10
 
@@ -506,17 +496,25 @@ Fassung gemäss Ziff. I der V vom 16. Febr. 2005 (AS 2005 1095).
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-2 Die
+6. Abschnitt: Prüfungsbehörden
+Art. 28
 
-Kommission ist beschlussfähig, wenn fünf Mitglieder anwesend sind. Die
+Prüfungskommission
+
+1 Die Prüfungskommission besteht aus neun Mitgliedern. Als Mitglieder können
+
+ETH-Professorinnen und -Professoren oder patentierte Ingenieur-Geometerinnen
+und -Geometer bezeichnet werden.
+2 Die Kommission ist beschlussfähig, wenn fünf Mitglieder anwesend sind. Die
+
 Präsidentin oder der Präsident stimmen mit; bei Stimmengleichheit haben sie den
 Stichentscheid.
-
 3 Die Prüfungskommission lädt die Leiterin oder den Leiter der Eidgenössischen
 
 Vermessungsdirektion zu allen Sitzungen ein und gibt ihnen die Verhandlungsgegenstände bekannt.
-4 Die Entschädigung für die Mitglieder der Prüfungskommission und deren Sachverständigen richtet sich nach der Verordnung vom 1. Oktober 197311 über die Entschädigungen für Kommissionsmitglieder, Experten und Beauftragte.
+4 Die Entschädigung für die Mitglieder der Prüfungskommission und deren Sach-
 
+verständigen richtet sich nach der Verordnung vom 1. Oktober 197311 über die Entschädigungen für Kommissionsmitglieder, Experten und Beauftragte.
 Art. 29
 
 Aufsichtsbehörde
@@ -536,6 +534,10 @@ Sekretariat
 
 kommission.
 2 Sie führt Kontrolle über:
+
+11
+
+8
 
 a.
 
@@ -557,25 +559,15 @@ e.
 
 die entzogenen Patente.
 
-7. Abschnitt: Beschwerden
-Art. 31
-1 Gegen Verfügungen der Prüfungskommission kann innert 30 Tagen Beschwerde
-
-beim Departement eingereicht werden.
-2 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über
-
-die Bundesrechtspflege.
-
-11
-
-8
-
-[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b]. Siehe
-heute die Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
+[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
+Siehe heute die Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
 
 Eidgenössisches Patent für Ingenieur-Geometer
 
 211.432.261
+
+7.12 ...
+Art. 31
 
 8. Abschnitt: Schlussbestimmungen
 Art. 32
@@ -585,21 +577,21 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 12. Dezember 198312 über das eidgenössische Patent
+die Verordnung vom 12. Dezember 198313 über das eidgenössische Patent
 für Ingenieur-Geometer;
 
 b.
 
-die Verordnung des EJPD vom 22. Juni 198413 über die theoretischen Prüfungsfächer und den Prüfungsstoff der Patentprüfung für IngenieurGeometer.
+die Verordnung des EJPD vom 22. Juni 198414 über die theoretischen Prüfungsfächer und den Prüfungsstoff der Patentprüfung für IngenieurGeometer.
 
-Art. 3314
+Art. 3315
 
 Übergangsbestimmungen
 
-1 Die theoretische Vorbildung nach der Verordnung vom 12. Dezember 198315 über
+1 Die theoretische Vorbildung nach der Verordnung vom 12. Dezember 198316 über
 
 das eidgenössische Patent für Ingenieur-Geometer, die vor dem Inkrafttreten der
-Änderung vom 13. August 199716 dieser Verordnung abgeschlossen wurde, gilt
+Änderung vom 13. August 199717 dieser Verordnung abgeschlossen wurde, gilt
 während fünf Jahren ab Inkrafttreten dieser Änderung als Nachweis der theoretischen Vorbildung im Sinne von Artikel 2 Buchstabe b.
 2 Bei Änderungen der Konkordanzlisten nach Artikel 5 Absatz 2 infolge Studien-
 
@@ -614,11 +606,15 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
 12
+
 13
 14
 15
 16
+17
 
+Aufgehoben durch Ziff. II 20 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
 [AS 1984 4, 1988 1712]
 [AS 1984 818, 1990 1286]
 Fassung gemäss Ziff. I der V vom 13. Aug. 1997 (AS 1997 1678).
