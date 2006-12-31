@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.22"
 title: "Verordnung über die Meldung wegziehender Ausländer"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/129346/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23029"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 Ordonnance
 concernant la déclaration du départ des étrangers
 Le Conseil-exécutif du canton de Berne,
-vu l'article 25, 1 er alinéa, de la loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers
-[RS 142.20] ,
+vu l'article 25, 1er alinéa, de la loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers
+[RS 142.20],
 vu l'arrêté du Conseil fédéral du 20 janvier 1971 concernant la déclaration du départ des étrangers [RS
-142.212] et en application de l'article 69, 1 er alinéa, de la loi introductive au Code pénal suisse du 6
-octobre 1940 [RSB 311.1] ,
+142.212] et en application de l'article 69, 1er alinéa, de la loi introductive au Code pénal suisse du 6 octobre
+1940 [RSB 311.1],
 arrête:
 Article premier
 Obligation de l'employeur
@@ -46,16 +46,22 @@ Art. 4
 Obligation des communes
 Les communes ont l'obligation:
 a
-b
-c
-d
 
 de radier de leur registre des habitants, au fur et à mesure des départs, les étrangers qui quittent
 le territoire de la commune;
+
+b
+
 de déclarer les départs à l'Office de la population et des migrations [Teneur du 20. 12. 2000] dans
 les huit jours;
+
+c
+
 d'annoncer dans les huit jours le départ des étrangers qui, s'étant absentés passagèrement, ne
 sont pas de retour dans un délai de deux mois (art. 3 de la présente ordonnance);
+
+d
+
 de signaler à la dernière commune de domicile le départ des étrangers qui l'ont quittée sans
 qu'une déclaration de départ lui ait été faite.
 
@@ -65,8 +71,8 @@ Echange des avis entre la Police des étrangers et l'Office du travail
 
 travail toutes les communications se rapportant au départ des travailleurs étrangers, lorsque celles-ci lui
 sont nécessaires dans l'accomplissement de ses tâches. Inversement, l'Office du travail communiquera à
-l'Office de la population et des migrations [Teneur du 20. 12. 2000] tous les départs d'étrangers dont il peut
 
+l'Office de la population et des migrations [Teneur du 20. 12. 2000] tous les départs d'étrangers dont il peut
 avoir connaissance dans le cadre de son activité.
 2 L'obligation réciproque d'échanger les avis de départ est également valable pour les autorités de police
 
@@ -75,23 +81,28 @@ leurs rapports internes que ceux avec les autorités cantonales.
 Art. 6
 Dispositions pénales
 Les infractions à la présente ordonnance et aux dispositions qui en découlent seront punies en vertu de
-l'article 23, 3 e alinéa, de la loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers [RS
-142.20] , par des amendes allant jusqu'à 2000 francs.
+l'article 23, alinéa 6 [Teneur du 26. 4. 2006] , de la loi fédérale du 26 mars 1931 sur le séjour et
+l'établissement des étrangers [RS 142.20], par des amendes allant jusqu'à 2000 francs.
 Art. 7
 Exécution
 La Direction de la police et des affaires militaires [Teneur du 31. 3. 1993] est chargée de l'exécution de la
 présente ordonnance.
 Art. 8
 Entrée en vigueur
-La présente ordonnance entre en vigueur dès sa publication dans la Feuille officielle [27. 3. 1971] . Elle
+La présente ordonnance entre en vigueur dès sa publication dans la Feuille officielle [27. 3. 1971]. Elle
 sera également publiée dans les feuilles officielles d'avis et insérée dans le Bulletin des lois.
 Berne, 3 mars 1971
 Au nom du Conseil-exécutif,
 le président: Tschumi
 le chancelier e.r.: Kehrli
 Appendice
-3. 3. 1971 O BL 1971/87; en vigueur dès le 27. 3. 1971
+3.3.1971 O
+BL 1971/87; en vigueur dès le 27. 3. 1971
 Modifications
-31. 3. 1993 O BL 1993/285; en vigueur dès le 1. 4. 1993
-20. 12. 2000 O ROB 01–9; O sur l'adaptation de la législation aux nouvelles structures dans le domaine de
-compétence de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1. 2001
+31.3.1993 O
+BL 1993/285; en vigueur dès le 1. 4. 1993
+20.12.2000 O
+ROB 01–9; O sur l'adaptation de la législation aux nouvelles structures dans le domaine de compétence
+de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1. 2001
+26.4.2006 O
+ROB 06–49; en vigueur dès le 1. 1. 2007
