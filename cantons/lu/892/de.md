@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/57922/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57923/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10961"
 format: "pdf"
 ---
@@ -63,10 +63,11 @@ In Notfällen ist die Einwohnergemeinde zuständig, in der sich der Hilfebedürf
 gilt die tatsächliche Anwesenheit in einer Gemeinde. Diese wird als Aufenthaltsgemeinde bezeichnet. 5
 2
 
-Ist ein offensichtlich Hilfebedürftiger, insbesondere wegen einer Erkrankung oder eines Unfalls, auf
-ärztliche oder behördliche Anordnung in eine andere Gemeinde verbracht worden, gilt diejenige Gemeinde
 3
 
+Ist ein offensichtlich Hilfebedürftiger, insbesondere wegen einer Erkrankung oder eines Unfalls, auf
+
+ärztliche oder behördliche Anordnung in eine andere Gemeinde verbracht worden, gilt diejenige Gemeinde
 als Aufenthaltsgemeinde, von der aus die Zuweisung erfolgte. 5
 §6
 
@@ -137,10 +138,10 @@ Mutterschaftsbeihilfe angepasst.
 Geheimhaltungspflicht
 
 Die mit dem Vollzug dieses Gesetzes betrauten Behörden und Personen halten Tatsachen, die sie bei der
-
 Erfüllung ihrer Aufgaben wahrnehmen, gemäss den Bestimmungen des Personalgesetzes 8 geheim.
 
 II. Organisation der Sozialhilfe
+
 1. Gemeinde
 
 § 15 9
@@ -200,9 +201,11 @@ Es koordiniert die Sozialhilfe.
 Regierungsstatthalter
 
 Die Regierungsstatthalter beaufsichtigen die Alters- und Pflegeheime der Gemeinden und der
+
 Gemeindeverbände.
 
 III. Arten und Finanzierung der Sozialhilfe 13
+
 1. Generelle Sozialhilfe
 
 § 20
@@ -212,7 +215,6 @@ Arten
 Die generelle Sozialhilfe umfasst vorsorgende und fördernde Hilfe.
 
 a. Vorsorgende Hilfe
-
 § 21
 
 Generelle Vorsorge
@@ -242,7 +244,6 @@ in der Sozialhilfe an.
 Sie fördern die Aus-, Fort- und Weiterbildung von Mitarbeitern der Sozialhilfe.
 
 b. Fördernde Hilfe
-
 § 23
 
 Arten
@@ -258,12 +259,13 @@ c.
 sonstige Dienstleistungen.
 
 § 24
+1
 
 Voraussetzungen
 
 Andere Träger der Sozialhilfe dürfen nur gefördert werden, wenn ihre Leistungen im öffentlichen Interesse
+
 liegen.
-1
 
 2
 
@@ -315,7 +317,6 @@ Die Einwohnergemeinde, welche die persönliche Sozialhilfe leistet, trägt deren
 3. Wirtschaftliche Sozialhilfe
 
 a. Anspruch, Arten und Umfang
-
 § 28
 
 Anspruch
@@ -370,7 +371,6 @@ Der Regierungsrat kann durch Verordnung Abweichungen beschliessen. 15
 2
 
 b. Kostenpflicht und Kostenersatzpflicht
-
 § 31
 
 Kostenpflicht
@@ -384,7 +384,10 @@ Kostenersatzpflicht des Kantons
 Der Kanton ersetzt dem kostenpflichtigen Gemeinwesen die Kosten der wirtschaftlichen Sozialhilfe, die er
 gestützt auf das Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger oder aufgrund von
 internationalen Abkommen vergütet erhält.
-§ 33a 18 Kostenersatzpflicht der Wohnsitzgemeinde
+§ 33a 18
+
+Kostenersatzpflicht der Wohnsitzgemeinde
+
 Die Einwohnergemeinde am Luzerner Wohnsitz des Hilfebedürftigen ersetzt dem Kanton jene Kosten der
 wirtschaftlichen Sozialhilfe, welche dieser gestützt auf das Bundesgesetz über die Zuständigkeit für die
 Unterstützung Bedürftiger oder aufgrund von internationalen Abkommen zu vergüten hat.
@@ -395,13 +398,13 @@ Absätze 2 und 3 dieses Gesetzes zu tragen hat.
 2
 
 § 34 19
-1
 
 Kostenersatzpflicht der Heimatgemeinde
 
 Wenn der Hilfebedürftige keinen Unterstützungswohnsitz im Kanton Luzern hat, ersetzt die
-
 Einwohnergemeinde am Luzerner Heimatort des Hilfebedürftigen
+1
+
 a. dem Kanton jene Kosten der wirtschaftlichen Sozialhilfe, welche dieser gestützt auf das Bundesgesetz
 über die Zuständigkeit für die Unterstützung Bedürftiger oder aufgrund von internationalen Abkommen zu
 tragen hat,
@@ -421,7 +424,6 @@ ersatzpflichtig, als der Hilfebedürftige den Wohnsitz ohne behördliche Beeinfl
 längstens aber während fünf Jahren.
 
 c. Verwandtenunterstützung und Rückerstattung
-
 § 36
 
 Verwandtenunterstützung
@@ -449,13 +451,14 @@ kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen. 21
 3
 
 § 38
+1
 
 Rückerstattung bei unrechtmässigem Bezug
 
 Wer infolge unwahrer oder unvollständiger Angaben oder infolge Verletzung der Meldepflicht
+
 wirtschaftliche Sozialhilfe erhalten hat, ist dem anspruchsberechtigten Gemeinwesen zur Rückerstattung
 verpflichtet.
-1
 
 2
 
@@ -487,7 +490,10 @@ des Sozialamtes oder ein Mitglied der Sozialbehörde in Ausübung amtlicher Verr
 Voraussetzungen des Rückerstattungsanspruchs Kenntnis erhalten hat.
 2
 
-§ 41a 22 Grundpfandgesicherte Rückerstattungsansprüche
+§ 41a 22
+
+Grundpfandgesicherte Rückerstattungsansprüche
+
 Der Anspruch auf Rückerstattung der bezogenen wirtschaftlichen Sozialhilfe, der durch ein Grundpfand
 sichergestellt ist, unterliegt weder der Verwirkung noch der Verjährung.
 
@@ -520,20 +526,19 @@ f.
 Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen.
 
 a. Inkassohilfe und Bevorschussung
-
 § 44
-1
 
 Anspruch auf Inkassohilfe
 
 Das unterhaltsberechtigte Kind hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes
-
 Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen der Eltern (Artikel 276 und
 290 ZGB).
+1
 
-Der unterhaltsberechtigte Ehegatte hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes
-Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen des anderen Ehegatten
-(Artikel 125, 131 Absatz 1, 137, 173 und 176 ZGB). 25
+Der unterhaltsberechtigte Ehegatte oder eingetragene Partner hat gegenüber der Einwohnergemeinde des
+zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen
+des anderen Ehegatten oder eingetragenen Partners (Art. 125, 131 Abs. 1, 137, 173 und 176 ZGB, Art. 34
+PartG 25 ). 25a
 2
 
 § 45
@@ -655,7 +660,6 @@ Voraussetzungen des Rückerstattungsanspruchs Kenntnis erhalten hat.
 2
 
 b. Mutterschaftsbeihilfe
-
 § 54
 
 Anspruch
@@ -714,8 +718,9 @@ Rückerstattungsforderung ist ab Bezug mit fünf Prozent pro Jahr zu verzinsen.
 Mutterschaftsbeihilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer
 Privatversicherung, haftpflichtiger Dritter und anderer Dritter während einer Zeitspanne gewährt wird, für
 die rückwirkende Leistungen entrichtet werden, ist zurückzuerstatten. Das vorschussleistende Gemeinwesen
-kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen. 29
 2
+
+kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen. 29
 
 Absatz 3 30
 
@@ -730,7 +735,6 @@ den Voraussetzungen des Rückerstattungsanspruchs Kenntnis erhalten hat. 29
 5
 
 c. Sozialhilfe für Asylbewerber und Flüchtlinge
-
 § 60
 1
 
@@ -763,17 +767,16 @@ Einwohnergemeinden übertragen.
 Er trägt die Kosten der persönlichen und wirtschaftlichen Sozialhilfe.
 
 d. Beiträge an die Baukosten von Justizheimen 31
-
 § 62 32
 Der Kanton kann Baukostenbeiträge an Justizheime leisten, wenn der Bund seine Subvention von einer
 direkten kantonalen Beitragsleistung abhängig macht. Der Kantonsbeitrag entspricht der im Bundesrecht
 verlangten kantonalen Minimalleistung.
+
 §§ 63–68 33
 Zwischentitel 34
 § 69 34
 
 f. Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen
-
 § 70
 
 Aufnahme von Betagten, Behinderten oder Betreuungsbedürftigen
@@ -806,7 +809,9 @@ Von der Bewilligungspflicht sind ausgenommen:
 
 a.
 
-die Pflege von Verwandten in gerader Linie, von Geschwistern oder Ehegatten,
+die Pflege von Verwandten in gerader Linie, von Geschwistern, Ehegatten oder eingetragenen Partnern,
+
+35a
 
 b. die Aufnahme von Personen in kantonale, kommunale oder gemeinnützige Heime und sonstige
 Einrichtungen, die nach dem Gesundheitsrecht einer besonderen Aufsicht unterstehen, im Rahmen der
@@ -831,10 +836,9 @@ eidgenössischen Verordnung über die Aufnahme von Pflegekindern.
 Gemeinden werden durch einen Beitrag aus einem Pool anteilmässig entlastet, wenn ihre Sozialhilfelasten
 im Durchschnitt der drei dem Abrechnungsjahr vorangehenden Jahre netto und pro Kopf der Bevölkerung
 über dem kantonalen Durchschnitt liegen. Die Entlastung richtet sich nach den Nettoaufwendungen der
-1
-
 Gemeinden gemäss den §§ 28–41 und 54–59. Aus dem Pool werden zwei Drittel der überdurchschnittlichen
 Lasten finanziert.
+1
 
 Jene Gemeinden, deren Sozialhilfelasten im Durchschnitt der drei dem Abrechnungsjahr vorangehenden
 Jahre netto und pro Kopf der Bevölkerung den kantonalen Durchschnitt unterschreiten, bezahlen pro
@@ -867,7 +871,10 @@ Meldepflicht bei Kostenersatz
 Das Gemeinwesen, das Kostenersatz beansprucht, hat die wirtschaftliche Sozialhilfe innert 20 Tagen seit der
 Gewährung dem kostenersatzpflichtigen Gemeinwesen anzuzeigen. Nichtbeachtung der Frist bewirkt den
 Verlust des Kostenersatzes für die weiter als 20 Tage zurückliegende Hilfe.
-§ 74a 40 Verwirkung
+§ 74a 40
+
+Verwirkung
+
 Ansprüche auf Kostenersatz verwirken innert zweier Jahre seit Ablauf der Frist zur Rechnungsstellung.
 § 75
 
@@ -889,7 +896,6 @@ Beitragszusicherung nach neuem Recht
 Sind zugesicherte Baukostenbeiträge im Zeitpunkt des Inkrafttretens des Gesetzes noch nicht ausbezahlt
 worden, können Zusicherungen nach neuem Recht verlangt werden, sofern die Objekte nicht mehr in den
 Genuss der entsprechenden Bundesleistungen gelangen.
-
 § 77
 
 Kostenersatzpflicht nach altem und neuem Recht
@@ -935,4 +941,228 @@ Luzern, 24. Oktober 1989
 
 Im Namen des Grossen Rates
 Der Präsident: Martin Senn
+
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1989 2004 und G 1990 225
+1 GR 1989 172
+2 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+3 Gemäss Ziffer II der Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133), wurden in den §§ 5, 9, 21–23, 27, 31–
+35, 37, 45, 46, 49, 54 sowie 58–61 die Bezeichnungen «Bürgergemeinde, Bürgergemeinden» durch «Einwohnergemeinde,
+Einwohnergemeinden» ersetzt.
+4 SR 851.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+5 Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1), wurde Absatz 2 neu gefasst und Absatz 3
+eingefügt.
+6 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+7 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
+8 SRL Nr. 51
+9 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+10 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+11 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+12 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde in den
+§§ 17 und 70 die Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+13 Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 293).
+14 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+15 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+16 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+17 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+18 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+19 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+20 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+21 Eingefügt durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+22 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+23 Fassung gemäss Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+24 Aufgehoben durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+25 SR 211.231
+
+25a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+26 Aufgehoben durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+27 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+29 Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133), wurde Absatz 2 neu eingefügt, die bisherigen
+Absätze 2–4 wurden zu Absätzen 3–5.
+30 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+31 Fassung gemäss Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+32 Fassung gemäss Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+33 Aufgehoben durch Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+34 Der Zwischentitel «e. Betriebskostenbeiträge an Pflegeheime» und § 69 wurden durch Änderung vom 23. März 1998, in Kraft seit dem
+1. Juli 1998 (G 1998 133), aufgehoben.
+35 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+35a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+36 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+37 Eingefügt durch Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 293).
+38 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+39 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+40 Eingefügt durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+41 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+42 SRL Nr. 40
+43 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+44 G XI 542 (SRL Nr. 892)
+45 G X 487 (SRL Nr. 2)
+46 Die Gesetzesänderungen, die der Grosse Rat am 24. Oktober 1989 zusammen mit dem Sozialhilfegesetz beschlossen hat, bilden gemäss
+§ 80 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 20. Januar 1990 in der Gesetzessammlung
+veröffentlicht wurde (G 1990 225). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Gesetzesänderungen
+verzichtet.
+47 Das Gesetz wurde am 28. Oktober 1989 im Kantonsblatt veröffentlicht (K 1989 2004). Die Referendumsfrist lief am 27. Dezember 1989
+unbenützt ab.
+
+Tabelle der Änderungen des Sozialhilfegesetzes vom 24. Oktober 1989 (G 1990 225)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+3.
+
+22. 6. 92
+24. 10. 94
+17. 9. 96
+
+K 1992 1429
+K 1994 2999
+K 1996 2542
+
+G 1992 266
+G 1995 9
+G 1996 275
+
+§ 62
+§§ 62, 63
+§ 68
+
+geändert
+geändert
+geändert
+
+4.
+
+Änderung
+Änderung
+Staatsbeitragsgesetz
+Änderung
+
+30. 6. 97
+
+K 1997 1903
+
+G 1997 295
+
+5.
+
+Änderung
+
+23. 3. 98
+
+K 1998 807
+
+G 1998 133
+
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+6.
+7.
+
+Änderung
+Änderung
+
+22. 6. 98
+3. 7. 00
+
+K 1998 1592
+K 2000 1741
+
+G 1998 282
+G 2000 293
+
+8.
+9.
+
+26. 6. 01
+5. 3. 02
+
+K 2001 1707
+K 2002 549
+
+G 2002 305
+G 2002 257
+
+10.
+11.
+
+Personalgesetz
+Gesetz über den
+Finanzausgleich
+Gemeindegesetz
+Änderung
+
+4. 5. 04
+3. 11. 04
+
+K 2004 1205
+K 2004 2793
+
+G 2004 381
+G 2005 1
+
+12.
+
+Änderung
+
+11. 9. 06
+
+K 2006 2196
+
+G 2006 316
+
+§§ 63–68
+§ 43, Titel vor § 62, § 62
+§ 48, Titel vor § 69, § 69
+§§ 4, 15, 16, 29, 30, 37,
+43, 59, 70, 75
+§ 74a
+§ 33
+Titel nach § 19
+Titel nach § 72,
+§§ 72a, 78a
+§ 14
+§§ 32, 58, 78a
+§§ 33, 34, 59, 72a
+§ 16
+§§ 5, 34, 37, 44, 51,
+71, 72a
+§§ 33a, 41a
+§§ 44, 71
+
+1
+
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
