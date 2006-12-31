@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.32"
 title: "Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches"
 lang: "de"
-version: "1951-12-18"
-source: "https://www.lexfind.ch/tolv/106930/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/106935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20290"
 format: "pdf"
 ---
@@ -45,23 +45,23 @@ Fassung gemäss RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt a
 1)
 
 1
-1. 1. 1995 - 0
+2. A. – 1. 1. 2007 – 0
 
 215.32
 §3
-Das Grundbuchamt, die Einwohnerräte und die Einwohnerkanzleien
-sind verpflichtet, an den Bereinigungsarbeiten unentgeltlich mitzuwirken.
+Das Grundbuch- und Vermessungsamt, die Gemeinderäte und die Gemeindekanzleien sind verpflichtet, an den Bereinigungsarbeiten unentgeltlich
+mitzuwirken.1)
 2
 Die Einwohnergemeinden haben auf ihre Kosten dem Bereinigungsbeamten die nötigen Räumlichkeiten zur Verfügung zu stellen.
 3
 Die Formulare liefert der Kanton.
 1
 
-§ 4 1)
-
+§ 4 2)
 II. Bereinigung der dinglichen Rechte
 §5
-An Hand der vom Grundbuchgeometer erstellten Pläne, Eigentümerund Flächenverzeichnisse und des Inhalts der Hypothekenbücher, Kaufregister und Servitutenprotokolle werden vom Grundbuchamt für sämtliche Liegenschaften, selbständigen und dauernden Rechte Bereinigungshefte angelegt.
+An Hand der vom Grundbuchgeometer erstellten Pläne, Eigentümerund Flächenverzeichnisse und des Inhalts der Hypothekenbücher, Kaufregister und Servitutenprotokolle werden vom Grundbuch- und Vermessungsamt1)
+für sämtliche Liegenschaften, selbstständigen und dauernden Rechte Bereinigungshefte angelegt.
 2
 Mehrere Parzellen, die eine wirtschaftliche Einheit bilden, dem gleichen
 Eigentümer gehören und in der nämlichen Gemeinde liegen, werden in einem
@@ -71,7 +71,7 @@ Heft vereinigt.
 §6
 Das Bereinigungsheft enthält:
 1. die fortlaufende Ordnungsnummer, die Parzellennummer der Vermessung, sowie die Blattnummer des Hypothekenbuches und gegebenenfalls
-auch die Polizei- (Haus-) Nummer;
+auch die Polizei-(Haus-)Nummer;
 2. die genaue Bezeichnung des Eigentümers, den Zeitpunkt und die Art des
 Eigentumserwerbs;
 3. die Beschreibung des Grundstücks (Kulturart, Grenzen, Ortsbezeichnung,
@@ -80,9 +80,11 @@ festgestellte Flächenmass;
 4. sämtliche aus dem Hypothekenbuch, Kaufregister und Servitutenprotokoll ersichtlichen beschränkten dinglichen Rechte (Dienstbarkeiten,
 Grundlasten und Pfandrechte) sowie die Vormerkungen und Anmerkungen mit Angabe des Datums der Eintragung oder Errichtung.
 1)
+2)
 
 2
 
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
 Aufgehoben durch RRB vom 1. Dez. 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dez. 1951
 (GS 16, 565).
 
@@ -90,20 +92,18 @@ Aufgehoben durch RRB vom 1. Dez. 1951 (GS 16, 563), vom Bundesrat genehmigt am 1
 §7
 Sofort nach Anlage der Bereinigungshefte in einer Gemeinde erlässt der
 Bereinigungsbeamte im Amtsblatt eine Auskündigung, durch welche alle Ansprecher von dinglichen Rechten, die nicht im Bereinigungsheft eingetragen
-sind, aufgefordert werden, diese innert drei Monaten bei der Einwohnerkanzlei schriftlich anzumelden unter der Androhung, dass nicht angemeldete
-Rechte vom Bereinigungsverfahren nicht erfasst werden.1)
+sind, aufgefordert werden, diese innert 30 Tagen beim Grundbuch- und Vermessungsamt schriftlich anzumelden unter der Androhung, dass nicht angemeldete Rechte vom Bereinigungsverfahren nicht erfasst werden.1)
 2
-Die Auskündigung ist einen Monat vor Ablauf der Eingabefrist zu
-wiederholen.
+…2)
 3
 Während der Eingabefrist sind die Bereinigungshefte auf der Einwohnerkanzlei zur Einsichtnahme durch die Interessenten aufzulegen.
 4
-Die Auskündigung ist dem Einwohner-, Bürger-, Kirchen- und Korporationsrat der betreffenden Gemeinde, dem Vermessungsamt2), dem eidgenössischen Departement des Innern, dem Militär- und Finanzdepartement, der
-Kreisdirektion II der Bundesbahnen und der eidgenössischen Landestopographie besonders mitzuteilen.
+Die Auskündigung ist dem Gemeinde-, Bürger-, Kirchen- und Korporationsrat der betreffenden Gemeinde, dem Grundbuch- und Vermessungsamt3),
+dem eidgenössischen Departement des Innern, dem Militär- und Finanzdepartement, der Kreisdirektion II der Bundesbahnen und der eidgenössischen Landestopographie besonders mitzuteilen.
 5
 Der Bereinigungsbeamte hat Anmeldungen, die nach Ablauf der Anmeldefrist eingehen, entgegenzunehmen, soweit die Bereinigung des betreffenden Grundstücks noch nicht abgeschlossen ist und die Gegenpartei keinen
 Einspruch dagegen erhebt. Vorbehalten bleibt die Kostenauflage gemäss § 34
-Abs. 2.3)
+Abs. 2.4)
 1
 
 §8
@@ -123,17 +123,19 @@ Die Anmeldung hat folgende Angaben zu enthalten:
 a) genaue Umschreibung und Inhaltsangabe der Rechte, Name und
 Wohnort des Berechtigten;
 b) Angabe der Titel, auf die sich die Rechte stützen;
-Fassung gemäss RRB vom 1. Dezember 1951 (GS 15, 563), vom Bundesrat genehmigt am 18. Dez. 1951
-(GS 16, 565).
-2)
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251)
+Fassung gemäss Änderung vom 4. Juli 2006 (GS 28, 809); vom Bund genehmigt am 18. Okt. 2006; in Kraft
+am 11. Nov. 2006.
+Aufgehoben durch Änderung vom 4. Juli 2006 (GS 28, 809).
 3)
-Eingefügt durch RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dez. 1951
-(GS 16, 565).
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
+4)
+Fassung vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dez. 1951 (GS 16, 565).
 1)
 
+2)
+
 3
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 215.32
 c) Angabe des belasteten Grundstücks;
@@ -145,7 +147,7 @@ a) Angabe der Grundpfandart, des Pfandtitels, Betrag der ursprünglichen
 und der gegenwärtigen Pfandschuld;
 b) Name und Wohnort des Pfandgläubigers und -schuldners.
 3. bezüglich Grundeigentum:
-a) genaue Bezeichnung des Grundstücks (Liegenschaft, selbständiges
+a) genaue Bezeichnung des Grundstücks (Liegenschaft, selbstständiges
 dauerndes Recht, Bergwerk);
 b) Angabe des Erwerbes und der ihn begründenden Rechtstitel.
 § 10
@@ -163,7 +165,7 @@ Dabei ist von Anfang darauf Bedacht zu nehmen, dass das Ergebnis zur
 möglichsten Entlastung des Grundbuches und zur Klarstellung aller an einem
 Grundstück bestehenden dinglichen Rechte führt.
 3
-Im übrigen sind für die Bereinigung die nachfolgenden Grundsätze
+Im Übrigen sind für die Bereinigung die nachfolgenden Grundsätze
 massgebend.
 1
 
@@ -216,7 +218,7 @@ Heute aufgehoben.
 1)
 
 5
-1. 1. 1995 - 0
+2. A. – 1. 1. 2007 – 0
 
 215.32
 3
@@ -273,8 +275,8 @@ Ablösung zu dringen.
 5
 Insbesondere sind die Landwirtschaft hemmende Dienstbarkeiten nach
 Möglichkeit abzulösen.
-
 § 19
+1
 Bei der Bereinigung der Pfandrechte ist auf mögliche Beschränkung der
 Titelzahl zu dringen. Pfandtitel dürfen nur in durch 500 teilbaren Beträgen errichtet werden.
 2
@@ -282,7 +284,6 @@ Alle zur Zeit der Bereinigung noch zu Recht bestehenden Grundpfandtitel des alte
 3
 Die Neuerrichtung bestehender Titel des neuen Rechts ist dem Ermessen
 des Bereinigungsbeamten anheimgestellt.
-1
 
 § 20
 Für den Ersatz von Titeln des alten Rechts ist eine Gebühr von 1 ‰ des
@@ -294,7 +295,7 @@ zu tragen. Für die zufolge der Anlage des Grundbuches erforderlichen Schätzung
 1935 nicht erhoben.
 3
 Die durch Neuerrichtung ersetzten Titel sind zu entkräften und dem
-Grundbuchamt zur Aufbewahrung zu übergeben.
+Grundbuch- und Vermessungsamt1) zur Aufbewahrung zu übergeben.
 1
 
 § 21
@@ -311,8 +312,12 @@ Die Erklärungen des Grundeigentümers und des Berechtigten werden im
 Bereinigungsheft entsprechend vorgemerkt.
 1
 
+1)
+
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
+
 7
-1. 1. 1995 - 0
+2. A. – 1. 1. 2007 – 0
 
 215.32
 2
@@ -330,12 +335,12 @@ betreffen, und die sich nicht als blosse Neufassungen oder Bereinigungen,
 sondern als ganze oder teilweise Neubegründung des Rechtsbestandes erweisen, hat die öffentliche Beurkundung stattzufinden.
 
 § 23
-Hinsichtlich aller im Hypothekenbuch, Kaufregister oder Servituten protokoll oder in Anmeldungen erwähnten Rechte, die der Bereinigungsbeamte
+Hinsichtlich aller im Hypothekenbuch, Kaufregister oder Servitutenprotokoll oder in Anmeldungen erwähnten Rechte, die der Bereinigungsbeamte
 als nicht eintragsfähig erachtet, ist, sofern eine Verständigung nicht erzielt
 werden kann, den Berechtigten eine Frist von 10 Tagen zur Beschwerdeführung an die Justizkommission des Obergerichts anzusetzen.
 2
 Diese Vorschrift findet auch Anwendung, wenn Streit darüber besteht,
-ob ein dingliches Recht als Dienstbarkeit oder als Grundlast oder als selbständiges dauerndes Recht zu behandeln ist, oder ob der Grundbucheintrag
+ob ein dingliches Recht als Dienstbarkeit oder als Grundlast oder als selbstständiges dauerndes Recht zu behandeln ist, oder ob der Grundbucheintrag
 richtig gefasst wurde.1)
 3
 Der Entscheid der Kommission ist im Bereinigungsheft vorzumerken.
@@ -369,18 +374,19 @@ aufgenommene Ansprache, oder weicht eine Anmeldung von einer Eintragung im Hypot
 Bei der Festsetzung des Gesamtwertes einer Grundlast hat der Berechtigte als Kläger aufzutreten.
 4
 Die Klage ist unter Umgehung des Friedensrichters dem Kantonsgerichtspräsidenten einzureichen.
+
 § 26
 Der Bereinigungsbeamte führt ein in geeigneter Form angelegtes Verzeichnis der Streitfälle.
+
 III. Anlage des Grundbuches
 § 27
-Die Bereinigungshefte einer Gemeinde werden während 60 Tagen zur
-allgemeinen Einsicht auf dem Grundbuchamt aufgelegt.
+Die Bereinigungshefte einer Gemeinde werden während 30 Tagen zur
+allgemeinen Einsicht auf dem Grundbuch- und Vermessungsamt aufgelegt.1)
 2
 Die Interessenten werden durch das Amtsblatt aufgefordert, Einsprachen
 gegen Eintragungen oder Nichteintragungen bis zum Ablauf der Frist der Justizkommission des Obergerichts einzureichen.
 3
-Die Aufforderung hat in zwei aufeinanderfolgenden Nummern, sowie
-einmal vor Ablauf der Frist zu erfolgen.
+…2)
 1
 
 § 28
@@ -390,22 +396,24 @@ Grundeigentümer mitzuteilen.
 Im Bereinigungsverfahren anerkannte Eintragungen in die Bereinigungshefte können im Auflageverfahren nicht mehr angefochten werden.
 1
 
+Fassung gemäss Änderung vom 4. Juli 2006 (GS 28, 809; vom Bund genehmigt am 18. Okt. 2006) und vom
+29. Aug. 2006 (GS 28, 771); in Kraft am 11. Nov. 2006 resp. 1. Jan. 2007.
+1)
+Aufgehoben durch Änderung vom 4. Juli 2006 (GS 28, 809).
+1)
+
+9
+2. A. – 1. 1. 2007 – 0
+
+215.32
 § 29
 Die Anlage des Grundbuches erfolgt durch Eintragung des bereinigten
 Heftinhalts auf lose Grundbuchblätter nach dem amtlichen Formular, mit erweitertem Raum für die Aufnahme der Liegenschaftsbeschreibung.
 2
-Für die Eintragungen gilt im übrigen die eidgenössische Verordnung
+Für die Eintragungen gilt im Übrigen die eidgenössische Verordnung
 über das Grundbuch1).
 1
 
-1)
-
-V vom 22. Febr. 1910 betr. das Grundbuch (SR 211.432.1).
-
-9
-1. 1. 1995 - 0
-
-215.32
 § 30
 Nach Durchführung der Bereinigung und Auflage werden die unangefochtenen Grundbuchblätter definitiv. Die angefochtenen werden nötigenfalls
 neu geschrieben.
@@ -413,7 +421,7 @@ neu geschrieben.
 Die Grundbuchblätter werden alsdann eingebunden; gleichzeitig werden
 die nötigen Hilfsregister erstellt.
 3
-Die Grundbuchblätter sollen so numeriert werden, dass ihre Nummer
+Die Grundbuchblätter sollen so nummeriert werden, dass ihre Nummer
 mit der Parzellennummer des Grundbuchplans übereinstimmt.
 4
 Als «alte Nummer» wird die Nummer des Bereinigungsheftes eingetragen.
@@ -431,9 +439,18 @@ Die Bereinigungshefte sind samt den zugehörigen Akten einzubinden
 und sorgfältig aufzubewahren.
 2
 Die nach Anlage des Grundbuches eingehenden Belege werden gemäss
-Art. 29 der eidgenössischen Grundbuchverordnung1) chronologisch geordnet.
+Art. 29 der eidgenössischen Grundbuchverordnung2) chronologisch geordnet.
 1
 
+1)
+2)
+
+SR 221.432.1
+V vom 22. Febr. 1910 betr. das Grundbuch (SR 211.432.1).
+
+10
+
+215.32
 IV. Straf- und Übergangsbestimmungen
 § 33
 Wer die Einreichung der verlangten Unterlagen verweigert, oder zur
@@ -441,25 +458,16 @@ Klarstellung der Verhältnisse nicht Hand bietet, obwohl er dazu in der Lage
 wäre, oder wer zur persönlichen Einvernahme ohne hinreichende Entschuldigung nicht erscheint, wird vom Bereinigungsbeamten in eine Busse von
 Fr. 10.– bis 100.– verfällt.
 2
-Die Bussentscheide können binnen 10 Tagen2) an den Regierungsrat
+Die Bussentscheide können binnen 10 Tagen1) an den Regierungsrat
 weitergezogen werden.
 1
 
-1)
-2)
-
-V vom 22. Febr. 1910 betr. das Grundbuch (SR 211.432.1).
-Heute hinnen 20 Tagen (§ 43 VRG).
-
-10
-
-215.32
 § 34
-Die Kosten des Bereinigungsverfahrens und der Anlage des Grundbuches trägt unter Vorbehalt von §§ 41) und 20 der Kanton.
+Die Kosten des Bereinigungsverfahrens und der Anlage des Grundbuches trägt unter Vorbehalt von §§ 42) und 20 der Kanton.
 2
 Mehrkosten, die durch das Verhalten der Parteien entstehen, werden denselben vom Bereinigungsbeamten auferlegt.
 3
-Sein Entscheid kann binnen 10 Tagen2) an den Regierungsrat weitergezogen werden.
+Sein Entscheid kann binnen 10 Tagen1) an den Regierungsrat weitergezogen werden.
 1
 
 § 35
@@ -469,8 +477,9 @@ das Hypothekenbuch und Servitutenprotokoll massgebend (§ 191 EG ZGB).
 Während des Bereinigungsverfahrens sind die bisherigen Rechtsformen
 anzuwenden.
 3
-Das Grundbuchamt hat aber von jeder Änderung dem Bereinigungsbeamten Kenntnis zu geben, der sie im Bereinigungsheft bzw. provisorischen
-Grundbuchblatt eintragen lässt.
+Das Grundbuch- und Vermessungsamt3) hat aber von jeder Änderung
+dem Bereinigungsbeamten Kenntnis zu geben, der sie im Bereinigungsheft
+bzw. provisorischen Grundbuchblatt eintragen lässt.
 4
 Ist eine Liegenschaft bereinigt, so ist jeder künftigen Handänderung
 oder Begründung und Veränderung eines beschränkten dinglichen Rechts an
@@ -479,18 +488,20 @@ Bereinigung zugrunde zu legen.
 1
 
 § 36
-Diese Verordnung tritt nach Genehmigung durch den Bundesrat3) sofort
+Diese Verordnung tritt nach Genehmigung durch den Bundesrat4) sofort
 in Kraft.
 2
 Sie ist in die Gesetzessammlung aufzunehmen und dem Amtsblatt beizulegen.
 1
 
-§ 4 ist aufgehoben.
 Heute binnen 20 Tagen (§ 43 VRG).
+§ 4 ist aufgehoben.
 3)
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
+4)
 Vom Bundesrat genehmigt am 22. Aug. 1940 (GS 14, 184).
 1)
 2)
 
 11
-1. 1. 1995 - 0
+2. A. – 1. 1. 2007 – 0
