@@ -3,348 +3,262 @@ jurisdiction: "ZG"
 number: "933.21"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/101885/de"
+version: "2007-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/933.21/versions/315/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19811"
-format: "pdf"
+format: "lexwork"
 ---
 
 933.21
 
-Gesetz
-über die Fischerei
-vom 26. Januar 19951)
+Gesetz<br>über die Fischerei
+
+Vom 26. Januar 1995 (Stand 1. Januar 2007)
+
 Der Kantonsrat des Kantons Zug,
-in Vollziehung des Bundesgesetzes über die Fischerei vom 21. Juni 1991
-(Bundesgesetz)2) sowie gestützt auf § 41 Bst. b der Kantonsverfassung3),
+
+in Vollziehung des Bundesgesetzes über die Fischerei vom 21. Juni 1991 (Bundesgesetz)[^1] sowie gestützt auf § 41 Bst. b der Kantonsverfassung[^2],
+
 beschliesst:
-1. Abschnitt
-Zweck und Geltungsbereich
-§1
-Zweck
-Dieses Gesetz bezweckt:
-a) die Bundesgesetzgebung zu vollziehen;
-b) die Bewirtschaftung der kantonalen Fischgewässer zu ordnen;
-c) die Fischerei im Kanton zu fördern.
-§2
-Geltungsbereich
-1
-Dieses Gesetz gilt für öffentliche und private Gewässer. Auf private Gewässer nicht anwendbar sind die Bestimmungen über die Fischerei in öffentlichen Gewässern (§§ 11 bis 15).
-2
-Abweichende Vereinbarungen mit den Nachbarkantonen über die
-Fischerei in den Grenzgewässern bleiben vorbehalten.
+
+# 1. Zweck und Geltungsbereich
+
+###### § 1 Zweck
+
+<sup>1</sup> Dieses Gesetz bezweckt:
+
+- a) die Bundesgesetzgebung zu vollziehen;
+- b) die Bewirtschaftung der kantonalen Fischgewässer zu ordnen;
+- c) die Fischerei im Kanton zu fördern.
+
+###### § 2 Geltungsbereich
+
+<sup>1</sup> Dieses Gesetz gilt für öffentliche und private Gewässer. Auf private Gewässer nicht anwendbar sind die Bestimmungen über die Fischerei in öffentlichen Gewässern (§§ 11 bis 15).
+
+<sup>2</sup> Abweichende Vereinbarungen mit den Nachbarkantonen über die Fischerei in den Grenzgewässern bleiben vorbehalten.
+
+# 2. Schutz und Nutzung der Fische, Krebse und Fischnährtiere
+
+###### § 3 Schonbestimmungen
+
+<sup>1</sup> Zum Schutz der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere erlässt der Regierungsrat die notwendigen Vorschriften, namentlich über Fangmindestmasse und Schonzeiten.
+
+<sup>2</sup> Soweit dieser Schutz es erfordert, scheidet der Regierungsrat Schongebiete aus und erlässt Fangzahlbeschränkungen oder Fangverbote für einzelne Arten, Rassen oder Varietäten.
+
+<sup>3</sup> Abweichungen von den Schonbestimmungen können bewilligt werden für Sonderfänge sowie generell für eine bestimmte Zeit und ein bestimmtes Gewässer, wenn dies fischereibiologisch oder zur nachhaltigen Nutzung der Bestände erforderlich ist.
+
+###### § 4 Besondere Schutzmassnahmen
+
+<sup>1</sup> Ist der Fisch-, Krebs- oder Fischnährtierbestand geschädigt oder unmittelbar gefährdet, insbesondere nach Fischsterben, Hochwasserkatastrophen oder Abtrocknungen, kann die Fangausübung vorübergehend eingeschränkt oder verboten werden.
+
+<sup>2</sup> Im Rahmen von Fangeinschränkungen können die Schonbestimmungen verschärft, bestimmte Fangmethoden verboten sowie die Verwendung von Fanggeräten und Hilfsmitteln nach Art, Anzahl und Beschaffenheit beschränkt werden.
+
+###### § 5 Bewirtschaftung der Fischgewässer
+
+<sup>1</sup> Die Bewirtschaftung der Fischgewässer ist auf einen nachhaltigen Ertrag unter Berücksichtigung von Tierschutz und ökologischen Interessen auszurichten.
+
+<sup>2</sup> Im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere können Sonderfänge bewilligt, durchgeführt oder angeordnet werden, namentlich zur Laichgewinnung, zur Bewirtschaftung von Aufzuchtgewässern, zur Bekämpfung von Krankheiten, zur Bestandesregulierung, zur Abfischung vor Ausführung technischer Eingriffe, zur Grundlagenbeschaffung sowie zu Ausbildungs- oder zu wissenschaftlichen Zwecken.
+
+###### § 6 Fanggeräte, Hilfsmittel und Fangmethoden
+
+<sup>1</sup> Der Regierungsrat bezeichnet Art und Anzahl der zulässigen Fanggeräte und Hilfsmittel sowie die zulässigen Fangmethoden. Er legt insbesondere die Maschenweiten von Netzen, Garnen und Bären fest.
+
+<sup>2</sup> Nebst den Interessen der Fischerei berücksichtigt er dabei die Anforderungen von Tier- und Umweltschutz.
+
+###### § 7 Köderfische und Fischnährtiere
+
+<sup>1</sup> Köderfische und Fischnährtiere dürfen nur für den Eigenbedarf gefangen werden.
+
+<sup>2</sup> Es dürfen nur Köderfische verwendet werden, deren Art im befischten Gewässer natürlicherweise vorkommt und keinen Schonbestimmungen unterliegt.
+
+###### § 8 Besatzmassnahmen
+
+<sup>1</sup> Besatzmassnahmen sind vorgängig dem Amt für Fischerei und Jagd zumelden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse.
+
+<sup>2</sup> Ausserhalb des bundesrechtlichen Bewilligungsverfahrens ist der Einsatz einzuschränken oder zu verbieten, wenn dies zur Erhaltung lokaler Rassen oder zur Wahrung der nachhaltigen Nutzung notwendig ist.
+
+<sup>3</sup> Im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere können die Eigentümer privater Fischereirechte zu Besatzmassnahmen verpflichtet werden.
+
+###### § 9 Grundlagenbeschaffung
+
+<sup>1</sup> Wer den Fisch- oder Krebsfang ausübt, hat seine Fangergebnisse, nach Gewässern und nach Fisch- und Krebsarten getrennt, dem Amt für Fischerei und Jagd mitzuteilen.
+
+<sup>2</sup> Keine Mitteilungspflicht besteht für die Freiangelfischerei, die Fischerei mit Tageskarte sowie die Fischerei in privaten Fischgewässern mit einer Nutzfläche von weniger als einer Hektare.
+
+<sup>3</sup> Die Markierung von Fischen und Krebsen bedarf einer Bewilligung des Amtes für Fischerei und Jagd. Der Fang markierter Tiere ist dem Amt umgehend zu melden.
+
+###### § 10 Örtliche und zeitliche Fangeinschränkungen
+
+<sup>1</sup> Zum Schutz der Öffentlichkeit sowie im Interesse des Natur- und Heimatschutzes kann der Regierungsrat örtlich oder zeitlich begrenzte Fangeinschränkungen und Fangverbote erlassen.
+
+<sup>2</sup> Die Einwohnergemeinden können zum Schutz der Öffentlichkeit die Fischerei vom Ufer aus einschränken. Entsprechende Anordnungen bedürfen der Genehmigung durch den Regierungsrat.
+
+# 3. Fischerei in öffentlichen Gewässern
+
+###### § 11 Staatsregal
+
+<sup>1</sup> Das Recht, Fische, Krebse und Fischnährtiere in öffentlichen Gewässern zu fangen und zu verwerten, steht vollumfänglich dem Kanton zu. Vorbehalten bleiben die nachgewiesenen Sonderrechte von Gemeinden und Privaten.
+
+<sup>2</sup> Der Kanton übt sein Regalrecht aus, indem er:
+
+- a) die Freiangelfischerei im Zugersee ermöglicht;
+- b) Patente für die Berufs- und die Angelfischerei im Zugersee abgibt;
+- c) kantonale Uferreviere und die Schwebnetzfischerei im Zugersee verpachtet;
+- d) Fliess- und Kleingewässer verpachtet;
+- e) Sonderbewilligungen erteilt.
+
+<sup>3</sup> Private Fischereirechte an öffentlichen Gewässern können vom Kanton erworben werden.
+
+###### § 12 Verleihung der Fischereiberechtigung
+
+<sup>1</sup> Eine Fischereiberechtigung erhält, wer das achte Altersjahr zurückgelegt hat. Das Patent für die Berufsfischerei sowie die Pacht von Uferrevieren und der Schwebnetzfischerei bleiben handlungsfähigen Personen vorbehalten, welche die Fischerei berufsmässig ausüben und über einen entsprechenden Fähigkeitsausweis verfügen.
+
+<sup>2</sup> Keine Berechtigung erhält, wer:
+
+- a) gestützt auf Art. 19 des Bundesgesetzes gerichtlich von der Ausübung der Fischerei ausgeschlossen worden ist;
+- b) vorsätzlich oder wiederholt fahrlässig gegen die eidgenössischen oder kantonalen Fischereivorschriften verstossen hat.
+
+<sup>3</sup> Eine bereits verliehene Berechtigung ist zu entziehen, wenn Tatsachen eintreten oder bekannt werden, die eine Verleihung ausschliessen.
+
+<sup>4</sup> Die Dauer der Verweigerung oder des Entzugs nach Abs. 2 Bst. b richtet sich nach dem Zeitpunkt, der Schwere und der Häufigkeit der Widerhandlungen und beträgt höchstens zwei Jahre. In leichten Fällen sowie zur Vermeidung einer unbilligen Härte kann auf die Verweigerung oder den Entzug verzichtet werden.
+
+###### § 13 Patente für die Berufs- und die Angelfischerei
+
+<sup>1</sup> Der Regierungsrat legt den Inhalt der Patente und die Gebühren fest. Bei der Gebührenfestlegung berücksichtigt er die Patentart, die Ertragsfähigkeit des Gewässers und die Aufwändungen des Kantons für die Bewirtschaftung der Patentgewässer.
+
+<sup>2</sup> Der Regierungsrat kann die Zahl der Patente im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische und Krebse beschränken.
+
+###### § 14 Verpachtung der Reviere und der Schwebnetzfischerei
+
+<sup>1</sup> Reviere an Fliess- und Kleingewässern, Uferreviere sowie die Schwebnetzfischerei werden von der Direktion des Innern im Rahmen einer öffentlichen Ausschreibung verpachtet. Für Reviere an Fliess- und Kleingewässern kann die Verpachtung auch auf dem Steigerungsweg erfolgen. \*
+
+<sup>2</sup> Die Direktion des Innern bestimmt vorgängig die Pachtobjekte und legt für jedes Objekt die Pachtbedingungen fest. Der Mindestpachtzins richtet sich nach der Ertragsfähigkeit. Die Pachtdauer beträgt in der Regel acht Jahre. \*
+
+<sup>3</sup> Den Zuschlag kann erhalten, wer Gewähr für eine ordnungsgemässe und fachkundige Ausübung der Fischerei bietet. Bewährte bisher Berechtigte sind in der Regel zu bevorzugen.
+
+###### § 15 Fangausübung
+
+<sup>1</sup> Zur Ausübung der Fischerei in öffentlichen Gewässern dürfen die Ufer begangen werden. Vorbehalten bleiben Betretungsverbote von Naturschutzgebieten.
+
+<sup>2</sup> Eingefriedete oder bebaute Grundstücke dürfen jedoch nur mit Einwilligung der berechtigten Person betreten werden.
+
+<sup>3</sup> Bei der Fangausübung dürfen weder Menschen noch Sachwerte geschädigt oder gefährdet werden. Für den angerichteten Schaden haftet ausschliesslich die schadenverursachende Person.
+
+# 4. Förderung der Fischerei
+
+###### § 16 Finanzielle Leistungen
+
+<sup>1</sup> Die Direktion des Innern kann im Rahmen des jährlichen Staatsvoranschlags finanzielle Leistungen gewähren für: \*
+
+- a) Massnahmen zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur lokalen Wiederherstellung zerstörter Lebensräume;
+- b) Forschungsarbeiten von kantonalem Interesse über die Artenvielfalt und den Bestand der Fische, Krebse und Fischnährtiere sowie über deren Lebensräume;
+- c) die Information der Bevölkerung über die Pflanzen- und Tierwelt in Gewässern;
+- d) Massnahmen zur Förderung der natürlichen Artenvielfalt, insbesondere zum Schutz bedrohter und zur Wiederansiedlung nicht mehr vertretener Fisch- oder Krebsarten;
+- e) Massnahmen gegen das Überhandnehmen unerwünschter Fisch- oder Krebsarten.
+
+<sup>2</sup> Der Umfang einer finanziellen Leistung richtet sich nach den Interessen der Fischerei.
+
+###### § 17 Fischbrut- und Aufzuchtanlagen
+
+<sup>1</sup> Der Kanton kann eigene Fischbrut- und Aufzuchtanlagen betreiben.
+
+<sup>2</sup> Die Eigentümer privater Fischereirechte an einem vom Kanton bewirtschafteten Gewässer haben sich nach Massgabe der Nutzfläche an den Betriebsaufwändungen der kantonalen Fischbrut- und Aufzuchtanlagen zu beteiligen. Eigene Vorleistungen sind angemessen zu berücksichtigen.
+
+<sup>3</sup> Private Fischbrut- und Aufzuchtanlagen werden vom Amt für Fischerei und Jagd beaufsichtigt.
+
+# 5. Vollzug
+
+###### § 18 Zuständigkeiten
+
+<sup>1</sup> Die Direktion des Innern ist zuständig für: \*
+
+- a) Massnahmen zur Erhaltung der Lebensräume von Fischen, Krebsen und Fischnährtieren;
+- b) Massnahmen zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur lokalen Wiederherstellung zerstörter Lebensräume;
+- c) die Bewilligung technischer Eingriffe im Sinne von Art. 8 des Bundesgesetzes sowie die Anordnung von Massnahmen für technische Anlagen im Sinne der Art. 9 und 10 des Bundesgesetzes;
+- d) die Information der Bevölkerung über die Pflanzen- und Tierwelt in Gewässern.
+
+<sup>2</sup> Das Amt für Fischerei und Jagd vollzieht die weitere Fischereigesetzgebung, sofern die Zuständigkeit nicht ausdrücklich einer anderen Behörde übertragen ist.
+
+###### § 19 Fischereikommission
+
+<sup>1</sup> Die Direktion des Innern wählt eine Fischereikommission, welche die Vollzugsbehörden in fachlichen Fragen berät. \*
+
+<sup>2</sup> Der Fischereikommission gehören fünf Mitglieder an. Den interessierten Kreisen steht ein Vorschlagsrecht zu. Der Vorsteher oder die Vorsteherin der Direktion des Innern führt von Amtes wegen den Vorsitz. \*
+
+###### § 20 Fischereiaufsicht
+
+<sup>1</sup> Die Fischereiaufsicht wird von den amtlichen Fischerei- und Jagdaufseherinnen und -aufsehern sowie der Polizei ausgeübt.
+
+<sup>2</sup> Den Aufsichtsorganen sind alle für die Fischereiaufsicht sachdienlichen Auskünfte zu erteilen und die notwendigen Ausweise auf Verlangen vorzuweisen.
+
+<sup>3</sup> Die Aufsichtsorgane unterstützen einander gegenseitig bei der Fischereiaufsicht. Sie sind zur Vornahme polizeilicher Ermittlungen befugt, insbesondere zur Durchsuchung von Booten und Behältnissen sowie zur Beschlagnahme verbotener Gerätschaften und widerrechtlich gefangener Fische.
+
+###### § 21 Behördliches Zutritts- und Untersuchungsrecht
+
+<sup>1</sup> Die Vollzugsbehörden und die von ihnen beigezogenen Sachverständigen verfügen über das für den Vollzug der Fischereigesetzgebung notwendige Zutrittsrecht zu allen Grundstücken und Anlagen.
+
+<sup>2</sup> Sie dürfen, soweit es zur Erfüllung ihrer Aufgaben notwendig ist, Untersuchungen in allen Gewässern vornehmen oder anordnen.
+
+###### § 22 Strafbestimmung
+
+<sup>1</sup> Wer diesem Gesetz oder den gestützt darauf erlassenen Ausführungsvorschriften vorsätzlich oder fahrlässig zuwiderhandelt, wer insbesondere \*
+
+- a) den Fisch-, Krebs- oder Fischnährtierbestand oder dessen Lebensräume schädigt,
+- b) unrechtmässig Fische, Krebse oder Fischnährtiere fängt,
+- c) durch unrichtige oder unvollständige Angaben eine Fischereiberechtigung, eine andere Bewilligung oder eine finanzielle Leistung erwirkt,
+- d) zum Zwecke des Fisch-, Krebs- oder Fischnährtierfangs verbotene Fangmittel verwendet oder sich verbotener Fangmethoden bedient,
+- e) ohne Bewilligung Fische oder Krebse markiert,
+- f) die Melde- oder Auskunftspflicht verletzt,
+
+wird mit Busse bestraft.
+
+<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
+
+<sup>3</sup> Jede rechtskräftige Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist dem Amt für Fischerei und Jagd mitzuteilen.
+
+# 6. Schlussbestimmungen
+
+###### § 23 Änderung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz über die Organisation der Staatsverwaltung vom 10. April 1967[^3] wird wie folgt geändert:
+
+###### § 24 Aufhebung bisherigen Rechts und Inkrafttreten
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Fischerei im Kanton Zug vom 25. Mai 1961[^4] aufgehoben.
+
+<sup>2</sup> Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung und der Genehmigung durch den Bund am 1. Januar 1995 in Kraft.
+
+Vom Bund genehmigt am 14. März 1995
+
 GS 25, 77
-SR 923.0
-3)
-BGS 111.1
-1)
-2)
 
-1
-1. 1. 1999 - 9
+# Änderungstabelle - Nach Beschluss
 
-933.21
-2. Abschnitt
-Schutz und Nutzung der Fische, Krebse und Fischnährtiere
-§3
-Schonbestimmungen
-1
-Zum Schutz der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere erlässt der Regierungsrat die notwendigen Vorschriften, namentlich über Fangmindestmasse und Schonzeiten.
-2
-Soweit dieser Schutz es erfordert, scheidet der Regierungsrat Schongebiete aus und erlässt Fangzahlbeschränkungen oder Fangverbote für einzelne
-Arten, Rassen oder Varietäten.
-3
-Abweichungen von den Schonbestimmungen können bewilligt werden
-für Sonderfänge sowie generell für eine bestimmte Zeit und ein bestimmtes
-Gewässer, wenn dies fischereibiologisch oder zur nachhaltigen Nutzung der
-Bestände erforderlich ist.
-§4
-Besondere Schutzmassnahmen
-1
-Ist der Fisch-, Krebs- oder Fischnährtierbestand geschädigt oder unmittelbar gefährdet, insbesondere nach Fischsterben, Hochwasserkatastrophen oder Abtrocknungen, kann die Fangausübung vorübergehend eingeschränkt oder verboten werden.
-2
-Im Rahmen von Fangeinschränkungen können die Schonbestimmungen
-verschärft, bestimmte Fangmethoden verboten sowie die Verwendung von
-Fanggeräten und Hilfsmitteln nach Art, Anzahl und Beschaffenheit beschränkt werden.
-§5
-Bewirtschaftung der Fischgewässer
-1
-Die Bewirtschaftung der Fischgewässer ist auf einen nachhaltigen Ertrag
-unter Berücksichtigung von Tierschutz und ökologischen Interessen auszurichten.
-2
-Im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere können Sonderfänge bewilligt,
-durchgeführt oder angeordnet werden, namentlich zur Laichgewinnung, zur
-Bewirtschaftung von Aufzuchtgewässern, zur Bekämpfung von Krankheiten,
-zur Bestandesregulierung, zur Abfischung vor Ausführung technischer Eingriffe, zur Grundlagenbeschaffung sowie zu Ausbildungs- oder zu wissenschaftlichen Zwecken.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 26.01.1995 | 01.01.1995 | Erlass | Erstfassung | GS 25, 77 |
+| 22.12.1998 | 01.01.1999 | § 14 Abs. 1 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 14 Abs. 2 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 16 Abs. 1 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 18 Abs. 1 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 19 Abs. 2 | geändert | GS 26, 191 |
+| 23.11.1999 | 01.01.2000 | § 19 Abs. 1 | geändert | GS 26, 471 |
+| 22.12.2006 | 01.01.2007 | § 22 Abs. 1 | geändert | GS 28, 635 |
 
-933.21
-§6
-Fanggeräte, Hilfsmittel und Fangmethoden
-1
-Der Regierungsrat bezeichnet Art und Anzahl der zulässigen Fanggeräte und Hilfsmittel sowie die zulässigen Fangmethoden. Er legt insbesondere
-die Maschenweiten von Netzen, Garnen und Bären fest.
-2
-Nebst den Interessen der Fischerei berücksichtigt er dabei die Anforderungen von Tier- und Umweltschutz.
-§7
-Köderfische und Fischnährtiere
-1
-Köderfische und Fischnährtiere dürfen nur für den Eigenbedarf gefangen werden.
-2
-Es dürfen nur Köderfische verwendet werden, deren Art im befischten
-Gewässer natürlicherweise vorkommt und keinen Schonbestimmungen
-unterliegt.
-§8
-Besatzmassnahmen
-1
-Besatzmassnahmen sind vorgängig dem Amt für Fischerei und Jagd zu
-melden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse.
-2
-Ausserhalb des bundesrechtlichen Bewilligungsverfahrens ist der Einsatz einzuschränken oder zu verbieten, wenn dies zur Erhaltung lokaler Rassen oder zur Wahrung der nachhaltigen Nutzung notwendig ist.
-3
-Im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere können die Eigentümer privater
-Fischereirechte zu Besatzmassnahmen verpflichtet werden.
-§9
-Grundlagenbeschaffung
-1
-Wer den Fisch- oder Krebsfang ausübt, hat seine Fangergebnisse, nach
-Gewässern und nach Fisch- und Krebsarten getrennt, dem Amt für Fischerei
-und Jagd mitzuteilen.
-2
-Keine Mitteilungspflicht besteht für die Freiangelfischerei, die Fischerei
-mit Tageskarte sowie die Fischerei in privaten Fischgewässern mit einer Nutzfläche von weniger als einer Hektare.
-3
-Die Markierung von Fischen und Krebsen bedarf einer Bewilligung des
-Amtes für Fischerei und Jagd. Der Fang markierter Tiere ist dem Amt umgehend zu melden.
-3
-1. 1. 1999 - 9
+# Änderungstabelle - Nach Artikel
 
-933.21
-§ 10
-Örtliche und zeitliche Fangeinschränkungen
-1
-Zum Schutz der Öffentlichkeit sowie im Interesse des Natur- und
-Heimatschutzes kann der Regierungsrat örtlich oder zeitlich begrenzte Fangeinschränkungen und Fangverbote erlassen.
-2
-Die Einwohnergemeinden können zum Schutz der Öffentlichkeit die Fischerei vom Ufer aus einschränken. Entsprechende Anordnungen bedürfen
-der Genehmigung durch den Regierungsrat.
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.01.1995 | 01.01.1995 | Erstfassung | GS 25, 77 |
+| § 14 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 14 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 16 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 18 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 19 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 19 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 22 Abs. 1 | 22.12.2006 | 01.01.2007 | geändert | GS 28, 635 |
 
-3. Abschnitt
-Fischerei in öffentlichen Gewässern
-§ 11
-Staatsregal
-1
-Das Recht, Fische, Krebse und Fischnährtiere in öffentlichen Gewässern
-zu fangen und zu verwerten, steht vollumfänglich dem Kanton zu. Vorbehalten bleiben die nachgewiesenen Sonderrechte von Gemeinden und Privaten.
-2
-Der Kanton übt sein Regalrecht aus, indem er:
-a) die Freiangelfischerei im Zugersee ermöglicht;
-b) Patente für die Berufs- und die Angelfischerei im Zugersee abgibt;
-c) kantonale Uferreviere und die Schwebnetzfischerei im Zugersee verpachtet;
-d) Fliess- und Kleingewässer verpachtet;
-e) Sonderbewilligungen erteilt.
-3
-Private Fischereirechte an öffentlichen Gewässern können vom Kanton
-erworben werden.
-§ 12
-Verleihung der Fischereiberechtigung
-1
-Eine Fischereiberechtigung erhält, wer das achte Altersjahr zurückgelegt
-hat. Das Patent für die Berufsfischerei sowie die Pacht von Uferrevieren und
-der Schwebnetzfischerei bleiben handlungsfähigen Personen vorbehalten,
-welche die Fischerei berufsmässig ausüben und über einen entsprechenden
-Fähigkeitsausweis verfügen.
-2
-Keine Berechtigung erhält, wer:
-a) gestützt auf Artikel 19 des Bundesgesetzes gerichtlich von der Ausübung
-der Fischerei ausgeschlossen worden ist;
-b) vorsätzlich oder wiederholt fahrlässig gegen die eidgenössischen oder
-kantonalen Fischereivorschriften verstossen hat.
-4
-
-933.21
-3
-Eine bereits verliehene Berechtigung ist zu entziehen, wenn Tatsachen
-eintreten oder bekannt werden, die eine Verleihung ausschliessen.
-4
-Die Dauer der Verweigerung oder des Entzugs nach Abs. 2 Bst. b richtet
-sich nach dem Zeitpunkt, der Schwere und der Häufigkeit der Widerhandlungen und beträgt höchstens zwei Jahre. In leichten Fällen sowie zur Vermeidung einer unbilligen Härte kann auf die Verweigerung oder den Entzug verzichtet werden.
-
-§ 13
-Patente für die Berufs- und die Angelfischerei
-1
-Der Regierungsrat legt den Inhalt der Patente und die Gebühren fest. Bei
-der Gebührenfestlegung berücksichtigt er die Patentart, die Ertragsfähigkeit
-des Gewässers und die Aufwendungen des Kantons für die Bewirtschaftung
-der Patentgewässer.
-2
-Der Regierungsrat kann die Zahl der Patente im Interesse der natürlichen
-Artenvielfalt und des Bestandes einheimischer Fische und Krebse beschränken.
-§ 14
-Verpachtung der Reviere und der Schwebnetzfischerei
-1
-Reviere an Fliess- und Kleingewässern, Uferreviere sowie die Schwebnetzfischerei werden von der Direktion des Innern1) im Rahmen einer öffentlichen Ausschreibung verpachtet. Für Reviere an Fliess- und Kleingewässern
-kann die Verpachtung auch auf dem Steigerungsweg erfolgen.
-2
-Die Direktion des Innern1) bestimmt vorgängig die Pachtobjekte und legt
-für jedes Objekt die Pachtbedingungen fest. Der Mindestpachtzins richtet sich
-nach der Ertragsfähigkeit. Die Pachtdauer beträgt in der Regel acht Jahre.
-3
-Den Zuschlag kann erhalten, wer Gewähr für eine ordnungsgemässe und
-fachkundige Ausübung der Fischerei bietet. Bewährte bisher Berechtigte sind
-in der Regel zu bevorzugen.
-§ 15
-Fangausübung
-1
-Zur Ausübung der Fischerei in öffentlichen Gewässern dürfen die Ufer
-begangen werden. Vorbehalten bleiben Betretungsverbote von Naturschutzgebieten.
-2
-Eingefriedete oder bebaute Grundstücke dürfen jedoch nur mit Einwilligung der berechtigten Person betreten werden.
-
-1)
-
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
-
-5
-1. 1. 1999 - 9
-
-933.21
-3
-Bei der Fangausübung dürfen weder Menschen noch Sachwerte geschädigt oder gefährdet werden. Für den angerichteten Schaden haftet ausschliesslich die schadenverursachende Person.
-
-4. Abschnitt
-Förderung der Fischerei
-§ 16
-Finanzielle Leistungen
-1
-Die Direktion des Innern1) kann im Rahmen des jährlichen Staatsvoranschlags finanzielle Leistungen gewähren für:
-a) Massnahmen zur Verbesserung der Lebensbedingungen der Wassertiere
-sowie zur lokalen Wiederherstellung zerstörter Lebensräume;
-b) Forschungsarbeiten von kantonalem Interesse über die Artenvielfalt und
-den Bestand der Fische, Krebse und Fischnährtiere sowie über deren Lebensräume;
-c) die Information der Bevölkerung über die Pflanzen- und Tierwelt in Gewässern;
-d) Massnahmen zur Förderung der natürlichen Artenvielfalt, insbesondere
-zum Schutz bedrohter und zur Wiederansiedlung nicht mehr vertretener
-Fisch- oder Krebsarten;
-e) Massnahmen gegen das Überhandnehmen unerwünschter Fisch- oder
-Krebsarten.
-2
-Der Umfang einer finanziellen Leistung richtet sich nach den Interessen
-der Fischerei.
-§ 17
-Fischbrut- und Aufzuchtanlagen
-1
-Der Kanton kann eigene Fischbrut- und Aufzuchtanlagen betreiben.
-2
-Die Eigentümer privater Fischereirechte an einem vom Kanton bewirtschafteten Gewässer haben sich nach Massgabe der Nutzfläche an den Betriebsaufwendungen der kantonalen Fischbrut- und Aufzuchtanlagen zu beteiligen. Eigene Vorleistungen sind angemessen zu berücksichtigen.
-3
-Private Fischbrut- und Aufzuchtanlagen werden vom Amt für Fischerei
-und Jagd beaufsichtigt.
-1)
-
-6
-
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
-
-933.21
-5. Abschnitt
-Vollzug
-§ 18
-Zuständigkeiten
-1
-Die Direktion des Innern1) ist zuständig für:
-a) Massnahmen zur Erhaltung der Lebensräume von Fischen, Krebsen und
-Fischnährtieren;
-b) Massnahmen zur Verbesserung der Lebensbedingungen der Wassertiere
-sowie zur lokalen Wiederherstellung zerstörter Lebensräume;
-c) die Bewilligung technischer Eingriffe im Sinne von Artikel 8 des Bundesgesetzes sowie die Anordnung von Massnahmen für technische Anlagen
-im Sinne der Artikel 9 und 10 des Bundesgesetzes;
-d) die Information der Bevölkerung über die Pflanzen- und Tierwelt in Gewässern.
-2
-Das Amt für Fischerei und Jagd vollzieht die weitere Fischereigesetzgebung, sofern die Zuständigkeit nicht ausdrücklich einer anderen Behörde
-übertragen ist.
-§ 19
-Fischereikommission
-1
-Die Direktion des Innern2) wählt eine Fischereikommission, welche die
-Vollzugsbehörden in fachlichen Fragen berät.
-2
-Der Fischereikommission gehören fünf Mitglieder an. Den interessierten Kreisen steht ein Vorschlagsrecht zu. Der Vorsther oder die Vorsteherin
-der Direktion des Inneren1) führt von Amtes wegen den Vorsitz.
-§ 20
-Fischereiaufsicht
-1
-Die Fischereiaufsicht wird von den amtlichen Fischerei- und Jagdaufseherinnen und -aufsehern sowie der Polizei ausgeübt.
-2
-Den Aufsichtsorganen sind alle für die Fischereiaufsicht sachdienlichen
-Auskünfte zu erteilen und die notwendigen Ausweise auf Verlangen vorzuweisen.
-3
-Die Aufsichtsorgane unterstützen einander gegenseitig bei der Fischereiaufsicht. Sie sind zur Vornahme polizeilicher Ermittlungen befugt, insbesondere zur Durchsuchung von Booten und Behältnissen sowie zur
-Beschlagnahme verbotener Gerätschaften und widerrechtlich gefangener
-Fische.
-1)
-2)
-
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
-Fassung gemäss § 12 Abs. 1 Bst. d) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000
-
-7
-1. 1. 2000 - 12
-
-933.21
-§ 21
-Behördliches Zutritts- und Untersuchungsrecht
-1
-Die Vollzugsbehörden und die von ihnen beigezogenen Sachverständigen verfügen über das für den Vollzug der Fischereigesetzgebung notwendige Zutrittsrecht zu allen Grundstücken und Anlagen.
-2
-Sie dürfen, soweit es zur Erfüllung ihrer Aufgaben notwendig ist, Untersuchungen in allen Gewässern vornehmen oder anordnen.
-§ 22
-Strafbestimmung
-1
-Wer diesem Gesetz oder den gestützt darauf erlassenen Ausführungsvorschriften vorsätzlich oder fahrlässig zuwiderhandelt, wer insbesondere
-a) den Fisch-, Krebs- oder Fischnährtierbestand oder dessen Lebensräume
-schädigt,
-b) unrechtmässig Fische, Krebse oder Fischnährtiere fängt,
-c) durch unrichtige oder unvollständige Angaben eine Fischereiberechtigung, eine andere Bewilligung oder eine finanzielle Leistung erwirkt,
-d) zum Zwecke des Fisch-, Krebs- oder Fischnährtierfangs verbotene Fangmittel verwendet oder sich verbotener Fangmethoden bedient,
-e) ohne Bewilligung Fische oder Krebse markiert,
-f) die Melde- oder Auskunftspflicht verletzt,
-wird mit Haft oder Busse bestraft.
-2
-Versuch und Gehilfenschaft sind strafbar.
-3
-Jede rechtskräftige Verurteilung wegen Verletzung fischereirechtlicher
-Vorschriften ist dem Amt für Fischerei und Jagd mitzuteilen.
-
-6. Abschnitt
-Schlussbestimmungen
-§ 23
-Änderung bisherigen Rechts
-Das Gesetz über die Organisation der Staatsverwaltung vom 10. April
-19671) wird wie folgt geändert:
-§ 14 Ziffer 3
-3. das Amt für Fischerei und Jagd.
-1)
-
-8
-
-GS 19, 331 (BGS 153.1)
-
-933.21
-§ 24
-Aufhebung bisherigen Rechts und Inkrafttreten
-1
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Fischerei im Kanton Zug vom 25. Mai 19611) aufgehoben.
-2
-Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34
-der Kantonsverfassung und der Genehmigung durch den Bund am 1. Januar
-1995 in Kraft.
-
-Vom Bund genehmigt am: 14. März 1995
-
-1)
-
-GS 18, 223
-
-9
-1. 1. 1999 - 9
+[^1]: SR 923.0
+[^2]: BGS 111.1
+[^3]: Das Gesetz vom 10. April 1957 ist aufgehoben
+[^4]: GS 18, 223
