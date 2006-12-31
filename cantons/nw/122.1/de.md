@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "122.1"
 title: "Gesetz über die Niederlassung der Schweizer"
 lang: "de"
-version: "1981-01-01"
-source: "https://www.lexfind.ch/tolv/68360/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13335"
 format: "pdf"
 ---
@@ -24,9 +24,7 @@ Grundsatz
 
 1 Ein Schweizerbürger, der in eine politische Gemeinde zuzieht oder innerhalb einer Gemeinde umzieht, hat dies
 binnen zehn Tagen zu melden.
-2
-
-Ein Schweizerbürger, der aus einer politischen Gemeinde wegzieht, hat sich vorher abzumelden.
+2 Ein Schweizerbürger, der aus einer politischen Gemeinde wegzieht, hat sich vorher abzumelden.
 
 Art. 2
 
@@ -59,13 +57,8 @@ Art. 4
 
 Heimatschein
 
-1
-
-Wer sich ausserhalb seiner Heimatgemeinde niederlassen will, hat Anspruch auf einen Heimatschein.
-
-2
-
-Mit dem Heimatschein erklärt die Heimatgemeinde, dass der Inhaber ihr Bürger ist.
+1 Wer sich ausserhalb seiner Heimatgemeinde niederlassen will, hat Anspruch auf einen Heimatschein.
+2 Mit dem Heimatschein erklärt die Heimatgemeinde, dass der Inhaber ihr Bürger ist.
 
 Art. 5
 
@@ -73,9 +66,7 @@ Heimatausweis
 
 1 Wer sich vorübergehend ausserhalb der Gemeinde, in der er niedergelassen ist, aufhalten will, hat Anspruch auf
 einen befristeten Heimatausweis.
-2
-
-Mit dem Heimatausweis erklärt die Gemeinde, dass der Inhaber bei ihr rechtlich niedergelassen ist.
+2 Mit dem Heimatausweis erklärt die Gemeinde, dass der Inhaber bei ihr rechtlich niedergelassen ist.
 
 Art. 6
 
@@ -84,9 +75,7 @@ Hinterlegung
 
 1 Wer sich mit der Absicht dauernden Verbleibens in einer Gemeinde niederlässt, hat den Heimatschein zu
 hinterlegen.
-2
-
-Die Gemeinde bestätigt die Hinterlegung im Niederlassungsausweis.
+2 Die Gemeinde bestätigt die Hinterlegung im Niederlassungsausweis.
 
 Art. 7
 
@@ -95,9 +84,7 @@ Art. 7
 1 Wer sich vorübergehend ausserhalb seiner Niederlassungsgemeinde aufhält oder wer als Wochenaufenthalter die
 wöchentliche Arbeitszeit ausserhalb seiner Niederlassungsgemeinde zubringt, hat in der betreffenden Gemeinde den
 Heimatausweis zu hinterlegen.
-2
-
-Die Gemeinde bestätigt die Hinterlegung im Aufenthaltsausweis.
+2 Die Gemeinde bestätigt die Hinterlegung im Aufenthaltsausweis.
 
 Art. 8
 
@@ -105,15 +92,12 @@ Art. 8
 
 Niederlassungsausweis und Aufenthaltsausweis sind gebührenfrei.
 Art. 9
-1
 
 Rückgabe
 
-Wer aus einer Gemeinde wegzieht hat Anspruch auf die Rückgabe der hinterlegten Schriften.
+1 Wer aus einer Gemeinde wegzieht hat Anspruch auf die Rückgabe der hinterlegten Schriften.
 
-2
-
-Vorbehalten bleibt die Schriftensperre im Strafverfahren.
+2 Vorbehalten bleibt die Schriftensperre im Strafverfahren.
 
 Art. 10
 
@@ -126,12 +110,10 @@ III.
 MELDESTELLE
 
 Art. 11
-1
 
 Einwohneramt
 
-Jede politische Gemeinde führt ein Einwohneramt.
-
+1 Jede politische Gemeinde führt ein Einwohneramt.
 2 Dieses nimmt die Meldungen entgegen, bewahrt die Schriften auf, führt die Register und stellt die Niederlassungsbeziehungsweise Aufenthaltsausweise aus.
 
 Art. 12
@@ -146,30 +128,23 @@ Art. 13
 
 1 Das Einwohneramt kann Daten über Namen, Adresse, Bürgerort, Beruf und Alter einzelner Personen an Private
 bekannt geben, wenn diese ein berechtigtes Interesse glaubhaft machen.
-2
+2 Die systematische Weitergabe von Daten zu Werbe- oder Geschäftszwecken ist unzulässig.
 
 IV.
 
-Die systematische Weitergabe von Daten zu Werbe- oder Geschäftszwecken ist unzulässig.
 STRAF- UND SCHLUSSBESTIMMUNGEN
 
 Art. 14
 
 Strafbestimmung
 
-Wer die Meldepflicht oder trotz Aufforderung die Pflicht zur Hinterlegung der Schriften verletzt, wird mit Busse oder Haft
-bestraft.
+Wer die Meldepflicht oder trotz Aufforderung die Pflicht zur Hinterlegung der Schriften verletzt, wird mit Busse 4 bestraft.
 Art. 15
 
 Vollzug
 
-1
-
-Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften 4 .
-
-2
-
-Er regelt insbesondere:
+1 Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften 3 .
+2 Er regelt insbesondere:
 
 1.
 
@@ -207,3 +182,20 @@ Rechtskraft
 Gesetzessammlung aufzunehmen.
 2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 29. April
 1973 über die Niederlassung und den Aufenthalt.
+
+Endnoten
+1
+
+A 1980, 741; vom Bund genehmigt am 18. Dezember 1996
+
+2
+
+SR 101
+
+3
+
+NG 122.11
+
+4
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
