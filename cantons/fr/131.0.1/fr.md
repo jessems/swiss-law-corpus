@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.1"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/28503/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6055"
 format: "pdf"
 ---
@@ -122,7 +122,7 @@ Art. 12
 2. Parenté
 1 Ne peuvent être membres simultanément de la même autorité judiciaire :
 a) les parents en ligne directe et les parents d’adoption ;
-b) les conjoints ;
+b) les conjoints et les partenaires enregistrés ;
 c) les alliés au premier degré (beau-père ou belle-mère et gendre ou bru) ;
 d) les frères et sœurs germains, consanguins et utérins ;
 e) les parents et alliés au troisième degré (oncle, tante, neveu et nièce) ;
@@ -134,8 +134,9 @@ Organisation judiciaire – L
 
 131.0.1
 
-h) les maris de sœurs, les épouses de frères ;
-i) l’épouse d’un frère et le mari d’une sœur.
+h) les personnes dont les conjoints ou les partenaires enregistrés sont
+frères et sœurs ;
+i) …
 2 Cette règle s’applique aux suppléants et aux greffiers.
 3 Si une alliance se forme à l’un des degrés prévus ci-dessus, celui qui l’a
 contractée est considéré comme démissionnaire.
@@ -206,6 +207,7 @@ d’arrondissement et des greffes de justice de paix sont engagés
 conformément à la législation sur le personnel de l’Etat.
 2 Toutefois, les greffiers des justices de paix qui exercent leur fonction à
 titre accessoire sont nommés pour quatre ans par le Conseil d’Etat.
+
 Art. 20bis IIbis. Limite d’âge
 Les fonctions des magistrats de l’ordre judiciaire expirent à la fin de
 l’année civile au cours de laquelle ceux-ci ont atteint soixante-cinq ans
@@ -333,11 +335,13 @@ II. Récusations
 Un magistrat ou un collaborateur de l’ordre judiciaire ne peut prendre part
 à l’instruction ou au jugement d’une affaire ou à une nomination et doit se
 récuser lui-même :
-a) si lui-même, son conjoint, un de ses parents ou alliés jusqu’aux degrés
-indiqués à l’article 12, sa fiancée ou son fiancé, le mari de sa bellesoeur, la femme de son beau-frère, le conjoint d’un de ses alliés au
-troisième degré, la personne dont il est le tuteur ou le curateur, ou
-encore le conjoint de cette personne, y sont directement intéressés,
-même si le mariage a été dissous ;
+a) si lui-même, son conjoint, son partenaire enregistré, un de ses parents
+ou alliés jusqu’aux degrés indiqués à l’article 12, sa fiancée ou son
+fiancé, le conjoint ou le partenaire enregistré de sa belle-sœur, de son
+beau-frère ou d’un de ses alliés au troisième degré, la personne dont il
+est le tuteur ou le curateur, ou encore le conjoint ou le partenaire
+enregistré de cette personne, y sont directement intéressés, même si le
+mariage ou le partenariat a été dissous ;
 b) s’il appartient à un organe d’une personne morale de droit public ou de
 droit privé directement intéressée ;
 c) s’il a eu à s’occuper précédemment de l’affaire à un autre titre, soit
@@ -348,7 +352,7 @@ d) s’il est en relations professionnelles suivies avec une partie ou avec une
 société ou une personne morale dont la partie est directeur,
 administrateur, contrôleur ou liquidateur ;
 e) s’il est parent ou allié en ligne directe du mandataire d’une partie ou
-s’il est ou fut le conjoint de ce mandataire.
+s’il est ou fut le conjoint ou le partenaire enregistré de ce mandataire.
 Art. 54
 2. Récusation facultative
 Un magistrat ou un collaborateur de l’ordre judiciaire peut être récusé par
@@ -467,6 +471,7 @@ I. Tribunal cantonal
 1 Le Tribunal cantonal a son siège à Fribourg.
 2 Les juges et les collaborateurs du Tribunal cantonal doivent résider dans
 cette ville ou aux environs.
+
 Art. 62
 2. Vice-président
 Le vice-président du Tribunal cantonal est nommé parmi les juges, pour
@@ -516,6 +521,7 @@ Organisation judiciaire – L
 
 dans l’arrondissement.
 3 Le Conseil d’Etat peut autoriser des dérogations à la règle du deuxième
+
 alinéa ci-dessus, pour autant qu’il n’en résulte aucun préjudice pour
 l’administration de la justice ; dans ce cas, il désigne le lieu où doit résider
 l’intéressé.
@@ -530,15 +536,12 @@ Art. 70bis 3. Tribunal civil
 Le tribunal d’arrondissement désigne, pour une année, deux juges qui
 siégeront au tribunal civil.
 Art. 71
-
 4. Greffe
-
 1 Chaque tribunal d’arrondissement a un greffier.
 2 Le Conseil d’Etat peut, suivant les besoins, nommer un ou plusieurs
 greffiers-adjoints.
 3 Le nombre des autres collaborateurs du greffe est fixé par le Conseil
 d’Etat.
-
 Art. 72
 ...
 
@@ -624,9 +627,8 @@ A. Pouvoirs
 et rappelle à l’ordre les personnes qui s’en écartent.
 5 Il peut faire expulser de la salle d’audience les personnes qui résistent à
 ses ordres.
-6 Il peut punir d’une amende de 100 francs au plus ou des arrêts jusqu’à six
-jours au plus les personnes qui portent atteinte à l’ordre ou aux
-convenances ou qui résistent à ses ordres.
+6 Il peut punir d’une amende de 1000 francs au plus les personnes qui
+portent atteinte à l’ordre ou aux convenances ou qui résistent à ses ordres.
 7 Il accorde la parole aux membres du tribunal qui la demandent, ainsi
 qu’aux personnes qui paraissent à l’audience.
 8 Il dirige les discussions au sein du tribunal.
@@ -640,20 +642,21 @@ Art. 84
 2. Juge unique
 Les dispositions de l’article 82 sont applicables par analogie au magistrat
 prononçant comme juge unique.
-
-14
-
-Organisation judiciaire – L
-
-131.0.1
-
 Art. 85
 
 3. Greffier
 A. Attributions
 1 Le greffier assume la direction du greffe. Il fait les écritures et tient en
 bon ordre les archives de l’autorité à laquelle il est attaché.
-2 Il collabore à la bonne marche des affaires, assure la rédaction et
+14
+
+Organisation judiciaire – L
+
+131.0.1
+
+2
+
+Il collabore à la bonne marche des affaires, assure la rédaction et
 l’expédition régulière des jugements, décisions et autres actes émanant de
 l’autorité à laquelle il est attaché et les signe.
 3 Il est soumis à l’autorité à laquelle il est attaché et à son président et doit
@@ -687,13 +690,13 @@ Art. 90
 7. Votation
 1 Les tribunaux rendent leurs jugements, prennent leurs décisions et
 procèdent aux nominations à la majorité absolue des voix.
+2 Chaque juge a l’obligation de se prononcer.
+
 15
 
 Organisation judiciaire – L
 
 131.0.1
-
-2 Chaque juge a l’obligation de se prononcer.
 
 Art. 91
 8. Vacances et congés
@@ -730,6 +733,8 @@ Art. 95
 directe de l’administration de la justice.
 2 Il surveille ses membres, ainsi que les autres corps, magistrats et
 collaborateurs de l’ordre judiciaire dans l’exercice de leurs fonctions.
+3 Il donne, d’office ou sur requête, aux corps, magistrats et collaborateurs
+de l’ordre judiciaire les directions nécessaires.
 
 16
 
@@ -737,12 +742,11 @@ Organisation judiciaire – L
 
 131.0.1
 
-3 Il donne, d’office ou sur requête, aux corps, magistrats et collaborateurs
-
-de l’ordre judiciaire les directions nécessaires.
 4 Il peut, en tout temps, demander aux corps, magistrats et collaborateurs
+
 de l’ordre judiciaire, des renseignements sur l’administration de la justice.
 5 Les présidents des tribunaux d’arrondissement et les préfets présentent
+
 chaque année au Tribunal cantonal un rapport détaillé sur l’administration
 de la justice dans leur ressort. Le président de l’Office des juges
 d’instruction fait de même pour ce qui concerne l’activité des juges
@@ -791,12 +795,8 @@ a) lorsqu’ils se sont rendus coupables de violation des devoirs de leur
 fonction, soit intentionnellement, soit par négligence ou imprudence ;
 b) lorsque leur conduite est incompatible avec la dignité de leur fonction ;
 c) lorsqu’ils exercent des fonctions ou professions incompatibles.
-Art. 110
-
-2. Sanctions
-
+Art. 110 2. Sanctions
 1 Les sanctions disciplinaires qui peuvent être infligées aux magistrats et
-
 aux collaborateurs de l’ordre judiciaire sont, suivant la gravité de la faute :
 a) le rappel à l’ordre ;
 b) la censure en particulier ou en présence du corps ;
