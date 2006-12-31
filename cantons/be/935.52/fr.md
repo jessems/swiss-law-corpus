@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.52"
 title: "Lotteriegesetz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/99642/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -297,10 +297,12 @@ administratif au Conseil-exécutif qui statue en dernier ressort.
 8. Peines et mesures administratives
 Art. 31
 Dispositions pénales
-1 Quiconque exploite sans autorisation une tombola ou un loto sera puni de l'amende jusqu'à 10 000
+1 Quiconque exploite sans autorisation une tombola ou un loto sera puni de l'amende [Teneur du 14. 12.
 
-francs.
-2 Les gains illicites seront confisqués conformément à l'article 58 du Code pénal suisse.
+2004].
+2 Les gains illicites seront confisqués conformément aux articles 70 et 71 [Teneur du 14. 12. 2004] du Code
+
+pénal suisse [RS 311.0].
 3 Si l'infraction a été commise dans l'exploitation d'une personne morale, d'une société en nom collectif ou
 
 d'une société en commandite, celle-ci répond solidairement des amendes, des frais et des redevances. En
@@ -316,6 +318,7 @@ Blocage des autorisations
 charges ou aux prescriptions ou qui ne se soumet pas aux ordres exécutoires des autorités de
 surveillance, peut être interdit d'autorisation au sens de la présente loi pendant une durée d'un an au
 moins et de trois ans au plus.
+
 2 Les organisateurs ou leurs organes qui ont été condamnés pour infraction à la loi fédérale ou à la
 
 présente loi ou qui n'ont pas acquitté des redevances ou des émoluments fixés par décision entrée en
@@ -373,8 +376,8 @@ déterminant la compétence financière.
 4 Si un projet est financé à la fois par les moyens ordinaires de l'Etat et par les recettes de loterie, les
 
 deux montants sont additionnés et soumis, dans une même affaire, à l'approbation de l'autorité
-financièrement compétente. Le Conseil-exécutif règle la procédure.
 
+financièrement compétente. Le Conseil-exécutif règle la procédure.
 Art. 38
 Promesses de subvention
 1 Seule l'autorité financièrement compétente peut valablement promettre le versement de subventions.
@@ -438,8 +441,8 @@ proposition du requérant ou de la requérante est susceptible de recours admini
 Grand Conseil et la fixation d'un montant inférieur à la proposition du requérant ou de la requérante, elle
 doit exposer les arguments de ces derniers dans le rapport.
 Art. 44
-Contrôle, restitution des subventions
 
+Contrôle, restitution des subventions
 1 Les bénéficiaires des recettes de loterie sont tenus de fournir des renseignements sur l'affectation des
 
 recettes au service compétent ou à la Direction et de produire tous les documents nécessaires au
@@ -527,6 +530,7 @@ Fonds pour les actions culturelles
 productions culturelles de tous genres.
 Art. 48
 Principes régissant l'octroi des suventions
+
 1 Les subventions financées par le Fonds de loterie et par le Fonds pour les actions culturelles sont
 
 généralement réservées
@@ -557,6 +561,16 @@ versement, par les bénéficiaires, d'une prestation appropriée. [Anciens alin�
 équipements ou à l'entretien des bâtiments. [Anciens alinéas 2 à 4]
 5 Des prêts peuvent également être accordés. [Anciens alinéas 2 à 4]
 
+Art. 48a [Introduit le 25. 6. 2003]
+1 Des subventions périodiques sont accordées sur la base de conventions de prestations à des personnes
+
+morales dont le siège se trouve dans le canton de Berne et qui poursuivent des buts d'utilité publique ou
+de bienfaisance.
+2 Le Conseil-exécutif édicte les dispositions qui concernent les critères déterminants.
+3 La Direction de la police et des affaires militaires conclut les conventions de prestations.
+4 Les subventions périodiques sont limitées à 15 pour cent de la part des bénéfices nets reçue chaque
+
+année par le Fonds de loterie.
 Art. 49
 Participation de la Direction de la police et des affaires militaires
 Le Conseil-exécutif règle la participation de la Direction de la police et des affaires militaires à l'octroi des
@@ -605,7 +619,6 @@ particulier sur les conditions d'octroi et le montant des subventions. [Teneur d
 IV. ... [Abrogé le 25. 6. 2003]
 1. ... [Abrogé le 25. 6. 2003]
 Art. 54 à 56
-
 ... [Abrogés le 25. 6. 2003]
 2. ... [Abrogé le 25. 6. 2003]
 Art. 57 et 58
@@ -638,6 +651,7 @@ droit.
 
 2. Fonds
 Art. 77
+
 Dissolution et nouvelle dénomination de fonds
 1 Le Fonds de la protection du patrimoine rural de la Direction de l'instruction publique et le Fonds des
 
@@ -652,7 +666,6 @@ sports de la Direction de l'instruction publique (administré par l'Office du sp
 manifestations sportives (administré par la Chancellerie d'Etat) et le Fonds du sport militaire et du tir
 (administré par la Direction de la police et des affaires militaires) sont dissous à l'entrée en vigueur de la
 présente loi. Leur fortune est versée au Fonds du sport de la Direction de l'instruction publique.
-
 3. Constitution de la Société coopérative de loterie SEVA
 Art. 78
 Contrat de reprise
@@ -695,6 +708,7 @@ Les textes législatifs suivants sont abrogés:
 1. ordonnance du 1er juillet 1924 portant exécution de la loi fédérale du 8 juin 1923 sur les loteries
 et les paris professionnels;
 2. ordonnance du 3 août 1926 concernant les appareils de jeu à l'argent et les totalisateurs;
+
 3. ordonnance du 21 mai 1946 réglant l'affectation de la part du canton de Berne au rendement des
 concours du Sport-Toto;
 4. ordonnance du 27 août 1986 réglant l'affectation des recettes de loterie.
@@ -702,7 +716,6 @@ Art. 83
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 4 mai 1993
-
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le chancelier: Nuspliger
@@ -721,7 +734,7 @@ ROB 03–121; L sur la mise en œuvre des mesures découlant de l'Examen straté
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
 25.6.2003 L
-ROB 03–120; en vigueur dès le 1. 1. 2004
+ROB 03–120; en vigueur dès le 1. 1. 2004 et le 1. 1. 2007 (art. 48a)
 Dispositions transitoires
 1. La Société coopérative de loterie SEVA est dissoute de par la loi au 1er janvier 2004, pour autant
 que l'assemblée générale ne prononce pas une dissolution anticipée. Un éventuel excédent de
@@ -737,3 +750,5 @@ de l'article 48a.
 13.9.2004 L
 ROB 05–43 (art. 71); L sur le statut particulier du Jura bernois et sur la minorité francophone du district
 bilingue de Bienne (L sur le statut particulier, LStP); en vigueur dès le 1. 1. 2006
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
