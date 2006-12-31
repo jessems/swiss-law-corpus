@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "321.300"
 title: "Gesetz über die Bekämpfung der Tuberkulose"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/3634/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/3635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1082"
 format: "pdf"
 ---
@@ -213,13 +213,15 @@ Bekämpfung der Rindertuberkulose die Überschüsse aus der kantonalen
 Tierseuchenkasse zur Verfügung.
 
 V. Schlussbestimmungen
-§ 20
-Widerhandlungen gegen dieses Gesetz werden mit Haft oder Busse Strafbestimmung
-bestraft.
+§ 20 1)
+Widerhandlungen gegen dieses Gesetz werden mit Busse bestraft.
+
+Strafbestimmung
+
 § 21
 Gegebenenfalls kann der Grosse Rat die in diesem Gesetz enthaltenen Anpassung an die
 eidgenössische
-Bestimmungen der eidgenössischen Gesetzgebung anpassen. 1)
+Bestimmungen der eidgenössischen Gesetzgebung anpassen. 2)
 Gesetzgebung
 § 22
 Dieses Gesetz unterliegt der Genehmigung durch den Bundesrat.
@@ -235,8 +237,11 @@ und Vollzug
 Vom Bundesrat genehmigt am 16. Mai 1952.
 Inkrafttreten: 1. Januar 1952
 
-1) Nebensatz aufgehoben durch § 19 Abs. 2 lit. c des Gesetzes über den Bau,
+1) Fassung gemäss Ziffer I./8. der Übergangsverordnung über die Umsetzung der
 
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 329).
+2) Nebensatz aufgehoben durch § 19 Abs. 2 lit. c des Gesetzes über den Bau,
 Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime
 (Spitalgesetz) vom 19. Oktober 1971, in Kraft seit 1. Januar 1972 (AGS Bd. 7 S.
 724).
