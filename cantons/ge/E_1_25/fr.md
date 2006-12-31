@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 25"
 title: "Loi sur l'avance et le recouvrement des pensions alimentaires"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/178432/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/178434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31705"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ du 22 avril 1977
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
-Art. 1 Organisation
-Il est créé un service cantonal d'avance et de recouvrement des pensions alimentaires (ci-après : service) dont le tuteur général assume la direction.
+Art. 1 (5) Organisation
+Il est créé un service cantonal d'avance et de recouvrement des pensions alimentaires (ci-après : service). Le service est rattaché au département compétent.
 Art. 2 Mission
 1 Sur demande, le service aide de manière adéquate et gratuitement tout créancier d'une pension alimentaire en vue d'obtenir l'exécution des prestations fondées sur un jugement ou
 sur une promesse juridiquement valable.
@@ -37,8 +37,12 @@ Art. 5 (1) Avances
 Principes
 
 1 Le créancier de l'une des contributions d'entretien mentionnées à l'article 6 peut demander au service de faire des avances.
-2 Le droit à l'avance naît le premier du mois suivant celui au cours duquel la convention avec le service est signée. (2)
+2 Le droit à l'avance naît le 1 er du mois suivant celui au cours duquel la convention avec le service est signée. Il prend automatiquement fin au plus tard 36 mois après l'entrée en
+vigueur de la convention et ne peut être renouvelé. Cette durée peut toutefois être exceptionnellement portée à 48 mois si l'avance concerne au moins 1 enfant qui n'a pas atteint l'âge
+de la scolarité enfantine.(5)
 3 Le service peut exiger toute information nécessaire sur la situation financière du créancier.
+4 Le créancier d'une contribution d'entretien en faveur de son enfant peut bénéficier des avances du service si sa fortune ou ses revenus ne dépassent pas les limites que fixe le
+Conseil d'Etat.(5)
 Art. 6 (1) En faveur des enfants
 Donnent droit à des avances :
 a) les pensions allouées au titre de contribution aux frais d'entretien en cas de divorce ou de séparation de corps, dès les mesures provisoires, ou de mesures protectrices de
@@ -72,6 +76,14 @@ Art. 14(1) Couverture des pertes
 Les pertes enregistrées sur les avances qui n'ont pu être recouvrées sont couvertes par des crédits inscrits au budget.
 Art. 15(2) Décompte des montants versés
 Sur demande du bénéficiaire ou du débiteur le service fournit un décompte des montants versés et dus par le débiteur et les avances octroyées au bénéficiaire.
+Art. 16(5) Dispositions transitoires
+Modification du 23 juin 2006
+
+1 Dès son entrée en vigueur, la modification du 23 juin 2006 déploie ses effets pour toute nouvelle demande d'avances présentée au service, ainsi que pour tout versement d'avances
+intervenant depuis moins de 30 mois, respectivement 42 mois en cas de prolongation.
+2 Les avances ayant couru sur une période égale ou supérieure à 30 mois au moment de l'entrée en vigueur de la modification du 23 juin 2006 prennent fin 6 mois après l'entrée en
+vigueur de celle-ci.
+3 Le service est tenu de diffuser à brève échéance l'information adéquate auprès des personnes concernées.
 
 RSG
 
@@ -79,7 +91,7 @@ Intitulé
 
 E 1 25
 
-L sur l'avance et le recouvrement des pensions alimentaires
+L sur l’avance et le recouvrement des pensions alimentaires
 
 Date d'adoption
 
@@ -93,16 +105,17 @@ Entrée en vigueur
 03.10.1985
 11.06.1999
 29.06.2001
+23.06.2006
 
 05.02.1983
 30.11.1985
 01.01.2000
 01.01.2002
+01.01.2007
 
 Modifications :
 1. n. : 8A, 14; n.t. : 5-6, 8, 10-11, 12
 2. n. : 2/2-3, 11A, 15; n.t. : 3/1, 5/2, 7
 3. a. : 13
 4. a. : 8A, 11
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n. : 5/4, 16; n.t. : 1, 5/2
