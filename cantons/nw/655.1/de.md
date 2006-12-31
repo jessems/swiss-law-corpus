@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "655.1"
 title: "Einführungsverordnung zur Bundesgesetzgebung über die Luftfahrt"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/64729/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64731/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12459"
 format: "pdf"
 ---
@@ -73,8 +73,8 @@ Betrieb von Flugplätzen (Art. 37 Luftfahrtgesetz 2 ; Art. 50 und 60 Luftfahrtve
 
 10.
 
-zur Stellungnahme zu Zonenplänen betreffend Beschränkungen des Grundeigentums zugunsten
-eines öffentlichen Flugplatzes oder von Flugsicherungsanlagen (Art. 42 Abs. 2 Luftfahrtgesetz 2 ; Art. 56
+zur Stellungnahme zu Zonenplänen betreffend Beschränkungen des Grundeigentums zugunsten eines
+öffentlichen Flugplatzes oder von Flugsicherungsanlagen (Art. 42 Abs. 2 Luftfahrtgesetz 2 ; Art. 56
 Luftfahrtverordnung 3 );
 
 11.
@@ -232,7 +232,7 @@ STRAF- UND SCHLUSSBESTIMMUNGEN
 Strafnorm
 
 Widerhandlungen gegen Bestimmungen dieser Verordnung und der sich darauf stützenden Verfügungen werden, sofern
-nicht Bundesrecht zur Anwendung gelangt, mit Busse oder Haft bestraft.
+nicht Bundesrecht zur Anwendung gelangt, mit Busse 8 bestraft.
 § 12
 
 Rechtskraft
@@ -280,3 +280,7 @@ Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft
 7
 
 NG 265.5
+
+8
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
