@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "630.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Katastrophenhilfe"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/43769/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8151"
 format: "pdf"
 ---
@@ -41,12 +41,12 @@ verrechnenden Beträge fest.
 
 Art.
 
-2
+2 2
 
 Amt
 
-Das Amt für Zivilschutz und Katastrophenhilfe hat alle Aufgaben wahrzunehmen und Entscheide zu treffen, für die nach
-dem Recht des Bundes oder des Kantons keine andere Instanz zuständig ist.
+Das Amt für Militär und Zivilschutz hat alle Aufgaben wahrzunehmen und Entscheide zu treffen, für die nach dem Recht
+des Bundes oder des Kantons keine andere Instanz zuständig ist.
 II.
 Art.
 
@@ -132,7 +132,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Die regierungsrätlichen Ausführungsbestimmungen zum Gesetz über die Katastrophenhilfe vom 18. Dezember 1989 2
+Die regierungsrätlichen Ausführungsbestimmungen zum Gesetz über die Katastrophenhilfe vom 18. Dezember 1989 3
 werden aufgehoben.
 Art.
 
@@ -141,7 +141,7 @@ Art.
 In-Kraft-Treten
 
 Diese Ausführungsbestimmungen treten gleichzeitig mit der Teilrevision des Gesetzes über die Katastrophenhilfe in
-Kraft 3 .
+Kraft 4 .
 Endnoten
 1
 
@@ -149,8 +149,12 @@ BR 630.100
 
 2
 
-AGS 1990, 2239
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4299; am 1. Januar 2007 in Kraft getreten
 
 3
+
+AGS 1990, 2239
+
+4
 
 1. Januar 2001; In der Beilage zum KA Nr. 51 am 22. Dezember 2000 publiziert.
