@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2005-08-12"
-source: "https://www.lexfind.ch/tolv/83015/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ b) die Einreihung der Stellen nach dem Einreihungsplan (Anhang);
 c) den bewilligten Beschäftigungsgrad jeder Stelle.
 3
 Im Stellenplan wird die Besetzung der Stellen mit den jeweiligen Stelleninhabern und ihrem Beschäftigungsgrad laufend nachgeführt.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 1
 
@@ -203,7 +203,7 @@ b) Information
 Die Anstellungsbehörden, Departemente, Anstalten und Mitarbeiter haben dem
 Amt für Personal und Informatik alle Auskünfte zu erteilen, die für seine Aufgabenerfüllung erforderlich sind.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 3
 
@@ -356,7 +356,7 @@ a) Grundsätze
 Als Überstunden zählt die Arbeitszeit, die auf ausdrückliche Anordnung des
 Vorgesetzten über die persönliche Arbeitsverpflichtung hinaus geleistet wird.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 5
 
@@ -497,7 +497,7 @@ Ferienentschädigung
 
 Mitarbeitern mit unregelmässiger Teilzeitarbeit wird zur Abgeltung des auf die
 Ferien entfallenden Besoldungsanspruchs eine Ferienentschädigung vergütet.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 7
 
@@ -622,17 +622,18 @@ Mutterschaftsurlaub
 
 1
 
-Die Mitarbeiterin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. In Bezug auf die Mutterschaftsentschädigung gelten
-26
-Art. 16b ff. Erwerbsersatzgesetz.
+Die Mitarbeiterin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. Die Mitarbeiterin hat während dem Mutterschaftsurlaub
+Anspruch auf 80 % der Besoldung.
 2
 Dauert das Arbeitsverhältnis zum Zeitpunkt der Niederkunft schon mindestens
 zwei Jahre, hat die Mitarbeiterin Anspruch auf einen Mutterschaftsurlaub von 16
 Wochen. Mindestens 14 Wochen des Mutterschaftsurlaubs müssen nach der Niederkunft bezogen werden. Die Mitarbeiterin hat während des Mutterschaftsurlaubs
 Anspruch auf volle Besoldung.
+3
+Der Erwerbsersatz fällt dem Kanton zu. § 39 Abs. 1 Satz 2 und Abs. 2 Vollzugsverordnung zur Personal- und Besoldungsverordnung gelten sinngemäss.
 § 41
 
-27
+26
 
 Fort- und Weiterbildung
 a) Fortbildung
@@ -642,7 +643,7 @@ a) Fortbildung
 Die Mitarbeiter können während der Arbeitszeit Fortbildungskurse besuchen,
 die vom Amt für Personal und Informatik organisiert oder von den Departementen, Ämtern, Anstalten oder Gerichten angeordnet oder bewilligt werden.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 9
 
@@ -655,7 +656,7 @@ längeren Kursdauer ist eine Bewilligung des Regierungsrates erforderlich.
 Der Kanton trägt die Kurskosten.
 § 42
 
-28
+27
 
 b) Weiterbildung
 
@@ -672,7 +673,7 @@ a) besoldeten Urlaub von höchstens 40 Arbeitstagen im Kalenderjahr zu gewähren
 b) die Beteiligung an den Kosten der Weiterbildung zu bewilligen.
 § 43
 
-29
+28
 
 c) Verpflichtung
 
@@ -763,7 +764,7 @@ VII. Besoldung
 
 § 49
 
-30
+29
 
 Lohn
 a) Grundlage
@@ -776,7 +777,7 @@ Lohnstufe besoldet.
 2
 Der Regierungsrat erlässt Richtlinien über die Einweisung in die Lohnklassen
 und Lohnstufen und über die Besoldung der Auszubildenden.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 11
 
@@ -792,7 +793,7 @@ Die Beförderung in eine höhere Lohnklasse erfolgt auf den Zeitpunkt der Übern
 Die Beförderung in den Lohnstufen erfolgt auf den 1. Januar.
 § 50a
 
-31
+30
 
 Leistungszulage
 
@@ -817,7 +818,7 @@ c) Einsatz der Mitarbeiter nach ihren Fähigkeiten;
 d) Anerkennung und Belohnung der Leistungen der Mitarbeiter.
 § 51a
 
-32
+31
 
 b) Instrumente
 
@@ -835,7 +836,7 @@ den gleichen Aufgaben beschäftigt worden ist.
 § 51b
 1
 
-33
+32
 
 c) Ablauf
 
@@ -852,7 +853,7 @@ des Gerichtspräsidenten.
 145.111
 § 52
 
-34
+33
 
 d) Durchführung
 
@@ -902,7 +903,7 @@ wird der besoldete Urlaub anteilmässig festgesetzt.
 
 § 55
 
-35
+34
 
 Familienzulage
 a) Voraussetzungen
@@ -919,14 +920,14 @@ Gesetz über die Familienzulagen überein. Der Anspruch, der Unterhaltsbeiträge
 voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.- pro
 Kalenderjahr betragen.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 13
 
 145.111
 § 56
 
-36
+35
 
 b) Höhe
 
@@ -938,7 +939,7 @@ beträgt die Familienzulage Fr. 170.- pro Monat.
 Die Familienzulage nach § 55 Abs. 1 Buchstabe c beträgt Fr. 100.- pro Monat.
 § 57
 
-37
+36
 
 c) Anteil
 
@@ -951,7 +952,7 @@ Wenn der Mitarbeiter Teilzeitarbeit leistet, wird die Familienzulage anteilmäss
 wird keine Familienzulage ausgerichtet.
 § 58
 
-38
+37
 
 d) Meldepflicht
 
@@ -972,7 +973,7 @@ Wird der Lohn aufgrund der tatsächlich geleisteten Arbeitszeit festgesetzt, hat
 der Mitarbeiter die Abrechnung monatlich seinem Vorgesetzten einzureichen.
 § 61
 
-39
+38
 
 Zahlungen
 
@@ -1058,7 +1059,7 @@ Verbesserungsvorschläge
 Wird die Organisation oder der Arbeitsablauf auf Vorschlag eines Mitarbeiters
 wesentlich verbessert, kann ihm der Regierungsrat eine angemessene Vergütung
 zusprechen.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 15
 
@@ -1092,7 +1093,7 @@ die Kosten der Reise mit den öffentlichen Verkehrsmitteln ersetzt.
 Anrechenbar sind die mit dem Halbtaxabonnement verbilligten Fahrkarten.
 § 71
 
-40
+39
 
 Privatfahrzeuge
 a) Benützung für Dienstfahrten
@@ -1106,7 +1107,7 @@ Bedingt die Aufgabenerfüllung des Mitarbeiters die regelmässige Benützung
 eines Privatfahrzeuges für Dienstfahrten, ist eine Bewilligung des Regierungsrates erforderlich. Sie wird erteilt, wenn der Mitarbeiter in der Regel an mindestens drei Tagen pro Woche Dienstfahrten zu besorgen hat.
 § 72
 
-41
+40
 
 b) Kostenersatz
 
@@ -1120,7 +1121,7 @@ Bewilligung zur regelmässigen Benützung eines Privatfahrzeuges für Dienstfahr
 reduzierte Parkgebühr in Rechnung gestellt und werden die erforderlichen auswärtigen Parkgebühren ersetzt
 § 73
 
-42
+41
 
 Auswärtige Verpflegung
 
@@ -1135,7 +1136,7 @@ Fr. 20.16
 145.111
 § 74
 
-43
+42
 
 Auswärtige Übernachtung
 
@@ -1196,7 +1197,7 @@ werden auf den 1. Januar 1992 in öffentlich-rechtliche Verträge überführt.
 Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach
 bisherigem Recht berechnet. Nach neuem Recht gelten als Dienstjahre zwölf
 Monate öffentlich-rechtlichen Dienstes beim Kanton.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 17
 
@@ -1207,7 +1208,7 @@ Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieser Verordnung werden die Ausführungsvorschriften zur
 Verordnung über die Besoldung der Behörden und das Dienstverhältnis des
-44
+43
 Staatspersonals vom 17. September 1973 und alle dem neuen Recht widersprechenden Vorschriften aufgehoben.
 § 81
 1
@@ -1217,14 +1218,14 @@ Inkrafttreten
 Diese Verordnung wird zusammen mit dem Einreihungsplan im Anhang im
 Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 2
-45
+44
 Sie tritt am 1. Januar 1992 in Kraft.
 
 18
 
 145.111
 Anhang:
-46
+45
 Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien
 
 Gehaltsklasse
@@ -1371,7 +1372,7 @@ Psychologe
 Schulinspektor
 Internatserzieher
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 Gerichtspräsident
 
@@ -1629,7 +1630,7 @@ Forst-/Landwirtschaftl.
 Angestellter
 Hauswirtschaftl. Angestellter
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 21
 
@@ -1694,7 +1695,8 @@ Hauswirtschaftl. Gehilfe
 
 GS 18-175 mit Änderungen vom 16. November 1993 (GS 18-372), vom 4. November 1997
 (GS 19-234), vom 27. Juni 2000 (GS 19-621), vom 19. Dezember 2000 (GS 19-651), vom 10.
-Dezember 2003 (Abl 2003 2047), vom 14. Dezember 2004 (Abl 2004 2102) und vom 9. August 2005 (Abl 2005 1300).
+Dezember 2003 (GS 20-472), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS
+21-31) und vom 7. November 2006 (GS 21-94).
 2
 SRSZ 145.110.
 3
@@ -1747,60 +1749,58 @@ Abs. 1 in der Fassung vom 27. Juni 2000.
 24
 Abs. 2 in der Fassung vom 10. Dezember 2003.
 25
-Fassung vom 9. August 2005; Abs. 3 aufgehoben.
+Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 7. November 2006; Abs. 2 in der Fassung vom 9. August 2005.
 26
-SR 834.1.
-27
 Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 10. Dezember 2003. Bisheriger Abs.
 2 wird zu Abs. 3.
-28
+27
 Abs. 3 Bst. a in der Fassung vom 10. Dezember 2003.
-29
+28
 Fassung vom 10. Dezember 2003.
-30
+29
 Fassung vom 27. Juni 2000.
+30
+Neu eingefügt am 10. Dezember 2003.
 31
 Neu eingefügt am 10. Dezember 2003.
 32
 Neu eingefügt am 10. Dezember 2003.
 33
-Neu eingefügt am 10. Dezember 2003.
-34
 Überschrift in der Fassung vom 10. Dezember 2003.
-35
+34
 Abs. 1 Bst. b und Abs. 3 aufgehoben am 14. Dezember 2004.
+35
+Abs. 1 in der Fassung vom 14. Dezember 2004.
 36
 Abs. 1 in der Fassung vom 14. Dezember 2004.
 37
-Abs. 1 in der Fassung vom 14. Dezember 2004.
-38
 Fassung vom 10. Dezember 2003.
-39
+38
 Abs. 2 in der Fassung vom 27. Juni 2000.
-40
+39
 Fassung vom 4. November 1997.
-41
+40
 Abs. 1 in der Fassung vom 19. Dezember 2000 und Abs. 2 in der Fassung vom 4. November
 1997.
-42
+41
 Abs. 1 Bst. c in der Fassung vom 19. Dezember 2000 und Abs. 2 Bst. a-c in der Fassung vom
 16. November 1993.
-43
+42
 Abs. 2 und 3 aufgehoben am 14. Dezember 2004.
-44
+43
 GS 16-327.
-45
+44
 In Kraft getreten am 1. Januar 1992 (Abl 1992 21); Änderung vom 16. November 1993 am
 1. Januar 1994 (Abl 1993 1473), vom 4. November 1997 am 1. Januar 1998 (Abl 1997 1680),
 vom 27. Juni 2000 am 1. Juli 2000 (Abl 2000 1006), vom 19. Dezember 2000 am 1. Januar
 2001 (Abl 2000 2014), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2049) vom 14.
-Dezember 2004 am 1. April 2005 (Abl 2004 2103) und vom 9. August 2005 am 12. August
-2005 (Abl 2005 1301).
-46
+Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005
+(Abl 2005 1301) und vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995).
+45
 Funktionseinreihungen der Rubrik „Erziehung und Soziales“ in den Gehaltsklassen 15 bis 21
 gemäss dem Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000 (SRSZ 145.112) geändert (Abl 2000 993).
 14
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 23
