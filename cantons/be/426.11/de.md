@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "de"
-version: "2003-05-01"
-source: "https://www.lexfind.ch/tolv/117394/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -23,21 +23,32 @@ Zweck
 Dieses Gesetz bezweckt
 a
 
-b
-c
-d
-e
-f
-g
-
 die natürlichen und naturnahen Lebensräume der wildlebenden einheimischen Tiere und
 Pflanzen je für sich und als Lebensraumverbund zu schützen, wo nötig wiederherzustellen oder
 zu schaffen;
+
+b
+
 die einheimische Tier- und Pflanzenwelt zu erhalten und zu fördern;
+
+c
+
 das Gleichgewicht im Naturhaushalt zu bewahren oder wiederherzustellen;
+
+d
+
 Störungen in empfindlichen Lebensräumen zu vermindern;
+
+e
+
 umwelt- und standortgerechte Nutzungsweisen zu fördern;
+
+f
+
 schutzwürdige geologische Objekte zu sichern und
+
+g
+
 das Verständnis für die Zusammenhänge in der Natur zu wecken.
 
 Art. 2
@@ -53,29 +64,54 @@ Art. 3
 Aufgaben und Massnahmen
 Die Aufgaben und Massnahmen des Naturschutzes sind insbesondere
 a
-b
-c
 
 die Sicherung von schutzwürdigen Gebieten,
+
+b
+
 die Sicherung von schutzwürdigen botanischen und geologischen Objekten,
+
+c
+
 die Bezeichnung der seltenen oder bedrohten Pflanzen- und Tierarten und die Umschreibung
 ihres Schutzes,
-d der Landerwerb zur Erfüllung und Durchführung von naturschützerischen Aufgaben und
+
+d
+
+der Landerwerb zur Erfüllung und Durchführung von naturschützerischen Aufgaben und
 Massnahmen,
-e der Abschluss von Vereinbarungen zur angepassten Nutzung von Ausgleichsflächen,
+
+e
+
+der Abschluss von Vereinbarungen zur angepassten Nutzung von Ausgleichsflächen,
+
 f
+
 die Durchführung von naturschützerischen Pflege-, Gestaltungs- und
 Wiederherstellungsmassnahmen,
-g die Erstellung von Inventaren,
-h die Berücksichtigung des Naturschutzes bei Planungen und Projekten,
+
+g
+
+die Erstellung von Inventaren,
+
+h
+
+die Berücksichtigung des Naturschutzes bei Planungen und Projekten,
+
 i
+
 die Beschaffung von naturschützerischen Grundlagen,
-k die Unterstützung der Tätigkeit von Naturschutzorganisationen,
+
+k
+
+die Unterstützung der Tätigkeit von Naturschutzorganisationen,
+
 l
+
 die Förderung der Kenntnisse über die Natur und die ökologischen Zusammenhänge bei der
 Bevölkerung,
-m die Überprüfung des Erfolges der Massnahmen dieses Gesetzes.
 
+m die Überprüfung des Erfolges der Massnahmen dieses Gesetzes.
 Art. 4
 Verträge
 1. Grundsatz
@@ -103,9 +139,11 @@ Schutzbeschlüsse
 1 Die Sicherung von schutzwürdigen Gebieten und Objekten erfolgt durch Unterschutzstellung, wenn
 
 a
-b
 
 die betroffenen Grundeigentümer und Gemeinden der Unterschutzstellung schriftlich zustimmen;
+
+b
+
 in Gebieten von nationaler oder regionaler Bedeutung eine vertragliche Regelung nicht möglich
 oder nicht wirksam ist. Der Regierungsrat regelt die Mitwirkung der betroffenen Grundeigentümer
 und Gemeinden an diesem Verfahren in einer Verordnung.
@@ -131,13 +169,13 @@ Art. 8
 Einreihung
 1 Die schutzwürdigen Gebiete und Objekte werden nach ihrer Bedeutung eingereiht.
 2 Unterschieden wird zwischen nationaler, regionaler und lokaler Bedeutung.
+
 3 Solange der Bund oder der Kanton nichts anderes bestimmt haben, gelten schutzwürdige Gebiete und
 
 Objekte als lokal bedeutend.
 Art. 9
 Inventare
 1. Zuständigkeit
-
 1 Der Kanton erstellt und führt Inventare über schutzwürdige Gebiete und Objekte von nationaler und
 
 regionaler Bedeutung.
@@ -149,9 +187,10 @@ erstellen und führen.
 Gemeindeinventare.
 Art. 10
 2. Funktion
-1 Die kantonalen und kommunalen Inventare über schutzwürdige Gebiete und Objekte haben vorbehältlich
+1 Die kantonalen und kommunalen Inventare über schutzwürdige Gebiete und Objekte haben
 
-besonderer gesetzlicher Regelungen nur hinweisende Funktion und binden weder Behörden noch Private.
+vorbehältlich besonderer gesetzlicher Regelungen nur hinweisende Funktion und binden weder Behörden
+noch Private.
 2 Sie sind öffentlich und können von jedermann eingesehen werden.
 
 Art. 11
@@ -173,17 +212,27 @@ Organe
 1 Der Vollzug der Naturschutzgesetzgebung obliegt insbesondere
 
 a
-b
-c
-d
-e
-f
 
 dem Regierungsrat,
+
+b
+
 der Volkswirtschaftsdirektion,
+
+c
+
 der zuständigen Stelle dieser Direktion [Fassung vom 29. 10. 1997]
+
+d
+
 den Gemeinden,
+
+e
+
 den vom Regierungsrat bezeichneten Organen der Naturschutzaufsicht und
+
+f
+
 den beauftragten Naturschutzorganisationen im Rahmen ihres Auftrages.
 
 2 Vorbehalten bleibt die Zuständigkeit anderer Direktionen und Amtsstellen in den gesetzlich
@@ -196,10 +245,12 @@ Aufgaben
 2 Der Regierungsrat
 
 a
-b
 
 stellt schutzwürdige Gebiete und Objekte von nationaler und regionaler Bedeutung unter Schutz
 und erlässt die erforderlichen Schutzvorschriften;
+
+b
+
 entscheidet über die Erteilung des Enteignungsrechts an die Volkswirtschaftsdirektion oder die
 Gemeinde, wenn zur Erreichung des Schutzzieles der Erwerb von Grundstücken oder dinglichen,
 obligatorischen oder nachbarlichen Rechten nötig ist.
@@ -207,64 +258,103 @@ obligatorischen oder nachbarlichen Rechten nötig ist.
 Art. 14
 2. Volkswirtschaftsdirektion
 1 Die Volkswirtschaftsdirektion ist Aufsichtsbehörde auf dem Gebiet des Naturschutzes.
-
 2 Ihre zuständige Stelle ernennt die kantonalen und freiwilligen Naturschutzaufseherinnen und -aufseher
 
-und regelt im Einvernehmen mit der Finanzdirektion die Anstellungsbedingungen. [Fassung vom 21. 6. 1995]
+und regelt im Einvernehmen mit der Finanzdirektion die Anstellungsbedingungen. [Fassung vom 21. 6.
+1995]
 3 Sie vertritt den Kanton in Rechtsstreiten.
 
 Art. 15
-3. Naturschutzinspektorat
-1 Das Naturschutzinspektorat ist die kantonale Fachstelle für Naturschutz.
-2 Ihm obliegen der Vollzug der Naturschutzvorschriften sowie die Koordination der Massnahmen, soweit
+Kantonale Fachstelle für Naturschutz [Fassung vom 29. 10. 1997]
+1 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] ist die kantonale
+
+Fachstelle für Naturschutz.
+2 Ihr obliegen der Vollzug der Naturschutzvorschriften sowie die Koordination der Massnahmen, soweit
 
 die Gesetzgebung nichts anderes bestimmt oder der Regierungsrat keine besondere Regelung trifft.
 3 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997]
 
 a
-b
-c
 
 bereitet die Unterschutzstellungen durch den Regierungsrat vor;
+
+b
+
 erlässt die erforderlichen Verfügungen;
+
+c
+
 erteilt Ausnahmebewilligungen, soweit nicht Naturschutzgebiete oder Naturschutzobjekte von
 lokaler Bedeutung betroffen sind;
-d sorgt für die nötigen Gestaltungs- und Unterhaltsmassnahmen in Naturschutzgebieten von
+
+d
+
+sorgt für die nötigen Gestaltungs- und Unterhaltsmassnahmen in Naturschutzgebieten von
 nationaler und regionaler Bedeutung;
-e schliesst im Rahmen seiner Finanzkompetenz Vereinbarungen über die Erhaltung, Nutzung und
+
+e
+
+schliesst im Rahmen ihrer Finanzkompetenz Vereinbarungen über die Erhaltung, Nutzung und
 Bewirtschaftung von Naturschutzgebieten, Naturschutzobjekten und Ausgleichsflächen von
 nationaler und regionaler Bedeutung ab;
+
 f
-richtet im Rahmen seiner Finanzkompetenz Abgeltungen, Entschädigungen und Beiträge aus;
-g berät und unterstützt die Gemeinden auf dem Gebiet des Naturschutzes;
-h führt die Inventare über schutzwürdige Gebiete und Objekte von nationaler und regionaler
+
+richtet im Rahmen ihrer Finanzkompetenz Abgeltungen, Entschädigungen und Beiträge aus;
+
+g
+
+berät und unterstützt die Gemeinden auf dem Gebiet des Naturschutzes;
+
+h
+
+führt die Inventare über schutzwürdige Gebiete und Objekte von nationaler und regionaler
 Bedeutung;
+
 i
+
 weist den Organen der Naturschutzaufsicht im Einvernehmen mit der zuständigen Fachstelle
 naturschützerische Aufgaben zu; [Fassung vom 25. 3. 2002]
-k verfasst Mitberichte zu Plänen und Vorhaben;
+
+k
+
+verfasst Mitberichte zu Plänen und Vorhaben;
+
 l
+
 beschafft die naturschützerischen Grundlagen;
+
 m informiert die Bevölkerung und die Vollzugsorgane über die Belange des Naturschutzes und führt
 Ausbildungsveranstaltungen durch;
-n führt die Erfolgskontrolle der angeordneten Massnahmen durch.
+n
+
+führt die Erfolgskontrolle der angeordneten Massnahmen durch.
+
 Art. 16
 4. Gemeinden
 1 Den Gemeinden obliegt der Vollzug der Naturschutzgesetzgebung auf lokaler Ebene.
 2 Die Gemeinden
 
 a
-b
-c
-d
-e
 
 sichern die schutzwürdigen Gebiete und Objekte von lokaler Bedeutung und beschliessen über
 ihre Unterschutzstellung;
+
+b
+
 erlassen die erforderlichen Verfügungen;
+
+c
+
 können Vereinbarungen über die Erhaltung, Nutzung und Bewirtschaftung abschliessen,
 insbesondere für Ausgleichsflächen von lokaler Bedeutung;
+
+d
+
 können Abgeltungen, Entschädigungen und Beiträge ausrichten;
+
+e
+
 können die Inventare über schutzwürdige Gebiete und Objekte von lokaler Bedeutung führen.
 
 Art. 17
@@ -276,12 +366,14 @@ a
 die freiwilligen Naturschutzaufseherinnen und -aufseher sowie subsidiär durch die [Fassung vom
 25. 3. 2002]
 
-b übrigen kantonalen und kommunalen Polizeiorgane. [Fassung vom 25. 3. 2002]
+b
+
+übrigen kantonalen und kommunalen Polizeiorgane. [Fassung vom 25. 3. 2002]
+
 c-d ... [Aufgehoben am 25. 3. 2002]
-2 Die Organe der Naturschutzaufsicht erfüllen die ihnen zugewiesenen Aufgaben. [Entspricht dem bisherigen
+2 Die Organe der Naturschutzaufsicht erfüllen die ihnen zugewiesenen Aufgaben. [Entspricht dem
 
-Absatz 1]
-
+bisherigen Absatz 1]
 3 Sie vertreten sich gegenseitig, wo es die Aufgabe erlaubt oder die Situation es erfordert. [Fassung vom
 
 25. 3. 2002]
@@ -292,19 +384,31 @@ Art. 18
 Der Kanton und die Gemeinden können Organisationen des Naturschutzes, Fachstellen und
 Fachpersonen Aufgaben übertragen in den Bereichen
 a
-b
-c
-d
-e
-f
-g
 
 Beratung,
+
+b
+
 Ausbildung und Information,
+
+c
+
 Grundlagenbeschaffung,
+
+d
+
 Aufnahme und Inventarisierung,
+
+e
+
 Vorbereitung von Vereinbarungen,
+
+f
+
 Pflege und Gestaltung sowie
+
+g
+
 Kontrolle.
 
 2. Schutzbereiche und Unterschutzstellung
@@ -342,13 +446,12 @@ zu vernetzen.
 
 Verbesserung des Naturhaushaltes beitragen, insbesondere in intensiv genutzten Gebieten inner- und
 ausserhalb der Siedlungen.
-4 Nebst schützenswerten Flächen, wie Feucht- und Nassstandorten, Bachufern und Magerstandorten, sind
+4 Nebst schützenswerten Flächen, wie Feucht- und Nassstandorten, Bachufern und Magerstandorten,
 
-insbesondere Böschungen, hochstämmige Obstgärten, Wässermatten, Raine und Randstreifen entlang
-von Bächen, Waldrändern, Hecken, Äckern und Grünland als ökologische Ausgleichsflächen
+sind insbesondere Böschungen, hochstämmige Obstgärten, Wässermatten, Raine und Randstreifen
+entlang von Bächen, Waldrändern, Hecken, Äckern und Grünland als ökologische Ausgleichsflächen
 auszuscheiden oder neu anzulegen.
 Art. 22
-
 Trockenstandorte, Feuchtgebiete und artenreiche Fettwiesen
 1. Förderung
 1 Der Kanton fördert die Erhaltung und Pflege von Trockenstandorten, Feuchtgebieten und artenreichen
@@ -377,13 +480,19 @@ Art. 24
 1 Die ordentlichen Bewirtschaftungsbeiträge des Kantons richten sich nach
 
 a
-b
-c
-d
 
 dem Bewirtschaftungsaufwand,
+
+b
+
 der biologischen Ausprägung,
+
+c
+
 der Nutzungsart und
+
+d
+
 der Fläche des beitragsberechtigten Gebietes.
 
 2 Der Regierungsrat setzt die Beitragssätze fest und passt sie auf Beginn des folgenden Jahres der
@@ -395,6 +504,7 @@ Voranschlag der für Naturschutz zuständigen Stelle der Volkswirtschaftsdirekti
 1997] aufgenommen.
 Art. 25
 3.2 Einmalige Beiträge
+
 1 An Massnahmen zur Verminderung einer übermässigen Verbuschung von Trockenstandorten und
 
 Feuchtgebieten kann der Kanton einmalige Beiträge ausrichten.
@@ -417,7 +527,6 @@ Festsetzung in einer anfechtbaren Verfügung verlangen.
 Art. 27
 Hecken und Feldgehölze
 1. Schutz
-
 1 Hecken und Feldgehölze sind in ihrem Bestand geschützt.
 2 Über Ausnahmen vom Beseitigungsverbot entscheidet die Regierungsstatthalterin oder der
 
@@ -434,9 +543,9 @@ und Bäumen.
 2.2 Schutz von geologischen und botanischen Objekten
 Art. 29
 Zuständigkeit
-1 Der Kanton sorgt für Schutz und Unterhalt der geologischen und botanischen Objekte von nationaler und
+1 Der Kanton sorgt für Schutz und Unterhalt der geologischen und botanischen Objekte von nationaler
 
-regionaler Bedeutung.
+und regionaler Bedeutung.
 2 Die Gemeinden sorgen für Schutz und Unterhalt der geologischen und botanischen Objekte von lokaler
 
 Bedeutung.
@@ -455,12 +564,14 @@ Art. 31
 Artenschutz
 1. Geschützte Pflanzen und Tiere
 1 Der Kanton trifft Massnahmen zur Erhaltung seltener oder bedrohter Pflanzen- und Tierarten.
+
 2 Der Regierungsrat bezeichnet durch Verordnung die Pflanzen und Tiere, die zusätzlich zu den vom
 
 Bundesrecht genannten geschützt sind.
-3 Er legt die erforderlichen Schutzmassnahmen fest, soweit sie für das ganze Kantonsgebiet gelten. In den
+3 Er legt die erforderlichen Schutzmassnahmen fest, soweit sie für das ganze Kantonsgebiet gelten. In
 
-übrigen Fällen ist die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] zuständig.
+den übrigen Fällen ist die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10.
+1997]zuständig.
 4 Das Naturschutzinspektorat kann widerrechtlich behändigte Pflanzen und Tiere beschlagnahmen und
 
 fehlbare Personen um Ersatz innert Frist verpflichten, unter Androhung der Ersatzvornahme. In
@@ -471,21 +582,22 @@ Art. 32
 
 Gründen Ausnahmen bewilligen
 a
-b
 
 zum Sammeln von geschützten Pflanzen;
+
+b
+
 zum Fangen, Halten, Töten, Ausstopfen oder Präparieren von geschützten Tieren, für welche die
 Jagdgesetzgebung nicht gilt.
 
 2 Als wichtige Gründe gelten namentlich wissenschaftliche Zwecke sowie Lehr- und Heilzwecke.
 
 Art. 33
-
 Wildwachsende Pflanzen
 1 Das Sammeln wildwachsender Pflanzen (einschliesslich Früchten, Pilzen, Moosen und Flechten) zu
 
 Erwerbszwecken erfordert eine Bewilligung der zuständigen Stelle der Volkswirtschaftsdirektion [Fassung
-vom 29. 10. 1997] . Ausgenommen sind die ordentliche land- und forstwirtschaftliche Nutzung und das
+vom 29. 10. 1997]. Ausgenommen sind die ordentliche land- und forstwirtschaftliche Nutzung und das
 Sammeln von Pilzen, Beeren, Tee- und Heilkräutern in ortsüblichem Umfang.
 2 Der Regierungsrat erlässt nähere Vorschriften.
 
@@ -519,7 +631,7 @@ Schutzziel und die Schutzmassnahmen.
 Schutzbeschlüsse.
 4 Unterschutzstellungen können bei der zuständigen Stelle der Volkswirtschaftsdirektion [Fassung vom 29.
 
-10. 1997] oder der Gemeinde beantragt werden.
+10. 1997]oder der Gemeinde beantragt werden.
 
 Art. 37
 2. Einspracheverfahren
@@ -545,29 +657,30 @@ Personen, die durch den Schutzbeschluss in eigenen schützenswerten Interessen b
 
 b
 
-c
-
 private Organisationen in Form einer juristischen Person, wenn sie seit mindestens fünf Jahren
 bestehen und die Wahrung von Anliegen des Naturschutzes nach den Statuten zu ihren
 dauernden Hauptaufgaben gehört,
+
+c
+
 die Behörden der Gemeinden und die Organe von Gemeindeverbindungen, des Kantons und des
 Bundes zur Wahrung der ihnen anvertrauten öffentlichen Interessen.
 
 3 Das Verfahren richtet sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG
 
-155.21] .
+155.21].
 
 Art. 39
 2.3 Einspracheerledigung
-1 Die Gemeinde schickt die Einsprache an das Naturschutzinspektorat. Dieses leitet sie zusammen mit
+1 Die Gemeinde schickt die Einsprache an die zuständige Stelle der Volkswirtschaftsdirektion [Fassung
 
-seiner Stellungnahme an die Volkswirtschaftsdirektion weiter. Es kann vorgängig
-Einspracheverhandlungen durchführen.
-2 Über Einsprachen entscheidet die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10.
+vom 29. 10. 1997]. Diese leitet sie zusammen mit ihrer Stellungnahme an die Volkswirtschaftsdirektion
 
-1997] . Gegen ihren Entscheid können die Einsprecher beim Regierungsrat nach den Vorschriften des
+weiter. Sie kann vorgängig Einspracheverhandlungen durchführen.
+2 Über Einsprachen entscheidet die Volkswirtschaftsdirektion. Gegen ihren Entscheid können die
 
-Gesetzes über die Verwaltungsrechtspflege Beschwerde erheben.
+Einsprecher beim Regierungsrat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege
+Beschwerde erheben.
 3 Soweit öffentlich aufgelegte Pläne oder Vorschriften vor der Unterschutzstellung geändert werden, ist
 
 den unmittelbar Betroffenen Kenntnis und Gelegenheit zur Einsprache oder Beschwerde zu geben.
@@ -589,6 +702,7 @@ sinngemäss. Die Regierungsstatthalterin oder der Regierungsstatthalter teilt de
 Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] Ausnahmen mit.
 3. Besondere Massnahmen und Finanzierung
 3.1 Durchsetzung
+
 Art. 42
 Beratung
 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] berät und unterstützt die
@@ -607,7 +721,6 @@ erforderlich sind.
 3 Sie ordnen die Wiederherstellung des rechtmässigen Zustandes und vorläufige Massnahmen an.
 
 Art. 44
-
 2. Vorläufige Massnahmen
 1 Ist ein schutzwürdiges oder ein geschütztes Gebiet oder Objekt gefährdet, so verfügt die zuständige
 
@@ -652,6 +765,7 @@ Verhältnis zum Enteignungsgesetz
 1 Soweit dieses Gesetz nicht ergänzende oder abweichende Vorschriften aufstellt, gilt für die formelle und
 
 die materielle Enteignung das Enteignungsgesetz.
+
 2 Vorbehalten bleibt die Enteignungsgesetzgebung des Bundes.
 
 Art. 48
@@ -668,7 +782,6 @@ Entschädigungsanspruch, wenn sie in ihrer Wirkung einer Enteignung gleichkommen
 
 Eigentumsbeschränkungen verfügt wurden.
 Art. 50
-
 Verzicht und Verjährung
 Hinsichtlich Verzicht auf Enteignung und Verjährung von Entschädigungsansprüchen gelten die
 Vorschriften des Baugesetzes sinngemäss.
@@ -685,9 +798,11 @@ Unterstützung der Gemeinden
 [BSG 721.0] unterstützen mit [Absatz 1 Fassung vom 18. 6. 1997]
 
 a
-b
 
 Beiträgen an Aufwendungen der Inventarisierung,
+
+b
+
 Beiträgen an die Arbeiten der Unterschutzstellung, der Pflege und der Gestaltung. [Fassung vom
 27. 11. 2000]
 
@@ -714,10 +829,11 @@ Ersatzeinnahmen oder Beiträge Dritter gedeckt wird.
 3 Abgeltungen und Entschädigungen werden zusammen ausgerichtet, wenn die Voraussetzungen erfüllt
 
 sind.
-4 Die benötigten Mittel für die Ausrichtung von Abgeltungen und Entschädigungen werden alljährlich in den
+4 Die benötigten Mittel für die Ausrichtung von Abgeltungen und Entschädigungen werden alljährlich in
 
-Voranschlag der zuständigen Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997]
+den Voranschlag der zuständigen Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997]
 aufgenommen.
+
 5 Die in Verträgen vereinbarten Abgeltungen und Entschädigungen werden auf Beginn des folgenden
 
 Jahres der Teuerung angepasst, sobald diese zehn Prozent erreicht hat.
@@ -735,29 +851,36 @@ Unterstützung von Organisationen
 Der Kanton kann Organisationen, die im Interesse des Naturschutzes tätig sind, einmalige oder jährliche
 Unterstützungsbeiträge ausrichten.
 Art. 56
-
 Rückerstattung
 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] verfügt die Rückerstattung
 von Staatsleistungen, die zu Unrecht bezogen wurden.
 4. Strafen
 Art. 57
 Straftatbestände
-1 Mit Busse von 100 Franken bis 20 000 Franken wird bestraft, wer
+1 Mit Busse von 100 Franken bis 50 000 Franken [Fassung vom 14. 12. 2004] wird bestraft, wer
 
 a
-b
-c
-d
-e
 
 ein Naturschutzgebiet oder Naturschutzobjekt beschädigt oder zerstört;
+
+b
+
 einem Verbot oder einer Massnahme zuwiderhandelt, die aufgrund der Artikel 31, 36 oder 41
 angeordnet worden sind;
+
+c
+
 unbefugt eine Handlung vornimmt, die nach diesem Gesetz bewilligungspflichtig ist;
+
+d
+
 eine Bewilligung überschreitet oder
+
+e
+
 vollstreckbaren Anordnungen, die ihm gegenüber ergangen sind, nicht nachkommt.
 
-2 In schweren Fällen kann überdies auf Haft erkannt werden.
+2 In schweren Fällen kann auf Busse bis zu 100 000 Franken erkannt werden. [Fassung vom 14. 12. 2004]
 3 In besonders leichten Fällen kann von Strafe Umgang genommen werden.
 
 Art. 58
@@ -779,18 +902,23 @@ Zuständigkeit der Volkswirtschaftsdirektion
 1 Bei der Volkswirtschaftsdirektion kann Beschwerde erhoben werden gegen Verfügungen über
 
 a
-b
-
-c
-d
 
 vorläufige Massnahmen, Bewilligungen, Ausnahmen, Beschlagnahmung, Wiederherstellung und
 Ersatz,
+
+b
+
 den Abschluss oder die Weiterführung von Bewirtschaftungsverträgen für Trockenstandorte,
 Feuchtgebiete und artenreiche Fettwiesen von nationaler oder regionaler Bedeutung sowie über
 die Beitragsbemessung, die Bewirtschaftungsauflagen und die Nutzungsbeschränkungen im
 Zusammenhang mit solchen Verträgen,
+
+c
+
 Abgeltungen und Entschädigungen,
+
+d
+
 die Beitragsrückforderung.
 
 2 Zur Beschwerde befugt sind in den Fällen von Buchstabe a auch die zuständigen Gemeindebehörden
@@ -805,8 +933,7 @@ Regierungsstatthalterämtern mit.
 Art. 61
 Beschwerdeverfahren
 Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes über die
-
-Verwaltungsrechtspflege [BSG 155.21] .
+Verwaltungsrechtspflege [BSG 155.21].
 6. Vollzug
 Art. 62
 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
@@ -825,7 +952,8 @@ Art. 65
 Änderung eines Erlasses
 Mit dem Inkrafttreten dieses Gesetzes wird folgender Erlass geändert:
 Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge [Aufgehoben durch Kantonales
-Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1] .
+Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1].
+
 Art. 66
 Anpassung von Vorschriften und Plänen
 1 Die Vorschriften und Pläne der Gemeinden und Regionen sind, soweit nötig, spätestens bei der
@@ -838,12 +966,21 @@ Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
 Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 3993 vom 17. November 1993:
+
 Inkraftsetzung auf den 1. Januar 1994
 Anhang
-15. 9. 1992 G GS 1993/5, in Kraft am 1. 1. 1994
+15.9.1992 G
+GS 1993/5, in Kraft am 1. 1. 1994
 Änderungen
-21. 6. 1995 G Fischereigesetz, BAG 95–110 (Art. 72), in Kraft am 1. 1. 1996
-18. 6. 1997 G Baugesetz, BAG 97–130 (III.), in Kraft am 1. 1. 1998
-29. 10. 1997 V BAG 97–94, in Kraft am 1. 1. 1998
-27. 11. 2000 G über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
-25. 3. 2002 G über Jagd und Wildtierschutz, BAG 02–68 (Art. 36), in Kraft am 1. 5. 2003
+21.6.1995 G
+Fischereigesetz, BAG 95–110 (Art. 72), in Kraft am 1. 1. 1996
+18.6.1997 G
+Baugesetz, BAG 97–130 (III.), in Kraft am 1. 1. 1998
+29.10.1997 V
+BAG 97–94, in Kraft am 1. 1. 1998
+27.11.2000 G
+über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
+25.3.2002 G
+über Jagd und Wildtierschutz, BAG 02–68 (Art. 36), in Kraft am 1. 5. 2003
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
