@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.10"
 title: "Loi sur les routes et voies publiques"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/53561/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/53563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10082"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur les routes et voies publiques (LRVP)
 
 Etat au
-31 mai 2005
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 décrète:
@@ -117,7 +118,6 @@ charge de l'Etat, ainsi que les aides-ouvriers et le matériel pour l'ouverture 
 routes en temps de neige.
 
 3)
-
 4)
 5)
 6)
@@ -774,8 +774,8 @@ donnerait ouverture à une action en dommages-intérêts, soit de la part de
 l'Etat, soit de la part des particuliers, les tribunaux en connaîtront et statueront.
 Art. 9364) Seront punis d'une amende de 5 à 40 francs tous ceux qui
 contreviendront aux règles fixées dans les titres VI et VII de la présente loi.
-Art. 9465) En cas de récidive dans les douze mois, d'infraction grave, la peine
-sera l'amende jusqu'à 1000 francs ou les arrêts jusqu'à huit jours.
+Art. 9465) En cas de récidive dans les douze mois ou d'infraction grave, la
+peine sera l'amende jusqu'à 40.000 francs.
 Art. 95 La peine à l'amende déterminée dans les deux articles précédents est
 indépendante de l'action qui pourrait être ouverte contre l'auteur de la
 contravention, en réparation des dommages causés soit à l'Etat, soit à des
@@ -788,13 +788,9 @@ Art. 10068) Toutes les difficultés résultant des dispositions prévues par la
 présente loi et qui s'élèveraient entre les communes et les particuliers seront
 soumises au département. L'article 34, alinéa 2, de la loi sur l'organisation du
 Conseil d'Etat est réservé.
-
-Dispositions transitoires
-a) La présente loi entre en vigueur dès le jour de sa promulgation;
-b) 69)
-c) les lois ou arrêtés contraires à la présente loi sont abrogés.
-
-Loi promulguée par arrêté du Conseil d'Etat, du 17 septembre 1849.
+Art. 10169) L'attribution de 3% du produit de la taxe des véhicules
+automobiles, des remorques et des bateaux au "fonds des routes
+communales", prévue à l'article 35a, est réduite à 1,5% durant l'année 2007.
 
 63)
 
@@ -803,7 +799,8 @@ Teneur selon L du 20 mars 1972 et L du 27 juin 1979, avec effet au 1er juillet 1
 64)
 Teneur selon L du 18 novembre 1929
 65)
-Teneur selon L du 20 novembre 1940, avec effet au 1er janvier 1942
+Teneur selon L du 20 novembre 1940 avec effet au 1er janvier 1942 et L du 31 octobre 2006
+(FO 2006 N° 85)
 66)
 Abrogés par L du 1er octobre 1968
 67)
@@ -812,6 +809,20 @@ Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 Teneur selon L du 20 mars 1972, L du 27 juin 1979 avec effet au 1er juillet 1980 (RLN VII
 356) et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 69)
-Sans objet
+Introduit par L du 6 décembre 2006 (FO 2006 N° 95)
 
 14
+
+735.10
+Dispositions transitoires
+a) La présente loi entre en vigueur dès le jour de sa promulgation;
+b) 70)
+c) les lois ou arrêtés contraires à la présente loi sont abrogés.
+
+Loi promulguée par arrêté du Conseil d'Etat, du 17 septembre 1849.
+
+70)
+
+Sans objet
+
+15
