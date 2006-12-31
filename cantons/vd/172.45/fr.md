@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.45"
 title: "LOI sur la prévoyance professionnelle de certaines catégories de personnel"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/31f8bead-ac1f-450e-ad3a-14e71f038a4f/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a65ab109-c9c7-4db9-bbf0-f1da840cd3f2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18470"
 format: "portal-html"
 ---
@@ -137,6 +137,10 @@ décrète
 
 # Chapitre IV Dispositions communes
 
+###### Art. 10a[^18]
+
+<sup>1</sup> Les personnes liées par un partenariat enregistré sont soumises aux mêmes règles que les époux.
+
 ###### Art. 11
 
 <sup>1</sup> Le Conseil d'Etat prend les mesures nécessaires pour éviter toute surassurance.
@@ -186,7 +190,8 @@ décrète
 [^15]: Historique: Modif. 3 du 04.10.2005 (Introduction Art. 7e; entrée en vigueur au 01.01.2006)
 [^16]: Historique: Modif. 3 du 04.10.2005 (Introduction Art. 7f; entrée en vigueur au 01.01.2006)
 [^17]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^18]: Code des obligations du 30 mars 1911, RS 220
-[^19]: Règlement du 13.06.2007 sur les assistants à l'Université de Lausanne ( BLV 414.11.1.1)
-[^20]: Règlement du 29.09.2010 sur les assistants à la Haute école pédagogique (BLV 419.11.3)
-[^21]: Règlement du 01.04.2015 sur les assistants des hautes écoles cantonales vaudoises de type HES (BLV 419.01.5)
+[^18]: Historique: Modif. 4 du 19.12.2006 (Introduction Art. 10a; entrée en vigueur au 01.01.2007) / Modif. 2 du 12.11.2001 (Introduction Art. 10a; entrée en vigueur pas fixée; Introduction Art. 10b; entrée en vigueur pas fixée)
+[^19]: Code des obligations du 30 mars 1911, RS 220
+[^20]: Règlement du 13.06.2007 sur les assistants à l'Université de Lausanne ( BLV 414.11.1.1)
+[^21]: Règlement du 29.09.2010 sur les assistants à la Haute école pédagogique (BLV 419.11.3)
+[^22]: Règlement du 01.04.2015 sur les assistants des hautes écoles cantonales vaudoises de type HES (BLV 419.01.5)
