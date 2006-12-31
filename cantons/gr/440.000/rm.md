@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "440.000"
 title: "Gesetz über die Förderung von Menschen mit Behinderungen"
 lang: "rm"
-version: "2000-11-26"
-source: "https://www.lexfind.ch/tolv/46412/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46414/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8698"
 format: "pdf"
 ---
@@ -81,19 +81,17 @@ Scolaziun speziala
 1.
 
 EN GENERAL
-2 7
 
 Art.
+
+2 7
 
 Purtader
 
 1 Ils purtaders da scolas spezialas sco organs executivs èn vischnancas, corporaziuns da vischnancas u instituziuns
 
 privatas.
-2 ...
-
-8
-
+2 ... 8
 3 Mesiras da la scolaziun speziala, cunzunt mesiras pedagogic-terapeuticas pon er vegnir exequidas da persunas
 
 singulas. Quellas valan medemamain sco posts executivs en il senn da l'alinea 1.
@@ -102,7 +100,7 @@ Art.
 
 3
 
-Renconuschientscha e privaziun da la renconuschientscha
+Renconuschien-tscha e privaziun da la renconu-schientscha
 
 9 Ils posts executivs basegnan l'approvaziun dal departament.
 
@@ -235,7 +233,7 @@ Art.
 Perfecziunament
 
 Il chantun promova il perfecziunament dals magisters, educaturs, terapeuts e.u.v. cun organisar curs e cun dar
-contribuziuns per curs frequentads. El po declerar la participaziun a curs da perfecziunament sco obligatoria.
+contribuziuns per curs frequentads. El po declerar la participaziun a curs da perfecziunament sco obligatorica.
 
 6.
 
@@ -334,7 +332,7 @@ Art.
 
 23 31
 
-Restricziun sin persunas ch'han il dretg da frequentar la scola speziala ed il domicil da dretg
+Restricziun sin persunas ch'han il dretg da frequen-tar la scola spe-ziala ed il domicil da dretg
 civil en il chantun Grischun
 
 1 Contribuziuns pon vegnir dadas mo a persunas ch'han il dretg da frequentar la scola speziala ed il domicil da dretg civil
@@ -377,7 +375,7 @@ Art.
 
 27 37
 
-Contribuziuns a cas che na pertutgan betg la AI
+Contribuziuns a cas che na per-tutgan betg la AI
 
 Il chantun po prestar contribuziuns a la scolaziun speziala che n'è betg renconuschida da l'assicuranza d'invaliditad
 federala. La calculaziun da las contribuziuns ed il pajament da las contribuziuns sa drizzan tenor las disposiziuns davart
@@ -399,10 +397,7 @@ Contribuziuns a mesiras pedagogic-terapeuticas
 1 Il chantun po prestar contribuziuns per realisar mesiras pedagogic-terapeuticas che na vegnan betg surpigliadas da
 
 l'assicuranza d'invaliditad. Il departament fixescha l'autezza da quellas.
-2 ...
-
-41
-
+2 ... 41
 3 Il chantun po incumbensar instituziuns ch'èn activas en l'entir chantun cun la realisaziun da mesiras pedagogic-
 
 terapeuticas. Per la gestiun da questas instituziuns pon vegnir prestadas contribuziuns che cuvran ils custs. Las
@@ -443,7 +438,7 @@ Art.
 
 32a 48
 
-Contribuziuns dals represchentants legals
+Contribuziuns dals represchen-tants legals
 
 Ils represchentants legals dals scolars d'ina scola speziala pajan per di da scola u di da dimora ina contribuziun da
 dunsena. La regenza fixescha l'autezza da quella.
@@ -721,31 +716,30 @@ las relaziuns finanzialas vegnan cumprovadas en moda averta e controlladas d'in 
 V.
 
 Procedura ed execuziun
-54 71
 
 Art.
+
+54 71
 
 Departaments cumpetents
 
 1 La regenza inditgescha il departament ch'è cumpetent per la scolaziun speziala e quel ch'è cumpetent per la
 
 promoziun da l'integraziun da persunas creschidas cun impediments.
-2 ...
-
-72
-
-55 73
+2 ... 72
 
 Art.
-1 ...
+1
+
+55
 
 Meds legals
 
-74
+73 Cunter disposiziuns da l'uffizi concernent l'ordinaziun e concernent l'aboliziun da la scolaziun speziala po vegnir fatg
 
-2 Cunter disposiziuns tenor ils artitgels 12, 13, 42, 45 e 52 po la persuna pertutgada far recurs tar la dretgira
+recurs tar la dretgira administrativa.
+2 ... 74
 
-administrativa.
 Art.
 
 56 75
@@ -807,7 +801,7 @@ suenter il pajament da las contribuziuns.
 2 Sche cundiziuns e pretensiuns na vegnan betg observadas, ston las contribuziuns pajadas vegnir restituidas dal
 
 tuttafatg u parzialmain.
-3 Sch'ina insituziun ch'è vegnida sustegnida dal chantun cun contribuziuns da cumpra u da construcziun vegn alienada
+3 Sch'ina instituziun ch'è vegnida sustegnida dal chantun cun contribuziuns da cumpra u da construcziun vegn alienada
 
 da ses intent avant la spiraziun da 25 onns da gestiun, ston vegnir restituids quatter pertschient da la contribuziun
 pajada, e quai per mintga onn che manca.
@@ -1137,11 +1131,13 @@ aboliziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar il 
 
 73
 
-versiun tenor il conclus dal pievel dals 8 da zercladur 1997; vesair A tar l'art. 1
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3317; entrà en vigur il
+1. da schaner 2007
 
 74
 
-aboliziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar il titel
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3317; entrà en vigur il
+1. da schaner 2007
 
 75
 

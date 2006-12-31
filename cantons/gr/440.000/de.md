@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "440.000"
 title: "Gesetz über die Förderung von Menschen mit Behinderungen"
 lang: "de"
-version: "2000-11-26"
-source: "https://www.lexfind.ch/tolv/46412/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8698"
 format: "pdf"
 ---
@@ -276,7 +276,7 @@ Art.
 
 19 24
 
-Beitragsbemessung
+Beitrags-bemessung
 
 Der Kanton leistet Baubeiträge an Sonderschulinstitutionen gemäss den Bestimmungen über Kauf- und Baubeiträge
 sowie Anschaffungsbeiträge im Erwachsenenbereich.
@@ -291,7 +291,7 @@ Sonderschule ausserhalb des Kantons Graubünden unterzubringen, kann der Kanton 
 bestimmten Anzahl Plätze einen Baubeitrag gewähren. Die Artikel 17–19 gelten sinngemäss.
 B.
 
-Betriebsbeiträge 26)
+Betriebsbeiträge 26
 
 a)
 
@@ -353,7 +353,7 @@ Art.
 
 1
 
-Beitragsbemessung
+Beitrags-bemessung
 
 34 Der Kanton trägt die von Dritten nicht gedeckten anrechenbaren Kosten, höchstens aber das verbleibende Defizit.
 
@@ -728,18 +728,18 @@ Behinderungen zuständige Departement.
 
 72
 
-55 73
-
 Art.
-1 ...
+1
+
+55
 
 Rechtsmittel
 
-74
+73 Verfügungen des Amtes über die Anordnung und Aufhebung der Sonderschulung können mit Beschwerde an das
 
-2 Gegen Verfügungen gemäss Artikel 12, 13, 42, 45 und 52 steht dem Betroffenen der Rekurs an das Verwaltungsgericht
+Verwaltungsgericht weitergezogen werden.
+2 … 74
 
-offen.
 Art.
 
 56 75
@@ -779,7 +779,7 @@ Art.
 
 59 78
 
-Grundsätze für die Betriebs- und Rechnungsführung
+Grundsätze für die Betriebs- und Rechnungs-führung
 
 1 Die beitragsberechtigten Einrichtungen sind zu sparsamer, ihren Aufgaben angemessener Betriebsführung auf
 
@@ -983,7 +983,7 @@ Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 
 34
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; sieh FN zum Titel
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 
 35
 
@@ -1036,6 +1036,10 @@ Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 47
 
 Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+
+48
+
+Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 
 49
 
@@ -1135,11 +1139,13 @@ Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 
 73
 
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3317, am 1. Januar 2007
+in Kraft getreten.
 
 74
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3317, am 1. Januar
+2007 in Kraft getreten.
 
 75
 
