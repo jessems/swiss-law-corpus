@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.12"
 title: "Reglement über die Gefangenen und Verwahrten der Anstalten von Bellechasse"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/19391/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4500"
 format: "pdf"
 ---
@@ -34,9 +34,9 @@ gefangengehaltenen oder verwahrten Personen die (Insassen);
 b) der Besucher der Insassen.
 Für die im Heim Tannenhof verwahrten Personen gelten ausserdem die
 Bestimmungen eines Hausreglementes.
-2 Als Angehörige im Sinne dieses Reglementes gelten der Ehegatte, die
-Verwandten in gerader Linie, die vollbürtigen und halbbürtigen
-Geschwister sowie die Adoptiveltern oder die Adoptivkinder.
+2 Als Angehörige im Sinne dieses Reglementes gelten der Ehegatte oder
+der eingetragene Partner, die Verwandten in gerader Linie und die
+Geschwister.
 3 Die Bestimmungen des Schweizerischen Strafgesetzbuches, der
 Spezialgesetze und -reglemente sowie jene des Konkordats über den Strafund Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den
 westschweizerischen Kantonen und im Kanton Tessin (das Konkordat)
@@ -111,23 +111,24 @@ werden. Die nötigen Informationen werden angeschlagen, und die Insassen
 erhalten ein Exemplar dieses Reglements zusammen mit einem
 erläuternden Merkblatt.
 Art. 6
+
 Haftpflicht
+
 1 Die Insassen, die absichtlich oder grobfahrlässig Schaden anrichten oder
+
 Massnahmen verursachen, die Kosten nach sich ziehen, sind zu
 Schadenersatz verpflichtet.
 2 Die Direktion kann zu diesem Zweck Abzüge vom Verdienstanteil
 vornehmen.
 Art. 7
 Wiedergutmachung zugunsten der geschädigten Person
-Der Vollzug der Zuchthaus- und der Gefängnisstrafen muss die
+1 Der Vollzug der Zuchthaus- und der Gefängnisstrafen muss die
 Wiedergutmachung zugunsten der geschädigten Person fördern.
 2 Zu diesem Zweck unterstützt die Direktion die Versöhnung zwischen
 dem Insassen und der geschädigten Person. Sie kann im Rahmen der
 Bestimmungen über den Verdienstanteil die notwendigen Abzüge zur
 Wiedergutmachung des der geschädigten Person zugefügten Schadens
 vornehmen.
-1
-
 Art. 8
 Bearbeiten der persönlichen Daten der Insassen
 1 Die Direktion führt für jeden Insassen eine Verwaltungsakte, die die zum
@@ -175,7 +176,6 @@ Beschwerdeführer gewählt hat.
 4 Jeder Insasse, der im Zusammenhang mit einer Aufsichtsbeschwerde die
 Anstandsregeln verletzt oder missbräuchlich vorgeht, macht sich
 disziplinarisch strafbar.
-
 Art. 11
 2. Aufsichtsbeschwerde gegen den Direktor
 Aufsichtsbeschwerden gegen den Direktor werden direkt an die
@@ -280,7 +280,6 @@ b) Aufbewahrung und Rückgabe der hinterlegten Gegenstände
 Die Anstalten nehmen die hinterlegten Gegenstände in sicheren
 Gewahrsam. Das Geld des Insassen wird auf ein durch die Direktion
 verwaltetes, internes Depotkonto gelegt.
-
 1
 
 6
@@ -292,6 +291,7 @@ Anstalten von Bellechasse, Gefangene – R
 2 Für den Urlaub werden dem Insassen die notwendigen Gegenstände und
 
 Wertsachen zur Verfügung gestellt.
+
 3 Die hinterlegten Effekten und Wertsachen werden dem Insassen bei der
 
 Entlassung gegen Quittung zurückgegeben. Ergreift ein Insasse die Flucht,
@@ -299,6 +299,7 @@ so werden ihm die Effekten und die Wertsachen nicht vor Ablauf der
 Verjährungsfrist für die Strafe oder die Massnahme zurückgegeben; sie
 können in diesem Fall der zuständigen Einweisungsbehörde ausgehändigt
 werden.
+
 Art. 19
 Hinterlegung und Rückgabe von Kleidungsstücken
 1 Bei seinem Eintritt oder bei der Rückkehr von einem Ausgang hinterlegt
@@ -309,11 +310,8 @@ des Insassen instand gesetzt und bis zur Entlassung aufbewahrt.
 Anstalten. Er muss damit sorgfältig umgehen.
 3 Die Direktion kann das Tragen bestimmter persönlicher Kleider gestatten.
 Art. 20
-
 Zuteilung und Unterkunft
-
 1 Nach Abschluss der Eintrittsformalitäten wird der Neueintretende in die
-
 dem Urteil oder dem Einweisungsentscheid entsprechende Abteilung der
 Anstalten eingeteilt.
 2 Er wird in eine Zelle geführt. Das Inventar der Zelle wird gemäss Artikel
@@ -367,6 +365,7 @@ Schliessung der Türen
 2 Über das Schliessen der Türen im Pavillon und im Tannenhof erlässt die
 
 Direktion besondere Weisungen.
+
 Art. 25
 Ruhe
 Der Insasse hat auf die Ruhe seiner Nachbarn Rücksicht zu nehmen,
@@ -541,13 +540,9 @@ Berücksichtigung der Erfordernisse des Strafvollzugs organisiert.
 sie die Nachbarn oder die Mitinsassen stören. Nach 20 Uhr und am
 Sonntag sind sie verboten.
 Art. 40
-
 Instrumente und Apparate
-
 1 Die Insassen dürfen in ihrer Zelle ein Musikinstrument spielen.
-2
-
-Die Benutzung von Apparaten wie Fernsehern, Radios, PersonalComputern und Kassetten- oder CD-Geräten wird durch die Direktion
+2 Die Benutzung von Apparaten wie Fernsehern, Radios, PersonalComputern und Kassetten- oder CD-Geräten wird durch die Direktion
 geregelt.
 3 Für die Benutzung eines Ton- oder anderen Aufnahmegerätes ist eine
 besondere Bewilligung der Direktion erforderlich.
@@ -586,6 +581,7 @@ Fortbildungskurse
 1 Die Insassen dürfen zu den von der Direktion festgesetzten Bedingungen
 
 theoretische Ausbildungskurse besuchen. Auch Fernkurse sind zugelassen.
+
 2 Die Ausbildung kann umfassen:
 
 a) eine allgemeine Fortbildung für Insassen, deren Schulkenntnisse
@@ -686,11 +682,8 @@ durch die Bestimmungen des Konkordats und durch jene der
 Konkordatsbehörden geregelt.
 2 Der Insasse ist von den Anstalten gegen Unfall versichert.
 Art. 54
-
 Gesundheitsakte
-
 1 Die Daten über den Gesundheitszustand jedes einzelnen Insassen müssen
-
 in einem vom Anstaltsarzt in Zusammenarbeit mit allen betroffenen
 Gesundheitsfachleuten geführten Aktenheft enthalten sein.
 2 Bei der Überweisung eines Insassen in eine andere Strafanstalt kann der
@@ -915,7 +908,6 @@ Dokumente direkt auszuhändigen.
 Folge leisten.
 Art. 68
 d) Durchsuchung und andere Massnahmen
-1
 Die Direktion kann gemäss den Bestimmungen über die
 Zwangsmassnahmen die Durchsuchung der Besucher oder andere
 Massnahmen anordnen.
@@ -927,6 +919,8 @@ angeordnet werden.
 3 Jede Person, die ohne Bewilligung das Areal der Anstalten betritt, wird
 zurückgewiesen. Das Gleiche gilt für die Besucher, die die Modalitäten für
 den Ablauf des Besuches nicht einhalten.
+1
+
 Art. 69
 Urlaub
 1 Urlaub wird den Insassen gemäss den Konkordatsbestimmungen und
@@ -961,7 +955,7 @@ werden durch die Bestimmungen des Gesetzes über die Kantonspolizei
 geregelt, die sinngemäss gelten.
 Art. 71
 Identitätskontrolle und erkennungsdienstliche Massnahmen
-1 Das Personal der Anstalten ist befugt, bei Insassen und Besuchern
+Das Personal der Anstalten ist befugt, bei Insassen und Besuchern
 Identitätskontrollen vorzunehmen.
 2 Der Besucher, der sich weigert, sich auszuweisen, kann bis zum
 Eintreffen der Polizei zwecks Identifizierung zurückgehalten werden,
@@ -970,6 +964,8 @@ begangen hat oder vorbereitet oder dass er von der Polizei gesucht wird.
 3 Zu Beginn ihrer Inhaftierung oder Verwahrung müssen sich die Insassen
 erkennungsdienstlichen Massnahmen wie fotografischen Aufnahmen und
 dem Anfertigen von Fingerabdrücken unterziehen.
+1
+
 Art. 72
 
 Durchsuchung
@@ -993,7 +989,6 @@ Anstalten von Bellechasse, Gefangene – R
 
 Zelle darf jederzeit durchsucht werden.
 3 Die Analyse einer Urinprobe und der Atemlufttest bei Insassen sowie die
-
 Durchsuchung der Besucher darf nur durch den Direktor oder in seiner
 Abwesenheit durch seinen Stellvertreter angeordnet werden.
 4 Die Bestimmungen des Artikels 71 Abs. 2 sind anwendbar beim

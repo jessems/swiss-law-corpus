@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.12"
 title: "Reglement über die Gefangenen und Verwahrten der Anstalten von Bellechasse"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/19391/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4500"
 format: "pdf"
 ---
@@ -34,9 +34,8 @@ Etablissements de Bellechasse (ci-après : les Etablissements) ;
 b) des visiteurs des détenus.
 Les personnes internées au foyer La Sapinière sont en outre soumises aux
 dispositions d’un règlement de maison.
-2 Par proches, au sens du présent règlement, l’on entend le conjoint, les
-parents en ligne directe, les frères et sœurs, germains, consanguins ou
-utérins, ainsi que les parents ou les enfants adoptifs.
+2 Par proches, au sens du présent règlement, l’on entend le conjoint ou le
+partenaire enregistré, les parents en ligne directe, les frères et sœurs.
 3 Demeurent réservées les dispositions du code pénal suisse, des lois et des
 règlements spéciaux ainsi que celles qui découlent du concordat sur
 l’exécution des peines et mesures concernant les adultes et les jeunes
@@ -86,14 +85,12 @@ de formation.
 manifestent leur volonté de s’amender.
 Art. 5
 Respect des prescriptions et information
-Les détenus doivent se conformer aux dispositions légales et
+1 Les détenus doivent se conformer aux dispositions légales et
 réglementaires ainsi qu’à toutes les instructions générales ou particulières
 de la direction.
 2 Ils sont soumis à la discipline de l’établissement et doivent se conformer
 aux ordres généraux ou particuliers émanant du directeur ou du personnel
 au service des Etablissements.
-1
-
 2
 
 Etablissements de Bellechasse, détenus – R
@@ -111,12 +108,10 @@ Responsabilité civile
 dégâts ou des dommages ou provoquent des mesures entraînant des frais
 sont tenus de réparer le dommage causé.
 2 La direction peut à cet effet effectuer des prélèvements sur le pécule.
+
 Art. 7
-
 Réparation du tort causé au lésé
-
 1 L’exécution des peines de réclusion et d’emprisonnement doit favoriser la
-
 réparation du tort causé au lésé.
 2 A cet effet, la direction favorise la conciliation entre le détenu et le lésé.
 Elle peut procéder, dans les limites des dispositions concernant le pécule,
@@ -225,12 +220,9 @@ concernant les mesures de contrainte.
 3 Il est inscrit dans le registre d’écrou avec mention, notamment, de l’ordre
 d’incarcération de l’autorité compétente et du genre de peine ou de mesure.
 Art. 16
-
 Hygiène
-
 1 Tout nouvel arrivant doit prendre une douche ou un bain.
 2 Pour des raisons d’hygiène ou de travail, il peut être astreint à se faire
-
 couper les cheveux.
 Art. 17
 
@@ -314,11 +306,8 @@ notamment au sujet du courrier, des visites et de l’usage du téléphone.
 CHAPITRE 3
 Service intérieur
 Art. 23
-
 Cellule
-
 1 Le détenu dispose d’une cellule individuelle ou collective. En cas de
-
 nécessité, il peut être logé en dortoir.
 2 Le détenu est responsable de l’ordre et de la propreté dans la cellule, Il
 répond des objets mis à sa disposition, comme aussi du bon entretien du
@@ -399,7 +388,6 @@ Travail
 
 1 Chaque détenu est astreint au travail qui lui est assigné.
 2 Une dispense ne peut être accordée que pour des raisons exceptionnelles
-
 admises par la direction ou pour des raisons de santé sur certificat du
 médecin des Etablissements.
 3 Dans la mesure du possible, la direction attribue le travail selon les
@@ -408,6 +396,7 @@ Etablissements peuvent aussi déterminer le choix du travail attribué.
 4 Chaque détenu doit travailler consciencieusement et avec discipline. Il ne
 lui est pas permis de s’éloigner d’un groupe de travail sans l’autorisation
 de son chef.
+
 Art. 33
 
 Apprentissages et études
@@ -606,8 +595,8 @@ Etablissements de Bellechasse, détenus – R
 
 Art. 50
 b) Hospitalisation
-Le médecin des Etablissements décide s’il y a lieu d’hospitaliser un détenu.
-Toutefois, en cas d’urgence, la direction peut ordonner cette
+Le médecin des Etablissements décide s’il y a lieu d’hospitaliser un
+détenu. Toutefois, en cas d’urgence, la direction peut ordonner cette
 hospitalisation.
 Art. 51
 Soins dentaires
@@ -722,7 +711,7 @@ contrôle avec un ecclésiastique, un médecin, un notaire, un tuteur ainsi
 qu’avec toute autre personne de confiance ayant des tâches semblables.
 Art. 60
 c) Mesures prises par la direction
-Les lettres manifestement attentatoires à l’honneur, contenant des
+1 Les lettres manifestement attentatoires à l’honneur, contenant des
 menaces graves ou dont le contenu peut compromettre l’ordre et la sécurité
 ne sont ni envoyées ni distribuées. L’expéditeur est informé que sa lettre a
 été retenue ; en cas de récidive, aucun avis ne lui est donné.
@@ -731,8 +720,6 @@ manifeste formellement l’intention, à la direction, de ne plus avoir de
 contact épistolaire avec le détenu.
 3 La direction peut faire traduire, aux frais du détenu, une correspondance
 qui n’est écrite ni en français ni en allemand si elle a des raisons
-1
-
 16
 
 Etablissements de Bellechasse, détenus – R
@@ -819,13 +806,12 @@ b) Périodes et durées
 1 La direction fixe les jours et les heures des visites. Les détenus ont en
 
 principe le droit de recevoir des visites au moins deux fois par mois.
-durée des visites est limitée à nonante minutes. La direction peut
+2 La durée des visites est limitée à nonante minutes. La direction peut
 autoriser des visites de plus longue durée, notamment pour tenir compte de
 la situation personnelle des visiteurs ou des détenus.
 3 Les personnes visées à l’article 65 al. 3 ont le droit de rendre visite aux
 détenus sans restriction de la durée ni d’horaire, sous réserve des exigences
 de l’horaire journalier.
-2 La
 
 18
 
@@ -900,6 +886,7 @@ Contrôle d’identité et mesures d’identification
 1 Le personnel des Etablissements peut procéder au contrôle de l’identité
 
 des détenus et des visiteurs.
+
 2 Le visiteur qui refuse de s’identifier peut être retenu jusqu’à l’arrivée de
 
 la police pour identification si des indices font présumer qu’il a commis ou
@@ -931,7 +918,6 @@ Etablissements de Bellechasse, détenus – R
 
 de leur cellule peut être effectuée en tout temps.
 3 Le directeur ou, en son absence, son remplaçant est seul compétent pour
-
 ordonner à des détenus de se soumettre à des examens d’urine et à des
 contrôles de l’haleine ainsi que pour ordonner la fouille personnelle des
 visiteurs.
@@ -1168,6 +1154,7 @@ Etablissements de Bellechasse, détenus – R
 mois dès l’ouverture de l’enquête. Ce délai est suspendu pendant la durée
 d’une procédure pénale ; le droit de punir se prescrit par cinq ans dès la
 commission de l’infraction disciplinaire.
+
 CHAPITRE II
 Dispositions finales
 Art. 88
