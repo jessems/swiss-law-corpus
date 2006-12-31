@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.1"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/26564/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5797"
 format: "pdf"
 ---
@@ -175,8 +175,12 @@ Art. 14
 Jede an einem besteuerten Fahrzeug vorgenommene Änderung, soweit
 dadurch die Besteuerungsgrundlage berührt wird, ist unverzüglich der
 zuständigen kantonalen Amtsstelle zu melden.
-Art. 14a Rechtsmittel
+Art. 14a
+
+Rechtsmittel
+
 1 Gegen Verfügungen, welche die Steuer festsetzen, kann innert dreissig
+
 Tagen bei der Behörde, welche die angefochtene Verfügung getroffen hat,
 Einsprache erhoben werden.
 2
@@ -185,8 +189,8 @@ Verwaltungsgericht anfechtbar.
 Art. 15
 Strafbestimmungen
 Wer den Bestimmungen der Artikel 13 und 14 dieses Gesetzes
-zuwiderhandelt, wird mit einer Busse von 10 bis 1000 Franken bestraft; sie
-wird vom Oberamtmann gemäss dem Strafverfahrensrecht ausgefällt.
+zuwiderhandelt, wird mit einer Busse von 50 bis 1000 Franken bestraft; sie
+wird vom Oberamtmann gemäss dem Strafverfahrensrecht ausgesprochen.
 
 4
 
