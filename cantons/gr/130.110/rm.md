@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum BÜrgerrechtsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50487/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50489/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -19,16 +19,16 @@ En general
 1
 
 Cumpetenza
-1. departament da giustia, polizia e sanitad
+1. departament da giustia, segirezza e sanadad 2
 
 Il departament è cumpetent per:
 a)
 
-conceder u per refusar il dretg da burgais chantunal (art. 9 LDBchant 2 );
+conceder u refusar il dretg da burgais chantunal (art. 9 LDBchant 3 );
 
 b)
 
-annullar natiralisaziuns ordinarias da persunas estras (art. 41 al. 2 LDB 3 );
+annullar natiralisaziuns ordinarias da persunas estras (art. 41 al. 2 LDB 4 );
 
 c)
 
@@ -44,7 +44,7 @@ L'uffizi è cumpetent per tut las ordinaziuns, uschenavant che la lescha e che l
 autoritad, cunzunt per:
 a)
 
-fixar il dretg da burgais communal en cas d'ina natiralisaziun facilitada (art. 29 al. 2 LDB 4 );
+fixar il dretg da burgais communal en cas d'ina natiralisaziun facilitada (art. 29 al. 2 LDB 5 );
 
 b)
 
@@ -56,7 +56,7 @@ constatar il dretg da burgais (art. 49 LDB);
 
 d)
 
-relaschar or dal dretg da burgais communal, chantunal ed eventualmain svizzer (art. 19 LDBchant 5 ed art. 42 al. 2
+relaschar or dal dretg da burgais communal, chantunal ed eventualmain svizzer (art. 19 LDBchant 6 ed art. 42 al. 2
 LDB);
 
 e)
@@ -219,9 +219,9 @@ Persunas minorennas
 
 genitur petent mo, sch'ellas han effectivamain abità dapi almain dus onns en la vischnanca, en la quala il dretg da
 burgais duai vegnir acquistà.
-2 Persunas minorennas ch'èn temporarmain absentas pervi d'ina scolaziun pon vegnir integradas en la natiralisaziun sin
+2 Persunas minorennas ch'èn temporarmain absentas pervia d'ina scolaziun pon vegnir integradas en la natiralisaziun
 
-dumonda dals geniturs petents u dal genitur petent.
+sin dumonda dals geniturs petents u dal genitur petent.
 3 Eveniments disciplinars e penals u in auter cumportament negativ excludan ina integraziun.
 
 Art.
@@ -378,7 +378,7 @@ sco er naschientschas e mortoris en famiglia;
 
 b)
 
-inquisiziuns penalas ch'èn vegnidas instradadas pervi d'in crim u d'in delict.
+inquisiziuns penalas ch'èn vegnidas instradadas pervia d'in crim u d'in delict.
 
 2 Tar persunas estras sco er tar persunas che n'han betg il dretg da burgais chantunal fa la vischnanca burgaisa – sche
 
@@ -549,15 +549,15 @@ fr. 100.– fin fr. 800.–
 
 conjugals
 
-fr. 150.– fin fr. 1400.–
+fr. 150.– fin fr. 1 400.–
 
 conjugals cun uffants
 
-fr. 150.– fin fr. 1600.–
+fr. 150.– fin fr. 1 600.–
 
 genitur cun uffants
 
-fr. 100.– fin fr. 1000.–
+fr. 100.– fin fr. 1 000.–
 
 persuna singula minorenna
 
@@ -571,6 +571,7 @@ Relaschada or dal dretg da burgais
 
 Per la decisiun davart la relaschada or dal dretg da burgais communal, chantunal ed eventualmain svizzer incassescha il
 chantun – tut tenor la lavur impundida – ina taxa da 100 francs fin 500 francs.
+
 Art.
 
 27
@@ -632,16 +633,20 @@ DG 110.100
 
 2
 
-DG 130.100
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4280; entrà en vigur il 1. da schaner 2007
 
 3
 
-CS 141.0
+DG 130.100
 
 4
 
 CS 141.0
 
 5
+
+CS 141.0
+
+6
 
 DG 130.100

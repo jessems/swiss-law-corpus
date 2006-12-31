@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum BÜrgerrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50487/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50489/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -19,16 +19,16 @@ In generale
 1
 
 Competenza
-1. Dipartimento di giustizia, polizia e sanità
+1. Dipartimento di giustizia, sicurezza e sanità 2
 
 Il Dipartimento è competente:
 a)
 
-per la concessione o il rifiuto della cittadinanza cantonale (art. 9 LCCit 2 );
+per la concessione o il rifiuto della cittadinanza cantonale (art. 9 LCCit 3 );
 
 b)
 
-per l'annullamento di naturalizzazioni ordinarie di stranieri (art. 41 cpv. 2 LCit 3 );
+per l'annullamento di naturalizzazioni ordinarie di stranieri (art. 41 cpv. 2 LCit 4 );
 
 c)
 
@@ -44,7 +44,7 @@ L'Ufficio è competente per tutte le disposizioni per quanto la legge e l'ordina
 particolare:
 a)
 
-per la determinazione dell'attinenza comunale in caso di naturalizzazioni agevolate (art. 29 cpv. 2 LCit 4 );
+per la determinazione dell'attinenza comunale in caso di naturalizzazioni agevolate (art. 29 cpv. 2 LCit 5 );
 
 b)
 
@@ -61,7 +61,7 @@ per lo svincolo dall'attinenza comunale, dalla cittadinanza cantonale ed eventua
 
 e)
 
-per l'approvazione della concessione della cittadinanza onoraria (art. 16 cpv. 2 LCCit 5 );
+per l'approvazione della concessione della cittadinanza onoraria (art. 16 cpv. 2 LCCit 6 );
 
 f)
 
@@ -624,16 +624,20 @@ CSC 110.100
 
 2
 
-CSC 130.100
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4280; entrato in vigore il 1° gen. 2007
 
 3
 
-RS 141.0
+CSC 130.100
 
 4
 
 RS 141.0
 
 5
+
+RS 141.0
+
+6
 
 CSC 130.100
