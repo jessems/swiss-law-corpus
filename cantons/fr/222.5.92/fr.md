@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.92"
 title: "Beschluss über den Normalarbeitsvertrag für die Landwirtschaft"
 lang: "fr"
-version: "1998-09-01"
-source: "https://www.lexfind.ch/tolv/19731/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4559"
 format: "pdf"
 ---
@@ -112,19 +112,25 @@ Art. 9
 Congés spéciaux
 Les faits suivants donnent droit à des congés sans réduction de salaire, de
 vacances ou de jours de repos :
-a) mariage, décès du conjoint, d’un proche parent en ligne
-ascendante ou descendante, d’un enfant d’un autre lit
+a) mariage, enregistrement d’un partenariat, décès du
+conjoint ou du partenaire enregistré, d’un proche parent
+en ligne ascendante ou descendante, d’un enfant d’un
 3 jours
+autre lit
 b) accouchement de l’épouse, déménagement
 2 jours
-c) baptême d’un enfant, mariage d’un enfant ou d’un
-enfant d’un autre lit, décès de frère ou sœur, beau-père
-ou belle-mère, beau-frère ou belle-sœur
+c) baptême d’un enfant, mariage ou enregistrement du
+partenariat d’un enfant ou d’un enfant d’un autre lit,
+décès de frère ou sœur, beau-père ou belle-mère, beaufrère ou belle-sœur
 1 jour
 Art. 10
+
 Vacances
+
 1 Tout employé a droit à quatre semaines de vacances annuelles.
-2 Les jeunes jusqu’à l’âge de vingt ans, et les employés de plus de
+2
+
+Les jeunes jusqu’à l’âge de vingt ans, et les employés de plus de
 cinquante ans ayant accompli six ans de service, ont droit à cinq semaines
 de vacances par an.
 3 Les vacances sont fixées proportionnellement à la durée du travail,
@@ -132,8 +138,6 @@ lorsque l’année de service n’est pas complète, au début ou à la fin des
 rapports de travail.
 4 Le salaire en espèces et, si l’employé est nourri et logé par l’employeur,
 une indemnité d’entretien sont versés pendant les vacances. L’indemnité
-est fondée sur la réglementation du salaire en nature prévue par l’AVS ou
-sur une convention entre les parties.
 
 3
 
@@ -141,8 +145,9 @@ Contrat-type de travail dans l'agriculture – A
 
 222.5.92
 
+est fondée sur la réglementation du salaire en nature prévue par l’AVS ou
+sur une convention entre les parties.
 5 L’employeur fixe la date des vacances, en tenant compte du désir de
-
 l’employé dans toute la mesure compatible avec les intérêts de
 l’exploitation ou du ménage.
 Art. 11
@@ -179,7 +184,6 @@ Assurance-accident et prévoyance professionnelle
 Les dispositions d’exécution fédérales et cantonales de la LAA et de la
 LPP sont applicables en ce qui concerne l’assurance contre les accidents et
 la prévoyance professionnelle.
-
 4
 
 Contrat-type de travail dans l'agriculture – A

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.92"
 title: "Beschluss über den Normalarbeitsvertrag für die Landwirtschaft"
 lang: "de"
-version: "1998-09-01"
-source: "https://www.lexfind.ch/tolv/19731/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4559"
 format: "pdf"
 ---
@@ -125,27 +125,32 @@ Art. 9
 Besondere Freizeit
 Folgende Umstände geben Anrecht auf Freizeit ohne Kürzung des Lohnes,
 der Ferien oder der Ruhetage:
-a) Heirat, Tod des Gatten, eines nahen Verwandten in aufoder absteigender Linie, eines Stiefkindes
+a) Heirat, Eintragung einer Partnerschaft, Tod des
+Ehegatten oder des eingetragenen Partners, eines nahen
+Verwandten in auf- oder absteigender Linie, eines
 3 Tage
+Stiefkindes
 b) Geburt durch die Gattin, Umzug
 2 Tage
-c) Taufe eines Kindes, Heirat eines Kindes oder eines
-Stiefkindes, Tod des Bruders oder der Schwester, des
-Schwiegervaters oder der Schwiegermutter, des
-Schwagers oder der Schwägerin
+c) Taufe eines Kindes, Heirat oder Eintragung der
+Partnerschaft eines Kindes oder eines Stiefkindes, Tod
+des Bruders oder der Schwester, des Schwiegervaters
+oder der Schwiegermutter, des Schwagers oder der
+Schwägerin
 1 Tag
 Art. 10
 Ferien
 1 Jeder Arbeitnehmer hat Anrecht auf vier Wochen Ferien pro Jahr.
-2
-Jugendliche bis zum vollendeten zwanzigsten Altersjahr und
-Arbeitnehmer, die älter als fünfzigjährig sind und sechs Dienstjahre
 3
 
 Normalarbeitsvertrag für die Landwirtschaft
 
 222.5.92
 
+2
+
+Jugendliche bis zum vollendeten zwanzigsten Altersjahr und
+Arbeitnehmer, die älter als fünfzigjährig sind und sechs Dienstjahre
 absolviert haben, gelangen in den Genuss von fünf Wochen Ferien pro
 Jahr.
 3 Die Ferien werden entsprechend der Arbeitsdauer festgesetzt. Ist das
@@ -272,9 +277,13 @@ Die nicht zwingenden Bestimmungen des OR sind für alle Streitigkeiten,
 welche dieser Normalarbeitsvertrag nicht regelt, anwendbar.
 Art. 19
 1 Bei der Anstellung übergibt der Arbeitgeber jedem Arbeitnehmer einen
+
 Normalarbeitsvertrag für die Landwirtschaft.
-2 Im Übrigen unterrichtet er ihn über alle Änderungen, die eintreten
+Im Übrigen unterrichtet er ihn über alle Änderungen, die eintreten
 könnten, sowie über jene des OR, die für ihn von Interesse sein könnten.
+
+2
+
 Art. 20
 Aufhebung
 Der Normalarbeitsvertrag für die Landwirtschaft vom 7. Mai 1973 wird
