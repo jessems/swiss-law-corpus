@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC)"
 short: "OESC"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti in materia di stato civile
 172.042.110
 
 (OESC)
-del 27 ottobre 1999 (Stato 27 dicembre 2005)
+del 27 ottobre 1999 (Stato 25 luglio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 del Codice civile1 (CC);
@@ -312,7 +312,8 @@ Art. 17
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 30 ottobre 198512 sulle tasse per le prestazioni dell’Ufficio federale di giustizia è modificata come segue:
+1. L’ordinanza del 30 ottobre 198512 sulle tasse per le prestazioni
+dell’Ufficio federale di giustizia è modificata come segue:
 Art. 1 cpv. 1 lett. d.
 Abrogata
 Art. 2
@@ -369,24 +370,22 @@ Documenti su un modulo svizzero o internazionale
 
 1.1
 
-Documenti tratti dalla banca dati centrale Infostar
-(tranne n. 1.2)
+Per ciascun documento (tranne i n. 1.2 e 1.6)
 
-25
+1.2
 
 Certificato relativo allo stato di famiglia registrato
 – Emolumento di base
 
-30-100
-30
-
-1.2
 1.2.1
 1.2.2
 
 – Per ogni persona supplementare diversa dal titolare, suo padre e
 sua madre (emolumento massimo: 70 franchi)
 
+25
+30-100
+30
 10
 
 1.3-1.5 ...
@@ -455,8 +454,9 @@ A partire dalla seconda pagina, per pagina
 6
 
 Aggiornato dall’art. 60 n. 1 dell’O del 20 set. 2002 sui documenti d’identità (RS 143.11),
-dal n. II dell’O del 28 apr. 2004 (RU 2004 2903) e dal n. III 2 dell'O del 9 dic. 2005
-(RU 2005 5679).
+dal n. II dell’O del 28 apr. 2004 (RU 2004 2903), dal n. III 2 dell’O del 9 dic. 2005
+(RU 2005 5679) e dal n. 1 lett. A dell’all. 2 all’O del 28 giu. 2006, in vigore dal
+1° gen. 2007 (RU 2006 2923).
 
 In materia di stato civile
 
@@ -466,7 +466,7 @@ Fr.
 
 5
 
-Certificato di famiglia
+Certificato di famiglia e certificato di unione domestica
 
 5.1
 
@@ -475,13 +475,21 @@ rilascio di un duplicato o di un esemplare sostitutivo
 
 30
 
+5.2
+
 Verifica ed eventuale aggiornamento di un certificato di famiglia,
 effettuati indipendentemente dalla corrispondente iscrizione nel
 registro
 
 25
 
-5.2
+5.3
+
+Rilascio del primo esemplare in relazione con la registrazione
+dell’unione domestica; rilascio di un duplicato o di un esemplare
+sostitutivo
+
+30
 
 6
 
@@ -546,10 +554,14 @@ procedura preparatoria del matrimonio
 
 50
 
+8.2
+
 Ricevimento della dichiarazione concernente il cognome portato
 dopo lo scioglimento del matrimonio
 
 50
+
+8.3
 
 Ricevimento della dichiarazione concernente l’assoggettamento
 del cognome al diritto nazionale, se è effettuata indipendentemente da una dichiarazione concernente il cognome o
@@ -557,9 +569,6 @@ dall’annuncio di una nascita o dopo la chiusura della procedura
 preparatoria del matrimonio
 
 50
-
-8.2
-8.3
 
 16
 
@@ -599,18 +608,19 @@ per colpa dell’assoggettato
 
 IV.
 
-Preparazione e celebrazione del matrimonio
+Matrimonio e unione domestica registrata
 
 11
 
-Procedura preparatoria del matrimonio
+Preparazione del matrimonio e dell’unione domestica registrata
 
 11.1
 
-Ricevimento ed esame della domanda d’esecuzione della procedura preparatoria del matrimonio presentata dai fidanzati che
-compaiono insieme all’ufficio; sono compresi l’informazione e la
-consulenza ai fidanzati, il ricevimento di dichiarazioni relative
-alle condizioni del matrimonio (effettuate conformemente
+Ricevimento ed esame della domanda d’esecuzione della
+procedura preparatoria del matrimonio presentata dai fidanzati
+che compaiono insieme all’ufficio; sono compresi l’informazione
+e la consulenza ai fidanzati, il ricevimento di dichiarazioni
+relative alle condizioni del matrimonio (effettuate conformemente
 all’art. 98 cpv. 3 CC), le dichiarazioni concernenti il cognome
 dopo il matrimonio e l’assoggettamento del cognome al diritto
 nazionale nonché la comunicazione della chiusura della
@@ -682,15 +692,15 @@ diritto internazionale privato
 
 11.8
 
-Rilascio dell’autorizzazione di celebrare il matrimonio
+Rilascio dell’autorizzazione per la celebrazione del matrimonio
 
-50
+25
 
 11.9
 
-Rilascio del certificato di capacità matrimoniale
+Rilascio del certificato di capacità al matrimonio
 
-50
+25
 
 11.10 Rinuncia alla celebrazione del matrimonio o rinvio della data da
 parte dei fidanzati a meno di 2 giorni lavorativi dal momento
@@ -698,9 +708,75 @@ convenuto
 
 100
 
+11.11 Ricevimento ed esame delle domande d’esecuzione della
+procedura preliminare all’unione domestica registrata presentate
+dai partner che compaiono insieme all’ufficio; sono compresi
+l’informazione e la consulenza ai partner, il ricevimento di
+dichiarazioni relative alle condizioni dell’unione domestica
+registrata (effettuate conformemente all’art. 5 cpv. 3 della LF del
+18 giu. 200418 sull’unione domestica registrata di coppie
+omosessuali, LUD), le dichiarazioni concernenti
+l’assoggettamento del cognome al diritto nazionale nonché la
+comunicazione della chiusura della procedura preliminare
+
+60
+
+11.12 Ricevimento ed esame delle domande d’esecuzione della
+procedura preliminare all’unione domestica registrata presentate
+dai partner che compaiono separatamente all’ufficio; sono
+compresi l’informazione e la consulenza ai partner,
+il ricevimento di dichiarazioni relative alle condizioni dell’unione
+domestica registrata (effettuate conformemente all’art. 5 cpv. 3
+LUD), le dichiarazioni concernenti l’assoggettamento del
+cognome al diritto nazionale nonché la comunicazione della
+chiusura della procedura preliminare, per ogni domanda
+
+40
+
+11.13 Esame dell’ammissibilità dell’esecuzione della procedura
+preliminare integralmente in forma scritta
+
+20
+
+11.14 Svolgimento della procedura preliminare integralmente in forma
+scritta
+
+60
+
+11.15 Ricevimento del consenso all’unione domestica registrata da
+parte di un rappresentante legale
+
+20
+
+11.16 Rilascio dell’autorizzazione per la registrazione dell’unione
+domestica
+
+25
+
+17
+18
+
+RS 291
+RS 211.231
+
+9
+
+172.042.110
+
+Tasse e spese riscosse dall'Amministrazione federale
+
+Fr.
+
+11.17 Rinuncia alla registrazione dell’unione domestica o rinvio della
+data da parte dei partner a meno di 2 giorni lavorativi dal
+momento convenuto
+
+100
+
 12
 
-Celebrazione del matrimonio
+Celebrazione del matrimonio e registrazione dell’unione
+domestica
 
 12.1
 
@@ -727,12 +803,65 @@ Messa a disposizione di testimoni, per testimone
 
 12.5
 
-Celebrazione in una lingua diversa da quella ufficiale del circondario dello stato civile senza ricorrere a un interprete
+Celebrazione in una lingua diversa da quella ufficiale del
+circondario dello stato civile senza ricorrere a un interprete
 
 50
 
+12.6
+
+Supplemento in caso di celebrazione in un altro circondario dello
+stato civile, per l’attività svolta dall’ufficio dello stato civile che
+celebra il matrimonio
+
+25
+
+Supplemento in caso di celebrazione in un locale diverso da
+quello ordinario dei matrimoni
+
+25
+
+Registrazione dell’unione domestica durante gli orari normali
+previsti a tal fine
+
+50
+
+Registrazione dell’unione domestica fuori degli orari normali
+previsti a tal fine
+
+100
+
 12.2
 12.3
+
+12.7
+12.8
+12.9
+
+12.10 Registrazione dell’unione domestica in una lingua diversa da
+quella ufficiale del circondario dello stato civile senza ricorrere a
+un interprete
+
+50
+
+12.11 Supplemento in caso di registrazione in un altro circondario dello
+stato civile, per l’attività svolta dall’ufficio dello stato civile che
+registra l’unione domestica
+
+25
+
+12.12 Supplemento in caso di registrazione in un locale diverso da
+quello ufficiale
+
+25
+
+10
+
+In materia di stato civile
+
+172.042.110
+
+Fr.
 
 V.
 
@@ -744,13 +873,14 @@ Spostamenti effettuati in relazione a una prestazione soggetta a
 un emolumento, per mezz’ora di spostamento
 
 14
+15
+
+35
 
 Esame di casi in cui il diritto estero è o potrebbe essere
 applicabile al cognome
 
 30–150
-
-15
 
 Esame di documenti esteri che provoca un dispendio di lavoro di
 parecchio superiore rispetto all’esame di documenti svizzeri
@@ -765,32 +895,19 @@ all’interprete o al traduttore)
 
 20
 
+17
+
 Legalizzazione di una firma (eseguita indipendentemente dalla
 fornitura di un documento soggetto a emolumento)
 
 15
 
+18
+
 Preparazione di fotocopie (non certificate conformi) indipendentemente dalla confezione di documenti dello stato civile o di
 copie di documenti giustificativi, per pagina
 
 2
-
-17
-18
-
-17
-
-35
-
-RS 291
-
-9
-
-172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
-
-Fr.
 
 19
 
@@ -843,19 +960,26 @@ Perizie e informazioni giuridiche, per mezz’ora
 
 50
 
+25
+
+Esame della domanda di autorizzazione a restituire i documenti
+giustificativi di un incartamento
+
+50
+
 VI.
 
 Prestazioni fornite in base a una delega di competenza
 dell’autorità cantonale di vigilanza in materia di stato civile
 È applicabile l’allegato 2.
 
-10
+11
 
 172.042.110
 
-In materia di stato civile
+Tasse e spese riscosse dall'Amministrazione federale
 
-Allegato 218
+Allegato 219
 (art. 4 lett. b)
 
 Emolumenti per le prestazioni delle autorità cantonali
@@ -865,14 +989,14 @@ Fr.
 1
 
 Divulgazione di dati dello stato civile
-Esame delle domande d’autorizzazione di divulgare dati dello
-stato civile, di consultare i registri attuali dello stato civile
-(art. 92 OSC19), di fornire copie complete di iscrizioni o copie
-conformi all’originale di documenti giustificativi
-
-2
+Esame delle domande d’autorizzazione a divulgare dati dello
+stato civile o a consultare i registri convenzionali dello stato
+civile (art. 92 OSC20), di fornire copie complete di iscrizioni o
+copie conformi all’originale di documenti giustificativi
 
 20–200
+
+2
 
 Dichiarazioni di stato civile
 
@@ -888,17 +1012,20 @@ avvenuto all’estero (art. 14 OSC)
 
 50
 
-Esame di una domanda d’autorizzazione di ricevere una dichiarazione come prova di dati non controversi in applicazione
+2.3
+
+Esame di una domanda d’autorizzazione di ricevere una
+dichiarazione come prova di dati non controversi in applicazione
 dell’articolo 41 CC
 
 50–200
 
-2.3
-
 3
-4
 
 ...
+
+4
+
 Rettifica di iscrizioni
 Rettifica, aggiunta e cancellazione di iscrizioni rese necessarie
 per colpa dell’assoggettato
@@ -916,17 +1043,15 @@ presentata da fidanzati stranieri non domiciliati in Svizzera
 
 50–300
 
-5.2
-
 Esame della domanda d’autorizzazione di celebrare il matrimonio
 conformemente al diritto nazionale di uno dei fidanzati
 
 50–300
 
+5.2
 5.3
 
-Esame della domanda d’autorizzazione di restituire i documenti
-giustificativi dell’incartamento del matrimonio
+...
 
 6
 
@@ -939,21 +1064,20 @@ legalizzati, presso una rappresentanza diplomatica o consolare
 svizzera all’estero, per il tramite dell’Ufficio federale dello stato
 civile, per incartamento
 
-18
 19
+20
 
-50
+12
 
-50
-
-Aggiornato dal n. II dell’O del 28 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2903).
+Aggiornato dal n. II dell’O del 28 apr. 2004 (RU 2004 2903) e dal n. 1 lett. B dell’all. 2
+all’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
 RS 211.112.2
 
-11
+50
+
+In materia di stato civile
 
 172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
 
 Fr.
 
@@ -1037,13 +1161,12 @@ Supplemento per ogni ulteriore mezz’ora
 
 8.8
 
-Accertamento dello stato civile nel contesto di una naturalizzazione
+Accertamento dello stato civile nel contesto di una
+naturalizzazione
 
 8.8.1
 
 Supplemento in caso di onere lavorativo straordinario
-
-12
 
 15
 60–80
@@ -1053,11 +1176,13 @@ Supplemento in caso di onere lavorativo straordinario
 50
 30–150
 
+13
+
 172.042.110
 
-In materia di stato civile
+Tasse e spese riscosse dall'Amministrazione federale
 
-Allegato 320
+Allegato 321
 (art. 4 lett. c)
 
 Emolumenti per le prestazioni delle rappresentanze
@@ -1072,9 +1197,10 @@ Scambio di atti fra la Svizzera e l’estero
 
 Trasmissione di documenti di stato civile esteri
 Non è riscosso alcun emolumento per la traduzione e la legalizzazione di documenti che vanno comunicati d’ufficio al fine di
-essere registrati nella banca dati centrale Infostar se queste operazioni possono essere effettuate dal personale di rappresentanza.
-Le spese risultanti dall’intervento di terzi sono rimborsate a titolo
-di esborsi.
+essere registrati nella banca dati centrale Infostar se queste
+operazioni possono essere effettuate dal personale di
+rappresentanza. Le spese risultanti dall’intervento di terzi sono
+rimborsate a titolo di esborsi.
 
 1.1
 
@@ -1115,57 +1241,70 @@ Dichiarazioni concernenti il cognome
 
 Ricevimento della dichiarazione concernente il cognome portato
 dopo il matrimonio, se è effettuata indipendentemente dal
-deposito della domanda di esecuzione della procedura preparatoria del matrimonio o di dichiarazioni relative alle condizioni del
-matrimonio (ricevute conformemente all’art. 98 cpv. 3 CC)
+deposito della domanda di esecuzione della procedura
+preparatoria del matrimonio o di dichiarazioni relative alle
+condizioni del matrimonio (ricevute conformemente
+all’art. 98 cpv. 3 CC)
 
-50
+3.2
+
+21
+
+14
 
 Ricevimento della dichiarazione concernente il cognome portato
 dopo lo scioglimento del matrimonio
 
+Aggiornato dall’art. 17 dell’O del 28 gen. 2004 sulle tasse delle rappresentanze
+diplomatiche e consolari svizzere (RS 191.11), dal n. II dell’O del 28 apr. 2004
+(RU 2004 2903) e dal n. 1 lett. C dell’all. 2 all’O del 28 giu. 2006, in vigore dal
+1° gen. 2007 (RU 2006 2923).
+
 50
 
-3.2
+50
 
-20
-
-Aggiornato giusta l’art. 17 dell’O del 28 gen. 2004 sulle tasse delle rappresentanze
-diplomatiche e consolari svizzere (RS 191.1) e dal n. II dell’O del 28 apr. 2004, in vigore
-dal 1° lug. 2004 (RU 2004 2903).
-
-13
+In materia di stato civile
 
 172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
 
 Fr.
 
 3.3
 
+Ricevimento della dichiarazione concernente l’assoggettamento
+del cognome al diritto nazionale, se non è effettuata con la
+dichiarazione concernente il cognome o la domanda in
+esecuzione della procedura preparatoria del matrimonio
+
 4
+
+Preparazione del matrimonio e dell’unione domestica registrata
+
 4.1
+
+Matrimonio previsto in Svizzera
 
 4.2
 
 4.3
 
+4.4
+
+4.5
+
 5
 
-III.
+50
 
-Ricevimento della dichiarazione concernente l’assoggettamento
-del cognome al diritto nazionale, se non è effettuata con la
-dichiarazione concernente il cognome o la domanda in
-esecuzione della procedura preparatoria del matrimonio
-Preparazione del matrimonio
-Matrimonio previsto in Svizzera
-Ricevimento della domanda d’esecuzione della procedura preparatoria del matrimonio presentata individualmente o in comune
-dai fidanzati; sono compresi l’informazione e la consulenza ai
-fidanzati, il ricevimento delle dichiarazioni relative alle condizioni di matrimonio (effettuate conformemente all’art. 98
-cpv. 3 CC) e delle dichiarazioni concernenti il cognome dopo
-il matrimonio o l’assoggettamento del cognome al diritto
-nazionale.
+Ricevimento della domanda d’esecuzione della procedura
+preparatoria del matrimonio presentata individualmente o in
+comune dai fidanzati; sono compresi l’informazione e la
+consulenza ai fidanzati, il ricevimento delle dichiarazioni relative
+alle condizioni di matrimonio (effettuate conformemente
+all’art. 98 cpv. 3 CC) e delle dichiarazioni concernenti il
+cognome dopo il matrimonio o l’assoggettamento del cognome al
+diritto nazionale.
 
 60
 
@@ -1184,6 +1323,24 @@ per mezz’ora
 
 75
 
+Ricevimento delle domande d’esecuzione della procedura
+preliminare all’unione domestica registrata presentate
+individualmente o in comune dai partner; sono compresi
+l’informazione e la consulenza ai partner, il ricevimento delle
+dichiarazioni relative alle condizioni dell’unione domestica
+registrata (effettuate conformemente all’art. 5 cpv. 3 LUD) e delle
+dichiarazioni concernenti l’assoggettamento del cognome al
+diritto nazionale
+
+60
+
+Traduzione e legalizzazione di documenti esteri, nonché di
+certificati che attestano la conformità di traduzioni effettuate da
+terzi, da esibire nell’ambito della preparazione dell’unione
+domestica registrata, per mezz’ora
+
+75
+
 Ricevimento e trasmissione di una domanda concernente
 informazioni sulle generalità dei genitori del sangue giusta
 l’articolo 268c CC nonché cooperazione nell’accertamento delle
@@ -1191,18 +1348,26 @@ generalità richieste, per mezz’ora
 
 75
 
+15
+
+172.042.110
+
+Tasse e spese riscosse dall'Amministrazione federale
+
+Fr.
+
+III.
+
 Prestazioni di rappresentanze svizzere all’estero alle quali
 sono state assegnate incombenze di ufficiali dello stato civile
 È applicabile l’allegato 1.
 
-14
-
-50
+16
 
 In materia di stato civile
 
 172.042.110
-Allegato 421
+Allegato 422
 (art. 4 lett. d)
 
 Emolumenti per le prestazioni dell’Ufficio federale
@@ -1265,15 +1430,11 @@ Trasmissione di documenti
 3.1 -3.1.2 ...
 3.2
 
-Certificato di capacità matrimoniale svizzero
-
-15
+...
 
 3.3
 
-Autorizzazione per la celebrazione del matrimonio in Svizzera
-
-15
+...
 
 3.4
 
@@ -1286,20 +1447,19 @@ o loro duplicati, rilasciato su modulo svizzero o internazionale
 
 4
 4.1
-
-21
+22
 
 15
 
 25
 
 ...
+Aggiornato dall’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreazione
+(RS 810.112.2), dall’art. 60 n. 1 dell’O del 20 set. 2002 sui documenti d’identità
+(RS 143.11), dal n. II dell’O del 28 apr. 2004 (RU 2004 2903) e dal n. 1 lett. A dell’all. 2
+all’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
 
-Aggiornato giusta l’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreazione
-(RS 810.112.2), l’art. 60 n. 1 dell’O del 20 set. 2002 sui documenti d’identità (RS 143.11)
-e dal n. II dell’O del 28 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2903).
-
-15
+17
 
 172.042.110
 
@@ -1370,4 +1530,4 @@ Disbrigo della domanda d’informazioni del figlio
 Informazioni sulle generalità dei genitori del sangue giusta
 l’articolo 268c CC (è applicabile l’allegato 2 n. 8.7 e 8.8)
 
-16
+18
