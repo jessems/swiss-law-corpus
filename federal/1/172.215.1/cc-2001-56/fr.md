@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/56"
 title: "Ordonnance du 11 décembre 2000 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20031001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 11 décembre 2000 (Etat le 21 octobre 2003)
+du 11 décembre 2000 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -85,7 +85,6 @@ Introduite par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
 1
 
 172.215.1
-
 Art. 2
 
 Chancellerie fédérale et départements fédéraux
@@ -97,9 +96,12 @@ Objectifs
 renforcement à long terme de la compétitivité de la Suisse sur le plan international et
 s’inspirant des principes de la rentabilité, de l’efficacité, de l’équité et de l’aptitude à
 répondre aux besoins des citoyens.
-2 Le département s’efforce de maintenir durablement l’équilibre des finances fédérales, d’éliminer le déficit structurel et de limiter le taux d’endettement à un niveau
+2 Le département s’efforce de maintenir durablement l’équilibre des finances fédé-
+
+rales, d’éliminer le déficit structurel et de limiter le taux d’endettement à un niveau
 supportable à long terme. Il veille à ce que la quote-part fiscale et la quote-part de
-l’Etat soient parmi les plus basses au sein de l’Organisation de coopération et de développement économique (OCDE).
+l’Etat soient parmi les plus basses au sein de l’Organisation de coopération et de
+développement économique (OCDE).
 3 Le département vise les objectifs suivants:
 
 a.
@@ -116,9 +118,9 @@ simplicité et de l’imposition selon la capacité économique;
 
 c.
 
-personnel de la Confédération: pratiquer une politique du personnel moderne, conforme à la notion de prestations et de développement ainsi qu’au
-principe de l’égalité entre femmes et hommes et assurer une prévoyance
-adéquate en faveur du personnel;
+personnel de la Confédération: pratiquer une politique du personnel
+moderne, conforme à la notion de prestations et de développement ainsi
+qu’au principe de l’égalité entre femmes et hommes et assurer une prévoyance adéquate en faveur du personnel;
 
 d.
 
@@ -144,11 +146,11 @@ g.5 assurances privées: protéger les assurés en veillant à ce que les instit
 d’assurances privées observent les dispositions légales et en empêchant les
 abus.
 4 Le département poursuit ces objectifs en tenant compte de l’évolution au niveau
+
 européen et mondial. Il défend, en collaboration avec le Département fédéral des
 affaires étrangères (DFAE), le Département fédéral de l’économie (DFE; affaires
 économiques extérieures) et, si nécessaire, d’autres départements, les intérêts de la
 Suisse dans les questions financières, fiscales et monétaires internationales.
-
 5
 
 2
@@ -191,14 +193,15 @@ Art. 4
 
 Tâches particulières
 
-Le département instruit des recours dirigés contre des décisions du Département fédéral de justice et police qui ne se fondent pas sur le droit du personnel de la Confédération (art. 75, al. 2, de la LF du 20 déc. 1968 sur la procédure administrative6).
-Art. 5
+Le département instruit des recours dirigés contre des décisions du Département
+fédéral de justice et police qui ne se fondent pas sur le droit du personnel de la
+Confédération (art. 75, al. 2, de la LF du 20 déc. 1968 sur la procédure administrative6).
+Art. 57
 
 Délégation de compétences
 
-Les unités administratives du département mentionnées aux chap. 2 et 3 sont, dans
-leur domaine de compétences, autorisées à former des recours de droit administratif
-(art. 103, let. b, de la LF d’organisation judiciaire du 16 déc. 19437).
+Les unités administratives du département mentionnées aux chapitres 2 et 3 ont,
+dans leur domaine de compétences, qualité pour recourir devant le Tribunal fédéral.
 Art. 6
 
 Dispositions communes à l’ensemble des unités administratives
@@ -209,15 +212,19 @@ conducteur aux unités administratives du département pour l’accomplissement 
 leurs tâches et pour l’exercice de leurs compétences, telles qu’elles sont fixées dans
 la législation fédérale.8
 2 Dans le cadre de leurs tâches et des objectifs de politique extérieure de la Suisse,
+
 les unités administratives défendent les intérêts du pays en collaboration avec le
 DFAE, le DFE (affaires économiques extérieures) et, si nécessaire, d’autres départements et leurs unités administratives.
 
 6
 7
+
 8
 
 RS 172.021
-RS 173.110
+Nouvelle teneur selon le ch. II 11 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
 
 3
@@ -279,9 +286,11 @@ elle initialise et coordonne les stratégies et les mesures en matière de sûre
 de l’information en Suisse.
 
 2 Dans son domaine d’activité, elle collabore avec les cantons, des organisations, les
+
 milieux économiques et des partenaires étrangers et représente la Confédération au
 sein des organisations concernées.
 3 Les tâches de l’USIC en tant qu’organe d’état-major du Conseil de l’informatique
+
 de la Confédération sont définies par l’ordonnance du 26 septembre 2003 sur
 l’informatique dans l’administration fédérale10.
 4 L’USIC nomme les responsables de la sécurité informatique de la Confédération.
@@ -291,7 +300,7 @@ l’informatique dans l’administration fédérale10.
 
 4
 
-Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 26 sept. 2003 sur l’informatique
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
 dans l’administration fédérale (RS 172.010.58).
 RS 172.010.58
 
@@ -382,14 +391,6 @@ b.
 
 la Caisse fédérale de compensation;
 
-RS 613.1, 613.11, 613.12, 613.13, 613.14
-
-5
-
-172.215.1
-
-Chancellerie fédérale et départements fédéraux
-
 c.
 
 la Caisse suisse de compensation;
@@ -398,8 +399,17 @@ d.
 
 l’Office AI pour les assurés résidant à l’étranger.
 
-3 L’organisation et les tâches des services mentionnés à l’al. 2 font l’objet d’une réglementation spéciale.
+RS 613.1, 613.11, 613.12, 613.13, 613.14
 
+5
+
+172.215.1
+
+Chancellerie fédérale et départements fédéraux
+
+3 L’organisation et les tâches des services mentionnés à l’al. 2 font l’objet d’une
+
+réglementation spéciale.
 Art. 11
 
 Dispositions particulières
@@ -409,6 +419,7 @@ Dispositions particulières
 paiements de l’administration fédérale. Elle édicte les prescriptions requises en la
 matière.
 2 La comptabilité selon l’al. 1 comprend également la comptabilité d’exploitation, en
+
 particulier celle des unités administratives gérées par mandats de prestations
 (art. 38a de la LF du 6 oct. 1989 sur les finances de la Confédération12).
 
@@ -429,8 +440,8 @@ créer les bases permettant à la Confédération de mener une politique du pers
 
 b.
 
-faire en sorte que la Confédération offre des conditions d’engagement modernes et sociales et qu’elle demeure un employeur compétitif sur le marché
-de l’emploi;
+faire en sorte que la Confédération offre des conditions d’engagement
+modernes et sociales et qu’elle demeure un employeur compétitif sur le marché de l’emploi;
 
 c.
 
@@ -463,16 +474,20 @@ c.
 
 coordonner les contacts avec les partenaires sociaux.
 
-RS 611.0
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
+2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la
+loi du 7 oct. 2005 (RS 611.0).
 
 Organisation du DFF
 
 172.215.1
 
 3 L’unité d’organisation des consultants seniors est rattachée administrativement à
+
 l’OFPER conformément à l’ordonnance du 28 mai 2003 concernant les prestations
 de conseil fournies en interne par des cadres expérimentés de l’administration fédérale13.14
-
 Art. 13
 
 Tâches particulières
@@ -524,20 +539,15 @@ Objectifs et fonctions
 
 1 L’Administration fédérale des contributions (AFC) poursuit les objectifs suivants:
 
+a.
+
 13
 14
 
 15
 
-a.
-
 encaisser, pour le compte de la Confédération, la majeure partie des recettes
 dont celle-ci a besoin pour financer ses tâches;
-
-b.
-
-assurer la perception équitable et efficace des impôts fédéraux relevant de sa
-compétence et veiller, en collaboration avec les cantons, à l’harmonisation
 
 RS 172.010.421
 Introduit par l’art. 19 de l’O du 28 mai 2003 concernant les prestations de conseil fournies
@@ -548,11 +558,17 @@ Abrogée par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
 7
 
 172.215.1
+b.
 
 Chancellerie fédérale et départements fédéraux
 
+assurer la perception équitable et efficace des impôts fédéraux relevant de sa
+compétence et veiller, en collaboration avec les cantons, à l’harmonisation
 formelle des impôts directs de la Confédération, des cantons et des communes.
-2 L’AFC élabore les bases d’une législation fiscale efficace, en prenant en considération les impératifs de la politique économique et budgétaire.
+
+2 L’AFC élabore les bases d’une législation fiscale efficace, en prenant en considé-
+
+ration les impératifs de la politique économique et budgétaire.
 3 Elle veille à instaurer un climat fiscal favorable.
 
 Art. 18
@@ -670,8 +686,9 @@ planifier, mettre à disposition, exploiter et entretenir les applications inter
 
 c.
 
-planifier, conceptualiser, réaliser et exploiter les centres de compétence informatiques pour l’ensemble des prestations de service, notamment dans les
-domaines SAP et Internet;
+planifier, conceptualiser, réaliser et exploiter les centres de compétence
+informatiques pour l’ensemble des prestations de service, notamment dans
+les domaines SAP et Internet;
 
 d.
 
@@ -703,9 +720,9 @@ fédérale.
 16
 17
 
-Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 26 sept. 2003 sur l’informatique
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
 dans l’administration fédérale (RS 172.010.58).
-Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 26 sept. 2003 sur l’informatique
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
 dans l’administration fédérale (RS 172.010.58).
 
 9
@@ -718,8 +735,10 @@ Chancellerie fédérale et départements fédéraux
 
 l’administration qui poursuivent un but d’intérêt public.
 4 Dans son domaine, il collabore avec les services informatiques des cantons et
+
 d’autres administrations publiques.
 5 S’il est prouvé qu’une solution plus rentable existe (meilleur rapport qualité-prix)
+
 ou si une nouvelle prestation interdépartementale est introduite, le Conseil de
 l’informatique de la Confédération peut en confier l’exécution à un autre fournisseur.
 
@@ -763,7 +782,8 @@ du marché, des locaux destinés à l’administration fédérale civile;
 
 b.
 
-élaborer des normes qualitatives pour les processus et produits dans les domaines de la gestion immobilière et de la logistique.
+élaborer des normes qualitatives pour les processus et produits dans les
+domaines de la gestion immobilière et de la logistique.
 
 Art. 24
 
@@ -804,7 +824,8 @@ et à ce qu’elles ne commettent pas d’abus à l’encontre de leurs assurés
 
 c.
 
-promouvoir un développement favorable des assurances privées au plan national comme au plan international.
+promouvoir un développement favorable des assurances privées au plan
+national comme au plan international.
 
 2 Dans ce cadre, l’OFAP exerce les fonctions suivantes:
 
@@ -979,20 +1000,6 @@ bres selon la loi du 23 juin 2000 sur la CFP22.
 
 la loi du 23 juin 2000 sur la CFP.
 
-20
-21
-22
-
-RS 211.423.4, 951.31, 952.0, 954.1
-Introduite par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
-RS 172.222.0
-
-13
-
-172.215.1
-
-Chancellerie fédérale et départements fédéraux
-
 Chapitre 4
 
 Dispositions finales
@@ -1008,23 +1015,22 @@ Art. 32
 Abrogation du droit en vigueur
 
 Sont abrogés:
-
-23
-
-24
-25
-26
-27
-28
-29
-30
-31
-
-14
-
 a.
 
+20
+21
+22
+
 l’ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements et des offices23;
+RS 211.423.4, 951.31, 952.0, 954.1
+Introduite par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
+RS 172.222.0
+
+13
+
+172.215.1
+
+Chancellerie fédérale et départements fédéraux
 
 b.
 
@@ -1063,8 +1069,36 @@ i.
 
 l’ordonnance du 21 août 1962 sur les normes de construction31.
 
-[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366 art.
-31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3 291
+Art. 33
+
+Modification du droit en vigueur
+
+Les actes législatifs ci-après sont modifiés comme suit:
+1. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
+l’administration32
+Annexe
+...
+2. Ordonnance du 11 juin 1990 sur les finances de la Confédération33
+Art. 14, al. 2
+...
+
+23
+
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+
+14
+
+[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366
+art. 31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3 291
 annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1]
 [RO 1983 1055 1714]
 [RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 243 annexe ch. 4
@@ -1075,23 +1109,14 @@ annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1]
 [RS 1 386; RO 1957 500, 1996 2243 ch. I 41]
 [RO 1994 2068]
 [RO 1962 941, 1997 2779 ch. II 40]
+RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2003 537, 2004 4471 art. 15. RO 2006 1295 art. 76]
 
 Organisation du DFF
 
-Art. 33
-
 172.215.1
 
-Modification du droit en vigueur
-
-Les actes législatifs ci-après sont modifiés comme suit:
-1. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et
-de l’administration 32
-Annexe
-...
-2. Ordonnance du 11 juin 1990 sur les finances de la Confédération33
-Art. 14, al. 2
-...
 3. Ordonnance du 10 juillet 1926 relative à la loi sur les douanes34
 Art. 3, al. 2, 2bis et 2ter
 ...
@@ -1101,12 +1126,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2001.
 
-32
-33
 34
 
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 611.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 631.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
