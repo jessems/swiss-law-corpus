@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.443"
 title: "Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen"
 lang: "de"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/17003/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/222332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3916"
 format: "pdf"
 ---
@@ -16,16 +16,16 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Wisenberg», Häfelfingen
 Vom 8. August 2000 (Stand 1. Januar 2007)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
 § 1
 Schutzgebiet
 1
 Das Gebiet «Wisenberg», Häfelfingen, bestehend aus einer Teilfläche von
-Parzelle Nr. 335 sowie den Parzellen Nr. 336 und Nr. 337, alle im Eigentum der
-Bürgergemeinde Häfelfingen, wird als Objekt von regionaler Bedeutung in das
-Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+Parzelle Nr. 335 sowie den Parzellen Nr. 336 und Nr. 337, alle im Eigentum
+der Bürgergemeinde Häfelfingen, wird als Objekt von regionaler Bedeutung in
+das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
 2
 Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
 der kantonalen Naturschutzfachstelle eingesehen werden kann.
@@ -55,8 +55,6 @@ Förderung von naturnahen, stufig aufgebauten Waldrändern;
 h.
 Erhaltung der ungestörten Felsstandorte mit ihren charakteristischen
 Lebensgemeinschaften;
-i.
-Erhaltung und Förderung der Bergwiesen als Magerwiesen und Feuchtwiesen mit ihren charakteristischen Lebensgemeinschaften;
 1) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -67,10 +65,13 @@ GS 33.1321
 
 790.443
 
-j.
+i.
 
+Erhaltung und Förderung der Bergwiesen als Magerwiesen und Feuchtwiesen mit ihren charakteristischen Lebensgemeinschaften;
 Erhaltung und Förderung geschützter Arten sowie der Arten der Roten
 Listen.
+
+j.
 
 § 3
 Schutzmassnahmen
@@ -120,7 +121,6 @@ c.
 die landwirtschaftliche Nutzung des Offenlandes als Magerwiesen gemäss den bestehenden Bewirtschaftungsvereinbarungen.
 4
 Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1321
@@ -134,7 +134,7 @@ Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
 Forstamt beider Basel und den Grundeigentümern für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
-19911) über den Natur- und Landschaftsschutz.
+19912) über den Natur- und Landschaftsschutz.
 2
 In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
 Forstdienst.
@@ -143,7 +143,8 @@ Das von der kantonalen Naturschutzfachstelle, dem Forstamt und den Eigentümern 
 Gebietes.
 4
 Das Schutz- und Pflegeplan mit Abgeltungsberechnung ist nach 25 Jahren
-von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
+von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen
+Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
 5
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
 § 5
@@ -152,7 +153,7 @@ Haftung
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen. Bei Schäden oder Unfällen, welche durch die Kletterei entstehen, ist der
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen. Bei Schäden oder Unfällen, welche durch die Kletterei entstehen, ist der
 jeweilige Verursacher haftbar.
 § 6
 Waldareal
@@ -164,7 +165,7 @@ Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils be
 3
 Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
 
-1) GS 31.59, SGS 790
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -184,18 +185,20 @@ verjüngt werden können.
 § 8
 Veränderungen im Schutzgebiet
 1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 9
 Übertretungen
 1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 10
 Inkrafttreten
 1
-Diese Verordnung tritt am1.Oktober 2000 in Kraft.
+Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -205,8 +208,8 @@ GS 33.1321
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -225,6 +228,16 @@ Erlass
 Erstfassung
 
 GS 33.1321
+
+19.12.2006
+
+01.01.2007
+
+§ 9 Abs. 1
+
+geändert
+
+35.1119
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -237,7 +250,7 @@ GS 33.1321
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -254,6 +267,16 @@ Erlass
 Erstfassung
 
 GS 33.1321
+
+§ 9 Abs. 1
+
+19.12.2006
+
+01.01.2007
+
+geändert
+
+35.1119
 
 * Änderungstabellen am Schluss des Erlasses
 
