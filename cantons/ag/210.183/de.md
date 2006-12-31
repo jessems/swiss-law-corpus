@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.183"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/653/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/152"
 format: "pdf"
 ---
@@ -87,8 +87,7 @@ Die Amtsstelle meldet den Todesfall unverzüglich schriftlich dem Zivilstandsamt
 
 § 7 2)
 1
-Besteht bei der Beurkundung des Personenstands oder in einem Eheschliessungsverfahren ein Bezug zum Ausland, sind die Akten dem Departement Volkswirtschaft und Inneres zur Prüfung zu unterbreiten
-(Art. 16 Abs. 6 ZStV).
+Besteht bei der Beurkundung des Personenstands in einem Eheschliessungsverfahren oder in einem Verfahren zur Eintragung einer Partnerschaft ein Bezug zum Ausland, sind die Akten dem Departement Volks-
 
 1) Fassung
 
@@ -105,10 +104,11 @@ Kantonale Zivilstandsverordnung
 
 210.183
 
+wirtschaft und Inneres zur Prüfung zu unterbreiten (Art. 16 Abs. 6
+ZStV). 1)
 2
 Das Departement Volkswirtschaft und Inneres kann einzelne Zivilstandsbeamtinnen und Zivilstandsbeamte von der Unterbreitungspflicht
 ausnehmen.
-
 § 8
 Personen mit Gemeinde- und Ortsbürgerrecht sind im informatisierten Kennzeichnung
 des Bürgerrechts
@@ -125,7 +125,7 @@ Amtssprache
 § 11
 Bei Findelkindern ist der Gemeindeammann zuständig für die Entgegen- Findelkinder
 nahme der Nachricht, die Namensgebung und die Meldung an das Zivilstandsamt (Art. 38 ZStV).
-§ 12 1)
+§ 12 2)
 1
 Gerichtsurteile sowie vor Gericht erfolgte und testamentarische Kin- Amtliche
 desanerkennungen (Art. 40 und Art. 42 Abs. 1 lit. b und c ZStV) sind dem Mitteilungen
@@ -135,13 +135,12 @@ liegt.
 Der Gemeinderat teilt Beschlüsse über Erwerb und Verlust des
 Gemeinde- und Kantonsbürgerrechts sowie des Ortsbürgerrechts dem
 Zivilstandsamt seines Zivilstandskreises mit.
-§ 13
-Die Daten der seit 1. Januar 1988 im Familienregister eröffneten Blätter Rückerfassung
-sind bis 31. Dezember 2008 in das informatisierte Standesregister zu
-übertragen.
 
-1) Tritt mit Inkraftsetzung der Art. 22 und 43 Abs. 1–3 der Zivilstandsverordnung
+1) Fassung gemäss Ziffer 5 der Verordnung über die Anpassungen der kantonalen
 
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 179).
+2) Tritt mit Inkraftsetzung der Art. 22 und 43 Abs. 1–3 der Zivilstandsverordnung
 (ZStV) vom 28 April 2004 (SR 211.112.2) durch das Eidgenössische Justiz- und
 Polizeidepartement in Kraft. In Kraft seit 1. Juli 2005 gemäss Beschluss des
 Eidgenössischen Justiz- und Polizeidepartements vom 11. April 2005 (AS 2005
@@ -151,12 +150,18 @@ S. 1823).
 
 210.183
 
+Rückerfassung
+
 Aufhebung und
 Änderung
 bisherigen Rechts
 
 Kantonale Zivilstandsverordnung
 
+§ 13
+Die Daten der seit 1. Januar 1988 im Familienregister eröffneten Blätter
+sind bis 31. Dezember 2008 in das informatisierte Standesregister zu
+übertragen.
 § 14
 Mit dem Inkrafttreten dieser Verordnung werden die Vollziehungsverordnung zur Zivilstandsverordnung (VZStV) vom 5. Dezember 1977 1),
 die Verordnung über den Heimatschein vom 1. Juni 1981 2) und § 11 des
@@ -185,8 +190,6 @@ Inkraftsetzung
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 unter Vorbehalt der Genehmigung durch den Bund mit Ausnahme von
 § 12 am 1. Mai 2005 in Kraft. § 12 tritt mit der Inkraftsetzung der Art. 22
-und 43 Abs. 1–3 der Zivilstandsverordnung (ZStV) vom 28. April 2004 7)
-durch das Eidgenössische Justiz- und Polizeidepartement in Kraft.
 
 1) AGS
 
@@ -199,7 +202,6 @@ Bd. 9 S. 516; Bd. 12 S. 505, 737; 1999 S. 170, 362; 2003 S. 321
 (SAR 122.111)
 5) AGS Bd. 3 S. 496 (SAR 371.311)
 6) AGS Bd. 13 S. 227 (SAR 371.111)
-7) SR 211.112.2, in Kraft seit 1. Juli 2005 (AS 2005 S. 1823).
 
 4
 
@@ -207,6 +209,11 @@ Kantonale Zivilstandsverordnung
 
 210.183
 
+und 43 Abs. 1–3 der Zivilstandsverordnung (ZStV) vom 28. April 2004 1)
+durch das Eidgenössische Justiz- und Polizeidepartement in Kraft.
+
 Vom Bund genehmigt am 10. März 2005
+
+1) SR 211.112.2, in Kraft seit 1. Juli 2005 (AS 2005 S. 1823).
 
 5
