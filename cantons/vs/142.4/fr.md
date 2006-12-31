@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "142.4"
 title: "Einführungsgesetz zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht"
 lang: "fr"
-version: "1997-07-15"
-source: "https://www.lexfind.ch/tolv/94392/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/94394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18730"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Loi d'application
 de la loi fédérale sur les mesures de contrainte
 en matière de droit des étrangers (LALMC)
 du 15 novembre 1996
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 vu l'article premier du chapitre III de la loi fédérale sur les mesures de
@@ -26,48 +27,57 @@ sur la proposition du Conseil d'Etat,
 ordonne:
 
 Chapitre 1: Généralités
-Article premier Objet
+Art. 11
+Objet et durée de validité
 1
-La présente loi:
-a) désigne les autorités d'application de la LMC et les procédures à suivre;
-b) fixe le régime juridique de la détention LMC;
-c) arrête les principes généraux d'organisation des établissements cantonaux de
-détention LMC.
+La présente loi règle l’application des mesures de contrainte prévues par la
+LSEE, dans sa teneur résultant de la novelle du 16 décembre 2005 modifiant la
+LAsi. Il désigne les autorités d’application et les procédures à suivre, fixe le
+régime juridique de la détention MC (mesures de contrainte) et arrête les principes généraux d’organisation des établissements cantonaux de détention MC.
 2
-Dans la présente loi, toute désignation de personne vise indifféremment
-l'homme ou la femme.
+Au besoin, il règle également l’application des mesures de contrainte prévue
+par des dispositions fédérales ultérieures, une fois celles-ci entrées en vigueur.
+3
+Dans la présente loi, toute désignation de personne, de statut ou de fonction
+vise indifféremment l’homme ou la femme.
 Art. 2
 Intérêt public et proportionnalité
 Les mesures de contrainte ordonnées et leur exécution doivent être dictées par
 un motif d'intérêt public et respecter le principe de proportionnalité.
 
 Chapitre 2: Autorités et procédures
-Art. 3
+Art. 31
 Service: a) Compétences
-Le Service de l'état civil et des étrangers (service) est l'autorité cantonale compétente au sens de la LMC, en particulier pour:
-a) décider de la détention en phase préparatoire (art. 13a et 13c al. 1 de la loi
-fédérale sur le séjour et l'établissement des étrangers - ci-après LSEE);
-b) décider de la détention en vue de refoulement (art. 13b al. 1 et 13c LSEE);
+Le Service de l’état civil et des étrangers (service) est l’autorité cantonale compétente en matière de mesures de contrainte, en particulier pour:
+a) ordonner la fouille d’un étranger et de ses biens, pour mettre en sûreté des
+documents de voyage ou d’identité (art. 14 al. 3 LSEE);
+b) procéder à la rétention (art. 3a LSEE);
+c) assigner un lieu de résidence à un étranger et lui interdire de pénétrer dans
+une région (art. 13e al. 1 LSEE);
 
 142.4
--2c) proposer à l'accord de l'autorité judiciaire cantonale la prolongation de la
-détention en vue de refoulement (art. 13b al. 2 LSEE);
-d) entreprendre sans tarder les démarches nécessaires à l'exécution du renvoi
-ou de l'expulsion (art. 13b al. 3 LSEE);
-e) lever ou pourvoir à la levée de la détention dans les cas de l'article 13c alinéa
-5 LSEE;
-f) prendre sans tarder une décision quant au droit de séjour de l'étranger en
-détention (art. 13ac al. 6 LSEE);
-g) veiller à ce qu'une personne désignée par le détenu et se trouvant en Suisse
-soit prévenue et que le détenu puisse s'entretenir et correspondre avec son
+-2d) ordonner la détention en phase de préparation de la décision (art. 13a
+LSEE);
+e) ordonner la détention en vue du renvoi ou de l’expulsion (art. 13b al. 1 lit. a
+à d LSEE);
+f) ordonner la détention en vue du renvoi ou de l’expulsion pour noncollaboration à l’obtention de documents de voyage (art. 13i LSEE);
+g) ordonner la détention pour insoumission (art. 13g LSEE);
+h) soumettre à l’accord de l’autorité judiciaire cantonale la prolongation de la
+détention en vue du renvoi ou de l’expulsion (art. 13b al. 2 LSEE) et de la
+détention pour insoumission (art. 13g al. 3 LSEE);
+i) lever ou pourvoir à la levée de la détention, notamment dans les cas prévus
+aux articles 13g alinéa 6 et 13c alinéa 5 LSEE;
+j) prendre sans tarder une décision quant au droit de séjour de l’étranger en
+détention en phase de préparation de la décision (art. 13c al. 6 LSEE);
+k) entreprendre sans tarder les démarches nécessaires à l’exécution du renvoi
+ou de l’expulsion d’une personne détenue à cet effet (art. 13b al. 3 et 13i al.
+3 LSEE);
+l) veiller à ce qu’une personne désignée par le détenu et se trouvant en Suisse
+soit prévenue et que le détenu puisse s’entretenir et correspondre avec son
 mandataire (art. 13d al. 1 LSEE);
-h) assigner un étranger à territoire ou lui interdire de pénétrer dans une région
-déterminée (art. 13e al. 1 LSEE);
-i) pourvoir au refoulement de l'étranger (art. 14 al. 1 et 2 LSEE);
-k) ordonner la fouille d'un étranger et de ses biens pour mettre en sûreté des
-documents de voyage ou d'identité (art. 14 al. 3 LSEE);
-l) ordonner la détention pendant 72 heures au plus du requérant d'asile dont la
-demande est écartée (art. 47 de la loi sur l'asile).
+m) ordonner la détention pendant 72 heures au plus du requérant d’asile dont
+la demande est écartée (art. 112 al. 3 LAsi);
+n) pourvoir au refoulement de l’étranger (art. 14 al. 1 et 2 LSEE).
 Art. 4
 b) Procédure
 1
@@ -82,35 +92,35 @@ de sécurité au sens de l'ordonnance d'exécution de la loi sur la police canto
 si la sécurité des agents de police ou de tiers l'exige.
 3
 Demeure réservé l'article 7 de la présente loi.
-Art. 5
+Art. 51
 Cour de droit public du Tribunal cantonal: a) Compétences
 Un juge de la Cour de droit public du Tribunal cantonal est l'autorité judiciaire
-compétente au sens de la LMC, en particulier pour:
-a) contrôler la légalité et l'adéquation de la détention (art. 13c al. 2 et 3 LSEE);
-b) donner son accord à la prolongation de la détention en vue de refoulement
-(art. 13b al. 2 LSEE);
-c) statuer sur une demande de levée de la détention (art. 13c al. 4 LSEE);
-d) trancher sur recours de l'assignation à territoire ou de l'interdiction de pénétrer dans une région déterminée (art. 13e al. 3 LSEE);
-e) contrôler, sur recours, la légalité de la fouille (art. 3 lettre k et art. 4 al. 2
-LALMC);
-f) ordonner la perquisition d'un appartement ou d'autres locaux lorsqu'il est
-présumé qu'un étranger faisant l'objet d'une décision de renvoi ou d'expulsion s'y trouve caché (art. 14 al. 4 LSEE).
+compétente en matière de mesures de contrainte, en particulier pour:
+a) contrôler, sur recours, la légalité de la fouille (art. 3 lit. a et 4 DAMC);
+b) contrôler, a posteriori et sur requête, la légalité de la rétention (art. 3a al. 5
+LSEE);
+c) trancher sur recours de l'assignation à territoire ou de l'interdiction de pénétrer dans une région déterminée (art. 13e al. 3 LSEE);
+d) contrôler la légalité et l'adéquation de la détention en phase de préparation
+de la décision, de la détention en vue du renvoi ou de l’expulsion (art. 13c
+al. 2 et 3 LSEE) et du premier ordre de détention pour insoumission (art.
+13g al. 4, 1ère phrase LSEE);
+e) donner son accord à la prolongation de la détention en vue du renvoi ou de
 
 142.4
--3Art. 6
+-3l’expulsion (art. 13b al. 2 LSEE) et, sur requête du détenu, examiner les prolongations de la détention pour insoumission (art. 13g al. 4, 2ème phrase
+LSEE);
+f) renoncer à la procédure orale dans le cas de l’article 13c alinéa 2bis LSEE;
+g) statuer sur une demande de levée de la détention (art. 13c al. 4 LSEE);
+h) ordonner la perquisition d’un appartement ou d’autres locaux lorsqu’il est
+présumé qu’un étranger faisant l’objet d’une décision de renvoi ou
+d’expulsion s’y trouve caché (art. 14 al. 4 LSEE).
+Art. 61
 b) Procédure
 1
 L'autorité judiciaire applique la LPJA sous réserve des prescriptions contraires de la présente loi.
 2
-Elle doit prendre sa décision sur la base d'une procédure orale dans les cas
-suivants:
-a) mise en détention en phase préparatoire (art. 13c al. 2 LMC);
-b) mise en détention en vue de refoulement (art. 13c al. 2 LMC);
-c) examen d'une demande de levée de la détention (art. 13c al. 4 LMC);
-d) transformation de la détention de phase préparatoire en détention en vue de
-refoulement (art. 13b al. 1 lettre 2 a LMC);
-e) accord à la prolongation de la détention en vue de refoulement (art. 13b al. 2
-LMC).
+Elle prend sa décision sur la base d’une procédure orale pour les affaires relevant des articles 13a, 13b et 13g LSEE et sur la base d’une procédure écrite
+pour la détention de l’article 13i LSEE (art. 13c al. 2 LSEE).
 3
 Il incombe au service d'apporter la preuve que les motifs de détention sont
 réunis; en cas de défaut du service, les déclarations du détenu administratif
@@ -190,8 +200,8 @@ d'Etat préalablement aux investigations entreprises.
 Le comité et chacun de ses membres, ainsi que les experts désignés de cas en
 cas, ont libre accès à toutes les personnes détenues et à tous les locaux.
 
-Chapitre 3: Régime juridique de la détention LMC
-Art. 11
+Chapitre 3: Régime juridique de la détention MC
+Art. 111
 Droits fondamentaux
 1
 La privation de liberté intervient dans des conditions matérielles et morales
@@ -199,7 +209,9 @@ qui assurent au détenu administratif (détenu) le respect de sa dignité humain
 et de son intégrité physique et psychique.
 2
 L'exercice des droits du détenu, définis par la présente loi et l'ordonnance du
-Conseil d'Etat (art. 29 LALMC), ne peut être entravé que dans la mesure requise par la privation de liberté, les exigences de la vie collective et le fonctionnement normal de l'établissement.
+Conseil d'Etat, ne peut être entravé que dans la mesure requise par la privation
+de liberté, les exigences de la vie collective et le fonctionnement normal de
+l'établissement.
 Art. 12
 Devoirs généraux
 1
@@ -298,15 +310,15 @@ c) de rejeter ou de déclarer irrecevables des demandes tendant à créer, modif
 annuler ou constater des droits ou des obligations du détenu.
 2
 Lorsque la direction, sans droit, refuse de statuer ou tarde à le faire, son silence est assimilé à une décision.
-Art. 22
+Art. 221
 Droit de réclamation
 1
 La réclamation de droit administratif au sens des articles 34a et suivants
-LPJA est ouverte contre les décisions de la direction au sens de l'article 21,
+LPJA est ouverte contre les décisions de la direction au sens de l'article 21
 alinéa 1 de la présente loi.
 2
 Seule une décision sur réclamation est sujette à recours.
-Art. 23
+Art. 231
 Droit de recours
 1
 Le détenu peut recourir au Conseil d'Etat:
@@ -314,9 +326,8 @@ a) contre les décisions de la direction sur réclamation;
 b) contre toute atteinte illicite à l'un de ses droits subjectifs consécutive à un
 acte ou à une omission de la direction.
 2
-Le Conseil d'Etat statue en qualité de dernière instance cantonale sauf si:
-a) la décision ou la mesure attaquée se fonde sur le droit public fédéral;
-b) la contestation porte sur des droits ou des obligations de caractère civil.
+Le Conseil d'Etat statue en qualité de dernière instance cantonale sauf si le
+droit fédéral accorde au détenu le droit de saisir un tribunal.
 
 142.4
 -73
@@ -363,7 +374,7 @@ de l'établissement, sous réserve des affaires qui lui sont laissées dans sa c
 Les avoirs du détenu, augmentés des versements opérés entre-temps par
 l'établissement ou des tiers, et diminués du montant des paiements à charge du
 détenu (achats, locations ou réparations, factures diverses, etc.), lui sont restitués contre quittance à sa sortie de l'établissement.
-Art. 28
+Art. 281
 Sanctions disciplinaires
 1
 Le détenu qui enfreint les règles applicables en vertu de la présente loi ou de
@@ -379,12 +390,12 @@ b) la privation d'un avantage pour dix jours au plus;
 3
 Avant tout prononcé disciplinaire, le détenu doit être entendu. La décision lui
 est notifiée par écrit avec indication des voies de droit. Sur recours, le Conseil
-d'Etat statue définitivement, sauf en cas d'isolement cellulaire. La LPJA s'applique pour le surplus.
-Art. 29
+d'Etat statue définitivement, sauf en cas d'isolement cellulaire et si le droit fédéral accorde au détenu le droit de saisir un tribunal. La LPJA s'applique pour
+le surplus.
+Art. 291
 Ordonnance du Conseil d'Etat
 Sur la base des principes énoncés au présent chapitre, le Conseil d'Etat précise
-dans une ordonnance le régime juridique de la détention LMC, s'agissant en
-particulier:
+dans une ordonnance le régime juridique de la détention MC, s'agissant en particulier:
 a) de l'accueil et de la levée de la détention;
 b) des locaux de détention, de la literie et des vêtements;
 c) de la santé et de l'hygiène;
@@ -392,10 +403,10 @@ d) de l'ordre et de la discipline;
 e) de l'occupation appropriée;
 f) des droits du détenu.
 
-Chapitre 4: Organisation des établissements de détention LMC
-Art. 30
-Lieux de détention LMC
-La détention LMC se déroule:
+Chapitre 4: Organisation des établissements de détention MC
+Art. 301
+Lieux de détention MC
+La détention MC se déroule:
 a) principalement, dans un établissement adéquat, sis sur le domaine de Crêtelongue et strictement séparé des établissements pénitentiaires;
 b) subsidiairement, notamment pour les détenues, dans un local d'arrêt de la
 police ou dans une division séparée d'une prison préventive.
@@ -415,18 +426,18 @@ Lorsqu'un employé des établissements est impliqué dans une procédure civile,
 fonctions, l'Etat lui garantit, en principe, l'assistance d'un avocat.
 5
 Les dispositions légales fixant le statut des fonctionnaires s'appliquent.
-Art. 32
+Art. 321
 Apports externes
 1
 Le personnel des établissements pénitentiaires assure:
-a) la surveillance nocturne des établissements de détention LMC et de leurs
+a) la surveillance nocturne des établissements de détention MC et de leurs
 pensionnaires;
 
 142.4
 -9b) les repas de midi et du soir, et le blanchissage du linge.
 2
 Le service médical pénitentiaire assume le service médical des établissements
-de détention LMC.
+de détention MC.
 3
 En cas d'urgence, il peut être fait appel à la police cantonale et au personnel
 des établissements pénitentiaires.
@@ -449,11 +460,30 @@ Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d'Etat fixe la date de son entrée en vigueur1.
+Le Conseil d'Etat fixe la date de son entrée en vigueur.
 Ainsi adopté en deuxièmes débats en séance du Grand Conseil, à Sion, le
 15 novembre 1996.
 Le président du Grand Conseil: Hermann Fux
 Les secrétaires: Florian Boisset, Herbert Marty
+Intitulé et modi fications
+L d’application de la LF sur les mesures
+de contrainte en matière de droit des
+étrangers du 15 novembre 1996
 1
+décret du 7 février 2007: n.t.: art. 1, 3, 5,6,
+11, 22, 23, 28, 29, 30, 32 (valable jusqu’au
+31 décembre 2012 au plus tard)
+a.:abrogé: n.:nouveau: n.t.: nouvelle teneur
 
-Entrée en vigueur le 15 juillet 1997.
+Publication
+
+Entrée en
+vigueur
+
+RO/VS 1997, 60
+
+15.7.1997
+
+BO No 11/2007
+
+1.1.2007
