@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.12"
 title: "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/126028/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/126029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22555"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Kantone oder Gemeinden, einem besonderen NAV oder einem
 Gesamtarbeitsvertrag unterstellt sind.
 4 Für Arbeitsverhältnisse zwischen nicht vollbeschäftigten Arbeitnehmern und ihren Arbeitgebern gelten die Bestimmungen des Abschnittes B.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 1
 
@@ -149,7 +149,7 @@ den Ansätzen der AHV entspricht.
 Arbeitnehmer ist zu diesem Zweck neben der ordentlichen Freizeit
 wenn nötig bis zu drei Stunden in der Woche an einem oder zwei
 Nachmittagen freizugeben.
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 3
 
@@ -208,7 +208,7 @@ Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer
 
 821.12
 
-Art. 9. Der Arbeitnehmer hat bei folgenden Ereignissen An- Urlaub
+Art. 9. 1 Der Arbeitnehmer hat bei folgenden Ereignissen An- Urlaub
 spruch auf bezahlte Urlaubstage, die nicht auf die Ferien- oder Ruhetage angerechnet werden:
 a. bei Verheiratung
 3 Tage
@@ -223,6 +223,7 @@ gelebt hat,
 3 Tage,
 sofern keine Familiengemeinschaft bestand,
 1 Tag
+2 Diese Bestimmungen gelten sinngemäss für eingetragene Partnerschaften.11
 Art. 10. 1 Der Lohn des Arbeitnehmers besteht in der Regel aus Lohn,
 einem Bruttolohn. Er soll dem Aufgabenbereich, dem Ausbildungs- Unterkunft,
 stand und den Fähigkeiten des Arbeitnehmers entsprechen und orts- Verpflegung
@@ -243,11 +244,11 @@ Lohnes nicht berücksichtigt werden und sind ohne irgendwelche
 Abzüge auszurichten.
 5 Stirbt der Arbeitnehmer, hat der Arbeitgeber den Lohn für einen
 weiteren Monat und nach fünfjähriger Dienstdauer für zwei weitere
-Monate, gerechnet vom Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten oder minderjährige Kinder oder bei Fehlen
-dieser Erben andere Personen hinterlässt, denen gegenüber er eine
-Unterstützungspflicht erfüllt hat.
+Monate, gerechnet vom Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten, den eingetragenen Partner oder minderjährige
+Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt,
+denen gegenüber er eine Unterstützungspflicht erfüllt hat.12
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 5
 
@@ -339,7 +340,7 @@ Arbeitsfähigkeit. Vorbehalten bleibt Art. 339 c OR.
 3 Die sich aus Arbeitgeberbeiträgen ergebenden Leistungen einer
 Personalfürsorgeeinrichtung können auf die Abgangsentschädigung
 angerechnet werden.
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 7
 
@@ -439,7 +440,7 @@ Ersatz für weiteren Schaden.
 erwachsen als der Entschädigung gemäss dem vorstehenden Absatz
 entspricht, so kann der Richter diese nach seinem Ermessen herabsetzen.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 9
 
@@ -534,7 +535,7 @@ Art. 33. Die zwingenden und ergänzenden Vorschriften des Bun- Vorbehalt
 des Gesetzes
 des und des kantonalen Rechts bleiben vorbehalten.
 
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 11
 
@@ -568,6 +569,10 @@ LS 211.1.
 2003.
 10 Fassung gemäss RRB vom 22. Oktober 2003 (OS 58, 237). In Kraft seit 1. Januar
 2004.
+11 Eingefügt durch RRB vom 29. November 2006 (OS 61, 493; ABl 2006, 1696).
+In Kraft seit 1. Januar 2007.
+12 Fassung gemäss RRB vom 29. November 2006 (OS 61, 493; ABl 2006, 1696).
+In Kraft seit 1. Januar 2007.
 2
 
 12
@@ -613,6 +618,6 @@ ___________________________
 Bezugsstellen des Normalarbeitsvertrages:
 Kantonale Drucksachen- und Materialzentrale KDMZ, 8090 Zürich
 Hauswirtschaft Zürich, Florastrasse 48, 8008 Zürich
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 13
