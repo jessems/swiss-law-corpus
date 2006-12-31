@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20060801-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 18 juillet 2006)
+du 14 juin 2002 (Etat le 28 novembre 2006)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -457,29 +457,30 @@ Télématique des transports et du trafic routiers (SRD)
 2
 2
 2
+2
+3
+3
+3
+5
+3
 
 10
 
-3
-3
-3
-4
-2
 2
 4
 3
 3
-
+2
 2
 3
 3
 3
 2
 4
+4
 3
-2
 5
-3
+4
 3
 4
 2
@@ -488,8 +489,8 @@ Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 19 mai 2003 (RO 2
 Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193),
 le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 681), le ch. I al. 2 de l’O de
 l’OFCOM du 19 mai 2005 (RO 2005 2219), le ch. I des O de l’OFCOM du
-7 sept. 2005 (RO 2005 4627), du 21 nov. 2005 (RO 2005 5139) et du 3 juillet 2006
-(RO 2006 2915).
+7 sept. 2005 (RO 2005 4627), du 21 nov. 2005 (RO 2005 5139), du 3 juillet 2006
+(RO 2006 2915) et du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4665).
 
 7
 
@@ -510,13 +511,13 @@ RIR1102
 RIR1108
 
 Applications audio sans fil (SRD)
-5
+6
 Transmission vidéo sans fil (SRD)
 2
 Télécommande, transmission de données et télémétrie à puissance élevée 3
 Applications de biotélémétrie (SRD)
 Equipements radioamateurs
-3
+4
 Equipements radio CB
 Radiolocalisation (civil)
 
