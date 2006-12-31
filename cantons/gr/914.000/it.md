@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "914.000"
 title: "Veterinärgesetz"
 lang: "it"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/40393/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40401/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7814"
 format: "pdf"
 ---
@@ -346,10 +346,10 @@ Art.
 
 3. Tasse e indennizzi
 
-1 La riscossione di spese e tasse si conforma alle disposizioni della legge sulla procedura nelle pratiche amministrative e
-
-costituzionali 5 e dell'ordinanza concernente le spese di procedura nelle pratiche amministrative e costituzionali 6 ,
+5 La riscossione di spese si conforma alle disposizioni della legge sulla giustizia amministrativa 6 e dell'ordinanza,
 emanata sulla scorta della legge in parola.
+1
+
 2 Il Gran Consiglio è autorizzato a determinare speciali disposizioni tariffarie per le attività di tutte le autorità e di tutti i
 
 funzionari che sono incaricati dell'esecuzione della presente legge nonché delle rispettive disposizioni d'esecuzione e
@@ -363,19 +363,24 @@ Art.
 Tutela giuridica e disposizioni penali
 
 TUTELA GIURIDICA
-22
+22 7
 
 Rimedio giuridico
 
 1 Se è competente un ufficio subordinato, una persona giuridica del diritto pubblico o un'organizzazione privata con
 
-facoltà sovrane, è ammesso il gravame di diritto amministrativo al dipartimento competente giusta la legge cantonale
-sulla procedura nelle pratiche amministrative e costituzionali 7 , nella misura in cui nella presente legge o nell'ordinanza
-d'esecuzione 8 del Gran Consiglio non siano stabilite istanze dei rimedi legali e procedure speciali.
-2 Contro le decisioni e risoluzioni dei dipartimenti è ammesso in ogni caso il ricorso al Tribunale amministrativo secondo
+facoltà sovrane, è ammesso il ricorso amministrativo al dipartimento competente.
+2 Contro le decisioni e risoluzioni del dipartimento è ammesso il ricorso al Tribunale amministrativo.
+3 Rimangono riservate le disposizioni del diritto federale e cantonale su particolari rimedi giuridici e procedure.
 
-la legge cantonale sulla giustizia amministrativa 9 .
-3 Rimangono riservati particolari rimedi giuridici e rispettive istanze e procedure giusta il diritto federale.
+Art.
+
+22a 8
+
+Sussidi
+
+Decisioni del dipartimento su sussidi ai quali non esiste alcun diritto legale possono essere impugnate mediante ricorso
+al Governo. Quest'ultimo decide in via definitiva.
 
 B.
 Art.
@@ -436,7 +441,7 @@ Art.
 1 Le contravvenzioni agli atti legislativi e decisioni del Cantone sono giudicate dall'autorità competente del Cantone, le
 
 contravvenzioni a quelli del comune da quest'ultimo.
-2 La competenza e la procedura nel singolo caso si conformano alle disposizioni della legge sulla giustizia penale 10 per
+2 La competenza e la procedura nel singolo caso si conformano alle disposizioni della legge sulla giustizia penale 9 per
 
 quanto concerne la procedura penale dinanzi ad autorità amministrative.
 IX.
@@ -458,7 +463,7 @@ Art.
 1 Il Governo emana le disposizioni d'attuazione.
 2 Inoltre al Governo spetta l'esecuzione della presente legge, nella misura in cui nella legge in parola o nell'ordinanza
 
-d'esecuzione 11 non siano stabilite altre competenze esecutorie. Il Gran Consiglio e il Governo possono conferire
+d'esecuzione 10 non siano stabilite altre competenze esecutorie. Il Gran Consiglio e il Governo possono conferire
 competenze esecutorie per singoli campi settoriali ai dipartimenti o agli uffici subordinati a quest'ultimi.
 Art.
 
@@ -477,7 +482,7 @@ Art.
 1 Il Gran Consiglio e il Governo possono conferire determinati compiti e competenze a organizzazioni private.
 2 Nella misura in cui organizzazioni private vengano incaricate di compiti pubblici, la competenza spetta alle stesse. Al
 
-riguardo la legge sulla responsabilità delle autorità 12 è applicabile per analogia alle stesse e alle persone che agiscono
+riguardo la legge sulla responsabilità delle autorità 11 è applicabile per analogia alle stesse e alle persone che agiscono
 per loro.
 Art.
 
@@ -489,7 +494,7 @@ Art.
 
 intercantonali.
 2 Esso versa i contributi connessi con l'adesione.
-3 Le autorità giusta l'articolo 33 della Costituzione cantonale 13 decidono sull'adesione. Se l'adesione è stata varata dal
+3 Le autorità giusta l'articolo 33 della Costituzione cantonale 12 decidono sull'adesione. Se l'adesione è stata varata dal
 
 Popolo, il Gran Consiglio decide su modifiche successive.
 X.
@@ -504,11 +509,11 @@ Con l'entrata in vigore della presente legge sono abrogati tutti gli atti legisl
 contrasto con la stessa, segnatamente:
 a)
 
-legge del 20 ottobre 1968 sul fondo cantonale delle epizoozie 14 ;
+legge del 20 ottobre 1968 sul fondo cantonale delle epizoozie 13 ;
 
 b)
 
-legge del 28 gennaio 1973 concernente la distruzione delle carogne 15 .
+legge del 28 gennaio 1973 concernente la distruzione delle carogne 14 .
 
 Art.
 
@@ -523,7 +528,7 @@ Art.
 
 Entrata in vigore
 
-La presente legge verrà dichiarata in vigore 16 dal Governo una volta accettata dal Popolo.
+La presente legge verrà dichiarata in vigore 15 dal Governo una volta accettata dal Popolo.
 Note finali
 1
 
@@ -543,48 +548,47 @@ CSC 914.050
 
 5
 
-CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3420; entrato in vigore il 1° gen.
+2007
 
 6
 
-CSC 370.600
+CSC 370.100
 
 7
 
-CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3420; entrato in vigore il 1° gen.
+2007
 
 8
 
-CSC 914.050
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3420; entrata in vigore il
+1° gen. 2007
 
 9
 
-CSC 370.100
+CSC 350.000
 
 10
 
-CSC 350.000
+CSC 914.050
 
 11
 
-CSC 914.050
+CSC 170.050
 
 12
 
-CSC 170.050
+CSC 110.100
 
 13
 
-CSC 110.100
+CSC 914.200; RC 1969, 67 e AGS 1981, 803
 
 14
 
-CSC 914.200; RC 1969, 67 e AGS 1981, 803
-
-15
-
 CSC 914.450; RC 1973, 304
 
-16
+15
 
 Entrata in vigore il 1o gennaio 1995 con DG tal 6 tic. 1994. Pubblicata sul FUC il 16 dic. 1994
