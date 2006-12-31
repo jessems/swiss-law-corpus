@@ -4,8 +4,8 @@ sr: "414.146"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/675"
 title: "Ordonnance du 19 novembre 2003 concernant le transfert à la Caisse fédérale de pensions Publica du régime des retraites des professeurs des EPF nommés avant 1995"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/675/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-675-20040101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/675/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-675-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant le transfert à la Caisse fédérale de pensions
 Publica du régime des retraites des professeurs
 des EPF nommés avant 1995
-du 19 novembre 2003 (Etat le 22 décembre 2003)
+du 19 novembre 2003 (Etat le 19 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 40b, al. 4, de la loi du 4 octobre 1991 sur les EPF1,
@@ -77,8 +77,8 @@ le taux de conversion est de 6,88 %.
 
 propriété du logement ou versés dans le cadre d’un divorce ne sont pas pris en
 compte dans la détermination du taux de rente selon le mode de calcul défini aux
-al. 2 et 3. Les montants prélevés et versés sont capitalisés au taux annuel de 4 % jusqu’au 31 décembre 2003 et convertis le 1er janvier 2004 en réduction de prestations
-selon les règles de la Publica.
+al. 2 et 3. Les montants prélevés et versés sont capitalisés au taux annuel de 4 %
+jusqu’au 31 décembre 2003 et convertis le 1er janvier 2004 en réduction de prestations selon les règles de la Publica.
 5 Les sommes de rachat dues au 1er janvier 2004 en vertu de l’ancien droit sont traitées, à compter de cette date, selon les règles de la Publica.
 
 Art. 2
@@ -105,15 +105,20 @@ La compensation du renchérissement est régie par les règles de la Publica.
 4 L’expert en matière de prévoyance professionnelle de la Publica calcule les capi-
 
 taux de couverture en appliquant les bases CFA 2000 (4 %), auquel s’ajoute le supplément de longévité valable pour la Publica.
-Art. 3
+Art. 33
 
 Prêts hypothécaires
 
-Les prêts hypothécaires en cours consentis à des professeurs par la Caisse des veuves et orphelins de professeurs des écoles polytechniques fédérales sont repris et gérés par l’Administration fédérale des finances jusqu’au remboursement complet.
-Leur durée ne peut pas être prolongée. Leur remboursement est régi par le règlement
-hypothécaire du 30 mai 1973 de ladite caisse.
+Les prêts hypothécaires en cours consentis à des professeurs par l’ancienne Caisse
+des veuves et orphelins de professeurs des écoles polytechniques fédérales en vertu
+des statuts du 16 juin 1971 sont repris et gérés par l’Office fédéral du logement
+jusqu’au remboursement complet. Leur durée ne peut pas être prolongée. Le Département fédéral de l’économie règle les conditions de prêt dans un règlement.
+3
 
 2
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5339).
 
 Transfert à la Caisse fédérale de pensions Publica du régime des retraites
 des professeurs des EPF nommés avant 1995
@@ -124,14 +129,14 @@ Art. 4
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 16 novembre 1983 sur le corps des maîtres des EPF3 est abrogée.
+L’ordonnance du 16 novembre 1983 sur le corps des maîtres des EPF4 est abrogée.
 Art. 5
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004
 
-3
+4
 
 [RO 1983 1641, 1989 238, 1993 837, 1994 295, 1995 586 3865, 2003 1119]
 

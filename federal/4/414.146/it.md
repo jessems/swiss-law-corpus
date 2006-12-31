@@ -4,8 +4,8 @@ sr: "414.146"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/675"
 title: "Ordinanza del 19 novembre 2003 concernente il trasferimento alla Cassa pensioni della Confederazione PUBLICA dei professori dei PF nominati prima del 1995 e assoggettati al regolamento sulle pensioni"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/675/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-675-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/675/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-675-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente il trasferimento alla Cassa pensioni della
 Confederazione PUBLICA dei professori dei PF nominati
 prima del 1995 e assoggettati al regolamento sulle pensioni
-del 19 novembre 2003 (Stato 22 dicembre 2003)
+del 19 novembre 2003 (Stato 19 dicembre 2006)
 
 il Consiglio federale svizzero,
 visto l’articolo 40b capoverso 4 della legge federale del 4 ottobre 19911 sui
@@ -106,18 +106,22 @@ le disposizioni in vigore per PUBLICA.
 
 copertura necessari in base ai principi della CFA 2000 (4 %), cui va aggiunto il
 supplemento di longevità applicato da PUBLICA.
-Art. 3
+Art. 33
 
-Prestiti ipotecari
+Mutui ipotecari
 
-I prestiti ipotecari concessi ai professori dalla Cassa per le vedove e gli orfani dei
-professori dei politecnici federali il 16 giugno 1971 sono rilevati e gestiti
-dall’Amministrazione federale delle finanze fino al loro completo rimborso. È
-escluso un prolungamento della durata di questi prestiti. Il loro rimborso è retto dal
-regolamento del 30 maggio 1973 sulle ipoteche della Cassa per le vedove e gli
-orfani dei professori dei politecnici federali.
+I mutui ipotecari in corso concessi ai professori dall’ex Cassa per le vedove e gli
+orfani dei professori dei politecnici federali in virtù degli statuti del 16 giugno 1971
+sono rilevati e gestiti dall’Ufficio federale delle abitazioni fino alla loro completa
+restituzione. È esclusa una proroga della durata di questi mutui. Il Dipartimento
+federale dell’economia disciplina in un regolamento le condizioni applicabili ai
+mutui.
+3
 
 2
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5339).
 
 Trasferimento alla Cassa pensioni della Confederazione
 dei professori nominati prima del 1995 e assoggettati al regolamento sulle pensioni
@@ -128,14 +132,14 @@ Art. 4
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 16 novembre 19833 sul corpo insegnante dei PF è abrogata.
+L’ordinanza del 16 novembre 19834 sul corpo insegnante dei PF è abrogata.
 Art. 5
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-3
+4
 
 [RU 1983 1641, 1989 238, 1993 837, 1994 295, 1995 586 3865, 2003 1119]
 

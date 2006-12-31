@@ -4,8 +4,8 @@ sr: "414.146"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/675"
 title: "Verordnung vom 19. November 2003 betreffend die Überführung der Ruhegehaltsordnung der vor 1995 gewählten ETH-Professorinnen und -Professoren in die Pensionskasse des Bundes Publica"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/675/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-675-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/675/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-675-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 betreffend die Überführung der Ruhegehaltsordnung
 der vor 1995 gewählten ETH-Professorinnen und
 -Professoren in die Pensionskasse des Bundes Publica
-vom 19. November 2003 (Stand am 22. Dezember 2003)
+vom 19. November 2003 (Stand am 19. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40b Absatz 4 des ETH-Gesetzes vom 4. Oktober 19911,
@@ -118,23 +118,19 @@ für Publica geltenden Zuschlag für die Langlebigkeit.
 Überführung der Ruhegehaltsordnung der vor 1995 gewählten ETH-Professorinnen
 und -Professoren in die Pensionskasse des Bundes Publica
 
-Art. 3
+Art. 33
 
 414.146
 
 Hypothekardarlehen
 
-Die von der Witwen- und Waisenkasse der Professoren der Eidgenössischen Technischen Hochschulen vom 16. Juni 1971 an Professorinnen und Professoren gewährten
-laufenden Hypothekardarlehen werden durch die Eidgenössische Finanzverwaltung
-bis zur vollständigen Rückzahlung weitergeführt und verwaltet. Eine Verlängerung
-der Laufzeit dieser Darlehen ist ausgeschlossen. Bezüglich der Rückzahlung gilt das
-Hypothekar-Reglement vom 30. Mai 1973 für die Witwen- und Waisenkasse der
-Professoren der Eidgenössischen Technischen Hochschulen.
+Die von der ehemaligen Witwen- und Waisenkasse der Professoren der Eidgenössischen Technischen Hochschulen aufgrund der Statuten vom 16. Juni 1971 an Professorinnen und Professoren gewährten laufenden Hypothekardarlehen werden
+durch das Bundesamt für Wohnungswesen bis zur vollständigen Rückzahlung weitergeführt und verwaltet. Eine Verlängerung der Laufzeit dieser Darlehen ist ausgeschlossen. Das Eidgenössische Volkswirtschaftsdepartement regelt die Darlehensbedingungen in einem Reglement.
 Art. 4
 
 Aufhebung bisherigen Rechts
 
-Die ETH-Dozentenverordnung vom 16. November 19833 wird aufgehoben.
+Die ETH-Dozentenverordnung vom 16. November 19834 wird aufgehoben.
 Art. 5
 
 Inkrafttreten
@@ -142,7 +138,10 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 3
+4
 
+Fassung gemäss Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5339).
 [AS 1983 1641, 1989 238, 1993 837, 1994 295, 1995 586 3865, 2003 1119]
 
 3
