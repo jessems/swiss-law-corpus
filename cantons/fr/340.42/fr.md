@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.42"
 title: "Reglement betreffend das Amt für Bewährungshilfe"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/28812/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6100"
 format: "pdf"
 ---
@@ -28,16 +28,15 @@ paroisses,
 Arrête :
 Art. 1
 1 Le Service de probation est institué en application des dispositions du
-code pénal, en particulier des articles 47 et 379.
+code pénal, en particulier des articles 93, 95 et 376.
 2 Il est composé, au minimum, d’un chef et d’un adjoint.
 3 Il est subordonné à la Direction de la sécurité et de la justice et exerce ses
 attributions sous réserve des pouvoirs du juge d’instruction et du préfet.
-4 ...
+4…
 Art. 2
 1 Le Service de probation a notamment pour mission, pour les condamnés
 dans le canton de Fribourg :
-a) de désigner les patrons au sens de l’article 379 ch. 1 al. 2 du code
-pénal ;
+a) …
 b) de donner à ceux qui y sont obligatoirement soumis une assistance
 morale et matérielle et de leur procurer principalement gîte et travail
 après avoir au besoin préparé leur libération ;
@@ -51,22 +50,20 @@ c) d’assurer, en accord avec eux, la même assistance à ceux qui sont
 libérés définitivement ;
 d) d’organiser et de superviser l’exécution des peines sous forme de
 travail d’intérêt général, conformément à la législation spéciale.
-2 Il collabore avec les services de probation des autres cantons
-conformément à l’article 379 du code pénal.
+2 Il collabore avec les services de probation des autres cantons.
 3 Le Service de probation collabore avec d’autres services cantonaux, tels
 que le Service de l’action sociale, le Service de l’enfance et de la jeunesse,
 le Service public de l’emploi et le Service psycho-social.
 4 Le chef de service et son adjoint sont autorisés à accepter la tutelle des
 condamnés.
 Art. 3
-Le patron désigné par le Service de probation est tenu de renseigner celuici chaque fois qu’il en est requis.
+…
 Art. 4
 1 Sous réserve des attributions du Service psycho-social, le Service de
-probation est chargé du service social de la Prison centrale et des prisons
-de district.
+probation est chargé du service social des prisons.
 2 Il prend contact aussi vite que possible avec les condamnés.
 3 Pendant la durée de l’exécution de la peine, le Service de probation est en
-rapport avec le condamné et sa famille.
+rapport avec le condamné et ses proches.
 Art. 5
 1 L’autorité d’exécution des peines avise le Service de probation des cas
 
@@ -78,20 +75,21 @@ requête, le greffe confie à celui-ci, pour quelques jours, le dossier
 judiciaire.
 Art. 6
 Sous réserve de cas particuliers, le chef de service et son adjoint ont libre
-accès aux Etablissements de Bellechasse, à la Prison centrale, aux prisons
-de district, pour s’entretenir en l’absence de tiers avec les condamnés.
-
+accès aux Etablissements de Bellechasse et aux prisons pour s’entretenir en
+l’absence de tiers avec les condamnés.
+Art. 7
+1 En cas de détention préventive, l’autorité d’instruction avise le Service de
+probation si elle l’estime opportun.
 2
 
 Service de probation – R
 
 340.42
 
-Art. 7
-1 En cas de détention préventive, l’autorité d’instruction avise le Service de
-probation si elle l’estime opportun.
 2 Le Service de probation exerce ses attributions moyennant l’autorisation
+
 de cette autorité.
+
 Art. 8
 Sont abrogées les dispositions contraires au présent règlement ou faisant
 double emploi avec lui, notamment :
