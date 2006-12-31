@@ -3,26 +3,28 @@ jurisdiction: "AI"
 number: "850.000"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2005-04-24"
-source: "https://www.lexfind.ch/tolv/187826/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/3197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/990"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-988
+850.000
 
 Gesetz über die öffentliche Sozialhilfe
 (Sozialhilfegesetz, ShiG)
-vom 29. April 20011
+vom 29. April 2001 1
+
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
 beschliesst:
+
 I. Allgemeine Bestimmungen
 
-Art. 13
+Art. 1 3
 Dieses Gesetz regelt:
 a) die öffentliche Sozialhilfe, welche bezweckt, Notlagen von Personen und deren
 Verarmung zu verhüten und zu beheben sowie die Eigenverantwortung und
@@ -42,9 +44,7 @@ Zuständigkeit
 und Aufgaben
 
 Art. 3
-Die öffentliche Sozialhilfe wird tätig, wenn der drohenden oder eingetretenen Notlage
-der hilfsbedürftigen Person nicht durch andere öffentliche oder private Hilfe wirksam
-begegnet werden kann.
+Die öffentliche Sozialhilfe wird tätig, wenn der drohenden oder eingetretenen Notlage der hilfsbedürftigen Person nicht durch andere öffentliche oder private Hilfe wirksam begegnet werden kann.
 
 Subsidiarität
 der öffentlichen
@@ -53,20 +53,20 @@ Sozialhilfe
 Art. 4
 Die öffentliche Sozialhilfe ist Aufgabe des Kantons.
 
-1 Mit Revisionen vom 27. April 2003 und 24. April 2005.
+1 Mit Revisionen vom 27. April 2003, 24. April 2005 und 30. April 2006.
 2 Amtliche Abkürzung des Titels und Ingress abgeändert durch LdsgB vom 24. April 2005.
-3 Abgeändert (lit. b) durch Altershilfegesetz vom 27. April 2003. Abgeändert durch LdsgB vom
-24. April 2005.
+3 Abgeändert (lit. b) durch Altershilfegesetz vom 27. April 2003. Abgeändert durch LdsgB vom 24. April
+2005.
 
 Träger der Hilfe
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-988
+850.000
 
 2
 
-Art. 51
+Art. 5 1
 Unterstützungswohnsitz
 
 1
@@ -83,18 +83,17 @@ Schweigepflicht
 1
 
 Wer mit dem Vollzug dieses Gesetzes betraut oder dazu beigezogen wird, hat über
-die zu seiner Kenntnis gelangten Verhältnisse der Hilfesuchenden und über die Verhandlungen in den Behörden Stillschweigen zu bewahren und unbefugten Dritten
-den Einblick in amtliche Akten zu verweigern.
+die zu seiner Kenntnis gelangten Verhältnisse der Hilfesuchenden und über die
+Verhandlungen in den Behörden Stillschweigen zu bewahren und unbefugten Dritten den Einblick in amtliche Akten zu verweigern.
 2
 
 Eine Auskunft gegenüber inländischen Gerichts- und Verwaltungsbehörden ist zulässig, soweit hiefür eine gesetzliche Grundlage im Bundesrecht oder im kantonalen
 Recht gegeben ist. In den übrigen Fällen können gegenüber inländischen Gerichtsund Verwaltungsbehörden Auskünfte aus den Sozialhilfeakten erteilt werden, sofern
-der Sozialhilfebewerber dazu die Ermächtigung erteilt oder die Auskunft zur Erfüllung
-des gesetzlichen Auftrages unentbehrlich ist.
+der Sozialhilfebewerber dazu die Ermächtigung erteilt oder die Auskunft zur Erfüllung des gesetzlichen Auftrages unentbehrlich ist.
 3
 
 Eine Schweigepflicht besteht nicht gegenüber staatlichen Sozialhilfebehörden.
-Art. 72
+Art. 7 2
 
 Beitragsleistungen
 
@@ -108,25 +107,24 @@ Hilfe
 
 1
 
-Die Sozialhilfe richtet sich in Art und Mass nach den Bedürfnissen des Hilfesuchenden* . Sie besteht aus vorbeugenden Massnahmen und umfasst vor allem Beratung, Betreuung, wirtschaftliche Hilfe sowie die Vermittlung von Dienstleistungen.
+Die Sozialhilfe richtet sich in Art und Mass nach den Bedürfnissen des Hilfesuchenden * . Sie besteht aus vorbeugenden Massnahmen und umfasst vor allem Beratung, Betreuung, wirtschaftliche Hilfe sowie die Vermittlung von Dienstleistungen.
 2
 
 Die Hilfe richtet sich nach den Gegebenheiten des Einzelfalles. Bei der Bemessung
 der Hilfe ist dem Gesuchsteller ein Mitspracherecht zu gewähren.
-
-1 Ergänzt (Abs. 1) durch LdsgB vom 24. April 2005.
-2 Ergänzt durch LdsgB vom 24. April 2005.
-* Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-3
-
-988
-
 3
 
 Der Hilfesuchende hat keinen Anspruch darauf, dass die Hilfe in Art und Mass, wie
 von ihm beantragt, geleistet wird.
+1 Ergänzt (Abs. 1) durch LdsgB vom 24. April 2005.
+2 Ergänzt durch LdsgB vom 24. April 2005.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+3
+
+850.000
+
 Art. 9
 1
 
@@ -186,19 +184,19 @@ Art. 13
 Personen, die um materielle Hilfe nachsuchen, haben den mit dem Vollzug dieses
 Gesetzes betrauten Instanzen alle zur Bemessung der Hilfe nötigen Auskünfte
 wahrheitsgetreu und vollständig zu erteilen und Einsicht in ihre Unterlagen, insbesondere ihre Steuerakten, zu gewähren.
-
-Auskunftspflicht
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-988
-
-4
-
 2
 
 Der Sozialhilfeempfänger kann das Sozialamt schriftlich ermächtigen, bei einzelnen
 aufgeführten Amtsstellen und Dritten die Auskünfte und Daten selbst zu beschaffen
+
+Auskunftspflicht
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+850.000
+
+4
+
 3
 
 Änderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle unverzüglich anzuzeigen.
@@ -214,7 +212,7 @@ unterstützten Person und ihrer Angehörigen zu verbessern.
 
 Dem Hilfesuchenden, der Auflagen oder Weisungen missachtet, die Einsichtnahme
 in Unterlagen verweigert, Leistungen unzweckmässig verwendet, wird die Unterstützung verweigert oder gekürzt.
-Art. 151
+Art. 15 1
 Verwandtenunterstützung
 
 1
@@ -230,8 +228,7 @@ Art. 16
 Entgelte bei Lebens- und Wohngemeinschaften
 
 Werden Personen unterstützt, die mit nichtunterstützten Personen in nichtehelicher
-Lebens- oder Wohngemeinschaft leben und für diese Haushalts- und Betreuungsarbeit oder eine andere Arbeit leisten, wird für diese Arbeit ein angemessenes Entgelt
-angerechnet.
+Lebens- oder Wohngemeinschaft leben und für diese Haushalts- und Betreuungsarbeit oder eine andere Arbeit leisten, wird für diese Arbeit ein angemessenes Entgelt angerechnet.
 Art. 17
 
 Sicherstellung
@@ -239,7 +236,8 @@ Sicherstellung
 1
 
 Hat ein Hilfesuchender Grundeigentum oder andere Vermögenswerte in erheblichem Umfange, deren Realisierung ihm nicht möglich oder nicht zumutbar ist, soll
-wenn möglich die Unterzeichnung einer Rückerstattungsverpflichtung verlangt werden. Darin hat sich der Hilfesuchende zu verpflichten, die Leistungen ganz oder teilweise zurückzuerstatten, wenn diese Vermögenswerte realisiert werden.
+wenn möglich die Unterzeichnung einer Rückerstattungsverpflichtung verlangt werden. Darin hat sich der Hilfesuchende zu verpflichten, die Leistungen ganz oder
+teilweise zurückzuerstatten, wenn diese Vermögenswerte realisiert werden.
 2
 
 Über die Zumutbarkeit der Realisierung von Vermögenswerten entscheidet das
@@ -248,39 +246,38 @@ zuständige Departement.
 
 Die Forderung aus der Unterzeichnung einer Rückerstattungsverpflichtung ist wenn
 möglich pfandrechtlich sicherzustellen.
+Art. 18 2
+Rückerstattung
 
-1 Ergänzt (Abs. 1) durch LdsgB vom 24. April 2005.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-5
-
-988
-
-Art. 18
 1
 
 Rechtmässig bezogene wirtschaftliche Hilfe ist zurückzuerstatten, wenn sich die
-finanziellen Verhältnisse der Empfänger so gebessert haben, dass ihnen die Rückerstattung zugemutet werden kann, oder wenn sie beim Tode Vermögen hinterlassen.
+finanziellen Verhältnisse der Empfänger so gebessert haben, dass ihnen die Rück1 Ergänzt (Abs. 1) durch LdsgB vom 24. April 2005.
+2 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Rückerstattung
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+5
 
+850.000
+
+erstattung zugemutet werden kann, oder wenn sie beim Tode Vermögen hinterlassen.
 2
 
-Der Rückerstattungsanspruch erstreckt sich auf Leistungen, die der Hilfeempfänger
-für sich selbst, seinen Ehegatten während der Ehe und seine Kinder während ihrer
-Unmündigkeit erhalten hat.
+Der Rückerstattungsanspruch erstreckt sich auf empfangene Hilfeleistungen der
+betreffenden Person selbst, ihres Ehegatten während der Ehe, ihres Partners während der eingetragenen Partnerschaft sowie ihrer Kinder während deren Unmündigkeit.
 3
 
 Wirtschaftliche Hilfe, die ein Hilfesuchender für sich selbst während seiner Unmündigkeit oder bis zum Abschluss einer ordentlichen Ausbildung bezogen hat, wird in
 der Regel von diesem nicht zurückgefordert.
 4
 
-Wer unter unwahren oder unvollständigen Angaben materielle Hilfe erwirkt hat, ist in
-jedem Falle zur Rückerstattung verpflichtet. Weitere rechtliche Schritte bleiben vorbehalten.
+Wer unter unwahren oder unvollständigen Angaben materielle Hilfe erwirkt hat, ist
+in jedem Falle zur Rückerstattung verpflichtet. Weitere rechtliche Schritte bleiben
+vorbehalten.
 5
 
 Stirbt der Hilfeempfänger, besteht ein Anspruch gegenüber seinem Nachlass. Dieser Anspruch geht bis zur Höhe des erhaltenen Erbteils auf die Erben über.
-Art. 191
+Art. 19 1
 1
 
 Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person und
@@ -298,34 +295,34 @@ des Anspruchs/
 Verjährung Verzinsung
 
 IV. Spezielle Hilfsangebote
+
 A. Jugend- und Familienhilfe
 Art. 20
 1
 
 Der Kanton fördert und koordiniert die Jugend- und Familienhilfe.
 
+Grundsatz
+
 2
 
 Die Sozialhilfebehörde des Kantons kann Kindern und Jugendlichen, für deren Unterhalt weder Eltern noch unterstützungspflichtige Verwandte aufzukommen vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren
 Fähigkeiten entsprechende Förderung und Ausbildung ermöglichen.
+Art. 21 2
+Die Behörden und in der Beratung tätige Institutionen sind berechtigt und verpflichtet, bei Feststellung von Gefährdungen des Kindswohles bei der Vormundschaftsbehörde oder bei den Strafverfolgungsbehörden Anzeige zu erstatten.
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
+2 Abgeändert durch LdsgB vom 24. April 2005.
 
-Grundsatz
+Kindesschutz
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-988
+850.000
 
 6
 
-Art. 211
-Kindesschutz
-
-Die Behörden und in der Beratung tätige Institutionen sind berechtigt und verpflichtet,
-bei Feststellung von Gefährdungen des Kindswohles bei der Vormundschaftsbehörde oder bei den Strafverfolgungsbehörden Anzeige zu erstatten.
 Art. 22
-
 Finanzierung
 Kindesschutzmassnahmen
 
@@ -335,8 +332,7 @@ Die Kosten aus Massnahmen sowie Defizitbeiträge aus einer Heimversorgung gemäs
 2
 
 An die Kosten von Aufenthalten Unmündiger in Heimen oder ähnlichen Einrichtungen haben die Eltern nach Massgabe ihrer wirtschaftlichen Verhältnisse mindestens
-jenen Beitrag zu entrichten, der den Lebenshaltungskosten des Kindes im elterlichen
-Haushalt entspricht.
+jenen Beitrag zu entrichten, der den Lebenshaltungskosten des Kindes im elterlichen Haushalt entspricht.
 3
 
 Vorbehalten bleibt die Regelung von Kostenübernahmen gestützt auf andere gesetzliche Bestimmungen.
@@ -353,7 +349,7 @@ Der Kanton kann die Jugendarbeit sowie die Jugend- und Familienhilfe gemeinnütz
 
 Eine Beitragsgewährung setzt voraus, dass die betreffenden Organisationen angemessene Eigenleistungen erbringen und nicht wesentliche anderweitige Unterstützungen erhalten.
 B. Inkassohilfe/Bevorschussung
-Art. 242
+Art. 24 1
 
 Inkassohilfe/
 Bevorschussung
@@ -367,29 +363,30 @@ Aufgaben des
 Kantons
 
 Der Kanton fördert eine angemessene und zweckmässige Prävention und Suchthilfe.
-
-1 Abgeändert durch LdsgB vom 24. April 2005.
-2 Abgeändert durch LdsgB vom 24. April 2005.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-7
-
-988
-
 D. Betagten- und Behindertenhilfe
-Art. 261
+Art. 26 2
+
+Koordination
+
 1
 
 Der Kanton koordiniert die Behindertenhilfe.
 
-Koordination
-
 2
 
 Er kann an solche Institutionen Beiträge gewähren.
+
+1 Abgeändert durch LdsgB vom 24. April 2005.
+2 Abgeändert (Abs. 1) durch Altershilfegesetz vom 27. April 2003.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+7
+
+850.000
+
 V. Heime und Einrichtungen
 
-Art. 272
+Art. 27 1
 1
 
 Der Betrieb von Behinderteneinrichtungen sowie anderen festen Wohnstätten bedarf einer kantonalen Bewilligung. Die Voraussetzungen und das Verfahren zur Erteilung und zum Entzug der Betriebsbewilligung sowie die Überwachung der Heime
@@ -400,7 +397,7 @@ Bewilligung
 2
 
 Der Kanton kann an solche Institutionen Beiträge gewähren.
-Art. 283
+Art. 28 2
 
 1
 
@@ -421,13 +418,12 @@ Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmunge
 
 Ausführungsbestimmungen
 
-Art. 304
+Art. 30 3
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
 1 Abgeändert (Abs. 1) durch Altershilfegesetz vom 27. April 2003.
-2 Abgeändert (Abs. 1) durch Altershilfegesetz vom 27. April 2003.
-3 Abgeändert (Abs. 1) durch Altershilfegesetz vom 27. April 2003. Abgeändert (Abs. 2) durch LdsgB
+2 Abgeändert (Abs. 1) durch Altershilfegesetz vom 27. April 2003. Abgeändert (Abs. 2) durch LdsgB
 vom 24. April 2005.
-4 Abgeändert durch LdsgB vom 24. April 2005.
+3 Abgeändert durch LdsgB vom 24. April 2005.
 
 Inkrafttreten
