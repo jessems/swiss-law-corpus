@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "645"
 title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/51522/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/51523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9766"
 format: "pdf"
 ---
@@ -54,9 +54,9 @@ Steuerfreie Handänderungen sind:
 den Bestimmungen des Planungs- und Baugesetzes 4 und im Zusammenhang mit Güterzusammenlegungen
 nach den Bestimmungen des Gesetzes über die Unterstützung der Bodenverbesserungen 5 , des Gesetzes
 betreffend Güterzusammenlegungen und Siedlungen 6 und des Forstgesetzes 7 , 8
-2. Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, sowie
-zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder
-durch Erbschaft erworben wird,
+2. Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen
+eingetragenen Partnern sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das
+Grundstück unter Lebenden oder durch Erbschaft erworben wird, 8a
 
 3. der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei
 Veräusserung eines Grundstücks durch die Erbengemeinschaft an einen Dritten sowie bei Übergang eines
@@ -71,17 +71,16 @@ Realteilung im Rahmen einer Erbteilung erfolgt,
 
 Steuerpflicht
 
-Steuerpflichtig ist der Erwerber. In den Fällen von § 2 Ziffer 3b wird der aus dem Kaufrechts-, Kauf- oder
+1 Steuerpflichtig ist der Erwerber. In den Fällen von § 2 Ziffer 3b wird der aus dem Kaufrechts-, Kauf- oder
+
 Kaufvorvertrag Berechtigte erst dann steuerpflichtig, wenn er das Kaufrecht auf einen Dritten überträgt bzw.
 einen Dritten in den Kauf- oder Kaufvorvertrag eintreten lässt oder wenn er auf die Ausübung eines solchen
 Rechts verzichtet.
-1
 
-Mehrere Erwerber haften bei gemeinschaftlichem Erwerb solidarisch. Solidarisch mit dem Erwerber haftet
+2 Mehrere Erwerber haften bei gemeinschaftlichem Erwerb solidarisch. Solidarisch mit dem Erwerber haftet
+
 auch die Kapitalgesellschaft oder Genossenschaft, von der Anteilsrechte im Sinn von § 2 Ziffer 3a veräussert
 werden.
-2
-
 §5
 
 Ausnahmen von der Steuerpflicht
@@ -106,43 +105,39 @@ Steuermass
 
 Die Handänderungssteuer beträgt 1 1/2 Prozent des Handänderungswerts.
 §7
-1
 
 Handänderungswert
 
-Der Handänderungswert besteht aus sämtlichen Leistungen des Erwerbers.
+1 Der Handänderungswert besteht aus sämtlichen Leistungen des Erwerbers.
 
-Ist der Erwerbspreis nicht feststellbar, z.B. bei Tausch, Schenkung oder Erbgang, ist die Steuer bei
+2 Ist der Erwerbspreis nicht feststellbar, z.B. bei Tausch, Schenkung oder Erbgang, ist die Steuer bei
+
 Grundstücken mit einer land- oder forstwirtschaftlichen Ertragswertschatzung von dem um 200 Prozent
 erhöhten Katasterwert, bei den übrigen Grundstücken vom Katasterwert zu berechnen. Das gleiche gilt, wenn
 der vereinbarte Erwerbspreis diese Werte nicht erreicht. Liegt das Grundstück, das eine landwirtschaftliche
 Ertragswertschatzung aufweist, in der Bauzone, ist die Steuer vom Verkehrswert zu ermitteln. 11
-2
 
-Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB 12 , so ist die
+3 Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB 12 , so ist die
+
 Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu berechnen. Vorbehalten bleibt § 3 Ziffer 2.
-3
 
-Neben dem Erwerbspreis zu erbringende Sachleistungen sind zum Verkehrswert, wiederkehrende
+4 Neben dem Erwerbspreis zu erbringende Sachleistungen sind zum Verkehrswert, wiederkehrende
+
 Leistungen zum Barwert anzurechnen.
-4
-
 §8
-1
 
 Tauschverträge
 
-Bei Tauschverträgen ist die Steuer für jedes beteiligte Grundstück gesondert zu berechnen.
+1 Bei Tauschverträgen ist die Steuer für jedes beteiligte Grundstück gesondert zu berechnen.
 
-Erfolgt ein Tausch ohne Aufzahlung, so gilt als Handänderungswert für beide Grundstücke der höhere, nach
-§ 7 Absatz 2 berechnete Ersatzwert.
-2
+2 Erfolgt ein Tausch ohne Aufzahlung, so gilt als Handänderungswert für beide Grundstücke der höhere,
 
-Wird eine Aufzahlung geleistet, so gilt je als Handänderungswert der nach § 7 Absatz 2 berechnete Wert
+nach § 7 Absatz 2 berechnete Ersatzwert.
+
+3 Wird eine Aufzahlung geleistet, so gilt je als Handänderungswert der nach § 7 Absatz 2 berechnete Wert
+
 des in Tausch gegebenen Grundstücks, zuzüglich eine geleistete oder abzüglich eine empfangene
 Aufzahlung.
-3
-
 §9
 
 Sonderfälle
@@ -152,120 +147,106 @@ allfälligen Entschädigung zu erheben.
 
 III. Steuerveranlagung
 § 10 13
-1
 
 Veranlagung und Delegation
 
-Die Handänderungssteuer veranlagt der Gemeinderat jener Gemeinde, in der das Grundstück liegt.
+1 Die Handänderungssteuer veranlagt der Gemeinderat jener Gemeinde, in der das Grundstück liegt.
 
-Bilden Grundstücke, die in verschiedenen Gemeinden liegen, Gegenstand einer Handänderung, sind
+2 Bilden Grundstücke, die in verschiedenen Gemeinden liegen, Gegenstand einer Handänderung, sind
+
 Veranlagung und Bezug der Steuer von der Veranlagungsbehörde jener Gemeinde vorzunehmen, in welcher
 der wertmässig grössere Teil liegt. Der Steuerertrag wird im Verhältnis der auf die einzelnen Grundstücke
 entfallenden Steuern verteilt. Die Verteilung des Steuerertrags kann von den übrigen Gemeinden innert 30
 Tagen mittels Einsprache angefochten werden.
-2
 
-3
-
-Der Gemeinderat kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine
+3 Der Gemeinderat kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine
 
 Verwaltungsstelle bezeichnen.
 
-4
+4 Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
 
-Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
+5 Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person
 
-Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person
 sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des
 Steuergesetzes 14 sinngemäss.
-5
-
 § 11
 
 Melde- und Mitwirkungspflichten
 
-Die Grundbuchämter melden die Handänderungen der Veranlagungsbehörde und dem
-Regierungsstatthalter.
-1
+1 Die Grundbuchämter melden die Handänderungen der Veranlagungsbehörde und dem
 
-Die Steuerpflichtigen haben bei Handänderungen, die ohne Grundbucheintrag erfolgen, der
+Regierungsstatthalter.
+
+2 Die Steuerpflichtigen haben bei Handänderungen, die ohne Grundbucheintrag erfolgen, der
+
 Veranlagungsbehörde der Gemeinde, in welcher das Grundstück liegt, den Abgabetatbestand innert 30 Tagen
 seit der Handänderung zu melden.
-2
 
-3
+3 Die Steuerpflichtigen haben die für die Veranlagung erforderlichen Unterlagen einzureichen.
 
-Die Steuerpflichtigen haben die für die Veranlagung erforderlichen Unterlagen einzureichen.
+4 Bei Handänderungen nach § 2 Ziffer 3a unterliegen auch die Organe der betroffenen juristischen Person
 
-Bei Handänderungen nach § 2 Ziffer 3a unterliegen auch die Organe der betroffenen juristischen Person den
-Melde- und Mitwirkungspflichten gemäss den Absätzen 2 und 3.
-4
-
+den Melde- und Mitwirkungspflichten gemäss den Absätzen 2 und 3.
 § 12 15
 
 Revision
 
 Für die Revision sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
-§ 12a 16 Berichtigung von Rechnungsfehlern und Schreibversehen
-Rechnungsfehler und Schreibversehen in rechtskräftigen Entscheiden können innert fünf Jahren nach der
+§ 12a 16
+
+Berichtigung von Rechnungsfehlern und Schreibversehen
+
+1 Rechnungsfehler und Schreibversehen in rechtskräftigen Entscheiden können innert fünf Jahren nach der
+
 Eröffnung auf Antrag oder von Amtes wegen von der Behörde berichtigt werden, der sie unterlaufen sind.
-1
 
-Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid
+2 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid
+
 ergriffen werden.
-2
+§ 12b 17
 
-§ 12b 17 Nachsteuer
-Für die Nachsteuer sind die Bestimmungen des Steuergesetzes anzuwenden. Zuständig ist die
+Nachsteuer
+
+1 Für die Nachsteuer sind die Bestimmungen des Steuergesetzes anzuwenden. Zuständig ist die
+
 Veranlagungsbehörde.
-1
 
-Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach erfolgter Handänderung, für
+2 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach erfolgter Handänderung, für
+
 welche eine Veranlagung zu Unrecht unterblieben ist oder keine vollständige rechtskräftige Veranlagung
 vorgenommen wurde.
-2
 
-3
-
-Das Recht, die Nachsteuer festzusetzen, erlischt fünfzehn Jahre nach erfolgter Handänderung.
+3 Das Recht, die Nachsteuer festzusetzen, erlischt fünfzehn Jahre nach erfolgter Handänderung.
 
 § 13 18
 
 Veranlagungsverjährung
 
-Das Recht auf Steuerfestsetzung erlischt fünf Jahre nach der Handänderung. § 12b Absätze 2 und 3 bleiben
+1 Das Recht auf Steuerfestsetzung erlischt fünf Jahre nach der Handänderung. § 12b Absätze 2 und 3 bleiben
+
 vorbehalten.
-1
 
-2
+2 Für Beginn, Stillstand und Unterbrechung der Verjährung gelten die Bestimmungen des Steuergesetzes.
 
-Für Beginn, Stillstand und Unterbrechung der Verjährung gelten die Bestimmungen des Steuergesetzes.
+3 Das Recht, die Steuer zu veranlagen, ist fünfzehn Jahre, nachdem die Handänderung stattfand, auf jeden
 
-Das Recht, die Steuer zu veranlagen, ist fünfzehn Jahre, nachdem die Handänderung stattfand, auf jeden
 Fall verjährt.
-3
 
 IV. Strafbestimmungen
 § 14 19
 
 Steuerstrafrecht
 
-1
+1 Für das Steuerstrafrecht sind die Bestimmungen des Steuergesetzes anzuwenden.
 
-Für das Steuerstrafrecht sind die Bestimmungen des Steuergesetzes anzuwenden.
+2 Die Busse wird von der Veranlagungsbehörde oder der Beschwerdeinstanz ausgesprochen.
 
-2
+3 Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach der
 
-Die Busse wird von der Veranlagungsbehörde oder der Beschwerdeinstanz ausgesprochen.
-
-Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach der
 steuerbegründenden Handänderung, für welche die Steuer nicht oder unvollständig veranlagt wurde, oder
 zehn Jahre nachdem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde.
-3
 
-4
-
-Für den Bezug gelten die §§ 19–21.
+4 Für den Bezug gelten die §§ 19–21.
 
 §§ 15–17 20
 
@@ -274,78 +255,68 @@ V. Rechtsmittel
 
 Einsprache und Verwaltungsgerichtsbeschwerde
 
-Gegen Entscheide der Veranlagungsbehörde ist die Einsprache im Sinn des
+1 Gegen Entscheide der Veranlagungsbehörde ist die Einsprache im Sinn des
+
 Verwaltungsrechtspflegegesetzes 21 und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde
 zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu. 22
-1
 
-Der Erwerber, der Regierungsstatthalter und die kantonale Steuerverwaltung sind zur Einsprache und zur
+2 Der Erwerber, der Regierungsstatthalter und die kantonale Steuerverwaltung sind zur Einsprache und zur
+
 Verwaltungsgerichtsbeschwerde befugt. 22
-2
 
-3
+3 Die Rechtsmittelfristen betragen 30 Tage.
 
-Die Rechtsmittelfristen betragen 30 Tage.
+4 Wenn im Beschwerdeverfahren der Kanton und die veranlagende Gemeinde unterliegen, so haben sie
 
-Wenn im Beschwerdeverfahren der Kanton und die veranlagende Gemeinde unterliegen, so haben sie
 grundsätzlich die Verfahrenskosten zu tragen.
-4
 
 VI. Steuerbezug
 § 19
-1
 
 Fälligkeit und Verzinsung
 
-Die Steuer wird mit der Rechtskraftbeschreitung der Veranlagung fällig.
+1 Die Steuer wird mit der Rechtskraftbeschreitung der Veranlagung fällig.
 
 Absatz 2 23
 
-Nach Ablauf der Einsprachefrist ist der Steuerbetrag nach einem vom Regierungsrat festzusetzenden
+3 Nach Ablauf der Einsprachefrist ist der Steuerbetrag nach einem vom Regierungsrat festzusetzenden
+
 Zinssatz zu verzinsen. Einsprache und Verwaltungsgerichtsbeschwerde hemmen den Zinsenlauf nicht. 24
-3
+§ 19a 25
 
-§ 19a 25 Pfandrecht
-Für die Steuerforderung besteht ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht
-für die Dauer von zwei Jahren seit Fälligkeit.
-1
+Pfandrecht
 
-Wer ein konkretes Kaufinteresse an einem Grundstück nachweist, kann von der Veranlagungsbehörde
+1 Für die Steuerforderung besteht ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches
+
+Pfandrecht für die Dauer von zwei Jahren seit Fälligkeit.
+
+2 Wer ein konkretes Kaufinteresse an einem Grundstück nachweist, kann von der Veranlagungsbehörde
+
 Auskunft über den Bestand und die mutmassliche Höhe der auf dem Grundstück haftenden Pfandrechte für
 Handänderungssteuerforderungen verlangen.
-2
-
 § 20 26
 
 Verjährung
 
-1
+1 Die Steuerforderung verjährt fünf Jahre nach ihrer rechtskräftigen Veranlagung.
 
-Die Steuerforderung verjährt fünf Jahre nach ihrer rechtskräftigen Veranlagung.
+2 Für Beginn, Stillstand und Unterbruch gelten die Bestimmungen des Steuergesetzes.
 
-2
-
-Für Beginn, Stillstand und Unterbruch gelten die Bestimmungen des Steuergesetzes.
-
-3
-
-Die Verjährung tritt in jedem Fall zehn Jahre, nachdem die Steuer rechtskräftig festgesetzt worden ist, ein.
+3 Die Verjährung tritt in jedem Fall zehn Jahre, nachdem die Steuer rechtskräftig festgesetzt worden ist, ein.
 
 § 21 27
 
 Zahlungserleichterungen und Erlass
 
-Für Zahlungserleichterungen und Erlass sind die Bestimmungen des Steuergesetzes sinngemäss
+1 Für Zahlungserleichterungen und Erlass sind die Bestimmungen des Steuergesetzes sinngemäss
+
 anzuwenden.
-1
 
-Gesuche um Zahlungserleichterungen oder Erlass sind beim Gemeinderat einzureichen. Er entscheidet
+2 Gesuche um Zahlungserleichterungen oder Erlass sind beim Gemeinderat einzureichen. Er entscheidet
+
 endgültig über die Gewährung von Zahlungserleichterungen.
-2
 
-3
-
-Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat
+3 Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat
 
 festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit
 in den übrigen Fällen.
@@ -369,15 +340,14 @@ Der Steuerertrag einschliesslich der Bussen wird wie folgt aufgeteilt:
 
 Verantwortung der Gemeinden
 
-Die Gemeinden sind dem Staat für den richtigen Bezug und die rechtzeitige Ablieferung der Steuern
+1 Die Gemeinden sind dem Staat für den richtigen Bezug und die rechtzeitige Ablieferung der Steuern
+
 verantwortlich. Sie haften unmittelbar für Handlungen und Unterlassungen der damit beauftragten
 Gemeindeorgane.
-1
 
-Der Kantonsanteil ist von den Gemeinden halbjährlich der Staatskasse zu überweisen. Bei verspäteter
+2 Der Kantonsanteil ist von den Gemeinden halbjährlich der Staatskasse zu überweisen. Bei verspäteter
+
 Ablieferung wird ein vom Regierungsrat festzulegender Verzugszins erhoben.
-2
-
 § 25
 
 Abrechnung
@@ -390,34 +360,34 @@ VIII. Aufsicht
 
 Aufsicht über den Vollzug
 
-Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über
+1 Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über
+
 das Handänderungssteuerwesen aus.
-1
 
-Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen.
-Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit
-den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
-2
+2 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und
 
-Sie kann für die Veranlagungsbehörde verbindliche Vorbescheide erlassen. Die Veranlagungsbehörde ist in
+Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren
+
+Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
+
+3 Sie kann für die Veranlagungsbehörde verbindliche Vorbescheide erlassen. Die Veranlagungsbehörde ist in
+
 der Regel vorher anzuhören.
-3
 
 IX. Übergangs- und Schlussbestimmungen
 § 27
 
 Anwendbares Recht
 
-Die vor Inkrafttreten dieses Gesetzes erfolgten Handänderungen werden ohne Rücksicht auf den Zeitpunkt
+1 Die vor Inkrafttreten dieses Gesetzes erfolgten Handänderungen werden ohne Rücksicht auf den Zeitpunkt
+
 der Steuerfestsetzung nach dem bisherigen Recht besteuert. Für das Verfahren gelten die neuen
 Bestimmungen.
-1
 
-Die Anwendung von § 7 Absatz 2 ist auf die nach dem Schatzungsgesetz vom 27. Juni 1961, in der Fassung
-vom 21. Juni 1988, neu ermittelten Katasterwerte beschränkt. Bei den übrigen Katasterwerten wird die
-Steuer nach dem bisherigen Recht berechnet. 30
-2
+2 Die Anwendung von § 7 Absatz 2 ist auf die nach dem Schatzungsgesetz vom 27. Juni 1961, in der
 
+Fassung vom 21. Juni 1988, neu ermittelten Katasterwerte beschränkt. Bei den übrigen Katasterwerten wird
+die Steuer nach dem bisherigen Recht berechnet. 30
 § 28
 
 Aufhebung bestehenden Rechts
@@ -429,41 +399,41 @@ Gesetz betreffend die Handänderungsgebühren vom 30. November 1897 31 ,
 
 b. Verordnung über den Bezug der Handänderungsgebühren vom 11. Februar 1898 32 .
 § 29
-1
 
 Änderung bestehenden Rechts
 
-§ 29 des Grundbuch-Gesetzes vom 14. Juli 1930 33 erhält folgende Fassung:
+1 § 29 des Grundbuch-Gesetzes vom 14. Juli 1930 33 erhält folgende Fassung:
 
 Die Grundbuchämter dürfen keine Grundbucheintragungen vornehmen, bevor der Ausweis über die
 Bezahlung oder die Sicherstellung der geschuldeten Handänderungssteuer geleistet ist.
 
-In folgenden Bestimmungen ist der Begriff «Handänderungsgebühren» durch den Begriff
-«Handänderungssteuern» zu ersetzen:
-2
+2 In folgenden Bestimmungen ist der Begriff «Handänderungsgebühren» durch den Begriff
 
+«Handänderungssteuern» zu ersetzen:
 a.
 
 § 63 des Enteignungsgesetzes vom 29. Juni 1970 34 ,
 
 b. § 1 Absatz 1d des Gesetzes über den direkten Finanzausgleich vom 29. Juni 1970 35 .
-§ 29a 36 Übergangsbestimmungen der Änderung vom 22. November 1999
-Die vor Inkrafttreten dieser Änderung erfolgten Handänderungen werden ohne Rücksicht auf den Zeitpunkt
+§ 29a 36
+
+Übergangsbestimmungen der Änderung vom 22. November 1999
+
+1 Die vor Inkrafttreten dieser Änderung erfolgten Handänderungen werden ohne Rücksicht auf den Zeitpunkt
+
 der Veranlagung nach dem bisherigen Recht besteuert. Stichtag ist der Tag der Anmeldung beim Grundbuch
 oder der Tag des jeweiligen Vertragsabschlusses, sofern kein Grundbucheintrag erfolgt. Für das Verfahren
 gelten die neuen Bestimmungen.
-1
 
-Nachsteuern werden für Handänderungen, welche vor dem 1. Januar 2001 erfolgen, nach altem Recht
+2 Nachsteuern werden für Handänderungen, welche vor dem 1. Januar 2001 erfolgen, nach altem Recht
+
 festgesetzt. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach
 altem Recht noch nicht eingetreten ist.
-2
 
-Bussen nach § 14 werden für Handänderungen, die vor dem 1. Januar 2001 erfolgen, nach altem Recht
+3 Bussen nach § 14 werden für Handänderungen, die vor dem 1. Januar 2001 erfolgen, nach altem Recht
+
 ausgesprochen, sofern das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt neues
 Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 noch nicht eingetreten ist.
-3
-
 § 30
 
 Inkrafttreten
@@ -476,3 +446,196 @@ Luzern, 28. Juni 1983
 Im Namen des Grossen Rates
 Der Präsident: Kurt J. Stalder
 Der Staatsschreiber: Franz Schwegler
+
+* G 1983 151
+1 GR 1982 905
+2 SR 210
+3 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 64).
+4 SRL Nr. 735
+5 SRL Nr. 920
+6 SRL Nr. 922
+7 SRL Nr. 945
+8 Fassung von Ziffer 1 gemäss Planungs- und Baugesetz vom 7. März 1989, in Kraft seit dem 1. Januar 1990 (G 1989 97).
+8a Fassung gemäss Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+9 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+10 Fassung gemäss Änderung des Steuergesetzes vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+11 Fassung gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+12 SR 210
+13 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+14 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+15 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+16 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+17 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+18 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+19 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+20 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+21 SRL Nr. 40
+22 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+26 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+27 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+29 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+30 Gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125), wurde Absatz 2 eingefügt.
+31 G VIII 22 und Z II 669
+32 VII 397 und Z II 672
+33 SRL Nr. 225
+34 SRL Nr. 730
+35 G XVII 638
+36 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+37 Dieses Gesetz wurde am 2. Juli 1983 im Kantonsblatt veröffentlicht (K 1983 836). Die Referendumsfrist lief am 31. August 1983
+unbenützt ab.
+
+Tabelle der Änderungen des Gesetzes über die Handänderungssteuer vom 28. Juni 1983 (G 1983
+151)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Finanzhaushaltgesetz, Änderung
+Schatzungsgesetz,
+Änderung
+Planungs- und
+Baugesetz
+Änderung
+
+22. 6. 87
+
+K 1987 1038
+
+G 1987 205
+
+23
+
+geändert
+
+21. 6. 88
+
+K 1988 811
+
+G 1988 125
+
+§ 7, 27
+
+geändert
+
+7. 3. 89
+
+K 1989 376
+
+G 1989 97
+
+§3
+
+geändert
+
+23. 1. 95
+
+K 1995 209
+
+G 1995 64
+
+14. 6. 99
+
+K 1999 1537
+
+G 1999 245
+
+§§ 2, 14, 15
+§ 15a
+§ 19
+§ 19a
+
+geändert
+eingefügt
+geändert
+eingefügt
+
+22. 11. 99
+
+K 1999 3078
+
+G 2000 1
+
+aufgehoben
+geändert
+
+2.
+3.
+4.
+5.
+
+6.
+
+7.
+8.
+9.
+
+GrundbuchGesetz,
+Änderung
+Steuergesetz
+
+Gesetz über den
+Finanzausgleich
+Steuergesetz,
+Änderung
+Steuergesetz,
+Änderung
+
+5. 3. 02
+
+K 2002 549
+
+G 2002 257
+
+§§ 15–17
+§§ 3, 10, 12–14,
+18–21, 26
+§§ 12a, 12b, 29a
+§ 23
+
+13. 9. 04
+
+K 2004 2397
+
+G 2004 513
+
+§3
+
+geändert
+
+11. 9. 06
+
+K 2006 2181
+
+G 2007 9
+
+§3
+
+geändert
+
+1
+
+eingefügt
+aufgehoben
