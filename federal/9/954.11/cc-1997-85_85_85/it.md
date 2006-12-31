@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordinanza del 2 dicembre 1996 sulle borse e il commercio di valori mobiliari (Ordinanza sulle borse, OBVM)"
 short: "OBVM"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle borse e il commercio di valori mobiliari
 954.11
 
 (Ordinanza sulle borse, OBVM)
-del 2 dicembre 1996 (Stato 1° novembre 2005)
+del 2 dicembre 1996 (Stato 7 novembre 2006)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 24 marzo 19951 sulle borse e il commercio di valori
@@ -343,9 +343,9 @@ b.
 il commercio disciplinato e trasparente dei valori mobiliari ammessi a questa
 borsa sarebbe pregiudicato dall’assoggettamento totale.
 
-2 La Commissione delle banche decide in merito all’esclusione totale o parziale dal-
+2 La Commissione delle banche decide in merito all’esclusione totale o parziale
 
-l’assoggettamento.
+dall’assoggettamento.
 
 5
 
@@ -365,7 +365,7 @@ Sezione 1: Condizioni di autorizzazione
 Art. 17
 
 Richiesta di autorizzazione
-(art. 10 cpv. 2 e 5, art. 12-14, nonché art. 17 cpv. 1 LBVM)
+(art. 10 cpv. 2 e 5, art. 12–14, nonché art. 17 cpv. 1 LBVM)
 
 1 Il commerciante presenta una richiesta di autorizzazione alla Commissione delle
 
@@ -555,18 +555,22 @@ di versamento in contanti su un conto bancario bloccato.
 5 In singoli casi fondati la Commissione delle banche può autorizzare un’altra soglia
 
 di garanzia.
-6 Per le banche valgono le disposizioni dell’ordinanza del 17 maggio 19726 sulle
+6 Per le banche valgono le disposizioni dell’ordinanza del 29 settembre 20066 sui
 
-banche.
+fondi propri.7
 
 5
 6
+7
 
 8
 
 Nuovo testo giusta il n. I dell’O del 31 mar. 2004, in vigore dal 1° lug. 2004
 (RU 2004 2781).
-RS 952.02
+RS 952.03
+Nuovo testo giusta il n. 2 dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione
+dei rischi delle banche e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007
+(RS 952.03).
 
 Borse e commercio di valori mobiliari. O
 
@@ -729,15 +733,14 @@ tazione ai sensi del capoverso 2 e dell’articolo 23 capoverso 1, sempre che la
 
 Sezione 3:
 Disposizioni sui fondi propri, la ripartizione dei rischi e il rendiconto
-Art. 29
+Art. 298
 
-Fondi propri, ripartizione dei rischi e rendiconto7
-(art. 12–14 e 16 LBVM)
+Fondi propri, ripartizione dei rischi e rendiconto
 
-1 Le disposizioni dell’ordinanza del 17 maggio 19728 sulle banche relative ai fondi
+1 Le disposizioni dell’ordinanza 29 settembre 20069 sui fondi propri e le disposizioni
 
-propri (art. 11 segg.), alla ripartizione dei rischi (art. 21 segg.) e al conto annuale
-(art. 23 segg.) si applicano anche ai commercianti.
+dell’ordinanza del 17 maggio 197210 sulle banche relative ai conti annuali (art. 23
+segg.) si applicano anche ai commercianti di valori mobiliari.
 2 In singoli casi fondati la Commissione delle banche può eccezionalmente:
 
 a.
@@ -746,27 +749,30 @@ autorizzare facilitazioni;
 
 b.
 
-ordinare aggravi in merito alle disposizioni sui fondi propri e sulla ripartizione dei rischi; in particolare essa può esigere che il commerciante documenti i fondi propri a brevi intervalli di tempo conformemente all’articolo
-13b dell’ordinanza del 17 maggio 1972 sulle banche.
+ordinare inasprimenti in merito ai fondi propri e alle disposizioni sulla ripartizione dei rischi; in particolare essa può esigere che il commerciante di
+valori mobiliari documenti i fondi propri a brevi intervalli di tempo conformemente all’articolo 13 dell’ordinanza del 29 settembre 2006 sui fondi propri.
 
-3 I fondi propri dei commercianti di valori mobiliari non soggetti alla legge dell’8
+3I
 
-novembre 19349 sulle banche e le casse di risparmio devono ammontare almeno a un
-quarto dei costi complessivi annuali, qualora:
+fondi propri dei commercianti di valori mobiliari non soggetti alla legge
+dell’8 novembre 193411 sulle banche devono ammontare almeno a un quarto dei
+costi complessivi annuali, qualora:
 a.
 
-7
 8
+
 9
 10
+11
 
-le esigenze di cui all’articolo 12 dell’ordinanza del 17 maggio 197210 sulle
-banche siano inferiori; e
-
-Introdotta dal n. III dell’O del 30 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4849).
+le esigenze di cui all’articolo 33 dell’ordinanza del 29 settembre 2006 sui
+fondi propri siano inferiori; e
+Nuovo testo giusta il n. 2 dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione
+dei rischi delle banche e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007
+(RS 952.03).
+RS 952.03
 RS 952.02
 RS 952.0
-RS 952.02
 
 11
 
@@ -775,23 +781,23 @@ b.
 
 Credito
 
-i fondi propri di base secondo l’articolo 11a dell’ordinanza del 17 maggio
-1972 sulle banche non raggiungano 10 milioni di franchi.11
+i fondi propri di base secondo l’articolo 18 dell’ordinanza del 29 settembre
+2006 sui fondi propri non raggiungano 10 milioni di franchi.
 
 4 Per costi complessivi s’intendono gli oneri iscritti, nel conto economico dell’ultimo
 
-esercizio, nelle poste 1.5.1 (spese per il personale), 1.5.2 (spese per il materiale), 2.2
-(ammortamenti sugli immobilizzi) e 2.3 (rettifiche di valore, accantonamenti e
-perdite) di cui all’articolo 25a capoverso 1 dell’ordinanza sulle banche.12
-Art. 29a13
+esercizio, nelle posizioni 1.5.1 (spese per il personale), 1.5.2 (spese per il materiale),
+2.2 (ammortamenti sugli immobilizzi) e 2.3 (rettifiche di valore, accantonamenti e
+perdite) di cui all’articolo 25a capoverso 1 dell’ordinanza sulle banche del 17 maggio 1972.
+Art. 29a12
 
 Garanzia dei depositi
 (art. 17, 19 e 36a LBVM)
 
-1 L’articolo 19 dell’ordinanza del 17 maggio 197214 sulle banche è applicabile ai
+1 L’articolo 19 dell’ordinanza del 17 maggio 197213 sulle banche è applicabile ai
 
 commercianti di valori mobiliari che devono garantire delle liquidità supplementari
-secondo l’articolo 37h capoverso 3 della legge dell’8 novembre 193415 sulle banche.
+secondo l’articolo 37h capoverso 3 della legge dell’8 novembre 193414 sulle banche.
 2 Nell’ambito della sua attività di revisione, l’ufficio di revisione esamina se sono
 
 presenti le liquidità supplementari necessarie e indica il risultato di tale esame nel
@@ -822,17 +828,12 @@ zione del nuovo organo l’ultimo rapporto di revisione.
 del commerciante, la Commissione delle banche può esigere che questi affidi la
 revisione a un altro organo di revisione all’inizio dell’esercizio contabile successivo.
 
-11
 12
 13
 14
-15
 
 12
 
-Introdotto dal n. II dell’O dell’8 dic. 1997 (RU 1998 16). Nuovo testo giusta il n. I dell’O
-del 27 ott. 1999, in vigore dal 31 dic. 1999 (RU 1999 3670).
-Introdotto dal n. II dell’O dell’8 dic. 1997 (RU 1998 16).
 Introdotto dal n. III dell’O del 30 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4849)
 RS 952.02
 RS 952.0
@@ -1036,7 +1037,13 @@ della legge.
 
 zialmente o prevalentemente in Svizzera o a partire dalla Svizzera, il commerciante
 deve essere organizzato secondo il diritto svizzero e sottostà alle disposizioni relative ai commercianti svizzeri.
+
+15
+
+954.11
 Art. 39
+
+Credito
 
 Obbligo di autorizzazione
 (art. 10 cpv. 3 e 4, nonché art. 38 LBVM)
@@ -1044,13 +1051,6 @@ Obbligo di autorizzazione
 1 Il commerciante estero necessita dell’autorizzazione della Commissione delle ban-
 
 che se:
-
-15
-
-954.11
-
-Credito
-
 a.
 
 occupa in Svizzera persone che, a titolo professionale e permanente, in Svizzera e dalla Svizzera:
@@ -1106,16 +1106,16 @@ c.
 le competenti autorità estere di sorveglianza non sollevano obiezioni quanto
 all’apertura della succursale;
 
+Borse e commercio di valori mobiliari. O
+
+954.11
+
 d.
 
 le competenti autorità estere di sorveglianza si impegnano a comunicare
 immediatamente alla Commissione delle banche l’insorgere di avvenimenti
 che potrebbero seriamente pregiudicare gli averi della clientela presso la
 succursale;
-
-Borse e commercio di valori mobiliari. O
-
-954.11
 
 e.
 
@@ -1418,14 +1418,14 @@ comunicano alla Commissione delle banche tutti i fatti che lasciano presupporre 
 dominazione estera della borsa o del commerciante o un cambiamento delle persone
 straniere che possiedono partecipazioni determinanti.
 5 Alle banche sotto dominazione estera si applicano esclusivamente le prescrizioni
-della legge federale su le banche e le casse di risparmio16.
+della legge federale dell’8 novembre 193415 su le banche e le casse di risparmio.
 
 Capitolo 7: Disposizioni finali
 Art. 57
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 17 maggio 197217 sulle banche è modificata come segue:
+1. L’ordinanza del 17 maggio 197216 sulle banche è modificata come segue:
 Art. 2a lett. c
 Abrogata
 Art. 7 cpv. 1 e 2
@@ -1433,11 +1433,11 @@ Art. 7 cpv. 1 e 2
 Art. 9
 ...
 
+15
 16
-17
 
 RS 952.0
-RS 952.02. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 952.02. Le modifiche qui appresso sono state inserite nell’O menzionata.
 
 21
 
@@ -1453,7 +1453,7 @@ Art. 50a cpv. 1
 ...
 Art. 51a cpv. 3
 ...
-2. L’ordinanza del 19 ottobre 199418 sui fondi di investimento è modificata come
+2. L’ordinanza del 19 ottobre 199417 sui fondi di investimento è modificata come
 segue:
 Art. 23
 ...
@@ -1487,11 +1487,11 @@ tramite dell’Unione svizzera delle banche Raiffeisen.
 
 sorveglianza le decisioni di autorizzazione concernenti commercianti sottoposti alla
 sorveglianza cantonale all’entrata in vigore della legge.
-18
+17
 
 22
 
-RS 951.311. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 951.311. Le modifiche qui appresso sono state inserite nell’O menzionata.
 
 Borse e commercio di valori mobiliari. O
 
@@ -1507,7 +1507,9 @@ all’articolo 28 capoversi 1 e 2.
 
 riconosciuti ai sensi della legge sulle banche e le casse di risparmio sono considerati
 riconosciuti anche conformemente alla legge e alla presente ordinanza.
-8 Al prospetto di un’offerta pubblica di acquisto pubblicato dall’offerente prima dell’entrata in vigore della legge si applica unicamente l’articolo 54 della legge.
+8 Al prospetto di un’offerta pubblica di acquisto pubblicato dall’offerente prima
+
+dell’entrata in vigore della legge si applica unicamente l’articolo 54 della legge.
 9 Gli articoli 22 a 33, nonché gli articoli 42 e 52 della legge non sono applicabili ad
 
 alcuna offerta pubblica di acquisto se l’offerente ha pubblicato il prospetto di un’offerta pubblica di acquisto prima dell’entrata in vigore della legge e se l’offerta ha
@@ -1530,9 +1532,9 @@ Entrata in vigore
 so 2.
 2 L’entrata in vigore degli articoli 54 e 55, nonché dell’articolo 58 capoversi 8 a 11
 
-sarà stabilita ulteriormente.19
+sarà stabilita ulteriormente.18
 
-19
+18
 
 L’entrata in vigore è stata fissata al 1° gen. 1998 dall’art. 2 dell’O del 13 ago. 1997
 (RU 1997 2044).

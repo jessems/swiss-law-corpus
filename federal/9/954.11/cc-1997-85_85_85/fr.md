@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordonnance du 2 décembre 1996 sur les bourses et le commerce des valeurs mobilières (Ordonnance sur les bourses, OBVM)"
 short: "OBVM"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les bourses et le commerce des valeurs mobilières
 954.11
 
 (Ordonnance sur les bourses, OBVM)
-du 2 décembre 1996 (Etat le 1er novembre 2005)
+du 2 décembre 1996 (Etat le 7 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs
@@ -613,9 +613,9 @@ de personnes à fournir, au lieu du capital minimum au sens des al. 2 et 3, une 
 garantie bancaire ou d’un versement en espèces sur un compte bancaire bloqué.
 5 Si les circonstances le justifient, la commission des banques peut fixer un autre
 seuil de garantie.
-6 Les banques sont soumises aux dispositions de l’ordonnance du 17 mai 1972 sur
+6 Les banques sont soumises aux prescriptions de l’ordonnance du 29 septembre
 
-les banques6.
+2006 sur les fonds propres6.7
 Art. 23
 
 Informations sur les collaborateurs responsables et les personnes
@@ -653,6 +653,10 @@ la déclaration prévue à l’art. 28, al. 2.
 3 Les collaborateurs responsables du négociant cités à l’art. 10, al. 2, let. d, de la loi
 
 sont:
+
+6
+7
+
 a.
 
 les membres de l’organe chargé de la haute direction, de la surveillance et du
@@ -662,14 +666,9 @@ b.
 
 le chef de l’organe interne de révision.
 
-4 Sont
-
-réputés détenir une participation prépondérante (qualifiée), au sens de
-l’art. 10, al. 2, let. d, de la loi, les personnes physiques et morales qui détiennent,
-
-6
-
-RS 952.02
+RS 952.03
+Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
+en vigueur depuis le 1er janv. 2007 (RS 952.03).
 
 9
 
@@ -677,6 +676,10 @@ RS 952.02
 
 Crédits
 
+4 Sont
+
+réputés détenir une participation prépondérante (qualifiée), au sens de
+l’art. 10, al. 2, let. d, de la loi, les personnes physiques et morales qui détiennent,
 directement ou indirectement, au moins 10 pour cent du capital ou des droits de vote
 d’un négociant ou qui, de toute autre manière, peuvent exercer une influence notable
 sur sa gestion.
@@ -736,7 +739,6 @@ manque de liquidité, les risques opérationnels et juridiques, ainsi que les ri
 2 La direction réunit tous les documents nécessaires à la décision et à la surveillance
 
 lorsqu’elle traite d’affaires comportant des risques. Ces documents doivent également permettre à l’organe de révision d’apprécier correctement l’activité du négociant.
-
 10
 
 Ordonnance sur les bourses
@@ -777,20 +779,20 @@ documents cités à l’al. 2 et à l’art. 23, al. 1, si celles-ci n’ont pas
 Section 3
 Prescriptions applicables aux fonds propres, à la répartition des risques
 et à l’établissement des comptes
-Art. 29
+Art. 298
 
-Fonds propres, répartition des risques et établissement des comptes7
-(art. 12 à 14 et 16 LBVM)
+Fonds propres, répartition des risques et établissement des comptes
 
-1 Les dispositions de l’ordonnance du 17 mai 1972 sur les banques8 qui régissent les
+1 Les dispositions de l’ordonnance du 29 septembre 2006 sur les fonds propres9 ainsi
 
-fonds propres (art. 11 ss), la répartition des risques (art. 21 ss) et les comptes annuels
-(art. 23 ss) s’appliquent également aux négociants.
-7
+que les dispositions de l’ordonnance du 17 mai 1972 sur les banques10 sur les comptes annuels (art. 23 ss) s’appliquent également aux négociants en valeurs mobilières.
 8
+9
+10
 
-Introduit par le ch. III de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
+Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
+en vigueur depuis le 1er janv. 2007 (RS 952.03).
+RS 952.03
 RS 952.02
 
 11
@@ -799,38 +801,40 @@ RS 952.02
 
 Crédits
 
-2 Si les circonstances le justifient, la commission des banques peut exceptionnelle-
+2 Dans certains cas dûment motivés, la Commission des banques peut exceptionnel-
 
-ment:
+lement:
 a.
 
-assouplir les prescriptions;
+octroyer des allégements;
 
 b.
 
-durcir les prescriptions en matière de fonds propres et de répartition des risques, et notamment exiger que le négociant dresse l’état des fonds propres
-dans des délais plus courts que ceux prévus à l’art. 13b de l’ordonnance du
-17 mai 1972 sur les banques.
+ordonner des renforcements concernant les prescriptions sur les fonds propres et la répartition des risques, et exiger en particulier que le négociant en
+valeurs mobilières remette les états de fonds propres selon l’art. 13 de
+l’ordonnance du 29 septembre 2006 sur les fonds propres dans des délais
+plus courts.
 
-3 Les fonds propres des négociants en valeurs mobilières qui ne sont pas soumis à la
+3 Les négociants en valeurs mobilières qui ne sont pas soumis à la loi du 8 novembre
 
-loi du 8 novembre 1934 sur les banques et les caisses d’épargne (loi sur les banques)9 ne doivent s’élever qu’ à un quart des coûts complets annuels au moins lorsque:
+1934 sur les banques11 doivent disposer de fonds propres s’élevant à un quart au
+moins des coûts complets annuels, lorsque:
 a.
 
-les exigences en matière de fonds propres selon l’art. 12 de l’ordonnance du
-17 mai 1972 sur les banques sont inférieures, et
+les exigences selon l’art. 33 de l’ordonnance du 29 septembre 2006 sur les
+fonds propres sont inférieures, et
 
 b.
 
-les fonds propres de base selon l’art. 11a de l’ordonnance du 17 mai 1972
-sur les banques représentent moins de 10 millions de francs.10
+les fonds propres de base selon l’art. 18 de l’ordonnance du 29 septembre
+2006 sur les fonds propres sont inférieurs à 10 millions de francs.
 
-4 Les coûts complets comportent toutes les charges qui ont été portées au compte de
+4 Les coûts complets correspondent aux charges du compte de résultat du dernier
 
-résultat du dernier exercice sous les rubriques 1.5.1 (charges de personnel), 1.5.2
-(autres charges d’exploitation), 2.2 (amortissements sur l’actif immobilisé) et 2.3
-(correctifs de valeurs, provisions et pertes) selon l’art. 25, al. 1, de l’ordonnance sur
-les banques.11
+exercice enregistrées sous les positions 1.5.1 (charges de personnel), 1.5.2 (autres
+charges ordinaires), 2.2 (amortissements sur l’actif immobilisé) et 2.3 (correctifs de
+valeurs, provisions et pertes) selon l’art. 25a, al. 1, de l’ordonnance du 17 mai 1972
+sur les banques.
 Art. 29a12
 
 Garantie des dépôts
@@ -845,8 +849,19 @@ selon l’art. 37h al. 3 de la loi sur les banques14.
 tés complémentaires nécessaires sont disponibles et elle expose le résultat de cet
 examen dans son rapport d’audit.
 
-9
-10
+Section 4
+
+Révision externe
+
+Art. 30
+
+Organe de révision
+(art. 17 LBVM)
+
+1 Le négociant charge au début de chaque exercice un organe de révision reconnu de
+
+réviser son activité et ses comptes annuels.
+
 11
 12
 13
@@ -855,9 +870,6 @@ examen dans son rapport d’audit.
 12
 
 RS 952.0
-Introduit par le ch. II de l’O du 8 déc. 1997 (RO 1998 16). Nouvelle teneur selon le ch. I
-de l’O du 27 oct. 1999, en vigueur depuis le 31 déc. 1999 (RO 1999 3670).
-Introduit par le ch. II de l’O du 8 déc. 1997 (RO 1998 16).
 Introduit par le ch. III de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 4849).
 RS 952.02
@@ -865,18 +877,8 @@ RS 952.0
 
 Ordonnance sur les bourses
 
-Section 4
-Art. 30
-
 954.11
 
-Révision externe
-Organe de révision
-(art. 17 LBVM)
-
-1 Le négociant charge au début de chaque exercice un organe de révision reconnu de
-
-réviser son activité et ses comptes annuels.
 2 Le négociant sollicite l’agrément de la commission des banques avant de désigner
 
 pour la première fois un organe de révision ou d’en changer. La commission des
@@ -934,17 +936,18 @@ b.
 son organisation garantit l’exécution experte et régulière des mandats qui lui
 sont confiés; elle est décrite en détail dans les statuts, dans le contrat de
 société ou dans un règlement;
-13
-
-954.11
-
-Crédits
 
 c.
 
 les membres de la direction jouissent d’une bonne réputation et disposent,
 pour la plupart, de connaissances approfondies de la révision, de la technique bancaire, du domaine financier, du droit ou du commerce de valeurs
 mobilières;
+
+13
+
+954.11
+
+Crédits
 
 d.
 
@@ -1001,22 +1004,22 @@ Devoirs des organes de révision
 
 1 Les organes de révision reconnus sont tenus:
 
-a.
-
 14
+
+a.
 
 de procéder à la révision avec toute la diligence requise d’un réviseur sérieux
 et qualifié;
-
-Ordonnance sur les bourses
-
-954.11
 
 b.
 
 de communiquer immédiatement à la commission des banques toute modification de leurs statuts et de leurs règlements d’organisation ainsi que tout
 changement de personnes survenu dans la composition de leurs organes ou
 dans l’ensemble de leurs réviseurs responsables;
+
+Ordonnance sur les bourses
+
+954.11
 
 c.
 
@@ -1495,7 +1498,7 @@ négociant ou la bourse sont sous domination étrangère ou qu’un changement d
 personnes étrangères détenant une participation prépondérante s’est produit.
 5 Les banques sous domination étrangère sont régies exclusivement par les prescrip-
 
-tions de la loi sur les banques15.
+tions de la loi du 8 novembre 1934 sur les banques15.
 
 15
 
@@ -1538,13 +1541,7 @@ Art. 2318
 ...
 Art. 56, al. 4
 ...
-Art. 58
 
-Dispositions transitoires
-
-1 Les négociants en exercice et toutes les banques au sens de la loi sur les banques19
-
-doivent s’annoncer à la commission des banques dans les trois mois qui suivent
 16
 17
 18
@@ -1559,8 +1556,15 @@ Cet art. a actuellement une nouvelle teneur.
 
 Ordonnance sur les bourses
 
+Art. 58
+
 954.11
 
+Dispositions transitoires
+
+1 Les négociants en exercice et toutes les banques au sens de la loi sur les banques19
+
+doivent s’annoncer à la commission des banques dans les trois mois qui suivent
 l’entrée en vigueur de la loi. Ce faisant, ils doivent déclarer s’ils entendent continuer
 d’exercer le commerce de valeurs mobilières au-delà du délai transitoire de deux ans
 prévu par l’art. 50, al. 1, de la loi.
@@ -1604,10 +1608,6 @@ l’offre en question.
 
 avant l’entrée en vigueur de la loi et que cette première offre suscite des offres concurrentes, les art. 22 à 33, 42 et 52 de la loi ne sont applicables à aucune des offres
 publiques d’acquisition si au moins un des prospectus relatifs à une offre concurrente est publié après l’entrée en vigueur de la loi.
-10 Quiconque a fait l’acquisition de titres d’une société acquis par un offrant dans le
-cadre d’une offre publique d’acquisition et dispose de plus de 98 pour cent des droits
-de vote de cette société peut demander l’annulation des titres restants au sens de
-l’art. 54 de la loi.
 
 19
 
@@ -1619,6 +1619,10 @@ RS 952.0
 
 Crédits
 
+10 Quiconque a fait l’acquisition de titres d’une société acquis par un offrant dans le
+cadre d’une offre publique d’acquisition et dispose de plus de 98 pour cent des droits
+de vote de cette société peut demander l’annulation des titres restants au sens de
+l’art. 54 de la loi.
 11 Lorsque l’annulation des titres restants au sens de l’art. 54 de la loi est demandée,
 les art. 54 et 55 de la présente ordonnance sont également applicables.
 
