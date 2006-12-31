@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "554.1"
 title: "Gesetz über Filmvorführungen"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/77951/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/77952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15656"
 format: "pdf"
 ---
@@ -169,39 +169,40 @@ Die Taxen sind im voraus zu entrichten.
 
 V. Strafbestimmungen
 Verbotene Vorführung
-Art. 19.
-1 Mit Haft oder mit Busse wird bestraft, wer Filme öffentlich vorführt, die das
-sittliche oder religiöse Empfinden verletzen, eine verrohende Wirkung
-ausüben, zur Begehung von Verbrechen oder Vergehen aufreizen oder
-Menschen oder Menschengruppen verächtlich machen.22, 23
-Verbotene Ankündigung
-Art. 20.
+Art. 19.22
 1
-Mit Haft oder mit Busse wird bestraft, wer:
+Mit Busse wird bestraft, wer Filme öffentlich vorführt, die das sittliche oder
+religiöse Empfinden verletzen, eine verrohende Wirkung ausüben, zur
+Begehung von Verbrechen oder Vergehen aufreizen oder Menschen oder
+Menschengruppen verächtlich machen.
+Verbotene Ankündigung
+Art. 20.23
+1
+Mit Busse wird bestraft, wer:
 a) verbotene Filme öffentlich ankündigt;
 b) zulässige Filme in einer Weise öffentlich ankündigt, die das sittliche oder
 religiöse Empfinden verletzt oder Menschen oder Menschengruppen
-verächtlich macht.24, 25
+verächtlich macht.
 2
 Als öffentliche Ankündigung gilt namentlich das Ausstellen in Auslagen
 und Schaufenstern oder an andern von der Strasse aus sichtbaren Orten.
 Andere Widerhandlungen
 Art. 21.
 1
-Mit Busse wird bestraft, 26 wer:
+Mit Busse wird bestraft, 24 wer:
 a) die zeitlichen Beschränkungen der öffentlichen Vorführung von Filmen
 missachtet;
 b) ohne die erforderliche Bewilligung eine öffentliche Filmvorführung
 veranstaltet;
-c)27 entgegen den Vorschriften über den Jugendschutz Besucher zur
+c)25 entgegen den Vorschriften über den Jugendschutz Besucher zur
 Vorführung zulässt.
 2
 In leichten Fällen kann anstelle der Busse eine Verwarnung ausgesprochen
 werden.
 Vorbehalt des Bundesrechts
 Art. 22.
-1 Die Bestimmungen des Schweizerischen Strafgesetzbuches 28 und der
-übrigen Bundesgesetzgebung29 bleiben vorbehalten.
+1 Die Bestimmungen des Schweizerischen Strafgesetzbuches 26 und der
+übrigen Bundesgesetzgebung27 bleiben vorbehalten.
 
 VI. Schlussbestimmungen
 Änderung bisherigen Rechts
@@ -209,7 +210,7 @@ a) EG zum StGB
 
 Art. 23.
 Das Einführungsgesetz zum Schweizerischen Strafgesetzbuch vom 24. März
-194130 wird wie folgt ergänzt:
+194128 wird wie folgt ergänzt:
 
 Art. 28 Abs. 3 (neu).
 1
@@ -220,7 +221,7 @@ Art. 29 Abs. 5 (neu).
 vorbehalten.
 b) StP
 Art. 24.
-Das Gesetz über die Strafrechtspflege vom 9. August 1954 31 wird wie folgt
+Das Gesetz über die Strafrechtspflege vom 9. August 1954 29 wird wie folgt
 ergänzt:
 
 Art. 244 Abs. 1 Ziff. 3 lit. c (neu).
@@ -230,17 +231,17 @@ c)Art. 19 und 20 des Gesetzes über Filmvorführungen;
 Aufhebung bisherigen Rechts
 Art. 25.
 1
-Das Gesetz über die öffentlichen Filmvorführungen vom 21. Juni 1965 32
+Das Gesetz über die öffentlichen Filmvorführungen vom 21. Juni 1965 30
 wird aufgehoben.
 Vorschriften des Regierungsrates
 Art. 26.
 1
 Der Regierungsrat erlässt durch Verordnung die zum Vollzug dieses
-Gesetzes erforderlichen Vorschriften.33
+Gesetzes erforderlichen Vorschriften.31
 Vollzugsbeginn
 Art. 27.
 1
-Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt. 34
+Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt. 32
 
 1 Vom Grossen Rat erlassen am 6. April 1976, nach unbenützter
 Referendumsfrist rechtsgültig geworden am 21. Mai 1976; in Vollzug ab
@@ -248,7 +249,9 @@ Referendumsfrist rechtsgültig geworden am 21. Mai 1976; in Vollzug ab
 (sGS 554.4); Abschnitt II Ziff. 15 des III. NG zum VRP vom 9. November
 1995, nGS 31-27 (sGS 951.1); Abschnitt II Ziff. 8 des NG zum GG vom
 1. Juni 2000, nGS 35-49 (sGS 151.2); Art. 18 des G über Ruhetag und
-Ladenöffnung vom 29. Juni 2004, nGS 39-88 (sGS 552.1).
+Ladenöffnung vom 29. Juni 2004, nGS 39-88 (sGS 552.1); Abschnitt II
+Ziff. 9 des III. Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS
+962.1).
 2 ABl 1975, 414.
 3 nGS 3, 522.
 4 BG über das Filmwesen vom 28. September 1962, SR 443.1.
@@ -273,25 +276,19 @@ VV dazu, sGS 871.11.
 18 Art. 20 VV zum FvG, sGS 554.11.
 19 sGS 951.1.
 20 Für das Verfahren siehe Art. 21 VV zum FvG, sGS 554.11.
-21 Art. 22 VV zum FvG, sGS 554.11.
-22 Vgl. auch Art. 204 des Schweizerischen Strafgesetzbuchs vom 21.
 
-Dezember 1937, SR 311.0.
-23 Das Verfahren richtet sich nach Art. 4 ff. StP (ordentliches Verfahren);
-siehe Art. 244 Abs. 1 Ziff. 3 lit. c StP, Fassung gemäss Art. 24 dieses G.
-24 Vgl. auch Art. 204 des Schweizerischen Strafgesetzbuchs vom 21.
-Dezember 1937, SR 311.0.
-25 Das Verfahren richtet sich nach Art. 4 ff. StP (ordentliches Verfahren);
-siehe Art. 244 Abs. 1 Ziff. 3 lit. c StP, Fassung gemäss Art. 24 dieses G.
-26 Das Verfahren richtet sich nach Art. 244 ff. StP (Verfahren vor den
+21 Art. 22 VV zum FvG, sGS 554.11.
+22 Geändert durch III. Nachtrag zum StP.
+23 Geändert durch III. Nachtrag zum StP.
+24 Das Verfahren richtet sich nach Art. 244 ff. StP (Verfahren vor den
 Gemeindebehörden).
-27 Geändert durch UGG.
-28 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0;
+25 Geändert durch UGG.
+26 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0;
 siehe namentlich Art. 204.
-29 Namentlich Art. 22 und 22a des BG über das Filmwesen vom 28.
+27 Namentlich Art. 22 und 22a des BG über das Filmwesen vom 28.
 September 1962, SR 443.1.
-30 sGS 921.1.
-31 sGS 962.1.
-32 nGS 3, 522.
-33 VV zum FvG, sGS 554.11.
-34 1. Januar 1977; Art. 25 VV zum FvG, sGS 554.11.
+28 sGS 921.1.
+29 sGS 962.1.
+30 nGS 3, 522.
+31 VV zum FvG, sGS 554.11.
+32 1. Januar 1977; Art. 25 VV zum FvG, sGS 554.11.
