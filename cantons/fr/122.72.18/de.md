@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.18"
 title: "Verordnung über die Lohngarantie des Staatspersonals bei Krankheit und Unfall"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/19902/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4594"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ mindestens zwei Jahre.
 
 1
 
-Staatspersonal, Lohngarantie bei Krankheit und Unfall - V
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
@@ -86,7 +86,7 @@ Arbeitszeit, Pikett- und Präsenzdienst oder sonstige besondere
 Dienstzeiten, sofern ein regelmässiger Anspruch auf diese
 2
 
-Staatspersonal, Lohngarantie bei Krankheit und Unfall - V
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
@@ -141,7 +141,7 @@ d) nach Ablauf eines befristeten Arbeitsvertrags.
 
 3
 
-Staatspersonal, Lohngarantie bei Krankheit und Unfall - V
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
@@ -193,7 +193,7 @@ Vermögensstand des Fonds.
 
 4
 
-Staatspersonal, Lohngarantie bei Krankheit und Unfall - V
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
@@ -216,11 +216,16 @@ Anspruchsberechtigte und Leistungen
 
 kommt in den Genuss einer Teil-Lohngarantie.
 2 Diese besteht in der Auszahlung des Gehalts während einer begrenzten
+
 Dauer.
 3 Dieses Gehalt umfasst:
-a) das der AHV unterstellte Grundgehalt, einschliesslich 13.
+
+a) das der AHV unterstellte Grundgehalt, einschliesslich
 Monatsgehalt;
 b) die Familienzulagen und die Arbeitgeberzulagen für Kinder.
+
+13.
+
 Art. 15
 Dauer des Gehaltsanspruchs
 1 Die Dauer der Gehaltsfortzahlung beträgt:
@@ -239,7 +244,7 @@ zwölf Monate.
 
 5
 
-Staatspersonal, Lohngarantie bei Krankheit und Unfall - V
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
@@ -289,7 +294,7 @@ Arbeitsunfähigkeit geschuldeten Leistungen nicht ausgezahlt.
 
 6
 
-Staatspersonal, Lohngarantie bei Krankheit und Unfall - V
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
@@ -342,7 +347,7 @@ Gehalt im Umfang des erlittenen Schadens kürzen.
 
 7
 
-Staatspersonal, Lohngarantie bei Krankheit und Unfall - V
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
@@ -370,10 +375,10 @@ nach
 dem
 Gesundheitszustand der Mitarbeiterin oder des Mitarbeiters. Sie oder er
 nimmt dazu direkt mit der betreffenden Mitarbeiterin oder dem
-betreffenden Mitarbeiter Kontakt auf, oder wenn es durch die Umstände
-geboten ist, mit der Familie. Die Dienstchefin oder der Dienstchef kann
-mit der Zustimmung der abwesenden Person mit der behandelnden Ärztin
-oder mit dem behandelnden Arzt Kontakt aufnehmen.
+betreffenden Mitarbeiter Kontakt auf oder, wenn es durch die Umstände
+geboten ist, mit den Angehörigen. Die Dienstchefin oder der Dienstchef
+kann mit der Zustimmung der abwesenden Person mit der behandelnden
+Ärztin oder mit dem behandelnden Arzt Kontakt aufnehmen.
 3 Das Amt für Personal und Organisation erlässt Richtlinien für das
 Vorgehen bei Fällen von lang dauernder Abwesenheit wegen Krankheit
 oder Unfall. Es arbeitet mit der Dienstchefin oder dem Dienstchef
@@ -400,7 +405,7 @@ Fahrlässigkeit angelastet werden kann, zahlt der Staat oder eine von ihm
 
 122.72.18
 
-Staatspersonal, Lohngarantie bei Krankheit und Unfall - V
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 abgeschlossene
 Jahresgehalts.
@@ -454,7 +459,7 @@ erwerbsfähig ist.
 
 9
 
-Staatspersonal, Lohngarantie bei Krankheit und Unfall - V
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
