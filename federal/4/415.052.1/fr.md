@@ -4,8 +4,8 @@ sr: "415.052.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/495"
 title: "Ordonnance du DDPS du 31 octobre 2001 concernant les produits et méthodes de dopage (Ordonnance sur les produits dopants)"
 lang: "fr"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20060201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant les produits et méthodes de dopage
 415.052.1
 
 (Ordonnance sur les produits dopants)
-du 31 octobre 2001 (Etat le 31 janvier 2006)
+du 31 octobre 2001 (Etat le 5 décembre 2006)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -175,8 +175,8 @@ nandrolone
 (estr-4-ène-3,17-dione)
 norbolétone
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 21 déc. 2005, en vigueur depuis le
-1er fév. 2006 (RO 2006 69 199).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4781).
 
 3
 
@@ -188,7 +188,6 @@ Gymnastique et sports
 (4,17β-dihydroxyandrost-4-en-3-one)
 
 norclostébol
-
 noréthandrolone
 oxabolone
 stenbolone
@@ -351,66 +350,72 @@ triamtérène
 Gymnastique et sports
 
 6. Stimulants
-Les stimulants qui suivent sont interdits, y compris leurs isomères optiques (D- et
-L-) lorsqu’ils s’appliquent:
+Les stimulants qui suivent (y compris leurs isomères optiques (D- et L-) lorsqu’ils
+s’appliquent) sont interdits, à l’exception des dérivés de l’imidazole pour application
+topique:
 adrafinil
-famprofazone
-méthylphenidate
 adrénaline*
-fenbutrazate
-modafinil
 amfépramone
-fencamfamine
-nicéthamide
 amiphénazole
-fencamine
-norfénefrine
 amphétamine
-fenétylline
-norfenfluramine
 amphétaminil
-fenfluramine
-octopamine
 benzphétamine
-fenproporex
-ortétamine
+benzylpipérazine
 bromantan
-furfénorex
-oxilofrine
-carphédon
-heptaminol
-parahydroxyamphétamine
 cathine**
-isométheptène
-pémoline
 clobenzorex
-levméthamfétamine
-pentétrazole
 cocaïne
-méclofenoxate
-phendimétrazine
 cropropamide
-méfénorex
-phenmétrazine
 crotétamide
+
+fenbutrazate
+fencamfamine
+fencamine
+fenétylline
+fenfluramine
+fenproporex
+furfénorex
+heptaminol
+isométheptène
+levméthamfétamine
+méclofenoxate
+méfénorex
 méphentermine
-phenprométhamine
-cyclazodone
 mésocarbe
+
+nicéthamide
+norfénefrine
+norfenfluramine
+octopamine
+ortétamine
+oxilofrine
+parahydroxyamphétamine
+pémoline
+pentétrazole
+phendimétrazine
+phenmétrazine
+phenprométhamine
 phentermine
-diméthylamphétamine méthamphétamine (D-)
+4-phenylpiracétam
+(carphédon)
+cyclazodone
+méthamphétamine (D-)
 prolintane
-éphédrine***
-méthylènedioxyamphétamine
+diméthylamphétamine méthylènedioxyamphétamine
 propylhexédrine
-étamivan
+éphédrine***
 méthylènedioxyméthamphétamine sélégiline
-étilamphétamine
+étamivan
 p-méthylamphétamine
 sibutramine
-étiléfrine
+étilamphétamine
 méthyléphedrine***
 strychnine
+étiléfrine
+méthylphenidate
+tuaminoheptane
+famprofazone
+modafinil
 *
 
 L’adrénaline, associée à des agents anesthésiques locaux, ou en préparation à usage local
@@ -462,7 +467,7 @@ l’altération de l’urine.
 b.
 
 Les perfusions intraveineuses, excepté dans le cadre légitime d’un traitement
-médical aigu.
+médical.
 
 3. Dopage génétique
 L’utilisation non thérapeutique de cellules, de gènes, d’éléments génétiques ou de la
@@ -472,11 +477,10 @@ sportive.
 III. Produits interdits dans certains sports
 Les bêtabloquants sont interdits en compétition dans les sports suivants, qui requièrent concentration et maîtrise psychique: aéronautiques (FAI), automobile (FIA),
 billard (WCBS), bobsleigh (FIBT), boules (CMSB, IPC boules), bridge (FMB),
-curling (WCF), échecs (FIDE), gymnastique (FIG), lutte (FILA), motocyclisme
-(FIM), pentathlon moderne (UIPM) [pour les épreuves comprenant du tir], quilles
-(FIQ), ski/snowboard (FIS) [pour le saut à skis, freestyle saut/halfpipe et le snowboard halfpipe/Big Air], tir (ISSF, IPC) [aussi interdits hors compétition], tir à l’arc
-(FITA, IPC) [aussi interdits hors compétition], voile (ISAF) [pour les barreurs en
-match racing seulement].
+curling (WCF), gymnastique (FIG), lutte (FILA), motocyclisme (FIM), pentathlon
+moderne (UIPM) [pour les épreuves comprenant du tir], quilles (FIQ), ski/snowboard (FIS) [pour le saut à skis, freestyle saut/halfpipe et le snowboard halfpipe/Big
+Air], tir (ISSF, IPC) [aussi interdits hors compétition], tir à l’arc (FITA, IPC) [aussi
+interdits hors compétition], voile (ISAF) [pour les barreurs en match racing seulement].
 Les bêtabloquants incluent:
 acébutolol
 carvédilol
