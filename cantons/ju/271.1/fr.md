@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "271.1"
 title: "Code de procédure civile de la République et Canton du Jura"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/45720/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8536"
 format: "pdf"
 ---
@@ -221,26 +221,37 @@ Art. 11 1 Le fonctionnaire de l'ordre judiciaire qui a connaissance d'une cause
 de récusation en sa personne est tenu de la déclarer au tribunal (art. 13).
 Celui-ci statue d'office sur le déport.
 
-1. s'il est conjoint, fiancé, parent en ligne directe, ou en ligne collatérale
-jusqu'au quatrième degré inclusivement, ou bien allié en ligne directe, ou
-en ligne collatérale jusqu'au troisième degré inclusivement, père adoptif ou
-fils adoptif d'une des parties en cause;
-2. s'il a figuré au procès pour une des parties en qualité de tuteur, de
-curateur, de défenseur ou de fondé de pouvoirs; s'il a jugé le procès dans
-l'exercice d'une autre juridiction; s'il a paru comme témoin ou comme
-expert ou s'il a donné des conseils dans la cause;
-3. si l'un de ses parents ou alliés en ligne directe, ou en ligne collatérale au
+1.47) s'il est conjoint, partenaire enregistré, fiancé, parent en ligne directe, ou
+en ligne collatérale jusqu'au quatrième degré inclusivement, ou bien allié
+en ligne directe, ou en ligne collatérale jusqu'au troisième degré
+inclusivement, parent adoptif ou enfant adoptif d'une des parties en
+cause;
+2.
+s'il a figuré au procès pour une des parties en qualité de tuteur, de
+curateur, de défenseur ou de fondé de pouvoirs; s'il a jugé le procès
+dans l'exercice d'une autre juridiction; s'il a paru comme témoin ou
+comme expert ou s'il a donné des conseils dans la cause;
+3.
+si l'un de ses parents ou alliés en ligne directe, ou en ligne collatérale au
 second degré, a figuré au procès comme défenseur ou mandataire;
-4. si lui-même ou l'un de ses parents ou alliés en ligne directe est en procès
-civil ou pénal avec l'une des parties en cause ou l'a été moins d'une année
-auparavant;
-5. s'il existe des faits de nature à lui donner l'apparence de prévention en
-faveur de l'une des parties et à faire naître la méfiance sur son impartialité.
+4.
+si lui-même ou l'un de ses parents ou alliés en ligne directe est en
+procès civil ou pénal avec l'une des parties en cause ou l'a été moins
+d'une année auparavant;
+5.
+s'il existe des faits de nature à lui donner l'apparence de prévention en
+faveur de l'une des parties et à faire naître la méfiance sur son
+impartialité.
 
 2
 
 Si la décision y relative écarte celui-ci, il est loisible aux parties de faire valoir
 quand même leur droit de récusation.
+
+4
+
+271.1
+
 Procédure de
 récusation
 
@@ -249,9 +260,6 @@ l'ordre judiciaire remettra la demande y relative au tribunal qui doit en
 connaître, en règle générale assez tôt pour qu'un suppléant puisse être
 appelé s'il y a lieu. La demande doit être motivée et les faits qui l'étayent être
 certifiés.
-4
-
-271.1
 2
 
 Le requérant peut être condamné aux frais qui résulteraient de sa
@@ -298,6 +306,11 @@ Art. 15 1 Les tribunaux du Canton se doivent concours réciproque.
 Le juge civil a l'obligation d'exécuter les commissions rogatoires que lui
 donne un tribunal suisse. S'il s'élève des doutes sur l'admissibilité de l'acte de
 procédure demandé, l'affaire est soumise à la décision de la Cour civile.3)
+
+5
+
+271.1
+
 3
 
 Il peut, sous sa responsabilité, confier les commissions rogatoires au greffier
@@ -312,10 +325,6 @@ tribunaux
 Art. 16 1 Les commissions rogatoires de tribunaux étrangers sont soumises
 au juge civil, les intéressés entendus, à moins que la personne visée ne se
 soumette volontairement à la demande.3)
-
-5
-
-271.1
 2
 
 En exécutant la commission rogatoire, le juge doit observer la procédure
@@ -333,9 +342,9 @@ judiciairement.
 
 Irrespect
 
-Art. 183) 1 Le juge punit disciplinairement d'une réprimande, d'une amende de
-300 francs au plus ou de deux jours d'arrêts au plus, quiconque, oralement ou
-par écrit, manque au respect qui lui est dû.
+Art. 183) 1 Le juge punit disciplinairement d'une réprimande ou d'une amende
+de 1 000 francs au plus, quiconque, oralement ou par écrit, manque au
+respect qui lui est dû.50)
 2
 
 La comparution tardive des parties ou de leurs avocats est punie par le juge
@@ -353,6 +362,10 @@ justice
 
 Art. 34 1 Toute personne capable à teneur du droit civil peut agir seule dans
 la poursuite et la défense de ses droits en justice.
+
+6
+
+271.1
 2
 
 Les personnes partiellement privées de l'exercice des droits civils peuvent
@@ -366,10 +379,6 @@ Art. 35 Plusieurs personnes entre lesquelles il existe une communauté de
 droit ou d'obligation relativement à l'objet litigieux ou qui, par un acte commun,
 ont stipulé des droits ou contracté des engagements, peuvent actionner ou
 être actionnées en justice conjointement en qualité de consorts.
-
-6
-
-271.1
 
 b) identité de
 cause
@@ -421,6 +430,10 @@ Art. 39 Un changement de partie est toujours admissible lorsqu'il a lieu
 héréditairement; le procès est alors suspendu jusqu'au moment où les
 héritiers ne peuvent plus répudier la succession.
 
+7
+
+271.1
+
 b) dans les
 autres cas
 
@@ -436,15 +449,10 @@ Art. 41 1 Les parties et leurs avocats s'abstiendront de procéder de mauvaise
 foi, de déguiser sciemment la vérité, de la nier de propos délibéré et de traîner
 à dessein la procédure en longueur. Il leur est pareillement interdit de blesser
 leur adversaire ou des tiers par des allusions déplacées.
-
-7
-
-271.1
 2
 
 Le juge peut infliger une réprimande au contrevenant ou le condamner à une
-amende de 300 francs3) au plus ou à deux jours d'arrêts au plus. En cas de
-récidive, les peines d'amende et d'arrêts peuvent être doublées.
+amende de 1 000 francs au plus.50)
 Injures
 
 Art. 42 1 Les injures proférées dans le cours des débats seront aussitôt
@@ -482,6 +490,11 @@ sont pas en contradiction avec ceux de cette dernière.
 
 Dès le moment de son intervention, l'intervenant reçoit communication de
 toutes les ordonnances du juge se rapportant au procès.
+
+8
+
+271.1
+
 Assimilation à
 l'un des consorts
 
@@ -496,10 +509,6 @@ litige
 Art. 47 Celui qui a l'intention d'exercer un recours contre un tiers ou qui craint
 l'action d'un tiers, en cas de condamnation, peut lui dénoncer le litige en lui en
 indiquant sommairement les causes.
-
-8
-
-271.1
 
 Droit du tiers :
 a) en général
@@ -549,10 +558,13 @@ public, l'autorité ayant qualité pour agir peut, avec l'autorisation du
 Département de la Justice17), se faire représenter par le ministère public.
 2
 
+Les magistrats du ministère public sont tenus d'office de la représenter.
+9
+
+271.1
+
 Intervention
 de l'Etat
-
-Les magistrats du ministère public sont tenus d'office de la représenter.
 
 Art. 52 1 L'Etat peut intervenir par l'organe du ministère public dans tous les
 cas où il le juge à propos dans l'intérêt public.
@@ -561,11 +573,6 @@ cas où il le juge à propos dans l'intérêt public.
 Son intervention lui confère la faculté de faire valoir des moyens d'attaque et
 de défense, et de faire tous actes de procédure. Il peut en outre saisir le juge
 des conclusions particulières qu'il juge utiles.
-
-9
-
-271.1
-
 3
 
 Dès le moment de l'intervention, il sera donné connaissance au ministère
@@ -609,12 +616,18 @@ Si la partie gagnante avait réclamé plus qu'elle n'obtient ou si elle avait
 augmenté les frais par des longueurs inutiles, ou si le jugement au fond est en
 quelque point favorable à l'adversaire, le juge peut, suivant les circonstances,
 compenser les frais en totalité ou en partie.
+
+10
+
+271.1
+
 3
 
 Le juge jouit de cette faculté aussi dans les contestations entre époux, entre
-parents et alliés de la ligne ascendante ou descendante, entre frères et sœurs
-germains, consanguins ou utérins et leurs conjoints, ainsi que dans les
-contestations dérivant du droit de succession ou du droit de famille.
+partenaires enregistrés, entre parents et alliés de la ligne ascendante ou
+descendante, entre frères et sœurs germains, consanguins ou utérins et leurs
+conjoints ou partenaires enregistrés, ainsi que dans les contestations dérivant
+du droit de succession ou du droit de la famille.47)
 b) en cas de rejet
 de l'arrangement
 proposé
@@ -622,10 +635,6 @@ proposé
 Art. 58 Le plaideur qui n'obtient à peu de chose près que ce que lui avait
 offert la partie adverse dans l'intention de terminer à l'amiable le différend
 peut être condamné à tous les dépens.
-
-10
-
-271.1
 
 c) lorsque la
 demande n'est
@@ -670,6 +679,10 @@ La taxe des dépens peut aussi, lorsque la loi n'en dispose pas autrement
 
 Les parties ont le droit de demander la liquidation immédiate des frais.
 
+11
+
+271.1
+
 Etat de frais
 
 Art. 64 Les parties produiront avant le jugement un état détaillé des dépens
@@ -700,9 +713,6 @@ Art. 67 1 Le plaideur qui, par suite de désistement ou de transaction, a des
 frais à réclamer à son adversaire en remettra l'état, avec les pièces
 justificatives, au juge instructeur à fin de taxe. Ce dernier taxera sans débat
 contradictoire et communiquera son ordonnance aux parties.
-11
-
-271.1
 2
 
 Appel
@@ -732,6 +742,11 @@ créanciers ont été désintéressés;
 
 Une demande de sûreté ne peut être formulée dans les contestations
 relatives à des collocations ou à des séquestres.
+
+12
+
+271.1
+
 3
 
 Lorsque le défendeur répond à l'action sans exiger de sûreté, il est censé y
@@ -768,10 +783,6 @@ si c'est indispensable pour déterminer les faits.
 
 La décision du juge n'est pas susceptible d'appel.
 
-12
-
-271.1
-
 Délai pour
 fournir
 
@@ -799,6 +810,11 @@ Art. 76 1 Quiconque ne dispose pas d'assez de ressources pour subvenir aux
 frais d'une procédure ou d'une preuve à futur justifiée, sans se priver du
 nécessaire, lui et sa famille, a droit à l'assistance judiciaire, à condition que
 l'action ne paraisse pas de prime abord dépourvue de chances de succès.
+
+13
+
+271.1
+
 2
 
 L'assistance judiciaire peut être demandée ou accordée uniquement pour
@@ -833,11 +849,6 @@ au plaideur admis à l'assistance judiciaire. La rémunération de l'avocat d'of
 est réglée par le décret sur les honoraires des avocats19). Le travail accompli
 par l'avocat en vue de l'obtention de l'assistance judiciaire est rémunéré selon
 les mêmes dispositions.
-
-13
-
-271.1
-
 Compétence
 
 Art. 77 1 L'octroi de l'assistance judiciaire gratuite et la désignation d'un
@@ -863,6 +874,11 @@ Art. 78 1 La requête d'assistance judiciaire est présentée, verbalement ou pa
 Les autorités fiscales fournissent, sur requête du juge, les renseignements
 nécessaires. Le salarié produit en outre une attestation de salaire établie par
 son employeur.3)
+
+14
+
+271.1
+
 3
 
 La requête d'assistance judiciaire n'arrête pas le cours d'un litige déjà
@@ -895,11 +911,6 @@ Dans les litiges relevant de la compétence du juge civil, la requête est
 présentée en même temps que la requête à fin de citation (art. 293). Le juge
 rend sa décision à l'audience des débats; il peut ordonner au préalable que le
 requérant soit libéré des frais de citation.3)
-
-14
-
-271.1
-
 Recours
 
 Art. 803) 1 Lorsque le fond du litige est appelable, le requérant a la faculté de
@@ -923,6 +934,11 @@ judiciaire
 
 Art. 81 1 L'octroi de l'assistance judiciaire ne change pas le sort des dépens
 tel qu'il est réglé par les articles 57 à 62.
+
+15
+
+271.1
+
 2
 
 Lorsque les frais et dépens de la partie admise à l'assistance judiciaire sont
@@ -949,11 +965,6 @@ de frais de 8'000 francs au moins, le jugement du juge civil peut être frappé
 d'appel conformément aux dispositions régissant la procédure sommaire. Si
 l'Etat intervient comme partie dans cette procédure, il est représenté par le
 Département de la Justice.3)
-
-15
-
-271.1
-
 TITRE VII : Des mandataires ou défenseurs des parties
 Droit d'agir pour
 un tiers en
@@ -978,6 +989,10 @@ l'autorité compétente.
 3
 
 La procuration reste durant le procès à la garde du tribunal.
+
+16
+
+271.1
 
 Procuration
 spéciale
@@ -1014,11 +1029,6 @@ et le signifier à son adversaire.
 
 L'avocat qui veut répudier son mandat doit en aviser le juge et la partie
 adverse.
-
-16
-
-271.1
-
 TITRE VIII : Des règles générales de la procédure
 Devoir du juge
 
@@ -1041,6 +1051,11 @@ raison de la matière.
 
 S'il y a faute grave ou dol, les frais seront mis à la charge des fonctionnaires,
 des parties ou des avocats en faute.
+
+17
+
+271.1
+
 Publicité des
 débats
 
@@ -1078,10 +1093,6 @@ Art. 92 1 Après les plaidoiries et jusqu'à la production du jugement définiti
 de nouveaux moyens d'attaque ou de défense ne seront pris en considération
 que si les parties justifient n'avoir pu les produire plus tôt ou si le juge les
 retient d'office en vertu de l'article 88.
-
-17
-
-271.1
 2
 
 Modification de
@@ -1105,6 +1116,11 @@ renvoyée d'office au juge compétent.
 
 Les demandes et reconventions peuvent être restreintes en tout état de
 cause.
+
+18
+
+271.1
+
 Erreurs d'écriture
 et de calcul
 
@@ -1150,11 +1166,9 @@ Leur contenu
 Art. 99 Toute citation doit contenir :
 1. les noms, le domicile et la désignation exacte des parties;
 2. l'indication de son objet;
-18
-
-271.1
 3. l'indication du lieu et des jour et heure de la comparution;
 4. la date ainsi que la signature de l'autorité dont elle émane.
+
 Le juge les
 décerne d'office
 et autorise les
@@ -1170,6 +1184,10 @@ postale
 Art. 1013) La signification des actes de procédure aux parties se fait par acte
 judiciaire, pli recommandé ou courrier normal; les jugements sont notifiés
 contre récépissé.
+
+19
+
+271.1
 
 Autres formes
 de signification
@@ -1221,10 +1239,6 @@ au mandataire
 Art. 107 Durant le procès, la signification peut être faite à l'avocat occupant,
 si une procuration écrite ne contenant aucune réserve a été produite au juge.
 
-19
-
-271.1
-
 Domicile élu
 
 Art. 1083) 1 Les actes judiciaires peuvent être signifiés au plaideur dans tout
@@ -1235,6 +1249,11 @@ intention au greffe du tribunal.
 
 Lorsque le plaideur est représenté par un avocat désigné d'office, il est
 réputé avoir élu domicile auprès de celui-ci.
+
+20
+
+271.1
+
 Preuve de la
 signification
 
@@ -1298,12 +1317,13 @@ même assignation.
 
 Les frais de la prorogation sont supportés par celle des parties qui en a fait
 la demande, soit par les deux parties si elles l'ont requise toutes deux.
-20
-
-271.1
 3
 
 Toutes prorogations par simple convention des parties sont nulles.
+
+21
+
+271.1
 
 Dimanches et
 jours fériés
@@ -1359,6 +1379,10 @@ Langue
 Art. 120 Devant les instances judiciaires, les parties procéderont en langue
 française. Pour les débats, le juge peut faire appel à un interprète.
 
+22
+
+271.1
+
 Traduction des
 pièces rédigées
 dans une langue
@@ -1367,10 +1391,6 @@ dans une langue
 Art. 121 A la demande du juge, les pièces servant de moyens de preuve
 rédigées dans une langue étrangère devront être traduites. Il peut ordonner
 qu'il soit fait appel à un expert pour cette traduction.
-
-21
-
-271.1
 
 Doubles
 
@@ -1422,6 +1442,11 @@ Art. 127 1 Pour tous les procès susceptibles d'être déférés par voie d'appe
 une juridiction supérieure, on y consignera en outre, sous la surveillance du
 juge, tous les allégués essentiels qui ne se trouvent pas dans les mémoires
 des parties.
+
+23
+
+271.1
+
 2
 
 Les parties ne seront pas admises à dicter au greffier; elles peuvent
@@ -1432,10 +1457,6 @@ e) approbation
 Art. 128 Le débat terminé, le greffier, sur leur demande, présentera le plumitif
 aux intéressés pour approbation, de quoi il sera fait mention avec les
 remarques qu'ils pourraient formuler.
-
-22
-
-271.1
 
 f) force probante
 
@@ -1483,6 +1504,10 @@ parties
 Art. 133 1 Le procès terminé, le greffier restituera aux parties ou aux tiers à
 qui elles appartiennent les pièces produites comme moyen de preuve et s'en
 fera donner reçu au dossier ou par un récépissé qui y sera versé.
+
+24
+
+271.1
 2
 
 Pendant le procès, la remise des pièces n'aura lieu qu'avec l'autorisation du
@@ -1492,12 +1517,8 @@ force exécutoire
 
 Art. 134 La force exécutoire d'un jugement est certifiée par le greffier du juge
 qui a statué.
-
-23
-
-271.1
-
 TITRE XI : De la valeur litigieuse
+
 Indication de la
 valeur litigieuse
 par le
@@ -1549,6 +1570,10 @@ juge civil
 Art. 1383) La valeur de la demande reconventionnelle n'a pas d'effet sur la
 compétence du juge civil.
 
+25
+
+271.1
+
 Valeur à
 considérer pour
 la recevabilité de
@@ -1566,11 +1591,6 @@ matière
 Art. 140 1 Le juge examine au début de l'instance s'il est compétent à raison
 de la matière, d'office ou à la requête des parties; il peut à cet égard prendre
 l'avis d'experts, quand besoin est.
-
-24
-
-271.1
-
 2
 
 Si la compétence à raison de la matière a été reconnue sans conteste par la
@@ -1610,6 +1630,11 @@ b) celles pour lesquelles les parties renoncent à la tentative de conciliation.
 
 La tentative de conciliation n'est plus nécessaire lorsque, malgré l'absence
 de celle-ci, le juge instructeur a ordonné la signification de la demande.
+
+26
+
+271.1
+
 Audience de
 conciliation
 
@@ -1627,9 +1652,6 @@ conciliation, sauf dispense expresse du juge.
 2
 
 Elles produisent les pièces justificatives à l'appui de leurs conclusions.
-25
-
-271.1
 
 Procédure
 
@@ -1671,6 +1693,11 @@ parties ainsi que par le juge. En ce cas, la transaction et l'acquiescement
 
 Si l'une des parties ne sait pas écrire, la signature est remplacée par une
 marque que le juge certifiera.
+
+27
+
+271.1
+
 Ouverture du
 droit.
 Délai pour
@@ -1699,9 +1726,6 @@ Art. 152 Aucune des parties ne peut se prévaloir dans le cours du procès de
 ce qui a été dit ou proposé à une audience de conciliation restée infructueuse.
 Lorsque, sur la proposition de l'une des parties, des offres d'arrangement sont
 insérées au procès-verbal, les dispositions de l'article 58 sont applicables.
-26
-
-271.1
 
 Obligation de
 payer les frais
@@ -1730,6 +1754,10 @@ forme et au fond;
 preuve dont le demandeur veut se servir;
 6. la date ainsi que la signature de la personne qui a rédigé la pièce.
 
+28
+
+271.1
+
 Production
 des titres
 
@@ -1755,10 +1783,6 @@ effet :
 1. d'interrompre la prescription acquisitive et extinctive;
 2. de déterminer le for de la demande reconventionnelle;
 3. de permettre au défendeur de soulever l'exception de litispendance.
-
-27
-
-271.1
 
 Signification au
 défendeur
@@ -1790,6 +1814,10 @@ disparaître ces vices. Le demandeur est libre de satisfaire à cette injonction
 de retirer sa demande ou d'en exiger la signification malgré les vices qu'elle
 renferme.
 
+29
+
+271.1
+
 Litispendance
 rétroactive
 
@@ -1817,11 +1845,6 @@ la défense
 Art. 163 1 Dans tous les autres cas, le juge instructeur, en ordonnant la
 signification de la demande au défendeur, fixe un délai à ce dernier pour
 produire sa défense (art. 97 et 114).
-
-28
-
-271.1
-
 2
 
 La requête à fin de sûreté pour frais de procès interrompt le cours du délai;
@@ -1852,6 +1875,10 @@ défendeur
 Art. 165 Les dispositions de l'article 156 sont applicables par analogie à la
 défense.
 
+30
+
+271.1
+
 Limitation de la
 défense à des
 questions
@@ -1879,10 +1906,6 @@ Reconvention
 Art. 168 La reconvention est une réclamation que le défendeur oppose au
 demandeur. Celle-ci doit être exigible et, à moins qu'il ne s'agisse de
 compensation, être en rapport avec l'objet de la demande.
-
-29
-
-271.1
 
 Disjonction de la
 demande et de
@@ -1915,6 +1938,10 @@ Autres mémoires
 Art. 171 En règle générale, un échange supplémentaire de mémoires ne
 peut avoir lieu.
 
+31
+
+271.1
+
 Action en constat
 
 Art. 172 L'existence ou l'inexistence d'un fait juridique peut faire l'objet d'une
@@ -1942,10 +1969,6 @@ apporter les compléments nécessaires à leurs allégations.
 
 En règle générale, l'instruction préparatoire doit avoir lieu en une seule
 audience.
-
-30
-
-271.1
 3
 
 Si le défendeur n'a pas produit de mémoire pendant le délai, il n'y a pas
@@ -1977,6 +2000,10 @@ débats
 
 Art. 178 Lorsque le juge estime que la cause est suffisamment éclaircie, il
 fixe l'audience des débats.
+
+32
+
+271.1
 
 Citation des
 témoins
@@ -2015,12 +2042,8 @@ dossier
 Art. 183 En règle générale, le dossier doit circuler parmi les membres du
 tribunal avant les débats ou être déposé au greffe.
 Art. 1845)
-
-31
-
-271.1
-
 TITRE IV : Des débats
+
 Ouverture des
 débats
 
@@ -2045,6 +2068,10 @@ préparatoire
 Art. 187 Si une partie a fait défaut à l'audience préparatoire, ou si le
 défendeur n'a pas produit de réponse dans le délai fixé, de nouveaux faits et
 moyens ne seront recevables que dans les conditions prévues à l'article 92.
+
+33
+
+271.1
 
 Débat des
 questions
@@ -2093,9 +2120,6 @@ réclamation
 
 Art. 193 1 Si le tribunal trouve que les conditions de recevabilité sont
 remplies, il entre en matière sur le fond de la réclamation.
-32
-
-271.1
 2
 
 Lorsqu'un échange de mémoires sur le fond n'a pas eu lieu, en raison de la
@@ -2110,6 +2134,11 @@ Art. 194 1 Le tribunal peut décider en tout état de cause qu'une ou plusieurs
 questions du litige seront d'abord débattues et jugées, pourvu qu'elles
 terminent l'instance; il peut prendre cette décision quand bien même le juge
 instructeur n'a pas rendu d'ordonnance aux termes de l'article 180.
+
+34
+
+271.1
+
 2
 
 A titre exceptionnel, le tribunal peut rendre et notifier aux parties, sur une ou
@@ -2155,10 +2184,6 @@ finales
 Art. 198 L'administration des preuves terminée, les parties ont le droit de
 prendre la parole à deux reprises pour plaider leur cause.
 
-33
-
-271.1
-
 Jugement
 
 Art. 199 Là-dessus, le tribunal passe au jugement. Il n'est pas lié par les
@@ -2171,6 +2196,11 @@ Art. 200 1 Le jugement du tribunal porte sur les conclusions prises par les
 parties dans les débats. Le tribunal ne peut adjuger plus que ce qui est
 demandé ni autre chose, à moins d'y être autorisé par des dispositions
 légales particulières.
+
+35
+
+271.1
+
 2
 
 Le tribunal ne peut baser son jugement que sur des faits allégués par les
@@ -2219,12 +2249,8 @@ les débats. Le jugement peut alors être rendu hors la présence des parties et
 être communiqué à celles-ci en expédition. Dans les affaires relevant de la
 compétence du juge civil, seul le dispositif du jugement est communiqué aux
 parties.21)
-
-34
-
-271.1
-
 TITRE V : Du défaut aux débats
+
 Défaut d'une
 partie
 
@@ -2239,6 +2265,10 @@ ayant fait défaut
 Art. 205 Le tribunal doit examiner les faits allégués antérieurement par la
 partie ayant fait défaut et peut ordonner une administration de preuves s'il le
 juge à propos.
+
+36
+
+271.1
 
 Faits allégués
 par la partie
@@ -2293,9 +2323,6 @@ preuves
 
 Art. 211 1 Si des dispositions légales particulières ne s'y opposent, les parties
 peuvent avoir recours à un ou à plusieurs de ces modes de preuve.
-35
-
-271.1
 2
 
 Néanmoins, le juge est toujours libre d'écarter les moyens de preuve que,
@@ -2308,6 +2335,10 @@ par le juge
 Art. 212 Le juge peut ordonner l'administration de preuves que les parties
 n'ont pas invoquées; dans ce cas, il désigne la partie qui en avancera les
 frais.
+
+37
+
+271.1
 
 Aveu
 
@@ -2357,10 +2388,6 @@ preuve
 Art. 219 Les exceptions soulevées contre un moyen de preuve sont vidées
 au moment où la preuve est ordonnée ou quand il en est fait usage.
 
-36
-
-271.1
-
 TITRE VII : De la preuve à futur
 Admissibilité
 
@@ -2369,6 +2396,10 @@ invoqués au cours d'un procès pendant ou en prévision d'un procès à venir.
 Elle ne peut toutefois demander l'interrogatoire des parties que s'il est à
 craindre que l'une de celles-ci ne puisse plus être interrogée elle-même dans
 le cours du procès.
+
+38
+
+271.1
 
 Requête
 
@@ -2423,14 +2454,16 @@ Art. 227 1 La preuve littérale s'administre par la production des titres
 originaux ou de copies vidimées. Le juge et, au cours de l'instruction
 préparatoire, le juge instructeur peuvent ordonner en tout état de cause la
 production des originaux.
-37
-
-271.1
 2
 
 Afin d'empêcher que des intérêts ne soient lésés, il pourra être décidé que le
 président ou une délégation du tribunal prendra connaissance des pièces
 chez le détenteur.
+
+39
+
+271.1
+
 3
 
 S'il s'agit de secrets d'affaires, il peut de même être ordonné que le titre
@@ -2494,7 +2527,8 @@ Art. 234 Les tiers sont tenus de représenter les titres qui se trouvent en leur
 mains. Ils en sont dispensés si le contenu des titres concerne des faits sur
 lesquels ils pourraient refuser de déposer comme témoins aux termes des
 articles 244 et 245.
-38
+
+40
 
 271.1
 
@@ -2556,6 +2590,10 @@ Art. 241 Toute personne appelée à témoigner en justice est tenue de
 répondre pour le mieux et au plus près de sa conscience aux questions qui lui
 sont posées.
 
+41
+
+271.1
+
 Incapacité de
 témoigner
 
@@ -2564,19 +2602,16 @@ Art. 242 Ne peuvent être entendues comme témoins :
 2. les personnes privées de l'usage des facultés mentales ou des sens
 nécessaires à la perception.
 
-39
-
-271.1
-
 Dispense
 a) parenté ou
 alliance
 
-Art. 243 Le conjoint, le fiancé, les parents adoptifs ou l'enfant adoptif, les
-parents et alliés d'une partie en ligne directe ou au deuxième degré de la ligne
-collatérale peuvent refuser de témoigner sur des faits concernant lesquels les
-parties elles-mêmes n'y sont pas tenues (art. 274). Le droit de refuser
-témoignage selon les articles 244 et 245 demeure en outre réservé.
+Art. 24347) Le conjoint, le partenaire enregistré, le fiancé, les parents adoptifs
+ou l'enfant adoptif, les parents et alliés d'une partie en ligne directe ou au
+deuxième degré de la ligne collatérale peuvent refuser de témoigner sur des
+faits concernant lesquels les parties elles-mêmes n'y sont pas tenues (art.
+274). Le droit de refuser témoignage selon les articles 244 et 245 demeure en
+outre réservé.
 
 b) secret
 professionnel
@@ -2613,28 +2648,31 @@ motivée. Le recours a effet suspensif.
 Défaut du témoin
 
 Art. 247 1 Le témoin qui, bien que dûment cité, fait défaut ou se présente trop
-tard sans excuse est passible d'une amende jusqu'à 100 francs.
+tard sans excuse est passible d'une amende jusqu'à 300 francs.50)
 2
 
 Le juge peut en outre décerner un mandat d'amener contre le témoin qui fait
 défaut, ou le condamner aux frais de l'audience si son défaut en nécessite
 une nouvelle. Le témoin est de plus responsable de tout autre dommage
 causé aux parties par son défaut.
+
+42
+
+271.1
+
 Refus de
 témoigner
 
-Art. 248 1 Le témoin qui, sans raison légitime, refuse de déposer, sera traduit
-devant le juge pénal et, s'il persiste dans son refus, condamné par ce dernier
-à des arrêts de un à dix jours.
+Art. 248 1 Le témoin qui, sans raison légitime, refuse de déposer, pourra,
+après une réprimande demeurée vaine, être condamné à une amende de
+1 000 francs au plus. S'il persiste dans son refus, il sera dénoncé au Ministère
+public après avoir été menacé de la peine prévue à l'article 292 du Code
+pénal suisse22).50)
 2
 
 Le témoin récalcitrant est responsable du préjudice qu'éprouvent les parties
 de son fait. Pour déterminer le dommage, on admettra que la déposition aurait
 été en faveur de la partie qui administre la preuve.
-
-40
-
-271.1
 3
 
 Il ne sera pas pris de mesure coercitive à l'égard des personnes âgées de
@@ -2679,6 +2717,10 @@ Art. 253 1 L'audition faite, le juge fixe les indemnités dues aux témoins.
 
 Il est loisible à la Cour civile d'édicter des prescriptions générales
 concernant le montant de ces indemnités.
+43
+
+271.1
+
 Procès-verbal
 des dépositions
 
@@ -2699,10 +2741,6 @@ Art. 256 Si, vu l'éloignement, la comparution d'un témoin devait entraîner de
 grands frais, le juge peut ordonner son audition par voie de commission
 rogatoire. En règle générale, on doit donner aux parties l'occasion de se
 prononcer sur la forme en laquelle les questions seront posées.
-
-41
-
-271.1
 
 Présence des
 parties
@@ -2747,6 +2785,10 @@ tiers
 Art. 261 Toute personne est tenue de permettre l'inspection de choses
 qu'elle détient.
 
+44
+
+271.1
+
 Expertise
 
 Art. 262 Lorsque les connaissances spéciales nécessaires pour apprécier
@@ -2767,11 +2809,6 @@ paternité, de même que dans les autres actions en constat de l'état de famill
 Les parties et les tiers appelés en qualité de témoins sont tenus de se
 soumettre à l'examen ordonné par le juge, à moins qu'ils ne soient en mesure
 d'établir que cet examen pourrait nuire à leur santé.
-
-42
-
-271.1
-
 3
 
 Le juge apprécie librement les conséquences juridiques du refus de se
@@ -2809,6 +2846,10 @@ Récusation
 Art. 266 Le juge ne doit pas nommer comme expert une personne qui
 pourrait être récusée comme juge.
 
+45
+
+271.1
+
 Notification de la
 nomination
 
@@ -2823,8 +2864,10 @@ Art. 268 1 Si leur rapport doit être fait par écrit, le juge leur impartira po
 déposer un délai qu'il pourra prolonger à son gré.
 2
 
-S'ils n'en font pas le dépôt dans le délai fixé, ils seront condamnés par le
-juge à une amende de 25 à 500 francs, à moins d'excuse légitime.
+S'ils n'en font pas le dépôt dans le délai fixé, le juge les condamne à une
+amende de 1 000 francs au plus, sauf excuse valable, et leur fixe en même
+temps un dernier délai; s'ils ne l'observent pas davantage, ils sont traités
+comme des témoins récalcitrants.50)
 Rapport
 complémentaire
 
@@ -2832,10 +2875,6 @@ Art. 269 Si, le rapport une fois déposé, des points essentiels demeurent
 obscurs, le juge peut, d'office ou à la requête des parties, poser aux experts
 des questions complémentaires ou les faire comparaître pour être entendus
 oralement.
-
-43
-
-271.1
 
 Audition des
 experts
@@ -2873,6 +2912,11 @@ procéder
 Art. 275 1 L'interrogatoire des parties a lieu selon les règles prescrites pour
 l'audition des témoins; toutefois, la partie non interrogée n'est pas obligée de
 se retirer.
+
+46
+
+271.1
+
 2
 
 S'il s'agit de secrets d'affaires, la partie non interrogée peut être obligée de
@@ -2902,10 +2946,6 @@ Art. 277 1 Si la partie à interroger est empêchée de comparaître pour des
 causes résidant en sa personne (âge avancé, maladie, trop grand
 éloignement du siège du tribunal, etc.), l'interrogatoire se fera à son domicile
 par le juge instructeur ou par voie de commission rogatoire.
-
-44
-
-271.1
 2
 
 Affirmation
@@ -2935,6 +2975,10 @@ de répondre, le juge pourra admettre pour vrais les faits à son désavantage.
 Force probante
 
 Art. 280 Le juge apprécie librement la force probante des dires des parties.
+
+47
+
+271.1
 
 Affirmation
 
@@ -2970,13 +3014,10 @@ parties
 
 Art. 284 1 Si aucune des deux parties ne comparaît, l'audience n'a pas lieu, à
 moins que la loi n'en dispose autrement.
-45
-
-271.1
 2
 
 Toutefois, si le défaut n'est pas suffisamment justifié, le juge condamne les
-parties ou leurs avocats à une amende jusqu'à 100 francs.
+parties ou leurs avocats à une amende jusqu'à 300 francs.50)
 3
 
 En outre, il peut appeler les parties à se justifier et si, dans le délai de huit
@@ -2997,6 +3038,10 @@ du second délai fixé à cet effet.
 Sous réserve de l'alinéa 3, le défaut entraîné par le non-paiement de
 l'avance des frais judiciaires est considéré comme non-comparution à
 l'audience.
+
+48
+
+271.1
 3
 
 En cas de non-paiement de l'avance requise, la demande ou la demande
@@ -3037,11 +3082,6 @@ motifs à l'appui, dans les dix jours de la réception de la signification offic
 Si la signification a été faite par voie de publication, le relevé pourra être
 demandé dans le délai d'une année à partir de la parution d'icelle dans le
 Journal officiel.
-
-46
-
-271.1
-
 Délai en cas
 d'empêchement
 majeur
@@ -3059,8 +3099,12 @@ défaut
 
 Art. 292 Si la demande est agréée, la partie réparera le défaut sur
 ordonnance du juge, sans quoi le relevé sera tenu pour nul et non avenu.
-TITRE XIII : Dispositions spéciales
 
+49
+
+271.1
+
+TITRE XIII : Dispositions spéciales
 1. Compétence
 du juge civil
 a) introduction
@@ -3105,11 +3149,6 @@ et moyens produits par la partie comparante.
 
 Le juge est cependant libre de tenir compte à son gré des faits et moyens à
 lui communiqués avant l'audience par la partie défaillante.
-
-47
-
-271.1
-
 e) comparution
 personnelle,
 représentation et
@@ -3125,6 +3164,10 @@ Une partie empêchée de comparaître personnellement peut se faire
 représenter par un membre adulte de sa famille ou une personne majeure
 vivant en commun ménage avec elle. Les entreprises peuvent se faire
 représenter par un cadre supérieur dûment autorisé.
+
+50
+
+271.1
 3
 
 En outre, les parties peuvent se faire assister par une personne de leur
@@ -3167,11 +3210,6 @@ En cas de péremption de l'instance faute par une partie d'avoir déposé son
 mémoire dans le délai fixé par le juge, ce dernier règle le sort des dépens.4)
 Art. 2985)
 Art. 2995)
-
-48
-
-271.1
-
 3. Action en
 paternité :
 a) déclaration de
@@ -3181,6 +3219,11 @@ Art. 300 1 Toute femme enceinte non mariée doit, au plus tard le deux cent
 dixième jour de la conception (trente semaines après) déclarer sa grossesse,
 verbalement ou par écrit, au maire ou autre fonctionnaire compétent de la
 commune de son domicile.
+
+51
+
+271.1
+
 2
 
 Le maire ou le fonctionnaire compétent l'interrogera sur l'époque, le lieu et
@@ -3231,7 +3274,7 @@ n'est exigée des parties.
 
 Le juge établit les faits d'office.
 
-49
+52
 
 271.1
 
@@ -3288,15 +3331,16 @@ Art. 305e 1 Le jugement sera notifié aux parties et, en extrait, à l'autorité
 tutélaire ou au curateur s'il y a lieu. Il sera communiqué aux mineurs par
 l'intermédiaire de leur représentant légal. Des motifs succincts sont rédigés
 lorsque le juge statue sur les effets accessoires du divorce.
+
+53
+
+271.1
+
 2
 
 Le juge notifie au bailleur du logement familial et aux institutions de
 prévoyance professionnelle les dispositions du jugement entrées en force qui
 les concernent.
-
-50
-
-271.1
 3
 
 Le jugement comprend, le cas échéant, la reproduction intégrale de la
@@ -3343,7 +3387,7 @@ accessoires du divorce n'est pas possible et qu'elles déclarent confier au juge
 le soin de régler les points restés litigieux, la procédure prévue en cas de
 divorce sur requête commune avec accord partiel est applicable.
 
-51
+54
 
 271.1
 
@@ -3400,7 +3444,7 @@ suisse. Il tentera de les concilier sur les points restés litigieux.
 Si la conciliation aboutit à un accord total, la procédure se poursuit selon les
 articles 305g et suivants.
 
-52
+55
 
 271.1
 
@@ -3413,6 +3457,7 @@ l'article 111, alinéa 2, du Code civil suisse et ordonne, si nécessaire,
 l'échange des mémoires sur les points restés litigieux.
 CHAPITRE IV : Des droits de l'enfant dans
 matrimoniales opposant ses parents
+
 En général
 
 les
@@ -3455,15 +3500,16 @@ en justice
 Art. 305n 1 Lorsque les conditions prévues par la loi sont réunies (art.
 146 CC), le juge ordonne que l'enfant soit représenté par un curateur. Il invite
 l'autorité tutélaire à désigner une personne qualifiée à cet effet.
+
+56
+
+271.1
+
 2
 
 Le juge organise l'intervention du curateur en procédure de manière à
 sauvegarder les droits des parties. Il leur demande l'avance des frais de
 représentation en justice.
-
-53
-
-271.1
 3
 
 Cette mesure ne supprime pas l'audition prévue par l'article 144, alinéa 2, du
@@ -3473,6 +3519,14 @@ Code civil suisse. Le curateur pourra y assister.
 La décision relative à l'institution d'une curatelle est succinctement motivée
 par écrit lorsqu'elle est rendue hors la présence des parties. Elle peut être
 frappée d'appel (art. 364) par les parties et par l'autorité tutélaire.
+TITRE XlVBIS : De la procédure en dissolution du partenariat
+enregistré48)
+
+Art. 305o48) Les dispositions du présent code relatives à la procédure
+matrimoniale, et en particulier celles du titre XlV ci-dessus, s'appliquent par
+analogie à la procédure en dissolution du partenariat enregistré, à l'exception
+notamment des règles sur le délai de réflexion et de celles concernant les
+enfants.
 DEUXIEME SECTION : De la procédure sommaire
 TITRE PREMIER : Dispositions générales
 Objet
@@ -3501,9 +3555,16 @@ demande qui contient :
 les titres se trouvant en mains du requérant;
 3. la date et la signature de la personne qui a rédigé la demande.3)
 
-Litispendance
+57
+
+271.1
 
 2
+
+Litispendance
+
+La litispendance court dès la présentation de la demande. Le juge certifiera
+la date de cette présentation.
 
 Exposé des
 intéressés
@@ -3511,10 +3572,6 @@ intéressés
 Art. 309 1 Si la demande ne paraît pas de prime abord injustifiée ou s'il n'y a
 pas péril en la demeure, le juge donne l'occasion à la partie adverse de se
 prononcer par écrit.3)
-
-La litispendance court dès la présentation de la demande. Le juge certifiera
-la date de cette présentation.
-
 2
 
 Les ordonnances qui n'intéressent pas directement une personne
@@ -3527,13 +3584,11 @@ contradictoire
 
 Art. 310 1 Le juge a la faculté mais non l'obligation d'ordonner un débat
 contradictoire des parties.
-54
-
-271.1
 2
 
 Dans les cas fixés aux articles 169, 170, 172 à 180 et 185 du Code civil
 suisse, la procédure est contradictoire.27)
+
 Décision
 
 Art. 311 Le juge prononce après avoir procédé aux constatations de fait
@@ -3566,6 +3621,10 @@ vacances
 Art. 316 Audience en matière sommaire pourra être tenue même pendant les
 vacances judiciaires.
 
+58
+
+271.1
+
 Exécution
 immédiate
 
@@ -3590,9 +3649,6 @@ d'une poursuite après extinction de la dette (art. 85 LP);
 poursuite préalable (art. 190, 191, 192 et 309 LP);
 9. de déclaration de faillite après poursuite pour effets de change (art. 188
 et 189 LP);
-55
-
-271.1
 10. de liquidation sommaire de faillite (art. 231 LP);
 11. de liquidation, par l'Office des faillites, d'une succession répudiée
 (art. 193 LP) ou de suspension de liquidation (art. 196 LP);
@@ -3600,6 +3656,7 @@ et 189 LP);
 13. de suspension de la liquidation d'une faillite (art. 230 LP);
 14. d'opposition au retour à meilleure fortune (art. 265a LP);29)
 15. de clôture des opérations d'une faillite (art. 268 LP).
+
 Mainlevées
 d'opposition
 a) titres à l'appui
@@ -3615,10 +3672,14 @@ toutes les deux défaut, le juge examine et vide la demande en mainlevée sur
 le vu des titres produits.
 2
 
+En ce cas, la décision sera notifiée aux parties dans les vingt-quatre heures.
+
+59
+
+271.1
+
 Jugement
 exécutoire
-
-En ce cas, la décision sera notifiée aux parties dans les vingt-quatre heures.
 
 Art. 321 En matière de mainlevée d'opposition, valent jugement exécutoire
 aux termes de l'article 80 de la loi fédérale sur la poursuite pour dettes et la
@@ -3646,13 +3707,9 @@ réservée
 
 Art. 322 Au surplus, la procédure est régie par les règles de la législation
 fédérale sur la poursuite pour dettes et la faillite.
-
-56
-
-271.1
-
 TITRE III : Des mesures et ordonnances à prendre ou à rendre en vertu
 du droit civil
+
 Objet
 
 Art. 3233) 1 Les réquisitions à fin de mesures ou d'ordonnances à prendre ou
@@ -3672,8 +3729,12 @@ Dépens
 
 Art. 325 En règle générale, il ne sera pas alloué de dépens aux parties.
 Art. 3265)
-TITRE IV : Des mesures provisoires
 
+60
+
+271.1
+
+TITRE IV : Des mesures provisoires
 Objet
 
 Art. 327 1 Le juge peut ordonner une mesure provisoire, à titre conservatoire,
@@ -3697,11 +3758,6 @@ Juridiction
 
 Art. 328 1 Si l'action principale est pendante, c'est le juge instructeur qui est
 compétent pour connaître de la requête à fin de mesure provisoire.
-
-57
-
-271.1
-
 2
 
 S'il n'y a pas d'action pendante, la requête ressortit au juge civil. Toutefois,
@@ -3724,6 +3780,10 @@ Art. 3293) S'il y a pressant péril en la demeure, le juge peut, dès la
 présentation de la requête et sans entendre la partie adverse, ordonner les
 mesures qu'il estime nécessaires pour sauvegarder les droits du requérant en
 attendant son ordonnance.
+
+61
+
+271.1
 
 Sûreté à fournir
 par le requérant
@@ -3756,11 +3816,6 @@ l'ordonnance de mesure provisoire a été rendue peut, par la voie de la
 procédure ordinaire, actionner l'impétrant en réparation du dommage, lorsque
 la mesure n'était pas justifiée en soi ou qu'elle n'avait pas de cause juridique
 matérielle.
-
-58
-
-271.1
-
 2
 
 Si l'impétrant avait fourni une sûreté, elle ne lui sera rendue qu'une fois la
@@ -3779,6 +3834,10 @@ sommaire.
 2
 
 La partie défaillante ne peut se faire relever des suites du défaut.
+
+62
+
+271.1
 
 TROISIEME SECTION : Des voies de recours
 TITRE PREMIER : De l'appel
@@ -3800,11 +3859,6 @@ ou que la contestation devient sans objet.
 
 Les erreurs de calcul et d'écriture ou d'autres erreurs manifestes que le
 jugement pourrait contenir seront corrigées d'office.
-
-59
-
-271.1
-
 Recevabilité :
 a) en procédure
 ordinaire
@@ -3836,6 +3890,11 @@ selon la procédure sommaire, sont susceptibles d'appel les cas spécifiés sous
 article 318, chiffres 1 à 4, 6, 8 et 11. Toutefois, les cas énoncés sous chiffres
 1 à 3 sont susceptibles d'appel seulement quand la valeur litigieuse est de
 8 000 francs au moins.3)
+
+63
+
+271.1
+
 2
 
 Les ordonnances et mesures rendues non contradictoirement, sur simple
@@ -3858,12 +3917,8 @@ ordonnances aux termes de l'article 329.3)
 4
 
 L'appel est recevable contre les décisions rendues sur la base des articles
-169 et 185 du Code civil suisse.34)
-
-60
-
-271.1
-
+169, 185 du Code civil suisse et 14 de la loi fédérale sur le partenariat
+enregistré entre personnes du même sexe (LPart)49).34)47)
 5
 
 Dans le cadre du droit de réponse selon les articles 28g à 28l du Code civil
@@ -3899,6 +3954,10 @@ Les parties peuvent alléguer des faits nouveaux.
 
 L'appel n'empêche pas le séquestre de produire ses effets.
 
+64
+
+271.1
+
 Déclaration
 Art. 3473) 1 L'appel est interjeté par écrit devant le juge civil. La réception de
 d'appel; mode de
@@ -3932,10 +3991,6 @@ Art. 3483) 1 Un délai de 14 jours est imparti à l'intimé pour répondre par �
 L'intimé peut en outre se joindre à l'appel dans le mémoire de réponse.
 L'article 347, alinéa 2, et alinéa 4, seconde phrase, est applicable à l'appel
 incident.
-
-61
-
-271.1
 3
 
 Le juge impartit un délai de 14 jours à la partie adverse pour répondre à
@@ -3955,13 +4010,17 @@ parties, l'appel doit être interjeté et motivé dans un délai de 14 jours dè
 communication.
 2
 
-L'appel incident n'est pas recevable.
-
 Envoi du dossier
+
+L'appel incident n'est pas recevable.
 
 Art. 3493) Aussitôt l'échange d'écritures terminé, le juge envoie le dossier à la
 Cour civile. Il en fait de même lorsque l'appelant n'a pas motivé son appel à
 l'échéance du délai prévu à l'article 347, alinéa 4.
+
+65
+
+271.1
 
 Appel tardif
 
@@ -3999,10 +4058,6 @@ Débat
 Art. 354 1 L'affaire se traite oralement devant la Cour. Chaque partie a la
 faculté de prendre deux fois la parole pour plaider sa cause, la durée de la
 plaidoirie pouvant être restreinte par le président selon les circonstances.
-
-62
-
-271.1
 2
 
 Les parties peuvent préjudiciellement conclure à l'irrecevabilité de l'appel
@@ -4027,6 +4082,11 @@ juge instructeur ou encore par voie de commission rogatoire.
 
 Une fois faite l'administration de preuves, la Cour décide librement si les
 parties seront admises à de nouvelles plaidoiries.
+
+66
+
+271.1
+
 Nouvelle
 inspection ou
 expertise
@@ -4069,11 +4129,6 @@ instance qui sont annulées.
 
 Les motifs juridiques de l'arrêt de la Cour obligent la juridiction de première
 instance.
-
-63
-
-271.1
-
 Défaut des deux
 parties ou de
 l'appelant
@@ -4091,10 +4146,14 @@ prendra cependant en considération les moyens de l'intimé qui ressortent des
 pièces.
 2
 
+En pareil cas, il ne peut y avoir de relevé du défaut.
+
+67
+
+271.1
+
 Débat
 contradictoire
-
-En pareil cas, il ne peut y avoir de relevé du défaut.
 
 Art. 363 1 En matière sommaire, il n'y a pas de débat contradictoire devant la
 Cour civile.3)
@@ -4117,6 +4176,10 @@ et 172, al. 3, CC
 Art. 3643) 1 Les ordonnances rendues selon les articles 137, 146 et 172,
 alinéa 3, du Code civil suisse sont susceptibles d'appel lorsque la valeur
 litigieuse s'élève à 8'000 francs au moins ou n'est pas estimable.
+2
+
+L'appel n'a pas d'effet suspensif aussi longtemps que le président de la Cour
+civile ne l'ordonne pas.
 
 Appel en matière
 de faillite et de
@@ -4139,15 +4202,6 @@ transmet, dans les 48 heures, son rapport et le dossier à la juridiction
 supérieure qui statue sans débat contradictoire. Celle-ci a la faculté
 d'ordonner les informations qui lui paraissent utiles à la solution de l'affaire.
 
-2
-
-L'appel n'a pas d'effet suspensif aussi longtemps que le président de la Cour
-civile ne l'ordonne pas.
-
-64
-
-271.1
-
 3. Mesures
 conservatoires
 
@@ -4162,6 +4216,10 @@ Causes de nullité
 Art. 368 Un jugement peut être attaqué en nullité :
 1. si le tribunal n'était pas dûment formé ou si un juge a pris part au jugement
 au mépris de l'article 9 du présent Code;
+
+68
+
+271.1
 2. si la partie qui se pourvoit n'avait pas été légalement assignée pour
 l'audience du jugement et n'y a d'ailleurs pas comparu;
 3. si elle n'a pas été admise à faire valoir tous ses moyens en conformité de
@@ -4173,29 +4231,25 @@ légales particulières;
 6. si l'objet du jugement n'était point de nature à être soumis à la décision
 des tribunaux; le cas échéant, il sera procédé conformément à l'article
 premier, alinéa 3.
-
 Incompétence à
 raison de la matière et violation
 évidente du droit
 
-Art. 369 Les jugements rendus en dernier ressort par le juge civil peuvent
-être attaqués en nullité aussi dans les cas suivants37) :
-
 Forme du
 pourvoi
 
-Art. 370 1 Le pourvoi en nullité sera présenté à la Cour civile par écrit et dans
-les trente jours de la signification du jugement, sous peine de forclusion; il
-contiendra les motifs et les conclusions et indiquera les moyens de preuve;
-les titres invoqués y seront joints.
-
+Art. 369 Les jugements rendus en dernier ressort par le juge civil peuvent
+être attaqués en nullité aussi dans les cas suivants37) :
 1. quand l'autorité qui a jugé était incompétente à raison de la matière et que
 le demandeur en nullité a relevé ce vice dans le procès;
 2. quand le jugement viole le droit d'une façon évidente, c'est-à-dire est en
 contradiction avec des dispositions formelles du droit civil ou des lois de
 procédure ou est fondé sur une appréciation manifestement inexacte des
 pièces ou des preuves.
-
+Art. 370 1 Le pourvoi en nullité sera présenté à la Cour civile par écrit et dans
+les trente jours de la signification du jugement, sous peine de forclusion; il
+contiendra les motifs et les conclusions et indiquera les moyens de preuve;
+les titres invoqués y seront joints.
 2
 
 A la réquisition du demandeur en nullité, le président de la Cour décide s'il
@@ -4205,10 +4259,6 @@ sera sursis ou non à l'exécution du jugement attaqué.
 Le pourvoi en nullité dont la cause est celle qui est énoncée sous chiffre 6
 de l'article 368 peut être formé jusqu'au moment de l'exécution; il appartient
 aussi au ministère public dans l'intérêt public.
-65
-
-271.1
-
 Réponse au
 pourvoi
 
@@ -4223,6 +4273,10 @@ décision
 Art. 372 Passé le délai fixé pour répondre, la Cour, si elle le trouve
 nécessaire, fait procéder d'office à l'administration des preuves. Elle statue
 ensuite sans débat contradictoire.
+
+69
+
+271.1
 
 Déclaration
 de nullité
@@ -4265,10 +4319,6 @@ nouveaux sont parvenus à la connaissance du requérant;
 requérant, sur la décision dont il s'agit; cette circonstance doit être établie
 par un jugement pénal, à moins que des motifs autres que la faute de
 preuves n'empêchent d'introduire ou de mener à chef l'action pénale;
-
-66
-
-271.1
 4. quand la Cour européenne des droits de l'homme ou le Comité des
 Ministres du Conseil de l'Europe a admis le bien-fondé d'une requête
 individuelle pour violation de la Convention de sauvegarde des droits de
@@ -4277,6 +4327,11 @@ protocoles et que réparation ne peut être obtenue que par le voie de la
 revision;39)
 5. pour révoquer la convention sur les effets patrimoniaux du divorce en
 raison de vices du consentement (art. 148, al. 2, CC).40)
+
+70
+
+271.1
+
 Délai
 
 Art. 378 La demande en revision sera formée devant le juge qui a vidé le
@@ -4322,25 +4377,24 @@ Jugement
 Art. 382 Lorsque le juge est d'avis que la demande en revision doit être
 admise, il annule l'ancien jugement et en rend un nouveau; il statue en même
 temps sur le remboursement des montants alloués et des frais.
-
-67
-
-271.1
-
 QUATRIEME SECTION : De la prise à partie
+
 Causes
 
 Art. 383 Il y a lieu à prise à partie :
 1. quand une autorité ou un fonctionnaire de l'ordre judiciaire refuse ou tarde
 indûment d'accomplir un acte que la loi ordonne;
 2. quand le juge suspend indûment un procès (art. 95);
+
+71
+
+271.1
 3. quand une autorité ou un fonctionnaire de l'ordre judiciaire abuse du
 pouvoir de sa charge pour accomplir un acte que la loi ne lui donne pas le
 droit de faire;
 4. quand une autorité ou un fonctionnaire de l'ordre judiciaire, en exerçant
 ses fonctions, use de procédés inconvenants envers les parties ou des
 tiers.
-
 Délai
 
 Art. 384 La prise à partie sera formée par écrit devant la Cour civile, dans les
@@ -4384,15 +4438,17 @@ Art. 388 1 Dans le cas où le plaignant obtient gain de cause, les frais sont mi
 à la charge du tribunal ou fonctionnaire pris à partie, s'il s'est rendu coupable
 de dol ou de négligence grave, sinon à celle de l'Etat ou de la partie qui a
 provoqué l'acte incriminé.
-
-68
-
-271.1
 2
 
 Si le plaignant succombe, les frais sont mis à sa charge ou, en cas de
 circonstances particulières, à celle de l'Etat.
+
+72
+
+271.1
+
 CINQUIEME SECTION : Arbitrage
+
 Droit applicable
 
 Art. 389 1 Les dispositions du concordat du 27 mars 1969 sur l'arbitrage41)
@@ -4438,7 +4494,8 @@ somme d'argent ou à fournir sûreté, l'exécution en aura lieu selon les règl
 de la loi fédérale sur la poursuite pour dettes et la faillite. Dans ce cas, la
 poursuite peut être commencée et continuée immédiatement après que le
 jugement est passé en force de chose jugée.
-69
+
+73
 
 271.1
 
@@ -4468,14 +4525,6 @@ concordataires
 
 2
 
-Jugements des
-tribunaux
-étrangers
-
-Art. 394 1 S'il s'agit du jugement d'un tribunal étranger, la Cour civile, sauf les
-dispositions spéciales des traités, prononce sur l'exequatur après avoir
-entendu la partie contre qui l'exécution est requise.
-
 Les jugements rendus dans les cantons non concordataires sont exécutés
 dans la République et Canton du Jura en vertu de l'exequatur que la Cour
 civile délivre sur le vu d'une expédition du jugement certifié exécutoire, si les
@@ -4484,6 +4533,13 @@ La Cour appelle préalablement la partie visée à faire valoir ses moyens contr
 l'exécution. Si la Cour civile accorde l'exequatur, le jugement est exécuté
 comme un jugement des tribunaux jurassiens.
 
+Jugements des
+tribunaux
+étrangers
+
+Art. 394 1 S'il s'agit du jugement d'un tribunal étranger, la Cour civile, sauf les
+dispositions spéciales des traités, prononce sur l'exequatur après avoir
+entendu la partie contre qui l'exécution est requise.
 2
 
 Elle accorde l'exequatur :
@@ -4508,7 +4564,7 @@ Juge compétent
 
 Art. 3953) 1 Le juge civil est compétent en matière d'exécution de jugement.
 
-70
+74
 
 271.1
 
@@ -4525,10 +4581,10 @@ faire quelque
 chose
 
 Art. 396 1 Toute infraction à un jugement prononçant interdiction de faire
-quelque chose sera punie, sur plainte de la partie adverse, d'une amende de
-5 000 francs au maximum, pouvant être cumulée avec des arrêts ou, dans les
-cas graves, avec un emprisonnement pour une année au plus. Le jugement
-portera menace expresse de la peine éventuelle.
+quelque chose sera punie, sur plainte de la partie adverse, de l'amende. Dans
+les cas graves, l'amende sera assortie d'une peine privative de liberté d'une
+année au plus ou d'une peine pécuniaire. Le jugement portera menace
+expresse de la peine éventuelle.50)
 2
 
 En statuant au pénal, le juge arrêtera en même temps le montant de
@@ -4568,7 +4624,7 @@ reddition.
 Si c'est possible, le juge pourra faire dresser le compte par un tiers, avec ou
 sans réserve des dommages-intérêts.
 
-71
+75
 
 271.1
 
@@ -4634,17 +4690,18 @@ Art. 405 1 L'opposition ne suspend pas l'exécution du jugement.
 Le juge peut cependant ordonner la suspension quand il appert des titres
 produits que l'opposition est légalement justifiée et que l'opposant fournit
 convenable sûreté pour le dommage que viendrait à subir la partie adverse.
+
+76
+
+271.1
+
 Rejet de
 l'opposition
 
 Art. 406 Si l'opposition est rejetée, son auteur sera condamné à verser des
 dommages-intérêts à la partie adverse.
-
-72
-
-271.1
-
 DISPOSITIONS TRANSITOIRES ET FINALES
+
 Dévolution
 judiciaire
 
@@ -4663,43 +4720,54 @@ AU NOM DE L'ASSEMBLEE CONSTITUANTE
 DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
+Dispositions transitoires de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse
+1
+
+Dans un délai de douze mois à compter de l’entrée en vigueur de la modification du
+Code pénal suisse du 13 décembre 2002, le juge qui a rendu le jugement entré en
+force examine les mesures d'internement ordonnées sous le régime de l'ancien droit
+(VI, ch. 2, al. 2, des dispositions transitoires de la modification du Code pénal
+suisse).
+
+2
+
+Dès l’entrée en vigueur de la modification du Code pénal suisse du 13 décembre
+2002, seule l’amende peut encore être prononcée pour les infractions du droit
+cantonal (art. 335, al. 1, CP) prévoyant la sanction des arrêts, des arrêts ou de
+l’amende ou des arrêts et de l’amende.
+
+77
+
+271.1
 
 1)
 
-er
-
-Nouvelle teneur du titre selon le ch. I de la loi du 27 octobre 1983, en vigueur depuis le 1
+Nouvelle teneur du titre selon le ch. I de la loi du 27 octobre 1983, en vigueur depuis le 1er
 février 1984
 2)
 RSJU 101
 3)
 Nouvelle teneur selon le ch. VIII de la loi du 13 septembre 2000 modifiant les actes
-er
-législatifs liés à la réforme de la justice, en vigueur depuis le 1 janvier 2001
+législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
 4)
 Introduit par le ch. VIII de la loi du 13 septembre 2000 modifiant les actes législatifs liés à
-er
-la réforme de la justice, en vigueur depuis le 1 janvier 2001
+la réforme de la justice, en vigueur depuis le 1er janvier 2001
 5)
 Abrogé(s) par le ch. VIII de la loi du 13 septembre 2000 modifiant les actes législatifs liés à
-er
-la réforme de la justice, en vigueur depuis le 1 janvier 2001
+la réforme de la justice, en vigueur depuis le 1er janvier 2001
 6)
 Nouvelle teneur selon l'art. 45 de la loi du 30 juin 1983 instituant le Conseil de
-er
-prud'hommes, en vigueur depuis le 1 janvier 1984 (RSJU 182.34)
+prud'hommes, en vigueur depuis le 1er janvier 1984 (RSJU 182.34)
 7)
 Nouvelle teneur selon le ch. II de la loi du 4 décembre 1986 modifiant la loi instituant le
-er
-Conseil de prud'hommes, en vigueur depuis le 1 mars 1987
+Conseil de prud'hommes, en vigueur depuis le 1er mars 1987
 8)
 Introduit par le ch. II, alinéa 2, de la loi du 4 décembre 1986 modifiant la loi instituant le
-er
-Tribunal des baux à loyer et à ferme, en vigueur depuis le 1 mars 1987
+Tribunal des baux à loyer et à ferme, en vigueur depuis le 1er mars 1987
 9)
 Deuxième phrase introduite par la section 1 de la loi du 20 septembre 1995, en vigueur
-er
-depuis le 1 janvier 1996
+depuis le 1er janvier 1996
 10)
 RS 210
 11)
@@ -4707,134 +4775,103 @@ RS 251
 12)
 RS 732.44
 13)
-er
-Introduit par le ch. I de la loi du 15 décembre 1983, en vigueur depuis le 1 mars 1984
+Introduit par le ch. I de la loi du 15 décembre 1983, en vigueur depuis le 1er mars 1984
 14)
 Introduit par l'art. 31 de la loi du 11 décembre 1996 portant introduction de la loi fédérale
-er
-sur la poursuite pour dettes et la faillite (LiLP), en vigueur depuis le 1 janvier 1997 (RSJU
+sur la poursuite pour dettes et la faillite (LiLP), en vigueur depuis le 1er janvier 1997 (RSJU
 281.1); nouvelle teneur selon le ch. VIII de la loi du 13 septembre 2000 modifiant les actes
-er
-législatifs liés à la réforme de la justice, en vigueur depuis le 1 janvier 2001
-
-73
-
-271.1
+législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
 15)
-
 RSJU 181.1
+16)
 Nouvelle teneur selon le ch. I de la loi du 24 avril 1980, en vigueur depuis le 10 juillet 1980
 17)
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
 172.111). Il a été tenu compte de cette modification dans tout le présent Code
 18)
-er
-Abrogés par le ch. II de l'ordonnance du 14 décembre 1999, en vigueur du 1 janvier 2000
+Abrogés par le ch. II de l'ordonnance du 14 décembre 1999, en vigueur du 1er janvier 2000
 au 31 décembre 2000 et par le ch. II de la loi du 6 décembre 2000 portant introduction à la
 modification du Code civil suisse du 26 juin 1998 (nouveau droit du divorce), en vigueur
-er
-depuis le 1 janvier 2001
+depuis le 1er janvier 2001
 19)
 RSJU 188.61
 20)
-er
-Nouvelle teneur selon l'art. 31 LiLP du 11 décembre 1996, en vigueur depuis le 1 janvier
+Nouvelle teneur selon l'art. 31 LiLP du 11 décembre 1996, en vigueur depuis le 1er janvier
 1997(RSJU 281.1)
 21)
 Troisième phrase introduite par le ch. VIII de la loi du 13 septembre 2000 modifiant les
-er
-actes législatifs liés à la réforme de la justice, en vigueur depuis le 1 janvier 2001
+actes législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
 22)
 RS 311.0
 23)
 RSJU 642.1
 24)
-er
-Nouvelle teneur selon la section 1 de la loi du 20 septembre 1995, en vigueur depuis le 1
+Nouvelle teneur selon la section 1 de la loi du 20 septembre 1995, en vigueur depuis le 1er
 janvier 1996
 25)
 Abrogé par l'art. 45 de la loi du 30 juin 1983 instituant le Conseil de prud'hommes, en
-er
-vigueur depuis le 1 janvier 1984 (RSJU 182.34)
+vigueur depuis le 1er janvier 1984 (RSJU 182.34)
 26)
 Titre XIV (art. 305a à 305n) introduit par le ch. II de l'ordonnance du 14 décembre 1999, en
-er
-vigueur du 1 janvier 2000 au 31 décembre 2000 et par le ch. II de la loi du 6 décembre
+vigueur du 1er janvier 2000 au 31 décembre 2000 et par le ch. II de la loi du 6 décembre
 2000 portant introduction à la modification du Code civil suisse du 26 juin 1998 (nouveau
-er
-droit du divorce), en vigueur depuis le 1 janvier 2001
+droit du divorce), en vigueur depuis le 1er janvier 2001
 27)
 Introduit par le ch. II de la loi du 18 décembre 1987 portant application de la loi fédérale du
-er
-5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1 janvier 1988
+5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1er janvier 1988
 28)
 Abrogé par l'art. 43, al. 1, de la loi du 30 juin 1983 instituant le Tribunal des baux à loyer et
-er
-à ferme, en vigueur depuis le 1 janvier 1984 (RSJU 182.35); introduit par l'art. 31 LiLP du
-er
-11 décembre 1996, en vigueur depuis le 1 janvier 1997 (RSJU 281.1)
+à ferme, en vigueur depuis le 1er janvier 1984 (RSJU 182.35); introduit par l'art. 31 LiLP du
+11 décembre 1996, en vigueur depuis le 1er janvier 1997 (RSJU 281.1)
+
+78
+
+271.1
 29)
-er
-Introduit par l'art. 31 LiLP du 11 décembre 1996, en vigueur depuis le 1 janvier 1997
+
+Introduit par l'art. 31 LiLP du 11 décembre 1996, en vigueur depuis le 1er janvier 1997
 (RSJU 281.1); l'ancien chiffre 14 est devenu le chiffre 15
 30)
 RSJU 289.1
 31)
 Abrogés par l'art. 43, al. 1, de la loi du 30 juin 1983 instituant le Tribunal des baux à loyer
-er
-et à ferme, en vigueur depuis le 1 janvier 1984 (RSJU 182.35)
+et à ferme, en vigueur depuis le 1er janvier 1984 (RSJU 182.35)
 32)
-er
-Introduit par le ch. I de la loi du 24 octobre 1985, en vigueur depuis le 1 janvier 1986
+Introduit par le ch. I de la loi du 24 octobre 1985, en vigueur depuis le 1er janvier 1986
 33)
 RS 951.31; actuellement loi fédérale du 18 mars 1994
 34)
 Abrogé par l'art. 43, al. 1, de la loi du 30 juin 1983 instituant le Tribunal des baux à loyer et
-er
-à ferme, en vigueur depuis le 1 janvier 1984 (RSJU 182.35). Introduit par le ch. II de la loi
+à ferme, en vigueur depuis le 1er janvier 1984 (RSJU 182.35). Introduit par le ch. II de la loi
 du 18 décembre 1987 portant application de la loi fédérale du 5 octobre 1984 modifiant le
-er
-Code civil suisse, en vigueur depuis le 1 janvier 1988
+Code civil suisse, en vigueur depuis le 1er janvier 1988
 35)
-er
-Introduit par le ch. I de la loi du 24 octobre 1985, en vigueur depuis le 1 janvier 1986;
+Introduit par le ch. I de la loi du 24 octobre 1985, en vigueur depuis le 1er janvier 1986;
 nouvelle teneur selon le ch. VIII de la loi du 13 septembre 2000 modifiant les actes
-er
-législatifs liés à la réforme de la justice, en vigueur depuis le 1 janvier 2001
+législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
 36)
-er
-Introduit par l'art. 31 LiLP du 11 décembre 1996, en vigueur depuis le 1 janvier 1997
+Introduit par l'art. 31 LiLP du 11 décembre 1996, en vigueur depuis le 1er janvier 1997
 (RSJU 281.1)
 37)
 Nouvelle teneur de la phrase introductive selon le ch. VIII de la loi du 13 septembre 2000
-er
-modifiant les actes législatifs liés à la réforme de la justice, en vigueur depuis le 1 janvier
+modifiant les actes législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier
 2001
 38)
 RS 0.101
 39)
-er
-Introduit par la section 1 de la loi du 20 septembre 1995, en vigueur depuis le 1 janvier
+Introduit par la section 1 de la loi du 20 septembre 1995, en vigueur depuis le 1er janvier
 1996
 40)
 Introduit par le ch. II de l'ordonnance du 14 décembre 1999 portant introduction à la
 modification du Code civil suisse du 26 juin 1998 (nouveau droit du divorce) en vigueur du
-er
-1 janvier 2000 au 31 décembre 2000; nouvelle teneur selon le ch. VIII de la loi du 13
+1er janvier 2000 au 31 décembre 2000; nouvelle teneur selon le ch. VIII de la loi du 13
 septembre 2000 modifiant les actes législatifs liés à la réforme de la justice, en vigueur
-er
-depuis le 1 janvier 2001
-16)
-
-74
-
-271.1
+depuis le 1er janvier 2001
 41)
-
 RS 279; RSJU 279.2
-er
-Nouvelle teneur selon le ch. I de la loi du 27 octobre 1983, en vigueur depuis le 1 janvier
+42)
+Nouvelle teneur selon le ch. I de la loi du 27 octobre 1983, en vigueur depuis le 1er janvier
 1984
 43)
 RS 276; RSJU 279.4
@@ -4844,9 +4881,21 @@ RS 211.432.1
 RSJU 187.1
 46) er
 1 janvier 1979
-42)
+47)
+Nouvelle teneur selon le ch. XX de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(RSJU 211.2), en vigueur depuis le 1er janvier 2007
+48)
+Introduit par le ch. XX de l'annexe à la loi du 22 novembre 2006 portant application de la
+loi fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU 211.2), en
+vigueur depuis le 1er janvier 2007
+49)
+RS 211.231
+50)
+Nouvelle teneur selon le ch. X de la loi du 22 novembre 2006 modifiant les actes législatifs
+liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 
-75
+79
 
 271.1
 Index alphabétique
@@ -4887,7 +4936,7 @@ APPEL 341 ss
 al, 3 CC 364 (305n)
 - en matière de faillite et de concordat 365, 366, 367
 
-76
+80
 
 271.1
 APPELE EN CAUSE 48, 49
@@ -4917,7 +4966,7 @@ CHOSE JUGEE 150, 190, 317, 342
 - rétroactivité 342
 CITATION 99 ss, 110 ss, 122, 179, 249, 312
 
-77
+81
 
 271.1
 CODE CIVIL SUISSE
@@ -4962,7 +5011,7 @@ COMPETENCE
 - en matière d'exécution des jugements 395
 - en dernier ressort du juge civil 2, 293 ss
 
-78
+82
 
 271.1
 - examen de la compétence 351
@@ -5000,7 +5049,7 @@ CONSORTS
 CONSTAT (ACTION EN -) 172
 CONSTATATION DU DEFAUT 286
 
-79
+83
 
 271.1
 
@@ -5044,7 +5093,7 @@ DEBATS (audience des) 185 ss
 - renonciation aux débats 203
 - défaut aux débats 204 ss
 
-80
+84
 
 271.1
 - prorogation des débats 208
@@ -5083,7 +5132,7 @@ DEPENS 57 ss, 201, 297, 325
 - paiement des dépens en cas d'assistance judiciaire 81
 DEPORT 11
 
-81
+85
 
 271.1
 
@@ -5119,7 +5168,7 @@ DROIT
 - de réponse 340a, 344
 DROITS ECHUS 327
 
-82
+86
 
 271.1
 
@@ -5153,7 +5202,7 @@ FORCE
 - de chose jugée 317, 331, 342
 - exécutoire 134, 317, 390
 
-83
+87
 
 271.1
 FORME DES ACTES ET DEBATS JUDICIAIRES 120 ss
@@ -5189,7 +5238,7 @@ INTERVENANT
 - intervenant-consort 46
 - exceptions de l'intervenant 50
 
-84
+88
 
 271.1
 - condamnation aux frais 61
@@ -5229,7 +5278,7 @@ JUGEMENT 9, 199 ss, 359
 JUGEMENT EXECUTOIRE 321
 JURIDICTION CANTONALE UNIQUE 5
 
-85
+89
 
 271.1
 
@@ -5267,7 +5316,7 @@ MODIFICATION
 - de la demande 93
 - des mesures provisoires 332
 
-86
+90
 
 271.1
 MOYENS
@@ -5303,7 +5352,7 @@ PERSONNEL JUDICIAIRE 8 ss
 PLAIDOIRIES 186, 198, 354, 356
 PLUMITIF 124 ss
 
-87
+91
 
 271.1
 POSTE
@@ -5340,7 +5389,7 @@ PROROGATION
 - des débats 208
 PUBLICATION 110, 111, 112
 
-88
+92
 
 271.1
 PUBLICITE DES DEBATS 90
@@ -5373,7 +5422,7 @@ REVOCATION
 SAISINE DU JUGE EN PROCEDURE DE DIVORCE 305f et 305j
 SAMEDI 119
 
-89
+93
 
 271.1
 
@@ -5413,7 +5462,7 @@ TITRE
 - sous seing privé 230
 - contestation d'un titre 228, 240
 
-90
+94
 
 271.1
 - faux dans les titres 240
@@ -5449,7 +5498,7 @@ VICES DE LA DEMANDE 160, 166, 167
 VIOLATION
 - évidente du droit 369
 
-91
+95
 
 271.1
 - des règles de la procédure 369
@@ -5458,7 +5507,7 @@ VOIES DE RECOURS 315, 341 ss
 - pourvoi en nullité 368 ss
 - demande en revision 376 ss
 
-92
+96
 
 271.1
 Table des matières
@@ -5468,12 +5517,12 @@ TITRE PREMIER : Des tribunaux
 Matière de la procédure civile ....................................................................... 1
 Compétence à raison de la matière :
 a) du juge civil ............................................................................................... 2
-c) du Conseil de prud'hommes...................................................................... 4
-d) du Tribunal des baux à loyer et à ferme.................................................. 4a
-Conflits de compétence............................................................................... 4b
+c) du Conseil de prud'hommes ..................................................................... 4
+d) du Tribunal des baux à loyer et à ferme ................................................. 4a
+Conflits de compétence .............................................................................. 4b
 e) de la Cour civile ........................................................................................ 5
 f) de la Cour des poursuites et faillites ........................................................ 5a
-Autres compétences des tribunaux civils ordinaires...................................... 6
+Autres compétences des tribunaux civils ordinaires ..................................... 6
 g) du juge instructeur .................................................................................... 7
 Personnel judiciaire
 a) juges et greffiers ....................................................................................... 8
@@ -5481,146 +5530,146 @@ b) service des audiences .......................................................
 Incapacité des fonctionnaires de l'ordre judiciaire......................................... 9
 Récusation de ces fonctionnaires ............................................................... 10
 Déport ......................................................................................................... 11
-Procédure de récusation ............................................................................. 12
+Procédure de récusation............................................................................. 12
 Jugement de la demande de récusation ..................................................... 13
 Concours réciproque................................................................................... 15
-Commissions rogatoires de tribunaux étrangers ......................................... 16
+Commissions rogatoires de tribunaux étrangers......................................... 16
 Obligation de produire................................................................................. 17
-Irrespect ...................................................................................................... 18
+Irrespect...................................................................................................... 18
 TITRE II : Du for
-For............................................................................................................... 19
+For .............................................................................................................. 19
 TITRE III : Des parties
-Droit d'ester en justice................................................................................. 34
+Droit d'ester en justice ................................................................................ 34
 Consorts :
 a) communauté de droit .............................................................................. 35
 b) identité de cause..................................................................................... 36
 Disjonction des actions ............................................................................... 37
 Droits et obligations des consorts ............................................................... 38
 Mutation de parties :
-a) par succession ........................................................................................ 39
-b) dans les autres cas ................................................................................. 40
+a) par succession........................................................................................ 39
+b) dans les autres cas................................................................................. 40
 Devoirs des parties ..................................................................................... 41
 Injures ......................................................................................................... 42
-93
+97
 
 271.1
 Article
 TITRE IV : De l'intervention et de la dénonciation de litige
 Intervention ................................................................................................. 43
-Déclaration .................................................................................................. 44
-Droits de l'intervenant.................................................................................. 45
+Déclaration.................................................................................................. 44
+Droits de l'intervenant ................................................................................. 45
 Assimilation à l'un des consorts .................................................................. 46
 Dénonciation de litige.................................................................................. 47
 Droit du tiers :
-a) en général ............................................................................................... 48
-b) lorsque le dénonçant veut acquiescer ou compromettre......................... 49
-Exceptions de l'intervenant contre la partie principale................................. 50
+a) en général............................................................................................... 48
+b) lorsque le dénonçant veut acquiescer ou compromettre ........................ 49
+Exceptions de l'intervenant contre la partie principale ................................ 50
 TITRE V : De la défense des intérêts publics
 Introduction d'office de l'instance ................................................................ 51
-Intervention de l'Etat.................................................................................... 52
+Intervention de l'Etat ................................................................................... 52
 Intervention de la commune d'origine ou de celle de domicile .................... 55
 TITRE VI : Des frais et dépens
-Frais ............................................................................................................ 56
+Frais............................................................................................................ 56
 Condamnation aux dépens :
-a) en général ............................................................................................... 57
+a) en général............................................................................................... 57
 b) en cas de rejet de l'arrangement proposé............................................... 58
-c) lorsque la demande n'est pas contestée ................................................. 59
-Consorts...................................................................................................... 60
+c) lorsque la demande n'est pas contestée................................................. 59
+Consorts ..................................................................................................... 60
 Intervenants ................................................................................................ 61
 Action ou intervention de l'Etat.................................................................... 62
-Taxe des dépens......................................................................................... 63
-Etat de frais ................................................................................................. 64
-Vacation des parties et honoraires d'avocat................................................ 65
-Irrecevabilité de l'appel................................................................................ 66
-Taxes après désistement ou transaction..................................................... 67
+Taxe des dépens ........................................................................................ 63
+Etat de frais................................................................................................. 64
+Vacation des parties et honoraires d'avocat ............................................... 65
+Irrecevabilité de l'appel ............................................................................... 66
+Taxes après désistement ou transaction .................................................... 67
 Appel........................................................................................................... 68
-Sûreté pour les dépens ............................................................................... 69
+Sûreté pour les dépens............................................................................... 69
 Montant de la sûreté ................................................................................... 70
 Demande .................................................................................................... 71
 Mode de procéder
 a) lorsqu'il n'y a pas contestation ................................................................ 72
-b) en cas de contestation ............................................................................ 73
-Délai pour fournir......................................................................................... 74
-Omission de fournir ..................................................................................... 75
-Droit à l'assistance judiciaire ....................................................................... 76
+b) en cas de contestation............................................................................ 73
+Délai pour fournir ........................................................................................ 74
+Omission de fournir..................................................................................... 75
+Droit à l'assistance judiciaire....................................................................... 76
 Effets de l'assistance judiciaire ................................................................... 76
-Compétence................................................................................................ 77
+Compétence ............................................................................................... 77
 Requête d'assistance judiciaire. Libération provisoire des frais .................. 78
-94
+98
 
 271.1
 Article
 Procédure ................................................................................................... 79
-Recours....................................................................................................... 80
-Paiement des frais et dépens en cas d'assistance judiciaire....................... 81
+Recours ...................................................................................................... 80
+Paiement des frais et dépens en cas d'assistance judiciaire ...................... 81
 TITRE VII : Des mandataires ou défenseurs des parties
-Droit d'agir pour un tiers en justice .............................................................. 82
-Procuration.................................................................................................. 83
-Procuration spéciale.................................................................................... 84
+Droit d'agir pour un tiers en justice.............................................................. 82
+Procuration ................................................................................................. 83
+Procuration spéciale ................................................................................... 84
 Pouvoirs présumés ..................................................................................... 85
 Nullité des actes faits sans procuration....................................................... 86
 Révocation du mandat ................................................................................ 87
 TITRE VIII : Des règles générales de la procédure
-Devoir du juge ............................................................................................. 88
-Cassation d'office ........................................................................................ 89
-Publicité des débats .................................................................................... 90
-Production à temps des moyens d'attaque et de défense........................... 91
-Production postérieure ................................................................................ 92
+Devoir du juge............................................................................................. 88
+Cassation d'office........................................................................................ 89
+Publicité des débats.................................................................................... 90
+Production à temps des moyens d'attaque et de défense .......................... 91
+Production postérieure................................................................................ 92
 Modification de la demande ........................................................................ 93
-Erreurs d'écriture et de calcul...................................................................... 94
+Erreurs d'écriture et de calcul ..................................................................... 94
 Suspension ................................................................................................. 95
 TITRE IX : Des assignations et délais et des significations
 Des assignations et des délais en général.................................................. 96
-Computation des délais............................................................................... 97
+Computation des délais .............................................................................. 97
 Computation du délai en cas d'envoi par la poste....................................... 98
 Citations. Leur contenu ............................................................................... 99
-Le juge les décerne d'office et autorise les significations .......................... 100
+Le juge les décerne d'office et autorise les significations.......................... 100
 Notification postale.................................................................................... 101
-Autres formes de signification ................................................................... 102
-Délai d'assignation .................................................................................... 103
+Autres formes de signification................................................................... 102
+Délai d'assignation.................................................................................... 103
 Formes de la signification par un agent de police ..................................... 104
-Signification à des autorités et à des corporations .................................... 105
-Signification au mandataire ....................................................................... 107
+Signification à des autorités et à des corporations.................................... 105
+Signification au mandataire....................................................................... 107
 Domicile élu .............................................................................................. 108
 Preuve de la signification .......................................................................... 109
-Citations et autres significations par voie de publication ........................... 110
-Leur forme................................................................................................. 111
+Citations et autres significations par voie de publication........................... 110
+Leur forme ................................................................................................ 111
 Le délai qu'elles doivent comporter........................................................... 112
 Fixation par le juge des jour et heure de comparution et des délais ......... 113
 Durée des délais ....................................................................................... 114
-Prorogation des assignations et délais...................................................... 115
-95
+Prorogation des assignations et délais ..................................................... 115
+99
 
 271.1
 Article
-Dimanches et jours fériés.......................................................................... 116
+Dimanches et jours fériés ......................................................................... 116
 Vacances judiciaires
-a) principes................................................................................................ 117
-b) exceptions............................................................................................. 118
+a) principes ............................................................................................... 117
+b) exceptions ............................................................................................ 118
 Terme ou audience tombant un dimanche, un jour férié
-ou dans les vacances................................................................................ 119
+ou dans les vacances ............................................................................... 119
 TITRE X : De la forme des actes et débats judiciaires
-Langue ...................................................................................................... 120
-Traduction des pièces rédigées dans une langue étrangère..................... 121
-Doubles ..................................................................................................... 122
+Langue...................................................................................................... 120
+Traduction des pièces rédigées dans une langue étrangère .................... 121
+Doubles..................................................................................................... 122
 Signature des mémoires ........................................................................... 123
 Plumitif :
-a) rédaction ............................................................................................... 124
-b) forme extérieure.................................................................................. 1225
+a) rédaction............................................................................................... 124
+b) forme extérieure.................................................................................. 1235
 c) contenu ................................................................................................. 126
-d) procès susceptibles d'appel .................................................................. 127
-e) approbation ........................................................................................... 128
+d) procès susceptibles d'appel.................................................................. 127
+e) approbation........................................................................................... 128
 f) force probante........................................................................................ 129
 Copies pour les parties ............................................................................. 130
 Dossier officiel........................................................................................... 131
 Faculté de compulser le dossier officiel .................................................... 132
-Restitution des pièces aux parties............................................................. 133
-Déclaration de force exécutoire................................................................. 134
+Restitution des pièces aux parties ............................................................ 133
+Déclaration de force exécutoire ................................................................ 134
 TITRE XI : De la valeur litigieuse
 Indication de la valeur litigieuse par le demandeur ................................... 135
 Détermination de la valeur ........................................................................ 136
 Valeur litigieuse en cas de cumul de demandes ....................................... 137
-Effet de la reconvention quant à la compétence du juge civil.................... 138
+Effet de la reconvention quant à la compétence du juge civil ................... 138
 Valeur à considérer pour la recevabilité de l'appel.................................... 139
 Examen de la compétence à raison de la matière .................................... 140
 Diminution de la valeur litigieuse............................................................... 141
@@ -5628,166 +5677,166 @@ PARTIE SPECIALE
 PREMIERE SECTION : De la procédure ordinaire
 TITRE PREMIER : De la conciliation
 Nécessité de la tentative de conciliation ................................................... 142
-Exceptions................................................................................................. 143
+Exceptions ................................................................................................ 143
 Audience de conciliation ........................................................................... 144
-96
+100
 
 271.1
 Article
-Comparution personnelle des parties........................................................ 145
+Comparution personnelle des parties ....................................................... 145
 Procédure ................................................................................................. 146
-Acquiescement.......................................................................................... 147
+Acquiescement ......................................................................................... 147
 Défaut du demandeur ............................................................................... 148
 Défaut du défendeur ................................................................................. 149
 Transaction et acquiescement .................................................................. 150
 Ouverture du droit. Délai pour l'introduction de l'instance ......................... 151
-Déclarations des parties............................................................................ 152
-Obligation de payer les frais...................................................................... 153
+Déclarations des parties ........................................................................... 152
+Obligation de payer les frais ..................................................................... 153
 TITRE II : De l'échange des mémoires
-De la demande.......................................................................................... 154
-Son contenu .............................................................................................. 155
+De la demande ......................................................................................... 154
+Son contenu.............................................................................................. 155
 Production des titres ................................................................................. 156
-Cumul de demandes ................................................................................. 157
-Litispendance ............................................................................................ 158
-Signification au défendeur......................................................................... 159
-Vices de la demande................................................................................. 160
+Cumul de demandes................................................................................. 157
+Litispendance............................................................................................ 158
+Signification au défendeur ........................................................................ 159
+Vices de la demande ................................................................................ 160
 Litispendance rétroactive .......................................................................... 161
-Procédure sans défense écrite.................................................................. 162
-Délai pour fournir la défense ..................................................................... 163
-Contenu de la défense .............................................................................. 164
+Procédure sans défense écrite ................................................................. 162
+Délai pour fournir la défense..................................................................... 163
+Contenu de la défense.............................................................................. 164
 Production des titres par le défendeur ...................................................... 165
 Limitation de la défense à des questions préjudicielles :
-a) d'office................................................................................................... 166
-b) à la demande du défendeur .................................................................. 167
-Reconvention ............................................................................................ 168
-Disjonction de la demande et de la reconvention...................................... 169
+a) d'office .................................................................................................. 166
+b) à la demande du défendeur.................................................................. 167
+Reconvention............................................................................................ 168
+Disjonction de la demande et de la reconvention ..................................... 169
 Réponse à la reconvention ....................................................................... 170
-Autres mémoires ....................................................................................... 171
-Action en constat....................................................................................... 172
+Autres mémoires....................................................................................... 171
+Action en constat ...................................................................................... 172
 TITRE III : De l'instruction préparatoire
-Fixation des débats ................................................................................... 173
+Fixation des débats................................................................................... 173
 Instruction préparatoire ............................................................................. 174
-Défaut d'une partie .................................................................................... 175
+Défaut d'une partie.................................................................................... 175
 Défaut des deux parties ............................................................................ 176
 Administration de preuves en instruction préparatoire .............................. 177
-Audience des débats................................................................................. 178
-Citation des témoins.................................................................................. 179
+Audience des débats ................................................................................ 178
+Citation des témoins ................................................................................. 179
 Restriction de la procédure ....................................................................... 180
-Fixation de la valeur litigieuse ................................................................... 181
-Avances à fournir par les parties............................................................... 182
-97
+Fixation de la valeur litigieuse................................................................... 181
+Avances à fournir par les parties .............................................................. 182
+101
 
 271.1
 Article
-Mise en circulation du dossier ................................................................... 183
+Mise en circulation du dossier................................................................... 183
 
 TITRE IV : Des débats
-Ouverture des débats................................................................................ 185
-Plaidoiries.................................................................................................. 186
+Ouverture des débats ............................................................................... 185
+Plaidoiries ................................................................................................. 186
 Complément des faits et moyens d'une partie ayant fait défaut
 en instruction préparatoire ........................................................................ 187
 Débat des questions préjudicielles............................................................ 188
-Examen des conditions de recevabilité ..................................................... 189
+Examen des conditions de recevabilité..................................................... 189
 Fins de non-recevoir ................................................................................. 190
-Ordonnance de preuves quant aux fins de non-recevoir........................... 191
+Ordonnance de preuves quant aux fins de non-recevoir .......................... 191
 Jugement des fins de non-recevoir ........................................................... 192
 Débats sur le fond de la réclamation......................................................... 193
-Restriction des débats............................................................................... 194
+Restriction des débats .............................................................................. 194
 Ordonnance de preuves quant au fond..................................................... 195
-Avance à faire par les parties.................................................................... 196
-Administration des preuves ....................................................................... 197
+Avance à faire par les parties ................................................................... 196
+Administration des preuves....................................................................... 197
 Plaidoiries finales ...................................................................................... 198
 Jugement .................................................................................................. 199
 Objet du jugement..................................................................................... 200
 Litige devenu sans objet ........................................................................... 201
 Appel quant aux frais ................................................................................ 201
 Délibération du tribunal et prononciation du jugement .............................. 202
-Renonciation aux débats........................................................................... 203
+Renonciation aux débats .......................................................................... 203
 TITRE V : Du défaut aux débats
-Défaut d'une partie .................................................................................... 204
-Faits allégués par la partie ayant fait défaut.............................................. 205
+Défaut d'une partie.................................................................................... 204
+Faits allégués par la partie ayant fait défaut ............................................. 205
 Faits allégués par la partie comparante .................................................... 206
 Restriction des conséquences du défaut .................................................. 207
-Prorogation des débats ............................................................................. 208
-Communication du résultat de l'audience à la partie défaillante................ 209
+Prorogation des débats............................................................................. 208
+Communication du résultat de l'audience à la partie défaillante ............... 209
 TITRE VI : De la preuve
-Moyens de preuve..................................................................................... 210
+Moyens de preuve .................................................................................... 210
 Cumul des moyens de preuves................................................................. 211
 Preuves ordonnées par le juge ................................................................. 212
-Aveu .......................................................................................................... 213
-Révocation de l'aveu ................................................................................. 214
-Aveu qualifié.............................................................................................. 215
+Aveu.......................................................................................................... 213
+Révocation de l'aveu................................................................................. 214
+Aveu qualifié ............................................................................................. 215
 Notoriété ................................................................................................... 216
-98
+102
 
 271.1
 Article
-Libre appréciation des preuves ................................................................. 217
-Présomption .............................................................................................. 218
-Exceptions contre les moyens de preuve.................................................. 219
+Libre appréciation des preuves................................................................. 217
+Présomption.............................................................................................. 218
+Exceptions contre les moyens de preuve ................................................. 219
 TITRE VII : De la preuve à futur
-Admissibilité .............................................................................................. 220
+Admissibilité.............................................................................................. 220
 Requête .................................................................................................... 221
 Assignation ............................................................................................... 222
-Compétence du juge ................................................................................. 223
-Avance des frais........................................................................................ 224
+Compétence du juge................................................................................. 223
+Avance des frais ....................................................................................... 224
 Opposition de l'adversaire......................................................................... 225
 Administration ordinaire de la preuve........................................................ 226
 TITRE VIII : De la preuve littérale
-Administration de la preuve....................................................................... 227
+Administration de la preuve ...................................................................... 227
 Vérité contestée ........................................................................................ 228
-Vérification d'écriture................................................................................. 229
+Vérification d'écriture ................................................................................ 229
 Pièces de comparaison............................................................................. 230
 Définition du titre public ou authentique .................................................... 231
 Titre authentique étranger......................................................................... 232
 Obligation de produire les titres :
-pour les parties.......................................................................................... 233
-pour les tiers.............................................................................................. 234
+pour les parties ......................................................................................... 233
+pour les tiers ............................................................................................. 234
 Refus de produire :
 d'une partie ............................................................................................... 235
-d'un tiers.................................................................................................... 236
-Restriction ................................................................................................. 237
-Obligation de produire de l'Etat ................................................................. 238
-Preuve par livres domestiques et livres de commerce .............................. 239
-Titre argué de faux .................................................................................... 240
+d'un tiers ................................................................................................... 236
+Restriction................................................................................................. 237
+Obligation de produire de l'Etat................................................................. 238
+Preuve par livres domestiques et livres de commerce.............................. 239
+Titre argué de faux.................................................................................... 240
 TITRE IX : De la preuve testimoniale
-Obligation de témoigner ............................................................................ 241
+Obligation de témoigner............................................................................ 241
 Incapacité de témoigner............................................................................ 242
 Dispense
-a) parenté ou alliance................................................................................ 243
+a) parenté ou alliance ............................................................................... 243
 b) secret professionnel.............................................................................. 244
-c) préjudice pour le témoin ...................................................................... 2405
-Décision sur la légitimité du refus de témoigner........................................ 246
-Défaut du témoin....................................................................................... 247
+c) préjudice pour le témoin...................................................................... 2425
+Décision sur la légitimité du refus de témoigner ....................................... 246
+Défaut du témoin ...................................................................................... 247
 Refus de témoigner................................................................................... 248
 Citation...................................................................................................... 249
-99
+103
 
 271.1
 Article
-Audition ..................................................................................................... 250
-Questions .................................................................................................. 251
-Rappel et confrontation ............................................................................. 252
-Taxe de témoins........................................................................................ 253
+Audition..................................................................................................... 250
+Questions.................................................................................................. 251
+Rappel et confrontation............................................................................. 252
+Taxe de témoins ....................................................................................... 253
 Procès-verbal des dépositions .................................................................. 254
-Audition à domicile .................................................................................... 255
+Audition à domicile.................................................................................... 255
 Audition par voie de commission rogatoire ............................................... 256
 Présence des parties ................................................................................ 257
 TITRE X : De la preuve par inspection et par expertise
-But de l'inspection ..................................................................................... 258
-Mode d'y procéder..................................................................................... 259
+But de l'inspection..................................................................................... 258
+Mode d'y procéder .................................................................................... 259
 Inspection combinée avec une audition de témoins.................................. 260
 Obligation des tiers ................................................................................... 261
-Expertise ................................................................................................... 262
+Expertise................................................................................................... 262
 Examen du sang et expertise anthropo-biologique ................................... 263
 Nombre des experts.................................................................................. 264
 Obligation d'être expert ............................................................................. 265
-Récusation ................................................................................................ 266
+Récusation................................................................................................ 266
 Notification de la nomination ..................................................................... 267
-Délai pour le dépôt du rapport................................................................... 268
-Rapport complémentaire ........................................................................... 269
-Audition des experts.................................................................................. 270
-Taxe des experts....................................................................................... 271
+Délai pour le dépôt du rapport .................................................................. 268
+Rapport complémentaire........................................................................... 269
+Audition des experts ................................................................................. 270
+Taxe des experts ...................................................................................... 271
 TITRE XI : De l'interrogatoire
 supplétoire
 
@@ -5802,66 +5851,66 @@ de
 l'affirmation
 
 Interrogatoire des parties .......................................................................... 272
-Obligation de dire la vérité......................................................................... 273
+Obligation de dire la vérité ........................................................................ 273
 Exception .................................................................................................. 274
-Mode de procéder ..................................................................................... 275
-Représentant des parties .......................................................................... 276
-Interrogatoire à domicile ou par voie de commission rogatoire ................. 277
+Mode de procéder..................................................................................... 275
+Représentant des parties.......................................................................... 276
+Interrogatoire à domicile ou par voie de commission rogatoire................. 277
 Affirmation supplétoire .............................................................................. 278
 Défaut et refus de répondre ...................................................................... 279
 Force probante.......................................................................................... 280
-Affirmation ................................................................................................. 281
+Affirmation................................................................................................. 281
 TITRE XII : Du défaut et du relevé du défaut
 Conséquences du défaut .......................................................................... 282
 Signification à la partie défaillante............................................................. 283
 Défaut des deux parties ............................................................................ 284
-100
+104
 
 271.1
 Article
 Omission de payer les émoluments judiciaires à l'avance ........................ 285
-Constatation du défaut .............................................................................. 286
-Relevé du défaut ....................................................................................... 287
+Constatation du défaut.............................................................................. 286
+Relevé du défaut....................................................................................... 287
 Juridiction compétente pour le prononcer ................................................. 288
-Demande en relevé du défaut ................................................................... 289
-Délai en cas d'empêchement majeur ........................................................ 290
-Prononcé................................................................................................... 291
-Réparation du défaut................................................................................. 292
+Demande en relevé du défaut................................................................... 289
+Délai en cas d'empêchement majeur........................................................ 290
+Prononcé .................................................................................................. 291
+Réparation du défaut ................................................................................ 292
 TITRE XIII : Dispositions spéciales
 1. Compétence du juge civil
-a) introduction de l'instance....................................................................... 293
+a) introduction de l'instance ...................................................................... 293
 b) cas urgents ........................................................................................... 293
 c) effets ..................................................................................................... 293
 d) défaut des parties ................................................................................. 294
-e) comparution personnelle, représentation et assistance des parties...... 295
+e) comparution personnelle, représentation et assistance des parties ..... 295
 f) mode de procéder à l'audience.............................................................. 296
-g) dépens .................................................................................................. 297
+g) dépens.................................................................................................. 297
 3. Action en paternité :
-a) déclaration de grossesse ...................................................................... 300
-b) audition de l'auteur................................................................................ 301
-4. Cas dont connaît la Cour comme juridiction unique .............................. 303
+a) déclaration de grossesse...................................................................... 300
+b) audition de l'auteur ............................................................................... 301
+4. Cas dont connaît la Cour comme juridiction unique.............................. 303
 6. Contestations découlant de l'obligation d'entretien
-et de la dette alimentaire ....................................................................... 305
+et de la dette alimentaire....................................................................... 305
 TITRE XIV : De la procédure matrimoniale
 CHAPITRE PREMIER : Dispositions générales
 Application des règles de la procédure ordinaire .................................... 305a
 Affirmation supplétoire ............................................................................ 305b
-Conclusions nouvelles ............................................................................ 305c
-Mesures provisoires ................................................................................ 305d
+Conclusions nouvelles .............................................................................305c
+Mesures provisoires................................................................................ 305d
 Contenu du jugement.............................................................................. 305e
 CHAPITRE II : Divorce sur requête commune avec accord complet
-Saisine du juge......................................................................................... 305f
-Débats et jugement ................................................................................. 305g
-Remplacement de la requête .................................................................. 305h
-Recours.................................................................................................... 305i
+Saisine du juge ........................................................................................ 305f
+Débats et jugement................................................................................. 305g
+Remplacement de la requête.................................................................. 305h
+Recours ....................................................................................................305i
 
-101
+105
 
 271.1
 Article
 CHAPITRE III : Divorce sur requête commune avec accord partiel
-Saisine du juge......................................................................................... 305j
-Débats et jugement ................................................................................. 305k
+Saisine du juge .........................................................................................305j
+Débats et jugement..................................................................................305k
 CHAPITRE IV : Des droits de l'enfant dans
 matrimoniales opposant ses parents
 
@@ -5869,48 +5918,48 @@ les
 
 procédures
 
-En général................................................................................................ 305l
-Audition .................................................................................................. 305m
-Représentation en justice........................................................................ 305n
+En général ................................................................................................305l
+Audition.................................................................................................. 305m
+Représentation en justice ....................................................................... 305n
 DEUXIEME SECTION : De la procédure sommaire
 TITRE PREMIER : Dispositions générales
 Objet ......................................................................................................... 306
 Application des règles de la procédure ordinaire ...................................... 307
-Introduction de l'instance........................................................................... 308
-Litispendance ............................................................................................ 308
-Exposé des intéressés .............................................................................. 309
-Débat contradictoire .................................................................................. 310
+Introduction de l'instance .......................................................................... 308
+Litispendance............................................................................................ 308
+Exposé des intéressés.............................................................................. 309
+Débat contradictoire.................................................................................. 310
 Décision .................................................................................................... 311
-Frais .......................................................................................................... 313
-Irrecevabilité d'une demande de sûreté pour les dépens .......................... 314
+Frais.......................................................................................................... 313
+Irrecevabilité d'une demande de sûreté pour les dépens.......................... 314
 Voies de recours ....................................................................................... 315
-Audience pendant les vacances................................................................ 316
+Audience pendant les vacances ............................................................... 316
 Exécution immédiate................................................................................. 317
 TITRE II : Des affaires en matière de poursuite pour dettes et de
 faillite
 Objet ......................................................................................................... 318
 Mainlevées d'opposition
-a) titres à l'appui ........................................................................................ 319
+a) titres à l'appui........................................................................................ 319
 b) défaut des parties ................................................................................. 320
 Jugement exécutoire................................................................................. 321
-Législation fédérale réservée .................................................................... 322
+Législation fédérale réservée.................................................................... 322
 TITRE III : Des mesures et ordonnances à prendre ou à rendre en
 vertu du droit civil
 Objet ......................................................................................................... 323
-Communication du rapport d'experts......................................................... 324
-102
+Communication du rapport d'experts ........................................................ 324
+106
 
 271.1
 Article
-Dépens...................................................................................................... 325
+Dépens ..................................................................................................... 325
 
 TITRE IV : Des mesures provisoires
 Objet ......................................................................................................... 327
-Juridiction .................................................................................................. 328
-Mesures préliminaires ............................................................................... 329
+Juridiction.................................................................................................. 328
+Mesures préliminaires............................................................................... 329
 Sûreté à fournir par le requérant ............................................................... 330
-Péremption................................................................................................ 331
-Révocation ou modification ....................................................................... 332
+Péremption ............................................................................................... 331
+Révocation ou modification....................................................................... 332
 Dommages-intérêts................................................................................... 333
 TITRE V : Prolongation judiciaire d'un bail à loyer ou d'un bail à
 ferme
@@ -5919,69 +5968,69 @@ TITRE VI : Droit de réponse
 Objet ....................................................................................................... 340a
 TROISIEME SECTION : Des voies de recours
 TITRE PREMIER : De l'appel
-Définition ................................................................................................... 341
-Défaut d'appel ........................................................................................... 342
+Définition................................................................................................... 341
+Défaut d'appel........................................................................................... 342
 Recevabilité :
 a) en procédure ordinaire.......................................................................... 343
-b) en procédure sommaire ........................................................................ 344
-Exclusion d'autres moyens de recours...................................................... 345
+b) en procédure sommaire........................................................................ 344
+Exclusion d'autres moyens de recours ..................................................... 345
 Délai d'appel ............................................................................................. 346
 Appel en matière d'opposition au séquestre ........................................... 346a
 Déclaration d'appel; mode de procéder de l'appelant et du juge
 a) procédure ordinaire............................................................................... 347
-Réponse et appel incident......................................................................... 348
-b) procédure sommaire ........................................................................... 348a
-Envoi du dossier........................................................................................ 349
-Appel tardif ................................................................................................ 350
+Réponse et appel incident ........................................................................ 348
+b) procédure sommaire........................................................................... 348a
+Envoi du dossier ....................................................................................... 349
+Appel tardif................................................................................................ 350
 Examen de la question de compétence .................................................... 351
-Débats....................................................................................................... 352
-Consultation du dossier............................................................................. 353
+Débats ...................................................................................................... 352
+Consultation du dossier ............................................................................ 353
 Débat ........................................................................................................ 354
 Nouvelle administration de preuves .......................................................... 355
-103
+107
 
 271.1
 Article
-Mode d'y procéder..................................................................................... 356
-Nouvelle inspection ou expertise............................................................... 357
-Mode d'y procéder..................................................................................... 358
-Délibéré..................................................................................................... 359
-Renvoi à la juridiction de première instance.............................................. 360
+Mode d'y procéder .................................................................................... 356
+Nouvelle inspection ou expertise .............................................................. 357
+Mode d'y procéder .................................................................................... 358
+Délibéré .................................................................................................... 359
+Renvoi à la juridiction de première instance ............................................. 360
 Défaut des deux parties ou de l'appelant .................................................. 361
 Défaut de l'intimé ...................................................................................... 362
-Débat contradictoire .................................................................................. 363
+Débat contradictoire.................................................................................. 363
 Appel dirigé contre les ordonnances rendues selon les art. 137,
 146 et 172, al. 3, CC ................................................................................. 364
 Appel en matière de faillite et de concordat
-1. Comment il se forme ............................................................................. 365
-2. Mode de procéder ................................................................................. 366
-3. Mesures conservatoires ........................................................................ 367
+1. Comment il se forme............................................................................. 365
+2. Mode de procéder................................................................................. 366
+3. Mesures conservatoires........................................................................ 367
 TITRE II : Du pourvoi en nullité
-Causes de nullité....................................................................................... 368
-Incompétence à raison de la matière et violation évidente du droit........... 369
-Forme du pourvoi ...................................................................................... 370
-Réponse au pourvoi .................................................................................. 371
+Causes de nullité ...................................................................................... 368
+Incompétence à raison de la matière et violation évidente du droit .......... 369
+Forme du pourvoi...................................................................................... 370
+Réponse au pourvoi.................................................................................. 371
 Administration des preuves et décision..................................................... 372
-Déclaration de nullité................................................................................. 373
-Renvoi ....................................................................................................... 374
-Frais .......................................................................................................... 375
+Déclaration de nullité ................................................................................ 373
+Renvoi....................................................................................................... 374
+Frais.......................................................................................................... 375
 TITRE III : De la demande en revision
 Objet ......................................................................................................... 376
 Admissibilité .............................................................................................. 377
 Délai.......................................................................................................... 378
-Extinction................................................................................................... 379
-Mode de procéder ..................................................................................... 380
+Extinction .................................................................................................. 379
+Mode de procéder..................................................................................... 380
 Effet de la requête..................................................................................... 381
 Jugement .................................................................................................. 382
 QUATRIEME SECTION : De la prise à partie
 Causes...................................................................................................... 383
 Délai.......................................................................................................... 384
-Prise à partie contre la Cour civile............................................................. 385
-Mode de procéder ..................................................................................... 386
-Enquête et décision................................................................................... 387
-Frais .......................................................................................................... 388
+Prise à partie contre la Cour civile ............................................................ 385
+Mode de procéder..................................................................................... 386
+Enquête et décision .................................................................................. 387
+Frais.......................................................................................................... 388
 
-104
+108
 
 271.1
 Article
@@ -5991,29 +6040,29 @@ SIXIEME SECTION : De l'exécution forcée des jugements
 TITRE PREMIER : Dispositions générales
 Force exécutoire ....................................................................................... 390
 Sommes d'argent à payer et sûreté à fournir ............................................ 391
-Jugements des tribunaux jurassiens et fédéraux ...................................... 392
+Jugements des tribunaux jurassiens et fédéraux...................................... 392
 Jugements rendus dans les autres cantons
 a) cantons concordataires......................................................................... 393
-b) cantons non concordataires .................................................................. 393
-Jugements des tribunaux étrangers .......................................................... 394
+b) cantons non concordataires.................................................................. 393
+Jugements des tribunaux étrangers.......................................................... 394
 TITRE II : Dispositions spéciales
-Juge compétent......................................................................................... 395
+Juge compétent ........................................................................................ 395
 Interdiction de faire quelque chose ........................................................... 396
-Condamnation à faire quelque chose........................................................ 397
-Condamnation à rendre compte................................................................ 398
+Condamnation à faire quelque chose ....................................................... 397
+Condamnation à rendre compte ............................................................... 398
 Condamnation à délivrer un objet mobilier................................................ 399
 Remise d'une déclaration de volonté ........................................................ 400
 Exécution en matière d'immeubles ........................................................... 401
-Opposition ................................................................................................. 402
-Forme de l'opposition ................................................................................ 403
-Mode de procéder ..................................................................................... 404
+Opposition................................................................................................. 402
+Forme de l'opposition................................................................................ 403
+Mode de procéder..................................................................................... 404
 Suspension ............................................................................................... 405
-Rejet de l'opposition .................................................................................. 406
+Rejet de l'opposition.................................................................................. 406
 DISPOSITIONS TRANSITOIRES ET FINALES
-Dévolution judiciaire .................................................................................. 407
-Entrée en vigueur...................................................................................... 408
+Dévolution judiciaire.................................................................................. 407
+Entrée en vigueur ..................................................................................... 408
 
 Page
-INDEX ALPHABETIQUE ............................................................................ 76
+INDEX ALPHABETIQUE............................................................................ 76
 
-105
+109
