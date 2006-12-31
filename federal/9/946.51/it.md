@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725"
 title: "Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio (LOTC)"
 short: "LOTC"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20020601-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,14 @@ sugli ostacoli tecnici al commercio
 946.51
 
 (LOTC)
-del 6 ottobre 1995 (Stato 7 maggio 2002)
+del 6 ottobre 1995 (Stato 1° gennaio 2007)
 
 Ingresso
-vista la competenza della Confederazione in materia di affari esteri e visti gli articoli 31bis capoversi 1 e 2 e 64bis della Costituzione federale1;
-in applicazione dell’Accordo del 21 giugno 20012 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio
-(AELS) e del suo allegato H;
+vista la competenza della Confederazione in materia di affari esteri e visti gli
+articoli 31bis capoversi 1 e 2 e 64bis della Costituzione federale1;
+in applicazione dell’Accordo del 21 giugno 20012 di emendamento della
+Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero
+scambio (AELS) e del suo allegato H;
 in applicazione dell’Accordo del 22 luglio 19723 tra la Confederazione Svizzera e la
 Comunità economica europea;
 in applicazione dell’Accordo OMC del 15 aprile 19944 sugli ostacoli tecnici agli
@@ -34,12 +36,10 @@ Art. 1
 
 Scopo e oggetto
 
-1 La presente legge stabilisce presupposti
+1 La presente legge stabilisce presupposti uniformi applicabili a tutti i settori di
 
-uniformi applicabili a tutti i settori di
 competenza della Confederazione con l’intento di impedire la formazione di ostacoli
 tecnici al commercio, di ridurli o di rimuoverli.
-
 2 In particolare, fissa:
 
 a.
@@ -73,10 +73,9 @@ Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° giu. 200
 1
 
 946.51
-
 Art. 2
 
-Commercio con l’estero
+Commercio con l'estero
 
 Campo d’applicazione
 
@@ -120,8 +119,7 @@ marchio di conformità dei prodotti,
 c.
 
 norme tecniche: le regole, linee direttrici o caratteristiche giuridicamente
-non vincolanti stabilite da organismi di normazione che si riferiscono
-segnatamente alla produzione, alla composizione, alle caratteristiche, all’imballaggio o all’etichettatura dei prodotti o all’esame o alla valutazione della
+non vincolanti stabilite da organismi di normazione che si riferiscono segnatamente alla produzione, alla composizione, alle caratteristiche, all’imballaggio o all’etichettatura dei prodotti o all’esame o alla valutazione della
 conformità;
 
 d.
@@ -193,7 +191,8 @@ Elaborazione di prescrizioni tecniche in generale
 al commercio.
 2 A tale scopo, esse sono elaborate in modo da essere compatibili con quelle dei
 
-principali partner commerciali della Svizzera. Parimenti, le prescrizioni tecniche sono formulate in modo da:
+principali partner commerciali della Svizzera. Parimenti, le prescrizioni tecniche
+sono formulate in modo da:
 a.
 
 essere per quanto possibile semplici e trasparenti; e
@@ -234,7 +233,7 @@ della sicurezza sul posto di lavoro;
 
 946.51
 
-Commercio con l’estero
+Commercio con l'estero
 
 e.
 
@@ -250,7 +249,8 @@ della proprietà.
 
 Art. 5
 
-Elaborazione delle prescrizioni tecniche per quanto riguarda le procedure
+Elaborazione delle prescrizioni tecniche per quanto riguarda
+le procedure
 
 1 Per quanto l’articolo 4 non esiga una deroga, di regola:
 
@@ -361,7 +361,7 @@ prevedere un’indennità per tale incarico.
 
 946.51
 
-Commercio con l’estero
+Commercio con l'estero
 
 Sezione 4: Prescrizioni tecniche di altri Stati
 Art. 12
@@ -432,9 +432,9 @@ Art. 15
 
 Esecuzione
 
-1 Il Consiglio federale emana le disposizioni necessarie per l’esecuzione degli ac-
+1 Il Consiglio federale emana le disposizioni necessarie per l’esecuzione degli accor-
 
-cordi internazionali riguardanti i settori di cui all’articolo 14.
+di internazionali riguardanti i settori di cui all’articolo 14.
 2 Può delegare a organismi privati compiti riguardanti l’informazione e la consulta-
 
 zione relative all’elaborazione, all’adozione e alla modificazione di prescrizioni o di
@@ -444,7 +444,6 @@ un’indennità per tali compiti.10
 Sezione 7: Emolumenti
 Art. 16
 1 Gli organismi incaricati di compiti d’esecuzione in virtù della presente legge o di
-
 altre disposizioni nel settore delle prescrizioni tecniche possono riscuotere emolumenti.
 2 Il Consiglio federale emana le prescrizioni sugli emolumenti. Può delegare questa
 
@@ -484,10 +483,9 @@ FF 2001 4435).
 7
 
 946.51
-
 Art. 18
 
-Commercio con l’estero
+Commercio con l'estero
 
 Validità dell’esame e della valutazione della conformità
 
@@ -509,7 +507,8 @@ autorizzato o riconosciuto in altro modo dal diritto svizzero.
 
 2 Il rapporto d’esame o il certificato di conformità redatto da un organismo estero
 
-che non è riconosciuto in virtù del capoverso 1 ha valore di prova se può essere accertato con verosimiglianza che:
+che non è riconosciuto in virtù del capoverso 1 ha valore di prova se può essere
+accertato con verosimiglianza che:
 a.
 
 le procedure d’esame o di valutazione della conformità che sono state applicate soddisfano le esigenze svizzere; e che
@@ -522,7 +521,8 @@ Svizzera.
 3 L’Ufficio federale dell’economia esterna11, d’intesa con l’ufficio federale compe-
 
 tente per il settore interessato, può ordinare che i rapporti d’esame o i certificati di
-conformità non abbiano valore di prova ai sensi del capoverso 2 se organismi svizzeri qualificati, i loro rapporti d’esame o i loro certificati di conformità non sono riconosciuti nello Stato dell’organismo estero. Nella loro decisione, essi prendono in
+conformità non abbiano valore di prova ai sensi del capoverso 2 se organismi svizzeri qualificati, i loro rapporti d’esame o i loro certificati di conformità non sono
+riconosciuti nello Stato dell’organismo estero. Nella loro decisione, essi prendono in
 considerazione gli interessi svizzeri in materia di economia e di commercio estero.
 
 Sezione 2: Controllo a posteriori (sorveglianza del mercato)
@@ -553,7 +553,7 @@ esiste un fondato sospetto che un prodotto corrispondente alle prescrizioni
 tecniche costituisca un pericolo grave e immediato per un interesse pubblico
 ai sensi dell’articolo 4 capoverso 4.
 
-Oggi: «Segretariato di Stato dell’economia (Seco)» (art. 5 dell’O del 14 giu. 1999
+Oggi: «Segreteria di Stato dell’economia (SECO)» (art. 5 dell’O del 14 giu. 1999
 sull’organizzazione del Dipartimento federale dell’economia, RS 172.216.1,
 RU 2000 187 art. 16).
 
@@ -561,9 +561,10 @@ Ostacoli tecnici al commercio
 
 946.51
 
-3 In casi gravi, l’ufficio federale competente può vietare ogni ulteriore offerta, immissione in commercio o messa in servizio o ordinare il ritiro di prodotti immessi in
-commercio o messi in servizio.
+3 In casi gravi, l’ufficio federale competente può vietare ogni ulteriore offerta, im-
 
+missione in commercio o messa in servizio o ordinare il ritiro di prodotti immessi in
+commercio o messi in servizio.
 Art. 20
 
 Esecuzione del controllo
@@ -592,9 +593,9 @@ Assistenza amministrativa internazionale
 
 l’applicazione può chiedere informazioni e documenti alle autorità estere incaricate
 di applicare prescrizioni tecniche.
-2 Può trasmettere alle autorità estere incaricate di applicare prescrizioni tecniche in-
+2 Può trasmettere alle autorità estere incaricate di applicare prescrizioni tecniche
 
-formazioni e documenti non accessibili al pubblico se è garantito che:
+informazioni e documenti non accessibili al pubblico se è garantito che:
 a.
 
 le autorità estere richiedenti sono vincolate dal segreto d’ufficio;
@@ -620,19 +621,18 @@ serio pericolo per la vita o la salute di uomini, animali o piante.
 
 946.51
 
-Commercio con l’estero
+Commercio con l'estero
 
 Capitolo 5: Disposizioni penali
 Art. 23
 
 Falsificazioni
 
-È punito con la detenzione o con la multa fino a 200.000 franchi chiunque a scopo
-d’inganno, nelle relazioni giuridiche:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque a
+scopo d’inganno, nelle relazioni giuridiche:12
 a.
 
-contraffà o falsifica certificati d’accreditamento, d’esame, di valutazione
-della conformità o d’omologazione o abusa della firma o del marchio
+contraffà o falsifica certificati d’accreditamento, d’esame, di valutazione della conformità o d’omologazione o abusa della firma o del marchio
 dell’organismo emittente per formare un simile documento falso;
 
 b.
@@ -659,8 +659,8 @@ Art. 24
 
 False attestazioni
 
-È punito con la detenzione o con la multa fino a 200.000 franchi chiunque, a scopo
-d’inganno, nelle relazioni giuridiche:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque a
+scopo d’inganno, nelle relazioni giuridiche:13
 a.
 
 quale organo di un organismo d’accreditamento, attesta un rapporto inesatto
@@ -668,9 +668,7 @@ sul rispetto delle condizioni d’accreditamento;
 
 b.
 
-quale organismo d’esame, di valutazione della conformità o
-d’omologazione, attesta un rapporto inesatto sul rispetto delle condizioni per
-l’immissione in commercio o la messa in servizio di prodotti;
+quale organismo d’esame, di valutazione della conformità o d’omologazione, attesta un rapporto inesatto sul rispetto delle condizioni per l’immissione in commercio o la messa in servizio di prodotti;
 
 c.
 
@@ -681,10 +679,25 @@ Art. 25
 
 Conseguimento fraudolento di una falsa attestazione
 
-È punito con la detenzione o con la multa fino a 200.000 franchi chiunque, usando
-inganno:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque,
+usando inganno:14
+
+12
+13
+14
 
 10
+
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+
+Ostacoli tecnici al commercio
+
+946.51
 
 a.
 
@@ -696,18 +709,14 @@ b.
 
 induce l’organo di un organismo d’esame, di valutazione della conformità o
 d’omologazione a redigere un rapporto, un certificato o un’attestazione inesatti per provare la conformità di un prodotto oppure induce una persona o
-
-Ostacoli tecnici al commercio
-
-946.51
-
 un organismo tenuto a esprimersi sugli elementi che costituiscono le condizioni di queste attestazioni a consegnare una perizia o un rapporto inesatti.
+
 Art. 26
 
 Uso di certificati falsi o inesatti
 
-È punito con la detenzione o con la multa fino a 200.000 franchi chiunque, a scopo
-d’inganno, nelle relazioni giuridiche:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque a
+scopo d’inganno, nelle relazioni giuridiche:15
 a.
 
 fa uso o tollera che altri facciano uso di certificati d’accreditamento,
@@ -729,8 +738,8 @@ Art. 28
 Rilascio illegittimo di dichiarazioni di conformità, apposizione
 e uso non autorizzato di marchi di conformità
 
-È punito con la detenzione o con la multa fino a 100.000 franchi chiunque, a scopo
-d’inganno, nelle relazioni giuridiche:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque a
+scopo d’inganno, nelle relazioni giuridiche:16
 a.
 
 rilascia dichiarazioni di conformità per prodotti non conformi alle prescrizioni tecniche o immette in commercio simili prodotti accompagnati da una
@@ -746,8 +755,26 @@ Art. 29
 Vantaggi pecuniari illeciti
 
 I vantaggi pecuniari derivanti da atti illeciti previsti negli articoli 23 a 28 possono
-essere confiscati giusta gli articoli 58 e seguenti del Codice penale12.
+essere confiscati giusta gli articoli 69 e seguenti del Codice penale17.18
+15
+16
+17
+18
+
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+RS 311.0
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+
+11
+
+946.51
 Art. 30
+
+Commercio con l'estero
 
 Perseguimento penale
 
@@ -759,27 +786,16 @@ Art. 31
 Prescrizioni d’esecuzione
 
 Il Consiglio federale emana le prescrizioni d’esecuzione.
-
-12
-
-RS 311.0
-
-11
-
-946.51
-
 Art. 32
-
-Commercio con l’estero
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199613
+Data dell’entrata in vigore: 1° luglio 199619
 
-13
+19
 
 12
 
@@ -788,47 +804,40 @@ DCF del 17 giu. 1996 (RU 1996 1735).
 Ostacoli tecnici al commercio
 
 946.51
-
 Allegato
 
 Modifiche del diritto vigente
-1. Legge sui rapporti fra i Consigli14
+1. Legge del 23 marzo 196220 sui rapporti fra i Consigli
 Art. 43 cpv. 3 lett. f
-...15
+...
 
-2. Legge del 7 ottobre 198316 sulla protezione dell’ambiente
+2. Legge del 7 ottobre 198321 sulla protezione dell’ambiente
 Art. 40
-...17
+...
 Art. 41 cpv. 1
-...18
+...
 Art. 47 cpv. 1
-...19
+...
 
-3. Legge sulle derrate alimentari20
+3. Legge del 9 ottobre 199222 sulle derrate alimentari
 Art. 3 cpv. 4
-...21
+...
 Art. 20 cpv. 1
-...22
+...
 
-14
-15
-16
-17
-18
-19
 20
+
 21
 22
 
-RS 171.11
-Testo inserito nella L menzionata.
-RS 814.01
-Testo inserito nella L menzionata.
-Testo inserito nella L menzionata.
-Testo inserito nella L menzionata.
-RS 817.0
-Testo inserito nella L menzionata.
-Testo inserito nella L menzionata.
+[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1, 1978 570
+688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344, 1994 360
+2147, 1995 4840, 1996 2868, 1997 753 760 art. 1 2022 all. n. 4, 1998 646 1418 2847
+all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all. n. 1, 2003 2119.
+RU 2003 3543 all. n. I 3].
+RS 814.01. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 817.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 13
 
@@ -836,4 +845,4 @@ Testo inserito nella L menzionata.
 
 14
 
-Commercio con l’estero
+Commercio con l'estero

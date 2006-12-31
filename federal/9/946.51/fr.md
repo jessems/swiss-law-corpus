@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725"
 title: "Loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)"
 short: "LETC"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20020601-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les entraves techniques au commerce
 946.51
 
 (LETC)
-du 6 octobre 1995 (Etat le 7 mai 2002)
+du 6 octobre 1995 (Etat le 1er janvier 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de politique extérieure,
@@ -31,7 +31,10 @@ techniques au commerce4,
 vu le message du Conseil fédéral du 15 février 19955,6
 arrête:
 
-Chapitre premier: But, champ d’application et définitions
+Chapitre 1
+
+But, champ d’application et définitions
+
 Art. 1
 
 But et objet
@@ -49,16 +52,12 @@ b.
 
 les compétences et les tâches du Conseil fédéral;
 
-c.
-
-les droits et les devoirs d’ordre général des personnes concernées et les dispositions pénales d’application générale.
-
 RO 1996 1725
 1
 [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 54, 95 et 101
 de la Constitution du 18 avril 1999 (RS 101).
 2
-RS 0.632.31; FF 2001 4792
+RS 0.632.31
 3
 RS 0.632.401
 4
@@ -72,11 +71,13 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 1
 
 946.51
+c.
 
 Art. 2
 
 Commerce extérieur
 
+les droits et les devoirs d’ordre général des personnes concernées et les dispositions pénales d’application générale.
 Champ d’application
 
 1 La présente loi s’applique à tous les domaines dans lesquels la Confédération
@@ -86,9 +87,9 @@ Champ d’application
 
 générale ou traités internationaux ne contiennent pas de dispositions allant au-delà
 de la présente loi ou y dérogeant.
-3 Les articles 3 et 19 s’appliquent dans la mesure où il n’y est pas dérogé par
+3 Les art. 3 et 19 s’appliquent dans la mesure où il n’y est pas dérogé par d’autres
 
-d’autres dispositions du droit fédéral.
+dispositions du droit fédéral.
 Art. 3
 
 Définitions
@@ -113,15 +114,15 @@ prescriptions techniques: les règles de droit fixant des exigences dont la réa
 mise en service, de l’utilisation ou de l’élimination d’un produit et qui portent notamment sur:
 1. la composition, les caractéristiques, l’emballage, l’étiquetage ou le signe de conformité des produits,
 2. la production, le transport ou l’entreposage des produits,
-3. les essais, l’évaluation de la conformité, l’enregistrement,
-l’homologation ou la procédure d’obtention du signe de conformité;
+3. les essais, l’évaluation de la conformité, l’enregistrement, l’homologation ou la procédure d’obtention du signe de conformité;
 
 c.
 
 normes techniques: les règles, les lignes directrices ou les caractéristiques
 sans force obligatoire établies par des organismes de normalisation et qui se
-rapportent notamment à la production, à la composition, aux caractéristiques, à l’emballage ou à l’étiquetage d’un produit, aux essais ou à
-l’évaluation de la conformité;
+rapportent notamment à la production, à la composition, aux caractéristiques,
+à l’emballage ou à l’étiquetage d’un produit, aux essais ou à l’évaluation de
+la conformité;
 
 d.
 
@@ -137,14 +138,14 @@ f.
 essai: l’opération qui consiste à déterminer certaines caractéristiques d’un
 produit selon un mode spécifié;
 
+Entraves techniques
+
+946.51
+
 g.
 
 conformité: le fait qu’un produit déterminé répond aux prescriptions ou aux
 normes techniques;
-
-Entraves techniques
-
-946.51
 
 h.
 
@@ -159,8 +160,8 @@ de la conformité et qui atteste de celle-ci;
 
 k.
 
-déclaration de conformité: le document établi par la personne responsable
-de la conformité et qui atteste de celle-ci;
+déclaration de conformité: le document établi par la personne responsable de
+la conformité et qui atteste de celle-ci;
 
 l.
 
@@ -185,7 +186,10 @@ contrôle ultérieur: les actes d’autorité des organes de contrôle, visant �
 que les produits offerts, mis sur le marché ou mis en service répondent aux
 prescriptions techniques.
 
-Chapitre 2: Adoption de prescriptions techniques
+Chapitre 2
+
+Adoption de prescriptions techniques
+
 Art. 4
 
 Elaboration des prescriptions techniques en général
@@ -205,7 +209,7 @@ b.
 
 nécessitent des charges administratives et d’exécution aussi faibles que possible.
 
-3 Des dérogations au principe du 1er alinéa ne sont admissibles que dans la mesure:
+3 Des dérogations au principe de l’al. 1 ne sont admissibles que dans la mesure:
 
 a.
 
@@ -215,19 +219,19 @@ b.
 
 où elles ne constituent ni un moyen de discrimination arbitraire, ni une restriction déguisée aux échanges.
 
-4 Constituent des intérêts au sens du 3e alinéa, lettre a:
+4 Constituent des intérêts au sens de l’al. 3, let. a:
 
 a.
 
 la protection de la morale, de l’ordre et de la sécurité publics;
-
-b. la protection de la vie et de la santé de l’être humain, des animaux et des végétaux;
-
 3
 
 946.51
+b.
 
 Commerce extérieur
+
+la protection de la vie et de la santé de l’être humain, des animaux et des végétaux;
 
 c.
 
@@ -254,13 +258,12 @@ Art. 5
 Elaboration des prescriptions techniques quant aux aspects
 procéduraux
 
-1 A moins que l’article 4 n’y déroge impérativement:
+1 A moins que l’art. 4 n’y déroge impérativement:
 
 a.
 
-en règle générale, plusieurs types de procédures d’évaluation de la conformité doivent être proposés; au moins l’un d’entre eux doit permettre à la
-personne qui fabrique ou met sur le marché le produit d’évaluer elle-même
-la conformité;
+en règle générale, plusieurs types de procédures d’évaluation de la conformité doivent être proposés; au moins l’un d’entre eux doit permettre à la personne qui fabrique ou met sur le marché le produit d’évaluer elle-même la
+conformité;
 
 b.
 
@@ -277,6 +280,11 @@ Art. 67
 Transmission d’informations et consultation internationales
 
 Sont transmis dans le cadre d’accords internationaux:
+
+7
+
+4
+
 a.
 
 les projets de prescriptions techniques et de prescriptions concernant les services, pour information et consultation;
@@ -285,8 +293,15 @@ b.
 
 les textes des prescriptions visées à la let. a qui ont été adoptés.
 
-Chapitre 3: Compétences et tâches du Conseil fédéral
-Section 1:
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
+1er juin 2002 (RO 2002 883 884; FF 2001 4729).
+
+Entraves techniques
+
+946.51
+
+Chapitre 3 Compétences et tâches du Conseil fédéral
+Section 1
 Essais, évaluation de la conformité, enregistrement, homologation,
 signes de conformité
 Art. 7
@@ -295,23 +310,12 @@ Procédures
 
 Le Conseil fédéral est compétent pour arrêter les procédures d’essais, d’évaluation
 de la conformité, d’enregistrement et d’homologation.
-
-7
-
-4
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
-1er juin 2002 (RO 2002 883 884; FF 2001 4729).
-
-Entraves techniques
-
 Art. 8
-
-946.51
 
 Organismes
 
-Le Conseil fédéral est compétent pour arrêter les exigences auxquelles doivent répondre les organismes qui procèdent à des essais, à l’évaluation de la conformité, à
+Le Conseil fédéral est compétent pour arrêter les exigences auxquelles doivent
+répondre les organismes qui procèdent à des essais, à l’évaluation de la conformité, à
 l’enregistrement ou à l’homologation.
 Art. 9
 
@@ -321,9 +325,13 @@ Signes de conformité
 
 définir les procédures y relatives.
 2 Il est compétent pour adopter des dispositions afin de protéger ces signes contre les
+
 risques de confusion et d’utilisation abusive.
 
-Section 2: Accréditation
+Section 2
+
+Accréditation
+
 Art. 10
 1 En tenant compte des exigences convenues au plan international, le Conseil fédéral
 
@@ -345,9 +353,18 @@ c.
 il arrête le statut juridique des organismes accrédités et les effets juridiques
 de leur activité.
 
-Section 3: Normalisation
+Section 3
+
+Normalisation
+
 Art. 11
 Si des prescriptions techniques renvoient à des normes techniques ou qu’un tel renvoi est prévu, le Conseil fédéral ou l’autorité qu’il désigne peut, en vue de l’élaboration de ces normes:
+5
+
+946.51
+
+Commerce extérieur
+
 a.
 
 décider que la Suisse participera, par une contribution financière ou autre, à
@@ -358,19 +375,19 @@ b.
 charger des organismes nationaux de normalisation de défendre les intérêts
 suisses au sein des organes directeurs d’organismes internationaux de normalisation et prévoir une rémunération à ce titre.
 
-5
+Section 4
 
-946.51
+Prescriptions techniques d’un Etat étranger
 
-Commerce extérieur
-
-Section 4: Prescriptions techniques d’un Etat étranger
 Art. 12
 Lorsqu’un Etat étranger exige pour des produits à importer une attestation de l’Etat
 exportateur confirmant que les prescriptions techniques de l’Etat importateur sont
-respectés, le Conseil fédéral peut régler l’établissement de cette attestation.
+respectées, le Conseil fédéral peut régler l’établissement de cette attestation.
 
-Section 5: Centre de renseignements
+Section 5
+
+Centre de renseignements
+
 Art. 13
 1 Le Conseil fédéral pourvoit à la création et au fonctionnement d’un centre national
 
@@ -379,15 +396,20 @@ de renseignements sur les prescriptions et les normes techniques.
 
 centre et prévoir une rémunération à ce titre.
 
-Section 6: Accords internationaux
+Section 6
+
+Accords internationaux
+
 Art. 14
 
 Conclusion
 
-1 Dans le but d’empêcher la création d’entraves techniques au commerce, de les ré-
+1 Dans le but d’empêcher la création d’entraves techniques au commerce, de les
 
-duire ou de les éliminer, le Conseil fédéral peut conclure des accords internationaux
-portant notamment sur:
+réduire ou de les éliminer, le Conseil fédéral peut conclure des accords internationaux portant notamment sur:
+
+6
+
 a.
 
 la reconnaissance des organismes d’essais, d’évaluation de la conformité,
@@ -407,11 +429,14 @@ la reconnaissance des systèmes d’accréditation et des organismes accrédité
 
 e.
 
-l’octroi de mandats de normalisation à des organismes internationaux de
-normalisation, dans la mesure où des prescriptions techniques renvoient à
-des normes techniques déterminées ou qu’un tel renvoi est prévu;
+l’octroi de mandats de normalisation à des organismes internationaux de normalisation, dans la mesure où des prescriptions techniques renvoient à des
+normes techniques déterminées ou qu’un tel renvoi est prévu;
+
+Entraves techniques
 
 f.
+
+946.51
 
 l’information et la consultation pour ce qui est de l’élaboration, de
 l’adoption, de la modification et de l’application de prescriptions ou de normes techniques.
@@ -420,43 +445,40 @@ l’adoption, de la modification et de l’application de prescriptions ou de no
 
 l’information et la consultation relatives à l’élaboration, l’adoption, la modification
 et l’application de prescriptions ou de normes concernant les services.8
-
-8
-
-6
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
-1er juin 2002 (RO 2002 883 884; FF 2001 4729).
-
-Entraves techniques
-
-946.51
-
 3 Les al. 1, let. f, et 2 s’appliquent également aux prescriptions des cantons.9
 
 Art. 15
 
 Dispositions d’exécution
 
-1 Le Conseil fédéral arrête les dispositions nécessaires à l’exécution des accords in-
+1 Le Conseil fédéral arrête les dispositions nécessaires à l’exécution des accords
 
-ternationaux portant sur les domaines visés à l’article 14.
+internationaux portant sur les domaines visés à l’art. 14.
 2 Il peut déléguer à des organismes privés des activités relatives à l’information et à
 
-la consultation pour ce qui est de l’élaboration, de l’adoption et de la modification
-de prescriptions ou de normes techniques, ainsi que de prescriptions ou de normes
+la consultation pour ce qui est de l’élaboration, de l’adoption et de la modification de
+prescriptions ou de normes techniques, ainsi que de prescriptions ou de normes
 concernant les services et prévoir une rémunération à ce titre.10
 
-Section 7: Emoluments
+Section 7
+
+Emoluments
+
 Art. 16
 1 Les organes chargés de tâches d’exécution en vertu de la présente loi ou en vertu
-d’autres dispositions dans le domaine des prescriptions techniques peuvent percevoir des émoluments.
+
+d’autres dispositions dans le domaine des prescriptions techniques peuvent percevoir
+des émoluments.
 2 Le Conseil fédéral arrête les dispositions sur les émoluments. Il peut déléguer cette
 
 compétence au département pour un type particulier de produits.
 
-Chapitre 4: Droits et devoirs des personnes concernées
-Section 1: Preuves de conformité
+Chapitre 4
+Section 1
+
+Droits et devoirs des personnes concernées
+Preuves de conformité
+
 Art. 17
 
 Principe
@@ -464,24 +486,13 @@ Principe
 1 Si une preuve de conformité est exigée, elle doit pouvoir être apportée par la per-
 
 sonne qui offre, met sur le marché ou met en service le produit.
-2 Celui qui offre, met sur le marché ou met en service un produit est toutefois dis-
 
-pensé d’établir la conformité, si:
-
+8
 9
 10
 
-a.
-
-la preuve peut être apportée par celui qui a mis le produit sur le marché antérieurement, lorsque le produit a été mis en circulation à plusieurs reprises
-sans modifications;
-
-b.
-
-celui qui met un produit fabriqué en série sur le marché établit l’identité de
-la série et est en droit de présumer que des produits de la même série ont
-déjà été légalement mis sur le marché.
-
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
+1er juin 2002 (RO 2002 883 884; FF 2001 4729).
 Introduit par le ch. I de la LF du 14 déc. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 883 884; FF 2001 4729).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
@@ -491,9 +502,22 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2001, en vigueur depuis le
 
 946.51
 
-Art. 18
-
 Commerce extérieur
+
+2 Celui qui offre, met sur le marché ou met en service un produit est toutefois dis-
+
+pensé d’établir la conformité, si:
+a.
+
+la preuve peut être apportée par celui qui a mis le produit sur le marché antérieurement, lorsque le produit a été mis en circulation à plusieurs reprises
+sans modifications;
+
+b.
+
+celui qui met un produit fabriqué en série sur le marché établit l’identité de
+la série et est en droit de présumer que des produits de la même série ont déjà été légalement mis sur le marché.
+
+Art. 18
 
 Preuve de l’essai et de l’évaluation de la conformité
 
@@ -515,8 +539,8 @@ habilité ou reconnu à un autre titre par le droit suisse.
 
 2 Le rapport d’essai ou l’attestation de conformité établi par un organisme étranger
 
-qui n’est pas reconnu en vertu du 1er alinéa n’a valeur probante que s’il peut être
-rendu vraisemblable:
+qui n’est pas reconnu en vertu de l’al. 1 n’a valeur probante que s’il peut être rendu
+vraisemblable:
 a.
 
 que les procédures d’essais ou d’évaluation de la conformité qui ont été appliquées satisfont aux exigences suisses, et
@@ -527,15 +551,30 @@ que l’organisme étranger dispose de qualifications équivalentes à celles ex
 
 3 L’Office fédéral des affaires économiques extérieures11 peut, en accord avec
 l’office fédéral compétent, ordonner que les rapports d’essai ou les attestations de
-conformité n’ont pas valeur probante au sens du 2e alinéa lorsque des organismes
+conformité n’ont pas valeur probante au sens de l’al. 2 lorsque des organismes
 suisses qualifiés, leurs rapports d’essai ou leurs attestations de conformité ne sont
 pas reconnus dans l’Etat de l’organisme étranger. Il prend en compte, dans sa décision, les intérêts économiques suisses, notamment en ce qui concerne le commerce
 extérieur.
 
-Section 2: Contrôle ultérieur (surveillance du marché)
+11
+
+8
+
+Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999
+sur l’organisation du Département fédéral de l’économie – RS 172.216.1)
+(voir RO 2000 187 art. 16).
+
+Entraves techniques
+
+Section 2
+
+Contrôle ultérieur (surveillance du marché)
+
 Art. 19
 
 Compétences de l’organe de contrôle
+
+946.51
 
 1 L’organisme chargé par la loi du contrôle ultérieur peut exiger les preuves et les
 
@@ -543,10 +582,6 @@ informations nécessaires, prélever des échantillons, faire procéder à des e
 pendant les heures de travail habituelles, pénétrer dans les locaux commerciaux de
 personnes soumises à l’obligation de renseigner, et les inspecter.
 2 Il est habilité à prendre les mesures nécessaires:
-
-11
-
-8
 
 a.
 
@@ -561,15 +596,7 @@ c.
 
 s’il existe des soupçons sérieux qu’un produit répondant aux prescriptions
 techniques applicables constitue un danger grave et immédiat pour un intérêt
-public au sens de l’article 4, 4e alinéa.
-
-Actuellement «Secrétariat d’Etat à l’économie (seco)» (art. 5 de l’O du 14 juin 1999
-sur l’organisation du Département fédéral de l’économie - RS 172.216.1)
-(voir RO 2000 187 art. 16).
-
-Entraves techniques
-
-946.51
+public au sens de l’art. 4, al. 4.
 
 3 Dans les cas graves, l’office fédéral compétent peut interdire toute nouvelle offre,
 
@@ -583,13 +610,16 @@ Exécution des contrôles
 
 compte de la nature du danger que comportent les produits concernés, et elles ne
 doivent pas entraver inutilement leur commercialisation ou leur utilisation.
-2 Les mesures prises au sens de l’article 19, 2e alinéa, lettre c, doivent être commu-
+2 Les mesures prises au sens de l’art. 19, al. 2, let. c, doivent être communiquées à
 
-niquées à l’office fédéral compétent et confirmées par celui-ci dans le mois qui suit,
-faute de quoi elles deviennent caduques. Si l’office fédéral confirme les mesures, il
-prépare immédiatement l’adaptation des prescriptions techniques en question.
+l’office fédéral compétent et confirmées par celui-ci dans le mois qui suit, faute de
+quoi elles deviennent caduques. Si l’office fédéral confirme les mesures, il prépare
+immédiatement l’adaptation des prescriptions techniques en question.
 
-Section 3: Entraide administrative
+Section 3
+
+Entraide administrative
+
 Art. 21
 
 Entraide administrative en Suisse
@@ -604,6 +634,13 @@ Entraide administrative internationale
 1 Tout office fédéral chargé d’appliquer des prescriptions techniques ou d’en sur-
 
 veiller l’application peut demander des renseignements et des documents aux autorités étrangères compétentes à cet égard.
+
+9
+
+946.51
+
+Commerce extérieur
+
 2 Il peut transmettre à des autorités étrangères chargées d’appliquer des prescriptions
 techniques des renseignements et des documents qui ne sont pas d’accès public, s’il
 est établi:
@@ -630,213 +667,234 @@ danger.
 
 3 Les dispositions sur l’entraide en matière pénale sont réservées.
 
-9
+Chapitre 5
 
-946.51
+Dispositions pénales
 
-Commerce extérieur
-
-Chapitre 5: Dispositions pénales
-Art. 23
+Art. 2312
 
 Faux
 
-Sera puni de l’emprisonnement ou d’une amende de 200 000 francs au plus quiconque, pour tromper autrui dans les relations d’affaires:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, pour tromper autrui dans les relations d’affaires:
+
+12
+
+10
+
 a.
 
-aura contrefait ou falsifié des attestations d’accréditation, d’essais,
-d’évaluation de la conformité ou d’homologation ou aura, pour ce faire,
-abusé de la signature ou de la marque de l’organisme qualifié;
+contrefait ou falsifie des attestations d’accréditation, d’essais, d’évaluation
+de la conformité ou d’homologation ou abuse, pour ce faire, de la signature
+ou de la marque de l’organisme qualifié;
 
 b.
 
-aura contrefait ou falsifié le rapport ou l’expertise d’une personne ou d’un
-organisme chargé de déterminer si des organismes procédant à des essais, à
-des évaluations de la conformité ou à des homologations satisfont aux conditions d’accréditation;
+contrefait ou falsifie le rapport ou l’expertise d’une personne ou d’un organisme chargé de déterminer si des organismes procédant à des essais, à des
+évaluations de la conformité ou à des homologations satisfont aux conditions
+d’accréditation;
 
 c.
 
-aura abusé de la signature ou de la marque d’une telle personne ou d’un tel
-organisme pour établir une fausse expertise ou un faux rapport;
+abuse de la signature ou de la marque d’une telle personne ou d’un tel organisme pour établir une fausse expertise ou un faux rapport;
 
 d.
 
-aura contrefait ou falsifié le rapport ou l’expertise d’une personne ou d’un
-organisme devant se prononcer sur des éléments déterminants pour l’offre, la
+contrefait ou falsifie le rapport ou l’expertise d’une personne ou d’un organisme devant se prononcer sur des éléments déterminants pour l’offre, la
 mise sur le marché ou la mise en service de produits;
 
 e.
 
-aura abusé de la signature ou de la marque d’une telle personne ou d’un tel
-organisme pour établir une fausse expertise ou un faux rapport.
+abuse de la signature ou de la marque d’une telle personne ou d’un tel organisme pour établir une fausse expertise ou un faux rapport.
 
-Art. 24
-
-Constatation fausse
-
-Sera puni de l’emprisonnement ou d’une amende de 200 000 francs au plus quiconque, pour tromper autrui dans les relations d’affaires:
-a.
-
-aura, en tant qu’organe d’un organisme d’accréditation, certifié un rapport
-inexact sur le respect des conditions d’accréditation;
-
-b.
-
-aura, en tant qu’organisme d’essais, d’évaluation de la conformité ou
-d’homologation, certifié un rapport inexact sur le respect des conditions de
-l’offre, de la mise sur le marché ou de la mise en service de produits;
-
-c.
-
-aura établi un rapport au contenu inexact alors qu’il était chargé de se prononcer sur des éléments constituant une condition de l’accréditation, de
-l’attestation de conformité ou de l’homologation.
-
-Art. 25
-
-Obtention frauduleuse d’une constatation fausse
-
-Sera puni de l’emprisonnement ou d’une amende de 200 000 francs au plus quiconque:
-a.
-
-10
-
-en induisant en erreur l’organe d’un organisme d’accréditation, l’aura amené
-à constater faussement l’accréditation ou, en induisant en erreur une personne ou un organisme devant se prononcer sur les éléments constituant les
-conditions d’une accréditation, l’aura amené à établir une expertise ou un
-rapport inexact;
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 
 Entraves techniques
 
-b.
+Art. 2413
 
 946.51
 
-en induisant en erreur un organe d’un organisme d’essais, d’évaluation de la
-conformité ou d’homologation, l’aura amené à établir un rapport, un certificat ou une attestation inexact de conformité d’un produit ou, en induisant en
-erreur une personne ou un organisme devant se prononcer sur les éléments
-conditionnant ces attestations, l’aura amené à établir une expertise ou un
-rapport inexact.
+Constatation fausse
 
-Art. 26
-
-Utilisation d’attestations fausses ou inexactes
-
-Sera puni de l’emprisonnement ou d’une amende de 200 000 francs au plus quiconque, pour tromper autrui dans les relations d’affaires:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, pour tromper autrui dans les relations d’affaires:
 a.
 
-aura utilisé ou laissé utiliser des attestations d’accréditation, d’essais, de
-conformité ou d’homologation fausses ou inexactes faites par un tiers;
+certifie, en tant qu’organe d’un organisme d’accréditation, un rapport inexact
+sur le respect des conditions d’accréditation;
 
 b.
 
-aura fait valoir frauduleusement une attestation d’accréditation, d’essais, de
+certifie, en tant qu’organisme d’essais, d’évaluation de la conformité ou
+d’homologation, un rapport inexact sur le respect des conditions de l’offre,
+de la mise sur le marché ou de la mise en service de produits;
+
+c.
+
+établit un rapport au contenu inexact alors qu’il est chargé de se prononcer
+sur des éléments constituant une condition de l’accréditation, de l’attestation
+de conformité ou de l’homologation.
+
+Art. 2514
+
+Obtention frauduleuse d’une constatation fausse
+
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
+a.
+
+en induisant en erreur l’organe d’un organisme d’accréditation, l’amène à
+constater faussement l’accréditation ou, en induisant en erreur une personne
+ou un organisme devant se prononcer sur les éléments constituant les conditions d’une accréditation, l’amène à établir une expertise ou un rapport
+inexact;
+
+b.
+
+en induisant en erreur un organe d’un organisme d’essais, d’évaluation de la
+conformité ou d’homologation, l’amène à établir un rapport, un certificat ou
+une attestation inexacte de conformité d’un produit ou, en induisant en erreur
+une personne ou un organisme devant se prononcer sur les éléments conditionnant ces attestations, l’amène à établir une expertise ou un rapport
+inexact.
+
+Art. 2615
+
+Utilisation d’attestations fausses ou inexactes
+
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, pour tromper autrui dans les relations d’affaires:
+a.
+
+13
+14
+15
+
+utilise ou laisse utiliser des attestations d’accréditation, d’essais, de conformité ou d’homologation fausses ou inexactes faites par un tiers;
+
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+
+11
+
+946.51
+b.
+
+Commerce extérieur
+
+fait valoir frauduleusement une attestation d’accréditation, d’essais, de
 conformité et d’homologation de toute autre manière que celles prévues à la
-lettre a et aux articles 23 à 25.
+let. a et aux art. 23 à 25.
 
 Art. 27
 
 Titres étrangers
 
-Les dispositions des articles 23 à 26 sont aussi applicables aux titres étrangers.
-Art. 28
+Les dispositions des art. 23 à 26 sont aussi applicables aux titres étrangers.
+Art. 2816
 
 Etablissement non autorisé de déclarations de conformité, apposition
 et utilisation non autorisées de signes de conformité
 
-Sera puni de l’emprisonnement ou d’une amende de 100 000 francs au plus quiconque, pour tromper autrui dans les relations juridiques:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, pour tromper autrui dans les relations juridiques:
 a.
 
-aura établi des déclarations de conformité pour des produits non conformes
-aux prescriptions techniques, ou mis sur le marché de tels produits pourvu
+établit des déclarations de conformité pour des produits non conformes aux
+prescriptions techniques, ou met sur le marché de tels produits pourvus
 d’une déclaration de conformité;
 
 b.
 
-aura apposé le signe de conformité sur des produits ne répondant pas aux
-prescriptions techniques, ou mis sur le marché des produits portant un tel signe.
+appose le signe de conformité sur des produits ne répondant pas aux prescriptions techniques, ou met sur le marché des produits portant un tel signe.
 
-Art. 29
+Art. 2917
 
 Avantages patrimoniaux acquis de façon illicite
 
-Les avantages patrimoniaux résultant d’actes illicites prévus aux articles 23 à 28
-peuvent être confisqués conformément aux articles 58 et suivants du code pénal12.
+Les avantages patrimoniaux résultant d’actes illicites prévus aux art. 23 à 28 peuvent
+être confisqués conformément aux art. 69 et suivants du code pénal18.
 Art. 30
 
 Poursuite pénale
 
 La poursuite pénale incombe aux cantons.
 
-12
+Chapitre 6
 
-RS 311.0
+Dispositions finales
 
-11
-
-946.51
-
-Commerce extérieur
-
-Chapitre 6: Dispositions finales
 Art. 31
 
 Dispositions d’exécution
 
 Le Conseil fédéral arrête les dispositions d’exécution.
+
+16
+17
+18
+
+12
+
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l'art. 334 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+RS 311.0
+
+Entraves techniques
+
 Art. 32
+
+946.51
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199613
+Date de l’entrée en vigueur: 1er juillet 199619
 
-13
-
-12
+19
 
 ACF du 17 juin 1996 (RO 1996 1735)
 
-Entraves techniques
+13
 
 946.51
+
+Commerce extérieur
 
 Annexe
 
 Modification du droit en vigueur
-1. Loi sur les rapports entre les conseils14
-Art. 43, 3e al., let. f
+1. Loi du 23 mars 1962 sur les rapports entre les conseils20
+Art. 43, al. 3, let. f
 ...
 
-2. Loi fédérale du 7 octobre 1983 sur la protection de l’environnement15
+2. Loi fédérale du 7 octobre 1983 sur la protection de l’environnement21
 Art. 40
 ...
-Art. 41, 1er al.16
+Art. 41, al. 122
 ...
-Art. 47, 1er al.
+Art. 47, al. 1
 ...
 
-3. Loi fédérale sur les denrées alimentaires et les objets usuels17
-Art. 3, 4e al.
+3. Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les
+objets usuels23
+Art. 3, al. 4
 ...
-Art. 20, 1er al.
+Art. 20, al. 1
 ...
+
+20
+21
+22
+23
 
 14
-15
-16
-17
 
-RS 171.11. La disposition mentionnée ci-dessous est insérée dans ladite loi.
+[RO 1962 811, 1984 768, 1985 452, 1987 600 art. 16 ch. 3, 1989 257, 1990 1642,
+1992 2344, 2000 273. RO 2003 3543 annexe ch. I 3]
 RS 814.01. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 Cet art. a actuellement une nouvelle teneur.
 RS 817.0. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-
-13
-
-946.51
-
-14
-
-Commerce extérieur
