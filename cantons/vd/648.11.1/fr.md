@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "648.11.1"
 title: "ARRÊTÉ d'application de la loi du 27 février 1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations"
 lang: "fr"
-version: "2005-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1a5a24a2-0185-4681-84ff-344928e4d18e/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/25d932a5-ee96-49ce-b925-a36e0070dd19/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22317"
 format: "portal-html"
 ---
@@ -43,7 +43,7 @@ arrête
 - 8. les successions ouvertes dans le canton ou celles ouvertes hors de Suisse, lorsqu'une convention internationale en matière de double imposition attribue le pouvoir d'imposer à la Suisse ;
 - 9. les transferts par succession d'immeubles situés dans le canton si la succession s'est ouverte hors du canton ;
 - 10. les ordonnances d'envoi en possession provisoire de biens d'absents ;
-- 11. les contrats de mariage comportant une libéralité en faveur de l'un ou l'autre des époux ou de tiers ;
+- 11. les contrats de mariage et de partenariat enregistré comportant une libéralité en faveur de l'un ou l'autre des époux ou partenaires ou encore de tiers ;
 - 12. la transmission, sous quelque forme que ce soit, d'objets mobiliers à l'occasion d'un transfert de propriété immobilière ;
 - 13. et en général, tous les actes intéressant l'autorité fiscale pour la perception ou le contrôle du droit de mutation ou de l'impôt sur les successions et donations.
 
@@ -259,6 +259,8 @@ arrête
 - g. l'actif net du défunt ;
 - h. la dévolution, c'est-à-dire l'état des parts héréditaires, des legs, des assurances et autres libéralités.
 
+<sup>2</sup> Les règles contenues à l'alinéa précédent s'appliquent par analogie aux partenaires enregistrés.
+
 ###### Art. 30 Justificatifs
 
 <sup>1</sup> L'Administration cantonale des impôts et le notaire, en application de l'article 43 LMSD[^1] , sont en droit d'exiger la production des pièces justificatives de l'actif, du passif, des créances matrimoniales, de la dévolution, ainsi que de toute pièce et tout document utiles au contrôle de la succession. Ils sont annexés à la déclaration d'inventaire successoral.
@@ -323,7 +325,7 @@ Valeur capitalisée d'une rente annuelle de 100 francs quel qu'en soit le terme 
 <sup>1</sup> Le Département des finances est chargé de l'exécution du présent arrêté qui entre en vigueur le 1er janvier 2005.
 
 [^1]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
-[^2]: Historique: Modif. 1 du 31.01.2007 (Modification Al. 1 ch.11; entrée en vigueur au 01.01.2007; Introduction Art. 29, Al. 2; entrée en vigueur au 01.01.2007)
+[^2]: Historique: Modif. 1 du 31.01.2007 (Modification Al. 1 ch.11; entrée en vigueur au 01.01.2007)
 [^3]: Historique: Modif. 2 du 17.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Introduction Art. 9a; entrée en vigueur au 01.01.2015; Introduction Art. 9b; entrée en vigueur au 01.01.2015)
 [^4]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 [^5]: Historique: Modif. 1 du 31.01.2007 (Introduction Al. 2; entrée en vigueur au 01.01.2007)
