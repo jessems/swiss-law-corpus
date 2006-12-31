@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/113701/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/113720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -63,7 +63,8 @@ Vorschriften des Bundes.
 2 Die Anerkennung von Diplomen und Titeln der Studiengänge, die nicht vom Bund geregelt sind, richtet
 
 sich nach der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von
-Ausbildungsabschlüssen [BSG 439.18].
+Ausbildungsabschlüssen [Aufgehoben durch GRB vom 31. 1. 2007 betreffend den Beitritt des Kantons Bern zur
+interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen, BSG 439.18].
 Art. 4
 Forschungs-, Entwicklungs- und Dienstleistungsverträge
 1 Die Rektorin oder der Rektor sowie die Departementsleiterinnen und Departementsleiter können mit
@@ -77,6 +78,7 @@ der Rektorin oder dem Rektor zu genehmigen.
 
 der Ausgabenbefugnisse gemäss Artikel 10 der Verordnung vom 15. Oktober 2003 über die Besondere
 Rechnung der Berner Fachhochschule [BSG 621.13] von der Rektorin oder dem Rektor zu genehmigen.
+
 4 Sofern nichts anderes vereinbart ist, gehen die durch die Aufträge finanzierten materiellen und ideellen
 
 Güter in das Eigentum der Berner Fachhochschule über.
@@ -303,6 +305,26 @@ Beschäftigungsgrad der letzten fünf Jahre.
 
 sowie für die Jahresarbeitszeiterfassung gilt der aktuelle tatsächliche Beschäftigungsgrad innerhalb der
 Bandbreite.
+Art. 22b [Eingefügt am 13. 9. 2006]
+Finanzielle Abgeltung von Ferienguthaben
+Die Rektorin oder der Rektor kann auf Antrag der zuständigen Departementsleiterin oder des zuständigen
+Departementsleiters die finanzielle Abgeltung von Ferienguthaben im Einzelfall bewilligen, wenn
+a
+
+sie aufgrund von Aufträgen Dritter entstanden sind,
+
+b
+
+sie aus betrieblichen Gründen nicht bezogen werden können,
+
+c
+
+ein Übertrag auf das Langzeitkonto gemäss Artikel 160a PV nicht zweckmässig ist und
+
+d
+
+die Abgeltung aus Drittmitteln finanziert werden kann.
+
 Art. 23
 Funktionsbezeichnung
 1 Dozentinnen und Dozenten mit einem Beschäftigungsgrad von über 50 Prozent sind berechtigt, die
@@ -337,6 +359,7 @@ die Rektorin oder der Rektor.
 3 Einer Dozentin oder einem Dozenten können im Verlauf ihrer oder seiner Anstellung an der Berner
 
 Fachhochschule insgesamt maximal 18 Monate Urlaub gewährt werden.
+
 Art. 26
 2. Gesuch, Berichterstattung
 1 Die Dozentin oder der Dozent hat das Urlaubsgesuch mindestens sechs Monate vor Beginn des Urlaubs
@@ -348,7 +371,6 @@ der Rektorin oder dem Rektor auf dem Dienstweg einzureichen.
 3 Nach Ablauf eines Urlaubs ist der Rektorin oder dem Rektor auf dem Dienstweg darüber Bericht zu
 
 erstatten.
-
 Art. 27
 3. Voraussetzungen
 1 Die Voraussetzungen für die Gewährung eines Forschungs- und Bildungsurlaubs sind
@@ -507,7 +529,6 @@ oder dem Nebenbeschäftigten zu regeln.
 4 Eine Pauschalierung der Entschädigung auf Grund von Richtwerten ist zulässig. Die
 
 Departementsleiterin oder der Departementsleiter legt die Richtwerte fest.
-
 3.2.3 Lehrbeauftragte
 Art. 37 [Fassung vom 28. 6. 2006]
 1 Lehrbeauftragte sind Dozentinnen und Dozenten mit einem bestimmten Lehrauftrag, der in der Regel
@@ -569,7 +590,6 @@ Art. 42
 1 Hilfsassistentinnen und Hilfsassistenten unterstützen die Dozentinnen und Dozenten bei der Erfüllung
 
 deren Aufgaben, wirken mit in der Projektarbeit oder betreuen selbständig bestimmte Aufgabenbereiche.
-
 2 Die Anstellung als Hilfsassistentin oder als Hilfsassistent setzt voraus
 
 a
@@ -627,6 +647,7 @@ Auflösung des Dienstverhältnisses
 Fristen müssen gewahrt werden, wobei eine der Anstellung aus Drittmitteln unmittelbar vorangehende
 Anstellung aus ordentlichen Mitteln der Berner Fachhochschule für die Berechnung der Anstellungsdauer
 mitgerechnet wird:
+
 a
 
 bei einer Anstellungsdauer bis zu einem Jahr: ein Monat,
@@ -645,7 +666,6 @@ insbesondere im Auslaufen der Drittmittel.
 3 Das Anstellungsverhältnis kann von beiden Parteien fristlos aufgelöst werden, wenn wichtige Gründe
 
 vorliegen.
-
 3.3 Studierende
 3.3.1 Allgemeines
 Art. 47
@@ -851,6 +871,7 @@ Art. 60
 1 In Studiengängen, für welche Zulassungsbeschränkungen angeordnet worden sind, entscheidet die
 
 Eignung der Studienanwärterinnen und Studienanwärter über die Vergebung der Studienplätze.
+
 2 Die Eignungsabklärung erfolgt durch fachbezogene Eignungsprüfungen vor dem oder während des
 
 Studiums.
@@ -861,7 +882,6 @@ von der Erziehungsdirektion genehmigt wird.
 3.3.3 ... [Aufgehoben am 28. 6. 2006]
 Art. 61
 ... [Aufgehoben am 28. 6. 2006]
-
 3.3.4 Rahmenreglement für Kompetenznachweise [Fassung vom 28. 6. 2006]
 Art. 62
 Der Schulrat erlässt ein Rahmenreglement für Kompetenznachweise [Fassung vom 28. 6. 2006] sowie die
@@ -902,27 +922,25 @@ Mitarbeiter der Berner Fachhochschule sind.
 3 Die Entschädigungen werden aus den ordentlichen Mitteln der Berner Fachhochschule bestritten.
 4 Im Übrigen gilt die Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der
 
-Mitglieder staatlicher Kommissionen. [BSG 152.256]. [Fassung vom 28. 6. 2006]
+Mitglieder staatlicher Kommissionen [BSG 152.256]. [Fassung vom 28. 6. 2006]
 4.3 Studienjahr
-Art. 66
-1 Das Studienjahr dauert vom 1. September bis zum 31. August des jeweils folgenden Jahres. Es
+Art. 66 [Fassung vom 28. 6. 2006]
+1 Das Studienjahr dauert vom 1. August bis zum 31. Juli des jeweils folgenden Jahres. Es unterteilt sich in
 
-unterteilt sich in zwei Semester.
-2 Die Gliederung des Studienjahres ist innerhalb der Berner Fachhochschule unter Berücksichtigung
+zwei Semester.
+2 Das erste Semester dauert vom 1. August bis 31. Januar, das zweite Semester vom 1. Februar bis 31.
 
-überregionaler Koordinationsbestrebungen grundsätzlich einheitlich. Den speziellen Bedürfnissen der
-einzelnen Departemente kann Rechnung getragen werden. Die Fachhochschulleitung legt die Gliederung
-des Studienjahres fest.
+Juli.
 3 Die weitere Gliederung des Studienjahrs ist innerhalb der Berner Fachhochschule unter
 
 Berücksichtigung überregionaler Koordinationsbestrebungen grundsätzlich einheitlich. Den speziellen
+
 Bedürfnissen der einzelnen Departemente kann Rechnung getragen werden. Die Rektorin oder der Rektor
-legt die weitere Gliederung des Studienjahrs fest. [Eingefügt am 28. 6. 2006]
+legt die weitere Gliederung des Studienjahrs fest.
 5. Planung und Finanzierung
 5.1 Allgemeine Bestimmungen
 Art. 67
 Grundsatz
-
 1 Die Fachhochschulplanung berücksichtigt die Legislatur- und Finanzplanung des Kantons, die
 
 Bedürfnisse der angegliederten Bildungsinstitutionen, die Zielvorgaben des Bundes und soweit möglich die
@@ -974,6 +992,7 @@ b
 am Departement für Wirtschaft und Verwaltung, Gesundheit, Soziale Arbeit 200 Franken.
 
 Art. 72
+
 Studiengebühren für das Bachelor- und Masterstudium [Fassung vom 28. 6. 2006]
 1 Die Studiengebühr für das Bachelor- und Masterstudium [Fassung vom 28. 6. 2006] beträgt 600 Franken
 
@@ -985,7 +1004,6 @@ Beitritt des Kt. Bern zur interkantonalen Fachhochschulvereinbarung vom 12. 6. 2
 3 Bei Abbruch des Studiums werden in der Regel keine Gebühren zurückerstattet. Über Ausnahmen
 
 entscheidet die Departementsleiterin oder der Departementsleiter. [Eingefügt am 28. 6. 2006]
-
 Art. 73 [Fassung vom 28. 6. 2006]
 Gebührenbefreiung
 Studierende, die an einer anderen Fachhochschule oder universitären Hochschule immatrikuliert sind und
@@ -1031,6 +1049,7 @@ Art. 79 [Fassung vom 13. 4. 2005]
 die Mitarbeiterinnen und Mitarbeiter der Berner Fachhochschule jährlich eine Abgabe von einem Promille
 ihres Jahresgehaltes (13 Monatsgehälter, ohne Sozialzulagen) zur Unterstützung der im Statut
 bezeichneten sozialen und kulturellen sowie Sporteinrichtungen.
+
 2 Die Studentinnen und Studenten entrichten pro Semester eine Abgabe von 24 Franken für die im Statut
 
 bezeichneten sozialen, kulturellen sowie Sporteinrichtungen.
@@ -1040,7 +1059,6 @@ Zusammensetzung, Wahl, Stellung
 1 Die Rekurskommission der Berner Fachhochschule besteht aus fünf stimmberechtigten Mitgliedern. Sie
 
 steht unter dem Vorsitz eines Mitglieds, das über eine juristische Ausbildung verfügt und nicht der Berner
-
 Fachhochschule angehört.
 2 Die weiteren Mitglieder setzen sich zusammen aus
 
@@ -1094,6 +1112,7 @@ Art. 84
 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1]:
 3. Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV) [BSG 430.251.0]:
 Art. 85
+
 Aufhebung eines Erlasses
 Folgender Erlass wird aufgehoben:
 Verordnung vom 13. Januar 1999 über die Berner Fachhochschule (BSG 435.411.11)
@@ -1168,6 +1187,8 @@ Fahrzeug-Elektriker/inElektroniker/in
 
 Fahrzeugschlosser/in
 
+teilweise verwandte Berufe
+
 64205
 
 Konstrukteur/in
@@ -1183,8 +1204,6 @@ Motorgerätemechaniker/in
 46203
 
 Motorradmechaniker/in
-
-teilweise verwandte Berufe
 
 47408
 
@@ -1483,6 +1502,9 @@ Chemielaborant/in
 
 Chemikant/in
 
+Studiengang Informatik
+verwandte Berufe
+
 70200
 
 Detailhandelsangestellte/r
@@ -1498,9 +1520,6 @@ Drucktechnologe/in
 47412
 
 Elektromonteur/in
-
-Studiengang Informatik
-verwandte Berufe
 
 46502
 
@@ -1793,6 +1812,11 @@ Physiklaborant/in
 
 Polymechaniker/in
 
+Studiengang Maschinentechnik
+verwandte Berufe
+
+teilweise verwandte Berufe
+
 47702
 
 Sanitärmonteur/in
@@ -1804,11 +1828,6 @@ Technische/r Modellbauer/in
 25704
 
 Textilmechaniker/in
-
-Studiengang Maschinentechnik
-verwandte Berufe
-
-teilweise verwandte Berufe
 
 49702
 
@@ -1951,6 +1970,11 @@ Radiologie, dipl. SRK
 
 Fahrzeugschlosser/in
 
+Studiengang Mikrotechnik
+verwandte Berufe
+
+teilweise verwandter Beruf
+
 40311
 
 Feinwerkoptiker/in
@@ -1962,11 +1986,6 @@ Fotolaborant/in
 64103
 
 Geomatiker/in
-
-Studiengang Mikrotechnik
-verwandte Berufe
-
-teilweise verwandter Beruf
 
 41304
 
@@ -2095,6 +2114,7 @@ Verwandt sind alle Berufsabschlüsse mit einer kaufmännischen oder technischen 
 Kandidatinnen und Kandidaten mit einer gymnasialen Matur ist ein Jahr Berufserfahrung erforderlich.
 DEPARTEMENT ARCHITEKTUR, BAU UND HOLZ
 Studiengang Architektur
+
 verwandter Beruf
 
 64004
@@ -2226,11 +2246,11 @@ Studiengang Konservierung
 Verwandt sind Berufsabschlüsse in einem für die Konservierung relevanten Handwerk. Andere
 Kandidatinnen und Kandidaten absolvieren ein einjähriges geregeltes und qualifizierendes Fachpraktikum.
 Eignungsabklärung obligatorisch.
+
 Studiengang Kunst
 Verwandt sind alle Berufsabschlüsse. Eignungsabklärung obligatorisch.
 Studiengänge in Musik
 Verwandt sind alle Berufsabschlüsse. Eignungsabklärung obligatorisch.
-
 Studiengang Musik und Medienkunst
 Verwandt sind alle Berufsabschlüsse. Eignungsabklärung obligatorisch.
 Studiengang Schauspiel
@@ -2357,6 +2377,8 @@ Studiengang Forstwirtschaft
 Studiengang Lebensmitteltechnologie
 verwandte Berufe
 
+teilweise verwandter Beruf
+
 21502
 
 Käser/in (bis 2003)
@@ -2364,8 +2386,6 @@ Käser/in (bis 2003)
 21602
 
 Molkerist/in (bis 2003)
-
-teilweise verwandter Beruf
 
 21603
 
@@ -2483,8 +2503,8 @@ Anhang 2
 Zu Artikel 52 Absatz 2 Fachhochschulverordnung
 Gleichwertige schulische Vorbildung und Berufsausbildung / mit der Berufs-, gymnasialen oder
 Fachmaturität vergleichbare Abschlüsse
-1. Anerkennung schulischer Vorbildungen
 
+1. Anerkennung schulischer Vorbildungen
 1.1 Als gleichwertig mit dem von der EDK anerkannten Fachmaturitätszeugnis gelten auch
 Abschlüsse einer von der EDK anerkannten 3-jährigen Diplom- sowie Fachmittelschule.
 1.2 Für die kantonal geregelten Studiengänge im Bereich Musik und Theater, Soziale Arbeit,
@@ -2514,4 +2534,6 @@ BAG 04–30, in Kraft am 1. 7. 2004 bzw. 1. 9. 2004 und 1. 12. 2004
 13.4.2005 V
 über die deutschsprachige Pädagogische Hochschule, BAG 05-34 (Art. 63), in Kraft am 1. 9. 2005
 28.6.2006 V
-BAG 06–78, in Kraft am 1. 9. 2006
+BAG 06–78, in Kraft am 1. 9. 2006 bzw. 1. 8. 2007 (Art. 66 Absätze 1 und 2
+13.9.2006 V
+Personalverordnung, BAG 06–100 (II.), in Kraft am 1. 1. 2007
