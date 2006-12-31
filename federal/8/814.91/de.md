@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Bundesgesetz vom 21. März 2003 über die Gentechnik im Ausserhumanbereich (Gentechnikgesetz, GTG)"
 short: "GTG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 814.91
 
 (Gentechnikgesetz, GTG)
-vom 21. März 2003 (Stand am 22. Dezember 2003)
+vom 21. März 2003 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 74, 118 und 120 der Bundesverfassung1,
@@ -94,7 +94,6 @@ Vorsorge- und Verursacherprinzip
 1 Im Sinne der Vorsorge sind Gefährdungen und Beeinträchtigungen durch gentech-
 
 nisch veränderte Organismen frühzeitig zu begrenzen.
-
 2 Wer Massnahmen nach diesem Gesetz verursacht, trägt die Kosten dafür.
 
 Art. 3
@@ -121,13 +120,12 @@ Begriffe
 
 mehrung oder zur Weitergabe von Erbmaterial fähig sind. Ihnen gleichgestellt sind
 Gemische, Gegenstände oder Erzeugnisse, die solche Einheiten enthalten.
-
 2 Gentechnisch veränderte Organismen sind Organismen, deren genetisches Material
 
 so verändert worden ist, wie dies unter natürlichen Bedingungen durch Kreuzen oder
 natürliche Rekombination nicht vorkommt.
-
 3 Beeinträchtigungen sind durch gentechnisch veränderte Organismen verursachte
+
 schädliche oder lästige Einwirkungen auf den Menschen, die Tiere und die Umwelt.
 4 Als Umgang gilt jede Tätigkeit im Zusammenhang mit Organismen, insbesondere
 
@@ -137,7 +135,6 @@ Halten, Verwenden, Lagern, Transportieren oder Entsorgen.
 
 sondere das Verkaufen, Tauschen, Schenken, Vermieten, Verleihen und Zusenden
 zur Ansicht sowie die Einfuhr; nicht als Inverkehrbringen gilt die Abgabe für Tätigkeiten in geschlossenen Systemen und für Freisetzungsversuche.
-
 6 Anlagen sind Bauten, Verkehrswege und andere ortsfeste Einrichtungen sowie
 
 Terrainveränderungen. Den Anlagen sind Geräte, Maschinen, Fahrzeuge, Schiffe
@@ -190,12 +187,10 @@ von Absatz 1 nicht in anderer Weise verletzt werden können.
 
 veränderte Organismen, die bestimmungsgemäss in der Umwelt
 verwendet werden sollen, dürfen nur in Verkehr gebracht werden, wenn sie keine
-gentechnisch eingebrachten Resistenzgene gegen in der Human- und Veterinärmedizin eingesetzte Antibiotika enthalten und wenn auf Grund von Versuchen im
-geschlossenen System und von Freisetzungsversuchen belegt ist, dass sie:
+gentechnisch eingebrachten Resistenzgene gegen in der Human- und Veterinärmedizin eingesetzte Antibiotika enthalten und wenn auf Grund von Versuchen im geschlossenen System und von Freisetzungsversuchen belegt ist, dass sie:
 a.
 
-die Population geschützter oder für das betroffene Ökosystem wichtiger
-Organismen nicht beeinträchtigen;
+die Population geschützter oder für das betroffene Ökosystem wichtiger Organismen nicht beeinträchtigen;
 
 b.
 
@@ -244,10 +239,7 @@ Achtung der Würde der Kreatur
 1 Bei Tieren und Pflanzen darf durch gentechnische Veränderungen des Erbmaterials
 
 die Würde der Kreatur nicht missachtet werden. Diese wird namentlich missachtet,
-wenn artspezifische Eigenschaften, Funktionen oder Lebensweisen erheblich beeinträchtigt werden und dies nicht durch überwiegende schutzwürdige Interessen
-gerechtfertigt ist. Bei der Bewertung der Beeinträchtigung ist dem Unterschied
-zwischen Tieren und Pflanzen Rechnung zu tragen.
-
+wenn artspezifische Eigenschaften, Funktionen oder Lebensweisen erheblich beeinträchtigt werden und dies nicht durch überwiegende schutzwürdige Interessen gerechtfertigt ist. Bei der Bewertung der Beeinträchtigung ist dem Unterschied zwischen Tieren und Pflanzen Rechnung zu tragen.
 2 Ob die Würde der Kreatur missachtet ist, wird im Einzelfall anhand einer Abwä-
 
 gung zwischen der Schwere der Beeinträchtigung von Tieren und Pflanzen und der
@@ -295,6 +287,7 @@ Tätigkeiten in geschlossenen Systemen
 
 freisetzen (Art. 11) noch in Verkehr bringen darf (Art. 12), muss alle Einschliessungsmassnahmen treffen, die insbesondere wegen der Gefährlichkeit der Organismen für Mensch, Tier und Umwelt notwendig sind.
 2 Der Bundesrat führt für Tätigkeiten in geschlossenen Systemen eine Melde- oder
+
 Bewilligungspflicht ein.
 
 4
@@ -333,10 +326,9 @@ Inverkehrbringen
 1 Gentechnisch veränderte Organismen dürfen nur mit einer Bewilligung des Bundes
 
 in Verkehr gebracht werden.
-
 2 Der Bundesrat bestimmt die Anforderungen und das Verfahren und regelt die
-Information der Öffentlichkeit.
 
+Information der Öffentlichkeit.
 Art. 13
 
 Überprüfung von Bewilligungen
@@ -348,7 +340,7 @@ werden können.
 
 Inhaberinnen und Inhaber von Bewilligungen müssen neue Erkenntnisse,
 welche zu einer neuen Beurteilung von Gefährdungen oder Beeinträchtigungen
-führen könnten, der bewilligenden Behörde von sich aus bekanntgeben, sobald sie
+führen könnten, der bewilligenden Behörde von sich aus bekannt geben, sobald sie
 davon Kenntnis haben.
 Art. 14
 
@@ -380,8 +372,7 @@ Information der Abnehmerinnen und Abnehmer
 oder den Abnehmer:
 a.
 
-über deren Eigenschaften, die für die Anwendung der Artikel 6–9 von
-Bedeutung sind, informieren;
+über deren Eigenschaften, die für die Anwendung der Artikel 6–9 von Bedeutung sind, informieren;
 
 b.
 
@@ -400,11 +391,10 @@ Trennung des Warenflusses
 
 Sorgfalt walten lassen, um unerwünschte Vermischungen mit gentechnisch nicht
 veränderten Organismen zu vermeiden.
-
 2 Der Bundesrat erlässt Bestimmungen über die Trennung des Warenflusses und
+
 über Vorkehrungen zur Vermeidung von Verunreinigungen. Er berücksichtigt dabei
 übernationale Empfehlungen sowie die Aussenhandelsbeziehungen.
-
 Art. 17
 
 Kennzeichnung
@@ -421,24 +411,29 @@ bestimmt die Einzelheiten.
 
 Bundesrat legt für Gemische, Gegenstände und Erzeugnisse, die unbeabsichtigt Spuren gentechnisch veränderter Organismen enthalten, Schwellenwerte
 fest, unterhalb derer keine Kennzeichnung erforderlich ist.
+
 3 Spuren gentechnisch veränderter Organismen gelten als unbeabsichtigt, wenn die
 
 Kennzeichnungspflichtigen nachweisen, dass sie die Warenflüsse sorgfältig kontrolliert und erfasst haben.
+4 Der
 
-4 Der Bundesrat regelt die Kennzeichnung von Erzeugnissen, insbesondere von
+Bundesrat regelt die Kennzeichnung von Erzeugnissen, insbesondere von
 Lebensmitteln und Zusatzstoffen, die aus gentechnisch veränderten Organismen
 gewonnen wurden.
-5 Er regelt, wie Organismen, die nicht gentechnisch verändert sind, als solche gekennzeichnet werden können, wenn sie in Verkehr gebracht werden. Er erlässt auch
-Vorschriften über den Schutz vor Missbräuchen einer solchen Kennzeichnung.
 
+5 Er regelt, wie Organismen, die nicht gentechnisch verändert sind, als solche ge-
+
+kennzeichnet werden können, wenn sie in Verkehr gebracht werden. Er erlässt auch
+Vorschriften über den Schutz vor Missbräuchen einer solchen Kennzeichnung.
 6
 
 Gentechnikgesetz
 
 814.91
 
-6 Beim Erlass der Vorschriften dieses Artikels berücksichtigt der Bundesrat übernationale Empfehlungen sowie die Aussenhandelsbeziehungen.
+6 Beim Erlass der Vorschriften dieses Artikels berücksichtigt der Bundesrat über-
 
+nationale Empfehlungen sowie die Aussenhandelsbeziehungen.
 Art. 18
 
 Aktenzugang und Information der Öffentlichkeit
@@ -493,6 +488,12 @@ f.
 
 im Zusammenhang mit Bewilligungsverfahren öffentliche Anhörungen vorsehen.
 
+7
+
+814.91
+
+Schutz des ökologischen Gleichgewichts
+
 3. Kapitel: Vollzug
 Art. 20
 
@@ -501,21 +502,16 @@ Vollzugskompetenzen
 1 Der Bund vollzieht dieses Gesetz. Der Bundesrat erlässt die Ausführungsvorschrif-
 
 ten.
+2 Der
 
-7
-
-814.91
-
-Schutz des ökologischen Gleichgewichts
-
-2 Der Bundesrat kann den Kantonen bestimmte Vollzugsaufgaben nach diesem
+Bundesrat kann den Kantonen bestimmte Vollzugsaufgaben nach diesem
 Gesetz übertragen, soweit diese nicht bereits nach anderen Bundesgesetzen, die
 namentlich den Umgang mit Gegenständen und Erzeugnissen regeln, den Kantonen
 zugewiesen sind.
+
 3 Der Bundesrat kann bestimmte Vollzugsaufgaben auch Organisationen und Perso-
 
 nen des öffentlichen oder privaten Rechts übertragen.
-
 4 Die Kosten von Massnahmen, welche die Behörden zur Abwehr einer unmittelbar
 
 drohenden Gefährdung oder Beeinträchtigung sowie zu deren Feststellung und
@@ -554,7 +550,14 @@ men, die sich mit Fragen der Biotechnologie befassen.
 4 Sie führt den Dialog mit der Öffentlichkeit. Sie erstattet dem Bundesrat periodisch
 
 Bericht über ihre Tätigkeit.
+
+8
+
+Gentechnikgesetz
+
 Art. 23
+
+814.91
 
 Eidgenössische Ethikkommission für die Biotechnologie
 im Ausserhumanbereich
@@ -564,13 +567,6 @@ im Ausserhumanbereich
 gie im Ausserhumanbereich. Sie setzt sich zusammen aus verwaltungsexternen
 Fachleuten der Ethik sowie weiteren Personen aus anderen Fachrichtungen, welche
 über wissenschaftliche oder praktische Kenntnisse der Ethik verfügen. In der Kommission müssen unterschiedliche ethische Ansätze vertreten sein.
-
-8
-
-Gentechnikgesetz
-
-814.91
-
 2 Die Kommission verfolgt und beurteilt aus ethischer Sicht die Entwicklungen und
 
 Anwendungen der Biotechnologie und nimmt zu damit verbundenen wissenschaftlichen und gesellschaftlichen Fragen aus ethischer Sicht Stellung.
@@ -590,7 +586,6 @@ Unterlagen einsehen, Auskünfte erheben sowie weitere Sachverständige beiziehen
 4 Sie arbeitet mit anderen eidgenössischen und kantonalen Kommissionen zusam-
 
 men, die sich mit Fragen der Biotechnologie befassen.
-
 5 Sie führt den Dialog mit der Öffentlichkeit über ethische Fragen der Biotechnolo-
 
 gie. Sie erstattet dem Bundesrat periodisch Bericht über ihre Tätigkeit.
@@ -598,16 +593,21 @@ Art. 24
 
 Auskunftspflicht; Vertraulichkeit
 
-1 Jede
+1 Jede Person ist verpflichtet, den Behörden die für den Vollzug erforderlichen
 
-Person ist verpflichtet, den Behörden die für den Vollzug erforderlichen
 Auskünfte zu erteilen und nötigenfalls Abklärungen durchzuführen oder zu dulden.
-2 Der Bundesrat kann anordnen, dass Verzeichnisse mit Angaben über die Art,
+2 Der
+
+Bundesrat kann anordnen, dass Verzeichnisse mit Angaben über die Art,
 Menge und Beurteilung von gentechnisch veränderten Organismen geführt, aufbewahrt und auf Verlangen den Behörden zur Verfügung gestellt werden.
-3 Der Bund führt Erhebungen über den Umgang mit gentechnisch veränderten
+
+3 Der
+
+Bund führt Erhebungen über den Umgang mit gentechnisch veränderten
 Organismen durch. Der Bundesrat bestimmt, welche Angaben über gentechnisch
 veränderte Organismen, die auf Grund anderer Bundesgesetze erhoben werden, der
 Bundesbehörde zur Verfügung zu stellen sind, welche die Erhebung durchführt.
+
 4 Angaben,
 
 an deren Geheimhaltung ein schutzwürdiges Interesse besteht, wie
@@ -619,43 +619,36 @@ Gebühren
 Der Bundesrat setzt die Gebühren für den Vollzug durch die Bundesbehörden fest
 und kann den Rahmen für die kantonalen Gebühren bestimmen. Er kann Ausnahmen
 von der Gebührenpflicht vorsehen.
-Art. 26
-
-Förderung der Forschung, des öffentlichen Dialogs
-und der Ausbildung
-
-1 Der Bund kann Forschungsarbeiten und Technologiefolgenabschätzungen in
-Auftrag geben oder unterstützen.
-2 Er fördert die Kenntnisse der Bevölkerung und den öffentlichen Dialog über den
-
-Einsatz sowie die Chancen und Risiken der Biotechnologie.
 
 9
 
 814.91
+Art. 26
 
 Schutz des ökologischen Gleichgewichts
 
+Förderung der Forschung, des öffentlichen Dialogs
+und der Ausbildung
+
+1 Der
+
+Bund kann Forschungsarbeiten und Technologiefolgenabschätzungen in
+Auftrag geben oder unterstützen.
+
+2 Er fördert die Kenntnisse der Bevölkerung und den öffentlichen Dialog über den
+
+Einsatz sowie die Chancen und Risiken der Biotechnologie.
 3 Er kann die Aus- und Weiterbildung der mit Aufgaben nach diesem Gesetz betrau-
 
 ten Personen fördern.
 
 4. Kapitel: Rechtspflege
-Art. 27
+Art. 275
 
 Beschwerdeverfahren
 
-1 Das Beschwerdeverfahren richtet sich nach dem Bundesgesetz vom 20. Dezember
-
-19685 über das Verwaltungsverfahren und nach dem Bundesrechtspflegegesetz vom
-16. Dezember 19436.
-
-2 Gegen Verfügungen eines Bundesamtes in Anwendung dieses Gesetzes kann bei
-der zuständigen Rekurskommission Beschwerde geführt werden. Dasselbe gilt für
-Verfügungen letzter kantonaler Instanzen oder Dritter, die Vollzugsaufgaben wahrnehmen.
-3 Die zuständige Rekurskommission hört vor ihrem Entscheid die betroffenen Bun-
-
-desämter an.
+Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die
+Bundesrechtspflege.
 Art. 28
 
 Verbandsbeschwerde
@@ -671,10 +664,10 @@ Art. 29
 
 Behördenbeschwerde
 
-1 Das Bundesamt für Umwelt, Wald und Landschaft ist berechtigt, gegen Verfügun-
+1 Das Bundesamt für Umwelt6 ist berechtigt, gegen Verfügungen von kantonalen
 
-gen von kantonalen Behörden in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.
-
+Behörden in Anwendung dieses Gesetzes und seiner Ausführungserlasse die
+Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.
 2 Die gleiche Berechtigung steht auch Kantonen zu, soweit Beeinträchtigungen aus
 
 Nachbarkantonen auf ihr Gebiet strittig sind.
@@ -694,18 +687,20 @@ Umgang wegen der Veränderung des genetischen Materials entstehen.
 
 10
 
-SR 172.021
-SR 173.110
+Fassung gemäss Anhang Ziff. 93 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 Gentechnikgesetz
 
 814.91
 
 2 Für den Schaden, der land- und forstwirtschaftlichen Betrieben oder Konsumenten
+
 von Produkten dieser Betriebe durch erlaubt in Verkehr gebrachte gentechnisch
 veränderte Organismen wegen der Veränderung des genetischen Materials entsteht,
 haftet ausschliesslich die bewilligungspflichtige Person, wenn die Organismen:
-
 a.
 
 in land- oder forstwirtschaftlichen Hilfsstoffen enthalten sind; oder
@@ -716,7 +711,7 @@ aus solchen Hilfsstoffen stammen.
 
 3 Bei der Haftung nach Absatz 2 bleibt der Rückgriff auf Personen, die solche Orga-
 
-nismen unsachgemäss behandelt oder sonstwie zur Entstehung oder Verschlimmerung des Schadens beigetragen haben, vorbehalten.
+nismen unsachgemäss behandelt oder sonst wie zur Entstehung oder Verschlimmerung des Schadens beigetragen haben, vorbehalten.
 4 Wird ein Schaden durch alle übrigen erlaubt in Verkehr gebrachten gentechnisch
 
 veränderten Organismen wegen der Veränderung des genetischen Materials verursacht, so haftet die bewilligungspflichtige Person, wenn die Organismen fehlerhaft
@@ -742,7 +737,6 @@ der Zeitpunkt, in dem sie in Verkehr gebracht wurden.
 6 Ein Produkt aus gentechnisch veränderten Organismen ist nicht allein deshalb
 
 fehlerhaft, weil später ein verbessertes Produkt in Verkehr gebracht wurde.
-
 7 Der Schaden muss entstanden sein, wegen:
 
 a.
@@ -783,9 +777,9 @@ SR 220
 Schutz des ökologischen Gleichgewichts
 
 2 Sind die zerstörten oder beschädigten Umweltbestandteile nicht Gegenstand eines
+
 dinglichen Rechts oder ergreift der Berechtigte die nach den Umständen gebotenen
 Massnahmen nicht, so steht der Ersatzanspruch dem zuständigen Gemeinwesen zu.
-
 Art. 32
 
 Verjährung
@@ -814,7 +808,6 @@ Beweiserleichterung
 1 Der Beweis des Ursachenzusammenhanges obliegt der Person, die Schadenersatz
 
 beansprucht.
-
 2 Kann dieser Beweis nicht mit Sicherheit erbracht werden oder kann der Person, der
 
 er obliegt, die Beweisführung nicht zugemutet werden, so kann sich das Gericht mit
@@ -830,8 +823,7 @@ Der Bundesrat kann zum Schutz von Geschädigten:
 
 a.
 
-den bewilligungs- oder meldepflichtigen Personen vorschreiben, dass sie
-ihre Haftpflicht durch Versicherung oder in anderer Form sicherstellen;
+den bewilligungs- oder meldepflichtigen Personen vorschreiben, dass sie ihre Haftpflicht durch Versicherung oder in anderer Form sicherstellen;
 
 b.
 
@@ -851,7 +843,7 @@ Gentechnikgesetz
 
 814.91
 
-6. Kapitel: Strafbestimmungen
+6. Kapitel: Strafbestimmungen8
 Art. 35
 1 Mit Gefängnis oder mit Busse wird bestraft, wer vorsätzlich
 
@@ -901,13 +893,11 @@ gentechnisch verändert» kennzeichnet (Art. 17 Abs. 5);
 
 j.
 
-besondere Vorschriften über den Umgang mit gentechnisch veränderten
-Organismen (Art. 19) verletzt.
+besondere Vorschriften über den Umgang mit gentechnisch veränderten Organismen (Art. 19) verletzt.
 
 2 Werden dadurch Menschen, Tiere oder die Umwelt in schwere Gefahr gebracht, so
 
 ist die Strafe Gefängnis.
-
 3 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs Monaten oder
 
 Busse.
@@ -918,32 +908,46 @@ Art. 36
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
+8
+
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+13
+
+814.91
+
+Schutz des ökologischen Gleichgewichts
+
 Art. 37
 
 Übergangsfrist für die Verwendung von Antibiotika-Resistenzgenen
 
 Resistenzgene gegen in der Human- und Veterinärmedizin eingesetzte Antibiotika
 dürfen in Freisetzungsversuchen noch bis 31. Dezember 2008 verwendet werden.
-13
-
-814.91
 Art. 38
-
-Schutz des ökologischen Gleichgewichts
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:8 1. Januar 2004
-Anhang Ziff. 3 und 4 Art. 54 Abs. 2 zweiter Satz: zu einem späteren Zeitpunkt
+Datum des Inkrafttretens: 1. Januar 20049
+Anhang Ziff. 4 Art. 54 Abs. 2 zweiter Satz: 1. August 200510
+Anhang Ziff. 3 Art. 7a, 7c und 29 Ziff. 1 Bst. abis und aquater: 2. Mai 200611
+die anderen Art. des Anhangs Ziff. 3: zu einem späteren Zeitpunkt
 
-8
+9
+10
+11
 
 14
 
 BRB vom 19. Nov. 2003 (AS 2003 4816)
+AS 2005 2601 2293
+AS 2006 1425
 
 Gentechnikgesetz
 
@@ -954,11 +958,11 @@ Anhang
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Strafgesetzbuch9
+1. Strafgesetzbuch12
 Art. 230bis
 ...
 
-2. Bundesgesetz vom 1. Juli 196610 über den Natur- und Heimatschutz
+2. Bundesgesetz vom 1. Juli 196613 über den Natur- und Heimatschutz
 Ingress
 ...
 Art. 1 Bst. d
@@ -970,24 +974,11 @@ Art. 20 Abs. 1 zweiter Satz
 Art. 25c
 ...
 
-3. Tierschutzgesetz vom 9. März 197811
-Ingress
-gestützt auf die Artikel 64, 80, 120 und 123 der Bundesverfassung12,
-in Ausführung mehrerer europäischer Übereinkommen13,
-nach Einsicht in die Botschaft des Bundesrates vom 9. Februar 197714,
-9
-10
-11
 12
 13
-14
 
 SR 311. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 451. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 455. Die hiernach aufgeführten Änd. treten zu einem späteren Zeitpunkt in Kraft.
-SR 101
-SR 0.452, 0.454, 0.456, 0.457, 0.458
-BBl 1977 I 1075
 
 15
 
@@ -995,28 +986,21 @@ BBl 1977 I 1075
 
 Schutz des ökologischen Gleichgewichts
 
+3. Tierschutzgesetz vom 9. März 197814
+Ingress
+gestützt auf die Artikel 64, 80, 120 und 123 der Bundesverfassung15,
+in Ausführung mehrerer europäischer Übereinkommen16,
+nach Einsicht in die Botschaft des Bundesrates vom 9. Februar 197717,
 Alle Gliederungstitel werden in Ziffern gesetzt
 (z. B. Erster Abschnitt wird 1. Abschnitt).
 Art. 2 Abs. 3
 3 Niemand darf ungerechtfertigt einem Tier Schmerzen, Leiden oder Schäden zufü-
 
 gen, es in Angst versetzen oder in anderer Weise seine Würde missachten.
-
-2a. Abschnitt: Zucht und gentechnische Veränderung von Tieren
+2a. Abschnitt
+...
 Art. 7a
-
-Züchten und Erzeugen von Tieren
-
-1 Die Anwendung natürlicher sowie gentechnischer oder anderer künstlicher Zucht-
-
-und Reproduktionsmethoden darf bei den Elterntieren und bei den Nachkommen
-keine durch das Zuchtziel bedingten und damit verbundenen Schmerzen, Leiden,
-Schäden oder Verhaltensstörungen verursachen; vorbehalten bleiben die Bestimmungen über Tierversuche.
-
-2 Der Bundesrat erlässt Vorschriften über das Züchten und Erzeugen von Tieren und
-bestimmt die Kriterien zur Beurteilung der Zulässigkeit von Zuchtzielen und Reproduktionsmethoden; dabei berücksichtigt er die Würde der Kreatur. Er kann die
-Zucht, das Erzeugen und das Halten von Tieren mit bestimmten Merkmalen verbieten.
-
+...
 Art. 7b
 
 Bewilligungspflicht für gentechnisch veränderte Tiere
@@ -1025,31 +1009,40 @@ Bewilligungspflicht für gentechnisch veränderte Tiere
 
 ter Tiere bedarf einer kantonalen Bewilligung. Das Bewilligungsverfahren richtet
 sich nach den Bestimmungen über Tierversuche und nach dem Gentechnikgesetz
-vom 21. März 200315.
+vom 21. März 200318.
 2 Der Bundesrat kann nach Anhören der interessierten Kreise, der Eidgenössischen
+
 Ethikkommission für die Biotechnologie im Ausserhumanbereich, der Eidgenössischen Fachkommission für biologische Sicherheit und der Eidgenössischen Kommission für Tierversuche (Art. 19) Kriterien für die Güterabwägung beim Erzeugen,
 Züchten, Halten, Handeln und Verwenden gentechnisch veränderter Tiere festlegen.
-3 Er kann Ausnahmen von der Bewilligungspflicht oder Vereinfachungen im Bewilligungsverfahren vorsehen, namentlich wenn feststeht, dass bei den Tieren keine
+3 Er kann Ausnahmen von der Bewilligungspflicht oder Vereinfachungen im Bewil-
+
+ligungsverfahren vorsehen, namentlich wenn feststeht, dass bei den Tieren keine
 durch das Erzeugen oder die Zucht bedingten Schmerzen, Leiden, Schäden oder
 Verhaltensstörungen auftreten und auch sonst der Würde der Kreatur Rechnung
 getragen wird.
+14
 
-Art. 7c
-
-Verbot abnormer Tiere
-
-Der Bundesrat kann das Erzeugen, Züchten, Halten, Handeln oder Verwenden von
-Tieren mit Abnormitäten im Körperbau und Verhalten verbieten.
 15
+16
+17
+18
 
 16
 
+SR 455. Die hiernach aufgeführten Änd. treten zu einem späteren Zeitpunkt in Kraft, mit
+Ausnahme von Art. 7a, 7c und 29 Ziff. 1 Bst. abis und aquater, eingefügt im genannten
+Erlass.
+SR 101
+SR 0.452, 0.454, 0.456, 0.457, 0.458
+BBl 1977 I 1075
 SR 814.91
 
 Gentechnikgesetz
 
 814.91
 
+Art. 7c
+...
 Art. 12 Abs. 2
 2 Handlungen nach Artikel 7b Absatz 1 sind verfahrensmässig Tierversuchen gleich-
 
@@ -1064,43 +1057,37 @@ Bundesrat bestellt eine Kommission von Fachleuten, die Eidgenössische
 Kommission für Tierversuche, die das Bundesamt für Veterinärwesen berät. Sie
 steht auch Kantonen für Grundsatzfragen und umstrittene Fälle zur Verfügung.
 2 Die Eidgenössische Kommission für Tierversuche arbeitet mit der Eidgenössischen
-Ethikkommission für die Biotechnologie im Ausserhumanbereich zusammen.
 
+Ethikkommission für die Biotechnologie im Ausserhumanbereich zusammen.
 Art. 19a Sachüberschrift und Abs. 4
 Dokumentationsstelle, Statistik und Information
 4 Das Bundesamt für Veterinärwesen informiert die Öffentlichkeit über Tierversu-
 
 che, namentlich über gentechnische Veränderungen an Tieren.
 Art. 22 Abs. 3
-
 3 Der Bundesrat kann weitere Handlungen an Tieren verbieten, insbesondere wenn
 
 sie die Würde der Kreatur missachten.
 Art. 29 Ziff. 1 Bst. abis, ater und aquater
 1. Wer vorsätzlich
-
-abis. Tiere vorschriftswidrig züchtet oder erzeugt (Art. 7a);
+abis. ...
 ater. vorschriftswidrig gentechnisch veränderte Tiere erzeugt, züchtet, hält, mit
 ihnen handelt oder sie verwendet (Art. 7b);
-aquater. vorschriftswidrig Tiere mit Abnormitäten in Körperbau und Verhalten erzeugt, züchtet, hält, handelt oder verwendet (Art. 7c);
+aquater. ...
 
-4. Umweltschutzgesetz vom 7. Oktober 198316
+4. Umweltschutzgesetz vom 7. Oktober 198319
 Ingress
 ...
-Art. 1 Abs. 1
-...
 
-16
+19
 
-SR 814.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. Art. 54
-Abs. 2 zweiter Satz tritt zu einem späteren Zeitpunkt in Kraft.
+SR 814.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 17
 
 814.91
-
-Schutz des ökologischen Gleichgewichts
-
+Art. 1 Abs. 1
+...
 Art. 4 Abs. 2
 ...
 Art. 7 Abs. 1, 5bis, 5ter, 5quater und 6ter
@@ -1123,19 +1110,20 @@ Art. 44 Abs. 3
 Art. 49 Abs. 2
 ...
 Art. 54 Abs. 2 und 3
-2 ... Betreffen die Verfügungen den Umgang mit Stoffen (Art. 26–29), so kann bei
-der Rekurskommission für Chemikalien Beschwerde geführt werden.
-
+...
 Art. 55 Abs. 1
 ...
-Art. 59a Sachüberschrift und Abs. 1 zweiter Satz, Abs. 2 Bst. d und 4
-...
+
 18
+
+Schutz des ökologischen Gleichgewichts
 
 Gentechnikgesetz
 
 814.91
 
+Art. 59a Sachüberschrift und Abs. 1 zweiter Satz, Abs. 2 Bst. d und 4
+...
 Art. 59abis
 ...
 Art. 59b Bst . a
@@ -1143,14 +1131,12 @@ Art. 59b Bst . a
 Art. 59c–59d
 ...
 Art. 60 Abs. 1 Bst. e–l
-l.
-
-Aufgehoben
-
+...
+l. Aufgehoben
 Art. 65 Abs. 2 erster Satz
 ...
 
-5. Gewässerschutzgesetz vom 24. Januar 199117
+5. Gewässerschutzgesetz vom 24. Januar 199120
 Ersatz von Ausdrücken
 ...
 Ingress
@@ -1158,16 +1144,11 @@ Ingress
 Art. 67
 ...
 
-6. Lebensmittelgesetz vom 9. Oktober 199218
+6. Lebensmittelgesetz vom 9. Oktober 199221
 Ingress
 ...
-Art. 9 Bst. b
-b.
-
-17
-18
-
-...
+20
+21
 
 SR 814.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 817.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -1178,7 +1159,12 @@ SR 817.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Schutz des ökologischen Gleichgewichts
 
-7. Epidemiengesetz vom 18. Dezember 197019
+Art. 9 Bst. b
+b.
+
+...
+
+7. Epidemiengesetz vom 18. Dezember 197022
 Ingress
 ...
 Art. 1 Abs. 3 und Abs. 4
@@ -1192,18 +1178,16 @@ Art. 29e
 Art. 35 Abs. 1 Bst. i
 Aufgehoben
 
-8. Landwirtschaftsgesetz vom 29. April 199820
+8. Landwirtschaftsgesetz vom 29. April 199823
 Ingress
 ...
 Art. 14 Abs. 1 Bst. e und Abs. 3
 ...
 Gliederungstitel vor Art. 27a
 ...
-Art. 27a
-...
 
-19
-20
+22
+23
 
 20
 
@@ -1214,16 +1198,18 @@ Gentechnikgesetz
 
 814.91
 
+Art. 27a
+...
 Art. 146a
 ...
 
-9. Waldgesetz vom 4. Oktober 199121
+9. Waldgesetz vom 4. Oktober 199124
 Ingress
 ...
 Art. 46 Abs. 1bis und 1ter
 ...
 
-10. Jagdgesetz vom 20. Juni 198622
+10. Jagdgesetz vom 20. Juni 198625
 Ingress
 ...
 Gliederungstitel vor Art. 24
@@ -1235,23 +1221,26 @@ Art. 25 Sachüberschrift
 Art. 25a
 ...
 
-11. Bundesgesetz vom 21. Juni 199123 über die Fischerei
-Ingress
-...
-Art. 26a–26b
-...
-21
-22
-23
+24
+25
 
 SR 921.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 922.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 923.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 21
 
 814.91
 
+Schutz des ökologischen Gleichgewichts
+
+11. Bundesgesetz vom 21. Juni 199126 über die Fischerei
+Ingress
+...
+Art. 26a–26b
+...
+
+26
+
 22
 
-Schutz des ökologischen Gleichgewichts
+SR 923.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
