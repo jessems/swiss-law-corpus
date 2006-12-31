@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "867.1"
 title: "Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/63237/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12046"
 format: "pdf"
 ---
@@ -298,11 +298,11 @@ Art. 18
 1 Ändern sich die Baukosten um 3 oder mehr Prozent gemäss dem in der Vollziehungsverordnung zu bezeichnenden
 Baukostenindex, passt die Anstalt auf den Beginn des folgenden Kalenderjahres die Versicherungswerte ohne neue
 Schätzung für alle Gebäude mit Neuwertversicherung dem neuen Stand der Baukosten an.
-2 Diese allgemeinen Anpassungen der Versicherungswerte sind vor-gängig im Amtsblatt anzuzeigen.
+2 Diese allgemeinen Anpassungen der Versicherungswerte sind vorgängig im Amtsblatt anzuzeigen.
 
 Art. 19
 
-4. bei in Ausführung begriffenen Bauten und Änderun-gen an bestehenden Bauten
+4. bei in Ausführung begriffenen Bauten und Änderungen an bestehenden Bauten
 
 1 Für Versicherungen zum steigenden Bauwert gelten als Versicherungswert:
 
@@ -892,12 +892,12 @@ Art. 58
 2. Speziell
 
 1 Wirkt sich die erhöhte Feuer-, Explosions- oder Elementarschadengefahr auf bereits vorhandene Nachbargebäude
-oder benachbart unter-gebrachte bewegliche Sachen aus, hat der Urheber der Gefahr die sich ergebenden
+oder benachbart untergebrachte bewegliche Sachen aus, hat der Urheber der Gefahr die sich ergebenden
 Prämienzuschläge auch für diese Gebäude und bewegliche Sachen zu bezahlen.
 2 Die Anstalt kann von einzelnen Versicherten Massnahmen zum Schutze der versicherten Objekte verlangen,
-insbesondere bei voraus-sehbaren Elementarschäden oder wenn feuerpolizeiliche Vorschriften nicht eingehalten
-werden. Bis solche Massnahmen durchgeführt sind, kann die Anstalt Prämienzuschläge sowie
-Deckungseinschränkungen verfügen.
+insbesondere bei voraussehbaren Elementarschäden oder wenn feuerpolizeiliche Vorschriften nicht eingehalten werden.
+Bis solche Massnahmen durchgeführt sind, kann die Anstalt Prämienzuschläge sowie Deckungseinschränkungen
+verfügen.
 3 Freiwillige Versicherungen und Spezialdeckungen kann die Anstalt nach den in der Schweiz bei der
 Privatversicherung üblichen Bedingungen anbieten.
 
@@ -1136,7 +1136,7 @@ Art. 81
 1 Die Anstalt ist berechtigt, vom Versicherten den Nachweis über die Höhe des Schadens zu verlangen; die
 Versicherungssumme bildet keinen Beweis für das Vorhandensein und den Wert der versicherten Sachen im Zeitpunkt
 des Schadenfalles.
-2 Dem Versicherten darf aus der Vergütung kein Gewinn über den er-satzpflichtigen Neuwert hinaus erwachsen.
+2 Dem Versicherten darf aus der Vergütung kein Gewinn über den ersatzpflichtigen Neuwert hinaus erwachsen.
 3 Waren und Naturerzeugnisse werden zum Marktpreis entschädigt.
 4 Ein persönlicher Liebhaberwert wird nur berücksichtigt, wenn dies ausdrücklich vereinbart ist.
 5 Für Schäden, die nicht oder nur mit unverhältnismässig hohen Kosten behoben werden können, wie beispielsweise
@@ -1259,7 +1259,7 @@ Art. 92
 
 Verzinsung
 
-1 Schadenvergütungen, die einen in der Vollziehungsverordnung fest-gesetzten Betrag übersteigen, werden vom Tage
+1 Schadenvergütungen, die einen in der Vollziehungsverordnung festgesetzten Betrag übersteigen, werden vom Tage
 des Schadenereignisses an bis zur Auszahlung, längstens jedoch für die Dauer eines Jahres bei Teilschäden und von
 zwei Jahren bei Totalschäden zum jeweiligen Zinsfuss der Nidwaldner Kantonalbank für erstrangige Hypotheken auf
 Wohnbauten ohne Zinseszins verzinst, sofern der Geschädigte den Entschädigungsbetrag vorleisten musste.
@@ -1451,8 +1451,8 @@ Art. 106
 
 Widerhandlungen
 
-1 Widerhandlungen gegen Vorschriften dieses Gesetzes und der zu-gehörigen Vollziehungsverordnung werden auf
-Antrag der Anstalt mit Busse oder Haft bestraft.
+1 Widerhandlungen gegen Vorschriften dieses Gesetzes und der zugehörigen Vollziehungsverordnung werden auf
+Antrag der Anstalt mit Busse 15 bestraft.
 2 Die Bestimmungen des Schweizerischen Strafgesetzbuches 7 finden sinngemäss Anwendung.
 
 IX.
@@ -1507,11 +1507,11 @@ Direktor
 
 Art. 110
 
-Neuwertschätzungen und Anschlussgebühren bezie-hungsweise Perimeterbeiträge
+Neuwertschätzungen und Anschlussgebühren beziehungsweise Perimeterbeiträge
 
 Art. 110
 
-Neuwertschätzungen und Anschlussgebühren bezie-hungsweise Perimeterbeiträge
+Neuwertschätzungen und Anschlussgebühren beziehungsweise Perimeterbeiträge
 
 Mehrwerte, die sich gegenüber den bisherigen Versicherungswerten wegen der Neuwertdeckung ergeben, dürfen nicht
 für Anschlussgebühren- und Perimeterbeitragsnachforderungen herangezogen werden.
@@ -1611,3 +1611,7 @@ Fassung gemäss Landratsbeschluss vom 10. Dezember 1997, A 1997, 2109, A 1998, 2
 14
 
 Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1461, A 2004, 56; in Kraft seit 1. Juli 2004
+
+15
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
