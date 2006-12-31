@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "543.100"
 title: "Gesetz über die berufliche Vorsorge"
 lang: "rm"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/44857/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44859/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8343"
 format: "pdf"
 ---
@@ -44,16 +44,8 @@ calculadas tenor ils custs e tenor la difficultad da la chaussa e ston vegnir pa
 retschaviders da las prestaziuns ubain da las persunas pertutgadas.
 Art.
 
-3
+3 5
 
-Giurisdicziun
-
-1 La dretgira administrativa giuditgescha sco unica instanza dispitas tranter instituziuns da prevenziun, patrunas e
-
-patruns e persunas autorisadas da far pretensiuns.
-2 Per la procedura vegnan applitgadas correspundentamain ils artitgels 10 ed 11 da l'ordinaziun davart la procedura en
-
-dispitas d'assicuranzas socialas 5 .
 Art.
 
 4
@@ -82,7 +74,8 @@ CS 210
 
 5
 
-DG 542.300
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3318; entrà en vigur il
+1. da schaner 2007
 
 6
 
