@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/320"
 title: "Bundesgesetz vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG)"
 short: "FusG"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20040701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Vermögensübertragung
 221.301
 
 (Fusionsgesetz, FusG)
-vom 3. Oktober 2003 (Stand am 1. Juni 2004)
+vom 3. Oktober 2003 (Stand am 19. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 122 Absatz 1 der Bundesverfassung1,
@@ -32,8 +32,7 @@ Gegenstand
 1 Dieses Gesetz regelt die Anpassung der rechtlichen Strukturen von Kapitalgesell-
 
 schaften, Kollektiv- und Kommanditgesellschaften, Genossenschaften, Vereinen,
-Stiftungen und Einzelfirmen im Zusammenhang mit Fusionen, Spaltungen,
-Umwandlungen und Vermögensübertragungen.
+Stiftungen und Einzelfirmen im Zusammenhang mit Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen.
 2 Es gewährleistet dabei die Rechtssicherheit und Transparenz und schützt Gläubige-
 
 rinnen und Gläubiger, Arbeitnehmerinnen und Arbeitnehmer sowie Personen mit
@@ -49,32 +48,37 @@ Art. 2
 Begriffe
 
 In diesem Gesetz gelten als:
-a.
-
-Rechtsträger: Gesellschaften, Stiftungen, im Handelsregister eingetragene
-Einzelfirmen und Institute des öffentlichen Rechts;
-
-b.
-
-Gesellschaften: Kapitalgesellschaften, Kollektiv- und Kommanditgesellschaften, Vereine und Genossenschaften, sofern es sich nicht um Vorsorgeeinrichtungen gemäss Buchstabe i handelt;
-
-AS 2004 2617
+a.4 Rechtsträger: Gesellschaften, Stiftungen, im Handelsregister eingetragene
+Einzelfirmen5, Kommanditgesellschaften für kollektive Kapitalanlagen, InAS 2004 2617
 1
 SR 101
 2
 BBl 2000 4337
 3
 SR 251
+4
+Fassung gemäss Anhang Ziff. II 1 des Kollektivanlagengesetzes vom 23. Juni 2006, in
+Kraft seit 1. Jan. 2007 (SR 951.31).
+5
+Mit Inkrafttreten der Änd. vom 16. Dez. 2005 des Obligationenrechts (GmbH-Recht),
+BBl 2005 7289: «Einzelunternehmen».
 
 1
 
 221.301
 
-4
+Ergänzungs- und Ausführungserlasse zum OR
+
+vestmentgesellschaften mit variablem Kapital und Institute des öffentlichen
+Rechts;
+
+6
 
 2
 
-Ergänzungs- und Ausführungserlasse zum OR
+b.
+
+Gesellschaften: Kapitalgesellschaften, Kollektiv- und Kommanditgesellschaften, Vereine und Genossenschaften, sofern es sich nicht um Vorsorgeeinrichtungen gemäss Buchstabe i handelt;
 
 c.
 
@@ -101,8 +105,7 @@ Gesellschafterinnen und Gesellschafter in der Kollektiv- und der Kommanditgesell
 g.
 
 Anteilsinhaberinnen und -inhaber: Inhaberinnen und Inhaber von Aktien,
-Partizipationsscheinen oder Genussscheinen, Gesellschafterinnen und
-Gesellschafter von Gesellschaften mit beschränkter Haftung, Genossenschafterinnen und Genossenschafter mit Anteilscheinen;
+Partizipationsscheinen oder Genussscheinen, Gesellschafterinnen und Gesellschafter von Gesellschaften mit beschränkter Haftung, Genossenschafterinnen und Genossenschafter mit Anteilscheinen;
 
 h.
 
@@ -112,7 +115,7 @@ diese in der Genossenschaft oder im Verein nach den Statuten zuständig ist;
 
 i.
 
-Vorsorgeeinrichtungen: Einrichtungen, die der Aufsicht gemäss Artikel 61 ff. des Bundesgesetzes vom 25. Juni 19824 über die berufliche Alters-,
+Vorsorgeeinrichtungen: Einrichtungen, die der Aufsicht gemäss Artikel 61 ff. des Bundesgesetzes vom 25. Juni 19826 über die berufliche Alters-,
 Hinterbliebenen- und Invalidenvorsorge (BVG) unterstellt sind und die als
 juristische Person ausgestaltet sind.
 
@@ -296,7 +299,7 @@ Kapitalerhöhung bei der Absorptionsfusion
 
 hen, soweit es zur Wahrung der Rechte der Gesellschafterinnen und Gesellschafter
 der übertragenden Gesellschaft erforderlich ist.
-2 Die Vorschriften des Obligationenrechts5 (OR) über die Sacheinlagen sowie Arti-
+2 Die Vorschriften des Obligationenrechts7 (OR) über die Sacheinlagen sowie Arti-
 
 kel 651 Absatz 2 des OR finden bei der Fusion keine Anwendung.
 Art. 10
@@ -304,7 +307,7 @@ Art. 10
 Neugründung bei der Kombinationsfusion
 
 Für die Neugründung einer Gesellschaft im Rahmen einer Kombinationsfusion
-gelten die Bestimmungen des Zivilgesetzbuches6 (ZGB) und des OR7 über die
+gelten die Bestimmungen des Zivilgesetzbuches8 (ZGB) und des OR9 über die
 Gründung einer Gesellschaft. Keine Anwendung finden die Vorschriften über die
 Anzahl der Gründerinnen und Gründer bei Kapitalgesellschaften sowie die Vorschriften über die Sacheinlagen.
 Art. 11
@@ -320,9 +323,9 @@ diese eine Zwischenbilanz erstellen.
 
 sätzen für den Jahresabschluss unter Vorbehalt folgender Vorschriften:
 
-5
-6
 7
+8
+9
 
 a.
 
@@ -364,22 +367,17 @@ Inhalt des Fusionsvertrags
 
 a.
 
-den Namen oder die Firma, den Sitz und die Rechtsform der beteiligten
-Gesellschaften, im Fall der Kombinationsfusion auch den Namen oder die
-Firma, den Sitz und die Rechtsform der neuen Gesellschaft;
+den Namen oder die Firma, den Sitz und die Rechtsform der beteiligten Gesellschaften, im Fall der Kombinationsfusion auch den Namen oder die Firma, den Sitz und die Rechtsform der neuen Gesellschaft;
 
 b.
 
-das Umtauschverhältnis für Anteile und gegebenenfalls die Höhe der
-Ausgleichszahlung beziehungsweise Angaben über die Mitgliedschaft der
-Gesellschafterinnen und Gesellschafter der übertragenden Gesellschaft bei
-der übernehmenden Gesellschaft;
+das Umtauschverhältnis für Anteile und gegebenenfalls die Höhe der Ausgleichszahlung beziehungsweise Angaben über die Mitgliedschaft der Gesellschafterinnen und Gesellschafter der übertragenden Gesellschaft bei der
+übernehmenden Gesellschaft;
 
 c.
 
 die Rechte, welche die übernehmende Gesellschaft den Inhaberinnen und
-Inhabern von Sonderrechten, von Anteilen ohne Stimmrecht oder von
-Genussscheinen gewährt;
+Inhabern von Sonderrechten, von Anteilen ohne Stimmrecht oder von Genussscheinen gewährt;
 
 d.
 
@@ -456,14 +454,12 @@ Besonderheiten bei der Bewertung der Anteile im Hinblick auf die Festsetzung des
 
 f.
 
-gegebenenfalls der Umfang der Kapitalerhöhung der übernehmenden
-Gesellschaft;
+gegebenenfalls der Umfang der Kapitalerhöhung der übernehmenden Gesellschaft;
 
 g.
 
 gegebenenfalls die Nachschusspflicht, andere persönliche Leistungspflichten
-und die persönliche Haftung, die sich für die Gesellschafterinnen und
-Gesellschafter der übertragenden Gesellschaft aus der Fusion ergeben;
+und die persönliche Haftung, die sich für die Gesellschafterinnen und Gesellschafter der übertragenden Gesellschaft aus der Fusion ergeben;
 
 h.
 
@@ -533,9 +529,7 @@ welchen Gründen die angewandte Methode angemessen ist;
 
 d.
 
-welche relative Bedeutung gegebenenfalls verschiedenen angewendeten
-Methoden für die Bestimmung des Umtauschverhältnisses beigemessen
-wurde;
+welche relative Bedeutung gegebenenfalls verschiedenen angewendeten Methoden für die Bestimmung des Umtauschverhältnisses beigemessen wurde;
 
 e.
 
@@ -549,8 +543,7 @@ Einsichtsrecht
 1 Jede der an der Fusion beteiligten Gesellschaften muss an ihrem Sitz den Gesell-
 
 schafterinnen und Gesellschaftern während der 30 Tage vor der Beschlussfassung
-Einsicht in folgende Unterlagen aller an der Fusion beteiligten Gesellschaften
-gewähren:
+Einsicht in folgende Unterlagen aller an der Fusion beteiligten Gesellschaften gewähren:
 a.
 
 den Fusionsvertrag;
@@ -565,14 +558,11 @@ den Prüfungsbericht;
 
 d.
 
-die Jahresrechnungen und Jahresberichte der letzten drei Geschäftsjahre
-sowie gegebenenfalls die Zwischenbilanz.
+die Jahresrechnungen und Jahresberichte der letzten drei Geschäftsjahre sowie gegebenenfalls die Zwischenbilanz.
 
-2 Kleine
+2 Kleine und mittlere Unternehmen können auf das Einsichtsverfahren nach Ab-
 
-und mittlere Unternehmen können auf das Einsichtsverfahren nach
-Absatz 1 verzichten, sofern alle Gesellschafterinnen und Gesellschafter zustimmen.
-
+satz 1 verzichten, sofern alle Gesellschafterinnen und Gesellschafter zustimmen.
 3 Die Gesellschafterinnen und Gesellschafter können von den beteiligten Gesell-
 
 schaften Kopien der Unterlagen nach Absatz 1 verlangen. Diese müssen ihnen
@@ -581,12 +571,12 @@ unentgeltlich zur Verfügung gestellt werden.
 
 Gesellschafter in geeigneter Form auf die Möglichkeit zur Einsichtnahme hinweisen.
 Art. 17
-1 Treten
 
 Veränderungen im Vermögen
 
-bei einer der an der Fusion beteiligten Gesellschaften zwischen dem
-Abschluss des Fusionsvertrags und der Beschlussfassung durch die Generalversammlung wesentliche Änderungen im Aktiv- oder im Passivvermögen ein, so muss
+1 Treten bei einer der an der Fusion beteiligten Gesellschaften zwischen dem Ab-
+
+schluss des Fusionsvertrags und der Beschlussfassung durch die Generalversammlung wesentliche Änderungen im Aktiv- oder im Passivvermögen ein, so muss deren
 
 8
 
@@ -594,7 +584,7 @@ Abschluss des Fusionsvertrags und der Beschlussfassung durch die Generalversamml
 
 Fusionsgesetz
 
-deren oberstes Leitungs- oder Verwaltungsorgan die obersten Leitungs- oder Verwaltungsorgane der anderen beteiligten Gesellschaften darüber informieren.
+oberstes Leitungs- oder Verwaltungsorgan die obersten Leitungs- oder Verwaltungsorgane der anderen beteiligten Gesellschaften darüber informieren.
 2 Die obersten Leitungs- oder Verwaltungsorgane aller beteiligten Gesellschaften
 
 prüfen, ob der Fusionsvertrag abgeändert werden muss oder ob auf die Fusion zu
@@ -641,12 +631,10 @@ bei Vereinen mindestens drei Viertel der an der Generalversammlung anwesenden Mi
 2 Bei Kollektiv- und bei Kommanditgesellschaften bedarf der Fusionsvertrag der
 
 Zustimmung aller Gesellschafterinnen und Gesellschafter. Der Gesellschaftsvertrag
-kann jedoch vorsehen, dass die Zustimmung von mindestens drei Vierteln der
-Gesellschafterinnen und Gesellschafter genügt.
+kann jedoch vorsehen, dass die Zustimmung von mindestens drei Vierteln der Gesellschafterinnen und Gesellschafter genügt.
 3 Übernimmt eine Kommanditaktiengesellschaft eine andere Gesellschaft, so bedarf
 
-es zusätzlich zu den Mehrheiten nach Absatz 1 Buchstabe a der schriftlichen
-Zustimmung aller Gesellschafterinnen und Gesellschafter, die unbeschränkt haften.
+es zusätzlich zu den Mehrheiten nach Absatz 1 Buchstabe a der schriftlichen Zustimmung aller Gesellschafterinnen und Gesellschafter, die unbeschränkt haften.
 4 Bei
 
 Aktiengesellschaften oder Kommanditaktiengesellschaften, die von einer
@@ -693,7 +681,7 @@ Eintragung ins Handelsregister
 liegt, müssen deren oberste Leitungs- oder Verwaltungsorgane dem Handelsregisteramt die Fusion zur Eintragung anmelden.
 2 Muss die übernehmende Gesellschaft infolge der Fusion ihr Kapital erhöhen, so
 
-sind dem Handelsregisteramt zusätzlich die geänderten Statuten und die erforderlichen Feststellungen über die Kapitalerhöhung (Art. 652g OR8) zu unterbreiten.
+sind dem Handelsregisteramt zusätzlich die geänderten Statuten und die erforderlichen Feststellungen über die Kapitalerhöhung (Art. 652g OR10) zu unterbreiten.
 3 Die übertragende Gesellschaft wird mit der Eintragung der Fusion im Handelsre-
 
 gister gelöscht.
@@ -707,13 +695,13 @@ Rechtswirksamkeit
 1 Die Fusion wird mit der Eintragung ins Handelsregister rechtswirksam. In diesem
 
 Zeitpunkt gehen alle Aktiven und Passiven der übertragenden Gesellschaft von
-Gesetzes wegen auf die übernehmende Gesellschaft über. Artikel 34 des Kartellgesetzes vom 6. Oktober 19959 bleibt vorbehalten.
+Gesetzes wegen auf die übernehmende Gesellschaft über. Artikel 34 des Kartellgesetzes vom 6. Oktober 199511 bleibt vorbehalten.
 2 Die Fusion von Vereinen, die im Handelsregister nicht eingetragen sind, wird mit
 
 dem Vorliegen des Fusionsbeschlusses aller beteiligten Vereine rechtswirksam.
 
-8
-9
+10
+11
 
 10
 
@@ -819,7 +807,7 @@ mit der Fälligkeit. Die Begrenzung der persönlichen Haftung gilt nicht für Ge
 3 Bei Anleihensobligationen und anderen Schuldverschreibungen, die öffentlich aus-
 
 gegeben wurden, besteht die Haftung bis zur Rückzahlung, es sei denn, der Prospekt
-sehe etwas anderes vor. Vorbehalten bleiben die Bestimmungen über die Gläubigergemeinschaft bei Anleihensobligationen nach den Artikeln 1157 ff. des OR10.
+sehe etwas anderes vor. Vorbehalten bleiben die Bestimmungen über die Gläubigergemeinschaft bei Anleihensobligationen nach den Artikeln 1157 ff. des OR12.
 Art. 27
 
 Übergang der Arbeitsverhältnisse, Sicherstellung
@@ -828,17 +816,17 @@ und persönliche Haftung
 1 Für
 
 den Übergang der Arbeitsverhältnisse auf die übernehmende Gesellschaft
-findet Artikel 333 des OR11 Anwendung.
+findet Artikel 333 des OR13 Anwendung.
 
 2 Die Arbeitnehmerinnen und Arbeitnehmer der an der Fusion beteiligten Gesell-
 
-schaften können gemäss Artikel 25 die Sicherstellung ihrer Forderungen aus
-Arbeitsvertrag verlangen, die bis zum Zeitpunkt fällig werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt werden könnte oder, bei Ablehnung des Übergangs, von der Arbeitnehmerin oder dem Arbeitnehmer beendigt wird.
+schaften können gemäss Artikel 25 die Sicherstellung ihrer Forderungen aus Arbeitsvertrag verlangen, die bis zum Zeitpunkt fällig werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt werden könnte oder, bei Ablehnung des
+Übergangs, von der Arbeitnehmerin oder dem Arbeitnehmer beendigt wird.
 3 Gesellschafterinnen und Gesellschafter der übertragenden Gesellschaft, die vor der
 
 Fusion für deren Verbindlichkeiten hafteten, bleiben für alle Verbindlichkeiten aus
-Arbeitsvertrag haftbar, die bis zum Zeitpunkt fällig werden, auf den das Arbeitsver10
-11
+Arbeitsvertrag haftbar, die bis zum Zeitpunkt fällig werden, auf den das Arbeitsver12
+13
 
 12
 
@@ -856,17 +844,15 @@ Konsultation der Arbeitnehmervertretung
 
 1 Für die Konsultation der Arbeitnehmervertretung findet für die übertragende wie
 
-auch für die übernehmende Gesellschaft Artikel 333a des OR12 Anwendung.
+auch für die übernehmende Gesellschaft Artikel 333a des OR14 Anwendung.
 2 Die Konsultation muss vor der Beschlussfassung gemäss Artikel 18 erfolgen. Das
 
 oberste Leitungs- oder Verwaltungsorgan muss die Generalversammlung anlässlich
 der Beschlussfassung über das Ergebnis der Konsultation informieren.
-3 Werden
+3 Werden die Vorschriften der Absätze 1 und 2 nicht eingehalten, so kann die Ar-
 
-die Vorschriften der Absätze 1 und 2 nicht eingehalten, so kann die
-Arbeitnehmervertretung vom Gericht verlangen, dass es die Eintragung der Fusion
-ins Handelsregister untersagt.
-
+beitnehmervertretung vom Gericht verlangen, dass es die Eintragung der Fusion ins
+Handelsregister untersagt.
 4 Diese Bestimmung findet auch Anwendung auf übernehmende Gesellschaften mit
 
 Sitz im Ausland.
@@ -885,7 +871,7 @@ Gesellschafterinnen und Gesellschafter erhalten Anteils- oder Mitgliedschaftsrec
 
 b.
 
-einen oder mehrere Teile ihres Vermögens auf andere Gesellschaften überträgt. Ihre Gesellschafterinnen und Gesellschafter erhalten dafür Anteilsoder Mitgliedschaftsrechte der übernehmenden Gesellschaften (Abspaltung).
+einen oder mehrere Teile ihres Vermögens auf andere Gesellschaften überträgt. Ihre Gesellschafterinnen und Gesellschafter erhalten dafür Anteils- oder Mitgliedschaftsrechte der übernehmenden Gesellschaften (Abspaltung).
 
 Art. 30
 
@@ -894,7 +880,7 @@ Zulässige Spaltungen
 Kapitalgesellschaften und Genossenschaften können sich in Kapitalgesellschaften
 und in Genossenschaften spalten.
 
-12
+14
 
 SR 220
 
@@ -915,8 +901,8 @@ Gesellschafterinnen und Gesellschaftern der übertragenden Gesellschaft
 können:
 a.
 
-Anteils- oder Mitgliedschaftsrechte an allen an der Spaltung beteiligten
-Gesellschaften im Verhältnis ihrer bisherigen Beteiligung zugewiesen werden (symmetrische Spaltung);
+Anteils- oder Mitgliedschaftsrechte an allen an der Spaltung beteiligten Gesellschaften im Verhältnis ihrer bisherigen Beteiligung zugewiesen werden
+(symmetrische Spaltung);
 
 b.
 
@@ -932,7 +918,7 @@ Art. 32
 Herabsetzung des Kapitals bei der Abspaltung
 
 Wird im Zusammenhang mit der Abspaltung das Kapital der übertragenden Gesellschaft herabgesetzt, so finden die Artikel 733, 734, 788 Absatz 2 und 874 Absatz 2
-des OR13 keine Anwendung.
+des OR15 keine Anwendung.
 Art. 33
 
 Kapitalerhöhung
@@ -940,20 +926,19 @@ Kapitalerhöhung
 1 Die übernehmende Gesellschaft muss das Kapital erhöhen, soweit es zur Wahrung
 
 der Rechte der Gesellschafterinnen und Gesellschafter der übertragenden Gesellschaft erforderlich ist.
-2 Die Vorschriften des OR14 über die Sacheinlagen sowie Artikel 651 Absatz 2 des
+2 Die Vorschriften des OR16 über die Sacheinlagen sowie Artikel 651 Absatz 2 des
 
 OR finden bei der Spaltung keine Anwendung.
 Art. 34
 
 Neugründung
 
-Für die Neugründung einer Gesellschaft im Rahmen einer Spaltung gelten die
-Bestimmungen des OR15 über die Gründung einer Gesellschaft. Keine Anwendung
+Für die Neugründung einer Gesellschaft im Rahmen einer Spaltung gelten die Bestimmungen des OR17 über die Gründung einer Gesellschaft. Keine Anwendung
 finden die Vorschriften über die Anzahl der Gründerinnen und Gründer bei Kapitalgesellschaften sowie die Vorschriften über die Sacheinlagen.
 
-13
-14
 15
+16
+17
 
 14
 
@@ -1017,16 +1002,14 @@ die Firma, den Sitz und die Rechtsform der beteiligten Gesellschaften;
 
 b.
 
-ein Inventar mit der eindeutigen Bezeichnung, der Aufteilung und der
-Zuordnung der Gegenstände des Aktiv- und des Passivvermögens sowie der
+ein Inventar mit der eindeutigen Bezeichnung, der Aufteilung und der Zuordnung der Gegenstände des Aktiv- und des Passivvermögens sowie der
 Zuordnung der Betriebsteile; Grundstücke, Wertpapiere und immaterielle
 Werte sind einzeln aufzuführen;
 
 c.
 
-das Umtauschverhältnis für Anteile und gegebenenfalls die Höhe der Ausgleichszahlung beziehungsweise Angaben über die Mitgliedschaft der
-Gesellschafterinnen und Gesellschafter der übertragenden Gesellschaft bei
-der übernehmenden Gesellschaft;
+das Umtauschverhältnis für Anteile und gegebenenfalls die Höhe der Ausgleichszahlung beziehungsweise Angaben über die Mitgliedschaft der Gesellschafterinnen und Gesellschafter der übertragenden Gesellschaft bei der
+übernehmenden Gesellschaft;
 
 15
 
@@ -1037,8 +1020,7 @@ Ergänzungs- und Ausführungserlasse zum OR
 d.
 
 die Rechte, welche die übernehmende Gesellschaft den Inhaberinnen und
-Inhabern von Sonderrechten, von Anteilen ohne Stimmrecht oder von
-Genussscheinen gewährt;
+Inhabern von Sonderrechten, von Anteilen ohne Stimmrecht oder von Genussscheinen gewährt;
 
 e.
 
@@ -1125,8 +1107,7 @@ Besonderheiten bei der Bewertung der Anteile im Hinblick auf die Festsetzung des
 e.
 
 gegebenenfalls die Nachschusspflicht, andere persönliche Leistungspflichten
-und die persönliche Haftung, die sich für die Gesellschafterinnen und
-Gesellschafter aus der Spaltung ergeben;
+und die persönliche Haftung, die sich für die Gesellschafterinnen und Gesellschafter aus der Spaltung ergeben;
 
 f.
 
@@ -1179,11 +1160,9 @@ d.
 die Jahresrechnungen und die Jahresberichte der letzten drei Geschäftsjahre
 sowie gegebenenfalls die Zwischenbilanz.
 
-2 Kleine
+2 Kleine und mittlere Unternehmen können auf das Einsichtsverfahren nach Ab-
 
-und mittlere Unternehmen können auf das Einsichtsverfahren nach
-Absatz 1 verzichten, sofern alle Gesellschafterinnen und Gesellschafter zustimmen.
-
+satz 1 verzichten, sofern alle Gesellschafterinnen und Gesellschafter zustimmen.
 3 Die Gesellschafterinnen und Gesellschafter können von den beteiligten Gesell-
 
 schaften Kopien der Unterlagen nach Absatz 1 verlangen. Diese müssen ihnen
@@ -1299,13 +1278,13 @@ Art. 49
 Übergang der Arbeitsverhältnisse, Sicherstellung
 und persönliche Haftung
 
-1 Für den Übergang der Arbeitsverhältnisse findet Artikel 333 des OR16 Anwen-
+1 Für den Übergang der Arbeitsverhältnisse findet Artikel 333 des OR18 Anwen-
 
 dung.
 2 Die Arbeitnehmerinnen und Arbeitnehmer der an der Spaltung beteiligten Gesell-
 
-schaften können gemäss Artikel 46 die Sicherstellung ihrer Forderungen aus
-Arbeitsvertrag verlangen, die bis zum Zeitpunkt fällig werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt werden könnte oder, bei Ablehnung des Übergangs, durch die Arbeitnehmerin oder den Arbeitnehmer beendigt wird.
+schaften können gemäss Artikel 46 die Sicherstellung ihrer Forderungen aus Arbeitsvertrag verlangen, die bis zum Zeitpunkt fällig werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt werden könnte oder, bei Ablehnung des
+Übergangs, durch die Arbeitnehmerin oder den Arbeitnehmer beendigt wird.
 3 Artikel 27 Absatz 3 findet entsprechende Anwendung.
 
 Art. 50
@@ -1323,7 +1302,7 @@ Eintragung ins Handelsregister
 
 tungsorgan dem Handelsregisteramt die Spaltung zur Eintragung anmelden.
 
-16
+18
 
 SR 220
 
@@ -1346,7 +1325,7 @@ Rechtswirksamkeit
 Die Spaltung wird mit der Eintragung ins Handelsregister rechtswirksam. In diesem
 Zeitpunkt gehen alle im Inventar aufgeführten Aktiven und Passiven von Gesetzes
 wegen auf die übernehmenden Gesellschaften über. Artikel 34 des Kartellgesetzes
-vom 6. Oktober 199517 bleibt vorbehalten.
+vom 6. Oktober 199519 bleibt vorbehalten.
 
 4. Kapitel: Umwandlung von Gesellschaften
 1. Abschnitt: Allgemeine Bestimmungen
@@ -1399,7 +1378,7 @@ in eine Kollektivgesellschaft.
 
 4 Eine Genossenschaft kann sich umwandeln:
 
-17
+19
 
 20
 
@@ -1448,11 +1427,10 @@ alle Kommanditärinnen und Kommanditäre austreten;
 
 b.
 
-alle Kommanditärinnen und Kommanditäre zu unbeschränkt haftenden
-Gesellschafterinnen und Gesellschaftern werden.
+alle Kommanditärinnen und Kommanditäre zu unbeschränkt haftenden Gesellschafterinnen und Gesellschaftern werden.
 
 3 Die Fortführung einer Kollektiv- oder Kommanditgesellschaft als Einzelfirma nach
-Artikel 579 des OR18 bleibt vorbehalten.
+Artikel 579 des OR20 bleibt vorbehalten.
 4 Auf die Umwandlung gemäss diesem Artikel finden die Bestimmungen dieses
 
 Kapitels keine Anwendung.
@@ -1467,8 +1445,8 @@ Wahrung der Anteils- und Mitgliedschaftsrechte
 sind bei der Umwandlung zu wahren.
 2 Gesellschafterinnen
 
-und Gesellschafter ohne Anteilscheine haben bei der
-Umwandlung ihrer Gesellschaft in eine Kapitalgesellschaft Anspruch auf mindestens einen Anteil.
+und Gesellschafter ohne Anteilscheine haben bei der Umwandlung ihrer Gesellschaft in eine Kapitalgesellschaft Anspruch auf mindestens
+einen Anteil.
 
 3 Für
 
@@ -1482,7 +1460,7 @@ müssen gleichwertige Rechte oder eine angemessene Abgeltung gewährt werden.
 
 wirklichen Wert im Zeitpunkt der Erstellung des Umwandlungsplans zurückzukaufen.
 
-18
+20
 
 SR 220
 
@@ -1497,7 +1475,7 @@ Art. 57
 
 Gründungsvorschriften
 
-Bei der Umwandlung finden die Bestimmungen des ZGB19 und des OR20 über die
+Bei der Umwandlung finden die Bestimmungen des ZGB21 und des OR22 über die
 Gründung einer entsprechenden Gesellschaft Anwendung. Keine Anwendung finden
 die Vorschriften über die Anzahl der Gründerinnen und Gründer bei Kapitalgesellschaften und die Vorschriften über die Sacheinlagen.
 Art. 58
@@ -1539,8 +1517,8 @@ Inhalt des Umwandlungsplans
 
 Der Umwandlungsplan enthält:
 
-19
-20
+21
+22
 
 22
 
@@ -1596,8 +1574,7 @@ Gesellschafterinnen und Gesellschafter nach der Umwandlung;
 e.
 
 gegebenenfalls die Nachschusspflicht, andere persönliche Leistungspflichten
-und die persönliche Haftung, die sich für die Gesellschafterinnen und
-Gesellschafter aus der Umwandlung ergeben;
+und die persönliche Haftung, die sich für die Gesellschafterinnen und Gesellschafter aus der Umwandlung ergeben;
 
 f.
 
@@ -1649,14 +1626,11 @@ den Prüfungsbericht;
 
 d.
 
-die Jahresrechnungen und Jahresberichte der letzten drei Geschäftsjahre
-sowie gegebenenfalls die Zwischenbilanz.
+die Jahresrechnungen und Jahresberichte der letzten drei Geschäftsjahre sowie gegebenenfalls die Zwischenbilanz.
 
-2 Kleine
+2 Kleine und mittlere Unternehmen können auf das Einsichtsverfahren nach Ab-
 
-und mittlere Unternehmen können auf das Einsichtsverfahren nach
-Absatz 1 verzichten, sofern alle Gesellschafterinnen und Gesellschafter zustimmen.
-
+satz 1 verzichten, sofern alle Gesellschafterinnen und Gesellschafter zustimmen.
 3 Die Gesellschafterinnen und Gesellschafter können von der Gesellschaft Kopien
 
 der Unterlagen nach Absatz 1 verlangen. Diese müssen ihnen unentgeltlich zur Verfügung gestellt werden.
@@ -1740,21 +1714,34 @@ Art. 68
 die persönliche Haftung der Gesellschafterinnen und Gesellschafter findet
 Artikel 26 entsprechende Anwendung.
 
-2 Für
+2 Für die Haftung für Verbindlichkeiten aus Arbeitsvertrag findet Artikel 27 Ab-
 
-die Haftung für Verbindlichkeiten aus Arbeitsvertrag findet Artikel 27
-Absatz 3 entsprechende Anwendung.
+satz 3 entsprechende Anwendung.
 
 5. Kapitel: Vermögensübertragung
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 69
-1 Im Handelsregister eingetragene Gesellschaften und im Handelsregister eingetra-
+1 Im
 
-gene Einzelunternehmen können ihr Vermögen oder Teile davon mit Aktiven und
-Passiven auf andere Rechtsträger des Privatrechts übertragen. Wenn die Gesellschafterinnen und Gesellschafter der übertragenden Gesellschaft Anteils- oder Mitgliedschaftsrechte der übernehmenden Gesellschaft erhalten, gilt Kapitel 3.
+Handelsregister eingetragene Gesellschaften, Kommanditgesellschaften für
+kollektive Kapitalanlagen, Investmentgesellschaften mit variablem Kapital und im
+Handelsregister eingetragene Einzelunternehmen können ihr Vermögen oder Teile
+davon mit Aktiven und Passiven auf andere Rechtsträger des Privatrechts übertragen.23 Wenn die Gesellschafterinnen und Gesellschafter der übertragenden Gesellschaft Anteils- oder Mitgliedschaftsrechte der übernehmenden Gesellschaft erhalten,
+gilt Kapitel 3.
 2 Vorbehalten bleiben die gesetzlichen und statutarischen Bestimmungen über den
 
 Kapitalschutz und die Liquidation.
+
+23
+
+Fassung gemäss Anhang Ziff. II 1 des Kollektivanlagengesetzes vom 23. Juni 2006, in
+Kraft seit 1. Jan. 2007 (SR 951.31).
+
+25
+
+221.301
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 2. Abschnitt: Übertragungsvertrag
 Art. 70
@@ -1768,12 +1755,6 @@ nen der an der Vermögensübertragung beteiligten Rechtsträger abgeschlossen we
 
 Übertragungsvertrag bedarf der schriftlichen Form. Werden Grundstücke
 übertragen, so bedürfen die entsprechenden Teile des Vertrages der öffentlichen
-25
-
-221.301
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 Beurkundung. Eine einzige öffentliche Urkunde genügt auch dann, wenn Grundstücke in verschiedenen Kantonen liegen. Die Urkunde muss durch eine Urkundsperson
 am Sitz des übertragenden Rechtsträgers errichtet werden.
 Art. 71
@@ -1823,18 +1804,15 @@ muss dem Handelsregisteramt die Vermögensübertragung zur Eintragung anmelden.
 2 Die Vermögensübertragung wird mit der Eintragung ins Handelsregister rechts-
 
 wirksam. In diesem Zeitpunkt gehen alle im Inventar aufgeführten Aktiven und
-Passiven von Gesetzes wegen auf den übernehmenden Rechtsträger über. Artikel 34
-des Kartellgesetzes vom 6. Oktober 199521 bleibt vorbehalten.
-
-21
 
 26
-
-SR 251
 
 221.301
 
 Fusionsgesetz
+
+Passiven von Gesetzes wegen auf den übernehmenden Rechtsträger über. Artikel 34
+des Kartellgesetzes vom 6. Oktober 199524 bleibt vorbehalten.
 
 4. Abschnitt: Information der Gesellschafterinnen und Gesellschafter
 Art. 74
@@ -1897,6 +1875,9 @@ Haftung keinen ausreichenden Schutz bietet.
 4 Anstatt eine Sicherheit zu leisten, können an der Vermögensübertragung beteiligte
 
 Rechtsträger die Forderung erfüllen, sofern die anderen Gläubigerinnen und Gläubiger nicht geschädigt werden.
+24
+
+SR 251
 
 27
 
@@ -1909,7 +1890,7 @@ Ergänzungs- und Ausführungserlasse zum OR
 
 1 Für den Übergang der Arbeitsverhältnisse auf den übernehmenden Rechtsträger
 
-findet Artikel 333 des OR22 Anwendung.
+findet Artikel 333 des OR25 Anwendung.
 2 Artikel 75 findet Anwendung auf alle Verbindlichkeiten aus Arbeitsvertrag, die bis
 
 zum Zeitpunkt fällig werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt werden könnte oder, bei Ablehnung des Übergangs, von der Arbeitnehmerin
@@ -1920,7 +1901,7 @@ Konsultation der Arbeitnehmervertretung
 
 1 Für die Konsultation der Arbeitnehmervertretung findet für den übertragenden wie
 
-auch für den übernehmenden Rechtsträger Artikel 333a des OR23 Anwendung.
+auch für den übernehmenden Rechtsträger Artikel 333a des OR26 Anwendung.
 2 Werden die Vorschriften von Absatz 1 nicht eingehalten, so kann die Arbeitneh-
 
 mervertretung vom Gericht verlangen, dass es die Eintragung der Vermögensübertragung im Handelsregister untersagt.
@@ -1938,7 +1919,7 @@ Grundsatz
 2 Die Fusion ist nur zulässig, wenn sie sachlich gerechtfertigt ist und insbesondere
 
 der Wahrung und Durchführung des Stiftungszwecks dient. Allfällige Rechtsansprüche der Destinatäre der beteiligten Stiftungen müssen gewahrt werden. Ist im Hinblick auf eine Fusion eine Zweckänderung erforderlich, so findet Artikel 86 des
-ZGB24 Anwendung.
+ZGB27 Anwendung.
 Art. 79
 
 Fusionsvertrag
@@ -1948,9 +1929,9 @@ Fusionsvertrag
 werden.
 2 Der Vertrag enthält:
 
-22
-23
-24
+25
+26
+27
 
 28
 
@@ -1962,8 +1943,7 @@ Stiftung;
 
 b.
 
-Angaben über die Stellung der Destinatäre mit Rechtsansprüchen in der
-übernehmenden Stiftung;
+Angaben über die Stellung der Destinatäre mit Rechtsansprüchen in der übernehmenden Stiftung;
 
 SR 220
 SR 220
@@ -2043,17 +2023,14 @@ Ergänzungs- und Ausführungserlasse zum OR
 Beschluss und Vollzug der Fusion bei Familienstiftungen
 und kirchlichen Stiftungen
 
-1 Bei
+1 Bei Familienstiftungen und kirchlichen Stiftungen wird die Fusion mit der Zu-
 
-Familienstiftungen und kirchlichen Stiftungen wird die Fusion mit der
-Zustimmung der obersten Stiftungsorgane der beteiligten Stiftungen zum Fusionsvertrag rechtswirksam. Bei kirchlichen Stiftungen, die nach öffentlichem Recht der
+stimmung der obersten Stiftungsorgane der beteiligten Stiftungen zum Fusionsvertrag rechtswirksam. Bei kirchlichen Stiftungen, die nach öffentlichem Recht der
 Aufsicht eines Gemeinwesens unterstehen, gilt Artikel 83 sinngemäss.
-
 2 Jeder Destinatär mit Rechtsanspruch und jedes Mitglied des obersten Stiftungsor-
 
 gans, das dem Beschluss nicht zugestimmt hat, kann den Fusionsbeschluss wegen
-Fehlens der Voraussetzungen innert dreier Monate nach Beschluss gerichtlich
-anfechten.
+Fehlens der Voraussetzungen innert dreier Monate nach Beschluss gerichtlich anfechten.
 Art. 85
 
 Gläubiger- und Arbeitnehmerschutz
@@ -2124,7 +2101,7 @@ Grundsatz
 2 Die Fusion von Vorsorgeeinrichtungen ist nur zulässig, wenn der Vorsorgezweck
 
 und die Rechte und Ansprüche der Versicherten gewahrt bleiben.
-3 Die Bestimmungen des Stiftungsrechts (Art. 80 ff ZGB25) und des BVG26 bleiben
+3 Die Bestimmungen des Stiftungsrechts (Art. 80 ff ZGB28) und des BVG29 bleiben
 
 vorbehalten.
 Art. 89
@@ -2156,8 +2133,8 @@ den Zeitpunkt, von dem an die Handlungen der übertragenden Vorsorgeeinrichtung 
 
 3 Der Fusionsvertrag bedarf der schriftlichen Form.
 
-25
-26
+28
+29
 
 SR 210
 SR 831.40
@@ -2230,12 +2207,12 @@ Genossenschaft, überdies der Generalversammlung. Für die erforderlichen Mehrhe
 
 vorbehalten.
 Art. 95
-1 Die
 
 Genehmigung und Vollzug der Fusion
 
-obersten Leitungsorgane der Vorsorgeeinrichtungen beantragen bei der
-zuständigen Aufsichtsbehörde die Genehmigung der Fusion.
+1 Die obersten Leitungsorgane der Vorsorgeeinrichtungen beantragen bei der zu-
+
+ständigen Aufsichtsbehörde die Genehmigung der Fusion.
 
 32
 
@@ -2352,10 +2329,10 @@ wird, dass die Erstellung und die Bewertung des Inventars den anerkannten Rechnu
 
 Fusionsgesetz
 
-3 Die
+3 Die Beschlussfassung des Rechtsträgers des öffentlichen Rechts zur Fusion, Um-
 
-Beschlussfassung des Rechtsträgers des öffentlichen Rechts zur Fusion,
-Umwandlung oder Vermögensübertragung richtet sich nach den öffentlich-rechtlichen Vorschriften und Grundsätzen des Bundes, der Kantone und der Gemeinden.
+wandlung oder Vermögensübertragung richtet sich nach den öffentlich-rechtlichen
+Vorschriften und Grundsätzen des Bundes, der Kantone und der Gemeinden.
 Art. 101
 
 Verantwortlichkeit von Bund, Kantonen und Gemeinden
@@ -2380,14 +2357,13 @@ Belege;
 
 b.
 
-die Einzelheiten der Eintragung ins Grundbuch und die einzureichenden
-Belege.
+die Einzelheiten der Eintragung ins Grundbuch und die einzureichenden Belege.
 
 2. Abschnitt: Handänderungsabgaben
 Art. 103
 Die Erhebung von kantonalen und kommunalen Handänderungsabgaben ist bei
 Umstrukturierungen im Sinne von Artikel 8 Absatz 3 und Artikel 24 Absätze 3 und
-3quater des Bundesgesetzes vom 14. Dezember 199027 über die Harmonisierung der
+3quater des Bundesgesetzes vom 14. Dezember 199030 über die Harmonisierung der
 direkten Steuern der Kantone und Gemeinden ausgeschlossen. Kostendeckende
 Gebühren bleiben vorbehalten.
 
@@ -2397,7 +2373,7 @@ Art. 104
 
 der seine Rechtsform ändert, muss alle Änderungen, die sich für das Grundbuch aus
 der Fusion, der Spaltung oder der Umwandlung ergeben, innert dreier Monate vom
-27
+30
 
 SR 642.14
 
@@ -2503,12 +2479,12 @@ bleibt vorbehalten.
 Personen sind sowohl den Rechtsträgern als auch den einzelnen Gesellschafterinnen
 und Gesellschaftern sowie Gläubigerinnen und Gläubigern für den Schaden verantwortlich, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten
 verursachen.
-3 Die Artikel 756, 759 und 760 des OR28 finden Anwendung. Im Fall des Konkurses
+3 Die Artikel 756, 759 und 760 des OR31 finden Anwendung. Im Fall des Konkurses
 
 einer Kapitalgesellschaft oder einer Genossenschaft gelten die Artikel 757, 764
 Absatz 2, 827 und 920 des OR sinngemäss.
 
-28
+31
 
 SR 220
 
@@ -2544,11 +2520,11 @@ Referendum und Inkrafttreten
 3 Artikel 103 tritt fünf Jahre nach den übrigen Bestimmungen dieses Gesetzes in
 
 Kraft.
-Datum des Inkrafttretens:29
+Datum des Inkrafttretens:32
 Art. 103: 1. Juli 2009
 alle übrigen Bestimmungen: 1. Juli 2004
 
-29
+32
 
 38
 
@@ -2564,11 +2540,11 @@ Anhang
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 4. Oktober 199130 über das bäuerliche Bodenrecht
+1. Bundesgesetz vom 4. Oktober 199133 über das bäuerliche Bodenrecht
 Art. 62 Bst. g
 ...
 
-2. Obligationenrecht31
+2. Obligationenrecht34
 Art. 181 Abs. 2 und 4
 ...
 Art. 182
@@ -2584,8 +2560,8 @@ Aufgehoben
 Art. 770 Abs. 3
 Aufgehoben
 
-30
-31
+33
+34
 
 SR 211.412.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -2610,18 +2586,18 @@ Schluss- und Übergangsbestimmungen zu den Titeln 24–33
 Art. 4
 Aufgehoben
 
-3. Bundesgesetz vom 24. März 200032 über den Gerichtsstand in
+3. Bundesgesetz vom 24. März 200035 über den Gerichtsstand in
 Zivilsachen
 Art. 29a
 ...
 
-4. Bundesgesetz vom 18. Dezember 198733 über das Internationale
+4. Bundesgesetz vom 18. Dezember 198736 über das Internationale
 Privatrecht
 Art. 161 Randtitel
 ...
 
-32
-33
+35
+36
 
 40
 
@@ -2647,19 +2623,19 @@ Art. 164a–164b
 Art. 165 Randtitel
 ...
 
-5. Strafgesetzbuch34
+5. Strafgesetzbuch37
 Art. 326ter
 ...
 
-6. Bundesgesetz vom 27. Juni 197335 über die Stempelabgaben
+6. Bundesgesetz vom 27. Juni 197338 über die Stempelabgaben
 Art. 6 Abs. 1 Bst. abis
 ...
 Art. 9 Abs. 1 Bst. e
 ...
 Art. 14 Abs. 1 Bst. b, i und j
 ...
-34
-35
+37
+38
 
 SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 641.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -2670,7 +2646,7 @@ SR 641.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-7. Bundesgesetz vom 14. Dezember 199036 über die direkte
+7. Bundesgesetz vom 14. Dezember 199039 über die direkte
 Bundessteuer
 Art. 19 Sachüberschrift sowie Abs. 1 und 2
 ...
@@ -2679,7 +2655,7 @@ Art. 61
 Art. 64 Abs. 1bis
 ...
 
-8. Bundesgesetz vom 14. Dezember 199037 über die Harmonisierung der
+8. Bundesgesetz vom 14. Dezember 199040 über die Harmonisierung der
 direkten Steuern der Kantone und Gemeinden
 Art. 8 Abs. 3 und 3bis
 ...
@@ -2690,13 +2666,13 @@ Art. 24 Abs. 3, 3ter, 3quater, 3quinquies und 4bis
 Art. 72e
 ...
 
-9. Bundesgesetz vom 13. Oktober 196538 über die Verrechnungssteuer
+9. Bundesgesetz vom 13. Oktober 196541 über die Verrechnungssteuer
 Art. 5 Abs. 1 Bst. a
 ...
 
-36
-37
-38
+39
+40
+41
 
 42
 
@@ -2708,28 +2684,30 @@ Fusionsgesetz
 
 221.301
 
-10. Bundesgesetz vom 25. Juni 198239 über die berufliche Alters-,
+10. Bundesgesetz vom 25. Juni 198242 über die berufliche Alters-,
 Hinterbliebenen- und Invalidenvorsorge
 Art. 62 Abs. 3
 ...
 
-11. Bankengesetz vom 8. November 193440
+11. Bankengesetz vom 8. November 193443
 Art. 14
 Aufgehoben
 
-12. Versicherungsaufsichtsgesetz vom 23. Juni 197841
+12. Versicherungsaufsichtsgesetz vom 23. Juni 197844
 Art. 9a
 ...
 Art. 42 Abs. 1 Bst. a Ziff. 1
 ...
 
-39
-40
-41
+42
+43
+44
 
 SR 831.40. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 952.0
-SR 961.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
+Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355
+Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4. AS 2005 5269 Anhang Ziff. I 3].
 
 43
 
