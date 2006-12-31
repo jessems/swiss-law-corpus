@@ -4,8 +4,8 @@ sr: "916.310"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/17"
 title: "Verordnung vom 7. Dezember 1998 über die Tierzucht"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/17/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-17-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/17/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-17-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 916.310
 
-vom 7. Dezember 1998 (Stand am 13. Dezember 2005)
+vom 7. Dezember 1998 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 24 Absatz 1, 144 Absatz 2, 145 Absatz 2, 146 und 177
@@ -90,9 +90,10 @@ e.
 
 ein Herdebuch führt, welches die Anforderungen nach Artikel 3 erfüllt;
 
-f.
+f.3
 
-Leistungsprüfungen durchführt;
+Leistungsprüfungen und Zuchtwertschätzungen durchführt, welche die
+Anforderungen nach den Artikeln 4 und 5 erfüllen;
 
 g.
 
@@ -104,15 +105,14 @@ h.
 in personeller, technischer, organisatorischer und finanzieller Hinsicht
 Gewähr für eine rationelle Tätigkeit in den geförderten Bereichen bietet;
 
-i.
+i.4
 
-ihre züchterischen Tätigkeiten nach Artikel 1 gemäss allgemein anerkannten
-internationalen Regeln ausübt;
+ihre züchterischen Tätigkeiten nach Artikel 1 neutral und gemäss allgemein
+anerkannten internationalen Regeln ausübt;
 
 k.
 
-ihre züchterischen Dienstleistungen nach Artikel 1 gegenüber allen bewilligten Organisationen für künstliche Besamung (KB-Organisationen) neutral
-und zu gleichen Bedingungen erbringt und gewährleistet.
+...5.
 
 2 Gesuche um Anerkennung sind mit allen notwendigen Unterlagen dem Bundesamt
 
@@ -140,12 +140,31 @@ werden.
 
 Qualitätsstufen entsprechend ihrer Abstammung, Identifikation und Leistung
 getrennt eingetragen werden.
-4 Die Bestimmungen über die Herdebuchführung sind in Reglementen festzulegen
+3bis Erkannte männliche Erbfehlerträger sind als solche zu bezeichnen.6
 
-und umfassen mindestens:
+3
+4
+5
+6
 
 2
 
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4861).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4861).
+Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4861).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4861).
+
+Verordnung über die Tierzucht
+
+916.310
+
+4 Die Bestimmungen über die Herdebuchführung sind in Reglementen festzulegen
+
+und umfassen mindestens:
 a.
 
 Definition der Rassenmerkmale;
@@ -161,10 +180,6 @@ Identifikation durch einheitliche Kennzeichnung der Tiere;
 d.
 
 Registrierung der Abstammungsdaten;
-
-Verordnung über die Tierzucht
-
-916.310
 
 e.
 
@@ -232,30 +247,56 @@ i.
 
 die Publikation der Ergebnisse.
 
-Art. 5
-
-Zuchtwertschätzungen, Auswertung züchterischer Daten
-
-1 Die Zuchtwertschätzung der Tiere hat auf Grund ihrer eigenen Leistungen und
-
-derjenigen ihrer nächsten Verwandten nach wissenschaftlichen Grundsätzen zu
-erfolgen.
-2 Die Zuchtorganisationen legen die Verfahren für die Zuchtwertschätzungen und
-
-die anderen statistischen Auswertungen züchterischer Daten fest.
-3 Die Ergebnisse der Zuchtwertschätzungen und die züchterischen Auswertungen
-
-sind regelmässig zu veröffentlichen und allen Züchterinnen und Züchtern zugänglich
-zu machen. Erkannte männliche Erbfehlerträger sind als solche zu deklarieren.
-4 Die Zuchtorganisationen haben die Auswertungsverfahren in Reglementen festzu-
-
-legen.
-
 3
 
 916.310
+Art. 57
 
 Landwirtschaft
+
+Zuchtwertschätzung
+
+1 Die
+
+Zuchtwertschätzung der Tiere hat nach wissenschaftlich und international
+anerkannten Methoden zu erfolgen.
+
+2 Die
+
+Zuchtorganisationen haben nach Anhören der im Inland produzierenden
+Besamungsstationen in Reglementen festzulegen:
+a.
+
+die Art und den Umfang der Zuchtwertschätzung;
+
+b.
+
+die Beschreibung der Zuchtwertschätzungsverfahren;
+
+c.
+
+die Datengrundlage und den Datenaustausch;
+
+d.
+
+die Auswertungstermine;
+
+e.
+
+die Qualitätssicherungsmassnahmen;
+
+f.
+
+die Publikationsbedingungen;
+
+g.
+
+die Finanzierung der Zuchtwertschätzungen.
+
+3 Die Reglemente der Zuchtorganisationen von Rindern sind so auszugestalten, dass
+
+die Prüfung einer optimalen Anzahl von im Inland geborenen Jungstieren sowie die
+internationale Wettbewerbsfähigkeit gewährleistet sind.
 
 3. Abschnitt: Beiträge
 Art. 6
@@ -283,6 +324,18 @@ Art. 7
 Beiträge an die Rindviehzucht
 
 1 Der Bundesbeitrag für die Rindviehzucht beträgt höchstens 15 Millionen Franken.
+
+7
+
+4
+
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4861).
+
+916.310
+
+Verordnung über die Tierzucht
+
 2 Die Bundesbeiträge an die Rindviehzuchtorganisationen sind abhängig von der
 
 Anzahl Herdebuchtiere, der Anzahl durchgeführter Milchleistungs- und Fleischleistungsprüfungen sowie der Anzahl durchgeführter Exterieurbeurteilungen.
@@ -310,8 +363,6 @@ Betrag ergibt. Dieser beträgt höchstens 40 Franken für die Milchleistungsprü
 bzw. 26 Franken für die Fleischleistungskontrolle.
 5 In folgenden Fällen werden nur die halben Ansätze ausbezahlt:
 
-4
-
 a.
 
 bei vor dem 200. Kontrolltag abgebrochenen Milchleistungsprüfungen;
@@ -325,10 +376,6 @@ c.
 
 wenn die Milchleistungsprüfung ohne Gehaltserhebungen durchgeführt
 wird.
-
-916.310
-
-Verordnung über die Tierzucht
 
 6 Treffen gleichzeitig zwei oder drei der in Absatz 5 erwähnten Umstände zu, ent-
 
@@ -371,7 +418,13 @@ Hengstprüfung
 
 Absatz 3 genannten Ansätzen, so werden diese durch das Bundesamt entsprechend
 gekürzt.
+
+5
+
+916.310
 Art. 9
+
+Landwirtschaft
 
 Beiträge an die Schweinezucht
 
@@ -401,13 +454,6 @@ Beiträge des Bundes an die Ziegen- und Milchschafzucht
 1 Der Bundesbeitrag für die Ziegen- und Milchschafzucht beträgt höchstens 900 000
 
 Franken.
-
-5
-
-916.310
-
-Landwirtschaft
-
 2 Die Bundesbeiträge an die Ziegen- und Milchschafzuchtorganisationen berechnen
 
 sich nach der Anzahl Herdebuchtiere und der Anzahl durchgeführter Milchleistungsprüfungen.
@@ -453,7 +499,14 @@ fallen die Bundesbeiträge ganz.
 
 Absatz 3 genannten Ansätzen, so werden sie durch das Bundesamt entsprechend
 gekürzt.
+
+6
+
+Verordnung über die Tierzucht
+
 Art. 12
+
+916.310
 
 Beiträge zur Erhaltung der Schweizer Rassen
 
@@ -492,14 +545,7 @@ In-situ- und Ex-situ-Erhaltungsprogramme sowie wissenschaftliche Untersuchungen.
 
 Kantone beteiligen sich im Verhältnis ihrer Gesamtaufwendungen für die
 Zuchtförderung an den Programmen zur Erhaltung der Rassenvielfalt.
-
-6
-
-Verordnung über die Tierzucht
-
-Art. 12a3
-
-916.310
+Art. 12a8
 
 Beiträge zur Erhaltung der Freibergerrasse
 
@@ -525,15 +571,23 @@ Der Bund kann sich unter Berücksichtigung der zur Verfügung stehenden Mittel a
 der Durchführung weiterer Massnahmen zur Verbesserung der Qualität viehwirtschaftlicher Produkte finanziell beteiligen, sofern sie von allgemeinem Interesse
 sind.
 
+8
+
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2639).
+
+7
+
+916.310
+
+Landwirtschaft
+
 2. Kapitel: Eidgenössisches Gestüt
 Art. 14
 1 Der Bund unterhält ein Gestüt (Schweizerisches Nationalgestüt) in Avenches.
 2 Das Gestüt dient der gezielten Zuchtwahl und ergänzt die Förderungsmassnahmen
 
 für die landwirtschaftliche Pferdehaltung, indem es:
-
-3
-
 a.
 
 selber wertvolle Zuchthengste, insbesondere der Freibergerrasse, selektioniert, ankauft oder Samenlager anlegt und den Züchterinnen und Züchtern
@@ -551,15 +605,6 @@ insbesondere für die künstliche Besamung, erarbeitet, neue wissenschaftliche E
 überträgt und in Zusammenarbeit mit den Hochschulen Kenntnisse über
 Zucht, Reproduktion, Haltung, Ausbildung und Aufzucht erarbeitet und vermittelt;
 
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2639).
-
-7
-
-916.310
-
-Landwirtschaft
-
 d.
 
 Kenntnisse über die Pferdehaltung und -zucht an die Bevölkerung vermittelt
@@ -575,76 +620,24 @@ seine Einrichtungen für die Ausbildung, Leistungsprüfungen und Verkaufsförder
 
 3 Für seine Dienstleistungen und Auslagen erhebt das Gestüt Gebühren; diese richten
 
-sich nach der Gebührenverordnung BLW vom 7. Dezember 19984.
+sich nach der Gebührenverordnung BLW vom 7. Dezember 19989.
 
-3. Kapitel: Bewilligungspflicht für KB-Organisationen
-Art. 15
+3. Kapitel:10 ...
+Art. 15-18
 
-Bewilligungsvoraussetzungen
-
-1 Wer Samen von Stieren gewinnt, lagert oder vertreibt, braucht dazu eine Bewilli-
-
-gung des Bundesamtes.
-2 Die Bewilligung wird nach Anhören der Kantone erteilt, wenn der Gesuchsteller:
-
-a.
-
-Rechtspersönlichkeit besitzt;
-
-b.
-
-Sitz oder Wohnsitz in der Schweiz hat;
-
-c.
-
-für die Haltung der Stiere und die Samenentnahme über geeignete Gebäude
-und Einrichtungen verfügt, das erforderliche Fachpersonal nachweist und
-mit im Inland gezüchteten Stieren Samen produziert und im Inland vertreibt;
-
-d.
-
-Verträge vorweist, aus denen hervorgeht, wie die Prüfung von Jungstieren
-zusammen mit den anerkannten Zuchtorganisationen nach Artikel 2 vorgesehen ist. Die Verträge regeln die Modalitäten der Nachzuchtprüfung, insbesondere den Datenaustausch, die Auswertung und Publikation der Prüfresultate sowie die finanzielle Abgeltung.
-
-3 Die Bewilligung wird höchstens für fünf Jahre erteilt.
-
-Art. 16
-
-Bewilligungsgesuch
-
-1 Das Gesuch für die Bewilligung muss die für die Beurteilung notwendigen Anga-
-
-ben und Unterlagen sowie eine Kopie der Bewilligung der zuständigen kantonalen
-Veterinärbehörde zur Eröffnung einer Besamungsstation enthalten.
-2 Gesuche um Erneuerung einer Bewilligung sind spätestens ein Jahr vor Ablauf der
-
-Bewilligung einzureichen.
-3 Änderungen in Bezug auf die Voraussetzungen, auf Grund derer die Bewilligung
-
-erteilt worden ist, müssen dem Bundesamt gemeldet werden.
-
-4
+9
+10
 
 8
 
-[AS 1998 3088. 2000 2698 Art. 14 Ziff. 2]. Heute: die V vom 18. Okt. 2000 (SR 910.11).
+[AS 1998 3088. 2000 2698 Art. 14 Ziff. 2]. Heute: die V vom 16. Juni 2006 über
+Gebühren des Bundesamtes für Landwirtschaft (SR 910.11).
+Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4861).
 
 Verordnung über die Tierzucht
 
-Art. 17
-
 916.310
-
-Samenspender
-
-Für die künstliche Besamung beim Rindvieh darf nur Samen vertrieben und übertragen werden von Stieren, die ins Herdebuch einer inländischen oder ausländischen
-Zuchtorganisation aufgenommen sind.
-Art. 18
-
-Einreichungspflicht für Aufzeichnungen
-
-Die bewilligten KB-Organisationen haben dem Bundesamt jährlich die nach Artikel 55 der Tierseuchenverordnung vom 27. Juni 19955 vorgeschriebenen Aufzeichnungen über die Produktion und den Zukauf sowie die Abgabe/Übertragung und den
-Verkauf von Samen getrennt nach Rassen und Stierenkategorien einzureichen.
 
 4. Kapitel:
 Inverkehrbringen von Zuchttieren sowie deren Samen, unbefruchteten
@@ -663,9 +656,6 @@ Abstammungs- und Zuchtbescheinigung für Zuchttiere
 
 Eine Abstammungs- und Zuchtbescheinigung für Zuchttiere muss folgende Angaben
 enthalten:
-
-5
-
 a.
 
 Name und Adresse der für die Führung des Ursprungsherdebuches zuständigen Stelle;
@@ -710,14 +700,6 @@ l.
 
 Name und Adresse des bisherigen Besitzers;
 
-SR 916.401
-
-9
-
-916.310
-
-Landwirtschaft
-
 m. Abstammung: Herdebuchnummern der Eltern und Grosseltern;
 n.
 
@@ -739,7 +721,12 @@ q.
 Name der ausstellenden Stelle in Druckbuchstaben, sowie rechtsverbindliche
 Unterschrift.
 
+9
+
+916.310
 Art. 21
+
+Landwirtschaft
 
 Abstammungs- und Zuchtbescheinigung für Samen bzw. Eizellen
 von Zuchttieren
@@ -785,8 +772,20 @@ Ausnahmen
 
 Weibliche Zuchttiere sowie Eizellen und Embryonen bedürfen beim Wechsel der
 Besitzerin oder des Besitzers im Inland keiner Abstammungs- oder Zuchtbescheinigung, sofern die Abnehmerin oder der Abnehmer auf sie verzichtet.
+Art. 23a11
+
+Samen von Stieren
+
+Für die künstliche Besamung beim Rindvieh darf nur Samen von Stieren vertrieben
+und übertragen werden, die im Herdebuch einer inländischen oder ausländischen
+Zuchtorganisation aufgenommen sind.
+
+11
 
 10
+
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4861).
 
 Verordnung über die Tierzucht
 
@@ -795,65 +794,67 @@ Verordnung über die Tierzucht
 2. Abschnitt:
 Einfuhr von Zuchttieren und Samen von Stieren im Rahmen
 der Zollkontingente
-Art. 246
+Art. 2412
 
 Generaleinfuhrbewilligung
 
 1 Die Einfuhr von Tieren sowie von Samen von Stieren der Zolltarifnummern 0101,
 
-0102, 0103, 0104 und 0511 des Zolltarifs7 bedarf einer Generaleinfuhrbewilligung.
+0102, 0103, 0104 und 0511 des Zolltarifs13 bedarf einer Generaleinfuhrbewilligung.
 2 Die Einfuhr von Tieren aus Übersiedlungs-, Ausstattungs- und Erbschaftsgut ist
 
 bewilligungsfrei.
-Art. 25
+Art. 2514
 
 Zuteilung von Zollkontingentsanteilen
 
-1 ...8
-2 Zollkontingentsberechtigt für Samen von Stieren sind die bewilligten KB-Organi-
+1 Die Zollkontingentsanteile für Schweine, Schafe und Ziegen sowie für Samen von
 
-sationen, Züchterinnen und Züchter für die Eigenbestandsbesamung sowie die anerkannten Zuchtorganisationen und Züchtervereinigungen, die den importierten Samen
-über eine bewilligte KB-Organisation vertreiben.
-3 Die Zollkontingentsanteile für Pferde, Schweine, Schafe und Ziegen sowie für
+Stieren werden in der Reihenfolge des Eingangs der Gesuche beim Bundesamt
+zugeteilt (Windhundverfahren).
+2 Die Teilzollkontingente für Tiere der Rindergattung werden versteigert.
+3 Zollkontingentsanteile für Samen von Stieren können im Inland produzierenden
 
-Samen von Stieren werden in der Reihenfolge des Eingangs der Gesuche beim
-Bundesamt zugeteilt (Windhundverfahren).9
-3bis Die Teilzollkontingente für Tiere der Rindergattung werden versteigert.10
-4 ...11
-5 Der Zollkontingentsanteil eines Zollkontingentsberechtigten für Samen von Stieren
+Besamungsstationen zugeteilt werden, die regelmässig im Inland geborene Stiere
+prüfen und im Durchschnitt der letzten zwei Jahre vor dem Kontingentsjahr gesamthaft mindestens 50 Prozent des Samens von inländischen Stieren verkauften. Dieser
+Anteil ist mittels Aufzeichnungen über die Produktion und den Zu- und den Verkauf
+von Samen getrennt nach Rassen und Stierenkategorien nachzuweisen.
+4 Neuen Besamungsstationen können in den ersten zwei Jahren Zollkontingentsan-
 
-wird in der Höhe des zu erwartenden Besamungsumfanges zugeteilt.
+teile zugeteilt werden, sofern sie Samen von inländischen Stieren produzieren und
+verkaufen.
+5 Einer
+
+Besamungsstation werden Zollkontingentsanteile für Samen von Stieren
+höchstens in der Höhe von 50 Prozent des zu erwartenden Besamungsumfanges des
+betreffenden Jahres zugeteilt.
 Art. 26
 
 Besondere Bedingungen bei der Zuteilung von
-Zollkontingentsanteilen für Schweine, Schafe und Ziegen zur
-Zucht12
+Zollkontingentsanteilen für Schweine, Schafe und Ziegen
+zur Zucht15
 
 1 Im Rahmen von Zollkontingentsanteilen dürfen Tiere nur eingeführt werden:
 
-a.
-
-6
-7
-8
-9
-10
-11
 12
+13
+14
+15
+
+a.
 
 zur Verbesserung der eigenen Zucht (d.h. Tiere, die im Herdebuch einer
 anerkannten ausländischen Zuchtorganisation eingetragen sind);
 
+b.
+
+für Gebrauchskreuzungen (männliche Tiere);
+
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2639).
 SR 632.10 Anhang
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2639).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2639).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2639).
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4931).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4861).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2639).
 
@@ -862,10 +863,6 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
 916.310
 
 Landwirtschaft
-
-b.
-
-für Gebrauchskreuzungen (männliche Tiere);
 
 c.
 
@@ -882,66 +879,16 @@ zum Bestandesaufbau bisher in der Schweiz nicht gehaltener Rassen.
 2 Gitzi und Lämmer bei Fuss können bis zum Alter von 14 Tagen ohne Anrechnung
 
 an das Zollkontingent zum Kontingentszollansatz eingeführt werden, wenn sie
-nachweislich vom importierten Muttertier abstammen.13
-Art. 27
-
-Besondere Bedingungen bei der Zuteilung von Zollkontingentsanteilen für Zuchtpferde
-
-1 Im Rahmen von Zollkontingentsanteilen dürfen nur eingeführt werden:
-
-a.
-
-Hengste, die im Herdebuch einer amtlich anerkannten Zuchtorganisation des
-Herkunftslandes eingetragen und zur Zucht anerkannt sind;
-
-b.14 Stuten, die im Herdebuch einer anerkannten Zuchtorganisation des Herkunftslandes eingetragen sind und dort nachweislich zur Zucht benutzt wurden, also bereits über Nachkommen verfügen bzw. beim Grenzübertritt
-nachweislich mindestens drei Monate von einem im Herkunftsland zur
-Zucht anerkannten Hengst trächtig sind.
-2 Wird ein Hengst innerhalb eines Jahres (ab Datum der definitiven Verzollung)
-
-ohne Erlaubnis des Bundesamtes kastriert, muss für dieses Pferd eine Nachverzollung zum Ausserkontingentszollansatz geleistet werden.
-3 Fohlen bei Fuss (bis zum Alter von sechs Monaten) können ohne Anrechnung an
-
-das Zollkontingent zum Kontingentszollansatz eingeführt werden, wenn:
-a.
-
-die Mutter des Fohlens tragend mittels Zollfreipass ausgeführt worden ist;
-oder
-
-b.
-
-das Fohlen nachweislich von der zu importierenden Stute abstammt und im
-Besitz eines Identifikationspapieres der entsprechenden anerkannten Zuchtorganisation ist.
-
-Art. 27a15
+nachweislich vom importierten Muttertier abstammen.16
+Art. 2717
+Art. 27a18
 
 Besondere Bedingungen bei der Zuteilung von
 Zollkontingentsanteilen für Tiere der Rindergattung
 
 1 70 Prozent des Zollkontingentes werden vor Beginn der Kontingentsperiode und
-30 Prozent im ersten Halbjahr der Kontingentsperiode versteigert.16
-
-13
-14
-15
-16
-
-12
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2639).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2639).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2639).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4931).
-
-Verordnung über die Tierzucht
-
-916.310
-
-2 ...17
+30 Prozent im ersten Halbjahr der Kontingentsperiode versteigert.19
+2 ...20
 3 Kälber der Fleischrinderrassen bei Fuss können bis zum Alter von sechs Monaten
 
 ohne Anrechnung an das Zollkontingent zum Kontingentszollansatz eingeführt
@@ -954,7 +901,7 @@ Ausfuhrbeiträge
 
 1 Im Rahmen der bewilligten Kredite können an die Ausfuhr von Zuchttieren aller
 
-Gattungen mit ausgewiesener Abstammung sowie von Nutztieren der Rindviehgattung zeitlich begrenzt Beiträge geleistet werden.18
+Gattungen mit ausgewiesener Abstammung sowie von Nutztieren der Rindviehgattung zeitlich begrenzt Beiträge geleistet werden.21
 2 Das Eidgenössische Volkswirtschaftsdepartement (Departement) legt die maxima-
 
 len Ausfuhrbeiträge nach der Marktlage im Inland und nach den im Ausland erzielbaren Preisen periodisch fest.
@@ -962,7 +909,33 @@ len Ausfuhrbeiträge nach der Marktlage im Inland und nach den im Ausland erziel
 
 Kategorie, Qualität, Alter, Trächtigkeit, Destinationsland und Haltedauer im Berggebiet durch das Bundesamt abgestuft. Es bestimmt die Qualitätsanforderungen und
 die Beitragsperioden für die einzelnen Gattungen.
+16
+17
+18
+19
+20
+21
+
+12
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2639).
+Aufgehoben durch Ziff. III der V vom 9. Juni 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 2535).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2639).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4931).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4931).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5565).
+
+Verordnung über die Tierzucht
+
 Art. 29
+
+916.310
 
 Ausrichtung der Ausfuhrbeiträge und Kontrolle
 
@@ -980,21 +953,7 @@ mit Orientierung der Züchterin oder des Züchters ausbezahlt.
 Tier Gebühren erheben; diese müssen durch das Departement genehmigt werden.
 6 Das Bundesamt überwacht die Tätigkeit der Zuchtorganisationen und führt stich-
 
-probeweise Inspektionen an der Grenze durch.
-
-17
-18
-
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4931).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5565).
-
-13
-
-916.310
-
-Landwirtschaft
+probenweise Inspektionen an der Grenze durch.
 
 6. Kapitel: Schlussbestimmungen
 Art. 30
@@ -1014,7 +973,7 @@ Art. 32
 
 1 Die Beiträge an die Mast- und Schlachtleistungsprüfungsanstalt Sempach werden
 
-bis zu deren Auflösung, jedoch längstens bis am 31. Dezember 2000 nach der Tierzuchtverordnung vom 28. Januar 199819 ausgerichtet.
+bis zu deren Auflösung, jedoch längstens bis am 31. Dezember 2000 nach der Tierzuchtverordnung vom 28. Januar 199822 ausgerichtet.
 2 Die Beiträge an den Neuaufbau des Herdebuchwesens bei den Schweinen, Schafen
 
 und Ziegen werden bis am 31. Dezember 2000 nach der Tierzuchtverordnung vom
@@ -1022,19 +981,24 @@ und Ziegen werden bis am 31. Dezember 2000 nach der Tierzuchtverordnung vom
 3 Die
 
 Propagandabeiträge an Zuchtorganisationen werden bis am 31. Dezember
-1999 nach der Viehabsatzverordnung vom 18. Juni 197920 ausgerichtet.
+1999 nach der Viehabsatzverordnung vom 18. Juni 197923 ausgerichtet.
 
+22
+23
+
+[AS 1998 691]
+[AS 1979 861, 1977 355, 1978 1710, 1983 738, 1984 759, 1987 741 883, 1992 1547,
+1993 879 Anhang 3 Ziff. 27 2950, 1995 139. AS 1999 295 Art. 3 Bst. a]
+
+13
+
+916.310
 Art. 33
+
+Landwirtschaft
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-19
-20
-
 14
-
-[AS 1998 691]
-[AS 1979 861, 1977 355, 1978 1710, 1983 738, 1984 759, 1987 741 883, 1992 1547,
-1993 2950, 1995 139; AS 1993 879 Anhang 3 Ziff. 27]
