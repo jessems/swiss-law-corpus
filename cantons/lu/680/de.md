@@ -3,16 +3,17 @@ jurisdiction: "LU"
 number: "680"
 title: "Gebührengesetz"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/61357/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/61358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11596"
 format: "pdf"
 ---
 
 Gebührengesetz
 vom 14. September 1993 *
+
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 29. Januar 1993 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 29. Januar 1993 1 ,
 
 beschliesst:
 
@@ -34,36 +35,36 @@ Es wird auch auf die Verwaltungstätigkeiten der Gerichte angewendet.
 
 Subsidiäre Geltung
 
-Das Gesetz wird nur so weit angewendet, als nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften bestehen.
-
+Das Gesetz wird nur so weit angewendet, als nicht besondere eidgenössische, interkantonale oder kantonale
+Vorschriften bestehen.
 §3
 
 Verwaltungsgebühren
 
-Verwaltungsgebühren sind Gebühren für die Inanspruchnahme von Amtshandlungen der Verwaltung. Darunter fallen namentlich Gebühren für
-schriftliche Bescheinigungen, Registerauszüge, Kontrollen und dergleichen.
-
+Verwaltungsgebühren sind Gebühren für die Inanspruchnahme von Amtshandlungen der Verwaltung.
+Darunter fallen namentlich Gebühren für schriftliche Bescheinigungen, Registerauszüge, Kontrollen und
+dergleichen.
 §4
 
 Kanzleigebühren
 
-Kanzleigebühren sind Gebühren für einfache Tätigkeiten der Verwaltung, die keinen besonderen Prüfungs- oder Kontrollaufwand erfordern.
-Darunter fallen namentlich Gebühren für das Erstellen von Photokopien, die Zustellung von Urkunden und dergleichen.
-
+Kanzleigebühren sind Gebühren für einfache Tätigkeiten der Verwaltung, die keinen besonderen Prüfungsoder Kontrollaufwand erfordern. Darunter fallen namentlich Gebühren für das Erstellen von Photokopien,
+die Zustellung von Urkunden und dergleichen.
 §5
 
 Benützungsgebühren
 
-Benützungsgebühren sind Gebühren, die für die Inanspruchnahme öffentlicher Einrichtungen geschuldet werden, wenn sie den
-Gemeingebrauch übersteigt. Darunter fallen namentlich Gebühren für die Sondernutzung von Strassen und Gewässern, die Benützung von
-Gebäuden und Einrichtungen, Schulgelder, Spitaltaxen, Gebühren für Wasser, Gas, Abfallentsorgung und dergleichen.
-
+Benützungsgebühren sind Gebühren, die für die Inanspruchnahme öffentlicher Einrichtungen geschuldet
+werden, wenn sie den Gemeingebrauch übersteigt. Darunter fallen namentlich Gebühren für die
+Sondernutzung von Strassen und Gewässern, die Benützung von Gebäuden und Einrichtungen, Schulgelder,
+Spitaltaxen, Gebühren für Wasser, Gas, Abfallentsorgung und dergleichen.
 §6
 
 Auslagen
 
-Auslagen sind Kosten, die der Behörde bei der Erfüllung ihrer Aufgaben erwachsen. Darunter fallen namentlich die Kosten für
-Beweiserhebungen (Augenscheine, Gutachten, Zeugengelder), Veröffentlichungen, Übersetzungen, Porti, Telefongespräche und dergleichen.
+Auslagen sind Kosten, die der Behörde bei der Erfüllung ihrer Aufgaben erwachsen. Darunter fallen
+namentlich die Kosten für Beweiserhebungen (Augenscheine, Gutachten, Zeugengelder),
+Veröffentlichungen, Übersetzungen, Porti, Telefongespräche und dergleichen.
 
 II. Gebührenbemessung
 §7
@@ -71,7 +72,6 @@ II. Gebührenbemessung
 Allgemeine Grundsätze
 
 Die Gebühren bemessen sich nach den Grundsätzen der Rechtsgleichheit und der Äquivalenz.
-
 §8
 1
 
@@ -104,14 +104,12 @@ a.
 sich aus diesem Grund höhere Kosten ergeben oder
 
 b. die öffentliche Einrichtung aus allgemeinen Steuermitteln mitfinanziert wird.
-
 § 10
 
 Bemessung innerhalb eines Gebührenrahmens
 
-Innerhalb eines Gebührenrahmens bemessen sich die Gebühren nach dem Aufwand und dem wirtschaftlichen Interesse sowie der Bedeutung
-des Geschäfts für die gebührenpflichtige Person.
-
+Innerhalb eines Gebührenrahmens bemessen sich die Gebühren nach dem Aufwand und dem
+wirtschaftlichen Interesse sowie der Bedeutung des Geschäfts für die gebührenpflichtige Person.
 § 11
 1
 
@@ -123,8 +121,8 @@ a.
 
 nach dem Zeit- und Arbeitsaufwand zu bemessen sind,
 
-b. so zu staffeln sind, dass den öffentlichen Interessen und Zielen des Gemeinwesens Rechnung getragen wird, namentlich durch höhere oder
-niedrigere Ansätze, durch Zuschläge oder Abzüge.
+b. so zu staffeln sind, dass den öffentlichen Interessen und Zielen des Gemeinwesens Rechnung getragen
+wird, namentlich durch höhere oder niedrigere Ansätze, durch Zuschläge oder Abzüge.
 
 Sie kann regeln, dass für besonders umfangreiche und zeitraubende Geschäfte die Gebühr bis zum
 Anderthalbfachen des Maximalansatzes erhöht wird.
@@ -193,12 +191,13 @@ Kantonale und kommunale Behörden erheben für ihre Amtshandlungen sowie für di
 Kantonale und kommunale Behörden belasten sich in der Regel nicht gegenseitig mit Gebühren.
 
 § 16
+1
 
 Gebührenpflichtige Person
 
 Zur Zahlung der Gebühren und Auslagen ist verpflichtet, wer eine Amtshandlung veranlasst oder eine
+
 öffentliche Einrichtung benützt.
-1
 
 Mehrere Personen, die gemeinsam handeln, haften für Gebühren und Auslagen solidarisch, soweit keine
 andere Regelung besteht.
@@ -218,7 +217,6 @@ weiterbehandelt. Auf diese Folge ist mit der Aufforderung zur Leistung des Vorsc
 2
 
 § 18
-1
 
 Erhebung periodisch fällig werdender Gebühren
 
@@ -295,8 +293,8 @@ a.
 
 für die gebührenpflichtige Person ein Härtefall vorliegt oder
 
-b. die Amtshandlung oder die Benützung von öffentlichen Einrichtungen im öffentlichen Interesse liegt und keine wirtschaftlichen Interessen
-verfolgt werden, oder
+b. die Amtshandlung oder die Benützung von öffentlichen Einrichtungen im öffentlichen Interesse liegt und
+keine wirtschaftlichen Interessen verfolgt werden, oder
 c.
 
 besondere Gründe vorliegen.
@@ -339,23 +337,19 @@ solange eine Gebührenforderung gestundet ist.
 
 Die Verjährung beginnt neu mit
 
-a.
-
-jeder auf Feststellung der Gebührenforderung gerichteten Amtshandlung, die der gebührenpflichtigen Person zur Kenntnis gebracht wird,
-
+a. jeder auf Feststellung der Gebührenforderung gerichteten Amtshandlung, die der gebührenpflichtigen
+Person zur Kenntnis gebracht wird,
 b. jeder Anerkennung der Gebührenforderung durch die gebührenpflichtige Person,
 c.
 
 der Einreichung eines Erlassgesuchs,
 
 d. der Einleitung eines Verfahrens wegen Gebührenhinterziehung.
-
 § 24
 
 Gebührenforderung
 
 Die Gebühren fallen dem Gemeinwesen zu.
-
 § 25
 
 Zwangsvollstreckung
@@ -398,19 +392,20 @@ steht die Ermessenskontrolle zu.
 
 VI. Strafbestimmungen
 § 28
+1
 
 Gebührenhinterziehung
 
 Wer als gebührenpflichtige Person vorsätzlich oder fahrlässig bewirkt, dass keine oder eine zu niedrige
+
 Gebühr erhoben wird, namentlich durch Verletzung der ihr obliegenden Mitwirkungspflichten, durch
 Verschweigen von Tatsachen oder durch unrichtige Angaben, hat nebst der Nachzahlung der vorenthaltenen
 Gebühr samt Zinsen eine Strafgebühr entsprechend dem Verschulden zu entrichten.
-1
 
 In der Regel beträgt die Strafgebühr das Einfache der hinterzogenen Gebühr. Sie kann bei leichtem
 Verschulden bis auf einen Drittel ermässigt, bei schwerem Verschulden bis auf das Dreifache erhöht werden.
-Im übrigen gelten für die Bemessung der Strafgebühr sinngemäss die Artikel 48 und 63 ff. des
-Strafgesetzbuchs 3.
+Im Übrigen gelten für die Bemessung der Strafgebühr sinngemäss die Artikel 34 f. und 103 ff. des
+Strafgesetzbuches 3 . 3a
 2
 
 Wurde die Gebührenhinterziehung durch eine juristische Person begangen, ist die Nach- und Strafgebühr
@@ -435,8 +430,6 @@ Die Einleitung des Verfahrens ist der betroffenen Person schriftlich zu eröffne
 einzuräumen. Die betroffene Person kann verlangen, dass sie zur Tat einvernommen wird.
 2
 
-3
-
 Die zuständige Behörde ordnet die erforderlichen Untersuchungsmassnahmen an. Die betroffene Person ist
 im Strafgebührverfahren nicht zur Mitwirkung verpflichtet.
 3
@@ -447,7 +440,7 @@ Verwaltungsgerichtsbeschwerde erheben. Dem Verwaltungsgericht steht die Ermessen
 
 5
 
-Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 4.
+Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 4 .
 
 § 30
 
@@ -478,17 +471,63 @@ Bestimmungen dieses Gesetzes nicht widersprechen.
 
 Übergangsbestimmungen
 
-Das Gesetz ist auf alle Verfahren anzuwenden, die im Zeitpunkt des Inkrafttretens noch nicht abgeschlossen sind. Ausgenommen sind hängige
-Verwaltungsgerichtsbeschwerden, die nach dem bisherigen Recht zu entscheiden sind.
-
+Das Gesetz ist auf alle Verfahren anzuwenden, die im Zeitpunkt des Inkrafttretens noch nicht abgeschlossen
+sind. Ausgenommen sind hängige Verwaltungsgerichtsbeschwerden, die nach dem bisherigen Recht zu
+entscheiden sind.
 § 33
 
 Inkrafttreten
 
-Das Gesetz tritt am 1. Januar 1994 in Kraft. Es unterliegt dem fakultativen Referendum 6.
+Das Gesetz tritt am 1. Januar 1994 in Kraft. Es unterliegt dem fakultativen Referendum 6 .
 
 Luzern, 14. September 1993
 
 Im Namen des Grossen Rates
 Der Präsident: Julius Schmid
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1993 2211 und G 1993 394
+1 GR 1993 403
+2 SR 281.1
+3 SR 311.0
+3a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+4 SRL Nr. 40
+5 G XIII 154 (SRL Nr. 680)
+6 Die Referendumsfrist ist am 19. November 1993 unbenützt abgelaufen (K 1993 2917).
+
+Tabelle der Änderungen des Gebührengesetzes vom 14. September 1993 (G 1993 394)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+1.
+
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 2006 2147
+
+G 2006 277
+
+§ 28
+
+geändert
+
+1
