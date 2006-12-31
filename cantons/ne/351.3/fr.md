@@ -1,221 +1,202 @@
 ---
 jurisdiction: "NE"
 number: "351.3"
-title: "Arrêté concernant l'exécution des peines sous forme de travail d'intérêt général"
+title: "Arrêté sur l'exécution du travail d'intérêt général"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55814/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10514"
 format: "pdf"
 ---
 
 351.3
-2
-juillet
-1997
+4
+avril
+2007
 
 Arrêté
-concernant l'exécution des peines
-sous forme de travail d'intérêt général
-
-Etat au
-24 mai 2006
+sur l'exécution du travail d'intérêt général
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'article 397bis, alinéa 4, du code pénal suisse1);
-vu les articles 3a et 6 de l'ordonnance 3 relative au code pénal suisse, du 16
-décembre 19852);
-vu l'article 276 du code de procédure pénale neuchâtelois, du 19 avril 19453);
-vu l'autorisation du Département fédéral de justice et police, du 9 avril 1997;
-sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
-de la santé et de la sécurité,
+vu les articles 274 et suivants du code de procédure pénale neuchâtelois
+(CPPN), du 19 avril 19451);
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
+sécurité et des finances
 arrête:
 
 CHAPITRE PREMIER
 Dispositions générales
-Principe
+Champ
+d'application
 
-Article premier Les peines privatives de liberté d'une durée de trente jours
-au plus peuvent être exécutées sous forme de travail d'intérêt général.
+Article premier Le présent arrêté est applicable:
+a) aux condamnés à l'encontre desquels les autorités cantonales ont prononcé
+un travail d'intérêt général;
+b) aux condamnés à l'encontre desquels les autorités d'un autre canton ou les
+autorités pénales de la Confédération ont ordonné un travail d'intérêt
+général, dont l'exécution est confiée au canton de Neuchâtel.
 
-Bénéficiaire
+Autorités
+d'application
 
-Art. 2 Le travail d'intérêt général est accompli au profit d'une collectivité
-publique, d'une institution paraétatique, d'un organisme privé à but social ou
-d'utilité publique ou d'une personne ayant besoin d'aide (ci-après: le
-bénéficiaire).
+Art. 2 Le service pénitentiaire, par l'office d'application des peines, est
+l'autorité d'application du présent arrêté.
 
-Conditions
+CHAPITRE 2
+Organisation du travail
+Employeur
 
-Art. 3 L'exécution de la peine sous forme de travail d'intérêt général peut être
-accordée, sur demande, lorsque la personne condamnée, compte tenu de son
-caractère et de ses antécédents, paraît capable d'accomplir un tel travail sans
-compromettre son activité professionnelle ou sa formation.
+Art. 3 Le travail est accompli au profit d'une collectivité publique, d'un
+établissement public, d'une institution privée à but non lucratif ou d'une
+personne dans le besoin (ci-après: l'employeur).
 
-Aménagement du
-travail
+Période, délai
 
-Art. 4 1En règle générale, le condamné doit fournir au moins dix heures de
-travail d'intérêt général par semaine.
+Art. 4 1En règle générale, le condamné exécute son travail d'intérêt général
+durant son temps libre, à raison d'au minimum 10 heures par semaine.
 2
 
-Quatre heures de travail effectif correspondent à un jour de privation de
-liberté.
+Le travail d'intérêt général doit être accompli sur une période fixée de cas en
+cas par l'autorité d'application, mais qui ne doit pas dépasser:
+a) un an, lorsqu'il est relatif à une contravention;
+b) deux ans, lorsqu'il est relatif à un délit.
 3
 
-Le travail doit être fourni durant une période ne dépassant pas douze mois.
+En tout état de cause, le condamné doit déployer tous les efforts que l'on peut
+raisonnablement exiger de lui pour effectuer le travail d'intérêt général dans les
+plus brefs délais.
 
-Rémunération
-
-Art. 5 Le travail d'intérêt général n'est pas rémunéré.
-
-FO 1997 No 51
+FO 2007 No 26
 1)
-RS 311.0
-2)
-RS 311.03
-3)
 RSN 322.0
 
 1
 
 351.3
-CHAPITRE 2
-Organisation
-Organe
-d'application
+Début et fin de
+l'exécution
 
-Art. 64) 1Le service pénitentiaire
-d'application du présent arrêté.
-
-(ci-après:
-
-le
-
-service)
-
-est
-
-l'organe
-
+Art. 5 1L'exécution du travail d'intérêt général débute le premier jour d'activité
+auprès de l'employeur désigné.
 2
 
-Il est l'autorité compétente pour:
+Le travail d'intérêt général est achevé lorsque la somme des heures
+exécutées est égale à celle des heures devant être effectuées.
+Comptabilisation
+des heures
 
-a) accorder l'autorisation d'exécuter une peine sous forme de travail d'intérêt
-général et y mettre fin;
-b) désigner le bénéficiaire et fixer le travail à accomplir, ainsi que les dates
-d'exécution;
-c) établir le contrat entre la personne condamnée et le bénéficiaire.
-3
+Art. 6 La durée des déplacements entre le domicile et le lieu d'exécution du
+travail d'intérêt général et le temps consacré aux repas ne sont pas pris en
+compte dans le calcul des heures d'exécution du travail d'intérêt général.
 
-Il surveille, cas échéant en collaboration avec la société neuchâteloise de
-patronage, l'exécution de la peine sous forme de travail d'intérêt général.
-Procédure
+Désignation de
+l'employeur
 
-Art. 7 1Le service informe les personnes condamnées à des peines privatives
-de liberté ne dépassant pas trente jours qu'elles ont la faculté de demander
-leur exécution sous forme de travail d'intérêt général.
+Art. 7 L'autorité d'application désigne l'employeur au profit duquel le
+condamné accomplit son travail d'intérêt général, en tenant compte des
+aptitudes du condamné et de son état de santé.
+
+Modalités et
+programme
+d'exécution
+
+Art. 8 1L'autorité d'application fixe les modalités d'exécution du travail d'intérêt
+général après audition du condamné et consultation de l'employeur potentiel.
 2
 
-Il convoque les personnes qui en font la demande et examine avec elles les
-possibilités et les modalités d'une telle exécution.
+Elle établit un programme fixant le début de l'exécution, le délai dans lequel la
+totalité des heures doit être accomplie et les jours et heures de présence du
+condamné sur le lieu d'exécution.
 Contrat
 
-Art. 8 1L'exécution d'une peine sous forme de travail d'intérêt général fait
-l'objet d'un contrat entre la personne condamnée et le bénéficiaire.
-2
-
-Ce contrat précise les conditions auxquelles la personne condamnée est
-soumise.
-3
-
-Il indique la personne responsable de l'organisation et de la surveillance au
-sein de l'organisme bénéficiaire.
-Déplacements et
-repas
-
-Art. 9 1Les frais de déplacement entre le domicile et le lieu de travail ainsi
-que les frais de repas sont à la charge de la personne condamnée.
-2
-
-La durée des déplacements et des repas n'est pas prise en considération
-dans le temps de travail d'intérêt général.
-Changement de
-travail
-
-Art. 10
-
+Art. 9 1Les modalités d'exécution du travail d'intérêt général font l'objet d'un
+contrat entre l'autorité d'application et l'employeur.
 1
 
-Le service propose un autre travail à la personne condamnée:
+L'employeur reçoit deux exemplaires du contrat, déjà signés par l'autorité
+d'application et des formulaires mensuels de décompte des heures
+mentionnant l'identité et le domicile du condamné ainsi que le nombre total
+d'heures de travail à accomplir.
+Devoirs de
+l'employeur
 
-a) lorsque le bénéficiaire renonce à l'occuper sans qu'elle en soit responsable;
-b) s'il se révèle que le travail choisi ne correspond pas à ses aptitudes.
+Art. 10 1L'employeur s'engage à informer immédiatement l'autorité
+d'application de la mauvaise volonté dont le condamné fait preuve dans
+l'accomplissement des tâches qui lui sont confiées, de toute violation des
+modalités d'exécution ou du programme ainsi que de tout incident causé par le
+condamné dans l'exécution de son travail d'intérêt général.
 2
 
-Si la personne condamnée refuse le nouveau travail, le service ordonne
-l'exécution de la peine.
-Fin du régime
+Une fois le travail d'intérêt général exécuté, ou à la fin de chaque mois,
+l'employeur retourne à l'autorité d'application le(s) formulaire(s) de décompte
+mensuel(s) des heures.
+Devoirs du
+condamné
 
-Art. 11 1Le service met fin à l'exécution de la peine sous forme de travail
-d'intérêt général lorsque:
-a) la personne condamnée y renonce;
-b) le travail est interrompu par la faute de la personne condamnée;
-
-4)
-
+Art. 11 1Le condamné est tenu de collaborer avec l'autorité d'application à la
+mise en œuvre du travail d'intérêt général.
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-351.3
-c) cette dernière ne respecte pas les conditions fixées ou fait preuve de
-mauvaise volonté dans l'accomplissement de son travail.
-2
-
-Le solde de la peine est subi en régime ordinaire, en semi-détention ou par
-journées séparées.
+Le condamné se conforme aux instructions de l'autorité d'application et de
+l'employeur, respecte le programme, fournit les prestations que l'on peut
+raisonnablement exiger de lui, annonce sans tarder une absence au travail et
+la justifie immédiatement.
 3
 
-Si les circonstances le justifient, le service peut, avant de mettre fin à
-l'exécution de la peine sous forme de travail d'intérêt général, adresser un
-avertissement à la personne condamnée.
-Devoirs du
-bénéficiaire
+Le condamné adopte un comportement irréprochable durant l'exécution de
+son travail.
+4
 
-Art. 12 Le bénéficiaire informe sans délai le service de toute violation du
-contrat et de tout incident causé ou subi par la personne condamnée dans
-l'accomplissement de son travail.
+Si le condamné ne se présente pas à son travail, les heures ainsi perdues
+doivent être rattrapées même si l'absence a été justifiée.
+5
 
-Attestation de
+Le condamné annonce immédiatement à l'autorité d'application et à
+l'employeur tout changement de domicile survenant pendant la période
+d'exécution du travail d'intérêt général.
+
+2
+
+351.3
+Contrôle
+
+Art. 12 Afin de s'assurer de l'exécution conforme du travail d'intérêt général,
+l'autorité d'application peut prendre toutes les mesures qui lui paraissent utiles,
+notamment se rendre sur le lieu d'exécution du travail d'intérêt général.
+
+Incapacité de
 travail
 
-Art. 13 Lorsque la personne condamnée a accompli correctement le travail
-d'intérêt général qui lui était assigné, le bénéficiaire l'atteste par écrit au
-service.
+Art. 13 1L'autorité d'application peut exiger du condamné qui invoque une
+incapacité de travail la production d'un certificat médical.
+2
+
+Si, malgré la production d'un certificat médical, un doute subsiste quant à
+l'aptitude du condamné à accomplir son travail d'intérêt général, l'avis du
+médecin cantonal peut être sollicité.
+Frais
+
+Art. 14 Les frais de transport du domicile au lieu de travail et retour ainsi que
+les frais de repas sont à la charge du condamné.
 
 CHAPITRE 3
 Responsabilité et assurance
 Responsabilité
-Art. 14 La responsabilité civile des personnes mises à disposition de
 civile
-bénéficiaires de droit public est régie par la loi sur la responsabilité des
-a) bénéficiaires de
-collectivités publiques et de leurs agents (loi sur la responsabilité), du 26 juin
+a) employeur de
 droit public
 
-19895).
+Art. 15 La responsabilité civile des personnes mises à disposition
+d'employeurs de droit public est régie par la loi sur la responsabilité des
+collectivités publiques et de leurs agents (loi sur la responsabilité), du 26 juin
+19892).
 
-b) bénéficiaires de Art. 15
+b) employeur de
 droit privé
 
-1
-
-La responsabilité civile des personnes mises à disposition des
-bénéficiaires de droit privé est régie par le code des obligations, en particulier
-des articles 55, 101 et 321e CO6).
-
+Art. 16 1La responsabilité civile des personnes mises à disposition
+d'employeurs de droit privé est régie par le code des obligations, en particulier
+les articles 55, 101 et 321e, CO3).
 2
 
 L'Etat n'encourt aucune responsabilité de ce chef.
@@ -223,29 +204,34 @@ L'Etat n'encourt aucune responsabilité de ce chef.
 3
 
 Il prend toutefois à sa charge, à titre supplétif, le dommage qui n'est pas
-réparé.
-4
-
-Il dispose alors d'un droit de recours contre la personne qui a causé le
-dommage intentionnellement ou par négligence grave.
+réparé. Il dispose alors d'un droit de recours contre la personne qui a causé le
+préjudice intentionnellement ou par négligence grave.
 Assurance
 accidents
 
-Art. 16 L'Etat prend en charge, à titre supplétif, les conséquences des
+Art. 17 L'Etat prend en charge, à titre supplétif, les conséquences des
 accidents professionnels survenant chez des personnes astreintes au travail
 d'intérêt général.
 
 CHAPITRE 4
-Dispositions transitoires et finales
-Disposition
-transitoire
+Procédure d'exécution
+Ouverture de la
+procédure
+d'exécution
 
-Art. 17 Le présent arrêté est également applicable aux peines qui ont été
-prononcées avant son entrée en vigueur, et dont l'exécution n'a pas encore
-commencé.
+Art. 18 Une fois la sanction pénale exécutoire, l'autorité d'application procède
+à l'audition du condamné, oralement ou par écrit, en vue de fixer les modalités
+d'exécution du travail d'intérêt général et d'établir un programme.
 
-5)
-6)
+Distribution des
+actes
+
+Art. 19 Avant que le travail d'intérêt général ne débute, l'autorité d'application
+communique au condamné, par écrit, les modalités et le programme
+d'exécution du travail d'intérêt général, avec copie à l'employeur.
+
+2)
+3)
 
 RSN 150.10
 RS 220
@@ -253,15 +239,81 @@ RS 220
 3
 
 351.3
-Disposition finale
+Modification des
+modalités
+d'exécution
 
-Art. 187) Le Département de la justice, de la sécurité et des finances est
-chargé de l'exécution du présent arrêté, qui entre en vigueur le 1er septembre
-1997, sera publié dans la Feuille officielle et inséré au Recueil de la législation
+Art. 20 1Les modalités peuvent, au cours de l'exécution du travail d'intérêt
+général, être modifiées par l'autorité d'application lorsque la situation du
+condamné ou celle de l'employeur le justifie.
+2
+
+L'autorité d'application informe le condamné et l'employeur des modifications
+apportées aux modalités d'exécution du travail d'intérêt général.
+
+CHAPITRE 5
+Inexécution ou exécution non conforme du travail d'intérêt général
+Avertissement
+formel
+
+Art. 21 Lorsque le condamné ne collabore pas avec l'autorité d'application à
+la mise en œuvre du travail d'intérêt général, ne respecte pas les modalités
+d'exécution du travail d'intérêt général ou fait preuve de mauvaise volonté dans
+l'accomplissement du travail, l'autorité d'application lui adresse un
+avertissement formel au sens de l'article 39, alinéa 1, CPS4).
+
+Saisine du juge
+
+Art. 22 1Si, en dépit de cet avertissement, le condamné persiste dans son
+comportement, l'autorité d'application saisit le juge en lui proposant de
+convertir le travail d'intérêt général en une amende, une peine pécuniaire ou
+une peine privative de liberté.
+2
+
+Lorsque plusieurs travaux d'intérêt général exécutables simultanément sont
+concernés, l'autorité d'application saisit le juge qui a ordonné le travail d'intérêt
+général ayant acquis le premier force exécutoire (art. 11, al. 2, O-CP-CPM).
+Suspension du
+travail d'intérêt
+général
+
+Art. 23 1Dès l'instant où une saisine du juge est envisagée, l'exécution du
+travail d'intérêt général est suspendue avec effet immédiat, le condamné se
+voyant interdire de poursuivre le travail d'intérêt général.
+2
+
+L'autorité d'application en informe le condamné et l'employeur.
+
+CHAPITRE 6
+Dispositions transitoires et finales
+Abrogation
+
+Art. 24 1Le présent arrêté remplace l'arrêté concernant l'exécution des peines
+sous forme de travail d'intérêt général, du 2 juillet 19975).
+2
+
+Toutefois, l'arrêté concernant l'exécution des peines sous forme de travail
+d'intérêt général, du 2 juillet 1997, demeure en vigueur tant et aussi longtemps
+que des peines prononcées avant le 1er janvier 2007 peuvent être exécutées
+sous forme de travail d'intérêt général.
+Entrée en vigueur
+
+Art. 25
+2007.
+
+1
+
+Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
+4)
+5)
 
 4
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RS 311.0
+FO 1997 N° 51
