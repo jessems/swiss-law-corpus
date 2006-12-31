@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordonnance du 11 septembre 2002 sur la partie générale du droit des assurances sociales (OPGA)"
 short: "OPGA"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20030101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des assurances sociales
 830.11
 
 (OPGA)
-du 11 septembre 2002 (Etat le 3 décembre 2002)
+du 11 septembre 2002 (Etat le 17 octobre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -93,18 +93,19 @@ indues, à l’exception du tuteur.
 restituées par les personnes qui disposaient de l’autorité parentale au moment de leur
 versement.
 3 Le droit de l’assureur à la restitution est fixé en proportion des prestations touchées
+
 indûment qui peuvent être compensées par des versements effectués ultérieurement
 par d’autres assureurs sociaux conformément aux réglementations des assurances
 sociales particulières.
-
 Art. 3
 
 Décision en restitution
 
 1 L’étendue de l’obligation de restituer est fixée par une décision.
 2 L’assureur indique la possibilité d’une remise dans la décision en restitution.
-3 L’assureur décide dans sa décision de renoncer à la restitution lorsqu’il est manifeste que les conditions d’une remise sont réunies.
+3 L’assureur décide dans sa décision de renoncer à la restitution lorsqu’il est mani-
 
+feste que les conditions d’une remise sont réunies.
 Art. 4
 
 Remise
@@ -116,9 +117,12 @@ bonne foi, ne peut être exigée si l’intéressé se trouve dans une situation
 
 décision de restitution est exécutoire.
 3 Les autorités auxquelles les prestations ont été versées en vertu de l’art. 20 LPGA
+
 ou des dispositions des lois spéciales ne peuvent invoquer le fait qu’elles seraient
 mises dans une situation difficile.
-4 La demande de remise doit être présentée par écrit. Elle doit être motivée, accompagnée des pièces nécessaires et déposée au plus tard 30 jours à compter de l’entrée
+4 La demande de remise doit être présentée par écrit. Elle doit être motivée, accom-
+
+pagnée des pièces nécessaires et déposée au plus tard 30 jours à compter de l’entrée
 en force de la décision de restitution.
 5 La remise fait l’objet d’une décision.
 
@@ -141,22 +145,21 @@ l’assurance-vieillesse, survivants et invalidité (LPC)2 et les dépenses supp
 à l’al. 1:
 a.
 
-comme montant destiné à la couverture des besoins vitaux: les montants
-maximaux indiqués à l’art. 3b, al. 1, let. a, LPC;
+pour les personnes vivant à domicile:
+1. comme montant destiné à la couverture des besoins vitaux: les montants
+maximaux indiqués à l’art. 3b, al. 1, let. a, LPC,
+2. comme loyer: le montant maximal au sens de l’art. 5, al. 1, let. b, LPC;
 
 b.
 
-comme loyer: le montant maximal au sens de l’art. 5, al. 1, let. b, LPC;
+pour les personnes vivant dans un home: un montant de 4800 francs par an
+pour les dépenses personnelles;
 
 c.
 
-comme montant pour les dépenses personnelles: 4800 francs par an;
-
-d.
-
-comme montant forfaitaire pour l’assurance obligatoire des soins: la prime la
-plus élevée pour la catégorie de personnes en cause, conformément à la version en vigueur de l’ordonnance relative aux primes moyennes cantonales de
-l’assurance obligatoire des soins pour le calcul des prestations complémentaires3.
+pour toutes les personnes, comme montant forfaitaire pour l’assurance obligatoire des soins: la prime la plus élevée pour la catégorie de personnes en
+cause, conformément à la version en vigueur de l’ordonnance du DFI relative aux primes moyennes cantonales de l’assurance obligatoire des soins
+pour le calcul des prestations complémentaires3.4
 
 3 La franchise pour les immeubles au sens de l’art. 3c, al. 1, let. c, LPC s’élève à
 75 000 francs. L’imputation de la fortune des bénéficiaires de rente de vieillesse
@@ -164,6 +167,10 @@ vivant dans un home ou un hôpital (art. 3c, al. 1, let. c, LPC) équivaut à un
 Pour un invalide partiel, seul le revenu effectivement réalisé est pris en considération. Une éventuelle limite cantonale pour les frais de home ou d’hôpital n’est pas
 prise en considération.
 4 Sont prises en considération les dépenses supplémentaires suivantes:
+
+2
+3
+4
 
 a.
 
@@ -175,8 +182,19 @@ b.
 
 c.
 
-4000 francs pour chaque orphelin ou chaque enfant donnant droit à une
-rente pour enfant de l’AVS ou de l’AI.
+4000 francs pour chaque orphelin ou chaque enfant donnant droit à une rente
+pour enfant de l’AVS ou de l’AI.
+
+RS 831.30
+RS 831.309.1
+Nouvelle teneur selon le ch. I de l’O du 22 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4139).
+
+3
+
+830.11
+
+Assurance sociale
 
 Section 3
 
@@ -188,10 +206,6 @@ Art. 6
 Droit
 
 N’ont pas droit à des intérêts moratoires, au sens de l’art. 26, al. 2, LPGA:
-
-2
-3
-
 a.
 
 l’ayant droit ou ses héritiers, lorsque des prestations accordées rétroactivement sont versées à un tiers;
@@ -201,25 +215,19 @@ b.
 les tiers qui ont consenti des avances ou qui ont avancé des prestations, ou
 qui peuvent prétendre à des versements rétroactifs au sens de l’art. 2, al. 3.
 
-RS 831.30
-RS 831.309.1
-
-3
-
-830.11
-
-Assurance sociale
-
 Art. 7
 
 Taux de l’intérêt et calcul
 
 1 Le taux de l’intérêt moratoire est de 5 % par an.
 2 L’intérêt moratoire est calculé par mois sur les prestations dont le droit est échu
+
 jusqu’à la fin du mois précédent. Il est dû dès le premier jour du mois durant lequel
 le droit à l’intérêt moratoire a pris naissance et jusqu’à la fin du mois durant lequel
 l’ordre de paiement est donné.
-3 Si un intérêt moratoire n’est dû, au sens de l’art. 6, que sur une partie de la prestation, il sera calculé au moment du paiement sur la prestation entière et sera versé en
+3 Si un intérêt moratoire n’est dû, au sens de l’art. 6, que sur une partie de la presta-
+
+tion, il sera calculé au moment du paiement sur la prestation entière et sera versé en
 proportion de la part de prestation sur laquelle les intérêts sont dus par rapport à
 l’intégralité de la prestation.
 
@@ -239,9 +247,15 @@ Forme
 
 nes d’exécution. Sur demande du requérant, l’assureur peut lui fournir les copies des
 pièces du dossier. Sont réservés les art. 47, al. 2, LPGA et 8, al. 5, de la loi fédérale
-du 19 juin 1992 sur la protection des données4.
+du 19 juin 1992 sur la protection des données5.
 3 L’assureur doit remettre pour consultation les pièces du dossier ou des copies de
+
 celles-ci:
+
+5
+6
+
+4
 
 a.
 
@@ -250,36 +264,28 @@ aux autorités;
 b.
 
 aux autres assureurs, ainsi qu’aux personnes habilitées à représenter les parties devant les tribunaux au sens de l’art. 2 de la loi du 23 juin 2000 sur la
-libre circulation des avocats5.
+libre circulation des avocats6.
+
+RS 235.1
+RS 935.61
+
+Partie générale du droit des assurances sociales - O
 
 Art. 9
+
+830.11
 
 Coûts
 
 1 La consultation du dossier est en principe gratuite.
 2 Un émolument calculé conformément à l’ordonnance du 10 septembre 1969 sur les
-frais et indemnités en procédure administrative6 peut être perçu si la consultation du
+
+frais et indemnités en procédure administrative7 peut être perçu si la consultation du
 dossier occasionne un volume de travail particulièrement important. Est réservé
-l’art. 2 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
-des données7.
-
-4
-5
-6
-7
-
-4
-
-RS 235.1
-RS 935.61
-RS 172.041.0
-RS 235.11
-
-Partie générale du droit des assurances sociales - O
+l’art. 2 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
+données8.
 
 Section 2
-
-830.11
 
 Procédure d’opposition
 (art. 52 LPGA)
@@ -295,28 +301,35 @@ a.
 
 sujette à opposition, conformément à l’art. 52 LPGA, et qui a pour objet une
 prestation ou la restitution d’une prestation fondées sur la loi fédérale du
-25 juin 1982 sur l’assurance-chômage8;
+25 juin 1982 sur l’assurance-chômage9;
 
 b.
 
 prise par un organe d’exécution en matière de sécurité au travail au sens des
 art. 47 à 51 de l’ordonnance du 19 décembre 1983 sur la prévention des
-accidents9.
+accidents10.
 
 3 Dans les autres cas, l’opposition peut être formée au choix par écrit ou par oral,
+
 lors d’un entretien personnel.
-4 L’opposition écrite doit être signée par l’opposant ou par son représentant légal.
-En cas d’opposition orale, l’assureur consigne l’opposition dans un procès-verbal
-signé par l’opposant ou son représentant légal.
+4 L’opposition écrite doit être signée par l’opposant ou par son représentant légal. En
+
+cas d’opposition orale, l’assureur consigne l’opposition dans un procès-verbal signé
+par l’opposant ou son représentant légal.
 5 Si l’opposition ne satisfait pas aux exigences de l’al. 1 ou si elle n’est pas signée,
+
 l’assureur impartit un délai convenable pour réparer le vice, avec l’avertissement
 qu’à défaut, l’opposition ne sera pas recevable.
-
 Art. 11
 
 Effet suspensif
 
 1 L’opposition a un effet suspensif, sauf:
+
+7
+8
+9
+10
 
 a.
 
@@ -331,6 +344,17 @@ c.
 
 si la décision a une conséquence juridique qui n’est pas sujette à suspension.
 
+RS 172.041.0
+RS 235.11
+RS 837.0
+RS 832.30
+
+5
+
+830.11
+
+Assurance sociale
+
 2 L’assureur peut, sur requête ou d’office, retirer l’effet suspensif ou rétablir l’effet
 
 suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
@@ -342,19 +366,8 @@ Décision sur opposition
 
 sion à l’avantage ou au détriment de l’opposant.
 2 Si l’assureur envisage de modifier la décision au détriment de l’opposant, il donne
+
 à ce dernier l’occasion de retirer son opposition.
-
-8
-9
-
-RS 837.0
-RS 832.30
-
-5
-
-830.11
-
-Assurance sociale
 
 Chapitre 3
 
@@ -375,16 +388,18 @@ Exercice du recours de l’AVS/AI
 recours de l’assurance-vieillesse et survivants et de l’assurance-invalidité, en collaboration avec les caisses de compensation et les offices AI. L’office fédéral peut
 confier cette tâche aux caisses de compensation cantonales, à la Caisse suisse de
 compensation ou aux offices AI.
-2 Lorsqu’elles exercent leur propre droit de recours, la Caisse nationale suisse d’assurance en cas d’accidents ou l’assurance militaire font également valoir le recours
+2 Lorsqu’elles exercent leur propre droit de recours, la Caisse nationale suisse d’as-
+
+surance en cas d’accidents ou l’assurance militaire font également valoir le recours
 de l’assurance-vieillesse et survivants et celui de l’assurance-invalidité. L’office
 fédéral passe à cet effet des conventions avec elles.
-
 Art. 15
 
 Exercice du recours de l’assurance-chômage
 
-Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage10 exercent les prétentions récursoires
-de l’assurance-chômage. Celles-ci peuvent également être exercées par le seco.
+Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage11 exercent les prétentions récursoires
+de l’assurance-chômage. Celles-ci peuvent également être exercées par le Secrétariat
+d’Etat à l’économie.
 Art. 16
 
 Rapports entre plusieurs assureurs sociaux
@@ -392,7 +407,17 @@ Rapports entre plusieurs assureurs sociaux
 Lorsque plusieurs assureurs sociaux participent au même recours, ils constituent une
 communauté de créanciers et doivent procéder entre eux à la répartition des montants récupérés proportionnellement aux prestations concordantes dues par chacun
 d’eux.
+11
+
+6
+
+RS 837.0
+
+Partie générale du droit des assurances sociales - O
+
 Art. 17
+
+830.11
 
 Recours contre un responsable qui n’est pas assuré
 en responsabilité civile
@@ -400,11 +425,6 @@ en responsabilité civile
 Les assureurs participant au recours désignent parmi eux celui qui les représentera
 pour traiter avec le responsable. S’ils ne parviennent pas à se mettre d’accord, la
 représentation sera exercée dans l’ordre suivant:
-
-10
-
-6
-
 a.
 
 par l’assurance-accidents;
@@ -421,10 +441,6 @@ d.
 
 par l’AVS/AI.
 
-RS 837.0
-
-Partie générale du droit des assurances sociales - O
-
 Chapitre 4
 
 Autres dispositions
@@ -433,9 +449,6 @@ Art. 18
 
 Volume de travail particulier requis dans le cadre
 de l’assistance administrative
-
-830.11
-
 (art. 32 LPGA)
 
 L’assistance administrative peut faire l’objet d’une indemnisation:
