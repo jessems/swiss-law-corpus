@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "510.11"
 title: "LOI sur la protection de la population"
 lang: "fr"
-version: "2005-02-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d83e89a4-474e-4db2-9fa8-ea6e30ee3978/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/991ab08c-a1ea-462c-9f6e-6b47b33843d7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22526"
 format: "portal-html"
 ---
@@ -290,7 +290,7 @@ décrète
 
 ###### Art. 38 Dispositions pénales[^7]
 
-<sup>1</sup> Sous réserve des dispositions fédérales, celui qui a contrevenu intentionnellement à celles de la présente loi ou à des décisions des autorités compétentes est puni d'une amende de cinquante mille francs au plus, des arrêts ou d'une amende supérieure dans les cas graves ou s'il a récidivé.
+<sup>1</sup> Sous réserve des dispositions fédérales, celui qui a contrevenu intentionnellement à celles de la présente loi ou à des décisions des autorités compétentes est puni d'une amende de cinquante mille francs au plus. Dans les cas graves ou en cas de récidive, le montant de l'amende peut être supérieur.
 
 <sup>2</sup> L'amende est de deux mille francs au plus s'il a agi par négligence.
 
