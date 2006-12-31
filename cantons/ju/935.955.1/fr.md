@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "935.955.1"
 title: "Ordonnance concernant les entreprises de pompes funèbres"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/46134/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8633"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ cantonale,
 vu les articles 11, lettre h, 12 et 84 de la loi du 26 octobre 1978 sur le
 commerce, l'artisanat et l'industrie (loi sur l'industrie)2),
 arrête :
+
 Autorisation
 
 Article premier Celui qui entend gérer dans le canton du Jura une
@@ -35,22 +36,20 @@ Art. 2 1 La demande pour obtenir l'autorisation de gérer une entreprise
 de pompes funèbres doit être remise à l'autorité communale compétente
 du domicile pour les personnes domiciliées dans le canton du Jura, au
 lieu du siège social prévu pour les requérants domiciliés hors du canton.
-2
+2 Seront joints à la demande :
 
-−
-−
-−
-−
+
+
+
+
 
-Seront joints à la demande :
 un extrait du casier judiciaire central suisse;
 un certificat de bonnes moeurs;
 un extrait du registre des poursuites et faillites;
 un tarif des émoluments.
 
-3
+3 L'autorité communale préavise la demande et l'adresse au Service des
 
-L'autorité communale préavise la demande et l'adresse au Service des
 arts et métiers et du travail, qui la transmet à son tour avec sa
 proposition au Département.
 Détenteurs de
@@ -62,33 +61,31 @@ personnes, l'autorisation est délivrée au chef de l'entreprise, qui est
 directement responsable de l'observation des prescriptions en matière de
 police industrielle.
 
+1
+
+935.955.1
+
 Conditions
 personnelles
 
 Art. 4 L'autorisation n'est délivrée qu'aux personnes :
 a) qui sont en possession de leurs droits civiques;
 b) qui ont pleinement l'exercice de leurs droits civils;
-
-1
-
-935.955.1
-
 c) qui, par leurs antécédents et leur formation préliminaire, offrent toutes
 les garanties pour une conduite irréprochable des affaires;
 d) qui peuvent justifier d'une activité pratique de six mois au moins dans
 une entreprise de pompes funèbres.
+
 Motifs de refus
 
 Art. 5 1 L'autorisation n'est en règle générale pas délivrée :
 a) à ceux qui ont fait l'objet d'une faillite ou d'une saisie infructueuse;
-b) aux personnes qui, au cours des trois années précédant la
-présentation de la requête, ont subi une peine d'emprisonnement ou
-de réclusion, qui ont été l'objet de graves mesures éducatives ou de
-placement ou qui ont contrevenu de manière réitérée aux
-prescriptions en matière de police industrielle.
-2
+b)5) aux personnes qui, au cours des trois années précédant la
+présentation de la requête, ont subi une peine privative de liberté,
+qui ont été l'objet de graves mesures ou qui ont contrevenu de
+manière réitérée aux prescriptions en matière de police industrielle.
+2 Si le requérant a subi une telle peine ou a été l'objet d'une telle mesure,
 
-Si le requérant a subi une telle peine ou a été l'objet d'une telle mesure,
 le délai est calculé à compter de la date de sa libération.
 Durée de
 l'autorisation et
@@ -97,33 +94,28 @@ l'autorisation et
 Art. 6 1 L'autorisation de gérer une entreprise de pompes funèbres est
 délivrée moyennant perception d'un émolument annuel dont le montant
 est fixé dans un décret3) du Parlement.
-2
+2 Pour sa part, la commune a la faculté de percevoir un émolument qui
 
-Pour sa part, la commune a la faculté de percevoir un émolument qui
 peut aller jusqu'au montant de celui qui est prélevé par l'Etat.
-3
+3 L'autorisation doit être renouvelée tous les deux ans.
 
 Tarif
-
-L'autorisation doit être renouvelée tous les deux ans.
 
 Art. 7 1 Toute entreprise de pompes funèbres établira un tarif-cadre,
 dans lequel sera fixé le prix d'utilisation de la voiture de deuil et d'autres
 véhicules (indemnité kilométrique), ainsi que l'indemnité pour le temps de
 travail (salaire horaire) exigé du chef de l'entreprise, des employés
 formés dans la fonction de chef de service et du personnel auxiliaire.
+2 Le tarif devra être approuvé par l'autorité qui délivre l'autorisation.
+3 Les prix exigés ne doivent pas excéder le tarif.
+4 En acceptant un mandat, l'entreprise remettra au client le tarif des prix,
+
+comprenant en particulier le coût des cercueils, coussins, etc.
+
 2
 
-Le tarif devra être approuvé par l'autorité qui délivre l'autorisation.
+935.955.1
 
-3
-
-Les prix exigés ne doivent pas excéder le tarif.
-
-4
-
-En acceptant un mandat, l'entreprise remettra au client le tarif des prix,
-comprenant en particulier le coût des cercueils, coussins, etc.
 Aménagement
 des véhicules
 
@@ -131,10 +123,6 @@ Art. 8 Les véhicules, automobiles ou hippomobiles, ne peuvent être
 utilisés pour les transports mortuaires que s'ils sont spécialement
 aménagés à cet effet; fait exception le transport depuis le lieu d'un
 accident.
-
-2
-
-935.955.1
 
 Aménagement
 des locaux
@@ -162,44 +150,39 @@ c) s'abstenir de toute mesure susceptible de compromettre ou de rendre
 plus difficile la mise en sûreté de la succession;
 d) renseigner les mandants sur la possibilité d'une inhumation ou
 incinération gratuite.
-2
+2 Le règlement sera soumis à l'approbation du Service des communes.
 
 Retrait de
 l'autorisation
-
-Le règlement sera soumis à l'approbation du Service des communes.
 
 Art. 11 1 L'autorisation peut être retirée :
 a) en cas de violation répétée des dispositions de la présente
 ordonnance;
 b) lorsque, malgré avertissement, le tarif n'est pas observé.
-2
-
-L'autorisation sera retirée au titulaire :
+2 L'autorisation sera retirée au titulaire :
 
 a) s'il ne remplit plus les conditions personnelles exigées à l'article 4 de
 la présente ordonnance;
 b) s'il viole à réitérées reprises les règles de la loyauté en affaires ou de
 la loyauté dans la concurrence;
 c) si, malgré avertissement, il n'a pas acquitté l'émolument annuel.
-3
+3 L'autorisation
 
-L'autorisation sera en règle générale retirée s'il survient un motif de
+sera en règle générale retirée s'il survient un motif de
 refus au sens de l'article 5 de la présente ordonnance.
-Surveillance
-
-Art. 12 1 Les entreprises de pompes funèbres sont placées sous la
-surveillance du Département.
-2
-
-Le titulaire de l'autorisation est tenu de permettre en tout temps l'accès
-de ses locaux d'affaires aux personnes chargées de la surveillance et de
-leur présenter ses livres sur demande.
 
 3
 
 935.955.1
 
+Surveillance
+
+Art. 12 1 Les entreprises de pompes funèbres sont placées sous la
+surveillance du Département.
+2 Le titulaire de l'autorisation est tenu de permettre en tout temps l'accès
+
+de ses locaux d'affaires aux personnes chargées de la surveillance et de
+leur présenter ses livres sur demande.
 Dispositions
 pénales
 
@@ -226,12 +209,15 @@ Le secrétaire général : Joseph Boinay
 2)
 3)
 4)
+5)
 
 Ordonnance du 5 janvier 1972 concernant les entreprises de pompes funèbres et les
 veilleuses des morts (RSB 935.955.1)
 RSJU 930.1
 Voir le décret fixant les émoluments de l'administration cantonale (RSJU 176.21)
-er
-1 janvier 1979
+1er janvier 1979
+Nouvelle teneur selon le ch. XVIll de l'ordonnance du 6 mars 2007 modifiant les
+actes législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er
+janvier 2007
 
 4
