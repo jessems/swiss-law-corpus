@@ -4,8 +4,8 @@ sr: "173.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/316"
 title: "Legge federale del 21 giugno 2002 sulle sedi del Tribunale penale federale e del Tribunale amministrativo federale"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/316/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-316-20051001-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/316/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-316-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge federale
 sulle sedi del Tribunale penale federale
 e del Tribunale amministrativo federale
-del 21 giugno 2002 (Stato 27 settembre 2005)
+del 21 giugno 2002 (Stato 4 aprile 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a della Costituzione federale1;
@@ -69,7 +69,7 @@ FF 2001 5381
 4
 RS 173.71
 5
-RS 173.32; FF 2005 3689
+RS 173.32
 6
 Introdotto dall’art. 5 n. 1 della LF del 18 mar. 2005 sull’istituzione del Tribunale
 amministrativo federale, in vigore dal 1° ott. 2005 e con effetto sino all’entrata in vigore
@@ -95,12 +95,14 @@ Referendum ed entrata in vigore
 tempo l’entrata in vigore delle diverse disposizioni.
 Data dell’entrata in vigore:8
 art. 1, 3, 4: 1° agosto 2003
-art. 2: non ancora in vigore
+art. 2: 1° gennaio 20079
 
 7
 8
+9
 
 2
 
-RS 173.32; FF 2005 3689
+RS 173.32
 Art. 2 dell’O del 25 giu. 2003 (RU 2003 2131).
+Art. 1 let. c dell’O del 1° mar. 2006 (RU 2006 1069).
