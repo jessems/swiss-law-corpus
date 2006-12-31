@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.11"
 title: "Loi d'impôt"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/47947/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9034"
 format: "pdf"
 ---
@@ -1015,7 +1015,7 @@ Art. 3521) 1 Les taux unitaires de l'impôt sur le revenu dû pour une année pa
 les contribuables mariés vivant en ménage commun et les personnes veuves,
 divorcées, séparées ou célibataires qui tiennent seules ménage indépendant
 avec des enfants à charge ou des personnes nécessiteuses dont ils assument
-pour l'essentiel l'entretien sont22) :
+pour l'essentiel l'entretien sont :
 0%
 1,0 %
 2,6 %
@@ -1034,18 +1034,18 @@ pour les
 pour les
 pour les
 pour les
-au-delà.
+au-delà.47)
 
-10 300
-4 400
-6 600
-14 300
-29 700
-79 200
-165 000
-198 000
+11 300
+5 500
+8 300
+18 000
+37 500
+100 100
+208 600
+250 400
 
-premiers francs* de revenu37);
+premiers francs* de revenu;
 francs* suivants;
 francs* suivants;
 francs* suivants;
@@ -1092,17 +1092,17 @@ pour les
 pour les
 pour les
 pour les
-au-delà.
+au-delà.47)
 
-5 600
-5 500
-9 900
-15 400
-29 700
-79 200
-198 000
+6 100
+6 900
+12 500
+19 400
+37 500
+100 100
+250 400
 
-premiers francs* de revenu37);
+premiers francs* de revenu;
 francs* suivants;
 francs* suivants;
 francs* suivants;
@@ -1489,6 +1489,18 @@ cantons.28)
 L'enfant est imposé séparément sur le produit de son activité lucrative, ses
 revenus acquis en compensation (art. 22, lettres a, b et d) et ses gains
 immobiliers.22)
+Partenariat
+enregistré
+
+Art. 50a45) 1 Les partenaires enregistrés ont, en droit fiscal jurassien, le
+même statut que les époux.
+2
+
+En particulier, les règles de la présente loi relatives aux personnes mariées,
+séparées, divorcées ou veuves, s'appliquent, au besoin par analogie, aux
+personnes respectivement liées par un partenariat enregistré, qui suspendent
+leur vie commune ou dont le partenariat enregistré est dissous judiciairement
+ou par suite de décès.
 Communautés
 de personnes
 sans
@@ -1516,6 +1528,9 @@ Art. 52 1 Après le décès du contribuable, ses héritiers lui succèdent dans 
 droits et obligations; ils répondent solidairement des impôts dus par le défunt
 jusqu'à concurrence de leur part héréditaire, y compris les avancements
 d'hoirie.
+24
+
+641.11
 2
 
 Les impôts dus par le défunt doivent être acquittés avant tout partage de la
@@ -1526,11 +1541,6 @@ Le conjoint survivant est responsable jusqu'à concurrence de sa part et, s'il
 reçoit, du fait du régime matrimonial, une part du bénéfice ou de la
 communauté, supérieure à sa part légale selon le droit suisse, jusqu'à
 concurrence de ce montant supplémentaire.28)
-
-24
-
-641.11
-
 Responsabilité
 pour le paiement
 de l'impôt
@@ -1557,18 +1567,15 @@ propres.27)
 
 Sont en outre solidairement responsables avec le contribuable :
 
-a)
-b)
-
-les enfants sous autorité parentale pour leur part à l'impôt total;
-les acheteurs et vendeurs d'un immeuble sis dans le Canton, jusqu'à
+a) les enfants sous autorité parentale pour leur part à l'impôt total;
+b) les acheteurs et vendeurs d'un immeuble sis dans le Canton, jusqu'à
 concurrence de 3 % du prix d'achat, pour les impôts dus en raison de son
 intervention par un commerçant ou un intermédiaire domicilié à l'étranger;
-c) les personnes chargées de la liquidation d'entreprises ou
-d'établissements stables sis dans le Canton, de l'aliénation ou de la
-réalisation d'immeubles sis dans le Canton ou de créances garanties par
-de tels immeubles, jusqu'à concurrence du produit net, lorsque le
-contribuable est domicilié à l'étranger;
+c) les personnes chargées de la liquidation d'entreprises ou d'établissements
+stables sis dans le Canton, de l'aliénation ou de la réalisation d'immeubles
+sis dans le Canton ou de créances garanties par de tels immeubles,
+jusqu'à concurrence du produit net, lorsque le contribuable est domicilié à
+l'étranger;
 d) les débiteurs des prestations mentionnées aux lettres b, d et e de
 l'article 9, alinéa 1, à moins qu'ils ne prouvent avoir pris tous les soins
 commandés par les circonstances;
@@ -1576,6 +1583,10 @@ e) l'administrateur d'une succession ou l'exécuteur testamentaire pour les
 impôts dus par le défunt, jusqu'à concurrence de la valeur de la masse
 successorale, à moins qu'ils ne prouvent avoir pris tous les soins
 commandés par les circonstances;
+
+25
+
+641.11
 f)28) les associés d'une société de personnes qui sont domiciliés en Suisse,
 jusqu'à concurrence de leur part sociale, du paiement des impôts dus par
 les associés domiciliés à l'étranger.
@@ -1583,11 +1594,6 @@ les associés domiciliés à l'étranger.
 
 L'autorité fiscale fixe le principe et l'étendue de la responsabilité solidaire
 dans une décision susceptible de réclamation puis de recours.
-
-25
-
-641.11
-
 Impôt d'après la
 dépense
 
@@ -1615,10 +1621,10 @@ rendement;
 c) les droits d'auteur, les brevets et autres droits semblables exploités en
 Suisse et leur rendement;
 d) les retraites, rentes et pensions de source suisse;
-f) les revenus pour lesquels le contribuable bénéficie d'un dégrèvement
-partiel ou total d'impôts étrangers en application d'une convention conclue
-par la Suisse pour éviter les doubles impositions; sur ces revenus, l'impôt
-est calculé au taux fixe de 2 %.
+e) les revenus pour lesquels le contribuable bénéficie d'un dégrèvement
+partiel ou total d'impôts étrangers en application d'une convention
+conclue par la Suisse pour éviter les doubles impositions; sur ces
+revenus, l'impôt est calculé au taux fixe de 2 %.
 4
 
 La fortune immobilière sise dans le Canton, dont le contribuable et sa famille
@@ -1633,15 +1639,13 @@ les alinéas 3 et 4 :
 a) les dettes et les intérêts passifs;
 b) les déductions liées à une activité lucrative dépendante (art. 23 et 24);
 c) les déductions personnelles (art. 34 et 47).
+26
+
+641.11
 6
 
 Le Gouvernement édicte des dispositions relatives à l'évaluation de la
 dépense et au calcul de l'impôt.
-
-26
-
-641.11
-
 CHAPITRE V : Imposition dans le temps
 SECTION 1 : Année fiscale
 Année fiscale
@@ -2586,7 +2590,7 @@ temporaire de droits personnels à l'exploitation ou à la jouissance; lorsque
 ces bonifications se rapportent à des actes juridiques équivalant à une
 aliénation partielle, elles ne sont imposables que dans la mesure où elles
 excèdent la part au prix d'acquisition;
-a) les sommes amorties conformément au droit fiscal et non imposées, qui
+c) les sommes amorties conformément au droit fiscal et non imposées, qui
 sont réalisées lors d'une aliénation (art. 16, al. 2, lettre a).
 Assujettissement
 
@@ -4257,11 +4261,11 @@ révision
 Art. 169 1 Une décision entrée en force peut être révisée en faveur du
 contribuable, à sa demande ou d'office :
 a) lorsque des faits importants ou des preuves concluantes sont découverts;
-b) lorsque l'autorité qui a statué n'a pas tenu compte de faits importants ou
+a) lorsque l'autorité qui a statué n'a pas tenu compte de faits importants ou
 de preuves concluantes qu'elle connaissait ou devait connaître ou qu'elle a
 violé de quelque autre manière l'une des règles essentielles de la
 procédure;
-c) lorsqu'un crime ou un délit a influencé la décision.
+b) lorsqu'un crime ou un délit a influencé la décision.
 2
 
 La révision est exclue lorsque le requérant, en usant de l'attention
@@ -5131,22 +5135,25 @@ Escroquerie
 Art. 209 1 Celui qui, dans le but de commettre une soustraction, fait usage de
 documents faux, falsifiés ou inexacts quant à leur contenu, tels que livres
 comptables, bilans, comptes de résultats, certificats de salaire et autres
-attestations de tiers, dans le dessein de tromper l’autorité fiscale, est puni de
-l’emprisonnement ou de l’amende jusqu’à 30 000 francs.41)
-2
+attestations de tiers, dans le dessein de tromper l’autorité fiscale, est puni
+d'une peine privative de liberté de trois ans au plus ou d'une peine
+pécuniaire.41)46)
 
-La répression de la soustraction est réservée.
 86
 
 641.11
 
-Détournement de
-l'impôt à la
+2
+
+La répression de la soustraction est réservée.
+
+Détournement
+de l'impôt à la
 source
 
-Art. 210 Celui qui, tenu de percevoir l'impôt à la source, détourne les
-montants perçus à son profit ou à celui d'un tiers est puni de
-l'emprisonnement ou de l'amende jusqu'à 30 000 francs.
+Art. 21046) Celui qui, tenu de percevoir l'impôt à la source, détourne les
+montants perçus à son profit ou à celui d'un tiers est puni d'une peine
+privative de liberté de trois ans au plus ou d'une peine pécuniaire.
 
 Prescription
 
@@ -5189,6 +5196,11 @@ Pour l'impôt sur la fortune de l'année fiscale 1996, la valeur officielle
 définitivement fixée dans le cadre de la révision générale des valeurs
 officielles doit être prise en compte lorsqu'elle est inférieure à la valeur
 officielle actuelle majorée de 30 %.26)
+
+87
+
+641.11
+
 Déduction des
 pertes
 
@@ -5196,11 +5208,6 @@ Art. 214 1 Pour l'année fiscale 1989, les personnes physiques et les
 personnes morales assimilées aux personnes physiques selon l'ancien droit
 peuvent déduire les pertes subies à partir de l'exercice commercial clos en
 1983.
-
-87
-
-641.11
-
 2
 
 Les sociétés de capitaux et sociétés coopératives peuvent déduire les pertes
@@ -5254,6 +5261,11 @@ fiscale où ils ont été acquis; les articles 36, 37 et 37a sont réservés. Le
 charges qui sont en rapport immédiat avec l'acquisition des revenus
 extraordinaires peuvent être déduites. Les déductions prévues à l'article 34 ne
 sont pas octroyées.
+
+88
+
+641.11
+
 3
 
 Sont en particulier considérés comme des revenus extraordinaires les
@@ -5263,9 +5275,6 @@ revenus extraordinaires provenant d'une activité lucrative indépendante, tels
 que les bénéfices en capital, les réévaluations comptables d'éléments de
 fortune, les provisions dissoutes, ainsi que les provisions et les
 amortissements justifiés par l'usage commercial qui ont été omis.
-88
-
-641.11
 4
 
 Les charges extraordinaires supportées pendant la période fiscale précédant
@@ -5311,6 +5320,11 @@ et 1988 est supérieur ou inférieur de 30 %, mais au minimum de 5 000 francs
 et dans tous les cas dès 50 000 francs, au bénéfice calculé selon l'alinéa 1,
 l'impôt sera déterminé sur la base de la moyenne entre ce dernier et le
 bénéfice imposable réalisé en 1987/1988.
+
+89
+
+641.11
+
 3
 
 Un impôt spécial, calculé conformément à l'article 86, alinéa 2, sera perçu
@@ -5327,10 +5341,6 @@ coopératives
 Art. 217 Le nouveau droit s'applique aux sociétés de capitaux et sociétés
 coopératives pour la première fois lors de la détermination de l'impôt sur le
 bénéfice et de l'impôt sur le capital dus pour l'année fiscale 1989.
-
-89
-
-641.11
 
 Indemnités de
 l'assurancechômage
@@ -5379,6 +5389,11 @@ lettre e, lors de la taxation de l'année 1994.
 Ces frais ne donnent pas droit à une remise d'impôt pour l'année fiscale
 1993 (art. 185), sauf s'ils sont répétitifs et dus à un état ou une maladie
 chronique (placement dans un home, diabète).
+
+90
+
+641.11
+
 Assurances de
 capitaux
 acquittées au
@@ -5399,11 +5414,6 @@ réévaluation selon l'article 670 du Code des obligations n'entrent pas dans le
 calcul du rendement net au sens de l'article 78, alinéa 2, si la société de
 capitaux ou la société coopérative détenait les participations concernées
 avant le 1er janvier 2000 et réalise ces bénéfices avant le 1er janvier 2007.
-
-90
-
-641.11
-
 2
 
 Pour les participations détenues avant le 1er janvier 2000, les valeurs
@@ -5441,6 +5451,11 @@ l'indice des prix
 Art. 217g28) 1 L'adaptation des déductions de l'impôt sur le revenu à
 l'évolution de l'indice des prix à la consommation (art. 38 LI) est supprimée
 pour l'année fiscale 2001.
+
+91
+
+641.11
+
 2
 
 L'indice de départ déterminant pour l'adaptation suivante est celui du 31 août
@@ -5458,11 +5473,6 @@ taux
 
 Art. 217i38) 1 Les taux unitaires de l'impôt sur le revenu (art. 35, al. 1 et 2)
 sont réduits de 1 % chaque année de 2009 à 2020.
-
-91
-
-641.11
-
 2
 
 Le taux unitaire de 4 % de l'impôt sur le bénéfice (art. 77) est réduit de 5 %.
@@ -5595,13 +5605,15 @@ janvier 2005
 37)
 Nouvelle teneur selon le ch. I de la loi du 18 février 2004, en vigueur depuis le 1er janvier
 2005
+38)
+Introduit par le ch. I de la loi du 18 février 2004, en vigueur depuis le 1er janvier 2005
 
 93
 
 641.11
-38)
 
-Introduit par le ch. I de la loi du 18 février 2004, en vigueur depuis le 1er janvier 2005
+39)
+
 Nouvelle teneur selon le ch. l de la loi du 31 août 2005, en vigueur depuis le 1er janvier
 2006
 40)
@@ -5615,7 +5627,16 @@ Abrogé par le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1er janv
 Introduit(e) par le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1er janvier 2006
 44)
 RS 151.3
-39)
+45)
+Introduit par le ch. XXVl de l'annexe à la loi du 22 novembre 2006 portant application de la
+loi fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU 211.2), en
+vigueur depuis le 1er janvier 2007
+46)
+Nouvelle teneur selon le ch. XlV de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+47)
+Nouvelle teneur selon le ch. l de la loi du 23 mai 2007, en vigueur depuis le 1er janvier
+2007
 
 94
 
@@ -5714,6 +5735,7 @@ Taux unitaire ..................................................................
 Compensation des effets de la fluctuation de la valeur de l'argent .............................. 49
 CHAPITRE IV : Règles particulières
 Epoux, enfants sous autorité parentale ....................................................................... 50
+Partenariat enregistré ................................................................................................ 50a
 Communautés de personnes sans personnalité juridique ........................................... 51
 Communauté héréditaire et sociétés de personnes................................................... 51a
 Succession fiscale ....................................................................................................... 52
