@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "114.1"
 title: "Informations- und Datenschutzgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/79051/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/79052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15899"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 114.1
 Informations- und Datenschutzgesetz
 (InfoDG)
-KRB vom 21. Februar 2001
+KRB vom 21. Februar 2001 (Stand 1. Januar 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 8 Absatz 2, Artikel 11 Absatz 3 und Artikel 63 Absatz 2
@@ -36,6 +36,7 @@ sowie die Privat- und Geheimsphäre und Grundrechte der Personen zu
 schützen, über welche Behörden Daten bearbeiten.
 § 2.
 Geltungsbereich
+1
 Das Gesetz gilt für alle Behörden im Sinne von § 3.
 2
 Teil D des Gesetzes gilt
@@ -50,7 +51,6 @@ nicht hoheitlich handeln;
 b) Personendaten, die ausschliesslich als persönliches Arbeitsmittel bearbeitet werden;
 c) hängige Zivilprozesse, Strafverfahren und verwaltungsrechtliche Klage-,
 Beschwerde- und Einspracheverfahren.
-1
 
 ________________
 1
@@ -93,6 +93,7 @@ Wichtiges öffentliches Interesse ist insbesondere die Wahrung der öffentlichen
 Behörden.
 § 6.
 Weitere Begriffe
+1
 Zugang zu amtlichen Dokumenten ist Einsichtnahme und Erhalten von
 Auskünften.
 2
@@ -109,7 +110,6 @@ erlaubt.
 Bearbeiten ist jeder Umgang mit Daten, namentlich Erheben, Beschaffen,
 Aufzeichnen, Sammeln, Aufbewahren, Verwenden, Umarbeiten, Verändern, zugänglich Machen, Bekanntgeben, Veröffentlichen, Archivieren
 und Vernichten.
-1
 
 2
 
@@ -145,6 +145,7 @@ kantonale Verwaltung besondere Informationsstellen bezeichnen.
 3
 Die Justizbehörden und die andern Behörden bezeichnen ihre Informationsstellen.
 § 10. Informationsmittel
+1
 Die Information der kantonalen Behörden wird grundsätzlich über die
 Medien abgegeben; die Medien werden gleich behandelt. Ausnahmsweise
 kann direkt informiert werden, namentlich zum Schutz oder zur Warnung
@@ -155,15 +156,13 @@ Staatskanzlei kann amtliche Bekanntmachungen im Rahmen dieses Gesetzes auf elekt
 3
 Die andern Behörden bestimmen die Mittel und Wege der amtlichen
 Information selbst.
-1
-
 § 11. Akkreditierung
+1
 Medienschaffende, die regelmässig über die Tätigkeit kantonaler Behörden berichten, werden von der Staatskanzlei akkreditiert. Das Obergericht
 kann die Akkreditierung von Medienschaffenden an den Gerichten regeln.
 2
 Die Akkreditierung wird entzogen, wenn Informationen missbräuchlich
 erlangt oder in Abweichung von § 7 Absatz 2 weitergegeben wurden.
-1
 
 3
 
@@ -184,21 +183,41 @@ Amtliche Dokumente, die nach diesem Gesetz zugänglich sind, bleiben es
 auch nach der Archivierung.
 § 13. Ausnahmen
 1
-Der Zugang zu amtlichen Dokumenten wird eingeschränkt, aufgeschoben
-oder verweigert, soweit
+Der Zugang zu amtlichen Dokumenten wird eingeschränkt, aufgeschoben oder verweigert, soweit
 a) ein Gesetz oder schützenswerte private oder wichtige öffentliche Interessen entgegenstehen;
 b) der Zugang Informationen vermitteln würde, die der Behörde von
 Dritten freiwillig und unter Zusicherung der Geheimhaltung mitgeteilt
 worden sind.
 2
-Das Recht auf Zugang besteht nicht für amtliche Dokumente
-a) aus nicht öffentlichen Verhandlungen; Beschlüsse sind zugänglich,
-soweit nicht ein Gesetz oder schützenswerte private oder wichtige öffentliche Interessen entgegen stehen;
-b) über Positionen in Vertragsverhandlungen.
+Das Recht auf Zugang besteht erst nach einer Schutzfrist von 30 Jahren
+seit der letzten Aufzeichnung
+a) für amtliche Dokumente aus nicht öffentlichen Verhandlungen;
+Beschlüsse sind zugänglich, soweit nicht ein Gesetz oder schützenswerte private oder wichtige öffentliche Interessen entgegen stehen;
+1
+b) über Positionen in Vertragsverhandlungen. )
+3
+Die Behörde kann den Zugang vor Ablauf der Schutzfrist (Abs. 2) bewilligen, wenn schützenswerte private oder wichtige öffentliche Interessen
+vorliegen oder die Daten für die wissenschaftliche Forschung oder die
+2
+Gesetzesinterpretation erforderlich sind. )
 § 14. Zugang zu Personendaten in amtlichen Dokumenten
 Der Zugang zu Personendaten, die in amtlichen Dokumenten enthalten
 sind, richtet sich nach den Bestimmungen dieses Gesetzes über das Bekanntgeben von Personendaten (§ 21 - § 23) und über die Rechte der betroffenen Personen (§ 26 - § 30) sowie nach der Spezialgesetzgebung.
 
+________________
+1
+
+)
+)
+
+2
+
+4
+
+§ 13 Absatz 2 Fassung vom 25. Januar 2006 Archivgesetz.
+§ 13 Absatz 3 angefügt am 25. Januar 2006 Archivgesetz.
+
+114.1
 E. Der Schutz vor Missbrauch von
 Personendaten
 I. Bearbeiten von Personendaten im Allgemeinen
@@ -210,11 +229,7 @@ b) wenn es nötig ist, um eine auf einem Gesetz oder einer Verordnung
 beruhende Aufgabe zu erfüllen;
 c) wenn und soweit die betroffene Person die Daten allgemein zugänglich gemacht hat oder
 d) wenn die betroffene Person im Einzelfall eingewilligt hat.
-4
-
-114.1
 2
-
 Besonders schützenswerte Personendaten und Persönlichkeitsprofile
 dürfen sie nur bearbeiten,
 a) wenn ein Gesetz es ausdrücklich vorsieht;
@@ -242,14 +257,15 @@ von § 15 Absatz 2 (Rechtsgrundlage) nicht erfüllt zu sein.
 Lässt eine Behörde Personendaten durch Dritte bearbeiten, stellt sie den
 Datenschutz durch Vereinbarungen, Auflagen oder in anderer Weise sicher.
 § 18. Erheben von Daten
+1
 Personendaten müssen bei der betroffenen Person erhoben werden. Die
 Behörde, die Daten erhebt, weist auf den Zweck der Datenbearbeitung,
-auf die allfälligen Empfänger oder Empfängerinnen der Daten sowie darauf hin, ob eine Auskunftspflicht besteht und welche Folgen die Verweigerung der Auskunft haben kann.
-2
-Anders als bei der betroffenen Person dürfen Personendaten nur erhoben
-werden, wenn dafür eine Rechtsgrundlage nach § 15 besteht.
-1
+auf die allfälligen Empfänger oder Empfängerinnen der Daten sowie dar5
 
+114.1
+auf hin, ob eine Auskunftspflicht besteht und welche Folgen die Verweigerung der Auskunft haben kann.
+2
+Anders als bei der betroffenen Person dürfen Personendaten nur erhoben werden, wenn dafür eine Rechtsgrundlage nach § 15 besteht.
 § 19. Vernichten und Archivieren
 1
 Die Behörde muss die Personendaten, die sie zur Erfüllung ihrer Aufgaben oder zu Sicherungs- und Beweiszwecken voraussichtlich nicht mehr
@@ -258,15 +274,9 @@ benötigt, anonymisieren oder vernichten.
 Vorbehalten ist die Spezialgesetzgebung, namentlich über die Pflicht zur
 Ablieferung von Dokumenten an ein Archiv.
 § 20. Archivierte Personendaten
-Archivierte Personendaten dürfen nicht verändert werden.
-
 1
-
-5
-
-114.1
+Archivierte Personendaten dürfen nicht verändert werden.
 2
-
 Die Behörde, welche die Daten dem Archiv abgeliefert hat, darf die Daten weiterhin einsehen.
 
 II. Bekanntgeben von Personendaten im Besonderen
@@ -275,9 +285,10 @@ II. Bekanntgeben von Personendaten im Besonderen
 Personendaten dürfen bekannt gegeben werden, wenn dafür eine
 Rechtsgrundlage nach § 15 besteht.
 2
-Name, Vorname, Geburtsdatum und Adresse einer Person dürfen auch
-bekannt gegeben werden, wenn die Voraussetzungen von Absatz 1 nicht
-erfüllt sind.
+Name, Vorname, Geburtsdatum und Adresse einer Person dürfen auf
+Anfrage auch bekannt gegeben werden, wenn die Voraussetzungen von
+Absatz 1 nicht erfüllt sind. Diese Personendaten dürfen auf Anfrage systematisch bekannt gegeben werden, wenn sie ausschliesslich zu schüt1
+zenswerten ideellen Zwecken verwendet werden. )
 3
 Personendaten dürfen andern Behörden ohne Anfrage gemeldet und
 Behörden oder Privaten durch ein Abrufverfahren zugänglich gemacht
@@ -291,9 +302,31 @@ wenn das in einem Gesetz vorgesehen ist.
 Besonders schützenswerte Daten verstorbener Personen dürfen, wenn
 keine Rechtsgrundlage nach § 15 Absatz 2 litera a, b oder c besteht, Privaten erst nach Ablauf einer Schutzfrist bekannt gegeben werden; die
 Schutzfrist beträgt 30 Jahre seit dem Tod oder, wenn der Tod ungewiss ist,
-110 Jahre seit der Geburt. Die Behörde kann Ausnahmen bewilligen, wenn
-schützenswerte private oder wichtige öffentliche Interessen vorliegen.
+110 Jahre seit der Geburt. Sind weder Todes- noch Geburtsdatum festzu2
+stellen, beträgt die Schutzfrist 80 Jahre seit der letzten Aufzeichnung. )
+Die Behörde kann Ausnahmen bewilligen, wenn schützenswerte private
+oder wichtige öffentliche Interessen vorliegen oder die Daten für die wis3
+senschaftliche Forschung erforderlich sind. )
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+6
+
+§ 21 Absatz 2 Fassung vom 25. Januar 2006 Archivgesetz.
+§ 21 Absatz 5 Satz 2 Fassung vom 25. Januar 2006 Archivgesetz.
+§ 21 Absatz 5 Satz 3 angefügt am 25. Januar 2006 Archivgesetz.
+
+114.1
 § 22. Bekanntgeben von Personendaten durch die Einwohnerkontrolle
+1
 Die Einwohnerkontrolle erteilt Privaten Auskunft über Namen, Vornamen, Geschlecht, Geburtsdatum, Heimatort und Staatsangehörigkeit,
 Adresse, Zuzugs- und Wegzugsort sowie Datum von Zu- und Wegzug
 einzelner Personen. Der Zivilstand wird bekannt gegeben, wenn ein schützenswertes Interesse glaubhaft gemacht wird.
@@ -301,8 +334,6 @@ einzelner Personen. Der Zivilstand wird bekannt gegeben, wenn ein schützenswert
 Systematisch geordnet dürfen diese Daten nur bekannt gegeben werden,
 wenn sie ausschliesslich zu schützenswerten ideellen Zwecken verwendet
 werden.
-1
-
 § 23. Gemeinsame Bestimmung
 Das Bekanntgeben von Personendaten wird verweigert, eingeschränkt
 oder mit Auflagen verbunden, soweit ein Gesetz oder schützenswerte
@@ -315,9 +346,6 @@ Jede Behörde führt ein Register der von ihr angelegten Datensammlungen. Jede P
 2
 Das Register enthält über jede Datensammlung mindestens folgende
 Angaben
-6
-
-114.1
 a) Bezeichnung und Adresse der Behörde;
 b) Bezeichnung, Zweck und Rechtsgrundlage der Datensammlung;
 c) Kategorien der betroffenen Personen und der bearbeiteten Personendaten;
@@ -330,18 +358,21 @@ Zwecken dienen oder rechtmässig veröffentlicht sind.
 Eine Kopie des Registers ist dem oder der Beauftragten für Information
 und Datenschutz (§ 31) zuzustellen.
 § 25. Zentrales Register
+1
 Der oder die Beauftragte für Information und Datenschutz (§ 31) führt
 ein zentrales Register der nach § 24 registrierten Datensammlungen. Das
 zentrale Register enthält die Angaben nach § 24 Absatz 2.
 2
 Jede Person kann das Register einsehen.
-1
 
 IV. Rechte der betroffenen Person
 § 26. Auskunft und Einsicht
 1
 Jede betroffene Person, die sich über ihre Identität ausweist, erhält auf
-Verlangen Auskunft, welche Daten über sie in einer bestimmten Datensammlung bearbeitet werden. Die Auskunft wird in allgemein verständlicher Form und auf Verlangen schriftlich erteilt.
+Verlangen Auskunft, welche Daten über sie in einer bestimmten Daten7
+
+114.1
+sammlung bearbeitet werden. Die Auskunft wird in allgemein verständlicher Form und auf Verlangen schriftlich erteilt.
 2
 Die betroffene Person erhält auf Verlangen Einsicht in die Daten.
 3
@@ -362,11 +393,7 @@ sie in der Durchsetzung von Rechtsansprüchen behindert.
 Die betroffene Person kann von der Behörde verlangen, dass sie unrichtige Daten berichtigt oder ergänzt. Wenn sie ein schützenswertes Interesse
 daran hat, kann sie überdies verlangen, dass die Behörde den Entscheid
 Dritten mitteilt oder veröffentlicht.
-7
-
-114.1
 2
-
 Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten
 bewiesen werden, muss die Behörde bei den Daten einen entsprechenden
 Vermerk anbringen.
@@ -382,6 +409,9 @@ Bezüglich archivierten Personendaten können Sperre und Berichtigung
 nicht verlangt werden; die betroffene Person kann jedoch verlangen, dass
 die Bestreitung der Richtigkeit vermerkt wird.
 
+8
+
+114.1
 F. Organisation, Verfahren und Gebühren
 I. Organisation
 § 31. Beauftragter oder Beauftragte für Information und Datenschutz
@@ -395,6 +425,7 @@ administrativ einem Departement angegliedert.
 Die Gemeinden können eigene Beauftragte für Information und Datenschutz wählen; diese haben die Aufgaben und Kompetenzen nach diesem
 Gesetz und unterstehen der Oberaufsicht des oder der kantonalen Beauftragten.
 § 32. Aufgaben
+1
 Der oder die Beauftragte für Information und Datenschutz
 a) überwacht die Anwendung der Vorschriften über den Zugang zu amtlichen Dokumenten und über den Datenschutz; der Kantonsrat und der
 Regierungsrat sind von dieser Aufsicht ausgenommen;
@@ -405,11 +436,6 @@ führt das Schlichtungsverfahren (§ 36) durch;
 d) sorgt für die Nachführung der Register der Datensammlungen (§ 24 f.);
 e) nimmt Stellung zu Entwürfen von Erlassen und zu Massnahmen, die für
 den Zugang zu amtlichen Dokumenten oder für den Datenschutz erheblich sind;
-1
-
-8
-
-114.1
 f) informiert die Bevölkerung periodisch über seine oder ihre Tätigkeit
 und erstattet dem Regierungsrat jährlich und nach Bedarf Bericht; die
 jährlichen Berichte werden veröffentlicht;
@@ -427,7 +453,16 @@ Er oder sie kann bei Behörden sowie bei Dritten, die mit dem Bearbeiten
 von Daten beauftragt sind (§ 17) oder denen Daten bekannt gegeben
 worden sind, ungeachtet einer allfälligen Geheimhaltungspflicht Auskünfte einholen, Akten und Dokumente herausverlangen und sich Datenbearbeitungen vorführen lassen. Die Behörden und die Dritten müssen an der
 Feststellung des Sachverhalts mitwirken.
+________________
+1
 
+)
+
+Bundesgesetz vom 19. Juni 1992; SR 235.1.
+
+9
+
+114.1
 II. Verfahren
 1. Zugang zu amtlichen Dokumenten
 § 34. Gesuch
@@ -444,6 +479,7 @@ Aufzeichnung ist die Archivbehörde zuständig.
 Die Behörde gibt auf Verlangen schriftlich an, warum sie den Zugang zu
 amtlichen Dokumenten einschränkt, aufschiebt oder verweigert.
 § 36. Schlichtung; Empfehlung
+1
 Die gesuchstellende Person kann dem oder der Beauftragten für Information und Datenschutz schriftlich einen Antrag auf Schlichtung stellen,
 wenn der Zugang zu amtlichen Dokumenten eingeschränkt, aufgeschoben
 oder verweigert wird.
@@ -451,30 +487,22 @@ oder verweigert wird.
 Kommt eine Schlichtung zustande, gilt das Verfahren als erledigt.
 3
 Wird keine Schlichtung erzielt, gibt der oder die Beauftragte eine schriftliche Empfehlung ab.
-1
-
-________________
-1
-
-)
-
-Bundesgesetz vom 19. Juni 1992; SR 235.1.
-
-9
-
-114.1
 § 37. Verfügung
 Die Behörde erlässt eine Verfügung, wenn die gesuchstellende Person
 oder eine allfällig betroffene Drittperson es verlangt.
 2. Schutz vor Missbrauch von Personendaten
 § 38. Empfehlung
 1
-Stellt der oder die Beauftragte für Information und Datenschutz fest, dass
-Vorschriften über den Datenschutz verletzt werden, so gibt er oder sie der
-Behörde eine Empfehlung ab.
+Stellt der oder die Beauftragte für Information und Datenschutz fest,
+dass Vorschriften über den Datenschutz verletzt werden, so gibt er oder
+sie der Behörde eine Empfehlung ab.
 2
 Wird die Empfehlung nicht befolgt, kann er oder sie die Angelegenheit
 der nächsthöheren Behörde zum Entscheid vorlegen.
+
+10
+
+114.1
 3. Allgemeine Bestimmung; Rechtsschutz
 § 39. Verfahren
 Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verfahren
@@ -505,20 +533,7 @@ im Sinne von Absatz 2 ebenfalls Gebühren erheben.
 Für die Einsichtnahme in die Register der Datensammlungen und für die
 Ausübung der Rechte der betroffenen Personen (§ 26 - § 30) werden keine
 Gebühren erhoben.
-________________
-1
 
-)
-)
-
-2
-
-10
-
-BGS 125.12.
-BGS 124.11.
-
-114.1
 G. Strafbestimmung
 § 42. Übertretungen
 Mit Haft oder Busse wird bestraft, wer
@@ -529,6 +544,20 @@ andern bekannt gibt;
 b) trotz schriftlicher Aufforderung an der Feststellung des Sachverhaltes
 (§ 33 Abs. 2) nicht mitwirkt.
 
+________________
+1
+
+)
+)
+
+2
+
+BGS 125.12.
+BGS 124.11.
+
+11
+
+114.1
 H. Übergangs- und Schlussbestimmungen
 § 43. Register der Datensammlungen
 1
@@ -560,6 +589,14 @@ Die Beratungen des Kantonsrates sind öffentlich, soweit der Kantonsrat zur Wahr
 Soweit eine Kommission zur Wahrung schützenswerter privater oder
 wichtiger öffentlicher Interessen nichts anderes beschliesst, kann jedes Ratsmitglied als Zuhörer an den Kommissionssitzungen mit Ausnahme der Aufsichtskommissionen nach § 20 und der parlamentarischen Untersuchungskommissionen nach § 52 teilnehmen. Für das
 Amtsgeheimnis gilt § 34.
+§ 18 lautet neu:
+§ 18. Information der Bevölkerung
+Die Kommissionen informieren die Bevölkerung über die Beratungsergebnisse, die von allgemeinem Interesse sind.
+§ 25 Absatz 1 litera e) lautet neu:
+§ 25. 4. Offenlegung der Interessenbindungen, obligatorische
+Angaben
+e) die Tätigkeit als Gemeindepräsident, Gemeindeverwalter oder
+Gemeindeschreiber.
 
 ________________
 1
@@ -574,21 +611,14 @@ GS 91, 464 (BGS 121.1).
 
 2
 
-11
+12
 
 114.1
-§ 18 lautet neu:
-§ 18. Information der Bevölkerung
-Die Kommissionen informieren die Bevölkerung über die Beratungsergebnisse, die von allgemeinem Interesse sind.
-§ 25 Absatz 1 litera e) lautet neu:
-§ 25. 4. Offenlegung der Interessenbindungen, obligatorische
-Angaben
-e) die Tätigkeit als Gemeindepräsident, Gemeindeverwalter oder
-Gemeindeschreiber.
 § 26 Absatz 2 lautet neu:
 § 26. Sammlung der Angaben
 2
-Das Ratssekretariat sorgt dafür, dass die Angaben öffentlich zugänglich sind; diese sowie Angaben zur Parteizugehörigkeit und zur Erreichbarkeit der Mitglieder des Kantonsrats können auch in elektronischer Form publiziert werden.
+Das Ratssekretariat sorgt dafür, dass die Angaben öffentlich zugänglich sind; diese sowie Angaben zur Parteizugehörigkeit und zur
+Erreichbarkeit der Mitglieder des Kantonsrats können auch in elektronischer Form publiziert werden.
 § 32 Absatz 1 lautet neu:
 § 32. b) Befreiung vom Amtsgeheimnis im Allgemeinen
 1
@@ -621,6 +651,18 @@ Der Datenschutz richtet sich nach dem Informations- und Datenschutzgesetz.
 Marginale: IV. Datenschutz
 § 7 ist aufgehoben.
 
+6.
+
+5
+
+Die Strafprozessordnung vom 7. Juni 1970 ) wird wie folgt geändert:
+§ 60. Absatz 1 lautet neu:
+§ 60. Körperliche Untersuchung
+1
+Wenn es zur Abklärung einer Straftat erforderlich ist, können eine
+körperliche Untersuchung des Beschuldigten oder Verdächtigen, die
+Entnahme einer Blutprobe oder ein Wangenschleimhautabstrich angeordnet werden.
+
 ________________
 1
 
@@ -634,36 +676,28 @@ GS 92, 594 (BGS 126.1).
 
 )
 )
+)
 
 BGS 114.1.
 GS 92, 325; BGS 131.1.
+GS 85, 73 (BGS 321.1).
 
 2
 3
 4
+5
 
-12
+13
 
 114.1
-6.
-
-1
-
-Die Strafprozessordnung vom 7. Juni 1970 ) wird wie folgt geändert:
-§ 60. Absatz 1 lautet neu:
-§ 60. Körperliche Untersuchung
-1
-Wenn es zur Abklärung einer Straftat erforderlich ist, können eine
-körperliche Untersuchung des Beschuldigten oder Verdächtigen, die
-Entnahme einer Blutprobe oder ein Wangenschleimhautabstrich angeordnet werden.
 Als Absatz 4 (neu) wird angefügt:
-4
 bis
 Für die DNA-Analyse gilt § 33 Absatz 2 und 3 des Kantonspolizeigesetzes.
+4
 
 7.
 
-2
+1
 
 Das Gesetz über die Kantonspolizei vom 23. September 1990 ) wird
 wie folgt geändert:
@@ -697,23 +731,18 @@ ist.
 3
 Sie darf Personendaten auch anders als bei der betroffenen Person
 erheben, wenn die Verfolgung von Straftaten es erfordert. Ist die
+Kantonspolizei so vorgegangen, so muss die betroffene Person nachträglich informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen Aufwand verbunden wäre.
+
 ________________
 1
 
 )
 
-GS 85, 73 (BGS 321.1).
-
-)
+14
 
 GS 91, 746 (BGS 511.11).
 
-2
-
-13
-
 114.1
-Kantonspolizei so vorgegangen, so muss die betroffene Person nachträglich informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen Aufwand verbunden wäre.
 § 45. Aufhebung bisherigen Rechts
 Die Verordnung zur Einführung des eidgenössischen Datenschutzgesetzes
 1
@@ -723,7 +752,8 @@ Der Regierungsrat bestimmt das Inkrafttreten. Er ist mit dem Vollzug
 beauftragt.
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 2. Juni 2001 unbenutzt abgelaufen.
-Inkrafttreten am 1. Januar 2003.
+2
+Inkrafttreten am 1. Januar 2003. )
 Publiziert im Amtsblatt vom 20. September 2002.
 
 ________________
@@ -731,6 +761,13 @@ ________________
 
 )
 
-14
-
 GS 93, 38; BGS 122.212.
+
+)
+
+Inkrafttreten der Änderungen vom:
+- 25. Januar 2006 am 1. Januar 2007.
+
+2
+
+15
