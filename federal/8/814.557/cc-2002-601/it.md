@@ -4,19 +4,19 @@ sr: "814.557"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/601"
 title: "Ordinanza del 3 settembre 2002 sulle scorie radioattive che devono essere consegnate"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20030101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 814.557
 Ordinanza
 sulle scorie radioattive che devono essere consegnate
-del 3 settembre 2002 (Stato 10 dicembre 2002)
+del 3 settembre 2002 (Stato 25 luglio 2006)
 
 Il Dipartimento federale dell’interno,
-visto l’articolo 87 capoverso 3 dell’ordinanza del 22 giugno 19941 sulla
-radioprotezione (ORaP),
+visto l’articolo 87 capoverso 4 dell’ordinanza del 22 giugno 19941
+sulla radioprotezione (ORaP),2
 ordina:
 
 Sezione 1: Definizioni
@@ -56,20 +56,24 @@ Scorie reattive e tossiche
 accresciuto al momento della raccolta, dell’imballaggio, della spedizione e della
 successiva lavorazione presso l’IPS devono essere prese, d’intesa con l’IPS, misure
 di protezione adeguate prima della loro collocazione nei contenitori.
-
 RU 2002 3898
 1
 RS 814.501
+2
+Nuovo testo giusta n. I dell’O del DFI del 20 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2947).
 
 1
 
 814.557
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
-2 Le scorie chimicamente tossiche che non possono essere rese innocue e la cui pericolosità corrisponde alle classi 1, 2 o 3 ai sensi dell’articolo 4 della legge del
-21 marzo 19692 sui veleni, nonché le scorie infettive o putrescibili devono essere
-trattate nelle aziende, d’intesa con l’IPS, e consegnate separate dagli altri rifiuti.
+2 Le scorie chimicamente tossiche che non possono essere rese innocue e sono
+
+particolarmente pericolose ai sensi dell’articolo 76 dell’ordinanza del 18 maggio
+20053 sui prodotti chimici, nonché le scorie infettive o putrescibili devono essere
+trattate nelle aziende, d’intesa con l’IPS, e consegnate separate dagli altri rifiuti.4
 
 Sezione 3: Consegna e dichiarazione
 Art. 4
@@ -107,6 +111,7 @@ segno.
 Sezione 4: Raccolta annua
 Art. 7
 1 L’UFSP organizza, d’intesa con l’IPS e di norma annualmente, una raccolta di
+
 scorie radioattive che devono essere consegnate.
 2 In casi motivati, è possibile consegnare le scorie anche al di fuori della raccolta
 
@@ -114,12 +119,14 @@ annua, d’intesa con l’UFSP e con l’IPS.
 3 Di regola, le scorie radioattive devono essere consegnate entro tre anni dal momen-
 
 to in cui sono state prodotte.
+3
+4
 
 2
 
-2
-
-RS 813.0
+RS 813.11
+Nuovo testo giusta n. I dell’O del DFI del 20 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2947).
 
 Scorie radioattive che devono essere consegnate
 
@@ -127,33 +134,36 @@ Scorie radioattive che devono essere consegnate
 
 Sezione 5: Emolumenti
 Art. 8
-Per le scorie radioattive che devono essere consegnate, l’UFSP riscuote emolumenti
-atti a coprire le spese ai sensi dell’ordinanza del 24 marzo 19993 concernente gli
-emolumenti nel campo della radioprotezione.
+Per le scorie radioattive che devono essere consegnate, l’IPS riscuote emolumenti
+atti a coprire le spese ai sensi dell’ordinanza del 5 luglio 20065 concernente gli
+emolumenti nel campo della radioprotezione.6
 
 Sezione 6: Disposizioni finali
 Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’8 luglio 19964 sulle scorie radioattive che devono essere consegnate in modo controllato è abrogata.
+L’ordinanza dell’8 luglio 19967 sulle scorie radioattive che devono essere consegnate in modo controllato è abrogata.
 Art. 10
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-3
-4
+5
+6
+7
 
 RS 814.56
+Nuovo testo giusta n. I dell’O del DFI del 20 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2947).
 [RU 1996 2451]
 
 3
 
 814.557
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 1
 (art. 2 cpv. 2)
