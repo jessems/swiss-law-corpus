@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "832.172"
 title: "Regierungsratsbeschluss über die Vereinbarung mit dem Inselspital Bern"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/65732/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12733"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ Absatz 3 des Krankenversicherungsgesetzes, KVG) vom 6. Dezember 2004
 wird zugestimmt.
 2
 
-Dem zwischen den Parteien erneuerten Anhang 1 vom 1. November 2005
-wird zugestimmt.3
+Dem zwischen den Parteien erneuerten Anhang 1 vom 28. September
+2006 wird zugestimmt.3
 Art. 2
 
 Einsichtnahme
@@ -49,8 +49,8 @@ Die erneuerte Vereinbarung vom 6. Dezember 2004 ersetzt die Vereinbarung mit dem
 und -Patientinnen mit Wohnsitz im Kanton Obwalden vom 4. Juli 20034.
 2
 
-Der erneuerte Anhang 1 vom 1. November 2005 ersetzt den Anhang 1 vom
-6. Dezember 2004.5
+Der erneuerte Anhang 1 vom 28. September 2006 ersetzt den Anhang 1
+vom 1. November 2005.5
 Art. 4
 
 Inkrafttreten
@@ -64,6 +64,7 @@ Dieser Beschluss tritt rückwirkend auf den 1. Januar 2005 in Kraft.
 Der erneuerte Anhang 1 tritt am 1. Januar 2006 in Kraft.6
 
 1
+
 2
 3
 4
@@ -71,9 +72,10 @@ Der erneuerte Anhang 1 tritt am 1. Januar 2006 in Kraft.6
 6
 
 ABl 2005, 30; geändert durch Nachtrag vom 13. Dezember 2005, in Kraft seit 1. Januar
-2006 (ABl 2005, 1564)
+2006 (ABl 2005, 1564), und Nachtrag vom 5. Dezember 2006, in Kraft seit 1. Januar
+2007 (ABl 2006, 1820)
 GDB 832.171
-Eingefügt durch Nachtrag vom 13. Dezember 2005
+Geändert durch Nachtrag vom 5. Dezember 2006
 Nicht im Amtsblatt veröffentlicht
-Eingefügt durch Nachtrag vom 13. Dezember 2005
+Geändert durch Nachtrag vom 5. Dezember 2006
 Eingefügt durch Nachtrag vom 13. Dezember 2005
