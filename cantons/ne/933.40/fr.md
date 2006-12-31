@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.40"
 title: "Loi sur le cinéma"
 lang: "fr"
-version: "2003-03-01"
-source: "https://www.lexfind.ch/tolv/56437/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/56439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10622"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ janvier
 
 Loi
 sur le cinéma
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 18 septembre 2002,
@@ -86,12 +90,12 @@ projection d'un ensemble de films.
 Art. 5 Ont un lien direct avec le canton, notamment:
 – les films dont le producteur, le réalisateur ou un partenaire important, est
 domicilié dans le canton ou d'origine neuchâteloise;
+– les films dont l'action se passe principalement dans le canton;
 FO 2003 No 11
 
 1
 
 933.40
-– les films dont l'action se passe principalement dans le canton;
 – les films qui retracent un événement de l'histoire du canton;
 – les films qui illustrent l'œuvre d'un Neuchâtelois ou qui en retracent la
 biographie.
@@ -178,13 +182,13 @@ La loi sur la procédure et la juridiction administratives est applicable.
 
 Pénalités
 
-Art. 15 Toute infraction aux dispositions de la présente loi portant notamment
-sur l'admission des mineurs et la surveillance des salles est punie des arrêts
-ou de l'amende.
+Art. 151) Toute infraction aux dispositions de la présente loi portant
+notamment sur l'admission des mineurs et la surveillance des salles est punie
+de l'amende.
 
 Abrogation
 
-Art. 16 La loi sur le cinéma, du 7 juin 19661), est abrogée.
+Art. 16 La loi sur le cinéma, du 7 juin 19662), est abrogée.
 
 Référendum
 
@@ -204,7 +208,9 @@ L'entrée en vigueur est fixée pour les chapitres 1, 3 et 4 avec effet au 1er m
 2003, et pour le chapitre 2 avec effet au 1er janvier 2004.
 
 1)
+2)
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RLN III 734
 
 3
