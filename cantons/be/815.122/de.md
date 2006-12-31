@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/105026/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/105047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -17,9 +17,8 @@ Verordnung
 Tuberkulosegesetzgebung
 Der Regierungsrat des Kantons Bern,
 in Ausführung des Bundesgesetzes vom 18. Dezember 1970 über die Bekämpfung übertragbarer
-Krankheiten des Menschen [SR 818.101] , des Bundesgesetzes vom 13. Juni 1928 betreffend
-Massnahmen gegen die Tuberkulose [SR 818.102] und der zugehörigen eidgenössischen Verordnungen
-[SR 818.102.1] ,
+Krankheiten des Menschen (Epidemiengesetz [SR 818.101]) und des Bundesgesetzes vom 13. Juni 1928
+betreffend Massnahmen gegen die Tuberkulose [SR 818.102], [Ingress Fassung vom 25. 10. 2006]
 auf Antrag der Gesundheitsdirektion,
 beschliesst:
 I. Vollzug
@@ -35,16 +34,7 @@ obliegen dem Kantonsarztamt [Fassung vom 10. 3. 1993] .
 3 Zuständigkeiten gemäss den nachfolgenden Bestimmungen bleiben vorbehalten.
 
 Art. 2
-Kommission
-1 Unter dem Vorsitz des Kantonsarztes besteht eine Kommission für Präventivmedizin [Fassung vom 29. 10.
-
-1997] .
-2 Die Kommission wird zur Lösung fachlicher Fragen bei der Bekämpfung übertragbarer Krankheiten
-
-beigezogen. Sie dient insbesondere auch der Koordination der an der Bekämpfung übertragbarer
-Krankheiten beteiligten Stellen der Human- und Veterinärmedizin sowie der Lebensmittelkontrolle.
-3 Der Regierungsrat ordnet Zusammensetzung und Geschäftsordnung der Kommission.
-
+... [Aufgehoben am 25. 10. 2006]
 Art. 3
 Ärzte:
 a Allgemeine Obliegenheiten
@@ -61,23 +51,23 @@ b Amtliche Funktionen
 1 Das Kantonsarztamt [Fassung vom 10. 3. 1993] kann Amts- und Privatärzte mit der Durchführung
 
 einzelner Massnahmen zur Bekämpfung übertragbarer Krankheiten beauftragen.
-2 Der Regierungsrat kann Amts- und Privatärzte in der Funktion eines stellvertretenden Kantonsarztes und
+2 Der Regierungsrat kann Amts- und Privatärzte in der Funktion eines stellvertretenden Kantonsarztes
 
-in Zusammenarbeit mit diesem mit der Leitung der Bekämpfungsmassnahmen betrauen.
+und in Zusammenarbeit mit diesem mit der Leitung der Bekämpfungsmassnahmen betrauen.
 3 Amts- und Privatärzte sind verpflichtet, im Rahmen des Möglichen solche Aufträge und Funktionen zu
 
 übernehmen. Der Regierungsrat ordnet die Entschädigung der Ärzte.
 Art. 5
-
 Regierungsstatthalter
 1 Die Regierungsstatthalter überwachen den Vollzug der Epidemien- und Tuberkulosegesetzgebung in
 
 ihrem Amtsbezirk.
-2 Sie gewährleisten die Durchführung der von der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3.
+2 Sie gewährleisten die Durchführung der von der Gesundheits- und Fürsorgedirektion [Fassung vom 10.
 
-1993] , dem Kantonsarztamt [Fassung vom 10. 3. 1993] oder von deren Beauftragten verfügten
+3. 1993], dem Kantonsarztamt [Fassung vom 10. 3. 1993] oder von deren Beauftragten verfügten
 
 Massnahmen.
+
 3 Besondere Obliegenheiten (Art. 19 und 38) bleiben vorbehalten.
 
 Art. 6
@@ -105,11 +95,11 @@ Meldepflichten
 1 Die Ärzte und Spitäler melden dem Kantonsarztamt [Fassung vom 10. 3. 1993] Erkrankungen,
 
 Verdachtsfälle und Ausscheider gemäss der eidgenössischen Verordnung über die Meldung übertragbarer
-Krankheiten des Menschen [SR 818.141.1] .
+Krankheiten des Menschen [SR 818.141.1].
 2 Gemäss jener Verordnung melden die Leiter der anerkannten Laboratorien deren
 
-Untersuchungsergebnisse dem Kantonsarztamt [Fassung vom 10. 3. 1993] und dem Eidgenössischen
-Gesundheitsamt.
+Untersuchungsergebnisse dem Kantonsarztamt [Fassung vom 10. 3. 1993] und dem Bundesamt für
+Gesundheit [Fassung vom 25. 10. 2006] .
 3 Das Kantonsarztamt [Fassung vom 10. 3. 1993] sorgt für die Weiterleitung der Meldungen.
 
 Art. 9
@@ -119,29 +109,29 @@ Besondere Meldungen
 Krankheiten anordnen, die von Bundesrechts wegen nicht meldepflichtig sind.
 2 Normalerweise nicht meldepflichtige übertragbare Krankheiten sind dem Kantonsarztamt [Fassung vom
 
-10. 3. 1993] und entsprechende Untersuchungsergebnisse überdies dem Eidgenössischen
+10. 3. 1993] und entsprechende Untersuchungsergebnisse überdies dem Bundesamt für Gesundheit
+[Fassung vom 25. 10. 2006] zu melden, wenn anzunehmen ist, dass die Meldungen für diese Stellen von
 
-Gesundheitsamt zu melden, wenn anzunehmen ist, dass die Meldungen für diese Stellen von Bedeutung
-sind, insbesondere wenn behördliche Massnahmen als notwendig erscheinen.
-3 Die besondere Regelung der Meldepflicht nationaler Zentren durch das Eidgenössische Gesundheitsamt
+Bedeutung sind, insbesondere wenn behördliche Massnahmen als notwendig erscheinen.
+3 Die besondere Regelung der Meldepflicht nationaler Zentren durch das Bundesamt für Gesundheit
 
-bleibt vorbehalten.
+[Fassung vom 25. 10. 2006] bleibt vorbehalten.
+
 Art. 10
 Gewährleistung des Meldewesens
 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] sorgt für die unentgeltliche Abgabe der
 Meldeformulare und für die Einhaltung der Meldepflichten.
 2. Mikrobiologische und serologische Untersuchungen
-
 Art. 11
 Anerkennung von Laboratorien
 1 Laboratorien, die mikrobiologische oder serologische Untersuchungen zur Erkennung übertragbarer
 
-Krankheiten durchführen, reichen bei der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] ein
-Anerkennungsgesuch ein.
+Krankheiten durchführen, reichen bei der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993]
+ein Anerkennungsgesuch ein.
 2 Das Kantonsarztamt [Fassung vom 10. 3. 1993] oder ein von ihm bezeichneter Experte prüft die Gesuche
 
-zuhanden des Eidgenössischen Gesundheitsamtes. Es oder der bezeichnete Experte wirken bei den
-Kontrollen dieses Amtes mit.
+zuhanden des Bundesamtes für Gesundheit [Fassung vom 25. 10. 2006] . Es oder der bezeichnete Experte
+wirken bei den Kontrollen dieses Amtes mit.
 3 Hochschullaboratorien und diesen gleichwertige amtliche Laboratorien gelten ohne ein solches
 
 Anerkennungsverfahren als anerkannt.
@@ -149,9 +139,9 @@ Art. 12
 Aufstellungen
 1 Die Laboratorien reichen der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] und dem
 
-Eidgenössischen Gesundheitsamt jährlich Aufstellungen über die Untersuchungen ein, deren Ergebnisse
-sie dem Kantonsarztamt [Fassung vom 10. 3. 1993] , dem Eidgenössischen Gesundheitsamt und anderen
-Kantonen gemeldet haben.
+Bundesamt für Gesundheit [Fassung vom 25. 10. 2006] jährlich Aufstellungen über die Untersuchungen ein,
+deren Ergebnisse sie dem Kantonsarztamt [Fassung vom 10. 3. 1993] , dem Bundesamt für Gesundheit
+[Fassung vom 25. 10. 2006] und anderen Kantonen gemeldet haben.
 2 Die Vereinbarungen über die als nationale Zentren für besondere Untersuchungen bestimmten
 
 Laboratorien bleiben vorbehalten.
@@ -165,9 +155,9 @@ Verfügung.
 2 Von der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] oder dem Kantonsarztamt
 
 [Fassung vom 10. 3. 1993] veranlasste oder empfohlene Untersuchungen können für unentgeltlich erklärt
-
 werden. Das finanzkompetente Organ trifft die erforderlichen Vereinbarungen mit den Laboratorien über
 die Entschädigung für solche Untersuchungen.
+
 3. Immunbiologische Erzeugnisse
 Art. 14
 Die Durchführung der Vorschriften über den Verkehr mit immunbiologischen Erzeugnissen und
@@ -179,17 +169,16 @@ Freiwilligkeit
 Die Impfungen gegen übertragbare Krankheiten sind freiwillig.
 Art. 16
 Unentgeltliche Impfungen
-1 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] sorgt dafür, dass sich die Bevölkerung
+1 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] sorgt dafür, dass sich die
 
-im Rahmen von Impfaktionen unentgeltlich gegen die vom Bundesrat bezeichneten gefährlichen
-übertragbaren Krankheiten impfen lassen kann.
+Bevölkerung im Rahmen von Impfaktionen unentgeltlich gegen die vom Bundesrat bezeichneten
+gefährlichen übertragbaren Krankheiten impfen lassen kann.
 2 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] kann im Einvernehmen mit dem
 
-Eidgenössischen Gesundheitsamt unentgeltliche Impfungen gegen weitere übertragbare Krankheiten
-anbieten.
+Bundesamt für Gesundheit [Fassung vom 25. 10. 2006] unentgeltliche Impfungen gegen weitere
+übertragbare Krankheiten anbieten.
 Art. 17
 Organisation der Impfungen
-
 1 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] sorgt bei den unentgeltlich
 
 angebotenen Impfungen für die Bereitstellung und Abgabe der Impfstoffe an die Ärzte oder an von ihr
@@ -201,6 +190,7 @@ Vereinbarungen über die Beschaffung der Impfstoffe und die Entschädigung der I
 
 unentgeltlichen Mitwirkung bei den Impfungen beiziehen. Die Gemeinden sorgen insbesondere für die
 Bereitstellung von Impflokalen und stellen Hilfspersonal zur Verfügung.
+
 Art. 18
 Impfschäden
 1 Bei Impfungen sind die anerkannten Regeln der medizinischen Wissenschaft zu beachten.
@@ -211,12 +201,12 @@ Mass von Impfreaktionen übersteigen, sofern der Schaden nicht anderweitig gedec
 
 Art. 19
 Impfzeugnisse
-Die Zuständigkeit zur Beglaubigung von internationalen Impfzeugnissen kann auf die Regierungsstatthalter
-oder die Gemeinden übertragen werden.
+Die Zuständigkeit zur Beglaubigung von internationalen Impfzeugnissen kann auf die
+Regierungsstatthalter oder die Gemeinden übertragen werden.
 5. Anordnungen zur Epidemienbekämpfung
 Art. 20
 Ärztliche Überwachung
-Das Kantonsarztamt [Fassung vom 2. 12. 1992] ordnet, soweit nötig, die ärztliche Überwachung von
+Das Kantonsarztamt [Fassung vom 10. 3. 1993] ordnet, soweit nötig, die ärztliche Überwachung von
 Personen an, die übertragbare Krankheiten weiterverbreiten können.
 Art. 21
 Absonderung
@@ -247,21 +237,21 @@ ausscheiden.
 
 jederzeit eine ärztliche Untersuchung solcher Personen anordnen.
 Art. 24
-
 b Verbot der Ausübung von Tätigkeiten oder Berufen
 1 Das Kantonsarztamt kann Personen, die übertragbare Krankheiten weiterverbreiten können, die
 
 Ausübung bestimmter Tätigkeiten oder Berufe verbieten. [Fassung vom 2. 12. 1993]
 2 Nach ergangenem Verbot ist jeder Wechsel der Beschäftigung oder des Wohnsitzes unverzüglich der
 
-Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] zu melden. Diese meldet einen Wegzug aus
-dem Kanton dem Eidgenössischen Gesundheitsamt.
+Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] zu melden. Diese meldet einen Wegzug
+aus dem Kanton dem Bundesamt für Gesundheit [Fassung vom 25. 10. 2006] .
 Art. 25
-Vergütungen; Haftung
-1 Gesunden Personen können die Kosten der Anordnungen zur Epidemienbekämpfung, einschliesslich die
 
-dadurch bedingten Erwerbsausfälle, aus Billigkeit ganz oder teilweise vergütet werden, soweit dafür keine
-anderweitige Deckung besteht.
+Vergütungen; Haftung
+1 Gesunden Personen können die Kosten der Anordnungen zur Epidemienbekämpfung, einschliesslich
+
+die dadurch bedingten Erwerbsausfälle, aus Billigkeit ganz oder teilweise vergütet werden, soweit dafür
+keine anderweitige Deckung besteht.
 2 Kranke, verdächtige Kranke und Ausscheider erhalten eine solche Vergütung, wenn sie ohne diese Hilfe
 
 in schwere wirtschaftliche Bedrängnis gerieten.
@@ -277,7 +267,9 @@ Fürsorge geleistet.
 (Art. 21 Abs. 3).
 Art. 26
 Epidemiologische Abklärungen
-1 Das Kantonsarztamt [Fassung vom 10. 3. 1993] sorgt für die notwendigen epidemiologischen Abklärungen.
+1 Das Kantonsarztamt [Fassung vom 10. 3. 1993] sorgt für die notwendigen epidemiologischen
+
+Abklärungen.
 2 Es wird dabei unterstützt durch die Fachstellen des Kantons, die Ärzte und die Behörden von Bezirken
 
 und Gemeinden.
@@ -310,7 +302,6 @@ Zuständigkeiten
 
 Krankheiten des Menschen obliegt dem Kantonsarztamt [Fassung vom 10. 3. 1993] in Zusammenarbeit mit
 dem Institut für Hygiene und medizinische Mikrobiologie der Universität Bern.
-
 2 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] überwacht die Einhaltung der
 
 Vorschriften des Bundes und dieser Verordnung über die Desinfektionen und Entwesungen.
@@ -319,8 +310,10 @@ Vorschriften des Bundes und dieser Verordnung über die Desinfektionen und Entwe
 Verkehr mit Lebensmitteln und Gebrauchsgegenständen bleiben vorbehalten.
 Art. 30
 Anordnung der Massnahmen
+
 Aufgrund der Meldungen der Ärzte, Laboratorien oder weiterer Stellen ordnet das Kantonsarztamt
 [Fassung vom 2. 12. 1992] die notwendigen Massnahmen an. Es kann damit auch einen Arzt betrauen.
+
 Art. 31
 Gemeindeaufgaben
 1 Die Gemeinden führen die angeordneten Massnahmen durch.
@@ -335,16 +328,16 @@ Bewilligungen
 Bewilligung des Kantonsarztamtes [Fassung vom 2. 12. 1992] .
 2 Die Bewilligung wird erteilt, wenn das Unternehmen über Desinfektoren verfügt, welche die Kurse des
 
-Eidgenössischen Gesundheitsamtes mit Erfolg abgeschlossen haben oder sich über eine gleichwertige
-andere Ausbildung ausweisen.
-3 Für die Dauer, den Entzug, das Erlöschen und den Widerruf der Bewilligungen gelten die Bestimmungen
+Bundesamtes für Gesundheit [Fassung vom 25. 10. 2006] mit Erfolg abgeschlossen haben oder sich über
+eine gleichwertige andere Ausbildung ausweisen.
+3 Für die Dauer, den Entzug, das Erlöschen und den Widerruf der Bewilligungen gelten die
 
-des Gewerbegesetzes [BSG 930.1] .
+Bestimmungen des Gewerbegesetzes [BSG 930.1].
 Art. 33
 Zulassungen
-1 Die amtlichen Desinfektoren der Gemeinden bedürfen der Zulassung durch das Kantonsarztamt [Fassung
+1 Die amtlichen Desinfektoren der Gemeinden bedürfen der Zulassung durch das Kantonsarztamt
 
-vom 10. 3. 1993] .
+[Fassung vom 2. 12. 1992] .
 2 Artikel 32 Absätze 2 und 3 ist sinngemäss anwendbar.
 
 Art. 34
@@ -352,18 +345,18 @@ Verzeichnis; Meldungen
 1 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] führt ein Verzeichnis über die privaten
 
 Unternehmen erteilten Bewilligungen und über die zugelassenen amtlichen Desinfektoren.
-2 Sie gibt dem Eidgenössischen Gesundheitsamt umgehend von den Bewilligungen und Zulassungen
+2 Sie gibt dem Bundesamt für Gesundheit [Fassung vom 25. 10. 2006] umgehend von den Bewilligungen
 
-Kenntnis.
+und Zulassungen Kenntnis.
 Art. 35
 Kostentragung
 1 Die Kosten für die Desinfektionen und Entwesungen werden denjenigen überbunden, die zur Anordnung
 
 dieser Massnahmen Anlass gegeben haben.
-2 In Härtefällen kann auf die Kostenüberwälzung verzichtet werden. Die Verfügung bzw. die Antragstellung
+2 In Härtefällen kann auf die Kostenüberwälzung verzichtet werden. Die Verfügung bzw. die
 
-darüber obliegt dem Kantonsarztamt [Fassung vom 10. 3. 1993] . Gegebenenfalls findet Artikel 25 Absatz 5
-Anwendung.
+Antragstellung darüber obliegt dem Kantonsarztamt [Fassung vom 2. 12. 1992] . Gegebenenfalls findet
+Artikel 25 Absatz 5 Anwendung.
 7. Leichentransporte, Beisetzungen und Exhumationen
 Art. 36
 Anwendbares Recht
@@ -379,6 +372,7 @@ nicht widersprechen.
 
 auch bei anderen als den in jener Verordnung bezeichneten übertragbaren Krankheiten als anwendbar
 erklären.
+
 4 Besondere Bestimmungen von internationalen oder interkantonalen Übereinkünften bleiben vorbehalten.
 
 Art. 37
@@ -395,8 +389,8 @@ zuständigen Amtsärzten zugewiesenen Rechte und Pflichten (Zustimmung zu Umsarg
 der Bestattungsbehörden, Ermächtigung zu Einbalsamierungen) auf Privatärzte übertragen.
 Art. 38
 Leichenpässe
-Die für Leichentransporte ins Ausland erforderlichen Leichenpässe werden durch die Regierungsstatthalter
-ausgestellt.
+Die für Leichentransporte ins Ausland erforderlichen Leichenpässe werden durch die
+Regierungsstatthalter ausgestellt.
 8. Berichterstattung; Bundesbeiträge
 Art. 39
 1 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] erstattet alljährlich Bericht zuhanden
@@ -406,7 +400,7 @@ des Menschen und die dabei gemachten Erfahrungen.
 2 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] leitet gemäss der eidgenössischen
 
 Verordnung über Bundesbeiträge nach Epidemiengesetz [SR 818.161.1] Beitragsgesuche mit den
-erforderlichen Unterlagen an das Eidgenössische Gesundheitsamt weiter.
+erforderlichen Unterlagen an das Bundesamt für Gesundheit [Fassung vom 25. 10. 2006] weiter.
 3 Abmachungen über nationale Zentren gemäss der in Absatz 2 erwähnten Verordnung werden vom
 
 Regierungsrat getroffen.
@@ -428,7 +422,6 @@ Institutionen zur Bekämpfung der Tuberkulose.
 3 Artikel 7 Absätze 2 und 3 ist anwendbar.
 
 Art. 42
-
 Schulen, Heime
 Die Massnahmen in Schulen und Heimen für Kinder und Jugendliche werden gemäss den Bestimmungen
 der kantonalen Verordnung über den schulärztlichen Dienst vollzogen.
@@ -436,14 +429,15 @@ Art. 43
 Unterbringung von Kindern
 Die Bestimmungen über die Unterbringung von Kindern werden gemäss den eidgenössischen und
 kantonalen Verordnungen über die Pflegekinder sowie den dort vorbehaltenen Erlassen vollzogen.
+
 Art. 44
 Gefährdete Kinder
 1 Die Entfernung gefährdeter Kinder im Sinn der eidgenössischen Tuberkulosegesetzgebung obliegt,
 
 sofern die Versorger die nötigen Massnahmen unterlassen, der Vormundschaftsbehörde.
-2 In dringlichen Fällen kann die Entfernung von Kindern unter Anzeige an die Vormundschaftsbehörde und
+2 In dringlichen Fällen kann die Entfernung von Kindern unter Anzeige an die Vormundschaftsbehörde
 
-in Erwartung ihres Entscheides vorsorglich auch durch den Regierungsstatthalter angeordnet werden.
+und in Erwartung ihres Entscheides vorsorglich auch durch den Regierungsstatthalter angeordnet werden.
 3 Vorbehalten bleibt die Zuständigkeit der Fürsorgebehörden gemäss Artikel 60 Absatz 2 des Gesetzes
 
 über das Fürsorgewesen [Aufgehoben durch Sozialhilfegesetz vom 11. 6. 2001; BSG 860.1]
@@ -485,25 +479,25 @@ Art. 49 [Fassung vom 2. 12. 1992]
 b Bei Absonderungen
 Gegen Verfügungen des Kantonsarztamtes über Absonderungen kann innert 30 Tagen direkt beim
 Präsidenten der verwaltungsrechtlichen Abteilung oder der Abteilung für französischsprachige Geschäfte
-
 des Verwaltungsgerichts Beschwerde geführt werden.
 Art. 50
 Klagen
 1 Die Zuständigkeit zur Beurteilung vermögensrechtlicher Ansprüche gegen Gemeinden und den Kanton
 
-richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] .
+richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21].
 2 Handeln mit dem Vollzug dieser Verordnung betraute Beamte widerrechtlich, so richtet sich das
 
 Verfahren nach den Bestimmungen über die vermögensrechtliche Verantwortlichkeit der Staats- und
 Gemeindebeamten.
+
 VI. Schlussbestimmungen
 Art. 51
 Änderung von Erlassen
 Es werden folgende Erlasse geändert:
 1. Verordnung vom 6. September 1972 über den schulärztlichen Dienst [Aufgehoben durch V vom 3.
-7. 1985 über den schulärztlichen Dienst; BSG 430.41] ;
+7. 1985 über den schulärztlichen Dienst; BSG 430.41];
 2. Verordnung vom 5. Januar 1972 über die Bestattungs- und Leichenbitterunternehmen
-[Aufgehoben; BAG 97–10] .
+[Aufgehoben; BAG 97–10].
 Art. 52
 Aufhebung von Erlassen
 Es werden folgende Erlasse aufgehoben:
@@ -513,16 +507,26 @@ Gesetzen betreffend Massnahmen gegen die Tuberkulose;
 Art. 53
 Inkrafttreten
 Der Regierungsrat bestimmt, nach der Genehmigung dieser Verordnung durch den Bundesrat, den
-Zeitpunkt ihres Inkrafttretens [1. 8. 1979] .
+Zeitpunkt ihres Inkrafttretens [1. 8. 1979].
 Bern, 22. Mai 1979
 Im Namen des Regierungsrates
 Der Präsident: Meyer
 Der Staatsschreiber: Josi
 Vom Bundesrat genehmigt am 7. Juni 1979
 Anhang
-22. 5. 1979 V GS 1979/84, in Kraft am 1. 8. 1979
+22.5.1979 V
+GS 1979/84, in Kraft am 1. 8. 1979
 Änderungen
-2. 12. 1992 V GS 1992/440, in Kraft am 31. 12. 1992
-10. 3. 1993 V GS 1993/218, in Kraft am 1. 1. 1993
-17. 11. 1993 V GS 1993/720, in Kraft am 1. 1. 1993
-29. 10. 1997 V BAG 97–95, in Kraft am 1. 1. 1998
+2.12.1992 V
+GS 1992/440, in Kraft am 31. 12. 1992
+10.3.1993 V
+GS 1993/218, in Kraft am 1. 1. 1993
+17.11.1993 V
+GS 1993/720, in Kraft am 1. 1. 1993
+29.10.1997 V
+BAG 97–95, in Kraft am 1. 1. 1998
+25.10.2006 V
+BAG 06–116, in Kraft am 1. 1. 2007
+II.
+Die Regierungsratsbeschlüsse Nr.1618 vom 24. Mai 1978 und Nr. 0541 vom 4. Februar 1987 werden
+aufgehoben.
