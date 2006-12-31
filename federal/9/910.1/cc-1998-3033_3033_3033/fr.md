@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Loi fédérale du 29 avril 1998 sur l'agriculture (Loi sur l'agriculture, LAgr)"
 short: "LAgr"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20061001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -143,19 +143,16 @@ Art. 5
 
 Revenu
 
-1 Les
+1 Les mesures prévues dans la présente loi ont pour objectif de permettre aux exploi-
 
-mesures prévues dans la présente loi ont pour objectif de permettre aux
-exploitations remplissant les critères de durabilité et de performance économique de
-réaliser, en moyenne pluriannuelle, un revenu comparable à celui de la population
-active dans les autres secteurs économiques de la même région.
-
+tations remplissant les critères de durabilité et de performance économique de réaliser, en moyenne pluriannuelle, un revenu comparable à celui de la population active
+dans les autres secteurs économiques de la même région.
 2 Si les revenus sont très inférieurs au niveau de référence, le Conseil fédéral prend
 
 des mesures temporaires visant à les améliorer.
-3 Il convient de prendre en considération les autres branches de l’économie et la
+3 Il convient de prendre en considération les autres branches de l’économie et la si-
 
-situation économique de la population non paysanne, ainsi que la situation financière
+tuation économique de la population non paysanne, ainsi que la situation financière
 de la Confédération.
 
 4
@@ -987,8 +984,7 @@ Suppression du contingentement laitier
 1 Les art. 30 à 36 restent applicables jusqu’au 30 avril 2009.
 2 Le Conseil fédéral peut exempter du contingentement laitier, à partir du 1er mai
 
-2006, les producteurs qui sont membres d’une organisation au sens de l’art. 8 ou
-associés au sein d’une organisation à un important utilisateur de lait de la région, si
+2006, les producteurs qui sont membres d’une organisation au sens de l’art. 8 ou associés au sein d’une organisation à un important utilisateur de lait de la région, si
 l’organisation:
 a.
 
@@ -1209,8 +1205,7 @@ b.
 
 les exploitations qui nourrissent des porcs avec des déchets de boucherie et
 d’abattoir ou des sous-produits issus de la transformation du lait ou de la
-fabrication de denrées alimentaires, remplissant ainsi une tâche d’utilité
-publique d’importance régionale dans le domaine de la gestion des déchets.
+fabrication de denrées alimentaires, remplissant ainsi une tâche d’utilité publique d’importance régionale dans le domaine de la gestion des déchets.
 
 Art. 47
 
@@ -1402,8 +1397,7 @@ fédéral peut fixer des quantités minimale et maximale de production de sucre.
 
 a.
 
-de convenir avec l’organisation des planteurs de la quantité de betteraves
-sucrières nécessaire et de définir les critères de leur répartition entre les planteurs;
+de convenir avec l’organisation des planteurs de la quantité de betteraves sucrières nécessaire et de définir les critères de leur répartition entre les planteurs;
 
 b.
 
@@ -1954,10 +1948,12 @@ Art. 76
 
 Contributions écologiques
 
-1 La Confédération verse des contributions écologiques afin d’encourager l’appli-
+1 La
 
-cation et l’extension de modes de production particulièrement respectueux de la
-nature et de l’environnement.67
+Confédération verse des contributions écologiques afin d’encourager
+l’application et l’extension de modes de production particulièrement respectueux de
+la nature et de l’environnement.67
+
 2 Afin de promouvoir une exploitation écologique sur l’ensemble du territoire, le
 
 Conseil fédéral peut en outre prévoir l’octroi de certaines contributions écologiques
@@ -2606,8 +2602,7 @@ Interdiction de désaffecter et de morceler
 1 Les immeubles, les ouvrages, les installations et les bâtiments ruraux ayant fait
 
 l’objet de contributions de la Confédération ne doivent pas être utilisés à des fins
-autres qu’agricoles pendant les 20 ans qui suivent le versement du solde des contributions fédérales; en outre, les terrains ayant été compris dans le périmètre d’un
-remaniement parcellaire ne doivent pas être morcelés.
+autres qu’agricoles pendant les 20 ans qui suivent le versement du solde des contributions fédérales; en outre, les terrains ayant été compris dans le périmètre d’un remaniement parcellaire ne doivent pas être morcelés.
 2 Celui qui contrevient à l’interdiction de désaffecter et de morceler doit rembourser
 
 les contributions reçues de la Confédération et réparer les dommages causés par la
@@ -2732,10 +2727,10 @@ Agriculture
 
 c.
 
-pour la construction, la transformation ou la rénovation de maisons d’habitation et de bâtiments d’exploitation, s’ils ont un droit de superficie, ou si le
-contrat de bail à ferme est annoté au registre foncier, conformément à
-l’art. 290 du code des obligations92, pour la durée du crédit d’investissement
-et que le propriétaire engage l’objet du bail pour garantir le crédit;
+pour la construction, la transformation ou la rénovation de maisons
+d’habitation et de bâtiments d’exploitation, s’ils ont un droit de superficie,
+ou si le contrat de bail à ferme est annoté au registre foncier, conformément
+à l’art. 290 du code des obligations92, pour la durée du crédit d’investissement et que le propriétaire engage l’objet du bail pour garantir le crédit;
 
 d.93 pour des mesures destinées à une diversification des activités dans le secteur
 agricole et les branches connexes, afin qu’ils puissent obtenir de nouvelles
@@ -3600,28 +3595,29 @@ Généralités
 1 Un recours peut être formé auprès de l’office compétent contre les décisions des
 
 organisations et des entreprises mentionnées à l’art. 180.
-2 Un recours peut être formé auprès de la Commission de recours DFE contre les
+2 Les décisions des offices et des départements et les décisions cantonales de der-
 
-décisions des offices et des départements ainsi que contre les décisions cantonales de
-dernière instance relatives à l’application de la présente loi et de ses dispositions
-d’exécution; font exception les décisions cantonales sur les améliorations structurelles ayant donné droit à des contributions.118
+nière instance relatives à l’application de la présente loi et de ses dispositions
+d’exécution peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral, à l’exception des décisions cantonales sur les améliorations structurelles ayant
+donné droit à des contributions.118
+2bis Avant de statuer sur les recours contre les décisions concernant l’importation,
 
+l’exportation et la mise sur le marché de produits phytosanitaires, le Tribunal administratif fédéral consulte les organes d’évaluation qui ont participé à la procédure
+devant l’autorité précédente.119
 118
 
-50
+Nouvelle teneur selon le ch. 125 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+119 Introduit par le ch. II 4 de l’annexe à la loi du 15 déc. 2000 sur les produits chimiques
+(RS 813.1). Nouvelle teneur selon le ch. 125 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
+50
 
 910.1
 
 Loi fédérale
 
-2bis Les décisions prises par les autorités fédérales en vertu de l’al. 2, concernant
-l’importation, l’exportation et la mise sur le marché de produits phytosanitaires peuvent faire l’objet d’un recours auprès de la commission de recours en matière de
-produits chimiques. Les organes d’évaluation ayant participé à la procédure devant
-l’instance inférieure sont invités à l’échange d’écritures au sens de l’art. 57 de la loi
-fédérale du 20 décembre 1968 sur la procédure administrative119.120
 3 L’office compétent a qualité pour faire usage des voies de recours prévues par les
 
 législations cantonales et par la législation fédérale contre les décisions des autorités
@@ -3636,8 +3632,8 @@ Contingentement laitier
 
 1 Un recours peut être formé auprès d’une commission régionale de recours contre
 
-les décisions de première instance qui ont trait au contingentement laitier. Les décisions des commissions régionales de recours peuvent faire à leur tour l’objet d’un
-recours auprès de la Commission de recours DFE.
+les décisions de première instance qui ont trait au contingentement laitier. Les décisions des commissions régionales de recours peuvent à leur tour faire l’objet d’un
+recours devant le Tribunal administratif fédéral.120
 2 L’office a qualité pour recourir contre les décisions de première instance et contre
 les décisions des commissions régionales de recours.
 3 Les décisions sont notifiées sans retard et sans frais à l’office.
@@ -3662,7 +3658,6 @@ Mesures administratives générales
 La violation de la présente loi, de ses dispositions d’exécution et des décisions qui
 en découlent peut donner lieu aux mesures administratives suivantes:
 
-119
 120
 
 a.
@@ -3676,15 +3671,6 @@ le retrait de la reconnaissance, de l’autorisation ou d’un contingent, notam
 c.
 
 la privation de droits;
-RS 172.021
-Introduit par le ch. II 4 de l’annexe à la loi du 15 déc. 2000 sur les produits chimiques,
-en vigueur depuis le 1er août 2005 (RS 813.1; RO 2005 2293).
-
-51
-
-910.1
-
-Agriculture
 
 d.
 
@@ -3698,6 +3684,15 @@ f.
 
 l’exécution par substitution aux frais du contrevenant ou de l’organisation
 responsable;
+
+Nouvelle teneur de la phrase selon le ch. 125 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+51
+
+910.1
+
+Agriculture
 
 g.121 le séquestre;
 h.122 l’amende disciplinaire à concurrence d’un montant équivalant aux recettes
@@ -3724,7 +3719,7 @@ la contribution est exigée.
 
 Chapitre 3
 
-Dispositions pénales
+Dispositions pénales123
 
 Art. 172
 
@@ -3739,19 +3734,6 @@ un an au plus ou d’une amende de 100 000 francs au plus.
 2 Celui qui agit par métier est poursuivi d’office. La peine est l’emprisonnement ou
 une amende de 200 000 francs au plus.
 
-121
-
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
-122 Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4217 4233; FF 2002 4395 6735).
-
-52
-
-910.1
-
-Loi fédérale
-
 Art. 173
 
 Contraventions
@@ -3759,6 +3741,23 @@ Contraventions
 1 Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disposition, sera
 
 puni des arrêts ou d’une amende de 40 000 francs au plus celui qui, intentionnellement:
+
+121
+
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
+122 Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4217 4233; FF 2002 4395 6735).
+123 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+
+52
+
+Loi fédérale
+
+910.1
+
 a.
 
 enfreint les dispositions édictées ou reconnues en vertu des art. 14 et 15
@@ -3772,8 +3771,7 @@ de produits issus de modes de production interdits en Suisse;
 
 c.
 
-refuse de donner des renseignements ou donne des indications fausses ou
-incomplètes lors des relevés prévus aux art. 27 et 185;
+refuse de donner des renseignements ou donne des indications fausses ou incomplètes lors des relevés prévus aux art. 27 et 185;
 
 d.
 
@@ -3784,7 +3782,7 @@ e.
 
 produit ou commercialise du lait ou des produits laitiers en violation de dispositions ou de décisions de la Confédération découlant de la présente loi;
 
-f.123 plante des vignes sans autorisation, ne respecte pas les dispositions sur le
+f.124 plante des vignes sans autorisation, ne respecte pas les dispositions sur le
 classement ou n’observe pas ses obligations relatives au commerce du vin;
 g.
 
@@ -3827,13 +3825,20 @@ puni d’une amende de 5000 francs au plus celui qui, intentionnellement:
 
 a.
 
-utilise un titre visé aux art. 128, 132, 134 ou 135124 sans avoir réussi les examens requis à cet effet;
+utilise un titre visé aux art. 128, 132, 134 ou 135125 sans avoir réussi les examens requis à cet effet;
 
-123
+b.
+
+contrevient à une disposition d’exécution dont la violation a été déclarée
+punissable.
+
+4 La tentative et la complicité sont punissables.
+
+124
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
-124 Ces articles sont abrogés. Voir actuellement la LF du 13 déc. 2002 sur la formation
+125 Ces articles sont abrogés. Voir actuellement la LF du 13 déc. 2002 sur la formation
 professionnelle (RS 412.10).
 
 53
@@ -3842,12 +3847,6 @@ professionnelle (RS 412.10).
 
 Agriculture
 
-b.
-
-contrevient à une disposition d’exécution dont la violation a été déclarée
-punissable.
-
-4 La tentative et la complicité sont punissables.
 5 Dans les cas de très peu de gravité, il peut être renoncé à la poursuite pénale et à la
 
 peine.
@@ -3856,7 +3855,7 @@ Art. 174
 Personnes morales et communautés
 
 Lorsque l’infraction est commise par une personne morale ou par une communauté,
-les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif125
+les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif126
 sont applicables.
 Art. 175
 
@@ -3868,12 +3867,12 @@ Poursuite pénale
 sit des marchandises est poursuivi et puni conformément à la législation douanière.
 Dans les cas de fraude de très peu de gravité qui concernent l’administration des
 contingents d’importation de produits agricoles, il peut être renoncé à une procédure
-pénale.126
+pénale.127
 Art. 176
 
 Exclusion des art. 37 à 39 de la loi sur les subventions
 
-Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions127 concernant les
+Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions128 concernant les
 délits, l’obtention frauduleuse d’un avantage et la poursuite pénale ne sont pas
 applicables.
 
@@ -3894,22 +3893,7 @@ loi ne réglemente autrement cette compétence.
 
 technique ou administratif au département ou à ses services et à des offices qui lui
 sont subordonnés.
-
-125
-126
-
-RS 313.0
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
-127 RS 616.1
-
-54
-
-910.1
-
-Loi fédérale
-
-Art. 177a128
+Art. 177a129
 
 Conventions internationales
 
@@ -3917,6 +3901,22 @@ Conventions internationales
 
 nationales dans le domaine agricole, à l’exception des accords sur le commerce de
 produits agricoles.
+126
+127
+
+RS 313.0
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
+128 RS 616.1
+129 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4217 4233; FF 2002 4395 6735).
+
+54
+
+910.1
+
+Loi fédérale
+
 2 Après entente avec les autres offices et services fédéraux concernés, l’office peut
 
 conclure, avec des autorités agricoles étrangères, des instituts de recherches de droit
@@ -3978,17 +3978,7 @@ pour surveiller son exécution.
 4 Si un canton n’a pas édicté à temps les dispositions d’exécution, le Conseil fédéral
 
 les arrête provisoirement.
-128
-
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4217 4233; FF 2002 4395 6735).
-
-55
-
-910.1
 Art. 179
-
-Agriculture
 
 Haute surveillance de la Confédération
 
@@ -3997,6 +3987,12 @@ Haute surveillance de la Confédération
 
 qui n’exécute pas la loi. Cela vaut également lorsqu’il n’a pas été fait usage du droit
 de recours visé à l’art. 166, al. 3.
+55
+
+910.1
+
+Agriculture
+
 Art. 180
 
 Coopération d’organisations et d’entreprises
@@ -4021,40 +4017,27 @@ Contrôle
 
 saires à l’application de la présente loi, de ses dispositions d’exécution ou des décisions qui en découlent. Dans la mesure où les contrôles concernent aussi l’exécution
 d’autres lois fédérales, ils les effectuent conjointement et de manière coordonnée
-avec les organes de contrôle compétents.129
+avec les organes de contrôle compétents.130
 2 Toute personne, entreprise ou organisation dont le comportement illicite provoque,
 
 entrave ou empêche des contrôles est tenue d’assumer les frais qui en résultent.
 3 Le Conseil fédéral peut déléguer aux cantons certaines mesures de contrôle et cer-
 
 taines enquêtes.
-Art. 182130
+Art. 182131
 
 Répression des fraudes
 
 1 Le Conseil fédéral coordonne l’exécution de la loi fédérale du 9 octobre 1992 sur
 
-les denrées alimentaires131, de la loi fédérale du 1er octobre 1925 sur les douanes132
+les denrées alimentaires132, de la loi fédérale du 1er octobre 1925 sur les douanes133
 et de la présente loi; il peut exiger des renseignements auprès de l’Administration
 fédérale des contributions.
 2 Le Conseil fédéral institue un service central chargé de détecter les fraudes dans les
 
 domaines suivants:
 
-129
-
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
-130 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
-131 RS 817.0
-132 RS 631.0
-
-56
-
-910.1
-
-Loi fédérale
+130
 
 a.
 
@@ -4067,6 +4050,19 @@ l’importation, le transit et l’exportation de produits agricoles;
 c.
 
 la déclaration de la provenance et du mode de production.
+
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
+131 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4217 4233; FF 2002 4395 6735).
+132 RS 817.0
+133 RS 631.0
+
+56
+
+910.1
+
+Loi fédérale
 
 Art. 183
 
@@ -4139,7 +4135,7 @@ Dispositions transitoires
 
 Art. 187
 
-Dispositions transitoires concernant la loi sur l’agriculture133.
+Dispositions transitoires concernant la loi sur l’agriculture134.
 
 1 A l’exception des dispositions relatives à la procédure, les dispositions abrogées
 
@@ -4176,18 +4172,18 @@ fixer notamment la durée minimale de ces contrats.
 déroger par voie d’ordonnance aux dispositions du titre 2 dans les domaines énumérés à l’al. 2.
 6 Durant la période transitoire prévue à l’art. 1, let. f, de l’Accord du GATT du
 
-15 avril 1994 relatif à l’agriculture134, les fonds qui ont été jusqu’ici consacrés au
+15 avril 1994 relatif à l’agriculture135, les fonds qui ont été jusqu’ici consacrés au
 soutien interne qui doit être réduit en raison des engagements contractés par la
 Suisse dans le cadre du GATT sont affectés, lors de l’application de la législation
 agricole, au financement de mesures dont la réduction n’est pas imposée par les
 accords du GATT. Il convient à cet égard de prendre en considération la situation
 économique générale ainsi que les conditions-cadre sociales et financières.
 
-133
+134
 
 Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé,
 en vigueur depuis le 1er juillet 2001 (RO 2001 1539; FF 1999 8599).
-134 RS 0.632.20 annexe 1A.3
+135 RS 0.632.20 annexe 1A.3
 
 58
 
@@ -4197,15 +4193,15 @@ Loi fédérale
 
 7 L’art. 5, al. 2, let. b, l’art. 10, al. 3, l’art. 10e, l’art. 15, al. 2, let. c, et l’art. 112a de
 
-la loi du 3 octobre 1951 sur l’agriculture135 restent en vigueur pour ce qui est des
+la loi du 3 octobre 1951 sur l’agriculture136 restent en vigueur pour ce qui est des
 écoles techniques supérieures jusqu’à ce que celles-ci aient été reconnues par la
-Confédération comme hautes écoles spécialisées136.
+Confédération comme hautes écoles spécialisées137.
 8 La disposition relative aux primes de culture pour les céréales fourragères prévue à
 
 l’art. 20 de l’arrêté fédéral du 21 juin 1991 concernant la modification d’une durée
-limitée de la loi sur l’agriculture137 reste applicable jusqu’à l’abrogation de la loi sur
-le blé138.
-9 L’art. 10 de la loi du 15 juin 1962 sur la vente de bestiaux139 reste en vigueur
+limitée de la loi sur l’agriculture138 reste applicable jusqu’à l’abrogation de la loi sur
+le blé139.
+9 L’art. 10 de la loi du 15 juin 1962 sur la vente de bestiaux140 reste en vigueur
 durant une période transitoire de cinq ans pour ce qui est de la vente de la laine de
 mouton indigène; l’aide sera progressivement réduite.
 10 L’obligation de prouver que les prestations écologiques requises sont fournies,
@@ -4217,21 +4213,21 @@ générales.
 secteur laitier (art. 38 à 40), le secteur du bétail de boucherie et de la viande (art. 50)
 et le secteur de la production végétale (art. 54 et 56 à 59) doit être réduite d’un tiers
 par rapport aux dépenses de 1998 dans un délai de cinq ans à compter de l’entrée en
-vigueur de la présente loi.140
+vigueur de la présente loi.141
 13 Les conséquences des mesures prises en vue de la promotion des ventes (art. 12)
 et de l’exportation (art. 26), ainsi que dans le secteur laitier (art. 38 à 40), dans celui
 du bétail de boucherie et de la viande (art. 50) et dans celui de la production végétale
 (art. 54 et 56 à 59) seront évaluées cinq ans après l’entrée en vigueur de la présente
 loi.
 
-135
-
 136
+
 137
 138
-
 139
+
 140
+141
 
 [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X,
 art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676
@@ -4259,17 +4255,17 @@ Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er
 Agriculture
 
 14 Le Conseil fédéral édicte les dispositions concernant le retrait de l’avance consentie à l’organisme commun au sens de l’art. 1, al. 2, de la loi fédérale du 27 juin
-1969141 sur la commercialisation du fromage. Les départements et offices désignés à
+1969142 sur la commercialisation du fromage. Les départements et offices désignés à
 cet effet par le Conseil fédéral sont habilités à donner à l’organisme commun des
 directives sur la réalisation des actifs et sur les obligations à remplir; les prestations
 de la Confédération présupposent le respect de ces directives. Le choix des liquidateurs à nommer par l’organisme commun est soumis à approbation du département
 désigné à cette fin par le Conseil fédéral. La Confédération couvre le coût de la
 liquidation de l’organisme commun. Le Conseil fédéral veille à ce que les responsables de l’organisme commun ne retirent aucun profit de la liquidation; il décide
 également dans quelle mesure le capital-actions est remboursé.
-15 L’art. 55 n’entrera en vigueur que lorsque la loi du 20 mars 1959 sur le blé142 sera
+15 L’art. 55 n’entrera en vigueur que lorsque la loi du 20 mars 1959 sur le blé143 sera
 abrogée.
 
-Art 187a143
+Art 187a144
 
 Dispositions transitoires concernant l’abrogation de la loi sur le blé
 
@@ -4297,12 +4293,12 @@ l’abrogation.
 utilise les actifs disponibles provenant des contributions perçues durant le
 contingentement du débit de farine panifiable pour financer des mesures d’information et de vulgarisation sur le pain, aliment de base sain et essentiel.
 
-141
+142
 
 [RO 1969 1070, 1991 857 appendice ch. 32, 1993 901 annexe ch. 28. RO 1998 3033
 annexe let. n]
-142 Cette loi est abrogé depuis le 1er juillet 2001.
-143 Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé,
+143 Cette loi est abrogé depuis le 1er juillet 2001.
+144 Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé,
 en vigueur depuis le 1er juillet 2001 (RO 2001 1539; FF 1999 8599).
 
 60
@@ -4311,7 +4307,7 @@ en vigueur depuis le 1er juillet 2001 (RO 2001 1539; FF 1999 8599).
 
 Loi fédérale
 
-Art. 187b144
+Art. 187b145
 
 Dispositions transitoires relatives à la modification du 20 juin 2003
 
@@ -4321,8 +4317,7 @@ Dispositions transitoires relatives à la modification du 20 juin 2003
 2 Les parts de contingents tarifaires de morceaux parés de la cuisse, ainsi que de
 
 viande et d’abats d’animaux des espèces chevaline et caprine, de même que de
-demi-carcasses de porcs et de viande de volaille, sont attribués selon le droit en
-vigueur à raison de 67 % pour l’année contingentaire 2005 et à raison de 34 % pour
+demi-carcasses de porcs et de viande de volaille, sont attribués selon le droit en vigueur à raison de 67 % pour l’année contingentaire 2005 et à raison de 34 % pour
 l’année contingentaire 2006.
 3 Les parts de contingents tarifaires de viande et d’abats d’animaux de l’espèce
 
@@ -4330,28 +4325,27 @@ bovine, sans les morceaux parés de la cuisse, et les animaux de l’espèce ovi
 attribués, pour les années contingentaires 2005 et 2006, à raison de 10 % selon le
 nombre d’animaux acquis aux enchères sur des marchés publics surveillés de bétail
 de boucherie. Le reste des parts de contingents est attribué en fonction du nombre
-d’abattages estampillés d’animaux du pays, dans la mesure où elles ne sont pas
-mises aux enchères selon l’al. 1.
+d’abattages estampillés d’animaux du pays, dans la mesure où elles ne sont pas mises aux enchères selon l’al. 1.
 4 Les parts de contingents tarifaires de viande kasher et halal sont mises aux enchè-
 
 res à partir de l’année contingentaire 2005.
 5 L’art. 138 entre en vigueur en même temps que la nouvelle loi du 13 décembre
 
-2002 sur la formation professionnelle145.
+2002 sur la formation professionnelle146.
 6 L’art. 139 a effet jusqu’à l’entrée en vigueur de la nouvelle loi du 13 décembre
 
 2002 sur la formation professionnelle.
 7 Le Conseil fédéral présente au Parlement d’ici à 2006 une proposition concernant
 
 l’organisation du marché laitier et les mesures d’appoint à prendre après la suppression du contingentement laitier.
-8 L’art. 70, al. 5, let. d, est abrogé le 1er janvier 2008.146
+8 L’art. 70, al. 5, let. d, est abrogé le 1er janvier 2008.147
 
-144
+145
 
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4217 4233; FF 2002 4395 6735).
-145 RS 412.10
-146 Introduit par le ch. I 15 de la LF du 19 déc. 2003 sur le programme d’allégement
+146 RS 412.10
+147 Introduit par le ch. I 15 de la LF du 19 déc. 2003 sur le programme d’allégement
 budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633 1647;
 FF 2003 5091).
 
@@ -4370,11 +4364,11 @@ Art. 188
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 3 Les art. 38 à 42 ont effet dix ans à partir de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 147 1er janvier 1999
+Date de l’entrée en vigueur: 148 1er janvier 1999
 Art. 28 à 45 et let. l à n de l’annexe: 1er mai 1999
 Art. 160 al. 7 et ch. 7 de l’annexe: 1er août 1999
 
-147
+148
 
 62
 
@@ -4388,11 +4382,10 @@ Annexe
 Abrogation et modification du droit en vigueur
 Sont abrogés:
 
-148
 149
 150
-
 151
+
 152
 153
 154
@@ -4400,51 +4393,52 @@ Sont abrogés:
 156
 157
 158
+159
 
 a.
 
-l’arrêté fédéral du 20 juin 1939148 allouant une subvention aux cantons de
+l’arrêté fédéral du 20 juin 1939149 allouant une subvention aux cantons de
 Schwyz et de Glaris pour la construction de la route du Pragel entre Hinterthal et Vorauen;
 
 b.
 
-l’arrêté fédéral du 25 septembre 1941149 allouant une subvention au canton
+l’arrêté fédéral du 25 septembre 1941150 allouant une subvention au canton
 de Saint-Gall pour l’amélioration de la plaine du Rhin;
 
 c.
 
-la loi du 3 octobre 1951150 sur l’agriculture151;
+la loi du 3 octobre 1951151 sur l’agriculture152;
 
 d.
 
-la loi fédérale du 14 décembre 1979152 instituant des contributions à l’exploitation agricole du sol dans des conditions difficiles;
+la loi fédérale du 14 décembre 1979153 instituant des contributions à l’exploitation agricole du sol dans des conditions difficiles;
 
 e.
 
-l’arrêté fédéral du 28 mars 1952153 concernant l’allocation de subventions en
+l’arrêté fédéral du 28 mars 1952154 concernant l’allocation de subventions en
 faveur d’améliorations foncières imposées par des destructions dues aux
 éléments;
 
 f.
 
-la loi fédérale du 23 mars 1962154 sur les crédits d’investissements dans
+la loi fédérale du 23 mars 1962155 sur les crédits d’investissements dans
 l’agriculture et l’aide aux exploitations paysannes;
 
 g.
 
-l’arrêté du 23 juin 1989155 sur le sucre;
+l’arrêté du 23 juin 1989156 sur le sucre;
 
 h.
 
-l’arrêté du 19 juin 1992156 sur la viticulture;
+l’arrêté du 19 juin 1992157 sur la viticulture;
 
 i.
 
-la loi du 15 juin 1962157 sur la vente des bestiaux;
+la loi du 15 juin 1962158 sur la vente des bestiaux;
 
 k.
 
-la loi fédérale du 28 juin 1974158 instituant une contribution aux frais des
+la loi fédérale du 28 juin 1974159 instituant une contribution aux frais des
 détenteurs de bétail de la région de montagne et de la région préalpine des
 collines;
 
@@ -4475,42 +4469,34 @@ ch. II 2, 1997 1190 ch. II 3]
 
 Agriculture
 
-l’arrêté du 29 septembre 1953159 sur le statut du lait;
+l’arrêté du 29 septembre 1953160 sur le statut du lait;
 
 l.
 
-m. l’arrêté du 16 décembre 1988160 sur l’économie laitière;
+m. l’arrêté du 16 décembre 1988161 sur l’économie laitière;
 n.
 
-la loi fédérale du 27 juin 1969161 sur la commercialisation du fromage
+la loi fédérale du 27 juin 1969162 sur la commercialisation du fromage
 (Réglementation du marché du fromage);
 
 o.
 
-la loi fédérale du 21 décembre 1960162 sur les marchandises à prix protégés
+la loi fédérale du 21 décembre 1960163 sur les marchandises à prix protégés
 et la caisse de compensation des prix des œufs et des produits à base d’œufs.
 
 Modification du droit en vigueur
 1. La loi fédérale du 20 décembre 1968 sur la procédure
-administrative163 est modifiée comme suit:
+administrative164 est modifiée comme suit:
 Art. 71d, let. h
 ...
 
-2. La loi fédérale d’organisation judiciaire du 16 décembre 1943164
+2. La loi fédérale d’organisation judiciaire du 16 décembre 1943165
 est modifiée comme suit:
 Art. 100, al. 1, let. m, ch. 2
 ...
 
-3. La loi fédérale du 9 octobre 1986 sur le tarif des douanes165
-est modifiée comme suit:
-Art. 4, al. 3, let. c
-...
-Art. 10, al. 3 et 4
-...
-
-159
-
 160
+
 161
 162
 163
@@ -4527,35 +4513,45 @@ annexe ch. 29, 1979 1414, 1989 504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 
 [RO 1969 1070, 1991 857 appendice ch. 32, 1993 901 annexe ch. 28]
 [RO 1961 269, 1987 2324, 1993 901 annexe ch. 30, 1995 2097]
 RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 173.110. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 632.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch.
+II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945
+annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17
+1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5,
+1998 2847 annexe ch. 3, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416
+ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11
+al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe
+ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719
+annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
 
 Loi fédérale
 
 910.1
 
-4. La loi fédérale du 21 juin 1932 sur l’alcool166
+3. La loi fédérale du 9 octobre 1986 sur le tarif des douanes166
+est modifiée comme suit:
+Art. 4, al. 3, let. c
+...
+Art. 10, al. 3 et 4
+...
+
+4. La loi fédérale du 21 juin 1932 sur l’alcool167
 est modifiée comme suit:
 Art. 24 à 24quater
 Abrogés
 
-5. La loi du 9 octobre 1992 sur les denrées alimentaires167
+5. La loi du 9 octobre 1992 sur les denrées alimentaires168
 est modifiée comme suit:
 Art. 9, let. a
 ...
 
-6. La loi fédérale du 24 janvier 1991168 sur la protection des eaux
+6. La loi fédérale du 24 janvier 1991 sur la protection des eaux169
 est modifiée comme suit:
 Art. 62a
 ...
 Art. 67, deuxième phrase
-...
-
-7. La loi fédérale du 21 mars 1969 sur les toxiques169
-est modifiée comme suit:
-Art. 3a
-...
-Art. 32, ch. 1, nouveau paragraphe entre par. 2 et 3
 ...
 
 166
@@ -4563,17 +4559,28 @@ Art. 32, ch. 1, nouveau paragraphe entre par. 2 et 3
 168
 169
 
+RS 632.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 680
 RS 817.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 814.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
-1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4. RO 2004 4763
-annexe ch. I]
 
 65
 
 910.1
 
+Agriculture
+
+7. La loi fédérale du 21 mars 1969 sur les toxiques170
+est modifiée comme suit:
+Art. 3a
+...
+Art. 32, ch. 1, nouveau paragraphe entre par. 2 et 3
+...
+
+170
+
 66
 
-Agriculture
+[RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
+1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4. RO 2004 4763
+annexe ch. I]
