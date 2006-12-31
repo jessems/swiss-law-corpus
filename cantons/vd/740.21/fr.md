@@ -3,17 +3,21 @@ jurisdiction: "VD"
 number: "740.21"
 title: "LOI sur les transports publics"
 lang: "fr"
-version: "2001-01-30"
-source: "https://www.lexfind.ch/tolv/125566/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/125608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22493"
 format: "pdf"
 ---
 
-740.21
+Adopté le 11.12.1990, entrée en vigueur le 28.03.1991 - Etat au 01.04.2004 (en vigueur)
+
 LOI
 sur les transports publics
 (LTPu)
-du 11 décembre 1990 (état: 01.04.2004)
+
+740.21
+
+du 11 décembre 1990
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -22,702 +26,1363 @@ vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Chapitre I
-Art. 1
 
 Dispositions générales
+
+Art. 1
 Champ d'application et but
-
 1
+La loi, dans les limites de la compétence laissée au canton par la législation fédérale, s'applique aux transports publics, à
+la mobilité douce, aux transports à câbles et à l'aviation.
+1bis
 
-La loi, dans les limites de la compétence laissée au canton par la législation fédérale, s'applique aux entreprises de transport public qui sont titulaires d'une concession fédérale (ci-après: les entreprises) comme à celles exploitées par la
-Confédération.
+On entend par mobilité douce, les déplacements effectués à pied ou en deux roues non-motorisés.
+
 2
 
-Elle a pour but d'encourager les prestations de service public de ces entreprises
-compte tenu des besoins de la population, de l'utilisation judicieuse et mesurée du
-territoire, des impératifs posés par la protection de l'environnement et par les économies d'énergie, ainsi que de la complémentarité entre les transports publics et les
-transports individuels.
+La loi a pour but d'encourager le développement de l'offre des transports publics compte tenu des besoins de la
+population, de l'utilisation judicieuse et mesurée du territoire, des impératifs posés par la protection de l'environnement et
+par les économies d'énergie, ainsi que de la complémentarité entre les transports publics et les transports individuels.
+2bis
 
+Elle a également pour but de promouvoir le développement de la mobilité douce et de favoriser la complémentarité entre
+la mobilité douce et les transports publics ainsi que les transports individuels motorisés.
 3
-Elle fixe les modalités et les conditions de la contribution financière de l'Etat et
-des communes.
 
+Elle fixe les modalités et les conditions de la subvention de l'Etat et des communes.
+
+4
+
+Elle fixe les attributions et compétences des autorités cantonales dans le domaine des transports publics, de la mobilité
+douce, des transports à câbles et de l'aviation.
 Art. 2
-
 Collaboration entre autorités
-
 1
-
-Les autorités cantonales et communales, ainsi que les entreprises concernées étudient de concert l'aménagement du réseau des lignes de transport public et les prestations offertes.
+Les autorités cantonales et communales, ainsi que les instances concernées étudient de concert l'aménagement du réseau
+des lignes et de l'offre de transport public ainsi que les réseaux de mobilité douce.
 2
 
-Les mesures proposées tiennent compte des conceptions et plans sectoriels de la
-Confédération, du plan directeur cantonal, des plans directeurs communaux et régionaux prévus par la loi cantonale sur l'aménagement du territoire et les
-
-740.21
-
-L. transports publics
-
-constructions A, ainsi que des programmes de développement économique
-régional B prévus par la loi cantonale sur le développement économique régional et
-la loi fédérale sur l'aide en matière d'investissements dans les régions de
-montagne C.
+Les mesures proposées tiennent compte des conceptions et plans sectoriels de la Confédération, du plan directeur
+cantonal, des plans directeurs communaux et régionaux prévus par la loi cantonale sur l'aménagement du territoire et les
+constructions, des projets d'agglomération ainsi que des programmes de développement économique régional.
 3
-Les autorités cantonales harmonisent leurs actions avec celles des cantons voisins, de la Confédération et avec les autorités étrangères des régions limitrophes en
-ce qui concerne les problèmes communs relatifs aux transports publics.
 
+Les autorités cantonales harmonisent leurs actions avec celles des cantons voisins, de la Confédération et avec les
+autorités étrangères des régions limitrophes en ce qui concerne les problèmes communs relatifs aux transports publics et à
+la mobilité douce.
 Art. 3
-
-Autorités cantonales: Conseil d'Etat 1
-
+Autorités cantonales : Conseil d'Etat 1
 1
-
 Le Conseil d'Etat est l'autorité cantonale de surveillance et d'application de la loi.
-
 2
 
 Ses attributions sont les suivantes :
 a.
+b.
+c.
+d.
+e.
 
-f.
-g.
-h.
-
-dans la mesure de ses compétences, il fixe la stratégie de développement
-des transports publics;
-il édicte les dispositions d'application de la loi;
-il désigne les délégués de l'Etat dans les organes d'administration ou de
-contrôle des entreprises, sur proposition du département;
-il fixe les limites des régions constituant des bassins de transport public
-qui sont notamment utilisées pour la répartition des charges entre communes au sens du chapitre III ci-après;
-il donne le préavis du canton pour les concessions de la compétence du
-Conseil fédéral.
+il fixe la stratégie de développement des transports publics et de la mobilité douce ;
+il édicte les dispositions d'application de la loi ;
 ...
-...
+il fixe les limites des régions constituant des bassins de transport public qui sont notamment utilisées pour la
+répartition des charges entre communes au sens du chapitre III ci-après ;
 ...
 
 Art. 4
-
-Autorités cantonales : Département des infrastructures 1
-
-b.
-c.
-d.
-e.
-
+Autorités cantonales : département1
 1
-
-Le Département des infrastructures (ci-après : le département) a notamment les
-tâches suivantes :
+Le département en charge de la mobilité et des transports publics (ci-après : le département) a notamment les tâches
+suivantes :
 a.
-b.
-c.
-d.
-e.
 
-il approuve les conventions conclues au nom du canton, notamment en
-matière d'investissement, de prestations de service public ou de communautés tarifaires;
-il fixe la planification du réseau des transports publics;
-il procède à la commande de prestations de service public et évalue de
-manière régulière les prestations commandées en vue de leur amélioration en fonction des besoins des usagers;
-il procède à la classification des lignes de transport;
-il donne le préavis du canton à l'autorité fédérale concernant :
-les demandes de concession pour les infrastructures ferroviaires,
-sous réserve des concessions octroyées par le Conseil fédéral;
+il approuve les conventions conclues au nom du canton, notamment en matière d'investissement, de prestations
 
 740.21
-
-Transports en commun
-
--
-
-f.
-
-les demandes de concession pour le transport des voyageurs;
-les demandes de concession pour les installations de transport par
-câbles;
-les projets de construction des entreprises, dont l'approbation est de
-la compétence fédérale;
-l'établissement des horaires, après avoir consulté les partenaires intéressés;
-il octroie les autorisations cantonales de transport en application de l'ordonnance fédérale sur les concessions pour le transport des voyageurs A.
-
-Art. 5 1
-
-...
-
-Chapitre II
-
-Contribution financière
-Champ d'application de la contribution financière 1
-
-Art. 6
-1
-
-L'Etat et les communes peuvent accorder une contribution financière aux entreprises pour maintenir ou développer leurs prestations de service public qui répondent aux buts de la loi, dans les domaines suivants :
-
-2
-
-a.
-
-le transport des voyageurs sur les lignes de trafic régional et les lignes de
-trafic urbain; sont assimilés aux services de ligne les systèmes de desserte
-de zones qui leur sont rattachés;
-
-b.
-
-le transport des marchandises sur les lignes de chemins de fer ou celles
-qui résultent d'un changement de mode de transport.
-
-Une contribution financière peut être consentie pour les objets suivants:
-1.
-
-Contribution d'investissement : cette contribution porte notamment sur
-l'équipement en installations ou en véhicules, l'adoption d'un autre mode
-de transport, la création de nouvelles entreprises, le rachat d'entreprises
-ou la reprise de dettes;
-
-2.
-
-Contribution d'exploitation : cette contribution porte notamment sur la
-couverture du déficit d'exploitation, la commande de prestations de service public, la prise en charge de frais financiers ou la mise en oeuvre de
-communautés tarifaires.
-a.
 b.
 c.
 d.
+e.
+f.
+
+L. transports publics
+
+de service public ou de communautés tarifaires ;
+il fixe la planification du réseau des transports publics ;
+il octroie les subventions en application de la présente loi, sous réserve des compétences données au service en
+charge des transports publics et de la mobilité selon l'article 4a, lettre c ;
+il est l'autorité compétente pour exercer les tâches attribuées au canton par la législation fédérale dans le
+domaine des transports publics, de la mobilité douce, des installations de transports à câbles et de l'aviation ;
+il donne le préavis du canton pour les concessions de la compétence du Conseil fédéral en application de la
+législation fédérale sur les transports publics, sur les transports à câbles et sur l'aviation ;
+...
+
+Art. 4a
+Autorités cantonales : service
+1
+Le service en charge de la mobilité et des transports publics (ci-après : le service) a notamment les tâches suivantes :
+a.
+b.
+c.
+
+d.
+
 e.
 f.
 g.
 
-...
-...
-...
-...
-...
-...
-...
+h.
 
-740.21
-Art. 7
+il procède à la commande de prestations de service public et évalue de manière régulière les prestations
+commandées en vue de leur amélioration en fonction des besoins des usagers ;
+il procède à la classification des lignes de transport public ;
+il octroie les subventions en application de la présente loi, qui sont financées par le budget de fonctionnement
+de l'Etat ainsi que les subventions en faveur de la mobilité douce qui sont financées par le budget
+d'investissement de l'Etat ;
+il donne le préavis du canton à l'autorité fédérale concernant :
+– les demandes de concession pour les infrastructures de transport public, pour le transport des voyageurs et
+pour les installations de transports par câbles ;
+– les projets de construction dont l'approbation est de la compétence fédérale, concernant les transports
+publics, les transports à câbles et l'aviation ;
+– l'établissement des horaires des transports publics, après avoir consulté les partenaires intéressés ;
+il établit les plans cantonaux des réseaux de mobilité douce ;
+il octroie les autorisations cantonales de transport en application de la loi et de l'ordonnance fédérales sur le
+transport des voyageurs ;
+il octroie les autorisations cantonales pour la construction et l'exploitation des téléphériques et téléskis en
+application de la loi fédérale sur les installations à câbles et du Concordat intercantonal concernant les
+installations de transport par câbles et skilifts sans concession fédérale ;
+il établit les tableaux de répartition des subventions entre l'Etat et les communes.
 
-L. transports publics
-
-Classification des lignes de transport des voyageurs 1
-
+Art. 4b
+Procédure de suivi et de contrôle de la subvention
 1
-
-Les lignes de trafic régional comprennent les lignes ou tronçons qui assurent le
-transport des voyageurs ou des marchandises de façon régulière durant toute l'année entre localités habitées l'année entière.
+Le service s'assure que l'utilisation de la subvention octroyée par le département ou par le service est conforme à
+l'affectation prévue et que les conditions et les charges auxquelles elles sont soumises sont appliquées. A cette fin, le
+service peut requérir tout document utile.
 2
 
-Les lignes de trafic urbain comprennent les lignes ou tronçons qui assurent le
-transport des voyageurs de façon régulière durant toute l'année :
+Il collabore, le cas échéant, avec les autorités fédérales.
+
+3
+
+Il peut fixer des exigences particulières de contrôle, notamment pour le suivi de projets d'investissements de grande
+ampleur.
+4
+
+Il peut mandater des tiers pour procéder à des contrôles des documents comptables ou à des inspections locales, après en
+avoir informé le bénéficiaire de la subvention.
+Art. 4c
+Charges et conditions de la subvention
+1
+La subvention est octroyée par décision ou par convention.
+2
+
+Les charges et conditions, notamment en application de la présente loi, auxquelles la subvention est le cas échéant
+subordonnée, figurent dans la décision ou dans la convention.
+Art. 4d
+Obligation de renseigner du bénéficiaire
+1
+Le bénéficiaire d'une subvention est soumis à l'obligation de renseigner.
+2
+
+Il doit fournir au service tous les documents et renseignements nécessaires pour le traitement de sa demande de
+subvention.
+3
+
+Il doit mettre à disposition du service ses livres comptables et doit lui fournir tous renseignements sur sa situation
+financière et l'état technique de ses installations.
+4
+
+Il doit autoriser en tout temps le service à procéder à des inspections de ses installations ou de chantiers en cours.
+
+740.21
+
+Transports en commun
+
+Art. 4e
+Forme juridique du bénéficiaire
+1
+La subvention peut être allouée à une personne morale de droit public ou de droit privé.
+Art. 5 1
+
+…
+
+Chapitre II
+
+Subventions accordées aux entreprises de transport public
+
+Art. 6
+Champ d'application de la subvention1
+1
+L'Etat et les communes peuvent accorder une subvention aux entreprises pour maintenir ou développer leurs prestations
+de service public qui répondent aux buts de la loi, dans les domaines suivants :
+a.
+b.
+2
+
+le transport des voyageurs sur les lignes de trafic régional et les lignes de trafic urbain ; sont assimilés aux
+services de ligne les systèmes de desserte de zones qui leur sont rattachés ;
+le transport des marchandises sur les lignes de chemins de fer ou celles qui résultent d'un changement de mode
+de transport.
+
+Une subvention peut être consentie pour les objets suivants :
+1.
+
+2.
+
+Subvention d'investissement : cette subvention porte notamment sur l'équipement en installations ou en
+véhicules, les mesures en faveur des personnes handicapées dans les transports publics, l'adoption d'un autre
+mode de transport, la création de nouvelles entreprises, le rachat d'entreprises ou la reprise de dettes ;
+Subvention d'exploitation : cette subvention porte notamment sur la couverture du déficit d'exploitation, la
+commande de prestations de service public, la prise en charge de frais financiers ou la mise en oeuvre de
+communautés tarifaires.
+
+Art. 6a
+Durée d'octroi de la subvention
+1
+Sous réserve de dispositions particulières fixées par l'autorité fédérale en application de la législation fédérale, la durée
+d'octroi d'une subvention est en principe la suivante :
 a.
 b.
 
-dans les zones urbaines situées sur le territoire d'une commune;
-dans les zones fortement bâties s'étendant sur le territoire de plusieurs
-communes.
+pour une subvention à l'investissement, celle-ci tient compte de la durée nécessaire pour la réalisation du projet
+ainsi que de la forme de la subvention ;
+pour une subvention à l'exploitation, celle-ci est octroyée en règle générale sous forme de décision annuelle,
+renouvelable d'année en année après examen. Demeure réservée la décision d'octroyer la subvention dans le
+cadre de mandats de prestations pluriannuels dont la durée est de quatre ans au maximum.
+
+Art. 7
+Classification des lignes de transport des voyageurs1
+1
+Les lignes de trafic régional comprennent les lignes ou tronçons qui assurent le transport des voyageurs ou des
+marchandises de façon régulière durant toute l'année entre localités habitées l'année entière.
+2
+
+Les lignes de trafic urbain comprennent les lignes ou tronçons qui assurent le transport des voyageurs de façon régulière
+durant toute l'année :
+a.
+b.
 3
-Les lignes de trafic urbain en site propre, reconnues d'intérêt régional, ainsi que
-les lignes de navigation sur le lac Léman et sur les lacs de Neuchâtel et de Morat
-sont assimilées aux lignes de trafic régional.
+
+dans les zones urbaines situées sur le territoire d'une commune ;
+dans les zones fortement bâties s'étendant sur le territoire de plusieurs communes.
+
+Sont assimilées aux lignes de trafic régional, les lignes suivantes reconnues d'intérêt régional :
+a.
+b.
+c.
+d.
+
+les lignes de trafic urbain en site propre ;
+les lignes ou tronçons de lignes touristiques de navigation sur le lac Léman et sur les lacs de Neuchâtel et de
+Morat ;
+les sections touristiques de lignes de chemins de fer de montagne en prolongement de sections de trafic
+régional ;
+les lignes ou tronçons de lignes internationales.
+
 Art. 8
-
-Collaboration entre autorités en matière de contribution financière
-
+Collaboration entre autorités en matière de subvention
 1
-Lorsque la Confédération exige une contribution financière du canton, les modalités de celle-ci sont fixées en collaboration avec la Confédération et tiennent
-compte de ses réglementations.
+Lorsque la Confédération exige une subvention du canton, les modalités de celle-ci sont fixées en collaboration avec la
+Confédération et tiennent compte de ses réglementations.
 2
 
-La contribution financière est accordée aux entreprises intercantonales desservant
-le territoire vaudois à la condition que les cantons concernés participent proportionnellement à leur intérêt.
+La subvention est accordée aux entreprises intercantonales desservant le territoire vaudois à la condition que les cantons
+concernés participent proportionnellement à leur intérêt.
 Art. 9
-
-Formes de la contribution financière et montants
-
+Formes de la subvention et montants
 1
+La subvention de l'Etat et des communes peut être accordée sous les formes suivantes :
+a.
 
-La contribution financière de l'Etat et des communes peut être accordée sous forme de garanties d'emprunt, de prêts avec ou sans garantie hypothécaire, de subventions conditionnellement remboursables, de participations au capital contre remise
-d'actions ou de parts sociales, ainsi que d'apports à fonds perdus.
-
-2
-
-La forme et le montant de la contribution financière tiennent compte de la rentabilité de la mesure prévue, de la situation financière et économique de l'entreprise,
-ainsi que de sa forme juridique et de sa structure.
-
-3
-
-Le montant de la contribution financière à répartir entre l'Etat et les communes
-est déterminé après déduction des participations de la Confédération, de cantons
-ou de régions voisins, ainsi que d'autres instances publiques.
-
-4
-
-La contribution financière, ainsi que les conditions spéciales auxquelles elle est
-subordonnée, peut faire l'objet d'une convention.
-
-5
-
-Des avances peuvent être consenties sur la contribution financière, afin d'assurer
-les engagements courants des entreprises. Elles sont effectuées par l'Etat et par les
-communes en proportion de la contribution financière qui leur incombe selon la
-loi.
-
-Transports en commun
-
-Art. 10
+pour une subvention à l'investissement, sous la forme de garanties d'emprunt, de prêts avec ou sans garantie
+hypothécaire, de prêts conditionnellement remboursables ainsi que d'apports à fonds perdus ;
 
 740.21
-
-Conditions générales de la contribution financière
-
-1
-
-Les entreprises bénéficiant d'une contribution financière doivent prendre toutes
-les dispositions nécessaires pour assurer la gestion la plus économique des prestations effectuées.
-2
-
-Elles doivent adapter leurs installations au niveau technique en vigueur, selon les
-prescriptions fédérales et cantonales.
-3
-
-Elles doivent mettre à disposition de l'Etat, lorsque celui-ci les en requiert, leurs
-livres comptables et doivent lui fournir tous renseignements sur leur situation financière et l'état technique de leurs installations.
-Art. 11
-
-Conditions particulières de la contribution financière
-
-1
-
-Les entreprises bénéficiant d'une contribution financière peuvent être astreintes
-par le Conseil d'Etat à collaborer entre elles, à s'associer pour certains objectifs, notamment dans le domaine de la tarification, de l'équipement ou de l'exploitation,
-en particulier pour la participation à des communautés tarifaires, pour l'acquisition
-de matériel standardisé, pour l'utilisation d'ateliers, de bâtiments, de matériel ou
-pour d'autres buts analogues.
-
-2
-
-La contribution financière peut être subordonnée à une fusion avec d'autres entreprises ou à un changement de mode de transport.
-
-3
-
-Les entreprises bénéficiant d'une contribution financière ne peuvent, sans l'autorisation du Conseil d'Etat, souscrire des emprunts hypothécaires, des emprunts par
-obligations ou d'autres emprunts pour financer des installations ou des véhicules
-destinés aux services de transport public. Les installations ou les véhicules, acquis
-grâce à la contribution financière des pouvoirs publics, ne peuvent être engagés
-pour garantir le financement d'autres activités des entreprises.
-Art. 12
-
-Représentation dans les organes de l'administration et du contrôle
-
-1
-
-Le Conseil d'Etat peut demander aux entreprises bénéficiant d'une contribution financière que des délégués de l'Etat ou des communes siègent dans leurs organes
-d'administration ou de contrôle.
-2
-
-La participation de l'Etat ou des communes s'exerce selon l'article 762 du Code
-des obligations A pour les entreprises qui ont la forme de la société anonyme et selon l'article 926 du Code des obligations pour celles qui ont la forme de la société
-coopérative.
-
-3
-
-La participation de l'Etat dans les organes d'administration ou de contrôle des entreprises communales ou intercommunales est réglée par voie de convention.
-
-740.21
-Art. 13
+b.
 
 L. transports publics
 
-Compétences financières 1
-
-1
-Le Grand Conseil fixe par décret la contribution financière d'investissement égale
-ou supérieure à Fr. 1'000'000.--, allouée par l'Etat et les communes en application
-de l'article 6, alinéa 2, chiffre 1.
-2
-
-Le département fixe la contribution financière allouée par l'Etat et les communes
-en application de l'article 6, alinéa 2, lettres f) et g).
-3
-
-Le département fixe la contribution financière d'exploitation allouée par l'Etat et
-les communes en application de l'article 6, alinéa 2, chiffre 2.
-
-Chapitre III
-Art. 14
-
-Lignes de trafic régional
-
-Participation de l'Etat : investissement 1
-
-1
-
-L'Etat met à disposition ou garantit la contribution financière d'investissement
-prévue à l'article 6, alinéa 2, chiffre 1 pour les lignes de trafic régional.
+pour une subvention à l'exploitation, sous la forme d'apports à fonds perdus.
 
 2
 
-Lorsque l'Etat accorde une contribution d'investissement à un taux d'intérêt réduit
-ou sans intérêt, les communes participent à la prise en charge de cette remise d'intérêt à raison de 30%. Le taux moyen d'intérêt de la dette de l'Etat est appliqué dans
-le calcul. La répartition du montant à charge des communes est effectuée selon l'article 15.
-
+La forme et le montant de la subvention tiennent compte de la rentabilité de la mesure prévue, de la situation financière et
+économique de l'entreprise, ainsi que de sa forme juridique et de sa structure.
 3
 
-Lorsque l'Etat accorde une contribution d'investissement à fonds perdus, les communes y participent à raison de 30%. La répartition du montant à charge des communes est effectuée selon l'article 15.
-
+Le montant de la subvention à répartir entre l'Etat et les communes est déterminé après déduction des participations de la
+Confédération, de cantons ou de régions voisins, ainsi que d'autres instances publiques.
 4
 
 ...
 
-Art. 15
+5
 
-Participation de l'Etat et des communes : exploitation 1
-
+Des avances peuvent être consenties sur la subvention, afin d'assurer les engagements courants des entreprises. Elles sont
+effectuées par l'Etat et par les communes en proportion de la subvention qui leur incombe selon la loi.
+Art. 10
+Conditions générales de la subvention
 1
-
-Les communes participent à raison de 30% à la contribution financière d'exploitation prévue à l'article 6, alinéa 2, chiffre 2 pour les lignes de trafic régional.
-
+Les entreprises bénéficiant d'une subvention doivent prendre toutes les dispositions nécessaires pour assurer la gestion la
+plus économique des prestations effectuées.
 2
 
-La répartition du montant à charge des communes est effectuée par région de
-transport public.
+Elles doivent adapter leurs installations au niveau technique en vigueur, selon les prescriptions fédérales et cantonales.
 
 3
 
-La région de transport public correspond à un bassin de transport public régional
-du canton. Elle a pour centre une ville principale du canton, située à un noeud de
-communication, en règle générale desservie par le réseau national et dotée d'un réseau de transport urbain.
+...
+
+Art. 11
+Conditions particulières de la subvention
+1
+Les entreprises bénéficiant d'une subvention peuvent être astreintes par l'autorité d'octroi à collaborer entre elles, à
+s'associer pour certains objectifs, notamment dans le domaine de la tarification, de l'équipement ou de l'exploitation, en
+particulier pour la participation à des communautés tarifaires, pour l'acquisition de matériel standardisé, pour l'utilisation
+d'ateliers, de bâtiments, de matériel ou pour d'autres buts analogues.
+2
+
+La subvention peut être subordonnée à une fusion avec d'autres entreprises ou à un changement de mode de transport.
+
+3
+
+Les entreprises bénéficiant d'une subvention ne peuvent pas, sans l'accord de l'autorité d'octroi, souscrire des emprunts
+hypothécaires, des emprunts par obligations ou d'autres emprunts pour financer des installations ou des véhicules destinés
+aux services de transport public. Les installations ou les véhicules, acquis grâce à la subvention des pouvoirs publics, ne
+peuvent être engagés pour garantir le financement d'autres activités des entreprises.
+Art. 12
+
+…
+
+Art. 13 1
+
+…
+
+Chapitre III
+
+Lignes de trafic régional
+
+Art. 14
+Participation de l'Etat : investissement
+1
+L'Etat met à disposition ou garantit la subvention d'investissement prévue à l'article 6, alinéa 2, chiffre 1 pour les lignes de
+trafic régional.
+2
+
+Lorsque l'Etat accorde une subvention à un taux d'intérêt réduit ou sans intérêt, les communes participent à la prise en
+charge de cette remise d'intérêt à raison de 30%. Le taux moyen d'intérêt de la dette de l'Etat est appliqué dans le calcul. La
+répartition du montant à charge des communes est effectuée selon l'article 15.
+3
+
+Lorsque l'Etat accorde une subvention à fonds perdus, les communes y participent à raison de 30%. La répartition du
+montant à charge des communes est effectuée selon l'article 15.
+Art. 15
+Participation de l'Etat et des communes : exploitation 1
+1
+Les communes participent à raison de 30% à la subvention d'exploitation prévue à l'article 6, alinéa 2, chiffre 2 pour les
+lignes de trafic régional.
+2
+
+La répartition du montant à charge des communes est effectuée par région de transport public.
+
+3
+
+La région de transport public correspond à un bassin de transport public régional du canton. Elle a pour centre une ville
+principale du canton, située à un noeud de communication, en règle générale desservie par le réseau national et dotée d'un
+réseau de transport urbain.
 4
-La répartition entre communes du montant à charge d'une région de transport public est effectuée en tenant compte de la population de chaque commune et du
-coefficient de la desserte.
+
+La répartition entre communes du montant à charge d'une région de transport public est effectuée en tenant compte de la
+population de chaque commune et du coefficient de la desserte.
+5
+
+Le coefficient de desserte des communes est fixé dans le règlement d'application de la loi. Il tient compte de la meilleure
+fréquence de desserte et du meilleur moyen de transport de la commune.
 
 740.21
 
 Transports en commun
-5
 
-Le coefficient de desserte des communes est fixé dans le règlement d'application
-de la loi. Il tient compte de la meilleure fréquence de desserte et du meilleur moyen
-de transport de la commune.
 Art. 16
-
 Procédure de répartition
-
 1
-
-Le département établit le tableau de répartition de la contribution financière incombant à l'Etat et aux communes, suivant les dispositions des articles 14 et 15.
-
+Le service établit et notifie aux communes concernées le tableau de répartition de la subvention incombant à l'Etat et aux
+communes, suivant les dispositions des articles 14 et 15.
 2
-Il le communique aux communes concernées en leur fixant un délai de trente
-jours pour formuler leurs observations éventuelles.
+
+Le tableau peut faire l'objet d'une réclamation.
+
 3
 
-A l'expiration de ce délai, le département arrête le tableau de répartition.
+…
 
 4
 
-Les montants résultant du tableau de répartition sont exigibles nonobstant recours. Cette règle est applicable aux avances prévues par l'article 9, alinéa 4.
+…
+
 Art. 16a
-
 Modalités du versement des contributions 1
-
 1
-
-L'Etat effectue le versement des montants dus par le canton et les communes aux
-entreprises.
-
+L'Etat effectue le versement des montants dus par le canton et les communes aux entreprises.
 2
-Le département fixe les délais de remboursement des avances effectuées par l'Etat
-de Vaud sur la quote-part des communes.
+
+Le département fixe les délais de remboursement des avances effectuées par l'Etat de Vaud sur la quote-part des
+communes.
 
 Chapitre IV
-Art. 17
 
 Lignes de trafic urbain
 
-Participation de l'Etat et des communes: investissement 1
-
+Art. 17
+Participation de l'Etat et des communes : investissement 1
 1
-
-L'Etat participe aux lignes de trafic urbain à raison de 50 % de la contribution financière d'investissement prévue à l'article 6, alinéa 2, chiffre 1.
+L'Etat participe aux lignes de trafic urbain à raison de 50% de la subvention d'investissement prévue à l'article 6, alinéa 2,
+chiffre 1.
 2
 
-...
+…
 
 3
 
-Le solde de la contribution financière est à charge des communes desservies.
+Le solde de la subvention est à charge des communes desservies.
 
 4
 
-La contribution financière de l'Etat est versée après que les communes se sont engagées à couvrir la contribution à leur charge.
+La subvention de l'Etat est versée après que les communes se sont engagées à couvrir la subvention à leur charge.
+
 Art. 18
-
 Participation de l'Etat et des communes : exploitation 1
-
 1
-
-La contribution financière d'exploitation que l'Etat alloue aux lignes de trafic urbain, selon l'article 6, alinéa 2, chiffre 2, est limitée à 50 % au plus; mais elle ne
-peut dépasser au maximum la somme des montants suivants :
+La subvention d'exploitation que l'Etat alloue aux lignes de trafic urbain, selon l'article 6, alinéa 2, chiffre 2, est limitée
+à 50% au plus ; mais elle ne peut dépasser au maximum la somme des montants suivants :
 1.
 2.
 3.
 
-le 50 % des intérêts des emprunts, garantis par l'Etat et les communes et
-souscrits selon l'article 17, alinéa 1;
-...
-le 50 % des amortissements comptables des installations et équipements
-calculés selon les dispositions de la législation fédérale;
-
-740.21
-
-L. transports publics
-
-4.
-
-...
-
-5.
-
-le 12,5 % des autres charges d'exploitation, y compris les intérêts sur les
-engagements courants.
+le 50% des intérêts des emprunts, garantis par l'Etat et les communes et souscrits selon l'article 17, alinéa 1 ;
+le 50% des amortissements comptables des installations et équipements calculés selon les dispositions de la
+législation fédérale ;
+le 12,5% des autres charges d'exploitation, y compris les intérêts sur les engagements courants.
 
 2
 
-Lorsque la contribution financière d'investissement, selon l'article 6, alinéa 2,
-chiffre 1, de l'Etat d'une part et des communes d'autre part prend une forme différente, un décompte particulier est tenu.
-
+Lorsque la subvention d'investissement, selon l'article 6, alinéa 2, chiffre 1, de l'Etat d'une part et des communes d'autre
+part prend une forme différente, un décompte particulier est tenu.
 3
 
 L'article 17, alinéas 3 à 4, est applicable au surplus.
 
 Art. 19
-
 Répartition entre communes: règle générale
-
 1
-
-Lorsqu'un réseau de lignes ou une ligne dessert le territoire de plus d'une commune, celles-ci s'entendent sur la répartition du montant à charge de chacune d'elles
-selon les articles 17 et 18, par voie de convention intercommunale.
-
+Lorsqu'un réseau de lignes ou une ligne dessert le territoire de plus d'une commune, celles-ci s'entendent sur la répartition
+du montant à charge de chacune d'elles selon les articles 17 et 18, par voie de convention intercommunale.
 2
 
-La convention et ses avenants sont soumis à l'approbation du Conseil d'Etat sur
-préavis du département.
+La convention et ses avenants sont soumis à l'approbation du Conseil d'Etat sur préavis du département.
+
 Art. 20
-
-Répartition entre communes: défaut d'entente 1
-
+Répartition entre communes : défaut d'entente 1
 1
-A défaut d'entente, le département fixe la répartition entre communes desservies
-en tenant compte pour un tiers de la population des communes, pour deux tiers des
-prestations annuelles en kilomètres parcourus.
+A défaut d'entente, le service fixe la répartition entre communes desservies en tenant compte pour un tiers de la
+population des communes, pour deux tiers des prestations annuelles en kilomètres parcourus.
 2
 
-En cas de modification importante du réseau de lignes, le département fixe une
-nouvelle répartition entre communes selon les critères de l'alinéa 1.
+En cas de modification importante du réseau de lignes, le service fixe une nouvelle répartition entre communes selon les
+critères de l'alinéa 1.
 Art. 21
-
 Procédure de répartition
-
 1
-
-Le département établit le tableau de répartition de la contribution financière incombant à l'Etat et aux communes, suivant les dispositions des articles 17 à 20.
-
+Le service établit et notifie aux communes concernées le tableau de répartition de la subvention incombant à l'Etat et aux
+communes, suivant les dispositions des articles 17 à 20.
 2
 
-L'article 16, alinéas 2 à 4, est applicable au surplus.
-
-Chapitre V
-Art. 22
-1
-
-Communauté tarifaire
-Communauté tarifaire 1
-
-Le but d'une communauté tarifaire est d'offrir au voyageur un titre de transport
-unique pour effectuer un déplacement en prenant plusieurs parcours possibles pour
-un même déplacement. La réalisation peut être effectuée partiellement. Les zones
-délimitées par les bassins de transports peuvent servir de référence pour sa mise en
-oeuvre.
+Le tableau peut faire l'objet d'une réclamation.
 
 740.21
-
-Transports en commun
-
-Art. 23 1
-
-...
-
-Art. 24 1
-
-...
-
-Art. 25 1
-
-...
-
-Art. 26 1
-
-...
-
-Art. 27 1
-
-...
-
-Art. 28 1
-
-...
-
-Art. 29 1
-
-...
-
-Chapitre VI
-Art. 30
-
-Droit d'expropriation
-
-Champ d'application
-
-1
-
-Les terrains ou droits nécessaires aux installations des entreprises de transport public par automobiles et de navigation, à leur circulation ou stationnement, ainsi
-qu'à l'accès des voyageurs aux gares ou à l'aménagement de places de parc près des
-gares réservées aux usagers des transports publics, reconnus d'intérêt public, peuvent être acquis par voie d'expropriation.
-2
-
-La loi cantonale sur l'expropriation A est applicable.
-
-Chapitre VII
-Art. 31
-
-Sanctions et voies de recours
-
-Restitution de la contribution financière
-
-1
-
-L'Etat et les communes peuvent exiger le remboursement de leur contribution financière:
-a.
-
-si les conditions auxquelles la contribution financière était subordonnée
-n'ont pas été remplies ou l'ont été insuffisamment, notamment si le montant n'a pas été utilisé conformément à la destination prévue, sans l'autorisation du Conseil d'Etat;
-b.
-si les installations ou les véhicules, dont l'acquisition a été financée au
-moyen de la contribution financière, ont été aliénés ou si, d'une autre façon, le droit d'en disposer librement a été cédé à des tiers; toute mesure
-de ce genre doit être approuvée préalablement par le Conseil d'Etat;
-c.
-si le bénéficiaire de la contribution entre en liquidation, s'il est mis en liquidation forcée ou si sa concession est annulée;
-d.
-si le bénéficiaire de la contribution a induit en erreur les autorités, par des
-informations inexactes ou par la dissimulation de faits.
-2
-Le Conseil d'Etat décide du montant à restituer.
-
-740.21
-Art. 32
 
 L. transports publics
 
-Recours
+Chapitre Vbis
 
+Subventions en faveur de la mobilité douce
+
+Art. 29a
+Aménagement d'infrastructures
 1
-
-Toute décision prise par le département en vertu de la loi ou de ses règlements
-cantonaux d'application est susceptible de recours au Conseil d'Etat A dans les dix
-jours dès sa notification.
-
-Chapitre VIII
-Art. 33
-1
-
-Dispositions transitoires et finales
-
-Abrogation du droit antérieur
-
-Les dispositions suivantes sont abrogées:
-a.
-
-la loi du 27 novembre 1900 concernant la participation financière de
-l'Etat en matière de chemins de fer;
-
-b.
-
-la loi du 5 septembre 1962 concernant l'aide financière de l'Etat et des
-communes à la Société des transports publics de la région lausannoise;
-
-c.
-
-le décret du 16 mai 1967 fixant la participation de l'Etat et des communes
-à l'aide aux entreprises de chemins de fer, de navigation et de transports
-automobiles obérées;
-
-d.
-
-l'article 3, alinéas 2 à 6, du décret du 9 mai 1988 concernant la construction du nouvel atelier des Transports publics Vevey-Montreux-ChillonVilleneuve (VMCV).
-
-Art. 34
-
-Dispositions particulières concernant l'entrée en vigueur de la
-modification de la loi 1
-
-1
-
-Les dispositions de l'article 14 concernant le financement des investissements des
-lignes de trafic régional entrent en vigueur le 1er janvier 2001.
-
+L'Etat peut accorder une subvention aux communes à raison de 15% pour participer au financement de mesures
+d'aménagements d'infrastructures en faveur des deux-roues non motorisés sur les routes communales ou sur routes
+cantonales en traversée de localité, sous réserve que le coût déterminant d'une mesure ou d'un groupe de mesures présentant
+une cohérence d'ensemble soit égal ou supérieur à 250'000 francs.
 2
 
-Les dispositions de l'article 15 concernant le financement de l'exploitation des lignes de trafic régional entrent en vigueur le 1er janvier 2001. Dans la mesure où
-les contributions des communes sont encaissées avec un décalage d'une année, les
-participations concernant les prestations effectuées durant l'exercice 2001 sont facturées en 2002.
+La subvention est portée à 20% pour les ouvrages de franchissement sous réserve que le coût déterminant de la mesure ou
+d'un groupe de mesures présentant une cohérence d'ensemble soit égal ou supérieur à 250'000 francs.
 3
-Les dispositions applicables aux contributions d'exploitation allouées pour les lignes de trafic urbain en site propre entrent en vigueur le 1er janvier 2002.
-4
 
-Les dispositions des articles 18 et 20 concernant les lignes de trafic urbain entrent
-en vigueur le 1er janvier 2002.
-Art. 35
+La subvention à une mesure est conditionnée à l'octroi d'une subvention de la Confédération dans le cadre des projets
+d'agglomération en application de la loi fédérale sur le fonds d'infrastructure.
+Art. 29b
+Mesures de promotion
+1
+L'Etat peut accorder une subvention pour des mesures de promotion de la mobilité douce d'intérêt cantonal, notamment
+pour la signalisation des itinéraires de mobilité douce, pour des mesures de sensibilisation du public et d'incitation à
+l'utilisation de la mobilité douce ainsi que pour des actions de sensibilisation et de conseil aux responsables de
+l'aménagement de l'espace public.
+Art. 29c
+1
+
+Les articles 6a, 8 et 9 sont applicables par analogie.
+
+Chapitre V
+
+Communauté tarifaire
+
+Art. 22
+Communauté tarifaire 1
+1
+Le but d'une communauté tarifaire est d'offrir au voyageur un titre de transport unique pour effectuer un déplacement en
+prenant plusieurs parcours possibles pour un même déplacement. La réalisation peut être effectuée partiellement. Les zones
+délimitées par les bassins de transports peuvent servir de référence pour sa mise en oeuvre.
+Art. 23 1
+
+…
 
 1
 
-Dispositions transitoires concernant la prise en compte de la capacité financière des communes 1
+…
 
-Durant une période transitoire de 3 ans au maximum, pour les prestations effectuées durant les années 2001, 2002 et 2003, la répartition entre les communes de
-leur part aux contributions d'exploitation des lignes de trafic régional selon l'article
+Art. 25 1
 
-Transports en commun
+…
+
+Art. 26 1
+
+…
+
+Art. 27
+
+1
+
+…
+
+Art. 28
+
+1
+
+…
+
+Art. 29 1
+
+…
+
+Art. 24
+
+Chapitre VI
+
+Droit d'expropriation
+
+Art. 30
+Terrains et droits nécessaires
+1
+Les terrains ou droits nécessaires aux installations des entreprises de transport public par automobiles et de navigation, à
+leur circulation ou stationnement, à l'accès des voyageurs aux gares, à la construction de places de parc près des gares
+réservées aux usagers des transports publics ainsi qu'aux aménagements en faveur de la mobilité douce, reconnus d'intérêt
+public, peuvent être acquis par voie d'expropriation.
+2
+
+La loi cantonale sur l'expropriation est applicable.
+
+Art. 30a
+Pose de dispositifs de support pour les lignes de contact des transports publics
+1
+Le propriétaire d'un fonds riverain d'une route est tenu de tolérer la pose sur sa propriété de dispositifs de support, tels que
+mâts ou ancrages sur les façades de l'immeuble, pour les lignes de contact des transports publics (trolleybus, tramway,
+chemin de fer).
+2
+
+La loi cantonale sur l'expropriation est applicable.
 
 740.21
 
-15, alinéa 4, est effectuée en tenant également compte de la classification des communes au sens de l'article 140a de la loi sur les communes.
+Transports en commun
+
+Chapitre VII
+
+Sanctions et voies de recours
+
+Art. 31
+Restitution de la subvention
+1
+L'autorité d'octroi peut exiger le remboursement de sa subvention :
+a.
+
+b.
+
+c.
+d.
+1bis
 2
 
-L'amplitude de la péréquation selon la classification des communes est réduite de
-moitié.
+si les conditions auxquelles la subvention était subordonnée n'ont pas été remplies ou l'ont été insuffisamment,
+notamment si le montant n'a pas été utilisé conformément à la destination prévue, sans l'autorisation de
+l'autorité d'octroi ;
+si les installations ou les véhicules, dont l'acquisition a été financée au moyen de la subvention, ont été aliénés
+ou si, d'une autre façon, le droit d'en disposer librement a été cédé à des tiers ; toute mesure de ce genre doit
+être approuvée préalablement par l'autorité d'octroi ;
+si le bénéficiaire de la subvention entre en liquidation, s'il est mis en liquidation forcée ou si sa concession est
+annulée ;
+si le bénéficiaire de la subvention a induit en erreur l'autorité d’octroi, par des informations inexactes ou par la
+dissimulation de faits.
+
+Les communes disposent de la même faculté pour la subvention qu'elles accordent directement.
+
+L'autorité d'octroi décide du montant à restituer.
+
+Art. 32
+Recours
+1
+Les décisions prises par l'autorité d'octroi en application de la présente loi peuvent faire l'objet d'un recours au Conseil
+d'Etat dans un délai de dix jours dès leur notification.
+2
+
+Font exception les décisions sur réclamation prises en application des articles 16 et 21 qui peuvent faire l'objet d'un
+recours conformément à la loi sur la procédure administrative.
+3
+
+Le recours de droit administratif n'a pas d'effet suspensif sur les avances prévues par l'article 9, alinéa 5.
+
+Chapitre VIII
+
+Dispositions transitoires et finales
+
+Art. 33
+Abrogation du droit antérieur
+1
+Les dispositions suivantes sont abrogées:
+a. la loi du 27 novembre 1900 concernant la participation financière de l'Etat en matière de chemins de fer;
+b. la loi du 5 septembre 1962 concernant l'aide financière de l'Etat et des communes à la Société des transports
+publics de la région lausannoise;
+c. le décret du 16 mai 1967 fixant la participation de l'Etat et des communes à l'aide aux entreprises de chemins de
+fer, de navigation et de transports automobiles obérées;
+d. l'article 3, alinéas 2 à 6, du décret du 9 mai 1988 concernant la construction du nouvel atelier des Transports
+publics Vevey-Montreux-Chillon-Villeneuve (VMCV).
+Art. 34
+Dispositions particulières concernant l'entrée en vigueur de la modification de la loi 1
+1
+Les dispositions de l'article 14 concernant le financement des investissements des lignes de trafic régional entrent en
+vigueur le 1er janvier 2001.
+2
+
+Les dispositions de l'article 15 concernant le financement de l'exploitation des lignes de trafic régional entrent en vigueur
+le 1er janvier 2001. Dans la mesure où les contributions des communes sont encaissées avec un décalage d'une année, les
+participations concernant les prestations effectuées durant l'exercice 2001 sont facturées en 2002.
+3
+
+Les dispositions applicables aux contributions d'exploitation allouées pour les lignes de trafic urbain en site propre entrent
+en vigueur le 1er janvier 2002.
+4
+
+Les dispositions des articles 18 et 20 concernant les lignes de trafic urbain entrent en vigueur le 1er janvier 2002.
+
+Art. 35
+Dispositions transitoires concernant la prise en compte de la capacité financière des communes 1
+1
+Durant une période transitoire de 3 ans au maximum, pour les prestations effectuées durant les années 2001, 2002 et 2003,
+la répartition entre les communes de leur part aux contributions d'exploitation des lignes de trafic régional selon l'article 15,
+alinéa 4, est effectuée en tenant également compte de la classification des communes au sens de l'article 140a de la loi sur
+les communes.
+2
+
+L'amplitude de la péréquation selon la classification des communes est réduite de moitié.
+
+740.21
+
+L. transports publics
+
 Art. 36 1
 
-...
+…
 
-Art. 37 1
-
-...
-
-Art. 38 1
-
-...
-
-Art. 39
-
-Exécution
+Art. 37
 
 1
 
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte
-conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par
-voie d'arrêté, la date d'entrée en vigueur.
+…
+
+Art. 38
+
+1
+
+…
+
+Art. 39
+Exécution
+1
+Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
+de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 28.03.1991
+
+en vigueur
+Etat au 01.04.2004
+
+Tableau des modifications ( LTPu )
+
+740.21
+
+Loi sur les transports publics (LTPu)
+du 11.12.1990
+
+(RA/FAO 1990 635)
+
+EMPL :
+19.11.1990 pm 315
+
+1er débat :
+19.11.1990 pm 403, 420
+
+2ème débat :
+11.12.1990 pm 1510, 1519
+
+ev le 28.03.1991
+
+(RA/FAO 1990 635)
+
+740.21-01
+
+modif. en
+
+(RA/FAO 2000 743)
+
+ev le 30.01.2001
+
+(RA/FAO 2000 743)
+
+3ème débat :
+21.11.2000 am 4290, 4291
+
+bloc le 21.11.2000
+EMPL :
+14.11.2000 pm 4110
+
+1er débat :
+14.11.2000 pm 4177, 4180
+
+2ème débat :
+21.11.2000 am 4285, 4290
+
+Art.
+3
+
+Alinéa(s)
+1,2 a-e
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+3
+
+2 f-h
+
+Abrogation
+
+historique
+
+4
+
+Modification
+
+historique
+
+5
+
+Abrogation
+
+historique
+
+6
+
+1 a,2
+
+Modification
+
+historique
+
+6
+
+2 a-g
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+7
+13
+
+1,2
+
+Modification
+
+historique
+
+14
+
+1-3
+
+Modification
+
+historique
+
+14
+
+4
+
+Abrogation
+
+historique
+
+15
+
+Modification
+
+historique
+
+16a
+
+Introduction
+
+historique
+
+17
+
+1
+
+Modification
+
+historique
+
+17
+
+2
+
+Abrogation
+
+historique
+
+17
+
+2,3
+
+Introduction
+
+historique
+
+18
+
+1-3
+
+Modification
+
+historique
+
+18
+
+1 ch.2,ch.4
+
+Abrogation
+
+historique
+
+20
+
+Modification
+
+historique
+
+22
+
+Modification
+
+historique
+
+23
+
+Abrogation
+
+historique
+
+24
+
+Abrogation
+
+historique
+
+25
+
+Abrogation
+
+historique
+
+26
+
+Abrogation
+
+historique
+
+27
+
+Abrogation
+
+historique
+
+28
+
+Abrogation
+
+historique
+
+29
+
+Abrogation
+
+historique
+
+34
+
+Modification
+
+historique
+
+35
+
+Modification
+
+historique
+
+36
+
+Abrogation
+
+historique
+
+37
+
+Abrogation
+
+historique
+
+38
+
+Abrogation
+
+historique
+
+740.21-02
+
+caduc le 13.12.2005
+
+(RA/FAO 23.12.2005)
+
+(RA/FAO abrogée (FAO 08.12.2006))
+(RA/FAO 01.01.2007 (FAO 30.01.2007))
+
+Il s'agit d'une modiﬁcation adoptée sous la forme d'un décret, dont la validité est limitée à deux ans. Cette modiﬁcation a fait l'objet d'une demande de
+référendum (FAO 27.12.2005), qui a abouti (FAO 21.03.2006).En outre une motion a été déposée demandant l'abrogation de ce décret
+(BGC 21.03.2006). Ce décret a été abrogé par celui du 21 novembre 2006 (FAO 08.12.2006), entré en vigueur le 1er janvier 2007 (FAO 30.01.2007)
+Art.
+14
+
+Alinéa(s)
+2, 3
+
+15
+
+1
+
+740.21-03
+
+En vigueur le
+
+modif. en
+bloc le 27.08.2013
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+(RA/FAO 10.09.2013)
+
+ev le 01.12.2013
+
+(RA/FAO 26.11.2013)
+
+Actes liés
+Art.
+C2
+
+Alinéa(s)
+
+C5bis
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
+1
+
+1-3
+
+Modification
+
+historique
+
+1
+
+1bis,2bis,4
+
+Introduction
+
+historique
+
+2
+
+1-3
+
+Modification
+
+historique
+
+3
+
+2a
+
+Modification
+
+historique
+
+3
+
+2 c,e
+
+Abrogation
+
+historique
+
+4
+
+t,1 c-e
+
+Modification
+
+historique
+
+4
+
+1f
+
+Abrogation
+
+historique
+
+4a
+
+Introduction
+
+historique
+
+4b
+
+Introduction
+
+historique
+
+4c
+
+Introduction
+
+historique
+
+4d
+
+Introduction
+
+historique
+
+4e
+
+Introduction
+
+historique
+
+6
+
+Modification
+
+historique
+
+6a
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+7
+
+3
+
+8
+9
+
+1-3,5
+
+Modification
+
+historique
+
+9
+
+4
+
+Abrogation
+
+historique
+
+10
+
+1
+
+Modification
+
+historique
+
+10
+
+3
+
+Abrogation
+
+historique
+
+11
+
+1-3
+
+Modification
+
+historique
+
+12
+
+Abrogation
+
+historique
+
+13
+
+Abrogation
+
+historique
+
+14
+
+1-3
+
+Modification
+
+historique
+
+15
+
+1
+
+Modification
+
+historique
+
+16
+
+1-2
+
+Modification
+
+historique
+
+16
+
+3-4
+
+Abrogation
+
+historique
+
+16a
+
+t
+
+Modification
+
+historique
+
+17
+
+1,3-4
+
+Modification
+
+historique
+
+18
+
+1,2
+
+Modification
+
+historique
+
+20
+
+1-2
+
+Modification
+
+historique
+
+21
+
+1-2
+
+Modification
+
+historique
+
+29a
+
+Introduction
+
+historique
+
+29b
+
+Introduction
+
+historique
+
+29c
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+30
+
+t,1
+
+30a
+31
+
+t,1,2
+
+Modification
+
+historique
+
+31
+
+1bis
+
+Introduction
+
+historique
+
+32
+
+1
+
+Modification
+
+historique
+
+32
+
+2-3
+
+Introduction
+
+historique
+
+Tableau des commentaires (LTPu)
+
+740.21
+
+en vigueur
+
+lien vers acte en vigueur
+
+Loi sur les transports publics (LTPu)
+du 11.12.1990
+
+Préambule
+Comm. A : Les principales lois fédérales concernant les transports publics sont les suivantes: Loi fédérale
+du 20.12.1957 sur les chemins de fer (RS 742.101), Loi du 20.03.1998 sur les Chemins de fer
+fédéraux (RS 742.31), Loi fédérale du 04.10.1985 sur les transports publics (RS 742.40), Loi
+fédérale du 29.03.1950 sur les entreprises de trolleybus (RS 744.21), Loi fédérale du
+30.04.1997 sur la poste (RS 783.0), loi fédérale du 03.10.1975 sur la navigation intérieure (RS
+747.201)
+
+Art. 2
+
+lien vers article
+
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. B : Loi du 20.05.1985 sur le développement régional (RSV 900.03)
+Comm. C : Actuellement loi fédérale du 06.10.2006 sur la politique régionale (RS 901.0)
+
+Art. 4
+
+lien vers article
+
+Comm. A : Actuellement ordonnance du 04.11.2009 sur le transport des voyageurs (RS 745.11)
+
+Art. 12
+
+lien vers article
+
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
