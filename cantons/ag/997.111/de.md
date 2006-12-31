@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "997.111"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/2825/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/912"
 format: "pdf"
 ---
@@ -130,8 +130,11 @@ Monaten ein Schiff immatrikuliert.
 4
 Wird ein Schiff ausser Verkehr gesetzt und nicht innert einem Jahr wieder immatrikuliert oder durch ein anderes ersetzt, so verfällt die Zulassungsbewilligung. 1)
 5
-Die Zulassungsbewilligung ist bei einem Halterwechsel nicht übertragbar. Davon ausgenommen ist der Halterwechsel auf Ehegatten und innerhalb der Verwandtschaft in gerader Linie sowie beim Bootsgewerbe mit
-Geschäftsübergabe. 2)
+Die Zulassungsbewilligung lautet auf die im Schiffsausweis
+eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist
+die Übertragung auf den Ehegatten, den eingetragenen Partner, eine
+einzelne Person innerhalb der Verwandtschaft in gerader Linie oder beim
+Bootsgewerbe mit Geschäftsübergabe. 2)
 6
 Wird ein Halterwechsel gemäss Art. 97 Abs. 3 der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978 3) nicht gemeldet und dadurch die Zulassungsbewilligung
 missbräuchlich verwendet, so ist diese zu entziehen.
@@ -158,9 +161,9 @@ erteilt. Diese Segelschiffe sind vom Veranstalter mit den vom Strassenverkehrsam
 1) Fassung gemäss Verordnung vom 16. Oktober 1989, in Kraft seit 1. Dezember
 
 1989 (AGS Bd. 13 S. 101).
-2) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
+2) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
 
-(AGS 1996 S. 64).
+2007 (AGS 2006 S. 312).
 3) SR 747.201.1
 4) Fassung gemäss Verordnung vom 12. März 1984, in Kraft seit 1. April 1984
 
@@ -195,9 +198,8 @@ Das Strassenverkehrsamt kann beim Vorliegen triftiger Gründe für die
 Berufsfischer Ausnahmen von den gesetzlichen Höchstmassen bewilligen.
 § 6
 1
-Bau und Betrieb einer Fähre bedürfen der Bewilligung der Abteilung
-Wasserbau und Wasserwirtschaft des Departements Bau, Verkehr und
-Umwelt. 1)
+Bau und Betrieb einer Fähre bedürfen der Bewilligung des Departements
+Bau, Verkehr und Umwelt. 1)
 2
 Die Ufergemeinden sind vor dem Entscheid anzuhören.
 § 7
@@ -222,11 +224,9 @@ Mit der Bewilligung können Bedingungen und Auflagen, insbesondere
 betreffend Bau und Ausrüstung, Haftpflichtversicherung, Rettungsmaterial und Stationieren, verbunden werden.
 1
 
-1) Fassung
+1) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
 
-gemäss Ziff. 127 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 465).
+2007 (AGS 2006 S. 312).
 2) SR 747.201.1
 
 4
@@ -809,21 +809,15 @@ b) Polizeikommando
 
 c) Departement
 Bau, Verkehr und
-Umwelt, Abt.
-Landschaft und
-Gewässer
+Umwelt
 
-§ 41
+§ 41 2)
 Dem Strassenverkehrsamt obliegen:
 a) die Zulassung von Schiffsführern und Schiffen zum Verkehr sowie
-der Entzug von Schiffsführer- und Schiffsausweisen;
-b) die Erteilung von Bewilligungen für nautische Veranstaltungen und
-der übrigen Bewilligungen;
-c) der Erlass von Verkehrsbeschränkungen;
-d) die Signalisation;
-e) der Bezug von Steuern und Gebühren;
-f) die Ermässigung der Steuern;
-g) die Koordination des Rettungsdienstes auf dem Hallwilersee mit den
+der Entzug von Schiffsführer- und Schiffsausweisen,
+b) der Bezug von Steuern und Gebühren,
+c) die Ermässigung der Steuern,
+d) die Koordination des Rettungsdienstes auf dem Hallwilersee mit den
 Ufergemeinden und den am Rettungsdienst beteiligten privaten
 Institutionen.
 § 42
@@ -832,19 +826,23 @@ Dem Polizeikommando obliegt die Aufsicht über den Wasserverkehr.
 Für den Hallwilersee ist ausschliesslich die Verkehrspolizei zuständig.
 1
 
-§ 43 2)
-Die Abteilung Landschaft und Gewässer des Departements Bau, Verkehr
-und Umwelt ist für die Stationierung von Schiffen und die Bewilligung
-von Standplätzen auf öffentlichen Gewässern zuständig.
-
+§ 43 3)
+Das Departement Bau, Verkehr und Umwelt ist zuständig für:
+a) die Stationierung von Schiffen und die Bewilligung von Standplätzen
+auf öffentlichen Gewässern,
+b) die Erteilung von Bewilligungen für nautische Veranstaltungen,
+c) den Erlass von Verkehrsbeschränkungen,
+d) die Signalisation mit Unterhalt der Sturmwarnleuchten,
+e) den Bezug der entsprechenden Gebühren.
 1) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
 
 (AGS 1996 S. 64).
-gemäss Ziff. 127 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 465).
+2) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
 
-2) Fassung
+2007 (AGS 2006 S. 312).
+3) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
+
+2007 (AGS 2006 S. 312).
 
 14
 
