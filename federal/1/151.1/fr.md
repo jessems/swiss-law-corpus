@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498"
 title: "Loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes (Loi sur l'égalité, LEg)"
 short: "LEg"
 lang: "fr"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20050301-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’égalité entre femmes et hommes
 151.1
 
 (Loi sur l’égalité, LEg)
-du 24 mars 1995 (Etat le 22 février 2005)
+du 24 mars 1995 (Etat le 18 avril 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 4, al. 2, 34ter, al. 1, let. a, 64 et 85, ch. 3, de la constitution1,
@@ -244,15 +244,18 @@ Procédure civile
 travail, les cantons ne peuvent exclure ni le droit des parties de se faire représenter ni
 la procédure écrite.
 2 L’art. 343 du code des obligations8 est applicable indépendamment de la valeur
-litigieuse.
+litigieuse devant les tribunaux cantonaux.9
 
 7
 8
+9
 
 4
 
 RS 220
 RS 220
+Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
+en vigueur depuis le 1er janv. 2007 (RS 173.110).
 
 Egalité entre femmes et hommes
 
@@ -265,7 +268,7 @@ Voies de droit dans les rapports de travail de droit public
 Art. 13
 1 Dans les rapports de travail de droit public, les voies de droit sont régies par les
 
-dispositions générales sur la procédure fédérale. L’art. 58 du statut des fonctionnaires du 30 juin 19279 est applicable s’agissant des recours contre les décisions
+dispositions générales sur la procédure fédérale. L’art. 58 du statut des fonctionnaires du 30 juin 192710 est applicable s’agissant des recours contre les décisions
 portant sur les rapports de service du personnel fédéral.
 2 En cas de discrimination lors de la création de rapports de travail, l’art. 5, al. 2, est
 
@@ -274,13 +277,12 @@ personnes dont la candidature n’a pas été retenue peuvent faire valoir leur 
 indemnité.
 3 Le personnel de la Confédération peut, dans le délai de recours prévu à l’art. 50 de
 
-la loi du 20 décembre 1968 sur la procédure administrative10, s’adresser à une commission de conciliation. Cette dernière conseille les parties et tente de les amener à
-un accord.11
-4 L’article. 103, let. b, de la loi fédérale d’organisation judiciaire du 16 décembre
+la loi du 20 décembre 1968 sur la procédure administrative11, s’adresser à une commission de conciliation. Cette dernière conseille les parties et tente de les amener à
+un accord.12
+4 ...13
+5 La procédure est gratuite, sauf en cas de témérité. Pour la procédure devant le
 
-194312 (Organisation judiciaire) n’est pas applicable aux décisions prises en dernière
-instance par des autorités cantonales.
-5 La procédure est gratuite, sauf en cas de témérité.
+Tribunal fédéral, les frais sont régis par la loi du 17 juin 2005 sur le Tribunal fédéral14.15
 
 Section 5
 
@@ -297,10 +299,12 @@ l’égalité entre femmes et hommes dans la vie professionnelle. Elle peut elle
 mettre sur pied de tels programmes.
 2 Les programmes peuvent porter notamment sur:
 
-9
 10
 11
 12
+13
+14
+15
 
 a.
 
@@ -312,11 +316,16 @@ b.
 une meilleure représentation des deux sexes dans les différentes activités
 professionnelles, à toutes les fonctions et à tous les niveaux;
 
-RS 172.221.10
+RS 172.221.10. Cet article est abrogé. Voir actuellement les art. 35 et 36 de la loi du
+24 mars 2000 sur le personnel de la Confédération (RS 172.220.1).
 RS 172.021
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er mars 2005
 (RO 2005 1023 1024; FF 2003 7135).
+Abrogé par le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet
+au 1er janv. 2007 (RS 173.110).
 RS 173.110
+Phrase introduite par le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
+en vigueur depuis le 1er janv. 2007 (RS 173.110).
 
 5
 
@@ -349,7 +358,8 @@ qui informent et conseillent les femmes dans la vie professionnelle;
 b.
 
 qui assistent, en matière de réinsertion professionnelle, les femmes et les
-hommes ayant interrompu leur activité lucrative pour se consacrer à des tâches familiales.
+hommes ayant interrompu leur activité lucrative pour se consacrer à des
+tâches familiales.
 
 Section 6
 
@@ -413,9 +423,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199613
+Date de l’entrée en vigueur: 1er juillet 199616
 
-13
+16
 
 ACF du 25 oct. 1995 (RO 1996 1504)
 
@@ -428,28 +438,41 @@ Droits fondamentaux
 Annexe
 
 Modification de lois fédérales
-1. Loi sur l’organisation de l’administration14
+1. Loi du 19 septembre 1978 sur l’organisation de l’administration17
 Art. 58, al. 1, let. C
 ...
 
-2. Organisation judiciaire15
+2. Organisation judiciaire, du 16 décembre 194318
 Art. 100, al. 1, phrase introductive, et al. 2
 ...
 
-3. Code des obligations16
+3. Code des obligations19
 Art. 328, al. 1, deuxième phrase, et al. 2
 ...
 
-14
+17
 
-15
-16
+18
+
+19
 
 8
 
 [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
-581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er,
-1995 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486. RO 1997 2022 art. 63]
-RS 173.110. La modification mentionnée ci-dessous est inséré dans ladite loi.
+1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581
+appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1, 1995 5050 annexe
+ch. 1, 1996 546 annexe ch. 1 1486. RO 1997 2022 art. 63]
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847
+annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe
+ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3
+1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1,
+2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
+annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131
+al. 1]
 RS 220. La modification mentionnée ci-dessous est inséré dans ledit code.
