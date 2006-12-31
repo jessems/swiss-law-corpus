@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.15"
 title: "Règlement sur les émoluments et frais des services de police"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/177517/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/177518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31613"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 2
 1 Les frais engagés lors d'accidents, de sinistres ou d'interventions, nécessités par un intérêt général ou privé, sont à la charge de ceux qui ont provoqué l'intervention, des intéressés
 ou de leurs ayants droit.
 2 Le département est chargé de recouvrer, auprès des personnes désignées ci-dessus, le remboursement et le paiement des frais et émoluments.
-Art. 3 (9) Interventions de police
+Art. 3 (16) Interventions de police
 a)
 
 services spéciaux, notamment en cas de manifestation commerciale, sportive ou culturelle, noce, réception, accompagnement de véhicules
@@ -38,31 +38,35 @@ ou de transports spéciaux, surveillance et accompagnement :
 
 émolument de base
 
-50 F
+100 F
 
 2°
 
 par homme, par heure ou fraction d'heure (frais de repas éventuel en sus)
 
-75 F
+100 F
 
-3°
+3
 
-pour l'usage d'un véhicule ou d'un bateau (forfait heure)
+engagement d'un chien
+
+50 F
 
 4°
 
+pour l'usage d'un véhicule ou d'un bateau
 – automobile
 
-50 F
+1.50 F/km
 
 – motocyclette
 
-20 F
+1 F/km
 
 – bateau
+5°
 
-50 F
+70 F/heure
 
 pose de signaux temporaires (par signal et par semaine)
 
@@ -72,42 +76,27 @@ b)
 
 remorquage de bateau par la police de la navigation, par heure
 
-100 F
+120 F
 
 c)
 
 prise de sang et examen médical, analyse pour le dosage de l'alcool dans le sang, en cas de résultat positif
 
-350 F
+500 F
 
 d)
 
-transport par ambulance :
-1°
+enlèvement et restitution d'un cycle, cyclomoteur ou motocycle
 
-prise en charge
-
-75 F
-
-2°
-
-par kilomètre
-
-1,20 F
+100 F
 
 e)
 
-enlèvement et restitution d'un cycle, cyclomoteur ou motocycle
-
-75 F
-
-f)
-
 apposition, gardiature ou levée de scellés
 
-75 F
+100 F
 
-Art. 4 (9) Dispositifs d'alarme et fausses alertes
+Art. 4 (16) Dispositifs d'alarme et fausses alertes
 a)
 
 dispositifs d'alarme silencieuse raccordés aux tableaux de signalisation de la police :
@@ -115,151 +104,139 @@ dispositifs d'alarme silencieuse raccordés aux tableaux de signalisation de la 
 
 taxe unique de branchement
 
-800 F
+900 F
 
 2°
 
 taxe annuelle pour le système de transmission d'alarme « Infranet »
 
-1 200 F
+1 500 F
 
 b)
 
 dispositifs d'alarme sonore extérieure : délivrance de l'autorisation
 
-400 F
+500 F
 
 c)
 
 pour chaque intervention de la police provoquée par une fausse alerte en rapport avec une alarme sonore intérieure ou tout autre dispositif
 
-350 F
+500 F
 
-Art. 5 (9) Autorisations et attestations
+Art. 5 (16) Autorisations et attestations
 a)
-
-(13)
-
-b)
 
 établissement d'un livret de travail
 
-20 F
-
-dispense de l'obligation de tenir le livret de travail
-
 50 F
 
+– dispense de l'obligation de tenir le livret de travail
+
+80 F
+
 – renouvellement
+
+80 F
+
+b)
+
+certificat de bonne vie et mœurs ou attestation spéciale
 
 50 F
 
 c)
 
-(11)
+autorisation pour mineur
+
+20 F
 
 d)
 
-(11)
+prolongation de passeport en cas d'urgence
+
+100 F
 
 e)
 
-certificat de bonne vie et mœurs ou attestation spéciale
+attestation pour perte ou vol de papiers d'identité ou de documents officiels
 
 30 F
 
 f)
 
-autorisation pour mineur
+vignette
 
 10 F
 
 g)
 
-prolongation de passeport en cas d'urgence
-
-70 F
-
-h)
-
-attestation pour perte ou vol de papiers d'identité ou de documents officiels
-
-20 F
-
-i)
-
-vignette
-
-5F
-
-j)
-
 autorisation de vol d'hélicoptère
 
-250 F
+400 F
 
-k)
+h)
 
 macaron pour médecin, huissier, etc.
 
 100 F
 
 – renouvellement
-l)
+i)
+
+50 F
 
 autres autorisations
 
-Art. 5A (9) Vente aux enchères des armes confisquées
-
-30 F
 100 à 500 F
 
+Art. 5A (16) Vente aux enchères des armes confisquées
 a)
 
 constitution du dossier
 
-100 F
+150 F
 
 b)
 
 arrêté de séquestre
 
-150 F
+200 F
 
 c)
 
 frais de garde
 
-100 F
+150 F
 
 d)
 
-frais de vente et de remboursement 100 F
+frais de vente et de remboursement 150 F
 
-Art. 6 (9) Rapports et plans d'accidents
+Art. 6 (16) Rapports et plans d'accidents
 a)
 
 rapport d'accident avec ou sans croquis
 
-70 F(10)
+100 F
 
 b)
 
 constat de dégâts matériels
 
-50 F(10)
+50 F
 
 c)
 
 rapport de renseignements
 
-20 F(10)
+30 F
 
 d)
 
 autres plans, croquis, rapports ou constats 100 à 500 F
 
-Art. 7 (9) Levées de corps, inhumations et exhumations
+Art. 7 (16) Levées de corps, inhumations et exhumations
 a)
 
 levée de corps (sur ordre de l'officier de police)
@@ -276,19 +253,19 @@ c)
 
 laissez-passer pour transport d'un cadavre à l'étranger
 
-150 F
+200 F
 
 d)
 
 laissez-passer pour transport d'un cadavre en Suisse
 
-100 F
+150 F
 
 e)
 
 exhumation de cadavre en vue de transfert
 
-200 F
+300 F
 
 en plus si constat de mise en bière
 
@@ -304,48 +281,56 @@ en plus si laissez-passer
 
 f)
 
-apposition de scellés sur les urnes destinées à être transportées à l'étranger avec procès-verbal
-
-80 F
+apposition de scellés sur les urnes destinées à être transportées à l'étranger avec procès-verbal 100 F
 
 g)
 
 autres constats, laissez-passer ou interventions
 
-150 F
+200 F
 
-Art. 8 (9) Travaux du service d'identification judiciaire
+Art. 8 (16) Travaux de services spécialisés
+1
+
+Police technique et scientifique :
 a)
 
 photographie noir/blanc ou photocopie de photographie noir/blanc
 
-25 F
+30 F
 
 b)
 
 photographie couleur ou photocopie de photographie couleur
 
-40 F
+50 F
 
 c)
 
 examen, expertise, croquis, etc., par heure
 
-75 F
+100 F
 
 d)
 
 prise d'empreinte
 
-30 F
+50 F
+
+2
+
+Criminalité informatique :
+examen, expertise, croquis, etc., par heure
+
+100 F
 
 Art. 9 (9)
-Art. 10(9) Prestations diverses
+Art. 10(16) Prestations diverses
 a)
 
 photocopie noir-blanc (la page), excepté photocopie de photo du service d'identification judiciaire
 
-2,50 F
+3F
 
 b)
 
@@ -357,43 +342,43 @@ c)
 
 recouvrement de factures adressées à des personnes domiciliées à l'étranger
 
-15 F
+25 F
 
 d)
 
 recherche d'adresse
 
-10 F
+20 F
 
 e)
 
 rappel
 
-10 F
+20 F
 
 f)
 
 photo radar
 
-50 F
+80 F
 
 g)
 
 certificat d'hébergement
 
-35 F
+50 F
 
 h)
 
 sauf-conduit
 
-20 F
+30 F
 
 i)
 
 recherches, interventions et prestations non énumérées ci-dessus, par heure
 
-75 F
+100 F
 
 j)
 
@@ -401,18 +386,18 @@ autres prestations
 
 10 à 100 F
 
-Art. 11(12) Vente d'imprimés et de fournitures
+Art. 11(16) Vente d'imprimés et de fournitures
 a)
 
 livres d'hôtel, par pièce
 
-70 F
+100 F
 
 b)
 
 bulletins d'hôtel, par bloc
 
-20 F
+50 F
 
 Art. 12(9) Adaptation du montant des taxes et émoluments
 Le département est autorisé à adapter le montant des taxes et émoluments selon l'augmentation de l'indice genevois des prix à la consommation.
@@ -467,6 +452,7 @@ Entrée en vigueur
 27.06.2001
 19.06.2002
 28.02.2006
+13.12.2006
 
 01.01.1994
 01.02.1995
@@ -476,6 +462,7 @@ Entrée en vigueur
 18.06.2001
 27.06.2002
 28.02.2006
+01.01.2007
 
 Modifications :
 1. a. : 3/e
@@ -494,5 +481,6 @@ Modifications :
 13. a. : 5/a
 14. a. : 11/c
 15. n.t. : rectification selon 7C/1, B 2 05 (1)
+16. n.t. : 3, 4, 5, 5A, 6, 7, 8, 10, 11
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
