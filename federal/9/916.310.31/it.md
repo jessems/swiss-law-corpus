@@ -4,8 +4,8 @@ sr: "916.310.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/53"
 title: "Ordinanza dell'UFAG del 7 dicembre 1998 concernente la concessione di contributi nell'allevamento di animali"
 lang: "it"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20060201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nell’allevamento di animali
 
 916.310.31
 
-del 7 dicembre 1998 (Stato 31 gennaio 2006)
+del 7 dicembre 1998 (Stato 12 dicembre 2006)
 
 L’Ufficio federale dell’agricoltura,
 visti gli articoli 6 e 28 dell’ordinanza del 7 dicembre 19981
@@ -99,43 +99,43 @@ a.
 
 vacche (gravide e non gravide)
 
-1150
+1050
 
 b.
 
 giovenche gravide
 
-1150
+1050
 
 c.
 
 vacche con vitelli
 
-1450
+1300
 
 d.
 
 tori (da 9 a 24 mesi)
 
-950
+850
 
 e.
 
 giovani animali (da 4 a 6 mesi)
 
-350
+320
 
 f.
 
 giovani animali (da 7 a 9 mesi)
 
-500
+450
 
 g.
 
 giovani animali femmina (da 10 a 20 mesi)
 
-650
+600. 5
 
 2 Per l’esportazione in altri Paesi, per le singole categorie di animali vengono versati
 
@@ -147,7 +147,6 @@ massimo 3 mesi.
 5 I giovani animali di età compresa tra 4 a 9 mesi possono essere esportati con o
 
 senza certificato d’ascendenza.
-Art. 65
 
 2
 3
@@ -156,22 +155,23 @@ Art. 65
 
 2
 
-Nuovo testo giusta il n. I dell'O dell'UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
+Nuovo testo giusta il n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
 (RU 2006 117).
-Introdotta dal n. I dell'O dell'UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
+Introdotta dal n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
 (RU 2006 117).
-Nuovo testo giusta il n. I dell'O dell'UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
+Nuovo testo giusta il n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
 (RU 2006 117).
-Abrogato dal n. I dell'O dell'UFAG del 16 dic. 2005, con effetto dal 1° feb. 2006
-(RU 2006 117).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5245).
 
 Concessione di contributi nell’allevamento di animali
 
-Art. 76
-
 916.310.31
 
+Art. 66
 Contributi all’esportazione per gli equini
+
+Art. 77
 
 I contributi all’esportazione per gli equini delle razze riconosciute ammontano a:
 a.
@@ -206,8 +206,11 @@ Art. 9
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 6
+7
 
-Nuovo testo giusta il n. I dell'O dell'UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
+Abrogato dal n. I dell’O dell’UFAG del 16 dic. 2005, con effetto dal 1° feb. 2006
+(RU 2006 117).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
 (RU 2006 117).
 
 3

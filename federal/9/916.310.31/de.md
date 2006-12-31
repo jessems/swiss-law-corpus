@@ -4,15 +4,15 @@ sr: "916.310.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/53"
 title: "Verordnung des BLW vom 7. Dezember 1998 über die Gewährung von Beiträgen in der Tierzucht"
 lang: "de"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20060201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.310.31
 Verordnung des BLW
 über die Gewährung von Beiträgen in der Tierzucht
-vom 7. Dezember 1998 (Stand am 31. Januar 2006)
+vom 7. Dezember 1998 (Stand am 12. Dezember 2006)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf die Artikel 6 und 28 der Tierzuchtverordnung vom 7. Dezember 19981,
@@ -102,43 +102,43 @@ a.
 
 Kühe (trächtig oder unträchtig)
 
-1150
+1050
 
 b.
 
 trächtige Rinder
 
-1150
+1050
 
 c.
 
 Kühe mit Kalb bei Fuss
 
-1450
+1300
 
 d.
 
-Stiere (9–24 Monate alt)
+Stiere (9–24 Monate)
 
-950
+850
 
 e.
 
-Jungtiere (4–6 Monate alt)
+Jungtiere (4–6 Monate)
 
-350
+320
 
 f.
 
 Jungtiere (7–9 Monate)
 
-500
+450
 
 g.
 
 weibliche Jungtiere (10–20 Monate)
 
-650
+600.5
 
 2 Für die Ausfuhr in andere Länder werden für die einzelnen Tierkategorien um
 
@@ -152,6 +152,7 @@ im Alter von 4–9 Monaten können mit oder ohne Abstammungsbescheinigung ausgef
 2
 3
 4
+5
 
 2
 
@@ -161,13 +162,15 @@ Eingefügt durch Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr.
 (AS 2006 117).
 Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
 (AS 2006 117).
+Fassung gemäss Ziff. I der V des BLW vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5245).
 
 Gewährung von Beiträgen in der Tierzucht
 
 916.310.31
 
-Art. 65
-Art. 76
+Art. 66
+Art. 77
 
 Exportbeiträge für Equiden
 
@@ -199,8 +202,8 @@ zwischen 12 und 36 Monaten je Tier 300 Franken.
 Art. 9
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-5
 6
+7
 
 Aufgehoben durch Ziff. I der V des BLW vom 16. Dez. 2005, mit Wirkung seit
 1. Febr. 2006 (AS 2006 117).
