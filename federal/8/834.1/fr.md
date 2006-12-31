@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 28 mars 2006)
+du 25 septembre 1952 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -616,8 +616,10 @@ si l’ayant droit en décide ainsi, l’allocation peut être versée à ses pr
 
 b.
 
-si l’ayant droit ne remplit pas ses obligations d’entretien, les allocations accordées à ce titre sont, sur demande, versées aux intéressés, même s’ils ne
-dépendent pas de l’assistance publique ou privée, ou à leurs représentants légaux, en dérogation à l’art. 20, al. 1, LPGA54.
+si l’ayant droit ne remplit pas ses obligations d’entretien, les allocations
+accordées à ce titre sont, sur demande, versées aux intéressés, même s’ils ne
+dépendent pas de l’assistance publique ou privée, ou à leurs représentants
+légaux, en dérogation à l’art. 20, al. 1, LPGA54.
 
 2 L’allocation est payée par la caisse de compensation auprès de laquelle la demande
 
@@ -814,15 +816,17 @@ Particularités du contentieux
 tion prises par les caisses cantonales de compensation peuvent faire l’objet d’un
 recours au tribunal des assurances du canton où la caisse de compensation a son
 siège.
-2 En dérogation à l’art. 58, al. 2, LPGA, la commission de recours AVS/AI connaît
+2 En dérogation à l’art. 58, al. 2, LPGA, le Tribunal administratif fédéral connaît des
 
-des recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut
-régler cette compétence différemment. Les art. 85bis, al. 3, et 86 LAVS81 sont applicables par analogie.
+recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut
+prévoir que cette compétence est attribuée au tribunal des assurances du canton dans
+lequel l’employeur de l’assuré a son domicile ou son siège. L’art. 85bis, al. 2 et 3,
+LAVS81 est applicable par analogie.82
 Art. 25
 
 Dispositions pénales
 
-Les art. 87 à 91 LAVS82 sont applicables aux personnes qui violent les dispositions
+Les art. 87 à 91 LAVS83 sont applicables aux personnes qui violent les dispositions
 de la présente loi d’une manière qualifiée dans les articles précités.
 
 73
@@ -835,6 +839,7 @@ de la présente loi d’une manière qualifiée dans les articles précités.
 80
 81
 82
+83
 
 12
 
@@ -852,6 +857,8 @@ Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la par
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 RS 830.1
 RS 831.10
+Nouvelle teneur selon le ch. 113 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 831.10
 
 834.1
@@ -862,37 +869,36 @@ Chapitre 4
 
 Le financement
 
-Art. 2683
+Art. 2684
 
 Principe
 
 Les prestations prévues par la présente loi sont couvertes par:
 a.
 
-les suppléments aux cotisations dues au titre de la LAVS84;
+les suppléments aux cotisations dues au titre de la LAVS85;
 
 b.
 
 les ressources tirées du fonds de compensation du régime des allocations
 pour perte de gain.
 
-Art. 2785
+Art. 2786
 
 Suppléments aux cotisations de l’assurance-vieillesse et survivants
 
 1 Sont soumis à l’obligation de payer des cotisations les assurés et les employeurs
 
-visés aux art. 3 et 12 LAVS86. Les personnes assurées à titre facultatif en sont exceptées.
+visés aux art. 3 et 12 LAVS87. Les personnes assurées à titre facultatif en sont exceptées.
 2 Les dispositions de la LAVS sont applicables par analogie à la fixation des cotisa-
 
 tions. Le Conseil fédéral en établit le montant en tenant compte de l’art. 28. La cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les cotisations des assurés n’exerçant aucune activité lucrative sont échelonnées selon la
-condition sociale; leur minimum ne peut être supérieur à 15 francs87 ni leur maximum dépasser 500 francs par an. Les cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et survivants. En l’occurrence, il y a lieu de
-maintenir le rapport entre le taux en pour cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1, LAVS. Son art. 9bis est applicable par analogie.88
+condition sociale; leur minimum ne peut être supérieur à 15 francs88 ni leur maximum dépasser 500 francs par an. Les cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et survivants. En l’occurrence, il y a lieu de
+maintenir le rapport entre le taux en pour cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1, LAVS. Son art. 9bis est applicable par analogie.89
 3 Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’as-
 
-surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA89, sont applicables par analogie.90 91
+surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA90, sont applicables par analogie.91 92
 
-83
 84
 85
 86
@@ -900,16 +906,17 @@ surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les d�
 88
 89
 90
-
 91
 
+92
+
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
 (RO 1959 589; FF 1958 II 1349).
 RS 831.10
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
 (RO 1959 589; FF 1958 II 1349).
 RS 831.10
-Actuellement 13 fr. (art. 7 de l’O 05 du 24 sept. 2004 – RS 831.108).
+Actuellement 13 fr. (art. 7 de l’O 07 du 22 sept. 2006 – RS 831.108).
 Nouvelle teneur selon le ch. I de la LF du 19 juin 1987, en vigueur depuis le
 1er janv. 1988 (RO 1987 1393 1396; FF 1985 I 785).
 RS 830.1
@@ -925,122 +932,121 @@ et survivants, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 
 Allocations pour perte de gain
 
-Art. 2892
+Art. 2893
 
 Fonds de compensation du régime des allocations pour perte de gain
 
 Il est créé, sous la dénomination de «Fonds de compensation du régime des allocations pour perte de gain», un fonds indépendant qui est crédité ou débité de toutes les
 ressources et prestations prévues par la présente loi. Ce fonds ne doit pas, en règle
-générale, être inférieur à la moitié du montant des dépenses annuelles. Il est administré par les mêmes organes et géré de la même manière que le Fonds de compensation de l’assurance-vieillesse et survivants. L’art. 110 LAVS93 est applicable.
+générale, être inférieur à la moitié du montant des dépenses annuelles. Il est administré par les mêmes organes et géré de la même manière que le Fonds de compensation de l’assurance-vieillesse et survivants. L’art. 110 LAVS94 est applicable.
 
-Chapitre 594 Relation avec le droit européen
-Art. 28a95
+Chapitre 595 Relation avec le droit européen
+Art. 28a96
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du Règlement
-no 1408/7196 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement tant
+no 1408/7197 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement tant
 qu’elles sont comprises dans le champ d’application matériel de la présente loi:
 a.
 
-92
 93
-94
-95
-
-96
-
-97
-98
-99
-
-14
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)97
+circulation des personnes (accord sur la libre circulation des personnes)98
 dans la version du protocole du 26 octobre 2004 relatif à l’extension de
 l’accord sur la libre circulation des personnes aux nouveaux Etats membres
-de la CE98, son annexe II et les règlements nos 1408/71 et 574/7299 dans leur
-version adaptée;
+de la CE99, son annexe II et les règlements nos 1408/71 et 574/72100 dans
+leur version adaptée;
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1976 57 62; FF 1975 I 1209).
+94
 RS 831.10
+95
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005
 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+96
 Nouvelle teneur selon l’art. 2 ch. 13 de l’AF du 17 déc. 2004 portant approbation et mise
 en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
+nouveaux Etats membres de la CE et portant approbation de la révision des mesures
 d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+97
 Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
 membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
 version en vigueur selon l’accord sur la libre circulation des personnes
 (RS 0.831.109.268.1) et la Convention AELE révisée.
+98
 RS 0.142.112.681
+99
 RO 2006 995
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
+100 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
 d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
 sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
 famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
 vigueur selon l’accord sur la libre circulation des personnes
 (RS 0.831.109.268.11) et la Convention AELE révisée.
 
+14
+
 834.1
 
 Loi fédérale
 
-b.100 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange101 dans la version de l’Accord du 21 juin 2001 amendant la
-Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos
-1408/71 et 574/72 dans leur version adaptée.
+b.101 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange102 dans la version de l’Accord du 21 juin 2001 amendant la
+Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
+nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
 
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-Chapitre 6102 Dispositions finales et transitoires
-Art. 29103
+Chapitre 6103 Dispositions finales et transitoires
+Art. 29104
 
 Dispositions applicables
 
-Les dispositions de la LAVS104 concernant le traitement de données personnelles,
+Les dispositions de la LAVS105 concernant le traitement de données personnelles,
 l’effet suspensif et la prise en charge des frais et taxes postales sont applicables par
 analogie.
-Art. 29a105
+Art. 29a106
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
 
 peuvent être communiquées dans des cas d’espèce et sur demande écrite et motivée,
-en dérogation à l’art. 33 LPGA106, aux autorités chargées d’appliquer la loi fédérale
-du 12 juin 1959 sur l’exemption de l’obligation de servir107, conformément à
+en dérogation à l’art. 33 LPGA107, aux autorités chargées d’appliquer la loi fédérale
+du 12 juin 1959 sur l’exemption de l’obligation de servir108, conformément à
 l’art. 24 de ladite loi.
-2 Au surplus, l’art. 50a LAVS108, y compris ses dérogations à la LPGA, est applica-
+2 Au surplus, l’art. 50a LAVS109, y compris ses dérogations à la LPGA, est applica-
 
 ble par analogie.
-Art. 30109
+Art. 30110
 Art. 31
 
 Modification d’autres lois fédérales
 
-1 La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite110 est
+1 La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite111 est
 
 modifiée comme il suit:
 
-100
 101
 102
 103
 104
 105
-
 106
+
 107
 108
 109
 110
+111
 
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
 RS 0.632.31
@@ -1071,16 +1077,17 @@ a.
 b.
 
 art. 219, 2e classe, let. i.
-... .111
+... .112
 
-2 L’art. 15 de l’Organisation militaire112, est abrogé.
-3 A l’art. 20 LAVS113 114 et aux art. 23 et 24 de la loi fédérale du 19 juin 1959 sur
-l’assurance-invalidité115, l’expression «loi fédérale du 25 septembre 1952 sur les
+2 L’art. 15 de l’Organisation militaire113, est abrogé.
+3 A l’art. 20 LAVS114 115 et aux art. 23 et 24 de la loi fédérale du 19 juin 1959 sur
+l’assurance-invalidité116, l’expression «loi fédérale du 25 septembre 1952 sur les
 allocations pour perte de gain en faveur des militaires et des personnes astreintes à la
-protection civile» est remplacée par «loi fédérale du 25 septembre 1952 sur le régime des allocations pour perte de gain en faveur des personnes astreintes au service
-militaire ou à la protection civile».116
+protection civile» est remplacée par «loi fédérale du 25 septembre 1952 sur le
+régime des allocations pour perte de gain en faveur des personnes astreintes au
+service militaire ou à la protection civile».117
 
-Art. 32117
+Art. 32118
 Art. 33
 
 Adaptation des décrets cantonaux et des règlements des caisses
@@ -1092,18 +1099,18 @@ Art. 34
 Entrée en vigueur et exécution
 
 1 La présente loi entre en vigueur le 1er janvier 1953.
-2 ...118
+2 ...119
 3 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires.
 
-111
 112
-
 113
+
 114
 115
 116
 117
 118
+119
 
 16
 
@@ -1127,14 +1134,14 @@ Loi fédérale
 
 834.1
 
-Dispositions finales de la modification du 20 mars 1981119
+Dispositions finales de la modification du 20 mars 1981120
 Si la personne qui fait du service a été condamnée par jugement ou s’est engagée par
 transaction extrajudiciaire à contribuer aux frais d’entretien d’un enfant naturel au
-sens du Code civil suisse120 dans sa teneur valable avant le 1er janvier 1978, pour
+sens du Code civil suisse121 dans sa teneur valable avant le 1er janvier 1978, pour
 l’octroi des allocations pour enfants au sens de l’art. 6 LAPG, cet enfant est réputé
 enfant de la personne qui fait du service.
 
-Dispositions finales de la modification du 3 octobre 2003121
+Dispositions finales de la modification du 3 octobre 2003122
 1. Allocations aux personnes faisant du service
 1 Les nouvelles dispositions s’appliquent à tous les services accomplis après l’entrée
 
@@ -1159,9 +1166,9 @@ de cette date sont remboursées.
 
 est réservé.
 
-119
 120
 121
+122
 
 RS 832.20 annexe ch. 3
 RS 210

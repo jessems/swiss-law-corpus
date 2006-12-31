@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ per chi presta servizio e in caso di maternità
 
 (Legge sulle indennità di perdita di guadagno)
 (LIPG)1
-del 25 settembre 1952 (Stato 28 marzo 2006)
+del 25 settembre 1952 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 42, 61 capoverso 43, 116 capoversi 3 e 4, 1224 e 1235
@@ -192,7 +192,7 @@ Abrogato dal n. I della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695).
 Nuovo testo giusta il n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
 Nuovo testo giusta il n. III dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
 infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1). Vedi anche la disp.
-fin. di questa modificazione alla fine del presente testo.
+fin. di questa modifica alla fine del presente testo.
 Nuovo testo giusta il n. I della LF del 18 dic. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1571 1576; FF 1998 2695).
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
@@ -796,7 +796,7 @@ assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 (RU 1959 565; FF 1958 975).
 Nuova denominazione giusta il n. II lett. a della LF del 18 dic. 1968 (RU 1969 319;
-FF 1968 II 109). Di tale modificazione è tenuto conto in tutto il presente testo.
+FF 1968 II 109). Di tale modifica è tenuto conto in tutto il presente testo.
 RS 831.10
 
 11
@@ -825,17 +825,17 @@ Particolarità concernenti il contenzioso
 
 cantonali di compensazione sono giudicati dal tribunale delle assicurazioni del luogo
 della cassa di compensazione.
-2 In deroga all’articolo 58 capoverso 2 LPGA, i ricorsi di persone all’estero sono
+2 In deroga all’articolo 58 capoverso 2 LPGA , i ricorsi di persone all’estero sono
+giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere
+che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha
+domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85bis capoversi 2 e 3
+LAVS80 è applicabile per analogia.81
 
-giudicati dalla Commissione federale di ricorso in materia di assicurazione per la
-vecchiaia, i superstiti e l’invalidità per le persone residenti all’estero. Il Consiglio
-federale può prevedere una diversa competenza. Gli articoli 85bis capoverso 3 e 86
-della legge sull’AVS80 sono applicabili per analogia.
 Art. 25
 
 Disposizioni penali
 
-Gli articoli 87 e 91 della legge sull’AVS81 sono applicabili alle persone che violano le
+Gli articoli 87 e 91 della legge sull’AVS82 sono applicabili alle persone che violano le
 prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 
 72
@@ -848,6 +848,7 @@ prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 79
 80
 81
+82
 
 12
 
@@ -864,6 +865,8 @@ Nuovo testo giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte gene
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
 RS 831.10
+Nuovo testo giusta il n. 113 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 831.10
 
 834.1
@@ -871,7 +874,7 @@ RS 831.10
 LF
 
 Capo quarto: Finanziamento
-Art. 2682
+Art. 2683
 
 Regola
 
@@ -879,35 +882,34 @@ I mezzi finanziari occorrenti per le prestazioni a norma della presente legge so
 forniti:
 a.
 
-dai supplementi ai contributi dovuti conformemente alla legge sull’AVS83;
+dai supplementi ai contributi dovuti conformemente alla legge sull’AVS84;
 
 b.
 
 dal Fondo di compensazione dell’ordinamento delle indennità per perdita di
 guadagno.
 
-Art. 2784
+Art. 2785
 
 Supplementi ai contributi dell’assicurazione per la vecchiaia
 e per i superstiti
 
 1 Sono tenuti a pagare i contributi gli assicurati e i datori di lavoro indicati negli
-articoli 3 e 12 della legge sull’AVS85, eccettuati gli assicurati facoltativi.
+articoli 3 e 12 della legge sull’AVS86, eccettuati gli assicurati facoltativi.
 2 Per il calcolo dei contributi sono applicabili per analogia le disposizioni della legge
 
 sull’AVS. Il Consiglio federale stabilisce l’ammontare dei contributi tenendo conto
 dell’articolo 28. Il contributo sul reddito di un’attività lucrativa non può tuttavia
 eccedere lo 0,5 per cento. Gli assicurati che non esercitano un’attività lucrativa
-pagano un contributo da 1586 a 500 franchi l’anno, secondo le loro condizioni sociali.
+pagano un contributo da 1587 a 500 franchi l’anno, secondo le loro condizioni sociali.
 I contributi di questi assicurati e i contributi calcolati secondo la tavola scalare sono
 digradati nello stesso modo dei contributi dell’assicurazione per la vecchiaia e i
 superstiti. In tal ambito è mantenuto il rapporto tra la percentuale summenzionata e il
 tasso non ridotto di contribuzione giusta l’articolo 8 capoverso 1 della legge
-sull’AVS. L’articolo 9bis della legge sull’AVS è applicabile per analogia.87
-3 I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della legge sull’AVS88 sono applicabili
-per analogia, comprese le deroghe alla LPGA89 che vi figurano.90
+sull’AVS. L’articolo 9bis della legge sull’AVS è applicabile per analogia.88
+3 I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della legge sull’AVS89 sono applicabili
+per analogia, comprese le deroghe alla LPGA90 che vi figurano.91
 
-82
 83
 84
 85
@@ -916,6 +918,7 @@ per analogia, comprese le deroghe alla LPGA89 che vi figurano.90
 88
 89
 90
+91
 
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 (RU 1959 565; FF 1958 975).
@@ -923,7 +926,7 @@ RS 831.10
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 (RU 1959 565; FF 1958 975).
 RS 831.10
-Ora: 13 fr. (art. 7 dell’O 05 del 24 set. 2004 – RS 831.108).
+Ora: 13 fr. (art. 7 dell’O 07 del 22 set. 2006 – RS 831.108).
 Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988
 (RU 1987 1393 1396; FF 1985 I 653).
 RS 831.10
@@ -939,7 +942,7 @@ FF 1968 I 671).
 
 Indennità per perdita di guadagno
 
-Art. 2891
+Art. 2892
 
 Fondo di compensazione dell’ordinamento delle indennità
 per perdita di guadagno
@@ -950,32 +953,32 @@ tutte le entrate e prestazioni a norma della presente legge. Per norma, tale fon
 deve essere inferiore alla metà dell’importo delle uscite annuali. Esso è amministrato
 dagli stessi organi che amministrano il Fondo di compensazione dell’assicurato per la
 vecchiaia e per i superstiti ed è impiegato nello stesso modo. È applicabile l’articolo
-110 della legge sull’AVS92.
+110 della legge sull’AVS93.
 
-Capo quinto:93 Rapporto con il diritto europeo
-Art. 28a94
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7195 e in relazione
+Capo quinto:94 Rapporto con il diritto europeo
+Art. 28a95
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7196 e in relazione
 
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 a.
 
-91
 92
 93
 94
-
 95
 
 96
+
 97
 98
+99
 
 14
 
-l’Accordo del 21 giugno 199996 tra la Confederazione Svizzera, da una parte,
-e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200497
+l’Accordo del 21 giugno 199997 tra la Confederazione Svizzera, da una parte,
+e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200498
 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7298 nella loro
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7299 nella loro
 versione aggiornata;
 
 Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
@@ -983,11 +986,11 @@ Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
 RS 831.10
 Introdotto dal il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
-Nuovo testo giusta l'art. 2 n. 13 del DF del 17 dic. 2004 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 n. 13 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
 dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
 familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
@@ -1005,7 +1008,7 @@ circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS rive
 
 LF
 
-b.99 la Convenzione del 4 gennaio 1960100 istitutiva dell’Associazione europea di
+b.100 la Convenzione del 4 gennaio 1960101 istitutiva dell’Associazione europea di
 libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la
 Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti
 n. 1408/71 e n. 574/72 nella loro versione aggiornata.
@@ -1013,50 +1016,50 @@ n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
-Capo sesto: Disposizioni finali e transitorie101
-Art. 29102
+Capo sesto: Disposizioni finali e transitorie102
+Art. 29103
 
 Disposizioni applicabili
 
-Le disposizioni della legge sull’AVS103 concernenti il trattamento di dati personali,
+Le disposizioni della legge sull’AVS104 concernenti il trattamento di dati personali,
 l’effetto sospensivo, l’assunzione delle spese e le tasse postali sono applicabili per
 analogia.
-Art. 29a104
+Art. 29a105
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su
 
 richiesta scritta e motivata, i dati possono essere comunicati, in deroga all’articolo 33
-LPGA105, alle autorità incaricate di applicare la legge federale del 12 giugno 1959106
+LPGA106, alle autorità incaricate di applicare la legge federale del 12 giugno 1959107
 sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
 legge.
-2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS107, incluse
+2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS108, incluse
 le deroghe alla LPGA.
 
-Art. 30108
+Art. 30109
 Art. 31
 
 Modificazione di altre leggi federali
 
-1 La legge federale dell’11 aprile 1889109 sulla esecuzione e sul fallimento è modifi-
+1 La legge federale dell’11 aprile 1889110 sulla esecuzione e sul fallimento è modifi-
 
 cata come segue:
 
-99
 100
 101
 102
 103
 104
-
 105
+
 106
 107
 108
 109
+110
 
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
 Originario Capo quinto.
 Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
@@ -1085,15 +1088,15 @@ di guadagno» è sostituita da «le indennità di perdita di guadagno per gli ob
 b.
 
 l’articolo 219 seconda classe lettera i è modificato come segue:
-... .110
+... .111
 
-2 L’articolo 15 dell’Organizzazione militare111, è abrogato.
-3 Nell’articolo 20 della legge sull’AVS112 e negli articoli 23 e 24 della legge federale
+2 L’articolo 15 dell’Organizzazione militare112, è abrogato.
+3 Nell’articolo 20 della legge sull’AVS113 e negli articoli 23 e 24 della legge federale
 
-del 19 giugno 1959113 su l’assicurazione per l’invalidità, l’espressione «legge federale
+del 19 giugno 1959114 su l’assicurazione per l’invalidità, l’espressione «legge federale
 del 25 settembre 1952 sulle indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile» è sostituita da «legge federale del 25 settembre
-1952 sull’ordinamento delle indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile».114
-Art. 32115
+1952 sull’ordinamento delle indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile».115
+Art. 32116
 Art. 33
 
 Adattamento dei decreti cantonali e dei regolamenti delle casse
@@ -1105,19 +1108,19 @@ Art. 34
 Entrata in vigore ed esecuzione
 
 1 La presente legge entra in vigore il 1° gennaio 1953.
-2 ...116
+2 ...117
 3 Il Consiglio federale è incaricato di eseguire la presente legge ed emana le dispo-
 
 sizioni necessarie.
 
-110
 111
-
 112
+
 113
 114
 115
 116
+117
 
 16
 
@@ -1140,13 +1143,13 @@ Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
 
 LF
 
-Disposizione finale della modifica del 20 marzo 1981117
+Disposizione finale della modifica del 20 marzo 1981118
 Se la persona prestante servizio è tenuta per sentenza giudiziale o per convenzione
 extragiudiziale a contribuire alle spese di mantenimento di un figlio naturale a tenore
-del Codice civile svizzero118 nel testo vigente innanzi il 1° gennaio 1978, per la concessione degli assegni per i figli giusta l’articolo 6 LIPG tale figlio è considerato figlio
+del Codice civile svizzero119 nel testo vigente innanzi il 1° gennaio 1978, per la concessione degli assegni per i figli giusta l’articolo 6 LIPG tale figlio è considerato figlio
 della persona prestante servizio.
 
-Disposizioni finali della modifica del 3 ottobre 2003119
+Disposizioni finali della modifica del 3 ottobre 2003120
 1. Indennità per chi presta servizio
 1 Le nuove disposizioni si applicano a tutti i servizi prestati dopo l’entrata in vigore
 della presente modifica.
@@ -1167,9 +1170,9 @@ di maternità contemplato dalla presente legge. I premi pagati anticipatamente d
 tale momento vanno restituiti.
 2 Rimane salvo il diritto a indennità giornaliere inerenti a un parto avvenuto prima.
 
-117
 118
 119
+120
 
 RS 832.20 all. n. 3.
 RS 210
