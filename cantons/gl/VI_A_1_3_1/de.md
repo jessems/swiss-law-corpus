@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/1/3/1"
 title: "Verordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/33563/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/33565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6837"
 format: "pdf"
 ---
@@ -80,9 +80,7 @@ werden.
 
 Art. 7
 Buchführung und Rechnungsjahr
-1 Das
-
-Rechnungswesen ist nach allgemein anerkannten kaufmännischen
+1 Das Rechnungswesen ist nach allgemein anerkannten kaufmännischen
 Grundsätzen vollständig, klar und übersichtlich zu gestalten.
 2
 Rechnungsjahr ist das Kalenderjahr, wobei für Elektrizitäts-, Gas- und
@@ -92,7 +90,6 @@ Wasserwerke und dergleichen eine abweichende Regelung getroffen werden kann.
 Art. 8
 Gliederung und Darstellung
 1
-
 Der Voranschlag ist gemäss dem Musterkontenplan sowohl nach Sachgruppen (Artengliederung) wie nach Aufgaben (funktionale Gliederung) zu
 gliedern.
 2 Die Gesamtergebnisse sind wie folgt darzustellen:
@@ -102,6 +99,7 @@ b. Gesamtausgaben und -einnahmen der Investitionsrechnung (ohne Abschreibungen),
 c. Finanzierung der Nettoinvestition durch Abschreibungen und das Ergebnis der Laufenden Rechnung (Bruttoüberschuss); Finanzierungsüberschuss oder Finanzierungsfehlbetrag;
 d. Zunahme oder Abnahme des Eigenkapitals oder des Bilanzfehlbetrages
 (Kapitalveränderung).
+
 2
 
 Gemeindehaushaltverordnung
@@ -110,9 +108,7 @@ VI A/1/3/1
 
 Art. 9
 Festsetzung der Voranschlagskredite
-1 Die Voranschlagskredite sind aufgrund sorgfältiger Schätzung des voraus-
-
-sichtlichen Zahlungsbedarfs festzusetzen.
+1 Die Voranschlagskredite sind aufgrund sorgfältiger Schätzung des voraussichtlichen Zahlungsbedarfs festzusetzen.
 2
 Voraussehbare Ausgaben, für die bei der Beschlussfassung über den Voranschlag eine gesetzliche Grundlage noch fehlt, bleiben bis zum Inkrafttreten der gesetzlichen Grundlage gesperrt.
 
@@ -157,16 +153,15 @@ Gemeindehaushaltverordnung
 Art. 13
 Bewertungsgrundsätze
 1 Die Aktiven werden zu ihrem Beschaffungs- oder Herstellungswert unter
-
 Berücksichtigung einer angemessenen Wertberichtigung oder zum Erinnerungswert bilanziert.
 2 Darlehen und Beteiligungen sind in der Regel nach kaufmännischen
 Grundsätzen zu bewerten.
 3
 Finanzvermögen ist zum Verkehrswert ins Verwaltungsvermögen zu übertragen.
+
 Art. 14
 Bewertung des Finanzvermögens
 1
-
 Das Finanzvermögen ist wie folgt zu bewerten:
 a. flüssige Mittel zum Nominalwert und Forderungen (Guthaben) zum Nominalwert unter Berücksichtigung angemessener Wertberichtigungen;
 b. festverzinsliche Wertpapiere, gehandelte Aktien, Anteilscheine und Darlehen zum Erwerbspreis; liegt der Verkehrswert unter dem Erwerbspreis
@@ -175,6 +170,7 @@ c. nicht gehandelte Aktien höchstens zum Erwerbspreis unter Berücksichtigung a
 d. Liegenschaften zum Verkehrswert oder beim Kauf zum Erwerbspreis,
 jedoch mindestens zum Ertragswert (Zinsertrag kapitalisiert mit mindestens 6 Prozent).
 2 Bei Verwendung von Liegenschaften des Finanzvermögens für die öffentliche Aufgabenerfüllung bildet der Verkehrswert der Liegenschaften Bestandteil des einzuholenden Kredites.
+
 Art. 15
 Bewertung des Verwaltungsvermögens
 Der Wert des Verwaltungsvermögens ergibt sich aus der aktivierten Nettoinvestition, vermindert um die Abschreibungen.
@@ -195,8 +191,9 @@ Fremd- und Eigenkapital
 1 Das Fremdkapital umfasst die Schulden, die Rückstellungen und die tran-
 
 sitorischen Passiven.
-2
 Das Eigenkapital besteht aus jenem Vermögen, das die Summe der Verpflichtungen übersteigt.
+2
+
 Art. 19
 Kapitalbewirtschaftung
 1
@@ -210,6 +207,7 @@ sorgen, dass es seinen Verpflichtungen jederzeit nachkommen kann.
 Art. 20
 Verwaltungsrechnung
 1
+
 Die Verwaltungsrechnung setzt sich aus der Laufenden Rechnung und der
 Investitionsrechnung zusammen; sie enthält den zur Erfüllung der öffentlichen Aufgaben erforderlichen Aufwand und Ertrag bzw. die Ausgaben und
 Einnahmen.
@@ -222,7 +220,6 @@ d. die Begründungen für die wesentlichen Abweichungen vom Voranschlag
 oder von den Nachtragskreditbegehren;
 e. das Verzeichnis der beanspruchten und noch verfügbaren Verpflichtungskredite sowie der abgerechneten Kreditvorlagen mit den Begründungen
 für allfällige Abweichungen.
-
 Art. 21
 Laufende Rechnung
 Die Laufende Rechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode. Diese verändern das Eigenkapital oder den Bilanzfehlbetrag.
@@ -258,9 +255,7 @@ Interne Verrechnungen
 1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Amts-
 
 stellen.
-2 Interne
-
-Verrechnungen sind vorzunehmen, wenn sie für die genauere
+2 Interne Verrechnungen sind vorzunehmen, wenn sie für die genauere
 Rechnungsstellung gegenüber Dritten oder gegenüber Spezialfinanzierungen für die Förderung einer wirtschaftlichen Aufgabenerfüllung oder im
 Interesse der Vergleichbarkeit der Rechnungen erforderlich sind.
 Art. 25
@@ -269,9 +264,7 @@ Zur Ermittlung der Leistungsentgelte oder für die wirtschaftliche Betriebsführ
 geführt werden.
 Art. 26
 Abschreibung des Finanzvermögens
-1 Finanzvermögen
-
-wird abgeschrieben, wenn nachweisbare Verluste oder
+1 Finanzvermögen wird abgeschrieben, wenn nachweisbare Verluste oder
 effektive Wertverminderungen eingetreten sind.
 2
 Abzuschreiben sind namentlich:
@@ -283,6 +276,7 @@ c. bei Liegenschaften Wertverminderungen, welche aufgrund vertraglicher
 Belastungen oder behördlicher Entscheide oder tatsächlich eingetreten
 sind;
 d. Mobilien innert fünf Jahren.
+
 6
 
 Gemeindehaushaltverordnung
@@ -296,7 +290,7 @@ Abschreibung des Verwaltungsvermögens; a. Ordentliche Abschreibung
 Die ordentlichen Abschreibungen sind auch dann vorzunehmen, wenn die
 Laufende Rechnung mit einem Aufwandüberschuss abschliesst.
 3 Darlehen und Beteiligungen des Verwaltungsvermögens sind nach kaufmännischen Grundsätzen abzuschreiben.
-4 Körperschaften und Anstalten mit selbständiger Rechnungsführung (Art. 2
+4 Körperschaften und Anstalten mit selbstständiger Rechnungsführung (Art. 2
 Abs. 1 und 2) können die Abschreibungen nach betriebswirtschaftlichen
 Gesichtspunkten vornehmen.
 
@@ -310,11 +304,10 @@ rückzahlbar sind und keinen oder nur einen herabgesetzten Ertrag abwerfen.
 Für speziell finanzierte Investitionen mit langer Nutzungsdauer kann der
 Regierungsrat in Abweichung von Absatz 1 besondere Abschreibungsvorschriften erlassen.
 3
-Für Mobilien (Mobiliar, Maschinen, EDV-Anlagen, Fahrzeuge und dergleichen) beträgt der Abschreibungssatz 40 Prozent des Restbuchwertes.
+Für Mobilien (Mobiliar, Maschinen, EDV-Anlagen, Fahrzeuge und dergleichen) beträgt der Abschreibungssatz 20 Prozent des Restbuchwertes.
 4
-Schulhausbauten (Neubauten, Erweiterungsbauten und Sanierungsbauten)
-sowie Investitionen der Fürsorgegemeinden werden gemäss Annuitätenrechnung längstens innerhalb von 25 Jahren gemäss den jeweils gültigen
-Annuitätstabellen abgeschrieben.
+Schulhausbauten sowie Alters- und Pflegeheime (Neubauten, Erweiterungsbauten und Sanierungsbauten) werden in gleichmässig linearen Beiträgen in der Höhe von 4 Prozent vom Erstellungswert innerhalb von längstens
+25 Jahren abgeschrieben.
 
 Art. 29
 c. Zusätzliche Abschreibungen
@@ -324,7 +317,7 @@ Rücklagen und Rückstellungen
 1 Spezialfinanzierungen (Rücklagen) sind durch Beschluss der Stimmberechtigten oder der Delegiertenversammlung für einen bestimmten Zweck
 gebundene Mittel zur Erfüllung einer besonderen öffentlichen Aufgabe.
 
-1. 7.1998 – 23
+1. 7.2007– 32
 
 7
 
@@ -347,17 +340,18 @@ Inhalt
 Der Finanzplan enthält:
 a. eine zusammenfassende Darstellung von Aufwand und Ertrag der Laufenden Rechnung, mindestens eine Schätzung des Nettoergebnisses vor
 Abschreibungen;
-b. eine Uebersicht über die eigenen Investitionen und die Investitionsbeiträge;
+b. eine Übersicht über die eigenen Investitionen und die Investitionsbeiträge;
 c. eine Schätzung des Finanzbedarfs und Angaben über dessen Finanzierungsmöglichkeiten;
 d. eine Prognose über die Entwicklung des Vermögens und der Schulden.
 Art. 33
 Bericht an die Gemeindeversammlung
 Der Finanzplan ist den Stimmberechtigten mindestens alle vier Jahre zusammen mit dem Voranschlag in geeigneter Form zur Kenntnis zu bringen.
 
-6. Kapitel: Uebergangs- und Schlussbestimmungen
+6. Kapitel: Übergangs- und Schlussbestimmungen
 Art. 34
 Umstellung auf das Neue Rechnungsmodell
 1 Die Gemeinden stellen bis spätestens Ende 1996 die Bestandesrechnung
+
 um und eröffnen per 1. Januar 1997 eine Bilanz nach den neuen Vorschriften.
 2 Dabei gelten die folgenden Bestimmungen:
 a. Das gesamte Vermögen der Gemeinde wird nach den neuen Vorschriften
@@ -365,7 +359,6 @@ bereinigt und bewertet.
 b. Die Vermögen von Ortsgemeinde und Tagwen, welche keine gemeinsame
 Rechnung führen (Art. 4 Abs. 2 Gesetz) werden getrennt. Kann über die
 Zugehörigkeit von Vermögensbestandteilen keine Einigung erzielt werden, entscheidet der Regierungsrat.
-
 8
 
 Gemeindehaushaltverordnung
@@ -384,10 +377,12 @@ Die Orts- und Schulgemeinden haben spätestens mit dem Voranschlag
 Art. 35
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1996 in Kraft.
-Aenderung der Verordnung:
+Änderungen der Verordnung:
 LR 11. Feb. 1998 (SBE 7. Bd. Heft 1 S. 2)
-Art. 28 in Kraft ab 1. Januar 1997
+(Art. 28) in Kraft ab 1. Januar 1997
+LR 20. Dez. 2006 (SBE 10. Bd. Heft 3 S. 166)
+Art. 28 Abs. 3 und 4 in Kraft ab 1. Januar 2007
 
-1. 7.1998 – 23
+1. 7.2007– 32
 
 9
