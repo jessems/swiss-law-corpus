@@ -4,8 +4,8 @@ sr: "741.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991"
 title: "Verordnung vom 19. Juni 1995 über Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA)"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20061101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 741.091
 
 (Gebührenverordnung ASTRA)1
-vom 19. Juni 1995 (Stand am 9. Mai 2006)
+vom 19. Juni 1995 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742
@@ -35,8 +35,7 @@ b.
 
 die Ausstellung von Bescheinigungen nach dem Übereinkommen vom
 1. September 19705 über internationale Beförderungen leicht verderblicher
-Lebensmittel und über die besonderen Beförderungsmittel, die für diese
-Beförderungen zu verwenden sind (ATP);
+Lebensmittel und über die besonderen Beförderungsmittel, die für diese Beförderungen zu verwenden sind (ATP);
 
 c.
 
@@ -210,7 +209,7 @@ Das Bundesamt kann für Dienstleistungen und Verfügungen von der gebührenpflic
 geleistet, so unterbleibt die Dienstleistung oder Verfügung.
 Art. 12
 
-Gebührenverfügung; Rechtsmittel
+Gebührenverfügung13
 
 1 Das
 
@@ -218,9 +217,12 @@ Bundesamt verfügt die Gebühr in der Regel unmittelbar nachdem es die
 Dienstleistung ausgeführt hat.
 
 12
+13
 
 Ausdruck gemäss Art. 1 Ziff. 3 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
 (AS 1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. II 61 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 3
 
@@ -228,11 +230,8 @@ Ausdruck gemäss Art. 1 Ziff. 3 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1
 
 Strassenverkehr
 
-2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde an das Eid-
+2 ... 14
 
-genössische Departement für Umwelt, Verkehr, Energie und Kommunikation 13
-erhoben werden. Die Bestimmungen der Bundesverwaltungsrechtspflege sind
-anwendbar.
 Art. 13
 
 Fälligkeit und Zahlungsfrist
@@ -265,7 +264,7 @@ Rückvergütung, wenn die Ausnahmebewilligung nicht benützt wird.
 Absatz 2 bei der Einfahrt in die Schweiz dem Zollamt zu bezahlen.
 4 Die Gebühren nach den Ziffern 7 und 8 des Anhangs können zum Voraus oder per
 
-Nachnahme verlangt werden.14
+Nachnahme verlangt werden.15
 Art. 15
 
 Verjährung
@@ -285,12 +284,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-13
 14
+
+15
 
 4
 
-Ausdruck gemäss Art. 1 Ziff. 3 der V vom 22. Juni 1998 (AS 1998 1796).
+Aufgehoben durch Ziff. II 61 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
 Eingefügt durch Ziff. I der V vom 3. Sept. 2003 (AS 2003 3369). Fassung gemäss Ziff. I der
 V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1673).
 
@@ -298,7 +299,7 @@ V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1673).
 
 Gebührenverordnung ASTRA
 
-Anhang15
+Anhang16
 (Art. 5 Abs. 2, Art. 8 und 14 Abs. 2 und 3)
 
 Gebühren für besondere Dienstleistungen und Bewilligungen
@@ -309,7 +310,7 @@ Franken
 Erteilung oder Verweigerung von Bewilligungen für
 Übermasse und Übergewichte im grenzüberschreitenden
 Verkehr (Art. 78 Abs. 2, 79 Abs. 3 und 80 Abs. 4 der
-Verkehrsregelnverordnung vom 13. Nov. 196216, VRV)
+Verkehrsregelnverordnung vom 13. Nov. 196217, VRV)
 
 1.1
 
@@ -371,17 +372,17 @@ Rückfahrt)
 3
 
 Erteilung und Verweigerung von Bewilligungen nach der
-Verordnung vom 29. November 200217 über die
+Verordnung vom 29. November 200218 über die
 Beförderung gefährlicher Güter auf der Strasse (SDR)
 
 3.1
 
 Für Ausnahmen in besonderen Fällen (Art. 5 Abs. 2)
 
-15
-
 16
+
 17
+18
 
 400.––
 
