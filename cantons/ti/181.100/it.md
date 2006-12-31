@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "181.100"
 title: "Legge organica comunale"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/108963/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108970/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20495"
 format: "pdf"
 ---
@@ -286,8 +286,10 @@ Casi di collisione
 Art. 3222) 1Un cittadino non può prendere parte alle discussioni e al voto su oggetti che riguardano il suo
 personale interesse o quello di suoi parenti, secondo l’art. 83.
 2Il cpv. 1 non si applica nell’ambito della procedura di approvazione del piano regolatore.
-3Per uguale titolo sono esclusi dalla discussione e dal voto i suoi parenti nei seguenti gradi: coniuge,
-genitori, figli, fratelli, zii, nipoti consanguinei, cognati, suoceri, generi e nuore.
+3
+Per uguale titolo sono esclusi dalla discussione e dal voto i suoi parenti nei seguenti gradi: coniuge,
+partner registrato, convivente di fatto, genitori, ﬁgli, fratelli, zii, nipoti consanguinei, cognati, suoceri, generi e
+nuore.23)
 4L’interesse di un ente di diritto pubblico non determina la collisione di interessi nei suoi membri.
 5La collisione esiste invece per gli amministratori di persone giuridiche aventi scopo di lucro.
 Messaggi e rapporti
@@ -296,7 +298,7 @@ I messaggi del municipio e i rapporti delle commissioni devono essere motivati p
 consultabili in cancelleria almeno sette giorni prima dell’assemblea chiamata a discuterli.
 Commissioni permanenti.
 Composizione, convocazione e funzionamento
-Art. 3423) Il regolamento comunale stabilisce le commissioni permanenti, il numero dei membri, ritenuto
+Art. 3424) Il regolamento comunale stabilisce le commissioni permanenti, il numero dei membri, ritenuto
 un minimo di tre, e dei supplenti, le forme di convocazione ed il funzionamento delle commissioni, rispettati
 gli articoli 70, 71, 72 e 73.
 Commissioni speciali
@@ -308,13 +310,13 @@ Interpellanze
 Art. 36
 oggetti dell’amministrazione comunale.
 2Il municipio risponde immediatamente o alla prossima assemblea.
+
 3Se l’interpellanza perviene in forma scritta almeno sette giorni prima dell’assemblea, il municipio è tenuto a
+
 rispondere nel corso della stessa.
-
 4L’interpellanza si ritiene evasa con la risposta del municipio. L’interpellante può dichiararsi soddisfatto o
-
 insoddisfatto; sono consentite una breve replica dell’interpellante e la duplica del municipale.
-Vi può essere una discussione generale se l’assemblea lo decide. 24)
+Vi può essere una discussione generale se l’assemblea lo decide. 25)
 Mozioni
 1Ogni cittadino, esaurito l’ordine del giorno, può presentare per iscritto, nella forma della
 Art. 37
@@ -326,9 +328,9 @@ accetta la proposta in via preliminare; in caso di accettazione designa una comm
 proposta, fissando un termine per la presentazione di un preavviso scritto.
 5Se la mozione è demandata ad una commissione speciale il mozionante ne farà parte. In ogni caso ha
 diritto di essere sentito.
-Proposte di emendamento25)
+Proposte di emendamento26)
 1
-Art. 3826)
+Art. 3827)
 Nessuna proposta può essere esaminata dall’assemblea senza il preavviso municipale.
 2
 È possibile presentare proposte di emendamento relative ad un oggetto all’ordine del giorno. Le proposte
@@ -336,26 +338,26 @@ marginali possono essere decise seduta stante.
 Le proposte sostanziali, se contenute in un rapporto di una commissione del consiglio comunale incaricata
 dell’esame del messaggio municipale, se condivise dal Municipio, possono essere decise seduta stante.
 Negli altri casi l’oggetto deve essere rinviato in Municipio aﬃnché licenzi un messaggio in merito nel termine
-di 6 mesi.27)
+di 6 mesi.28)
 3
 Le deliberazioni adottate dall’organo legislativo convocato ai sensi degli art. 19 e 50 cpv. 1 lett. b) sono
 assoggettate alla procedura di rinvio di cui al cpv. 2 ultima frase per le proposte di emendamento a
-carattere sostanziale.28)
+carattere sostanziale.29)
 Revoca di risoluzioni
 1L’assemblea può revocare una risoluzione riservati i diritti dei terzi.
 Art. 39
 2La revoca può essere proposta dal municipio o dai cittadini nelle forme dell’iniziativa popolare nei modi
-stabiliti dall’art. 19 cpv. 3.29)
+stabiliti dall’art. 19 cpv. 3.30)
 3Per la revoca occorre la maggioranza dei due terzi dei votanti, e, in ogni caso, il voto aﬀermativo di almeno
 la metà dei cittadini presenti al momento della votazione.
 Art. 40
 
-...30)
+...31)
 
 Pubblicazione delle risoluzioni
 1Il presidente, entro cinque giorni, pubblica all’albo comunale le risoluzioni dell’assemblea con
 Art. 41
-l’indicazione dei mezzi e dei termini di ricorso.31)
+l’indicazione dei mezzi e dei termini di ricorso.32)
 2I termini decorrono dalla data di pubblicazione.
 CAPITOLO III
 Il consiglio comunale
@@ -366,19 +368,20 @@ consiglio comunale con un numero di membri non inferiore a 15 e non superiore a 
 5000 abitanti devono avere almeno 30 consiglieri comunali.
 2Il consiglio esercita gli attributi dell’assemblea (art. 13) riservato il diritto di referendum e di iniziativa.
 3Il consiglio comunale può dotarsi di norme di funzionamento interne a completazione delle disposizioni
-della presente legge.32)
+della presente legge.33)
 Eleggibilità
 1Sono eleggibili in consiglio comunale i cittadini del comune.
 Art. 43
 2La carica è incompatibile con quella di consigliere di Stato, di municipale o supplente e di dipendente del
 comune e delle sue aziende.
+
 3Possono pure fare parte del consiglio comunale i docenti di ogni ordine e i cittadini nominati dal comune
+
 con funzioni accessorie e non permanenti o che svolgono per incarico del Cantone o della Confederazione
 mansioni accessorie nell’ambito dell’amministrazione.
-
 Art. 44
 
-…33)
+…34)
 
 Dimissioni
 Art. 45
@@ -390,8 +393,8 @@ Art. 46
 proclamazione dei risultati.
 2La seduta è aperta dal consigliere anziano per età, il quale chiama a formare l’uﬃcio provvisorio due
 scrutatori.
-Dichiarazione di fedeltà alla Costituzione ed alle leggi 34)
-Art. 4735) I membri del Consiglio comunale assumono la carica con il rilascio della dichiarazione di fedeltà
+Dichiarazione di fedeltà alla Costituzione ed alle leggi 35)
+Art. 4736) I membri del Consiglio comunale assumono la carica con il rilascio della dichiarazione di fedeltà
 alla Costituzione ed alle leggi, ﬁrmando il relativo attestato che viene loro consegnato dall’Autorità
 designata.
 Ufficio presidenziale
@@ -410,47 +413,48 @@ regolamento comunale.
 2La prima è convocata entro il 30 aprile e si occupa principalmente della gestione dell’esercizio precedente.
 3La seconda, da tenersi entro il 31 dicembre, si occupa in ogni caso del preventivo dell’anno seguente.
 4Il presidente del consiglio comunale, d’intesa con il municipio, per giustiﬁcati motivi può prorogare di due
-mesi al massimo i termini di cui ai cpv. 2 e 3. In caso di disaccordo decide il Dipartimento.36)
+mesi al massimo i termini di cui ai cpv. 2 e 3. In caso di disaccordo decide il Dipartimento. 37)
 5Il Dipartimento, su istanza motivata del presidente, può prorogare eccezionalmente i termini di cui al cpv.
-4.37)
+4.38)
 Sessioni straordinarie
 1Il consiglio comunale si riunisce in sessione straordinaria:
 Art. 50
 a) se il municipio lo ritiene opportuno;
 b) se almeno un terzo dei consiglieri ne fa domanda scritta e motivata al presidente.
 2Il presidente decide sulla regolarità e sulla ricevibilità della domanda; d’accordo con il municipio ﬁssa la
-data della sessione e ne ordina la convocazione. In caso di disaccordo prevale l’opinione del presidente.38)
+data della sessione e ne ordina la convocazione. In caso di disaccordo prevale l’opinione del presidente.39)
 3Le deliberazioni delle sedute convocate ai sensi della lett. b) sono assoggettate alla procedura di rinvio al
-municipio prevista dall’art. 38 cpv. 2 per le proposte a carattere sostanziale.39)
+municipio prevista dall’art. 38 cpv. 2 per le proposte a carattere sostanziale.40)
 Modo di convocazione
 1Le sessioni ordinarie e straordinarie sono convocate dal presidente d’intesa con il municipio,
 Art. 51
 con avviso all’albo comunale e comunicazione personale scritta ad ogni consigliere con l’indicazione del
 luogo, dell’ora e dell’ordine del giorno. In caso di disaccordo sulla data di convocazione del consiglio
-comunale, prevale l’opinione del presidente.40)
+comunale, prevale l’opinione del presidente.41)
 2La convocazione deve avvenire con un preavviso di sette giorni salvo in caso d’urgenza, da riconoscersi
-dal municipio e dal presidente.41)
+dal municipio e dal presidente.42)
 3La convocazione d’urgenza deve pervenire ai consiglieri entro il giorno antecedente la riunione.
 Luogo
-Art. 52
-2...43)
 
-1Le sedute sono tenute nel luogo stabilito dal regolamento comunale. 42)
+Art. 52
+2...44)
+
+1Le sedute sono tenute nel luogo stabilito dal regolamento comunale. 43)
 
 Frequenza. Sanzioni
 1La partecipazione alle sedute è obbligatoria.
 Art. 53
-2...44)
-3...45)
+2...45)
+3...46)
 4Se il consigliere comunale si sottrae, senza legittimo motivo, in modo deliberato e continuo ai doveri della
-propria carica, il presidente deve segnalare il caso all’autorità di vigilanza.46)
+propria carica, il presidente deve segnalare il caso all’autorità di vigilanza.47)
 Riconvocazione. Sanzione
 1Il consiglio comunale non può deliberare se non è presente la maggioranza assoluta dei suoi
 Art. 54
 membri.
 2Se il consiglio comunale non può deliberare per mancanza del numero legale, il presidente procede ad una
-nuova convocazione.47)
-3...48)
+nuova convocazione.48)
+3...49)
 4Se per due volte consecutive il consiglio non può deliberare per mancanza del numero legale, si procede
 come all’art. 53 cpv. 4.
 Funzionamento
@@ -458,13 +462,13 @@ Funzionamento
 Art. 55
 2Il municipio vi partecipa in corpore o con una delegazione, senza diritto di voto.
 3Il sindaco e i municipali possono prendere parte alla discussione solo a nome del municipio e a sostegno
-delle proposte municipali.49)
+delle proposte municipali.50)
 4Per il mantenimento dell’ordine, il comportamento del pubblico, l’esclusione dei contravventori e la
 sospensione delle sedute valgono le disposizioni degli art. 26 e 27.
 Messaggi municipali
 1I messaggi al consiglio comunale, motivati per iscritto, devono essere trasmessi
 Art. 56
-immediatamente ai consiglieri comunali, almeno trenta giorni prima della seduta.50)
+immediatamente ai consiglieri comunali, almeno trenta giorni prima della seduta.51)
 2Salvo i casi dove è domandata e concessa l’urgenza, i messaggi non possono venir discussi e votati se
 non dopo esame e preavviso di una commissione del consiglio comunale.
 Ritiro
@@ -473,10 +477,10 @@ I messaggi, ad eccezione di quelli sui conti, possono essere ritirati prima dell
 consiglio comunale.
 Art. 58
 
-...51)
+...52)
 
-Urgenza ed emendamenti 52)
-Art. 5953) 1Il consiglio comunale non può deliberare su oggetti non compresi nell’ordine del giorno, se non
+Urgenza ed emendamenti 53)
+Art. 5954) 1Il consiglio comunale non può deliberare su oggetti non compresi nell’ordine del giorno, se non
 è accolta l’urgenza dalla maggioranza assoluta dei membri. L’urgenza non può essere dichiarata per le
 mozioni.
 2Per le proposte di emendamento formulate su oggetti all’ordine del giorno è applicabile la procedura di cui
@@ -494,18 +498,18 @@ a) maggioranza semplice
 Art. 61
 almeno un terzo dei membri del consiglio.
 b) maggioranza qualificata
+
 2Gli oggetti di cui alle lett. d, e, g, h, i, l dell’art. 13 devono raccogliere il voto aﬀermativo della maggioranza
+
 assoluta dei membri del consiglio.
 3In caso di parità, nelle risoluzioni di cui al cpv. 1, la votazione viene ripetuta nella seduta successiva; se il
 risultato è ancora di parità o se il numero dei voti necessari non è raggiunto, la proposta si ritiene respinta.
-
 4I consiglieri esclusi dal voto in forza dell’art. 32 non sono computati nel numero dei presenti.
-
 Verbale:
 a) contenuto
 b) approvazione
 1Il segretario comunale è responsabile della tenuta del verbale; esso viene redatto in
-Art. 6254)
+Art. 6255)
 conformità all’art. 24.
 2Il contenuto relativo all’art. 24 lett. c) deve essere letto e approvato alla fine di ogni trattanda.
 3Le risoluzioni sono firmate dal presidente, dal segretario e dagli scrutatori alla fine di seduta.
@@ -533,9 +537,9 @@ Art. 66
 giorni prima della seduta, è tenuto a rispondere nella seduta stessa.
 4L’interpellanza si ritiene evasa con la risposta municipale. L’interpellante può dichiararsi soddisfatto o
 insoddisfatto; sono consentite una breve replica dell’interpellante e la duplica del municipale.
-Vi può essere una discussione generale se il consiglio comunale lo decide. 55)
+Vi può essere una discussione generale se il consiglio comunale lo decide. 56)
 Mozioni
-Art. 6756) 1Ogni consigliere può presentare per iscritto, nella forma della mozione, proposte su oggetti di
+Art. 6757) 1Ogni consigliere può presentare per iscritto, nella forma della mozione, proposte su oggetti di
 competenza del consiglio comunale che non sono all’ordine del giorno.
 2Esse devono essere immediatamente demandate per esame ad una commissione permanente o speciale,
 ritenuta la facoltà del municipio di allestire entro il termine di sei mesi:
@@ -555,10 +559,10 @@ Commissioni permanenti
 Art. 68
 gestione e le altre commissioni permanenti previste dal regolamento comunale.
 2Quando il consiglio comunale ha 30 o più membri le commissioni permanenti devono essere composte di
-almeno sette membri.57)
+
+almeno sette membri.58)
 3Il regolamento comunale stabilisce il numero dei membri, le forme di convocazione ed il funzionamento.
 Commissioni speciali
-
 Art. 69
 È facoltà del consiglio comunale di nominare in ogni tempo commissioni speciali per l’esame di
 determinati problemi.
@@ -569,7 +573,7 @@ Art. 70
 presidente o di chi ne fa le veci.
 Rapporti
 1La commissione allestisce rapporto scritto con le relative proposte e lo deposita presso la
-Art. 7158)
+Art. 7159)
 cancelleria almeno sette giorni prima della seduta dell’assemblea rispettivamente del consiglio comunale.
 2La cancelleria trasmette immediatamente i rapporti al municipio e ai singoli consiglieri comunali.
 3Possono essere presentati uno o più rapporti di minoranza.
@@ -578,7 +582,7 @@ Commissione della gestione Competenze
 Art. 72
 2Il regolamento comunale o, di volta in volta, il consiglio comunale, possono affidarle altri compiti.
 Rappresentanza proporzionale
-Art. 7359) 1Nelle commissioni devono essere rappresentati proporzionalmente i gruppi di cui si compone il
+Art. 7360) 1Nelle commissioni devono essere rappresentati proporzionalmente i gruppi di cui si compone il
 consiglio; per i supplenti vale quanto prescritto dal regolamento comunale.
 2Il gruppo è costituito da tre o più consiglieri eletti sulla stessa lista o liste congiunte.
 3I consiglieri appartenenti a liste con un numero di eletti insuﬃciente per formare gruppo possono costituire
@@ -586,7 +590,7 @@ gruppi misti.
 4La formazione di un gruppo misto deve essere comunicata alla cancelleria comunale almeno cinque giorni
 prima della seduta costitutiva.
 5I seggi sono ripartiti proporzionalmente tra i gruppi secondo il sistema di riparto stabilito dalla legge
-sull’esercizio del diritto di voto, sulle votazioni 60)e sulle elezioni con la variante che anche i gruppi i quali
+sull’esercizio del diritto di voto, sulle votazioni 61)e sulle elezioni con la variante che anche i gruppi i quali
 non hanno raggiunto il quoziente partecipano al riparto in forza della maggiore frazione.
 6I membri sono designati dai rispettivi gruppi; qualora il numero dei designati diﬀerisse dal numero dei seggi
 di diritto decide il consiglio comunale.
@@ -594,50 +598,52 @@ Pubblicazione delle risoluzioni
 1Il presidente pubblica entro cinque giorni all’albo comunale le risoluzioni del consiglio comunale
 Art. 74
 con l’indicazione dei mezzi e dei termini di ricorso nonché dei termini per l’esercizio del diritto di
-referendum.61)
+referendum.62)
 2I termini decorrono dalla data di pubblicazione.
 Referendum
 1
 Art. 75
 Sono soggette a referendum le risoluzioni del Consiglio comunale di cui alle lett. a, d, e, g, h, i
 dell’art. 13, come pure nei casi stabiliti da leggi speciali, quando ciò sia domandato da almeno 1/5 dei
-cittadini, ritenuto un massimo di 3500 cittadini.62)
+cittadini, ritenuto un massimo di 3500 cittadini.63)
 2
 Nel computo del numero si tiene conto dei cittadini iscritti nel catalogo al momento della pubblicazione
-della risoluzione all’albo comunale, esclusi i cittadini all’estero.63)
+della risoluzione all’albo comunale, esclusi i cittadini all’estero.64)
 3
 La domanda di referendum dev’essere presentata per iscritto al Municipio entro un mese dalla data di
 pubblicazione della risoluzione all’albo comunale e indicare la risoluzione per la quale il referendum è
-chiesto.64)
+chiesto.65)
 4Entro un mese dalla presentazione, il municipio esamina se la domanda è regolare e ricevibile e pubblica
-all’albo la sua decisione.65)
+all’albo la sua decisione.66)
 5Riconosciute la regolarità e la ricevibilità, esso sottopone la risoluzione alla votazione popolare non prima
-di un mese, né più tardi di quattro mesi dalla pubblicazione all’albo della decisione.66)
+di un mese, né più tardi di quattro mesi dalla pubblicazione all’albo della decisione.67)
 Iniziativa
-Art. 7667) 1Per iniziativa popolare possono essere fatte proposte sugli oggetti di cui alle lett. a, d, e, g, h, i
+Art. 7668)
+
+1Per iniziativa popolare possono essere fatte proposte sugli oggetti di cui alle lett. a, d, e, g, h, i
+
 dell’art. 13, come pure nei casi stabiliti da leggi speciali.
 2I cittadini che intendono proporre un’iniziativa popolare devono depositare il testo, ﬁrmato almeno da tre
 promotori, presso la cancelleria comunale che ne farà immediata pubblicazione all’albo.
 I promotori designano un loro rappresentante autorizzato a ricevere le comunicazioni uﬃciali ed a ritirare
-
 l’iniziativa in qualsiasi momento, al più tardi entro otto giorni dalle deliberazioni del consiglio comunale.
 La raccolta delle ﬁrme deve avvenire entro sessanta giorni dal deposito dell’iniziativa alla cancelleria
 comunale.
 3
 La domanda dev’essere presentata per iscritto al Municipio, ﬁrmata da almeno 1/5 dei cittadini, ritenuto un
-massimo di 3500 cittadini.68)
+massimo di 3500 cittadini.69)
 4Nel computo del numero si tiene conto dei cittadini iscritti nel catalogo al momento del deposito del testo
-da parte dei promotori, esclusi i cittadini all’estero.69)
+da parte dei promotori, esclusi i cittadini all’estero.70)
 5
 Entro un mese dalla presentazione, il municipio esamina se la domanda è regolare e ricevibile e pubblica
 all’albo la sua decisione. Entro sessanta giorni dalla pubblicazione, il municipio la sottopone al Consiglio
-comunale, accompagnandola eventualmente con un controprogetto.70)
+comunale, accompagnandola eventualmente con un controprogetto.71)
 6
-Se si tratta di normativa legislativa, essa può essere presentata in forma generica o in forma elaborata. 71)
+Se si tratta di normativa legislativa, essa può essere presentata in forma generica o in forma elaborata. 72)
 Esame e decisione del
-Consiglio comunale72)
+Consiglio comunale73)
 1
-Art. 7773)
+Art. 7774)
 Il Consiglio comunale decide previo esame e preavviso di una sua commissione, sulla
 domanda di iniziativa entro quattro mesi dalla pubblicazione all’albo della decisione di regolarità e ricevibilità
 della domanda di iniziativa.
@@ -650,9 +656,9 @@ può in ogni caso presentare sue osservazioni scritte sull’iniziativa e sul co
 del Consiglio comunale.
 Votazione popolare
 1
-Art. 77a74) Se il Consiglio comunale aderisce all’iniziativa questa si ritiene accolta e la consultazione non
+Art. 77a75) Se il Consiglio comunale aderisce all’iniziativa questa si ritiene accolta e la consultazione non
 ha luogo. Se non aderisce, è sottoposta a votazione popolare non prima di un mese né più tardi di quattro
-mesi dalla pubblicazione della risoluzione del Consiglio comunale.75)
+mesi dalla pubblicazione della risoluzione del Consiglio comunale.76)
 2Se all’iniziativa popolare il Consiglio comunale contrappone un proprio progetto, i cittadini aventi diritto di
 voto devono decidere, in un’unica votazione, se preferiscono l’iniziativa o il controprogetto al diritto vigente;
 hanno pure la facoltà di accettare o respingere entrambe le proposte e di esprimere la loro preferenza nel
@@ -668,10 +674,10 @@ Art. 78
 controprogetto, sia incondizionatamente.
 2Per essere valida l’autorizzazione deve essere menzionata nelle liste destinate alla raccolta delle firme.
 3L’iniziativa può essere ritirata in qualsiasi tempo, ma al più tardi entro otto giorni dalla pubblicazione
-all’albo comunale della risoluzione del consiglio comunale di non adesione all’iniziativa.76)
+all’albo comunale della risoluzione del consiglio comunale di non adesione all’iniziativa.77)
 4Il sindaco pubblica immediatamente all’albo comunale il ritiro dell’iniziativa.
-Norme sussidiarie77)
-Art. 7978) Per la presentazione delle domande di iniziativa e di referendum, la raccolta, il deposito ed il
+Norme sussidiarie78)
+Art. 7979) Per la presentazione delle domande di iniziativa e di referendum, la raccolta, il deposito ed il
 controllo delle ﬁrme, come pure per le votazioni sono applicabili per analogia le norme della Legge
 sull’esercizio dei diritti politici.
 CAPITOLO IV
@@ -679,10 +685,11 @@ Il municipio
 Numero e composizione
 1Il municipio amministra il comune.
 Art. 80
+
 2Esso si compone di un numero dispari di membri, scelti fra i cittadini del comune, ritenuto un massimo di
+
 sette.
 3La carica è obbligatoria.
-
 Supplenti
 1Nei comuni ove esiste un municipio di tre membri sono designati due supplenti.
 Art. 81
@@ -693,24 +700,24 @@ a) per carica
 Art. 82
 Non possono assumere la carica di municipale:
 a) i consiglieri di Stato e il cancelliere dello Stato;
-b) i magistrati dell’ordine giudiziario;79)
-c) ...80)
+b) i magistrati dell’ordine giudiziario;80)
+c) ...81)
 d) i docenti di nomina comunale;
 e) i dipendenti del comune e delle sue aziende.
 b) parentela
-1Non possono far parte dello stesso municipio coniugi, genitori e figli, fratelli, suoceri con generi e
+1
 Art. 83
-nuore, zii e nipoti consanguinei.
+Non possono far parte dello stesso municipio coniugi, partner registrati, conviventi di fatto,
+genitori e figli, fratelli, suoceri con generi e nuore, zii e nipoti consanguinei.82)
 2Questa norma si applica anche ai supplenti municipali.
 Art. 84
 
-…81)
+…83)
 
 Dimissioni
 1Sindaco, municipali e supplenti possono dimissionare dalla carica per giustiﬁcati motivi, in
 Art. 85
-82)
-particolare:
+particolare:84)
 a) l’aver coperto la carica l’intero quadriennio immediatamente precedente;
 b) l’età di 65 anni;
 c) un’infermità che la rende eccessivamente gravosa o altro motivo grave.
@@ -723,10 +730,10 @@ dopo due mesi dalla presentazione.
 municipio, con suo preavviso, al Consiglio di Stato che decide inappellabilmente.
 Art. 87
 
-…83)
+…85)
 
-Durata della carica84)
-Art. 8885) 1Il Sindaco, i municipali e i supplenti stanno in carica quattro anni e sono sempre rieleggibili.
+Durata della carica86)
+Art. 8887) 1Il Sindaco, i municipali e i supplenti stanno in carica quattro anni e sono sempre rieleggibili.
 2Essi assumono la carica rilasciando davanti al Giudice di pace la dichiarazione di fedeltà alla Costituzione
 ed alle leggi.
 Seduta costitutiva
@@ -743,12 +750,12 @@ Art. 90
 Delegazioni e commissioni
 1Il municipio nomina le commissioni e delegazioni imposte dalla legge o dal regolamento e ogni
 Art. 91
+
 altra che si rendesse necessaria per il controllo di speciali rami dell’amministrazione e per lo studio di
 oggetti di particolare importanza.
-2Di ogni commissione e delegazione deve far parte un municipale, di regola in qualità di presidente. 86)
+2Di ogni commissione e delegazione deve far parte un municipale, di regola in qualità di presidente. 88)
 3Riservate le competenze stabilite da leggi speciali, il municipio decide sull’opportunità di avvalersi del
-
-supporto consultivo delle commissioni e delle delegazioni.87)
+supporto consultivo delle commissioni e delle delegazioni.89)
 4Le commissioni e le delegazioni tengono un verbale delle proprie sedute.
 Luogo delle sedute
 1Le sedute municipali devono essere tenute nel locale a ciò destinato, non di uso privato.
@@ -762,7 +769,7 @@ Art. 93
 a) quando lo reputa necessario;
 b) su istanza di almeno un terzo dei municipali.
 In quest’ultimo caso il sindaco vi dà seguito entro tre giorni, sotto comminatoria delle sanzioni disciplinari di
-cui all’art. 197.88)
+cui all’art. 197.90)
 3Se il termine trascorre infruttuoso la convocazione può essere fatta dal vicesindaco o da un municipale.
 Validità della seduta
 1Il municipio può validamente deliberare se interviene alla seduta almeno la maggioranza
@@ -786,7 +793,7 @@ dai municipali mancanti.
 Frequenza e sanzioni
 1La partecipazione alle sedute è obbligatoria.
 Art. 96
-2...89)
+2...91)
 3Se l’assenza continua si applica l’art. 87.
 Difetto della maggioranza assoluta
 Art. 97
@@ -803,11 +810,12 @@ Art. 98
 municipali.
 4Le votazioni avvengono in forma aperta; se esperite per appello nominale, i municipali votano in ordine
 inverso rispetto all’anzianità di carica subordinatamente per età e il sindaco per ultimo.
+
 5Le nomine di competenza devono svolgersi a voto segreto, se un municipale lo richiede.
+
 Validità delle risoluzioni
 1Le risoluzioni del municipio sono prese a maggioranza dei presenti; i municipali non possono
 Art. 99
-
 astenersi dal voto.
 2Se vi sono più proposte si procede con votazioni eventuali.
 3In caso di parità di voti viene esperita una seconda votazione in una seduta successiva.
@@ -848,12 +856,12 @@ l’amministrazione comunale.
 oggetti di loro pertinenza, durante il periodo che intercorre tra l’invio del messaggio e la consegna del
 rapporto scritto.
 3Identico diritto compete alle commissioni municipali per oggetti di loro pertinenza durante il periodo che
-intercorre tra la convocazione e la riunione.90)
+intercorre tra la convocazione e la riunione.92)
 4Ogni cittadino può ottenere gli estratti delle risoluzioni municipali, di quelle dell’assemblea comunale e del
-consiglio comunale.91)
-5Pari diritto è riconosciuto ad ogni persona che dimostri un interesse legittimo. 92)
+consiglio comunale.93)
+5Pari diritto è riconosciuto ad ogni persona che dimostri un interesse legittimo. 94)
 6Gli estratti riferentesi a deliberazioni di carattere strettamente personale sono rilasciati se il richiedente
-dimostra un interesse diretto.93)
+dimostra un interesse diretto.95)
 Competenze generali
 Art. 106 Il municipio:
 a)
@@ -863,10 +871,13 @@ b) propone, esegue o fa eseguire le risoluzioni dell’assemblea e del consiglio
 c) informa sulle decisioni prese l’assemblea o il consiglio comunale quando ne è interpellato;
 d) svolge le mansioni conferitegli dalle leggi, dai decreti e dalle risoluzioni cantonali e federali, nonché dal
 regolamento comunale;
-e) tiene e aggiorna i cataloghi civici, il ruolo della popolazione e delle attività economiche e gli altri registri
-nelle forme previste dalle leggi e dai regolamenti.94)
-Polizia locale
 
+e)
+
+tiene e aggiorna i cataloghi civici, il ruolo della popolazione e delle attività economiche e gli altri registri
+nelle forme previste dalle leggi e dai regolamenti.96)
+
+Polizia locale
 Art. 107 1Il municipio esercita le funzioni di polizia locale.
 2Queste hanno specialmente per oggetto:
 a) il mantenimento dell’ordine e della tranquillità, la repressione delle azioni manifestamente illegali e le
@@ -909,8 +920,8 @@ h) amministra le aziende municipalizzate, i legati e i beni comunali e richiede 
 gestione se l’amministrazione è affidata a terzi;
 i) rilascia i certificati previsti dalle leggi e dai regolamenti.
 l) tutela gli interessi del comune e dei suoi organi nell’ambito di procedure civili, penali ed amministrative,
-informando l’assemblea o il consiglio comunale.95)
-2Il municipio esercita le competenze decisionali delegategli ai sensi dell’art. 13 cpv. 2. 96)
+informando l’assemblea o il consiglio comunale.97)
+2Il municipio esercita le competenze decisionali delegategli ai sensi dell’art. 13 cpv. 2. 98)
 Pubblicazioni delle risoluzioni
 Art. 111
 Il sindaco provvede entro cinque giorni, all’esposizione all’albo comunale delle risoluzioni la cui
@@ -922,22 +933,21 @@ Art. 113
 Art. 113a
 Art. 114
 
-...97)
-…98)
-…99)
+...99)
+…100)
+…101)
 
 Spese non preventivate
-Art. 115100) Fino ad un importo annuo complessivo stabilito dal regolamento comunale in rapporto
+
+Art. 115102) Fino ad un importo annuo complessivo stabilito dal regolamento comunale in rapporto
 all’importanza del bilancio del comune, comunque non superiore a fr. 50'000.--, il municipio può eﬀettuare
 spese correnti non preventivate.
 Tasse e indennità speciali
-
 1Per il rilascio di atti, documenti, estratti, duplicati e certiﬁcati, il municipio incassa tasse di
 Art. 116
 cancelleria, fissandone in via di ordinanza l’ammontare e le modalità di pagamento.
 2Il regolamento comunale ﬁssa l’ammontare delle indennità per prestazioni e interventi del comune richiesti
 da privati e che esulano dai normali compiti.
-
 Onorario e rimborso spese dei membri del municipio
 Art. 117
 Il regolamento comunale stabilisce il rimborso delle spese vive e la retribuzione spettante al
@@ -950,7 +960,7 @@ a) in genere
 1Il sindaco rappresenta il comune, presiede il municipio e dirige l’amministrazione con le
 Art. 118
 competenze conferite dalla legge.
-2 101)
+2 103)
 ...
 3Egli cura l’esecuzione delle risoluzioni municipali, vigila sull’attività dei dipendenti e, nei casi urgenti,
 
@@ -969,11 +979,11 @@ denuncia alle competenti autorità i reati di azione pubblica che si veriﬁcano
 comunale e prende i necessari provvedimenti per la conservazione degli elementi di prova ﬁno a che
 l’autorità assume inchiesta;
 d) firma, in unione al segretario comunale, gli atti del comune e provvede alla loro trasmissione;
-e) ordina l’esposizione degli atti governativi e del municipio ai sensi dell’art. 111; 102)
+e) ordina l’esposizione degli atti governativi e del municipio ai sensi dell’art. 111; 104)
 f) rilascia, in unione con il segretario, i certificati di domicilio e di capacità elettorale;
 g) prende i provvedimenti conferitegli dalla LAC.
 Supplenza del sindaco
-Art. 120103) In caso di assenza il Sindaco è supplito dal Vice Sindaco e, in assenza di questi, dal
+Art. 120105) In caso di assenza il Sindaco è supplito dal Vice Sindaco e, in assenza di questi, dal
 municipale più anziano per carica, subordinatamente per età.
 Casi urgenti
 Art. 121
@@ -982,8 +992,8 @@ provvedere in sua vece, facendo immediato rapporto al sindaco.
 Art. 122
 Art. 123
 
-...104)
-...105)
+...106)
+...107)
 CAPITOLO VI
 L’opzione
 
@@ -992,11 +1002,12 @@ Art. 124 1Chi, in seguito ad elezione o nomina, viene a trovarsi in un caso di i
 art. 43 e 82 deve optare per una delle cariche.
 2Se non opta entro quindici giorni si presume che abbia rinunciato alla carica o alle cariche di più recente
 elezione, rispettivamente nomina.
+
 3Il termine di quindici giorni decorre dalla proclamazione dell’elezione e dall’atto di nomina.
 4Nel caso di elezione simultanea alla carica di consigliere comunale e di municipale, l’opzione avviene a
+
 norma delle leggi elettorali.
 TITOLO III
-
 CAPITOLO I
 I dipendenti del comune
 In genere
@@ -1024,12 +1035,13 @@ Nullità della nomina
 Art. 128
 È nulla la nomina di dipendenti del comune fatta a condizioni diverse da quelle stabilite dalla
 legge o dai regolamenti oppure conseguita con manovre fraudolenti.
-Dichiarazione di fedeltà alla Costituzione ed alle leggi 106)
-Art. 129107) Prima di entrare in carica il segretario comunale e i dipendenti abilitati ad allestire perizie o
+Dichiarazione di fedeltà alla Costituzione
+ed alle leggi108)
+Art. 129109) Prima di entrare in carica il segretario comunale e i dipendenti abilitati ad allestire perizie o
 rapporti di contravvenzione, nonché quelli designati dal regolamento comunale rilasciano la dichiarazione di
 fedeltà alla Costituzione ed alle leggi, firmando il relativo attestato che viene loro consegnato dal Municipio.
 Periodo di prova
-Art. 130108) 1Per tutti i dipendenti di nuova nomina il primo anno di impiego è considerato periodo di prova.
+Art. 130110) 1Per tutti i dipendenti di nuova nomina il primo anno di impiego è considerato periodo di prova.
 2Per i dipendenti, la cui assunzione è subordinata al conseguimento di un attestato di idoneità, la durata del
 periodo di prova è prolungato fino al conseguimento di detto attestato.
 3Nei casi dubbi il municipio ha la facoltà di prolungare il periodo di prova sino ad un massimo di due anni.
@@ -1047,21 +1059,21 @@ Art. 133
 dipendente comunale per reati intenzionali d’azione pubblica, eccetto i casi di lieve entità o senza rilevanza
 per funzione.
 2La notiﬁca avviene subito dopo la contestazione al prevenuto dell’apertura del procedimento, salvo quando
+
 vi ostino speciali motivi d’inchiesta.
 Provvedimenti disciplinari
 Art. 134 1La violazione di doveri d’uﬃcio da parte dei dipendenti comunali, la trascuranza e la negligenza
 nell’adempimento delle mansioni loro assegnate, sono punite dal municipio con i seguenti provvedimenti
 disciplinari, riservata l’azione penale:
 a) l’ammonimento;
-
 b) la multa fino a fr. 500.--;
 c) il collocamento temporaneo in situazione provvisoria;
 d) il trasferimento ad altra funzione;
 e) la sospensione dall’impiego per un periodo massimo di tre mesi;
 f) il licenziamento.
-2L’applicazione delle sanzioni disciplinari è preceduta da un’inchiesta. 109)
+2L’applicazione delle sanzioni disciplinari è preceduta da un’inchiesta. 111)
 3Il dipendente ha diritto di giustificarsi e di farsi assistere.
-4Le sanzioni sono motivate e comunicate per scritto all’interessato. 110)
+4Le sanzioni sono motivate e comunicate per scritto all’interessato. 112)
 5I provvedimenti disciplinari di cui alle lett. a) e b) ﬁno a fr. 100.- sono applicati inappellabilmente dal
 municipio.
 6Contro i rimanenti provvedimenti è dato ricorso entro quindici giorni al Consiglio di Stato, la cui decisione è
@@ -1075,7 +1087,7 @@ Art. 135
 comunale o dal regolamento organico dei dipendenti.
 2Oltre alle disposizioni della presente legge il regolamento deve stabilire le funzioni, i requisiti per la nomina,
 gli stipendi, gli obblighi e i doveri di servizio, le prestazioni sociali e la prestazione di cauzioni.
-3In deroga alle disposizioni di questo titolo, i comuni possono adottare le disposizioni della LORD. 111)
+3In deroga alle disposizioni di questo titolo, i comuni possono adottare le disposizioni della LORD. 113)
 Dipendenti delle aziende municipalizzate
 Art. 136
 Ai dipendenti delle aziende municipalizzate si applicano le norme della presente legge; sono
@@ -1084,7 +1096,7 @@ CAPITOLO II
 Il segretario comunale
 Competenze:
 a) in genere
-Art. 137 1Il Segretario è responsabile della cancelleria comunale ed è capo del personale. 112)
+Art. 137 1Il Segretario è responsabile della cancelleria comunale ed è capo del personale. 114)
 2Egli dirige, sorveglia, coordina ed esegue i lavori amministrativi a lui aﬃdati dalle leggi, dai regolamenti o
 richiesti dal municipio e dal sindaco.
 b) in particolare
@@ -1096,20 +1108,21 @@ c) è responsabile dell’archivio e della conservazione di tutti i documenti de
 d) esercita le funzoni attribuitegli dalla LAC.
 Incompatibilità
 Art. 139 1Il segretario è soggetto all’incompatibilità d’uﬃcio stabilita per i membri del municipio alle lettere
-a) e b) dell’art. 82.113)
-2La carica è inoltre incompatibile per parentela nei confronti del sindaco per i casi di cui all’art. 83 e,
-limitatamente al primo grado ed al coniuge, anche nei confronti dei municipali. In questi casi egli decade
-immediatamente dalla carica.
+a) e b) dell’art. 82.115)
+2
+La carica è inoltre incompatibile per parentela nei confronti del sindaco per i casi di cui all’art. 83 e,
+limitatamente al primo grado, al coniuge, al partner registrato e al convivente di fatto, anche nei confronti
+dei municipali. In questi casi egli decade immediatamente dalla carica.116)
 Collisione di interesse
 Art. 140 In caso di collisione d’interessi personali o di un suo congiunto nei gradi contemplati dall’art. 83 il
 segretario non può essere presente alla seduta del municipio.
+
 Supplenza
 1In caso di impedimento o di assenza temporanea il segretario è supplito da una persona
 Art. 141
 designata dal municipio.
 2Quando la carica di segretario comunale diviene vacante il municipio è tenuto a provvedere, entro tre mesi,
 alla nomina di un nuovo titolare.
-
 Attestato di abilitazione
 Art. 142 Il Consiglio di Stato conferisce un attestato di abilitazione per la carica di segretario comunale ai
 candidati che superano un esame secondo le modalità previste dal regolamento di applicazione.
@@ -1148,23 +1161,25 @@ b) i motivi della multa;
 c) l’indicazione delle norme di legge o di regolamento violate e di quella che reprime la trasgressione;
 d) l’indicazione dei mezzi e dei termini di ricorso.
 2La decisione di multa è appellabile al Consiglio di Stato.
-3Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo. 114)
+3Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo. 117)
 4La decisione di abbandono del procedimento contravvenzionale dev’essere notificata al denunciato.
 Prescrizione
-Art. 149 1L’azione contravvenzionale come pure la pena si prescrivono, ciascuna, in due anni.
-2Per la decorrenza dei termini fanno stato le modalità ﬁssate dal decreto legislativo che regola la
-prescrizione in materia di contravvenzione.
+Art. 149118) Per la prescrizione è applicabile la Legge di procedura per le contravvenzioni.
 Pagamento e commutazione
 Art. 150 1Le multe devono essere pagate entro un mese da quando sono definitive.
 2Il municipio può concedere una proroga non superiore a due mesi o accordare la possibilità di pagamento
 a rate nel termine massimo di sei mesi.
 3Se la multa non è pagata tempestivamente, il municipio procede in via esecutiva.
-4Non essendo possibile l’incasso, il Dipartimento, su istanza del municipio e previa diﬃda di 10 giorni,
-commuta la multa in arresto in ragione di un giorno ogni fr. 30.- e per un massimo di tre mesi
-comunicandolo per esecuzione all’autorità competente.
-5Contro la decisione di commutazione della multa in arresto è ammesso il ricorso al Tribunale cantonale
-amministrativo entro 15 giorni dall’intimazione.115)
+4
 
+4
+
+Non essendo possibile l’incasso, il Giudice dell’applicazione della pena, su istanza del municipio e previa
+diﬃda di 10 giorni, commuta la multa in pena detentiva sostitutiva ﬁno a un massimo di tre mesi con
+comunicazione all’autorità di esecuzione.119)120)
+5
+Contro la decisione di commutazione della multa il condannato e il municipio possono interporre ricorso
+alla Camera dei ricorsi penali giusta l’art. 341 del codice di procedura penale.121)122)
 TITOLO V
 Funzionamento amministrativo del comune
 CAPITOLO I
@@ -1194,7 +1209,7 @@ Art. 155
 importanti beni amministrativi e patrimoniali, nonché beni sussidiati, con durata d’utilizzazione di più anni.
 2Esso deve indicare l’investimento lordo e netto.
 Piano finanziario
-Art. 156116) 1Il comune può dotarsi di un piano ﬁnanziario, allestito dal municipio, che contenga le
+Art. 156123) 1Il comune può dotarsi di un piano ﬁnanziario, allestito dal municipio, che contenga le
 indicazioni:
 a) sulle spese e ricavi della gestione corrente;
 b) sugli investimenti;
@@ -1203,7 +1218,7 @@ d) sull’evoluzione del patrimonio, dei debiti e del capitale proprio.
 2Per il comune con oltre 500 abitanti il piano finanziario è obbligatorio.
 3Il piano finanziario deve essere sottoposto per discussioni all’assemblea o al consiglio comunale.
 Contenuto del preventivo
-Art. 157117) 1Il preventivo deve contenere le previsioni sui ricavi, sulle spese di gestione corrente con
+Art. 157124) 1Il preventivo deve contenere le previsioni sui ricavi, sulle spese di gestione corrente con
 esplicita indicazione del fabbisogno. Deve inoltre dare indicazioni sul gettito dell’imposta comunale,
 determinando il presumibile risultato d’esercizio.
 2Esso deve inoltre dare indicazioni sulla situazione delle entrate e delle uscite del conto investimenti per
@@ -1215,12 +1230,12 @@ differenziati a seconda del genere d’investimento.
 2In ogni caso il totale degli ammortamenti non può risultare inferiore al 5% della sostanza ammortizzabile
 allibrata a bilancio.
 3Questa spesa, unitamente a quella degli interessi del debito comunale, deve essere iscritta nel preventivo
+
 del conto gestione corrente.
 Contenuto della sostanza ammortizzabile
 Art. 159
 La sostanza ammortizzabile si compone di beni d’investimento mobili e immobili, di contributi
 per investimenti e delle altre spese di ogni genere, iscritte nelle attività di bilancio.
-
 Bilancio patrimoniale
 1Gli attivi sono classiﬁcati in modo da indicare i beni patrimoniali, i beni amministrativi e
 Art. 160
@@ -1235,7 +1250,7 @@ patrimoniali allibrati a bilancio.
 2L’autoﬁnanziamento è la somma algebrica degli ammortamenti sui beni amministrativi e dell’avanzo o del
 disavanzo del conto di gestione corrente.
 3Il municipio provvede a contrarre i prestiti necessari a sopperire al fabbisogno di liquidità non coperto
-dall’autofinanziamento.118)
+dall’autofinanziamento.125)
 Moltiplicatore
 1Il moltiplicatore è il rapporto percentuale tra il fabbisogno ed il gettito dell’imposta cantonale
 Art. 162
@@ -1243,7 +1258,7 @@ base.
 2Il municipio lo stabilisce annualmente, dopo l’approvazione del conto consuntivo dell’anno precedente,
 secondo i seguenti criteri:
 a) aggiorna, se necessario, il fabbisogno di preventivo;
-b) tiene conto dell’ammontare del capitale proprio e del disavanzo degli esercizi precedenti; 119)
+b) tiene conto dell’ammontare del capitale proprio e del disavanzo degli esercizi precedenti; 126)
 c) deduce l’imposta personale e l’imposta immobiliare.
 Deliberazioni sul preventivo
 Art. 163 1L’assemblea o il consiglio comunale esamina il preventivo voce per voce.
@@ -1252,7 +1267,7 @@ Impiego di crediti
 Art. 164 I crediti possono essere impiegati dal municipio solo per l’oggetto per il quale furono accordati.
 Credito quadro
 1I comuni possono utilizzare il credito quadro per la realizzazione di un programma di
-Art. 164a120)
+Art. 164a127)
 investimenti articolato in più interventi.
 2La decisione del legislativo deve contemplare:
 a) il progetto di massima delle opere da realizzare;
@@ -1274,12 +1289,12 @@ entro l’anno successivo.
 Contenuto del consuntivo
 Art. 167 1Il consuntivo contiene:
 a) il conto amministrativo;
+
 b) il bilancio patrimoniale.
 2Nel bilancio patrimoniale devono ﬁgurare tutte le attività e passività del comune, compresi i residui attivi e
 passivi.
-Credito suppletorio121)
-
-Art. 168122) 1Il credito suppletorio è il complemento di un credito d’investimento.
+Credito suppletorio128)
+Art. 168129) 1Il credito suppletorio è il complemento di un credito d’investimento.
 2Il credito suppletorio deve essere chiesto se il sorpasso accertato sarà di almeno il 10% del credito
 originario e superiore a fr. 20’000.--. Tali sorpassi devono essere approvati con apposito messaggio
 secondo le norme previste per i relativi crediti. Per sorpassi inferiori è suﬃciente chiedere la ratiﬁca ad
@@ -1300,10 +1315,10 @@ firma collettiva col sindaco o col vicesindaco per le operazioni relative ai con
 Norme per i libri contabili e i conti
 Art. 171 1I comuni devono tenere la contabilità a partita doppia.
 2Il Dipartimento emana disposizioni per uniformare il piano dei conti, i criteri di valutazione contabile e i tassi
-di ammortamento differenziati.123)
+di ammortamento differenziati.130)
 Controllo finanziario
 1Il controllo della gestione ﬁnanziaria e della tenuta dei conti compete alla commissione
-Art. 171a124)
+Art. 171a131)
 della gestione.
 2Per agevolare il compito del controllo ﬁnanziario il comune può dotarsi di un organo peritale di controllo
 sottoposto amministrativamente al municipio. A tale scopo il municipio aﬃda il mandato ad un uﬃcio di
@@ -1328,19 +1343,20 @@ c) sul consuntivo.
 Incompatibilità
 Art. 173 1Non possono far parte della commissione:
 a) i membri del municipio ed i supplenti;
-b) i congiunti nei gradi seguenti: coniuge, genitori e ﬁgli, fratelli, suoceri con generi e nuore, zii e nipoti
-consanguinei;
+b)
+i congiunti nei gradi seguenti: coniuge, partner registrato, convivente di fatto, genitori e ﬁgli, fratelli,
+suoceri con generi e nuore, zii e nipoti consanguinei;132)
 c) coloro che si trovano nei detti gradi di parentela con i membri del municipio, i supplenti ed il segretario
+
 comunale.
 2Nei comuni in regime d’assemblea comunale non possono far parte della commissione i dipendenti del
+
 comune e delle sue aziende fatta eccezione di quelli indicati all’art. 43 cpv. 3.
 Collisione
-
 1Chi ha rivestito la carica di municipale o di supplente può far parte della commissione della
 Art. 174
 gestione.
 2Egli non può tuttavia partecipare alla discussione e al voto sulla gestione che lo concerne.
-
 Rapporto
 Art. 175 1La commissione della gestione allestisce il rapporto scritto secondo l’art. 71.
 2Qualora la commissione non fosse in grado di presentare un rapporto di merito sui conti, riferisce i motivi
@@ -1361,7 +1377,7 @@ pubblico.
 3Sono autorizzate le alienazioni di scorpori di terreno, le rettiﬁche di conﬁne e le permute che non hanno
 utilità prevedibile.
 Beni patrimoniali
-Art. 178125) 1I beni patrimoniali sono beni comunali privi di uno scopo pubblico diretto.
+Art. 178133) 1I beni patrimoniali sono beni comunali privi di uno scopo pubblico diretto.
 2I beni patrimoniali possono essere alienati, purché non siano pregiudicati gli interessi collettivi.
 Amministrazione
 1Il municipio provvede alla conservazione e all’amministrazione dei beni comunali in modo che
@@ -1389,11 +1405,11 @@ Art. 182
 Il comune non può contrarre debiti per sopperire a spese correnti di bilancio o per operazioni a
 carattere speculativo; è riservato quanto disposto dall’art. 166.
 Fideiussioni. Mutui a terzi
+
 Art. 183 1Il comune può prestare ﬁdeiussioni o concedere mutui a favore di enti pubblici o di associazioni
 locali di interesse pubblico.
 2Il Consiglio di Stato può accordarne l’autorizzazione anche a favore di privati quando l’interesse del
 comune fosse evidente.
-
 Divieto di speculazione
 Art. 184 I beni comunali non possono essere impiegati in speculazione.
 Divieto di ripartizione
@@ -1439,7 +1455,7 @@ Art. 191
 faranno richiesta.
 2I comuni possono estenderne la distribuzione ad altri destinatari.
 Ordinanze
-Art. 192126) 1Il municipio può emanare ordinanze per disciplinare materie di competenza propria o delegata
+Art. 192134) 1Il municipio può emanare ordinanze per disciplinare materie di competenza propria o delegata
 da leggi o da regolamenti.
 2Le ordinanze sono esposte all’albo comunale per un periodo di quindici giorni durante il quale è ammesso
 il ricorso al Consiglio di Stato contro le disposizioni in esse contenute.
@@ -1448,18 +1464,18 @@ Convenzioni
 Art. 193
 natura pubblica locale.
 2La convenzione deve contenere in particolare lo scopo, l’organizzazione, il riparto delle spese, il termine di
+
 rinnovo e di disdetta.
 3La stessa dev’essere adottata dall’assemblea o dal consiglio comunale secondo le modalità previste per il
 regolamento comunale, salvo i casi di esclusiva competenza municipale.
-
 TITOLO VIII
 CAPITOLO I
 Della vigilanza sui comuni
 Vigilanza
-Art. 194127) I comuni, nel rispetto della loro autonomia, sono sottoposti alla vigilanza del Consiglio di Stato,
+Art. 194135) I comuni, nel rispetto della loro autonomia, sono sottoposti alla vigilanza del Consiglio di Stato,
 che designa il Dipartimento competente.
-Oggetto128)
-Art. 195129) 1La vigilanza sui comuni ha per oggetto:
+Oggetto136)
+Art. 195137) 1La vigilanza sui comuni ha per oggetto:
 a)
 il controllo di legalità sull’applicazione delle leggi e dei regolamenti da parte dei comuni e dei loro
 organi;
@@ -1471,15 +1487,15 @@ competenze.
 comuni come pure sull’uso e sulla gestione dei beni comunali.
 3Dalla vigilanza sui comuni ai sensi del presente capitolo è escluso il campo di applicazione di leggi
 speciali, di competenza del Dipartimento cui spetta la relativa applicazione.
-Procedura di vigilanza130)
-Art. 196131) 1L’autorità, d’uﬃcio o su istanza privata, apre un procedimento di vigilanza a carico degli organi
+Procedura di vigilanza138)
+Art. 196139) 1L’autorità, d’uﬃcio o su istanza privata, apre un procedimento di vigilanza a carico degli organi
 comunali e dei loro membri quando ravvisa indizio o sospetto di cattiva amministrazione.
 2Singole decisioni errate o viziate, adottate dagli organi locali, non costituiscono di per sé indizio o sospetto
 di cattiva amministrazione.
 Istanza d’intervento:
 a) generalità
 1L’istanza di intervento è un rimedio di diritto sussidiario, riservata ai casi in cui non sia
-Art. 196a132)
+Art. 196a140)
 possibile promuovere una normale procedura ricorsuale.
 2L’introduzione dell’istanza non dà diritto all’apertura di un procedimento di vigilanza giusta l’art. 196.
 3Istanze generiche o contenenti segnalazioni che da accertamenti preliminari non lasciano intravedere i
@@ -1487,7 +1503,7 @@ presupposti per detta apertura sono evase con la motivazione che non ricorrono g
 un procedimento.
 b) forma
 1L’istanza deve essere presentata in forma scritta all’autorità di vigilanza.
-Art. 196b133)
+Art. 196b141)
 2Essa deve contenere:
 a) la menzione della decisione o del comportamento censurati;
 b)
@@ -1497,7 +1513,7 @@ c) le conclusioni dell’istante.
 3L’istanza deve essere corredata dall’eventuale decisione censurata e da ogni utile documentazione.
 Annullamento delle decisioni; ordini dell’autorità
 1L’autorità di vigilanza annulla le risoluzioni degli organi comunali o ordina l’adozione di
-Art. 196c134)
+Art. 196c142)
 provvedimenti particolari, allorquando, cumulativamente:
 a) l’agire degli organi locali violi manifestamente norme della Costituzione, di leggi o di regolamenti;
 b) lo impongano interessi collettivi preponderanti.
@@ -1506,11 +1522,11 @@ crescita in giudicato.
 3È riservata ai terzi l’azione di risarcimento.
 Sanzioni disciplinari:
 a) nell’ambito delle funzioni
-Art. 197135) 1ll Consiglio di Stato può inﬂiggere ai membri ed ai supplenti del municipio, della commissione
+
+Art. 197143) 1ll Consiglio di Stato può inﬂiggere ai membri ed ai supplenti del municipio, della commissione
 della gestione, del consiglio comunale e degli uﬃci presidenziali, in carica, colpevoli di inosservanza delle
 disposizioni legali, degli ordini dell’autorità di vigilanza o di grave negligenza nell’esercizio delle loro funzioni
 i seguenti provvedimenti:
-
 a) ...
 b) l’ammonimento;
 c) la multa fino ad un massimo di fr. 20'000.--;
@@ -1535,14 +1551,15 @@ cpv. 4.
 Municipio, ai sensi della legge federale sulla esecuzione e sul fallimento, fossero adottati i seguenti
 provvedimenti:
 a) rilascio di un attestato di carenza beni;
-b) dichiarazione di fallimento.136)
+b) dichiarazione di fallimento.144)
 3L’interessato dev’essere udito prima del provvedimento.
 Destituzione
-1Se un membro del municipio è condannato alla pena della reclusione, o della detenzione,
+1
 Art. 199
-anche se al beneﬁcio della sospensione condizionale, per reati intenzionali contrari alla dignità della carica,
-il Consiglio di Stato deve destituirlo dalle sue funzioni. In tal caso si provvede alla sua sostituzione secondo
-le norme delle leggi elettorali.
+Se un membro del municipio è condannato alla pena detentiva o alla pena pecuniaria, anche
+se al beneﬁcio della sospensione condizionale, per reati intenzionali contrari alla dignità della carica, il
+Consiglio di Stato deve destituirlo dalle sue funzioni. In tal caso si provvede alla sua sostituzione secondo le
+norme delle leggi elettorali.145)
 2Il provvedimento dev’essere motivato e preceduto da un’inchiesta nella quale è data all’interessato la
 possibilità di giustificarsi.
 Obbligo di notifica dell’autorità giudiziaria
@@ -1558,34 +1575,34 @@ doveri del suo uﬃcio, l’autorità di vigilanza può, previa diﬃda, diretta
 delegati aﬃancarsi o sostituirsi al municipio nell’amministrazione del comune, ﬁntanto che perdurano i
 motivi che hanno giustificato l’intervento.
 2L’assemblea comunale o il consiglio comunale mantengono tuttavia le proprie prerogative.
-b) aggregazione137)
-Art. 202138) Perdurando i motivi d’intervento di cui all’art. 201, il Consiglio di Stato può avviare d’uﬃcio il
+b) aggregazione146)
+Art. 202147) Perdurando i motivi d’intervento di cui all’art. 201, il Consiglio di Stato può avviare d’uﬃcio il
 procedimento di aggregazione ai sensi della Legge sulle aggregazioni e separazioni dei Comuni.
 c) comune in disagio. Vigilanza speciale
 1Il Consiglio di Stato può, in caso di provata insolvenza di un comune o quando il comune non
 Art. 203
 potesse altrimenti evitare un dissesto imminente, concedergli un mutuo o un contributo a fondo perso.
 2Esso può accordare una garanzia presso la Banca dello Stato al comune cui è negata l’apertura di crediti
+
 sul mercato monetario.
 3In questi casi il comune deve essere sottoposto a speciali misure di sorveglianza che saranno ﬁssate da
 apposita risoluzione.
-
-Spese d’istruttoria139)
+Spese d’istruttoria148)
 1Il Consiglio di Stato ed i servizi dipartimentali preposti a compiti di vigilanza, recuperano le
 Art. 204
-spese d’istruttoria.140)
+spese d’istruttoria.149)
 2Le spese accollate al comune sono a carico della cassa comunale.
 Apertura di crediti. Ratifica
-Art. 205141) Le risoluzioni dell’assemblea o del Consiglio comunale concernenti aperture di crediti di
+Art. 205150) Le risoluzioni dell’assemblea o del Consiglio comunale concernenti aperture di crediti di
 investimento devono essere ratificate dal Dipartimento.
 Mancata approvazione dei conti
-Art. 206142) Se i conti comunali o parte di essi, come pure i sorpassi di credito, non sono approvati, il
+Art. 206151) Se i conti comunali o parte di essi, come pure i sorpassi di credito, non sono approvati, il
 municipio ne fa immediato rapporto al Consiglio di Stato, che statuisce in merito.
 Inappellabilità delle decisioni dell’autorità
 di vigilanza
 1Le decisioni emanate dal Consiglio di Stato quale autorità di vigilanza in applicazione degli art.
 Art. 207
-da 194 a 206 sono inappellabili.143)
+da 194 a 206 sono inappellabili.152)
 2Chi è leso nei suoi legittimi interessi escluso il comune ha diritto di ricorso al Tribunale cantonale
 amministrativo.
 CAPITOLO II
@@ -1623,11 +1640,11 @@ e) quando fossero violate formalità essenziali prescritte da leggi o da regolam
 Termini e forma
 1Le decisioni degli organi comunali viziate di nullità assoluta possono essere impugnate in ogni
 Art. 213
+
 tempo.
 2Negli altri casi, il ricorso deve essere inoltrato per iscritto, entro 15 giorni dall’intimazione o dalla data di
 pubblicazione della decisione impugnata.
 3È applicabile la legge di procedura per le cause amministrative, riservate le disposizioni di altre leggi
-
 speciali.
 TITOLO IX
 Disposizioni transitorie, abrogative e finali
@@ -1652,7 +1669,7 @@ Nuovi strumenti di gestione finanziaria
 e amministrativa, deroghe in materia di tenuta
 dei conti
 1Su istanza del municipio il Consiglio di Stato può autorizzare un comune a derogare alle
-Art. 215a144)
+Art. 215a153)
 norme che disciplinano la tenuta della contabilità e l’allestimento del preventivo ai sensi della vigente legge
 e del regolamento sulla gestione finanziaria e sulla contabilità dei comuni.
 2L’autorizzazione precisa i criteri d’applicazione della deroga per ogni norma per la quale è concessa.
@@ -1701,7 +1718,7 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 220
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data d’entrata in vigore 145).
+2Il Consiglio di Stato fissa la data d’entrata in vigore 154).
 IL CONSIGLIO DI STATO
 visto l’art. 220 della legge che precede,
 d e c r e t a :
@@ -1779,7 +1796,6 @@ Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 17)
 Art. modiﬁcato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273; precedente modiﬁca:
 BU 1994, 285.
-
 18)
 
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
@@ -1802,23 +1818,23 @@ Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 23)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 575.
 
 24)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 25)
 
-Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 26)
 
-Art. modificato dalla L 3.2.1999; in vogore dal 1.1.2000 - BU 1999, 273.
+Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 27)
 
-Cpv. modificato dalla L 10.5.2005; in vigore dal 1.7.2005 - BU 2005, 205.
+Art. modificato dalla L 3.2.1999; in vogore dal 1.1.2000 - BU 1999, 273.
 
 28)
 
@@ -1826,63 +1842,63 @@ Cpv. modificato dalla L 10.5.2005; in vigore dal 1.7.2005 - BU 2005, 205.
 
 29)
 
-Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
+Cpv. modificato dalla L 10.5.2005; in vigore dal 1.7.2005 - BU 2005, 205.
 
 30)
 
-Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 31)
 
-Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
+Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 32)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 33)
 
-Art. abrogato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 34)
+
+Art. abrogato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
+
+35)
 5138.
 
 Nota marginale modiﬁcata dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999,
 
-35)
+36)
 
 Art. modificato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
 
-36)
-
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-
 37)
 
-Cpv. introdotto dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 38)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. introdotto dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 39)
 
-Cpv. introdotto dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 40)
+
+Cpv. introdotto dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+41)
 Cpv. modiﬁcato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273; precedente modiﬁca:
 BU 1994, 285.
-41)
+42)
 
 Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
-42)
-
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-
 43)
 
-Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 44)
 
@@ -1894,7 +1910,7 @@ Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 46)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 47)
 
@@ -1902,11 +1918,11 @@ Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 48)
 
-Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 49)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 50)
 
@@ -1914,15 +1930,15 @@ Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 51)
 
-Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 52)
 
-Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 53)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 54)
 
@@ -1930,132 +1946,132 @@ Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 55)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 56)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 57)
 
-Entrata in vigore del cpv.: 24 aprile 1988 - BU 1987, 206.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 58)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Entrata in vigore del cpv.: 24 aprile 1988 - BU 1987, 206.
 
 59)
 
-Art. modificato dalla L 7.11.1994; in vigore dal 20.12.1994 - BU 1994, 631.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 60)
 
-Ora L sull’esercizio dei diritti politici.
+Art. modificato dalla L 7.11.1994; in vigore dal 20.12.1994 - BU 1994, 631.
 
 61)
 
-Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
+Ora L sull’esercizio dei diritti politici.
 
 62)
 
-Cpv. modificato dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 481.
+Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 63)
 
 Cpv. modificato dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 481.
 
 64)
+
+Cpv. modificato dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 481.
+
+65)
 Cpv. modiﬁcato dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 481; precedente
 modifica: BU 2001, 265.
-65)
+66)
 
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
-66)
+67)
 Cpv. modiﬁcato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273; precedente modiﬁca:
 BU 1998, 391; e FU 1999, 5138.
-67)
-
-Art. modificato dalla L 20.4.1994; in vigore dal 3.6.1994 - BU 1994, 152.
-
 68)
 
-Cpv. modificato dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 481.
+Art. modificato dalla L 20.4.1994; in vigore dal 3.6.1994 - BU 1994, 152.
 
 69)
 
 Cpv. modificato dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 481.
 
 70)
-Cpv. modiﬁcato dalla L 4.4.2000; in vigore dal 9.6.2000 - BU 2000, 207; precedente modiﬁca:
-BU 1998, 391 e FU 1999, 5138.
+
+Cpv. modificato dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 481.
+
 71)
 Cpv. modiﬁcato dalla L 4.4.2000; in vigore dal 9.6.2000 - BU 2000, 207; precedente modiﬁca:
 BU 1998, 391 e FU 1999, 5138.
 72)
+Cpv. modiﬁcato dalla L 4.4.2000; in vigore dal 9.6.2000 - BU 2000, 207; precedente modiﬁca:
+BU 1998, 391 e FU 1999, 5138.
+73)
 5138.
 
 Nota marginale modiﬁcata dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999,
 
-73)
+74)
 Art. modiﬁcato dalla L 4.4.2000; in vigore dal 9.6.2000 - BU 2000, 207; precedenti modiﬁche:
 BU 1994; 285; BU 1998, 391 e FU 1999, 5138.
-74)
+75)
 
 Art. introdotto dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
 
-75)
+76)
 
 Cpv. modificato dalla L 4.4.2000; in vigore dal 9.6.2000 - BU 2000, 207.
 
-76)
+77)
 
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
-77)
+78)
+5138.
 
 Nota marginale modiﬁcata dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999,
 
-5138.
-78)
+79)
 
 Art. modificato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
 
-79)
+80)
 Lett. modiﬁcata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273; precedenti modiﬁche:
 BU 1987, 206; BU 1992, 349.
-80)
+81)
 
 Lett. abrogata dalla L 16.12.1991; in vigore dal 31.1.1992 - BU 1992, 42.
 
-81)
-
-Art. abrogato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
-
 82)
 
-Frase modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 575.
 
 83)
 
 Art. abrogato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
 
 84)
+
+Frase modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+85)
+
+Art. abrogato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
+
+86)
 5138.
 
 Nota marginale modiﬁcata dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999,
 
-85)
-
-Art. modificato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
-
-86)
-
-Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
-
 87)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
 
 88)
 
@@ -2063,7 +2079,7 @@ Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 89)
 
-Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 90)
 
@@ -2071,149 +2087,148 @@ Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 91)
 
-Numero del cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
+Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 92)
 
-Numero del cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
+Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 93)
 
-Cpv. introdotto dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
+Numero del cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 94)
 
-Lett. modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Numero del cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 95)
 
-Lett. introdotta dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. introdotto dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 96)
 
-Cpv. introdotto dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Lett. modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 97)
+
+Lett. introdotta dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+98)
+
+Cpv. introdotto dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+99)
 Art. abrogato dalla L 20.2.2001; in vigore dal 1.5.2001 - BU 2001, 99; precedente modiﬁca: BU
 1999, 273.
-98)
+100)
 Art. abrogato dalla L 20.2.2001; in vigore dal 1.5.2001 - BU 2001, 99; introdotto dalla L
 1.12.1997 - BU 1998, 126.
-99)
+101)
 
 Art. abrogato dalla L 20.2.2001; in vigore dal 1.5.2001 - BU 2001, 99.
 
-100)
+102)
 
 Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
-101)
+103)
 
 Cpv. abrogato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 30.
 
-102)
+104)
 
 Lett. modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
-103)
+105)
 
 Art. modificato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 30.
 
-104)
-
-Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-
-105)
-
-Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-
 106)
+
+Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+107)
+
+Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+108)
 5138.
 
 Nota marginale modiﬁcata dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999,
 
-107)
+109)
 
 Art. modificato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
 
-108)
+110)
 
 Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
-109)
-
-Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
-
-110)
-
-Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
-
 111)
-Cpv. modiﬁcato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273; introdotto dalla L
-15.3.1995 - BU 1995, 237 e 297.
+
+Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
+
 112)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
 113)
-
-Cpv. modificato dalla L 16.12.1991; in vigore dal 31.1.1992 - BU 1992, 42.
-
+Cpv. modiﬁcato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273; introdotto dalla L
+15.3.1995 - BU 1995, 237 e 297.
 114)
 
-Cpv. modificato dal DL 16.12.1991; in vigore dal 1.3.1992 - BU 1992, 63.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 115)
 
-Cpv. introdotto dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
+Cpv. modificato dalla L 16.12.1991; in vigore dal 31.1.1992 - BU 1992, 42.
 
 116)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 575.
 
 117)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dal DL 16.12.1991; in vigore dal 1.3.1992 - BU 1992, 63.
 
 118)
 
-Cpv. introdotto dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 16.10.2006; in vigore dal 1.1.2007 - BU 2006, 561.
 
 119)
 
-Lett. modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 17.
 
 120)
-
-Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-
+Norma Transitoria: BU 2007, 21 (27 novembre 2006).
+- Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza
+dell’autorità designata dal diritto anteriore (Tribunale cantonale amministrativo).
 121)
-
-Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 17; precedente modiﬁca:
+BU 1994, 285.
 122)
-
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-
+Norma Transitoria: BU 2007, 21 (27 novembre 2006).
+- Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza
+dell’autorità designata dal diritto anteriore (Tribunale cantonale amministrativo).
 123)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 124)
 
-Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 125)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. introdotto dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 126)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Lett. modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 127)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 128)
 
@@ -2225,23 +2240,23 @@ Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 130)
 
-Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 131)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 132)
 
-Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 575.
 
 133)
 
-Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 134)
 
-Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 135)
 
@@ -2249,40 +2264,76 @@ Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 136)
 
-Cpv. modificato dalla L 7.12.1993; in vigore dal 21.1.1994 - BU 1994, 3.
+Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 137)
 
-Nota marginale modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 59.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 138)
 
-Art. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 59.
+Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 139)
 
-Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 140)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 141)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 142)
 
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 143)
 
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 144)
 
-Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Cpv. modificato dalla L 7.12.1993; in vigore dal 21.1.1994 - BU 1994, 3.
 
 145)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 17.
+
+146)
+
+Nota marginale modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 59.
+
+147)
+
+Art. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 59.
+
+148)
+
+Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+149)
+
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+150)
+
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+151)
+
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+152)
+
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+153)
+
+Art. introdotto L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+
+154)
 
 Entrata in vigore: 7 luglio 1987 - BU 1987, 173.
