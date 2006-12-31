@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.1"
 title: "Kantonales Arbeitsgesetz"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/97443/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19148"
 format: "pdf"
 ---
@@ -59,11 +59,9 @@ En cas de doute quant à l'applicabilité de la loi sur le travail à une entrep
 non industrielle ou à certains travailleurs occupés dans une entreprise industrielle ou non industrielle, les communes proposent l'inscription au service qui
 statue.
 4
-
 Tout employeur doit informer l'autorité communale de la création, du transfert, de la remise ou de la fermeture de son entreprise ainsi que d'éventuelles
 modifications de la nature de l'exploitation.
 5
-
 Les alinéas 1 à 4 ci-dessus ne s'appliquent pas aux entreprises de la Confédération mentionnées à l'article 2, alinéa 2, de la loi sur le travail.
 Art. 4
 Des entreprises industrielles 5/1O.I/20
@@ -416,11 +414,11 @@ h) la signature du président et du greffier.
 2
 L'omission de l'une ou l'autre de ces formalités a pour effet de suspendre
 l'exécution du jugement. Dans ce cas, le jugement doit être notifié à nouveau.
-Art. 32c1,3
+Art. 32c1,3,4
 1
-Les jugements du tribunal du travail peuvent faire l'objet d'un appel auprès du
-Tribunal cantonal lorsque la valeur litigieuse résultant des dernières conclusions prises permet la recevabilité du recours en réforme auprès du Tribunal
-fédéral. Dans les autres cas, le jugement est définitif au niveau cantonal.
+Les jugements partiels, préjudiciels, incidents ou à caractère final peuvent
+faire l'objet d'un appel auprès du Tribunal cantonal lorsque la valeur litigieuse
+est égale ou supérieure à 8'000 francs. Dans les autres cas, le jugement est rendu en dernière instance cantonale.
 2
 Le délai d'appel est de 30 jours. Le Tribunal cantonal statue sans débats après
 avoir imparti à la partie intimée un délai pour se déterminer. Il notifie son jugement motivé dans les trois mois dès le dépôt de l'écriture de recours.
@@ -593,15 +591,16 @@ art. 28
 3
 Code de procédure civile du 24 mars 1998:
 n.t.: art. 31a, 32 al. 4, 32c al. 2
+4
+modification du 11 octobre 2006: n.t.: art.
+32c
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
+RO/VS 1967, 11
 
 Entrée en
 vigueur
-
-RO/VS 1967, 11
-
 1.7.1967
 
 RO/VS 1995, 21
@@ -613,5 +612,7 @@ RO/VS 1998, 165
 1.7.1998
 
 RO/VS 1998, 85
+BO No 43/2006
 
 1.1.1999
+1.1.2007
