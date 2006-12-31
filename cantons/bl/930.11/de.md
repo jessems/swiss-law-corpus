@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "930.11"
 title: "Verordnung über die Taxen und Tarife der kantonalen Krankenhäuser"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/13744/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/13746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3322"
 format: "pdf"
 ---
@@ -17,6 +17,7 @@ Verordnung
 über die Taxen und Tarife der kantonalen Krankenhäuser
 (Spitaltax- und Tarifverordnung)
 Vom 14. Dezember 2004
+
 GS 35.0393
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 6 des Spitalgesetzes vom 24. Juni 1976 1 , beschliesst:
@@ -57,7 +58,7 @@ SR 832.10
 SR 832.20
 Die Verträge und Abkommen liegen - soweit sie in der Gesetzessammlung nicht publiziert sind - bei der Volkswirtschaftsund Sanitätsdirektion zur Einsicht auf.
 
-76 - 1.1.2006
+78 - 1.1.2007
 
 930.11
 
@@ -178,7 +179,7 @@ MTK; Medizinaltarif-Kommission UVG
 BAMV; Bundesamt für Militärversicherung
 BSV; Bundesamt für Sozialversicherung
 
-76 - 1.1.2006
+78 - 1.1.2007
 
 930.11
 
@@ -291,7 +292,7 @@ Angaben zu den Taxpunktwerten
 Taxpunktwerte für stationäre und ambulante Einzelleistungen
 Die Taxpunktwerte für stationäre und ambulante Einzelleistungen sind in Anhang
 4 festgehalten.
-76 - 1.1.2006
+78 - 1.1.2007
 
 1
 2
@@ -317,55 +318,46 @@ Kantonsspitäler Liestal und Bruderholz (KSL und KSB)
 1.1.11 In der Allgemeinen Abteilung des KSL und KSB beträgt die Tagesvollpauschale für:
 a. Personen mit Wohnsitz im Kanton
 aa. als Selbstzahlerinnen oder Selbstzahler sowie als Versicherte
+775 Fr.
 der Privatassekuranz
 ab. als Berechtigte der öffentlichen Fürsorge und als Schützlinge
 anerkannter, gemeinnütziger Institutionen: die Vertragstaxe der
 KVG-Versicherten
 b. Personen mit Wohnsitz in anderen Kantonen (inkl. KVG-41 Absatz 3-Fällen), im EG/EFTA-Ausland gemäss § 7 Buchstabe i
-dieser Verordnung sowie Auslandschweizerinnen und Auslandschweizer
-c. Personen mit Wohnsitz im Ausland (ausserhalb EG/EFTA-Raum)
+dieser Verordnung sowie Auslandschweizerinnen und Ausland990 Fr.
+schweizer
+c. Personen mit Wohnsitz im Ausland (ausserhalb EG/EFTA-Raum) 1020 Fr.
 d. gesunde Säuglinge (nicht bei KVG-Versicherten)
+65 Fr.
 1.1.2
 
 1.1.3
 
-1
-2
-
-990 Fr.
-65 Fr.
-
+Die Spitalverwaltung darf Selbstzahlertaxen für Personen in bescheidenen wirtschaftlichen Verhältnissen und mit Wohnsitz im Kanton herabsetzen. KVG-Versicherten wird für Nichtpflichtleistungen (ausgenommen
+kosmetische Eingriffe gemäss nachstehender Ziffer 4.3) die KVG-Taxe in
+Rechnung gestellt.
 Bei der Abrechnung von KVG 41 Absatz 3-Fällen gemäss vorstehender
 Ziffer 1.1.1 lit. b ist der Wohnkanton des Patienten gemäss KVG differenzzahlungspflichtig, wobei zusätzlich zur Pauschale die in nachstehender Ziffer 4.2 aufgeführten Leistungen (sofern KVG-Pflichtleistungen)
 gegenüber dem zahlungspflichtigen Kanton in Rechnung gestellt werden.
 
-Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
-Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
+1.2.1 2 In den Privatabteilungen des KSL und KSB beträgt die Tagestaxe (Tagesteilpauschale ohne Nebenleistungen):
+a.
 
-76 - 1.1.2006
-
-100 Fr.
-605 Fr.
-775 Fr.
-935 Fr.
-110 Fr.
-
-Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
-Einerzimmer wünschen. Die Höhe des Komfortzuschlages wird von der
-Spitalverwaltung festgelegt oder mit den Versicherern vereinbart. Wird ein
-Zimmer in einer Abteilung gewünscht und belegt, in der zusätzlich Leistungen zum Zimmerkomfort erbracht werden, so kann der Komfortzuschlag erhöht werden.
-
-960 Fr.
-
-Die Spitalverwaltung darf Selbstzahlertaxen für Personen in bescheidenen wirtschaftlichen Verhältnissen und mit Wohnsitz im Kanton herabsetzen. KVG-Versicherten wird für Nichtpflichtleistungen (ausgenommen
-kosmetische Eingriffe gemäss nachstehender Ziffer 4.3) die KVG-Taxe in
-Rechnung gestellt.
+1
+2
 
 in der 2. Pflegeklasse für:
 1. Personen mit Wohnsitz im Kanton
 2. Personen mit Wohnsitz in anderen Kantonen
 3. Personen mit Wohnsitz im Ausland
+Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
+Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
 
+78 - 1.1.2007
+
+930.11
+
+8
 4. gesunde Säuglinge
 in der 1. Pflegeklasse für:
 1. Personen mit Wohnsitz im Kanton
@@ -374,16 +366,19 @@ in der 1. Pflegeklasse für:
 4. gesunde Säuglinge
 
 1.2.2
-750 Fr.
-
-1.2.1 2 In den Privatabteilungen des KSL und KSB beträgt die Tagestaxe (Tagesteilpauschale ohne Nebenleistungen):
-a.
-
-930.11
-
-8
 
 2.
+
+100 Fr.
+625 Fr.
+800 Fr.
+965 Fr.
+110 Fr.
+
+Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
+Einerzimmer wünschen. Die Höhe des Komfortzuschlages wird von der
+Spitalverwaltung festgelegt oder mit den Versicherern vereinbart. Wird ein
+Zimmer in einer Abteilung gewünscht und belegt, in der zusätzlich Leistungen zum Zimmerkomfort erbracht werden, so kann der Komfortzuschlag erhöht werden.
 
 Kantonsspital Laufen (KSLa)
 
@@ -400,18 +395,18 @@ dieser Verordnung sowie Auslandschweizerinnen und Auslandschweizer
 c. Personen mit Wohnsitz im Ausland (ausserhalb EG/EFTARaum)
 d. gesunde Säuglinge (nicht bei KVG-Versicherten)
 
-500 Fr.
-675 Fr.
-835 Fr.
+515 Fr.
+695 Fr.
+860 Fr.
 
 1
 
-Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
+Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
 
-710 Fr.
+730 Fr.
 
-870 Fr.
-900 Fr.
+895 Fr.
+925 Fr.
 65 Fr.
 
 930.11
@@ -450,13 +445,13 @@ in der 1. Pflegeklasse für:
 
 1
 
-480 Fr.
-645 Fr.
-815 Fr.
+495 Fr.
+660 Fr.
+830 Fr.
 100 Fr.
-585 Fr.
-745 Fr.
-915 Fr.
+595 Fr.
+760 Fr.
+930 Fr.
 110 Fr.
 
 Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
@@ -472,7 +467,7 @@ Zimmer in einer Abteilung gewünscht und belegt, in der zusätzlich Leistungen z
 a.
 
 Personen mit Wohnsitz im Kanton
-1. als Selbstzahler oder Selbstzahlerinnen sowie Versicher- 565 / 435 Fr.
+1. als Selbstzahler oder Selbstzahlerinnen sowie Versicher- 580 / 450 Fr.
 te der Privatassekuranz
 2. als Berechtigte der öffentlichen Fürsorge und als Schützlinge anerkannter, gemeinnütziger Institutionen: die Vertragstaxe der KVG-Versicherten
 
@@ -489,9 +484,9 @@ d.
 
 3.1.2
 
-76 - 1.1.2006
+78 - 1.1.2007
 
-655 / 510 Fr.
+675 / 525 Fr.
 175 Fr.
 
 Die Spitalverwaltung darf Selbstzahlertaxen für Personen in bescheidenen wirtschaftlichen Verhältnissen und mit Wohnsitz im Kanton herabsetzen.
@@ -512,13 +507,13 @@ dem letzten Klinikaufenthalt 60 Tage Hochtaxe erreicht sind.
 
 Kantonale Psychiatrische Klinik (KPK)
 
-Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
+Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
 
-635 / 490 Fr.
+655 / 505 Fr.
 
 1
 
-Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
+Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
 
 930.11
 
@@ -558,8 +553,8 @@ b.
 1
 
 675 Fr.
-735 Fr.
-845 Fr.
+755 Fr.
+875 Fr.
 
 Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
 Einerzimmer wünschen. Die Höhe des Komfortzuschlages wird von der
@@ -575,8 +570,8 @@ a.
 b.
 
 595 Fr.
-675 Fr.
-750 Fr.
+695 Fr.
+770 Fr.
 
 In der Tagesvollpauschale der Allgemeinen Abteilung sind alle Leistungen
 inbegriffen, die nicht in nachstehender Ziffer 4.2 ausdrücklich aufgeführt
@@ -584,9 +579,9 @@ sind. Es sind dies namentlich:
 ärztliche Behandlung und Krankenpflege;
 Unterkunft und Verpflegung;
 
-Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
+Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
 
-76 - 1.1.2006
+78 - 1.1.2007
 
 930.11
 
@@ -693,7 +688,7 @@ Geburtskategorie
 einfache Geburt
 mittlere Geburt
 Geburt mit Komplikationen
-76 - 1.1.2006
+78 - 1.1.2007
 
 Arzthonorar in Taxpunkten
 bis 170
@@ -822,7 +817,7 @@ Intensivpflegestation Honorar ab 11. Tag
 
 Aufwachraum:
 
-76 - 1.1.2006
+78 - 1.1.2007
 
 80 Fr./Viertelstunde
 180 Fr.
@@ -873,39 +868,41 @@ Ordentliche Pensionspreise der Pflegeabteilung pro Person
 
 2.23
 
-3
+34
 4.
 
 1
 2
 3
+4
 
 - Kantonseinwohner/-einwohnerin 1er-Zimmer
 pro Tag Fr. 125.00
 - Kantonseinwohner/-einwohnerin 2er-Zimmer
 pro Tag Fr. 115.00
-- Kantonseinwohner/-einwohnerin Mehrbettzimmer (> pro Tag Fr. 105.00
-2)
+- Kantonseinwohner/-einwohnerin Mehrbettzimmer
+pro Tag Fr. 105.00
+(> 2)
 - Einwohnerinnen und Einwohner anderer Kantone gemäss separater
 Vereinbarung
 Pflegekosten- und Betreuungskostenzuschlag (BESA-Punkte gemäss
 Heimvertrag 2004)
 - Stufe 1
-pro Tag 60.00 Fr.
+pro Tag 60 Fr.
 - Stufe 2
-pro Tag 110.00 Fr.
+pro Tag 110 Fr.
 - Stufe 3
-pro Tag 190.00 Fr.
+pro Tag 195 Fr.
 - Stufe 4
-pro Tag 240.00 Fr.
+pro Tag 245 Fr.
 Im KAL gilt in abweichung zu Ziffer 2.1 folgender
 Pflegekosten- und Betreuungskostenzuschlag
 - Stufe 4
-pro Tag 245 Fr.
+pro Tag 250 Fr.
 - Reservationstaxe 1er-Zimmer
-pro Tag Fr. 100.00
+pro Tag Fr. 105 Fr.
 - Reservationstaxe 2er-Zimmer
-pro Tag Fr. 90.00
+pro Tag Fr. 95 Fr.
 Die Arztkosten und die von Ärztinnen und Ärzten veranlassten Kosten
 (Medikamente, Analysen, Hilfsmittel, Therapien, etc.) werden - wie in den
 Alters- und Pflegeheimen - als ambulante Leistungen zusätzlich zu den
@@ -914,10 +911,11 @@ Tarifen und Preisen gemäss jeweils geltender Verträge bzw. gestützt auf
 diese Spitaltax- und Tarifverordnung.
 
 Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
-Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
-Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
+Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
+Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
+Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
 
-76 - 1.1.2006
+78 - 1.1.2007
 
 18
 
@@ -980,7 +978,7 @@ a. 1.00 Fr. für alle ambulanten Patientinnen und Patienten,
 
 Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
 
-76 - 1.1.2006
+78 - 1.1.2007
 
 20
 
