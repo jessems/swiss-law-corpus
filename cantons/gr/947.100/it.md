@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "947.100"
 title: "Gesetz über das Berg- und Schneesportwesen"
 lang: "it"
-version: "2000-12-11"
-source: "https://www.lexfind.ch/tolv/39372/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39374/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7715"
 format: "pdf"
 ---
@@ -104,8 +104,11 @@ Art.
 
 Sussidi
 
-Il Cantone può versare sussidi alla formazione e al perfezionamento ai sensi della promozione turistica. Il Dipartimento
+1 Il Cantone può versare sussidi alla formazione e al perfezionamento ai sensi della promozione turistica. Il Dipartimento
+
 stabilisce nel singolo caso i sussidi secondo i principi del Governo.
+2 2 Le decisioni del Dipartimento possono essere impugnate dinanzi al Governo. Quest'ultimo decide in via definitiva.
+
 II.
 Art.
 
@@ -159,7 +162,7 @@ Art.
 
 Disposizioni esecutive
 
-Il Governo emana disposizioni esecutive 2 . Esso stabilisce in modo particolare quanto segue:
+Il Governo emana disposizioni esecutive 3 . Esso stabilisce in modo particolare quanto segue:
 a)
 
 il terreno su cui le diverse formazioni riconosciute danno diritto all'attività;
@@ -197,7 +200,7 @@ Art.
 
 Entrata in vigore
 
-Il Governo fissa la data 3 dell'entrata in vigore della presente legge.
+Il Governo fissa la data 4 dell'entrata in vigore della presente legge.
 Note finali
 1
 
@@ -205,8 +208,13 @@ M 14 dic. 1999, 413, PGC 1999/2000, 939
 
 2
 
-CSC 947.200
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3423; entrata in vigore il
+1° gen. 2007
 
 3
+
+CSC 947.200
+
+4
 
 Dichiarata in vigore per l'11 dic. 2000 con DG 27 nov. 2000
