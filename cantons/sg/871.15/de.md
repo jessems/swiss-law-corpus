@@ -3,161 +3,127 @@ jurisdiction: "SG"
 number: "871.15"
 title: "Verordnung über die Entschädigungen für Feuerwehrdienst im regionalen Stützpunkt"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/75523/de"
+version: "2007-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.15/versions/815/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15046"
-format: "pdf"
+format: "lexwork"
 ---
 
 871.15
 
-Verordnung
-über die Entschädigungen für Feuerwehrdienst im regionalen
-Stützpunkt
-vom 19. November 1991 1
-Landammann und Regierungsrat des Kantons St.Gallen
-erlassen
-in Ausführung von Art. 33bis des Gesetzes über den Feuerschutz vom 18. Juni
-19692 und Art. 57h der Vollzugsverordnung zum Gesetz über den
-Feuerschutz vom 9. Dezember 19693
-als Verordnung:
+Verordnung<br>über die Entschädigungen für Feuerwehrdienst im regionalen Stützpunkt
 
-Geltungsbereich
-Art. 1.
-1 Diese Verordnung regelt die Entschädigungen für Feuerwehrdienst im
-regionalen Stützpunkt an:
-a) Kader;
-b) Spezialisten;
-c) Mannschaft.
-Entschädigung
-a) Anspruch
-Art. 2.
-1 Anspruch auf Entschädigung hat, wer in eine Gemeinde- oder
-Betriebsfeuerwehr der Stützpunktregion eingeteilt ist und dem regionalen
-Stützpunkt angehört.
-2 Entschädigungen werden ausgerichtet für:
-a) Teilnahme an Einsätzen und Übungen;
-b) Pikettdienst;
-c) Teilnahme an Aus- und Weiterbildungskursen.
-b) Festlegung
-Art. 3.
-1 Die Stützpunktgemeinde legt die Entschädigungen unter Berücksichtigung
-der Höchstansätze dieser Verordnung fest.
-Höchstansätze
-a) Sold
-Art. 4.
-1
-Die Höchstansätze des Soldes betragen ungeachtet von Grad und Funktion
-für:
-Fr.
+vom 21.11.2006 (Stand 01.01.2007)
 
-a) Übung:
-1.
-je Stunde
-2.
-je Halbtag
-b) Einsatz, je Stunde
-c) Retablierung, je Stunde
-d) Pikettdienst an einzelnen Tagen, je Pikettag
-e) Pikettdienst am Wochenende, pauschal
+Die Regierung des Kantons St.Gallen
 
-30.-60.-30.-30.-60.-120.--
+erlässt
 
-Taggeld
-Art. 5.
-1 Der Höchstansatz des Taggeldes für Mannschaftskurse sowie Kurse für
-Kader und Spezialisten der Stützpunkte4 beträgt Fr. 180.- je Kurstag.
-c) Jahresentschädigung
-Art. 6.
-1 Die Höchstansätze der Jahresentschädigung betragen für:
-Fr.
+gestützt auf Art. 33<sup>bis</sup> des Gesetzes über den Feuerschutz vom 18. Juni 1968[^1]
 
-a)
-b)
+als Verordnung:[^2]
 
-Kommandant des Stützpunktes
-Offiziere mit Spezialauftrag
+###### Art. 1 Geltungsbereich
 
-3000.-2000.--
+<sup>1</sup> Diese Verordnung regelt die Entschädigungen an Kader, Spezialisten und Angehörige der Feuerwehr für Feuerwehrdienst im von der Regierung bezeichneten regionalen Stützpunkt.
 
-2 Mit der Jahresentschädigung sind Aufgaben, die mit der Funktion
+###### Art. 2 Entschädigung a) Anspruch
 
-zusammenhängen, wie Vorbereitung und Rekognoszierung, abgegolten.
+<sup>1</sup> Anspruch auf Entschädigung hat, wer in eine Orts- oder Betriebsfeuerwehr der Stützpunktregion eingeteilt ist und dem regionalen Stützpunkt angehört.
 
-d) Spesenvergütung
-Art. 7.
-1 Die Höchstansätze der Spesenvergütung betragen für:
-Fr.
+<sup>2</sup> Entschädigungen werden ausgerichtet für:
 
-a)
-b)
-c)
+- a) Teilnahme an Einsätzen und Übungen;
+- b) Teilnahme an Aus- und Weiterbildungskursen.
 
-Morgenessen
-Mittagessen und Nachtessen, je Mahlzeit
-Dienstfahrten mit dem eigenen Auto, je km
+###### Art. 3 b) Festlegung
 
-7.-20.--.60
+<sup>1</sup> Die Stützpunktgemeinde legt die Entschädigungen unter Berücksichtigung der Höchstansätze nach diesem Erlass fest.
 
-2
+###### Art. 4 Höchstansätze a) Sold
 
-Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Kosten der
-Fahrkarte, höchstens jedoch der Fahrpreis 2. Klasse vergütet.
-3 Fallen aus besonderen Gründen Übernachtungskosten oder andere Auslagen
-an, so werden die Höchstansätze nach der Verordnung über die
-Spesenvergütungen an das Staatspersonal5 sachgemäss angewendet.
+<sup>1</sup> Die Höchstansätze des Soldes betragen ungeachtet von Grad und Funktion für:
 
-e) Erwerbsausfallentschädigung
-Art. 8.
-1 Ist bei Einsätzen des Stützpunktes eine Erwerbsausfallentschädigung zu
-bezahlen, so beträgt der Höchstansatz Fr. 180.-.
-2
-Einnahmen aus den in Rechnung gestellten Personalkosten 6 werden
-anteilmässig angerechnet.
-Finanzierung
-Art. 9.
-1
-Die Entschädigungen werden erbracht:
-a) vom Staat, soweit es sich um Kosten für Aus- und Weiterbildung der
-Kader und der Fachberater handelt;7
-b) von den politischen Gemeinden in den übrigen Fällen.
-Auszahlung
-Art. 10.
-1
-Die Stützpunktgemeinde richtet die Entschädigungen aus.
-2
-Der Staat vergütet der Stützpunktgemeinde seinen Kostenanteil. Der
-Kostenanteil des Staates wird mit den Einnahmen der Stützpunktgemeinden
-aus den einverlangten Grundgebühren 8 für Einsätze des Stützpunktes
-verrechnet.
-3 Die Stützpunktgemeinde stellt den Kostenanteil des Staates jährlich mit der
-Abrechnung der ausbezahlten Entschädigungen in Rechnung.
-Abrechnung
-Art. 11.
-1
-Entschädigungen, die von der Stützpunktgemeinde erbracht werden, gelten
-als Betriebskosten des Stützpunktes.
-2
-Sie können in der Höhe der tatsächlichen Auslagen, höchstens jedoch bis zu
-den in dieser Verordnung festgelegten Höchstansätzen, als Betriebskosten in
-Rechnung gestellt werden.
-Vollzugsbeginn
-Art. 12.
-1 Diese Verordnung wird ab 1. Januar 1992 angewendet.
-Der Landammann:
-lic. iur. Karl Mätzler
-Im Namen des Regierungsrates,
-Der Staatsschreiber:
-Dr. Dieter J. Niedermann
+- a) Übung:
+  -  je Stunde: Fr. 30.–
+  -  je Halbtag: Fr. 120.–
+- b) Einsatz, je Stunde: Fr. 30.–
+- c) Retablierung, je Stunde: Fr. 30.–
 
-1 In Vollzug ab 1. Januar 1992.
-2 sGS 871.1.
-3 sGS 871.11.
-4 Art. 84 Abs. 1 lit. e VV zum FSG, sGS 871.11.
-5 sGS 143.6.
-6 Art. 1 Abs. 1 lit. a des T über die Kosten der Schadenbekämpfung, sGS
-871.16.
+###### Art. 5 b) Taggeld
 
-7 Vgl. Art. 16 Abs. 1 GRuSA, sGS 672.53.
-8 Art. 1 Abs. 1 lit. b des T über die Kosten der Schadenbekämpfung, sGS
-871.16.
+<sup>1</sup> Der Höchstansatz des Taggeldes an Ausbildungskursen für Stützpunktangehörige beträgt Fr. 240.– je Kurstag.
+
+###### Art. 6 c) Jahresentschädigung
+
+<sup>1</sup> Die Höchstansätze der Jahresentschädigung betragen für:
+
+- a) Kommandant des Stützpunktes: Fr. 3000.–
+- b) Offiziere mit Spezialauftrag (höchstens 2 je Stützpunkt): je Fr. 2000.–
+
+<sup>2</sup> Mit der Jahresentschädigung sind Aufgaben, die mit der Funktion zusammenhängen, wie Vorbereitung und Rekognoszierung, abgegolten.
+
+###### Art. 7 d) Spesenvergütung
+
+<sup>1</sup> Die Höchstansätze der Spesenvergütung betragen für:
+
+- a) Morgenessen: Fr. 10.–
+- b) Mittagessen und Nachtessen, je Mahlzeit: Fr. 20.–
+- c) Dienstfahrten mit dem eigenen Auto, je km: Fr. –.60
+
+<sup>2</sup> Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Kosten der Fahrkarte, höchstens jedoch der Fahrpreis 2. Klasse vergütet.
+
+###### Art. 8 e) Erwerbsausfallentschädigung
+
+<sup>1</sup> Ist bei Einsätzen des Stützpunktes eine Erwerbsausfallentschädigung zu bezahlen, beträgt der Höchstansatz Fr. 240.–.
+
+<sup>2</sup> Einnahmen aus den in Rechnung gestellten Personalkosten[^3] werden anteilmässig angerechnet.
+
+###### Art. 9 Finanzierung
+
+<sup>1</sup> Die Entschädigungen werden erbracht:
+
+- a) vom Kanton, soweit es sich um Kosten für Aus- und Weiterbildung der Kader und der Fachberater handelt;
+- b) von den politischen Gemeinden in den übrigen Fällen.
+
+###### Art. 10 Auszahlung
+
+<sup>1</sup> Die Stützpunktgemeinde richtet die Entschädigungen aus.
+
+<sup>2</sup> Der Kanton vergütet der Stützpunktgemeinde seinen Kostenanteil. Der Kostenanteil des Kantons wird mit den Einnahmen der Stützpunktgemeinden aus den einverlangten Grundgebühren[^4] für Einsätze des Stützpunktes verrechnet.
+
+<sup>3</sup> Die Stützpunktgemeinde stellt den Kostenanteil des Kantons jährlich mit der Abrechnung der ausbezahlten Entschädigungen in Rechnung.
+
+###### Art. 11 Abrechnung
+
+<sup>1</sup> Entschädigungen, die von der Stützpunktgemeinde erbracht werden, gelten als Betriebskosten des Stützpunktes.
+
+<sup>2</sup> Sie können in der Höhe der tatsächlichen Auslagen, höchstens jedoch bis zu den in diesem Erlass festgelegten Höchstansätzen, als Betriebskosten in Rechnung gestellt werden.
+
+###### Art. 12 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die Entschädigungen für Feuerwehrdienst im regionalen Stützpunkt vom 19. November 1991[^5] wird aufgehoben.
+
+###### Art. 13 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2007 angewendet.
+
+nGS 42–26
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 42–26 | 21.11.2006 | 01.01.2007 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 21.11.2006 | 01.01.2007 | Erlass | Grunderlass | 42–26 |
+
+[^1]: sGS 871.1.
+[^2]: In Vollzug ab 1. Januar 2007.
+[^3]: Art. 1 Abs. 1 Bst. a des T über die Kosten der Schadenbekämpfung, sGS 871.16.
+[^4]: Art. 1 Abs. 1 Bst. b des T über die Kosten der Schadenbekämpfung, sGS 871.16.
+[^5]: nGS 26–151 (sGS 871.15).
