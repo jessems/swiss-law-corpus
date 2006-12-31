@@ -1,50 +1,47 @@
 ---
 jurisdiction: "NE"
 number: "823.201.1"
-title: "Arrêté fixant les limites financières et les montants d'aide des mesures d’intégration professionnelle"
+title: "Arrêté fixant les limites financières et les montants d'aide des mesures d'intégration professionnelle"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53389/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/53391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10043"
 format: "pdf"
 ---
 
 823.201.1
 20
-janvier
-1999
+décembre
+2006
 
 Arrêté
 fixant les limites financières et les montants d'aide
-des mesures d’intégration professionnelle1)
+des mesures d'intégration professionnelle (AMIP)
 
-Etat au
-24 mai 2006
-
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise (loi sur l'emploi, LEmpl), du 30 septembre
-19962);
-vu le règlement concernant les mesures de crise cantonales, du 20 janvier
-19993);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie
-publique,
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20041);
+vu le règlement concernant les mesures d’intégration professionnelle, du
+20 décembre 20062);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
 CHAPITRE PREMIER
-Conditions financières d'octroi
-Section 1: Subventionnement de programmes d'emplois temporaires
-pour chômeurs
-Mesure concernée Article premier4)
+Mesures en faveur des demandeurs d’emploi
+Section 1: Subventionnement de programmes d'emplois temporaires ou
+de stages (stages MIP) pour demandeurs d’emploi financés par le fonds
+d’intégration professionnelle
+Mesure concernée Article premier
 
-Les personnes souhaitant être mises au bénéfice d'un
-programme d'emploi temporaire doivent remplir les conditions financières
-définies ci-après.
+Le demandeur d’emploi souhaitant être mis au bénéfice d'un
+programme d'emploi temporaire doit remplir les conditions financières définies
+ci-après.
 
-Principe
+Conditions
+financières
 
-Art. 25) 1Les requérants dont le revenu mensuel déterminant est inférieur à
-2700 francs et la fortune déterminante inférieure à 75.000 francs peuvent
-bénéficier d’une aide au sens de l’article premier du présent arrêté.
+Art. 2 1Le requérant dont le revenu mensuel déterminant est inférieur à 2700
+francs et la fortune déterminante inférieure à 75.000 francs peut bénéficier
+d’une aide au sens de l’article premier.
 2
 
 La limite de revenu prévue à l’alinéa 1 est augmentée de 750 francs pour les
@@ -60,24 +57,6 @@ en considération
 Art. 3 1Tous les membres de la famille du requérant sont pris en
 considération pour le calcul des limites de revenu et de fortune au sens de
 l'article 2. L'ensemble de leurs revenus et de leur fortune est pris en compte
-
-1)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-FO 1999 No 7
-2)
-FO 1996 No 75; actuellement L du 28 mai 2004 (RSN 813.10)
-3)
-RSN 823.201
-4)
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
-5)
-Teneur selon A du 4 avril 2001 (FO 2001 N° 27) et A du 18 décembre 2002
-(FO 2002 N° 97)
-
-1
-
-823.201.1
 pour le calcul du revenu et de la fortune déterminants au sens des articles 4 et
 suivants.
 2
@@ -89,33 +68,37 @@ calcul du revenu déterminant au sens des articles 4 et suivants.
 La famille comprend les conjoints ou le détenteur de l'autorité parentale
 (famille monoparentale), ainsi que les enfants à charge ou résidant au domicile
 de la famille.
+FO 2006 No 98
+1)
+RSN 813.10
+2)
+RSN 823.201
+
+1
+
+823.201.1
 4
 
 Les alinéas 1 à 3 du présent article s'appliquent aux personnes vivant en
 ménage commun lorsque leurs relations s'apparentent à celles de la famille.
 Fortune
 
-Art. 4 1La fortune déterminante se compose de la fortune imposable telle
+Art. 4 La fortune déterminante se compose de la fortune imposable telle
 qu'elle ressort de la dernière taxation fiscale.
-2
 
-L'immeuble ou partie d'immeuble propriété du requérant qui lui sert
-d'habitation principale, ainsi que la fortune constituée des mesures de
-prévoyance individuelle prises par le requérant sont déduits de la fortune
-imposable.
 Revenu
 
-Art. 56) 1Pour déterminer les revenus mensuels du requérant, on prend en
+Art. 5 1Pour déterminer les revenus mensuels du requérant, on prend en
 considération:
 a) les revenus bruts provenant d'une activité accessoire du requérant;
 b) les revenus nets provenant de la location d'immeubles;
 c) la valeur locative d'immeubles dont le requérant jouit en vertu de son droit
 de propriété;
 d) les autres revenus de la fortune;
-e) le 1/120e de la fortune déterminante au sens de l'article 4 du présent arrêté,
-après déduction de 6000 francs pour une personne seule et 9000 francs
-pour un couple. La fortune déterminante subit une déduction
-supplémentaire de 5000 francs par enfant à charge;
+e) le 1/120e de la fortune déterminante au sens de l'article 4, après déduction
+de 6000 francs pour une personne seule et 9000 francs pour un couple. La
+fortune déterminante subit une déduction supplémentaire de 5000 francs
+par enfant à charge;
 f) les rentes et autres prestations en espèces de l'AVS/AI (y compris les
 prestations complémentaires), de la prévoyance professionnelle, de
 l'assurance militaire, de l'assurance-accidents, de l'assurance-maladie, des
@@ -125,25 +108,17 @@ g) les pensions alimentaires et les contributions d’entretien auxquelles peut
 prétendre le requérant. Si celui-ci peut apporter la preuve qu’il a entrepris
 toutes les démarches utiles pour recevoir ces prestations, les seules
 pensions, contributions ou avances qu’il a effectivement reçues pourront
-être prises en considération. Cas échéant, l’article 13 du règlement est
+être prises en considération. Cas échéant, l’article 7 du règlement est
 applicable pour la part des pensions et contributions non prise en compte.
 2
 
 Les revenus des personnes prises en considération en vertu de l'article 3 sont
-déterminés conformément à l'alinéa 1er et comprennent en outre le revenu brut
+déterminés conformément à l'alinéa 1 et comprennent en outre le revenu brut
 d'une activité principale et les éventuelles indemnités de chômage brutes.
-
-6)
-
-2
-
-Teneur selon A du 4 avril 2001 (FO 2001 N° 27)
-
-823.201.1
 Bases de calcul
 
-Art. 67) 1Si la fortune du requérant s'est modifiée de façon significative entre
-le moment décisif pour la dernière taxation fiscale et le dépôt de la requête, il
+Art. 6 1Si la fortune du requérant s'est modifiée de façon significative entre le
+moment décisif pour la dernière taxation fiscale et le dépôt de la requête, il
 appartient au requérant d'en apporter la preuve.
 2
 
@@ -159,207 +134,267 @@ Cas particuliers
 Art. 7 Dans des circonstances exceptionnelles, le département peut déroger
 aux principes des articles 2 et suivants.
 
-Section 2: Encouragement à l'embauche de chômeurs âgés et
-allocations cantonales d'initiation au travail
-Aide à
-l'engagement
+Rémunération
+1. emploi
+temporaire
 
-Art. 88) 1Le subside accordé aux employeurs engageant des demandeurs
-d'emploi âgés correspond à la part patronale aux contributions en matière de
-prévoyance professionnelle pour une durée de:
-– douze mois si la personne engagée a entre 50 et 54 ans;
-– dix-huit mois si la personne engagée a entre 55 et 59 ans;
-– vingt-quatre mois si la personne engagée a plus de 60 ans.
+Art. 8 1La rémunération mensuelle brute versée au bénéficiaire d’un emploi
+temporaire correspond au montant nécessaire pour combler l’écart entre la
+limite de revenu (art. 2) et le revenu mensuel déterminant (art. 5 et suivants).
+
 2
-
-Il ne peut toutefois excéder 520 francs par mois.
-
-Définition de la
-rémunération
-conforme
-
-Art. 8a9) 1Est réputée conforme aux usages professionnels et locaux pour
-l'octroi d'un subside lors de l'engagement de demandeurs d'emploi âgés et
-d'allocations d'initiation au travail, la rémunération s'élevant au moins au
-minimum prévu par une convention collective, une convention d'entreprise ou
-un contrat-type applicable à la branche ou à l'entreprise concernée.
-2
-
-A défaut de convention collective, de convention d'entreprise et de contrattype, est réputée conforme la rémunération s'élevant au moins au montant
-minimum prévu par les commissions paritaires au sens de l'article 21 de la loi
-cantonale.
-3
-
-A défaut de convention collective, de convention d'entreprise, de contrat-type
-et d'accord paritaire au sens de l'alinéa précédent, est réputée conforme la
-rémunération mensuelle servie 13 fois par année, s'élevant au moins aux
-montants suivants:
-Personnel faiblement ou non qualifié:
-a) avant 19 ans ....................................................
-b) dès 19 ans .......................................................
-
-Fr.
-Fr.
-
-2.640.– par mois
-2.850.– par mois
-
-Personnel qualifié (niveau CFC 3 ou 4 ans ou équivalent):
-a) avant 20 ans ....................................................
-b) dès 20 ans .......................................................
-
-Fr.
-Fr.
-
-3.070.– par mois
-3.470.– par mois
-
-En outre, la rémunération tiendra compte de l'expérience professionnelle
-acquise précédemment.
-
-7)
-8)
-9)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 5 juillet 2000 (FO 2000 N° 52)
-Introduit par A du 5 juillet 2000 (FO 2000 N° 52)
-
-3
 
 823.201.1
-4
-
-De surcroît la rémunération doit en principe être au minimum équivalente à
-l'indemnité de chômage de la personne concernée.
-5
-
-Dans les cas particuliers, notamment pour les personnes sans qualification ni
-expérience professionnelle et âgées de moins de 19 ans, le département peut
-fixer des niveaux de rémunération inférieurs aux montants mentionnés
-précédemment.
-
-CHAPITRE 2
-Rémunération et indemnités
-Section 1: Subventionnement de programmes d'emplois temporaires
-pour chômeurs, de premiers emplois, de stages en entreprises et de
-semestres de motivation.
-Rémunération
-a) emplois
-temporaires
-
-Art. 910) 1 La rémunération mensuelle brute versée aux bénéficiaires d’un
-emploi temporaire correspond au montant nécessaire pour combler l’écart
-entre la limite de revenu (art. 2 du présent arrêté) et le revenu mensuel
-déterminant (art. 5 et suivants).
 2
 
 La rémunération mensuelle brute calculée selon l’alinéa 1 est cependant fixée
 au minimum à 2700 francs et au maximum à 3100 francs.
-b) stages
+3
 
-Art. 1011) La rémunération mensuelle brute des personnes effectuant un
-stage conformément à l’article 29, alinéa 2, du règlement est fixée à 1300
-francs.
+La rémunération mensuelle brute du bénéficiaire d’un emploi temporaire
+prolongé (prolongations II et III) est augmentée de 200 francs dès la deuxième
+année jusqu’à concurrence de 3200 francs au total et pour autant que le
+bénéficiaire de cet emploi ait atteint les objectifs fixés dans le cadre de la
+mesure.
+2. stage MIP
 
-c) premiers
-emplois, stage
-en entreprises,
-semestre de
-motivation
+Art. 9 La rémunération mensuelle brute du bénéficiaire effectuant un stage
+conformément à l’article 23, alinéa 5, du règlement est fixée à 1300 francs.
 
-Art. 1112) La rémunération mensuelle brute versée aux bénéficiaires d’un
-premier emploi, d’un stage en entreprise ou d’un semestre de motivation est
-déterminée conformément à celle versée aux bénéficiaires de la même mesure
-dans le cadre de l’assurance-chômage. Pour les stages en entreprises privées,
-l’employeur supporte au moins 20% de la rémunération. La procédure est
-réglée par voie de directive par le service de l’emploi.
+Nombre de places
+disponibles
 
-d) facteurs
-d'augmentation
+Art. 10 Le nombre de places disponibles pour des emplois temporaires
+prolongés (prolongations II et III) est de 25.
 
-Art. 1213) 1La rémunération mensuelle brute est augmentée du coût des
+Frais de transport
+et de repas
+
+Art. 11 1La rémunération mensuelle brute est augmentée du coût des
 transports publics lorsque le trajet entre le domicile et le lieu de travail ne peut
 être effectué de façon raisonnable sans recourir à des moyens motorisés.
 2
 
-Elle est augmentée de 200 francs pour les frais de repas lorsque le travailleur
-est empêché de prendre ses repas à son domicile du fait de l'éloignement de
-son lieu de travail. L'augmentation n'est en principe pas accordée lorsque le
-travailleur peut prendre les repas gratuitement sur le lieu de travail.
-e) temps partiel
+Elle est augmentée de 200 francs pour les frais de repas lorsque le
+bénéficiaire est empêché de prendre ses repas à son domicile du fait de
+l'éloignement de son lieu de travail. L'augmentation n'est en principe pas
+accordée lorsque le bénéficiaire peut prendre les repas gratuitement sur le lieu
+de travail.
+Temps partiel
 
-Art. 1314) Une réduction proportionnelle des montants prévus par les articles
-9 à 11 est opérée pour les emplois à temps partiel.
+Art. 12 Une réduction proportionnelle des montants prévus par les articles 9 à
+11 est opérée pour les emplois à temps partiel.
 
-10)
+Cas particuliers
 
-Teneur selon A du 4 avril 2001 (FO 2001 N° 27) et A du 18 décembre 2002
-(FO 2002 N° 97)
-11)
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
-12)
-Teneur selon A du 4 avril 2001 (FO 2001 N° 27)
-13)
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
-14)
-Teneur selon A du 4 avril 2001 (FO 2001 N° 27)
+Art. 13 Dans des circonstances exceptionnelles, le département peut fixer
+des niveaux de rémunération inférieurs ou supérieurs aux montants prévus.
+
+Section 2: Subventionnement de premiers emplois, de stages en
+entreprise et de semestres de motivation à l’intention des jeunes
+demandeurs d’emploi
+Rémunération
+
+Art. 14 1La rémunération mensuelle brute versée au bénéficiaire d’un premier
+emploi, d’un stage en entreprise ou d’un semestre de motivation est
+déterminée conformément à celle versée au bénéficiaire de la même mesure
+dans le cadre de l’assurance-chômage fédérale.
+2
+
+Pour les stages en entreprises privées, l’employeur prend à sa charge au
+moins 20% de la rémunération. La procédure est réglée par voie de directive
+par le service de l’emploi.
+3
+
+Les articles 11 à 13 sont également applicables par analogie.
+
+Section 3: Subventionnement en faveur de participants aux cours de
+reclassement et de perfectionnement professionnels et prestations en
+faveur des organisateurs
+Montant de l’aide
+
+Art. 15 1Le bénéficiaire qui fréquente un cours de reclassement ou de
+perfectionnement professionnel avec l’assentiment de l’autorité compétente
+peut obtenir la prise en charge des frais d’écolage.
+3
+
+823.201.1
+2
+
+L’article 11 est applicable par analogie.
+
+Section 4: Allocations de formation cantonales (AFOC)
+Montant des
+allocations
+
+Art. 16 1L’employeur verse au requérant un salaire effectif composé du
+salaire d’apprenti et du montant des allocations de formation cantonales. Il
+paie les cotisations sociales afférentes au salaire effectif et déduit de la somme
+versée au requérant la part à la charge de ce dernier.
+2
+
+Le salaire d’apprenti est fixé en tenant compte de l’expérience professionnelle
+du requérant, mais équivaut au moins à celui d’un apprenti de dernière année
+selon les tarifs en usage dans la localité et dans la branche.
+3
+
+Les allocations de formation cantonales sont versées à l’employeur. Elles
+correspondent à la différence entre le salaire effectif et un montant maximum
+fixé par le Conseil fédéral pour l’allocation de formation fédérale.
+
+Section 5: Aide en cas d'insolvabilité de l'employeur
+Montant de l’aide
+
+Art. 17 Les indemnités versées en cas d'insolvabilité de l'employeur couvrent
+les créances de salaire relatives au 13e salaire et portant sur les six mois
+précédant la période couverte en application de l'article 52, alinéa 2, LACI,
+calculées sur un salaire mensuel plafonné à 4500 francs brut augmenté de 750
+francs par enfant à charge.
+
+CHAPITRE 2
+Mesures en faveur des employeurs
+Section 1: Allocations d'intégration professionnelle (AIP)
+Montant de
+l’allocation
+
+Art. 18 1Le montant de l’allocation versée à l’employeur engageant des
+demandeurs d’emploi difficiles à placer est de 60% du salaire mensuel brut,
+mais au maximum 2600 francs par mois.
+2
+
+Cette allocation est versée au maximum douze fois par an. En cas de
+versement d’un treizième salaire, elle peut être allouée 13 fois par an.
+Rémunération
+conforme
+1. CCT ou CTT
+
+Art. 19 Cette contribution est versée pour autant que le salaire octroyé par
+l’employeur s’élève au moins au minimum prévu par une convention collective
+de travail, une convention d'entreprise ou un contrat-type de travail applicable
+à la branche ou à l'entreprise concernée.
+
+2. Salaire d’usage
+
+Art. 20 1Si l'employeur n'est pas soumis à une convention collective de travail
+ou à une convention d'entreprise et qu'aucun contrat-type de travail fixant un
+salaire minimum n'est édicté dans la branche d'activité concernée, le salaire
+d'usage prévu aux alinéas 2, 3 et 4 est applicable.
+2
+
+Le salaire d'usage correspond aux salaires versés dans une branche d'activité
+et une région particulières selon les usages locaux. Il tiendra compte de
+l'expérience professionnelle acquise précédemment et pourra être déterminé
+selon la méthode de l'équation des salaires (développée par l'Observatoire
+Genevois du Marché du Travail) basée sur l'enquête suisse sur les salaires
+(ESS) de l'Office fédéral de la statistique.
 
 4
 
 823.201.1
-f) cas particuliers
-
-Art. 14 Dans des circonstances exceptionnelles, le département peut fixer
-des niveaux de rémunération inférieurs ou supérieurs aux montants prévus cidevant.
-
-Section 2: Indemnités en cas d'insolvabilité de l'employeur
-Indemnités en cas
-d'insolvabilité de
-l'employeur
-
-Art. 1515) Les indemnités versées en cas d'insolvabilité de l'employeur
-couvrent les créances de salaire relatives au 13e salaire et portant sur les six
-mois précédant la période couverte en application de l'article 52 LACI,
-calculées sur un salaire mensuel plafonné à 4500 francs brut augmenté de 750
-francs par enfant à charge.
-
-CHAPITRE 3
-Disposition finale
-Exécution, entrée
-en vigueur et
-publication
-
-Art. 16
-
-1
-
-Le présent arrêté entre immédiatement en vigueur.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-Disposition transitoire à la modification du 4 avril 200116)
-1
-
-Les demandes en cours lors de l'entrée en vigueur du présent arrêté sont
-soumises au nouveau droit.
-2
-
-Sous réserve de l'alinéa 3, les décisions d'octroi rendues en application de
-l'ancien droit restent en vigueur jusqu'à leur échéance.
 3
 
-S'agissant de la rémunération versée aux bénéficiaires de mesures
-d'intégration professionnelle, les nouvelles dispositions sont applicables dès
-l'entrée en vigueur du présent arrêté si elles sont plus favorables que celles
-prévues par l'ancien droit.
+Dans tous les cas, il ne pourra être inférieur aux montants suivants (base:
+douze salaires par année):
+a) Personnel faiblement ou non qualifié .................. Fr.
 
-Disposition transitoire à la modification du 18 décembre 200217)
-Les demandes en cours lors de l'entrée en vigueur du présent arrêté sont
-soumises au nouveau droit.
+3200.– par mois
+
+b) Personnel qualifié (niveau CFC 3 ou 4 ans ou
+équivalent) ........................................................... Fr.
+
+3600.– par mois
+
+4
+
+De surcroît, la rémunération doit en principe être au minimum équivalente à
+l'indemnité de chômage de la personne concernée.
+
+Section 2: Allocation d'encadrement en entreprise (AEE)
+Montant de
+l’allocation
+
+Art. 21 1Une allocation d’un montant de 5000 francs est versée au début de
+chaque trimestre, à titre de soutien aux frais d'encadrement, à l’employeur qui
+engage au minimum trois demandeurs d’emploi bénéficiant d’AIP.
+2
+
+Pour trois demandeurs d’emploi supplémentaires engagés, la subvention est
+augmentée de 5000 francs jusqu'à un maximum de 15.000 francs par
+trimestre.
+
+Section 3: Encouragement à l'engagement de demandeurs d’emploi
+âgés
+Durée et montant
+de la contribution
+
+Art. 22 1Le montant de la contribution accordée à l’employeur engageant un
+demandeur d'emploi âgé correspond à la part patronale des cotisations
+versées par l’employeur à la prévoyance professionnelle conformément au
+règlement de la caisse de pension en faveur du demandeur d’emploi engagé.
+2
+
+La contribution peut être accordée pour une durée de:
+
+a) douze mois si la personne engagée a entre 50 et 54 ans;
+b) dix-huit mois si la personne engagée a entre 55 et 59 ans;
+c) vingt-quatre mois si la personne engagée a plus de 60 ans.
+3
+
+Le montant de la contribution ne peut toutefois excéder 520 francs par mois.
+
+4
+
+Les articles 19 et 20, alinéas 1, 2 et 4, sont au surplus applicables.
+
+Section 4: Mesures de perfectionnement pour les travailleurs actifs
+faiblement qualifiés
+Participation aux
+frais de formation
+
+Art. 23 Le montant de la participation aux frais de formation tient compte des
+honoraires des formateurs ainsi que des coûts des infrastructures et matériels
+didactiques nécessaires à l'organisation de la formation, à l'exception des
+moyens mis à disposition par l'employeur.
+
+Participation aux
+charges salariales
+
+Art. 24 1Le montant de la participation ne peut excéder le 50% des charges
+salariales supportées par l'employeur pour les jours durant lesquels le
+travailleur participe à la formation.
+2
+
+Dans des cas particuliers, le département peut décider de porter la
+participation figurant au premier alinéa à 75% afin de soutenir notamment des
+manifestations visant à promouvoir la formation continue.
+Critères pour la
+Art. 25
+fixation du montant
+de la participation
+
+1
+
+Le montant de la participation est déterminé en tenant compte:
+
+5
+
+823.201.1
+a) du degré de fragilité de la situation professionnelle de la personne prenant
+part à la formation;
+b) du degré d'adéquation de la formation aux attentes du marché du travail;
+c) de la participation qui peut être raisonnablement attendue de la part de
+l'employeur et du travailleur.
+2
+
+Les articles 19 et 20, alinéas 1 et 2, sont applicables par analogie.
+
+CHAPITRE 3
+Dispositions finales
+Disposition
+transitoire
+
+Art. 26 1Les demandes en cours lors de l'entrée en vigueur du présent arrêté
+sont soumises au nouveau droit.
 2
 
 Sous réserve des alinéas 3 et 4, les décisions d'octroi rendues en application
@@ -372,37 +407,28 @@ conditions du nouveau droit.
 
 Les prestations accordées en application de l'ancien droit sans limite de durée
 font l'objet d'une révision en regard du nouveau droit.
+Abrogation
 
-15)
+Art. 27 L’arrêté fixant les limites financières et les montants d'aide des
+mesures de crise, du 20 janvier 19993), est abrogé.
 
-Teneur selon A du 4 avril 2001 (FO 2001 N° 27) et A du 25 mai 2005 (FO 2005 N° 40)
-FO 2001 N° 27
-17)
-FO 2002 N° 97
-16)
+Exécution, entrée
+en vigueur et
+publication
 
-5
+Art. 28
 
-823.201.1
-Dispositions transitoires à la modification du 25 mai 200518)
-1
+Le présent arrêté entre en vigueur le 1er janvier 2007.
 
-L'ancien droit reste applicable aux cas d'insolvabilité de l'employeur au sens
-des articles 45 et suivants, lorsque les événements déterminés à l'article 45 se
-sont produits avant l'entrée en vigueur du présent arrêté.
 2
 
-Sous réserve de l'alinéa 3, les décisions d'octroi rendues en application de
-l'ancien droit restent en vigueur jusqu'à leur échéance.
-3
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
-S'agissant de la rémunération versée aux bénéficiaires de mesures
-d'intégration professionnelle, les nouvelles dispositions sont applicables dès
-l'entrée en vigueur du présent arrêté si elles sont plus favorables que celles
-prévues par l'ancien droit.
-
-18)
+3)
 
 6
 
-FO 2005 N° 40
+1
+
+FO 1999 N° 7
