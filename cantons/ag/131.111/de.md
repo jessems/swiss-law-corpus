@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.111"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/1491/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/564"
 format: "pdf"
 ---
@@ -30,16 +30,15 @@ insbesondere haben:
 Wechsel 3)
 a) Bevormundete;
 b) Wochenaufenthalter, namentlich Studenten;
-c) Ehegatten, die sich mit dem Einverständnis des Ehepartners, auf
-richterliche Anordnung hin oder auf Grund unmittelbar gesetzlicher
-Befugnis mit der Absicht dauernden Verbleibens ausserhalb des
-gemeinsamen Haushaltes aufhalten.
+c) 4) Ehegatten oder Personen in eingetragener Partnerschaft, die sich mit
+dem Einverständnis ihres Partners auf richterliche Anordnung hin
+oder auf Grund unmittelbar gesetzlicher Befugnis mit der Absicht
+dauernden Verbleibens ausserhalb des gemeinsamen Haushaltes aufhalten.
 2
 Fahrende üben das Stimmrecht in ihrer Heimatgemeinde aus.
 3
 Wer während der letzten 4 Wochen vor einem Urnengang den politischen Wohnsitz wechselt, erhält am neuen Wohnsitz das Stimmmaterial
-für diesen Urnengang nur gegen den Nachweis, dass er das Stimmrecht
-nicht bereits am bisherigen politischen Wohnsitz ausgeübt hat. 4)
+
 1) SAR 131.100
 2) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
 
@@ -47,19 +46,23 @@ nicht bereits am bisherigen politischen Wohnsitz ausgeübt hat. 4)
 3) Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS
 
 2000 S. 91).
-4) Eingefügt durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS
+4) Fassung gemäss Ziffer 3 der Verordnung über die Anpassungen der kantonalen
 
-2000 S. 91).
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 178).
 
 1
 
 131.111
 
-Personenbezeichnungen
-
 V zum Gesetz über die politischen Rechte
 
-§ 1a 1)
+für diesen Urnengang nur gegen den Nachweis, dass er das Stimmrecht
+nicht bereits am bisherigen politischen Wohnsitz ausgeübt hat. 1)
+
+Personenbezeichnungen
+
+§ 1a 2)
 Personenbezeichnungen in dieser Verordnung beziehen sich auf beide
 Geschlechter.
 
@@ -67,7 +70,7 @@ B. Stimmregister
 
 Stimmregisterführer
 
-§ 2 2)
+§ 2 3)
 Die Gemeinderäte haben eine Person zu bestimmen, welche das Stimmregister führt, die Wahlfähigkeitsausweise ausstellt und die Stimmrechtsbescheinigungen vornimmt.
 
 Registerführung
@@ -77,8 +80,6 @@ Registerführung
 Funktion, Inhalt
 
 1
-
-Registerdaten
 
 § 3
 Das Stimmregister stützt sich auf das Einwohnerkontrollregister. Es ist
@@ -96,16 +97,14 @@ angemeldeten, in eidgenössischen, kantonalen und in Angelegenheiten der
 Einwohner- und Ortsbürgergemeinde Stimmberechtigten. Einzutragen
 sind auch die in eidgenössischen Angelegenheiten stimmberechtigten
 Auslandschweizer.
-§ 5
-Von jedem Stimmberechtigten sind im Register folgende Angaben einzutragen:
-a) Familienname, Familienname vor der ersten oder letzten Heirat,
-Vorname (Rufname);
-b) Geburtsdatum;
-c) Wohnadresse.
-1) Eingefügt durch Verordnung vom 12. November 1997, in Kraft seit 1. Januar
+
+1) Eingefügt durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS
+
+2000 S. 91).
+2) Eingefügt durch Verordnung vom 12. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 378).
-2) Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS
+3) Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS
 
 2000 S. 91).
 
@@ -115,6 +114,13 @@ V zum Gesetz über die politischen Rechte
 
 131.111
 
+§ 5
+Von jedem Stimmberechtigten sind im Register folgende Angaben einzu- Registerdaten
+tragen:
+a) Familienname, Familienname vor der ersten oder letzten Heirat,
+Vorname (Rufname);
+b) Geburtsdatum;
+c) Wohnadresse.
 § 6
 Der Registerführer des Zuzugsortes erkundigt sich bei der zuständigen Rückfragen
 Behörde des früheren Wohnsitzes, wenn am Stimmrecht eines Zuzügers
@@ -145,17 +151,20 @@ Unter Beachtung der rechtsgleichen Behandlung regelt der Gemeinderat
 gegebenenfalls das Verfahren und entscheidet im Einzelfall über die
 Herausgabe. Für die Erstellung der Auszüge kann ein Entgelt verlangt
 werden.
-§ 11
-Anordnungen betreffend Eintragungen, Streichungen und Einsichtnahme Beschwerden
-hat der Registerführer den Betroffenen auf deren Verlangen schriftlich zu
-begründen und zu eröffnen. Sie können mit Stimmrechtsbeschwerde
-angefochten werden.
 
 3
 
 131.111
 
+Beschwerden
+
 V zum Gesetz über die politischen Rechte
+
+§ 11
+Anordnungen betreffend Eintragungen, Streichungen und Einsichtnahme
+hat der Registerführer den Betroffenen auf deren Verlangen schriftlich zu
+begründen und zu eröffnen. Sie können mit Stimmrechtsbeschwerde
+angefochten werden.
 
 C. Wahlbüro
 
@@ -194,18 +203,6 @@ d) die Stimm- und Wahlzettel zu zählen und über deren Gültigkeit zu
 entscheiden;
 e) ein Wahl- oder Abstimmungsprotokoll zu erstellen.
 
-D. Wahllokal, Urnen
-
-Wahllokal,
-Beschaffenheit
-
-§ 15
-1
-In jeder Gemeinde ist mindestens ein Wahllokal zu bestimmen.
-2
-Art und Einrichtung der Lokale müssen so beschaffen sein, dass die
-ordnungsgemässe Stimmabgabe ermöglicht ist.
-
 1) §
 
 1 Abs. 1 des Unvereinbarkeitsgesetzes vom 29. November 1983 (SAR
@@ -219,6 +216,15 @@ V zum Gesetz über die politischen Rechte
 
 131.111
 
+D. Wahllokal, Urnen
+§ 15
+1
+Wahllokal,
+In jeder Gemeinde ist mindestens ein Wahllokal zu bestimmen.
+Beschaffenheit
+2
+Art und Einrichtung der Lokale müssen so beschaffen sein, dass die
+ordnungsgemässe Stimmabgabe ermöglicht ist.
 § 16
 1
 Während der Zeit der Stimmabgabe muss sichergestellt sein, dass die Zugang zum
@@ -253,14 +259,6 @@ ausweis
 a) alle für die Identifizierung des Stimmberechtigten notwendigen
 Angaben;
 b) das Datum der Wahl oder Abstimmung;
-c) eine Unterschrift-Rubrik für die briefliche oder stellvertretende
-Stimmabgabe.
-2
-In der Gestaltung des Stimmrechtsausweises sind die Gemeinden frei.
-3
-Bei einer Urnenaufstellung gemäss § 12 Abs. 2 des Gesetzes über die
-politischen Rechte sind für Gemeindeversammlung und Urnenabstimmung getrennte Stimmrechtsausweise zu verwenden.
-
 1) Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS
 
 2000 S. 91).
@@ -274,9 +272,18 @@ politischen Rechte sind für Gemeindeversammlung und Urnenabstimmung getrennte S
 
 V zum Gesetz über die politischen Rechte
 
+c)
+
+eine Unterschrift-Rubrik für die briefliche oder stellvertretende
+Stimmabgabe.
+2
+In der Gestaltung des Stimmrechtsausweises sind die Gemeinden frei.
+3
+Bei einer Urnenaufstellung gemäss § 12 Abs. 2 des Gesetzes über die
+politischen Rechte sind für Gemeindeversammlung und Urnenabstimmung getrennte Stimmrechtsausweise zu verwenden.
+4
 Macht ein Stimmberechtigter den Verlust seines Stimmrechtsausweises
 glaubhaft, kann ihm ein entsprechend gekennzeichnetes Duplikat ausgestellt werden.
-4
 
 Stimm- und
 Wahlzettel
@@ -314,9 +321,6 @@ Kann der Regierungsrat die Argumente nicht oder nur teilweise übernehmen, teilt
 1
 Die Staatskanzlei liefert den Gemeinden rechtzeitig und kostenlos die
 Vorlagen für die kantonalen Abstimmungen.
-2
-Ob bei kommunalen Abstimmungen ein gemeinderätlicher Bericht
-zugestellt werden muss, wird durch die einschlägigen gemeinderechtlichen Erlasse bestimmt.
 
 1) Fassung
 
@@ -331,22 +335,26 @@ V zum Gesetz über die politischen Rechte
 
 131.111
 
+Ob bei kommunalen Abstimmungen ein gemeinderätlicher Bericht
+zugestellt werden muss, wird durch die einschlägigen gemeinderechtlichen Erlasse bestimmt.
+2
+
 § 21a 1)
 Gleichzeitig mit der Publikation des Wahltermins sind die Stimmberech- Bekanntmachung
 tigten auf die Möglichkeit der Anmeldung von Kandidaten und den Termin für die Abgabe der Anmeldung aufmerksam zu machen.
 § 21b 2)
-1
 Bei kantonalen Wahlen sind die Anmeldungen der Kandidaturen bei der Zuständige
 Inhalt
 Staatskanzlei, bei Gemeindewahlen bei der Gemeindekanzlei und bei den Behörde,
 der Anmeldung
-3)
-übrigen Wahlen beim Bezirksamt einzureichen.
+übrigen Wahlen beim Bezirksamt einzureichen. 3)
 2
 Die Anmeldung muss den Familien- und Vornamen, das Geburtsjahr,
 den Heimatort und bei Gemeindewahlen die Strasse und Hausnummer,
 bei den übrigen Wahlen den Wohnort der Vorgeschlagenen enthalten.
 Ferner ist die Partei oder die Gruppierung, welche einen Kandidaten vorschlägt, anzugeben.
+1
+
 § 21c 4)
 1
 Die Namen der angemeldeten Kandidaten sind mit den weiteren Anga- Gestaltung
@@ -358,11 +366,6 @@ Personen entscheidet über die Reihenfolge jeweils das Alphabet.
 Das Informationsblatt ist den Stimmberechtigten zusammen mit dem
 Wahlzettel abzugeben. Es hat im ersten Wahlgang den Hinweis zu enthalten, dass nicht nur die angemeldeten, sondern alle Stimmbürger im
 Rahmen der gesetzlichen Bedingungen wählbar sind. Im zweiten Wahlgang ist der Vermerk anzubringen, dass nur die angemeldeten Stimmbürger wählbar sind.
-§ 21d 5)
-1
-Die Unterschriften der Unterzeichner der Wahlvorschläge sind vom Bescheinigung,
-Einsichtnahme
-Stimmregisterführer zu bescheinigen.
 
 1) Eingefügt durch Verordnung vom 12. November 1997, in Kraft seit 1. Januar
 
@@ -376,21 +379,24 @@ Stimmregisterführer zu bescheinigen.
 4) Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS
 
 2000 S. 91).
-5) Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS
-
-2000 S. 91).
 
 7
 
 131.111
 
+Bescheinigung,
+Einsichtnahme
+
 V zum Gesetz über die politischen Rechte
 
+§ 21d 1)
+1
+Die Unterschriften der Unterzeichner der Wahlvorschläge sind vom
+Stimmregisterführer zu bescheinigen.
+2
 Die Stimmberechtigten des Wahlkreises können die eingereichten Wahlvorschläge und die Namen der Unterzeichner bei der Einreichungsstelle
 einsehen.
-2
-
-§ 21e 1)
+§ 21e 2)
 
 Werbematerial
 
@@ -403,7 +409,7 @@ auf Format A5 gefaltet der Verpackungsstelle anzuliefern.
 Die Parteien und politischen Gruppierungen, die sich am Versand der
 Flugblätter im betreffenden Wahlkreis beteiligen wollen, haben dies mit
 der Einreichung der Wahlvorschläge der zuständigen Einreichungsstelle
-verbindlich zu melden. Die Bezirksämter geben die eingegangenen Meldungen umgehend an die Staatskanzlei weiter. 2)
+verbindlich zu melden. Die Bezirksämter geben die eingegangenen Meldungen umgehend an die Staatskanzlei weiter. 3)
 3
 Im jeweiligen Wahlkreis sind Verpackung und Versand an die Gemeinden für alle Beteiligten zu gleichen Bedingungen durchzuführen. Mit der
 Anmeldung verpflichten sich die Beteiligten zur Übernahme der anteilsmässig anfallenden Kosten.
@@ -414,18 +420,20 @@ obliegt ihr:
 a) die Ansetzung und Bekanntgabe der für die Anlieferung der Flugblätter an die Verpackungsstelle einzuhaltenden Fristen;
 b) die Auftragserteilung an private Unternehmen für die Durchführung
 von Verpackung und Versand;
-c) die Kostenabrechnung mit den Beteiligten. 3)
+c) die Kostenabrechnung mit den Beteiligten. 4)
 5
 Bei den Einwohnerratswahlen regelt der Gemeinderat die Vorbereitung
 und Abwicklung des Versandes von Werbematerial.
+1) Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS
 
-1) Aufgehoben durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000
+2000 S. 91).
+2) Aufgehoben durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000
 
 (AGS 2000 S. 91).
-2) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
+3) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 378).
-3) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
+4) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 378).
 
@@ -438,17 +446,18 @@ V zum Gesetz über die politischen Rechte
 F. Stimmabgabe
 § 23
 1
-Die persönliche und stellvertretende Stimmabgabe unter Ehegatten 1. Persönliche
-erfolgt im Wahllokal während den festgelegten Urnenöffnungszeiten. Die und
+Die persönliche und stellvertretende Stimmabgabe unter Ehegatten bzw. 1. Persönliche
+unter eingetragenen Partnern erfolgt im Wahllokal während den festge- und
 stellvertretende
-Stimmberechtigten haben die Stimmrechtsausweise abzugeben und die Stimmabgabe
-Stimm- und Wahlzettel in die Urne zu legen.
+legten Urnenöffnungszeiten. Die Stimmberechtigten haben die Stimm- Stimmabgabe
+rechtsausweise abzugeben und die Stimm- und Wahlzettel in die Urne zu
+legen. 1)
 2
 Nach Ablauf der Urnenöffnungszeiten dürfen nur noch jene Stimmberechtigten die Stimme abgeben, die sich rechtzeitig im oder vor dem
 Wahllokal eingefunden haben.
 3
 Den Mitgliedern des Wahlbüros ist es untersagt, ausserhalb des Wahllokals und der Urnenöffnungszeiten Stimmrechtsausweise und Stimmund Wahlzettel entgegenzunehmen.
-§ 24 1)
+§ 24 2)
 1
 Die briefliche Stimmabgabe kann per Post oder durch Einwurf in einen 2. Briefliche
 vom Gemeinderat bezeichneten Briefkasten der Gemeindeverwaltung Stimmabgabe
@@ -461,38 +470,40 @@ Gemeindeverwaltung eintreffen.
 § 25
 1
 Für die briefliche Stimmabgabe erhalten die Stimmberechtigten von der b) Antwort- und
-Gemeinde ein für diesen Zweck vorgesehenes Antwort- und ein vom Stimmzettelkuvert 2)
-Kanton zur Verfügung gestelltes Stimmzettelkuvert. 3)
+Gemeinde ein für diesen Zweck vorgesehenes Antwort- und ein vom Stimmzettelkuvert 3)
+Kanton zur Verfügung gestelltes Stimmzettelkuvert. 4)
 2
 Das Zustellkuvert für die Stimm- und Wahlunterlagen kann zugleich als
 Antwortkuvert und dieses zudem als Stimmrechtsausweis sowie als
 Geschäftsantwortsendung gestaltet sein.
 3
 Das Antwortkuvert ist so zu kennzeichnen, dass es als briefliche Stimmabgabe erkennbar ist.
-4
-Antwortkuvert oder Stimmrechtsausweis haben die notwendigen Hinweise über das Vorgehen bei der brieflichen Stimmabgabe zu enthalten.
+1) Fassung gemäss Ziffer 3 der Verordnung über die Anpassungen der kantonalen
 
-1) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
-
-1998 (AGS 1997 S. 378).
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 178).
 2) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
-
 1998 (AGS 1997 S. 378).
 3) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
-
+1998 (AGS 1997 S. 378).
+4) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
 1998 (AGS 1997 S. 378).
 
 9
 
 131.111
 
+V zum Gesetz über die politischen Rechte
+
+Antwortkuvert oder Stimmrechtsausweis haben die notwendigen Hinweise über das Vorgehen bei der brieflichen Stimmabgabe zu enthalten.
+
+4
+
 c) Vorgehen
 
 d) Ungültigkeit
 
 e) Behandlung
-
-V zum Gesetz über die politischen Rechte
 
 § 26 1)
 Wer brieflich stimmen will:
@@ -523,9 +534,6 @@ Die ungültigen brieflichen Stimmabgaben sind auszusondern. Sie werden nicht in 
 Die Stimmzettelkuverts dürfen erst nach Beginn der ordentlichen Stimmenauszählung geöffnet und die Wahlzettel anschliessend gegebenenfalls
 mit dem amtlichen Stempelaufdruck versehen werden. Enthält das Kuvert
 für die gleiche Abstimmung oder Wahl mehrere Stimm- oder Wahlzettel,
-sind diese ungültig, werden aber in die Ermittlung der Ergebnisse
-einbezogen.
-
 1) Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 378).
@@ -541,6 +549,9 @@ einbezogen.
 V zum Gesetz über die politischen Rechte
 
 131.111
+
+sind diese ungültig, werden aber in die Ermittlung der Ergebnisse
+einbezogen.
 
 G. Ermittlung der Wahl- und Abstimmungsergebnisse
 § 29
