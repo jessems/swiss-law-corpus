@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.1"
 title: "Gesetz über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/76549/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/76551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15318"
 format: "pdf"
 ---
@@ -334,19 +334,20 @@ Art. 37.28
 Von der Jagdberechtigung ausgeschlossen ist, wer:
 a) rechtskräftige Abgaben trotz Mahnung nicht leistet;
 b) wegen eines Verbrechens oder vorsätzlichen Vergehens zu einer
-Freiheitsstrafe von mehr als drei Monaten oder innert fünf Jahren erneut
-wegen Widerhandlung gegen Jagd-, Fischerei- oder Tierschutzvorschriften
-sowie Vorschriften über den Biotopschutz rechtskräftig verurteilt wurde;
+Freiheitsstrafe von mehr als drei Monaten, einer Geldstrafe von mehr als
+90 Tagessätzen oder gemeinnütziger Arbeit von mehr als 360 Stunden
+oder innert fünf Jahren erneut wegen Widerhandlung gegen Jagd-,
+Fischerei- oder Tierschutzvorschriften sowie Vorschriften über den
+Biotopschutz rechtskräftig verurteilt wurde;
 c) in mehr als zwei Revieren Pächter oder Jagdaufseher ist.
 2 Der Ausschluss dauert bei Verurteilung fünf Jahre seit Eintritt der
 Rechtskraft, im Übrigen bis zum Wegfall des Grundes.
 3
-Die zuständige Stelle des Kantons stellt bei Anständen den Ausschluss fest.
-Sie kann den Fähigkeitsausweis entziehen.
+Das zuständige Departement stellt bei Anständen den Ausschluss fest. Es
+kann den Fähigkeitsausweis entziehen.
 2. durch Verfügung
 Art. 38.29
-1
-Die zuständige Stelle des Kantons schliesst von der Jagdberechtigung aus,
+1 Die zuständige Stelle des Kantons schliesst von der Jagdberechtigung aus,
 wer:
 a) keine Gewähr für vorschriftsmässiges Jagen bietet, insbesondere gegen die
 Jagdvorschriften oder die Vorschriften für Reviere und Hegegebiet
@@ -363,15 +364,15 @@ und kann den Fähigkeitsausweis entziehen.
 Anstelle des Ausschlusses kann sie die Jagd auf bestimmtes Wild verbieten.
 3. durch Verzicht
 Art. 38bis.30
-1 Bei einem Verzicht auf die Jagdberechtigung sind st.gallische Jagdausweise,
+1
+Bei einem Verzicht auf die Jagdberechtigung sind st.gallische Jagdausweise,
 insbesondere der Fähigkeitsausweis, abzugeben.
 
 VI. Lebensraum und Lebensgemeinschaft
+
 Schutz
 Art. 39. 31
-
 1
-
 Die zuständige Behörde stellt den Schutz von Lebensraum und
 Lebensgemeinschaft sicher durch:
 a) Berücksichtigung des Zwecks dieses Gesetzes in Richt-, Regional- und
@@ -390,19 +391,18 @@ Lebensraum und Lebensgemeinschaft sicher durch:
 gefährdeter Tiere;
 4. Verbot, jagdbares Wild zu halten, wenn sich dies auf die natürliche
 Lebensgemeinschaft nachteilig auswirkt.
-
 Beeinträchtigung
 a) Tiere
 Art. 40.34
-1 Aus privater Haltung ausgerissene Tiere werden beseitigt, wenn sie nicht
+1
+Aus privater Haltung ausgerissene Tiere werden beseitigt, wenn sie nicht
 innert angemessener Frist eingefangen werden können.
-2
-Wildernde Hunde und verwilderte Hauskatzen können beseitigt werden.
-3 Die Regierung regelt die Einzelheiten durch Verordnung. 35
+2 Wildernde Hunde und verwilderte Hauskatzen können beseitigt werden.
+3
+Die Regierung regelt die Einzelheiten durch Verordnung. 35
 b) Anlagen
 Art. 41.
-1
-Anlagen, insbesondere unnötige Zäune, werden beseitigt, wenn sie den
+1 Anlagen, insbesondere unnötige Zäune, werden beseitigt, wenn sie den
 Lebensraum unverhältnismässig stören.
 c) Verbot erheblich störender Freizeitbetätigungen
 Art. 41bis.36
@@ -422,7 +422,8 @@ Jagdplanung.
 b) Umsetzung
 1. Jagdvorschriften
 Art. 43.39
-1 Das zuständige Departement erlässt Jagdvorschriften, insbesondere über:
+1
+Das zuständige Departement erlässt Jagdvorschriften, insbesondere über:
 a) Massnahmen zum Schutz von Tieren;
 b) Grundsätze der Bestandesbewirtschaftung;
 c) Jagdbetrieb und Jagdzeiten.
@@ -430,28 +431,32 @@ c) Jagdbetrieb und Jagdzeiten.
 Art. 44.40
 1 Die zuständige Stelle des Kantons legt Abschussvorgaben je Revier und je
 Hegegebiet fest.
-2 Sie kann:
+2
+Sie kann:
 a) weitere Vorschriften erlassen;
 b) Kontrollverfahren zur Erfassung der Abschüsse in Zweifelsfällen
 durchführen.
 c) Statistik
 Art. 45.41
 1 Jagdgesellschaft und Hegegemeinschaft erstellen jährlich eine Jagdstatistik
+
 mit Bemerkungen über Jagdgebiet und Jagdbetrieb.
-2 Die zuständige Stelle des Kantons erlässt Richtlinien.
+2
+Die zuständige Stelle des Kantons erlässt Richtlinien.
 
 Jagdbetrieb
 a) Zutritt
 Art. 46.
-1 Zur Ausübung der Jagd darf der Jagdberechtigte fremden Boden betreten.
+1
+Zur Ausübung der Jagd darf der Jagdberechtigte fremden Boden betreten.
 b) Schonung
 Art. 47.
-1
-Der Jagdberechtigte schont fremdes Eigentum, insbesondere Kulturen,
+1 Der Jagdberechtigte schont fremdes Eigentum, insbesondere Kulturen,
 Haus- und Nutztiere.
 c) Zustimmung
 Art. 48.
-1 Reviereinrichtungen bedürfen der Zustimmung des Grundbesitzers.
+1
+Reviereinrichtungen bedürfen der Zustimmung des Grundbesitzers.
 Verweigert er diese, kann die Einrichtung bewilligt werden, soweit sie für die
 Jagdausübung unerlässlich und der Eingriff in das Grundeigentum
 verhältnismässig ist.
@@ -465,7 +470,8 @@ VIII. Wildschaden
 1. Verhütung
 Grundsatz
 Art. 49.43
-1 Der Besitzer trifft zur Verhütung von Wildschaden Massnahmen, soweit
+1
+Der Besitzer trifft zur Verhütung von Wildschaden Massnahmen, soweit
 diese nötig, zumutbar und mit den jagdlichen Zielen vereinbar sind.
 2 Die Regierung regelt durch Verordnung insbesondere:
 a) Mittel;
@@ -491,34 +497,31 @@ Die Jagdgesellschaft erstattet dem Kanton die Hälfte der Entschädigung
 zurück.
 2 Der Betrag wird herabgesetzt, wenn die Jagdgesellschaft nachweist, dass sie
 keine jagdlichen Massnahmen zur Verhütung des Schadens ergreifen kann.
-3
-Der Betrag wird heraufgesetzt, wenn die Massnahmen notwendig geworden
+3 Der Betrag wird heraufgesetzt, wenn die Massnahmen notwendig geworden
 sind, weil die Jagdgesellschaft ihre jagdlichen Aufgaben vernachlässigt hat.
 
 2. Entschädigung
 Grundsatz
 Art. 52.46
-1 Wildschaden wird nach der eidgenössischen Jagdgesetzgebung entschädigt,
+1
+Wildschaden wird nach der eidgenössischen Jagdgesetzgebung entschädigt,
 sofern der Schaden nicht gestützt auf einen anderen Rechtsgrund hätte geltend
 gemacht werden können.
 2 Die Entschädigung wird herabgesetzt, wenn der Geschädigte für Umstände
 einzustehen hat, die auf die Entstehung oder Vergrösserung des Schadens
 eingewirkt haben.
+
 Leistung und Rückerstattung
 Art. 53.47
 1 Der Kanton entschädigt Wildschaden.
-
 2 Die Bestimmung dieses Gesetzes über die Rückerstattung von Kosten für
-
 Massnahmen zur Verhütung von Wildschaden wird sachgemäss angewendet.
-
 Verwirkung und Verjährung
 Art. 54.
 1 Der Entschädigungsanspruch verwirkt, wenn:
 a) der Schaden nicht sofort gemeldet wird;
 b) Beweismittel beseitigt werden.
-2
-Der Anspruch auf Entschädigung verjährt fünf Jahre nach der schädigenden
+2 Der Anspruch auf Entschädigung verjährt fünf Jahre nach der schädigenden
 Einwirkung.
 3
 Die Verjährung steht während der Dauer eines Rechtsverfahrens still.
@@ -567,8 +570,7 @@ Die Jagdgesellschaft kann einen Pächter als Jagdaufseher bestimmen. Wenn
 der Vollzug der Aufgaben nach diesem Erlass es erfordert, kann die
 zuständige Stelle des Kantons die Jagdgesellschaft verpflichten, einen
 Jagdaufseher zu bestimmen.
-2
-Der Jagdaufseher erfüllt die vom zuständigen Departement festgelegten
+2 Der Jagdaufseher erfüllt die vom zuständigen Departement festgelegten
 Voraussetzungen.
 c) weitere Organe
 Art. 60.56
@@ -579,11 +581,11 @@ Person der politischen Gemeinde.
 2
 Sie können durch die Wildhut zu Einsätzen unentgeltlich beigezogen
 werden.
+
 Aufgaben
 Art. 61.57
 1
 Die Aufsichtsorgane erfüllen die Aufgaben nach eidgenössischer und
-
 kantonaler Jagdgesetzgebung, soweit keine anderen Vorschriften gelten,
 insbesondere:
 a) Beobachtung und Schutz des Lebensraumes, der Lebensgemeinschaft und
@@ -595,7 +597,6 @@ Jagdaufseher;
 e) Durchführung von Massnahmen zur Verhütung von Wildschaden in
 Nichtjagdgebieten;
 f) Beratung und Öffentlichkeitsarbeit.
-
 Polizeiliche Befugnisse
 Art. 62.58
 1
@@ -623,8 +624,7 @@ den übrigen Fällen in erster Linie der Auftraggeber, dann der Begünstigte und
 in letzter Linie der Verursacher.
 3 Die Entschädigung bestimmt sich nach dem Zeit- und Sachaufwand, bei
 Pächtern zu den Ansätzen, die für die Wildhut gelten.
-4
-Im Streitfall verfügt die zuständige Stelle des Kantons über Kostenpflicht
+4 Im Streitfall verfügt die zuständige Stelle des Kantons über Kostenpflicht
 und -höhe.
 
 X. Jagdkommission
@@ -653,24 +653,24 @@ XI. Schlussbestimmungen
 Strafbestimmungen
 a) Übertretungen
 Art. 65.63
-1 Mit Haft oder Busse bis zu Fr. 20 000.- wird bestraft, wer vorsätzlich:
+
+1
+
+Mit Busse bis zu Fr. 20 000.- wird bestraft, wer vorsätzlich oder fahrlässig:
 a) Lebensräume von Pflanzen und wildlebenden Tieren in schwerwiegender
 Weise beeinträchtigt oder örtlich und zeitlich begrenzte Verbote erheblich
-
 störender Freizeitbetätigungen missachtet;
 b) ohne die vorgeschriebene Versicherung jagt oder als Mitglied der
 Jagdgesellschaft das Bestehen der Versicherung nicht kontrolliert;
 c) als Mitglied der Jagdgesellschaft Personen ohne Fähigkeitsausweis bei der
 Jagd unbeaufsichtigt lässt;
-d) nicht wahrheitsgemässe Angaben zum Jagdbetrieb macht oder Angaben
-dazu unterlässt;
+d) nicht wahrheitsgemässe Angaben zum Jagdbetrieb macht;
 e) für die Jagdausübung ein Entgelt anbietet oder entgegennimmt.
 Vorbehalten bleibt die Anstellung von Jagdaufsehern;
 f) ohne Registrierung geschützte Tiere präpariert, präparieren lässt oder damit
 Handel treibt.
-2 Versuch und Gehilfenschaft sind strafbar.
-3
-Handelt der Täter fahrlässig, ist die Strafe Busse.
+2
+Versuch und Gehilfenschaft sind strafbar.
 
 b) Mitteilung
 Art. 66.
@@ -679,12 +679,12 @@ Jagdgesetzgebung64 stützen, werden dem zuständigen Departement 65
 mitgeteilt.
 Einziehung
 Art. 67.66
-1 Ohne Berechtigung erlegtes Wild wird durch die zuständige Stelle des
+1
+Ohne Berechtigung erlegtes Wild wird durch die zuständige Stelle des
 Kantons eingezogen.
 2 Jagdbares Wild aus Revieren fällt der Jagdgesellschaft, andere eingezogene
 Gegenstände fallen dem Kanton zu.
-3
-Im Übrigen gelten für die Einziehung die Bestimmungen des
+3 Im Übrigen gelten für die Einziehung die Bestimmungen des
 Schweizerischen Strafgesetzbuches vom 21. Dezember 193767.
 Änderung bisherigen Rechts
 a) G über die Verwaltungsrechtspflege
@@ -706,9 +706,9 @@ Das Jagdgesetz vom 5. März 1950 71 wird aufgehoben.
 Übergangsbestimmungen
 a) Pacht
 Art. 72.
-1 Die laufende Pachtdauer wird bis 31. März 2000 verlängert.
-2
-Die Vorschriften dieses Gesetzes über die Zusammensetzung der
+1
+Die laufende Pachtdauer wird bis 31. März 2000 verlängert.
+2 Die Vorschriften dieses Gesetzes über die Zusammensetzung der
 Jagdgesellschaft werden ab Neuvergabe der Reviere angewendet,
 ausgenommen beim Wechsel von Pächtern.
 3
@@ -716,15 +716,16 @@ Die Pachtzinse werden auf Vollzugsbeginn dieses Gesetzes 72 neu
 festgesetzt.
 b) Jagdkasse
 Art. 73.
-1 Die Jagdkasse wird bei Vollzugsbeginn dieses Gesetzes 73 aufgelöst.
-2
-Der Kassabestand wird der Jagdrechnung gutgeschrieben.
+1
+Die Jagdkasse wird bei Vollzugsbeginn dieses Gesetzes 73 aufgelöst.
+2 Der Kassabestand wird der Jagdrechnung gutgeschrieben.
 c) Jagdplanung
 Art. 74.
 1 Das zuständige Departement74 erlässt innert zwei Jahren seit
 Vollzugsbeginn dieses Gesetzes75 die Jagdplanung.
 Vollzugsbeginn
 Art. 75. 76
+
 1 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes. 77
 
 1 nGS 31-50. Vom Grossen Rat erlassen am 28. September 1994, nach
@@ -735,7 +736,8 @@ vom Eidgenössischen Departement des Innern genehmigt am 8. Dezember
 29. November 1998, nGS 35-9 (sGS 651.1); Art. 344 des
 Strafprozessgesetzes vom 1. Juli 1999, nGS 35-34 (sGS 962.1); Art. 20 des G
 über Ruhetag und Ladenöffnung vom 29. Juni 2004, nGS 39-88 (sGS 552.1);
-Nachtrag vom 29. Juni 2004, nGS 39-123.
+Nachtrag vom 29. Juni 2004, nGS 39-123; Abschnitt II Ziff. 19 des III.
+Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 2 ABl 1993, 1928.
 3 BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 (Jagdgesetz) vom 20. Juni 1986, SR 922.0.
@@ -766,7 +768,7 @@ Nachtrag vom 29. Juni 2004, nGS 39-123.
 und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0 in Verbindung mit Art.
 14 der eidgV über die Jagd und den Schutz wildlebender Säugetiere und
 Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01.
-28 Fassung gemäss Nachtrag.
+28 Geändert durch III. Nachtrag zum StP.
 29 Fassung gemäss Nachtrag.
 30 Eingefügt durch Nachtrag.
 31 Geändert durch EG zur eidg Waldgesetzgebung.
@@ -794,15 +796,15 @@ Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01.
 53 Fassung gemäss Nachtrag.
 54 Fassung gemäss Nachtrag.
 55 Fassung gemäss Nachtrag.
+
 56 Fassung gemäss Nachtrag.
 57 Fassung gemäss Nachtrag.
-
 58 Fassung gemäss Nachtrag.
 59 Eingefügt durch Nachtrag.
 60 Fassung gemäss Nachtrag.
 61 Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
 62 Fassung gemäss Nachtrag.
-63 Fassung gemäss Nachtrag.
+63 Geändert durch III. Nachtrag zum StP.
 64 Art. 17 und 18 des BG über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0, sowie Art.
 65 dieses G.
