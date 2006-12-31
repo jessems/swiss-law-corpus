@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "917.14"
 title: "Loi sur les allocations familiales dans l’agriculture"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/47701/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8978"
 format: "pdf"
 ---
@@ -60,16 +60,20 @@ de ménage de 15 francs ou une allocation de 9 francs par enfant.
 1
 
 917.14
+
 2
 
 Ces taux peuvent être modifiés par décret du Parlement si le législateur
 fédéral introduit une nouvelle échelle d'allocations ou d'autres allocations
 rentrant dans le même cadre.
-
 Allocations de
 ménage
 
 Art. 4 Ont droit à une allocation de ménage :
+a) les travailleurs agricoles déjà bénéficiaires d'une allocation de
+ménage en vertu de la législation fédérale;
+b) les paysans de la montagne déjà bénéficiaires d'allocations pour
+enfants en vertu de cette même législation.
 
 Allocations pour
 enfants
@@ -77,12 +81,6 @@ enfants
 Art. 5 1 Des allocations pour enfants sont versées aux petits paysans de
 plaine dont le revenu net n'excède pas la limite fixée pour les paysans de
 la montagne par la législation fédérale.
-
-a) les travailleurs agricoles déjà bénéficiaires d'une allocation de
-ménage en vertu de la législation fédérale;
-b) les paysans de la montagne déjà bénéficiaires d'allocations pour
-enfants en vertu de cette même législation.
-
 2
 
 Les dispositions de la législation fédérale concernant les allocations
@@ -97,9 +95,10 @@ agricoles à celui qui touche déjà des allocations cantonales en qualité de
 paysan de la montagne ou petit paysan de plaine.
 2
 
-Les conjoints ne peuvent prétendre tous deux à une allocation
-cantonale. Le droit du mari prévaut en règle générale sur celui de
-l'épouse.
+S'ils ont tous deux droit à une allocation aux conditions des articles 4 et
+5, les conjoints ou les partenaires enregistrés ne peuvent prétendre
+chacun à une allocation cantonale. Les dispositions de la législation
+fédérale concernant le concours de droits s'appliquent par analogie.11)
 Compensation
 
 Art. 7 Les allocations familiales peuvent être compensées avec les
@@ -115,17 +114,16 @@ les frais d'administration occasionnés par l'application de la présente loi,
 sont couvertes par des contributions de l'agriculture, du canton et des
 communes.
 
+2
+
+917.14
+
 Contribution de
 l'agriculture
 
 Art. 9 1 Les employeurs de l'agriculture doivent payer une contribution
 égale à 0,5 % des salaires en nature et en espèces de leur personnel
 agricole, si une cotisation est due conformément à la législation fédérale.
-
-2
-
-917.14
-
 2
 
 Les contributions aux frais d'administration prévues à l'article 69 de la
@@ -176,17 +174,18 @@ séparés pour les contributions de l'agriculture et des pouvoirs publics, les
 frais d'administration ainsi que les allocations versées. Elle établira à ce
 sujet, à la fin de chaque année comptable, un décompte à l'intention du
 Contrôle cantonal des finances.
-2
-
-Le Département des Finances10) versera à la Caisse cantonale de
-compensation les avances nécessaires pour le versement des
-allocations et la couverture des frais d'administration.
 
 3
 
 917.14
 
+2
+
+Le Département des Finances10) versera à la Caisse cantonale de
+compensation les avances nécessaires pour le versement des
+allocations et la couverture des frais d'administration.
 SECTION 5 : Voies de recours et dispositions pénales
+
 Voies de recours
 
 Art. 14 1 La Chambre des assurances de la Cour administrative connaît
@@ -261,6 +260,10 @@ péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990 (RSJU 172.111), en vigueur depuis le
 15 janvier 1991
+11)
+Nouvelle teneur selon le ch. XXXlll de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
 2)
 
 5
