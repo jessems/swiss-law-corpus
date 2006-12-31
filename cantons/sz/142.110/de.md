@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "142.110"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/84457/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17102"
 format: "pdf-layout"
 ---
@@ -358,19 +358,19 @@ Zur Bildung einer Fraktion ist der Zusammenschluss von wenigstens fünf Mitglied
 
 ###### § 29a[^37] Sitzungsgeld
 
-<sup>1</sup> Die Mitglieder des Kantonsrates erhalten für die Teilnahme an Sitzungen des Kantonsrates, der Ratsleitung und der Kommissionen ein Sitzungsgeld von Fr. 200.- für den ganzen und Fr. 100.- für den halben Tag.
+<sup>1</sup> Die Mitglieder des Kantonsrates erhalten für die Teilnahme an Sitzungen des Kantonsrates, der Ratsleitung, der Kommissionen und der Ausschüsse ständiger Kommissionen ein Sitzungsgeld von Fr. 300.- für den ganzen und Fr. 200.- für den halben Tag.
 
-<sup>2</sup> Der Kantonsratspräsident und die Kommissionspräsidenten werden für Sitzungen, die sie leiten, mit dem doppelten Sitzungsgeld entschädigt.
+<sup>2</sup> Der Kantonsratspräsident, die Kommissionspräsidenten und die Leiter von Ausschüssen ständiger Kommissionen werden für Sitzungen, die sie leiten, mit dem doppelten Sitzungsgeld entschädigt.
 
 ###### § 29b[^38] Zulage des Kantonsratspräsidenten
 
-Der Kantonsratspräsident bezieht eine Repräsentationszulage von Fr. 6000.- zuzüglich Teuerungszulage.
+Der Kantonsratspräsident bezieht eine Zulage von Fr. 17 000.- zuzüglich Teuerungszulage. Dieser Ansatz entspricht dem Landesindex der Konsumentenpreise von 155.5 Punkten (Basisindex Dezember 1982 = 100).
 
 ###### § 29c[^39] Spesenentschädigung
 
-<sup>1</sup> Für Reisen zu den Sitzungen des Kantonsrates, der Ratsleitung und der Kommissionen werden die Fahrtkosten für das öffentliche Verkehrsmittel 1. Klasse ersetzt.
+<sup>1</sup> Für Reisen zu den Sitzungen des Kantonsrates, der Ratsleitung, der Kommissionen und der Ausschüsse ständiger Kommissionen werden grundsätzlich die Kosten der öffentlichen Verkehrsmittel 1. Klasse ersetzt. Ist die Benützung der öffentlichen Verkehrsmittel nicht möglich oder unwirtschaftlich, werden die Mitglieder des Kantonsrates für die Benützung ihres Privatfahrzeuges gleich entschädigt wie die Mitarbeitenden der kantonalen Verwaltung.
 
-<sup>2</sup> Für die Verpflegung wird pauschal eine Entschädigung von Fr. 40.- für den ganzen und Fr. 20.- für den halben Sitzungstag des Kantonsrates und der Kommissionen ausgerichtet.
+<sup>2</sup> Für die auswärtige Verpflegung wird pauschal eine Entschädigung von Fr. 50.- für den ganzen und Fr. 35.- für den halben Sitzungstag des Kantonsrates, der Kommissionen und der Ausschüsse ständiger Kommissionen ausgerichtet.
 
 # IV. Sitzungen des Kantonsrates
 
@@ -887,7 +887,7 @@ Aufsichtskommission für die Kantonalbank
 
 - - vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank[^79]
 
-[^1]: GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18-325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai 2005 (GS 21-26) und vom 15. Februar 2006 (GS 21-60).
+[^1]: GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18-325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai 2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60) und vom 28. März 2007 (GS 21-117c).
 [^2]: Neu eingefügt am 16. September 1998.
 [^3]: Neu eingefügt am 16. September 1998.
 [^4]: Fassung vom 16. September 1998.
@@ -923,9 +923,9 @@ Aufsichtskommission für die Kantonalbank
 [^34]: Abs. 3 neu eingefügt am 27. Januar 1988.
 [^35]: Abs. 2, 3 und 4 in der Fassung vom 16. September 1998.
 [^36]: Neu eingefügt am 16. September 1998.
-[^37]: Neu eingefügt am 16. September 1998.
-[^38]: Neu eingefügt am 16. September 1998.
-[^39]: Neu eingefügt am 16. September 1998.
+[^37]: Fassung vom 28. März 2007.
+[^38]: Fassung vom 28. März 2007.
+[^39]: Fassung vom 28. März 2007.
 [^40]: Abs. 1-3 sowie Randtitel in der Fassung vom 16. September 1998.
 [^41]: Fassung vom 16. September 1998.
 [^42]: Fassung vom 16. September 1998.
@@ -962,7 +962,7 @@ Aufsichtskommission für die Kantonalbank
 [^73]: SRSZ 140.510.
 [^74]: SRSZ 233.110.
 [^75]: SRSZ 400.100.
-[^76]: Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 sind am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850) und vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548) in Kraft getreten.
+[^76]: Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 sind am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548) und vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925) in Kraft getreten.
 [^77]: Neu angefügt am 16. September 1998.
 [^78]: Neu eingefügt am 15. Februar 2006.
 [^79]: SRSZ 321.100.
