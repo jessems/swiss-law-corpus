@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.1"
 title: "Ausführungsgesetz über die Bundesgesetzgebung betreffend den Strassenverkehr"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/94479/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/94482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18742"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ format: "pdf"
 Loi d'application
 de la législation fédérale sur la circulation routière
 du 30 septembre 1987
-
 Le Grand Conseil du canton du Valais
 vu l'article 30, chiffre 3, de la Constitution cantonale;
 en application des articles 103, alinéa 2, 105 alinéa 1 et 106 alinéas 2 et 3, de
@@ -24,7 +23,8 @@ sur la proposition du Conseil d'Etat,
 arrête:
 
 Chapitre 1: Autorités compétentes
-Article premier 1. Conseil d'Etat: a) Règlements
+Article premier
+1. Conseil d'Etat: a) Règlements
 Le Conseil d'Etat arrête par voie réglementaire:
 a) les dispositions nécessaires à l'application des ordonnances et arrêtés pris
 par le Conseil fédéral en exécution de la loi fédérale sur la circulation
@@ -53,12 +53,12 @@ Le Conseil d'Etat décide, dans des cas particuliers:
 a) des interdictions complètes et des restrictions temporaires de la circulation
 sur les routes cantonales qui ne sont pas ouvertes au grand transit ainsi que
 sur les chemins cantonaux (art. 3, al. 3, LCR);
-
-741.1
--2b) des mesures concernant les autres catégories de véhicules et les autres
+b) des mesures concernant les autres catégories de véhicules et les autres
 usagers empruntant les routes et chemins cantonaux, conformément à
 l'article 3, alinéa 5, LCR.
-Art. 3
+
+741.1
+-2Art. 3
 Commission de signalisation
 1
 Le Conseil d'Etat nomme une commission de signalisation chargée dans des
@@ -102,17 +102,17 @@ concernant les dimensions et le poids maximum.
 2
 Ces autorisations spéciales peuvent être assorties de conditions destinées à
 garantir la sécurité du trafic.
-Art. 7
+Art. 7 2
 
-Autorités pénales chargées de la poursuite et du jugement
-des infractions
+Autorités pénales chargées de la poursuite et du jugement des
+infractions
 1
 Le juge instructeur, respectivement le juge des mineurs, est l'autorité pénale
 compétente pour la poursuite et le jugement des infractions passibles de
 l'emprisonnement ou cumulativement des arrêts et de l'amende.
 2
 De plus, le juge des mineurs est compétent pour toutes les infractions
-commises par les enfants.
+commises par des mineurs de moins de 15 ans.
 3
 Sous réserve de l'article 15 ci-après, le Département connaît des infractions
 qui ne relèvent pas de la compétence du juge instructeur ou du juge des
@@ -150,16 +150,18 @@ Le recours au Conseil d'Etat demeure réservé.
 2
 Le conseil municipal est compétent:
 a) pour accorder des autorisations de laisser des véhicules automobiles
-dépourvus de plaques de contrôle en stationnement sur les places de parc et
-voies publiques;
+dépourvus de plaques de contrôle en stationnement sur les places de parc
+et voies publiques;
 b) pour accorder des autorisations aux détenteurs qui, pour la durée de la nuit,
 laissent régulièrement leur véhicule au même endroit d'une place de parc
 ou d'une voie publique. Il peut renoncer à exiger une telle autorisation;
 c) pour autoriser l'emploi de haut-parleurs montés sur des véhicules
 automobiles dans des cas particuliers à l'intérieur de la localité.
-Art. 101
-Police de la circulation
+Art. 10 1
 1
+
+Police de la circulation
+
 Sous réserve de l'alinéa 3 ci-après, la police de la circulation est exercée par
 les agents de la police cantonale et des polices municipales. Leurs missions
 sont définies par le droit fédéral; toutefois, une attention particulière sera
@@ -173,13 +175,12 @@ et de faire rapport.
 Les contrôles de vitesse et de bruit sont effectués par la police cantonale. Sur
 requête de l'autorité communale et pour autant que les conditions prescrites
 soient remplies, la police cantonale doit, par convention, déléguer aux polices
-municipales la compétence de procéder également à de tels contrôles à
-l'intérieur des localités. Pour le surplus, le règlement d'exécution de la loi sur
-la police cantonale demeure réservé.
 
 741.1
--44
-
+-4municipales la compétence de procéder également à de tels contrôles à
+l'intérieur des localités. Pour le surplus, le règlement d'exécution de la loi sur
+la police cantonale demeure réservé.
+4
 Un tiers de l'amende perçue par le canton sur dénonciation de la police
 municipale sera versé à la commune intéressée.
 Art. 11
@@ -192,9 +193,9 @@ Chapitre 2: Mesures administratives et sanctions pénales
 Art. 12
 Mesures administratives
 1
-Les mesures administratives prononcées par le Département sont
-susceptibles de recours au Conseil d'Etat dans les formes et délais prescrits par
-la loi sur la procédure et la juridiction administratives (ci-après LPJA).
+Les mesures administratives prononcées par le Département sont susceptibles
+de recours au Conseil d'Etat dans les formes et délais prescrits par la loi sur la
+procédure et la juridiction administratives (ci-après LPJA).
 2
 Le Conseil d'Etat peut reconnaître au chef du service des automobiles et au
 chef du service juridique de la chancellerie d'Etat ainsi qu'à leurs remplaçants
@@ -231,28 +232,29 @@ Le particulier peut, dans les trente jours, à compter de la notification de la
 décision, adresser une réclamation écrite au Département; en la forme, il suffit
 qu'elle soit rédigée en termes généraux pour être recevable et n'a pas à être
 accompagnée de moyens de preuve.
-4
-Les articles 7, 8, 11, 12, 13, 14 et 15 de la LPJA s'appliquent pour le surplus
+
+741.1
+-5Les articles 7, 8, 11, 12, 13, 14 et 15 de la LPJA s'appliquent pour le surplus
 à la procédure de réclamation.
 5
 En cas de réclamation, la décision devient caduque et il est suivi à la cause
 dans les formes de la procédure ordinaire. Seule la décision sur réclamation
 est susceptible de recours.
+4
 
-741.1
--5Art. 15
+Art. 15
 Amendes d'ordre
 1
-Les agents en uniforme de la police cantonale sont compétents pour
-encaisser les amendes d'ordre prévues par le droit fédéral. La procédure est
-régie par la loi fédérale sur les amendes d'ordre infligées aux usagers de la
-route.
+Les agents en uniforme de la police cantonale sont compétents pour encaisser
+les amendes d'ordre prévues par le droit fédéral. La procédure est régie par la
+loi fédérale sur les amendes d'ordre infligées aux usagers de la route.
 2
 La même compétence est attribuée aux agents des polices municipales en ce
 qui concerne les contraventions commises sur leur territoire. Le produit de ces
 amendes d'ordre revient aux communes.
 3
-En cas de refus du paiement de l'amende, la procédure sera engagée pardevant le Département, respectivement le tribunal de police en cas de
+En cas de refus du paiement de l'amende, la procédure sera engagée
+par-devant le Département, respectivement le tribunal de police en cas de
 dénonciation par la police municipale.
 Art. 16
 Sûretés
@@ -287,18 +289,19 @@ Interdiction de circuler le dimanche et de nuit
 L'interdiction de circuler prévue à l'article 91 de l'ordonnance sur les règles
 de la circulation routière du 13 novembre 1962 s'applique, sur le territoire du
 canton du Valais, à tous les jours fériés cantonaux.
-2
-A l'intention des conducteurs de véhicules stationnés hors du canton,
+
+741.1
+-6A l'intention des conducteurs de véhicules stationnés hors du canton,
 l'interdiction de circuler les jours fériés cantonaux sera signalée sur les routes
 principales et ne s'appliquera pas au trafic de transit.
 3
 Est assimilé au trafic de transit le passage aller et retour des véhicules
 immatriculés en Valais qui se rendent hors du canton pour des motifs
 professionnels.
+2
 
-741.1
--6Art. 21
-M anifestations sportives
+Art. 21
+Manifestations sportives
 L'organisation de courses automobiles, motocyclistes, cyclistes, rallyes et
 autres manifestations sportives automobiles, de motocycles et de cycles sur la
 voie publique est subordonnée à une autorisation délivrée par le Département
@@ -342,8 +345,9 @@ Moniteurs et écoles de conduite
 Toute personne désirant exercer, à titre principal ou accessoire, la profession
 de moniteur de conduite est tenue de posséder un permis délivré par le
 Département.
-2
-Les demandes de permis de moniteur de conduite sont à adresser au service
+
+741.1
+-7Les demandes de permis de moniteur de conduite sont à adresser au service
 cantonal des automobiles, lequel examinera si le candidat remplit les
 exigences posées par la loi et lui fera subir un examen préliminaire.
 3
@@ -353,9 +357,7 @@ des contrôles.
 4
 L'enseignement obligatoire des règles de la circulation peut être confié par
 convention aux moniteurs établis dans le canton (art. 40 OAC).
-
-741.1
--7-
+2
 
 Chapitre 4: Dispositions pénales, finales et transitoires
 Art. 27
@@ -398,25 +400,37 @@ Le Conseil d'Etat édicte les dispositions d'application de la présente loi.
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 3
 La présente loi est soumise à la votation populaire.
-Ainsi adopté en deuxièmes débats, en séance du Grand Conseil à Sion, le
-30 septembre 1987.
-Le président du Grand Conseil: Edouard Delalay
+Ainsi adopté en deuxièmes débats, en séance du Grand Conseil à Sion, le 30
+septembre 1987.
+
+741.1
+-8Le président du Grand Conseil: Edouard Delalay
 Les secrétaires: Antoine Burrin, Peter Amherd
-Intitulé et modification
+Intitulé et modifications
+L d'application de la législation fédérale sur
+la circulation routière du 30 septembre 1987
+1
+L modification la loi sur la police cantonale et
+d'autres lois pour décharge de la police de
+tâches administratives: n.t.: art. 10
+2
+modification du 14 septembre 2006: n.t.: art.
+7
+a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
+
+Powered by TCPDF (www.tcpdf.org)
 
 Publication
-
-L d'application de la législation fédérale sur la
-circulation routière du 30 septembre 1987 RO/VS 1989,1
-1
-L modificat ion la loi sur la police cantonale et
-d'autres lois pour décharge de la police de tâches
-administratives: n.t.: art. 10
-RO/VS 1996, 77
-a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
+RO/VS 1989,1
 
 Entrée en
 vigueur
 1.1.1990
 
+RO/VS 1996, 77
+
 1.5.1996
+
+BO No 38/2006
+
+1.1.2007
