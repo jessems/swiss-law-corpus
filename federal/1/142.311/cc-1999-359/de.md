@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1
 142.311
 
 (Asylverordnung 1, AsylV 1)
-vom 11. August 1999 (Stand am 28. März 2006)
+vom 11. August 1999 (Stand am 12. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (Gesetz),
@@ -43,26 +43,15 @@ d.
 
 minderjährig: wer nach Artikel 14 des Zivilgesetzbuches2 das 18. Lebensjahr noch nicht vollendet hat;
 
-e.
+e.3 Familie: Ehegatten und deren minderjährige Kinder. Den Ehegatten gleichgestellt sind die eingetragenen Partnerinnen und Partner und die in dauernder
+eheähnlicher Gemeinschaft zusammenlebenden Personen.
 
-Familie: Ehegatten und deren minderjährige Kinder. Den Ehegatten gleichgestellt sind die in dauernder eheähnlicher Gemeinschaft zusammenlebenden
-Personen.
-
-2. Kapitel: Asylsuchende
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 2
-
-Abgabe von Dokumenten
-(Art. 8 Abs. 1 Bst. a und b)3
-
-Die asylsuchende Person ist verpflichtet, alle Dokumente abzugeben, insbesondere
-diejenigen, die Auskunft über ihre Identität, Herkunft und ihren Reiseweg geben
-oder Rückschlüsse darauf erlauben.
 AS 1999 2302
 SR 142.31
 SR 210
-Die Hinweise nach den Sachüberschriften beziehen sich auf die entsprechenden Artikel
-im Gesetz.
+Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
+Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
+1. Jan. 2007 (AS 2006 4869).
 
 1
 2
@@ -71,9 +60,20 @@ im Gesetz.
 1
 
 142.311
-Art. 3
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+2. Kapitel: Asylsuchende
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 2
+
+Abgabe von Dokumenten
+(Art. 8 Abs. 1 Bst. a und b)4
+
+Die asylsuchende Person ist verpflichtet, alle Dokumente abzugeben, insbesondere
+diejenigen, die Auskunft über ihre Identität, Herkunft und ihren Reiseweg geben
+oder Rückschlüsse darauf erlauben.
+Art. 3
 
 Übermittlung und Eröffnung von Verfügungen und Entscheiden
 (Art. 13 Abs. 3)
@@ -86,8 +86,8 @@ Art. 4
 Verfahrenssprache
 (Art. 16 Abs. 2)
 
-Das Bundesamt für Migration4 (Bundesamt) kann von der Regel ausnahmsweise
-abweichen, wenn:5
+Das Bundesamt für Migration5 (Bundesamt) kann von der Regel ausnahmsweise
+abweichen, wenn:6
 a.
 
 die asylsuchende Person oder deren Rechtsvertreterin oder Rechtsvertreter
@@ -99,15 +99,38 @@ dies unter Berücksichtigung der Gesuchseingänge oder der Personalsituation
 vorübergehend für eine effiziente und fristgerechte Gesuchserledigung
 erforderlich ist;
 
-c.6 die asylsuchende Person nach Artikel 29 Absatz 4 des Gesetzes in einer
+c.7 die asylsuchende Person nach Artikel 29 Absatz 4 des Gesetzes in einer
 Empfangsstelle direkt angehört und einem Kanton mit einer anderen Amtssprache zugewiesen wird.
-Art. 5
 
-Asylgesuche von Ehepaaren oder Familien
+4
+5
+6
+7
+
+2
+
+Die Hinweise nach den Sachüberschriften beziehen sich auf die entsprechenden Artikel
+im Gesetz.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung gemäss Ziff. I der V vom 8. Mai 2002, in Kraft seit 2. Aug. 2002
+(AS 2002 2046).
+Eingefügt durch Ziff. I der V vom 8. Mai 2002, in Kraft seit 2. Aug. 2002
+(AS 2002 2046).
+
+Asylverordnung 1
+
+Art. 58
+
+142.311
+
+Asylgesuche von Ehepaaren, eingetragenen Partnerinnen und
+Partnern oder Familien
 (Art. 17 Abs. 2)
 
-Bei Asylgesuchen von Ehepaaren oder Familien hat jede urteilsfähige asylsuchende
-Person Anspruch auf Prüfung ihrer eigenen Asylvorbringen.
+Bei Asylgesuchen von Ehepaaren, eingetragenen Partnerinnen und Partnern oder
+Familien hat jede urteilsfähige asylsuchende Person Anspruch auf Prüfung ihrer
+eigenen Asylvorbringen.
 Art. 6
 
 Verfahren bei geschlechtsspezifischer Verfolgung
@@ -125,30 +148,12 @@ Spezielle Situation von Minderjährigen im Asylverfahren
 
 schaftlicher Methoden abgeklärt werden, ob die Altersangabe der asylsuchenden
 Person dem tatsächlichen Alter entspricht.
-
-4
-5
-6
-
-2
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Fassung gemäss Ziff. I der V vom 8. Mai 2002, in Kraft seit 2. Aug. 2002
-(AS 2002 2046).
-Eingefügt durch Ziff. I der V vom 8. Mai 2002, in Kraft seit 2. Aug. 2002
-(AS 2002 2046).
-
-Asylverordnung 1
-
-142.311
-
 2 Bei minderjährigen asylsuchenden Personen, die nicht von ihrer gesetzlichen Ver-
 
 tretung begleitet werden und deren gesetzliche Vertretung sich nicht in der Schweiz
 befindet, leitet die nach kantonalem Recht zuständige Behörde des Kantons oder der
 Gemeinde (kantonale Behörde) nach dem Zuweisungsentscheid gemäss Artikel 27
-Absatz 3 des Gesetzes vormundschaftliche Massnahmen nach dem Zivilgesetzbuch7
+Absatz 3 des Gesetzes vormundschaftliche Massnahmen nach dem Zivilgesetzbuch9
 ein.
 3 Kann nicht sofort eine Beistand- oder Vormundschaft nach Absatz 2 eingesetzt
 
@@ -163,13 +168,46 @@ Artikel 22 des Gesetzes für die Dauer des Flughafenverfahrens eine Vertrauenspe
 5 Die nach Absatz 3 oder 4 ernannte Vertrauensperson begleitet und unterstützt die
 
 unbegleitete minderjährige Person im Asylverfahren.
-6 Die kantonale Behörde teilt dem Bundesamt oder der Schweizerischen Asylrekurs-
+6 Die kantonale Behörde teilt dem Bundesamt oder dem Bundesverwaltungsgericht
 
-kommission (Rekurskommission) sämtliche Massnahmen nach den Absätzen 2–4
-unverzüglich mit.
+sämtliche Massnahmen nach den Absätzen 2–4 unverzüglich mit.10
+
+8
+
+9
+10
+
+Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
+Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
+1. Jan. 2007 (AS 2006 4869).
+SR 210
+Fassung gemäss Ziff. II 4 der V über die Anpassung von Bundesratsverordnungen an die
+Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+
+3
+
+142.311
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 7 Personen, die minderjährige asylsuchende Personen anhören, tragen den besonde-
 
 ren Aspekten der Minderjährigkeit Rechnung.
+Art. 7a11
+
+Gebühren
+(Art. 17b)
+
+1 Die Gebühr für Verfahren nach Artikel 17b des Gesetzes beträgt 1200 Franken.
+2 Für Verfahren von aussergewöhnlichem Umfang oder besonderer Schwierigkeit
+
+beträgt der Gebührenzuschlag bis zu 50 Prozent der Gebühr.
+3 Sicherheitsleistungen nach Artikel 86 des Gesetzes können nicht zur Deckung des
+
+Gebührenvorschusses herangezogen werden.
+4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
+
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200412.
 
 2. Abschnitt: Asylgesuch und Einreise
 Art. 8
@@ -201,23 +239,29 @@ durch die kantonalen Behörden entgegenzunehmen.
 4 Kinder unter 14 Jahren, die ihren Eltern in die Schweiz nachreisen, stellen ihr
 
 Asylgesuch direkt bei den Behörden des Aufenthaltskantons ihrer Eltern.
-7
-
-SR 210
-
-3
-
-142.311
 Art. 9
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Anwesenheitsbewilligung
 (Art. 19 Abs. 2)
 
 Die Gesuchseinreichung bei den kantonalen Behörden setzt unter Vorbehalt von
 Artikel 8 Absätze 3 und 4 eine noch gültige Aufenthalts- oder Niederlassungsbewilligung voraus.
+
+11
+
+12
+
+4
+
+Eingefügt durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+SR 172.041.1
+
+Asylverordnung 1
+
 Art. 10
+
+142.311
 
 Verfahren bei der schweizerischen Vertretung im Ausland
 (Art. 20 Abs. 1)
@@ -274,17 +318,17 @@ Verweigerung der Einreise
 1 Verweigert das Bundesamt die Einreise an der Grenze, so kann die ausländische
 
 Person bei einer schweizerischen Vertretung im Ausland ein Asylgesuch einreichen.
-4
-
-Asylverordnung 1
-
-142.311
-
 2 Wird die Einreise am Flughafen definitiv verweigert, so kann die asylsuchende
 
 Person innerhalb von zehn Tagen ab Vollzug der Wegweisung bei einer schweizerischen Vertretung im Ausland die Fortsetzung des Verfahrens verlangen. Das Verfahren richtet sich nach Artikel 20 des Gesetzes. Meldet sich die asylsuchende Person nicht innerhalb von zehn Tagen bei einer schweizerischen Vertretung, so wird
 das Asylgesuch als gegenstandslos geworden abgeschrieben.
+
+5
+
+142.311
 Art. 14
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Vorsorgliche Wegweisung in einen Drittstaat
 (Art. 23 Abs. 1 und 2)
@@ -295,9 +339,9 @@ sofortigen Vollstreckbarkeit der vorsorglichen Wegweisung erfolgen.
 2 Hat die von einem Entscheid über die vorsorgliche Wegweisung betroffene Person
 
 ein Gesuch um Wiederherstellung der aufschiebenden Wirkung nach Artikel 112
-Absatz 1 des Gesetzes eingereicht, so informiert die Rekurskommission die für die
-Vollstreckung der vorsorglichen Wegweisung zuständige kantonale Behörde und das
-Bundesamt unverzüglich darüber.
+Absatz 1 des Gesetzes eingereicht, so informiert das Bundesverwaltungsgericht die
+für die Vollstreckung der vorsorglichen Wegweisung zuständige kantonale Behörde
+und das Bundesamt unverzüglich darüber.13
 Art. 15
 
 Vollzug der Wegweisung in den Heimat- oder Herkunftsstaat
@@ -310,7 +354,7 @@ welche nicht unter Artikel 36 Absatz 1 des Gesetzes fallen, kann die Verfolgungs
 werden.
 
 3. Abschnitt: Das erstinstanzliche Verfahren
-Art. 168
+Art. 1614
 
 Aufenthalt in der Empfangsstelle
 (Art. 26)
@@ -318,29 +362,33 @@ Aufenthalt in der Empfangsstelle
 1 Die asylsuchende Person hat sich in der Empfangsstelle den Behörden zur Verfü-
 
 gung zu halten.
-2 Die Dauer des Aufenthalts in den Empfangsstellen beträgt höchstens 60 Tage.9
+2 Die Dauer des Aufenthalts in den Empfangsstellen beträgt höchstens 60 Tage.15
 
 Liegen triftige Gründe vor, so kann der Aufenthalt um einige Tage verlängert werden.
-
-8
-9
-
-Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 931).
-
-5
-
-142.311
 Art. 17
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Führung der Empfangsstellen
 (Art. 26 Abs. 1)
 
 Das Bundesamt kann zur Sicherstellung des Betriebs der Empfangsstellen Dritte mit
 nicht hoheitlichen Aufgaben beauftragen. Diese unterstehen den gleichen Verschwiegenheitspflichten wie das Bundespersonal.
+
+13
+14
+15
+
+6
+
+Fassung gemäss Ziff. II 4 der V über die Anpassung von Bundesratsverordnungen an die
+Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 931).
+
+142.311
+
+Asylverordnung 1
+
 Art. 18
 
 Transitzentren und Notschlafstellen
@@ -376,7 +424,7 @@ die Verwahrung von Gegenständen der Asylsuchenden.
 Art. 21
 
 Verteilung auf die Kantone
-(Art. 27 Abs. 2–4)10
+(Art. 27 Abs. 2–4)16
 
 1 In Empfangsstellen oder in schweizerischen Flughäfen registrierte Asylsuchende
 
@@ -387,35 +435,6 @@ Zürich
 Bern
 Luzern
 Uri
-10
-
-6
-
-17,0
-13,5
-4,9
-0,5
-
-in Prozent
-
-Schaffhausen
-Appenzell AR
-Appenzell IR
-St. Gallen
-
-Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-
-1,1
-0,8
-0,2
-6,0
-
-142.311
-
-Asylverordnung 1
-
-in Prozent
-
 Schwyz
 Obwalden
 Nidwalden
@@ -423,9 +442,12 @@ Glarus
 Zug
 Freiburg
 Solothurn
-Basel-Stadt
-Basel-Landschaft
+16
 
+17,0
+13,5
+4,9
+0,5
 1,8
 0,5
 0,5
@@ -433,11 +455,13 @@ Basel-Landschaft
 1,4
 3,3
 3,5
-2,3
-3,7
 
 in Prozent
 
+Schaffhausen
+Appenzell AR
+Appenzell IR
+St. Gallen
 Graubünden
 Aargau
 Thurgau
@@ -445,9 +469,11 @@ Tessin
 Waadt
 Wallis
 Neuenburg
-Genf
-Jura
 
+1,1
+0,8
+0,2
+6,0
 2,7
 7,7
 2,8
@@ -455,19 +481,41 @@ Jura
 8,4
 3,9
 2,4
+
+Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
+
+7
+
+142.311
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+in Prozent
+
+Basel-Stadt
+Basel-Landschaft
+
+2,3
+3,7
+
+in Prozent
+
+Genf
+Jura
+
 5,6
-1,0.11
+1,0.17
 
 2 Asylsuchende, die ihr Gesuch nach Artikel 19 Absatz 2 des Gesetzes bei einer
 
 kantonalen Behörde einreichen, werden wie zugewiesene Asylsuchende gezählt.
 3 Personen, deren Wegweisung ab der Empfangsstelle vollzogen wird, werden dem
 
-Standortkanton der Empfangsstelle zugewiesen.12
+Standortkanton der Empfangsstelle zugewiesen.18
 Art. 22
 
 Verteilung durch das Bundesamt
-(Art. 27 Abs. 3 und 4)13
+(Art. 27 Abs. 3 und 4)19
 
 1 Das Bundesamt verteilt die Asylsuchenden unter Berücksichtigung bereits in der
 
@@ -480,7 +528,7 @@ asylsuchenden Person oder anderer Personen verfügt.
 Art. 23
 
 Meldung im Kanton
-(Art. 27 Abs. 3 und 4)14
+(Art. 27 Abs. 3 und 4)20
 
 Die Kantone bezeichnen die Stelle, bei der sich die asylsuchende Person nach Verlassen der Empfangsstelle zu melden hat. Die Asylsuchenden müssen sich dort am
 gleichen Tag melden.
@@ -496,23 +544,7 @@ als zugelassen.
 2 Andere schweizerische Hilfswerke werden zugelassen, wenn sie Gewähr bieten,
 
 dass sie die Aufgaben nach Artikel 30 des Gesetzes langfristig wahrnehmen können.
-11
-12
-13
-14
-
-Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 64). Siehe dazu die SchlB am
-Ende des Textes.
-Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-
-7
-
-142.311
 Art. 25
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Mitteilung der Anhörungstermine
 (Art. 30 Abs. 3)
@@ -520,6 +552,23 @@ Mitteilung der Anhörungstermine
 1 Anhörungstermine nach Artikel 30 Absatz 3 des Gesetzes werden der Schweize-
 
 rischen Flüchtlingshilfe oder einer von dieser bezeichneten Stelle in der Regel mindestens fünf Arbeitstage im Voraus mitgeteilt.
+17
+18
+19
+20
+
+8
+
+Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 64). Siehe dazu die SchlB am
+Ende des Textes.
+Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1653).
+Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
+Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
+
+Asylverordnung 1
+
+142.311
+
 2 Leistet die Vertretung der Hilfswerke der Einladung keine Folge oder erscheint sie
 
 nicht rechtzeitig zur Anhörung, so kann die Anhörung ohne deren Anwesenheit
@@ -559,19 +608,24 @@ Vorbereitung von Asylentscheiden sowie den Informationsaustausch zwischen dem
 Bundesamt und den Kantonen.
 2 Wird gegen den Entscheid, den ein Kanton vorbereitet hat, Beschwerde erhoben
 
-und ordnet die Rekurskommission einen Schriftenwechsel an, so kann das Bundesamt beim Kanton eine Stellungnahme einholen.
+und ordnet das Bundesverwaltungsgericht einen Schriftenwechsel an, so kann das
+Bundesamt beim Kanton eine Stellungnahme einholen.21
 3 Alle Personen, die vom Kanton mit der Vorbereitung von Asylentscheiden betraut
 
 werden, unterliegen der gleichen Sorgfalts- und Verschwiegenheitspflicht wie das
 Bundespersonal. In fachlicher Hinsicht sind sie an die Anordnungen des Bundesamtes gebunden.
 
-8
+21
 
-Asylverordnung 1
+Fassung gemäss Ziff. II 4 der V über die Anpassung von Bundesratsverordnungen an die
+Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 
-Art. 28
+9
 
 142.311
+Art. 28
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Stellungnahme des Hochkommissariates der Vereinten Nationen
 für die Flüchtlinge
@@ -579,13 +633,7 @@ für die Flüchtlinge
 
 Zur Abklärung von Asylgesuchen kann das Bundesamt die Stellungnahme des
 Hochkommissariates der Vereinten Nationen für die Flüchtlinge einholen. Vorbehalten bleibt Artikel 23 Absatz 3 des Gesetzes.
-Art. 29
-
-Hinweise auf Verfolgung
-(Art. 32 Abs. 2 Bst. a und f, 33 Abs. 3 Bst. b, 34 Abs. 2, 35)15
-
-Ob Hinweise auf eine Verfolgung vorliegen, wird im Rahmen einer vorfrageweisen
-Prüfung abgeklärt.
+Art. 2922
 
 4. Abschnitt: Stellung während des Asylverfahrens
 Art. 30
@@ -615,23 +663,26 @@ Vorsorgliche Wegweisung
 
 Schweiz gelangt ist, so wird vermutet, sie habe sich einige Zeit in einem Drittstaat
 aufgehalten. Diese Vermutung gilt insbesondere, wenn:
-a.
 
-15
+22
+
+10
+
+a.
 
 ein Nachbarstaat auf Grund einer vorangegangenen Anwesenheit der asylsuchenden Person und gestützt auf ein Abkommen zur Rückübernahme verpflichtet werden kann; oder
 
-Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-
-9
-
-142.311
 b.
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 ein Drittstaat die Person auf Grund einer Anwesenheitsbewilligung wieder
 einreisen lässt.
+
+Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, mit Wirkung seit 1. Jan. 2007 (AS 2006 4739).
+
+Asylverordnung 1
+
+142.311
 
 2 Liegt
 
@@ -651,70 +702,42 @@ b.
 
 von einer Auslieferungsverfügung betroffen ist; oder
 
-c.16 von einer Wegweisungsverfügung nach Artikel 121 der Bundesverfassung17
+c.23 von einer Wegweisungsverfügung nach Artikel 121 der Bundesverfassung24
 betroffen ist.
-Art. 33
+Art. 3325
 
-Schwerwiegende persönliche Notlage
-(Art. 44 Abs. 3–5)
+Schwerwiegender persönlicher Härtefall
+(Art. 14 Abs. 2 Bst. c)
 
-1 Eine schwerwiegende persönliche Notlage, welche die Anordnung der vorläufigen
+1 Für die Beurteilung eines schwerwiegenden persönlichen Härtefalls nach Arti-
 
-Aufnahme rechtfertigen kann, liegt vor, wenn aufgrund der Dauer des Aufenthalts
-und der gesamten persönlichen Umstände eine besonders enge Beziehung zur
-Schweiz besteht, namentlich wenn die asylsuchende Person:
+kel 14 Absatz 2 Buchstabe c des Gesetzes sind insbesondere zu berücksichtigen:
 a.
 
-sich in der Schweiz eine dauerhafte wirtschaftliche Existenz geschaffen hat;
+die soziale Integration der Gesuchstellerinnen und Gesuchsteller;
 
 b.
 
-für ein oder mehrere Kinder zu sorgen hat, die seit mehr als vier Jahren
-ununterbrochen eine Ausbildung in der Schweiz absolvieren, und eine
-angemessene Ausbildung im Land, in welches die Wegweisung erfolgen
-soll, nicht gewährleistet ist.18
+die Respektierung der geltenden Rechtsordnung in der Schweiz;
 
-2 Eine schwerwiegende persönliche Notlage kann ferner vorliegen, wenn die asyl-
+c.
 
-suchende Person auf die Betreuung, Pflege und finanzielle Unterstützung durch nahe
-Angehörige, die in der Schweiz wohnen, angewiesen ist und diese Fürsorge im Ausland nicht möglich ist.19
-3 ...20
-4 Die Anordnung der vorläufigen Aufnahme setzt voraus, dass das bisherige all-
+der Zeitpunkt und die Dauer der Einschulung der Kinder;
 
-gemeine Verhalten und die Handlungen der asylsuchenden Person und ihrer Familienangehörigen darauf schliessen lassen, dass sie willens und in der Lage sind, sich in
-die in der Schweiz geltende Rechtsordnung einzufügen.21
+d.
 
-16
-17
-18
-19
-20
-21
+die Dauer der Anwesenheit in der Schweiz;
 
-10
+e.
 
-Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-SR 101
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1750).
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1750).
-Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1750).
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1750).
+der Gesundheitszustand;
 
-Asylverordnung 1
+f.
 
-142.311
+die Möglichkeiten für eine Wiedereingliederung im Herkunftsstaat.
 
-5 Auf eine schwerwiegende persönliche Notlage kann sich nicht berufen, wer durch
+2 Die Gesuchstellerinnen und Gesuchsteller müssen ihre Identität offen legen.
 
-mangelnde Mitwirkung im Asylverfahren oder durch ungerechtfertigtes Veranlassen
-umfangreicher Untersuchungen die Behandlung des Asylgesuchs massgeblich verzögert hat.
-6 Die Prüfung, ob eine schwerwiegende persönliche Notlage vorliegt, erfolgt aus-
-
-schliesslich während des ordentlichen Verfahrens.
-7 Mit der Begrüssung des Kantons im Sinne von Artikel 44 Absatz 5 des Gesetzes
-
-wird dieser um einen Bericht namentlich über die berufliche Integration der asylsuchenden Person in der Schweiz, die familiären Umstände sowie die schulische
-Situation der Kinder ersucht. Der Kanton hat sich ausserdem über das bisherige allgemeine Verhalten und die Handlungen der asylsuchenden Person und ihrer Familienangehörigen zu äussern.
 Art. 34
 
 Vollzug
@@ -723,6 +746,28 @@ Vollzug
 1 Lassen mehrere Mitglieder einer Familie, die von der gleichen Wegweisungsverfü-
 
 gung betroffen sind, die Ausreisefrist unbenutzt verstreichen, so kann die Wegweisung falls nötig gestaffelt vollzogen werden.
+1bis Absatz 1 gilt für die eingetragenen Partnerschaften sinngemäss.26
+
+23
+24
+25
+
+26
+
+Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
+SR 101
+Fassung gemäss Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+Eingefügt durch Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
+Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
+1. Jan. 2007 (AS 2006 4869).
+
+11
+
+142.311
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 2 Die kantonale Behörde meldet dem Bundesamt den Vollzug der Wegweisung, die
 
 kontrollierte Ausreise, das Feststellen des Untertauchens oder die Regelung des
@@ -751,21 +796,15 @@ gelten.
 Jahren insgesamt nicht länger als sechs Monate im Ausland weilten. Bei längerer
 Abwesenheit gilt der Aufenthalt nur dann als ununterbrochen, wenn zwingende
 Gründe für die Abwesenheit vorliegen.
-
-11
-
-142.311
-Art. 37
-
-Bürgerrecht. Niederlassung. Aufenthalt
+Art. 3727
 
 Einbezug in die Flüchtlingseigenschaft
-(Art. 17 Abs. 2 und 51)
+(Art. 17 Abs. 2 und Art. 51)
 
-Ein Einbezug in die Flüchtlingseigenschaft eines Ehegatten oder Elternteils nach
-Artikel 51 Absatz 1 des Gesetzes erfolgt erst, wenn in Anwendung von Artikel 5
-festgestellt wurde, dass die einzubeziehende Person die Flüchtlingseigenschaft nicht
-selbstständig nach Artikel 3 des Gesetzes erfüllt.
+Ein Einbezug in die Flüchtlingseigenschaft eines Ehegatten, einer eingetragenen
+Partnerin oder eines eingetragenen Partners oder eines Elternteils nach Artikel 51
+Absatz 1 des Gesetzes erfolgt erst, wenn in Anwendung von Artikel 5 festgestellt
+wurde, dass die einzubeziehende Person die Flüchtlingseigenschaft nicht selbstständig nach Artikel 3 des Gesetzes erfüllt.
 Art. 38
 
 Familienasyl
@@ -774,42 +813,20 @@ Familienasyl
 Andere nahe Angehörige sind insbesondere dann zu berücksichtigen, wenn sie
 behindert sind oder aus einem anderen Grund auf die Hilfe einer Person, die in der
 Schweiz lebt, angewiesen sind.
-Art. 39
 
-Familienvereinigung von vorläufig aufgenommenen Flüchtlingen
-(Art. 51 Abs. 5)
+27
 
-1 Nach Einreichung eines Asylgesuchs durch die Familienangehörigen von vorläufig
+12
 
-aufgenommenen Flüchtlingen bewilligt das Bundesamt unter Vorbehalt von Absatz 2
-ihre Einreise in die Schweiz, wenn die vorläufig aufgenommenen Flüchtlinge nicht
-innert dreier Jahre nach Anordnung der vorläufigen Aufnahme in einen Drittstaat
-weiterreisen können. Das Asylgesuch ist bei einer schweizerischen Vertretung im
-Ausland einzureichen. Das Departement regelt die Einzelheiten in Bezug auf die
-Anwendung von Artikel 10.
-2 Das Bundesamt kann auf Grund der Stellungnahme der kantonalen Behörde die
+Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
+Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
+1. Jan. 2007 (AS 2006 4869).
 
-Einreise der Familie verweigern, insbesondere wenn die sich in der Schweiz aufhaltenden vorläufig aufgenommenen Flüchtlinge:
-a.
+Asylverordnung 1
 
-es offensichtlich unterlassen, ihre Lage zu verbessern, namentlich wenn sie
-eine ihnen zugewiesene zumutbare Arbeit nicht annehmen;
+142.311
 
-b.
-
-ohne Absprache mit der zuständigen Stelle ein Arbeitsverhältnis auflösen
-oder dessen Auflösung verschulden und damit ihre Lage verschlechtern;
-
-c.
-
-mit ihrem allgemeinen Verhalten und ihren Handlungen erkennen lassen,
-dass sie nicht gewillt oder nicht fähig sind, sich in die in der Schweiz geltende Ordnung einzufügen.
-
-3 Die Familienmitglieder werden nach ihrer allfälligen Einreise in die Schweiz als
-
-Flüchtlinge anerkannt. Das Bundesamt ordnet die vorläufige Aufnahme an, sofern
-die Familienmitglieder nicht selbstständig die Flüchtlingseigenschaft nach Artikel 3
-des Gesetzes erfüllen.
+Art. 3928
 Art. 40
 
 Aufnahme in einem Drittstaat
@@ -818,16 +835,10 @@ Aufnahme in einem Drittstaat
 Einige Zeit bedeutet in der Regel 20 Tage. Diese Zeitdauer:
 a.
 
-12
-
 reduziert sich, wenn die asylsuchende Person im Drittstaat um Schutz vor
 Verfolgung nachgesucht hat oder wenn ihr nach den Umständen hätte zugemutet werden können, dass sie dort um Schutz nachsucht;
 
-Asylverordnung 1
-
 b.
-
-142.311
 
 verlängert sich, wenn die asylsuchende Person glaubhaft macht, dass sie sich
 auf Grund besonderer Umstände länger in einem Drittstaat aufhalten musste.
@@ -845,29 +856,25 @@ wurde. Wurde sie während des Asylverfahrens vom Bundesamt nach Artikel 22
 Absatz 2 einem anderen Kanton zugewiesen, so ist dieser Kanton zuständig.
 2 Eine Niederlassungsbewilligung wird nur verweigert, wenn dies nach den gesam-
 
-ten Umständen angemessen erscheint. Artikel 16 Absätze 2 und 3 der Vollziehungsverordnung vom 1. März 194922 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer werden sinngemäss angewendet.
+ten Umständen angemessen erscheint. Artikel 16 Absätze 2 und 3 der Vollziehungsverordnung vom 1. März 194929 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer werden sinngemäss angewendet.
 Art. 42
 
 Zulassung zu den eidgenössischen Medizinalprüfungen
 (Art. 62)
 
 Für die Zulassung von Flüchtlingen zu den eidgenössischen Medizinalprüfungen
-gelten die Allgemeine Medizinalprüfungsverordnung vom 19. November 198023
-sowie die Verordnung vom 21. Februar 197924 über die Zulassung von Flüchtlingen
+gelten die Allgemeine Medizinalprüfungsverordnung vom 19. November 198030
+sowie die Verordnung vom 21. Februar 197931 über die Zulassung von Flüchtlingen
 zu den eidgenössischen Medizinalprüfungen.
 
-3. Abschnitt: Beendigung des Asyls
-Art. 43
-(Art. 64)
-1 Das Erlöschen des Asyls geht dem Widerruf vor.
-2 Die kantonale Behörde kann vor dem Vollzug der Ausweisung oder der gericht-
+28
 
-lichen Landesverweisung beim Bundesamt eine Stellungnahme zu allfälligen Vollzugshindernissen einholen.
+29
+30
+31
 
-22
-23
-24
-
+Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, mit Wirkung seit 1. Jan. 2007 (AS 2006 4739).
 SR 142.201
 SR 811.112.1
 SR 811.112.16
@@ -877,6 +884,14 @@ SR 811.112.16
 142.311
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+3. Abschnitt: Beendigung des Asyls
+Art. 43
+(Art. 64)
+1 Das Erlöschen des Asyls geht dem Widerruf vor.
+2 Die kantonale Behörde kann vor dem Vollzug der Ausweisung oder der gericht-
+
+lichen Landesverweisung beim Bundesamt eine Stellungnahme zu allfälligen Vollzugshindernissen einholen.
 
 4. Kapitel: Gewährung vorübergehenden Schutzes an Schutzbedürftige
 1. Abschnitt: Verfahren
@@ -906,14 +921,21 @@ werden.
 
 lassen muss oder verlässt oder wenn ihr Anwesenheitsverhältnis fremdenpolizeilich
 geregelt wird.
+
+14
+
+Asylverordnung 1
+
 Art. 46
+
+142.311
 
 Aufenthaltsbewilligung
 (Art. 74 Abs. 2)
 
-1 Schutzbedürftige mit einer Aufenthaltsbewilligung nach Artikel 5 des Bundesge-
+1 Schutzbedürftige mit einer Aufenthaltsbewilligung nach Artikel 5 des Bundes-
 
-setzes vom 26. März 193125 über Aufenthalt und Niederlassung der Ausländer
+gesetzes vom 26. März 193132 über Aufenthalt und Niederlassung der Ausländer
 erhalten einen auf höchstens ein Jahr befristeten Ausweis B. Der Aufenthaltskanton
 verlängert ihn unter Vorbehalt von Absatz 2 in der Regel um jeweils höchstens ein
 Jahr.
@@ -924,16 +946,6 @@ vorübergehenden Schutzes festlegt.
 3 Der weitere Aufenthalt der ausländischen Person bis zum Vollzug einer Wegwei-
 
 sung richtet sich sinngemäss nach den Artikeln 42 und 43 des Gesetzes.
-
-25
-
-14
-
-SR 142.20
-
-Asylverordnung 1
-
-142.311
 
 3. Abschnitt: Beendigung des vorübergehenden Schutzes
 Art. 47
@@ -971,7 +983,17 @@ Aufenthalt im Heimat- oder Herkunftsstaat
 (Art. 78 Abs. 1 Bst. c)
 
 Längere Zeit bedeutet in der Regel 15 Tage.
+
+32
+
+SR 142.20
+
+15
+
+142.311
 Art. 52
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Verzicht auf die Anhörung bei Widerruf des vorübergehenden
 Schutzes
@@ -987,18 +1009,12 @@ Art. 53
 1 Die Kommission berät Fragen der Asyl- und Flüchtlingspolitik sowie Fragen der
 
 Asylpraxis, die ihr das Departement unterbreitet. Sie kann auch weitere Fragen aus
-15
-
-142.311
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 diesen Gebieten behandeln, wenn die Mehrheit der anwesenden Mitglieder dies
 beschliesst.
 2 Die Kommission besteht aus der Präsidentin oder dem Präsidenten und höchstens
 
 19 weiteren Mitgliedern. Die Auswahl und Zusammensetzung der Mitglieder richten
-sich nach den Artikeln 8–10 der Kommissionenverordnung vom 3. Juni 199626.
+sich nach den Artikeln 8–10 der Kommissionenverordnung vom 3. Juni 199633.
 3 Die Direktorin oder der Direktor des Bundesamtes führt den Vorsitz; das Sekreta-
 
 riat wird durch das Bundesamt geführt.
@@ -1021,8 +1037,21 @@ Art. 54
 
 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 1 vom 22. Mai 199127 wird aufgehoben.
+Die Asylverordnung 1 vom 22. Mai 199134 wird aufgehoben.
+
+33
+34
+
+16
+
+SR 172.31
+[AS 1991 1138, 1992 1618, 1995 5043, 1997 2775]
+
+Asylverordnung 1
+
 Art. 55
+
+142.311
 
 Übergangsbestimmung
 
@@ -1035,16 +1064,19 @@ Inkrafttreten
 1 Diese Verordnung tritt mit Ausnahme von Artikel 21 am 1. Oktober 1999 in Kraft.
 2 Artikel 21 tritt am 1. Januar 2000 in Kraft.
 
-Schlussbestimmung zur Änderung vom 13. Dezember 199928
+Schlussbestimmung zur Änderung vom 13. Dezember 199935
 Im Jahr 2000 werden dem Kanton Genf 5,4 Prozent und dem Kanton Waadt
 8,6 Prozent der in Empfangsstellen oder in schweizerischen Flughäfen registrierten
 Asylsuchenden zugeteilt.
-26
-27
-28
 
-16
+35
 
-SR 172.31
-[AS 1991 1138, 1992 1618, 1995 5043, 1997 2775]
 AS 2000 64
+
+17
+
+142.311
+
+18
+
+Bürgerrecht. Niederlassung. Aufenthalt
