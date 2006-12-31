@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/746"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Gebrauchsgegenständeverordnung
 817.02
 
 (LGV)
-vom 23. November 2005 (Stand am 13. Dezember 2005)
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz vom 9. Oktober 19921 (LMG),
@@ -92,11 +92,10 @@ b.
 der Verordnung vom 30. Oktober 19858 über Gebühren des Bundesamtes für
 Veterinärwesen.
 
-3 Diese Verordnung gilt nicht für Tabak, Tabakerzeugnisse und Tabakersatzstoffe; für
+3 Für Tabak, Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen gelten die
 
-sie gilt die Tabakverordnung vom 27. Oktober 20049. Ausgenommen sind die Kapitel
-5–7 dieser Verordnung und die sich darauf stützenden Verordnungen des Eidgenössischen Departements des Innern (EDI); sie gelten für Tabak, Tabakerzeugnisse und
-Tabakersatzstoffe sinngemäss.
+Artikel 10, 14–29 und 50–54 nicht; für sie gelten die entsprechenden Bestimmungen
+der Tabakverordnung vom 27. Oktober 20049.10
 Art. 2
 
 Definitionen
@@ -107,6 +106,7 @@ Definitionen
 7
 8
 9
+10
 
 2
 
@@ -152,6 +152,8 @@ SR 916.020
 SR 817.190
 SR 916.472
 SR 817.06
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
 
 Verordnung
 
@@ -204,7 +206,14 @@ Rohstoffen, Zwischenprodukten, Halbfabrikaten oder Lebensmitteln aus
 technologischen Gründen verwendet werden; werden sie den Rohstoffen,
 Zwischenprodukten, Halbfabrikaten oder Lebensmitteln zugesetzt, so müssen
 sie im Laufe des Verarbeitungsprozesses wieder entfernt werden, soweit dies
-technisch möglich ist.
+technisch möglich ist;
+
+o.11 Zoonosen: sämtliche Infektionskrankheiten, die auf natürlichem Weg direkt
+oder indirekt zwischen Tieren und Menschen übertragen werden können;
+11
+
+Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
 
 3
 
@@ -212,14 +221,19 @@ technisch möglich ist.
 
 Lebensmittel- und Gebrauchsgegenstände
 
+p.12 Zoonoseerreger: sämtliche Viren, Bakterien, Pilze, Parasiten oder sonstige
+biologische Einheiten, die Zoonosen verursachen können;
+q.13 Antibiotikaresistenz: die Fähigkeit von Mikroorganismen, in einer Konzentration eines antimikrobiell wirkenden Stoffes, die gewöhnlich ausreicht, die
+Vermehrung von Mikroorganismen derselben Gattung zu hemmen oder diese
+abzutöten, zu überleben oder sich gar zu vermehren.
 2 Die übrigen Begriffe des schweizerischen Lebensmittelrechts werden im Sinne der
 
 Definitionen verwendet, die in einer der folgenden EG-Verordnungen (Stand 1. Jan.
-2006)10 enthalten sind:
+2006)14 enthalten sind:
 a.
 
 Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates
-vom 28. Januar 2002 11 zur Festlegung der allgemeinen Grundsätze und
+vom 28. Januar 2002 15 zur Festlegung der allgemeinen Grundsätze und
 Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen
 Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur
 Lebensmittelsicherheit;
@@ -227,24 +241,24 @@ Lebensmittelsicherheit;
 b.
 
 Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates
-vom 29. April 200412 über Lebensmittelhygiene;
+vom 29. April 200416 über Lebensmittelhygiene;
 
 c.
 
 Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates
-vom 29. April 200413 mit spezifischen Hygienevorschriften für Lebensmittel
+vom 29. April 200417 mit spezifischen Hygienevorschriften für Lebensmittel
 tierischen Ursprungs;
 
 d.
 
 Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates
-vom 29. April 200414 mit besonderen Verfahrensvorschriften für die amtliche
+vom 29. April 200418 mit besonderen Verfahrensvorschriften für die amtliche
 Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs;
 
 e.
 
 Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates
-vom 29. April 200415 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen
+vom 29. April 200419 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen
 über Tiergesundheit und Tierschutz.
 
 Art. 3
@@ -255,19 +269,22 @@ Verantwortliche Person
 
 Unternehmensleitung die oberste Verantwortung für die Produktesicherheit im
 Betrieb trägt (verantwortliche Person).
-2 Ist keine solche bestimmt, so ist die Unternehmensleitung für die Produktesicherheit
 
-des Lebensmittelbetriebs verantwortlich.
-
-10
-11
 12
 13
 14
 15
+16
+17
+18
+19
 
 4
 
+Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
 Die Texte der in den Bst. a–e zitierten Rechtsakte der EG können beim Bundesamt für
 Gesundheit, 3003 Bern, eingesehen oder gegen Verrechnung bezogen werden.
 ABl. L 31 vom 1.2.2002, S. 1.
@@ -279,6 +296,10 @@ ABl. L 191 vom 28.5.2004, S. 1.
 817.02
 
 Verordnung
+
+2 Ist keine solche bestimmt, so ist die Unternehmensleitung für die Produktesicherheit
+
+des Lebensmittelbetriebs verantwortlich.
 
 2. Kapitel: Lebensmittel
 1. Abschnitt: Zulässige Lebensmittel
@@ -370,6 +391,12 @@ a.
 
 umschreibt die einzelnen Arten von Lebensmitteln und bestimmt die Sachbezeichnungen;
 
+5
+
+817.02
+
+Lebensmittel- und Gebrauchsgegenstände
+
 b.
 
 legt die Anforderungen an die zulässigen Lebensmittel fest;
@@ -383,12 +410,7 @@ legt fest, welche Tierarten zur Lebensmittelgewinnung zugelassen sind.
 sind auch Mischungen und Zubereitungen aus Lebensmitteln nach
 
 Absatz 2.
-5
-
-817.02
 Art. 5
-
-Lebensmittel- und Gebrauchsgegenstände
 
 Nicht umschriebene Lebensmittel
 
@@ -432,6 +454,13 @@ eine Bewilligungsnummer zu. Diese ist auf der Packung oder Etikette anzugeben.
 4 Es veröffentlicht im Schweizerischen Handelsamtsblatt und im Internet periodisch
 
 eine Liste der neu bewilligten Lebensmittel.
+
+6
+
+817.02
+
+Verordnung
+
 Art. 7
 
 Markttests
@@ -440,13 +469,6 @@ Markttests
 
 einen Markttest bewilligen. Es hört dazu vorgängig die zuständigen kantonalen
 Vollzugsbehörden an.
-
-6
-
-817.02
-
-Verordnung
-
 2 Es legt in der Bewilligung die Bedingungen und Auflagen für den Markttest fest;
 
 dabei stellt es den Schutz der Gesundheit und den Schutz vor Täuschung sicher. Die
@@ -494,6 +516,11 @@ dieselben Eigenschaften aufweisen; erlaubt sind Hinweise auf:
 1. die für eine Lebensmittelgruppe geltenden Vorschriften (z. B. betreffend
 umweltgerechter Produktion, artgerechter Tierhaltung oder Lebensmittelsicherheit),
 2. Eigenschaften, welche die einer bestimmten Lebensmittelgruppe zugehörenden Produkte aufweisen;
+7
+
+817.02
+
+Lebensmittel- und Gebrauchsgegenstände
 
 c.
 
@@ -501,14 +528,9 @@ Hinweise irgendwelcher Art, die einem Lebensmittel Eigenschaften der
 Vorbeugung, Behandlung oder Heilung einer menschlichen Krankheit oder
 als Schlankheitsmittel zuschreiben oder die den Eindruck entstehen lassen,
 dass solche Eigenschaften vorhanden sind; erlaubt sind Hinweise auf die
-7
-
-817.02
-
-Lebensmittel- und Gebrauchsgegenstände
-
 Wirkung von Zusätzen essenzieller oder ernährungsphysiologisch nützlicher
 Stoffe zu Lebensmitteln aus Gründen der Volksgesundheit (Art. 18);
+
 d.
 
 Aufmachungen irgendwelcher Art, die einem Lebensmittel den Anschein
@@ -523,7 +545,7 @@ f.
 
 Angaben oder Aufmachungen irgendwelcher Art, die zu Verwechslungen mit
 Bezeichnungen führen können, die nach der GUB/GGA-Verordnung vom
-28. Mai 1997 16 , nach einer analogen kantonalen Gesetzgebung oder nach
+28. Mai 1997 20 , nach einer analogen kantonalen Gesetzgebung oder nach
 einem völkerrechtlichen Vertrag mit der Schweiz geschützt sind;
 
 g.
@@ -568,19 +590,11 @@ auf Gegenständen, die hauptsächlich Jugendliche benutzen;
 
 d.
 
-auf Gegenständen, die an Jugendliche unentgeltlich abgeben werden.
+auf Gegenständen, die an Jugendliche unentgeltlich abgegeben werden.
 
 4 Das EDI erlässt dazu ergänzende Bestimmungen.
 
-Art. 12
-1 Wer
-
-Meldepflicht
-
-Lebensmittel herstellt, verarbeitet, behandelt, lagert, transportiert, abgibt,
-einführt oder ausführt, hat seine Tätigkeit der zuständigen kantonalen Vollzugsbehörde zu melden.
-
-16
+20
 
 8
 
@@ -589,6 +603,15 @@ SR 910.12
 817.02
 
 Verordnung
+
+Art. 12
+
+Meldepflicht
+
+1 Wer
+
+Lebensmittel herstellt, verarbeitet, behandelt, lagert, transportiert, abgibt,
+einführt oder ausführt, hat seine Tätigkeit der zuständigen kantonalen Vollzugsbehörde zu melden.
 
 2 Ausgenommen
 
@@ -659,16 +682,16 @@ Identitätskennzeichens.
 6 Stellt die Kontrollbehörde im Rahmen der amtlichen Kontrollen ernsthafte Mängel
 
 fest, so kann sie die Bewilligung sistieren oder entziehen.
-7 Werden in einem bewilligten Betrieb Umbauten vorgenommen, die sich auf die
-
-Lebensmittelhygiene auswirken könnten, so ist dies der zuständigen kantonalen
-Vollzugsbehörde zu melden.
-
 9
 
 817.02
 
 Lebensmittel- und Gebrauchsgegenstände
+
+7 Werden in einem bewilligten Betrieb Umbauten vorgenommen, die sich auf die
+
+Lebensmittelhygiene auswirken könnten, so ist dies der zuständigen kantonalen
+Vollzugsbehörde zu melden.
 
 3. Abschnitt: Stoffe und Zusätze
 Art. 14
@@ -846,40 +869,22 @@ b.
 bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen, die GVO
 sind, solche enthalten oder daraus gewonnen wurden, die Voraussetzungen
 nach folgenden Gesetzen erfüllt sind:
-1. Tierschutzgesetz vom 9. März 197817,
+1. Tierschutzgesetz vom 9. März 197821,
 2. USG,
 3. GTG,
-4. Epidemiengesetz vom 18. Dezember 197018,
-5. Landwirtschaftsgesetz vom 29. April 199819 und
-6. Tierseuchengesetz vom 1. Juli 196620;
+4. Epidemiengesetz vom 18. Dezember 197022,
+5. Landwirtschaftsgesetz vom 29. April 199823 und
+6. Tierseuchengesetz vom 1. Juli 196624;
 
 c.
 
 bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen, die GVO
-sind oder solche enthalten, zusätzlich die Voraussetzungen nach der Freisetzungsverordnung vom 25. August 199921 erfüllt sind.
+sind oder solche enthalten, zusätzlich die Voraussetzungen nach der Freisetzungsverordnung vom 25. August 199925 erfüllt sind.
 
 3 Handelt es sich um Lebensmittel, Zusatzstoffe und Verarbeitungshilfsstoffe, die
 
 GVO sind oder solche enthalten, so leitet und koordiniert das BAG das Bewilligungsverfahren unter Berücksichtigung der Freisetzungsverordnung.
 4 Das EDI regelt das Bewilligungsverfahren.
-
-17
-18
-19
-20
-21
-
-12
-
-SR 455
-SR 818.101
-SR 910.1
-SR 916.40
-SR 814.911
-
-817.02
-
-Verordnung
 
 Art. 23
 
@@ -890,7 +895,25 @@ Toleranz
 toleriert, wenn:
 a.
 
+21
+22
+23
+24
+25
+
+12
+
 das Material lediglich in geringen Anteilen vorhanden ist;
+
+SR 455
+SR 818.101
+SR 910.1
+SR 916.40
+SR 814.911
+
+817.02
+
+Verordnung
 
 b.
 
@@ -951,12 +974,6 @@ Vorgaben festzulegen und Massnahmen zu ergreifen, um unerwünschte Vermischungen
 
 Qualitätssicherung fest.
 
-13
-
-817.02
-
-Lebensmittel- und Gebrauchsgegenstände
-
 6. Abschnitt: Kennzeichnung von Lebensmitteln
 Art. 26
 
@@ -965,6 +982,12 @@ Vorverpackte Lebensmittel
 1 Wer vorverpackte Lebensmittel abgibt, muss den Konsumentinnen und Konsu-
 
 menten angeben:
+13
+
+817.02
+
+Lebensmittel- und Gebrauchsgegenstände
+
 a.
 
 die Sachbezeichnung;
@@ -1038,18 +1061,18 @@ Rohstoffe, Zwischenprodukte und Halbfabrikate
 
 Die Angaben über Rohstoffe, Zwischenprodukte und Halbfabrikate müssen so
 gehalten sein, dass die daraus hergestellten Lebensmittel gesetzeskonform zusammengesetzt und gekennzeichnet werden können.
-14
-
-817.02
-
-Verordnung
-
 Art. 29
 
 Angaben über den Nährwert
 
 1 Lebensmittel dürfen mit Angaben über den Nährwert versehen werden.
 2 Das EDI:
+
+14
+
+817.02
+
+Verordnung
 
 a.
 
@@ -1118,12 +1141,6 @@ c.
 
 welche Anforderungen Aufmachung und Verpackung erfüllen müssen.
 
-15
-
-817.02
-
-Lebensmittel- und Gebrauchsgegenstände
-
 Art. 32
 
 Markttests
@@ -1133,6 +1150,12 @@ Markttests
 BAG kann für Gebrauchsgegenstände, welche die lebensmittelrechtlichen
 Anforderungen nicht erfüllen, einen Markttest bewilligen. Es hört dazu vorgängig die
 zuständigen kantonalen Vollzugsbehörden an.
+
+15
+
+817.02
+
+Lebensmittel- und Gebrauchsgegenstände
 
 2 Es legt in der Bewilligung die Bedingungen und Auflagen für den Markttest fest;
 
@@ -1194,20 +1217,19 @@ Erhaltung ihres guten Zustandes, ihrer Reinigung, Parfümierung oder Desodorieru
 oder der Veränderung des Aussehens. Sie wirken lokal auf die gesunde Haut und ihre
 Organe, auf die Schleimhäute des Mundes oder der äusseren Genitalregionen oder auf
 die Zähne.
-16
-
-817.02
-
-Verordnung
-
 3 Die in kosmetischen Mitteln enthaltenen Stoffe dürfen bei der Resorption keine
 
 inneren Wirkungen entfalten.
 4 Das EDI:
 
 a.
+16
 
 bezeichnet die zulässigen Stoffe und legt deren Reinheitsanforderungen fest;
+
+817.02
+
+Verordnung
 
 b.
 
@@ -1244,29 +1266,36 @@ Gegenstände für Säuglinge und Kleinkinder
 
 Das EDI legt die Anforderungen an Gegenstände für Säuglinge und Kleinkinder fest
 und regelt deren Kennzeichnung.
-Art. 39
+Art. 3926
 
 Nickelhaltige Gegenstände
 
-Das EDI legt die Anforderungen fest an nickelhaltige Gegenstände, die bestimmungsgemäss während längerer Zeit intensiv mit der Haut in Kontakt kommen (z. B.
-Fingerringe, Ohrringe, Gürtelschnallen, Nieten bei Hosen oder Brillengestelle).
+Das EDI legt die Anforderungen fest an nickelhaltige Gegenstände, die bestimmungsgemäss während längerer Zeit intensiv mit der Haut in Kontakt kommen.
 Art. 40
 
 Piercing, Tätowierung, Permanent-Make-up und
 verwandte Praktiken
 
 Das EDI:
+
+26
+
 a.
 
 legt Anforderungen fest an Tätowierfarben und Farben für Permanent-Make-up und regelt deren Kennzeichnung;
+
+b.
+
+legt Anforderungen fest an Apparate und Instrumente für Piercing, Tätowierung und Permanent-Make-up.
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
+
 17
 
 817.02
-b.
 
 Lebensmittel- und Gebrauchsgegenstände
-
-legt Anforderungen fest an Apparate und Instrumente für Piercing, Tätowierung und Permanent-Make-up.
 
 Art. 41
 
@@ -1336,6 +1365,7 @@ Malfarben, Schreib-, Zeichen- und Malgeräte
 
 Malfarben sowie Schreib-, Zeichen- und Malgeräte, die für Kinder bestimmt sind,
 müssen den Anforderungen von Artikel 43 Absatz 2 genügen.
+
 18
 
 817.02
@@ -1387,20 +1417,28 @@ c.
 Scherzartikel.
 
 4. Kapitel: Hygiene
-Art. 47
+Art. 4727
 
-Grundsätze
+Hygiene
 
-1 Die
+1 Die verantwortliche Person muss dafür sorgen, dass:
 
-verantwortliche Person muss dafür sorgen, dass die Lebensmittel und
-Gebrauchsgegenstände durch Mikroorganismen, Fremdstoffe oder auf andere Weise
-nicht nachteilig verändert werden.
+a.
 
-2 Sie hat alle Massnahmen und Vorkehrungen zu treffen, die notwendig sind, um eine
+Lebensmittel und Gebrauchsgegenstände durch Mikroorganismen, Fremdstoffe oder auf andere Weise nicht nachteilig verändert werden;
 
-Gefahr für den Menschen unter Kontrolle zu bringen und zu gewährleisten, dass ein
-Lebensmittel unter Berücksichtigung seines Verwendungszwecks für den menschlichen Konsum geeignet ist.
+b.
+
+ein Lebensmittel unter Berücksichtigung seines Verwendungszwecks für den
+menschlichen Konsum geeignet ist.
+
+2 Sie muss alle Massnahmen und Vorkehrungen treffen, die notwendig sind, um eine
+
+Gefahr für den Menschen unter Kontrolle zu bringen.
+27
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
 
 19
 
@@ -1500,7 +1538,7 @@ Rückverfolgbarkeit
 
 von denen erwartet werden kann, dass sie in einem Lebensmittel verarbeitet werden,
 müssen über alle Herstellungs-, Verarbeitungs- und Vertriebsstufen rückverfolgbar
-sein. Vorbehalten bleibt Artikel 5 der Verordnung vom 23. November 200522 über die
+sein. Vorbehalten bleibt Artikel 5 der Verordnung vom 23. November 200528 über die
 Primärproduktion.
 2 Wer mit Produkten nach Absatz 1 handelt, muss der zuständigen kantonalen Voll-
 
@@ -1530,7 +1568,7 @@ hat ein oder mehrere Verfahren zur ständigen Überwachung der spezifischen biol
 die auf den Grundsätzen des HACCP-Konzepts beruhen. Artikel 53 bleibt vorbehalten.
 2 Ein solches Verfahren muss folgende Elemente umfassen:
 
-22
+28
 
 a.
 
@@ -1668,7 +1706,15 @@ haben könnten: die Produkte zurückrufen (Rückruf) und die Konsumentinnen
 und Konsumenten effektiv und genau über den Grund des Rückrufs
 informieren.
 
-2 Sie muss mit den Vollzugsbehörden zusammenarbeiten.
+2 Hat
+
+sie Kenntnis davon oder Grund zur Annahme, dass lebensmittelbedingte
+Krankheitsausbrüche in Zusammenhang mit ihrem Lebensmittelbetrieb stehen, so hat
+sie dafür zu sorgen, dass Proben verdächtiger Lebensmittel oder Stämme isolierter
+Krankheitserreger erhalten bleiben und bei Bedarf den Vollzugsbehörden zugänglich
+gemacht werden.29
+
+3 Sie muss mit den Vollzugsbehörden zusammenarbeiten.30
 
 Art. 55
 
@@ -1682,6 +1728,36 @@ gleichwertige Verfahren zu dokumentieren.
 2 Das EDI kann die Art und Weise der Selbstkontrolle sowie die Einzelheiten der
 
 Dokumentation regeln.
+Art. 55a31
+
+Eigene Zoonoseuntersuchungen
+
+Lebensmittelbetriebe, welche selber Untersuchungen auf Zoonoseerreger durchführen, die auch Gegenstand eines Überwachungsprogrammes im Sinne von Artikel 65a sind, sind verpflichtet:
+
+29
+30
+31
+
+a.
+
+Ergebnisse und isolierte Stämme während mindestens drei Jahren aufzubewahren;
+
+b.
+
+den zuständigen Behörden auf Verlangen die Ergebnisse mitzuteilen oder
+Erregerisolate vorzulegen.
+
+Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
+Ursprünglich Abs. 2
+Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
+
+23
+
+817.02
+
+Lebensmittel- und Gebrauchsgegenstände
 
 2. Abschnitt: Amtliche Kontrollen
 Art. 56
@@ -1713,12 +1789,6 @@ die Verlässlichkeit der bereits durchgeführten Selbstkontrollen;
 d.
 
 die Grösse des Betriebs;
-
-23
-
-817.02
-
-Lebensmittel- und Gebrauchsgegenstände
 
 e.
 
@@ -1774,6 +1844,13 @@ Durchführung der Probenahme
 1 Die Kontrollorgane können eine Einzelprobe oder Proben nach einem Stichpro-
 
 benplan entnehmen.
+
+24
+
+817.02
+
+Verordnung
+
 2 Die Probenahme erfolgt durch die Entnahme einer bestimmten Menge eines Futter-
 
 oder Lebensmittels oder eines Stoffs (auch aus der Umwelt), der für die Erzeugung,
@@ -1799,12 +1876,6 @@ Aufsicht über den Vollzug
 1 Das BAG beaufsichtigt den Vollzug in den Kantonen.
 2 Es kann nach Anhörung der Kontrollorgane Weisungen zur Kontrolle erlassen.
 
-24
-
-817.02
-
-Verordnung
-
 Art. 61
 
 Lebensmittelbuch
@@ -1823,14 +1894,32 @@ Anforderungen an die Laboratorien und Inspektorate
 1 Die amtlichen Laboratorien sowie die mit amtlichen Untersuchungen beauftragten
 
 privaten Laboratorien müssen nach der europäischen Norm EN ISO/IEC 17025 über
-«Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»23 bewertet und akkreditiert sein und betrieben werden.
+«Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»32 bewertet und akkreditiert sein und betrieben werden.
 2 Die amtlichen Inspektorate sowie die mit der amtlichen Inspektion beauftragten
 
 Stellen müssen für ihre Tätigkeiten nach der europäischen Norm EN ISO/IEC 17020
-«Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»24 bewertet und akkreditiert sein und betrieben werden.
+«Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»33 bewertet und akkreditiert sein und betrieben werden.
+
+32
+
+33
+
+Der Text dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
+für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon:
+052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch; E-Mail: verkauf@snv.ch.
+Der Text dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
+für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon:
+052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch; E-Mail: verkauf@snv.ch.
+
+25
+
+817.02
+
+Lebensmittel- und Gebrauchsgegenstände
+
 3 Die Akkreditierung und Bewertung von Prüflaboratorien und Inspektoraten richtet
 
-sich nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199625.
+sich nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199634.
 Art. 63
 
 Anforderungen an die mit der amtlichen Kontrolle
@@ -1851,44 +1940,25 @@ sich regelmässig weiterbilden und bei Bedarf eine Nachschulung absolvieren.
 
 3 Sie müssen von den Betrieben, die sie inspizieren, unabhängig sein. Für sie gelten
 
-die Ausstandsgründe nach Artikel 10 Absatz 1 des Bundesgesetzes vom 20. Dezember 196826 über das Verwaltungsverfahren.
-
-23
-
-24
-
-25
-26
-
-Der Text dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
-für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon:
-052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch; E-Mail: verkauf@snv.ch.
-Der Text dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
-für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon:
-052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch; E-Mail: verkauf@snv.ch.
-SR 946.512
-SR 172.021
-
-25
-
-817.02
-
-Lebensmittel- und Gebrauchsgegenstände
-
+die Ausstandsgründe nach Artikel 10 Absatz 1 des Bundesgesetzes vom 20. Dezember 196835 über das Verwaltungsverfahren.
 4 Zerlegebetriebe, die einer Bewilligung nach Artikel 13 bedürfen, sind durch Per-
 
-sonen zu kontrollieren, die über ein Diplom als Fleischkontrolleurin oder Fleischkontrolleur mit tierärztlichem Abschluss nach der Verordnung vom 1. März 199527
+sonen zu kontrollieren, die über ein Diplom als Fleischkontrolleurin oder Fleischkontrolleur mit tierärztlichem Abschluss nach der Verordnung vom 1. März 199536
 über die Ausbildung der Kontrollorgane für die Fleischhygiene verfügen.
 5 Das BAG und die Oberzolldirektion führen gemeinsam Aus- und Weiterbildungs-
 
 kurse für die mit der Kontrolle an der Grenze betrauten Personen durch.
-Art. 64
+Art. 6437
 
 Mehrjähriger nationaler Kontrollplan
 
-Das BAG erstellt gemeinsam mit den Bundesämtern für Veterinärwesen und für
+1 Das BAG erstellt gemeinsam mit den Bundesämtern für Veterinärwesen und für
+
 Landwirtschaft und nach Anhörung der zuständigen kantonalen Vollzugsbehörden
 einen mehrjährigen nationalen Kontrollplan.
+2 In den Kontrollplan können auch Untersuchungen zur Überwachung von Zoonose-
+
+erregern aufgenommen werden.
 Art. 65
 
 Notfallpläne
@@ -1899,6 +1969,13 @@ Landwirtschaft und nach Anhörung der zuständigen kantonalen Vollzugsbehörden
 sowie der Oberzolldirektion Notfallpläne für das Krisenmanagement.
 2 Die Notfallpläne enthalten insbesondere Informationen über:
 
+34
+35
+36
+37
+
+26
+
 a.
 
 die Amtsstellen und Organisationen, die zu beteiligen sind;
@@ -1906,6 +1983,16 @@ die Amtsstellen und Organisationen, die zu beteiligen sind;
 b.
 
 ihre Aufgaben im Krisenfall;
+
+SR 946.512
+SR 172.021
+SR 817.191.54
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
+
+817.02
+
+Verordnung
 
 c.
 
@@ -1915,15 +2002,32 @@ die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen un
 
 rungen in der zuständigen Behörde und anhand von Erkenntnissen, die unter anderem
 aus Übungen für den Krisenfall gewonnen werden.
+Art. 65a38
+
+Monitoring zur Bekämpfung von Zoonoseerregern
+
+1 Das BAG erfasst Daten, die es ermöglichen, hinsichtlich Zoonosen und Zoonose-
+
+erregern Gefahren zu erkennen und zu beschreiben, Expositionen zu bewerten und
+davon ausgehende Risiken einzuschätzen.
+2 Es betreibt ein System zur Überwachung der Häufigkeit und Verbreitung von
+
+Zoonoseerregern von humanepidemiologischer Relevanz im Zusammenhang mit
+Lebensmitteln.
+Art. 65b39
+
+Monitoring zur Bekämpfung von Antibiotikaresistenzen
+
+Das BAG kann Daten zur Antibiotikaresistenz von Zoonoseerregern aus Lebensmitteln und klinischen Isolaten erheben oder solche Erhebungen veranlassen, wenn
+Anhaltspunkte bestehen, dass die Gesundheit der Bevölkerung gefährdet ist.
 Art. 66
 
 Departementsverordnungen
 
 Das EDI erlässt Vorschriften über:
 
-27
-
-26
+38
+39
 
 a.
 
@@ -1946,12 +2050,6 @@ Lebensmittelgesetzgebung betraut sind:
 2. Lebensmittelinspektorinnen und -inspektoren,
 3. Lebensmittelkontrolleurinnen und -kontrolleure;
 
-SR 817.191.54
-
-817.02
-
-Verordnung
-
 e.
 
 die Ausbildung und die Prüfung von Personen, die in amtlicher Funktion
@@ -1960,6 +2058,17 @@ Pilzarten bestimmen;
 f.
 
 die Voraussetzungen und das Verfahren einer amtlichen Bescheinigung.
+
+Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
+
+27
+
+817.02
+
+Lebensmittel- und Gebrauchsgegenstände
 
 6. Kapitel:
 Ein-, Durch- und Ausfuhr von Lebensmitteln und
@@ -1976,7 +2085,7 @@ Vorbehalten bleiben besondere Bestimmungen in völkerrechtlichen Verträgen.
 2 Die Einfuhr in ein Zolllager gilt als Durchfuhr.
 3 Die Zollämter nehmen die notwendigen Kontrollen vor. Vorbehalten bleibt die
 
-Zuständigkeit nach der Verordnung vom 20. April 198828 über die Ein-, Durch- und
+Zuständigkeit nach der Verordnung vom 20. April 198840 über die Ein-, Durch- und
 Ausfuhr von Tieren und Tierprodukten.
 4 Die Zollämter können für ihre Tätigkeit die kantonalen Vollzugsbehörden beizie-
 
@@ -1995,10 +2104,6 @@ die Übereinstimmung des Lebensmittels mit der schweizerischen Lebensmittelgeset
 von Lebensmitteln, die von Tieren der Rinder-, Schaf- und
 Ziegengattung gewonnen wurden, müssen von einem Gesundheits- und Genusstauglichkeitszeugnis einer Behörde oder einer akkreditierten Stelle begleitet sein. Dieses
 Zeugnis muss enthalten:
-
-28
-29
-
 a.
 
 Angaben zur Identifizierung des Lebensmittels;
@@ -2019,16 +2124,7 @@ e.
 
 eine Bestätigung, dass das Fleisch oder Fleischerzeugnis kein spezifiziertes
 Risikomaterial nach den Artikeln 179d Absatz 1 und 180c Absatz 1 der
-Tierseuchenverordnung vom 27. Juni 199529 enthält.
-
-SR 916.443.11
-SR 916.401
-
-27
-
-817.02
-
-Lebensmittel- und Gebrauchsgegenstände
+Tierseuchenverordnung vom 27. Juni 199541 enthält.
 
 3 Einfuhrsendungen, für welche die geforderten Dokumente nicht vorgelegt werden
 
@@ -2037,15 +2133,27 @@ können, werden zurückgewiesen.
 
 Erfordernis eines Gesundheits- und Genusstauglichkeitszeugnisses ausnehmen, wenn
 sie aus Ländern stammen, aus denen Lebensmittel von Tieren der Rinder-, Schaf- und
+40
+41
+
+28
+
+SR 916.443.11
+SR 916.401
+
+817.02
+
+Verordnung
+
 Ziegengattung bedenkenlos eingeführt werden können. Es veröffentlicht im Internet
 eine Liste dieser Länder und aktualisiert sie regelmässig.
 Art. 69
 
 Ausfuhr von Lebensmitteln und Gebrauchsgegenständen
 
-1 Lebensmittel und Gebrauchgegenstände, welche die Gesundheit gefährden können,
+1 Lebensmittel und Gebrauchsgegenstände, welche den Anforderungen von Arti-
 
-dürfen nicht ausgeführt werden.
+kel 13 beziehungsweise 14 LMG nicht entsprechen, dürfen nicht ausgeführt werden.42
 2 Für die Ausfuhr bestimmte Lebensmittel und Gebrauchsgegenstände dürfen von den
 
 Vorschriften der schweizerischen Lebensmittelgesetzgebung abweichen, sofern die
@@ -2081,12 +2189,6 @@ Departementsverordnungen
 
 Das EDI regelt die Form der Kontrolltätigkeiten, die Massnahmen bei Beanstandungen sowie die weiteren Einzelheiten des Ein-, Durch- und Ausfuhrverfahrens.
 
-28
-
-817.02
-
-Verordnung
-
 7. Kapitel: Gebühren
 1. Abschnitt: Gebühren der Bundesbehörden
 Art. 71
@@ -2096,6 +2198,18 @@ Gebührenpflicht
 1 Wer eine Kontrolle, eine Verfügung oder eine Dienstleistung einer Bundesbehörde
 
 veranlasst, muss eine Gebühr bezahlen. Auslagen werden gesondert berechnet.
+
+42
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
+
+29
+
+817.02
+
+Lebensmittel- und Gebrauchsgegenstände
+
 2 Die Bundesbehörden erheben für Kontrollen nur dann Gebühren, wenn die Kon-
 
 trollen zu Beanstandungen geführt haben.
@@ -2105,7 +2219,7 @@ und Gemeinden müssen keine Gebühren bezahlen, wenn sie Dienstleistungen für s
 selbst in Anspruch nehmen.
 4 Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die
 
-Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200430.
+Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200443.
 Art. 72
 
 Gebührenbemessung
@@ -2129,15 +2243,10 @@ Art. 73
 Auslagen
 
 Als Auslagen gelten die Kosten, die für die einzelnen Kontrollen oder Dienstleistungen zusätzlich anfallen; über die Kosten nach Artikel 6 Absatz 2 der Allgemeinen
-Gebührenverordnung vom 8. September 200431 hinaus sind dies namentlich:
-
-30
-31
-32
-
+Gebührenverordnung vom 8. September 200444 hinaus sind dies namentlich:
 a.
 
-Honorare für Kommissionsmitglieder nach der Verordnung vom 12. Dezember 199632 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
+Honorare für Kommissionsmitglieder nach der Verordnung vom 12. Dezember 199645 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
 
 b.
 
@@ -2145,21 +2254,26 @@ Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen,
 besondere Prüfungen oder für die Beschaffung von Unterlagen verursacht
 werden.
 
-SR 172.041.1
-SR 172.041.1
-SR 172.311
-
-29
-
-817.02
 Art. 74
-
-Lebensmittel- und Gebrauchsgegenstände
 
 Inkasso
 
 Gebühren bis zu 200 Franken können zum Voraus oder per Nachnahme erhoben
 werden.
+
+43
+44
+45
+
+30
+
+SR 172.041.1
+SR 172.041.1
+SR 172.311
+
+817.02
+
+Verordnung
 
 2. Abschnitt: Gebühren der Kantone
 Art. 75
@@ -2217,11 +2331,12 @@ das BAG vor einer Verordnungsänderung die interessierten Bundesstellen an.
 einigen, so eröffnet es diesen die vorgesehene Änderung. Jedes Departement kann
 innerhalb von 30 Tagen den Bundesrat zum Entscheid anrufen. Dieser entscheidet
 über die Änderung und beauftragt das EDI, die Verordnung entsprechend zu ändern.
-30
 
-Verordnung
+31
 
 817.02
+
+Lebensmittel- und Gebrauchsgegenstände
 
 9. Kapitel: Datenbearbeitung
 Art. 78
@@ -2295,18 +2410,18 @@ Antworten auf Anfragen über die Auslegung der Lebensmittelgesetzgebung.
 Bundesamt für Veterinärwesen, dem Bundesamt für Landwirtschaft, Swissmedic und
 der Zollverwaltung zur Verfügung gestellt. Diese Stellen können sich ihre Daten
 gegenseitig im Abrufverfahren zugänglich machen.
-4 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199233 über
+4 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199246 über
 den Datenschutz.
 
-33
+46
+
+32
 
 SR 235.1
 
-31
-
 817.02
 
-Lebensmittel- und Gebrauchsgegenstände
+Verordnung
 
 10. Kapitel: Schlussbestimmungen
 Art. 79
@@ -2328,7 +2443,7 @@ Artikel 49–55 umsetzt. Vorbehalten bleibt Absatz 2.
 
 Kuhmilchprodukte herstellen, verarbeiten, behandeln, lagern oder abgeben, müssen
 das Bewilligungsgesuch bis 30. Juni 2006 einreichen. Verfügen solche Betriebe am
-1. Januar 2006 bereits über eine Betriebszulassung nach Artikel 5 der Milchqualitätsverordnung vom 7. Dezember 1998 34 , so überprüft die zuständige kantonale
+1. Januar 2006 bereits über eine Betriebszulassung nach Artikel 5 der Milchqualitätsverordnung vom 7. Dezember 1998 47 , so überprüft die zuständige kantonale
 Vollzugsbehörde diese bis zum 30. Juni 2006 von Amtes wegen. Sie kann Anpassungen und zusätzliche Nachweise verlangen.
 3 Die kantonale Vollzugsbehörde prüft das Bewilligungsgesuch nach Absatz 1 oder 2
 
@@ -2348,7 +2463,7 @@ dem 1. Januar 2006 aufgenommen haben, müssen ihre Tätigkeit der zuständigen
 kantonalen Vollzugsbehörde bis zum 30. Juni 2006 melden.
 6 Gegen Einspracheentscheide der Zollämter kann bis zum Inkrafttreten des Ver-
 
-waltungsgerichtsgesetzes vom 17. Juni 2005 35 beim BAG Beschwerde erhoben
+waltungsgerichtsgesetzes vom 17. Juni 2005 48 beim BAG Beschwerde erhoben
 werden. Die Beschwerdefrist richtet sich nach Artikel 55 Absatz 2 LMG.
 7 Ungeachtet der Vorschriften dieser sowie der sich darauf stützenden Verordnungen
 
@@ -2356,17 +2471,17 @@ können Lebensmittel und Gebrauchsgegenstände noch bis zum 31. Dezember 2007
 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Lebensmittel und Gebrauchsgegenstände nach bisherigem Recht dürfen noch bis zur
 Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 Vorbehalten bleibt Absatz 8.
-34
-35
-
-32
+47
+48
 
 [AS 1999 1157, 2002 1409. AS 2005 5567 Art. 17]
-SR 173.32; BBl 2005 4093
+SR 173.32
+
+33
 
 817.02
 
-Verordnung
+Lebensmittel- und Gebrauchsgegenstände
 
 8 Abweichend von der Frist nach Absatz 7 gelten folgende Fristen:
 
@@ -2394,11 +2509,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-33
+34
 
 817.02
 
-Lebensmittel- und Gebrauchsgegenstände
+Verordnung
 
 Anhang 1
 (Art. 72)
@@ -2433,13 +2548,11 @@ Franken
 1.8
 1.9
 
-36
-37
-38
-39
-40
-
-34
+49
+50
+51
+52
+53
 
 Lebensmittel
 Lebensmittel nach Artikel 5 Absatz 1
@@ -2447,24 +2560,19 @@ Beurteilung, Festlegung der Sachbezeichnung und Zulassung
 Markttests nach Artikel 7
 Behandlung von Lebensmitteln nach Artikel 20
 Bewilligung neuer Zusätze nach Artikel 20 Absatz 10 der
-Verordnung des EDI vom 23. November 200536 über Speziallebensmittel
+Verordnung des EDI vom 23. November 200549 über Speziallebensmittel
 Prüfung der Zusammensetzung, Bewilligung zum Inverkehrbringen sowie Beurteilung und Bewilligung der Anpreisung
 Bewilligung nach Artikel 22 Absatz 1
 Bewilligungen nach Artikel 6 Absatz 5 der Verordnung
-des EDI vom 23. November 200537 über Trink-, Quell- und
+des EDI vom 23. November 200550 über Trink-, Quell- und
 Mineralwasser
 Bewilligungen nach Artikel 7 der Verordnung des EDI vom
-23. November 200538 über den Zusatz essentieller oder
+23. November 200551 über den Zusatz essentieller oder
 physiologisch nützlicher Stoffe zu Lebensmitteln
 Bewilligungen nach Artikel 3 Absatz 2 der Verordnung
-des EDI vom 23. November 200539 über Speisepilze und Hefe
+des EDI vom 23. November 200552 über Speisepilze und Hefe
 Bewilligungen nach Artikel 5 Absatz 2 der Verordnung des
-EDI vom 23. November 200540 über alkoholische Getränke
-SR 817.022.104
-SR 817.022.102
-SR 817.022.32
-SR 817.022.106
-SR 817.022.110
+EDI vom 23. November 200553 über alkoholische Getränke
 
 200–3500
 200–2500
@@ -2477,9 +2585,17 @@ SR 817.022.110
 200–3500
 200–3500
 
+SR 817.022.104
+SR 817.022.102
+SR 817.022.32
+SR 817.022.106
+SR 817.022.110
+
+35
+
 817.02
 
-Verordnung
+Lebensmittel- und Gebrauchsgegenstände
 
 Franken
 
@@ -2508,18 +2624,18 @@ Gebrauchsgegenstände
 Versuchsbewilligung nach Artikel 32 Absatz 1
 Bewilligung von Stoffen oder Erzeugnissen nach den
 Artikeln 8 Absatz 1, 10 Absatz 1, 17 Absatz 1 und 21 Absatz 3
-der Verordnung des EDI vom 23. November 200541 über
+der Verordnung des EDI vom 23. November 200554 über
 Bedarfsgegenstände
 Bewilligung eines Treibmittels für Druckgaspackungen
 Bewilligung von Spielzeug, das Stoffe oder Zubereitungen
 in Mengen enthält, welche für Kinder gesundheitlich nicht
 unbedenklich sind
 Bewilligung von Stoffen nach Artikel 2 Absatz 6 der
-Verordnung des EDI vom 23. November 200542 über
+Verordnung des EDI vom 23. November 200555 über
 kosmetische Mittel
 Tabak und Tabakersatzstoffe
 Bewilligung für Erzeugnisse nach Artikel 3 Absatz 1
-der Tabakverordnung vom 27. Oktober 200443
+der Tabakverordnung vom 27. Oktober 200456
 
 200–6000
 300–3500
@@ -2538,9 +2654,11 @@ Franken
 
 2
 
-41
-42
-43
+54
+55
+56
+
+36
 
 Lebensmittelchemikerdiplom
 Ergänzungsprüfung
@@ -2565,12 +2683,9 @@ SR 817.023.21
 SR 817.023.31
 SR 817.06
 
-35
+Verordnung
 
 817.02
-
-Lebensmittel- und Gebrauchsgegenstände
-
 Anhang 2
 (Art. 79)
 
@@ -2579,61 +2694,59 @@ I
 Es werden aufgehoben:
 1.
 
-Lebensmittelverordnung vom 1. März 199544;
+Lebensmittelverordnung vom 1. März 199557;
 
 2.
 
-Bundesratsbeschluss vom 6. Juli 1937 45 betreffend das Schweizerische
+Bundesratsbeschluss vom 6. Juli 1937 58 betreffend das Schweizerische
 Lebensmittelbuch;
 
 3.
 
-Bundesratsbeschluss vom 14. Dezember 196446 betreffend das Schweizerische Lebensmittelbuch;
+Bundesratsbeschluss vom 14. Dezember 196459 betreffend das Schweizerische Lebensmittelbuch;
 
 4.
 
-Bundesratsbeschluss vom 29. September 194447 betreffend Ernennung einer
+Bundesratsbeschluss vom 29. September 194460 betreffend Ernennung einer
 Lebensmittelbuch-Kommission;
 
 5.
 
-Verordnung vom 1. März 199548 über Gebrauchsgegenstände;
+Verordnung vom 1. März 199561 über Gebrauchsgegenstände;
 
 6.
 
-Verordnung vom 1. März 199549 über die Einfuhr, Durchfuhr und Ausfuhr
+Verordnung vom 1. März 199562 über die Einfuhr, Durchfuhr und Ausfuhr
 von Lebensmitteln und Gebrauchsgegenständen;
 
 7.
 
-Verordnung vom 1. März 199550 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure;
+Verordnung vom 1. März 199563 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure;
 
 8.
 
-Verordnung vom 1. März 199551 über die Gebühren für die Lebensmittelkontrolle;
+Verordnung vom 1. März 199564 über die Gebühren für die Lebensmittelkontrolle;
 
 9.
 
-Verordnung vom 17. April 1991 52 über das eidgenössische Lebensmittelchemikerdiplom;
+Verordnung vom 17. April 1991 65 über das eidgenössische Lebensmittelchemikerdiplom;
 
-10. Verordnung vom 17. April 1991 53 über das eidgenössische Lebensmittelinspektordiplom;
-11. Verordnung vom 4. Juni 198454 über die Probenerhebung von Lebensmitteln
+10. Verordnung vom 17. April 1991 66 über das eidgenössische Lebensmittelinspektordiplom;
+11. Verordnung vom 4. Juni 198467 über die Probenerhebung von Lebensmitteln
 und Gebrauchsgegenständen.
 
-44
+57
 
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-
-36
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
 
 [AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108,
 1999 303 Ziff. I 8 1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1,
@@ -2649,14 +2762,16 @@ und Gebrauchsgegenständen.
 [AS 1991 1104, 1995 1766]
 [AS 1984 679, 1995 1768]
 
-Verordnung
+37
 
 817.02
+
+Lebensmittel- und Gebrauchsgegenstände
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Tierarzneimittelverordnung vom 18. August 200455:
+1. Tierarzneimittelverordnung vom 18. August 200468:
 Art. 3 Abs. 1 Bst. a
 ...
 Art. 8 Abs. 3 erster Satz
@@ -2676,20 +2791,20 @@ Art. 26 Bst. c
 Art. 39 Abs. 1 und 3
 Aufgehoben
 
-55
+68
+
+38
 
 SR 812.212.27. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-37
+Verordnung
 
 817.02
-
-Lebensmittel- und Gebrauchsgegenstände
 
 Anhang 4
 ...
 
-2. Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200556
+2. Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200569
 Anhang 1.3 Ziff. 2 Bst. b
 ...
 Anhang 1.7 Ziff. 3.1 Abs. 1 Bst. c
@@ -2701,7 +2816,7 @@ Anhang 1.10 Ziff. 3 Abs. 2
 Anhang 1.13 Ziff. 3 Abs. 2
 ...
 
-3. Die Tabakverordnung vom 27. Oktober 200457
+3. Die Tabakverordnung vom 27. Oktober 200470
 Art. 1
 ...
 Art. 6 Abs. 1 Bst. a Ziff. 1 und 4
@@ -2709,10 +2824,16 @@ Art. 6 Abs. 1 Bst. a Ziff. 1 und 4
 Art. 11 Bst. a
 ...
 
-56
-57
-
-38
+69
+70
 
 SR 814.81. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 817.06. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+39
+
+817.02
+
+40
+
+Lebensmittel- und Gebrauchsgegenstände
