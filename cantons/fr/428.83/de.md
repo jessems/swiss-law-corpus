@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "428.83"
 title: "Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/29768/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6228"
 format: "pdf"
 ---
@@ -47,10 +47,10 @@ Studierenden des Bereichs Gesundheit an der HES-SO, die ihr Studienjahr
 nicht bestanden haben;
 gestützt auf den Rahmenstudienplan Bachelor HES-SO in Pflege vom
 8. September 2006;
-
 1
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
@@ -88,17 +88,18 @@ Art. 4
 b) Zusammensetzung und Organisation
 1 Die Kommission setzt sich zusammen aus der Direktorin oder dem
 Direktor der HfG-FR, der oder dem Studiengangsverantwortlichen, zwei
-Lehrpersonen der HfG-FR und zwei Personen, die das Pflegepersonal
-vertreten.
+
 2
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
+Lehrpersonen der HfG-FR und zwei Personen, die das Pflegepersonal
+vertreten.
 2 Sie wird vom Direktionsrat der HfG-FR bezeichnet.
 3 Sie wird von der oder dem Studiengangsverantwortlichen präsidiert.
-
 Art. 5
 c) Befugnisse
 Die Kommission übt folgende Befugnisse aus:
@@ -139,7 +140,8 @@ anführen.
 
 3
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
@@ -155,13 +157,11 @@ Rahmenrichtlinien für die Stellung der Bachelorstudierenden an der HESSO.
 das im Rahmenstudienplan Bachelor HES-SO in Pflege definiert ist.
 Art. 9
 Dauer
-Die Dauer der Ausbildung beträgt im Vollzeitstudium mindestens 6
+1 Die Dauer der Ausbildung beträgt im Vollzeitstudium mindestens 6
 Semester und darf 12 Semester nicht überschreiten.
 2 In besonderen Fällen können Ausnahmen bewilligt werden.
 3 Die maximale Studiendauer schliesst die Unterbrechung im Rahmen
 eines Langzeiturlaubs nicht ein.
-1
-
 Art. 10
 Alternierende Ausbildung
 1
@@ -181,7 +181,8 @@ c) dem Pädagogischen Dreiervertrag.
 
 4
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
@@ -224,12 +225,12 @@ festgelegt.
 
 5
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
 2 Im Verhinderungsfall müssen die Studierenden die HfG-FR informieren.
-
 Dauert die Abwesenheit länger als drei Tage, so muss ein Arztzeugnis
 vorgelegt werden.
 3 Im Zusammenhang mit den Modalitäten des Unterrichtsbesuchs
@@ -239,9 +240,10 @@ werden muss.
 4 Für die Teilnahme an nichtobligatorischem Unterricht kann eine
 vorgängige Anmeldung verlangt werden. Die HfG-FR kann bei
 ungenügender Teilnehmerzahl einen Kurs streichen.
+
 Art. 17
 Anwesenheitsregelung für die praktischen Ausbildungsphasen
-1 Die Anwesenheit in den praktischen Ausbildungsphasen ist in allen
+Die Anwesenheit in den praktischen Ausbildungsphasen ist in allen
 Fällen Pflicht. Im Verhinderungsfall müssen die Studierenden den
 praktischen Ausbildungsort und die HfG-FR informieren. Die oder der
 loklale Studiengangsverantwortliche entscheidet auf Vorschlag der oder
@@ -252,9 +254,11 @@ werden muss.
 der Berufsausübung vereinbar ist, wird von der Bezugsperson oder der
 Praktikumsausbildnerin oder dem Praktikumsausbildner der oder dem
 lokalen Studiengangsverantwortlichen gemeldet.
+1
+
 Art. 18
 Langzeiturlaub
-1 Studierende, die ihre Ausbildung unterbrechen und später wieder
+Studierende, die ihre Ausbildung unterbrechen und später wieder
 aufnehmen möchten, können Urlaub beantragen. Die Direktion der HfGFR
 entscheidet
 auf
@@ -267,14 +271,16 @@ Studiengangsverantwortlichen.
 verlängert werden. Die kumulierte Dauer des Urlaubs darf zwei Jahre nicht
 überschreiten.
 3 Während des Urlaubs bleibt die Studentin oder der Student an der HfGFR immatrikuliert und bezahlt keine Studiengebühr.
+1
+
 Art. 19
 Anwendungsorientierte Forschung und Entwicklung
 Die Studierenden können in die Forschung des Lehrkörpers und des
 Forschungspersonals einbezogen werden.
-
 6
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
@@ -337,18 +343,20 @@ der
 oder
 des
 Modulverantwortlichen festgelegt.
-5 Die bei der Wiederholung erzielte Note ersetzt die frühere Note.
 2
 
 7
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
+5 Die bei der Wiederholung erzielte Note ersetzt die frühere Note.
 6 Ein zweiter Misserfolg hat das definitive Nichtbestehen des Moduls und
 
 den Ausschluss vom Studiengang zur Folge.
+
 Art. 23
 
 Zusatzarbeit
@@ -356,6 +364,7 @@ Zusatzarbeit
 1 Wenn die oder der Studierende in einem Modul die Note FX erzielt, kann
 
 sie oder er eine Zusatzarbeit leisten.
+
 2 Die praktischen Ausbildungsmodule können nicht mit einer Zusatzarbeit
 
 nachgeholt werden.
@@ -403,17 +412,17 @@ beruflichen Kompetenzen der Studierenden.
 Elementen zusammen:
 a) die Erarbeitung des Bachelor-Thesis-Projektes, für die 5 ECTS-Credits
 verliehen werden;
-b) die Realisierung und die Verteidigung der Bachelor-Thesis, für die 10
-ECTS-Credits verliehen werden.
 
 8
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
+b) die Realisierung und die Verteidigung der Bachelor-Thesis, für die 10
+ECTS-Credits verliehen werden.
 3 Die Bachelor-Thesis besteht aus einem schriftlichen Bericht und einer
-
 mündlichen Verteidigung vor einer Prüfungskommission, die sich aus
 mindestens zwei Personen zusammensetzt, wovon eine an der HfG-FR
 unterrichtet.
@@ -440,6 +449,7 @@ Ausschluss vom Studiengang
 1 Wer ein für den Studiengang obligatorisch erklärtes Modul definitiv nicht
 
 bestanden hat, wird vom Studiengang ausgeschlossen.
+
 2 Vom Studiengang wird ebenfalls ausgeschlossen, wer die für den Erhalt
 
 des Bachelor-Diploms notwendigen Credits nicht innerhalb der
@@ -450,7 +460,8 @@ getroffen.
 
 9
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
@@ -463,16 +474,14 @@ oder der praktische Ausbildungsort für den Gesundheitsschutz der
 Studierenden verantwortlich.
 2 Vorbehalten bleiben die praktischen Ausbildungsphasen im Ausland.
 Art. 31
+…
+
 Versicherungen
-1 Die Studierenden müssen sich persönlich gegen das Krankheitsrisiko
-versichern.
-2 Die Studierenden sind bei der HfG-FR gemäss Bundesgesetz über die
-Kranken- und Unfallversicherung gegen das Berufsunfall- und
-Berufskrankheitsrisiko versichert.
+
 Art. 32
 Prophylaktische Massnahmen
-Die HfG-FR gibt Empfehlungen über prophylaktische Massnahmen heraus,
-die vor Beginn der Ausbildung umgesetzt werden müssen. Die
+Die HfG-FR gibt Empfehlungen über prophylaktische Massnahmen
+heraus, die vor Beginn der Ausbildung umgesetzt werden müssen. Die
 Studierenden erhalten zusammen mit der Mitteilung über den
 Aufnahmeentscheid eine diesbezügliche schriftliche Information.
 Gegebenenfalls müssen sie bei ihrer behandelnden Ärztin oder ihrem
@@ -492,7 +501,8 @@ ausgesetzt sind.
 
 10
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
@@ -543,18 +553,23 @@ Studiengebühr
 1 Es wird eine Studiengebühr erhoben. Der Staatsrat legt deren Höhe
 aufgrund der Gebühr fest, die der Strategische Ausschuss der FH-GS
 beschlossen hat.
-2 Sie wird in zwei Teilen in Rechnung gestellt, je eine Hälfte zu Beginn
-eines Semesters.
+
 11
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
+
+2 Sie wird in zwei Teilen in Rechnung gestellt, je eine Hälfte zu Beginn
+
+eines Semesters.
 
 3 Die Gebühr wird bei einem Studienunterbruch nicht zurückerstattet.
 4 Es können weitere Taxen und Gebühren erhoben werden. Ihre Höhe legt
 
 der Staatsrat fest.
+
 Art. 41
 Übernachtungs-, Verpflegungs- und Reisekosten
 Die Übernachtungs-, Verpflegungs- und Reisekosten tragen die
@@ -586,16 +601,17 @@ Ausbildungsmodul;
 c) Ausschluss von einer Unterrichtsphase, von einem Ausbildungsmodul,
 einer Evaluations- oder Prüfungsveranstaltung oder einer praktischen
 Ausbildungsphase;
-d) Verweis;
-e) Ausschluss von der HfG-FR;
 1
 
 12
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
+d) Verweis;
+e) Ausschluss von der HfG-FR;
 f) Ausschluss vom Studiengang Bachelor of Science HES-SO in Pflege.
 2 Bevor eine Strafe ausgesprochen wird, muss die Studentin oder der
 Student angehört werden.
@@ -630,15 +646,15 @@ kann die betroffene Person anhören, wenn dies von den Umständen her
 gerechtfertigt ist.
 4 Der Einspracheentscheid erfolgt schriftlich und begründet. Entspricht er
 voll und ganz den Anträgen der einsprechenden Person, so kann die
-Einsprachebehörde auf die Begründung verzichten, wenn sie von keiner
-Partei verlangt wird, oder sie kann den Entscheid nur mündlich begründen.
-
 13
 
-Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege – V
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
 
 428.83
 
+Einsprachebehörde auf die Begründung verzichten, wenn sie von keiner
+Partei verlangt wird, oder sie kann den Entscheid nur mündlich begründen.
 Art. 48
 Beschwerde
 1 Gegen den Einspracheentscheid kann bei der Direktion für Erziehung,
@@ -676,5 +692,11 @@ Art. 50
 Inkrafttreten
 Diese Verordnung wird rückwirkend auf den 1. September 2006 in Kraft
 gesetzt.
-
 14
+
+Hochschule für Gesundheit Freiburg, Bachelor-Ausbildung in Pflege –
+V
+
+428.83
+
+15
