@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/49170/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49172/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -197,14 +197,14 @@ b)
 
 Art.
 
-9
+9 3
 
 Procedura, rimedi giuridici
 
-1 Se la presente legge non prevede disposizioni particolari, si applica per analogia la legge sulla procedura nelle pratiche
+1 Se la presente legge non prevede disposizioni particolari, si applica per analogia la legge sulla giustizia
 
-amministrative e costituzionali 3 .
-2 Le decisioni della Commissione notarile, salvo quelle ai sensi dell’articolo 10 capoverso 2, possono essere impugnate
+amministrativa 4 .
+2 Le decisioni della Commissione notarile, salvo quelle ai sensi dell'articolo 10 capoverso 2, possono essere impugnate
 
 mediante ricorso al Tribunale amministrativo.
 
@@ -293,7 +293,7 @@ Revoca della patente
 La patente di notaia e notaio può venire revocata:
 a)
 
-per disposizione giudiziaria ai sensi del Codice penale svizzero 4 ;
+per disposizione giudiziaria ai sensi del Codice penale svizzero 5 ;
 
 b)
 
@@ -463,7 +463,7 @@ pubblica oppure sono tali da non garantire più un esercizio oggettivo delle fun
 
 2 Per invocare o contestare un motivo di ricusa fanno stato per analogia le disposizioni procedurali degli articoli 19 - 21
 
-della legge statutaria sui tribunali 5 .
+della legge statutaria sui tribunali 6 .
 Art.
 
 23
@@ -786,7 +786,7 @@ Art.
 
 Diritto penale
 
-La responsabilità di diritto penale della notaia o del notaio si conforma alle prescrizioni del Codice penale svizzero 6 .
+La responsabilità di diritto penale della notaia o del notaio si conforma alle prescrizioni del Codice penale svizzero 7 .
 Art.
 
 43
@@ -795,7 +795,7 @@ Risarcimento danni
 
 1 La responsabilità di diritto patrimoniale della notaia o del notaio e dei comuni per le legalizzazioni eseguite dai loro
 
-segretari comunali si conforma alle disposizioni della legge cantonale sulla responsabilità delle autorità 7 .
+segretari comunali si conforma alle disposizioni della legge cantonale sulla responsabilità delle autorità 8 .
 2 Il Cantone si assicura contro pretese di risarcimento danni sollevate nei suoi confronti secondo la legge cantonale sulla
 
 responsabilità delle autorità, a causa dell’attività delle notaie e dei notai. Viene coassicurata la responsabilità personale
@@ -803,7 +803,7 @@ delle notaie e dei notai con patente, delle e degli ufficiali del registro fondi
 3 I circoli sono tenuti ad assicurarsi contro le pretese di risarcimento danni che giusta la legge cantonale sulla
 
 responsabilità vengono sollevate nei loro confronti a causa dell’attività delle notaie e dei notai di circolo.
-4 Il Governo fissa nell’ordinanza d’esecuzione 8 le esigenze minime per l’assicurazione, determinanti per tutte le notaie e
+4 Il Governo fissa nell’ordinanza d’esecuzione 9 le esigenze minime per l’assicurazione, determinanti per tutte le notaie e
 
 tutti i notai.
 Art.
@@ -897,18 +897,19 @@ Art.
 Modifica del diritto previgente
 
 I seguenti atti normativi vengono modificati come segue:
-Legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico 9
+Legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico 10
 
 1.
 
-Art. 5bis Concerne solo il testo tedesco
+Art. 5bis
+Concerne solo il testo tedesco
 Art. 9bis cpv. 1 e 3 (nuovo)
 1 Il Cantone è tenuto a risarcire a terzi danni causati in modo abusivo e colposo da notai con patente e da ufficiali del
 
 registro fondiario nella loro qualità di funzionari notarili all'atto di eseguire documentazioni pubbliche.
 3 I comuni sono responsabili in egual misura all'atto di far eseguire legalizzazioni da parte dei segretari comunali.
 
-Legge d’introduzione al Codice civile svizzero 10
+Legge d’introduzione al Codice civile svizzero 11
 
 2.
 
@@ -923,7 +924,7 @@ Art.
 Referendum, entrata in vigore, diritto transitorio
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore 11 della presente legge.
+2 Il Governo stabilisce l'entrata in vigore 12 della presente legge.
 3 Alle procedure in sospeso dinanzi alla Commissione notarile deve essere applicato il nuovo diritto. Fanno eccezione le
 
 procedure disciplinari, se il vecchio diritto risulta più favorevole per gli interessati.
@@ -938,37 +939,42 @@ Pagina 671
 
 3
 
-CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3406; entrato in vigore il 1° gen.
+2007
 
 4
 
-RS 311.0
+CSC 370.100
 
 5
 
-CSC 310.000
+RS 311.0
 
 6
 
-RS 311.0
+CSC 310.000
 
 7
 
-CSC 170.050
+RS 311.0
 
 8
 
-CSC 210.350
+CSC 170.050
 
 9
 
-CSC 170.050
+CSC 210.350
 
 10
 
-CSC 210.100
+CSC 170.050
 
 11
+
+CSC 210.100
+
+12
 
 Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 con effetto
 retroattivo al 1° gen. 2005.
