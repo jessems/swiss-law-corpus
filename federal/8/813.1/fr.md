@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Loi fédérale du 15 décembre 2000 sur la protection contre les substances et les préparations dangereuses (Loi sur les produits chimiques, LChim)"
 short: "LChim"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20050801-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les préparations dangereuses
 813.1
 
 (Loi sur les produits chimiques, LChim)
-du 15 décembre 2000 (Etat le 30 novembre 2004)
+du 15 décembre 2000 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, 110, al. 1, let. a, et 118, al. 2, let. a, de la Constitution1,
@@ -62,8 +62,7 @@ domestiques.
 loi ou à certaines de ses dispositions si:
 a.
 
-d’autres actes législatifs de la Confédération assurent une protection suffisante de la vie et de la santé contre les effets nocifs de substances ou de
-préparations;
+d’autres actes législatifs de la Confédération assurent une protection suffisante de la vie et de la santé contre les effets nocifs de substances ou de préparations;
 
 RO 2004 4763
 1
@@ -75,7 +74,7 @@ FF 2000 623
 
 813.1
 
-Commerce des toxiques
+Produits chimiques
 
 b.
 
@@ -148,9 +147,9 @@ fabricant: toute personne physique ou morale qui, à titre professionnel ou
 commercial, fabrique ou produit des substances et des préparations ou
 encore les importe à titre professionnel ou commercial;
 
-Produits chimiques
-
 813.1
+
+Loi
 
 g.
 
@@ -221,7 +220,7 @@ l’accord des autorités une fois le contrôle autonome effectué. Les exceptio
 
 813.1
 
-Commerce des toxiques
+Produits chimiques
 
 a.
 
@@ -276,11 +275,11 @@ ou mises sur le marché.
 
 4
 
-Produits chimiques
+813.1
+
+Loi
 
 Art. 10
-
-813.1
 
 Autorisation de mise sur le marché de produits biocides
 
@@ -349,7 +348,7 @@ notamment les conditions auxquelles:
 
 813.1
 
-Commerce des toxiques
+Produits chimiques
 
 a.
 
@@ -422,9 +421,9 @@ réduire les risques liés à l’utilisation de la substance ou de la préparat
 tantes ne permettent pas de les réduire suffisamment, les organes compétents entament la procédure nécessaire afin d’adapter les dispositions légales.
 6
 
-Produits chimiques
-
 813.1
+
+Loi
 
 5 L’estimation des risques est revue et, le cas échéant, corrigée lorsque de nouvelles
 
@@ -497,7 +496,7 @@ contiennent des substances dangereuses.
 
 813.1
 
-Commerce des toxiques
+Produits chimiques
 
 Art. 19
 
@@ -584,11 +583,11 @@ c.
 être entreposées ou stockées de manière à empêcher toute confusion,
 notamment avec des denrées alimentaires, et tout usage inapproprié.
 
-Produits chimiques
+813.1
+
+Loi
 
 Art. 22
-
-813.1
 
 Obligation de reprendre et de rapporter
 
@@ -647,7 +646,7 @@ RS 832.20
 
 813.1
 
-Commerce des toxiques
+Produits chimiques
 
 Chapitre 4
 
@@ -714,9 +713,9 @@ l’indemnisation des tâches qui lui sont confiées.
 
 10
 
-Produits chimiques
-
 813.1
+
+Loi
 
 2 Le centre d’information toxicologique fournit des renseignements sur la prévention
 
@@ -787,7 +786,7 @@ promouvoir la formation et le perfectionnement des autorités d’exécution.
 813.1
 Art. 34
 
-Commerce des toxiques
+Produits chimiques
 
 Mise en œuvre
 
@@ -870,11 +869,11 @@ partie des recherches sur des substances ou des préparations.
 reuses des substances et préparations.
 12
 
-Produits chimiques
+813.1
+
+Loi
 
 Art. 38
-
-813.1
 
 Dispositions d’exécution
 
@@ -930,7 +929,7 @@ RS 946.51
 
 813.1
 
-Commerce des toxiques
+Produits chimiques
 
 Section 3
 
@@ -1015,9 +1014,9 @@ nécessaire pour l’exécution de la présente loi.
 
 14
 
-Produits chimiques
-
 813.1
+
+Loi
 
 3 Les services fédéraux transmettent aux autorités cantonales d’exécution compé-
 
@@ -1060,33 +1059,12 @@ Le Conseil fédéral fixe les émoluments perçus par les autorités fédérales
 l’exécution de la présente loi. Il peut prévoir des dérogations à l’obligation
 d’acquitter des émoluments.
 
-Chapitre 6
-
-Voies de droit
-
+Chapitre 66 ...
 Art. 48
-1 Les décisions prises par les autorités fédérales en vertu de la présente loi peuvent
-faire l’objet d’un recours devant la commission de recours en matière de produits
-chimiques. Les mêmes voies de droit sont ouvertes contre les décisions prises par
-des tiers qui assument des tâches d’exécution déléguées par la Confédération.
-2 Les organes d’évaluation ayant participé à la procédure devant l’instance inférieure
-
-sont invités à l’échange d’écritures au sens de l’art. 57 de la loi fédérale du
-20 décembre 1968 sur la procédure administrative6.
-
-6
-
-RS 172.021
-
-15
-
-813.1
-
-Commerce des toxiques
 
 Chapitre 7
 
-Dispositions pénales
+Dispositions pénales7
 
 Art. 49
 
@@ -1095,6 +1073,21 @@ Délits
 1 Est passible de l’emprisonnement ou de l’amende jusqu’à 200 000 francs, le fabri-
 
 cant qui intentionnellement:
+6
+7
+
+Abrogé par le ch. 90 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+
+15
+
+813.1
+
+Produits chimiques
+
 a.
 
 met sur le marché des substances ou des préparations destinées à un usage
@@ -1165,10 +1158,6 @@ e.
 
 enfreint les dispositions régissant l’exportation (art. 19, al. 2, let. d);
 
-Produits chimiques
-
-813.1
-
 f.
 
 utilise sans autorisation des substances ou des préparations dangereuses
@@ -1182,6 +1171,10 @@ autorisées (art. 19, al. 2, let. a, et 24, al. 1);
 h.
 
 enfreint l’obligation de garder le secret (art. 30, al. 4, 43 et 44);
+
+Loi
+
+813.1
 
 i.
 
@@ -1251,24 +1244,23 @@ Conseil fédéral peut réprimer les infractions aux dispositions d’exécution
 arrêts ou une amende de 20 000 francs au plus si l’auteur agit intentionnellement et
 par l’amende s’il agit par négligence.
 4 La tentative et la complicité sont punissables.
-
-17
-
-813.1
-
-Commerce des toxiques
-
 5 Dans les cas de très peu de gravité, l’autorité peut renoncer à engager une poursuite
 
 pénale et à infliger une peine.
 6 La contravention se prescrit par deux ans, la peine pour une contravention, par cinq
 
 ans.
+
+17
+
+813.1
 Art. 51
+
+Produits chimiques
 
 Infractions commises dans les entreprises
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif7
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif8
 s’appliquent aux infractions à la présente loi.
 Art. 52
 
@@ -1295,10 +1287,8 @@ Dispositions transitoires
 
 1 Les données collectées par le centre de documentation selon l’ancien droit (art. 18
 
-de la loi du 21 mars 1969 sur les toxiques8), notamment celles de la liste des
-toxiques (art. 4 de la loi sur les toxiques) peuvent être reprises dans le registre des
-produits (art. 27) et utilisées pour autant qu’elles soient nécessaires à l’exécution de
-la présente loi.
+de la loi du 21 mars 1969 sur les toxiques9), notamment celles de la liste des toxiques (art. 4 de la loi sur les toxiques) peuvent être reprises dans le registre des produits (art. 27) et utilisées pour autant qu’elles soient nécessaires à l’exécution de la
+présente loi.
 2 A compter de l’entrée en vigueur de la présente loi, le fabricant peut continuer à
 
 mettre sur le marché intérieur, pendant une année, des substances et des préparations
@@ -1308,19 +1298,6 @@ deux ans. L’élaboration des fiches techniques de sécurité de ces substances
 
 sont déjà sur le marché à la date de l’entrée en vigueur de la présente loi, le Conseil
 fédéral prévoit une procédure de notification ou d’autorisation simplifiée. Simultanément, il prolonge de manière appropriée les délais fixés à l’al. 2.
-
-7
-8
-
-18
-
-RS 313.0
-RS 813.0
-
-Produits chimiques
-
-813.1
-
 4 Les procédures d’autorisation de mise sur le marché de substances ou de prépara-
 
 tions qui sont pendantes lors de la date de l’entrée en vigueur de la présente loi sont
@@ -1328,6 +1305,20 @@ menées à terme par le service compétent conformément aux dispositions de la 
 5 Le Conseil fédéral détermine dans quelle mesure et pendant combien de temps les
 
 autorisations de faire le commerce des toxiques délivrées d’après l’ancien droit donnent le droit à leur titulaire d’utiliser des substances et des préparations dangereuses.
+8
+9
+
+18
+
+RS 313.0
+[RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
+1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7.
+RO 2004 4763 annexe ch. I]
+
+813.1
+
+Loi
+
 Art. 55
 
 Référendum et entrée en vigueur
@@ -1335,191 +1326,102 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:9
-art. 19, al. 2, let. a et d, 34, al. 1, let. e, 38, 49, al. 3, let. e, annexe ch. II 2 (art. 39, al. 1bis, de la
-loi sur la protection de l’environnement): 1er janvier 2005
-l’entrée en vigueur des autres dispositions sera fixée ultérieurement
+Date de l’entrée en vigueur: 1er août 200510
+Art. 19, al. 2, let. a et d, 34, al. 1, let. e, 38, 49, al. 3, let. e, annexe ch. II 2 (art. 39, al. 1bis, de la
+loi sur la protection de l’environnement): 1er janvier 200511
 
-9
+10
+11
 
-ACF du 10 nov. 2004 (RO 2004 4781)
+O du 18 mai 2005 (RO 2005 2293).
+ACF du 10 nov. 2004 (RO 2004 4781).
 
 19
 
 813.1
 
-Commerce des toxiques
+Produits chimiques
 
 Annexe
 
 Abrogation et modification du droit en vigueur
 I
-La loi du 21 mars 1969 sur les toxiques10 est abrogée.
+La loi du 21 mars 1969 sur les toxiques12 est abrogée.
 II
 Les textes législatifs suivants sont modifiés comme suit:
 
-1. Loi fédérale du 1er octobre 1925 sur les douanes11
+1. Loi fédérale du 1er octobre 1925 sur les douanes13
 Préambule
-vu les art. 28 à 30 et 34ter de la constitution12,
 ...
 Art. 109, al. 1, let. f
-1 Sont autorités de recours:
-
-f.
-
-la commission de recours en matière de produits chimiques pour les décisions des bureaux de douane concernant les substances dangereuses pour
-l’environnement au sens de la loi du 7 octobre 1983 sur la protection de
-l’environnement13 (art. 26 à 29).
+1 ...
 
 2. Loi du 7 octobre 1983 sur la protection de l’environnement14
 Préambule
-vu les art. 24septies et 24novies, al. 1 et 3, de la constitution15,
+...
+Art. 7, al. 5 et 6ter
+...
+Art. 27, al. 2
 ...
 
-10
-11
 12
 13
 14
-15
 
 20
 
-RS 813.0
-RS 631.0
-Ces dispositions correspondent aux art. 101 et 133 de la Constitution du 18 avril 1999
-(RS 101).
-RS 814.01
-RS 814.01
-Ces dispositions correspondent aux art. 74 et 120 de la Constitution du 18 avril 1999
-(RS 101).
-
-Produits chimiques
+[RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
+1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7]
+RS 631.0. L’art. 109, al. 1, let. f est inséré dans ladite loi.
+RS 814.01. Les articles mentionnés ci-dessous sont insérés dans ladite loi.
 
 813.1
 
-Art. 7, al. 5 et 6ter
-5 Par substances, on entend les éléments chimiques et leurs combinaisons, naturels
+Loi
 
-ou générés par un processus de production. Les préparations (compositions, mélanges, solutions) et objets contenant de telles substances leur sont assimilés.
-6ter Par utilisation, on entend toute opération impliquant des substances, des orga-
-
-nismes ou des déchets, notamment leur production, leur importation, leur exportation, leur mise dans le commerce, leur mise en œuvre, leur entreposage, leur
-transport et leur élimination.
-Art. 27, al. 2
-2 Le Conseil fédéral édicte des dispositions sur la nature, le contenu et l’étendue des
-
-informations à fournir au preneur.
 Art. 39, al. 1bis, 2, let. abis, et 3
-1bis ...16
-2 Il peut conclure des accords internationaux relatifs à:
-
-abis. des substances dangereuses pour l’environnement (art. 26 à 29);
-3 Avant d’édicter des prescriptions ou de conclure des accords internationaux, il
-
-consulte les cantons et les milieux intéressés; en ce qui concerne les substances dangereuses pour l’environnement, les dispositions générales sur la procédure de
-consultation sont applicables. Le Département fédéral de l’intérieur peut fixer le
-taux de la taxe d’élimination anticipée (art. 32abis) sans procéder à cette consultation.
+...
 Art. 44, al. 3
-3 Il décide quelles données concernant les substances et les organismes, recueillies
-
-sur la base de la législation sur les substances chimiques, les denrées alimentaires,
-les produits thérapeutiques, l’agriculture, les épidémies et les épizooties, sont communiquées à l’office.
+...
 Art. 47, al. 4, 1re phrase
-4 La communication à une autorité étrangère et à des organisations internationales
-
-d’informations confidentielles recueillies dans le cadre de l’exécution de la présente
-loi n’est autorisée que si elle est prévue par un accord international, par des résolutions d’organisations internationales ou par une loi fédérale. ...
-
-16
-
-Texte inséré dans ladite loi.
-
-21
-
-813.1
-
-Commerce des toxiques
-
+...
 Art. 54, al. 2 et 3
-2 Les règles de procédure visées à l’art. 41, al. 2 et 3, applicables en cas de recours
+...
 
-contre des décisions, sont réservées. Les autorités de recours de première instance
-consultent l’office avant de rendre leur décision.
-3 Les décisions de l’office concernant des substances dangereuses pour l’environ-
-
-nement (art. 26 à 29) peuvent faire l’objet d’un recours auprès de la Commission de
-recours en matière de produits chimiques.
-
-3. Loi du 18 décembre 1970 sur les épidémies17
+3. Loi du 18 décembre 1970 sur les épidémies15
 Préambule
-vu les art. 31bis, al. 2, 64bis et 69 de la constitution18,
 ...
 Art. 31
 Abrogé
 
-4. Loi du 28 avril 1998 sur l’agriculture19
+4. Loi du 29 avril 1998 sur l’agriculture16
 Préambule
-vu les art. 31bis, 31octies, 32 et 64bis de la constitution20,
 ...
 Art. 166, al. 2bis
-2bis Les décisions prises par les autorités fédérales en vertu de l’al. 2, concernant
+...
 
-l’importation, l’exportation et la mise sur le marché de produits phytosanitaires peuvent faire l’objet d’un recours auprès de la commission de recours en matière de
-produits chimiques. Les organes d’évaluation ayant participé à la procédure devant
-l’instance inférieure sont invités à l’échange d’écritures au sens de l’art. 57 de la loi
-fédérale du 20 décembre 1968 sur la procédure administrative21.
-
-17
-18
-19
-20
-21
-
-22
+15
+16
 
 RS 818.101
-Ces dispositions correspondent aux art. 95, 118 et 123 de la Constitution
-du 18 avril 1999 (RS 101).
-RS 910.1
-Ces dispositions correspondent aux art. 45, 46, al. 1, 102 à 104, 123 et 147
-de la Constitution du 18 avril 1999 (RS 101).
-RS 172.021
+RS 910.1. L’art. 166, al. 2bis est inséré dans ladite loi.
+
+21
+
+813.1
 
 Produits chimiques
 
-813.1
-
-5. Loi du 25 mars 1977 sur les explosifs22
+5. Loi du 25 mars 1977 sur les explosifs17
 Préambule
-vu les art. 20, al. 1, 31bis, al. 2, 32, al. 3, 34ter, 40bis, 64bis, 69bis et 85, ch. 7, de la
-constitution23,
 ...
 Art. 1, al. 3
-3 Les dispositions fédérales sur le matériel de guerre et sur la protection contre les
-
-substances et les préparations dangereuses sont réservées, à moins que la présente loi
-ou une ordonnance d’exécution ne contienne des prescriptions spéciales.
+...
 Art. 40, al. 4
-4 Les dispositions pénales de la présente loi priment les art. 49 et 50 de la loi du
+...
 
-15 décembre 2000 sur les produits chimiques24 et les art. 112 et 113 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents25.
+17
 
 22
-23
-24
-25
 
-RS 941.41
-Ces dispositions correspondent aux art. 60, al. 1, 95, al. 1, 107, 110, 123, al. 1, 118 et 173,
-al. 1, let. b, de la Constitution du 18 avril 1999 (RS 101).
-RS 813.1
-RS 832.20
-
-23
-
-813.1
-
-24
-
-Commerce des toxiques
+RS 941.41. Les articles mentionnés ci-dessous sont insérés dans ladite loi.
