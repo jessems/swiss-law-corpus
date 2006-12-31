@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF)"
 short: "LAF"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli assegni familiari nell’agricoltura (LAF)1
 
 836.1
 
-del 20 giugno 1952 (Stato 28 marzo 2006)
+del 20 giugno 1952 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 3 lettera b e 64bis della Costituzione federale2;3
@@ -202,7 +202,7 @@ determinazione del reddito; esso può incaricare le autorità cantonali di accer
 Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
 (RU 1984 350 352; FF 1983 IV 205).
 Nuova denominazione giusta il n. II della LF del 16 mar. 1962 (RU 1962 815).
-Di tale modificazione è tenuto conto in tutto il presente testo.
+Di tale modifica è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
 (RU 1980 276 280; FF 1979 II 693).
 Ora: 30 000 fr. (art. 1 dell’O del 9 nov. 2005 – RS 836.13).
@@ -218,27 +218,13 @@ reddito dei piccoli contadini e obbligarle a notificare siffatto reddito alle ca
 4 Per evitare casi di rigore, fissa un limite di reddito flessibile o gradua gli assegni.
 
 All’uopo, tiene conto dell’evoluzione economica e delle ripercussioni finanziarie.20
-Art. 6
+Art. 621
 
 Delimitazione delle regioni di montagna
 
-1 I limiti normali previsti dal catasto federale della produzione agricola sono deter-
-
-minanti per la delimitazione delle regioni di montagna.
-2 Le aziende separate, cioè quelle situate in parte in regioni di pianura e in parte in
-
-regioni di montagna, devono essere considerate aziende di montagna se la parte economicamente più rilevante dell’azienda si trova in regione montana.
-3 Le
-
-aziende separate sono classificate dall’Ufficio federale delle assicurazioni
-sociali, d’intesa con l’Ufficio federale dell’agricoltura21 e dopo aver sentito i Cantoni interessati.
-
-4 Contro le decisioni concernenti la classificazione delle aziende separate, pronun-
-
-ciate dall’Ufficio federale delle assicurazioni sociali, gli interessati possono ricorrere, entro trenta giorni dalla notificazione, alla Commissione federale di ricorso per
-la determinazione delle regioni di montagna e della zona prealpina collinare, la quale
-decide in via definitiva.22
-Art. 723
+Le disposizioni concernenti il catasto della produzione agricola sono determinanti
+per l’assegnazione delle aziende alla regione di montagna.
+Art. 722
 
 Specie e ammontare degli assegni
 
@@ -247,49 +233,48 @@ Specie e ammontare degli assegni
 di ogni figlio secondo l’articolo 9. Esso ammonta, per i primi due figli, a 80 franchi
 il mese nelle regioni di pianura e a 100 franchi il mese nelle regioni di montagna e,
 per il terzo figlio e ogni figlio seguente, a 90 franchi nelle regioni di pianura e a
-110 franchi nelle regioni di montagna24. Per la graduazione delle prestazioni, è
+110 franchi nelle regioni di montagna23. Per la graduazione delle prestazioni, è
 determinante il numero dei figli per i quali il piccolo contadino ha diritto agli assegni.
 2 Il Consiglio federale adatta periodicamente gli ammontari degli assegni per i figli,
 
 tenendo conto dell’evoluzione economica e di quella degli ammontari previsti nelle
 leggi cantonali sugli assegni familiari.
+Art. 8
+
+Compensazione
+
+Gli assegni familiari ai piccoli contadini possono essere compensati con le quote e i
+contributi dovuti dagli stessi conformemente alla legge federale del 20 dicembre
+194624 su l’assicurazione per la vecchiaia e per i superstiti (detta qui di seguito
+«legge sull’AVS») e all’articolo 18 della presente legge.
 
 20
 21
 22
 23
+
 24
 
 4
 
 Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
 (RU 1984 350 352; FF 1983 IV 205).
-Nuova denominazione giusta l’art. 71 della L del 19 set. 1978 sull’organizzazione
-dell’amministrazione [RU 1979 114].
-Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
-(RU 1984 350 352; FF 1983 IV 205).
+Nuovo testo giusta il n. 114 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
 (RU 1984 350 352; FF 1983 IV 205).
 Ora: l’assegno mensile per i figli è portato, per i primi due figli a 175 franchi nelle regioni
 di pianura e a 195 franchi nelle regioni di montagna; per il terzo figlio e ogni figlio
 seguente, l’assegno è portato a 180 franchi nelle regioni di pianura e a 200 franchi nelle
 regioni di montagna (art. 2 dell’O del 9 nov. 2005 – RS 836.13).
+RS 831.10
 
 Assegni familiari nell'agricoltura – LF
 
-Art. 8
-
 836.1
 
-Compensazione
-
-Gli assegni familiari ai piccoli contadini possono essere compensati con le quote e i
-contributi dovuti dagli stessi conformemente alla legge federale del 20 dicembre
-194625 su l’assicurazione per la vecchiaia e per i superstiti (detta qui di seguito
-«legge sull’AVS») e all’articolo 18 della presente legge.
-
 3. Disposizioni comuni
-Art. 926
+Art. 925
 
 Assegno per i figli
 
@@ -327,31 +312,13 @@ alla persona che provvede preponderantemente a mantenere il figlio.
 
 5 Se dei coniugi viventi in comunione domestica hanno entrambi diritto all’assegno,
 
-quest’ultimo spetta, per metà, a ciascun coniuge. Di regola, i due importi sono versati insieme.27
-6 ...28
+quest’ultimo spetta, per metà, a ciascun coniuge. Di regola, i due importi sono versati insieme.26
+6 ...27
 7 Il diritto all’assegno per i figli nasce il primo giorno del mese nel corso del quale il
 
 figlio è nato. Esso si estingue alla fine del mese in cui cessano di essere adempite le
 condizioni per il godimento dell’assegno.
-
-25
-26
-27
-28
-
-RS 831.10
-Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
-(RU 1980 276 280; FF 1979 II 693).
-Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
-(RU 1984 350 352; FF 1983 IV 205).
-Abrogato dal n. I della LF del 16 dic. 1983 (RU 1984 350; FF 1983 IV 205).
-
-5
-
-836.1
-Art. 1029
-
-Assegni familiari
+Art. 1028
 
 Divieto di cumulare gli assegni; durata del diritto all’assegno
 
@@ -364,21 +331,40 @@ un’attività accessoria temporanea hanno diritto agli assegni anche per la dur
 quest’ultima attività, salvo che ricevano già altri assegni familiari. Se sono assunti
 temporaneamente come lavoratori agricoli, possono scegliere per questo periodo tra
 i due generi di assegni.
+25
+26
+27
+28
+
+Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
+(RU 1980 276 280; FF 1979 II 693).
+Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
+(RU 1984 350 352; FF 1983 IV 205).
+Abrogato dal n. I della LF del 16 dic. 1983 (RU 1984 350; FF 1983 IV 205).
+Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
+(RU 1980 276 280; FF 1979 II 693).
+
+5
+
+836.1
+
+Assegni familiari
+
 3 I piccoli contadini che esercitano l’attività accessoriamente e gli alpigiani hanno
 
 diritto agli assegni familiari soltanto per il periodo di lavoro nel proprio podere agricolo o sull’alpe. Essi non possono pretendere gli assegni per un figlio che già dà
 diritto ad altri assegni familiari.
 4 Il diritto agli assegni familiari sussiste anche durante il congedo di maternità secon-
 
-do l’articolo 329f del Codice delle obbligazioni30.31
-Art. 11 e 1232
+do l’articolo 329f del Codice delle obbligazioni29.30
+Art. 11 e 1231
 
 II. Organizzazione
 Art. 13
 
 Compiti delle casse di compensazione
 
-La fissazione e il versamento degli assegni familiari, nonché la riscossione dei contributi dei datori di lavoro in conformità dell’articolo 18, spettano alle casse cantonali di compensazione istituite in virtù dell’articolo 61 della legge sull’AVS33 (dette
+La fissazione e il versamento degli assegni familiari, nonché la riscossione dei contributi dei datori di lavoro in conformità dell’articolo 18, spettano alle casse cantonali di compensazione istituite in virtù dell’articolo 61 della legge sull’AVS32 (dette
 qui di seguito «casse di compensazione»).
 Art. 14
 
@@ -387,11 +373,15 @@ Richiesta e versamento degli assegni familiari
 1 Chi pretende gli assegni familiari deve farne richiesta alla cassa di compensazione
 
 competente.
-2 In deroga all’articolo 19 capoverso 1 LPGA34, gli assegni familiari devono essere
+2 In deroga all’articolo 19 capoverso 1 LPGA33, gli assegni familiari devono essere
 
 versati trimestralmente ai piccoli contadini occupati principalmente nell’agricoltura
 e alla fine dell’anno ai piccoli contadini occupati accessoriamente nell’agricoltura e
-agli alpigiani.35
+agli alpigiani.34
+3 Se gli assegni familiari non sono usati a favore delle persone cui sono destinati,
+queste o i loro rappresentanti legali possono, in deroga all’articolo 20 capoverso 1
+LPGA, chiederne il versamento diretto anche se non dipendono dall’assistenza pubblica.35
+
 29
 30
 31
@@ -402,8 +392,6 @@ agli alpigiani.35
 
 6
 
-Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
-(RU 1980 276 280; FF 1979 II 693).
 RS 220
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005
 (RU 2005 1429 1437; FF 2202 6713, 2003 1014 2529).
@@ -413,16 +401,14 @@ RS 831.10
 RS 830.1
 Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 Assegni familiari nell'agricoltura – LF
 
-836.1
-
-3 Se gli assegni familiari non sono usati a favore delle persone cui sono destinati,
-queste o i loro rappresentanti legali possono, in deroga all’articolo 20 capoverso 1
-LPGA, chiederne il versamento diretto anche se non dipendono dall’assistenza pubblica.36
-
 Art. 15
+
+836.1
 
 Regolamento dei conti e dei pagamenti
 
@@ -433,15 +419,15 @@ con l’Ufficio centrale di compensazione dell’assicurazione per la vecchiaia 
 superstiti.
 2 Per il regolamento dei conti e dei pagamenti sono applicabili per analogia le dispo-
 
-sizioni della legge sull’AVS37.
+sizioni della legge sull’AVS36.
 Art. 16
 
 Revisione delle casse e controllo dei datori di lavoro
 
 La revisione delle casse e gli eventuali controlli dei datori di lavoro in conformità
-dell’articolo 68 della legge sull’AVS38 devono estendersi anche all’esecuzione della
+dell’articolo 68 della legge sull’AVS37 devono estendersi anche all’esecuzione della
 presente legge.
-Art. 1739
+Art. 1738
 
 III. Finanziamento
 Art. 18
@@ -451,7 +437,7 @@ Assegni familiari ai lavoratori agricoli
 1 I datori di lavoro nell’agricoltura devono pagare un contributo pari al 2 per cento
 
 dei salari in contanti e in natura versati al loro personale agricolo sempre che per
-detti salari siano dovuti contributi in conformità della legge sull’AVS40.41
+detti salari siano dovuti contributi in conformità della legge sull’AVS39.40
 2I
 
 contributi alle spese di amministrazione previsti nell’articolo 69 della legge
@@ -460,7 +446,14 @@ in conformità del capoverso 1.
 
 3 Per la riscossione dei contributi arretrati sono applicabili le disposizioni della legge
 
-sull’AVS, comprese le rispettive deroghe alla LPGA42.43
+sull’AVS, comprese le rispettive deroghe alla LPGA41.42
+4 La parte delle spese, incluse le spese di amministrazione, sostenute dalle casse di
+
+compensazione per il versamento degli assegni familiari, per quanto non sia coperta
+dai contributi dei datori di lavoro, è assunta per due terzi dalla Confederazione e per
+un terzo dai Cantoni. I Cantoni possono far partecipare i Comuni al pagamento del
+loro contributo.43
+
 36
 37
 38
@@ -470,8 +463,6 @@ sull’AVS, comprese le rispettive deroghe alla LPGA42.43
 42
 43
 
-Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 831.10
 RS 831.10
 Abrogato dal n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
@@ -482,20 +473,14 @@ Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 198
 RS 830.1
 Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Nuovo testo giusta il n. I della LF del 20 dic. 1957 (RU 1958 195).
 
 7
 
 836.1
+Art. 1944
 
 Assegni familiari
-
-4 La parte delle spese, incluse le spese di amministrazione, sostenute dalle casse di
-
-compensazione per il versamento degli assegni familiari, per quanto non sia coperta
-dai contributi dei datori di lavoro, è assunta per due terzi dalla Confederazione e per
-un terzo dai Cantoni. I Cantoni possono far partecipare i Comuni al pagamento del
-loro contributo.44
-Art. 1945
 
 Assegni familiari ai piccoli contadini
 
@@ -511,12 +496,12 @@ agricoli e ai piccoli contadini
 1 Una riserva per l’ordinamento degli assegni familiari ai lavoratori agricoli e ai pic-
 
 coli contadini è costituita mediante prelevamento di un terzo del Fondo previsto
-dall’articolo 1 capoverso 1 lettera c del decreto federale del 24 marzo 194746 che
+dall’articolo 1 capoverso 1 lettera c del decreto federale del 24 marzo 194745 che
 istituisce speciali fondi prelevati dalle entrate dei fondi centrali di compensazione.
 2 La riserva è alimentata mediante un versamento annuo stabilito dal Consiglio fede-
 
 rale ma assommante almeno al 4 per cento dell’ammontare della medesima all’inizio
-dell’anno.47
+dell’anno.46
 3 Il versamento annuo deve essere usato per ridurre i contributi cantonali, in confor-
 
 mità dell’articolo 21.
@@ -530,37 +515,40 @@ familiari pagati nel Cantone; essi saranno ridotti in ragione della capacità fi
 del Cantone e del numero delle aziende agricole situate nel Cantone stesso.
 2 Il Consiglio federale emana le prescrizioni particolari, dopo aver sentito i Cantoni.
 
+IV. Contenzioso e disposizioni penali
+Art. 2247
+
+Particolarità concernenti il contenzioso
+
+1 In deroga all’articolo 58 capoverso 1 LPGA48, i ricorsi sono giudicati dal tribunale
+
+delle assicurazioni del luogo della cassa di compensazione.
+2 In deroga all’articolo 58 capoverso 2 LPGA , i ricorsi di persone all’estero sono
+giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere
+che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui
+
 44
 45
 46
 47
+48
 
 8
 
 Nuovo testo giusta il n. I della LF del 20 dic. 1957 (RU 1958 195).
-Nuovo testo giusta il n. I della LF del 20 dic. 1957 (RU 1958 195).
 RS 834.2
 Nuovo testo giusta il n. I della LF del 10 ott. 1969, in vigore dal 1° gen. 1970
 (RU 1970 73 74; FF 1969 I 769).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+RS 830.1
 
 Assegni familiari nell'agricoltura – LF
 
 836.1
 
-IV. Contenzioso e disposizioni penali
-Art. 2248
-
-Particolarità concernenti il contenzioso
-
-1 In deroga all’articolo 58 capoverso 1 LPGA49, i ricorsi sono giudicati dal tribunale
-
-delle assicurazioni del luogo della cassa di compensazione.
-2 In deroga all’articolo 58 capoverso 2 LPGA, i ricorsi di persone all’estero sono
-
-giudicati dalla Commissione federale di ricorso in materia di assicurazione per la
-vecchiaia, i superstiti e l’invalidità per le persone residenti all’estero. Il Consiglio
-federale può prevedere una diversa competenza. Gli articoli 85bis capoverso 3 e 86
-legge sull’AVS50 sono applicabili per analogia.
+ha domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85bis capoversi 2 e
+3 LAVS49 è applicabile per analogia.50
 Art. 23
 
 Disposizioni penali
@@ -575,7 +563,6 @@ Art. 23a53
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 a.
 
-48
 49
 50
 51
@@ -587,23 +574,25 @@ a.
 
 55
 56
+57
 
 l’Accordo del 21 giugno 199955 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200456
 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7257 nella loro
+versione aggiornata;
 
-Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-RS 830.1
 RS 831.10
+Nuovo testo giusta il n. 114 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 831.10
 Introdotto dal n. I 11 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte, e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-Nuovo testo giusta l'art. 2 n. 14 del DF del 17 dic. 2004 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 n. 14 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
 dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
 familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
@@ -611,6 +600,11 @@ sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accor
 riveduto.
 RS 0.142.112.681
 RU 2006 995
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
+di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
+circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 
 9
 
@@ -618,8 +612,6 @@ RU 2006 995
 
 Assegni familiari
 
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7257 nella loro
-versione aggiornata;
 b.58 la Convenzione del 4 gennaio 196059 istitutiva dell’Associazione europea di
 libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
 la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
@@ -661,7 +653,10 @@ sull’AVS64.
 
 personali; l’articolo 50a della legge sull’AVS è applicabile alla comunicazione di
 dati, incluse le deroghe alla LPGA.
-57
+3 La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 della legge
+
+sull’AVS è retta dall’articolo 78 LPGA e dagli articoli 52, 70 e 71a della legge
+sull’AVS.
 
 58
 59
@@ -673,10 +668,6 @@ dati, incluse le deroghe alla LPGA.
 
 10
 
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
-di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
-sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
 RS 0.632.31
 Originaria sezione V.
@@ -689,13 +680,9 @@ RS 831.10
 
 Assegni familiari nell'agricoltura – LF
 
-836.1
-
-3 La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 della legge
-
-sull’AVS è retta dall’articolo 78 LPGA e dagli articoli 52, 70 e 71a della legge
-sull’AVS.
 Art. 26
+
+836.1
 
 Entrata in vigore ed esecuzione
 
