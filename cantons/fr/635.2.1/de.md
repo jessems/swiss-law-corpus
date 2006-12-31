@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz betreffend die Einregistrierungsgebühren"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29011/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "pdf"
 ---
@@ -126,7 +126,7 @@ Gemeinschaft zur gesamten Hand oder einer Änderung der Anteile der
 Personen, die diese Gemeinschaft bilden, namentlich bei einer Teilung.
 6 Ausgenommen sind Handänderungen in gerader Linie von Todes wegen
 oder infolge einer erbrechtlichen Übereinkunft sowie Handänderungen
-zwischen Ehegatten.
+zwischen Ehegatten oder eingetragenen Partnern.
 Art. 5
 Die festen und verhältnismässigen Gebühren werden gemäss den Ansätzen
 des Tarifs im Anhang dieses Gesetzes erhoben.
@@ -212,7 +212,8 @@ a) Für Forderungen, Grundpfanderrichtungen, sämtliche Urkunden oder
 Verträge über Anerkennung von Geldsummen oder anderen Werten,
 Abtretung oder Übertragung von solchen, nach dem in der betreffenden
 Urkunde genannten Kapital.
-b) 1 Für Käufe und andere entgeltliche Übertragungen von beweglichen
+1
+b) Für Käufe und andere entgeltliche Übertragungen von beweglichen
 Sachen oder Grundstücken, nach dem angegebenen Preis und dem
 Kapitalwert der Lasten, welche zum Preis hinzugerechnet werden
 können, oder nach Schätzung durch Sachverständige in den in diesem
@@ -283,6 +284,9 @@ Hinzurechnung des Wertes der Nutzniessung.
 635.2.1
 
 Einregistrierungsgebühren – G
+
+f)
+
 1
 
 Für Tauschverträge, nach Massgabe des Steuerwertes. Haben die
@@ -299,8 +303,6 @@ festgesetzten Kapitalwertes:
 Barwert einer jährlichen, sofort beginnenden, lebenslänglichen Rente von
 100 Franken monatlich (in zwölf monatlichen Raten von je 8,333 Franken
 vorschüssig zahlbar). (*)
-f)
-
 Alter
 
 männlich
@@ -794,9 +796,7 @@ Erhalt der Genehmigung eingereicht werden.
 2
 Sofern
 nicht
-eine ausdrückliche Abweichung
-von
-der
+eine ausdrückliche Abweichung von der
 Einregistrierungsdirektion bewilligt wurde, hat die Einregistrierung innert
 45 Tagen von der Vorlegung der Urkunden an zu erfolgen.
 Art. 19
@@ -921,8 +921,10 @@ Urkunden oder Verträge von den Parteien zu bezahlen, zu deren Gunsten
 die Urkunde oder der Vertrag besteht.
 Art. 28
 1 Die Gebühren für Handänderungen von Todes wegen sind von den Erben
+
 oder Beschenkten zu bezahlen.
 2 Miterben haften solidarisch.
+
 Art. 29
 1 Ändern Vermögenswerte, die mit einer Nutzniessung beschwert sind, die
 Hand, so hat der Erbe die Gebühr zu entrichten; dagegen hat der
@@ -1151,6 +1153,7 @@ Androhung einer Busse von 50 Franken.
 wollen, haben sich mit einer Bewilligung der Finanzdirektion zu versehen.
 Art. 54
 1 Die Einregistrierungsbeamten dürfen unter keinem Vorwand, selbst nicht
+
 im Falle einer durch Sachverständige vorzunehmenden Schätzung, die
 Einregistrierung von Urkunden und Handänderungen, für welche die
 Gebühr bereits entrichtet wurde, aufschieben. Sie sind jedoch nicht
@@ -1290,6 +1293,7 @@ Für Zuwiderhandlungen ist die im vorhergehenden Artikel festgesetzte
 Strafe vorzusehen.
 Art. 66
 1 Die Einregistrierungsämter überweisen die Einnahmen des Monats, samt
+
 einer Zusammenstellung der bezogenen Gebühren, bis spätestens am 5. des
 darauffolgenden Monats dem Staatseinnehmer.
 2
@@ -1420,30 +1424,44 @@ Bodenverbesserungen, die durch das Meliorationsamt oder durch das
 kantonale Forstamt visiert wurden, sowie Eigentumsübertragungen im
 Zusammenhang mit katastertechnisch bedingten Grenzbereinigungen
 von geringer Bedeutung;
-f) der Grundstückserwerb, der einer vollständigen oder teilweisen
-Teilung unter Verwandten gleichkommt oder als Folge solcher
-Operationen erfolgt, sofern Grundstücke aus gerader Linie übertragen
-werden;
+f) der Grundstückerwerb, der einer vollständigen oder teilweisen Teilung
+unter Verwandten gleichkommt oder als Folge solcher Operationen
+erfolgt, sofern Grundstücke aus gerader Linie übertragen werden;
 ein solcher Erwerb ist auch von der Steuerpflicht befreit, wenn er
+zwischen diesen Verwandten und dem überlebenden Ehegatten oder
 27
 
 Einregistrierungsgebühren – G
 
+g)
+h)
+
+i)
+
+j)
+
+k)
+l)
+
 635.2.1
 
-zwischen diesen Verwandten und dem überlebenden Ehegatten erfolgt;
+eingetragenen Partner erfolgt;
 er ist auch befreit, wenn Grundstücke, die aufgrund eines
 Scheidungsurteils erworben wurden, zwischen diesen Verwandten und
-dem geschiedenen Ehegatten übertragen werden;
-g) der Erwerb infolge einer Teilung unter Gemeindern (Art. 336 ZGB)
+dem geschiedenen Ehegatten übertragen werden oder wenn
+Grundstücke, die aufgrund der güterrechtlichen Auseinandersetzung
+bei der Auflösung der eingetragenen Partnerschaft erworben wurden,
+zwischen diesen Verwandten und dem eingetragenen Partner nach
+Auflösung der Partnerschaft übertragen werden;
+der Erwerb infolge einer Teilung unter Gemeindern (Art. 336 ZGB)
 oder unter Miterben (Art. 602 ZGB);
-h) 1 die Schenkungen unter Lebenden oder von Todes wegen zugunsten
+1 die Schenkungen unter Lebenden oder von Todes wegen zugunsten
 bedürftiger Personen, sofern sie den Betrag von 1000 Franken nicht
 übersteigen, und diejenigen zugunsten von Patenkindern, Angestellten
 und Dienstboten des Schenkers, sofern sie 100 Franken nicht
 übersteigen;
 2...
-i) 1...
+1...
 2 Der Übergang des Eigentums oder der Nutzniessung an beweglichen
 Sachen oder Grundstücken durch Schenkung unter Lebenden oder von
 Todes wegen zugunsten von Gemeinden, kirchlichen Körperschaften
@@ -1456,16 +1474,15 @@ Begünstigten ihren Sitz im Kanton oder in einem anderen Kanton, der
 Gegenrecht zusichert, haben.
 3 Ist die Schenkung zu einem anderen als dem ursprünglich bestimmten
 Zweck verwendet worden, so werden die Gebühren erhoben;
-j) die von der Eidgenossenschaft und ihren Anstalten abgeschlossenen
+die von der Eidgenossenschaft und ihren Anstalten abgeschlossenen
 Kaufverträge, wenn es in der Spezialgesetzgebung vorgesehen ist,
 sowie die Eigentumsübertragungen an den Staat Freiburg;
-k) ...
-l) die rechtlichen Übertragungen von Grundstücken von einer
+...
+die rechtlichen Übertragungen von Grundstücken von einer
 Immobiliengesellschaft an einen Inhaber von Beteiligungsrechten, dem
 die Eigenschaft einer natürlichen Person zukommt, im Verhältnis
 seiner Rechte und im Falle der vollständigen Auflösung der
 Gesellschaft;
-m) ...
 
 28
 
@@ -1473,6 +1490,7 @@ Einregistrierungsgebühren – G
 
 635.2.1
 
+m) ...
 XII. ABSCHNITT
 Organisation der Einregistrierungsämter
 Art. 77
@@ -1506,7 +1524,6 @@ welchen Gebühren erst nach ihrer Eintragung ins Grundbuch zu erheben
 sind, ferner noch nicht vollstreckbare Urteile, ebenso die ausserhalb des
 Kantons ausgefertigten Urkunden, die nach Inkrafttreten des Gesetzes
 vorgelegt werden, sind den neuen Bestimmungen unterstellt.
-
 29
 
 Einregistrierungsgebühren – G
