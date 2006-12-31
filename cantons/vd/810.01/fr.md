@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.01"
 title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/111449/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20738"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ LOI
 sur la planification et le financement des établissements
 sanitaires d'intérêt public et des réseaux de soins
 (LPFES)
-du 5 décembre 1978 (état: 01.07.2006)
+du 5 décembre 1978 (état: 01.01.2007)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -216,7 +216,7 @@ une ou plusieurs association(s) de consommateurs ou de patients désignée(s) pa
 Le Conseil d'Etat peut compléter la liste ci-dessus.
 Art. 6
 
-Répartition des compétences: 6
+Répartition des compétences: 6, 12
 a) Etat
 
 1
@@ -227,7 +227,7 @@ Pour atteindre le but défini à l'article premier, l'Etat exerce les compétenc
 
 3.
 
-il finance les investissements des établissements sanitaires d'intérêt public;
+il finance les investissements des établissements sanitaires d'intérêt public dans les limites fixées aux articles 26 et suivants;
 il finance la part des dépenses d'exploitation en division commune des
 hôpitaux d'intérêt public qui lui incombe en vertu de la LAMal A. Conformément à cette même loi, il prend en charge les dépenses de formation et
 de recherche;
@@ -285,7 +285,7 @@ Chapitre II
 Art. 7
 
 Autorités et commissions: compétences
-Le Grand Conseil 5, 6, 7, 9
+Le Grand Conseil 5, 6, 7, 9, 12
 
 1
 
@@ -298,14 +298,14 @@ en accordant, par voie de décret, les crédits d'ouvrage aux établissements
 sanitaires constituant une institution de droit public et aux établissements
 sanitaires cantonaux;
 en décidant, par voie de décret, d'octroyer la garantie de l'Etat et les
-moyens financiers nécessaires à la construction et à l'équipement des établissements sanitaires privés reconnus d'intérêt public, dans les limites
+moyens nécessaires au financement des investissements des établissements sanitaires privés reconnus d'intérêt public, dans les limites que les
 
 810.01
 
 L. établissements sanitaires d'intérêt public
 
-que les articles 25, 28, 29 et 29a de la loi sur les finances A prévoient pour
-les crédits d'étude, les crédits d'ouvrage et les crédits complémentaires;
+articles 31, 34 et 35 de la loi sur les finances A prévoient pour les crédits
+d'investissement, les crédits d'étude et les crédits additionnels;
 2bis. en accordant, par voie de décret, les moyens nécessaires à la prise en
 charge des investissements périodiques et des investissements informatiques des hôpitaux privés reconnus d'intérêt public, conformément à l'article 26e;
 3.
@@ -340,7 +340,7 @@ sont présentés au Grand Conseil à l'appui des demandes de subventions.
 Art. 8
 1
 
-Le Conseil d'Etat 5, 6
+Le Conseil d'Etat 5, 6, 12
 
 Le Conseil d'Etat, sur préavis du département:
 1.
@@ -352,8 +352,8 @@ des partenaires, de la Faculté de médecine et des communes intéressées;
 
 élabore et tient à jour le programme des investissements sanitaires;
 
-2bis. décide de l'octroi des moyens financiers nécessaires à la construction et à
-l'équipement des établissements sanitaires privés reconnus d'intérêt public dans les autres cas que ceux prévus à l'article 7, chiffre 2. Il peut déléguer cette compétence en fonction de limites financières ou de la nature
+2bis. décide de l'octroi des moyens nécessaires au financement des investissements des établissements sanitaires privés reconnus d'intérêt public dans
+les autres cas que ceux prévus à l'article 7, alinéa 1, chiffre 2. Il peut déléguer cette compétence en fonction de limites financières ou de la nature
 des investissements;
 3.
 
@@ -655,20 +655,28 @@ DISPOSITIONS GÉNÉRALES
 
 Art. 25
 
-Principes 6
+Principes 6, 12
 
 1
 
 L'Etat prend en charge les investissements des établissements sanitaires d'intérêt
-public et participe au financement des dépenses d'exploitation des hôpitaux d'intérêt public conformément aux dispositions de la LAMal A. Il participe au financement des réseaux de soins en fonction des mêmes principes. Sa participation
-s'étend au financement des prestations dont un établissement sanitaire d'intérêt public ou un réseau de soins délègue la fourniture, avec l'accord du département, à un
-établissement sanitaire privé qui ne bénéficie pas de la reconnaissance d'intérêt public; cette participation s'inscrit dans le cadre de l'exécution du contrat de prestations passé avec l'Etat.
+public et participe au financement des dépenses d'exploitation des hôpitaux d'intérêt public conformément aux dispositions de la LAMal A et aux articles ci-après.
+
 2
+
+Il participe au financement des réseaux de soins en fonction des mêmes principes.
+
+3
+
+Sa participation s'étend au financement des prestations dont un établissement sanitaire d'intérêt public ou un réseau de soins délègue la fourniture, avec l'accord du
+département, à un établissement sanitaire privé qui ne bénéfice pas de la reconnaissance d'intérêt public; cette participation s'inscrit dans le cadre de l'exécution du
+contrat de prestations passé avec l'Etat.
+4
 
 L'Etat subordonne sa participation financière à l'application des dispositions de la
 présente loi et des règlements relevant de la planification cantonale et du financement.
 
-3
+5
 
 Il peut tenir compte de la situation particulière des établissements sanitaires d'intérêt public, notamment de l'état du bâtiment et des conditions d'exploitation.
 
@@ -741,32 +749,16 @@ Il est créé un Fonds d'innovation et d'appui à la constitution des réseaux d
 Ce Fonds a pour but de soutenir:
 
 810.01
+-
 
 L. établissements sanitaires d'intérêt public
 
--
-
 la constitution de réseaux de soins;
-
--
-
 la rationalisation des équipements au niveau d'une région;
-
--
-
 le développement de nouvelles formes de prise en charge mieux adaptées
 aux besoins de la population et plus économiques;
-
--
-
 l'expérimentation de nouveaux mécanismes de financement;
-
--
-
 la préparation et la diffusion de l'information à la population;
-
--
-
 l'information et la formation des professionnels de la santé et des responsables d'établissements sanitaires.
 
 Art. 25d
@@ -778,8 +770,8 @@ Alimentation du Fonds 6
 Le Fonds est alimenté par les ressources accordées par le Grand Conseil au titre
 de l'article 7 chiffre 5.
 2
-
 Les montants nécessaires à cet effet sont en principe compensés par une diminution des montants des subventions destinées aux établissements sanitaires reconnus d'intérêt public.
+
 Art. 25e
 
 Modalités particulières 6
@@ -792,13 +784,15 @@ SECTION II
 Art. 26
 
 DÉPENSES D'INVESTISSEMENT
-Principes 4, 5, 6, 7
+Principes 4, 5, 6, 7, 12
 
 1
+
 L'Etat décide d'octroyer sa garantie et supporte, sous forme de subventions, les
 investissements nécessaires à la rénovation, à la construction et à l'équipement des
-établissements sanitaires privés reconnus d'intérêt public.
+établissements sanitaires privés reconnus d'intérêt public, à l'exception des dépenses d'équipement des EMS d'intérêt public intégrées dans les charges d'exploitation conformément à l'article 26f.
 2
+
 Les règlements mentionnés à l'article 25a et, le cas échéant, le contrat de prestations précisent les critères pour la prise en charge d'un investissement, ainsi que les
 modalités de calcul et de versement des subventions, notamment les modalités relatives à l'indexation. Ces subventions sont versées sous forme de subventions du
 service de la dette, de versements directs ou de forfaits, en fonction du mode d'exploitation des établissements.
@@ -850,7 +844,24 @@ le cadre de leur mission.
 
 Le Conseil d'Etat peut prévoir des exceptions au régime qui précède pour les investissements périodiques et des investissements informatiques des hôpitaux privés reconnus d'intérêt public au bénéfice d'une convention avec les Hospices
 cantonaux.
+Art. 26f
+
+Charges d'entretien et mobilières des EMS 12
+
+1
+
+Au sens de la présente loi, les charges d'entretien et mobilières des EMS d'intérêt
+public ne sont pas considérées comme des charges d'investissements. Elles sont intégrées dans les charges d'exploitation et financées conformément aux conventions
+tarifaires applicables aux prestations socio-hôtelières ou, à défaut, aux tarifs arrêtés par le Conseil d'Etat.
+
+2
+Le Conseil d'Etat définit les modalités d'intégration des charges d'entretien et mobilières dans les conventions ou les tarifs, ainsi que les modalités d'utilisation et
+d'affectation des revenus y relatifs.
+
+810.01
 Art. 27
+
+L. établissements sanitaires d'intérêt public
 
 Dépenses d'exploitation 4
 
@@ -874,16 +885,14 @@ La participation de l'Etat à une convention avec des établissements sanitaires
 les caisses-maladie doivent participer financièrement aux dépenses d'exploitation conjointement avec l'Etat; la participation respective des deux
 partenaires est réglée entre eux;
 
-810.01
 2.
-
-Art. 29
-
-L. établissements sanitaires d'intérêt public
 
 le budget résultant de la convention est fixé, d'une part, sur la base des
 possibilités financières de l'Etat, des caisses-maladie, de la participation
 financière éventuelle des patients et, d'autre part, sur l'évaluation des besoins des établissements sanitaires d'intérêt public.
+
+Art. 29
+
 Règles budgétaires
 
 1
@@ -908,12 +917,15 @@ de planification toutes les pièces nécessaires à la compréhension de la gest
 doit être organisée selon un plan comptable approuvé par le département.
 Art. 30
 
+1
+
 Responsabilité 6
 
-1
 Les hôpitaux d'intérêt public sont responsables de leur gestion et doivent s'en tenir
 aux ressources attribuées pour l'hospitalisation en division commune et les tâches
 particulières. Un bénéfice d'exploitation est acquis à l'établissement; un déficit engage sa seule responsabilité.
+
+Établissements sanitaires en général
 2
 
 L'alinéa 1er s'applique par analogie aux réseaux de soins.
@@ -922,31 +934,25 @@ L'alinéa 1er s'applique par analogie aux réseaux de soins.
 
 L'article 25b et la loi sur les Hospices cantonaux A sont réservés.
 
-Art. 31
+810.01
 
 Dons, legs, autres recettes 6
 
+Art. 31
 1
 
 Les dons, legs et autres recettes (ventes, collectes, tombolas, loteries, etc.) sont
 acquis aux établissements sanitaires privés reconnus d'intérêt public. La direction
 de l'établissement en dispose librement.
-
 2
-
 L'utilisation des bénéfices et des recettes mentionnés ci-dessus ne doit cependant
 pas modifier les missions de l'établissement ni provoquer une augmentation des
 coûts d'exploitation et d'investissement.
-
 3
 
 Les alinéas 1er et 2 s'appliquent par analogie aux réseaux de soins.
 
-Établissements sanitaires en général
-
 Art. 32 6
-
-810.01
 
 ...
 
@@ -954,7 +960,7 @@ Chapitre V
 
 Dispositions finales
 
-Art. 33 6
+6
 
 ...
 
@@ -966,7 +972,10 @@ Art. 35
 
 Rétribution 1, 6
 
+Art. 33
+
 1
+
 La rétribution des membres de la Commission de politique sanitaire, en dérogation aux dispositions de l'article 57 de la loi sur l'organisation du Conseil d'Etat A,
 est à la charge des organismes ou institutions qu'ils représentent.
 
@@ -978,6 +987,7 @@ Dispositions transitoires et finales
 Contribution des communes 8
 
 1
+
 Les contributions des communes dues en vertu des articles 26a et 26b de la présente loi ne sont pas remises en cause par l'abrogation de ces dispositions. En particulier, les droits de superficie octroyés à titre gratuit demeurent et les
 contributions financières non encore payées doivent l'être en totalité.
 2
