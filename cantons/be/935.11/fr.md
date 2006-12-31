@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "fr"
-version: "2000-12-01"
-source: "https://www.lexfind.ch/tolv/99831/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -589,6 +589,10 @@ d'augmenter la vente de boissons alcooliques par des jeux ou des concours.
 3 La vente et la consommation de boissons alcooliques sont interdites dans les établissements d'hôtellerie
 
 et de restauration sans alcool.
+Art. 29a [Introduit le 12. 6. 2006]
+Interdiction de faire de la publicité
+L’interdiction de faire de la publicité est réglée par la loi du 4 novembre 1992 sur le commerce et
+l'industrie (LCI) [RSB 930.1].
 Art. 30
 Action en justice
 Si les boissons alcooliques sont consommées sur incitation ou vendues à des personnes en état
@@ -606,6 +610,7 @@ demandes avec son préavis à l'autorité qui délivre les autorisations. [Teneu
 
 Art. 32
 Transmission [Teneur du 10. 4. 2000]
+
 1 L'autorité qui délivre les autorisations transmet l'autorisation d'exploiter à la personne responsable si
 
 celle-ci satisfait aux exigences prévues à l'article 19 et si les prescriptions de la police du feu, de la police
@@ -797,7 +802,6 @@ le ou la propriétaire de l'immeuble.
 3 La redevance est réduite de quatre cinquièmes sur requête si l'établissement reste fermé pendant plus
 
 de six mois.
-
 Art. 45
 Recouvrement
 1 La redevance est perçue a posteriori si les activités soumises à la présente loi sont exercées sans les
@@ -870,11 +874,10 @@ f
 n'a pas en tant que client ou cliente quitté un établissement d'hôtellerie et de restauration à
 l'heure de fermeture.
 
-2 Dans les cas graves, il est en outre possible de prononcer une peine d'arrêts.
+2 Dans les cas graves, l’amende peut aller jusqu’à 50 000 francs. [Teneur du 14. 12. 2004]
 3 Dans les cas de très peu de gravité, l'auteur peut être exempté de toute peine.
 
 Art. 50
-
 Infraction dans la gestion d'une société
 1 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou
 
@@ -946,6 +949,7 @@ Adaptation au nouveau droit
 1 Le Conseil-exécutif fixe des délais transitoires pour adapter les catégories d'établissements ainsi que les
 
 redevances de patente et de permis.
+
 2 Les catégories d'établissements qui disparaissent avec le nouveau droit doivent en général être
 
 adaptées à ce dernier.
@@ -982,3 +986,7 @@ Modifications
 ROB 97–94; en vigueur dès le 1. 1. 1998
 10.4.2000 L
 ROB 00–74; en vigueur dès le 1. 12. 2000
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+12.6.2006 L
+ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
