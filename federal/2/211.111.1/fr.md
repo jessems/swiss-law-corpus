@@ -4,8 +4,8 @@ sr: "211.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/425"
 title: "Loi fédérale du 17 décembre 2004 sur les conditions et la procédure régissant la stérilisation de personnes (Loi sur la stérilisation)"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/425/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-425-20050701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/425/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-425-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la stérilisation de personnes
 211.111.1
 
 (Loi sur la stérilisation)
-du 17 décembre 2004 (Etat le 28 juin 2005)
+du 17 décembre 2004 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 122 de la Constitution1,
@@ -187,8 +187,7 @@ Contrôle judiciaire de la décision de l’autorité tutélaire
 de surveillance
 
 La personne concernée, l’un de ses proches ou son tuteur peuvent attaquer la décision de l’autorité tutélaire de surveillance devant le tribunal cantonal compétent,
-dans un délai de 30 jours à compter de sa notification. La décision peut faire l’objet
-d’un recours selon les art. 43 ss de l’organisation judiciaire du 16 décembre 19434.
+dans un délai de 30 jours à compter de sa notification. ...4
 Art. 10
 
 Obligation d’annoncer
@@ -204,7 +203,8 @@ matière de santé ou au service désigné par celui-ci.
 
 4
 
-RS 173.110
+Phrase abrogée par le ch. 16 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 3
 

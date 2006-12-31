@@ -4,8 +4,8 @@ sr: "211.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/425"
 title: "Legge federale del 17 dicembre 2004 sulle condizioni e le procedure per praticare le sterilizzazioni (Legge federale sulle sterilizzazioni)"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/425/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-425-20050701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/425/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-425-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ le sterilizzazioni
 211.111.1
 
 (Legge federale sulle sterilizzazioni)
-del 17 dicembre 2004 (Stato 28 giugno 2005)
+del 17 dicembre 2004 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 122 della Costituzione federale1;
@@ -49,8 +49,8 @@ Art. 3
 
 Sterilizzazione di persone al di sotto dei 18 anni
 
-La sterilizzazione di persone che non hanno ancora compiuto i 18 anni è vietata.
-È fatto salvo l’articolo 7.
+La sterilizzazione di persone che non hanno ancora compiuto i 18 anni è vietata. È
+fatto salvo l’articolo 7.
 
 RU 2005 2499
 1
@@ -162,11 +162,10 @@ Art. 8
 Consenso dell’autorità di vigilanza alla sterilizzazione
 di persone permanentemente incapaci di discernimento
 
-Su richiesta dell’interessato, di una persona che gli è vicina, del tutore o dell’autorità tutoria, l’autorità di vigilanza esamina se le condizioni per una sterilizzazione
-sono adempiute.
+1 Su richiesta dell’interessato, di una persona che gli è vicina, del tutore o dell’autorità
 
-1
-
+tutoria, l’autorità di vigilanza esamina se le condizioni per una sterilizzazione sono
+adempiute.
 2 Prima di decidere, l’autorità di vigilanza prende le seguenti misure:
 
 a.
@@ -190,9 +189,7 @@ Valutazione giudiziaria della decisione dell’autorità di vigilanza
 
 L’interessato, una persona a lui vicina o il tutore possono impugnare dinanzi al
 tribunale cantonale competente la decisione dell’autorità di vigilanza, entro 30 giorni
-dalla sua notificazione. La decisione sottostà alla giurisdizione civile ai sensi degli
-articoli 43 segg. della legge federale del 16 dicembre 1943 4 sull’organizzazione
-giudiziaria.
+dalla sua notificazione. ...4
 Art. 10
 
 Rapporto
@@ -210,7 +207,8 @@ delle persone.
 
 4
 
-RS 173.110
+Per. abrogato dal n. 16 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 
 3
 
@@ -227,6 +225,6 @@ Data dell’entrata in vigore: 1° luglio 20055
 
 4
 
-D presidenziale del 9 giu. 2005 (RU 2005 2502).
+Dec. presidenziale del 9 giu. 2005 (RU 2005 2502).
 
 Diritto delle persone
