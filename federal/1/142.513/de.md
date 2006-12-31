@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Verordnung vom 12. April 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)"
 lang: "de"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20060529-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 142.513
 
 (ZEMIS-Verordnung)
-vom 12. April 2006 (Stand am 23. Mai 2006)
+vom 12. April 2006 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 20. Juni 20031 über das Informationssystem
@@ -337,13 +337,12 @@ tisiert gemeldet werden können und wie sie bei einer Online-Meldung vor der
 Übermittlung zu überprüfen sind (Plausibilitätstests).
 3 Es erfasst die gemeldeten Daten in ZEMIS.
 
-Art. 8
+Art. 811
 
 Daten über Beschwerden
 (Art. 8 BGIAA)
 
-Der Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements (EJPD)
-und die Asylrekurskommission übermitteln dem BFM regelmässig in elektronischer
+Das Bundesverwaltungsgericht übermittelt dem BFM regelmässig in elektronischer
 Form die Daten über den Eingang und über die Erledigung von Beschwerden.
 
 4. Abschnitt: Zugriff auf ZEMIS
@@ -355,7 +354,9 @@ Daten des Ausländerbereichs
 Daten des Ausländerbereichs kann das BFM folgenden Behörden durch ein Abrufverfahren zugänglich machen:
 
 11
+
 12
+13
 
 a.
 
@@ -368,10 +369,10 @@ b.
 
 folgenden Stellen im Bundesamt für Polizei (fedpol):
 1. dem Dienst für Analyse und Prävention (DAP): ausschliesslich zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren
-Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 199711
+Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 199712
 über Massnahmen zur Wahrung der inneren Sicherheit,
 2. der für das Fahndungssystem RIPOL zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOL-Verordnung vom
-19. Juni 199512,
+19. Juni 199513,
 3. den Dienststellen, welche für den Interpol-Schriftverkehr zuständig
 sind, sowie der Einsatzzentrale: ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches,
 namentlich im Rahmen der Zusammenarbeit mit dem europäischen
@@ -379,6 +380,8 @@ Polizeiamt (Europol),
 4. den zuständigen Dienststellen der Bundeskriminalpolizei: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Amtshilfe,
 bei sicherheits- und gerichtspolizeilichen Ermittlungen sowie im
 
+Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 SR 120
 SR 172.213.61
 
@@ -390,13 +393,7 @@ SR 172.213.61
 6.
 7.
 
-13
-14
-15
-16
-17
-
-6
+c.
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
@@ -405,21 +402,27 @@ dem Dienst Ausweisschriften und Nachforschungen nach vermissten
 Personen: ausschliesslich für Nachforschungen im Zusammenhang mit
 dem Aufenthalt von Personen,
 der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich
-zur Personenidentifikation nach Artikel 22c Absatz 3 ANAG13,
+zur Personenidentifikation nach Artikel 22c Absatz 3 ANAG14,
 dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres
 Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der
 Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen
-und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 199714;
-
-c.
+und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 199715;
 
 der Abteilung Internationale Rechtshilfe des Bundesamtes für Justiz: im
 Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem
-Bundesgesetz vom 20. März 198115 über internationale Rechtshilfe in Strafsachen;
+Bundesgesetz vom 20. März 198116 über internationale Rechtshilfe in Strafsachen;
 
-d.
+d.17 dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach
+dem ANAG;
 
-dem Beschwerdedienst des EJPD und der Schweizerischen Asylrekurskommission: für die Instruktion der Beschwerden nach dem ANAG;
+14
+15
+16
+17
+
+18
+
+6
 
 e.
 
@@ -449,20 +452,21 @@ Quellensteuer;
 j.
 
 den in Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes vom 8. Oktober
-199916 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für
-deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 200317 über
-die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
+199918 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für
 
 SR 142.20
 SR 955.0
 SR 351.1
+Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 SR 823.20
-SR 823.201
 
 ZEMIS-Verordnung
 
 142.513
 
+deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 200319 über
+die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
 k.
 
 den kantonalen und kommunalen Zivilstandsbehörden: ausschliesslich zur
@@ -472,7 +476,7 @@ für die Vorbereitung von Eheschliessungen;
 l.
 
 den kantonalen Asyl- und Flüchtlingskoordinationsstellen: ausschliesslich
-zur Gewährleistung der Sozialhilfe nach dem AsylG18.
+zur Gewährleistung der Sozialhilfe nach dem AsylG20.
 
 Art. 10
 
@@ -481,10 +485,10 @@ Daten des Asylbereichs
 
 Daten des Asylbereichs kann das BFM folgenden Behörden durch ein Abrufverfahren zugänglich machen:
 
-18
 19
 20
 21
+22
 
 a.
 
@@ -498,11 +502,11 @@ b.
 folgenden Stellen des fedpol:
 1. dem DAP: ausschliesslich zur Prüfung von Fernhaltemassnahmen zur
 Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem
-Bundesgesetz vom 21. März 199719 über Massnahmen zur Wahrung
+Bundesgesetz vom 21. März 199721 über Massnahmen zur Wahrung
 der inneren Sicherheit,
 2. der für das Fahndungssystem RIPOL zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der
 Kontrolle der RIPOL-Erfassungen nach der RIPOL-Verordnung vom
-19. Juni 199520,
+19. Juni 199522,
 3. den Dienststellen, welche für den Interpol Schriftverkehr zuständig
 sind, sowie der Einsatzzentrale: ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen
 und internationalen polizeilichen Nachrichtenaustausches, namentlich
@@ -514,36 +518,35 @@ Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustaus
 5. dem Dienst Ausweisschriften und Nachforschungen nach vermissten
 Personen: ausschliesslich für Nachforschungen im Zusammenhang mit
 dem Aufenthalt von Personen,
-6. der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich
-zur Personenidentifikation nach Artikel 99 AsylG21,
 
+SR 823.201
 SR 142.31
 SR 120
 SR 172.213.61
-SR 142.31
 
 7
 
 142.513
+6.
 7.
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres
-Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der
-Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen
-und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 199722;
 
 c.
 
+Bürgerrecht. Niederlassung. Aufenthalt
+
+der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich
+zur Personenidentifikation nach Artikel 99 AsylG23,
+dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres
+Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der
+Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen
+und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 199724;
+
 der Abteilung Internationale Rechtshilfe des Bundesamtes für Justiz: im
 Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem
-Bundesgesetz vom 20. März 198123 über internationale Rechtshilfe in Strafsachen;
+Bundesgesetz vom 20. März 198125 über internationale Rechtshilfe in Strafsachen;
 
-d.
-
-dem Beschwerdedienst des EJPD und der Schweizerischen Asylrekurskommission: für die Instruktion der Beschwerden nach dem AsylG;
-
+d.26 dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach
+dem AsylG;
 e.
 
 den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Durchführung der Personenkontrolle und zur Erteilung von Ausnahmevisa;
@@ -579,12 +582,25 @@ baren Datenschutz- und die Informatiksicherheitsbestimmungen einhalten.
 2 Die Prüfung erfolgt beim Verfahren zur Erteilung der Zugriffsrechte und mittels
 
 der Protokollierung der Abrufe. Die erzeugten Protokolldaten können stichprobenweise oder bei Verdachtsfällen ausgewertet werden. Das BFM kann von den beauftragten Dritten Auskünfte über ergriffene Sicherheitsmassnahmen verlangen.
-3 Das BFM legt namentlich fest:
 
-22
 23
+24
+25
+26
 
 8
+
+SR 142.31
+SR 955.0
+SR 351.1
+Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+
+ZEMIS-Verordnung
+
+142.513
+
+3 Das BFM legt namentlich fest:
 
 a.
 
@@ -601,13 +617,6 @@ wer die Personendaten bearbeiten darf;
 d.
 
 wie die Personendaten zu sichern sind.
-
-SR 955.0
-SR 351.1
-
-ZEMIS-Verordnung
-
-142.513
 
 4 Es kann das Zugriffsrecht einschränken oder widerrufen, wenn der beauftragte
 
@@ -641,7 +650,7 @@ den beauftragten Dritten nach Artikel 11 BGIAA;
 c.
 
 der Schweizerischen Flüchtlingshilfe zur Koordination der den zugelassenen
-Hilfswerken nach dem AsylG24 übertragenen Aufgaben;
+Hilfswerken nach dem AsylG27 übertragenen Aufgaben;
 
 d.
 
@@ -659,7 +668,17 @@ Für planerische, wissenschaftliche und statistische Zwecke
 
 a.
 
+27
+
 schweizerischen Behörden sowie deren Planungsbeauftragten für planerische und statistische Zwecke;
+
+SR 142.31
+
+9
+
+142.513
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 b.
 
@@ -674,9 +693,6 @@ privaten Organisationen für planerische und wissenschaftliche Zwecke.
 
 bekannt gegeben werden, wenn das BFM Auflagen zum Schutz der Persönlichkeit
 macht und namentlich festlegt:
-
-24
-
 a.
 
 wie die Personendaten verwendet werden dürfen;
@@ -684,14 +700,6 @@ wie die Personendaten verwendet werden dürfen;
 b.
 
 wer Einsicht in die Personendaten nehmen darf;
-
-SR 142.31
-
-9
-
-142.513
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 c.
 
@@ -735,34 +743,27 @@ Datenschutz- und Informatiksicherheitsberatung
 
 technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und regelt die
 automatische Protokollierung der Datenbearbeitung und der Dateneinsicht.
+
+10
+
+ZEMIS-Verordnung
+
 Art. 17
+
+142.513
 
 Informatiksicherheit
 (Art. 5 Abs. 1 BGIAA)
 
 1 Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom
 
-14. Juni 199325 zum Bundesgesetz über den Datenschutz und den Abschnitt über die
-Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 200326
+14. Juni 199328 zum Bundesgesetz über den Datenschutz und den Abschnitt über die
+Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 200329
 sowie nach den Empfehlungen des Informatikstrategieorgans Bund.
 2 Das BFM, die Behörden nach den Artikeln 9 und 10, das Bundesamt für Statistik,
 
 die Schweizerische Flüchtlingshilfe, die mit der Führung der Sicherheitskonti nach
-dem AsylG27 beauftragten Dritten, die Schweizerische Ausgleichskasse und die
-25
-26
-27
-
-10
-
-SR 235.11
-SR 172.010.58
-SR 142.31
-
-ZEMIS-Verordnung
-
-142.513
-
+dem AsylG30 beauftragten Dritten, die Schweizerische Ausgleichskasse und die
 kantonalen Ausgleichskassen treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 Art. 18
 
@@ -782,6 +783,11 @@ sind 50 Jahre nach der Einbürgerung oder der letzten Gesuchsstellung um Einbür
 4 Das BFM löscht die nicht archivwürdigen Personendaten in ZEMIS nach folgen-
 
 den Regeln:
+
+28
+29
+30
+
 a.
 
 Bei einer Adoption werden die Namen der Pflegeeltern durch die Namen des
@@ -803,10 +809,20 @@ d.
 Im Falle der Beendigung der Anwesenheit in der Schweiz werden die Daten
 15 Jahre nach der Beendigung gelöscht.
 
+SR 235.11
+SR 172.010.58
+SR 142.31
+
+11
+
+142.513
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 e.
 
 Die Engagementsdaten nach Artikel 13 Buchstabe c und 20 der Verordnung
-vom 6. Oktober 198628 über die Begrenzung der Zahl der Ausländer (BVO)
+vom 6. Oktober 198631 über die Begrenzung der Zahl der Ausländer (BVO)
 werden nach zehn Jahren gelöscht.
 
 f.
@@ -826,19 +842,9 @@ Rechte der Betroffenen
 
 Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
 Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
+19. Juni 199232 über den Datenschutz (DSG) und des Bundesgesetzes vom
+20. Dezember 196833 über das Verwaltungsverfahren.
 
-28
-
-SR 823.21
-
-11
-
-142.513
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-19. Juni 199229 über den Datenschutz (DSG) und des Bundesgesetzes vom
-20. Dezember 196830 über das Verwaltungsverfahren.
 2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim BFM einzureichen.
 3 Unrichtige Daten sind von Amtes wegen zu berichtigen.
 
@@ -853,8 +859,8 @@ lich ist, in Zusammenarbeit mit dem Bundesamt für Statistik periodisch Statisti
 aufgrund der in ZEMIS erfassten Daten. Diese Statistiken dürfen keine Rückschlüsse auf die betroffenen Personen zulassen.
 2 Es gibt den Behörden des Bundes, der Kantone und der Gemeinden die Statistiken
 
-ab, die sie für die Erfüllung ihrer Aufgaben nach dem ANAG31, AsylG32, BüG33,
-Freizügigkeitsabkommen EU34 und Freizügigkeitsabkommen EFTA35 benötigen.
+ab, die sie für die Erfüllung ihrer Aufgaben nach dem ANAG34, AsylG35, BüG36,
+Freizügigkeitsabkommen EU37 und Freizügigkeitsabkommen EFTA38 benötigen.
 3 Es veröffentlicht die wichtigsten Statistiken.
 4 Es kann Behörden sowie privaten Personen und Organisationen auf Anfrage für
 
@@ -863,8 +869,32 @@ besondere statistische Auswertungen vornehmen.
 5 Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes, bei
 
 der Migrationsstatistik und bei der Erwerbstätigenstatistik mit. Es liefert dem
+31
+32
+33
+34
+35
+36
+37
+38
+
+12
+
+SR 823.21
+SR 235.1
+SR 172.021
+SR 142.20
+SR 142.31
+SR 141.0
+SR 0.142.112.681
+SR 0.632.31
+
+ZEMIS-Verordnung
+
+142.513
+
 Bundesamt für Statistik zur Erfüllung seiner Aufgaben gemäss der Verordnung vom
-30. Juni 199336 über die Durchführung von statistischen Erhebungen des Bundes
+30. Juni 199339 über die Durchführung von statistischen Erhebungen des Bundes
 regelmässig Einzeldaten über Bestand und Bewegungen der in ZEMIS aufgeführten
 Ausländerinnen und Ausländer.
 6 Es kann den auf ZEMIS zugriffsberechtigten Stellen bewilligen, aufgrund ihrer
@@ -877,31 +907,6 @@ Kontrollen
 1 Das BFM führt mit Hilfe von ZEMIS periodisch Kontrollen über die erteilten
 
 Bewilligungen und über den Bestand der Ausländerinnen und Ausländer durch.
-
-29
-30
-31
-32
-33
-34
-35
-36
-
-12
-
-SR 235.1
-SR 172.021
-SR 142.20
-SR 142.31
-SR 141.0
-SR 0.142.112.681
-SR 0.632.31
-SR 431.012.1
-
-ZEMIS-Verordnung
-
-142.513
-
 2 Die Ausländerbehörden der Kantone und die Amtsstellen, die für die Gemeinde die
 
 Kontrolle der Ausländerinnen und Ausländer führen, wirken bei den Kontrollen mit.
@@ -930,35 +935,34 @@ vornimmt und dies mit erheblichen Kosten oder besonders grossem Arbeitsaufwand v
 können ihr die Kosten für die Berichtigung in Rechnung gestellt werden.
 4 Im Übrigen sind die allgemeinen Bestimmungen der Verordnung vom 20. Mai
 
-198737 über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der
+198740 über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der
 Ausländer (Gebührenverordnung ANAG) anwendbar.
+
+39
+40
+
+SR 431.012.1
+SR 142.241
+
+13
+
+142.513
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 9. Abschnitt: Schlussbestimmungen
 Art. 23
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. November 199438 über das Zentrale Ausländerregister
+Die Verordnung vom 23. November 199441 über das Zentrale Ausländerregister
 wird aufgehoben.
 Art. 24
 
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang 3 geregelt.
-
-37
-38
-
-SR 142.241
-[AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380
-Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
-
-13
-
-142.513
 Art. 25
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Übergangsordnung für Fälle schwerwiegender Störungen
 in der Einführungsphase
@@ -971,20 +975,20 @@ Zentrales Ausländerregister (ZAR) und Automatisiertes Personenregistratursystem
 bisher geltenden Fassung anwendbar:
 a.
 
-Verordnung vom 23. November 199439 über das Zentrale Ausländerregister;
+Verordnung vom 23. November 199442 über das Zentrale Ausländerregister;
 
 b.
 
-Asylverordnung 3 vom 11. August 199940 über die Bearbeitung von Personendaten;
+Asylverordnung 3 vom 11. August 199943 über die Bearbeitung von Personendaten;
 
 c.
 
-Verordnung vom 18. November 199241 über das automatisierte Personenregistratursystem AUPER.
+Verordnung vom 18. November 199244 über das automatisierte Personenregistratursystem AUPER.
 
 2 Die Informationssysteme ZAR und AUPER sind spätestens am 30. November
 
 2006 vollständig ausser Betrieb zu setzen und sämtliche Daten dieser Systeme sind
-zu löschen oder dem Bundesarchiv abzuliefern (Art. 21 DSG42).
+zu löschen oder dem Bundesarchiv abzuliefern (Art. 21 DSG45).
 Art. 26
 
 Inkrafttreten
@@ -992,10 +996,11 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 29. Mai 2006 in Kraft.
 2 Folgende Datenfelder von Anhang 1 treten am 1. Januar 2007 in Kraft:
 
-39
-40
 41
 42
+43
+44
+45
 
 14
 
@@ -1018,7 +1023,8 @@ Inkrafttreten
 –
 
 «Eingetragene/r Partner/in Schweizer/in» (unter Ziff. IV., 2., i.).
-
+[AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380
+Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
 [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380
 Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
 AS 1999 2351, 2001 1752, 2004 4813 Anhang Ziff. 5
@@ -1029,7 +1035,7 @@ SR 235.1
 ZEMIS-Verordnung
 
 142.513
-Anhang 1
+Anhang 146
 (Art. 4 Abs. 3)
 
 Umfang des Zugriffs und Berechtigung zur Datenbearbeitung
@@ -1046,67 +1052,78 @@ kein Zugriff
 Zugriff auf EVA-Daten
 
 Organisationseinheiten:
-ARK:
 AV:
-BD EJPD:
+Auslandvertretungen und Missionen
 BFM:
+Bundesamt für Migration
 – I:
+Sektion Informatik und Statistik
 – II:
+Sachbearbeiter/in Ausländerbereich
 – III:
+Registratur
 – IV:
+Sachbearbeiter/in Asylbereich
 BJ:
+Bundesamt für Justiz, Abteilung Internationale Rechtshilfe
 BÜG:
-EDA:
-EFK:
-Fedpol:
+kantonale Bürgerrechtsbehörden
+BVGer:
 – I:
+Dritte Abteilung des Bundesverwaltungsgerichts
 – II:
+Vierte und fünfte Abteilung des Bundesverwaltungsgerichts
+EDA:
+Eidgenössisches Departement für auswärtige Angelegenheiten, Staatssekretariat und konsularische Angelegenheiten
+EFK:
+Eidgenössische Finanzkontrolle
+Fedpol:
+Bundesamt für Polizei
+– I:
+Dienst für Analyse und Prävention (DAP)
+– II:
+Bundeskriminalpolizei (BKP)
 – III:
+Nationales Zentralbüro INTERPOL, Einsatzzentrale, Sektion Ausweisschriften und Nachforschung nach vermissten Personen, AFIS
+DNA Services, Sektion MROS
 – IV:
+Sektion Fahndungen RIPOL
 FREPO:
+kantonale, regionale und kommunale Ausländerbehörden, Ausländerbehörde des Fürstentums Liechtenstein
 SOZ:
+Asyl- und Flüchtlingskoordinationsstellen
 GREPO:
+Grenzkontrollorgane des Bundes und der Kantone
 KAPO:
+kantonale und kommunale Polizeibehörden
 KIGA:
+kantonale und kommunale Arbeitsämter
 KOM:
+tripartite Kommissionen (das Sekretariat der tripartiten Kommission
+des Bundes mit eingeschlossen)
 KSt:
+kantonale Steuerbehörden
+46
+
+Bereinigt gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+
+15
+
+142.513
 SAB:
 ZstB:
 ZAS:
 
-Asylrekurskommission
-Auslandvertretungen und Missionen
-Beschwerdedienst EJPD
-Bundesamt für Migration
-Sektion Informatik und Statistik
-Sachbearbeiter/in Ausländerbereich
-Registratur
-Sachbearbeiter/in Asylbereich
-Bundesamt für Justiz, Abteilung Internationale Rechtshilfe
-kantonale Bürgerrechtsbehörden
-Eidgenössisches Departement für auswärtige Angelegenheiten, Staatssekretariat und konsularische Angelegenheiten
-Eidgenössische Finanzkontrolle
-Bundesamt für Polizei
-Dienst für Analyse und Prävention (DAP)
-Bundeskriminalpolizei (BKP)
-Nationales Zentralbüro INTERPOL, Einsatzzentrale, Sektion Ausweisschriften und Nachforschung nach vermissten Personen, AFIS
-DNA Services, Sektion MROS
-Sektion Fahndungen RIPOL
-kantonale, regionale und kommunale Ausländerbehörden, Ausländerbehörde des Fürstentums Liechtenstein
-Asyl- und Flüchtlingskoordinationsstellen
-Grenzkontrollorgane des Bundes und der Kantone
-kantonale und kommunale Polizeibehörden
-kantonale und kommunale Arbeitsämter
-tripartite Kommissionen (das Sekretariat der tripartiten Kommission
-des Bundes mit eingeschlossen)
-kantonale Steuerbehörden
+16
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 Sachbearbeiter/in
 kantonale und kommunale Zivilstandsbehörden
 Zentrale Ausgleichsstelle
 
-15
-
-16
+17
 
 A
 B
@@ -1237,7 +1254,7 @@ ZEMIS-Datenfelder
 
 Datenkatalog ZEMIS
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 A
 
@@ -1322,8 +1339,25 @@ A
 A
 A
 
-BD
-EJPD
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
 
 A
 
@@ -1339,7 +1373,8 @@ A
 A
 A
 
-ARK
+BVGer BJ
+II
 
 A
 
@@ -1381,27 +1416,22 @@ AV
 
 A
 
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-ZAS
-
-A
-
 A A A A A
 
 A A A A A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+BVGer ZAS
+I
 
 A A A A A
 
@@ -1416,22 +1446,6 @@ A
 I
 
 Fedpol
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-BJ
 
 A
 
@@ -1517,7 +1531,11 @@ KSt
 
 I
 
-17
+II
+
+BFM*
+
+18
 
 III. Papierdossier
 1. Dossierstandort
@@ -1538,11 +1556,6 @@ Ausgangsdatum
 A
 (z.B. heimatl. Urkunde)
 
-B
-B
-A
-B
-
 A
 A
 A
@@ -1554,6 +1567,9 @@ A
 A
 A
 A
+
+A B B A
+A B B A
 
 B B B A
 
@@ -1563,55 +1579,55 @@ B A A A
 
 A
 
-A B B A
-A B B A
-
-B B B B
+A
+A
+A
+A
 
 B
 B
 A
 B
 
+B
+B
 A
-A
-A
-A
+B
 
 III IV
 
-B
-B
 A
-B
 
 II
 
-BD
-EJPD
-
 A
+
+BVGer ZAS
+I
+
+B B A
 
 I
 
 Fedpol
 
-B B B A
+A
 
 ZstB
 
-A
+B B A
 
 GREPO KAPO
 *
 
-B B B A
+A
 
 A
 
 KIGA
 
-A
+B B A
+B A
 
 III IV
 
@@ -1620,38 +1636,29 @@ FREPO
 
 BFM-Partner
 
-B B B A
-A B A
-
-II
-
-BFM*
+B B B B
 
 Annulierungsdatum
-B
+B B
 Archivierungsklasse
-B
+B A
 2. Dokument-Informationen
 Kategorie (ANAG,
-B
+B B
 AsylG, BüG)
 Bezeichnung
-B
+B B
 des Dokuments
-Datum des Dokuments B
+Datum des Dokuments B B
 Zuständiger SAB
-B
-Herkunft (Datum/Art) A
+B B
+Herkunft (Datum/Art) A A
 Annulierungsdatum
-B
+B B
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
-
-A
-
-ZAS
+Bürgerrecht. Niederlassung. Aufenthalt
 
 AV
 *
@@ -1681,11 +1688,10 @@ A
 
 A
 
-ARK
-
 A
 
-BJ
+BVGer BJ
+II
 
 KOM
 
@@ -1705,7 +1711,7 @@ II
 
 BFM*
 
-18
+19
 
 A
 B
@@ -1804,7 +1810,7 @@ Partner/in*
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 B
 
@@ -1842,9 +1848,6 @@ II
 
 III IV
 
-BD
-EJPD
-
 A
 A
 A
@@ -1878,6 +1881,28 @@ A
 
 A A A A A
 A A A A A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+BVGer ZAS
+I
 
 A A A A A
 A A A A A
@@ -1885,27 +1910,6 @@ A A A A A
 I
 
 Fedpol
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-ZAS
 
 B
 
@@ -1957,8 +1961,6 @@ A
 A
 A
 
-ARK
-
 A
 
 A
@@ -1970,7 +1972,8 @@ A
 A
 A
 
-BJ
+BVGer BJ
+II
 
 A
 
@@ -2038,7 +2041,7 @@ KSt
 
 I
 
-19
+20
 
 A
 
@@ -2202,14 +2205,11 @@ B
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
+Bürgerrecht. Niederlassung. Aufenthalt
 
 ZstB
 II
 
-BD
-EJPD
-
 A A A A A
 A A A A A
 A A A A A
@@ -2233,6 +2233,33 @@ A A A
 A
 A A A
 A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+BVGer ZAS
+I
 
 A A
 A
@@ -2244,32 +2271,6 @@ A A A
 I
 
 Fedpol
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-
-ZAS
 
 B
 B
@@ -2316,8 +2317,6 @@ A
 A
 A
 
-ARK
-
 A
 A
 A
@@ -2334,7 +2333,8 @@ A
 
 A
 
-BJ
+BVGer BJ
+II
 
 KOM
 
@@ -2385,34 +2385,7 @@ KSt
 
 142.513
 
-20
-
-Inländische und ausländische Kontaktadresse entsandter
-Arbeitnehmer/innen
-c. Reisedokumente
-Art des Ausweispapiers*
-Ausstellende Behörde*
-Ausstelldatum und
-Gültigkeitsdauer*
-Nummer*
-d. Einreise
-Grenzland
-Zuständige Auslandvertretung*
-Einreiseentscheid
-gültig von/bis*
-Voraussichtliche
-Aufenthaltsdauer*
-Anzahl mitreisende
-Angehörige*
-Beruf*
-Einreisebedingungen*
-beantragte Aufenthaltsdauer*
-Art der Deckung der
-Aufenthaltskosten*
-Geschäftspartner/in
-(Namen, Adresse)*
-
-ZEMIS-Datenfelder
+21
 
 A
 A
@@ -2420,15 +2393,15 @@ A
 A
 A
 
-B B A A B
+B A A B
 
-B B A B B
+B A B B
 
-B B A A B
+B A A B
 
-B B A A B
-B B A A B
-B B A A B
+B A A B
+B A A B
+B A A B
 
 B
 B
@@ -2448,28 +2421,28 @@ B
 B
 A
 
-B A
+A
 A B
-B B A B B
+B A B B
 
 B
 
-B B A A B
+B A A B
 
 B
 
-B B A A B
-
-B
-B
-
-B
+B A A B
 
 B
 B
 
-B B A A B
-B B A A B
+B
+
+B
+B
+
+B A A B
+B A A B
 
 B
 
@@ -2489,14 +2462,53 @@ A
 GREPO KAPO
 *
 
-B B A A B
+B A A B
 
 B
 
-B B A A B
+B A A B
 
 KIGA
 
+B
+
+A
+
+Inländische und ausB
+ländische Kontaktadresse entsandter
+Arbeitnehmer/innen
+c. Reisedokumente
+Art des AusweisB
+papiers*
+Ausstellende Behörde* B
+Ausstelldatum und
+B
+Gültigkeitsdauer*
+Nummer*
+B
+d. Einreise
+Grenzland
+B
+Zuständige AuslandB
+vertretung*
+Einreiseentscheid
+B
+gültig von/bis*
+Voraussichtliche
+B
+Aufenthaltsdauer*
+Anzahl mitreisende
+B
+Angehörige*
+Beruf*
+B
+Einreisebedingungen* B
+beantragte Aufenthalts- B
+dauer*
+Art der Deckung der
+B
+Aufenthaltskosten*
+Geschäftspartner/in
 B
 
 III IV
@@ -2510,13 +2522,13 @@ A B
 
 II
 
-B A
+BFM*
 
 I
 
-BFM*
+ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 ZstB
 II
@@ -2530,9 +2542,6 @@ A
 
 A
 
-BD
-EJPD
-
 A A
 
 A A
@@ -2549,6 +2558,28 @@ A
 A
 
 A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+BVGer ZAS
+I
 
 A A A A A
 
@@ -2562,27 +2593,6 @@ A A A
 I
 
 Fedpol
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-ZAS
 
 B
 
@@ -2640,8 +2650,6 @@ A
 
 A
 
-ARK
-
 A
 
 A
@@ -2660,7 +2668,8 @@ A
 
 A
 
-BJ
+BVGer BJ
+II
 
 A
 
@@ -2676,7 +2685,7 @@ KSt
 
 142.513
 
-21
+22
 
 Garantieerklärung
 ja/nein*
@@ -2703,75 +2712,70 @@ Visumzweck*
 Visumnummer*
 Zusatzangaben zum
 Visum*
-Anzahl der max.
-Aufenthaltstage*
+
+(Namen, Adresse)*
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
+B
+B
+B
+B
+B
 
+A
+B
+B
+B
+B
 B
 
 B
 B
 B
+A
 B
+
+A
+B
+B
+B
+B
+B
+
+B
+B
+B
+A
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+B
+
+B
+B
+B
+A
+B
+
 B
 
 B B A B B
-
-A
-B
-B
-B
-B
-B
-
-B
-B
-B
-A
-B
-
-A
-B
-B
-B
-B
-B
-
-B
-B
-B
-A
-B
-
-B
-B
-B
-A
-B
-B
-
-B B A A B
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-A
-B
-
-A
-A
-A
-A
-A
 
 B
 B
@@ -2804,8 +2808,6 @@ A
 B
 
 B
-
-A
 
 A
 
@@ -2844,27 +2846,10 @@ B B A A B
 I
 
 BFM*
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 ZstB
-
-A
-A
-A
-A
-A
-
-II
-
-A
-A
-A
-A
-A
-
-A
-
-III IV
-
-A A A
 
 A
 A
@@ -2876,21 +2861,35 @@ A
 
 I
 
+A
+A
+A
+A
+A
+
+II
+
 Fedpol
 
 A
 A
+A
+A
+A
 
 A
 
-BD
-EJPD
+III IV
+
+A
+A
 
 A
 
-ZAS
+A
 
-B
+BVGer ZAS
+I
 
 B
 B
@@ -2918,8 +2917,6 @@ A
 
 AV
 *
-
-B
 
 B
 B
@@ -2953,10 +2950,6 @@ A
 
 A
 
-ARK
-
-A
-
 A
 A
 A
@@ -2965,7 +2958,8 @@ A
 
 A
 
-BJ
+BVGer BJ
+II
 
 KOM
 
@@ -2981,12 +2975,7 @@ KSt
 
 I
 
-22
-
-III IV
-
-FREPO
-*
+23
 
 B
 B
@@ -3007,7 +2996,6 @@ B
 A
 B
 B
-A
 
 B A A B
 B A A B
@@ -3032,7 +3020,6 @@ A A A B
 B A A B
 
 B A A B
-B A A A
 
 A
 
@@ -3043,6 +3030,8 @@ A
 
 B
 
+B A A B
+
 B
 
 A
@@ -3054,6 +3043,8 @@ A
 
 A
 A
+A
+
 A
 
 A
@@ -3069,6 +3060,13 @@ A
 
 KIGA
 
+B
+
+III IV
+
+FREPO
+*
+
 BFM-Partner
 
 B A A B
@@ -3077,6 +3075,9 @@ II
 
 BFM*
 
+Anzahl der max.
+B
+Aufenthaltstage*
 Gültigkeitsdauer
 B
 des Visums*
@@ -3090,8 +3091,7 @@ VerweigerungsB
 verfügung*
 Annulierungsart*
 B
-Annullierungsdatum*
-B
+Annullierungsdatum* B
 Annulierungsgrund*
 B
 e. Aufenthalt und Ausreise
@@ -3116,13 +3116,10 @@ B
 (Code)*
 Aufenthaltszweck*
 B
-BFM-Zustimmung
-B
-(Art und Datum)
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 ZstB
 II
@@ -3133,9 +3130,6 @@ A
 
 A
 
-BD
-EJPD
-
 A A A
 
 A A A
@@ -3143,7 +3137,6 @@ A A A
 A
 
 A
-A
 
 A
 
@@ -3154,6 +3147,26 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+BVGer ZAS
+I
 
 A A A A A
 A A A A A
@@ -3165,6 +3178,8 @@ A A A
 A A
 
 A A
+
+A A A
 
 A A A
 
@@ -3175,26 +3190,6 @@ I
 Fedpol
 
 A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-ZAS
-
-A
 
 A
 A
@@ -3210,6 +3205,8 @@ B
 B
 B
 A
+
+B
 
 B
 
@@ -3237,11 +3234,12 @@ B
 
 B
 
+B
+
 EDA
 *
 
 A
-A
 
 A
 
@@ -3254,8 +3252,6 @@ A
 
 A
 A
-
-ARK
 
 A
 
@@ -3276,7 +3272,10 @@ A
 
 A
 
-BJ
+A
+
+BVGer BJ
+II
 
 A
 
@@ -3329,35 +3328,43 @@ III IV
 FREPO
 *
 
-23
-
-II
+24
 
 III IV
 
 A
 
-BD
-EJPD
-
-A
-A
-A
-A
-
-A
-A
 B
-A
 
 A
 
-B
+A
 
 A A A
 
+B
+
 A
 
+A
+
+A A A A A
+A A A A A
+
+A
+B
+
+A
+A
+
+A
+A
+A
+
+B
+A
+A
+A
 A
 
 A
@@ -3369,28 +3376,32 @@ A
 
 A
 A
+A
 
 A
+
 A
+
 A
+
+BVGer ZAS
+I
+
 A
-A A A A A
-A A A A A
+
+II
+
+A A A
 
 I
 
 Fedpol
 
-B
-B
 A
-A
-A
-B
 
 ZstB
 
-A A A
+A
 
 GREPO KAPO
 *
@@ -3401,14 +3412,19 @@ KIGA
 
 BFM-Partner
 
+BFM-Zustimmung
+B B A A A
+(Art und Datum)
 Wohnortwechsel
 B B A A B
 (Code und Datum)
-Aufenthaltsbedingungen B B A A B
+AufenthaltsB B A A B
+bedingungen
 Hinweis Vorentscheid B B A A B
 Einbürgerungsart
 B A A A A
-Einbürgerungsgemeinde B A A A A
+Einbürgerungsgemein- B A A A A
+de
 Einbürgerungsdatum
 B A A A A
 Annullierungsdatum
@@ -3422,9 +3438,9 @@ Datum vorläufige
 A A
 B B
 Aufnahme
-Nummer des AufnahA
+Nummer des AufA
 B B
-mezentrums
+nahmezentrums
 Hinweis auf Aktion
 A
 B B
@@ -3432,48 +3448,23 @@ Hinweis EinreiseA A
 A B
 entscheid gilt gleichzeitig als Aufenthaltsbewilligung
 f. Arbeitsmarktliche Vorentscheide (AVOR)
-Referenz der ArbeitsB B A
+Referenz der Arbeits- B B A
 B
 marktstelle
 Gültigkeitsdauer der
 B B A
 A
 Verfügung
-Kontingentsart
-A A A
-A
-Kontingentsnummer
-A A A
-A
-Kontingentsperiode
-B B A
-A
-Kontingentseinheiten
-A A
-A
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
-
-A
-A
-A
-A
-A
-A
-
-A
-
-ZAS
+Bürgerrecht. Niederlassung. Aufenthalt
 
 AV
 *
 
 EDA
 *
-
-EFK
 
 A
 
@@ -3484,10 +3475,19 @@ A
 A
 
 B
+
 B
 B
 
+EFK
+
+A
+
+A
+
 BÜG
+
+A
 
 A
 
@@ -3501,15 +3501,10 @@ A
 
 A
 
-BJ
-
 A
 
-A
-
-A
-
-ARK
+BVGer BJ
+II
 
 A
 
@@ -3519,7 +3514,7 @@ KSt
 
 I
 
-24
+25
 
 A
 A
@@ -3550,8 +3545,6 @@ B
 
 B
 
-B
-
 B B
 B B
 B B
@@ -3560,10 +3553,6 @@ A
 A
 
 A
-
-A
-
-B
 
 B
 
@@ -3571,14 +3560,26 @@ A
 
 A
 
+B
+B
+B
+
 B B
 
+A
+A
+B
+A
 A
 A
 A
 
 KIGA
 
+A
+A
+A
+A
 A
 A
 A
@@ -3590,21 +3591,37 @@ FREPO
 
 BFM-Partner
 
-B B
-B B
-B B
+A
+A
+A
+
+A
+A
+B
+A
+B
+B
+B
 
 II
 
 BFM*
 
+Kontingentsart
+A
+Kontingentsnummer
+A
+Kontingentsperiode
+B
+Kontingentseinheiten
+A
 Erfassungsdatum
 B
 Gesuchsdatum
 B
 Artikel (nachgeB
 sucht/bewilligt)
-Anzahl Monate (minB
+Anzahl Monate (min- B
 destens/maximal)
 Bearbeitungsstatus
 B
@@ -3632,15 +3649,10 @@ Freizügigkeitsabkommen EU und EFTA
 bereits geleistete
 B
 Diensttage
-Negativentscheid für
-B
-selbstständige Erwerbstätigkeit gemäss
-Verordnung VEP
-(SR 142.203)
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 A
 
@@ -3668,14 +3680,26 @@ A
 A
 A
 
-BD
-EJPD
+A
+A
+A
 
 A A A A
 
 A
 A
 A
+
+A
+A
+A
+
+A
+A
+A
+
+BVGer ZAS
+I
 
 A A A A A
 A
@@ -3684,16 +3708,6 @@ A
 I
 
 Fedpol
-
-A
-A
-A
-
-A
-A
-A
-
-ZAS
 
 B
 
@@ -3713,13 +3727,10 @@ A
 A
 A
 
-ARK
-
 A
 
-BJ
-
-A
+BVGer BJ
+II
 
 A
 
@@ -3748,8 +3759,6 @@ SOZ
 A
 
 A
-
-A
 A
 A
 
@@ -3763,9 +3772,14 @@ KSt
 
 I
 
-25
+26
 
+B
+B
 A
+
+B A B B
+B A B B
 
 A
 
@@ -3781,16 +3795,7 @@ III IV
 
 A
 A
-A
-A
-A
-A
 
-A B A A
-A B A A
-A B A A
-
-A B A A
 A B A A
 A B A A
 
@@ -3803,10 +3808,23 @@ A
 A
 A
 A
+
 A
 
-BD
-EJPD
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+BVGer ZAS
+I
 
 A
 
@@ -3838,35 +3856,46 @@ B
 
 B
 B
-
-B A B B
-B A B B
-
-A
-B
-B
 B
 B
 B
 A
+
+B
+B
+B
+B
+B
+A
+
+B
+B
+B
+B
+B
+A
+
+B
+B
+B
+B
+B
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A A A A
 
 KIGA
 
-A
 B
-B
-B
-B
-B
-A
-
-A
-A
-A
-A
-A
-A
-A
 
 III IV
 
@@ -3875,28 +3904,23 @@ FREPO
 
 BFM-Partner
 
-A
 B
-B
-B
-B
-B
-A
 
-A
-B
-B
-B
-B
-B
 A
 
 II
 
 BFM*
 
+Negativentscheid für
+B
+selbstständige Erwerbstätigkeit gemäss
+Verordnung VEP
+(SR 142.203)
 h. Betriebsdaten
-Betriebsnummer ZEMIS A
+Betriebsnummer
+A
+ZEMIS
 Firmenname
 B
 Adressen
@@ -3914,8 +3938,10 @@ Staat (Code)
 B
 Unternehmenssammel- B
 nummer
-Höchstzahl TänB
-zer/innen pro Betrieb
+Höchstzahl
+B
+Tänzer/innen pro
+Betrieb
 Entsendebetrieb
 B
 i. Bürgerrechtsdaten
@@ -3928,31 +3954,10 @@ B
 Muttersprache
 B
 Geburtsdatum Ehegatte B
-Geburtsdatum einB
-getragene/r Partner/in
-Geburtsort
-B
-Gestorben am
-B
-Namen und Vornamen B
-der Eltern
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-ZAS
+Bürgerrecht. Niederlassung. Aufenthalt
 
 AV
 *
@@ -3964,35 +3969,32 @@ A
 
 A
 A
-A
-
-ARK
-
-A
-A
-
-BJ
-
-A
-
-A
-A
 
 A
 A
 A
+
+BVGer BJ
+II
+
+A
+
+A
+A
+
 A
 A
 A
+A
+A
+A
+
+A
+
 A
 
 KOM
 
-A
-A
-A
-
-A
 A
 A
 
@@ -4015,7 +4017,206 @@ A
 A
 A
 A
+
 A
+
+A
+
+KSt
+
+142.513
+
+I
+
+27
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A B A A
+
+A B A A
+A B A A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A B A A
+A B A A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A B A A
+A B A A
+
+B
+B
+B
+B
+B
+
+A
+A
+
+III IV
+
+A B A A
+A B A A
+
+II
+
+BVGer ZAS
+I
+
+A
+
+I
+
+Fedpol
+
+A B A A
+
+ZstB
+
+A
+A
+A
+
+GREPO KAPO
+*
+
+A B A A
+A B A A
+A B A A
+
+KIGA
+
+A
+
+III IV
+
+FREPO
+*
+
+BFM-Partner
+
+A B A A
+
+II
+
+BFM*
+
+Geburtsdatum einB
+getragene/r Partner/in
+Geburtsort
+B
+Gestorben am
+B
+Namen und Vornamen B
+der Eltern
+Schweiz. StaatsangeB
+hörigkeit
+Ehegatte Schweizer/in B
+Eingetragene/r PartB
+ner/in Schweizer/in
+Elternteil Schweizer/in B
+Art und Dauer der
+B
+Aufenthaltsbewilligung
+Heimatort
+B
+Einreise- und Ausreise- B
+datum
+Adresse im In- und
+B
+Ausland
+Einbürgerungsart
+B
+EinbürgerungsB
+gemeinde
+Entscheidsdatum
+B
+Zuständige/r SAB
+B
+Einbürgerungsdatum
+B
+Rechtskrafts-Datum
+B
+Getroffene AnordB
+nungen/Massnahmen
+
+ZEMIS-Datenfelder
+
+ZEMIS-Verordnung
+
+AV
+*
+
+EDA
+*
+
+BVGer BJ
+II
+
+KOM
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+BÜG
+
+EFK
+
+SOZ
 
 KSt
 
@@ -4032,41 +4233,15 @@ III IV
 FREPO
 *
 
-26
+28
+
+A
+A
 
 KIGA
 
 BFM-Partner
 
-Schweiz. StaatsangeB A B A A
-hörigkeit
-Ehegatte Schweizer/in B A B A A
-Eingetragene/r PartB A B A A
-ner/in Schweizer/in
-Elternteil Schweizer/in B A B A A
-Art und Dauer der
-B A B A A
-Aufenthaltsbewilligung
-Heimatort
-B A B A A
-Einreise- und Ausreise- B A B A A
-datum
-Adresse im In- und
-B A B A A
-Ausland
-Einbürgerungsart
-B A B A A
-Einbürgerungsgemeinde B A B A A
-Entscheidsdatum
-B A B A A
-Zuständige/r SAB
-B A B A A
-Einbürgerungsdatum
-B A B A A
-Rechtskrafts-Datum
-B A B A A
-Getroffene Anordnun- B A B A
-gen/Massnahmen
 Namen und Adressen
 B A B A A
 von Beteiligten
@@ -4081,141 +4256,49 @@ Aufgehoben am
 B B A A B
 Begründung
 B B A A B
+Erwerbsart
+B B A A B
+Antragsdatum
+B B A A B
+Ausreisefrist
+B B A A B
+Ausreisefrist erstreckt B B A A B
+bis
+Ausreisedatum
+B B A A B
+Suspension von/bis
+B B A A B
+Bemerkung gemäss
+B B A A B
+Verfügung
+k. Grenzkontrollrapport
+Grenzposten-Nummer* B A A A A
+GrenzpostenB A A A A
+Bezeichnung/
+Beamter/in*
+Grenzübertrittsort
+B A A A A
+Ein-/Ausreise/Gelände B A A A A
+Transportmittel
+B A A A A
+Grund der Anhaltung
+B A A
+A
+Grenzübertritt
+B A A
+A
+beobachtet durch/
+nicht beobachtet
 
 ZEMIS-Datenfelder
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-B
-B
-B
-B
-A
-
-GREPO KAPO
-*
-
-ZstB
 II
 
 III IV
 
 A
-A A A A
-A
-A
-A
-
-I
-
-Fedpol
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-BÜG
-
-A
-A
-
-KOM
-
-A
-A
-
-A
-
-BJ
-
-A
-A
-
-ARK
-
-A
-A
-
-EDA
-*
-
-A
-A
-
-AV
-*
-
-A
-
-ZAS
-
-A
-
-BD
-EJPD
-
-EFK
-
-SOZ
-
-KSt
-
-142.513
-
-27
-
-B
-B
-B
-B
-B
-
-A A A A
-
-A
-A
-A
-A A
-
-A
-A
-A
-A
-
-A
-A
 A
 A
 
@@ -4225,10 +4308,6 @@ B
 B
 B
 
-A A A
-A A A
-A A A
-A
 A
 A
 A
@@ -4236,21 +4315,8 @@ A
 A
 A
 
-B
-B
-B
-B
-
 A
 A
-A
-A
-A
-
-B
-B
-B
-B
 
 B
 B
@@ -4259,133 +4325,8 @@ A
 A
 A
 A
-
-A
-
-A
-
 A
 A
-A
-
-A
-A
-
-A
-
-GREPO KAPO
-*
-
-A A A A
-A A A A
-
-A
-A
-A
-A
-
-III IV
-
-KIGA
-
-B
-B
-B
-
-B
-B
-B
-B
-
-FREPO
-*
-
-BFM-Partner
-
-B A A B
-B A A B
-B A A B
-
-II
-
-I
-
-BFM*
-
-Erwerbsart
-B
-Antragsdatum
-B
-Ausreisefrist
-B
-Ausreisefrist erstreckt B
-bis
-Ausreisedatum
-B
-Suspension von/bis
-B
-Bemerkung gemäss
-B
-Verfügung
-k. Grenzkontrollrapport
-Grenzposten-Nummer* B
-GrenzpostenB
-Bezeichnung/
-Beamter/in*
-Grenzübertrittsort
-B
-Ein-/Ausreise/Gelände B
-Transportmittel
-B
-Grund der Anhaltung
-B
-Grenzübertritt
-B
-beobachtet durch/
-nicht beobachtet
-Sachverhalt
-B
-interne Vermerke
-B
-Fälschungsbeschreibung B
-Datum/Zeit der
-B
-Rückweisung*
-Polizeirapport erstellt
-B
-(ja/nein)
-
-ZEMIS-Datenfelder
-
-ZEMIS-Verordnung
-
-ZstB
-II
-
-III IV
-
-BD
-EJPD
-
-A A A
-
-A A A
-
-A A A
-A A A
-A A A
-
-A A A
-A A A
-
-A
-
-A
-
-A
-A
-A
-
 A
 A
 
@@ -4394,29 +4335,38 @@ A A A
 A
 A
 
-A A
-A
 A A A
-A
 A A A
-A
-
-I
-
-Fedpol
+A A A
 
 A
 A
 
-ZAS
+KOM
+
+BÜG
+
+A
+A
+A
+
+A
+A
 
 A
 
 A
 A
 
-AV
-*
+A
+A
+A
+
+A
+A
+
+BVGer BJ
+II
 
 A
 
@@ -4426,29 +4376,56 @@ A
 EDA
 *
 
-ARK
-
 A
 
 A
 
-A
-A
-A
+A A A
+A A A
 
-A
-A
+AV
+*
 
 A
 
 A
 A
 
-BJ
+BVGer ZAS
+I
 
-KOM
+B
+B
+B
 
-BÜG
+A
+A A A A
+A
+A
+A
+A
+
+I
+
+Fedpol
+
+A A A
+A A A
+
+ZstB
+
+B
+B
+B
+B
+B
+B
+B
+B
+A
+
+GREPO KAPO
+*
 
 EFK
 
@@ -4466,8 +4443,19 @@ II
 
 BFM*
 
-28
+29
 
+Sachverhalt
+B A
+interne Vermerke
+B A
+FälschungsB A
+beschreibung
+Datum/Zeit der
+B A
+Rückweisung*
+Polizeirapport erstellt B A
+(ja/nein)
 Rückweisungsgründe
 B A
 (Code)*
@@ -4487,8 +4475,8 @@ B B
 Mutationsdatum
 B B
 m. Aufenthaltsnachforschung
-Gesuchsteller/in
 B
+Gesuchsteller/in
 (Namen/Adresse nur für
 Gebührenabrechnung)
 n. Gebühren
@@ -4496,77 +4484,55 @@ Gebühren der AusB B
 länderbehörden*
 Gebühren der Arbeits- B B
 marktbehörden
-Gebühren der Bürger- B B
-rechtsbehörden
-Saldo Kasse
-B B
-o. Mutationsprotokoll
-Mutationsarten
-A A
-Benutzer/in
-A A
-Mutationsdatum
-A A
-Ereignisdatum
-A A
 
 ZEMIS-Datenfelder
 
-A
-A
-A
-
-B A B
-B A B
-B A B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
+ZEMIS-Verordnung
 
 B
-A
-A
-A
-A
-
 B
+
+A A B
 
 A B
 
 A
 
+A
+A
+A
+
 B
 
-A A B
+B
+
+A A A
+
+B A B
+B A B
+B A B
+
+B
+
+A A A
 
 A
+A
 
-A
-A
+B
+
+A A A
 
 B A B
 B A B
 
-A
-A
-A
-A
-
 B
 
-B
+A A A
+
+A
+
+A
 
 A
 
@@ -4575,27 +4541,34 @@ A
 GREPO KAPO
 *
 
-A A A
+B
+B
+B
 
 KIGA
 
-B
+A
+A
+A
+
+A
+A
+A
+
+III IV
 
 FREPO
 *
 
 BFM-Partner
-
-A A A
-
-III IV
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 ZstB
 II
 
 III IV
+
+A A A
+
+A A A
 
 A A A
 
@@ -4608,11 +4581,6 @@ Fedpol
 A
 A
 A
-A
-
-A
-A
-A
 
 A
 A
@@ -4621,31 +4589,178 @@ A
 
 A
 
-BD
-EJPD
+A
 
-A
-A
-A
 A
 
 A
 A
 
-ZAS
-
-A
-A
-A
-A
+BVGer ZAS
+I
 
 B
+
+A
 
 A
 
 AV
 *
 
+B
+
+A
+
+A
+
+EDA
+*
+
+A
+
+A
+
+A
+
+A
+
+BVGer BJ
+II
+
+KOM
+
+BÜG
+
+EFK
+
+SOZ
+
+KSt
+
+142.513
+
+30
+
+Ausstelldatum
+ausstellende und antragsstellende Behörde
+Art der Verfügung
+3. Asylbereich
+a. Personalien
+Foto
+Unterschrift
+Religion
+Muttersprache
+Ethnische Gruppe
+Geburtsnationalität
+Geburtsort
+Herkunftscode
+Vornamen und Namen
+der Eltern
+Eigenmittel
+Garantieerklärung
+Adressen
+
+Gebühren der Bürgerrechtsbehörden
+Saldo Kasse
+o. Mutationsprotokoll
+Mutationsarten
+Benutzer/in
+Mutationsdatum
+Ereignisdatum
+
+ZEMIS-Datenfelder
+
+II
+
+B
+B
+B
+B
+B
+B
+B
+B
+B B
+
+A
+A
+B
+B
+B
+
+B
+B
+A
+A
+A
+A
+A
+A
+A
+
+B A B B A
+B A B B A
+B A B A B
+
+A
+A
+A
+A
+A
+A
+A
+B
+A
+A
+
+A
+
+A A A A A
+
+A
+A
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+
+A
+A
+A
+A
+
+KIGA
+
+A A A A A
+A A A A A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
 A
 A
 A
@@ -4655,18 +4770,193 @@ B
 
 A
 
+III IV
+
+FREPO
+*
+
+BFM-Partner
+
+B B
+
+B B
+
+I
+
+BFM*
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+GREPO KAPO
+*
+
+ZstB
+II
+
+III IV
+
+A
+A
+A
+A
+A
+
+A
+A
+A A A A A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+BVGer ZAS
+I
+
+A
+A
+A A
+A A
+A A
+A
+A
+A A A A
+A A A A A
+
+A
+A
+A
+A
+A
+
+A A A
+
+I
+
+Fedpol
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+AV
+*
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
 EDA
 *
 
-ARK
+A
+A
+A
 
+A
+A
+
+A
+A
 A
 
 A
 
-BJ
+A
+
+A
+A
+A
+
+A
+
+BVGer BJ
+II
 
 KOM
+
+A
+
+A
+
+A
+A
 
 A
 A
@@ -4679,6 +4969,20 @@ BÜG
 
 EFK
 
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 SOZ
 
 KSt
@@ -4687,514 +4991,148 @@ KSt
 
 I
 
-29
-
-A
-A
-
-A B A A
-A B A A
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A B B A
-
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-B
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-
-GREPO KAPO
-*
-
-A
-A
-B
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B B
-
-B
-B
-A
-A
-
-A
-A
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-B
-A
-
-A
-
-A A A A
-
-KIGA
-
-A
-A
+31
 
 III IV
 
 FREPO
 *
 
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A B B A
+A
+A
+
+A B A A
+
+A
+
+A
+
+A B A A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+
+A B A A
+
+A
+A
+
+A
+
+A B A A
+A B A A
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+
+GREPO KAPO
+*
+
+A B B A
+
+KIGA
+
 BFM-Partner
 
-A A A A
-A A A A
+A B A A
 
 II
 
 BFM*
 
-Ausstelldatum
-A
-ausstellende und anA
-tragsstellende Behörde
-Art der Verfügung
-A
-3. Asylbereich
-a. Personalien
-Foto
-A
-Unterschrift
-A
-Religion
-B
-Muttersprache
-B
-Ethnische Gruppe
-B
-Geburtsnationalität
-B
-Geburtsort
-B
-Herkunftscode
-B
-Vornamen und Namen B
-der Eltern
-Eigenmittel
-B
-Garantieerklärung
-B
-Adressen
-B
 Identitätskategorien
 B
 (NINA-Code)
 b. Heimatliche Urkunden
-Klassifizierung (Origi- B
-nal, Kopie, …)
+Klassifizierung
+B
+(Original, Kopie, …)
 c. Verfahren
 Allgemeines:
 Geschäftsart
 B
 Erledigungsart
 B
-
-ZEMIS-Datenfelder
-
-ZEMIS-Verordnung
-
-ZstB
-II
-
-III IV
-
-A
-A
-A
-A
-A
-
-A A A A A
-A A A A A
-
-A A A A A
-
-A
-A
-A A A A A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-
-BD
-EJPD
-
-A
-A
-A A
-A A
-A A
-A
-A
-A A A A
-A A A A A
-
-A
-A
-A
-A
-A
-
-A A A
-
-I
-
-Fedpol
-
-A
-
-A
-
-A
-A
-
-ZAS
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-AV
-*
-
-A
-A
-
-A
-
-A
-A
-
-EDA
-*
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-ARK
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-BJ
-
-KOM
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-BÜG
-
-A
-A
-
-EFK
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-SOZ
-
-A
-A
-
-KSt
-
-142.513
-
-I
-
-30
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A B B A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A B A A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A B A A
-
-B
-B
-B
-B
-B
-B
-
-A
-
-A
-
-A
-
-A B A A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-
-A B A A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-GREPO KAPO
-*
-
-A B A A
-A B A A
-
-KIGA
-
-A
-
-III IV
-
-FREPO
-*
-
-BFM-Partner
-
-A B A A
-A B A A
-
-II
-
-BFM*
-
 Stand des Verfahrens
 B
 Namen und Adressen
@@ -5211,8 +5149,9 @@ Fristen
 B
 Bemerkungscode
 B
-Datum Beschwerdeein- B
-gang- und erledigung
+Datum BeschwerdeB
+eingang und
+-erledigung
 zuständiger SAB
 A
 Fingerabdruck-Abnahme:
@@ -5221,44 +5160,19 @@ Prozesskontrollnummer B
 Ort und Datum der
 B
 Fingerabdruckabnahme
-Zuweisung / Verteilung:
-Erledigungsdatum
-B
-Zuweisungsentscheid
-Mutationsgrund
-B
-Verteilkanton
-B
-Verteildatum
-B
-Anrechnen ja/nein
-B
-Kommentarzeile
-B
-Sachbearbeiter
-B
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 ZstB
 II
 
 III IV
 
-BD
-EJPD
+BVGer ZAS
+I
 
-A
-A
-A
-A
-A
-A
-
-A
-A
 A
 A
 A
@@ -5268,6 +5182,9 @@ A
 A
 A
 A
+
+A
+A
 A
 A
 
@@ -5275,17 +5192,6 @@ A
 A
 A
 A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A A A A A
 
 A A B A A
 
@@ -5303,15 +5209,17 @@ A A A A A
 A A A A A
 A A A A A
 
-A A A A A
+A
+A
+A
+A
+
 A A A A A
 
 I
 
 Fedpol
 
-ZAS
-
 A
 
 A
@@ -5321,6 +5229,8 @@ A
 
 A
 
+A
+A
 A
 
 AV
@@ -5336,20 +5246,13 @@ A
 A
 
 A
+A
+A
 
 EDA
 *
 
 A
-A
-A
-A
-A
-A
-
-A
-
-A
 
 A
 
@@ -5367,16 +5270,13 @@ A
 
 A
 A
-
-ARK
-
+A
 A
 
 A
 
 A
 
-A
 A
 
 A
@@ -5385,9 +5285,19 @@ A
 A
 
 A
+
+A
 A
 
-BJ
+A
+A
+A
+A
+
+A
+
+BVGer BJ
+II
 
 KOM
 
@@ -5402,6 +5312,8 @@ A
 
 A
 
+A
+A
 A
 
 BÜG
@@ -5418,19 +5330,12 @@ A
 A
 
 A
+A
+A
 
 EFK
 
 A
-A
-A
-A
-A
-A
-
-A
-
-A
 
 A
 
@@ -5443,6 +5348,10 @@ A
 A
 
 A
+A
+A
+A
+
 A
 
 SOZ
@@ -5456,6 +5365,8 @@ A
 
 A
 
+A
+A
 A
 
 KSt
@@ -5477,12 +5388,26 @@ KIGA
 
 BFM-Partner
 
-31
+32
 
 A
 A
 
 A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
 
 A
 A
@@ -5493,8 +5418,59 @@ A
 A
 A
 
-ARK
+A
+A
+A
+A
+A
+A
 
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A A A A A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+BVGer BJ
+II
+
+A A A A
+A A A A
+A A A A
 A
 A
 
@@ -5503,50 +5479,68 @@ EDA
 
 A
 A
+A
 
-A
-A
-A
-A
-A
+III IV
 
 AV
 *
 
 A
-
-III IV
-
-ZAS
-
-A A A A A
+A
+A
+A
+A
+A
 
 II
 
-BD
-EJPD
+BVGer ZAS
+I
 
+A
+A
+A
+A
+A
 A
 
 I
 
 Fedpol
 
-A A A A
-A A A A
-A A A A
-A
-A
+A A A A A
 
 ZstB
 
-A
-A
 A
 
 GREPO KAPO
 *
 
+Zuweisung/Verteilung:
+Erledigungsdatum
+B A B A A
+A
+Zuweisungsentscheid
+Mutationsgrund
+B A B A A
+A
+Verteilkanton
+B A B A A
+A
+Verteildatum
+B A B A A
+A
+Anrechnen ja/nein
+B A B A A
+A
+Kommentarzeile
+B A B A A
+A
+Sachbearbeiter
+B A B A A
+A
 Ausweis Asylbereich:
 Kategorie
 B A B A B
@@ -5571,24 +5565,16 @@ A
 Rückerstattungspflicht und Sicherheitsleistungen («Sirück»):
 Konto eröffnen
 B A B A A
-Datum Befreiung von
-B A B A A
+Datum Befreiung von B A B A A
 der Sicherheitsleistungspflicht
-Datum Wiederaufnahme B A B A A
+Datum WiederaufB A B A A
+nahme
 Sachbearbeiter
 B A B A A
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
-
-A
-
-A
-A
-A
-
-BJ
+Bürgerrecht. Niederlassung. Aufenthalt
 
 KOM
 
@@ -5600,17 +5586,27 @@ A
 EFK
 
 A
-A
-
-A
-A
 
 A
 
 A
 A
+
+A
+
 A
 A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
 A
 
 SOZ
@@ -5621,7 +5617,7 @@ KSt
 
 142.513
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 Anhang 2
 (Art. 13 Abs. 2)
@@ -5688,8 +5684,6 @@ Stand des Verfahrens
 Zugewiesener Kanton
 Datum Geschäftseröffnung
 
-32
-
 Bk
 Bk
 
@@ -5697,45 +5691,6 @@ Bk
 Bk
 Bk
 Bk
-
-ZEMIS-Verordnung
-
-142.513
-Anhang 3
-(Art. 24)
-
-Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Verordnung vom 20. April 198343 über das Zustimmungsverfahren
-im Ausländerrecht
-Art. 2
-...
-
-2. Verordnung vom 22. Mai 200244 über die Einführung
-des freien Personenverkehrs
-Art. 9 Abs. 2
-...
-
-3. Gebührenverordnung ANAG vom 20. Mai 198745
-Art. 13 Abs. 2 Einleitung, erster Satz und Bst. b
-...
-
-4. Asylverordnung 2 vom 11. August 199946 über Finanzierungsfragen
-Art. 18 Abs. 2
-...
-Art. 29 Abs. 1
-...
-
-43
-44
-45
-46
-
-SR 142.202. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 142.203. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 142.241. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 142.312. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 33
 
@@ -5743,18 +5698,60 @@ SR 142.312. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+Anhang 3
+(Art. 24)
+
+Änderung bisherigen Rechts
+Die nachstehenden Verordnungen werden wie folgt geändert:
+
+1. Verordnung vom 20. April 198347 über das Zustimmungsverfahren
+im Ausländerrecht
+Art. 2
+...
+
+2. Verordnung vom 22. Mai 200248 über die Einführung
+des freien Personenverkehrs
+Art. 9 Abs. 2
+...
+
+3. Gebührenverordnung ANAG vom 20. Mai 198749
+Art. 13 Abs. 2 Einleitung, erster Satz und Bst. b
+...
+
+4. Asylverordnung 2 vom 11. August 199950 über Finanzierungsfragen
+Art. 18 Abs. 2
+...
+Art. 29 Abs. 1
+...
+
+47
+48
+49
+50
+
+34
+
+SR 142.202. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 142.203. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 142.241. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 142.312. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+ZEMIS-Verordnung
+
+142.513
+
 Art. 30 Abs. 2
 ...
 Art. 31 Abs. 1
 ...
 
-5. Asylverordnung 3 vom 11. August 199947 über die Bearbeitung
+5. Asylverordnung 3 vom 11. August 199951 über die Bearbeitung
 von Personendaten
 Art. 1 Abs. 1 Bst. a und b; 6–8; 11 und 12 Abs. 2, 4 und 5; 14 Abs. 1
 sowie die Anhänge 1 und 2
 Aufgehoben
 
-6. AUPER-Verordnung vom 18. November 199248
+6. AUPER-Verordnung vom 18. November 199252
 Ingress
 ...
 Art. 2 Abs. 2
@@ -5769,54 +5766,11 @@ Art. 7 Bst. c und f
 Aufgehoben
 Art. 8 Abs. 3, 4 und 5
 Aufgehoben
-47
-48
-
-34
-
-SR 142.314
-SR 142.315. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-ZEMIS-Verordnung
-
-142.513
-
-Art. 18 Abs. 4
-...
-Anhang 1
-...
-
-7. Verordnung vom 21. November 200149 über die Bearbeitung
-erkennungsdienstlicher Daten
-Art. 12
-...
-Art. 13 Abs. 1 Bst. b und c
-b. ...
-c. Aufgehoben
-
-8. Verordnung vom 30. Juni 199350 über die Durchführung
-von statistischen Erhebungen des Bundes
-Anhang
-…
-
-9. Verordnung vom 13. Januar 199951 über die eidgenössische
-Volkszählung 2000
-Art. 26 Abs. 1 erster Satz und Abs. 2 Einleitungssatz und Bst. c
-...
-
-10. Verordnung vom 30. Juni 199352 über das Betriebs- und
-Unternehmensregister
-Anhang
-…
-49
-50
 51
 52
 
-SR 361.3. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 431.012.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 431.112.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 431.903. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 142.314
+SR 142.315. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 35
 
@@ -5824,28 +5778,33 @@ SR 431.903. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-11. Verordnung vom 21. Mai 200353 über die in die Schweiz entsandten
-Arbeitnehmerinnen und Arbeitnehmer
-Art. 6 Abs. 8
+Art. 18 Abs. 4
 ...
+Anhang 1
+...
+
+7. Verordnung vom 21. November 200153 über die Bearbeitung
+erkennungsdienstlicher Daten
+Art. 12
+...
+Art. 13 Abs. 1 Bst. b und c
+b. ...
+c. Aufgehoben
+
+8. Verordnung vom 30. Juni 199354 über die Durchführung
+von statistischen Erhebungen des Bundes
 Anhang
-Aufgehoben
+…
 
-12. Verordnung vom 6. Oktober 198654 über die Begrenzung der
-Zahl der Ausländer
-Art. 47 Abs. 1 und 3
+9. Verordnung vom 13. Januar 199955 über die eidgenössische
+Volkszählung 2000
+Art. 26 Abs. 1 erster Satz und Abs. 2 Einleitungssatz und Bst. c
 ...
 
-13. Verordnung vom 12. April 199555 über die Beiträge des Bundes
-zur Prämienverbilligung in der Krankenversicherung
-Art. 10a Bst. a
-...
-
-14. Verordnung vom 25. August 200456 über die Meldestelle
-für Geldwäscherei
-Art. 5 Abs. 1 Bst. b
-...
-
+10. Verordnung vom 30. Juni 199356 über das Betriebs- und
+Unternehmensregister
+Anhang
+…
 53
 54
 55
@@ -5853,7 +5812,51 @@ Art. 5 Abs. 1 Bst. b
 
 36
 
+SR 361.3. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 431.012.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 431.112.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 431.903. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+ZEMIS-Verordnung
+
+142.513
+
+11. Verordnung vom 21. Mai 200357 über die in die Schweiz entsandten
+Arbeitnehmerinnen und Arbeitnehmer
+Art. 6 Abs. 8
+...
+Anhang
+Aufgehoben
+
+12. Verordnung vom 6. Oktober 198658 über die Begrenzung der
+Zahl der Ausländer
+Art. 47 Abs. 1 und 3
+...
+
+13. Verordnung vom 12. April 199559 über die Beiträge des Bundes
+zur Prämienverbilligung in der Krankenversicherung
+Art. 10a Bst. a
+...
+
+14. Verordnung vom 25. August 200460 über die Meldestelle
+für Geldwäscherei
+Art. 5 Abs. 1 Bst. b
+...
+
+57
+58
+59
+60
+
 SR 823.201. Die hiernach aufgeführten Änd. ist eingefügt im genannten Erlass.
 SR 823.21. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 832.112.4. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 955.23. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+37
+
+142.513
+
+38
+
+Bürgerrecht. Niederlassung. Aufenthalt
