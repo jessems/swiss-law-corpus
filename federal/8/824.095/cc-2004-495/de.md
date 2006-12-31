@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Verordnung vom 30. Juni 2004 über das Informationssystem des Zivildienstes"
 lang: "de"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20040901-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 824.095
 
-vom 30. Juni 2004 (Stand am 10. August 2004)
+vom 30. Juni 2004 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 80 Absatz 4 und 80a Absatz 4 des Zivildienstgesetzes
@@ -244,17 +244,16 @@ h.
 
 den Militärgerichtsbehörden zur Berücksichtigung in einem hängigen Militärgerichtsverfahren wegen Militärdienstverweigerung und zur Kontrollführung über den Abschluss der Arbeitsleistung;
 
-3
-
-824.095
-
-Arbeitsleistung im öffentlichen Interesse
-
 i.
 
 der zuständigen Militärbehörde zur Kontrollführung über die erbrachten
 bzw. noch nicht erbrachten Arbeitsleistungen und zur zeitlichen Koordination von Aufgeboten an arbeitspflichtige Personen, die nicht aus der Armee
 ausgeschlossen worden sind;
+3
+
+824.095
+
+Arbeitsleistung im öffentlichen Interesse
 
 j.
 
@@ -275,6 +274,8 @@ erfolgter Adressermittlung;
 
 m. dem Eidgenössischen Finanzdepartement, der Schweizerischen Post, der
 SBB und dem ETH-Rat zur Behandlung von Schadenersatzbegehren;
+
+2
 
 4
 
@@ -320,10 +321,6 @@ v.
 
 den zivildienstpflichtigen Personen und den Einsatzbetrieben zur Vorbereitung von Einsätzen mit Hilfe des Einsatzinformationssystems;
 
-Informationssystem des Zivildienstes
-
-824.095
-
 w.
 
 den Beratungsstellen für den Zivildienst zur Unterstützung der Suche nach
@@ -334,7 +331,13 @@ x.
 den Arbeitgebern von zivildienstleistenden Personen zur Feststellung der
 Unkündbarkeit des Arbeitsvertrags während der Sperrfristen nach Artikel 336c Absatz 1 Buchstabe a des Obligationenrechts2;
 
+SR 220
+
+Informationssystem des Zivildienstes
+
 y.
+
+824.095
 
 den Mitgliedern der Anerkennungskommission zur Erfüllung ihrer Aufgaben
 nach Massgabe der Verordnung vom 5. Dezember 20033 über die Kommissionen des Zivildienstes.
@@ -390,12 +393,19 @@ Personen und Institutionen, welche an ZIVI+ beteiligt sind.
 und den beigezogenen privaten Personen und Institutionen.
 3 Sie erteilt die individuellen Bearbeitungsrechte für ZIVI+.
 
-2
+3. Abschnitt: Datenschutz und Datensicherheit
+Art. 11
+
+Sorgfaltspflichten
+
+1 Die an ZIVI+ beteiligten Behörden sorgen in ihrem Bereich dafür, dass die Perso-
+
+nendaten vorschriftsgemäss bearbeitet werden.
+
 3
 4
 5
 
-SR 220
 SR 824.013
 SR 824.091
 SR 824.013
@@ -406,14 +416,6 @@ SR 824.013
 
 Arbeitsleistung im öffentlichen Interesse
 
-3. Abschnitt: Datenschutz und Datensicherheit
-Art. 11
-
-Sorgfaltspflichten
-
-1 Die an ZIVI+ beteiligten Behörden sorgen in ihrem Bereich dafür, dass die Perso-
-
-nendaten vorschriftsgemäss bearbeitet werden.
 2 Die mit Vollzugsaufgaben betrauten privaten Personen und Institutionen sorgen in
 
 ihrem Bereich dafür, dass die Personendaten vorschriftsgemäss bearbeitet werden.
@@ -451,28 +453,19 @@ Löschungsrecht, sind bei der Vollzugsstelle geltend zu machen und richten sich 
 den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 19928 über den Datenschutz
 (DSG) und nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 19689.
 
-6
-7
-8
-9
-
-6
-
-SR 235.11
-SR 172.010.58
-SR 235.1
-SR 172.021
-
-Informationssystem des Zivildienstes
-
-824.095
-
 4. Abschnitt: Aufbewahrung, Archivierung, Statistik
 Art. 14
 
 Aufbewahrungsdauer und Archivierung
 
 1 Während fünf Jahren werden aufbewahrt:
+
+6
+7
+8
+9
+
+6
 
 a.
 
@@ -482,6 +475,15 @@ Zivildienst- bzw. ihrer Arbeitspflicht;
 b.
 
 die Daten über Einsatzbetriebe ab dem Wegfall ihrer Anerkennung;
+
+SR 235.11
+SR 172.010.58
+SR 235.1
+SR 172.021
+
+Informationssystem des Zivildienstes
+
+824.095
 
 c.
 
@@ -521,116 +523,46 @@ für die Anschaffung und den Betrieb ihrer Geräte und für die benötigte Softw
 Die Vollzugsstelle legt die Bedingungen fest, welche diese Geräte und die Software
 erfüllen müssen.
 
-10
-
-SR 235.1
-
-7
-
-824.095
-
-Arbeitsleistung im öffentlichen Interesse
-
 6. Abschnitt: Schlussbestimmungen
 Art. 17
 1 Die Verordnung vom 14. August 199611.über das Informationssystem des Zivildienstes wird aufgehoben.
 2 Diese Verordnung tritt am 1. September 2004 in Kraft.
 
+10
 11
+
+SR 235.1
+[AS 1996 2461, 1997 2779 Ziff. II 57, 1998 2530]
+
+7
+
+1
 
 8
 
-[AS 1996 2461, 1997 2779 Ziff. II 57, 1998 2530]
+12
 
 1
 
-Adresse
-
-3
-
-4
-
-9
-
-Name
-
-Vorname
-
-2
-
-System-Nummer des Gesuchstellers/der zivildienstpflichtigen
-Person
-
-1
-
-B
-
-B
-
-B
-
 A
 
-B
-
-B
-
-B
-
 A
-
-2
-
-B
-
-B
-
-B
 
 A
 
 3
 
-Anhang
-(Art. 6 Abs. 2)
-
-824.095
-
-A
-
-A
-
-A
-
 A
 
 4
-
-B
-
-B
-
-B
 
 A
 
 5
 
-B
-
-B
-
-B
-
 A
 
 6
-
-B
-
-B
-
-B
 
 A
 
@@ -638,65 +570,11 @@ A
 
 A
 
-A
-
-A
-
-A
-
 8
 
 A
 
-A
-
-A
-
-A
-
 9
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -713,6 +591,19 @@ A
 A
 
 10 11 12 13 14 15 16
+
+Bereinigt gemäss Ziff. II 90 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege
+(AS 2006 4705).
+
+System-Nummer des Gesuchstellers/der zivildienstpflichtigen
+Person
+
+2
+
+Anhang12
+(Art. 6 Abs. 2)
+
+824.095
 
 10 = Rechtsdienst Vollzugsstelle
 11 = Disposition Anhörungen
@@ -745,19 +636,34 @@ B = Bearbeiten (Ersteintragen und Mutieren)
 
 Personendaten im ZIVI+: Benützer und Berechtigung zur Bearbeitung
 
-Informationssystem des Zivildienstes
+Arbeitsleistung im öffentlichen Interesse
+
+Titel
+
+Zivilstand
+
+Heimatkanton
 
 AHV-Nummer
+
+6
+
+7
+
+8
 
 9
 
 B
+
+B
+
 B
 
 B
 
 B
-B
+
 B
 B
 B
@@ -769,12 +675,7 @@ B
 19 Status bei der Zulassung: Militärdienstpflichtiger,
 Stellungspflichtiger, Mitglied Religionsgemeinschaft.
 
-20 Wiedererwägungen wegen Nichteintreten bzw. Ablehnung
-des Gesuchs
-
-21 Fragebogen betreffend Zulassungsverfahren
-
-10
+9
 
 B
 B
@@ -800,23 +701,25 @@ für die gesuchstellende/zivildienstpflichtige Person
 
 B
 
-Heimatkanton
+Geburtsdatum
 
-8
+5
+
+B
 
 11 Notizfeld für Kontaktinfos
 
-Zivilstand
+Adresse
 
-7
-
-B
+4
 
 B
 
-Titel
+B
 
-6
+Vorname
+
+3
 
 B
 
@@ -825,6 +728,12 @@ B
 A
 
 A
+
+B
+
+B
+
+B
 
 B
 
@@ -878,7 +787,15 @@ B
 
 B
 
+B
+
 3
+
+A
+
+A
+
+A
 
 A
 
@@ -906,35 +823,21 @@ Beteiligte Organe
 
 10 Berufliche Tätigkeiten
 
-Geburtsdatum
+Name
 
-5
+2
 
 Daten
 
-Arbeitsleistung im öffentlichen Interesse
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
+Informationssystem des Zivildienstes
 
 5
+
+B
+
+B
+
+B
 
 B
 
@@ -984,15 +887,45 @@ B
 
 B
 
-B
-
-B
-
-B
-
-B
-
 7
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
 
 A
 
@@ -1029,6 +962,8 @@ A
 A
 
 8
+
+A
 
 A
 
@@ -1120,7 +1055,13 @@ A
 
 A
 
-B
+A
+
+A
+
+A
+
+A
 
 B
 
@@ -1135,6 +1076,30 @@ B
 B
 
 B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -1247,10 +1212,16 @@ A
 824.095
 
 B
+B
 
+B
+
+25 Bemerkungen zur Gesuchsistierung inkl. Zeitraum der Sistierung B
 B
 A
 B
+
+24 Bemerkungen zum Zulassungsgesuch
 
 26 Entscheid über Zulassungsgesuch
 
@@ -1265,9 +1236,6 @@ B
 B
 B
 B
-B
-B
-B
 
 33 Leistung zusätzlicher freiwilliger Diensttage
 
@@ -1275,13 +1243,7 @@ B
 
 35 Passfoto für Ausweise und SBB-Fahrkarten der zivildienstpflichtigen Person
 
-36 Bemerkungen zur zivildienstpflichtigen Person
-
-37 Neubeurteilung der Diensttauglichkeit
-
-38 Bemerkungen zur Diensttauglichkeit
-
-11
+10
 
 B
 
@@ -1305,13 +1267,9 @@ oder UO-Verweigerer
 
 B
 
-25 Bemerkungen zur Gesuchsistierung inkl. Zeitraum der Sistierung B
-
 B
 
-B
-
-B
+23 Involvierung Militärjustiz
 
 B
 
@@ -1334,26 +1292,23 @@ A
 B
 
 B
+B
 
+B
 B
 
 3
 B
 
-B
+21 Fragebogen betreffend Zulassungsverfahren
+22 Eingangsdatum des Zulassungsgesuchs und nachgereichter
+Unterlagen
 
 2
 
-24 Bemerkungen zum Zulassungsgesuch
-
-1
 B
 
-A
-
-A
-
-A
+1
 
 A
 
@@ -1373,16 +1328,12 @@ A
 
 Beteiligte Organe
 
-23 Involvierung Militärjustiz
-
-22 Eingangsdatum des Zulassungsgesuchs und nachgereichter
-Unterlagen
+20 Wiedererwägungen wegen Nichteintreten bzw. Ablehnung
+des Gesuchs
 
 Daten
 
-Informationssystem des Zivildienstes
-
-A
+Arbeitsleistung im öffentlichen Interesse
 
 A
 
@@ -1393,12 +1344,6 @@ A
 A
 
 5
-
-B
-
-B
-
-B
 
 B
 
@@ -1434,10 +1379,12 @@ B
 
 B
 
-7
+B
 B
 
-A
+B
+
+7
 
 A
 
@@ -1465,12 +1412,12 @@ A
 
 A
 
+A
 A
 
 A
 
 8
-A
 
 A
 
@@ -1499,19 +1446,11 @@ A
 A
 
 A
-
 A
 
 A
 
 9
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -1540,6 +1479,11 @@ A
 A
 
 A
+A
+
+A
+
+A
 
 B
 
@@ -1553,12 +1497,6 @@ B
 
 B
 
-B
-
-B
-
-B
-
 A
 
 A
@@ -1580,7 +1518,6 @@ A
 A
 
 A
-
 A
 
 A
@@ -1595,6 +1532,7 @@ A
 
 A
 
+A
 A
 
 A
@@ -1624,8 +1562,6 @@ A
 A
 
 10 11 12 13 14 15 16
-A
-A A
 
 824.095
 
@@ -1643,22 +1579,12 @@ B
 44 Dossier mit sämtlichen Dokumenten der zivildienstpflichtigen
 Person ohne Zulassungsdokumente
 
-B
-B
-B
-
-56 Gesuchsdaten für die Finanzhilfe
-
-57 Dossier des Einsatzbetriebes mit sämtlichen Dokumenten
-
-12
-
-B
-
 51 Interne Daten: Rechtsform, Rating, Finanzhilfe, Überprüfungen,
 Status, Beschreibung, Verfügungsadressat
 
-55 Anerkennungsentscheid
+11
+
+B
 
 B
 
@@ -1698,8 +1624,19 @@ B
 4. Gesuchstellende Institutionen/Einsatzbetriebe
 
 B
+B
 
 40 Zwangsaufgebot
+
+B
+
+38 Bemerkungen zur Diensttauglichkeit
+
+39 Vertrauensärztliche Untersuchung
+
+B
+
+37 Neubeurteilung der Diensttauglichkeit
 
 2
 B
@@ -1718,12 +1655,6 @@ B
 
 B
 
-B
-
-B
-
-B
-
 A
 
 B
@@ -1737,6 +1668,12 @@ B
 B
 
 A
+
+B
+
+B
+
+B
 
 B
 
@@ -1788,11 +1725,13 @@ A
 
 Beteiligte Organe
 
-39 Vertrauensärztliche Untersuchung
+36 Bemerkungen zur zivildienstpflichtigen Person
 
 Daten
 
-Arbeitsleistung im öffentlichen Interesse
+Informationssystem des Zivildienstes
+
+A
 
 5
 
@@ -1808,12 +1747,6 @@ B
 
 B
 
-B
-
-B
-
-B
-
 A
 
 B
@@ -1827,6 +1760,12 @@ B
 B
 
 A
+
+B
+
+B
+
+B
 
 B
 
@@ -1942,12 +1881,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
 B
 
 A
@@ -1956,11 +1889,11 @@ A
 
 A
 
-B
+A
 
-B
+A
 
-B
+A
 
 B
 
@@ -1993,6 +1926,22 @@ B
 B
 
 B
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -2012,11 +1961,7 @@ A
 
 824.095
 
-2
-
 B
-
-60 Inhalt des Fragebogens zur Kundenzufriedenheit
 
 61 Dossier mit sämtlichen Dokumenten den Einsatzbetrieb
 betreffend
@@ -2037,25 +1982,15 @@ B
 
 67 Stellungnahme Zulassungskommission
 
-68 Entscheid der Rekurskommission
+68 Entscheid des Bundesverwaltungsgerichts
 
 B
-B
-
-73 Stellungnahme Vollzugsstelle
-
-74 Entscheid der Rekurskommission
-
-13
-
-B
-B
-
-72 Verfügende Institution des angefochtenen Entscheids
 
 70 Anfechtungsgegenstand der Beschwerde
 
 71 Dispositiv des angefochtenen Entscheids
+
+12
 
 B
 B
@@ -2076,8 +2011,24 @@ B
 B
 B
 
+B
+
+58 Zuständigkeit des Regionalzentrums bzw. Zentralstelle für den
+Einsatzbetrieb
+
+60 Inhalt des Fragebogens zur Kundenzufriedenheit
+
+B
+
+57 Dossier des Einsatzbetriebes mit sämtlichen Dokumenten
+
 59 Inspektionsdaten
 
+B
+
+56 Gesuchsdaten für die Finanzhilfe
+
+2
 B
 
 1
@@ -2126,12 +2077,294 @@ B
 
 A
 
+A
+
+A
+
+A
+
 4
 
 Beteiligte Organe
 
-58 Zuständigkeit des Regionalzentrums bzw. Zentralstelle für den
-Einsatzbetrieb
+55 Anerkennungsentscheid
+
+Daten
+
+Arbeitsleistung im öffentlichen Interesse
+
+5
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+6
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+9
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+10 11 12 13 14 15 16
+
+824.095
+
+B
+B
+B
+
+77 Kommissionszugehörigkeit (Zulassung/Anerkennung)
+
+78 Sitzung Zulassungskommission
+
+79 Kommissionsentscheid
+
+80 Bemerkungen zur Verschiebung der Anhörung
+
+13
+
+81 Sitzung Anerkennungskommission
+
+B
+B
+
+76 Adressdaten der Kommissionsmitglieder
+
+B
+
+75 Zuständigkeit des Regionalzentrums für die Mitglieder der
+Zulassungskommission
+
+B
+
+B
+
+B
+
+74 Entscheid des Bundesverwaltungsgerichts
+
+6. Kommissionen
+
+B
+
+73 Stellungnahme Vollzugsstelle
+
+2
+B
+
+1
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+3
+
+A
+
+4
+
+Beteiligte Organe
+
+72 Verfügende Institution des angefochtenen Entscheids
 
 Daten
 
@@ -2149,21 +2382,9 @@ B
 
 B
 
-B
-
-B
-
-B
-
-B
-
-B
-
 6
 
 B
-
-A
 
 B
 
@@ -2176,20 +2397,6 @@ B
 B
 
 7
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -2233,20 +2440,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 9
 
 A
@@ -2269,18 +2462,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 B
 
 B
@@ -2299,23 +2480,13 @@ B
 
 B
 
+A
+
+A
+
+A
+
 B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -2330,172 +2501,11 @@ A
 A
 
 10 11 12 13 14 15 16
-A
 
 824.095
 
-B
-B
-B
-
-77 Kommissionszugehörigkeit (Zulassung/Anerkennung)
-
-78 Sitzung Zulassungskommission
-
-79 Kommissionsentscheid
-
-80 Bemerkungen zur Verschiebung der Anhörung
-
-14
-
-81 Sitzung Anerkennungskommission
-
-B
-B
-
-76 Adressdaten der Kommissionsmitglieder
-
-B
-
-1
-
-B
-
-B
-
-2
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-3
-
-A
-
-4
-
-Beteiligte Organe
-
-75 Zuständigkeit des Regionalzentrums für die Mitglieder der
-Zulassungskommission
-
-6. Kommissionen
-
-Daten
-
 Arbeitsleistung im öffentlichen Interesse
 
-5
-
-B
-
-B
-
-6
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-7
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-8
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-9
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13 14 15 16
+14
 
 824.095
