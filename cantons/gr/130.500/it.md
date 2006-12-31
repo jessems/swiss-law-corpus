@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.500"
 title: "Vollziehungsverordnung zur Verordnung des Bundesrates vom 22. Dezember 1980 über den Heimatschein"
 lang: "it"
-version: "2003-09-02"
-source: "https://www.lexfind.ch/tolv/50460/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50462/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9536"
 format: "pdf"
 ---
@@ -19,10 +19,12 @@ Art.
 Rilascio
 
 1 L'atto d'origine viene rilasciato dall'ufficio di stato civile del comune di attinenza e deve recare la sua firma.
+2
+
 2 Alle nuove persone che hanno acquistato la cittadinanza cantonale, l'atto d'origine può essere rilasciato soltanto dopo
 
-che la naturalizzazione sia stata comunicata per iscritto all'ufficio di stato civile del nuovo comune di attinenza da parte
-del Dipartimento di giustizia e polizia.
+che il Dipartimento abbia comunicato la naturalizzazione per iscritto all'ufficio di stato civile del nuovo comune di
+attinenza.
 3 Gli atti d'origine che per qualsiasi motivo hanno perduto la loro validità, devono essere restituiti immediatamente
 
 all'ufficio di stato civile del comune di attinenza.
@@ -35,10 +37,12 @@ Art.
 
 Legalizzazione, controllo
 
-1 ... 2
-2 3 L'ufficio di stato civile deve tenere un elenco aggiornato sugli atti d'origine. Inoltre, la consegna di un atto d'origine
+1 ... 3
+2
 
-dev'essere annotata sul registro delle famiglie nella rubrica "foglio dei genitori o fogli successivi" con indicazione del
+4 L'ufficio di stato civile deve tenere un elenco aggiornato sugli atti d'origine. Inoltre, la consegna di un atto d'origine
+
+dev'essere annotata sul registro delle famiglie nella rubrica «foglio dei genitori o fogli successivi» con indicazione del
 numero (ad esempio H 86), rispettivamente nel registro elettronico dello stato civile, nel punto previsto.
 Art.
 
@@ -48,7 +52,7 @@ Deposito
 
 1 L'atto d'origine dev'essere depositato presso il comune di domicilio (art. 9 dell'ordinanza governativa sulla dimora e il
 
-domicilio dei cittadini svizzeri). 4
+domicilio dei cittadini svizzeri). 5
 2 Al momento dell'abbandono del domicilio la restituzione dell'atto d'origine non può in alcun modo essere subordinata al
 
 pagamento di imposte arretrate oppure di altre pretese del comune o del Cantone, ad eccezione delle tasse dovute per i
@@ -56,35 +60,39 @@ documenti di legittimazione.
 3 Gli atti d'origine che per un qualsiasi motivo non vengono ritirati dal titolare al momento dell'abbandono di domicilio,
 
 devono essere rimessi all'ufficio di stato civile del comune di attinenza.
-4 5
-
 Art.
+
+4 6
 
 Perdita
 
 In caso di perdita di un atto d'origine, un nuovo documento può essere rilasciato solo dopo dichiarazione scritta del
 titolare con cui attesta di non essere più in possesso di un atto d’origine.
-5 6
-
 Art.
+
+5 7
 
 Tasse
 
 Si riscuotono le seguenti tasse:
 a)
 
-per il rilascio di un atto d'origine: fr. 20.–;
+per il rilascio di un atto d'origine:
 
 b)
 
-... 7
+... 8
 
 c)
 
 per comunicazioni in caso di cittadinanza multipla:
-ciascuna fr. 5.–.
+ciascuna
 
-2 ... 8
+fr. 20.–;
+
+fr. 5.–.
+
+2 … 9
 
 Art.
 
@@ -94,7 +102,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o luglio 1981 e sostituisce tutte le forme e i decreti in contrasto, in modo
 particolare il Regolamento concernente il rilascio, la restituzione e l'annullamento delle fedi d'origine del 23 febbraio
-1940. 9
+1940. 10
 Note finali
 1
 
@@ -102,32 +110,36 @@ RS 143.12
 
 2
 
-Abrogato giusta DG del 19 mag. 1998
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4280; entrato in vigore il 1° gen. 2007
 
 3
 
-Testo giusta DG del 2 set. 2003
+Abrogazione giusta DG del 19 mag. 1998
 
 4
 
-Questa ordinanza nel frattempo è stata abrogata; vedi ora CSC 130.200
+Testo giusta DG del 2 set. 2003
 
 5
 
-Testo giusta DG del 2 set. 2003
+Questa ordinanza nel frattempo è stata abrogata; vedi ora CSC 130.200
 
 6
 
-Testo giusta DG del 12 mar. 2002
+Testo giusta DG del 2 set. 2003
 
 7
 
-Abrogazione giusta DG del 2 set. 2003
+Testo giusta DG del 12 mar. 2002
 
 8
 
 Abrogazione giusta DG del 2 set. 2003
 
 9
+
+Abrogazione giusta DG del 2 set. 2003
+
+10
 
 PDG, 30 e modifiche secondo l'indice
