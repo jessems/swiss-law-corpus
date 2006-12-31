@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Strahlenschutzgesetz vom 22. März 1991 (StSG)"
 short: "StSG"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20050201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Strahlenschutzgesetz
 814.50
 
 (StSG)
-vom 22. März 1991 (Stand am 28. Dezember 2004)
+vom 22. März 1991 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24quinquies, 24septies, 27sexies, 64 und 64bis
@@ -134,11 +134,21 @@ Sachkunde
 können, sind nur sachkundigen Personen gestattet.
 2 Der Bundesrat legt die Anforderungen an die Sachkunde dieser Personen fest.
 
+Art. 7
+
+Kommissionen
+
+1 Der Bundesrat setzt folgende beratende Kommissionen ein:
+
+a.
+
 7
 8
 9
 
 2
+
+Kommission für Strahlenschutz und Überwachung der Radioaktivität;
 
 Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
 seit 1. Dez. 2005 (SR 732.1).
@@ -147,19 +157,9 @@ SR 732.44
 
 Strahlenschutzgesetz
 
-Art. 7
+b.
 
 814.50
-
-Kommissionen
-
-1 Der Bundesrat setzt folgende beratende Kommissionen ein:
-
-a.
-
-Kommission für Strahlenschutz und Überwachung der Radioaktivität;
-
-b.
 
 Kommission für AC-Schutz.10
 
@@ -205,7 +205,13 @@ Ermittlung der Strahlendosis
 den strahlenexponierten Personen muss die Strahlendosis durch geeignete
 Methoden ermittelt werden.
 
+2 Der Bundesrat regelt die Ermittlung der Strahlendosis. Er bestimmt insbesondere:
+
+a.
+
 10
+
+bei welchen Personen die Strahlenexposition individuell zu messen ist (Personendosimetrie);
 
 Fassung gemäss Anh. Ziff. II 9 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
@@ -216,12 +222,6 @@ Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
 814.50
 
 Schutz des ökologischen Gleichgewichts
-
-2 Der Bundesrat regelt die Ermittlung der Strahlendosis. Er bestimmt insbesondere:
-
-a.
-
-bei welchen Personen die Strahlenexposition individuell zu messen ist (Personendosimetrie);
 
 b.
 
@@ -257,11 +257,12 @@ Art. 14
 
 Bekanntgabe von medizinischen Daten
 
-1 Der mit der medizinischen Untersuchung beauftragte Arzt gibt der Aufsichtsbe-
+1 Der
 
-hörde die Daten bekannt, die für die medizinische Überwachung und das Erstellen
+mit der medizinischen Untersuchung beauftragte Arzt gibt der Aufsichtsbehörde die Daten bekannt, die für die medizinische Überwachung und das Erstellen
 von Statistiken notwendig sind. Die Aufsichtsbehörde darf diese Daten weder zu
 anderen Zwecken verwenden noch sie an Dritte weitergeben.
+
 2 Der
 
 Bundesrat bestimmt, welche Daten der Aufsichtsbehörde bekanntzugeben
@@ -279,17 +280,7 @@ son. Diese muss jedoch die Grundsätze des Strahlenschutzes nach den Artikeln 8
 und 9 beachten.
 3 Der Bundesrat erlässt Bestimmungen zum Schutz der Patienten.
 
-11
-
-4
-
-SR 832.20
-
-Strahlenschutzgesetz
-
 Art. 16
-
-814.50
 
 Verantwortlichkeit in Betrieben
 
@@ -298,6 +289,16 @@ Verantwortlichkeit in Betrieben
 antwortlich, dass die Strahlenschutzvorschriften eingehalten werden. Sie haben zu
 diesem Zweck eine angemessene Zahl von Sachverständigen einzusetzen und diese
 mit den erforderlichen Kompetenzen und Mitteln auszustatten.
+11
+
+4
+
+SR 832.20
+
+Strahlenschutzgesetz
+
+814.50
+
 2 Alle im Betrieb tätigen Personen sind verpflichtet, die Betriebsleitung und die
 
 Sachverständigen bei Strahlenschutzmassnahmen zu unterstützen.
@@ -329,9 +330,9 @@ Grenzwerte fest.
 2 Er strebt dabei den gleichen Schutz der Gesundheit an wie bei anderen krebserre-
 
 genden Stoffen.
-3 Bei einer Gefährdung durch erhöhte Radioaktivität setzt der Bundesrat ereignisbe-
+3 Bei einer Gefährdung durch erhöhte Radioaktivität setzt der Bundesrat ereignis-
 
-zogene Grenzwerte fest.
+bezogene Grenzwerte fest.
 4 Werden Toleranz- und Grenzwerte überschritten, so sind Massnahmen nach dem
 
 Lebensmittelgesetz vom 9. Oktober 199212 zu ergreifen.
@@ -349,17 +350,7 @@ der Bevölkerung durch erhöhte Radioaktivität hervorrufen können.
 
 a.
 
-12
-
 sie erstellt bei einem Ereignis Prognosen über die Gefahren für die Bevölkerung;
-
-SR 817.0
-
-5
-
-814.50
-
-Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -371,6 +362,16 @@ c.
 sie ordnet bei unmittelbarer Gefährdung die erforderlichen Sofortmassnahmen an und überwacht den Vollzug.
 
 3 Der Bundesrat regelt die Einzelheiten. Er sorgt dafür, dass die Einsatzorganisation:
+
+12
+
+SR 817.0
+
+5
+
+814.50
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -438,19 +439,20 @@ andere Kantone anweisen, freie Mittel zur Verfügung zu stellen.
 3 Bund, Kantone und Gemeinden können für die Durchführung bestimmter Mass-
 
 nahmen auch private Organisationen beiziehen.
-6
-
-Strahlenschutzgesetz
-
 Art. 22
-
-814.50
 
 Notfallschutz
 
 1 Betriebe, bei denen der Austritt gefährlicher Mengen radioaktiver Stoffe in die
 
 Umgebung nicht auszuschliessen ist, sind im Bewilligungsverfahren zu verpflichten:
+
+6
+
+Strahlenschutzgesetz
+
+814.50
+
 a.
 
 auf ihre Kosten ein Alarmsystem für die gefährdete Bevölkerung einzurichten oder sich anteilmässig an den Kosten eines allgemeinen Alarmsystems
@@ -517,17 +519,16 @@ b.
 
 im Empfängerstaat eine geeignete, dem internationalen Stand von Wissenschaft und Technik entsprechende Kernanlage zur Verfügung steht;
 
-7
-
-814.50
-
-Schutz des ökologischen Gleichgewichts
-
 c.
 
 die Durchfuhrstaaten der Durchfuhr zugestimmt haben;
 
+7
+
+814.50
 d.
+
+Schutz des ökologischen Gleichgewichts
 
 der Absender mit dem Empfänger der radioaktiven Abfälle mit Zustimmung
 der vom Bundesrat bezeichneten Behörde verbindlich vereinbart hat, dass
@@ -929,27 +930,58 @@ Art. 4327
 
 Ungerechtfertigte Bestrahlung von Personen
 
-1 Mit Gefängnis oder mit Busse bis 100 000 Franken wird bestraft, wer vorsätzlich
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich
 
-jemanden einer offensichtlich ungerechtfertigten Strahlung aussetzt.
-2 Mit Zuchthaus oder mit Gefängnis wird bestraft, wer vorsätzlich jemanden einer
+jemanden einer offensichtlich ungerechtfertigten Strahlung aussetzt.28
+2 Mit Freiheitsstrafe oder Geldstrafe wird bestraft, wer vorsätzlich jemanden einer
 
-offensichtlich ungerechtfertigten Strahlung aussetzt, in der Absicht, dessen Gesundheit zu schädigen.
-3 Mit Gefängnis oder mit Busse wird bestraft, wer fahrlässig jemanden einer offen-
+offensichtlich ungerechtfertigten Strahlung aussetzt, in der Absicht, dessen Gesundheit zu schädigen.29
 
-sichtlich ungerechtfertigten Strahlung aussetzt.
-Art. 43a28
+25
+26
+
+27
+28
+29
+
+SR 172.021
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff.
+II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992
+288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
+Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art.
+11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003
+2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985
+Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art.
+131 Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
+seit 1. Dez. 2005 (SR 732.1).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+
+13
+
+814.50
+
+Schutz des ökologischen Gleichgewichts
+
+3 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer fahrlässig
+jemanden einer offensichtlich ungerechtfertigten Strahlung aussetzt.30
+
+Art. 43a31
 
 Vorschriftswidriger Umgang mit radioaktiven Stoffen,
 ungerechtfertigte Bestrahlung von Sachen
 
-1 Mit Gefängnis oder mit Busse bis 100 000 Franken wird bestraft, wer vorsätzlich:
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
-25
-26
-27
-28
-
+lich:32
 a.
 
 radioaktive Stoffe in vorschriftswidriger Weise lagert, entsorgt oder an die
@@ -960,29 +992,15 @@ b.
 fremde Sachen von erheblichem Wert einer offensichtlich ungerechtfertigten
 Strahlung aussetzt, in der Absicht, ihre Brauchbarkeit zu beeinträchtigen.
 
-SR 172.021
-SR 173.110
-Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
-seit 1. Dez. 2005 (SR 732.1).
-Eingefügt durch Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
-seit 1. Dez. 2005 (SR 732.1).
+2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.33
 
-13
-
-814.50
-
-Schutz des ökologischen Gleichgewichts
-
-2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs Monaten oder
-
-Busse.
 Art. 44
 
 Übertretungen
 
-1 Mit Haft oder mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
+1 Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:34
 
-a.29 bewilligungspflichtige Handlungen ohne Bewilligung vornimmt, eine Bewilligung unrechtmässig erwirkt oder die in einer Bewilligung festgesetzten
+a.35 bewilligungspflichtige Handlungen ohne Bewilligung vornimmt, eine Bewilligung unrechtmässig erwirkt oder die in einer Bewilligung festgesetzten
 Bedingungen oder Auflagen nicht einhält;
 b.
 
@@ -1010,14 +1028,41 @@ gerichtete Verfügung verstösst.
 
 2 Der Bundesrat kann für Widerhandlungen gegen Vorschriften, die er für den Fall
 
-einer Gefährdung durch Radioaktivität erlässt, Haft oder Busse bis zu 20 000 Franken vorsehen.
+einer Gefährdung durch Radioaktivität erlässt, Busse bis zu 20 000 Franken vorsehen.36
+
+30
+31
+32
+33
+34
+35
+
+14
+
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Eingefügt durch Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
+seit 1. Dez. 2005 (SR 732.1).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
+seit 1. Dez. 2005 (SR 732.1).
+
+Strahlenschutzgesetz
+
 Art. 45
+
+814.50
 
 Anwendbarkeit des Verwaltungsstrafrechts
 
 1 Die besonderen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März
 
-197430 (Art. 14–18) sind anwendbar.
+197437 (Art. 14–18) sind anwendbar.
 2 Auf Widerhandlungen nach Artikel 43 sind die Artikel 6 und 7 des Bundesgesetzes
 
 über das Verwaltungsstrafrecht anwendbar.
@@ -1027,30 +1072,12 @@ Verfahren und Zuständigkeit
 
 1 Verbrechen und Vergehen nach den Artikeln 43 und 43a unterstehen der Bundes-
 
-strafgerichtsbarkeit.31
+strafgerichtsbarkeit.38
 2 Verstösse
 
 nach den Artikeln 44 und 45 Absatz 1 werden von der zuständigen
 Bewilligungs- oder Aufsichtsbehörde verfolgt und beurteilt. Für das Verfahren gilt
-das Verwaltungsstrafrechtsgesetz vom 22. März 197432.
-
-29
-30
-31
-32
-
-14
-
-Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
-seit 1. Dez. 2005 (SR 732.1).
-SR 313.0
-Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
-seit 1. Dez. 2005 (SR 732.1).
-SR 313.0
-
-Strahlenschutzgesetz
-
-814.50
+das Verwaltungsstrafrechtsgesetz vom 22. März 197439.
 
 7. Kapitel: Schlussbestimmungen
 Art. 47
@@ -1060,50 +1087,56 @@ Vollzug
 1 Der Bundesrat sorgt für den Vollzug und erlässt die Ausführungsbestimmungen.
 2 Er kann den Erlass von Vorschriften über den Strahlenschutz für Tätigkeiten, für
 
-die nach dem Kernenergiegesetz vom 21. März 200333 eine Bewilligung nötig ist, an
-das zuständige Departement oder an nachgeordnete Stellen übertragen. Er berücksichtigt dabei die Tragweite der Vorschriften.34
-3 Er kann die Kantone zum Vollzug beiziehen.35
+die nach dem Kernenergiegesetz vom 21. März 200340 eine Bewilligung nötig ist, an
+das zuständige Departement oder an nachgeordnete Stellen übertragen. Er berücksichtigt dabei die Tragweite der Vorschriften.41
+3 Er kann die Kantone zum Vollzug beiziehen.42
 
 Art. 48
 
 Änderung bisherigen Rechts
 
-1. Das Atomgesetz vom 23. Dezember 195936 wird wie folgt geändert:
+1. Das Atomgesetz vom 23. Dezember 195943 wird wie folgt geändert:
 Titel
+...
 
-...
-Art. 2 Abs. 1
-...
-Dritter Abschnitt (Art. 10 und 11)
-Aufgehoben
-Art. 38
-...
-2. Das Umweltschutzgesetz vom 7. Oktober 198337 wird wie folgt geändert:
-Art. 3 Abs. 2
-...38
-
-33
-34
-35
 36
 37
 38
+39
+40
+41
+42
+43
 
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+SR 313.0
+Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
+seit 1. Dez. 2005 (SR 732.1).
+SR 313.0
 SR 732.1
 Eingefügt durch Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft
 seit 1. Dez. 2005 (SR 732.1).
 Ursprünglich Abs. 2
 [AS 1960 541, 1983 1886 Art. 36 Ziff. 2, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933
 Art. 48 Ziff. 1, 1995 4954, 2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4].
-SR 814.01
-Betrifft nur den französischen Text.
 
 15
 
 814.50
-Art. 49
 
 Schutz des ökologischen Gleichgewichts
+
+Art. 2 Abs. 1
+...
+Dritter Abschnitt (Art. 10 und 11)
+Aufgehoben
+Art. 38
+...
+2. Das Umweltschutzgesetz vom 7. Oktober 198344 wird wie folgt geändert:
+Art. 3 Abs. 2
+...45
+Art. 49
 
 Übergangsbestimmung
 
@@ -1117,10 +1150,14 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199439
+Datum des Inkrafttretens: 1. Oktober 199446
 
-39
+44
+45
+46
 
 16
 
+SR 814.01
+Betrifft nur den französischen Text.
 BRB vom 22. Juni 1994 (AS 1994 1946; BBl 1988 II 181)
