@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "351.510"
 title: "Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen"
 lang: "de"
-version: "1974-06-06"
-source: "https://www.lexfind.ch/tolv/84376/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17079"
 format: "pdf"
 ---
@@ -41,8 +41,8 @@ Bestimmungen abgeändert oder ergänzt wird, entsprechende Anwendung.
 Bewilligung zur Aufstellung oder Abänderung eines Dampfkessels
 oder Dampfgefässes
 
-Zur Aufstellung eines Dampfkessels oder Dampfgefässes bedarf es einer Bewilligung des kantonalen Arbeitsamtes, soweit die Erteilung dieser Bewilligung nicht
-bundesrechtlich einer andern Instanz obliegt.
+Zur Aufstellung eines Dampfkessels oder Dampfgefässes bedarf es einer Bewilligung des kantonalen Arbeitsamtes, soweit die Erteilung dieser Bewilligung
+nicht bundesrechtlich einer andern Instanz obliegt.
 §3
 
 Bedienung der Dampfkessel und Dampfgefässe
@@ -58,8 +58,9 @@ Als Prüfungsstelle, welche die Verordnung im Namen des Regierungsrates vollzieh
 
 Zutritt von Amtspersonen
 
-Den Personen, die mit dem Vollzug dieser Verordnung betraut sind, ist der Zutritt zu den Kesseln und Gefässen jederzeit zu gestatten.
-SRSZ 31.1.2000
+Den Personen, die mit dem Vollzug dieser Verordnung betraut sind, ist der
+Zutritt zu den Kesseln und Gefässen jederzeit zu gestatten.
+SRSZ 1.2.2007
 
 1
 
@@ -115,7 +116,8 @@ Ist eine Explosion erfolgt, so ist der Betriebsinhaber verpflichtet, ohne Verzug
 dem zuständigen Bezirksamt und der Prüfungsstelle gleichzeitig Anzeige zu
 erstatten. Vor der amtlichen Untersuchung darf der durch den Unfall geschaffene Zustand nicht verändert werden, es sei denn zur Verhütung weiteren Schadens und zur Rettung von Personen.
 2
-Die Prüfungsstelle teilt das Ergebnis der Untersuchung dem Regierungsrat mit.
+Die Prüfungsstelle teilt das Ergebnis der Untersuchung dem Regierungsrat
+mit.
 § 12
 1
 
@@ -123,41 +125,46 @@ Kosten
 
 Die Kosten der in Ausführung dieser Verordnung vorgenommenen Untersuchungen fallen zu Lasten des Betriebsinhabers.
 2
-Das Nähere wird zwischen dem Regierungsrat und dem Schweizerischen Verein
-von Dampfkesselbesitzern vereinbart.
+Das Nähere wird zwischen dem Regierungsrat und dem Schweizerischen Verein von Dampfkesselbesitzern vereinbart.
 2
 
 351.510
 § 13
 
+4
+
 Strafbestimmungen
 
-Übertretungen dieser Verordnung unterliegen einer Busse von Fr. 5.- bis Fr.
-500.-, welche im Sinne der Verordnung über Verhängung von Geldbussen vom
-Gemeindepräsidenten ausgefällt wird.
+Übertretungen dieser Verordnung können mit Busse bis zu Fr. 500.-- bestraft
+werden.
 § 14
 
 Inkrafttreten der Verordnung
-
-Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft. Die beste4
-henden Vollziehungsvorschriften vom 2. Dezember 1898 und die bezügliche
 5
-Abänderung des § 4 vom 4. Juli 1905 sind aufgehoben.
+
+Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft. Die
+6
+bestehenden Vollziehungsvorschriften vom 2. Dezember 1898 und die bezügli7
+che Abänderung des § 4 vom 4. Juli 1905 sind aufgehoben.
 
 1
 
-GS 10-223 mit Abänderungen vom 22. März 1968 (GS 15-482) und vom 6. Juni 1974 (GS
-16-478); Ausdehnung des Anwendungsbereiches durch Kantonsratsbeschluss vom 23. November
-1938 (Abl 1938 780).
+GS 10-223 mit Änderungen vom 22. März 1968 (GS 15-482), vom 6. Juni 1974 (GS 16-478)
+und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61g); Ausdehnung des Anwendungsbereiches durch Kantonsratsbeschluss vom 23. November 1938 (Abl 1938 780).
 2
 Fassung vom 22. März 1968.
 3
-Fassung vom 6. Juni 1974.
 4
-GS 3-122.
 5
+6
+7
+
+Fassung vom 6. Juni 1974.
+Fassung vom 15. Februar 2006.
+Änderung vom 15. Februar 2006 ist am 1. Januar 2006 (Abl 2006 2090) in Kraft getreten.
+GS 3-122.
 GS 5-225.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 3
