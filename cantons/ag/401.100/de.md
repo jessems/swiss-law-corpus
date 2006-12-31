@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/221/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "pdf"
 ---
@@ -234,10 +234,15 @@ Schuleintritt.
 3
 Jedem Kind ist Gelegenheit zu geben, den Kindergarten während
 wenigstens eines Jahres zu besuchen.
+3bis
+Kinder mit Behinderungen können im Regelkindergarten gefördert
+werden, sofern deren Besuch mit geeigneter Unterstützung möglich und
+vertretbar ist. Der Regierungsrat regelt die Einzelheiten, insbesondere den
+Rahmen der Unterstützung. 1)
 4
 Eine Kindergartenabteilung darf auf die Dauer 24 Kinder nicht übersteigen.
 5
-… 1)
+… 2)
 6
 Die öffentlichen und privaten Kindergärten stehen unter staatlicher
 Aufsicht.
@@ -250,41 +255,40 @@ kann. Sie fördert jeden einzelnen Schüler und legt dabei gleiches Gewicht
 auf die Entwicklung seines Geistes, seines Gemütes und seiner körperlichen Fähigkeiten. Sie vermittelt dem Schüler die Grundausbildung.
 § 11
 Die Volksschule gliedert sich in die Primarschule von 5 Jahren und die Gliederung
-Oberstufe von 4 Jahren. 2)
-§ 12
-Aufbau und Gestaltung des Unterrichts sowie die Zahl der vorgeschrie- Unterricht
-benen und der freiwilligen Wochenstunden nehmen Rücksicht auf den
-Entwicklungsstand des Schülers; die Anforderungen richten sich nach der
-Vorbildung und dem Aufnahmevermögen der Altersstufe.
-1
+Oberstufe von 4 Jahren. 3)
 
-1) Aufgehoben durch Ziffer 4 des Gesetzes III zur Aufgabenteilung zwischen
+1) Eingefügt durch § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
 
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 131).
+2) Aufgehoben durch Ziffer 4 des Gesetzes III zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT III) vom 22. Februar 2005, in Kraft seit 1. Januar
 2006 (AGS 2005 S. 567).
-2) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
+3) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
 1998 S. 175).
 
 5
 
 401.100
 
-Schulgesetz
-
-Mädchen und Knaben steht das gleiche Fächerangebot offen; sie werden
-mit gleicher Pflicht- und mit gleicher Höchstzahl von Wochenstunden
-unterrichtet.
-2
+Unterricht
 
 Lehrplan
 
 Schülerzahl der
 Abteilungen
 
-Besondere
-schulische
-Bedürfnisse
+Schulgesetz
 
+§ 12
+1
+Aufbau und Gestaltung des Unterrichts sowie die Zahl der vorgeschriebenen und der freiwilligen Wochenstunden nehmen Rücksicht auf den
+Entwicklungsstand des Schülers; die Anforderungen richten sich nach der
+Vorbildung und dem Aufnahmevermögen der Altersstufe.
+2
+Mädchen und Knaben steht das gleiche Fächerangebot offen; sie werden
+mit gleicher Pflicht- und mit gleicher Höchstzahl von Wochenstunden
+unterrichtet.
 § 13
 1
 Der Lehrplan enthält die Fächergruppen: Deutsch, Fremdsprachen,
@@ -309,10 +313,6 @@ umfassen insbesondere die pädagogischen Kriterien, die regionale
 Verteilung der schulischen Angebote und die finanziellen Ressourcen. 4)
 1
 
-§ 15 5)
-1
-Für neu schulpflichtige Kinder, die den Anforderungen einer 1. Primarklasse voraussichtlich noch nicht zu genügen vermögen und für die ein
-Unterricht im Sinne von Absatz 2 oder eine Sonderschulung nicht angezeigt ist, sind Einschulungsklassen zu bilden.
 1) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
 2005 S. 254).
@@ -323,9 +323,6 @@ Unterricht im Sinne von Absatz 2 oder eine Sonderschulung nicht angezeigt ist, s
 4) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
 2005 S. 254).
-5) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. Oktober 2000 (AGS
-
-1998 S. 175, 191; 2000 S. 111).
 
 6
 
@@ -333,15 +330,28 @@ Schulgesetz
 
 401.100
 
+§ 15 1)
+1
+Für neu schulpflichtige Kinder, die den Anforderungen einer 1. Primar- Besondere
+klasse voraussichtlich noch nicht zu genügen vermögen und für die ein schulische
+Bedürfnisse
+Unterricht im Sinne von Absatz 2 oder eine Sonderschulung nicht angezeigt ist, sind Einschulungsklassen zu bilden.
 2
-Schüler, die insbesondere infolge von Lernbehinderungen dem ordentlichen Unterricht nicht zu folgen vermögen und für die eine Sonderschulung nicht angezeigt ist, sind in Kleinklassen oder mit heilpädagogischer
-Unterstützung in tragfähigen Regelklassen zu fördern.
+Schülerinnen und Schüler, die insbesondere infolge von Lernschwierigkeiten dem ordentlichen Unterricht nicht zu folgen vermögen
+und für die eine Sonderschulung nicht angezeigt ist, sind in Kleinklassen
+oder mit heilpädagogischer Unterstützung in tragfähigen Regelklassen zu
+fördern. 2)
 3
 Schüler, die infolge ihrer Fremdsprachigkeit dem ordentlichen Unterricht nicht zu folgen vermögen und für die keine andere Massnahme
 angezeigt ist, sind mit geeigneter Unterstützung in Regelklassen zu fördern.
 4
 Schüler mit besonderen Begabungen, die durch den ordentlichen Unterricht nicht genügend gefördert werden können und für die das Überspringen von Klassen nicht angezeigt ist, können in der Regelklasse mit geeigneter Unterstützung gefördert werden. Der Regierungsrat regelt die Einzelheiten.
-
+5
+Schülerinnen und Schüler mit Behinderungen, für die der Besuch des
+Unterrichts mit geeigneter Unterstützung möglich und vertretbar ist,
+können in Regel-, Einschulungs- oder Kleinklassen gefördert werden. Der
+Regierungsrat regelt die Einzelheiten, insbesondere den Rahmen der
+Unterstützung. 3)
 § 16
 1
 Die Gemeinden stellen den Schülern die Lehrmittel und das Schul- Lehrmittel
@@ -350,31 +360,41 @@ material unentgeltlich zur Verfügung.
 Sie stellen Musikinstrumente leihweise oder als Übungsgelegenheit zur
 Verfügung.
 3
-Der Regierungsrat legt die obligatorischen Lehrmittel fest. 1)
-§ 17
-Über den lehrplanmässigen Unterricht hinaus können die Gemeinden für Musikalische
-die Musikalische Grundschulung und die Aufgabenhilfe besondere Ein- Grundschulung;
-Aufgabenhilfe
-richtungen führen.
-§ 18 2)
-§ 18a 3)
-Die Schulpflege bestimmt für jede Abteilung einen hauptverantwortlichen Klassenlehrer
-Klassenlehrer.
+Der Regierungsrat legt die obligatorischen Lehrmittel fest. 4)
+1) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. Oktober 2000 (AGS
 
-1) Eingefügt durch § 3 Ziff. 10 des Gesetzes I zur Aufgabenteilung zwischen
+1998 S. 175, 191; 2000 S. 111).
+2) Fassung gemäss § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
 
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 131).
+3) Eingefügt durch § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 131).
+4) Eingefügt durch § 3 Ziff. 10 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 390).
-2) Aufgehoben durch Gesetz vom 17. März 1998, in Kraft seit 1. August 1998
-(AGS 1998 S. 175).
-3) Eingefügt durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 329).
 
 7
 
 401.100
 
 Schulgesetz
+
+Musikalische
+Grundschulung;
+Aufgabenhilfe
+
+§ 17
+Über den lehrplanmässigen Unterricht hinaus können die Gemeinden für
+die Musikalische Grundschulung und die Aufgabenhilfe besondere Einrichtungen führen.
+§ 18 1)
+
+Klassenlehrer
+
+§ 18a 2)
+Die Schulpflege bestimmt für jede Abteilung einen hauptverantwortlichen
+Klassenlehrer.
 
 2. Primarschule
 
@@ -387,7 +407,7 @@ Niveauunterricht
 Die Primarschule fördert das sprachliche Ausdrucksvermögen und die
 gestalterischen Fähigkeiten des Kindes. Sie macht es schrittweise mit
 Anforderungen der Schule vertraut und schafft Grundlagen für Urteilsfähigkeit sowie für selbstständiges Denken und Handeln.
-§ 20 1)
+§ 20 3)
 1
 Der Unterricht einer Abteilung ist in der Regel einer einzigen Lehrperson anvertraut; in begründeten Fällen kann das Departement Bildung,
 Kultur und Sport Ausnahmen bewilligen.
@@ -399,29 +419,15 @@ Lektionen und unter Berücksichtigung der Stundentafel erfolgen.
 3
 Textiles Werken und Musikalische Grundschulung werden von Fachlehrpersonen oder Fächergruppenlehrpersonen erteilt.
 
-3. Oberstufe
+1) Aufgehoben durch Gesetz vom 17. März 1998, in Kraft seit 1. August 1998
 
-Bildungsziel
-
-Organisation
-
-§ 21
-Die Oberstufe baut auf der Primarschule auf. Sie vermittelt eine allgemeine Bildung und vertieft und ergänzt damit die Grundlagen für Urteilsfähigkeit sowie für selbstständiges Denken und Handeln. Sie schafft bei
-allen Schülern die Voraussetzungen zur Aus- und Weiterbildung.
-§ 22 2)
-1
-Die Oberstufe wird in Oberstufenzentren zusammengefasst.
-2
-Ein Oberstufenzentrum umfasst mindestens 8 Abteilungen. Der Regierungsrat kann Ausnahmen beschliessen.
-3
-Die einzelnen Schulanlagen umfassen mindestens 4 Oberstufenabteilungen. 1)
-
-1) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-2) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
+(AGS 1998 S. 175).
+2) Eingefügt durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
 
 2002 S. 329).
+3) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
 
 8
 
@@ -429,84 +435,101 @@ Schulgesetz
 
 401.100
 
-Die Abteilungen der Oberstufe werden einklassig geführt. Das Departement Bildung, Kultur und Sport kann Ausnahmen beschliessen.
+3. Oberstufe
+§ 21
+Die Oberstufe baut auf der Primarschule auf. Sie vermittelt eine allge- Bildungsziel
+meine Bildung und vertieft und ergänzt damit die Grundlagen für Urteilsfähigkeit sowie für selbstständiges Denken und Handeln. Sie schafft bei
+allen Schülern die Voraussetzungen zur Aus- und Weiterbildung.
+§ 22 1)
+1
+Organisation
+Die Oberstufe wird in Oberstufenzentren zusammengefasst.
+2
+Ein Oberstufenzentrum umfasst mindestens 8 Abteilungen. Der Regierungsrat kann Ausnahmen beschliessen.
+3
+Die einzelnen Schulanlagen umfassen mindestens 4 Oberstufenabteilungen. 2)
 4
-
+Die Abteilungen der Oberstufe werden einklassig geführt. Das Departement Bildung, Kultur und Sport kann Ausnahmen beschliessen.
 § 23
 1
 Die Oberstufe umfasst die vierjährigen Typen Realschule, Sekundar- Gliederung;
 schule und Bezirksschule sowie im vierten Jahr die zusätzlichen Angebote Zusammenarbeit
 Berufswahljahr, Werkjahr sowie Integrations- und Berufsfindungsklasse
 Volksschule. Der Grosse Rat ist befugt, das zusätzliche Angebot zu
-erweitern. 2)
+erweitern. 3)
 2
-Die Lehrpläne und Lehrmittel der Schultypen sind aufeinander abzustimmen. Die Zusammenarbeit unter den Typen ist zu fördern. 3)
+Die Lehrpläne und Lehrmittel der Schultypen sind aufeinander abzustimmen. Die Zusammenarbeit unter den Typen ist zu fördern. 4)
 3
 Der Fächerabtausch unter den Lehrern ist innerhalb der Schultypen und
-typenübergreifend gestattet. 4)
+typenübergreifend gestattet. 5)
 § 24
 Die Schüler besuchen den Schultyp, dessen Anforderungen sie erfüllen; Eintritt, Übertritt
 für einen späteren Übertritt sind die Voraussetzungen zu schaffen.
+1) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
+
+2002 S. 329).
+2) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+3) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
+
+1998 S. 175).
+4) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
+
+1998 S. 175).
+5) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
+
+2002 S. 329).
+
+9
+
+401.100
+
+Realschule
+
+Schulgesetz
+
 § 25
-Die Realschule vermittelt eine breite Grundausbildung und schafft durch Realschule
+1
+Die Realschule vermittelt eine breite Grundausbildung und schafft durch
 ein differenziertes Unterrichtsangebot die Voraussetzungen für eine
 berufliche Ausbildung.
 2
 Für Schüler mit lückenhaften Vorkenntnissen oder einseitiger Begabung
 bietet sie zusätzlichen Unterricht an.
 3
-... 5)
-1
-
+... 1)
 § 26
-Die Sekundarschule vermittelt eine erweiterte Grundausbildung und Sekundarschule
+Die Sekundarschule vermittelt eine erweiterte Grundausbildung und
 schafft die Voraussetzungen für eine berufliche Ausbildung.
 2
 Für Schüler mit einseitiger Begabung bietet sie zusätzlichen Unterricht
 an.
 3
-... 1)
+... 2)
+
+Sekundarschule
+
 1
 
-1) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-2) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
-
-1998 S. 175).
-3) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
-
-1998 S. 175).
-4) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 329).
-5) Aufgehoben durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003
-
-(AGS 2002 S. 329).
-
-9
-
-401.100
-
 Bezirksschule
+
+1
 
 Berufswahljahr,
 Werkjahr,
 Integrationsund Berufsfindungsklasse
 Volksschule
 
-Schulgesetz
-
 § 27
-1
 Die Bezirksschule schafft durch eine umfassende Grundausbildung die
 Voraussetzung für den Eintritt in die Mittelschulen und für die berufliche
 Ausbildung.
 2
 Sie richtet sich nach den eidgenössischen Vorschriften für Maturitätsschulen aus.
 3
-... 2)
-§ 27a 3)
+... 3)
+§ 27a 4)
 1
 Das Berufswahljahr führt Jugendliche durch ein gezieltes Unterrichtsangebot zur Berufswahlreife und schafft damit die Voraussetzungen für
 eine berufliche Ausbildung.
@@ -514,39 +537,19 @@ eine berufliche Ausbildung.
 Das Werkjahr schafft durch ein vorwiegend auf praktische Tätigkeit
 ausgerichtetes Unterrichtsangebot für Jugendliche aus Kleinklasse und
 Realschule die Voraussetzungen für eine berufliche Ausbildung beziehungsweise Eingliederung.
-3
-Die Integrations- und Berufsfindungsklasse Volksschule schafft durch
-ein auf die besonderen Bedürfnisse fremdsprachiger Jugendlicher ausgerichtetes Unterrichtsangebot die Voraussetzungen für eine berufliche
-Ausbildung beziehungsweise Eingliederung.
-4
-... 4)
 
-4. Sonderschulung
-
-Sonderkindergärten, Sonderschulen, Sonderwerkstufen
-
-§ 28
-1
-Für behinderte Kinder und Jugendliche, auch für solche im vor- und
-nachschulpflichtigen Alter, führen die Gemeinden oder Gemeindeverbände Sonderkindergärten, Sonderschulen und Sonderwerkstufen.
-2
-Zur Sonderschulung gehört der Sprachheilunterricht.
-3
-Der Kanton kann die von gemeinnützigen Körperschaften oder
-Stiftungen unterhaltenen Sonderkindergärten, Sonderschulen und
-Sonderwerkstufen unterstützen. Die Trägerschaft kann verpflichtet
 1) Aufgehoben durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 329).
 2) Aufgehoben durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 329).
-3) Eingefügt durch Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
-
-1998 S. 175).
-4) Aufgehoben durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003
+3) Aufgehoben durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 329).
+4) Eingefügt durch Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
+
+1998 S. 175).
 
 10
 
@@ -554,33 +557,107 @@ Schulgesetz
 
 401.100
 
-werden, das Anstellungsverhältnis ihrer Lehrpersonen analog der
-Gesetzgebung über die Anstellung von Lehrpersonen auszugestalten. 1)
+Die Integrations- und Berufsfindungsklasse Volksschule schafft durch
+ein auf die besonderen Bedürfnisse fremdsprachiger Jugendlicher ausgerichtetes Unterrichtsangebot die Voraussetzungen für eine berufliche
+Ausbildung beziehungsweise Eingliederung.
 4
-Der Grosse Rat regelt durch Dekret den Umfang der Sonderschulung,
-der Regierungsrat durch Verordnung ihren Inhalt sowie die Leitung und
-den Betrieb der Einrichtungen.
-
-III. Erziehungsheime
-§ 29
-1
-Der Kanton kann die von gemeinnützigen Körperschaften oder Trägerschaft,
-Stiftungen unterhaltenen Erziehungsheime unterstützen. Massgebend ist Staatsbeiträge,
-Aufsicht
-die Spezialgesetzgebung. 2)
-2
-Soweit das Bedürfnis besteht, führt der Kanton Erziehungsheime selbst
-oder gemeinsam mit anderen Kantonen. Der Grosse Rat entscheidet über
-Bedürfnis und Standort. Der Regierungsrat regelt durch Verordnung die
-Leitung und den Betrieb.
+... 1)
 3
-Die Erziehungsheime stehen unter staatlicher Aufsicht, deren Umfang
-und Organisation vom Grossen Rat durch Dekret bestimmt werden.
+
+4. Sonderschulung
+§ 28 2)
+1
+Sonderschulung ist die Förderung und Bildung von Kindern und Inhalt und
+Jugendlichen mit Behinderungen in Sonderkindergärten und Son- Gliederung
+derschulen.
+2
+Die Sonderschulung umfasst Unterricht, Erziehung, Betreuung,
+therapeutische Massnahmen, Verpflegung, notwendige Transporte sowie
+Unterkunft bei Schulung in einer stationären Einrichtung.
+3
+Die Sonderschulung beginnt in der Regel frühestens mit dem
+5. Altersjahr des Kindes im Sonderkindergarten, spätestens mit Beginn
+der Schulpflicht in der Sonderschule und endet frühestens mit Beendigung
+der Schulpflicht, spätestens mit dem vollendeten 20. Altersjahr. In
+pädagogisch oder medizinisch besonders begründeten Fällen kann das
+Departement Bildung, Kultur und Sport Ausnahmen bewilligen.
+4
+Die Sonderschulen können für Schülerinnen und Schüler ab dem
+16. Altersjahr anstelle des Sonderschulunterrichts Sonderwerkunterricht
+anbieten.
+5
+Der Regierungsrat legt die Bildungsziele, Unterrichtsinhalte und
+Voraussetzungen der Sonderschulung fest und regelt den Schulbetrieb.
+
+1) Aufgehoben durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003
+
+(AGS 2002 S. 329).
+2) Fassung gemäss § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
+
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 131).
+
+11
+
+401.100
+
+Schulgesetz
+
+III. Besondere Förder- und Stützmassnahmen 1)
+
+Arten
+
+Angebot und
+Durchführung
+
+§ 29 2)
+1
+Bei Kleinkindern mit Entwicklungsauffälligkeiten können zur
+Vorbereitung auf den Kindergarten und die Schule pädagogischtherapeutische Massnahmen durchgeführt werden. Dazu gehört insbesondere die heilpädagogische Früherziehung.
+2
+Für Kinder und Jugendliche mit Schwierigkeiten im Bereich der
+Wahrnehmung, Sprache oder Bewegung werden pädagogisch-therapeutische Massnahmen angeboten. Dazu gehören insbesondere der
+Sprachheilunterricht und die Psychomotorik-Therapie. Diese Massnahmen erfolgen zusätzlich zum Unterricht im Kindergarten und in der
+Volksschule, können aber bereits früher eingesetzt werden.
+3
+Für Schülerinnen und Schüler mit Behinderungen, die im Regelkindergarten, in Regel-, Einschulungs- oder Kleinklassen gefördert
+werden, stehen Beratungs- und Unterstützungsangebote zur Verfügung.
+4
+Der Regierungsrat regelt die Einzelheiten.
+§ 29a 3)
+1
+Die Gemeinden bieten den Sprachheilunterricht an. Der Regierungsrat
+legt den Umfang fest. Bei den übrigen Massnahmen werden Angebot und
+Umfang mittels kantonaler Planung festgelegt.
+2
+Der Besuch des Sprachheilunterrichts setzt eine Abklärung durch eine
+Fachperson und die Zuweisung durch die Schulpflege voraus.
 
 IV. Mittelschulen
+
+Bildungsziel
+
 § 30
-Die Mittelschulen führen zur Hochschulreife oder schliessen mit einem Bildungsziel
+Die Mittelschulen führen zur Hochschulreife oder schliessen mit einem
 eidgenössischen, beziehungsweise kantonalen Fähigkeitsausweis ab.
+
+1) Fassung gemäss § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
+
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 132).
+2) Fassung gemäss § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 132).
+3) Eingefügt durch § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 132).
+
+12
+
+Schulgesetz
+
+401.100
+
 § 31
 Sonderkurse als Schulen des zweiten Bildungsweges können an höheren Zweiter
 Bildungsweg
@@ -588,36 +665,17 @@ Fachschulen, an Berufsschulen und an Mittelschulen geführt werden.
 § 32
 Die Mittelschulen und die Sonderkurse stehen allen Schülern offen, die Eintritt
 sich über die nötige Vorbildung ausweisen und den Anforderungen genügen.
-
-1) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
-
-Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
-2) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
-
-Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
-
-11
-
-401.100
-
-Organisation
-
-Schulgesetz
-
 § 33
 1
-Der Grosse Rat beschliesst über Errichtung und Standort der Mittelschulen; er berücksichtigt dabei die Interessen der Regionen.
+Der Grosse Rat beschliesst über Errichtung und Standort der Mittel- Organisation
+schulen; er berücksichtigt dabei die Interessen der Regionen.
 2
 Er regelt durch Dekret Inhalt und Dauer der Ausbildung sowie die Leitung und den Betrieb der Schulen.
 
 V. Lehrerbildung
-
-Lehrerbildungsanstalten
-
 § 34
 1
-Zur Ausbildung und zur Fortbildung der Lehrer an der Volksschule führt
-der Kanton Höhere Pädagogische Lehranstalten und eine Lehramtsschule.
+Zur Ausbildung und zur Fortbildung der Lehrer an der Volksschule führt Lehrerbildungsder Kanton Höhere Pädagogische Lehranstalten und eine Lehramtsschule. anstalten
 2
 Zur Ausbildung und zur Fortbildung von Lehrkräften des Handarbeits-,
 des Hauswirtschaftsunterrichts und des Kindergartens führt der Kanton je
@@ -634,6 +692,19 @@ Studiengelder und Gebühren. Der Grosse Rat legt den Rahmen fest. 1)
 Die Lehrerbildungsanstalten können nach Massgabe der Gesetzgebung
 über die Fachhochschulen geführt werden. 2)
 
+1) Eingefügt durch Ziff. 5 des Gesetzes über Massnahmen des Finanzpakets 1998
+
+vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 119).
+2) Eingefügt durch § 36 des Aargauischen Fachhochschulgesetzes (AFHG) vom
+
+27. Mai 1997, in Kraft seit 1. Dezember 1997 (AGS 1997 S. 283).
+
+13
+
+401.100
+
+Schulgesetz
+
 C. Eltern, Schüler, Lehrer und Inspektoren
 
 Grundsatz
@@ -646,37 +717,23 @@ I. Eltern und Schüler
 
 Rechte
 
+Mitwirkungspflichten der
+Eltern
+
 § 36
 1
 Die Schüler, beziehungsweise ihre Eltern oder Pflegeeltern sind in
 regelmässigen Abständen über den Stand der Schülerleistungen zu unterrichten.
-1) Eingefügt durch Ziff. 5 des Gesetzes über Massnahmen des Finanzpakets 1998
-
-vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 119).
-2) Eingefügt durch § 36 des Aargauischen Fachhochschulgesetzes (AFHG) vom
-
-27. Mai 1997, in Kraft seit 1. Dezember 1997 (AGS 1997 S. 283).
-
-12
-
-Schulgesetz
-
-401.100
-
+2
 Die Eltern haben das Recht, den Unterricht ihrer Kinder zu besuchen;
 Lehrer und Behörden stehen in Kontakt mit ihnen und informieren sie
 über das Schulgeschehen.
 3
 Den Eltern steht das Recht zu, eine Elternversammlung zu bilden; ihre
 Vertreter sind von der Schulleitung und den Schulbehörden anzuhören.
-2
-
 § 36a 1)
-1
-Die Eltern beziehungsweise Pflegeeltern müssen die Lehrpersonen oder Mitwirkungsder
-die Schulleitung über Verhaltensänderungen ihres Kinds oder über Ereig- pflichten
-Eltern
-nisse, die sich in dessen Umfeld abspielen, informieren, soweit dies für
+Die Eltern beziehungsweise Pflegeeltern müssen die Lehrpersonen oder
+die Schulleitung über Verhaltensänderungen ihres Kinds oder über Ereignisse, die sich in dessen Umfeld abspielen, informieren, soweit dies für
 den Schulalltag von Bedeutung ist.
 2
 Die Eltern beziehungsweise Pflegeeltern haben die Pflicht, an Elternveranstaltungen oder Gesprächen teilzunehmen, die von der Schulpflege, der
@@ -687,7 +744,19 @@ Schulpflege unter Androhung von Strafe vorgeladen werden. Folgen die
 Eltern beziehungsweise Pflegeeltern der Vorladung nicht, spricht die
 Schulpflege eine Busse aus. Im Wiederholungsfall erstattet die Schulpflege von Amtes wegen Strafanzeige beim Bezirksamt. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.–
 bis höchstens Fr. 1'000.– zu bestrafen.
-§ 37 2)
+1
+
+1) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+
+14
+
+Schulgesetz
+
+401.100
+
+§ 37 1)
 1
 Die Eltern beziehungsweise Pflegeeltern sind verantwortlich, dass ihr Schulversäumnisse
 schulpflichtiges Kind die Schule regelmässig besucht.
@@ -700,37 +769,14 @@ einer Busse bestraft.
 Sofern das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert,
 erstattet die Schulpflege von Amtes wegen Strafanzeige beim Bezirksamt
 und nötigenfalls Meldung an die Vormundschaftsbehörde gemäss
-Art. 307 ff. des Schweizerischen Zivilgesetzbuchs 3). Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.–
-
-1) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-2) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-3) SR 210
-
-13
-
-401.100
-
-Schulgesetz
-
+Art. 307 ff. des Schweizerischen Zivilgesetzbuchs 2). Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.–
 bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von
 mindestens Fr. 1'000.– bis höchstens Fr. 2'000.– zu bestrafen.
-
-Strafkompetenz
+§ 37a 3)
+Die Schulpflege kann gemäss den §§ 36a Abs. 3 und 37 Abs. 2 Bussen Strafkompetenz
 der Schulpflege;
-Rechtsmittel
-
-Unterrichtsbesuch;
-Dispensation;
-Urlaub 4)
-
-§ 37a 1)
-1
-Die Schulpflege kann gemäss den §§ 36a Abs. 3 und 37 Abs. 2 Bussen
 durch Strafbefehl bis höchstens Fr. 500.– aussprechen.
+Rechtsmittel
 2
 Gegen einen Strafbefehl kann die gebüsste Person bei der Schulpflege
 unter Ausschluss der Verwaltungsbeschwerde innert 20 Tagen schriftlich
@@ -743,55 +789,54 @@ Gegen den Strafentscheid kann innert 20 Tagen nach Eröffnung bei der
 Bezirksgerichtspräsidentin beziehungsweise beim Bezirksgerichtspräsidenten als Einzelrichterin beziehungsweise als Einzelrichter schriftlich
 Beschwerde zum endgültigen Entscheid erhoben werden.
 5
-Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuchs 2) und der Aargauischen Strafprozessordnung 3).
+Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuchs 4) und der Aargauischen Strafprozessordnung 5).
+1
+
+1) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+2) SR 210
+3) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+4) SR 311.0
+5) SAR 251.100
+
+15
+
+401.100
+
+Unterrichtsbesuch;
+Dispensation;
+Urlaub 1)
+
+Disziplinarmassnahmen:
+1. Grundsatz
+
+2. Anordnung
+durch Lehrpersonen der
+Volksschule
+
+Schulgesetz
+
 § 38
+1
 Die Schülerinnen und Schüler sind zu regelmässigem Unterrichtsbesuch
 verpflichtet. Auf Ersuchen der Inhaber der elterlichen Sorge haben sie
-Anspruch auf einen freien Schulhalbtag pro Quartal. 5)
+Anspruch auf einen freien Schulhalbtag pro Quartal. 2)
 2
 Eine Schülerin oder ein Schüler kann aus wichtigen Gründen auf
 schriftliches Begehren der Inhaber der elterlichen Sorge
 a) von einzelnen Lektionen dispensiert werden;
-b) vom Unterricht für kurze Zeit beurlaubt werden. 6)
+b) vom Unterricht für kurze Zeit beurlaubt werden. 3)
 3
-Der Regierungsrat regelt die Einzelheiten in einer Verordnung. 7)
+Der Regierungsrat regelt die Einzelheiten in einer Verordnung. 4)
 4
-... 1)
-1
-
-1) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-2) SR 311.0
-3) SAR 251.100
-4) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
-
-1998 S. 175).
-5) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-6) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-7) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-
-14
-
-Schulgesetz
-
-401.100
-
-§ 38a 2)
-Disziplinarmassnahmen sind erzieherisch sinnvoll zu gestalten; körperli- Disziplinarche Züchtigung, Einschliessung und Kollektivstrafen sind nicht gestattet. massnahmen:
-1. Grundsatz
-§ 38b 3)
-1
-Die Lehrpersonen an der Volksschule können folgende Disziplinarmass- 2. Anordnung
-durch Lehrnahmen anordnen:
-personen der
-Volksschule
+... 5)
+§ 38a 6)
+Disziplinarmassnahmen sind erzieherisch sinnvoll zu gestalten; körperliche Züchtigung, Einschliessung und Kollektivstrafen sind nicht gestattet.
+§ 38b 7)
+Die Lehrpersonen an der Volksschule können folgende Disziplinarmassnahmen anordnen:
 a) Ermahnung;
 b) schriftliche Arbeit, die von der anordnenden Lehrperson zu kontrollieren ist;
 c) zusätzliche Arbeit bis zu vier Stunden pro Woche unter Aufsicht;
@@ -802,11 +847,41 @@ insbesondere Lagern oder Projektwochen.
 Ist die Betreuung durch die Eltern beziehungsweise Pflegeeltern im Falle
 eines Ausschlusses gemäss Abs. 1 lit. d und e während der Unterrichtszeit
 nicht gewährleistet, muss sie von der Schule organisiert werden. Allfällige
+1
+
+1) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
+
+1998 S. 175).
+2) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+3) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+4) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+5) Aufgehoben durch Gesetz vom 17. März 1998, in Kraft seit 1. August 1998
+
+(AGS 1998 S. 175).
+6) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+7) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+
+16
+
+Schulgesetz
+
+401.100
+
 Betreuungskosten sind von den Eltern zu tragen. Die Wohnortsgemeinde
 erlässt eine Kostenverfügung. Dagegen kann innert 20 Tagen von der
 Zustellung an Beschwerde beim Departement Bildung, Kultur und Sport
 geführt werden.
-§ 38c 4)
+§ 38c 1)
 3. Anordnung
 Die Schulpflegen können folgende Disziplinarmassnahmen anordnen:
 durch Schula) schriftlicher Verweis;
@@ -820,52 +895,44 @@ des Schulorts oder des Gemeindeverbands oder einer anderen
 Gemeinde;
 e) befristeter oder dauernder Ausschluss aus Wahlfächern, in denen sich
 das fehlbare Verhalten zeigt;
-1) Aufgehoben durch Gesetz vom 17. März 1998, in Kraft seit 1. August 1998
-
-(AGS 1998 S. 175).
-2) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-3) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-4) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-
-15
-
-401.100
-
-Schulgesetz
-
-f)
-g)
-
-4. Anordnung
-durch das
+f) befristeter vollständiger oder teilweiser Schulausschluss bis höchstens sechs Schulwochen pro Schuljahr;
+g) Wegweisung von der Schule nach Vollendung der Schulpflicht.
+§ 38d 2)
+1
+Das Departement Bildung, Kultur und Sport kann auf Antrag der Schul- 4. Anordnung
+das
+pflege einen befristeten vollständigen oder teilweisen Schulausschluss bis durch
 Departement
+höchstens zwölf Schulwochen pro Schuljahr verfügen.
 Bildung, Kultur
 und Sport
+2
+Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege in Abstimmung mit der Vormundschaftsbehörde beziehungsweise
+der Jugendanwaltschaft eine Schülerin oder einen Schüler für die Dauer
+eines Verfahrens um Einweisung in ein Erziehungsheim vom Unterrichtsbesuch ausschliessen, wenn der ordentliche Schulbetrieb auf andere
+Weise nicht gewährleistet werden kann.
+
+1) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+2) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+
+17
+
+401.100
 
 5. Beschäftigung
 während des
 Schulausschlusses;
 Finanzierung
 
-befristeter vollständiger oder teilweiser Schulausschluss bis höchstens sechs Schulwochen pro Schuljahr;
-Wegweisung von der Schule nach Vollendung der Schulpflicht.
+6. Rechtsmittel
 
-§ 38d 1)
-1
-Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege einen befristeten vollständigen oder teilweisen Schulausschluss bis
-höchstens zwölf Schulwochen pro Schuljahr verfügen.
-2
-Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege in Abstimmung mit der Vormundschaftsbehörde beziehungsweise
-der Jugendanwaltschaft eine Schülerin oder einen Schüler für die Dauer
-eines Verfahrens um Einweisung in ein Erziehungsheim vom Unterrichtsbesuch ausschliessen, wenn der ordentliche Schulbetrieb auf andere
-Weise nicht gewährleistet werden kann.
-§ 38e 2)
+Schulgesetz
+
+§ 38e 1)
 1
 Bei einem Schulausschluss gemäss den §§ 38c lit. f und 38d sind die
 Eltern beziehungsweise Pflegeeltern mit Hilfe der Schulleitung und
@@ -883,23 +950,9 @@ der Zustellung an Beschwerde beim Departement Bildung, Kultur und
 Sport geführt werden.
 4
 Der Regierungsrat regelt die Einzelheiten zum Schulausschluss.
-
-1) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-2) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-
-16
-
-Schulgesetz
-
-401.100
-
-§ 38f 1)
+§ 38f 2)
 1
-Disziplinarmassnahmen, die von Lehrpersonen an der Volksschule 6. Rechtsmittel
+Disziplinarmassnahmen, die von Lehrpersonen an der Volksschule
 angeordnet werden, sind nicht mittels Beschwerde anfechtbar und sofort
 vollstreckbar.
 2
@@ -913,64 +966,74 @@ Sport angeordnete befristete vollständige oder teilweise Schulausschluss;
 b) die Wegweisung von der Schule nach Vollendung der Schulpflicht;
 c) der Schulausschluss für die Dauer eines Verfahrens um Einweisung
 in ein Erziehungsheim.
+
+1) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+2) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+
+18
+
+Schulgesetz
+
+401.100
+
 § 39
 Zur Wahrung des Mitspracherechts kann sich die Schülerschaft der Mit- Schülertelschulen und Lehrerbildungsanstalten organisieren; ihre Vertreter sind mitsprache
 von der Schulleitung und von den Schulbehörden anzuhören.
 
 II. Lehrer
-§ 40 2)
-§§ 41–46 3)
+§ 40 1)
+§§ 41–46 2)
 § 47
-1
+Lehrer... 3)
+konferenzen
 2
+Die Lehrpersonen einer Schule bilden die Lehrerkonferenz. 4)
+3
+Als Vertreter der Lehrerschaft nehmen die Rektoren an den Sitzungen
+der Schulpflege, beziehungsweise der Aufsichtskommission mit beratender Stimme teil.
+1
 
-... 4)
-Die Lehrpersonen einer Schule bilden die Lehrerkonferenz. 1)
+§ 48
+1
+Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten Kantonalbilden die Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; konferenz
+ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement 5).
+2
+Die Kantonalkonferenz befasst sich mit Schulfragen von allgemeiner
+Bedeutung und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes 6). Sie hat das Recht der
+Antragstellung an Erziehungsrat und Erziehungsdepartement 7).
 
-Lehrerkonferenzen
-
-1) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
-2) Aufgehoben durch § 50 Abs. 1 lit. c des Gesetzes über die Grundzüge des
+1) Aufgehoben durch § 50 Abs. 1 lit. c des Gesetzes über die Grundzüge des
 
 Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April
 2001 (AGS 2000 S. 242).
+2) Aufgehoben durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom
+17. Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
 3) Aufgehoben durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom
 17. Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
-4) Aufgehoben durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom
-17. Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
+4) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
+5) Heute: Departement Bildung, Kultur und Sport
+6) Heute: Departement Bildung, Kultur und Sport
+7) Heute: Departement Bildung, Kultur und Sport
 
-17
+19
 
 401.100
 
 Schulgesetz
 
-Als Vertreter der Lehrerschaft nehmen die Rektoren an den Sitzungen
-der Schulpflege, beziehungsweise der Aufsichtskommission mit beratender Stimme teil.
-
-3
-
-Kantonalkonferenz
-
-§ 48
-Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten
-bilden die Kantonalkonferenz. Sie organisiert und konstituiert sich selbst;
-ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement 2).
-2
-Die Kantonalkonferenz befasst sich mit Schulfragen von allgemeiner
-Bedeutung und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes 3). Sie hat das Recht der
-Antragstellung an Erziehungsrat und Erziehungsdepartement 4).
-3
 Sie hat das Vorschlagsrecht für die Wahl von vier Mitgliedern des
 Erziehungsrates.
-1
+3
 
-§§ 49 und 50 5)
+§§ 49 und 50 1)
 
-III. Qualitätssicherung 6)
-§ 50a 7)
+III. Qualitätssicherung 2)
+§ 50a 3)
 Berufsausübungs- 1 Für die Ausübung des Lehrberufs an der Volksschule und den
 bewilligung
 Kindergärten ist eine Berufsausübungsbewilligung für die entsprechende
@@ -983,51 +1046,43 @@ Die Berufsausübungsbewilligung wird entzogen, wenn die persönliche
 oder fachliche Eignung der Lehrperson für eine genügende
 Berufsausübung nicht mehr gewährleistet ist, insbesondere wenn
 a) sie ihre Handlungsfähigkeit verloren hat;
-1) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+b) sie wegen eines Delikts verurteilt worden ist, das sie nach Art und
+Schwere der Tat und dem Verschulden nach als nicht mehr vertrauenswürdig erscheinen lässt;
+c) sie wiederholt durch ihr Verhalten die Sicherstellung des
+ordentlichen Schulbetriebs ernsthaft gefährdet hat;
+d) sie sonst offensichtlich unfähig geworden ist, ihren Beruf auszuüben.
+§ 50b 4)
+Anstellung ohne Stehen keine Lehrpersonen mit Berufsausübungsbewilligung zur
+BerufsausübungsVerfügung, kann das Departement Bildung, Kultur und Sport ausbewilligung
+nahmsweise die Anstellung von Lehrpersonen ohne Berufsausübungsbewilligung bewilligen. Der Regierungsrat regelt den Vollzug.
 
-Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
-2) Heute: Departement Bildung, Kultur und Sport
-3) Heute: Departement Bildung, Kultur und Sport
-4) Heute: Departement Bildung, Kultur und Sport
-5) Aufgehoben durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom
+1) Aufgehoben durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom
 
 17. Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
-6) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+2) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
-7) Eingefügt durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+3) Eingefügt durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+
+Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
+4) Eingefügt durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
 
-18
+20
 
 Schulgesetz
 
-b)
-
-c)
-d)
-
 401.100
 
-sie wegen eines Delikts verurteilt worden ist, das sie nach Art und
-Schwere der Tat und dem Verschulden nach als nicht mehr vertrauenswürdig erscheinen lässt;
-sie wiederholt durch ihr Verhalten die Sicherstellung des
-ordentlichen Schulbetriebs ernsthaft gefährdet hat;
-sie sonst offensichtlich unfähig geworden ist, ihren Beruf auszuüben.
-
-§ 50b 1)
-Stehen keine Lehrpersonen mit Berufsausübungsbewilligung zur Anstellung ohne
-Verfügung, kann das Departement Bildung, Kultur und Sport aus- Berufsausübungsbewilligung
-nahmsweise die Anstellung von Lehrpersonen ohne Berufsausübungsbewilligung bewilligen. Der Regierungsrat regelt den Vollzug.
 § 51
+1
 Die Inspektoren üben die pädagogische und fachliche Aufsicht über den Aufsicht und
-2)
+1)
 Unterricht an den öffentlichen und privaten Schulen aus; sie beraten die Beratung
 Lehrer.
 2
 Sie stehen den Schulbehörden als Berater zur Verfügung.
-1
 
 D. Trägerschaft durch Gemeinde und Private
 I. Öffentliche Schulen
@@ -1040,44 +1095,50 @@ entsprechenden Kreisschule zu beteiligen, beziehungsweise das Schulgeld
 für Kinder mit Aufenthalt auf ihrem Gebiet zu übernehmen.
 2
 Die Errichtung neuer Schulen und Abteilungen bedarf der Zustimmung
-des Erziehungsdepartementes 3); es kann nach Anhören von Gemeinderat
+des Erziehungsdepartementes 2); es kann nach Anhören von Gemeinderat
 und Schulpflege die Errichtung neuer und die Aufhebung bisheriger
 Abteilungen anordnen.
-1) Eingefügt durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+3
+Gemeinden und Gemeindeverbände, die einen Kindergarten, eine Einschulungsklasse, eine Kleinklasse, eine unterstützte Regelklasse, eine
+Schule der Oberstufe oder eine Sonderschule führen, sind im Rahmen der
+zulässigen Schülerzahlen der Abteilungen verpflichtet, Kinder aus anderen Gemeinden, in denen keine solchen Schulen bestehen, unter den
+gleichen Voraussetzungen aufzunehmen wie Kinder mit Aufenthalt in der
+Gemeinde selbst. 3)
+4
+Der Regierungsrat legt den Rahmen fest, innerhalb dessen die Gemeinden untereinander das Schulgeld vereinbaren können. Für die Fälle, in
+denen sich die Gemeinden nicht einigen können, regelt der Regierungsrat
+die Höhe der Schulgelder. Diese decken in der Regel die Vollkosten,
+
+1) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
-2) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+2) Heute: Departement Bildung, Kultur und Sport
+3) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
 
-Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
-3) Heute: Departement Bildung, Kultur und Sport
+1998 S. 175).
 
-19
+21
 
 401.100
 
 Schulgesetz
 
-Gemeinden und Gemeindeverbände, die einen Kindergarten, eine Einschulungsklasse, eine Kleinklasse, eine unterstützte Regelklasse, eine
-Schule der Oberstufe oder eine Sonderschule führen, sind im Rahmen der
-zulässigen Schülerzahlen der Abteilungen verpflichtet, Kinder aus anderen Gemeinden, in denen keine solchen Schulen bestehen, unter den
-gleichen Voraussetzungen aufzunehmen wie Kinder mit Aufenthalt in der
-Gemeinde selbst. 1)
-4
-Der Regierungsrat legt den Rahmen fest, innerhalb dessen die Gemeinden untereinander das Schulgeld vereinbaren können. Für die Fälle, in
-denen sich die Gemeinden nicht einigen können, regelt der Regierungsrat
-die Höhe der Schulgelder. Diese decken in der Regel die Vollkosten,
 mindestens jedoch die zusätzlichen Kosten im Einzelfall, die durch den
-Schulbesuch entstehen. 2)
+Schulbesuch entstehen. 1)
 5
 Schulen der Primarschulstufe können durch Beschluss des Grossen Rates
 aufgehoben werden, wenn die Schülerzahl dauernd weniger als zwölf
-beträgt. 3)
-3
+beträgt. 2)
 
 2. Gemeinde
 
 Schulbauten,
 Schuleinrichtungen
+
+Zuständigkeiten
+des
+Stimmbürgers;
+Gemeinden
 
 § 53
 1
@@ -1098,6 +1159,16 @@ c) durch Übernahme notwendiger Transportkosten.
 Die Gemeinden stellen die Schulanlagen und -einrichtungen der
 Erwachsenenbildung zur Verfügung, sofern diese auf gemeinnütziger
 Grundlage erfolgt.
+§ 54
+1
+Die Stimmbürger der Gemeinde wählen die Schulpflege.
+2
+Sie entscheiden über Schulbauten und Errichtung neuer Schulen und
+Abteilungen unter Vorbehalt der Genehmigung durch den Regierungsrat,
+beziehungsweise durch das Erziehungsdepartement 3).
+2bis
+Sie entscheiden über den Samstag als zusätzlichen Unterrichtstag, die
+Führung von Tagesschulen sowie die generelle Einführung von Blockzeiten. 4)
 
 1) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
 
@@ -1105,40 +1176,30 @@ Grundlage erfolgt.
 2) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
 
 1998 S. 175).
-3) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
+3) Heute: Departement Bildung, Kultur und Sport
+4) Eingefügt durch Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
 
 1998 S. 175).
 
-20
+22
 
 Schulgesetz
 
 401.100
 
-§ 54
-1
-Zuständigkeiten
-Die Stimmbürger der Gemeinde wählen die Schulpflege.
-des
-2
-Sie entscheiden über Schulbauten und Errichtung neuer Schulen und Stimmbürgers;
-Abteilungen unter Vorbehalt der Genehmigung durch den Regierungsrat, Gemeinden
-beziehungsweise durch das Erziehungsdepartement 1).
-2bis
-Sie entscheiden über den Samstag als zusätzlichen Unterrichtstag, die
-Führung von Tagesschulen sowie die generelle Einführung von Blockzeiten. 2)
-3
 Sie beschliessen in allen Angelegenheiten ihrer Schulen, die über die
 Befugnisse von Gemeinderat und Schulpflege hinausgehen.
-§ 55 3)
+3
+
+§ 55 1)
 Die Stimmbürger der Gemeinde entscheiden über die Errichtung und Füh- Zuständigkeiten
 Stimmrung von Kreisschulen durch Beitritt zu einem Kreisschulverband oder des
 bürgers;
 durch Abschluss von Verträgen.
 Kreisschulen
 
-3. Kreisschulen 4)
-§ 56 5)
+3. Kreisschulen 2)
+§ 56 3)
 1
 Zur Errichtung und Führung einer Kreisschule können zwei oder meh- Zweck und
 Organisation
@@ -1148,44 +1209,46 @@ Der Kreisschulverband übernimmt für seine Schulen die Rechte und
 Pflichten der beteiligten Gemeinden.
 3
 Für die Errichtung und die Organisation des Kreisschulverbandes gelten
-sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 6). Die
+sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 4). Die
 Kreisschulpflege tritt an die Stelle des Vorstandes oder sie bildet ein
 zusätzliches Organ.
-
-1) Heute: Departement Bildung, Kultur und Sport
-2) Eingefügt durch Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
-
-1998 S. 175).
-3) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 329).
-4) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 329).
-5) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 329).
-6) SAR 171.100
-
-21
-
-401.100
-
-Bezirksschulen
-
-Oberstufenzentren
-
-Schulgesetz
-
-§ 56a 1)
-1
-Gemeinden mit Bezirksschulen arbeiten zusammen, namentlich wenn
+§ 56a 5)
+Gemeinden mit Bezirksschulen arbeiten zusammen, namentlich wenn Bezirksschulen
 die Abteilungen die durch den Regierungsrat festgelegten Mindestschülerzahlen nicht erreichen.
 2
 Der Regierungsrat legt nach Anhörung der betroffenen Gemeinden fest,
 welche Bezirksschulen zielgerichtet auf einen lehrplangerechten und
 wirtschaftlichen Schulbetrieb zusammenarbeiten.
-§ 57 2)
+1
+
+1) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
+
+2002 S. 329).
+2) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
+
+2002 S. 329).
+3) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
+
+2002 S. 329).
+4) SAR 171.100
+5) Fassung gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. März 2005 (AGS
+
+2005 S. 66).
+
+23
+
+401.100
+
+Oberstufenzentren
+
+Angebote für
+besondere
+schulische
+Bedürfnisse
+
+Schulgesetz
+
+§ 57 1)
 1
 Die Gemeinden einer Region arbeiten zusammen, wenn die organisatorischen Rahmenbedingungen dieses Gesetzes einer Gemeinde die eigenständige Errichtung und Führung eines Oberstufenzentrums nicht zulassen.
 2
@@ -1195,52 +1258,51 @@ planen gemeinsam unter Mithilfe des Kantons die Bildung von Schulkreisen für di
 Kommt es dabei zu keiner Einigung, legt der Regierungsrat die Schulkreise und Standorte fest.
 4
 Die betroffenen Gemeinden regeln die Form der Zusammenarbeit unabhängig von der Anzahl Abteilungen in einer Gemeinde selbständig. Dabei
-kann ein Verband errichtet oder ein Vertrag abgeschlossen werden. 3)
+kann ein Verband errichtet oder ein Vertrag abgeschlossen werden. 2)
 5
 Der Regierungsrat kann für eine befristete Übergangszeit Ausnahmen
-hinsichtlich der Zusammenarbeit bewilligen. 4)
+hinsichtlich der Zusammenarbeit bewilligen. 3)
 6
 Wenn sich die betroffenen Gemeinden nicht über die Form der Zusammenarbeit einigen können, kann der Grosse Rat die Bildung eines Verbands und der Regierungsrat den Abschluss eines Vertrags anordnen. Die
-betroffenen Gemeinden sind vorher anzuhören. 5)
+betroffenen Gemeinden sind vorher anzuhören. 4)
+§ 57a 5)
+Für die Koordination zwischen den Gemeinden im Bereich von besonderen schulischen Bedürfnissen im Sinne von § 15 dieses Gesetzes und von
+Sonderschulen gilt sinngemäss § 57.
 
-1) Fassung gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. März 2005 (AGS
-
-2005 S. 66).
-2) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung gemäss Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
 
 2002 S. 329).
-3) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+2) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+3) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
 2005 S. 254).
 4) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
 2005 S. 254).
-5) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+5) Eingefügt durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
 
-2005 S. 254).
+2002 S. 329).
 
-22
+24
 
 Schulgesetz
 
 401.100
 
-§ 57a 1)
-Für die Koordination zwischen den Gemeinden im Bereich von besonde- Angebote für
-ren schulischen Bedürfnissen im Sinne von § 15 dieses Gesetzes und von besondere
-schulische
-Sonderschulen gilt sinngemäss § 57.
-Bedürfnisse
-
-II. Privatschulen und private Schulung 2)
-§ 58 3)
+II. Privatschulen und private Schulung 1)
+§ 58 2)
 1
 Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen der Bewilligung;
-Nachweis des
-Bewilligung des Erziehungsrats.
+des
+Bewilligung des Erziehungsrats. Die Bewilligung von Sonderschulen Nachweis
 genügenden
+richtet sich nach den Bestimmungen des Gesetzes über die Einrichtungen Unterrichts
+für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz)
+vom 2. Mai 2006 3) 4)
 2
-Der Regierungsrat legt zur Sicherung einer den öffentlichen Schulen Unterrichts
+Der Regierungsrat legt zur Sicherung einer den öffentlichen Schulen
 gleichwertigen Ausbildung die Bewilligungsvoraussetzungen fest. Die
 jeweilige Trägerschaft einer Privatschule muss vertrauenswürdig sein und
 Gewähr dafür bieten, dass die Schülerinnen und Schüler nicht Einflüssen
@@ -1249,7 +1311,7 @@ ausgesetzt werden, die denjenigen Zielen der öffentlichen Schulen zuwiderlaufen
 Bei privater Schulung schulpflichtiger Kinder durch die Eltern, Pflegeeltern oder durch eine Drittperson ausserhalb einer Privatschule muss der
 genügende Unterricht nachgewiesen werden. Die Einzelheiten regelt der
 Regierungsrat.
-§ 58a 4)
+§ 58a 5)
 1
 Aufsicht
 Privatschulen und private Schulung stehen unter staatlicher Aufsicht.
@@ -1260,20 +1322,21 @@ Klärung und Behebung von Missständen treffen. Sind die Bewilligungsvoraussetzu
 Bewilligungsbehörde die notwendigen Massnahmen treffen und allenfalls
 die Bewilligung entziehen.
 
-1) Eingefügt durch Gesetz vom 11. Januar 2000, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
-2002 S. 329).
+2005 S. 254).
 2) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
 2005 S. 254).
-3) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+3) SAR 428.500
+4) Fassung gemäss § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
 
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 132).
+5) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 2005 S. 254).
-4) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
-2005 S. 254).
-
-23
+25
 
 401.100
 
@@ -1328,7 +1391,7 @@ Dienstes.
 und Gemeinden (GAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
 (AGS 2005 S. 567).
 
-24
+26
 
 Schulgesetz
 
@@ -1377,7 +1440,7 @@ und Gemeinden (GAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
 3) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 2005 S. 254).
 
-25
+27
 
 401.100
 
@@ -1431,7 +1494,7 @@ und Gemeinden (GAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
 (AGS 2005 S. 568).
 3) SAR 165.310
 
-26
+28
 
 Schulgesetz
 
@@ -1456,19 +1519,22 @@ erforderlich sind und sich auf Investitionen stützen, die einen lehrplangerecht
 erreicht werden kann.
 4 ... 3)
 
-§ 68
-1
-Die Kosten für die Sonderschulung (Tages- und Heimsonderschulung) Kostenteilung bei
-tragen Kanton und Gemeinden. Die Eltern leisten einen den Verpfle- Sonderschulung,
-Heimaufenthalt
-gungskosten entsprechenden Beitrag. Über die Kostenverteilung erlässt und
-Tagesschulen 4)
-der Grosse Rat ein Dekret.
-2
-Für die zusätzlichen Kosten von Tagesschulen, wie Verpflegung und
-unterrichtsunabhängige Betreuung, können die Schulträger von den Inhabern der elterlichen Sorge Beiträge verlangen. Diese dürfen höchstens
-kostendeckend sein. 5)
+§ 68 4)
+Die Finanzierung und Kostenverteilung der Sonderschulung und der Finanzierung der
+Sonderschulung
+besonderen Förder- und Stützmassnahmen regelt das Betreuungsgesetz.
+und der
+68a 5)
 
+besonderen
+Förder- und
+Stützmassnahmen
+
+§
+Für die zusätzlichen Kosten von Tagesschulen, wie Verpflegung und Tagesschulen
+unterrichtsunabhängige Betreuung, können die Schulträger von den
+Inhabern der elterlichen Sorge Beiträge verlangen. Diese dürfen höchstens
+kostendeckend sein.
 1) Aufgehoben durch Ziffer 4 des Gesetzes III zur Aufgabenteilung zwischen
 
 Kanton und Gemeinden (GAT III) vom 22. Februar 2005, in Kraft seit 1. Januar
@@ -1478,12 +1544,14 @@ Kanton und Gemeinden (GAT III) vom 22. Februar 2005, in Kraft seit 1. Januar
 3) Aufgehoben durch § 3 Ziff. 10 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 390)
-4) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
-1998 S. 175).
-5) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-2005 S. 254).
+4) Fassung gemäss § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 133).
+5) Eingefügt durch § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 133).
 
-27
+29
 
 401.100
 
@@ -1547,7 +1615,7 @@ Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 157).
 
 2005 S. 254).
 
-28
+30
 
 Schulgesetz
 
@@ -1569,8 +1637,8 @@ pro Abteilung innerhalb der Unterrichtszeit unentgeltlich geeignete Schulräume 
 § 73
 1
 Die Schulpflege entscheidet über die Einschulung von Schülerinnen und Laufbahn1)
-Schülern, die Aufnahme, die Zuweisung in Abteilungen und die Einwei- entscheide
-sung in Sonderschulen. 2)
+Schülern, die Aufnahme, die Zuweisung in Abteilungen und die entscheide
+Zuweisung in Sonderkindergärten und Sonderschulen. 2)
 2
 Die Schulpflege entscheidet über die Zuweisung der Schülerinnen und
 Schüler in Stufen, Typen und in die Kleinklasse sowie über die Beförderung und Versetzung, wenn sich die Inhaber der elterlichen Sorge der
@@ -1578,34 +1646,36 @@ Beurteilung der Schule nicht anschliessen können. 3)
 2bis
 Tritt ein Kind in eine öffentliche Schule über, nachdem es eine Privatschule besuchte oder privat geschult wurde, kann die zuständige Schulpflege eine Prüfung zur Beurteilung des Leistungsstands anordnen. 4)
 3
-Mit dem Einverständnis der Inhaber der elterlichen Sorge sind in Zweifelsfällen vor einer vorzeitigen Einschulung, einem Hinausschieben der
-Schulpflicht, einem Überspringen von Klassen sowie einer Einweisung in
-eine Kleinklasse oder Sonderschule die zuständigen Schuldienste beizuziehen. 5)
+Mit dem Einverständnis der Inhaber der elterlichen Sorge sind vor einer
+Zuweisung in einen Sonderkindergarten oder in eine Sonderschule und in
+Zweifelsfällen vor einer vorzeitigen Einschulung, einem Hinausschieben
+der Schulpflicht, einem Überspringen von Klassen sowie einer Zuweisung
+in eine Kleinklasse die zuständigen Schuldienste beizuziehen. 5)
 
 1) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
 2005 S. 254).
-2) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+2) Fassung gemäss § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
 
-2005 S. 254).
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 133).
 3) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
 2005 S. 254).
 4) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
 2005 S. 254).
-5) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+5) Fassung gemäss § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 133).
 
-2005 S. 254).
-
-29
+31
 
 401.100
 
 Schulgesetz
 
-Auf Antrag der Inhaber der elterlichen Sorge sind Einweisungen in
-Sonderschulen rechtzeitig auf Ende des Schuljahrs erneut zu prüfen. 1)
+Bei Schülerinnen und Schülern in Sonderkindergärten und Sonderschulen ist auf Antrag der Inhaber der elterlichen Sorge oder der
+Schulleitung die Notwendigkeit der Sonderschulung rechtzeitig vor Ende
+des Schuljahrs zu überprüfen. 1)
 5
 ... 2)
 4
@@ -1644,28 +1714,21 @@ bestellt. 4)
 2
 ... 5)
 3
-Der Rat konstituiert sich selbst. 6)
+Der Rat konstituiert sich selbst. 1)
+1) Fassung gemäss § 38 Abs. 2 des Gesetzes über die Einrichtungen für Menschen
 
-1) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
-2005 S. 254).
+mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
+in Kraft seit 1. Januar 2007 (AGS 2006 S. 133).
 2) Aufgehoben durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005
-
 (AGS 2005 S. 254).
 3) Eingefügt durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
-
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 157).
 4) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
-
 2005 S. 254).
 5) Aufgehoben durch § 76 Abs. 2 des Gesetzes über die politischen Rechte (GPR)
-
 vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000 S. 89).
-6) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
-2005 S. 254).
-
-30
+32
 
 Schulgesetz
 
@@ -1681,40 +1744,42 @@ Er behebt Anstände zwischen Schulbehörden und Lehrern und überwacht den Vollz
 3
 Er entscheidet über Beschwerden gegen Beschlüsse, Entscheide und
 Strafverfügungen der Schulpflegen des Bezirks.
-§ 78 1)
+§ 78 2)
 Gegen Beschlüsse und Entscheide des Schulrats des Bezirks kann innert Beschwerderecht
 20 Tagen von der Zustellung an Beschwerde beim Regierungsrat geführt
 werden; vorbehalten bleibt § 38f Abs. 2 dieses Gesetzes.
 
 3. Erziehungsrat
 § 79
-Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vor- Zusammensteher des Erziehungsdepartementes 2); die übrigen Mitglieder werden setzung und Wahl
+Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vor- Zusammensteher des Erziehungsdepartementes 3); die übrigen Mitglieder werden setzung und Wahl
 vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
 § 80
 1
 Der Erziehungsrat ist als vorberatende Behörde des Regierungsrats und Aufgaben
 beratende Behörde des Departements Bildung, Kultur und Sport in allen
-Schulfragen von grundsätzlicher Bedeutung anzuhören. 3)
+Schulfragen von grundsätzlicher Bedeutung anzuhören. 4)
 2
 Er betreut:
 a) die Prüfungen in den öffentlichen Schulen;
 b) die Schulorganisation, soweit sie nicht dem Regierungsrat oder dem
 Departement Bildung, Kultur und Sport überlassen ist, insbesondere
 die Zusammenarbeit zwischen den einzelnen Stufen und Typen;
-c) das Lehrmittelwesen. 4)
-
+c) das Lehrmittelwesen. 5)
 1) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
 2005 S. 254).
-2) Heute: Departement Bildung, Kultur und Sport
-3) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+2) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
 2005 S. 254).
-4) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+3) Heute: Departement Bildung, Kultur und Sport
+4) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
+
+2005 S. 254).
+5) Eingefügt durch Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 
 2005 S. 254).
 
-31
+33
 
 401.100
 
@@ -1770,7 +1835,7 @@ anderen Instanz durch Gesetz übertragen ist.
 4) Heute: Departement Bildung, Kultur und Sport
 5) Heute: Departement Bildung, Kultur und Sport
 
-32
+34
 
 Schulgesetz
 
@@ -1820,7 +1885,7 @@ seit 1. August 2005 (AGS 2005 S. 230).
 4) Fassung gemäss Gesetz vom 1. März 2005, in Kraft seit 1. August 2005 (AGS
 2005 S. 254).
 
-33
+35
 
 401.100
 
@@ -1879,7 +1944,7 @@ vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 119).
 
 2005 S. 254).
 
-34
+36
 
 Schulgesetz
 
@@ -1905,4 +1970,4 @@ Inkrafttreten: 1. April 1982 2); §§ 42 und 43: 1. August 1984 3)
 2) RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
 3) RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
 
-35
+37
