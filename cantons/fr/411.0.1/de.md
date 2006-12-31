@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/25456/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/25457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
@@ -39,14 +39,13 @@ Schulbehörden;
 g) die Finanzierung der Schule;
 h) die Aufsicht über den privaten Unterricht;
 i) die Schuldienste;
-
+j) die Rechtsmittel.
 1
 
 Schulgesetz
 
 411.0.1
 
-j) die Rechtsmittel.
 Art. 2
 Aufgabe und Ausrichtung der Schule
 1 Die Schule unterstützt die Eltern in der Ausbildung und der Erziehung
@@ -78,6 +77,7 @@ schulpflichtigen Alter in eine öffentliche oder eine private Schule zu
 schicken oder ihnen zu Hause Unterricht zu erteilen.
 2 Die Schulpflicht dauert neun Jahre und umfasst die Primar- und die
 Orientierungsschule.
+
 Art. 5
 b) Beginn
 1 Die Schulpflicht beginnt, wenn das Kind an einem vom Staatsrat
@@ -85,6 +85,7 @@ festgesetzten Stichtag das sechste Altersjahr vollendet hat.
 2 Ausnahmen können bewilligt werden, wenn besondere Umstände dies
 rechtfertigen.
 3 Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
+
 2
 
 Schulgesetz
@@ -429,8 +430,8 @@ Art. 32
 Verletzung der Schulpflichten
 Wer absichtlich oder fahrlässig ein schulpflichtiges Kind nicht in eine
 öffentliche oder private Schule schickt oder ihm keinen Unterricht zu
-Hause erteilt, wird durch den Oberamtmann mit Haft oder Busse von 20
-bis 5000 Franken bestraft.
+Hause erteilt, wird vom Oberamtmann mit einer Busse von 50 bis 5000
+Franken bestraft.
 ZWEITES KAPITEL
 Schüler
 Art. 33
@@ -668,7 +669,6 @@ b) die Schulräume erwerben, bauen oder mieten und unterhalten;
 c) den Lehrern und den Schülern das nötige Schulmaterial abgeben;
 d) für den Schülertransport sorgen;
 e) eine Schulbibliothek errichten und unterhalten;
-
 15
 
 Schulgesetz
@@ -714,9 +714,9 @@ Allgemeine Organisation
 Schule Sache
 16
 
-Schulgesetz
-
 411.0.1
+
+Schulgesetz
 
 a) der Gemeindeversammlung oder des Generalrates;
 b) des Gemeinderates;
@@ -754,11 +754,17 @@ hat sie in den Schulangelegenheiten zu befragen.
 3 In den Anträgen des Gemeinderates an die kantonalen Schulbehörden
 wird der Standpunkt der Schulkommission erwähnt.
 Art. 62
+
 bb) Zusammenarbeit und Schlichtung
+
 1 Die Schulkommission ist um die Zusammenarbeit zwischen Schule und
+
 Eltern besorgt.
+
 2 Sie schlichtet Streitigkeiten, die zwischen Eltern, Lehrern und Schülern
+
 entstehen.
+
 17
 
 Schulgesetz
@@ -801,8 +807,10 @@ durch einen interkommunalen Vorstand ausgeübt werden, der aus
 Gemeinderäten jeder Gemeinde des Kreises zusammengesetzt ist.
 Art. 66
 b) Schulkommission
-1 Die Schulkommission setzt sich aus fünf bis fünfzehn Mitgliedern,
+Die Schulkommission setzt sich aus fünf bis fünfzehn Mitgliedern,
 jedoch mindestens aus einem Vertreter jeder Gemeinde, zusammen.
+
+1
 
 18
 
@@ -814,6 +822,7 @@ Schulgesetz
 
 Im Übrigen gelten für die Zusammensetzung, die Tätigkeit und die
 Befugnisse der Schulkommission die Artikel 60 bis 63.
+
 Art. 67
 
 Gemeindeverband
@@ -998,18 +1007,17 @@ c) einer Schulkommission;
 d) des Schuldirektors.
 22
 
-411.0.1
-
 Schulgesetz
+
+411.0.1
 
 2 Die Gemeindeversammlung, der Generalrat und der Gemeinderat üben in
 
 Schulangelegenheiten die Befugnisse aus, die ihnen gemäss der
 Gesetzgebung über die Gemeinden zustehen.
+
 Art. 83
-
 Schulkommission und Schuldirektor
-
 1 Die Schulkommission wird durch die Artikel 60 und 61 geregelt.
 2 Sie hat ausserdem folgende Befugnisse, in deren Ausübung sie dem
 Gemeinderat untersteht:
@@ -1026,7 +1034,6 @@ der
 Orientierungsschulinspektor können mit beratender Stimme daran
 teilnehmen.
 4 Die Artikel 77 bis 80 gelten sinngemäss für den Schuldirektor.
-
 Art. 84
 Gemeinde mit mehreren Schulen
 1 Das örtliche Schulreglement kann die Errichtung mehrerer Schulen in der
@@ -1242,6 +1249,7 @@ Aufsicht
 Sie kann von der Schuldirektion die notwendigen Auskünfte und
 Unterlagen verlangen, die Räume besichtigen lassen und einen seiner
 Vertreter beauftragen, dem Unterricht beizuwohnen.
+
 ZWEITES KAPITEL
 Unterricht zu Hause
 Art. 104
