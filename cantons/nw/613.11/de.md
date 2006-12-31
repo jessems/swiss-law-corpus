@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "613.11"
 title: "Vollziehungsverordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/65210/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12618"
 format: "pdf"
 ---
@@ -572,7 +572,9 @@ Anlagen mit ganzjährigem Betrieb: dreimal
 
 bb)
 
-Anlagen mit reinem Winterbetrieb: zweimal
+Anlagen mit reinem Winterbetrieb
+
+: zweimal
 
 Anlagen mit gasförmigen Brennstoffen:
 ca)
@@ -851,10 +853,10 @@ gemäss Art. 50 des Feuerschutzgesetzes 2 deckt.
 
 Feuerschutzreglement der Gemeinde
 
-Die von den politischen Gemeinden zu erlassenden Reglemente über die Organisation und das Verfahren
+Die von den politischen Gemeinden zu erlassenden Reglemente über die Organisation und das Verfahren des
 
-des öffentlichen Feuerschutzes (Feuerschutzreglemente) haben bezüglich der Feuerwehr insbesondere Bestimmungen
-zu enthalten über:
+öffentlichen Feuerschutzes (Feuerschutzreglemente) haben bezüglich der Feuerwehr insbesondere Bestimmungen zu
+enthalten über:
 1.
 
 die Organisation der Gemeindefeuerwehr;
@@ -1840,7 +1842,8 @@ STRAFBESTIMMUNGEN
 Übertretungen
 
 1 Widerhandlungen gegen Vorschriften dieser Verordnung und der sich darauf stützenden Feuerschutzreglemente der
-Gemeinden beziehungsweise Betriebe werden mit Busse oder Haft bestraft.
+
+Gemeinden beziehungsweise Betriebe werden mit Busse 24 bestraft.
 2 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
 § 180
@@ -1848,6 +1851,7 @@ Gemeinden beziehungsweise Betriebe werden mit Busse oder Haft bestraft.
 Dienstvergehen
 
 1 Dienstvergehen von Feuerwehrpflichtigen und von Organen des öffentlichen Feuerschutzes werden nach den
+
 gesetzlichen Bestimmungen über das Disziplinarrecht für Beamte 10 geahndet.
 2 Mit Ordnungsbussen sind zu ahnden:
 
@@ -2005,3 +2009,7 @@ Fassung gemäss Landratsbeschluss vom 23. November 2005, A 2005, 1821, A 2006, 2
 23
 
 NG 861.1
+
+24
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
