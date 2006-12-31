@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.22"
 title: "Verordnung über das Strassenunterhaltspersonal"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/18098/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4235"
 format: "pdf"
 ---
@@ -230,9 +230,9 @@ einzunehmen, wird keine Verpflegungsentschädigung gewährt.
 
 5
 
-741.22
-
 Strassenunterhaltspersonal – V
+
+741.22
 
 6. KAPITEL
 Schlussbestimmungen
@@ -252,20 +252,46 @@ Diese Verordnung wird rückwirkend auf den 1. Juni 2004 in Kraft gesetzt.
 ANHANG 1
 Entschädigungen für das Unterhaltspersonal der Kantonsstrassen und
 des Werkhofs der Kantonsstrassen
-1. Verpflegung:
-– Mittagessen (Art. 19 der Verordnung)
-– Verpflegung im Restaurant auf Anweisung
-des direkten Vorgesetzten
-– während der Nacht (bei Einsätzen über 4 Stunden)
-2. Fahrten:
-– Fahrten auf Anordnung (Art. 18
-der Verordnung und Art. 126 StPR)
+1. Entschädigungen für Haupt- und Zwischenmahlzeiten:
+– nicht als Arbeitszeit zählendes Mittagessen (Art. 19
+der Verordnung)
+– nicht als Arbeitszeit zählende Verpflegung im
+Restaurant
+auf
+Anweisung
+der
+direkten
+Vorgesetzten
+– als Arbeitszeit zählende Zwischenmahlzeit bei
+Nachtarbeit (bei Arbeitsdauer von mindestens drei
+aufeinanderfolgenden Stunden und weniger als
+sieben Stunden)
+– als Arbeitszeit zählende Hauptmahlzeit bei
+Nachtarbeit (bei Arbeitsdauer von mindestens
+sieben Stunden)
 
 Fr.
 
-20.85
+20.–
+
 23.–
-7.90
+
+4.–
+
+11.50
+
+2. Fahrten:
+
+6
+
+741.22
+
+Strassenunterhaltspersonal – V
+
+–
+
+Fahrten auf Anordnung (Art. 18
+der Verordnung und Art. 126 StPR)
 
 0.65/km (degressiv)
 
@@ -277,19 +303,10 @@ Fr.
 4. Winterüberwachungsdienst:
 – pro Nacht
 – pro Nacht vom Samstag auf den Sonntag
+– pro Tag
 
 34.90
 47.90
-6
-
-Strassenunterhaltspersonal – V
-
-–
-
-741.22
-
-pro Tag
-
 13.–
 
 5. Unannehmlichkeitsentschädigung für Überstunden
@@ -300,55 +317,36 @@ Tagen, ausser während dem Winterüberwachungsdienst
 
 ANHANG 2
 Entschädigungen für das Unterhaltspersonal der Nationalstrassen
-1. Bereitschaftsdienst in der Kontrollzentrale
-während der Nacht:
+1. Bereitschaftsdienst in der Kontrollzentrale während der
+Nacht:
 – Entschädigung
-– Mahlzeit
+– Hauptmahlzeit (auf Arbeitszeit)
 Total
-
-51.80
-15.80
-67.60
-
 2. Bereitschaftsdienst in der Kontrollzentrale tagsüber:
 – Entschädigung
-– Mahlzeit
+– Hauptmahlzeit (nicht auf Arbeitszeit)
 Total
+3. Bereitschaftsdienst in der Kontrollzentrale während der
+Nacht vor einem Sonntag oder dienstfreien Tag:
+– Entschädigung
+– Hauptmahlzeit (auf Arbeitszeit)
+Total
+4. Entschädigung für Pikettdienst zu Hause (Tag oder
+Nacht)
 
+Fr.
+
+51.80
+11.50
+63.30
 19.50
 15.80
 35.30
 
-3. Bereitschaftsdienst in der Kontrollzentrale während
-der Nacht vor einem Sonntag oder dienstfreien Tag:
-– Entschädigung
-– Mahlzeit
-Total
-
 71.30
-15.80
-87.10
-
-4. Entschädigung für Pikettdienst zu Hause (Tag oder Nacht)
-
+11.50
+82.80
 13.–
-
-5. Unannehmlichkeitsentschädigung für Überstunden
-während der Nacht zwischen 20.00 Uhr und 6.00 Uhr
-(einschliesslich Samstag ab 20.00 Uhr bis Montag
-6.00 Uhr sowie an dienstfreien Tagen), ausgenommen
-Bereitschaftsdienst
-
-6.60
-
-6. Verpflegung im Werkhof:
-– ausschliesslich Mittagessen
-– Frühstück im Werkhof für das Personal, das
-Pikettdienst zu Hause leistet, dessen Arbeit
-
-Fr.
-
-15.80
 
 7
 
@@ -356,11 +354,23 @@ Fr.
 
 Strassenunterhaltspersonal – V
 
-mindestens drei Stunden vor 6.30 Uhr beginnt und
-das im Werkhof frühstückt
-7. Verpflegung ausserhalb des Werkhofs auf Anordnung
-(im Restaurant)
+5. Unannehmlichkeitsentschädigung für Überstunden
+während der Nacht zwischen 20.00 Uhr und 6.00 Uhr
+(einschliesslich Samstag ab 20.00 Uhr bis Montag 6.00
+Uhr sowie an dienstfreien Tagen), ausgenommen
+Bereitschaftsdienst
+6. Obligatorische Verpflegung im Werkhof:
+– ausschliesslich Mittagessen (nicht auf Arbeitszeit)
+– Frühstück im Werkhof (nicht auf Arbeitszeit) für
+das Personal, das Pikettdienst zu Hause leistet,
+dessen Arbeit mindestens drei Stunden vor 6.30 Uhr
+beginnt und das im Werkhof frühstückt
+7. Nicht als Arbeitszeit zählende Verpflegung ausserhalb
+des Werkhofs auf Anordnung (im Restaurant)
 8. Fahrten auf Anordnung
+
+6.60
+15.80
 
 7.90
 23.–
