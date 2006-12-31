@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "190.1"
 title: "Gesetz über die Beziehungen zwischen den Kirchen und dem Staat"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/26595/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5798"
 format: "pdf"
 ---
@@ -39,9 +39,11 @@ L’Eglise catholique romaine et l’Eglise évangélique réformée sont
 reconnues dans leur constitution et leur organisation propres.
 Art. 3
 b) Corporations ecclésiastiques
-1 Les Eglises reconnues s’organisent en corporations ecclésiastiques au
+Les Eglises reconnues s’organisent en corporations ecclésiastiques au
 niveau paroissial et au besoin, selon les termes du Statut ecclésiastique, au
 niveau régional et cantonal.
+
+1
 
 1
 
@@ -67,8 +69,11 @@ par la législation spéciale ou par des conventions.
 CHAPITRE 2
 Organisation des corporations ecclésiastiques
 Art. 6
+
 Autonomie
+
 1 Les corporations ecclésiastiques sont autonomes par rapport à l’Etat et
+
 aux communes. A ce titre, et dans les limites fixées par la loi :
 a) elles s’organisent et gèrent leurs ressources et leurs biens librement ;
 b) elles édictent les règles nécessaires à leur organisation et à
@@ -97,12 +102,15 @@ Rapports entre les Eglises et l'Etat – L
 
 droit cantonal et au droit fédéral ; l’Autorité diocésaine donne la sienne s’il
 n’est pas contraire au droit canonique.
+
 Art. 8
 b) Referendum
-1 Le Statut et ses révisions totales sont soumis obligatoirement à une
+Le Statut et ses révisions totales sont soumis obligatoirement à une
 votation populaire ecclésiastique.
 2 Les révisions partielles sont sujettes à referendum, facultatif ou
 obligatoire suivant prescriptions du Statut.
+1
+
 Art. 9
 
 Membres
@@ -111,8 +119,11 @@ Le Statut ecclésiastique détermine les conditions d’appartenance aux
 corporations ecclésiastiques. Il fixe également les modalités de la sortie
 dans les limites de l’article 49 de la Constitution fédérale.
 Art. 10
+
 b) Droit de vote et éligibilité
+
 1 Tout membre citoyen actif a le droit de vote et est éligible en matière
+
 ecclésiastique. Il exerce ses droits dans la paroisse de son domicile ou dans
 celle à laquelle il est rattaché conformément au Statut.
 2 Le Statut ecclésiastique peut reconnaître le droit de vote et l’éligibilité
@@ -120,8 +131,11 @@ aux étrangers.
 3 Il peut aussi abaisser l’âge du droit de vote et d’éligibilité jusqu’à 16 ans
 révolus.
 Art. 11
+
 Accords intercantonaux
+
 1 Les accords conclus par les corporations ecclésiastiques avec d’autres
+
 cantons sont soumis à l’approbation du Conseil d’Etat, sauf s’ils
 concernent des affaires purement pastorales.
 2 Le Conseil d’Etat donne son approbation si les accords ne sont pas
@@ -149,8 +163,11 @@ Art. 12a Allégements fiscaux
 Les allégements fiscaux accordés par le Conseil d’Etat aux entreprises
 nouvellement créées s’étendent aux impôts ecclésiastiques.
 Art. 13
+
 Assujettissement
+
 1 Sont assujetties aux impôts ecclésiastiques les personnes physiques et les
+
 personnes morales assujetties totalement ou partiellement aux impôts
 cantonaux.
 2 Sont exemptées des impôts ecclésiastiques :
@@ -161,24 +178,30 @@ b) les personnes morales poursuivant un but religieux.
 cantonaux, ou statuées conformément à celle-ci, sont applicables.
 Art. 14
 Répartition interconfessionnelle
-1 Lorsque des conjoints n’appartiennent pas à la confession de la même
-Eglise reconnue, ou lorsque seul l’un des deux appartient à la confession
-d’une telle Eglise, le droit d’imposer est divisé par moitié. Si la famille
-comprend des enfants, le droit d’imposer est réparti par tiers ; le dernier
-tiers est réparti proportionnellement selon la confession des enfants.
-2 Le droit d’imposer les personnes morales est réparti proportionnellement
-au nombre des catholiques romains et des évangéliques réformés résidant
+1 Lorsque des conjoints ou des partenaires enregistrés n’appartiennent pas
+à la confession de la même Eglise reconnue, ou lorsque seul l’un des deux
+appartient à la confession d’une telle Eglise, le droit d’imposer est divisé
+par moitié. Si le couple ou l’un de ses membres a des enfants, le droit
+d’imposer est réparti par tiers ; le dernier tiers est réparti
+proportionnellement selon la confession des enfants.
+
 4
 
 Rapports entre les Eglises et l'Etat – L
 
 190.1
 
+2 Le droit d’imposer les personnes morales est réparti proportionnellement
+
+au nombre des catholiques romains et des évangéliques réformés résidant
 dans la commune du siège de la personne morale. Les chiffres
 déterminants sont ceux du dernier recensement fédéral.
 Art. 15
+
 Sortes d’impôts
+
 1 Les impôts ecclésiastiques sont :
+
 1. pour les personnes physiques :
 a) l’impôt sur le revenu ;
 b) l’impôt sur la fortune.
@@ -196,32 +219,38 @@ Coefficients
 1 Le coefficient des impôts ecclésiastiques est fixé en pour-cent de l’impôt
 
 cantonal de base correspondant.
+
 2 Le coefficient des impôts ne peut dépasser :
+
 a) 20 % de l’impôt cantonal de base, pour les personnes physiques ;
 b) 10 % de l’impôt cantonal de base, pour les personnes morales.
-
 Art. 17
 Calcul
-1 Sous réserve de l’article 17a, les paroisses calculent le montant des
+Sous réserve de l’article 17a, les paroisses calculent le montant des
 impôts ecclésiastiques sur la base des taxations cantonales et procèdent à la
 perception. L’Etat et les communes communiquent sans délai et
 gratuitement les informations nécessaires.
 2 Pour le surplus, les dispositions de la loi sur les impôts cantonaux directs
 relatives à la taxation fiscale ainsi qu’à la perception et à la garantie de
 l’impôt s’appliquent par analogie.
-Art. 17a Perception
+1
+
+Art. 17a
+
+Perception
+
 1 Les impôts ecclésiastiques dus par les personnes physiques peuvent être
+
 prélevés par l’Etat ou par une commune, sur la base d’une convention
-passée avec les paroisses intéressées. La perception des impôts englobe le
-traitement du contentieux.
 5
 
 Rapports entre les Eglises et l'Etat – L
 
 190.1
 
+passée avec les paroisses intéressées. La perception des impôts englobe le
+traitement du contentieux.
 2 L’impôt dû par les personnes morales est perçu par l’Etat, moyennant une
-
 provision de perception fixée par le Conseil d’Etat. Pour les paroisses dont
 le territoire ne correspond pas aux limites communales, les impôts sont
 perçus à un coefficient unique. A défaut d’entente entre les paroisses, il est
@@ -229,7 +258,7 @@ fixé par le Conseil d’Etat après consultation des conseils paroissiaux et du
 conseil exécutif de la corporation ecclésiastique concernée.
 Art. 18
 Voies de droit
-1 Le contribuable peut adresser à l’autorité paroissiale une réclamation
+Le contribuable peut adresser à l’autorité paroissiale une réclamation
 contre l’assujettissement à l’impôt ecclésiastique ainsi que la prise en
 considération erronée de la date de sortie d’Eglise et, sous réserve de
 l’alinéa 1bis, contre la fixation des impôts ecclésiastiques.
@@ -241,8 +270,10 @@ Tribunal administratif.
 3 Le Tribunal administratif connaît aussi des conflits de souveraineté
 fiscale entre paroisses.
 4 La procédure est régie par l’application analogique des dispositions de la
-loi sur les impôts cantonaux relatives aux voies de d
-roit et, au surplus, par le code de procédure et de juridiction administrative.
+loi sur les impôts cantonaux relatives aux voies de droit et, au surplus, par
+le code de procédure et de juridiction administrative.
+1
+
 II. Tâches supraparoissiales ou cantonales et péréquation financière
 Art. 19
 Tâches supraparoissiales ou cantonales
@@ -256,7 +287,6 @@ Péréquation financière
 Par un organisme cantonal interparoissial, les Eglises reconnues assurent la
 péréquation nécessaire pour atténuer les disparités financières existant
 entre les paroisses.
-
 6
 
 Rapports entre les Eglises et l'Etat – L
@@ -273,7 +303,8 @@ Art. 22
 Contributions de l’Etat et des communes
 1 L’Etat et les communes peuvent, par des contributions financières,
 soutenir les Eglises reconnues :
-a) dans l’accomplissement de tâches sociales, caritatives ou de formation ;
+a) dans l’accomplissement de tâches sociales, caritatives ou de
+formation ;
 b) dans la construction ou l’aménagement d’édifices ou d’installations ne
 servant pas principalement un but religieux ;
 c) pour l’exercice de l’aumônerie dans les établissements de l’Etat et des
@@ -285,20 +316,23 @@ subsides généraux ou d’une autre manière, les tâches des Eglises
 reconnues.
 Art. 23
 Aumônerie
-1 Les Eglises reconnues ont le droit d’exercer l’aumônerie dans les
+Les Eglises reconnues ont le droit d’exercer l’aumônerie dans les
 établissements de l’Etat et des communes, en particulier dans les
 établissements hospitaliers, scolaires et pénitentiaires.
 2 Les conditions d’exercice et la rémunération de l’aumônerie sont fixées
 par convention.
+1
+
 Art. 24
 Collaboration administrative
-1 L’Etat et les communes collaborent gratuitement à l’établissement du
+L’Etat et les communes collaborent gratuitement à l’établissement du
 registre des membres des corporations ecclésiastiques. Ils fournissent
 notamment à ces dernières les données relatives à l’appartenance
 confessionnelle des personnes concernées.
 2 Aux conditions convenues entre les parties concernées, la collaboration
 administrative peut s’étendre à d’autres domaines, notamment à
 l’utilisation de locaux communaux.
+1
 
 7
 
@@ -309,7 +343,8 @@ Rapports entre les Eglises et l'Etat – L
 Art. 25 1) Biens des bénéfices
 La gestion des biens des bénéfices curiaux et de chapellenie est soumise à
 la surveillance commune de l’Autorité diocésaine et des corporations
-ecclésiastiques, selon des modalités à convenir entre les parties concernées.
+ecclésiastiques, selon des modalités à convenir entre les parties
+concernées.
 1) cf. convention non publiée du 24.12.1998.
 
 Art. 26
@@ -368,8 +403,11 @@ immobiliers ainsi que de droits de succession et de donation.
 2 Les conditions d’exercice des prérogatives sont précisées par l’acte
 d’octroi ou par convention.
 Art. 30
+
 Retrait et renonciation
+
 1 Le Conseil d’Etat retire les prérogatives accordées à une communauté qui
+
 ne remplit plus une des conditions d’octroi. Il peut, en outre, les retirer si
 une communauté ne lui communique pas les modifications de ses statuts.
 2 Une communauté peut renoncer en tout temps aux prérogatives qui lui
@@ -411,19 +449,18 @@ applicables à l’élection des conseillers paroissiaux (art. 182 à 191 de la 
 sur l’exercice des droits politiques).
 Art. 33
 c) Autres délégués
-1 L’Autorité diocésaine prend les mesures nécessaires pour assurer la
+L’Autorité diocésaine prend les mesures nécessaires pour assurer la
 désignation des délégués prévus à l’article 31 al. 1 let. b et c. Elle veille à
 assurer une répartition géographique et linguistique des délégués des
 prêtres.
 2 Peuvent être délégués au sens de la disposition précitée (art. 31 al. 1 let. b
 et c) tous les catholiques romains, suisses ou étrangers, domiciliés dans le
 canton et âgés de 18 ans révolus.
+1
+
 Art. 34
-
 Procédure
-
 1 L’Assemblée ecclésiastique provisoire est convoquée pour la première
-
 fois par le Conseil d’Etat, après entente avec l’Autorité diocésaine. Elle se
 constitue elle-même et se donne son règlement.
 2 Avant son adoption par l’Assemblée, le Statut est mis en consultation
@@ -455,7 +492,7 @@ sont remboursés une fois le Statut entré en vigueur.
 les dispositions d’exécution nécessaires.
 II. Eglise évangélique réformée
 Art. 37
-1 La Constitution de l’Eglise évangélique réformée est révisée
+La Constitution de l’Eglise évangélique réformée est révisée
 conformément à sa propre législation.
 2 Les frais occasionnés par la révision sont pris en charge conformément à
 l’article 36.
@@ -463,11 +500,16 @@ l’article 36.
 chapitre 6 de la présente loi ou si la Constitution révisée est rejetée en
 votation populaire ecclésiastique, une deuxième procédure de révision est
 ouverte pour une période de trois ans.
+1
+
 CHAPITRE 7
 Dispositions finales
 Art. 38
+
 Règlement de questions financières et patrimoniales
+
 1 Dans les cinq ans dès l’entrée en vigueur de la présente loi dans son
+
 régime ordinaire, l’Etat et les communes règlent définitivement, par
 convention conclue avec les parties concernées, les problèmes concernant
 les obligations liées à la restitution de biens ecclésiastiques ou d’autres
@@ -544,6 +586,7 @@ ordinaire.
 1) Date d’entrée en vigueur de la loi dans son régime transitoire : 1er mars 1992
 
 (ACE 8.10.1991).
+
 2) Date d’entrée en vigueur de la loi dans son régime ordinaire : 1er janvier
 
 1998 (ACE 16.12.1997).
