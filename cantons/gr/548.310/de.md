@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.310"
 title: "Ausführungsbestimmungen zum Gesetz über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden"
 lang: "de"
-version: "2003-11-15"
-source: "https://www.lexfind.ch/tolv/44136/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8200"
 format: "pdf"
 ---
@@ -28,11 +28,11 @@ Begriffe
 Anbieter.
 Art.
 
-2
+2 2
 
 Zuständiges Departement
 
-Zuständiges Departement ist das Justiz-, Polizei- und Sanitätsdepartement.
+Zuständiges Departement ist das Departement für Volkswirtschaft und Soziales.
 II.
 Art.
 
@@ -282,3 +282,7 @@ Endnoten
 1
 
 BR 548.300
+
+2
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4298; am 1. Januar 2007 in Kraft getreten
