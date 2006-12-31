@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.150"
 title: "Reglement über die Lehrabschlussprüfungen in den gewerblich-industriellen Berufen"
 lang: "rm"
-version: "2004-08-15"
-source: "https://www.lexfind.ch/tolv/190001/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/190002/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32824"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 430.150 Reglament per ils examens finals d'emprendissadi per professiuns da mastergn e d'industria
 1 sa basond sin l'art. 37 al. 2 e sin l'art. 44 al. 6 da la lescha chantunala davart la furmaziun professiunala 2
 
-relaschada da la regenza ils 3 da november 1982
+relaschà da la regenza ils 3 da november 1982
 Art.
 
 1
@@ -29,7 +29,7 @@ Art.
 Cumissiuns d'examen
 
 Las cumissiuns d'examen consistan per regla da 5 – 7 commembers. En quellas cumissiuns duain patruns e lavurants
-esser represchentads adequatamain.Ord lur ravugl elegian ellas il vicepresident, l'actuar e la giunta.
+esser represchentads adequatamain. Ord lur ravugl elegian ellas il vicepresident, l'actuar e la giunta.
 Art.
 
 3
@@ -69,7 +69,7 @@ Sesidas
 avant la sessiun d'examens sa fatschenta particularmain cun dumondas da l'organisaziun da l'examen. La seduta
 suenter la terminaziun da l'examen serva en spezial a l'evaluaziun dals resultats da l'examen, a la verificaziun da las
 notas ed a l'infurmaziun.
-2 A las sesidas pon vegnir consultadas expertas u experts cun vusch consultativa.
+2 A las sesidas pon vegnir consultads experts cun vusch consultativa.
 3 L'uffizi prenda part cun vusch consultativa a las sedutas da las cumissiuns d'examen.
 4 Da las sesidas e da las tractativas da las cumissiuns e da sias giuntas vegn fatg in protocol.
 
@@ -132,7 +132,7 @@ Art.
 Clamada a l'examen
 
 L'uffizi trametta a temp il program d'examen a l'emprendist ch'è obligà da far l'examen, als commembers da las
-cumissiuns d'examen cumpetentas, a las scolas professiunalas ed als experts.Il program d'examen vala sco clamada a
+cumissiuns d'examen cumpetentas, a las scolas professiunalas ed als experts. Il program d'examen vala sco clamada a
 l'examen. Il candidat sto observar il termin e tut las directivas cuntegnidas en la clamada e sto cumparair a l'examen
 confurm a las prescripziuns.
 Art.
@@ -158,7 +158,7 @@ Retratga, absenza
 1 Sch'in candidat sa retira durant l'examen senza motivs perstgisabels, vala quel sco betg reussì. Ils custs resultads van
 
 a donn e cust dal candidat.
-2 Emprendists che na po betg cumparair a l'examen pervi d'ina malsogna u pervi d'in accident u per auters motivs
+2 Emprendists che na po betg cumparair a l'examen pervia d'ina malsogna u pervia d'in accident u per auters motivs
 
 impurtants ston annunziar quai immediatamain a l'uffizi. En cas da malsogna u d'accident sto vegnir suttamess in attest
 dal medi.
@@ -209,7 +209,7 @@ gruppa cumpetenta d'experts.
 
 dadas tenor aspects unifurms.
 
-4 En l'interess da realisar ils examens ed dar notas en moda unifurma pon ils experts vegnir clamads a sesidas, e quai
+4 En l'interess da realisar ils examens e da dar notas en moda unifurma pon ils experts vegnir clamads a sesidas, e quai
 
 tuts ensemen.
 Art.
@@ -288,20 +288,20 @@ Art.
 
 Mesiras disciplinaras
 
-1 Cuntravenziuns cunter l'urden d'examen sto il schef d'experts cumpetent annunziar immediatamein a la direcziun da
+1 Cuntravenziuns cunter l'urden d'examen sto il schef d'experts cumpetent annunziar immediatamain a la direcziun da
 
 l'examen. La giunta da la cumissiun d'examen decida davart eventualas mesiras.
 2 En cas da grevas cuntravenziuns cunter las disposiziuns d'examen federalas e chantunalas (sco l'inobservanza dals
 
 temps d'examen prescrits, l'agid da terzas persunas, la lavur ordaifer il lieu d'examen e.u.v.) vegn l'examen interrut e
-declarà sco betg reussì. La cumissiun d'examen decida sche l'examen sto vegnir repetì dal tuttafatg u parzialmain,
+declerà sco betg reussì. La cumissiun d'examen decida sche l'examen sto vegnir repetì dal tuttafatg u parzialmain,
 fixescha il termin dal nov examen e dispona davart l'imposiziun dals custs.
 3 Dal rest valan las disposiziuns penalas da la LFPr. 16
 
 Art.
-1 ... 18
+1 … 17
 
-24 17
+24
 
 Recurs
 
@@ -312,16 +312,15 @@ cumprovas. La decisiun da l'uffizi è definitiva.
 3 Reclamaziuns cunter la realisaziun dals examens ston vegnir drizzadas immediatamain en scrit al president da la
 
 cumissiun d'examen. La giunta decida definitivamain davart las reclamaziuns.
-4 Dal rest vala la lescha davart la procedura en fatgs administrativs e constituziunals. 19
+4 Dal rest vala la lescha davart la procedura en fatgs administrativs e constituziunals 18 .
 
 Art.
 
-25
+25 19
 
 Rapport
 
-L'uffizi rapporta a l'uffizi federal d'industria, mastergn e lavur sco er al departament d'educaziun davart il decurs da
-l'examen.
+L'uffizi rapporta a l'uffizi federal sco er al departament davart il decurs da l'examen.
 Art.
 
 26
@@ -397,15 +396,15 @@ CS 412.10
 
 17
 
-versiun tenor l'art. 24 al.1 tenor CR dals 19 da december 1995
+abolì tenor CR dals 10 d'avust 2004; entra en vigur ils 15 d'avust 2004
 
 18
 
-abolì tenor CR dals 10 d'avust 2004; entra en vigur ils 15 d'avust 2004
+DG 370.500
 
 19
 
-DG 370.500
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il 1. da schaner 2007
 
 20
 
