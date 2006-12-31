@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Code de procédure pénale de la République et Canton du Jura"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/48564/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -150,6 +150,8 @@ pénale des
 tribunaux
 jurassiens
 
+Art. 15 Sont soumis à la juridiction pénale des tribunaux jurassiens :
+
 Détermination de
 la juridiction au
 point de vue
@@ -157,23 +159,25 @@ intercantonal
 a) Devoirs du
 juge
 
-Art. 15 Sont soumis à la juridiction pénale des tribunaux jurassiens :
+Art. 1634) 1 Si le juge estime que la juridiction jurassienne n'est pas donnée,
+les autorités jurassiennes n'étant pas compétentes à raison du lieu (art. 340 et
+ss CP), ou si elle est contestée par le prévenu ou la partie plaignante, il
+transmet le dossier avec sa proposition au procureur général.
+
 a) tous les actes punissables relevant du droit pénal cantonal;
-b) les infractions soumises à la juridiction cantonale conformément à l'article
-343 du Code pénal suisse (CP)4) en tant que la poursuite et le jugement de
-ces infractions ressortissent aux tribunaux jurassiens selon les articles 346
-et suivants du Code pénal suisse;
-c) les affaires pénales déléguées à la juridiction cantonale en conformité de
-l'article 18 de la loi fédérale du 15 juin 1934 sur la procédure pénale
-(PPF)5) et d'autres lois fédérales.
-Art. 16 1 Si le juge estime que la juridiction jurassienne n'est pas donnée, les
-autorités jurassiennes n'étant pas compétentes à raison du lieu (art. 346 et ss
-CP), ou si elle est contestée par le prévenu ou la partie plaignante, il transmet
-le dossier avec sa proposition au procureur général.
+b)34) les infractions soumises à la juridiction cantonale conformément à l'article
+338 du Code pénal suisse (CP)4) en tant que la poursuite et le jugement
+de ces infractions ressortissent aux tribunaux jurassiens selon les articles
+340 et suivants du Code pénal suisse;
+34)
+c) les affaires pénales déléguées à la juridiction cantonale en conformité
+des articles 18 et 18bis de la loi fédérale du 15 juin 1934 sur la procédure
+pénale (PPF)5) et d'autres lois fédérales.
+
 2
 
 Lorsque la juridiction d'autres cantons entre également en considération en
-vertu des articles 346 et suivants du Code pénal suisse, mais que le juge
+vertu des articles 340 et suivants du Code pénal suisse, mais que le juge
 estime donnée la juridiction jurassienne, il propose au procureur général
 d'admettre cette dernière.
 b) Procédure
@@ -200,11 +204,13 @@ cantons sur
 l'attribution de la
 compétence
 
-Art. 18 Lorsque le procureur général considère que la juridiction jurassienne
-n'est pas donnée aux termes de l'article 15, lettre b, et que les autorités des
-autres cantons intéressés contestent aussi leur juridiction, il a la faculté de
-provoquer une décision de la Chambre d'accusation du Tribunal fédéral (art.
-351 CP et 264 PPF).
+Art. 1834)
+Lorsque le procureur général considère que la juridiction
+jurassienne n'est pas donnée aux termes de l'article 15, lettre b, et que les
+autorités des autres cantons intéressés contestent aussi leur juridiction, il a la
+faculté de provoquer une décision de la Cour des plaintes du Tribunal pénal
+fédéral (art. 345 CP4), 279 PPF5) et 22 de la loi fédérale du 22 mars 1974 sur
+le droit pénal administratif (DPA)38)).
 
 d) Décision
 du procureur
@@ -216,24 +222,24 @@ l'autorité du canton en question, au juge jurassien et aux parties.
 
 e) Recours
 
-Art. 20 1 La décision du procureur général relative à la reconnaissance ou à
-la contestation de la juridiction jurassienne peut faire l'objet d'un recours du
-prévenu à la Chambre d'accusation du Tribunal fédéral (art. 264 PPF).
+Art. 20 1 La décision relative à l'admission ou à la contestation de la
+juridiction jurassienne est susceptible de recours à la Cour des plaintes du
+Tribunal pénal fédéral (art. 279 PPF5)); il en est fait mention sur la décision.34)
 2
 
 f) Envoi du
 dossier au juge
 
-Cette décision contient un avis informant le prévenu de son droit de recours.
+…35)
 
 Art. 21 1 Lorsque la juridiction jurassienne est reconnue par le procureur
-général ou que, selon arrêt de la Chambre d'accusation du Tribunal fédéral, la
+général ou que, selon arrêt de la Cour des plaintes Tribunal pénal fédéral, la
 poursuite incombe aux autorités jurassiennes, le procureur général transmet
-le dossier au juge qu'il estime compétent à raison du lieu.
+le dossier au juge compétent.34)
 2
 
-Si celui-ci conteste sa compétence à raison du lieu, l'article 24 est
-applicable.
+…35)
+
 TITRE III : Le for6)
 Art. 22 à 246)
 TITRE IV : L'entraide judiciaire
@@ -264,13 +270,12 @@ principe et
 procédure
 
 Art. 26 1 A l'égard des autorités fédérales et de celles d'autres cantons, font
-règle les articles 352 à 354 du Code pénal suisse.
+règle les articles 356 à 361 du Code pénal suisse4).34)
 2
 
-Sous réserve des dispositions de l'article 28, le juge d'instruction est
-compétent pour autoriser les organes d'autres cantons à accomplir des actes
-officiels sur le territoire de la République et Canton du Jura, au sens de
-l'article 355 du Code pénal suisse.
+Le juge d'instruction est compétent pour autoriser les organes d'autres
+cantons à accomplir des actes officiels sur le territoire de la République et
+Canton du Jura, au sens de l'article 359, alinéa 1, du Code pénal suisse4).34)
 3
 
 Demeurent réservées les dispositions du concordat du 5 novembre 1992 sur
@@ -332,22 +337,25 @@ chargée de l'exécution.
 TITRE V : Les tribunaux répressifs
 Cour criminelle
 
-Art. 31 La Cour criminelle connaît des crimes punis de la réclusion pour plus
-de cinq ans; l'article 243 est réservé.
+Art. 3134) La Cour criminelle connaît des crimes punis d'une peine privative
+de liberté pour plus de cinq ans; l'article 243 est réservé.
 
 Tribunal
 correctionnel
 
-Art. 32 Le Tribunal correctionnel connaît :
-1. des crimes punis de la réclusion pour cinq ans au plus;
-2. des délits punis de l'emprisonnement pour plus de douze mois2); l'article
-243 demeure réservé.
+Art. 3234) Le Tribunal correctionnel connaît :
+1. des crimes punis d'une peine privative de liberté pour cinq ans au plus;
+2. des délits punis d'une peine privative de liberté pour plus de douze mois;
+l'article 243 demeure réservé.
 
-Juge pénal2)
+Juge pénal
 
-Art. 33 En sa qualité de juge unique, le juge pénal2) connaît :
-1. des délits punis de l'emprisonnement pour douze mois2) au plus;
-2. des contraventions;
+Art. 3334) 1 En sa qualité de juge unique, le juge pénal connaît :
+1. des infractions punies d'une amende, d'une peine pécuniaire ou d'une
+peine privative de liberté de douze mois au plus;
+2. des infractions punies d'une peine d'ensemble au sens de l'article 46,
+alinéa 1, du Code pénal suisse4), qui n'excède pas de plus d'une année la
+peine initiale;
 3. des actes punissables qui ne tombent pas dans la compétence d'autres
 tribunaux; l'article 243 demeure réservé;
 4. des requêtes à fin de cautionnement préventif, lorsqu'elles ne sont pas
@@ -358,38 +366,46 @@ conformément à la loi sur les amendes d'ordre11), lorsqu'elles ne sont pas
 liées à une procédure pendante devant une autre autorité judiciaire;
 6. des demandes d'exequatur d'un jugement présentées par un Etat
 étranger.
+2
+
+Le juge pénal peut ordonner une mesure, à l'exception de l'internement
+selon l'article 64 du Code pénal suisse4).
 TITRE VI : L'incapacité et la récusation des fonctionnaires de l'ordre
 judiciaire
-
 Incapacité
 
-Art. 34 1 Un juge ne peut prendre part à l'instruction ni au jugement d'une
+Art. 34 1 Un juge ne peut prendre part ni à l'instruction ni au jugement d'une
 affaire pénale :
 1. si l'une des qualités légales pour exercer lui manque;
 2. s'il n'est pas capable de discernement;
 3. s'il est privé de la vue ou de l'ouïe;
 4. s'il a un intérêt direct à l'issue du procès;
-5. s'il est conjoint, fiancé, tuteur ou père nourricier, parent ou allié en ligne
-directe, ou en ligne collatérale jusqu'au quatrième degré inclusivement
-(cousins germains et leurs conjoints), d'une des parties en cause; la
-dissolution du mariage ne fait point cesser l'incapacité pour cause
-d'alliance;
 
 6
 
 321.1
-6. s'il a occupé ou occupe dans la cause comme avocat ou représentant; s'il
-a jugé la cause dans l'exercice d'une autre juridiction; s'il a été entendu
-comme témoin ou comme expert ou s'il a donné des conseils dans la
-cause; s'il a rendu un jugement immédiat frappé d'opposition (art. 265,
-al. 1 et 2);
-7. s'il a occupé dans la cause comme représentant du ministère public;
-8. si l'un de ses parents ou alliés en ligne directe, ou en ligne collatérale au
-second degré (frères et sœurs, ou leurs conjoints), a figuré dans la cause
-comme avocat ou représentant, ou s'il y intervient comme tel;
-9. si lui-même ou l'un de ses parents ou alliés en ligne directe, ou en ligne
-collatérale au second degré (frères et sœurs, ou leurs conjoints) est en
-procès civil, pénal ou administratif avec l'une des parties.
+5.37) s'il est conjoint, partenaire enregistré, fiancé, tuteur ou parent nourricier,
+parent ou allié en ligne directe, ou en ligne collatérale jusqu'au
+quatrième degré inclusivement (cousins germains et leurs conjoints ou
+partenaires enregistrés), d'une des parties en cause; la dissolution du
+mariage ou du partenariat enregistré ne fait point cesser l'incapacité
+pour cause d'alliance;
+6.
+s'il a occupé ou occupe dans la cause comme avocat ou représentant;
+s'il a jugé la cause dans l'exercice d'une autre juridiction; s'il a été
+entendu comme témoin ou comme expert ou s'il a donné des conseils
+dans la cause; s'il a rendu un jugement immédiat frappé d'opposition
+(art. 265, al. 1 et 2);
+7.
+s'il a occupé dans la cause comme représentant du ministère public;
+8.37) si l'un de ses parents ou alliés en ligne directe, ou en ligne collatérale au
+second degré (frères et sœurs, ou leurs conjoints ou partenaires
+enregistrés), a figuré dans la cause comme avocat ou représentant, ou
+s'il y intervient comme tel;
+9.37) si lui-même ou l'un de ses parents ou alliés en ligne directe, ou en ligne
+collatérale au second degré (frères et sœurs, ou leurs conjoints ou
+partenaires enregistrés) est en procès civil, pénal ou administratif avec
+l'une des parties.
 2
 
 Sous réserve des dispositions relatives à l'ordonnance de condamnation
@@ -423,6 +439,9 @@ qui statue sur leur déport.
 
 En attendant, leurs suppléants légaux prennent les mesures imposées par
 les circonstances.
+7
+
+321.1
 3
 
 Les juges qui s'estiment récusables en vertu de l'article 35 peuvent aussi
@@ -432,10 +451,6 @@ parties
 
 Art. 37 1 Les parties peuvent demander que les juges appelés à statuer leur
 soient indiqués.
-
-7
-
-321.1
 2
 
 Si elles ont connaissance d'une cause d'incapacité ou de récusation en la
@@ -486,18 +501,20 @@ membres du Tribunal correctionnel;
 son président, ou de l'un de ses membres; par la Cour pénale, également
 avec le concours de suppléants, s'il s'agit de son président, d'un ou de
 deux de ses membres;
-5. le plenum du Tribunal cantonal, s'il s'agit de la majorité ou de l'ensemble
-des membres de la Chambre d'accusation ou de la Cour pénale;
-6. la Cour criminelle, avec le concours d'un membre du Tribunal cantonal, s'il
-s'agit de son président et d'un de ses membres ou de deux de ceux-ci;
-7. le plenum du Tribunal cantonal, s'il s'agit de la majorité ou de l'ensemble
-des membres de la Cour criminelle;
-
 8
 
 321.1
-8.
+5.
 
+le plenum du Tribunal cantonal, s'il s'agit de la majorité ou de l'ensemble
+des membres de la Chambre d'accusation ou de la Cour pénale;
+6.
+la Cour criminelle, avec le concours d'un membre du Tribunal cantonal,
+s'il s'agit de son président et d'un de ses membres ou de deux de ceuxci;
+7.
+le plenum du Tribunal cantonal, s'il s'agit de la majorité ou de l'ensemble
+des membres de la Cour criminelle;
+8.
 la Cour de cassation, avec le concours de suppléants, s'il s'agit de son
 président, d'un ou de plusieurs de ses membres;
 9.
@@ -509,8 +526,7 @@ auquel cas la décision appartiendra à celle-ci;
 11. le juge ou le tribunal auquel il est attribué, s'il s'agit d'un greffier;
 12. le plenum du Tribunal cantonal, s'il s'agit de son président, d'un ou de
 plusieurs de ses membres;
-23)
-13. un tribunal extraordinaire de cinq membres élus par le Parlement parmi
+13.23) un tribunal extraordinaire de cinq membres élus par le Parlement parmi
 les personnes éligibles au Tribunal cantonal, s'il s'agit de la majorité ou
 de l'ensemble des membres du Tribunal cantonal, suppléants compris.
 Conséquences
@@ -545,6 +561,9 @@ procès
 
 Art. 41 Ont qualité de partie le ministère public, le prévenu, la partie
 plaignante et la partie civile.
+9
+
+321.1
 
 Ministère public :
 attributions et
@@ -556,9 +575,6 @@ de la loi.
 
 Il reçoit les plaintes, les dénonciations et les communications; il apprécie la
 suite à leur donner.
-9
-
-321.1
 3
 
 Il procède ou fait procéder à tous les actes nécessaires à la recherche et à
@@ -602,9 +618,14 @@ Art. 4524) 1 La défense est obligatoire :
 mois;
 2. aux débats devant la Cour criminelle;
 3. aux débats et en appel :
-a) lorsqu'il y a lieu d'envisager une peine privative de liberté de plus de
-six mois ou encore si toute autre raison le justifie, par exemple la
-complexité de la cause;
+a)34) lorsqu'il y a lieu d'envisager une peine privative de liberté de plus de
+six mois ou une peine pécuniaire de plus de 180 jours-amende ou
+encore si toute autre raison le justifie, par exemple la complexité de
+la cause;
+
+10
+
+321.1
 b) lorsque le prévenu n'est pas en mesure de défendre ses droits luimême en raison de son âge, d'une infirmité et qu'il n'est pas établi que
 sa défense est assurée d'une manière suffisante par son représentant
 légal;
@@ -613,10 +634,6 @@ devant le tribunal;
 4. en instruction, après le premier interrogatoire (art. 123), dans les cas
 pouvant donner lieu à des débats dans les circonstances prévues aux
 chiffres 2 et 3, lettres a et b.
-10
-
-321.1
-
 2
 
 Défense d'office
@@ -658,17 +675,17 @@ pénal.
 La partie plaignante doit avoir l'exercice des droits civils ou agir par son
 représentant légal; les mineurs et les interdits capables de discernement
 peuvent ester en justice quant à leurs droits strictement personnels.
+
+11
+
+321.1
+
 4
 
 La constitution comme partie plaignante peut avoir lieu lors de la
 dénonciation pénale, au cours des recherches de police judiciaire ou de la
 procédure pénale subséquente jusqu'à la clôture des débats en première
 instance, mais toujours par écrit ou par déclaration consignée au procèsverbal.
-
-11
-
-321.1
-
 Partie civile
 
 Art. 48 1 Le lésé se constitue partie civile en introduisant une action civile
@@ -726,6 +743,9 @@ particulière en raison des circonstances de fait ou de droit.
 
 Les alinéas 2 et 3 de l'article 46 sont applicables par analogie.
 
+12
+
+321.1
 4
 
 La partie plaignante et civile admise à l'assistance judiciaire est libérée de
@@ -733,10 +753,6 @@ l'obligation de payer les honoraires revenant à son avocat selon le tarif, de
 faire des avances de frais et de fournir les sûretés prévues à l'article 319; elle
 est cependant tenue à remboursement si elle revient à meilleure fortune dans
 les dix ans dès l'entrée en force du jugement.
-
-12
-
-321.1
 5
 
 En revanche, l'assistance judiciaire ne la dispense pas d'acquitter les
@@ -774,24 +790,22 @@ disciplinaires
 A cette fin, la police cantonale met à sa disposition les agents nécessaires.
 
 Art. 53 1 La comparution tardive des personnes citées devant le juge ou le
-tribunal peut être punie par lui d'une amende jusqu'à 100 francs, à moins
-d'excuse plausible.
+tribunal peut être punie par lui d'une amende jusqu'à 300 francs, à moins
+d'excuse plausible.34)
 2
 
 Celui qui, à l'occasion de débats judiciaires ou dans les écrits adressés à
 l'autorité judiciaire, outrage le juge, les parties au procès ou des tiers,
 contrevient aux mesures prises par le juge ou commet des inconvenances de
 quelque autre nature, peut être puni disciplinairement par le juge d'une
-réprimande, d'une amende jusqu'à 500 francs ou des arrêts jusqu'à quarantehuit heures.
+réprimande ou d'une amende jusqu'à 1 000 francs.34)
 3
 
-Dans les cas graves, le juge peut infliger des arrêts jusqu'à huit jours; sa
-décision peut être portée devant le Tribunal cantonal par déclaration
-immédiate de recours; celui-ci a effet suspensif si le Tribunal cantonal
-l'ordonne.
+…35)
+
 4
 
-Dans les deux cas, les peines d'arrêts et d'amende peuvent être cumulées.
+…35)
 
 13
 
@@ -1017,7 +1031,7 @@ d'excuse.
 3
 
 Quiconque refuse sans droit de faire fonction d'interprète est puni par le juge
-d'une amende de 100 francs au plus.
+d'une amende de 300 francs au plus.34)
 Procès-verbal et
 force probante
 
@@ -1069,10 +1083,11 @@ TITRE XI : La prise à partie
 
 Prise à partie
 
-Art. 70 1 Quiconque veut prendre à partie le juge ou le greffier d'une
-juridiction pénale de première instance, en raison d'infractions non
-punissables aux devoirs de leur charge ou de procédés inconvenants, est
-tenu d'adresser sa plainte par écrit à la Chambre d'accusation.
+Art. 70 1 Une prise à partie peut être déposée par écrit à la Chambre
+d'accusation contre toute violation manifeste du droit, y compris la
+transgression ou l'abus du pouvoir d'appréciation, le déni de justice et le
+retard injustifié, de même qu'en raison de procédés inconvenants, commis par
+le juge ou le greffier d'une juridiction pénale de première instance.34)
 2
 
 La Chambre d'accusation statue sans débat contradictoire, après s'être fait
@@ -1080,6 +1095,11 @@ présenter un rapport par l'autorité ou le fonctionnaire attaqué et avoir proc
 aux constatations nécessaires; elle peut annuler les actes illégaux du
 fonctionnaire ou de l'autorité pris à partie; l'arrêt de la Chambre doit être
 motivé.31)
+
+18
+
+321.1
+
 3
 
 Lorsque le plaignant obtient gain de cause, les frais sont mis à la charge du
@@ -1087,13 +1107,11 @@ fonctionnaire pris à partie s'il s'est rendu coupable de dol ou de négligence
 grave, sinon à la charge de l'Etat; lorsque le plaignant succombe, les frais
 sont à sa charge, à moins que des circonstances particulières ne justifient de
 les faire supporter par l'Etat.
-18
-
-321.1
 4
 
 Sont en outre applicables les dispositions de la loi sur le statut des
 magistrats, fonctionnaires et employés de la République et Canton du Jura16).
+
 Délai
 
 Art. 70a10) Si la prise à partie est dirigée contre un acte déterminé, elle doit
@@ -1104,9 +1122,7 @@ tant que son auteur justifie d'un intérêt digne de protection.
 Motifs de la prise
 à partie
 
-Art. 70b10) Une prise à partie peut être déposée contre toute violation
-manifeste du droit, y compris la transgression ou l'abus du pouvoir
-d'appréciation, le déni de justice et le retard injustifié.
+Art. 70b35)
 DEUXIEME PARTIE : Dispositions spéciales
 TITRE PREMIER : L'exercice de l'action publique et l'instruction
 CHAPITRE PREMIER : La police judiciaire
@@ -1132,6 +1148,11 @@ titre.
 
 Lorsqu'une instruction est ouverte, la police judiciaire est subordonnée au
 juge d'instruction.
+
+19
+
+321.1
+
 Composition
 
 Art. 73 La police judiciaire comprend :
@@ -1139,10 +1160,6 @@ Art. 73 La police judiciaire comprend :
 2. les agents de police judiciaire;
 3. les fonctionnaires et agents auxquels sont attribuées par la loi certaines
 fonctions de police judiciaire.
-
-19
-
-321.1
 
 Officiers de
 police judiciaire
@@ -1152,7 +1169,8 @@ Art. 74 1 Ont qualité d'officiers de police judiciaire :
 1. les officiers de la police cantonale;
 2.23) les inspecteurs principaux et les inspecteurs principaux adjoints de la
 police judiciaire;
-3.28) les sous-officiers supérieurs de la gendarmerie assumant la fonction de
+28)
+3. les sous-officiers supérieurs de la gendarmerie assumant la fonction de
 chef de la chancellerie ou de responsable de l'un des groupes de région
 ou de circulation.
 2
@@ -1172,7 +1190,9 @@ judiciaire
 Art. 75 Sont agents de police judiciaire :
 1.
 les gendarmes et les sous-officiers de la gendarmerie;
-2.23) les inspecteurs de la police judiciaire;
+23)
+2.
+les inspecteurs de la police judiciaire;
 3.
 les agents et les gradés de la police municipale, dans les limites de
 leurs attributions fixées par la législation communale et la loi sur la
@@ -1192,6 +1212,10 @@ Art. 76 1 Les agents de police judiciaire ont pour mission :
 a) de constater les crimes, délits et contraventions et d'en dresser procèsverbal;
 b) de seconder, dans l'exercice de leurs fonctions, les officiers de police
 judiciaire;
+
+20
+
+321.1
 c) de recevoir par procès-verbal les déclarations qui leur sont faites par toute
 personne susceptible de leur fournir des indices, preuves et
 renseignements sur les auteurs et complices de ces infractions.
@@ -1200,11 +1224,6 @@ renseignements sur les auteurs et complices de ces infractions.
 Les agents de police judiciaire n'ont pas qualité pour décider des mesures
 de garde à vue, ni des perquisitions, sauf en cas de flagrant délit aux
 conditions énoncées à l'article 87.
-
-20
-
-321.1
-
 Autorité et
 pouvoir
 disciplinaire
@@ -1249,6 +1268,11 @@ infraction, elle procède aux premières recherches; elle prend toutes les
 mesures qui lui paraissent indiquées pour établir l'état de fait et découvrir
 l'auteur; elle relève les traces et prend toutes les mesures utiles pour la
 conservation du corps du délit.
+
+21
+
+321.1
+
 2
 
 Elle dispose à cet effet des moyens d'investigation nécessaires; elle a en
@@ -1261,9 +1285,6 @@ qui en sont le produit ou qui ont servi à la commettre; elle en dresse un
 inventaire détaillé et en remet copie à la personne qui détenait les objets
 saisis, à sa demande.
 
-21
-
-321.1
 4
 
 Elle établit une dénonciation ou un rapport sur les constatations faites au
@@ -1309,6 +1330,10 @@ des victimes d'infractions contre l'intégrité physique, sexuelle ou psychique
 Les personnes convoquées sont tenues de comparaître et de déposer; si
 elles ne satisfont pas à cette obligation, l'officier de police peut décerner à leur
 encontre un mandat d'amener.
+
+22
+
+321.1
 3
 
 Dans les interrogatoires de police, il y a lieu d'observer les prescriptions
@@ -1318,11 +1343,6 @@ cas où elles auraient le droit de refuser de témoigner; pour le surplus, la
 personne suspectée peut déclarer qu'elle n'est prête à faire des déclarations
 que devant un magistrat; elle doit, avant tout interrogatoire, être informée de
 ces possibilités.
-
-22
-
-321.1
-
 Procès-verbal
 
 4
@@ -1369,6 +1389,11 @@ représentant légal consent à sa place.
 
 Demeurent réservées les dispositions de l'article 83c applicables à l'audition
 des enfants victimes d'infractions.31)
+
+23
+
+321.1
+
 Audition des
 enfants victimes
 d'infractions
@@ -1379,6 +1404,7 @@ de 18 ans au moment de l'ouverture de la procédure pénale.
 
 L'enfant ne doit en principe pas être soumis à plus de deux auditions sur
 l'ensemble de la procédure pénale.
+
 3
 
 La première audition doit intervenir dès que possible. Elle est conduite par
@@ -1388,9 +1414,6 @@ un endroit approprié et fait l'objet d'un enregistrement vidéo.
 
 Les parties exercent leurs droits par l'intermédiaire de la personne chargée
 de l'interrogatoire.
-23
-
-321.1
 5
 
 L'enquêteur et le spécialiste consignent leurs observations particulières dans
@@ -1430,16 +1453,17 @@ d'engager la procédure ordinaire.
 Les amendes infligées selon la procédure pénale ordinaire, de même que
 les amendes d'ordre infligées par la police cantonale, sont acquises
 exclusivement à l'Etat.
+
+24
+
+321.1
+
 SECTION 2 : Le flagrant délit et l'appréhension
 Définition
 
 Art. 86 Est réputée flagrant délit toute infraction qui se commet actuellement
 ou qui vient de se commettre et dont l'auteur présumé se trouve encore sur
 les lieux ou a pris la fuite immédiatement après avoir commis un pareil acte.
-
-24
-
-321.1
 
 Droit
 d'appréhender
@@ -1495,6 +1519,11 @@ son domicile, ou
 suffisante quant à l'exécution du jugement auquel il faut s'attendre, ou
 3. si l'arrestation est nécessaire en vue de l'empêcher de continuer à troubler
 la paix et l'ordre publics.
+
+25
+
+321.1
+
 3
 
 L'appréhension a lieu sans rigueur inutile; on ne liera le prévenu que s'il
@@ -1503,10 +1532,6 @@ l'égard d'une personne présente des menaces dont on puisse craindre
 l'exécution immédiate, enfin s'il paraît dangereux de quelque autre manière ou
 s'il est connu pour tel; lorsque plusieurs personnes appréhendées ou arrêtées
 font partie du même transport, l'emploi de liens est également licite.
-
-25
-
-321.1
 
 Fin de
 l'appréhension
@@ -1550,6 +1575,11 @@ au juge d'instruction en l'invitant à ouvrir une instruction.
 Lorsque le juge d'instruction est présent sur les lieux, le ministère public
 ainsi que la police judiciaire sont de plein droit dessaisis à son profit; l'article
 87, alinéa 4, est applicable par analogie.
+
+26
+
+321.1
+
 SECTION 3 : La garde à vue et la perquisition
 Garde à vue
 a) Conditions
@@ -1562,10 +1592,6 @@ notamment si les circonstances font craindre qu'elle n'abuse de sa liberté
 pour prendre la fuite, ou pour compromettre le résultat de l'enquête, ou pour
 poursuivre son activité délictueuse; le maintien en garde à vue ne peut durer
 plus de 24 heures.
-
-26
-
-321.1
 
 b) Formalités
 
@@ -1607,6 +1633,10 @@ ou autres endroits clos, l'employé de police n'y peut pénétrer que sur ordre
 écrit du procureur général ou, à défaut, d'un officier de police judiciaire, à
 moins qu'il n'ait l'autorisation de la personne qui dispose légitimement des
 locaux.
+
+27
+
+321.1
 2
 
 L'officier de police judiciaire n'ordonne la perquisition que dans les cas
@@ -1625,10 +1655,6 @@ général examine si les faits qui lui sont signalés sont punissables et si les
 conditions légales de l'action publique sont réunies; il peut requérir une
 enquête préliminaire de la police judiciaire ou ordonner l'ouverture d'une
 instruction.
-
-27
-
-321.1
 
 b) Classement
 
@@ -1665,6 +1691,11 @@ allouée ou non au prévenu; l'article 237, alinéa 3, est applicable par analog
 La personne dénoncée, le plaignant et le dénonciateur ont la faculté de
 recourir à la Chambre d'accusation, conformément aux articles 221 à 223,
 contre la décision relative aux frais et à l'indemnité.
+
+28
+
+321.1
+
 Sûretés
 
 Art. 99 1 Le procureur général peut exiger du plaignant des sûretés
@@ -1684,11 +1715,6 @@ l'article 50, alinéa 1.
 Le plaignant peut recourir à la Chambre d'accusation contre la décision
 l'astreignant à fournir sûretés ou quant au montant exigé; l'article 223
 s'applique alors par analogie.
-
-28
-
-321.1
-
 Réquisitoire
 introductif
 a) Instruction
@@ -1708,7 +1734,7 @@ dossier de la poursuite avec ses réquisitions éventuelles.
 
 Le procureur général peut rendre une ordonnance de condamnation
 conformément aux articles 256 et suivants; sa compétence est limitée aux
-peines d'amendes et aux peines privatives de liberté d'un mois au plus.10)
+peines d'amendes, aux peines pécuniaires n'excédant pas nonante joursamende et aux peines privatives de liberté de trois mois au plus.10)34)
 4
 
 Sous réserve des dispositions relatives aux articles 87, alinéa 4, et 90, le
@@ -1722,6 +1748,10 @@ l'instruction
 Art. 101 1 L'instruction a pour objet de rassembler les preuves propres à faire
 décider du renvoi de l'inculpé devant l'autorité de répression; elle sert en outre
 à recueillir les moyens de preuve et à préparer les débats de la cause.
+
+29
+
+321.1
 2
 
 Dans ces limites, le juge d'instruction recherche non seulement les faits à
@@ -1747,10 +1777,6 @@ Art. 103 1 L'instruction peut avoir lieu aussi contre inconnu.
 
 Dans ce cas, le juge prend toutes mesures propres à constater l'acte
 punissable et à découvrir le coupable.
-
-29
-
-321.1
 3
 
 Lorsque ces mesures ne permettent pas d'inculper une personne
@@ -1790,6 +1816,10 @@ experts également qualifiés; il le fait notamment dans les cas de crime contre
 la vie ou l'intégrité corporelle, d'accidents graves de la circulation, de
 catastrophes, de crimes ou délits créant un danger collectif.
 
+30
+
+321.1
+
 Procès-verbal
 
 Art. 107 1 Le greffier dresse de tous les actes d'instruction un procès-verbal
@@ -1813,10 +1843,6 @@ public
 
 Art. 108 1 Sauf les cas où la loi en dispose autrement et sans préjudice des
 droits de la défense, la procédure d'instruction est secrète.
-
-30
-
-321.1
 2
 
 Toute personne qui concourt à cette procédure (magistrat, greffier,
@@ -1852,6 +1878,9 @@ paraissant utile à la manifestation de la vérité.
 
 Il peut, à cette fin, se faire communiquer en tout temps la procédure.
 
+31
+
+321.1
 3
 
 Si le juge d'instruction refuse de procéder aux actes requis, il doit rendre,
@@ -1874,11 +1903,6 @@ aux actes de l'instruction.
 
 Le procureur général, l'avocat de la partie plaignante et celui de la partie
 civile ont les mêmes droits.
-
-31
-
-321.1
-
 4
 
 Il sera donné aux parties elles-mêmes, sur requête, l'occasion d'assister aux
@@ -1918,6 +1942,10 @@ Le défenseur, l'avocat de la partie plaignante et celui de la partie civile son
 admis à prendre connaissance de la procédure et à en lever copie dès que le
 juge a procédé à l'inculpation; l'article 111 demeure réservé.
 
+32
+
+321.1
+
 3
 
 Les parties elles-mêmes ont le droit de consulter le dossier de l'enquête,
@@ -1939,10 +1967,6 @@ demande, reproduit ou joint au procès-verbal.
 
 Le juge d'instruction doit communiquer le terme des actes d'instruction aux
 parties et à leurs avocats; cette communication peut se faire par téléphone.
-
-32
-
-321.1
 4
 
 Clôture de
@@ -1951,7 +1975,7 @@ l'instruction
 L'indisponibilité d'un mandataire ne constitue pas un motif de renvoi.
 
 Art. 114 1 Lorsque le juge estime l'instruction suffisamment complète, il en
-informe les parties dont la résidence est connue.32)
+informe les parties dont la résidence est connue.32)34)
 2
 
 Dans un délai fixé par le juge et commençant à courir dès cette
@@ -1975,6 +1999,12 @@ L'avocat coupable d'un abus de ce genre est passible des peines
 disciplinaires applicables aux membres du barreau.
 3
 
+Les poursuites pénales demeurent réservées.
+
+33
+
+321.1
+
 Extension des
 poursuites
 pénales
@@ -1982,28 +2012,23 @@ a) à de
 nouveaux
 prévenus
 
-Les poursuites pénales demeurent réservées.
-
 Art. 116 1 Le juge implique dans l'enquête toute personne contre laquelle il
 existe des indices graves permettant d'admettre qu'elle a participé à
 l'infraction ou qu'elle a favorisé celle-ci, quand bien même cette personne
 n'aurait pas figuré comme telle dans la dénonciation.
 2
 
-Si un enfant ou un adolescent a participé à l'acte punissable, le juge
-d'instruction en informe immédiatement le président du Tribunal des mineurs;
-il a la faculté d'interroger l'enfant ou l'adolescent, pour autant que pareille
-mesure soit nécessaire à la manifestation de la vérité.
+Si un mineur au sens de la loi fédérale du 20 juin 2003 régissant la condition
+pénale des mineurs (droit pénal des mineurs, DPMin)39) a participé à l'acte
+punissable, le juge d'instruction en informe immédiatement le président du
+Tribunal des mineurs; il a la faculté d'interroger le mineur, pour autant que
+pareille mesure soit nécessaire à la manifestation de la vérité.34)
 b) à de nouvelles
 infractions
 
 Art. 117 Le juge étend en outre d'office l'instruction à toutes les infractions du
 prévenu qui seront parvenues à sa connaissance, si les conditions légales de
 l'action publique sont remplies.
-
-33
-
-321.1
 
 Disjonction
 
@@ -2040,9 +2065,13 @@ pendante
 Art. 120 Le juge d'instruction est autorisé à suspendre l'action publique,
 lorsque le sort en est lié au jugement d'une autre affaire pendante ou est
 notablement influencé par ce jugement.
+
+34
+
+321.1
+
 SECTION 2 : Inculpation, interrogatoire, arrestation et mise en liberté du
 prévenu
-
 Inculpation
 
 Art. 121 1 Dès que l'enquête révèle des charges suffisantes, le juge
@@ -2062,18 +2091,15 @@ Art. 122 Le juge informe le prévenu, la partie plaignante et la partie civile n
 domiciliés en Suisse qu'ils doivent élire domicile dans le Canton,
 conformément à l'article 59.
 
-34
-
-321.1
-
 Premier
 interrogatoire
-
-Moyens prohibés
 
 Art. 123 1 Lorsque le juge d'instruction entend un prévenu pour la première
 fois, il lui donne connaissance de la poursuite pénale et de l'infraction mise à
 sa charge; il lui remet une formule résumant l'essentiel de ses droits.
+
+Moyens prohibés
+
 2
 
 Il l'invite ensuite à s'expliquer sur les faits imputés.
@@ -2100,6 +2126,10 @@ d'instruction ordonne pour établir son identité ou, d'une manière générale,
 pour sauvegarder les intérêts de la justice pénale (prise de photographies,
 d'empreintes digitales, etc.); l'exécution de ces mesures peut être obtenue par
 contrainte, mais sans rigueur inutile.
+
+35
+
+321.1
 2
 
 Objet de
@@ -2127,15 +2157,12 @@ Art. 128 1 S'il y a plusieurs prévenus, ils sont en règle générale interrog�
 séparément; cependant, le juge d'instruction peut les confronter entre eux, ou
 avec le lésé, ou encore avec un témoin, toutes les fois qu'il l'estime
 nécessaire.
-
-35
-
-321.1
 2
 
 Lorsqu'il s'agit d'infractions contre l'intégrité sexuelle, une confrontation ne
 peut être ordonnée contre la volonté de la victime que si le droit du prévenu
 d'être entendu l'exige de manière impérieuse.10)
+
 Cas d'arrestation
 
 Art. 129 1 Pendant l'instruction, le prévenu demeure ordinairement en liberté.
@@ -2153,10 +2180,15 @@ déterminé en Suisse.
 4
 
 L'arrestation pour risque de collusion est exclue dans les cas de délits de
-presse au sens de l'article 27 du Code pénal suisse ou de contraventions; en
+presse au sens de l'article 28 du Code pénal suisse4) ou de contraventions; en
 matière de contraventions, l'arrestation n'a pas lieu non plus, même s'il y a
 danger de fuite, lorsque le prévenu fournit des sûretés suffisantes pour le
-jugement à venir.
+jugement à venir.34)
+
+36
+
+321.1
+
 Remplacement
 de la détention
 par une autre
@@ -2186,10 +2218,6 @@ propre à la faire reconnaître;
 3. la désignation de la prison où le prévenu doit être écroué;
 4. la date et la signature du juge.
 
-36
-
-321.1
-
 Exécution
 
 Art. 133 1 On n'usera d'aucune rigueur inutile lors de l'arrestation; les liens ne
@@ -2216,6 +2244,11 @@ autrement.
 
 Est applicable, relativement au devoir de prêter main-forte, l'article 87,
 alinéa 1.
+
+37
+
+321.1
+
 Avis à la famille
 du prévenu
 
@@ -2249,11 +2282,6 @@ incontinent aux fins d'établir son identité.
 
 On ne procède toutefois de cette manière que s'il n'est pas plus simple et
 plus opportun de conduire le prévenu directement devant le juge saisi.
-
-37
-
-321.1
-
 Premier
 interrogatoire du
 prévenu
@@ -2276,14 +2304,18 @@ S'il maintient l'arrestation, il consigne son ordonnance au dossier en la
 motivant, puis la communique au prévenu.
 3
 
-Si les conditions de l'arrestation ne sont pas remplies, le détenu est relaxé.
-
 Procès-verbal de
 recherches
+
+Si les conditions de l'arrestation ne sont pas remplies, le détenu est relaxé.
 
 Art. 139 Lorsque le mandat d'arrêt ne peut être exécuté, l'employé de police
 dresse un procès-verbal de recherches, qu'il envoie ensuite au juge avec le
 mandat d'arrêt.
+
+38
+
+321.1
 
 Mandat d'arrêt
 public
@@ -2315,36 +2347,34 @@ préventive
 
 Art. 141 1 Sans son consentement, aucun prévenu ne peut être incarcéré
 dans le même local qu'un condamné.
-
-38
-
-321.1
-
 2
 
 Toute rigueur inutile est interdite, le prévenu ne devant être privé de sa
 liberté que dans la mesure où l'exige l'instruction.
-Transfert dans
-un établissement
+Exécution de
+manière
+anticipée34)
 
-Art. 142 1 Le juge d'instruction peut ordonner qu'un prévenu qui a fait des
-aveux soit transféré dans un établissement pénitentiaire, si l'intéressé le
-demande et si l'enquête a suffisamment progressé pour qu'il ne soit plus
-nécessaire de l'entendre; avant que ce transfert soit ordonné, l'occasion doit
-être offerte au prévenu de prendre contact avec son défenseur; le juge
-d'instruction a le droit de proposer au Service de l'inspection et de l'exécution
-des peines19) l'établissement d'exécution des peines qui lui paraît convenir le
-mieux.
+Art. 142 1 Si la procédure se trouve à un stade qui le permet, le juge
+d'instruction peut ordonner que le prévenu qui en fait la demande commence
+à exécuter sa peine ou à subir une mesure de manière anticipée; avant que
+ce transfert soit ordonné, l'occasion doit être offerte au prévenu de prendre
+contact avec son défenseur; le juge d'instruction a le droit de proposer au
+Service de l'inspection et de l'exécution des peines19) l'établissement qui lui
+paraît convenir le mieux.34)
 2
 
-Lorsque les conditions de cette mesure sont données sans aucun doute
-possible, le prévenu peut, à sa demande et si le procureur général y consent,
-être transféré dans un des établissements prévus aux articles 42 à 44 et
-100bis du Code pénal suisse.
+L'exécution anticipée d'une mesure requiert l'approbation du Ministère
+public.34)
 3
 
 Dans ce cas, la peine ou la mesure commence à courir dès l'entrée dans
 l'établissement.
+
+39
+
+321.1
+
 4
 
 Si la procédure n'est pas terminée par un jugement de première instance
@@ -2375,15 +2405,10 @@ souffre pas et qu'en outre le prévenu y consente ou que ses proches le
 demandent.
 5
 
-Demeurent réservés les articles 110 et 111.
-
-39
-
-321.1
-
 Surveillance des
-2)
-prisons
+prisons2)
+
+Demeurent réservés les articles 110 et 111.
 
 Art. 144 1 Le juge d'instruction est tenu de visiter les prisons2) au moins une
 fois par mois et de veiller à ce que les prescriptions légales y soient
@@ -2391,10 +2416,10 @@ observées; il consigne chacune de ses visites au registre d'écrou.
 2
 
 Le juge d'instruction tient un état de tous les prévenus en détention
-préventive et de ceux qui ont commencé provisoirement l'exécution de leur
-peine; un relevé de cet état, avec les remarques qu'y pourrait faire le juge, est
-remis chaque mois au procureur général qui le transmet avec ses
-observations éventuelles à la Chambre d'accusation.
+préventive et de ceux qui ont commencé à exécuter leur peine ou une mesure
+de manière anticipée; un relevé de cet état, avec les remarques qu'y pourrait
+faire le juge, est remis chaque mois au procureur général qui le transmet avec
+ses observations éventuelles à la Chambre d'accusation.34)
 Régime interne
 
 Art. 145 Le régime des prisons2) est réglé par une ordonnance du
@@ -2408,6 +2433,10 @@ Art. 146 1 Dès que la cause de l'arrestation ou de son maintien vient à
 cesser, le prévenu est mis en liberté provisoire par décision motivée du juge
 d'instruction; dans les cas dont connaît la Cour criminelle, l'approbation du
 procureur général est toutefois nécessaire.
+
+40
+
+321.1
 2
 
 Si la personne à libérer a besoin d'assistance, le juge d'instruction se met en
@@ -2439,11 +2468,6 @@ Art. 148 1 Tant que subsiste le motif d'arrestation, la mise en liberté
 provisoire peut être subordonnée à l'obligation de fournir des sûretés
 suffisantes, garantissant que le prévenu se soumettra à tous les actes de la
 procédure et à l'exécution du jugement aussitôt qu'il en sera requis.
-
-40
-
-321.1
-
 2
 
 La mise en liberté provisoire peut être subordonnée à d'autres conditions
@@ -2473,6 +2497,10 @@ montant et la nature des sûretés après audition du prévenu.
 
 Le prévenu peut recourir contre l'ordonnance du juge d'instruction, dans les
 10 jours, auprès de la Chambre d'accusation.
+41
+
+321.1
+
 Exécution des
 sûretés
 
@@ -2480,9 +2508,9 @@ Art. 150 1 Les sûretés sont acquises à l'Etat lorsque le prévenu, par sa fau
 ne se soumet pas aux actes d'instruction ou à l'exécution du jugement.
 2
 
-Elles servent en premier lieu à payer les amendes, les émoluments et les
-frais de l'Etat; le solde revient à ce dernier, mais est restitué au prévenu s'il se
-présente avant la prescription de la peine.
+Elles servent en premier lieu à payer les peines pécuniaires, les amendes,
+les émoluments et les frais de l'Etat; le solde revient à ce dernier, mais est
+restitué au prévenu s'il se présente avant la prescription de la peine.34)
 3
 
 La décision relative à l'exécution des sûretés appartient à l'autorité judiciaire
@@ -2497,11 +2525,6 @@ Art. 151 1 Les sûretés non acquises à l'Etat cessent d'être engagées lorsqu
 le prévenu est réincarcéré, qu'il commence de subir sa peine, qu'il est acquitté
 selon jugement passé en force d'exécution ou qu'il bénéficie d'un non-lieu,
 sans être condamné à des frais.
-
-41
-
-321.1
-
 2
 
 Les tiers qui ont fourni sûretés pour le prévenu en sont libérés si, dans un
@@ -2530,6 +2553,11 @@ civile au moins une fois, sauf si elles y renoncent.
 La victime d'une infraction contre l'intégrité sexuelle peut exiger d'être
 entendue par une personne du même sexe. Elle peut se faire accompagner
 d'une personne de confiance.10)
+
+42
+
+321.1
+
 2
 
 La partie civile est tenue d'indiquer au juge d'instruction sur quoi elle fonde
@@ -2560,11 +2588,6 @@ auditions répétées.
 Le consentement préalable de la victime d'infractions est nécessaire; il doit
 être donné par écrit. Si la victime est incapable de discernement, son
 représentant légal consent à sa place.
-
-42
-
-321.1
-
 3
 
 Une seconde audition d'un enfant victime d'infractions est organisée si, lors
@@ -2593,6 +2616,10 @@ comparaître
 Art. 155 Toute personne qui n'est point partie au procès pénal est tenue
 d'obtempérer à une citation du juge l'appelant à comparaître comme témoin,
 n'eût-elle même pas l'obligation de déposer.
+
+43
+
+321.1
 
 Audition
 
@@ -2623,11 +2650,6 @@ répétées les témoins âgés de moins de quinze ans.
 
 Sauf cas de nécessité, les enfants de moins de quinze ans sont tenus à
 l'écart des opérations de perquisition.
-
-43
-
-321.1
-
 Obligation de
 témoigner
 
@@ -2640,31 +2662,43 @@ témoignage ou d'un refus non justifié de témoigner.
 Dispense
 
 Art. 160 1 Peuvent refuser de témoigner :
-1. le conjoint, le fiancé, les parents et alliés du prévenu, en ligne directe ou
-au deuxième degré de la ligne collatérale (frères et sœurs, ainsi que leurs
-conjoints), la dissolution du mariage ne faisant point cesser la dispense
-pour cause d'alliance; en outre les maris de sœurs et les femmes de
-frères; le conjoint du père ou de la mère, les enfants du conjoint, ainsi que
-les frères et sœurs consanguins et utérins;
-2. les personnes qui affirment d'une manière digne de foi qu'une réponse aux
-questions posées porterait atteinte à leur honneur ou engagerait leur
-responsabilité pénale ou civile, de même que celle de leurs parents et
-alliés selon le chiffre 1 ci-dessus;
-3. les ecclésiastiques, pour les faits à eux confiés en raison de leur état;
-4. les fonctionnaires et les employés de la Confédération et des cantons pour
-les faits dont ils ont acquis connaissance dans l'exercice de leur charge, à
-moins que l'autorité compétente ne les délie du secret; les fonctionnaires
-et les employés des communes pour les faits dont ils ont acquis
-connaissance dans l'exercice de leur charge et que l'autorité compétente
-leur interdit de révéler, cette interdiction ne pouvant toutefois avoir lieu que
-si les intérêts ou les tâches de la commune l'exigent absolument;
-5. les médecins, pharmaciens, sages-femmes, avocats, notaires ainsi que
+1.37) le conjoint, le partenaire enregistré, le fiancé, les parents et alliés du
+prévenu, en ligne directe ou au deuxième degré de la ligne collatérale
+(frères et sœurs, ainsi que leurs conjoints ou partenaires enregistrés), la
+dissolution du mariage ou du partenariat enregistré ne faisant point
+cesser la dispense pour cause d'alliance; en outre les conjoints ou les
+partenaires enregistrés de sœurs et de frères; le conjoint ou le
+partenaire enregistré du père ou de la mère, les enfants du conjoint ou
+du partenaire enregistré, ainsi que les frères et sœurs consanguins et
+utérins;
+2.
+les personnes qui affirment d'une manière digne de foi qu'une réponse
+aux questions posées porterait atteinte à leur honneur ou engagerait
+leur responsabilité pénale ou civile, de même que celle de leurs parents
+et alliés selon le chiffre 1 ci-dessus;
+3.
+les ecclésiastiques, pour les faits à eux confiés en raison de leur état;
+
+44
+
+321.1
+4.
+
+les fonctionnaires et les employés de la Confédération et des cantons
+pour les faits dont ils ont acquis connaissance dans l'exercice de leur
+charge, à moins que l'autorité compétente ne les délie du secret; les
+fonctionnaires et les employés des communes pour les faits dont ils ont
+acquis connaissance dans l'exercice de leur charge et que l'autorité
+compétente leur interdit de révéler, cette interdiction ne pouvant
+toutefois avoir lieu que si les intérêts ou les tâches de la commune
+l'exigent absolument;
+5.
+les médecins, pharmaciens, sages-femmes, avocats, notaires ainsi que
 leurs aides, pour les faits à eux confiés en raison de leur profession, à
 moins qu'ils n'aient été déliés du secret; demeurent réservées les
 dispositions de la loi concernant l'exercice des professions médicales;
-6. les rédacteurs d'imprimés périodiques, qui ne sont pas tenus de nommer
-les auteurs de correspondances incriminées si ces derniers ne les délient
-point du secret.
+6.34) les professionnels du domaine des médias conformément à l'article 28a
+du Code pénal suisse4).
 2
 
 Dans les cas prévus sous chiffres 1 et 2, le témoin peut renoncer à la
@@ -2675,23 +2709,20 @@ procès-verbal.2)
 
 Le juge a d'office le devoir, avant chaque audition, de rendre les témoins
 attentifs au droit qu'ils pourraient avoir de ne pas témoigner.
-
-44
-
-321.1
-
 Refus injustifié
 de répondre
 
-Art. 161 1 Le témoin âgé de quinze ans révolus qui refuse sans droit de
-déposer pourra, après une réprimande demeurée vaine, être mis aux arrêts,
-jusqu'à ce qu'il consente à répondre, mais pour trois fois 24 heures au plus.
+Art. 16134) 1 Le témoin âgé de quinze ans révolus qui refuse sans droit de
+déposer pourra, après une réprimande demeurée vaine, être condamné à une
+amende de 1 000 francs au plus.
 2
 
-Si, à l'expiration de ce temps, le témoin persiste dans son refus, le juge qui
-l'interroge le condamne pénalement à des arrêts de cinq à vingt jours ou à
-une amende de 30 à 300 francs, ainsi qu'aux frais de l'Etat; les deux peines
-peuvent être cumulées; la condamnation est susceptible de recours.
+S'il persiste dans son refus, il est dénoncé au Ministère public après avoir
+été menacé de la peine prévue à l'article 292 du Code pénal suisse4).
+3
+
+Le témoin est en outre tenu de payer les frais de procédure engendrés par
+son refus de témoigner.
 Audition
 séparée,
 confrontation
@@ -2707,6 +2738,11 @@ résoudre des contradictions.
 Avant d'être mis en présence d'une personne ou d'une chose qui doit être
 identifiée, le témoin est requis d'en faire une description aussi exacte que
 possible.
+
+45
+
+321.1
+
 Audition des
 victimes
 d'infractions
@@ -2741,11 +2777,6 @@ l'audition
 Art. 163 1 Au début de chaque audition, le juge constate les nom, profession,
 âge et domicile du témoin et s'assure particulièrement si les circonstances
 des articles 157, 158 et 160 existent ou non.
-
-45
-
-321.1
-
 2
 
 Il interroge en outre le témoin sur ses rapports avec les parties, de même
@@ -2779,7 +2810,9 @@ renseignements peut se faire accompagner d'une personne de confiance.2)
 A l'audition des personnes appelées à fournir des renseignements
 s'appliquent les règles établies pour l'interrogatoire du prévenu, en particulier
 l'article 124.
+46
 
+321.1
 4
 
 Documents
@@ -2809,10 +2842,6 @@ audition
 Art. 168 Le juge peut convoquer à l'inspection les parties et les témoins, s'il
 en voit l'utilité, et au besoin les entendre sur place.
 
-46
-
-321.1
-
 Inspection dans
 des endroits clos
 
@@ -2841,6 +2870,11 @@ propositions.
 
 Le juge fixe le nombre des experts suivant l'importance et la difficulté des
 questions à résoudre.
+
+47
+
+321.1
+
 3
 
 Si la partie civile requiert une expertise n'intéressant que la question civile, le
@@ -2865,15 +2899,11 @@ d'accepter le mandat d'expert.
 
 L'expert accomplit consciencieusement sa tâche et répond pour le mieux
 aux questions qui lui sont posées.
+
 3
 
 Le juge peut dispenser de sa tâche l'expert qui invoque de justes motifs de
 refus ou d'excuse; il prononce souverainement sur la suffisance des motifs.
-
-47
-
-321.1
-
 4
 
 Quiconque refuse sans motif légitime de remplir le mandat d'expert que lui
@@ -2905,14 +2935,17 @@ Art. 175 Lorsque l'objet à examiner risque d'être détruit totalement ou
 partiellement par l'expertise, il n'en est remis qu'une partie aux experts, si faire
 se peut.
 
+48
+
+321.1
+
 Délai d'expertise
 
-Art. 176 Si le rapport doit être fait par écrit, le juge fixe aux experts, pour le
+Art. 17634) Si le rapport doit être fait par écrit, le juge fixe aux experts, pour le
 déposer, un délai qu'il peut prolonger à son gré; faute par eux de s'exécuter
-dans le délai fixé, le juge les condamne à une amende d'ordre de 25 à 500
-francs, sauf excuse valable, et leur fixe en même temps un dernier délai; s'ils
-ne l'observent pas davantage, ils sont traités comme des témoins
-récalcitrants.
+dans le délai fixé, le juge les condamne à une amende de 1 000 francs au
+plus, sauf excuse valable, et leur fixe en même temps un dernier délai; s'ils ne
+l'observent pas davantage, ils sont traités comme des témoins récalcitrants.
 
 Audition des
 experts
@@ -2933,11 +2966,6 @@ explications ou poser des questions complémentaires aux experts.
 
 Le juge peut aussi désigner en tout temps de nouveaux experts, s'il l'estime
 nécessaire.
-
-48
-
-321.1
-
 Indemnité due
 aux experts
 
@@ -2972,6 +3000,11 @@ l'autorisation du procureur général.
 Le juge fournit en outre aux proches parents du prévenu ou aux membres de
 sa famille l'occasion de donner leur avis sur le transfert, lorsque celui-ci n'est
 pas urgent.
+
+49
+
+321.1
+
 3
 
 Tout transfert dans un établissement est porté à la connaissance de la
@@ -2992,11 +3025,6 @@ d'expertise.
 Le juge ne peut désigner comme experts les médecins qui ont donné des
 soins au défunt immédiatement avant son décès, mais il peut les appeler à
 fournir des renseignements.
-
-49
-
-321.1
-
 3
 
 Le juge, après avoir procédé à l'examen du cadavre et après avoir établi
@@ -3033,6 +3061,10 @@ nature des blessures et les traces de l'acte.
 Le juge porte sa décision à la connaissance des proches du défunt, en leur
 signalant qu'ils ont la faculté d'adresser au commandant de la police
 cantonale une demande d'autopsie.
+50
+
+321.1
+
 Rapport
 d'expertise
 
@@ -3049,11 +3081,6 @@ l'abdomen;
 Le juge assiste à l'autopsie lorsqu'il y a lieu d'admettre que celle-ci fournira
 des éclaircissements sur la manière dont les faits se sont déroulés; il s'adjoint
 des membres de la police criminelle.
-
-50
-
-321.1
-
 3
 
 Dans les cas où s'applique l'article 184, alinéa 1, les experts se bornent à
@@ -3091,6 +3118,10 @@ sommation
 Art. 189 1 L'intégrité des objets pouvant servir de moyens de preuve dans
 l'enquête doit être assurée et ces objets sont au besoin gardés par-devers
 l'autorité.
+
+51
+
+321.1
 2
 
 Le détenteur présumé en effectue le dépôt sur sommation du juge; celle-ci,
@@ -3106,10 +3137,6 @@ traitée comme un témoin récalcitrant.
 2
 
 La sommation du juge la rend attentive à cette sanction.
-
-51
-
-321.1
 
 3
 
@@ -3142,12 +3169,9 @@ sûreté
 La saisie peut être levée en tout temps.
 
 Art. 192 Sont également soumis à la saisie :
-a) les objets, marchandises et fonds que le prévenu paraît avoir acquis de
-manière délictueuse, ainsi que le produit qu'il en a tiré;
-b) les objets dont la confiscation est à prévoir en vertu de l'article 58 du Code
-pénal suisse;
-c) les dons et autres avantages dont la dévolution à l'Etat doit être prononcée
-en vertu de l'article 59 du Code pénal suisse.
+a)
+b)34)
+c)
 
 Surveillance de
 la correspondance postale,
@@ -3156,11 +3180,22 @@ des télécommunications
 a) Conditions et
 compétence
 
+les objets, marchandises et fonds que le prévenu paraît avoir acquis de
+manière délictueuse, ainsi que le produit qu'il en a tiré;
+les objets et les valeurs dont la confiscation est à prévoir en vertu des
+articles 69 à 72 du Code pénal suisse4);
+…35)
+
 Art. 19331) 1 Le juge peut ordonner la surveillance de la correspondance
 postale, informatique et des télécommunications d'un inculpé ou d'un suspect,
 ou prescrire l'utilisation d'appareils techniques de surveillance (art. 179bis et ss
 CP) conformément à la loi fédérale du 6 octobre 2000 sur la surveillance de la
 correspondance par poste et télécommunication (LSCPT)26).
+
+52
+
+321.1
+
 2
 
 b) Contrôle
@@ -3173,11 +3208,6 @@ exécutoire.
 
 Dans les 24 heures, le juge soumet sa décision à l'approbation de la
 Chambre d'accusation, en joignant le dossier.
-
-52
-
-321.1
-
 c) Procédure
 
 Art. 195 1 La Chambre d'accusation statue dans les 5 jours.
@@ -3224,24 +3254,25 @@ perquisition
 Art. 202 1 Quand l'instruction l'exige, le juge ordonne une perquisition s'il est
 nécessaire de pénétrer dans une maison, un bâtiment ou un autre endroit
 clos.
+
+53
+
+321.1
+
 2
 
 L'ordonnance énonce sommairement les motifs qui l'ont dictée, les
 personnes chez qui la perquisition doit se faire et le but de celle-ci.
 3
 
+L'article 95 est réservé.
+
 Perquisition de
 nuit
-
-L'article 95 est réservé.
 
 Art. 203 Une perquisition ne peut avoir lieu de nuit, c'est-à-dire entre 20
 heures et 6 heures, que si des raisons particulières le commandent;
 l'ordonnance en fait mention.
-
-53
-
-321.1
 
 Autorités
 
@@ -3289,6 +3320,10 @@ perquisition
 Art. 208 L'ordonnance de perquisition est lue aux personnes présentes avant
 tout autre acte
 
+54
+
+321.1
+
 Mesures
 préventives
 
@@ -3306,11 +3341,6 @@ lettres et autres pièces d'écriture, elles sont mises sous scellés.
 La levée des scellés est faite par le juge d'instruction et en présence, si
 possible, de celui qui détenait les papiers au moment de leur mise sous
 scellés.
-
-54
-
-321.1
-
 Procès-verbal et
 inventaire
 
@@ -3348,6 +3378,11 @@ interrogatoires et aux confrontations de l'inculpé.2)
 Lorsqu'il agit par délégation, l'officier de police judiciaire observe les
 dispositions du présent Code relatives aux opérations dont il est chargé; il fait
 appel à l'un de ses agents si l'acte exige la présence d'un greffier.
+
+55
+
+321.1
+
 Comparution
 obligatoire
 
@@ -3360,11 +3395,6 @@ Si cette personne ne satisfait pas à ces obligations, l'officier de police
 judiciaire peut décerner à son encontre un mandat d'amener. En outre, le
 magistrat mandant peut lui infliger une des peines disciplinaires prévues aux
 articles 53 et 161.
-
-55
-
-321.1
-
 SECTION 8 : Clôture de l'instruction
 Clôture de
 l'instruction
@@ -3372,7 +3402,7 @@ l'instruction
 Art. 215 Après exécution de la procédure prévue à l'article 114, le juge
 prononce la clôture de l'instruction s'il l'estime complète et il communique le
 dossier avec un bref rapport final au procureur général; il avertit les autres
-parties de cette décision.32)
+parties de cette décision.32)34)
 CHAPITRE V : Le renvoi aux tribunaux de répression et le non-lieu
 SECTION 1 : Décisions prises par le procureur général et le juge
 d'instruction
@@ -3399,7 +3429,12 @@ d'accusation sur les classements sans suite.
 3
 
 La Chambre d'accusation peut maintenir le classement ou retourner le
-dossier au procureur général aux fins de renvoi.32)
+dossier au procureur général aux fins de renvoi.32)34)
+
+56
+
+321.1
+
 Classement
 d'une procédure
 impliquant un
@@ -3416,28 +3451,23 @@ donne son accord.
 
 Dans ce cas, le procureur avertit l'autorité tutélaire afin qu'elle ordonne, si
 nécessaire, les mesures de protection de l'enfant.
-
-56
-
-321.1
-
 Non-lieu
 
 Art. 218 1 Si le procureur général est d'avis qu'il n'y a pas d'indices suffisants
 de culpabilité, ou que les faits ne peuvent constituer une infraction, il rend une
-ordonnance de non-lieu.32)
+ordonnance de non-lieu.32)34)
 2
 
 Lorsque le procureur général envisage de rendre une ordonnance de nonlieu fondée sur l'irresponsabilité du prévenu et qu'une mesure peut être
-envisagée conformément aux articles 42 et suivants du Code pénal suisse4), il
-saisit le tribunal ordinairement compétent.32)
+envisagée conformément aux articles 59 à 61, 63, 64, 67 et 67b du Code
+pénal suisse4), il saisit le tribunal ordinairement compétent.32)34)
 3
 
 Communications
 
-…33)
+…33)35)
 
-Art. 21932) 1 Le juge d'instruction communique par écrit aux parties les
+Art. 21932)34) 1 Le juge d'instruction communique par écrit aux parties les
 ordonnances de suspension.
 2
 
@@ -3460,7 +3490,12 @@ de non-lieu
 
 Art. 220 1 La partie plaignante peut recourir à la Chambre d'accusation
 contre une ordonnance de non-lieu lorsque l'acte instruit est puni d'une peine
-privative de liberté.32)
+privative de liberté.32)34)
+
+57
+
+321.1
+
 2
 
 Le droit de recours appartient également au prévenu et aux tiers, lorsqu'ils
@@ -3482,10 +3517,6 @@ Art. 222 Le prévenu peut aussi recourir à la Chambre d'accusation contre
 toute décision relative à l'indemnité, lorsque la cause instruite est susceptible
 d'appel selon l'article 324.
 
-57
-
-321.1
-
 Procédure
 
 Art. 223 1 Dans tous les cas qui précèdent, le recours, fait par écrit et motivé
@@ -3494,7 +3525,7 @@ suivent la communication de l'ordonnance; le procureur général en avise les
 autres parties dans la mesure où cela est nécessaire, en indiquant l'auteur du
 recours; dans le cas de l'article 220, il met le prévenu à même de se
 prononcer sur le recours dans un délai de 5 jours; il transmet ensuite sans
-retard le dossier à la Chambre d'accusation.32)
+retard le dossier à la Chambre d'accusation.32)34)
 2
 
 Si l'ordonnance a été notifiée par voie publique, le délai de recours est de 30
@@ -3506,7 +3537,7 @@ Les frais de la procédure de recours sont, en cas de rejet de ce dernier, mis
 fond; l'article 302 s'applique par analogie.
 Renvoi
 
-Art. 22432) 1 Lorsque le procureur général estime devoir poursuivre la
+Art. 22432)34) 1 Lorsque le procureur général estime devoir poursuivre la
 procédure, il rend une ordonnance de renvoi en jugement et saisit le tribunal
 compétent.
 2
@@ -3517,7 +3548,11 @@ Affaires de la
 compétence de
 la Cour criminelle
 
-Art. 22533)
+Art. 22533)35)
+
+58
+
+321.1
 
 Pas de recours
 contre les
@@ -3534,24 +3569,20 @@ SECTION 2 : Procédure devant la Chambre d'accusation
 Compétence
 
 Art. 227 La Chambre d'accusation peut classer la procédure ou rendre un
-arrêt de non-lieu.32)
+arrêt de non-lieu.32)34)
 
-Non-lieu en cas
+Cas
 d'irresponsabilité
-de l'inculpé
 
-Art. 228 Lorsque l'arrêt de non-lieu est fondé sur l'irresponsabilité de
-l'inculpé, la Chambre d'accusation peut ordonner l'internement, le traitement
-ou l'hospitalisation de l'inculpé.
-
-58
-
-321.1
+Art. 22834) Si l'irresponsabilité du prévenu permet d'envisager une mesure
+conformément aux articles 59 à 61, 63, 64, 67 et 67b du Code pénal suisse4),
+la Chambre d'accusation retourne le dossier au procureur général aux fins de
+renvoi.
 
 Renvoi
 
 Art. 229 1 Si la Chambre d'accusation estime qu'il y a prévention suffisante,
-elle retourne le dossier au procureur général aux fins de renvoi.32)
+elle retourne le dossier au procureur général aux fins de renvoi.32)34)
 2
 
 Procédure
@@ -3561,12 +3592,12 @@ d'accusation
 
 Art. 230 1 Dans le cas prévu à l'article 147, alinéa 2, ou lorsqu'il y a recours
 selon l'article 149, alinéa 4, le juge d'instruction transmet le dossier à la
-Chambre d'accusation.32)
+Chambre d'accusation.32)34)
 2
 
 Huis clos
 
-…33)
+…33)35)
 
 Le président est tenu de faire statuer à bref délai.
 
@@ -3586,27 +3617,26 @@ Art. 232 La Chambre d'accusation peut ordonner un complément d'enquête,
 soit d'office, soit à la demande de l'une des parties; le cas échéant, la
 Chambre d'accusation indique au juge d'instruction la procédure à suivre.
 
+59
+
+321.1
+
 Communication
 de l'arrêt aux
 parties
 
 Art. 233 1 La Chambre d'accusation notifie son arrêt motivé et signé par le
 président et le greffier aux parties, au procureur général et, le cas échéant, au
-juge d'instruction.32)
+juge d'instruction.32)34)
 2
 
-Elle retourne le dossier à l'autorité qui le lui a remis.32)
+Elle retourne le dossier à l'autorité qui le lui a remis.32)34)
 
 3
 
 Les décisions prises en application des articles 147, alinéa 2, et 149, alinéa
 4, doivent être communiquées dans les 24 heures; dans ces affaires, les
 motifs peuvent être envoyés ultérieurement.
-
-59
-
-321.1
-
 SECTION 3 : Dispositions communes
 Décision de
 non-lieu
@@ -3650,6 +3680,10 @@ Indemnité
 Art. 237 1 L'acte de non-lieu précise également si une indemnité est due au
 prévenu pour le préjudice que lui a causé l'instruction, en particulier lorsqu'il a
 été arrêté et incarcéré.
+
+60
+
+321.1
 2
 
 L'indemnité comprend, d'une part, l'indemnisation du préjudice matériel et
@@ -3662,11 +3696,6 @@ même s'il a subi un préjudice important.
 L'indemnité est toujours versée par l'Etat; l'acte de non-lieu porte si et dans
 quelle mesure l'Etat a un recours contre la partie plaignante, le plaignant ou le
 dénonciateur; l'article 235, alinéa 2, est applicable par analogie.
-
-60
-
-321.1
-
 Reprise de
 l'instruction
 
@@ -3689,7 +3718,7 @@ raisons particulières, le jugement ne peut être différé.
 2
 
 Si l'action publique se prescrit pendant la suspension des poursuites, le juge
-d'instruction soumet l'affaire au procureur général.32)
+d'instruction soumet l'affaire au procureur général.32)34)
 Transmission au
 juge d'instruction
 
@@ -3709,19 +3738,36 @@ lieu et le temps de l'infraction, de même que la partie lésée;
 4. la juridiction devant laquelle le prévenu est traduit.
 2
 
+L'ordonnance
+d'instruction.34)
+
+de
+
+renvoi
+
+du
+
+procureur
+
+général
+
+dessaisit
+
+le
+
+juge
+
+61
+
+321.1
+
 Jonction ou
 disjonction
 d'affaires
 pénales
 
-…33)
-
-Art. 242 L'autorité de renvoi joint ou disjoint les affaires connexes, selon
-qu'elle le juge opportun.32)
-
-61
-
-321.1
+Art. 24232)34) L'autorité de renvoi joint ou disjoint les affaires connexes, selon
+qu'elle le juge opportun.
 
 Renvoi à des
 juridictions
@@ -3738,20 +3784,21 @@ atténuant la culpabilité ou la peine; s'il s'agit de crimes ou délits politiq
 d'atteintes à l'honneur commises par la voie de la presse et qui touchent à
 des intérêts publics, l'autorité de renvoi a également la faculté de renvoyer le
 cas au tribunal à compétence matérielle immédiatement supérieure si des
-raisons spéciales justifient pareille mesure.32)
+raisons spéciales justifient pareille mesure.32)34)
 2
 
 Lorsque le Tribunal correctionnel ou le juge unique estime qu'il faut
 appliquer une peine plus grave que celle relevant de sa compétence, il
 retourne le dossier à l'autorité de renvoi, qui saisit de l'affaire la juridiction du
 degré supérieur; il en fait de même lorsqu'il résulte de l'administration des
-preuves que la cause relève de cette juridiction.
+preuves que la cause relève de cette juridiction ou qu'il n'est pas compétent
+pour prononcer la mesure envisagée.34)
 3
 
 Conservation
 des dossiers
 
-La Chambre d'accusation règle les modalités de détail par voie de circulaire.
+…35)
 
 Art. 244 1 Les dossiers d'enquêtes closes par non-lieu sont conservés aux
 archives du juge d'instruction.
@@ -3771,17 +3818,18 @@ façon dont elles ont été réglées.
 
 Les registres du juge d'instruction sont visés tous les six mois par le
 procureur général.
+
+62
+
+321.1
+
 SECTION 4 : Le recours contre les ordonnances du juge d'instruction
 Droit de recours
 
 Art. 246 Les parties peuvent recourir à la Chambre d'accusation contre les
 ordonnances rendues par le juge d'instruction dans les cas prévus par les
 articles 103, alinéa 3, 109, alinéa 3, 111, 112, alinéas 1 et 3, 115, alinéa 1,
-118, 120, 121, alinéa 3.32)
-
-62
-
-321.1
+118, 120, 121, alinéa 3.32)34)
 
 Délai et
 procédure
@@ -3823,6 +3871,10 @@ confiance dont les parties désirent la présence.
 
 Le huis clos et le jugement sont prononcés publiquement.2)
 
+63
+
+321.1
+
 5
 
 Les mineurs de moins de seize ans ne sont pas admis aux débats.
@@ -3833,11 +3885,6 @@ Si l'on peut s'attendre aux débats à une affluence exceptionnelle, le public
 peut être réduit aux auditeurs en possession d'une carte d'entrée signée par
 le président du tribunal; il est tenu compte équitablement des vœux des
 parties.
-
-63
-
-321.1
-
 7
 
 Les prises de vues et enregistrements sonores sont interdits dans le
@@ -3885,6 +3932,11 @@ partie civile, des témoins et des experts, il suffit d'un résumé fidèle; si 
 sont qu'une répétition de dépositions antérieures déjà consignées, il suffit d'un
 renvoi à celles-ci; si elles modifient ou complètent les dépositions antérieures,
 on appliquera par analogie l'article 107, alinéa 3.
+
+64
+
+321.1
+
 4
 
 Le procès-verbal relate en outre la procédure suivie et les formalités
@@ -3892,15 +3944,11 @@ observées, et il renferme le dispositif du jugement avec mention de son
 prononcé public.
 5
 
-Le procès-verbal est signé par le président et le greffier.
-
-64
-
-321.1
-
 Dispositif et
 prononcé du
 jugement
+
+Le procès-verbal est signé par le président et le greffier.
 
 Art. 253 1 Tout dispositif de jugement doit énoncer les textes légaux
 appliqués et, au besoin, mentionner si l'acte a été commis intentionnellement
@@ -3948,6 +3996,9 @@ Art. 255 1 …6)
 
 Les jugements rendus sans débats ne sont pas motivés par écrit.
 
+65
+
+321.1
 3
 
 Les jugements rendus par le Tribunal correctionnel et le juge unique ne sont
@@ -3957,11 +4008,6 @@ recours.2)
 
 En cas de recours, le greffier communique immédiatement les jugements
 avec les considérants écrits.10)
-
-65
-
-321.1
-
 CHAPITRE II : La condamnation sans débats
 SECTION 1 : Ordonnance de condamnation
 Procédure de
@@ -3973,12 +4019,12 @@ de prononcer une ordonnance de condamnation conformément à l'article 100,
 alinéa 3, une ordonnance de condamnation peut encore être prononcée par le
 juge d'instruction ou le juge unique aux conditions suivantes :
 a) il s'estime suffisamment informé et
-b)2) il se propose de prononcer une peine privative de liberté de trois mois au
-plus, une amende ou un cumul de ces peines, ou une mesure selon les
-articles 54, 55, 56, 58, 59 et 61 du Code pénal suisse et 384 du présent
-Code;
+b)34) il se propose de prononcer une amende, ou une peine pécuniaire de 180
+jours-amende au plus, ou une peine privative de liberté de six mois au
+plus, ou une autre mesure selon les articles 67b à 73 du Code pénal
+suisse4) et 384 du présent Code, ou une exemption de peine;
 c)10) il dispose des éléments suffisants pour se prononcer sur une réclamation
-civile dont le montant ne dépasse pas 8'000 francs.
+civile dont le montant ne dépasse pas 8 000 francs.
 2
 
 La procédure de l'ordonnance de condamnation ne s'applique pas :
@@ -3991,7 +4037,8 @@ amende d'ordre lui soit infligée par la police;
 b) …6)
 3
 
-En cas de participation de plusieurs personnes, une ordonnance de condamnation est décernée séparément pour chacune d'elles.
+En cas de participation de plusieurs personnes, une ordonnance de
+condamnation est décernée séparément pour chacune d'elles.
 Contenu de
 l'ordonnance de
 condamnation
@@ -4003,22 +4050,51 @@ celle de la dénonciation;
 3. l'indication de la peine, des mesures et des frais prononcés, et, le cas
 échéant, du montant des droits éludés;
 4. les dispositions légales appliquées;
+
+66
+
+321.1
 5.2) la mention que le prévenu peut former opposition à la condamnation, soit
 au moment de la signification de l'ordonnance, soit dans le délai de
 30 jours; le texte de l'article 258 est inséré dans l'ordonnance;
 6. une mention portant que la même faculté appartient au procureur général
-et qu'en cas d'opposition l'affaire sera vidée devant le juge selon les autres
-formes légales;
+et qu'en cas d'opposition l'affaire sera vidée devant le juge selon les
+autres formes légales;
 7. la désignation de l'autorité dont émane l'ordonnance de condamnation, la
 date et la signature du juge.
-66
-
-321.1
-
 2
 
-L'ordonnance de condamnation peut être motivée; elle est signifiée au
-prévenu comme une citation, au plus tard dans les 30 jours.
+L'ordonnance de condamnation doit être motivée si le droit fédéral l'exige;
+elle est signifiée au prévenu comme une citation, au plus tard dans les 30
+jours.34)
+Travail d'intérêt
+général
+
+Art. 257a36) 1 Le juge peut, avec le consentement du prévenu, ordonner dans
+l'ordonnance de condamnation un travail d'intérêt général en lieu et place
+d'une amende ou d'une peine pécuniaire sans sursis.
+2
+
+Si le juge ne dispose pas encore du consentement du prévenu, il l'informe,
+dans l'ordonnance de condamnation, de la possibilité d'une telle sanction et
+de son étendue dans le cas d'espèce, ainsi que de la nécessité d'un
+consentement préalable.
+3
+
+Le prévenu peut donner son consentement par écrit, daté et signé, adressé
+à l'autorité qui a délivré l'ordonnance ou à un bureau de poste suisse à
+l'adresse du juge, dans un délai de 30 jours à compter de la notification de
+l'ordonnance de condamnation.
+4
+
+Dans ce cas, le prononcé du travail d'intérêt général entre en force
+d'exécution en lieu et place de l'amende ou de la peine pécuniaire, sous
+réserve des droits du Ministère public.
+5
+
+Si le juge envisage d'ordonner un travail d'intérêt général en lieu et place
+d'une amende ou d'une peine pécuniaire, le texte des alinéas 1 à 4 du présent
+article est inséré dans l'ordonnance de condamnation.
 Opposition
 
 Art. 258 1 Si opposition est faite oralement à un agent de police commis à la
@@ -4029,6 +4105,11 @@ Faite par écrit, l'opposition doit être remise à l'autorité qui a délivré
 l'ordonnance ou à un bureau de poste suisse à l'adresse du juge, dans les 30
 jours dès la notification; elle est datée et signée par le prévenu, son avocat ou
 une personne de la maison spécialement commise à cet effet.
+
+67
+
+321.1
+
 3
 
 Elle peut encore être formée verbalement devant le juge ou le greffier, dans
@@ -4072,10 +4153,6 @@ juge communique au procureur général, avec le dossier, toute ordonnance de
 condamnation restée inattaquée; le procureur général peut former opposition
 dans un nouveau délai de 10 jours.
 
-67
-
-321.1
-
 Exécution de
 l'ordonnance de
 condamnation
@@ -4095,6 +4172,11 @@ appliquées dans l'ordonnance de condamnation ou dans la procédure
 d'amende d'ordre, il peut être poursuivi de nouveau de ce chef; l'ordonnance
 de condamnation ou l'amende d'ordre est rapportée lorsque la nouvelle
 poursuite se termine par une condamnation.
+
+68
+
+321.1
+
 Conséquences
 de l'opposition
 
@@ -4135,14 +4217,13 @@ Les avocats des parties sont autorisés à intervenir.
 
 Art. 265 1 Si le prévenu reconnaît dans cette procédure l'exactitude de la
 dénonciation, le juge rend le jugement séance tenante lorsque entre
-uniquement en ligne de compte une peine d'emprisonnement jusqu'à douze
-mois, ou d'amende, ainsi qu'une peine accessoire ou la confiscation d'objets
-dangereux ou la dévolution à l'Etat de dons ou autres avantages; dans ce cas,
+uniquement en ligne de compte une amende, ou une peine pécuniaire jusqu'à
+360 jours-amende, ou une peine privative de liberté jusqu'à douze mois, ou
+une mesure thérapeutique (art. 56 et ss CP4)) ou encore une autre mesure
+(art. 66 et ss CP4)), à l'exclusion de l'internement (art. 64 CP4)); dans ce cas,
 le prévenu n'a pas à supporter d'autres frais de l'Etat; le dispositif écrit du
-jugement doit lui être remis immédiatement.2)
-68
-
-321.1
+jugement doit lui être remis immédiatement ou, dans les cas complexes, dans
+les 3 jours.2)34)
 2
 
 Si le prévenu, informé des conséquences du jugement, ne fait pas
@@ -4153,6 +4234,11 @@ devient définitif, sous réserve du droit d'opposition du procureur général.
 En revanche, si le prévenu conteste l'exactitude de la dénonciation, ou s'il ne
 veut pas se soumettre au jugement proposé, l'affaire se poursuit selon la
 procédure des débats.
+
+69
+
+321.1
+
 4
 
 Lorsqu'il y a constitution de partie civile ou lorsqu'on peut prévoir que ce
@@ -4195,11 +4281,6 @@ débats; les affaires où il y a détention sont jugées par le juge unique dans
 délai d'un mois, par le Tribunal correctionnel dans le délai de deux mois dès le
 jour du renvoi; ce délai peut être prolongé par décision de la Chambre
 d'accusation, faute de quoi le prévenu doit être élargi.
-
-69
-
-321.1
-
 2
 
 Le président du tribunal lance les citations en vue de l'audience des débats;
@@ -4207,6 +4288,11 @@ ces citations doivent être notifiées aux parties, par la voie prévue par la l
 jours au moins avant le terme fixé; la liste des personnes citées est
 communiquée aux parties, ainsi qu'au procureur général si celui-ci a
 manifesté l'intention de participer aux débats.
+
+70
+
+321.1
+
 3
 
 Il leur est cependant loisible de renoncer à l'observation des formalités
@@ -4257,13 +4343,13 @@ Art. 270 1 Chaque partie peut demander au président, motifs à l'appui, qu'il
 cite d'autres témoins encore, ordonne la production ou la représentation de
 titres et prenne toute autre mesure relative à la preuve; le président statue
 librement sur l'utilité des preuves requises.
-
-70
-
-321.1
 2
 
 Les demandes écartées peuvent être renouvelées aux débats.
+
+71
+
+321.1
 
 3
 
@@ -4275,6 +4361,7 @@ Les parties présentent leurs requêtes assez tôt pour qu'il n'y ait pas lieu
 d'ajourner les débats, sous peine d'être condamnées par le juge aux frais
 qu'occasionne leur retard, si ce retard est dû à une faute et qu'il n'y ait pas un
 intérêt public essentiel à tenir compte des preuves requises.
+
 Ajournement des
 débats
 
@@ -4320,7 +4407,8 @@ motifs; mais, d'une manière générale, les débats n'en ont pas moins lieu.
 
 Le procureur général qui ne comparaît pas a la faculté de présenter ses
 conclusions par écrit.
-71
+
+72
 
 321.1
 
@@ -4338,7 +4426,6 @@ mandat d'amener.
 
 Il ajourne également la cause lorsque les opérations préliminaires aux
 débats n'ont pas été accomplies comme le veut la loi.
-
 3
 
 En revanche, les débats peuvent suivre leur cours quand bien même le
@@ -4386,15 +4473,14 @@ que les autorités jurassiennes n'ont pas le droit de poursuivre à raison du li
 (art. 15, lettre b), ou si le tribunal décline d'office sa juridiction, le dossier est
 transmis d'office au procureur général conformément à l'article 16.
 
-72
+73
 
 321.1
 
 2
 
-Lorsque la compétence du juge à raison du lieu fait l'objet d'une contestation
-de la part d'une partie ou qu'elle est déclinée d'office, il appartient à la
-Chambre d'accusation de statuer (art. 24).
+…35)
+
 3
 
 L'article 229, alinéa 2, est réservé.
@@ -4454,7 +4540,7 @@ perte de temps aussi faible que possible.
 
 Le président constate si les témoins cités sont présents.
 
-73
+74
 
 321.1
 
@@ -4482,7 +4568,6 @@ témoigner d'une manière véridique, et rend le témoin attentif aux
 conséquences d'un faux témoignage, en lui donnant lecture des textes légaux
 qui s'y rapportent; le procès-verbal doit faire mention de cette exhortation
 particulière.
-
 3
 
 Après leur audition, les témoins restent dans la salle des audiences, à moins
@@ -4514,7 +4599,7 @@ Les experts présents motivent leur rapport oralement.
 Les articles 281 et 282 s'appliquent par analogie à la manière de les citer et
 de les entendre.
 
-74
+75
 
 321.1
 
@@ -4577,7 +4662,7 @@ soulevant une question incidente que tranche le juge ou le tribunal.
 Lorsqu'il s'agit de personnes de moins de quinze ans, on examine chaque
 fois si les débats exigent qu'elles soient entendues à nouveau; autrement, on
 donne lecture de leur déposition.
-75
+76
 
 321.1
 
@@ -4643,7 +4728,7 @@ Art. 292 Après les plaidoiries, le président prononce la clôture des débats 
 passe au jugement en observant les formes prévues aux articles 248 et
 suivants.
 
-76
+77
 
 321.1
 
@@ -4706,15 +4791,21 @@ dispositif énonce qu'il n'est pas donné d'autre suite à l'affaire.
 Un jugement de condamnation doit reposer sur la conviction du juge que les
 preuves administrées établissent la culpabilité du prévenu.
 
-77
+78
 
 321.1
+4
 
+En cas d'acquittement pour cause d'irresponsabilité, le juge ou le tribunal
+statue en même temps sur les mesures qu'il y a éventuellement lieu
+d'ordonner en application de l'article 19, alinéa 3, du Code pénal suisse4).35)
 Mise en liberté
 
-Art. 296 Un détenu acquitté est immédiatement relaxé, à moins qu'il ne doive
-être retenu pour d'autres motifs; un détenu condamné est maintenu en
-détention ou remis en liberté selon que le juge ou le tribunal en décide.
+Art. 29634) Un détenu acquitté est immédiatement relaxé, à moins qu'il ne
+doive être retenu pour d'autres motifs. Un détenu condamné est maintenu en
+détention s'il existe encore au moment du prononcé du jugement un motif
+d'arrestation, en particulier s'il y a danger de fuite; à défaut, il est remis en
+liberté.
 
 Indemnité due
 au prévenu
@@ -4758,22 +4849,22 @@ Lorsque le prévenu est acquitté ou qu'il n'est pas donné d'autre suite à
 l'affaire, ils sont à la charge de l'Etat; la partie plaignante ou le dénonciateur
 peuvent cependant y être condamnés en tout ou en partie, s'ils ont agi de
 mauvaise foi ou avec une grande légèreté.
+
+79
+
+321.1
+
 3
 
 La déclaration de culpabilité sans conséquences de droit peut, en ce qui
 concerne les frais de l'Etat, être traitée comme une condamnation ou comme
 un acquittement.
-
-78
-
-321.1
-
 4
 
 Les frais causés uniquement par le jugement de l'action civile sont à la
 charge de la partie qui succombe dans cette action; il en va de même des
-frais et dépens relatifs aux prétentions de tiers fondées sur l'article 58bis du
-Code pénal suisse.
+frais et dépens relatifs aux prétentions de tiers fondées sur l'article 70 du
+Code pénal suisse4).34)
 5
 
 Frais de l'Etat en
@@ -4786,9 +4877,10 @@ Art. 300 1 Lorsqu'il s'agit d'un acte ne se poursuivant que sur plainte, on
 applique l'article 299.
 2
 
-Toutefois, les frais de l'Etat sont mis à la charge du plaignant (art. 28 CP) en
-tout ou en partie s'il a agi de mauvaise foi ou à la légère; l'article 301 demeure
-réservé.
+Toutefois, les frais de l'Etat sont mis à la charge du plaignant (art. 30 CP4))
+en tout ou en partie s'il a agi de mauvaise foi ou à la légère; l'article 301
+demeure réservé.34)
+
 Frais mis à la
 charge du
 prévenu acquitté
@@ -4827,15 +4919,14 @@ l'une et de l'autre.
 
 Les participants sont solidairement responsables des dépens alloués à la
 partie civile.
+
+80
+
+321.1
 5
 
 Ces dispositions s'appliquent à titre exceptionnel également lorsqu'il n'est
 donné aucune suite à la procédure; l'article 303 demeure réservé.
-
-79
-
-321.1
-
 Frais en cas de
 retrait de la
 plainte
@@ -4885,7 +4976,7 @@ d'affaires jugées
 Art. 307 Le président du tribunal statue sur la demande de production de
 dossiers d'affaires jugées; l'article 244 s'applique par analogie.
 
-80
+81
 
 321.1
 
@@ -4901,7 +4992,7 @@ Art. 308 1 Dès qu'il est en possession du dossier et de l'ordonnance de
 renvoi, le président de la Cour criminelle met le procureur général, le
 défenseur, la partie plaignante et la partie civile en mesure de compulser le
 dossier et de requérir l'apport de preuves en leur impartissant à cet effet un
-délai qu'il peut prolonger si les circonstances le justifient.32)
+délai qu'il peut prolonger si les circonstances le justifient.32)34)
 
 Ordonnance de
 preuves
@@ -4913,10 +5004,6 @@ débats; citations
 
 3
 
-Le président convoque les parties pour les débats, en leur indiquant la liste
-des témoins et des experts cités; les citations doivent leur parvenir au moins 8
-jours à l'avance.
-
 Transfert du
 prévenu
 
@@ -4925,7 +5012,9 @@ prévenu
 Le président prend ensuite pour le jour des débats toutes les mesures
 qu'exige l'administration des preuves; les articles 269 à 272 sont applicables
 par analogie.
-
+Le président convoque les parties pour les débats, en leur indiquant la liste
+des témoins et des experts cités; les citations doivent leur parvenir au moins 8
+jours à l'avance.
 Le prévenu écroué est conduit au siège de la Cour criminelle 4 jours avant
 l'ouverture de la session, à moins qu'il n'y renonce expressément et qu'il n'en
 résulte aucun inconvénient majeur.
@@ -4957,7 +5046,7 @@ Art. 310 Au jour fixé, le président ouvre la séance et constate la présence 
 prévenu, des autres parties, ainsi que des témoins et des experts cités; les
 articles 273 à 275 et 281 sont applicables.
 
-81
+82
 
 321.1
 
@@ -5017,7 +5106,7 @@ Dès les plaidoiries finales, aucune suspension d'audience ne doit dépasser
 deux heures; dans des cas exceptionnels, la Cour peut cependant déroger à
 cette règle.
 
-82
+83
 
 321.1
 
@@ -5068,7 +5157,7 @@ lorsqu'il a été remis dans ce délai à un bureau de poste suisse.
 S'il a été renoncé à la communication écrite (art. 254, al. 2), le délai de
 recours commence dès le prononcé oral du jugement.
 
-83
+84
 
 321.1
 
@@ -5126,7 +5215,7 @@ Les greffiers de la Cour pénale et de la Cour de cassation, ainsi que le
 procureur général tiennent de même registre de l'entrée des affaires et de la
 solution qui leur est donnée.
 
-84
+85
 
 321.1
 
@@ -5151,21 +5240,22 @@ réclamée par le
 prévenu
 
 Art. 324 1 Au pénal, l'appel est recevable contre les jugements du juge
-unique ou du Tribunal correctionnel en matière de crime ou de délit; de plus,
-quand la juridiction saisie a prononcé une peine accessoire (art. 51 et ss CP),
-ou ordonné une autre mesure (art. 57 et ss CP); si une mesure d'internement
-ou d'hospitalisation est ordonnée, l'appel est recevable, même en matière de
-contravention.
+unique ou du Tribunal correctionnel :
+1. en matière de crime ou de délit ou lorsqu'une autre mesure (art. 66 et ss
+CP4)) a été ordonnée;
+2. en matière de contravention uniquement lorsqu'une mesure entraînant une
+privation de liberté (art. 59 à 61 et 64 CP4)), ou l'interdiction d'exercer une
+profession (art. 67 CP4)), ou la publication du jugement (art. 68 CP4)) a été
+ordonnée.34)
 2
 
-Si l'appel est recevable au pénal, il peut s'étendre au principe de l'indemnité
-à allouer par l'Etat au prévenu et au montant de cette indemnité, de même
-qu'à l'octroi ou au refus du sursis à l'exécution de la peine (art. 41 CP); il peut
-s'étendre également à la décision concernant l'exécution des peines (art. 41,
-ch. 3; art. 43, ch. 4; art. 44, ch. 3, al. 2, CP), à la conversion de l'amende en
-arrêts ou à son exclusion (art. 49, ch. 3, CP), à la révocation de l'expulsion
-(art. 55, al. 2, CP) et à la radiation du jugement au casier judiciaire (art. 41,
-ch. 4; art. 80 CP).
+Si l'appel est recevable au pénal, il peut s'étendre :
+
+1. au principe et au montant de l'indemnité à allouer par l'Etat au prévenu;
+2. à l'octroi ou au refus du sursis à l'exécution de la peine (art. 42 à 46 CP4));
+3. à la décision concernant l'exécution des peines et mesures rendue par le
+juge unique ou le Tribunal correctionnel (art. 26 de la loi sur l'introduction
+du Code pénal suisse20)).34)
 3
 
 Lorsque le jugement porte en même temps sur des prestations de droit
@@ -5185,7 +5275,7 @@ Art. 325 1 Au civil, l'appel distinct est recevable contre les jugements du
 Tribunal correctionnel et du juge unique lorsqu'à teneur des dispositions du
 Code de procédure civile le litige serait susceptible d'appel.
 
-85
+86
 
 321.1
 
@@ -5198,20 +5288,31 @@ Personnes à qui
 appartient l'appel
 
 Art. 326 L'appel appartient :
-1. aux parties, sauf que la partie plaignante et la partie civile ne peuvent
-recourir en ce qui concerne la mesure de la peine;
-2. au ministère public; toutefois, en matière de contravention, il ne peut faire
-appel que si, à son avis, une mesure d'internement ou d'hospitalisation
-aurait dû être prise;
-3. au dénonciateur rendu responsable d'une indemnité conformément à
-l'article 297 ou condamné aux frais par application des articles 299 et 300;
-4. aux personnes que le dispositif du jugement de première instance désigne
-comme ayant été condamnées en qualité de partie ou de dénonciateur,
-bien qu'elles ne fussent ni l'un ni l'autre;
-5. aux tiers touchés par une autre mesure ordonnée dans le jugement.
+1.
+2.34)
 
+3.
+
+4.
+
+5.
 Etendue de
 l'appel
+
+aux parties, sauf que la partie plaignante et la partie civile ne peuvent
+recourir en ce qui concerne la mesure de la peine;
+au ministère public; toutefois, en matière de contravention, il ne peut
+faire appel que si, à son avis, une mesure entraînant une privation de
+liberté (art. 59 à 61 et 64 CP), ou l'interdiction d'exercer une profession
+(art. 67 CP), ou la publication du jugement (art. 68 CP) aurait dû être
+ordonnée;
+au dénonciateur rendu responsable d'une indemnité conformément à
+l'article 297 ou condamné aux frais par application des articles 299 et
+300;
+aux personnes que le dispositif du jugement de première instance
+désigne comme ayant été condamnées en qualité de partie ou de
+dénonciateur, bien qu'elles ne fussent ni l'un ni l'autre;
+aux tiers touchés par une autre mesure ordonnée dans le jugement.
 
 Art. 327 1 L'appelant est tenu de préciser l'étendue de son recours en
 spécifiant s'il vise tout ou partie du jugement.
@@ -5244,7 +5345,7 @@ L'appel-joint tombe lorsque l'appel principal est retiré.
 Art. 329 Dès l'expiration du délai pour former appel-joint, le juge envoie le
 dossier à la Cour pénale.
 
-86
+87
 
 321.1
 
@@ -5266,6 +5367,7 @@ matière sur les appels tardifs et communique sa décision aux parties.
 
 Elle peut renoncer à un débat contradictoire lorsqu'il n'y en a pas eu en
 première instance.
+
 Examen de la
 compétence en
 raison de la
@@ -5309,7 +5411,7 @@ parmi les membres de la Cour.
 Le dossier est déposé 14 jours avant l'audience au greffe de la Cour pénale,
 à l'usage des parties.
 
-87
+88
 
 321.1
 
@@ -5333,7 +5435,6 @@ preuve, dès qu'elles lui parviennent ou lors des débats.
 
 Il lui est aussi loisible d'ordonner d'office tout complément de preuve qu'elle
 juge nécessaire.
-
 3
 
 Elle peut entendre elle-même les parties, les témoins et les experts, ou les
@@ -5369,7 +5470,7 @@ L'appel est déclaré irrecevable si l'appelant fait défaut, n'est pas représe
 et n'a pas produit de mémoire; le relevé du défaut est possible dans les cas
 prévus à l'article 358.
 
-88
+89
 
 321.1
 
@@ -5385,7 +5486,7 @@ ministère public (art. 320) et aux frais.
 
 Sont considérés comme modification du jugement au pénal en défaveur de
 l'inculpé non seulement une peine plus sévère, mais aussi le prononcé d'une
-mesure de sûreté non retenue en première instance.
+mesure ou d'une autre mesure non retenue en première instance.34)
 Questions
 préjudicielles
 
@@ -5433,7 +5534,7 @@ Art. 342 1 Lorsque le jugement frappé d'appel est entaché d'un vice de forme
 auquel la Cour pénale ne peut remédier elle-même, la procédure est annulée
 et la cause renvoyée pour nouveaux débats à la juridiction inférieure
 composée d'autres juges.2)
-89
+90
 
 321.1
 2
@@ -5494,11 +5595,11 @@ tribunal était irrégulière pour d'autres raisons;
 2. lorsque le juge était incompétent ou qu'il a décliné sa compétence à tort;
 3. lorsque les parties n'avaient pas été régulièrement assignées aux débats
 et n'y ont pas comparu;
-4. lorsque la partie civile a obtenu plus qu'elle ne demandait, ou autre chose;
 
-90
+91
 
 321.1
+4. lorsque la partie civile a obtenu plus qu'elle ne demandait, ou autre chose;
 5. quand le jugement viole le droit de façon évidente ou quand il est fondé
 sur une appréciation manifestement inexacte des pièces ou des preuves.
 b) Arrêts de la
@@ -5548,7 +5649,7 @@ Art. 350 Les pourvois sont vidés :
 1. dans les cas de l'article 346, par la Cour pénale;
 2. dans les cas de l'article 347, par la Cour de cassation.
 
-91
+92
 
 321.1
 
@@ -5607,7 +5708,7 @@ par le Parlement.
 La cause peut être renvoyée au même juge ou au même tribunal s'il y a des
 raisons particulières de le faire et qu'il n'en résulte aucun inconvénient.
 
-92
+93
 
 321.1
 
@@ -5663,7 +5764,7 @@ rendu contre lui et a pu se pourvoir régulièrement.
 Le défaillant lui-même, ou son mandataire, la présente, avec motifs et
 preuves à l'appui, au juge ou tribunal qui a rendu le jugement.
 
-93
+94
 
 321.1
 
@@ -5731,7 +5832,7 @@ Un autre recours ordinaire est irrecevable.
 Art. 365 La demande en relevé n'empêche pas qu'un recours ordinaire
 puisse être également formé contre le jugement rendu par défaut, mais il n'est
 donné suite au recours que si la demande est écartée.
-94
+95
 
 321.1
 
@@ -5789,7 +5890,7 @@ cassation, avec preuves à l'appui.
 Elle peut l'être par le demandeur lui-même ou par un avocat dûment
 légitimé.
 
-95
+96
 
 321.1
 
@@ -5852,7 +5953,7 @@ Art. 375 Si le prévenu est derechef déclaré coupable, la peine déjà subie e
 déduite de la nouvelle et, si cette dernière est notablement inférieure, il peut
 être indemnisé.
 
-96
+97
 
 321.1
 
@@ -5909,7 +6010,7 @@ est devenu exécutoire, le greffier en communique le dispositif, dans les 5
 jours qui suivent l'entrée en force de chose jugée, au Service de l'inspection
 et de l'exécution des peines.
 
-97
+98
 
 321.1
 
@@ -5922,20 +6023,28 @@ l'inspection et de l'exécution des peines.
 
 Le président veille à ce que le greffier observe strictement ces prescriptions.
 
-Paiement des
-frais et amende
+4
 
-Art. 381 Quand le jugement ne prononce qu'une amende et des frais, le
-greffier du tribunal, ou le Service de l'inspection et de l'exécution des peines
-dans le cas de l'article 380, alinéa 2, le transmet à la Recette et Administration
-de district concernée.
+L'instance de répression met le dossier pénal à la disposition de l'autorité
+d'exécution compétente qui en fait la demande. La direction de l'établissement
+pénitentiaire peut, si elle le souhaite, recevoir le dossier à des fins de
+consultation.36)
+Paiement des
+frais, peines
+pécuniaires et
+amendes
+
+Art. 38134) Quand le jugement ne prononce qu'une peine pécuniaire, une
+amende ou des frais, le greffier du tribunal, ou le Service de l'inspection et de
+l'exécution des peines dans le cas de l'article 380, alinéa 2, le transmet à la
+Recette et Administration de district.
 
 Paiement
 immédiat
 
-Art. 382 Le condamné est mis en mesure de payer amendes, émoluments et
-frais soit au greffe, immédiatement après que le jugement a été prononcé, soit
-à l'agent de police qui notifie le jugement.
+Art. 38234) Le condamné est mis en mesure de payer peines pécuniaires,
+amendes, émoluments et frais soit au greffe, immédiatement après que le
+jugement a été prononcé, soit à l'agent de police qui notifie le jugement.
 
 Exécution
 
@@ -5943,33 +6052,34 @@ Art. 383 1 Le Service de l'inspection et de l'exécution des peines ordonne
 sans délai et de la manière suivante l'exécution des jugements pénaux qui lui
 sont transmis :
 
-Amendes,
+Peines
+pécuniaires,
+amendes,
 émoluments,
 sûretés et frais
 
-1. S'il s'agit d'émoluments, de sûretés ou de frais dus à l'Etat que le
+1.34) S'il s'agit d'émoluments, de sûretés ou de frais dus à l'Etat que le
 condamné ne paie pas quand il en est requis, l'exécution s'opère par la
-voie de poursuites pour dettes.
+voie de la poursuite pour dettes.
 Les personnes dont l'indigence est officiellement établie ne sont pas
 recherchées pour les frais de l'Etat, réserve faite d'un retour à meilleure
-fortune; le recouvrement des amendes s'opère conformément à l'article 49
-du Code pénal suisse.
-2. Il charge de la confiscation un fonctionnaire ou un employé de la police;
+fortune; le recouvrement des peines pécuniaires et des amendes
+s'opère conformément aux articles 35, 36 et 106 du Code pénal
+suisse4).
+2.
+Il charge de la confiscation un fonctionnaire ou un employé de la police;
 les dispositions concernant la perquisition et le séquestre doivent être
 observées.
-3. En cas d'expulsion, le condamné est transporté à la frontière.
-4. L'interdiction d'exercer un métier, une profession ou une activité
-commerciale, de même que l'interdiction des auberges, doit être publiée
-dans le Journal officiel; l'incapacité d'exercer une fonction est
-communiquée au teneur du registre des électeurs.
-5. S'il s'agit d'une condamnation à faire quelque chose, le condamné est
-sommé d'y obtempérer immédiatement ou, suivant les circonstances, dans
-un délai à déterminer; faute d'exécution, le Service de l'inspection et de
-l'exécution des peines y pourvoit d'office, aux frais du condamné.
-6. Le Service de l'inspection et de l'exécution des peines fait connaître
-publiquement les objets qui ont été acquis par la perpétration d'une
-infraction et dont le propriétaire est inconnu (art. 59, al. 3, CP); il décide si
-ces objets doivent être remis à celui qui les revendique.
+3.
+…35)
+4.34) L'interdiction d'exercer une profession (art. 67 CP4)) doit être publiée
+dans le Journal officiel; l'interdiction de conduire (art. 67b CP4)) est
+communiquée à l'Office des véhicules ainsi qu'à la Police cantonale.
+5.
+S'il s'agit d'une condamnation à faire quelque chose, le condamné est
+sommé d'y obtempérer immédiatement ou, suivant les circonstances,
+dans un délai à déterminer; faute d'exécution, le Service de l'inspection
+et de l'exécution des peines y pourvoit d'office, aux frais du condamné.
 
 Confiscation
 
@@ -5980,15 +6090,18 @@ Condamnation à
 faire quelque
 chose
 
+99
+
+321.1
 Publication
 concernant les
 objets acquis
 par infraction
 
-98
-
-321.1
-
+6.34) Le Service de l'inspection et de l'exécution des peines fait connaître
+publiquement les objets qui ont été acquis par la perpétration d'une
+infraction et dont le propriétaire est inconnu (art. 70, al. 4, CP4)); il
+décide si ces objets doivent être remis à celui qui les revendique.
 2
 
 Les dispositions concernant l'exécution des mandats d'amener, l'arrestation
@@ -5996,23 +6109,23 @@ et le signalement s'appliquent par analogie.
 Droit de rétention
 de l'Etat
 
-Art. 384 1 Pour couvrir les frais et les amendes auxquels le prévenu a été
-condamné par jugement exécutoire, l'Etat a un droit légal de rétention,
-découlant du droit public, sur les effets et les espèces trouvés en sa
-possession lors de son arrestation, de même que sur les objets,
+Art. 384 1 Pour couvrir les frais et les peines pécuniaires ou les amendes
+auxquels le prévenu a été condamné par jugement exécutoire, l'Etat a un droit
+légal de rétention, découlant du droit public, sur les effets et les espèces
+trouvés en sa possession lors de son arrestation, de même que sur les objets,
 marchandises et valeurs séquestrés au cours de la procédure pénale; ce droit
 n'existe que dans la mesure où les objets en question devraient être restitués
 au prévenu; les objets insaisissables au sens de l'article 92 de la loi fédérale
 sur la poursuite pour dettes et la faillite21) ne sont pas soumis à ce droit de
-rétention.
+rétention.34)
 2
 
 Le Service de l'inspection et de l'exécution des peines ordonne la réalisation,
-par vente de gré à gré ou aux enchères, des objets et marchandises qui ne
-sont pas dégagés dans les 3 mois dès l'entrée en force de la condamnation;
-la réalisation doit être annoncée publiquement, les tiers propriétaires
-éventuels étant invités à faire valoir leurs droits; le produit de la vente sert à
-couvrir les amendes et les frais.
+par vente de gré à gré ou aux enchères, des objets et des marchandises qui
+ne sont pas dégagés dans les 3 mois dès l'entrée en force de la
+condamnation; la réalisation doit être annoncée publiquement, les tiers
+propriétaires éventuels étant invités à faire valoir leurs droits; le produit de la
+vente sert à couvrir les peines pécuniaires, les amendes et les frais.34)
 3
 
 Lorsqu'un tiers établit que des objets, marchandises ou espèces sont sa
@@ -6033,6 +6146,11 @@ Cette demande, brièvement motivée, doit être présentée dans les 6 mois
 dès le jour où le jugement a acquis force exécutoire; la décision est
 susceptible d'appel lorsque le produit de la réalisation ou le montant réclamé
 atteint 1 000 francs.
+
+100
+
+321.1
+
 Calcul des
 peines privatives
 de liberté
@@ -6041,16 +6159,10 @@ Art. 385 1 Les prévenus écroués qui ont été condamnés en première
 instance à une peine privative de liberté peuvent commencer à la subir
 nonobstant le recours qu'ils ont formé; le temps qu'ils ont passé en détention
 jusqu'au jour de l'arrêt de la juridiction supérieure leur sera compté.
-
-99
-
-321.1
-
 2
 
 Lors du recours, le juge ou le président rend le prévenu attentif à cette
-faculté, ainsi qu'à l'article 375 du Code pénal suisse; le procès-verbal en fait
-mention et énonce la réponse du prévenu.
+faculté; le procès-verbal en fait mention et énonce la réponse du prévenu.34)
 Début des
 peines privatives
 de liberté
@@ -6063,13 +6175,15 @@ exécution de la peine.
 Exécution
 immédiate
 
-Art. 387 1 Si le prévenu condamné à une peine privative de liberté y consent,
-le juge est autorisé à lui faire immédiatement subir sa peine.
+Art. 38734) 1 Si le prévenu condamné à une peine privative de liberté ou à
+une mesure y consent, le juge est autorisé à lui faire immédiatement subir sa
+peine ou la mesure.
 2
 
-Quand il s'agit d'une peine de réclusion, ou d'un condamné qui pourrait se
-soustraire à l'exécution ou qui chercherait à y mettre obstacle, l'autorité saisie
-peut décider que l'incarcération aura lieu sitôt le jugement rendu.
+En cas de condamnation, le tribunal ou le juge peut maintenir en détention la
+personne incarcérée ou arrêter une personne en liberté s'il existe, au moment
+du prononcé du jugement, un motif d'arrestation, en particulier s'il y a danger
+de fuite.
 Ajournement de
 l'exécution
 
@@ -6098,18 +6212,18 @@ Art. 390 1 Aucun arrêt ou jugement pénal ne peut être exécuté si la peine e
 prescrite.
 2
 
+En cas de doute sur ce point, le cas est soumis à la Cour pénale.
+
+101
+
+321.1
+
 Prescription des
 créances de droit
 civil et de dépens
 
-En cas de doute sur ce point, le cas est soumis à la Cour pénale.
-
 Art. 391 Les créances résultant de condamnations à des réparations civiles
 et aux dépens se prescrivent selon la loi civile.
-
-100
-
-321.1
 
 Prescription des
 frais de l'Etat et
@@ -6158,6 +6272,7 @@ l'inspection et de l'exécution des peines.
 
 Si la peine est déclarée prescrite, toutes les mesures prises en vertu de
 l'article 394, alinéa 2, sont levées.
+
 3
 
 Dans le cas contraire, la peine est exécutée, mais sous déduction du temps
@@ -6170,24 +6285,23 @@ Art. 397 L'opposition à l'exécution d'un jugement ou arrêt est également
 recevable après que la peine a été subie; elle est alors formée et vidée de la
 même manière que l'opposition fondée sur la prescription.
 
+102
+
+321.1
+
 Ayants droit
 
 Art. 398 Outre le condamné lui-même, sont qualifiés pour former opposition
 ses représentants légaux et ses proches parents.
-
-101
-
-321.1
 
 Frais de
 procédure :
 opposition faite
 de mauvaise foi
 
-Art. 399 Celui dont l'opposition est écartée est condamné par la Cour pénale
-aux frais de la procédure; s'il a formé opposition de mauvaise foi, la Cour lui
-inflige en outre une amende de 20 à 100 francs ou des arrêts d'un à cinq
-jours.
+Art. 39934) Celui dont l'opposition est écartée est condamné par la Cour
+pénale aux frais de la procédure; s'il a formé opposition de mauvaise foi, la
+Cour lui inflige en outre une amende de 1 000 francs au plus.
 
 Registre
 
@@ -6195,8 +6309,7 @@ Art. 400 Le Service de l'inspection et de l'exécution des peines tient un
 registre des jugements et arrêts qui lui sont communiqués pour exécution; il
 examine chaque année si les peines enregistrées sont exécutées ou
 prescrites.
-TITRE V : Moyens de faire remise des peines ou d'en faire cesser les
-effets
+TITRE V : Moyens de faire remise des peines34)
 CHAPITRE PREMIER : La grâce
 
 Autorités
@@ -6206,7 +6319,7 @@ Art. 401 1 Le droit de grâce appartient dans tous les cas au Parlement.
 2
 
 Le Gouvernement peut, par voie de grâce, faire remise des amendes dont le
-montant va de 101 à 1 000 francs.
+montant va de 101 à 1 000 francs et des peines pécuniaires de 20 joursamende au plus.34)
 3
 
 Le Département de la Justice décide, par voie de grâce, de la remise des
@@ -6228,15 +6341,15 @@ par le Service de l'inspection et de l'exécution des peines et le conseil
 communal du domicile qu'avait le recourant avant sa condamnation, ainsi que
 par le juge qui a prononcé cette dernière et par le directeur de la maison de
 détention.
+
+103
+
+321.1
+
 3
 
 Après quoi, il soumet le recours au Parlement, avec ses propositions, à
 moins qu'il ne soit compétent pour statuer.
-
-102
-
-321.1
-
 Effet suspensif
 
 Art. 403 1 Le recours en grâce n'a pas d'effet suspensif.
@@ -6245,22 +6358,24 @@ Exceptions
 
 2
 
+L'exécution de la peine est cependant ajournée toutes les fois qu'il s'agit
+d'une amende, d'une peine pécuniaire, d'un travail d'intérêt général ou d'une
+courte peine privative de liberté et que le recours en grâce est le premier en la
+cause; l'ajournement ne peut avoir lieu si l'exécution de la peine a déjà
+commencé.34)
+
 Etendue et effets
 de la grâce
 
-Art. 404 1 La grâce peut comporter la remise totale ou partielle des peines
-privatives de liberté, des peines accessoires et des amendes prononcées par
-le jugement exécutoire, ou consister aussi en une commutation de la peine.
-
-L'exécution de la peine est cependant ajournée toutes les fois qu'il s'agit
-d'amende ou d'une peine privative de liberté n'excédant pas trois mois et que
-le recours en grâce est le premier en la cause; l'ajournement ne peut avoir
-lieu si l'exécution de la peine a déjà commencé.
-
+Art. 404 1 La grâce peut comporter la remise totale ou partielle des peines,
+de l'interdiction d'exercer une profession et de l'interdiction de conduire
+prononcées par le jugement exécutoire, ou consister aussi en une
+commutation de la peine.34)
 2
 
 S'il est fait grâce d'une amende, la part revenant à des tiers ne leur est pas
 payée par l'Etat.
+
 3
 
 Ne sont pas touchés par la grâce :
@@ -6283,54 +6398,18 @@ Art. 406 1 Aucun condamné ne peut décliner la grâce légalement prononcée
 
 En revanche, il peut refuser une commutation de la peine.
 
-CHAPITRE II : La réhabilitation
-Compétence
+CHAPITRE II : …35)
+Art. 407 à 41035)
 
-Art. 407 1 La Cour de cassation est compétente pour la réintégration dans
-l'éligibilité à une fonction (art. 77 CP).
-2
-
-La réintégration dans l'autorité parentale ou dans la capacité d'être tuteur
-(art. 78 CP), ainsi que la levée de l'interdiction d'exercer une profession, une
-industrie ou un commerce (art. 79 CP), sont de la compétence du juge qui a
-rendu le jugement passé en force d'exécution.
-3
-
-L'appel est recevable contre la décision du Tribunal correctionnel ou du juge
-unique, si le fond en était susceptible.
-103
+104
 
 321.1
 
-Procédure
-
-Art. 408 1 La demande est présentée au tribunal compétent, par écrit et
-motivée; le requérant y fait état de ses moyens de preuve et joint un certificat
-de moralité délivré par l'autorité communale de son domicile.
-2
-
-Le tribunal ordonne l'apport des preuves nécessaires, se fait remettre un
-extrait du casier judiciaire de l'intéressé et statue sur la demande sans débat,
-après avoir entendu le procureur général.
-Arrêt
-
-Art. 409 1 S'il est fait droit à la demande en réhabilitation, l'arrêt est publié
-dans le Journal officiel, lorsque telle est la volonté du requérant.
-2
-
-Frais de la
-procédure
-
-Celui-ci reçoit une copie complète de l'arrêt et des considérants.
-
-Art. 410 Les frais de la procédure sont toujours à la charge du demandeur en
-réhabilitation.
 CHAPITRE III : Le casier judiciaire
-
 Casier judiciaire
 
-Art. 411 1 Un service des casiers judiciaires est institué au Département de la
-Justice.
+Art. 411 1 Un service de coordination du casier judiciaire est institué au
+Département de la Justice.34)
 2
 
 Les greffiers sont tenus de communiquer à ce service tous les jugements ou
@@ -6352,108 +6431,136 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Mathilde Jolidon
 Le secrétaire : Jean-Claude Montavon
-104
+Dispositions transitoires de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse
+1
+
+Dans un délai de douze mois à compter de l’entrée en vigueur de la modification du
+Code pénal suisse du 13 décembre 2002, le juge qui a rendu le jugement entré en
+force examine les mesures d'internement ordonnées sous le régime de l'ancien droit
+(VI, ch. 2, al. 2, des dispositions transitoires de la modification du Code pénal
+suisse).
+
+2
+
+Dès l’entrée en vigueur de la modification du Code pénal suisse du 13 décembre
+2002, seule l’amende peut encore être prononcée pour les infractions du droit
+cantonal (art. 335, al. 1, CP) prévoyant la sanction des arrêts, des arrêts ou de
+l’amende ou des arrêts et de l’amende.
+
+105
 
 321.1
 
 1)
-2)
-
-3)
-4)
-5)
-6)
-
-7)
-8)
-
-9)
-10)
-
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-
-20)
-21)
-22)
-23)
-
-24)
-
-25)
-26)
-27)
-28)
-
-29)
-
-30)
-
-31)
-
-32)
-
-33)
 
 RSJU 101
 Nouvelle teneur selon le ch. IX de la loi du 13 septembre 2000 modifiant les actes
 législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
+3)
 RS 220
+4)
 RS 311.0
+5)
 RS 312.0
+6)
 Abrogé(s) par le ch. IX de la loi du 13 septembre 2000 modifiant les actes législatifs liés à
 la réforme de la justice, en vigueur depuis le 1er janvier 2001
+7)
 RS 351.71
+8)
 Introduit par l'art. 3 de la loi du 21 juin 1995 portant adhésion de la République et Canton
 du Jura au concordat sur l'entraide judiciaire et la coopération intercantonale en matière
 pénale, en vigueur depuis le 1er septembre 1995 (RSJU 351.71)
+9)
 RS 351.1
-Introduit par le ch. IX de la loi du 13 septembre 2000 modifiant les actes législatifs liés à
-la réforme de la justice, en vigueur depuis le 1er janvier 2001
+10)
+Introduit par le ch. IX de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la
+réforme de la justice, en vigueur depuis le 1er janvier 2001
+11)
 RSJU 324.1
+12)
 RSJU 181.1
+13)
 RSJU 188.61
+14)
 RSJU 271.1
+15)
 RSJU 188.11
+16)
 RSJU 173.11
+17)
 RSJU 551.1
+18)
 RS 312.5
+19)
 Nouvelle dénomination selon le ch. I du décret d'organisation du Gouvernement et de
-l'administration cantonale du 22 septembre 1999, en vigueur depuis le 1er janvier 2000. Il
-a été tenu compte de cette modification dans tout le présent Code
+l'administration cantonale du 22 septembre 1999, en vigueur depuis le 1er janvier 2000. Il a
+été tenu compte de cette modification dans tout le présent Code
+20)
 RSJU 311
+21)
 RS 281.1
-1er janvier 1993
+22) er
+1 janvier 1993
+23)
 Nouvelle teneur selon le ch. IX de la loi du 13 septembre 2000 modifiant les actes
 législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001. Nouvelle
 teneur selon le ch. l de la loi du 4 décembre 2002, en vigueur depuis le 1er mars 2003
+24)
 Nouvelle teneur selon le ch. l de la loi du 4 décembre 2002, en vigueur depuis le 1er mars
 2003
+25)
 Introduit par le ch. l de la loi du 4 décembre 2002, en vigueur depuis le 1er avril 2003
+26)
 RS 780.1
+27)
 Abrogés par le ch. l de la loi du 4 décembre 2002, en vigueur depuis le 1er avril 2003
-Introduit par le ch. IX de la loi du 13 septembre 2000 modifiant les actes législatifs liés à
-la réforme de la justice, en vigueur depuis le 1er janvier 2001. Nouvelle teneur selon le
-ch. l de la loi du 4 décembre 2002, en vigueur depuis le 1er mars 2003
+28)
+Introduit par le ch. IX de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la
+réforme de la justice, en vigueur depuis le 1er janvier 2001. Nouvelle teneur selon le ch. l
+de la loi du 4 décembre 2002, en vigueur depuis le 1er mars 2003
+29)
 Introduit par l'article 23, alinéa 1, de la loi du 4 décembre 2002 sur l'information et l'accès
 aux documents officiels (RSJU 170.801), en vigueur depuis le 1er mars 2003
+30)
 Nouvelle teneur selon l'article 23, alinéa 1, de la loi du 4 décembre 2002 sur l'information
 et l'accès aux documents officiels (RSJU 170.801), en vigueur depuis le 1er mars 2003
+31)
 Nouvelle teneur selon le ch. l de la loi du 4 décembre 2002, en vigueur depuis le 1er avril
 2003
+32)
 Nouvelle teneur selon le ch. l de l'ordonnance du 16 mai 2006 portant modification
 provisoire du Code de procédure pénale, en vigueur depuis le 1er juillet 2006
+33)
 Abrogé par le ch. l de l'ordonnance du 16 mai 2006 portant modification provisoire du
 Code de procédure pénale, en vigueur depuis le 1er juillet 2006
+34)
+Nouvelle teneur selon le ch. ll de la loi du 22 novembre 2006 modifiant les actes législatifs
+liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+35)
+Abrogé(e)(s) par le ch. ll de la loi du 22 novembre 2006 modifiant les actes législatifs liés à
+la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+2)
 
-105
+106
+
+321.1
+
+36)
+
+Introduit par le ch. ll de la loi du 22 novembre 2006 modifiant les actes législatifs liés à la
+réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+37)
+Nouvelle teneur selon le ch. XXl de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(RSJU 211.2), en vigueur depuis le 1er janvier 2007
+38)
+RS 313.0
+39)
+RS 311.1
+
+107
 
 321.1
 Index alphabétique
@@ -6488,7 +6595,7 @@ ACTE DE RENVOI 294
 ACTES DE PROCEDURE
 - illégaux 70
 
-106
+108
 
 321.1
 ACTION CIVILE DERIVANT D'UN ACTE PUNISSABLE 7 ss
@@ -6534,7 +6641,7 @@ ADOLESCENTS
 mineurs en cas de participation d'un adolescent 116
 - voir également enfants, personnes âgées de moins de 15 ans
 
-107
+109
 
 321.1
 AJOURNEMENT DES DEBATS 271
@@ -6576,7 +6683,7 @@ APPEL 323 ss
 - sûretés à fournir par la partie plaignante 319
 - du ministère public 320
 - définition et conséquences 323
-108
+110
 
 321.1
 -
@@ -6623,7 +6730,7 @@ ARRESTATION
 - incarcération 135
 - vérification de l'identité 136
 - premier interrogatoire d'une personne arrêtée 137
-109
+111
 
 321.1
 - maintien de l'arrestation 138
@@ -6668,7 +6775,7 @@ AUDIENCE DES DEBATS
 - questions préjudicielles 276
 - devant la Cour criminelle 308, 309
 - défaut du ministère public ou du défenseur 311
-110
+112
 
 321.1
 - renonciation aux débats contradictoires en seconde instance 331
@@ -6709,7 +6816,7 @@ AVOCAT
 - secret de l'instruction 108
 - droit à l'assistance d'un avocat 110 ss
 - peine disciplinaire 115
-111
+113
 
 321.1
 -
@@ -6750,7 +6857,7 @@ CASSATION
 - frais 344
 CAUTIONNEMENT
 - cautionnement préventif 33
-112
+114
 
 321.1
 - en cas de mise en liberté provisoire 149
@@ -6795,7 +6902,7 @@ CITATION
 - pour les débats 267
 - devant la Cour criminelle 308
 - devant la Cour pénale 333
-113
+115
 
 321.1
 - irrégulière (conséquence) 346
@@ -6836,7 +6943,7 @@ COMMUNICATION
 - réception 42
 COMMUTATION DE LA PEINE
 - en cas de grâce 404
-114
+116
 
 321.1
 
@@ -6878,7 +6985,7 @@ CONCLUSIONS
 CONCORDAT
 - sur l'entraide judiciaire et la coopération intercantonale en matière
 pénale 26, 29
-115
+117
 
 321.1
 CONDAMNATION SANS DEBATS 256 ss
@@ -6916,7 +7023,7 @@ CONTRAVENTIONS 33
 CONTREFACON
 - de monnaie 187
 
-116
+118
 
 321.1
 CONTROLES
@@ -6958,7 +7065,7 @@ CRIMINALISTIQUE 106
 DANGER DE COLLUSION 112
 - motif d'arrestation 129
 
-117
+119
 
 321.1
 DANGER DE FUITE
@@ -7006,7 +7113,7 @@ DECES 182
 DECLARATIONS
 - procès-verbal 252
 
-118
+120
 
 321.1
 - voir également interrogatoire
@@ -7048,7 +7155,7 @@ DELITS A REQUETE
 d'appel 337
 DEMANDE EN RELEVE DU DEFAUT
 - voir relevé du défaut
-119
+121
 
 321.1
 
@@ -7090,7 +7197,7 @@ DEPOT
 provisoire 149
 - d'objets servant de moyens de preuves 189 ss
 
-120
+122
 
 321.1
 DESISTEMENT 10
@@ -7127,7 +7234,7 @@ DISPOSITIF DU JUGEMENT
 - communication de l'arrêt en procédure d'appel 345
 DISPOSITIONS TRANSITOIRES ET FINALES 412, 413
 
-121
+123
 
 321.1
 DOCUMENTS RELATIFS AUX TEMOINS 166
@@ -7171,7 +7278,7 @@ DROIT DE RECUPERATION
 - de la caution pour sûretés fournies 152
 - de l'Etat :
 - envers la partie plaignante, le plaignant et le dénonciateur 237, 297
-122
+124
 
 321.1
 - envers des tiers en cas d'acquittement dans la demande en revision
@@ -7208,7 +7315,7 @@ ENQUETE
 - complément d'enquête 216
 - voir également instruction
 
-123
+125
 
 321.1
 ENREGISTREMENT
@@ -7247,7 +7354,7 @@ EXECUTION
 - de l'ordonnance de condamnation 262
 - du jugement 380 ss
 
-124
+126
 
 321.1
 - de la peine :
@@ -7289,7 +7396,7 @@ EXTENSION
 - des poursuites pénales devant le juge unique ou le tribunal
 correctionnel 290
 
-125
+127
 
 321.1
 EXTINCTION
@@ -7325,7 +7432,7 @@ FONCTIONNAIRES JUDICIAIRES
 FOR
 - détermination de la juridiction au point de vue intercantonal 16 ss
 FORCE EXECUTOIRE DES JUGEMENTS 316
-126
+128
 
 321.1
 FORCE PROBANTE DU PROCES-VERBAL 68
@@ -7372,7 +7479,7 @@ FRAIS
 - en cas de retrait de plainte 303
 - en cas de réquisition de preuve tardive en appel 335
 
-127
+129
 
 321.1
 - recours :
@@ -7413,7 +7520,7 @@ GREFFIER
 - incapacité et récusation 38
 - citation verbale 60
 - tenue du procès-verbal d'audience 68, 252
-128
+130
 
 321.1
 -
@@ -7457,7 +7564,7 @@ INCAPACITE
 INCOMPETENCE
 - motif de nullité 346
 INCULPATION 103, 110, 121
-129
+131
 
 321.1
 INCULPE
@@ -7500,7 +7607,7 @@ INSTRUCTION 101 ss
 - assistance judiciaire 50
 - attributions de la police judiciaire 71
 - ouverture 96, 100
-130
+132
 
 321.1
 -
@@ -7559,7 +7666,7 @@ suspension des poursuites :
 - en cas d'absence du prévenu 239
 voir également juge d'instruction, non-lieu et arrestation
 
-131
+133
 
 321.1
 INTERCANTONAL
@@ -7598,7 +7705,7 @@ JOURNAL OFFICIEL
 - publication du jugement 254, 376
 - publication concernant les objets acquis par infraction 383
 
-132
+134
 
 321.1
 JOURS FERIES
@@ -7644,7 +7751,7 @@ JUGEMENT
 - signification écrite 254
 - publication dans le Journal officiel 254
 - rendu sans débats 255
-133
+135
 
 321.1
 -
@@ -7688,7 +7795,7 @@ LIBERTE PROVISOIRE
 LOI SUR L'INTRODUCTION DU CODE PENAL SUISSE (RSJU 311)
 - art. LiCP : 220
 
-134
+136
 
 321.1
 LIMITATION DES DEBATS
@@ -7729,7 +7836,7 @@ MEDECIN LEGISTE
 - voir experts
 MEMOIRE DES PARTIES
 - voir recours et prise à partie
-135
+137
 
 321.1
 MESURES
@@ -7776,7 +7883,7 @@ MINISTERE PUBLIC
 - citation et fixation des débats 267
 - comparution aux débats devant le juge et le Tribunal correctionnel 274
 - présentation des conclusions par écrit 274
-136
+138
 
 321.1
 -
@@ -7819,7 +7926,7 @@ MOYENS DE PREUVE
 - saisie 189 ss
 - nouveaux moyens de preuve requis 289
 
-137
+139
 
 321.1
 MOYENS DE RECOURS
@@ -7859,7 +7966,7 @@ OFFICIERS DE POLICE
 - commission rogatoire 102, 212 ss
 - perquisitions 204, 211
 
-138
+140
 
 321.1
 OPPOSITION
@@ -7896,7 +8003,7 @@ PARENTE
 PARLEMENT
 - élection d'un tribunal extraordinaire 39
 - décret concernant l'indemnité aux témoins 164
-139
+141
 
 321.1
 - compétence en matière de grâce 401 ss
@@ -7942,7 +8049,7 @@ PARTIE PLAIGNANTE
 - faux en écritures 188
 - droit de recours de l'Etat 237, 297
 - comparution obligatoire en procédure orale 265
-140
+142
 
 321.1
 -
@@ -7988,7 +8095,7 @@ PERQUISITION 202 ss
 - de nuit 203
 - autorités compétentes 204
 
-141
+143
 
 321.1
 PERSONNES AGEES DE MOINS DE 15 ANS
@@ -8027,7 +8134,7 @@ PLAIDOIRIES
 - en procédure orale 264
 - mémoire écrit du procureur général 274
 - sur des questions préjudicielles ou incidentes 276
-142
+144
 
 321.1
 -
@@ -8074,7 +8181,7 @@ POLICE JUDICIAIRE 71 ss
 - direction de l'activité de la police judiciaire 42
 - attributions 71
 - exercice et subordination 72
-143
+145
 
 321.1
 -
@@ -8120,7 +8227,7 @@ PRESIDENT DU TRIBUNAL
 - signature du procès-verbal 252
 - voir également juge unique
 
-144
+146
 
 321.1
 PRESSE
@@ -8164,7 +8271,7 @@ PRISE A PARTIE 70, 70a, 70b
 PRISE DE SANG ET D'URINE
 - personnes habilitées 74, 81
 
-145
+147
 
 321.1
 PRISONS
@@ -8203,7 +8310,7 @@ PRONONCE DU JUGEMENT 253
 PTT
 - surveillance 193
 
-146
+148
 
 321.1
 PUBLICITE
@@ -8246,7 +8353,7 @@ cas de refus d'ouvrir l'action publique 98
 - contre l'ordonnance relative à l'indemnité due au prévenu en cas de nonlieu 222
 - contre l'ordonnance concernant le refus d'éditer ou de consulter le
 dossier d'une enquête close 244
-147
+149
 
 321.1
 - contre les ordonnances du juge d'instruction 246
@@ -8283,7 +8390,7 @@ RELEVE DU DEFAUT 357 ss
 RENVOI 114, 217 ss, 241 ss, 272
 - voir également ordonnance de renvoi
 
-148
+150
 
 321.1
 RENONCIATION
@@ -8318,7 +8425,7 @@ SAISINE
 SAMEDI
 - jour non férié 64
 
-149
+151
 
 321.1
 SECRET
@@ -8357,7 +8464,7 @@ SUSPENSION
 - de l'enquête contre auteur inconnu 103
 - de l'instruction contradictoire 111
 - information quant à la suspension de l'instruction 114
-150
+152
 
 321.1
 - de l'action publique pour cause de connexité avec une autre affaire
@@ -8385,6 +8492,7 @@ TRANSACTION
 - extinction de l'action civile 10
 - relative aux frais dans les délits à requête 303
 TRANSFERT DANS UN ETABLISSEMENT PENITENTIAIRE 142
+TRAVAIL D'INTERET GENERAL 257a
 TRIBUNAL CIVIL 11
 TRIBUNAL CORRECTIONNEL
 - compétence à raison de la matière 32
@@ -8396,8 +8504,7 @@ TRIBUNAL DES MINEURS 116
 TRIBUNAUX REPRESSIFS 31 ss
 TRIBUNAL FEDERAL
 - pourvoi en nullité sur la question civile au Tribunal fédéral 347
-
-151
+153
 
 321.1
 TUTEUR
@@ -8427,7 +8534,7 @@ ordinaires 316 ss
 - extraordinaires 357 ss
 VOTE 249, 251
 
-152
+154
 
 321.1
 
@@ -8468,7 +8575,7 @@ Entraide judiciaire
 a) En matière cantonale; principe et procédure ........................................................... 25
 b) En matière intercantonale; principe et procédure .................................................... 26
 
-153
+155
 
 321.1
 Article
@@ -8510,7 +8617,7 @@ TITRE VIII : L'ordre des débats judiciaires
 Direction des débats, police de l'audience ................................................................... 52
 Peines disciplinaires..................................................................................................... 53
 
-154
+156
 
 321.1
 Article
@@ -8548,7 +8655,7 @@ Agents de police judiciaire ....................................................
 Mission et pouvoirs ...................................................................................................... 76
 Autorité et pouvoir disciplinaire .................................................................................... 77
 
-155
+157
 
 321.1
 Article
@@ -8589,7 +8696,7 @@ a) Enquête préliminaire; ouverture d'une instruction .........................
 b) Classement .............................................................................................................. 97
 Indemnité en cas de refus d'ouvrir l'action publique..................................................... 98
 Sûretés......................................................................................................................... 99
-156
+158
 
 321.1
 Article
@@ -8633,7 +8740,7 @@ Cas d'arrestation...............................................................
 Remplacement de la détention par une autre mesure ............................................... 130
 Formalités de l'arrestation.......................................................................................... 131
 
-157
+159
 
 321.1
 Article
@@ -8647,7 +8754,7 @@ Maintien de l'arrestation ......................................................
 Procès-verbal de recherches ..................................................................................... 139
 Mandat d'arrêt public.................................................................................................. 140
 Détention préventive .................................................................................................. 141
-Transfert dans un établissement ................................................................................ 142
+Exécution de manière anticipée ................................................................................. 142
 Relations avec les prévenus ...................................................................................... 143
 Surveillance des prisons ............................................................................................ 144
 Régime interne........................................................................................................... 145
@@ -8678,7 +8785,7 @@ Objet de l'audition ............................................................
 Indemnité due aux témoins ........................................................................................ 164
 Personnes appelées à fournir des renseignements ................................................... 165
 Documents relatifs aux témoins ................................................................................. 166
-158
+160
 
 321.1
 Article
@@ -8721,7 +8828,7 @@ Ordonnance de perquisition......................................................
 Perquisition de nuit .................................................................................................... 203
 Autorités .................................................................................................................... 204
 
-159
+161
 
 321.1
 Article
@@ -8755,13 +8862,13 @@ Affaires de la compétence de la Cour criminelle ...............................
 Pas de recours contre les ordonnances de renvoi ..................................................... 226
 SECTION 2 : Procédure devant la Chambre d'accusation
 Compétence............................................................................................................... 227
-Non-lieu en cas d'irresponsabilité de l'inculpé............................................................ 228
+Cas d'irresponsabilité ................................................................................................. 228
 Renvoi........................................................................................................................ 229
 Procédure devant la Chambre d'accusation............................................................... 230
 Huis clos .................................................................................................................... 231
 Complément d'enquête .............................................................................................. 232
 Communication de l'arrêt aux parties ......................................................................... 233
-160
+162
 
 321.1
 Article
@@ -8796,12 +8903,12 @@ CHAPITRE II : La condamnation sans débats
 SECTION 1 : Ordonnance de condamnation
 Procédure de l'ordonnance de condamnation ........................................................... 256
 Contenu de l'ordonnance de condamnation .............................................................. 257
+Travail d'intérêt général ........................................................................................... 257a
 Opposition ................................................................................................................. 258
 Effet de l'opposition ................................................................................................... 259
 Relevé du défaut........................................................................................................ 260
 Opposition du procureur général ............................................................................... 261
-
-161
+163
 
 321.1
 Article
@@ -8843,7 +8950,7 @@ Nouveaux moyens de preuve ......................................................
 Extension des poursuites pénales.............................................................................. 290
 Plaidoiries .................................................................................................................. 291
 
-162
+164
 
 321.1
 Article
@@ -8881,7 +8988,7 @@ Recours contre les arrêts sur questions préjudicielles ou incidentes..........
 Complément d'enquête.............................................................................................. 314
 Suspension des débats ............................................................................................. 315
 
-163
+165
 
 321.1
 Article
@@ -8921,7 +9028,7 @@ Arrêt .........................................................................
 Frais ........................................................................................................................... 344
 Communication du dispositif de l'arrêt ....................................................................... 345
 
-164
+166
 
 321.1
 Article
@@ -8964,16 +9071,16 @@ Montant de l'indemnité.........................................................
 Voies de recours........................................................................................................ 378
 Nouvelle demande en revision................................................................................... 379
 
-165
+167
 
 321.1
 Article
 TITRE IV : L'exécution des jugements
 Communication des jugements à fin d'exécution ....................................................... 380
-Paiement des frais et amende ................................................................................... 381
+Paiement des frais, peines pécuniaires et amendes .................................................. 381
 Paiement immédiat .................................................................................................... 382
 Exécution ................................................................................................................... 383
-Amendes, émoluments, sûretés et frais ..................................................................... 383
+Peines pécuniaires, amendes, émoluments, sûretés et frais ..................................... 383
 Confiscation ............................................................................................................... 383
 Expulsion ................................................................................................................... 383
 Privation de droit ........................................................................................................ 383
@@ -9007,15 +9114,12 @@ Etendue et effets de la grâce .................................................
 Exécution ................................................................................................................... 405
 Refus de la grâce ....................................................................................................... 406
 
-166
+168
 
 321.1
 Article
 CHAPITRE II : La réhabilitation
-Compétence .............................................................................................................. 407
-Procédure .................................................................................................................. 408
-Arrêt........................................................................................................................... 409
-Frais de la procédure................................................................................................. 410
+(Articles 407 à 410 abrogés)
 CHAPITRE III : Le casier judiciaire
 Casier judiciaire ......................................................................................................... 411
 TROISIEME PARTIE : Dispositions transitoires et finales
@@ -9024,4 +9128,4 @@ Entrée en vigueur .............................................................
 page
 Index alphabétique .................................................................................................... 101
 
-167
+169
