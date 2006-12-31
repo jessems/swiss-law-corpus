@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088"
 title: "Ordinanza del 30 novembre 1981 relativa alla legge federale che promuove la costruzione di abitazioni e l'accesso alla loro proprietà (OLCAP)"
 short: "OLCAP"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20040401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,10 +18,12 @@ alla loro proprietà
 843.1
 
 (OLCAP)1
-del 30 novembre 1981 (Stato 30 marzo 2004)
+del 30 novembre 1981 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
-visto l’articolo 67 della legge federale del 4 ottobre 19742 che promuove la costruzione d’abitazioni e l’accesso alla loro proprietà (detta qui di seguito «legge»),
+visto l’articolo 67 della legge federale del 4 ottobre 19742 che promuove
+la costruzione d’abitazioni e l’accesso alla loro proprietà
+(detta qui di seguito «legge»),
 ordina:
 
 Titolo 1: Promovimento della costruzione di abitazioni in generale
@@ -152,13 +154,13 @@ partecipazione.
 
 contare dal momento in cui la somma risulta interamente versata. L’Ufficio federale
 delle abitazioni (detto qui di seguito «Ufficio») può, per motivi gravi, prorogare la
-fideiussione di 5 anni.
+fideiussione di cinque anni.
 3 I contributi della Confederazione, dei Cantoni e dei terzi (proprietari fondiari)
 
 devono essere utilizzati per il rimborso parziale dei mutui.
-4 Il saldo del mutuo garantito non va ammortato durante i primi 5 anni. Dopo tale
+4 Il saldo del mutuo garantito non va ammortato durante i primi cinque anni. Dopo
 
-termine va rimborsato, sino alla scadenza del mutuo, mediante acconti d’uguale
+tale termine va rimborsato, sino alla scadenza del mutuo, mediante acconti d’uguale
 importo.
 
 Capitolo 312: Acquisto di terreni di riserva
@@ -229,10 +231,10 @@ Programma di ricerca
 ranno programmi di ricerca sistematici inquadrati in un piano basato sulla politica di
 ricerca svizzera. I programmi sono tri o quinquennali ed impostati in modo che il
 loro contributo per il raggiungimento degli scopi della legge possa essere valutato.
-2 Per la realizzazione dei programmi si deve stabilire un ordine delle priorità. I
+2 Per la realizzazione dei programmi si deve stabilire un ordine delle priorità. I pro-
 
-progetti di ricerca che, nel corso della durata di un programma, garantiscono il
-maggior contributo al raggiungimento degli scopi della legge, godono della priorità.
+getti di ricerca che, nel corso della durata di un programma, garantiscono il maggior
+contributo al raggiungimento degli scopi della legge, godono della priorità.
 3 I programmi di ricerca devono essere sottoposti per approvazione al Dipartimento
 federale dell’economia (Dipartimento).14
 4 ...15
@@ -274,9 +276,10 @@ Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
 843.1
 
 gli incarichi o i lavori di studio o ricerca. Esso può chiedere rapporti intermedi relativi alla situazione dei lavori.
-2 All’ Ufficio devono essere fornite le informazioni necessarie per lo studio del
+2 All’ Ufficio devono essere fornite le informazioni necessarie per lo studio del mer-
 
-mercato abitazionale ed edilizio, nonché per la ricerca edilizia. Il carattere confidenziale delle informazioni va rispettato.
+cato abitazionale ed edilizio, nonché per la ricerca edilizia. Il carattere confidenziale
+delle informazioni va rispettato.
 Art. 12
 
 Pubblicazione dei risultati della ricerca
@@ -286,7 +289,7 @@ Pubblicazione dei risultati della ricerca
 risultati siano accessibili gratuitamente agli interessati.
 2 L’Ufficio federale decide in merito alla pubblicazione dei risultati dei mandati di
 
-ricerca. 16
+ricerca.16
 3 Quanto alle ricerche e agli studi eseguiti su mandato, la Confederazione si assume
 
 di regola i costi per pubblicare appropriatamente i risultati.
@@ -367,8 +370,7 @@ Art. 17a18
 Protezione giuridica dei locatari
 
 Il locatario può fare verificare dall’Ufficio la legittimità della sua pigione o degli
-adeguamenti della stessa. La verifica è effettuata in una procedura semplice e
-gratuita.
+adeguamenti della stessa. La verifica è effettuata in una procedura semplice e gratuita.
 Art. 1819
 
 Alienazione
@@ -377,14 +379,15 @@ Alienazione
 
 cambiamento di proprietà di un’abitazione finanziata con l’aiuto federale è
 ammissibile soltanto con l’approvazione dell’Ufficio. L’approvazione dev’essere
-concessa ove il nuovo proprietario si impegni contrattualmente a subentrare nel
-contratto di diritto pubblico conformemente alla legge, ad assumersi il debito per le
+concessa ove il nuovo proprietario si impegni contrattualmente a subentrare nel contratto di diritto pubblico conformemente alla legge, ad assumersi il debito per le
 anticipazioni della riduzione di base maturate e a rispettare il piano delle pigioni e
 del finanziamento. L’obbligo di approvazione e l’assunzione del debito possono
 essere menzionati nel registro fondiario.
+
 2 Per cambiamento di proprietà s’intende qualsiasi forma di cambiamento di proprie-
 
 tario, segnatamente mediante compravendita, acquisto all’incanto, permuta, donazione, divisione ereditaria, attribuzione giudiziaria.
+3 In caso di attribuzione giudiziaria si applica per analogia il capoverso 1.
 
 18
 19
@@ -399,11 +402,9 @@ Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
 
 843.1
 
-3 In caso di attribuzione giudiziaria si applica per analogia il capoverso 1.
-4 Per
+4 Per le persone domiciliate o con sede all’estero, il finanziamento dev’essere garan-
 
-le persone domiciliate o con sede all’estero, il finanziamento dev’essere
-garantito senza fideiussione federale.
+tito senza fideiussione federale.
 Art. 18a20
 
 Realizzazione forzata
@@ -443,25 +444,6 @@ Riattazione senza ricorso alla riduzione di base
 L’Ufficio può dichiarare applicabili l’articolo 14 dell’ordinanza del 9 maggio 199023
 concernente la locazione e l’affitto di locali d’abitazione o commerciali per determinare le pigioni dopo una riattazione, e i criteri dell’articolo 269a lettere b, d, e, f del
 Codice delle obbligazioni24 per i successivi adeguamenti delle pigioni.
-
-20
-21
-22
-23
-24
-
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851).
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-RS 221.213.11
-RS 220
-
-7
-
-843.1
-
-Condizioni d'abitazione
-
 Art. 19c25
 
 Limiti di spesa in caso di riattazione
@@ -469,6 +451,25 @@ Limiti di spesa in caso di riattazione
 L’aiuto federale non è accordato se le spese di riattazione sono inferiori a 50 000
 franchi per abitazione. Almeno la metà delle spese deve essere assorbita da migliorie
 che producono un plusvalore.
+20
+21
+22
+23
+24
+25
+
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851).
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+RS 221.213.11
+RS 220
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+
+7
+
+843.1
+
+Condizioni d'abitazione
 
 Sezione 2: Riduzione di base
 Art. 20
@@ -495,17 +496,17 @@ essere modificati dall’Ufficio in base alle condizioni di mercato.26
 
 essere prorogato di regola di cinque anni. In seguito le anticipazioni e gli interessi
 non ancora rimborsati sono assunti dal proprietario o, se necessario, dalla Confederazione. A tale proposito devono essere prese in considerazione adeguatamente la
-situazione del mercato e la situazione del proprietario. 27
+situazione del mercato e la situazione del proprietario.27
 4bis Prima della scadenza di 30 anni, la Confederazione può condonare del tutto o in
 parte, nei seguenti casi, le anticipazioni e gli interessi dovuti:
 
-a.
-
-25
 26
 27
+28
 
 8
+
+a.
 
 se, a causa delle condizioni di mercato, il beneficiario dell’aiuto federale non
 è presumibilmente in grado di adempiere i suoi impegni finanziari entro
@@ -514,29 +515,25 @@ per la Confederazione. Occorre in particolare tenere conto:
 1. della pigione rispetto al piano delle pigioni,
 2. della rimanente durata del mutuo quale riduzione di base,
 3. dell’indice di abitazioni vuote del Comune in cui si trova l’immobile,
+4. della necessità di rinnovi,
+5. della pigione di riferimento,
+6. di eventuali rinunce dei partner di finanziamento nel quadro di accordi
+per il risanamento;
 
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+b.
+
+nel quadro di una realizzazione forzata, sempre che altri creditori interessati
+adottino misure volte a ridurre la perdita.28
+
 Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851). Nuovo testo giusta il n. I
 dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
 Originario cpv. 3. Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal
 1° lug. 1998 (RU 1998 1420).
+Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1597).
 
 Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
 
-4.
-5.
-6.
-b.
-
 843.1
-
-della necessità di rinnovi,
-della pigione di riferimento,
-di eventuali rinunce dei partner di finanziamento nel quadro di accordi
-per il risanamento;
-
-nel quadro di una realizzazione forzata, sempre che altri creditori interessati
-adottino misure volte a ridurre la perdita.28
 
 5 Le prestazioni dei Cantoni, dei Comuni e di altri terzi possono contribuire a una
 
@@ -578,29 +575,9 @@ Spese di manutenzione e d’amministrazione
 1 Per coprire le spese di manutenzione e amministrazione, il piano delle pigioni e del
 
 finanziamento riserverà una quota percentuale delle spese d’impianto.
-
-28
-29
-30
-31
-32
-
-Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1597).
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
-(RU 1998 1420).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-
-9
-
-843.1
-
-Condizioni d'abitazione
-
 2 I mezzi destinati alla manutenzione che non alimentano il fondo di riattazione o
-riserve volontarie devono essere utilizzati per ammortamenti supplementari.33
 
+riserve volontarie devono essere utilizzati per ammortamenti supplementari.33
 Art. 25
 
 Spese accessorie
@@ -609,6 +586,26 @@ Spese accessorie
 
 costo effettivo. Per tali, s’intendono tutte le spese connesse con l’uso della cosa
 locata, compresi i tributi pubblici inerenti alla stessa.
+
+29
+30
+31
+32
+33
+
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
+(RU 1998 1420).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+
+9
+
+843.1
+
+Condizioni d'abitazione
+
 2 Oltre a quelle menzionate nell’articolo 38 della legge, sono segnatamente spese
 
 accessorie quelle per:
@@ -667,28 +664,32 @@ federale.35
 4 La riduzione suppletiva I può essere aumentata durante 11 anni e la riduzione sup-
 
 pletiva II durante 25 anni dello 0,6 per cento al massimo dei costi d’impianto se il
-33
-34
-35
-
-10
-
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88). Nuovo testo giusta il n. I dell’O
-del 12 mar. 2004 (RU 2004 1597).
-Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
-
-Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
-
-843.1
-
 Cantone o il Comune paga a fondo perso un importo almeno uguale o fornisce un
 contributo equivalente.36
 5 Altri enti pubblici, fondazioni e organizzazioni di pubblica utilità possono effet-
 
 tuare versamenti a fondo perso o fornire contributi in luogo del Cantone o del
 Comune.37
+
+34
+35
+36
+37
+
+10
+
+Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88). Nuovo testo giusta il n. I dell’O
+del 12 mar. 2004 (RU 2004 1597).
+Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851). Nuovo testo giusta il n. I
+dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851).
+
+Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+
 Art. 27a38
+
+843.1
 
 Beneficiari della riduzione suppletiva I e II
 
@@ -716,28 +717,31 @@ Art. 2840
 
 Limiti di reddito
 
-1 Le riduzioni suppletive si applicano alle abitazioni occupate da persone il cui
+1 Le riduzioni suppletive si applicano alle abitazioni occupate da persone il cui red-
 
-reddito imponibile secondo la legge federale del 14 dicembre 199041 sull’imposta
-federale diretta, non supera complessivamente i 50 000 franchi.42
+dito imponibile secondo la legge federale del 14 dicembre 199041 sull’imposta federale diretta, non supera complessivamente i 50 000 franchi.42
 2 La somma determinante è stabilita in base all’attestazione di un’autorità fiscale
 
 esibita dal beneficiario della riduzione suppletiva. Se il reddito ha subìto modificazioni notevoli a contare dall’ultima tassazione, il beneficiario deve fornirne la prova.
 3 Il limite è aumentato di 2 500 franchi per ogni figlio minorenne o che segue ancora
 una formazione, e che è a carico della famiglia o di una persona sola.43
+3bis Per i locatari il cui rapporto di locazione è in corso, il limite di reddito determinante è aumentato del 10 per cento.44
+3ter Il reddito imponibile delle persone in formazione che vivono nella stessa econo-
 
-36
-37
+mia domestica non è computato fino all’età di 25 anni.45
+4 Il Dipartimento può adeguare periodicamente il limite del reddito e il supplemento
+
+per figlio in funzione del mercato dell’alloggio, dei tassi d’interesse ipotecari,
+dell’indice del costo delle pigioni e dell’indice dei costi di costruzione. L’Ufficio
 38
 39
 40
 41
 42
 43
+44
+45
 
-Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851). Nuovo testo giusta il n. I
-dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851).
 Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88). Nuovo testo giusta il n. I dell’O
 del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
 Introdotto dal n. I dell’O del 25 mar. 1998 (RU 1998 1420). Nuovo testo giusta il n. I
@@ -748,6 +752,9 @@ Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 199
 (RU 1998 1420).
 Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
 (RU 1998 1420).
+Introdotto dal n. I dell’O del 22 nov. 2000 (RU 2000 2924). Nuovo testo giusta il n. I
+dell’O del 12 mar. 2004 (RU 2004 1597).
+Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1597).
 
 11
 
@@ -755,14 +762,6 @@ Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 199
 
 Condizioni d'abitazione
 
-3bis Per i locatari il cui rapporto di locazione è in corso, il limite di reddito determinante è aumentato del 10 per cento.44
-3ter Il reddito imponibile delle persone in formazione che vivono nella stessa econo-
-
-mia domestica non è computato fino all’età di 25 anni.45
-4 Il Dipartimento può adeguare periodicamente il limite del reddito e il supplemento
-
-per figlio in funzione del mercato dell’alloggio, dei tassi d’interesse ipotecari,
-dell’indice del costo delle pigioni e dell’indice dei costi di costruzione. L’Ufficio
 può adeguare le basi di calcolo in funzione di altre modifiche della legge federale del
 14 dicembre 1990 sull’imposta federale diretta.46
 5 Se il reddito imponibile secondo l’imposta federale diretta supera il limite fissato
@@ -780,19 +779,28 @@ franchi.49
 2 Il limite è aumentato di 16 900 franchi per ogni figlio minorenne o che segue una
 
 formazione, e che è a carico della famiglia o di una persona sola.50
-2bis Per i locatari il cui rapporto di locazione è in corso, il limite di sostanza determinante è aumentato del 10 per cento.51
+2bis Per i locatari il cui rapporto di locazione è in corso, il limite di sostanza determi-
+
+nante è aumentato del 10 per cento.51
 3 Se la sostanza di anziani, invalidi o bisognosi di cure supera il limite di sostanza,
 
 un decimo dell’eccedenza è considerato reddito.52
 4 Il Dipartimento adegua il limite di sostanza e il supplemento per figlio nelle stesse
+
 proporzioni del limite di reddito.
 5 Se la sostanza supera l’importo fissato nei capoversi 1, 2 e 2bis, le riduzioni supple-
 
 tive possono essere accordate in base alle prescrizioni del Cantone o del Comune, se
 questi forniscono contributi equivalenti.53
+Art. 30
 
-44
-45
+Condizioni personali
+
+1 Per anziani s’intendono le persone che, a norma della legge federale del 20 dicem-
+
+bre 194654 su l’assicurazione per la vecchiaia e per i superstiti, hanno diritto ad una
+rendita di vecchiaia.
+
 46
 47
 48
@@ -800,13 +808,12 @@ questi forniscono contributi equivalenti.53
 50
 51
 52
+
 53
+54
 
 12
 
-Introdotto dal n. I dell’O del 22 nov. 2000 (RU 2000 2924). Nuovo testo giusta il n. I
-dell’O del 12 mar. 2004 (RU 2004 1597).
-Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1597).
 Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
 (RU 1998 1420).
 Nuovo testo giusta il n. I dell’O del 12 mar. 2004 (RU 2004 1597).
@@ -816,23 +823,16 @@ Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 199
 Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
 (RU 1998 1420).
 Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1597).
-Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998
-1420). Vedi anche le disp. fin. di detta modificazione alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
+(RU 1998 1420). Vedi anche le disp. fin. di detta modificazione alla fine del presente
+testo.
 Nuovo testo giusta il n. I dell’O del 12 mar. 2004 (RU 2004 1597).
+RS 831.10
 
 Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
 
-Art. 30
-
 843.1
 
-Condizioni personali
-
-1 Per
-
-anziani s’intendono le persone che, a norma della legge federale del
-20 dicembre 194654 su l’assicurazione per la vecchiaia e per i superstiti, hanno
-diritto ad una rendita di vecchiaia.
 2 Per invalidi s’intendono le persone che, a norma della legge federale del 19 giugno
 
 195955 sull’assicurazione per l’invalidità, di quella sull’assicurazione contro le
@@ -864,8 +864,15 @@ sostanza.60
 2 L’ufficio verifica, con l’aiuto dei Cantoni e dei Comuni, se la riduzione suppletiva
 
 è giuridicamente fondata. ...61.62
+Art. 31a63
 
-54
+Versamento delle riduzioni suppletive
+
+1 Di regola, la riduzione suppletiva è versata a partire dalla data d’entrata nell’abita-
+
+zione, ma comunque non prima dell’inizio del semestre durante il quale è stata
+richiesta.
+
 55
 56
 
@@ -876,22 +883,23 @@ sostanza.60
 60
 61
 62
+63
 
-RS 831.10
 RS 831.20
 [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1971 1461 II art. 6 n. 2, 1977 2249 n. I 611,
-1978 1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II
-412,1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1]. Ora: della LF del 18 mar.
-1994 sull’assicurazione malattie (RS 832.10). Vedi anche la LF del 20 mar. 1981
-sull’assicurazione contro gli infortuni (RS 832.20).
-[RU 1949 1705, 1956 825, 1959 293, 1964 245, 1968 580, 1971 1959, 1972 1069 art. 15
-n. 1, 1982 1676 all. n. 5 2184 art. 116, 1990 1882 all. n. 8, 1991 362 n. II 414. RU 1993
-3043 all. n. 1]. Ora: della LF del 19 giu. 1992 (RS 833.1).
+1978 1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091,
+1991 362 n. II 412,1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1]. Ora: della LF
+del 18 mar. 1994 sull’assicurazione malattie (RS 832.10). Vedi anche la LF del
+20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
+[RU 1949 1705, 1956 825, 1959 293, 1964 245, 1968 580, 1971 1959,
+1972 1069 art. 15 n. 1, 1982 1676 all. n. 5 2184 art. 116, 1990 1882 all. n. 8,
+1991 362 n. II 414. RU 1993 3043 all. n. 1]. Ora: della LF del 19 giu. 1992 (RS 833.1).
 Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
 RU 1987 1026
 Secondo periodo abrogato dal n. I dell’O del 25 mar. 1998 (RU 1998 1420).
 Nuovo testo giusta il n. I dell’O del 21 nov. 1990 (RU 1990 1851).
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
 
 13
 
@@ -899,14 +907,6 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 1990 (RU 1990 1851).
 
 Condizioni d'abitazione
 
-Art. 31a63
-
-Versamento delle riduzioni suppletive
-
-1 Di regola, la riduzione suppletiva è versata a partire dalla data d’entrata nell’abita-
-
-zione, ma comunque non prima dell’inizio del semestre durante il quale è stata
-richiesta.
 2 Di regola, il primo versamento della riduzione suppletiva avviene con effetto retro-
 
 attivo sull’arco di due anni al massimo a contare dal conteggio finale dei costi di
@@ -953,22 +953,7 @@ di un’abitazione in costruzione o già costruita.
 2 In casi di rigore, l’aiuto federale può anche essere accordato o completato quando
 
 il proprietario arrischia di perdere l’abitazione.
-
-63
-64
-65
-
-14
-
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-Nuovo testo giusta il n. I dell’O del 12 mar. 2004 (RU 2004 1597).
-
-Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
-
 Art. 36
-
-843.1
 
 Forme dell’aiuto
 
@@ -979,13 +964,25 @@ oppure agli imprenditori come aiuto indiretto.
 
 l’aiuto federale. Esso dev’essere sostituito con quello diretto non appena l’abitazione
 viene assunta da un acquirente che chiede l’aiuto.
+64
+65
+
+14
+
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Nuovo testo giusta il n. I dell’O del 12 mar. 2004 (RU 2004 1597).
+
+Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+
 Art. 3766
+
+843.1
 
 Condizioni soggettive
 
-1 L’aiuto federale diretto è concesso soltanto a persone maggiorenni in possesso
+1 L’aiuto federale diretto è concesso soltanto a persone maggiorenni in possesso del-
 
-della cittadinanza svizzera, della cittadinanza di uno Stato dell’Unione europea o del
+la cittadinanza svizzera, della cittadinanza di uno Stato dell’Unione europea o del
 permesso di domicilio.67
 2 L’aiuto federale diretto è concesso anche alle persone titolari di un permesso di
 
@@ -1015,27 +1012,7 @@ fratelli e sorelle, nonché la temporanea inutilizzazione o anche l’acquisto d
 re abitata dal proprietario a causa di cambiamenti di ordine finanziario, professionale
 o personale, o un’alienazione non sia possibile senza una notevole perdita per il
 proprietario.68
-
-66
-67
-
-68
-
-Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
-(RU 1998 1420).
-Nuono testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1°gugno 2002
-(RU 2000 2924). Questa disposizione é entrata in vigore alla stessa data dell'entrata in
-vigore dell’acc. del 21 giu. 1999 tra la Comunità europea ed i suoi Stati membri, da una
-parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone
-(RS 0.142.112.681).
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-
-15
-
-843.1
 Art. 40
-
-Condizioni d'abitazione
 
 Conversione di abitazioni locabili in abitazioni in proprietà
 
@@ -1047,6 +1024,25 @@ Applicazione delle disposizioni sulla riduzione delle pigioni
 
 Nella misura in cui il presente capitolo non contenga disciplinamenti deroganti, si
 applicano per analogia le disposizioni sulla riduzione delle pigioni.
+66
+67
+
+68
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
+(RU 1998 1420).
+Nuono testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1°gugno 2002
+(RU 2000 2924). Questa disposizione é entrata in vigore alla stessa data dell’entrata in
+vigore dell’acc. del 21 giu. 1999 tra la Comunità europea ed i suoi Stati membri, da una
+parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone
+(RS 0.142.112.681).
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+
+15
+
+843.1
+
+Condizioni d'abitazione
 
 Sezione 2: Riduzione di base
 Art. 4269
@@ -1081,22 +1077,6 @@ Persone non ancora professionalmente formate
 
 Le persone non ancora professionalmente formate non possono pretendere la riduzione suppletiva II per l’acquisto della proprietà di un’abitazione.
 
-69
-70
-71
-72
-
-16
-
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1597).
-Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
-Originario art. 44.
-
-Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
-
-843.1
-
 Capitolo 3: Esigenze per i progetti di costruzione di abitazioni
 Sezione 1: Esigenze edilizie
 Art. 4573
@@ -1107,6 +1087,27 @@ Principio
 
 territorio, della protezione della natura e del paesaggio, dell’impiego parsimonioso e
 razionale dell’energia nonché della protezione dell’ambiente.74 Devesi altresì garantire un’utilizzazione adeguata del suolo.
+69
+70
+71
+72
+73
+74
+
+16
+
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1597).
+Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Originario art. 44.
+Precedeva il cap. 3 e la sez. 1. Nuovo testo giusta il n. I dell’O del 22 dic. 1986
+(RU 1987 88).
+Nuovo testo giusta il n. I dell’O del 21 nov. 1990 (RU 1990 1851).
+
+Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+
+843.1
+
 2 L’aiuto è accordato per:
 
 a.
@@ -1143,24 +1144,8 @@ Art. 48
 Area abitabile netta e locali
 
 Il Dipartimento emana prescrizioni sulle esigenze minime relative all’area abitabile
-netta, al numero e alla dimensione dei locali in base alle persone costituenti l’economia domestica, come pure sulla dotazione minima della cucina e dei servizi
-igienici.
-
-73
-74
-75
-
-Precedeva il cap. 3 e la sez. 1. Nuovo testo giusta il n. I dell’O del 22 dic. 1986
-(RU 1987 88).
-Nuovo testo giusta il n. I dell’O del 21 nov. 1990 (RU 1990 1851).
-FF 1975 II 1751
-
-17
-
-843.1
+netta, al numero e alla dimensione dei locali in base alle persone costituenti l’economia domestica, come pure sulla dotazione minima della cucina e dei servizi igienici.
 Art. 49
-
-Condizioni d'abitazione
 
 Abitazioni per anziani e invalidi
 
@@ -1179,11 +1164,22 @@ Isolazione fonica e termica, immissioni nocive o moleste
 
 immissioni nocive o moleste; segnatamente i soffitti, le pareti divisorie degli appartamenti e le installazioni sanitarie devono essere costruiti in modo che, per quanto
 possibile, il suono non si propaghi da un’abitazione all’altra.
-2 Il
+75
+76
 
-Dipartimento emana prescrizioni sui valori minimi d’isolazione acustica e
-termica.
+FF 1975 II 1751
+Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
+(RU 1998 1420).
 
+17
+
+843.1
+
+Condizioni d'abitazione
+
+2 Il Dipartimento emana prescrizioni sui valori minimi d’isolazione acustica e ter-
+
+mica.
 3 Può essere negato l’aiuto federale alle costruzioni di abitazioni esposte ad ecces-
 
 sive immissioni nocive o moleste, in particolare al rumore ed ai gas di scappamento
@@ -1215,20 +1211,7 @@ Congruità
 1 L’aiuto federale è concesso soltanto se i costi di costruzione sono congrui.
 2 Nell’apprezzamento della congruità dei costi di costruzione, bisogna tener conto,
 
-oltre che della qualità costruttiva dello stabile, anche dei valori locativi, segnata-
-
-76
-
-18
-
-Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
-(RU 1998 1420).
-
-Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
-
-843.1
-
-mente quanto allo spazio disponibile, alla dotazione interna, alla disposizione
+oltre che della qualità costruttiva dello stabile, anche dei valori locativi, segnatamente quanto allo spazio disponibile, alla dotazione interna, alla disposizione
 dell’abitazione e alla sua ubicazione.
 3 L’Ufficio emana direttive per la determinazione dei valori locativi.
 
@@ -1244,14 +1227,21 @@ costi di urbanizzazione generale, inclusi i relativi contributi ai Comuni ed agl
 
 prezzamento della sua congruità, occorre valutare il valore venale, il grado d’urbanizzazione, le caratteristiche dell’area edificabile, eventuali immissioni nocive o
 moleste e le possibilità di utilizzazione.
+
+18
+
+Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+
+843.1
+
 3 Nell’apprezzamento della congruità del canone del diritto di superficie si applica
 
 per analogia il capoverso 2. Occorre inoltre considerare la durata del diritto di superficie, l’indennità dovuta al superficiario per la devoluzione (indennità di devoluzione) e l’indennità per il diritto di superficie (canone del diritto di superficie).77
 4 L’indennità di devoluzione e il canone del diritto di superficie possono essere ade-
 
-guati in base a determinate condizioni economiche. Per il canone del diritto di superficie si tiene conto in particolare dell’evoluzione dei tassi d’interesse applicati
-alle vecchie ipoteche; per il valore fondiario, invece, dell’indice svizzero dei prezzi
-al consumo nonché dei costi di costruzione e dei costi d’investimento che producono
+guati in base a determinate condizioni economiche. Per il canone del diritto di superficie si tiene conto in particolare dell’evoluzione dei tassi d’interesse applicati alle
+vecchie ipoteche; per il valore fondiario, invece, dell’indice svizzero dei prezzi al
+consumo nonché dei costi di costruzione e dei costi d’investimento che producono
 plusvalore.78
 5 Se è stato convenuto d’indicizzare il canone del diritto di superficie, di regola
 
@@ -1269,25 +1259,6 @@ Genere dell’aiuto
 Confederazione sostiene l’attività di imprenditori e di organizzazioni della
 costruzione d’abitazioni di pubblica utilità, mediante partecipazioni al capitale,
 mutui, fideiussioni e contributi a fondo perso.80
-
-77
-78
-79
-80
-
-Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
-(RU 1998 1420).
-Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851). Nuovo testo giusta il n. I
-dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-Nuovo testo giusta il n. I dell’O del 21 nov. 1990 (RU 1990 1851).
-
-19
-
-843.1
-
-Condizioni d'abitazione
-
 2 Essa promuove la formazione e il perfezionamento, lo scambio d’esperienze e il
 
 coordinamento fra gli imprenditori e le organizzazioni della costruzione d’abitazioni
@@ -1299,14 +1270,35 @@ Pubblica utilità
 1 Un’attività è considerata di pubblica utilità, se risponde alle esigenze dell’articolo 6
 
 capoverso 1 lettera a della legge federale del 27 giugno 197381 sulle tasse di bollo e
-se serve a coprire il fabbisogno di abitazioni a prezzi modici e confacenti alle
-esigenze di comodità.
+se serve a coprire il fabbisogno di abitazioni a prezzi modici e confacenti alle esigenze di comodità.
 2 Il principio della pubblica utilità dev’essere ancorato negli statuti degli imprendi-
 
 tori e delle organizzazioni.
 3 Gli enti pubblici che forniscono abitazioni conformemente al capoverso 1 sono
 
 considerati di pubblica utilità.82
+77
+78
+79
+80
+81
+82
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998
+(RU 1998 1420).
+Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851). Nuovo testo giusta il n. I
+dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+Nuovo testo giusta il n. I dell’O del 21 nov. 1990 (RU 1990 1851).
+RS 641.10
+Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851).
+
+19
+
+843.1
+
+Condizioni d'abitazione
+
 Art. 56
 
 Beneficiari dell’aiuto
@@ -1321,8 +1313,7 @@ Partecipazione al capitale
 
 1 La Confederazione può partecipare al capitale di organizzazioni mantello, come
 
-pure di imprenditori e organizzazioni della costruzione di abitazioni di pubblica
-utilità d’importanza interregionale.
+pure di imprenditori e organizzazioni della costruzione di abitazioni di pubblica utilità d’importanza interregionale.
 2 L’Ufficio stabilisce, nel singolo caso, l’entità della partecipazione al capitale. Di regola, la
 
 partecipazione pubblica non deve superare il 50 per cento del capitale sociale.
@@ -1332,31 +1323,15 @@ Mutui alle organizzazioni mantello e alle società per la costruzione
 di abitazioni d’utilità pubblica
 
 La Confederazione può accordare mutui gratuiti o ad interessi vantaggiosi:
-
-81
-82
-83
-
-20
-
 a.
 
 alle organizzazioni mantello e alle società o organizzazioni per la costruzione di abitazioni d’utilità pubblica;
 
 b.
 
-alle società per la costruzione d’abitazioni d’utilità pubblica che devono
-eseguire compiti particolari.
-
-RS 641.10
-Introdotto dal n. I dell’O del 21 nov. 1990 (RU 1990 1851).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-
-Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+alle società per la costruzione d’abitazioni d’utilità pubblica che devono eseguire compiti particolari.
 
 Art. 58a84
-
-843.1
 
 Cooperazione con organizzazioni mantello
 
@@ -1383,6 +1358,18 @@ Garanzia della destinazione
 
 zioni mantello o degli imprenditori e organizzazioni della costruzione di abitazioni
 di pubblica utilità d’importanza interregionale devono essere presentati all’Ufficio.
+83
+84
+
+20
+
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+
+Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+
+843.1
+
 2 Le organizzazioni mantello o gli imprenditori e le organizzazioni della costruzione
 
 di abitazioni di pubblica utilità d’importanza interregionale, beneficianti dell’aiuto
@@ -1396,9 +1383,8 @@ Art. 60a85
 
 Compensazione di pigioni in caso di acquisto o di riattazione
 
-Se l’acquisto o la riattazione di un immobile locativo è finanziato con l’aiuto federale mediante la concessione della riduzione di base, l’Ufficio può autorizzare i
-proprietari che ne fanno richiesta a compensare fra loro le pigioni dopo l’acquisto o
-la riattazione. Sull’insieme del fondo non ne deve risultare alcun reddito supplementare.
+Se l’acquisto o la riattazione di un immobile locativo è finanziato con l’aiuto federale mediante la concessione della riduzione di base, l’Ufficio può autorizzare i proprietari che ne fanno richiesta a compensare fra loro le pigioni dopo l’acquisto o la
+riattazione. Sull’insieme del fondo non ne deve risultare alcun reddito supplementare.
 
 Titolo 4: Disposizioni comuni
 Art. 61
@@ -1408,19 +1394,6 @@ Bisogno
 1 L’aiuto federale presuppone un bisogno d’abitazioni e locazioni delle categorie
 
 previste; esso presuppone parimente che l’autorizzazione di costruire sarà rilasciata.
-
-84
-85
-
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-
-21
-
-843.1
-
-Condizioni d'abitazione
-
 Per accedere alla proprietà di un’abitazione occorre fornire la prova che se ne ha
 personalmente bisogno.
 2 L’Ufficio esamina, col Cantone e il Comune, se il bisogno sussista; può chiedere
@@ -1436,6 +1409,11 @@ Priorità
 1 Qualora i mezzi finanziari non bastassero, al promovimento hanno diritto in uguale
 
 misura:
+
+85
+86
+87
+
 a.
 
 i committenti e le organizzazioni mantello per la costruzione d’abitazioni
@@ -1452,6 +1430,17 @@ la costruzione e la riattazione di edifici prevalentemente destinati all’abita
 d.
 
 la riattazione di abitazioni;
+
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+[RU 1975 392 654, 1980 1798, 1985 387, 1991 857 all. n. 24, 1992 288 all. n. 43.
+RU 1997 2995 art. 25]. Ora: LF del 21 mar. 1997 (RS 901.1).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+
+21
+
+843.1
+
+Condizioni d'abitazione
 
 e.
 
@@ -1483,36 +1472,14 @@ Calcolo dei costi
 1I
 
 prezzi praticati al momento della presentazione della domanda costituiscono
-normalmente la base di calcolo per preventivi, che devono essere compilati da
-specialisti.
+normalmente la base di calcolo per preventivi, che devono essere compilati da specialisti.
 
-86
-87
-88
-89
+2 Si deve tener conto del rincaro comprovato, intervenuto tra il momento del pre-
 
-22
+ventivo e quello dell’esecuzione dei lavori.
+3 Dev’essere parimente tenuto conto dei costi suppletivi verificatisi durante il perio-
 
-[RU 1975 392 654, 1980 1798, 1985 387, 1991 857 all. n. 24, 1992 288 all. n. 43.
-RU 1997 2995 art. 25]. Ora: LF del 21 mar. 1997 (RS 901.1).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-RS 220
-RS 952.0
-
-Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
-
-843.1
-
-2 Si
-
-deve tener conto del rincaro comprovato, intervenuto tra il momento del
-preventivo e quello dell’esecuzione dei lavori.
-
-3 Dev’essere
-
-parimente tenuto conto dei costi suppletivi verificatisi durante il
-periodo di costruzione in seguito a modificazioni imperative dei progetti o a lavori
-imprevisti.
+do di costruzione in seguito a modificazioni imperative dei progetti o a lavori imprevisti.
 Art. 66
 
 Appalto dei lavori
@@ -1532,12 +1499,23 @@ Plusvalore del capitale proprio
 
 Il plusvalore del capitale proprio (art. 24 cpv. 3, 41 e 50 cpv. 2 della legge) si compone dei valori indicizzati del capitale proprio investito e delle spese di miglioria. È
 determinante l’indice nazionale dei prezzi al consumo.
+88
+89
+
+22
+
+RS 220
+RS 952.0
+
+Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+
 Art. 68
+
+843.1
 
 Controlli
 
-L’Ufficio, possibilmente con l’aiuto del Cantone, fa esaminare da specialisti i
-progetti, i preventivi e i rendiconti, nonché gli edifici e gli impianti costruiti
+L’Ufficio, possibilmente con l’aiuto del Cantone, fa esaminare da specialisti i progetti, i preventivi e i rendiconti, nonché gli edifici e gli impianti costruiti
 
 Titolo 5:
 Fondi suppletivi provenienti da abitazioni con prezzo ridotto in virtù
@@ -1546,19 +1524,14 @@ Art. 69
 I fondi suppletivi, a norma dell’articolo 64 capoverso 2 della legge, vanno versati su
 un conto barrato, del quale si può disporre soltanto con il consenso dell’Ufficio.
 
-23
-
-843.1
-
-Condizioni d'abitazione
-
 Titolo 6: Procedura
 Art. 7090
 
 Esame preliminare di progetti d’urbanizzazione e costruzione
 
 A richiesta, l’Ufficio può sottoporre i progetti d’urbanizzazione e di costruzione a un
-esame preliminare per stabilire se, in linea di massima, si possa accordare l’aiuto federale.
+esame preliminare per stabilire se, in linea di massima, si possa accordare l’aiuto
+federale.
 Art. 71
 
 Rifiuto e promessa d’aiuto91
@@ -1583,9 +1556,24 @@ Inizio e continuazione dei lavori
 
 Confederazione, a meno che sia stata rilasciata un’autorizzazione scritta per il loro
 inizio anticipato. È fatto salvo l’acquisto di un’abitazione in costruzione (art. 35).
-2 Nelle domande relative a studi o ricerche, i lavori preparatori necessari per la
 
-precisazione del mandato o del programma di lavoro non vengono considerati come
+90
+91
+92
+
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
+
+23
+
+843.1
+
+Condizioni d'abitazione
+
+2 Nelle domande relative a studi o ricerche, i lavori preparatori necessari per la pre-
+
+cisazione del mandato o del programma di lavoro non vengono considerati come
 inizio anticipato dei lavori.
 3 Di regola, l’aiuto federale è concesso soltanto se i lavori sono cominciati, e possi-
 
@@ -1601,24 +1589,7 @@ Iscrizione nel registro fondiario
 Se è stato chiesto l’aiuto federale per l’acquisto di un’abitazione, l’iscrizione nel
 registro fondiario può avvenire solo quando l’Ufficio ha promesso l’aiuto federale o
 ha rilasciato un’autorizzazione scritta per l’iscrizione anticipata nel suddetto registro.
-
-90
-91
-92
-93
-
-24
-
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-
-Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
-
 Art. 73
-
-843.1
 
 Modificazione di progetti e di costruzioni eseguite
 
@@ -1645,17 +1616,25 @@ Ove l’aiuto federale riguardi diversi edifici indipendenti, si può fare un re
 separato per ogni casa di abitazione, anche se la stessa non è iscritta nel registro
 fondiario come bene immobile indipendente. In caso di conteggio globale, il rendiconto dev’essere corredato di un elenco dal quale emergano separatamente i risultati
 dei conteggi per le singole case d’abitazione.
+
+93
+
+24
+
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+
+Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+
 Art. 75a94
+
+843.1
 
 Rimedi di diritto
 
-In caso di contestazioni relative ai contratti di diritto pubblico ai sensi degli articoli
-56 capoverso 2 e 57 capoverso 3 della legge, la Commissione di ricorso DFE95
-decide come commissione d’arbitrato. In caso di contestazione sul rapporto tra
-Confederazione e Cantoni è fatta salva l’azione di diritto amministrativo in virtù
-dell’articolo 116 lettera a della legge federale del 16 dicembre 194396
-sull’organizzazione giudiziaria.
-Art. 75b97
+I rimedi di diritto presentati nel caso di contestazioni relative ai contratti di diritto
+pubblico ai sensi degli articoli 56 capoverso 2 e 57 capoverso 3 della legge sono retti
+dalle disposizioni generali concernenti l’organizzazione giudiziaria.
+Art. 75b95
 
 Protezione dei dati
 
@@ -1665,49 +1644,45 @@ Protezione dei dati
 siano necessarie all’esecuzione della legge o servano a rilevamenti statistici. Non
 possono essere divulgati dati personali.
 
-94
-
-95
-96
-97
-
-Introdotto dal n. 22 dell’all. dell ’O del 3 feb. 1993 sulle autorità le cui decisioni possono
-essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore
-dal 1° gen. 1994 (RS 173.51).
-Nuova disposizione giusta il DCF non pubblicato del 19 dic. 1997.
-RS 173.110
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-
-25
-
-843.1
-
-Condizioni d'abitazione
-
 Titolo 7: Disposizioni finali
 Art. 76
 
 Abrogazione
 
-L’ordinanza del 20 agosto 197598 relativa alla legge federale del 4 ottobre 1974 che
+L’ordinanza del 20 agosto 197596 relativa alla legge federale del 4 ottobre 1974 che
 promuove la costruzione d’abitazioni e l’accesso alla loro proprietà è abrogata.
-Art. 7799
+Art. 7797
 Art. 78
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1982.
 
-Disposizione finale della modificazione del 25 marzo 1998100
+Disposizione finale della modificazione del 25 marzo 199898
 I nuovi articoli 27b e 29 capoverso 3 si applicano alle promesse di aiuto federale che
 sono decise dopo l’entrata in vigore della presente modifica.
 
+94
+
+95
+96
+97
 98
-99
-100
 
-26
-
+Introdotto dal n. 22 dell’all. dell ’O del 3 feb. 1993 sulle autorità le cui decisioni possono
+essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni
+(RS 173.51). Nuovo testo giusta il n. II 101 dell’O dell’8 nov. 2006 concernente
+l’adeguamento di ordinanze del Consiglio federale alla revisione totale
+dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
 [RU 1975 1507, 1978 181]
 Abrogato dal n. I dell’O del 21 nov. 1990 (RU 1990 1851).
 RU 1998 1420
+
+25
+
+843.1
+
+26
+
+Condizioni d'abitazione
