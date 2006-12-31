@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/22885/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22886/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "pdf"
 ---
@@ -60,24 +60,25 @@ entraînant des frais. Le montant de l’indemnité due peut être prélevé sur
 pécule ou sur le compte personnel du détenu.
 Art. 4
 c) Dérogations en faveur des mineurs
-Lors de l’application du présent règlement, le directeur de l’établissement
-(ci-après : le directeur) tient compte du jeune âge du détenu. Il peut à cet
-effet, après avoir consulté le Service de la population et des migrants, y
-déroger en faveur des détenus mineurs.
+Lors de l’application du présent règlement, le chef du Service des prisons
+(ci-après : le chef du Service) tient compte du jeune âge du détenu. Il peut
+à cet effet, après avoir consulté le Service de la population et des migrants,
+y déroger en faveur des détenus mineurs.
 II. Lieu d’exécution de la détention
 Art. 5
+
 Etablissement
-1 La détention est exécutée dans un secteur fermé de la Prison centrale (ciaprès : l’établissement).
+
+1 La détention est exécutée dans un secteur fermé de la Prison centrale (ci-
+
+après : l’établissement).
 2 Si l’état de la procédure le permet ou si la durée de la détention a dépassé
 deux mois, la personne détenue est, dans la mesure du possible, transférée
 dans un établissement hors canton, prévu spécialement pour l’exécution de
 la détention en matière de droit des étrangers.
 Art. 6
-
 Séparation d’autres catégories de détenus
-
 1 Les détenus sont placés dans un secteur distinct de ceux qui sont destinés
-
 à la détention préventive ou à l’exécution des peines.
 2 Le principe de la séparation d’autres catégories de détenus s’applique
 également, en règle générale, aux promenades, aux loisirs, aux repas et au
@@ -87,7 +88,7 @@ III. Régime de détention
 Art. 7
 Communications
 Le Service de la population et des migrants et le Tribunal administratif
-communiquent au directeur de l’établissement leurs décisions concernant
+communiquent au chef du Service de l’établissement leurs décisions
 
 2
 
@@ -95,18 +96,18 @@ Détention en matière de droit des étrangers – R
 
 114.22.13
 
-la détention et les éventuelles particularités du régime de détention
-applicables au détenu.
+concernant la détention et les éventuelles particularités du régime de
+détention applicables au détenu.
 Art. 8
 Formalités d’entrée
 1 Tout nouvel arrivant à l’établissement est inscrit dans le registre d’écrou,
 avec mention de son identité, du motif de son incarcération, de la date et de
 l’heure d’entrée.
 2 Si le nouvel arrivant est malade ou blessé ou s’il existe des doutes quant à
-son aptitude à supporter son incarcération, l’assistance d’un médecin est
-requise.
-3 Un entretien d’entrée a lieu avec le directeur de l’établissement, en
-principe dans les quarante-huit heures.
+son aptitude à supporter son incarcération, l’assistance d’un médecin ou de
+l’infirmière de prison est requise.
+3 Un entretien d’entrée a lieu avec le surveillant-chef ou l’un de ses
+remplaçants de l’établissement, en principe dans les quarante-huit heures.
 Art. 9
 
 Information
@@ -124,18 +125,15 @@ a) le droit du détenu à demander l’assistance d’un avocat d’office ;
 b) le droit du détenu d’avertir la personne de son choix ainsi que son
 mandataire ;
 c) le droit du détenu à faire appel à un aumônier de prison.
+
 Art. 10
-
 Contrôle d’entrée et effets personnels
-
 1 A son arrivée, chaque détenu fait l’objet d’un contrôle concernant ses
-
 effets et comprenant, en règle générale, une fouille ; l’article 23 al. 2 et 3
 est applicable.
-2 Le détenu dispose en principe de ses affaires personnelles. Le directeur
-séquestre les objets dangereux et les substances interdites, les objets qui
-peuvent servir à une évasion et ceux qui sont de nature à perturber l’ordre
-intérieur.
+2 Le détenu dispose en principe de ses affaires personnelles. Le surveillantchef ou l’un de ses remplaçants séquestre les objets dangereux et les
+substances interdites, les objets qui peuvent servir à une évasion et ceux
+qui sont de nature à perturber l’ordre intérieur.
 3 Les médicaments en la possession du détenu lui sont retirés ; ils sont
 administrés sur ordre médical.
 
@@ -149,31 +147,31 @@ Détention en matière de droit des étrangers – R
 
 demande, il est informé de la situation de son compte.
 Art. 11
+
 Inventaire et restitution
+
 1 Les effets retirés sont mentionnés dans un inventaire. L’inventaire doit
+
 être signé par le détenu qui en reçoit un double contresigné.
 2 Les effets retirés ou séquestrés sont rendus contre quittance lors de la
 mise en liberté.
-3 Le directeur peut ordonner la confiscation des objets séquestrés ainsi que
-leur destruction. Le cas échéant, les autorités compétentes sont avisées.
+3 Le chef du Service peut ordonner la confiscation des objets séquestrés
+ainsi que leur destruction. Le cas échéant, les autorités compétentes sont
+avisées.
 2. Service intérieur et travail
+
 Art. 12
-
 Cellule
-
 1 Les détenus peuvent être placés dans des cellules communes.
 2 Chaque détenu est responsable de l’ordre et de la propreté dans sa cellule.
-
 Il est responsable des dégâts causés au mobilier et aux installations,
 conformément à l’article 3 al. 3 du présent règlement.
 Art. 13
-
 Habillement
-
-1 Les détenus portent leurs propres habits.
+1 Les détenus portent leurs propres habits ; les règles de l’hygiène doivent
+être respectées.
 2 Ceux qui ne possèdent pas de linge de corps en quantité suffisante en sont
 pourvus sur demande.
-
 Art. 14
 Tranquillité
 Les détenus ne doivent pas perturber le repos et la tranquillité dans
@@ -182,13 +180,12 @@ Art. 15
 
 Occupations
 a) Principe
-1 La direction de l’établissement propose aux détenus, dans la mesure du
-possible, des travaux et des occupations.
+1 Le surveillant-chef ou l’un de ses remplaçants de l’établissement propose
+aux détenus, dans la mesure du possible, des travaux et des occupations.
 2 Les détenus peuvent se procurer eux-mêmes un travail, dans les limites
 compatibles avec la bonne marche de l’établissement.
 3 A l’exception du service intérieur, les détenus ne peuvent être astreints au
 travail.
-
 4
 
 Détention en matière de droit des étrangers – R
@@ -198,22 +195,20 @@ Détention en matière de droit des étrangers – R
 Art. 16
 b) Pécule et rémunération
 1 Pour le travail qui leur a été fourni par l’établissement, les détenus
-reçoivent un pécule. Les décisions de la Conférence romande des autorités
-cantonales compétentes en matière pénitentiaire s’appliquent par analogie.
+reçoivent un pécule. La réglementation de la Conférence romande des
+autorités cantonales compétentes en matière pénitentiaire s’applique par
+analogie.
 2 Pour les autres travaux, les détenus ont droit à l’intégralité du salaire y
 relatif.
 Art. 17
 Viatique
 Pendant son séjour dans l’établissement, le détenu n’ayant pas de travail
-rémunéré reçoit en compte un montant journalier, fixé par le directeur, en
-couverture de ses menus frais.
+rémunéré reçoit en compte un montant journalier, fixé par le chef du
+Service, en couverture de ses menus frais.
 Art. 18
-
 Repas
-
 1 Les détenus reçoivent trois repas par jour.
 2 Ils ne peuvent pas se faire livrer des repas de l’extérieur.
-
 Art. 19
 Alimentation particulière
 Une nourriture particulière est servie, sur demande, notamment :
@@ -224,7 +219,7 @@ certaines règles alimentaires.
 Art. 20
 Achats privés
 L’approvisionnement au kiosque et les achats à l’extérieur sont réglés par
-le directeur.
+le chef du Service.
 Art. 21
 Médicaments, alcool, stupéfiants
 1 La consommation et la détention de médicaments non prescrits, de
@@ -233,18 +228,18 @@ effets analogues sont interdites.
 2 Les médicaments prescrits par le médecin sont administrés sous contrôle.
 3 Les dispositions du présent règlement concernant la séquestration et la
 confiscation demeurent réservées.
-Art. 22
-Hygiène
-1 Chaque détenu est tenu de respecter les règles de l’hygiène et de faire
-chaque jour sa toilette, notamment le matin au lever.
+
 5
 
 Détention en matière de droit des étrangers – R
 
 114.22.13
 
+Art. 22
+Hygiène
+1 Chaque détenu est tenu de respecter les règles de l’hygiène et de faire
+chaque jour sa toilette, notamment le matin au lever.
 2 Il doit utiliser au moins une fois par semaine les douches mises à sa
-
 disposition.
 Art. 23
 Contrôles, fouilles
@@ -254,19 +249,16 @@ fouillés.
 sexe, dans un local séparé.
 3 Les détenus peuvent être astreints à une fouille intime si l’on soupçonne
 que des objets ou des substances non autorisés ont été introduits dans
-l’établissement. Cette fouille doit être exécutée par un médecin ou par du
-personnel médical.
-4 Le directeur de l’établissement peut ordonner une analyse d’urine ou un
-test de l’haleine en cas de soupçon de consommation de drogues ou
-d’alcool.
+l’établissement. Cette fouille doit être exécutée par un médecin ou par
+l’infirmière de prison, selon les modalités fixées par le service médical.
+4 Une analyse d’urine ou de l’haleine peut être ordonnée par le chef du
+Service, le surveillant-chef ou l’un de ses remplaçants.
 Art. 24
-
 Mesures spéciales
-
-1 Des mesures spéciales peuvent être prises par le directeur à l’encontre de
-
-détenus qui présentent un risque élevé d’évasion ou que l’on soupçonne de
-vouloir commettre des lésions corporelles, se blesser intentionnellement ou
+1 Des mesures spéciales peuvent être prises par le chef du Service, le
+surveillant-chef ou l’un de ses remplaçants à l’encontre de détenus qui
+présentent un risque élevé d’évasion ou que l’on soupçonne de vouloir
+commettre des lésions corporelles, se blesser intentionnellement ou
 endommager des objets.
 2 Sont notamment considérés comme mesures spéciales :
 a) le retrait d’objets utilitaires et d’objets faisant partie des installations ;
@@ -274,22 +266,11 @@ b) le transfert dans une autre cellule ou dans un autre établissement.
 3 Les mesures sont appliquées aussi longtemps qu’il est nécessaire.
 3. Santé
 Art. 25
-
 Promenade
-
 1 Les détenus ont la possibilité d’effectuer chaque jour une promenade en
-
 plein air d’une heure au moins.
-Les détenus présentant un risque d’évasion font leur promenade
+2 Les détenus présentant un risque d’évasion font leur promenade
 individuellement.
-
-2
-
-Art. 26
-
-Service médical
-a) En général
-1 Les détenus malades ou blessés ont droit à une assistance médicale.
 
 6
 
@@ -297,21 +278,25 @@ Détention en matière de droit des étrangers – R
 
 114.22.13
 
-2 Le
+Art. 26
 
-médecin de l’établissement (ci-après : le médecin) intervient à la
+Service médical
+a) En général
+1 Les détenus malades ou blessés ont droit à une assistance médicale
+adaptée aux circonstances.
+2 Le médecin de l’établissement (ci-après : le médecin) intervient à la
 demande du détenu ; si les circonstances l’exigent, le médecin est appelé
 d’office.
 3 Les détenus qui désirent une consultation médicale s’annoncent au
-personnel de service qui contacte le médecin. Dans les cas urgents, le
-médecin et la direction sont avisés immédiatement.
+personnel de service ; celui-ci contacte l’infirmière de prison. Dans les cas
+urgents, le médecin et le chef du Service sont avisés immédiatement.
 Art. 27
 b) Cas particuliers
 1 Le médecin peut faire appel à des spécialistes.
 2 Les détenus qui doivent être hospitalisés en raison de souffrances
 physiques ou psychiques sont transférés, sur ordre du médecin et avec
 l’accord du Service de la population et des migrants, dans un établissement
-hospitalier. En cas d’urgence, la direction peut ordonner elle-même
+hospitalier. En cas d’urgence, le chef du Service peut ordonner lui-même
 l’hospitalisation ; le Service de la population et des migrants en est
 informé.
 3 Des soins dentaires ne sont dispensés qu’en cas d’urgence.
@@ -328,13 +313,6 @@ Assistance sociale
 problèmes relatifs à la situation personnelle, matérielle et familiale ainsi
 que, le cas échéant, de régler les relations des détenus avec les autorités et
 avec les tiers.
-Art. 30
-
-Assistance spirituelle
-a) Aumônier
-1 Chaque détenu peut faire appel à l’aide d’un aumônier de prison.
-2 L’aumônier peut rendre visite aux détenus en dehors des heures de
-visites ; il peut s’entretenir avec les détenus sans être surveillé.
 
 7
 
@@ -342,15 +320,25 @@ Détention en matière de droit des étrangers – R
 
 114.22.13
 
+Art. 30
+
+Encadrement spirituel
+a) Aumônerie
+1 Les détenus peuvent demander à voir un aumônier de prison ou,
+lorsqu’ils appartiennent à une confession non représentée par un aumônier
+de prison, un représentant reconnu de leur religion.
+2 Les aumôniers de prison et les représentants religieux peuvent rendre
+visite aux détenus en dehors des heures officielles des visites ; ils peuvent
+s’entretenir avec les détenus sans être surveillés.
 Art. 31
-b) Autres personnes
-Les membres d’une confession pour laquelle aucun aumônier n’est désigné
-peuvent recevoir un représentant de leur religion dans le cadre de la
-réglementation des visites.
+b) Services religieux
+Les détenus peuvent assister aux services religieux célébrés ou diffusés
+dans la prison.
 Art. 32
 c) Restrictions
-Les visites des aumôniers et des personnes visées à l’article 31 peuvent
-être limitées ou suspendues pour des raisons de sécurité.
+Les visites des aumôniers et des représentants religieux et le droit
+d’assister aux services religieux peuvent être limités ou suspendus pour des
+raisons de sécurité et d’ordre.
 5. Loisirs
 Art. 33
 Loisirs en commun
@@ -364,19 +352,25 @@ l’établissement.
 2 Ils peuvent, à leurs frais, commander des livres et s’abonner à des
 journaux ou à des revues.
 Art. 35
+
 Appareils
+
 1 Les détenus peuvent utiliser dès le premier jour les appareils de télévision
+
 et de radio mis à leur disposition par l’établissement. La détention
 d’appareils personnels de télévision et de radio n’est pas autorisée.
 2 La détention et l’utilisation d’autres appareils et instruments sont réglés
-de cas en cas par le directeur.
+de cas en cas par le surveillant-chef ou l’un de ses remplaçants.
+
+8
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 Art. 36
-
 Travaux d’agrément
-
-1 Les détenus peuvent, à leurs frais, exécuter
-
-des travaux artistiques, du
+1 Les détenus peuvent, à leurs frais, exécuter des travaux artistiques, du
 bricolage ou d’autres travaux d’agrément dans leur cellule ou dans des
 locaux prévus à cet effet.
 2 Les outils et les matériaux qui peuvent être utilisés sont déterminés de cas
@@ -384,12 +378,6 @@ en cas.
 Art. 37
 Cours par correspondance
 Les détenus peuvent, à leurs frais, suivre des cours par correspondance.
-8
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 Art. 38
 Restrictions
 Les loisirs peuvent être restreints ou supprimés pour des raisons d’ordre ou
@@ -410,7 +398,7 @@ Restrictions
 
 supprimés pour des raisons d’ordre ou de sécurité. Si un colis n’est pas
 remis au détenu, l’expéditeur est informé que celui-là est à sa disposition.
-2 Le directeur peut ordonner la surveillance des communications
+2 Le chef du Service peut ordonner la surveillance des communications
 téléphoniques s’il y a des indices sérieux d’abus, de risque de fuite ou de
 mise en danger de la sécurité de l’établissement.
 3 Pour des raisons de sécurité, le contenu des enveloppes et des paquets
@@ -419,18 +407,6 @@ Art. 41
 Autorités et défenseurs
 La correspondance et les communications téléphoniques avec les autorités
 suisses et les défenseurs ne sont pas contrôlées.
-Art. 42
-
-Visites
-a) Principes
-1 Les détenus peuvent recevoir des visites au moins trois fois par semaine.
-2 Une visite d’une heure a lieu le samedi selon un horaire déterminé de
-manière générale par le directeur. Les autres visites se déroulent selon un
-horaire spécialement convenu avec celui-là.
-Art. 43
-b) Modalités
-1 En règle générale, le nombre de visiteurs, par détenu, ne doit pas dépasser
-deux personnes.
 
 9
 
@@ -438,9 +414,19 @@ Détention en matière de droit des étrangers – R
 
 114.22.13
 
-2 Les
+Art. 42
 
-visiteurs doivent se conformer aux instructions du personnel de
+Visites
+a) Principes
+1 Les détenus peuvent recevoir des visites au moins trois fois par semaine.
+2 Une visite d’une heure a lieu le samedi selon un horaire déterminé de
+manière générale par le chef du Service. Les autres visites se déroulent
+selon un horaire spécialement convenu avec celui-là.
+Art. 43
+b) Modalités
+1 En règle générale, le nombre de visiteurs, par détenu, ne doit pas dépasser
+deux personnes.
+2 Les visiteurs doivent se conformer aux instructions du personnel de
 l’établissement ; sur demande, il doivent justifier de leur identité et
 indiquer le motif de leur visite.
 3 La remise d’objets lors des visites ne peut se faire qu’avec l’autorisation
@@ -455,27 +441,28 @@ Paquets
 Les objets contenus dans les paquets ne sont remis au détenu que dans la
 mesure où leur possession est autorisée.
 Art. 45
-
 Téléphone
-
 1 Le détenu a accès au téléphone. Les modalités y relatives sont fixées par
-
-le directeur.
+le chef du Service.
 2 Les frais liés à l’utilisation du téléphone à des fins personnelles sont à la
 charge du détenu.
 Art. 46
 Argent
 Les visiteurs peuvent remettre au personnel de l’argent liquide pour les
 détenus. L’argent est remis contre quittance.
+
+10
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 7. Dispositions disciplinaires
 Art. 47
-
 Infractions
-
 1 Tout détenu qui contrevient aux dispositions du présent règlement ou aux
-
-instructions de la direction, qui n’observe pas les ordres du personnel ou
-qui entrave le bon fonctionnement de l’établissement est passible d’une
+instructions du chef du Service, qui n’observe pas les ordres du personnel
+ou qui entrave le bon fonctionnement de l’établissement est passible d’une
 sanction disciplinaire. La complicité et l’instigation sont également
 punissables.
 2 Peuvent notamment entraîner une sanction :
@@ -483,12 +470,6 @@ a) l’évasion et la tentative d’évasion ;
 b) la consommation et la détention de drogues, d’alcool et d’autres
 substances ayant des effets analogues ;
 c) l’acquisition et la détention d’armes ou d’objets dangereux ;
-10
-
-Détention en matière de droit des étrangers – R
-
-114.22.13
-
 d) la perturbation du déroulement du travail ;
 e) les contacts interdits avec des personnes extérieures à l’établissement
 ou avec d’autres détenus ;
@@ -496,34 +477,20 @@ f) tout acte qui constitue une infraction pénale.
 Art. 48
 Sanctions disciplinaires
 1 Les sanctions disciplinaires sont :
-a) le blâme ;
+a) l’avertissement ;
 b) l’imposition de restrictions pour une durée de trente jours au plus ;
-c) les arrêts en cellule forte jusqu’à quinze jours.
-2 Peuvent être infligées comme restrictions l’interdiction d’effectuer des
-achats, l’interdiction ou la diminution des relations avec l’extérieur, à
-l’exception de celles avec les autorités et les défenseurs, ainsi que la
-privation de travail, de loisirs, de tabac et de télévision. Les restrictions
-doivent être proportionnelles à la gravité de l’infraction.
+c) l’amende jusqu’à 1000 francs ;
+d) les arrêts en cellule forte jusqu’à quinze jours.
+2 Peuvent être infligées comme restrictions notamment l’interdiction
+d’effectuer des achats, l’interdiction ou la diminution des relations avec
+l’extérieur, à l’exception de celles avec les autorités et les défenseurs, ainsi
+que la privation de travail, de loisirs, de tabac et de télévision. Les
+restrictions doivent être proportionnelles à la gravité de l’infraction.
 3 Aucune restriction ne peut être apportée à l’assistance médicale, sociale
 et spirituelle, à la correspondance ainsi que, dès le troisième jour, à la
 promenade.
 4 Les sanctions disciplinaires peuvent être cumulées.
 5 La responsabilité civile et pénale est réservée.
-Art. 49
-Compétence et procédure
-1 Les sanctions disciplinaires sont prononcées par le directeur. Toutefois,
-les arrêts en cellule forte d’une durée de huit jours et plus sont prononcés
-par la Direction de la sécurité et de la justice.
-2 Les sanctions disciplinaires sont prises après audition du détenu. Le
-blâme et les arrêts en cellule forte sont notifiés par écrit ; les restrictions
-prévues à l’article 48 al. 1 let. b sont communiquées oralement.
-3 La Direction de la sécurité et de la justice est avisée des sanctions
-prononcées.
-8. Protection juridique
-Art. 50
-Entretien avec le directeur
-Le détenu a le droit de s’entretenir avec le directeur. L’entretien sollicité,
-oralement ou par écrit, doit avoir lieu dans un bref délai.
 
 11
 
@@ -531,25 +498,51 @@ Détention en matière de droit des étrangers – R
 
 114.22.13
 
+Art. 49
+Compétence et procédure
+1 Les sanctions disciplinaires sont prononcées par le chef du Service.
+Toutefois, les arrêts en cellule forte d’une durée de dix jours et plus sont
+prononcés par la Direction de la sécurité et de la justice.
+2 Les sanctions disciplinaires sont prononcées après audition du détenu.
+Les sanctions d’arrêts en cellule forte sont notifiées par écrit. Les autres
+sanctions disciplinaires sont notifiées verbalement ; elles sont confirmées
+par écrit si l’intéressé le demande dans les dix jours.
+3 La Direction de la sécurité et de la justice est avisée des sanctions
+prononcées ; le service médical de la prison est informé lorsqu’une
+personne subit des arrêts en cellule forte.
+4 Le surveillant-chef, ou ses remplaçants, est compétent pour prendre,
+avant ou pendant l’enquête, toutes les mesures de sûreté nécessaires afin de
+garantir le bon déroulement de l’enquête (consignement du détenu en
+cellule, mesures de contrainte, …) ; il en avise au plus tôt le chef du
+Service.
+8. Protection juridique
+Art. 50
+Entretien
+Le détenu a le droit de s’entretenir avec le surveillant-chef ou le chef du
+Service.
 Art. 51
 Plaintes
-1 Le détenu a le droit de formuler des plaintes contre le personnel et contre
-le directeur. La plainte doit être déposée dans les dix jours qui suivent le
-comportement incriminé.
-2 Les plaintes à l’encontre du personnel sont adressées au directeur,
+détenu a le droit de formuler des plaintes contre les membres du
+personnel et contre le chef du Service. La plainte doit être déposée dans les
+dix jours qui suivent le comportement incriminé.
+2 Les plaintes à l’encontre du personnel sont adressées au chef du Service,
 oralement ou par écrit ; la plainte orale est consignée dans un procèsverbal, signé par le détenu.
-3 Les plaintes contre le directeur sont déposées sous pli fermé à la
-direction, à l’attention de la Direction de la sécurité et de la justice.
+3 Les plaintes contre le chef du Service sont déposées sous pli fermé auprès
+de celui-ci, à l’attention de la Direction de la sécurité et de la justice.
+1 Le
+
 Art. 52
-
 Recours
-
-1 Les décisions du directeur peuvent faire l’objet d’un recours auprès de la
-
-Direction de la sécurité et de la justice.
+1 Les décisions du chef du Service peuvent faire l’objet d’un recours
+auprès de la Direction de la sécurité et de la justice.
 2 Pour le surplus, le code de procédure et de juridiction administrative est
-
 applicable.
+12
+
+Détention en matière de droit des étrangers – R
+
+114.22.13
+
 Art. 53
 Contrôle lors de transferts
 Les transferts dans un autre établissement sont soumis au contrôle du
@@ -557,21 +550,18 @@ président de la Ire Cour administrative du Tribunal administratif.
 IV. Dispositions finales
 Art. 54
 Modifications
-Le règlement du 4 juillet 1995 des prisons de district (RPD) (RSF
+règlement du 4 juillet 1995 des prisons de district (RPD) (RSF
 341.2.11) est modifié comme il suit :
 ...
 2 Le règlement du 6 juillet 1993 de la Prison centrale (RSF 341.2.21) est
 modifié comme il suit :
 ...
-1
+1 Le
 
 Art. 55
-
 Entrée en vigueur et publication
-
 1 Le présent règlement entre en vigueur le 1er mai 1997.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-
 imprimé en livrets.
 
-12
+13
