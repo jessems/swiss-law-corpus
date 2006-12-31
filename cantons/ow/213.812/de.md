@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "213.812"
-title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2005/2006"
+title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2007/2008"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/68624/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13392"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Regierungsratsbeschluss
 über die Förderungsorte und die Verteilung der
 Bewilligungen betreffend den Erwerb von
 Grundstücken durch Personen im Ausland für die
-Jahre 2005/2006
-vom 23. November 20041
+Jahre 2007/2008
+vom 14. November 20061
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 5 Absatz 2 der Vollziehungsverordnung zum
@@ -48,14 +48,14 @@ Art. 3
 
 Gültigkeitsdauer
 
-Dieser Beschluss gilt ab 1. Januar 2005 bis 31. Dezember 2006.
+Dieser Beschluss gilt ab 1. Januar 2007 bis 31. Dezember 2008.
 
 1
 2
 3
 4
 
-ABl 2004, 1456
+ABl 2006, 1683
 GDB 213.81
 SR 211.412.41
 SR 211.412.41
