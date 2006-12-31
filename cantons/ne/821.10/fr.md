@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.10"
 title: "Loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/56620/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/56622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10693"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi fédérale sur l'assurance-maladie (LILAMal)
 
 Etat au
 er
-1 janvier 2006
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941), et ses
@@ -324,9 +324,9 @@ Classification
 familiale
 a) en général
 
-Art. 2011) 1Les assurés mariés, le cas échéant leurs enfants mineurs qui
-dépendent d'eux, ainsi que les familles monoparentales, font l'objet d'une
-classification globale.
+Art. 2011) 1Les assurés mariés, liés par un partenariat enregistré fédéral ou
+cantonal, le cas échéant leurs enfants mineurs qui dépendent d’eux, ainsi que
+les familles monoparentales, font l’objet d’une classification globale.
 2
 
 Le montant du subside destiné aux enfants mineurs s'élève, au minimum, à la
@@ -343,8 +343,8 @@ Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 10)
 Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 11)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 21 février 2006 (FO 2006 N°
-18) avec effet rétroactif au 1er janvier 2006
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 21 février 2006 (FO 2006 N° 18)
+avec effet rétroactif au 1er janvier 2006 et L du 31 octobre 2006 (FO 2006 N° 85)
 
 4
 
@@ -355,8 +355,9 @@ La classification prend en compte les revenus et la fortune de tous les
 membres de la famille.
 4
 
-Les époux sont solidairement responsables du paiement des primes
-incombant à la famille.
+Les époux et les partenaires enregistrés au sens de la loi fédérale ou
+cantonale sur le partenariat sont solidairement responsables du paiement des
+primes incombant à la famille.
 b) cas particulier
 
 Art. 20a12) Seul le parent auquel l'enfant mineur est administrativement
@@ -420,12 +421,6 @@ personne en formation.
 
 Les cas de rigueur sont réservés.
 
-Classification des Art. 25a15) 1Les jeunes adultes en formation initiale, âgés de plus de 25 ans,
-jeunes adultes en
-ont droit, sur demande, à un subside fixé par le Conseil d'Etat.
-formation initiale,
-âgés de plus de 25
-ans
 12)
 
 Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
@@ -433,18 +428,21 @@ Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
 14)
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 21 février 2006 (FO 2006 N°
 18) avec effet rétroactif au 1er janvier 2006
-15)
-Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1er janvier 2006
 13)
 
 5
 
 821.10
-2
+Classification des Art. 25a15) 1Les jeunes adultes en formation initiale, âgés de plus de 25 ans,
+jeunes adultes en
+ont droit, sur demande, à un subside fixé par le Conseil d'Etat.
+formation initiale,
+âgés de plus de 25 2Le droit au subside est établi en fonction du revenu déterminant des parents
+ans
 
-Le droit au subside est établi en fonction du revenu déterminant des parents
 et tient compte, cas échéant, d'éventuels revenu et fortune propres de la
 personne en formation.
+
 Classification
 extraordinaire
 
@@ -464,18 +462,12 @@ contrôle de l'obligation d'assurance et de réduction des primes des personnes
 concernées, soumises à la loi fédérale sur l'asile, du 26 juin 1998.
 
 Section 3: Contrôle
+1
+
 Contrôle de la
 classification
 
 Art. 27
-
-1
-
-Le service s'assure de la justification de la classification.
-
-2
-
-Il peut procéder à toutes investigations utiles.
 
 Obligation
 d'informer
@@ -483,6 +475,13 @@ d'informer
 Art. 28 1Les assurés bénéficiaires sont tenus de porter immédiatement à la
 connaissance du service les modifications de revenus et de fortune
 susceptibles d'influencer leur classification.
+
+Le service s'assure de la justification de la classification.
+
+2
+
+Il peut procéder à toutes investigations utiles.
+
 2
 
 Le service informe les bénéficiaires de cette obligation et des conséquences
@@ -522,6 +521,16 @@ fédérations d'assureurs une convention.
 Tout assureur, indépendamment de son affiliation auprès d'une fédération
 d'assureurs, peut adhérer individuellement à la convention d'application de la
 présente loi.
+
+15)
+16)
+
+6
+
+Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1er janvier 2006
+Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
+
+821.10
 Demeure de
 l'assuré
 a) devoir
@@ -531,13 +540,6 @@ Art. 31 1Lorsque l'assuré est en demeure pour le paiement de primes ou de
 participations aux coûts échues et que la procédure de poursuite engagée
 contre lui n'aboutit pas au recouvrement des montants dus, l'assureur qui
 entend mettre fin au rapport d'assurance, conformément à l'article 9, alinéa 4,
-16)
-
-6
-
-Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
-
-821.10
 OAMal, doit en informer préalablement le service, ainsi que l'autorité d'aide
 sociale désignée par le Conseil d'Etat.
 2
@@ -608,9 +610,6 @@ des assurances
 Art. 3620) 1Les décisions sur opposition rendues par les assureurs, au sens
 de l'article 52 de la loi sur la partie générale du droit des assurances sociales
 (LPGA), du 6 octobre 2000, et celles contre lesquelles la voie de l'opposition
-n'est pas ouverte, peuvent faire l'objet d'un recours au Tribunal administratif
-(art. 56 et 57 LPGA).
-
 17)
 
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
@@ -624,6 +623,8 @@ Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
 7
 
 821.10
+n'est pas ouverte, peuvent faire l'objet d'un recours au Tribunal administratif
+(art. 56 et 57 LPGA).
 2
 
 Le recours peut aussi être formé lorsque l'assureur n'a pas rendu de décision
@@ -692,14 +693,6 @@ La procédure est arrêtée par le Conseil d'Etat, conformément à l'article 47
 alinéas 2 et 3, de la loi fédérale sur la surveillance des institutions
 d'assurances privées (LSA), du 23 juin 197822).
 
-CHAPITRE 5
-Dispositions transitoires et finales
-En général
-
-Art. 44 1Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les
-arrêtés et règlements édictés par le Conseil d'Etat dans le domaine de
-l'assurance-maladie obligatoire demeurent en vigueur jusqu'à leur
-remplacement par de nouvelles dispositions.
 21)
 22)
 
@@ -709,6 +702,14 @@ Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
 RS 961.01
 
 821.10
+CHAPITRE 5
+Dispositions transitoires et finales
+En général
+
+Art. 44 1Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les
+arrêtés et règlements édictés par le Conseil d'Etat dans le domaine de
+l'assurance-maladie obligatoire demeurent en vigueur jusqu'à leur
+remplacement par de nouvelles dispositions.
 2
 
 Les conventions ratifiées par l'Etat demeurent en vigueur dans les limites
