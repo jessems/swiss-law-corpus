@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 lang: "de"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20061201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,48 +17,49 @@ Schweizerisches Strafgesetzbuch
 vom 21. Dezember 1937 (Stand am 19. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 64bis der Bundesverfassung1, 2,
+gestützt auf Artikel 64bis der Bundesverfassung1,2
 nach Einsicht in eine Botschaft des Bundesrates vom 23. Juli 19183,
 beschliesst:
 
-Erstes Buch: Allgemeine Bestimmungen
+Erstes Buch:4 Allgemeine Bestimmungen
 Erster Teil: Verbrechen und Vergehen
-Erster Titel: Der Bereich des Strafgesetzes
+Erster Titel: Geltungsbereich
 Art. 1
-1. Keine Strafe
+1. Keine
+Sanktion
 ohne Gesetz
 
-Strafbar ist nur, wer eine Tat begeht, die das Gesetz ausdrücklich mit
-Strafe bedroht.
+Eine Strafe oder Massnahme darf nur wegen einer Tat verhängt werden, die das Gesetz ausdrücklich unter Strafe stellt.
 Art. 2
 
-2. Zeitliche
-Geltung des
-Gesetzes
+2. Zeitlicher
+Geltungsbereich
 
 1 Nach diesem Gesetze wird beurteilt, wer nach dessen Inkrafttreten
 
-ein Verbrechen oder ein Vergehen verübt.
-2 Hat jemand ein Verbrechen oder ein Vergehen vor Inkrafttreten die-
+ein Verbrechen oder Vergehen begeht.
+2 Hat der Täter ein Verbrechen oder Vergehen vor Inkrafttreten dieses
 
-ses Gesetzes verübt, erfolgt die Beurteilung aber erst nachher, so ist
-dieses Gesetz anzuwenden, wenn es für den Täter das mildere ist.
+Gesetzes begangen, erfolgt die Beurteilung aber erst nachher, so ist
+dieses Gesetz anzuwenden, wenn es für ihn das mildere ist.
 Art. 3
-3. Räumliche
-Geltung des
-Gesetzes.
+3. Räumlicher
+Geltungsbereich.
 Verbrechen
 oder Vergehen
 im Inland
 
-1. Diesem Gesetz ist unterworfen, wer in der Schweiz ein Verbrechen
-oder ein Vergehen verübt.
-Hat der Täter im Auslande wegen der Tat eine Strafe ganz oder teilweise verbüsst, so rechnet ihm der schweizerische Richter die verbüsste Strafe an.
-2. Ist ein Ausländer auf Ersuchen der schweizerischen Behörde im
-Auslande verfolgt worden, so wird er in der Schweiz wegen dieser Tat
-nicht mehr bestraft:
-wenn das ausländische Gericht ihn endgültig freigesprochen hat,
+1 Diesem Gesetz ist unterworfen, wer in der Schweiz ein Verbrechen
 
+oder Vergehen begeht.
+2 Ist der Täter wegen der Tat im Ausland verurteilt worden und wurde
+
+die Strafe im Ausland ganz oder teilweise vollzogen, so rechnet ihm
+das Gericht die vollzogene Strafe auf die auszusprechende Strafe an.
+3 Ist ein Täter auf Ersuchen der schweizerischen Behörde im Ausland
+
+verfolgt worden, so wird er, unter Vorbehalt eines krassen Verstosses
+gegen die Grundsätze der Bundesverfassung und der Konvention vom
 AS 54 757, 57 1328 und BS 3 203
 1
 [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 123 der BV vom
@@ -68,6 +69,9 @@ Fassung gemäss Ziff. I 2 des BG vom 8. Okt. 1999 über die Abschaffung der
 Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
 3
 BBl 1918 IV 1
+4
+Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
 
 1
 
@@ -75,120 +79,154 @@ BBl 1918 IV 1
 
 Schweizerisches Strafgesetzbuch
 
-wenn die Strafe, zu der er im Auslande verurteilt wurde, vollzogen,
-erlassen oder verjährt ist. Hat der Täter die Strafe im Auslande nicht
-oder nur teilweise verbüsst, so wird in der Schweiz die Strafe oder
-deren Rest vollzogen.
-Art. 44
+4. November 19505 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK), in der Schweiz wegen der Tat nicht mehr verfolgt,
+wenn:
+a.
+
+das ausländische Gericht ihn endgültig freigesprochen hat;
+
+b.
+
+die Sanktion, zu der er im Ausland verurteilt wurde, vollzogen,
+erlassen oder verjährt ist.
+
+4 Hat
+
+der auf Ersuchen der schweizerischen Behörde im Ausland
+verfolgte Täter die Strafe im Ausland nicht oder nur teilweise verbüsst,
+so wird in der Schweiz die Strafe oder deren Rest vollzogen. Das
+Gericht entscheidet, ob eine im Ausland nicht oder nur teilweise
+vollzogene Massnahme in der Schweiz durchzuführen oder fortzusetzen ist.
+Art. 4
+
 Verbrechen
 oder Vergehen
-im Auslande
+im Ausland
 gegen den Staat
 
 1 Diesem Gesetz ist auch unterworfen, wer im Ausland ein Verbrechen
-oder Vergehen gegen den Staat begeht (Art. 265, 266, 266bis, 267, 268, 270,
 
-271, 275, 275bis, 275ter), verbotenen Nachrichtendienst betreibt
-(Art. 272–274) oder die militärische Sicherheit stört (Art. 276 und 277).
+oder Vergehen gegen den Staat und die Landesverteidigung (Art. 265–
+278) begeht.
+2 Ist der Täter wegen der Tat im Ausland verurteilt worden und wurde
 
-2 Hat der Täter wegen der Tat im Ausland eine Strafe ganz oder teil-
-
-weise verbüsst, so rechnet ihm der schweizerische Richter die verbüsste Strafe an.
+die Strafe im Ausland ganz oder teilweise vollzogen, so rechnet ihm
+das Gericht die vollzogene Strafe auf die auszusprechende Strafe an.
 Art. 5
-Verbrechen
-oder Vergehen
-im Auslande
-gegen Schweizer
-
-1 Wer im Auslande gegen einen Schweizer ein Verbrechen oder ein
-
-Vergehen verübt, ist, sofern die Tat auch am Begehungsorte strafbar
-ist, dem schweizerischen Gesetz unterworfen, wenn er sich in der
-Schweiz befindet und nicht an das Ausland ausgeliefert, oder wenn er
-der Eidgenossenschaft wegen dieser Tat ausgeliefert wird. Ist das
-Gesetz des Begehungsortes für den Täter das mildere, so ist dieses
-anzuwenden.
-2 Der Täter wird wegen des Verbrechens oder Vergehens nicht mehr
-
-bestraft, wenn die Strafe, zu der er im Auslande verurteilt wurde, vollzogen, erlassen oder verjährt ist.
-3 Hat der Täter die Strafe im Auslande nicht oder nur teilweise ver-
-
-büsst, so wird in der Schweiz die Strafe oder deren Rest vollzogen.
-Art. 6
-Verbrechen
-oder Vergehen
-von Schweizern
+Straftaten
+gegen
+Unmündige
 im Ausland
 
-1. Der Schweizer, der im Ausland ein Verbrechen oder ein Vergehen
-verübt, für welches das schweizerische Recht die Auslieferung zulässt,
-ist, sofern die Tat auch am Begehungsorte strafbar ist, diesem Gesetz
-unterworfen, wenn er sich in der Schweiz befindet oder der Eidgenossenschaft wegen dieser Tat ausgeliefert wird. Ist das Gesetz des Begehungsortes für den Täter das mildere, so ist dieses anzuwenden.
-2. Der Täter wird in der Schweiz nicht mehr bestraft:
-wenn er im Auslande wegen des Verbrechens oder Vergehens endgültig freigesprochen wurde;
-wenn die Strafe, zu der er im Auslande verurteilt wurde, vollzogen,
-erlassen oder verjährt ist.
+1 Diesem Gesetz ist ausserdem unterworfen, wer sich in der Schweiz
 
-4
+befindet, nicht ausgeliefert wird und im Ausland eine der folgenden
+Taten begangen hat:
+a.6 Menschenhandel (Art. 182), sexuelle Nötigung (Art. 189),
+Vergewaltigung (Art. 190), Schändung (Art. 191) oder Förderung der Prostitution (Art. 195), wenn das Opfer weniger als
+18 Jahre alt war;
+b.
+
+sexuelle Handlungen mit Kindern (Art. 187), wenn das Opfer
+weniger als 14 Jahre alt war;
+
+c.
+
+qualifizierte Pornografie (Art. 197 Ziff. 3), wenn die Gegenstände oder Vorführungen sexuelle Handlungen mit Kindern
+zum Inhalt hatten.
+
+2 Der Täter wird, unter Vorbehalt eines krassen Verstosses gegen die
+
+Grundsätze der Bundesverfassung und der EMRK7, in der Schweiz
+wegen der Tat nicht mehr verfolgt, wenn:
+5
+6
+
+7
 
 2
 
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
-(AS 1951 116; BBl 1949 I 1249).
+SR 0.101
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 24. März 2006 über die Genehmigung und die
+Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte des
+Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, in Kraft seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807).
+SR 0.101
+
+Erstes Buch: Allgemeine Bestimmungen
 
 311.0
 
-Bundesgesetz
+a.
 
-Ist die Strafe im Auslande nur teilweise vollzogen, so wird der vollzogene Teil angerechnet.
-Art. 6bis5
-Andere
-Verbrechen oder
-Vergehen im
-Ausland
+ein ausländisches Gericht ihn endgültig freigesprochen hat;
 
-1. Wer im Ausland ein Verbrechen oder Vergehen verübt, zu dessen
-Verfolgung sich die Schweiz durch ein internationales Übereinkommen verpflichtet hat, ist diesem Gesetz unterworfen, sofern die Tat
-auch am Begehungsort strafbar ist, der Täter sich in der Schweiz
-befindet und nicht an das Ausland ausgeliefert wird. Ist das Gesetz des
-Begehungsortes für den Täter das mildere, so ist dieses anzuwenden.
-2. Der Täter wird in der Schweiz nicht mehr bestraft:
-wenn er im Tatortstaat wegen des Verbrechens oder Vergehens endgültig freigesprochen wurde;
-wenn die Strafe, zu der er im Ausland verurteilt wurde, vollzogen,
+b.
+
+die Sanktion, zu der er im Ausland verurteilt wurde, vollzogen,
 erlassen oder verjährt ist.
-Ist die Strafe im Ausland nur teilweise vollzogen, so wird der vollzogene Teil angerechnet.
+
+3 Ist der Täter wegen der Tat im Ausland verurteilt worden und wurde
+
+die Strafe im Ausland nur teilweise vollzogen, so rechnet ihm das
+Gericht den vollzogenen Teil auf die auszusprechende Strafe an. Das
+Gericht entscheidet, ob eine im Ausland angeordnete, dort aber nur
+teilweise vollzogene Massnahme fortzusetzen oder auf die in der
+Schweiz ausgefällte Strafe anzurechnen ist.
+Art. 6
+Gemäss staatsvertraglicher
+Verpflichtung
+verfolgte
+Auslandtaten
+
+1 Wer im Ausland ein Verbrechen oder Vergehen begeht, zu dessen
+
+Verfolgung sich die Schweiz durch ein internationales Übereinkommen verpflichtet hat, ist diesem Gesetz unterworfen, wenn:
+a.
+
+die Tat auch am Begehungsort strafbar ist oder der Begehungsort keiner Strafgewalt unterliegt; und
+
+b.
+
+der Täter sich in der Schweiz befindet und nicht an das Ausland ausgeliefert wird.
+
+2 Das Gericht bestimmt die Sanktionen so, dass sie insgesamt für den
+
+Täter nicht schwerer wiegen als diejenigen nach dem Recht des Begehungsortes.
+3 Der Täter wird, unter Vorbehalt eines krassen Verstosses gegen die
+
+Grundsätze der Bundesverfassung und der EMRK8, in der Schweiz
+wegen der Tat nicht mehr verfolgt, wenn:
+a.
+
+ein ausländisches Gericht ihn endgültig freigesprochen hat;
+
+b.
+
+die Sanktion, zu der er im Ausland verurteilt wurde, vollzogen,
+erlassen oder verjährt ist.
+
+4 Ist der Täter wegen der Tat im Ausland verurteilt worden und wurde
+
+die Strafe im Ausland nur teilweise vollzogen, so rechnet ihm das
+Gericht den vollzogenen Teil auf die auszusprechende Strafe an. Das
+Gericht entscheidet, ob eine im Ausland angeordnete, dort aber nur
+teilweise vollzogene Massnahme fortzusetzen oder auf die in der
+Schweiz ausgesprochene Strafe anzurechnen ist.
 Art. 7
+Andere
+Auslandtaten
 
-Ort der
-Begehung
+1 Wer im Ausland ein Verbrechen oder Vergehen begeht, ohne dass
 
-1 Ein Verbrechen oder ein Vergehen gilt als da verübt, wo der Täter es
+die Voraussetzungen der Artikel 4, 5 oder 6 erfüllt sind, ist diesem
+Gesetz unterworfen, wenn:
+a.
 
-ausführt, und da, wo der Erfolg eingetreten ist.
-2 Der Versuch gilt als da begangen, wo der Täter ihn ausführt, und da,
+8
 
-wo nach seiner Absicht der Erfolg hätte eintreten sollen.
-Art. 8
-4. Persönliche
-Geltung des
-Gesetzes
+die Tat auch am Begehungsort strafbar ist oder der Begehungsort keiner Strafgewalt unterliegt;
 
-Dieses Gesetz ist nicht anwendbar auf Personen, die nach dem Militärstrafrecht zu beurteilen sind.
-
-Zweiter Titel: Die Strafbarkeit
-Art. 9
-1. Verbrechen
-und Vergehen
-
-1 Verbrechen sind die mit Zuchthaus bedrohten Handlungen.
-2 Vergehen sind die mit Gefängnis als Höchststrafe bedrohten Hand-
-
-lungen.
-
-5
-
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1982, in Kraft seit 1. Juli 1983
-(AS 1983 543 544; BBl 1982 II 1).
+SR 0.101
 
 3
 
@@ -196,175 +234,357 @@ Eingefügt durch Ziff. I des BG vom 17. Dez. 1982, in Kraft seit 1. Juli 1983
 
 Schweizerisches Strafgesetzbuch
 
-Art. 106
-2. Zurechnungsfähigkeit
-Unzurechnungsfähigkeit
+b.
 
-Wer wegen Geisteskrankheit, Schwachsinn oder schwerer Störung des
-Bewusstseins zur Zeit der Tat nicht fähig war, das Unrecht seiner Tat
-einzusehen oder gemäss seiner Einsicht in das Unrecht der Tat zu handeln, ist nicht strafbar. Vorbehalten sind Massnahmen nach den Artikeln 43 und 44.
-Art. 117
+der Täter sich in der Schweiz befindet oder ihr wegen dieser
+Tat ausgeliefert wird; und
 
-Verminderte
-Zurechnungsfähigkeit
+c.
 
-War der Täter zur Zeit der Tat in seiner geistigen Gesundheit oder in
-seinem Bewusstsein beeinträchtigt oder geistig mangelhaft entwickelt,
-so dass die Fähigkeit, das Unrecht seiner Tat einzusehen oder gemäss
-seiner Einsicht in das Unrecht der Tat zu handeln, herabgesetzt war, so
-kann der Richter die Strafe nach freiem Ermessen mildern (Art. 66).
-Vorbehalten sind Massnahmen nach den Artikeln 42–44 und 100bis.
-Art. 12
+nach schweizerischem Recht die Tat die Auslieferung zulässt,
+der Täter jedoch nicht ausgeliefert wird.
 
-Ausnahme
+2 Ist der Täter nicht Schweizer und wurde das Verbrechen oder Verge-
 
-Die Bestimmungen der Artikel 10 und 11 sind nicht anwendbar, wenn
-die schwere Störung oder die Beeinträchtigung des Bewusstseins vom
-Täter selbst in der Absicht herbeigeführt wurde, in diesem Zustande
-die strafbare Handlung zu verüben.
+hen nicht gegen einen Schweizer begangen, so ist Absatz 1 nur
+anwendbar, wenn:
+a.
 
-Zweifelhafter
-Geisteszustand
-des
-Beschuldigten
+das Auslieferungsbegehren aus einem Grund abgewiesen wurde, der nicht die Art der Tat betrifft; oder
 
-1 Die Untersuchungs- oder die urteilende Behörde ordnet eine Unter-
+b.
 
-Art. 138
-suchung des Beschuldigten an, wenn sie Zweifel an dessen Zurechnungsfähigkeit hat oder wenn zum Entscheid über die Anordnung
-einer sichernden Massnahme Erhebungen über dessen körperlichen
-oder geistigen Zustand nötig sind.
-2 Die Sachverständigen äussern sich über die Zurechnungsfähigkeit
+der Täter ein besonders schweres Verbrechen begangen hat,
+das von der internationalen Rechtsgemeinschaft geächtet wird.
 
-des Beschuldigten sowie auch darüber, ob und in welcher Form eine
-Massnahme nach den Artikeln 42–44 zweckmässig sei.
-Art. 14–179
-Art. 18
-3. Schuld.
-Vorsatz und
-Fahrlässigkeit
-6
-7
-8
+3 Das Gericht bestimmt die Sanktionen so, dass sie insgesamt für den
+
+Täter nicht schwerer wiegen als die Sanktionen nach dem Recht des
+Begehungsortes.
+4 Der Täter wird, unter Vorbehalt eines krassen Verstosses gegen die
+
+Grundsätze der Bundesverfassung und der EMRK9, in der Schweiz
+wegen der Tat nicht mehr verfolgt, wenn:
+a.
+
+ein ausländisches Gericht ihn endgültig freigesprochen hat;
+
+b.
+
+die Sanktion, zu der er im Ausland verurteilt wurde, vollzogen,
+erlassen oder verjährt ist.
+
+5 Ist der Täter wegen der Tat im Ausland verurteilt worden und wurde
+
+die Strafe im Ausland nur teilweise vollzogen, so rechnet ihm das
+Gericht den vollzogenen Teil auf die auszusprechende Strafe an. Das
+Gericht entscheidet, ob eine im Ausland angeordnete, aber dort nur
+teilweise vollzogene Massnahme fortzusetzen oder auf die in der
+Schweiz ausgesprochene Strafe anzurechnen ist.
+Art. 8
+Begehungsort
+
+1 Ein Verbrechen oder Vergehen gilt als da begangen, wo der Täter es
+
+ausführt oder pflichtwidrig untätig bleibt, und da, wo der Erfolg eingetreten ist.
+2 Der Versuch gilt als da begangen, wo der Täter ihn ausführt, und da,
+
+wo nach seiner Vorstellung der Erfolg hätte eintreten sollen.
+Art. 9
+4. Persönlicher
+Geltungsbereich
+
 9
 
 4
 
-1 Bestimmt es das Gesetz nicht ausdrücklich anders, so ist nur strafbar,
+SR 0.101
 
-wer ein Verbrechen oder ein Vergehen vorsätzlich verübt.
+1 Dieses Gesetz ist nicht anwendbar auf Personen, soweit deren Taten
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777; BBl 1965 I 561).
+nach dem Militärstrafrecht zu beurteilen sind.
+
+Erstes Buch: Allgemeine Bestimmungen
 
 311.0
 
-Bundesgesetz
+2 Für Personen, welche zum Zeitpunkt der Tat das 18. Altersjahr noch
 
-2 Vorsätzlich verübt ein Verbrechen oder ein Vergehen, wer die Tat
+nicht vollendet haben, bleiben die Vorschriften des Jugendstrafgesetzes vom 20. Juni 200310 (JStG) vorbehalten. Sind gleichzeitig eine vor
+und eine nach der Vollendung des 18. Altersjahres begangene Tat zu
+beurteilen, so ist Artikel 3 Absatz 2 JStG anwendbar.11
 
-mit Wissen und Willen ausführt.
-3 Ist die Tat darauf zurückzuführen, dass der Täter die Folge seines
+Zweiter Titel: Strafbarkeit
+Art. 10
+1. Verbrechen
+und Vergehen.
+Begriff
 
-Verhaltens aus pflichtwidriger Unvorsichtigkeit nicht bedacht oder
-darauf nicht Rücksicht genommen hat, so begeht er das Verbrechen
-oder Vergehen fahrlässig. Pflichtwidrig ist die Unvorsichtigkeit, wenn
-der Täter die Vorsicht nicht beobachtet, zu der er nach den Umständen
-und nach seinen persönlichen Verhältnissen verpflichtet ist.
-Art. 19
-Irrige
-Vorstellung
-über den Sachverhalt
+1 Dieses Gesetz unterscheidet die Verbrechen von den Vergehen nach
 
-1 Handelt der Täter in einer irrigen Vorstellung über den Sachverhalt,
+der Schwere der Strafen, mit der die Taten bedroht sind.
+2 Verbrechen
 
-so beurteilt der Richter die Tat zugunsten des Täters nach dem Sachverhalte, den sich der Täter vorgestellt hat.
-2 Hätte der Täter den Irrtum bei pflichtgemässer Vorsicht vermeiden
+sind Taten, die mit Freiheitsstrafe von mehr als drei
+Jahren bedroht sind.
 
-können, so ist er wegen Fahrlässigkeit strafbar, wenn die fahrlässige
-Verübung der Tat mit Strafe bedroht ist.
-Art. 20
-Rechtsirrtum
+3 Vergehen sind Taten, die mit Freiheitsstrafe bis zu drei Jahren oder
 
-Hat der Täter aus zureichenden Gründen angenommen, er sei zur Tat
-berechtigt, so kann der Richter die Strafe nach freiem Ermessen mildern (Art. 66) oder von einer Bestrafung Umgang nehmen.
+mit Geldstrafe bedroht sind.
+Art. 11
+Begehen durch
+Unterlassen
 
-4. Versuch.
-Unvollendeter
-Versuch.
-Rücktritt
+1 Ein
 
-1 Führt der Täter, nachdem er mit der Ausführung eines Verbrechens
+Verbrechen oder Vergehen kann auch durch pflichtwidriges
+Untätigbleiben begangen werden.
 
-Art. 21
-oder eines Vergehens begonnen hat, die strafbare Tätigkeit nicht zu
-Ende, so kann er milder bestraft werden (Art. 65).
-2 Führt er aus eigenem Antriebe die strafbare Tätigkeit nicht zu Ende,
+2 Pflichtwidrig
 
-so kann der Richter von einer Bestrafung wegen des Versuches
-Umgang nehmen.
-Art. 22
-Vollendeter
-Versuch.
-Tätige Reue
+untätig bleibt, wer die Gefährdung oder Verletzung
+eines strafrechtlich geschützten Rechtsgutes nicht verhindert, obwohl
+er aufgrund seiner Rechtstellung dazu verpflichtet ist, namentlich auf
+Grund:
+a.
 
-1 Wird die strafbare Tätigkeit zu Ende geführt, tritt aber der zur Voll-
+des Gesetzes;
 
-endung des Verbrechens oder des Vergehens gehörende Erfolg nicht
-ein, so kann der Täter milder bestraft werden (Art. 65).
-2 Hat der Täter aus eigenem Antriebe zum Nichteintritt des Erfolges
+b.
 
-beigetragen oder den Eintritt des Erfolges verhindert, so kann der
-Richter die Strafe nach freiem Ermessen mildern (Art. 66).
-Art. 23
-Untauglicher
-Versuch
+eines Vertrages;
 
-1 Ist das Mittel, womit jemand ein Verbrechen oder ein Vergehen aus-
+c.
 
-zuführen versucht, oder der Gegenstand, woran er es auszuführen versucht, derart, dass die Tat mit einem solchen Mittel oder an einem sol5
+einer freiwillig eingegangenen Gefahrengemeinschaft; oder
+
+d.
+
+der Schaffung einer Gefahr.
+
+3 Wer pflichtwidrig untätig bleibt, ist gestützt auf den entsprechenden
+
+Tatbestand nur dann strafbar, wenn ihm nach den Umständen der Tat
+derselbe Vorwurf gemacht werden kann, wie wenn er die Tat durch ein
+aktives Tun begangen hätte.
+4 Das Gericht kann die Strafe mildern.
+
+Art. 12
+2. Vorsatz und
+Fahrlässigkeit.
+Begriffe
+
+10
+11
+
+1 Bestimmt es das Gesetz nicht ausdrücklich anders, so ist nur strafbar,
+
+wer ein Verbrechen oder Vergehen vorsätzlich begeht.
+
+SR 311.1
+Fassung gemäss Art. 44 Ziff. 1 des Jugendstrafgesetzes vom 20. Juni 2003, in Kraft seit
+1. Jan. 2007 (SR 311.1).
+
+5
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-chen Gegenstande überhaupt nicht ausgeführt werden könnte, so kann
-der Richter die Strafe nach freiem Ermessen mildern (Art. 66).
-2 Handelt der Täter aus Unverstand, so kann der Richter von einer
+2 Vorsätzlich begeht ein Verbrechen oder Vergehen, wer die Tat mit
 
-Bestrafung Umgang nehmen.
+Wissen und Willen ausführt. Vorsätzlich handelt bereits, wer die
+Verwirklichung der Tat für möglich hält und in Kauf nimmt.
+3 Fahrlässig
+
+begeht ein Verbrechen oder Vergehen, wer die Folge
+seines Verhaltens aus pflichtwidriger Unvorsichtigkeit nicht bedenkt
+oder darauf nicht Rücksicht nimmt. Pflichtwidrig ist die Unvorsichtigkeit, wenn der Täter die Vorsicht nicht beachtet, zu der er nach den
+Umständen und nach seinen persönlichen Verhältnissen verpflichtet
+ist.
+Art. 13
+
+Sachverhaltsirrtum
+
+1 Handelt der Täter in einer irrigen Vorstellung über den Sachverhalt,
+
+so beurteilt das Gericht die Tat zu Gunsten des Täters nach dem Sachverhalt, den sich der Täter vorgestellt hat.
+2 Hätte der Täter den Irrtum bei pflichtgemässer Vorsicht vermeiden
+
+können, so ist er wegen Fahrlässigkeit strafbar, wenn die fahrlässige
+Begehung der Tat mit Strafe bedroht ist.
+Art. 14
+3. Rechtmässige
+Handlungen
+und Schuld.
+Gesetzlich
+erlaubte
+Handlung
+
+Wer handelt, wie es das Gesetz gebietet oder erlaubt, verhält sich
+rechtmässig, auch wenn die Tat nach diesem oder einem andern Gesetz
+mit Strafe bedroht ist.
+
+Art. 15
+Rechtfertigende
+Notwehr
+
+Wird jemand ohne Recht angegriffen oder unmittelbar mit einem
+Angriff bedroht, so ist der Angegriffene und jeder andere berechtigt,
+den Angriff in einer den Umständen angemessenen Weise abzuwehren.
+
+Entschuldbare
+Notwehr
+
+1 Überschreitet der Abwehrende die Grenzen der Notwehr nach Arti-
+
+Art. 16
+kel 15, so mildert das Gericht die Strafe.
+2 Überschreitet
+
+der Abwehrende die Grenzen der Notwehr in entschuldbarer Aufregung oder Bestürzung über den Angriff, so handelt
+er nicht schuldhaft.
+Art. 17
+
+Rechtfertigender
+Notstand
+
+6
+
+Wer eine mit Strafe bedrohte Tat begeht, um ein eigenes oder das
+Rechtsgut einer anderen Person aus einer unmittelbaren, nicht anders
+abwendbaren Gefahr zu retten, handelt rechtmässig, wenn er dadurch
+höherwertige Interessen wahrt.
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+Art. 18
+Entschuldbarer
+Notstand
+
+1 Wer eine mit Strafe bedrohte Tat begeht, um sich oder eine andere
+
+Person aus einer unmittelbaren, nicht anders abwendbaren Gefahr für
+Leib, Leben, Freiheit, Ehre, Vermögen oder andere hochwertige Güter
+zu retten, wird milder bestraft, wenn ihm zuzumuten war, das gefährdete Gut preiszugeben.
+2 War dem Täter nicht zuzumuten, das gefährdete Gut preiszugeben, so
+
+handelt er nicht schuldhaft.
+Art. 19
+Schuldunfähigkeit und
+verminderte
+Schuldfähigkeit
+
+1 War der Täter zur Zeit der Tat nicht fähig, das Unrecht seiner Tat
+
+einzusehen oder gemäss dieser Einsicht zu handeln, so ist er nicht
+strafbar.
+2 War der Täter zur Zeit der Tat nur teilweise fähig, das Unrecht seiner
+
+Tat einzusehen oder gemäss dieser Einsicht zu handeln, so mildert das
+Gericht die Strafe.
+3 Es können indessen Massnahmen nach den Artikeln 59–61, 63, 64,
+
+67 und 67b getroffen werden.
+4 Konnte der Täter die Schuldunfähigkeit oder die Verminderung der
+
+Schuldfähigkeit vermeiden und dabei die in diesem Zustand begangene Tat voraussehen, so sind die Absätze 1–3 nicht anwendbar.
+Art. 20
+Zweifelhafte
+Schuldfähigkeit
+
+Besteht ernsthafter Anlass, an der Schuldfähigkeit des Täters zu zweifeln, so ordnet die Untersuchungsbehörde oder das Gericht die sachverständige Begutachtung durch einen Sachverständigen an.
+Art. 21
+
+Irrtum über die
+Rechtswidrigkeit
+
+Wer bei Begehung der Tat nicht weiss und nicht wissen kann, dass er
+sich rechtswidrig verhält, handelt nicht schuldhaft. War der Irrtum vermeidbar, so mildert das Gericht die Strafe.
+
+4. Versuch.
+Strafbarkeit
+des Versuchs
+
+1 Führt der Täter, nachdem er mit der Ausführung eines Verbrechens
+
+Art. 22
+oder Vergehens begonnen hat, die strafbare Tätigkeit nicht zu Ende
+oder tritt der zur Vollendung der Tat gehörende Erfolg nicht ein oder
+kann dieser nicht eintreten, so kann das Gericht die Strafe mildern.
+2 Verkennt der Täter aus grobem Unverstand, dass die Tat nach der Art
+des Gegenstandes oder des Mittels, an oder mit dem er sie ausführen
+will, überhaupt nicht zur Vollendung gelangen kann, so bleibt er straflos.
+
+7
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 23
+Rücktritt und
+tätige Reue
+
+1 Führt der Täter aus eigenem Antrieb die strafbare Tätigkeit nicht zu
+
+Ende oder trägt er dazu bei, die Vollendung der Tat zu verhindern, so
+kann das Gericht die Strafe mildern oder von einer Bestrafung absehen.
+2 Sind an einer Tat mehrere Täter oder Teilnehmer beteiligt, so kann
+
+das Gericht die Strafe dessen mildern oder von der Bestrafung dessen
+absehen, der aus eigenem Antrieb dazu beiträgt, die Vollendung der
+Tat zu verhindern.
+3 Das Gericht kann die Strafe auch mildern oder von der Bestrafung
+
+absehen, wenn der Rücktritt des Täters oder des Teilnehmers die
+Vollendung der Tat verhindert hätte, diese aber aus anderen Gründen
+ausbleibt.
+4 Bemüht sich einer von mehreren Tätern oder Teilnehmern aus eige-
+
+nem Antrieb ernsthaft, die Vollendung der Tat zu verhindern, so kann
+das Gericht seine Strafe mildern oder von seiner Bestrafung absehen,
+wenn die Tat unabhängig von seinem Tatbeitrag begangen wird.
 Art. 24
 5. Teilnahme.
 Anstiftung
 
-1 Wer jemanden zu dem von ihm verübten Verbrechen oder Vergehen
+1 Wer jemanden vorsätzlich zu dem von diesem verübten Verbrechen
 
-vorsätzlich bestimmt hat, wird nach der Strafandrohung, die auf den
-Täter Anwendung findet, bestraft.
+oder Vergehen bestimmt hat, wird nach der Strafandrohung, die auf
+den Täter Anwendung findet, bestraft.
 2 Wer jemanden zu einem Verbrechen zu bestimmen versucht, wird
 
 wegen Versuchs dieses Verbrechens bestraft.
 Art. 25
 Gehilfenschaft
 
-Wer zu einem Verbrechen oder zu einem Vergehen vorsätzlich Hilfe
-leistet, kann milder bestraft werden (Art. 65).
+Wer zu einem Verbrechen oder Vergehen vorsätzlich Hilfe leistet,
+wird milder bestraft.
 Art. 26
+
+Teilnahme am
+Sonderdelikt
+
+Wird die Strafbarkeit durch eine besondere Pflicht des Täters begründet oder erhöht, so wird der Teilnehmer, dem diese Pflicht nicht
+obliegt, milder bestraft.
+Art. 27
 
 Persönliche
 Verhältnisse
 
-Besondere persönliche Verhältnisse, Eigenschaften und Umstände, die
-die Strafbarkeit erhöhen, vermindern oder ausschliessen, werden bei
-dem Täter, dem Anstifter und dem Gehilfen berücksichtigt, bei dem
-sie vorliegen.
-Art. 2710
+8
 
+Besondere persönliche Verhältnisse, Eigenschaften und Umstände,
+welche die Strafbarkeit erhöhen, vermindern oder ausschliessen, werden bei dem Täter oder Teilnehmer berücksichtigt, bei dem sie vorliegen.
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+Art. 28
 6. Strafbarkeit
 der Medien
 
@@ -387,19 +607,7 @@ die für die Veröffentlichung verantwortliche Person als Täter strafbar.
 4 Die wahrheitsgetreue Berichterstattung über öffentliche Verhandlun-
 
 gen und amtliche Mitteilungen einer Behörde ist straflos.
-
-10
-
-6
-
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
-(AS 1998 852 856; BBl 1996 IV 525).
-
-311.0
-
-Bundesgesetz
-
-Art. 27bis11
+Art. 28a
 Quellenschutz
 
 1 Verweigern Personen, die sich beruflich mit der Veröffentlichung
@@ -416,169 +624,26 @@ das Zeugnis erforderlich ist, um eine Person aus einer unmittelbaren Gefahr für
 
 b.12 ohne das Zeugnis ein Tötungsdelikt im Sinne der Artikel 111–
 113 oder ein anderes Verbrechen, das mit einer Mindeststrafe
-von drei Jahren Zuchthaus bedroht ist, oder eine Straftat nach
-den Artikeln 187, 189–191, 197 Ziffer 3, 260ter, 260quinquies,
+von drei Jahren Freiheitsstrafe bedroht ist, oder eine Straftat
+nach den Artikeln 187, 189–191, 197 Ziffer 3, 260ter, 260quinquies,
 305bis, 305ter und 322ter–322septies des vorliegenden Gesetzes
 sowie nach Artikel 19 Ziffer 2 des Betäubungsmittelgesetzes
 vom 3. Oktober 195113 nicht aufgeklärt werden oder der einer
 solchen Tat Beschuldigte nicht ergriffen werden kann.
-Art. 28
-7. Strafantrag.
-Antragsrecht
-
-1 Ist eine Tat nur auf Antrag strafbar, so kann jeder, der durch sie ver-
-
-letzt worden ist, die Bestrafung des Täters beantragen.
-2 Ist der Verletzte handlungsunfähig, so ist sein gesetzlicher Vertreter
-
-zum Antrage berechtigt. Ist er bevormundet, so steht das Antragsrecht
-auch der Vormundschaftsbehörde zu.
-3 Ist der Verletzte 18 Jahre alt und urteilsfähig, so ist auch er zum
-
-Antrage berechtigt.
-4 Stirbt ein Verletzter, ohne dass er den Strafantrag gestellt oder auf
-
-den Strafantrag ausdrücklich verzichtet hat, so steht das Antragsrecht
-jedem Angehörigen zu.
-5 Hat der Antragsberechtigte ausdrücklich auf den Antrag verzichtet,
-
-so ist der Verzicht endgültig.
 Art. 29
-Frist
+7. Vertretungsverhältnisse
 
-11
 12
 13
 
-Das Antragsrecht erlischt nach Ablauf von drei Monaten. Die Frist
-beginnt mit dem Tag, in welchem dem Antragsberechtigten der Täter
-bekannt wird.
-Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
-(AS 1998 852 856; BBl 1996 IV 525).
+Eine besondere Pflicht, deren Verletzung die Strafbarkeit begründet
+oder erhöht, und die nur der juristischen Person, der Gesellschaft oder
+der Einzelfirma obliegt, wird einer natürlichen Person zugerechnet,
+wenn diese handelt:
+
 Fassung gemäss Ziff. I 1 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
 in Kraft seit 1. Okt. 2003 (AS 2003 3043 3047; BBl 2002 5390).
 SR 812.121
-
-7
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Art. 30
-Unteilbarkeit
-
-Stellt ein Antragsberechtigter gegen einen an der Tat Beteiligten Strafantrag, so sind alle Beteiligten zu verfolgen.
-Art. 31
-
-Rückzug
-
-1 Der Berechtigte kann seinen Strafantrag zurückziehen, solange das
-
-Urteil erster Instanz noch nicht verkündet ist.
-2 Wer seinen Strafantrag zurückgezogen hat, kann ihn nicht nochmals
-
-stellen.
-3 Zieht der Berechtigte seinen Strafantrag gegenüber einem Beschul-
-
-digten zurück, so gilt der Rückzug für alle Beschuldigten.
-4 Erhebt ein Beschuldigter gegen den Rückzug des Strafantrages Ein-
-
-spruch, so gilt der Rückzug für ihn nicht.
-Art. 32
-8. Rechtmässige
-Handlungen.
-Gesetz, Amtsoder Berufspflicht
-
-Die Tat, die das Gesetz oder eine Amts- oder Berufspflicht gebietet,
-oder die das Gesetz für erlaubt oder straflos erklärt, ist kein Verbrechen oder Vergehen.
-
-Notwehr
-
-1 Wird jemand ohne Recht angegriffen oder unmittelbar mit einem Angrif-
-
-Art. 33
-fe bedroht, so ist der Angegriffene und jeder andere berechtigt, den
-Angriff in einer den Umständen angemessenen Weise abzuwehren.
-2 Überschreitet der Abwehrende die Grenzen der Notwehr, so mildert
-
-der Richter die Strafe nach freiem Ermessen (Art. 66). Überschreitet
-der Abwehrende die Grenzen der Notwehr in entschuldbarer Aufregung oder Bestürzung über den Angriff, so bleibt er straflos.
-Art. 34
-Notstand
-
-1. Die Tat, die jemand begeht, um sein Gut, namentlich Leben, Leib,
-Freiheit, Ehre, Vermögen, aus einer unmittelbaren, nicht anders
-abwendbaren Gefahr zu erretten, ist straflos, wenn die Gefahr vom
-Täter nicht verschuldet ist und ihm den Umständen nach nicht zugemutet werden konnte, das gefährdete Gut preiszugeben.
-Ist die Gefahr vom Täter verschuldet, oder konnte ihm den Umständen
-nach zugemutet werden, das gefährdete Gut preiszugeben, so mildert
-der Richter die Strafe nach freiem Ermessen (Art. 66).
-2. Die Tat, die jemand begeht, um das Gut eines andern, namentlich
-Leben, Leib, Freiheit, Ehre, Vermögen, aus einer unmittelbaren, nicht
-anders abwendbaren Gefahr zu erretten, ist straflos. Konnte der Täter
-erkennen, dass dem Gefährdeten die Preisgabe des gefährdeten Gutes
-
-8
-
-311.0
-
-Bundesgesetz
-
-zuzumuten war, so mildert der Richter die Strafe nach freiem Ermessen (Art. 66).
-
-Dritter Titel: Strafen, sichernde und andere Massnahmen
-Erster Abschnitt: Die einzelnen Strafen und Massnahmen
-Art. 3514
-1. Freiheitsstrafen.
-Zuchthausstrafe
-
-Die Zuchthausstrafe ist die schwerste Freiheitsstrafe. Ihre kürzeste
-Dauer ist ein Jahr, die längste Dauer 20 Jahre. Wo das Gesetz es
-besonders bestimmt, ist sie lebenslänglich.
-Art. 3615
-
-Gefängnisstrafe
-
-Die kürzeste Dauer der Gefängnisstrafe ist drei Tage. Wo das Gesetz
-nicht ausdrücklich anders bestimmt, ist die längste Dauer drei Jahre.
-Art. 3716 17
-
-Vollzug der
-Zuchthaus- und
-Gefängnisstrafe
-
-1. Der Vollzug der Zuchthaus- und Gefängnisstrafen soll erziehend
-auf den Gefangenen einwirken und ihn auf den Wiedereintritt in das
-bürgerliche Leben vorbereiten. Er soll zudem darauf hinwirken, dass
-das Unrecht, das dem Geschädigten zugefügt wurde, wiedergutgemacht wird.18
-Der Gefangene ist zur Arbeit verpflichtet, die ihm zugewiesen wird. Er
-soll womöglich mit Arbeiten beschäftigt werden, die seinen Fähigkeiten entsprechen und die ihn in den Stand setzen, in der Freiheit seinen
-Unterhalt zu erwerben.
-2. Zuchthaus- und Gefängnisstrafen können in der gleichen Anstalt vollzogen werden. Diese ist, unter Vorbehalt von Sonderbestimmungen dieses
-Gesetzes, von den andern im Gesetz genannten Anstalten zu trennen.
-Der Verurteilte, der innerhalb der letzten fünf Jahre vor der Tat weder
-eine Zuchthausstrafe noch eine Gefängnisstrafe von mehr als drei
-Monaten verbüsst hat und noch nie in eine Anstalt gemäss Artikel 42
-oder 91 Ziffer 2 eingewiesen war, ist in eine Anstalt für Erstmalige
-einzuweisen. Er kann in eine andere Anstalt eingewiesen werden,
-
-14
-15
-16
-17
-18
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Siehe jedoch die V (2) vom 6. Dez. 1982 zum Schweizerischen Strafgesetzbuch
-(SR 311.02).
-Fassung gemäss Anhang Ziff. 1 des BG vom 4. Okt. 1991 über die Hilfe an Opfer von
-Straftaten (Opferhilfegesetz), in Kraft seit 1. Jan. 1993 (SR 312.5).
 
 9
 
@@ -586,83 +651,136 @@ Straftaten (Opferhilfegesetz), in Kraft seit 1. Jan. 1993 (SR 312.5).
 
 Schweizerisches Strafgesetzbuch
 
-wenn besondere Umstände wie Gemeingefährlichkeit, ernsthafte
-Fluchtgefahr oder besondere Gefahr der Verleitung anderer zu strafbaren Handlungen vorliegen.
-Die zuständige Behörde kann ausnahmsweise einen Rückfälligen in
-eine Anstalt für Erstmalige einweisen, wenn dies notwendig ist und
-dem erzieherischen Zweck der Strafe entspricht.
-3. Der Gefangene wird während der ersten Stufe des Vollzuges in Einzelhaft gehalten. Die Anstaltsleitung kann mit Rücksicht auf den körperlichen oder geistigen Zustand des Gefangenen davon absehen. Sie
-kann ihn auch später wieder in Einzelhaft zurückversetzen, wenn sein
-Zustand oder der Zweck des Vollzugs dies erfordert.
-Gefangene, die mindestens die Hälfte der Strafzeit, bei lebenslänglicher Zuchthausstrafe mindestens zehn Jahre verbüsst und sich
-bewährt haben, können in freier geführte Anstalten oder Anstaltsabteilungen eingewiesen oder auch ausserhalb der Strafanstalten
-beschäftigt werden. Diese Erleichterungen können auch anderen
-Gefangenen gewährt werden, wenn ihr Zustand es erfordert.
-Die Kantone regeln Voraussetzungen und Umfang der Erleichterungen, die stufenweise dem Gefangenen gewährt werden können.
-Art. 37bis19
-Vollzug kurzer
-Gefängnisstrafen
+a.
 
-1. Ist für strafbare Handlungen des Verurteilten eine Gefängnisstrafe
-von nicht mehr als drei Monaten zu vollziehen, so sind die Bestimmungen über die Haft anwendbar.
-Für gleichzeitig vollziehbare Strafen bleibt Artikel 397bis Absatz 1 Buchstabe a vorbehalten, ebenso für Gesamtstrafen und Zusatzstrafen.
-2. Ist von einer längeren Gefängnisstrafe des Verurteilten infolge der
-Anrechnung von Untersuchungshaft oder aus andern Gründen nur eine
-Reststrafe von nicht mehr als drei Monaten zu vollziehen, so bestimmt
-die Vollzugsbehörde, ob er in eine Anstalt zum Vollzug von Haftstrafen einzuweisen sei.
-Die Vollzugsgrundsätze des Artikels 37 bleiben in der Regel sinngemäss anwendbar.
-3. Der Gefangene ist in jedem Fall zur Arbeit verpflichtet, die ihm
-zugewiesen wird.
+als Organ oder als Mitglied eines Organs einer juristischen
+Person;
 
-19
+b.
+
+als Gesellschafter;
+
+c.
+
+als Mitarbeiter mit selbständigen Entscheidungsbefugnissen in
+seinem Tätigkeitsbereich einer juristischen Person, einer
+Gesellschaft oder einer Einzelfirma; oder
+
+d.
+
+ohne Organ, Mitglied eines Organs, Gesellschafter oder Mitarbeiter zu sein, als tatsächlicher Leiter.
+
+Art. 30
+8. Strafantrag.
+Antragsrecht
+
+1 Ist eine Tat nur auf Antrag strafbar, so kann jede Person, die durch
+
+sie verletzt worden ist, die Bestrafung des Täters beantragen.
+2 Ist
+
+die verletzte Person handlungsunfähig, so ist ihr gesetzlicher
+Vertreter zum Antrag berechtigt. Ist sie bevormundet, so steht das
+Antragsrecht auch der Vormundschaftsbehörde zu.
+
+3 Ist die verletzte Person unmündig oder entmündigt, so ist auch sie
+
+zum Antrag berechtigt, wenn sie urteilsfähig ist.
+4 Stirbt die verletzte Person, ohne dass sie den Strafantrag gestellt oder
+
+auf den Strafantrag ausdrücklich verzichtet hat, so steht das Antragsrecht jedem Angehörigen zu.
+5 Hat
+
+eine antragsberechtigte Person ausdrücklich auf den Antrag
+verzichtet, so ist ihr Verzicht endgültig.
+Art. 31
+
+Antragsfrist
+
+Das Antragsrecht erlischt nach Ablauf von drei Monaten. Die Frist
+beginnt mit dem Tag, an welchem der antragsberechtigten Person der
+Täter bekannt wird.
+Art. 32
+
+Unteilbarkeit
+
+Stellt eine antragsberechtigte Person gegen einen an der Tat Beteiligten Strafantrag, so sind alle Beteiligten zu verfolgen.
+
+Rückzug
+
+1 Die antragsberechtigte Person kann ihren Strafantrag zurückziehen,
+
+Art. 33
+solange das Urteil der zweiten kantonalen Instanz noch nicht eröffnet ist.
+2 Wer seinen Strafantrag zurückgezogen hat, kann ihn nicht nochmals
+
+stellen.
+3 Zieht
+
+die antragsberechtigte Person ihren Strafantrag gegenüber
+einem Beschuldigten zurück, so gilt der Rückzug für alle Beschuldigten.
 
 10
 
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+Erstes Buch: Allgemeine Bestimmungen
 
 311.0
 
-Bundesgesetz
+4 Erhebt
 
-Art. 3820
-Bedingte
-Entlassung
+ein Beschuldigter gegen den Rückzug des Strafantrages
+Einspruch, so gilt der Rückzug für ihn nicht.
 
-1. Hat der zu Zuchthaus oder Gefängnis Verurteilte zwei Drittel der
-Strafe, bei Gefängnis mindestens drei Monate, verbüsst, so kann ihn
-die zuständige Behörde bedingt entlassen, wenn sein Verhalten während des Strafvollzuges nicht dagegen spricht und anzunehmen ist, er
-werde sich in der Freiheit bewähren.
-Hat ein zu lebenslänglicher Zuchthausstrafe Verurteilter 15 Jahre
-erstanden, so kann ihn die zuständige Behörde bedingt entlassen.
-Die zuständige Behörde prüft von Amtes wegen, ob der Gefangene
-bedingt entlassen werden kann. Sie holt einen Bericht der Anstaltsleitung ein. Sie hört den Verurteilten an, wenn er kein Gesuch gestellt
-hat oder wenn auf Gesuch hin eine bedingte Entlassung nicht ohne
-weiteres gegeben ist.
-2. Die zuständige Behörde bestimmt dem bedingt Entlassenen eine
-Probezeit, während der er unter Schutzaufsicht gestellt werden kann.
-Diese Probezeit beträgt mindestens ein und höchstens fünf Jahre. Wird
-ein zu lebenslänglicher Zuchthausstrafe Verurteilter bedingt entlassen,
-so beträgt die Probezeit fünf Jahre.
-3. Die zuständige Behörde kann dem bedingt Entlassenen Weisungen
-über sein Verhalten während der Probezeit erteilen, insbesondere über
-Berufsausübung, Aufenthalt, ärztliche Betreuung, Verzicht auf alkoholische Getränke und Schadensdeckung.
-4. Begeht der Entlassene während der Probezeit eine strafbare Handlung, für die er zu einer drei Monate übersteigenden und unbedingt zu
-vollziehenden Freiheitsstrafe verurteilt wird, so ordnet die zuständige
-Behörde die Rückversetzung an. Wird der Entlassene zu einer milderen oder zu einer bedingt zu vollziehenden Strafe verurteilt, so kann
-die zuständige Behörde von der Rückversetzung Umgang nehmen.
-Handelt der Entlassene trotz förmlicher Mahnung der zuständigen
-Behörde einer ihm erteilten Weisung zuwider, entzieht er sich beharrlich der Schutzaufsicht oder täuscht er in anderer Weise das auf ihn
-gesetzte Vertrauen, so ordnet die zuständige Behörde die Rückversetzung an. In leichten Fällen kann sie davon Umgang nehmen.
-Die Haft während des Rückversetzungsverfahrens ist auf den noch zu
-verbüssenden Strafrest anzurechnen.
-Wird von der Rückversetzung Umgang genommen, so kann die
-zuständige Behörde den Entlassenen verwarnen, ihm weitere Weisungen erteilen und die Probezeit höchstens um die Hälfte der ursprünglich festgesetzten Dauer verlängern.
+Dritter Titel: Strafen und Massnahmen
+Erstes Kapitel: Strafen
+Erster Abschnitt:
+Geldstrafe, gemeinnützige Arbeit, Freiheitsstrafe
+Art. 34
+1. Geldstrafe.
+Bemessung
 
-20
+1 Bestimmt es das Gesetz nicht anders, so beträgt die Geldstrafe höch-
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+stens 360 Tagessätze. Das Gericht bestimmt deren Zahl nach dem
+Verschulden des Täters.
+2 Ein Tagessatz beträgt höchstens 3000 Franken. Das Gericht bestimmt
+
+die Höhe des Tagessatzes nach den persönlichen und wirtschaftlichen
+Verhältnissen des Täters im Zeitpunkt des Urteils, namentlich nach
+Einkommen und Vermögen, Lebensaufwand, allfälligen Familien- und
+Unterstützungspflichten sowie nach dem Existenzminimum.
+3 Die Behörden des Bundes, der Kantone und der Gemeinden geben
+
+die für die Bestimmung des Tagessatzes erforderlichen Auskünfte.
+4 Zahl und Höhe der Tagessätze sind im Urteil festzuhalten.
+
+Art. 35
+Vollzug
+
+1 Die Vollzugsbehörde bestimmt dem Verurteilten eine Zahlungsfrist
+
+von einem bis zu zwölf Monaten. Sie kann Ratenzahlung anordnen
+und auf Gesuch die Fristen verlängern.
+2 Besteht der begründete Verdacht, dass der Verurteilte sich der Voll-
+
+streckung der Geldstrafe entziehen wird, so kann die Vollzugsbehörde
+die sofortige Bezahlung oder eine Sicherheitsleistung verlangen.
+3 Bezahlt der Verurteilte die Geldstrafe nicht fristgemäss, so ordnet die
+
+Vollzugsbehörde die Betreibung an, wenn davon ein Ergebnis zu
+erwarten ist.
+Art. 36
+Ersatzfreiheitsstrafe
+
+1 Soweit der Verurteilte die Geldstrafe nicht bezahlt und sie auf dem
+
+Betreibungsweg (Art. 35 Abs. 3) uneinbringlich ist, tritt an die Stelle
+der Geldstrafe eine Freiheitsstrafe. Ein Tagessatz entspricht einem Tag
+Freiheitsstrafe. Die Ersatzfreiheitsstrafe entfällt, soweit die Geldstrafe
+nachträglich bezahlt wird.
+2 Wurde die Geldstrafe durch eine Verwaltungsbehörde verhängt, so
+
+entscheidet das Gericht über die Ersatzfreiheitsstrafe.
 
 11
 
@@ -670,101 +788,125 @@ Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
 
 Schweizerisches Strafgesetzbuch
 
-Trifft eine durch den Entscheid über die Rückversetzung vollziehbar
-gewordene Reststrafe mit dem Vollzug einer Massnahme nach Artikel
-43, 44 oder 100bis zusammen, so ist der Vollzug aufzuschieben.
-Der Vollzug der Reststrafe kann nicht mehr angeordnet werden, wenn
-seit Ablauf der Probezeit fünf Jahre verstrichen sind.
-5. Bewährt sich der Entlassene bis zum Ablauf der Probezeit, so ist er
-endgültig entlassen.
-Art. 3921 22
-Haftstrafe
+3 Kann der Verurteilte die Geldstrafe nicht bezahlen, weil sich ohne
 
-1. Die Haftstrafe ist die leichteste Freiheitsstrafe. Ihre kürzeste Dauer
-ist ein Tag, die längste Dauer drei Monate.
-Ist im Gesetz neben der Gefängnisstrafe wahlweise Busse angedroht,
-so kann der Richter statt auf Gefängnis auf Haft erkennen.
-2. Die Haftstrafe wird in einer besondern Anstalt vollzogen, jedenfalls
-aber in Räumen, die nicht dem Vollzug anderer Freiheitsstrafen oder
-von Massnahmen dienen.
-3. Der Haftgefangene wird zur Arbeit angehalten. Es ist ihm gestattet,
-sich angemessene Arbeit selbst zu beschaffen. Macht er von dieser
-Befugnis keinen Gebrauch, so ist er zur Leistung der ihm zugewiesenen Arbeit verpflichtet.
-Wenn es die Umstände rechtfertigen, kann er ausserhalb der Anstalt
-mit Arbeit beschäftigt werden, die ihm zugewiesen wird.
-Art. 4023
+sein Verschulden die für die Bemessung des Tagessatzes massgebenden Verhältnisse seit dem Urteil erheblich verschlechtert haben, so
+kann er dem Gericht beantragen, den Vollzug der Ersatzfreiheitsstrafe
+zu sistieren und stattdessen:
+a.
 
-Unterbrechung
-des Vollzuges24
+die Zahlungsfrist bis zu 24 Monaten zu verlängern; oder
 
-1 Der Vollzug einer Freiheitsstrafe darf nur aus wichtigen Gründen
+b.
 
-unterbrochen werden.
-2 Muss der Verurteilte während des Strafvollzuges in eine Heil- oder
+den Tagessatz herabzusetzen; oder
 
-Pflegeanstalt verbracht werden, so wird ihm der Aufenthalt in dieser
-Anstalt auf die Strafe angerechnet. Die zuständige Behörde kann die
-Anrechnung ganz oder teilweise ausschliessen, wenn die Verbringung
-in die Heil- oder Pflegeanstalt wegen Krankheiten oder anderer Ursachen erforderlich wurde, die offenkundig schon vor dem Strafantritt
-bestanden haben. Die Anrechnung unterbleibt, wenn der Verurteilte
-die Verbringung arglistig veranlasst oder soweit er die Verlängerung
-des Aufenthalts in der Anstalt arglistig herbeigeführt hat.
-21
-22
-23
-24
+c.
+
+gemeinnützige Arbeit anzuordnen.
+
+4 Ordnet das Gericht gemeinnützige Arbeit an, so sind die Artikel 37,
+
+38 und 39 Absatz 2 anwendbar.
+5 Soweit der Verurteilte die Geldstrafe trotz verlängerter Zahlungsfrist
+
+oder herabgesetztem Tagessatz nicht bezahlt oder die gemeinnützige
+Arbeit trotz Mahnung nicht leistet, wird die Ersatzfreiheitsstrafe vollzogen.
+Art. 37
+2. Gemeinnützige Arbeit.
+Inhalt
+
+1 Das Gericht kann mit Zustimmung des Täters an Stelle einer Frei-
+
+heitsstrafe von weniger als sechs Monaten oder einer Geldstrafe bis zu
+180 Tagessätzen gemeinnützige Arbeit von höchstens 720 Stunden
+anordnen.
+2 Die
+
+gemeinnützige Arbeit ist zu Gunsten sozialer Einrichtungen,
+Werken in öffentlichem Interesse oder hilfsbedürftiger Personen zu
+leisten. Sie ist unentgeltlich.
+Art. 38
+
+Vollzug
+
+Die Vollzugsbehörde bestimmt dem Verurteilten eine Frist von höchstens zwei Jahren, innerhalb der er die gemeinnützige Arbeit zu leisten
+hat.
+
+Umwandlung
+
+1 Soweit der Verurteilte die gemeinnützige Arbeit trotz Mahnung nicht
+
+Art. 39
+entsprechend dem Urteil oder den von der zuständigen Behörde festgelegten Bedingungen und Auflagen leistet, wandelt sie das Gericht in
+Geld- oder Freiheitsstrafe um.
+2 Vier Stunden gemeinnütziger Arbeit entsprechen einem Tagessatz
+
+Geldstrafe oder einem Tag Freiheitsstrafe.
+3 Freiheitsstrafe darf nur angeordnet werden, wenn zu erwarten ist,
+
+dass eine Geldstrafe nicht vollzogen werden kann.
 
 12
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Siehe jedoch die V (2) vom 6. Dez. 1982 zum Schweizerischen Strafgesetzbuch
-(SR 311.02).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
-(AS 1951 1 16; BBl 1949 I 1249).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+Erstes Buch: Allgemeine Bestimmungen
 
 311.0
 
-Bundesgesetz
+Art. 40
+3. Freiheitsstrafe.
+Im Allgemeinen
 
-Art. 4125
-Bedingter
-Strafvollzug
+Die Dauer der Freiheitsstrafe beträgt in der Regel mindestens sechs
+Monate; die Höchstdauer beträgt 20 Jahre. Wo es das Gesetz ausdrücklich bestimmt, dauert die Freiheitsstrafe lebenslänglich.
+Art. 41
 
-1. Der Richter kann den Vollzug einer Freiheitsstrafe von nicht mehr
-als 18 Monaten oder einer Nebenstrafe aufschieben, wenn Vorleben
-und Charakter des Verurteilten erwarten lassen, er werde dadurch von
-weitern Verbrechen oder Vergehen abgehalten, und wenn er den
-gerichtlich oder durch Vergleich festgestellten Schaden, soweit es ihm
-zuzumuten war, ersetzt hat.
-Der Aufschub ist nicht zulässig, wenn der Verurteilte innerhalb der
-letzten fünf Jahre vor der Tat wegen eines vorsätzlich begangenen
-Verbrechens oder Vergehens eine Zuchthaus- oder eine Gefängnisstrafe von mehr als drei Monaten verbüsst hat. Ausländische Urteile
-sind den schweizerischen gleichgestellt, wenn sie den Grundsätzen des
-schweizerischen Rechts nicht widersprechen.
-Schiebt der Richter den Strafvollzug auf, so bestimmt er dem Verurteilten eine Probezeit von zwei bis zu fünf Jahren.
-Beim Zusammentreffen mehrerer Strafen kann der Richter den bedingten Vollzug auf einzelne derselben beschränken.
-2. Der Richter kann den Verurteilten unter Schutzaufsicht stellen. Er
-kann ihm für sein Verhalten während der Probezeit bestimmte Weisungen erteilen, insbesondere über Berufsausübung, Aufenthalt, ärztliche Betreuung, Verzicht auf alkoholische Getränke und Schadensdeckung innerhalb einer bestimmten Frist.
-Die Umstände, die den bedingten Strafvollzug rechtfertigen oder ausschliessen, sowie die Weisungen des Richters sind im Urteil festzuhalten. Der Richter kann die Weisungen nachträglich ändern.
-3. Begeht der Verurteilte während der Probezeit ein Verbrechen oder
-Vergehen, handelt er trotz förmlicher Mahnung des Richters einer ihm
-erteilten Weisung zuwider, entzieht er sich beharrlich der Schutzaufsicht oder täuscht er in anderer Weise das auf ihn gesetzte Vertrauen,
-so lässt der Richter die Strafe vollziehen.
-Wenn begründete Aussicht auf Bewährung besteht, kann der Richter in
-leichten Fällen statt dessen, je nach den Umständen, den Verurteilten
-verwarnen, zusätzliche Massnahmen nach Ziffer 2 anordnen und die
-im Urteil bestimmte Probezeit um höchstens die Hälfte verlängern.
-Bei Verbrechen oder Vergehen während der Probezeit entscheidet der
-dafür zuständige Richter auch über den Vollzug der bedingt aufgeschobenen Strafe oder deren Ersatz durch die vorgesehenen Massnahmen. In den übrigen Fällen ist der Richter zuständig, der den bedingten
-Strafvollzug angeordnet hat.
+Kurze
+unbedingte
+Freiheitsstrafe
 
-25
+1 Das Gericht kann auf eine vollziehbare Freiheitsstrafe von weniger
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+als sechs Monaten nur erkennen, wenn die Voraussetzungen für eine
+bedingte Strafe (Art. 42) nicht gegeben sind und zu erwarten ist, dass
+eine Geldstrafe oder gemeinnützige Arbeit nicht vollzogen werden
+kann.
+2 Es hat diese Strafform näher zu begründen.
+3 Vorbehalten bleibt die Freiheitsstrafe an Stelle einer nicht bezahlten
+
+Geldstrafe (Art. 36) oder nicht geleisteter gemeinnütziger Arbeit
+(Art. 39).
+
+Zweiter Abschnitt:
+Bedingte und teilbedingte Strafen
+Art. 42
+1. Bedingte
+Strafen
+
+1 Das Gericht schiebt den Vollzug einer Geldstrafe, von gemeinnützi-
+
+ger Arbeit oder einer Freiheitsstrafe von mindestens sechs Monaten
+und höchstens zwei Jahren in der Regel auf, wenn eine unbedingte
+Strafe nicht notwendig erscheint, um den Täter von der Begehung
+weiterer Verbrechen oder Vergehen abzuhalten.
+2 Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat zu einer
+
+bedingten oder unbedingten Freiheitsstrafe von mindestens sechs
+Monaten oder zu einer Geldstrafe von mindestens 180 Tagessätzen
+verurteilt, so ist der Aufschub nur zulässig, wenn besonders günstige
+Umstände vorliegen.
+3 Die Gewährung des bedingten Strafvollzuges kann auch verweigert
+
+werden, wenn der Täter eine zumutbare Schadenbehebung unterlassen
+hat.
+4 Eine bedingte Strafe kann mit einer unbedingten Geldstrafe oder mit
+
+einer Busse nach Artikel 106 verbunden werden.14
+
+14
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
 
 13
 
@@ -772,96 +914,128 @@ Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
 
 Schweizerisches Strafgesetzbuch
 
-Trifft eine durch den Widerruf vollziehbar erklärte Strafe mit dem
-Vollzug einer Massnahme nach Artikel 43, 44 oder 100bis zusammen,
-so ist der Strafvollzug aufzuschieben.
-Der Vollzug der aufgeschobenen Strafe kann nicht mehr angeordnet
-werden, wenn seit Ablauf der Probezeit fünf Jahre verstrichen sind.
-4. Bewährt sich der Verurteilte bis zum Ablauf der Probezeit und sind
-die Bussen und die unbedingt ausgesprochenen Nebenstrafen vollzogen, so verfügt die zuständige Behörde des Urteilskantons die
-Löschung des Urteils im Strafregister.
-Art. 4226 27
-2. Sichernde
-Massnahmen.
-Verwahrung von
-Gewohnheitsverbrechern
+Art. 43
+2. Teilbedingte
+Strafen
 
-1. Hat der Täter schon zahlreiche Verbrechen oder Vergehen vorsätzlich verübt und wurde ihm deswegen durch Zuchthaus- oder Gefängnisstrafen oder eine Arbeitserziehungsmassnahme die Freiheit während insgesamt mindestens zwei Jahren entzogen, oder war er an Stelle
-des Vollzugs von Freiheitsstrafen bereits als Gewohnheitsverbrecher
-verwahrt, und begeht er innert fünf Jahren seit der endgültigen Entlassung ein neues vorsätzliches Verbrechen oder Vergehen, das seinen
-Hang zu Verbrechen oder Vergehen bekundet, so kann der Richter an
-Stelle des Vollzuges einer Zuchthaus- oder Gefängnisstrafe Verwahrung anordnen.
-Der Richter lässt den geistigen Zustand des Täters soweit erforderlich
-untersuchen.
-2. Die Verwahrung ist in einer offenen oder geschlossenen Anstalt zu
-vollziehen, jedoch in keinem Falle in einer Anstalt für Erstmalige, in
-einer Haftanstalt, in einer Arbeitserziehungsanstalt oder in einer Trinkerheilanstalt.
-3. Der Verwahrte ist zur Arbeit verpflichtet, die ihm zugewiesen wird.
-Verwahrte, die mindestens die Hälfte der Strafzeit und wenigstens
-zwei Jahre in der Anstalt verbracht und sich dort bewährt haben, können ausserhalb der Anstalt beschäftigt werden. Diese Erleichterung
-kann ausnahmsweise auch andern Verwahrten gewährt werden, wenn
-es ihr Zustand erfordert.
-4. Der Verwahrte bleibt mindestens bis zum Ablauf von zwei Dritteln
-der Strafdauer und wenigstens drei Jahre in der Anstalt. Die vom
-Richter nach Artikel 69 auf die Strafe angerechnete Untersuchungshaft
-ist dabei zu berücksichtigen.
+1 Das Gericht kann den Vollzug einer Geldstrafe, von gemeinnütziger
 
-26
-27
+Arbeit oder einer Freiheitsstrafe von mindestens einem Jahr und
+höchstens drei Jahren nur teilweise aufschieben, wenn dies notwendig
+ist, um dem Verschulden des Täters genügend Rechnung zu tragen.
+2 Der
 
+unbedingt vollziehbare Teil darf die Hälfte der Strafe nicht
+übersteigen.
+
+3 Bei der teilbedingten Freiheitsstrafe muss sowohl der aufgeschobene
+
+wie auch der zu vollziehende Teil mindestens sechs Monate betragen.
+Die Bestimmungen über die Gewährung der bedingten Entlassung
+(Art. 86) sind auf den unbedingt zu vollziehenden Teil nicht anwendbar.
+Art. 44
+3. Gemeinsame
+Bestimmungen.
+Probezeit
+
+1 Schiebt das Gericht den Vollzug einer Strafe ganz oder teilweise auf,
+
+so bestimmt es dem Verurteilten eine Probezeit von zwei bis
+fünf Jahren.
+2 Für
+
+die Dauer der Probezeit kann das Gericht Bewährungshilfe
+anordnen und Weisungen erteilen.
+
+3 Das Gericht erklärt dem Verurteilten die Bedeutung und die Folgen
+
+der bedingten und der teilbedingten Strafe.
+Art. 45
+Bewährung
+
+Hat sich der Verurteilte bis zum Ablauf der Probezeit bewährt, so wird
+die aufgeschobene Strafe nicht mehr vollzogen.
+
+Nichtbewährung
+
+1 Begeht der Verurteilte während der Probezeit ein Verbrechen oder
+
+Art. 46
+Vergehen und ist deshalb zu erwarten, dass er weitere Straftaten verüben wird, so widerruft das Gericht die bedingte Strafe oder den
+bedingten Teil der Strafe. Es kann die Art der widerrufenen Strafe
+ändern, um mit der neuen Strafe in sinngemässer Anwendung von
+Artikel 49 eine Gesamtstrafe zu bilden. Dabei kann es auf eine unbedingte Freiheitsstrafe nur erkennen, wenn die Gesamtstrafe mindestens
+sechs Monate erreicht oder die Voraussetzungen nach Artikel 41
+erfüllt sind.
+2 Ist nicht zu erwarten, dass der Verurteilte weitere Straftaten begehen
+
+wird, so verzichtet das Gericht auf einen Widerruf. Es kann den Verurteilten verwarnen oder die Probezeit um höchstens die Hälfte der im
+Urteil festgesetzten Dauer verlängern. Für die Dauer der verlängerten
+Probezeit kann das Gericht Bewährungshilfe anordnen und Weisungen
+erteilen. Erfolgt die Verlängerung erst nach Ablauf der Probezeit, so
+beginnt sie am Tag der Anordnung.
 14
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Siehe jedoch die V (2) vom 6. Dez. 1982 zum Schweizerischen Strafgesetzbuch
-(SR 311.02).
+Erstes Buch: Allgemeine Bestimmungen
 
 311.0
 
-Bundesgesetz
+3 Das zur Beurteilung des neuen Verbrechens oder Vergehens zustän-
 
-Die zuständige Behörde verfügt auf das Ende der Mindestdauer die
-bedingte Entlassung für drei Jahre, wenn sie annimmt, die Verwahrung
-sei nicht mehr nötig, und stellt den Entlassenen unter Schutzaufsicht.
-Im Falle der Rückversetzung beträgt die Mindestdauer der neuen Verwahrung in der Regel fünf Jahre.
-5. Die Verwahrung kann auf Antrag der zuständigen Behörde vom
-Richter ausnahmsweise schon vor Ende der Mindestdauer von drei
-Jahren aufgehoben werden, wenn kein Grund zur Verwahrung mehr
-besteht und zwei Drittel der Strafdauer abgelaufen sind.
-Art. 4328
-Massnahmen
-an geistig
-Abnormen
+dige Gericht entscheidet auch über den Widerruf.
+4 Entzieht sich der Verurteilte der Bewährungshilfe oder missachtet er
 
-1. Erfordert der Geisteszustand des Täters, der eine vom Gesetz mit
-Zuchthaus oder Gefängnis bedrohte Tat begangen hat, die damit im
-Zusammenhang steht, ärztliche Behandlung oder besondere Pflege und
-ist anzunehmen, dadurch lasse sich die Gefahr weiterer mit Strafe
-bedrohter Taten verhindern oder vermindern, so kann der Richter Einweisung in eine Heil- oder Pflegeanstalt anordnen. Er kann ambulante
-Behandlung anordnen, sofern der Täter für Dritte nicht gefährlich ist.
-Gefährdet der Täter infolge seines Geisteszustandes die öffentliche
-Sicherheit in schwerwiegender Weise, so wird vom Richter seine Verwahrung angeordnet, wenn diese Massnahme notwendig ist, um ihn
-vor weiterer Gefährdung anderer abzuhalten. Die Verwahrung wird in
-einer geeigneten Anstalt vollzogen.
-Der Richter trifft seinen Entscheid auf Grund von Gutachten über den
-körperlichen und geistigen Zustand des Täters und über die Verwahrungs-, Behandlungs- oder Pflegebedürftigkeit.
-2. Wird vom Richter Einweisung in eine Heil- oder Pflegeanstalt oder
-Verwahrung angeordnet, so schiebt er im Falle einer Freiheitsstrafe
-deren Vollzug auf.
-Zwecks ambulanter Behandlung kann der Richter den Vollzug der
-Strafe aufschieben, um der Art der Behandlung Rechnung zu tragen.
-Er kann in diesem Falle entsprechend Artikel 41 Ziffer 2 Weisungen
-erteilen und wenn nötig eine Schutzaufsicht anordnen.
-3. Wird die Behandlung in der Anstalt als erfolglos eingestellt, so entscheidet der Richter, ob und wieweit aufgeschobene Strafen noch vollstreckt werden sollen.
-Erweist sich die ambulante Behandlung als unzweckmässig oder für
-andere gefährlich, erfordert jedoch der Geisteszustand des Täters eine
-ärztliche Behandlung oder besondere Pflege, so wird vom Richter
-Einweisung in eine Heil- oder Pflegeanstalt angeordnet. Ist Behand-
+die Weisungen, so ist Artikel 95 Absätze 3–5 anwendbar.
+5 Der Widerruf darf nicht mehr angeordnet werden, wenn seit dem
 
-28
+Ablauf der Probezeit drei Jahre vergangen sind.
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+Dritter Abschnitt: Strafzumessung
+Art. 47
+1. Grundsatz
+
+1 Das Gericht misst die Strafe nach dem Verschulden des Täters zu. Es
+
+berücksichtigt das Vorleben und die persönlichen Verhältnisse sowie
+die Wirkung der Strafe auf das Leben des Täters.
+2 Das Verschulden wird nach der Schwere der Verletzung oder Gefähr-
+
+dung des betroffenen Rechtsguts, nach der Verwerflichkeit des Handelns, den Beweggründen und Zielen des Täters sowie danach
+bestimmt, wie weit der Täter nach den inneren und äusseren Umständen in der Lage war, die Gefährdung oder Verletzung zu vermeiden.
+Art. 48
+2. Strafmilderung.
+Gründe
+
+Das Gericht mildert die Strafe, wenn:
+a.
+
+der Täter gehandelt hat:
+1. aus achtenswerten Beweggründen,
+2. in schwerer Bedrängnis,
+3. unter dem Eindruck einer schweren Drohung,
+4. auf Veranlassung einer Person, der er Gehorsam schuldet
+oder von der er abhängig ist;
+
+b.
+
+der Täter durch das Verhalten der verletzten Person ernsthaft
+in Versuchung geführt worden ist;
+
+c.
+
+der Täter in einer nach den Umständen entschuldbaren heftigen Gemütsbewegung oder unter grosser seelischer Belastung
+gehandelt hat;
+
+d.
+
+der Täter aufrichtige Reue betätigt, namentlich den Schaden,
+soweit es ihm zuzumuten war, ersetzt hat;
+
+e.
+
+das Strafbedürfnis in Anbetracht der seit der Tat verstrichenen
+Zeit deutlich vermindert ist und der Täter sich in dieser Zeit
+wohl verhalten hat.
 
 15
 
@@ -869,94 +1043,111 @@ Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
 
 Schweizerisches Strafgesetzbuch
 
-lung in einer solchen Anstalt unnötig, so entscheidet der Richter, ob
-und wieweit aufgeschobene Strafen noch vollstreckt werden sollen.
-An Stelle des Strafvollzugs kann der Richter eine andere sichernde
-Massnahme anordnen, wenn deren Voraussetzungen erfüllt sind.
-4. Die zuständige Behörde beschliesst die Aufhebung der Massnahme,
-wenn ihr Grund weggefallen ist.
-Ist der Grund der Massnahme nicht vollständig weggefallen, so kann
-die zuständige Behörde eine probeweise Entlassung aus der Anstalt
-oder der Behandlung anordnen. Sie kann den Entlassenen unter
-Schutzaufsicht stellen. Probezeit und Schutzaufsicht werden von ihr
-aufgehoben, wenn sie nicht mehr nötig sind.
-Die zuständige Behörde hat ihren Beschluss dem Richter vor der Entlassung mitzuteilen.
-5. Der Richter entscheidet nach Anhören des Arztes, ob und wieweit
-aufgeschobene Strafen im Zeitpunkt der Entlassung aus der Anstalt
-oder nach Beendigung der Behandlung noch vollstreckt werden sollen.
-Er kann insbesondere vom Strafvollzug ganz absehen, wenn zu
-befürchten ist, dass dieser den Erfolg der Massnahme erheblich gefährdet.
-Die Dauer des Freiheitsentzugs durch Vollzug der Massnahme in einer
-Anstalt ist auf die Dauer einer bei ihrer Anordnung aufgeschobenen
-Strafe anzurechnen.
-Die zuständige Behörde äussert sich bei der Mitteilung ihres Beschlusses zur Frage, ob sie der Ansicht ist, der Vollzug von Strafen sei für
-den Entlassenen nachteilig.
-Art. 4429
-Behandlung
-von Trunk- und
-Rauschgiftsüchtigen
+Art. 48a
+Wirkung
 
-1. Ist der Täter trunksüchtig und steht die von ihm begangene Tat
-damit im Zusammenhang, so kann der Richter seine Einweisung in
-eine Trinkerheilanstalt oder, wenn nötig, in eine andere Heilanstalt
-anordnen, um die Gefahr künftiger Verbrechen oder Vergehen zu verhüten. Der Richter kann auch ambulante Behandlung anordnen. Artikel 43 Ziffer 2 ist entsprechend anwendbar.
-Der Richter holt, soweit erforderlich, ein Gutachten über den körperlichen und geistigen Zustand des Täters sowie über die Zweckmässigkeit der Behandlung ein.
-2. Die Trinkerheilanstalt ist von den übrigen Anstalten dieses Gesetzes getrennt zu führen.
-3. Zeigt sich, dass der Eingewiesene nicht geheilt werden kann oder
-sind die Voraussetzungen der bedingten Entlassung nach zwei Jahren
+1 Mildert das Gericht die Strafe, so ist es nicht an die angedrohte
 
-29
+Mindeststrafe gebunden.
+2 Das Gericht kann auf eine andere als die angedrohte Strafart erken-
+
+nen, ist aber an das gesetzliche Höchst- und Mindestmass der Strafart
+gebunden.
+Art. 49
+3. Konkurrenz
+
+1 Hat der Täter durch eine oder mehrere Handlungen die Vorausset-
+
+zungen für mehrere gleichartige Strafen erfüllt, so verurteilt ihn das
+Gericht zu der Strafe der schwersten Straftat und erhöht sie angemessen. Es darf jedoch das Höchstmass der angedrohten Strafe nicht um
+mehr als die Hälfte erhöhen. Dabei ist es an das gesetzliche Höchstmass der Strafart gebunden.
+2 Hat das Gericht eine Tat zu beurteilen, die der Täter begangen hat,
+
+bevor er wegen einer andern Tat verurteilt worden ist, so bestimmt es
+die Zusatzstrafe in der Weise, dass der Täter nicht schwerer bestraft
+wird, als wenn die strafbaren Handlungen gleichzeitig beurteilt worden
+wären.
+3 Hat der Täter eine oder mehrere Taten vor Vollendung des 18. Al-
+
+tersjahres begangen, so dürfen diese bei der Bildung der Gesamtstrafe
+nach den Absätzen 1 und 2 nicht stärker ins Gewicht fallen, als wenn
+sie für sich allein beurteilt worden wären.
+Art. 50
+4. Begründungspflicht
+
+Ist ein Urteil zu begründen, so hält das Gericht in der Begründung
+auch die für die Zumessung der Strafe erheblichen Umstände und
+deren Gewichtung fest.
+Art. 51
+
+5. Anrechnung
+der Untersuchungshaft
 
 16
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+Das Gericht rechnet die Untersuchungshaft, die der Täter während
+dieses oder eines anderen Verfahrens ausgestanden hat, auf die Strafe
+an. Ein Tag Haft entspricht einem Tagessatz Geldstrafe oder
+vier Stunden gemeinnütziger Arbeit.
+
+Erstes Buch: Allgemeine Bestimmungen
 
 311.0
 
-Bundesgesetz
+Vierter Abschnitt:
+Strafbefreiung und Einstellung des Verfahrens15
+Art. 52
+1. Gründe für die
+Strafbefreiung.
+Fehlendes
+Strafbedürfnis16
 
-Aufenthalt in der Anstalt noch nicht eingetreten, so entscheidet nach
-Einholung eines Berichts der Anstaltsleitung der Richter, ob und wieweit aufgeschobene Strafen noch vollstreckt werden sollen.
-An Stelle des Strafvollzuges kann der Richter eine andere sichernde
-Massnahme anordnen, wenn deren Voraussetzungen erfüllt sind.
-4. Hält die zuständige Behörde den Eingewiesenen für geheilt, so
-beschliesst sie dessen Entlassung aus der Anstalt.
-Die zuständige Behörde kann ihn für ein bis drei Jahre bedingt entlassen und ihn für diese Zeit unter Schutzaufsicht stellen.
-Die zuständige Behörde hat ihren Beschluss dem Richter vor der Entlassung mitzuteilen.
-5. Der Richter entscheidet, ob und wieweit aufgeschobene Strafen im
-Zeitpunkt der Entlassung aus der Anstalt oder der Behandlung noch
-vollstreckt werden sollen. Die zuständige Behörde äussert sich hierüber bei der Mitteilung ihres Beschlusses. Die Dauer des Freiheitsentzuges durch den Vollzug der Massnahme in einer Anstalt ist auf die
-Dauer der bei ihrer Anordnung aufgeschobenen Strafe anzurechnen.
-6. Dieser Artikel ist sinngemäss auf Rauschgiftsüchtige anwendbar.
-Erweist sich ein zu einer Strafe verurteilter Rauschgiftsüchtiger nachträglich als behandlungsbedürftig, behandlungsfähig und behandlungswillig, so kann ihn der Richter auf sein Gesuch hin in eine
-Anstalt für Rauschgiftsüchtige einweisen und den Vollzug der noch
-nicht verbüssten Strafe aufschieben.30
-Art. 4531
-Bedingte
-und probeweise
-Entlassung
+Die zuständige Behörde sieht von einer Strafverfolgung, einer Überweisung an das Gericht oder einer Bestrafung ab, wenn Schuld und
+Tatfolgen geringfügig sind.
+Art. 53
 
-1. Die zuständige Behörde prüft von Amtes wegen, ob und wann die
-bedingte oder probeweise Entlassung anzuordnen ist.
-In Bezug auf die bedingte oder probeweise Entlassung aus einer
-Anstalt nach Artikel 42 oder 43 hat die zuständige Behörde mindestens
-einmal jährlich Beschluss zu fassen, bei Verwahrung nach Artikel 42
-erstmals auf das Ende der gesetzlichen Mindestdauer.
-In allen Fällen hat sie vor dem Entscheid den zu Entlassenden oder
-seinen Vertreter anzuhören und von der Anstaltsleitung einen Bericht
-einzuholen.
-2. Die zuständige Behörde kann dem Entlassenen Weisungen über
-sein Verhalten während der Probezeit erteilen, insbesondere über
-Berufsausübung, Aufenthalt, ärztliche Betreuung, Verzicht auf alkoholische Getränke und Schadensdeckung.
+Wiedergutmachung
 
-30
-31
+Hat der Täter den Schaden gedeckt oder alle zumutbaren Anstrengungen unternommen, um das von ihm bewirkte Unrecht auszugleichen,
+so sieht die zuständige Behörde von einer Strafverfolgung, einer Überweisung an das Gericht oder einer Bestrafung ab, wenn:
+a.
 
-Fassung gemäss Ziff. I des BG vom 21. Juni 1991, in Kraft seit 1. Jan. 1992
-(AS 1991 2512 2513; BBl 1985 II 1009).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+die Voraussetzungen für die bedingte Strafe (Art. 42) erfüllt
+sind; und
+
+b.
+
+das Interesse der Öffentlichkeit und des Geschädigten an der
+Strafverfolgung gering sind.
+
+Art. 54
+Betroffenheit
+des Täters
+durch seine Tat
+
+Ist der Täter durch die unmittelbaren Folgen seiner Tat so schwer
+betroffen, dass eine Strafe unangemessen wäre, so sieht die zuständige
+Behörde von einer Strafverfolgung, einer Überweisung an das Gericht
+oder einer Bestrafung ab.
+Art. 55
+
+2. Gemeinsame
+Bestimmungen
+
+1 Das Gericht sieht bei der bedingten Strafe vom Widerruf und bei der
+
+bedingten Entlassung von der Rückversetzung ab, wenn die Voraussetzungen der Strafbefreiung gegeben sind.
+2 Als zuständige Behörden nach den Artikeln 52, 53 und 54 bezeich-
+
+nen die Kantone Organe der Strafrechtspflege.
+
+15
+16
+
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
+Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
+Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
 
 17
 
@@ -964,582 +1155,28 @@ Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
 
 Schweizerisches Strafgesetzbuch
 
-3. Begeht der Entlassene während der Probezeit ein Verbrechen oder
-Vergehen, für das er zu einer drei Monate übersteigenden und unbedingt zu vollziehenden Freiheitsstrafe verurteilt wird, so beantragt die
-zuständige Behörde dem Richter den Vollzug aufgeschobener Strafen
-oder ordnet die Rückversetzung an.
-Wird der Entlassene zu einer milderen oder zu einer bedingt zu vollziehenden Strafe verurteilt, so kann die zuständige Behörde von einem
-Antrag an den Richter auf Vollzug aufgeschobener Strafen absehen
-und von der Rückversetzung Umgang nehmen.
-Handelt der Entlassene trotz förmlicher Mahnung der zuständigen
-Behörde einer ihm erteilten Weisung zuwider, entzieht er sich beharrlich der Schutzaufsicht oder täuscht er in anderer Weise das auf ihn
-gesetzte Vertrauen, so beantragt die zuständige Behörde dem Richter
-den Vollzug aufgeschobener Strafen oder ordnet die Rückversetzung
-an. In leichten Fällen kann die zuständige Behörde von einem Antrag
-auf Vollzug aufgeschobener Strafen absehen und von der Rückversetzung Umgang nehmen.
-Wird von der Rückversetzung Umgang genommen, so kann die zuständige Behörde den Entlassenen verwarnen, ihm weitere Weisungen
-erteilen und die Probezeit höchstens um die Hälfte der ursprünglich
-festgesetzten Dauer verlängern.
-Die zuständige Behörde kann die Rückversetzung auch anordnen,
-wenn es sich herausstellt, dass der Zustand des Täters dies erfordert.
-Bei Rückversetzung in den Vollzug der Massnahme des Artikels 44
-beträgt die neue Höchstdauer zwei Jahre. Die Gesamtdauer der Massnahme bei mehrfacher Rückversetzung darf jedoch sechs Jahre nicht
-überschreiten.
-Diese Ziffer gilt sinngemäss, wenn eine ambulante Behandlung unter
-Aufschub der Strafe gemäss Artikel 43 oder 44 angeordnet wurde.
-4. Bewährt sich der Entlassene bis zum Ablauf der Probezeit, so ist er
-endgültig entlassen.
-5. Artikel 40 über Unterbrechung des Vollzugs ist anwendbar, soweit
-der Zweck der Massnahme dies zulässt.
-6. Sind seit der Verurteilung, dem Rückversetzungsbeschluss oder der
-Unterbrechung der Massnahme mehr als fünf Jahre verstrichen, ohne
-dass deren Vollzug begonnen oder fortgesetzt werden konnte, so entscheidet der Richter, ob und wieweit die nicht vollzogenen Strafen
-noch vollstreckt werden sollen, wenn die Massnahme nicht mehr nötig
-ist. Für die Verwahrung ist die Frist zehn Jahre; im Fall der Strafverjährung ist auch die Verwahrung nicht mehr zu vollziehen.
-
-18
-
-311.0
-
-Bundesgesetz
-
-Art. 4632
-3. Gemeinsame
-Bestimmungen
-für Freiheitsstrafen und
-sichernde Massnahmen
-
-1. In allen Anstalten werden Männer und Frauen getrennt.
-2. In der Anstalt sind die dem seelischen, geistigen und körperlichen
-Wohl der Eingewiesenen dienenden geeigneten Massnahmen zu treffen und die entsprechenden Einrichtungen bereitzustellen.
-3. Dem Rechtsanwalt und dem nach kantonalem Recht anerkannten
-Rechtsbeistand stehen in einem gerichtlichen oder administrativen
-Verfahren innerhalb der allgemeinen Anstaltsordnung das Recht zum
-freien Verkehr mit dem Eingewiesenen zu, soweit nicht eidgenössische oder kantonale Verfahrensgesetze entgegenstehen. Bei Missbrauch kann die Anstaltsleitung mit Zustimmung der zuständigen
-Behörde den freien Verkehr untersagen.
-Der Briefverkehr mit Aufsichtsbehörden ist gewährleistet.
-Art. 4733
-
-Schutzaufsicht
-
-1 Die Schutzaufsicht sucht den ihr Anvertrauten zu einem ehrlichen
-
-Fortkommen zu verhelfen, indem sie ihnen mit Rat und Tat beisteht,
-namentlich bei der Beschaffung von Unterkunft und Arbeit.
-2 Sie beaufsichtigt die ihr Anvertrauten unauffällig, so dass ihr Fort-
-
-kommen nicht erschwert wird.
-3 Sie hat darauf zu achten, dass trunksüchtige, rauschgiftsüchtige oder
-
-wegen ihres geistigen oder körperlichen Zustandes zu Rückfällen neigende Schützlinge in einer geeigneten Umgebung untergebracht und,
-wenn nötig, ärztlich betreut werden.
-Art. 48
-4. Busse.
-Betrag
-
-1. Bestimmt es das Gesetz nicht ausdrücklich anders, so ist der
-Höchstbetrag der Busse 40 000 Franken.34
-Handelt der Täter aus Gewinnsucht, so ist der Richter an diesen
-Höchstbetrag nicht gebunden.
-2. Der Richter bestimmt den Betrag der Busse je nach den Verhältnissen des Täters so, dass dieser durch die Einbusse die Strafe erleidet,
-die seinem Verschulden angemessen ist.
-
-32
-33
-34
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-19
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Für die Verhältnisse des Täters sind namentlich von Bedeutung sein
-Einkommen und sein Vermögen, sein Familienstand und seine Familienpflichten, sein Beruf und Erwerb, sein Alter und seine Gesundheit.
-3. Stirbt der Verurteilte, so fällt die Busse weg.
-Art. 49
-Vollzug
-
-1. Die zuständige Behörde bestimmt dem Verurteilten eine Frist von
-einem bis zu drei Monaten zur Zahlung. Hat der Verurteilte in der
-Schweiz keinen festen Wohnsitz, so ist er anzuhalten, die Busse sofort
-zu bezahlen oder Sicherheit dafür zu leisten.
-Die zuständige Behörde kann dem Verurteilten gestatten, die Busse in
-Teilzahlungen zu entrichten, deren Betrag und Fälligkeit sie nach seinen Verhältnissen bestimmt. Sie kann ihm auch gestatten, die Busse
-durch freie Arbeit, namentlich für den Staat oder eine Gemeinde abzuverdienen. Die zuständige Behörde kann in diesen Fällen die gewährte
-Frist verlängern.
-2. Bezahlt der Verurteilte die Busse in der ihm bestimmten Zeit nicht
-und verdient er sie auch nicht ab, so ordnet die zuständige Behörde die
-Betreibung gegen ihn an, wenn ein Ergebnis davon zu erwarten ist.
-3. Bezahlt der Verurteilte die Busse nicht und verdient er sie auch
-nicht ab, so wird sie durch den Richter in Haft umgewandelt.
-Der Richter kann im Urteile selbst oder durch nachträglichen
-Beschluss die Umwandlung ausschliessen, wenn ihm der Verurteilte
-nachweist, dass er schuldlos ausserstande ist, die Busse zu bezahlen.
-Bei nachträglicher Ausschliessung der Umwandlung ist das Verfahren
-unentgeltlich.
-Im Falle der Umwandlung werden 30 Franken Busse einem Tag Haft
-gleichgesetzt, doch darf die Umwandlungsstrafe die Dauer von drei
-Monaten nicht übersteigen. Die Bestimmungen über den bedingten
-Strafvollzug sind auf die Umwandlungsstrafe anwendbar.35
-4.36 Sind die Voraussetzungen von Artikel 41 Ziffer 1 gegeben, so
-kann der Richter im Urteil anordnen, dass der Eintrag der Verurteilung
-zu einer Busse im Strafregister zu löschen sei, wenn der Verurteilte bis
-zum Ablauf einer vom Richter anzusetzenden Probezeit von einem bis
-zu zwei Jahren nicht wegen einer während dieser Zeit begangenen
-strafbaren Handlung verurteilt wird und wenn die Busse bezahlt,
-abverdient oder erlassen ist. Artikel 41 Ziffern 2 und 3 sind sinngemäss anwendbar.
-
-35
-36
-
-20
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 1950 (AS 1951 1; BBl 1949 I 1249).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-311.0
-
-Bundesgesetz
-
-Die Löschung ist von der zuständigen Behörde des mit dem Vollzug
-betrauten Kantons von Amtes wegen vorzunehmen.37
-Art. 50
-Verbindung mit
-Freiheitsstrafe
-
-1 Handelt der Täter aus Gewinnsucht, so kann ihn der Richter neben
-
-der Freiheitsstrafe zu Busse verurteilen.
-2 Ist im Gesetz wahlweise Freiheitsstrafe oder Busse angedroht, so
-
-kann der Richter in jedem Falle die beiden Strafen verbinden.
-Art. 5138
-5. Nebenstrafen.
-Amtsunfähigkeit
-
-1. Wer als Behördemitglied oder Beamter durch ein Verbrechen oder
-Vergehen sich des Vertrauens unwürdig erwiesen hat, ist vom Richter
-auf zwei bis zehn Jahre unfähig zu erklären, Mitglied einer Behörde
-oder Beamter zu sein.
-2. Wer zu Zuchthaus oder Gefängnis verurteilt wird, kann vom Richter auf zwei bis zehn Jahre von der Wählbarkeit als Behördemitglied
-oder Beamter ausgeschlossen werden, wenn er sich durch seine Tat
-des Vertrauens unwürdig erwiesen hat.
-Wer als Gewohnheitsverbrecher nach Artikel 42 in eine Verwahrungsanstalt eingewiesen wird, bleibt zehn Jahre lang nicht wählbar.
-3. Die Folgen der Amtsunfähigkeit treten mit der Rechtskraft des
-Urteils ein.
-Die Dauer wird vom Tage an gerechnet, an welchem die Freiheitsstrafe verbüsst oder erlassen ist, bei bedingter Entlassung für den in
-der Probezeit sich bewährenden Täter beginnend mit dem Tage, an
-dem er bedingt entlassen wurde, bei der Verwahrung mit dem Tag der
-endgültigen Entlassung.
-Art. 5239
-Art. 53
-
-Entziehung
-der elterlichen
-Gewalt und der
-Vormundschaft
-
-37
-38
-39
-
-1 Hat jemand seine elterlichen oder die ihm als Vormund oder Bei-
-
-stand obliegenden Pflichten durch ein Verbrechen oder Vergehen verletzt, für das er zu einer Freiheitsstrafe verurteilt wird, so kann ihm der
-Richter die elterliche Gewalt oder das Amt des Vormundes oder Beistandes entziehen und ihn unfähig erklären, die elterliche Gewalt auszuüben oder Vormund oder Beistand zu sein.
-
-Letzter Absatz eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit
-1. Jan. 1974 (AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777; BBl 1965 I 561).
-
-21
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-2 In andern Fällen, in welchen der Richter den Verurteilten infolge der
-
-Begehung des Verbrechens oder des Vergehens für unwürdig hält, die
-elterliche Gewalt oder das Amt des Vormundes oder Beistandes auszuüben, macht er der Vormundschaftsbehörde davon Mitteilung.
-Art. 5440
-Verbot, einen
-Beruf, ein
-Gewerbe oder
-ein Handelsgeschäft
-auszuüben
-
-1 Hat jemand in der von einer behördlichen Bewilligung abhängigen
-
-Ausübung eines Berufes, Gewerbes oder Handelsgeschäftes ein Verbrechen oder ein Vergehen begangen, für das er zu einer drei Monate
-übersteigenden Freiheitsstrafe verurteilt worden ist, und besteht die
-Gefahr weitern Missbrauches, so kann ihm der Richter die Ausübung
-des Berufes, des Gewerbes oder des Handelsgeschäftes für sechs
-Monate bis zu fünf Jahren untersagen.
-2 Das Verbot wird mit der Rechtskraft des Urteils wirksam. Wird der
-
-Verurteilte bedingt entlassen, so entscheidet die zuständige Behörde,
-ob und unter welchen Bedingungen der Beruf, das Gewerbe oder das
-Handelsgeschäft probeweise ausgeübt werden darf.
-3 War
-
-dem bedingt Entlassenen die Weiterführung des Berufes,
-Gewerbes oder Handelsgeschäftes probeweise gestattet und bewährt er
-sich bis zum Ablauf der Probezeit, so wird die Nebenstrafe nicht mehr
-vollzogen. Wurde die Weiterführung nicht gestattet, so berechnet sich
-die Dauer des Verbotes vom Tage der bedingten Entlassung an.
-
-4 Wurde eine bedingte Entlassung nicht gewährt oder hat der bedingt
-
-Entlassene die Probezeit nicht bestanden, so wird die Dauer des Verbots von dem Tage an gerechnet, an dem die Freiheitsstrafe oder deren
-Rest verbüsst oder erlassen ist.
-Art. 5541
-Landesverweisung
-
-1 Der Richter kann den Ausländer, der zu Zuchthaus oder Gefängnis
-
-verurteilt wird, für 3 bis 15 Jahre aus dem Gebiete der Schweiz verweisen. Bei Rückfall kann Verweisung auf Lebenszeit ausgesprochen
-werden.
-2 Wird der Verurteilte bedingt entlassen, so entscheidet die zuständige
-
-Behörde, ob und unter welchen Bedingungen der Vollzug der Landesverweisung probeweise aufgeschoben werden soll.
-3 Hat
-
-sich ein bedingt Entlassener bis zum Ablauf der Probezeit
-bewährt, so wird die aufgeschobene Landesverweisung nicht mehr
-vollzogen. Wurde der Aufschub nicht gewährt, so wird die Dauer der
-
-40
-41
-
-22
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
-(AS 1951 1 16; BBl 1949 I 1249).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
-(AS 1951 1 16; BBl 1949 I 1249).
-
-311.0
-
-Bundesgesetz
-
-Landesverweisung von dem Tag hinweg berechnet, an welchem der
-bedingt Entlassene die Schweiz verlassen hat.
-4 Wurde eine bedingte Entlassung nicht gewährt oder hat der bedingt
-
-Entlassene die Probezeit nicht bestanden, so wird die Verweisung an
-dem Tage wirksam, an dem die Freiheitsstrafe oder deren Rest verbüsst oder erlassen ist.
-Art. 56
-Wirtshausverbot
-
-1 Ist ein Verbrechen oder ein Vergehen auf übermässigen Genuss geis-
-
-tiger Getränke zurückzuführen, so kann der Richter dem Schuldigen,
-neben der Strafe, den Besuch von Wirtschaftsräumen, in denen alkoholhaltige Getränke verabreicht werden, für sechs Monate bis zu zwei
-Jahren verbieten. Bei besondern Verhältnissen kann die Wirksamkeit
-des Verbotes auf ein bestimmt umschriebenes Gebiet beschränkt werden.
-2 Die
-
-Kantone treffen die Anordnungen über die Bekanntgabe des
-Wirtshausverbotes.
-
-3 Das Verbot wird mit der Rechtskraft des Urteils wirksam. Lautet das
-
-Urteil auf Freiheitsstrafe, so wird die Dauer des Verbotes von dem Tag
-an gerechnet, an dem die Freiheitsstrafe verbüsst oder erlassen ist. Hat
-sich ein bedingt Entlassener während der Probezeit bewährt, so wird
-die Dauer des Verbots vom Tage der bedingten Entlassung an gerechnet. Der Richter kann nach bestandener Probezeit das Wirtshausverbot
-aufheben.
-Art. 57
-6. Andere
-Massnahmen.
-Friedensbürgschaft
-
-1. Besteht die Gefahr, dass jemand ein Verbrechen oder ein Vergehen,
-mit dem er gedroht hat, ausführen werde, oder legt jemand, der wegen
-eines Verbrechens oder eines Vergehens verurteilt wird, die bestimmte
-Absicht an den Tag, die Tat zu wiederholen, so kann ihm der Richter
-auf Antrag des Bedrohten das Versprechen abnehmen, die Tat nicht
-auszuführen, und ihn anhalten, angemessene Sicherheit dafür zu leisten.
-2. Verweigert er das Versprechen, oder leistet er böswillig die Sicherheit nicht innerhalb der bestimmten Frist, so kann ihn der Richter
-durch Sicherheitshaft dazu anhalten.
-Die Sicherheitshaft darf nicht länger als zwei Monate dauern und wird
-wie die Haft vollzogen.
-3. Begeht er das Verbrechen oder das Vergehen innerhalb von zwei
-Jahren, nachdem er die Sicherheit geleistet hat, so verfällt die Sicherheit dem Staate. Andernfalls wird sie zurückgegeben.
-
-23
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Art. 5842
-Einziehung
-a. Sicherungseinziehung
-
-1 Der
-
-Richter verfügt ohne Rücksicht auf die Strafbarkeit einer
-bestimmten Person die Einziehung von Gegenständen, die zur Begehung einer strafbaren Handlung gedient haben oder bestimmt waren,
-oder die durch eine strafbare Handlung hervorgebracht worden sind,
-wenn diese Gegenstände die Sicherheit von Menschen, die Sittlichkeit
-oder die öffentliche Ordnung gefährden.
-
-2 Der
-
-Richter kann anordnen, dass die eingezogenen Gegenstände
-unbrauchbar gemacht oder vernichtet werden.
-Art. 5943
-
-b. Einziehung
-von Vermögenswerten
-
-1. Der Richter verfügt die Einziehung von Vermögenswerten, die
-durch eine strafbare Handlung erlangt worden sind oder dazu bestimmt
-waren, eine strafbare Handlung zu veranlassen oder zu belohnen,
-sofern sie nicht dem Verletzten zur Wiederherstellung des rechtmässigen Zustandes ausgehändigt werden.
-Die Einziehung ist ausgeschlossen, wenn ein Dritter die Vermögenswerte in Unkenntnis der Einziehungsgründe erworben hat und soweit
-er für sie eine gleichwertige Gegenleistung erbracht hat oder die Einziehung ihm gegenüber sonst eine unverhältnismässige Härte darstellen würde.
-Das Recht zur Einziehung verjährt nach sieben Jahren; ist jedoch die
-Verfolgung der strafbaren Handlung einer längeren Verjährungsfrist
-unterworfen, so findet diese Frist auch auf die Einziehung Anwendung.44
-Die Einziehung ist amtlich bekannt zu machen. Die Ansprüche Verletzter oder Dritter erlöschen fünf Jahre nach der amtlichen Bekanntmachung.
-2. Sind die der Einziehung unterliegenden Vermögenswerte nicht
-mehr vorhanden, so erkennt der Richter auf eine Ersatzforderung des
-Staates in gleicher Höhe, gegenüber einem Dritten jedoch nur, soweit
-dies nicht nach Ziffer 1 Absatz 2 ausgeschlossen ist.
-Der Richter kann von einer Ersatzforderung ganz oder teilweise absehen, wenn diese voraussichtlich uneinbringlich wäre oder die Wiedereingliederung des Betroffenen ernstlich behindern würde.
-
-42
-43
-44
-
-24
-
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994
-(AS 1994 1614 1618; BBl 1993 III 277).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994
-(AS 1994 1614 1618; BBl 1993 III 277).
-Fassung gemäss Ziff. I des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
-in Kraft seit 1. Okt. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
-
-311.0
-
-Bundesgesetz
-
-Die Untersuchungsbehörde kann im Hinblick auf die Durchsetzung der
-Ersatzforderung Vermögenswerte des Betroffenen mit Beschlag belegen. Die Beschlagnahme begründet bei der Zwangsvollstreckung der
-Ersatzforderung kein Vorzugsrecht zugunsten des Staates.
-3. Der Richter verfügt die Einziehung aller Vermögenswerte, welche
-der Verfügungsmacht einer kriminellen Organisation unterliegen. Bei
-Vermögenswerten einer Person, die sich an einer kriminellen Organisation beteiligt oder sie unterstützt hat (Art. 260ter), wird die Verfügungsmacht der Organisation bis zum Beweis des Gegenteils vermutet.
-4. Lässt sich der Umfang der einzuziehenden Vermögenswerte nicht
-oder nur mit unverhältnismässigem Aufwand ermitteln, so kann der
-Richter ihn schätzen.
-Art. 6045
-Verwendungen
-zugunsten des
-Geschädigten
-
-1 Erleidet
-
-jemand durch ein Verbrechen oder ein Vergehen einen
-Schaden, der nicht durch eine Versicherung gedeckt ist, und ist anzunehmen, dass der Schädiger den Schaden nicht ersetzen wird, so
-spricht der Richter dem Geschädigten auf dessen Verlangen bis zur
-Höhe des gerichtlich oder durch Vergleich festgesetzten Schadenersatzes zu:
-a.
-
-die vom Verurteilten bezahlte Busse;
-
-b.46
-
-eingezogene Gegenstände und Vermögenswerte oder deren
-Verwertungserlös unter Abzug der Verwertungskosten;
-
-c.
-
-Ersatzforderungen;
-
-d.
-
-den Betrag der Friedensbürgschaft.
-
-2 Der Richter kann dies jedoch nur anordnen, wenn der Geschädigte
-
-den entsprechenden Teil seiner Forderung an den Staat abtritt.
-3 Die Kantone sehen für den Fall, dass die Zusprechung nicht schon im
-
-Strafurteil möglich ist, ein einfaches und rasches Verfahren vor.
-Art. 61
-Veröffentlichung 1 Ist die Veröffentlichung eines Strafurteils im öffentlichen Interesse
-des Urteils
-
-oder im Interesse des Verletzten oder Antragsberechtigten geboten, so
-ordnet sie der Richter auf Kosten des Verurteilten an.
-
-2 Ist die Veröffentlichung eines freisprechenden Urteils im öffentlichen
-
-Interesse oder im Interesse des Freigesprochenen geboten, so ordnet
-sie der Richter auf Staatskosten oder auf Kosten des Anzeigers an.
-45
-46
-
-Fassung gemäss Anhang Ziff. 1 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994
-(AS 1994 1614 1618; BBl 1993 III 277).
-
-25
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-3 Die Veröffentlichung im Interesse des Verletzten, Antragsberechtig-
-
-ten oder Freigesprochenen erfolgt nur auf deren Antrag.
-4 Der Richter bestimmt Art und Umfang der Veröffentlichung.
-
-Art. 62
-Strafregister
-
-Über die Strafurteile und die Anordnung sichernder Massnahmen werden Register geführt (Art. 359–364).
-
-Zweiter Abschnitt: Die Strafzumessung
-Art. 63
-1. Allgemeine
-Regel
-
-Der Richter misst die Strafe nach dem Verschulden des Täters zu; er
-berücksichtigt die Beweggründe, das Vorleben und die persönlichen
-Verhältnisse des Schuldigen.
-Art. 64
-
-2. Strafmilderung.
-Mildernde
-Umstände
-
-Der Richter kann die Strafe mildern:
-wenn der Täter gehandelt hat
-aus achtungswerten Beweggründen,
-in schwerer Bedrängnis,
-unter dem Eindruck einer schweren Drohung,
-auf Veranlassung einer Person, der er Gehorsam schuldig oder von der
-er abhängig ist;
-wenn der Täter durch das Verhalten des Verletzten ernstlich in Versuchung geführt wurde;
-wenn Zorn oder grosser Schmerz über eine ungerechte Reizung oder
-Kränkung ihn hingerissen hat;
-wenn er aufrichtige Reue betätigt, namentlich den Schaden, soweit es
-ihm zuzumuten war, ersetzt hat;
-wenn seit der Tat verhältnismässig lange Zeit verstrichen ist und der
-Täter sich während dieser Zeit wohl verhalten hat;
-wenn der Täter im Alter von 18 bis 20 Jahren noch nicht die volle Einsicht in das Unrecht seiner Tat besass.47
-
-47
-
-26
-
-Letzter Satzteil eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit
-1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561).
-
-311.0
-
-Bundesgesetz
-
-Art. 65
-Strafsätze
-
-Findet der Richter, die Strafe sei zu mildern, so erkennt er:
-statt auf lebenslängliches Zuchthaus: auf Zuchthaus von mindestens
-zehn Jahren;
-statt auf Zuchthaus mit besonders bestimmter Mindestdauer: auf
-Zuchthaus;
-statt auf Zuchthaus: auf Gefängnis von sechs Monaten bis zu fünf
-Jahren;
-statt auf Gefängnis mit besonders bestimmter Mindestdauer: auf
-Gefängnis;
-statt auf Gefängnis: auf Haft oder Busse.
-Art. 66
-
-Strafmilderung
-nach freiem
-Ermessen
-
-1 Wo das Gesetz eine Strafmilderung nach freiem Ermessen vorsieht,
-
-ist der Richter an die Strafart und das Strafmass, die für Verbrechen
-oder Vergehen angedroht sind, nicht gebunden.
-2 Der Richter ist aber an das gesetzliche Mindestmass der Strafart
-
-gebunden.
-Art. 66bis48
-2a Verzicht
-auf Weiterverfolgung und
-Strafbefreiung.
-Betroffenheit
-des Täters durch
-seine Tat49
-
-1 Ist der Täter durch die unmittelbaren Folgen seiner Tat so schwer
-
-betroffen worden, dass eine Strafe unangemessen wäre, so sieht die
-zuständige Behörde von der Strafverfolgung, der Überweisung an das
-Gericht oder der Bestrafung ab.
-2 Unter der gleichen Voraussetzung ist vom Widerruf des bedingten
-
-Strafvollzuges oder der bedingten Entlassung abzusehen.
-3 Als zuständige Behörden bezeichnen die Kantone Organe der Straf-
-
-rechtspflege.
-Art. 66ter50
-Ehegatte oder
-Lebenspartner
-als Opfer
-
-48
-49
-50
-
-1 Bei einfacher Körperverletzung (Art. 123 Ziff. 2 Abs. 3 und 4), wie-
-
-derholten Tätlichkeiten (Art. 126 Abs. 2 Bst. b und c), Drohung
-(Art. 180 Abs. 2) und Nötigung (Art. 181) kann die zuständige Behörde
-der Strafrechtspflege das Verfahren provisorisch einstellen, wenn:
-
-Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456: BBl 1985 II 1009).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
-Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
-Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-
-27
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-a.
-
-das Opfer der Ehegatte, beziehungsweise der noch nicht ein
-Jahr geschiedene Ehegatte oder der hetero- oder homosexuelle
-Lebenspartner, beziehungsweise der noch nicht ein Jahr
-getrennt lebende Ex-Lebenspartner des Täters ist; und
-
+Art. 55a17
+3. Einstellung
+des Verfahrens.
+Ehegatte,
+eingetragene
+Partnerin,
+eingetragener
+Partner
+oder Lebenspartner als
+Opfer18
+
+1 Bei einfacher Körperverletzung (Art. 123 Ziff. 2 Abs. 3–5), wieder-
+
+holten Tätlichkeiten (Art. 126 Abs. 2 Bst. b, bbis und c), Drohung
+(Art. 180 Abs. 2) und Nötigung (Art. 181) kann die zuständige Behörde der Strafrechtspflege das Verfahren provisorisch einstellen, wenn:19
+a.20 das Opfer:
+1. der Ehegatte des Täters ist und die Tat während der Ehe
+oder innerhalb eines Jahres nach deren Scheidung begangen wurde, oder
+2. die eingetragene Partnerin oder der eingetragene Partner
+des Täters ist und die Tat während der Dauer der eingetragenen Partnerschaft oder innerhalb eines Jahres nach
+deren Auflösung begangen wurde, oder
+3. der hetero- oder homosexuelle Lebenspartner beziehungsweise der noch nicht ein Jahr getrennt lebende ExLebenspartner des Täters ist; und
 b.
 
 das Opfer oder, falls dieses nicht handlungsfähig ist, sein
@@ -1558,64 +1195,1549 @@ Behörde der Strafrechtspflege die definitive Einstellung.
 4 Der definitive Einstellungsentscheid der letzten kantonalen Instanz
 
 unterliegt der Nichtigkeitsbeschwerde an den Kassationshof des Bundesgerichts. Beschwerdeberechtigt sind der Beschuldigte, der öffentliche Ankläger und das Opfer.
-Art. 6751
-3. Strafschärfung.
-Rückfall
 
-1. Wird der Täter zu Zuchthaus oder Gefängnis verurteilt und sind zur
-Zeit der Tat noch nicht fünf Jahre vergangen, seit er eine Zuchthausoder Gefängnisstrafe ganz oder teilweise verbüsst hat, so erhöht der
-Richter die Dauer der Strafe, darf aber das Höchstmass der Strafart
-nicht überschreiten.
-Dem Vollzug der Vorstrafe sind gleichgestellt der Vollzug einer
-sichernden Massnahme in einer Anstalt nach Artikel 42, 43, 44 oder
-einer Massnahme nach Artikel 100bis sowie der Erlass durch Begnadigung.
-2. Der Vollzug entsprechender Vorstrafen oder Massnahmen im Ausland ist dem Vollzug in der Schweiz gleichgestellt, wenn das Urteil
-den Grundsätzen des schweizerischen Rechts nicht widerspricht.
-Art. 68
+17
+18
+19
+20
 
-Zusammentreffen von
-strafbaren
-Handlungen
-oder Strafbestimmungen
+18
 
-51
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
+Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
+Fassung gemäss Art. 37 Ziff. 1 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit
+1. Jan. 2007 (SR 211.231).
+Fassung gemäss Art. 37 Ziff. 1 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit
+1. Jan. 2007 (SR 211.231).
+Fassung gemäss Art. 37 Ziff. 1 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit
+1. Jan. 2007 (SR 211.231).
 
-28
-
-1. Hat jemand durch eine oder mehrere Handlungen mehrere Freiheitsstrafen verwirkt, so verurteilt ihn der Richter zu der Strafe der
-schwersten Tat und erhöht deren Dauer angemessen. Er kann jedoch
-das höchste Mass der angedrohten Strafe nicht um mehr als die Hälfte
-erhöhen. Dabei ist er an das gesetzliche Höchstmass der Strafart
-gebunden.
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+Erstes Buch: Allgemeine Bestimmungen
 
 311.0
 
-Bundesgesetz
+Zweites Kapitel: Massnahmen
+Erster Abschnitt:
+Therapeutische Massnahmen und Verwahrung
+Art. 56
+1. Grundsätze
 
-Hat der Täter mehrere Bussen verwirkt, so verurteilt ihn der Richter zu
-der Busse, die seinem Verschulden angemessen ist.
-Nebenstrafen und Massnahmen können verhängt werden, auch wenn
-sie nur für eine der mehreren strafbaren Handlungen oder nur in einer
-der mehreren Strafbestimmungen angedroht sind.
-2. Hat der Richter eine mit Freiheitsstrafe bedrohte Tat zu beurteilen,
-die der Täter begangen hat, bevor er wegen einer andern Tat zu Freiheitsstrafe verurteilt worden ist, so bestimmt der Richter die Strafe so,
-dass der Täter nicht schwerer bestraft wird, als wenn die mehreren
-strafbaren Handlungen gleichzeitig beurteilt worden wären.
+1 Eine Massnahme ist anzuordnen, wenn:
+
+a.
+
+eine Strafe allein nicht geeignet ist, der Gefahr weiterer Straftaten des Täters zu begegnen;
+
+b.
+
+ein Behandlungsbedürfnis des Täters besteht oder die öffentliche Sicherheit dies erfordert; und
+
+c.
+
+die Voraussetzungen der Artikel 59–61, 63 oder 64 erfüllt sind.
+
+2 Die
+
+Anordnung einer Massnahme setzt voraus, dass der mit ihr
+verbundene Eingriff in die Persönlichkeitsrechte des Täters im Hinblick auf die Wahrscheinlichkeit und Schwere weiterer Straftaten nicht
+unverhältnismässig ist.
+
+3 Das Gericht stützt sich beim Entscheid über die Anordnung einer
+
+Massnahme nach den Artikeln 59–61, 63 und 64 sowie bei der Änderung der Sanktion nach Artikel 65 auf eine sachverständige Begutachtung. Diese äussert sich über:
+a.
+
+die Notwendigkeit und die Erfolgsaussichten einer Behandlung
+des Täters;
+
+b.
+
+die Art und die Wahrscheinlichkeit weiterer möglicher Straftaten; und
+
+c.
+
+die Möglichkeiten des Vollzugs der Massnahme.
+
+4 Hat der Täter eine Tat im Sinne von Artikel 64 Absatz 1 begangen,
+
+so ist die Begutachtung durch einen Sachverständigen vorzunehmen,
+der den Täter weder behandelt noch in anderer Weise betreut hat.
+5 Das Gericht ordnet eine Massnahme in der Regel nur an, wenn eine
+
+geeignete Einrichtung zur Verfügung steht.
+6 Eine Massnahme, für welche die Voraussetzungen nicht mehr erfüllt
+
+sind, ist aufzuheben.
+Art. 56a
+Zusammentreffen von
+Massnahmen
+
+1 Sind mehrere Massnahmen in gleicher Weise geeignet, ist aber nur
+
+eine notwendig, so ordnet das Gericht diejenige an, die den Täter am
+wenigsten beschwert.
+2 Sind mehrere Massnahmen notwendig, so kann das Gericht diese
+
+zusammen anordnen.
+
+19
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 57
+Verhältnis der
+Massnahmen zu
+den Strafen
+
+1 Sind die Voraussetzungen sowohl für eine Strafe wie für eine Mass-
+
+nahme erfüllt, so ordnet das Gericht beide Sanktionen an.
+2 Der Vollzug einer Massnahme nach den Artikeln 59–61 geht einer
+
+zugleich ausgesprochenen sowie einer durch Widerruf oder Rückversetzung vollziehbaren Freiheitsstrafe voraus. Ebenso geht die Rückversetzung in eine Massnahme nach Artikel 62a einer zugleich ausgesprochenen Gesamtstrafe voraus.
+3 Der mit der Massnahme verbundene Freiheitsentzug ist auf die Strafe
+
+anzurechnen.
+Art. 58
+Vollzug
+
+1 Ist die Anordnung einer Massnahme nach den Artikeln 59–61 oder
+
+Artikel 63 zu erwarten, so kann dem Täter gestattet werden, den Vollzug vorzeitig anzutreten.
+2 Die therapeutischen Einrichtungen im Sinne der Artikel 59–61 sind
+
+vom Strafvollzug getrennt zu führen.
+Art. 59
+2. Stationäre
+therapeutische
+Massnahmen.
+Behandlung
+von psychischen
+Störungen
+
+1 Ist der Täter psychisch schwer gestört, so kann das Gericht eine
+
+stationäre Behandlung anordnen, wenn:
+a.
+
+der Täter ein Verbrechen oder Vergehen begangen hat, das mit
+seiner psychischen Störung in Zusammenhang steht; und
+
+b.
+
+zu erwarten ist, dadurch lasse sich der Gefahr weiterer mit seiner psychischen Störung in Zusammenhang stehender Taten
+begegnen.
+
+2 Die
+
+stationäre Behandlung erfolgt in einer geeigneten psychiatrischen Einrichtung oder einer Massnahmevollzugseinrichtung.
+
+3 Solange die Gefahr besteht, dass der Täter flieht oder weitere Strafta-
+
+ten begeht, wird er in einer geschlossenen Einrichtung behandelt. Er
+kann auch in einer Strafanstalt nach Artikel 76 Absatz 2 behandelt
+werden, sofern die nötige therapeutische Behandlung durch Fachpersonal gewährleistet ist.21
+4 Der
+
+mit der stationären Behandlung verbundene Freiheitsentzug
+beträgt in der Regel höchstens fünf Jahre. Sind die Voraussetzungen
+für die bedingte Entlassung nach fünf Jahren noch nicht gegeben und
+ist zu erwarten, durch die Fortführung der Massnahme lasse sich der
+Gefahr weiterer mit der psychischen Störung des Täters in Zusammenhang stehender Verbrechen und Vergehen begegnen, so kann das
+
+21
+
+20
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+Gericht auf Antrag der Vollzugsbehörde die Verlängerung der Massnahme um jeweils höchstens fünf Jahre anordnen.
+Art. 60
+Suchtbehandlung 1 Ist der Täter von Suchtstoffen oder in anderer Weise abhängig, so
+
+kann das Gericht eine stationäre Behandlung anordnen, wenn:
+a.
+
+der Täter ein Verbrechen oder Vergehen begangen hat, das mit
+seiner Abhängigkeit in Zusammenhang steht; und
+
+b.
+
+zu erwarten ist, dadurch lasse sich der Gefahr weiterer mit der
+Abhängigkeit in Zusammenhang stehender Taten begegnen.
+
+2 Das Gericht trägt dem Behandlungsgesuch und der Behandlungs-
+
+bereitschaft des Täters Rechnung.
+3 Die
+
+Behandlung erfolgt in einer spezialisierten Einrichtung oder,
+wenn nötig, in einer psychiatrischen Klinik. Sie ist den besonderen
+Bedürfnissen des Täters und seiner Entwicklung anzupassen.
+
+4 Der
+
+mit der stationären Behandlung verbundene Freiheitsentzug
+beträgt in der Regel höchstens drei Jahre. Sind die Voraussetzungen
+für die bedingte Entlassung nach drei Jahren noch nicht gegeben und
+ist zu erwarten, durch die Fortführung der Massnahme lasse sich der
+Gefahr weiterer mit der Abhängigkeit des Täters in Zusammenhang
+stehender Verbrechen und Vergehen begegnen, so kann das Gericht
+auf Antrag der Vollzugsbehörde die Verlängerung der Massnahme
+einmal um ein weiteres Jahr anordnen. Der mit der Massnahme verbundene Freiheitsentzug darf im Falle der Verlängerung und der
+Rückversetzung nach der bedingten Entlassung die Höchstdauer von
+insgesamt sechs Jahren nicht überschreiten.
+Art. 61
+
+Massnahmen
+für junge
+Erwachsene
+
+1 War der Täter zur Zeit der Tat noch nicht 25 Jahre alt und ist er in
+
+seiner Persönlichkeitsentwicklung erheblich gestört, so kann ihn das
+Gericht in eine Einrichtung für junge Erwachsene einweisen, wenn:
+a.
+
+der Täter ein Verbrechen oder Vergehen begangen hat, das mit
+der Störung seiner Persönlichkeitsentwicklung in Zusammenhang steht; und
+
+b.
+
+zu erwarten ist, dadurch lasse sich der Gefahr weiterer mit der
+Störung seiner Persönlichkeitsentwicklung in Zusammenhang
+stehender Taten begegnen.
+
+2 Die
+
+Einrichtungen für junge Erwachsene sind von den übrigen
+Anstalten und Einrichtungen dieses Gesetzes getrennt zu führen.
+
+3 Dem Täter sollen die Fähigkeiten vermittelt werden, selbstverant-
+
+wortlich und straffrei zu leben. Insbesondere ist seine berufliche Ausund Weiterbildung zu fördern.
+21
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+4 Der mit der Massnahme verbundene Freiheitsentzug beträgt höchs-
+
+tens vier Jahre. Er darf im Falle der Rückversetzung nach bedingter
+Entlassung die Höchstdauer von insgesamt sechs Jahren nicht überschreiten. Die Massnahme ist spätestens dann aufzuheben, wenn der
+Täter das 30. Altersjahr vollendet hat.
+5 Wurde der Täter auch wegen einer vor dem 18. Altersjahr begange-
+
+nen Tat verurteilt, so kann die Massnahme in einer Einrichtung für
+Jugendliche vollzogen werden.
+Art. 62
+Bedingte
+Entlassung
+
+1 Der Täter wird aus dem stationären Vollzug der Massnahme bedingt
+
+entlassen, sobald sein Zustand es rechtfertigt, dass ihm Gelegenheit
+gegeben wird, sich in der Freiheit zu bewähren.
+2 Bei der bedingten Entlassung aus einer Massnahme nach Artikel 59
+
+beträgt die Probezeit ein bis fünf Jahre, bei der bedingten Entlassung
+aus einer Massnahme nach den Artikeln 60 und 61 ein bis drei Jahre.
+3 Der bedingt Entlassene kann verpflichtet werden, sich während der
+
+Probezeit ambulant behandeln zu lassen. Die Vollzugsbehörde kann
+für die Dauer der Probezeit Bewährungshilfe anordnen und Weisungen
+erteilen.
+4 Erscheint bei Ablauf der Probezeit eine Fortführung der ambulanten
+
+Behandlung, der Bewährungshilfe oder der Weisungen notwendig, um
+der Gefahr weiterer mit dem Zustand des bedingt Entlassenen in
+Zusammenhang stehender Verbrechen und Vergehen zu begegnen, so
+kann das Gericht auf Antrag der Vollzugsbehörde die Probezeit wie
+folgt verlängern:
+a.
+
+bei der bedingten Entlassung aus einer Massnahme nach Artikel 59 jeweils um ein bis fünf Jahre;
+
+b.
+
+bei der bedingten Entlassung aus einer Massnahme nach den
+Artikeln 60 und 61 um ein bis drei Jahre.
+
+5 Die Probezeit nach der bedingten Entlassung aus einer Massnahme
+
+nach den Artikeln 60 und 61 darf insgesamt höchstens sechs Jahre
+dauern.
+6 Hat der Täter eine Straftat im Sinne von Artikel 64 Absatz 1 began-
+
+gen, so kann die Probezeit so oft verlängert werden, als dies notwendig
+erscheint, um weitere Straftaten dieser Art zu verhindern.
+Art. 62a
+Nichtbewährung
+
+1 Begeht der bedingt Entlassene während der Probezeit eine Straftat
+
+und zeigt er damit, dass die Gefahr, der die Massnahme begegnen soll,
+fortbesteht, so kann das für die Beurteilung der neuen Tat zuständige
+Gericht nach Anhörung der Vollzugsbehörde:
+
+22
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+a.
+
+die Rückversetzung anordnen;
+
+b.
+
+die Massnahme aufheben und, sofern die Voraussetzungen
+dazu erfüllt sind, eine neue Massnahme anordnen; oder
+
+c.
+
+die Massnahme aufheben und, sofern die Voraussetzungen
+dazu erfüllt sind, den Vollzug einer Freiheitsstrafe anordnen.
+
+2 Sind
+
+auf Grund der neuen Straftat die Voraussetzungen für eine
+unbedingte Freiheitsstrafe erfüllt und trifft diese mit einer zu Gunsten
+der Massnahme aufgeschobenen Freiheitsstrafe zusammen, so spricht
+das Gericht in Anwendung von Artikel 49 eine Gesamtstrafe aus.
+
+3 Ist auf Grund des Verhaltens des bedingt Entlassenen während der
+
+Probezeit ernsthaft zu erwarten, dass er eine Tat im Sinne von Artikel 64 Absatz 1 begehen könnte, so kann das Gericht, das die Massnahme angeordnet hat, auf Antrag der Vollzugsbehörde die Rückversetzung anordnen.
+4 Die
+
+Rückversetzung dauert für die Massnahme nach Artikel 59
+höchstens fünf Jahre, für die Massnahmen nach den Artikeln 60 und
+61 höchstens zwei Jahre.
+
+5 Sieht das Gericht von einer Rückversetzung oder einer neuen Mass-
+
+nahme ab, so kann es:
+a.
+
+den bedingt Entlassenen verwarnen;
+
+b.
+
+eine ambulante Behandlung oder Bewährungshilfe anordnen;
+
+c.
+
+dem bedingt Entlassenen Weisungen erteilen; und
+
+d.
+
+die Probezeit bei einer Massnahme nach Artikel 59 um ein bis
+fünf Jahre, bei einer Massnahme nach den Artikeln 60 und 61
+um ein bis drei Jahre verlängern.
+
+6 Entzieht
+
+sich der bedingt Entlassene der Bewährungshilfe oder
+missachtet er die Weisungen, so ist Artikel 95 Absätze 3–5 anwendbar.
+Art. 62b
+
+Endgültige
+Entlassung
+
+1 Hat
+
+sich der bedingt Entlassene bis zum Ablauf der Probezeit
+bewährt, so ist er endgültig entlassen.
+
+2 Der
+
+Täter wird endgültig entlassen, wenn die Höchstdauer einer
+Massnahme nach den Artikeln 60 und 61 erreicht wurde und die
+Voraussetzungen für die bedingte Entlassung eingetreten sind.
+
+3 Ist der mit der Massnahme verbundene Freiheitsentzug kürzer als die
+
+aufgeschobene Freiheitsstrafe, so wird die Reststrafe nicht mehr vollzogen.
+
+23
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 62c
+Aufhebung der
+Massnahme
+
+1 Die Massnahme wird aufgehoben, wenn:
+
+a.
+
+deren Durch- oder Fortführung als aussichtslos erscheint;
+
+b.
+
+die Höchstdauer nach den Artikeln 60 und 61 erreicht wurde
+und die Voraussetzungen für die bedingte Entlassung nicht
+eingetreten sind; oder
+
+c.
+
+eine geeignete Einrichtung nicht oder nicht mehr existiert.
+
+2 Ist der mit der Massnahme verbundene Freiheitsentzug kürzer als die
+
+aufgeschobene Freiheitsstrafe, so wird die Reststrafe vollzogen. Liegen in Bezug auf die Reststrafe die Voraussetzungen der bedingten
+Entlassung oder der bedingten Freiheitsstrafe vor, so ist der Vollzug
+aufzuschieben.
+3 An Stelle des Strafvollzugs kann das Gericht eine andere Massnahme
+
+anordnen, wenn zu erwarten ist, dadurch lasse sich der Gefahr weiterer
+mit dem Zustand des Täters in Zusammenhang stehender Verbrechen
+und Vergehen begegnen.
+4 Ist bei Aufhebung einer Massnahme, die auf Grund einer Straftat
+
+nach Artikel 64 Absatz 1 angeordnet wurde, ernsthaft zu erwarten,
+dass der Täter weitere Taten dieser Art begeht, so kann das Gericht auf
+Antrag der Vollzugsbehörde die Verwahrung anordnen.
+5 Hält die zuständige Behörde bei Aufhebung der Massnahme eine
+
+vormundschaftliche Massnahme für angezeigt, so teilt sie dies der
+Vormundschaftsbehörde mit.
+6 Das Gericht kann ferner eine stationäre therapeutische Massnahme
+
+vor oder während ihres Vollzugs aufheben und an deren Stelle eine
+andere stationäre therapeutische Massnahme anordnen, wenn zu
+erwarten ist, mit der neuen Massnahme lasse sich der Gefahr weiterer
+mit dem Zustand des Täters in Zusammenhang stehender Verbrechen
+und Vergehen offensichtlich besser begegnen.
+Art. 62d
+Prüfung der
+Entlassung und
+der Aufhebung
+
+1 Die zuständige Behörde prüft auf Gesuch hin oder von Amtes wegen,
+
+ob und wann der Täter aus dem Vollzug der Massnahme bedingt zu
+entlassen oder die Massnahme aufzuheben ist. Sie beschliesst darüber
+mindestens einmal jährlich. Vorher hört sie den Eingewiesenen an und
+holt einen Bericht der Leitung der Vollzugseinrichtung ein.
+2 Hat der Täter eine Tat im Sinne von Artikel 64 Absatz 1 begangen,
+
+so beschliesst die zuständige Behörde gestützt auf das Gutachten eines
+unabhängigen Sachverständigen und nach Anhörung einer Kommission aus Vertretern der Strafverfolgungsbehörden, der Vollzugsbehörden sowie der Psychiatrie. Sachverständige und Vertreter der Psychiatrie dürfen den Täter nicht behandelt oder in anderer Weise betreut
+haben.
+24
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+Art. 63
+1 Ist der Täter psychisch schwer gestört, ist er von Suchtstoffen oder in
+3. Ambulante
+Behandlung.
+anderer Weise abhängig, so kann das Gericht anordnen, dass er nicht
+Voraussetzungen
+und Vollzug
+stationär, sondern ambulant behandelt wird, wenn:
+
+a.
+
+der Täter eine mit Strafe bedrohte Tat verübt, die mit seinem
+Zustand in Zusammenhang steht; und
+
+b.
+
+zu erwarten ist, dadurch lasse sich der Gefahr weiterer mit dem
+Zustand des Täters in Zusammenhang stehender Taten begegnen.
+
+2 Das
+
+Gericht kann den Vollzug einer zugleich ausgesprochenen
+unbedingten Freiheitsstrafe, einer durch Widerruf vollziehbar erklärten
+Freiheitsstrafe sowie einer durch Rückversetzung vollziehbar gewordenen Reststrafe zu Gunsten einer ambulanten Behandlung aufschieben, um der Art der Behandlung Rechnung zu tragen. Es kann für die
+Dauer der Behandlung Bewährungshilfe anordnen und Weisungen
+erteilen.
+
+3 Die
+
+zuständige Behörde kann verfügen, dass der Täter vorübergehend stationär behandelt wird, wenn dies zur Einleitung der ambulanten Behandlung geboten ist. Die stationäre Behandlung darf insgesamt nicht länger als zwei Monate dauern.
+
+4 Die ambulante Behandlung darf in der Regel nicht länger als fünf
+
+Jahre dauern. Erscheint bei Erreichen der Höchstdauer eine Fortführung der ambulanten Behandlung notwendig, um der Gefahr weiterer
+mit einer psychischen Störung in Zusammenhang stehender Verbrechen und Vergehen zu begegnen, so kann das Gericht auf Antrag der
+Vollzugsbehörde die Behandlung um jeweils ein bis fünf Jahre verlängern.
+Art. 63a
+Aufhebung der
+Massnahme
+
+1 Die
+
+zuständige Behörde prüft mindestens einmal jährlich, ob die
+ambulante Behandlung fortzusetzen oder aufzuheben ist. Sie hört
+vorher den Täter an und holt einen Bericht des Therapeuten ein.
+
+2 Die
+
+ambulante Behandlung wird durch die zuständige Behörde
+aufgehoben, wenn:
+a.
+
+sie erfolgreich abgeschlossen wurde;
+
+b.
+
+deren Fortführung als aussichtslos erscheint; oder
+
+c.
+
+die gesetzliche Höchstdauer für die Behandlung von Alkohol-,
+Betäubungsmittel- oder Arzneimittelabhängigen erreicht ist.
+
+3 Begeht der Täter während der ambulanten Behandlung eine Straftat
+
+und zeigt er damit, dass mit dieser Behandlung die Gefahr weiterer mit
+dem Zustand des Täters in Zusammenhang stehender Taten voraussichtlich nicht abgewendet werden kann, so wird die erfolglose ambu25
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+lante Behandlung durch das für die Beurteilung der neuen Tat zuständige Gericht aufgehoben.
+4 Entzieht sich der Täter der Bewährungshilfe oder missachtet er die
+
+Weisungen, so ist Artikel 95 Absätze 3–5 anwendbar.
+Art. 63b
+Vollzug der
+aufgeschobenen
+Freiheitsstrafe
+
+1 Ist die ambulante Behandlung erfolgreich abgeschlossen, so wird die
+
+aufgeschobene Freiheitsstrafe nicht mehr vollzogen.
+2 Wird die ambulante Behandlung wegen Aussichtslosigkeit (Art. 63a
+
+Abs. 2 Bst. b), Erreichen der gesetzlichen Höchstdauer (Art. 63a
+Abs. 2 Bst. c) oder Erfolglosigkeit (Art. 63a Abs. 3) aufgehoben, so ist
+die aufgeschobene Freiheitsstrafe zu vollziehen.
+3 Erscheint die in Freiheit durchgeführte ambulante Behandlung für
+
+Dritte als gefährlich, so wird die aufgeschobene Freiheitsstrafe vollzogen und die ambulante Behandlung während des Vollzugs der
+Freiheitsstrafe weitergeführt.
+4 Das Gericht entscheidet darüber, inwieweit der mit der ambulanten
+
+Behandlung verbundene Freiheitsentzug auf die Strafe angerechnet
+wird. Liegen in Bezug auf die Reststrafe die Voraussetzungen der
+bedingten Entlassung oder der bedingten Freiheitsstrafe vor, so schiebt
+es den Vollzug auf.
+5 An Stelle des Strafvollzugs kann das Gericht eine stationäre thera-
+
+peutische Massnahme nach den Artikeln 59–61 anordnen, wenn zu
+erwarten ist, dadurch lasse sich der Gefahr weiterer, mit dem Zustand
+des Täters in Zusammenhang stehender Verbrechen und Vergehen
+begegnen.
+Art. 64
+1 Das Gericht ordnet die Verwahrung an, wenn der Täter einen Mord,
+4. Verwahrung.
+Voraussetzungen eine vorsätzliche Tötung, eine schwere Körperverletzung, eine Verund Vollzug
+
+gewaltigung, einen Raub, eine Geiselnahme, eine Brandstiftung, eine
+Gefährdung des Lebens oder eine andere mit einer Höchststrafe von
+fünf oder mehr Jahren bedrohte Tat begangen hat, durch die er die
+physische, psychische oder sexuelle Integrität einer andern Person
+schwer beeinträchtigt hat oder beeinträchtigen wollte, und wenn:22
+a.
+
+22
+
+26
+
+auf Grund der Persönlichkeitsmerkmale des Täters, der Tatumstände und seiner gesamten Lebensumstände ernsthaft zu
+erwarten ist, dass er weitere Taten dieser Art begeht; oder
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+
+Erstes Buch: Allgemeine Bestimmungen
+
+b.
+
+311.0
+
+auf Grund einer anhaltenden oder langdauernden psychischen
+Störung von erheblicher Schwere, mit der die Tat in Zusammenhang stand, ernsthaft zu erwarten ist, dass der Täter weitere Taten dieser Art begeht und die Anordnung einer Massnahme nach Artikel 59 keinen Erfolg verspricht.
+
+2 Der Vollzug der Freiheitsstrafe geht der Verwahrung voraus. Die
+
+Bestimmungen über die bedingte Entlassung aus der Freiheitsstrafe
+(Art. 86–88) sind nicht anwendbar.23
+3 Ist schon während des Vollzugs der Freiheitsstrafe zu erwarten, dass
+
+der Täter sich in Freiheit bewährt, so verfügt das Gericht die bedingte
+Entlassung aus der Freiheitsstrafe frühestens auf den Zeitpunkt hin, an
+welchem der Täter zwei Drittel der Freiheitsstrafe oder 15 Jahre der
+lebenslänglichen Freiheitsstrafe verbüsst hat. Zuständig ist das
+Gericht, das die Verwahrung angeordnet hat. Im Übrigen ist Artikel 64a anwendbar.24
+4 Die Verwahrung wird in einer Massnahmevollzugseinrichtung oder
+
+in einer Strafanstalt nach Artikel 76 Absatz 2 vollzogen. Die öffentliche Sicherheit ist zu gewährleisten. Der Täter wird psychiatrisch
+betreut, wenn dies notwendig ist.
+Art. 64a
+Aufhebung und
+Entlassung
+
+1 Der Täter wird aus der Verwahrung bedingt entlassen, sobald zu
+
+erwarten ist, dass er sich in der Freiheit bewährt. Die Probezeit beträgt
+zwei bis fünf Jahre. Für die Dauer der Probezeit kann Bewährungshilfe
+angeordnet und können Weisungen erteilt werden.
+2 Erscheint
+
+bei Ablauf der Probezeit eine Fortführung der Bewährungshilfe oder der Weisungen als notwendig, um der Gefahr weiterer
+Straftaten im Sinne von Artikel 64 Absatz 1 zu begegnen, so kann das
+Gericht auf Antrag der Vollzugsbehörde die Probezeit jeweils um
+weitere zwei bis fünf Jahre verlängern.
+
+3 Ist auf Grund des Verhaltens des bedingt Entlassenen während der
+
+Probezeit ernsthaft zu erwarten, dass er weitere Straftaten im Sinne
+von Artikel 64 Absatz 1 begehen könnte, so ordnet das Gericht auf
+Antrag der Vollzugsbehörde die Rückversetzung an.
+4 Entzieht
+
+sich der bedingt Entlassene der Bewährungshilfe oder
+missachtet er die Weisungen, so ist Artikel 95 Absätze 3–5 anwendbar.
+
+5 Hat
+
+sich der bedingt Entlassene bis zum Ablauf der Probezeit
+bewährt, so ist er endgültig entlassen.
+
+23
+24
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+
+27
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 64b25
+Prüfung der
+Entlassung
+
+1 Die zuständige Behörde prüft auf Gesuch hin oder von Amtes wegen:
+
+a.
+
+mindestens einmal jährlich, und erstmals nach Ablauf von
+zwei Jahren, ob und wann der Täter aus der Verwahrung
+bedingt entlassen werden kann (Art. 64a Abs. 1);
+
+b.
+
+mindestens alle zwei Jahre, und erstmals vor Antritt der Verwahrung, ob die Voraussetzungen für eine stationäre therapeutische Behandlung gegeben sind und beim zuständigen Gericht
+entsprechend Antrag gestellt werden soll (Art. 65 Abs. 1).
+
+2 Die zuständige Behörde trifft die Entscheide nach Absatz 1 gestützt
+
+auf:
+a.
+
+einen Bericht der Anstaltsleitung;
+
+b.
+
+eine unabhängige sachverständige Begutachtung im Sinne von
+Artikel 56 Absatz 4;
+
+c.
+
+die Anhörung einer Kommission nach Artikel 62d Absatz 2;
+
+d.
+
+die Anhörung des Täters.
+
+Art. 65
+5. Änderung
+der Sanktion
+
+1 Sind bei einem Verurteilten vor oder während des Vollzugs einer
+
+Freiheitsstrafe oder einer Verwahrung die Voraussetzungen einer
+stationären therapeutischen Massnahme nach den Artikeln 59–61
+gegeben, so kann das Gericht diese Massnahme nachträglich anordnen.
+Zuständig ist das Gericht, das die Strafe ausgesprochen oder die Verwahrung angeordnet hat. Der Vollzug einer Reststrafe wird aufgeschoben.
+2 Ergibt sich bei einem Verurteilten während des Vollzuges der Frei-
+
+heitsstrafe aufgrund neuer Tatsachen oder Beweismittel, dass die
+Voraussetzungen der Verwahrung gegeben sind und im Zeitpunkt der
+Verurteilung bereits bestanden haben, ohne dass das Gericht davon
+Kenntnis haben konnte, so kann das Gericht die Verwahrung nachträglich anordnen. Zuständigkeit und Verfahren bestimmen sich nach den
+Regeln, die für die Wiederaufnahme gelten.26
+
+25
+26
+
+28
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+Zweiter Abschnitt: Andere Massnahmen
+Art. 66
+1. Friedensbürgschaft
+
+1 Besteht
+
+die Gefahr, dass jemand ein Verbrechen oder Vergehen
+ausführen wird, mit dem er gedroht hat, oder legt jemand, der wegen
+eines Verbrechens oder eines Vergehens verurteilt wird, die bestimmte
+Absicht an den Tag, die Tat zu wiederholen, so kann ihm das Gericht
+auf Antrag des Bedrohten das Versprechen abnehmen, die Tat nicht
+auszuführen, und ihn anhalten, angemessene Sicherheit dafür zu leisten.
+
+2 Verweigert er das Versprechen oder leistet er böswillig die Sicherheit
+
+nicht innerhalb der bestimmten Frist, so kann ihn das Gericht durch
+Sicherheitshaft zum Versprechen oder zur Leistung von Sicherheit
+anhalten. Die Sicherheitshaft darf nicht länger als zwei Monate dauern.
+Sie wird wie eine kurze Freiheitsstrafe vollzogen (Art. 79).
+3 Begeht er das Verbrechen oder das Vergehen innerhalb von zwei
+
+Jahren, nachdem er die Sicherheit geleistet hat, so verfällt die Sicherheit dem Staate. Andernfalls wird sie zurückgegeben.
+Art. 67
+2. Berufsverbot
+
+1 Hat jemand in Ausübung eines Berufes, Gewerbes oder Handels-
+
+geschäftes ein Verbrechen oder Vergehen begangen, für das er zu einer
+Freiheitsstrafe von über sechs Monaten oder einer Geldstrafe von über
+180 Tagessätzen verurteilt worden ist, und besteht die Gefahr weiteren
+Missbrauchs, so kann ihm das Gericht die betreffende oder vergleichbare Tätigkeit für sechs Monate bis zu fünf Jahren ganz oder teilweise
+verbieten.
+2 Mit dem Berufsverbot wird ausgeschlossen, dass der Täter die Tätig-
+
+keit selbstständig, als Organ einer juristischen Person oder Handelsgesellschaft, als Beauftragter oder als Vertreter eines andern ausübt.
+Besteht die Gefahr, der Täter werde seine Tätigkeit auch zur Begehung
+von Straftaten missbrauchen, wenn er sie nach Weisung und unter
+Kontrolle eines Vorgesetzten ausübt, so ist ihm die Tätigkeit ganz zu
+untersagen.
+Art. 67a
+Vollzug
+
+1 Das Berufsverbot wird am Tag wirksam, an dem das Urteil rechts-
+
+kräftig wird. Die Dauer des Vollzugs einer Freiheitsstrafe oder einer
+freiheitsentziehenden Massnahme (Art. 59–61 und 64) wird auf die
+Dauer des Verbots nicht angerechnet.
+2 Hat der Täter die ihm auferlegte Probezeit nicht bestanden und wird
+
+die bedingte Freiheitsstrafe vollzogen oder die Rückversetzung in eine
+Strafe oder Massnahme angeordnet, so wird die Dauer des Verbots erst
+29
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+von dem Tage an gerechnet, an dem er bedingt oder endgültig entlassen wird oder an dem die Sanktion aufgehoben oder erlassen wird.
+3 Hat der Täter die ihm auferlegte Probezeit bestanden, so entscheidet
+
+die zuständige Behörde über eine inhaltliche oder zeitliche Einschränkung oder über die Aufhebung des Berufsverbots.
+4 Ist das Berufsverbot seit mindestens zwei Jahren vollzogen, so kann
+
+der Täter bei der zuständigen Behörde um eine inhaltliche oder zeitliche Einschränkung oder um die Aufhebung des Verbots ersuchen.
+5 Ist ein weiterer Missbrauch nicht zu befürchten und hat der Täter den
+
+von ihm verursachten Schaden soweit zumutbar ersetzt, so ist das
+Berufsverbot im Fall von Absatz 3 oder 4 von der zuständigen Behörde aufzuheben.
+Art. 67b
+3. Fahrverbot
+
+Hat der Täter ein Motorfahrzeug zur Begehung eines Verbrechens oder
+Vergehens verwendet und besteht Wiederholungsgefahr, so kann das
+Gericht neben einer Strafe oder einer Massnahme nach den Artikeln
+59–64 den Entzug des Lernfahr- oder Führerausweises für die Dauer
+von einem Monat bis zu fünf Jahren anordnen.
+
+4. Veröffentlichung des
+Urteils
+
+1 Ist die Veröffentlichung eines Strafurteils im öffentlichen Interesse,
+
+Art. 68
+im Interesse des Verletzten oder des Antragsberechtigten geboten, so
+ordnet sie das Gericht auf Kosten des Verurteilten an.
+2 Ist
+
+die Veröffentlichung eines freisprechenden Urteils oder einer
+Einstellungsverfügung der Strafverfolgungsbehörde im öffentlichen
+Interesse, im Interesse des Freigesprochenen oder Entlasteten geboten,
+so ordnet sie das Gericht auf Staatskosten oder auf Kosten des Anzeigers an.
+
+3 Die Veröffentlichung im Interesse des Verletzten, Antragsberechtig-
+
+ten, Freigesprochenen oder Entlasteten erfolgt nur auf deren Antrag.
+4 Das Gericht bestimmt Art und Umfang der Veröffentlichung.
+
 Art. 69
-4. Anrechnung
-der Untersuchungshaft
+5. Einziehung.
+a. Sicherungseinziehung
 
-Der Richter rechnet dem Verurteilten die Untersuchungshaft auf die
-Freiheitsstrafe an, soweit der Täter die Untersuchungshaft nicht durch
-sein Verhalten nach der Tat herbeigeführt oder verlängert hat. Lautet
-das Urteil nur auf Busse, so kann er die Dauer der Untersuchungshaft
-in angemessener Weise berücksichtigen.
+1 Das
 
-Dritter Abschnitt: Die Verjährung
-Art. 7052
+Gericht verfügt ohne Rücksicht auf die Strafbarkeit einer
+bestimmten Person die Einziehung von Gegenständen, die zur Begehung einer Straftat gedient haben oder bestimmt waren oder die durch
+eine Straftat hervorgebracht worden sind, wenn diese Gegenstände die
+Sicherheit von Menschen, die Sittlichkeit oder die öffentliche Ordnung
+gefährden.
+
+2 Das
+
+Gericht kann anordnen, dass die eingezogenen Gegenstände
+unbrauchbar gemacht oder vernichtet werden.
+
+30
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+Art. 70
+b. Einziehung
+von Vermögenswerten.
+Grundsätze
+
+1 Das Gericht verfügt die Einziehung von Vermögenswerten, die durch
+
+eine Straftat erlangt worden sind oder dazu bestimmt waren, eine
+Straftat zu veranlassen oder zu belohnen, sofern sie nicht dem Verletzten zur Wiederherstellung des rechtmässigen Zustandes ausgehändigt
+werden.
+2 Die
+
+Einziehung ist ausgeschlossen, wenn ein Dritter die Vermögenswerte in Unkenntnis der Einziehungsgründe erworben hat und
+soweit er für sie eine gleichwertige Gegenleistung erbracht hat oder
+die Einziehung ihm gegenüber sonst eine unverhältnismässige Härte
+darstellen würde.
+
+3 Das Recht zur Einziehung verjährt nach sieben Jahren; ist jedoch die
+
+Verfolgung der Straftat einer längeren Verjährungsfrist unterworfen,
+so findet diese Frist auch auf die Einziehung Anwendung.
+4 Die
+
+Einziehung ist amtlich bekannt zu machen. Die Ansprüche
+Verletzter oder Dritter erlöschen fünf Jahre nach der amtlichen
+Bekanntmachung.
+
+5 Lässt sich der Umfang der einzuziehenden Vermögenswerte nicht
+
+oder nur mit unverhältnismässigem Aufwand ermitteln, so kann das
+Gericht ihn schätzen.
+Art. 71
+Ersatzforderungen
+
+1 Sind die der Einziehung unterliegenden Vermögenswerte nicht mehr
+
+vorhanden, so erkennt das Gericht auf eine Ersatzforderung des Staates
+in gleicher Höhe, gegenüber einem Dritten jedoch nur, soweit dies
+nicht nach Artikel 70 Absatz 2 ausgeschlossen ist.
+2 Das
+
+Gericht kann von einer Ersatzforderung ganz oder teilweise
+absehen, wenn diese voraussichtlich uneinbringlich wäre oder die
+Wiedereingliederung des Betroffenen ernstlich behindern würde.
+
+3 Die Untersuchungsbehörde kann im Hinblick auf die Durchsetzung
+
+der Ersatzforderung Vermögenswerte des Betroffenen mit Beschlag
+belegen. Die Beschlagnahme begründet bei der Zwangsvollstreckung
+der Ersatzforderung kein Vorzugsrecht zu Gunsten des Staates.
+Art. 72
+Einziehung
+von Vermögenswerten
+einer
+kriminellen
+Organisation
+
+Das Gericht verfügt die Einziehung aller Vermögenswerte, welche
+der Verfügungsmacht einer kriminellen Organisation unterliegen. Bei
+Vermögenswerten einer Person, die sich an einer kriminellen Organisation beteiligt oder sie unterstützt hat (Art. 260ter), wird die Verfügungsmacht der Organisation bis zum Beweis des Gegenteils vermutet.
+
+31
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 73
+6. Verwendung
+zu Gunsten des
+Geschädigten
+
+1 Erleidet
+
+jemand durch ein Verbrechen oder ein Vergehen einen
+Schaden, der nicht durch eine Versicherung gedeckt ist, und ist anzunehmen, dass der Täter den Schaden nicht ersetzen oder eine Genugtuung nicht leisten wird, so spricht das Gericht dem Geschädigten auf
+dessen Verlangen bis zur Höhe des Schadenersatzes beziehungsweise
+der Genugtuung, die gerichtlich oder durch Vergleich festgesetzt
+worden sind, zu:
+a.
+
+die vom Verurteilten bezahlte Geldstrafe oder Busse;
+
+b.
+
+eingezogene Gegenstände und Vermögenswerte oder deren
+Verwertungserlös unter Abzug der Verwertungskosten;
+
+c.
+
+Ersatzforderungen;
+
+d.
+
+den Betrag der Friedensbürgschaft.
+
+2 Das Gericht kann die Verwendung zu Gunsten des Geschädigten
+
+jedoch nur anordnen, wenn der Geschädigte den entsprechenden Teil
+seiner Forderung an den Staat abtritt.
+3 Die Kantone sehen für den Fall, dass die Zusprechung nicht schon im
+
+Strafurteil möglich ist, ein einfaches und rasches Verfahren vor.
+
+Vierter Titel:
+Vollzug von Freiheitsstrafen und freiheitsentziehenden
+Massnahmen
+Art. 74
+1. Vollzugsgrundsätze
+
+Die Menschenwürde des Gefangenen oder des Eingewiesenen ist zu
+achten. Seine Rechte dürfen nur so weit beschränkt werden, als der
+Freiheitsentzug und das Zusammenleben in der Vollzugseinrichtung es
+erfordern.
+Art. 75
+
+2. Vollzug von
+Freiheitsstrafen.
+Grundsätze
+
+1 Der Strafvollzug hat das soziale Verhalten des Gefangenen zu för-
+
+dern, insbesondere die Fähigkeit, straffrei zu leben. Der Strafvollzug
+hat den allgemeinen Lebensverhältnissen so weit als möglich zu entsprechen, die Betreuung des Gefangenen zu gewährleisten, schädlichen Folgen des Freiheitsentzugs entgegenzuwirken und dem Schutz
+der Allgemeinheit, des Vollzugspersonals und der Mitgefangenen
+angemessen Rechnung zu tragen.
+2 Ist zu erwarten, dass der Täter zu einer unbedingten Freiheitsstrafe
+
+verurteilt wird, so kann ihm gestattet werden, den Vollzug vorzeitig
+anzutreten.
+
+32
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+3 Die Anstaltsordnung sieht vor, dass zusammen mit dem Gefangenen
+
+ein Vollzugsplan erstellt wird. Dieser enthält namentlich Angaben
+über die angebotene Betreuung, die Arbeits- sowie die Aus- und
+Weiterbildungsmöglichkeiten, die Wiedergutmachung, die Beziehungen zur Aussenwelt und die Vorbereitung der Entlassung.
+4 Der
+
+Gefangene hat bei den Sozialisierungsbemühungen und den
+Entlassungsvorbereitungen aktiv mitzuwirken.
+
+5 Den geschlechtsspezifischen Anliegen und Bedürfnissen der Gefan-
+
+genen ist Rechnung zu tragen.
+6 Wird der Gefangene bedingt oder endgültig entlassen und erweist
+
+sich nachträglich, dass bei der Entlassung gegen ihn ein weiteres, auf
+Freiheitsstrafe lautendes und vollziehbares Urteil vorlag, so ist vom
+Vollzug der Freiheitsstrafe abzusehen, wenn:
+a.
+
+sie aus einem von den Vollzugsbehörden zu vertretenden Grund
+nicht zusammen mit der andern Freiheitsstrafe vollzogen wurde;
+
+b.
+
+der Gefangene in guten Treuen davon ausgehen konnte, dass
+bei seiner Entlassung kein weiteres auf Freiheitsstrafe lautendes und vollziehbares Urteil gegen ihn vorlag; und
+
+c.
+
+damit die Wiedereingliederung des Gefangenen in Frage
+gestellt würde.
+
+Art. 75a27
+Besondere
+Sicherheitsmassnahmen
+
+1 Die Kommission nach Artikel 62d Absatz 2 beurteilt im Hinblick auf
+
+die Einweisung in eine offene Strafanstalt und die Bewilligung von
+Vollzugsöffnungen die Gemeingefährlichkeit des Täters, wenn:
+a.
+
+dieser ein Verbrechen nach Artikel 64 Absatz 1 begangen hat;
+und
+
+b.
+
+die Vollzugsbehörde die Frage der Gemeingefährlichkeit des
+Gefangenen nicht eindeutig beantworten kann.
+
+2 Vollzugsöffnungen sind Lockerungen im Freiheitsentzug, namentlich
+
+die Verlegung in eine offene Anstalt, die Gewährung von Urlaub, die
+Zulassung zum Arbeitsexternat oder zum Wohnexternat und die
+bedingte Entlassung.
+3 Gemeingefährlichkeit ist anzunehmen, wenn die Gefahr besteht, dass
+
+der Gefangene flieht und eine weitere Straftat begeht, durch die er die
+physische, psychische oder sexuelle Integrität einer anderen Person
+schwer beeinträchtigt.
+
+27
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+
+33
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 76
+Vollzugsort
+
+1 Freiheitsstrafen werden in einer geschlossenen oder offenen Straf-
+
+anstalt vollzogen.
+2 Der Gefangene wird in eine geschlossene Strafanstalt oder in eine
+
+geschlossene Abteilung einer offenen Strafanstalt eingewiesen, wenn
+die Gefahr besteht, dass er flieht, oder zu erwarten ist, dass er weitere
+Straftaten begeht.
+Art. 77
+Normalvollzug
+
+Der Gefangene verbringt seine Arbeits-, Ruhe- und Freizeit in der
+Regel in der Anstalt.
+
+Arbeitsexternat
+und Wohnexternat
+
+1 Die Freiheitsstrafe wird in der Form des Arbeitsexternats vollzogen,
+
+Art. 77a
+wenn der Gefangene einen Teil der Freiheitsstrafe, in der Regel mindestens die Hälfte, verbüsst hat und nicht zu erwarten ist, dass er flieht
+oder weitere Straftaten begeht.
+2 Im Arbeitsexternat arbeitet der Gefangene ausserhalb der Anstalt und
+
+verbringt die Ruhe- und Freizeit in der Anstalt. Der Wechsel ins
+Arbeitsexternat erfolgt in der Regel nach einem Aufenthalt von angemessener Dauer in einer offenen Anstalt oder der offenen Abteilung
+einer geschlossenen Anstalt. Als Arbeiten ausserhalb der Anstalt
+gelten auch Hausarbeit und Kinderbetreuung.
+3 Bewährt sich der Gefangene im Arbeitsexternat, so erfolgt der weite-
+
+re Vollzug in Form des Wohn- und Arbeitsexternats. Dabei wohnt und
+arbeitet der Gefangene ausserhalb der Anstalt, untersteht aber weiterhin der Strafvollzugsbehörde.
+Art. 77b
+Halbgefangenschaft
+
+Eine Freiheitsstrafe von sechs Monaten bis zu einem Jahr wird in der
+Form der Halbgefangenschaft vollzogen, wenn nicht zu erwarten ist,
+dass der Gefangene flieht oder weitere Straftaten begeht. Der Gefangene setzt dabei seine Arbeit oder Ausbildung ausserhalb der Anstalt
+fort und verbringt die Ruhe- und Freizeit in der Anstalt. Die für diese
+Vollzugsdauer notwendige Betreuung des Verurteilten ist zu gewährleisten.
+Art. 78
+
+Einzelhaft
+
+34
+
+Einzelhaft als ununterbrochene Trennung von den anderen Gefangenen
+darf nur angeordnet werden:
+a. bei Antritt der Strafe und zur Einleitung des Vollzugs für die
+Dauer von höchstens einer Woche;
+
+Erstes Buch: Allgemeine Bestimmungen
+
+b.
+c.
+
+311.0
+
+zum Schutz des Gefangenen oder Dritter;
+als Disziplinarsanktion.
+
+Art. 79
+Vollzugsform
+für kurze
+Freiheitsstrafen
+
+1 Freiheitsstrafen von weniger als sechs Monaten und nach Anrech-
+
+nung der Untersuchungshaft verbleibende Reststrafen von weniger als
+sechs Monaten werden in der Regel in der Form der Halbgefangenschaft vollzogen.
+2 Freiheitsstrafen von nicht mehr als vier Wochen können auf Gesuch
+
+hin tageweise vollzogen werden. Die Strafe wird in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- oder Ferientage des Gefangenen
+fallen.
+3 Halbgefangenschaft und tageweiser Vollzug können auch in einer
+
+besonderen Abteilung eines Untersuchungsgefängnisses vollzogen
+werden.
+Art. 80
+Abweichende
+Vollzugsformen
+
+1 Von den für den Vollzug geltenden Regeln darf zu Gunsten des
+
+Gefangenen abgewichen werden:
+a.
+
+wenn der Gesundheitszustand des Gefangenen dies erfordert;
+
+b.
+
+bei Schwangerschaft, Geburt und für die Zeit unmittelbar nach
+der Geburt;
+
+c.
+
+zur gemeinsamen Unterbringung von Mutter und Kleinkind,
+sofern dies auch im Interesse des Kindes liegt.
+
+2 Wird die Strafe nicht in einer Strafanstalt, sondern in einer anderen
+
+geeigneten Einrichtung vollzogen, so untersteht der Gefangene den
+Reglementen dieser Einrichtung, soweit die Vollzugsbehörde nichts
+anderes verfügt.
+Art. 81
+Arbeit
+
+1 Der Gefangene ist zur Arbeit verpflichtet. Die Arbeit hat so weit als
+
+möglich seinen Fähigkeiten, seiner Ausbildung und seinen Neigungen
+zu entsprechen.
+2 Der
+
+Gefangene kann mit seiner Zustimmung bei einem privaten
+Arbeitgeber beschäftigt werden.
+Art. 82
+
+Aus- und
+Weiterbildung
+
+Dem Gefangenen ist bei Eignung nach Möglichkeit Gelegenheit zu
+einer seinen Fähigkeiten entsprechenden Aus- und Weiterbildung zu
+geben.
+
+35
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 83
+Arbeitsentgelt
+
+1 Der Gefangene erhält für seine Arbeit ein von seiner Leistung abhän-
+
+giges und den Umständen angepasstes Entgelt.
+2 Der
+
+Gefangene kann während des Vollzugs nur über einen Teil
+seines Arbeitsentgeltes frei verfügen. Aus dem anderen Teil wird für
+die Zeit nach der Entlassung eine Rücklage gebildet. Das Arbeitsentgelt darf weder gepfändet noch mit Arrest belegt noch in eine Konkursmasse einbezogen werden. Jede Abtretung und Verpfändung des
+Arbeitsentgeltes ist nichtig.
+
+3 Nimmt der Gefangene an einer Aus- und Weiterbildung teil, welche
+
+der Vollzugsplan an Stelle einer Arbeit vorsieht, so erhält er eine
+angemessene Vergütung.
+Art. 84
+Beziehungen
+zur Aussenwelt
+
+1 Der Gefangene hat das Recht, Besuche zu empfangen und mit Perso-
+
+nen ausserhalb der Anstalt Kontakt zu pflegen. Der Kontakt mit nahe
+stehenden Personen ist zu erleichtern.
+2 Der Kontakt kann kontrolliert und zum Schutz der Ordnung und
+
+Sicherheit der Strafanstalt beschränkt oder untersagt werden. Die
+Überwachung von Besuchen ist ohne Wissen der Beteiligten nicht
+zulässig. Vorbehalten bleiben strafprozessuale Massnahmen zur
+Sicherstellung einer Strafverfolgung.
+3 Geistlichen, Ärzten, Rechtsanwälten, Notaren und Vormündern sowie
+
+Personen mit vergleichbaren Aufgaben kann innerhalb der allgemeinen
+Anstaltsordnung der freie Verkehr mit den Gefangenen gestattet werden.
+4 Der Kontakt mit Verteidigern ist zu gestatten. Besuche des Verteidi-
+
+gers dürfen beaufsichtigt, die Gespräche aber nicht mitgehört werden.
+Eine inhaltliche Überprüfung der Korrespondenz und anwaltlicher
+Schriftstücke ist nicht gestattet. Der anwaltliche Kontakt kann bei
+Missbrauch von der zuständigen Behörde untersagt werden.
+5 Der Verkehr mit den Aufsichtsbehörden darf nicht kontrolliert wer-
+
+den.
+6 Dem Gefangenen ist zur Pflege der Beziehungen zur Aussenwelt, zur
+
+Vorbereitung seiner Entlassung oder aus besonderen Gründen in
+angemessenem Umfang Urlaub zu gewähren, soweit sein Verhalten im
+Strafvollzug dem nicht entgegensteht und keine Gefahr besteht, dass er
+flieht oder weitere Straftaten begeht.
+7 Vorbehalten bleiben Artikel 36 des Wiener Übereinkommens vom
+
+24. April 196328 über konsularische Beziehungen sowie andere für die
+Schweiz verbindliche völkerrechtliche Regeln über den Besuchs- und
+Briefverkehr.
+28
+
+36
+
+SR 0.191.02
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+Art. 85
+Kontrollen und
+Untersuchungen
+
+1 Die persönlichen Effekten und die Unterkunft des Gefangenen kön-
+
+nen zum Schutz der Ordnung und Sicherheit der Strafanstalt durchsucht werden.
+2 Beim Gefangenen, der im Verdacht steht, auf sich oder in seinem
+
+Körper unerlaubte Gegenstände zu verbergen, kann eine Leibesvisitation durchgeführt werden. Diese ist von einer Person gleichen
+Geschlechts vorzunehmen. Ist sie mit einer Entkleidung verbunden, so
+ist sie in Abwesenheit der anderen Gefangenen durchzuführen. Untersuchungen im Körperinnern sind von einem Arzt oder von anderem
+medizinischem Personal vorzunehmen.
+Art. 86
+Bedingte
+Entlassung.
+a. Gewährung
+
+1 Hat der Gefangene zwei Drittel seiner Strafe, mindestens aber drei
+
+Monate verbüsst, so ist er durch die zuständige Behörde bedingt zu
+entlassen, wenn es sein Verhalten im Strafvollzug rechtfertigt und
+nicht anzunehmen ist, er werde weitere Verbrechen oder Vergehen
+begehen.
+2 Die zuständige Behörde prüft von Amtes wegen, ob der Gefangene
+
+bedingt entlassen werden kann. Sie holt einen Bericht der Anstaltsleitung ein. Der Gefangene ist anzuhören.
+3 Wird
+
+die bedingte Entlassung verweigert, so hat die zuständige
+Behörde mindestens einmal jährlich neu zu prüfen, ob sie gewährt
+werden kann.
+
+4 Hat der Gefangene die Hälfte seiner Strafe, mindestens aber drei
+
+Monate verbüsst, so kann er ausnahmsweise bedingt entlassen werden,
+wenn ausserordentliche, in der Person des Gefangenen liegende
+Umstände dies rechtfertigen.
+5 Bei
+
+einer lebenslangen Freiheitsstrafe ist die bedingte Entlassung
+nach Absatz 1 frühestens nach 15, nach Absatz 4 frühestens nach
+zehn Jahren möglich.
+Art. 87
+
+b. Probezeit
+
+1 Dem bedingt Entlassenen wird eine Probezeit auferlegt, deren Dauer
+
+dem Strafrest entspricht. Sie beträgt jedoch mindestens ein Jahr und
+höchstens fünf Jahre.
+2 Die Vollzugsbehörde ordnet in der Regel für die Dauer der Probezeit
+
+Bewährungshilfe an. Sie kann dem bedingt Entlassenen Weisungen
+erteilen.
+3 Erfolgte die bedingte Entlassung aus einer Freiheitsstrafe, die wegen
+
+einer Straftat nach Artikel 64 Absatz 1 verhängt worden war, und
+erscheinen bei Ablauf der Probezeit die Bewährungshilfe oder Weisungen weiterhin notwendig, um der Gefahr weiterer Straftaten dieser
+37
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art zu begegnen, so kann das Gericht auf Antrag der Vollzugsbehörde
+die Bewährungshilfe oder die Weisungen jeweils um ein bis fünf Jahre
+verlängern oder für diese Zeit neue Weisungen anordnen. Die Rückversetzung in den Strafvollzug nach Artikel 95 Absatz 5 ist in diesem
+Fall nicht möglich.
+Art. 88
+c. Bewährung
+
+Hat sich der bedingt Entlassene bis zum Ablauf der Probezeit bewährt,
+so ist er endgültig entlassen.
+Art. 89
+
+d. Nichtbewährung
+
+1 Begeht der bedingt Entlassene während der Probezeit ein Verbrechen
+
+oder Vergehen, so ordnet das für die Beurteilung der neuen Tat
+zuständige Gericht die Rückversetzung an.
+2 Ist trotz des während der Probezeit begangenen Verbrechens oder
+
+Vergehens nicht zu erwarten, dass der Verurteilte weitere Straftaten
+begehen wird, so verzichtet das Gericht auf eine Rückversetzung. Es
+kann den Verurteilten verwarnen und die Probezeit um höchstens die
+Hälfte der von der zuständigen Behörde ursprünglich festgesetzten
+Dauer verlängern. Erfolgt die Verlängerung erst nach Ablauf der
+Probezeit, so beginnt sie am Tag der Anordnung. Die Bestimmungen
+über die Bewährungshilfe und die Weisungen sind anwendbar
+(Art. 93–95).
+3 Entzieht
+
+sich der bedingt Entlassene der Bewährungshilfe oder
+missachtet er die Weisungen, so sind die Artikel 95 Absätze 3–5
+anwendbar.
+
+4 Die Rückversetzung darf nicht mehr angeordnet werden, wenn seit
+
+dem Ablauf der Probezeit drei Jahre vergangen sind.
+5 Die Untersuchungshaft, die der Täter während des Verfahrens der
+
+Rückversetzung ausgestanden hat, ist auf den Strafrest anzurechnen.
+6 Sind
+
+auf Grund der neuen Straftat die Voraussetzungen für eine
+unbedingte Freiheitsstrafe erfüllt und trifft diese mit der durch den
+Widerruf vollziehbar gewordenen Reststrafe zusammen, so bildet das
+Gericht in Anwendung von Artikel 49 eine Gesamtstrafe. Auf diese
+sind die Regeln der bedingten Entlassung erneut anwendbar. Wird nur
+die Reststrafe vollzogen, so ist Artikel 86 Absätze 1–4 anwendbar.
+
+7 Trifft eine durch den Entscheid über die Rückversetzung vollziehbar
+
+gewordene Reststrafe mit dem Vollzug einer Massnahme nach den
+Artikeln 59–61 zusammen, so ist Artikel 57 Absätze 2 und 3 anwendbar.
+
+38
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+Art. 90
+3. Vollzug von
+Massnahmen
+
+1 Eine Person, die sich im Vollzug einer Massnahme nach den Arti-
+
+keln 59–61 befindet, darf nur dann ununterbrochen von den andern
+Eingewiesenen getrennt untergebracht werden, wenn dies unerlässlich
+ist:
+a.
+
+als vorübergehende therapeutische Massnahme;
+
+b.
+
+zum Schutz des Eingewiesenen oder Dritter;
+
+c.
+
+als Disziplinarsanktion.
+
+2 Zu Beginn des Vollzugs der Massnahme wird zusammen mit dem
+
+Eingewiesenen oder seinem gesetzlichen Vertreter ein Vollzugsplan
+erstellt. Dieser enthält namentlich Angaben über die Behandlung der
+psychischen Störung, der Abhängigkeit oder der Entwicklungsstörung
+des Eingewiesenen sowie zur Vermeidung von Drittgefährdung.
+2bis Massnahmen nach den Artikeln 59–61 und 64 können in der Form
+des Wohn- und Arbeitsexternats vollzogen werden, wenn begründete
+Aussicht besteht, dass dies entscheidend dazu beiträgt, den Zweck der
+Massnahme zu erreichen, und wenn keine Gefahr besteht, dass der
+Eingewiesene flieht oder weitere Straftaten begeht. Artikel 77a Absätze 2 und 3 gilt sinngemäss.29
+3 Ist der Eingewiesene arbeitsfähig, so wird er zur Arbeit angehalten,
+
+soweit seine stationäre Behandlung oder Pflege dies erfordert oder
+zulässt. Die Artikel 81–83 sind sinngemäss anwendbar.
+4 Für die Beziehungen des Eingewiesenen zur Aussenwelt gilt Arti-
+
+kel 84 sinngemäss, sofern nicht Gründe der stationären Behandlung
+weiter gehende Einschränkungen gebieten.
+4bis Für die Einweisung in eine offene Einrichtung und für die Bewilligung von Vollzugsöffnungen gilt Artikel 75a sinngemäss.30
+5 Für Kontrollen und Untersuchungen gilt Artikel 85 sinngemäss.
+
+Art. 91
+4. Gemeinsame
+Bestimmungen.
+Disziplinarrecht
+
+29
+30
+
+1 Gegen Gefangene und Eingewiesene, welche in schuldhafter Weise
+
+gegen Strafvollzugsvorschriften oder den Vollzugsplan verstossen,
+können Disziplinarsanktionen verhängt werden.
+
+Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+
+39
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+2 Disziplinarsanktionen sind:
+
+a.
+
+der Verweis;
+
+b.
+
+der zeitweise Entzug oder die Beschränkung der Verfügung
+über Geldmittel, der Freizeitbeschäftigung oder der Aussenkontakte;
+
+c.31 die Busse; sowie
+d.32 der Arrest als eine zusätzliche Freiheitsbeschränkung.
+3 Die Kantone erlassen für den Straf- und Massnahmenvollzug ein
+
+Disziplinarrecht. Dieses umschreibt die Disziplinartatbestände,
+bestimmt die Sanktionen und deren Zumessung und regelt das Verfahren.
+Art. 92
+Unterbrechung
+des Vollzugs
+
+Der Vollzug von Strafen und Massnahmen darf aus wichtigen Gründen unterbrochen werden.
+
+Fünfter Titel:
+Bewährungshilfe, Weisungen und freiwillige
+soziale Betreuung
+Art. 93
+Bewährungshilfe
+
+1 Mit der Bewährungshilfe sollen die betreuten Personen vor Rückfäl-
+
+ligkeit bewahrt und sozial integriert werden. Die für die Bewährungshilfe zuständige Behörde leistet und vermittelt die hierfür erforderliche
+Sozial- und Fachhilfe.
+2 Personen, die in der Bewährungshilfe tätig sind, haben über ihre
+
+Wahrnehmungen zu schweigen. Sie dürfen Auskünfte über die persönlichen Verhältnisse der betreuten Person Dritten nur geben, wenn die
+betreute Person oder die für die Bewährungshilfe zuständige Person
+schriftlich zustimmt.
+3 Die Behörden der Strafrechtspflege können bei der für die Bewäh-
+
+rungshilfe zuständigen Behörde einen Bericht über die betreute Person
+einholen.
+Art. 94
+Weisungen
+
+31
+32
+
+40
+
+Die Weisungen, welche das Gericht oder die Strafvollzugsbehörde
+dem Verurteilten für die Probezeit erteilen kann, betreffen insbesondere
+die Berufsausübung, den Aufenthalt, das Führen eines Motorfahrzeu-
+
+Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+Ursprünglich Bst. c.
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
+ges, den Schadenersatz sowie die ärztliche und psychologische
+Betreuung.
+Art. 95
+Gemeinsame
+Bestimmungen
+
+1 Das Gericht und die Strafvollzugsbehörde können vor ihrem Ent-
+
+scheid über Bewährungshilfe und Weisungen einen Bericht der für die
+Bewährungshilfe und die Kontrolle der Weisungen zuständigen
+Behörde einholen. Die betroffene Person kann zum Bericht Stellung
+nehmen. Abweichende Stellungnahmen sind im Bericht festzuhalten.
+2 Die Anordnung von Bewährungshilfe und die Weisungen sind im
+
+Urteil oder im Entscheid festzuhalten und zu begründen.
+3 Entzieht sich der Verurteilte der Bewährungshilfe oder missachtet er
+
+die Weisungen oder sind die Bewährungshilfe oder die Weisungen
+nicht durchführbar oder nicht mehr erforderlich, so erstattet die
+zuständige Behörde dem Gericht oder den Strafvollzugsbehörden
+Bericht.
+4 Das Gericht oder die Strafvollzugsbehörde kann in den Fällen nach
+
+Absatz 3:
+a.
+
+die Probezeit um die Hälfte verlängern;
+
+b.
+
+die Bewährungshilfe aufheben oder neu anordnen;
+
+c.
+
+die Weisungen ändern, aufheben oder neue Weisungen erteilen.
+
+5 Das Gericht kann in den Fällen nach Absatz 3 die bedingte Strafe
+
+widerrufen oder die Rückversetzung in den Straf- oder Massnahmenvollzug anordnen, wenn ernsthaft zu erwarten ist, dass der Verurteilte
+neue Straftaten begeht.
+Art. 96
+Soziale
+Betreuung
+
+Die Kantone stellen für die Dauer des Strafverfahrens und des Strafvollzugs eine soziale Betreuung sicher, die freiwillig in Anspruch
+genommen werden kann.
+
+Sechster Titel: Verjährung
+Art. 97
 1. Verfolgungsverjährung.
 Fristen
 
@@ -1623,12 +2745,18 @@ Fristen
 
 a.
 
-30 Jahren, wenn die Tat mit lebenslänglichem Zuchthaus
+30 Jahren, wenn die Tat mit lebenslänglicher Freiheitsstrafe
 bedroht ist;
 
 b.
 
-15 Jahren, wenn die Tat mit Gefängnis von mehr als drei Jahren oder mit Zuchthaus bedroht ist;
+15 Jahren, wenn die Tat mit einer Freiheitsstrafe von mehr als
+drei Jahren bedroht ist;
+41
+
+311.0
+
+Schweizerisches Strafgesetzbuch
 
 c.
 
@@ -1640,41 +2768,24 @@ ist.
 Abhängigen (Art. 188) sowie bei Straftaten nach den Artikeln 111,
 113, 122, 182, 189–191 und 195, die sich gegen ein Kind unter
 16 Jahren richten, dauert die Verfolgungsverjährung in jedem Fall
-mindestens bis zum vollendeten 25. Lebensjahr des Opfers.53
+mindestens bis zum vollendeten 25. Lebensjahr des Opfers.33
 3 Ist vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergan-
 
 gen, so tritt die Verjährung nicht mehr ein.
-52
-
-53
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Verjährung der Strafverfolgung im
-allgemeinen und bei Sexualdelikten an Kindern), in Kraft seit 1. Okt. 2002
-(AS 2002 2993 2996 3146; BBl 2000 2943).
-Fassung gemäss Art. 2 Ziff. 1 des BB vom 24. März 2006 über die Genehmigung und die
-Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte des
-Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, in Kraft seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807).
-
-29
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 4 Die Verjährung der Strafverfolgung von sexuellen Handlungen mit
 
 Kindern (Art. 187) und unmündigen Abhängigen (Art. 188) sowie von
 Straftaten nach den Artikeln 111–113, 122, 182, 189–191 und 195, die
 sich gegen ein Kind unter 16 Jahren richten, bemisst sich nach den
 Absätzen 1–3, wenn die Straftat vor dem Inkrafttreten der Änderung
-vom 5. Oktober 200154 begangen worden ist und die Verfolgungsverjährung zu diesem Zeitpunkt noch nicht eingetreten ist.55
-Art. 7156
+vom 5. Oktober 200134 begangen worden ist und die Verfolgungsverjährung zu diesem Zeitpunkt noch nicht eingetreten ist.35
+Art. 98
 Beginn
 
 Die Verjährung beginnt:
 a.
 
-mit dem Tag, an dem der Täter die strafbare Handlung ausführt;
+mit dem Tag, an dem der Täter die strafbare Tätigkeit ausführt;
 
 b.
 
@@ -1685,803 +2796,106 @@ c.
 
 wenn das strafbare Verhalten dauert, mit dem Tag, an dem dieses Verhalten aufhört.
 
-Art. 7257
-Art. 73
+Art. 99
 2. Vollstreckungsverjährung.
 Fristen
 
-1. Die Strafen verjähren:
-lebenslängliche Zuchthausstrafe in 30 Jahren;
-Zuchthausstrafe von zehn oder mehr Jahren in 25 Jahren;
-Zuchthausstrafe von fünf bis zu zehn Jahren in 20 Jahren;
-Zuchthausstrafe von weniger als fünf Jahren in 15 Jahren;
-Gefängnis von mehr als einem Jahr in zehn Jahren;
-jede andere Strafe in fünf Jahren.
-2. Die Verjährung der Hauptstrafe zieht die Verjährung der Nebenstrafen nach sich.
+33
 
-54
-55
+34
+35
 
-56
+42
 
-57
+1 Die Strafen verjähren in:
 
-30
+a.
 
+30 Jahren, wenn eine lebenslängliche Freiheitsstrafe ausgesprochen wurde;
+
+b.
+
+25 Jahren, wenn eine Freiheitsstrafe von zehn oder mehr Jahren ausgesprochen wurde;
+
+c.
+
+20 Jahren, wenn eine Freiheitsstrafe von mindestens fünf und
+weniger als zehn Jahren ausgesprochen wurde;
+
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 24. März 2006 über die Genehmigung und die
+Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte des
+Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, in Kraft seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807).
 AS 2002 2993
 Fassung gemäss Art. 2 Ziff. 1 des BB vom 24. März 2006 über die Genehmigung und die
 Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte des
 Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, in Kraft seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Verjährung der Strafverfolgung im
-allgemeinen und bei Sexualdelikten an Kindern), in Kraft seit 1. Okt. 2002
-(AS 2002 2993 2996 3146; BBl 2000 2943).
-Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Verjährung der Strafverfolgung im
-allgemeinen und bei Sexualdelikten an Kindern) (AS 2002 2993; BBl 2000 2943).
+
+Erstes Buch: Allgemeine Bestimmungen
 
 311.0
 
-Bundesgesetz
+d.
 
-Art. 7458
+15 Jahren, wenn eine Freiheitsstrafe von mehr als einem und
+weniger als fünf Jahren ausgesprochen wurde;
+
+e.
+
+fünf Jahren, wenn eine andere Strafe ausgesprochen wurde.
+
+2 Die Verjährungsfrist einer Freiheitsstrafe verlängert sich:
+
+a.
+
+um die Zeit, während der sich der Täter im ununterbrochenen
+Vollzug dieser oder einer anderen Freiheitsstrafe oder Massnahme, die unmittelbar vorausgehend vollzogen wird, befindet;
+
+b.
+
+um die Dauer der Probezeit bei bedingter Entlassung.
+
+Art. 100
 Beginn
 
-Die Verjährung beginnt mit dem Tag, an dem das Urteil rechtlich vollstreckbar wird, beim bedingten Strafvollzug oder beim Vollzug einer
-Massnahme mit dem Tag, an dem der Vollzug der Strafe angeordnet
-wird.
-Art. 7559
-
-Ruhen und
-Unterbrechung
-
-1. Die Verjährung einer Freiheitsstrafe ruht während des ununterbrochenen Vollzugs dieser oder einer andern Freiheitsstrafe oder sichernden Massnahme, die unmittelbar vorausgehend vollzogen wird, und
-während der Probezeit bei bedingter Entlassung.
-2. Die Verjährung wird unterbrochen durch den Vollzug und durch
-jede auf Vollstreckung der Strafe gerichtete Handlung der Behörde,
-der die Vollstreckung obliegt.
-Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
-Jedoch ist die Strafe in jedem Falle verjährt, wenn die ordentliche
-Verjährungsfrist um die Hälfte überschritten ist.
-Art. 75bis 60
+Die Verjährung beginnt mit dem Tag, an dem das Urteil rechtlich
+vollstreckbar wird. Bei der bedingten Strafe oder beim vorausgehenden Vollzug einer Massnahme beginnt sie mit dem Tag, an dem der
+Vollzug der Strafe angeordnet wird.
+Art. 101
 
 3. Unverjährbarkeit
 
-58
-59
-60
+1 Keine Verjährung tritt ein für Verbrechen, die:
 
-61
-
-1 Keine Verjährung tritt ein für Verbrechen, die
-
-1.
+a.
 
 auf die Ausrottung oder Unterdrückung einer Bevölkerungsgruppe aus Gründen ihrer Staatsangehörigkeit, Rasse, Religion
 oder ihrer ethnischen, sozialen oder politischen Zugehörigkeit
-gerichtet waren oder
+gerichtet waren;
 
-2.
+b.
 
-in den Genfer Übereinkommen vom 12. August 194961 und
+in den Genfer Übereinkommen vom 12. August 194936 und
 den andern von der Schweiz ratifizierten internationalen Vereinbarungen über den Schutz der Kriegsopfer als schwer
 bezeichnet werden, sofern die Tat nach Art ihrer Begehung
-besonders schwer war oder
+besonders schwer war; oder
 
-3.
+c.
 
-als Mittel zu Erpressung oder Nötigung Leib und Leben von
+als Mittel zu Erpressung oder Nötigung Leib und Leben vieler
 Menschen in Gefahr brachten oder zu bringen drohten,
 namentlich unter Verwendung von Massenvernichtungsmitteln, Auslösen von Katastrophen oder in Verbindung mit Geiselnahmen.
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807: BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807: BBl 1965 I 561).
-Eingefügt durch Art. 109 Abs. 2 Bst. a des Rechtshilfegesetzes, in Kraft seit 1. Jan. 1983
-(SR 351.1). Artikel 75bis gilt, wenn die Strafverfolgung oder die Strafe nach bisherigem
-Recht am 1. Jan. 1983 noch nicht verjährt war.
-SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
+2 Wäre die Strafverfolgung bei Anwendung der Artikel 97 und 98
 
-31
+verjährt, so kann das Gericht die Strafe mildern.
+3 Die Absätze 1 und 2 gelten, wenn die Strafverfolgung oder die Strafe
 
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-2 Wäre die Strafverfolgung bei Anwendung der Artikel 70 und 71 ver-
-
-jährt, so kann der Richter die Strafe nach freiem Ermessen mildern.62
-
-Vierter Abschnitt: Die Rehabilitation
-Art. 7663
-Art. 7764
-Wiedereinsetzung in die
-Amtsfähigkeit
-
-Ist der Täter unfähig erklärt worden, Mitglied einer Behörde oder
-Beamter zu sein, und ist das Urteil seit mindestens zwei Jahren vollzogen, so kann ihn der Richter auf sein Gesuch wieder wählbar erklären, wenn sein Verhalten dies rechtfertigt und wenn er den gerichtlich
-oder durch Vergleich festgestellten Schaden ersetzt hat.
-Art. 78
-
-Wiedereinsetzung in die
-elterliche Gewalt
-und in die
-Fähigkeit, Vormund zu sein
-
-Ist der Täter für unfähig erklärt worden, die elterliche Gewalt auszuüben oder Vormund oder Beistand zu werden, und ist das Urteil seit
-mindestens zwei Jahren vollzogen, so kann der Richter ihn auf sein
-Gesuch, nach Anhörung der Vormundschaftsbehörde, in diese Fähigkeiten wieder einsetzen, wenn sein Verhalten dies rechtfertigt, und
-wenn er, soweit es ihm zuzumuten war, den gerichtlich oder durch
-Vergleich festgestellten Schaden ersetzt hat.
-Art. 79
-
-Aufhebung des
-Verbotes, einen
-Beruf, ein
-Gewerbe oder
-ein Handelsgeschäft auszuüben
-
-62
-63
-64
-
-32
-
-Hat der Richter dem Täter die Ausübung eines Berufes, eines Gewerbes oder eines Handelsgeschäftes untersagt, und ist das Urteil seit
-mindestens zwei Jahren vollzogen, so kann der Richter ihn auf sein
-Gesuch zu der Ausübung des Berufes, des Gewerbes oder des Handelsgeschäftes wieder zulassen, wenn ein weiterer Missbrauch nicht zu
-befürchten ist, und wenn der Verurteilte den gerichtlich oder durch
-Vergleich festgestellten Schaden, soweit es ihm zuzumuten war,
-ersetzt hat.
-
-Fassung gemäss Ziff. I des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
-in Kraft seit 1. Okt. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
-Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-311.0
-
-Bundesgesetz
-
-Art. 8065
-Löschung des
-Eintrags im
-Strafregister
-
-1. Der Strafregisterführer löscht den Eintrag von Amtes wegen, wenn
-seit dem Urteil über die richterlich zugemessene Dauer der Freiheitsstrafe hinaus folgende Fristen verstrichen sind:
-bei Zuchthaus und Verwahrung nach Artikel 42: 20 Jahre,
-bei Gefängnis, den übrigen sichernden Massnahmen und der Massnahme nach Artikel 100bis: 15 Jahre,
-bei Haft und den nach Artikel 37bis Ziffer 1 vollziehbaren Gefängnisstrafen von nicht mehr als drei Monaten: zehn Jahre.
-Bei Busse als Hauptstrafe wird der Eintrag zehn Jahre nach dem Urteil
-gelöscht.
-2. Der Richter kann auf Gesuch des Verurteilten die Löschung verfügen, wenn das Verhalten des Verurteilten dies rechtfertigt und der
-Verurteilte den gerichtlich oder durch Vergleich festgestellten Schaden, soweit es ihm zuzumuten war ersetzt hat, die Busse bezahlt,
-abverdient oder erlassen und das Urteil bezüglich der Nebenstrafen
-vollzogen ist.
-In diesen Fällen betragen die Fristen für die Löschung seit Vollzug des
-Urteils:
-bei Zuchthaus und Verwahrung nach Artikel 42: zehn Jahre,
-bei Gefängnis, den übrigen sichernden Massnahmen und den Massnahmen nach Artikel 100bis: fünf Jahre,
-bei Haft, den nach Artikel 37bis Ziffer 1 vollziehbaren Gefängnisstrafen von nicht mehr als drei Monaten und der Busse als Hauptstrafe:
-zwei Jahre.
-Die Löschung kann schon früher verfügt werden, wenn ein besonders
-verdienstliches Verhalten des Verurteilten dies rechtfertigt.
-Der für die Löschung des zuletzt eingetragenen Urteils zuständige
-Richter ist befugt, auch die gleichzeitige Löschung der andern Eintragungen zu verfügen, wenn die Voraussetzungen erfüllt sind.
-Art. 8166
-
-Gemeinsame
-Bestimmungen
-
-65
-66
-67
-
-1 Der
-
-Verbüssung der Strafe wird der Erlass durch Begnadigung
-gleichgestellt, bei der Busse auch der Ausschluss ihrer Umwandlung.67
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
-(AS 1951 1 16; BBl 1949 I 1249).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-33
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-2 Wenn sich ein bedingt Entlassener bewährt hat, so laufen die Fristen
-
-zur Stellung des Rehabilitationsgesuches vom Tag der bedingten Entlassung an. War der Verurteilte nach Artikel 42 verwahrt, so ist eine
-Rehabilitation nicht früher als fünf Jahre nach seiner endgültigen Entlassung zulässig.68
-3 Weist der Richter ein Gesuch um Rehabilitation ab, so kann er verfü-
-
-gen, dass das Gesuch binnen einer Frist, die zwei Jahre nicht übersteigen soll, nicht erneuert werden darf.
-
-Vierter Titel: Kinder und Jugendliche69
-Erster Abschnitt: Kinder
-Art. 8270
-Altersgrenzen
-
-1 Kinder, die das 7. Altersjahr noch nicht zurückgelegt haben, fallen
-
-nicht unter dieses Gesetz.
-2 Begeht
-
-ein Kind, welches das 7., aber nicht das 15. Altersjahr
-zurückgelegt hat, eine vom Gesetz mit Strafe bedrohte Tat, so gelten
-die nachstehenden Bestimmungen.
-Art. 83
-
-Untersuchung
-
-Die zuständige Behörde stellt den Sachverhalt fest. Soweit die Beurteilung des Kindes es erfordert, macht sie Erhebungen über das Verhalten, die Erziehung und die Lebensverhältnisse des Kindes und zieht
-Berichte und Gutachten über dessen körperlichen und geistigen
-Zustand ein. Sie kann auch die Beobachtung des Kindes während einer
-gewissen Zeit anordnen.
-
-Erziehungsmassnahmen
-
-1 Bedarf das Kind einer besondern erzieherischen Betreuung, nament-
-
-Art. 8471
-lich wenn es schwererziehbar, verwahrlost oder erheblich gefährdet ist,
-so wird von der urteilenden Behörde die Erziehungshilfe, die Unterbringung in einer geeigneten Familie oder in einem Erziehungsheim
-angeordnet.
-2 Durch die Erziehungshilfe ist dafür zu sorgen, dass das Kind ange-
-
-messen gepflegt, erzogen und unterrichtet wird.
-68
-69
-70
-71
-
-34
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-
-311.0
-
-Bundesgesetz
-
-Art. 8572
-Besondere
-Behandlung
-
-1 Erfordert
-
-der Zustand des Kindes eine besondere Behandlung,
-namentlich wenn das Kind geisteskrank, schwachsinnig, blind, erheblich gehör- oder sprachbehindert, epileptisch oder in seiner geistigen
-oder sittlichen Entwicklung erheblich gestört oder ungewöhnlich
-zurückgeblieben ist, so ordnet die urteilende Behörde die notwendige
-Behandlung an.
-
-2 Diese Behandlung kann jederzeit auch neben den Massnahmen des
-
-Artikels 84 angeordnet werden.
-Art. 8673
-Änderung der
-Massnahmen
-
-1 Die urteilende Behörde kann die getroffene Massnahme durch eine
-
-andere Massnahme ersetzen.
-2 Vorgängig kann die Beobachtung des Kindes während einer gewis-
-
-sen Zeit angeordnet werden.
-Art. 86bis74
-Vollzug und
-Aufhebung der
-Massnahmen
-
-1 Die vollziehende Behörde überwacht in allen Fällen die Erziehung
-
-und die besondere Behandlung des Kindes.
-2 Wenn
-
-das Kind das 15. Altersjahr zurückgelegt hat, können auf
-Anordnung der vollziehenden Behörde die Massnahmen nach den
-Artikeln 91–94 vollzogen werden.
-
-3 Die
-
-vollziehende Behörde hebt die getroffenen Massnahmen auf,
-wenn sie ihren Zweck erreicht haben, spätestens jedoch mit dem
-zurückgelegten 20. Altersjahr. Bei Heimversorgung ist die Heimleitung anzuhören.
-Art. 8775
-
-Disziplinarstrafen
-
-1 Bedarf das Kind weder einer Erziehungsmassnahme noch besonderer
-
-Behandlung, so erteilt ihm die urteilende Behörde einen Verweis oder
-verpflichtet es zu einer Arbeitsleistung oder verhängt Schularrest von
-einem bis zu sechs Halbtagen.
-2 In geringfügigen Fällen kann die urteilende Behörde auch von diesen
-
-Disziplinarstrafen absehen und die Ahndung dem Inhaber der elterlichen Gewalt überlassen.
-72
-73
-74
-75
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-
-35
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Art. 8876
-Absehen von
-Massnahmen
-und Disziplinarstrafen
-
-Die urteilende Behörde kann von jeder Massnahme oder Disziplinarstrafe absehen,
-wenn bereits eine geeignete Massnahme getroffen oder das Kind
-bestraft worden ist,
-wenn das Kind aufrichtige Reue betätigt, insbesondere den Schaden
-durch eigene Leistung, soweit möglich, wiedergutgemacht hat,
-oder wenn seit der Tat drei Monate verstrichen sind.
-
-Zweiter Abschnitt: Jugendliche
-Art. 8977
-Altersgrenzen
-
-Begeht ein Jugendlicher, der das 15., aber nicht das 18. Altersjahr
-zurückgelegt hat, eine vom Gesetz mit Strafe bedrohte Tat, so gelten
-die nachstehenden Bestimmungen.
-Art. 90
-
-Untersuchung
-
-Die zuständige Behörde stellt den Sachverhalt fest. Soweit die Beurteilung des Jugendlichen es erfordert, macht sie Erhebungen über das
-Verhalten, die Erziehung und die Lebensverhältnisse des Jugendlichen
-und zieht Berichte und Gutachten über dessen körperlichen und geistigen Zustand ein. Sie kann auch die Beobachtung des Jugendlichen
-während einer gewissen Zeit anordnen.
-Art. 9178
-
-Erziehungsmassnahmen
-
-1. Bedarf der Jugendliche einer besondern erzieherischen Betreuung,
-namentlich wenn er schwererziehbar, verwahrlost oder erheblich
-gefährdet ist, so wird von der urteilenden Behörde die Erziehungshilfe,
-die Unterbringung in einer geeigneten Familie oder in einem Erziehungsheim angeordnet.
-Mit der Erziehungshilfe kann Einschliessung bis zu 14 Tagen oder
-Busse verbunden werden.
-Dem Jugendlichen können jederzeit bestimmte Weisungen erteilt werden, insbesondere über Erlernung eines Berufes, Aufenthalt, Verzicht
-
-76
-77
-78
+am 1. Januar 1983 nach dem bis zu jenem Zeitpunkt geltenden Recht
+noch nicht verjährt war.
 
 36
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-
-311.0
-
-Bundesgesetz
-
-auf alkoholische Getränke und Ersatz des Schadens innert bestimmter
-Frist.
-Durch die Erziehungshilfe ist dafür zu sorgen, dass der Jugendliche
-angemessen gepflegt, erzogen, unterrichtet und beruflich ausgebildet
-wird, dass er regelmässig arbeitet und seine Freizeit und seinen Verdienst angemessen verwendet.
-2. Ist der Jugendliche besonders verdorben oder hat er ein Verbrechen
-oder ein schweres Vergehen verübt, das einen hohen Grad der Gefährlichkeit oder Schwererziehbarkeit bekundet, so wird von der urteilenden Behörde seine Einweisung in ein Erziehungsheim für eine Mindestdauer von zwei Jahren angeordnet.
-Art. 9279
-Besondere
-Behandlung
-
-1 Erfordert der Zustand des Jugendlichen eine besondere Behandlung,
-
-namentlich wenn der Jugendliche geisteskrank, schwachsinnig, blind,
-erheblich gehör- oder sprachbehindert, epileptisch, trunksüchtig,
-rauschgiftsüchtig oder in seiner geistigen oder sittlichen Entwicklung
-erheblich gestört oder ungewöhnlich zurückgeblieben ist, so ordnet die
-urteilende Behörde die notwendige Behandlung an.
-2 Diese Behandlung kann jederzeit auch neben den Massnahmen des
-
-Artikels 91 angeordnet werden.
-Art. 9380
-Änderung der
-Massnahmen
-
-1 Die urteilende Behörde kann die getroffene Massnahme durch eine
-
-andere Massnahme ersetzen.
-2 Vorgängig kann die Beobachtung des Jugendlichen während einer
-
-gewissen Zeit angeordnet werden.
-Art. 93bis 81
-1 Die vollziehende Behörde überwacht in allen Fällen die Erziehung
-Vollzug und
-Versetzung in
-und die besondere Behandlung des Jugendlichen
-eine Arbeitserziehungsanstalt
-2 Ist ein Jugendlicher in ein Erziehungsheim eingewiesen worden, so
-
-kann die vollziehende Behörde die Massnahme in einer Arbeitserziehungsanstalt durchführen lassen, wenn er das 17. Altersjahr zurückgelegt hat.
-
-79
-80
-81
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561). Siehe auch Ziff. II der SchlB am Schluss
-dieses BG.
-
-37
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Art. 93ter 82
-Einweisung in
-ein Erziehungsheim für besonders schwierige
-Jugendliche
-
-1 Erweist sich der nach Artikel 91 in ein Erziehungsheim oder nach
-
-Artikel 93bis in eine Arbeitserziehungsanstalt Eingewiesene als ausserordentlich schwer erziehbar, so kann ihn die vollziehende Behörde,
-wenn nötig nach Einholung eines Gutachtens, in ein Therapieheim
-einweisen.
-2 Erweist sich der Jugendliche in einem Erziehungsheim als untragbar
-
-und gehört er nicht in ein Therapieheim, so kann ihn die vollziehende
-Behörde in eine Anstalt für Nacherziehung83 einweisen. Eine vorübergehende Versetzung kann auch aus disziplinarischen Gründen erfolgen.
-Art. 9484
-Bedingte Entlassung und
-Aufhebung der
-Massnahme
-
-1. Hat der Jugendliche mindestens ein Jahr in einer oder mehreren
-Anstalten nach Artikel 91 Ziffer 1, 93bis Absatz 2 oder 93ter zugebracht, im Falle der Einweisung nach Artikel 91 Ziffer 2 mindestens
-zwei Jahre, und ist anzunehmen, der Zweck der Massnahme sei
-erreicht, so kann ihn die vollziehende Behörde nach Anhören der
-Anstaltsleitung bedingt entlassen. Sie bestimmt eine Probezeit von
-sechs Monaten bis zu drei Jahren. Sie stellt den Entlassenen unter
-Schutzaufsicht. Damit können Weisungen nach Artikel 91 Ziffer 1
-Absatz 3 verbunden werden.
-2. Handelt der Entlassene während der Probezeit trotz förmlicher
-Mahnung der zuständigen Behörde einer ihm erteilten Weisung zuwider oder missbraucht er in anderer Weise die Freiheit, so kann ihn die
-vollziehende Behörde verwarnen, ihm bestimmte Weisungen erteilen,
-ihn in eine Anstalt zurückversetzen oder der urteilenden Behörde die
-Anordnung einer andern Massnahme beantragen.
-Nötigenfalls kann die vollziehende Behörde die Probezeit höchstens
-bis auf drei Jahre, aber nicht über das 22. Altersjahr hinaus verlängern.
-Wurde der bedingt zu Entlassende nach Artikel 91 Ziffer 2 in ein
-Erziehungsheim eingewiesen, kann die Probezeit bis auf fünf Jahre
-verlängert werden, aber nicht über das 25. Altersjahr hinaus.
-3. Bewährt sich der Entlassene bis zum Ablauf der Probezeit, so ist er
-endgültig entlassen. Die vollziehende Behörde verfügt die Löschung
-des Eintrags im Strafregister.
-
-82
-
-83
-
-84
-
-38
-
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561). Siehe auch Ziff. II der SchlB am Schluss
-dieses BG.
-Bis zur Schaffung einer solchen Anstalt kann die zuständige Behörde einen Jugendlichen,
-der sich in einem Erziehungsheim als untragbar erweist und nicht in ein Therapieheim
-gehört, in eine Anstalt gemäss Art. 37, 39 oder 100bis dieses Gesetzes einweisen
-(Art. 7 der V (1) vom 13. Nov. 1973 zum Schweizerischen Strafgesetzbuch – SR 311.01).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-
-311.0
-
-Bundesgesetz
-
-4. Die vollziehende Behörde hebt die übrigen Massnahmen nach Artikel 91 Ziffer 1 auf, sobald sie ihren Zweck erreicht haben.
-Haben sie ihren Zweck nicht vollständig erreicht, so kann die vollziehende Behörde den Jugendlichen bedingt entlassen. Es können
-damit Weisungen nach Artikel 91 Ziffer 1 Absatz 3 und Schutzaufsicht
-verbunden werden. Ziffer 2 Absatz 1 ist sinngemäss anwendbar. Weisungen und Schutzaufsicht werden aufgehoben, wenn sie nicht mehr
-nötig sind.
-5. Die vollziehende Behörde hebt die Einweisung in ein Erziehungsheim nach Artikel 91 Ziffer 2 spätestens mit dem zurückgelegten
-25. Altersjahr des Jugendlichen auf, die übrigen Massnahmen mit dem
-zurückgelegten 22. Altersjahr.
-Art. 94bis 85
-Entlassung aus
-der besondern
-Behandlung
-
-Die vollziehende Behörde verfügt die Entlassung aus einer Anstalt
-nach Artikel 92, sobald der Grund der Massnahme weggefallen ist. Ist
-der Grund nicht vollständig weggefallen, so kann die vollziehende
-Behörde eine probeweise Entlassung aus der Anstalt verfügen. Artikel
-94 Ziffern 1–3 sind sinngemäss anwendbar. Die vollziehende Behörde
-kann die Rückversetzung auch anordnen, wenn es sich herausstellt,
-dass der Zustand des Zöglings dies erfordert.
-Art. 9586
-
-Bestrafung
-
-1. Bedarf der Jugendliche weder einer Erziehungsmassnahme noch
-besonderer Behandlung, so erteilt ihn die urteilende Behörde einen
-Verweis oder verpflichtet ihn zu einer Arbeitsleistung oder bestraft ihn
-mit Busse oder mit Einschliessung von einem Tag bis zu einem Jahr.
-Einschliessung und Busse können verbunden werden.
-Begeht ein Jugendlicher, für den schon eine Massnahme angeordnet
-ist, eine neue strafbare Tat und genügt die Weiterführung der Massnahme oder ihre Änderung allein nicht, so kann er mit Busse oder mit
-Einschliessung bestraft werden. Ist er in einer Anstalt versorgt, so ist
-deren Leiter anzuhören. Einschliessung und Busse können verbunden
-werden.
-2. Wird der Jugendliche mit Busse bestraft, so sind die Artikel 48–50
-dieses Gesetzes anzuwenden. Doch tritt im Falle der Umwandlung an
-Stelle der Haft die Einschliessung.
-3. Die Einschliessung wird in einem für Jugendliche geeigneten Raum
-vollzogen, jedoch nicht in einer Straf- oder Verwahrungsanstalt. Ein-
-
-85
-86
-
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-
-39
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-schliessung von mehr als einem Monat ist durch Einweisung in ein
-Erziehungsheim zu vollziehen. Nach vollendetem 18. Altersjahr kann
-die Einschliessung in einem Haftlokal vollzogen werden, bei Einschliessung von mehr als einem Monat durch Einweisung in eine
-Arbeitserziehungsanstalt.
-Der Jugendliche wird angemessen beschäftigt und erzieherisch betreut.
-Wird die Einschliessung binnen drei Jahren nicht vollzogen, so fällt sie
-dahin.
-4. Sind zwei Drittel der Einschliessung verbüsst worden, mindestens
-aber ein Monat, so kann die vollziehende Behörde von sich aus oder
-auf Antrag, nach Anhören des Anstaltsleiters, die bedingte Entlassung
-gewähren. Die vollziehende Behörde bestimmt eine Probezeit von
-sechs Monaten bis zu drei Jahren. Sie stellt den Entlassenen unter
-Schutzaufsicht. Damit können Weisungen nach Artikel 91 Ziffer 1
-Absatz 3 verbunden werden.
-5. Handelt der Entlassene während der Probezeit trotz förmlicher
-Mahnung der zuständigen Behörde einer ihm erteilten Weisung zuwider, oder täuscht er in anderer Weise das auf ihn gesetzte Vertrauen, so
-verfügt die vollziehende Behörde die Rückversetzung. In leichten
-Fällen kann sie stattdessen den Jugendlichen verwarnen, ihm weitere
-Weisungen erteilen und die Probezeit höchstens um die Hälfte der
-ursprünglich festgesetzten Dauer verlängern.
-Bewährt sich der Entlassene bis zum Ablauf der Probezeit, so ist er
-endgültig entlassen. Die vollziehende Behörde verfügt die Löschung
-des Eintrags im Strafregister.
-Art. 9687
-Bedingter Strafvollzug
-
-1. Die urteilende Behörde kann die Einschliessung und den Vollzug
-der Busse aufschieben und eine Probezeit von sechs Monaten bis zu
-drei Jahren bestimmen, wenn nach Verhalten und Charakter des
-Jugendlichen zu erwarten ist, dass er keine weiteren strafbaren Handlungen begehen werde, insbesondere wenn er vorher noch keine oder
-nur geringfügige strafbare Handlungen begangen hat.
-2. Der Jugendliche wird unter Schutzaufsicht gestellt, wenn nicht
-besondere Umstände eine Ausnahme begründen. Dem Jugendlichen
-können Weisungen gemäss Artikel 91 Ziffer 1 Absatz 3 erteilt werden.
-3. Handelt der Jugendliche während der Probezeit trotz förmlicher
-Mahnung der zuständigen Behörde einer ihm erteilten Weisung zuwider, oder täuscht er in anderer Weise das auf ihn gesetzte Vertrauen, so
-verfügt die urteilende Behörde den Vollzug der Strafe.
-
-87
-
-40
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-
-311.0
-
-Bundesgesetz
-
-Statt den Strafvollzug anzuordnen, kann die urteilende Behörde in
-leichten Fällen den Jugendlichen verwarnen, ihm weitere Weisungen
-erteilen und die Probezeit höchstens um die Hälfte der ursprünglich
-festgesetzten Dauer verlängern.
-4. Bewährt sich der Jugendliche bis zum Ablauf der Probezeit, so verfügt die urteilende Behörde die Löschung des Eintrags im Strafregister.
-Art. 9788
-Aufschub der
-Anordnung einer
-Strafe oder
-Massnahme
-
-1 Kann nicht mit Sicherheit beurteilt werden, ob der Jugendliche einer
-
-der vorgesehenen Massnahmen bedarf oder ob er zu bestrafen ist, so
-kann die urteilende Behörde den Entscheid hierüber aufschieben. Sie
-setzt eine Probezeit von sechs Monaten bis zu drei Jahren fest und
-kann ihm Weisungen nach Artikel 91 Ziffer 1 Absatz 3 erteilen. Die
-weitere Entwicklung des Jugendlichen wird überwacht.
-2 Bewährt sich der Jugendliche während der Probezeit nicht, so ver-
-
-hängt die urteilende Behörde Einschliessung oder Busse oder eine der
-vorgesehenen Massnahmen.
-3 Bewährt
-
-sich der Jugendliche bis zum Ablauf der Probezeit, so
-beschliesst die urteilende Behörde, von jeder Massnahme oder Strafe
-abzusehen.
-Art. 9889
-
-Absehen von
-Massnahmen
-oder Strafen
-
-Die urteilende Behörde kann von jeder Massnahme oder Strafe absehen,
-wenn bereits eine geeignete Massnahme getroffen oder der Jugendliche bestraft worden ist,
-wenn der Jugendliche aufrichtige Reue betätigt, insbesondere den
-Schaden durch eigene Leistung, soweit möglich, wiedergutgemacht
-hat,
-oder wenn seit der Tat ein Jahr verstrichen ist.
-Art. 9990
-
-Löschung des
-Eintrags im
-Strafregister
-
-88
-89
-90
-
-1. Der Strafregisterführer löscht den Eintrag von Amtes wegen, wenn
-seit dem Urteil fünf Jahre, bei Einweisung in eine Anstalt nach Artikel 91 Ziffer 2 zehn Jahre verstrichen sind.
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-41
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-2. Die urteilende Behörde kann auf Gesuch die Löschung schon nach
-zwei Jahren seit Vollzug des Urteils verfügen, wenn das Verhalten des
-Gesuchstellers dies rechtfertigt, und wenn er den behördlich oder
-durch Vergleich festgestellten Schaden, soweit es ihm zuzumuten war,
-ersetzt hat.
-Hat der Gesuchsteller bei Beendigung der Erziehungsmassnahme das
-20. Altersjahr überschritten, so kann die urteilende Behörde die
-Löschungsfrist verkürzen.
-3. Die urteilende Behörde kann im Urteil verfügen, dass es nicht im
-Strafregister einzutragen ist, wenn besondere Umstände dies rechtfertigen und der Täter nur eine leichte strafbare Handlung begangen hat.
-4. Die für die Löschung des zuletzt eingetragenen Urteils zuständige
-urteilende Behörde ist befugt, auch die gleichzeitige Löschung der
-andern Eintragungen zu verfügen, wenn die Voraussetzungen erfüllt
-sind.
-
-Fünfter Titel: Junge Erwachsene91
-Art. 10092
-Altersgrenzen.
-Erhebungen
-
-1 Hat der Täter zur Zeit der Tat das 18., aber nicht das 25. Altersjahr
-
-zurückgelegt, so gelten unter Vorbehalt der Artikel 100bis und 100ter
-die allgemeinen Bestimmungen des Gesetzes.
-2 Soweit erforderlich, macht der Richter Erhebungen über das Verhal-
-
-ten des Täters, seine Erziehung und seine Lebensverhältnisse und zieht
-Berichte und Gutachten über dessen körperlichen und geistigen
-Zustand sowie die Erziehbarkeit zur Arbeit ein.
-Art. 100bis 93 94
-Einweisung in
-eine Arbeitserziehungsanstalt
-
-91
-92
-93
-94
-
-42
-
-1. Ist der Täter in seiner charakterlichen Entwicklung erheblich gestört
-oder gefährdet, oder ist er verwahrlost, liederlich oder arbeitsscheu,
-und steht seine Tat damit im Zusammenhang, so kann der Richter an
-Stelle einer Strafe seine Einweisung in eine Arbeitserziehungsanstalt
-anordnen, wenn anzunehmen ist, durch diese Massnahme lasse sich
-die Gefahr künftiger Verbrechen oder Vergehen verhüten.
-
-Tit. eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Siehe jedoch die V (2) vom 6. Dez. 1982 zum Schweizerischen Strafgesetzbuch
-(SR 311.02).
-
-311.0
-
-Bundesgesetz
-
-2. Die Arbeitserziehungsanstalt ist von den übrigen Anstalten dieses
-Gesetzes getrennt zu führen.
-3. Der Eingewiesene wird zur Arbeit erzogen. Dabei ist auf seine
-Fähigkeiten Rücksicht zu nehmen; er soll in Stand gesetzt werden, in
-der Freiheit seinen Unterhalt zu erwerben. Seine charakterliche Festigung, seine geistige und körperliche Entwicklung sowie seine beruflichen Kenntnisse sind nach Möglichkeit zu fördern.
-Dem Eingewiesenen kann eine berufliche Ausbildung oder Tätigkeit
-ausserhalb der Anstalt ermöglicht werden.
-4.95 Widersetzt sich der Eingewiesene beharrlich der Anstaltsdisziplin
-oder erweist er sich gegenüber den Erziehungsmethoden der Arbeitserziehungsanstalt als unzugänglich, so kann die zuständige Behörde
-die Massnahme in einer Strafanstalt vollziehen lassen. Fällt der Grund
-der Versetzung dahin, so hat die zuständige Behörde den Eingewiesenen in die Arbeitserziehungsanstalt zurückzuversetzen.
-Art. 100ter 96
-Bedingte Entlassung und
-Aufhebung der
-Massnahme
-
-1. Nach einer Mindestdauer der Massnahme von einem Jahr wird der
-Eingewiesene von der zuständigen Behörde für eine Probezeit von
-einem bis drei Jahren bedingt entlassen, wenn anzunehmen ist, er sei
-zur Arbeit tüchtig und willig und er werde sich in der Freiheit bewähren. Sie stellt den bedingt Entlassenen unter Schutzaufsicht.
-Begeht der Entlassene während der Probezeit ein Verbrechen oder
-Vergehen, handelt er trotz förmlicher Mahnung der zuständigen
-Behörde einer ihm erteilten Weisung zuwider, entzieht er sich beharrlich der Schutzaufsicht oder täuscht er in anderer Weise das auf ihn
-gesetzte Vertrauen, so ordnet die zuständige Behörde die Rückversetzung an. In leichten Fällen kann von der Rückversetzung Umgang
-genommen werden.
-Wird er wegen der strafbaren Handlung verurteilt, so kann von der
-Rückversetzung Umgang genommen werden.
-Die Rückversetzung dauert höchstens zwei Jahre. Die Gesamtdauer
-der Massnahme darf in keinem Fall vier Jahre überschreiten und ist
-von der zuständigen Behörde spätestens mit dem zurückgelegten
-30. Altersjahr des Eingewiesenen aufzuheben.
-Wird von der Rückversetzung Umgang genommen, so kann die
-zuständige Behörde statt dessen den Entlassenen verwarnen, ihm
-weitere Weisungen erteilen und die Probezeit höchstens um die Hälfte
-der ursprünglich festgesetzten Dauer verlängern.
-
-95
-96
-
-Gilt nur bis zur Schaffung einer geschlossenen Arbeitserziehungsanstalt (Ziff. III 2 SchlB
-Änd. vom 18. März 1971, am Schluss des StGB).
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
 
 43
 
@@ -2489,25 +2903,8 @@ Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
 
 Schweizerisches Strafgesetzbuch
 
-2. Sind die Voraussetzungen der bedingten Entlassung nach drei Jahren Aufenthalt in der Anstalt noch nicht eingetreten, so hat die zuständige Behörde zu entscheiden, ob die Massnahme aufzuheben oder
-höchstens um ein Jahr zu verlängern sei.
-Spätestens mit dem zurückgelegten 30. Altersjahr des Eingewiesenen
-wird die Massnahme von der zuständigen Behörde aufgehoben.
-3. Der Richter entscheidet, ob und wieweit im Zeitpunkt der Entlassung aus dem Massnahmevollzug oder im Fall seiner vorzeitigen Aufhebung allfällig aufgeschobene Strafen noch vollstreckt werden sollen.
-Hierüber äussert sich die zuständige Behörde bei der Mitteilung ihres
-Beschlusses.
-4. Sind seit der Verurteilung, dem Rückversetzungsbeschluss oder der
-Unterbrechung der Massnahme mehr als drei Jahre verstrichen, ohne
-dass deren Vollzug begonnen oder fortgesetzt werden konnte, so entscheidet der Richter, ob die Massnahme noch nötig ist. Er kann auch
-nachträglich eine Strafe aussprechen oder eine andere Massnahme
-anordnen, wenn deren Voraussetzungen erfüllt sind.
-Im gleichen Sinne entscheidet der Richter, wenn die Massnahme aus
-irgendeinem Grunde schon vor Ablauf von drei Jahren aufgehoben
-werden muss, ohne dass die Voraussetzungen für die bedingte Entlassung erfüllt sind.
-5. Artikel 45 Ziffern 1, 2, 4 und 5 sind anwendbar.
-
-Sechster Titel:97 Verantwortlichkeit des Unternehmens
-Art. 100quater
+Siebenter Titel: Verantwortlichkeit des Unternehmens
+Art. 102
 Strafbarkeit
 
 1 Wird in einem Unternehmen in Ausübung geschäftlicher Verrichtung
@@ -2518,34 +2915,20 @@ Unternehmens keiner bestimmten natürlichen Person zugerechnet
 werden, so wird das Verbrechen oder Vergehen dem Unternehmen
 zugerechnet. In diesem Fall wird das Unternehmen mit Busse bis zu
 5 Millionen Franken bestraft.
-2 Handelt
-
-es sich dabei um eine Straftat nach den Artikeln 260ter,
+Handelt es sich dabei um eine Straftat nach den Artikeln 260ter,
 260quinquies, 305bis, 322ter, 322quinquies oder 322septies Absatz 1 oder um
 eine Straftat nach Artikel 4a Absatz 1 Buchstabe a des Bundesgesetzes
-vom 19. Dezember 198698 gegen den unlauteren Wettbewerb, so wird
-das Unternehmen unabhängig von der Strafbarkeit natürlicher Personen bestraft, wenn dem Unternehmen vorzuwerfen ist, dass es nicht
-97
-98
-
-44
-
-Eingefügt durch Ziff. I 1 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
-in Kraft seit 1. Okt. 2003 (AS 2003 3043 3047; BBl 2002 5390).
-SR 241
-
-311.0
-
-Bundesgesetz
-
-alle erforderlichen und zumutbaren organisatorischen Vorkehren
-getroffen hat, um eine solche Straftat zu verhindern.99
+vom 19. Dez. 198637 gegen den unlauteren Wettbewerb, so wird das
+Unternehmen unabhängig von der Strafbarkeit natürlicher Personen
+bestraft, wenn dem Unternehmen vorzuwerfen ist, dass es nicht alle
+erforderlichen und zumutbaren organisatorischen Vorkehren getroffen
+hat, um eine solche Straftat zu verhindern.38
 3 Das Gericht bemisst die Busse insbesondere nach der Schwere der
 
 Tat und der Schwere des Organisationsmangels und des angerichteten
 Schadens sowie nach der wirtschaftlichen Leistungsfähigkeit des
 Unternehmens.
-4 Als Unternehmen im Sinne dieses Artikels gelten:
+4 Als Unternehmen im Sinne dieses Titels gelten:
 
 a.
 
@@ -2564,7 +2947,7 @@ d.
 
 Einzelfirmen.
 
-Art. 100quinquies
+Art. 102a
 Strafverfahren
 
 1 In einem Strafverfahren gegen das Unternehmen wird dieses von
@@ -2573,6 +2956,21 @@ einer einzigen Person vertreten, die uneingeschränkt zur Vertretung
 des Unternehmens in zivilrechtlichen Angelegenheiten befugt ist.
 Bestellt das Unternehmen nicht innert angemessener Frist einen derartigen Vertreter, so bestimmt die Untersuchungsbehörde oder das
 Gericht, wer von den zur zivilrechtlichen Vertretung befugten Personen das Unternehmen im Strafverfahren vertritt.
+
+37
+38
+
+44
+
+SR 241
+Fassung gemäss Art. 2 Ziff. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Strafrechtsübereinkommens und des Zusatzprotokolls des Europarates
+über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371 2374; BBl 2004 6983).
+
+Erstes Buch: Allgemeine Bestimmungen
+
+311.0
+
 2 Der Person, die das Unternehmen im Strafverfahren vertritt, kommen
 
 die gleichen Rechte und Pflichten wie einem Beschuldigten zu. Die
@@ -2588,17 +2986,52 @@ nach Absatz 1 oder, sofern eine solche nicht zur Verfügung steht, eine
 geeignete Drittperson.
 
 Zweiter Teil: Übertretungen
-Art. 101
-Die Übertretung
+Art. 103
+Begriff
 
-99
+Übertretungen sind Taten, die mit Busse bedroht sind.
+Art. 104
 
-Übertretungen sind die mit Haft oder Busse oder mit Busse allein
-bedrohten Handlungen.
+Anwendbarkeit
+der Bestimmungen des
+Ersten Teils
 
-Fassung gemäss Art. 2 Ziff. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
-Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
-in Kraft seit 1. Juli 2006 (AS 2006 2371 2374; BBl 2004 6983).
+Die Bestimmungen des Ersten Teils gelten mit den nachfolgenden
+Änderungen auch für die Übertretungen.
+Art. 105
+
+Keine oder
+bedingte
+Anwendbarkeit
+
+1 Die
+
+Bestimmungen über die bedingte und die teilbedingte Strafe
+(Art. 42 und 43) sowie über die Verantwortlichkeit des Unternehmens
+(Art. 102 und 102a) sind bei Übertretungen nicht anwendbar.
+
+2 Versuch und Gehilfenschaft werden nur in den vom Gesetz aus-
+
+drücklich bestimmten Fällen bestraft.
+3 Freiheitsentziehende Massnahmen (Art. 59–61 und 64), das Berufs-
+
+verbot (Art. 67) sowie die Veröffentlichung des Urteils (Art. 68) sind
+nur in den vom Gesetz ausdrücklich bestimmten Fällen zulässig.
+Art. 106
+Busse
+
+1 Bestimmt es das Gesetz nicht anders, so ist der Höchstbetrag der
+
+Busse 10 000 Franken.
+2 Der Richter spricht im Urteil für den Fall, dass die Busse schuldhaft
+
+nicht bezahlt wird, eine Ersatzfreiheitsstrafe von mindestens einem
+Tag und höchstens drei Monaten aus.
+3 Das
+
+Gericht bemisst Busse und Ersatzfreiheitsstrafe je nach den
+Verhältnissen des Täters so, dass dieser die Strafe erleidet, die seinem
+Verschulden angemessen ist.
 
 45
 
@@ -2606,149 +3039,87 @@ in Kraft seit 1. Juli 2006 (AS 2006 2371 2374; BBl 2004 6983).
 
 Schweizerisches Strafgesetzbuch
 
-Art. 102
-Anwendung
-der allgemeinen
-Bestimmungen
-des Ersten Teils
+4 Die
 
-Die Bestimmungen des Ersten Teils gelten mit den nachfolgenden
-Änderungen auch für die Übertretungen.
-Art. 103100
+Ersatzfreiheitsstrafe entfällt, soweit die Busse nachträglich
+bezahlt wird.
 
-Ausschluss der
-Anwendbarkeit
+5 Auf den Vollzug und die Umwandlung sind die Artikel 35 und 36
 
-Die Bestimmungen über die Verwahrung von Gewohnheitsverbrechern sind nicht anwendbar.
-Art. 104
-
-Bedingte
-Anwendbarkeit
-
-1 Versuch und Gehilfenschaft werden nur in den vom Gesetz aus-
-
-drücklich bestimmten Fällen bestraft.
-2 Die Einweisung in eine der in den Artikeln 43, 44 und 100bis genann-
-
-ten Anstalten, die Entziehung der elterlichen Gewalt und eines Amtes
-der Vormundschaft, das Verbot, einen Beruf, ein Gewerbe oder ein
-Handelsgeschäft zu betreiben, die Landesverweisung und die öffentliche Bekanntmachung des Urteils sind nur in den vom Gesetz ausdrücklich bestimmten Fällen zulässig.101
-Art. 105
-Bedingter Strafvollzug
-
-Bei bedingtem Strafvollzuge beträgt die Probezeit ein Jahr.
-
-Busse
-
-1 Bestimmt es das Gesetz nicht ausdrücklich anders, so ist der Höchst-
-
-Art. 106102
-betrag der Busse 5000 Franken.
-2 Handelt der Täter aus Gewinnsucht, so ist der Richter an diesen
-
-Höchstbetrag nicht gebunden.
-3 Die Probezeit für die Löschung des Eintrags im Strafregister nach
-
-Artikel 49 Ziffer 4 beträgt ein Jahr.
+Absätze 2–5 sinngemäss anwendbar.
 Art. 107
-Strafmilderung
+Gemeinnützige
+Arbeit
 
-100
+1 Das Gericht kann mit Zustimmung des Täters an Stelle der ausge-
 
-Bei mildernden Umständen tritt Busse an Stelle der Haft.
+sprochenen Busse gemeinnützige Arbeit bis zu 360 Stunden anordnen.
+2 Die Vollzugsbehörde bestimmt eine Frist von höchstens einem Jahr,
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-101 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-102 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
+innerhalb der die gemeinnützige Arbeit zu leisten ist.
+3 Leistet
+
+der Verurteilte die gemeinnützige Arbeit trotz Mahnung
+nicht, so ordnet das Gericht die Vollstreckung der Busse an.
+Art. 10839
+
+Art. 109
+Verjährung
+
+Die Strafverfolgung und die Strafe verjähren in drei Jahren.
+
+Dritter Teil: Begriffe
+Art. 110
+1 Angehörige einer Person sind ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner, ihre Verwandten gerader Linie, ihre
+vollbürtigen und halbbürtigen Geschwister, ihre Adoptiveltern, ihre
+Adoptivgeschwister und Adoptivkinder.40
+2 Familiengenossen sind Personen, die in gemeinsamem Haushalt
+leben.
+3 Als Beamte gelten die Beamten und Angestellten einer öffentlichen
+
+Verwaltung und der Rechtspflege sowie die Personen, die provisorisch
+ein Amt bekleiden oder provisorisch bei einer öffentlichen Verwaltung
+oder der Rechtspflege angestellt sind oder vorübergehend amtliche
+Funktionen ausüben.
+3bis Stellt eine Bestimmung auf den Begriff der Sache ab, so findet sie
+entsprechende Anwendung auf Tiere.41
+
+39
+40
+41
 
 46
 
-311.0
+Dieser Art. bleibt aus gesetzestechnischen Gründen leer. Berichtigt von der
+Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+Fassung gemäss Art. 37 Ziff. 1 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit
+1. Jan. 2007 (SR 211.231).
+AS 2006 3583
 
-Bundesgesetz
-
-Art. 108103
-Rückfall
-
-Der Rückfall wird nicht berücksichtigt, wenn zur Zeit der Tat wenigstens ein Jahr vergangen ist, seit der Täter eine Freiheitsstrafe verbüsst
-hat oder aus einer der in den Artikeln 42–44 und 100bis genannten
-Anstalten entlassen worden ist.
-Art. 109104
-
-Verjährung
-
-Die Strafverfolgung von Übertretungen verjährt in drei Jahren, die
-Strafe einer Übertretung in zwei Jahren.
-
-Erklärung gesetzlicher Ausdrücke
-Art. 110
-Für den Sprachgebrauch dieses Gesetzes gilt folgendes:
-1.
-
-...105
-
-2.
-
-Angehörige einer Person sind ihr Ehegatte, ihre Verwandten
-gerader Linie, ihre vollbürtigen und halbbürtigen Geschwister,
-ihre Adoptiveltern und Adoptivkinder.
-
-3.
-
-Familiengenossen sind Personen, die in gemeinsamem Haushalte leben.
-
-4.
-
-Unter Beamten sind verstanden die Beamten und Angestellten
-einer öffentlichen Verwaltung und der Rechtspflege. Als
-Beamte gelten auch Personen, die provisorisch ein Amt
-bekleiden oder angestellt sind, oder die vorübergehend amtliche Funktionen ausüben.
-
-4bis.106 Stellt eine Bestimmung auf den Begriff der Sache ab, so findet sie entsprechende Anwendung auf Tiere.
-5.
-
-103
-104
-105
-106
-107
-
-Urkunden sind Schriften, die bestimmt und geeignet sind, oder
-Zeichen, die bestimmt sind, eine Tatsache von rechtlicher
-Bedeutung zu beweisen. Die Aufzeichnung auf Bild- und
-Datenträgern steht der Schriftform gleich, sofern sie demselben Zweck dient.107
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
-in Kraft seit 1. Okt. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
-Aufgehoben durch Ziff. I des BG vom 21. Juni 1991 (AS 1992 1670; BBl 1985 II 1009).
-Eingefügt durch Ziff. III des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
-1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2290 2307; BBl 1991 II 969).
-
-47
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Schweizerisches Strafgesetzbuch
+4 Urkunden
 
-Öffentliche Urkunden sind die von einer Behörde, die von
-einem Beamten kraft seines Amtes und die von einer Person
-öffentlichen Glaubens in dieser Eigenschaft ausgestellten
-Urkunden. Nicht als öffentliche Urkunden gelten Schriftstücke, die von der Verwaltung der wirtschaftlichen Unternehmungen und Monopolbetriebe des Staates oder anderer öffentlich-rechtlicher Körperschaften und Anstalten in zivilrechtlichen Geschäften ausgestellt werden.
-6.
+sind Schriften, die bestimmt und geeignet sind, oder
+Zeichen, die bestimmt sind, eine Tatsache von rechtlicher Bedeutung
+zu beweisen. Die Aufzeichnung auf Bild- und Datenträgern steht der
+Schriftform gleich, sofern sie demselben Zweck dient.
 
-Tag, Monat, Jahr. Der Tag hat 24 aufeinander folgende Stunden. Der Monat und das Jahr werden nach der Kalenderzeit
-berechnet.
+5 Öffentliche
 
-7.
+Urkunden sind Urkunden, die von Mitgliedern einer
+Behörde, Beamten und Personen öffentlichen Glaubens in Wahrnehmung hoheitlicher Funktionen ausgestellt werden. Nicht als öffentliche
+Urkunden gelten Urkunden, die von der Verwaltung der wirtschaftlichen Unternehmungen und Monopolbetriebe des Staates oder anderer
+öffentlich-rechtlicher Körperschaften und Anstalten in zivilrechtlichen
+Geschäften ausgestellt werden.
 
-Als Untersuchungshaft gilt jede in einem Strafverfahren verhängte Haft, Untersuchungs- und Sicherheitshaft.
+6 Der Tag hat 24 aufeinander folgende Stunden. Der Monat und das
+Jahr werden nach der Kalenderzeit berechnet.
+7 Untersuchungshaft ist jede in einem Strafverfahren verhängte Haft,
+
+Untersuchungs-, Sicherheits- und Auslieferungshaft.
 
 Zweites Buch: Besondere Bestimmungen
 Erster Titel: Strafbare Handlungen gegen Leib und Leben
@@ -2758,41 +3129,45 @@ Vorsätzliche
 Tötung
 
 Wer vorsätzlich einen Menschen tötet, ohne dass eine der besondern
-Voraussetzungen der nachfolgenden Artikel zutrifft, wird mit Zuchthaus nicht unter fünf Jahren bestraft.
-Art. 112108
+Voraussetzungen der nachfolgenden Artikel zutrifft, wird mit Freiheitsstrafe42 nicht unter fünf Jahren bestraft.
+Art. 11243
 
 Mord
 
-Handelt der Täter besonders skrupellos, sind namentlich sein Beweggrund, der Zweck der Tat oder die Art der Ausführung besonders verwerflich, so ist die Strafe lebenslängliches Zuchthaus oder Zuchthaus
-nicht unter zehn Jahren
-Art. 113109
+42
 
-Totschlag
+43
+44
 
-108
+Handelt der Täter besonders skrupellos, sind namentlich sein Beweggrund, der Zweck der Tat oder die Art der Ausführung besonders verwerflich, so ist die Strafe lebenslängliche Freiheitsstrafe oder Freiheitsstrafe nicht unter zehn Jahren.44
 
-Handelt der Täter in einer nach den Umständen entschuldbaren heftigen Gemütsbewegung oder unter grosser seelischer Belastung, so ist
-die Strafe Zuchthaus bis zu zehn Jahren oder Gefängnis von einem bis
-zu fünf Jahren.
-
+Ausdruck gemäss Ziff. II 1 Abs. 1 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449 2456; BBl 1985 II 1009).
-109 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456; BBl 1985 II 1009).
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 
-48
+47
 
 311.0
 
-Bundesgesetz
+Schweizerisches Strafgesetzbuch
 
-Art. 114110
+Art. 11345
+Totschlag
+
+Handelt der Täter in einer nach den Umständen entschuldbaren heftigen Gemütsbewegung oder unter grosser seelischer Belastung, so ist
+die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren.46
+Art. 11447
+
 Tötung
 auf Verlangen
 
 Wer aus achtenswerten Beweggründen, namentlich aus Mitleid, einen
 Menschen auf dessen ernsthaftes und eindringliches Verlangen tötet,
-wird mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe48 bestraft.
 Art. 115
 
 Verleitung und
@@ -2800,62 +3175,78 @@ Beihilfe zum
 Selbstmord
 
 Wer aus selbstsüchtigen Beweggründen jemanden zum Selbstmorde
-verleitet oder ihm dazu Hilfe leistet, wird, wenn der Selbstmord ausgeführt oder versucht wurde, mit Zuchthaus bis zu fünf Jahren oder
-mit Gefängnis bestraft.
-Art. 116111
+verleitet oder ihm dazu Hilfe leistet, wird, wenn der Selbstmord ausgeführt oder versucht wurde, mit Freiheitsstrafe bis zu fünf Jahren
+oder Geldstrafe49 bestraft.
+Art. 11650
 
 Kindestötung
 
 Tötet eine Mutter ihr Kind während der Geburt oder solange sie unter
-dem Einfluss des Geburtsvorganges steht, so wird sie mit Gefängnis
-bestraft.
+dem Einfluss des Geburtsvorganges steht, so wird sie mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 117
 
 Fahrlässige
 Tötung
 
-Wer fahrlässig den Tod eines Menschen verursacht, wird mit Gefängnis oder mit Busse bestraft.
-Art. 118112
+Wer fahrlässig den Tod eines Menschen verursacht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Art. 11851
 
 2. Schwangerschaftsabbruch.
 Strafbarer
 Schwangerschaftsabbruch
+45
+46
+47
+48
+
+49
+
+50
+51
+
+48
 
 1 Wer eine Schwangerschaft mit Einwilligung der schwangeren Frau
 
 abbricht oder eine schwangere Frau zum Abbruch der Schwangerschaft anstiftet oder ihr dabei hilft, ohne dass die Voraussetzungen
-nach Artikel 119 erfüllt sind, wird mit Zuchthaus bis zu fünf Jahren
-oder mit Gefängnis bestraft.
+
+Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2449 2456; BBl 1985 II 1009).
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2449 2456; BBl 1985 II 1009).
+Ausdruck gemäss Ziff. II 1 Abs. 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+Ausdruck gemäss Ziff. II 1 Abs. 3 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2449 2456; BBl 1985 II 1009).
+Fassung gemäss Ziff. I des BG vom 23. März 2001 (Schwangerschaftsabbruch), in Kraft
+seit 1. Okt. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+nach Artikel 119 erfüllt sind, wird mit Freiheitsstrafe bis zu fünf
+Jahren oder Geldstrafe bestraft.
 2 Wer eine Schwangerschaft ohne Einwilligung der schwangeren Frau
 
-abbricht, wird mit Zuchthaus bis zu zehn Jahren bestraft.
+abbricht, wird mit Freiheitsstrafe von einem Jahr52 bis zu zehn Jahren
+bestraft.
 3 Die Frau, die ihre Schwangerschaft nach Ablauf der zwölften Woche
 
 seit Beginn der letzten Periode abbricht, abbrechen lässt oder sich in
 anderer Weise am Abbruch beteiligt, ohne dass die Voraussetzungen
-nach Artikel 119 Absatz 1 erfüllt sind, wird mit Gefängnis oder mit
-Busse bestraft.
+nach Artikel 119 Absatz 1 erfüllt sind, wird mit Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe bestraft.
 4 In den Fällen der Absätze 1 und 3 tritt die Verjährung in drei Jahren
 
-ein.113
-110
-
-Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456; BBl 1985 II 1009).
-111 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456; BBl 1985 II 1009).
-112 Fassung gemäss Ziff. I des BG vom 23. März 2001 (Schwangerschaftsabbruch), in Kraft
-seit 1. Okt. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
-113 Fassung gemäss Ziff. I des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
-in Kraft seit 1. Okt. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
-
-49
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Art. 119114
+ein.53
+Art. 11954
 Strafloser
 Schwangerschaftsabbruch
 
@@ -2883,18 +3274,35 @@ Schwangerschaftsabbruch wird zu statistischen Zwecken der
 zuständigen Gesundheitsbehörde gemeldet, wobei die Anonymität der
 betroffenen Frau gewährleistet wird und das Arztgeheimnis zu wahren
 ist.
-Art. 120115
 
+52
+
+53
+54
+
+Ausdruck gemäss Ziff. II 1 Abs. 4 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+Fassung gemäss Ziff. I des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
+in Kraft seit 1. Okt. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
+Fassung gemäss Ziff. I des BG vom 23. März 2001 (Schwangerschaftsabbruch), in Kraft
+seit 1. Okt. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
+
+49
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 12055
 Übertretungen
 durch Ärztinnen
 oder Ärzte
 
-114
+1 Mit Busse56 wird die Ärztin oder der Arzt bestraft, die oder der eine
 
-1 Mit Haft oder mit Busse wird die Ärztin oder der Arzt bestraft, die
-
-oder der eine Schwangerschaft in Anwendung von Artikel 119
-Absatz 2 abbricht und es unterlässt, vor dem Eingriff:
+Schwangerschaft in Anwendung von Artikel 119 Absatz 2 abbricht
+und es unterlässt, vor dem Eingriff:
 a.
 
 von der schwangeren Frau ein schriftliches Gesuch zu verlangen;
@@ -2910,17 +3318,6 @@ Beratungsstellen,
 3. Auskunft über die Möglichkeit, das geborene Kind zur
 Adoption freizugeben;
 
-Fassung gemäss Ziff. I des BG vom 23. März 2001 (Schwangerschaftsabbruch), in Kraft
-seit 1. Okt. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
-115 Fassung gemäss Ziff. I des BG vom 23. März 2001 (Schwangerschaftsabbruch), in Kraft
-seit 1. Okt. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
-
-50
-
-311.0
-
-Bundesgesetz
-
 c.
 
 sich persönlich zu vergewissern, dass eine schwangere Frau
@@ -2931,43 +3328,86 @@ Beratungsstelle gewandt hat.
 
 lässt, gemäss Artikel 119 Absatz 5 einen Schwangerschaftsabbruch der
 zuständigen Gesundheitsbehörde zu melden.
-Art. 121116
-Art. 122117
+Art. 12157
+Art. 12258
 3. Körperverletzung.
 Schwere Körperverletzung
 
 Wer vorsätzlich einen Menschen lebensgefährlich verletzt,
 wer vorsätzlich den Körper, ein wichtiges Organ oder Glied eines
-Menschen verstümmelt oder ein wichtiges Organ oder Glied unbrauchbar macht, einen Menschen bleibend arbeitsunfähig, gebrechlich oder geisteskrank macht, das Gesicht eines Menschen arg und
-bleibend entstellt,
+Menschen verstümmelt oder ein wichtiges Organ oder Glied unbrauchbar macht, einen Menschen bleibend arbeitsunfähig, gebrechlich oder
+geisteskrank macht, das Gesicht eines Menschen arg und bleibend
+entstellt,
 wer vorsätzlich eine andere schwere Schädigung des Körpers oder der
 körperlichen oder geistigen Gesundheit eines Menschen verursacht,
-wird mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis von sechs
-Monaten bis zu fünf Jahren bestraft.
-Art. 123118
 
+55
+56
+
+57
+58
+
+50
+
+Fassung gemäss Ziff. I des BG vom 23. März 2001 (Schwangerschaftsabbruch), in Kraft
+seit 1. Okt. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
+Ausdruck gemäss Ziff. II 1 Abs. 5 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+Aufgehoben durch Ziff. I des BG vom 23. März 2001 (Schwangerschaftsabbruch)
+(AS 2002 2989; BBl 1998 3005 5376).
+Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2449 2456; BBl 1985 II 1009).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter
+180 Tagessätzen bestraft.59
+Art. 12360
 Einfache
 Körperverletzung
 
 1. Wer vorsätzlich einen Menschen in anderer Weise an Körper oder
-Gesundheit schädigt, wird, auf Antrag, mit Gefängnis bestraft.
-In leichten Fällen kann der Richter die Strafe nach freiem Ermessen
-mildern (Art. 66).
-2. Die Strafe ist Gefängnis, und der Täter wird von Amtes wegen verfolgt,
+Gesundheit schädigt, wird, auf Antrag, mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft.
+In leichten Fällen kann der Richter die Strafe mildern (Art. 48a).61
+2. Die Strafe ist Freiheitsstrafe bis zu drei Jahren oder Geldstrafe, und
+der Täter wird von Amtes wegen verfolgt,
 wenn er Gift, eine Waffe oder einen gefährlichen Gegenstand
 gebraucht,
 wenn er die Tat an einem Wehrlosen oder an einer Person begeht, die
 unter seiner Obhut steht oder für die er zu sorgen hat, namentlich an
 einem Kind,
+wenn er der Ehegatte des Opfers ist und die Tat während der Ehe oder
+bis zu einem Jahr nach der Scheidung begangen wurde,62
+wenn er die eingetragene Partnerin oder der eingetragene Partner des
+Opfers ist und die Tat während der Dauer der eingetragenen Partnerschaft oder bis zu einem Jahr nach deren Auflösung begangen wurde,63
+wenn er der hetero- oder homosexuelle Lebenspartner des Opfers ist,
+sofern sie auf unbestimmte Zeit einen gemeinsamem Haushalt führen
+und die Tat während dieser Zeit oder bis zu einem Jahr nach der Trennung begangen wurde.64
 
-116
+59
+60
+61
+62
+63
+64
 
-Aufgehoben durch Ziff. I des BG vom 23. März 2001 (Schwangerschaftsabbruch)
-(AS 2002 2989; BBl 1998 3005 5376).
-117 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449 2456; BBl 1985 II 1009).
-118 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456; BBl 1985 II 1009).
+Fassung gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
+Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
+Eingefügt durch Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Ursprünglich Abs. 4. Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in
+der Ehe und in der Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407;
+BBl 2003 1909 1937).
 
 51
 
@@ -2975,19 +3415,15 @@ Aufgehoben durch Ziff. I des BG vom 23. März 2001 (Schwangerschaftsabbruch)
 
 Schweizerisches Strafgesetzbuch
 
-wenn er der Ehegatte des Opfers ist und die Tat während der Ehe oder
-bis zu einem Jahr nach der Scheidung begangen wurde,119
-wenn er der hetero- oder homosexuelle Lebenspartner des Opfers ist,
-sofern sie auf unbestimmte Zeit einen gemeinsamem Haushalt führen
-und die Tat während dieser Zeit oder bis zu einem Jahr nach der Trennung begangen wurde120.
-Art. 124121
+Art. 12465
 Art. 125
 Fahrlässige
 Körperverletzung
 
 1 Wer fahrlässig einen Menschen am Körper oder an der Gesundheit
 
-schädigt, wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
+schädigt, wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe66 bestraft.
 2 Ist die Schädigung schwer, so wird der Täter von Amtes wegen ver-
 
 folgt.
@@ -2997,13 +3433,10 @@ Tätlichkeiten
 1 Wer gegen jemanden Tätlichkeiten verübt, die keine Schädigung des
 
 Körpers oder der Gesundheit zur Folge haben, wird, auf Antrag, mit
-Haft oder mit Busse bestraft.
+Busse bestraft.
 2 Der Täter wird von Amtes wegen verfolgt, wenn er die Tat wieder-
 
 holt begeht:
-
-119
-
 a.
 
 an einer Person, die unter seiner Obhut steht oder für die er zu
@@ -3014,40 +3447,53 @@ b.
 an seinem Ehegatten während der Ehe oder bis zu einem Jahr
 nach der Scheidung; oder
 
+bbis.67 an seiner eingetragenen Partnerin oder seinem eingetragenen
+Partner während der Dauer der eingetragenen Partnerschaft
+oder bis zu einem Jahr nach deren Auflösung; oder
 c.
 
 an seinem hetero- oder homosexuellen Lebenspartner, sofern
 sie auf unbestimmte Zeit einen gemeinsamen Haushalt führen
 und die Tat während dieser Zeit oder bis zu einem Jahr nach
-der Trennung begangen wurde.122
+der Trennung begangen wurde.68
 
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
-Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-120 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
-Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-121 Aufgehoben durch Ziff. I des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
-122 Eingefügt durch Ziff. I des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
-Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-
-52
-
-311.0
-
-Bundesgesetz
-
-Art. 127123
+Art. 12769
 4. Gefährdung
 des Lebens und
 der Gesundheit.
 Aussetzung
 
+65
+66
+
+67
+68
+
+69
+
+52
+
 Wer einen Hilflosen, der unter seiner Obhut steht oder für den er zu
 sorgen hat, einer Gefahr für das Leben oder einer schweren unmittelbaren Gefahr für die Gesundheit aussetzt oder in einer solchen Gefahr
-im Stiche lässt, wird mit Zuchthaus bis zu fünf Jahren oder mit
-Gefängnis bestraft.
-Art. 128124
+im Stiche lässt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
+Aufgehoben durch Ziff. I des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
+Ausdruck gemäss Ziff. II 1 Abs. 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+Eingefügt durch Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Eingefügt durch Ziff. I des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
+Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
+Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2449 2456; BBl 1985 II 1009).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+Art. 12870
 Unterlassung
 der Nothilfe
 
@@ -3055,38 +3501,38 @@ Wer einem Menschen, den er verletzt hat, oder einem Menschen, der
 in unmittelbarer Lebensgefahr schwebt, nicht hilft, obwohl es ihm den
 Umständen nach zugemutet werden könnte,
 wer andere davon abhält, Nothilfe zu leisten, oder sie dabei behindert,
-wird mit Gefängnis oder mit Busse bestraft.
-Art. 128bis125
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Art. 128bis71
 
 Falscher Alarm
 
-Wer wider besseres Wissen grundlos einen öffentlichen oder gemeinnützigen Sicherheitsdienst, einen Rettungs- oder Hilfsdienst, insbesondere Polizei, Feuerwehr, Sanität, alarmiert, wird mit Gefängnis
-oder mit Busse bestraft.
-Art. 129126
+Wer wider besseres Wissen grundlos einen öffentlichen oder gemeinnützigen Sicherheitsdienst, einen Rettungs- oder Hilfsdienst, insbesondere Polizei, Feuerwehr, Sanität, alarmiert, wird mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
+Art. 12972
 
 Gefährdung
 des Lebens
 
-Wer einen Menschen in skrupelloser Weise in unmittelbare Lebensgefahr bringt, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-Art. 130–132127
-Art. 133128
+Wer einen Menschen in skrupelloser Weise in unmittelbare Lebensgefahr bringt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+Art. 130–13273
+Art. 13374
 
 Raufhandel
 
 1 Wer sich an einem Raufhandel beteiligt, der den Tod oder die Kör-
 
-perverletzung eines Menschen zur Folge hat, wird mit Gefängnis oder
-mit Busse bestraft.
+perverletzung eines Menschen zur Folge hat, wird mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
+2 Nicht strafbar ist, wer ausschliesslich abwehrt oder die Streitenden
 
-123
-124
-125
-126
-127
-128
+scheidet.
 
-Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456; BBl 1985 II 1009).
+70
+71
+72
+73
+74
+
 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449 2456; BBl 1985 II 1009).
 Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
@@ -3103,16 +3549,14 @@ Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 
 Schweizerisches Strafgesetzbuch
 
-2 Nicht strafbar ist, wer ausschliesslich abwehrt oder die Streitenden
-
-scheidet.
-Art. 134129
+Art. 13475
 Angriff
 
 Wer sich an einem Angriff auf einen oder mehrere Menschen beteiligt,
 der den Tod oder die Körperverletzung eines Angegriffenen oder eines
-Dritten zur Folge hat, wird mit Gefängnis bis zu fünf Jahren bestraft.
-Art. 135130
+Dritten zur Folge hat, wird mit Freiheitsstrafe bis zu fünf Jahren oder
+Geldstrafe76 bestraft.
+Art. 13577
 
 Gewaltdarstellungen
 
@@ -3121,49 +3565,67 @@ Gewaltdarstellungen
 oder Vorführungen, die, ohne schutzwürdigen kulturellen oder wissenschaftlichen Wert zu haben, grausame Gewalttätigkeiten gegen Menschen oder Tiere eindringlich darstellen und dabei die elementare
 Würde des Menschen in schwerer Weise verletzen, herstellt, einführt,
 lagert, in Verkehr bringt, anpreist, ausstellt, anbietet, zeigt, überlässt
-oder zugänglich macht, wird mit Gefängnis oder mit Busse bestraft.
-1bis Mit Gefängnis bis zu einem Jahr oder mit Busse wird bestraft, wer
-Gegenstände oder Vorführungen nach Absatz 1, soweit sie Gewalttätigkeiten gegen Menschen oder Tiere darstellen, erwirbt, sich über
-elektronische Mittel oder sonst wie beschafft oder besitzt.2 Die
-Gegenstände werden eingezogen.131
-3 Handelt der Täter aus Gewinnsucht, so ist die Strafe Gefängnis und
+oder zugänglich macht, wird mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
+1bis Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird
+bestraft,78 wer Gegenstände oder Vorführungen nach Absatz 1, soweit
+sie Gewalttätigkeiten gegen Menschen oder Tiere darstellen, erwirbt,
+sich über elektronische Mittel oder sonst wie beschafft oder besitzt.79
+2 Die Gegenstände werden eingezogen.
+3 Handelt der Täter aus Gewinnsucht, so ist die Strafe Freiheitsstrafe
 
-Busse.
-Art. 136132
+bis zu drei Jahren oder Geldstrafe. Mit Freiheitsstrafe ist eine Geldstrafe zu verbinden.80
+Art. 13681
 Verabreichen
 gesundheitsgefährdender
 Stoffe an Kinder
 
-129
-130
-131
+75
+76
 
-132
-133
+77
+78
+79
+
+80
+
+81
+82
 
 54
 
 Wer einem Kind unter 16 Jahren alkoholische Getränke oder andere
 Stoffe in einer Menge, welche die Gesundheit gefährden kann, oder
-Betäubungsmittel im Sinne des Bundesgesetzes vom 3. Oktober 1951133
-über die Betäubungsmittel verabreicht oder zum Konsum zur Verfügung stellt, wird mit Gefängnis oder mit Busse bestraft.
+Betäubungsmittel im Sinne des Bundesgesetzes vom 3. Oktober 195182
+über die Betäubungsmittel verabreicht oder zum Konsum zur Verfü-
 
 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449 2456; BBl 1985 II 1009).
+Ausdruck gemäss Ziff. II 1 Abs. 6 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449 2456; BBl 1985 II 1009).
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Strafbare Handlungen gegen die
 sexuelle Integrität; Verbot des Besitzes harter Pornografie), in Kraft seit 1. April 2002
 (AS 2002 408 409; BBl 2000 2943).
+Ausdruck gemäss Ziff. II 1 Abs. 7 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449 2456; BBl 1985 II 1009).
 SR 812.121
 
+Zweites Buch: Besondere Bestimmungen
+
 311.0
 
-Bundesgesetz
+gung stellt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 
-Zweiter Titel:134
+Zweiter Titel:83
 Strafbare Handlungen gegen das Vermögen
 Art. 137
 1. Strafbare
@@ -3175,8 +3637,7 @@ Aneignung
 
 1. Wer sich eine fremde bewegliche Sache aneignet, um sich oder
 einen andern damit unrechtmässig zu bereichern, wird, wenn nicht die
-besonderen Voraussetzungen der Artikel 138–140 zutreffen, mit
-Gefängnis oder mit Busse bestraft.
+besonderen Voraussetzungen der Artikel 138–140 zutreffen, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. Hat der Täter die Sache gefunden oder ist sie ihm ohne seinen Willen zugekommen,
 handelt er ohne Bereicherungsabsicht oder
 handelt er zum Nachteil eines Angehörigen oder Familiengenossen,
@@ -3189,26 +3650,28 @@ Veruntreuung
 um sich oder einen andern damit unrechtmässig zu bereichern,
 wer ihm anvertraute Vermögenswerte unrechtmässig in seinem oder
 eines anderen Nutzen verwendet,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 Die Veruntreuung zum Nachteil eines Angehörigen oder Familiengenossen wird nur auf Antrag verfolgt.
 2. Wer die Tat als Mitglied einer Behörde, als Beamter, Vormund,
 Beistand, berufsmässiger Vermögensverwalter oder bei Ausübung
 eines Berufes, Gewerbes oder Handelsgeschäftes, zu der er durch eine
-Behörde ermächtigt ist, begeht, wird mit Zuchthaus bis zu zehn Jahren
-oder mit Gefängnis bestraft.
+Behörde ermächtigt ist, begeht, wird mit Freiheitsstrafe bis zu zehn
+Jahren oder Geldstrafe84 bestraft.
 Art. 139
 
 Diebstahl
 
-1. Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-2. Der Dieb wird mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis nicht unter drei Monaten bestraft, wenn er gewerbsmässig stiehlt.
-3. Der Dieb wird mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis nicht unter sechs Monaten bestraft,
+83
+84
 
-134
+1. Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern,
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290 2307; BBl 1991 II 969).
+Ausdruck gemäss Ziff. II 1 Abs. 8 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
 
 55
 
@@ -3216,6 +3679,9 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 
 Schweizerisches Strafgesetzbuch
 
+2. Der Dieb wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen85 bestraft, wenn er gewerbsmässig
+stiehlt.
+3. Der Dieb wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 180 Tagessätzen86 bestraft,
 wenn er den Diebstahl als Mitglied einer Bande ausführt, die sich zur
 fortgesetzten Verübung von Raub oder Diebstahl zusammengefunden
 hat,
@@ -3229,57 +3695,76 @@ Raub
 
 1. Wer mit Gewalt gegen eine Person oder unter Androhung gegenwärtiger Gefahr für Leib oder Leben oder nachdem er den Betroffenen
 zum Widerstand unfähig gemacht hat, einen Diebstahl begeht, wird
-mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis nicht unter sechs
-Monaten bestraft.
+mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter
+180 Tagessätzen bestraft.
 Wer, bei einem Diebstahl auf frischer Tat ertappt, Nötigungshandlungen nach Absatz 1 begeht, um die gestohlene Sache zu behalten, wird
 mit der gleichen Strafe belegt.
-2. Der Räuber wird mit Zuchthaus oder mit Gefängnis nicht unter
-einem Jahr bestraft, wenn er zum Zweck des Raubes eine Schusswaffe
-oder eine andere gefährliche Waffe mit sich führt.
-3. Der Räuber wird mit Zuchthaus nicht unter zwei Jahren bestraft,
+2. Der Räuber wird mit Freiheitsstrafe nicht unter einem Jahr87
+bestraft, wenn er zum Zweck des Raubes eine Schusswaffe oder eine
+andere gefährliche Waffe mit sich führt.
+3. Der Räuber wird mit Freiheitsstrafe nicht unter zwei Jahren
+bestraft,
 wenn er den Raub als Mitglied einer Bande ausführt, die sich zur fortgesetzten Verübung von Raub oder Diebstahl zusammengefunden hat,
 wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefährlichkeit offenbart.
-4. Die Strafe ist Zuchthaus nicht unter fünf Jahren, wenn der Täter das
-Opfer in Lebensgefahr bringt, ihm eine schwere Körperverletzung
+
+85
+
+86
+
+87
+
+56
+
+Ausdruck gemäss Ziff. II 1 Abs. 9 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+Ausdruck gemäss Ziff. II 1 Abs. 10 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+Ausdruck gemäss Ziff. II 1 Abs. 12 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+4. Die Strafe ist Freiheitsstrafe nicht unter fünf Jahren, wenn der Täter
+das Opfer in Lebensgefahr bringt, ihm eine schwere Körperverletzung
 zufügt oder es grausam behandelt.
 Art. 141
-
 Sachentziehung
 
 Wer dem Berechtigten ohne Aneignungsabsicht eine bewegliche
 Sache entzieht und ihm dadurch einen erheblichen Nachteil zufügt,
-wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
+wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 Art. 141bis
 
 Unrechtmässige
 Verwendung von
 Vermögenswerten
 
-56
-
 Wer Vermögenswerte, die ihm ohne seinen Willen zugekommen sind,
 unrechtmässig in seinem oder eines andern Nutzen verwendet, wird,
-auf Antrag, mit Gefängnis oder mit Busse bestraft.
+auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 
-311.0
-
-Bundesgesetz
-
-Art. 142
 Unrechtmässige
 Entziehung von
 Energie
 
 1 Wer
 
+Art. 142
 einer Anlage, die zur Verwertung von Naturkräften dient,
 namentlich einer elektrischen Anlage, unrechtmässig Energie entzieht,
-wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
+wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 
 2 Handelt der Täter in der Absicht, sich oder einen andern unrechtmäs-
 
-sig zu bereichern, so wird er mit Zuchthaus bis zu fünf Jahren oder mit
-Gefängnis bestraft.
+sig zu bereichern, so wird er mit Freiheitsstrafe bis zu fünf Jahren oder
+Geldstrafe bestraft.
 Art. 143
 Unbefugte
 Datenbeschaffung
@@ -3289,40 +3774,20 @@ Datenbeschaffung
 chern, sich oder einem andern elektronisch oder in vergleichbarer
 Weise gespeicherte oder übermittelte Daten beschafft, die nicht für ihn
 bestimmt und gegen seinen unbefugten Zugriff besonders gesichert
-sind, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis
+sind, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe
 bestraft.
 2 Die unbefugte Datenbeschaffung zum Nachteil eines Angehörigen
 
 oder Familiengenossen wird nur auf Antrag verfolgt.
 Art. 143bis
-Unbefugtes Eindringen in ein
+Unbefugtes
+Eindringen in ein
 Datenverarbeitungssystem
 
 Wer ohne Bereicherungsabsicht auf dem Wege von Datenübertragungseinrichtungen unbefugterweise in ein fremdes, gegen seinen
 Zugriff besonders gesichertes Datenverarbeitungssystem eindringt,
-wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
-
-Sachbeschädigung
-
-1 Wer eine Sache, an der ein fremdes Eigentums-, Gebrauchs- oder
-
-Art. 144
-Nutzniessungsrecht besteht, beschädigt, zerstört oder unbrauchbar
-macht, wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
-2 Hat der Täter die Sachbeschädigung aus Anlass einer öffentlichen
-
-Zusammenrottung begangen, so wird er von Amtes wegen verfolgt.
-3 Hat der Täter einen grossen Schaden verursacht, so kann auf Zucht-
-
-haus bis zu fünf Jahren erkannt werden. Die Tat wird von Amtes
-wegen verfolgt.
-Art. 144bis
-Datenbeschädigung
-
-1. Wer unbefugt elektronisch oder in vergleichbarer Weise gespeicherte oder übermittelte Daten verändert, löscht oder unbrauchbar
-macht, wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
-Hat der Täter einen grossen Schaden verursacht, so kann auf Zuchthaus bis zu fünf Jahren erkannt werden. Die Tat wird von Amtes
-wegen verfolgt.
+wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 
 57
 
@@ -3330,33 +3795,64 @@ wegen verfolgt.
 
 Schweizerisches Strafgesetzbuch
 
+Art. 144
+Sachbeschädigung
+
+1 Wer eine Sache, an der ein fremdes Eigentums-, Gebrauchs- oder
+
+Nutzniessungsrecht besteht, beschädigt, zerstört oder unbrauchbar
+macht, wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
+2 Hat der Täter die Sachbeschädigung aus Anlass einer öffentlichen
+
+Zusammenrottung begangen, so wird er von Amtes wegen verfolgt.
+3 Hat der Täter einen grossen Schaden verursacht, so kann auf Frei-
+
+heitsstrafe von einem Jahr bis zu fünf Jahren erkannt werden. Die Tat
+wird von Amtes wegen verfolgt.
+Art. 144bis
+Datenbeschädigung
+
+1. Wer unbefugt elektronisch oder in vergleichbarer Weise gespeicherte oder übermittelte Daten verändert, löscht oder unbrauchbar
+macht, wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
+Hat der Täter einen grossen Schaden verursacht, so kann auf Freiheitsstrafe von einem Jahr bis zu fünf Jahren erkannt werden. Die Tat wird
+von Amtes wegen verfolgt.
 2. Wer Programme, von denen er weiss oder annehmen muss, dass sie
 zu den in Ziffer 1 genannten Zwecken verwendet werden sollen, herstellt, einführt, in Verkehr bringt, anpreist, anbietet oder sonst wie
 zugänglich macht oder zu ihrer Herstellung Anleitung gibt, wird mit
-Gefängnis oder mit Busse bestraft.
-Handelt der Täter gewerbsmässig, so kann auf Zuchthaus bis zu fünf
-Jahren erkannt werden.
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Handelt der Täter gewerbsmässig, so kann auf Freiheitsstrafe von
+einem Jahr bis zu fünf Jahren erkannt werden.
 Art. 145
+
 Veruntreuung
 und Entzug von
 Pfandsachen und
 Retentionsgegenständen
 
 Der Schuldner, der in der Absicht, seinen Gläubiger zu schädigen, diesem eine als Pfand oder Retentionsgegenstand dienende Sache entzieht, eigenmächtig darüber verfügt, sie beschädigt, zerstört, entwertet
-oder unbrauchbar macht, wird, auf Antrag, mit Gefängnis oder mit
-Busse bestraft.
-Art. 146
+oder unbrauchbar macht, wird, auf Antrag, mit Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe bestraft.
 
 Betrug
 
 1 Wer in der Absicht, sich oder einen andern unrechtmässig zu berei-
 
+Art. 146
 chern, jemanden durch Vorspiegelung oder Unterdrückung von Tatsachen arglistig irreführt oder ihn in einem Irrtum arglistig bestärkt
 und so den Irrenden zu einem Verhalten bestimmt, wodurch dieser
-sich selbst oder einen andern am Vermögen schädigt, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-2 Handelt der Täter gewerbsmässig, so wird er mit Zuchthaus bis zu
+sich selbst oder einen andern am Vermögen schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
-zehn Jahren oder mit Gefängnis nicht unter drei Monaten bestraft.
+58
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+2 Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis
+
+zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft.
 3 Der Betrug zum Nachteil eines Angehörigen oder Familiengenossen
 
 wird nur auf Antrag verfolgt.
@@ -3369,23 +3865,16 @@ anlage
 
 vergleichbaren Datenverarbeitungs- oder Datenübermittlungsvorgang
 einwirkt und dadurch eine Vermögensverschiebung zum Schaden
-eines andern herbeiführt oder eine Vermögensverschiebung unmittelbar darnach verdeckt, wird mit Zuchthaus bis zu fünf Jahren oder mit
-Gefängnis bestraft.
+eines andern herbeiführt oder eine Vermögensverschiebung unmittelbar darnach verdeckt, wird mit Freiheitsstrafe bis zu fünf Jahren oder
+Geldstrafe bestraft.
 
-2 Handelt der Täter gewerbsmässig, so wird er mit Zuchthaus bis zu
+2 Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis
 
-zehn Jahren oder mit Gefängnis nicht unter drei Monaten bestraft.
+zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft.
 3 Der betrügerische Missbrauch einer Datenverarbeitungsanlage zum
 
 Nachteil eines Angehörigen oder Familiengenossen wird nur auf
 Antrag verfolgt.
-
-58
-
-311.0
-
-Bundesgesetz
-
 Art. 148
 Check- und
 Kreditkartenmissbrauch
@@ -3394,17 +3883,17 @@ Kreditkartenmissbrauch
 
 vom Aussteller überlassene Check- oder Kreditkarte oder ein gleichartiges Zahlungsinstrument verwendet, um vermögenswerte Leistungen zu erlangen und den Aussteller dadurch am Vermögen schädigt,
 wird, sofern dieser und das Vertragsunternehmen die ihnen zumutbaren Massnahmen gegen den Missbrauch der Karte ergriffen haben,
-mit Gefängnis bis zu fünf Jahren bestraft.
-2 Handelt der Täter gewerbsmässig, so wird er mit Zuchthaus bis zu
+mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+2 Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis
 
-zehn Jahren oder mit Gefängnis nicht unter drei Monaten bestraft.
+zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft.
 Art. 149
 Zechprellerei
 
 Wer sich in einem Gastgewerbebetrieb beherbergen, Speisen oder
 Getränke vorsetzen lässt oder andere Dienstleistungen beansprucht
 und den Betriebsinhaber um die Bezahlung prellt, wird, auf Antrag,
-mit Gefängnis oder mit Busse bestraft.
+mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 150
 
 Erschleichen
@@ -3414,11 +3903,17 @@ Wer, ohne zu zahlen, eine Leistung erschleicht, von der er weiss, dass
 sie nur gegen Entgelt erbracht wird, namentlich indem er
 ein öffentliches Verkehrsmittel benützt,
 eine Aufführung, Ausstellung oder ähnliche Veranstaltung besucht,
+59
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 eine Leistung, die eine Datenverarbeitungsanlage erbringt oder die ein
 Automat vermittelt, beansprucht,
-wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
-Art. 150bis 135
-
+wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
+Art. 150bis 88
 1 Wer Geräte, deren Bestandteile oder Datenverarbeitungsprogramme,
 Herstellen und
 Inverkehrbringen
@@ -3429,31 +3924,21 @@ Entschlüsselung
 ausführt, durchführt, in Verkehr bringt oder installiert, wird, auf
 codierter
 Angebote
-Antrag, mit Haft oder Busse bestraft.
+Antrag, mit Busse bestraft.89
 2 Versuch und Gehilfenschaft sind strafbar.
 
 Art. 151
 Arglistige
 Vermögensschädigung
 
-135
-
 Wer jemanden ohne Bereicherungsabsicht durch Vorspiegelung oder
 Unterdrückung von Tatsachen arglistig irreführt oder ihn in einem
 Irrtum arglistig bestärkt und so den Irrenden zu einem Verhalten
-
-Eingefügt durch Anhang Ziff. 2 des Fernmeldegesetzes vom 30. April 1997, in Kraft
-seit 1. Jan. 1998 (SR 784.10).
-
-59
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 bestimmt, wodurch dieser sich selbst oder einen andern am Vermögen
-schädigt, wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
+schädigt, wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
 Art. 152
+
 Unwahre
 Angaben über
 kaufmännische
@@ -3467,17 +3952,32 @@ die Gesamtheit der Gesellschafter oder Genossenschafter oder an die
 an einem andern Unternehmen Beteiligten unwahre oder unvollständige Angaben von erheblicher Bedeutung macht oder machen lässt, die
 einen andern zu schädigenden Vermögensverfügungen veranlassen
 können,
-wird mit Gefängnis oder mit Busse bestraft.
-Art. 153
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
+88
+89
+
+60
+
+Eingefügt durch Anhang Ziff. 2 des Fernmeldegesetzes vom 30. April 1997, in Kraft
+seit 1. Jan. 1998 (SR 784.10).
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+Art. 153
 Unwahre
 Angaben
 gegenüber
 Handelsregisterbehörden
 
 Wer eine Handelsregisterbehörde zu einer unwahren Eintragung veranlasst oder ihr eine eintragungspflichtige Tatsache verschweigt, wird
-mit Gefängnis oder mit Busse bestraft.
-Art. 154136
+mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Art. 154
+Aufgehoben
 Art. 155
 
 Warenfälschung
@@ -3486,36 +3986,35 @@ Warenfälschung
 eine Ware herstellt, die einen höheren als ihren wirklichen Verkehrswert vorspiegelt, namentlich indem er eine Ware nachmacht oder verfälscht,
 eine solche Ware einführt, lagert oder in Verkehr bringt,
 wird, sofern die Tat nicht nach einer andern Bestimmung mit höherer
-Strafe bedroht ist, mit Gefängnis oder mit Busse bestraft.
+Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 2. Handelt der Täter gewerbsmässig, so wird er, sofern die Tat nicht
 nach einer andern Bestimmung mit höherer Strafe bedroht ist, mit
-Gefängnis bestraft.
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 156
 
 Erpressung
 
-136
-
-60
-
 1. Wer in der Absicht, sich oder einen andern unrechtmässig zu bereichern, jemanden durch Gewalt oder Androhung ernstlicher Nachteile
-
-Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2290; BBl 1991 II 969).
-
-311.0
-
-Bundesgesetz
-
 zu einem Verhalten bestimmt, wodurch dieser sich selber oder einen
-andern am Vermögen schädigt, wird mit Zuchthaus bis zu fünf Jahren
-oder mit Gefängnis bestraft.
+andern am Vermögen schädigt, wird mit Freiheitsstrafe bis zu fünf
+Jahren oder Geldstrafe bestraft.
 2. Handelt der Täter gewerbsmässig oder erpresst er die gleiche Person fortgesetzt,
-so wird er mit Zuchthaus bis zu zehn Jahren bestraft.
+so wird er mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren
+bestraft.
 3. Wendet der Täter gegen eine Person Gewalt an oder bedroht er sie
 mit einer gegenwärtigen Gefahr für Leib und Leben, so richtet sich die
 Strafe nach Artikel 140.
+
+61
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 4. Droht der Täter mit einer Gefahr für Leib und Leben vieler Menschen oder mit schwerer Schädigung von Sachen, an denen ein hohes
-öffentliches Interesse besteht, so wird er mit Zuchthaus bestraft.
+öffentliches Interesse besteht, so wird er mit Freiheitsstrafe nicht unter
+einem Jahr90 bestraft.
 Art. 157
 Wucher
 
@@ -3525,9 +4024,9 @@ sich oder einem anderen für eine Leistung Vermögensvorteile gewähren oder ver
 offenbaren Missverhältnis stehen,
 wer eine wucherische Forderung erwirbt und sie weiterveräussert oder
 geltend macht,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-2. Handelt der Täter gewerbsmässig, so wird er mit Zuchthaus bis zu
-zehn Jahren bestraft.
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+2. Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe von
+einem Jahr bis zu zehn Jahren bestraft.
 Art. 158
 
 Ungetreue
@@ -3537,31 +4036,38 @@ Geschäftsbesorgung
 eines Rechtsgeschäfts damit betraut ist, Vermögen eines andern zu
 verwalten oder eine solche Vermögensverwaltung zu beaufsichtigen,
 und dabei unter Verletzung seiner Pflichten bewirkt oder zulässt, dass
-der andere am Vermögen geschädigt wird, wird mit Gefängnis
-bestraft.
+der andere am Vermögen geschädigt wird, wird mit Freiheitsstrafe bis
+zu drei Jahren oder Geldstrafe bestraft.
 Wer als Geschäftsführer ohne Auftrag gleich handelt, wird mit der
 gleichen Strafe belegt.
-Handelt der Täter in der Absicht, sich oder einen andern unrechtmässig zu bereichern, so kann auf Zuchthaus bis zu fünf Jahren erkannt
-werden.
+Handelt der Täter in der Absicht, sich oder einen andern unrechtmässig zu bereichern, so kann auf Freiheitsstrafe von einem Jahr bis zu
+fünf Jahren erkannt werden.
 2. Wer in der Absicht, sich oder einen andern unrechtmässig zu bereichern, die ihm durch das Gesetz, einen behördlichen Auftrag oder ein
 Rechtsgeschäft eingeräumte Ermächtigung, jemanden zu vertreten,
 missbraucht und dadurch den Vertretenen am Vermögen schädigt,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-61
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+3. Die ungetreue Geschäftsbesorgung zum Nachteil eines Angehörigen oder Familiengenossen wird nur auf Antrag verfolgt.
+
+90
+
+62
+
+Ausdruck gemäss Ziff. II 1 Abs. 12 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Schweizerisches Strafgesetzbuch
-
-3. Die ungetreue Geschäftsbesorgung zum Nachteil eines Angehörigen oder Familiengenossen wird nur auf Antrag verfolgt.
 Art. 159
 Missbrauch von
 Lohnabzügen
 
 Der Arbeitgeber, der die Verpflichtung verletzt, einen Lohnabzug für
 Steuern, Abgaben, Versicherungsprämien und -beiträge oder in anderer Weise für Rechnung des Arbeitnehmers zu verwenden, und damit
-diesen am Vermögen schädigt, wird mit Gefängnis oder mit Busse
-bestraft.
+diesen am Vermögen schädigt, wird mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft.
 Art. 160
 
 Hehlerei
@@ -3569,14 +4075,13 @@ Hehlerei
 1. Wer eine Sache, von der er weiss oder annehmen muss, dass sie ein
 anderer durch eine strafbare Handlung gegen das Vermögen erlangt
 hat, erwirbt, sich schenken lässt, zum Pfande nimmt, verheimlicht oder
-veräussern hilft, wird mit Zuchthaus bis zu fünf Jahren oder mit
-Gefängnis bestraft.
+veräussern hilft, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 Der Hehler wird nach der Strafandrohung der Vortat bestraft, wenn sie
 milder ist.
 Ist die Vortat ein Antragsdelikt, so wird die Hehlerei nur verfolgt,
 wenn ein Antrag auf Verfolgung der Vortat vorliegt.
-2. Handelt der Täter gewerbsmässig, so wird er mit Zuchthaus bis zu
-zehn Jahren oder mit Gefängnis nicht unter drei Monaten bestraft.
+2. Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis
+zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft.
 Art. 161
 
 Ausnützen der
@@ -3594,18 +4099,23 @@ die Kenntnis einer vertraulichen Tatsache, deren Bekannt werden den
 Kurs von in der Schweiz börslich oder vorbörslich gehandelten Aktien,
 andern Wertschriften oder entsprechenden Bucheffekten der Gesellschaft oder von Optionen auf solche in voraussehbarer Weise erheblich beeinflussen wird, ausnützt oder diese Tatsache einem Dritten zur
 Kenntnis bringt,
-wird mit Gefängnis oder Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. Wer eine solche Tatsache von einer der in Ziffer 1 genannten Personen unmittelbar oder mittelbar mitgeteilt erhält und sich oder einem
 andern durch Ausnützen dieser Mitteilung einen Vermögensvorteil
 verschafft,
+wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.91
 
-62
+91
+
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+
+63
 
 311.0
 
-Bundesgesetz
+Schweizerisches Strafgesetzbuch
 
-wird mit Gefängnis bis zu einem Jahr oder mit Busse bestraft.
 3. Als Tatsache im Sinne der Ziffern 1 und 2 gilt eine bevorstehende
 Emission neuer Beteiligungsrechte, eine Unternehmensverbindung
 oder ein ähnlicher Sachverhalt von vergleichbarer Tragweite.
@@ -3613,7 +4123,7 @@ oder ein ähnlicher Sachverhalt von vergleichbarer Tragweite.
 die Ziffern 1–3 für beide Gesellschaften.
 5. Die Ziffern 1–4 sind sinngemäss anwendbar, wenn die Ausnützung
 der Kenntnis einer vertraulichen Tatsache Anteilscheine, andere Wertschriften, Bucheffekten oder entsprechende Optionen einer Genossenschaft oder einer ausländischen Gesellschaft betrifft.
-Art. 161bis 137
+Art. 161bis 92
 Kursmanipulation
 
 Wer in der Absicht, den Kurs von in der Schweiz börslich gehandelten
@@ -3623,7 +4133,7 @@ wider besseren Wissens irreführende Informationen verbreitet oder
 Käufe und Verkäufe von solchen Effekten tätigt, die beidseitig direkt
 oder indirekt auf Rechnung derselben Person oder zu diesem Zweck
 verbundener Personen erfolgen,
-wird mit Gefängnis oder Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 162
 
 2. Verletzung
@@ -3632,11 +4142,13 @@ des Fabrikationsoder Geschäftsgeheimnisses
 Wer ein Fabrikations- oder Geschäftsgeheimnis, das er infolge einer
 gesetzlichen oder vertraglichen Pflicht bewahren sollte, verrät,
 wer den Verrat für sich oder einen andern ausnützt,
-wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
+wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 Art. 163
 
 3. Konkurs- und
-Betreibungsverbrechen oder vergehen.
+Betreibungsverbrechen oder
+-vergehen.
 Betrügerischer
 Konkurs und
 Pfändungsbetrug
@@ -3647,25 +4159,25 @@ Vermögenswerte beiseiteschafft oder verheimlicht,
 Schulden vortäuscht,
 vorgetäuschte Forderungen anerkennt oder deren Geltendmachung
 veranlasst,
-wird, wenn über ihn der Konkurs eröffnet oder gegen ihn ein Verlustschein ausgestellt worden ist, mit Zuchthaus bis zu fünf Jahren oder
-mit Gefängnis bestraft.
+wird, wenn über ihn der Konkurs eröffnet oder gegen ihn ein Verlustschein ausgestellt worden ist, mit Freiheitsstrafe bis zu fünf Jahren
+oder Geldstrafe bestraft.
 
-137
+92
+
+64
 
 Eingefügt durch Art. 46 des Börsengesetzes vom 24. März 1995, in Kraft seit
 1. Febr. 1997 (SR 954.1).
 
-63
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Schweizerisches Strafgesetzbuch
-
-2. Unter den gleichen Voraussetzungen wird der Dritte, der zum Schaden der Gläubiger eine solche Handlung vornimmt, mit Gefängnis
-bestraft.
+2. Unter den gleichen Voraussetzungen wird der Dritte, der zum Schaden der Gläubiger eine solche Handlung vornimmt, mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 164
-Gläubigerschädigung
-durch Vermögensminderung
+Gläubigerschädigung durch
+Vermögensminderung
 
 1. Der Schuldner, der zum Schaden der Gläubiger sein Vermögen
 vermindert, indem er
@@ -3674,10 +4186,10 @@ macht,
 Vermögenswerte unentgeltlich oder gegen eine Leistung mit offensichtlich geringerem Wert veräussert,
 ohne sachlichen Grund anfallende Rechte ausschlägt oder auf Rechte
 unentgeltlich verzichtet,
-wird, wenn über ihn der Konkurs eröffnet oder gegen ihn ein Verlustschein ausgestellt worden ist, mit Zuchthaus bis zu fünf Jahren oder
-mit Gefängnis bestraft.
-2. Unter den gleichen Voraussetzungen wird der Dritte, der zum Schaden der Gläubiger eine solche Handlung vornimmt, mit Gefängnis
-bestraft.
+wird, wenn über ihn der Konkurs eröffnet oder gegen ihn ein Verlustschein ausgestellt worden ist, mit Freiheitsstrafe bis zu fünf Jahren
+oder Geldstrafe bestraft.
+2. Unter den gleichen Voraussetzungen wird der Dritte, der zum Schaden der Gläubiger eine solche Handlung vornimmt, mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 165
 
 Misswirtschaft
@@ -3687,19 +4199,19 @@ Misswirtschaft, namentlich durch ungenügende Kapitalausstattung,
 unverhältnismässigen Aufwand, gewagte Spekulationen, leichtsinniges
 Gewähren oder Benützen von Kredit, Verschleudern von Vermögenswerten oder arge Nachlässigkeit in der Berufsausübung oder Vermögensverwaltung,
 seine Überschuldung herbeiführt oder verschlimmert, seine Zahlungsunfähigkeit herbeiführt oder im Bewusstsein seiner Zahlungsunfähigkeit seine Vermögenslage verschlimmert,
-wird, wenn über ihn der Konkurs eröffnet oder gegen ihn ein Verlustschein ausgestellt worden ist, mit Gefängnis bis zu fünf Jahren
-bestraft.
+wird, wenn über ihn der Konkurs eröffnet oder gegen ihn ein Verlustschein ausgestellt worden ist, mit Freiheitsstrafe bis zu fünf Jahren
+oder Geldstrafe bestraft.
 2. Der auf Pfändung betriebene Schuldner wird nur auf Antrag eines
 Gläubigers verfolgt, der einen Verlustschein gegen ihn erlangt hat.
 Der Antrag ist innert drei Monaten seit der Zustellung des Verlustscheines zu stellen.
 Dem Gläubiger, der den Schuldner zu leichtsinnigem Schuldenmachen, unverhältnismässigem Aufwand oder zu gewagten Spekulationen verleitet oder ihn wucherisch ausgebeutet hat, steht kein
 Antragsrecht zu.
 
-64
+65
 
 311.0
 
-Bundesgesetz
+Schweizerisches Strafgesetzbuch
 
 Art. 166
 Unterlassung der
@@ -3709,9 +4221,9 @@ Der Schuldner, der die ihm gesetzlich obliegende Pflicht zur ordnungsmässigen F
 Aufstellung einer Bilanz verletzt, so dass sein Vermögensstand nicht
 oder nicht vollständig ersichtlich ist, wird, wenn über ihn der Konkurs
 eröffnet oder in einer gemäss Artikel 43 des Bundesgesetzes vom
-11. April 1889138 über Schuldbetreibung- und Konkurs (SchKG)
+11. April 188993 über Schuldbetreibung- und Konkurs (SchKG)
 erfolgten Pfändung gegen ihn ein Verlustschein ausgestellt worden ist,
-mit Gefängnis oder mit Busse bestraft.
+mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 167
 
 Bevorzugung
@@ -3722,25 +4234,24 @@ der Absicht, einzelne seiner Gläubiger zum Nachteil anderer zu bevorzugen, dara
 verfallene Schulden bezahlt, eine verfallene Schuld anders als durch
 übliche Zahlungsmittel tilgt, eine Schuld aus eigenen Mitteln sicherstellt, ohne dass er dazu verpflichtet war, wird, wenn über ihn der
 Konkurs eröffnet oder gegen ihn ein Verlustschein ausgestellt worden
-ist, mit Gefängnis bestraft.
-Art. 168
+ist, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 Bestechung bei
 Zwangsvollstreckung
 
 1 Wer
 
+Art. 168
 einem Gläubiger oder dessen Vertreter besondere Vorteile
 zuwendet oder zusichert, um dessen Stimme in der Gläubigerversammlung oder im Gläubigerausschuss zu erlangen oder um dessen
 Zustimmung zu einem gerichtlichen Nachlassvertrag oder dessen
-Ablehnung eines solchen Vertrages zu bewirken, wird mit Gefängnis
-oder mit Busse bestraft.
+Ablehnung eines solchen Vertrages zu bewirken, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 2 Wer dem Konkursverwalter, einem Mitglied der Konkursverwaltung,
 
 dem Sachwalter oder dem Liquidator besondere Vorteile zuwendet
 oder zusichert, um dessen Entscheidungen zu beeinflussen, wird mit
-Gefängnis bestraft.
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 3 Wer sich solche Vorteile zuwenden oder zusichern lässt, wird mit der
 
 gleichen Strafe belegt.
@@ -3755,19 +4266,19 @@ in einem Betreibungs-, Konkurs- oder Retentionsverfahren amtlich
 aufgezeichnet ist oder
 zu einem durch Liquidationsvergleich abgetretenen Vermögen gehört
 
-138
+93
+
+66
 
 SR 281.1
 
-65
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Schweizerisches Strafgesetzbuch
-
 oder einen solchen Vermögenswert beschädigt, zerstört, entwertet oder
 unbrauchbar macht,
-wird mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 170
 Erschleichung
 eines gerichtlichen Nachlassvertrages
@@ -3776,7 +4287,7 @@ Der Schuldner, der über seine Vermögenslage, namentlich durch falsche Buchfüh
 die Nachlassbehörde irreführt, um dadurch eine Nachlassstundung
 oder die Genehmigung eines gerichtlichen Nachlassvertrages zu erwirken,
 der Dritte, der eine solche Handlung zum Vorteile des Schuldners vornimmt,
-wird mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 171
 
 Gerichtlicher
@@ -3796,87 +4307,26 @@ Konkurses
 
 1 Wird
 
-der Konkurs widerrufen (Art. 195 SchKG139), so kann die
+der Konkurs widerrufen (Art. 195 SchKG94), so kann die
 zuständige Behörde von der Strafverfolgung, der Überweisung an das
 Gericht oder der Bestrafung absehen.
-
 2 Wurde
 
 ein gerichtlicher Nachlassvertrag abgeschlossen, so ist
 Absatz 1 nur anwendbar, wenn der Schuldner oder der Dritte im Sinne
 von Artikel 163 Ziffer 2 und 164 Ziffer 2 eine besondere wirtschaftliche Anstrengung unternommen und dadurch dessen Zustandekommen erleichtert hat.
-Art. 172
+Art. 17295
 
 4. Allgemeine
 Bestimmungen.
-Anwendung auf
-juristische
-Personen und
-Gesellschaften
-139
+...
 
-66
+94
+95
 
 SR 281.1
-
-Handelt jemand
-als Organ oder als Mitglied eines Organs einer juristischen Person,
-
-311.0
-
-Bundesgesetz
-
-als Mitarbeiter einer juristischen Person oder einer Gesellschaft, dem
-eine vergleichbare selbständige Entscheidungsbefugnis in seinem
-Tätigkeitsbereich zukommt, oder
-ohne Organ, Mitglied eines Organs oder Mitarbeiter zu sein, als tatsächlicher Leiter einer juristischen Person oder Gesellschaft,
-so ist eine in diesem Titel aufgeführte Strafbestimmung, nach welcher
-besondere persönliche Merkmale die Strafbarkeit begründen oder
-erhöhen, auch auf die genannten Personen anzuwenden, wenn diese
-Merkmale nicht bei ihnen persönlich, sondern bei der juristischen Person oder der Gesellschaft vorliegen.
-Art. 172bis
-Verbindung von
-Freiheitsstrafe
-mit Busse
-
-Ist in diesem Titel ausschliesslich Freiheitsstrafe angedroht, so kann
-der Richter diese in jedem Falle mit Busse verbinden.
-
-Geringfügige
-Vermögensdelikte
-
-1 Richtet sich die Tat nur auf einen geringen Vermögenswert oder auf
-
-Art. 172ter
-einen geringen Schaden, so wird der Täter, auf Antrag, mit Haft oder
-mit Busse bestraft.
-2 Diese
-
-Vorschrift gilt nicht bei qualifiziertem Diebstahl (Art. 139
-Ziff. 2 und 3), bei Raub und Erpressung.
-
-Dritter Titel:
-Strafbare Handlungen gegen die Ehre und den
-Geheim- oder Privatbereich140
-Art. 173141
-1. Ehrverletzungen.
-Üble Nachrede
-
-1. Wer jemanden bei einem andern eines unehrenhaften Verhaltens
-oder anderer Tatsachen, die geeignet sind, seinen Ruf zu schädigen,
-beschuldigt oder verdächtigt,
-wer eine solche Beschuldigung oder Verdächtigung weiterverbreitet,
-wird, auf Antrag, mit Gefängnis bis zu sechs Monaten oder mit Busse
-bestraft.
-2. Beweist der Beschuldigte, dass die von ihm vorgebrachte oder weiterverbreitete Äusserung der Wahrheit entspricht, oder dass er ernsthafte Gründe hatte, sie in guten Treuen für wahr zu halten, so ist er
-nicht strafbar.
-
-140
-
-Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
-(AS 1969 319 322; BBl 1968 I 585).
-141 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
-(AS 1951 116; BBl 1949 I 1249).
+Aufgehoben durch Ziff. II 3 des BG vom 13. Dez. 2002, mit Wirkung seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
 
 67
 
@@ -3884,12 +4334,69 @@ Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
 
 Schweizerisches Strafgesetzbuch
 
+Art. 172bis
+Verbindung von
+Freiheitsstrafe
+mit Geldstrafe
+
+Ist in diesem Titel ausschliesslich Freiheitsstrafe angedroht, so kann
+der Richter diese in jedem Falle mit Geldstrafe verbinden.96
+Art. 172ter
+
+Geringfügige
+Vermögensdelikte
+
+1 Richtet sich die Tat nur auf einen geringen Vermögenswert oder auf
+
+einen geringen Schaden, so wird der Täter, auf Antrag, mit Busse
+bestraft.
+2 Diese
+
+Vorschrift gilt nicht bei qualifiziertem Diebstahl (Art. 139
+Ziff. 2 und 3), bei Raub und Erpressung.
+
+Dritter Titel:
+Strafbare Handlungen gegen die Ehre und den
+Geheim- oder Privatbereich97
+Art. 17398
+1. Ehrverletzungen.
+Üble Nachrede
+
+1. Wer jemanden bei einem andern eines unehrenhaften Verhaltens
+oder anderer Tatsachen, die geeignet sind, seinen Ruf zu schädigen,
+beschuldigt oder verdächtigt,
+wer eine solche Beschuldigung oder Verdächtigung weiterverbreitet,
+wird, auf Antrag, mit Geldstrafe bis zu 180 Tagessätzen99 bestraft.
+2. Beweist der Beschuldigte, dass die von ihm vorgebrachte oder weiterverbreitete Äusserung der Wahrheit entspricht, oder dass er ernsthafte Gründe hatte, sie in guten Treuen für wahr zu halten, so ist er
+nicht strafbar.
 3. Der Beschuldigte wird zum Beweis nicht zugelassen und ist strafbar für Äusserungen, die ohne Wahrung öffentlicher Interessen oder
 sonst wie ohne begründete Veranlassung, vorwiegend in der Absicht
 vorgebracht oder verbreitet werden, jemandem Übles vorzuwerfen,
 insbesondere, wenn sich die Äusserungen auf das Privat- oder Familienleben beziehen.
 4. Nimmt der Täter seine Äusserung als unwahr zurück, so kann er
 milder bestraft oder ganz von Strafe befreit werden.
+
+96
+97
+98
+99
+
+68
+
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
+(AS 1969 319 322; BBl 1968 I 585).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+(AS 1951 1 16; BBl 1949 I 1249).
+Ausdruck gemäss Ziff. II 1 Abs. 13 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
 5. Hat der Beschuldigte den Wahrheitsbeweis nicht erbracht oder sind
 seine Äusserungen unwahr oder nimmt der Beschuldigte sie zurück, so
 hat der Richter dies im Urteil oder in einer andern Urkunde festzustellen.
@@ -3900,18 +4407,19 @@ Verleumdung
 Ruf zu schädigen, beschuldigt oder verdächtigt,
 wer eine solche Beschuldigung oder Verdächtigung wider besseres
 Wissen verbreitet.
-wird, auf Antrag, mit Gefängnis oder Busse bestraft.
+wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 2. Ist der Täter planmässig darauf ausgegangen, den guten Ruf einer
-Person zu untergraben, so ist die Strafe Gefängnis nicht unter einem
-Monat.
+Person zu untergraben, so wird er mit Freiheitsstrafe bis zu drei Jahren
+oder mit Geldstrafe nicht unter 30 Tagessätzen bestraft.100
 3. Zieht der Täter seine Äusserungen vor dem Richter als unwahr
 zurück, so kann er milder bestraft werden. Der Richter stellt dem Verletzten über den Rückzug eine Urkunde aus.
 Art. 175
 
 Üble Nachrede
 oder Verleumdung gegen
-einen Verstorbenen oder einen
-verschollen
+einen Verstorbenen oder
+einen verschollen
 Erklärten
 
 1 Richtet sich die üble Nachrede oder die Verleumdung gegen einen
@@ -3925,23 +4433,29 @@ Art. 176
 Gemeinsame
 Bestimmung
 
-68
-
 Der mündlichen üblen Nachrede und der mündlichen Verleumdung ist
 die Äusserung durch Schrift, Bild, Gebärde oder durch andere Mittel
 gleichgestellt.
 
-311.0
-
-Bundesgesetz
-
-Art. 177
 Beschimpfung
 
 1 Wer jemanden in anderer Weise durch Wort, Schrift, Bild, Gebärde
 
-oder Tätlichkeiten in seiner Ehre angreift, wird, auf Antrag, mit
-Gefängnis bis zu drei Monaten oder mit Busse bestraft.
+Art. 177
+oder Tätlichkeiten in seiner Ehre angreift, wird, auf Antrag, mit Geldstrafe bis zu 90 Tagessätzen bestraft.101
+100
+
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+101 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+
+69
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 2 Hat der Beschimpfte durch sein ungebührliches Verhalten zu der
 
 Beschimpfung unmittelbar Anlass gegeben, so kann der Richter den
@@ -3955,11 +4469,11 @@ Verjährung
 
 1 Die Verfolgung der Vergehen gegen die Ehre verjährt in vier Jah-
 
-ren.142
-2 Für das Erlöschen des Antragsrechtes gilt Artikel 29.
+ren.102
+2 Für das Erlöschen des Antragsrechts gilt Artikel 31.103
 
 Art. 179
-2.143 Strafbare
+2.104 Strafbare
 Handlungen
 gegen den
 Geheim- oder
@@ -3971,8 +4485,8 @@ Wer, ohne dazu berechtigt zu sein, eine verschlossene Schrift oder
 Sendung öffnet, um von ihrem Inhalte Kenntnis zu nehmen,
 wer Tatsachen, deren Kenntnis er durch Öffnen einer nicht für ihn
 bestimmten verschlossenen Schrift oder Sendung erlangt hat, verbreitet oder ausnützt,
-wird, auf Antrag, mit Haft oder mit Busse bestraft.
-Art. 179bis 144
+wird, auf Antrag, mit Busse bestraft.
+Art. 179bis 105
 
 Abhören und
 Aufnehmen
@@ -3987,24 +4501,27 @@ Grund einer nach Absatz 1 strafbaren Handlung zu seiner Kenntnis
 gelangte, auswertet oder einem Dritten bekannt gibt,
 wer eine Aufnahme, von der er weiss oder annehmen muss, dass sie
 durch eine nach Absatz 1 strafbare Handlung hergestellt wurde, aufbewahrt oder einem Dritten zugänglich macht,
-wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
+wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 
-142
+102
 
 Fassung gemäss Ziff. I des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
 in Kraft seit 1. Okt. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
-143 Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
+103 Fassung gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+104 Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
 (AS 1969 319 322; BBl 1968 I 585).
-144 Eingefügt durch Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
+105 Eingefügt durch Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
 (AS 1969 319 322; BBl 1968 I 585).
 
-69
+70
+
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Schweizerisches Strafgesetzbuch
-
-Art. 179ter 145
+Art. 179ter 106
 Unbefugtes Aufnehmen von
 Gesprächen
 
@@ -4012,9 +4529,9 @@ Wer als Gesprächsteilnehmer ein nichtöffentliches Gespräch, ohne die
 Einwilligung der andern daran Beteiligten, auf einen Tonträger aufnimmt,
 wer eine Aufnahme, von der er weiss oder annehmen muss, dass sie
 durch eine nach Absatz 1 strafbare Handlung hergestellt wurde, aufbewahrt, auswertet, einem Dritten zugänglich macht oder einem Dritten vom Inhalt der Aufnahme Kenntnis gibt,
-wird, auf Antrag, mit Gefängnis bis zu einem Jahr oder mit Busse
-bestraft.
-Art. 179quater 146
+wird, auf Antrag, mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe
+bestraft.107
+Art. 179quater 108
 
 Verletzung des
 Geheim- oder
@@ -4028,8 +4545,9 @@ Grund einer nach Absatz 1 strafbaren Handlung zu seiner Kenntnis
 gelangte, auswertet oder einem Dritten bekannt gibt,
 wer eine Aufnahme, von der er weiss oder annehmen muss, dass sie
 durch eine nach Absatz 1 strafbare Handlung hergestellt wurde, aufbewahrt oder einem Dritten zugänglich macht,
-wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
-Art. 179quinquies 147
+wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
+Art. 179quinquies 109
 
 Nicht strafbares
 Aufnehmen
@@ -4046,27 +4564,29 @@ b.
 im Geschäftsverkehr aufnimmt, welche Bestellungen, Aufträge, Reservationen und ähnliche Geschäftsvorfälle zum
 Inhalt haben.
 
+106
+
+Eingefügt durch Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
+(AS 1969 319 322; BBl 1968 I 585).
+107 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+108 Eingefügt durch Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
+(AS 1969 319 322; BBl 1968 I 585).
+109 Eingefügt durch Ziff. I des BG vom 20. Dez. 1968 (AS 1969 319; BBl 1968 I 585).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+(AS 2004 823 824; BBl 2001 2632 5816).
+
+71
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 2 Hinsichtlich der Verwertung der Aufnahmen gemäss Absatz 1 sind
 
 die Artikel 179bis Absätze 2 und 3 sowie 179ter Absatz 2 sinngemäss
 anwendbar.
-145
-
-Eingefügt durch Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
-(AS 1969 319 322; BBl 1968 I 585).
-146 Eingefügt durch Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
-(AS 1969 319 322; BBl 1968 I 585).
-147 Eingefügt durch Ziff. I des BG vom 20. Dez. 1968 (AS 1969 319; BBl 1968 I 585).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
-(AS 2004 823 824; BBl 2001 2632 5816).
-
-70
-
-311.0
-
-Bundesgesetz
-
-Art. 179sexies 148
+Art. 179sexies 110
 Inverkehrbringen
 und Anpreisen
 von Abhör-,
@@ -4078,59 +4598,59 @@ herstellt, einführt, ausführt, erwirbt, lagert, besitzt, weiterschafft,
 einem andern übergibt, verkauft, vermietet, verleiht oder sonst wie in
 Verkehr bringt oder anpreist oder zur Herstellung solcher Geräte
 Anleitung gibt,
-wird mit Gefängnis oder mit Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. Handelt der Täter im Interesse eines Dritten, so untersteht der
 Dritte, der die Widerhandlung kannte und sie nicht nach seinen Möglichkeiten verhindert hat, derselben Strafandrohung wie der Täter.
 Ist der Dritte eine juristische Person, eine Kollektiv- oder eine Kommanditgesellschaft oder eine Einzelfirma, so findet Absatz 1 auf diejenigen Personen Anwendung, die für sie gehandelt haben oder hätten
 handeln sollen.
-Art. 179septies 149
+Art. 179septies 111
 
 Missbrauch einer
 Fernmeldeanlage
 
-Wer aus Bosheit oder Mutwillen eine Fernmeldeanlage zur Beunruhigung oder Belästigung missbraucht, wird, auf Antrag, mit Haft oder
-Busse bestraft.
-Art. 179octies 150
+Wer aus Bosheit oder Mutwillen eine Fernmeldeanlage zur Beunruhigung oder Belästigung missbraucht, wird, auf Antrag, mit Busse
+bestraft.
+Art. 179octies 112
 
 Amtliche
 Überwachung,
 Straflosigkeit
+
+110
 
 1 Wer in Ausübung ausdrücklicher, gesetzlicher Befugnis die Über-
 
 wachung des Post- und Fernmeldeverkehrs einer Person anordnet oder
 durchführt oder technische Überwachungsgeräte (Art. 179bis ff.) einsetzt, ist nicht strafbar, wenn unverzüglich die Genehmigung des
 zuständigen Richters eingeholt wird.
-2 Die Voraussetzungen der Überwachung des Post- und Fernmelde-
-
-verkehrs und das Verfahren richten sich nach dem Bundesgesetz vom
-6. Oktober 2000151 betreffend die Überwachung des Post- und Fernmeldeverkehrs.
-
-148
 
 Eingefügt durch Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969
 (AS 1969 319 322; BBl 1968 I 585).
-149 Eingefügt durch Ziff. I des BG vom 20. Dez. 1968 (AS 1969 319; BBl 1968 I 585).
+111 Eingefügt durch Ziff. I des BG vom 20. Dez. 1968 (AS 1969 319; BBl 1968 I 585).
 Fassung gemäss Anhang Ziff. 2 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
 1. Jan. 1998 (SR 784.10).
-150 Eingefügt durch Ziff. VII des BG vom 23. März 1979 über den Schutz der persönlichen
+112 Eingefügt durch Ziff. VII des BG vom 23. März 1979 über den Schutz der persönlichen
 Geheimsphäre (AS 1979 1170; BBl 1976 I 529 II 1569). Fassung gemäss Anhang Ziff. 1
 des BG vom 6. Okt. 2000 betreffend die Überwachung des Post- und Fernmeldeverkehrs,
 in Kraft seit 1. Jan. 2002 (SR 780.1).
-151 SR 780.1
 
-71
+72
+
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Schweizerisches Strafgesetzbuch
+2 Die Voraussetzungen der Überwachung des Post- und Fernmelde-
 
-Art. 179novies 152
+verkehrs und das Verfahren richten sich nach dem Bundesgesetz vom
+6. Oktober 2000113 betreffend die Überwachung des Post- und Fernmeldeverkehrs.
+Art. 179novies 114
 Unbefugtes
 Beschaffen von
 Personendaten
 
-Wer unbefugt besonders schützenswerte Personendaten oder Persönlichkeitsprofile, die nicht frei zugänglich sind, aus einer Datensammlung beschafft, wird auf Antrag mit Gefängnis oder mit Busse bestraft.
+Wer unbefugt besonders schützenswerte Personendaten oder Persönlichkeitsprofile, die nicht frei zugänglich sind, aus einer Datensammlung beschafft, wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren
+oder Geldstrafe bestraft.
 
 Vierter Titel:
 Verbrechen und Vergehen gegen die Freiheit
@@ -4139,7 +4659,8 @@ Drohung
 
 1 Wer jemanden durch schwere Drohung in Schrecken oder Angst ver-
 
-setzt, wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
+setzt, wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
 2 Der Täter wird von Amtes wegen verfolgt, wenn er:
 
 a.
@@ -4148,99 +4669,25 @@ der Ehegatte des Opfers ist und die Drohung während der Ehe
 oder bis zu einem Jahr nach der Scheidung begangen wurde;
 oder
 
+abis.115 die eingetragene Partnerin oder der eingetragene Partner des
+Opfers ist und die Drohung während der eingetragenen Partnerschaft oder bis zu einem Jahr nach deren Auflösung begangen wurde; oder
 b.
 
 der hetero- oder homosexuelle Lebenspartner des Opfers ist,
 sofern sie auf unbestimmte Zeit einen gemeinsamen Haushalt
 führen und die Drohung während dieser Zeit oder bis zu einem
-Jahr nach der Trennung begangen wurde.153
+Jahr nach der Trennung begangen wurde.116
 
-Art. 181
-Nötigung
+113
+114
 
-Wer jemanden durch Gewalt oder Androhung ernstlicher Nachteile
-oder durch andere Beschränkung seiner Handlungsfreiheit nötigt,
-etwas zu tun, zu unterlassen oder zu dulden, wird mit Gefängnis oder
-mit Busse bestraft.
-Art. 182154
-
-Menschenhandel
-
-1 Wer als Anbieter, Vermittler oder Abnehmer mit einem Menschen
-
-Handel treibt zum Zwecke der sexuellen Ausbeutung, der Ausbeutung
-seiner Arbeitskraft oder zwecks Entnahme eines Körperorgans, wird
-mit Zuchthaus oder mit Gefängnis bestraft. Das Anwerben eines
-Menschen zu diesen Zwecken ist dem Handel gleichgestellt.
-
-152
-
+SR 780.1
 Eingefügt durch Anhang Ziff. 4 des BG vom 19. Juni 1992 über den Datenschutz,
 in Kraft seit 1. Juli 1993 (SR 235.1).
-153 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
+115 Eingefügt durch Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+116 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
 Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-154 Aufgehoben durch Ziff. I des BG vom 9. Okt. 1981 (AS 1982 1530; BBl 1980 I 1241).
-Fassung gemäss Art. 2 Ziff. 1 des BB vom 24. März 2006 über die Genehmigung und die
-Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte des
-Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, in Kraft seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807).
-
-72
-
-311.0
-
-Bundesgesetz
-
-2 Handelt es sich beim Opfer um eine unmündige Person oder handelt
-
-der Täter gewerbsmässig, so ist die Strafe Zuchthaus.
-3 In jedem Fall ist auch auf Busse zu erkennen.
-4 Strafbar ist auch der Täter, der die Tat im Ausland verübt. Artikel 6bis
-ist anwendbar.
-
-Art. 183155
-Freiheitsberaubung und
-Entführung
-
-1. Wer jemanden unrechtmässig festnimmt oder gefangen hält oder
-jemandem in anderer Weise unrechtmässig die Freiheit entzieht,
-wer jemanden durch Gewalt, List oder Drohung entführt,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-2. Ebenso wird bestraft, wer jemanden entführt, der urteilsunfähig,
-widerstandsunfähig oder noch nicht 16 Jahre alt ist.
-Art. 184156
-
-Erschwerende
-Umstände
-
-Freiheitsberaubung und Entführung werden mit Zuchthaus bestraft,
-wenn der Täter ein Lösegeld zu erlangen sucht,
-wenn er das Opfer grausam behandelt,
-wenn der Entzug der Freiheit mehr als zehn Tage dauert oder
-wenn die Gesundheit des Opfers erheblich gefährdet wird.
-Art. 185157
-
-Geiselnahme
-
-1. Wer jemanden der Freiheit beraubt, entführt oder sich seiner sonst
-wie bemächtigt, um einen Dritten zu einer Handlung, Unterlassung
-oder Duldung zu nötigen,
-wer die von einem anderen auf diese Weise geschaffene Lage ausnützt,
-um einen Dritten zu nötigen,
-wird mit Zuchthaus bestraft.
-2. Die Strafe ist Zuchthaus nicht unter drei Jahren, wenn der Täter
-droht, das Opfer zu töten, körperlich schwer zu verletzen oder grausam
-zu behandeln.
-3. In besonders schweren Fällen, namentlich wenn die Tat viele Menschen betrifft, kann der Täter mit lebenslänglichem Zuchthaus bestraft
-werden.
-
-155
-
-Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
-(AS 1982 1530 1534; BBl 1980 I 1241).
-156 Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
-(AS 1982 1530 1534; BBl 1980 I 1241).
-157 Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
-(AS 1982 1530 1534; BBl 1980 I 1241).
 
 73
 
@@ -4248,20 +4695,115 @@ Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
 
 Schweizerisches Strafgesetzbuch
 
-4. Tritt der Täter von der Nötigung zurück und lässt er das Opfer frei,
-so kann er milder bestraft werden (Art. 65).
+Art. 181
+Nötigung
+
+Wer jemanden durch Gewalt oder Androhung ernstlicher Nachteile
+oder durch andere Beschränkung seiner Handlungsfreiheit nötigt,
+etwas zu tun, zu unterlassen oder zu dulden, wird mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
+Art. 182117
+
+Menschenhandel
+
+1 Wer als Anbieter, Vermittler oder Abnehmer mit einem Menschen
+
+Handel treibt zum Zwecke der sexuellen Ausbeutung, der Ausbeutung
+seiner Arbeitskraft oder zwecks Entnahme eines Körperorgans, wird
+mit Freiheitsstrafe oder Geldstrafe bestraft. Das Anwerben eines
+Menschen zu diesen Zwecken ist dem Handel gleichgestellt.
+2 Handelt es sich beim Opfer um eine unmündige Person oder handelt
+
+der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe nicht unter
+einem Jahr.
+3 In jedem Fall ist auch ist auch eine Geldstrafe auszusprechen.
+4 Strafbar ist auch der Täter, der die Tat im Ausland verübt. Die Arti-
+
+kel 5 und 6 sind anwendbar.
+Art. 183118
+Freiheitsberaubung und
+Entführung
+
+1. Wer jemanden unrechtmässig festnimmt oder gefangen hält oder
+jemandem in anderer Weise unrechtmässig die Freiheit entzieht,
+wer jemanden durch Gewalt, List oder Drohung entführt,
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+2. Ebenso wird bestraft, wer jemanden entführt, der urteilsunfähig,
+widerstandsunfähig oder noch nicht 16 Jahre alt ist.
+Art. 184119
+
+Erschwerende
+Umstände
+
+Freiheitsberaubung und Entführung werden mit Freiheitsstrafe nicht
+unter einem Jahr bestraft,
+wenn der Täter ein Lösegeld zu erlangen sucht,
+wenn er das Opfer grausam behandelt,
+wenn der Entzug der Freiheit mehr als zehn Tage dauert oder
+
+117
+
+Aufgehoben durch Ziff. I des BG vom 9. Okt. 1981 (AS 1982 1530; BBl 1980 I 1241).
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 24. März 2006 über die Genehmigung und die
+Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte des
+Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, in Kraft seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807).
+118 Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
+(AS 1982 1530 1534; BBl 1980 I 1241).
+119 Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
+(AS 1982 1530 1534; BBl 1980 I 1241).
+
+74
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+wenn die Gesundheit des Opfers erheblich gefährdet wird.
+Art. 185120
+Geiselnahme
+
+1. Wer jemanden der Freiheit beraubt, entführt oder sich seiner sonst
+wie bemächtigt, um einen Dritten zu einer Handlung, Unterlassung
+oder Duldung zu nötigen,
+wer die von einem anderen auf diese Weise geschaffene Lage ausnützt,
+um einen Dritten zu nötigen,
+wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
+2. Die Strafe ist Freiheitsstrafe nicht unter drei Jahren, wenn der Täter
+droht, das Opfer zu töten, körperlich schwer zu verletzen oder grausam
+zu behandeln.
+3. In besonders schweren Fällen, namentlich wenn die Tat viele Menschen betrifft, kann der Täter mit lebenslänglicher Freiheitsstrafe
+bestraft werden.
+4.121 Tritt der Täter von der Nötigung zurück und lässt er das Opfer
+frei, so kann er milder bestraft werden (Art. 48a).
 5. Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der
-Schweiz verhaftet und nicht ausgeliefert wird. Artikel 6 Ziffer 2 ist
-anwendbar.
+Schweiz verhaftet und nicht ausgeliefert wird. Artikel 7 Absätze 4 und
+5 sind anwendbar.122
 Art. 186
+
 Hausfriedensbruch
 
 Wer gegen den Willen des Berechtigten in ein Haus, in eine Wohnung,
 in einen abgeschlossenen Raum eines Hauses oder in einen unmittelbar zu einem Hause gehörenden umfriedeten Platz, Hof oder Garten
 oder in einen Werkplatz unrechtmässig eindringt oder, trotz der Aufforderung eines Berechtigten, sich zu entfernen, darin verweilt, wird,
-auf Antrag, mit Gefängnis oder mit Busse bestraft.
+auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
 
-Fünfter Titel:158
+120
+
+Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
+(AS 1982 1530 1534; BBl 1980 I 1241).
+121 Fassung gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+122 Fassung des zweiten Satzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+
+75
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Fünfter Titel:123
 Strafbare Handlungen gegen die sexuelle Integrität
 Art. 187
 1. Gefährdung
@@ -4273,29 +4815,19 @@ Kindern
 1. Wer mit einem Kind unter 16 Jahren eine sexuelle Handlung vornimmt,
 es zu einer solchen Handlung verleitet oder
 es in eine sexuelle Handlung einbezieht,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 2. Die Handlung ist nicht strafbar, wenn der Altersunterschied zwischen den Beteiligten nicht mehr als drei Jahre beträgt.
-3. Hat der Täter zur Zeit der Tat das 20. Altersjahr noch nicht zurückgelegt und liegen besondere Umstände vor oder hat die verletzte Person mit ihm die Ehe geschlossen, so kann die zuständige Behörde von
-der Strafverfolgung, der Überweisung an das Gericht oder der Bestrafung absehen.
+3.124 Hat der Täter zur Zeit der Tat das 20. Altersjahr noch nicht
+zurückgelegt und liegen besondere Umstände vor oder ist die verletzte
+Person mit ihm die Ehe oder eine eingetragene Partnerschaft eingegangen, so kann die zuständige Behörde von der Strafverfolgung, der
+Überweisung an das Gericht oder der Bestrafung absehen.
 4. Handelte der Täter in der irrigen Vorstellung, das Kind sei mindestens 16 Jahre alt, hätte er jedoch bei pflichtgemässer Vorsicht den
-Irrtum vermeiden können, so ist die Strafe Gefängnis.
-5. ...159
-
-158
-
-Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992
-(AS 1992 1670 1678; BBl 1985 II 1009).
-159 Aufgehoben durch Ziff. I des BG vom 21. März 1997 (AS 1997 1626;
-BBl 1996 IV 1318 1322).
-
-74
-
-311.0
-
-Bundesgesetz
-
-6. ...160
+Irrtum vermeiden können, so ist die Strafe Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe.
+5. ...125
+6. ...126
 Art. 188
+
 Sexuelle Handlungen mit
 Abhängigen
 
@@ -4305,11 +4837,31 @@ auf andere Weise abhängig ist, eine sexuelle Handlung vornimmt,
 indem er diese Abhängigkeit ausnützt,
 wer eine solche Person unter Ausnützung ihrer Abhängigkeit zu einer
 sexuellen Handlung verleitet,
-wird mit Gefängnis bestraft.
-2. Hat die verletzte Person mit dem Täter die Ehe geschlossen, so
-kann die zuständige Behörde von der Strafverfolgung, der Überweisung an das Gericht oder der Bestrafung absehen.
-Art. 189
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
+123
+
+Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992
+(AS 1992 1670 1678; BBl 1985 II 1009).
+124 Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+125 Aufgehoben durch Ziff. I des BG vom 21. März 1997 (AS 1997 1626; BBl 1996 IV 1318
+1322).
+126 Eingefügt durch Ziff. I des BG vom 21. März 1997 (AS 1997 1626; BBl 1996 IV 1318
+1322). Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Verjährung der
+Strafverfolgung im allgemeinen und bei Sexualdelikten an Kindern) (AS 2002 2993;
+BBl 2000 2943).
+
+76
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+2.127 Ist die verletzte Person mit dem Täter eine Ehe oder eine eingetragene Partnerschaft eingegangen, so kann die zuständige Behörde
+von der Strafverfolgung, der Überweisung an das Gericht oder der
+Bestrafung absehen.
+Art. 189
 2. Angriffe auf
 die sexuelle
 Freiheit und
@@ -4320,13 +4872,13 @@ Nötigung
 1 Wer eine Person zur Duldung einer beischlafsähnlichen oder einer
 
 anderen sexuellen Handlung nötigt, namentlich indem er sie bedroht,
-Gewalt anwendet, sie unter psychischen Druck setzt oder zum Widerstand unfähig macht, wird mit Zuchthaus bis zu zehn Jahren oder mit
-Gefängnis bestraft.
-2 ...161
+Gewalt anwendet, sie unter psychischen Druck setzt oder zum Widerstand unfähig macht, wird mit Freiheitsstrafe bis zu zehn Jahren oder
+Geldstrafe bestraft.
+2 ...128
 3 Handelt der Täter grausam, verwendet er namentlich eine gefährliche
 
 Waffe oder einen anderen gefährlichen Gegenstand, so ist die Strafe
-Zuchthaus nicht unter drei Jahren.162
+Freiheitsstrafe nicht unter drei Jahren.129
 Art. 190
 Vergewaltigung
 
@@ -4334,41 +4886,47 @@ Vergewaltigung
 
 nötigt, namentlich indem er sie bedroht, Gewalt anwendet, sie unter
 psychischen Druck setzt oder zum Widerstand unfähig macht, wird mit
-Zuchthaus bis zu zehn Jahren bestraft.
-2 ...163
+Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.
+2 ...130
+3 Handelt der Täter grausam, verwendet er namentlich eine gefährliche
 
-160
+Waffe oder einen anderen gefährlichen Gegenstand, so ist die Strafe
+Freiheitsstrafe nicht unter drei Jahren.131
+Art. 191
+Schändung
 
-Eingefügt durch Ziff. I des BG vom 21. März 1997 (AS 1997 1626;
-BBl 1996 IV 1318 1322). Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Verjährung
-der Strafverfolgung im allgemeinen und bei Sexualdelikten an Kindern) (AS 2002 2993;
-BBl 2000 2943).
-161 Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und
+127
+128
+
+129
+130
+
+131
+
+Wer eine urteilsunfähige oder eine zum Widerstand unfähige Person in
+Kenntnis ihres Zustandes zum Beischlaf, zu einer beischlafsähnlichen
+oder einer anderen sexuellen Handlung missbraucht, wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe bestraft.
+
+Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und
 in der Partnerschaft), mit Wirkung seit 1. April 2004 (AS 2004 1403 1407;
 BBl 2003 1909 1937).
-162 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
 Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-163 Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und
+Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und
 in der Partnerschaft), mit Wirkung seit 1. April 2004 (AS 2004 1403 1407;
 BBl 2003 1909 1937).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
+Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
 
-75
+77
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-3 Handelt der Täter grausam, verwendet er namentlich eine gefährliche
-
-Waffe oder einen anderen gefährlichen Gegenstand, so ist die Strafe
-Zuchthaus nicht unter drei Jahren.164
-Art. 191
-Schändung
-
-Wer eine urteilsunfähige oder eine zum Widerstand unfähige Person in
-Kenntnis ihres Zustandes zum Beischlaf, zu einer beischlafsähnlichen
-oder einer anderen sexuellen Handlung missbraucht, wird mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis bestraft.
-
+Art. 192
 Sexuelle Handlungen mit
 Anstaltspfleglingen,
 Gefangenen,
@@ -4376,15 +4934,15 @@ Beschuldigten
 
 1 Wer
 
-Art. 192
 unter Ausnützung der Abhängigkeit einen Anstaltspflegling,
 Anstaltsinsassen, Gefangenen, Verhafteten oder Beschuldigten veranlasst, eine sexuelle Handlung vorzunehmen oder zu dulden, wird mit
-Gefängnis bestraft.
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-2 Hat die verletzte Person mit dem Täter die Ehe geschlossen, so kann
+2 Hat die verletzte Person mit dem Täter die Ehe geschlossen oder ist
 
-die zuständige Behörde von der Strafverfolgung, der Überweisung an
-das Gericht oder der Bestrafung absehen.
+sie mit ihm eine eingetragene Partnerschaft eingegangen, so kann die
+zuständige Behörde von der Strafverfolgung, der Überweisung an das
+Gericht oder der Bestrafung absehen.132
 Art. 193
 Ausnützung
 der Notlage
@@ -4392,17 +4950,18 @@ der Notlage
 1 Wer eine Person veranlasst, eine sexuelle Handlung vorzunehmen
 
 oder zu dulden, indem er eine Notlage oder eine durch ein Arbeitsverhältnis oder eine in anderer Weise begründete Abhängigkeit ausnützt,
-wird mit Gefängnis bestraft.
-2 Hat die verletzte Person mit dem Täter die Ehe geschlossen, so kann
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2 Ist die verletzte Person mit dem Täter eine Ehe oder eine eingetrage-
 
-die zuständige Behörde von der Strafverfolgung, der Überweisung an
-das Gericht oder der Bestrafung absehen.
+ne Partnerschaft eingegangen, so kann die zuständige Behörde von der
+Strafverfolgung, der Überweisung an das Gericht oder der Bestrafung
+absehen.133
 Art. 194
 Exhibitionismus
 
 1 Wer eine exhibitionistische Handlung vornimmt, wird, auf Antrag,
 
-mit Gefängnis bis zu sechs Monaten oder mit Busse bestraft.
+mit Geldstrafe bis zu 180 Tagessätzen bestraft.
 2 Unterzieht sich der Täter einer ärztlichen Behandlung, so kann das
 
 Strafverfahren eingestellt werden. Es wird wieder aufgenommen,
@@ -4412,64 +4971,70 @@ Art. 195
 sexueller Handlungen.
 Förderung der
 Prostitution
-164
-
-76
 
 Wer eine unmündige Person der Prostitution zuführt,
 wer eine Person unter Ausnützung ihrer Abhängigkeit oder eines Vermögensvorteils wegen der Prostitution zuführt,
-
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
-Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-
-311.0
-
-Bundesgesetz
-
 wer die Handlungsfreiheit einer Person, die Prostitution betreibt,
 dadurch beeinträchtigt, dass er sie bei dieser Tätigkeit überwacht oder
 Ort, Zeit, Ausmass oder andere Umstände der Prostitution bestimmt,
 wer eine Person in der Prostitution festhält,
-wird mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis bestraft.
-Art. 196165
-Art. 197
-4. Pornographie
+wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe bestraft.
 
-1. Wer pornographische Schriften, Ton- oder Bildaufnahmen, Abbildungen, andere Gegenstände solcher Art oder pornographische Vorführungen einer Person unter 16 Jahren anbietet, zeigt, überlässt,
+132
+
+Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+133 Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+
+78
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+Art. 196134
+Art. 197
+4. Pornografie
+
+1. Wer pornografische Schriften, Ton- oder Bildaufnahmen, Abbildungen, andere Gegenstände solcher Art oder pornografische Vorführungen einer Person unter 16 Jahren anbietet, zeigt, überlässt,
 zugänglich macht oder durch Radio oder Fernsehen verbreitet, wird
-mit Gefängnis oder mit Busse bestraft.
+mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. Wer Gegenstände oder Vorführungen im Sinne von Ziffer 1 öffentlich ausstellt oder zeigt oder sie sonst jemandem unaufgefordert anbietet, wird mit Busse bestraft.
-Wer die Besucher von Ausstellungen oder Vorführungen in geschlossenen Räumen im Voraus auf deren pornographischen Charakter hinweist, bleibt straflos.
+Wer die Besucher von Ausstellungen oder Vorführungen in geschlossenen Räumen im Voraus auf deren pornografischen Charakter hinweist, bleibt straflos.
 3. Wer Gegenstände oder Vorführungen im Sinne von Ziffer 1, die
 sexuelle Handlungen mit Kindern oder mit Tieren, menschlichen Ausscheidungen oder Gewalttätigkeiten zum Inhalt haben, herstellt, einführt, lagert, in Verkehr bringt, anpreist, ausstellt, anbietet, zeigt,
-überlässt oder zugänglich macht, wird mit Gefängnis oder mit Busse
-bestraft.
+überlässt oder zugänglich macht, wird mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft.
 Die Gegenstände werden eingezogen.
-3bis.166 Mit Gefängnis bis zu einem Jahr oder mit Busse wird bestraft,
-wer Gegenstände oder Vorführungen im Sinne von Ziffer 1, die sexuelle Handlungen mit Kindern oder Tieren oder sexuelle Handlungen
-mit Gewalttätigkeiten zum Inhalt haben, erwirbt, sich über elektronische Mittel oder sonst wie beschafft oder besitzt.
+3bis.135 Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird
+bestraft,136 wer Gegenstände oder Vorführungen im Sinne von Ziffer 1, die sexuelle Handlungen mit Kindern oder Tieren oder sexuelle
+Handlungen mit Gewalttätigkeiten zum Inhalt haben, erwirbt, sich
+über elektronische Mittel oder sonst wie beschafft oder besitzt.
 Die Gegenstände werden eingezogen.
-4. Handelt der Täter aus Gewinnsucht, so ist die Strafe Gefängnis und
-Busse.
+4. Handelt der Täter aus Gewinnsucht, so ist die Strafe Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe. Mit Freiheitsstrafe ist eine Geldstrafe zu verbinden.
+5. Gegenstände oder Vorführungen im Sinne der Ziffern 1–3 sind
+nicht pornografisch, wenn sie einen schutzwürdigen kulturellen oder
+wissenschaftlichen Wert haben.
 
-165
+134
 
 Aufgehoben durch Art. 2 Ziff. 1 des BB vom 24. März 2006 über die Genehmigung und
 die Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte
 des Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, mit Wirkung seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807).
-166 Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Strafbare Handlungen gegen die
+135 Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Strafbare Handlungen gegen die
 sexuelle Integrität; Verbot des Besitzes harter Pornografie), in Kraft seit 1. April 2002
 (AS 2002 408 409; BBl 2000 2943).
+136 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+n Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 
-77
+79
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-5. Gegenstände oder Vorführungen im Sinne der Ziffern 1–3 sind
-nicht pornographisch, wenn sie einen schutzwürdigen kulturellen oder
-wissenschaftlichen Wert haben.
 Art. 198
 5. Übertretungen
 gegen die
@@ -4481,7 +5046,7 @@ Belästigungen
 Wer vor jemandem, der dies nicht erwartet, eine sexuelle Handlung
 vornimmt und dadurch Ärgernis erregt,
 wer jemanden tätlich oder in grober Weise durch Worte sexuell belästigt,
-wird, auf Antrag, mit Haft oder Busse bestraft.
+wird, auf Antrag, mit Busse bestraft.
 Art. 199
 
 Unzulässige
@@ -4489,7 +5054,7 @@ Ausübung der
 Prostitution
 
 Wer den kantonalen Vorschriften über Ort, Zeit oder Art der Ausübung
-der Prostitution und über die Verhinderung belästigender Begleiterscheinungen zuwiderhandelt, wird mit Haft oder mit Busse bestraft.
+der Prostitution und über die Verhinderung belästigender Begleiterscheinungen zuwiderhandelt, wird mit Busse bestraft.
 Art. 200
 
 6. Gemeinsame
@@ -4500,100 +5065,105 @@ Personen ausgeführt, so kann der Richter die Strafe erhöhen, darf
 jedoch das höchste Mass der angedrohten Strafe nicht um mehr als die
 Hälfte überschreiten. Dabei ist er an das gesetzliche Höchstmass der
 Strafart gebunden.
-Art. 201–212167
+Art. 201–212137
 
 Sechster Titel:
 Verbrechen und Vergehen gegen die Familie
-Art. 213168
+Art. 213138
 Inzest
 
 1 Wer mit einem Blutsverwandten in gerader Linie oder einem voll-
 
-oder halbbürtigen Geschwister den Beischlaf vollzieht, wird mit
-Gefängnis bestraft.
+oder halbbürtigen Geschwister den Beischlaf vollzieht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 Unmündige bleiben straflos, wenn sie verführt worden sind.
-3 ...169
+3 ... 139
 
-167
+137
 
 Diese aufgehobenen Art. werden (mit Ausnahme von Art. 211) ersetzt durch die
 Artikel 195, 196, 197, 198, 199 (vgl. Kommentar der Botschaft Ziff. 23 –
 BBl 1985 II 1009). Art. 211 wird ersatzlos gestrichen.
-168 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
+138 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449 2456; BBl 1985 II 1009).
-169 Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Verjährung der Strafverfolgung im
+139 Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Verjährung der Strafverfolgung im
 allgemeinen und bei Sexualdelikten an Kindern) (AS 2002 2993; BBl 2000 2943).
 
-78
+80
+
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Bundesgesetz
-
-Art. 214170
-Art. 215171
+Art. 214140
+Art. 215141
 Mehrfache Ehe
+oder eingetragene
+Partnerschaft
 
-Wer eine Ehe schliesst, obwohl er verheiratet ist,
-wer mit einer verheirateten Person eine Ehe schliesst,
-wird mit Gefängnis bestraft.
-Art. 216172
-Art. 217173
+Wer eine Ehe schliesst oder eine Partnerschaft eintragen lässt, obwohl
+er verheiratet ist oder in eingetragener Partnerschaft lebt,
+wer mit einer Person, die verheiratet ist oder in eingetragener Partnerschaft lebt, die Ehe schliesst oder die Partnerschaft eintragen lässt,
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Art. 216142
+Art. 217143
 
-Vernachlässigung von Unterhaltspflichten
+Vernachlässigung von
+Unterhaltspflichten
 
 1 Wer seine familienrechtlichen Unterhalts- oder Unterstützungspflich-
 
 ten nicht erfüllt, obschon er über die Mittel dazu verfügt oder verfügen
-könnte, wird, auf Antrag, mit Gefängnis bestraft.
+könnte, wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
 2 Das Antragsrecht steht auch den von den Kantonen bezeichneten
 
 Behörden und Stellen zu. Es ist unter Wahrung der Interessen der
 Familie auszuüben.
-Art. 218174
-Art. 219175
+Art. 218144
+Art. 219145
 Verletzung der
 Fürsorge- oder
 Erziehungspflicht
 
 1 Wer seine Fürsorge- oder Erziehungspflicht gegenüber einer unmün-
 
-digen Person verletzt oder vernachlässigt und sie dadurch in ihrer körperlichen oder seelischen Entwicklung gefährdet, wird mit Gefängnis
-bestraft.
-2 Handelt der Täter fahrlässig, so kann statt auf Gefängnis auf Busse
+digen Person verletzt oder vernachlässigt und sie dadurch in ihrer körperlichen oder seelischen Entwicklung gefährdet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2 Handelt der Täter fahrlässig, so kann statt auf Freiheitsstrafe oder
 
-erkannt werden.
-Art. 220176
-Entziehen von
-Unmündigen
+Geldstrafe auf Busse erkannt werden.146
 
-170
-171
-172
-173
-174
-175
-176
+140
+141
+142
+143
+144
+145
+146
 
-Wer eine unmündige Person dem Inhaber der elterlichen oder der vormundschaftlichen Gewalt entzieht oder sich weigert, sie ihm zurückzugeben, wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
-
+Aufgehoben durch Ziff. I des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
+Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
 Aufgehoben durch Ziff. I des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449 2456; BBl 1985 II 1009).
 Aufgehoben durch Ziff. I des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
 Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449 2456; BBl 1985 II 1009).
-Aufgehoben durch Ziff. I des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
-Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456; BBl 1985 II 1009).
-Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456; BBl 1985 II 1009).
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 
-79
+81
 
 311.0
 
 Schweizerisches Strafgesetzbuch
+
+Art. 220147
+Entziehen von
+Unmündigen
+
+Wer eine unmündige Person dem Inhaber der elterlichen oder der vormundschaftlichen Gewalt entzieht oder sich weigert, sie ihm zurückzugeben, wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
 
 Siebenter Titel:
 Gemeingefährliche Verbrechen und Vergehen
@@ -4602,66 +5172,69 @@ Brandstiftung
 
 1 Wer vorsätzlich zum Schaden eines andern oder unter Herbeiführung
 
-einer Gemeingefahr eine Feuersbrunst verursacht, wird mit Zuchthaus
-bestraft.
+einer Gemeingefahr eine Feuersbrunst verursacht, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
 2 Bringt
 
 der Täter wissentlich Leib und Leben von Menschen in
-Gefahr, so ist die Strafe Zuchthaus nicht unter drei Jahren.
+Gefahr, so ist die Strafe Freiheitsstrafe nicht unter drei Jahren.
 
-3 Ist
+3 Ist nur ein geringer Schaden entstanden, so kann auf Freiheitsstrafe
 
-nur ein geringer Schaden entstanden, so kann auf Gefängnis
-erkannt werden.
+bis zu drei Jahren oder Geldstrafe erkannt werden.
 Art. 222
-
 Fahrlässige Verursachung einer
 Feuersbrunst
 
 1 Wer fahrlässig zum Schaden eines andern oder unter Herbeiführung
 
-einer Gemeingefahr eine Feuersbrunst verursacht, wird mit Gefängnis
-oder mit Busse bestraft.
+einer Gemeingefahr eine Feuersbrunst verursacht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 Bringt der Täter fahrlässig Leib und Leben von Menschen in Gefahr,
 
-so ist die Strafe Gefängnis.
+so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 Art. 223
 Verursachung
 einer Explosion
 
 1. Wer vorsätzlich eine Explosion von Gas, Benzin, Petroleum oder
 ähnlichen Stoffen verursacht und dadurch wissentlich Leib und Leben
-von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit
-Zuchthaus bestraft.
-Ist nur ein geringer Schaden entstanden, so kann auf Gefängnis
-erkannt werden.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
-Art. 224
+von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
+Ist nur ein geringer Schaden entstanden, so kann auf Freiheitsstrafe bis
+zu drei Jahren oder Geldstrafe erkannt werden.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
 
+147
+
+82
+
+Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2449 2456; BBl 1985 II 1009).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+Art. 224
 1 Wer vorsätzlich und in verbrecherischer Absicht durch Sprengstoffe
 Gefährdung
 durch Sprengstoffe und giftige oder giftige Gase Leib und Leben von Menschen oder fremdes EigenGase in
-tum in Gefahr bringt, wird mit Zuchthaus bestraft.
+tum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem Jahr
 verbrecherischer
+bestraft.
 Absicht
 2 Ist nur Eigentum in unbedeutendem Umfange gefährdet worden, so
 
-kann auf Gefängnis erkannt werden.
+kann auf Freiheitsstrafe bis zu drei Jahren oder Geldstrafe erkannt
+werden.
 Art. 225
 Gefährdung ohne 1 Wer vorsätzlich, jedoch ohne verbrecherische Absicht, oder wer
 verbrecherische
 fahrlässig durch Sprengstoffe oder giftige Gase Leib und Leben von
 Absicht.
 Fahrlässige
-Menschen oder fremdes Eigentum in Gefahr bringt, wird mit GefängGefährdung
+Menschen oder fremdes Eigentum in Gefahr bringt, wird mit FreiheitsGefährdung
 
-nis bis zu fünf Jahren bestraft.
-
-80
-
-311.0
-
-Bundesgesetz
+strafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 2 In leichten Fällen kann auf Busse erkannt werden.
 
@@ -4674,35 +5247,51 @@ Gasen
 1 Wer Sprengstoffe oder giftige Gase herstellt, die, wie er weiss oder
 
 annehmen muss, zu verbrecherischem Gebrauche bestimmt sind, wird
-mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis nicht unter sechs
-Monaten bestraft.
+mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter
+180 Tagessätzen bestraft.
 2 Wer Sprengstoffe, giftige Gase oder Stoffe, die zu deren Herstellung
 
 geeignet sind, sich verschafft, einem andern übergibt, von einem
 andern übernimmt, aufbewahrt, verbirgt oder weiterschafft, wird,
 wenn er weiss oder annehmen muss, dass sie zu verbrecherischem
-Gebrauche bestimmt sind, mit Zuchthaus bis zu fünf Jahren oder mit
-Gefängnis nicht unter einem Monat bestraft.
+Gebrauche bestimmt sind, mit Freiheitsstrafe bis zu fünf Jahren oder
+Geldstrafe nicht unter 30 Tagessätzen148 bestraft.
 3 Wer jemandem, der, wie er weiss oder annehmen muss, einen verbre-
 
 cherischen Gebrauch von Sprengstoffen oder giftigen Gasen plant, zu
-deren Herstellung Anleitung gibt, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis nicht unter einem Monat bestraft.
-Art. 226bis 177
+deren Herstellung Anleitung gibt, wird mit Freiheitsstrafe bis zu fünf
+Jahren oder Geldstrafe nicht unter 30 Tagessätzen bestraft.
+Art. 226bis 149
 Gefährdung
-durch Kernenergie,
-Radioaktivität
-und ionisierende
+durch Kernenergie, Radioaktivität und
+ionisierende
 Strahlen
 
 1 Wer vorsätzlich durch Kernenergie, radioaktive Stoffe oder ionisie-
 
 rende Strahlen eine Gefahr für das Leben oder die Gesundheit von
-Menschen oder für fremdes Eigentum von erheblichem Wert verursacht, wird mit Zuchthaus oder Gefängnis sowie mit Busse bis zu
-500 000 Franken bestraft.
-2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu fünf
+Menschen oder fremdes Eigentum von erheblichem Wert verursacht,
+wird mit Freiheitsstrafe oder mit Geldstrafe bestraft. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
 
-Jahren und Busse bis zu 100 000 Franken.
-Art. 226ter 178
+148
+
+Ausdruck gemäss Ziff. II 1 Abs. 14 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+149 Eingefügt durch Anhang Ziff. II 2 des Kernenergiegesetzes vom 21. März 2003, in Kraft
+seit 1. Febr. 2005 (SR 732.1).
+
+83
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+2 Handelt der Täter fahrlässig, so wird er mit Freiheitsstrafe bis zu fünf
+
+Jahren oder Geldstrafe bestraft. Mit der Freiheitsstrafe ist eine Geldstrafe zu
+verbinden.
+Art. 226ter 150
 Strafbare
 Vorbereitungshandlungen
 
@@ -4710,35 +5299,20 @@ Vorbereitungshandlungen
 
 tungen zu Handlungen trifft, um durch Kernenergie, radioaktive Stoffe
 oder ionisierende Strahlen eine Gefahr für das Leben oder die Gesundheit von Menschen oder für fremdes Eigentum von erheblichem Wert
-zu verursachen, wird mit Zuchthaus bis zu fünf Jahren oder mit
-Gefängnis sowie mit Busse bis zu 100 000 Franken bestraft.
+zu verursachen, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
 2 Wer radioaktive Stoffe, Anlagen, Apparate oder Gegenstände, die
 
 radioaktive Stoffe enthalten oder ionisierende Strahlen aussenden
 können, herstellt, sich verschafft, einem anderen übergibt, von einem
 anderen übernimmt, aufbewahrt, verbirgt oder weiterschafft, wird,
 wenn er weiss oder annehmen muss, dass sie zu strafbarem Gebrauch
-177
+bestimmt sind, mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe
+bestraft. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
+3 Wer jemanden zur Herstellung von solchen Stoffen, Anlagen, Apparaten
 
-Eingefügt durch Anhang Ziff. II 2 des Kernenergiegesetzes vom 21. März 2003, in Kraft
-seit 1. Febr. 2005 (SR 732.1).
-178 Eingefügt durch Anhang Ziff. II 2 des Kernenergiegesetzes vom 21. März 2003, in Kraft
-seit 1. Febr. 2005 (SR 732.1).
-
-81
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-bestimmt sind, mit Zuchthaus bis zu zehn Jahren oder Gefängnis sowie
-mit Busse bis zu 100 000 Franken bestraft.
-3 Wer jemanden zur Herstellung von solchen Stoffen, Anlagen, Appa-
-
-raten oder Gegenständen anleitet, wird, wenn er weiss oder annehmen
-muss, dass sie zu strafbarem Gebrauch bestimmt sind, mit Zuchthaus
-bis zu fünf Jahren oder mit Gefängnis sowie mit Busse bis zu 100 000
-Franken bestraft.
+oder Gegenständen anleitet, wird, wenn er weiss oder annehmen muss,
+dass sie zu strafbarem Gebrauch bestimmt sind, mit Freiheitsstrafe bis zu
+fünf Jahren oder Geldstrafe bestraft. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
 Art. 227
 Verursachen
 einer Überschwemmung
@@ -4747,10 +5321,12 @@ oder eines Einsturzes
 1. Wer vorsätzlich eine Überschwemmung oder den Einsturz eines
 Bauwerks oder den Absturz von Erd- und Felsmassen verursacht und
 dadurch wissentlich Leib und Leben von Menschen oder fremdes
-Eigentum in Gefahr bringt, wird mit Zuchthaus bestraft.
-Ist nur ein geringer Schaden entstanden, so kann auf Gefängnis
-erkannt werden.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+Eigentum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem
+Jahr bestraft.
+Ist nur ein geringer Schaden entstanden, so kann auf Freiheitsstrafe bis
+zu drei Jahren oder Geldstrafe erkannt werden.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
 Art. 228
 
 Beschädigung
@@ -4759,18 +5335,30 @@ Anlagen,
 Wasserbauten
 und Schutzvorrichtungen
 
+150
+
+84
+
 1. Wer vorsätzlich
 elektrische Anlagen,
 Wasserbauten, namentlich Dämme, Wehre, Deiche, Schleusen
 Schutzvorrichtungen gegen Naturereignisse, so gegen Bergsturz oder
 Lawinen,
-beschädigt oder zerstört und dadurch wissentlich Leib und Leben von
-Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Zuchthaus bestraft.
-Ist nur ein geringer Schaden entstanden, so kann auf Gefängnis
-erkannt werden.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
-Art. 229
 
+Eingefügt durch Anhang Ziff. II 2 des Kernenergiegesetzes vom 21. März 2003, in Kraft
+seit 1. Febr. 2005 (SR 732.1).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+beschädigt oder zerstört und dadurch wissentlich Leib und Leben von
+Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
+Ist nur ein geringer Schaden entstanden, so kann auf Freiheitsstrafe bis
+zu drei Jahren oder Geldstrafe erkannt werden.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
+Art. 229
 1 Wer vorsätzlich bei der Leitung oder Ausführung eines Bauwerkes
 Gefährdung
 durch Verletzung
@@ -4779,17 +5367,11 @@ der Regeln der
 Baukunde
 acht lässt und dadurch wissentlich Leib und Leben von Mitmenschen
 
-gefährdet, wird mit Gefängnis und mit Busse bestraft.
+gefährdet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft. Mit Freiheitsstrafe ist eine Geldstrafe zu verbinden.
 2 Lässt der Täter die anerkannten Regeln der Baukunde fahrlässig aus-
 
-ser Acht, so ist die Strafe Gefängnis oder Busse.
-
-82
-
-311.0
-
-Bundesgesetz
-
+ser Acht, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 Art. 230
 Beseitigung oder
 Nichtanbringung
@@ -4799,14 +5381,23 @@ von Sicherheitsvorrichtungen
 Maschinen eine zur Verhütung von Unfällen dienende Vorrichtung
 beschädigt, zerstört, beseitigt oder sonst unbrauchbar macht, oder
 ausser Tätigkeit setzt,
-wer vorsätzlich eine solche Vorrichtung vorschriftswidrig nicht anbringt,
+wer vorsätzlich eine solche Vorrichtung vorschriftswidrig nicht
+anbringt,
 und dadurch wissentlich Leib und Leben von Mitmenschen gefährdet,
-wird mit Gefängnis und mit Busse bestraft.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Mit
+Freiheitsstrafe ist eine Geldstrafe zu verbinden.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
+
+85
+
+311.0
+
+Schweizerisches Strafgesetzbuch
 
 Achter Titel:
 Verbrechen und Vergehen gegen die öffentliche Gesundheit
-Art. 230bis 179
+Art. 230bis 151
 Gefährdung
 durch gentechnisch
 veränderte oder
@@ -4815,51 +5406,58 @@ Organismen
 
 1 Wer vorsätzlich gentechnisch veränderte oder pathogene Organismen
 
-freisetzt oder den Betrieb einer Anlage zu ihrer Erforschung, Aufbewahrung oder Produktion oder ihren Transport stört, wird mit Zuchthaus bis zu zehn Jahren bestraft, wenn er weiss oder wissen muss, dass
-er durch diese Handlungen:
+freisetzt oder den Betrieb einer Anlage zu ihrer Erforschung, Aufbewahrung oder Produktion oder ihren Transport stört, wird mit Freiheitsstrafe von einem bis zu zehn Jahren bestraft, wenn er weiss oder
+wissen muss, dass er durch diese Handlungen:
 a. Leib und Leben von Menschen gefährdet; oder
 b. die natürliche Zusammensetzung der Lebensgemeinschaften
 von Tieren und Pflanzen oder deren Lebensräume schwer
 gefährdet.
-2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis.
+2 Handelt der Täter fahrlässig, so wird er mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft.
 
 Art. 231
 Verbreiten
 menschlicher
 Krankheiten
 
-1. Wer vorsätzlich eine gefährliche übertragbare menschliche Krankheit verbreitet, wird mit Gefängnis von einem Monat bis zu fünf Jahren bestraft.
+1. Wer vorsätzlich eine gefährliche übertragbare menschliche Krankheit verbreitet, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe nicht unter 30 Tagessätzen bestraft.152
 Hat der Täter aus gemeiner Gesinnung gehandelt, so ist die Strafe
-Zuchthaus bis zu fünf Jahren.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+Freiheitsstrafe von einem Jahr bis zu fünf Jahren.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
 Art. 232
 
 Verbreiten von
 Tierseuchen
 
-179
-
 1. Wer vorsätzlich eine Seuche unter Haustieren verbreitet, wird mit
-Gefängnis bestraft.
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Freiheitsstrafe von einem Jahr bis zu fünf Jahren.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
+
+151
 
 Eingefügt durch Anhang Ziff. 1 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (SR 814.91).
+152 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 
-83
+86
+
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Schweizerisches Strafgesetzbuch
-
-Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Zuchthaus bis zu fünf Jahren.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
 Art. 233
 Verbreiten von
 Schädlingen
 
-1. Wer vorsätzlich einen für die Landwirtschaft oder für die Forstwirtschaft gefährlichen Schädling verbreitet, wird mit Gefängnis bestraft.
-Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Zuchthaus bis zu fünf Jahren.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+1. Wer vorsätzlich einen für die Landwirtschaft oder für die Forstwirtschaft gefährlichen Schädling verbreitet, wird mit Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe bestraft.
+Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Freiheitsstrafe von einem Jahr bis zu fünf Jahren.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
 Art. 234
 
 Verunreinigung
@@ -4867,10 +5465,11 @@ von Trinkwasser
 
 1 Wer vorsätzlich das Trinkwasser für Menschen oder Haustiere mit
 
-gesundheitsschädlichen Stoffen verunreinigt, wird mit Zuchthaus bis
-zu fünf Jahren oder mit Gefängnis nicht unter einem Monat bestraft.
-2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+gesundheitsschädlichen Stoffen verunreinigt, wird mit Freiheitsstrafe
+bis zu fünf Jahren oder Geldstrafe nicht unter 30 Tagessätzen bestraft.
+2 Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
 
+drei Jahren oder Geldstrafe.
 Art. 235
 Herstellen von
 gesundheitsschädlichem
@@ -4878,9 +5477,10 @@ Futter
 
 1. Wer vorsätzlich Futter oder Futtermittel für Haustiere so behandelt
 oder herstellt, dass sie die Gesundheit der Tiere gefährden, wird mit
-Gefängnis oder mit Busse bestraft.
-Betreibt der Täter das Behandeln oder Herstellen gesundheitsschädlichen Futters gewerbsmässig, so ist die Strafe Gefängnis nicht unter
-einem Monat und Busse. In diesen Fällen wird das Strafurteil veröffentlicht.
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Betreibt der Täter das Behandeln oder Herstellen gesundheitsschädlichen Futters gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe nicht unter 30 Tagessätzen. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.153 In diesen Fällen wird
+das Strafurteil veröffentlicht.
 2. Handelt der Täter fahrlässig, so ist die Strafe Busse.
 3. Die Ware wird eingezogen. Sie kann unschädlich gemacht oder vernichtet werden.
 Art. 236
@@ -4888,19 +5488,23 @@ Art. 236
 Inverkehrbringen 1 Wer vorsätzlich gesundheitsschädliches Futter oder gesundheitsvon gesundheitsschädliche Futtermittel einführt, lagert, feilhält oder in Verkehr bringt,
 schädlichem
 Futter
-wird mit Gefängnis oder mit Busse bestraft. Das Strafurteil wird ver-
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Das
 
-öffentlicht.
+Strafurteil wird veröffentlicht.
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 3 Die Ware wird eingezogen. Sie kann unschädlich gemacht oder ver-
 
 nichtet werden.
+153
 
-84
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+
+87
 
 311.0
 
-Bundesgesetz
+Schweizerisches Strafgesetzbuch
 
 Neunter Titel:
 Verbrechen und Vergehen gegen den öffentlichen Verkehr
@@ -4912,10 +5516,12 @@ Verkehrs
 1. Wer vorsätzlich den öffentlichen Verkehr, namentlich den Verkehr
 auf der Strasse, auf dem Wasser oder in der Luft hindert, stört oder
 gefährdet und dadurch wissentlich Leib und Leben von Menschen in
-Gefahr bringt, wird mit Gefängnis bestraft.
+Gefahr bringt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Bringt der Täter dadurch wissentlich Leib und Leben vieler Menschen
-in Gefahr, so kann auf Zuchthaus bis zu zehn Jahren erkannt werden.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+in Gefahr, so kann auf Freiheitsstrafe von einem Jahr bis zu zehn
+Jahren erkannt werden.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
 Art. 238
 
 Störung des
@@ -4925,12 +5531,12 @@ Eisenbahnverkehrs
 
 und dadurch wissentlich Leib und Leben von Menschen oder fremdes
 Eigentum in Gefahr bringt, namentlich die Gefahr einer Entgleisung
-oder eines Zusammenstosses herbeiführt, wird mit Zuchthaus oder mit
-Gefängnis bestraft.
+oder eines Zusammenstosses herbeiführt, wird mit Freiheitsstrafe oder
+Geldstrafe154 bestraft.
 2 Handelt der Täter fahrlässig und werden dadurch Leib und Leben
 
 von Menschen oder fremdes Eigentum erheblich gefährdet, so ist die
-Strafe Gefängnis oder Busse.
+Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 Art. 239
 Störung von
 Betrieben, die
@@ -4941,8 +5547,21 @@ namentlich den Eisenbahn-, Post-, Telegrafen- oder Telefonbetrieb
 hindert, stört oder gefährdet,
 wer vorsätzlich den Betrieb einer zur allgemeinen Versorgung mit
 Wasser, Licht, Kraft oder Wärme dienenden Anstalt oder Anlage hindert, stört oder gefährdet,
-wird mit Gefängnis bestraft.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
+
+154
+
+88
+
+Ausdruck gemäss Ziff. II 1 Abs. 15 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
 
 Zehnter Titel:
 Fälschung von Geld, amtlichen Wertzeichen, amtlichen
@@ -4952,15 +5571,11 @@ Geldfälschung
 
 1 Wer Metallgeld, Papiergeld oder Banknoten fälscht, um sie als echt
 
-in Umlauf zu bringen, wird mit Zuchthaus bestraft.
-2 In besonders leichten Fällen ist die Strafe Gefängnis.
+in Umlauf zu bringen, wird mit Freiheitsstrafe nicht unter einem Jahr
+bestraft.
+2 In besonders leichten Fällen ist die Strafe Freiheitsstrafe bis zu drei
 
-85
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
+Jahren oder Geldstrafe.
 3 Der Täter ist auch strafbar, wenn er die Tat im Ausland begangen
 
 hat, in der Schweiz betreten und nicht ausgeliefert wird, und wenn die
@@ -4970,10 +5585,11 @@ Geldverfälschung
 
 1 Wer Metallgeld, Papiergeld oder Banknoten verfälscht, um sie zu
 
-einem höhern Wert in Umlauf zu bringen, wird mit Zuchthaus bis zu
-fünf Jahren oder mit Gefängnis nicht unter sechs Monaten bestraft.
-2 In besonders leichten Fällen ist die Strafe Gefängnis.
+einem höhern Wert in Umlauf zu bringen, wird mit Freiheitsstrafe bis
+zu fünf Jahren oder Geldstrafe nicht unter 180 Tagessätzen bestraft.155
+2 In besonders leichten Fällen ist die Strafe Freiheitsstrafe bis zu drei
 
+Jahren oder Geldstrafe.
 Art. 242
 In Umlaufsetzen
 falschen Geldes
@@ -4981,12 +5597,12 @@ falschen Geldes
 1 Wer falsches oder verfälschtes Metallgeld oder Papiergeld, falsche
 
 oder verfälschte Banknoten als echt oder unverfälscht in Umlauf setzt,
-wird mit Zuchthaus bis zu drei Jahren oder mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe156 bestraft.
 2 Hat der Täter oder sein Auftraggeber oder sein Vertreter das Geld
 
 oder die Banknoten als echt oder unverfälscht eingenommen, so ist die
-Strafe Gefängnis oder Busse.
-Art. 243180
+Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
+Art. 243157
 Nachmachen
 von Banknoten,
 Münzen oder
@@ -4998,7 +5614,25 @@ Fälschungsabsicht
 ahmt, dass die Gefahr einer Verwechslung durch Personen oder Geräte
 mit echten Noten geschaffen wird, insbesondere wenn die Gesamtheit,
 eine Seite oder der grösste Teil einer Seite einer Banknote auf einem
-Material und in einer Grösse, die mit Material und Grösse des Originals übereinstimmen oder ihnen nahe kommen, wiedergegeben oder
+Material und in einer Grösse, die mit Material und Grösse des Origi-
+
+155
+
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+156 Ausdruck gemäss Ziff. II 1 Abs. 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+157 Fassung gemäss Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die
+Zahlungsmittel, in Kraft seit 1. Mai 2000 (SR 941.10).
+
+89
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+nals übereinstimmen oder ihnen nahe kommen, wiedergegeben oder
 nachgeahmt wird,
 wer ohne Fälschungsabsicht Gegenstände herstellt, die den in Kurs
 stehenden Münzen in Gepräge, Gewicht oder Grösse ähnlich sind oder
@@ -5007,23 +5641,8 @@ Geräte mit in Kurs stehenden Münzen geschaffen wird,
 wer ohne Fälschungsabsicht amtliche Wertzeichen so wiedergibt oder
 nachahmt, dass die Gefahr einer Verwechslung mit echten Wertzeichen geschaffen wird,
 wer solche Gegenstände einführt, anbietet oder in Umlauf setzt,
-wird mit Gefängnis oder mit Busse bestraft.
-2 Handelt
-
-der Täter fahrlässig, wird er mit Haft oder mit Busse
-
-bestraft.
-
-180
-
-86
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die
-Zahlungsmittel, in Kraft seit 1. Mai 2000 (SR 941.10).
-
-311.0
-
-Bundesgesetz
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.158
+2 Handelt der Täter fahrlässig, wird er mit Busse bestraft.159
 
 Art. 244
 Einführen,
@@ -5034,11 +5653,11 @@ Geldes
 1 Wer falsches oder verfälschtes Metallgeld oder Papiergeld, falsche
 
 oder verfälschte Banknoten einführt, erwirbt oder lagert, um sie als
-echt oder unverfälscht in Umlauf zu bringen, wird mit Gefängnis
-bestraft.181
+echt oder unverfälscht in Umlauf zu bringen, wird mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.160
 2 Wer sie in grosser Menge einführt, erwirbt oder lagert, wird mit
 
-Zuchthaus bis zu fünf Jahren bestraft.
+Freiheitsstrafe von einem Jahr bis zu fünf Jahren bestraft.
 Art. 245
 Fälschung
 amtlicher
@@ -5048,15 +5667,30 @@ Wertzeichen
 Gebührenmarken, fälscht oder verfälscht, um sie als echt oder unverfälscht zu verwenden,
 wer entwerteten amtlichen Wertzeichen den Schein gültiger gibt, um
 sie als solche zu verwenden,
-wird mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Der Täter ist auch strafbar, wenn er die Tat im Ausland begangen hat,
 in der Schweiz betreten und nicht ausgeliefert wird, und wenn die Tat
 auch am Begehungsorte strafbar ist.
 2. Wer falsche, verfälschte oder entwertete amtliche Wertzeichen als
-echt, unverfälscht oder gültig verwendet, wird mit Gefängnis oder mit
-Busse bestraft.
-Art. 246
+echt, unverfälscht oder gültig verwendet, wird mit Freiheitsstrafe bis
+zu drei Jahren oder Geldstrafe bestraft.
 
+158
+
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+159 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+160 Fassung gemäss Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die
+Zahlungsmittel, in Kraft seit 1. Mai 2000 (SR 941.10).
+
+90
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+Art. 246
 Fälschung
 amtlicher
 Zeichen
@@ -5066,30 +5700,19 @@ um das Ergebnis einer Prüfung oder um eine Genehmigung festzustellen, zum Beisp
 Fleischschauer, Marken der Zollverwaltung, fälscht oder verfälscht,
 um sie als echt oder unverfälscht zu verwenden,
 wer falsche oder verfälschte Zeichen dieser Art als echt oder unverfälscht verwendet,
-wird mit Gefängnis oder mit Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 247
 
 Fälschungsgeräte; unrechtmässiger
 Gebrauch von
 Geräten
 
-181
-
 Wer Geräte zum Fälschen oder Verfälschen von Metallgeld, Papiergeld, Banknoten oder amtlichen Wertzeichen anfertigt oder sich verschafft, um sie unrechtmässig zu gebrauchen,
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die
-Zahlungsmittel, in Kraft seit 1. Mai 2000 (SR 941.10).
-
-87
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 wer Geräte, womit Metallgeld, Papiergeld, Banknoten oder amtliche
 Wertzeichen hergestellt werden, unrechtmässig gebraucht,
-wird mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 248
+
 Fälschung von
 Mass und
 Gewicht
@@ -5099,8 +5722,8 @@ an Massen, Gewichten, Waagen oder andern Messinstrumenten ein
 falsches Eichzeichen anbringt oder ein vorhandenes Eichzeichen verfälscht,
 an geeichten Massen, Gewichten, Waagen oder andern Messinstrumenten Veränderungen vornimmt,
 falsche oder verfälschte Masse, Gewichte, Waagen oder andere Messinstrumente gebraucht,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-Art. 249182
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+Art. 249161
 
 Einziehung
 
@@ -5111,44 +5734,42 @@ Gewichte, Waagen oder andere Messinstrumente sowie die Fälschungsgeräte, werde
 2 Banknoten,
 
 Münzen oder amtliche Wertzeichen, die ohne Fälschungsabsicht wiedergegeben, nachgeahmt oder hergestellt wurden,
+
+161
+
+Fassung gemäss Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die
+Zahlungsmittel, in Kraft seit 1. Mai 2000 (SR 941.10).
+
+91
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 aber eine Verwechslungsgefahr schaffen, werden ebenfalls eingezogen
 und unbrauchbar gemacht oder vernichtet.
 Art. 250
-
 Geld und Wertzeichen des
 Auslandes
 
 Die Bestimmungen dieses Titels finden auch Anwendung auf Metallgeld, Papiergeld, Banknoten und Wertzeichen des Auslandes.
 
 Elfter Titel: Urkundenfälschung
-Art. 251183
+Art. 251162
 Urkundenfälschung
-
-182
 
 1. Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen
 Vorteil zu verschaffen,
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die
-Zahlungsmittel, in Kraft seit 1. Mai 2000 (SR 941.10).
-183 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2290 2307; BBl 1991 II 969).
-
-88
-
-311.0
-
-Bundesgesetz
-
 eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das
 echte Handzeichen eines andern zur Herstellung einer unechten
 Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig
 beurkundet oder beurkunden lässt,
 eine Urkunde dieser Art zur Täuschung gebraucht,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-2. In besonders leichten Fällen kann auf Gefängnis oder Busse erkannt
-werden.
-Art. 252184
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+2. In besonders leichten Fällen kann auf Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe erkannt werden.
+Art. 252163
+
 Fälschung von
 Ausweisen
 
@@ -5158,22 +5779,35 @@ Ausweisschriften, Zeugnisse, Bescheinigungen fälscht oder verfälscht,
 eine Schrift dieser Art zur Täuschung gebraucht,
 echte, nicht für ihn bestimmte Schriften dieser Art zur Täuschung
 missbraucht,
-wird mit Gefängnis oder mit Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 253
 
 Erschleichung
 einer falschen
 Beurkundung
 
+162
+
 Wer durch Täuschung bewirkt, dass ein Beamter oder eine Person
 öffentlichen Glaubens eine rechtlich erhebliche Tatsache unrichtig
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 2290 2307; BBl 1991 II 969).
+163 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 2290 2307; BBl 1991 II 969).
+
+92
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
 beurkundet, namentlich eine falsche Unterschrift oder eine unrichtige
 Abschrift beglaubigt,
 wer eine so erschlichene Urkunde gebraucht, um einen andern über die
 darin beurkundete Tatsache zu täuschen,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 Art. 254
-
 Unterdrückung
 von Urkunden
 
@@ -5182,22 +5816,10 @@ von Urkunden
 vernichtet, beiseiteschafft oder entwendet, in der Absicht, jemanden
 am Vermögen oder an andern Rechten zu schädigen oder sich oder
 einem andern einen unrechtmässigen Vorteil zu verschaffen, wird mit
-Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 2 Die Unterdrückung von Urkunden zum Nachteil eines Angehörigen
 
 oder Familiengenossen wird nur auf Antrag verfolgt.
-
-184
-
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2290 2307; BBl 1991 II 969).
-
-89
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 Art. 255
 Urkunden des
 Auslandes
@@ -5209,66 +5831,60 @@ Grenzverrückung
 
 Wer in der Absicht, jemanden am Vermögen oder an andern Rechten
 zu schädigen oder sich oder einem andern einen unrechtmässigen
-Vorteil zu verschaffen, einen Grenzstein oder ein anderes Grenzzeichen beseitigt, verrückt, unkenntlich macht, falsch setzt oder verfälscht, wird mit Zuchthaus bis zu drei Jahren oder mit Gefängnis
+Vorteil zu verschaffen, einen Grenzstein oder ein anderes Grenzzeichen beseitigt, verrückt, unkenntlich macht, falsch setzt oder verfälscht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
 bestraft.
 Art. 257
 
 Beseitigung von
 Vermessungsund Wasserstandszeichen
 
-Wer ein öffentliches Vermessungs- oder Wasserstandszeichen beseitigt, verrückt, unkenntlich macht oder falsch setzt, wird mit Gefängnis
-oder mit Busse bestraft.
+Wer ein öffentliches Vermessungs- oder Wasserstandszeichen beseitigt, verrückt, unkenntlich macht oder falsch setzt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+
+93
+
+311.0
+
+Schweizerisches Strafgesetzbuch
 
 Zwölfter Titel:
 Verbrechen und Vergehen gegen den öffentlichen Frieden
-Art. 258185
+Art. 258164
 Schreckung der
 Bevölkerung
 
 Wer die Bevölkerung durch Androhen oder Vorspiegeln einer Gefahr
-für Leib, Leben oder Eigentum in Schrecken versetzt, wird mit Zuchthaus bis zu drei Jahren oder mit Gefängnis bestraft.
-Art. 259186
+für Leib, Leben oder Eigentum in Schrecken versetzt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Art. 259165
 
 Öffentliche Aufforderung
 zu Verbrechen
 oder zur Gewalttätigkeit
 
-1 Wer öffentlich zu einem Verbrechen auffordert, wird mit Zuchthaus
+1 Wer
 
-bis zu drei Jahren oder mit Gefängnis bestraft.
+öffentlich zu einem Verbrechen auffordert, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+
 2 Wer öffentlich zu einem Vergehen mit Gewalttätigkeit gegen Men-
 
-schen oder Sachen auffordert, wird mit Gefängnis oder mit Busse
-bestraft.
+schen oder Sachen auffordert, wird mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft.
 Art. 260
 Landfriedensbruch
-
-185
 
 1 Wer an einer öffentlichen Zusammenrottung teilnimmt, bei der mit
 
 vereinten Kräften gegen Menschen oder Sachen Gewalttätigkeiten
-begangen werden, wird mit Gefängnis oder mit Busse bestraft.
-
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2290 2307; BBl 1991 II 969).
-186 Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
-(AS 1982 1530 1534; BBl 1980 I 1241).
-
-90
-
-311.0
-
-Bundesgesetz
-
+begangen werden, wird mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
 2 Die Teilnehmer, die sich auf behördliche Aufforderung hin entfer-
 
 nen, bleiben straffrei, wenn sie weder selbst Gewalt angewendet noch
 zur Gewaltanwendung aufgefordert haben.
-Art. 260bis 187
-Strafbare Vorbereitungshandlungen
+Art. 260bis 166
+Strafbare
+Vorbereitungshandlungen
 
-1 Mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis wird bestraft,
+1 Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft,
 
 wer planmässig konkrete technische oder organisatorische Vorkehrungen trifft, deren Art und Umfang zeigen, dass er sich anschickt, eine
 der folgenden strafbaren Handlungen auszuführen:
@@ -5278,8 +5894,24 @@ Art. 122 Schwere Körperverletzung
 Art. 140 Raub
 Art. 183 Freiheitsberaubung und Entführung
 Art. 185 Geiselnahme
+
+164
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 2290 2307; BBl 1991 II 969).
+165 Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
+(AS 1982 1530 1534; BBl 1980 I 1241).
+166 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
+(AS 1982 1530 1534; BBl 1980 I 1241).
+
+94
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
 Art. 221 Brandstiftung
-Art. 264 Völkermord.188
+Art. 264 Völkermord.167
 2 Führt
 
 der Täter aus eigenem Antrieb die Vorbereitungshandlung
@@ -5288,8 +5920,8 @@ nicht zu Ende, so bleibt er straflos.
 3 Strafbar ist auch, wer die Vorbereitungshandlung im Ausland begeht,
 
 wenn die beabsichtigten strafbaren Handlungen in der Schweiz verübt
-werden sollen. Artikel 3 Ziffer 1 Absatz 2 ist anwendbar.
-Art. 260ter 189
+werden sollen. Artikel 3 Absatz 2 ist anwendbar.168
+Art. 260ter 169
 Kriminelle
 Organisation
 
@@ -5298,48 +5930,60 @@ personelle Zusammensetzung geheim hält und die den Zweck verfolgt,
 Gewaltverbrechen zu begehen oder sich mit verbrecherischen Mitteln
 zu bereichern,
 wer eine solche Organisation in ihrer verbrecherischen Tätigkeit unterstützt,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-2. Der Richter kann die Strafe nach freiem Ermessen mildern
-(Art. 66), wenn der Täter sich bemüht, die weitere verbrecherische
-Tätigkeit der Organisation zu verhindern.
-
-187
-
-Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
-(AS 1982 1530 1534; BBl 1980 I 1241).
-188 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000
-(AS 2000 2725 2729; BBl 1999 5327).
-189 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994
-(AS 1994 1614 1618; BBl 1993 III 277).
-
-91
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+2. Der Richter kann die Strafe mildern (Art. 48a),170 wenn der Täter
+sich bemüht, die weitere verbrecherische Tätigkeit der Organisation zu
+verhindern.
 3. Strafbar ist auch, wer die Tat im Ausland begeht, wenn die Organisation ihre verbrecherische Tätigkeit ganz oder teilweise in der
-Schweiz ausübt oder auszuüben beabsichtigt. Artikel 3 Ziffer 1
-Absatz 2 ist anwendbar.
-Art. 260quater 190
+Schweiz ausübt oder auszuüben beabsichtigt. Artikel 3 Absatz 2 ist
+anwendbar.171
+Art. 260quater 172
+
 Gefährdung
 der öffentlichen
 Sicherheit mit
 Waffen
 
+167
+168
+169
+170
+171
+172
+
 Wer jemandem Schusswaffen, gesetzlich verbotene Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile verkauft, vermietet, schenkt, überlässt oder vermittelt,
 obwohl er weiss oder annehmen muss, dass sie zur Begehung eines
-Vergehens oder Verbrechens dienen sollen, wird mit Gefängnis bis zu
-fünf Jahren oder mit Busse bestraft, sofern kein schwererer Straftatbestand erfüllt ist,
-Art. 260quinquies 191
+Vergehens oder Verbrechens dienen sollen, wird mit Freiheitsstrafe bis
 
+Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000
+(AS 2000 2725 2729; BBl 1999 5327).
+Fassung des Satzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994
+(AS 1994 1614 1618; BBl 1993 III 277).
+Fassung des ersten Halbsatzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Fassung des Satzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+Eingefügt durch Art. 41 des Waffengesetzes vom 20. Juni 1997, in Kraft seit 1. Jan. 1999
+(SR 514.54).
+
+95
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+zu fünf Jahren oder Geldstrafe bestraft, sofern kein schwererer Straftatbestand erfüllt ist.173
+Art. 260quinquies 174
 Finanzierung
 des Terrorismus
 
-1 Wer in der Absicht, ein Gewaltverbrechen zu finanzieren, mit dem
+1 Wer in der Absicht, ein Gewaltverbrechen zu finanzieren, mit dem die
 
-die Bevölkerung eingeschüchtert oder ein Staat oder eine internationale Organisation zu einem Tun oder Unterlassen genötigt werden soll,
-Vermögenswerte sammelt oder zur Verfügung stellt, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+Bevölkerung eingeschüchtert oder ein Staat oder eine internationale
+Organisation zu einem Tun oder Unterlassen genötigt werden soll,
+Vermögenswerte sammelt oder zur Verfügung stellt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 2 Nimmt der Täter die Möglichkeit der Terrorismusfinanzierung ledig-
 
 lich in Kauf, so macht er sich nach dieser Bestimmung nicht strafbar.
@@ -5362,30 +6006,33 @@ Glaubenssachen, insbesondere den Glauben an Gott, beschimpft oder
 verspottet oder Gegenstände religiöser Verehrung verunehrt,
 wer eine verfassungsmässig gewährleistete Kultushandlung böswillig
 verhindert, stört oder öffentlich verspottet,
-
-190
-
-Eingefügt durch Art. 41 des Waffengesetzes vom 20. Juni 1997, in Kraft seit 1. Jan. 1999
-(SR 514.54).
-191 Eingefügt durch Ziff. I 1 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
-in Kraft seit 1. Okt. 2003 (AS 2003 3043 3047; BBl 2002 5390).
-
-92
-
-311.0
-
-Bundesgesetz
-
 wer einen Ort oder einen Gegenstand, die für einen verfassungsmässig
 gewährleisteten Kultus oder für eine solche Kultushandlung bestimmt
 sind, böswillig verunehrt,
-wird mit Gefängnis bis zu sechs Monaten oder mit Busse bestraft.
-Art. 261bis 192
+wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
+Art. 261bis 175
+
 Rassendiskriminierung
+
+173
 
 Wer öffentlich gegen eine Person oder eine Gruppe von Personen
 wegen ihrer Rasse, Ethnie oder Religion zu Hass oder Diskriminierung
 aufruft,
+
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+174 Eingefügt durch Ziff. I 1 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
+in Kraft seit 1. Okt. 2003 (AS 2003 3043 3047; BBl 2002 5390).
+175 Eingefügt durch Art. 1 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 2887 2888; BBl 1992 III 269).
+
+96
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
 wer öffentlich Ideologien verbreitet, die auf die systematische Herabsetzung oder Verleumdung der Angehörigen einer Rasse, Ethnie oder
 Religion gerichtet sind,
 wer mit dem gleichen Ziel Propagandaaktionen organisiert, fördert
@@ -5397,32 +6044,20 @@ verstossenden Weise herabsetzt oder diskriminiert oder aus einem dieser Gründe 
 wer eine von ihm angebotene Leistung, die für die Allgemeinheit
 bestimmt ist, einer Person oder einer Gruppe von Personen wegen
 ihrer Rasse, Ethnie oder Religion verweigert,
-wird mit Gefängnis oder mit Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 262
-
 Störung des
 Totenfriedens
 
 1. Wer die Ruhestätte eines Toten in roher Weise verunehrt,
 wer einen Leichenzug oder eine Leichenfeier böswillig stört oder verunehrt,
 wer einen Leichnam verunehrt oder öffentlich beschimpft,
-wird mit Gefängnis oder mit Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. Wer einen Leichnam oder Teile eines Leichnams oder die Asche
 eines Toten wider den Willen des Berechtigten wegnimmt, wird mit
-Gefängnis oder mit Busse bestraft.
-
-192
-
-Eingefügt durch Art. 1 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 2887 2888; BBl 1992 III 269).
-
-93
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 263
+
 Verübung einer
 Tat in selbstverschuldeter
 Unzurechnungsfähigkeit
@@ -5430,19 +6065,34 @@ Unzurechnungsfähigkeit
 1 Wer infolge selbstverschuldeter Trunkenheit oder Betäubung unzu-
 
 rechnungsfähig ist und in diesem Zustand eine als Verbrechen oder
-Vergehen bedrohte Tat verübt, wird mit Gefängnis bis zu sechs Monaten oder mit Busse bestraft.
-2 Hat der Täter in diesem selbstverschuldeten Zustand eine mit Zucht-
+Vergehen bedrohte Tat verübt, wird mit Geldstrafe bis zu
+180 Tagessätzen bestraft.
+2 Hat der Täter in diesem selbstverschuldeten Zustand ein mit Frei-
 
-haus als einziger Strafe bedrohte Tat verübt, so ist die Strafe Gefängnis.
+heitsstrafe als einzige Strafe bedrohtes Verbrechen begangen, so ist die
+Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.176
+
+176
+
+Fassung gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+
+97
+
+311.0
+
+Schweizerisches Strafgesetzbuch
 
 Zwölfter Titelbis:
-Straftaten gegen die Interessen der Völkergemeinschaft193
-Art. 264194
+Straftaten gegen die Interessen der Völkergemeinschaft177
+Art. 264178
 Völkermord
 
-1 Mit lebenslänglichem Zuchthaus oder mit Zuchthaus nicht unter zehn
+1 Mit lebenslänglicher Freiheitsstrafe oder Freiheitsstrafe nicht unter
 
-Jahren wird bestraft, wer, in der Absicht, eine durch ihre Staatsangehörigkeit, Rasse, Religion oder ethnische Zugehörigkeit gekennzeichnete Gruppe ganz oder teilweise zu vernichten:
+zehn Jahren wird bestraft,179 wer, in der Absicht, eine durch ihre
+Staatsangehörigkeit, Rasse, Religion oder ethnische Zugehörigkeit
+gekennzeichnete Gruppe ganz oder teilweise zu vernichten:
 a.
 
 Mitglieder dieser Gruppe tötet oder auf schwerwiegende Weise
@@ -5465,29 +6115,40 @@ oder überführen lässt.
 2 Strafbar ist auch der Täter, der die Tat im Ausland begangen hat,
 
 wenn er sich in der Schweiz aufhält und nicht ausgeliefert werden
-kann. Artikel 6bis Ziffer 2 ist anwendbar.
+kann. Artikel 6bis Ziffer 2180 ist anwendbar.
 3 Die
 
-Vorschriften über die Verfolgungsermächtigung nach Artikel 366 Absatz 2 Buchstabe b, den Artikeln 14 und 15 des Verantwortlichkeitsgesetzes vom 14. März 1958195, sowie den Artikeln 1 und
-4 des Bundesgesetzes vom 26. März 1934196 über die politischen und
-polizeilichen Garantien zu Gunsten der Eidgenossenschaft sind für den
-Tatbestand des Völkermordes nicht anwendbar.
-193
+Vorschriften über die Verfolgungsermächtigung nach Artikel 366 Absatz 2 Buchstabe b181, den Artikeln 14 und 15 des Verantwortlichkeitsgesetzes vom 14. März 1958182, sowie den Artikeln 1 und
+4 des Garantiegesetzes vom 26. März 1934183 sind für den Tatbestand
+des Völkermordes nicht anwendbar.
+
+177
+178
+
+179
+180
+181
+182
+183
+
+98
 
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000
 (AS 2000 2725 2729; BBl 1999 5327).
-194 Aufgehoben durch Art. 37 des Tierschutzgesetzes vom 9. März 1978 (SR 455).
+Aufgehoben durch Art. 37 des Tierschutzgesetzes vom 9. März 1978 (SR 455).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000
 (AS 2000 2725 2729; BBl 1999 5327).
-195 SR 170.32
-196 [BS I 152, AS 1962 773 Art. 60 Abs. 2, 1977 2249 I 121, 1987 226, 2000 273 Anhang
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Heute: Art. 7 Abs. 4 und 5.
+Heute: nach Art. 347 Abs. 2 Bst. b.
+SR 170.32
+[BS I 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 I 121, 1987 226, 2000 273 Anhang
 Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1]
 
-94
+Zweites Buch: Besondere Bestimmungen
 
 311.0
-
-Bundesgesetz
 
 Dreizehnter Titel:
 Verbrechen und Vergehen gegen den Staat
@@ -5499,12 +6160,11 @@ gegen den Staat.
 Hochverrat
 
 Wer eine Handlung vornimmt, die darauf gerichtet ist, mit Gewalt
-die Verfassung des Bundes197 oder eines Kantons198 abzuändern,
+die Verfassung des Bundes184 oder eines Kantons185 abzuändern,
 die verfassungsmässigen Staatsbehörden abzusetzen oder sie ausserstand zu setzen, ihre Gewalt auszuüben,
 schweizerisches Gebiet von der Eidgenossenschaft oder Gebiet von
 einem Kanton abzutrennen,
-wird mit Zuchthaus oder mit Gefängnis von einem bis zu fünf Jahren
-bestraft.
+wird mit Freiheitsstrafe nicht unter einem Jahr186 bestraft.
 Art. 266
 
 Angriffe auf die
@@ -5515,29 +6175,32 @@ der Eidgenossenschaft
 die Unabhängigkeit der Eidgenossenschaft zu verletzen oder zu
 gefährden,
 eine die Unabhängigkeit der Eidgenossenschaft gefährdende Einmischung einer fremden Macht in die Angelegenheiten der Eidgenossenschaft herbeizuführen,
-wird mit Zuchthaus oder mit Gefängnis von einem bis zu fünf Jahren
+wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
+2.187 Wer mit der Regierung eines fremden Staates oder mit deren
+Agenten in Beziehung tritt, um einen Krieg gegen die Eidgenossenschaft herbeizuführen, wird mit Freiheitsstrafe nicht unter drei Jahren
 bestraft.
-2.199 Wer mit der Regierung eines fremden Staates oder mit deren
-Agenten in Beziehung tritt, um einen Krieg gegen die Eidgenossenschaft herbeizuführen, wird mit Zuchthaus nicht unter drei Jahren
-bestraft.
-In schweren Fällen kann auf lebenslängliches Zuchthaus erkannt werden.
+In schweren Fällen kann auf lebenslängliche Freiheitsstrafe erkannt
+werden.
 
-197
-198
-199
+184
+185
+186
 
 SR 101
 SR 131.211/.235
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+Ausdruck gemäss Ziff. II 1 Abs. 11 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
+berücksichtigt.
+187 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
 
-95
+99
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-Art. 266bis 200
+Art. 266bis 188
 1 Wer mit dem Zwecke, ausländische, gegen die Sicherheit der
 Gegen die
 Sicherheit der
@@ -5547,62 +6210,64 @@ gerichtete
 oder zu unterstützen, mit einem fremden Staat oder mit ausländischen
 ausländische
 Unternehmungen Parteien oder mit andern Organisationen im Ausland oder mit ihren
-und BestrebunAgenten in Verbindung tritt oder unwahre oder entstellende Behaupgen
+und
+Agenten in Verbindung tritt oder unwahre oder entstellende BehaupBestrebungen
 
-tungen aufstellt oder verbreitet, wird mit Gefängnis bis zu fünf Jahren
-bestraft.
+tungen aufstellt oder verbreitet, wird mit Freiheitsstrafe bis zu fünf
+Jahren oder Geldstrafe bestraft.
 
-2 In schweren Fällen kann auf Zuchthaus erkannt werden.
+2 In schweren Fällen kann auf Freiheitsstrafe nicht unter einem Jahr
 
+erkannt werden.
 Art. 267
 Diplomatischer
 Landesverrat
 
 1. Wer vorsätzlich ein Geheimnis, dessen Bewahrung zum Wohle der
 Eidgenossenschaft geboten ist, einem fremden Staate oder dessen
-Agenten bekannt oder zugänglich macht,201
+Agenten bekannt oder zugänglich macht,189
 wer Urkunden oder Beweismittel, die sich auf Rechtsverhältnisse zwischen der Eidgenossenschaft oder einem Kanton und einem ausländischen Staate beziehen, verfälscht, vernichtet, beiseiteschafft oder entwendet und dadurch die Interessen der Eidgenossenschaft oder des
 Kantons vorsätzlich gefährdet,
 wer als Bevollmächtigter der Eidgenossenschaft vorsätzlich Unterhandlungen mit einer auswärtigen Regierung zum Nachteile der Eidgenossenschaft führt,
-wird mit Zuchthaus oder mit Gefängnis von einem bis zu fünf Jahren
-bestraft.
-2. Wer vorsätzlich ein Geheimnis, dessen Bewahrung zum Wohle der
-Eidgenossenschaft geboten ist, der Öffentlichkeit bekannt oder
-zugänglich macht, wird mit Zuchthaus bis zu fünf Jahren oder mit
-Gefängnis bestraft.202
-3. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.203
+wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
+2.190 Wer vorsätzlich ein Geheimnis, dessen Bewahrung zum Wohle
+der Eidgenossenschaft geboten ist, der Öffentlichkeit bekannt oder
+zugänglich macht, wird mit Freiheitsstrafe bis zu fünf Jahren oder
+Geldstrafe bestraft.
+3.191 Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis
+zu drei Jahren oder Geldstrafe.
 Art. 268
 
 Verrückung
 staatlicher
 Grenzzeichen
 
-200
+188
 
 Wer einen zur Feststellung der Landes-, Kantons- oder Gemeindegrenzen dienenden Grenzstein oder ein anderes diesem Zwecke dienendes Grenzzeichen beseitigt, verrückt, unkenntlich macht, falsch
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 I 1249).
-201 Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
+189 Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
 (AS 1998 852 856; BBl 1996 IV 525).
-202 Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
+190 Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
 (AS 1998 852 856; BBl 1996 IV 525).
-203 Ursprünglich Ziff. 2
+191 Ursprünglich Ziff. 2.
 
-96
+100
+
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Bundesgesetz
-
-setzt oder verfälscht, wird mit Zuchthaus bis zu fünf Jahren oder mit
-Gefängnis bestraft.
+setzt oder verfälscht, wird mit Freiheitsstrafe bis zu fünf Jahren oder
+Geldstrafe bestraft.
 Art. 269
 Verletzung
 schweizerischer
 Gebietshoheit
 
-Wer in Verletzung des Völkerrechts auf schweizerisches Gebiet eindringt, wird mit Zuchthaus oder mit Gefängnis bestraft.
+Wer in Verletzung des Völkerrechts auf schweizerisches Gebiet eindringt, wird mit Freiheitsstrafe oder Geldstrafe bestraft.
 Art. 270
 
 Tätliche
@@ -5613,8 +6278,9 @@ Hoheitszeichen
 Wer ein von einer Behörde angebrachtes schweizerisches Hoheitszeichen,
 insbesondere das Wappen oder die Fahne der Eidgenossenschaft oder
 eines Kantons, böswillig wegnimmt, beschädigt oder beleidigende
-Handlungen daran verübt, wird mit Gefängnis oder mit Busse bestraft.
-Art. 271204
+Handlungen daran verübt, wird mit Freiheitsstrafe bis zu drei Jahren
+oder Geldstrafe bestraft.
+Art. 271192
 
 Verbotene
 Handlungen
@@ -5625,13 +6291,14 @@ fremden Staat
 wer solche Handlungen für eine ausländische Partei oder eine andere
 Organisation des Auslandes vornimmt,
 wer solchen Handlungen Vorschub leistet,
-wird mit Gefängnis, in schweren Fällen mit Zuchthaus bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe, in schweren
+Fällen mit Freiheitsstrafe nicht unter einem Jahr bestraft.193
 2. Wer jemanden durch Gewalt, List oder Drohung ins Ausland entführt, um ihn einer fremden Behörde, Partei oder anderen Organisation
 zu überliefern oder einer Gefahr für Leib und Leben auszusetzen, wird
-mit Zuchthaus bestraft.
-3. Wer eine solche Entführung vorbereitet, wird mit Zuchthaus oder
-Gefängnis bestraft.
-Art. 272205
+mit Freiheitsstrafe nicht unter einem Jahr bestraft.
+3. Wer eine solche Entführung vorbereitet, wird mit Freiheitsstrafe
+oder Geldstrafe bestraft.
+Art. 272194
 
 2. Verbotener
 Nachrichtendienst.
@@ -5641,26 +6308,27 @@ Politischer Nachrichtendienst
 Partei oder einer andern Organisation des Auslandes zum Nachteil der
 Schweiz oder ihrer Angehörigen, Einwohner oder Organisationen
 politischen Nachrichtendienst betreibt oder einen solchen Dienst einrichtet,
-wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
-wird mit Gefängnis bestraft.
 
-204
+192
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
-205 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+193 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+194 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
 
-97
+101
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-2. In schweren Fällen ist die Strafe Zuchthaus. Als schwerer Fall gilt
-es insbesondere, wenn der Täter zu Handlungen aufreizt oder falsche
-Berichte erstattet, die geeignet sind, die innere oder äussere Sicherheit
-der Eidgenossenschaft zu gefährden.
+wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2. In schweren Fällen ist die Strafe Freiheitsstrafe nicht unter einem
+Jahr. Als schwerer Fall gilt es insbesondere, wenn der Täter zu Handlungen aufreizt oder falsche Berichte erstattet, die geeignet sind, die
+innere oder äussere Sicherheit der Eidgenossenschaft zu gefährden.
 Art. 273
 Wirtschaftlicher
 Nachrichtendienst
@@ -5670,19 +6338,21 @@ es einer fremden amtlichen Stelle oder einer ausländischen Organisation oder pr
 machen,
 wer ein Fabrikations- oder Geschäftsgeheimnis einer fremden amtlichen Stelle oder einer ausländischen Organisation oder privaten
 Unternehmung oder ihren Agenten zugänglich macht,
-wird mit Gefängnis, in schweren Fällen mit Zuchthaus bestraft. Mit
-der Freiheitsstrafe kann Busse verbunden werden.
-Art. 274206
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe, in schweren
+Fällen mit Freiheitsstrafe nicht unter einem Jahr bestraft. Mit der
+Freiheitsstrafe kann Geldstrafe verbunden werden.195
+Art. 274196
 
 Militärischer
 Nachrichtendienst
 
 1. Wer für einen fremden Staat zum Nachteile der Schweiz militärischen Nachrichtendienst betreibt oder einen solchen Dienst einrichtet,
 wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
-wird mit Gefängnis oder mit Busse bestraft.
-In schweren Fällen kann auf Zuchthaus erkannt werden.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+In schweren Fällen kann auf Freiheitsstrafe nicht unter einem Jahr
+erkannt werden.
 2. Die Korrespondenz und das Material werden eingezogen.
-Art. 275207
+Art. 275197
 
 3. Gefährdung
 der verfassungsmässigen
@@ -5691,34 +6361,40 @@ Angriffe auf die
 verfassungsmässige
 Ordnung
 
-206
+195
+196
+197
+198
+199
 
-Wer eine Handlung vornimmt, die darauf gerichtet ist, die verfassungsmässige Ordnung der Eidgenossenschaft208 oder der Kantone209
-rechtswidrig zu stören oder zu ändern, wird mit Gefängnis bis zu fünf
-Jahren bestraft.
+102
 
+Wer eine Handlung vornimmt, die darauf gerichtet ist, die verfassungsmässige Ordnung der Eidgenossenschaft198 oder der Kantone199
+rechtswidrig zu stören oder zu ändern, wird mit Freiheitsstrafe bis zu
+fünf Jahren oder Geldstrafe bestraft.
+
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
-207 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
-208 Siehe SR 101
-209 Siehe SR 131.211/.235
+SR 101
+SR 131.211/.235
 
-98
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Bundesgesetz
-
-Art. 275bis 210
+Art. 275bis 200
 Staatsgefährliche
 Propaganda
 
 Wer eine Propaganda des Auslandes betreibt, die auf den gewaltsamen
 Umsturz der verfassungsmässigen Ordnung der Eidgenossenschaft
-oder eines Kantons gerichtet ist, wird mit Gefängnis oder mit Busse
-bestraft.
-Art. 275ter 211
+oder eines Kantons gerichtet ist, wird mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft.
+Art. 275ter 201
 
 Rechtswidrige
 Vereinigung
@@ -5728,7 +6404,7 @@ darauf gerichtet ist, Handlungen vorzunehmen, die gemäss den Artikeln 265, 266,
 wer einer solchen Vereinigung beitritt oder sich an ihren Bestrebungen
 beteiligt,
 wer zur Bildung solcher Vereinigungen auffordert oder deren Weisungen befolgt,
-wird mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 276
 
 4. Störung der
@@ -5743,9 +6419,9 @@ Dienstpflichten
 1. Wer öffentlich zum Ungehorsam gegen militärische Befehle, zur
 Dienstverletzung, zur Dienstverweigerung oder zum Ausreissen auffordert,
 wer einen Dienstpflichtigen zu einer solchen Tat verleitet,
-wird mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. Geht die Aufforderung auf Meuterei oder auf Vorbereitung einer
-Meuterei, oder wird zur Meuterei oder zur Vorbereitung einer Meuterei verleitet, so ist die Strafe Zuchthaus oder Gefängnis.
+Meuterei, oder wird zur Meuterei oder zur Vorbereitung einer Meuterei verleitet, so ist die Strafe Freiheitsstrafe oder Geldstrafe.
 Art. 277
 
 Fälschung von
@@ -5755,17 +6431,18 @@ Weisungen
 1. Wer vorsätzlich ein militärisches Aufgebot oder eine für Dienstpflichtige bestimmte Weisung fälscht, verfälscht, unterdrückt oder
 beseitigt,
 wer ein gefälschtes oder verfälschtes Aufgebot oder eine solche Weisung gebraucht,
-wird mit Zuchthaus oder mit Gefängnis bestraft.
-2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+wird mit Freiheitsstrafe oder Geldstrafe bestraft.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe.
 
-210
+200
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 I 1249).
-211 Eingefügt durch Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+201 Eingefügt durch Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 I 1249).
 
-99
+103
 
 311.0
 
@@ -5776,8 +6453,7 @@ Störung des
 Militärdienstes
 
 Wer eine Militärperson in der Ausübung des Dienstes hindert oder
-stört, wird mit Gefängnis bis zu sechs Monaten oder mit Busse
-bestraft.
+stört, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
 
 Vierzehnter Titel: Vergehen gegen den Volkswillen
 Art. 279
@@ -5789,7 +6465,7 @@ Abstimmungen
 Wer eine durch Verfassung oder Gesetz vorgeschriebene Versammlung, Wahl oder Abstimmung durch Gewalt oder Androhung ernstlicher Nachteile hindert oder stört,
 wer die Sammlung oder die Ablieferung von Unterschriften für ein
 Referendums- oder ein Initiativbegehren durch Gewalt oder Androhung ernstlicher Nachteile hindert oder stört,
-wird mit Gefängnis oder mit Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 280
 
 Eingriffe in das
@@ -5801,7 +6477,7 @@ Wahlrechts, des Referendums oder der Initiative durch Gewalt oder
 Androhung ernstlicher Nachteile hindert,
 wer einen Stimmberechtigten durch Gewalt oder Androhung ernstlicher Nachteile nötigt, eines dieser Rechte überhaupt oder in einem
 bestimmten Sinn auszuüben,
-wird mit Gefängnis oder mit Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 281
 
 Wahlbestechung
@@ -5815,42 +6491,40 @@ anbietet, verspricht, gibt oder zukommen lässt, damit er an einer Wahl
 oder Abstimmung nicht teilnehme,
 wer sich als Stimmberechtigter einen solchen Vorteil versprechen oder
 geben lässt,
-wird mit Gefängnis oder mit Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Art. 282
 
-100
+Wahlfälschung
+
+104
+
+1. Wer ein Stimmregister fälscht, verfälscht, beseitigt oder vernichtet,
+
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Bundesgesetz
-
-Art. 282
-Wahlfälschung
-
-1. Wer ein Stimmregister fälscht, verfälscht, beseitigt oder vernichtet,
 wer unbefugt an einer Wahl oder Abstimmung oder an einem Referendums- oder Initiativbegehren teilnimmt,
 wer das Ergebnis einer Wahl, einer Abstimmung oder einer Unterschriftensammlung zur Ausübung des Referendums oder der Initiative
 fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder
 Streichen von Stimmzetteln oder Unterschriften, durch unrichtiges
 Auszählen oder unwahre Beurkundung des Ergebnisses,
-wird mit Gefängnis oder mit Busse bestraft.
-2. Handelt der Täter in amtlicher Eigenschaft, so ist die Strafe
-Gefängnis nicht unter einem Monat. Mit Gefängnis kann Busse verbunden werden.
-Art. 282bis 212
-
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2. Handelt der Täter in amtlicher Eigenschaft, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter 30 Tagessätzen. Mit der Freiheitsstrafe kann eine Geldstrafe verbunden werden.202
+Art. 282bis 203
 Stimmenfang
 
 Wer Wahl- oder Stimmzettel planmässig einsammelt, ausfüllt oder
 ändert oder wer derartige Wahl- oder Stimmzettel verteilt, wird mit
-Haft oder mit Busse bestraft.
+Busse bestraft.
 Art. 283
 
 Verletzung des
 Abstimmungsund Wahlgeheimnisses
 
 Wer sich durch unrechtmässiges Vorgehen Kenntnis davon verschafft,
-wie einzelne Berechtigte stimmen oder wählen, wird mit Gefängnis
-oder mit Busse bestraft.
-Art. 284213
+wie einzelne Berechtigte stimmen oder wählen, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Art. 284204
 
 Fünfzehnter Titel:
 Strafbare Handlungen gegen die öffentliche Gewalt
@@ -5860,83 +6534,90 @@ Drohung gegen
 Behörden und
 Beamte
 
-1.214 Wer eine Behörde, ein Mitglied einer Behörde oder einen Beamten durch Gewalt oder Drohung an einer Handlung, die innerhalb ihrer
-Amtsbefugnisse liegt, hindert, zu einer Amtshandlung nötigt oder während einer Amtshandlung tätlich angreift, wird mit Gefängnis oder mit
-Busse bestraft.
+1.205 Wer eine Behörde, ein Mitglied einer Behörde oder einen Beamten durch Gewalt oder Drohung an einer Handlung, die innerhalb ihrer
+Amtsbefugnisse liegt, hindert, zu einer Amtshandlung nötigt oder während einer Amtshandlung tätlich angreift, wird mit Freiheitsstrafe bis
+zu drei Jahren oder Geldstrafe bestraft.
 
-212
+202
 
-Eingefügt durch Art. 88 Ziff. I des BG vom 17. Dez. 1976 über die politischen Rechte,
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+203 Eingefügt durch Art. 88 Ziff. I des BG vom 17. Dez. 1976 über die politischen Rechte,
 in Kraft seit 1. Juli 1978 (SR 161.1).
-213 Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777; BBl 1965 I 561).
-214 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+204 Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777; BBl 1965 I 561).
+205 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
 
-101
+105
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
 2. Wird die Tat von einem zusammengerotteten Haufen begangen, so
-wird jeder, der an der Zusammemrottung teilnimmt, mit Gefängnis
-bestraft.
+wird jeder, der an der Zusammemrottung teilnimmt, mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
 Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit
-Zuchthaus bis zu drei Jahren oder mit Gefängnis nicht unter einem
-Monat bestraft.
-Art. 286215
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter 30 Tagessätzen bestraft.206
+Art. 286207
 Hinderung
 einer Amtshandlung
 
 Wer eine Behörde, ein Mitglied einer Behörde oder einen Beamten an
 einer Handlung hindert, die innerhalb ihrer Amtsbefugnisse liegt, wird
-mit Gefängnis bis zu einem Monat oder mit Busse bestraft.
+mit Geldstrafe bis zu 30 Tagessätzen bestraft.208
 Art. 287
 
 Amtsanmassung
 
 Wer sich in rechtswidriger Absicht die Ausübung eines Amtes oder
-militärische Befehlsgewalt anmasst, wird mit Gefängnis oder mit
-Busse bestraft.
-Art. 288216
+militärische Befehlsgewalt anmasst, wird mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft.
+Art. 288209
 Art. 289
 
 Bruch amtlicher
 Beschlagnahme
 
 Wer eine Sache, die amtlich mit Beschlag belegt ist, der amtlichen
-Gewalt entzieht, wird mit Gefängnis oder mit Busse bestraft.
+Gewalt entzieht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 290
 
 Siegelbruch
 
 Wer ein amtliches Zeichen, namentlich ein amtliches Siegel, mit dem
 eine Sache verschlossen oder gekennzeichnet ist, erbricht, entfernt
-oder unwirksam macht, wird mit Gefängnis oder mit Busse bestraft.
+oder unwirksam macht, wird mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
 Art. 291
 
 Verweisungsbruch
 
+206
+
 1 Wer eine von einer zuständigen Behörde auferlegte Landes- oder
 
-Kantonsverweisung bricht, wird mit Gefängnis bestraft.
-2 Die Dauer dieser Strafe wird auf die Verweisungsdauer nicht ange-
+Kantonsverweisung bricht, wird mit Freiheitsstrafe bis zu drei Jahren
+oder Geldstrafe bestraft.
 
-rechnet.
-
-215
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+207 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
-216 Aufgehoben durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des
+208 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+209 Aufgehoben durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des
 Korruptionsstrafrechts) (AS 2000 1121; BBl 1999 5497).
 
-102
+106
+
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Bundesgesetz
+2 Die Dauer dieser Strafe wird auf die Verweisungsdauer nicht ange-
 
+rechnet.
 Art. 292
 Ungehorsam
 gegen amtliche
@@ -5944,8 +6625,7 @@ Verfügungen
 
 Wer der von einer zuständigen Behörde oder einem zuständigen
 Beamten unter Hinweis auf die Strafdrohung dieses Artikels an ihn
-erlassenen Verfügung nicht Folge leistet, wird mit Haft oder mit Busse
-bestraft.
+erlassenen Verfügung nicht Folge leistet, wird mit Busse bestraft.
 Art. 293
 
 Veröffentlichung 1 Wer, ohne dazu berechtigt zu sein, aus Akten, Verhandlungen oder
@@ -5954,32 +6634,21 @@ Untersuchungen einer Behörde, die durch Gesetz oder durch Beschluss
 geheimer Verhandlungen
 der Behörde im Rahmen ihrer Befugnis als geheim erklärt worden
 
-sind, etwas an die Öffentlichkeit bringt, wird mit Haft oder mit Busse
-bestraft.
+sind, etwas an die Öffentlichkeit bringt, wird mit Busse bestraft.
 2 Die Gehilfenschaft ist strafbar.
 3 Der Richter kann von jeglicher Strafe absehen, wenn das an die
 
-Öffentlichkeit gebrachte Geheimnis von geringer Bedeutung ist.217
+Öffentlichkeit gebrachte Geheimnis von geringer Bedeutung ist.210
 Art. 294
 Übertretung
 eines Berufsverbotes
 
-Wer einen Beruf, ein Gewerbe oder ein Handelsgeschäft ausübt, dessen Ausübung ihm durch Strafurteil untersagt ist, wird mit Haft oder
-mit Busse bestraft.
-Art. 295
-
-Übertretung
-des Wirtshausund Alkoholverbots
-
-Wer ein durch gerichtliches Urteil erlassenes Wirtshausverbot übertritt,
-wer als Wirt geistige Getränke jemandem verabreicht oder verabreichen lässt. von dem er weiss oder wissen muss, dass ihm der Besuch
-der Wirtschaften durch Verfügung einer zuständigen Behörde verboten
-ist,
-wird mit Haft oder mit Busse bestraft.
+Wer einen Beruf, ein Gewerbe oder ein Handelsgeschäft ausübt, dessen Ausübung ihm durch Strafurteil untersagt ist, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.211
+Art. 295212
 
 Sechzehnter Titel:
 Störung der Beziehungen zum Ausland
-Art. 296218
+Art. 296213
 Beleidigung
 eines fremden
 Staates
@@ -5987,30 +6656,35 @@ Staates
 Wer einen fremden Staat in der Person seines Oberhauptes, in seiner
 Regierung oder in der Person eines seiner diplomatischen Vertreter
 oder eines seiner offiziellen Delegierten an einer in der Schweiz
+tagenden diplomatischen Konferenz oder eines seiner offiziellen Vertreter bei einer in der Schweiz niedergelassenen oder tagenden zwischenstaatlichen Organisation oder Abteilung einer solchen öffentlich
 
-217
+210
 
 Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
 (AS 1998 852 856; BBl 1996 IV 525).
-218 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+211 Strafrahmen heraufgesetzt durch Ziff. II 1 Abs. 17 des BG vom 13. Dez. 2002, in Kraft
+seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+212 Aufgehoben durch Ziff. II 3 des BG vom 13. Dez. 2002, mit Wirkung seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+213 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
 
-103
+107
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-tagenden diplomatischen Konferenz oder eines seiner offiziellen Vertreter bei einer in der Schweiz niedergelassenen oder tagenden zwischenstaatlichen Organisation oder Abteilung einer solchen öffentlich
-beleidigt, wird mit Gefängnis oder mit Busse bestraft.
-Art. 297219
+beleidigt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
+Art. 297214
 Beleidigung
 zwischenstaatlicher
 Organisationen
 
 Wer eine in der Schweiz niedergelassene oder tagende zwischenstaatliche Organisation oder Abteilung einer solchen in der Person eines
-ihrer offiziellen Vertreter öffentlich beleidigt, wird mit Gefängnis oder
-mit Busse bestraft.
+ihrer offiziellen Vertreter öffentlich beleidigt, wird mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 298
 
 Tätliche Angriffe
@@ -6019,8 +6693,8 @@ Hoheitszeichen
 
 Wer Hoheitszeichen eines fremden Staates, die von einer anerkannten
 Vertretung dieses Staates öffentlich angebracht sind, namentlich sein
-Wappen oder seine Fahne böswillig wegnimmt, beschädigt oder beleidigende Handlungen daran verübt, wird mit Gefängnis oder mit Busse
-bestraft.
+Wappen oder seine Fahne böswillig wegnimmt, beschädigt oder beleidigende Handlungen daran verübt, wird mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft.
 Art. 299
 
 Verletzung
@@ -6030,9 +6704,9 @@ fremder Gebietshoheit
 durch unerlaubte Vornahme von Amtshandlungen auf dem fremden
 Staatsgebiete,
 wer in Verletzung des Völkerrechtes auf fremdes Staatsgebiet eindringt,
-wird mit Gefängnis oder mit Busse bestraft.
-2. Wer versucht, vom Gebiete der Schweiz aus mit Gewalt die staatliche Ordnung eines fremden Staates zu stören, wird mit Gefängnis
-bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2. Wer versucht, vom Gebiete der Schweiz aus mit Gewalt die staatliche Ordnung eines fremden Staates zu stören, wird mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 300
 
 Feindseligkeiten
@@ -6044,31 +6718,31 @@ Truppen
 Wer vom neutralen Gebiete der Schweiz aus Feindseligkeiten gegen
 einen Kriegführenden unternimmt oder unterstützt,
 wer Feindseligkeiten gegen in die Schweiz zugelassene fremde Truppen unternimmt,
-wird mit Zuchthaus oder mit Gefängnis bestraft.
-
-219
-
-104
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
-(AS 1951 1 16; BBl 1949 1 1249).
-
-311.0
-
-Bundesgesetz
-
+wird mit Freiheitsstrafe oder Geldstrafe bestraft.
 Art. 301
+
 Nachrichtendienst gegen
 fremde Staaten
+
+214
+
+108
 
 1. Wer im Gebiete der Schweiz für einen fremden Staat zum Nachteil
 eines andern fremden Staates militärischen Nachrichtendienst betreibt
 oder einen solchen Dienst einrichtet,
-wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
-wird mit Gefängnis oder mit Busse bestraft.
-2. Die Korrespondenz und das Material werden eingezogen.
-Art. 302220
 
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+(AS 1951 1 16; BBl 1949 1 1249).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2. Die Korrespondenz und das Material werden eingezogen.
+Art. 302215
 Strafverfolgung
 
 1 Die Verbrechen und Vergehen dieses Titels werden nur auf Ermäch-
@@ -6081,7 +6755,7 @@ Artikels 297 ein Organ der zwischenstaatlichen Organisation um die
 Strafverfolgung ersucht. In Zeiten aktiven Dienstes kann er die Verfolgung auch ohne ein solches Ersuchen anordnen.
 3 In den Fällen der Artikel 296 und 297 tritt die Verjährung in zwei
 
-Jahren ein.221
+Jahren ein.216
 
 Siebzehnter Titel:
 Verbrechen und Vergehen gegen die Rechtspflege
@@ -6094,8 +6768,8 @@ eines Verbrechens oder eines Vergehens beschuldigt, in der Absicht,
 eine Strafverfolgung gegen ihn herbeizuführen,
 wer in anderer Weise arglistige Veranstaltungen trifft, in der Absicht,
 eine Strafverfolgung gegen einen Nichtschuldigen herbeizuführen,
-wird mit Zuchthaus oder mit Gefängnis bestraft.
-2. Betrifft die falsche Anschuldigung eine Übertretung, so ist die Strafe Gefängnis oder Busse.
+wird mit Freiheitsstrafe oder Geldstrafe bestraft.
+2. Betrifft die falsche Anschuldigung eine Übertretung, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 Art. 304
 
 Irreführung der
@@ -6103,48 +6777,57 @@ Rechtspflege
 
 1. Wer bei einer Behörde wider besseres Wissen anzeigt, es sei eine
 strafbare Handlung begangen worden,
+wer sich selbst fälschlicherweise bei der Behörde einer strafbaren
+Handlung beschuldigt,
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-220
+215
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
-221 Fassung gemäss Ziff. I des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
+216 Fassung gemäss Ziff. I des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
 in Kraft seit 1. Okt. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
 
-105
+109
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-wer sich selbst fälschlicherweise bei der Behörde einer strafbaren
-Handlung beschuldigt,
-wird mit Gefängnis oder mit Busse bestraft.
 2. In besonders leichten Fällen kann der Richter von einer Bestrafung
 Umgang nehmen.
 Art. 305
 Begünstigung
 
-1 Wer jemanden der Strafverfolgung, dem Strafvollzug oder dem Voll-
+1 Wer
 
-zug einer der in den Artikeln 42–44 und 100bis vorgesehenen Massnahmen entzieht, wird mit Gefängnis bestraft.222
+jemanden der Strafverfolgung, dem Strafvollzug oder dem
+Vollzug einer der in den Artikeln 59–61, 63 und 64 vorgesehenen
+Massnahmen entzieht,217 wird mit Freiheitsstrafe bis zu drei Jahren
+oder Geldstrafe bestraft.
+
 1bis Ebenso wird bestraft, wer jemanden, der im Ausland wegen eines
-Verbrechens nach Artikel 75bis verfolgt wird oder verurteilt wurde, der
-dortigen Strafverfolgung oder dem dortigen Vollzug einer Freiheitsstrafe oder sichernden Massnahme entzieht.223
+
+Verbrechens nach Artikel 101 verfolgt wird oder verurteilt wurde, der
+dortigen Strafverfolgung oder dem dortigen Vollzug einer Freiheitsstrafe
+oder einer Massnahme im Sinne der Artikel 59–61, 63 oder 64 entzieht.218
 2 Steht der Täter in so nahen Beziehungen zu dem Begünstigten, dass
 
 sein Verhalten entschuldbar ist, so kann der Richter von einer Bestrafung Umgang nehmen.
-Art. 305bis 224
+Art. 305bis 219
 Geldwäscherei
 
 1. Wer eine Handlung vornimmt, die geeignet ist, die Ermittlung der
 Herkunft, die Auffindung oder die Einziehung von Vermögenswerten
 zu vereiteln, die, wie er weiss oder annehmen muss, aus einem Verbrechen herrühren,
-wird mit Gefängnis oder Busse bestraft.
-2. In schweren Fällen ist die Strafe Zuchthaus bis zu fünf Jahren oder
-Gefängnis. Mit der Freiheitsstrafe wird Busse bis zu 1 Million Franken
-verbunden.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2. In schweren Fällen ist die Strafe Freiheitsstrafe bis zu fünf Jahren
+oder Geldstrafe. Mit der Freiheitsstrafe wird eine Geldstrafe bis zu
+500 Tagessätzen verbunden.220
 Ein schwerer Fall liegt insbesondere vor, wenn der Täter:
+
+217
+
 a.
 
 als Mitglied einer Verbrechensorganisation handelt;
@@ -6159,37 +6842,37 @@ c.
 durch gewerbsmässige Geldwäscherei einen grossen Umsatz
 oder einen erheblichen Gewinn erzielt.
 
-3. Der Täter wird auch bestraft, wenn die Haupttat im Ausland begangen wurde und diese auch am Begehungsort strafbar ist.225
-222
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807: BBl 1965 I 561).
-223 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
-(AS 1982 1530 1534; BBl 1980 I 1241).
-224 Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Aug. 1990
+Fassung des Halbsatzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+218 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981 (AS 1982 1530; BBl 1980 I 1241).
+Fassung gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+219 Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Aug. 1990
 (AS 1990 1077 1078; BBl 1989 II 1061).
-225 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+220 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 
-106
+110
+
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Bundesgesetz
-
-Art. 305ter 226
+3. Der Täter wird auch bestraft, wenn die Haupttat im Ausland begangen wurde und diese auch am Begehungsort strafbar ist.221
+Art. 305ter 222
 Mangelnde Sorg- 1 Wer berufsmässig fremde Vermögenswerte annimmt, aufbewahrt,
 falt bei Finanzanlegen oder übertragen hilft und es unterlässt, mit der nach den
 geschäften und
-Melderecht227
+Melderecht223
 Umständen gebotenen Sorgfalt die Identität des wirtschaftlich Berech-
 
-tigten festzustellen, wird mit Gefängnis bis zu einem Jahr, mit Haft
-oder Busse bestraft.
+tigten festzustellen, wird mit Freiheitsstrafe bis zu einem Jahr oder
+Geldstrafe bestraft.224
 2 Die von Absatz 1 erfassten Personen sind berechtigt, den inländi-
 
 schen Strafverfolgungsbehörden und den vom Gesetz bezeichneten
 Bundesbehörden Wahrnehmungen zu melden, die darauf schliessen
-lassen, dass Vermögenswerte aus einem Verbrechen herrühren.228
+lassen, dass Vermögenswerte aus einem Verbrechen herrühren.225
 Art. 306
 Falsche
 Beweisaussage
@@ -6198,63 +6881,76 @@ der Partei
 1 Wer in einem Zivilrechtsverfahren als Partei nach erfolgter richter-
 
 licher Ermahnung zur Wahrheit und nach Hinweis auf die Straffolgen
-eine falsche Beweisaussage zur Sache macht, wird mit Zuchthaus bis
-zu drei Jahren oder mit Gefängnis bestraft.
+eine falsche Beweisaussage zur Sache macht, wird mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
 2 Wird die Aussage mit einem Eid oder einem Handgelübde bekräftigt,
 
-so ist die Strafe Zuchthaus bis zu drei Jahren oder Gefängnis nicht
-unter drei Monaten.
+so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht
+unter 90 Tagessätzen.226
 Art. 307
 Falsches
 Zeugnis.
 Falsches
 Gutachten.
-Falsche Übersetzung
+Falsche
+Übersetzung
 
 1 Wer in einem gerichtlichen Verfahren als Zeuge, Sachverständiger,
 
 Übersetzer oder Dolmetscher zur Sache falsch aussagt, einen falschen
 Befund oder ein falsches Gutachten abgibt oder falsch übersetzt, wird
-mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 2 Werden die Aussage, der Befund, das Gutachten oder die Überset-
 
 zung mit einem Eid oder mit einem Handgelübde bekräftigt, so ist die
-Strafe Zuchthaus bis zu fünf Jahren oder Gefängnis nicht unter sechs
-Monaten.
+Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe nicht unter
+180 Tagessätzen.227
+221
+222
+223
+224
+225
+226
+227
+
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Aug. 1990
+(AS 1990 1077 1078; BBl 1989 II 1061).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994
+(AS 1994 1614 1618; BBl 1993 III 277).
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994
+(AS 1994 1614 1618; BBl 1993 III 277).
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+
+111
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 3 Bezieht sich die falsche Äusserung auf Tatsachen, die für die richter-
 
-liche Entscheidung unerheblich sind, so ist die Strafe Gefängnis bis zu
-sechs Monaten.
+liche Entscheidung unerheblich sind, so ist die Strafe Geldstrafe bis zu
+180 Tagessätzen.228
 Art. 308
 Strafmilderungen
 
 1 Berichtigt der Täter seine falsche Anschuldigung (Art. 303), seine
 
 falsche Anzeige (Art. 304) oder Aussage (Art. 306 und 307) aus eigenem Antrieb und bevor durch sie ein Rechtsnachteil für einen andern
-
-226
-
-Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Aug. 1990
-(AS 1990 1077 1078; BBl 1989 II 1061).
-227 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994
-(AS 1994 1614 1618; BBl 1993 III 277).
-228 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994
-(AS 1994 1614 1618; BBl 1993 III 277).
-
-107
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-entstanden ist, so kann der Richter die Strafe nach freiem Ermessen
-mildern (Art. 66) oder von einer Bestrafung Umgang nehmen.
+entstanden ist, so kann der Richter die Strafe mildern (Art. 48a) oder
+von einer Bestrafung Umgang nehmen.229
 2 Hat der Täter eine falsche Äusserung getan (Art. 306 und 307), weil
 
 er durch die wahre Aussage sich oder seine Angehörigen der Gefahr
 strafrechtlicher Verfolgung aussetzen würde, so kann der Richter die
-Strafe nach freiem Ermessen mildern (Art. 66).
-Art. 309229
+Strafe mildern (Art. 48a).230
+Art. 309231
 Verwaltungssachen und
 Verfahren vor
 internationalen
@@ -6276,16 +6972,32 @@ Gefangenen
 
 1. Wer mit Gewalt, Drohung oder List einen Verhafteten, einen
 Gefangenen oder einen andern auf amtliche Anordnung in eine Anstalt
-Eingewiesenen befreit oder ihm zur Flucht behilflich ist, wird mit
-Gefängnis bestraft.
+Eingewiesenen befreit oder ihm zur Flucht behilflich ist, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. Wird die Tat von einem zusammengerotteten Haufen begangen, so
-wird jeder, der an der Zusammenrottung teilnimmt, mit Gefängnis
-bestraft.
-Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit
-Zuchthaus bis zu drei Jahren oder mit Gefängnis nicht unter einem
-Monat bestraft.
-Art. 311
+wird jeder, der an der Zusammenrottung teilnimmt, mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
 
+228
+
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+229 Fassung des letzten Halbsatzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+230 Fassung des letzten Halbsatzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+231 Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 (Rechtspflegedelikte vor
+internationalen Gerichten), in Kraft seit 1. Juli 2002 (AS 2002 1491 1492;
+BBl 2001 391).
+
+112
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter 30 Tagessätzen bestraft.232
+Art. 311
 Meuterei von
 Gefangenen
 
@@ -6296,23 +7008,11 @@ durch Gewalt oder Drohung mit Gewalt Anstaltsbeamte oder andere
 mit ihrer Beaufsichtigung beauftragte Personen zu einer Handlung
 oder Unterlassung zu nötigen,
 gewaltsam auszubrechen,
-werden mit Gefängnis nicht unter einem Monat bestraft.
-
-229
-
-108
-
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 (Rechtspflegedelikte vor
-internationalen Gerichten), in Kraft seit 1. Juli 2002 (AS 2002 1491 1492;
-BBl 2001 391).
-
-311.0
-
-Bundesgesetz
-
+werden mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht
+unter 30 Tagessätzen bestraft.233
 2. Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird
-mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis nicht unter drei
-Monaten bestraft.
+mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe nicht unter
+90 Tagessätzen bestraft.234
 
 Achtzehnter Titel:
 Strafbare Handlungen gegen die Amts- und Berufspflicht
@@ -6321,25 +7021,41 @@ Amtsmissbrauch
 
 Mitglieder einer Behörde oder Beamte, die ihre Amtsgewalt missbrauchen, um sich oder einem andern einen unrechtmässigen Vorteil zu
 verschaffen oder einem andern einen Nachteil zuzufügen, werden mit
-Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 Art. 313
 
 Gebührenüberforderung
 
 Ein Beamter, der in gewinnsüchtiger Absicht Taxen, Gebühren oder
 Vergütungen erhebt, die nicht geschuldet werden oder die gesetzlichen
-Ansätze überschreiten, wird mit Gefängnis oder mit Busse bestraft.
-Art. 314230
+Ansätze überschreiten, wird mit Freiheitsstrafe bis zu drei Jahren oder
+Geldstrafe bestraft.
 
+232
+
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+233 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+234 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+
+113
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 314235
 Ungetreue Amtsführung
 
 Mitglieder einer Behörde oder Beamte, die bei einem Rechtsgeschäft
 die von ihnen zu wahrenden öffentlichen Interessen schädigen, um
 sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen,
-werden mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-Mit der Freiheitsstrafe ist Busse zu verbinden.
-Art. 315–316231
-Art. 317232
+werden mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe
+bestraft. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.236
+Art. 315–316237
+Art. 317238
 
 Urkundenfälschung im
 Amt
@@ -6351,25 +7067,10 @@ Urkunde benützen,
 Beamte oder Personen öffentlichen Glaubens, die vorsätzlich eine
 rechtlich erhebliche Tatsache unrichtig beurkunden, namentlich eine
 falsche Unterschrift oder ein falsches Handzeichen oder eine unrichtige Abschrift beglaubigen,
-
-230
-
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2290 2307; BBl 1991 II 969).
-231 Aufgehoben durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des
-Korruptionsstrafrechts) (AS 2000 1121; BBl 1999 5497).
-232 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2290 2307; BBl 1991 II 969).
-
-109
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-werden mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+werden mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 2. Handelt der Täter fahrlässig, so ist die Strafe Busse.
-Art. 317bis 233
+Art. 317bis 239
+
 Nicht strafbare
 Handlungen
 
@@ -6386,23 +7087,47 @@ Falsches
 ärztliches
 Zeugnis
 
+235
+236
+237
+238
+239
+
+114
+
 1. Ärzte, Zahnärzte, Tierärzte und Hebammen, die vorsätzlich ein
 unwahres Zeugnis ausstellen, das zum Gebrauche bei einer Behörde
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 2290 2307; BBl 1991 II 969).
+Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Aufgehoben durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des
+Korruptionsstrafrechts) (AS 2000 1121; BBl 1999 5497).
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 2290 2307; BBl 1991 II 969).
+Eingefügt durch Art. 24 Ziff. 1 des BG vom 20. Juni 2003 über die verdeckte Ermittlung,
+in Kraft seit 1. Jan. 2005 (SR 312.8).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
 oder zur Erlangung eines unberechtigten Vorteils bestimmt, oder das
 geeignet ist, wichtige und berechtigte Interessen Dritter zu verletzen,
-werden mit Gefängnis oder mit Busse bestraft.
+werden mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Hat der Täter dafür eine besondere Belohnung gefordert, angenommen
-oder sich versprechen lassen, so wird er mit Gefängnis bestraft.
+oder sich versprechen lassen, so wird er mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft.
 2. Handelt der Täter fahrlässig, so ist die Strafe Busse.
 Art. 319
-
 Entweichenlassen von
 Gefangenen
 
 Der Beamte, der einem Verhafteten, einem Gefangenen oder einem
 andern auf amtliche Anordnung in eine Anstalt Eingewiesenen zur
-Flucht behilflich ist oder ihn entweichen lässt, wird mit Zuchthaus bis
-zu drei Jahren oder mit Gefängnis bestraft.
+Flucht behilflich ist oder ihn entweichen lässt, wird mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 320
 
 Verletzung des
@@ -6411,44 +7136,41 @@ Amtsgeheimnisses
 1. Wer ein Geheimnis offenbart, das ihm in seiner Eigenschaft als
 Mitglied einer Behörde oder als Beamter anvertraut worden ist, oder
 das er in seiner amtlichen oder dienstlichen Stellung wahrgenommen
-hat, wird mit Gefängnis oder mit Busse bestraft.
+hat, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Die Verletzung des Amtsgeheimnisses ist auch nach Beendigung des
 amtlichen oder dienstlichen Verhältnisses strafbar.
 2. Der Täter ist nicht strafbar, wenn er das Geheimnis mit schriftlicher
 Einwilligung seiner vorgesetzten Behörde geoffenbart hat.
-
-233
-
-110
-
-Eingefügt durch Art. 24 Ziff. 1 des BG vom 20. Juni 2003 über die verdeckte Ermittlung,
-in Kraft seit 1. Jan. 2005 (SR 312.8).
-
-311.0
-
-Bundesgesetz
-
 Art. 321
+
 Verletzung des
 Berufsgeheimnisses
 
-1. Geistliche, Rechtsanwälte, Verteidiger, Notare, nach Obligationenrecht234 zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker, Hebammen sowie ihre Hilfspersonen, die ein
+1. Geistliche, Rechtsanwälte, Verteidiger, Notare, nach Obligationenrecht240 zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker, Hebammen sowie ihre Hilfspersonen, die ein
 Geheimnis offenbaren, das ihnen infolge ihres Berufes anvertraut
 worden ist, oder das sie in dessen Ausübung wahrgenommen haben,
-werden, auf Antrag, mit Gefängnis oder mit Busse bestraft.
+werden, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Ebenso werden Studierende bestraft, die ein Geheimnis offenbaren,
 das sie bei ihrem Studium wahrnehmen.
 Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung der
 Berufsausübung oder der Studien strafbar.
 2. Der Täter ist nicht strafbar, wenn er das Geheimnis auf Grund einer
 Einwilligung des Berechtigten oder einer auf Gesuch des Täters erteilten schriftlichen Bewilligung der vorgesetzten Behörde oder Aufsichtsbehörde offenbart hat.
-3. Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
-Art. 321bis 235
 
+240
+
+SR 220
+
+115
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+3. Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
+Art. 321bis 241
 Berufsgeheimnis
-in der
-medizinischen
-Forschung
+in der medizinischen Forschung
 
 1 Wer ein Berufsgeheimnis unbefugterweise offenbart, das er durch
 
@@ -6476,20 +7198,6 @@ die Forschungsinteressen gegenüber den Geheimhaltungsinteressen überwiegen.
 4 Die Kommission verbindet die Bewilligung mit Auflagen zur Siche-
 
 rung des Datenschutzes. Sie veröffentlicht die Bewilligung.
-
-234
-235
-
-SR 220
-Eingefügt durch Anhang Ziff. 4 des BG vom 19. Juni 1992 über den Datenschutz,
-in Kraft seit 1. Juli 1993 (SR 235.1).
-
-111
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 5 Sind die schutzwürdigen Interessen der Berechtigten nicht gefährdet
 
 und werden die Personendaten zu Beginn der Forschung anonymisiert,
@@ -6499,17 +7207,32 @@ Vereinfachungen vorsehen.
 7 Der Bundesrat wählt den Präsidenten und die Mitglieder der Kom-
 
 mission. Er regelt ihre Organisation und ordnet das Verfahren.
-Art. 321ter 236
+Art. 321ter 242
 Verletzung des
 Post- und
 Fernmeldegeheimnisses
+
+241
 
 1 Wer als Beamter, Angestellter oder Hilfsperson einer Organisation,
 
 die Post- oder Fernmeldedienste erbringt, einem Dritten Angaben über
 den Post-, Zahlungs- oder den Fernmeldeverkehr der Kundschaft
 macht, eine verschlossene Sendung öffnet oder ihrem Inhalt nachforscht, oder einem Dritten Gelegenheit gibt, eine solche Handlung zu
-begehen, wird mit Gefängnis oder Busse bestraft.
+begehen, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
+bestraft.
+
+Eingefügt durch Anhang Ziff. 4 des BG vom 19. Juni 1992 über den Datenschutz,
+in Kraft seit 1. Juli 1993 (SR 235.1).
+242 Eingefügt durch Anhang Ziff. 2 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 784.10).
+
+116
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
 2 Ebenso wird bestraft, wer eine nach Absatz 1 zur Geheimhaltung
 
 verpflichtete Person durch Täuschung veranlasst, die Geheimhaltungspflicht zu verletzen.
@@ -6523,7 +7246,7 @@ von Schäden erforderlich ist.
 5 Vorbehalten bleiben Artikel 179octies sowie die eidgenössischen und
 
 kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
-Art. 322237
+Art. 322243
 Verletzung
 der Auskunftspflicht der
 Medien
@@ -6531,7 +7254,7 @@ Medien
 1 Medienunternehmen
 
 sind verpflichtet, jeder Person auf Anfrage
-unverzüglich und schriftlich ihren Sitz sowie die Identität des Verantwortlichen (Art. 27 Abs. 2 und 3) bekannt zu geben.
+unverzüglich und schriftlich ihren Sitz sowie die Identität des Verantwortlichen (Art. 28 Abs. 2 und 3) bekannt zu geben.244
 
 2 Zeitungen und Zeitschriften müssen zudem in einem Impressum den
 
@@ -6540,32 +7263,44 @@ Unternehmungen sowie den verantwortlichen Redaktor angeben. Ist
 ein Redaktor nur für einen Teil der Zeitung oder Zeitschrift verantwortlich, so ist er als verantwortlicher Redaktor dieses Teils
 anzugeben. Für jeden Teil einer solchen Zeitung oder Zeitschrift muss
 ein verantwortlicher Redaktor angegeben werden.
-236
-
-Eingefügt durch Anhang Ziff. 2 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (SR 784.10).
-237 Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
-(AS 1998 852 856; BBl 1996 IV 525).
-
-112
-
-311.0
-
-Bundesgesetz
-
 3 Bei Verstössen gegen die Vorschriften dieses Artikels wird der Leiter
 
 des Medienunternehmens mit Busse bestraft. Ein Verstoss liegt auch
-vor, wenn eine vorgeschobene Person als verantwortlich für die Veröffentlichung (Art. 27 Abs. 2 und 3) angegeben wird.
-Art. 322bis 238
-Nichtverhinderung einer
+vor, wenn eine vorgeschobene Person als verantwortlich für die Veröffentlichung (Art. 28 Abs. 2 und 3) angegeben wird.245
+Art. 322bis 246
+Nichtverhinderung
+einer
 strafbaren
 Veröffentlichung
 
-Wer als Verantwortlicher nach Artikel 27 Absätze 2 und 3 eine Veröffentlichung, durch die eine strafbare Handlung begangen wird, vorsätzlich nicht verhindert, wird mit Gefängnis oder Busse bestraft.
-Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse.
+243
+244
+245
+246
+247
 
-Neunzehnter Titel:239 Bestechung
+Wer als Verantwortlicher nach Artikel 28 Absätze 2 und 3 eine Veröffentlichung,247 durch die eine strafbare Handlung begangen wird, vorsätzlich nicht verhindert, wird mit Freiheitsstrafe bis zu drei Jahren
+oder Geldstrafe bestraft. Handelt der Täter fahrlässig, so ist die Strafe
+Busse.
+
+Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
+(AS 1998 852 856; BBl 1996 IV 525).
+Fassung des Halbsatzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Fassung des Halbsatzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
+(AS 1998 852 856; BBl 1996 IV 525).
+Fassung des Halbsatzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+
+117
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Neunzehnter Titel:248 Bestechung
 Art. 322ter
 1. Bestechung
 schweizerischer
@@ -6578,7 +7313,7 @@ Dolmetscher, einem Schiedsrichter oder einem Angehörigen der
 Armee im Zusammenhang mit dessen amtlicher Tätigkeit für eine
 pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung zu dessen Gunsten oder zu Gunsten eines Dritten einen nicht
 gebührenden Vorteil anbietet, verspricht oder gewährt,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 Art. 322quater
 
 Sich bestechen
@@ -6588,21 +7323,9 @@ Wer als Mitglied einer richterlichen oder anderen Behörde, als Beamter, als amt
 Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende
 Handlung oder Unterlassung für sich oder einen Dritten einen nicht
 gebührenden Vorteil fordert, sich versprechen lässt oder annimmt,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-
-238
-
-Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
-(AS 1998 852 856; BBl 1996 IV 525).
-239 Eingefügt durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
-
-113
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 Art. 322quinquies
+
 Vorteilsgewährung
 
 Wer einem Mitglied einer richterlichen oder anderen Behörde, einem
@@ -6610,17 +7333,26 @@ Beamten, einem amtlich bestellten Sachverständigen, Übersetzer oder
 Dolmetscher, einem Schiedsrichter oder einem Angehörigen der
 Armee im Hinblick auf die Amtsführung einen nicht gebührenden
 Vorteil anbietet, verspricht oder gewährt,
-wird mit Gefängnis oder Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Art. 322sexies
 
 Vorteilsannahme
 
 Wer als Mitglied einer richterlichen oder anderen Behörde, als Beamter, als amtlich bestellter Sachverständiger, Übersetzer oder Dolmetscher oder als Schiedsrichter im Hinblick auf die Amtsführung einen
-nicht gebührenden Vorteil fordert, sich versprechen lässt oder
-annimmt,
-wird mit Gefängnis oder Busse bestraft.
-Art. 322septies
+nicht gebührenden Vorteil fordert, sich versprechen lässt oder annimmt,
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
+248
+
+118
+
+Eingefügt durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+Art. 322septies
 2. Bestechung
 fremder Amtsträger
 
@@ -6631,50 +7363,49 @@ Armee, die für einen fremden Staat oder eine internationale Organisation tätig
 eine pflichtwidrige oder eine im Ermessen stehende Handlung oder
 Unterlassung zu dessen Gunsten oder zu Gunsten eines Dritten einen
 nicht gebührenden Vorteil anbietet, verspricht oder gewährt,
-wer als Mitglied einer richterlichen oder anderen Behörde, als Beamter, als amtlich bestellter Sachverständiger, Übersetzer oder Dolmetscher, als Schiedsrichter oder als Angehöriger der Armee eines
-fremden Staates oder einer internationalen Organisation im Zusammenhang mit seiner amtlichen Tätigkeit für eine pflichtwidrige oder
-eine im Ermessen stehende Handlung oder Unterlassung für sich oder
-einen Dritten einen nicht gebührenden Vorteil fordert, sich versprechen lässt oder annimmt,240
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+wer als Mitglied einer richterlichen oder anderen Behörde, als Beamter, als amtlich bestellter Sachverständiger, Übersetzer oder Dolmetscher, als Schiedsrichter oder als Angehöriger der Armee eines fremden Staates oder einer internationalen Organisation im Zusammenhang
+mit seiner amtlichen Tätigkeit für eine pflichtwidrige oder eine im
+Ermessen stehende Handlung oder Unterlassung für sich oder einen
+Dritten einen nicht gebührenden Vorteil fordert, sich versprechen lässt
+oder annimmt,249
+wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 Art. 322octies
 
 3. Gemeinsame
 Bestimmungen
 
-240
-
-114
-
-1. Sind sowohl die Schwere der Tat wie auch die Schuld derart gering,
-dass eine Strafe unangemessen wäre, so sieht die zuständige Behörde
-von der Strafverfolgung, der Überweisung an das Gericht oder der
-Bestrafung ab.
-
-Par. eingefügt durch Art. 2 Ziff. 2 des BB vom 7. Okt. 2005 über die Genehmigung und
-die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über
-Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371 2374; BBl 2004 6983).
-
-311.0
-
-Bundesgesetz
-
+1. ...250
 2. Keine nicht gebührenden Vorteile sind dienstrechtlich erlaubte
 sowie geringfügige, sozial übliche Vorteile.
 3. Amtsträgern gleichgestellt sind Private, die öffentliche Aufgaben
 erfüllen.
 
-Zwanzigster Titel:241
+249
+
+Par. eingefügt durch Art. 2 Ziff. 2 des BB vom 7. Okt. 2005 über die Genehmigung und
+die Umsetzung des Strafrechtsübereinkommens und des Zusatzprotokolls des Europarates
+über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371 2374; BBl 2004 6983).
+250 Aufgehoben durch Ziff. II 2 des BG vom 13. Dez. 2002, mit Wirkung seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+
+119
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Zwanzigster Titel:251
 Übertretungen bundesrechtlicher Bestimmungen
-Art. 323242
+Art. 323252
 Ungehorsam des
 Schuldners im
 Betreibungs- und
 Konkursverfahren
 
-Mit Haft oder Busse wird bestraft:
+Mit Busse wird bestraft:
 1. der Schuldner, der einer Pfändung oder der Aufnahme eines Güterverzeichnisses, die ihm gemäss Gesetz angekündigt worden sind,
 weder selbst beiwohnt noch sich dabei vertreten lässt (Art. 91 Abs. 1
-Ziff. 1, 163 Abs. 2 und 345 Abs. 1243 SchKG244);
+Ziff. 1, 163 Abs. 2 und 345 Abs. 1253 SchKG254);
 2. der Schuldner, der seine Vermögensgegenstände, auch wenn sie
 sich nicht in seinem Gewahrsam befinden, sowie seine Forderungen
 und Rechte gegenüber Dritten nicht so weit angibt, als dies zu einer
@@ -6682,11 +7413,11 @@ genügenden Pfändung oder zum Vollzug eines Arrestes nötig ist
 (Art. 91 Abs. 1 Ziff. 2 und 275 SchKG);
 3. der Schuldner, der seine Vermögensgegenstände, auch wenn sie
 sich nicht in seinem Gewahrsam befinden, sowie seine Forderungen
-und Rechte gegenüber Dritten bei Aufnahme eines Güterverzeichnisses nicht vollständig angibt (Art. 163 Abs. 2, 345 Abs. 1245 SchKG);
+und Rechte gegenüber Dritten bei Aufnahme eines Güterverzeichnisses nicht vollständig angibt (Art. 163 Abs. 2, 345 Abs. 1255 SchKG);
 4. der Schuldner, der dem Konkursamt nicht alle seine Vermögensgegenstände angibt und zur Verfügung stellt (Art. 222 Abs. 1 SchKG);
 5. der Schuldner, der während des Konkursverfahrens nicht zur Verfügung der Konkursverwaltung steht, wenn er dieser Pflicht nicht durch
 besondere Erlaubnis enthoben wurde (Art. 229 Abs. 1 SchKG).
-Art. 324246
+Art. 324256
 
 Ungehorsam
 dritter Personen
@@ -6694,34 +7425,36 @@ im Betreibungs-,
 Konkurs- und
 Nachlassverfahren
 
-241
-242
-243
-244
-245
-246
-
 Mit Busse wird bestraft:
 1. die erwachsene Person, die dem Konkursamt nicht alle Vermögensstücke eines gestorbenen oder flüchtigen Schuldners, mit dem sie in
+gemeinsamem Haushalt gelebt hat, angibt und zur Verfügung stellt
+(Art. 222 Abs. 2 SchKG257);
+2. wer sich binnen der Eingabefrist nicht als Schuldner des Konkursiten anmeldet (Art. 232 Abs. 2 Ziff. 3 SchKG);
+
+251
+252
+253
+254
+255
+256
+257
+
+120
 
 Ursprünglich 19. Tit.
 Fassung gemäss Anhang Ziff. 8 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Richtig: Art. 341 Abs. 1.
+Heute: Art. 341 Abs. 1.
 SR 281.1
-Richtig: Art. 341 Abs. 1.
+Heute: Art. 341 Abs. 1.
 Fassung gemäss Anhang Ziff. 8 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
+SR 281.1
 
-115
+Zweites Buch: Besondere Bestimmungen
 
 311.0
 
-Schweizerisches Strafgesetzbuch
-
-gemeinsamem Haushalt gelebt hat, angibt und zur Verfügung stellt
-(Art. 222 Abs. 2 SchKG247);
-2. wer sich binnen der Eingabefrist nicht als Schuldner des Konkursiten anmeldet (Art. 232 Abs. 2 Ziff. 3 SchKG);
 3. wer Sachen des Schuldners als Pfandgläubiger oder aus andern
 Gründen besitzt und sie dem Konkursamt binnen der Eingabefrist
 nicht zur Verfügung stellt (Art. 232 Abs. 2 Ziff. 4 SchKG);
@@ -6732,17 +7465,16 @@ Liquidatoren nach Ablauf der Verwertungsfrist nicht abliefert
 Artikeln 57a Absatz 1, 91 Absatz 4, 163 Absatz 2, 222 Absatz 4 und
 345 Absatz 1 des SchKG verletzt.
 Art. 325
-Ordnungswidrige Führung
-der Geschäftsbücher
+Ordnungswidrige Führung der
+Geschäftsbücher
 
 Wer vorsätzlich oder fahrlässig der gesetzlichen Pflicht, Geschäftsbücher ordnungsmässig zu führen, nicht nachkommt,
 wer vorsätzlich oder fahrlässig der gesetzlichen Pflicht, Geschäftsbücher, Geschäftsbriefe und Geschäftstelegramme aufzubewahren,
 nicht nachkommt,
-wird mit Haft oder mit Busse bestraft.
-Art. 325bis 248
+wird mit Busse bestraft.
+Art. 325bis 258
 
-Widerhandlungen
-gegen die
+Widerhandlungen gegen die
 Bestimmungen
 zum Schutz der
 Mieter von
@@ -6752,47 +7484,35 @@ Geschäftsräumen
 Wer den Mieter unter Androhung von Nachteilen, insbesondere der
 späteren Kündigung des Mietverhältnisses, davon abhält oder abzuhalten versucht, Mietzinse oder sonstige Forderungen des Vermieters
 anzufechten,
-wer dem Mieter kündigt, weil dieser die ihm nach dem Obligationenrecht249 zustehenden Rechte wahrnimmt oder wahrnehmen will,
+wer dem Mieter kündigt, weil dieser die ihm nach dem Obligationenrecht259 zustehenden Rechte wahrnimmt oder wahrnehmen will,
 wer Mietzinse oder sonstige Forderungen nach einem gescheiterten
 Einigungsversuch oder nach einem richterlichen Entscheid in unzulässiger Weise durchsetzt oder durchzusetzen versucht,
-wird auf Antrag des Mieters mit Haft oder mit Busse bestraft.
+wird auf Antrag des Mieters mit Busse bestraft.
+Art. 326260
 
-247
-248
-
-SR 281.1
-Eingefügt durch Ziff. II Art. 4 des BG vom 15. Dez. 1989 über die Änderung des OR
-(Miete und Pacht), in Kraft seit 1. Juli 1990 (SR 220 am Schluss, SchlB zu den Tit. VIII
-und VIIIbis).
-249 SR 220
-
-116
-
-311.0
-
-Bundesgesetz
-
-Art. 326250
 Anwendung auf
 juristische
 Personen,
 Handelsgesellschaften
 und Einzelfirmen
-1. im Falle der
-Artikel 323–325
+1. ...
 
-Handelt jemand
-als Organ oder als Mitglied eines Organs einer juristischen Person,
-als Mitarbeiter einer juristischen Person oder einer Gesellschaft, dem
-eine vergleichbare selbständige Entscheidungsbefugnis in seinem
-Tätigkeitsbereich zukommt, oder
-ohne Organ, Mitglied eines Organs oder Mitarbeiter zu sein, als tatsächlicher Leiter einer juristischen Person oder Gesellschaft,
-so sind die Artikel 323–325, nach welchen besondere persönliche
-Merkmale die Strafbarkeit begründen oder erhöhen, auch auf die
-genannten Personen anzuwenden, wenn diese Merkmale nicht bei
-ihnen persönlich, sondern bei der juristischen Person oder der Gesellschaft vorliegen.
-Art. 326bis 251
+258
 
+Eingefügt durch Ziff. II Art. 4 des BG vom 15. Dez. 1989 über die Änderung des OR
+(Miete und Pacht), in Kraft seit 1. Juli 1990 (SR 220 am Schluss, SchlB zu den Tit. VIII
+und VIIIbis).
+259 SR 220
+260 Aufgehoben durch Ziff. II 3 des BG vom 13. Dez. 2002, mit Wirkung seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+
+121
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 326bis 261
 2. im Falle von
 Artikel 325bis
 
@@ -6809,22 +7529,7 @@ erhält und, obgleich es ihm möglich wäre, es unterlässt, sie abzuwenden oder
 
 eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so findet
 Absatz 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen oder Liquidatoren Anwendung.
-
-250
-
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2290 2307; BBl 1991 II 969).
-251 Eingefügt durch Ziff. II Art. 4 des BG vom 15. Dez. 1989 über die Änderung des OR
-(Miete und Pacht), in Kraft seit 1. Juli 1990 (SR 220 am Schluss, SchlB zu den Tit. VIII
-und VIIIbis).
-
-117
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Art. 326ter 252
+Art. 326ter 262
 Übertretung
 firmenrechtlicher
 Bestimmungen
@@ -6837,18 +7542,34 @@ irreführende Bezeichnung verwendet,
 wer für ein im Handelsregister nicht eingetragenes ausländisches
 Unternehmen den Eindruck erweckt, der Sitz des Unternehmens oder
 eine Geschäftsniederlassung befinde sich in der Schweiz,
-wird mit Haft oder mit Busse bestraft.
-Art. 326quater 253
+wird mit Busse bestraft.
+Art. 326quater 263
 
 Unwahre Auskunft durch eine
 Personalvorsorgeeinrichtung
 
-Wer als Organ einer Personalvorsorgeeinrichtung gesetzlich verpflichtet ist, Begünstigten oder Aufsichtsbehörden Auskunft zu erteilen und
-keine oder eine unwahre Auskunft erteilt, wird mit Haft oder mit
-Busse bestraft.
-Art. 327254
-Art. 328
+261
 
+Wer als Organ einer Personalvorsorgeeinrichtung gesetzlich verpflichtet ist, Begünstigten oder Aufsichtsbehörden Auskunft zu erteilen und
+keine oder eine unwahre Auskunft erteilt, wird mit Busse bestraft.
+
+Eingefügt durch Ziff. II Art. 4 des BG vom 15. Dez. 1989 über die Änderung des OR
+(Miete und Pacht), in Kraft seit 1. Juli 1990 (SR 220 am Schluss, SchlB zu den Tit. VIII
+und VIIIbis).
+262 Eingefügt durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2290; BBl 1991 II 969).
+Fassung gemäss Anhang Ziff. 5 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (SR 221.301).
+263 Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 2290 2307; BBl 1991 II 969).
+
+122
+
+Zweites Buch: Besondere Bestimmungen
+
+311.0
+
+Art. 327264
+Art. 328
 Nachmachen
 von Postwertzeichen ohne
 Fälschungsabsicht
@@ -6857,7 +7578,7 @@ Fälschungsabsicht
 nachgemacht in Verkehr zu bringen, ohne die einzelnen Stücke als
 Nachmachungen kenntlich zu machen,
 wer solche Nachmachungen einführt, feilhält oder in Verkehr bringt,
-wird mit Haft oder mit Busse bestraft.
+wird mit Busse bestraft.
 2. Die Nachmachungen werden eingezogen.
 Art. 329
 
@@ -6865,30 +7586,14 @@ Verletzung
 militärischer
 Geheimnisse
 
-252
-
 1. Wer unrechtmässig
 in Anstalten oder andere Örtlichkeiten eindringt, zu denen der Zutritt
 von der Militärbehörde verboten ist,
-
-Eingefügt durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2290; BBl 1991 II 969).
-Fassung gemäss Anhang Ziff. 5 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (SR 221.301).
-253 Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2290 2307; BBl 1991 II 969).
-254 Aufgehoben durch Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die
-Zahlungsmittel (SR 941.10).
-
-118
-
-311.0
-
-Bundesgesetz
-
 militärische Anstalten oder Gegenstände abbildet, oder solche Abbildungen vervielfältigt oder veröffentlicht,
-wird mit Haft oder mit Busse bestraft.
+wird mit Busse bestraft.
 2. Versuch und Gehilfenschaft sind strafbar.
 Art. 330
+
 Handel mit
 militärisch
 beschlagnahmtem Material
@@ -6896,7 +7601,7 @@ beschlagnahmtem Material
 Wer Gegenstände, die von der Heeresverwaltung zum Zwecke der
 Landesverteidigung beschlagnahmt oder requiriert worden sind,
 unrechtmässig verkauft oder erwirbt, zu Pfand gibt oder nimmt, verbraucht, beiseiteschafft, zerstört oder unbrauchbar macht, wird mit
-Haft bis zu einem Monat oder mit Busse bestraft.
+Busse bestraft.265
 Art. 331
 
 Unbefugtes
@@ -6905,23 +7610,37 @@ militärischen
 Uniform
 
 Wer unbefugt die Uniform des schweizerischen Heeres trägt, wird mit
-Haft bis zu acht Tagen oder mit Busse bestraft.
-Art. 332255
+Busse bestraft.266
 
+264
+
+Aufgehoben durch Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die
+Zahlungsmittel (SR 941.10).
+265 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+266 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+
+123
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 332267
 Nichtanzeigen
 eines Fundes
 
 Wer beim Fund oder bei der Zuführung einer Sache nicht die in den
-Artikeln 720 Absatz 2, 720a und 725 Absatz 1 des Zivilgesetzbuches256 vorgeschriebene Anzeige erstattet, wird mit Busse bestraft.
+Artikeln 720 Absatz 2, 720a und 725 Absatz 1 des Zivilgesetzbuches268 vorgeschriebene Anzeige erstattet, wird mit Busse bestraft.
 
-Drittes Buch: Einführung und Anwendung des Gesetzes
+Drittes Buch:269 Einführung und Anwendung des Gesetzes
 Erster Titel:
 Verhältnis dieses Gesetzes zu andern Gesetzen des Bundes
 und zu den Gesetzen der Kantone
 Art. 333
-1. Bundesgesetze.
 Anwendung des
-allgemeinen
+Allgemeinen
 Teils auf andere
 Bundesgesetze
 
@@ -6930,40 +7649,61 @@ Bundesgesetze
 die in andern Bundesgesetzen mit Strafe bedroht sind, insoweit
 Anwendung, als diese Bundesgesetze nicht selbst Bestimmungen
 aufstellen.
-2 Ist in einem andern Bundesgesetze die Tat mit Freiheitsstrafe von
-
-mehr als drei Monaten bedroht, so finden die allgemeinen Bestimmungen über die Verbrechen und die Vergehen Anwendung, andernfalls
-die allgemeinen Bestimmungen über die Übertretungen, wobei, statt
-auf Gefängnis, auf Haft zu erkennen ist.
-
-255
-
-Fassung gemäss Ziff. III des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
-1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
-256 SR 210
-
-119
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-3 Die in andern Bundesgesetzen unter Strafe gestellten Übertretungen
-
-sind strafbar, auch wenn sie fahrlässig begangen werden, sofern nicht
-nach dem Sinne der Vorschrift nur die vorsätzliche Begehung mit
-Strafe bedroht ist.
-4 Die
-
-Begnadigung richtet sich stets nach den Vorschriften dieses
-Gesetzes.
-
-5 Bis zu ihrer Anpassung gilt in anderen Bundesgesetzen:
+2 In den anderen Bundesgesetzen werden ersetzt:
 
 a.
 
-Die Verfolgungsverjährungsfristen für Verbrechen und Vergehen werden um die Hälfte und die Verfolgungsverjährungsfristen für Übertretungen um das Doppelte der ordentlichen Dauer
-erhöht.
+Zuchthaus durch Freiheitsstrafe von mehr als einem Jahr;
+
+b.
+
+Gefängnis durch Freiheitsstrafe bis zu drei Jahren oder Geldstrafe;
+
+c.
+
+Gefängnis unter sechs Monaten durch Geldstrafe, wobei einem
+Monat Freiheitsstrafe 30 Tagessätze Geldstrafe zu höchstens
+3000 Franken entsprechen.
+
+3 Wird Haft oder Busse oder Busse allein als Höchststrafe angedroht,
+
+so liegt eine Übertretung vor. Die Artikel 106 und 107 sind anwendbar. Vorbehalten bleibt Artikel 8 des Bundesgesetzes vom 22. März
+1974270 über das Verwaltungsstrafrecht. Eine Übertretung ist die Tat
+auch dann, wenn sie in einem anderen Bundesgesetz, welches vor
+1942 in Kraft getreten ist, mit einer Gefängnisstrafe bedroht ist, die
+drei Monate nicht übersteigt.
+4 Vorbehalten sind die von Absatz 2 abweichenden Strafdauern und
+
+Artikel 41 sowie die von Artikel 106 abweichenden Bussenbeträge.
+5 Droht ein anderes Bundesgesetz für ein Verbrechen oder Vergehen
+
+Busse an, so ist Artikel 34 anwendbar. Von Artikel 34 abweichende
+Bemessungsregeln sind nicht anwendbar. Vorbehalten bleibt Artikel 8
+des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht. Ist die Busse auf eine Summe unter 1 080 000 Franken begrenzt,
+267
+
+Fassung gemäss Ziff. III des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
+1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+268 SR 210
+269 Fassung gemäss Ziff. III des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+270 SR 313.0
+
+124
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+311.0
+
+so fällt diese Begrenzung dahin. Ist die angedrohte Busse auf eine
+Summe über 1 080 000 Franken begrenzt, so wird diese Begrenzung
+beibehalten. In diesem Fall ergibt der bisher angedrohte Bussenhöchstbetrag geteilt durch 3000 die Höchstzahl der Tagessätze.
+6 Bis zu ihrer Anpassung gilt in anderen Bundesgesetzen:
+
+a.
+
+Die Verfolgungsverjährungsfristen für Verbrechen und Vergehen werden um die Hälfte und die Verfolgungsverjährungsfristen für Übertretungen um das Doppelte der ordentlichen
+Dauer erhöht.
 
 b.
 
@@ -6972,223 +7712,135 @@ ein Jahr betragen, werden um die ordentliche Dauer verlängert.
 
 c.
 
-Die Regeln über die Unterbrechung und das Ruhen der Verfolgungsverjährung werden aufgehoben. Vorbehalten bleibt Artikel 11 Absatz 3 des Bundesgesetzes vom 22. März 1974257
-über das Verwaltungsstrafrecht.
+Die Regeln über die Unterbrechung und das Ruhen der Verfolgungsverjährung werden aufgehoben. Vorbehalten bleibt Artikel 11 Absatz 3 des Bundesgesetzes vom 22. März 1974 über
+das Verwaltungsstrafrecht.
 
 d.
 
 Die Verfolgungsverjährung tritt nicht mehr ein, wenn vor
-Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist.258
-
-Art. 334
-Verweisungen
-auf aufgehobene
-Bestimmungen
-
-Wird in Bundesvorschriften auf Bestimmungen verwiesen, die durch
-dieses Gesetz aufgehoben werden, so sind diese Verweisungen auf die
-entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
-Art. 335
-
-2. Gesetze der
-Kantone.
-Polizei- und
-Verwaltungsstrafrecht.
-Steuerstrafrecht
-
-1. Den Kantonen bleibt die Gesetzgebung über das Übertretungsstrafrecht insoweit vorbehalten, als es nicht Gegenstand der Bundesgesetzgebung ist.
-Sie sind befugt, die Übertretung kantonaler Verwaltungs- und Prozessvorschriften mit Strafe zu bedrohen.
-2. Die Kantone sind befugt, Strafbestimmungen zum Schutze des kantonalen Steuerrechts aufzustellen.
-
-257
-258
-
-120
-
-SR 313.0
-Eingefügt durch Ziff. I des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
-in Kraft seit 1. Okt. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
-
-311.0
-
-Bundesgesetz
-
-Zweiter Titel:
-Verhältnis dieses Gesetzes zum bisherigen Recht
-Art. 336
-Vollziehung
-früherer Strafurteile
-
-Die Vollziehung von Strafurteilen, die auf Grund der bisherigen Strafgesetze ergangen sind, unterliegt folgenden Beschränkungen:
-a.
-
-Wenn dieses Gesetz die Tat, für welche die Verurteilung
-erfolgt ist, nicht mit Strafe bedroht, so darf die Strafe nicht
-mehr vollzogen werden.
-
-b.
-
-Ein Todesurteil darf nach dem Inkrafttreten dieses Gesetzes
-nicht mehr vollstreckt werden; die Todesstrafe ist in einem
-solchen Falle von Rechtes wegen in lebenslängliche Zuchthausstrafe umgewandelt.
-
-c.
-
-Wenn ein Gefangener vor dem Inkrafttreten dieses Gesetzes in
-mehreren Kantonen oder von mehreren Gerichten desselben
-Kantons zu Freiheitsstrafen verurteilt worden ist und beim
-Inkrafttreten dieses Gesetzes von den verhängten Freiheitsstrafen noch mehr als fünf Jahre zu verbüssen hätte, so setzt das
-Bundesgericht auf sein Gesuch eine Gesamtstrafe gemäss
-Artikel 68 fest. Das Bundesgericht überträgt die Vollziehung
-dieser Gesamtstrafe einem Kanton und legt den dadurch entlasteten Kantonen nach freiem Ermessen einen Kostenbeitrag
-auf.
-
-d.
-
-Wenn ein Gefangener zur Zeit des Inkrafttretens dieses Gesetzes seine Strafe verbüsst und eines andern, vor diesem Zeitpunkte verübten, mit Freiheitsstrafe bedrohten Verbrechens
-oder Vergehens schuldig erklärt wird, so spricht der Richter,
-der das Urteil fällt, eine Gesamtstrafe aus und rechnet dem
-Verurteilten die auf Grund des ersten Urteils verbüsste Strafzeit an.
+Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist.
 
 e.
 
-Die Bestimmungen dieses Gesetzes über die bedingte Entlassung finden auch auf Verurteilte Anwendung, die vor dem
-Inkrafttreten dieses Gesetzes bestraft worden sind.
+Die Vollstreckungsverjährungsfristen für Strafen bei Verbrechen und Vergehen werden beibehalten, und diejenigen für
+Strafen bei Übertretungen werden um die Hälfte verlängert.
 
-Art. 337
-Verjährung
+f.
 
-1 Die Bestimmungen dieses Gesetzes über die Verfolgungs- und die
+Die Bestimmungen über das Ruhen der Vollstreckungsverjährung werden beibehalten, und diejenigen über die Unterbrechung werden aufgehoben.
 
-Vollstreckungsverjährung finden auch Anwendung, wenn eine Tat vor
-Inkrafttreten dieses Gesetzes verübt oder beurteilt worden ist und dieses Gesetz für den Täter das mildere ist.
-2 Der
+7 Die in andern Bundesgesetzen unter Strafe gestellten Übertretungen
 
-vor Inkrafttreten dieses Gesetzes abgelaufene Zeitraum wird
-angerechnet.
+sind strafbar, auch wenn sie fahrlässig begangen werden, sofern nicht
+nach dem Sinne der Vorschrift nur die vorsätzliche Begehung mit
+Strafe bedroht ist.
+Art. 334
+Verweisung auf
+aufgehobene
+Bestimmungen
 
-121
+Wird in Bundesvorschriften auf Bestimmungen verwiesen, die durch
+dieses Gesetz geändert oder aufgehoben werden, so sind diese Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes zu
+beziehen.
+
+Gesetze
+der Kantone
+
+1 Den Kantonen bleibt die Gesetzgebung über das Übertretungsstraf-
+
+Art. 335
+recht insoweit vorbehalten, als es nicht Gegenstand der Bundesgesetzgebung ist.
+2 Die Kantone sind befugt, die Widerhandlungen gegen das kantonale
+
+Verwaltungs- und Prozessrecht mit Sanktionen zu bedrohen.
+
+125
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-Art. 338
-Rehabilitation
-
-1 Die Rehabilitation richtet sich nach den Bestimmungen dieses Geset-
-
-zes auch bei Urteilen, die auf Grund der bisherigen Strafgesetze ausgefällt worden sind.
-2 Ebenso richtet sich die Löschung der Eintragung eines vor Inkrafttre-
-
-ten dieses Gesetzes ergangenen Urteils im Strafregister nach den
-Bestimmungen dieses Gesetzes.
-Art. 339
-Auf Antrag
-strafbare Handlungen
-
-1. Bei Handlungen, die nur auf Antrag strafbar sind, berechnet sich
-die Frist zur Antragstellung nach dem Gesetz, unter dessen Herrschaft
-die Tat verübt worden ist.
-2. Wenn für eine strafbare Handlung, die nach dem früheren Gesetze
-von Amtes wegen zu verfolgen war, dieses Gesetz einen Strafantrag
-erfordert, so läuft die Frist zur Stellung des Antrages vom Inkrafttreten
-dieses Gesetzes an.
-War die Verfolgung bereits eingeleitet, so wird sie nur auf Antrag
-fortgeführt.
-3. Wenn für eine Handlung, die nach dem frühern Gesetze nur auf
-Antrag strafbar war, dieses Gesetz die Verfolgung von Amtes wegen
-verlangt, so bleibt das Erfordernis des Strafantrages für strafbare
-Handlungen, die unter der Herrschaft des alten Gesetzes begangen
-wurden, bestehen.
-
-Dritter Titel:
+Zweiter Titel:
 Bundesgerichtsbarkeit und kantonale Gerichtsbarkeit
-Art. 340
+Art. 336
 1. Bundesgerichtsbarkeit.
 Umfang
 
-259
+1 Der Bundesgerichtsbarkeit unterstehen:
 
-1.259 Der Bundesgerichtsbarkeit unterstehen:
-die strafbaren Handlungen des ersten und vierten Titels sowie der
-Artikel 140, 156, 189 und 190, sofern sie gegen völkerrechtlich
-geschützte Personen, gegen Magistratspersonen des Bundes, gegen
-Mitglieder der Bundesversammlung, gegen den Bundesanwalt sowie
-dessen Stellvertreter gerichtet sind;260
+a.
 
-Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
-(AS 1982 1530 1534; BBl 1980 I 1241).
-260 Fassung gemäss Anhang Ziff. II 5 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit
-1. Dez. 2003 (SR 171.10).
+die strafbaren Handlungen des ersten und vierten Titels sowie
+der Artikel 140, 156, 189 und 190, sofern sie gegen völkerrechtlich geschützte Personen, gegen Magistratspersonen des
+Bundes, gegen Mitglieder der Bundesversammlung, gegen den
+Bundesanwalt sowie dessen Stellvertreter gerichtet sind;
 
-122
+b.
 
-311.0
+die strafbaren Handlungen der Artikel 137–141, 144, 160 und
+172ter, sofern sie Räumlichkeiten, Archive und Schriftstücke
+diplomatischer Missionen und konsularischer Posten betreffen;
 
-Bundesgesetz
+c.
 
-die strafbaren Handlungen der Artikel 137–141, 144, 160 und 172ter,
-sofern sie Räumlichkeiten, Archive und Schriftstücke diplomatischer
-Missionen und konsularischer Posten betreffen;261
-die Geiselnahme nach Artikel 185 zur Nötigung von Behörden des
-Bundes oder des Auslandes;
-die Verbrechen und Vergehen der Artikel 224–226ter;262
-die Verbrechen und Vergehen des zehnten Titels betreffend Metallgeld, Papiergeld und Banknoten, amtliche Wertzeichen und sonstige
-Zeichen des Bundes, Mass und Gewicht;
-die Verbrechen und Vergehen des elften Titels, sofern Urkunden des
-Bundes in Betracht kommen;
-die strafbaren Handlungen des Artikels 260bis sowie des dreizehnten
-bis fünfzehnten und des siebzehnten Titels, sofern sie gegen den Bund,
-die Behörden des Bundes, gegen den Volkswillen bei eidgenössischen
-Wahlen, Abstimmungen, Referendums- oder Initiativbegehren, gegen
-die Bundesgewalt oder gegen die Bundesrechtspflege gerichtet sind;
-ferner die Verbrechen und Vergehen des sechzehnten Titels und die
-von einem Behördemitglied oder Beamten des Bundes oder gegen den
-Bund verübten strafbaren Handlungen des achtzehnten und neunzehnten Titels und die Übertretungen der Artikel 329–331;263
-die politischen Verbrechen und Vergehen, die Ursache oder Folge von
-Unruhen sind, durch die eine bewaffnete eidgenössische Intervention
-veranlasst wird.
-2.264 Der Bundesgerichtsbarkeit unterstehen ferner die strafbaren
-Handlungen des zwölften Titelsbis.
-3.265 Die in besonderen Bundesgesetzen enthaltenen Vorschriften über
-die Zuständigkeit des Bundesstrafgerichts bleiben vorbehalten.
+die Geiselnahme nach Artikel 185 zur Nötigung von Behörden
+des Bundes oder des Auslandes;
 
-261
-262
-263
-264
-265
+d.271 die Verbrechen und Vergehen der Artikel 224–226ter;
+e.
 
-Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000
-(AS 2000 2725 2729; BBl 1999 5327).
+die Verbrechen und Vergehen des zehnten Titels betreffend
+Metallgeld, Papiergeld und Banknoten, amtliche Wertzeichen
+und sonstige Zeichen des Bundes, Mass und Gewicht;
+
+f.
+
+die Verbrechen und Vergehen des elften Titels, sofern Urkunden des Bundes, ausgenommen die Fahrausweise und Belege
+des Postzahlungsverkehrs, in Betracht kommen;
+
+g.
+
+die strafbaren Handlungen des Artikels 260bis sowie des dreizehnten bis fünfzehnten und des siebzehnten Titels, sofern sie
+gegen den Bund, die Behörden des Bundes, gegen den Volkswillen bei eidgenössischen Wahlen, Abstimmungen, Referendumsoder Initiativbegehren, gegen die Bundesgewalt oder gegen die
+Bundesrechtspflege gerichtet sind; ferner die Verbrechen und
+Vergehen des sechzehnten Titels und die von einem Behördemitglied oder Beamten des Bundes oder gegen den Bund verübten strafbaren Handlungen des achtzehnten und neunzehnten
+Titels und die Übertretungen der Artikel 329–331;
+
+h.
+
+die politischen Verbrechen und Vergehen, die Ursache oder
+Folge von Unruhen sind, durch die eine bewaffnete eidgenössische Intervention veranlasst wird.
+
+2 Der Bundesgerichtsbarkeit unterstehen ferner die strafbaren Hand-
+
+lungen des zwölften Titelsbis.
+3 Die in besonderen Bundesgesetzen enthaltenen Vorschriften über die
+
+Zuständigkeit des Bundesstrafgerichts bleiben vorbehalten.
+
+271
+
+126
+
 Fassung gemäss Anhang Ziff. II 2 des Kernenergiegesetzes vom 21. März 2003, in Kraft
 seit 1. Febr. 2005 (SR 732.1).
-Fassung gemäss Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
-Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000
-(AS 2000 2725 2729; BBl 1999 5327).
-Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2725; BBl 1999 5327).
-Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
 
-123
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 311.0
 
-Schweizerisches Strafgesetzbuch
-
-Art. 340bis 266
+Art. 337
 Bei organisiertem Verbrechen,
 Finanzierung
 des Terrorismus
-und Wirtschaftskriminalität267
+und Wirtschaftskriminalität272
 
 1 Der Bundesgerichtsbarkeit unterstehen zudem die strafbaren Hand-
 
 lungen nach den Artikeln 260ter, 260quinquies, 305bis, 305ter und 322ter–
 322septies sowie die Verbrechen, die von einer kriminellen Organisation
 im Sinne von Artikel 260ter ausgehen, wenn die strafbaren Handlungen
-begangen wurden:268
+begangen wurden:273
 a.
 
 zu einem wesentlichen Teil im Ausland; oder
@@ -7214,81 +7866,59 @@ Bundesanwaltschaft um Übernahme des Verfahrens ersucht.
 3 Die Eröffnung des Ermittlungsverfahrens gemäss Absatz 2 begründet
 
 Bundesgerichtsbarkeit.
-Art. 341–342269
-Art. 343
+Art. 338
 2. Kantonale
 Gerichtsbarkeit
 
 Die kantonalen Behörden verfolgen und beurteilen nach den Verfahrensbestimmungen der kantonalen Gesetze die unter dieses Gesetz
 fallenden strafbaren Handlungen, soweit sie nicht der Bundesgerichtsbarkeit unterstehen.
-Art. 344
-1. ...270
-2. ...271
 
-266
-
-267
-268
-269
-270
-
-271
-
-124
-
-Eingefügt durch Ziff. I des BG vom 22. Dez. 1999 (Schaffung neuer
-Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und
-Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529).
-Fassung gemäss Ziff. I 1 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
-in Kraft seit 1. Okt. 2003 (AS 2003 3043 3047; BBl 2002 5390).
-Fassung gemäss Ziff. I 1 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
-in Kraft seit 1. Okt. 2003 (AS 2003 3043 3047; BBl 2002 5390).
-Aufgehoben durch Ziff. I 2 des BG vom 8. Okt. 1999 über die Abschaffung der
-Bundesassisen (AS 2000 505; BBl 1999 7922).
-Aufgehoben durch Ziff. I des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität) (AS 2001 3071; BBl 1998 1529).
-Aufgehoben durch Ziff. I 2 des BG vom 8. Okt. 1999 über die Abschaffung der
-Bundesassisen (AS 2000 505; BBl 1999 7922).
-
-311.0
-
-Bundesgesetz
-
-Vierter Titel:
-Die kantonalen Behörden. Ihre sachliche und örtliche
-Zuständigkeit. Rechtshilfe
-Art. 345
+Dritter Titel:
+Kantonale Behörden: Sachliche und örtliche Zuständigkeit,
+Verfahren
+Art. 339
 1. Sachliche
 Zuständigkeit
 
-1. Die Kantone bestimmen die Behörden, denen die Verfolgung und
+Die Kantone bestimmen die Behörden, denen die Verfolgung und
 Beurteilung der in diesem Gesetze vorgesehenen, der kantonalen
 Gerichtsbarkeit unterstellten strafbaren Handlungen obliegt.
-Die Beurteilung von Übertretungen kann auch einer Verwaltungsbehörde übertragen werden.
-2. Die Kantone bestimmen die Behörden, die den Beschluss des Richters auf Verwahrung, Behandlung oder Versorgung von Unzurechnungsfähigen oder vermindert Zurechnungsfähigen zu vollziehen oder
-diese Massnahmen aufzuheben haben.
-Art. 346
+Art. 340
 
 2. Örtliche
 Zuständigkeit.
 Gerichtsstand
-des Ortes der
-Begehung
+des Begehungsortes
 
 1 Für die Verfolgung und Beurteilung einer strafbaren Handlung sind
 
-die Behörden des Ortes zuständig, wo die strafbare Handlung ausgeführt wurde.272 Liegt nur der Ort, wo der Erfolg eingetreten ist oder
+die Behörden des Ortes zuständig, wo die strafbare Handlung ausgeführt wurde. Liegt nur der Ort, wo der Erfolg eingetreten ist oder
+
+272
+
+Fassung gemäss Ziff. I 1 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
+in Kraft seit 1. Okt. 2003 (AS 2003 3043 3047; BBl 2002 5390).
+273 Fassung gemäss Ziff. I 1 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
+in Kraft seit 1. Okt. 2003 (AS 2003 3043 3047; BBl 2002 5390).
+
+127
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 eintreten sollte, in der Schweiz, so sind die Behörden dieses Ortes
 zuständig.
 2 Ist die strafbare Handlung an mehreren Orten ausgeführt worden,
 
 oder ist der Erfolg an mehreren Orten eingetreten, so sind die Behörden des Ortes zuständig, wo die Untersuchung zuerst angehoben
 wurde.
-Art. 347273
+Art. 341
 Gerichtsstand
 bei Delikten
 durch Medien
 
-1 Bei einer strafbaren Handlung im Inland nach Artikel 27 sind die
+1 Bei einer strafbaren Handlung im Inland nach Artikel 28 sind die
 
 Behörden des Ortes zuständig, an dem das Medienunternehmen seinen
 Sitz hat. Ist der Autor bekannt und hat er seinen Wohnort in der
@@ -7300,31 +7930,17 @@ Antragsberechtigte zwischen den beiden Gerichtsständen wählen.
 Ortes zuständig, an dem das Medienerzeugnis verbreitet wurde.
 Erfolgt die Verbreitung an mehreren Orten, so sind die Behörden des
 Ortes zuständig, an dem die Untersuchung zuerst angehoben wurde.
-
-272
-273
-
-AS 57 1328
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
-(AS 1998 852 856; BBl 1996 IV 525).
-
-125
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 3 Kann der Täter an keinem dieser Orte vor Gericht gestellt werden,
 
 weil sein Wohnortskanton die Zuführung verweigert, so sind die
-Behörden seines Wohnortes zuständig.
-Art. 348
+Behörden des Wohnortes zuständig.
+Art. 342
 Gerichtsstand
 bei strafbaren
-Handlungen im
-Auslande
+Handlungen
+im Ausland
 
-1 Ist die strafbare Handlung im Auslande verübt worden, oder ist der
+1 Ist die strafbare Handlung im Ausland begangen worden, oder ist der
 
 Ort der Begehung der Tat nicht zu ermitteln, so sind die Behörden des
 Ortes zuständig, wo der Täter wohnt. Hat der Täter keinen Wohnort in
@@ -7335,7 +7951,7 @@ Gerichtsstand an dem Orte, wo der Täter betreten wird, begründet.
 
 Kantons zuständig, der die Auslieferung veranlasst hat. Die kantonale
 Regierung bestimmt in diesem Falle die örtlich zuständige Behörde.
-Art. 349
+Art. 343
 Gerichtsstand
 der Teilnehmer
 
@@ -7346,65 +7962,117 @@ obliegt.
 2 Sind an der Tat mehrere als Mittäter beteiligt, so sind die Behörden
 
 des Ortes zuständig, wo die Untersuchung zuerst angehoben wurde.
-Art. 350
+
+128
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+311.0
+
+Art. 344
 Gerichtsstand
 bei Zusammentreffen mehrerer
 strafbarer
 Handlungen
 
-1. Wird jemand wegen mehrerer, an verschiedenen Orten verübter
-strafbarer Handlungen verfolgt, so sind die Behörden des Ortes, wo die
-mit der schwersten Strafe bedrohte Tat verübt worden ist, auch für die
-Verfolgung und die Beurteilung der andern Taten zuständig.
-Sind diese strafbaren Handlungen mit der gleichen Strafe bedroht, so
-sind die Behörden des Ortes zuständig, wo die Untersuchung zuerst
-angehoben wird.
-2. Ist jemand entgegen der Vorschrift über das Zusammentreffen mehrerer strafbarer Handlungen (Art. 68) von mehreren Gerichten zu mehreren Freiheitsstrafen verurteilt worden, so setzt das Gericht, das die
-schwerste Strafe ausgesprochen hat, auf Gesuch des Verurteilten eine
-Gesamtstrafe fest.
-Art. 350bis 274
+1 Wird jemand wegen mehrerer, an verschiedenen Orten begangener
 
+strafbarer Handlungen verfolgt, so sind die Behörden des Ortes, wo die
+mit der schwersten Strafe bedrohte Tat begangen worden ist, auch für
+die Verfolgung und die Beurteilung der anderen Taten zuständig. Sind
+diese strafbaren Handlungen mit der gleichen Strafe bedroht, so sind
+die Behörden des Ortes zuständig, wo die Untersuchung zuerst angehoben wird.
+2 Ist jemand entgegen der Vorschrift über das Zusammentreffen meh-
+
+rerer strafbarer Handlungen (Art. 49) von mehreren Gerichten zu
+mehreren Freiheitsstrafen verurteilt worden, so setzt das Gericht, das
+die schwerste Strafe ausgesprochen hat, auf Gesuch des Verurteilten
+eine Gesamtstrafe fest.
+Art. 344a274
 Gerichtsstand
 bei selbständiger
 Einziehung
 
-274
-
-126
-
 1 Selbständige Einziehungen sind am Ort durchzuführen, an dem sich
 
 die einzuziehenden Gegenstände oder Vermögenswerte befinden.
-
-Eingefügt durch Anhang Ziff. 1 des BG vom 19. März 2004 über die Teilung
-eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
-
-311.0
-
-Bundesgesetz
-
 2 Befinden sich die einzuziehenden Gegenstände oder Vermögenswer-
 
 te in mehreren Kantonen und hängen sie auf Grund der gleichen strafbaren Handlung oder der gleichen Täterschaft zusammen, so sind die
 Behörden des Ortes zuständig, an dem das Einziehungsverfahren
 zuerst angehoben wurde.
-Art. 351275
+Art. 345
 Streitiger
 Gerichtsstand
 
 Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so
 bezeichnet das Bundesstrafgericht den Kanton, der zur Verfolgung und
-Beurteilung berechtigt und verpflichtet ist.276
-Art. 351bis 277
+Beurteilung berechtigt und verpflichtet ist.
 
-2a Amtshilfe
-im Bereich der
-Polizei
+3. Verfahren.
+Verfahren der
+kantonalen
+Strafbehörden
+
+1 Die Kantone bestimmen das Verfahren vor den kantonalen Behör-
+
+Art. 346
+den.
+2 Vorbehalten sind die Bestimmungen dieses und anderer Bundesgeset-
+
+ze.
+
+274
+
+Eingefügt durch Anhang Ziff. 1 des BG vom 19. März 2004 über die Teilung
+eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
+
+129
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 347
+Parlamentarische 1 Die Bestimmungen des Verantwortlichkeitsgesetzes vom 14. März
+Immunität.
+1958275 und des Garantiegesetzes vom 26. März 1934276 bleiben
+Strafverfolgung
+gegen Mitglieder vorbehalten.
+der obersten
+Behörden
+2 Die Kantone bleiben berechtigt, Bestimmungen zu erlassen, wonach:
+
+a.
+
+die strafrechtliche Verantwortlichkeit der Mitglieder ihrer gesetzgebenden Behörden wegen Äusserungen in den Verhandlungen dieser Behörden aufgehoben oder beschränkt wird;
+
+b.
+
+die Strafverfolgung der Mitglieder ihrer obersten Vollziehungs- und Gerichtsbehörden wegen Verbrechen oder Vergehen im Amte vom Vorentscheid einer nicht richterlichen
+Behörde abhängig gemacht und die Beurteilung in solchen Fällen einer besonderen Behörde übertragen wird.
+
+Art. 348
+Schutz der
+persönlichen
+Geheimsphäre
+
+Jeder Kanton bezeichnet eine einzige richterliche Behörde zur Genehmigung der Überwachung nach Artikel 179octies.
+
+Vierter Titel: Amtshilfe und Rechtshilfe
+Art. 349
+1. Amtshilfe
+im Bereich
+der Polizei.
 a. Automatisiertes Fahndungssystem (RIPOL)
 
-1 Der Bund führt zusammen mit den Kantonen ein automatisiertes Per-
+275
+276
 
-sonen- und Sachfahndungssystem (RIPOL) zur Unterstützung von
+1 Der
+
+Bund führt zusammen mit den Kantonen ein automatisiertes
+Personen- und Sachfahndungssystem (RIPOL) zur Unterstützung von
 Behörden des Bundes und der Kantone bei der Erfüllung folgender
 gesetzlicher Aufgaben:
 a.
@@ -7423,11 +8091,23 @@ Ermittlung des Aufenthaltes vermisster Personen;
 d.
 
 Kontrolle von Fernhaltemassnahmen gegenüber Ausländern
-nach dem Bundesgesetz vom 26. März 1931278 über Aufenthalt und Niederlassung der Ausländer;
+nach dem Bundesgesetz vom 26. März 1931277 über Aufenthalt und Niederlassung der Ausländer;
 
 e.
 
 Bekanntgabe von Aberkennungen ausländischer Führerausweise;
+
+SR 170.32
+[BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226, 2000 273
+Anhang Ziff. I 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1]. Heute:
+des Parlamentsgesetzes vom 13. Dez. 2002 (SR 171.10).
+277 SR 142.20
+
+130
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+311.0
 
 f.
 
@@ -7435,38 +8115,20 @@ Ermittlung des Aufenthaltes von Führern von Motorfahrzeugen ohne Versicherungss
 
 g.
 
-Fahndung nach
+Fahndung nach abhanden gekommenen Fahrzeugen und
 Gegenständen;
 
-abhandengekommenen
-
-Fahrzeugen
-
-und
-
-275
-
-Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
-276 Siehe auch Art. 264 des BG vom 15. Juni 1934 über die Bundesstrafrechtspflege
-(SR 312.0)
-277 Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1988 1992; BBl 1990 III 1221).
-278 SR 142.20
-
-127
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
+h.278 Meldung von Personen, gegen die eine Ausreisebeschränkung
+nach Artikel 24c des Bundesgesetzes vom 21. März 1997279
+über Massnahmen zur Wahrung der inneren Sicherheit verfügt
+wurde.
 2 Folgende
 
 Behörden können im Rahmen von Absatz 1 über das
 RIPOL Ausschreibungen verbreiten:
 a.
 
-das Bundesamt für Polizei279;
+das Bundesamt für Polizei;
 
 b.
 
@@ -7474,12 +8136,15 @@ die Bundesanwaltschaft;
 
 c.
 
-die Zentralbehörde zur Behandlung internationaler Kindsentführungen;
+die Zentralbehörde zur Behandlung internationaler Kindesentführungen;
 
-d.280 das Bundesamt für Migration;
+d.
+
+das Bundesamt für Migration280;
+
 e.
 
-...281;
+...281
 
 f.
 
@@ -7528,25 +8193,11 @@ h.
 
 weiteren Justiz- und Verwaltungsbehörden.
 
-4 Der Bundesrat:
+278
 
-279
-
-a.
-
-regelt die Einzelheiten, insbesondere die Verantwortung für die
-Datenbearbeitung, die Kategorien der zu erfassenden Daten,
-die Aufbewahrungsdauer der Daten und die Zusammenarbeit
-mit den Kantonen;
-
-b.
-
-bestimmt die Behörden, welche Personendaten direkt ins
-RIPOL eingeben, solche direkt abfragen oder denen Personendaten im Einzelfall bekannt gegeben werden können;
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. II des BG vom 24. März 2006 (Gewaltpropaganda/Gewalt bei
+Sportveranstaltungen), in Kraft seit 1. Jan. 2007 (AS 2006 3703 3709; BBl 2005 5613).
+279 SR 120
 280 Fassung gemäss Ziff. I 3 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
 Bestimmungen infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft
 seit 1. Jan. 2005 (AS 2004 4655).
@@ -7554,141 +8205,177 @@ seit 1. Jan. 2005 (AS 2004 4655).
 Bestimmungen infolge der Zusammenlegung der Bundesämter IMES und BFF,
 mit Wirkung seit 1. Jan. 2005 (AS 2004 4655).
 
-128
+131
 
 311.0
 
-Bundesgesetz
+Schweizerisches Strafgesetzbuch
+
+4 Der Bundesrat:
+
+a.
+
+regelt die Einzelheiten, insbesondere die Verantwortung für
+die Datenbearbeitung, die Kategorien der zu erfassenden
+Daten, die Aufbewahrungsdauer der Daten und die Zusammenarbeit mit den Kantonen;
+
+b.
+
+bestimmt die Behörden, welche Personendaten direkt ins
+RIPOL eingeben, solche direkt abfragen oder denen Personendaten im Einzelfall bekannt gegeben werden können;
 
 c.
 
 regelt die Verfahrensrechte der betroffenen Personen, insbesondere die Einsicht in ihre Daten sowie deren Berichtigung,
 Archivierung und Vernichtung.
 
-Art. 351ter 282
+Art. 350
 b. Zusammenarbeit mit
-INTERPOL
+INTERPOL.
 Zuständigkeit
 
-1 Das Bundesamt für Polizei283 nimmt die Aufgaben eines Nationalen
+1 Das Bundesamt für Polizei nimmt die Aufgaben eines Nationalen
+
 Zentralbüros im Sinne der Statuten der Internationalen Kriminalpolizeilichen Organisation (INTERPOL) wahr.
 2 Es ist zuständig für die Informationsvermittlung zwischen den Straf-
 
 verfolgungsbehörden von Bund und Kantonen einerseits sowie den
 Nationalen Zentralbüros anderer Staaten und dem Generalsekretariat
 von INTERPOL andererseits.
-Art. 351quater 284
+Art. 351
 Aufgaben
 
-1 Das Bundesamt für Polizei285 vermittelt kriminalpolizeiliche Infor-
+1 Das Bundesamt für Polizei vermittelt kriminalpolizeiliche Informati-
 
-mationen zur Verfolgung von Straftaten und zur Vollstreckung von
-Strafen und Massnahmen.
-2 Es kann kriminalpolizeiliche Informationen zur Verhütung von Straftaten
-übermitteln, wenn aufgrund konkreter Umstände mit der grossen
-Wahrscheinlichkeit eines Verbrechens oder Vergehens zu rechnen ist.
+onen zur Verfolgung von Straftaten und zur Vollstreckung von Strafen
+und Massnahmen.
+2 Es
+
+kann kriminalpolizeiliche Informationen zur Verhütung von
+Straftaten übermitteln, wenn auf Grund konkreter Umstände mit der
+grossen Wahrscheinlichkeit eines Verbrechens oder Vergehens zu
+rechnen ist.
+
 3 Es kann Informationen zur Suche nach Vermissten und zur Identifi-
 
 zierung von Unbekannten vermitteln.
 4 Zur Verhinderung und Aufklärung von Straftaten kann das Bundes-
 
-amt für Polizei286 von Privaten Informationen entgegennehmen und Private orientieren, wenn dies im Interesse der betroffenen Person ist und
-deren Zustimmung vorliegt oder nach den Umständen vorausgesetzt
-werden kann.
-Art. 351quinquies 287
+amt für Polizei von Privaten Informationen entgegennehmen und
+Private orientieren, wenn dies im Interesse der betroffenen Personen
+ist und deren Zustimmung vorliegt oder nach den Umständen vorausgesetzt werden kann.
+
+132
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+311.0
+
+Art. 352
 Datenschutz
 
 1 Der Austausch kriminalpolizeilicher Informationen richtet sich nach
 
-den Grundsätzen des Rechtshilfegesetzes vom 20. März 1981288 sowie
+den Grundsätzen des Rechtshilfegesetzes vom 20. März 1981282 sowie
 nach den vom Bundesrat als anwendbar erklärten Statuten und Reglementen von INTERPOL.
-
-282
-283
-284
-285
-286
-287
-288
-
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1988 1992; BBl 1990 III 1221).
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1988 1992; BBl 1990 III 1221).
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1988 1992; BBl 1990 III 1221).
-SR 351.1
-
-129
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 2 Für den Austausch von Informationen zur Suche nach Vermissten,
 
 zur Identifizierung von Unbekannten und zu administrativen Zwecken
-gilt das Bundesgesetz vom 19. Juni 1992289 über den Datenschutz.
-3 Das Bundesamt für Polizei290 kann den Zentralbüros anderer Staaten
+gilt das Bundesgesetz vom 19. Juni 1992283 über den Datenschutz.
+3 Das Bundesamt für Polizei kann den Zentralbüros anderer Staaten
 
 Informationen direkt vermitteln, wenn der Empfängerstaat den datenschutzrechtlichen Vorschriften von INTERPOL untersteht.
-Art. 351sexies 291
-Finanzhilfen und
-Abgeltungen
+Art. 353
+Finanzhilfen
+und Abgeltungen
 
 Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
-Art. 351septies 292
 
 c. Zusammenarbeit bei der
 Identifizierung
 von Personen
 
-1 Das Bundesamt für Polizei293 registriert und speichert erkennungsdienstliche Daten, die von Behörden der Kantone, des Bundes und des
-Auslandes bei Strafverfolgungen oder bei der Erfüllung anderer gesetzlicher Aufgaben erhoben und ihm übermittelt worden sind. Es vergleicht diese Daten untereinander, um eine gesuchte oder unbekannte
-Personen zu identifizieren.
-2 Es teilt das Ergebnis seiner Abklärung der anfragenden Behörde, den
+1 Das zuständige Departement registriert und speichert erkennungs-
 
-Strafverfolgungsbehörden, welche gegen die gleiche Person eine
-Untersuchung führen, sowie anderen Behörden mit, welche zur Erfüllung ihrer gesetzlichen Aufgabe die Identität dieser Person kennen
-müssen.
-3 Der Bundesrat:
+Art. 354
+dienstliche Daten, die von Behörden der Kantone, des Bundes und des
+Auslandes bei Strafverfolgungen oder bei Erfüllung anderer gesetzlicher Aufgaben erhoben und ihm übermittelt worden sind. Diese
+Daten können zur Identifizierung einer gesuchten oder unbekannten
+Person miteinander verglichen werden.
+2 Folgende Behörden können Daten im Rahmen von Absatz 1 verglei-
 
-289
-290
-291
+chen und bearbeiten:
+a.
+
+das Rechenzentrum des Eidgenössischen Justiz- und Polizeidepartementes;
+
+b.
+
+das Bundesamt für Polizei;
+
+c.
+
+die Grenzstellen;
+
+d.
+
+die Polizeibehörden der Kantone.
+
+3 Folgenden
+
+Behörden können Daten im Rahmen von Absatz 1
+bekannt gegeben werden:
+
+282
+283
+284
+
+a.
+
+den Behörden nach Absatz 2;
+
+b.
+
+der Bundesanwaltschaft;
+
+c.
+
+dem Bundesamt für Migration284;
+
+SR 351.1
+SR 235.1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+133
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+d.
+
+...285
+
+4 Der Bundesrat:
 
 a.
 
 regelt die Einzelheiten, insbesondere die Verantwortung für
-die Datenbearbeitung, die zu erfassenden Personen und ihre
-Verfahrensrechte, die Aufbewahrung der Daten und die
-Zusammenarbeit mit den Kantonen;
+die Datenbearbeitung, die Kategorien der zu erfassenden
+Daten, die Aufbewahrungsdauer der Daten und die Zusammenarbeit mit den Kantonen;
 
 b.
 
-bezeichnet die Behörden, die für die Einsicht in die Daten
-sowie deren Berichtigung und Vernichtung zuständig sind.
+bestimmt die Behörden, welche Personendaten im Abrufverfahren eingeben und abfragen oder denen Personendaten im
+Einzelfall bekannt gegeben werden können;
 
-SR 235.1
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1988 1992; BBl 1990 III 1221).
-292 Eingefügt durch Ziff. I des BG vom 19. Juni 1992 (Informatisiertes Personennachweis-,
-Aktennachweis- und Verwaltungssystem im Bundesamt für Polizeiwesen), in Kraft seit
-1. Juli 1993 (AS 1993 1988 1992; BBl 1990 III 1221).
-293 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+c.
 
-130
+regelt die Verfahrensrechte der betroffenen Personen, insbesondere die Einsicht in ihre Daten sowie deren Berichtigung,
+Archivierung und Vernichtung.
 
-311.0
-
-Bundesgesetz
-
-Art. 351octies 294
+Art. 355
 d. Informatisiertes Personennachweis-,
 Aktennachweisund Verwaltungssystem im
 Bundesamt für
@@ -7697,16 +8384,15 @@ Polizei
 1 Das Bundesamt für Polizei betreibt ein informatisiertes Personen-
 
 nachweis-, Aktennachweis- und Verwaltungssystem (IPAS). Dieses
-kann besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten. Die Daten im IPAS dürfen nur bearbeitet werden,
-um:
+kann besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten. Die Daten im IPAS dürfen nur bearbeitet werden, um:
 a.
 
-festzustellen, ob im Bundesamt über eine bestimmte Person
-Daten bearbeitet werden;
+festzustellen, ob im Bundesamt für Polizei über eine bestimmte
+Person Daten bearbeitet werden;
 
 b.
 
-Daten über die Geschäfte des Bundesamtes zu bearbeiten;
+Daten über die Geschäfte des Bundesamtes für Polizei zu bearbeiten;
 
 c.
 
@@ -7720,28 +8406,39 @@ e.
 
 Statistiken zu erstellen.
 
-2 Zur
+2 Zur Erfüllung der in Absatz 1 Buchstaben a, c und d genannten
 
-Erfüllung der in Absatz 1 Buchstaben a, c und d genannten
 Bearbeitungszwecke enthält das System:
+
+285
+
 a.
 
-die Personalien der Personen, über welche das Bundesamt
-Daten bearbeitet;
+die Personalien der Personen, über welche das Bundesamt für
+Polizei Daten bearbeitet;
 
 b.
 
-die Bezeichnung der Dienststellen des Bundesamtes, in welchen über eine bestimmte Person Daten bearbeitet werden;
+die Bezeichnung der Dienststellen des Bundesamtes für Polizei, in welchen über eine bestimmte Person Daten bearbeitet
+werden;
 
 c.
 
-die Bezeichnung der Informationssysteme des Bundesamtes, in
-welchen eine bestimmte Person verzeichnet ist, mit Ausnahme
-von Systemen nach Artikel 11 des Bundesgesetzes vom
-7. Oktober 1994295 über kriminalpolizeiliche Zentralstellen des
-Bundes;
+die Bezeichnung der Informationssysteme des Bundesamtes
+für Polizei, in welchen eine bestimmte Person verzeichnet ist,
+mit Ausnahme von Systemen nach Artikel 11 des Bundesgesetzes vom 7. Oktober 1994286 über kriminalpolizeiliche Zentralstellen des Bundes;
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) gestrichen.
+286 SR 360
+
+134
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 d.
+
+311.0
 
 Daten, welche für die Lokalisierung und die ordnungsgemässe
 Verwaltung der Dossiers oder der elektronischen Einträge
@@ -7765,31 +8462,20 @@ des Erkennungsdienstes;
 
 d.
 
-der Verwaltungspolizei im Zuständigkeitsbereich des Bundesamtes;
+der Verwaltungspolizei im Zuständigkeitsbereich des Bundesamtes für Polizei;
 
 e.
 
 der Interpol.
 
-294
-
-Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Juli 2000
-(AS 2000 1855 1857; BBl 1997 IV 1293).
-295 SR 360
-
-131
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 4 Das System enthält ferner personenbezogene Dokumente in Papier-
 
 form oder als Bild elektronisch gespeichert sowie elektronische Einträge unter Ausschluss von Dokumenten und fallbezogenen Einträgen
 der kriminalpolizeilichen Zentralstellen.
-5 Neben dem Bundesamt darf die für die Bearbeitung von erkennungs-
+5 Neben dem Bundesamt für Polizei darf die für die Bearbeitung von
 
-dienstlichen Daten zuständige Bundesbehörde die im IPAS enthaltenen Daten bearbeiten.
+erkennungs-dienstlichen Daten zuständige Bundesbehörde die im
+IPAS enthaltenen Daten bearbeiten.
 6 Folgende Behörden dürfen in die unter Absatz 2 Buchstaben a, b und
 
 c genannten Daten aus dem IPAS durch ein Abrufverfahren Einsicht
@@ -7801,7 +8487,7 @@ die Bundesanwaltschaft zur Durchführung von gerichtspolizeilichen Ermittlungen;
 b.
 
 die Bundesbehörde, die Aufgaben nach Artikel 2 Absatz 3 des
-Bundesgesetzes vom 21. März 1997296 über Massnahmen zur
+Bundesgesetzes vom 21. März 1997287 über Massnahmen zur
 Wahrung der inneren Sicherheit wahrnimmt;
 
 c.
@@ -7813,20 +8499,31 @@ Wahrung der inneren Sicherheit Personensicherheitsüberprüfungen durchführt.
 7 Die
 
 Bundesbehörden, die zoll- und grenzpolizeiliche Aufgaben
-wahrnehmen, dürfen in einem Abrufverfahren abfragen, ob eine Person bei den Zentralstellendiensten oder beim Interpol-Dienst des Bundesamtes registriert ist.
+wahrnehmen, dürfen in einem Abrufverfahren abfragen, ob eine Person bei den Zentralstellendiensten oder beim Interpol-Dienst des
+Bundesamtes für Polizei registriert ist.
 
 8 Der Bundesrat legt die Einzelheiten fest, insbesondere:
 
 a.
 
+287
+
 die Verantwortung für die Datenbearbeitung, die Kategorien
 der zu erfassenden Daten und die Aufbewahrungsdauer der
 Daten;
 
+SR 120
+
+135
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 b.
 
-welche Dienststellen des Bundesamtes Personendaten direkt
-ins System eingeben und abfragen dürfen, und welchen Behörden Personendaten im Einzelfall bekannt gegeben werden können;
+welche Dienststellen des Bundesamtes für Polizei Personendaten direkt ins System eingeben und abfragen dürfen, und welchen Behörden Personendaten im Einzelfall bekannt gegeben
+werden können;
 
 c.
 
@@ -7841,20 +8538,8 @@ die Rechte der betroffenen Personen, insbesondere auf Auskunft, auf Berichtigung
 
 des Bundesgesetzes vom 7. Oktober 1994 über kriminalpolizeiliche
 Zentralstellen des Bundes vorbehalten.
-
-296
-
-132
-
-SR 120
-
-311.0
-
-Bundesgesetz
-
-Art. 351novies 297
-e. Zusammenarbeit mit
-Europol
+Art. 355a288
+e. Zusammenarbeit mit Europol
 Datenaustausch
 
 1 Das
@@ -7866,23 +8551,39 @@ Personendaten und Persönlichkeitsprofile, weitergeben.
 2 Für die Weitergabe dieser Daten gelten insbesondere die Voraus-
 
 setzungen nach den Artikeln 3 und 10–13 des Abkommens vom
-24. September 2004298 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
+24. September 2004289 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
 3 Gleichzeitig mit der Weitergabe von Daten unterrichtet das Bundes-
 
 amt für Polizei Europol über die Zweckbestimmung der Daten sowie
 über alle Beschränkungen hinsichtlich ihrer Bearbeitung, die ihm
-selbst nach Massgabe der eidgenössischen oder der kantonalen
-Gesetzgebung auferlegt sind.
-Art. 351decies 299
+selbst nach Massgabe der eidgenössischen oder der kantonalen Gesetzgebung auferlegt sind.
+Art. 355b290
 Mandatserweiterung
 
+288
+
 Der Bundesrat wird ermächtigt, mit Europol im Rahmen von Artikel 3
-Absatz 3 des Abkommens vom 24. September 2004300 zwischen der
+Absatz 3 des Abkommens vom 24. September 2004291 zwischen der
 Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt
 Änderungen des Mandatsbereichs zu vereinbaren.
-Art. 352
 
-3. Rechtshilfe.
+Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006
+(AS 2006 1017 1018; BBl 2005 983).
+289 SR 0.360.268.2
+290 Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006
+(AS 2006 1017 1018; BBl 2005 983).
+291 SR 0.360.268.2
+
+136
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+311.0
+
+Art. 356
+2. Rechtshilfe.
 Verpflichtung
 gegenüber dem
 Bund und unter
@@ -7898,65 +8599,52 @@ Schweiz zu vollziehen.
 
 digten oder Verurteilten nur bei politischen oder durch eine Veröffentlichung in einem Medium begangenen Verbrechen oder Vergehen
 verweigern. Im Falle der Verweigerung ist der Kanton verpflichtet, die
-Beurteilung des Beschuldigten selbst zu übernehmen.301
+Beurteilung des Beschuldigten selbst zu übernehmen.
 3 Der Zugeführte darf vom ersuchenden Kanton weder wegen eines
 
 politischen noch wegen eines durch eine Veröffentlichung in einem
 Medium begangenen Verbrechens oder Vergehens, noch wegen einer
-297
-
-298
-299
-
-300
-301
-
-Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
-Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006
-(AS 2006 1017 1018; BBl 2005 983).
-SR 0.360.268.2
-Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
-Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006
-(AS 2006 1017 1018; BBl 2005 983).
-SR 0.360.268.2
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
-(AS 1998 852 856; BBl 1996 IV 525).
-
-133
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 Übertretung kantonalen Rechts verfolgt werden, es sei denn, dass die
-Zuführung wegen einer solchen Straftat bewilligt worden ist.302
-Art. 353
+Zuführung wegen einer solchen Straftat bewilligt worden ist.
+Art. 357
 Verfahren
 
 1 Der Verkehr in Rechtshilfesachen findet unmittelbar von Behörde zu
 
 Behörde statt.
-2 Telegraphisch oder telephonisch übermittelte Haftbefehle sind sofort
+2 Fernmeldetechnisch übertragene Haftbefehle sind sofort schriftlich
 
-schriftlich zu bestätigen.
+zu bestätigen.
 3 Die Beamten der Polizei haben auch unaufgefordert Rechtshilfe zu
 
 leisten.
 4 Ein Beschuldigter oder Verurteilter ist vor der Zuführung an den
 
 ersuchenden Kanton von der zuständigen Behörde zu Protokoll anzuhören.
-Art. 354
+Art. 358
 Unentgeltlichkeit 1 Die Rechtshilfe wird unentgeltlich geleistet. Immerhin sind Auslagen
 
 für wissenschaftliche oder technische Gutachten durch die ersuchende
 Behörde zu ersetzen.
-2 Artikel 27 Absatz 1 des Bundesgesetzes vom 15. Juni 1934303 über
+2 Artikel 27bis Absatz 1 des Bundesgesetzes vom 15. Juni 1934292 über
+
 die Bundesstrafrechtspflege bleibt vorbehalten.
 3 Werden einer Partei Kosten auferlegt, so sind ihr im gleichen Masse
 
 die bei Leistung der Rechtshilfe entstandenen Kosten zu überbinden,
 auch wenn die ersuchende Behörde zum Ersatz nicht verpflichtet ist.
-Art. 355
+
+292
+
+SR 312.0
+
+137
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 359
 Amtshandlungen
 in andern
 Kantonen
@@ -7979,26 +8667,16 @@ Post vorgeladen werden. Zeugen dürfen einen angemessenen Vorschuss der Reisekos
 und Sachverständige sind verpflichtet, der Vorladung in
 einen andern Kanton Folge zu leisten.
 
-302
+5 An Personen, die in einem andern Kanton wohnen, können Entschei-
 
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
-(AS 1998 852 856; BBl 1996 IV 525).
-303 SR 312.0. Heute: Art. 27bis Abs. 1.
-
-134
-
-311.0
-
-Bundesgesetz
-
-5 An
-
-Personen, die in einem andern Kanton wohnen, können Entscheide und Urteile sowie Strafbefehle und Strafmandate nach den für
-Gerichtsurkunden aufgestellten Vorschriften des Postverkehrsgesetzes
-vom 2. Oktober 1924304 zugestellt werden, auch wenn eine ausdrückliche Annahmeerklärung des Angeschuldigten nötig ist, um das Strafverfahren ohne dessen Einvernahme oder ohne gerichtliche Beurteilung abzuschliessen. Die Unterzeichnung der an den Absender
-zurückgehenden Empfangsbestätigung gilt nicht als Annahmeerklärung des Angeschuldigten.305
-
-Art. 356
+de und Urteile sowie Strafbefehle und Strafmandate nach den Bestimmungen über Gerichtsurkunden in den gestützt auf Artikel 11 des
+Postgesetzes vom 30. April 1997293 erlassenen Allgemeinen
+Geschäftsbedingungen der Schweizerischen Post zur Briefpost294
+zugestellt werden, auch wenn eine ausdrückliche Annahmeerklärung
+des Angeschuldigten nötig ist, um das Strafverfahren ohne dessen
+Einvernahme oder ohne gerichtliche Beurteilung abzuschliessen. Die
+Unterzeichnung der an den Absender zurückgehenden Empfangsbestätigung gilt nicht als Annahmeerklärung des Angeschuldigten.
+Art. 360
 Nacheile
 
 1 Die Beamten der Polizei sind berechtigt, in dringenden Fällen einen
@@ -8009,55 +8687,40 @@ Kantons zu verfolgen und dort festzunehmen.
 
 Haftbefehls ermächtigten Beamten des Kantons der Festnahme zuzuführen. Dieser hört den Festgenommenen zu Protokoll an und trifft die
 erforderlichen weitern Verfügungen.
-Art. 357306
+Art. 361
 Anstände
 zwischen
 Kantonen
 
+293
+294
+
+138
+
 Anstände in der Rechtshilfe zwischen Bund und Kantonen oder zwischen Kantonen entscheidet das Bundesstrafgericht. Bis dieser Entscheid erfolgt, sind angeordnete Sicherheitsmassregeln aufrechtzuerhalten.
-Art. 358307
 
-Mitteilung bei
-Pornographie
+SR 783.0
+Nicht publiziert; zu beziehen bei der Schweizerischen Post.
 
-304
-
-305
-306
-307
-308
-
-Stellt eine Untersuchungsbehörde fest, dass pornographische Gegenstände (Art. 197 Ziff. 3) in einem fremden Staat hergestellt oder von
-dort aus eingeführt worden sind, so informiert sie sofort die zur
-Bekämpfung der Pornographie eingesetzte Zentralstelle des Bundesamtes für Polizei308.
-
-[BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1974 1857
-Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1987 1974 Art. 54
-Ziff. 4, 1993 901 Anhang Ziff. 17 3128 Art. 22, 1995 5489. AS 1997 2452 Anhang
-Ziff. 1]
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
-Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992
-(AS 1992 1670 1678; BBl 1985 II 1009).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-135
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 311.0
 
-Schweizerisches Strafgesetzbuch
+Art. 362
+Mitteilung bei
+Pornografie
 
-Vierter Titelbis:309
-Mitteilung bei strafbaren Handlungen gegenüber
-Unmündigen
-Art. 358bis
+Stellt eine Untersuchungsbehörde fest, dass pornografische Gegenstände (Art. 197 Ziff. 3) in einem fremden Staate hergestellt oder von
+dort aus eingeführt worden sind, so informiert sie sofort die zur
+Bekämpfung der Pornografie eingesetzte Zentralstelle des Bundes.
+
+Fünfter Titel:
+Mitteilung bei strafbaren Handlungen gegen Unmündige
+Art. 363
 Mitteilungspflicht
 
 Stellt die zuständige Behörde bei der Verfolgung von strafbaren Handlungen gegenüber Unmündigen fest, dass weitere Massnahmen erforderlich sind, so informiert sie sofort die vormundschaftlichen Behörden.
-Art. 358ter
+Art. 364
 
 Mitteilungsrecht
 
@@ -8066,24 +8729,20 @@ so sind die zur Wahrung des Amts- und Berufsgeheimnisses (Art. 320
 und 321) verpflichteten Personen berechtigt, dies in seinem Interesse
 den vormundschaftlichen Behörden zu melden.
 
-Fünfter Titel: Strafregister
-Art. 359310
+Sechster Titel: Strafregister
+Art. 365
 Zweck
 
-1 Das Bundesamt für Justiz311 führt unter Mitwirkung anderer Bundes-
+1 Das Bundesamt für Justiz führt unter Mitwirkung anderer Bundes-
 
-behörden und der Kantone (Art. 360bis Abs. 1) ein automatisiertes
-Strafregister über Verurteilungen und Gesuche um Strafregisterauszug
-im Rahmen von hängigen Strafverfahren, welches besonders schützenswerte Personendaten und Persönlichkeitsprofile enthält. Die Daten
+behörden und der Kantone (Art. 367 Abs. 1) ein automatisiertes Strafregister über Verurteilungen und Gesuche um Strafregisterauszug im
+Rahmen von hängigen Strafverfahren, welches besonders schützenswerte Personendaten und Persönlichkeitsprofile enthält. Die Daten
 über Verurteilungen und jene über Gesuche um Strafregisterauszug im
 Rahmen von hängigen Strafverfahren werden im automatisierten
 Register getrennt bearbeitet.
 2 Das Register dient der Unterstützung von Behörden des Bundes und
 
 der Kantone bei der Erfüllung folgender Aufgaben:
-
-309
-
 a.
 
 Durchführung von Strafverfahren;
@@ -8100,31 +8759,23 @@ d.
 
 zivile und militärische Sicherheitsprüfungen;
 
-Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456; BBl 1985 II 1009).
-310 Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3505 3508; BBl 1997 IV 1293).
-311 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-
-136
+139
 
 311.0
 
-Bundesgesetz
+Schweizerisches Strafgesetzbuch
 
 e.
 
 Verhängung und Aufhebung von Fernhaltemassnahmen
 gegenüber Ausländern nach dem Bundesgesetz vom 26. März
-1931312 über Aufenthalt und Niederlassung der Ausländer
+1931295 über Aufenthalt und Niederlassung der Ausländer
 sowie der übrigen Ausweisungen und Landesverweisungen;
 
 f.
 
 Prüfung der Asylwürdigkeit nach dem Asylgesetz vom
-5. Oktober 1979313;
+26. Juni 1998296;
 
 g.
 
@@ -8133,7 +8784,7 @@ Einbürgerungsverfahren;
 h.
 
 Erteilung und Entzug von Führer- oder Lernfahrausweisen
-nach dem Strassenverkehrsgesetz vom 19. Dezember 1958314;
+nach dem Strassenverkehrsgesetz vom 19. Dezember 1958297;
 
 i.
 
@@ -8142,75 +8793,85 @@ Durchführung des konsularischen Schutzes;
 j.
 
 statistische Bearbeitung nach dem Bundesstatistikgesetz vom
-9. Oktober 1992315;
+9. Oktober 1992298;
 
 k.
 
 Verhängung oder Aufhebung vormundschaftlicher Massnahmen oder von Massnahmen des fürsorgerischen Freiheitsentzuges.
 
-Art. 360316
+Art. 366
 Inhalt
 
-1 Im Register sind nur Personen aufgeführt, die im Gebiete der Eid-
+1 Im Register sind Personen aufgeführt, die im Gebiete der Eidgenossen-
 
-genossenschaft verurteilt worden sind, sowie im Ausland verurteilte
-Schweizer.
+schaft verurteilt worden sind, sowie im Ausland verurteilte Schweizer.
 2 Ins Register sind aufzunehmen:
 
 a.
 
-die Verurteilungen wegen Verbrechen und Vergehen;
+die Urteile wegen Verbrechen und Vergehen, sofern eine Strafe oder Massnahme ausgesprochen worden ist;
 
 b.
 
-die Verurteilungen wegen der durch Verordnung des Bundesrates zu bezeichnenden Übertretungen dieses oder eines anderen Bundesgesetzes;
+die Urteile wegen der durch Verordnung des Bundesrates zu
+bezeichnenden Übertretungen dieses oder eines anderen Bundesgesetzes;
 
 c.
 
 die aus dem Ausland eingehenden Mitteilungen über dort
-erfolgte, nach diesem Gesetz eintragungspflichtige Verurteilungen;
+erfolgte, nach diesem Gesetz vormerkungspflichtige Urteile;
 
 d.
 
-die Tatsache, dass eine Verurteilung mit bedingtem Strafvollzug erfolgt ist;
+die Tatsachen, die eine Änderung erfolgter Eintragungen herbeiführen.
 
-e.
+3 Verurteilungen von Jugendlichen sind nur aufzunehmen, wenn diese
 
-die Tatsachen, die eine Änderung erfolgter Eintragungen herbeiführen;
+verurteilt worden sind:
 
-312
-313
+295
+296
+297
+298
+299
+300
+
+140
+
+a.
+
+zu einem Freiheitsentzug (Art. 25 JStG299); oder
+
+b.
+
+zu einer Unterbringung in einer geschlossenen Einrichtung
+(Art. 15 Abs. 2 JStG).300
 
 SR 142.20
-[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 1994 1634 Ziff. I
-8.1 2876, 1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582.
-AS 1999 2262 Art. 120 Bst. a]. Siehe heute das Asylgesetz vom 26 Juni 1998
-(SR 142.31).
-314 SR 741.01
-315 SR 431.01
-316 Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3505 3508; BBl 1997 IV 1293).
+SR 142.31
+SR 741.01
+SR 431.01
+SR 311.1
+Eingefügt durch Art. 44 Ziff. 1 des Jugendstrafgesetzes vom 20. Juni 2003, in Kraft seit
+1. Jan. 2007 (SR 311.1).
 
-137
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 311.0
 
-Schweizerisches Strafgesetzbuch
+4 Im Register sind ebenfalls Personen aufgeführt, gegen die in der
 
-f.
-
-während zwei Jahren Gesuche von Strafjustizbehörden um
-Strafregisterauszug im Rahmen eines in der Schweiz hängigen
-Strafverfahrens wegen Verbrechen und Vergehen.
-
-Art. 360bis 317
+Schweiz Strafverfahren wegen Verbrechen und Vergehen hängig
+sind.301
+Art. 367
 Bearbeitung
 der Daten und
 Einsicht
 
-1 Folgende Behörden bearbeiten im Register Personendaten über Ver-
+1 Folgende
 
-urteilungen (Art. 360 Abs. 2):
+Behörden bearbeiten im Register Personendaten über
+Verurteilungen (Art. 366 Abs. 2):
 a.
 
 das Bundesamt für Justiz;
@@ -8233,7 +8894,7 @@ die Koordinationsstellen der Kantone.
 
 2 Folgende Behörden dürfen durch ein Abrufverfahren Einsicht in die
 
-Personendaten über Verurteilungen (Art. 360 Abs. 2) nehmen:
+Personendaten über Verurteilungen (Art. 366 Abs. 2) nehmen:
 a.
 
 die Behörden nach Absatz 1;
@@ -8244,19 +8905,16 @@ die Bundesanwaltschaft;
 
 c.
 
-das Bundesamt für Polizei318 im Rahmen von gerichtspolizeilichen Ermittlungsverfahren;
+das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren;
 
 d.
 
-die Untergruppe Personelles der Armee;
+der Führungsstab der Armee302;
 
-e.319 das Bundesamt für Migration;
-
-317
-
+e.303 das Bundesamt für Migration;
 f.
 
-...320;
+...304
 
 g.
 
@@ -8266,38 +8924,41 @@ h.
 
 die für den Strassenverkehr zuständigen Behörden der Kantone;
 
-Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3505 3508; BBl 1997 IV 1293).
-318 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+301
+302
+
+Ursprünglich Abs. 3.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-319 Fassung gemäss Ziff. I 3 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
+303 Fassung gemäss Ziff. I 3 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
 Bestimmungen infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft
 seit 1. Jan. 2005 (AS 2004 4655).
-320 Aufgehoben durch Ziff. I 3 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
+304 Aufgehoben durch Ziff. I 3 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
 Bestimmungen infolge der Zusammenlegung der Bundesämter IMES und BFF,
 mit Wirkung seit 1. Jan. 2005 (AS 2004 4655).
 
-138
+141
 
 311.0
 
-Bundesgesetz
+Schweizerisches Strafgesetzbuch
 
 i.
 
 die Bundesbehörden, die zuständig sind für die Durchführung
 von Personensicherheitsüberprüfungen im Sinne von Artikel 2
 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März
-1997321 über Massnahmen zur Wahrung der inneren Sicherheit;
+1997305 über Massnahmen zur Wahrung der inneren Sicherheit;
 
-j.322 die Vollzugsstelle für den Zivildienst.
+j.306 die Vollzugsstelle für den Zivildienst.
 3 Der
 
 Bundesrat kann, wenn es die Anzahl der Auskunftsersuchen
 rechtfertigt, nach Anhörung des Eidgenössischen Datenschutz- und
-Öffentlichkeitsbeauftragten323 bis zur Inkraftsetzung der Rechtsgrundlagen in einem formellen Gesetz die Einsichtsrechte nach Absatz 2 auf
+Öffentlichkeitsbeauftragten307 bis zur Inkraftsetzung der Rechtsgrundlagen in einem formellen Gesetz die Einsichtsrechte nach Absatz 2 auf
 weitere Justiz- und Verwaltungsbehörden des Bundes und der Kantone
 ausdehnen.
+
 4 Personendaten aus den registrierten Gesuchen um Strafregisterauszug
 
 im Rahmen von hängigen Strafverfahren dürfen nur durch die Behörden nach Absatz 2 Buchstaben a–e bearbeitet werden.
@@ -8327,7 +8988,10 @@ e.
 das Auskunftsrecht und die übrigen Verfahrensrechte zum
 Schutze der betroffenen Personen;
 
-f. die Datensicherheit;
+f.
+
+die Datensicherheit;
+
 g.
 
 die Behörden, welche Personendaten in schriftlicher Form
@@ -8337,263 +9001,106 @@ h.
 
 die elektronische Datenweitergabe an das Bundesamt für Statistik.
 
-321
-322
+Art. 368
+Mitteilung
+registrierpflichtiger
+Tatsachen
+
+305
+306
+
+Die zuständige Bundesbehörde kann die Eintragungen im Register
+dem Heimatstaat des Verurteilten mitteilen.
 
 SR 120
 Eingefügt durch Ziff. II des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4843 4854; BBl 2001 6127).
-323 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+307 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-139
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Art. 361324
-Massnahmen
-und Strafen
-betreffend
-Jugendliche
-
-In das Strafregister sind auch aufzunehmen die gegenüber Jugendlichen wegen eines Verbrechens oder Vergehens verhängten Massnahmen und Strafen, mit Ausnahme des Verweises und der Busse. Die
-wegen eines Vergehens erfolgten Eintragungen sind von vorneherein
-als gelöscht zu behandeln.
-Art. 362325
-Art. 363326
-
-Mitteilung der
-Eintragungen
-
-1 Die zuständige Bundesbehörde kann die Eintragungen im Register
-
-dem Heimatstaat des Verurteilten mitteilen.327
-2 An Privatpersonen dürfen keine Auszüge aus dem Strafregister abge-
-
-geben werden. Jedermann hat jedoch das Recht, Registerauszüge, die
-seine Person betreffen, zu verlangen. Diese Registerauszüge enthalten
-weder Angaben zu gelöschten Einträgen noch zu Gesuchen um Strafregisterauszug im Rahmen von hängigen Strafverfahren.328
-3 Der
-
-Bundesrat ist befugt, für Registerauszüge, die zu besondern
-Zwecken ausgestellt werden, einschränkende Bestimmungen aufzustellen.
-
-4 Ein gelöschter Eintrag darf nur Untersuchungsämtern, Strafgerichten,
-
-Strafvollzugsbehörden und den für die Rehabilitation und die
-Löschung zuständigen Gerichten mitgeteilt werden, unter Hinweis auf
-die Löschung, und nur wenn die Person, über die Auskunft verlangt
-wird, in dem Strafverfahren Beschuldigter oder dem Strafvollzug
-Unterworfener ist oder wenn ein Verfahren zur Rehabilitation oder
-Löschung hängig ist. Ein gelöschter Eintrag ist auch den Verwaltungsbehörden bekannt zu geben, die für die Erteilung und den Entzug von
-Führerausweisen gemäss den Artikeln 14 und 16 des Strassenverkehrsgesetzes vom 19. Dezember 1958329 zuständig sind.330
-
-324
-325
-326
-327
-328
-329
-330
-
-140
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Aufgehoben durch Ziff. I des BG vom 18. Juni 1999 (AS 1999 3505; BBl 1997 IV 1293).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
-(AS 1951 1 16; BBl 1949 1 1249).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3505 3508; BBl 1997 IV 1293).
-Dritter Satz eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3505 3508; BBl 1997 IV 1293).
-SR 741.01
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-311.0
-
-Bundesgesetz
-
-Art. 364331
-
-Sechster Titel: Verfahren
-Art. 365
-Verfahren der
-kantonalen
-Strafbehörden
-
-1 Die Kantone bestimmen das Verfahren vor den kantonalen Behör-
-
-den.
-2 Vorbehalten sind die Vorschriften dieses Gesetzes und die Bestim-
-
-mungen des Bundesgesetzes vom 15. Juni 1934332 über die Bundesstrafrechtspflege betreffend das kantonale gerichtliche Verfahren und
-die Nichtigkeitsbeschwerde bei Anwendung eidgenössischer Strafgesetze.
-Art. 366
-Parlamentarische 1 Die Bestimmungen des Bundesgesetzes vom 9. Dezember 1850333
-Immunität.
-über die Verantwortlichkeit der eidgenössischen Behörden und BeamStrafverfolgung
-gegen Mitglieder ten und des Bundesgesetzes vom 26. März 1934334 über die politischen
-der obersten
-und polizeilichen Garantien zugunsten der Eidgenossenschaft bleiben
-Behörden
-
-in Kraft.
-
-2 Die Kantone bleiben berechtigt, Bestimmungen zu erlassen, wonach:
-
-a.
-
-die strafrechtliche Verantwortlichkeit der Mitglieder ihrer
-gesetzgebenden Behörden wegen Äusserungen in den Verhandlungen dieser Behörden aufgehoben oder beschränkt wird;
-
-b.
-
-die Strafverfolgung der Mitglieder ihrer obersten Vollziehungs- und Gerichtsbehörden wegen Verbrechen oder Vergehen im Amte vom Vorentscheid einer nicht richterlichen
-Behörde abhängig gemacht und die Beurteilung in solchen Fällen einer besondern Behörde übertragen wird.
-
-Art. 367
-Verfahren bei
-Übertretungen
-
-Die in diesem oder in andern Bundesgesetzen vorgesehenen Übertretungen sind, soweit sie der kantonalen Gerichtsbarkeit unterliegen,
-nach dem Verfahren zu behandeln, das der Kanton für Übertretungen
-vorschreibt.
-
-331
-332
-333
-
-Aufgehoben durch Ziff. I des BG vom 18. Juni 1999 (AS 1999 3505; BBl 1997 IV 1293).
-SR 312.0
-[BS 1 462. SR 170.32 Art. 27 Bst. a.] Heute: die Bestimmungen des Verantwortlichkeitsgesetzes vom 14. März 1958 (SR 170.32).
-334 [BS I 152, AS 1962 773 Art. 60 Abs. 2, 1977 2249 I 121, 1987 226, 2000 273 Anhang
-Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1]
-
-141
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Art. 368335
-Kostentragung
-
-Die Kantone bestimmen, unter Vorbehalt der Unterstützungspflicht der
-Verwandten (Art. 328 ZGB336), wer die Kosten des Vollzuges von
-Strafen und Massnahmen zu tragen hat, wenn weder der Betroffene
-selbst noch, falls er unmündig ist, die Eltern die Kosten bestreiten
-können.
-
-Siebenter Titel:
-Verfahren gegen Kinder und gegen Jugendliche
-Art. 369
-Zuständige
-Behörden
-
-Die Kantone bezeichnen die für die Behandlung der Kinder und der
-Jugendlichen zuständigen Behörden.
-Art. 370337
-
-Freiwillige
-Mitwirkung
-
-Zur Durchführung der Erziehungshilfe und der Schutzaufsicht können
-geeignete freiwillige Vereinigungen und Privatpersonen herangezogen
-werden.
-Art. 371
-
-Verfahren
-
-1 Die Kantone ordnen das Verfahren gegen Kinder und gegen Jugend-
-
-liche.
-2 ...338
-
-Art. 372339
-Zuständigkeit
-der Behörden
-
-1. Für das Verfahren gegen Kinder und gegen Jugendliche sind die
-Behörden des Wohnsitzes oder, wenn das Kind oder der Jugendliche
-sich dauernd an einem andern Ort aufhält, die Behörden des Aufenthaltsortes zuständig. Übertretungen werden am Begehungsort verfolgt.
-In Ermangelung eines Wohnsitzes oder eines dauernden Aufenthaltes
-finden die allgemeinen Bestimmungen über den Gerichtsstand
-Anwendung.
-
-335
-336
-337
-338
-339
 
 142
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-SR 210
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777 807, 1973 1840;
-BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 311.0
 
-Bundesgesetz
+Art. 369
+Entfernung des
+Eintrags
 
-Bestehen zwischen Kantonen Anstände über die Zuständigkeit, so
-entscheidet das Bundesstrafgericht.340
-2. Die schweizerische Behörde kann von einer Strafverfolgung absehen, wenn die zuständige Behörde des Staates, in dem sich der Täter
-dauernd aufhält, ein Verfahren wegen dieser Tat eingeleitet hat oder
-einzuleiten sich bereit erklärt.
-Die nach Ziffer 1 zuständige schweizerische Behörde kann auf Ersuchen der ausländischen Behörde auch die Beurteilung von Kindern
-und Jugendlichen übernehmen, die eine strafbare Handlung im Ausland begangen haben, sofern sie Schweizer sind oder in der Schweiz
-Wohnsitz haben oder sich dauernd in der Schweiz aufhalten. Die
-schweizerische Behörde wendet ausschliesslich schweizerisches Recht
-an.
-Art. 373341
-Kostentragung
+1 Urteile, die eine Freiheitsstrafe enthalten, werden von Amtes wegen
 
-Die Kantone bestimmen, unter Vorbehalt der Unterstützungspflicht der
-Verwandten, wer die Kosten der gegen Kinder und Jugendliche angeordneten Massnahmen und Strafen zu tragen hat, wenn weder der
-Versorgte noch die Eltern die Kosten bestreiten können (Art. 284
-ZGB342).
+entfernt, wenn über die gerichtlich zugemessene Strafdauer hinaus
+folgende Fristen verstrichen sind:
+a.
 
-Achter Titel: Strafvollzug. Schutzaufsicht
-Art. 374
-1. Im
-Allgemeinen.
-Pflicht zum
-Strafvollzuge
+20 Jahre bei einer Freiheitsstrafe von mindestens fünf Jahren;
 
-1 Die Kantone vollziehen die von ihren Strafgerichten auf Grund die-
+b.
 
-ses Gesetzes ausgefällten Urteile. Sie sind verpflichtet, die Urteile der
-Bundesstrafbehörden gegen Ersatz der Kosten zu vollziehen.
-2 Den Urteilen sind die von Polizeibehörden und andern zuständigen
+15 Jahre bei einer Freiheitsstrafe von mindestens einem und
+weniger als fünf Jahren;
 
-Behörden erlassenen Strafentscheide und die Beschlüsse der Einstellungsbehörden gleichgestellt.
-Art. 375
-Anrechnung der
-Sicherheitshaft
+c.
 
-1 Auf die zu vollziehende Freiheitsstrafe ist unverkürzt die Haft anzu-
+zehn Jahre bei Freiheitsstrafen unter einem Jahr;
 
-rechnen, die der Verurteilte zwischen der Fällung des letzten Urteils
-und dem Beginne der Vollziehung der Freiheitsstrafe erlitten hat.
+d.308 zehn Jahre bei Freiheitsentzug nach Artikel 25 JStG309.
+2 Die Fristen nach Absatz 1 verlängern sich um die Dauer einer bereits
 
-340
+eingetragenen Freiheitsstrafe.
+3 Urteile, die eine bedingte Freiheitsstrafe, eine Geldstrafe, gemeinnüt-
 
-Fassung des Lemma gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002,
-in Kraft seit 1. April 2004 (SR 173.71).
-341 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-342 SR 210. Heute: Art. 293.
+zige Arbeit oder eine Busse als Hauptstrafe enthalten, werden von
+Amtes wegen nach zehn Jahren entfernt.
+4 Urteile, die eine stationäre Massnahme neben einer Strafe oder eine
+
+stationäre Massnahme allein enthalten, werden von Amtes wegen
+entfernt nach:
+a.
+
+15 Jahren bei Massnahmen nach den Artikeln 59–61 und 64;
+
+b.
+
+zehn Jahren bei geschlossener Unterbringung nach Artikel 15
+Absatz 2 des JStG.310
+
+4bis Urteile, die eine ambulante Behandlung nach Artikel 63 allein enthalten, werden von Amtes wegen nach zehn Jahren entfernt.311
+4ter Urteile, die eine Massnahme nach den Artikeln 66–67b oder nach
+
+den Artikeln 48, 50 und 50a des Militärstrafgesetzes312 in der Fassung
+vom 21. März 2003313 allein enthalten, werden von Amtes wegen nach
+zehn Jahren entfernt.314
+5 Die Fristen nach Absatz 4 verlängern sich um die Dauer einer Rest-
+
+strafe.
+6 Der Fristenlauf beginnt:
+
+a.
+
+308
+309
+310
+311
+312
+313
+314
+
+bei Urteilen nach den Absätzen 1, 3 und 4ter: mit dem Tag, an
+dem das Urteil rechtlich vollstreckbar wird;
+
+Eingefügt durch Art. 44 Ziff. 1 des Jugendstrafgesetzes vom 20. Juni 2003, in Kraft seit
+1. Jan. 2007 (SR 311.1).
+SR 311.1
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+SR 321.0
+AS 2006 3389
+Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
 
 143
 
@@ -8601,118 +9108,134 @@ in Kraft seit 1. April 2004 (SR 173.71).
 
 Schweizerisches Strafgesetzbuch
 
-2 Hat der Angeklagte trölerisch ein Rechtsmittel ergriffen, so wird die
+b.
 
-Dauer der dadurch verlängerten Sicherheitshaft nicht angerechnet.343
-Art. 376344
-2. Verdienstanteil.
-Grundsatz
+bei Urteilen nach den Absätzen 4 und 4bis: mit dem Tag, an
+dem die Massnahme aufgehoben wird oder der Betroffene
+endgültig aus der Massnahme entlassen ist.315
 
-Personen, die nach diesem Gesetz in eine Anstalt eingewiesen werden,
-soll für die ihnen zugewiesene Arbeit bei gutem Verhalten und befriedigender Arbeitsleistung ein Verdienstanteil zukommen, dessen Höhe
-von den Kantonen bestimmt wird.
-Art. 377
+7 Nach der Entfernung darf die Eintragung nicht mehr rekonstruierbar
 
-Verwendung
-während des
-Freiheitsentzuges345
+sein. Das entfernte Urteil darf dem Betroffenen nicht mehr entgegengehalten werden.
+8 Die Strafregisterdaten sind nicht zu archivieren.
 
-1 Der Verdienstanteil wird den Insassen der Anstalt während der Dauer
+Art. 370
+Einsichtsrecht
 
-der Freiheitsentziehung gutgeschrieben.
-2 Das Anstaltsreglement bestimmt darüber, ob und wie weit während
+1 Jede Person hat das Recht, den vollständigen sie betreffenden Eintrag
 
-der Dauer der Freiheitsentziehung aus diesem Verdienstanteil Ausgaben zugunsten des Insassen oder dessen Familie gemacht werden
-dürfen.
-Art. 378
-Verwendung
-nach der
-Entlassung
+einzusehen.
+2 Es darf keine Kopie ausgehändigt werden.
 
-1 Bei der Entlassung aus der Anstalt verfügt die Anstaltsleitung nach
+Art. 371
+Strafregisterauszug für
+Privatpersonen
 
-freiem Ermessen, ob der Betrag ganz oder teilweise dem Entlassenen,
-den Organen der Schutzaufsicht, der Vormundschaftsbehörde oder der
-Armenbehörde zu sachgemässer Verwendung für den Entlassenen auszubezahlen sei.
-2 Das Guthaben aus Verdienstanteil sowie die auf Rechnung des Gut-
+1 Jede Person kann beim schweizerischen Zentralstrafregister einen sie
 
-habens ausbezahlten Beträge dürfen weder gepfändet noch mit Arrest
-belegt noch in eine Konkursmasse einbezogen werden. Jede Abtretung
-oder Verpfändung des Guthabens aus Verdienstanteil ist nichtig.
-Art. 379346
-3. Schutzaufsicht
+betreffenden schriftlichen Auszug aus dem Strafregister anfordern. In
+diesem erscheinen Urteile wegen Verbrechen und Vergehen; Urteile
+wegen Übertretungen erscheinen nur im Auszug, wenn ein Berufsverbot nach Artikel 67 verhängt wurde.316
+2 Urteile betreffend Jugendliche erscheinen im Strafregisterauszug nur,
 
-1. Die Kantone haben die Schutzaufsicht für die gesetzlich vorgesehenen Fälle einzurichten. Sie können sie auch geeigneten freiwilligen
-Vereinigungen übertragen.
-Für jeden Schützling wird ein Fürsorger bezeichnet.347
+wenn diese als Erwachsene wegen weiterer Taten verurteilt wurden,
+die in den Strafregisterauszug aufzunehmen sind.
+3 Ein Urteil, das eine Strafe enthält, wird nicht mehr in den Strafregis-
 
-343
-344
-345
-346
-347
+terauszug aufgenommen, wenn zwei Drittel der für die Entfernung
+nach Artikel 369 massgebenden Dauer abgelaufen sind.
+3bis Ein Urteil, das eine bedingte oder teilbedingte Strafe enthält,
+erscheint nicht mehr im Strafregisterauszug, wenn der Verurteilte sich
+bis zum Ablauf der Probezeit bewährt hat.317
+4 Ein Urteil, das neben einer Strafe eine Massnahme oder eine Mass-
+
+nahme allein enthält, wird nicht mehr in den Strafregisterauszug aufgenommen, wenn die Hälfte der für die Entfernung nach Artikel 369
+massgebenden Dauer abgelaufen ist.
+5 Nach Ablauf der Frist nach den Absätzen 3 und 4 bleibt das Urteil im
+
+Strafregisterauszug, wenn dieser noch ein Urteil enthält, bei dem diese
+Frist noch nicht abgelaufen ist.
+
+315
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+316 Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+317 Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
 
 144
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Abs. 2 eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 311.0
 
-Bundesgesetz
+Siebenter Titel:
+Straf- und Massnahmenvollzug, Bewährungshilfe,
+Anstalten und Einrichtungen
+Art. 372
+1. Pflicht zum
+Straf- und
+Massnahmenvollzug
 
-2. Die Schutzaufsicht ist von dem Kanton auszuüben, der sie verfügt
-hat. Vorbehalten bleiben die Möglichkeit der Abtretung des Strafvollzuges oder der Schutzaufsicht an einen andern Kanton und die Regelung des Vollzuges bei Zusammentreffen mehrerer Strafen und Massnahmen.
-Übersiedelt der Schützling in einen andern Kanton, so hat dessen
-Schutzaufsichtsamt auf Ersuchen des Kantons, der die Schutzaufsicht
-verfügt hat, bei der Bestellung des Fürsorgers mitzuhelfen.
-Ist der Schützling aus dem Vollzugskanton ausgewiesen, so bleibt die
-Ausweisung für die Dauer der Schutzaufsicht aufgeschoben.
-Art. 380
-1 Die auf Grund dieses oder eines andern Bundesgesetzes oder des
-4. Bussen,
-Kosten, Einziekantonalen Übertretungsrechtes ergangenen rechtskräftigen Urteile
-hung, Verfall
-von Geschenken, sind mit Bezug auf Bussen, Kosten, Einziehung von Gegenständen,
-Schadenersatz.
-Verfall von Geschenken und andern Zuwendungen und Schadenersatz
-Vollstreckung
+1 Die
 
-in der ganzen Schweiz vollstreckbar.
+Kantone vollziehen die von ihren Strafgerichten auf Grund
+dieses Gesetzes ausgefällten Urteile. Sie sind verpflichtet, die Urteile
+der Bundesstrafbehörden gegen Ersatz der Kosten zu vollziehen.
 
 2 Den Urteilen sind die von Polizeibehörden und andern zuständigen
 
 Behörden erlassenen Strafentscheide und die Beschlüsse der Einstellungsbehörden gleichgestellt.
-Art. 381
+Art. 373
+2. Geldstrafen,
+Bussen, Kosten
+und Einziehungen.
+Vollstreckung
+
+Die auf Grund des Strafrechts des Bundes oder der Kantone ergangenen rechtskräftigen Entscheide sind mit Bezug auf Geldstrafen, Bussen, Kosten und Einziehungen in der ganzen Schweiz vollstreckbar.
+
 Verfügungsrecht
 
-1 Über die auf Grund dieses Gesetzes verhängten Bussen, Einziehun-
+1 Über die auf Grund dieses Gesetzes verhängten Geldstrafen, Bussen
 
-gen und verfallen erklärten Geschenke und andern Zuwendungen verfügen die Kantone.
+Art. 374
+und Einziehungen verfügen die Kantone.
 2 In
 
 den von der Strafkammer des Bundesstrafgerichts beurteilten
-Fällen verfügt darüber der Bund.348
+Fällen verfügt darüber der Bund.
 
-3 Vorbehalten
+3 Die
+
+Verwendung zu Gunsten des Geschädigten nach Artikel 73
+bleibt vorbehalten.
+
+4 Vorbehalten
 
 sind die Bestimmungen des Bundesgesetzes vom
-19. März 2004349 über die Teilung eingezogener Vermögenswerte.350
+19. März 2004318 über die Teilung eingezogener Vermögenswerte.319
 
-348
+Art. 375
+3. Gemeinnützige Arbeit
 
-Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
-349 SR 312.4
-350 Eingefügt durch Anhang Ziff. 1 des BG vom 19. März 2004 über die Teilung
+1 Die Kantone sind für die Durchführung der gemeinnützigen Arbeit
+
+zuständig.
+2 Die zuständige Behörde bestimmt die Art und Form der zu leistenden
+
+gemeinnützigen Arbeit.
+3 Die gesetzlich bestimmte Höchstarbeitszeit darf durch die Leistung
+
+gemeinnütziger Arbeit überschritten werden. Die Vorschriften über
+Arbeitssicherheit und Gesundheitsschutz bleiben anwendbar.
+
+318
+319
+
+SR 312.4
+Eingefügt durch Anhang Ziff. 1 des BG vom 19. März 2004 über die Teilung
 eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
 
 145
@@ -8721,122 +9244,155 @@ eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
 
 Schweizerisches Strafgesetzbuch
 
-Neunter Titel: Anstalten
-Art. 382351
-1. Anstalten.
-Pflicht der
-Kantone zur
-Errichtung
-
-1 Die Kantone sorgen dafür, dass die den Vorschriften dieses Gesetzes
-
-entsprechenden Anstalten zur Verfügung stehen.
-2 Die Kantone können über die gemeinsame Errichtung von Anstalten
-
-Vereinbarungen treffen.
-Art. 383
-Pflicht der
-Kantone zum
-Betriebe
+Art. 376
+4. Bewährungshilfe
 
 1 Die
 
-Kantone sorgen dafür, dass die Anstaltsreglemente und der
-Betrieb der Anstalten diesem Gesetz entsprechen. Sie sorgen dafür,
-dass den in Erziehungsanstalten eingewiesenen Jugendlichen eine
-Berufslehre ermöglicht wird.
+Kantone richten die Bewährungshilfe ein. Sie können diese
+Aufgabe privaten Vereinigungen übertragen.
 
-2 Die Kantone können über den gemeinsamen Betrieb von Anstalten
+2 Die Bewährungshilfe obliegt in der Regel dem Kanton, in dem die
 
-Vereinbarungen treffen oder sich das Mitbenützungsrecht an Anstalten
-anderer Kantone sichern.
-Art. 384352
+betreute Person Wohnsitz hat.
+Art. 377
+5. Anstalten und
+Einrichtungen.
+Pflicht der
+Kantone zur
+Errichtung und
+zum Betrieb
+
+1 Die Kantone errichten und betreiben Anstalten und Anstaltsabteilun-
+
+gen für Gefangene im offenen und geschlossenen Vollzug sowie für
+Gefangene in Halbgefangenschaft und im Arbeitsexternat.
+2 Sie können ferner Abteilungen für besondere Gefangenengruppen
+
+führen, insbesondere für:
+a.
+
+Frauen;
+
+b.
+
+Gefangene bestimmter Altersgruppen;
+
+c.
+
+Gefangene mit sehr langen oder sehr kurzen Strafen;
+
+d.
+
+Gefangene, die intensiv betreut oder behandelt werden müssen
+oder eine Aus- oder Weiterbildung erhalten.
+
+3 Sie errichten und betreiben die in diesem Gesetz für den Massnah-
+
+menvollzug vorgesehenen Einrichtungen.
+4 Sie sorgen dafür, dass die Reglemente und der Betrieb der Anstalten
+
+und Einrichtungen diesem Gesetz entsprechen.
+5 Sie fördern die Aus- und Weiterbildung des Personals.
+
+Art. 378
+Zusammenarbeit
+zwischen den
+Kantonen
+
+1 Die
+
+Kantone können über die gemeinsame Errichtung und den
+gemeinsamen Betrieb von Anstalten und Einrichtungen Vereinbarungen treffen oder sich das Mitbenutzungsrecht an Anstalten und Einrichtungen anderer Kantone sichern.
+
+2 Die
+
+Kantone informieren einander über die Besonderheiten ihrer
+Anstalten und Einrichtungen, namentlich über die Betreuungs-,
+Behandlungs- und Arbeitsangebote; sie arbeiten bei der Zuteilung der
+Gefangenen zusammen.
+Art. 379
+
 Zulassung von
 Privatanstalten
 
-Die Kantone können mit Privatanstalten, die den Anforderungen dieses Gesetzes entsprechen, Vereinbarungen treffen über die Einweisung
-in Trinkerheilanstalten, andere Heilanstalten und Pflegeanstalten,
-offene Anstalten für Verwahrte, Heime für die zeitweilige Unterbringung bedingt Entlassener oder Entlassungsanwärter, Erziehungsheime
-für Kinder und Jugendliche, Beobachtungsanstalten, Erziehungsheime
-für besonders schwierige Jugendliche sowie Arbeitserziehungsanstalten für Frauen.
-Art. 385353
+1 Die Kantone können privat geführten Anstalten und Einrichtungen
 
-2. Räume und
-Anstalten für die
-Einschliessung
-Jugendlicher
+die Bewilligung erteilen, Strafen in der Form der Halbgefangenschaft
+und des Arbeitsexternats sowie Massnahmen nach den Artikeln 59–61
+und 63 zu vollziehen.
+2 Die privat geführten Anstalten und Einrichtungen unterstehen der
 
-351
-
-Die Kantone sorgen dafür, dass für die Einschliessung Jugendlicher
-(Art. 95) geeignete Räume oder Anstalten zur Verfügung stehen.
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-352 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-353 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-
+Aufsicht der Kantone.
 146
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 311.0
 
-Bundesgesetz
+Art. 380
+Kostentragung
 
-Art. 386–390354
-3.–4. ...
+1 Die Kosten des Straf- und Massnahmenvollzugs tragen die Kantone.
+2 Der
 
-Art. 391355
-5. Aufsicht der
-Kantone
+Verurteilte wird in angemessener Weise an den Kosten des
+Vollzugs beteiligt:
+a.
 
-Die Kantone unterstellen die für den Vollzug von erzieherischen und
-sichernden Massnahmen bestimmten Privatanstalten sowie die Erziehungshilfe und die Unterbringung in einer Familie (Art. 84 und 91)
-einer sachgemässen, insbesondere auch ärztlichen Aufsicht.
-Art. 392
+durch deren Verrechnung mit seiner Arbeitsleistung im Strafoder Massnahmenvollzug;
 
-6. Oberaufsicht
-des Bundes
+b.
 
-Der Bundesrat hat über die Beobachtung dieses Gesetzes und der dazu
-gehörigen Ausführungsbestimmungen zu wachen (Art. 102 Ziff. 2
-BV356).
-Art. 393357
+nach Massgabe seines Einkommens und Vermögens, wenn er
+eine ihm zugewiesene Arbeit verweigert, obwohl sie den Vorgaben der Artikel 81 oder 90 Absatz 3 genügt; oder
 
-Zehnter Titel:
-Begnadigung. Wiederaufnahme des Verfahrens
-Art. 394
+c.
+
+durch Abzug eines Teils des Einkommens, das er auf Grund
+einer Tätigkeit im Rahmen der Halbgefangenschaft, des
+Arbeitsexternats oder des Wohn- und Arbeitsexternats erzielt.
+
+3 Die Kantone erlassen nähere Vorschriften über die Kostenbeteiligung
+
+der Verurteilten.
+
+Achter Titel:
+Begnadigung, Amnestie, Wiederaufnahme des Verfahrens
+Art. 381
 1. Begnadigung.
 Zuständigkeit
 
-Das Recht der Begnadigung mit Bezug auf Urteile, die auf Grund dieses oder eines andern Bundesgesetzes ergangen sind, wird ausgeübt:
-a.358 in den Fällen, in denen die Strafkammer des Bundesstrafgerichts oder eine Verwaltungsbehörde des Bundes geurteilt
+Das Recht der Begnadigung mit Bezug auf Urteile, die auf Grund
+dieses oder eines andern Bundesgesetzes ergangen sind, wird ausgeübt:
+a.
+
+in den Fällen, in denen die Strafkammer des Bundesstrafgerichts oder eine Verwaltungsbehörde des Bundes geurteilt
 hat, durch die Bundesversammlung;
+
 b.
-
-354
-
-355
-356
-357
-358
 
 in den Fällen, in denen eine kantonale Behörde geurteilt hat,
 durch die Begnadigungsbehörde des Kantons.
 
-Aufgehoben durch Art. 7 Abs. 2 des BG vom 6. Okt. 1966 über Bundesbeiträge an
-Strafvollzugs- und Erziehungsanstalten [AS 1967 29]. Siehe jedoch Art. 386 in der
-Fassung der Änd. vom 13. Dez. 2002 (Allg. Teil StGB) am Schluss dieses Textes. Diese
-Bestimmung lässt sich – bedingt durch die vorzeitige Inkraftsetzung – nicht korrekt in die
-Systematik des geltenden StGB integrieren.
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 49 und 186 der BV
-vom 18. April 1999 (SR 101).
-Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777; BBl 1965 I 561).
-Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
+Art. 382
+Begnadigungsgesuch
+
+1 Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetz-
+
+lichen Vertreter und, mit Einwilligung des Verurteilten, von seinem
+Verteidiger oder von seinem Ehegatten, seiner eingetragenen Partnerin
+oder seinem eingetragenen Partner gestellt werden.320
+2 Bei politischen Verbrechen und Vergehen und bei Straftaten, die mit
+
+einem politischen Verbrechen oder Vergehen zusammenhängen, ist
+überdies der Bundesrat oder die Kantonsregierung zur Einleitung des
+Begnadigungsverfahrens befugt.
+
+320
+
+Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
 
 147
 
@@ -8844,442 +9400,44 @@ Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kr
 
 Schweizerisches Strafgesetzbuch
 
-Art. 395
-Begnadigungsgesuch
-
-1 Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetz-
-
-lichen Vertreter und, mit Einwilligung des Verurteilten, von seinem
-Verteidiger oder von seinem Ehegatten gestellt werden.
-2 Bei politischen Verbrechen und Vergehen und bei Straftaten, die mit
-
-einem politischen Verbrechen oder Vergehen zusammenhängen, ist
-überdies der Bundesrat oder die Kantonsregierung zur Einleitung des
-Begnadigungsverfahrens befugt.
 3 Die
 
 Begnadigungsbehörde kann bestimmen, dass ein abgelehntes
 Begnadigungsgesuch vor Ablauf eines gewissen Zeitraums nicht
 erneuert werden darf.
-Art. 396
+Art. 383
 
 Wirkungen
 
-1 Durch
+1 Durch Begnadigung können alle durch rechtskräftiges Urteil aufer-
 
-Begnadigung können alle durch rechtskräftiges Urteil auferlegten Strafen ganz oder teilweise erlassen oder die Strafen in mildere Strafarten umgewandelt werden.
-
+legten Strafen ganz oder teilweise erlassen oder die Strafen in mildere
+Strafarten umgewandelt werden.
 2 Der Gnadenerlass bestimmt den Umfang der Begnadigung.
 
-Art. 397
-2. Wiederaufnahme des
+Art. 384
+2. Amnestie
+
+1 Die Bundesversammlung kann in Strafsachen, auf die dieses oder ein
+
+anderes Bundesgesetz Anwendung findet, eine Amnestie gewähren.
+2 Durch die Amnestie wird die strafrechtliche Verfolgung bestimmter
+
+Taten oder Kategorien von Tätern ausgeschlossen und der Erlass
+entsprechender Strafen ausgesprochen.
+Art. 385
+3. Wiederaufnahme des
 Verfahrens
 
 Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder
-eines andern Bundesgesetzes ergangen sind, wegen erheblicher Tatsachen oder Beweismittel, die dem Gerichte zur Zeit des frühern
+eines andern Bundesgesetzes ergangen sind, wegen erheblicher Tatsachen oder Beweismittel, die dem Gericht zur Zeit des früheren
 Verfahrens nicht bekannt waren, die Wiederaufnahme des Verfahrens
-zugunsten des Verurteilten zu gestatten.
-
-Elfter Titel:
-Ergänzende und Schlussbestimmungen359
-Art. 397bis 360
-Befugnis des
-Bundesrates
-zum Erlass
-von ergänzenden
-Bestimmungen
-
-359
-
-1 Der Bundesrat ist befugt, nach Anhören der Kantone, ergänzende
-
-Bestimmungen aufzustellen über
-a.
-
-den Vollzug von Gesamtstrafen, Zusatzstrafen und mehreren
-gleichzeitig vollziehbaren Einzelstrafen und Massnahmen,
-
-b.
-
-die Übernahme des Vollzuges von Strafen und Massnahmen
-durch einen andern Kanton,
-
-c.
-
-die Beteiligung des Heimat- und Wohnkantons an den Kosten
-des Vollzuges von Strafen und Massnahmen,
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-360 Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-148
-
-311.0
-
-Bundesgesetz
-
-d.
-
-das Vorgehen, wenn ein Täter zwischen der Begehung der Tat
-und der Beurteilung oder während des Vollzuges einer Strafe
-oder Massnahme von einer Altersstufe in eine andere übertritt,
-sowie wenn die strafbaren Handlungen in verschiedenen
-Altersstufen verübt wurden,
-
-e.
-
-den tageweisen Vollzug von Haftstrafen und Einschliessungsstrafen von nicht mehr als zwei Wochen, sowie den Vollzug
-von Einschliessungsstrafen in besondern Lagern und ähnlichen
-Einrichtungen,
-
-f.
-
-den Vollzug der Haftstrafen und Einschliessungsstrafen in der
-Form, dass der Verurteilte nur die Freizeit und die Nacht in der
-Anstalt zu verbringen hat,
-
-g.
-
-den Vollzug von Strafen und Massnahmen an kranken
-gebrechlichen und betagten Personen,
-
-h.
-
-die gänzliche Entfernung des Strafregistereintrags,
-
-i.
-
-die Arbeit in den Anstalten und die Nachtruhe,
-
-k.
-
-die Anstaltskleidung und die Anstaltskost,
-
-l.
-
-den Empfang von Besuchen und den Briefverkehr,
-
-m. die Entlöhnung der Arbeit und der Freizeitbeschäftigung.
-2 Der Bundesrat kann über die Trennung der Anstalten für Frauen auf
-
-Antrag der zuständigen kantonalen Behörde besondere Bestimmungen
-aufstellen.
-3 Der Bundesrat kann über die Trennung der Anstalten des Kantons
-
-Tessin auf Antrag der zuständigen kantonalen Behörde besondere
-Bestimmungen aufstellen.
-4 Der Bundesrat ist befugt, zwecks Weiterentwicklung der Methoden
-
-des Straf- und Massnahmenvollzugs versuchsweise für beschränkte
-Zeit vom Gesetz abweichende Vollzugsformen zu gestatten.
-Art. 398
-Aufhebung von
-Bundesrecht
-
-1 Mit dem Inkrafttreten dieses Gesetzes sind die damit in Widerspruch
-
-stehenden strafrechtlichen Bestimmungen des Bundes aufgehoben.
-2 Insbesondere sind aufgehoben:
-
-a.
-
-das Bundesgesetz vom 4. Februar 1853361 über das Bundesstrafrecht der schweizerischen Eidgenossenschaft; das Bundesgesetz vom 30. Juli 1859362 betreffend die Werbung und den
-Eintritt in den fremden Kriegsdienst; der Bundesbeschluss vom
-
-361
-
-[BS 3 303 Art. 342 Abs. 2 Ziff. 3, 4 766 Art. 61, 7 754 Art. 69 Ziff. 4 867 Art. 48;
-AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6]
-362 [AS VI 312]
-
-149
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-5. Juni 1902363 betreffend Revision von Artikel 67 des Bundesgesetzes vom 4. Februar 1853 über das Bundesstrafrecht;
-das Bundesgesetz vom 30. März 1906364 betreffend Ergänzung
-des Bundesstrafrechts vom 4. Februar 1853 in Bezug auf die
-anarchistischen Verbrechen; das Bundesgesetz vom 8. Oktober
-1936365 betreffend Angriffe auf die Unabhängigkeit der Eidgenossenschaft;
-
-363
-364
-365
-366
-367
-368
-369
-370
-371
-
-b.
-
-das Bundesgesetz vom 24. Juli 1852366 über die Auslieferung
-von Verbrechern oder Angeschuldigten; das Bundesgesetz
-vom 2. Februar 1872367 betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli
-1818 betreffend die Ausschreibung, Verfolgung, Festsetzung
-und Auslieferung von Verbrechern oder Beschuldigten, die
-diesfälligen Kosten, die Verhöre und Evokation von Zeugen in
-Kriminalfällen und die Restitution gestohlener Effekte
-
-c.
-
-Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes368;
-
-d.
-
-das Bundesgesetz vom 1. Juli 1922369 betreffend Umwandlung
-der Geldbusse in Gefängnis und die in andern Bundesgesetzen
-enthaltenen Bestimmungen über die Umwandlung der Bussen;
-
-e.
-
-Artikel 55–59 des Bundesgesetzes vom 24. Juni 1902370
-betreffend die elektrischen Schwach- und Starkstromanlagen;
-
-f.
-
-Artikel 36, 37, 42, 43, 44, 47, 49–52 und 53 Absatz 2 des
-Lebensmittelgesetzes371;
-
-g.
-
-Artikel 30 und 32 des Bundesgesetzes vom 24. Juni 1909372
-über Mass und Gewicht;
-
-h.
-
-Artikel 66–71 des Bundesgesetzes vom 7. April 1921373 über
-die Schweizerische Nationalbank;
-
-i.
-
-in Artikel 38 Absatz 3 des Bundesgesetzes vom 14. Oktober
-1922374 betreffend den Telegrafen- und Telefonverkehr, die
-Worte: «und der Kantone»;
-
-[AS 19 253]
-[AS 22 418]
-[AS 53 37]
-[AS III 161, IX 86]
-[AS X 672]
-SR 281.1
-[AS 38 523]
-SR 734.0. Die Art. 55–57 haben heute eine neue Fassung.
-[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
-Art. 58 Bst. a]
-372 [BS 10 3; AS 1949 II 1531, 1958 587. AS 1977 2394 Art. 28]
-373 [BS 6 74. AS 1954 599 Art. 70]
-374 [BS 7 867; AS 1970 706 Ziff. II 2, 1974 1857 Anhang Ziff. 18, 1979 1170 Ziff. V,
-1992 601 Art. 75 Ziff. 1 Bst. a und 2. AS 1992 581 Art. 62 Ziff. 1]
-
-150
-
-311.0
-
-Bundesgesetz
-
-k.
-
-vom Bundesgesetz vom 2. Oktober 1924375 betreffend den
-Postverkehr, Artikel 56 Absatz 1; Artikel 58, soweit er Postwertzeichen betrifft; Artikel 62 Ziffer 1 Absatz 4; in Artikel 63
-die Worte: «und der Kantone»;
-
-l.
-
-das Bundesgesetz vom 19. Dezember 1924376 betreffend den
-verbrecherischen Gebrauch von Sprengstoffen und giftigen
-Gasen;
-
-m. das Bundesgesetz vom 30. September 1925377 betreffend
-Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen;
-n.
-
-Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni
-1931378 über das Münzwesen;
-
-o.
-
-Artikel 9, 10 Ziffern 1 und 4, Artikel 19–21, 27 Absatz 2379,
-Artikel 71, 72, 260, 261, 262 Absätze 1 und 2, Artikel 263
-Absätze 1, 2 und 4, Artikel 327–330, 335–338 des Bundesstrafrechtspflegegesetzes380;
-
-p.
-
-Artikel 1–7 des Bundesbeschlusses vom 21. Juni 1935381
-betreffend den Schutz der Sicherheit der Eidgenossenschaft.
-
-Art. 399
-Abänderung von
-Bundesrecht
-
-Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden
-Bestimmungen des Bundesrechts wie folgt abgeändert:
-a.
-
-Artikel 3 Ziffer 15 des Bundesgesetzes vom 22. Januar 1892382
-betreffend die Auslieferung gegenüber dem Auslande erhält
-folgenden Wortlaut:
-...
-
-b.
-
-375
-
-376
-377
-378
-379
-380
-381
-382
-383
-
-in den Artikeln 39, 40 und 41 des Lebensmittelgesetzes383 ist
-die Freiheitsstrafe Haft;
-
-[BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1974 1857
-Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1987 1974 Art. 54
-Ziff. 4, 1993 901 Anhang Ziff. 17 3128 Art. 22, 1995 5489. AS 1997 2452 Anhang
-Ziff. 1]
-[AS 41 230]
-[AS 42 9]
-[BS 6 51. AS 1953 209 Art. 19]
-Heute: Art. 27bis Abs. 2.
-SR 312.0. Die Art. 71 und 72 haben heute eine neue Fassung.
-[AS 51 482. BS 3 531 Art. 169]
-[BS 3 509. AS 1982 846 Art. 109 Abs. 1]
-[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
-Art. 58 Bst. a]
-
-151
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-c.
-
-Artikel 11 letzter Absatz des Bundesgesetzes vom 2. Oktober
-1924384 betreffend Betäubungsmittel erhält folgenden Wortlaut:
-...
-
-d.
-
-Artikel 262 Absatz 3 des Bundesgesetzes vom 15. Juni 1934385
-über die Bundesstrafrechtspflege erhält folgenden Wortlaut:
-...
-
-e.
-
-Artikel 263 Absatz 3 des Bundesgesetzes vom 15. Juni 1934
-über die Bundesstrafrechtspflege erhält folgenden Wortlaut:
-...386
-
-Art. 400
-Aufhebung
-kantonalen
-Rechts
-
-1 Mit
-
-dem Inkrafttreten dieses Gesetzes sind die strafrechtlichen
-Bestimmungen der Kantone aufgehoben.
-
-2 Vorbehalten bleiben die strafrechtlichen Bestimmungen der Kantone
-
-über Gegenstände, die dieses Gesetz der kantonalen Gesetzgebung
-ausdrücklich überlassen hat.
-Art. 400bis 387
-Art. 401
-Inkrafttreten
-dieses Gesetzes
-
-1 Dieses Gesetz tritt mit dem 1. Januar 1942 in Kraft.
-2 Die Kantone haben die nötigen Einführungsbestimmungen bis zum
-
-31. Dezember 1940 dem Bundesrat zur Genehmigung vorzulegen.
-Versäumt ein Kanton diese Frist, so erlässt der Bundesrat vorläufig,
-unter Anzeige an die Bundesversammlung, die erforderlichen Verordnungen an Stelle des Kantons.
-
-384
-385
-386
-387
-
-152
-
-[BS 4 434. AS 1952 241 Art. 37 Abs. 2]
-SR 312.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-Text siehe im genannten BG.
-Eingefügt durch Ziff. VII des BG vom 23. März 1979 über den Schutz der persönlichen
-Geheimsphäre (AS 1979 1170; BBl 1976 I 529 II 1569). Aufgehoben durch Anhang
-Ziff. 1 des BG vom 6. Okt. 2000 betreffend die Überwachung des Post- und
-Fernmeldeverkehrs (SR 780.1).
-
-311.0
-
-Bundesgesetz
-
-Schlussbestimmungen der Änderung vom 18. März 1971388
-II389
-Die nach diesem Gesetz erforderliche Anstaltsreform390 ist von den
-Kantonen so bald als möglich, spätestens jedoch innert zehn Jahren
-nach Inkrafttreten der revidierten Bestimmungen durchzuführen. Für
-Heime und Anstalten nach Artikel 93ter des Gesetzes beträgt diese
-Frist längstens zwölf Jahre. Der Bundesrat trifft in der Zwischenzeit
-die nötigen Anordnungen.
-III
-1. Das Verhältnis der neuen Bestimmungen zum bisherigen Recht
-bestimmt sich nach den Regeln der Artikel 336 Buchstabe e, 337 und
-338.
-2. Artikel 100bis Ziffer 4 gilt nur bis zur Schaffung einer geschlossenen Arbeitserziehungsanstalt.
-3. Die Folgen, welche die bisherige Gesetzgebung des Bundes und der
-Kantone an die Einstellung in der bürgerlichen Ehrenfähigkeit knüpfte,
-gelten nicht für die Amtsunfähigkeit (Art. 51).
-Artikel 1 des Bundesgesetzes vom 29. April 1920391 betreffend die
-öffentlich-rechtlichen Folgen der fruchtlosen Pfändung und des Konkurses erhält folgenden Wortlaut:
-...
-Die Folgen der in früheren Urteilen ausgesprochenen Einstellungen in
-der bürgerlichen Ehrenfähigkeit fallen mit dem Inkrafttreten dieses
-Gesetzes dahin, soweit sie nicht die Wählbarkeit in Behörden und
-öffentliche Ämter betreffen.
-4. Artikel 241 Absatz 1 des Bundesgesetzes vom 15. Juni 1934392
-über die Bundesstrafrechtspflege wird wie folgt geändert:
-...
-
-388
-
-389
-390
-
-391
-392
-
-BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561) und
-für die Art. 49 Ziff. 4 Abs. 2, 82–99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in
-Kraft seit 1. Jan. 1974 (AS 1973 1840).
-Fassung gemäss Ziff. I des BB vom 7. Okt. 1983, in Kraft bis 31. Dez. 1985
-(AS 1983 1346; BBl 1983 III 405).
-BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561) und
-für die Art. 49 Ziff. 4 Abs. 2, 82-99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in
-Kraft seit 1. Jan. 1974 (AS 1973 1840).
-[BS 3 78; AS 1986 122 Ziff. II 4. AS 1995 1227 Anhang Ziff. 7]
-SR 312.0
-
-153
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Artikel 386 in der Fassung der Änderung vom
-13. Dezember 2002393
-Art. 386394
+zu Gunsten des Verurteilten zu gestatten.
+
+Neunter Titel:
+Präventionsmassnahmen, ergänzende Bestimmungen und
+allgemeine Übergangsbestimmungen
+Art. 386321
 1. Präventionsmassnahmen
 
 1 Der Bund kann Aufklärungs-, Erziehungs- und weitere Massnahmen
@@ -9290,37 +9448,283 @@ ergreifen, die darauf hinzielen, Straftaten zu verhindern und der Kriminalität 
 haben.
 3 Er kann sich an Organisationen beteiligen, welche Massnahmen im
 
-Sinne von Absatz 1 durchführen, oder derartige Organisationen schaffen und unterstützen.
+Sinne von Absatz 1 durchführen oder derartige Organisationen schaffen und unterstützen.
 4 Der
 
 Bundesrat regelt Inhalt, Ziele und Art der Präventionsmassnahmen.
 
-393
-394
+321
 
-154
+148
 
-BBl 2002 8240
-In Kraft seit 1. Jan. 2006 gemäss V vom 2. Dez. 2005 (AS 2005 5723).
+In Kraft seit 1. Jan. 2006 gemäss V vom 2. Dez. 2005 (AS 2005 5723)
 
-Bundesgesetz
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+311.0
+
+Art. 387
+2. Ergänzende
+Bestimmungen
+des Bundesrates
+
+1 Der Bundesrat ist befugt, nach Anhörung der Kantone Bestimmun-
+
+gen zu erlassen über:
+a.
+
+den Vollzug von Gesamtstrafen, Zusatzstrafen und mehreren
+gleichzeitig vollziehbaren Einzelstrafen und Massnahmen;
+
+b.
+
+die Übernahme des Vollzugs von Strafen und Massnahmen
+durch einen anderen Kanton;
+
+c.
+
+den Vollzug von Strafen und Massnahmen an kranken,
+gebrechlichen und betagten Personen;
+
+d.
+
+den Vollzug von Strafen und Massnahmen an Frauen nach
+Artikel 80;
+
+e.
+
+das Arbeitsentgelt des Gefangenen nach Artikel 83.
+
+2 Der Bundesrat kann über die Trennung der Anstalten des Kantons
+
+Tessin auf Antrag der zuständigen kantonalen Behörde besondere
+Bestimmungen aufstellen.
+3 Der Bundesrat kann vorsehen, dass aus dem Strafregister entfernte
+
+Daten zum Zweck der Forschung weiterhin aufbewahrt werden können; dabei ist der Persönlichkeitsschutz zu wahren und sind die Grundsätze des Datenschutzes einzuhalten.
+4 Der Bundesrat kann versuchsweise und für beschränkte Zeit:
+
+a.
+
+neue Strafen und Massnahmen sowie neue Vollzugsformen
+einführen oder gestatten und den Anwendungsbereich bestehender Sanktionen und Vollzugsformen ändern;
+
+b.
+
+einführen oder gestatten, dass der Vollzug von Freiheitsstrafen
+an privat geführte Anstalten, die den Anforderungen dieses
+Gesetzes betreffend den Vollzug der Strafen (Art. 74–85, 91 und
+92) genügen, übertragen wird. Diese Anstalten unterstehen der
+Aufsicht der Kantone.
+
+5 Die kantonalen Ausführungsbestimmungen für die Erprobung neuer
+
+Sanktionen und Vollzugsformen und den privat geführten Strafvollzug
+(Abs. 4) bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes.
+Art. 388
+3. Allgemeine
+Übergangsbestimmungen.
+Vollzug früherer
+Urteile
+
+1 Urteile,
+
+die in Anwendung des bisherigen Rechts ausgesprochen
+worden sind, werden nach bisherigem Recht vollzogen. Vorbehalten
+sind die Ausnahmen nach den Absätzen 2 und 3.
+
+2 Bedroht das neue Recht die Tat, für welche nach bisherigem Recht
+
+eine Verurteilung erfolgt ist, nicht mit Strafe, so wird die ausgesprochene Strafe oder Massnahme nicht mehr vollzogen.
+
+149
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+3 Die Bestimmungen des neuen Rechts über das Vollzugsregime von
+
+Strafen und Massnahmen sowie über die Rechte und Pflichten des
+Gefangenen sind auch auf Täter anwendbar, die nach bisherigem
+Recht verurteilt worden sind.
+Art. 389
+Verjährung
+
+1 Bestimmt es das Gesetz nicht anders, so sind die Bestimmungen des
+
+neuen Rechts über die Verfolgungs- und die Vollstreckungsverjährung, wenn sie milder sind als das bisherige Recht, auch auf die Täter
+anwendbar, die vor Inkrafttreten dieses Gesetzes eine Tat verübt haben
+oder beurteilt wurden.
+2 Der vor Inkrafttreten des neuen Rechts abgelaufene Zeitraum wird
+
+angerechnet.
+Art. 390
+Antragsdelikte
+
+1 Bei Taten, die nur auf Antrag strafbar sind, berechnet sich die Frist
+
+zur Antragstellung nach dem Gesetz, das zur Zeit der Tat galt.
+2 Erfordert das neue Recht für eine Tat, die nach dem bisherigen Recht
+
+von Amtes wegen zu verfolgen war, einen Strafantrag, so beginnt die
+Frist zur Stellung des Antrags mit Inkrafttreten des neuen Rechts. War
+die Verfolgung bereits eingeleitet, so wird sie nur auf Antrag fortgeführt.
+3 Erfordert das neue Recht für eine Tat, die nach dem bisherigen Recht
+
+nur auf Antrag strafbar war, die Verfolgung von Amtes wegen, so wird
+die vor Inkrafttreten des neuen Rechts begangene Tat nur auf Antrag
+bestraft.
+Art. 391
+4. Kantonale
+Einführungsbestimmungen
+
+Die Kantone teilen dem Bund die nötigen Einführungsbestimmungen
+zum Schweizerischen Strafgesetzbuch mit.
+Art. 392
+
+5. Inkrafttreten
+dieses Gesetzes
+
+150
+
+Dieses Gesetz tritt am 1. Januar 1942 in Kraft.
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+311.0
+
+Schlussbestimmungen der Änderung vom 18. März 1971322
+Schlussbestimmungen der Änderung vom 13. Dezember 2002323
+1. Vollzug von Strafen
+1 Artikel 46 ist auf den Widerruf des bedingten Strafvollzugs, der nach bisherigem
+
+Recht angeordnet wurde, anwendbar. Das Gericht kann an Stelle der Freiheitsstrafe
+eine Geldstrafe (Art. 34–36) oder gemeinnützige Arbeit (Art. 37–39) anordnen.
+2 Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-
+
+Art. 51324), Entziehung der elterlichen Gewalt und der Vormundschaft (altArt. 53325), Landesverweisung auf Grund eines Strafurteils (alt-Art. 55326), Wirtshausverbot (alt-Art. 56327) sind mit Inkrafttreten des neuen Rechts aufgehoben.
+3 Die
+
+Bestimmungen des neuen Rechts über den Vollzug von Freiheitsstrafen
+(Art. 74–85, 91 und 92) sowie über die Bewährungshilfe, die Weisungen und die
+freiwillige soziale Betreuung (Art. 93–96) sind auch auf die Täter anwendbar, die
+nach bisherigem Recht verurteilt worden sind.
+2.328 Anordnung und Vollzug von Massnahmen
+
+1 Die Bestimmungen des neuen Rechts über die Massnahmen (Art. 56–65) und über
+
+den Massnahmenvollzug (Art. 90) sind auch auf die Täter anwendbar, die vor deren
+Inkrafttreten eine Tat begangen haben oder beurteilt worden sind. Jedoch gilt:
+a.
+
+Die nachträgliche Anordnung der Verwahrung nach Artikel 65 Absatz 2 ist
+nur zulässig, wenn die Verwahrung auch gestützt auf Artikel 42 oder 43
+Ziffer 1 Absatz 2 des bisherigen Rechts möglich gewesen wäre.
+
+b.
+
+Die Einweisung junger Erwachsener in eine Arbeitserziehungsanstalt
+(Art. 100bis in der Fassung vom 18. März 1971329) und eine Massnahme für
+junge Erwachsene (Art. 61) dürfen nicht länger als vier Jahre dauern.
+
+2 Bis spätestens zwölf Monate nach Inkrafttreten des neuen Rechts überprüft das
+
+Gericht, ob bei Personen, die nach den Artikeln 42 oder 43 Ziffer 1 Absatz 2 des
+bisherigen Rechts verwahrt sind, die Voraussetzungen für eine therapeutische
+Massnahme (Art. 59–61 oder 63) erfüllt sind. Trifft dies zu, so ordnet das Gericht die
+entsprechende Massnahme an; andernfalls wird die Verwahrung nach neuem Recht
+weitergeführt.
+322
+
+323
+324
+325
+326
+327
+328
+329
+
+BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561) und
+für die Art. 49 Ziff. 4 Abs. 2, 82–99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in
+Kraft seit 1. Jan. 1974 (AS 1973 1840). Aufgehoben durch Ziff. IV des BG vom
+13. Dez. 2002, mit Wirkung seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+AS 2006 3459 3535; BBl 1999 1979
+AS 1971 777
+BS 3 203
+AS 1951 1
+BS 3 203
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+AS 1971 777
+
+151
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+3. Strafregister
+1 Die Bestimmungen des neuen Rechts über das Strafregister (Art. 365–371) sind
+
+auch auf Urteile anwendbar, die auf Grund des bisherigen Rechts ergangen sind.
+2 Bis
+
+spätestens sechs Monate nach Inkrafttreten des neuen Rechts entfernt die
+zuständige Behörde von Amtes wegen Eintragungen betreffend:
+a.
+
+Erziehungsmassnahmen (Art. 91 in der Fassung vom 18. März 1971330),
+ausgenommen diejenigen, die gestützt auf Artikel 91 Ziffer 2 in der Fassung
+vom 18. März 1971 angeordnet wurden;
+
+b.
+
+besondere Behandlung (Art. 92 in der Fassung vom 18. März 1971);
+
+c.
+
+die Verpflichtung zu einer Arbeitsleistung (Art. 95 in der Fassung vom
+18. März 1971).331
+
+3 Nach
+
+bisherigem Recht gelöschte Eintragungen erscheinen nicht mehr im
+Strafregisterauszug für Privatpersonen.332
+4. Einrichtungen für den Massnahmenvollzug
+Die Kantone errichten bis spätestens zehn Jahre nach Inkrafttreten dieser
+Änderungen Einrichtungen für den Vollzug der Massnahmen nach den Artikeln 59
+Absatz 3 sowie 64 Absatz 3.
+
+330
+331
+
+AS 1971 777
+Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+332 Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+
+152
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 311.0
 
 Inhaltsverzeichnis
 Erstes Buch: Allgemeine Bestimmungen
 Erster Teil: Verbrechen und Vergehen
-Erster Titel: Der Bereich des Strafgesetzes
-1. Keine Strafe ohne Gesetz
-2. Zeitliche Geltung des Gesetzes
-3. Räumliche Geltung des Gesetzes.
+Erster Titel: Geltungsbereich
+1. Keine Sanktion ohne Gesetz
+2. Zeitlicher Geltungsbereich
+3. Räumlicher Geltungsbereich.
 Verbrechen oder Vergehen im Inland
-Verbrechen oder Vergehen im Auslande gegen den Staat
-Verbrechen oder Vergehen im Auslande gegen Schweizer
-Verbrechen oder Vergehen von Schweizern im Ausland
-Andere Verbrechen oder Vergehen im Ausland
-Ort der Begehung
-4. Persönliche Geltung des Gesetzes
+Verbrechen oder Vergehen im Ausland gegen den Staat
+Straftaten gegen Unmündige im Ausland
+Gemäss staatsvertraglicher Verpflichtung verfolgte Auslandtaten
+Andere Auslandtaten
+Begehungsort
+4. Persönlicher Geltungsbereich
 
 Art. 1
 Art. 2
@@ -9328,39 +9732,40 @@ Art. 3
 Art. 4
 Art. 5
 Art. 6
-Art. 6bis
 Art. 7
 Art. 8
+Art. 9
 
-Zweiter Titel: Die Strafbarkeit
-1. Verbrechen und Vergehen
-2. Zurechnungsfähigkeit
-Unzurechnungsfähigkeit
-Verminderte Zurechnungsfähigkeit
-Ausnahme
-Zweifelhafter Geisteszustand des Beschuldigten
-aufgehoben
-3. Schuld.
-Vorsatz und Fahrlässigkeit
-Irrige Vorstellung über den Sachverhalt
-Rechtsirrtum
+Zweiter Titel: Strafbarkeit
+1. Verbrechen und Vergehen.
+Begriff
+Begehen durch Unterlassen
+2. Vorsatz und Fahrlässigkeit.
+Begriffe
+Sachverhaltsirrtum
+3. Rechtmässige Handlungen und Schuld.
+Gesetzlich erlaubte Handlung
+Rechtfertigende Notwehr
+Entschuldbare Notwehr
+Rechtfertigender Notstand
+Entschuldbarer Notstand
+Schuldunfähigkeit und verminderte Schuldfähigkeit
+Zweifelhafte Schuldfähigkeit
+Irrtum über die Rechtswidrigkeit
 4. Versuch.
-Unvollendeter Versuch. Rücktritt
-Vollendeter Versuch. Tätige Reue
-Untauglicher Versuch
+Strafbarkeit des Versuchs
+Rücktritt und tätige Reue
 5. Teilnahme.
 Anstiftung
-Gehilfenschaft
-Persönliche Verhältnisse
-6. Strafbarkeit der Medien
-Quellenschutz
 
-Art. 9
 Art. 10
 Art. 11
 Art. 12
 Art. 13
-Art. 14–17
+Art. 14
+Art. 15
+Art. 16
+Art. 17
 Art. 18
 Art. 19
 Art. 20
@@ -9368,267 +9773,295 @@ Art. 21
 Art. 22
 Art. 23
 Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 27bis
-155
+153
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-7. Strafantrag.
+Gehilfenschaft
+Teilnahme am Sonderdelikt
+Persönliche Verhältnisse
+6. Strafbarkeit der Medien
+Quellenschutz
+7. Vertretungsverhältnisse
+8. Strafantrag.
 Antragsrecht
-Frist
+Antragsfrist
 Unteilbarkeit
 Rückzug
-8. Rechtmässige Handlungen.
-Gesetz, Amts- oder Berufspflicht
-Notwehr
-Notstand
 
+Art. 25
+Art. 26
+Art. 27
 Art. 28
+Art. 28a
 Art. 29
 Art. 30
 Art. 31
 Art. 32
 Art. 33
-Art. 34
 
-Dritter Titel: Strafen, sichernde und andere Massnahmen
-Erster Abschnitt: Die einzelnen Strafen und
-Massnahmen
-1. Freiheitsstrafen.
-Zuchthausstrafe
-Gefängnisstrafe
-Vollzug der Zuchthaus- und Gefängnisstrafe
-Vollzug kurzer Gefängnisstrafen
-Bedingte Entlassung
-Haftstrafe
-Unterbrechung des Vollzuges
-Bedingter Strafvollzug
-2. Sichernde Massnahmen.
-Verwahrung von Gewohnheitsverbrechern
-Massnahmen an geistig Abnormen
-Behandlung von Trunk- und Rauschgiftsüchtigen
-Bedingte und probeweise Entlassung
-3. Gemeinsame Bestimmungen für Freiheitsstrafen und
-sichernde Massnahmen
-Schutzaufsicht
-4. Busse.
-Betrag
+Dritter Titel: Strafen und Massnahmen
+Erstes Kapitel: Strafen
+Erster Abschnitt: Geldstrafe, gemeinnützige Arbeit,
+Freiheitsstrafe
+1. Geldstrafe.
+Bemessung
 Vollzug
-Verbindung mit Freiheitsstrafe
-5. Nebenstrafen.
-Amtsunfähigkeit
-Aufgehoben
-Entziehung der elterlichen Gewalt und der Vormundschaft
+Ersatzfreiheitsstrafe
+2. Gemeinnützige Arbeit.
+Inhalt
+Vollzug
+Umwandlung
+3. Freiheitsstrafe.
+Im Allgemeinen
+Kurze unbedingte Freiheitsstrafe
 
-156
-
+Art. 34
 Art. 35
 Art. 36
 Art. 37
-Art. 37bis
 Art. 38
 Art. 39
 Art. 40
 Art. 41
+
+Zweiter Abschnitt: Bedingte und teilbedingte Strafen
+1. Bedingte Strafen
+2. Teilbedingte Strafen
+3. Gemeinsame Bestimmungen.
+Probezeit
+Bewährung
+Nichtbewährung
+
 Art. 42
 Art. 43
 Art. 44
 Art. 45
 Art. 46
+
+Dritter Abschnitt: Strafzumessung
+1. Grundsatz
+2. Strafmilderung.
+
+154
+
 Art. 47
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+Gründe
+Wirkung
+3. Konkurrenz
+4. Begründungspflicht
+5. Anrechnung der Untersuchungshaft
+
+311.0
 Art. 48
+Art. 48a
 Art. 49
 Art. 50
 Art. 51
+
+Vierter Abschnitt: Strafbefreiung und Einstellung des
+Verfahrens
+1. Gründe für die Strafbefreiung.
+Fehlendes Strafbedürfnis
+Wiedergutmachung
+Betroffenheit des Täters durch seine Tat
+2. Gemeinsame Bestimmungen
+3. Einstellung des Verfahrens. Ehegatte, eingetragene
+Partnerin, eingetragener Partner oder Lebenspartner als Opfer
+
 Art. 52
 Art. 53
-
-Bundesgesetz
-
-Verbot, einen Beruf, ein Gewerbe oder ein Handelsgeschäft
-auszuüben
-Landesverweisung
-Wirtshausverbot
-6. Andere Massnahmen.
-Friedensbürgschaft
-Einziehung
-a. Sicherungseinziehung
-b. Einziehung von Vermögenswerten
-Verwendungen zugunsten des Geschädigten
-Veröffentlichung des Urteils
-Strafregister
-
-311.0
-
 Art. 54
 Art. 55
+Art. 55a
+
+Zweites Kapitel: Massnahmen
+Erster Abschnitt: Therapeutische Massnahmen und
+Verwahrung
+1. Grundsätze
+Zusammentreffen von Massnahmen
+Verhältnis der Massnahmen zu den Strafen
+Vollzug
+2. Stationäre therapeutische Massnahmen.
+Behandlung von psychischen Störungen
+Suchtbehandlung
+Massnahmen für junge Erwachsene
+Bedingte Entlassung
+Nichtbewährung
+Endgültige Entlassung
+Aufhebung der Massnahme
+Prüfung der Entlassung und der Aufhebung
+3. Ambulante Behandlung.
+Voraussetzungen und Vollzug
+Aufhebung der Massnahme
+Vollzug der aufgeschobenen Freiheitsstrafe
+4. Verwahrung.
+Voraussetzungen und Vollzug
+Aufhebung und Entlassung
+
 Art. 56
+Art. 56a
 Art. 57
 Art. 58
 Art. 59
 Art. 60
 Art. 61
 Art. 62
-
-Zweiter Abschnitt: Die Strafzumessung
-1. Allgemeine Regel
-2. Strafmilderung.
-Mildernde Umstände
-Strafsätze
-Strafmilderung nach freiem Ermessen
-2a Verzicht auf Weiterverfolgung und Strafbefreiung.
-Betroffenheit des Täters durch seine Tat
-Ehegatte oder Lebenspartner als Opfer
-3. Strafschärfung.
-Rückfall
-Zusammentreffen von strafbaren Handlungen oder Strafbestimmungen
-4. Anrechnung der Untersuchungshaft
-
+Art. 62a
+Art. 62b
+Art. 62c
+Art. 62d
 Art. 63
+Art. 63a
+Art. 63b
 Art. 64
-Art. 65
-Art. 66
-Art. 66bis
-Art. 66ter
-Art. 67
-Art. 68
-Art. 69
+Art. 64a
 
-Dritter Abschnitt: Die Verjährung
-1. Verfolgungsverjährung.
-Fristen
-Beginn
-Aufgehoben
-2. Vollstreckungsverjährung.
-Fristen
-Beginn
-Ruhen und Unterbrechung
-3. Unverjährbarkeit
-
-Art. 70
-Art. 71
-Art. 72
-Art. 73
-Art. 74
-Art. 75
-Art. 75bis
-
-157
+155
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-Vierter Abschnitt: Die Rehabilitation
-Aufgehoben
-Wiedereinsetzung in die Amtsfähigkeit
-Wiedereinsetzung in die elterliche Gewalt und in
-die Fähigkeit, Vormund zu sein
-Aufhebung des Verbotes, einen Beruf, ein Gewerbe oder ein
-Handelsgeschäft auszuüben
-Löschung des Eintrags im Strafregister
-Gemeinsame Bestimmungen
+Prüfung der Entlassung
+5. Änderung der Sanktion
 
+Art. 64b
+Art. 65
+
+Zweiter Abschnitt: Andere Massnahmen
+1. Friedensbürgschaft
+2. Berufsverbot
+Vollzug
+3. Fahrverbot
+4. Veröffentlichung des Urteils
+5. Einziehung.
+a. Sicherungseinziehung
+b. Einziehung von Vermögenswerten.
+Grundsätze
+Ersatzforderungen
+Einziehung von Vermögenswerten einer kriminellen
+Organisation
+6. Verwendung zu Gunsten des Geschädigten
+
+Art. 66
+Art. 67
+Art. 67a
+Art. 67b
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Art. 72
+Art. 73
+
+Vierter Titel: Vollzug von Freiheitsstrafen und
+freiheitsentziehenden Massnahmen
+1. Vollzugsgrundsätze
+2. Vollzug von Freiheitsstrafen.
+Grundsätze
+Besondere Sicherheitsmassnahmen
+Vollzugsort
+Normalvollzug
+Arbeitsexternat und Wohnexternat
+Halbgefangenschaft
+Einzelhaft
+Vollzugsform für kurze Freiheitsstrafen
+Abweichende Vollzugsformen
+Arbeit
+Aus- und Weiterbildung
+Arbeitsentgelt
+Beziehungen zur Aussenwelt
+Kontrollen und Untersuchungen
+Bedingte Entlassung.
+a. Gewährung
+b. Probezeit
+
+156
+
+Art. 74
+Art. 75
+Art. 75a
 Art. 76
 Art. 77
+Art. 77a
+Art. 77b
 Art. 78
 Art. 79
 Art. 80
 Art. 81
-
-Vierter Titel: Kinder und Jugendliche
-Erster Abschnitt: Kinder
-Altersgrenzen
-Untersuchung
-Erziehungsmassnahmen
-Besondere Behandlung
-Änderung der Massnahmen
-Vollzug und Aufhebung der Massnahmen
-Disziplinarstrafen
-Absehen von Massnahmen und Disziplinarstrafen
-
 Art. 82
 Art. 83
 Art. 84
 Art. 85
 Art. 86
-Art. 86bis
 Art. 87
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+311.0
+
+c. Bewährung
+d. Nichtbewährung
+3. Vollzug von Massnahmen
+4. Gemeinsame Bestimmungen.
+Disziplinarrecht
+Unterbrechung des Vollzugs
+
 Art. 88
-
-Zweiter Abschnitt: Jugendliche
-Altersgrenzen
-Untersuchung
-Erziehungsmassnahmen
-Besondere Behandlung
-Änderung der Massnahmen
-Vollzug und Versetzung in eine Arbeitserziehungsanstalt
-Einweisung in ein Erziehungsheim für besonders schwierige
-Jugendliche
-Bedingte Entlassung und Aufhebung der Massnahme
-Entlassung aus der besondern Behandlung
-Bestrafung
-Bedingter Strafvollzug
-Aufschub der Anordnung einer Strafe oder Massnahme
-Absehen von Massnahmen oder Strafen
-Löschung des Eintrags im Strafregister
-
 Art. 89
 Art. 90
 Art. 91
 Art. 92
+
+Fünfter Titel: Bewährungshilfe, Weisungen und
+freiwillige soziale Betreuung
+Bewährungshilfe
+Weisungen
+Gemeinsame Bestimmungen
+Soziale Betreuung
+
 Art. 93
-Art. 93bis
-Art. 93ter
 Art. 94
-Art. 94bis
 Art. 95
 Art. 96
+
+Sechster Titel: Verjährung
+1. Verfolgungsverjährung.
+Fristen
+Beginn
+2. Vollstreckungsverjährung.
+Fristen
+Beginn
+3. Unverjährbarkeit
+
 Art. 97
 Art. 98
 Art. 99
-
-Fünfter Titel: Junge Erwachsene
-Altersgrenzen. Erhebungen
-Einweisung in eine Arbeitserziehungsanstalt
-158
-
 Art. 100
-Art. 100bis
+Art. 101
 
-311.0
-
-Bundesgesetz
-
-Bedingte Entlassung und Aufhebung der Massnahme
-
-Art. 100ter
-
-Sechster Titel: Verantwortlichkeit des Unternehmens
+Siebenter Titel: Verantwortlichkeit des Unternehmens
 Strafbarkeit
 Strafverfahren
 
-Art. 100quater
-Art. 100quinquies
+Art. 102
+Art. 102a
 
 Zweiter Teil: Übertretungen
-Die Übertretung
-Anwendung der allgemeinen Bestimmungen des Ersten Teils
-Ausschluss der Anwendbarkeit
-Bedingte Anwendbarkeit
-Bedingter Strafvollzug
+Begriff
+Anwendbarkeit der Bestimmungen des Ersten Teils
+Keine oder bedingte Anwendbarkeit
 Busse
-Strafmilderung
-Rückfall
+Gemeinnützige Arbeit
+Aus gesetzestechnischen Gründen leer
 Verjährung
 
-Art. 101
-Art. 102
 Art. 103
 Art. 104
 Art. 105
@@ -9637,8 +10070,14 @@ Art. 107
 Art. 108
 Art. 109
 
-Erklärung gesetzlicher Ausdrücke
+Dritter Teil: Begriffe
 Art. 110
+
+157
+
+311.0
+
+Schweizerisches Strafgesetzbuch
 
 Zweites Buch: Besondere Bestimmungen
 Erster Titel: Strafbare Handlungen gegen Leib und Leben
@@ -9660,6 +10099,17 @@ Schwere Körperverletzung
 Einfache Körperverletzung
 Aufgehoben
 Fahrlässige Körperverletzung
+Tätlichkeiten
+4. Gefährdung des Lebens und der Gesundheit.
+Aussetzung
+Unterlassung der Nothilfe
+Falscher Alarm
+Gefährdung des Lebens
+Aufgehoben
+Raufhandel
+Angriff
+Gewaltdarstellungen
+Verabreichen gesundheitsgefährdender Stoffe an Kinder
 
 Art. 111
 Art. 112
@@ -9676,24 +10126,6 @@ Art. 122
 Art. 123
 Art. 124
 Art. 125
-159
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Tätlichkeiten
-4. Gefährdung des Lebens und der Gesundheit.
-Aussetzung
-Unterlassung der Nothilfe
-Falscher Alarm
-Gefährdung des Lebens
-Aufgehoben
-Raufhandel
-Angriff
-Gewaltdarstellungen
-Verabreichen gesundheitsgefährdender Stoffe an Kinder
-
 Art. 126
 Art. 127
 Art. 128
@@ -9712,6 +10144,16 @@ Veruntreuung
 Diebstahl
 Raub
 Sachentziehung
+158
+
+Art. 137
+Art. 138
+Art. 139
+Art. 140
+Art. 141
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
 Unrechtmässige Verwendung von Vermögenswerten
 Unrechtmässige Entziehung von Energie
 Unbefugte Datenbeschaffung
@@ -9731,35 +10173,6 @@ Unwahre Angaben über kaufmännische Gewerbe
 Unwahre Angaben gegenüber Handelsregisterbehörden
 Aufgehoben
 Warenfälschung
-
-160
-
-Art. 137
-Art. 138
-Art. 139
-Art. 140
-Art. 141
-Art. 141bis
-Art. 142
-Art. 143
-Art. 143bis
-Art. 144
-Art. 144bis
-Art. 145
-Art. 146
-Art. 147
-Art. 148
-Art. 149
-Art. 150
-Art. 150bis
-Art. 151
-Art. 152
-Art. 153
-Art. 154
-Art. 155
-
-Bundesgesetz
-
 Erpressung
 Wucher
 Ungetreue Geschäftsbesorgung
@@ -9779,12 +10192,26 @@ Verfügung über mit Beschlag belegte Vermögenswerte
 Erschleichung eines gerichtlichen Nachlassvertrages
 Gerichtlicher Nachlassvertrag
 Widerruf des Konkurses
-4. Allgemeine Bestimmungen.
-Anwendung auf juristische Personen und Gesellschaften
-Verbindung von Freiheitsstrafe mit Busse
-Geringfügige Vermögensdelikte
 
 311.0
+Art. 141bis
+Art. 142
+Art. 143
+Art. 143bis
+Art. 144
+Art. 144bis
+Art. 145
+Art. 146
+Art. 147
+Art. 148
+Art. 149
+Art. 150
+Art. 150bis
+Art. 151
+Art. 152
+Art. 153
+Art. 154
+Art. 155
 Art. 156
 Art. 157
 Art. 158
@@ -9803,6 +10230,17 @@ Art. 169
 Art. 170
 Art. 171
 Art. 171bis
+159
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+4. Allgemeine Bestimmungen.
+Aufgehoben
+Verbindung von Freiheitsstrafe mit Geldstrafe
+Geringfügige Vermögensdelikte
+
 Art. 172
 Art. 172bis
 Art. 172ter
@@ -9823,27 +10261,18 @@ Beschimpfung
 Art. 177
 Verjährung
 Art. 178
-2. Strafbare Handlungen gegen den Geheim- oder
-Privatbereich.
+2. Strafbare Handlungen gegen den Geheim- oder Privatbereich.
 Verletzung des Schriftgeheimnisses
 Art. 179
 Abhören und Aufnehmen fremder Gespräche
 Art. 179bis
 Unbefugtes Aufnehmen von Gesprächen
 Art. 179ter
-
-161
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Verletzung des Geheim- oder Privatbereichs durch
-Aufnahmegeräte
+Verletzung des Geheim- oder Privatbereichs durch Aufnahmegeräte
 Art. 179quater
 Nicht strafbares Aufnehmen
 Art. 179quinquies
-Inverkehrbringen und Anpreisen von Abhör-, Ton- und Bildaufnahmegeräten
+Inverkehrbringen und Anpreisen von Abhör-, Tonund Bildaufnahmegeräten
 Art. 179sexies
 Missbrauch einer Fernmeldeanlage
 Art. 179septies
@@ -9852,7 +10281,8 @@ Art. 179octies
 Unbefugtes Beschaffen von Personendaten
 Art. 179novies
 
-Vierter Titel: Verbrechen und Vergehen gegen die Freiheit
+Vierter Titel: Verbrechen und Vergehen gegen die
+Freiheit
 Drohung
 Nötigung
 Menschenhandel
@@ -9861,6 +10291,8 @@ Erschwerende Umstände
 Geiselnahme
 Hausfriedensbruch
 
+160
+
 Art. 180
 Art. 181
 Art. 182
@@ -9868,6 +10300,10 @@ Art. 183
 Art. 184
 Art. 185
 Art. 186
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+311.0
 
 Fünfter Titel: Strafbare Handlungen gegen die sexuelle
 Integrität
@@ -9895,7 +10331,7 @@ Förderung der Prostitution
 Art. 195
 Aufgehoben
 Art. 196
-4. Pornographie
+4. Pornografie
 Art. 197
 5. Übertretungen gegen die sexuelle Integrität.
 Sexuelle Belästigungen
@@ -9907,16 +10343,11 @@ Art. 200
 Aufgehoben
 Art. 201–212
 
-162
-
-311.0
-
-Bundesgesetz
-
-Sechster Titel: Verbrechen und Vergehen gegen die Familie
+Sechster Titel: Verbrechen und Vergehen gegen die
+Familie
 Inzest
 Aufgehoben
-Mehrfache Ehe
+Mehrfache Ehe oder eingetragene Partnerschaft
 Aufgehoben
 Vernachlässigung von Unterhaltspflichten
 Aufgehoben
@@ -9932,14 +10363,25 @@ Art. 218
 Art. 219
 Art. 220
 
-Siebenter Titel: Gemeingefährliche Verbrechen und Vergehen
+Siebenter Titel: Gemeingefährliche Verbrechen und
+Vergehen
 Brandstiftung
 Fahrlässige Verursachung einer Feuersbrunst
 Verursachung einer Explosion
-Gefährdung durch Sprengstoffe und giftige Gase in
-verbrecherischer Absicht
-Gefährdung ohne verbrecherische Absicht. Fahrlässige
-Gefährdung
+
+Art. 221
+Art. 222
+Art. 223
+
+161
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Gefährdung durch Sprengstoffe und giftige Gase in verbrecherischer Absicht
+Gefährdung ohne verbrecherische Absicht.
+Fahrlässige Gefährdung
 Herstellen, Verbergen, Weiterschaffen von Sprengstoffen
 und giftigen Gasen
 Gefährdung durch Kernenergie, Radioaktivität und
@@ -9951,9 +10393,6 @@ Schutzvorrichtungen
 Gefährdung durch Verletzung der Regeln der Baukunde
 Beseitigung oder Nichtanbringung von Sicherheitsvorrichtungen
 
-Art. 221
-Art. 222
-Art. 223
 Art. 224
 Art. 225
 Art. 226
@@ -9966,8 +10405,8 @@ Art. 230
 
 Achter Titel: Verbrechen und Vergehen gegen die
 öffentliche Gesundheit
-Gefährdung durch gentechnisch veränderte oder
-pathogene Organismen
+Gefährdung durch gentechnisch veränderte oder pathogene
+Organismen
 Verbreiten menschlicher Krankheiten
 Verbreiten von Tierseuchen
 Verbreiten von Schädlingen
@@ -9982,12 +10421,6 @@ Art. 233
 Art. 234
 Art. 235
 Art. 236
-
-163
-
-311.0
-
-Schweizerisches Strafgesetzbuch
 
 Neunter Titel: Verbrechen und Vergehen gegen den
 öffentlichen Verkehr
@@ -10007,11 +10440,7 @@ In Umlaufsetzen falschen Geldes
 Nachmachen von Banknoten, Münzen oder amtlichen Wertzeichen ohne Fälschungsabsicht
 Einführen, Erwerben, Lagern falschen Geldes
 Fälschung amtlicher Wertzeichen
-Fälschung amtlicher Zeichen
-Fälschungsgeräte; unrechtmässiger Gebrauch von Geräten
-Fälschung von Mass und Gewicht
-Einziehung
-Geld und Wertzeichen des Auslandes
+162
 
 Art. 240
 Art. 241
@@ -10019,6 +10448,16 @@ Art. 242
 Art. 243
 Art. 244
 Art. 245
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+Fälschung amtlicher Zeichen
+Fälschungsgeräte; unrechtmässiger Gebrauch von Geräten
+Fälschung von Mass und Gewicht
+Einziehung
+Geld und Wertzeichen des Auslandes
+
+311.0
 Art. 246
 Art. 247
 Art. 248
@@ -10060,17 +10499,11 @@ Finanzierung des Terrorismus
 Art. 260quinquies
 Störung der Glaubens- und Kultusfreiheit
 Art. 261
-164
-
-Bundesgesetz
-
 Rassendiskriminierung
-Störung des Totenfriedens
-Verübung einer Tat in selbstverschuldeter Unzurechnungsfähigkeit
-
-311.0
 Art. 261bis
+Störung des Totenfriedens
 Art. 262
+Verübung einer Tat in selbstverschuldeter Unzurechnungsfähigkeit
 Art. 263
 
 Zwölfter Titelbis: Straftaten gegen die Interessen der
@@ -10086,6 +10519,16 @@ Hochverrat
 Angriffe auf die Unabhängigkeit der Eidgenossenschaft
 Gegen die Sicherheit der Schweiz gerichtete ausländische
 Unternehmungen und Bestrebungen
+
+Art. 265
+Art. 266
+Art. 266bis
+163
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 Diplomatischer Landesverrat
 Verrückung staatlicher Grenzzeichen
 Verletzung schweizerischer Gebietshoheit
@@ -10105,9 +10548,6 @@ Dienstpflichten
 Fälschung von Aufgeboten oder Weisungen
 Störung des Militärdienstes
 
-Art. 265
-Art. 266
-Art. 266bis
 Art. 267
 Art. 268
 Art. 269
@@ -10130,21 +10570,14 @@ Eingriffe in das Stimm- und Wahlrecht
 Wahlbestechung
 Wahlfälschung
 Stimmenfang
+Verletzung des Abstimmungs- und Wahlgeheimnisses
+Aufgehoben
 
 Art. 279
 Art. 280
 Art. 281
 Art. 282
 Art. 282bis
-165
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Verletzung des Abstimmungs- und Wahlgeheimnisses
-Aufgehoben
-
 Art. 283
 Art. 284
 
@@ -10158,9 +10591,8 @@ Bruch amtlicher Beschlagnahme
 Siegelbruch
 Verweisungsbruch
 Ungehorsam gegen amtliche Verfügungen
-Veröffentlichung amtlicher geheimer Verhandlungen
-Übertretung eines Berufsverbotes
-Übertretung des Wirtshaus- und Alkoholverbots
+
+164
 
 Art. 285
 Art. 286
@@ -10170,6 +10602,15 @@ Art. 289
 Art. 290
 Art. 291
 Art. 292
+
+311.0
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+Veröffentlichung amtlicher geheimer Verhandlungen
+Übertretung eines Berufsverbotes
+Aufgehoben
+
 Art. 293
 Art. 294
 Art. 295
@@ -10206,7 +10647,6 @@ Verwaltungssachen und Verfahren vor internationalen
 Gerichten
 Befreiung von Gefangenen
 Meuterei von Gefangenen
-166
 
 Art. 303
 Art. 304
@@ -10220,12 +10660,7 @@ Art. 309
 Art. 310
 Art. 311
 
-Bundesgesetz
-
-311.0
-
-Achtzehnter Titel: Strafbare Handlungen gegen die
-Amts- und Berufspflicht
+Achtzehnter Titel: Strafbare Handlungen gegen die Amtsund Berufspflicht
 Amtsmissbrauch
 Gebührenüberforderung
 Ungetreue Amtsführung
@@ -10236,13 +10671,6 @@ Falsches ärztliches Zeugnis
 Entweichenlassen von Gefangenen
 Verletzung des Amtsgeheimnisses
 Verletzung des Berufsgeheimnisses
-Berufsgeheimnis in der medizinischen Forschung
-Verletzung des Post- und Fernmeldegeheimnisses
-Verletzung der Auskunftspflicht der Medien
-Nichtverhinderung einer strafbaren Veröffentlichung
-
-Neunzehnter Titel: Bestechung
-1. Bestechung schweizerischer Amtsträger. Bestechen
 
 Art. 312
 Art. 313
@@ -10254,23 +10682,38 @@ Art. 318
 Art. 319
 Art. 320
 Art. 321
+165
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Berufsgeheimnis in der medizinischen Forschung
+Verletzung des Post- und Fernmeldegeheimnisses
+Verletzung der Auskunftspflicht der Medien
+Nichtverhinderung einer strafbaren Veröffentlichung
+
 Art. 321bis
 Art. 321ter
 Art. 322
 Art. 322bis
 
-Art. 322ter
-
+Neunzehnter Titel: Bestechung
+1. Bestechung schweizerischer Amtsträger.
+Bestechen
 Sich bestechen lassen
-Art. 322quater
 Vorteilsgewährung
-Art. 322quinquies
 Vorteilsannahme
-Art. 322sexies
 2. Bestechung fremder Amtsträger
-Art. 322septies
 3. Gemeinsame Bestimmungen
+
+Art. 322ter
+Art. 322quater
+Art. 322quinquies
+Art. 322sexies
+Art. 322septies
 Art. 322octies
+
 Zwanzigster Titel: Übertretungen bundesrechtlicher
 Bestimmungen
 Ungehorsam des Schuldners im Betreibungs- und Konkursverfahren
@@ -10285,7 +10728,7 @@ Mieter von Wohn- und Geschäftsräumen
 Art. 325bis
 Anwendung auf juristische Personen, Handelsgesellschaften
 und Einzelfirmen
-1. im Falle der Artikel 323–325
+1. Aufgehoben
 Art. 326
 2. im Falle von Artikel 325bis
 Art. 326bis
@@ -10294,274 +10737,223 @@ Art. 326ter
 Unwahre Auskunft durch eine Personalvorsorgeeinrichtung Art. 326quater
 Aufgehoben
 Art. 327
+Nachmachen von Postwertzeichen ohne Fälschungsabsicht
+Art. 328
+Verletzung militärischer Geheimnisse
+Art. 329
+Handel mit militärisch beschlagnahmtem Material
+Art. 330
+Unbefugtes Tragen der militärischen Uniform
+Art. 331
+
+Nichtanzeigen eines Fundes
+
+Art. 332
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+Erster Titel: Verhältnis dieses Gesetzes zu andern
+Gesetzen des Bundes und zu den Gesetzen der Kantone
+Anwendung des Allgemeinen Teils auf andere Bundesgesetze
+166
+
+Art. 333
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+Verweisung auf aufgehobene Bestimmungen
+Gesetze der Kantone
+
+311.0
+Art. 334
+Art. 335
+
+Zweiter Titel: Bundesgerichtsbarkeit und kantonale
+Gerichtsbarkeit
+1. Bundesgerichtsbarkeit.
+Umfang
+Bei organisiertem Verbrechen, Finanzierung des Terrorismus
+und Wirtschaftskriminalität
+2. Kantonale Gerichtsbarkeit
+
+Art. 336
+Art. 337
+Art. 338
+
+Dritter Titel: Kantonale Behörden: Sachliche und örtliche
+Zuständigkeit, Verfahren
+1. Sachliche Zuständigkeit
+2. Örtliche Zuständigkeit.
+Gerichtsstand des Begehungsortes
+Gerichtsstand bei Delikten durch Medien
+Gerichtsstand bei strafbaren Handlungen im Ausland
+Gerichtsstand der Teilnehmer
+Gerichtsstand bei Zusammentreffen mehrerer strafbarer
+Handlungen
+Gerichtsstand bei selbständiger Einziehung
+Streitiger Gerichtsstand
+3. Verfahren.
+Verfahren der kantonalen Strafbehörden
+Parlamentarische Immunität. Strafverfolgung gegen Mitglieder der obersten Behörden
+Schutz der persönlichen Geheimsphäre
+
+Art. 339
+Art. 340
+Art. 341
+Art. 342
+Art. 343
+Art. 344
+Art. 344a
+Art. 345
+Art. 346
+Art. 347
+Art. 348
+
+Vierter Titel: Amtshilfe und Rechtshilfe
+1. Amtshilfe im Bereich der Polizei.
+a. Automatisiertes Fahndungssystem (RIPOL)
+b. Zusammenarbeit mit INTERPOL.
+Zuständigkeit
+Aufgaben
+Datenschutz
+Finanzhilfen und Abgeltungen
+c. Zusammenarbeit bei der Identifizierung von Personen
+d. Informatisiertes Personennachweis-, Aktennachweis- und
+Verwaltungssystem im Bundesamt für Polizei
+
+Art. 349
+Art. 350
+Art. 351
+Art. 352
+Art. 353
+Art. 354
+Art. 355
+
 167
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-Nachmachen von Postwertzeichen ohne Fälschungsabsicht
-Verletzung militärischer Geheimnisse
-Handel mit militärisch beschlagnahmtem Material
-Unbefugtes Tragen der militärischen Uniform
-Nichtanzeigen eines Fundes
-
-Art. 328
-Art. 329
-Art. 330
-Art. 331
-Art. 332
-
-Drittes Buch: Einführung und Anwendung des Gesetzes
-Erster Titel: Verhältnis dieses Gesetzes zu andern
-Gesetzen des Bundes und zu den Gesetzen der Kantone
-1. Bundesgesetze.
-Anwendung des allgemeinen Teils auf andere Bundesgesetze
-Verweisungen auf aufgehobene Bestimmungen
-2. Gesetze der Kantone.
-Polizei- und Verwaltungsstrafrecht. Steuerstrafrecht
-
-Art. 333
-Art. 334
-Art. 335
-
-Zweiter Titel: Verhältnis dieses Gesetzes zum bisherigen
-Recht
-Vollziehung früherer Strafurteile
-Verjährung
-Rehabilitation
-Auf Antrag strafbare Handlungen
-
-Art. 336
-Art. 337
-Art. 338
-Art. 339
-
-Dritter Titel: Bundesgerichtsbarkeit und kantonale
-Gerichtsbarkeit
-1. Bundesgerichtsbarkeit.
-Umfang
-Art. 340
-Bei organisiertem Verbrechen, Finanzierung des Terrorismus
-und Wirtschaftskriminalität
-Art. 340bis
-Aufgehoben
-Art. 341–342
-2. Kantonale Gerichtsbarkeit
-Art. 343
-Aufgehoben
-Art. 344
-
-Vierter Titel: Die kantonalen Behörden. Ihre sachliche
-und örtliche Zuständigkeit. Rechtshilfe
-1. Sachliche Zuständigkeit
-2. Örtliche Zuständigkeit.
-Gerichtsstand des Ortes der Begehung
-Gerichtsstand bei Delikten durch Medien
-Gerichtsstand bei strafbaren Handlungen im Auslande
-Gerichtsstand der Teilnehmer
-
-168
-
-Art. 345
-Art. 346
-Art. 347
-Art. 348
-Art. 349
-
-Bundesgesetz
-
-311.0
-
-Gerichtsstand bei Zusammentreffen mehrerer strafbarer
-Handlungen
-Art. 350
-Gerichtsstand bei selbständiger Einziehung
-Art. 350bis
-Streitiger Gerichtsstand
-Art. 351
-2a Amtshilfe im Bereich der Polizei
-a. Automatisiertes Fahndungssystem (RIPOL)
-Art. 351bis
-b. Zusammenarbeit mit INTERPOL
-Zuständigkeit
-Art. 351ter
-Aufgaben
-Art. 351quater
-Datenschutz
-Art. 351quinquies
-Finanzhilfen und Abgeltungen
-Art. 351sexies
-c. Zusammenarbeit bei der Identifizierung von Personen
-Art. 351septies
-d. Informatisiertes Personennachweis-, Aktennachweis- und
-Verwaltungssystem im Bundesamt für Polizei
-Art. 351octies
 e. Zusammenarbeit mit Europol
 Datensaustausch
-Art. 351novies
 Mandatserweiterung
-Art. 351decies
-3. Rechtshilfe.
+2. Rechtshilfe.
 Verpflichtung gegenüber dem Bund und unter den Kantonen
-Art. 352
 Verfahren
-Art. 353
 Unentgeltlichkeit
-Art. 354
 Amtshandlungen in andern Kantonen
-Art. 355
 Nacheile
-Art. 356
 Anstände zwischen Kantonen
+Mitteilung bei Pornografie
+
+Art. 355a
+Art. 355b
+Art. 356
 Art. 357
-Mitteilung bei Pornographie
 Art. 358
-
-Vierter Titelbis: Mitteilung bei strafbaren Handlungen
-gegenüber Unmündigen
-Mitteilungspflicht
-Mitteilungsrecht
-Fünfter Titel: Strafregister
-Zweck
-Inhalt
-Bearbeitung der Daten und Einsicht
-Massnahmen und Strafen betreffend Jugendliche
-Aufgehoben
-Mitteilung der Eintragungen
-Aufgehoben
-
-Art. 358bis
-Art. 358ter
 Art. 359
 Art. 360
-Art. 360bis
 Art. 361
 Art. 362
+
+Fünfter Titel: Mitteilung bei strafbaren Handlungen
+gegen Unmündige
+Mitteilungspflicht
+Mitteilungsrecht
+
 Art. 363
 Art. 364
 
-169
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Sechster Titel: Verfahren
-Verfahren der kantonalen Strafbehörden
-Parlamentarische Immunität. Strafverfolgung gegen
-Mitglieder der obersten Behörden
-Verfahren bei Übertretungen
-Kostentragung
+Sechster Titel: Strafregister
+Zweck
+Inhalt
+Bearbeitung der Daten und Einsicht
+Mitteilung registrierpflichtiger Tatsachen
+Entfernung des Eintrags
+Einsichtsrecht
+Strafregisterauszug für Privatpersonen
 
 Art. 365
 Art. 366
 Art. 367
 Art. 368
-
-Siebenter Titel: Verfahren gegen Kinder und gegen
-Jugendliche
-Zuständige Behörden
-Freiwillige Mitwirkung
-Verfahren
-Zuständigkeit der Behörden
-Kostentragung
-
 Art. 369
 Art. 370
 Art. 371
-Art. 372
-Art. 373
 
-Achter Titel: Strafvollzug. Schutzaufsicht
-1. Im allgemeinen.
-Pflicht zum Strafvollzuge
-Anrechnung der Sicherheitshaft
-2. Verdienstanteil.
-Grundsatz
-Verwendung während des Freiheitsentzuges
-Verwendung nach der Entlassung
-3. Schutzaufsicht
-4. Bussen, Kosten, Einziehung, Verfall von Geschenken,
-Schadenersatz.
+Siebenter Titel: Straf- und Massnahmenvollzug,
+Bewährungshilfe, Anstalten und Einrichtungen
+1. Pflicht zum Straf- und Massnahmenvollzug
+2. Geldstrafen, Bussen, Kosten und Einziehungen.
 Vollstreckung
 Verfügungsrecht
+3. Gemeinnützige Arbeit
+4. Bewährungshilfe
+5. Anstalten und Einrichtungen.
+Pflicht der Kantone zur Errichtung und zum Betrieb
+Zusammenarbeit zwischen den Kantonen
+Zulassung von Privatanstalten
+Kostentragung
 
+168
+
+Art. 372
+Art. 373
 Art. 374
 Art. 375
 Art. 376
 Art. 377
 Art. 378
 Art. 379
-
 Art. 380
-Art. 381
 
-Neunter Titel: Anstalten
-1. Anstalten.
-Pflicht der Kantone zur Errichtung
-Art. 382
-Pflicht der Kantone zum Betriebe
-Art. 383
-Zulassung von Privatanstalten
-Art. 384
-2. Räume und Anstalten für die Einschliessung Jugendlicher
-Art. 385
-3.–4. Aufgehoben
-Art. 386–390
-5. Aufsicht der Kantone
-Art. 391
-6. Oberaufsicht des Bundes
-Art. 392
-Aufgehoben
-Art. 393
-
-170
-
-Bundesgesetz
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 311.0
 
-Zehnter Titel: Begnadigung. Wiederaufnahme des
-Verfahrens
+Achter Titel: Begnadigung, Amnestie, Wiederaufnahme
+des Verfahrens
 1. Begnadigung.
 Zuständigkeit
 Begnadigungsgesuch
 Wirkungen
-2. Wiederaufnahme des Verfahrens
+2. Amnestie
+3. Wiederaufnahme des Verfahrens
 
-Art. 394
-Art. 395
-Art. 396
-Art. 397
+Art. 381
+Art. 382
+Art. 383
+Art. 384
+Art. 385
 
-Elfter Titel: Ergänzende und Schlussbestimmungen
-Befugnis des Bundesrates zum Erlass von ergänzenden
-Bestimmungen
-Aufhebung von Bundesrecht
-Abänderung von Bundesrecht
-Aufhebung kantonalen Rechts
-Aufgehoben
-Inkrafttreten dieses Gesetzes
-
-Art. 397bis
-Art. 398
-Art. 399
-Art. 400
-Art. 400bis
-Art. 401
-
-Schlussbestimmungen der Änderung vom 8. März 1971
-Artikel 386 in der Fassung der Änderung vom
-13. Dezember 2002
+Neunter Titel: Präventionsmassnahmen, ergänzende
+Bestimmungen und allgemeine Übergangsbestimmungen
 1. Präventionsmassnahmen
+2. Ergänzende Bestimmungen des Bundesrates
+3. Allgemeine Übergangsbestimmungen.
+Vollzug früherer Urteile
+Verjährung
+Antragsdelikte
+4. Kantonale Einführungsbestimmungen
+5. Inkrafttreten dieses Gesetzes
 
 Art. 386
+Art. 387
+Art. 388
+Art. 389
+Art. 390
+Art. 391
+Art. 392
 
-171
+Schlussbestimmungen der Änderung vom
+18. März 1971
+Schlussbestimmungen der Änderung vom
+13. Dezember 2002
+
+169
 
 311.0
 
-172
+170
 
 Schweizerisches Strafgesetzbuch
