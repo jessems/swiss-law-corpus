@@ -1,0 +1,1042 @@
+---
+jurisdiction: "AG"
+number: "428.511"
+title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
+lang: "de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1843/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/702"
+format: "pdf"
+---
+
+428.511
+
+Verordnung
+über die Einrichtungen für Menschen mit
+besonderen Betreuungsbedürfnissen
+(Betreuungsverordnung)
+Vom 8. November 2006
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13,
+17 Abs. 2, 19 Abs. 5, 21 Abs. 2, 23 Abs. 2, 25 Abs. 1, 2 und 4, 27 Abs. 1
+und 2, 29 Abs. 4 und 33 Abs. 2 des Gesetzes über die Einrichtungen für
+Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz)
+vom 2. Mai 2006 1), § 55e des Einführungsgesetzes zum Schweizerischen
+Zivilgesetzbuch (EG ZGB) vom 27. März 1911 2), § 91 des Schulgesetzes
+vom 17. März 1981 3), § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994 4) sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
+23. November 1977 5),
+beschliesst:
+
+1. Allgemeine Bestimmungen
+1.1. Einrichtungen für Kinder, Jugendliche und junge
+Erwachsene
+§ 1
+
+1) SAR 428.500
+2) SAR 210.100
+3) SAR 401.100
+4) SAR 831.100
+5) SAR 661.110
+
+1
+
+428.511
+
+Betreuungsverordnung
+
+Ambulatorien für
+besondere
+Förder- und
+Stützmassnahmen
+
+1
+
+Sonderschulen
+
+1
+
+Stationäre
+Kinder- und
+Jugendeinrichtungen
+
+Als Ambulatorien für besondere Förder- und Stützmassnahmen gemäss
+Schulgesetzgebung gelten
+a) heilpädagogische Früherziehungsdienste,
+b) Ambulatorien für Psychomotorik-Therapie,
+c) Beratungs- und Begleitdienste für Kinder und Jugendliche mit
+Behinderungen,
+d) Durchführungsstellen von Logopädie für Säuglinge und Kleinkinder,
+e) Durchführungsstellen von Sozialberatung für Eltern mit behinderten
+Säuglingen und Kleinkindern.
+2
+Die behinderungsspezifischen Voraussetzungen für die Aufnahme in ein
+Ambulatorium sind in der Verordnung über die integrative Schulung von
+Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie
+die besonderen Förder- und Stützmassnahmen (Verordnung
+Sonderschulung) vom 8. November 2006 1) geregelt.
+§ 2
+Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und
+Jugendlichen mit Behinderungen Bildung und Förderung im Sinne von
+§ 28 des Schulgesetzes anbieten.
+2
+Die behinderungsspezifischen Voraussetzungen für die Zuweisung in
+eine Sonderschule sind in der Verordnung Sonderschulung geregelt.
+§ 3
+1
+Als stationäre Einrichtungen, die Kinder, Jugendliche und junge
+Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr
+Personen, die aufgrund familiärer oder sozialer Problemsituationen oder
+aufgrund einer Behinderung einer stationären Betreuung bedürfen, Unterkunft, Verpflegung und sozialpädagogische Betreuung anbieten. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden.
+2
+Zu diesen Einrichtungen gehören namentlich auch die Einrichtungen der
+Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung
+über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)
+vom 19. Oktober 1977 2).
+3
+Als junge Erwachsene gelten volljährige Personen bis zum vollendeten
+20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung,
+sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten
+sind. Bei jugendstrafrechtlichen Massnahmen kann der Eintritt auch nach
+
+1) SAR 428.513
+2) SR 211.222.338
+
+2
+
+Betreuungsverordnung
+
+428.511
+
+Erreichen der Volljährigkeit erfolgen. Hier liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
+
+1.2. Einrichtungen für Erwachsene
+§ 4
+1
+Stationäre Einrichtungen für erwachsene Menschen mit Behinderungen Stationäre
+sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung, Einrichtungen
+sozialpädagogische Betreuung und Pflege anbieten.
+2
+Stationäre Einrichtungen für erwachsene Menschen in familiären oder
+sozialen Notlagen sind Einrichtungen, die vier oder mehr erwachsenen
+Menschen Unterkunft, Verpflegung und sozialpädagogische Betreuung
+anbieten.
+§ 5
+1
+Werkstätten sind ertragsorientierte Dienstleistungs- und Produktionsbe- Werkstätten
+triebe gewerblicher oder industrieller Art, die vier oder mehr erwachsenen
+Menschen mit Behinderungen betreute Arbeit und Tagesstruktur anbieten.
+2
+Die betreuten Beschäftigten sind unter Berücksichtigung ihrer Leistung
+zu entlöhnen, haben geregelte Arbeitszeiten und Arbeitsverträge nach
+Schweizerischem Obligationenrecht.
+3
+Zum Leistungsangebot gehören geschützte Arbeitsplätze in eigenen
+Werkstattabteilungen oder von der Werkstätte betreute Arbeitsplätze in
+der freien Wirtschaft.
+§ 6
+Beschäftigungsstätten sind nicht ertragsorientierte Einrichtungen, die vier Beschäftigungsoder mehr erwachsenen Menschen mit Behinderungen, die sich in einer stätten
+stationären Einrichtung nach § 4 Abs. 1 aufhalten, eine betreute Tagesstruktur anbieten.
+§ 7
+Tagesstätten sind nicht ertragsorientierte Einrichtungen, die vier oder Tagesstätten
+mehr erwachsenen Menschen mit Behinderungen, die sich nicht in einer
+stationären Einrichtung nach § 4 Abs. 1 aufhalten, eine betreute Tagesstruktur und Verpflegung anbieten.
+§ 8
+
+3
+
+428.511
+
+Betreuungsverordnung
+
+Erwachsene
+Menschen mit
+Behinderungen
+
+Erwachsene Menschen mit Behinderungen sind volljährige Personen, die
+nach den Bestimmungen des Sozialversicherungsrechts des Bundes als
+invalid gelten.
+
+Aufnahme von
+Jugendlichen
+
+§ 9
+Jugendliche, die nach den Bestimmungen des Sozialversicherungsrechts
+des Bundes als invalid gelten und die Schulpflicht erfüllt haben, können
+ebenfalls in Einrichtungen für erwachsene Menschen mit Behinderungen
+aufgenommen werden.
+
+1.3. Zuständigkeit
+
+Zuständiges
+Departement
+
+§ 10
+Das Departement Bildung, Kultur und Sport ist das zuständige Departement gemäss Betreuungsgesetz sowie die zuständige Behörde für die
+Einrichtungen der Heimpflege gemäss § 55e EG ZGB.
+
+2. Betriebsbewilligung, Anerkennung und Aufsicht
+2.1. Einrichtungen mit Betriebsbewilligung
+
+Bewilligungsvoraussetzungen
+
+§ 11
+1
+Die fachkundige Leitung im Sinne von § 5 Abs. 1 lit. a des Betreuungsgesetzes gilt als sichergestellt, wenn die für die Leitung der Einrichtung
+vorgesehenen Personen dazu fachlich qualifiziert sind sowie nach Persönlichkeit und Gesundheit als geeignet erscheinen. Die Bewilligungserteilung an eine natürliche Person setzt voraus, dass diese die Einrichtung
+persönlich leitet.
+2
+Bestand und Ausbildung des Personals müssen dergestalt sein, dass die
+fachlich angemessene, dem jeweiligen Zweck entsprechende Leistungserbringung gewährleistet ist.
+3
+Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen
+und die Umgebung der Einrichtung haben den besonderen Bedürfnissen
+der aufzunehmenden Menschen zu entsprechen.
+
+2.2. Einrichtungen mit Anerkennung
+§ 12
+4
+
+Betreuungsverordnung
+
+428.511
+
+Die Betriebsführung erfolgt nach betriebswirtschaftlichen Grundsätzen Betriebsführung
+unter Beizug anerkannter Methoden.
+2
+Die erforderlichen Ausbildungen und fachlichen Voraussetzungen beim
+Personal sind abhängig vom konkreten Leistungsangebot der Einrichtung
+und den besonderen Betreuungsbedürfnissen der zu betreuenden Menschen. Sie orientieren sich an interkantonalen Standards und werden in
+den Leistungsvereinbarungen festgelegt.
+3
+Das quantitative Verhältnis zwischen Personal und betreuten Menschen
+muss eine qualitativ gute Leistungserbringung ermöglichen. In den Leistungsvereinbarungen werden entsprechende Vorgaben festgehalten.
+1
+
+§ 13
+1
+Die Unabhängigkeit der Trägerschaft von der operativen Ebene der Trägerschaft
+Einrichtung gilt als gewährleistet, wenn die Mitglieder des geschäftsführenden Organs der Trägerschaft und die Geschäftsleitung der Einrichtung
+nicht persönlich verbunden sind.
+2
+Das geschäftsführende Organ der Trägerschaft muss sich aus mindestens
+fünf Mitgliedern zusammensetzen, die nicht persönlich verbunden sind.
+3
+Persönliche Verbundenheit besteht unter Ehegatten, Partnern und Partnerinnen, die in eingetragener Partnerschaft oder in stabiler eheähnlicher
+Beziehung leben, sowie unter Verwandten und Verschwägerten bis und
+mit dem zweiten Grade.
+§ 14
+Die Einrichtungen erstellen ein Leitbild, ein Leistungs- und ein Struktur- Organisation
+konzept. Sie bilden integraler Bestandteil des Rahmenvertrags.
+§ 15
+Das Leitbild beschreibt
+a) das Leistungsangebot,
+b) Ziel und Zweck des Angebots,
+c) die fachlichen Grundhaltungen bezüglich Leistungserbringung.
+§ 16
+Das Leistungskonzept beinhaltet
+a) die Beschreibung der Leistungen,
+b) die Adressaten der Leistungen,
+c) das Einzugsgebiet,
+d) die Wirkungsziele der einzelnen Leistungsbereiche.
+
+Leitbild
+
+Leistungskonzept
+
+5
+
+428.511
+
+Betreuungsverordnung
+
+Strukturkonzept
+
+1
+
+Entwicklung und
+Sicherung der
+Qualität
+
+§ 18
+Zur Entwicklung und Sicherung der Qualität definieren die Einrichtungen
+zu den Wirkungszielen gemäss Leistungskonzept sowie zu den Entwicklungsschwerpunkten gemäss Rahmenvertrag überprüfbare Qualitätsziele
+mit entsprechenden Standards.
+
+Bau und
+Räumlichkeiten
+
+§ 19
+Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen
+und die Umgebung der Einrichtung haben den besonderen Bedürfnissen
+der aufzunehmenden Menschen zu entsprechen.
+
+Rechnungsführung und
+Jahresrechnung
+
+§ 17
+Das Strukturkonzept beinhaltet
+a) die Führungsgrundsätze,
+b) das Organigramm,
+c) das Funktionendiagramm,
+d) das Qualtitätssystem.
+2
+In begründeten Fällen kann das Departement Bildung, Kultur und Sport
+Einrichtungen von der Erstellung des Strukturkonzepts oder einzelner
+Bestandteile davon befreien.
+
+§ 20
+1
+Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE 1) von CURAVIVA 2). Für die Rechnungsführung
+und Jahresrechung gelten folgende Grundsätze:
+a) Vermittlung eines den tatsächlichen Verhältnissen entsprechenden
+Bildes der Vermögens- und Ertragslage,
+b) Fortführung der Tätigkeit,
+c) Stetigkeit in Darstellung und Bewertung,
+d) Klarheit und Vollständigkeit,
+e) Bruttoprinzip,
+f) Periodengerechtigkeit,
+g) Vorsichtsprinzip,
+h) die Jahresrechnung umfasst Bilanz, Betriebsrechnung und Anhang
+sowie den Bericht der Revisionsstelle.
+2
+Bei Sonderschulen und Ambulatorien für besondere Förder- und Stützmassnahmen von Gemeinden und Gemeindeverbänden erfolgt die Rech-
+
+1) Interkantonale
+
+Vereinbarung für Soziale Einrichtungen IVSE vom 13.
+Dezember 2002 (SAR 428.030)
+2) Verband Heime und Institutionen Schweiz
+
+6
+
+Betreuungsverordnung
+
+428.511
+
+nungslegung entsprechend den Vorgaben des kantonalen Finanzrechts für
+Gemeinden sowie dem Handbuch des Rechnungswesens der Gemeinden.
+3
+Sämtliche Einrichtungen führen eine Kostenrechnung nach den Vorgaben des Departements Bildung, Kultur und Sport.
+
+2.3. Gemeinsame Bestimmungen
+§ 21
+1
+Betriebsbewilligungs- und Anerkennungsgesuche sind dem Departement Gesuche,
+und
+Bildung, Kultur und Sport schriftlich einzureichen und müssen folgende Angaben
+Unterlagen
+Angaben und Unterlagen enthalten:
+a) 1. bei Betriebsbewilligungsgesuchen:
+Betriebskonzept mit Angaben über Art und Umfang der
+aufzunehmenden Personengruppen, das Betreuungs- und Pflegeangebot sowie die Organisations- und Führungsstruktur,
+2. bei Anerkennungsgesuchen:
+Leitbild, Leistungs- und Strukturkonzept,
+b) Statuten oder Stiftungsurkunde der Trägerschaft und Personalien der
+Mitglieder des geschäftsführenden Trägerschaftsorgans,
+c) Personalien, Qualifikation und Strafregisterauszug der Leiterin oder
+des Leiters der Einrichtung,
+d) Stellenplan,
+e) Musterarbeitsvertrag für Mitarbeitende,
+f) Mustervertrag eines Betreuungs- und Pensionsvertrags bei stationären Einrichtungen beziehungsweise eines Arbeitsvertrags bei Werkstätten,
+g) aktuelles Budget und Finanzplan für die nächsten drei Jahre,
+h) Angaben über Gebäude und Ausstattung sowie Nutzung der
+Räumlichkeiten.
+2
+Das Departement kann von der Trägerschaft und der Leitung zusätzliche
+Unterlagen einfordern.
+3
+Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene Nachfrist zur Verbesserung anzusetzen unter Androhung des
+Nichteintretens.
+§ 22
+Gesuche von bestehenden Einrichtungen müssen zusätzlich zu § 21 fol- Gesuche
+bestehender
+gende Angaben und Unterlagen enthalten:
+Einrichtungen
+a) Personalien und Qualifikation der Mitarbeitenden,
+b) Liste der zu betreuenden Personen,
+c) letzte vollständige Jahresrechung,
+7
+
+428.511
+
+Betreuungsverordnung
+
+d)
+
+Gesuche von
+Sonderschulen
+und Ambulatorien mit privater
+Trägerschaft
+
+Änderung der
+Verhältnisse
+
+§ 23
+Betriebsbewilligungsgesuche von Sonderschulen mit privater Trägerschaft müssen zusätzlich zu den §§ 21 und 22 Angaben zu den nach der
+Schulgesetzgebung für die Privatschulen geltenden Bewilligungsvoraussetzungen enthalten.
+2
+Anerkennungsgesuche von Sonderschulen und Ambulatorien gemäss
+§ 1 Abs. 1 lit. c und d mit privater Trägerschaft müssen zusätzlich zu den
+§§ 21 und 22 Angaben zur Ausgestaltung der Anstellungsverhältnisse und
+Entlöhnung ihrer Lehrpersonen und Sprachheilfachpersonen enthalten.
+1
+
+§ 24
+Wesentliche Änderungen der Organisation oder der Tätigkeit sind
+a) Änderungen der Statuten oder der Stiftungsurkunde,
+b) Wechsel der leitenden Person der Einrichtung oder des Präsidiums
+der Trägerschaft,
+c) Standortwechsel der Einrichtung und massgebliche Änderungen bei
+den Räumlichkeiten,
+d) Änderungen des Leitbilds, des Leistungs- und des Strukturkonzepts
+bei den anerkannten Einrichtungen beziehungsweise des Betriebskonzepts bei den Einrichtungen mit Betriebsbewilligung.
+§ 25
+Das Departement Bildung, Kultur und Sport überprüft die Einrichtungen
+mit Betriebsbewilligung auf der Grundlage einer jährlichen standardisierten Berichterstattung auf die Einhaltung der Betriebsbewilligungsvoraussetzungen. Mindestens alle drei Jahre findet eine Überprüfung vor Ort
+statt.
+2
+Bei den anerkannten Einrichtungen wird die Einhaltung der Anerkennungsvoraussetzungen im Rahmen der Leistungsüberprüfung gemäss § 38
+überprüft.
+
+Aufsicht
+
+1
+
+Gebühren
+
+1
+
+8
+
+Nachweis der gesetzlichen Kontrollen durch das Lebensmittelinspektorat und die Feuerpolizei.
+
+§ 26
+Das Departement Bildung, Kultur und Sport erhebt für die Behandlung
+von Gesuchen um Erteilung der Betriebsbewilligung oder der Anerkennung eine Gebühr. Diese ist höchstens kostendeckend und beträgt pro
+Gesuch maximal Fr. 2'000.–. Wird die Anerkennung erteilt, entfällt die
+Gebühr.
+
+Betreuungsverordnung
+
+428.511
+
+2
+Für die Überprüfungen vor Ort wird bei den Einrichtungen mit einer
+Betriebsbewilligung eine Gebühr erhoben. Diese ist höchstens kostendeckend und beträgt pro Überprüfung maximal Fr. 1'000.–.
+
+3. Kantonale Einrichtungen
+§ 27
+1
+Der Kanton Aargau führt in Olsberg unter dem Namen «Stift Olsberg» Stift Olsberg
+eine stationäre Sonderschule für Kinder und Jugendliche mit erheblichen
+sozialen Beeinträchtigungen im Sinne der Verordnung Sonderschulung.
+2
+Die Einrichtung sorgt für eine angemessene Schulung, Betreuung und
+Förderung der Kinder und Jugendlichen mit dem Ziel der schulischen,
+beruflichen und sozialen Integration.
+§ 28
+1
+Der Kanton Aargau führt in Windisch unter dem Namen «Wohn- und Wohn- und
+Beschäftigungsheim Sternbild» eine stationäre Einrichtung mit Beschäfti- Beschäftigungsheim Sternbild
+gungsstätte für erwachsene Menschen mit einer geistigen Behinderung.
+2
+Die Einrichtung sorgt für eine angemessene Betreuung, Förderung und
+Beschäftigung dieser Menschen mit dem Ziel der möglichst selbstbestimmten Lebensführung und der sozialen Integration.
+§ 29
+1
+Der Kanton Aargau führt unter dem Namen «Zentrum für Arbeit und Zentrum für
+und
+Beschäftigung» in Windisch und an weiteren Standorten Werkstätten für Arbeit
+Beschäftigung
+erwachsene Menschen mit einer psychischen Behinderung.
+2
+Die Einrichtung sorgt für eine den Fähigkeiten der erwachsenen Menschen angepasste Arbeit mit dem Ziel der beruflichen und sozialen
+Integration.
+§ 30
+Bei den kantonalen Einrichtungen handelt es sich um unselbständige Rechtsnatur
+Anstalten des öffentlichen Rechts. Sie sind dem Departement Bildung,
+Kultur und Sport unterstellt.
+§ 31
+1
+Die Einrichtungen werden je von einer Leiterin oder einem Leiter im Leitung,
+Sinne der Zweckbestimmung und im Rahmen der gesetzlichen Vorschrif- Aufgaben
+ten geführt.
+2
+Die Leiterin oder der Leiter ist insbesondere verantwortlich für
+9
+
+428.511
+
+Betreuungsverordnung
+
+a)
+b)
+c)
+d)
+
+Aufnahme
+
+die Umsetzung des Leistungsauftrags,
+die personelle, fachliche, finanzielle und administrative Betriebsführung,
+die Erstellung und Überprüfung der betrieblichen und konzeptionellen Grundlagen,
+die Berichterstattung an das Departement Bildung, Kultur und Sport.
+
+§ 32
+Die kantonalen Einrichtungen stehen in erster Linie der Kantonsbevölkerung zur Verfügung. Ausserhalb des Kantons wohnhafte Personen können
+aufgenommen werden, soweit die Belegung dies zulässt und eine Kostenübernahmegarantie des Wohnsitzkantons vorliegt.
+
+4. Planung und Steuerung
+4.1. Leistungsvereinbarungen
+
+Grundsatz und
+Form der
+Leistungsabgeltung
+
+Berechnung der
+Leistungsabgeltung
+
+10
+
+§ 33
+1
+Die Leistungsabgeltung bezieht sich auf diejenigen Leistungen, welche
+in der Leistungsvereinbarung zwischen dem Kanton und der anerkannten
+Einrichtung festgehalten sind.
+2
+Die Leistungsabgeltung erfolgt in der Regel mit folgenden Pauschalen
+a) Ambulatorien für besondere Förder- und Stützmassnahmen: Pauschale pro Therapie-, Förder- oder Beratungseinheit,
+b) Sonderschulen, stationäre Kinder- und Jugendeinrichtungen:
+Monatspauschalen pro Platz,
+c) stationäre Einrichtungen, Beschäftigungsstätten und Tagesstätten für
+erwachsene Menschen mit Behinderungen: Tagespauschalen pro
+Aufenthalts- und pro Abwesenheitstag,
+d) Werkstätten für erwachsene Menschen mit Behinderungen:
+Pauschale pro bezahlte Arbeitsstunde,
+e) stationäre Einrichtungen für erwachsene Menschen in familiären oder
+sozialen Notlagen: Tagespauschalen pro Aufenthaltstag.
+3
+Im Rahmenvertrag können von Absatz 2 abweichende Leistungsabgeltungen vereinbart werden, wenn dies aufgrund der Art der Leistung oder
+besonderer Umstände als sachgerecht erscheint.
+§ 34
+Die Leistungsabgeltung berechnet sich aus den für die Leistungserbringung erforderlichen Personal- und Sachkosten abzüglich der anrechen-
+
+Betreuungsverordnung
+
+428.511
+
+baren Erträge sowie der Betriebsbeiträge des Bundes und der Invalidenversicherung (IV).
+§ 35
+1
+Die anrechenbaren Aufwendungen entsprechen grundsätzlich den Kon- Anrechenbare
+tenklassen drei und vier des Kontenrahmens für soziale Einrichtungen Aufwendungen
+IVSE von CURAVIVA.
+2
+Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear
+vom Anschaffungswert vorzunehmen. Es gelten folgende maximalen
+Abschreibungssätze:
+a) 4 % auf immobilen Sachanlagen,
+b) 20 % auf mobilen Sachanlagen, Maschinen und Fahrzeugen,
+c) 33 1/3 % auf Informatik- und Kommunikationssystemen.
+3
+Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr sind zu
+aktivieren.
+4
+Für die Verzinsung von Eigenkapital kann maximal der Zinssatz für
+öffentlichrechtliche Kredite der Aargauischen Kantonalbank angerechnet
+werden. Zinsen für Darlehen der Gemeinden und Gemeindeverbände als
+Trägerschaften von Tagessonderschulen und Ambulatorien werden nach
+dem durchschnittlichen Zinssatz aller langfristigen Schulden der betreffenden Körperschaft angerechnet. Massgebend ist der Zinssatz am
+1. Januar desjenigen Kalenderjahres, welches dem Kalenderjahr bei
+Beginn des Leistungsvertrags vorangeht.
+5
+Nicht als anrechenbare Aufwendungen gelten
+a) Abschreibungen auf unbebautem Land,
+b) individuelle Nebenkosten der Betreuten insbesondere für Kleider,
+Taschengeld, individuelle Freizeitaktivitäten ausserhalb der Einrichtung, externe Therapien, ärztliche und zahnärztliche Behandlungen
+sowie individuelle Medikamente.
+6
+Rückstellungen sind anrechenbar, soweit sie begründet und vom Departement Bildung, Kultur und Sport vorgängig bewilligt worden sind.
+§ 36
+Anrechenbare
+Als anrechenbare Erträge gelten
+Erträge
+a) Erträge aus Produktion,
+b) Erträge aus Cafeteria/Restaurant,
+c) Miet- und Kapitalzinsertrag,
+d) Erträge aus Leistungen an Personal und Dritte,
+e) übrige Erträge aus Leistungen für Betreute,
+f) individuelle Beiträge wie Einzelbeiträge der IV oder der
+Krankenversicherung an Leistungen, welche in der Kostenrechnung
+
+11
+
+428.511
+
+Betreuungsverordnung
+
+nicht separat erfasst und nicht verrechnet werden, im Aufwand
+jedoch enthalten sind.
+
+Rechnungsstellung und
+Abzüge
+
+Leistungsüberprüfung
+
+12
+
+§ 37
+1
+Die Einrichtungen stellen dem Departement Bildung, Kultur und Sport
+quartalsweise eine Sammelrechnung für die von ihnen betreuten Menschen mit zivilrechtlichem Wohnsitz im Kanton Aargau beziehungsweise
+mit Aufenthalt im Kanton Aargau bei Ambulatorien für besondere Förderund Stützmassnahmen und bei Tagessonderschulen.
+2
+Individuelle Leistungen wie Einzelbeiträge der IV oder Krankenversicherung sowie die Beiträge der Gemeinden, Eltern und der erwachsenen
+Menschen gemäss den §§ 25, 27, 29 und 30 des Betreuungsgesetzes
+werden von der vereinbarten Leistungsabgeltung abgezogen.
+3
+Bei Sonderschulen von Gemeinden und Gemeindeverbänden wird
+zusätzlich der Personalaufwand für die durch den Kanton besoldeten
+Lehrpersonen in Abzug gebracht.
+4
+Für Menschen mit zivilrechtlichem Wohnsitz beziehungsweise mit Aufenthalt ausserhalb des Kantons stellen die Einrichtungen dem Wohnsitzbeziehungsweise dem Aufenthaltskanton Rechnung gemäss dessen Angaben auf der Kostenübernahmegarantie.
+5
+Von den Einrichtungen nicht eingeforderte Betriebsbeiträge des Bundes
+und der IV sowie individuelle Leistungen und Beiträge gemäss Absatz 2
+sind von den Einrichtungen selber zu tragen.
+§ 38
+Die Erfüllung der Leistungsvereinbarung wird jährlich durch die Einrichtung und das Departement Bildung, Kultur und Sport überprüft.
+Grundlage für die Leistungsüberprüfung durch das Departement bilden
+folgende Unterlagen der Einrichtung:
+a) standardisierter Bericht zur quantitativen Leistungserbringung,
+b) Bericht zur qualitativen Leistungserbringung,
+c) Bericht über aktuelle Entwicklungen,
+d) Bericht über die erreichten finanziellen Ziele,
+e) Kostenrechnung und revidierte Jahresrechnung beziehungsweise
+Gemeinderechnung.
+2
+Das Departement teilt der Einrichtung das Resultat seiner Überprüfung
+mit. Bei Bedarf wird das Resultat gemeinsam besprochen.
+3
+Das Resultat der Überprüfung beziehungsweise das Ergebnis der
+Besprechung bildet die Grundlage für die Festlegung von Menge und
+Kosten im nächsten Leistungsvertrag sowie für allfällige Anpassungen bei
+den Qualitätszielen und Entwicklungsschwerpunkten.
+1
+
+Betreuungsverordnung
+
+428.511
+
+§ 39
+1
+Die Einrichtungen sind verpflichtet, Überschüsse einem Rücklagenfonds Überschuss und
+zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszu- Fehlbetrag
+weisen.
+2
+Der Rücklagenfonds darf einen Saldo von höchstens 30 % der für die
+Leistungsabgeltung gesamthaft berücksichtigten Kosten nicht überschreiten. Ein darüber hinaus gehender Betrag ist dem Departement Bildung,
+Kultur und Sport zu erstatten.
+3
+Der Rücklagenfonds dient dem Ausgleich von Schwankungen im
+Betriebsergebnis und zur Verwendung für Angebote im Rahmen des
+Vertragszwecks. Zudem kann er für die Finanzierung von genehmigungspflichtigen Bauvorhaben verwendet werden.
+4
+Das zuständige Organ der Trägerschaft kann dem Rücklagenfonds pro
+Jahr bis zu 30 % des zugewiesenen Überschusses des Vorjahres entnehmen und für Angebote im Rahmen des Vertragszwecks verwenden. Für
+darüber hinausgehende Entnahmen ist die Zustimmung des Departements
+erforderlich.
+5
+Ob und in welcher Höhe dem Rücklagenfonds ein Betrag für die Finanzierung eines genehmigungspflichtigen Bauvorhabens entnommen werden
+kann, wird aufgrund des aktuellen Saldos des Rücklagenfonds zwischen
+dem Departement und der Trägerschaft ausgehandelt. Kommt keine Einigung zustande, erlässt das Departement eine Verfügung.
+6
+Fehlbeträge sind entweder aus dem Rücklagenfonds zu tragen oder als
+Negativsaldo vorzutragen.
+
+4.2. Bauvorhaben der anerkannten Einrichtungen
+§ 40
+Genehmigungspflichtige Bauvorhaben sind Neu-, Umbau- und Erweite- Definition
+rungsbauten sowie Instandsetzungen nach der Norm 469 1) des
+Schweizerischen Ingenieur- und Architektenvereins (SIA).
+§ 41
+Das Genehmigungsverfahren eines Bauvorhabens umfasst folgende Phasen des
+GenehmigungsPhasen:
+verfahrens
+a) Raumprogramm sowie Erwerb von Grundstücken und Liegenschaften,
+b) Vorprojekt,
+c) Bauprojekt,
+1
+
+1) Norm 469 SIA Erhaltung von Bauwerken
+
+13
+
+428.511
+
+Betreuungsverordnung
+
+d) Bauabrechnung.
+Bei Bauvorhaben, für deren Planung gemäss Submissionsdekret
+(SubmD) vom 26. November 1996 1) ein Wettbewerb durchzuführen ist,
+sind das Wettbewerbsprogramm und das Wettbewerbsprojekt ebenfalls zu
+genehmigen.
+2
+
+Ablauf des
+Genehmigungsverfahrens
+
+Anrechenbare
+Anlagekosten
+
+Planung und
+Ausführung
+
+Bauabrechnung
+
+§ 42
+1
+Das Genehmigungsverfahren richtet sich im Einzelnen nach der Checkliste über die Eingabe von Bauvorhaben des Departements Bildung, Kultur und Sport. Für das Raumprogramm ist das Richtraumprogramm des
+Departements massgebend.
+2
+Das Departement Bildung, Kultur und Sport überprüft in Zusammenarbeit mit dem Departement Finanzen und Ressourcen die ihm eingereichten Angaben und Unterlagen und entscheidet gestützt auf das bauliche
+Gutachten des Departements Finanzen und Ressourcen über die Genehmigung der einzelnen Phasen.
+§ 43
+Mit der Genehmigung des Bauprojekts legt das Departement Bildung,
+Kultur und Sport die anrechenbaren Anlagekosten fest. Nicht anrechenbar
+sind Anlagekosten, die den anerkannten flächenmässigen Bedarf übersteigen.
+§ 44
+Die Vergabe der Planungs- und Ausführungsarbeiten erfolgt nach den
+Bestimmungen des Submissionsdekrets.
+2
+Mit der Bauausführung darf erst nach der Genehmigung des Bauprojekts
+begonnen werden.
+3
+Änderungen des Projekts während der Bauausführung müssen vor
+Beginn der betreffenden Arbeiten genehmigt werden.
+1
+
+§ 45
+Die Bauabrechung ist spätestens 12 Monate nach Bauvollendung dem
+Departement Bildung, Kultur und Sport einzureichen. Nicht anrechenbare
+Kosten sowie Mehr- oder Minderkosten infolge Teuerung oder Änderungen des Projekts während der Bauausführung sind gesondert auszuweisen.
+§ 46
+
+1) SAR 150.910
+
+14
+
+Betreuungsverordnung
+
+428.511
+
+Bei Bauvorhaben, welche die Trägerschaft mit einem Investor oder einer Bauvorhaben mit
+Investorin realisiert, muss das Raumprogramm vom Departement Investoren
+Bildung, Kultur und Sport nach Massgabe seines Richtraumprogramms
+genehmigt werden. Gleichzeitig mit der Genehmigung des
+Raumprogramms werden die maximal anrechenbaren Mietkosten
+festgelegt.
+
+4.3. Weitere Bestimmungen
+§ 47
+1
+Anerkannten Sonderschulen von Gemeinden und Gemeindeverbänden Pensenpool für
+steht für den pädagogisch und pädagogisch-therapeutischen Bereich ein Sonderschulen
+Pensenpool zur Verfügung.
+2
+Für die Gestaltung der einzelnen Pensen ist die Schulleitung zuständig.
+3
+Dem Pensenpool werden die einzelnen Pensen wie folgt angerechnet:
+a) von Lehrpersonen und von Fachpersonen für Therapien, Förder- und
+Stützmassnahmen zu 100 %,
+b) von Schul-, Mittags- und Schwimmhilfen zu 70 %,
+c) von Praktikantinnen und Praktikanten zu 20 %.
+§ 48
+1
+Der Pensenpool entspricht der Summe der Wochenlektionen, die erfah- Berechnung des
+rungsgemäss für die Förderung und Betreuung der Kinder und Jugendli- Pensenpools
+chen einer Sonderschule nötig ist.
+2
+Das Departement Bildung, Kultur und Sport legt die für das einzelne
+Kind durchschnittlich notwendige Anzahl Wochenlektionen nach folgenden Gruppen fest:
+a) Kinder im heilpädagogischen Kindergarten,
+b) schulbildungsfähige Kinder und Jugendliche,
+c) praktisch bildungsfähige Kinder und Jugendliche,
+d) Kinder und Jugendliche mit mehrfachen Behinderungen.
+3
+Das Departement Bildung, Kultur und Sport überprüft regelmässig die
+durch die Schulleitung vorzunehmende Zuordnung der Kinder und
+Jugendlichen. Bei abweichender Beurteilung kann es eine andere Zuordnung vornehmen.
+
+15
+
+428.511
+
+Betreuungsverordnung
+
+5. Finanzierung und Kostenverteilung
+5.1. Bewilligungsvoraussetzungen für Leistungen
+ausserkantonaler Einrichtungen
+
+Sonderschulen,
+stationäre
+Kinder- und
+Jugendeinrichtungen
+
+Einrichtungen für
+erwachsene
+Menschen mit
+Behinderungen
+
+16
+
+§ 49
+1
+Leistungen, die ausserkantonale Sonderschulen und stationäre Kinderund Jugendeinrichtungen für Kinder, Jugendliche und junge Erwachsene
+mit Wohnsitz und bei Tagessonderschulen mit Aufenthalt im Kanton
+Aargau erbringen, werden vorbehältlich Absatz 3 bewilligt, wenn
+a) ein entsprechender Antrag der zuständigen Zuweisungs- oder Unterbringungsbehörde samt Abklärungsbericht des Kantonalen Schulpsychologischen oder Kinder- und Jugendpsychiatrischen Diensts
+beziehungsweise des zuständigen Sozialdiensts vorliegt,
+b) im Kanton Aargau kein geeigneter Platz in einer anerkannten
+Einrichtung zur Verfügung steht und
+c) die ausserkantonale Einrichtung vom Trägerkanton der IVSE unterstellt worden ist oder von der IV zugelassen ist.
+2
+Auf die Erfüllung der Voraussetzung gemäss Absatz 1 lit. b kann aus
+wichtigen Gründen verzichtet werden.
+3
+Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis
+im Vergleich mit gleichartigen Einrichtungen ungenügend ist und eine
+andere der IVSE unterstellte oder von der IV zugelassene Einrichtung mit
+einem wesentlich besseren Preis-/Leistungsverhältnis zur Verfügung steht,
+welche den Bedürfnissen der betreffenden Person ebenfalls in angemessener Weise entspricht und bezüglich Standort zumutbar ist.
+§ 50
+Leistungen, die ausserkantonale Einrichtungen im Sinne des § 4 Abs. 1
+und der §§ 5–7 für erwachsene Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau erbringen, werden vorbehältlich
+Absatz 2 bewilligt, wenn
+a) ein begründetes Gesuch der betroffenen Person beziehungsweise
+ihrer gesetzlichen Vertretung und bei fürsorgerischem Freiheitsentzug ein Antrag der zuständigen Behörde vorliegt,
+b) eine Kopie des Antrags um Berechnung der individuellen Beiträge an
+die Sozialversicherung Aargau (SVA) vorliegt und
+c) die ausserkantonale Einrichtung vom Trägerkanton der IVSE unterstellt worden ist oder von der IV zugelassen ist.
+2
+Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis
+im Vergleich mit gleichartigen Einrichtungen ungenügend ist und eine
+1
+
+Betreuungsverordnung
+
+428.511
+
+andere der IVSE unterstellte oder von der IV zugelassene Einrichtung mit
+einem wesentlich besseren Preis-/Leistungsverhältnis zur Verfügung steht,
+welche den Bedürfnissen der betreffenden Person ebenfalls in angemessener Weise entspricht und bezüglich Standort zumutbar ist.
+§ 51
+1
+Leistungen, die ausserkantonale Frauenhäuser für Frauen in familiären Frauenhäuser
+oder sozialen Notlagen mit Unterstützungswohnsitz im Kanton Aargau
+erbringen, werden bewilligt, wenn
+a) ein Gesuch um Kostenübernahmegarantie des ausserkantonalen
+Frauenhauses vorliegt,
+b) das ausserkantonale Frauenhaus Mitglied des Vereins Dachorganisation Frauenhäuser (DAO) ist,
+c) im Kanton Aargau kein Platz in einem anerkannten Frauenhaus zur
+Verfügung steht oder aus Sicherheitsgründen ein ausserkantonaler
+Platz notwendig ist.
+2
+Das Departement Bildung, Kultur und Sport informiert die Gemeinden
+am Unterstützungswohnsitz der Frauen und bei mitgebrachten Kindern
+und Jugendlichen zusätzlich deren Wohnsitzgemeinden über die bewilligten Leistungen.
+§ 52
+1
+Bewilligungen für Leistungen in ausserkantonalen Einrichtungen sind in Gemeinsame
+der Regel zu befristen. Sie können mit Auflagen und Bedingungen ver- Bestimmungen
+bunden werden.
+2
+Mit der Bewilligung leistet das Departement Bildung, Kultur und Sport
+der ausserkantonalen Einrichtung die Kostenübernahmegarantie für die
+Dauer der Bewilligung.
+
+5.2. Beiträge
+§ 53
+1
+Die Gemeindepauschalen betragen für Tagessonderschulen Fr. 600.–, für Beiträge der
+stationäre Sonderschulen und für stationäre Kinder- und Jugendeinrich- Gemeinden
+tungen Fr. 1'200.– pro Person und Kalendermonat.
+2
+Bei Ein- und Austritten während des Monats hat die Gemeinde der
+Einrichtung den vollen Monatsbeitrag zu leisten. Vorbehalten ist
+Absatz 3.
+3
+Wechselt eine Person die Einrichtung während des Monats, hat die
+Gemeinde für diesen Monat derjenigen Einrichtung den vollen Beitrag zu
+leisten, aus der die Person ausgetreten ist.
+17
+
+428.511
+
+Betreuungsverordnung
+
+Verlegt eine Person in einer Tagessonderschule ihren Aufenthaltsort
+beziehungsweise eine Person in einer stationären Einrichtung ihren zivilrechtlichen Wohnsitz während des Monats in eine andere Gemeinde oder
+in einen anderen Kanton, hat die bisherige Aufenthalts- beziehungsweise
+Wohnsitzgemeinde der Einrichtung für diesen Monat den vollen Beitrag
+zu leisten.
+5
+Gilt bei einer Person in einer stationären Einrichtung ihr Aufenthaltsort
+als zivilrechtlicher Wohnsitz, ist die Standortgemeinde der Einrichtung
+von der Beitragspflicht gemäss Absatz 1 befreit.
+4
+
+Beiträge der
+Eltern
+
+Beiträge bei
+Tagesaufenthalt
+in stationären
+Jugendeinrichtungen
+
+Beiträge der
+erwachsenen
+Menschen mit
+Behinderungen;
+Berechnung
+durch die SVA
+
+§ 54
+1
+Die Elternbeiträge betragen für Tagessonderschulen Fr. 10.– pro Kind
+und Mittag, für stationäre Sonderschulen und für stationäre Kinder- und
+Jugendeinrichtungen Fr. 25.– pro Kind und Übernachtung.
+2
+Die stationären Einrichtungen stellen den Eltern die Hilflosenentschädigungen der IV pro Kind und Übernachtung in Rechnung.
+§ 55
+Für Jugendliche und junge Erwachsene in sozialen Problemsituationen,
+die sich zur Absolvierung einer beruflichen Grundbildung tagsüber in
+einer stationären Jugendeinrichtung aufhalten, leisten die Wohnsitzgemeinden eine Pauschale von Fr. 600.– pro Person und Monat und die
+Eltern einen Beitrag von Fr. 10.– pro Mittag.
+§ 56
+1
+Die individuelle Leistungskraft der erwachsenen Menschen mit Behinderungen in stationären Einrichtungen wird durch die SVA nach den Vorgaben in § 29 Abs. 2 des Betreuungsgesetzes berechnet. Das Berechnungsergebnis umgerechnet auf 365 Tage ergibt den individuellen Beitrag pro
+Aufenthaltstag.
+2
+Pro Abwesenheitstag in der Einrichtung reduziert sich der individuelle
+Beitrag um Fr. 20.– . Hilflosentschädigungen werden nicht verrechnet.
+3
+Die individuellen Beiträge dürfen zusammen mit den Hilflosenentschädigungen und nach Abzug der Reduktionen gemäss Absatz 2 höchstens
+kostendeckend sein.
+4
+Betreffend Meldepflicht und Änderung des individuellen Beitrags gelten
+sinngemäss die Art. 24 und 25 der bundesrätlichen Verordnung über die
+Ergänzungsleistungen zur Alters- Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 1971 1).
+
+1) SR 831.301
+
+18
+
+Betreuungsverordnung
+
+428.511
+
+§ 57
+1
+Vor dem Eintritt in die Einrichtung oder, wenn es sich um eine Notplat- Anmeldung bei
+zierung handelt, bis spätestens 30 Tage nach dem Eintritt, muss die der SVA
+behinderte Person sich bei der SVA für die Berechung des individuellen
+Beitrags anmelden beziehungsweise von ihrer gesetzlichen Vertretung
+angemeldet werden. Keine Anmeldung ist erforderlich, wenn der Aufenthalt in der Einrichtung vollständig aus eigenen Mitteln bezahlt wird.
+2
+Die SVA teilt der behinderten Person beziehungsweise ihrer
+gesetzlichen Vertretung den individuellen Beitrag mit den Detailangaben
+zur Berechnung schriftlich mit. Sie stellt dem Departement Bildung,
+Kultur und Sport eine Kopie dieses Schreibens zu.
+3
+Die SVA teilt der betroffenen Einrichtung die Höhe des individuellen
+Beitrags und einer allfälligen Hilflosenentschädigung der behinderten
+Person mit.
+§ 58
+Die Abgeltung der von der SVA erbrachten Dienstleistungen durch den Abgeltung der
+Kanton erfolgt mittels Leistungsvertrag zwischen der SVA und dem Dienstleistungen
+der SVA
+Departement Bildung, Kultur und Sport.
+§ 59
+1
+Erwachsene Menschen in familiären oder sozialen Notlagen, die sich in Beiträge der
+einer stationären Einrichtung für erwachsene Menschen mit Behinderun- erwachsenen
+Menschen in
+gen aufhalten und von der IV rückwirkend eine Rente ausgerichtet erhal- familiären oder
+ten, müssen der Einrichtung nachträglich individuelle Beiträge gemäss sozialen Notlagen
+§ 29 Abs. 2 des Betreuungsgesetzes leisten. Dabei werden die in dieser
+Zeitspanne geleisteten Beiträge gemäss § 30 des Betreuungsgesetzes
+angerechnet.
+2
+Für die Berechnung des individuellen Beitrags gilt § 56.
+
+6. Weitere Bestimmungen
+§ 60
+1
+Das Vermögen, welches die Trägerschaft einer Einrichtung dem Kanton Verwendung des
+beim
+beim Wegfall der Anerkennung zu erstatten hat, umfasst bei Auflösung Vermögens
+Wegfall der
+der Trägerschaft den Verkaufs- und Liquidationserlös und in den übrigen Anerkennung
+Fällen den tatsächlichen Wert der Einrichtung. Davon in Abzug gebracht
+werden
+a) allfällige Rückerstattungsforderungen des Bundes und der IV,
+b) Vermögen, welches die Einrichtung nicht mit Geldern von Bund, IV,
+Kanton und Gemeinden gebildet hat.
+19
+
+428.511
+
+Betreuungsverordnung
+
+Die Erstattungspflicht gilt unabhängig davon, aus welchem Grund die
+Anerkennung weggefallen ist.
+3
+Der Kanton verwendet das ihm erstattete Vermögen zur Reduktion der
+von Kanton und Gemeinden zu tragenden Restkosten gemäss § 24 des
+Betreuungsgesetzes.
+2
+
+Beiträge an
+Organisationen
+
+§ 61
+Der Kanton unterstützt mit Beiträgen gemeinnützige Organisationen, die
+kantonsweit Entlastung oder Sozialberatung für im Kanton wohnhafte
+Menschen mit Behinderungen anbieten.
+
+7. Schluss- und Übergangsbestimmungen
+
+Übergangsrecht
+NFA
+
+Beiträge der
+Menschen mit
+Behinderungen;
+Frist für
+Anmeldung bei
+der SVA
+
+Publikation und
+Inkrafttreten
+
+20
+
+§ 62
+Bis zum Inkrafttreten der Neugestaltung des Finanzausgleichs und der
+Aufgabenteilung zwischen Bund und Kantonen (NFA) gelten für anerkannte Einrichtungen
+a) die Qualitätsvorgaben der IV bei den Einrichtungen für Menschen
+mit Behinderungen gemäss § 4 Abs. 1 und den §§ 5–7,
+b) die Abschreibungssätze des BSV bei den gemäss IV-Gesetzgebung
+beitragsberechtigten Einrichtungen,
+c) das Richtraumprogramm des Bundes für Bauten der IV als Grundlage
+für die Bauvorhaben.
+§ 63
+Menschen mit Behinderungen, die sich zum Zeitpunkt des Inkrafttretens
+des Betreuungsgesetzes und dieser Verordnung in stationären Einrichtungen für erwachsene Menschen mit Behinderungen aufhalten und den
+Aufenthalt nicht vollständig aus eigenen Mitteln bezahlen, müssen sich
+für die Berechnung ihres individuellen Beitrags bis Ende Februar 2007 bei
+der SVA anmelden.
+§ 64
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+am 1. Januar 2007 in Kraft.
