@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "850.111"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2003-03-01"
-source: "https://www.lexfind.ch/tolv/71602/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14169"
 format: "pdf"
 ---
@@ -50,9 +50,8 @@ nachdem feststeht, dass für die Hilfeleistung keine andere Kostendeckung erwart
 anderen Kostendeckung wahrscheinlich ist.
 § 5
 Eigene Mittel
-1 Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen der hilfesuchenden Person sowie ihres nicht von ihr getrennt lebenden
-
-Ehegatten.
+1 Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen der hilfesuchenden Personen sowie ihres nicht von ihr getrennt lebenden
+Ehegatten respektive der eingetragenen Partnerin oder des eingetragenen Partners. 3)
 2 Für Leistungen, die die hilfesuchende Person Kindern mit eigenem Erwerbs- oder Erwerbsersatzeinkommen oder anderen im gleichen
 
 Haushalt lebenden erwachsenen Personen erbringt, ist ein angemessenes Entgelt anzurechnen.
@@ -545,3 +544,5 @@ Amtsblatt 1998, S. 907
 1) Amtsblatt 1998, S. 907.
 2) Fassung gemäss RRB vom 11. Februar 2003, in Kraft getreten am 1. März
 2003 (Amtsblatt 2003, S. 218, S. 264).
+3) Fassung gemäss RRB vom 5. Dezember 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1693).
