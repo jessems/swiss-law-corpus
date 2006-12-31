@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.361"
 title: "Verordnung über die Gebühren und Entschädigungen der Vormundschaftsbehörden"
 lang: "de"
-version: "1996-04-01"
-source: "https://www.lexfind.ch/tolv/121492/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/121503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21961"
 format: "pdf"
 ---
@@ -22,10 +22,10 @@ beschliesst:
 I. Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
-1 Diese Verordnung gilt für die Erhebung von Gebühren und für die Ausrichtung von Entschädigungen und
+1 Diese Verordnung gilt für die Erhebung von Gebühren und für die Ausrichtung von Entschädigungen
 
-Auslagen durch die Vormundschaftsbehörde in allen Rechtsbereichen, wo die Gesetzgebung diese zum
-Erlass von Verfügungen ermächtigt oder zur Mitwirkung verpflichtet.
+und Auslagen durch die Vormundschaftsbehörde in allen Rechtsbereichen, wo die Gesetzgebung diese
+zum Erlass von Verfügungen ermächtigt oder zur Mitwirkung verpflichtet.
 2 Gebührenrechtliche Bestimmungen der besonderen Gesetzgebung bleiben vorbehalten.
 
 1. Gebühr
@@ -72,7 +72,7 @@ Art. 6
 Taxpunktsystem
 1 Die Gebühren werden nach Taxpunkten festgesetzt. Der Wert des Taxpunktes richtet sich nach Artikel 4
 
-Absatz 2 der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21] .
+Absatz 2 der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21].
 2 Der Betrag der Gebühr in Franken berechnet sich durch Multiplikation der Anzahl Taxpunkte mit dem
 
 Wert des Taxpunktes.
@@ -90,9 +90,9 @@ Betreuerinnen und Betreuer sowie solche für die Mitwirkung der Mitglieder oder 
 Vormundschaftsbehörde bei der Aufnahme eines Inventares nach Artikel 398 ZGB [SR 210] und bei der
 Rechnungspassation nach Artikel 50 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des
 Schweizerischen Zivilgesetzbuches [BSG 211.1] (EG ZGB).
-2 Als vormundschaftliche Betreuerinnen und Betreuer gelten Personen, die im ZGB [SR 210] als Vormund,
+2 Als vormundschaftliche Betreuerinnen und Betreuer gelten Personen, die im ZGB [SR 210] als
 
-Beirat oder Beistand bezeichnet werden.
+Vormund, Beirat oder Beistand bezeichnet werden.
 Art. 9
 Zuständigkeit, Bemessung
 1 Die Entschädigung der vormundschaftlichen Betreuerinnen und Betreuer nach Artikel 416 ZGB und 417
@@ -112,6 +112,7 @@ Art. 10
 Form, Zeitpunkt
 Unter Vorbehalt der besonderen Bestimmungen bei der Aufnahme des Inventars nach Artikel 398 ZGB
 [SR 210] wird die Entschädigung gleichzeitig mit der Gebühr in der Regel nach Ablauf einer Amtsdauer
+
 durch Verfügung festgesetzt.
 Art. 11
 Finanzierung
@@ -130,15 +131,21 @@ Nachträgliche Rückerstattung
 betreuten Person die Rückerstattung von geschuldeten ausgerichteten Entschädigungen nachträglich
 verlangt werden, sofern
 a
-b
-c
-d
 
 die Auszahlung der Entschädigung nicht früher als zehn Jahre vor der Rückerstattungsverfügung
 erfolgte;
+
+b
+
 das Vermögen nach Abzug der Rückerstattungsforderung für die Entschädigungskosten
 mindestens dem Wert von 10 000 Taxpunkten entspricht;
+
+c
+
 kein Härtefall besteht;
+
+d
+
 die Schlussrechnung von der Aufsichtsbehörde noch nicht genehmigt oder der
 Übernahmebeschluss der neuen Vormundschaftsbehörde noch nicht erfolgt ist.
 
@@ -161,7 +168,7 @@ Begriff
 dergleichen) der vormundschaftlichen Betreuerinnen und Betreuer im Rahmen ihrer Mandatsführung für
 die betreute Person sowie solche für die Mitwirkung der Abgeordneten der Vormundschaftsbehörde bei
 der Aufnahme eines Inventares nach Artikel 398 ZGB [SR 210] oder bei der Rechnungspassation nach
-Artikel 50 EG ZGB [BSG 211.1] .
+Artikel 50 EG ZGB [BSG 211.1].
 2 Die besonderen Bestimmungen dieser Verordnung bleiben vorbehalten.
 
 Art. 15
@@ -182,6 +189,7 @@ Art. 16
 Form, Zeitpunkt
 Unter Vorbehalt der besonderen Bestimmungen bei der Aufnahme des Inventars nach Artikel 398 ZGB
 [SR 210] wird der Auslagenersatz gleichzeitig mit der Gebühr und der Entschädigung in der Regel nach
+
 Ablauf einer Amtsdauer durch Verfügung festgesetzt.
 Art. 17
 Besondere Auslagen
@@ -198,7 +206,9 @@ b Tätigkeit der Vormundschaftsbehörde
 betreuten Person nur belastet, wenn die Vormundschaftsbehörde anstelle einer vormundschaftlichen
 Betreuerin oder eines vormundschaftlichen Betreuers im Sinne der vorläufigen Fürsorge gemäss Artikel
 386 ZGB [SR 210] Geschäfte besorgt.
-2 Abweichende besondere Bestimmungen dieser Verordnung bleiben vorbehalten.
+2
+
+Abweichende besondere Bestimmungen dieser Verordnung bleiben vorbehalten.
 
 Art. 19
 Finanzierung
@@ -206,9 +216,9 @@ Finanzierung
 
 entrichtet, soweit dieses mindestens dem Wert von 10 000 Taxpunkten nach Abzug der
 Entschädigungskosten entspricht.
-2 Soweit dies zumutbar erscheint, wird bei unmündigen betreuten Personen der Auslagenersatz den Eltern
+2 Soweit dies zumutbar erscheint, wird bei unmündigen betreuten Personen der Auslagenersatz den
 
-mit gesetzlicher Vertretungsbefugnis belastet.
+Eltern mit gesetzlicher Vertretungsbefugnis belastet.
 Art. 20
 Nachträgliche Rückerstattung
 1 Im Todesfall der erwachsenen betreuten Person und in andern Fällen der Aufhebung sowie bei der
@@ -216,15 +226,21 @@ Nachträgliche Rückerstattung
 Übertragung der von der Vormundschaftsbehörde geführten Massnahme kann aus dem Vermögen der
 betreuten Person die Rückerstattung von Auslagen nachträglich verlangt werden, sofern
 a
-b
-c
-d
 
 die Auszahlung der Auslagen nicht früher als zehn Jahre vor der Rückerstattungsverfügung
 erfolgte;
+
+b
+
 das Vermögen nach Abzug sämtlicher Entschädigungskosten und der Rückerstattungsforderung
 für die Auslagen mindestens dem Wert von 10 000 Taxpunkten gemäss Artikel 6 entspricht;
+
+c
+
 kein Härtefall besteht;
+
+d
+
 die Schlussrechnung von der vormundschaftlichen Aufsichtsbehörde noch nicht genehmigt oder
 der Übernahmebeschluss der neuen Vormundschaftsbehörde noch nicht erfolgt ist.
 
@@ -236,9 +252,9 @@ Finanzierung durch die Gemeinde
 1 Liegen die Voraussetzungen für die Finanzierung oder für die nachträgliche Rückerstattung durch die
 
 betreute Person nicht vor, ist der Auslagenersatz von der Gemeinde zu tragen.
-2 Rückerstattungsansprüche gegenüber andern Gemeinwesen, die die Gemeinde für ihren Auslagenersatz
+2 Rückerstattungsansprüche gegenüber andern Gemeinwesen, die die Gemeinde für ihren
 
-entlasten, bleiben vorbehalten.
+Auslagenersatz entlasten, bleiben vorbehalten.
 II. Besondere Bestimmungen
 1. Aufnahme des Inventars
 Art. 22
@@ -259,7 +275,8 @@ Halbtag der Wert von je 35 bis 150 Taxpunkten als Entschädigung in Rechnung ges
 2 Zur Aufnahme eines Inventars nach Artikel 398 ZGB kann eine Notarin oder ein Notar beigezogen
 
 werden, sofern besondere Vermögensverhältnisse es rechtfertigen. Für die Berechnung der
-Entschädigung findet das Dekret vom 24. Juni 1993 über die Notariatsgebühren [BSG 169.81] Anwendung.
+Entschädigung findet die Verordnung vom 26. April 2006 über die Notariatsgebühren (GebVN [BSG
+169.81]) [Fassung vom 25. 10. 2006] Anwendung.
 3 Die Entschädigung ist sofort nach der Inventaraufnahme festzusetzen und auszurichten.
 
 Art. 24
@@ -287,13 +304,27 @@ und dergleichen dürfen nicht besonders gefordert werden.
 3. Rechnungsprüfung
 Art. 27
 Sondergebühren der Vormundschaftsbehörde
-1 Für die Prüfung einer Rechnung oder eines Berichtes gemäss Artikel 423 ZGB [SR 210] und Artikel 49
+1
 
-EG ZGB [BSG 211.1] kann von jeder erwerbstätigen betreuten Person eine besondere Gebühr im Wert von
-20 Taxpunkten erhoben werden.
-2 Jede betreute Person bezahlt zudem einen Zuschlag bei einem reinen Vermögen
+Für die Prüfung einer Rechnung oder eines Berichtes gemäss Artikel 423 ZGB [SR 210] und Artikel
+49 EG ZGB [BSG 211.1] kann von jeder erwerbstätigen betreuten Person eine besondere Gebühr im Wert
+von 20 Taxpunkten erhoben werden.
+2
 
-von über TP 10 000.- bis 20 000.von über TP 20 000.- bis 30 000.von über TP 30 000.- bis 50 000.von über TP 50 000.- bis 100 000.von über TP 100 000.- bis 200 000.von über TP 200 000.- bis 300 000.von über TP 300 000.- bis 400 000.von über TP 400 000.- bis 500 000.von über TP 500 000.- bis 600 000.von über TP 600 000.- bis 700 000.von über TP 700 000.- bis 800 000.von über TP 800 000.- bis 900 000.von über TP 900 000.- bis 1000 000.-
+Jede betreute Person bezahlt zudem einen Zuschlag bei einem reinen Vermögen
+von über TP 10 000.– bis 20 000.–
+von über TP 20 000.– bis 30 000.–
+von über TP 30 000.– bis 50 000.–
+von über TP 50 000.– bis 100 000.–
+von über TP 100 000.– bis 200 000.–
+von über TP 200 000.– bis 300 000.–
+von über TP 300 000.– bis 400 000.–
+von über TP 400 000.– bis 500 000.–
+von über TP 500 000.– bis 600 000.–
+von über TP 600 000.– bis 700 000.–
+von über TP 700 000.– bis 800 000.–
+von über TP 800 000.– bis 900 000.–
+von über TP 900 000.– bis 1000 000.–
 
 Taxpunkte
 15
@@ -317,7 +348,7 @@ Entschädigung bei der Passation
 1 Für die Mitwirkung der oder des Abgeordneten der Vormundschaftsbehörde bei der Prüfung der
 
 Rechnungen und Berichte durch die Regierungsstatthalterin oder den Regierungsstatthalter (Art. 50 EG
-ZGB [BSG 211.1] ) können pro Halbtag je 35 bis 150 Taxpunkte als Entschädigung in Rechnung gestellt
+ZGB [BSG 211.1]) können pro Halbtag je 35 bis 150 Taxpunkte als Entschädigung in Rechnung gestellt
 werden.
 2 Die Entschädigung für die Abgeordneten der Vormundschaftsbehörde ist für jede Rechnung gesondert
 
@@ -332,41 +363,53 @@ Besondere gebührenpflichtige Verrichtungen
 Es können bezogen werden für
 a
 
-b
-
-c
-
-d
-
-e
-f
-g
-h
-i
-
 die Verwahrung und Verwaltung von Wertschriften, Kostbarkeiten und dergleichen jährlich
 höchstens 5 Promille des Nominalwertes, wobei ein angefangenes Tausend voll zu berechnen
 ist, für die Verwahrung und Verwaltung von Vermögensgegenständen, deren Wert nicht
 bestimmbar ist und von wichtigen Dokumenten, 5 bis 40 Taxpunkte pro Jahr,
+
+b
+
 die Anordnung vorsorglicher Massnahmen (Art. 386 ZGB [SR 210] und Art. 31 EG ZGB [BSG
-211.1] ), 20 bis 120 Taxpunkte und zusätzlich die Auslagen für die Veröffentlichung der
+211.1]), 20 bis 120 Taxpunkte und zusätzlich die Auslagen für die Veröffentlichung der
 Massnahmen,
+
+c
+
 die Errichtung einer Beistandschaft für eine erwachsene oder juristische Person und der Antrag
 auf Beschränkung (Beiratschaft) oder Entziehung (Entmündigung) der Handlungsfähigkeit sowie
 die entsprechende Aufhebung der Massnahme, inbegriffen vorausgegangene Abklärungen und
 die Vertretung vor Gericht, 25 bis 300 Taxpunkte,
+
+d
+
 die Wahl einer anderen vormundschaftlichen Betreuerin oder eines andern vormundschaftlichen
 Betreuers bei einer bereits vorgängig geführten Massnahme, 20 bis 260 Taxpunkte, wogegen bei
 einer unbestrittenen Wiederwahl nach Ablauf einer Amtsperiode keine Gebühren erhoben
 werden dürfen,
+
+e
+
 die Behandlung und Beurteilung von Beschwerden gegen die vormundschaftliche Betreuerin
-oder gegen den vormundschaftlichen Betreuer (Art. 420 ZGB [SR 210] ), 50 bis 500 Taxpunkte,
-Anordnungen und Massnahmen im Adoptions- und Kindesrecht (Art. 264-327 ZGB), soweit es
+oder gegen den vormundschaftlichen Betreuer (Art. 420 ZGB [SR 210]), 50 bis 500 Taxpunkte,
+
+f
+
+Anordnungen und Massnahmen im Adoptions- und Kindesrecht (Art. 264–327 ZGB), soweit es
 die Umstände ausnahmsweise rechtfertigen, 20 bis 260 Taxpunkte,
+
+g
+
 Zustimmungen (Genehmigungen) zu den in Artikel 421 ZGB unter den Ziffern 1 bis 9 und 11
 genannten Rechtshandlungen, 30 bis 500 Taxpunkte,
+
+h
+
 Beschlussfassungen gemäss Artikel 404 und Artikel 422 ZGB, 15 bis 115 Taxpunkte,
-Massregeln und Anordnungen gemäss Artikel 551-555 ZGB, Erbschaftssteueranzeigen und
+
+i
+
+Massregeln und Anordnungen gemäss Artikel 551–555 ZGB, Erbschaftssteueranzeigen und
 Verrechnungssteuerrückforderungen in Erbfällen, soweit die Gemeinde keine eigene Regelung
 erlassen hat, 30 bis 500 Taxpunkte.
 
@@ -374,7 +417,7 @@ Art. 30
 Auszüge und Abschriften
 Für Auszüge oder Abschriften von vormundschaftlichen Rechnungen und Berichten gelten die
 Tarifbestimmungen von Artikel 25 der Verordnung vom 22. Februar 1995 über die Gebühren der
-Kantonsverwaltung [BSG 154.21] , sofern die Gemeinde keine eigene Regelung erlassen hat.
+Kantonsverwaltung [BSG 154.21], sofern die Gemeinde keine eigene Regelung erlassen hat.
 III. Rechtspflege
 Art. 31
 Beschwerde
@@ -387,8 +430,8 @@ entscheidet endgültig.
 2 Das Verfahren vor der Regierungsstatthalterin oder vor dem Regierungsstatthalter ist kostenlos.
 3 Vorbehalten bleiben die besonderen Rechtsmittel, insbesondere die Beschwerde gegen die
 
-Rechnungspassation (Art. 51 EG ZGB [BSG 211.1] ) und die Vormundschaftsbeschwerde (Art. 420 ZGB
-[SR 210] ).
+Rechnungspassation (Art. 51 EG ZGB [BSG 211.1]) und die Vormundschaftsbeschwerde (Art. 420 ZGB
+[SR 210]).
 IV. Übergangs- und Schlussbestimmungen
 Art. 32
 Übergangsrechtliche Wirkung
@@ -404,5 +447,8 @@ Im Namen des Regierungsrates
 Die Präsidentin: Schär
 Der Staatsschreiber: Nuspliger
 Anhang
-Änderungen
-17. 1. 1996 V BAG 96-20, in Kraft am 1. 4. 1996
+17.1.1996 V
+BAG 96–20, in Kraft am 1. 4. 1996
+Änderung
+25.10.2006 V
+BAG 06–122, in Kraft am 1. 1. 2007
