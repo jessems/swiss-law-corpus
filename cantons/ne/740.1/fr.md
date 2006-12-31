@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.1"
 title: "Loi sur l'énergie"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/60277/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11405"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ juin
 
 Loi
 sur l'énergie (LCEn)
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981);
@@ -864,8 +868,8 @@ CHAPITRE 9
 Dispositions pénales, transitoires et finales
 Contraventions
 
-Art. 57 1Les infractions à la présente loi et à ses dispositions d'exécution sont
-punies des arrêts ou d'une amende d'un montant maximum de 20.000 francs.
+Art. 574) 1Les infractions à la présente loi et à ses dispositions d'exécution
+sont punies de l'amende jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -876,8 +880,10 @@ L'application des dispositions pénales particulières de la législation fédé
 cantonale demeure réservée.
 
 3)
+4)
 
 RSN 152.130
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 11
 
@@ -924,7 +930,7 @@ l'entrée en vigueur de la loi.
 Abrogation du
 droit antérieur
 
-Art. 61 La loi sur l'énergie, du 22 octobre 19804), est abrogée dès l'entrée en
+Art. 61 La loi sur l'énergie, du 22 octobre 19805), est abrogée dès l'entrée en
 vigueur de la présente loi.
 
 Promulgation
@@ -946,7 +952,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 août 2001.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2002.
 
-4)
+5)
 
 12
 
