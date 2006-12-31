@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "913.0.1"
 title: "Gesetz über die Verbesserung der Rindvieh-, Pferde- und Kleinviehzucht"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24457/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5480"
 format: "pdf"
 ---
@@ -153,8 +153,11 @@ important troupeau de menu bétail, de la tenue des livres zootechniques de
 son propre troupeau.
 V. Prestations cantonales
 Art. 12
+
 Subsides Primes et marchés herd-book
+
 1 Pour autant que les conditions fixées dans les ordonnances fédérales sur
+
 l’élevage sont remplies, le canton accorde des subsides aux syndicats et
 aux stations d’élevage, aux stations d’estivage et d’hivernage, des primes
 individuelles pour sujets mâles qualifiés, des primes de garde et des primes
@@ -182,8 +185,11 @@ Contrôle de l’utilisation des subsides
 Le Service a, en tout temps, le droit de contrôler l’utilisation des subsides
 versés par le canton et la Confédération.
 Art. 15
+
 Vulgarisation
+
 1 La vulgarisation en matière d’économie animale et le conseil technique
+
 sont confiés à l’Institut agricole de l’Etat de Fribourg.
 2 Les exigences requises des conseillers techniques et leur formation sont
 régies par les prescriptions fédérales.
@@ -198,11 +204,11 @@ administratif.
 Art. 17
 Dispositions pénales
 1 Les infractions aux dispositions de la présente loi sont passibles d’une
-amende de 300 francs au plus ; dans les cas graves, des arrêts peuvent être
-infligés.
+amende de 300 francs au plus ; dans les cas graves, une amende jusqu’à
+10 000 francs peut être prononcée.
 2 Les détenteurs de sujets mâles utilisés pour la monte sans être approuvés
-sont passibles d’une amende de 50 francs au minimum par sujet pour
-l’espèce bovine et chevaline et de 25 francs au minimum par sujet pour le
+sont passibles d’une amende de 100 francs au minimum par sujet pour
+l’espèce bovine et chevaline et de 50 francs au minimum par sujet pour le
 menu bétail.
 3 En cas de récidive, l’amende est doublée.
 4 Les personnes qui ne remplissent pas les conditions exigées par les
@@ -220,10 +226,13 @@ Amélioration du bétail – L
 6 Le remboursement des subsides sera exigé lorsque les conditions dont
 
 dépend leur versement ne sont pas remplies.
-7 D’une façon générale, sont applicables les dispositions régissant les
+D’une façon générale, sont applicables les dispositions régissant les
 mesures applicables en cas de violation des obligations au sens des articles
 83 et 84 de l’ordonnance fédérale sur l’élevage, ainsi que les dispositions
 pénales découlant de l’article 111 de la loi sur l’agriculture.
+
+7
+
 Art. 18
 Entrée en vigueur
 1 La présente loi entre en vigueur dès sa promulgation. 1)
