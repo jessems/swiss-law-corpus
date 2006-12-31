@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "312.5"
 title: "Loi portant introduction à la loi fédérale sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/50524/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9551"
 format: "pdf"
 ---
@@ -82,10 +82,12 @@ Santé et des Affaires sociales (dénommé ci-après : "Département").
 Le Gouvernement statue sur la reconnaissance des centres de consultation;
 il est également seul compétent pour conclure, le cas échéant, des
 conventions intercantonales et autoriser les dépenses qui en découlent.
+
 4
 
 Pour le surplus, la procédure de reconnaissance est réglée par voie
 d'ordonnance.
+
 Autonomie des
 centres de
 consultation
@@ -96,6 +98,7 @@ autonome qui peut relever du droit privé ou du droit public.
 
 Ils sont indépendants des autorités et administrations cantonales et
 communales et n'assument pas de fonctions administratives ou judiciaires.
+
 3
 
 Ils sont toutefois tenus de rendre compte de leur gestion financière au
@@ -111,13 +114,14 @@ Art. 7 1 Il incombe aux centres de consultation :
 a) de donner des informations et des conseils sur l'aide aux victimes;
 b) de fournir ou de procurer l'aide immédiate aux victimes;
 c) d'offrir, en cas de besoin, l'aide de plus longue durée aux victimes.
+
+2
+
+312.5
 2
 
 Les centres de consultation sont tenus de fournir l'aide immédiate
 indispensable en tout temps.
-2
-
-312.5
 3
 
 Les centres de consultation doivent offrir eux-mêmes l'aide sociale et
@@ -173,7 +177,6 @@ supérieure fixée par la loi fédérale du 19 mars 1965 sur les prestations
 complémentaires à l'assurance-vieillesse, survivants et invalidité (LPC)4), à
 condition que ces frais ne puissent pas être couverts par un assureur ou une
 autre personne tenue au paiement.
-
 3
 
 312.5
@@ -213,22 +216,27 @@ Les modalités de présentation du budget et des comptes ainsi que les autres
 aspects des relations financières entre l'Etat et le centre de consultation sont
 réglés par voie d'ordonnance.
 b) Aide
-Art. 12 1 Le Département peut accorder une aide financière pour la mise en
 financière
-place du système d'aide aux victimes et pour les frais de formation.
 pour la mise en
 place du
 système d'aide
-2
-Les mandats assumés à ce titre par l'Etat sont mis à la répartition des
 aux victimes et
-5)
-pour la formation charges instituées par la loi sur l'action sociale .
+pour la formation
+
+Art. 12 1 Le Département peut accorder une aide financière pour la mise en
+place du système d'aide aux victimes et pour les frais de formation.
+
 Secret
 
 Art. 13 1 Les personnes qui travaillent pour un centre de consultation doivent
 garder, à l'égard des autorités et des particuliers, le secret sur leurs
 constatations (art. 4 LAVI).
+
+2
+
+Les mandats assumés à ce titre par l'Etat sont mis à la répartition des
+charges instituées par la loi sur l'action sociale5).
+
 2
 
 Sont tenus au secret :
@@ -261,8 +269,9 @@ Elle est levée lorsque la personne concernée y consent; elle ne peut pas
 être levée par une autorité.
 6
 
-La personne qui viole son obligation de garder le secret est punie de
-l'emprisonnement ou de l'amende.
+La personne qui viole son obligation de garder le secret est punie
+conformément à l'article 4 de la loi fédérale sur l'aide aux victimes d'infractions
+(LAVI)1).8)
 SECTION 3 : Indemnisation et réparation morale
 Bénéficiaires
 
@@ -353,6 +362,7 @@ sont supportés par l'Etat.
 
 L'Etat les met à la répartition des charges instituée par la loi sur l'action
 sociale5).
+
 SECTION 4 : Recouvrement des prestations versées
 Principes
 
@@ -442,6 +452,7 @@ droits de recours de tiers.
 
 Le Service de l'action sociale procède au recouvrement selon les règles des
 articles 25 et 26.
+
 SECTION 5 : Dispositions transitoire et finales
 Procédures en
 suspens
@@ -471,6 +482,7 @@ Le vice-chancelier : Jean-Claude Montavon
 5)
 6)
 7)
+8)
 
 RS 312.5
 RS 312.51
@@ -478,7 +490,8 @@ RSJU 321.1
 Voir les art. 2 à 4 (RS 831.30); voir également l'art. 12 LAVI (RS 312.5)
 RSJU 850.1
 RSJU 175.1
-er
-1 janvier 2002
+1er janvier 2002
+Nouvelle teneur selon le ch. Xl de la loi du 22 novembre 2006 modifiant les actes législatifs
+liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 
 8
