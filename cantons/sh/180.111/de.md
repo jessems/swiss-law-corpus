@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.111"
 title: "Verordnung über die Arbeitsverhältnisse des Staatspersonals"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/73295/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/73298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14497"
 format: "pdf"
 ---
@@ -20,9 +20,7 @@ Abs. 6, 25 Abs. 6, 26 Abs. 3, 27 Abs. 7, 28 Abs. 3, 29 Abs. 2, 31, 32, 33, 35, 3
 Art. 47 Abs. 6 des Personalgesetzes vom 3. Mai 2004,
 verordnet:
 
-1.
-
-Abschnitt:
+1. Abschnitt:
 
 Allgemeine Bestimmungen
 
@@ -34,6 +32,8 @@ Gegenstand und Geltungsbereich
 4 Vorbehalten bleiben besondere Regelungen für bestimmte Gegenstände, insbesondere über finanzielle Massnahmen und Leistungen, sowie
 
 Bestimmungen für einzelne Personalkategorien.
+1/2006
+
 § 2
 Ausnahmen
 1 Dieser Verordnung nicht unterstellt sind
@@ -72,7 +72,6 @@ der Führung, der Team- und Organisationsentwicklung usw. und pflegt die Sozialp
 3 Das Personalamt, die Personaldienste der Krankenanstalten und die Personaldienste im Schulwesen setzen in ihren Bereichen die
 
 Personalvorschriften um und nehmen die weiteren übertragenen Aufgaben wahr. Sie schlagen Umsetzungsmassnahmen vor, wenn sich
-
 Änderungsbedarf an personalrechtlichen Regelungen in ihren Bereichen ergibt.
 § 6
 Mitsprache
@@ -102,10 +101,9 @@ Ansprechpartner für Gesamtarbeitsverträge und Sozialpläne.
 4 Die Personalkommission und die Personalverbände werden rechtzeitig über geplante wichtige Änderungen des Personal- und Lohnrechtes oder
 
 der betrieblichen Organisation informiert und erhalten Gelegenheit zur Stellungnahme.
+1/2006
 
-2.
-
-Abschnitt:
+2. Abschnitt:
 
 Entstehung und Beendigung des Arbeitsverhältnisses
 
@@ -147,7 +145,6 @@ vertrauensärztlichen Untersuchung abhängig gemacht werden.
 
 Personaldienst während der Dauer des Arbeitsverhältnisses zu einer vertrauensärztlichen Untersuchung verpflichten, soweit sich dies auf Grund
 der Umstände zur Abklärung ihrer Arbeitsfähigkeit rechtfertigt.
-
 3 Die Vertrauensärztin oder der Vertrauensarzt teilt der Mitarbeiterin oder dem Mitarbeiter und dem Arbeitgeber die medizinischen
 
 Schlussfolgerungen mit, welche zur Abwicklung des Arbeitsverhältnisses notwendig sind.
@@ -178,6 +175,8 @@ Lohnabrechnung berücksichtigt.
 § 13
 Probezeit
 1 Zu Beginn der Anstellung gilt grundsätzlich eine Probezeit von drei Monaten.
+1/2006
+
 2 In begründeten Fällen kann im Arbeitsvertrag auf eine Probezeit verzichtet werden, eine kürzere oder eine längere Probezeit bis zu sechs
 
 Monaten vereinbart werden.
@@ -217,10 +216,10 @@ der Änderungen zu kündigen.
 
 Lohnzahlung freistellen. Die Anrechnung eines anderweitig erzielten Verdienstes bleibt vorbehalten. Die Freistellung nach Art. 42 Abs. 2 des
 Personalgesetzes bleibt vorbehalten.
+
 8 Vorbehalten bleiben besondere Regelungen.
 
 § 15
-
 Arbeitsverhältnis auf Amtsdauer
 1 Soweit die Wahl auf Amtsdauer vorgesehen ist, kann das Arbeitsverhältnis durch Verfügung begründet werden.
 2 Die Amtsdauer beträgt vier Jahre und entspricht der Amtsdauer des Regierungsrates. Eine Probezeit besteht nicht.
@@ -236,6 +235,8 @@ Auflösung.
 6 Für die auf Amtsdauer gewählten Personen gelten im Übrigen die ordentlichen Bestimmungen, soweit sie mit ihrer Stellung vereinbar sind und
 
 nichts anderes geregelt ist.
+1/2006
+
 § 16
 Invalidität
 1 Dauert die ganze oder teilweise Arbeitaussetzung wegen Krankheit oder Unfall länger als drei Monate und ist der Zeitpunkt der vollständigen
@@ -286,15 +287,23 @@ Lohnzahlung im Todesfall
 1 Der Arbeitgeber entrichtet ohne Anrechnung von Versicherungsleistungen den vollen Lohn für den laufenden Monat und die vier dem
 Todesmonat folgenden Monate, wenn die Mitarbeiterin oder der Mitarbeiter folgende Personen hinterlässt 2)
 
-a) die Ehegattin oder ständige Lebenspartnerin bzw. den Ehegatten oder ständigen Lebenspartner;
-b) Kinder, für die ein Anspruch auf Kinder- oder Ausbildungszulage besteht;
-c) andere Personen, gegenüber denen die Mitarbeiterin oder der Mitarbeiter eine steuerlich abzugsfähige Unterstützungspflicht erfüllt hat.
+a)
+
+die Ehegattin, eingetragene Partnerin oder ständige Lebenspartnerin bzw. den Ehegatten, eingetragenen Partner oder ständigen
+Lebenspartner; 6)
+
+b)
+
+Kinder, für die ein Anspruch auf Kinder- oder Ausbildungszulage besteht;
+
+c)
+
+andere Personen, gegenüber denen die Mitarbeiterin oder der Mitarbeiter eine steuerlich abzugsfähige Unterstützungspflicht erfüllt hat.
+
 2 Unter mehreren anspruchsberechtigten Personen wird die Lohnzahlung in der Regel zu gleichen Teilen aufgeteilt.
 3 Bei Mitarbeiterinnen und Mitarbeitern im Stundenlohn ist für die Berechnung der in den letzten zwölf Monaten bezogene Lohn massgebend.
 
-3.
-
-Abschnitt:
+3. Abschnitt:
 
 Allgemeine Rechte und Pflichten im Arbeitsverhältnis
 
@@ -302,6 +311,7 @@ Allgemeine Rechte und Pflichten im Arbeitsverhältnis
 Personalgespräch
 1 Der Regierungsrat erlässt Richtlinien zum Personalgespräch.
 2 Vorbehalten bleiben besondere Regelungen.
+1/2007
 
 § 21
 Vermittlung
@@ -361,16 +371,17 @@ Einverständnis mit der vorgesetzten Instanz.
 2 Haben Mitarbeiterinnen oder Mitarbeiter begründeten Anlass zur Annahme, dass bei Vorgesetzten, anderen Personen im Kantonsdienst oder in
 
 einer Abteilung Unregelmässigkeiten vorkommen, können sie ohne Verletzung der Schweigepflicht an die nächsthö-here vorgesetzte Stelle der
+
 Betroffenen gelangen bis hin zum Regierungsrat. Vorbehalten bleibt Art. 34 Abs. 2 des Personalgesetzes.
 3 Besondere Geheimhaltungs- oder Auskunftspflichten bleiben vorbehalten.
 
 § 27
-
 Annahme von Vorteilen
 1 Die Mitarbeiterinnen und Mitarbeiter haben die Vorgesetzten zu informieren, wenn ihnen im Zusammenhang mit ihrer Arbeitsleistung
 
 Geschenke oder sonstige Vorteile für sich oder andere angeboten werden.
 2 Die Vorgesetzten bestimmen über das weitere Vorgehen. Sie sprechen sich nötigenfalls mit dem zuständigen Personaldienst ab.
+1/2006
 
 § 28
 Nebenbeschäftigungen
@@ -413,9 +424,7 @@ Vermögensrechtliche Verantwortung
 
 Versicherungen abschliessen.
 
-4.
-
-Abschnitt
+4. Abschnitt
 
 Arbeitszeit, Überzeit, Feiertage, Ferien und Urlaub
 
@@ -434,6 +443,7 @@ werden.
 6 Die Polizei, die Gefängnisverwaltung, die Krankenanstalten und die Schulen erlassen mit Zustimmung der Departementsvorsteherin oder des
 
 Departementsvorstehers besondere Weisungen über die Arbeitszeit und die Arbeitszeitmodelle.
+
 § 32
 Büro- und Schalteröffnungszeiten
 1 Die Büros und Schalter der kantonalen Verwaltung mit Publikumsverkehr sind mindestens wie folgt geöffnet:
@@ -441,12 +451,13 @@ Büro- und Schalteröffnungszeiten
 Montag bis Freitag
 
 08.30 – 11.30 Uhr
-
 14.00 – 17.00 Uhr
+
 2 Bei einem entsprechenden Bedürfnis können die Departemente bzw. die Staatskanzlei vorsehen, dass Büros und Schalter mit
 
 Publikumsverkehr zusätzlich mindestens einmal pro Woche am Morgen früh, bis in den Abend oder über Mittag geöffnet sind. Diese Regelungen sind in geeigneter Art zu veröffentlichen.
 3 Vor Feiertagen sind die Büros und Schalter ab 16.00 Uhr geschlossen.
+1/2007
 
 § 33
 Feiertage
@@ -482,7 +493,7 @@ auf Überstundenentschädigung.
 Ferienanspruch
 1 Der jährliche Ferienanspruch der vollamtlichen Mitarbeiterinnen und Mitarbeiter beträgt
 
-a) 22 Tage bis zum Kalenderjahr, in dem das 49. Altersjahr vollendet wird;
+a) 23 Tage bis zum Kalenderjahr, in dem das 49. Altersjahr vollendet wird; 5)
 b) 27 Tage vom Kalenderjahr an, in dem das 50. Altersjahr vollendet wird;
 c) 32 Tage vom Kalenderjahr an, in dem das 60. Altersjahr vollendet wird.
 2 Die Ferien sollen der Erholung dienen und sind in der Regel zusammenhängend und im Verlauf des betreffenden Dienstjahres zu beziehen. Im
@@ -503,6 +514,7 @@ Schwangerschaft im Kalenderjahr drei Monate oder dauert sie zusammenhängend meh
 jeden weiteren ganzen Monat Abwesenheit um je einen Zwölftel.
 § 37
 Finanzielle Abgeltung für nicht bezogene Ferien und Verrechnung zuviel bezogener Ferien 2)
+
 1 Eine finanzielle Abgeltung der Ferien ist nur möglich, wenn die Ferien aus dienstlichen Gründen oder wegen Krankheit oder Unfall bis zum
 
 Zeitpunkt des Austritts aus dem Staatsdienst nicht mehr bezogen werden können. Endet das Arbeitsverhältnis infolge Todesfall, werden Ferien
@@ -511,6 +523,7 @@ nicht abgegolten.
 
 Arbeitsverhältnis aus diesen Gründen aufgelöst wird.
 3 Zuviel bezogene Ferien werden auf das Ende des Arbeitsverhältnisses mit dem Lohn verrechnet. 3)
+1/2006
 
 § 38
 Umwandlung 13. Monatsrate
@@ -565,19 +578,17 @@ b) Tod eines Elternteils
 2 Tage
 
 c) Tod von Grosseltern, Geschwistern und Schwiegereltern 1 Tag
-d) eigener Heirat
-Heirat der eigenen Kinder, von Geschwistern
-oder eines Elternteils
+d) 6)javascript:MyDocumentNote()eigener Heirat oder Eintragung der Partnerschaft
+Heirat oder Eintragung der Partnerschaft der eigenen Kinder,
+von Geschwistern oder eines Elternteils
 
-2 Tage
 1 Tag
 
 e) Geburt eines eigenen Kindes (für den Vater)
-f)
 
 3 Tage
 
-Umzug mit eigenem Haushalt (möblierte Zimmer
+f) Umzug mit eigenem Haushalt (möblierte Zimmer
 gelten nicht als Haushalt) sowie Mithilfe beim Umzug
 der Eltern, die in Hausgemeinschaft leben
 
@@ -599,6 +610,8 @@ Teilnahme als Abgeordnete oder Abgeordneter
 an gesamtschweizerischen Tagungen von
 Berufsverbänden und Gewerkschaften bis zu 3 Tage im Jahr
 
+2 Tage
+
 j)
 
 Teilnahme an Bildungsveranstaltungen der
@@ -610,7 +623,6 @@ bis zu 3 Tage im Jahr
 k) Erkrankung und Pflegebedürftigkeit eines
 eigenen Kindes, sofern die Betreuung nicht
 anderweitig sichergestellt werden kann bis zu 3 Tage im Jahr
-
 2 Fallen diese Ereignisse in die Zeit von Krankheit, Unfall oder Urlaub, besteht kein Anspruch auf ausserordentlichen Urlaub.
 3 Bei ausserordentlichen persönlichen Ereignissen kann die Dienststellenleiterin oder der Dienststellenleiter zudem maximal drei Tage Urlaub
 
@@ -619,10 +631,9 @@ im Jahr gewähren.
 5 Urlaub für die Dienststellenleiterin oder den Dienststellenleiter wird durch die Departementsvorsteherin oder den Departementsvorsteher
 
 gewährt.
+1/2007
 
-5.
-
-Abschnitt
+5. Abschnitt
 
 Arbeitsverhinderung, Krankheit und Unfall, Schwangerschaft
 
@@ -664,6 +675,8 @@ einer schriftlichen Vereinbarung festzuhalten.
 
 nur im Ausmass der erbrachten Arbeit. Wird das Arbeitsverhältnis bei Teilarbeitsfähigkeit umgestaltet, besteht bei erneuter Arbeitsunfähigkeit
 Anspruch auf Lohnzahlung gemäss Abs. 2 für das neue Pensum.
+1/2006
+
 § 43
 Berechnung, Anrechnung von Leistungen, Kürzung
 1 Für die Berechnung der Lohnzahlung bei Krankheit und Unfall ist die tägliche Soll-Arbeitszeit, bei Mitarbeiterinnen und Mitarbeitern im
@@ -680,6 +693,7 @@ Mitarbeiterin oder der Mitarbeiter mehrheitlich selbst finanziert.
 4 Die Lohnzahlung kann in Absprache mit dem Personalamt gekürzt werden, wenn
 
 a) sich die Mitarbeiterin oder der Mitarbeiter den von den zuständigen Stellen angeordneten medizinischen und organisatorischen Massnahmen
+
 widersetzt;
 b)
 
@@ -747,15 +761,15 @@ mit einem anerkannten Versicherer ab, soweit die Versicherung nicht der Schweize
 
 entrichten.
 4 Vorbehalten bleiben besondere Regelungen in den Krankenanstalten mit Zustimmung des Regierungsrates.
+1/2006
 
-6.
-
-Abschnitt:
+6. Abschnitt:
 
 Weiterbildung
 
 § 48
 Förderung der Weiterbildung
+
 1 Die Vorgesetzten aller Stufen sowie die Mitarbeiterinnen und Mitarbeiter sind für die berufliche Weiterbildung verantwortlich.
 2 Das Personalamt sowie die Anstalten veröffentlichen regelmässig Weiterbildungsangebote.
 3 Liegt die Weiterbildung im Interesse des Arbeitgebers, hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf angemessenen Urlaub und auf
@@ -766,7 +780,6 @@ Interessengrade sind zu unterscheiden;
 - Interessengrad 1: Weiterbildung im überwiegenden Interesse des Arbeitgebers;
 - Interessengrad 2: Weiterbildung im beiderseitigen Interesse von Arbeitgeber und Mitarbeiterin oder Mitarbeiter;
 - Interessengrad 3: Weiterbildung im vorwiegend oder ausschliesslich privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
-
 4 Der Besuch von externen Weiterbildungsveranstaltungen während der Arbeitszeit ist von der dafür zuständigen Vorgesetzten oder dem
 
 Vorgesetzten zu bewilligen.
@@ -833,10 +846,9 @@ enthalten sein.
 5 Vorbehalten bleiben besondere Regelungen des Regierungsrates sowie der Krankenanstalten mit Zustimmung der Departementsvorsteherin
 
 oder des Departementsvorstehers.
+1/2007
 
-7.
-
-Abschnitt:
+7. Abschnitt:
 
 Schlussbestimmungen
 
@@ -850,6 +862,7 @@ geregelt ist.
 In-Kraft-Treten
 1 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
+
 3 Sie ersetzt insbesondere die gleichlautende Verordnung vom 24. Februar 1987. ... 4)
 4 Vom neuen Recht redaktionell abweichende personalrechtliche Bestimmungen und Bezeichnungen in weiteren Erlassen sind bis zu einer
 
@@ -858,7 +871,6 @@ allfälligen Anpassung im Sinne des neuen Rechtes auszulegen.
 
 Fussnoten:
 Amtsblatt 2004, S. 1851
-
 1) Amtsblatt 2004, S. 1851.
 2) Fassung gemäss RRB vom 27. September 2005, in Kraft getreten am 1.
 November 2005 (Amtsblatt 2005, S. 1259).
@@ -866,3 +878,7 @@ November 2005 (Amtsblatt 2005, S. 1259).
 November 2005 (Amtsblatt 2005, S. 1259).
 4) Aufgehoben durch RRB vom 27. September 2005, in Kraft getreten am 1.
 November 2005 (Amtsblatt 2005, S. 1259).
+5) Fassung gemäss RRB vom 28. November 2006, in Kraft getreten am 1.
+Januar 2007 (Amtsblatt 2006, S. 1641).
+6) Fassung gemäss RRB vom 5. Dezember 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1687).
