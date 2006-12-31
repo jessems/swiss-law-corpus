@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/54433/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/54435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -33,6 +33,14 @@ Zusätzliche Aufgaben
 Zusätzlich zu den Aufgaben gemäss § 1 des Gesetzes über die Kantonspolizei nimmt die Kantonspolizei die
 Aufgaben im Bereich Gastgewerbe und Gewerbepolizei sowie zusammen mit den zuständigen Dienststellen
 die Aufgaben der Umweltschutz-, der Gewässerschutz- und der Veterinärpolizei wahr.
+1
+
+Die Kantonspolizei ist weiter zuständig für Massnahmen nach dem Bundesgesetz über Massnahmen zur
+Wahrung der inneren Sicherheit vom 21. März 1997 5 . Sie erstattet dem Bundesamt die verlangten
+Meldungen. Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des
+Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 6 angefochten werden. 7
+2
+
 §3
 
 Information
@@ -86,7 +94,7 @@ Der Kanton gibt den Angehörigen der Polizei die Uniform und die gesamte Ausrüs
 Besoldung
 
 Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das Staatspersonal vom
-24. September 2002 5 .
+24. September 2002 8 .
 
 III. Organisation
 §8
@@ -106,7 +114,7 @@ c.
 Sicherheitspolizei.
 
 Daneben umfasst die Kantonspolizei die Abteilung Gastgewerbe und Gewerbepolizei sowie verschiedene
-Stabsstellen und Kompetenzzentren. 6
+Stabsstellen und Kompetenzzentren. 9
 2
 
 §9
@@ -145,9 +153,9 @@ Meggen
 Root
 
 Root
-
 Gisikon
 Honau
+
 –
 
 Weggis
@@ -205,7 +213,6 @@ Hochdorf
 
 Hochdorf
 Hohenrain
-Lieli
 Retschwil
 Römerswil
 
@@ -223,15 +230,15 @@ Hitzkirch
 
 Hitzkirch
 Aesch
+
 Altwis
 Ermensee
 Gelfingen
 Hämikon
-
 Mosen
 Müswangen
 Schongau
-Sulz 6a
+Sulz 10
 e.
 
 Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
@@ -280,19 +287,15 @@ Winikon
 Dagmersellen
 
 Dagmersellen
-Altishofen
-Buchs
-Uffikon
 
+Altishofen
 –
 
 Reiden
 
 Reiden
+Wikon 11
 
-Langnau
-Richenthal
-Wikon 6b
 f.
 
 Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
@@ -300,8 +303,7 @@ Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
 Willisau
 
-Willisau-Stadt
-Willisau-Land
+Willisau
 Gettnau
 Hergiswil
 Menznau
@@ -322,7 +324,6 @@ Alberswil
 Ebersecken
 Egolzwil
 Ettiswil
-Kottwil
 Nebikon
 Ohmstal
 Wauwil
@@ -351,11 +352,12 @@ Grosswangen
 Wolhusen
 
 Wolhusen
+Werthenstein 11
 
-Werthenstein 6b
 g.
 
 Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
+
 –
 
 Schüpfheim
@@ -517,10 +519,10 @@ werden.
 2
 
 V. Vergütungen der Gemeinden
-
 § 13
 Als Entschädigung gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei haben die Gemeinden dem
 Kanton jährlich einen Betrag von Fr. 8.35 je Einwohnerin und Einwohner zu vergüten; massgebend ist die
+
 Einwohnerzahl am Ende des Vorjahres.
 
 VI. Gewerbsmässige Gefahrenabwehr
@@ -541,10 +543,10 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 
-Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998 7 ,
+Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998 12 ,
 
 b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei
-vom 16. Dezember 2003 8 .
+vom 16. Dezember 2003 13 .
 § 16
 
 Inkrafttreten
@@ -556,3 +558,98 @@ Luzern, 6. April 2004
 Im Namen des Regierungsrates
 Der Schultheiss: Kurt Meyer
 Der Staatsschreiber: Viktor Baumeler
+
+* G 2004 293
+1 SRL Nr. 350
+2 SRL Nr. 51
+3 SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der
+Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+5 SR 120
+6 SRL Nr. 40
+7 Eingefügt durch Änderung vom 16. Januar 2007, in Kraft seit dem 1. Januar 2007 (G 2007 1).
+8 SRL Nr. 73a
+9 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der
+Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+10 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+11 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+12 G 1998 244 (SRL Nr. 351)
+13 G 2003 410 (SRL Nr. 352)
+
+Tabelle der Änderungen der Verordnung zum Gesetz über die Kantonspolizei vom 6. April 2004 (G
+2004 293)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+1.
+
+Verordnung über 11. 6. 04
+—
+die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen,
+Änderung
+Änderung
+24. 8. 04
+—
+Änderung
+21. 12. 04
+—
+Änderung
+13. 12. 05
+—
+Änderung
+12. 12. 06
+—
+Änderung
+16. 1. 07
+K 2007 112
+
+2.
+3.
+4.
+5.
+6.
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+1
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+G 2004 331
+
+§§ 2, 8
+
+geändert
+
+G 2004 376
+G 2004 641
+G 2005 501
+G 2006 404
+G 2007 1
+
+§9
+§9
+§9
+§9
+§2
+
+geändert
+geändert
+geändert
+geändert
+geändert
