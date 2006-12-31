@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.1"
 title: "Zivilstandsverordnung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/80076/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/80080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16174"
 format: "pdf"
 ---
@@ -53,15 +53,16 @@ Aufsichtsbehörde
 Art. 4.
 1 Das Amt für Bürgerrecht und Zivilstand ist Aufsichtsbehörde.
 Aufsichtsrechtliche Aktenprüfung
-Art. 5.
+Art. 5.9
 1 Das Zivilstandsamt unterbreitet der kantonalen Aufsichtsbehörde die Akten
-zur Prüfung, wenn bei der Beurkundung des Personenstandes oder in einem
-Eheschliessungsverfahren ein Bezug zum Ausland besteht9.
-2
-Die kantonale Aufsichtsbehörde kann:
+zur Prüfung, wenn bei der Beurkundung des Personenstandes, in einem
+Eheschliessungsverfahren oder in einem Verfahren zur Eintragung einer
+Partnerschaft ein Bezug zum Ausland besteht10.
+2 Die kantonale Aufsichtsbehörde kann:
 a) Ausnahmen von der Aktenprüfungspflicht festlegen;
 b) zusätzlich Akten der Prüfungspflicht unterstellen.
-3 Sie kann einzelne Zivilstandsbeamtinnen oder Zivilstandsbeamte von der
+3
+Sie kann einzelne Zivilstandsbeamtinnen oder Zivilstandsbeamte von der
 Aktenvorlegungspflicht befreien, wenn sie über die erforderliche
 Sachkenntnis verfügen.
 Mitwirkungspflichten
@@ -69,53 +70,53 @@ Art. 6.
 1 Das für die Beurkundung eines Zivilstandsereignisses zuständige
 Zivilstandsamt kann die politische Gemeinde des Wohnsitzes der vom
 Zivilstandsereignis betroffenen Personen zur Feststellung der notwendigen
+
 Personendaten beiziehen.
 
 Kosten
 Art. 7.
-1 Das Amt für Bürgerrecht und Zivilstand stellt die jährlichen Betriebskosten
+1
+Das Amt für Bürgerrecht und Zivilstand stellt die jährlichen Betriebskosten
 für die zentrale Datenbank Infostar der politischen Gemeinde des Standortes
 des Zivilstandskreises im Verhältnis der Einwohnerzahl des jeweiligen
-Zivilstandskreises in Rechnung10.
+Zivilstandskreises in Rechnung11.
 
 II. Zuständigkeit
 Tod einer bekannten Person
 Art. 8.
-1
-Die politische Gemeinde ohne eigenes Zivilstandsamt bezeichnet eine
+1 Die politische Gemeinde ohne eigenes Zivilstandsamt bezeichnet eine
 Dienststelle für die Entgegennahme der Meldung des Todes von Personen, die
-in der Gemeinde Wohnsitz hatten11.
-2
-Die Dienststelle leitet die Meldung des Todes dem zuständigen
+in der Gemeinde Wohnsitz hatten12.
+2 Die Dienststelle leitet die Meldung des Todes dem zuständigen
 Zivilstandsamt weiter.
 Tod einer unbekannten Person
 Art. 9.
-1 Die Staatsanwaltschaft meldet dem Zivilstandsamt den Tod einer
+1
+Die Staatsanwaltschaft meldet dem Zivilstandsamt den Tod einer
 unbekannten Person.
 2 Sie leitet die Unterlagen der kantonalen Aufsichtsbehörde weiter, wenn die
 Personendaten später festgestellt werden.
 Findelkind
 Art. 10.
-1
-Die politische Gemeinde bezeichnet eine Dienststelle für die
-Entgegennahme der Meldung über das Auffinden eines Findelkindes12.
+1 Die politische Gemeinde bezeichnet eine Dienststelle für die
+Entgegennahme der Meldung über das Auffinden eines Findelkindes13.
 2
 Die Dienststelle veranlasst umgehend die polizeilichen Ermittlungen und
 orientiert das zuständige Zivilstandsamt.
 Veröffentlichung
-Art. 11.
-1 Die politische Gemeinde kann Geburten, Todesfälle und Trauungen amtlich
-bekannt machen13.
+Art. 11.14
+1 Die politische Gemeinde kann Geburten, Todesfälle, Trauungen und
+Eintragungen von Partnerschaften15 amtlich bekannt machen.
 2
 Den Verzicht auf die amtliche Bekanntmachung können verlangen:
 a) bei Geburten ein Elternteil;
 b) bei Todesfällen nächste Angehörige;
-c) bei Trauungen die Braut oder der Bräutigam.
+c) bei Trauungen die Braut oder der Bräutigam;
+d) bei Eintragungen von Partnerschaften die Partnerin oder der Partner 16.
 Mitteilung von Gerichtsurteilen, Verwaltungsverfügungen und
 Einbürgerungen
 Art. 12.
-1
-Das Gericht oder die Verwaltungsbehörde meldet 14:
+1 Das Gericht oder die Verwaltungsbehörde meldet 17:
 a) im Kanton erlassene Gerichtsurteile, die eine Änderung des
 Personenstandes zur Folge haben, dem zuständigen Zivilstandsamt am
 Amtssitz des erstinstanzlichen Gerichtes;
@@ -128,7 +129,7 @@ Beurkundung von Gerichtsurteilen, Verwaltungsverfügungen und
 Einbürgerungen
 Art. 13.
 1
-Das zuständige Zivilstandsamt beurkundet15:
+Das zuständige Zivilstandsamt beurkundet18:
 a) die Änderung des Personenstandes aufgrund eines st.gallischen
 Gerichtsurteils am Amtssitz des erstinstanzlichen Gerichtes;
 b) Namensänderungen, Adoptionen, Entmündigungen und ihre Aufhebung
@@ -138,13 +139,14 @@ d) Entlassungen aus dem Bürgerrecht und Verlust des Bürgerrechts am
 bisherigen Heimatort.
 Beschwerdeverfahren
 Art. 14.
-1 Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten
+1
+Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten
+
 kann innert vierzehn Tagen beim Amt für Bürgerrecht und Zivilstand
-schriftlich und begründet Beschwerde16 geführt werden.
+schriftlich und begründet Beschwerde19 geführt werden.
 2
 Im Übrigen werden die Vorschriften des Gesetzes über die
-
-Verwaltungsrechtspflege vom 16. Mai 196517 über den Rekurs sachgemäss
+Verwaltungsrechtspflege vom 16. Mai 196520 über den Rekurs sachgemäss
 angewendet.
 
 III. Schlussbestimmungen
@@ -152,24 +154,18 @@ III. Schlussbestimmungen
 a) VV zum G über die Niederlassung der Schweizer
 Art. 15.
 Die Vollzugsverordnung zum Gesetz über die Niederlassung der Schweizer
-vom 10. Juni 198118 wird wie folgt geändert:
-Heimatschein
+vom 10. Juni 198121 wird wie folgt geändert:
 
-Art. 4.19
-1 Das Einwohneramt sorgt bei Änderung im Personenstand für
-die Ausstellung eines neuen Heimatscheins.
-2
-Es vernichtet den ungültig gewordenen Heimatschein.
 Art. 5 bis 7 werden aufgehoben.
 b) VV zum G über die Friedhöfe und die Bestattungen
 Art. 16.
 Die Vollzugsverordnung zum Gesetz über die Friedhöfe und die Bestattungen
-vom 3. Januar 196720 wird wie folgt geändert:
+vom 3. Januar 196722 wird wie folgt geändert:
 
 Art. 6 wird aufgehoben.
 Todesbescheinigung
 
-Art. 9.21
+Art. 9.23
 1
 Hat der Arzt den Tod einwandfrei festgestellt, so erstellt er
 unter Verwendung eines vom Gesundheitsdepartement
@@ -181,12 +177,12 @@ macht er eine entsprechende Eintragung in die
 Todesbescheinigung.
 Bestattung
 
-Art. 14.22
+Art. 14.24
 1 Bestattung und Ausstellung eines Leichenpasses dürfen erst
 erfolgen, wenn der Tod oder der Leichenfund beim zuständigen
 Zivilstandsamt angezeigt wurde. Die von der politischen
 Gemeinde bezeichnete Dienststelle entscheidet über Ausnahmen
-und informiert umgehend das Zivilstandsamt23.
+und informiert umgehend das Zivilstandsamt25.
 2
 Soll der Leichnam eingeäschert werden, darf die Kremation
 erst erfolgen, wenn die gesetzlichen Voraussetzungen erfüllt
@@ -198,27 +194,26 @@ Leichnam zur Bestattung freigibt.
 c) Gebührentarif für die Kantons- und Gemeindeverwaltung
 Art. 17.
 Der Gebührentarif für die Kantons- und Gemeindeverwaltung vom 2. Mai
-200024 wird wie folgt geändert:
+200026 wird wie folgt geändert:
 
 Titel vor Nr. 55.01 und Nr. 55.01 werden aufgehoben.
 Aufhebung bisherigen Rechts
 Art. 18.
-1 Die Verordnung über das Zivilstandswesen vom 19. April 1988 25 wird
+1
+Die Verordnung über das Zivilstandswesen vom 19. April 1988 27 wird
 aufgehoben.
 Vollzugsbeginn
 Art. 19.
-1
-Dieser Erlass wird nach der Genehmigung durch den Bund ab 1. Juli 2005
+1 Dieser Erlass wird nach der Genehmigung durch den Bund ab 1. Juli 2005
 angewendet.
-Der Präsident der Regierung:
-
 Der Präsident der Regierung:
 Willi Haag
 Der Staatssekretär:
+
 lic. iur. Martin Gehrer
 
 1 Im Amtsblatt veröffentlicht am 27. Juni 2005, ABl 2005, 1294; in Vollzug
-ab 1. Juli 2005.
+ab 1. Juli 2005. Geändert durch Nachtrag vom 21. November 2006, nGS 4228.
 2 SR 210.
 3 SR 211.112.2.
 4 sGS 911.1.
@@ -230,30 +225,33 @@ ab 1. Juli 2005.
 vom 28. April 2004, SR 211.112.2.
 8 Art. 2 Abs. 2 Bst. b und Art. 42 Abs. 1 Bst. b der eidg
 Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-9 Art. 16 Abs. 6 der eidg Zivilstandsverordnung vom 28. April 2004, SR
+9 Fassung gemäss Nachtrag.
+10 Art. 16 Abs. 6 der eidg Zivilstandsverordnung vom 28. April 2004, SR
 211.112.2.
-10 Art. 45a Abs. 1 und 2 des Schweizerischen Zivilgesetzbuches vom
+11 Art. 45a Abs. 1 und 2 des Schweizerischen Zivilgesetzbuches vom
 10. Dezember 1907 (SR 210), Art. 77 Abs. 1 der eidg Zivilstandsverordnung
 vom 28. April 2004, SR 211.112.2.
-11 Art. 35 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR
+12 Art. 35 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR
 211.112.2.
-12 Art. 38 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR
+13 Art. 38 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR
 211.112.2.
-13 Art. 57 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR
+14 Fassung gemäss Nachtrag.
+15 Art. 57 Abs. 1 der eidg. Zivilstandsverordnung vom 28. April 2004, SR
 211.112.2.
-14 Art. 43 Abs. 3 der eidg Zivilstandsverordnung vom 28. April 2004, SR
+16 Art. 57 Abs. 2 Bst. d der eidg. Zivilstandsverordnung vom 28. April
+2004, SR 211.112.2.
+17 Art. 43 Abs. 3 der eidg Zivilstandsverordnung vom 28. April 2004, SR
 211.112.2.
-15 Art. 22 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR
+18 Art. 22 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR
 211.112.2.
-16 Art. 90 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR
+19 Art. 90 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR
 211.112.2.
-17 sGS 951.1.
-18 sGS 453.11.
-19 Geändert durch ZStV.
-20 sGS 458.11.
-21 Geändert durch ZStV.
-22 Geändert durch ZStV.
-23 Art. 36 der eidg Zivilstandsverordnung vom 28. April 2004, SR
+20 sGS 951.1.
+21 sGS 453.11.
+22 sGS 458.11.
+23 Geändert durch ZStV.
+24 Geändert durch ZStV.
+25 Art. 36 der eidg Zivilstandsverordnung vom 28. April 2004, SR
 211.112.2.
-24 sGS 821.5.
-25 nGS 34-120 (sGS 912.1).
+26 sGS 821.5.
+27 nGS 34-120 (sGS 912.1).
