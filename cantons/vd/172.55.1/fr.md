@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2006-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a55df701-54f6-4561-8b8b-a96dbb879835/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4dc9077a-0254-4ae6-af74-a6c97d680cdc/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -64,8 +64,9 @@ arrête
 |  |  | b) | mise à jour d'un plan d'intervention | Fr. 500.- |  | à | Fr. 2000.- |  |
 |  |  | c) | décision de mise hors service d'un dispositif d'alarmes | Fr. 300.- |  | à | Fr. 500.- |  |
 | 14e. | Emolument pour décision administrative formelle de facturation de fausse alarme, tapage nocturne, violence conjugale ou domestique, troubles à l'ordre public etc. en vertu du règlement du 23 mars 1995 fixant les frais dus pour certaines interventions de la police cantonale <sup>[^3]</sup> |  |  | Fr. 150.- |  | à | Fr. 300.- |  |
-| 14f. | Rapports techniques de l'identité judiciaire |  |  | Fr. 75.- |  | à | Fr. 2'000.- |  |
-| 14g. | Cahiers photographiques de l'identité judiciaire |  |  | Fr. 45.- |  | à | Fr. 2'000.- |  |
+| 14f. | Rapports techniques de l'identité judiciaire |  |  | Fr. 75.- |  | à | Fr. 2000.- |  |
+| 14g. | Cahiers photographiques de l'identité judiciaire |  |  | Fr. 45.- |  | à | Fr. 2000.- |  |
+| 14h. | Emolument pour l'établissement d'une autorisation de manifestation (selon l'importance) |  |  | Fr. 40.- |  | à | Fr. 2000.- |  |
 | 15. | Frais d'intervention en cas d'accident |  |  | Fr. 100.- |  | à | Fr. 250.- |  |
 | 16. | Contrôle des installations de chauffage |  |  |  |  |  |  |  |
 |  | 1. | Installations à mazout extra léger et à combustibles gazeux |  |  |  |  |  |  |
