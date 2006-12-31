@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/181057/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/181059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -962,6 +962,13 @@ Wil
 
 8
 
+Pflegewohnung Bergholzstrasse
+16a12
+
+Wil
+
+15
+
 Alters-Pflegeheim Rosengarten
 
 Rossrüti
@@ -1008,10 +1015,12 @@ alle
 Pflegestufen
 alle
 Pflegestufen
+alle
+Pflegestufen
 
 1 Im Amtsblatt veröffentlicht am 29. August 2005, ABl 2005, 1695; in
 Vollzug ab 1. September 2005. Geändert durch Nachtrag vom 3. Oktober
-2006, nGS 42-15.
+2006, nGS 42-15; II. Nachtrag vom 19. Dezember 2006, nGS 42-49.
 2 SR 832.10.
 3 sGS 331.11.
 4 nGS 33-26 (sGS 381.181).
@@ -1024,3 +1033,4 @@ Vollzug ab 1. September 2005. Geändert durch Nachtrag vom 3. Oktober
 11 Die in Anhang 4 des Vertrages zwischen dem Verband St.Gallischer
 Betagten- und Pflegeheime VBP und santésuisse St.Gallen-Thurgau-Glarus
 festgelegten Zulassungsbedingungen für Institutionen sind einzuhalten.
+12 Eingefügt durch II. Nachtrag.
