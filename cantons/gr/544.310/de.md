@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.310"
 title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/44741/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8314"
 format: "pdf"
 ---
@@ -105,8 +105,8 @@ Gesetzes erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen ei
 2 Wer für sich oder eine andere Person eine Ergänzungsleistung beansprucht, eine solche bezieht oder zur Einreichung
 
 eines Gesuches befugt ist, hat der Ausgleichskasse alle Auskünfte wahrheitsgetreu zu erteilen und die Unterlagen zur
-Verfügung zu stellen, die zur Prüfung der massgebenden Verhältnisse notwendig sind, sowie über eingetretene
-Änderungen der persönlichen und wirtschaftlichen Verhältnisse Meldung zu erstatten.
+Verfügung zu stellen, die zur Prüfung der massgebenden Verhältnisse notwendig sind, sowie über
+eingetretene Änderungen der persönlichen und wirtschaftlichen Verhältnisse Meldung zu erstatten.
 
 3 Die mit dem Vollzug des Gesetzes betrauten Organe haben Dritten gegenüber Verschwiegenheit zu wahren.
 
@@ -120,16 +120,12 @@ Rechtspflege
 
 erheben. Das gleiche Recht steht den Blutsverwandten in auf- und absteigender Linie und den Geschwistern des
 Anspruchsberechtigten zu.
-2 Das Verfahren vor Verwaltungsgericht richtet sich nach den Bestimmungen des Bundesgesetzes über die Alters- und
+2 … 12
+3 … 13
 
-Hinterlassenenversicherung 12 und nach der Verordnung der Regierung über das Verfahren in
-Sozialversicherungsstreitsachen. 13
-3 Die Entscheide des Verwaltungsgerichtes können an das Eidgenössische Versicherungsgericht weitergezogen werden.
-
-Es gelten hiefür die Bestimmungen des Bundesgesetzes. 14
 Art.
 
-7a 15
+7a 14
 
 Art.
 
@@ -138,8 +134,8 @@ Art.
 Inkrafttreten
 
 Diese Vollziehungsverordnung tritt nach der Genehmigung durch die zuständige Bundesbehörde rückwirkend am 1.
-Januar 1971 in Kraft. 16 Gleichzeitig wird die Vollziehungsverordnung vom 3. Dezember 1965 17 revidiert am 25.
-November 1968 18 , aufgehoben.
+Januar 1971 in Kraft. 15 Gleichzeitig wird die Vollziehungsverordnung vom 3. Dezember 1965 16 revidiert am 25.
+November 1968 17 , aufgehoben.
 Endnoten
 1
 
@@ -188,28 +184,26 @@ SR 281.1
 
 12
 
-SR 831.10
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5019; am 1. Januar 2007 in Kraft getreten.
 
 13
 
-Nunmehr GrV über das Verfahren in Sozialversicherungsstreitsachen, BR 542.300
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5019; am 1. Januar 2007 in Kraft getreten.
 
 14
 
-SR 831.30
+Aufhebung gemäss GRB vom 24. November 1998, siehe FN zu Art. 1
 
 15
 
-Aufhebung gemäss GRB vom 24. November 1998, siehe FN zu Art. 1
+Vom Eidgenössischen Departement des Innern genehmigt am 31. März 1971
 
 16
 
-Vom Eidgenössischen Departement des Innern genehmigt am 31. März 1971
-
-17
-
 AGS 1966, 149 und 1967, 363 (Art. 7)
 
-18
+17
 
 AGS 1969, 85 (Art. 1, 2 und 3)

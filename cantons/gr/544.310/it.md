@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.310"
 title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen"
 lang: "it"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/44741/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44743/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8314"
 format: "pdf"
 ---
@@ -114,18 +114,13 @@ Contenzioso
 
 amministrativo. Lo stesso diritto hanno i parenti consanguinei in linea ascendente e discendente e i fratelli e le sorelle di
 chi pretende una prestazione.
-2 Per la procedura dinanzi al Tribunale amministrativo fanno stato le disposizioni della legge federale su l'assicurazione
+2 ... 11
+3 ... 12
 
-per la vecchiaia e per i superstiti 11 e l'ordinanza governativa sulla procedura del contenzioso delle assicurazioni
-sociali. 12
-3 Le decisioni del Tribunale amministrativo possono esser impugnate presso il Tribunale federale delle assicurazioni.
-
-Valgono al riguardo le disposizioni della legge federale. 13
 Art.
 
-7a
+7a 13
 
-... 14
 Art.
 
 8
@@ -133,8 +128,8 @@ Art.
 Entrata in vigore
 
 La presente ordinanza d'esecuzione entra in vigore con effetto retroattivo il 1o gennaio 1971, una volta approvata dalla
-competente autorità federale. 15 È abrogata contemporaneamente l'ordinanza d'esecuzione del 3 dicembre 1965 16 ,
-riveduta il 25 novembre 1968. 17
+competente autorità federale. 14 È abrogata contemporaneamente l'ordinanza d'esecuzione del 3 dicembre 1965 15 ,
+riveduta il 25 novembre 1968. 16
 Note finali
 1
 
@@ -181,28 +176,26 @@ RS 831.10
 
 11
 
-RS 831.10
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5019; entrata in vigore il 1° gen. 2007
 
 12
 
-Ora CSC 542.300
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5019; entrata in vigore il 1° gen. 2007
 
 13
 
-RS 831.30
+Abrogazione giusta DGC del 24 nov. 1998
 
 14
 
-Abrogazione giusta DGC del 24 nov. 1998
+Approvata dal Dipartimento dell'interno il 31 mar. 1971
 
 15
 
-Approvata dal Dipartimento dell'interno il 31 mar. 1971
-
-16
-
 RC 1966, 149, e RC 1967, 363 (art. 7)
 
-17
+16
 
 RC 1969, 85 (art. 1, 2 e 3)
