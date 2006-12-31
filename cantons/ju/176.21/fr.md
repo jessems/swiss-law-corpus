@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/46950/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -55,50 +55,12 @@ Art. 3
 La Chancellerie d'Etat perçoit pour les décisions du
 Gouvernement les émoluments suivants :
 
-1.
-2.
+Fr.
+1.37)
+2.37)
 3.
 
-Emancipation
-Emancipation à fin de mariage
 Autorisation de changement de nom
-
-100.60.100.-
-
-à
-à
-à
-
-Fr.
-300.200.2 000.-
-
-1
-
-176.21
-Fr.
-4.
-5.
-6.
-
-7.
-
-Naturalisation
-4.1. 26)
-4.2. 26)
-Autorisation de contracter mariage
-pour un étranger
-Décisions en matière d’adoption
-(une remise partielle ou totale peut-être
-octroyée, sur requête, en cas d’adoption
-ayant un caractère d’aide humanitaire)
-Décisions en procédure disciplinaire
-
-100.60.-
-
-à
-à
-
-200.1 400.-
 
 100.-
 
@@ -106,10 +68,36 @@ Décisions en procédure disciplinaire
 
 2 000.-
 
+1
+
+176.21
+Fr.
+4.
+5.37)
+6.
+
+Naturalisation
+26)
+4.1.
+26)
+4.2.
+Décisions en matière d’adoption
+(une remise partielle ou totale peut-être
+octroyée, sur requête, en cas d’adoption
+ayant un caractère d’aide humanitaire)
+
+60.-
+
+à
+
+1 400.-
+
+7.37)
 2
 
 La quotité du montant perçu par la Chancellerie d'Etat est fixée par le
 Gouvernement.
+
 Chancellerie
 d’Etat
 
@@ -122,6 +110,7 @@ Art. 4 1 La Chancellerie d'Etat perçoit les émoluments suivants :
 5.
 
 6.
+
 7.
 8.
 9.
@@ -166,7 +155,11 @@ Fr.
 
 60.- à
 
-200.30.40.50.60.70.20.25.30.35.40.10.40.8.-
+200.-
+
+30.40.50.60.70.20.25.30.35.40.-
+
+10.40.8.-
 
 10.- à
 
@@ -186,15 +179,17 @@ heures d’ouverture de guichet
 
 Sont en outre facturés au redevable les frais de port, les
 communications téléphoniques et les autres débours éventuels.
-CHAPITRE III : Département de la Justice et de l'Intérieur
 
+CHAPITRE III : Département de la Justice et de l'Intérieur
 SECTION 1 : Division de la justice
 Service juridique
 
 Art. 5 Le Service juridique perçoit les émoluments suivants :
 1.
 2.
+
 3.
+
 4.
 
 Service de
@@ -250,7 +245,9 @@ requérir une autorisation
 20.- à
 
 Fr.
-1 000.50.-
+1 000.-
+
+50.-
 
 20.- à
 
@@ -371,6 +368,7 @@ de plus de 1 million de francs
 5.
 
 6.
+
 7.
 8.
 
@@ -405,9 +403,13 @@ Légalisations et attestations
 
 500.-
 
-50.- à 1 000.20.10.100.400.- à 1 000.200.- à 1 000.-
+50.- à 1 000.-
 
-60.- à 1 500.40.- à
+20.10.100.400.- à 1 000.200.- à 1 000.-
+
+60.- à 1 500.-
+
+40.- à
 
 200.-
 
@@ -428,86 +430,29 @@ Art. 7 La Section de l'état civil et des habitants perçoit les émoluments
 suivants :
 Fr.
 1.
-2.
-3.
-4.
-5.
-6.
 
-7.
-8.
-9.
+Traitement d'une requête en
+changement de nom
 
-Traitement d'une requête en changement de
-nom
-Traitement d'une requête en émancipation en
-vue de mariage
-Examen du dossier de mariage (autorisation de
-publication), lorsque seule la fiancée est
-étrangère
-Dispense pour la fiancée de nationalité
-étrangère de produire un certificat de capacité
-matrimoniale
-Dispense de produire des pièces trop difficile
-ou impossible à obtenir en vue de la publication
-du mariage
-Autorisation de consulter les registres de l'état
-civil :
-6.1. pour un an
-6.2. prolongation par an
-Constat du droit de cité
-26)
+2. à 7.37)
+8.26)
+9.37)
+10.26)
+11. à 13.37)
+14.
 
-135.-
-
-70.- à
-
-135.-
-
-70.- à
-
-135.-
-
-70.- à
-
-135.-
-
-15.- à
-
-135.-
-
-70.- à
-
-35.15.135.-
-
-27)
-
-Traitement d'une requête en naturalisation
-facilitée, en réintégration de la nationalité ou en
-libération du droit de cité communal et cantonal
-
-10. 26)
-11. Attestation en affaires d'état civil ou de droit de
-cité
-12. Délivrance sur demande de pièces officielles
-d'état civil à des particuliers
-13. Demande de légalisation à un notaire
-14. Délivrance d'adresse (naissances, décès,
-publications de mariage, mariages) à des
-journaux ou à des entreprises privées, par
-catégorie et par an
 Section des
 peines
 
 70.- à
 
-200.10.- à
+135.-
 
-30.-
-
-15.- à
-
-70.30.-
+Délivrance d'adresse (naissances,
+décès, publications de mariage,
+mariages) à des journaux ou à des
+entreprises privées, par catégorie et
+par an
 
 400.-
 
@@ -520,10 +465,6 @@ privée
 
 400.-
 
-5
-
-176.21
-
 SECTION 2 : Division de l'intérieur
 Service des
 communes
@@ -533,18 +474,38 @@ Fr.
 1.
 
 2.
-3.
 
 Revision de comptes communaux opérée sur
 demande des autorités communales :
 1.1. normalement
-190.- à
 1.2. exceptionnellement, dans les cas
 exigeant un travail particulièrement long
-max.
 Collaboration aux opérations de remise de
 charges
+
+190.- à
+
+3 800.-
+
+max.
+
+7 500.-
+
 100.- à
+
+400.-
+
+5
+
+176.21
+
+3.
+
+4.
+
+5.
+
+Fr.
 Apurement des comptes des communes
 bourgeoises et des communes mixtes (fortune
 à destination bourgeoise), lorsque la fortune
@@ -552,71 +513,74 @@ nette est :
 5 000 francs
 à
 10 000 francs
-de
-10 000 francs
+15.de
+10
+000
+francs
 à
-20 000 francs
-de
+20
+000
+francs
+25.de
 20 000 francs
 à
 30 000 francs
-de
+40.de
 30 000 francs
 à
 50 000 francs
-de
-50
-000
-francs
+55.de
+50 000 francs
 à
-100
-000 francs
-de
+100 000 francs
+85.de
 100 000 francs
 à
 200 000 francs
-de
-200
+140.de
+200 000 francs
+à
+300 000 francs
+190.de
+300 000 francs
+à
+400 000 francs
+245.de
+400
 000
 francs
 à
-300 000 francs
-de
-300 000 francs
-à
-400 000 francs
-de
-400 000 francs
-à
-500 000 francs
-de
+500
+000
+francs
+280.de
 500 000 francs
 à
 600 000 francs
-de
-600 000 francs
+340.de
+600
+000
+francs
 à
-700 000 francs
-de
+700
+000
+francs
+355.de
 700 000 francs
 à
 800 000 francs
-de
+450.de
 800 000 francs
 à
 900 000 francs
-de
-900
-000
-francs
+505.de
+900 000 francs
 à
-1
-000
-000 francs
-de
+1 000 000 francs
+750.de
 3.1. par tranche supplémentaire
 de 1 000 000 de francs, en plus
-mais au maximum 1 100 francs, toute
+150.mais au maximum 1 100 francs, toute
 fraction de plus de 500 000 francs étant
 comptée pour 1 million
 3.2. le même émolument est perçu pour
@@ -629,34 +593,21 @@ compris les fonds spéciaux (réserve de
 la caisse forestière et autres), le fonds
 de l'aide sociale n'étant pas toutefois
 soumis à l'émolument
-
-3 800.7 500.400.-
-
-15.25.40.55.85.140.190.245.280.340.355.450.505.750.-
-
-150.-
-
-6
-
-176.21
-Fr.
-4.
-
-5.
-
-Santé publique
-
 Approbation (décision, modification, retrait) de
 règlements de construction, de viabilité, des
 digues, des contributions des propriétaires
 fonciers
-cas spéciaux :
-Approbation des crédits de constructions et des
+95.- à 1 900.cas spéciaux :
+2 600.Approbation des crédits de constructions et des
 emprunts
-
-95.- à 1 900.2 600.50.- à
-
+50.- à
 100.-
+
+6
+
+176.21
+
+Santé publique
 
 Art. 10 En matière de santé publique, il est perçu les émoluments
 suivants :
@@ -664,6 +615,7 @@ Fr.
 1.
 
 2.
+
 3.
 
 4.
@@ -703,9 +655,13 @@ Stupéfiants :
 5.1. autorisation de fabriquer et de
 commercialiser des stupéfiants
 
-400.400.400.300.60.400.300.300.200.200.300.400.100.-
+400.400.400.300.60.400.300.300.200.200.300.400.-
 
-50.400.300.300.200.800.-
+100.-
+
+50.400.300.300.200.-
+
+800.-
 
 7
 
@@ -810,6 +766,7 @@ Fr.
 9.
 
 10.
+
 11.
 
 12.
@@ -1017,7 +974,9 @@ charrette à bras
 
 20.-
 
-25.25.15.-
+25.25.-
+
+15.-
 
 40.-
 
@@ -1057,10 +1016,10 @@ adultes
 d’origine
 24.8.
 inscription de jeunes auxiliaires de
-seize à vingt ans dans le livret du
 40 % de
-titulaire de la patente d'origine (n'est
+seize à vingt ans dans le livret du
 l'émolument
+titulaire de la patente d'origine (n'est
 ordinaire
 pas compris le prix du livret d'origine)
 24.9.
@@ -1217,7 +1176,9 @@ prolongation des heures de jeu
 
 265.-
 
-600.- à 20 000.70.- à
+600.- à 20 000.-
+
+70.- à
 
 340.-
 
@@ -1433,6 +1394,7 @@ Art. 13 Le Service de l’économie rurale perçoit les émoluments
 suivants :
 1.
 2.
+
 3.
 
 Approbation de fermages et décisions
@@ -1496,6 +1458,7 @@ suivants :
 200.-
 
 frais effectifs
+
 40.- à
 
 1 400.-
@@ -1553,7 +1516,9 @@ délivrance annuelle
 
 10.- à
 
-100.200.50.-
+100.-
+
+200.50.-
 
 16
 
@@ -1721,8 +1686,6 @@ l'engraissement du gros bétail, du
 menu bétail et de la volaille, halles de
 ponte
 
-50.105.200.480.-
-
 à
 à
 à
@@ -1748,6 +1711,8 @@ ponte
 
 1 320.-
 
+50.105.200.480.-
+
 18
 
 176.21
@@ -1759,6 +1724,7 @@ Fr.
 2.
 
 3.
+
 4.
 
 5.
@@ -1803,8 +1769,8 @@ contenance :
 140.- à
 - de 101 à 250 m3
 280.- à
-700.- à
 - de 251 à 1000 m3
+700.- à
 2.2.
 grands entrepôts d'un volume total
 supérieur à 1 000 m3
@@ -1836,7 +1802,9 @@ Travaux exécutés à l'extérieur, par heure
 
 70.200.280.700.1 400.8 000.-
 
-270.100.5.-
+270.100.-
+
+5.-
 
 1 350.300.50.30.-
 
@@ -1864,22 +1832,22 @@ hydrocarbures :
 où les véhicules doivent
 participer à une intervention)
 9.1.2. tarif horaire :
-− camions équipés en matériel
+camions équipés en matériel
 pour lutter contre les dégâts
 dus aux hydrocarbures, sans
 chauffeur
-− remorques munies du même
+remorques munies du même
 genre d'équipement
-− citernes à aspiration et
+citernes à aspiration et
 citernes à pression
-− véhicules pour le contrôle des
+véhicules pour le contrôle des
 citernes
 (lorsque les circonstances le
 justifient, ces taux peuvent
 être remplacés par un
 montant forfaitaire)
 9.1.3. indemnité kilométrique :
-− indemnité supplémentaire par
+indemnité supplémentaire par
 kilomètre pour les véhicules à
 moteur
 9.2 prix de l'heure d'intervention (sans
@@ -1960,6 +1928,7 @@ conduite existante ou en voie
 d'exécution
 
 3.40.25.Prix coûtant
+
 40.-
 
 200.- à
@@ -2039,6 +2008,7 @@ Art. 17 Le Service des forêts perçoit les émoluments suivants :
 3.
 4.
 5.
+
 6.
 7.
 
@@ -2144,9 +2114,11 @@ présent décret
 
 100.- à
 
-2 000.100.20.25.10.120.60.250.500.100.30.-
+2 000.-
 
-50.- à
+100.20.25.10.120.60.-
+
+250.500.100.30.50.- à
 
 500.-
 
@@ -2240,8 +2212,9 @@ installation fixe, par année
 
 400.- à
 
-2 000.400.25 %
+2 000.-
 
+400.25 %
 100.- à
 
 200.-
@@ -2287,6 +2260,7 @@ Art. 21 Le Service de l'enseignement perçoit les émoluments suivants :
 5.
 6.
 7.
+
 8.
 
 Certificats d'aptitude pédagogique, y compris
@@ -2407,6 +2381,7 @@ Attestations et communications
 Art. 24 La Recette et Administration de district perçoit les émoluments
 suivants :
 1.
+
 2.
 
 3.
@@ -2737,6 +2712,7 @@ Fr.
 
 3.
 4.
+
 5.
 
 6.
@@ -2744,13 +2720,13 @@ Fr.
 Constats établis par l'identité judiciaire et par
 la brigade routière :
 2.1. taxe de base :
-− pour l'emploi de véhicules à moteur
+pour l'emploi de véhicules à moteur
 et d'appareils
-− matériel utilisé :
+matériel utilisé :
 frais effectifs
 2.2. levées stéréophotogrammétriques :
-− première paire de clichés
-− par paire supplémentaire
+première paire de clichés
+par paire supplémentaire
 2.3. plans, selon la taille
 2.4. photographies en noir et blanc :
 - prises à la lumière du jour (13/18)
@@ -2808,12 +2784,16 @@ d'effraction :
 
 20.- à
 
-200.10.10.500.300.-
+200.10.-
+
+10.-
+
+500.300.-
 
 30
 
 176.21
-
+Fr.
 intervention pour fausse alarme dès la 3e
 en une année civile
 Intervention provoquée par une fausse alerte
@@ -2844,12 +2824,8 @@ pompe hydraulique et autre matériel
 16.4. rémunération du personnel engagé,
 par homme et par heure
 16.5. matériel détérioré, selon coût effectif.
-
-Fr.
-
--
-
 11.
+
 12.
 
 13.
@@ -2861,10 +2837,16 @@ Fr.
 Service des
 affaires militaires
 
-150.2.- à
+150.-
+
+2.- à
 10.Frais effectifs
 
-1.20.100.100.2.40.-
+1.20.-
+
+100.-
+
+100.2.40.-
 
 Art. 26 Le Service des affaires militaires perçoit les émoluments
 suivants :
@@ -2921,15 +2903,23 @@ Délivrance d'une plaque collective pour
 cyclomoteurs
 
 1.3.
+
 1.4.
 
 1.5.
+
 1.6.
 1.7.
 
-40.22.20.-
+40.-
 
-13.3.7.70.-
+22.-
+
+20.-
+
+13.-
+
+3.7.70.-
 
 Autres véhicules
 1.9.
@@ -3042,7 +3032,9 @@ Etalonnage du tachymètre, selon
 catégorie, temps consacré et
 appareillage utilisé
 
-40.30.28.49.-
+40.30.-
+
+28.49.-
 
 60.-
 
@@ -3052,7 +3044,9 @@ appareillage utilisé
 
 200.- à
 
-2 000.15.20.30.-
+2 000.-
+
+15.20.30.-
 
 50.- à
 
@@ -3267,21 +3261,6 @@ Dispositions concernant les conducteurs
 
 34)
 
-36)
-
-2.4.
-2.5.36)
-2.6.
-
-2.7
-
-2.8
-
-36)
-
-2.9.
-2.10.
-
 Délivrance ou renouvellement d'un
 permis de conduire international
 Délivrance d'un permis de conduire
@@ -3299,6 +3278,16 @@ etc.
 
 42.-
 
+36)
+
+2.4.
+2.5.36)
+2.6.
+
+2.7
+
+2.8
+
 Délivrance d'un permis de conduire
 civil, avec examen(s) au vu d'un
 permis militaire pour poids lourds,
@@ -3314,7 +3303,16 @@ catégorie(s) supplémentaire(s) sur un
 permis de conduire suisse, au vu
 d'un permis étranger
 
+200.-
+
+150.-
+
 100.-
+
+36)
+
+2.9.
+2.10.
 
 Délivrance ou renouvellement d'une
 autorisation, valable 6 ans au
@@ -3322,10 +3320,6 @@ maximum, de former des élèves
 conducteurs de camions
 
 60.-
-
-200.-
-
-150.-
 
 35
 
@@ -3357,49 +3351,53 @@ permis de conduire :
 Catégorie A
 Catégorie A limitée en puissance 25KW et
 0,16 KW/kg
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégorie ou sous-catégories A1, B,
 B1
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégories A1, B, B1
-− levée de la restriction selon l'article 24,
+levée de la restriction selon l'article 24,
 alinéa 3, OAC30)
 Catégorie A non limitée en puissance
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégorie ou sous-catégories A1, B,
 B1
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégories A1, B, B1
 Sous-catégories A1
 Sous-catégorie A1 dès 16 ans
 Sous-catégorie A1 dès 18 ans
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégorie ou sous-catégorie B, B1
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégorie B, B1
 Catégories B, BE et sous-catégorie B1
 Sous-catégorie B1
-− si le candidat ne possède pas le permis
+si le candidat ne possède pas le permis
 de la catégorie A1
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie A1
-− transport professionnel de personnes
+transport professionnel de personnes
 Catégorie B
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des sous-catégories A1, B1
-− si le candidat possède un permis des
+si le candidat possède un permis des
 sous-catégories A1, B1
-− transport professionnel de personnes
+transport professionnel de personnes
 Catégorie BE
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégories ou sous-catégories A, A1,
 B, B1
 
 295.268.100.-
 
-295.268.295.295.167.-
+295.268.295.-
 
-295.268.279.295.268.279.-
+295.167.-
+
+295.268.279.-
+
+295.268.279.-
 
 463.-
 
@@ -3418,48 +3416,48 @@ Fr.
 
 3.1.5.2.
 
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégories A, A1, B1
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie B
 Catégorie C et sous-catégorie C1
 Catégorie C
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégories ou sous-catégories A, A1,
 B, B1, C1, D, D1
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégories A, A1, B1
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie B
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégories C1, D, D1
-− transport professionnel de personnes
+transport professionnel de personnes
 Sous-catégorie C1
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégories ou sous-catégories A, A1,
 B, B1, D, D1
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégories A, A1, B1
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie B
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégorie D, D1
-− transport professionnel de personnes
+transport professionnel de personnes
 Catégorie CE et sous-catégorie C1E
 Catégorie CE
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégories ou sous-catégories A, A1,
 B, B1, C, C1, D, D1
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégories A, A1, B1
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie B
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégories C1, D, D1
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie C
 Sous-catégorie C1E
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégories ou sous-catégories A, A1,
 B, B1, C1, D, D1
 
@@ -3489,44 +3487,50 @@ Fr.
 3.1.7.
 3.1.7.1.
 
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégories A, A1, B1
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie B
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégorie D, D1
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie C1
 Catégories D, DE et sous-catégories D1,
 D1E
 Catégorie D
 Catégorie DE
-− si le candidat ne possède pas le permis
+si le candidat ne possède pas le permis
 de la catégorie D,
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie D
 Sous-catégorie D1
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégorie ou sous-catégorie C, C1,
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégorie C, C1,
 Sous-catégorie D1E
-− si le candidat ne possède aucun permis
+si le candidat ne possède aucun permis
 des catégorie ou sous-catégories C, C1,
 D1
-− si le candidat possède un permis des
+si le candidat possède un permis des
 catégorie ou sous-catégorie C, C1
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 sous-catégorie D1
 Catégories spéciales F, G, M
 Catégorie spéciale F
-− si le candidat ne possède pas le permis
+si le candidat ne possède pas le permis
 de la catégorie spéciale G
-− si le candidat possède le permis de la
+si le candidat possède le permis de la
 catégorie spéciale G
-− transport professionnel de personnes
+transport professionnel de personnes
 
-631.463.436.268.396.564.268.346.319.-
+631.463.436.268.-
+
+396.-
+
+564.268.-
+
+346.319.-
 
 514.101.268.-
 
@@ -3537,33 +3541,34 @@ catégorie spéciale G
 176.21
 Fr.
 3.1.7.2.
+
 3.1.7.3.
 
 3.2.28)
 
 Catégorie spéciale G
-− 30 km/h
-− annotation du cours G40
+30 km/h
+annotation du cours G40
 Catégorie spéciale M
-− cyclomoteurs selon l'article 18, lettres b et
+cyclomoteurs selon l'article 18, lettres b et
 c, OETV29)
-− dérogation de l'âge minimal selon l'article
+dérogation de l'âge minimal selon l'article
 6, alinéa 4, lettre b, OAC30)
-− cyclomoteurs légers selon les articles 18,
+cyclomoteurs légers selon les articles 18,
 lettre a, OETV29), et 5, alinéa 2, lettre d,
 OAC30)
-− chaise d'invalide à propulsion électrique
+chaise d'invalide à propulsion électrique
 selon l'article 5, alinéa 2, lettre e, OAC30)
 Répétitions d'examens :
 a) théoriques
 b) pratiques, y compris pour la suppression
 d'une restriction
-− catégories spéciales G, M
-− catégories A, B, BE, DE,
+catégories spéciales G, M
+catégories A, B, BE, DE,
 sous-catégories A1, C1, C1E, D1E,
 catégorie spéciale F
-− catégories C, CE et sous-catégorie D1
-− catégorie D
+catégories C, CE et sous-catégorie D1
+catégorie D
 
 3.3.
 
@@ -3584,7 +3589,15 @@ subir l'examen dans le canton du Jura
 s'acquitteront des émoluments selon chiffre
 3.2. lettres a et/ou b.
 
-127.67.127.127.127.127.40.50.101.152.202.-
+127.67.-
+
+127.127.-
+
+127.127.40.-
+
+50.-
+
+101.152.202.-
 
 39
 
@@ -3735,7 +3748,9 @@ a) bateaux à moteur et
 
 15.-
 
-20.60.20.-
+20.-
+
+60.20.-
 
 100.-
 
@@ -3789,7 +3804,9 @@ sera perçu selon les chiffres 3.1. ou
 
 70.- à
 
-300.40.40.30.20.50.-
+300.-
+
+40.40.30.20.50.-
 
 40.- à
 
@@ -3865,8 +3882,12 @@ au 1/200 :
 jusqu'à 1 000 cm2
 au-dessus de 1 000 cm2
 
-5.10.15.0.50
-5.10.10.- à
+5.-
+
+10.15.0.50
+5.-
+
+10.10.- à
 
 50.10.15.-
 
@@ -3885,6 +3906,7 @@ Fr.
 9.14
 
 9.15
+
 9.16
 
 9.17
@@ -3983,7 +4005,9 @@ OCR, par véhicule ou train routier
 
 140.-
 
-120.90.-
+120.-
+
+90.-
 
 120.-
 
@@ -4213,5 +4237,9 @@ Introduit par le ch. l du décret du 16 décembre 2005, en vigueur depuis le 1er
 36)
 Abrogé par le ch. l du décret du 16 décembre 2005, en vigueur depuis le 1er janvier
 2006
+37)
+Abrogé(s) par le ch. lX de l'annexe à la loi du 22 novembre 2006 portant application
+de la loi fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU
+211.2), en vigueur depuis le 1er janvier 2007
 
 49
