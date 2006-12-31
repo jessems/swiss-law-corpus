@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.18"
 title: "Verordnung über die Lohngarantie des Staatspersonals bei Krankheit und Unfall"
 lang: "fr"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/19902/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4594"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ deux ans.
 
 1
 
-Personnel de l'Etat, garantie en cas de maladie et d'accident - O
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
@@ -89,7 +89,7 @@ c) les indemnités forfaitaires mensuelles soumises AVS ;
 
 2
 
-Personnel de l'Etat, garantie en cas de maladie et d'accident - O
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
@@ -136,7 +136,7 @@ b) en cas de récupération de la capacité de gain ;
 
 3
 
-Personnel de l'Etat, garantie en cas de maladie et d'accident - O
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
@@ -182,7 +182,7 @@ courant bancaire et, le cas échéant, des placements sont bonifiés au fonds.
 
 4
 
-Personnel de l'Etat, garantie en cas de maladie et d'accident - O
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
@@ -225,7 +225,7 @@ de douze mois dès la quatrième année de service.
 traitement est de douze mois.
 5
 
-Personnel de l'Etat, garantie en cas de maladie et d'accident - O
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
@@ -271,7 +271,7 @@ avant le début d’un congé non payé, les prestations de la garantie de la
 
 6
 
-Personnel de l'Etat, garantie en cas de maladie et d'accident - O
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
@@ -319,7 +319,7 @@ personnel et d’organisation, soit, en vertu de la convention prévue à
 l’article 6 al. 2 RPers, par l’entité de gestion qui gère le dossier du
 7
 
-Personnel de l'Etat, garantie en cas de maladie et d'accident - O
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
@@ -332,7 +332,7 @@ dans un délai de trois mois.
 2 En cas d’absence de plus de deux mois, le ou la chef-fe de service
 s’enquiert périodiquement de l’état de santé du collaborateur ou de la
 collaboratrice. Le contact est établi directement avec la personne absente
-ou, si les circonstances le justifient, avec la famille de celle-ci. Avec
+ou, si les circonstances le justifient, avec les proches de celle-ci. Avec
 l’autorisation de la personne absente, le ou la chef-fe de service peut
 prendre contact avec le médecin traitant ou la médecin traitante.
 3 Le Service du personnel et d’organisation édicte des directives relatives à
@@ -355,6 +355,7 @@ mi-privée.
 an de traitement en cas de décès ou d’invalidité résultant de la réalisation
 d’un risque inhérent à la fonction, sans qu’il y ait eu faute ou négligence
 grave de la part du collaborateur ou de la collaboratrice.
+
 Art. 23
 Communications de renseignements
 1 La personne bénéficiaire de prestations en cas d’incapacité de travail
@@ -367,7 +368,7 @@ de la rémunération.
 
 8
 
-Personnel de l'Etat, garantie en cas de maladie et d'accident - O
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
