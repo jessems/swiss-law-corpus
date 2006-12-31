@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.1"
 title: "Gesetz über das Strafverfahren"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/119811/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21711"
 format: "pdf"
 ---
@@ -36,14 +36,13 @@ a Principe
 L'action publique est ouverte d'office, à moins que la loi n'en dispose autrement.
 Art. 4
 b Exceptions
-1 Il peut être renoncé à l'action publique
+1 Il peut être renoncé à l'action publique [Alinéa 1 selon teneur du 14. 12. 2004]
 
-1. lorsque l'acte n'a pas d'effet important sur la peine d'ensemble ou la mesure envisageables;
-2. lorsqu'il peut être fait abstraction d'une peine complémentaire conformément à l'article 68, chiffre
-2 du Code pénal suisse [RS 311.0] (CPS);
-3. lorsque la faute et ses conséquences sont minimes;
-4. lorsqu'une autorité étrangère poursuit l'acte punissable ou s'est déclarée disposée à le faire;
-5. lorsque le droit fédéral le prévoit.
+1. lorsque l’acte n’a pas d’effet important sur la peine d’ensemble ou la mesure envisageables;
+2. lorsqu’il peut être fait abstraction d’une peine complémentaire conformément à l’article 49, alinéa
+2 du Code pénal suisse (CPS) [RS 311.0];
+3. lorsqu’une autorité étrangère poursuit l’acte punissable ou s’est déclarée disposée à le faire;
+4. lorsque le droit fédéral le prévoit.
 2 La décision est rendue conjointement par l'autorité d'instruction et le Ministère public ou par la Chambre
 
 d'accusation ou par les autorités de jugement.
@@ -55,22 +54,22 @@ réservées.
 2. Juridiction pénale et for
 Art. 6
 Juridiction pénale bernoise
-
 Sont soumis à la juridiction pénale bernoise
-1. les actes punissables ressortissant à la juridiction cantonale conformément à l'article 343 CPS
+
+1. les actes punissables ressortissant à la juridiction cantonale conformément à l’article 338 CPS
 [RS 311.0] et à d'autres lois fédérales, dans la mesure où la poursuite et le jugement de ces
-actes relèvent des tribunaux bernois selon les articles 346 ss CPS [RS 311.0];
-2. les affaires pénales déléguées à la juridiction cantonale bernoise conformément à l'article 18 de
-la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale [RS 312.0] (LFPP) et à d'autres
-lois fédérales;
+actes relèvent des tribunaux bernois selon les articles 340 ss CPS; [Teneur du 14. 12. 2004]
+2. les affaires pénales déléguées à la juridiction cantonale bernoise conformément aux articles 18 et
+18bis de la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale (PPF) [RS 312.0] et à
+d'autres lois fédérales; [Teneur du 14. 12. 2004]
 3. les actes punissables relevant du droit pénal bernois.
 Art. 7
 Détermination de la juridiction au plan intercantonal
 a Devoirs du tribunal
 1 Le tribunal transmet le dossier avec sa proposition au Parquet général s'il estime que la juridiction
 
-bernoise n'est pas donnée à raison du lieu (art. 346 ss CPS [RS 311.0] ou si la personne inculpée ou la
-partie plaignante conteste cette juridiction.
+bernoise n'est pas donnée à raison du lieu (art. 340 ss CPS [RS 311.0]) [Teneur du 14. 12. 2004] ou si la
+personne inculpée ou la partie plaignante conteste cette juridiction.
 2 Lorsque la juridiction d'autres cantons entre aussi en ligne de compte, mais que le tribunal estime que la
 
 juridiction bernoise est donnée, il propose au Parquet général d'admettre cette dernière.
@@ -79,34 +78,41 @@ b Procédure
 La juridiction est fixée dans des pourparlers engagés par le Parquet général avec les autorités d'autres
 cantons. Le Parquet général ordonne tout complément d'information qui lui paraît nécessaire. Il peut en
 confier l'exécution à un ou une fonctionnaire de l'ordre judiciaire.
-Art. 9
+Art. 9 [Teneur du 14. 12. 2004]
 c Conflit de compétences intercantonal
-Lorsque le Parquet général considère que la juridiction bernoise n'est pas donnée et que les autorités des
-autres cantons intéressés contestent aussi leur juridiction, il est habilité à susciter une décision de la
-Chambre d'accusation du Tribunal fédéral (art. 351 CPS [RS 311.0], art. 264 LFPP [RS 312.0], art. 22 de la
-loi fédérale du 22 mars 1974 sur le droit pénal administratif [RS 313.0], DPA).
+Lorsque le Parquet général considère que la juridiction bernoise n’est pas donnée et que les autorités des
+autres cantons intéressés contestent aussi leur juridiction, il est habilité à susciter une décision de la cour
+des plaintes du Tribunal pénal fédéral (art. 345 CPS [RS 311.0], art. 279 PPF [RS 312.0], art. 22 de la loi
+fédérale du 22 mars 1974 sur le droit pénal administratif, DPA [RS 313.0]).
 Art. 10
 d Décision du Parquet général
 Dans les autres cas, le Parquet général admet la juridiction bernoise ou celle d'un autre canton; il notifie
 sa décision à l'autorité du ou des cantons concernés, au tribunal et aux parties.
-Art. 11
+Art. 11 [Teneur du 14. 12. 2004]
 e Recours
-La décision relative à l'admission ou à la contestation de la juridiction bernoise est susceptible de recours
-à la Chambre d'accusation du Tribunal fédéral (art. 264 LFPP [RS 312.0]).
+La décision relative à l’admission ou à la contestation de la juridiction bernoise est susceptible de recours
+à la cour des plaintes du Tribunal pénal fédéral (art. 279 PPF [RS 312.0]).
 Art. 12
 f Envoi du dossier au tribunal
-1 Lorsque la juridiction bernoise est reconnue par le Parquet général ou que, selon arrêt de la Chambre
+1 Lorsque la juridiction bernoise est reconnue par le Parquet général ou que, selon arrêt de la cour des
 
-d'accusation du Tribunal fédéral, la poursuite incombe aux autorités bernoises, le Parquet général
-transmet le dossier au tribunal qu'il estime compétent à raison du lieu.
+plaintes du Tribunal pénal fédéral [Teneur du 14. 12. 2004] , la poursuite incombe aux autorités bernoises, le
+Parquet général transmet le dossier au tribunal qu'il estime compétent à raison du lieu.
 2 L'article 14 s'applique si le tribunal concerné conteste sa compétence à raison du lieu.
 
+Art. 12a [Introduit le 14. 12. 2004]
+Juridiction fédérale et juridiction cantonale
+Les prescriptions relatives à la détermination de la juridiction au plan intercantonal (art. 7 à 12) sont
+applicables par analogie dans les rapports avec les autorités pénales fédérales.
 Art. 13
 Compétence au plan intracantonal
 a Principe
-1 Les dispositions du Code pénal sur la compétence à raison du lieu (art. 346 à 350) s'appliquent aussi au
 
-plan intracantonal et à la poursuite des actes punissables selon le droit cantonal.
+1 Les dispositions du Code pénal sur la compétence à raison du lieu (art. 340 à 344 [Teneur du 14. 12.
+
+2004]) s'appliquent aussi au plan intracantonal et à la poursuite des actes punissables selon le droit
+
+cantonal.
 2 Les organes de justice pénale examinent d'office leur compétence à chaque stade de la procédure.
 
 Art. 14
@@ -122,10 +128,12 @@ Art. 15
 c Décision de la Chambre d'accusation
 La Chambre d'accusation désigne, sur proposition du Parquet général, l'autorité judiciaire à laquelle il
 incombe de poursuivre l'acte punissable. Elle est habilitée
-1. à établir des règles pour les cas non prévus aux articles 346 à 350 CPS [RS 311.0];
-2. à prendre une décision dérogeant aux règles des articles 346 à 350 CPS [RS 311.0] en cas de
-commission de l'acte punissable par des coauteurs, des participants ou participantes et en cas
-de concours d'infractions.
+1. à établir des règles pour les cas non prévus aux articles 340 à 344 CPS [RS 311.0]; [Teneur du
+14. 12. 2004]
+
+2. à prendre une décision dérogeant aux règles des articles 340 à 344 CPS [RS 311.0] [Teneur du
+14. 12. 2004]en cas de commission de l'acte punissable par des coauteurs, des participants ou
+participantes et en cas de concours d'infractions.
 Art. 16
 d Compétences provisoires
 1 Tant que le for n'est pas fixé, toutes les autorités judiciaires peuvent et doivent prendre les mesures qui
@@ -142,8 +150,8 @@ Art. 18
 Entraide intercantonale
 1 L'entraide judiciaire à l'égard de la Confédération et des autres cantons est régie par les dispositions du
 
-droit fédéral, notamment par les articles 352 à 357 CPS [RS 311.0], ainsi que par celles du concordat sur
-l'entraide judiciaire et la coopération intercantonale en matière pénale.
+droit fédéral, notamment par les articles 356 à 361 CPS [RS 311.0] [Teneur du 14. 12. 2004] , ainsi que par
+celles du concordat sur l'entraide judiciaire et la coopération intercantonale en matière pénale.
 2 Les autorités bernoises de justice pénale peuvent aussi octroyer l'entraide dans des affaires pénales
 
 relevant du droit cantonal.
@@ -163,7 +171,6 @@ d'accusation.
 3.2 Procédure et exécution
 Art. 20
 Demande
-
 Sauf disposition contraire, la demande d'entraide ou d'autorisation d'exécuter des actes officiels dans un
 autre arrondissement judiciaire est adressée directement à l'autorité compétente.
 Art. 21
@@ -171,8 +178,8 @@ Autorisation
 1 L'autorité d'instruction compétente à raison du lieu statue sur l'octroi de l'entraide judiciaire. La
 
 compétence de la Chambre d'accusation pour décider en matière de levée des scellés (art. 9 EIMP [RS
-351.1]) de même qu'en matière de crimes ou délits politiques ou de presse (art. 352, 2e al. CPS [RS
-311.0]) est réservée.
+351.1]) de même qu'en matière de crimes ou délits politiques ou de presse (art. 356, al. 2 CPS [RS 311.0])
+[Teneur du 14. 12. 2004] est réservée.
 2 Toute information concernant des actes de procédure effectués par des autorités d'autres cantons est
 
 communiquée, conformément au concordat, à l'autorité d'instruction compétente à raison du lieu.
@@ -215,9 +222,9 @@ Parquet général de faire une proposition.
 Art. 26
 Autorités de poursuite pénale
 Sont autorités de poursuite pénale
+
 1. les organes des polices cantonale et communales pour autant qu'ils exercent leurs fonctions au
 sein de la police judiciaire;
-
 2. d'autres personnes compétentes en vertu d'attributions de police que leur confère la législation
 spéciale, notamment les gardes-faune, les surveillants et surveillantes de la protection de la
 nature et les gardes-pêche;
@@ -260,45 +267,60 @@ la Cour de cassation de la Cour suprême.
 
 Art. 29
 Compétences des autorités de jugement
-Les affaires pénales sont jugées par
+1 Les affaires pénales sont jugées par [Alinéa 1 selon teneur du 14. 12. 2004]
+
 1. le président ou la présidente du tribunal, pour autant que la peine envisageable dans le cas
-d'espèce soit l'amende ou une peine privative de liberté d'une durée maximale d'une année; des
-mesures peuvent être ordonnées dans un tel cas, à l'exception de l'internement selon l'article 42
-CPS [RS 311.0];
-2. le tribunal d'arrondissement pour autant que la peine envisageable dans le cas d'espèce soit une
-peine privative de liberté de plus d'une année;
-3. le Tribunal pénal économique dans les cas qui lui sont renvoyés conformément à l'article 258, 2e
-alinéa;
-4. les chambres pénales de la Cour suprême en cas d'appel contre un jugement du président ou de
-la présidente du tribunal ou du tribunal d'arrondissement;
+d’espèce soit l’amende, une peine pécuniaire, une peine privative de liberté d’une durée
+maximale d’une année ou une peine d’ensemble au sens de l’article 46, alinéa 1 CPS qui
+n’excède pas de plus d’une année la peine initiale; des mesures peuvent être ordonnées dans un
+tel cas, à l’exception de l’internement selon l’article 64 CPS [RS 311.0];
+2. le tribunal d’arrondissement pour autant que la peine envisageable dans le cas d’espèce soit une
+peine privative de liberté de plus d’une année ou l’internement selon l’article 64 CPS;
+3. le Tribunal pénal économique dans les cas qui lui sont renvoyés conformément à l’article 258,
+alinéa 2;
+4. les chambres pénales de la Cour suprême en cas d’appel contre un jugement du président ou de
+la présidente du tribunal ou du tribunal d’arrondissement;
 5. la Cour de cassation de la Cour suprême
 a
 
-en cas d'appel contre un jugement du Tribunal pénal économique,
+en cas d’appel contre un jugement du Tribunal pénal économique,
 
 b
 
 en cas de demande de revision.
 
+2 Les actes punissables imputables à une entreprise sont jugés en première instance par le président ou
+
+la présidente du tribunal, à moins que l’affaire ne soit déférée devant le Tribunal pénal économique.
+[Introduit le 14. 12. 2004]
+
+3 En cas de jonction d’instructions dirigées contre une entreprise d’une part et contre une personne
+
+physique d’autre part, l’affaire est jugée, dans le cas de l’entreprise également, par le tribunal
+d’arrondissement ou le Tribunal pénal économique lorsque la compétence de l’une de ces deux instances
+est donnée pour la personne physique. [Introduit le 14. 12. 2004]
 5. Récusation des fonctionnaires de l'ordre judiciaire
 Art. 30
 Incapacité
 Un ou une fonctionnaire de l'ordre judiciaire ne peut prendre part ni à l'instruction ni au jugement d'une
 affaire pénale
-
 1. s'il lui manque une qualité légale pour exercer;
 2. s'il ou elle est incapable de discernement;
 3. s'il ou elle a un intérêt propre dans l'affaire en tant que partie, personne lésée, personne assurant
 la défense ou la représentation d'une partie ou d'un tiers intervenant dans la procédure;
 4. s'il ou elle est le conjoint ou la conjointe d'une partie, son fiancé ou sa fiancée, un(e) parent(e) ou
-allié(e) en ligne directe, ou en ligne collatérale, jusqu'au quatrième degré inclusivement (cousins
-germains et leurs conjoints ou conjointes); la dissolution du mariage ne supprime pas le motif
-d'incapacité;
-5. s'il ou elle est un familier d'une partie (art. 110, ch. 3 CPS [RS 311.0]) ou s'il existe entre eux un
-rapport d'adoption, de placement, de tutelle, de curatelle ou de conseil légal;
-6. si l'un ou l'une de ses proches (art. 110, ch. 2 CPS [RS 311.0]) ou de ses familiers (art. 110, ch. 3
-CCS [RS 210]) intervient comme avocat ou avocate représentant une partie, expert ou experte
-ou témoin;
+allié(e) en ligne directe ou en ligne collatérale, jusqu'au quatrième degré inclusivement (cousins
+germains et leurs conjoints ou conjointes ou leurs partenaires enregistrés) ou s’il ou elle est liée à
+la partie par partenariat enregistré ou qu’il ou elle mène de fait une vie de couple avec elle; la
+dissolution du mariage ou du partenariat enregistré ne supprime pas le motif d'incapacité;
+[Teneur du 8. 9. 2005]
+
+5. s'il ou elle est un familier d'une partie (art. 110, al. 2 CPS [RS 311.0]) [Teneur du 14. 12. 2004] ou
+s'il existe entre eux un rapport d'adoption, de placement, de tutelle, de curatelle ou de conseil
+légal;
+6. si l'un ou l'une de ses proches (art. 110, al. 1 CPS [RS 311.0]) [Teneur du 14. 12. 2004] ou de ses
+familiers (art. 110, al. 2 CPS [RS 311.0]) [Teneur du 14. 12. 2004] intervient comme avocat ou
+avocate représentant une partie, expert ou experte ou témoin;
 7. s'il ou elle a déjà fonctionné dans l'affaire comme juge d'une autre instance ou comme magistrat
 ou magistrate du Ministère public, sauf s'il s'agit d'un nouveau jugement ensuite d'annulation d'un
 précédent jugement ou de la revision d'une procédure;
@@ -308,9 +330,9 @@ d'une partie;
 autre participant(e);
 10. si, dans l'affaire, il ou elle est intervenu(e) comme expert ou experte ou a été entendu(e) en tant
 que témoin;
-11. si lui-même ou elle-même ou l'un ou l'une de ses proches (art. 110, ch. 2 CPS [RS 311.0]) ou de
-ses familiers (art. 110, ch. 3 CPS [RS 311.0]) est en litige avec l'une des parties dans une affaire
-civile, pénale ou administrative.
+11. si lui-même ou elle-même ou l'un ou l'une de ses proches (art. 110, al. 1 CPS [RS 311.0])
+[Teneur du 14. 12. 2004] ou de ses familiers (art. 110, al. 2 CPS [RS 311.0]) [Teneur du 14. 12.
+2004] est en litige avec l'une des parties dans une affaire civile, pénale ou administrative.
 Art. 31
 Récusation
 Un ou une fonctionnaire de l'ordre judiciaire est récusable s'il existe des faits de nature à lui donner
@@ -325,6 +347,7 @@ sur les motifs de récusation prévus à l'article 31.
 2 L'avis et la demande sont motivés par écrit.
 
 Art. 33
+
 b Pour les parties
 1 Toute partie qui entend demander la récusation d'un ou d'une fonctionnaire de l'ordre judiciaire en vertu
 
@@ -340,7 +363,6 @@ c Après présentation de la demande de récusation
 
 judiciaire concerné(e) s'abstiendra de tout acte officiel dans l'affaire et son suppléant ou sa suppléante
 désigné(e) par la loi ou l'autorité compétente prendra dans l'intervalle les mesures imposées par les
-
 circonstances.
 2 Si la demande est tardive ou manifestement dénuée de tout fondement, le président ou la présidente de
 
@@ -381,6 +403,7 @@ des procès-verbaux;
 membres;
 10. par le Tribunal administratif s'il s'agit de la majorité ou de la totalité des membres de la Cour
 suprême.
+
 Art. 37
 Décision et frais
 1 La décision concernant la demande de récusation doit être rendue par écrit et motivée.
@@ -436,6 +459,7 @@ b Droits généraux
 
 Art. 41
 Victime
+
 1 Les personnes victimes d'infractions contre l'intégrité corporelle, psychique ou sexuelle ont le droit de
 
 consulter le dossier si la défense de leurs intérêts juridiquement protégés le commande.
@@ -497,6 +521,7 @@ personnes appelées à fournir des renseignements.
 Art. 47
 Partie plaignante et partie civile
 a Notion
+
 1 Toute personne directement lésée dans ses intérêts juridiquement protégés par un acte punissable peut
 
 participer à la procédure pénale en qualité de partie. Toute personne habilitée à déposer plainte pénale est
@@ -512,7 +537,6 @@ chiffre 1.
 3 La personne lésée peut se constituer partie plaignante ou civile jusqu'à la clôture de l'administration des
 
 preuves en première instance.
-
 4 Quiconque entend participer à la procédure pénale au sens de l'article 8, 1er alinéa de la loi fédérale du
 
 4 octobre 1991 sur l'aide aux victimes d'infractions [RS 312.5] (LAVI) a qualité de partie plaignante ou
@@ -560,11 +584,13 @@ c Défense d'office
 
 de défenseuse, le ou la juge qui dirige la procédure lui désigne, d'office ou à sa requête, un défenseur ou
 une défenseuse parmi les avocats et avocates autorisés à exercer dans le canton de Berne.
+
 2 Si la personne inculpée n'est pas en mesure d'assumer les frais d'une défense privée, un ou une
 
 mandataire d'office lui sera désigné(e) à sa requête
 1. pour la détention provisoire, lorsque celle-ci a duré plus de cinq jours;
-2. pour toute la procédure s'il y a lieu d'envisager une peine privative de liberté de plus de six mois.
+2. pour toute la procédure s’il y a lieu d’envisager une peine privative de liberté de plus de six mois
+ou une peine pécuniaire de plus de 180 jours-amende. [Teneur du 14. 12. 2004]
 3 En outre, le ou la juge qui dirige la procédure peut, d'office ou sur requête, ordonner dans d'autres cas la
 
 défense d'office si elle semble s'imposer pour des raisons particulières, notamment en cas de complexité
@@ -575,10 +601,11 @@ personne inculpée décline le mandat ou ne participe pas à la procédure sans 
 5 Il y a lieu de tenir compte dans la mesure du possible des souhaits de la personne inculpée quant au
 
 choix du défenseur ou de la défenseuse d'office.
-
 Art. 52
-d Indemnisation
-1 L'indemnisation du défenseur ou de la défenseuse d'office est réglée dans un décret du Grand Conseil.
+Rémunération [Teneur du 28. 3. 2006]
+1 La rémunération du défenseur ou de la défenseuse d’office est réglée par la loi du 28 mars 2006 sur les
+
+avocats et les avocates (LA) [RSB 168.11]. [Teneur du 28. 3. 2006]
 2 La personne inculpée qui est condamnée aux frais de procédure est tenue de rembourser au canton les
 
 frais de défense d'office et de verser au défenseur ou à la défenseuse la différence par rapport aux
@@ -597,11 +624,16 @@ Assistance judiciaire gratuite de la partie plaignante ou civile
 avocat ou une avocate, parmi ceux ou celles autorisés à exercer dans le canton de Berne, lui être
 désigné(e), pour autant que les circonstances d'espèce le justifient et que les conclusions ne paraissent
 pas de prime abord dépourvues de chances de succès.
-2 Les dispositions du Code de procédure civile du canton de Berne du 7 juillet 1918 [RSB 271.1] (CPC)
+2 Les dispositions du Code de procédure civile du canton de Berne du 7 juillet 1918 (CPC) [RSB 271.1]
 
 concernant l'assistance judiciaire gratuite (art. 77 ss) s'appliquent par analogie.
 3 Le ou la juge qui dirige la procédure statue sur la demande d'assistance judiciaire gratuite.
 
+Art. 53a [Introduit le 28. 3. 2006]
+Avances
+Si son mandat dure depuis douze mois et que la procédure pénale ne pourra vraisemblablement pas être
+close en première instance dans les six mois à venir, le défenseur ou la défenseuse d’office peut
+demander le versement d’avances dont le montant doit être déterminé par le ou la juge.
 Art. 54
 Recours
 Les décisions rendues en vertu des articles 51 et 53 sont susceptibles de recours à la Chambre
@@ -611,6 +643,7 @@ du tribunal.
 7.1 Principes, direction de la procédure, police de l'audience
 Art. 55
 Principe
+
 Les organes de justice pénale sont tenus
 1. de respecter la dignité humaine des personnes participant à la procédure;
 2. de veiller à ce qu'aucune personne coupable ne puisse se soustraire à sa peine et à ce
@@ -629,7 +662,6 @@ questions captieuses en vue d'obtenir des dépositions et des renseignements son
 
 Art. 57
 Conditions de recevabilité du procès
-
 1 Les conditions de recevabilité du procès de même que les vices de procédure et les obstacles à celle-ci
 
 sont examinés d'office à tout stade de la procédure.
@@ -665,6 +697,7 @@ toute inobservation des ordonnances de procédure de même que toute inconvenanc
 7.2 Langue judiciaire
 Art. 62
 Langue judiciaire
+
 1 La procédure a lieu en allemand dans les districts germanophones, en français dans les districts du Jura
 
 bernois, et en allemand ou en français dans le district de Bienne.
@@ -688,7 +721,6 @@ le procès-verbal a une maîtrise suffisante de la langue étrangère.
 
 7.3 Publicité des débats, délibération des tribunaux
 Art. 64
-
 Publicité des débats
 a Principe
 1 La procédure préliminaire est secrète. La loi règle les exceptions.
@@ -727,6 +759,7 @@ Délibérations et votations des tribunaux
 1 Les tribunaux de répression délibèrent et votent à huis clos. Aucun membre du tribunal ne peut
 
 s'abstenir de voter. Les décisions sont prises à la majorité des voix.
+
 2 Les décisions peuvent être prises par voie de circulation si la loi le prévoit.
 
 Art. 68
@@ -748,10 +781,11 @@ Information d'autres autorités
 1 Si la personne inculpée purge une peine ou subit une mesure, le ou la juge qui dirige la procédure
 
 informe immédiatement l'autorité d'exécution de la nouvelle procédure et lui communique le jugement.
+2 Lorsqu’un mineur ou une mineure au sens de la loi fédérale du 20 juin 2003 régissant la condition
 
-2 Lorsqu'un ou une enfant, un adolescent ou une adolescente a participé à un acte punissable, les
-
+pénale des mineurs (droit pénal des mineurs, DPMin) [RS 311.1] a participé à un acte punissable, les
 organes de la justice pénale informent immédiatement les organes compétents en droit pénal des mineurs.
+[Teneur du 14. 12. 2004]
 3 S'il est nécessaire de prendre des mesures protectrices, notamment des mesures d'assistance ou de
 
 tutelle, les organes de la justice pénale saisis de la cause informent l'autorité compétente. Ils peuvent, à sa
@@ -787,6 +821,7 @@ destinés à la population est en outre admise.
 5 La Chambre d'accusation édicte des directives pour l'information du public.
 
 Art. 72
+
 Comptes rendus judiciaires
 Au sujet des comptes rendus judiciaires, il est renvoyé aux articles 97 ss LOJ [RSB 161.1].
 7.5 Délais et termes; restitution
@@ -811,7 +846,6 @@ l'établissement dans le délai imparti.
 
 administrative ou judiciaire bernoise incompétente. Ils sont immédiatement transmis à l'autorité
 compétente.
-
 Art. 75
 Prolongation des délais et report de termes
 1 Le ou la juge qui dirige la procédure peut autoriser la prolongation des délais impartis par l'autorité et le
@@ -847,6 +881,7 @@ procédure est consigné dans son intégralité au dossier. Le procès-verbal in
 2. le nom du ou de la juge qui dirige la procédure, des membres du tribunal, de la personne qui
 rédige le procès-verbal et des personnes participant à la procédure;
 3. les déclarations et les requêtes des parties et des tiers intervenant dans la procédure;
+
 4. les dépositions des personnes entendues;
 5. les constatations relatives à l'observation des prescriptions de forme;
 6. les ordonnances, décisions et jugements ainsi que la façon dont ils sont prononcés ou notifiés, et
@@ -869,7 +904,6 @@ ensuite transcrit en écriture ordinaire. Cette transcription est certifiée con
 5 Les fautes d'écriture ou de calcul ou autres erreurs manifestes sont orrigées d'office.
 
 Art. 79
-
 Procès-verbal d'audition
 1 Les dépositions des personnes entendues sont consignées fidèlement, voire textuellement si
 
@@ -907,6 +941,7 @@ Dossier
 comporte les justificatifs qui y ont été versés, les procurations, les mémoires, la correspondance, les
 copies de citations et les récépissés de même que, pour les affaires d'envergure, un répertoire et un état
 des frais.
+
 2 Le plenum des chambres pénales peut édicter des directives concernant la tenue des dossiers.
 3 La conservation des dossiers de procédures pénales closes est régie par les prescriptions concernant
 
@@ -930,7 +965,6 @@ b Enquêtes closes par non-lieu et causes pénales jugées
 
 est régi par la loi du 19 février 1986 sur la protection des données [RSB 152.04]. Le présent Code est
 applicable à la procédure et aux voies de recours.
-
 2 Toute décision rendue par l'autorité d'instruction, le ou la juge unique ou le président ou la présidente du
 
 tribunal d'arrondissement en application de la loi sur la protection des données est susceptible de recours
@@ -963,6 +997,7 @@ laquelle le moyen de recours doit être adressé ainsi que le délai de recours.
 8. Notification et communication des jugements, décisions et ordonnances
 Art. 87
 Notification
+
 1 La notification des jugements, des décisions et des ordonnances des autorités a lieu oralement ou par
 
 écrit conformément à la loi.
@@ -996,7 +1031,6 @@ d
 le nom du ou de la juge qui dirige la procédure.
 
 Art. 88
-
 Notification
 a Principe
 1 Les communications écrites sont en général notifiées par la poste conformément aux dispositions de la
@@ -1037,6 +1071,7 @@ par écrit.
 3 Il incombe à la personne l'ayant désignée de veiller à ce que celle-ci connaisse en toute circonstance
 
 son lieu de séjour.
+
 Art. 91
 d Recherche du lieu de séjour
 Si le lieu de séjour d'une personne dont la présence est requise dans la procédure pénale est inconnu, un
@@ -1059,7 +1094,6 @@ Art. 93
 Citation
 a Règle générale
 Si la procédure pénale exige qu'une personne déterminée soit entendue ou qu'elle soit présente, celle-ci
-
 sera appelée à comparaître personnellement, en règle générale par citation écrite.
 Art. 94
 b Délais
@@ -1096,6 +1130,7 @@ e Suites du défaut
 
 ou la juge qui dirige la procédure à une amende d'ordre conformément à l'article 61 et au paiement des
 frais de procédure que son défaut a engendrés.
+
 2 En outre, il peut être décerné un mandat d'amener exécutoire immédiatement ou à une date ultérieure.
 3 Une amende d'ordre peut être prononcée en cas de comparution tardive non justifiée.
 
@@ -1114,7 +1149,6 @@ comme un mandat d'arrêt. Il est présenté à la personne concernée à qui il 
 Art. 100
 c Audition
 La personne concernée est entendue le plus rapidement possible après avoir été amenée. Elle est
-
 relâchée après l'audition à moins que l'arrestation ne soit ordonnée.
 10. Moyens de preuve
 10.1 Généralités
@@ -1145,6 +1179,7 @@ personnes, en particulier des extraits des registres pénaux, des rapports de co
 vie et mours, de même que des rapports sur les recherches de police effectuées en Suisse et à
 l'étranger;
 9. autres documents et dossiers provenant d'autres procédures.
+
 2 Il peut être renoncé à l'audition de témoins si les renseignements au sens du chiffre 8 semblent
 
 suffisants.
@@ -1169,7 +1204,6 @@ Confrontations
 les témoins et les experts et expertes seront confrontés si cela peut aider à établir les faits. L'article 5,
 alinéas 4 et 5 ainsi que l'article 10b LAVI [RS 312.5] sont réservés. [Teneur du 20. 11. 2001]
 Art. 105
-
 Audition de la personne inculpée
 a Sur le fond
 1 Le ou la juge dirigeant la procédure qui entend la personne inculpée pour la première fois l'informe
@@ -1203,6 +1237,7 @@ renoncé avec son consentement.
 son action ainsi que les moyens de preuve qu'elle entend invoquer.
 Art. 107a [Introduit le 20. 11. 2001]
 Audition d'enfants victimes
+
 L'audition d'enfants victimes est régie par l'article 10c LAVI [RS 312.5].
 Art. 108
 Audition des témoins
@@ -1227,7 +1262,6 @@ l'audition risque de leur nuire et qu'elle n'est pas indispensable au but de la 
 3 Il peut être renoncé à l'audition de témoins dans la mesure où le procès-verbal de police, rédigé par une
 
 personne particulièrement qualifiée pour cette tâche, apparaît suffisant et propre à établir la vérité.
-
 Art. 111
 d Obligation de comparaître et de témoigner
 1 L'obligation de comparaître selon l'article 96 s'applique au témoin également lorsque celui-ci entend se
@@ -1248,13 +1282,20 @@ Art. 113
 f Droit de refuser de témoigner pour raisons de famille
 1 Peuvent refuser de témoigner
 
-1. l'époux ou l'épouse de la personne inculpée, son fiancé ou sa fiancée, son ou sa partenaire;
+1. l'époux ou l'épouse de la personne inculpée, son fiancé ou sa fiancée, la personne avec laquelle
+elle est liée par partenariat enregistré ou avec laquelle elle mène de fait une vie de couple;
+[Teneur du 8. 9. 2005]
+
 2. les parents et alliés de la personne inculpée en ligne directe;
-3. les frères et sours de la personne inculpée ainsi que leurs époux et leurs enfants;
-4. les frères et sours de l'époux ou de l'épouse de la personne inculpée ainsi que leurs conjoints et
-leurs enfants;
+3. les frères et sœurs de la personne inculpée ainsi que leurs conjoints, leurs partenaires
+enregistrés et leurs enfants; [Teneur du 8. 9. 2005]
+4. les frères et sœurs de l'époux ou de l'épouse ou du ou de la partenaire enregistrée de la
+personne inculpée ainsi que leurs conjoints, leurs partenaires enregistrés et leurs enfants;
+[Teneur du 8. 9. 2005]
+
 5. les parents nourriciers de la personne inculpée et les enfants placés chez elle;
 6. le tuteur ou la tutrice, le curateur ou la curatrice et le conseil légal de la personne inculpée.
+
 2 La parenté par alliance ou par adoption est assimilée à la parenté.
 3 Le droit de refuser de témoigner selon les chiffres 1 à 4 existe également en cas de dissolution du
 
@@ -1283,10 +1324,10 @@ i Droit de refuser de fournir des renseignements en raison du secret professionn
 peut les obliger à solliciter une décision qui les délie du secret conformément à l'article 321, chiffre 2 CPS
 [RS 311.0]. Les réviseurs et réviseuses tenus au secret en vertu du Code des obligations n'ont pas le droit
 de refuser de fournir des renseignements.
-2 Les ecclésiastiques, les avocats et avocates et les médecins sont autorisés à refuser de fournir des
+2 Les ecclésiastiques et les médecins sont autorisés à refuser de fournir des renseignements même s’ils
 
-renseignements même s'ils sont déliés du secret. Dans ce cas, ils doivent toutefois rendre plausible que
-l'intérêt du secret prime celui de la recherche de la vérité.
+sont déliés du secret. Dans ce cas, ils doivent toutefois rendre plausible que l’intérêt du secret prime celui
+de la recherche de la vérité. [Teneur du 14. 12. 2004]
 3 Les dispositions de la loi sur la santé publique sont réservées.
 
 Art. 117
@@ -1300,19 +1341,10 @@ l'exercice de leur profession.
 
 [RS 312.5] peuvent refuser de fournir des renseignements.
 
-Art. 118
+Art. 118 [Teneur du 14. 12. 2004]
 l Droit pour les professionnels du domaine des médias de refuser de fournir des renseignements
-1 Les personnes qui participent à titre professionnel à la publication d'informations dans la partie
-
-journalistique d'un média paraissant périodiquement, de même que leurs auxiliaires, ont le droit de refuser
-de fournir des renseignements sur le contenu et les sources de leur information.
-2 Le tribunal peut dans tous les cas exiger un témoignage
-
-1. lorsque celui-ci est nécessaire pour sauver une personne dont l'intégrité physique ou la vie est
-directement menacée;
-2. lorsqu'il n'est pas possible autrement d'élucider un crime passible d'une peine privative de liberté
-d'une durée supérieure à cinq ans ou d'appréhender une personne soupçonnée d'avoir commis
-un tel acte punissable.
+Le droit de refuser de fournir des renseignements accordé aux professionnels du domaine des médias est
+régi par l’article 28a CPS [RS 311.0].
 Art. 119
 m Compétence pour statuer
 1 L'autorité d'instruction ou le tribunal statue sur l'admissibilité du refus de témoigner ou de fournir des
@@ -1381,6 +1413,7 @@ fournir des renseignements.
 10.3 Inspection
 Art. 126
 Généralités
+
 1 Sont soumis à l'inspection les lieux, objets et événements dont la perception directe revêt de
 
 l'importance pour établir la vérité.
@@ -1400,7 +1433,6 @@ Principe
 L'autorité judiciaire fait appel à un expert ou à une experte lorsque des connaissances spécifiques sont
 nécessaires pour élucider des faits ou si la loi le prescrit; il lui est loisible de confier une expertise à
 plusieurs personnes conjointement.
-
 Art. 129
 Désignation
 Le ou la juge qui dirige la procédure désigne l'expert ou l'experte et spécifie le mandat ainsi que les
@@ -1455,7 +1487,6 @@ explications et des compléments.
 
 l'expertise ou de la compléter.
 Art. 135
-
 Nouvelle expertise
 Si l'autorité judiciaire estime que l'expertise est insuffisante malgré d'éventuels explications et
 compléments, elle peut donner à une autre personne le mandat d'établir une nouvelle expertise.
@@ -1481,7 +1512,13 @@ dans un délai déterminé en attirant son attention sur les conséquences péna
 2 La personne concernée est tenue de remettre les objets, sous réserve de l'article 141. En cas de refus
 
 injustifié, l'article 121 s'applique.
+Art. 139a [Introduit le 14. 12. 2004]
+Devoir de collaboration de l’entreprise
+L’entreprise est tenue de collaborer à l’élucidation de l’acte punissable qu’elle est soupçonnée d’avoir
+commis. Elle déposera, sur sommation de l’autorité judiciaire, les objets pouvant servir de moyens de
+preuve.
 Art. 140
+
 Saisie pour les besoins de la preuve
 1 La saisie peut être ordonnée lorsque le détenteur ou la détentrice présumé(e) prétend ne pas posséder
 
@@ -1507,12 +1544,11 @@ ou qu'elles-mêmes ou d'autres personnes autorisées consentent à la saisie.
 Art. 142
 Saisie à des fins de sûreté
 Sont également soumis à l'obligation de dépôt et à la saisie
-
 1. les objets, marchandises et valeurs que la personne inculpée a vraisemblablement acquis de
 manière délictueuse, ainsi que le produit qu'elle en a tiré;
-2. les objets et valeurs dont la confiscation est prévisible en vertu de l'article 58 CPS [RS 311.0];
-3. les dons et autres avantages dont la dévolution à l'Etat doit être prononcée en vertu de l'article 59
-CPS [RS 311.0].
+2. les objets et valeurs dont la confiscation est prévisible en vertu des articles 69 à 72 CPS [RS
+311.0] [Teneur du 14. 12. 2004] ;
+3. ... [Abrogé le 14. 12. 2004]
 Art. 143
 Désignation et mise sous scellés
 1 Les objets saisis sont désignés d'une marque officielle. Il y a lieu d'établir un inventaire. Une copie sera
@@ -1531,15 +1567,16 @@ Décision quant aux objets mis en sûreté ou saisis
 nécessaires à l'administration de la preuve ou à des fins de sûreté.
 2 Le sort des objets et valeurs mis en sûreté ou saisis est fixé au plus tard dans l'ordonnance de non-lieu
 
-ou dans le jugement final. Les autorités compétentes appliquent les dispositions des articles 58 à 60 CPS
-[RS 311.0] et celles concernant le droit de rétention (art. 117 de la loi du 28 mai 1911 sur l'introduction du
-Code civil suisse, LiCCS [RSB 211.1]).
+ou dans le jugement final. Les autorités compétentes appliquent les dispositions des articles 69 à 73 CPS
+[RS 311.0] [Teneur du 14. 12. 2004] et celles concernant le droit de rétention (art. 117 de la loi du 28 mai
+1911 sur l'introduction du Code civil suisse, LiCCS [RSB 211.1]).
 3 Les objets qui ont été enlevés à leur détenteur ou détentrice légitime par un acte punissable lui sont
 
 restitués dès que le jugement est entré en force à moins qu'ils n'aient été confisqués. La restitution
 préalable requiert le consentement de la personne inculpée. Si le droit du détenteur ou de la détentrice est
 douteux ou contesté, l'autorité judiciaire ordonne la consignation des objets.
 Art. 145
+
 Réalisation anticipée
 Les objets et valeurs saisis qui risquent de se déprécier rapidement ou qui exigent un entretien coûteux
 peuvent faire l'objet d'une réalisation anticipée de gré à gré si leur restitution n'entre pas en ligne de
@@ -1595,6 +1632,7 @@ l'ayant droit uniquement s'il y a lieu de présumer
 4. qu'un acte punissable y est commis.
 Art. 151
 b Ordonnance
+
 1 L'autorité judiciaire ordonne par écrit la perquisition. En cas d'urgence, il est admis d'ordonner oralement
 
 la perquisition, qui sera confirmée par écrit. Le mandat de perquisition énonce les motifs et le but de la
@@ -1622,7 +1660,6 @@ Le procès-verbal de la perquisition est également signé par la personne conce
 aura assisté à sa place à la perquisition. La personne concernée qui en fait la demande en reçoit une
 copie.
 Art. 154
-
 Découvertes fortuites
 1 Les objets ou les traces sans rapport avec l'acte punissable, découverts lors de la perquisition, mais qui
 
@@ -1651,6 +1688,7 @@ Art. 158 [Teneur du 20. 11. 2002]
 d Autorité habilitée à autoriser la surveillance [Teneur du 20. 11. 2002]
 L'autorité habilitée à autoriser la surveillance au sens de l'article 7 LSCPT [RS 780.1] est le président ou la
 présidente de la Chambre d'accusation de la Cour suprême.
+
 Art. 159 [Teneur du 20. 11. 2002]
 e Voies de droit [Teneur du 20. 11. 2002]
 La Chambre d'accusation de la Cour suprême connaît des recours contre la surveillance conformément à
@@ -1675,7 +1713,6 @@ ou un délit et qu'il n'est pas possible d'établir autrement des faits importan
 
 mesure où elles n'occasionnent pas une douleur exagérée et où elles ne nuisent pas à la santé de la
 personne intéressée, et pour autant que la gravité de l'acte punissable poursuivi le justifie.
-
 4 Il peut être fait usage de la contrainte selon décision judiciaire.
 
 Art. 162
@@ -1710,6 +1747,7 @@ a Morts suspectes
 
 médicale (Institut de médecine légale IML ou médecin d'arrondissement) procède à un premier examen du
 cadavre (examen externe) en règle générale sur les lieux mêmes, en présence du ou de la juge
+
 d'instruction. Des médecins traitants peuvent être appelés à fournir des renseignements.
 2 Si l'examen externe du cadavre ne révèle pas la commission d'un acte punissable, l'autorité d'instruction
 
@@ -1830,6 +1868,7 @@ moment de l'arrestation provisoire et les motifs de la décision de la garde à 
 3 La personne provisoirement arrêtée est habilitée à aviser ou faire aviser ses proches dès que possible
 
 et à informer un défenseur ou une défenseuse de son arrestation provisoire et des motifs de celle-ci.
+
 Art. 175
 b Durée de la garde à vue et procédure ultérieure
 1 La garde à vue ne peut durer plus de 24 heures à compter du moment de l'appréhension.
@@ -1852,7 +1891,6 @@ commis un crime ou un délit et qu'il existe en outre des motifs sérieux de cra
 1. qu'elle se soustraie à la procédure pénale ou à la sanction envisageable en prenant la fuite, ou
 2. qu'elle compromette le résultat de l'enquête en exerçant une influence sur des personnes ou en
 perturbant la recherche des indices et des preuves, ou
-
 3. qu'elle commette d'autres crimes ou délits si elle en a déjà commis au moins un en cours de
 procédure, ou [Teneur du 20. 11. 2002]
 4. qu'elle commette d'autres crimes mettant gravement en danger l'intégrité corporelle ou sexuelle
@@ -1884,10 +1922,12 @@ titres ou en une garantie fournie par une banque établie en Suisse.
 actes de procédure ou ne se présente pas à l'exécution de la peine ou de la mesure; dans les cas
 contraires, les sûretés sont dégagées. Les décisions sont rendues par l'autorité saisie de la cause ou qui
 en a été la dernière saisie.
-3 Les sûretés acquises servent à couvrir en premier lieu un éventuel préjudice causé à la victime et à
+3 Les sûretés acquises servent à couvrir en premier lieu un éventuel préjudice causé à la victime, et en
 
-régler ensuite les amendes et les frais de procédure. Les sûretés dégagées peuvent être compensées
-avec les amendes et les frais de procédure qui sont mis à la charge de la personne inculpée.
+second lieu les amendes, les peines pécuniaires, les prétentions en dommages-intérêts, les frais de
+procédure et les frais de la défense d’office. Les sûretés dégagées peuvent être compensées avec les
+amendes, les peines pécuniaires, les prétentions en dommages-intérêts et les frais de procédure qui sont
+mis à la charge de la personne inculpée. [Teneur du 14. 12. 2004]
 Art. 179
 Mandat d'arrêt
 1 Si l'une des conditions de la détention provisoire selon l'article 176 est remplie, l'autorité d'instruction
@@ -1943,6 +1983,7 @@ soient ordonnées la détention provisoire ou éventuellement des mesures de sub
 3 La proposition, motivée et accompagnée du dossier nécessaire, est présentée au juge de l'arrestation.
 
 Un double de la proposition motivée est adressé à la personne inculpée, à son défenseur ou sa
+
 défenseuse et au Ministère public.
 Art. 184
 Procédure devant le juge de l'arrestation
@@ -1972,7 +2013,6 @@ prolongé jusqu'au jour ouvrable suivant à midi; le samedi est réputé jour ou
 communiquée par écrit à l'autorité d'instruction, à la personne inculpée, à son défenseur ou à sa
 défenseuse et au Ministère public. En cas de libération de la personne inculpée, la victime est
 immédiatement informée oralement même si elle ne s'est pas constituée partie plaignante ou civile.
-
 4 Le juge de l'arrestation statue définitivement.
 
 Art. 186
@@ -2007,6 +2047,7 @@ inculpée en liberté.
 2 Dans les cas où la personne inculpée est passible d'une peine privative de liberté d'une durée
 
 supérieure à cinq ans, l'approbation du Ministère public est nécessaire.
+
 3 Si l'autorité d'instruction estime qu'une libération moyennant des mesures de substitution est opportune,
 
 elle en fait la proposition au juge de l'arrestation.
@@ -2034,7 +2075,6 @@ c Décision du juge de l'arrestation
 
 Art. 191
 d Recours
-
 1 Si la détention provisoire a duré plus de trois mois, le rejet d'une requête prononcé par le juge de
 
 l'arrestation est susceptible de recours à la Chambre d'accusation. Dans les autres cas, le juge de
@@ -2070,6 +2110,7 @@ y a danger de fuite.
 
 peine privative de liberté ou à une mesure à commencer immédiatement à purger sa peine ou à subir la
 mesure.
+
 Art. 194
 Mesures en cas de mise en liberté
 1 A sa libération, la personne inculpée doit désigner un domicile de notification conformément à l'article
@@ -2095,14 +2136,15 @@ mesure par anticipation.
 public, qui le transmet avec ses observations au Parquet général, à l'attention de la Chambre d'accusation.
 3 La Chambre d'accusation édicte les directives nécessaires.
 
-Art. 197 [Teneur du 20. 11. 2002]
-
+Art. 197 [Teneur du 14. 12. 2004]
 Exécution anticipée de peines ou de mesures
 Si la procédure se trouve à un stade qui le permet, le ou la juge qui la dirige peut ordonner que la
-personne inculpée qui en fait la demande soit transférée dans un établissement pénitentiaire pour
-commencer à purger sa peine ou à subir une mesure par anticipation. Le début d'une mesure en cours
-d'instruction requiert l'approbation du Ministère public. Le ou la juge qui dirige la procédure peut proposer
-à la Direction de la police et des affaires militaires un établissement pénitentiaire.
+personne inculpée qui en fait la demande commence à purger sa peine ou à subir une mesure par
+anticipation. Le début d’une mesure en cours d’instruction requiert l’approbation du Ministère public. Le ou
+la juge qui dirige la procédure peut soumettre à la Direction de la police et des affaires militaires des
+propositions concernant l’exécution de la peine ou de la mesure. Le service compétent de la Direction de
+la police et des affaires militaires détermine ensuite le lieu de l’exécution d’entente avec l’autorité de
+poursuite pénale.
 Art. 198
 Sauf-conduit
 1 Le ou la juge qui dirige la procédure peut délivrer un sauf-conduit aux personnes inculpées qui se
@@ -2126,6 +2168,7 @@ lésée par un tel acte est en droit de le dénoncer à la police ou à une autr
 
 qui reçoit une dénonciation verbale en dresse acte et fait signer l'auteur; si celui-ci refuse de signer, il en
 est fait mention au procès-verbal.
+
 3 L'autorité d'instruction et le Ministère public peuvent faire suivre les dénonciations qu'ils reçoivent à la
 
 police pour qu'elle entreprenne des recherches.
@@ -2153,7 +2196,6 @@ d'infractions.
 
 titulaires d'une fonction officielle et pour les particuliers sont réservées. [Teneur du 16. 6. 1997]
 Art. 202
-
 Conditions de la plainte ou de l'autorisation
 1 En cas d'infraction poursuivie sur plainte, la procédure n'est ouverte que si la personne lésée fait une
 
@@ -2181,6 +2223,7 @@ compétences de celle-ci sont réglementées dans la législation concernant la 
 3 L'autorité d'instruction peut ordonner une enquête policière et certains actes d'enquête déterminés.
 
 Art. 206
+
 Généralités
 1 Lors de son enquête, la police prend toute mesure légale qui lui paraît indiquée. Elle applique par
 
@@ -2239,6 +2282,7 @@ ou qui ont servi ou peuvent servir à en commettre un.
 2 Il y a lieu d'observer les dispositions des articles 146 et 147.
 
 Art. 211
+
 Mise en sûreté d'objets et séquestre provisoire
 1 La police met en sûreté les objets pouvant servir de moyens de preuve (art. 138) et les séquestre
 
@@ -2271,7 +2315,6 @@ Surveillance policière
 
 peut surveiller les personnes qu'elles soupçonnent d'y avoir participé ou d'y participer, de même que leurs
 véhicules, et elle peut consigner tout renseignement pertinent.
-
 2 Si l'établissement des faits l'exige, la surveillance peut être étendue à des tiers non impliqués.
 
 Art. 214
@@ -2303,6 +2346,7 @@ Mandat d'arrêt public décerné par la police
 Dans les cas énoncés à l'article 171 et lorsque des personnes se sont évadées d'une prison ou d'un
 établissement pénitentiaire, la police est autorisée à lancer des mandats d'arrêt publics par l'intermédiaire
 de ses services de télécommunications et des feuilles d'avis de recherche.
+
 Art. 217
 Protection des données
 1 Le traitement des données par la police est régi par la loi sur la protection des données, sous réserve de
@@ -2336,11 +2380,11 @@ que l'action publique n'est pas ouverte ou qu'un non-lieu est prononcé.
 
 concernant des victimes, des personnes disparues, des personnes représentant un danger public ou des
 personnes irresponsables.
-
 Art. 219
 Information de l'autorité d'instruction
 La police porte immédiatement à la connaissance de l'autorité d'instruction les crimes passibles d'une
-peine de réclusion d'une durée supérieure à cinq ans et les cas énoncés aux articles 165 et 237.
+peine privative de liberté [Teneur du 14. 12. 2004] d'une durée supérieure à cinq ans et les cas énoncés
+aux articles 165 et 237.
 Art. 220
 Transmission à l'autorité d'instruction
 1 Les dénonciations, rapports, procès-verbaux et tout autre résultat d'enquête, les moyens de preuve mis
@@ -2388,7 +2432,6 @@ L'autorité d'instruction qui ne s'estime pas compétente à raison du lieu proc
 intercantonale et selon l'article 14 en matière intracantonale.
 Art. 226
 Sûretés lors de délits poursuivis sur plainte
-
 1 L'autorité d'instruction peut exiger du plaignant ou de la plaignante des sûretés convenables pour les
 
 frais de procédure et les indemnités dans le cas de plaintes pour atteintes à l'honneur ou voies de fait et, si
@@ -2418,6 +2461,7 @@ recherches qu'il ne s'agit pas d'un acte susceptible d'être poursuivi ou que l'
 l'autorité d'instruction adresse au Ministère public une proposition brièvement motivée de ne pas ouvrir
 l'action publique.
 Art. 229
+
 c Dispositions communes
 1 Si le Ministère public adhère à cette proposition, il en est ainsi décidé. S'il n'y adhère pas, l'action
 
@@ -2441,10 +2485,9 @@ ses fonctions, ou
 Art. 231
 Communication de l'autorité d'instruction au Ministère public
 L'autorité d'instruction communique immédiatement au Ministère public les dénonciations, les conclusions
-d'enquêtes de police et le fruit de ses propres constatations concernant un crime passible d'une peine de
-réclusion de plus de cinq ans.
+d'enquêtes de police et le fruit de ses propres constatations concernant un crime passible d'une peine
+privative de réclusion [Teneur du 14. 12. 2004] de plus de cinq ans.
 Art. 232
-
 Réquisitions du Ministère public
 Le Ministère public peut requérir de l'autorité d'instruction
 1. l'ouverture d'une procédure d'enquête de police;
@@ -2462,6 +2505,16 @@ répression.
 Ministère public n'est pas nécessaire lorsqu'il s'agit de délits qui, sans tenir compte des rapports
 existant entre l'auteur de l'acte et la personne lésée, ne se poursuivent que sur plainte ou lorsqu'il
 s'agit de contraventions.
+Art. 233a [Introduit le 14. 12. 2004]
+Ouverture de l’action publique et de l’instruction dans une procédure pénale dirigée contre une entreprise
+1 Une fois l’action publique ouverte, l’autorité d’instruction engage en règle générale une instruction.
+2 Elle peut, à titre exceptionnel, décerner un mandat de répression ou renvoyer l’affaire, avec l’accord du
+
+Ministère public, au président ou à la présidente du tribunal.
+
+3 Une instruction ouverte contre une personne inculpée ou contre inconnu dans une affaire connexe peut
+
+être jointe à l’instruction dirigée contre une entreprise.
 2. Instruction
 Art. 234
 Objet de l'instruction
@@ -2496,7 +2549,6 @@ dans la procédure, notamment dans le cas de procédures impliquant un grand nom
 3 L'article 208 est applicable par analogie à ces interrogatoires. Il est fait appel à une seconde personne,
 
 qui tient le procès-verbal. Les parties et leurs mandataires peuvent prendre part à la procédure
-
 conformément à l'article 245.
 Art. 239
 Extension des poursuites pénales
@@ -2515,6 +2567,7 @@ inconvénients majeurs.
 2 L'autorité d'instruction demande l'accord du Ministère public avant d'ordonner la disjonction de
 
 procédures jusqu'alors réunies.
+
 Art. 241
 Dénonciations réciproques; accidents de la circulation
 1 Les procédures pénales provoquées par des dénonciations réciproques peuvent être réunies si elles ont
@@ -2573,6 +2626,7 @@ L'indisponibilité des parties ou de leurs mandataires ne constitue pas un motif
 l'instruction.
 Art. 246
 c Droit pour les personnes arrêtées de communiquer avec leur défenseur ou défenseuse
+
 La personne arrêtée peut en tout temps communiquer sans aucune surveillance avec son défenseur ou
 sa défenseuse, que ce soit verbalement ou par écrit.
 Art. 247
@@ -2611,7 +2665,6 @@ conformément au 1er alinéa pour tout nouvel acte d'instruction important qui a
 3.1 Dispositions communes
 Art. 250
 Proposition de l'autorité d'instruction
-
 1 Lorsque l'instruction est close, l'autorité d'instruction soumet le dossier au Ministère public avec sa
 
 proposition écrite.
@@ -2622,7 +2675,7 @@ l'instruction sont insuffisantes. Elle motive sa proposition.
 3 Dans les autres cas, l'autorité d'instruction propose le renvoi au tribunal de répression. Elle fera de
 
 même si l'irresponsabilité pénale de la personne inculpée permet d'envisager une mesure conformément
-aux articles 43 et 44 CPS [RS 311.0].
+aux articles 59 à 61, 63, 64, 67 et 67b CPS [RS 311.0] [Teneur du 14. 12. 2004] .
 Art. 251
 Prise de position du Ministère public
 1 Si le Ministère public adhère à la proposition de l'autorité d'instruction, il en est ainsi décidé.
@@ -2633,6 +2686,7 @@ d'instruction saisit la Chambre d'accusation, qui tranche.
 
 avant de se déterminer.
 Art. 252
+
 Notification de l'ordonnance
 1 L'autorité d'instruction notifie l'ordonnance qu'elle rend conjointement avec le Ministère public ou, le cas
 
@@ -2687,6 +2741,7 @@ Tribunal de répression
 
 punissables contre le patrimoine ou des faux dans les titres sont en cause et que, pour leur appréciation,
 des connaissances économiques spéciales sont requises ou qu'un grand nombre de moyens de preuve
+
 écrits doivent être appréciés.
 3 Le Parquet général règle les modalités de détail par voie de directives.
 
@@ -2709,22 +2764,21 @@ non-lieu au Ministère public.
 III. Procédure du mandat de répression
 Art. 262
 Conditions
-1 L'autorité d'instruction applique la procédure du mandat de répression si elle se propose de prononcer
+1 L’autorité d’instruction applique la procédure du mandat de répression si elle se propose de prononcer
 
-une réprimande, une amende ou une peine privative de liberté ne dépassant pas un mois ou de faire
-abstraction de toute peine. Il est possible de cumuler l'amende et la peine privative de liberté.
-2 Le mandat de répression peut en outre ordonner la confiscation conformément aux articles 58 et 59
+une amende, une peine pécuniaire de 30 jours-amende au plus, une peine privative de liberté ne
+dépassant pas un mois ou une exemption de peine. [Teneur du 14. 12. 2004]
+2 Le mandat de répression peut en outre ordonner la confiscation conformément aux articles 69 à 72 CPS
 
-CPS [RS 311.0] et la rétention au sens de l'article 117 LiCCS [RSB 211.1]. [Teneur du 20. 11. 2002]
+[RS 311.0] [Teneur du 14. 12. 2004] et la rétention au sens de l'article 117 LiCCS [RSB 211.1] . [Teneur du
+20. 11. 2002]
+
 Art. 263
 Exclusion de la procédure du mandat de répression
 La procédure du mandat de répression est exclue
 1. lorsque des prétentions civiles sont présentées ou réservées dans la dénonciation;
-
-2. lorsqu'entrent en ligne de compte une peine privative de liberté et la révocation d'une peine
-prononcée avec sursis selon l'article 41, chiffre 3, 3e alinéa, 1ère phrase CPS [RS 311.0].
-[Teneur du 20. 11. 2002]
-
+2. lorsqu’entre en ligne de compte la révocation d’un sursis ou d’un sursis partiel selon l’article 46,
+alinéa 1 CPS [RS 311.0]. [Teneur du 14. 12. 2004]
 Art. 264
 Procédure
 1 L'autorité d'instruction décerne le mandat de répression dans les dix jours dès réception de la
@@ -2741,26 +2795,43 @@ Contenu du mandat de répression
 1. la spécification de l'acte punissable, la date et le lieu où il a été commis ainsi que la date de la
 dénonciation;
 2. les dispositions légales appliquées;
+
 3. la sanction ordonnée;
 4. la décision concernant des points secondaires (frais de procédure, montant des droits éludés,
 confiscation éventuelle);
 5. l'indication du droit de faire opposition (art. 266 et 267) et la date d'entrée en force du mandat
 (art. 268).
-2 L'autorité d'instruction peut au surplus motiver brièvement le mandat de répression si cela est
+2 Le mandat de répression doit être brièvement motivé si cela est indispensable à la compréhension de la
 
-indispensable à la compréhension de sa décision.
+décision ou que le droit fédéral l’exige. [Teneur du 14. 12. 2004]
+Art. 265a [Introduit le 14. 12. 2004]
+Travail d’intérêt général
+1 L’autorité d’instruction peut, avec le consentement de la personne inculpée, ordonner dans le mandat de
+
+répression un travail d’intérêt général de 120 heures au plus en lieu et place d’une amende ou d’une peine
+pécuniaire.
+2 Si l’autorité d’instruction envisage d’ordonner un travail d’intérêt général,mais ne dispose pas encore du
+
+consentement de la personne inculpée, elle informe cette dernière, dans le mandat de répression, de la
+possibilité d’une telle sanction et de son étendue dans le cas présent, ainsi que de la nécessité d’un
+consentement préalable.
+3 La personne inculpée peut donner son consentement dans un délai de dix jours à compter de la
+
+notification du mandat de répression, par écrit ou au moyen d’une déclaration orale qui sera consignée au
+procès-verbal.
+4 Dans ce cas, l’autorité d’instruction décerne un nouveau mandat de répression.
+
 Art. 266
 Opposition de la personne inculpée
 La personne inculpée peut, dans les dix jours, former opposition par écrit ou oralement devant l'autorité
 d'instruction. L'opposition peut être motivée par écrit. Si la notification est effectuée par un ou une
 fonctionnaire de police, l'opposition pourra être formée oralement devant celui-ci ou celle-ci, qui en
 prendra acte dans le procès-verbal de notification.
-Art. 267
+Art. 267 [Teneur du 14. 12. 2004]
 Opposition du Ministère public
-Exception faite des mandats de répression portant sur des amendes sanctionnant une contravention, tous
-ceux non frappés d'opposition sont communiqués au Ministère public dans les dix jours qui suivent
-l'expiration du délai d'opposition. Celui-ci peut former opposition dans un délai de dix jours dès réception
-du dossier.
+Exception faite des mandats de répression sanctionnant une contravention, tous ceux non frappés
+d'opposition sont communiqués au Ministère public dans les dix jours qui suivent l'expiration du délai
+d'opposition. Celui-ci peut former opposition dans un délai de dix jours dès réception du dossier.
 Art. 268
 Entrée en force du mandat de répression
 1 Si aucune opposition n'est formée, le mandat de répression est assimilé à un jugement entré en force.
@@ -2773,12 +2844,12 @@ S'il s'avère plus tard que l'acte sanctionné par un mandat de répression ou u
 d'une peine plus sévère, la poursuite pénale est admise à ce chef. Le mandat de répression ou l'amende
 d'ordre sont annulés lorsque la nouvelle poursuite se termine par une condamnation.
 Art. 270
-
 Procédure suite à une opposition
 S'il est formé opposition, l'autorité d'instruction transmet le dossier au ou à la juge unique. Si le Ministère
 public a fait opposition, elle en informe la personne inculpée.
 IV. Procédure des débats
 1. Opérations préliminaires aux débats
+
 Art. 271
 Par le ou la juge unique
 a Première audition
@@ -2830,7 +2901,6 @@ a Ordonnance de preuves et autres mesures
 1 Le ou la juge qui dirige la procédure rend toutes les ordonnances qu'exige le déroulement des débats.
 
 L'article 226 s'applique par analogie aux sûretés.
-
 2 Sous réserve de la décision du tribunal au cours des débats, il ou elle détermine les preuves qu'il y a
 
 lieu d'administrer en procédant du principe posé à l'article 295. Lorsque la personne inculpée ou son
@@ -2889,7 +2959,6 @@ liberté d'une durée de moins de trois ans entre en ligne de compte dans les ca
 3 Dans les autres cas, le Ministère public peut décider de lui-même de participer aux débats. Il en avise à
 
 temps le ou la juge qui dirige la procédure.
-
 4 Le ou la juge qui dirige la procédure peut inviter le Ministère public à prendre part aux débats s'il ou elle
 
 estime sa présence opportune. S'il est empêché, le Ministère public le fait savoir en indiquant les motifs de
@@ -2898,6 +2967,7 @@ son indisponibilité.
 
 Art. 281
 g Réquisition de preuves des parties
+
 1 Chaque partie peut demander au ou à la juge qui dirige la procédure d'administrer des preuves. Elle
 
 présentera sa requête, brièvement motivée, assez tôt pour qu'il n'y ait pas lieu d'ajourner les débats sous
@@ -2957,6 +3027,7 @@ Art. 287
 Poursuite des débats après exclusion en vertu de la police de l'audience
 Les débats peuvent suivre leur cours quand bien même la personne inculpée ou la partie plaignante ou
 civile en ont été exclues en vertu de la police d'audience. La partie concernée reçoit au préalable un
+
 avertissement et est rendue attentive au fait que les débats pourront avoir lieu en son absence.
 Art. 288
 Transaction sur l'action civile
@@ -3005,7 +3076,6 @@ dossier est transmis au Parquet général conformément à l'article 7.
 2 Lorsque la compétence à raison du lieu est contestée par une partie ou qu'elle est déclinée d'office, le
 
 dossier est transmis à la Chambre d'accusation, qui statue conformément à l'article 15.
-
 Art. 293
 Continuité des débats
 1 Les débats et les délibérations du tribunal doivent dans la mesure du possible avoir lieu sans
@@ -3014,6 +3084,7 @@ interruption.
 2 Les débats qui sont ajournés pour des raisons particulières, notamment lorsque des mesures
 
 d'administration de preuves supplémentaires sont ordonnées, doivent reprendre leur cours dès que
+
 possible.
 Art. 294
 Scission des débats
@@ -3066,12 +3137,12 @@ d Fondement de la preuve [Teneur du 20. 11. 2002]
 1. les procès-verbaux concernant l'administration des preuves conformément aux articles 279, 296,
 4e alinéa et 297;
 2. les titres probatoires;
-
 3. les expertises;
 4. les renseignements et rapports selon l'article 102, chiffre 8;
 5. les procès-verbaux des phases antérieures de la procédure, en particulier de l'instruction, d'une
 inspection des lieux, d'une saisie, d'une perquisition, d'une enquête et des résultats des mesures
 de surveillance;
+
 6. les procès-verbaux d'audition pendant l'instruction,
 
 2
@@ -3134,7 +3205,6 @@ Renvoi à l'autorité supérieure
 Lorsqu'au vu de la procédure d'administration des preuves, le ou la juge unique estime qu'il y aurait lieu
 de prononcer une peine dépassant sa compétence, il ou elle retourne le dossier à l'autorité de renvoi, qui
 défère l'affaire au tribunal d'arrondissement compétent.
-
 Art. 304
 Administration d'autres preuves
 1 Avant la fin de la procédure d'administration des preuves, les parties sont habilitées à requérir
@@ -3182,9 +3252,11 @@ conséquences de droit.
 
 l'action publique conformément à l'article 4, le dispositif énonce qu'il n'est pas donné d'autre suite à
 l'affaire.
-3 En cas d'acquittement pour cause d'irresponsabilité, le tribunal statue en même temps sur les mesures
+3 En cas d’acquittement pour cause d’irresponsabilité, le tribunal statue en même temps sur les mesures
 
-de sûreté qu'il y a éventuellement lieu d'ordonner.
+qu’il y a éventuellement lieu d’ordonner en application de l’article 19, alinéa 3 CPS [RS 311.0]. [Teneur du
+14. 12. 2004]
+
 Art. 310
 Action civile
 1 En même temps qu'il prononce la condamnation, le tribunal statue sur l'action civile. Si l'administration
@@ -3199,14 +3271,15 @@ civile est renvoyée. La partie civile conserve le droit de faire valoir ses pr�
 L'article 163, 1er alinéa CPC [RSB 271.1] est applicable par analogie.
 Art. 311
 Dispositif du jugement
+
 Le dispositif du jugement indique
 1. le jugement rendu sur la culpabilité;
-2. la sanction prononcée (peine principale, peine accessoire et mesure);
+2. la sanction prononcée (peine, mesure thérapeutique, internement); [Teneur du 14. 12. 2004]
 3. le jugement rendu sur les prétentions civiles;
 4. le jugement rendu sur les points secondaires, notamment sur
 a
 
-d'autres mesures selon les articles 57 à 61 CPS [RS 311.0],
+d'autres mesures selon les articles 66 à 73 CPS [RS 311.0] [Teneur du 14. 12. 2004] ,
 
 b
 
@@ -3258,7 +3331,6 @@ jugement lui sont remis dans un délai de 60 jours (art. 314, 1er al.), de même
 l'appel dans les dix jours.
 3. Décisions judiciaires ultérieures et procédure de révocation
 Art. 316
-
 Décisions judiciaires ultérieures
 1 En cas de décisions judiciaires ultérieures au sens de l'article 27 de la loi du 6 octobre 1940 sur
 
@@ -3270,16 +3342,19 @@ rendue.
 Art. 317
 Procédure de révocation
 a Dans le cas d'un acte commis pendant le délai d'épreuve
-1 S'il y a lieu d'examiner la révocation du sursis à l'exécution d'une peine en se fondant sur l'article 41,
+1 En cas d’échec de la mise à l’épreuve, la révocation du sursis ou du sursis partiel est prononcée en
 
-chiffre 3, 3e alinéa, 1re phrase CPS [RS 311.0], l'audience se déroule immédiatement après les débats et
-le prononcé du jugement portant sur l'acte commis pendant le délai d'épreuve.
-2 La personne concernée est citée en même temps pour l'audience des débats et pour l'audience de
+application de l’article 46, alinéa 1 CPS [RS 311.0] au terme d’une audience des débats et d’une audience
+de révocation qui peuvent avoir lieu soit séparément, soit conjointement. La procédure des débats et la
+procédure de révocation peuvent en particulier être réunies lorsqu’une peine d’ensemble entre en ligne de
+compte. Dans les autres cas, l’audience de révocation se déroule immédiatement après les débats et le
+prononcé du jugement portant sur l’acte commis pendant le délai d’épreuve. [Teneur du 14. 12. 2004]
+2 Dans tous les cas, la personne concernée est citée en même temps pour l’audience des débats et pour
 
-révocation.
-3 La procédure de révocation fait l'objet d'un procès-verbal spécial; le jugement en révocation est
+l’audience de révocation. [Teneur du 14. 12. 2004]
+3 La procédure de révocation fait l’objet d’un procès-verbal distinct dans la mesure où l’audience a lieu
 
-prononcé et motivé séparément.
+séparément. Le jugement en révocation est prononcé et motivé séparément. [Teneur du 14. 12. 2004]
 4 Exceptionnellement, il peut être renoncé à des débats pour statuer sur la révocation en faveur d'une
 
 procédure écrite et d'un jugement rendu par voie de circulation. La personne concernée aura l'occasion de
@@ -3290,9 +3365,9 @@ se prononcer avant que la décision soit rendue.
 
 Art. 318
 b Dans les autres cas
-Dans les autres cas de révocation (art. 41, ch. 3, 3e al., 2e phrase CPS [RS 311.0]), le tribunal compétent
-procède conformément aux dispositions de l'article 316. L'autorité d'instruction statue par voie de
-procédure écrite.
+Dans les autres cas de révocation (art. 46, al. 4 CPS [RS 311.0]) [Teneur du 14. 12. 2004] , le tribunal
+compétent procède conformément aux dispositions de l'article 316. L'autorité d'instruction statue par voie
+de procédure écrite.
 Art. 319
 Dispositions communes
 a Débats
@@ -3312,7 +3387,6 @@ c Considérants
 Art. 322
 Principe
 Le recours à la Chambre d'accusation est recevable
-
 1. contre les décisions de l'autorité d'instruction et du Ministère public
 a
 
@@ -3450,11 +3524,11 @@ sont susceptibles d'appel.
 parties attaquées du jugement, ainsi que sur les questions préjudicielles ou incidentes qui n'étaient pas
 susceptibles d'appel indépendant. Les articles 290 et 291 s'appliquent à l'appel contre des décisions
 préjudicielles ou incidentes.
-3 Lorsque seules des contraventions font l'objet de la procédure et que la personne inculpée n'a pas été
+3 Lorsque seules des contraventions font l’objet de la procédure, l’appel ne peut qu’invoquer le fait que le
 
-condamnée à une peine privative de liberté, l'appel ne peut qu'invoquer le fait que le jugement attaqué
-viole une disposition de droit matériel ou procédural contenue dans la législation fédérale ou cantonale, ou
-se fonde sur une appréciation du dossier ou des preuves manifestement erronée.
+jugement attaqué viole une disposition de droit matériel ou procédural contenue dans la législation
+fédérale ou cantonale, ou se fonde sur une appréciation du dossier ou des preuves manifestement
+erronée. [Teneur du 14. 12. 2004]
 4 L'appel interjeté par la personne inculpée ou la partie plaignante contre l'ensemble du jugement inclut la
 
 question civile. Si l'appel ne porte que sur la question civile et que cette dernière ne serait pas susceptible
@@ -3483,10 +3557,11 @@ Etendue et limites de l'appel
 2 Est recevable l'appel limité
 
 1. à la déclaration de culpabilité; en cas de pluralité d'actes punissables, à certains d'entre eux;
-2. à la mesure de la peine principale;
-3. au prononcé de peines accessoires;
-4. aux mesures de sûreté ou autres mesures ordonnées, y compris celles prévues à l'article 100bis
-CPS [RS 311.0];
+2. à la mesure de la peine; [Teneur du 14. 12. 2004]
+3. ... [Abrogé le 14. 12. 2004]
+4. aux mesures ordonnées conformément aux articles 56 à 73 CPS [RS 311.0]; [Teneur du 14. 12.
+2004]
+
 5. aux prétentions civiles; en cas de cumul de prétentions, à certaines d'entre elles;
 6. à l'indemnité;
 
@@ -3613,9 +3688,9 @@ a Principe
 Le ou la juge qui dirige la procédure peut ordonner une procédure écrite
 1. lorsqu'il n'y a pas eu de débats oraux en première instance;
 2. lorsque la procédure porte uniquement sur des contraventions;
-3. lorsque l'appel a été restreint à d'autres mesures selon les articles 57 ss CPS [RS 311.0], à
-l'indemnité en faveur de la personne inculpée, aux frais de procédure ou aux dépens ou à
-d'autres prestations publiques; [Teneur du 20. 11. 2002]
+3. lorsque l'appel a été restreint à d'autres mesures selon les articles 66 ss CPS [RS 311.0] [Teneur
+du 14. 12. 2004], à l'indemnité en faveur de la personne inculpée, aux frais de procédure ou aux
+dépens ou à d'autres prestations publiques;
 4. lorsque l'appel porte uniquement sur la question civile et que cette dernière n'est pas susceptible
 d'appel conformément aux prescriptions de la procédure civile, ou [Teneur du 20. 11. 2002]
 5. lorsque la procédure a été limitée à l'examen de l'éventuelle présence d'un important vice de
@@ -3678,11 +3753,10 @@ a Réforme au détriment de l'appelant ou de l'appelante
 
 le jugement ne peut être réformé à son détriment, réserve faite des dispositions relatives à l'appel du
 Ministère public (art. 337) et de la question des frais.
-2 Une peine plus sévère de même qu'une mesure de sûreté non prononcée en première instance ou une
+2 La condamnation à une peine plus sévère ou à une mesure non prononcée en première instance est
 
-mesure au sens de l'article 100bis CPS [RS 311.0] sont considérées comme modification du jugement au
-détriment de la personne inculpée. Est excepté le cas où la personne inculpée conclut elle-même à une
-telle mesure.
+considérée comme modification du jugement au détriment de la personne inculpée. Est excepté le cas où
+la personne inculpée conclut elle-même à une telle mesure. [Teneur du 14. 12. 2004]
 Art. 359
 b Nouveau jugement
 L'instance d'appel prononce un nouveau jugement dans les limites de l'objet contesté. Elle précise les
@@ -3715,7 +3789,6 @@ Recevabilité
 
 défaut si elles sont lésées par un jugement rendu par défaut au sens de l'article 286 et si la prescription de
 la peine n'est pas encore intervenue.
-
 2 Les parties ne peuvent présenter de demande en relevé du défaut si elles ont été régulièrement citées
 
 et n'ont pas comparu fautivement aux débats.
@@ -4027,6 +4100,9 @@ Détermination des dépens
 2 Le montant des dépens est généralement déterminé dans le jugement au fond. Le jugement sur les
 
 dépens peut exceptionnellement être différé.
+3 Le montant du remboursement des dépens est calculé en application des prescriptions de la loi sur les
+
+avocats et les avocates. [Introduit le 28. 3. 2006]
 3. Indemnité
 Art. 399
 Principe
@@ -4047,10 +4123,10 @@ dommage matériel causé par l'exécution du jugement tels que pertes de salaire
 notamment en cas de privation de liberté.
 Art. 401
 Indemnité refusée ou réduite
+
 1 L'indemnité est refusée ou réduite
 
 1. lorsque le préjudice causé par la procédure pénale est insignifiant;
-
 2. lorsque la personne inculpée a provoqué la procédure de manière répréhensible au regard du
 droit ou qu'elle en a entravé le déroulement, notamment si des frais de procédure ont été de ce
 fait mis en totalité ou en partie à sa charge;
@@ -4103,9 +4179,9 @@ Versement par le canton; recours
 2 Le jugement peut condamner la partie plaignante ou civile, la partie ayant porté plainte ou le
 
 dénonciateur ou la dénonciatrice au versement d'une partie ou de la totalité de l'indemnité s'ils ont fait
+
 preuve de mauvaise foi ou de négligence grave. Le canton ne dispose pas de ce droit de recours à l'égard
 des autorités de poursuite pénale.
-
 VII. Entrée en force et exécution
 1. Entrée en force et communication du jugement
 Art. 408
@@ -4135,16 +4211,44 @@ dossier.
 3 La date de l'entrée en force est communiquée aux parties et, si besoin est, aux tiers qui sont intervenus
 
 dans la procédure, pour autant que le dépôt du recours ait été porté à leur connaissance.
-Art. 410 [Teneur du 25. 6. 2003]
+Art. 410 [Teneur du14. 12. 2004]
 Transmission des jugements et des dossiers pénaux [Teneur du 25. 6. 2003]
-1 Les autorités d'instruction et les tribunaux de première instance et d'instance supérieure transmettent au
+1 Les autorités d’instruction, ainsi que les tribunaux de première instance et d’instance supérieure
 
-service compétent de la Direction de la police et des affaires militaires le dispositif des décisions et
-jugements dans les dix jours qui suivent l'entrée en force.
-2 Sur demande, l'instance de jugement met le dossier pénal à la disposition de l'autorité de placement et
+transmettent au service compétent de la Direction de la police et des affaires militaires le dispositif des
+décisions et jugements dans les dix jours qui suivent l’entrée en force.
+2 Sur demande, l’instance de jugement met le dossier pénal à la disposition de l’autorité de placement et
 
-d'exécution compétente. La direction de l'établissement d'exécution a le droit de consulter le dossier si elle
+d’exécution compétente. La direction de l’établissement d’exécution a le droit de consulter le dossier si elle
 le requiert.
+3 Les autorités d’instruction et les tribunaux transmettent sans retard au service compétent de la Direction
+
+de la police et des affaires militaires le dispositif des décisions et jugements indépendamment de leur
+entrée en force lorsque
+a
+
+la personne qui purge une peine ou subit une mesure de manière anticipée ou selon le régime
+ordinaire a été acquittée ou condamnée à une peine avec sursis;
+
+b
+
+la personne qui purge une peine ou subit une mesure de manière anticipée ou selon le régime
+ordinaire a été condamnée à une peine ferme ou à une mesure et reprend l’exécution de sa
+peine ou de sa mesure, par anticipation ou non;
+
+c
+
+la personne condamnée reste ou est nouvellement incarcérée;
+
+d
+
+le tribunal a autorisé la personne condamnée qui y consent à commencer à purger sa peine ou à
+subir une mesure immédiatement, ou que
+
+e
+
+la personne condamnée à une mesure ambulatoire ou à une mesure de placement est en liberté.
+
 Art. 411
 Casier judiciaire
 1 Les greffes des autorités d'instruction et des tribunaux de répression communiquent aux autorités
@@ -4159,7 +4263,6 @@ cantonal dans la mesure où la législation fédérale prévoit la tenue d'un te
 Art. 412 à 426
 ... [Abrogés le 25. 6. 2003]
 2.2 ... [Abrogé le 25. 6. 2003]
-
 Art. 427 [Teneur du 25. 6. 2003]
 1 Les demandes d'exécution de jugements étrangers sont adressées à la Chambre d'accusation, qui
 
@@ -4177,20 +4280,21 @@ Art. 429
 Recouvrement
 1 Les greffes des tribunaux de première instance et d'instance supérieure veillent au recouvrement des
 
-amendes, des émoluments, des sûretés échues, des frais de procédure et des prétentions du canton
-découlant de son droit de recours quant aux indemnités allouées.
+peines pécuniaires, des amendes [Teneur du 14. 12. 2004] , des émoluments, des sûretés échues, des frais
+de procédure et des prétentions du canton découlant de son droit de recours quant aux indemnités
+allouées.
 2 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques procède à l'encaissement des amendes, des émoluments, des sûretés échues et des frais
-de procédure fixés par les mandats de répression des services régionaux de juges d'instruction. [Teneur
-du 20. 11. 2002]
-3 Le recouvrement des amendes s'opère conformément à l'article 49 CPS [RS 311.0]. [Anciens alinéas 2 et
+ecclésiastiques procède à l'encaissement des peines pécuniaires, des amendes [Teneur du 14. 12. 2004] ,
+des émoluments, des sûretés échues et des frais de procédure fixés par les mandats de répression des
+services régionaux de juges d'instruction. [Teneur du 20. 11. 2002]
+3 Le recouvrement des peines pécuniaires et des amendes s’opère conformément aux articles 35, 36 et
 
-3]
+106 CPS [RS 311.0]. [Teneur du 14. 12. 2004]
 4 Si les autres montants ne sont pas payés après sommation, la Caisse de l'Etat compétente procède à
 
 l'exécution par voie de poursuite pour dettes. La personne condamnée qui est insolvable ne fait pas l'objet
-d'une poursuite, réserve faite d'un retour à meilleure fortune. [Anciens alinéas 2 et 3]
+d'une poursuite, réserve faite d'un retour à meilleure fortune. [Ancien alinéa 3]
 Art. 430
 Prescription des prétentions du canton
 Les prétentions du canton au paiement des frais de procédure et son droit de recours concernant les
@@ -4203,21 +4307,18 @@ du Code de procédure civile ou par voie de poursuite pour dettes.
 2 Les dispositions de droit civil sont applicables à la prescription.
 
 Art. 432
-Ordonnances d'exécution préfectorales
-a En cas de peines accessoires
+Ordonnances d’exécution préfectorales
+a En cas d’autres mesures [Teneur du 14. 12. 2004]
 1 Le préfet ou la préfète ordonne l'exécution des mesures suivantes:
 
-1. la confiscation conformément à l'article 58 CPS [RS 311.0];
-2. l'expulsion d'une personne condamnée conformément à l'article 55 CPS [RS 311.0];
-3. la publication dans la Feuille officielle et dans la feuille officielle d'avis de l'interdiction d'exercer
-une profession, une industrie ou un commerce (art. 54 CPS [RS 311.0]), de même que de
-l'interdiction des débits de boissons (art. 56 CPS [RS 311.0]);
-4. la communication au préposé ou à la préposée au registre des électeurs de l'incapacité d'exercer
-une charge ou une fonction (art. 51 CPS [RS 311.0]).
+1. la confiscation conformément à l'article 69 CPS [RS 311.0] [Teneur du 14. 12. 2004] ;
+2. ... [Abrogé le 14. 12. 2004]
+3. la publication de l’interdiction d’exercer une profession prononcée en application de l’article 67
+CPS; [Teneur du 14. 12. 2004]
+4. ... [Abrogé le 14. 12. 2004]
 2 En cas de nécessité, le préfet ou la préfète fait appel à des fonctionnaires de police pour procéder à
 
 l'exécution. Il ou elle peut les autoriser à pénétrer dans des maisons, appartements et locaux clos.
-
 Art. 433
 b En cas de condamnation à fournir une prestation
 1 Si le jugement condamne à fournir une prestation, le préfet ou la préfète somme la personne
@@ -4230,7 +4331,8 @@ Art. 434
 c En cas de publication concernant les objets acquis par un acte punissable
 1 Le préfet ou la préfète fait connaître publiquement les objets qui ont été acquis par la commission d'un
 
-acte punissable et dont le ou la propriétaire est inconnu(e) (art. 58bis et 59, 2e al. CPS [RS 311.0]).
+acte punissable et dont le ou la propriétaire est inconnu(e) (art. 70, al. 4 CPS [RS 311.0]) [Teneur du 14.
+12. 2004].
 2 Il ou elle décide si ces objets doivent être remis à celui ou celle qui les revendique. Elle remet à la
 
 Direction de la police et des affaires militaires les objets qui n'ont pas été réclamés dans un délai de cinq
@@ -4240,7 +4342,8 @@ Art. 435
 Autorité compétente
 1 Le droit de grâce appartient
 
-1. au Conseil-exécutif pour les amendes d'un montant ne dépassant pas 500 francs;
+1. au Conseil-exécutif pour les amendes d’un montant ne dépassant pas 1000 francs et pour les
+peines pécuniaires de dix jours-amende au plus; [Teneur du 14. 12. 2004]
 2. dans tous les cas au Grand Conseil.
 2 Les autorités compétentes peuvent exercer le droit de grâce d'office ou sur recours.
 
@@ -4259,22 +4362,23 @@ condamnation et à la direction de l'établissement pénitentiaire. Il soumet en
 compétente.
 Art. 437
 Effet suspensif
-1 Le recours en grâce n'a pas d'effet suspensif.
-2 En règle générale, l'autorité d'exécution ajourne cependant l'exécution de la peine lorsqu'il s'agit d'une
 
-amende ou d'une peine privative de liberté d'une durée inférieure à trois mois et que le recours en grâce
-est le premier en la cause. L'ajournement ne peut avoir lieu si l'exécution de la peine a déjà commencé.
+1 Le recours en grâce n'a pas d'effet suspensif.
+2 En règle générale, l’autorité d’exécution ajourne cependant l’exécution de la peine lorsqu’il s’agit d’une
+
+amende, d’une peine pécuniaire, d’un travail d’intérêt général ou d’une courte peine privative de liberté et
+que le recours en grâce est le premier en la cause. L’ajournement ne peut avoir lieu si l’exécution de la
+peine a déjà commencé. [Teneur du 14. 12. 2004]
 Art. 438
 Etendue et effets de la grâce
-1 La grâce peut comporter la remise totale ou partielle des peines privatives de liberté, des peines
+1 La grâce peut comporter la remise totale ou partielle des peines, des interdictions d’exercer une
 
-accessoires et des amendes prononcées par un jugement entré en force, ou consister aussi en une
-commutation de la peine.
+profession et des interdictions de conduire prononcées par un jugement entré en force, ou consister aussi
+en une commutation de la peine. [Teneur du 14. 12. 2004]
 2 Ne sont pas concernés par la grâce
 
 1. les prétentions civiles de la partie lésée,
 2. les dépens alloués à la partie plaignante ou civile,
-
 3. les frais de procédure.
 Art. 439
 Renouvellement du recours en grâce
@@ -4318,6 +4422,7 @@ saisie. Le tribunal d'arrondissement compétent intervient à la place de la Cou
 criminelle ou du tribunal de district et le président ou la présidente du tribunal d'arrondissement compétent
 intervient à la place de celui ou de celle d'un tribunal de district. Le présent Code fait règle en ce qui
 concerne les voies de recours.
+
 2 Si les citations aux débats n'ont pas encore été envoyées, la cause est renvoyée d'office au tribunal
 
 compétent en vertu du présent Code.
@@ -4372,6 +4477,7 @@ Au nom du Grand Conseil,
 le président: Marthaler
 le chancelier: Krähenbühl
 ACE No 2348 du 6 septembre 1995:
+
 entrée en vigueur le 1er janvier 1997 à l'exception du titre IVa, c'est-à-dire l'article 31 de la loi du 6 octobre
 1940 sur l'introduction du Code pénal suisse.
 Appendice
@@ -4384,7 +4490,6 @@ ROB 97–135 (art. 65); L sur la police; en vigueur dès le 1. 1. 1998
 ROB 97–137 (III.); L sur l'école obligatoire; en vigueur dès le 1. 1. 1998
 27.1.1998 L
 ROB 98–50 (II.); L sur le régime applicable aux mineurs délinquants; en vigueur dès le 1. 10. 1998
-
 26.1.1999 L
 ROB 99–63; en vigueur dès le 1. 8. 1999
 4.4.2001 L
@@ -4395,3 +4500,10 @@ ROB 02–32; en vigueur dès le 1. 10. 2002
 ROB 03–46; en vigueur dès le 1. 8. 2003
 25.6.2003 L
 ROB 04–25 (art. 92); L sur l'exécution des peines et mesures (LEPM); en vigueur dès le 1. 7. 2004
+14.12.2004 L
+ROB 06–129; en vigueur dès le 1. 1. 2007
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
