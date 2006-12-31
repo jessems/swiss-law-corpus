@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/96082/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/96083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "pdf"
 ---
@@ -312,20 +312,18 @@ Vereinsrecht
 Das Vereinsrecht des Beamten ist, unter Vorbehalt der öffentlichenrechtlichen Bestimmungen, gewährleistet.
 
 6. Kapitel: Vorsorgeeinrichtungen
-Art. 29
-Aufnahme in die Vorsorgekasse, Krankenkasse
+Art. 293
+Aufnahme in die Vorsorgekasse - Krankenkasse
 1
-Der Beamte hat die Pflicht, Mitglied der Vorsorgekasse für das Personal des
-Staates Wallis zu sein, sofern er die statutarischen Bedingungen erfüllt.
+Unter Vorbehalt der gesetzlichen Spezialbestimmungen ist der Beamte gegen
+die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der Vorsorge-
 
 172.2
--72
-
-Der in den Ruhestand versetzte Beamte, der Mitglied der Vorsorgekasse für
-das Personal des Staates Wallis ist, hat Anspruch auf eine Rente gemäss den
-statutarischen Bestimmungen dieser Kasse.
+-7kasse für das Personal des Staates Wallis (VPSW) versichert.
+2
+Aufgehoben
 3
-Der Beamte hat die Möglichkeit, der Krankenkasse des Staatspersonals beizutreten.
+Aufgehoben
 
 7. Kapitel: Umgestaltung und Beendigung des Dienstverhältnisses
 Art. 30
@@ -341,14 +339,12 @@ der Verwaltung oder des Beamten erfordert. Im Falle einer endgültigen Versetzun
 anzuzeigen.
 2
 Im Falle einer Versetzung hat der Beamte das Recht, innert der reglementarischen Kündigungsfrist seine Demission einzureichen.
-Art. 32
+Art. 323
 Rücktritt aus Alters- und Gesundheitsgründen
 1
-Der Staatsrat bestimmt das Rücktrittsalter, unter Berücksichtigung der entsprechenden statutarischen Vorschriften der Vorsorgekasse für das Personal
-des Staates Wallis.
+Das ordentliche Rücktrittsalter wird durch das Gesetz über die Vorsorgekasse für das Personal des Staates Wallis festgelegt. Vorbehalten bleibt die Festlegung des Höchstalters durch den Staatsrat.
 2
-Der Staatsrat ist ermächtigt, einen Beamten, der wegen seines Gesundheitszustandes die Dienstpflicht nicht mehr erfüllen kann, in den Ruhestand zu
-versetzen. Er hat sich vorgängig der Untersuchung durch einen von der Vorsorgekasse bezeichneten Arzt zu unterziehen.
+Der Staatsrat kann das Dienstverhältnis eines Beamten bei bleibender Unfähigkeit zur Ausübung seiner Funktion auflösen. Vorbehalten bleiben die Bestimmungen zur Vorsorgekasse für das Personal des Staates Wallis.
 Art. 33
 Auflösung des definitiven Dienstverhältnisses
 1
@@ -366,18 +362,22 @@ nur auf Ende eines Monats, durch Voranzeige auf zwei Wochen, erfolgen.
 2
 Die Auflösung eines provisorischen Dienstverhältnisses ist von beiden Seiten auf Ende eines Monats zulässig, unter Einhaltung einer Voranzeigefrist
 von zwei Monaten.
-
-172.2
--8Art. 35
+Art. 35
 Erneuerung des Dienstverhältnisses nach Ablauf der Amtsdauer
 1
 Ohne anderslautenden Entscheid der Ernennungsbehörde wird das Dienstverhältnis des Beamten bei Ablauf der Amtsdauer für die nächste Amtsperiode stillschweigend erneuert.
-Auflösung des Dienstverhältnisses nach Ablauf der Amtsdauer
-2
+
+172.2
+-8Auflösung des Dienstverhältnisses nach Ablauf der Amtsdauer
 Der Entscheid der Ernennungsbehörde, einen Beamten nicht wieder zu ernennen, ist diesem spätestens bis zum 30. Juni vor Ablauf der Amtsdauer zuzustellen.
+2
+
 Art. 36
+
 Auflösung des Dienstverhältnisses aus wichtigen Gründen
+
 1
+
 Der Staatsrat kann ein Dienstverhältnis aus wichtigen Gründen jederzeit
 fristlos auflösen.
 2
@@ -411,7 +411,9 @@ Vorbehalten bleiben die Bestimmungen der Vorsorgekasse über den fakultativen Be
 2
 Der Staatsrat erlässt die diesbezüglichen Ausführungsvorschriften.
 Art. 41
+
 Volksabstimmung
+
 Das vorliegende Gesetz ist von allgemeiner Tragweite und unterliegt der
 Volksabstimmung.
 
@@ -430,8 +432,11 @@ G betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wall
 Änderung vom 20. Juni 1995: n.W.: Art. 9, 23
 Abs. 2.
 2
-Änderung vom 15. Dezember 2005: n.W.:
+Änderung vom 15. Dezember 2004: n.W.:
 Art. 3
+3
+Änderung vom 12. Oktober 2006: n.W.:
+Art. 29, 32
 a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
 
 Publikation
@@ -446,6 +451,10 @@ GS/VS 1995, 36
 
 1.1.1996
 
-Abl. Nr. 2/2005
+GS/VS 2005, 45
 
 1.5.2005
+
+Abl. Nr. 43/2006
+
+1.1.2007
