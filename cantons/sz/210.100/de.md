@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/84105/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf-layout"
 ---
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1[^3] I. Einzelrichter
 
-<sup>1</sup> Der Einzelrichter entscheidet im summarischen Verfahren aufgrund des Zivilgesetzbuches folgende Fälle:
+<sup>1</sup> Der Einzelrichter entscheidet im summarischen Verfahren auf Grund des Zivilgesetzbuches und des Partnerschaftsgesetzes[^4] folgende Fälle:
 
 - 1. Aus dem Personenrecht
 - a) vorsorgliche Massnahmen zum Schutz der Persönlichkeit (Art. 28c-e ZGB)
@@ -60,7 +60,9 @@ beschliesst:
 - i) Bestellung eines Vertreters für die Erbengemeinschaft (Art. 602 Abs. 3 ZGB)
 - k) Verschiebung der Erbteilung und Sicherung der Ansprüche der Miterben gegenüber zahlungsunfähigen Erben (Art. 604 ZGB)
 
-I) Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Liegenschaften oder von landwirtschaftlichen Gewerben vor Anhebung des Erbteilungsprozesses (Art. 618 und 620 ZGB) 4. Aus dem Sachenrecht
+I) Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Liegenschaften oder von landwirtschaftlichen Gewerben vor Anhebung des Erbteilungsprozesses (Art. 618 und 620 ZGB)
+
+4. Aus dem Sachenrecht
 
 - a) Massnahmen zur Erhaltung der Sache bei Miteigentum (Art. 647 ZGB)
 - b) Eintragung von Grundeigentum bei ausserordentlicher Ersitzung (Art. 662 ZGB)
@@ -81,11 +83,24 @@ I) Ordnung der Pfandrechte (Art. 833 und 852 ZGB)
 - p) Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Grundbuch (Art. 960, 961, 966 ZGB)
 - q) Anfechtung der Löschung und Verfügungen auf Berichtigung (Art. 976 und 977 ZGB)
 
+5. Aus dem Partnerschaftsgesetz
+
+- a) Zustimmung zur Eintragung der Partnerschaft einer entmündigten Person (Art. 3 Abs. 2 PartG)
+- b) Festsetzung der Geldbeiträge an den Unterhalt sowie Anweisung an die Schuldner zur Zahlung an die berechtigte Person (Art. 13 PartG)
+- c) Erweiterung oder Entzug der Vertretungsbefugnis eines Partners, Ermächtigung eines Partners zum Verkauf oder zur Kündigung der gemeinsamen Wohnung oder zur anderweitigen Beschränkung der Rechte an den gemeinsamen Wohnräumen sowie Verpflichtungen eines Partners zur Auskunft (Art. 14-16 PartG)
+- d) Massnahmen bei der Aufhebung des Zusammenlebens (Art. 17 PartG)
+- e) Anordnung des Inventars (Art. 20 PartG)
+- f) Beschränkung der Verfügungsbefugnis eines Partners (Art. 22 PartG)
+- g) Einräumung von Zahlungsfristen (Art. 23 PartG)
+- h) Zuweisung von Miteigentum (Art. 24 PartG)
+- i) Aufhebung des Vermögensvertrages (Art. 25 Abs. 4 PartG)
+
 <sup>2</sup> Der Einzelrichter entscheidet im beschleunigten Verfahren über:
 
 - a) Ungültigkeits-, Scheidungs-, Trennungs- und Abänderungsklagen sowie gemeinsame Trennungs- und Scheidungsbegehren (Art. 106, 111 bis 117 und 129 ZGB), ferner verfahrensleitend über vorsorgliche Massnahmen (Art. 137 Abs. 2 ZGB);
 - b) Unterhalts- und Unterstützungsklagen sowie verfahrensleitend über vorsorgliche Massnahmen (Art. 279, 281 und 329 ZGB);
-- c) Abänderungen des Unterhaltsbeitrages bzw. der Unterhaltspflicht (Art. 286 und 329 ZGB).
+- c) Abänderungen des Unterhaltsbeitrages bzw. der Unterhaltspflicht (Art. 286 und 329 ZGB);
+- d) Ungültigkeits- und Auflösungsklagen sowie gemeinsame Auflösungsbegehren (Art. 9, 10, 29-35 PartG), ferner verfahrensleitend über vorsorgliche Massnahmen.
 
 ###### § 2 II. Übrige richterliche Instanzen
 
@@ -93,7 +108,7 @@ Wo das Zivilgesetzbuch dem Richter eine Entscheidung zuweist oder wo eine solche
 
 # 2. Abschnitt: Verwaltungs- und Verwaltungsgerichtsbehörden
 
-###### § 3[^4] I. Gemeindepräsident
+###### § 3[^5] I. Gemeindepräsident
 
 Der Gemeindepräsident ist aufgrund des Zivilgesetzbuches zuständig in folgenden Fällen:
 
@@ -101,7 +116,7 @@ Der Gemeindepräsident ist aufgrund des Zivilgesetzbuches zuständig in folgende
 - b) Anordnung der Versteigerung gefundener Sachen (Art. 721 ZGB)
 - c) Überwachung der Auslosung bei Anleihenstiteln (Art. 882 ZGB)
 
-###### § 4[^5] II. Vormundschaftsbehörde
+###### § 4[^6] II. Vormundschaftsbehörde
 
 <sup>1</sup> Die Vormundschaftsbehörde besteht aus 3 bis 5 Mitgliedern, die der Gemeinderat aus seiner Mitte wählt.
 
@@ -109,10 +124,10 @@ Der Gemeindepräsident ist aufgrund des Zivilgesetzbuches zuständig in folgende
 
 - a) Eltern- und Kindesrecht (§ 24)
 - b) Vormundschaftsrecht (§ 28)
+- c) Fürsorgerische Freiheitsentziehung (§ 36a)
+- d) Erbrecht (§ 38, § 40 und § 49)
 
-### c) Fürsorgerische Freiheitsentziehung (§ 36a) d) Erbrecht (§ 38, § 40 und § 49)
-
-###### § 5[^6] III. Gemeinderat
+###### § 5[^7] III. Gemeinderat
 
 Der Gemeinderat ist aufgrund des Zivilgesetzbuches zuständig in folgenden Fällen:
 
@@ -124,20 +139,21 @@ Der Gemeinderat ist aufgrund des Zivilgesetzbuches zuständig in folgenden Fäll
 - f) Anfechtung der Adoption (Art. 269a Abs. 1 ZGB)
 - g) amtliches Begehren um Verschollenerklärung (Art. 550 ZGB)
 
-###### § 6[^7] IV. Departement des Regierungsrates
+###### § 6[^8] IV. Departement des Regierungsrates
 
 <sup>1</sup> Das vom Regierungsrat bezeichnete Departement ist zuständig für folgende Fälle:
 
 - a) Namensänderung (Art. 30 ZGB)
 - b) Erhebung der Eheungültigkeitsklage (Art. 106 Abs. 1 ZGB)
+- c) Erhebung der Klage auf Ungültigkeit der eingetragenen Partnerschaft (Art. 9 Abs. 2 PartG).
 
-<sup>2</sup> Es ist Zentrale Behörde nach Art. 3 Bundesgesetz zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutze des Kindes bei internationalen Adoptionen vom 22. Juni 2001 (BG-HAÜ)[^8] und überdies zuständig in folgenden Fällen:
+<sup>2</sup> Es ist Zentrale Behörde nach Art. 3 Bundesgesetz zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutze des Kindes bei internationalen Adoptionen vom 22. Juni 2001 (BG-HAÜ)[^9] und überdies zuständig in folgenden Fällen:
 
 - a) Aussprechung der Adoption (Art. 268 Abs. 1 ZGB)
 - b) Bewilligung zur Aufnahme von Pflegekindern zwecks späterer Adoption sowie Aufsicht über diese Pflegeverhältnisse (Art. 316 Abs. 1<sup>bis</sup> ZGB)
 - c) beratende Unterstützung der Adoptierten bei Nachforschungen über die Personalien ihrer leiblichen Eltern (Art. 268c ZGB)
 
-###### § 7[^9] V. Regierungsrat
+###### § 7[^10] V. Regierungsrat
 
 <sup>1</sup> Der Regierungsrat ist vormundschaftliche Aufsichtsbehörde (Art. 361 ZGB) und beurteilt Beschwerden gegen Verfügungen und Entscheide der Vormundschaftsbehörde.
 
@@ -148,14 +164,14 @@ Der Gemeinderat ist aufgrund des Zivilgesetzbuches zuständig in folgenden Fäll
 - a) Anhebung der Klage auf Auflösung eines Vereins wegen widerrechtlichen oder unsittlichen Zwecken (Art. 78 ZGB)
 - d) Ermächtigung von Geldinstituten und Genossenschaften zur Annahme von Viehverpfändung (Art. 885 ZGB)
 
-###### § 8[^10] VI. Verwaltungsgericht
+###### § 8[^11] VI. Verwaltungsgericht
 
 Das Verwaltungsgericht beurteilt:
 
 - a) Beschwerden gegen die Anordnung der fürsorgerischen Freiheitsentziehung, gegen die Zurückbehaltung in einer Anstalt und die Abweisung von Entlassungsgesuchen (Art. 397d ZGB)
 - b) Haftungsklagen gegen den Kanton im Sinne von Art. 46 ZGB, 429a ZGB und 955 ZGB.
 
-###### § 8a[^11] VII. Zentralschweizer BVG- und Stiftungsaufsicht
+###### § 8a[^12] VII. Zentralschweizer BVG- und Stiftungsaufsicht
 
 Die Zentralschweizer BVG- und Stiftungsaufsicht ist zuständig:
 
@@ -170,11 +186,11 @@ Die Zentralschweizer BVG- und Stiftungsaufsicht ist zuständig:
 
 ### a) Öffentliche Beurkundung
 
-###### § 9[^12] I. Begriff und Gegenstand
+###### § 9[^13] I. Begriff und Gegenstand
 
 Öffentliche Beurkundung ist die Aufzeichnung rechtserheblicher Tatsachen oder rechtsgeschäftlicher Erklärungen durch eine gemäss § 10 dazu befugte Person, in der vorgeschriebenen Form und dem dafür vorgesehenen Verfahren. Darunter fallen die Beurkundung individueller Erklärungen, die Protokollierung veranstaltungsgebundener Erklärungen sowie die Beurkundung bestehender Tatsachen.
 
-###### § 10[^13] II. Zuständigkeit
+###### § 10[^14] II. Zuständigkeit
 
 Für die öffentliche Beurkundung sind zuständig:
 
@@ -184,11 +200,11 @@ Für die öffentliche Beurkundung sind zuständig:
 
 ### b) Amtliche Beglaubigung
 
-###### § 11[^14] I. Begriff
+###### § 11[^15] I. Begriff
 
 Die amtliche Beglaubigung besteht in der Bescheinigung der Beglaubigungsperson über die Echtheit einer Unterschrift oder eines Handzeichens, die Übereinstimmung einer Abschrift, eines Auszuges oder einer andern Wiedergabe mit dem vorgelegten Schriftstück sowie die korrekte Vornahme einer Übersetzung.
 
-###### § 12[^15] II. Zuständigkeit
+###### § 12[^16] II. Zuständigkeit
 
 Für die Vornahme von Beglaubigungen sind die Urkundspersonen gemäss § 10, der Staatsschreiber und die vom Regierungsrat bezeichneten Mitarbeiter der Staatskanzlei, der Staatsarchivar, die Gerichtsschreiber der schwyzerischen Gerichte sowie die Untersuchungsrichter zuständig.
 
@@ -200,11 +216,11 @@ Für die Vornahme von Beglaubigungen sind die Urkundspersonen gemäss § 10, der
 
 <sup>2</sup> Der Kantonsrat ordnet das Verfahren.
 
-###### § 14[^16] II. Ausstand
+###### § 14[^17] II. Ausstand
 
 Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgrund gemäss den Bestimmungen der Gerichtsordnung, ausgenommen § 52 Abs. 1 Bst. a für Verwandte 4. Grades, Bst. d und Abs. 2, vorliegt. Für die Beurkundung von Grundstückgeschäften gelten auch die Ablehnungsgründe gemäss § 53 der Gerichtsordnung.
 
-###### § 15[^17]
+###### § 15[^18]
 
 ### d) Veröffentlichung
 
@@ -216,7 +232,7 @@ Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgr
 
 # 2. Abschnitt: Personenrecht
 
-###### § 17[^18] I. Zivilstandswesen
+###### § 17[^19] I. Zivilstandswesen
 
 Der Regierungsrat ordnet das Zivilstandswesen.
 
@@ -236,7 +252,7 @@ Bestehende Allmendgenossenschaften und ähnliche Körperschaften im Sinne von Ar
 
 <sup>2</sup> Die Änderung der Statuten unterliegt der Genehmigung durch den Regierungsrat.
 
-###### § 20[^19] 3. Anfechtung von Beschlüssen
+###### § 20[^20] 3. Anfechtung von Beschlüssen
 
 Jedes Mitglied kann Beschlüsse der Genossenversammlung, die Gesetze oder Statuten verletzen oder ein wohlerworbenes Recht aufheben oder beeinträchtigen, innert zehn Tagen seit der Beschlussfassung nach den Vorschriften über die Verwaltungsrechtspflege beim Verwaltungsgericht anfechten.
 
@@ -250,27 +266,27 @@ Der Regierungsrat ordnet die Stiftungsaufsicht.
 
 # 3. Abschnitt: Familienrecht
 
-### a) Eherecht[^20]
+### a) Eherecht[^21]
 
-###### § 22a[^21] I. Kinder
+###### § 22a[^22] I. Kinder
 
 <sup>1</sup> Die Vormundschaftsbehörde bezeichnet auf Anordnung des Gerichtes zur Vertretung der Kinder im Prozess einen Beistand.
 
 <sup>2</sup> Für die Vertretungskosten kann eine Entschädigung zugesprochen werden.
 
-###### § 22b[^22] II. Inkassohilfe
+###### § 22b[^23] II. Inkassohilfe
 
 <sup>1</sup> Die Fürsorgebehörde am Wohnsitz der berechtigten Person leistet auf Gesuch hin der berechtigten Person bei der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und in der Regel unentgeltlich Inkassohilfe (Art. 131 ZGB).
 
 <sup>2</sup> Die Gemeinden können diese Aufgabe gemeinsam durchführen oder geeigneten privaten Stellen übertragen.
 
-###### § 23[^23] III. Ehe- und Familienberatungsstellen
+###### § 23[^24] III. Ehe- und Familienberatungsstellen
 
 Die Ehe- und Familienberatung wird den besonderen Spezialdiensten gemäss § 13 des Gesetzes über die Sozialhilfe übertragen.
 
 ### b) Eltern- und Kindesrecht
 
-###### § 24[^24] I. Zuständigkeit der Vormundschaftsbehörde
+###### § 24[^25] I. Zuständigkeit der Vormundschaftsbehörde
 
 <sup>1</sup> Die Vormundschaftsbehörde der Wohngemeinde ist zuständig, wo ihr das Zivilgesetzbuch eine Aufgabe zuweist.
 
@@ -305,7 +321,7 @@ Die Vormundschaftsbehörde schreitet in den Fällen von Art. 307-310, 324 und 32
 
 Die Vormundschaftsbehörde ist zuständig in Entmündigungs- und Vormundschaftssachen.
 
-###### § 28[^25] 2. Aufgaben
+###### § 28[^26] 2. Aufgaben
 
 Die Vormundschaftsbehörde ist insbesondere zuständig zur:
 
@@ -360,15 +376,15 @@ Für die Versteigerung von beweglichen Sachen (Art. 400 ZGB) und von Grundstück
 
 Für Schaden, den ein Vormund, ein Beistand, ein Beirat oder Mitglieder der Vormundschaftsbehörde rechtswidrig verursachen, haftet zunächst die beteiligte Gemeinde, erst nach dieser der Kanton.
 
-### d) Fürsorgerische Freiheitsentziehung[^26]
+### d) Fürsorgerische Freiheitsentziehung[^27]
 
-###### § 36a[^27] Zuständigkeit: – 1. Zur Anordnung im allgemeinen
+###### § 36a[^28] Zuständigkeit: – 1. Zur Anordnung im allgemeinen
 
 <sup>1</sup> Die Vormundschaftsbehörde ist zuständig für die Anordnung der fürsorgerischen Freiheitsentziehung (Art. 310 in Verbindung mit Art. 314a, Art. 397a Abs. 1, Art. 405a ZGB).
 
 <sup>2</sup> Über die Anstaltseinweisung einer psychisch kranken Person entscheidet die Vormundschaftsbehörde unter Beizug eines Arztes (Art. 397e Ziffer 5 ZGB).
 
-###### § 36b[^28] 2. Bei Gefahr im Verzuge
+###### § 36b[^29] 2. Bei Gefahr im Verzuge
 
 <sup>1</sup> Liegt Gefahr im Verzuge, ist jeder in der Schweiz zur selbständigen Berufsausübung zugelassene Arzt befugt, die fürsorgerische Freiheitsentziehung anzuordnen (Art. 314a Abs. 3, Art. 397b Abs. 2 ZGB).
 
@@ -376,7 +392,7 @@ Für Schaden, den ein Vormund, ein Beistand, ein Beirat oder Mitglieder der Vorm
 
 <sup>3</sup> Der Arzt, der eine fürsorgerische Freiheitsentziehung anordnet, benachrichtigt die Vormundschaftsbehörde, wenn die eingewiesene Person entmündigt ist oder für eine mündige Person weitere vormundschaftliche Massnahmen zu treffen sind (Art. 397c ZGB).
 
-###### § 36c[^29] 3. Zur Entlassung
+###### § 36c[^30] 3. Zur Entlassung
 
 <sup>1</sup> Hat die Vormundschaftsbehörde die Unterbringung oder Zurückbehaltung in einer Anstalt angeordnet, entscheidet sie auch über die Entlassung (Art. 397b Abs. 3 ZGB). Sie zieht einen Bericht der Anstaltsleitung bei.
 
@@ -594,7 +610,7 @@ Der Kantonsrat erlässt auf dem Verordnungsweg Vorschriften über den Natur- und
 
 <sup>2</sup> Können Bodenverbesserungen nur gemeinschaftlich in zweckmässiger Weise durchgeführt und unterhalten werden und hat die Mehrheit der beteiligten Grundeigentümer, denen zugleich mehr als die Hälfte des einbezogenen Bodens gehört, dem Unternehmen zugestimmt, so sind die übrigen Grundeigentümer zum Beitritt verpflichtet.
 
-<sup>3</sup> Im übrigen ordnet der Kantonsrat das Verfahren.
+<sup>3</sup> Im Übrigen ordnet der Kantonsrat das Verfahren.
 
 ### e) Wasserrecht
 
@@ -612,9 +628,9 @@ Soweit sie das Wasserrechtsgesetz nicht als öffentlich erklärt, sind Quellen u
 
 Wassermangel trifft zuerst die jüngste oder, wenn das Alter nicht feststeht, die unterste Anlage.
 
-### f) Bergregal und Untergrund[^30]
+### f) Bergregal und Untergrund[^31]
 
-###### § 72[^31] Hoheit
+###### § 72[^32] Hoheit
 
 <sup>1</sup> Die Verfügung über Bodenschätze, insbesondere über die Vorkommen von Erzen, Kohle, Erdgas und anderen Kohlenwasserstoffen sowie über Salzlagerstätten steht dem Kanton als Regal zu.
 
@@ -650,7 +666,7 @@ Schätzungsorgan ist die kantonale Güterschätzungskommission.
 
 <sup>2</sup> Der Kantonsrat erlässt darüber eine Verordnung. Darin hat er den Regierungsrat zu ermächtigen, mit den im Kanton arbeitenden Versicherungsgesellschaften entsprechende Vereinbarungen abzuschliessen.
 
-###### § 77a[^32] IV. Gesetzliche Grundpfandrechte
+###### § 77a[^33] IV. Gesetzliche Grundpfandrechte
 
 <sup>1</sup> Gesetzliche Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung im Grundbuch. Sie erlöschen jedoch, wenn sie nicht innerhalb eines Jahres nach der Fälligkeit der Forderung eingetragen werden.
 
@@ -668,7 +684,7 @@ Schätzungsorgan ist die kantonale Güterschätzungskommission.
 
 ### i) Grundbuch
 
-###### § 79[^33] I. Allgemeines
+###### § 79[^34] I. Allgemeines
 
 <sup>1</sup> Das Grundbuch wird nach politischen Gemeinden angelegt.
 
@@ -699,7 +715,7 @@ Schätzungsorgan ist die kantonale Güterschätzungskommission.
 
 <sup>3</sup> Der Kantonsrat kann die Einteilung der Notariatskreise ändern oder neue Kreise errichten.
 
-###### § 82[^34] IV. Notar
+###### § 82[^35] IV. Notar
 
 <sup>1</sup> Als Notar ist wählbar, wer das schwyzerische Rechtsanwaltspatent besitzt oder die Prüfung für Notare bestanden hat. Das Kantonsgericht erlässt das Prüfungsreglement.
 
@@ -707,7 +723,7 @@ Schätzungsorgan ist die kantonale Güterschätzungskommission.
 
 <sup>3</sup> Der Bezirksrat wählt den Notar. Fehlt es an einer gesetzlichen Regelung des Bezirkes, so setzt der Bezirksrat die Art der Entlöhnung fest und regelt die gegenseitigen Rechte und Pflichten im Verhältnis zwischen Bezirk und Notar.
 
-###### § 83[^35] V. Stellvertretung
+###### § 83[^36] V. Stellvertretung
 
 <sup>1</sup> Der zuständige Bezirksrat bezeichnet für jeden Notariatskreis einen oder mehrere Stellvertreter.
 
@@ -715,17 +731,17 @@ Schätzungsorgan ist die kantonale Güterschätzungskommission.
 
 <sup>3</sup> Ist auch der Stellvertreter verhindert, so bestimmt der Bezirksammann für besondere Fälle eine andere, als Notar wahlfähige Person.
 
-###### § 84[^36] VI. Versicherung
+###### § 84[^37] VI. Versicherung
 
 Der Bezirksrat hat für Schäden, die Dritte durch die Amtsausübung des Notars und seiner Hilfspersonen erleiden und für die der Bezirk einstehen muss, eine angemessene Haftpflichtversicherung abzuschliessen.
 
-###### § 85[^37] VII. Unterzeichnung der Pfandtitel
+###### § 85[^38] VII. Unterzeichnung der Pfandtitel
 
 <sup>1</sup> Gülten und Schuldbriefe sind vom Notar zu unterzeichnen (Art. 857 Abs. 2 ZGB).
 
 <sup>2</sup> Der Unterzeichner bestätigt mit seiner Unterschrift, dass die Angaben der Titel mit dem Grundbuch übereinstimmen.
 
-###### § 86[^38] VIII. Aufsicht
+###### § 86[^39] VIII. Aufsicht
 
 <sup>1</sup> Das Kantonsgericht übt die Fachaufsicht und der Bezirksrat die Dienstaufsicht über die Notare aus.
 
@@ -749,9 +765,9 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 ###### § 89 III. Abänderung geltender Erlasse
 
-<sup>1</sup> Geltende Erlasse werden gemäss Anhang, welcher Bestandteil dieses Gesetzes ist, abgeändert.[^39]
+<sup>1</sup> Geltende Erlasse werden gemäss Anhang, welcher Bestandteil dieses Gesetzes ist, abgeändert.[^40]
 
-<sup>2</sup> Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze an.[^40]
+<sup>2</sup> Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze an.[^41]
 
 ###### § 90 IV. Aufhebung geltenden Rechts
 
@@ -759,10 +775,10 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches im Kanton Schwyz, vom 29. November 1910,[^41]
-- b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910 betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9. September 1911,[^42]
-- c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911,[^43]
-- d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember 1977.[^44]
+- a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches im Kanton Schwyz, vom 29. November 1910,[^42]
+- b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910 betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9. September 1911,[^43]
+- c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911,[^44]
+- d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember 1977.[^45]
 
 ###### § 91 V. Beschränkte dingliche Rechte des bisherigen Privatrechtes – 1. Zehnten, Grundzinse und Grunddienstbarkeiten
 
@@ -784,27 +800,27 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Das Konzeptprotokoll und das Handänderungsprotokoll für die Handänderungen und das Konzeptprotokoll sowie das Hypothekenprotokoll für das Hypothekarwesen der bisherigen Grundbuchordnung sind dem Tagebuch des neuen Rechtes gleichgestellt, ebenso das bisherige Grundbuch für die Handänderungen und für das Hypothekarwesen dem Hauptbuch des neuen Rechtes.
 
-###### § 94[^45] VII. Eidgenössisches Grundbuch
+###### § 94[^46] VII. Eidgenössisches Grundbuch
 
 Mit der Einführung des Eidgenössischen Grundbuches in einer Gemeinde treten die in den §§ 91-93 enthaltenen Übergangsbestimmungen ausser Kraft.
 
-###### § 95[^46] VIII. Güterrechtsregister
+###### § 95[^47] VIII. Güterrechtsregister
 
 Das Güterrechtsregister wird beim Handelsregisteramt aufbewahrt.
 
-###### § 96[^47] IX. Verfahrensregelung
+###### § 96[^48] IX. Verfahrensregelung
 
 <sup>1</sup> Die nach bisherigem Recht zuständigen Instanzen führen jene Verfahren zu Ende, die bei Inkrafttreten dieses Gesetzes bei ihnen rechtshängig sind. Vorbehalten bleiben erstinstanzlich hängige Ungültigkeits-, Scheidungs- und Trennungsverfahren, die formlos und von Amtes wegen an die zuständige Instanz überwiesen werden; den Parteien wird Frist angesetzt, um neue Anträge, Tatsachen und Beweismittel vorzubringen.
 
 <sup>2</sup> Verfügungen und Entscheide, die nach Inkrafttreten dieses Gesetzes eröffnet werden, können an die nach neuem Recht zuständigen Rechtsmittelinstanz weitergezogen werden.
 
-###### § 97[^48] X. Volksabstimmung, Inkraftsetzung
+###### § 97[^49] X. Volksabstimmung, Inkraftsetzung
 
 <sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten und Genehmigung durch den Bundesrat[^49] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten und Genehmigung durch den Bundesrat[^50] in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^50]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^51]
 
 ## Übergangsbestimmung zur Änderung vom 24. Mai 2000
 
@@ -816,53 +832,54 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 
 <sup>2</sup> Der Regierungsrat erlässt weitere Regelungen.
 
-[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478) und vom 16. Februar 2005 (GS 21-7).
+[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7) und vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b).
 [^2]: Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein (Abl 1978 1075); Änderung vom 4. Februar 1998 in der Volksabstimmung vom 1. Juli 2000 mit 18 117 Ja gegen 7100 Nein.
-[^3]: Abs. 1 Ziffer 1 Bst. a-c Fassung vom 7. März 1985, Bst. d Fassung vom und Bst. e aufgehoben am 27. Oktober 1999; Ziffer 2 Bst. a-l Fassung vom und Bst. m und n aufgehoben am 27. Oktober 1999; Ziffer 3 Bst. a aufgehoben und Ziffer 4 Bst. g Fassung vom 14. Mai 1987. Abs. 2 Bst . a, b und c (neu) Fassung vom 27. Oktober 1999.
-[^4]: Bst. a aufgehoben am 27. Oktober 1999.
-[^5]: Abs. 2 in der Fassung vom 30. November 1983.
-[^6]: Bst. b und c aufgehoben am 27. Oktober 1999.
-[^7]: Fassung vom 17. Dezember 2003.
-[^8]: SR 211.221.31.
-[^9]: Abs. 2 in der Fassung vom 17. Dezember 2003; Abs. 3 Bst. b und c aufgehoben am 16. Februar 2005.
-[^10]: Fassung vom 27. Oktober 1999.
-[^11]: Neu eingefügt am 16. Februar 2005.
-[^12]: Fassung vom 24. Mai 2000.
-[^13]: Bst. b in der Fassung vom 26. Oktober 1994; Bst. a und c in der Fassung vom 24. Mai 2000.
-[^14]: Fassung vom 24. Mai 2000.
+[^3]: Abs. 1 Einleitung in der Fassung vom 22. November 2006; Ziffer 1 Bst. a-c in der Fassung vom 7. März 1985, Bst. d in der Fassung vom und Bst. e aufgehoben am 27. Oktober 1999; Ziffer 2 Bst. a-l in der Fassung vom und Bst. m und n aufgehoben am 27. Oktober 1999; Ziffer 3 Bst. a aufgehoben; Ziffer 4 Bst. g in der Fassung vom 14. Mai 1987 und Ziffer 5 Bst. a – i neu eingefügt am 22. November 2006. Abs. 2 Bst . a, b und c (neu) in der Fassung vom 27. Oktober 1999 sowie Bst. d neu eingefügt am 22. November 2006..
+[^4]: SR 211.231.
+[^5]: Bst. a aufgehoben am 27. Oktober 1999.
+[^6]: Abs. 2 in der Fassung vom 30. November 1983.
+[^7]: Bst. b und c aufgehoben am 27. Oktober 1999.
+[^8]: Fassung vom 17. Dezember 2003; Abs. 1 Bst. c neu eingefügt am 22. November 2006.
+[^9]: SR 211.221.31.
+[^10]: Abs. 2 in der Fassung vom 17. Dezember 2003; Abs. 3 Bst. b und c aufgehoben am 16. Februar 2005.
+[^11]: Fassung vom 27. Oktober 1999.
+[^12]: Neu eingefügt am 16. Februar 2005.
+[^13]: Fassung vom 24. Mai 2000.
+[^14]: Bst. b in der Fassung vom 26. Oktober 1994; Bst. a und c in der Fassung vom 24. Mai 2000.
 [^15]: Fassung vom 24. Mai 2000.
 [^16]: Fassung vom 24. Mai 2000.
-[^17]: Aufgehoben am 26. Oktober 1994.
-[^18]: Abs. 2 aufgehoben am 27. Oktober 1999.
-[^19]: Fassung vom 14. Mai 1987.
-[^20]: Fassung vom 27. Oktober 1999.
-[^21]: Neu eingefügt am 27. Oktober 1999.
+[^17]: Fassung vom 24. Mai 2000.
+[^18]: Aufgehoben am 26. Oktober 1994.
+[^19]: Abs. 2 aufgehoben am 27. Oktober 1999.
+[^20]: Fassung vom 14. Mai 1987.
+[^21]: Fassung vom 27. Oktober 1999.
 [^22]: Neu eingefügt am 27. Oktober 1999.
-[^23]: Fassung vom 14. Mai 1987 und Überschrift Fassung vom 27. Oktober 1999.
-[^24]: Abs. 2 Bst. e, f und i Fassung vom 27. Oktober 1999 und Bst. k Fassung vom 17. Dezember 2003.
-[^25]: Fassung vom 30. November 1983.
+[^23]: Neu eingefügt am 27. Oktober 1999.
+[^24]: Fassung vom 14. Mai 1987 und Überschrift Fassung vom 27. Oktober 1999.
+[^25]: Abs. 2 Bst. e, f und i Fassung vom 27. Oktober 1999 und Bst. k Fassung vom 17. Dezember 2003.
 [^26]: Fassung vom 30. November 1983.
 [^27]: Fassung vom 30. November 1983.
 [^28]: Fassung vom 30. November 1983.
 [^29]: Fassung vom 30. November 1983.
-[^30]: Fassung vom 4. Februar 1998.
-[^31]: Fassung vom 4. Februar 1998; Abs. 3 neu.
-[^32]: Neu eingefügt am 26. Oktober 1994.
-[^33]: Abs. 3 neu eingefügt am 28. Mai 2003.
-[^34]: Abs. 3 in der Fassung vom 24. Mai 2000.
-[^35]: Abs. 1 in der Fassung vom 24. Mai 2000.
-[^36]: Neu eingefügt am 24. Mai 2000.
-[^37]: Fassung vom 26. Oktober 1994; Überschrift in der Fassung vom 24. Mai 2000.
-[^38]: Abs. 1 und 2 in der Fassung vom 14. Mai 1987.
-[^39]: In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
-[^40]: Abl 1979 741.
-[^41]: GS 7-16.
-[^42]: GS 7-160.
-[^43]: GS 7-203.
-[^44]: GS 16-871.
-[^45]: § 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
-[^46]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
-[^47]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
-[^48]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
-[^49]: Vom Bundesrat am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
-[^50]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435) und vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675).
+[^30]: Fassung vom 30. November 1983.
+[^31]: Fassung vom 4. Februar 1998.
+[^32]: Fassung vom 4. Februar 1998; Abs. 3 neu.
+[^33]: Neu eingefügt am 26. Oktober 1994.
+[^34]: Abs. 3 neu eingefügt am 28. Mai 2003.
+[^35]: Abs. 3 in der Fassung vom 24. Mai 2000.
+[^36]: Abs. 1 in der Fassung vom 24. Mai 2000.
+[^37]: Neu eingefügt am 24. Mai 2000.
+[^38]: Fassung vom 26. Oktober 1994; Überschrift in der Fassung vom 24. Mai 2000.
+[^39]: Abs. 1 und 2 in der Fassung vom 14. Mai 1987.
+[^40]: In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
+[^41]: Abl 1979 741.
+[^42]: GS 7-16.
+[^43]: GS 7-160.
+[^44]: GS 7-203.
+[^45]: GS 16-871.
+[^46]: § 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
+[^47]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
+[^48]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
+[^49]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
+[^50]: Vom Bundesrat am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
+[^51]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675) und vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51).
