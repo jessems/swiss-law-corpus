@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/122796/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -192,7 +192,7 @@ les commissions, dans la mesure où elles ont un pouvoir décisionnel, et [Ancie
 
 f
 
-le personnel habilité à représenter la commune.[Anciennes lettres d et e]
+le personnel habilité à représenter la commune. [Anciennes lettres d et e]
 
 3 Le règlement d'organisation fixe les conditions auxquelles des tiers peuvent agir en qualité d'organes
 
@@ -379,8 +379,8 @@ s'applique par analogie au statut de leur personnel.
 3.7 Institution des organes
 Art. 33
 Procédure électorale
-Les communes fixent dans leur règlement d'organisation les grandes lignes de la procédure applicable aux
-élections en respectant le droit supérieur.
+Les communes fixent dans leur règlement d'organisation les grandes lignes de la procédure applicable
+aux élections en respectant le droit supérieur.
 Art. 34
 Durée du mandat
 1 Les communes fixent la durée du mandat de leurs organes, dans la mesure où ceux-ci sont élus pour
@@ -456,15 +456,21 @@ les parents et alliés en ligne directe,
 
 b
 
-les frères et sœurs germains, utérins ou consanguins,
+les frères et sœurs germains, utérins et consanguins, [Teneur du 8. 9. 2005]
 
 c
 
-les époux.
+les époux et [Teneur du 8. 9. 2005]
+
+d
+
+les personnes liées par un partenariat enregistré ou menant de fait une vie de couple. [Introduite
+le 8. 9. 2005]
 
 2 Ne sont pas éligibles au sein des organes de vérification des comptes les parents et alliés en ligne
 
-directe, les frères et sœurs germains, utérins ou consanguins, ou les époux de membres
+directe, les frères et soe urs germains, utérins ou consanguins, les époux ou les partenaires enregistrés
+des membres [Alinéa 2 selon teneur du 8. 9. 2005]
 a
 
 du conseil communal,
@@ -477,6 +483,7 @@ c
 
 du personnel communal.
 
+ni les personnes menant de fait une vie de couple avec ces membres.
 3.8 Représentation des minorités
 Art. 38
 Principe
@@ -499,9 +506,9 @@ aux élections au sein des paroisses et des paroisses générales.
 
 Art. 40
 Minorités politiques
-Sont réputés minorités politiques les groupes d'électeurs et d'électrices constitués en associations au sens
-de l'article 60 du Code civil suisse [RS 210] qui ont pour but une activité politique et font valoir leur droit à
-la représentation.
+Sont réputés minorités politiques les groupes d'électeurs et d'électrices constitués en associations au
+sens de l'article 60 du Code civil suisse [RS 210] qui ont pour but une activité politique et font valoir leur
+droit à la représentation.
 Art. 41
 Droit de proposition
 1 Les minorités peuvent proposer elles-mêmes leurs représentants et représentantes. La majorité peut
@@ -510,7 +517,6 @@ exiger une double candidature.
 2 Les minorités peuvent faire valoir leurs droits à la représentation ou revendiquer une représentation
 
 accrue
-
 a
 
 lorsque des élections ordinaires de renouvellement ont lieu ou
@@ -596,9 +602,9 @@ Si un organe est élu par un autre organe, le droit de la minorité à la repré
 élire se détermine en fonction du nombre de suffrages de parti qu'elle a recueillis lors de la dernière
 constitution de l'organe électoral, et à défaut de suffrages de parti, selon la proportion du nombre de
 sièges de la minorité au sein de l'organe électoral par rapport au nombre total de sièges de ce dernier.
+
 Art. 45
 4. Extension du droit à la représentation
-
 Le règlement d'organisation de la commune peut étendre le droit des minorités à la représentation.
 Art. 46
 Procédure
@@ -626,16 +632,16 @@ Obligation de se récuser
 1 Quiconque possède un intérêt personnel direct dans une affaire a l'obligation de se récuser lorsqu'elle
 
 est traitée.
-2 Ont également l'obligation de se récuser
+2 Ont également l’obligation de se récuser ceux qui sont liés à une personne dont l’intérêt personnel direct
 
+dans une affaire est touché [Alinéa 2 selon teneur du 8. 9. 2005]
 a
 
-les parents énumérés à l'article 37, 1er alinéa,
+au sens de l’article 37, alinéa 1 ou
 
 b
 
-les représentants et représentantes légaux, statutaires ou contractuels des personnes dont
-l'intérêt personnel direct est touché.
+par leur mandat de représentants légaux, statutaires ou contractuels.
 
 3 Il n'y a pas d'obligation de se récuser
 
@@ -672,9 +678,9 @@ leurs tâches dans les limites du droit supérieur.
 appelés ordonnances.
 Art. 51
 Règlement d'organisation
-Le règlement d'organisation (règlement communal) fixe dans les grandes lignes l'organisation communale,
-les compétences et la participation du corps électoral.
 
+Le règlement d'organisation (règlement communal) fixe dans les grandes lignes l'organisation
+communale, les compétences et la participation du corps électoral.
 Art. 52
 Compétence
 1 Les communes fixent les compétences législatives de leurs organes dans les limites du droit supérieur.
@@ -731,10 +737,10 @@ Dispositions pénales
 1 Les communes peuvent, dans leurs actes législatifs, prévoir des amendes pour en assurer l'application,
 
 pour autant qu'aucune disposition pénale fédérale ou cantonale ne s'y oppose.
+
 2 Le montant maximum de l'amende est de 5000 francs pour les infractions aux règlements et de 2000
 
 francs pour les infractions aux ordonnances.
-
 Art. 59
 2. Compétence
 1 Les amendes sont prononcées par les organes communaux que désignent les actes législatifs.
@@ -870,9 +876,9 @@ bénéfice d'une habilitation.
 
 résultant de la violation intentionnelle ou par négligence de leur devoir.
 Art. 73
+
 Equilibre des finances
 1 Le budget est établi de manière à ce que les finances de la commune soient équilibrées.
-
 2 Un excédent de charges peut être budgété s'il est couvert par la fortune nette, ou si le découvert qui en
 
 résulte peut vraisemblablement être compensé conformément à l'article 74.
@@ -1015,6 +1021,7 @@ Art. 83
 
 consulter le dossier, de requérir des moyens de preuve et de s'exprimer sur l'affaire. Pour le surplus, la loi
 sur la procédure et la juridiction administratives est applicable.
+
 2 Pendant la procédure de révocation, la personne concernée est suspendue dans l'exercice de ses
 
 fonctions.
@@ -1086,6 +1093,7 @@ ordonner les mesures indispensables à la place des organes communaux défaillan
 d'autres mesures ou d'instituer une administration extraordinaire.
 Art. 90
 4. Mesures du Conseil-exécutif
+
 Le Conseil-exécutif peut, sur demande du service cantonal compétent ou d'office,
 a
 
@@ -1211,8 +1219,8 @@ personne ayant le droit de vote dans la commune est en outre légitimée à reco
 participé à la procédure de première instance.
 Art. 101
 c Délai
-Le délai de recours est de dix jours en matière électorale et, dans les autres cas, de 30 jours à compter de
-la notification de la décision sur recours rendue par le préfet ou la préfète.
+Le délai de recours est de dix jours en matière électorale et, dans les autres cas, de 30 jours à compter
+de la notification de la décision sur recours rendue par le préfet ou la préfète.
 Art. 102
 Recours contre les décisions de l'autorité de surveillance
 Les décisions rendues par le service cantonal compétent en sa qualité d'autorité de surveillance sont
@@ -1222,11 +1230,11 @@ Représentation de la commune
 Lorsque le recours vise un arrêté ou une élection émanant du corps électoral ou du parlement communal,
 le conseil communal représente la commune dans la procédure, à moins que le parlement ne fixe
 différemment sa représentation dans le cas de recours contre les arrêtés ou élections lui incombant.
+
 Art. 104
 Voies de droit internes à la commune
-
-Sauf disposition contraire du règlement d'organisation, l'organe communal compétent statue définitivement
-au niveau communal.
+Sauf disposition contraire du règlement d'organisation, l'organe communal compétent statue
+définitivement au niveau communal.
 Art. 105
 Dépens
 En procédure de recours en matière communale, la commune n'a en règle générale pas droit au
@@ -1340,7 +1348,6 @@ Statut juridique
 
 mêmes tâches; elle administre en outre les biens de bourgeoisie conformément à leur destination.
 Art. 120
-
 Fortune
 1 La fortune des communes qui ont fusionné en une commune mixte après le 1er janvier 1918 est passée
 
@@ -1409,7 +1416,6 @@ dernière et de la commune générale.
 prononce la suppression de cette dernière lorsqu'il n'y a plus de raisons suffisantes à son maintien ou
 qu'elle n'exerce pas correctement ses attributions. Les communes concernées seront préalablement
 entendues.
-
 5. Paroisses et paroisses générales
 Art. 126
 Principe
@@ -1473,11 +1479,11 @@ Statut juridique
 1 Dans le cadre des tâches qui lui sont attribuées, le syndicat de communes exerce les droits et assume
 
 les obligations des communes qui lui sont affiliées.
+
 2 Il peut percevoir des émoluments ou des contributions pour les tâches qu'il accomplit.
 3 Il ne peut percevoir aucun impôt.
 
 Art. 132
-
 Compétences
 1 Sauf disposition contraire du règlement d'organisation de la commune, le corps électoral se prononce
 
@@ -1549,11 +1555,11 @@ Equilibre des finances
 1 Le délai d'amortissement du découvert au sens de l'article 74 commence à courir dès l'entrée en vigueur
 
 de la présente loi.
+
 2 Le Conseil-exécutif établit dans un délai d'un an un plan d'assainissement contraignant avec toute
 
 commune ayant un découvert au moment de l'entrée en vigueur de la présente loi.
 Art. 138
-
 Adaptation des prescriptions communales
 1 Les communes adaptent leurs prescriptions à la présente loi dans un délai de cinq ans.
 2 L'interdiction de restreindre l'éligibilité par le biais des limites d'âge (art. 35, al. 4) est applicable dès
@@ -1663,3 +1669,6 @@ Modifications
 ROB 05–14; en vigueur dès le 1. 5. 2005
 16.9.2004 L
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007

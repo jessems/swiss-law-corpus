@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/122796/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -463,15 +463,21 @@ Verwandte und Verschwägerte in gerader Linie,
 
 b
 
-voll- und halbbürtige Geschwister und
+voll- und halbbürtige Geschwister; [Fassung vom 8. 9. 2005]
 
 c
 
-Ehepaare.
+Ehepaare und [Fassung vom 8. 9. 2005]
+
+d
+
+Personen, die zusammen in eingetragener Partnerschaft oder faktischer Lebensgemeinschaft
+leben. [Eingefügt am 8. 9. 2005]
 
 2 Nicht in ein Rechnungsprüfungsorgan wählbar ist, wer in gerader Linie verwandt oder verschwägert,
 
-voll- oder halbbürtig verschwistert oder verheiratet ist mit
+voll- oder halbbürtig verschwistert, verheiratet, durch eingetragene Partnerschaft oder faktische
+Lebensgemeinschaft verbunden ist mit [Absatz 2 Fassung vom 8. 9. 2005]
 a
 
 einem Mitglied des Gemeinderates,
@@ -511,11 +517,11 @@ Als politische Minderheiten gelten Wählergruppen, die als Vereine gemäss Artik
 Schweizerischen Zivilgesetzbuches [SR 210] mit dem Zweck der politischen Betätigung organisiert sind
 und einen Vertretungsanspruch geltend machen.
 Art. 41
+
 Vorschlagsrecht
 1 Die Minderheiten können ihre Vertreterinnen und Vertreter selber vorschlagen. Die Mehrheit kann einen
 
 Doppelvorschlag verlangen.
-
 2 Minderheiten können Vertretungsansprüche anmelden oder grössere als die bisherigen Vertretungen
 
 beanspruchen, wenn
@@ -596,10 +602,10 @@ und so fort.
 Art. 44
 3. Wahl durch ein Organ
 Wird ein Organ von einem andern gewählt, bestimmt sich der Vertretungsanspruch der Minderheit im zu
+
 wählenden Organ aufgrund der Parteistimmenzahl, die sie anlässlich der letzten Neubestellung des
 Wahlorgans erzielt hat, bei deren Fehlen nach dem Verhältnis ihrer Sitze im Wahlorgan zu dessen
 Gesamtsitzzahl.
-
 Art. 45
 4. Weitergehender Anspruch
 Im Organisationsreglement kann die Gemeinde einen weitergehenden Minderheitenanspruch vorsehen.
@@ -628,16 +634,16 @@ Ausstand
 1 Wer an einem Geschäft unmittelbar persönliche Interessen hat, ist bei dessen Behandlung
 
 ausstandspflichtig.
-2 Ebenfalls ausstandspflichtig sind
+2 Ausstandspflichtig ist ebenfalls, wer mit einer Person, deren persönliche Interessen von einem Geschäft
 
+unmittelbar berührt werden, [Absatz 2 Fassung vom 8. 9. 2005]
 a
 
-die Verwandten gemäss Artikel 37 Absatz 1 und
+im Sinne von Artikel 37 Absatz 1 verbunden ist oder
 
 b
 
-die gesetzlichen, statutarischen oder vertraglichen Vertreterinnen oder Vertreter von Personen,
-deren persönliche Interessen vom Geschäft unmittelbar berührt werden.
+diese Person gesetzlich, statutarisch oder vertraglich vertritt.
 
 3 Die Ausstandspflicht gilt nicht
 
@@ -672,10 +678,10 @@ Erfüllung ihrer Aufgaben notwendigen Vorschriften.
 3 Die Erlasse des Gemeinderates und der ihm untergeordneten Organe heissen Verordnungen.
 
 Art. 51
+
 Organisationsreglement
 Das Organisationsreglement (Gemeindeordnung) enthält die Grundsätze der Organisation, der
 Zuständigkeiten und der Mitwirkung der Stimmberechtigten.
-
 Art. 52
 Zuständigkeit
 1 Die Gemeinden regeln die Rechtsetzungszuständigkeit ihrer Organe im Rahmen des übergeordneten
@@ -732,11 +738,11 @@ Andere Reglemente unterliegen der Genehmigung durch die zuständige kantonale St
 besondere Bestimmungen dies vorsehen.
 Art. 58
 Strafbestimmungen
+
 1. Strafandrohung
 1 Die Gemeinden können in ihren Erlassen zu deren Durchsetzung Bussen androhen, soweit nicht
 
 eidgenössische oder kantonale Strafvorschriften entgegenstehen.
-
 2 Das Bussenhöchstmass beträgt 5000 Franken für Reglemente und 2000 Franken für Verordnungen.
 
 Art. 59
@@ -793,6 +799,7 @@ organisatorisch verselbständigen und sie mit eigener Rechtspersönlichkeit auss
 
 Art. 66
 2. Rechtliche Grundlagen
+
 1 Gemeindeunternehmen bedürfen einer Grundlage in einem Reglement.
 2 Das Reglement legt fest
 
@@ -874,7 +881,6 @@ die zur Prüfung der Gemeinderechnung befähigt sind.
 
 den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen.
 Art. 73
-
 Finanzhaushaltsgleichgewicht
 1 Der Voranschlag ist so auszugestalten, dass der Finanzhaushalt ausgeglichen ist.
 2 Ein Aufwandüberschuss kann budgetiert werden, wenn er durch Eigenkapital gedeckt ist oder wenn
@@ -938,6 +944,7 @@ Besondere Befugnisse der kantonalen Fachstelle
 1 Die zuständige kantonale Stelle berät und beaufsichtigt die Gemeinden im Bereich des
 
 Finanzhaushaltes.
+
 2 Sie erlässt ein Handbuch, das die Grundlagen des kommunalen Finanzhaushaltes darstellt und dessen
 
 Handhabung detailliert beschreibt. [Fassung vom 23. 6. 2004]
@@ -1016,11 +1023,11 @@ gefährdet erscheint und das übergeordnete Gemeindeorgan nicht wirksam einschre
 Absatz 3 und 4 zu.
 Art. 83
 3. Verfahren
+
 1 Vor dem Verhängen einer Disziplinarstrafe ist der betroffenen Person Gelegenheit zu geben, die Akten
 
 einzusehen, Beweisanträge zu stellen und sich zur Sache zu äussern. Im übrigen ist das Gesetz über die
 Verwaltungsrechtspflege anwendbar.
-
 2 Während eines Abberufungsverfahrens ist die betroffene Person in ihrem Amt eingestellt.
 3 Das der betroffenen Person übergeordnete Gemeindeorgan kann die Auszahlung der Besoldung
 
@@ -1089,9 +1096,9 @@ anstelle säumiger Gemeindeorgane unerlässliche Anordnungen treffen.
 2 Sie kann dem Regierungsrat die Aufhebung widerrechtlicher Erlasse, weitergehende Massnahmen oder
 
 die Einsetzung einer besonderen Verwaltung beantragen.
+
 Art. 90
 4. Massnahmen des Regierungsrates
-
 Der Regierungsrat kann auf Antrag der zuständigen kantonalen Stelle oder von Amtes wegen
 a
 
@@ -1158,6 +1165,7 @@ durch Gesetz dazu ermächtigt ist.
 Art. 96
 4. Beschwerdegründe
 Mit Gemeindebeschwerde können unter Vorbehalt besonderer Vorschriften gerügt werden
+
 a
 
 unrichtige oder unvollständige Feststellung des Sachverhaltes und
@@ -1224,10 +1232,10 @@ Vertretung der Gemeinde
 Richtet sich die Beschwerde gegen einen Beschluss oder eine Wahl der Stimmberechtigten oder des
 Gemeindeparlamentes, obliegt die Vertretung der Gemeinde im Beschwerdeverfahren dem Gemeinderat,
 sofern das Parlament seine Vertretung für Beschwerden gegen seine Beschlüsse oder Wahlen nicht
+
 anders beschliesst.
 Art. 104
 Gemeindeinterne Rechtsmittel
-
 Soweit das Organisationsreglement nichts anderes bestimmt, beschliesst das zuständige Gemeindeorgan
 gemeindeintern endgültig.
 Art. 105
@@ -1338,9 +1346,9 @@ Rechtliche Stellung
 2 Sie unterstehen denselben Vorschriften wie die Einwohnergemeinden, erfüllen die gleichen Aufgaben
 
 und besorgen zusätzlich die bestimmungsgemässe Verwaltung des burgerlichen Vermögens.
+
 Art. 120
 Vermögen
-
 1 In gemischten Gemeinden, die nach dem 1. Januar 1918 entstanden sind, ist das gesamte Vermögen
 
 auf die gemischte Gemeinde übergegangen.
@@ -1405,9 +1413,9 @@ Unterabteilungen aufgehoben werden.
 
 sie auf, wenn für ihre Beibehaltung keine genügenden Gründe mehr bestehen oder sie ihre Aufgabe nicht
 richtig erfüllen. Die beteiligten Körperschaften sind vorher anzuhören.
+
 5. Kirchgemeinden und Gesamtkirchgemeinden
 Art. 126
-
 Grundsatz
 1 Für die Kirchgemeinden gelten die Vorschriften dieses Gesetzes, soweit nicht die Gesetzgebung über
 
@@ -1475,7 +1483,6 @@ Pflichten der ihnen angeschlossenen Gemeinden.
 
 Art. 132
 Zuständigkeit
-
 1 Über die Bildung eines Gemeindeverbandes oder den Beitritt entscheiden die Stimmberechtigten, soweit
 
 das Organisationsreglement der Gemeinde nichts anderes vorsieht.
@@ -1549,9 +1556,9 @@ dieses Gesetzes.
 Regierungsrat zusammen mit der betroffenen Gemeinde innerhalb eines Jahres einen verbindlichen
 Sanierungsplan fest.
 Art. 138
+
 Anpassung von Gemeindevorschriften
 1 Die Gemeinden passen ihre Vorschriften innert fünf Jahren diesem Gesetz an.
-
 2 Die Regelung betreffend die Unzulässigkeit der Einschränkung der Wählbarkeit durch
 
 Höchstaltersgrenzen (Art. 35 Abs. 4) gilt ab dem Zeitpunkt des Inkrafttretens. Für Gemeinderatsmandate
@@ -1641,7 +1648,6 @@ f
 
 Dekret vom 9. Januar 1919 über das Busseneröffnungsverfahren in den Gemeinden.
 
-nce>
 Art. 142
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -1659,3 +1665,5 @@ BAG 98–57, in Kraft am 1. 1. 1999
 BAG 05–14, in Kraft am 1. 5. 2005
 16.9.2004 G
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
