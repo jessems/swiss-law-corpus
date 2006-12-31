@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/47737/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -222,7 +222,8 @@ Art.
 
 17
 
-Privatunterricht, Privatschulen
+Privatunterricht,
+Privatschulen
 
 1 Ein Kind, das geregelten Privatunterricht erhält oder eine Privatschule besucht, ist vom Besuch der öffentlichen Schule
 
@@ -239,9 +240,8 @@ Besondere Förderung
 
 1 Die Gemeinden ermöglichen fremdsprachigen Kindern den Besuch der Volksschule durch besondere Förderung in der
 
-Unterrichtssprache. Der Kantonsbeitrag beträgt 20 - 50 Prozent der anerkannten Auslagen. Die Regierung setzt
-aufgrund des vom Grossen Rat bewilligten Kredites die Beiträge fest. Näheres regelt die Regierung in einer
-Verordnung 5 .
+Unterrichtssprache. Der Kantonsbeitrag beträgt 20–50 Prozent der anerkannten Auslagen. Die Regierung setzt aufgrund
+des vom Grossen Rat bewilligten Kredites die Beiträge fest. Näheres regelt die Regierung in einer Verordnung 5 .
 2 Der Kanton kann die Schulungskosten vorübergehend aufgenommener Kinder und der Kinder von Fahrenden
 
 übernehmen. Näheres regelt die Regierung im Einzelfall.
@@ -314,8 +314,8 @@ Gründe vorliegen, während des Schuljahres rechtzeitig durch schriftlichen Schu
 
 (Promotion). Über Promotion oder Nichtpromotion entscheiden die zuständigen Lehrpersonen aufgrund der
 Sachkompetenz sowie des Lern-, Arbeits- und Sozialverhaltens des Schülers beziehungsweise der Schülerin.
-Beschwerden gegen solche Verfügungen, die innert 14 Tagen seit der schriftlichen Mitteilung an das zuständige
-Schulinspektorat eingereicht werden, beurteilt dieses nach Anhören des Schulrates. Sein Entscheid kann innert 14
+Beschwerden gegen solche Verfügungen, die innert zehn Tagen seit der schriftlichen Mitteilung an das zuständige
+Schulinspektorat eingereicht werden, beurteilt dieses nach Anhören des Schulrates. Sein Entscheid kann innert zehn
 Tagen an das Departement weitergezogen werden. Dieses entscheidet endgültig.
 3 Die Regierung erlässt eine Promotionsverordnung 10 .
 
@@ -465,6 +465,16 @@ Aufnahme in die Sekundar- und Realschule
 
 Aufnahme und Übertritt in die Sekundar- und in die Realschule (Volksschul-Oberstufe) erfolgen unter Berücksichtigung
 der Eignung der Schülerinnen und Schüler. Die Regierung regelt in einer Verordnung das Übertrittsverfahren 11 .
+2
+
+12 Negative Einsprachebeurteilungen durch die Zuweisungskommission sowie Zuweisungsentscheide der
+
+Sekundarlehrpersonen können innert zehn Tagen beim zuständigen Schulinspektorat angefochten werden.
+3
+
+13 Entscheide des Schulinspektorates betreffend das Übertrittsverfahren können innert zehn Tagen an das
+
+Departement weitergezogen werden. Dieses entscheidet endgültig.
 Art.
 
 31
@@ -490,7 +500,7 @@ Lehrpersonen der öffentlichen Schulen
 
 Art.
 
-32 12
+32 14
 
 Anstellungsvoraussetzungen
 
@@ -501,15 +511,27 @@ anerkannten Ausbildungsabschluss oder eine vom Amt erteilte Lehrbewilligung besi
 
 wer einen schweizerisch oder von der Regierung anerkannten Ausbildungsabschluss oder eine vom Amt erteilte
 Lehrbewilligung besitzt.
-3 ... 13
+3 ... 15
 
 Art.
+1
 
 33
 
-Erwerb und Verlust des Patentes
+Entzug der Unterrichtsberechtigung
 
-Die Regierung kann den Erwerb und Verlust des Bündner Primarlehrpatentes in einer besonderen Verordnung regeln.
+16 Das Departement kann die Unterrichtsberechtigung entziehen und den Entzug im Lehrdiplom vermerken, wenn die
+
+Eignung für die Lehrtätigkeit fehlt. Bei wesentlicher Änderung der Verhältnisse kann das Departement den Entzug
+widerrufen und der betroffenen Person ein Lehrdiplom ohne Vermerk ausstellen.
+2
+
+17 Das Departement kann den Entzug und die Wiedereinräumung der Unterrichtsberechtigung den innerkantonalen
+
+schulischen Anstellungsbehörden bekannt geben und meldet diese der mit der Führung einer gesamtschweizerischen
+Liste über Lehrpersonen ohne Unterrichtsberechtigung betrauten Stelle.
+3 … 18
+
 Art.
 
 34
@@ -525,18 +547,18 @@ Bestimmungen des Kantons sinngemäss zur Anwendung.
 Schuljahres zu erfolgen. Sie ist der Lehrperson beziehungsweise der Trägerschaft bis Ende Februar schriftlich
 mitzuteilen.
 Art.
+1
 
 35
 
 Besoldung, Pensionskasse
 
-14 Der Grosse Rat setzt in der Verordnung über die Besoldung der Volksschullehrpersonen und
+19 Der Grosse Rat setzt in der Verordnung über die Besoldung der Volksschullehrpersonen und
+
 Kindergartenlehrpersonen im Kanton Graubünden (LBV) die Mindestbesoldung für die Lehrpersonen der Volksschule
 fest. Die jährliche Mindestbesoldung ohne 13. Monatslohn ist für die einzelnen Kategorien der Lehrpersonen im Rahmen
 von 58'000 Franken bis 109'000 Franken festzulegen. Diese Ansätze entsprechen dem Stand des Landesindexes der
 Konsumentenpreise von 109,1 Punkten (Basisindex Mai 1993).
-1
-
 2 Für die berufliche Vorsorge der Lehrpersonen gilt die kantonale Pensionskassengesetzgebung.
 
 Art.
@@ -553,7 +575,7 @@ Stellvertretung einzusetzen.
 Stellvertretungen im Zusammenhang mit der beruflichen Fort- und Weiterbildung der Lehrperson während einer von ihm
 festgesetzten Höchstdauer Beiträge an vertretene Lehrpersonen und Stellvertretungen in der Höhe von 20 bis 55
 Prozent der anrechenbaren Kosten leisten.
-3 Näheres regelt der Grosse Rat in der Lehrerbesoldungsverordnung 15 .
+3 Näheres regelt der Grosse Rat in der Lehrerbesoldungsverordnung 20 .
 
 Art.
 
@@ -593,16 +615,19 @@ an Schulveranstaltungen mitzuwirken.
 
 Art.
 
-38 16
+38 21
 
 Fortbildung, Weiterbildung
 
 Der Kanton kann die Fort- und Weiterbildung der Lehrpersonen namentlich durch Veranstaltung von Kursen und
+
 Ausrichtung von Beiträgen fördern.
 VI.
-Art.
 
 Behörden, Aufsichtsorgane und Kommissionen
+
+Art.
+
 39
 
 Behörden und Aufsichtsorgane
@@ -618,7 +643,7 @@ die Inspektorate;
 
 3.
 
-… 17
+… 22
 
 4.
 
@@ -661,7 +686,7 @@ Inspektorate
 
 1 Die Schulinspektorinnen und Schulinspektoren beaufsichtigen und fördern alle Zweige des Volksschulwesens.
 2 Die Inspektorinnen und Inspektoren sind Kantonsangestellte.
-3 Die Regierung legt die Anzahl Inspektoratsbezirke fest und regelt Näheres in einer Verordnung 18 .
+3 Die Regierung legt die Anzahl Inspektoratsbezirke fest und regelt Näheres in einer Verordnung 23 .
 
 Art.
 
@@ -673,19 +698,20 @@ Das Departement trifft die ihm nach diesem Gesetz zustehenden Verfügungen und E
 Durchführung des Gesetzes.
 Art.
 
-44 19
+44 24
 
 Art.
 
-45 20
+45
+
+1
 
 Rechtsweg
 
-1 Verfügungen und Entscheide des Schulrates in Schulangelegenheiten können unmittelbar Betroffene innert 14 Tagen
+25 Verfügungen und Entscheide des Schulrates in Schulangelegenheiten können unmittelbar Betroffene innert 30
 
-seit der Mitteilung an das Departement weiterziehen, sofern das Gesetz nichts Gegenteiliges bestimmt. Dieses
-entscheidet endgültig.
-2 Verfügungen des Departementes können durch Verwaltungsbeschwerde an die Regierung weitergezogen werden.
+Tagen seit der Mitteilung an das Departement weiterziehen, sofern das Gesetz nichts Gegenteiliges bestimmt.
+2 .... 26
 
 Art.
 
@@ -723,8 +749,7 @@ Schulträgerschaft vertraglich sicher. Diese ist verpflichtet, die Schülerinnen
 sofern die vorhandenen Räumlichkeiten und Lehrpersonen dies erlauben. Das Schulgeld und die Transportkosten
 übernimmt die Wohngemeinde, sofern die Schulträgerschaft keine andere Regelung ohne Kostenbeteiligung der
 Schülerinnen und Schüler trifft. In Streitfällen entscheidet das Departement über Zuweisung und Schulgeld. Vorbehalten
-
-bleibt die Möglichkeit einer Beitrittsverfügung gestützt auf das Gemeindegesetz 21 .
+bleibt die Möglichkeit einer Beitrittsverfügung gestützt auf das Gemeindegesetz 27 .
 Art.
 
 49
@@ -782,28 +807,27 @@ Schulhäusern, an Turnanlagen sowie an die Anschaffung von Schulmobiliar und all
 Zusammenhang mit Bauten angeschafft werden, von 10 bis 40 Prozent der anrechenbaren Kosten.
 2
 
-22 In begründeten Fällen kann auch an die Mietkosten für Schulräumlichkeiten und Turnanlagen ein Kantonsbeitrag
+28 In begründeten Fällen kann auch an die Mietkosten für Schulräumlichkeiten und Turnanlagen ein Kantonsbeitrag
 
 ausgerichtet werden, wenn die Miete wesentlich geringere Kosten als ein Neu- oder Erweiterungsbau bzw. Umbau
 verursacht. Massgebend ist der Subventionsansatz für Bauten.
-3
-
-23 Die Beiträge werden nur an fachgemäss ausgeführte Bauten ausgerichtet. Überdurchschnittlich hohe Kosten,
-
+29 Die Beiträge werden nur an fachgemäss ausgeführte Bauten ausgerichtet. Überdurchschnittlich hohe Kosten,
 Kosten für Bauvorhaben, welche über die notwendigen Bedürfnisse der Schule hinausgehen, sowie Kosten für
 schulfremde Räume werden bei der Subventionierung nicht berücksichtigt.
+3
+
 4
 
-24 Der Grosse Rat kann die Ausrichtung neuer kantonaler Beiträge an Schulbauvorhaben und Turnanlagen innerhalb
+30 Der Grosse Rat kann die Ausrichtung neuer kantonaler Beiträge an Schulbauvorhaben und Turnanlagen innerhalb
 
 von zehn Jahren für höchstens fünf aufeinanderfolgende Jahre aussetzen.
 5
 
-25 Die Regierung setzt den Beitrag im Einzelfall unter Berücksichtigung der Finanzkraft der Gemeinde fest.
+31 Die Regierung setzt den Beitrag im Einzelfall unter Berücksichtigung der Finanzkraft der Gemeinde fest.
 
 6
 
-26 Näheres regelt die Regierung in einer besonderen Verordnung 27 .
+32 Näheres regelt die Regierung in einer besonderen Verordnung 33 .
 
 Art.
 
@@ -824,11 +848,11 @@ die schulpsychologische Beratung;
 
 3.
 
-28 die Primar-, Real- und Sekundarschulen sowie Kleinklassen von 20 bis 55 Prozent der vom Grossen Rat in der
+34 die Primar-, Real- und Sekundarschulen sowie Kleinklassen von 20 bis 55 Prozent der vom Grossen Rat in der
 
 LBV festgelegten Pauschalbeträge. Die Pauschalbeträge sind im Rahmen von 75'000 Franken bis 115'000
 Franken festzusetzen. Diese Ansätze entsprechen dem Stand des Landesindexes der Konsumentenpreise von
-109,1 Punkten (Basisindex Mai 1993).
+109,1 Punkten (Basisindex Mai 1993);
 4.
 
 die Verbilligung der Lehrmittel;
@@ -840,11 +864,11 @@ die Stellvertretung von Lehrpersonen;
 6.
 
 die Ausbildung der Primar-, Kleinklassen-, Real- und Sekundarlehrpersonen und der Handarbeits- und
-
 Hauswirtschaftslehrpersonen;
+
 7.
 
-… 29
+… 35
 
 8.
 
@@ -857,7 +881,7 @@ die anrechenbaren Transportkosten für Schülerinnen und Schüler.
 2 Der Kanton kann Beiträge an die Besoldung der Lehrpersonen finanzausgleichsberechtigter Gemeinden und an die
 
 Entschädigungen für Schulleitungen ausrichten.
-3 Die Höhe der Beiträge gemäss Absatz 1 und 2 bestimmt der Grosse Rat in der Vollziehungsverordnung 30 oder in
+3 Die Höhe der Beiträge gemäss Absatz 1 und 2 bestimmt der Grosse Rat in der Vollziehungsverordnung 36 oder in
 
 besonderen Verordnungen.
 4 Die Beiträge gemäss Absatz 1 Ziffer 1 und 2 werden auch an private, auf gemeinnütziger Grundlage stehende Schulen
@@ -890,7 +914,7 @@ wer als erziehungsberechtigte Person die Bestimmungen über die Schulpflicht und
 2.
 
 wer in dieser Eigenschaft trotz Bestrafung nach Artikel 55 dieses Gesetzes das schulpflichtige Kind ohne
-Entschuldigungsgrund nicht regelmässig zur Schule schickt,
+Entschuldigungsgrund nicht regelmässig zur Schule schickt;
 
 3.
 
@@ -916,7 +940,7 @@ Art.
 
 Vollzug
 
-Der Grosse Rat erlässt eine Vollziehungsverordnung 31 und regelt insbesondere:
+Der Grosse Rat erlässt eine Vollziehungsverordnung 37 und regelt insbesondere:
 1.
 
 Schuleintrittsalter;
@@ -959,11 +983,10 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Das Schulgesetz vom 19. November 1961 32 wird aufgehoben.
-
+Das Schulgesetz vom 19. November 1961 38 wird aufgehoben.
 Art.
 
-59a 33
+59a 39
 
 Änderung bisherigen Rechts
 
@@ -982,7 +1005,7 @@ Art.
 
 In-Kraft-Treten
 
-Das Gesetz wird nach der Annahme durch das Volk von der Regierung in Kraft 34 gesetzt.
+Das Gesetz wird nach der Annahme durch das Volk von der Regierung in Kraft 40 gesetzt.
 Endnoten
 1
 
@@ -1018,9 +1041,8 @@ BR 421.080
 
 9
 
-Fassung gemäss GRB vom 20. April 2004, 739; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
-Kantonshaushalts vom 13. Januar 2004, 558; GRP 2003/2004, 758; Mit RB vom 10. August 2004 auf den 15. August
-2004 in Kraft gesetzt
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3314, am 1. Januar 2007
+in Kraft getreten.
 
 10
 
@@ -1032,101 +1054,133 @@ BR 421.200
 
 12
 
-Fassung gemäss Art. 26 Gesetz über die pädagogische Hochschule; BR 427.200; tritt am 1. Januar 2006 in Kraft
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten.
 
 13
+
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten.
+
+14
+
+Fassung gemäss Art. 26 Gesetz über die Pädagogische Hochschule; BR 427.200; tritt am 1. Januar 2006 in Kraft.
+
+15
 
 Aufgehoben gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März
 2005 auf Beginn des Schuljahres 2005/2006 in Kraft gesetzt.
 
-14
-
-Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
-auf Beginn des Schuljahres 2005/2006 in Kraft gesetzt.
-
-15
-
-BR 421.080
-
 16
 
-Fassung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft
+Fassung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 25. April 2006; AGS 2006, KA 2006_1797; am 1. Januar 2007 in Kraft
+getreten.
 
 17
 
-Aufgehoben gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März
-2005 auf den 1. März 2005 in Kraft gesetzt.
+Einfügung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 25. April 2006; AGS 2006, KA 2006_1797; am 1. Januar 2007 in Kraft
+getreten.
 
 18
 
-RV über die Schulaufsicht im Kanton Graubünden, BR 421.400
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten.
 
 19
-
-Aufgehoben gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März
-2005 auf den 1. März 2005 in Kraft gesetzt.
-
-20
-
-Fassung gemäss GRB vom 20. April 2004, 739; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
-Kantonshaushalts vom 13. Januar 2004, 558; GRP 2003/2004, 758; Mit RB vom 10. August 2004 auf den 15. August
-2004 in Kraft gesetzt
-
-21
-
-BR 175.050
-
-22
-
-Einfügung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft
-
-23
-
-Neue Absatznummerierung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft
-
-24
-
-Einfügung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft
-
-25
-
-Neue Absatznummerierung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft
-
-26
-
-Neue Absatznummerierung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft
-
-27
-
-BR 421.300
-
-28
 
 Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
 auf Beginn des Schuljahres 2005/2006 in Kraft gesetzt.
 
+20
+
+Nunmehr Verordnung über die Besoldung der Volksschullehrpersonen und Kindergartenlehrpersonen im Kanton
+Graubünden BR 421.080
+
+21
+
+Fassung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft.
+
+22
+
+Aufgehoben gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März
+2005 auf den 1. März 2005 in Kraft gesetzt.
+
+23
+
+RV über die Schulaufsicht im Kanton Graubünden, BR 421.400
+
+24
+
+Aufgehoben gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März
+2005 auf den 1. März 2005 in Kraft gesetzt.
+
+25
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten.
+
+26
+
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten
+
+27
+
+BR 175.050
+
+28
+
+Einfügung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft.
+
 29
 
-Aufgehoben gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft
+Neue Absatznummerierung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft.
 
 30
 
-BR 421.010
+Einfügung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft.
 
 31
 
-BR 421.010
+Neue Absatznummerierung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft.
 
 32
+
+Neue Absatznummerierung gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft.
+
+33
+
+BR 421.300
+
+34
+
+Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
+auf Beginn des Schuljahres 2005/2006 in Kraft gesetzt.
+
+35
+
+Aufgehoben gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar 2004 in Kraft.
+
+36
+
+BR 421.010
+
+37
+
+BR 421.010
+
+38
 
 aRB 1962, 17 und Änderungen aRB 1966, 137, 1967, 353, 1970, 182 und 278, 1973, 342 und 370 sowie Änderungen
 gemäss Alphabetische Übersicht zur AGS 1976 - 2000.
 
-33
+39
 
 Einfügung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März
 2005 auf den 1. März 2005 in Kraft gesetzt.
 
-34
+40
 
 Mit RB vom 20. Februar 2001 auf den 1. August 2001 in Kraft gesetzt.
