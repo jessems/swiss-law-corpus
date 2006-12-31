@@ -4,8 +4,8 @@ sr: "817.022.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/796"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les potages, les épices et le vinaigre"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les potages, les épices et le vinaigre
 
 817.022.103
 
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 12 décembre 2006)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -47,14 +47,14 @@ Art. 2
 
 Extrait de viande
 
-1 L’extrait de viande est un extrait aqueux, plus ou moins concentré, de viande mus-
+1 L’extrait de viande est un extrait aqueux, plus ou moins concentré, de viande
 
-culaire exempte autant que possible de matière grasse, débarrassé des substances
+musculaire exempte autant que possible de matière grasse, débarrassé des substances
 albuminoïdes coagulables.
 2 Il peut être additionné de sel comestible pour la conservation.
-3 L’extrait de viande remis en tant que tel au consommateur doit satisfaire aux exi-
+3 L’extrait de viande remis en tant que tel au consommateur doit satisfaire aux
 
-gences de l’annexe 1.
+exigences de l’annexe 1.
 4 L’extrait de viande qui n’est pas obtenu à partir de viande bovine doit être dénom-
 
 mé en conséquence (p. ex. «extrait de viande de porc»).
@@ -106,9 +106,9 @@ bouillon de poisson
 
 d’ingrédients tels qu’extrait de levure, condiments, matière grasse, sucres, légumes,
 épices, extrait d’épices ou sel comestible.
-2 Le bouillon de viande et le consommé de viande sont des préparations solides, pâ-
+2 Le bouillon de viande et le consommé de viande sont des préparations solides,
 
-teuses ou liquides, qui donnent du potage et qui contiennent de la viande ou de
+pâteuses ou liquides, qui donnent du potage et qui contiennent de la viande ou de
 l’extrait de viande. L’adjonction d’ingrédients tels qu’extraits d’os, graisses animales ou végétales, condiments, extraits de levure, légumes, extraits de légumes,
 sucres, sel comestible, amidons, épices ou herbes aromatiques ou leurs extraits est
 admise.
@@ -123,9 +123,9 @@ l’annexe 1.
 5 Le bouillon de poisson doit satisfaire par analogie aux exigences de l’al. 4 et de
 
 l’annexe 1 concernant le bouillon de volaille.
-6 Le bouillon de viande qui n’est pas obtenu à partir de viande bovine doit être dé-
+6 Le bouillon de viande qui n’est pas obtenu à partir de viande bovine doit être
 
-nommé en conséquence (p. ex. «extrait de viande de porc»).
+dénommé en conséquence (p. ex. «extrait de viande de porc»).
 7 Les mentions et les illustrations indiquant la présence de viande sont interdites
 
 pour le bouillon (potage clair).
@@ -151,7 +151,8 @@ Art. 8
 
 Potage et sauce
 
-Le potage et la sauce sont des produits fabriqués à partir d’ingrédients tels que bouillon, farines de céréales ou de légumineuses, amidons, oeufs ou lait.
+Le potage et la sauce sont des produits fabriqués à partir d’ingrédients tels que
+bouillon, farines de céréales ou de légumineuses, amidons, oeufs ou lait.
 Art. 9
 
 Sauce au soja
@@ -179,11 +180,13 @@ Art. 11
 
 Epices
 
-1 Les épices sont des parties de végétaux (racines, rhizomes, oignons, écorces, feuil-
+1 Les
 
-les, herbes aromatiques, fleurs, fruits, graines ou des parties de ceux-ci) séchées,
+épices sont des parties de végétaux (racines, rhizomes, oignons, écorces,
+feuilles, herbes aromatiques, fleurs, fruits, graines ou des parties de ceux-ci) séchées,
 possédant une saveur et une odeur fortes, que l’on emploie pour rehausser la saveur
 des aliments.
+
 2 Les extraits d’épices sont des extraits obtenus à partir d’épices par des procédés
 
 physiques (y compris la distillation).
@@ -235,7 +238,8 @@ humaine.
 
 sel comestible additionné d’ingrédients particuliers est un mélange de sel
 comestible et d’ingrédients tels qu’épices (sel épicé) ou arômes (p. ex. sel à l’arôme
-de fumée). Il peut contenir encore d’autres ingrédients rehaussant l’arôme et la saveur tels que levure, extrait de levure, malt, sucres ou farines riches en amidon.
+de fumée). Il peut contenir encore d’autres ingrédients rehaussant l’arôme et la
+saveur tels que levure, extrait de levure, malt, sucres ou farines riches en amidon.
 
 3 Le sel comestible et le sel comestible additionné d’ingrédients particuliers doivent
 
@@ -336,9 +340,9 @@ e.
 le vinaigre de fermentation additionné d’un ou de plusieurs jus de fruits ou
 de baies.
 
-4 L’«aceto balsamico» est une spécialité de vinaigre fabriquée selon un procédé tra-
+4 L’«aceto balsamico» est une spécialité de vinaigre fabriquée selon un procédé
 
-ditionnel à partir de moût de raisin fermenté.
+traditionnel à partir de moût de raisin fermenté.
 
 5
 
@@ -473,9 +477,9 @@ Etiquetage du vinaigre de fermentation
 1 Les désignations telles que «vinaigre aux plantes aromatiques» ou «vinaigre aux
 
 épices» sont considérées comme des dénominations spécifiques, si elles sont complétées par la mention du vinaigre de fermentation utilisé.
-2 Le vinaigre d’alcool et les mélanges de vinaigres de fermentation peuvent être aus-
+2 Le vinaigre d’alcool et les mélanges de vinaigres de fermentation peuvent être
 
-si dénommés «vinaigre de table» ou «vinaigre comestible».
+aussi dénommés «vinaigre de table» ou «vinaigre comestible».
 3 En ce qui concerne le vinaigre au citron, le vinaigre de fermentation utilisé en plus
 
 du jus de citron doit figurer dans la dénomination spécifique.
@@ -539,7 +543,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 
 Potages, épices et vinaigre
 
-Annexe 1
+Annexe 14
 (art. 2, al. 3, 3, al. 3, 6, al. 3 à 5, 9, al. 3, et 10)
 
 Exigences s’appliquant à l’extrait de viande, au condiment,
@@ -560,9 +564,9 @@ a. Densité
 
 au moins 1220 kg/m3 (20 °C)
 
-b. Azote aminé
+b. Azote aminé5
 
-au moins 2 % masse (rapporté à la matière sèche)
+au moins 1,3 % masse (rapporté à la matière sèche)
 
 c. Azote total
 
@@ -580,7 +584,8 @@ le mode d’emploi
 
 b. Sel comestible
 
-maximum 12,5 g par litre de produit fini préparé selon le mode d’emploi
+maximum 12,5 g par litre de produit fini préparé
+selon le mode d’emploi
 
 4. Bouillon de viande et consommé de viande
 a. Créatinine
@@ -593,7 +598,8 @@ le mode d’emploi pour le bouillon de viande
 
 b. Sel comestible
 
-maximum 12,5 g par litre de produit fini préparé selon le mode d’emploi
+maximum 12,5 g par litre de produit fini préparé
+selon le mode d’emploi
 
 au moins 52,5 mg par litre de produit fini préparé
 selon le mode d’emploi pour le consommé de viande
@@ -601,11 +607,28 @@ selon le mode d’emploi pour le consommé de viande
 5. Bouillon de volaille
 a. Azote total
 
-au moins 100 mg par litre de produit fini préparé selon le mode d’emploi
+au moins 100 mg par litre de produit fini préparé
+selon le mode d’emploi
 
 b. Sel comestible
 
-maximum 12,5 g par litre de produit fini préparé selon le mode d’emploi
+maximum 12,5 g par litre de produit fini préparé
+selon le mode d’emploi
+
+4
+5
+
+Mise à jour selon le ch. I de l’O de l’OFSP du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4917).
+Ce condiment peut encore être importé, fabriqué et étiqueté selon l’ancien droit jusqu’au
+31 déc. 2007. Il peut encore être remis aux consommateurs jusqu’à épuisement des stocks
+(RO 2007 4917 ch. II).
+
+9
+
+817.022.103
+
+Denrées alimentaires et divers objets usuels
 
 6. Sauce au soja
 a. Azote aminé
@@ -617,22 +640,18 @@ b. Azote total
 au moins 1 % masse
 
 c. Matière sèche
+7. Sauce pour rôti
 
 au moins 25 % masse
-9
 
-817.022.103
-
-Denrées alimentaires et divers objets usuels
-
-7. Sauce pour rôti
 Créatinine (provenant
 de la viande ou de l’extrait
 de viande ajouté)
 
-10
+au moins 140 mg par litre de produit fini préparé
+selon le mode d’emploi
 
-au moins 140 mg par litre de produit fini préparé selon le mode d’emploi
+10
 
 817.022.103
 
