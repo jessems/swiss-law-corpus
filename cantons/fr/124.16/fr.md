@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.16"
 title: "Beschluss über den Preis der amtlichen Veröffentlichungen der Erlasse"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/29377/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6184"
 format: "pdf"
 ---
@@ -98,8 +98,11 @@ Tirés à part et livrets
 La Chancellerie d’Etat détermine le prix des tirés à part et des livrets en
 fonction de leur nombre de pages.
 Art. 5
+
 Calcul du prix
+
 1 Les prix sont bruts. Les frais d’emballage et d’expédition sont facturés en
+
 sus.
 2 Si un abonnement est conclu en cours d’année, le prix est calculé par
 trimestre entamé pour le Recueil officiel et la Feuille officielle et par mise
@@ -130,7 +133,7 @@ e) les universités suisses.
 gratuit dans la mesure fixée par la Chancellerie d’Etat.
 Art. 7
 Recueil systématique
-Obtiennent d’office et gratuitement une collection du Recueil
+1 Obtiennent d’office et gratuitement une collection du Recueil
 systématique et ses mises à jour :
 a) le Grand Conseil ;
 b) …
@@ -145,15 +148,14 @@ d) les universités suisses.
 3 Les Directions et leurs unités administratives reçoivent gratuitement une
 collection du Recueil systématique et ses mises à jour dans la mesure fixée
 par la Chancellerie d’Etat.
-1
-
 3. RÉDUCTION DES PRIX
 Art. 8
 
 Recueil systématique
 
-1 Le Recueil systématique est remis avec une réduction de l’ordre de 50 % :
+1 Le Recueil systématique, y compris ses mises à jour, est remis avec une
 
+réduction de l’ordre de 50 % :
 a) aux communes du canton ;
 
 3
@@ -168,9 +170,10 @@ stage d’avocat ou de notaire dans le canton bénéficient d’un rabais de 10 
 sur les prix des publications officielles.
 Art. 9
 Autres publications officielles
-Les prix de vente à des tiers des autres publications officielles, notamment
-du Bulletin officiel des séances du Grand Conseil, sont fixés par la
-Chancellerie d’Etat.
+Les prix de vente à des tiers des autres publications officielles sont fixés
+par la Chancellerie d’Etat. Le prix de vente du Bulletin officiel des séances
+du Grand Conseil est fixé sur la proposition du Secrétariat du Grand
+Conseil.
 4. DISPOSITIONS FINALES
 Art. 10
 Modification
