@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "923.62"
-title: "Reglement über die Ausübung der Fischerei im Murtensee in den Jahren 2004, 2005 und 2006"
+title: "Reglement über die Ausübung der Fischerei im Murtensee in den Jahren 2007, 2008 und 2009"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/24207/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5442"
 format: "pdf"
 ---
 
 923.62
 Règlement
-du 19 mai 2003
+du 28 avril 2006
 
-sur l’exercice de la pêche dans le lac de Morat en 2004,
-2005 et 2006
+sur l’exercice de la pêche dans le lac de Morat en 2007,
+2008 et 2009
 
 La Commission intercantonale de la pêche dans le lac de
 Morat
@@ -37,65 +37,66 @@ plus de 100 mètres de long et plus de 2 mètres de haut. Ses mailles doivent
 sous la surface du lac.
 4 Sous réserve de l’article 10, il est interdit d’utiliser des filets autres que
 ceux qui sont définis aux articles 3 à 8.
+5 La hauteur des filets est définie en fonction de la dimension et du nombre
+de mailles conformément au tableau figurant dans l’annexe.
+
+1
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+923.62
+
 Art. 2
 
 Filets de fond
 a) Généralités
 1 Le filet de fond doit reposer sur le fond sur toute sa longueur.
-
-1
-
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
-
-923.62
-
 2 Il est permis de tendre simultanément 25 filets de fond au maximum,
-
 toutes dimensions de mailles confondues.
 Art. 3
 b) 23 à 28,9 mm de maille
 L’usage du filet de fond de 23 à 28,9 mm de maille est réglé comme il
 suit :
 a) sa hauteur ne peut dépasser 2 mètres ;
-b) du 1er décembre au 31 mai, il est permis d’utiliser au maximum
-10 filets de 26 millimètres de maille au minimum ;
-c) du 1er juin au 30 novembre, il est permis d’utiliser 3 filets de
-23 millimètres de maille au minimum et 7 filets de 26 millimètres de
+b) du 1er décembre au 31 mai, il est permis d’utiliser au maximum 10
+filets de 26 millimètres de maille au minimum ;
+c) du 1er juin au 30 novembre, il est permis d’utiliser 3 filets de 23
+millimètres de maille au minimum et 7 filets de 26 millimètres de
 maille au minimum ;
 d) du 1er mars au 31 mai et du 1er décembre au 31 décembre, ce filet ne
 peut pas être tendu à moins de 15 mètres de profondeur.
 Art. 4
 c) 29 à 31,9 mm de maille
-L’usage du filet de fond de 29 à 31,9 mm de maille est soumis aux
+1 L’usage du filet de fond de 29 à 31,9 mm de maille est soumis aux
 restrictions suivantes :
 a) sa hauteur ne peut dépasser 2 mètres ;
 b) du 1er mars au 31 mai et du 15 octobre à la fin de la période de
-protection de la truite, ce filet ne peut pas être tendu à moins de
-15 mètres de profondeur ;
-c) du 1er au 31 mai, pour la capture des poissons blancs, il est permis
-d’utiliser au maximum 4 filets tendus à 3 mètres de profondeur au
-maximum.
+protection de la truite, ce filet ne peut pas être tendu à moins de 15
+mètres de profondeur ;
+c) du 1er au 31 mai, pour la capture des cyprinidés (poissons blancs), il est
+permis d’utiliser au maximum 4 filets tendus à 3 mètres de profondeur
+au maximum.
 2 Les services de la pêche des cantons concordataires peuvent fixer les
 profondeurs d’utilisation de ces filets pour la période allant du 1er juin au
 14 octobre.
-1
-
 Art. 5
 d) 45 millimètres de maille
 L’usage du filet de fond de 45 millimètres de maille au minimum est
 soumis aux restrictions suivantes :
-a) seuls 2 de ces filets peuvent avoir plus de 2 mètres de hauteur ;
-b) de l’ouverture de la pêche de la truite au dernier jour de février, ce filet
-peut être tendu à toute profondeur ;
-c) du 1er mars au 30 avril et pendant la période de protection de la truite,
-ce filet ne peut être tendu à moins de 10 mètres de profondeur.
+a) seuls 4 de ces filets peuvent avoir plus de 2 mètres de hauteur ;
 
 2
 
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
+Exercice de la pêche dans le lac de Morat – R intercantonal
 
 923.62
 
+b) un filet de plus de 2 mètres de hauteur remplace 3 filets de 2 mètres de
+hauteur ;
+c) de l’ouverture de la pêche de la truite au dernier jour de février, ce filet
+peut être tendu à toute profondeur ;
+d) du 1er mars au 30 avril et pendant la période de protection de la truite,
+ce filet ne peut être tendu à moins de 10 mètres de profondeur.
 Art. 6
 Filet flottant de 45 millimètres de maille au minimum
 L’usage du filet flottant est soumis aux restrictions suivantes :
@@ -107,40 +108,37 @@ doit être retiré du lac ;
 e) les coubles doivent être tendues en ligne droite, perpendiculairement au
 grand axe du lac.
 Art. 7
-Pic de 26 à 29,9 mm de maille
-L’usage d’un seul filet (dénommé « pic ») de plus de 2 mètres de hauteur
-et de 26 à 29,9 mm de maille, tendu de fond ou de lève, est autorisé avec
-les restrictions suivantes :
+Filet de 26 à 29,9 mm de maille
+L’usage d’un seul filet de plus de 2 mètres de hauteur et de 26 à 29,9 mm
+de maille, tendu de fond ou de lève, est autorisé avec les restrictions
+suivantes :
 a) cet engin remplace 4 des filets de fond prévus à l’article 3 ;
 b) il est interdit pendant la période de protection des corégones ;
-c) du 1er mars au 31 mai, il ne peut pas être tendu à moins de 15 mètres de
-profondeur ;
+c) du 1er mars au 31 mai, il ne peut pas être tendu à moins de 15 mètres
+de profondeur ;
 d) du samedi à 7 heures au dimanche à 16 heures, ce filet est interdit et
 doit être retiré du lac.
 Art. 8
-
-Filet destiné à la capture de poissons blancs
-
+Filet destiné à la capture de cyprinidés (poissons blancs)
 1 L’usage de 2 filets de fond ou flottants de 28 à 31,9 mm de maille est
-
-autorisé pour la capture de poissons blancs.
+autorisé pour la capture de cyprinidés.
 2 Cet engin ne peut être tendu que dans les parties du lac qui ont au moins
 10 mètres de profondeur.
-3 Du 1er mai au 14 octobre, ce filet doit être retiré du lac du samedi à
-7 heures jusqu’au dimanche à 16 heures.
+3 Du 1er mai au 14 octobre, ce filet doit être retiré du lac du samedi à 7
+heures jusqu’au dimanche à 16 heures.
+
+3
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+923.62
+
 Art. 9
 Dérogations aux profondeurs autorisées
 En cas de besoin, les services de la pêche des cantons concordataires
 peuvent fixer, d’un commun accord et pour une durée limitée, des
 profondeurs d’utilisation des filets autres que celles qui sont définies aux
 articles 3 à 8.
-
-3
-
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
-
-923.62
-
 Art. 10
 Filet destiné à capturer du fretin
 Chaque canton peut autoriser, moyennant l’accord de l’autre canton,
@@ -169,24 +167,23 @@ Fil
 Les titulaires de permis A ont le droit d’utiliser un nombre illimité de fils
 dormants et de fils flottants, ces derniers pouvant être pourvus au
 maximum de 500 hameçons simples, doubles ou triples.
+
+4
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+923.62
+
 CHAPITRE 2
-Normes d’utilisation des engins autorisés
-pour la pêche professionnelle et de loisir
+Normes d’utilisation des engins autorisés pour la pêche professionnelle
+et de loisir
 Art. 14
 Torchon
 1 Les titulaires de permis A ont le droit d’utiliser un nombre illimité de
 torchons.
-2 Les titulaires de permis B ou C ont le droit d’utiliser au maximum
-12 torchons.
-
-4
-
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
-
-923.62
-
+2 Les titulaires de permis B ou C ont le droit d’utiliser au maximum 12
+torchons.
 3 Le torchon ne peut avoir qu’un seul hameçon simple, double ou triple.
-
 Art. 15
 Lignes : généralités
 Les lignes autres que la ligne traînante et la gambe sont munies chacune
@@ -205,119 +202,111 @@ bouche.
 a) des poissons et des écrevisses appartenant à des espèces étrangères au
 lac de Morat ;
 b) des poissons et des écrevisses partiellement ou entièrement protégés
-selon l’article 27 ;
+selon l’article 26 ;
 c) des œufs de poissons et de batraciens.
-4 Les poissons d’appât vivants capturés dans le lac de Morat sont utilisés
-exclusivement pour l’exercice de la pêche dans ce lac et doivent être remis
-à l’eau au plus tard à l’heure de fermeture de la pêche.
 Art. 17
-Ligne plongeante
-Une seule ligne plongeante peut être utilisée.
-Art. 18
 Gambe
 Une seule gambe peut être utilisée, aux conditions suivantes :
-a) son usage est interdit du 15 avril au 30 juin et du 1er novembre au
-31 décembre ;
+a) son usage est interdit du 15 avril au 30 juin et du 1er novembre au 31
+décembre ;
 b) elle ne peut être utilisée qu’avec 5 hameçons simples au maximum ;
+
+5
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+923.62
+
 c) son usage est interdit à partir d’une embarcation mue volontairement et
 il est interdit d’attacher l’embarcation à une boille ou à un engin de
 pêche ou de s’en approcher à moins de 50 mètres ;
 d) il est interdit de lancer la gambe depuis une embarcation ;
-
-5
-
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
-
-923.62
-
 e) le lest de la gambe ne peut être fixé qu’à l’extrémité de la ligne ou audessus du dernier hameçon.
-Art. 19
+Art. 18
 Ligne traînante
 1 Il est permis d’utiliser des lignes traînantes totalisant 8 appâts au
 maximum par pêcheur et 16 appâts au maximum par embarcation.
 2 Chaque appât peut être muni au maximum de 5 hameçons simples,
 doubles ou triples. Les hameçons doivent être fixés directement sur
 l’appât.
-3 L’usage de la ligne traînante est interdit pendant la période de protection
-de la truite.
+3 L’usage de la ligne traînante est interdit du 1er novembre à la fin de la
+période de protection de la truite.
 4 Les pêcheurs à la traîne sont autorisés à avoir sur leur embarcation des
 lignes de rechange non montées d’appâts.
-5 Conformément à l’article 53 al. 2 de l’ordonnance fédérale du
-8 novembre 1978 sur la navigation dans les eaux suisses, les titulaires d’un
+5 Conformément à l’article 53 al. 2 de l’ordonnance fédérale du 8
+novembre 1978 sur la navigation dans les eaux suisses, les titulaires d’un
 permis de pêche C ont le droit de naviguer parallèlement à la rive dans la
 zone riveraine intérieure et avec une embarcation portant la signalisation
 prescrite, cela dans le cadre de la pratique de la pêche à la traîne
 uniquement. La vitesse maximale est limitée à 10 km/h.
-Art. 20
+Art. 19
 Autres lignes
 1 Il est permis d’utiliser au maximum 4 lignes parmi les suivantes : ligne
 flottante, plongeante, dormante ou au lancer.
 2 Utilisée de terre, aucune ligne ne peut se trouver à plus de 10 mètres du
 pêcheur. Chaque ligne doit être surveillée.
-Art. 21
+Art. 20
 Carrelet
 Il est permis d’utiliser un seul carrelet. Son usage est réglé comme il suit :
 a) le carrelet ne peut avoir plus de 1 mètre de côté ;
 b) il ne peut être posé à plus de 1 mètre de profondeur ;
 c) il ne peut servir qu’à la capture de poissons utilisés comme appâts et
 uniquement pour les propres besoins du titulaire de permis de pêche ;
-d) seuls les poissons qui n’appartiennent pas aux espèces citées à
-l’article 27 al. 1 peuvent être capturés au moyen du carrelet.
-Art. 22
-Bouteille à vairons
-1 Il est interdit d’utiliser plus de 2 bouteilles à vairons.
-
+d) seuls les poissons qui n’appartiennent pas aux espèces citées à l’article
+26 al. 1 peuvent être capturés au moyen du carrelet.
 6
 
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
+Exercice de la pêche dans le lac de Morat – R intercantonal
 
 923.62
 
+Art. 21
+Bouteille à vairons
+1 Il est interdit d’utiliser plus de 2 bouteilles à vairons.
 2 La bouteille à vairons ne peut servir qu’à la capture des amorces dont le
-
 pêcheur a personnellement besoin.
-Art. 23
+Art. 22
 Filoche ou épuisette
 La filoche ou épuisette ne peut servir qu’à retirer le poisson pêché au
 moyen d’un autre engin.
-Art. 24
+Art. 23
 Balance à écrevisses
 1 Chaque titulaire d’un permis de pêche a le droit d’utiliser 10 balances à
 écrevisses.
 2 L’usage de la balance à écrevisses est soumis aux restrictions suivantes :
 a) son diamètre ne doit pas dépasser 30 centimètres ;
-b) elle ne peut être posée que jusqu’à une profondeur maximale de
-5 mètres ;
+b) elle ne peut être posée que jusqu’à une profondeur maximale de 5
+mètres ;
 c) elle doit demeurer sous le contrôle visuel du pêcheur.
-Art. 25
+Art. 24
 Obligation de relever les engins
 1 Les titulaires de permis sont tenus de relever leurs engins de pêche dans
 les vingt-quatre heures s’il s’agit d’un engin autre qu’une nasse, tendu ou
-posé à moins de 20 mètres de profondeur dans la période du 1er mai au
-30 septembre.
+posé à moins de 20 mètres de profondeur dans la période du 1er mai au 30
+septembre.
 2 En cas de mauvais temps prolongé, les gardes-pêche peuvent autoriser
 des dérogations à l’alinéa 1.
-Art. 26
+Art. 25
 Signalisation des engins de pêche
 Tout engin de pêche posé ou tendu dans l’eau doit être muni d’un insigne
 flottant portant une marque qui permette d’identifier lisiblement le titulaire
 du permis. Ces insignes sont les suivants :
 a) les filets et les coubles de filets seront munis à chaque extrémité d’une
-boille de 10 litres au minimum ou d’un drapeau émergeant de
-60 centimètres au moins ;
+boille de 10 litres au minimum ou d’un drapeau émergeant de 60
+centimètres au moins ;
 b) les insignes qui marquent les extrémités d’un même filet ou d’une
 même couble de filets doivent être de même type (boille ou drapeau) et
 de même couleur ;
-c) chaque nasse et chaque fil flottant autre que le torchon doit être muni
-d’une boille de 10 litres au minimum ; chaque insigne de nasse doit
-être marqué de manière bien visible de la lettre majuscule « N » ;
 
 7
 
 923.62
 
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
+Exercice de la pêche dans le lac de Morat – R intercantonal
 
+c) chaque nasse et chaque fil flottant autre que le torchon doit être muni
+d’une boille de 10 litres au minimum ; chaque insigne de nasse doit
+être marqué de manière bien visible de la lettre majuscule « N » ;
 d) le torchon et la bouteille à vairons doivent être munis d’une marque qui
 permette d’identifier lisiblement le titulaire du permis ;
 e) les insignes ne peuvent être fixés à l’aide d’une chaîne ou d’un câble
@@ -326,36 +315,50 @@ rigide sur les deux premiers mètres en dessous de la surface du lac ou
 si ces deux premiers mètres sont remplacés par une corde.
 CHAPITRE 3
 Mesures de protection des poissons et écrevisses
-Art. 27
-En général
+Art. 26
+Longueurs minimales et périodes de protection
 1 Aucun poisson ne peut être pêché pendant la période de sa protection ou
 s’il n’atteint pas la longueur minimale suivante, mesurée du bout du
 museau à l’extrémité de la nageoire caudale normalement déployée :
-
-Truite
-Corégones
-Brochet
-Silure
-Perche
-Anguille
-
-Période de protection
-
 Longueur
 minimale
 
+Période de protection
+
+Truite
+
 selon alinéa 2
-du 15 octobre au 31 décembre
-du 1er mars au 30 avril
-du 15 mai au 15 juin
-–
-–
 
 45 cm
+
+Corégones
+
+du 15 octobre au 31 décembre
+
 30 cm
+
+Brochet
+
+du 15 mars au 15 avril
+
 45 cm
+
+Silure
+
+du 15 mai au 15 juin
+
 50 cm
+
+Perche
+
+–
+
 15 cm
+
+Anguille
+
+–
+
 50 cm
 
 2 La période de protection de la truite est fixée comme il suit :
@@ -369,87 +372,45 @@ de protection
 Jour supplémentaire
 d’interdiction de pêche
 
-1er janvier 2004
-18 octobre 2004
-17 octobre 2005
-16 octobre 2006
+1er janvier 2007
 
-16 janvier 2004
-14 janvier 2005
-13 janvier 2006
-31 décembre 2006
+12 janvier 2007
 
-18 janvier 2004
-16 janvier 2005
-15 janvier 2006
+14 janvier 2007
 
-3 La capture de la bouvière et des écrevisses, à l’exception de l’écrevisse
-américaine (Orconectes limosus) et de l’écrevisse à pattes grêles (Astacus
-leptodactylus), est interdite.
-4 Les poissons protégés ou qui n’atteignent pas la taille prescrite à
-l’alinéa 1 doivent être immédiatement et soigneusement remis à l’eau, à
+15 octobre 2007
+
+11 janvier 2008
+
+13 janvier 2008
+
+20 octobre 2008
+
+16 janvier 2009
+
+18 janvier 2009
+
+19 octobre 2009
+
+31 décembre 2009
 
 8
 
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
+Exercice de la pêche dans le lac de Morat – R intercantonal
 
 923.62
 
+3 La capture de la bouvière et des écrevisses, à l’exception de l’écrevisse
+
+américaine (Orconectes limosus) et de l’écrevisse à pattes grêles (Astacus
+leptodactylus), est interdite.
+4 Les poissons protégés ou qui n’atteignent pas la taille prescrite à l’alinéa
+1 doivent être immédiatement et soigneusement remis à l’eau, à
 l’exception des corégones et des perches capturés au moyen de filets ou de
 nasses qui peuvent être conservés.
 5 Les écrevisses pêchées dans le lac de Morat ne peuvent pas être
 transportées vivantes hors du plan d’eau.
-Art. 28
-Contrôle du poisson pêché
-Les poissons capturés à partir d’une embarcation ne doivent pas, tant et
-aussi longtemps qu’ils s’y trouvent, être mutilés d’une manière ne
-permettant plus de déterminer leur taille ou leur nombre.
-Art. 29
-Nombre maximal de poissons capturés
-1 Le titulaire du permis de pêche de loisir, ainsi que la personne pratiquant
-un mode de pêche non soumis au régime des permis, ne peut capturer plus
-de 80 perches par jour et 1500 perches par année civile.
-2 Le titulaire du permis de pêche de loisir, ainsi que la personne pratiquant
-un mode de pêche non soumis au régime des permis, ne peut capturer plus
-de 5 brochets et 2 truites par jour, le nombre étant fixé à 150 poissons au
-maximum par année pour les deux espèces confondues, dont 20 truites au
-maximum. Si le titulaire d’un permis de pêche de loisir est accompagné
-d’une personne pratiquant un mode de pêche non soumis au régime des
-permis ou d’un enfant âgé de moins de 14 ans révolus, le produit total de la
-pêche pratiquée par les intéressés ne peut dépasser les normes fixées par le
-présent article.
-2bis Le titulaire du permis de pêche de loisir, ainsi que la personne
-pratiquant un mode de pêche non soumis au régime des permis, ne peut
-capturer plus de 5 sandres par jour. Si le titulaire d’un permis de pêche de
-loisir est accompagné d’une personne pratiquant un mode de pêche non
-soumis au régime des permis ou d’un enfant âgé de moins de 14 ans
-révolus, le produit total de la pêche pratiquée par les intéressés ne peut
-dépasser le nombre fixé par le présent alinéa.
-3 Les exceptions autorisées par un canton lors d’un concours de pêche sont
-réservées.
-CHAPITRE 4
-Lieux où la pêche est interdite
-Art. 30
-Zones de protection
-Il est interdit de pêcher :
-
-9
-
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
-
-923.62
-
-a) à l’intérieur de la partie lacustre du canal de la Broye et dans un rayon
-de 100 mètres à compter de l’extrémité de ses môles au moyen de filets
-et de nasses ;
-b) à l’embouchure de la Broye, à l’intérieur des poteaux de démarcation
-sur la partie lac de l’embouchure ;
-c) dans un rayon de 300 mètres de l’embouchure de la Broye, du Chandon
-et du ruisseau de Löwenberg, pendant la période de protection de la
-truite.
-CHAPITRE 5
-Autres restrictions
-Art. 31
+Art. 27
 Heures de pêche
 1 La pêche est autorisée pendant les heures suivantes :
 – durant l’heure d’été : de 4 à 22 heures ;
@@ -461,25 +422,258 @@ trouver sur le lac avec des engins de pêche ou avec du poisson.
 4 Il est interdit de tendre ou de poser des engins de pêche le jour qui
 précède leur période d’interdiction et de les lever le jour qui suit une telle
 période.
-CHAPITRE 6
-Dispositions finales
-Art. 32
-Abrogation
-Le règlement du 26 octobre 2000 sur l’exercice de la pêche dans le lac de
-Morat en 2001, 2002 et 2003 est abrogé.
-Art. 33
-Entrée en vigueur
-Le présent règlement entre en vigueur le 1er janvier 2004.
+Art. 28
+Contrôle du poisson pêché
+Les poissons capturés à partir d’une embarcation ne doivent pas, tant et
+aussi longtemps qu’ils s’y trouvent, être mutilés d’une manière ne
+permettant plus de déterminer leur taille ou leur nombre.
+Art. 29
+Nombre maximal de poissons capturés
+1 Le titulaire du permis de pêche de loisir, ainsi que la personne pratiquant
+un mode de pêche non soumis au régime des permis, ne peut capturer plus
+de 80 perches par jour et 1500 perches par année civile.
+2 Le titulaire de permis de pêche de loisir, ainsi que la personne pratiquant
+un mode de pêche non soumis au régime des permis, ne peut capturer par
+jour plus de :
+– 5 brochets,
+– 5 sandres,
+– 10 corégones,
 
-10
+9
 
-Pêche dans le lac de Morat en 2004, 2005 et 2006 - R intercantonal
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+–
 
 923.62
 
-Approbation
-Les articles 1 à 25 et 27 à 32 al. 1 de ce règlement ont été approuvés par le
-Département fédéral de l’environnement, des transports, de l’énergie et de
-la communication le 20.11.2003.
+2 truites.
 
+3 Le titulaire de permis de pêche de loisir, ainsi que la personne pratiquant
+
+un mode de pêche non soumis au régime des permis, ne peut capturer par
+année civile plus de 150 brochets et 20 truites.
+4 Si le titulaire d’un permis de pêche de loisir est accompagné d’une
+personne pratiquant un mode de pêche non soumis au régime des permis
+ou d’un enfant âgé de moins de 14 ans révolus, le produit total de la pêche
+pratiquée par les intéressés ne peut dépasser les normes fixées par le
+présent article.
+5 Les exceptions autorisées par un canton lors d’un concours de pêche sont
+réservées.
+CHAPITRE 4
+Lieux où la pêche est interdite
+Art. 30
+Zones de protection
+Il est interdit de pêcher :
+a) à l’intérieur de la partie lacustre du canal de la Broye et dans un rayon
+de 100 mètres à compter de l’extrémité de ses môles au moyen de filets
+et de nasses ;
+b) à l’embouchure de la Broye, à l’intérieur des poteaux de démarcation
+sur la partie lac de l’embouchure ;
+c) dans un rayon de 300 mètres de l’embouchure de la Broye, du
+Chandon et du ruisseau de Löwenberg, pendant la période de
+protection de la truite.
+Art. 31
+Autres restrictions
+1 Il est interdit de pêcher :
+a) des môles et des embarcadères, lors du départ ou de l’arrivée d’un
+bateau assurant un service public ;
+b) à moins de 30 mètres des établissements de bains publics ouverts.
+2 A l’entrée ainsi qu’à l’intérieur des ports, il est interdit :
+a) de lancer des lignes ou de pêcher au moyen d’une ligne au lancer ;
+b) de tendre des filets et de poser des nasses de manière à gêner la
+navigation ou à mettre en danger les bateaux et leurs occupants.
+
+10
+
+923.62
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+CHAPITRE 5
+Dispositions finales
+Art. 32
+Abrogation
+Le règlement du 19 mai 2003 sur l’exercice de la pêche dans le lac de
+Morat en 2004, 2005 et 2006 (RSF 923.62) est abrogé.
+Art. 33
+Entrée en vigueur
+Le présent règlement entre en vigueur le 1er janvier 2007.
+
+Approbation
+Les articles 1 à 30, 33 et annexe I de ce règlement ont été approuvés par le
+Département fédéral de l’environnement, des transports, de l’énergie et de
+la communication le 6.10.2006.
+
+ANNEXE
+Mesure de la hauteur des filets de pêche (art. 1 al. 5)
+Hauteur du filet en pêche HP = 2 mètres
+Maille
+(mm)
+
+Nombre de mailles
+
+Hauteur du filet
+mailles fermées
+(m)
+
+23
+
+50
+
+2,3
+
+26
+
+44
+
+2,3
+
+28
+
+41
+
+2,3
+
+30
+
+38
+
+2,3
+
+32
+
+36
+
+2,3
+
+33
+
+35
+
+2,3
+
+34
+
+34
+
+2,3
+
+35
+
+33
+
+2,3
 11
+
+923.62
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+36
+
+32
+
+2,3
+
+38
+
+30
+
+2,3
+
+40
+
+29
+
+2,3
+
+45
+
+26
+
+2,3
+
+50
+
+23
+
+2,3
+
+60
+
+19
+
+2,3
+
+12
+
+923.62
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+Hauteur du filet en pêche HP = 5 mètres
+Maille
+(mm)
+
+Nombre de mailles
+
+Hauteur du filet
+mailles fermées
+(m)
+
+26
+
+110
+
+5,0
+
+28
+
+103
+
+5,0
+
+30
+
+95
+
+4,9
+
+32
+
+90
+
+4,9
+
+34
+
+85
+
+5,0
+
+36
+
+80
+
+5,0
+
+45
+
+64
+
+5,0
+
+50
+
+57
+
+4,9
+
+60
+
+48
+
+5,0
+
+13
