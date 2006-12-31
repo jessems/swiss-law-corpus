@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV)"
 short: "EntsV"
 lang: "de"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20060529-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die in die Schweiz entsandten Arbeitnehmerinnen
 und Arbeitnehmer
 (EntsV)
-vom 21. Mai 2003 (Stand am 23. Mai 2006)
+vom 21. Mai 2003 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat
 gestützt auf die Artikel 2, 4, 6, 7, 9, 14 und 15 des Bundesgesetzes
@@ -75,11 +75,12 @@ SR 823.20
 2
 SR 220
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
-Art. 2
+1
 
 823.201
+Art. 2
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Arbeits- und Ruhezeit
 
@@ -145,9 +146,8 @@ Art. 5
 
 Bauhaupt- und Baunebengewerbe
 
-Als Dienstleistungserbringungen auf dem Sektor des Bauhaupt- und Baunebengewerbes gelten alle Tätigkeiten, welche die Fertigstellung, die Wiederinstandstellung,
-den Unterhalt, die Änderung oder den Abbruch von Bauten umfassen. Dazu gehören
-namentlich:
+Als Dienstleistungserbringungen auf dem Sektor des Bauhaupt- und Baunebengewerbes gelten alle Tätigkeiten, welche die Fertigstellung, die Wiederinstandstellung, den Unterhalt, die Änderung oder den Abbruch von Bauten umfassen. Dazu
+gehören namentlich:
 
 2
 
@@ -163,11 +163,11 @@ Erdarbeiten
 
 eigentliche Bauarbeiten
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-
 4.
 
 Errichtung und Abbau von Fertigbauelementen
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
 5.
 
@@ -235,28 +235,30 @@ Meldung.
 4 Die Meldung muss auf einem offiziellen Formular erstattet werden. Sie muss
 
 enthalten:
-a.
 
 3
 4
 
-3
+a.
 
 Namen, Vornamen, Staatsangehörigkeit, Geschlecht und Geburtsdaten der
 Arbeitnehmerinnen und Arbeitnehmer, die in die Schweiz entsandt werden,
 sowie deren Sozialversicherungsnummern im Staat, in dem der Arbeitgeber
 seinen Sitz hat;
-Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-SR 943.1
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
-823.201
 
 b.
 
 das Datum des Arbeitsbeginns und die voraussichtliche Dauer der Arbeiten;
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+SR 943.1
+
+3
+
+823.201
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 c.
 
@@ -283,9 +285,9 @@ bestätigen. Diese Meldebestätigung ist gebührenpflichtig.
 7 Artikel 19 der Verordnung vom 23. November 19945 über das Zentrale Ausländer-
 
 register ist anwendbar.
-8 Artikel 18 der Verordnung vom 12. April 20066 über das Zentrale Migrationsin-
+8 Artikel 18 der Verordnung vom 12. April 20066 über das Zentrale Migrations-
 
-formationssystem (ZEMIS-Verordnung) ist anwendbar.7
+informationssystem (ZEMIS-Verordnung) ist anwendbar.7
 Art. 7
 
 Ausnahmen von der Meldepflicht
@@ -308,6 +310,7 @@ wenn:
 a.
 
 5
+
 6
 7
 
@@ -316,7 +319,9 @@ a.
 eine Kontrolle nach Artikel 7 des Gesetzes ergibt, dass der Arbeitgeber alle
 oder einen Teil seiner Verpflichtungen nicht eingehalten hat;
 
-SR 142.215
+[AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380
+Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945
+Art. 23]. Siehe heute die V vom 12. April 2006 über das Zentrale Migrationsinformationssystem (SR 142.513).
 SR 142.513
 Eingefügt durch Anhang 3 Ziff. 11 der V vom 12. April 2006 über das Zentrale
 Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
@@ -337,7 +342,7 @@ andere Hinweise bestehen, welche bei der Behörde Zweifel über die Einhaltung d
 2. Kapitel: Finanzierung der paritätischen Kommissionen8
 Art. 8a9
 
-Kontroll und Vollzugskostenbeiträge
+Kontroll- und Vollzugskostenbeiträge
 
 Ausländische Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die Schweiz
 entsenden, schulden die Beiträge an die Kontroll- und Vollzugskosten, die ein allgemeinverbindlich erklärter Gesamtarbeitsvertrag (GAV) Arbeitgebern und Arbeitnehmern auferlegt. Sie müssen gegenüber den durch den GAV eingesetzten paritätischen Organen für die Arbeitgeber- und die Arbeitnehmerbeiträge aufkommen.
@@ -371,8 +376,6 @@ diese von ihrem Vorschlagsrecht Gebrauch gemacht haben (Art. 360b Abs. 2 OR12).
 11
 12
 
-5
-
 Ursprünglich vor Art. 9.
 Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
 (AS 2006 965).
@@ -382,11 +385,12 @@ Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
 (AS 2006 965).
 SR 220
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
-Art. 11
+5
 
 823.201
+Art. 11
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Aufgaben der tripartiten Kommissionen
 
@@ -460,7 +464,9 @@ Zusammenarbeit, Koordination und Ausbildung
 
 1 Die tripartiten Kommissionen des Bundes und der Kantone sowie die paritätischen
 
-Kommissionen, die durch einen allgemeinverbindlich erklärten Gesamtarbeitsvertrag eingesetzt worden sind, arbeiten zusammen. Insbesondere tauschen sie kosten13
+Kommissionen, die durch einen allgemeinverbindlich erklärten Gesamtarbeitsvertrag eingesetzt worden sind, arbeiten zusammen. Insbesondere tauschen sie kosten-
+
+13
 14
 
 6
@@ -485,9 +491,9 @@ Art. 14
 
 Tripartite Kommissionen der Kantone
 
-1 Jeder Kanton trägt die Kosten seiner tripartiten Kommission. Er übernimmt insbe-
+1 Jeder Kanton trägt die Kosten seiner tripartiten Kommission. Er übernimmt ins-
 
-sondere die Kosten für das Sekretariat. Ferner regelt er die Entschädigung an die
+besondere die Kosten für das Sekretariat. Ferner regelt er die Entschädigung an die
 Sozialpartner.
 2 Wenn mehrere Kantone eine gemeinsame tripartite Kommission eingesetzt haben,
 
@@ -520,11 +526,12 @@ auch das Sekretariat. Im Übrigen konstituiert sich die Kommission selbst. Sie e
 ein Reglement, das die Details ihrer Organisation und namentlich ihre Kompetenzen
 sowie diejenigen der Subkommissionen, der Mitglieder und des Präsidiums festhält.
 Das Reglement muss vom Eidgenössischen Departement für Volkswirtschaft genehmigt werden.
+
 7
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
 823.201
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 4. Abschnitt:15 Inspektorinnen und Inspektoren
 Art. 16a
@@ -676,19 +683,21 @@ ist die Direktion für Arbeit des seco.
 2 Die zuständige Bundesbehörde zur Behandlung von Streitfällen, die sich aus dem
 
 Vollzug durch die tripartite Kommission im Sinne von Artikel 360b Absatz 5 des
-OR17 ergeben, ist die Rekurskommission des Eidgenössischen Volkswirtschaftsdepartements.
+OR17 ergeben, ist das Eidgenössische Volkswirtschaftsdepartement.18
 
 17
+18
+
+SR 220
+Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 
 9
 
-SR 220
+823.201
+Art. 17a19
 
 Arbeitsmarkt und Arbeitsbeschaffung
-
-Art. 17a18
-
-823.201
 
 Liste der sanktionierten Arbeitgeber
 
@@ -712,7 +721,7 @@ Liste gelöscht.
 1. Abschnitt: Änderung bisherigen Rechts
 Art. 18
 Die nachstehenden Verordnungen werden wir folgt geändert:
-1. Verordnung vom 23. November 199419 über das Zentrale Ausländerregister
+1. Verordnung vom 23. November 199420 über das Zentrale Ausländerregister
 (ZAR-Verordnung)
 Art. 2 Abs. 1 Bst. e
 ...
@@ -720,21 +729,21 @@ Art. 4 Abs. 1 Bst. m
 ...
 Art. 7 Abs. 2 Bst. h
 ...
-2. Verordnung vom 20. Mai 198720 über die Gebühren zum Bundesgesetz über
+2. Verordnung vom 20. Mai 198721 über die Gebühren zum Bundesgesetz über
 Aufenthalt und Niederlassung der Ausländer (Gebührenverordnung ANAG)
 Art. 12 Abs. 1 Bst. n
 ...
 
-18
 19
 20
+21
 
 10
 
 Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
 (AS 2006 965).
-[AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2004 1569
-Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945 Art. 23]
+[AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3,
+2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945 Art. 23]
 SR 142.241. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
@@ -748,14 +757,14 @@ Art. 19
 
 11
 
+823.201
+
 Arbeitsmarkt und Arbeitsbeschaffung
 
-823.201
-Anhang21
-
+Anhang22
 ...
 
-21
+22
 
 12
 
