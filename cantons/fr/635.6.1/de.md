@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.6.1"
 title: "Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/28149/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6003"
 format: "pdf"
 ---
@@ -420,8 +420,8 @@ mit.
 Art. 43
 Steuerbetrug
 1 Wer zum Zwecke einer Steuerhinterziehung gefälschte, verfälschte oder
-inhaltlich unwahre Urkunden verwendet, wird mit Gefängnis oder mit
-Busse bis zu 30 000 Franken bestraft.
+inhaltlich unwahre Urkunden verwendet, wird mit einer Freiheitsstrafe von
+höchstens drei Jahren oder mit einer Geldstrafe bestraft.
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 Art. 44
 Anwendbarkeit des Strafrechts und des Strafprozessrechts
@@ -452,6 +452,7 @@ Steuer zum Ausgleich der Verminderung des Kulturlandes – G
 2 Die Verwirkung tritt zehn Jahre nach dem Tag ein, an dem eine Busse
 
 rechtskräftig wurde.
+
 7. KAPITEL
 Schlussbestimmungen
 Art. 47

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.6.1"
 title: "Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/28149/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6003"
 format: "pdf"
 ---
@@ -35,8 +35,11 @@ mai 1990 sur les améliorations foncières.
 3 Le Conseil d’Etat fait rapport au Grand Conseil sur le produit de la
 perception de l’impôt et sur son utilisation, dans le compte rendu annuel.
 Art. 3
+
 Actes donnant lieu à imposition
+
 1 L’impôt est prélevé en cas d’aliénation de terrain productif entraînant une
+
 diminution de l’aire agricole.
 2 Lorsque le terrain a été soustrait à l’aire agricole dans les deux ans avant
 son aliénation, l’impôt est prélevé lors de celle-ci dans la mesure où il n’a
@@ -60,18 +63,19 @@ d’aliénation. Il en est de même de la cession de tels droits constitués en
 faveur du propriétaire.
 Art. 5
 Débiteurs
-1
 L’aliénateur est le débiteur de l’impôt.
 2 S’il y a plusieurs débiteurs, ils sont solidairement responsables du
 paiement de l’impôt.
 3 Les héritiers répondent solidairement, jusqu’à concurrence de leur part
 héréditaire, du paiement de l’impôt dû par le défunt.
+1
+
 Art. 6
 Exemption
 L’Etat est exempté de l’impôt.
 Art. 7
 Prescription et péremption du droit de taxer
-1 Le droit de taxer se prescrit par cinq ans à compter du jour de la
+droit de taxer se prescrit par cinq ans à compter du jour de la
 conclusion de l’acte d’aliénation donnant lieu à prélèvement.
 2 L’article 151 al. 2 et 3 de la loi du 6 juin 2000 sur les impôts cantonaux
 directs est applicable par analogie à la suspension et à l’interruption de la
@@ -79,12 +83,11 @@ prescription.
 3 Le droit de taxer se périme par dix ans à compter du jour de la conclusion
 de l’acte d’aliénation donnant lieu à prélèvement, sous réserve d’un délai
 plus long du droit de sanctionner.
+1 Le
+
 Art. 8
-
 Base de calcul
-
 1 L’impôt est calculé sur la base du prix d’aliénation du terrain ; à défaut de
-
 prix ou si ce dernier ne correspond manifestement pas à la valeur vénale du
 terrain, l’impôt est calculé sur celle-ci.
 2 Si, lors de l’aliénation, le terrain est déjà équipé ou construit, les frais
@@ -99,6 +102,7 @@ Impôt destiné à compenser la diminution de l’aire agricole – L
 3 En cas de vente immobilière forcée, l’impôt est calculé sur la base des
 
 prestations convenues.
+
 Art. 9
 Taux
 L’impôt est prélevé au taux de 4 %.
@@ -153,7 +157,7 @@ CHAPITRE TROISIÈME
 Taxation
 Art. 15
 Eléments
-La taxation se fait sur la base des pièces justificatives jointes à la
+1 La taxation se fait sur la base des pièces justificatives jointes à la
 réquisition d’inscription au registre foncier.
 2 Elle se fait également à partir des indications complémentaires que
 doivent fournir, sur demande, le débiteur de l’impôt ou son représentant à
@@ -163,8 +167,6 @@ la loi du 6 juin 2000 sur les impôts cantonaux directs sont au surplus
 applicables.
 3 Au besoin, l’autorité de taxation soumet le cas à une commission
 d’estimation.
-1
-
 Art. 16
 Forme
 1 La taxation fait l’objet d’un bordereau daté et signé, contenant la base de
@@ -269,7 +271,6 @@ poursuite peut être introduite.
 ordonné sur tout ou partie de ses biens, une poursuite peut être introduite
 sans sommation préalable.
 4 Les frais de perception sont mis à la charge du débiteur.
-
 6
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
@@ -313,8 +314,11 @@ compter du jour du paiement, sous réserve d’un délai plus long du droit de
 demander une révision.
 Art. 34
 Rappel
-1 Lorsque, en raison de faits ou de moyens de preuve que l’autorité
+Lorsque, en raison de faits ou de moyens de preuve que l’autorité
 compétente ne pouvait pas connaître, une taxation définitive est restée
+
+1
+
 7
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
@@ -340,8 +344,8 @@ Art. 36
 Inobservation de prescriptions d’ordre
 1 Celui qui, en dépit d’une sommation et sans qu’il y ait soustraction,
 enfreint intentionnellement ou par négligence une obligation qui lui
-incombe en vertu de la présente loi ou d’une mesure prise en application de
-celle-ci est passible d’une amende de 1000 francs au plus.
+incombe en vertu de la présente loi ou d’une mesure prise en application
+de celle-ci est passible d’une amende de 1000 francs au plus.
 2 Dans les cas graves ou de récidive, l’amende est de 10 000 francs au plus.
 Art. 37
 
@@ -397,19 +401,19 @@ l’invite à présenter ses observations.
 2 Elle fixe le montant de l’amende en tenant compte du degré de
 culpabilité, des circonstances de l’acte et des conditions personnelles.
 3 Elle notifie sa décision au contrevenant sous pli recommandé.
-
+2. Délits
+Art. 43
+Fraude
+1 Celui qui, dans le but de commettre une soustraction d’impôt, fait usage
+de titres faux, falsifiés ou inexacts quant à leur contenu est punissable
 9
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
 
 635.6.1
 
-2. Délits
-Art. 43
-Fraude
-1 Celui qui, dans le but de commettre une soustraction d’impôt, fait usage
-de titres faux, falsifiés ou inexacts quant à leur contenu est punissable de
-l’emprisonnement ou de l’amende jusqu’à 30 000 francs.
+d’une peine privative de liberté de trois ans au plus ou d’une peine
+pécuniaire.
 2 La répression de la soustraction de l’impôt demeure réservée.
 Art. 44
 Application du droit pénal et de la procédure pénale
@@ -437,12 +441,6 @@ Art. 47
 
 Droit transitoire
 
-10
-
-Impôt destiné à compenser la diminution de l’aire agricole – L
-
-635.6.1
-
 Art. 48
 
 Modifications
@@ -452,6 +450,12 @@ La loi du 25 novembre 1952 d’application de la loi fédérale du 12 juin
 1951 sur le maintien de la propriété foncière rurale (RSF 214.2.1) est
 modifiée comme il suit :
 ...
+10
+
+Impôt destiné à compenser la diminution de l’aire agricole – L
+
+635.6.1
+
 Art. 49
 b) Loi sur les améliorations foncières
 La loi du 30 mai 1990 sur les améliorations foncières (RSF 917.1) est
