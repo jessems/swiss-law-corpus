@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente"
 lang: "it"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/50042/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50043/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
 format: "pdf"
 ---
@@ -12,15 +12,16 @@ format: "pdf"
 170.340 Ordinanza sulla delegazione di competenze del Governo ai dipartimenti
 emanata dal Governo il 22 dicembre 1969
 Art.
+1
 
 1
 
-1 Le seguenti pratiche elencate nell'articolo 28 della legge del 5 maggio 1944 1 d'introduzione al codice civile svizzero
+1 Le seguenti pratiche elencate nell'articolo 15 della legge d'introduzione del 12 giugno 1994 al Codice civile svizzero 2
 
-vengono affidate per il disbrigo al Dipartimento di giustizia e polizia:
+vengono affidate per il disbrigo al Dipartimento di giustizia, sicurezza e sanità:
 a)
 
-... 2
+... 3
 
 b)
 
@@ -28,40 +29,39 @@ la concessione del cambiamento di nome a norma dell'articolo 30 CC,
 
 c)
 
-... 3
+... 4
 
 d)
 
-l'autorizzazione di adozione giusta l'articolo 267 CC.
+... 5
 
-2 ... 4
-
-Art.
-
-2 5
-
-L'erogazione di sussidi in virtù dell'articolo 76 della legge scolastica spetta al Dipartimento dell'educazione.
-Art.
-
-3 6
+2 ... 6
 
 Art.
 
-4
-
-La cancellazione di multe non commutabili in arresto e di spese giudiziarie e amministrative che sono dovute al Cantone
-e non si possono riscuotere, è di competenza del Dipartimento delle finanze e militare.
-Art.
-
-5 7
+2 7
 
 Art.
 
-6 8
+3 8
 
-1 Le aggiudicazioni di lavori per opere intraprese da comuni, unioni di comuni, cooperative e simili con sussidi cantonali
+Art.
 
-devono essere approvate:
+4 9
+
+Art.
+
+5 10
+
+Art.
+
+6
+
+1
+
+11 Le aggiudicazioni di lavori per opere intraprese da comuni, unioni di comuni, cooperative e simili con sussidi
+
+cantonali devono essere approvate:
 a)
 
 dal Governo se l'aggiudicazione a singole imprese supera i 300 000 franchi,
@@ -76,21 +76,19 @@ dalla competente divisione amministrativa se l'aggiudicazione a singole imprese 
 
 2
 
-9 Se l'aggiudicazione a singole imprese supera il limite di tolleranza giusta le vigenti "Istruzioni del Governo per
+12 Se l'aggiudicazione a singole imprese supera il limite di tolleranza giusta le vigenti «Istruzioni del Governo per
 
-l'aggiudicazione e il sussidiamento di opere da parte del Cantone", è necessaria in ogni caso l'approvazione del
+l'aggiudicazione e il sussidiamento di opere da parte del Cantone», è necessaria in ogni caso l'approvazione del
 Governo.
 3
 
-10 Sono escluse dall'obbligo d'approvazione le aggiudicazioni di lavori per le opere del settore scolastico e sanitario
+13 Sono escluse dall'obbligo d'approvazione le aggiudicazioni di lavori per le opere del settore scolastico e sanitario
 
 sussidiate dal Cantone.
 Art.
 
-7 11
+7 14
 
-Il Dipartimento delle finanze e militare nomina i commissari civili giusta l'articolo 89 capoverso 3 del decreto federale
-concernente l'amministrazione dell'esercito del 30 marzo 1949. 12
 Art.
 
 8
@@ -99,25 +97,24 @@ Art.
 
 a)
 
-il decreto del Governo sulla delegazione di competenze ai Dipartimenti, del 21 aprile 1952 13 ,
+il decreto del Governo sulla delegazione di competenze ai Dipartimenti, del 21 aprile 1952 15 ,
 
 b)
 
-il decreto del Governo concernente l'aggiudicazione di lavori in opera sovvenzionate, dall'8 giugno 1965 14 .
+il decreto del Governo concernente l'aggiudicazione di lavori in opera sovvenzionate, dall'8 giugno 1965 16 .
 
 2 La modifica dell'articolo 38 capoverso 2, articolo 41, articolo 64 capoversi 2 e 3 e articolo 76 capoverso 1 delle
 
 disposizioni di attuazione dell'ordinanza sul personale entra in vigore solo con la necessaria revisione dell'ordinanza sul
-personale. 15
+personale. 17
 Note finali
-
 1
 
-LICC: CSC 210.100; CC: RS 210
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4280; entrato in vigore il 1° gen. 2007
 
 2
 
-Abrogazione giusta DG del 27 ott. 1998
+CC vedi RS 210; LICC vedi CSC 210.100
 
 3
 
@@ -129,7 +126,7 @@ Abrogazione giusta DG del 27 ott. 1998
 
 5
 
-Testo giusta CSC 710.620
+Abrogazione giusta l'appendice 2 OOGA; AGS 2006, FUC 4280; entrata in vigore il 1° gen. 2007
 
 6
 
@@ -137,37 +134,45 @@ Abrogazione giusta DG del 27 ott. 1998
 
 7
 
-Abrogazione giusta DG del 27 ott. 1998
+Abrogazione giusta l'appendice 2 OOGA; AGS 2006, FUC 4280; entrata in vigore il 1° gen. 2007
 
 8
 
-Testo giusta revisione tramite art. 1 cifra 1 dell'ordinanza sullo sgravio del Governo del 12 marzo 1996, AGS 1996, 3567;
-entrata in vigore il 1o apr. 1996 (non tradotta)
+Abrogazione giusta DG del 27 ott. 1998
 
 9
 
-Cpv. 2 riveduto giusta DG 21 mar. 1988
+Abrogazione giusta art. 54 lett. c OLGF, CSC 710.110
 
 10
 
-Testo giusta DG del 9 dic. 1997
+Abrogazione giusta DG del 27 ott. 1998
 
 11
 
-Testo giusta l'ordinanza sullo sgravio del Governo del 12 mar. 1996; vedi nota all'art. 6 cpv. 1
+Testo giusta revisione tramite art. 1 n. 1 dell'ordinanza sullo sgravio del Governo del 12 mar. 1996, AGS 1996, 3567;
+entrata in vigore il 1o apr. 1996 (non tradotta)
 
 12
 
-RS 510.30
+Testo giusta DG del 21 mar. 1988
 
 13
 
-Traduzione dattiloscritta
+Testo giusta DG del 9 dic. 1997
 
 14
 
-Non contenuto nella RC
+Abrogazione giusta l'appendice 2 OOGA; AGS 2006, FUC 4281; entrata in vigore il 1° gen. 2007
 
 15
+
+aRB 100
+
+16
+
+Non contenuto nell'AGS
+
+17
 
 Per la OP vedi CSC 170.400
