@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "783.33"
 title: "Vertrag betreffend den gemeinsamen Betrieb von Abwasserreinigungsanlagen"
 lang: "de"
-version: "1980-09-01"
-source: "https://www.lexfind.ch/tolv/15073/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/252884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3573"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ format: "pdf"
 Vertrag betreffend den gemeinsamen Betrieb von
 Abwasserreinigungsanlagen (Konsortialbetriebsvertrag)
 Vom 26. Juni 1979 (Stand 1. Januar 2007)
-
 Der Kanton Basel-Stadt, vertreten durch den Regierungsrat, der Regierungsrat
 gleichzeitig handelnd für die Einwohnergemeinde der Stadt Basel, der Kanton
 Basel-Landschaft, vertreten durch den Regierungsrat, und die Einfache Gesellschaft, bestehend aus der Ciba-Geigy AG in Basel und der F. Hoffmann-La
@@ -25,10 +24,8 @@ Roche & Co. AG in Basel,1) beschliessen:
 1 Verpflichtungen der Parteien aus der Gewässerschutzgesetzgebung
 Ziff. 1.1 Ausgangslage
 1
-Aufgrund der eidgenössischen Gewässerschutzgesetzgebung sind die
-Kantone Basel-Stadt und Basel-Landschaft zur Reinigung der kommunalen
-Abwässer, die Chemiefirmen zur Reinigung ihrer industriellen Abwässer verpflichtet. Im Rahmen dieser Verpflichtung haben die Parteien u.a. folgende
-Gewässerschutzmassnahmen getroffen:
+Aufgrund der eidgenössischen Gewässerschutzgesetzgebung sind die Kantone Basel-Stadt und Basel-Landschaft zur Reinigung der kommunalen Abwässer, die Chemiefirmen zur Reinigung ihrer industriellen Abwässer verpflichtet.
+Im Rahmen dieser Verpflichtung haben die Parteien u.a. folgende Gewässerschutzmassnahmen getroffen:
 Ziff. 1.1.1 Kanton Basel-Stadt
 1
 
@@ -69,24 +66,25 @@ Ziff. 1.1.4 Die 3 Parteien gemeinsam
 Erstellung einer allen Parteien dienenden, im Eigentum der Einwohnergemeinde der Stadt Basel stehenden Schlammbehandlungsanlage auf dem ehemaligen Gaswerkareal.
 2
 Erstellung weiterer allen Parteien dienenden, im Eigentum der Einwohnergemeinde der Stadt Basel stehender Werke und Anlagen auf dem ehemaligen
-Gaswerkareal (Betriebsgebäude mit Labor und Werkstatt, Strassen und Plätze, ELT-Bauten).
+Gaswerkareal (Betriebsgebäude mit Labor und Werkstatt, Strassen und Plätze,
+ELT-Bauten).
 3
-Die Projektierung, Erstellung und Finanzierung der vorgenannten Gewässerschutzanlagen wird von den Parteien nach den Bestimmungen des Konsortialvertrages vom 10. Mai 19741) gemeinsam durchgeführt.
+Die Projektierung, Erstellung und Finanzierung der vorgenannten Gewässerschutzanlagen wird von den Parteien nach den Bestimmungen des Konsortialvertrages vom 10. Mai 19742) gemeinsam durchgeführt.
 4
 Das Recht der Mitbenützung der Ableitung ARA Basel – Rhein
 (Ziff. 1.1.1 Abs. 1 lit. b.) sowie der Schlammbehandlungsanlage und der übrigen gemeinsamen Werke und Anlagen (Ziff. 1.1.4) durch die beiden Chemiefirmen ist in der Änderung vom 26. Juni 1979 des Konsortialvertrages vom
-10. Mai 19742) geregelt.
+10. Mai 19743) geregelt.
 Ziff. 1.2
 
 Die Pflicht der Parteien zum Betrieb ihrer Gewässerschutzanlagen
 1
-Aufgrund der Gewässerschutzgesetzgebung sind die Parteien verpflichtet,
-die von ihnen erstellten Gewässerschutzanlagen (nachstehend Abwasseranlagen genannt) ordnungsgemäss zu betreiben, zu unterhalten, zu reparieren, erforderlichenfalls zu erneuern, allenfalls geänderten gesetzlichen Vorschriften
-anzupassen und, falls es die Bedürfnisse verlangen, im Rahmen der vorhandenen Möglichkeiten zu erweitern. Diese Tätigkeiten werden in diesem Vertrag
+Aufgrund der Gewässerschutzgesetzgebung sind die Parteien verpflichtet, die
+von ihnen erstellten Gewässerschutzanlagen (nachstehend Abwasseranlagen
+genannt) ordnungsgemäss zu betreiben, zu unterhalten, zu reparieren, erforderlichenfalls zu erneuern, allenfalls geänderten gesetzlichen Vorschriften anzupassen und, falls es die Bedürfnisse verlangen, im Rahmen der vorhandenen Möglichkeiten zu erweitern. Diese Tätigkeiten werden in diesem Vertrag
 unter dem Begriff «Betrieb der Abwasseranlagen» zusammengefasst.
 
-1) GS 25.912, SGS 783.32
 2) GS 25.912, SGS 783.32
+3) GS 25.912, SGS 783.32
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -110,12 +108,11 @@ Stimme enthalten würden. Das Erfordernis ihrer ausdrücklichen Zustimmung
 gemäss Ziff. 2.2.4 Abs. 1 lit. b. Ziff. 1 bleibt vorbehalten. *
 Ziff. 2.1.2 Die Gründung der Aktiengesellschaft
 1
-Zur Erreichung einer optimalen Koordination und Rationalisierung vereinbaren die Partner im nachbeschriebenen Umfange den gemeinsamen Betrieb ihrer Abwasseranlagen. Sie schliessen sich zu diesem Zwecke zu einer Aktien gesellschaft zusammen.
+Zur Erreichung einer optimalen Koordination und Rationalisierung vereinbaren die Partner im nachbeschriebenen Umfange den gemeinsamen Betrieb ihrer Abwasseranlagen. Sie schliessen sich zu diesem Zwecke zu einer Aktiengesellschaft zusammen.
 Ziff. 2.1.3 Übertragung des Betriebs auf die Aktiengesellschaft
 1
-Die Partner übertragen die mit dem Betrieb ihrer Abwasseranlagen zusammenhängenden Aufgaben im nachbeschriebenen Umfang der Aktiengesellschaft. Seitens der Chemiefirmen erfolgt diese Übertragung mit der Unterzeichnung und dem Inkrafttreten dieses Vertrages. Seitens der Kantone erfolgt
-diese Übertragung aufgrund besonderer Regierungsratsbeschlüsse gestützt
-auf das eidgenössische Gewässerschutzgesetz.
+Die Partner übertragen die mit dem Betrieb ihrer Abwasseranlagen zusammenhängenden Aufgaben im nachbeschriebenen Umfang der Aktiengesellschaft. Seitens der Chemiefirmen erfolgt diese Übertragung mit der Unterzeichnung und dem Inkrafttreten dieses Vertrages. Seitens der Kantone erfolgt diese Übertragung aufgrund besonderer Regierungsratsbeschlüsse gestützt auf
+das eidgenössische Gewässerschutzgesetz.
 Ziff. 2.1.4 Eigentumsverhältnisse an den Abwasseranlagen
 1
 Die Zusammenarbeit der Partner berührt die Eigentumsverhältnisse an ihren
@@ -134,9 +131,7 @@ Ziff. 2.2.1 Zweck
 1
 Der statutarische Zweck der Gesellschaft ist wie folgt umschrieben:
 a.
-Zweck der Gesellschaft ist die Unterstützung der Aktionäre bei der Erfüllung der ihnen gemäss Gewässerschutzgesetzgebung obliegenden Verpflichtungen, insbesondere durch Betrieb, Unterhalt und Ausbau von
-Kläranlagen und weiteren der Abwasserreinigung dienenden Werke und
-Anlagen in der Region Basel.
+Zweck der Gesellschaft ist die Unterstützung der Aktionäre bei der Erfüllung der ihnen gemäss Gewässerschutzgesetzgebung obliegenden Verpflichtungen, insbesondere durch Betrieb, Unterhalt und Ausbau von Kläranlagen und weiteren der Abwasserreinigung dienenden Werke und Anlagen in der Region Basel.
 b.
 Zur Erfüllung dieses Zweckes kann die Gesellschaft sämtliche erforderlichen kaufmännischen, baulichen industriellen und finanziellen Tätigkeiten
 ausüben.
@@ -197,9 +192,8 @@ b.
 Der Betriebsleiter, der mit Zustimmung aller Verwaltungsräte zu wählen
 ist, führt den Betrieb und ist der Geschäftsführung gegenüber verantwortlich.
 c.
-Dem Verwaltungsrat stehen als Fachgremien mit beratender Funktion
-eine juristische Kommission und eine Finanzkommission zur Seite, die
-aus Vertretern aller Partner zusammengesetzt sind.
+Dem Verwaltungsrat stehen als Fachgremien mit beratender Funktion eine juristische Kommission und eine Finanzkommission zur Seite, die aus
+Vertretern aller Partner zusammengesetzt sind.
 d. * Dem Betriebsleiter steht als Fachgremium mit beratender Funktion und
 als Kontaktstelle die Betriebskonferenz zur Seite. Die Betriebskonferenz
 setzt sich zusammen aus je 1 Vertreter des Kantons Basel-Stadt, des
@@ -240,22 +234,21 @@ Die übrigen Entscheidungen werden mit Mehrheitsbeschlüssen gefällt.
 
 Ziff. 2.2.5 Verzicht auf Gewinnausschüttungen
 1
-Die Gesellschaft verzichtet auf die Erzielung eines Gewinnes. Sie entfaltet
-ihre Tätigkeiten nach dem Kostendeckungsprinzip. Es werden keine Dividenden ausgeschüttet. Allfällige Gewinne werden vorgetragen oder zu Reservestellungen verwendet.
+Die Gesellschaft verzichtet auf die Erzielung eines Gewinnes. Sie entfaltet ihre Tätigkeiten nach dem Kostendeckungsprinzip. Es werden keine Dividenden
+ausgeschüttet. Allfällige Gewinne werden vorgetragen oder zu Reservestellungen verwendet.
 Ziff. 2.2.6 Übertragung von Aktien/Vorkaufsrecht
 1
 Die Übertragung von Aktien bedarf zu ihrer Gültigkeit der Zustimmung des
 Verwaltungsrates.
 2
 Dieser kann seine Zustimmung ohne Angabe von Gründen verweigern. Die
-Zustimmung muss jedoch erteilt worden, wenn die Veräusserung auf dem
-Wege der Gesamtrechtsnachfolge (z.B. Fusion) oder im Zusammenhang mit
-der Übertragung eines Betriebes bzw. einer Liegenschaft, welcher die Abwasseranlagen dienen, erfolgt.
+Zustimmung muss jedoch erteilt worden, wenn die Veräusserung auf dem Wege der Gesamtrechtsnachfolge (z.B. Fusion) oder im Zusammenhang mit der
+Übertragung eines Betriebes bzw. einer Liegenschaft, welcher die Abwasseranlagen dienen, erfolgt.
 3
 Im Falle des Verkaufs von Aktien – mit Ausnahme eines Verkaufs auf dem
 Wege der Gesamtrechtsnachfolge (z. B. Fusion) oder im Zusammenhang mit
 der Übertragung eines Betriebes bzw. einer Liegenschaft, welcher die Abwasseranlagen dienen oder des Verkaufs von einem Kanton an eine seiner
-Gemeinden oder umgekehrt – steht den Aktionären das Vorkaufsrecht im Ver hältnis ihres bisherigen Aktienbesitzes zu. Im Falle der Ausübung dieses Vorkaufsrechtes ist dem veräussernden Aktionär der Nominalwert bzw. der niedrigere baselstädtische Steuerwert zu vergüten. Dem Verkauf der Aktien als Vorkaufsfall ist jede andere Veräusserung der Aktien (z.B. Schenkung) gleichgestellt.
+Gemeinden oder umgekehrt – steht den Aktionären das Vorkaufsrecht im Verhältnis ihres bisherigen Aktienbesitzes zu. Im Falle der Ausübung dieses Vorkaufsrechtes ist dem veräussernden Aktionär der Nominalwert bzw. der niedrigere baselstädtische Steuerwert zu vergüten. Dem Verkauf der Aktien als Vorkaufsfall ist jede andere Veräusserung der Aktien (z.B. Schenkung) gleichgestellt.
 2.3 Die besonderen Aufgaben der Aktiengesellschaft
 Ziff. 2.3.1 Allgemeines
 1
@@ -271,8 +264,6 @@ GS 27.533
 
 783.33
 
-2
-
 Die Aktiengesellschaft kontrolliert und überprüft die von den Partnern zu
 gewährleistende Abwasserbeschaffenheit (vgl. Ziff. 2.4.1) der in die Reinigungsanlagen einzuleitenden Abwasser und ist dafür verantwortlich, dass eingehalten werden:
 a.
@@ -284,6 +275,8 @@ die im Hinblick auf Sicherheit und Hygiene erforderlichen Massnahmen.
 3
 Im Zusammenhang mit der Einhaltung der vertraglichen Verpflichtungen der
 Partner steht der Aktiengesellschaft das fachtechnische Weisungsrecht zu.
+2
+
 Ziff. 2.3.2 Insbesondere das Personal
 1
 Die Anstellungsbedingungen des bei der Aktiengesellschaft beschäftigten
@@ -365,10 +358,11 @@ Schlammbehandlungsanlage: Die Kosten werden je zur Hälfte einerseits
 auf die Kantone Basel-Stadt und Basel-Landschaft und anderseits auf die
 einfache Gesellschaft der Chemiefirmen verteilt.
 d.
-Übrige gemeinsame Werke und Anlagen: Die Kosten werden je zur Hälfte einerseits auf die Kantone Basel-Stadt und Basel-Landschaft und
-anderseits auf die einfache Gesellschaft der Chemiefirmen verteilt.
+Übrige gemeinsame Werke und Anlagen: Die Kosten werden je zur Hälfte
+einerseits auf die Kantone Basel-Stadt und Basel-Landschaft und anderseits auf die einfache Gesellschaft der Chemiefirmen verteilt.
 3
 Die Kostenteiler (Verteilschlüssel) werden nach Abschluss des Probebetriebes jährlich überprüft und allfällig veränderten Verhältnissen angepasst.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.533
@@ -377,16 +371,16 @@ GS 27.533
 
 783.33
 
-4
-
 Die Partner stellen die von ihnen geschuldeten Kostenbeiträge der Aktiengesellschaft zur Verfügung; diese rechnet darüber jährlich ab. Die Partner haben
 an diese Kostenbeiträge vierteljährlich vorauszahlbare angemessene Akontozahlungen zu leisten.
+4
+
 Ziff. 2.3.6 Grundsatz der wirtschaftlichen Betriebsführung
 1
 Unter Vorbehalt der aus den gesetzlichen Vorschriften sich ergebenden Auflagen ist die Aktiengesellschaft nach rein wirtschaftlichen Kriterien tätig. Sie
 strebt hiebei insbesondere einen möglichst sparsamen und kostengünstigen
-Betrieb der Abwasseranlagen an und hat bei der Betriebsführung die nach
-dem Stande der Technik gebotene Sorgfalt anzuwenden.
+Betrieb der Abwasseranlagen an und hat bei der Betriebsführung die nach dem
+Stande der Technik gebotene Sorgfalt anzuwenden.
 Ziff. 2.3.7 Geheimhaltungspflicht
 1
 Die Organe und das Personal der Gesellschaft sind verpflichtet, über
@@ -399,7 +393,7 @@ zur Verfügung.
 2.4 Besondere Pflichten der Partner gegenüber der Aktiengesellschaft
 Ziff. 2.4.1 Abwassermengen und -beschaffenheit
 1
-Die Partner sind verpflichtet, dafür besorgt zu sein, dass die in die Abwasseranlagen einzuleitenden Abwässer hinsichtlich Menge und Qualität so beschaffen sind, dass der Betrieb der Kläranlagen nicht beeinträchtigt bzw. das Einhal ten der behördlichen Auflagen an das gereinigte Abwasser nicht verhindert
+Die Partner sind verpflichtet, dafür besorgt zu sein, dass die in die Abwasseranlagen einzuleitenden Abwässer hinsichtlich Menge und Qualität so beschaffen sind, dass der Betrieb der Kläranlagen nicht beeinträchtigt bzw. das Einhalten der behördlichen Auflagen an das gereinigte Abwasser nicht verhindert
 wird.
 Ziff. 2.4.2 Informationspflicht
 1
@@ -419,7 +413,7 @@ GS 27.533
 
 Ziff. 2.4.3 Technische Assistenz
 1
-Sofern die Abwässer der Partner spezielle abwassertechnische Untersuchungen und Messungen erfordern, sind sie verpflichtet, entsprechende Spezialun tersuchungen entweder im Auftrag der Aktiengesellschaft selber auszuführen
+Sofern die Abwässer der Partner spezielle abwassertechnische Untersuchungen und Messungen erfordern, sind sie verpflichtet, entsprechende Spezialuntersuchungen entweder im Auftrag der Aktiengesellschaft selber auszuführen
 oder der Aktiengesellschaft die erforderlichen Untersuchungs- und Messapparaturen zur Verfügung zu stellen. Alle mit derartigen Spezialuntersuchungen
 zusammenhängenden Kosten gehen allein zulasten des betreffenden Partners.
 Ziff. 2.4.4 Partnerseitige Dienste
@@ -479,8 +473,9 @@ Ziff. 3.2 Änderungen des Vertrages
 Dieser Vertrag kann – unter Vorbehalt des öffentlichen Rechtes – nur mit Zustimmung aller Partner abgeändert werden.
 Ziff. 3.3 Vorbehalt des öffentlichen Rechtes
 1
-Die Partner und die Aktiengesellschaft verfolgen ihre Tätigkeit im Rahmen
-der eidgenössischen und kantonalen öffentlich-rechtlichen Gesetzgebung, insbesondere der Gewässerschutzgesetzgebung. Diese Gesetzgebung geht diesem Vertrag und dem Aktiengesellschaftsstatut vor.
+Die Partner und die Aktiengesellschaft verfolgen ihre Tätigkeit im Rahmen der
+eidgenössischen und kantonalen öffentlich-rechtlichen Gesetzgebung, insbesondere der Gewässerschutzgesetzgebung. Diese Gesetzgebung geht diesem
+Vertrag und dem Aktiengesellschaftsstatut vor.
 2
 Insbesondere können Vertrag und Statut die öffentlichrechtlichen Aufgaben
 und Befugnisse, welche die Gesetzgebung dem Kanton Basel-Stadt überträgt,
@@ -491,11 +486,11 @@ Die Partner unterwerfen sich für alle Streitigkeiten aus diesem Vertrag dem
 Gerichtsstande von Basel-Stadt.
 Ziff. 3.5 Inkrafttreten
 1
-Dieser Vertrag tritt in Kraft, sobald er allseitig unterzeichnet und von den Re gierungen und Parlamenten der Kantone Basel-Stadt und Basel-Landschaft
+Dieser Vertrag tritt in Kraft, sobald er allseitig unterzeichnet und von den Regierungen und Parlamenten der Kantone Basel-Stadt und Basel-Landschaft
 genehmigt und die Referendumsfrist unbenützt abgelaufen bzw. der Vertrag in
-einer allfälligen Volksabstimmung angenommen worden ist. 1)
+einer allfälligen Volksabstimmung angenommen worden ist.4)
 
-1) BS: Genehmigt vom Grossen Rat am 20. Dezember 1979 und angenommen in der Volksabstimmung vom 8. Juni 1980.
+4) BS: Genehmigt vom Grossen Rat am 20. Dezember 1979 und angenommen in der Volksabstimmung vom 8. Juni 1980.
 BL: Genehmigt vom Landrat am 1. September 1980.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -506,8 +501,8 @@ GS 27.533
 
 12
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -531,7 +526,7 @@ GS 27.533
 
 01.04.1999
 
-Ziff. 2.2.2 Abs. 2, lit. c.
+Ziff. 2.2.2 Abs. 2, Bst. c.
 
 geändert
 
@@ -541,7 +536,7 @@ geändert
 
 01.04.1999
 
-Ziff. 2.2.3 Abs. 2, lit. a.
+Ziff. 2.2.3 Abs. 2, Bst. a.
 
 geändert
 
@@ -551,7 +546,7 @@ geändert
 
 01.04.1999
 
-Ziff. 2.2.3 Abs. 2, lit. b.
+Ziff. 2.2.3 Abs. 2, Bst. b.
 
 geändert
 
@@ -561,7 +556,7 @@ geändert
 
 01.04.1999
 
-Ziff. 2.2.3 Abs. 3, lit. a.
+Ziff. 2.2.3 Abs. 3, Bst. a.
 
 geändert
 
@@ -571,7 +566,7 @@ geändert
 
 01.04.1999
 
-Ziff. 2.2.3 Abs. 3, lit. d.
+Ziff. 2.2.3 Abs. 3, Bst. d.
 
 geändert
 
@@ -581,7 +576,7 @@ geändert
 
 01.04.1999
 
-Ziff. 2.3.4 Abs. 1, lit. b.
+Ziff. 2.3.4 Abs. 1, Bst. b.
 
 geändert
 
@@ -621,7 +616,7 @@ geändert
 
 01.01.2007
 
-Ziff. 2.2.2 Abs. 2, lit. c.
+Ziff. 2.2.2 Abs. 2, Bst. c.
 
 geändert
 
@@ -631,7 +626,7 @@ geändert
 
 01.01.2007
 
-Ziff. 2.2.3 Abs. 2, lit. b.
+Ziff. 2.2.3 Abs. 2, Bst. b.
 
 geändert
 
@@ -641,7 +636,7 @@ geändert
 
 01.01.2007
 
-Ziff. 2.2.3 Abs. 2, lit. e.
+Ziff. 2.2.3 Abs. 2, Bst. e.
 
 geändert
 
@@ -651,7 +646,7 @@ geändert
 
 01.01.2007
 
-Ziff. 2.2.3 Abs. 3, lit. d.
+Ziff. 2.2.3 Abs. 3, Bst. d.
 
 geändert
 
@@ -685,10 +680,10 @@ GS 27.533
 
 13
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -726,7 +721,7 @@ geändert
 
 --
 
-Ziff. 2.2.2 Abs. 2, lit. c.
+Ziff. 2.2.2 Abs. 2, Bst. c.
 
 09.03.1999
 
@@ -736,7 +731,7 @@ geändert
 
 --
 
-Ziff. 2.2.2 Abs. 2, lit. c.
+Ziff. 2.2.2 Abs. 2, Bst. c.
 
 06.11.2006
 
@@ -746,7 +741,7 @@ geändert
 
 --
 
-Ziff. 2.2.3 Abs. 2, lit. a.
+Ziff. 2.2.3 Abs. 2, Bst. a.
 
 09.03.1999
 
@@ -756,7 +751,7 @@ geändert
 
 --
 
-Ziff. 2.2.3 Abs. 2, lit. b.
+Ziff. 2.2.3 Abs. 2, Bst. b.
 
 09.03.1999
 
@@ -766,7 +761,7 @@ geändert
 
 --
 
-Ziff. 2.2.3 Abs. 2, lit. b.
+Ziff. 2.2.3 Abs. 2, Bst. b.
 
 06.11.2006
 
@@ -776,7 +771,7 @@ geändert
 
 --
 
-Ziff. 2.2.3 Abs. 2, lit. e.
+Ziff. 2.2.3 Abs. 2, Bst. e.
 
 06.11.2006
 
@@ -786,7 +781,7 @@ geändert
 
 --
 
-Ziff. 2.2.3 Abs. 3, lit. a.
+Ziff. 2.2.3 Abs. 3, Bst. a.
 
 09.03.1999
 
@@ -796,7 +791,7 @@ geändert
 
 --
 
-Ziff. 2.2.3 Abs. 3, lit. d.
+Ziff. 2.2.3 Abs. 3, Bst. d.
 
 09.03.1999
 
@@ -806,7 +801,7 @@ geändert
 
 --
 
-Ziff. 2.2.3 Abs. 3, lit. d.
+Ziff. 2.2.3 Abs. 3, Bst. d.
 
 06.11.2006
 
@@ -816,7 +811,7 @@ geändert
 
 --
 
-Ziff. 2.3.4 Abs. 1, lit. b.
+Ziff. 2.3.4 Abs. 1, Bst. b.
 
 09.03.1999
 
