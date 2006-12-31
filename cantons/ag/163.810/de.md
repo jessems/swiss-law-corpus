@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "163.810"
 title: "Dekret über die finanzielle Sicherung von Beamten, Angestellten und Arbeitern des Kantons bei Tod oder Invalidität infolge ausserordentlichen Berufsrisikos"
 lang: "de"
-version: "1968-07-02"
-source: "https://www.lexfind.ch/tolv/469/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/102"
 format: "pdf"
 ---
@@ -70,11 +70,6 @@ Nebenbeamte
 Höhe des
 Anspruches
 
-Nachträglicher
-Tod
-
-2
-
 § 4
 Trifft ein Ereignis im Sinne der §§ 1 und 2 einen Nebenbeamten oder eine
 Privatperson während eines Einsatzes im Auftrag oder Interesse des
@@ -86,49 +81,66 @@ Besoldung.
 Als totalinvalid gilt ein Beamter, wenn die Unfallfolgen jegliche
 Weiterverwendung im Staatsdienst ausschliessen.
 3
-Beim Tode des Beamten beträgt der Anspruch
-der Ehefrau
-25 % – 65 %
-der Ehefrau mit einem Kind
-75 %
-der Ehefrau mit zwei Kindern
-85 %
-der Ehefrau mit mehr als zwei Kindern
-90 %
+Beim Tode des Beamten beträgt der Anspruch 1)
+a) des Ehegatten beziehungsweise des
+eingetragenen Partners
+25% – 65%,
+b) des Ehegatten beziehungsweise des
+eingetragenen Partners mit einem Kind
+75%,
+c) des Ehegatten beziehungsweise des
+eingetragenen Partners mit zwei Kindern
+85%,
+d) des Ehegatten beziehungsweise des
+eingetragenen Partners mit mehr als zwei Kindern
+90%.
 4
 Beim Tode eines ledigen Beamten entsteht kein Anspruch auf eine
 Rente. In ausgesprochenen Härtefällen kann der Regierungsrat eine Ausnahme bewilligen.
 5
-Der Regierungsrat setzt den Anspruch der allein stehenden Ehefrau je
-nach Umständen des Falles fest und passt ihn den sich verändernden
-Verhältnissen an.
-6
-Er trifft auch eine angemessene Regelung beim Tode von geschiedenen
-und unterstützungspflichtigen Beamten, wobei er in der Regel auf die
-gerichtlich festgelegten Alimentationsverpflichtungen abstellt.
-7
-Der Regierungsrat ist ferner zuständig, die erforderlichen finanziellen
-Massnahmen zu treffen, wenn der Verunfallte nur Kinder hinterlässt.
+Der Regierungsrat setzt den Anspruch des allein stehenden Ehegatten
+beziehungsweise eingetragenen Partners je nach Umständen des Falles
+fest und passt ihn den veränderten Verhältnissen an. 2)
 1
 
-§ 6
-1
-Stirbt ein Beamter nachträglich an den Unfallfolgen, so steht seiner Frau
-und seinen Kindern ein Anspruch gemäss § 5 zu.
+1) Fassung gemäss Ziffer 2 des Dekrets über die Anpassungen der kantonalen
+
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 247).
+2) Fassung gemäss Ziffer 2 des Dekrets über die Anpassungen der kantonalen
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 247).
+
 2
-Stirbt er aus Gründen, die nicht mit seinem Unfall im Zusammenhang
-stehen, so ist seiner Familie eine Rente auszurichten im Ausmass der
 
 Berufsrisiko der Staatsbeamten
 
 163.810
 
-Differenz zwischen den Leistungen der Beamtenpensionskasse im Zeitpunkt des Unfalles und denjenigen, die bei Fortsetzung des Versicherungsverhältnisses bei seinem Tode eingetreten wären.
+6
+Er trifft auch eine angemessene Regelung beim Tode von geschiedenen
+beziehungsweise in aufgelöster eingetragener Partnerschaft lebenden und
+unterstützungspflichtigen Beamten, wobei er in der Regel auf die gerichtlich festgelegten Alimentationsverpflichtungen abstellt. 1)
+7
+Der Regierungsrat ist ferner zuständig, die erforderlichen finanziellen
+Massnahmen zu treffen, wenn der Verunfallte nur Kinder hinterlässt.
+
+§ 6 2)
+1
+Stirbt ein Beamter nachträglich an den Unfallfolgen, so steht seinem Nachträglicher
+Ehegatten beziehungsweise eingetragenen Partner und seinen Kindern ein Tod
+Anspruch gemäss § 5 zu.
+2
+Stirbt er aus Gründen, die nicht mit seinem Unfall im Zusammenhang
+stehen, so ist seinem Ehegatten beziehungsweise eingetragenen Partner
+und seinen Kindern eine Rente auszurichten im Ausmass der Differenz
+zwischen Leistungen der Aargauischen Pensionskasse im Zeitpunkt des
+Unfalles und denjenigen, die bei der Fortsetzung des Versicherungsverhältnisses bei seinem Tode eingetreten wären.
 § 7
 1
-Der gesamte Rentenanspruch entfällt bei Wiederverheiratung der Ehe- Wegfall oder
+Der gesamte Rentenanspruch entfällt bei Wiederverheiratung bezie- Wegfall oder
 Herabsetzung der
-frau.
+hungsweise erneuter Eintragung einer Partnerschaft. 3)
 Rente
 2
 Beim Vorliegen besonderer Gründe, namentlich wenn sonst ihre Ausbildung in Frage gestellt wäre, kann der Regierungsrat ausnahmsweise
@@ -142,18 +154,48 @@ Ausbildungskosten dies rechtfertigt.
 4
 Erzielt ein invalider Beamter Einkünfte aus Erwerbstätigkeit, so kann
 der Regierungsrat seine Rente in angemessenem Rahmen kürzen.
-§ 8
+
+1) Fassung gemäss Ziffer 2 des Dekrets über die Anpassungen der kantonalen
+
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 247).
+2) Fassung gemäss Ziffer 2 des Dekrets über die Anpassungen der kantonalen
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 247).
+3) Fassung gemäss Ziffer 2 des Dekrets über die Anpassungen der kantonalen
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 247).
+
+3
+
+163.810
+
+Pensionierung
+
+Einmalige
+Abfindung
+
+Finanzierung
+
+Vollzug
+
+Inkrafttreten
+
+Berufsrisiko der Staatsbeamten
+
+§ 8 1)
 1
-Erreicht ein invalider Beamter das Pensionierungsalter, so ist seine Pensionierung
-Rente auf denjenigen Betrag zu kürzen, den er im Maximum seiner Einstufung von der Beamtenpensionskasse erhalten würde.
+Erreicht ein invalider Beamter das Pensionierungsalter, so ist seine
+Rente auf denjenigen Betrag zu kürzen, den er im Maximum seiner
+Einstufung von der Aargauischen Pensionskasse erhalten würde.
 2
-Das gleiche gilt für die Ehefrau und die Kinder eines verstorbenen
-Beamten im Zeitpunkt, in dem dieser das Pensionierungsalter erreicht
-hätte.
+Das gleiche gilt für den Ehegatten beziehungsweise den eingetragenen
+Partner und die Kinder eines verstorbenen Beamten im Zeitpunkt, in dem
+dieser das Pensionierungsalter erreicht hätte.
 § 9
 1
-Entsteht auf Grund dieses Dekretes ein Rentenanspruch, so fällt die Einmalige
-einmalige Abfindungssumme der staatlichen Unfallversicherung und Abfindung
+Entsteht auf Grund dieses Dekretes ein Rentenanspruch, so fällt die
+einmalige Abfindungssumme der staatlichen Unfallversicherung und
 gegebenenfalls der Beamtenpensionskasse in die Staatskasse.
 2
 Entfällt ein Rentenanspruch vorzeitig gemäss § 7, so ist der von den
@@ -163,23 +205,9 @@ Hinterbliebenen auszubezahlen.
 Das gleiche gilt für Schadenersatzansprüche gegenüber allfälligen
 Schädigern.
 § 10
-Die für den Vollzug dieses Dekretes nötigen Mittel sind nach Bedarf in Finanzierung
+Die für den Vollzug dieses Dekretes nötigen Mittel sind nach Bedarf in
 die ordentlichen Besoldungsaufwendungen des Voranschlages aufzunehmen.
-
-3
-
-163.810
-
-Vollzug
-
-Inkrafttreten
-
-4
-
-Berufsrisiko der Staatsbeamten
-
 § 11
-1
 Der Regierungsrat entscheidet über die Anspruchsberechtigung und setzt
 die Höhe der Rente fest.
 2
@@ -189,5 +217,14 @@ oder ganz aufzuheben.
 3
 Die Entscheide des Regierungsrates können innert 20 Tagen mit
 Beschwerde an das Verwaltungsgericht weitergezogen werden.
+1
+
 § 12
 Dieses Dekret tritt sofort in Kraft.
+
+1) Fassung gemäss Ziffer 2 des Dekrets über die Anpassungen der kantonalen
+
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 248).
+
+4
