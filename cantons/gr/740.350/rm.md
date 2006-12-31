@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.350"
 title: "Kantonale Jagdhundeverordnung"
 lang: "rm"
-version: "2004-02-15"
-source: "https://www.lexfind.ch/tolv/42589/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42591/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8017"
 format: "pdf"
 ---
@@ -241,14 +241,9 @@ IV.
 Protecziun giuridica
 
 Art.
-
-18
-
-Meds legals
-
-La procedura da recurs sa drizza tenor la lescha davart la procedura en fatgs administrativs e constituziunals (LPAC). 2
 V.
 
+18 2
 Disposiziuns finalas
 
 Art.
@@ -272,7 +267,7 @@ DG 740.100
 
 2
 
-DG 370.500
+abolì tenor CR dals 7 da november 2006; entrà en vigur il 1. da schaner 2007
 
 3
 

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.350"
 title: "Kantonale Jagdhundeverordnung"
 lang: "it"
-version: "2004-02-15"
-source: "https://www.lexfind.ch/tolv/42589/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42591/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8017"
 format: "pdf"
 ---
@@ -242,14 +242,9 @@ IV.
 Protezione giuridica
 
 Art.
-
-18
-
-Rimedi giuridici
-
-La procedura di ricorso si conforma alla legge sulla procedura nelle pratiche amministrative e costituzionali (LPAC) 2 .
 V.
 
+18 2
 Disposizioni finali
 
 Art.
@@ -273,7 +268,7 @@ CSC 740.100
 
 2
 
-BR 370.500
+Abrogazione giusta DG del 7 nov. 2006; entrata in vigore il 1° gen. 2007
 
 3
 
