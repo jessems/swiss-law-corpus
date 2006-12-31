@@ -3,114 +3,70 @@ jurisdiction: "BL"
 number: "191.1"
 title: "Kirchendekret"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/11147/de"
+version: "2007-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/191.1/versions/196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2935"
-format: "pdf"
+format: "lexwork"
 ---
-
-1
 
 191.1
 
 Kirchendekret
-Vom 9. März 1989
+
+Vom 09.03.1989 (Stand 01.01.2007)
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 8c Absatz 5 des Kirchengesetzes vom 3. April 1950[^1], beschliesst: \*
+
+###### § 1
+
+<sup>1</sup> Die ordentlichen Beiträge des Kantons an die Landeskirchen werden in der Regel auf das Ende jedes Monats geleistet.
+
+###### § 2 \* …
+
+###### § 3 \* …
+
+###### § 4 \* …
+
+###### § 5
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. die Verordnung vom 20. Dezember 1973[^2] zum Kirchengesetz;
+- b. die Verordnung vom 12. Januar 1959[^3] betreffend die Kirchensteuerpflicht der juristischen Personen;
+- c. der Regierungsratsbeschluss vom 21. Januar 1975[^4] über die Entschädigung der Stellvertreter der Pfarrer.
+
+###### § 6
+
+<sup>1</sup> Dieses Dekret tritt mit der Änderung vom 9. März 1989[^5] des Kirchengesetzes in Kraft.
 
 GS 30.82
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 8c Absatz 5 und
-9 Absatz 3 des Kirchengesetzes in der Fassung vom 9. März 19891, beschliesst:
-§1
-Die ordentlichen Beiträge des Kantons an die Landeskirchen werden in der Regel
-auf das Ende jedes Monats geleistet.
-§ 22
-§3
-1
-Die Verwaltung der Stiftung Kirchen- und Schulgut obliegt einer fünfköpfigen
-Verwaltungskommission.
-2
-Die Mitglieder werden vom Regierungsrat gewählt.3
-3
-Die Kommission konstituiert sich selbst.
-§4
-1
-Die Stiftung Kirchen- und Schulgut stellt den nachfolgend aufgeführten evangelisch-reformierten Kirchgemeinden das Pfarrhaus zur Verfügung:
-Arisdorf – Giebenach – Hersberg
-Bennwil – Hölstein – Lampenberg
-Biel – Benken
-Binningen – Bottmingen
-Birsfelden
-Bretzwil – Lauwil
-Bubendorf – Ramlinsburg
+# Anhänge
 
-1
-2
-3
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/56)
 
-GS 30.77, SGS 191
-Aufgehoben am 11. Dezember 2002 (GS 34.744), mit Wirkung ab 1. Januar 2003.
-Fassung vom 12. November 1998 (GS 33.408), in Kraft seit 1. Januar 1999.
+# Änderungstabelle - Nach Beschlussdatum
 
-70 - 1.1.2003
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 09.03.1989 | 09.03.1989 | Erlass | Erstfassung | GS 30.82 |
+| 11.12.2002 | 01.01.2003 | § 2 | aufgehoben | GS 34.744 |
+| 08.06.2006 | 01.01.2007 | Ingress | geändert | GS 35.995 |
+| 08.06.2006 | 01.01.2007 | § 3 | aufgehoben | GS 35.995 |
+| 08.06.2006 | 01.01.2007 | § 4 | aufgehoben | GS 35.995 |
 
-2
+# Änderungstabelle - Nach Paragraf
 
-191.1
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 09.03.1989 | 09.03.1989 | Erstfassung | GS 30.82 |
+| Ingress | 08.06.2006 | 01.01.2007 | geändert | GS 35.995 |
+| § 2 | 11.12.2002 | 01.01.2003 | aufgehoben | GS 34.744 |
+| § 3 | 08.06.2006 | 01.01.2007 | aufgehoben | GS 35.995 |
+| § 4 | 08.06.2006 | 01.01.2007 | aufgehoben | GS 35.995 |
 
-Buus – Maisprach
-Diegten – Eptingen
-Frenkendorf – Füllinsdorf
-Gelterkinden – Rickenbach – Tecknau
-Kilchberg – Rünenberg – Zeglingen
-Langenbruck
-Läufelfingen
-Lausen
-Liestal – Seltisberg
-Münchenstein
-Muttenz
-Oltingen – Wenslingen – Anwil
-Ormalingen – Hemmiken
-Pratteln – Augst
-Reigoldswil – Titterten
-Rothenfluh
-Rümlingen – Buckten – Häfelfingen – Känerkinden – Wittinsburg
-Sissach – Böckten – Diepflingen – Itingen – Thürnen
-Tenniken – Zunzgen
-Waldenburg – Oberdorf – Niederdorf – Liedertswil
-Wintersingen – Nusshof
-Ziefen – Lupsingen – Arboldswil
-2
-Diese Kirchgemeinden erstatten der Stiftung Kirchen- und Schulgut die Hälfte
-des Aufwandes für den Unterhalt der Kirchen und Pfarrhäuser zurück.
-3
-Pfarrer, die ein Pfarrhaus der Stiftung Kirchen- und Schulgut bewohnen, entrichten ihr einen Mietzins. Er wird von der Verwaltungskommission festgesetzt.
-Der Regierungsrat regelt das Nähere.
-§5
-Es werden aufgehoben:
-a. die Verordnung vom 20. Dezember 19731 zum Kirchengesetz;
-b. die Verordnung vom 12. Januar 19592 betreffend die Kirchensteuerpflicht der
-juristischen Personen;
-c. der Regierungsratsbeschluss vom 21. Januar 19753 über die Entschädigung
-der Stellvertreter der Pfarrer.
-
-1
-2
-3
-
-GS 25.340
-GS 21.386
-GS 25.728
-
-3
-
-191.1
-
-§6
-Dieses Dekret tritt mit der Änderung vom 9. März 19891 des Kirchengesetzes in
-Kraft.
-
-1
-
-GS 30.77
-
-70 - 1.1.2003
+[^1]: GS 20.131, SGS 191
+[^2]: GS 25.340
+[^3]: GS 21.386
+[^4]: GS 25.728
+[^5]: GS 30.77
