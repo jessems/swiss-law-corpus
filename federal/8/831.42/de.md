@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Bundesgesetz vom 17. Dezember 1993 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsgesetz, FZG)"
 short: "FZG"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -165,9 +165,10 @@ c.
 
 die Austrittsleistung weniger als ihr Jahresbeitrag beträgt.
 
-2 An verheiratete Anspruchsberechtigte ist die Barauszahlung nur zulässig, wenn der
+2 An Anspruchsberechtigte, die verheiratet sind oder in eingetragener Partnerschaft
 
-Ehegatte11 schriftlich zustimmt.
+leben, ist die Barauszahlung nur zulässig, wenn der Ehegatte, die eingetragene
+Partnerin oder der eingetragene Partner schriftlich zustimmt.11
 3 Kann die Zustimmung nicht eingeholt werden oder wird sie ohne triftigen Grund
 
 verweigert, so kann das Gericht angerufen werden.
@@ -200,14 +201,12 @@ verbrauchte Teil fällt an ein Beitragsreservenkonto des Arbeitgebers oder der
 Arbeitgeberin.
 10
 11
-
 12
 
 Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft
 seit 1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
-Da es sich um einen feststehenden Rechtsbegriff handelt, der sich auf Personen beider
-Geschlechter bezieht (im Gegensatz zu den Ausdrücken «Ehemann» und «Ehefrau»),
-wird dem Grundsatz der sprachlichen Gleichbehandlung nicht Rechnung getragen.
+Fassung gemäss Anhang Ziff. 30 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
 Eingefügt durch Ziff. I 8 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
 andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Aufgehoben durch
@@ -616,7 +615,12 @@ Die Vorsorgeeinrichtung hat nach der Ehescheidung dem verpflichteten Ehegatten
 die Möglichkeit zu gewähren, sich im Rahmen der übertragenen Austrittsleistung
 wieder einzukaufen. Die Bestimmungen über den Eintritt in die Vorsorgeeinrichtung
 gelten sinngemäss.
-Art. 2329
+Art. 22d29
+
+Eingetragene Partnerschaft
+
+Die Bestimmungen über die Scheidung sind bei gerichtlicher Auflösung einer eingetragenen Partnerschaft sinngemäss anwendbar.
+Art. 2330
 
 Teil- oder Gesamtliquidation
 
@@ -624,24 +628,18 @@ Teil- oder Gesamtliquidation
 
 Anspruch auf die Austrittsleistung ein individueller oder kollektiver Anspruch auf
 freie Mittel.
-2 Die Teil- oder Gesamtliquidation richtet sich nach den Artikeln 53b–53d BVG30.
+2 Die Teil- oder Gesamtliquidation richtet sich nach den Artikeln 53b–53d BVG31.
 
 6. Abschnitt:
 Information der Versicherten und Dokumentation im Hinblick
-auf eine Scheidung31
+auf eine Scheidung32
 Art. 24
 1 Die Vorsorgeeinrichtung hat dem Versicherten jährlich die reglementarische Aus-
 
-trittsleistung nach Artikel 2 mitzuteilen.32
-2 Heiratet der Versicherte, so hat ihm die Vorsorgeeinrichtung auf diesen Zeitpunkt
+trittsleistung nach Artikel 2 mitzuteilen.33
+2 Heiratet der Versicherte oder geht er eine eingetragene Partnerschaft ein, so hat
 
-seine Austrittsleistung mitzuteilen. Die Vorsorgeeinrichtung hat diese Angabe in
-ihren Unterlagen festzuhalten und bei Austritt des Versicherten der neuen Vorsorgeoder einer allfälligen Freizügigkeitseinrichtung zu übermitteln.33
-3 Im Falle einer Ehescheidung hat die Vorsorgeeinrichtung auf Verlangen dem Ver-
-
-sicherten oder dem Scheidungsgericht Auskunft über die Höhe der Guthaben zu
-geben, die für die Berechnung der zu teilenden Austrittsleistung massgebend sind.34
-
+ihm die Vorsorgeeinrichtung auf diesen Zeitpunkt seine Austrittsleistung mitzuteilen.34 Die Vorsorgeeinrichtung hat diese Angabe in ihren Unterlagen festzuhalten
 28
 29
 30
@@ -654,6 +652,8 @@ geben, die für die Berechnung der zu teilenden Austrittsleistung massgebend sin
 
 Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
+Eingefügt durch Anhang Ziff. 30 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
 Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft
 seit 1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
 SR 831.40
@@ -661,23 +661,29 @@ Fassung gemäss Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2
 (AS 1999 1118 1144; BBl 1996 I 1).
 Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft
 seit 1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
-Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
+Fassung gemäss Anhang Ziff. 30 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
 
 Freizügigkeitsgesetz
 
 831.42
 
-6a. Abschnitt:35 Meldepflichten, Zentralstelle 2. Säule
-Art. 24a36
+und bei Austritt des Versicherten der neuen Vorsorge- oder einer allfälligen Freizügigkeitseinrichtung zu übermitteln.35
+3 Im
+
+Falle der Ehescheidung oder gerichtlichen Auflösung einer eingetragenen
+Partnerschaft hat die Vorsorgeeinrichtung auf Verlangen dem Versicherten oder dem
+Gericht Auskunft über die Höhe der Guthaben zu geben, die für die Berechnung der
+zu teilenden Austrittsleistung massgebend sind.36
+
+6a. Abschnitt:37 Meldepflichten, Zentralstelle 2. Säule
+Art. 24a38
 
 Vergessene Guthaben
 
-Vorsorgeeinrichtungen und Einrichtungen, welche Freizügigkeitskonten oder -policen führen, melden der Zentralstelle 2. Säule die Ansprüche von Personen im Rentenalter im Sinne von Artikel 13 Absatz 1 BVG37, die noch nicht geltend gemacht
+Vorsorgeeinrichtungen und Einrichtungen, welche Freizügigkeitskonten oder -policen führen, melden der Zentralstelle 2. Säule die Ansprüche von Personen im Rentenalter im Sinne von Artikel 13 Absatz 1 BVG39, die noch nicht geltend gemacht
 worden sind (vergessene Guthaben).
-Art. 24b38
+Art. 24b40
 
 Meldepflicht der Einrichtungen
 
@@ -697,6 +703,15 @@ Art. 24c
 Umfang der Meldepflicht
 
 Die Meldung umfasst:
+
+35
+36
+
+37
+38
+39
+40
+
 a.
 
 Name und Vorname des Versicherten;
@@ -713,6 +728,23 @@ d.
 
 Name der Vorsorgeeinrichtung oder der Einrichtung, welche die Freizügigkeitskonten oder -policen führt.
 
+Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
+Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998 (AS 1999 1118 1144;
+BBl 1996 I 1). Fassung gemäss Anhang Ziff. 30 des Partnerschaftsgesetzes vom
+18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
+Eingefügt durch Ziff. I des BG vom 18. Dez. 1998, in Kraft seit. 1. Mai 1999
+(AS 1999 1384 1387; BBl 1998 5569).
+Siehe dazu die SchlB der Änd. vom 18. Dez. 1998 am Schluss dieses BG.
+SR 831.40
+Siehe dazu die SchlB der Änd. vom 18. Dez. 1998 am Schluss dieses BG.
+
+11
+
+831.42
+
+Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+
 Art. 24d
 
 Zentralstelle 2. Säule
@@ -728,23 +760,6 @@ erhalten.
 3 Die Zentrale Ausgleichsstelle der AHV liefert der Zentralstelle 2. Säule folgende
 
 Angaben, sofern diese in den zentralen Registern oder elektronischen Dossiers enthalten sind:
-35
-36
-37
-38
-
-Eingefügt durch Ziff. I des BG vom 18. Dez. 1998, in Kraft seit. 1. Mai 1999
-(AS 1999 1384 1387; BBl 1998 5569).
-Siehe dazu die SchlB der Änd. vom 18. Dez. 1998 am Schluss dieses BG.
-SR 831.40
-Siehe dazu die SchlB der Änd. vom 18. Dez. 1998 am Schluss dieses BG.
-
-11
-
-831.42
-
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
-
 a.
 
 für in der Schweiz wohnhafte Personen den Namen der AHV-Ausgleichskasse, welche die Rente auszahlt;
@@ -782,70 +797,59 @@ Aktenaufbewahrung
 
 Die Zentralstelle 2. Säule bewahrt die Meldungen auf. Die Aufbewahrungspflicht
 erlischt mit Ablauf von zehn Jahren, nachdem der Versicherte das Rentenalter im
-Sinne von Artikel 13 Absatz 1 BVG39 erreicht hat.
+Sinne von Artikel 13 Absatz 1 BVG41 erreicht hat.
 
-6b. Abschnitt:40
-Verjährung von Ansprüchen und Aufbewahrung
-von Vorsorgeunterlagen
-Art. 24g
-Für die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen
-gilt Artikel 41 BVG41 sinngemäss.
-
-39
-40
 41
 
 12
 
-SR 831.40
-Eingefügt durch Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft
-seit 1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
 SR 831.40
 
 Freizügigkeitsgesetz
 
 831.42
 
-7. Abschnitt: Anwendbarkeit des BVG42
+6b. Abschnitt:42
+Verjährung von Ansprüchen und Aufbewahrung
+von Vorsorgeunterlagen
+Art. 24g
+Für die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen
+gilt Artikel 41 BVG43 sinngemäss.
+
+7. Abschnitt: Anwendbarkeit des BVG44
 Art. 25
 
-...43
+...45
 
-Die Bestimmungen des BVG44 betreffend die Rechtspflege, das Bearbeiten und die
+Die Bestimmungen des BVG46 betreffend die Rechtspflege, das Bearbeiten und die
 Bekanntgabe von Personendaten, die Akteneinsicht, die Schweigepflicht sowie die
-Amts- und Verwaltungshilfe sind sinngemäss anwendbar.45
-Art. 25a46
+Amts- und Verwaltungshilfe sind sinngemäss anwendbar.47
+Art. 25a48
 
 Verfahren bei Scheidung
 
 1 Können sich die Ehegatten über die bei der Ehescheidung zu übertragende Aus-
 
-trittsleistung (Art. 122, 123 ZGB47) nicht einigen, so hat das am Ort der Scheidung
-nach Artikel 73 Absatz 1 des BVG48 zuständige Gericht gestützt auf den vom Scheidungsgericht bestimmten Teilungsschlüssel die Teilung von Amtes wegen durchzuführen, nachdem ihm die Streitsache überwiesen worden ist (Art. 142 ZGB).
+trittsleistung (Art. 122, 123 ZGB49) nicht einigen, so hat das am Ort der Scheidung
+nach Artikel 73 Absatz 1 des BVG50 zuständige Gericht gestützt auf den vom Scheidungsgericht bestimmten Teilungsschlüssel die Teilung von Amtes wegen durchzuführen, nachdem ihm die Streitsache überwiesen worden ist (Art. 142 ZGB).
 2 Die Ehegatten und die Einrichtungen der beruflichen Vorsorge haben in diesem
 
 Verfahren Parteistellung. Das Gericht setzt ihnen eine angemessene Frist, um Anträge zu stellen.
 
-8. Abschnitt:49 Verhältnis zum europäischen Recht
-Art. 25b
-
-Geltungsbereich
-
-1 Für Arbeitnehmer und Selbständigerwerbende, für welche die Rechtsvorschriften
-
-der Schweiz oder eines oder mehrerer Mitgliedstaaten der Europäischen Gemeinschaft im Bereich der sozialen Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder eines Mitgliedstaates der Europäischen Gemeinschaft sind
-oder als Staatenlose oder Flüchtlinge in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnen, sowie für deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich dieses Gesetzes auch die
-die Koordinierung der Systeme der sozialen Sicherheit betreffenden Bestimmungen
 42
 43
-
 44
 45
+
 46
 47
 48
 49
+50
 
+Eingefügt durch Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft
+seit 1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
+SR 831.40
 Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2693; BBl 2000 255).
 Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998 (AS 1999 1118;
@@ -858,11 +862,6 @@ Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 
 (AS 1999 1118 1144; BBl 1996 I 1).
 SR 210
 SR 831.40
-Eingefügt durch Ziff. I 8 des BG vom 8. Okt. 1999 zum Abk. zwischen der
-Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
-andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss
-Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005
-(AS 2004 1677 1700; BBl 2000 2637).
 
 13
 
@@ -870,8 +869,18 @@ Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 
 
 Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
-des Abkommens vom 21. Juni 199950 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung
-des Protokolls vom 26. Oktober 200451 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten.52
+8. Abschnitt:51 Verhältnis zum europäischen Recht
+Art. 25b
+
+Geltungsbereich
+
+1 Für Arbeitnehmer und Selbständigerwerbende, für welche die Rechtsvorschriften
+
+der Schweiz oder eines oder mehrerer Mitgliedstaaten der Europäischen Gemeinschaft im Bereich der sozialen Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder eines Mitgliedstaates der Europäischen Gemeinschaft sind
+oder als Staatenlose oder Flüchtlinge in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnen, sowie für deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich dieses Gesetzes auch die
+die Koordinierung der Systeme der sozialen Sicherheit betreffenden Bestimmungen
+des Abkommens vom 21. Juni 199952 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung
+des Protokolls vom 26. Oktober 200453 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten.54
 2 Für Arbeitnehmer und Selbständigerwerbende, für welche die Rechtsvorschriften
 
 der Schweiz, Islands, Liechtensteins oder Norwegens im Bereich der sozialen
@@ -879,30 +888,15 @@ Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder Isl
 Liechtensteins oder Norwegens sind oder als Staatenlose oder Flüchtlinge in der
 Schweiz oder im Gebiet Islands, Liechtensteins oder Norwegens wohnen, sowie für
 deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich
-dieses Gesetzes auch die Bestimmungen des Abkommens vom 21. Juni 200153 zur
+dieses Gesetzes auch die Bestimmungen des Abkommens vom 21. Juni 200155 zur
 Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (revidiertes EFTA-Abkommen) betreffend die Koordinierung der Systeme der Sozialen Sicherheit.
 3 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
 
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
-das in Absatz 1 genannte Abkommen gilt.54
-Art. 25c
-
-Gleichbehandlung
-
-1 Personen, die in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen
-
-Gemeinschaft wohnen und für die Artikel 25b Absatz 1 gilt, haben, soweit das Freizügigkeitsabkommen55 nichts anderes vorsieht, die gleichen Rechte und Pflichten auf
-Grund dieses Gesetzes wie Schweizer Staatsangehörige.
-2 Personen, die in der Schweiz, Island, Liechtenstein oder Norwegen wohnen und für
-
-die Artikel 25b Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen56 nichts
-anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes wie
-Schweizer Staatsangehörige.
-
-50
+das in Absatz 1 genannte Abkommen gilt.56
 51
-52
 
+52
 53
 54
 
@@ -911,6 +905,11 @@ Schweizer Staatsangehörige.
 
 14
 
+Eingefügt durch Ziff. I 8 des BG vom 8. Okt. 1999 zum Abk. zwischen der
+Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
+andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss
+Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005
+(AS 2004 1677 1700; BBl 2000 2637).
 SR 0.142.112.681
 AS 2006 995
 Fassung gemäss Art. 2 Ziff. 10 des BB vom 17. Dez. 2004 über die Genehmigung und
@@ -926,26 +925,37 @@ EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
 (AS 2006 979 994; BBl 2004 5891 6565).
-SR 0.142.112.681
-SR 0.632.31
 
 Freizügigkeitsgesetz
 
-Art. 25d
+Art. 25c
 
 831.42
+
+Gleichbehandlung
+
+1 Personen, die in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen
+
+Gemeinschaft wohnen und für die Artikel 25b Absatz 1 gilt, haben, soweit das Freizügigkeitsabkommen57 nichts anderes vorsieht, die gleichen Rechte und Pflichten auf
+Grund dieses Gesetzes wie Schweizer Staatsangehörige.
+2 Personen, die in der Schweiz, Island, Liechtenstein oder Norwegen wohnen und für
+
+die Artikel 25b Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen58 nichts
+anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes wie
+Schweizer Staatsangehörige.
+Art. 25d
 
 Verbot von Wohnortsklauseln
 
 Der Anspruch auf Geldleistungen, der nach diesem Gesetz besteht, darf:
 a.
 
-soweit das Freizügigkeitsabkommen57 nichts anderes vorsieht, nicht deshalb
+soweit das Freizügigkeitsabkommen59 nichts anderes vorsieht, nicht deshalb
 gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt werden, weil die berechtigte Person im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnt;
 
 b.
 
-soweit das revidierte EFTA-Abkommen58 nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt
+soweit das revidierte EFTA-Abkommen60 nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt
 werden, weil die berechtigte Person im Gebiet von Island, Liechtenstein oder
 Norwegen wohnt.
 
@@ -963,7 +973,14 @@ Norwegen
 
 1 Versicherte können die Barauszahlung nach Artikel 5 Absatz 1 Buchstabe a im
 
-Umfang des bis zum Austritt aus der Vorsorgeeinrichtung erworbenen Altersguthabens nach Artikel 15 BVG59 nicht verlangen, wenn sie:
+Umfang des bis zum Austritt aus der Vorsorgeeinrichtung erworbenen Altersguthabens nach Artikel 15 BVG61 nicht verlangen, wenn sie:
+
+57
+58
+59
+60
+61
+
 a.
 
 nach den Rechtsvorschriften eines Mitgliedstaates der Europäischen
@@ -977,25 +994,11 @@ Alter, Tod und Invalidität weiterhin obligatorisch versichert sind;
 c.
 
 in Liechtenstein wohnen.
-
-2 Absatz 1 Buchstabe a tritt fünf Jahre nach Inkrafttreten des Freizügigkeitsabkom-
-
-mens60 in Kraft.
-3 Absatz 1 Buchstabe b tritt fünf Jahre nach Inkrafttreten des revidierten EFTA-
-
-Abkommens61 in Kraft.
-
-57
-58
-59
-60
-61
-
+SR 0.142.112.681
+SR 0.632.31
 SR 0.142.112.681
 SR 0.632.31
 SR 831.40
-SR 0.142.112.681
-SR 0.632.31
 
 15
 
@@ -1003,7 +1006,14 @@ SR 0.632.31
 
 Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
-9. Abschnitt:62 Schlussbestimmungen
+2 Absatz 1 Buchstabe a tritt fünf Jahre nach Inkrafttreten des Freizügigkeitsabkom-
+
+mens62 in Kraft.
+3 Absatz 1 Buchstabe b tritt fünf Jahre nach Inkrafttreten des revidierten EFTA-
+
+Abkommens63 in Kraft.
+
+9. Abschnitt:64 Schlussbestimmungen
 Art. 26
 
 Vollzug
@@ -1016,7 +1026,7 @@ men der Erhaltung des Vorsorgeschutzes.
 schen Zinssatz von mindestens einem Prozent. Bei der Bestimmung des Zinsrahmens sind die tatsächlich verwendeten technischen Zinssätze zu berücksichtigen.
 3 Der Bundesrat bestimmt den Zinssatz, zu dem die im Zeitpunkt der Eheschliessung
 erworbenen Austritts- und Freizügigkeitsleistungen und die Einmaleinlagen für die
-Berechnung der aufzuteilenden Austrittsleistungen nach Artikel 22 aufgezinst werden.63
+Berechnung der aufzuteilenden Austrittsleistungen nach Artikel 22 aufgezinst werden.65
 
 Art. 27
 
@@ -1038,42 +1048,46 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199564
-
-Schlussbestimmung der Änderung vom 18. Dez. 199865
-Die Artikel 24a und 24b des Freizügigkeitsgesetzes vom 17. Dezember 1993 gelten
-sinngemäss für Vorsorgeeinrichtungen, die Vorsorge- oder Freizügigkeitsguthaben
-führen, welche aus der Zeit vor dem Inkrafttreten dieser Änderung des Freizügigkeitsgesetzes stammen.
+Datum des Inkrafttretens: 1. Januar 199566
 
 62
 63
 64
 65
+66
 
 16
 
+SR 0.142.112.681
+SR 0.632.31
 Ursprünglich 8. Abschn.
 Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 BRB vom 3. Okt. 1994 (AS 1994 2394)
-AS 1999 1384; BBl 1998 5569
 
 Freizügigkeitsgesetz
 
 831.42
 
-Schlussbestimmungen der Änderung vom 14. Dezember 200166
+Schlussbestimmung der Änderung vom 18. Dez. 199867
+Die Artikel 24a und 24b des Freizügigkeitsgesetzes vom 17. Dezember 1993 gelten
+sinngemäss für Vorsorgeeinrichtungen, die Vorsorge- oder Freizügigkeitsguthaben
+führen, welche aus der Zeit vor dem Inkrafttreten dieser Änderung des Freizügigkeitsgesetzes stammen.
+
+Schlussbestimmungen der Änderung vom 14. Dezember 200168
 1 Artikel 5a Buchstaben a und b Ziffer 1 tritt fünf Jahre nach Inkrafttreten des Frei-
 
-zügigkeitsabkommens67 in Kraft.
+zügigkeitsabkommens69 in Kraft.
 2 Artikel 5a Buchstaben a und b Ziffer 2 tritt fünf Jahre nach Inkrafttreten des revi-
 
-dierten EFTA-Abkommens68 in Kraft.
+dierten EFTA-Abkommens70 in Kraft.
 
-66
 67
 68
+69
+70
 
+AS 1999 1384; BBl 1998 5569
 AS 2002 685; BBl 2001 4963
 SR 0.142.112.681
 SR 0.632.31
@@ -1087,11 +1101,11 @@ Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 Anhang
 
 Änderung des bisherigen Rechts
-1. Das Zivilgesetzbuch69 wird wie folgt geändert:
-Art. 89bis Abs. 4 70
+1. Das Zivilgesetzbuch71 wird wie folgt geändert:
+Art. 89bis Abs. 4 72
 ...
 
-2. Das Obligationenrecht71 wird wie folgt geändert:
+2. Das Obligationenrecht73 wird wie folgt geändert:
 Art. 331 Randtitel, Abs. 1, 3 und 4
 ...
 Art. 331a
@@ -1105,9 +1119,9 @@ Art. 361 Abs. 1
 Art. 362 Abs. 1
 ...
 
-69
-70
 71
+72
+73
 
 18
 
@@ -1119,9 +1133,9 @@ Freizügigkeitsgesetz
 
 831.42
 
-3. Das Bundesgesetz vom 25. Juni 198272 über die berufliche Alters-,
+3. Das Bundesgesetz vom 25. Juni 198274 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge wird wie folgt geändert:
-Art. 5 Abs. 2 zweiter Satz73
+Art. 5 Abs. 2 zweiter Satz75
 ...
 Art. 10 Abs. 3 erster Satz
 ...
@@ -1131,22 +1145,22 @@ Art. 27
 ...
 Art. 28–30
 Aufgehoben
-Art. 56 Abs. 1 Bst. c und d74
+Art. 56 Abs. 1 Bst. c und d76
 ...
-Art. 59 Abs. 2 75
+Art. 59 Abs. 277
 ...
 Art. 60 Abs. 5
 ...
 Art. 70 Abs. 3
 ...
-Art. 72 Abs. 376
+Art. 72 Abs. 378
 ...
 
-72
-73
 74
 75
 76
+77
+78
 
 SR 831.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Dieser Abs. hat heute eine neue Fassung.
