@@ -4,8 +4,8 @@ sr: "631.251.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/73"
 title: "Ordonnance du DFF du 1<sup>er</sup> février 2002 sur le tarif pour le trafic des voyageurs"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -159,7 +159,8 @@ Légumes, frais ou congelés:
 en franchise
 3.70 par kg
 
-Mise à jour selon le ch. I de l'O du DFF du 8 déc. 2004 (RO 2007 35).
+Mise à jour selon le ch. I des O du DFF du 8 déc. 2004 (RO 2007 35) et du 9 oct. 2006, en
+vigueur depuis le 1er janv. 2007 (RO 2007 37).
 
 Tarif pour le trafic des voyageurs
 
@@ -266,13 +267,13 @@ Eaux-de-vie, liqueurs et autres spiritueux:
 18.–– par l
 23.–– par l
 
-Tabacs fabriqués:
+Tabacs manufacturés:
 – cigares
 – cigarettes
 – tabac coupé
 
 15.55 par kg
-124.05 par kg
+136.00 par kg
 11.70 par kg
 3
 
