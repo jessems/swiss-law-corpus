@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "132.2"
 title: "Gesetz über die politischen Rechte im Kanton"
 lang: "de"
-version: "2002-09-01"
-source: "https://www.lexfind.ch/tolv/68224/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13308"
 format: "pdf"
 ---
@@ -155,8 +155,10 @@ Unabänderlichkeit
 geändert werden.
 2 Die Staatskanzlei kann offenkundige Verschriebe korrigieren.
 
-B. Verfahren bei Anträgen und Gegenvorschlägen,
-die nicht vom Landrat beschlossen werden
+B.
+
+Verfahren bei Anträgen und Gegenvorschlägen, die nicht vom Landrat beschlossen werden
+
 Art. 13
 
 Einreichung
@@ -217,7 +219,7 @@ Art. 19
 Fakulatives Referendum
 1. allgemein
 
-Dem fakultativen Referendum unterstehen die in Art. 52 a der Kantonsverfassung genannten Erlasse und Beschlüsse.
+Dem fakultativen Referendum unterstehen die in Art. 52a der Kantonsverfassung genannten Erlasse und Beschlüsse.
 Art. 20
 
 2. Veröffentlichung
@@ -231,13 +233,13 @@ Art. 21
 
 3. Anordnung der Abstimmung durch den Landrat
 
-Der Landrat kann unmittelbar nach der Schlussabstimmung zu einem Sachgeschäft gemäss Art. 52 a der
+Der Landrat kann unmittelbar nach der Schlussabstimmung zu einem Sachgeschäft gemäss Art. 52a der
 Kantonsverfassung die Durchführung einer Abstimmung anordnen.
 Art. 22
 
 4. Referendumsbegehren
 
-1 Sachgeschäfte gemäss Art. 52 a der Kantonsverfassung sind der Abstimmung zu unterbreiten, wenn dies von 250
+1 Sachgeschäfte gemäss Art. 52a der Kantonsverfassung sind der Abstimmung zu unterbreiten, wenn dies von 250
 Stimmberechtigten binnen 60 Tagen seit der Veröffentlichung des Sachgeschäftes verlangt wird.
 2 Die Sammlung von Unterschriften ist erst nach der Veröffentlichung zulässig.
 
@@ -280,12 +282,13 @@ bei Anträgen und Gegenvorschlägen: den Titel des Begehrens und das Datum der V
 
 bei Referendumsbegehren: den Titel des Sachgeschäftes und das Datum der Veröffentlichung im Amtsblatt;
 
-4.
+4. 15
 
-den Hinweis: «Gemäss Art. 282 des Schweizerischen Strafgesetzbuches wird mit Gefängnis oder mit Busse
-bestraft, wer unbefugt an einem Initiativ- oder Referendumsbegehren teilnimmt, oder wer das Ergebnis einer
-Unterschriftensammlung zur Ausübung der Initiative oder des Referendums fälscht, insbesondere durch
-Hinzufügen, Ändern, Weglassen oder Streichen von Unterschriften.»
+den Hinweis: "Gemäss Art. 282 des Schweizerischen Strafgesetzbuches wird bestraft, wer unbefugt an einem
+Initiativ- oder Referendumsbegehren teilnimmt oder wer das Ergebnis einer Unterschriftensammlung zur Ausübung
+der Initiative oder des Referendums fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder Streichen
+von Unterschriften."
+
 2 Bei Anträgen und Gegenvorschlägen ist zudem die Bezeichnung der zum Rückzug Bevollmächtigten erforderlich.
 
 Art. 26
@@ -945,7 +948,7 @@ Art. 81
 
 Strafbestimmung
 
-Widerhandlungen gegen Bestimmungen dieses Gesetzes werden mit Haft oder Busse bestraft.
+Widerhandlungen gegen Bestimmungen dieses Gesetzes werden mit Busse 15 bestraft.
 Art. 82
 
 Vollzug
@@ -1057,3 +1060,7 @@ Fassung gemäss Landratsbeschluss vom 23. Juni 1999, A 1999, 937, 1906; in Kraft
 14
 
 Fassung gemäss Landratsbeschluss vom 12. Juni 2002, A 2002, 978, 1311; in Kraft seit 1. September 2002
+
+15
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
