@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le tarif des douanes
 632.10
 
 (LTaD)
-du 9 octobre 1986 (Etat le 21 mars 2006)
+du 9 octobre 1986 (Etat le 10 octobre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 28 et 29 de la constitution1,
@@ -32,8 +32,7 @@ Etendue de l’assujettissement aux droits
 
 1 Toutes les marchandises importées ou exportées à travers la ligne suisse des doua-
 
-nes doivent être dédouanées conformément au tarif général figurant dans les
-annexes 1 et 2.3
+nes doivent être dédouanées conformément au tarif général figurant dans les annexes 1 et 2.3
 2 Sont réservées les exceptions prévues par des traités, par des dispositions spéciales
 
 de lois ou par des ordonnances du Conseil fédéral édictées en vertu de la présente
@@ -47,8 +46,7 @@ Calcul des droits
 de perception sont frappées de droits selon le poids brut.
 2 Le Conseil fédéral édicte des prescriptions en vue d’assurer le dédouanement selon
 
-le poids brut et d’empêcher les abus et les effets inéquitables que ce mode de
-dédouanement pourrait entraîner.
+le poids brut et d’empêcher les abus et les effets inéquitables que ce mode de dédouanement pourrait entraîner.
 3 Lorsque le taux est fixé par 100 kg, le poids déterminant pour le dédouanement est
 
 arrondi dans chaque cas aux 100 g supérieurs.
@@ -153,11 +151,10 @@ Art. 7
 
 Conditions extraordinaires dans les relations avec l’étranger
 
-Lorsque les mesures prises à l’étranger ou les conditions extraordinaires qui y
-règnent influent sur le commerce extérieur de la Suisse au point que des intérêts
-majeurs de l’économie suisse sont compromis, le Conseil fédéral peut, aussi longtemps que les circonstances l’exigent, modifier les taux entrant en ligne de compte,
-frapper de droits les marchandises qui en sont exemptes ou prendre toute autre
-mesure qui lui paraît opportune.
+Lorsque les mesures prises à l’étranger ou les conditions extraordinaires qui y règnent influent sur le commerce extérieur de la Suisse au point que des intérêts majeurs de l’économie suisse sont compromis, le Conseil fédéral peut, aussi longtemps
+que les circonstances l’exigent, modifier les taux entrant en ligne de compte, frapper
+de droits les marchandises qui en sont exemptes ou prendre toute autre mesure qui
+lui paraît opportune.
 
 Section 47 8 Statistique du commerce extérieur
 Art. 89
@@ -305,13 +302,13 @@ Art. 1325 26
 
 Application temporaire d’accords et d’autres mesures
 
-1 Le Conseil fédéral présente à l’Assemblée fédérale un rapport semestriel lorsque:
+1 Le Conseil fédéral présente à l’Assemblée fédérale un rapport annuel lorsque:27
 
 a.
 
 il applique temporairement des accords (art. 4, al. 1);
 
-b.27 des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la section 6;
+b.28 des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la section 6;
 c.
 
 des prix-seuils sont nouvellement fixés;
@@ -325,7 +322,6 @@ temps sont nouvellement fixées.
 
 qu’elles ne sont pas déjà abrogées, doivent rester en vigueur, être complétées ou
 modifiées.
-
 21
 22
 23
@@ -333,6 +329,8 @@ modifiées.
 25
 26
 27
+
+28
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
@@ -343,6 +341,9 @@ le 1er juillet 1995 (RO 1995 1826 1828; FF 1994 IV 995).
 Anciennement art. 9.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis
 le 1er juillet 1995 (RO 1995 1826 1828; FF 1994 IV 995).
+Nouvelle teneur selon le ch. I 1 de la LF du 24 mars 2006 relative à la nouvelle
+réglementation concernant le rapport sur la politique économique extérieure, en vigueur
+depuis le 1er janv. 2007 (RO 2006 4097; FF 2006 1797).
 Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis
 le 1er oct. 1997 (RO 1997 2236 2237; FF 1997 II 1).
 
@@ -352,7 +353,7 @@ le 1er oct. 1997 (RO 1997 2236 2237; FF 1997 II 1).
 
 Tarif douanier
 
-Section 828
+Section 829
 
 Dispositions finales
 
@@ -377,7 +378,7 @@ Modification et abrogation du droit en vigueur
 1 Le Conseil fédéral adapte au tarif général annexé à la présente loi les dispositions
 
 de la législation fédérale citant des positions tarifaires et met en vigueur ces modifications en même temps que la présente loi.
-2 La loi du 19 juin 195929 sur le tarif est abrogée.
+2 La loi du 19 juin 195930 sur le tarif est abrogée.
 
 Art. 17
 
@@ -386,17 +387,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198830
+Date de l’entrée en vigueur: 1er janvier 198831
 
-Disposition finale31
+Disposition finale32
 Le Conseil fédéral est autorisé à procéder aux adaptations du Tarif général liées à la
 suppression de la dénaturation de blé panifiable consécutive à l’abrogation de la loi
 sur le blé.
 
-28
 29
 30
 31
+32
 
 6
 
@@ -412,9 +413,9 @@ Tarif des douanes – LF
 
 Annexes 1 et 2
 
-Tarif des douanes suisses32
+Tarif des douanes suisses33
 
-32
+33
 
 Conformément à l’art. 5 al. 1 de la loi du 18 juin 2004 sur les publications officielles
 (RS 170.512), le tarif général et ses modifications ne sont pas publiés au RO
@@ -423,7 +424,7 @@ Conformément à l’art. 5 al. 1 de la loi du 18 juin 2004 sur les publications
 ch. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 et 2 5366 art. 1, , 1996 3310 art. 1,
 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514
 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 al. 2, 2002 3643, 2003 529
-art. 1, 2005 503 art. 1 et 2 5447 art. 1, 2006 867; RS 641.51 annexe ch. 1,
+art. 1, 2005 503 art. 1 et 2 5447 art. 1, 2006 867 2995 art. 1 à 3; RS 641.51 annexe ch. 1,
 641.61 annexe 2 ch. 3).
 Le texte de ces modifications peut être consulté auprès de la Direction générale
 des douanes, 3003 Berne. En outre, ces modifications sont reprises dans le tarif général
