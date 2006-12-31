@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "322.11"
 title: "Dekret über die Organisation der Jugendrechtspflege"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/119617/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21683"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Dekret
 (JRPD) [Titel Fassung vom 4. 9. 1997]
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 44 und Artikel 45 Absatz 2 des Gesetzes vom 14. März 1995 über die Organisation der
-Gerichtsbehörden in Zivil- und Strafsachen (GOG) [BSG 161.1] und Artikel 26 Absatz 1
-Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG) [BSG 322.1] , [Fassung vom 4. 9. 1997]
+Gerichtsbehörden in Zivil- und Strafsachen (GOG [BSG 161.1]) und Artikel 26 Absatz 1
+Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG [BSG 322.1]), [Fassung vom 4. 9. 1997]
 auf Antrag des Regierungsrates,
 beschliesst:
 Art. 1
@@ -41,16 +41,20 @@ Neuveville.
 Art. 2
 Organisation der Jugendgerichte
 a Im Allgemeinen
-1 Das Jugendgericht als Gesamtorganisation besteht aus: [Absatz 1Fassung vom 6. 6. 2000]
+1 Das Jugendgericht als Gesamtorganisation besteht aus: [Absatz 1 Fassung vom 6. 6. 2000]
 
 1.
 
 a
-b
-c
 
 einer Jugendgerichtspräsidentinnen- oder Jugendgerichtspräsidentenstelle,
+
+b
+
 vier nebenamtlichen Fachrichterinnen oder Fachrichtern,
+
+c
+
 der Präsidentin oder dem Präsidenten und einem Mitglied des örtlich zuständigen
 Kreisgerichts,
 
@@ -61,16 +65,16 @@ Kreisgerichts,
 
 Jugendgerichtspräsidentenstellen. Die zuständige Strafkammer des Obergerichts ordnet die
 Geschäftsverteilung durch Reglement. [Fassung vom 6. 6. 2000]
-3 Der Beschäftigungsgrad der Jugendgerichtsschreiberinnen oder Jugendgerichtsschreiber wird durch den
+3 Der Beschäftigungsgrad der Jugendgerichtsschreiberinnen oder Jugendgerichtsschreiber wird durch
 
-Regierungsrat festgelegt. [Fassung vom 4. 9. 1997]
-4 Der Beschäftigungsgrad der Jugendgerichtspräsidentin oder des Jugendgerichtspräsidenten des Kreises
+den Regierungsrat festgelegt. [Fassung vom 4. 9. 1997]
+4 Der Beschäftigungsgrad der Jugendgerichtspräsidentin oder des Jugendgerichtspräsidenten des
 
-Berner Jura beträgt 50 Prozent. [Absatz 4 entspricht dem bisherigen Absatz 3]
+Kreises Berner Jura wird durch den Regierungsrat festgelegt. [Fassung vom 8. 9. 2005]
+
 Art. 3
 b Jugendgericht
-Seeland im besonderen
-
+Seeland im Besonderen
 1 Die Jugendgerichtspräsidentin oder der Jugendgerichtspräsident des Gerichtskreises Berner Jura ist
 
 gleichzeitig Jugendgerichtspräsidentin oder Jugendgerichtspräsident des Gerichtskreises Seeland für die
@@ -83,8 +87,8 @@ Art. 4
 Wählbarkeitsvoraussetzungen
 a Jugendgerichtspräsidentin/Jugendgerichtspräsident
 Wählbar als Jugendgerichtspräsidentin oder Jugendgerichtspräsident sind Schweizer Bürgerinnen und
-Bürger, die im Besitze eines bernischen Fürsprecher- oder Notariatspatentes sind oder sich über eine
-andere abgeschlossene juristische Ausbildung an einer Universität ausweisen.
+Bürger, die im Besitze eines bernischen Anwalts- oder Notariatspatentes [Fassung vom 28. 3. 2006] sind
+oder sich über eine andere abgeschlossene juristische Ausbildung an einer Universität ausweisen.
 Art. 5
 b Fachrichterin/Fachrichter
 Wählbar als Fachrichterinnen oder Fachrichter sind im Gerichtskreis wohnhafte stimmberechtigte
@@ -97,13 +101,13 @@ Schweizer Bürgerinnen und Bürger, die sich über eine längere erfolgreiche Au
 der Rechtspflege, Verwaltung oder der Jugenderziehung und -fürsorge ausweisen.
 Art. 7
 Wahlvorbereitung
-1 Die im Jugendrechtspflegegesetz (JRPG) [BSG 322.1] vorgesehenen Wahlen werden von der Justiz-,
+1 Die im Jugendrechtspflegegesetz (JRPG [BSG 322.1] ) vorgesehenen Wahlen werden von der Justiz-,
 
 Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] zuhanden der zuständigen Wahlbehörde
 vorbereitet.
-2 Die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] unterbreitet der Wahlbehörde die
+2 Die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] unterbreitet der Wahlbehörde
 
-Liste der Angemeldeten mit ihren unverbindlichen Wahlvorschlägen. Ist der Grosse Rat Wahlbehörde,
+die Liste der Angemeldeten mit ihren unverbindlichen Wahlvorschlägen. Ist der Grosse Rat Wahlbehörde,
 macht der Regierungsrat die Wahlvorschläge.
 Art. 8
 Einsitznahme in Fünferkammer
@@ -123,10 +127,10 @@ Art. 9
 Dienstort der Jugendstaatsanwaltschaft
 Das Obergericht bestimmt den Dienstort der Jugendstaatsanwältinnen oder Jugendstaatsanwälte.
 Art. 10
+
 Aufhebung von Erlassen
 Das Dekret vom 18. Mai 1972 über die Organisation der Jugendrechtspflege wird aufgehoben.
 Art. 11
-
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 10. November 1992
@@ -136,8 +140,16 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB 2399 vom 30. Juni 1993
 Inkraftsetzung auf den 1. Januar 1994
 Anhang
-10. 11. 1992 D GS 1992/414 , in Kraft am 1. 1. 1994
+10.11.1992 D
+GS 1992/414 , in Kraft am 1. 1. 1994
 Änderungen
-10. 11. 1993 V GS 1993/696, in Kraft am 1. 1. 1994
-4. 9. 1997 D BAG 98–56, in Kraft am 1. 1. 1999
-6. 6. 2000 D BAG 00–122, in Kraft am 1. 1. 2001
+10.11.1993 V
+GS 1993/696, in Kraft am 1. 1. 1994
+4.9.1997 D
+BAG 98–56, in Kraft am 1. 1. 1999
+6.6.2000 D
+BAG 00–122, in Kraft am 1. 1. 2001
+8.9.2005 D
+über die Gebühren in der Jugendrechtspflege, BAG 07–18 (II.), in Kraft am 1. 1. 2007
+28.3.2006 D
+BAG 06–95, in Kraft am 1. 1. 2007

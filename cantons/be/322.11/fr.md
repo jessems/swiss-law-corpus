@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "322.11"
 title: "Dekret über die Organisation der Jugendrechtspflege"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/119617/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119627/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21683"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Décret
 concernant l'organisation du régime applicable aux mineurs
 délinquants (DRM) [Titre selon teneur du 4. 9. 1997]
 Le Grand Conseil du canton de Berne,
-vu les articles 44 et 45, 2 e alinéa de la loi du 14 mars 1995 sur l'organisation des juridictions civile et
-pénale (LOJ) [RSB 161.1] et l'article 26, 1 er alinéa de la loi du 21 janvier 1993 sur le régime applicable aux
-mineurs délinquants (LRM) [RSB 322.1] , [Teneur du 4. 9. 1997]
+vu les articles 44 et 45, 2e alinéa de la loi du 14 mars 1995 sur l'organisation des juridictions civile et
+pénale (LOJ) [RSB 161.1] et l'article 26, 1er alinéa de la loi du 21 janvier 1993 sur le régime applicable aux
+mineurs délinquants (LRM) [RSB 322.1], [Teneur du 4. 9. 1997]
 sur proposition du Conseil-exécutif,
 décrète:
 Article premier
@@ -49,11 +49,15 @@ a En général
 1.
 
 a
-b
-c
 
 un poste de président ou de présidente du tribunal des mineurs,
+
+b
+
 quatre juges spécialisés à fonction accessoire,
+
+c
+
 le président ou la présidente et un membre du tribunal d'arrondissement compétent à
 raison du lieu,
 
@@ -67,11 +71,11 @@ par voie de règlement. [Teneur du 6. 6. 2000]
 3 Le Conseil-exécutif fixe le taux d'occupation des greffiers ou des greffières des tribunaux des mineurs.
 
 [Teneur du 4. 9. 1997]
-4 Le taux d'occupation du président ou de la présidente du tribunal des mineurs de l'arrondissement du
 
-Jura bernois est fixé à 50 pour cent. [Ancien alinéa 3]
+4 Le Conseil-exécutif fixe le taux d’occupation du président ou de la présidente du tribunal des mineurs de
+
+l’arrondissement du Jura bernois. [Teneur du 8. 9. 2005]
 Art. 3
-
 b Le tribunal des mineurs du Seeland en particulier
 1 Le président ou la présidente du tribunal des mineurs de l'arrondissement du Jura bernois est en même
 
@@ -95,8 +99,8 @@ activité couronnée de succès dans le domaine du droit pénal des mineurs ou d
 sauvegarde des mineurs.
 Art. 6
 c Du greffier ou de la greffière du tribunal des mineurs [Teneur du 4. 9. 1997]
-Est éligible comme greffier ou greffière [Teneur du 4. 9. 1997] du tribunal des mineurs, tout citoyen ou toute
-citoyenne suisse justifiant d'une formation ou d'une activité, longue et couronnée de succès, dans le
+Est éligible comme greffier ou greffière [Teneur du 4. 9. 1997] du tribunal des mineurs, tout citoyen ou
+toute citoyenne suisse justifiant d'une formation ou d'une activité, longue et couronnée de succès, dans le
 domaine du droit, de l'administration ou de l'éducation et de la sauvegarde des mineurs.
 Art. 7
 Préparation des élections
@@ -126,10 +130,10 @@ de manière indépendante au début de la période l'entrée en fonction au trib
 ou la présidente de la Cour suprême tranche en cas de désaccord.
 Art. 9
 Résidence de service des procureurs et procureures des mineurs
+
 La Cour suprême fixe la résidence de service des procureurs et procureures des mineurs.
 Art. 10
 Abrogation d'un texte législatif
-
 Le décret du 18 mai 1972 concernant l'organisation du régime applicable aux mineurs délinquants est
 abrogé.
 Art. 11
@@ -139,12 +143,19 @@ Berne, 10 novembre 1992
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le vice-chancelier: Krähenbühl
-ACE n o 2399 du 30 juin 1993:
-entrée en vigueur le 1 er janvier 1994
+ACE no 2399 du 30 juin 1993:
+entrée en vigueur le 1er janvier 1994
 Appendice
-10. 11. 1992 O BL 1992/435; en vigueur dès le 1. 1. 1994
+10.11.1992 O
+BL 1992/435; en vigueur dès le 1. 1. 1994
 Modifications
-10. 11. 1993 O BL 1993/714; en vigueur dès le 1. 1. 1994
-4. 9. 1997 D ROB 98–56; en vigueur dès le 1. 1. 1999
-6. 6. 2000 D ROB 00–122; D sur l'introduction de postes de juge et de procureur ou de procureure à
-temps partiel; en vigueur dès le 1. 1. 2001
+10.11.1993 O
+BL 1993/714; en vigueur dès le 1. 1. 1994
+4.9.1997 D
+ROB 98–56; en vigueur dès le 1. 1. 1999
+6.6.2000 D
+ROB 00–122; D sur l'introduction de postes de juge et de procureur ou de procureure à temps partiel; en
+vigueur dès le 1. 1. 2001
+25.9.2005 D
+ROB 07–18 (II.); D fixant les émoluments dans le régime applicable aux mineurs délinquants (DEmoRM);
+en vigueur dès le 1. 1. 2007
