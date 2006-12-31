@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.1"
 title: "Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/65082/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12588"
 format: "pdf"
 ---
@@ -97,8 +97,8 @@ der zuständigen Direktion 12 für die Engelbergeraa und die Einmündungen von S
 dem Gemeinderat für die übrigen öffentlichen und privaten Gewässer.
 
 3 Die Aufsichtsorgane wachen insbesondere darüber, dass die erforderlichen wasserbaulichen Massnahmen getroffen
-werden, dass der Pflicht zum Gewässerunterhalt nachgekommen wird, und dass durch die Gewässernutzungen
-weder öffentliche noch private Interessen verletzt werden.
+werden, dass der Pflicht zum Gewässerunterhalt nachgekommen wird, und dass durch die Gewässernutzungen weder
+öffentliche noch private Interessen verletzt werden.
 
 Art. 8
 
@@ -324,9 +324,9 @@ Art. 23
 
 2. Grundwasser
 
-Dem Grundeigentümer steht nach erfolgter Meldung an die zuständige Direktion der Wasserbezug aus
-einem öffentlichen Grundwasservorkommen bis zu 50 Minutenlitern zum häuslichen, landwirtschaftlichen oder
-gewerblichen Eigengebrauch frei, sofern dadurch das Grundwasser weder qualitativ noch quantitativ gefährdet wird.
+Dem Grundeigentümer steht nach erfolgter Meldung an die zuständige Direktion der Wasserbezug aus einem
+öffentlichen Grundwasservorkommen bis zu 50 Minutenlitern zum häuslichen, landwirtschaftlichen oder gewerblichen
+Eigengebrauch frei, sofern dadurch das Grundwasser weder qualitativ noch quantitativ gefährdet wird.
 Art. 24
 
 3. Beschränkung
@@ -459,8 +459,8 @@ Projektierung für verleihungsbedürftige Wassernutzungen 11
 
 1 Vor der Bewerbung um eine verleihungsbedürftige Wassernutzung ist bei der zuständigen Direktion ein Gesuch für
 die Bewilligung der Projektierung der geplanten Nutzungsanlage einzureichen.
-2 Die Projektierungsbewilligung ist durch die zuständige Direktion zu erteilen, sofern die nachgesuchte Nutzung
-dem öffentlichen Interesse nicht widerspricht; die Projektierungsbewilligung ist zu befristen.
+2 Die Projektierungsbewilligung ist durch die zuständige Direktion zu erteilen, sofern die nachgesuchte Nutzung dem
+öffentlichen Interesse nicht widerspricht; die Projektierungsbewilligung ist zu befristen.
 3 Der Inhaber der Projektierungsbewilligung ist berechtigt, die bewilligten Messungen, Markierungen, Sondierungen
 und Pumpversuche sowie übrigen Untersuchungen vorzunehmen.
 4 Die Ergebnisse der Messungen, Markierungen, Sondierungen und Pumpversuche sowie übrigen Untersuchungen
@@ -511,8 +511,8 @@ Art. 36
 
 2. Erteilung
 
-1 Will der Kanton von dem ihm zustehenden Vorzugsrecht keinen Gebrauch machen und ist eine
-Gefährdung öffentlicher Interessen nicht zu befürchten, kann die Verleihung erteilt werden.
+1 Will der Kanton von dem ihm zustehenden Vorzugsrecht keinen Gebrauch machen und ist eine Gefährdung
+öffentlicher Interessen nicht zu befürchten, kann die Verleihung erteilt werden.
 2 Liegen für eine Verleihung mehrere Gesuche vor, ist jener Bewerber vorzuziehen, dessen Unternehmen für das
 Gemeinwohl die grössten Vorteile verspricht.
 3 Wird die Verleihung erteilt, bevor alle privatrechtlichen Einsprachen behoben sind, bleibt deren Erledigung
@@ -949,8 +949,8 @@ Art. 80
 Verleihungsgebühr
 
 1 Für die Verleihung oder deren Erneuerung wird eine einmalige Gebühr erhoben, bei deren Bemessung die Kosten
-des Verfahrens, die Bedeutung der Anlage und die Wirtschaftlichkeit des Unternehmens zu berücksichtigen sind;
-von öffentlichen Wasserversorgungen wird keine Verleihungsgebühr erhoben.
+des Verfahrens, die Bedeutung der Anlage und die Wirtschaftlichkeit des Unternehmens zu berücksichtigen sind; von
+öffentlichen Wasserversorgungen wird keine Verleihungsgebühr erhoben.
 2 Wenn dem Verleihungsgesuch nicht entsprochen wird, kann eine angemessene Behandlungsgebühr erhoben
 werden.
 
@@ -1016,7 +1016,7 @@ Art. 88
 1. Strafen
 
 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse und Verfügungen
-werden mit Busse oder Haft bestraft.
+werden mit Busse 16 bestraft.
 Art. 89
 
 2. Verwaltungsmassnahmen
@@ -1038,6 +1038,7 @@ Art. 91
 Gesetzliches Pfandrecht
 
 1 Für sämtliche Forderungen aus den Verleihungen besitzt der Kanton ein gesetzliches Grundpfandrecht im Sinne von
+
 Art. 152 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 9 .
 2 Die Forderungen werden, sofern in der Verleihungsurkunde kein besonderer Zeitpunkt bestimmt ist, mit der
 
@@ -1244,3 +1245,7 @@ Fassung gemäss Landratsbeschluss vom 23. Februar 2000, A 2000, 285, 810; in Kra
 15
 
 Fassung gemäss Landratsbeschluss vom 17. April 2002, A 2002, 569, 1178; in Kraft seit 1. Januar 2003
+
+16
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
