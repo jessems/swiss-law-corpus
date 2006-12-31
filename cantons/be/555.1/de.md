@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "555.1"
 title: "Gesetz über die Ruhe an öffentlichen Feiertagen"
 lang: "de"
-version: "2000-12-01"
-source: "https://www.lexfind.ch/tolv/111404/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20734"
 format: "pdf"
 ---
@@ -127,7 +127,7 @@ gemäss den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege Beschwer
 Art. 11
 Strafen
 Widerhandlungen gegen die Vorschriften von Artikel 3, 4 und 7 sowie die darauf gestützten Verfügungen
-werden mit Haft oder Busse bestraft.
+werden mit Busse [Fassung vom 14. 12. 2004] bestraft.
 V. Übergangs- und Schlussbestimmungen
 Art. 12
 Übergangsbestimmungen
@@ -170,3 +170,5 @@ BAG 97–97, in Kraft am 1. 1. 1998
 Gemeindegesetz, BAG 98–57 (Art. 140), in Kraft am 1. 1.1999
 6.4.2000 G
 über Handel und Gewerbe, BAG 00–73 (II.), in Kraft am 1. 12. 2000
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
