@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/122379/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -117,7 +117,7 @@ Gondiswil
 
 19.
 
-Gutenburg
+... [Aufgehoben am 1. 11. 2006]
 
 20.
 
@@ -537,8 +537,8 @@ Amtsbezirk Interlaken
 Amtsbezirk Konolfingen
 178. Aeschlen
 178a Allmendingen [Fassung vom 19. 5. 1993]
-179. Arni
-[Arni bei Biglen]
+179. Arni (BE)
+[Arni bei Biglen] [Fassung vom 1. 11. 2006]
 180. Biglen
 181. Bleiken bei Oberdiessbach
 182. Bowil
@@ -733,8 +733,7 @@ Amtsbezirk Thun
 353. Eriz
 354. Fahrni
 [Fahrni bei Thun]
-355. Forst
-[Forst bei Längenbühl [Berichtigung vom 15. 11. 1982] ]
+355. Forst-Längenbühl [Fassung vom 1. 11. 2006]
 356. Heiligenschwendi
 357. Heimberg
 358. Hilterfingen
@@ -743,9 +742,9 @@ Amtsbezirk Thun
 360. Homberg
 [Homberg bei Thun]
 361. Horrenbach-Buchen
-362. Längenbühl
-
+362. ... [Aufgehoben am 1. 11. 2006]
 363. Oberhofen am Thunersee
+
 364. Oberlangenegg
 365. Pohlern
 366. Schwendibach
@@ -775,7 +774,7 @@ Amtsbezirk Wangen
 387. Attiswil
 388. Berken
 389. Bettenhausen
-390. Bollodinge
+390. Bollodingen
 391. Farnern
 392. Graben
 393. Heimenhausen
@@ -787,8 +786,8 @@ Amtsbezirk Wangen
 399. Oberbipp
 400. Oberönz
 401. Ochlenberg
-
 402. Röthenbach bei Herzogenbuchsee
+
 403. Rumisberg
 404. Seeberg
 405. Thörigen
@@ -829,3 +828,5 @@ BAG 97–27, in Kraft am 1. 7. 1996
 BAG 04–7, in Kraft am 1. 1. 2004
 15.12.2004 RRB
 BAG 05–26, in Kraft am 1. 1. 2005
+1.11.2006 RRB
+BAG 06–126, in Kraft am 1. 1. 2007
