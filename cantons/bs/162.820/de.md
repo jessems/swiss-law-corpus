@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.820"
 title: "Verordnung betreffend die Anstellungsbedingungen der Assistenzärztinnen und Assistenzärzte und der Oberärztinnen und Oberärzte an staatlichen Spitälern und in Dienststellen der kantonalen Verwaltung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/14430/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/14435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3454"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ SG 162.100.
 SG 164.100.
 
 1
-1. 1. 2006 72
+1. 1. 2007 75
 
 162.820
 
@@ -123,7 +123,7 @@ Ausgenommen bleiben Entschädigungen für die Teilnahme am Unterricht der Berufs
 § 12 Abs. 1: Verweis redaktionell berichtigt.
 
 3
-1. 1. 2006 72
+1. 1. 2007 75
 
 162.820
 
@@ -214,7 +214,7 @@ nach den Erfordernissen des Betriebes über die Einreichung von Dispensationsges
 § 16: Diese V ist aufgehoben. Massgebend ist jetzt die Ferien- und Urlaubsverordnung vom 6. 7. 2004 (SG 162.410).
 
 5
-1. 1. 2006 72
+1. 1. 2007 75
 
 162.820
 
@@ -256,16 +256,16 @@ Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2004 wirksam.
 Assistenz- und Oberärzte: V
 
 Anhang I5)
-Lohnskala für Assistenzärzte
+Lohnskala für Assistenzärztinnen und -ärzte
 Ansatz
 
 Bruttolohn
 pro Jahr
-Fr.
+CHF
 
 inkl.
 13. Monatslohn
-Fr.
+CHF
 
 1
 2
@@ -276,75 +276,34 @@ Fr.
 7
 8
 
-75'045
-80'784
-87'063
-91'020
-94'977
-98'937
-102'894
-106'848
+75'345
+81'108
+87'411
+91'383
+95'358
+99'333
+103'305
+107'274
 
-81'298.75
-87'516.00
-94'318.25
-98'605.00
-102'891.75
-107'181.75
-111'468.50
-115'752.00
+81'623.75
+87'867.00
+94'695.25
+98'998.25
+103'304.50
+107'610.75
+111'913.75
+116'213.50
 
-Lohnskala für stellvertretende Oberärzte
+Lohnskala für stellvertretende Oberärztinnen und -ärzte
 Ansatz
 
 Bruttolohn
 pro Jahr
-Fr.
+CHF
 
 inkl.
 13. Monatslohn
-Fr.
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-
-110'493
-115'095
-119'700
-124'305
-127'758
-131'211
-133'509
-135'813
-138'114
-
-119'700.75
-124'686.25
-129'675.00
-134'663.75
-138'404.50
-142'145.25
-144'634.75
-147'130.75
-149'623.50
-
-Lohnskala für Oberärzte
-Ansatz
-
-Bruttolohn
-pro Jahr
-Fr.
-
-inkl.
-13. Monatslohn
-Fr.
+CHF
 
 1
 2
@@ -356,29 +315,70 @@ Fr.
 8
 9
 
-115'095
-119'700
-124'305
-127'758
-131'211
-133'509
-135'813
-138'114
-140'415
+110'934
+115'554
+120'180
+124'803
+128'268
+131'736
+134'043
+136'356
+138'666
 
-124'686.25
-129'675.00
-134'663.75
-138'404.50
-142'145.25
-144'634.75
-147'130.75
-149'623.50
-152'116.25
+120'178.50
+125'183.50
+130'195.00
+135'203.25
+138'957.00
+142'714.00
+145'213.25
+147'719.00
+150'221.50
+
+Lohnskala für Oberärztinnen und -ärzte
+Ansatz
+
+Bruttolohn
+pro Jahr
+CHF
+
+inkl.
+13. Monatslohn
+CHF
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+115'554
+120'180
+124'803
+128'268
+131'736
+134'043
+136'356
+138'666
+140'976
+
+125'183.50
+130'195.00
+135'203.25
+138'957.00
+142'714.00
+145'213.25
+147'719.00
+150'221.50
+152'724.00
 
 5)
 
-Anhang I in der Fassung des RRB vom 3. 1. 2006 (wirksam seit 1. 1. 2006).
+Anhang I in der Fassung des RRB vom 19. 12. 2006 (wirksam seit 1. 1. 2007).
 
 7
-1. 1. 2006 72
+1. 1. 2007 75
