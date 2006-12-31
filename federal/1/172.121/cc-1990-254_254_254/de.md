@@ -4,119 +4,77 @@ sr: "172.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/254_254_254"
 title: "Bundesgesetz vom 6. Oktober 1989 über Besoldung und berufliche Vorsorge der Magistratspersonen"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/254_254_254/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-254_254_254-20020101-de-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/254_254_254/20070101/de/xml/fedlex-data-admin-ch-eli-cc-1990-254_254_254-20070101-de-xml-6.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über Besoldung und berufliche Vorsorge
-der Magistratspersonen
-
 172.121
 
-vom 6. Oktober 1989 (Stand am 28. Dezember 2001)
+Bundesgesetz <br>über Besoldung und berufliche Vorsorge <br>der Magistratspersonen
+
+vom 6. Oktober 1989 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 85 Ziffer 3 der Bundesverfassung1,2
-nach Einsicht in eine Botschaft des Bundesrates vom 14. September 19883,
+
+gestützt auf Artikel 85 Ziffer 3 der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 14. September 1988[^3],
+
 beschliesst:
 
-Art. 1
+###### Art. 1 Besoldung und Präsidialzulage
 
-Besoldung und Präsidialzulage
+<sup>1</sup> Die Bundesversammlung regelt die Höhe der Besoldung der Mitglieder des Bundesrates, der ordentlichen Richter des Bundesgerichts und des Bundeskanzlers (Magistratspersonen) sowie die Taggelder der nebenamtlichen Bundesrichter in einer Verordnung. Die ordentlichen Richter des Bundesgerichts und der Bundeskanzler beziehen eine Besoldung, die in Prozenten der Besoldung der Mitglieder des Bundesrates festgesetzt wird.[^4]
 
-1 Die Bundesversammlung regelt die Höhe der Besoldung der Mitglieder des Bun-
+<sup>2</sup> Zur Besoldung nach Absatz 1 kommen die beamtenrechtlichen Teuerungszulagen.
 
-desrates und des Bundesgerichts sowie des Bundeskanzlers (Magistratspersonen) in
-der Form einer Verordnung der Bundesversammlung. Die Mitglieder des Bundesgerichts und der Bundeskanzler beziehen eine Besoldung, die in Prozenten der Besoldung der Mitglieder des Bundesrates festgesetzt wird.4
-2 Zur Besoldung nach Absatz 1 kommen die beamtenrechtlichen Teuerungszulagen.
-3 Der Bundespräsident sowie die Präsidenten des Bundesgerichts beziehen eine nicht
+<sup>3</sup> Der Bundespräsident sowie die Präsidenten des Bundesgerichts beziehen eine nicht versicherte Präsidialzulage, die mit dem Voranschlag festgesetzt wird.
 
-versicherte Präsidialzulage, die mit dem Voranschlag festgesetzt wird.
-4 ...5
+<sup>4</sup> …[^5]
 
-Art. 2
+###### Art. 2 Repräsentationsauslagen
 
-Repräsentationsauslagen
+Im Voranschlag der Schweizerischen Eidgenossenschaft wird für die Mitglieder des Bundesrates und für den Bundeskanzler ein jährlicher Kredit zur Deckung der Repräsentationsauslagen eingesetzt.
 
-Im Voranschlag der Schweizerischen Eidgenossenschaft wird für die Mitglieder des
-Bundesrates und für den Bundeskanzler ein jährlicher Kredit zur Deckung der Repräsentationsauslagen eingesetzt.
-Art. 3
+###### Art. 2a[^6] Reiseauslagen
 
-Berufliche Vorsorge
+Die Vergütungen für amtliche Reisen der ordentlichen wie der nebenamtlichen Richter des Bundesgerichts werden durch eine Verordnung der Bundesversammlung geregelt.
 
-1 Die Bundesversammlung regelt die berufliche Vorsorge der Magistratspersonen
+###### Art. 3 Berufliche Vorsorge
 
-mit einem allgemeinverbindlichen Bundesbeschluss, der dem Referendum nicht untersteht.
-AS 1990 254
-1
-[BS 1 3]. Der genannten Bestimmung entspricht Artikel 173 Absatz 2 der neuen Bundesverfassung vom 18. April 1999 (SR 101).
-2
-Fassung gemäss Art. 40 Ziff. 2 des Bundespersonalgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 für die SBB und 1. Jan. 2002 für die Bundesverwaltung sowie die Post
-(SR 172.220.1).
-3
-BBl 1988 III 729
-4
-Fassung gemäss Art. 40 Ziff. 2 des Bundespersonalgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 für die SBB und 1. Jan. 2002 für die Bundesverwaltung sowie die Post
-(SR 172.220.1).
-5
-Aufgehoben durch Art. 40 Ziff. 2 des Bundespersonalgesetzes vom 24. März 2000 (SR
-172.220.1).
+<sup>1</sup> Die Bundesversammlung regelt die berufliche Vorsorge der Magistratspersonen mit einem allgemeinverbindlichen Bundesbeschluss, der dem Referendum nicht untersteht.
 
-1
+<sup>2</sup> Die Leistungen der beruflichen Vorsorge bestehen aus einem Ruhegehalt nach dem Ausscheiden aus dem Amt sowie Hinterlassenenrenten.
 
-172.121
+<sup>3</sup> Die Magistratspersonen unterstehen während ihrer Amtszeit der obligatorischen Versicherung nach dem Bundesgesetz vom 25. Juni 1982[^7] über die berufliche Alters‑, Hinterlassenen- und Invalidenvorsorge nicht.
 
-Bezüge und Ruhegehälter
+<sup>4</sup> Für Magistratspersonen, die vor ihrem Amtsantritt bei der Eidgenössischen Versicherungskasse[^8], der Pensions- und Hilfskasse der Schweizerischen Bundesbahnen[^9] oder einer andern Vorsorgeeinrichtung des Bundes versichert waren, können von den Statuten und Reglementen der jeweiligen Vorsorgeeinrichtung abweichende Regelungen getroffen werden.
 
-2 Die Leistungen der beruflichen Vorsorge bestehen aus einem Ruhegehalt nach dem
-Ausscheiden aus dem Amt sowie Hinterlassenenrenten.
-3 Die Magistratspersonen unterstehen während ihrer Amtszeit der obligatorischen
+###### Art. 4 Schlussbestimmungen
 
-Versicherung nach dem Bundesgesetz vom 25. Juni 19826 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge nicht.
-4 Für Magistratspersonen, die vor ihrem Amtsantritt bei der Eidgenössischen Versi-
+<sup>1</sup>
 
-cherungskasse, der Pensions- und Hilfskasse der Schweizerischen Bundesbahnen
-oder einer andern Vorsorgeeinrichtung des Bundes versichert waren, können von
-den Statuten und Reglementen der jeweiligen Vorsorgeeinrichtung abweichende Regelungen getroffen werden.
-Art. 4
+Es werden aufgehoben:
 
-Schlussbestimmungen
+- a. Bundesbeschluss vom 3. Oktober 1968[^10] über Bezüge und Ruhegehälter der Mitglieder des Bundesrates;
+- b. Bundesbeschluss vom 3. Oktober 1968[^11] über Bezüge und Ruhegehälter der Mitglieder des Bundesgerichts und des Eidgenössischen Versicherungsgerichts;
+- c. Bundesbeschluss vom 3. Oktober 1968[^12] über die Besoldung des Bundeskanzlers.
 
-1 Es werden aufgehoben:
+<sup>2</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-a.
+<sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Bundesbeschluss vom 3. Oktober 19687 über Bezüge und Ruhegehälter der
-Mitglieder des Bundesrates;
+Datum des Inkrafttretens: 1. Januar 1990[^13]
 
-b.
-
-Bundesbeschluss vom 3. Oktober 19688 über Bezüge und Ruhegehälter der
-Mitglieder des Bundesgerichts und des Eidgenössischen Versicherungsgerichts;
-
-c.
-
-Bundesbeschluss vom 3. Oktober 19689 über die Besoldung des Bundeskanzlers.
-
-2 Dieses Gesetz untersteht dem fakultativen Referendum.
-3 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 199010
-
-6
-7
-8
-9
-10
-
-2
-
-SR 831.40
-[AS 1968 1208, 1971 1829 Ziff. I]
-[AS 1968 1212, 1971 1829 Ziff. III]
-[AS 1968 1210, 1971 1829 Ziff. II]
-BRB vom 24. Jan. 1990 (AS 1990 255)
+[^1]: [BS 1 3]. Der genannten Bestimmung entspricht Artikel 173 Absatz 2 der neuen Bundesverfassung vom 18. April 1999 (SR 101).
+[^2]: Fassung gemäss Art. 40 Ziff. 2 des Bundespersonalgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 für die SBB und 1. Jan. 2002 für die Bundesverwaltung sowie die Post (SR 172.220.1).
+[^3]: BBl 1988 III 729
+[^4]: Fassung gemäss Anhang Ziff. 3 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110).
+[^5]: Aufgehoben durch Art. 40 Ziff. 2 des Bundespersonalgesetzes vom 24. März 2000 (SR 172.220.1).
+[^6]: Eingefügt durch Anhang Ziff. 3 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110).
+[^7]: SR 831.40
+[^8]: Heute: Publica
+[^9]: Heute: Pensionskasse SBB
+[^10]: [AS 1968 1208, 1971 1829 Ziff. I]
+[^11]: [AS 1968 1212, 1971 1829 Ziff. III]
+[^12]: [AS 1968 1210, 1971 1829 Ziff. II]
+[^13]: BRB vom 24. Jan. 1990 (AS 1990 255)
