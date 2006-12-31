@@ -3,24 +3,24 @@ jurisdiction: "AI"
 number: "822.200"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2006-04-30"
-source: "https://www.lexfind.ch/tolv/187651/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/3394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1027"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 50. Nachtrag – Dezember 2000
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-506
+822.200
 
 Gesetz
 über die öffentlichen Ruhetage
 (Ruhetagsgesetz)
-vom 25. April 19821
+vom 25. April 1982 1
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 20 der Kantonsverfassung vom 24. Wintermonat 1872,
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
 beschliesst:
 
 I. Öffentliche Ruhetage
@@ -34,12 +34,11 @@ Geltungsbereich
 2
 
 Abweichende Bestimmungen in der eidgenössischen Gesetzgebung bleiben vorbehalten.
-Art. 2
+Art. 2 3
 Öffentliche Ruhetage sind:
 a) die Sonntage;
 b) den Sonntagen gleichgestellte Feiertage (Neujahr, Karfreitag, Ostermontag,
-Auffahrt, Pfingstmontag, Fronleichnam, Weihnachts-Heiligtag, Stephanstag,
-sofern durch dessen Feier nicht 3 Ruhetage aufeinander folgen);
+Auffahrt, Pfingstmontag, Fronleichnam, Weihnachts-Heiligtag, Stephanstag, sofern durch dessen Feier nicht drei Ruhetage aufeinander folgen);
 c) die übrigen lokalen Feiertage (Maria Himmelfahrt, Allerheiligen, Maria Empfängnis und im innern Landesteil zudem der St. Mauritiustag).
 
 Öffentliche Ruhetage und Feiertage
@@ -53,14 +52,15 @@ Art. 4
 1
 
 An öffentlichen Ruhetagen sind Arbeiten, Betätigungen oder Veranstaltungen, welche durch Lärm oder auf andere Weise die dem Tag angemessene Ruhe und Würde ernstlich stören, untersagt. Zudem ist jede Störung des Gottesdienstes, namentlich durch geräuschvolle Veranstaltungen in der Nähe der Kirche verboten.
-
-1 Mit Revisionen vom 28. April 1996 und 30. April 2000.
+1 Mit Revisionen vom 28. April 1996, 30. April 2000, 24 April 2005 und 30. April 2006.
+2 Ingress abgeändert durch LdsgB vom 30. April 2006.
+3 Abgeändert (lit. b) durch LdsgB vom 30. April 2006.
 
 Öffentliche Ruhe
 
-Gesetzessammlung Appenzell I. Rh. – 50. Nachtrag – Dezember 2000
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-506
+822.200
 
 2
 
@@ -77,7 +77,7 @@ e) Heuen und Emden.
 Öffentliche Theater- und Filmvorführungen und Darbietungen von Musikvereinen,
 die dem Charakter des Hohen Feiertages Rechnung tragen, sowie Ausstellungen
 kultureller Art können vom zuständigen Bezirksrat bewilligt werden.
-Art. 51
+Art. 5 1
 Ausnahmen
 
 1
@@ -95,37 +95,39 @@ diesem Gesetz zu erlassenden Ausführungsbestimmungen;
 h) die Durchführung von Kilbenen.
 2
 
-Die kantonale Polizeidirektion kann im Einverständnis mit dem zuständigen Bezirksrat in besonderen Fällen weitergehende Ausnahmen gestatten.
+Das Justiz-, Polizei- und Militärdepartement (nachfolgend Departement genannt)
+kann im Einverständnis mit dem zuständigen Bezirksrat in besonderen Fällen weitergehende Ausnahmen gestatten.
 3
 
 Bei der Ausführung erlaubter Arbeiten und bei Verrichtungen im Sinne von Abs. 1
 und 2 dieses Artikels ist die Störung der öffentlichen Ruhe auf das unumgängliche
 Mindestmass zu beschränken.
-
-II. Vollzug, Strafbestimmungen, Rechtsmittel und Gebühren
-Art. 62
+II. Vollzug, Strafbestimmungen und Gebühren
+Art. 6 2
 Zuständige Organe
 
 Die behördliche Kontrolle über die öffentlichen Ruhetage wird nach Massgabe dieses Gesetzes und der dazugehörenden Verordnung unter der Oberaufsicht der
-Standeskommission durch das kantonale Justiz-, Polizei- und Militärdepartement
-bzw. die Kantonspolizei sowie den zuständigen Bezirksrat ausgeübt.
+Standeskommission durch das Departement bzw. die Kantonspolizei sowie den
+zuständigen Bezirksrat ausgeübt.
 
-1 Eingefügt (Abs. 1 lit. h) durch LdsgB vom 30. April 1989 (Inkrafttreten: 1. Januar 1990).
-2 Abgeändert durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997).
+1 Eingefügt (Abs. 1 lit. h) durch LdsgB vom 30. April 1989 (Inkrafttreten: 1. Januar 1990). Abgeändert
+(Abs. 2) durch LdsgB vom 30. April 2006.
+2 Abgeändert durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997) und LdsgB vom 30. April
+2006.
 
-Gesetzessammlung Appenzell I. Rh. – 50. Nachtrag – Dezember 2000
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 3
 
-506
+822.200
 
-Art. 7
-Widerhandlungen gegen die Bestimmungen dieses Gesetzes und der dazugehörenden Verordnung oder gestützt darauf erlassene Verfügungen werden mit Haft
-oder Busse bestraft. Die Strafverfolgung erfolgt gemäss den Bestimmungen der
-kantonalen Strafprozessordnung.
+Art. 7 1
+Widerhandlungen gegen die Bestimmungen dieses Gesetzes und der dazugehörenden Verordnung oder gestützt darauf erlassene Verfügungen werden mit Busse
+bestraft. Die Strafverfolgung erfolgt gemäss den Bestimmungen der kantonalen
+Strafprozessordnung.
 
 Strafbestimmungen
 
-Art. 81
+Art. 8 2
 ...
 Art. 9
 Für Bewilligungen können Gebühren bis Fr. 300.– erhoben werden.
@@ -138,10 +140,11 @@ Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmunge
 
 Ausführungsbestimmungen
 
-Art. 11
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft. Mit dem Inkrafttreten werden alle diesem Gesetz widersprechenden Bestimmungen aufgehoben, insbesondere Art. 24 der Polizeiverordnung für den Kanton Appenzell I. Rh.
-vom 29. Mai 1946.
+Art. 11 3
+Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
-1 Aufgehoben durch VerwVG vom 30. April 2000.
+1 Abgeändert durch LdsgB vom 24 April 2005 (Inkrafttreten: 1. Januar 2007).
+2 Aufgehoben durch VerwVG vom 30. April 2000.
+3 Abgeändert durch LdsgB vom 30. April 2006.
 
 Inkrafttreten
