@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "714.31"
 title: "Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/64595/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12407"
 format: "pdf"
 ---
@@ -136,10 +136,10 @@ Finanzverwaltung
 die Auszahlung der Beiträge an die stationären Einrichtungen entsprechend den Zahlungsaufträgen des Amtes für
 Heimbeiträge vorzunehmen;
 
-2.
+2. 15
 
-Ermittlung der massgebenden Steuerfaktoren (steuersatzbestimmendes Einkommen und steuersatzbestimmendes
-Vermögen) von hilfebedürftigen Personen beim kantonalen Steueramt;
+Ermittlung der massgebenden Steuerfaktoren (in der Schweiz steuerbares Einkommen und Vermögen) von
+hilfebedürftigen Personen beim kantonalen Steueramt;
 
 3.
 
@@ -187,9 +187,9 @@ Rückerstattung
 1. Grundsatz
 
 1 Das massgebende Einkommen für die Berechnung der Rückerstattung von Betriebskostenbeiträgen besteht aus dem
-steuersatzbestimmenden Einkommen, dem zehn Prozent des steuersatzbestimmenden Vermögens hinzuzuzählen sind;
-je Kind unter 18 Jahren beziehungsweise unter 25 Jahren, sofern es sich in Ausbildung befindet, sind von dem sich
-ergebenden Betrag Fr. 5000.- in Abzug zu bringen.
+in der Schweiz steuerbaren Einkommen, dem zehn Prozent des in der Schweiz steuerbaren Vermögens hinzuzuzählen
+sind; je Kind unter 18 Jahren beziehungsweise unter 25 Jahren, sofern es sich in Ausbildung befindet, sind von dem sich
+ergebenden Betrag Fr. 5000.– in Abzug zu bringen. 15
 2 Die Berechnung der Rückerstattung erfolgt jeweils für ein Jahr entsprechend der Anzahl der anrechenbaren
 Aufenthaltstage des Hilfeempfängers in einem Heim aufgrund der provisorischen beziehungsweise rechtskräftigen
 Steuerveranlagung für das entsprechende Steuerjahr.
@@ -219,64 +219,62 @@ Alleinstehende ohne Unterhaltspflicht:
 
 Massgebendes Einkommen
 
-Rückerstattungsbetrag in Prozenten
-des massgebenden Einkommens
+Rückerstattungsbetrag in Prozenten des
+massgebenden Einkommens
 
-bis Fr. 72 000.-
+bis Fr. 72 000.–
 
 0 Prozent
 
-für die nächsten Fr. 18 000.-
+für die nächsten Fr. 18 000.–
 
 25 Prozent
 
-für die nächsten Fr. 18 000.-
+für die nächsten Fr. 18 000.–
 
 35 Prozent
 
-für die Fr. 108 000.übersteigenden
+für die Fr. 108 000.– übersteigenden
 Einkommensteile
 
 45 Prozent
 
-Die Rückerstattung beträgt höchstens 15 Prozent des massgebenden
-Einkommens.
+Die Rückerstattung beträgt höchstens 15 Prozent des massgebenden Einkommens.
 2.
 
 Verheiratete sowie Alleinstehende mit Unterhaltspflicht:
 
 Massgebendes Einkommen
 
-Rückerstattungsbetrag in Prozenten
-des massgebenden Einkommens
+Rückerstattungsbetrag in Prozenten des
+massgebenden Einkommens
 
-bis Fr. 100 000.-
+bis Fr. 100 000.–
 
 0 Prozent
 
-für die nächsten Fr. 18 000.-
+für die nächsten Fr. 18 000.–
 
 25 Prozent
 
-für die nächsten Fr. 18 000.-
+für die nächsten Fr. 18 000.–
 
 35 Prozent
 
-für die Fr. 136 000.übersteigenden
+für die Fr. 136 000.– übersteigenden
 Einkommensteile
 
 45 Prozent
 
-Die Rückerstattung beträgt höchstens 15 Prozent des massgebenden
-Einkommens 14 .
+Die Rückerstattung beträgt höchstens 15 Prozent des massgebenden Einkommens. 14
 2 Die Höhe des Rückerstattungsbetrages richtet sich nach dem im Anhang enthaltenen Tarif.
-3 Restbeträge unter Fr. 100.- des massgebenden Einkommens werden nicht berücksichtigt.
+3 Restbeträge unter Fr. 100.– des massgebenden Einkommens werden nicht berücksichtigt.
 4 Sind beide Ehegatten Hilfeempfänger, ist das massgebende Einkommen aufzuteilen; für die Berechnung des
 Rückerstattungsbetrages ist Abs. 1 Ziff. 1 anwendbar.
 5 Als Unterhaltspflichten im Sinne von Abs. 2 werden familienrechtliche Unterhaltsleistungen und Leistungen gemäss
 den Bestimmungen des Schweizerischen Zivilgesetzbuches betreffend die Verwandtenunterstützung anerkannt, wenn
-sie je Jahr insgesamt mindestens Fr. 3000.- betragen.
-6 Rückerstattungsbeträge unter Fr. 100.- je Jahr werden nicht in Rechnung gestellt.
+sie je Jahr insgesamt mindestens Fr. 3000.– betragen.
+6 Rückerstattungsbeträge unter Fr. 100.– je Jahr werden nicht in Rechnung gestellt.
 
 § 15
 
@@ -290,7 +288,6 @@ Gemeinde auf die Rückerstattung gemäss § 12 teilweise oder ganz verzichten.
 
 Die für die Berechnung der Rückerstattung massgebenden Beträge gemäss § 12 Abs. 1 sowie § 14 Abs. 1 und 5 können
 vom Regierungsrat jeweils auf den Jahresbeginn der Kostenentwicklung und der Teuerung angepasst werden.
-
 § 17
 
 Verfügung über die Rückerstattung
@@ -336,7 +333,6 @@ Den beitragsberechtigten Heimen sind die Betriebskostenbeiträge quartalsweise z
 Rechtsmittel
 
 1 Verfügungen des Amtes für Heimbeiträge, der Finanzverwaltung sowie der zuständigen Direktion 12 können binnen
-
 20 Tagen nach erfolgter Zustellung beim Regierungsrat angefochten werden.
 2 Verfügungen und Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beim
 Verwaltungsgericht angefochten werden.
@@ -361,7 +357,7 @@ Nidwalden (Heimbeitragsverordnung).
 Endnoten
 1
 
-A1991, 911, 1588
+A 1991, 911, 1588
 
 2
 
@@ -415,3 +411,8 @@ Fassung gemäss Landratsbeschluss vom 3. Juni 1998, A 1998, 1028, 1530; in Kraft
 
 Fassung gemäss Landratsbeschluss vom 16. Dezember 1992, A 1992, 2052; A 1993, 764; in Kraft seit 1. Januar 1993;
 nachgeführt gemäss § 16 per 1.1.2005, A 2005, 245
+
+15
+
+Fassung gemäss Landratsbeschluss vom 21. September 2005, A 2005, 1443, A 2006, 832, 1012, 1217; in Kraft seit 1.
+Januar 2007
