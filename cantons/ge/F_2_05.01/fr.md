@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 2 05.01"
 title: "Règlement d'application de la loi sur le séjour et l'établissement des Confédérés"
 lang: "fr"
-version: "1993-05-25"
-source: "https://www.lexfind.ch/tolv/171766/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/171769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31069"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur le séjour et
 l'établissement des Confédérés
+(RSEC)
 
 F 2 05.01
 
@@ -33,9 +34,9 @@ professionnelle
 
 1 Les personnes, établies ou résidant hors du canton, mais y exerçant une activité lucrative indépendante, reçoivent une attestation « professionnelle » si elles exploitent dans le canton
 un établissement en la forme commerciale.
-époux séparés
+époux ou partenaires enregistrés séparés
 
-2 Les époux qui ne font plus ménage commun se voient délivrer chacun une attestation individuelle.
+2 Les époux et les partenaires enregistrés qui ne font plus ménage commun se voient délivrer chacun une attestation individuelle. (2)
 Art. 6 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1984.
 
@@ -45,7 +46,7 @@ Intitulé
 
 F 2 05.01
 
-R d'application de la loi sur le séjour et l'établissement des Confédérés
+R d’application de la loi sur le séjour et l’établissement des Confédérés
 
 Date d'adoption
 
@@ -56,10 +57,11 @@ Entrée en vigueur
 01.01.1984
 
 24.02.1993
+01.11.2006
 
 25.05.1993
+01.01.2007
 
-Modification :
+Modifications :
 1. n.t. : 1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : 5 (note), 5/2
