@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.415"
 title: "Verordnung über die regionale Kulturkonferenz Langenthal"
 lang: "fr"
-version: "2000-03-01"
-source: "https://www.lexfind.ch/tolv/117523/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21378"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ sur la conférence culturelle régionale de Langenthal (OCCRég
 Langenthal)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 13c et l'article 17 de la loi du 11 février 1975 sur l'encouragement des activités culturelles
-(LEAC) [RSB 423.11] ,
+(LEAC) [RSB 423.11],
 arrête:
 I. Généralités
 Article premier
@@ -25,24 +25,26 @@ Conférence culturelle régionale de Langenthal
 1 La conférence culturelle régionale de Langenthal (CCRég Langenthal) se compose
 
 a
-b
 
 de la commune municipale de Langenthal et des communes périphériques tenues de verser des
 subventions en vertu de la présente ordonnance, en tant que responsables du financement,
+
+b
+
 des institutions culturelles désignées dans la présente ordonnance.
 
 2 Le canton participe à la CCRég Langenthal en tant que responsable du financement.
 
 Art. 2
 Commune centrale
-La commune municipale de Langenthal constitue une commune centrale au sens de l'article 13c, 1 er
-alinéa, lettre a de la loi sur l'encouragement des activités culturelles [RSB 423.11] .
+La commune municipale de Langenthal constitue une commune centrale au sens de l'article 13c, 1er
+alinéa, lettre a de la loi sur l'encouragement des activités culturelles [RSB 423.11].
 Art. 3
 Organisation et adhésion
 1 La CCRég Langenthal décide en toute autonomie de l'organisation lui paraissant appropriée pour
 
 accomplir ses tâches.
-2 Les responsables du financement et les institutions culturelles désignés à l'article premier, 1 er alinéa
+2 Les responsables du financement et les institutions culturelles désignés à l'article premier, 1er alinéa
 
 sont tenus d'adhérer à l'organisation qui a été décidée et de fournir les moyens nécessaires à son
 fonctionnement.
@@ -50,7 +52,7 @@ Art. 4
 Tâches
 1 La CCRég Langenthal assume pour la région de Langenthal les tâches que lui attribue la loi sur
 
-l'encouragement des activités culturelles [RSB 423.11] , notamment l'élaboration des contrats de
+l'encouragement des activités culturelles [RSB 423.11], notamment l'élaboration des contrats de
 subventionnement prévus à l'article 13d de ladite loi.
 2 Elle peut se charger d'autres tâches dans le cadre de l'encouragement des activités culturelles ou de sa
 
@@ -61,13 +63,19 @@ Institutions culturelles importantes
 Dans la région de Langenthal, les dispositions des articles 13b à 13f de la loi sur l'encouragement des
 activités culturelles [RSB 423.11] régissent le financement des institutions suivantes:
 a
-b
-c
-d
 
 le Théâtre de la ville de Langenthal (institution de la Ville de Langenthal),
+
+b
+
 le Musée des beaux-arts de Langenthal (société des beaux-arts de Haute-Argovie),
+
+c
+
 la Bibliothèque régionale de Langenthal (institution de la Ville de Langenthal),
+
+d
+
 la Fondation du Musée de Langenthal,
 
 e
@@ -83,12 +91,11 @@ la commune municipale de Langenthal et les communes périphériques tenues de ve
 
 contrats de subventionnement.
 III. Communes périphériques tenues de verser des subventions
-Art. 7
+Art. 7 [Teneur du 1. 11. 2006]
 Communes
 Les communes périphériques tenues de verser des subventions sont Aarwangen, Bannwil, Bleienbach,
-Busswil bei Melchnau, Gutenburg, Kleindietwil, Leimiswil, Lotzwil, Madiswil, Melchnau, Obersteckholz,
-Reisiswil, Roggwil BE, Rohrbach, Rütschelen, Schwarzhäusern, Thunstetten, Untersteckholz, Ursenbach
-et Wynau.
+Busswil bei Melchnau, Kleindietwil, Leimiswil, Lotzwil, Madiswil, Melchnau, Obersteckholz, Reisiswil,
+Roggwil BE, Rohrbach, Rütschelen, Schwarzhäusern, Thunstetten, Untersteckholz, Ursenbach et Wynau.
 Art. 8
 Fixation des subventions
 Les subventions des différentes communes sont échelonnées et fixées de manière appropriée dans les
@@ -96,10 +103,15 @@ contrats de subventionnement.
 IV. Disposition finale
 Art. 9
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er mars 2000.
+La présente ordonnance entre en vigueur le 1er mars 2000.
 Berne, 22 décembre 1999
 Au nom du Conseil-exécutif,
 le président: Bhend
 le chancelier: Nuspliger
 Appendice
-22. 12. 1999 O ROB 00-11; en vigueur dès le 1. 3. 2000
+22.12.1999 O
+ROB 00–11; en vigueur dès le 1. 3. 2000
+Modification
+1.11.2006 O
+ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2007
