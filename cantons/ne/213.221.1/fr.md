@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62500/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/62502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant le recouvrement et l'avance
 des contributions d'entretien (ARACE)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le recouvrement et l'avance des contributions d'entretien, du 19
@@ -77,7 +78,6 @@ renseigner
 
 Art. 4 1Le requérant est tenu de fournir toutes pièces utiles, notamment son
 dernier bordereau d'impôt direct ou un certificat de salaire.
-
 FO 1998 No 43
 1)
 RSN 213.221
@@ -110,6 +110,7 @@ b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.8 (colonne revenu
 la déclaration fiscale courante, cumulé à celui de la personne avec laquelle
 il fait ménage commun, ne dépasse pas 43.700 francs, ce montant étant
 augmenté de 7200 francs par enfant à charge;
+
 c) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.8. (colonne
 fortune) de la déclaration fiscale courante ne dépasse pas 50.000 francs.
 Ce montant est doublé lorsque la fortune est représentée en tout ou partie
@@ -140,7 +141,7 @@ Montant des
 avances
 
 Art. 73) 1Le montant des avances correspond, en règle générale, à la somme
-fixée par la décision judiciaire, mais ne peut dépasser 384 francs par mois et
+fixée par la décision judiciaire, mais ne peut dépasser 400 francs par mois et
 par contribution.
 2
 
@@ -153,7 +154,8 @@ l'équivalent d'une rente simple d'orphelin minimale complète.
 2
 
 Teneur selon A du 12 août 1998 (FO 1998 N° 62)
-Teneur selon A du 11 janvier 2006 (FO 2006 N° 4) avec effet rétroactif au 1er janvier 2006
+Teneur selon A du 11 janvier 2006 (FO 2006 N° 4) avec effet rétroactif au 1er janvier 2006 et
+A du 13 décembre 2006 (FO 2006 N° 96)
 
 213.221.1
 Octroi,
