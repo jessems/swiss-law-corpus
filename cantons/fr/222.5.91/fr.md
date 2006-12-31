@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.91"
 title: "Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22820/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5194"
 format: "pdf"
 ---
@@ -114,10 +114,14 @@ se présente personnellement avant l’engagement.
 SECTION II
 Obligations générales
 Art. 5
+
 Devoir de diligence et de fidélité (art. 321a CO)
+
 1 Le collaborateur est tenu d’exécuter personnellement et avec soin la tâche
+
 qui lui est confiée et d’observer les instructions de l’employeur.
 2 Il doit respecter l’ordre de la maison, présenter une attitude convenable et
+
 faire preuve de discrétion.
 3 Pendant la durée du contrat, il lui est interdit de travailler pour un tiers
 dans la mesure où il lèse les intérêts de l’employeur.
@@ -180,17 +184,22 @@ entier.
 3 Le dimanche et les jours fériés légaux, seule l’exécution des travaux
 strictement nécessaires peut être exigée.
 4 En plus des congés ordinaires, le travailleur a droit à :
-a) cinq jours de congé en cas de mariage ;
+a) cinq jours de congé en cas de mariage ou d’enregistrement d’un
+partenariat ;
 b) trois jours de congé lors de la naissance d’un enfant ;
-c) deux jours de congé, en cas de décès, lorsqu’il s’agit du conjoint, d’un
-enfant, du père, de la mère ou d’une personne vivant en ménage
-commun avec le travailleur, et un jour pour les autres proches parents ;
+c) deux jours de congé, en cas de décès, lorsqu’il s’agit du conjoint ou du
+partenaire enregistré, d’un enfant, du père, de la mère ou d’une
+personne vivant en ménage commun avec le travailleur, et un jour pour
+les autres proches parents ;
 d) un jour en cas de déménagement.
 5 Les congés au sens de la présente disposition donnent droit au paiement
 du salaire et ne peuvent être imputés sur la durée des vacances.
 Art. 10
+
 Vacances (art. 329a CO)
+
 1 Conformément à l’article 329a CO, le collaborateur a droit, pour chaque
+
 année de service, aux vacances suivantes :
 a) en général, quatre semaines de vacances ;
 b) cinq semaines jusqu’à l’âge de 20 ans révolus.
@@ -326,8 +335,11 @@ c) trois mois si le contrat a duré moins de dix ans ;
 d) quatre mois en cas de durée supérieure du contrat.
 B. Effets de la résiliation
 Art. 20
+
 Obligations générales
+
 1 Il est rappelé qu’avec la fin du contrat, toutes les créances en découlant
+
 deviennent exigibles conformément à l’article 339 CO.
 8
 
@@ -408,6 +420,7 @@ temps libre nécessaire pour suivre les cours et les préparer.
 C. Jeunes volontaires
 Art. 30
 1 Sont soumis aux dispositions dérogatoires des articles 26 à 28 CTT, les
+
 volontaires âgées de 15 ans à 17 ans révolus et libérées de la scolarité
 obligatoire, qui, dans un but de formation générale, s’engagent dans un
 ménage privé pour apprendre la langue parlée et s’adapter à la manière de
@@ -436,15 +449,23 @@ favorables, aux prescriptions relatives à la durée du travail et aux normes
 minimales de salaire, dans les douze mois qui suivent l’entrée en vigueur
 du CTT.
 Art. 32
+
 Surveillance
+
 1 Le Service public de l’emploi surveille l’évolution de l’emploi et des
+
 salaires, et informe les organisations concernées.
 2 Il veille à la publication des normes minimales de salaire, ainsi que des
+
 taux d’indemnisation forfaitaire des prestations en nature.
 Art. 33
+
 Entrée en vigueur
+
 1 Le présent contrat-type de travail entre en vigueur le 1er juillet 1989.
-2 Il remplace le contrat-type de travail pour les employés de maison,
+2
+
+Il remplace le contrat-type de travail pour les employés de maison,
 promulgué le 7 mai 1973.
 3 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.

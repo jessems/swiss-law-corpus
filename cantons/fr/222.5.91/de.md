@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.91"
 title: "Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22820/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5194"
 format: "pdf"
 ---
@@ -110,7 +110,7 @@ auch Bestimmungen im vorliegenden NAV fehlen, die verfügenden
 Bestimmungen des OR die Rechte und Pflichten der Parteien regeln.
 Art. 4
 Vertragsentstehung (Art. 320 OR)
-1 Der Vertrag gilt als abgeschlossen, wenn der Arbeitgeber Arbeit in
+Der Vertrag gilt als abgeschlossen, wenn der Arbeitgeber Arbeit in
 seinem Dienst auf befristete oder unbefristete Zeit gewährt, deren Leistung
 nach den Umständen nur gegen Entgelt zu erwarten ist.
 2 Der Arbeitgeber ist verpflichtet, seinem Mitarbeiter beim Stellenantritt
@@ -119,6 +119,8 @@ ihm nachträglich erfolgte Änderungen.
 3 Der Arbeitgeber vergütet die Reisekosten, wenn er vom Mitarbeiter
 verlangt, sich persönlich vor der Anstellung vorzustellen, es sei denn, diese
 Leistung sei vorgängig ausgeschlossen worden.
+1
+
 ABSCHNITT II
 Allgemeine Pflichten
 Art. 5
@@ -192,11 +194,12 @@ Tages zwei freie Halbtage gewähren.
 3 Am Sonntag sowie an gesetzlichen Feiertagen kann einzig die
 Ausführung der allernötigsten Arbeiten verlangt werden.
 4 Zusätzlich zu der üblichen Freizeit hat der Arbeiter Anrecht auf:
-a) fünf freie Tage bei Heirat;
+a) fünf freie Tage bei Heirat oder Eintragung einer Partnerschaft;
 b) drei freie Tage bei Geburt eines Kindes;
-c) zwei freie Tage beim Tod des Gatten, eines Kindes, des Vaters, der
-Mutter oder einer mit dem Mitarbeiter im gemeinsamen Haushalt
-lebenden Person, und einen freien Tag für die übrigen Verwandten;
+c) zwei freie Tage beim Tod des Ehegatten oder des eingetragenen
+Partners, eines Kindes, des Vaters, der Mutter oder einer mit dem
+Mitarbeiter im gemeinsamen Haushalt lebenden Person, und einen
+freien Tag für die übrigen Verwandten;
 d) einen freien Tag bei Umzug.
 5 Die freien Tage im Sinne dieser Bestimmungen geben Anrecht auf
 Bezahlung des Lohnes und können nicht von der Feriendauer abgezogen
