@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.111"
 title: "Dekret über die Aufwendungen des Staates für Spitäler sowie über die Lastenverteilung gemäss dem Spitalgesetz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/105612/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/105615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20156"
 format: "pdf"
 ---
@@ -43,12 +43,14 @@ Art. 17 à 20
 II. Subventions d'exploitation
 Art. 21 à 24
 ... [Abrogés le 5. 6. 2005]
+Art. 24a à 24c [Abrogés le 5. 6. 2005]
+...
 Art. 25 à 28a
 ... [Abrogés le 5. 6. 2005]
 Art. 29 à 36
+
 ... [Abrogés le 5. 6. 2005]
 Art. 37 [Teneur du 17. 9. 1992]
-
 6. Fixation du
 montant de la
 subvention
@@ -99,9 +101,9 @@ Art. 43
 Titre quatrième: Prestations versées par l'Etat en échange des tâches accomplies en son nom et
 d'autres tâches spéciales qu'il confie
 I. Remboursement des frais de construction et d'installation
+
 Art. 44
 ... [Abrogé le 5. 6. 2005]
-
 II. Prestations en faveur des frais d'exploitation
 Art. 45
 ... [Abrogé le 5. 6. 2005]
@@ -142,10 +144,10 @@ janvier 1992.
 BL 1993/461; en vigueur dès le 1. 1. 1994
 8.9.1993 D
 BL 1993/586; en vigueur dès le 1. 1. 1994
+
 15.11.1994 D
 ROB 95–32; en vigueur dès le 1. 1. 1996
 28.6.1995 D
-
 ROB 95–43; en vigueur dès le 1. 9. 1995
 20.6.1995 D
 ROB 96–6; en vigueur dès le 1. 2. 1996
