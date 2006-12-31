@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 concernant les prestations financières allouées aux cantons pour le maintien de la sûreté intérieure (Ordonnance LMSI sur les prestations financières)"
 lang: "fr"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20031201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ aux cantons pour le maintien de la sûreté intérieure
 120.6
 
 (Ordonnance LMSI sur les prestations financières)1
-du 1er décembre 1999 (Etat le 9 décembre 2003)
+du 1er décembre 1999 (Etat le 19 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 28 et 30 de la loi fédérale du 21 mars 1997 instituant des mesures visant
@@ -44,9 +44,9 @@ la LMSI représente une part importante de l’activité régulière.
 
 voyance professionnelle et aux primes d’assurance prévues par la loi, ainsi que les
 dédommagements pour inconvénient. Les autres charges liées au salaire, les frais
-relatifs à la place de travail, à la formation et à l’équipement ainsi que les autres dépenses ne font l’objet d’aucune indemnisation; ils ne sont pas remboursés.
+relatifs à la place de travail, à la formation et à l’équipement ainsi que les autres
+dépenses ne font l’objet d’aucune indemnisation; ils ne sont pas remboursés.
 4 L’Office fédéral de la police (office) contrôle les tâches exécutées par les cantons
-
 et vérifie si elles concordent avec les données et les pièces justificatives que les
 cantons doivent lui présenter au sujet du nombre de postes, des personnes qui les
 occupent et des charges salariales qui en découlent. Il fixe le droit à l’indemnité tous
@@ -91,10 +91,9 @@ Art. 4
 
 Indemnité en cas d’événements extraordinaires
 
-1 Sur requête cantonale, la Confédération accorde, dans le cadre des crédits autorisés,
+1 Sur requête cantonale, la Confédération accorde, dans le cadre des crédits autori-
 
-des indemnités en cas d’événements extraordinaires, notamment pour des mandats
-particuliers et importants de surveillance et de protection des personnes.
+sés, des indemnités en cas d’événements extraordinaires, notamment pour des mandats particuliers et importants de surveillance et de protection des personnes.
 2 Le montant de l’indemnité est calculé sur la base notamment des critères suivants:
 
 a.
@@ -131,18 +130,16 @@ Engagements de police intercantonaux en faveur de la Confédération
 1 Lors d’engagements de police intercantonaux en faveur de la Confédération, les
 
 cantons qui mettent des forces de police à disposition reçoivent une indemnité de
-400 francs pour huit heures de travail et par personne. Les frais sont remboursés séparément.5
-2 Cette indemnité est adaptée automatiquement au renchérissement dès que l’indice
+600 francs par jour et par personne. Toute journée entamée est indemnisée entièrement. Les frais sont remboursés séparément.
+2 Les forces d’intervention effectuant une permanence reçoivent une indemnité de
 
-suisse des prix à la consommation présente une variation de cinq points.
+200 francs par personne et par journée entamée.
 4
-5
 
 2
 
-Introduit par le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1369).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003 (RO 2003 4255).
+Introduit par le ch. I de l’O du 25 avril 2001 (RO 2001 1369). Nouvelle teneur selon le
+ch. I de l'O du 8 déc. 2006 (RO 2006 5249).
 
 Ordonnance LMSI sur les prestations financières
 

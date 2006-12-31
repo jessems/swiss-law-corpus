@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Ordinanza del 1° dicembre 1999 sulle prestazioni finanziarie ai Cantoni per la salvaguardia della sicurezza interna (Ordinanza LMSI sulle prestazioni finanziarie)"
 lang: "it"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20031201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ per la salvaguardia della sicurezza interna
 120.6
 
 (Ordinanza LMSI sulle prestazioni finanziarie)1
-del 1° dicembre 1999 (Stato 9 dicembre 2003)
+del 1° dicembre 1999 (Stato 19 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 28 e 30 della legge federale del 21 marzo 19972
@@ -125,19 +125,18 @@ Interventi intercantonali della polizia a favore della Confederazione
 
 1 I Cantoni che mettono a disposizione forze di polizia per interventi intercantonali a
 
-favore della Confederazione ricevono per ogni persona impiegata un’indennità di
-400 franchi per otto ore di lavoro. Le spese sono rimborsate separatamente.5
-2 Tale compenso è adeguato automaticamente al rincaro appena l’indice nazionale
+favore della Confederazione ricevono per ogni persona impiegata un’indennità
+forfettaria di 600 franchi al giorno. I giorni iniziati sono indennizzati come giorni
+interi. Le spese sono rimborsate separatamente.
+2 Per il servizio di picchetto è corrisposta un’indennità forfettaria di 200 franchi per
 
-dei prezzi al consumo subisce una variazione di 5 punti.
-
+persona e per giorno iniziato.
 4
-5
 
 2
 
-Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1369).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003 (RU 2003 4255).
+Introdotto dal n. I dell’O del 25 apr. 2001 (RU 2001 1369). Nuovo testo giusta il n. I
+dell'O del 8 dic. 2006 (RU 2006 5249).
 
 Ordinanza LMSI sulle prestazioni finanziarie
 

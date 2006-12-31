@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung)"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20031201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Wahrung der inneren Sicherheit
 120.6
 
 (BWIS-Abgeltungsverordnung)1
-vom 1. Dezember 1999 (Stand am 9. Dezember 2003)
+vom 1. Dezember 1999 (Stand am 19. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 und 30 des Bundesgesetzes vom 21. März 19972 über
@@ -32,10 +32,12 @@ Art. 2
 
 Abgeltung für die Informationsbearbeitung
 
-1 Die Abgeltung der Leistungen der Kantone für die Informationsbearbeitung be-
+1 Die
 
-rechnet sich nach der Anzahl Stellen, die dafür bereitgestellt werden, und dem
+Abgeltung der Leistungen der Kantone für die Informationsbearbeitung
+berechnet sich nach der Anzahl Stellen, die dafür bereitgestellt werden, und dem
 schweizerischen Durchschnitt der entsprechenden Lohnkosten.
+
 2 Die Anzahl Stellen bestimmt sich nach der Summe der Stellenanteile derjenigen
 
 Personen, bei welchen die Erfüllung der Aufgaben nach dem dritten Abschnitt des
@@ -55,13 +57,13 @@ jeweils zwei Jahre festgesetzt.
 einigen, entscheidet das Departement nach Anhören der kantonalen Polizeidirektion.
 
 AS 2000 61
+1
 Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1369).
 2
 SR 120
 3
 Siehe Art. 6 Abs. 2 BWIS
-1
 
 1
 
@@ -126,29 +128,25 @@ Art. 4a4
 
 Interkantonale Polizeieinsätze zu Gunsten des Bundes
 
-1 Bei interkantonalen Polizeieinsätzen zu Gunsten des Bundes wird den Kantonen,
+1 Bei interkantonalen Polizeieinsätzen zu Gunsten des Bundes werden die Kantone,
 
-die Polizeikräfte zur Verfügung stellen, die geleistete Arbeitszeit nach einem Ansatz
-von 400 Franken pro Person für je acht Stunden vergütet. Spesen werden separat
-entschädigt.5
+die Polizeikräfte zur Verfügung stellen, mit einer Tagespauschale von 600 Franken
+pro eingesetzte Person entschädigt. Der angebrochene Tag wird voll vergütet. Spesen werden separat entschädigt.
+2 Auf Pikett gesetzte Einsatzkräfte werden mit einer Tagespauschale von 200 Fran-
 
+ken pro Person und angebrochenem Tag entschädigt.
 4
-5
 
 2
 
-Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1369).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003 (AS 2003 4255).
+Eingefügt durch Ziff. I der V vom 25. April 2001 (AS 2001 1369). Fassung gemäss Ziff. I
+der V vom 8. Dez. 2006 (AS 2006 5249).
 
 BWIS-Abgeltungsverordnung
 
-120.6
-
-2 Diese Entschädigung wird automatisch der Teuerung angepasst, sobald der Lan-
-
-desindex der Konsumentenpreise eine Abweichung von fünf Punkten aufweist.
 Art. 5
+
+120.6
 
 Finanzhilfe an das Schweizerische Polizeiinstitut
 
