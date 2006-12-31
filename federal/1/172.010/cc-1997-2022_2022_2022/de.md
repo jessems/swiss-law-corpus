@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 short: "RVOG"
 lang: "de"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20060601-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsgesetz
 172.010
 
 (RVOG)
-vom 21. März 1997 (Stand am 25. April 2006)
+vom 21. März 1997 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,2
@@ -312,7 +312,7 @@ Art. 17
 
 Aussprachen und Klausurtagungen
 
-Der Bundesrat führt zu Fragen von weitreichender Bedeutung besondere Aussprachen und Klausurtagungen durch.
+Der Bundesrat führt zu Fragen von weit reichender Bedeutung besondere Aussprachen und Klausurtagungen durch.
 Art. 18
 
 Vorsitz und Teilnahme
@@ -396,7 +396,7 @@ Art. 24
 
 Organisationsverordnung
 
-Der Bundesrat regelt in einer Verordnung, wie er seine Funktionen im einzelnen
+Der Bundesrat regelt in einer Verordnung, wie er seine Funktionen im Einzelnen
 wahrnimmt.
 
 Zweites Kapitel: Der Bundespräsident oder die Bundespräsidentin
@@ -613,7 +613,8 @@ Organisation der Bundesverwaltung
 arbeiterinnen.
 
 Zweites Kapitel: Die Departemente
-1. Abschnitt: Departementsvorsteher und Departementsvorsteherinnen
+1. Abschnitt:
+Departementsvorsteher und Departementsvorsteherinnen
 Art. 37
 
 Führung und Verantwortlichkeit
@@ -725,10 +726,9 @@ Globalbudget führen (FLAG-Verwaltungseinheiten). Er beachtet dabei die Grundsä
 2 Im Leistungsauftrag sind die Leistungen der FLAG-Verwaltungseinheiten nach
 
 Produktgruppen zu gliedern.
-3 Der
+3 Der Bundesrat konsultiert vor der Erteilung eines Leistungsauftrages die zuständi-
 
-Bundesrat konsultiert vor der Erteilung eines Leistungsauftrages die
-zuständigen parlamentarischen Kommissionen beider Räte.
+gen parlamentarischen Kommissionen beider Räte.
 
 12
 
@@ -824,11 +824,12 @@ zelne Geschäfte zum Entscheid an sich ziehen.
 bleiben die nach der Gesetzgebung über die Bundesrechtspflege
 zwingend zu berücksichtigenden Zuständigkeiten. Ist die Beschwerde an den Bundesrat unzulässig, so kann der Bundesrat der zuständigen Bundesverwaltungsbehörde Weisung erteilen, wie nach Gesetz zu entscheiden ist.
 
-6 Geschäfte gehen von Rechts wegen auf das in der Sache zuständige Departement
+6 Geschäfte des Bundesrates gehen von Rechts wegen auf das in der Sache zuständi-
 
-über, soweit Verfügungen zu treffen sind, die nach dem Bundesrechtspflegegesetz
-vom 16. Dez. 194314 der Verwaltungsgerichtsbeschwerde an das Bundesgericht
-unterliegen. Die Verwaltungsgerichtsbeschwerde gegen Verfügungen des Bundesrates nach Artikel 98 Buchstabe a jenes Gesetzes bleibt vorbehalten.
+ge Departement über, soweit Verfügungen zu treffen sind, die der Beschwerde an
+das Bundesverwaltungsgericht unterliegen. Die Beschwerde gegen Verfügungen des
+Bundesrates nach Artikel 33 Buchstaben a und b des Verwaltungsgerichtsgesetzes
+vom 17. Juni 200514 bleibt vorbehalten.15
 Art. 48
 
 Rechtsetzung
@@ -839,7 +840,7 @@ temente übertragen. Er berücksichtigt dabei die Tragweite der Rechtssätze.
 2 Eine Übertragung der Rechtsetzung auf Gruppen und Ämter ist nur zulässig, wenn
 
 ein Bundesgesetz oder ein allgemeinverbindlicher Bundesbeschluss dazu ermächtigt.
-Art. 48a15
+Art. 48a16
 
 Abschluss völkerrechtlicher Verträge
 
@@ -861,6 +862,7 @@ zu unterzeichnen:
 
 14
 15
+16
 
 a.
 
@@ -870,20 +872,21 @@ b.
 
 Direktionsmitglieder von Gruppen und Ämtern;
 
-c.
-
-weitere Personen des Generalsekretariates im Rahmen der Zuständigkeiten
-des Departementes als Rechtsmittelinstanz.
-
-SR 173.110
+SR 173.32
+Fassung gemäss Anhang Ziff. 9 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
 seit 1. Dez. 2003 (SR 171.10).
 
 13
 
 172.010
+c.
 
 Organisation der Bundesverwaltung
+
+weitere Personen des Generalsekretariates im Rahmen der Zuständigkeiten
+des Departementes als Rechtsmittelinstanz.
 
 2 Die Ermächtigung kann auch die Unterzeichnung von Verfügungen einschliessen,
 
@@ -934,9 +937,8 @@ organe bestehen, nimmt die Konferenz selber Koordinationsaufgaben wahr, namentli
 ten aufnehmen und zuhanden des Bundesrates vorbereiten.
 4 Der Generalsekretär oder die Generalsekretärin der Bundesversammlung kann mit
 
-beratender Stimme an der Generalsekretärenkonferenz teilnehmen.16
-
-16
+beratender Stimme an der Generalsekretärenkonferenz teilnehmen.17
+17
 
 14
 
@@ -954,11 +956,11 @@ Informationskonferenz
 1 Die Informationskonferenz besteht aus dem Bundesratssprecher oder der Bundes-
 
 ratssprecherin und den Verantwortlichen für die Information in den Departementen.
-Ein Vertreter oder eine Vertreterin der Parlamentsdienste kann mit beratender Stimme teilnehmen.17
+Ein Vertreter oder eine Vertreterin der Parlamentsdienste kann mit beratender Stimme teilnehmen.18
 2 Die Informationskonferenz befasst sich mit anstehenden Informationsproblemen
 
-der Departemente und des Bundesrates; sie koordiniert und plant die Information.18
-3 Der Bundesratssprecher oder die Bundesratssprecherin führt den Vorsitz.19
+der Departemente und des Bundesrates; sie koordiniert und plant die Information.19
+3 Der Bundesratssprecher oder die Bundesratssprecherin führt den Vorsitz.20
 
 Art. 55
 
@@ -981,20 +983,20 @@ Bundesverwaltung angehören, zur Beratung beiziehen.
 
 gen über Zusammensetzung, Wahl, Aufgaben und Verfahren.
 
-Drittes Kapitel:20 Datenbearbeitung
+Drittes Kapitel:21 Datenbearbeitung
 Art. 57a
 1 Zur Registrierung, Verwaltung, Indexierung und Kontrolle von Schriftverkehr und
 
-Geschäften kann jedes Bundesorgan nach dem Bundesgesetz vom 19. Juni 199221
+Geschäften kann jedes Bundesorgan nach dem Bundesgesetz vom 19. Juni 199222
 über den Datenschutz ein Informations- und Dokumentationssystem führen. Dieses
 System kann besonders schützenswerte Daten und Persönlichkeitsprofile enthalten,
 soweit sich diese aus dem Schriftverkehr oder aus der Art des Geschäftes ergeben.
-17
 18
 19
 20
-
 21
+
+22
 
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Sept. 2000
 (AS 2000 2095 2096; BBl 1997 III 1568, 1999 2538).
@@ -1073,8 +1075,8 @@ oder der Kontrollstelle einnehmen.
 3 Den Mitgliedern des Bundesrates sowie dem Bundeskanzler oder der Bundes-
 
 kanzlerin ist die Ausübung einer amtlichen Funktion für einen ausländischen Staat
-sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.22
-22
+sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.23
+23
 
 16
 
@@ -1083,19 +1085,32 @@ Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114 117; BBl 1999 7922).
 
 Regierungs- und Verwaltungsorganisationsgesetz
 
-Art. 61
+Art. 6124
 
 172.010
 
-Familiäre Unvereinbarkeit
+Unvereinbarkeit in der Person
 
-1 Verwandte und Verschwägerte, in gerader Linie und bis und mit dem vierten
+1 Nicht gleichzeitig Mitglieder des Bundesrates sein können:
 
-Grade in der Seitenlinie, sowie Ehegatten, Ehemänner von Schwestern und Ehefrauen von Brüdern können nicht gleichzeitig Mitglieder des Bundesrates sein.
-2 Diese Regelung gilt auch zwischen dem Bundeskanzler oder der Bundeskanzlerin
+a.
 
-und den Mitgliedern des Bundesrates.
-Art. 61a23
+zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen;
+
+b.
+
+Verwandte und Verschwägerte in gerader Linie oder bis zum vierten Grade
+in der Seitenlinie;
+
+c.
+
+zwei Personen, deren Ehegatten, eingetragene Partnerinnen oder Partner
+Geschwister sind.
+
+2 Diese Bestimmung gilt zwischen dem Bundeskanzler oder der Bundeskanzlerin
+
+und den Mitgliedern des Bundesrates sinngemäss.
+Art. 61a25
 
 Immunität
 
@@ -1121,23 +1136,13 @@ vor Antritt des Amtes angeordnet wurde, kann die Immunität nicht angerufen werd
 
 Bundeskanzlers oder der Bundeskanzlerin verweigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesversammlung Beschwerde einlegen.
 
-Zweites Kapitel: Genehmigung kantonaler Erlasse24
-Art. 61b25
-1 Soweit ein Bundesgesetz es vorsieht, unterbreiten die Kantone dem Bund ihre
-
-Gesetze und Verordnungen zur Genehmigung; die Genehmigung ist Voraussetzung
-der Gültigkeit.
-2 In nichtstreitigen Fällen erteilen die Departemente die Genehmigung.
-23
 24
 25
 
+Fassung gemäss Anhang Ziff. 4 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
 Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
 seit 1. Dez. 2003 (SR 171.10).
-Ursprünglich vor Art. 62. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit
-1. Juni 2006 (AS 2006 1265 1268; BBl 2004 7103).
-Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vom
-7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265 1268; BBl 2004 7103).
 
 17
 
@@ -1145,13 +1150,20 @@ Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vo
 
 Organisation der Bundesverwaltung
 
+Zweites Kapitel: Genehmigung kantonaler Erlasse26
+Art. 61b27
+1 Soweit ein Bundesgesetz es vorsieht, unterbreiten die Kantone dem Bund ihre
+
+Gesetze und Verordnungen zur Genehmigung; die Genehmigung ist Voraussetzung
+der Gültigkeit.
+2 In nichtstreitigen Fällen erteilen die Departemente die Genehmigung.
 3 In streitigen Fällen entscheidet der Bundesrat. Er kann die Genehmigung auch mit
 Vorbehalt erteilen.
 
 Drittes Kapitel:
 Information über Verträge der Kantone unter sich
-oder mit dem Ausland26
-Art. 61c27
+oder mit dem Ausland28
+Art. 61c29
 
 Informationspflicht
 
@@ -1170,7 +1182,7 @@ b.
 sich in erster Linie an die Behörden richten oder administrativ-technische
 Fragen regeln.
 
-Art. 6228
+Art. 6230
 
 Verfahren
 
@@ -1182,20 +1194,18 @@ Bundesblatt.
 des Bundes nicht zuwiderläuft. Es teilt das Ergebnis dieser Prüfung innert zwei Monaten seit der Orientierung nach Absatz 1 den Vertragskantonen mit. Die am Vertrag
 nicht beteiligten Kantone (Drittkantone) teilen den Vertragskantonen ihre allfälligen
 Einwände innerhalb der gleichen Frist mit.
-3 Liegen Einwände vor, so streben das Departement und die Drittkantone eine ein-
-
-vernehmliche Lösung mit den Vertragskantonen an.
-4 Wird keine Einigung erzielt, so können der Bundesrat und die Drittkantone innert
-
-sechs Monaten seit der Orientierung nach Absatz 1 bei der Bundesversammlung
-Einsprache erheben.
-
 26
 27
 28
+29
+30
 
 18
 
+Ursprünglich vor Art. 62. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit
+1. Juni 2006 (AS 2006 1265 1268; BBl 2004 7103).
+Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vom
+7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265 1268; BBl 2004 7103).
 Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
 (AS 2006 1265 1268; BBl 2004 7103).
 Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
@@ -1208,7 +1218,15 @@ Regierungs- und Verwaltungsorganisationsgesetz
 
 172.010
 
-Viertes Kapitel:29 Konzentriertes Entscheidverfahren
+3 Liegen Einwände vor, so streben das Departement und die Drittkantone eine ein-
+
+vernehmliche Lösung mit den Vertragskantonen an.
+4 Wird keine Einigung erzielt, so können der Bundesrat und die Drittkantone innert
+
+sechs Monaten seit der Orientierung nach Absatz 1 bei der Bundesversammlung
+Einsprache erheben.
+
+Viertes Kapitel:31 Konzentriertes Entscheidverfahren
 Art. 62a
 
 Anhörung
@@ -1254,12 +1272,7 @@ Fristen
 1 Der Bundesrat setzt für die Verfahren, mit denen die Pläne für Bauten und Anlagen
 
 genehmigt werden, Fristen fest, innert welchen der Entscheid zu treffen ist.
-2 Sofern eine dieser Fristen nicht eingehalten werden kann, teilt die Leitbehörde dem
-
-Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen werden
-kann.
-
-29
+31
 
 Ursprünglich Zweites Kapitelbis. Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über
 die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
@@ -1271,7 +1284,12 @@ die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan.
 
 Organisation der Bundesverwaltung
 
-Fünftes Kapitel:30
+2 Sofern eine dieser Fristen nicht eingehalten werden kann, teilt die Leitbehörde dem
+
+Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen werden
+kann.
+
+Fünftes Kapitel:32
 Steuerbefreiung und Schutz des Eigentums des Bundes
 Art. 62d
 
@@ -1291,22 +1309,22 @@ Störung der öffentlichen Ordnung.
 
 für den Bund.
 
-Sechstes Kapitel:31 Hausrecht
+Sechstes Kapitel:33 Hausrecht
 Art. 62f
 Der Bund übt das Hausrecht in seinen Gebäuden aus.
 
-Siebtes Kapitel:32 Schlussbestimmungen
+Siebtes Kapitel:34 Schlussbestimmungen
 Art. 63
 
 Aufhebung des Verwaltungsorganisationsgesetzes
 
-Das Bundesgesetz vom 19. September 197833 über die Organisation und die
+Das Bundesgesetz vom 19. September 197835 über die Organisation und die
 Geschäftsführung des Bundesrates und der Bundesverwaltung (Verwaltungsorganisationsgesetz [VwOG]) wird aufgehoben.
 
-30
-31
 32
 33
+34
+35
 
 20
 
@@ -1322,8 +1340,8 @@ Regierungs- und Verwaltungsorganisationsgesetz
 
 172.010
 
-Art. 6434
-Art. 6535
+Art. 6436
+Art. 6537
 Art. 66
 
 Referendum und Inkrafttreten
@@ -1331,11 +1349,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199736
+Datum des Inkrafttretens: 1. Oktober 199738
 
-34
-35
 36
+37
+38
 
 Aufgehoben durch Ziff. I des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts (AS 2003 187; BBl 2001 3845).
@@ -1352,12 +1370,12 @@ Organisation der Bundesverwaltung
 Anhang
 
 Änderung von anderen Bundesgesetzen
-1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196837
+1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196839
 wird wie folgt geändert:
 Art. 47a
 ...
 
-2. Das Finanzhaushaltgesetz vom 6. Oktober 198938
+2. Das Finanzhaushaltgesetz vom 6. Oktober 198940
 wird wie folgt geändert:
 Gliederungstitel vor Art. 37
 ...
@@ -1366,15 +1384,15 @@ Art. 37 Sachüberschrift
 Art. 38a
 ...
 
-3. Das Bundesgesetz vom 4. Oktober 197439 über Massnahmen
+3. Das Bundesgesetz vom 4. Oktober 197441 über Massnahmen
 zur Verbesserung des Bundeshaushaltes wird wie folgt geändert:
 Art. 2a Sachüberschrift und Abs. 2
 ...
 
-37
-38
-
 39
+40
+
+41
 
 22
 
@@ -1389,12 +1407,12 @@ Regierungs- und Verwaltungsorganisationsgesetz
 
 172.010
 
-4. Das Geschäftsverkehrsgesetz vom 23. März 196240
+4. Das Geschäftsverkehrsgesetz vom 23. März 196242
 wird wie folgt geändert:
 Art. 22quater
 ...
 
-40
+42
 
 [AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1,
 1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
@@ -1402,7 +1420,7 @@ Art. 22quater
 1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868,
 1997 753 Ziff. II 760 Art. 1, 1998 646 Ziff. I, II, 1418 2847 Anhang Ziff. 8, 1999 468,
 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119.
-AS 2003 3543 Anhang Ziff. I 3]
+AS 2003 3543 Anhang Ziff. I 3].
 
 23
 

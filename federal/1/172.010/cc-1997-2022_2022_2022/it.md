@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20060601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20060601-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge
 sull’organizzazione del Governo e dell’Amministrazione
 (LOGA)
-del 21 marzo 1997 (Stato 25 aprile 2006)
+del 21 marzo 1997 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;2
@@ -351,7 +351,7 @@ Obbligo di ricusazione
 qualsiasi affare in cui abbiano un interesse personale diretto.
 2 Se si tratta di prendere decisioni o statuire su ricorsi, si applicano le disposizioni
 
-sulla ricusazione della legge federale sulla procedura amministrativa9.
+sulla ricusazione della legge federale del 20 dicembre 19689 sulla procedura amministrativa.
 Art. 21
 
 Porte chiuse
@@ -382,7 +382,6 @@ Ordinanza sull’organizzazione
 
 Il Consiglio federale disciplina in un’ordinanza i dettagli concernenti l’esercizio
 delle sue funzioni.
-
 9
 
 6
@@ -577,9 +576,9 @@ Principi direttivi
 1 Il Consiglio federale e i capi di dipartimento definiscono gli obiettivi dell’Ammi-
 
 nistrazione federale e fissano le priorità.
-2 Quando delegano l’esecuzione diretta dei compiti a gruppi di lavoro o a unità del-
+2 Quando delegano l’esecuzione diretta dei compiti a gruppi di lavoro o a unità
 
-l’Amministrazione federale, li dotano delle competenze e dei mezzi necessari.
+dell’Amministrazione federale, li dotano delle competenze e dei mezzi necessari.
 3 Valutano le prestazioni dell’Amministrazione federale e controllano periodicamen-
 
 te gli obiettivi che le hanno posto.
@@ -802,12 +801,11 @@ Organizzazione del Governo e dell'Amministrazione
 5 Rimangono salve le competenze stabilite imperativamente dalla legislazione fede-
 
 rale sull’organizzazione giudiziaria. Se il ricorso al Consiglio federale è inammissibile, quest’ultimo può dare istruzioni all’autorità federale amministrativa competente su come interpretare la legge.
-6 Spettano di diritto al dipartimento competente per materia gli affari la cui decisione
+6 Gli affari del Consiglio federale spettano di diritto al dipartimento competente per
 
-è impugnabile con ricorso di diritto amministrativo al Tribunale federale ai sensi
-della legge federale sull’organizzazione giudiziaria14. Rimane salvo il ricorso di
-diritto amministrativo contro le decisioni del Consiglio federale di cui all’articolo 98
-lettera a della legge federale sull’organizzazione giudiziaria.
+materia, in quanto le relative decisioni siano impugnabili con ricorso al Tribunale
+amministrativo federale. Rimane salvo il ricorso contro le decisioni del Consiglio
+federale di cui all’articolo 33 lettere a e b della legge del 17 giugno 200514 sul Tribunale amministrativo federale.15
 Art. 48
 
 Attività normativa
@@ -818,7 +816,7 @@ di diritto. Esso tiene conto al riguardo della portata di tali norme.
 2 Una tale delega a gruppi o uffici è ammissibile soltanto se autorizzata da una legge
 
 federale o da un decreto federale di obbligatorietà generale.
-Art. 48a15
+Art. 48a16
 
 Conclusione di trattati internazionali
 
@@ -858,8 +856,11 @@ competenza.
 
 14
 15
+16
 
-RS 173.110
+RS 173.32
+Nuovo testo giusta il n. 9 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
 1° dic. 2003 (RS 171.10).
 
@@ -872,9 +873,11 @@ Organizzazione dell'Amministrazione federale
 
 Rapporti con l’esterno
 
-1 Il Consiglio federale fissa i principi che regolano le relazioni internazionali del-
+1 Il
 
-l’Amministrazione federale.
+Consiglio federale fissa i principi che regolano le relazioni internazionali
+dell’Amministrazione federale.
+
 2 Le relazioni con i Governi cantonali sono di competenza del Consiglio federale e
 
 dei capi di dipartimento.
@@ -912,17 +915,17 @@ affari del Consiglio federale.
 rarli per il Consiglio stesso.
 4 Il segretario generale dell’Assemblea federale può partecipare con voto consultivo
 
-alla Conferenza dei segretari generali.16
+alla Conferenza dei segretari generali.17
 Art. 54
 
 Conferenza dei responsabili dell’informazione
 
 1 La Conferenza dei responsabili dell’informazione riunisce il portavoce del Consi-
 
-glio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.17
+glio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.18
 
-16
 17
+18
 
 14
 
@@ -937,8 +940,8 @@ Organizzazione del Governo e dell'Amministrazione
 
 2 La Conferenza tratta i problemi correnti dei Dipartimenti e del Consiglio federale
 
-in materia d’informazione; coordina e pianifica l’informazione.18
-3 È presieduta dal portavoce del Consiglio federale.19
+in materia d’informazione; coordina e pianifica l’informazione.19
+3 È presieduta dal portavoce del Consiglio federale.20
 
 Art. 55
 
@@ -964,9 +967,9 @@ zazioni e persone esterne all’Amministrazione federale.
 
 la procedura delle commissioni extraparlamentari.
 
-Capitolo 3:20 Trattamento dei dati
+Capitolo 3:21 Trattamento dei dati
 Art. 57a
-1 Ogni organo federale conformemente alla legge federale del 19 giugno 199221 sulla
+1 Ogni organo federale conformemente alla legge federale del 19 giugno 199222 sulla
 
 protezione dei dati può gestire un sistema d’informazione e di documentazione per la
 registrazione, la gestione, l’indicizzazione e il controllo della corrispondenza e degli
@@ -975,11 +978,11 @@ profili della personalità, in quanto essi siano desumibili dalla corrispondenza
 risultino dalla natura dell’affare. L’organo federale interessato può memorizzare dati
 personali soltanto allo scopo di:
 
-18
 19
 20
-
 21
+
+22
 
 a.
 
@@ -1049,31 +1052,42 @@ dell’organo di vigilanza o dell’organo di controllo di un’organizzazione c
 un’attività economica.
 3 È vietato ai membri del Consiglio federale e al cancelliere della Confederazione
 esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne
-cavalleresche da autorità estere.22
-Art. 61
+cavalleresche da autorità estere.23
+Art. 6124
 
-Incompatibilità familiari
+Incompatibilità personale
 
-1 Non possono essere simultaneamente membri del Consiglio federale i parenti,
+1 Non possono essere simultaneamente membri del Consiglio federale:
 
-compresi gli affini, in linea retta e fino al quarto grado incluso in linea collaterale, i
-coniugi, i mariti di sorelle e le mogli di fratelli.
+a.
 
-22
+23
+24
 
 16
 
+due persone che sono unite in matrimonio, vivono in unione domestica registrata o convivono di fatto;
 Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze
 di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114 117; FF 1999 6784).
+Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RS 211.231).
 
 Organizzazione del Governo e dell'Amministrazione
 
 172.010
 
-2 Questa regola vale anche tra il cancelliere della Confederazione e i membri del
+b.
 
-Consiglio federale.
-Art. 61a23
+i parenti, compresi gli affini, in linea retta e fino al quarto grado in linea collaterale;
+
+c.
+
+due persone i cui coniugi o partner registrati sono fratelli o sorelle.
+
+2 Questa regola, applicata per analogia, vale anche tra il cancelliere della Confedera-
+
+zione e i membri del Consiglio federale.
+Art. 61a25
 
 Immunità
 
@@ -1099,8 +1113,8 @@ dell’entrata in funzione.
 cancelliere della Confederazione è negato, l’autorità incaricata del procedimento
 penale può, entro dieci giorni, interporre ricorso all’Assemblea federale.
 
-Capitolo 2: Approvazione di atti normativi cantonali24
-Art. 61b25
+Capitolo 2: Approvazione di atti normativi cantonali26
+Art. 61b27
 1 Se una legge federale lo prevede, i Cantoni sottopongono alla Confederazione le
 
 loro leggi ed ordinanze per approvazione; l’approvazione è condizione di validità.
@@ -1109,9 +1123,9 @@ loro leggi ed ordinanze per approvazione; l’approvazione è condizione di vali
 
 riserva.
 
-23
-24
 25
+26
+27
 
 Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
 1° dic. 2003 (RS 171.10).
@@ -1128,8 +1142,8 @@ Organizzazione dell'Amministrazione federale
 
 Capitolo 3:
 Informazione sui trattati intercantonali e sui trattati dei Cantoni
-con l’estero26
-Art. 61c27
+con l’estero28
+Art. 61c29
 
 Obbligo di informare
 
@@ -1148,7 +1162,7 @@ b.
 
 sono soprattutto diretti alle autorità o disciplinano questioni tecnico-amministrative.
 
-Art. 6228
+Art. 6230
 
 Procedura
 
@@ -1169,9 +1183,9 @@ soluzione definita di comune accordo con i Cantoni contraenti.
 sollevare reclamo presso l’Assemblea federale entro sei mesi dalla pubblicazione di
 cui al capoverso 1.
 
-26
-27
 28
+29
+30
 
 18
 
@@ -1187,7 +1201,7 @@ Organizzazione del Governo e dell'Amministrazione
 
 172.010
 
-Capitolo 4:29 Accentramento delle procedure decisionali
+Capitolo 4:31 Accentramento delle procedure decisionali
 Art. 62a
 
 Consultazione
@@ -1236,7 +1250,7 @@ vazione dei piani di costruzione e degli impianti.
 
 richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
 
-29
+31
 
 Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
@@ -1248,7 +1262,7 @@ semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° ge
 
 Organizzazione dell'Amministrazione federale
 
-Capitolo 5:30
+Capitolo 5:32
 Esenzione fiscale e protezione della proprietà della Confederazione
 Art. 62d
 
@@ -1268,28 +1282,28 @@ seguito a turbamenti dell’ordine pubblico.
 
 Confederazione.
 
-Capitolo 6:31 Diritto di polizia
+Capitolo 6:33 Diritto di polizia
 Art. 62f
 Il diritto di polizia negli edifici federali è esercitato dalla Confederazione.
 
-Capitolo 7:32 Disposizioni finali
+Capitolo 7:34 Disposizioni finali
 Art. 63
 
 Abrogazione della legge sull’organizzazione dell’amministrazione
 
-La legge federale del 19 settembre 197833 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale (Legge sull’organizzazione dell’amministrazione ) è abrogata.
+La legge federale del 19 settembre 197835 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale (Legge sull’organizzazione dell’amministrazione ) è abrogata.
 
-30
-31
 32
 33
+34
+35
 
 20
 
 Originario Cap. 2ter. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento,
 in vigore dal 1° dic. 2003 (RS 171.10).
-Originario Cap. 2quater. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul
-Parlamento, in vigore dal 1° dic. 2003 (RS 171.10).
+Originario Cap. 2quater. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002
+sul Parlamento, in vigore dal 1° dic. 2003 (RS 171.10).
 Originario Cap. 3.
 [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
@@ -1300,8 +1314,8 @@ Organizzazione del Governo e dell'Amministrazione
 
 172.010
 
-Art. 6434
-Art. 6535
+Art. 6436
+Art. 6537
 Art. 66
 
 Referendum ed entrata in vigore
@@ -1309,11 +1323,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199736
+Data dell’entrata in vigore: 1° ottobre 199738
 
-34
-35
 36
+37
+38
 
 Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni
 organizzative del diritto federale (RU 2003 187; FF 2001 3431).
@@ -1330,12 +1344,12 @@ Organizzazione dell'Amministrazione federale
 Allegato
 
 Modifica di altre leggi federali
-1. La legge federale sulla procedura amministrativa37
-è modificata come segue:
+1. La legge federale del 20 dicembre 196839 sulla procedura
+amministrativa è modificata come segue:
 Art. 47
 ...
 
-2. La legge federale del 6 ottobre 198938 sulle finanze della
+2. La legge federale del 6 ottobre 198940 sulle finanze della
 Confederazione è modificata come segue:
 Titolo prima dell’art. 37
 ...
@@ -1344,43 +1358,41 @@ Art. 37, titolo
 Art. 38
 ...
 
-3. La legge federale del 4 ottobre 197439 a sostegno di provvedimenti per
+3. La legge federale del 4 ottobre 197441 a sostegno di provvedimenti per
 migliorare le finanze federali è modificata come segue:
 Art. 2a, titolo e cpv. 2
 ...
 
-37
-38
-
 39
+40
+
+41
 
 22
 
-RS 172.021. La modificazione qui appresso è inserita nella LF menzionata.
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11,
-1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
-2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143.
-RU 2006 1275 art. 64]
-RS 611.010. La modificazione qui appresso è inserita nella LF menzionata.
+RS 172.021. La modifica qui appresso è inserita nella LF menzionata.
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]
+RS 611.010. La modifica qui appresso è inserita nella LF menzionata.
 
 Organizzazione del Governo e dell'Amministrazione
 
 172.010
 
-4. La legge del 23 marzo 196240 sui rapporti fra i Consigli
+4. La legge del 23 marzo 196242 sui rapporti fra i Consigli
 è modificata come segue:
 Art. 22quater
 ...
 
-40
+42
 
 [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
 1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
 1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
 1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1,
 1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1,
-2002 3371 all. n. 1,2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002
-sul Parlamento (RS 171.10).
+2002 3371 all. n. 1,2003 2119. RU 2003 3543 all. n. I 3].
 
 23
 
