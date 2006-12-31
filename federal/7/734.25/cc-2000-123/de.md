@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Verordnung vom 2. Februar 2000 über das Plangenehmigungsverfahren für elektrische Anlagen (VPeA)"
 short: "VPeA"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-123-20000301-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-123-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ für elektrische Anlagen
 734.25
 
 (VPeA)
-vom 2. Februar 2000 (Stand am 28. März 2000)
+vom 2. Februar 2000 (Stand am 12. Dezember 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 3 und 16 Absatz 7 des Elektrizitätsgesetzes vom 24. Juni
-19021 (EleG)
+gestützt auf die Artikel 3 und 16 Absatz 7 des Elektrizitätsgesetzes
+vom 24. Juni 19021 (EleG)
 und auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen
 zur Verbesserung des Bundeshaushaltes,
 verordnet:
@@ -29,8 +29,8 @@ verordnet:
 1. Abschnitt: Gegenstand und Geltungsbereich
 Art. 1
 1 Diese Verordnung regelt das Plangenehmigungsverfahren für die Erstellung und
-die Änderung von:
 
+die Änderung von:
 a.
 
 Hochspannungsanlagen;
@@ -51,28 +51,25 @@ nungsverteilnetzen, soweit es sich um Anlagen in Schutzgebieten nach eidgenössi
 Pläne und Unterlagen dauernd nach.
 3 Sie gilt nicht für die Erstellung und die Änderung von:
 
-a.
-
-Installationen nach Artikel 2 der Niederspannungs-Installationsverordnung
-vom 6. September 19894, soweit es sich nicht um Anlagen nach Absatz 1
-Buchstabe b handelt;
-
 AS 2000 734
-SR 734.0
-SR 611.010
-SR 734.1
-SR 734.27
-
 1
+SR 734.0
 2
+SR 611.010
 3
-4
+SR 734.1
 
 1
 
 734.25
 
 Energie
+
+a.
+
+Installationen nach Artikel 2 der Niederspannungs-Installationsverordnung
+vom 6. September 19894, soweit es sich nicht um Anlagen nach Absatz 1
+Buchstabe b handelt;
 
 b.
 
@@ -130,8 +127,11 @@ einzureichenden Unterlagen.
 
 dass die Erzeugnisse, die in die Anlage eingebaut werden, den anerkannten Regeln
 der Technik entsprechen.
-4 Die Gesuchstellerin hat die Grundlagen der eingereichten Unterlagen den Genehmigungsbehörden auf Verlangen vorzulegen.
-5 Soll eine Anlage nach Plänen erstellt oder geändert werden, die bereits einmal genehmigt worden sind, so kann für die technischen Belange auf die damalige Plangenehmigung verwiesen werden.
+4 Die Gesuchstellerin hat die Grundlagen der eingereichten Unterlagen den Geneh-
+
+migungsbehörden auf Verlangen vorzulegen.
+
+4
 
 5
 6
@@ -139,15 +139,21 @@ der Technik entsprechen.
 
 2
 
+[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
+Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute: die V
+vom 7. Nov. 2001 (SR 734.27).
 SR 734.26
 SR 734.6
 SR 742.142.1
 
 Plangenehmigungsverfahren für elektrische Anlagen
 
-Art. 3
-
 734.25
+
+5 Soll eine Anlage nach Plänen erstellt oder geändert werden, die bereits einmal
+genehmigt worden sind, so kann für die technischen Belange auf die damalige Plangenehmigung verwiesen werden.
+
+Art. 3
 
 Schwachstromanlagen im Einflussbereich von Starkstromanlagen
 
@@ -158,9 +164,9 @@ liegen, sind in den Planunterlagen für diese Starkstromanlage einzutragen.
 
 stromanlage der Genehmigung nach Artikel 8a Absatz 1 der Schwachstromverordnung vom 30. März 19948, so ist in den Planunterlagen für die geplante Starkstromanlage zusätzlich anzugeben, welche Massnahmen zum Schutz der Schwachstromanlage vorgesehen sind.
 3 Die Betreiberinnen von Schwachstromanlagen sind verpflichtet, die Informationen
+
 unentgeltlich zur Verfügung zu stellen, die für die Erstellung der Planunterlagen
 erforderlich sind.
-
 Art. 4
 
 Aussteckung
@@ -184,17 +190,12 @@ Verfahren durch das Bundesamt für Energie
 
 Stellungnahmen der Kantone und der betroffenen Bundesbehörden nicht mit allen
 Einsprechern und Behörden eine Einigung erzielt werden, so überweist das Inspektorat die Unterlagen mit einem Bericht über den Stand des Verfahrens dem Bundesamt für Energie (Bundesamt) zum Entscheid. Dieses kann die Frist in Ausnahmefällen angemessen verlängern.
-2 Das Bundesamt legt den Einsprechern und Bundesstellen, mit denen keine Einigung erzielt werden konnte, den Bericht des Inspektorates zur Stellungnahme vor.
+2 Das Bundesamt legt den Einsprechern und Bundesstellen, mit denen keine Eini-
+
+gung erzielt werden konnte, den Bericht des Inspektorates zur Stellungnahme vor.
 3 Es kann zusätzliche Beweise erheben, Begehungen anordnen und Einsprachever-
 
 handlungen durchführen.
-Art. 7
-
-Projektänderungen während des Verfahrens
-
-Ergeben sich während des Plangenehmigungsverfahrens wesentliche Änderungen
-gegenüber dem ursprünglichen Projekt, so ist das geänderte Projekt den Betroffenen
-erneut zur Stellungnahme zu unterbreiten und gegebenenfalls öffentlich aufzulegen.
 
 8
 
@@ -203,10 +204,16 @@ SR 734.1
 3
 
 734.25
-
-Art. 8
+Art. 7
 
 Energie
+
+Projektänderungen während des Verfahrens
+
+Ergeben sich während des Plangenehmigungsverfahrens wesentliche Änderungen
+gegenüber dem ursprünglichen Projekt, so ist das geänderte Projekt den Betroffenen
+erneut zur Stellungnahme zu unterbreiten und gegebenenfalls öffentlich aufzulegen.
+Art. 8
 
 Behandlungsfristen
 
@@ -258,21 +265,21 @@ durchzuführen.
 
 verfahren durchführen; die Bauarbeiten für die von der Änderung nicht betroffenen
 Teile der Anlage dürfen fortgeführt werden.
+
+4
+
+Plangenehmigungsverfahren für elektrische Anlagen
+
 Art. 11
+
+734.25
 
 Verlängerung der Geltungsdauer der Plangenehmigung
 
 Wird die Ausführung eines rechtzeitig begonnenen Bauvorhabens für länger als ein
 Jahr unterbrochen, so muss beim Inspektorat um die Verlängerung der Geltungsdauer der Plangenehmigung nachgesucht werden, wenn seit ihrer rechtskräftigen
 Erteilung mehr als drei Jahre vergangen sind.
-
-4
-
-Plangenehmigungsverfahren für elektrische Anlagen
-
 Art. 12
-
-734.25
 
 Inbetriebnahme
 
@@ -295,36 +302,29 @@ Art. 14
 
 sichtsplan. Dieser ist laufend nachzuführen und muss den zuständigen kantonalen
 Stellen auf Verlangen zur Verfügung gestellt werden.
-2 Der Übersichtsplan muss die gesamtheitliche Beurteilung eines Projektes im Verhältnis zu den bestehenden Anlagen ermöglichen.
+2 Der Übersichtsplan muss die gesamtheitliche Beurteilung eines Projektes im Ver-
 
+hältnis zu den bestehenden Anlagen ermöglichen.
 Art. 15
 
 Gewährleistung der Sicherheit bei geänderten Verhältnissen
 
-1 Ist durch Veränderungen der Verhältnisse die Sicherheit gefährdet, so hat die Ei-
+1 Ist
 
-gentümerin der Anlage unverzüglich die zur Gewährleistung der Sicherheit notwendigen Massnahmen zu treffen.
+durch Veränderungen der Verhältnisse die Sicherheit gefährdet, so hat die
+Eigentümerin der Anlage unverzüglich die zur Gewährleistung der Sicherheit notwendigen Massnahmen zu treffen.
+
 2 Veränderungen,
 
 welche die Sicherheit beeinträchtigen, sowie Änderungen der
 Beurteilungsgrundlagen, Änderungen der Eigentumsverhältnisse und der Abbruch
 von Anlagen müssen dem Inspektorat mitgeteilt werden.
 
-3 Die Massnahmen, die auf Grund von geänderten Verhältnissen getroffen oder
-geplant werden, sind mit den entsprechenden Unterlagen dem Inspektorat zur Genehmigung vorzulegen.
+3 Die
 
-5. Abschnitt: Gebühren und Finanzierung der Publikation
-Art. 16
-
-Gebühren
-
-1 Die Gebühren für Tätigkeiten im Zusammenhang mit dem Plangenehmigungsver-
-
-fahren bestimmen sich für das Inspektorat nach der Verordnung vom 7. Dezember
-19929 über das Eidgenössische Starkstrominspektorat.
-9
-
-SR 734.24
+Massnahmen, die auf Grund von geänderten Verhältnissen getroffen oder
+geplant werden, sind mit den entsprechenden Unterlagen dem Inspektorat zur
+Genehmigung vorzulegen.
 
 5
 
@@ -332,18 +332,11 @@ SR 734.24
 
 Energie
 
-2 Überweist es das Verfahren nach Artikel 6 Absatz 1 dem Bundesamt, so legt es die
-Gebühren nach Artikel 10 der in Absatz 1 erwähnten Verordnung fest und stellt der
-Gesuchstellerin dafür Rechnung.
-3 Für Tätigkeiten nach der Überweisung an das Bundesamt verlangt das Inspektorat
-
-eine Gebühr nach Artikel 10 der in Absatz 1 erwähnten Verordnung.
-4 Das Bundesamt berechnet seine Gebühren nach Zeitaufwand auf der Grundlage
-
-der jeweils geltenden Personalvoll- und Arbeitsplatzkosten der allgemeinen Bundesverwaltung. Auslagen, die durch den Beizug von Sachverständigen und Prüfanstalten oder die Einholung von Gutachten entstehen, werden gesondert berechnet.
+5. Abschnitt: Finanzierung der Publikationen9
+Art. 1610
 Art. 17
 
-Finanzierung der Publikation
+... 11
 
 Die Gesuchstellerin trägt die Kosten für die Publikation des Gesuches. Sie sind von
 der herausgebenden Stelle bei der Gesuchstellerin direkt einzuziehen.
@@ -353,49 +346,43 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 199110 über das Plangenehmigungsverfahren für
+Die Verordnung vom 26. Juni 199112 über das Plangenehmigungsverfahren für
 Starkstromanlagen wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
-1. Die Schwachstromverordnung vom 30. März 199411 wird wie folgt geändert:
+1. Die Schwachstromverordnung vom 30. März 199413 wird wie folgt geändert:
 Art. 8a Abs. 1 Bst. f
 ...
-2. Die Verordnung vom 9. April 199712 über elektrische Niederspannungserzeugnisse wird wie folgt geändert:
+2. Die Verordnung vom 9. April 199714 über elektrische Niederspannungserzeugnisse wird wie folgt geändert:
 Ersatz von Ausdrücken:
 1 In Artikel 11 wird der Ausdruck «Niederspannungserzeugnis» durch «elektrisches
 
 Erzeugnis» ersetzt.
-2 In Artikel 12 Absätze 1 und 2 Buchstabe a wird der Ausdruck «Niederspannungs-
-
-erzeugnis» durch «Erzeugnis» ersetzt.
-
-10
-11
-12
-
-6
-
-[AS 1991 1476, 1992 2499 Art. 15 Ziff. 2, 1997 1016 Anhang Ziff. 4, 1998 54, Anhang
-Ziff. 3, 1999 Ziff. II 19 754 Anhang Ziff. 2]
-SR 734.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 734.26
-
-Plangenehmigungsverfahren für elektrische Anlagen
+2 In Artikel 12 Absätze 1 und 2 Buchstabe a wird der Ausdruck «Niederspannungserzeugnis» durch «Erzeugnis» ersetzt.
 
 Art. 20
-
-734.25
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2000 in Kraft.
+9
+10
+11
+12
+13
+14
 
-7
+6
 
-734.25
-
-8
-
-Energie
+Fassung gemäss Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, in
+Kraft seit 1. Jan. 2007 (SR 730.05).
+Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 730.05).
+Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 730.05).
+[AS 1991 1476, 1992 2499 Art. 15 Ziff. 2, 1997 1016 Anhang Ziff. 4, 1998 54,
+Anhang Ziff. 3, 1999 Ziff. II 19 754 Anhang Ziff. 2]
+SR 734.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 734.26
