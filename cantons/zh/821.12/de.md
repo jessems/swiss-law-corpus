@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.12"
 title: "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "2004-01-01"
-source: "https://zh.odat.ch/cc/821.12-054.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/821.12-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22555"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -115,18 +115,18 @@ beschliesst:
 
 ###### Art. 9 Urlaub
 
-Der Arbeitnehmer hat bei folgenden Ereignissen Anspruch auf bezahlte Urlaubstage, die nicht auf die Ferien- oder Ruhetage angerechnet werden:
+<sup>1</sup> Der Arbeitnehmer hat bei folgenden Ereignissen Anspruch auf bezahlte Urlaubstage, die nicht auf die Ferien- oder Ruhetage angerechnet werden:
 
 | a. bei Verheiratung | 3 Tage |
 |---|---|
 | b. bei Niederkunft der Ehegattin | 1 Tag |
 | c. bei eigenem Wohnungswechsel | 1 Tag |
 | d. bei Tod des Ehegatten, eines Kindes, von Eltern, Geschwistern oder Schwiegereltern, sofern der oder die Verstorbene in derselben Familiengemeinschaft gelebt hat, | 3 Tage, |
-| sofern keine Familiengemeinschaft bestand, | 1 Tag |
+| sofern keine Familiengemeinschaft bestand, <sup>2</sup>Diese Bestimmungen gelten sinngemäss für eingetragene Partner schaften.<sup>[^3]</sup> | 1 Tag |
 
 ###### Art. 10 Lohn, Unterkunft, Verpflegung
 
-<sup>1</sup> Der Lohn des Arbeitnehmers besteht in der Regel aus einem Bruttolohn. Er soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten des Arbeitnehmers entsprechen und ortsüblich sein. Er ist jährlich wenigstens einmal neu zu überprüfen und den Leistungen und Dienstjahren des Arbeitnehmers sowie einer allfälligen Teuerung anzupassen. Vom Bruttolohn wird der Naturallohn (die gewährte Verpflegung und Unterkunft sowie Besorgung der Wäsche) abgezogen. Als Mindestansätze für Bar- und Naturallohn gelten die Richtlinien von Hauswirtschaft Zürich.[^3]
+<sup>1</sup> Der Lohn des Arbeitnehmers besteht in der Regel aus einem Bruttolohn. Er soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten des Arbeitnehmers entsprechen und ortsüblich sein. Er ist jährlich wenigstens einmal neu zu überprüfen und den Leistungen und Dienstjahren des Arbeitnehmers sowie einer allfälligen Teuerung anzupassen. Vom Bruttolohn wird der Naturallohn (die gewährte Verpflegung und Unterkunft sowie Besorgung der Wäsche) abgezogen. Als Mindestansätze für Bar- und Naturallohn gelten die Richtlinien von Hauswirtschaft Zürich.[^4]
 
 <sup>2</sup> Der Barlohn samt Sozialzulagen und die Entschädigung für Überstundenarbeit sind spätestens am Ende jeden Monats auszuzahlen. Spätestens bei der Auszahlung des Lohnes hat der Arbeitgeber dem Arbeitnehmer eine schriftliche Lohnabrechnung zu übergeben.
 
@@ -134,9 +134,9 @@ Der Arbeitnehmer hat bei folgenden Ereignissen Anspruch auf bezahlte Urlaubstage
 
 <sup>4</sup> Die Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohnes nicht berücksichtigt werden und sind ohne irgendwelche Abzüge auszurichten.
 
-<sup>5</sup> Stirbt der Arbeitnehmer, hat der Arbeitgeber den Lohn für einen weiteren Monat und nach fünfjähriger Dienstdauer für zwei weitere Monate, gerechnet vom Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt, denen gegenüber er eine Unterstützungspflicht erfüllt hat.
+<sup>5</sup> Stirbt der Arbeitnehmer, hat der Arbeitgeber den Lohn für einen weiteren Monat und nach fünfjähriger Dienstdauer für zwei weitere Monate, gerechnet vom Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten, den eingetragenen Partner oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt, denen gegenüber er eine Unterstützungspflicht erfüllt hat.[^5]
 
-###### Art. 11[^4] Lohnanspruch bei Verhinderung der Arbeitsleistung (Art. 324 a OR)
+###### Art. 11[^6] Lohnanspruch bei Verhinderung der Arbeitsleistung (Art. 324 a OR)
 
 <sup>1</sup> Wird der Arbeitnehmer aus Gründen, die in seiner Person liegen, wie Krankheit, Unfall, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes, ohne sein Verschulden an der Arbeitsleistung verhindert, so hat ihm der Arbeitgeber, sofern das Arbeitsverhältnis für eine unbestimmte Zeit oder für mehr als drei Monate eingegangen worden ist und die Lohnzahlungspflicht nicht besonders geregelt ist, innerhalb von 12 Monaten während folgender Dauer den Bruttolohn zu bezahlen:
 
@@ -150,9 +150,9 @@ Der Arbeitnehmer hat bei folgenden Ereignissen Anspruch auf bezahlte Urlaubstage
 
 <sup>4</sup> Lebt der Arbeitnehmer in Hausgemeinschaft mit dem Arbeitgeber, so hat der Arbeitgeber Pflege und ärztliche Behandlung innerhalb der Dauer zu gewähren, die auch für die Lohnfortzahlungspflicht gilt. Die Lohnfortzahlungspflicht beschränkt sich in einem solchen Fall auf den Barlohn. Der Arbeitgeber ist von der Pflicht zur Gewährung der Pflege und ärztlichen Behandlung befreit, wenn er mindestens die Hälfte der Prämien der Krankenpflegeversicherung bezahlt hat.
 
-###### Art. 12[^4] Krankentaggeldversicherung
+###### Art. 12[^6] Krankentaggeldversicherung
 
-<sup>1</sup> Der Arbeitgeber hat zu Gunsten des Arbeitnehmers eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)[^5] abzuschliessen.
+<sup>1</sup> Der Arbeitgeber hat zu Gunsten des Arbeitnehmers eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)[^7] abzuschliessen.
 
 <sup>2</sup> Zu versichern ist ein pro Arbeitsjahr einmal aufgeschobenes Krankentaggeld in der Höhe von 80% des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab dem 31. Krankheitstag. Das Krankengeld ist stets der eingetretenen Lohnentwicklung anzupassen. Die Versicherung hat das Taggeld, höchstens 720 Tage innerhalb von 900 aufeinander folgenden Tagen, zu bezahlen, auch wenn das Arbeitsverhältnis vor Krankheitsende aufgelöst wird.
 
@@ -160,7 +160,7 @@ Der Arbeitnehmer hat bei folgenden Ereignissen Anspruch auf bezahlte Urlaubstage
 
 <sup>4</sup> Der Arbeitgeber übernimmt mindestens die Hälfte der Prämien der Taggeldversicherung.
 
-###### Art. 12a[^6] Krankenpflegeversicherung
+###### Art. 12a[^8] Krankenpflegeversicherung
 
 <sup>1</sup> Der Arbeitgeber stellt bei Abschluss des Arbeitsvertrages sicher, dass der Arbeitnehmer im Sinne von Art. 3 KVG für Krankenpflege versichert ist.
 
@@ -168,15 +168,15 @@ Der Arbeitnehmer hat bei folgenden Ereignissen Anspruch auf bezahlte Urlaubstage
 
 ###### Art. 13 Unfallversicherung
 
-Der Arbeitgeber hat den Arbeitnehmer gemäss Bundesgesetz über die Unfallversicherung (UVG)[^7] gegen Berufs- und Nichtberufsunfälle sowie Berufskrankheiten zu versichern. Die Prämien für die Versicherung der Berufsunfälle und -krankheiten trägt der Arbeitgeber, jene für die Nichtberufsunfallversicherung der Arbeitnehmer. Abweichende Vereinbarungen zugunsten des Arbeitnehmers bleiben vorbehalten.
+Der Arbeitgeber hat den Arbeitnehmer gemäss Bundesgesetz über die Unfallversicherung (UVG)[^9] gegen Berufs- und Nichtberufsunfälle sowie Berufskrankheiten zu versichern. Die Prämien für die Versicherung der Berufsunfälle und -krankheiten trägt der Arbeitgeber, jene für die Nichtberufsunfallversicherung der Arbeitnehmer. Abweichende Vereinbarungen zugunsten des Arbeitnehmers bleiben vorbehalten.
 
-###### Art. 13a[^6] Einhaltung der Versicherungspflicht
+###### Art. 13a[^8] Einhaltung der Versicherungspflicht
 
 Soweit der Arbeitgeber seinen Pflichten zur Versicherung des Arbeitnehmers gegen die wirtschaftlichen Folgen von Krankheit, Mutterschaft und Unfall nicht nachkommt, haftet er selbst für die unversicherten Risiken.
 
 ###### Art. 14 Berufliche Vorsorge
 
-<sup>1</sup> Der Arbeitgeber hat den Arbeitnehmer gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^8] zu versichern, wenn der Arbeitnehmer für eine Dauer von mehr als drei Monaten beschäftigt wird und wenn sein Bruttolohn die Mindestlöhne des koordinierten Lohnes gemäss Art. 8 Abs. 1 BVG erreicht. Der Beitrag des Arbeitgebers für die berufliche Vorsorge gemäss BVG muss mindestens gleich hoch sein wie jener des Arbeitnehmers.
+<sup>1</sup> Der Arbeitgeber hat den Arbeitnehmer gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^10] zu versichern, wenn der Arbeitnehmer für eine Dauer von mehr als drei Monaten beschäftigt wird und wenn sein Bruttolohn die Mindestlöhne des koordinierten Lohnes gemäss Art. 8 Abs. 1 BVG erreicht. Der Beitrag des Arbeitgebers für die berufliche Vorsorge gemäss BVG muss mindestens gleich hoch sein wie jener des Arbeitnehmers.
 
 <sup>2</sup> Der Arbeitgeber hat dem Arbeitnehmer auf dessen Verlangen Auskunft zu geben über den Stand seines Kontos und die bestehenden Ansprüche bei der Personalfürsorgeeinrichtung oder beim Versicherungsträger.
 
@@ -222,7 +222,7 @@ Der Arbeitgeber hat vom Bruttolohn (Barlohn und Naturallohn) des Arbeitnehmers d
 
 <sup>1</sup> Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis nicht kündigen:
 
-- a. [^3] während die andere Partei schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet, sowie, sofern die Dienstleistung mehr als 11 Tage dauert, während 4 Wochen vorher und nachher;
+- a. [^4] während die andere Partei schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet, sowie, sofern die Dienstleistung mehr als 11 Tage dauert, während 4 Wochen vorher und nachher;
 - b. während der Arbeitnehmer ohne eigenes Verschulden durch Krankheit oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist, und zwar im ersten Dienstjahr während 30 Tagen, ab zweitem bis und mit fünftem Dienstjahr während
 
 <sup>90</sup> Tagen und ab sechstem Dienstjahr während 180 Tagen;
@@ -262,9 +262,7 @@ Der Arbeitgeber hat vom Bruttolohn (Barlohn und Naturallohn) des Arbeitnehmers d
 
 <sup>1</sup> Teilzeitangestellte im Sinne dieses NAV sind alle nicht voll beschäftigten Arbeitnehmer wie Halbtagsangestellte, Spetterinnen (Stundenfrauen), Glätterinnen, Flickerinnen, Kundennäherinnen. Diese Bezeichnungen gelten analog auch für die männlichen Teilzeitangestellten.
 
-<sup>2</sup>
-
-# Die Bestimmungen des Abschnittes A dieses NAV gelten sinngemäss auch für Teilzeitangestellte, sofern nachfolgend nicht besondere Regelungen aufgestellt sind.
+# <sup>2</sup> Die Bestimmungen des Abschnittes A dieses NAV gelten sinngemäss auch für Teilzeitangestellte, sofern nachfolgend nicht besondere Regelungen aufgestellt sind.
 
 ###### Art. 24 Arbeitszeit, Lohn
 
@@ -272,7 +270,7 @@ Der Arbeitgeber hat vom Bruttolohn (Barlohn und Naturallohn) des Arbeitnehmers d
 
 <sup>2</sup> Ein besonderer Lohnzuschlag für Überstunden entfällt.
 
-<sup>3</sup> Der Umfang der Naturalleistungen ist der Vereinbarung überlassen. Dabei ist festzulegen, ob und welche Hauptmahlzeiten vom Arbeitgeber verabreicht werden. Bei Ausfall der vereinbarten Hauptmahlzeiten hat der Arbeitnehmer Anspruch auf Verpflegungsentschädigung gemäss den Richtlinien von Hauswirtschaft Zürich.[^3]
+<sup>3</sup> Der Umfang der Naturalleistungen ist der Vereinbarung überlassen. Dabei ist festzulegen, ob und welche Hauptmahlzeiten vom Arbeitgeber verabreicht werden. Bei Ausfall der vereinbarten Hauptmahlzeiten hat der Arbeitnehmer Anspruch auf Verpflegungsentschädigung gemäss den Richtlinien von Hauswirtschaft Zürich.[^4]
 
 ###### Art. 25 Weiterbildung des Arbeitnehmers
 
@@ -282,7 +280,7 @@ Die Regelung in Art. 7 Abs. 1 gilt nur bei mindestens 50% Arbeitszeit.
 
 <sup>10</sup> Der Arbeitgeber hat die Leistungen gemäss Art. 12 Abs. 2 zu versichern und übernimmt mindestens die Hälfte der Prämien der Krankentaggeldversicherung.
 
-###### Art. 27[^4] Unfallversicherung
+###### Art. 27[^6] Unfallversicherung
 
 Der Arbeitnehmer muss gemäss den Bestimmungen des UVG versichert sein. Arbeitnehmer, deren wöchentliche Arbeitszeit bei einem Arbeitgeber nicht mindestens 8 Stunden beträgt, sind nur für Berufsunfälle und -krankheiten zu versichern.
 
@@ -308,7 +306,7 @@ Der erste Monat nach Dienstantritt gilt als Probezeit, während welcher es jeder
 
 ###### Art. 31 Streitigkeiten
 
-Das Verfahren bei allen Streitigkeiten aus hauswirtschaftlichen Arbeitsverhältnissen richtet sich nach den einschlägigen Bestimmungen des Gerichtsverfassungsgesetzes[^9] sowie der Zivilprozessordnung[^10]. Der Gerichtsstand bestimmt sich wahlweise nach dem Arbeitsort oder nach dem Wohnsitz des Beklagten.
+Das Verfahren bei allen Streitigkeiten aus hauswirtschaftlichen Arbeitsverhältnissen richtet sich nach den einschlägigen Bestimmungen des Gerichtsverfassungsgesetzes[^11] sowie der Zivilprozessordnung[^12]. Der Gerichtsstand bestimmt sich wahlweise nach dem Arbeitsort oder nach dem Wohnsitz des Beklagten.
 
 # D. Schlussbestimmungen
 
@@ -334,11 +332,13 @@ Die Vertreter der Arbeitgeber und Arbeitnehmer treffen sich auf Wunsch einer Par
 
 [^1]: OS 51, 687.
 [^2]: SR 220.
-[^3]: Fassung gemäss RRB vom 22. Oktober 2003 (OS 58, 237). In Kraft seit 1. Januar 2004.
-[^4]: Fassung gemäss RRB vom 29. Januar 2003 (OS 58, 14). In Kraft seit 1. März 2003.
-[^5]: SR 832.10.
-[^6]: Eingefügt durch RRB vom 29. Januar 2003 (OS 58, 14). In Kraft seit 1. März 2003.
-[^7]: SR 832.20.
-[^8]: SR 831.40.
-[^9]: LS 211.1.
-[^10]: LS 271.
+[^3]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 493; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^4]: Fassung gemäss RRB vom 22. Oktober 2003 (OS 58, 237). In Kraft seit 1. Januar 2004.
+[^5]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 493; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^6]: Fassung gemäss RRB vom 29. Januar 2003 (OS 58, 14). In Kraft seit 1. März 2003.
+[^7]: SR 832.10.
+[^8]: Eingefügt durch RRB vom 29. Januar 2003 (OS 58, 14). In Kraft seit 1. März 2003.
+[^9]: SR 832.20.
+[^10]: SR 831.40.
+[^11]: LS 211.1.
+[^12]: LS 271.
