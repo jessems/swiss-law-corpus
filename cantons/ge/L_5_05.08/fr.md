@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "L 5 05.08"
-title: "Règlement concernant les ascenseurs et monte-charge"
+title: "Règlement concernant les ascenseurs et monte-charges"
 lang: "fr"
-version: "2003-05-08"
-source: "https://www.lexfind.ch/tolv/173642/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/173644/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31261"
 format: "pdf"
 ---
 
-Règlement concernant les ascenseurs et montecharge
+Règlement concernant les ascenseurs et montecharges
 
 L 5 05.08
 
@@ -43,7 +43,7 @@ Sous réserve du présent règlement, les dispositions de la loi sur les constru
 sont applicables.
 Art. 4 Requête en autorisation d'installer
 Aucun équipement au sens de l'article 2 du présent règlement ne peut être installé ou transformé, sans une autorisation du département des constructions et des technologies de
-l'information (ci-après : département).
+l'information(1) (ci-après : département).
 Art. 5 Pièces à fournir
 Les demandes d'autorisation d'installer doivent être adressées au département, accompagnées des pièces suivantes :
 a) un formulaire d'autorisation d'installer;
@@ -60,9 +60,9 @@ Autorisation périmée
 
 3 L'autorisation d'installer est périmée si, dans le délai de deux ans, les travaux d'installation n'ont pas commencé; sur demande motivée, présentée un mois avant son échéance, le
 département peut en prolonger la validité d'une année.
-Art. 7 Mise en service
-A la mise sur le marché de l'installation, ou lors de la modification de son contenu, une copie de la déclaration attestant la conformité aux exigences essentielles de sécurité et de santé
-doit être fournie au service sécurité-salubrité.
+Art. 7 (2) Mise en service
+A la mise sur le marché de l'installation ou lors de la modification de son contenu, une copie de la déclaration attestant la conformité aux exigences essentielles de sécurité et de santé
+doit être fournie à la sécurité civile.
 
 Chapitre II Mesures de sécurité
 Art. 8 Précautions contre l'incendie
@@ -102,8 +102,8 @@ Portes de cage avec clé
 Chapitre III Service, contrôle et entretien
 Art. 14 Service, contrôle et entretien
 Les propriétaires d'ascenseurs et monte-charge existants au moment de l'entrée en vigueur du présent règlement sont tenus de faire modifier, adapter ou remplacer leurs installations
-de manière à garder un niveau de sécurité optimal lorsque :
 
+de manière à garder un niveau de sécurité optimal lorsque :
 a) par sa vétusté, une installation n'offre plus la sécurité requise;
 b) un accident est dû au fait que l'installation ne répond pas aux exigences en vigueur en matière de sécurité.
 Art. 15 Assainissement
@@ -163,12 +163,24 @@ Intitulé
 
 L 5 05.08
 
-R concernant les ascenseurs et monte-charge
-
-Modification : néant
+R concernant les ascenseurs et monte-charges
 
 Date d'adoption
-30.04.2003
 
 Entrée en vigueur
+
+30.04.2003
+
 08.05.2003
+
+28.02.2006
+13.12.2006
+
+28.02.2006
+01.01.2007
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (4)
+2. n.t. : 7
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
