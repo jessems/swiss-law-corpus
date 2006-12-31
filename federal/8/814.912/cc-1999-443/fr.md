@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/443"
 title: "Ordonnance du 25 août 1999 sur l'utilisation des organismes en milieu confiné (Ordonnance sur l'utilisation confinée, OUC)"
 short: "OUC"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20040101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’utilisation des organismes en milieu confiné
 814.912
 
 (Ordonnance sur l’utilisation confinée, OUC)
-du 25 août 1999 (Etat le 22 décembre 2003)
+du 25 août 1999 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 29b, al. 2 et 3, 29f, 38, al. 3, 39, al. 1, 41, al. 2 et 3, 44, al. 3, 46, al. 2 et 3,
@@ -36,7 +36,9 @@ Art. 1
 But
 
 La présente ordonnance a pour but de protéger l’homme et l’environnement, en particulier les animaux et les plantes, ainsi que leurs biocénoses et leurs biotopes, des
-atteintes nuisibles ou incommodantes résultant de l’utilisation d’organismes en milieu confiné. En outre, elle vise à contribuer à la conservation de la diversité biologique et de la fertilité du sol.
+atteintes nuisibles ou incommodantes résultant de l’utilisation d’organismes en
+milieu confiné. En outre, elle vise à contribuer à la conservation de la diversité
+biologique et de la fertilité du sol.
 Art. 2
 
 Objet et champ d’application
@@ -59,7 +61,8 @@ RS 814.91
 3
 RS 818.101
 4
-Nouvelle teneur selon le ch. I 3 de l'O du 19 nov. 2003 sur les modifications d'ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I 3 de l’O du 19 nov. 2003 sur les modifications
+d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004
 (RO 2003 4793).
 5
 RS 814.911
@@ -156,7 +159,8 @@ dans quel groupe ces organismes doivent être classés;
 
 b.
 
-les mesures de sécurité et autres exigences relatives à l’utilisation de ces organismes.
+les mesures de sécurité et autres exigences relatives à l’utilisation de ces
+organismes.
 
 Art. 6
 
@@ -281,6 +285,11 @@ Enregistrement, notification et autorisation obligatoires
 1 Quiconque utilise des organismes génétiquement modifiés ou pathogènes est tenu,
 
 conformément à l’annexe 3:
+
+9
+
+4
+
 a.
 
 d’enregistrer les informations, et de conserver ou de faire conserver celles-ci
@@ -290,17 +299,17 @@ b.
 
 de les présenter sur demande aux autorités d’exécution.
 
-2 Quiconque utilise des organismes génétiquement modifiés est tenu de:
-
-a.
-9
-
-4
-
-notifier la première activité de la classe 1;
 RS 832.321
 
 Utilisation confinée
+
+814.912
+
+2 Quiconque utilise des organismes génétiquement modifiés est tenu de:
+
+a.
+
+notifier la première activité de la classe 1;
 
 b.
 
@@ -309,8 +318,6 @@ notifier toute activité de la classe 2;
 c.
 
 demander une autorisation pour toute activité des classes 3 ou 4.
-
-814.912
 
 3 Quiconque utilise des organismes pathogènes qui n’ont pas subi de modification
 
@@ -335,10 +342,9 @@ a. ne soulève aucune objection dans les 45 jours suivant le dépôt de la notif
 b. déclare avant l’expiration du délai qu’il n’a aucune objection.
 6 Les notifications et les demandes d’autorisation doivent être déposées auprès du
 
-Bureau de Biotechnologie de la Confédération (art. 15) dans le nombre
-d’exemplaires demandé; elles doivent comporter les indications prévues à l’annexe
-3. Un exemplaire supplémentaire contenant au moins les indications prévues à
-l’art. 24, al. 5, doit être déposé pour l’information du public.
+Bureau de Biotechnologie de la Confédération (art. 15) dans le nombre d’exemplaires demandé; elles doivent comporter les indications prévues à l’annexe 3. Un
+exemplaire supplémentaire contenant au moins les indications prévues à l’art. 24,
+al. 5, doit être déposé pour l’information du public.
 Art. 10
 
 Mesures de sécurité
@@ -416,7 +422,8 @@ Transport
 
 1 Quiconque transporte des microorganismes génétiquement modifiés ou pathogènes
 
-doit observer les dispositions nationales et internationales relatives au transport, notamment celles concernant l’étiquetage et l’emballage.
+doit observer les dispositions nationales et internationales relatives au transport,
+notamment celles concernant l’étiquetage et l’emballage.
 2 Les dispositions relatives au transport s’appliquent par analogie au transport d’or-
 
 ganismes génétiquement modifiés ou pathogènes, en particulier de plantes et
@@ -427,8 +434,9 @@ les plantes.
 
 6
 
-Nouvelle teneur de la parenthèse selon le ch. I 3 de l'O du 19 nov. 2003 sur les modifications d'ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1er janv.
-2004 (RO 2003 4793).
+Nouvelle teneur de la parenthèse selon le ch. I 3 de l’O du 19 nov. 2003 sur les
+modifications d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le
+1er janv. 2004 (RO 2003 4793).
 
 Utilisation confinée
 
@@ -443,16 +451,18 @@ Bureau de Biotechnologie de la Confédération
 
 1 La Confédération gère un Bureau de Biotechnologie auprès de l’Office fédéral de
 
-l’environnement, des forêts et du paysage (OFEFP).
+l’environnement (OFEV)11.
 2 Les tâches administratives de ce bureau sont les suivantes:
 
 11
+
+12
 
 a.
 
 recevoir les notifications et les demandes d’autorisation prévues aux art. 9 et
 10 ainsi que les notifications au sens de l’ordonnance du 25 août 1999 sur la
-protection des travailleurs contre les risques liés aux microorganismes11;
+protection des travailleurs contre les risques liés aux microorganismes12;
 
 b.
 
@@ -462,12 +472,14 @@ réclamer les informations éventuellement nécessaires;
 c.
 
 transmettre les notifications et les demandes d’autorisation complètes à
-l’Office fédéral de la santé publique (OFSP), à l’OFEFP, à la Caisse nationale suisse d’assurance en cas d’accidents (CNA), à la Commission fédérale
-pour la sécurité biologique (CFSB), au service compétent du canton concerné ainsi que, sur demande, au Secrétariat d’Etat à l’économie (seco);
-transmettre en outre les dossiers, pour avis, à l’Office vétérinaire fédéral
-(OVF) et à l’Office fédéral de l’agriculture (OFAG), en cas d’activités impliquant des organismes pathogènes pour les animaux ou les plantes, et également à la Commission fédérale d’éthique pour le génie génétique dans le
-domaine non humain (CENH), en cas d’activités impliquant des animaux et
-des plantes;
+l’Office fédéral de la santé publique (OFSP), à l’OFEV, à la Caisse nationale
+suisse d’assurance en cas d’accidents (CNA), à la Commission fédérale pour
+la sécurité biologique (CFSB), au service compétent du canton concerné ainsi que, sur demande, au Secrétariat d’Etat à l’économie (SECO); transmettre
+en outre les dossiers, pour avis, à l’Office vétérinaire fédéral (OVF) et à
+l’Office fédéral de l’agriculture (OFAG), en cas d’activités impliquant des
+organismes pathogènes pour les animaux ou les plantes, et également à la
+Commission fédérale d’éthique pour le génie génétique dans le domaine non
+humain (CENH), en cas d’activités impliquant des animaux et des plantes;
 
 d.
 
@@ -481,9 +493,9 @@ d’autorisation;
 
 f.
 
-transmettre à l’OFSP, à l’OFEFP, à la CNA, à la CFSB, à la CENH, au service compétent du canton concerné ainsi que, le cas échéant, à l’OVF,
-l’OFAG et au seco, les décisions prises par l’office compétent concernant les
-notifications et les demandes d’autorisation des requérants;
+transmettre à l’OFSP, à l’OFEV, à la CNA, à la CFSB, à la CENH, au service compétent du canton concerné ainsi que, le cas échéant, à l’OVF,
+l’OFAG et au SECO, les décisions prises par l’office compétent concernant
+les notifications et les demandes d’autorisation des requérants;
 
 g.
 
@@ -491,41 +503,43 @@ tenir un registre des activités notifiées et autorisées et rassembler les ré
 d’informations confidentielles, elles sont accessibles au public et peuvent
 être publiées dans leur intégralité ou sous forme d’extraits;
 
-h.
-
-renseigner sur les questions suivantes:
-1. le déroulement et l’état des procédures de notification et d’autorisation;
-
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
 RS 832.321
 
 7
 
 814.912
-2.
-3.
-Art. 16
+h.
 
 Protection de l'équilibre écologique
 
-les formulaires, les directives et les normes étrangères ainsi que les
+renseigner sur les questions suivantes:
+1. le déroulement et l’état des procédures de notification et d’autorisation;
+2. les formulaires, les directives et les normes étrangères ainsi que les
 adresses des services à contacter à l’intérieur de l’administration fédérale;
-la liste des organismes classés et des systèmes de sécurité biologique.
+3. la liste des organismes classés et des systèmes de sécurité biologique.
+
+Art. 16
+
 Office fédéral compétent
 
 Sont compétents pour les décisions concernant les activités dont la notification ou
 l’autorisation est obligatoire:
 a.
 
-l’OFSP, en accord avec l’OFEFP, si l’activité implique en premier lieu un
+l’OFSP, en accord avec l’OFEV, si l’activité implique en premier lieu un
 risque pour l’homme;
 
 b.
 
-l’OFEFP, en accord avec l’OFSP et l’OFAG, pour les activités qui impliquent des organismes phytopathogènes;
+l’OFEV, en accord avec l’OFSP et l’OFAG, pour les activités qui impliquent
+des organismes phytopathogènes;
 
 c.
 
-l’OFEFP, en accord avec l’OFSP, dans tous les autres cas.
+l’OFEV, en accord avec l’OFSP, dans tous les autres cas.
 
 Art. 17
 
@@ -542,7 +556,8 @@ complémentaires, le délai d’attente de 45 jours avant le début de l’activ
 3 L’office compétent peut interdire l’activité s’il y a des raisons de penser que
 
 l’évaluation du risque n’a pas été menée correctement et, en particulier, lorsque la
-classification de l’activité prévue n’est pas appropriée. Il transmet sa décision au Bureau de la Biotechnologie de la Confédération.
+classification de l’activité prévue n’est pas appropriée. Il transmet sa décision au
+Bureau de la Biotechnologie de la Confédération.
 Art. 18
 
 Procédure d’autorisation
@@ -562,7 +577,6 @@ complémentaires, le délai est prolongé d’autant.
 4 L’office compétent transmet sa décision au Bureau de Biotechnologie de la Confé-
 
 dération.
-
 8
 
 Utilisation confinée
@@ -579,9 +593,9 @@ mesures de sécurité supplémentaires
 de l’examen du dossier, l’autorisation de déroger à certaines mesures de sécurité
 supplémentaires si les conditions (art. 10, al. 2) sont remplies. Ce faisant, il tient
 compte de l’avis de la CNA, de la CFSB et du service spécialisé désigné par le canton concerné.
-2 Si des informations complémentaires doivent être présentées pour l’examen, le dé-
+2 Si des informations complémentaires doivent être présentées pour l’examen, le
 
-lai est prolongé d’autant.
+délai est prolongé d’autant.
 3 L’office compétent transmet sa décision au Bureau de Biotechnologie de la Confé-
 
 dération.
@@ -618,9 +632,9 @@ si la responsabilité civile est couverte.
 3 Les échantillons ainsi que les moyens et les méthodes de détection nécessaires doi-
 
 vent être mis gratuitement à la disposition des cantons.
-4 Si les contrôles donnent lieu à des réclamations, le canton ordonne les mesures re-
+4 Si les contrôles donnent lieu à des réclamations, le canton ordonne les mesures
 
-quises et en informe le Bureau de Biotechnologie de la Confédération.
+requises et en informe le Bureau de Biotechnologie de la Confédération.
 5 S’il existe des doutes fondés sur la nécessité de notifier ou de soumettre à autorisa-
 
 tion des activités simplement enregistrées, le canton le signale au Bureau de Biotechnologie de la Confédération.
@@ -650,7 +664,7 @@ Art. 22
 
 Liste des organismes classés et des systèmes de sécurité biologique
 
-1 L’OFEFP, en accord avec l’OFSP, le seco, l’OVF, l’OFAG et la CNA, et après
+1 L’OFEV, en accord avec l’OFSP, le SECO, l’OVF, l’OFAG et la CNA, et après
 
 avoir consulté la CFSB, tient une liste accessible au public dans laquelle figurent:
 a.
@@ -670,7 +684,7 @@ Art. 23
 
 Enquêtes
 
-L’OFEFP peut mener des enquêtes sur toutes les activités impliquant des organismes
+L’OFEV peut mener des enquêtes sur toutes les activités impliquant des organismes
 génétiquement modifiés et pathogènes en milieu confiné, en particulier sur la nature,
 le nombre et le calendrier de ces activités.
 Art. 24
@@ -702,7 +716,6 @@ quelles le maintien du secret est demandé, elle vérifie si l’intérêt au se
 de protection. Si son évaluation diffère de celle du requérant, elle lui fait part de sa
 décision, après l’avoir entendu, en précisant les informations qu’elle ne reconnaît
 pas comme étant dignes de protection.
-5 Les informations suivantes ne sont en aucun cas confidentielles:
 
 10
 
@@ -710,9 +723,12 @@ Utilisation confinée
 
 814.912
 
+5 Les informations suivantes ne sont en aucun cas confidentielles:
+
 a.
 
-le nom des personnes responsables de l’activité et de la surveillance de la sécurité biologique;
+le nom des personnes responsables de l’activité et de la surveillance de la
+sécurité biologique;
 
 b.
 
@@ -720,7 +736,8 @@ l’adresse de l’entreprise et de l’installation (site de l’activité);
 
 c.
 
-la nature des installations, les mesures de sécurité et l’élimination des déchets;
+la nature des installations, les mesures de sécurité et l’élimination des
+déchets;
 
 d.
 
@@ -749,8 +766,8 @@ Régime des émoluments
 
 1 Est tenu d’acquitter un émolument celui qui sollicite une prestation du Bureau de
 
-Biotechnologie de la Confédération, de l’OFEFP ou de l’OFSP, ou une décision de
-l’OFEFP ou de l’OFSP selon la présente ordonnance. Les débours sont calculés à
+Biotechnologie de la Confédération, de l’OFEV ou de l’OFSP, ou une décision de
+l’OFEV ou de l’OFSP selon la présente ordonnance. Les débours sont calculés à
 part.
 2 Si l’émolument requis pour une prestation est à la charge de plusieurs personnes,
 
@@ -787,22 +804,22 @@ b.
 4 Pour les prestations pour lesquelles aucun taux n’a été fixé, l’émolument est cal-
 
 culé en fonction du temps consacré.
+
+11
+
+814.912
 Art. 27
+
+Protection de l'équilibre écologique
 
 Débours
 
 Sont réputés débours les frais supplémentaires afférents à une prestation donnée,
 notamment:
-11
-
-814.912
-
-Protection de l'équilibre écologique
-
 a.
 
 les honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des
-commissions extraparlementaires12;
+commissions extraparlementaires13;
 
 b.
 
@@ -819,7 +836,7 @@ les frais de déplacement et de transport;
 
 e.
 
-les frais afférents aux travaux que le Bureau de Biotechnologie de la Confédération, l’OFSP ou l’OFEFP confient à des tiers.
+les frais afférents aux travaux que le Bureau de Biotechnologie de la Confédération, l’OFSP ou l’OFEV confient à des tiers.
 
 Art. 28
 
@@ -842,34 +859,28 @@ Section 6
 Directives, formation et perfectionnement
 
 Art. 29
-1 Au besoin, l’OFEFP peut édicter des directives concernant l’exécution de la pré-
+1 Au besoin, l’OFEV peut édicter des directives concernant l’exécution de la pré-
 
 sente ordonnance, notamment en ce qui concerne l’évaluation du risque, les mesures
-de sécurité et l’assurance de leur qualité. Au préalable, il entend l’OFSP, le seco, la
-CNA, la CFSB et les cantons.
+de sécurité et l’assurance de leur qualité. Au préalable, il entend l’OFSP, le SECO,
+la CNA, la CFSB et les cantons.
 2 Il veille, avec l’OFSP, à l’organisation périodique de manifestations en vue de la
 
 formation et du perfectionnement des personnes qui effectuent des tâches en vertu de
 la présente ordonnance.
 
-Chapitre 3a13
-
-Voies de droit
-
-Art. 29a
-Un recours peut être formé devant la commission de recours DETEC contre les décisions de l’OFEFP. Il en va de même pour les décisions prises en dernière instance
-cantonale ou par des tiers assumant des tâches d’exécution de l’OFEFP.
-
-12
 13
 
 12
 
 RS 172.311
-Introduit par le ch. I 3 de l'O du 19 nov. 2003 sur les modifications d'ordonnances dues à
-la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4793).
 
 Utilisation confinée
+
+814.912
+
+Chapitre 3a14 ...
+Art. 29a
 
 Chapitre 4
 
@@ -879,17 +890,14 @@ Art. 30
 
 Dispositions transitoires
 
-814.912
-
 1 Les activités impliquant des organismes génétiquement modifiés ou pathogènes qui
 
 doivent être notifiées ou qui sont soumises à autorisation peuvent être effectuées
 sans notification ou autorisation jusqu’au 31 octobre 2000.
-2 Les entreprises assujetties à l’ordonnance du 27 février 1991 sur les accidents ma-
+2 Les entreprises assujetties à l’ordonnance du 27 février 1991 sur les accidents
 
-jeurs (état au 31 octobre 1999)14 avant l’entrée en vigueur de la présente ordonnance
-peuvent poursuivre des activités impliquant des organismes génétiquement modifiés
-ou pathogènes jusqu’au 31 octobre 2002 sans que:
+majeurs (état au 31 octobre 1999)15 avant l’entrée en vigueur de la présente ordonnance peuvent poursuivre des activités impliquant des organismes génétiquement
+modifiés ou pathogènes jusqu’au 31 octobre 2002 sans que:
 a.
 
 les mesures de sécurité prévues à l’art. 10 de la présente ordonnance soient
@@ -905,7 +913,7 @@ la responsabilité civile soit couverte.
 modifié peuvent être poursuivies jusqu’au 31 octobre 2001 sans que les mesures de
 sécurité prévues à l’art. 10 de la présente ordonnance soient prises, si les mesures de
 sécurité prévues par les directives du 18 septembre 1995 de la Commission suisse
-interdisciplinaire sur la sécurité biologique15 sont respectées.
+interdisciplinaire sur la sécurité biologique16 sont respectées.
 4 Les activités de la classe 2 impliquant tout autre organisme non génétiquement
 
 modifié, pathogène, qui ont débuté avant l’entrée en vigueur de la présente ordonnance peuvent être poursuivies jusqu’au 31 octobre 2001 sans que les mesures de
@@ -917,10 +925,16 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er novembre 1999.
 
 14
-15
 
+15
+16
+
+Introduit par le ch. I 3 de l’O du 19 nov. 2003 sur les modifications d’ordonnances dues
+à la loi sur le génie génétique (RO 2003 4793). Abrogé par le ch. II 82 de l’O
+du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de
+la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
 RS 814.012
-Disponibles auprès de l’OFEFP, 3003 Berne
+Disponibles auprès de l’OFEV, 3003 Berne
 
 13
 
@@ -936,14 +950,18 @@ Définition des techniques de modification génétique
 
 a.
 
-les techniques de recombinaison de l’acide nucléique impliquant la formation de nouvelles combinaisons de matériel génétique par l’insertion de molécules d’acide nucléique produites en dehors d’un organisme, dans un virus,
-dans un plasmide bactérien ou dans tout autre système vecteur, ainsi que par
-leur incorporation dans un organisme hôte, dans lequel elles ne sont pas présentes naturellement, mais où elles peuvent se reproduire;
+les techniques de recombinaison de l’acide nucléique impliquant la formation de nouvelles combinaisons de matériel génétique par l’insertion de
+molécules d’acide nucléique produites en dehors d’un organisme, dans un
+virus, dans un plasmide bactérien ou dans tout autre système vecteur, ainsi
+que par leur incorporation dans un organisme hôte, dans lequel elles ne sont
+pas présentes naturellement, mais où elles peuvent se reproduire;
 
 b.
 
-les techniques impliquant l’incorporation directe, dans un organisme, de matériel génétique produit à l’extérieur de l’organisme, notamment la microinjection, la macroinjection et le microencapsulage, l’électroporation ou
-l’utilisation de microprojectiles;
+les techniques impliquant l’incorporation directe, dans un organisme, de
+matériel génétique produit à l’extérieur de l’organisme, notamment la
+microinjection, la macroinjection et le microencapsulage, l’électroporation
+ou l’utilisation de microprojectiles;
 
 c.
 
@@ -961,8 +979,8 @@ génétique par des processus physiologiques naturels.
 3 Ne
 
 sont pas considérés comme des techniques de modification génétique
-l’autoclonage d’organismes non pathogènes ainsi que les techniques suivantes, lorsqu’elles ne sont pas liées à l’utilisation de molécules d’acide nucléique recombinant
-ou d’organismes génétiquement modifiés:
+l’autoclonage d’organismes non pathogènes ainsi que les techniques suivantes,
+lorsqu’elles ne sont pas liées à l’utilisation de molécules d’acide nucléique recombinant ou d’organismes génétiquement modifiés:
 
 14
 
@@ -1169,7 +1187,7 @@ c.
 
 les activités impliquant des organismes non génétiquement modifiés, qui
 sont pathogènes pour les plantes, les champignons ou les lichens, lorsqu’elles sont conformes aux critères de l’annexe 2 de l’ordonnance du
-25 août 1999 sur la dissémination dans l’environnement16.
+25 août 1999 sur la dissémination dans l’environnement17.
 
 4 Les analyses de matériel clinique (diagnostic microbiologique médical) sont, en
 règle générale, attribuées à la classe 2. Si des organismes pathogènes du groupe 3
@@ -1177,7 +1195,7 @@ sont enrichis à des fins de diagnostic et s’il en résulte un risque accru po
 et l’environnement, alors cette activité doit être attribuée à la classe 3. Si l’on travaille avec des organismes du groupe 4, l’activité doit être attribuée, dans tous les
 cas, à la classe 4.
 
-16
+17
 
 RS 814.911
 
@@ -1250,7 +1268,8 @@ les techniques de recherche, d’identification et de contrôle du matériel gé
 i.
 
 la dissémination géographique, l’interaction avec d’autres organismes ou la
-participation à des processus biogéochimiques du fait de la modification génétique;
+participation à des processus biogéochimiques du fait de la modification
+génétique;
 
 j.
 
@@ -1290,7 +1309,8 @@ Utilisation confinée
 
 c.
 
-l’organisme génétiquement modifié remplit les mêmes exigences qu’un organisme du groupe 1 et ne génère pas lui-même d’organismes de groupes
+l’organisme génétiquement modifié remplit les mêmes exigences qu’un
+organisme du groupe 1 et ne génère pas lui-même d’organismes de groupes
 plus élevés;
 
 d.
@@ -1311,7 +1331,8 @@ les vecteurs viraux sont transférables horizontalement;
 
 c.
 
-l’organisme génétiquement modifié remplit les mêmes exigences qu’un organisme du groupe 2;
+l’organisme génétiquement modifié remplit les mêmes exigences qu’un
+organisme du groupe 2;
 
 d.
 
@@ -1332,7 +1353,8 @@ les organismes donneurs ou récepteurs font partie du groupe 3;
 
 b.
 
-l’organisme génétiquement modifié remplit les mêmes exigences qu’un organisme du groupe 3;
+l’organisme génétiquement modifié remplit les mêmes exigences qu’un
+organisme du groupe 3;
 
 c.
 
@@ -1349,11 +1371,13 @@ mais limité dans l’espace, pour l’homme et l’environnement.
 ment est élevé, en particulier lorsque:
 a.
 
-des organismes du groupe 4 sont utilisés, notamment des virus intacts ou défectueux du groupe 4, en présence de virus assistants;
+des organismes du groupe 4 sont utilisés, notamment des virus intacts ou
+défectueux du groupe 4, en présence de virus assistants;
 
 b.
 
-l’organisme génétiquement modifié remplit les mêmes exigences qu’un organisme du groupe 4;
+l’organisme génétiquement modifié remplit les mêmes exigences qu’un
+organisme du groupe 4;
 
 c.
 
@@ -1376,7 +1400,8 @@ Annexe 3
 Informations requises pour l’enregistrement, la notification et
 l’autorisation d’activités
 Remarque
-Les informations devant être traitées confidentiellement doivent être clairement indiquées comme telles dans le dossier. L’intérêt au secret doit être motivé (art. 24).
+Les informations devant être traitées confidentiellement doivent être clairement
+indiquées comme telles dans le dossier. L’intérêt au secret doit être motivé (art. 24).
 
 1
 11
@@ -1420,13 +1445,13 @@ Nature des déchets et type de traitement.
 Activité
 a.
 
-17
+18
 
 Noms et qualifications des personnes responsables de l’activité;
 Noms et qualifications des personnes responsables de la surveillance de
 la sécurité biologique.
 
-Description détaillée de l’évaluation du risque prévue à l’art. 817;
+Description détaillée de l’évaluation du risque prévue à l’art. 818;
 Classe de l’activité.
 
 Dans le cas d’une notification, un résumé de l’évaluation du risque suffit.
@@ -1471,7 +1496,7 @@ Evaluation du risque
 a.
 b.
 
-Description détaillée de l’évaluation du risque prévue à l’art. 818;
+Description détaillée de l’évaluation du risque prévue à l’art. 819;
 Classe de l’activité.
 
 Informations concernant les activités des classes 3 et 4
@@ -1479,7 +1504,7 @@ Responsabilités
 a.
 b.
 
-18
+19
 
 Noms et qualifications des personnes responsables de l’activité;
 Noms et qualifications des personnes responsables de la surveillance de
@@ -1630,7 +1655,7 @@ d.
 
 le respect des principes des bonnes pratiques microbiologiques au sens de
 l’annexe 3, ch. 1, al. 1, de l’ordonnance du 25 août 1999 sur la protection des
-travailleurs contre les risques liés aux microorganismes19, mise à disposition
+travailleurs contre les risques liés aux microorganismes20, mise à disposition
 de douches et de dispositifs de décontamination pour le personnel compris;
 
 e.
@@ -1662,7 +1687,7 @@ Mesures de sécurité supplémentaires
 rité suivantes, correspondant aux niveaux de sécurité 1 à 4, doivent être prises en
 plus des mesures générales:
 
-19
+20
 
 24
 
@@ -1717,7 +1742,7 @@ Niveau de sécurité
 Bâtiment
 1
 
-Zone de travail séparée20
+Zone de travail séparée21
 
 –
 
@@ -1768,7 +1793,7 @@ travail
 5
 
 Accès à la zone de travail à travers un
-sas22
+sas23
 
 –
 
@@ -1806,7 +1831,7 @@ l’environnement immédiat
 
 +
 
-20
+21
 
 Située dans un bâtiment séparé ou dans le même bâtiment mais séparée des autres zones
 de travail.
@@ -1816,10 +1841,10 @@ Sas = l’accès doit se faire par une chambre séparée de la zone contrôlée.
 du sas doit être séparé de l’autre côté par des vestiaires ou des douches, et de préférence
 par des portes verrouillables.
 
-21
 22
+23
 
-21
+22
 
 17
 
@@ -1839,7 +1864,7 @@ Mesures de sécurité
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA23
+HEPA24
 
 Protection de l'équilibre écologique
 
@@ -1914,8 +1939,10 @@ et murs)
 +
 
 (vêtements
-de protection appropriés et le
-cas échéant
+de protection
+appropriés
+et le cas
+échéant
 chaussures)
 
 (habillage et
@@ -1944,7 +1971,7 @@ sortant)
 
 (pour l’air
 entrant et
-sortant)24
+sortant)25
 
 Equipement
 9
@@ -1954,7 +1981,8 @@ bases, aux solvants et aux désinfectants
 
 10
 
-Zone de travail disposant de son propre équipement complet
+Zone de travail disposant de son
+propre équipement complet
 
 –
 
@@ -1985,7 +2013,7 @@ Douches
 
 (paillasse)
 
-25
+26
 
 (minimiser
 les aérosols)
@@ -1997,7 +2025,7 @@ bâtiment)
 (empêcher
 les aérosols)
 (dans le
-laboratoire)26
+laboratoire)27
 
 22
 
@@ -2030,22 +2058,23 @@ travail
 
 –
 
-23
 24
+25
 
 HEPA = High Efficiency Particulate Air
 En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
 particulières concernant l’air sortant sont requises.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
-Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédures validées permettant de transférer sans danger le matériel contaminé vers un autoclave situé en dehors
-du laboratoire et offrant un niveau de protection équivalent.
+Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédures validées
+permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
+dehors du laboratoire et offrant un niveau de protection équivalent.
 Requis si le contact cutané avec les organismes ne peut être évité
 
-25
 26
-
 27
+
+28
 
 26
 
@@ -2055,7 +2084,7 @@ laboratoire)
 (tenue de
 laboratoire)
 
-27
+28
 
 814.912
 
@@ -2065,24 +2094,26 @@ No
 
 Mesures de sécurité
 
-Niveau de sécurité
-1
-
-2
-
 18
 
 Inactivation des microorganismes
-–
-dans les effluents des éviers, des canalisations et des douches
-
--
+dans les effluents des éviers, des
+canalisations et des douches
 
 19
 
 Inactivation des microorganismes du
 matériel, des déchets et des appareils
 contaminés
+
+Niveau de sécurité
+1
+
+2
+
+–
+
+-
 
 –
 
@@ -2129,10 +2160,12 @@ Niveau de sécurité
 
 4
 
+Bâtiment
 1
 
-Construction en dur à toit imper–
-méable et disposant de portes automatiques verrouillables
+Construction en dur à toit imperméable et disposant de portes automatiques verrouillables
+
+–
 
 +
 
@@ -2142,7 +2175,7 @@ méable et disposant de portes automatiques verrouillables
 
 2
 
-Zone de travail séparée28
+Zone de travail séparée29
 
 –
 
@@ -2165,9 +2198,7 @@ manière à permettre les fumigations
 
 +
 
-Bâtiment
-
-29
+30
 
 4
 
@@ -2214,8 +2245,9 @@ verrouillage asservi
 
 7
 
-Fenêtre de sécurité ou autre installation permettant d’observer la zone de
-travail
+Fenêtre de sécurité ou autre
+installation permettant d’observer la
+zone de travail
 
 –
 
@@ -2225,14 +2257,14 @@ travail
 
 +
 
-28
+29
 
 Située dans un bâtiment séparé ou dans le même bâtiment mais séparée des autres zones
 de travail.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 
-29
+30
 
 25
 
@@ -2275,7 +2307,7 @@ l’environnement immédiat
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA330
+HEPA331
 
 –
 
@@ -2339,7 +2371,7 @@ sortant)
 
 (pour l’air
 entrant et
-sortant)31
+sortant)32
 
 Equipement
 +
@@ -2377,8 +2409,8 @@ Autoclave
 
 Douches
 
-30
 31
+32
 
 HEPA = High Efficiency Particulate Air
 En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
@@ -2389,8 +2421,8 @@ Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédu
 permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
 dehors du laboratoire et offrant un niveau de protection équivalent.
 
-32
 33
+34
 
 28
 
@@ -2407,7 +2439,7 @@ les aérosols)
 (dans le
 bâtiment)
 
-32
+33
 
 (empêcher
 les aérosols)
@@ -2418,7 +2450,7 @@ les aérosols)
 +
 
 (dans le
-laboratoire)33
+laboratoire)34
 
 (dans le
 laboratoire,
@@ -2513,7 +2545,7 @@ laboratoire)
 (tenue de
 laboratoire)
 
-34
+35
 
 (minimiser)
 
@@ -2589,7 +2621,7 @@ et la vermine
 
 +
 
-34
+35
 
 Requis si le contact cutané avec les organismes ne peut être évité
 
@@ -2647,7 +2679,7 @@ animaux
 2
 
 Animalerie séparée par une porte
-verrouillable35
+verrouillable36
 
 +
 
@@ -2714,7 +2746,7 @@ travail
 7
 
 Accès à la zone de travail à travers un
-sas37
+sas38
 
 –
 
@@ -2751,7 +2783,7 @@ l’environnement immédiat
 
 +
 
-35
+36
 
 Locaux dans lesquels sont normalement gardés des animaux de laboratoire ou de
 reproduction.
@@ -2761,8 +2793,8 @@ Sas = l’accès doit se faire par une chambre séparée de la zone contrôlée.
 du sas doit être séparé de l’autre côté par des vestiaires ou des douches et de préférence
 par des portes verrouillables
 
-36
 37
+38
 
 30
 
@@ -2774,7 +2806,7 @@ par des portes verrouillables
 la dissémination de
 microorganismes)
 
-36
+37
 
 32
 
@@ -2800,7 +2832,7 @@ Niveau de sécurité
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA38
+HEPA39
 
 11
 
@@ -2828,7 +2860,7 @@ désinfectants
 la dissémination de
 microorganismes)
 
-39
+40
 (pour l’air
 sortant)
 
@@ -2879,7 +2911,7 @@ matériel imperméable)
 
 (pour l’air
 entrant et
-sortant)40
+sortant)41
 
 Equipement
 (paillasse)
@@ -2904,7 +2936,7 @@ Equipement
 
 +
 
-Cages d’isolement41 équipées de
+Cages d’isolement42 équipées de
 filtres ou locaux isolés
 
 –
@@ -2946,25 +2978,25 @@ Douches
 
 –
 
-38
 39
+40
 
 HEPA = High Efficiency Particulate Air
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
 particulières concernant l’air sortant sont nécessaires
-Cage d’isolement = conteneur transparent dans lequel l’animal est gardé à l’intérieur ou à
-l’extérieur d’une cage; pour les grands animaux, des locaux isolés peuvent s’avérer
+Cage d’isolement = conteneur transparent dans lequel l’animal est gardé à l’intérieur ou
+à l’extérieur d’une cage; pour les grands animaux, des locaux isolés peuvent s’avérer
 nécessaires.
 Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédures validées
 permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
 dehors du laboratoire et offrant un niveau de protection équivalent.
 
-40
 41
-
 42
+
+43
 
 +
 
@@ -2988,7 +3020,7 @@ les aérosols)
 +
 
 (dans le
-laboratoire)42
+laboratoire)43
 
 (dans le
 laboratoire,
@@ -3108,9 +3140,9 @@ inoffensive)
 (tenue de
 laboratoire)
 
-43
-
 44
+
+45
 
 Tableau 4
 Mesures de sécurité supplémentaires applicables aux activités effectuées dans
@@ -3144,7 +3176,7 @@ Niveau de sécurité
 Bâtiment
 1
 
-Zone de travail séparée45
+Zone de travail séparée46
 
 –
 
@@ -3159,8 +3191,8 @@ manière à permettre les fumigations
 
 +
 
-43
 44
+45
 
 Requis si le contact cutané avec les organismes ne peut être évité.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
@@ -3170,12 +3202,12 @@ de travail.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 
-45
 46
+47
 
 32
 
-46
+47
 
 42
 
@@ -3224,7 +3256,7 @@ travail
 5
 
 Accès à la zone de travail à travers un
-sas47
+sas48
 
 –
 
@@ -3266,7 +3298,7 @@ l’environnement immédiat
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA48
+HEPA49
 
 –
 
@@ -3301,11 +3333,7 @@ travail
 +
 (pour l’air
 entrant et
-sortant)49
-
-+
-
-+
+sortant)50
 
 +
 
@@ -3338,18 +3366,12 @@ contrôlée
 
 Zone de travail conçue de manière
 que tout le contenu de la zone de
-confinement primaire puisse être collecté et retenu en cas de déversement
+confinement primaire puisse être
+collecté et retenu en cas de déversement
 
 +
 
-12
-
-Contrôle des gaz s’échappant de la
-zone de confinement primaire
-
--
-
-47
+48
 
 Sas = l’accès doit se faire par une chambre séparée de la zone contrôlée. Le côté propre
 du sas doit être séparé de l’autre côté par des vestiaires ou des douches et de préférence
@@ -3360,25 +3382,11 @@ particulières concernant l’air sortant sont nécessaires
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 
-48
 49
 50
+51
 
-50
-
-+
-
-(minimiser
-la dissémination
-d’organismes)
-
-(empêcher
-la dissémination
-d’organismes)
-
-(empêcher
-la dissémination
-d’organismes)
+51
 
 33
 
@@ -3393,6 +3401,13 @@ Protection de l'équilibre écologique
 Niveau de sécurité
 1
 
+12
+
+Contrôle des gaz s’échappant de la
+zone de confinement primaire
+
+-
+
 13
 
 Ventilation de la zone de travail de
@@ -3405,6 +3420,12 @@ de l’air
 
 +
 
+(minimiser
+la dissémination
+d’organismes)
+
++
+
 3
 
 4
@@ -3412,6 +3433,14 @@ de l’air
 +
 
 +
+
++
+
++
+
+(empêcher
+la dissémination
+d’organismes)
 
 46
 
@@ -3425,7 +3454,13 @@ de l’air
 
 -
 
+(empêcher
+la dissémination
+d’organismes)
+
 Equipement
++
+
 14
 
 Surfaces résistantes aux acides, aux
@@ -3457,9 +3492,19 @@ Autoclave
 
 Exigences en matière d’étanchéité
 
-(paillasse)
+20
 
-+
+Tenue spéciale dans la zone de travail
+
+52
+
+En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
+particulières concernant l’air sortant sont nécessaires
+Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédures validées
+permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
+dehors du laboratoire et offrant un niveau de protection équivalent.
+
+(paillasse)
 
 (paillasse
 et sol)
@@ -3482,7 +3527,7 @@ et murs)
 
 +46
 (minimiser
-les aérosols)51
+les aérosols)52
 
 +
 
@@ -3518,7 +3563,7 @@ les aérosols)
 +
 
 (dans le
-laboratoire)52
+laboratoire)53
 
 (dans le
 laboratoire,
@@ -3537,20 +3582,34 @@ d’organismes)
 la dissémination
 d’organismes)
 
++
+
++
+
 (empêcher
 la dissémination
 d’organismes)
 
-+
+Organisation du travail
+
+53
+
+34
 
 +
 
-+
+(tenue de
+laboratoire)
+
+(tenue de
+laboratoire)
 
 (vêtements
 de protection appropriés et le
 cas échéant
 chaussures)
+
++
 
 (habillage et
 déshabillage
@@ -3559,50 +3618,6 @@ compris
 chaussures
 à l’entrée et
 à la sortie)
-
-–
-
-–
-
-+
-
-+
-
-Organisation du travail
-+
-
-20
-
-Tenue spéciale dans la zone de travail
-
-21
-
-Douche obligatoire avant de quitter la
-zone de travail
-
-51
-
-En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
-particulières concernant l’air sortant sont nécessaires
-Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédures validées
-permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
-dehors du laboratoire et offrant un niveau de protection équivalent.
-Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
-l’autorise (art. 19).
-
-52
-
-53
-
-34
-
-(tenue de
-laboratoire)
-
-(tenue de
-laboratoire)
-
-53
 
 814.912
 
@@ -3621,7 +3636,7 @@ Niveau de sécurité
 
 4
 
-+
+–
 
 +
 
@@ -3632,6 +3647,19 @@ Niveau de sécurité
 +
 
 +
+
++
+
++
+
++
+
+21
+
+Douche obligatoire avant de quitter la
+zone de travail
+
+–
 
 22
 
@@ -3679,11 +3707,17 @@ l’évacuation finale
 
 54
 
+Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
+l’autorise (art. 19).
 Requis si le contact cutané avec les organismes ne peut être évité.
 
-54
+55
+
+55
 
 +
+
+54
 
 (minimiser
 la dissémination
@@ -3740,10 +3774,11 @@ Annexe 5
 
 Modification du droit en vigueur
 1. Ordonnance du 19 octobre 1988 relative à l’étude de l’impact
-sur l’environnement55
+sur l’environnement56
 Annexe
 ...
-2. Ordonnance du 27 février 1991 sur les accidents majeurs56
+
+2. Ordonnance du 27 février 1991 sur les accidents majeurs57
 Art. 1, al. 2, let. b, al. 3 et 5
 ...
 Art. 5, al. 1, let. c
@@ -3758,20 +3793,23 @@ Annexe 3.2, phrase introductive, et let. e et f
 ...
 Annexe 4.2, ch. 1, al. 3, 2e phrase
 ...
-Annexe 4.2, ch. 22, titre, 1er tiret et astérisque
-...
-55
+
 56
+57
 
 36
 
-RS 814.011. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 814.012. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 814.011. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+RS 814.012. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 
 Utilisation confinée
 
 814.912
 
+Annexe 4.2, ch. 22, titre, 1er tiret et astérisque
+...
 Annexe 4.2, ch. 23, 2e tiret et 1er astérisque
 Abrogé
 Annexe 4.2, ch. 24, 1er tiret

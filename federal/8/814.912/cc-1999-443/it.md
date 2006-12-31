@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/443"
 title: "Ordinanza del 25 agosto 1999 sull'utilizzazione di organismi in sistemi chiusi (Ordinanza sull'impiego confinato, OIConf)"
 short: "OIConf"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’utilizzazione di organismi in sistemi chiusi
 814.912
 
 (Ordinanza sull’impiego confinato, OIConf)
-del 25 agosto 1999 (Stato 22 dicembre 2003)
+del 25 agosto 1999 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29b capoversi 2 e 3, 29f, 38 capoverso 3, 39 capoverso 1, 41
@@ -24,8 +24,8 @@ capoversi 2 e 3, 44 capoverso 3, 46 capoversi 2 e 3, 48 capoverso 2 e 59b della 
 del 7 ottobre 19831 sulla protezione dell’ambiente (LPAmb);
 visti gli articoli 10 capoverso 2, 14, 19, 20, 24 capoversi 2 e 3, 25 e 34 della legge
 del 21 marzo 20032 sull’ingegneria genetica (LIG);
-visti gli articoli 29c capoversi 2 e 3 e 29d della legge del 18 dicembre 19703 sulle
-epidemie,4
+visti gli articoli 29c capoversi 2 e 3 e 29d della legge del 18 dicembre 19703
+sulle epidemie,4
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -59,8 +59,8 @@ RS 814.91
 RS 818.101
 4
 Nuovo testo giusta il n. I 3 dell’O del 19 nov. 2003 concernente la modifica di ordinanze
-in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003
-4793).
+in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
 5
 RS 814.911
 
@@ -258,8 +258,7 @@ all’articolo 22 o sulla base di accertamenti propri secondo i criteri dell’a
 
 b.
 
-l’accertamento, se la combinazione utilizzata di organismi riceventi e di
-vettori è riportata nell’elenco dei sistemi di sicurezza biologica (art. 22); e
+l’accertamento, se la combinazione utilizzata di organismi riceventi e di vettori è riportata nell’elenco dei sistemi di sicurezza biologica (art. 22); e
 
 c.
 
@@ -280,6 +279,10 @@ Obbligo di verbalizzazione, notificazione e autorizzazione
 
 1 Chi utilizza organismi geneticamente modificati o patogeni deve:
 
+9
+
+4
+
 a.
 
 mettere a verbale i dati secondo l’allegato 3 e, dopo la conclusione dell’attività, conservarli o farli conservare per almeno cinque anni;
@@ -289,11 +292,13 @@ b.
 mettere tali dati a disposizione delle autorità preposte all’esecuzione, qualora
 esse lo richiedano.
 
+RS 832.321
+
+Impiego confinato
+
+814.912
+
 2 Chi utilizza organismi geneticamente modificati deve:
-
-9
-
-4
 
 a.
 
@@ -303,13 +308,7 @@ b.
 
 notificare qualsiasi attività della classe 2;
 
-RS 832.321
-
-Impiego confinato
-
 c.
-
-814.912
 
 chiedere l’autorizzazione per qualsiasi attività della classe 3 o 4.
 
@@ -408,8 +407,7 @@ Inizio, sospensione e cessazione della garanzia
 1 La
 
 persona che garantisce la responsabilità civile deve annunciare l’inizio, la
-sospensione e la cessazione della garanzia al servizio competente designato dal
-Cantone di domicilio.
+sospensione e la cessazione della garanzia al servizio competente designato dal Cantone di domicilio.
 
 2 La sospensione e la cessazione della garanzia, nella misura in cui quest’ultima non
 
@@ -420,8 +418,7 @@ Art. 13
 
 Informazione dell’acquirente
 
-Chi mette in commercio in sistemi chiusi organismi geneticamente modificati,
-patogeni o altri organismi classificati come potenzialmente pericolosi secondo l’articolo 5 deve comunicare all’acquirente:
+Chi mette in commercio in sistemi chiusi organismi geneticamente modificati, patogeni o altri organismi classificati come potenzialmente pericolosi secondo l’articolo 5 deve comunicare all’acquirente:
 a.
 
 le proprietà degli organismi;
@@ -466,15 +463,17 @@ Centro di contatto «Biotecnologia» della Confederazione
 
 1 La Confederazione gestisce un centro di contatto «Biotecnologia» presso l’Ufficio
 
-federale dell’ambiente, delle foreste e del paesaggio (UFAFP).
+federale dell’ambiente (UFAM)11.
 2 Il centro di contatto è incaricato di svolgere i seguenti compiti amministrativi:
 
 11
 
+12
+
 a.
 
 riceve le notifiche e le domande d’autorizzazione secondo gli articoli 9 e 10
-nonché le notifiche secondo l’ordinanza del 25 agosto 199911 sulla protezione dei lavoratori dal pericolo derivante da microrganismi;
+nonché le notifiche secondo l’ordinanza del 25 agosto 199912 sulla protezione dei lavoratori dal pericolo derivante da microrganismi;
 
 b.
 
@@ -484,8 +483,8 @@ chiede eventuali dati mancanti;
 c.
 
 trasmette le notifiche e le domande d’autorizzazione complete all’Ufficio
-federale della sanità pubblica (UFSP), all’UFAFP, all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI), alla Commissione federale di esperti per la sicurezza biologica (CFSB), al servizio competente
-designato dal Cantone di domicilio, nonché al Segretariato di Stato dell’economia (Seco), se questi lo richiede; per attività con organismi patogeni per
+federale della sanità pubblica (UFSP), all’UFAM, all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI), alla Commissione federale di esperti per la sicurezza biologica (CFSB), al servizio competente
+designato dal Cantone di domicilio, nonché al Segretariato di Stato dell’economia (SECO), se questi lo richiede; per attività con organismi patogeni per
 gli animali o le piante; esso trasmette i documenti anche all’Ufficio federale
 di veterinaria (UFV) e all’Ufficio federale dell’agricoltura (UFAG); per attività con animali e piante, esso trasmette inoltre per parere i documenti alla
 Commissione federale d’etica per l’ingegneria genetica nel settore non umano (CENU);
@@ -503,33 +502,36 @@ alle domande d’autorizzazione pervenute;
 
 f.
 
-trasmette al richiedente, all’UFSP, all’UFAFP, all’INSAI, alla CFSB, alla
+trasmette al richiedente, all’UFSP, all’UFAM, all’INSAI, alla CFSB, alla
 CENU, al servizio competente designato dal Cantone di domicilio nonché
-eventualmente all’UFV, all’UFAG e al Seco le decisioni sulle notifiche e
+eventualmente all’UFV, all’UFAG e al SECO le decisioni sulle notifiche e
 sulle domande d’autorizzazione prese dall’Ufficio federale competente;
 
 g.
 
-tiene un elenco delle attività notificate e autorizzate e raccoglie i risultati
-delle indagini secondo l’articolo 23; i verbali non devono contenere informazioni di carattere confidenziale, sono accessibili al pubblico e possono
+tiene un elenco delle attività notificate e autorizzate e raccoglie i risultati delle indagini secondo l’articolo 23; i verbali non devono contenere informazioni di carattere confidenziale, sono accessibili al pubblico e possono
 essere pubblicati per intero o per estratti;
 
 h.
 
 è il servizio d’informazione per le questioni concernenti:
-1. lo svolgimento e lo stato delle procedure di notificazione e d’autorizzazione;
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 RS 832.321
 
 7
 
 814.912
+1.
 2.
 3.
 Art. 16
 
 Protezione dell'equilibrio ecologico
 
+lo svolgimento e lo stato delle procedure di notificazione e d’autorizzazione;
 i moduli, le direttive e le norme estere nonché gli indirizzi di contatto
 all’interno dell’Amministrazione federale;
 l’elenco degli organismi classificati e dei sistemi di sicurezza biologica.
@@ -538,16 +540,16 @@ Ufficio federale competente
 Per le decisioni necessarie nel quadro delle attività soggette all’obbligo di notificazione e d’autorizzazione è competente:
 a.
 
-l’UFSP d’intesa con l’UFAFP, se una determinata attività implica soprattutto
+l’UFSP d’intesa con l’UFAM, se una determinata attività implica soprattutto
 un rischio per l’uomo;
 
 b.
 
-l’UFAFP d’intesa con l’UFSP e l’UFAG, per attività con organismi fitopatogeni;
+l’UFAM d’intesa con l’UFSP e l’UFAG, per attività con organismi fitopatogeni;
 
 c.
 
-l’UFAFP d’intesa con l’UFSP per tutte le altre attività.
+l’UFAM d’intesa con l’UFSP per tutte le altre attività.
 
 Art. 17
 
@@ -582,10 +584,9 @@ dall’inizio dell’esame per un’attività da eseguire per la prima volta, ed
 3 Se per l’esame della valutazione dei rischi devono essere forniti dati supplementari,
 
 il termine è prorogato di conseguenza.
-4 L’Ufficio
+4 L’Ufficio federale competente trasmette la sua decisione al centro di contatto «Bio-
 
-federale competente trasmette la sua decisione al centro di contatto
-«Biotecnologia» della Confederazione.
+tecnologia» della Confederazione.
 
 8
 
@@ -598,12 +599,11 @@ Art. 19
 Autorizzazione di modifica, di sostituzione o di omissione
 di determinate misure di sicurezza supplementari
 
-1 Di regola entro 90 giorni dall’inizio dell’esame, l’Ufficio federale competente
+1 Di regola entro 90 giorni dall’inizio dell’esame, l’Ufficio federale competente rila-
 
-rilascia l’autorizzazione per le deroghe richieste a determinate misure di sicurezza
-supplementari, se sussistono le condizioni (art. 10 cpv. 2). In quest’ambito tiene
-conto dei pareri pervenuti, in particolare di quello dell’INSAI, della CFSB e del
-servizio competente designato dal Cantone di domicilio.
+scia l’autorizzazione per le deroghe richieste a determinate misure di sicurezza supplementari, se sussistono le condizioni (art. 10 cpv. 2). In quest’ambito tiene conto
+dei pareri pervenuti, in particolare di quello dell’INSAI, della CFSB e del servizio
+competente designato dal Cantone di domicilio.
 2 Se per l’esame della valutazione dei rischi devono essere forniti dati supplementari,
 
 il termine è prorogato di conseguenza.
@@ -668,7 +668,7 @@ Art. 22
 Elenco degli organismi classificati e dei sistemi di sicurezza
 biologica
 
-1 L’UFAFP, d’intesa con l’UFSP, il Seco, l’UFV, l’UFAG e l’INSAI nonché dopo
+1 L’UFAM, d’intesa con l’UFSP, il SECO, l’UFV, l’UFAG e l’INSAI nonché dopo
 
 aver sentito la CFSB, tiene un elenco accessibile al pubblico nel quale figurano:
 a.
@@ -685,7 +685,7 @@ Art. 23
 
 Indagini
 
-L’UFAFP può condurre indagini in relazione a tutte le attività in sistemi chiusi con
+L’UFAM può condurre indagini in relazione a tutte le attività in sistemi chiusi con
 organismi geneticamente modificati e patogeni, in particolare può accertare il tipo, il
 volume e il calendario di tali attività.
 Art. 24
@@ -714,13 +714,14 @@ motivare l’interesse alla tutela del segreto.
 segreto, l’autorità esamina se l’interesse fatto valere è degno di essere protetto. Se la
 sua valutazione è in contrasto con la richiesta presentata da chi ha fornito l’informazione, l’autorità, sentito quest’ultimo, gli comunica mediante decisione per quali dati
 non riconosce un interesse degno di essere protetto.
-5 I seguenti dati non sono in alcun caso confidenziali:
 
 10
 
 Impiego confinato
 
 814.912
+
+5 I seguenti dati non sono in alcun caso confidenziali:
 
 a.
 
@@ -758,9 +759,9 @@ Obbligo di pagare emolumenti
 
 1 Chi chiede una prestazione al centro di contatto «Biotecnologia» della Confedera-
 
-zione, all’UFAFP o all’UFSP, oppure una decisione dell’UFAFP o dell’UFSP ai
-sensi della presente ordinanza deve pagare un emolumento. Le spese sono calcolate
-a parte.
+zione, all’UFAM o all’UFSP, oppure una decisione dell’UFAM o dell’UFSP ai sensi
+della presente ordinanza deve pagare un emolumento. Le spese sono calcolate a
+parte.
 2 Se l’emolumento chiesto per una prestazione è dovuto da più persone, queste ne
 
 rispondono solidalmente.
@@ -801,7 +802,6 @@ Spese
 
 Sono considerate spese i costi supplementari in relazione alla singola prestazione,
 segnatamente:
-
 11
 
 814.912
@@ -810,7 +810,7 @@ Protezione dell'equilibrio ecologico
 
 a.
 
-gli onorari versati in virtù dell’ordinanza del 12 dicembre 199612 sulle diarie
+gli onorari versati in virtù dell’ordinanza del 12 dicembre 199613 sulle diarie
 e indennità dei membri delle commissioni extraparlamentari;
 
 b.
@@ -828,7 +828,7 @@ le spese di trasferta e di trasporto;
 
 e.
 
-le spese dei lavori che il centro di contatto «Biotecnologia» della Confederazione, l’UFSP o l’UFAFP affida a terzi.
+le spese dei lavori che il centro di contatto «Biotecnologia» della Confederazione, l’UFSP o l’UFAM affida a terzi.
 
 Art. 28
 
@@ -849,30 +849,30 @@ giudicato.
 
 Sezione 6: Direttive, formazione e perfezionamento
 Art. 29
-1 L’UFAFP può, se necessario, emanare direttive per l’esecuzione della presente
+1 L’UFAM può, se necessario, emanare direttive per l’esecuzione della presente
+
 ordinanza, in particolare per la valutazione dei rischi, per le misure di sicurezza e per
-la loro garanzia di qualità. Consulta previamente l’UFSP, il Seco, l’INSAI, la CFSB
-e i Cantoni.
+la loro garanzia di qualità. Consulta previamente l’UFSP, il SECO, l’INSAI, la
+CFSB e i Cantoni.
 2 In collaborazione con l’UFSP, provvede affinché siano organizzate periodicamente
 
-manifestazioni destinate alla formazione e al perfezionamento di persone che
-svolgono compiti che rientrano nel campo d’applicazione della presente ordinanza.
+manifestazioni destinate alla formazione e al perfezionamento di persone che svolgono compiti che rientrano nel campo d’applicazione della presente ordinanza.
 
-Capitolo 3a:13 Rimedi giuridici
+Capitolo 3a:14 ...
 Art. 29a
-Le decisioni prese dall’UFAFP sono impugnabili dinanzi alla Commissione di
-ricorso del DATEC. Lo stesso vale per le decisioni prese dalle autorità cantonali di
-ultima istanza o da terzi che adempiono compiti esecutivi dell’UFAFP.
-
-12
+Le decisioni prese dall’UFAM sono impugnabili dinanzi alla Commissione di ricorso del DATEC. Lo stesso vale per le decisioni prese dalle autorità cantonali di
+ultima istanza o da terzi che adempiono compiti esecutivi dell’UFAM.
 13
+14
 
 12
 
 RS 172.311
 Introdotto dal n. I 3 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
-relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003
-4793).
+relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. II 82
+dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale
+alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007
+(RU 2006 4705).
 
 Impiego confinato
 
@@ -887,9 +887,9 @@ Disposizioni transitorie
 
 di notificazione o d’autorizzazione possono essere eseguite senza notificazione o
 senza autorizzazione ancora sino al 31 ottobre 2000.
-2 Nelle aziende soggette all’ordinanza del 27 febbraio 199114 sulla protezione contro
-gli incidenti rilevanti (stato al 31 ott. 1999) prima dell’entrata in vigore della
-presente ordinanza, le attività con microrganismi geneticamente modificati o patogeni possono essere eseguite ancora sino al 31 ottobre 2002, senza che:
+2 Nelle aziende soggette all’ordinanza del 27 febbraio 199115 sulla protezione contro
+gli incidenti rilevanti (stato al 31 ott. 1999) prima dell’entrata in vigore della presente ordinanza, le attività con microrganismi geneticamente modificati o patogeni
+possono essere eseguite ancora sino al 31 ottobre 2002, senza che:
 
 a.
 
@@ -905,7 +905,7 @@ sia garantita la responsabilità civile.
 
 classe 1 o 2, possono essere eseguite ancora sino al 31 ottobre 2001, senza che vengano adottate le misure di sicurezza necessarie secondo l’articolo 10, se sono già
 stati presi i provvedimenti di sicurezza ai sensi della direttiva del 18 settembre
-199515 della Commissione svizzera interdisciplinare per la sicurezza biologica nella
+199516 della Commissione svizzera interdisciplinare per la sicurezza biologica nella
 ricerca e nelle sue applicazioni tecniche.
 4 Le attività con tutti gli altri organismi patogeni geneticamente non modificati, che
 
@@ -918,11 +918,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1999.
 
-14
 15
+16
 
 RS 814.012
-Distribuzione: UFAFP, 3003 Berna.
+Distribuzione: UFAM, 3003 Berna.
 
 13
 
@@ -1005,9 +1005,8 @@ Allegato 2.1
 (art. 6, 8 cpv. 2 lett. a e 22 cpv. 1 lett. a)
 
 Classificazione degli organismi per gruppi
-1 Gli organismi devono essere classificati in un gruppo, segnatamente in base ai
+1 Gli organismi devono essere classificati in un gruppo, segnatamente in base ai criteri seguenti:
 
-criteri seguenti:
 a.
 
 la patogenicità e la mortalità;
@@ -1172,7 +1171,7 @@ sono dimostrati altrettanto sicuri degli organismi del gruppo 1;
 c.
 
 le attività con organismi geneticamente non modificati, patogeni per le piante, i funghi o i licheni, se adempiono i criteri dell’allegato 2 dell’ordinanza
-del 25 agosto 199916 sull’emissione deliberata nell’ambiente.
+del 25 agosto 199917 sull’emissione deliberata nell’ambiente.
 
 4 Le analisi di materiale clinico (diagnostica medico-microbiologica) vanno di regola
 
@@ -1180,7 +1179,7 @@ assegnate alla classe 2. Se organismi patogeni del gruppo 3 vengono arricchiti p
 scopi diagnostici e se in tal modo vi è connesso un rischio accresciuto per l’uomo e
 per l’ambiente, l’attività va assegnata alla classe di rischio 3. Se si lavora con organismi del gruppo 4, l’attività va assegnata alla classe 4.
 
-16
+17
 
 RS 814.911
 
@@ -1228,8 +1227,7 @@ la ricombinazione;
 
 d.
 
-in merito al vettore: la specificità all’ospite, la presenza di un sistema di
-trasferimento, la capacità di mobilizzazione, la contagiosità propria;
+in merito al vettore: la specificità all’ospite, la presenza di un sistema di trasferimento, la capacità di mobilizzazione, la contagiosità propria;
 
 e.
 
@@ -1298,9 +1296,9 @@ d.
 gli organismi riceventi non sono cellule eucariote che possono rigenerarsi
 spontaneamente in organismi superiori.
 
-4 Un’attività è assegnata alla classe 2 se per l’uomo e per l’ambiente il rischio è
+4 Un’attività è assegnata alla classe 2 se per l’uomo e per l’ambiente il rischio è esi-
 
-esiguo, segnatamente quando:
+guo, segnatamente quando:
 a.
 
 gli organismi donatori o riceventi appartengono al gruppo 2;
@@ -1427,13 +1425,13 @@ tipo di rifiuti e loro smaltimento.
 Attività
 a.
 
-17
+18
 
 Nominativi e qualifiche delle persone responsabili dell’attività;
 nominativi e qualifiche delle persone responsabili della sorveglianza
 della sicurezza biologica.
 
-Verbalizzazione comprensibile della valutazione dei rischi17 richiesta
+Verbalizzazione comprensibile della valutazione dei rischi18 richiesta
 secondo l’articolo 8;
 classe dell’attività.
 
@@ -1491,7 +1489,7 @@ b.
 3
 31
 
-Verbalizzazione comprensibile della valutazione dei rischi18 richiesta
+Verbalizzazione comprensibile della valutazione dei rischi19 richiesta
 secondo l’articolo 8;
 classe dell’attività.
 
@@ -1500,7 +1498,7 @@ Responsabilità
 a.
 b.
 
-18
+19
 
 814.912
 
@@ -1631,13 +1629,12 @@ materia di sicurezza;
 
 c.
 
-impiegare in numero sufficiente personale adeguatamente formato nelle
-questioni in materia di sicurezza;
+impiegare in numero sufficiente personale adeguatamente formato nelle questioni in materia di sicurezza;
 
 d.
 
 rispettare i principi della buona prassi microbiologica secondo l’allegato 3
-cifra 1 capoverso 1 dell’ordinanza del 25 agosto 199919 sulla protezione dei
+cifra 1 capoverso 1 dell’ordinanza del 25 agosto 199920 sulla protezione dei
 lavoratori dal pericolo derivante da microrganismi, così come predisporre
 per il personale strutture per l’igiene individuale e la decontaminazione;
 
@@ -1653,19 +1650,20 @@ di organismi impiegati e capaci di sopravvivere;
 
 g.
 
-utilizzare modalità sicure per il deposito di apparecchi e materiali che potrebbero essere contaminati;
+utilizzare modalità sicure per il deposito di apparecchi e materiali che
+potrebbero essere contaminati;
 
 h.
 
 predisporre efficaci procedure e mezzi di disinfezione nel caso di una fuoriuscita di organismi.
 
 2. Misure di sicurezza supplementari
-1 Oltre alle misure di sicurezza generali è necessario adottare le seguenti misure,
+1 Oltre alle misure di sicurezza generali è necessario adottare le seguenti misure, cor-
 
-corrispondenti ai livelli di sicurezza 1–4, a seconda del genere d’impianto e della
-classe dell’attività:
+rispondenti ai livelli di sicurezza 1–4, a seconda del genere d’impianto e della classe
+dell’attività:
 
-19
+20
 
 24
 
@@ -1716,7 +1714,7 @@ Livello di sicurezza
 Edificio
 1
 
-Settore di lavoro separato20
+Settore di lavoro separato21
 
 –
 
@@ -1764,7 +1762,7 @@ alle persone autorizzate
 
 5
 
-Camera di separazione22 per accedere
+Camera di separazione23 per accedere
 al settore di lavoro
 
 –
@@ -1804,7 +1802,7 @@ quella dei locali adiacenti
 
 8
 
-Filtraggio con HEPA23 dell’aria
+Filtraggio con HEPA24 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -1816,14 +1814,14 @@ lavoro
 
 +
 
-20
 21
 22
-
 23
-24
 
-21
+24
+25
+
+22
 
 17
 
@@ -1839,11 +1837,12 @@ emessa)
 (per
 l’aria
 immessa ed
-emessa)24
+emessa)25
 
 Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
 dagli altri settori.
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 Camera di separazione = L’accesso al settore controllato del laboratorio deve avvenire
 attraverso una camera di separazione. Il lato «pulito» di detta camera deve essere diviso
 dall’altro lato da un vestiario o da un locale docce e di preferenza separato da porte che
@@ -1965,12 +1964,12 @@ al minimo
 gli aerosol)
 (nell’edificio)
 
-25
+26
 
 (impedire
 gli aerosol)
 
-(nel laboratorio)26
+(nel laboratorio)27
 
 21
 
@@ -2016,17 +2015,18 @@ lavoro
 
 –
 
-25
+26
 
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
 laboratorio e che garantiscono un corrispondente livello di sicurezza.
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 
-26
-
 27
+
+28
 
 26
 
@@ -2059,7 +2059,7 @@ di uscire)
 
 +
 
-27
+28
 
 814.912
 
@@ -2137,8 +2137,9 @@ Livello di sicurezza
 Edificio
 1
 
-Costruzione solida con tetto impermeabile all’acqua e porte che si chiudono
-da sé e che possono essere bloccate
+Costruzione solida con tetto impermeabile all’acqua e porte che si
+chiudono da sé e che possono essere
+bloccate
 
 –
 
@@ -2150,7 +2151,7 @@ da sé e che possono essere bloccate
 
 2
 
-Settore di lavoro separato28
+Settore di lavoro separato29
 
 –
 
@@ -2159,16 +2160,17 @@ Settore di lavoro separato28
 +
 
 +
+
+–
+
++30
+
 +
 
 3
 
 Settore di lavoro sigillato in modo tale –
 da rendere possibile le fumigazioni
-
-–
-
-+29
 
 4
 
@@ -2195,13 +2197,28 @@ alle persone autorizzate
 
 +
 
-28
+6
+
+Accesso al settore di lavoro attraverso
+un locale separato con due porte
+che possono essere bloccate
+
+–
+
++25
+
++25
+
++
+
+29
 
 Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
 dagli altri settori.
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 
-29
+30
 
 27
 
@@ -2222,54 +2239,17 @@ Livello di sicurezza
 
 4
 
-+25
-
-+
-
-6
-
-Accesso al settore di lavoro attraverso
-un locale separato con due porte
-che possono essere bloccate
-
-–
-
-+25
-
-7
-
-Finestre o altri dispositivi per
-l’osservazione del settore di lavoro
-
-–
-
 –
 
 +25
 
 +
 
-8
-
-Pressione atmosferica del settore
-di lavoro mantenuta al di sotto di
-quella dei locali adiacenti
-
-–
-
 –
 
 +25
 
 +
-
-9
-
-Filtraggio con HEPA30 dell’aria
-immessa ed emessa dal settore di
-lavoro
-
-–
 
 –
 
@@ -2288,6 +2268,29 @@ emessa)
 
 +
 
+7
+
+Finestre o altri dispositivi per
+l’osservazione del settore di lavoro
+
+–
+
+8
+
+Pressione atmosferica del settore
+di lavoro mantenuta al di sotto di
+quella dei locali adiacenti
+
+–
+
+9
+
+Filtraggio con HEPA31 dell’aria
+immessa ed emessa dal settore di
+lavoro
+
+–
+
 (ridurre
 al minimo
 la fuoriuscita di
@@ -2300,7 +2303,7 @@ microrganismi)
 (per
 l’aria
 immessa
-ed emessa)31
+ed emessa)32
 
 Equipaggiamento
 10
@@ -2316,7 +2319,7 @@ Settore di lavoro con equipaggiamento proprio completo
 
 –
 
-+32
++33
 
 +
 
@@ -2359,15 +2362,32 @@ Autoclave
 
 +
 
-30
+15
+
+Docce
+
+–
+
+–
+
++1
+
++
+
 31
+32
 
 HEPA = High Efficiency Particulate Air.
 Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
 necessarie ulteriori misure di sicurezza per l’aria in uscita.
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
+oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
+permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
+laboratorio e che garantiscono un corrispondente livello di sicurezza.
 
-32
+33
+34
 
 28
 
@@ -2390,7 +2410,7 @@ pavimento)
 
 (impedire gli
 aerosol)
-(nel laboratorio)33
+(nel laboratorio)34
 
 (banco
 di lavoro,
@@ -2410,11 +2430,7 @@ Impiego confinato
 
 N.
 
-15
-
 Misure di sicurezza
-
-Docce
 
 Livello di sicurezza
 1
@@ -2424,14 +2440,6 @@ Livello di sicurezza
 3
 
 4
-
-–
-
-–
-
-+1
-
-+
 
 +
 
@@ -2453,7 +2461,7 @@ Guanti
 
 –
 
-+34
++35
 
 +
 
@@ -2495,7 +2503,7 @@ docce
 
 –
 
-+35
++36
 
 +
 
@@ -2539,16 +2547,12 @@ e parassiti
 
 +
 
-33
-
-oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
-permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
-laboratorio e che garantiscono un corrispondente livello di sicurezza.
-Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
-
-34
 35
+36
+
+Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 
 (tuta da
 laboratorio)
@@ -2634,7 +2638,7 @@ Impianto con animali separato
 
 I locali dove vengono tenuti animali
 devono essere separati da porte
-che possono essere bloccate36
+che possono essere bloccate37
 
 +
 
@@ -2660,7 +2664,12 @@ da rendere possibile le fumigazioni
 
 –
 
-+37
++38
+
++
+
+(pavimento
+e pareti)
 
 +
 
@@ -2691,7 +2700,7 @@ alle persone autorizzate
 
 7
 
-Camera di separazione38 per accedere
+Camera di separazione39 per accedere
 al settore di lavoro
 
 –
@@ -2715,24 +2724,20 @@ l’osservazione del settore di lavoro
 
 +
 
-36
 37
+38
 
 Locali in cui di norma vengono tenuti animali da riproduzione o da esperimento.
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 Camera di separazione = L’accesso al settore controllato del laboratorio deve avvenire
 attraverso una camera di separazione. Il lato «pulito» di detta camera deve essere diviso
 dall’altro lato da un vestiario o da un locale docce e di preferenza separato da porte che
 possono essere chiuse a chiave.
 
-38
+39
 
 30
-
-+
-
-(pavimento
-e pareti)
 
 814.912
 
@@ -2759,7 +2764,7 @@ Livello di sicurezza
 
 –
 
-+40
++41
 
 +
 
@@ -2781,7 +2786,7 @@ quella dei locali adiacenti
 
 10
 
-Filtraggio con HEPA39 dell’aria
+Filtraggio con HEPA40 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -2800,7 +2805,7 @@ emessa)
 
 (per l’aria
 immessa ed
-emessa)41
+emessa)42
 
 Equipaggiamento
 11
@@ -2852,7 +2857,7 @@ in materiale impermeabile all’acqua)
 
 15
 
-Isolatori muniti di filtro42 o locale
+Isolatori muniti di filtro43 o locale
 isolato
 
 –
@@ -2876,19 +2881,20 @@ aerosol
 
 +
 
-39
 40
+41
 
 HEPA = High Efficiency Particulate Air.
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
 necessarie ulteriori misure di sicurezza per l’aria in uscita.
 Isolatore = Contenitore trasparente nel quale gli animali sono tenuti all’interno o
 all’esterno di una gabbia; per animali di grossa taglia può essere necessario un locale
 isolato.
 
-41
 42
+43
 
 (banco
 di lavoro)
@@ -2963,7 +2969,7 @@ Livello di sicurezza
 
 –
 
-+44
++45
 
 +
 
@@ -2979,7 +2985,7 @@ Livello di sicurezza
 
 (nell’edificio)
 
-(nel laboratorio)43
+(nel laboratorio)44
 
 (nel laboratorio,
 autoclave
@@ -2997,7 +3003,7 @@ Guanti
 
 –
 
-+45
++46
 
 +
 
@@ -3045,16 +3051,17 @@ e sugli apparecchi contaminati
 
 +
 
-43
+44
 
 oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
 laboratorio e che garantiscono un corrispondente livello di sicurezza.
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 
-44
 45
+46
 
 32
 
@@ -3117,14 +3124,14 @@ Livello di sicurezza
 Edificio
 1
 
-Settore di lavoro separato46
+Settore di lavoro separato47
 
 2
 
 Settore di lavoro sigillato in modo tale –
 da rendere possibile le fumigazioni
 
-+47
++48
 
 3
 
@@ -3153,7 +3160,7 @@ alle persone autorizzate
 
 5
 
-Camera di separazione48 per accedere
+Camera di separazione49 per accedere
 al settore di lavoro
 
 –
@@ -3193,7 +3200,7 @@ quella dei locali adiacenti
 
 8
 
-Filtraggio con HEPA49 dell’aria
+Filtraggio con HEPA50 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -3205,11 +3212,12 @@ lavoro
 
 +
 
-46
+47
 
 Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
 dagli altri settori.
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 Camera di separazione = L’accesso al settore controllato del laboratorio deve avvenire
 attraverso una camera di separazione. Il lato «pulito» di detta camera deve essere diviso
 dall’altro lato da un vestiario o da un locale docce e di preferenza separato da porte che
@@ -3218,11 +3226,11 @@ HEPA = High Efficiency Particulate Air.
 Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
 necessarie ulteriori misure di sicurezza per l’aria in uscita.
 
-47
 48
-
 49
+
 50
+51
 
 (per l’aria
 emessa)
@@ -3232,7 +3240,7 @@ immessa)
 
 (per l’aria
 immessa ed
-emessa)50
+emessa)51
 
 33
 
@@ -3318,7 +3326,7 @@ una contaminazione dell’aria
 
 –
 
-+51
++52
 
 +47
 
@@ -3391,17 +3399,34 @@ gli aerosol)
 
 +
 
-51
+18
 
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Autoclave
+
++
+
++
+
++
+
++
+
+52
+
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 
 34
 
 (banco
 di lavoro)
 
+(disponibile)
+
 (banco
 di lavoro)
+
+(nell’edificio)
 
 (banco
 di lavoro e
@@ -3409,6 +3434,8 @@ pavimento)
 
 (impedire
 gli aerosol)
+
+(nel laboratorio)53
 
 (banco
 di lavoro,
@@ -3419,6 +3446,10 @@ pareti)
 (impedire
 gli aerosol)
 
+(nel laboratorio,
+autoclave
+ad attraversamento)
+
 814.912
 
 Impiego confinato
@@ -3427,16 +3458,12 @@ N.
 
 Misure di sicurezza
 
-18
-
-Autoclave
+Livello di sicurezza
+1
 
 19
 
 Esigenze relative alla tenuta stagna
-
-Livello di sicurezza
-1
 
 2
 
@@ -3458,33 +3485,16 @@ Livello di sicurezza
 
 +
 
-+
-
-+
-
-+
-
-+
-
-(disponibile)
-
 –
-
-(nell’edificio)
 
 (ridurre
 al minimo
 la fuoriuscita di organismi)
 
-(nel laboratorio)52
-
 (impedire la
 fuoriuscita
 di organismi)
 
-(nel laboratorio,
-autoclave
-ad attraversamento)
 (impedire la
 fuoriuscita
 di organismi)
@@ -3504,7 +3514,7 @@ uscire dal settore di lavoro
 
 –
 
-+53
++54
 
 +
 
@@ -3514,7 +3524,7 @@ Guanti
 
 –
 
-+54
++55
 
 +
 
@@ -3578,19 +3588,40 @@ docce
 
 +
 
-52
+27
+
+Inattivazione dei microrganismi
+nel materiale contaminato, nei rifiuti
+e sugli apparecchi contaminati,
+compresa l’inattivazione dei liquidi di
+processo prima della fornitura
+definitiva
+
+–
+
++
+
++
+
++
+
+53
 
 oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
 laboratorio e che garantiscono un corrispondente livello di sicurezza.
-Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale competente lo autorizza (art. 19).
+Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
+competente lo autorizza (art. 19).
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 
-53
 54
+55
 
 (tuta da
 laboratorio)
+
+(eliminazione non
+dannosa)
 
 (tuta da
 laboratorio)
@@ -3622,54 +3653,19 @@ di organismi)
 
 814.912
 
-N.
-
-27
-
-36
-
-Misure di sicurezza
-
-Inattivazione dei microrganismi
-nel materiale contaminato, nei rifiuti
-e sugli apparecchi contaminati,
-compresa l’inattivazione dei liquidi di
-processo prima della fornitura
-definitiva
-
 Protezione dell'equilibrio ecologico
 
-Livello di sicurezza
-1
-
-2
-
-3
-
-4
-
-–
-
-+
-
-+
-
-+
-
-(eliminazione non
-dannosa)
-
-Impiego confinato
-
-814.912
 Allegato 5
 
 Modifica del diritto vigente
-1. Ordinanza del 19 ottobre 198855 concernente l’esame dell’impatto sull’ambiente
+1. Ordinanza del 19 ottobre 198856 concernente l’esame dell’impatto
+sull’ambiente
 Allegato
 N. 80.8
 ...
-2. Ordinanza del 27 febbraio 199156 sulla protezione contro gli incidenti rilevanti
+
+2. Ordinanza del 27 febbraio 199157 sulla protezione contro gli incidenti
+rilevanti
 Art. 1 cpv. 2 lett. b nonché cpv. 3 e 5
 ...
 Art. 5 cpv. 1 lett. c
@@ -3684,20 +3680,21 @@ Allegato 3.2 periodo introduttivo e lett. e ed f
 ...
 Allegato 4.2 cifra 1 cpv. 3 secondo periodo
 ...
-Allegato 4.2 cifra 22 primo trattino e primo asterisco
-...
-55
+
 56
+57
 
-RS 814.011. La modificazione qui appresso è inserita nell’O menzionata.
-RS 814.012. Le modificazioni qui appresso sono inserite nell’O menzionata.
+36
 
-37
+RS 814.011. La modifica qui appresso è inserita nell’O menzionata.
+RS 814.012. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+Impiego confinato
 
 814.912
 
-Protezione dell'equilibrio ecologico
-
+Allegato 4.2 cifra 22 primo trattino e primo asterisco
+...
 Allegato 4.2 cifra 23 secondo trattino e primo asterisco
 Abrogati
 Allegato 4.2 cifra 24 primo trattino
@@ -3705,4 +3702,10 @@ Abrogato
 Allegato 4.2 cifra 25
 ...
 
+37
+
+814.912
+
 38
+
+Protezione dell'equilibrio ecologico
