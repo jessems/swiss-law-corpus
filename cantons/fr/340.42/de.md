@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.42"
 title: "Reglement betreffend das Amt für Bewährungshilfe"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/28812/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6100"
 format: "pdf"
 ---
@@ -31,24 +31,22 @@ auf Antrag der Direktion der Justiz, der Gemeinden und Pfarreien,
 beschliesst:
 Art. 1
 1 In Ausführung der Bestimmungen des Strafgesetzbuches, insbesondere
-der Artikel 47 und 379, wird ein Amt für Bewährungshilfe geschaffen.
+der Artikel 93, 95 und 376, wird ein Amt für Bewährungshilfe geschaffen.
 2 Es besteht mindestens aus einem Dienstchef und einem Adjunkten.
 3 Es untersteht der Sicherheits- und Justizdirektion und übt seine
 Befugnisse unter Vorbehalt jener des Untersuchungsrichters und des
 Oberamtmannes aus.
-4 ...
+4…
 Art. 2
 1 Bezüglich der im Kanton Freiburg Verurteilten hat das Amt für
 Bewährungshilfe namentlich folgende Aufgaben:
-
+a) …
 1
 
-Schutzaufsichtsamt – R
+Amt für Bewährungshilfe – R
 
 340.42
 
-a) die Fürsorger im Sinne des Artikels 379 Ziff. l Abs. 2 des
-Strafgesetzbuches zu bezeichnen;
 b) jene, die der Schutzaufsicht obligatorisch unterstellt sind, moralisch
 und materiell zu unterstützen und ihnen hauptsächlich Unterkunft und
 Arbeit zu beschaffen, nachdem es, nötigenfalls, ihre Entlassung
@@ -58,43 +56,41 @@ Unterstützung zu gewähren;
 d) den Vollzug von Strafen in der Form der gemeinnützigen Arbeit
 gemäss der Spezialgesetzgebung zu organisieren und zu
 beaufsichtigen.
-2 Es arbeitet gemäss Artikel 379 des Strafgesetzbuches mit den Ämtern für
-Bewährungshilfe der anderen Kantone zusammen.
+2 Es arbeitet mit den Ämtern für Bewährungshilfe der anderen Kantone
+zusammen.
 3 Das Amt für Bewährungshilfe arbeitet mit anderen kantonalen Ämtern
 zusammen wie dem Kantonalen Sozialamt, dem Jugendamt, dem Amt für
 den Arbeitsmarkt und dem Psychosozialen Dienst.
 4 Der Dienstchef und sein Adjunkt sind ermächtigt, Vormundschaften von
 Verurteilten zu übernehmen.
 Art. 3
-Der vom Amt für Bewährungshilfe bezeichnete Fürsorger hat das Amt auf
-Ersuchen zu informieren.
+…
 Art. 4
 1 Unter Vorbehalt der Befugnisse des Psychosozialen Dienstes besorgt das
-Amt für Bewährungshilfe den Sozialdienst im Zentralgefängnis und in den
-Bezirksgefängnissen.
+Amt für Bewährungshilfe den Sozialdienst in den Gefängnissen.
 2 Es nimmt so bald als möglich Kontakt mit den Verurteilten auf.
 3 Während des Strafvollzugs steht das Amt für Bewährungshilfe in
-Verbindung mit dem Verurteilten und seiner Familie.
+Verbindung mit dem Verurteilten und seinen Angehörigen.
 Art. 5
 1 Die Strafvollzugsbehörde setzt das Amt für Bewährungshilfe über die
 Inhaftierungsfälle in Kenntnis, wenn dieser Freiheitsentzug die
 Berufstätigkeit wesentlich beeinträchtigen könnte.
 2 Sobald ein Urteil, das eine Schutzaufsicht anordnet, vollstreckbar wird,
 stellt die Gerichtsschreiberei dem Amt für Bewährungshilfe davon ein
+Doppel zu. Auf Ersuchen stellt die Gerichtsschreiberei dem Amt für
+Bewährungshilfe die Gerichtsakten für einige Tage zur Verfügung.
 
 2
 
-Schutzaufsichtsamt – R
+Amt für Bewährungshilfe – R
 
 340.42
 
-Doppel zu. Auf Ersuchen stellt die Gerichtsschreiberei dem Amt für
-Bewährungshilfe die Gerichtsakten für einige Tage zur Verfügung.
 Art. 6
-Unter Vorbehalt von Sonderfällen haben der Dienstchef und sein Adjunkt
-freien Zutritt zu den Anstalten von Bellechasse, zum Zentralgefängnis, zu
-den Bezirksgefängnissen, um sich unter Ausschluss von Dritten mit den
-Verurteilten zu unterhalten.
+Unter Vorbehalt von Sonderfällen haben der Amtsvorsteher und sein
+Adjunkt freien Zutritt zu den Anstalten von Bellechasse und zu den
+Gefängnissen, um sich unter Ausschluss von Dritten mit den Verurteilten
+zu unterhalten.
 Art. 7
 1 Sofern es die Untersuchungsbehörde für nötig erachtet, setzt sie das Amt
 für Bewährungshilfe über die Fälle von Untersuchungshaft in Kenntnis.
