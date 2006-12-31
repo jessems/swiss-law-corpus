@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "177.200"
 title: "Legge sugli onorari dei magistrati"
 lang: "it"
-version: "2006-07-21"
-source: "https://www.lexfind.ch/tolv/121190/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/121206/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21920"
 format: "pdf"
 ---
+
+2.5.3.5: L sugli onorari dei magistrati - 14 maggio 1973
 
 2.5.3.5
 Legge
@@ -18,7 +20,8 @@ DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 16 giugno 1972 n. 1836 del Consiglio di Stato,
 d e c r e t a :
 Onorario dei magistrati
-Art. 11)
+[1]
+Art. 1
 L’onorario dei magistrati è calcolato sulla base delle seguenti percentuali dello stipendio
 massimo previsto per i funzionari iscritti alla 39a classe d’organico, escluso l’aumento straordinario dell’art.
 7a, cpv. 1, lett. a) della legge stipendi:
@@ -28,31 +31,41 @@ massimo previsto per i funzionari iscritti alla 39a classe d’organico, escluso
 125%
 3. Procuratore pubblico generale e Procuratori pubblici
 123%
-4. Pretori, Presidente della Pretura penale, Presidente del
-Tribunale di espropriazione e Magistrato dei minorenni
+4. Pretori, Presidente della Pretura penale,
+Giudice dell’applicazione della pena,
+Presidente del Tribunale di espropriazione
+[2]
+e Magistrato dei minorenni
 118,5%
 5. Sostituti Procuratori pubblici
 100%
-6. Sostituto magistrato dei minorenni2)3)
+[3] [4]
+6. Sostituto magistrato dei minorenni
 100%
 Indennità per viaggi di servizio
-Art. 1a4) I magistrati che viaggiano per ragioni di servizio ricevono le indennità previste per i dipendenti
+[5]
+Art. 1a
+I magistrati che viaggiano per ragioni di servizio ricevono le indennità previste per i dipendenti
 dello Stato, con diritto, per l’indennità di viaggio, al costo del biglietto di I. classe in ferrovia e in battello.
 Indennità al presidente
 1
 Art. 2
 Il presidente del Tribunale di appello, il presidente dell’uﬃcio del giudice dell’istruzione e
-dell’arresto e il presidente della Pretura penale ricevono un’indennità annua di fr. 2000.--.5)
+[6]
+dell’arresto e il presidente della Pretura penale ricevono un’indennità annua di fr. 2000.--.
 Indennità supplementari
 2Il procuratore pubblico generale riceve un’indennità annua di fr. 8000.--, non assicurabile alla Cassa
 pensioni. L’indennità sarà adeguata sulla base della Legge e del DE sull’indennità di rincaro e di eventuali
-altre rivalutazioni stabilite per gli onorari dei magistrati.6)
+[7]
+altre rivalutazioni stabilite per gli onorari dei magistrati.
 Indennità ai supplenti
+[8]
 1
-Art. 37)
-I supplenti del Tribunale di appello, il supplente del Magistrato dei minorenni, i membri del
-Consiglio per i minorenni e i loro supplenti hanno diritto, oltre al rimborso delle spese di trasferta, ad una
-diaria di fr. 400.-- per ogni giornata di lavoro e di fr. 200.-- per ogni mezza giornata.
+Art. 3
+I supplenti del Tribunale di appello, il supplente del giudice dell’applicazione della pena, i
+membri del Consiglio per i minorenni e i loro supplenti hanno diritto, oltre al rimborso delle spese di
+[9]
+trasferta, ad una diaria di fr. 400.-- per ogni giornata di lavoro e di fr. 200.-- per ogni mezza giornata.
 2
 Se liberi professionisti, riscuotono una diaria di fr. 800.-- rispettivamente di fr. 400.-- per ogni mezza
 giornata.
@@ -63,15 +76,19 @@ Le disposizioni di cui al presente articolo si applicano per analogia ai membri 
 notarile, delle Commissioni esaminatrici in materia di avvocatura e di notariato, ai membri del Consiglio
 della magistratura che non ricoprono la carica di magistrato, nonché ai membri della Commissione di
 esperti indipendenti, preposta all’esame e al preavviso delle candidature per l’elezione dei magistrati di
-nomina parlamentare. 8)
+[10]
+nomina parlamentare.
 Compenso ai giudici di pace
-Art. 49)
+[11]
+Art. 4
 I Giudici di pace ricevono le seguenti indennità annue, in base al numero degli abitanti del
 proprio circolo, secondo i risultati dell’ultimo censimento federale della popolazione:
 fino a
 5 000
 abitanti
-fr. 7 500.5 001 10 000
+fr. 7 500.-
+
+5 001 10 000
 abitanti
 fr. 9 500.10 001 15 000
 abitanti
@@ -83,13 +100,16 @@ abitanti
 fr. 23 500.I supplenti dei Giudici di pace nei circoli con una popolazione inferiore ai 10 000 abitanti ricevono
 un’indennità annua di fr. 1000.-; in quelli da 10 000 a 20 000 abitanti fr. 1900.-; in quelli con oltre 20 000 fr.
 2800.-. Il Consiglio di Stato può concedere indennità straordinarie ai supplenti dei Giudici di pace se
-
 giustificate dalla particolare intensità e durata dell’attività svolta.
 Indennità di rincaro
-Art. 4a10) Ai giudici di pace e ai loro supplenti è accordata ogni anno una indennità di rincaro da calcolare
-secondo i criteri valevoli per gli impiegati dello Stato e da versare alla fine dell’anno.
+[12]
+Art. 4a
+Ai giudici di pace e ai loro supplenti è accordata ogni anno una indennità di rincaro da
+calcolare secondo i criteri valevoli per gli impiegati dello Stato e da versare alla fine dell’anno.
 Gratificazione per anzianità di carica
-Art. 4b11) A partire dal quindicesimo anno di attività e, sucessivamente, ogni cinque anni, ai Giudici di
+[13]
+Art. 4b
+A partire dal quindicesimo anno di attività e, sucessivamente, ogni cinque anni, ai Giudici di
 pace e ai supplenti dei Giudici di pace può essere accordata una gratiﬁcazione pari a un decimo
 dell’indennità annua.
 Compensi agli assessori giurati
@@ -105,17 +125,23 @@ Gli onorari stabiliti da questa legge escludono qualsiasi altro emolumento, inde
 partecipazione non prevista da una legge.
 Art. 7
 
-...12)
+...
+
+[14]
 
 Diritto applicabile
-1Le norme contenute nella legge sul personale dello Stato sono applicabili ai magistrati
 Art. 8
-indicati all’art. 1 in quanto riguardano:13)
+
+1Le norme contenute nella legge sul personale dello Stato sono applicabili ai magistrati
+
+[15]
+indicati all’art. 1 in quanto riguardano:
 a)
 l’orario d’uﬃcio, le assenze per malattie, infortunio, servizio militare e la corrisponsione dal relativo
 stipendio;
 b) le indennità per economia domestica e per ﬁgli, le indennità ai superstiti e le gratiﬁcazioni per anzianità
-di servizio;14)
+[16]
+di servizio;
 c) l’assicurazione contro gli infortuni professionali e non professionali;
 d) le modalità di pagamento dell’onorario.
 2L’epoca della nomina, la durata della carica, le attribuzioni, nonché le norme disciplinari applicabili ai
@@ -129,7 +155,9 @@ Art. 10
 I magistrati non hanno diritto a indennità particolari a causa delle modiﬁcazioni delle funzioni o
 degli oneri introdotti in forma di legge.
 Indennità di uscita per mancata rielezione
-Art. 10a15) 1In caso di mancata rielezione, il magistrato ha diritto a un’indennità di uscita.
+[17] 1
+Art. 10a
+In caso di mancata rielezione, il magistrato ha diritto a un’indennità di uscita.
 2L’indennità corrisponde a tante volte l’ultimo onorario mensile, compresa l’indennità per economia
 domestica, quanti sono gli anni interi di funzione prestata.
 3Se la durata in carica è di almeno 15 anni e il magistrato ha compiuto 45 anni, anziché alle prestazioni del
@@ -137,18 +165,18 @@ precedente capoverso, questi ha diritto ad una rendita corrispondente al 2% dell
 Cassa pensioni per ogni anno di funzione prestata, ritenuto un massimo del 60%. La rendita è aumentata di
 un importo uguale a quello previsto dagli art. 25 cpv. 2 e 27 cpv. 2 LCP e viene versata ﬁno al compimento
 di 60 anni.
+
 Norme abrogative
 Art. 11
 La presente legge abroga quella del 9 novembre 1954 sugli onorari dei magistrati dell’Ordine
 giudiziario e ogni altra disposizione incompatibile.
 Norma transitoria
-Art. 11a16) 1Ai procuratori pubblici in carica non viene in nessun caso ridotto l’onorario percepito prima
+[18] 1
+Art. 11a
+Ai procuratori pubblici in carica non viene in nessun caso ridotto l’onorario percepito prima
 dell’istituzione del Ministero pubblico uniﬁcato; ciò vale anche dopo la scadenza del loro eventuale mandato
 di Procuratore pubblico generale. In tutti i casi l’intero onorario è assicurabile alla Cassa pensioni.
-
-2In
-
-caso di nomina quale Procuratore pubblico generale di un Procuratore pubblico in carica prima
+2In caso di nomina quale Procuratore pubblico generale di un Procuratore pubblico in carica prima
 dell’istituzione del Ministero pubblico uniﬁcato, l’indennità di cui al precedente art. 2 cpv. 2 ammonta a fr.
 2500.-.
 Entrata in vigore
@@ -159,59 +187,47 @@ Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra in vigore con e
 
 Pubblicata nel BU 1973, 101.
 
-Note:
-1)
-Art. modiﬁcato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128; precedenti modiﬁche:
-BU 1973, 105; BU 1986, 10; BU 1987, 376; BU 1991, 216; BU 1992, 349; BU 2000, 282.
-2)
+[1]
 
+Art. modiﬁcato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128; precedenti modiﬁche: BU 1973, 105;
+BU 1986, 10; BU 1987, 376; BU 1991, 216; BU 1992, 349; BU 2000, 282.
+[2]
+Cifra modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 12.
+[3]
 Cifra introdotta dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 280.
-
-3)
+[4]
 Norma transitoria (BU 2006, 280)
 Il magistrato dei minorenni supplente resta in carica fino alla scadenza del suo mandato.
-4)
-Numero dell’art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297;
-introdotto dalla L 24.11.1987 - BU 1987, 376.
-5)
-Cpv. modiﬁcato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128; precedente modiﬁca:
-BU 1992, 349.
-6)
-
+[5]
+Numero dell’art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; introdotto dalla L
+24.11.1987 - BU 1987, 376.
+[6]
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128; precedente modifica: BU 1992, 349.
+[7]
 Cpv. introdotto dalla L 17.12.1990; in vigore dal 25.6.1991 - BU 1991, 216.
-
-7)
-
+[8]
 Art. modificato dalla L 26.6.2000; in vigore dal 25.8.2000 - BU 2000, 285.
-
-8)
-
+[9]
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 12.
+[10]
 Cpv. modificato dalla L 16.9.2002; in vigore dall’8.11.2002 - BU 2002, 374.
-
-9)
-Art. modiﬁcato dalla L 9.3.1987; in vigore dal 1.1 1987 - BU 1987, 105; precedente modiﬁca:
-BU 1975, 87.
-10)
-Numero dell’art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297;
-introdotto dalla L 24.2.1975 - BU 1975, 87.
-11)
-Numero dell’art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297;
-introdotto dalla L 9.3.1987 - BU 1987, 105.
-12)
-1995, 252.
-13)
-
-Art. abrogato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU
-
+[11]
+Art. modificato dalla L 9.3.1987; in vigore dal 1.1 1987 - BU 1987, 105; precedente modifica: BU 1975, 87.
+[12]
+Numero dell’art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; introdotto dalla L
+24.2.1975 - BU 1975, 87.
+[13]
+Numero dell’art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; introdotto dalla L
+9.3.1987 - BU 1987, 105.
+[14]
+Art. abrogato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 252.
+[15]
 Frase modificata dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-
-14)
-Lett. modiﬁcata dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; precedente
-modificata: BU 1987, 376.
-15)
-
+[16]
+Lett. modiﬁcata dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; precedente modiﬁcata: BU
+1987, 376.
+[17]
 Art. introdotto dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297.
-
-16)
-Numero dell’art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297;
-introdotto dalla L 17.12.1990 - BU 1991, 216.
+[18]
+Numero dell’art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; introdotto dalla L
+17.12.1990 - BU 1991, 216.
