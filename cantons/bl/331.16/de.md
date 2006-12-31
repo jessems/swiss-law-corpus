@@ -3,15 +3,15 @@ jurisdiction: "BL"
 number: "331.16"
 title: "Verordnung zur Quellensteuer"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/9893/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/9894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2744"
 format: "pdf"
 ---
 
-1
-
 331.16
+
+1
 
 Verordnung
 zur Quellensteuer
@@ -20,45 +20,50 @@ Vom 6. September 1994
 GS 31.699
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf die §§ 68a–s des
-Gesetzes vom 7. Februar 19741 in der Fassung vom 28. Mai 1990 2 über die
+Gesetzes vom 7. Februar 1974 1 in der Fassung vom 28. Mai 1990 2 über die
 Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz), beschliesst:
-
 Erster Abschnitt: Natürliche Personen mit steuerrechtlichem
 Wohnsitz oder Aufenthalt in der Schweiz
 §1
 Steuertarife für Arbeitnehmerinnen und Arbeitnehmer
-1
 Der Steuerabzug an der Quelle richtet sich nach den im Anhang3 wiedergegebenen Tarifen für:
 a. alleinstehende Steuerpflichtige mit Kirchensteuer (Tarif A+);
 b. alleinstehende Steuerpflichtige ohne Kirchensteuer (Tarif A–);
-c. in ungetrennter Ehe lebende und ihnen nach § 34 Absatz 1 Buchstabe b. des
-Steuer- und Finanzgesetzes gleichgestellte Steuerpflichtige mit Kirchensteuer
-(Tarif B+);4
-d. in ungetrennter Ehe lebende und ihnen nach § 34 Absatz 1 Buchstabe b. des
-Steuer- und Finanzgesetzes gleichgestellte Steuerpflichtige ohne Kirchensteuer (Tarif B-);5
-e. Ehegatten, die beide hauptberuflich in der Schweiz erwerbstätig sind, mit
-Kirchensteuer (Tarif C+);
-f. Ehegatten, die beide hauptberuflich in der Schweiz erwerbstätig sind, ohne
-Kirchensteuer (Tarif C–);
-g. im Nebenerwerb tätige Steuerpflichtige.
+c. in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebende und ihnen nach § 34 Absatz 1 Buchstabe b. des Steuergesetzes gleichgestellte Steuerpflichtige mit Kirchensteuer (Tarif B+);4
+d. in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebende und ihnen nach § 34 Absatz 1 Buchstabe b. des Steuergesetzes gleichgestellte Steuerpflichtige ohne Kirchensteuer (Tarif B-);5
+e. Ehegatten oder in eingetragener Partnerschaft lebende Personen, die beide
+hauptberuflich in der Schweiz erwerbstätig sind, mit Kirchensteuer (Tarif
+C+);6
+f. Ehegatten oder in eingetragener Partnerschaft lebende Personen, die beide
+hauptberuflich in der Schweiz erwerbstätig sind, ohne Kirchensteuer (Tarif
+C–);7
+
+1
 
 1
 2
 3
 4
 5
+6
+7
 
 GS 25.427, SGS 331
 GS 30.427, SGS 331
 Wird in der Gesetzessammlung nicht publiziert. Er kann auf der kantonalen Steuerverwaltung bezogen werden.
-Fassung vom 9. Dezember 2002 (GS 34.734), in Kraft seit 1. Januar 2003.
-Fassung vom 9. Dezember 2002 (GS 34.734), in Kraft seit 1. Januar 2003.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 
-70 - 1.1.2003
-
-2
+78 - 1.1.2007
 
 331.16
+
+2
+g.
+
+im Nebenerwerb tätige Steuerpflichtige.
 
 2
 
@@ -94,32 +99,28 @@ Versicherten ausrichtet, unter Vorbehalt von Absatz 3.
 3
 Zum Satz von 9% der Bruttoleistungen werden Taggelder und übrige Ersatzeinkünfte an der Quelle besteuert, welche der Versicherer nicht nach Massgabe des
 versicherten Verdienstes ausrichtet oder die neben ein allfälliges Erwerbseinkommen treten können.1
+
 §3
 Nachträgliche ordentliche Veranlagung
-1
 Übersteigen die Bruttoeinkünfte in einem Kalenderjahr 120 000 Fr., so werden
 für dieses und die folgenden Jahre bis zum Ende der Quellensteuerpflicht nachträgliche Veranlagungen im ordentlichen Verfahren gemäss § 68h Absatz 2 des
 Steuer- und Finanzgesetzes durchgeführt. Die an der Quelle abgezogenen
 Steuern werden zinslos angerechnet. Die ordentliche Veranlagung wird auch
 beibehalten, wenn die vorerwähnte Limite vorübergehend oder dauernd wieder
-unterschritten wird.
+
+1
+
 1
 
 Fassung vom 5. November 1996 (GS 32.615), in Kraft seit 1. Januar 1997.
 
-3
-
 331.16
 
-4
+3
 
+unterschritten wird.
 2
-
 Der Arbeitgeber ist verpflichtet, die betreffenden Steuerpflichtigen der kantonalen Steuerverwaltung zu melden.
-
-Zweiter Abschnitt: Natürliche und juristische Personen ohne
-steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
-
 §4
 Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
 Erhält eine bisher an der Quelle besteuerte Person die Niederlassungsbewilligung, so wird sie ab Beginn des folgenden Monats im ordentlichen Verfahren
@@ -127,50 +128,59 @@ veranlagt.
 2
 Heiratet eine bisher an der Quelle besteuerte Person eine Person mit Schweizer
 Bürgerrecht oder mit Niederlassungsbewilligung, so wird sie ab Beginn des
-folgenden Monats im ordentlichen Verfahren veranlagt.
+folgenden Monats im ordentlichen Verfahren veranlagt. Die gleiche Folge hat die
+Eintragung einer Partnerschaft1 .
 3
 Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem
 Ehepartner mit Schweizer Bürgerrecht oder Niederlassungsbewilligung löst für
 eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne
-Niederlassungsbewilligung ab Beginn des folgenden Monats wieder die Besteuerung an der Quelle aus.
-
-§8
-
+Niederlassungsbewilligung ab Beginn des folgenden Monats wieder die Besteuerung an der Quelle aus. Die gleiche Folge haben die gerichtliche Auflösung sowie
+die tatsächliche oder rechtliche Trennung bei eingetragener Partnerschaft2 .
 1
 
 §5
 Ordentliche Veranlagung bei Vergütungen aus dem Ausland
 Erhält der Steuerpflichtige die Vergütungen von einem Leistungsschuldner im
-Ausland und werden diese nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen, so wird er im ordentlichen Verfahren veranlagt.
+Ausland und werden diese nicht von einer Betriebsstätte oder einer festen
+Einrichtung in der Schweiz getragen, so wird er im ordentlichen Verfahren veranlagt.
 §6
 Nebenerwerb
+1
 Der Nebenerwerb wird mit einem Einheitssatz von 9% des Bruttolohnes für die
-Staats- und Gemeindesteuer besteuert.1
+Staats- und Gemeindesteuer besteuert.3
 2
 Der Nebenerwerbstarif (Tarif D) wird angewendet, wenn die wöchentliche
-Arbeitszeit weniger als 15 Stunden pro Woche und das monatliche Bruttoeinkommen weniger als 2000 Fr. betragen.2
+Arbeitszeit weniger als 15 Stunden pro Woche und das monatliche Bruttoeinkommen weniger als 2000 Fr. betragen.4
 3
 Werden Haupt- und Nebenerwerbstätigkeit im gleichen Betrieb ausgeübt, ist der
 Nebenerwerb zusammen mit dem Haupterwerb in der betreffenden Zahltagsperiode zu besteuern.
-1
-
 §7
 
 Schuldzinsen, Alimente, Beiträge an die gebundene
 Selbstvorsorge
-Weist die an der Quelle besteuerte Person nach, dass sie Schuldzinsen, Alimente, Beiträge an die gebundene Selbstvorsorge zu bezahlen hat, erfolgt eine
-anteilsmässige Rückerstattung der abgezogenen Steuer. Für Rückerstattungen
-ist die kantonale Steuerverwaltung zuständig.
-
-1
+Weist die an der Quelle besteuerte Person nach, dass sie Schuldzinsen, Alimen1
 2
+3
+4
 
+Ergänzung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Ergänzung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Fassung vom 5. November 1996 (GS 32.615), in Kraft seit 1. Januar 1997.
 Fassung vom 28. November 2000 (GS 33.1416), in Kraft seit 1. Januar 2001.
 
-70 - 1.1.2003
+78 - 1.1.2007
+
+4
 
 331.16
+
+te, Beiträge an die gebundene Selbstvorsorge zu bezahlen hat, erfolgt eine
+anteilsmässige Rückerstattung der abgezogenen Steuer. Für Rückerstattungen
+ist die kantonale Steuerverwaltung zuständig.
+
+Zweiter Abschnitt: Natürliche und juristische Personen ohne
+steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+§8
 
 Künstlerinnen, Künstler, Sportlerinnen, Sportler, Referentinnen
 und Referenten
@@ -196,11 +206,11 @@ von
 3000 Fr.
 18%
 4
+
 Als Tageseinkünfte gelten die Einkünfte gemäss § 68l des Steuer- und Finanzgesetzes, aufgeteilt auf die Auftritts- und Probetage.
 5
 Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer
-zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen
-pro Kopf berechnet.
+zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
 §9
 
 Im Ausland wohnhafte Empfängerinnen und Empfänger von
@@ -219,12 +229,13 @@ Die Steuer beträgt 10,5% der Bruttoeinkünfte.
 2
 Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem anderen
 Vertragsstaat zusteht, so hat sich der Schuldner der steuerbaren Leistung den
-ausländischen Wohnsitz der Empfängerin oder des Empfängers schriftlich bestätigen zu lassen und diesen periodisch zu überprüfen.
-
-5
 
 331.16
 
+5
+
+ausländischen Wohnsitz der Empfängerin oder des Empfängers schriftlich
+bestätigen zu lassen und diesen periodisch zu überprüfen.
 § 11
 
 Im Ausland wohnhafte Empfängerinnen und Empfänger von
@@ -246,6 +257,7 @@ a. innerhalb von drei Jahren seit deren Fälligkeit einen entsprechenden Antrag
 stellt und
 b. dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung
 Kenntnis hat.
+
 § 12
 
 Arbeitnehmerinnen und Arbeiter bei internationalen
@@ -258,29 +270,17 @@ Kanton erhalten, sind hierfür quellensteuerpflichtig.
 2
 Besitzen diese Arbeitnehmerinnen und Arbeiternehmer eine 120-Tage-Bewilligung, so sind sie für die in diesem Zeitraum erhaltenen Vergütungen quellensteuerpflichtig.
 
-Dritter Abschnitt: Gemeinsame Bestimmungen
-§ 13
-Bezugsminima
-Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte
-weniger betragen als:
-300 Fr. insgesamt pro Schuld- bei Künstlerinnen und Künstlern, Sportlerinnen
-ner der steuerbaren Leistung: und Sportlern, Referentinnen und Referenten
-300 Fr. im Kalenderjahr:
-bei Verwaltungsrätinnen und Verwaltungsräten
-
-1
-
-Fassung vom 18. Dezember 2001 (GS 34.358), in Kraft seit 1. Januar 2002.
-
-70 - 1.1.2003
-
-6
-
 331.16
 
+6
+300 Fr. insgesamt pro Schuldner der steuerbaren Leistung:
+300 Fr. im Kalenderjahr:
 300 Fr. im Kalenderjahr:
 1000 Fr. im Kalenderjahr:
 
+bei Künstlerinnen und Künstlern, Sportlerinnen
+und Sportlern, Referentinnen und Referenten
+bei Verwaltungsrätinnen und Verwaltungsräten
 bei Hypothekargläubigerinnen und
 Hypothekargläubigern
 bei Renten
@@ -289,14 +289,13 @@ bei Renten
 Bezugsprovision
 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung bei der
 Steuererhebung eine Entschädigung von 4% des abgezogenen Steuerbetrages.
-§ 14a1
+§ 14a 1
 Meldepflicht der Arbeitgeber
 Arbeitgeber haben die Beschäftigung von Staatsangehörigen der Mitgliedstaaten
 der Europäischen Gemeinschaft (EG) und der Europäischen Freihandelsassoziation (EFTA) der zuständigen Steuerbehörde innert acht Tagen ab Stellenantritt
 auf dem hierfür vorgesehenen Formular zu melden.
 § 15
 Örtliche Zuständigkeit
-1
 Unter Vorbehalt von Absatz 3 hat der Schuldner der steuerbaren Leistung alle
 Steuerabzüge nach den Tarifen und Weisungen seines Wohnsitz-, Sitz- oder
 Betriebsstättekantons vorzunehmen und diesem gleichen Kanton abzuliefern.
@@ -306,35 +305,50 @@ Kanton weiter.
 Im Einvernehmen mit den beteiligten Kantonen kann der Schuldner der steuerbaren Leistung in den Fällen nach Absatz 1, zweiter Satz, die Steuer nach dem
 Tarif des zuständigen Kantons erheben und sie direkt diesem Kanton abliefern.
 3
-Die vom ausserkantonalen Schuldner abgezogene und überwiesene Steuer wird
-an die nach dem Tarif des zuständigen Kantons geschuldete Steuer angerechnet.
+Die vom ausserkantonalen Schuldner abgezogene und überwiesene Steuer
+wird an die nach dem Tarif des zuständigen Kantons geschuldete Steuer angerechnet.
 4
 Dem Steuerpflichtigen werden zuviel bezogene Steuern zinslos zurückerstattet;
 zuwenig bezogene Steuern werden von diesem zinslos nachgefordert.
 5
 Nachbezug und Rückerstattung erfolgen durch die kantonale Steuerverwaltung
 direkt beim Steuerpflichtigen.
+1
+
+Dritter Abschnitt: Gemeinsam e Bestimmungen
+§ 13
+Bezugsminima
+Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte
+weniger betragen als:
+
 § 16
 Fälligkeit der Steuer
 Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Die Steuer ist
 ungeachtet allfälliger Einwände (§ 121b des Steuer- und Finanzgesetzes) oder
 Lohnpfändungen zu erheben.
-§ 17
-Rückerstattung
-Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen (§ 121c Absatz 2 des Steuer- und Finanzgesetzes) und hierüber
+
 1
+
+1
+
+Fassung vom 18. Dezember 2001 (GS 34.358), in Kraft seit 1. Januar 2002.
+
+78 - 1.1.2007
 
 Ergänzung vom 9. Dezember 2002 (GS 34.734), in Kraft seit 1. Januar 2003.
 
-7
-
 331.16
 
+7
+
+§ 17
+Rückerstattung
+Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen (§ 121c Absatz 2 des Steuer- und Finanzgesetzes) und hierüber
 bereits mit der zuständigen Steuerbehörde abgerechnet, so kann diese den
 Differenzbetrag direkt dem Steuerpflichtigen zurückerstatten.
 § 18
 Aufhebung bisherigen Rechts
-Die Verordnung zur Quellensteuer vom 2. Juni 19921 wird aufgehoben.
+Die Verordnung zur Quellensteuer vom 2. Juni 1992 1 wird aufgehoben.
 § 19
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
@@ -347,4 +361,4 @@ Anhang2
 GS 31.70
 Der Anhang wird in der Gesetzessammlung nicht publiziert. Er kann auf der kantonalen Steuerverwaltung bezogen werden.
 
-70 - 1.1.2003
+78 - 1.1.2007
