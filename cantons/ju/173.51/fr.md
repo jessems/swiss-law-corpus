@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.51"
 title: "Décret sur la Caisse de pensions de la République et Canton du Jura"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/50014/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9453"
 format: "pdf"
 ---
@@ -776,11 +776,20 @@ fois la pension annuelle.
 
 173.51
 
-SECTION 5BIS : Pension au conjoint divorcé3)
+Partenaire
+enregistré
+survivant
+
+Art. 32a33) Les dispositions de la présente section s'appliquent par analogie
+au partenaire enregistré survivant, même s'il est de sexe féminin.
+SECTION 5BIS : Pension au conjoint divorcé ou à l'ex-partenaire
+enregistré3)33)
+
 Bénéficiaire
 
-Art. 32a3) Lorsqu'un membre décède, son ex-conjoint a droit à une pension
-selon les conditions et les normes de calcul LPP.
+Art. 32b34) Lorsqu'un membre décède, son ex-conjoint, respectivement son
+ex-partenaire enregistré, a droit à une pension selon les conditions et les
+normes de calcul LPP.
 SECTION 6 : Pension d'enfant
 
 A. Bénéficiaires
@@ -822,16 +831,15 @@ pension
 
 Art. 36 1 Le montant annuel de la pension est égal, pour chaque enfant, à
 20 % de la retraite assurée ou de la pension d'invalidité versée.
+
+14
+
+173.51
 2
 
 Le montant annuel de la pension est doublé pour les enfants dont le père et
 la mère sont invalides ou décédés, dont le père est invalide et la mère
 décédée, ou inversement.
-
-14
-
-173.51
-
 SECTION 7 : Capital-décès
 A. Principe
 
@@ -883,7 +891,6 @@ fait :
 a) par la mise en gage du montant disponible;
 b) par un versement anticipé du montant disponible;
 c) par un prêt hypothécaire.
-
 15
 
 173.51
@@ -1102,8 +1109,9 @@ a) s'il quitte définitivement la Suisse;
 b) s'il s'établit à son propre compte.
 3
 
-Si l'assuré est marié, le paiement en espèces ne peut intervenir qu'avec le
-consentement écrit de son conjoint.
+Si l'assuré est marié ou lié par un partenariat enregistré, le paiement en
+espèces ne peut intervenir qu'avec le consentement écrit de son conjoint,
+respectivement de son partenaire enregistré.33)
 D. Fin de
 l'assurance
 
@@ -1677,6 +1685,15 @@ Nouveau taux selon le ch. l du décret du 19 décembre 2003, en vigueur depuis l
 1er janvier 2004
 32)
 Abrogé par le ch. l du décret du 26 avril 2006, en vigueur depuis le 1er juillet 2006
+33)
+Nouvelle teneur selon le ch. Vl de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(RSJU 211.2), en vigueur depuis le 1er janvier 2007
+34)
+Introduit par le ch. Vl de l'annexe à la loi du 22 novembre 2006 portant application de la loi
+fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU 211.2), en
+vigueur depuis le 1er janvier 2007
+
 Note :
 Les dispositions des articles 3, lettre k, 4, alinéa 5, 10, 19, 20, alinéa 1, lettre b, 21c, 21g,
 alinéa 1, 39a à 39j (y compris le titre de la section 8), 40, alinéas 2 et 2 bis, 41, 42, 42a, 42b,
