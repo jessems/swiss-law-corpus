@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.110"
 title: "Vollziehungsverordnung zum Meliorationsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "1995-02-28"
-source: "https://www.lexfind.ch/tolv/40304/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40305/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7804"
 format: "pdf"
 ---
@@ -20,9 +20,9 @@ Disposiziuns generalas
 
 Uffizis chantunals cumpetents
 
-1 Il departament chantunal cumpetent è il departament da l'intern e da l'economia publica.
-2 L'uffizi chantunal cumpetent è l'uffizi da meglieraziun e mesiraziun.
-3 L'uffizi chantunal da meglieraziun e mesiraziun relascha – suenter avair consultà ils ulteriurs uffizis participads – las
+1 Il departament chantunal cumpetent è il departament da l'intern e da l'economia publica 3 .
+2 L'uffizi chantunal cumpetent è l'uffizi da meglieraziun e mesiraziun 4 .
+3 L'uffizi chantunal da meglieraziun e mesiraziun 5 relascha – suenter avair consultà ils ulteriurs uffizis participads – las
 
 directivas administrativas e tecnicas necessarias.
 Art.
@@ -32,7 +32,7 @@ Art.
 Orientaziun da l'uffizi da meglieraziun e mesiraziun
 
 Il president da l'associaziun respectivamain il president communal communitgescha a temp las radunanzas da
-l'associaziun e las sesidas da la federaziun a l'uffizi chantunal da meglieraziun e mesiraziun ed agiunta la glista da
+l'associaziun e las sesidas da la federaziun a l'uffizi chantunal da meglieraziun e mesiraziun 6 ed agiunscha la glista da
 tractandas.
 Art.
 
@@ -53,7 +53,7 @@ Art.
 
 Andament
 
-Las arrundaziuns dal terren en il senn da l'artitgel 2 litera a e b da la lescha da meglieraziun 3 han per regla il suandant
+Las arrundaziuns dal terren en il senn da l'artitgel 2 litera a e b da la lescha da meglieraziun 7 han per regla il suandant
 andament:
 a)
 
@@ -115,6 +115,7 @@ Art.
 Cumpetenza fin a la fundaziun
 
 Fin a la fundaziun d'ina associaziun agescha la suprastanza communala.
+
 Art.
 
 7
@@ -133,9 +134,9 @@ Art.
 
 Manar la contabilitad
 
-1 Il purtader da l'interpresa è obligà da manar la contabilitad en urden. L'uffizi chantunal da meglieraziun e mesiraziun po
+1 Il purtader da l'interpresa è obligà da manar la contabilitad en urden. L'uffizi chantunal da meglieraziun e mesiraziun 8
 
-dar las instrucziuns necessarias als organs incumbensads da manar la contabilitad per in urden cunvegnent e
+po dar las instrucziuns necessarias als organs incumbensads da manar la contabilitad per in urden cunvegnent e
 survesaivel dal quint e dal deposit dals mussaments.
 2 L'associaziun sto trametter senza vegnir intimada il quint annual ed in exemplar dal rapport da revisiun a l'uffizi
 
@@ -206,7 +207,7 @@ Art.
 
 Deliberaziun da la radunanza da l'associaziun
 
-1 Uschenavant ch'i n'è betg previs auter en la lescha 4 u en ils statuts, deliberescha la radunanza da l'associaziun sias
+1 Uschenavant ch'i n'è betg previs auter en la lescha 9 u en ils statuts, deliberescha la radunanza da l'associaziun sias
 
 decisiuns cun la maioritad da las vuschs valaivlas dadas. Sin proposta d'in tschintgavel dals preschents po vegnir
 decidida ina votaziun per scrutini.
@@ -247,7 +248,7 @@ decida davart permissiuns en connex cun il scumond da regruppament;
 
 g)
 
-propona a l'uffizi chantunal da meglieraziun e mesiraziun midadas vi dal territori cumpiglià;
+propona a l'uffizi chantunal da meglieraziun e mesiraziun 10 midadas vi dal territori cumpiglià;
 
 h)
 
@@ -327,8 +328,8 @@ Art.
 Revisurs da quint
 
 Ils revisurs da quint examineschan la contabilitad da la suprastanza da l'associaziun e fan in rapport en scrit per la
-radunanza da l'associaziun. Tenor las disposiziuns d'incumpatibilitad da la lescha da vischnancas 5 na dastgan els betg
-esser parents dals commembers da la suprastanza.
+radunanza da l'associaziun. Tenor las disposiziuns d'incumpatibilitad da la lescha da vischnancas 11 na dastgan els
+betg esser parents dals commembers da la suprastanza.
 II.
 
 Arrundaziuns dal terren
@@ -346,7 +347,7 @@ Convocaziun da la radunanza da decisiun
 La convocaziun dals proprietaris da bains immobigliars participads tenor il register sto succeder il pli tard 20 dis avant la
 radunanza da decisiun tras ina brev recumandada u tras in incumbensà cunter quittanza. En l'invitaziun ston vegnir
 communitgadas la glista da tractandas sco er las prescripziuns davart la deliberaziun ed il dretg da votar. Spezialmain
-èsi da render attent ils proprietaris da bains immobigliars – rinviond a l'artitgel 703 alinea 1 CCS 6 – che sch'intgin na fa
+èsi da render attent ils proprietaris da bains immobigliars – rinviond a l'artitgel 703 alinea 1 CCS 12 – che sch'intgin na fa
 betg part da la decisiun vala sia absenza sco vusch approvanta.
 Art.
 
@@ -355,7 +356,6 @@ Art.
 Exposiziun dal register da votar, di da referenza
 
 Per la decisiun da realisaziun èn decisivas las relaziuns da proprietad ch'existan il di da l'emprima publicaziun da
-
 l'exposiziun dal register da votar. Il register dals proprietaris da bains immobigliars pertutgads (register da votar) sto
 vegnir exponì publicamain en la vischnanca, e quai durant 20 dis en la moda usitada al lieu. Rectificaziuns vi dal register
 sto il manader dal register funsil far avant la radunanza da decisiun.
@@ -415,9 +415,10 @@ Art.
 
 Communicaziun dal conclus da realisaziun
 
-1 Il president communal sto communitgar en scrit a l'uffizi chantunal da meglieraziun e mesiraziun ed a la suprastanza da
+1 Il president communal sto communitgar en scrit a l'uffizi chantunal da meglieraziun e mesiraziun 13 ed a la suprastanza
 
-l'associaziun ch'il conclus saja vegnì deliberà, e quai cun la consegna dals protocols da las radunanzas e dals statuts.
+da l'associaziun ch'il conclus saja vegnì deliberà, e quai cun la consegna dals protocols da las radunanzas e dals
+statuts.
 2 Suenter che l'associaziun è vegnida fundada surpiglia sia suprastanza la gestiun.
 
 2.
@@ -457,8 +458,8 @@ Art.
 Inventari dal possess vegl
 
 Uschenavant ch'il register funsil federal n'è betg introducì, vegn fixà, cun la publicaziun uffiziala, in termin da 30 dis per
-annunziar tut las relaziuns giuridicas che n'èn betg inscrittas en il senn da l'artitgel 22 da la lescha da meglieraziun 7 . En
-questa publicaziun sto vegnir integrà il rinviament ch'annunzias posteriuras na vegnan betg pli inscrittas.
+annunziar tut las relaziuns giuridicas che n'èn betg inscrittas en il senn da l'artitgel 22 da la lescha da meglieraziun 14 .
+En questa publicaziun sto vegnir integrà il rinviament ch'annunzias posteriuras na vegnan betg pli inscrittas.
 Art.
 
 27
@@ -466,8 +467,7 @@ Art.
 Dispitas davart il possess vegl
 
 Las dispitas davart il possess vegl rinviadas a la giurisdicziun civila vegnan liquidadas en il senn da las disposiziuns
-executivas chantunalas tar l'ordinaziun federala concernent il register funsil 8 .
-
+executivas chantunalas tar l'ordinaziun federala concernent il register funsil 15 .
 Art.
 
 28
@@ -575,6 +575,7 @@ Art.
 Cumenzament da las lavurs da construcziun
 
 Las lavurs cun dretg da contribuziun dastgan vegnir cumenzadas pir, cur che l'uffizi chantunal cumpetent dat liber l'ovra
+
 per la realisaziun tenor il dretg da subvenziun.
 Art.
 
@@ -595,23 +596,23 @@ Art.
 
 Utilisaziun per in auter intent
 
-1 Il departament da l'intern e da l'economia publica permetta las utilisaziuns per in auter intent ch'èn admissiblas en il
+1 Il departament da l'intern e da l'economia publica 16 permetta las utilisaziuns per in auter intent ch'èn admissiblas en il
 
 rom dal dretg federal e fixescha la summa da las contribuziuns che ston vegnir restituidas.
 2 Ils donns ch'èn vegnids chaschunads da l'utilisaziun per in auter intent vi d'edifizis e stabiliments communabels ston
 
 vegnir indemnisads.
-3 Ils uffizis dal register fusil annunzian a l'uffizi chantunal da meglieraziun e mesiraziun tut las midadas da maun da bains
+3 Ils uffizis dal register fusil annunzian a l'uffizi chantunal da meglieraziun e mesiraziun 17 tut las midadas da maun da
 
-immobigliars, tar ils quals è menziunada l'obligaziun da restituziun tar in'alienaziun cun gudogn.
+bains immobigliars, tar ils quals è menziunada l'obligaziun da restituziun tar in'alienaziun cun gudogn.
 Art.
 
-41a 9
+41a 18
 
 Meds legals
 
-Cunter disposiziuns dal departament da l'intern e da l'economia publica pon ins recurrer tenor l'artitgel 41 tar la dretgira
-administrativa.
+Cunter disposiziuns dal departament da l'intern e da l'economia publica 19 pon ins recurrer tenor l'artitgel 41 tar la
+dretgira administrativa.
 IV.
 
 Disposiziuns finalas
@@ -622,7 +623,7 @@ Art.
 
 Entrada en vigur, aboliziun dal dretg vertent
 
-Questa ordinaziun entra en vigur ensemen cun la lescha da meglieraziun dal chantun Grischun 10 . Il medem mument
+Questa ordinaziun entra en vigur ensemen cun la lescha da meglieraziun dal chantun Grischun 20 . Il medem mument
 vegn abolida l'ordinaziun executiva tar la lescha da meglieraziun dals 28 da november 1956.
 Art.
 
@@ -630,7 +631,7 @@ Art.
 
 Disposiziuns executivas
 
-La regenza relascha las disposiziuns executivas 11 necessarias.
+La regenza relascha las disposiziuns executivas 21 necessarias.
 annotaziun finala
 1
 
@@ -642,19 +643,19 @@ M dals 30 da zercladur 1980, 169; PCG 1980/81, 205 (emprima lectura); PCG 1980/8
 
 3
 
-DG 915.100
+ussa departament d'economia publica e fatgs socials
 
 4
 
-DG 915.100
+ussa uffizi d'agricultura e da geoinfurmaziun
 
 5
 
-DG 175.050
+ussa uffizi d'agricultura e da geoinfurmaziun
 
 6
 
-CS 210
+ussa uffizi d'agricultura e da geoinfurmaziun
 
 7
 
@@ -662,17 +663,57 @@ DG 915.100
 
 8
 
-DG 217.100
+ussa uffizi d'agricultura e da geoinfurmaziun
 
 9
 
-integraziun tenor la revisiun tras l'art. 1 cifra 27 OCG davart l'adattaziun da decrets dal cussegl grond a l'art. 6 cifra 1
-CEDU ed a l'art. 98a OG; CUL 1995, 3424
+DG 915.100
 
 10
 
-messa en vigur cun CR dals 15 da zercladur 1981 per il 1. da fanadur 1981
+ussa uffizi d'agricultura e da geoinfurmaziun
 
 11
+
+DG 175.050
+
+12
+
+CS 210
+
+13
+
+ussa uffizi d'agricultura e da geoinfurmaziun
+
+14
+
+DG 915.100
+
+15
+
+DG 217.100
+
+16
+
+ussa departament d'economia publica e fatgs socials
+
+17
+
+ussa uffizi d'agricultura e da geoinfurmaziun
+
+18
+
+integraziun tenor la revisiun tras l'art. 1 cifra 27 OCG davart l'adattaziun da decrets dal cussegl grond a l'art. 6 cifra 1
+
+CEDU ed a l'art. 98a OG; CUL 1995, 3424
+19
+
+ussa departament d'economia publica e fatgs socials
+
+20
+
+messa en vigur cun CR dals 15 da zercladur 1981 per il 1. da fanadur 1981
+
+21
 
 betg anc relaschadadas

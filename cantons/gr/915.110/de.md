@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.110"
 title: "Vollziehungsverordnung zum Meliorationsgesetz des Kantons Graubünden"
 lang: "de"
-version: "1995-02-28"
-source: "https://www.lexfind.ch/tolv/40304/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7804"
 format: "pdf"
 ---
@@ -20,9 +20,9 @@ Allgemeine Bestimmungen
 
 Zuständige kantonale Stellen
 
-1 Zuständiges kantonales Departement ist das Departement des Innern und der Volkswirtschaft.
-2 Zuständiges kantonales Amt ist das Meliorations- und Vermessungsamt.
-3 Das kantonale Meliorations- und Vermessungsamt erlässt nach Anhören der übrigen beteiligten Amtsstellen die
+1 Zuständiges kantonales Departement ist das Departement des Innern und der Volkswirtschaft 3 .
+2 Zuständiges kantonales Amt ist das Meliorations- und Vermessungsamt 4 .
+3 Das kantonale Meliorations- und Vermessungsamt 5 erlässt nach Anhören der übrigen beteiligten Amtsstellen die
 
 erforderlichen administrativen und technischen Weisungen.
 Art.
@@ -31,7 +31,7 @@ Art.
 
 Orientierung des Meliorations- und Vermessungsamtes
 
-Der Genossenschaftspräsident bzw. Gemeindepräsident gibt dem kantonalen Meliorations- und Vermessungsamt von
+Der Genossenschaftspräsident bzw. Gemeindepräsident gibt dem kantonalen Meliorations- und Vermessungsamt 6 von
 den Genossenschaftsversammlungen und den Vorstandssitzungen rechtzeitig unter Zustellung der Traktandenliste
 Kenntnis.
 Art.
@@ -53,7 +53,7 @@ Art.
 
 Ablauf
 
-Die Güterzusammenlegungen im Sinne von Artikel 2 litera a und b des Meliorationsgesetzes 3 gliedern sich in ihrem
+Die Güterzusammenlegungen im Sinne von Artikel 2 litera a und b des Meliorationsgesetzes 7 gliedern sich in ihrem
 Ablauf in der Regel wie folgt:
 a)
 
@@ -115,6 +115,7 @@ Art.
 Zuständigkeit bis zur Gründung
 
 Bis zur Gründung einer Genossenschaft handelt der Gemeindevorstand.
+
 Art.
 
 7
@@ -135,7 +136,7 @@ Rechnungsführung
 
 1 Der Träger des Unternehmens ist zur ordnungsgemässen Rechnungs- und Buchführung verpflichtet. Das kantonale
 
-Meliorations- und Vermessungsamt kann den mit der Rechnungsführung betrauten Organen die nötige Anleitung für
+Meliorations- und Vermessungsamt 8 kann den mit der Rechnungsführung betrauten Organen die nötige Anleitung für
 eine zweckdienliche und übersichtliche Anordnung der Rechnung und Ablage der Belege geben.
 2 Die Genossenschaft hat innert 3 Monaten nach Beendigung des Geschäftsjahres die Jahresrechnung und ein
 
@@ -206,7 +207,7 @@ Art.
 
 Beschlussfassung der Genossenschaftsversammlung
 
-1 Sofern im Gesetz 4 oder in den Statuten nichts anderes vorgesehen ist, fasst die Genossenschaftsversammlung ihre
+1 Sofern im Gesetz 9 oder in den Statuten nichts anderes vorgesehen ist, fasst die Genossenschaftsversammlung ihre
 
 Beschlüsse mit der Mehrheit der abgegebenen gültigen Stimmen. Auf Antrag eines Fünftels der Anwesenden kann
 geheime Abstimmung beschlossen werden.
@@ -247,7 +248,7 @@ entscheidet über Bewilligungen im Zusammenhang mit dem Umlegungsbann;
 
 g)
 
-beantragt dem kantonalen Meliorations- und Vermessungsamt Änderungen am Beizugsgebiet;
+beantragt dem kantonalen Meliorations- und Vermessungsamt 10 Änderungen am Beizugsgebiet;
 
 h)
 
@@ -327,7 +328,7 @@ Rechnungsrevisoren
 
 Die Rechnungsrevisoren prüfen die Rechnungsführung des Genossenschaftsvorstandes und erstatten der
 Genossenschaftsversammlung schriftlich Bericht. Sie dürfen mit den Vorstandsmitgliedern gemäss den
-Unvereinbarkeitsbestimmungen des Gemeindegesetzes 5 nicht verwandt sein.
+Unvereinbarkeitsbestimmungen des Gemeindegesetzes 11 nicht verwandt sein.
 II.
 
 Güterzusammenlegungen
@@ -338,35 +339,35 @@ VORBEREITUNG
 
 Art.
 
-18
+18 12
 
 Einberufung der beschlussfassenden Versammlung
 
-Die Einberufung der gemäss Verzeichnis beteiligten Grundeigentümer hat spätestens 20 Tage vor der
+Die Einberufung der gemäss Verzeichnis beteiligten Grundeigentümer hat spätestens 30 Tage vor der
 beschlussfassenden Versammlung durch eingeschriebenen Brief oder durch einen Beauftragten gegen
 Empfangsbestätigung zu erfolgen. In der Einladung sind die Traktandenliste sowie die Vorschriften über
 Beschlussfassung und Stimmrecht bekanntzugeben. Insbesondere sind die Grundeigentümer unter Hinweis auf Artikel
-703 Absatz 1 ZGB 6 darauf aufmerksam zu machen, dass als zustimmend gilt, wer an der Beschlussfassung nicht
+703 Absatz 1 ZGB 13 darauf aufmerksam zu machen, dass als zustimmend gilt, wer an der Beschlussfassung nicht
 mitwirkt.
+
 Art.
 
-19
+19 14
 
 Auflage des Abstimmungsregisters, Stichtag
 
 Für den Beschluss über die Durchführung sind die Eigentumsverhältnisse massgebend, welche am Tag der ersten
-
 Bekanntgabe der Auflage des Abstimmungsregisters bestehen. Das Verzeichnis der beteiligten Grundeigentümer
-(Abstimmungsregister) ist während 20 Tagen auf ortsübliche Weise in der Gemeinde öffentlich aufzulegen.
+(Abstimmungsregister) ist während 30 Tagen auf ortsübliche Weise in der Gemeinde öffentlich aufzulegen.
 Berichtigungen am Verzeichnis sind durch den Grundbuchführer vor der beschlussfassenden Versammlung
 vorzunehmen.
 Art.
 
-20
+20 15
 
 Auflage der Planungsstudie
 
-Zur Orientierung ist die Planungsstudie während 20 Tagen in derjenigen Gemeinde zur Einsicht aufzulegen, auf deren
+Zur Orientierung ist die Planungsstudie während 30 Tagen in derjenigen Gemeinde zur Einsicht aufzulegen, auf deren
 Territorium der grösste Teil des Unternehmens liegt.
 Art.
 
@@ -415,10 +416,10 @@ Art.
 
 Mitteilung des Durchführungsbeschlusses
 
-1 Der Gemeindepräsident hat dem kantonalen Meliorations- und Vermessungsamt und dem Genossenschaftsvorstand
+1 Der Gemeindepräsident hat dem kantonalen Meliorations- und Vermessungsamt 16 und dem
 
-von der erfolgten Beschlussfassung schriftlich Mitteilung zu machen unter Zustellung der Versammlungsprotokolle und
-der Statuten.
+Genossenschaftsvorstand von der erfolgten Beschlussfassung schriftlich Mitteilung zu machen unter Zustellung der
+Versammlungsprotokolle und der Statuten.
 2 Nach der Gründung der Genossenschaft übernimmt deren Vorstand die Geschäftsführung.
 
 2.
@@ -459,8 +460,9 @@ Aufnahme des alten Bestandes
 
 Soweit das Eidgenössische Grundbuch nicht eingeführt ist, wird durch öffentliche Bekanntmachung eine Frist von 30
 Tagen zur Anmeldung aller noch nicht eingetragenen Rechtsverhältnisse im Sinne von Artikel 22 des
-Meliorationsgesetzes 7 angesetzt. Mit der Bekanntmachung ist der Hinweis zu verbinden, dass spätere Anmeldungen
+Meliorationsgesetzes 17 angesetzt. Mit der Bekanntmachung ist der Hinweis zu verbinden, dass spätere Anmeldungen
 nicht mehr eingetragen werden.
+
 Art.
 
 27
@@ -468,8 +470,7 @@ Art.
 Streitigkeiten um den alten Bestand
 
 Die auf den Zivilweg verwiesenen Streitigkeiten um den alten Bestand werden im Sinne der kantonalen
-
-Ausführungsbestimmungen zur eidgenössischen Verordnung betreffend das Grundbuch 8 erledigt.
+Ausführungsbestimmungen zur eidgenössischen Verordnung betreffend das Grundbuch 18 erledigt.
 Art.
 
 28
@@ -579,7 +580,6 @@ Baubeginn
 
 Beitragsberechtigte Arbeiten dürfen erst in Angriff genommen werden, wenn das zuständige kantonale Amt aus
 subventionsrechtlicher Sicht das Werk zur Ausführung freigibt.
-
 Art.
 
 40
@@ -599,23 +599,17 @@ Art.
 
 Zweckentfremdung
 
-1 Das Departement des Innern und der Volkswirtschaft bewilligt die im Rahmen des Bundesrechtes zulässigen
+1 Das Departement des Innern und der Volkswirtschaft 19 bewilligt die im Rahmen des Bundesrechtes zulässigen
 
 Zweckentfremdungen und setzt die Höhe der zu erstattenden Beiträge fest.
 2 Durch Zweckentfremdung verursachte Schäden an gemeinschaftlichen Bauten und Anlagen sind zu ersetzen.
-3 Die Grundbuchämter melden dem kantonalen Meliorations- und Vermessungsamt alle Handänderungen an
+3 Die Grundbuchämter melden dem kantonalen Meliorations- und Vermessungsamt 20 alle Handänderungen an
 
 Grundstücken, auf denen die Rückerstattungspflicht bei gewinnbringender Veräusserung angemerkt ist.
 Art.
-
-41a 9
-
-Rechtsmittel
-
-Verfügungen des Departementes des Innern und der Volkswirtschaft gemäss Artikel 41 können mit Rekurs an das
-Verwaltungsgericht weitergezogen werden.
 IV.
 
+41a 21
 Schlussbestimmungen
 
 Art.
@@ -624,7 +618,7 @@ Art.
 
 Inkrafttreten, Aufhebung des bisherigen Rechts
 
-Diese Verordnung tritt zusammen mit dem Meliorationsgesetz des Kantons Graubünden 10 in Kraft. Gleichzeitig wird die
+Diese Verordnung tritt zusammen mit dem Meliorationsgesetz des Kantons Graubünden 22 in Kraft. Gleichzeitig wird die
 Vollziehungsverordnung zum Meliorationsgesetz vom 28. November 1956 aufgehoben.
 Art.
 
@@ -632,7 +626,7 @@ Art.
 
 Ausführungsbestimmungen
 
-Die Regierung erlässt die notwendigen Ausführungsbestimmungen. 11
+Die Regierung erlässt die notwendigen Ausführungsbestimmungen. 23
 Endnoten
 1
 
@@ -644,19 +638,19 @@ B vom 30. Juni 1980, 169; GRP 1980/81, 205 [1. Lesung]; GRP 1980/81, 449, 456, 5
 
 3
 
-BR 915.100
+Nunmehr Departement für Volkswirtschaft und Soziales
 
 4
 
-BR 915.100
+Nunmehr Amt für Landwirtschaft und Geoinformation
 
 5
 
-BR 175.050
+Nunmehr Amt für Landwirtschaft und Geoinformation
 
 6
 
-SR 210
+Nunmehr Amt für Landwirtschaft und Geoinformation
 
 7
 
@@ -664,17 +658,68 @@ BR 915.100
 
 8
 
-BR 217.100
+Nunmehr Amt für Landwirtschaft und Geoinformation
 
 9
 
-Einfügung gemäss Revision durch Art. 1 Ziff. 27 GrV über die Anpassung grossrätlicher Erlasse an Art. 6 Ziff. 1 EMRK
-und Art. 98a OG; AGS 1995, 3424
+BR 915.100
 
 10
 
-Mit RB vom 15. Juni 1981 auf den 1. Juli 1981 in Kraft gesetzt
+Nunmehr Amt für Landwirtschaft und Geoinformation
 
 11
+
+BR 175.050
+
+12
+
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5023; am 1. Januar 2007 in Kraft getreten.
+
+13
+
+SR 210
+
+14
+
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5023; am 1. Januar 2007 in Kraft getreten.
+
+15
+
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5023; am 1. Januar 2007 in Kraft getreten.
+
+16
+
+Nunmehr Amt für Landwirtschaft und Geoinformation
+
+17
+
+BR 915.100
+
+18
+
+BR 217.100
+
+19
+
+Nunmehr Departement für Volkswirtschaft und Soziales
+
+20
+
+Nunmehr Amt für Landwirtschaft und Geoinformation
+
+21
+
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5023; am 1. Januar 2007 in Kraft getreten.
+
+22
+
+Mit RB vom 15. Juni 1981 auf den 1. Juli 1981 in Kraft gesetzt
+
+23
 
 Noch nicht erlassen
