@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "436.914.31"
 title: "Gebührenordnung Schloss Waldegg"
 lang: "de"
-version: "2001-01-16"
-source: "https://www.lexfind.ch/tolv/75248/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/75250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14965"
 format: "pdf"
 ---
@@ -13,99 +13,87 @@ format: "pdf"
 Gebührenordnung Schloss Waldegg
 (Anhang zur Betriebsordnung Schloss Waldegg)
 
-1. Gebühren1)
-Im Museum Schloss Waldegg werden folgende Eintrittsgebühren erhoben:
+Schloss Waldegg in Feldbrunnen-St. Niklaus ist im Besitze des Kantons
+Solothurn und wird als Museum, Kultur- und Begegnungszentrum geführt.
+Der Betrieb von Schloss Waldegg ist Teil des Globalbudgets des kantonalen
+Amtes für Kultur und Sport. Zu den Leistungen auf Schloss Waldegg gehören auch kommerzielle Angebote wie Apéroanlässe und Seminarien. Für
+die damit verbundene Nutzung der Waldeggscheune und der diversen
+Räume im Schlossgebäude werden Gebühren erhoben. Seit Juni 2005 können auch die Orangerie und der Orangeriegarten für öffentliche und private Anlässe genutzt werden.
+- In den Gebühren sind elektrische Energie, Wasser und Heizung inbegriffen. Der über den Normalgebrauch hinausgehende Bedarf wird separat
+verrechnet.
+- Bei personellen Leistungen wird im Minimum eine Stunde verrechnet.
+Angebrochene Stunden werden voll verrechnet.
+- Sind für eine Leistung keine Gebührensätze definiert, werden sie ähnlichen Positionen zugeordnet.
+
+Eintrittsgebühren Museum:
 a) während den regulären Öffnungszeiten:
 Erwachsene
-Kinder von 8 bis 16 Jahren, Inhaber/innen Carte jeunes,
-Schüler/innen und Studenten/innen, AHV, Militär,
+Inhaber/innen Carte jeunes,
+Schüler/innen und Studenten/innen, AHV, Militär
 Gruppen ab 10 Mitgliedern je Mitglied
 Familien (ein oder zwei Elternteile mit ihren Kindern)
-persönliche Jahreskarte
-b) ausserhalb der regulären Öffnungszeiten (sofern vom
-Leiter des Schlosses resp. seines Stellvertreters bewilligt): pro Person
+b) ausserhalb der regulären Öffnungszeiten:
+pro Person (sofern bewilligt)
+c) Schulklassen in Begleitung der Lehrkräfte sind von der
+Eintrittsgebühr befreit.
+d) Für den ausschliesslichen Besuch der Cafeteria und des
+Gartens werden keine Eintrittsgebühren erhoben.
+e) Der Konservator kann in besonderen Fällen eine von der
+obigen Gebührenfestlegung abweichende Regelung treffen.
 
-6 Franken
-4 Franken
-10 Franken
-50 Franken
-10 Franken
-
-Schulklassen in Begleitung der Lehrkräfte sind von der Eintrittsgebühr
-befreit. Der Leiter des Schlosses resp. sein Stellvertreter kann in besonderen Fällen eine von der obigen Gebührenfestlegung abweichende Regelung treffen.
-
-2. Raum-/Saalmiete2)
-Die Mietgebühren für die Benützung der Räumlichkeiten von Schloss Waldegg werden wie folgt festgelegt:
 Franken
-- Gartensaal für Apéroanlässe
-400 pro Tag
-- Theatersaal für Seminare und Bankette
-700 pro Tag
-- Sitzungszimmer für Sitzungen
-200 pro Tag
-- Scheune für Apéroanlässe und Bankette
-500 pro Tag
-- Schlosshof für diverse Outdooranlässe
-500 pro Tag
-- Barockgarten für Apéroanlässe
-700 pro Tag
-
-________________
-1
-
-)
-)
-
-2
-
-Ziffer 1 eingefügt am 16. April 1995; GS 93, 514.
-Ziffer 2 Raum-/Saalmiete Fassung vom 8. Dezember 2003.
+6.00
+4.00
+10.00
+10.00
 
 1
 
 436.914.31
-3. Personalkosten1)
+Raum-/Saalmiete (ohne Personalkosten):
+- Gartensaal für Apéroanlässe, pro Tag
+- Theatersaal für Seminarien und Bankette, pro Tag
+- Scheune für Seminarien, Apéroanlässe und Bankette, pro Tag
+- Schlosshof für diverse Outdooranlässe, pro Tag
+- Barockgarten für Apéroanlässe, pro Tag
+- Orangerie für Seminarien, Apéroanlässe und Bankette,
+pro Tag
+
 Franken
+400.00
+700.00
+500.00
+500.00
+700.00
+500.00
 
-- Hausdienste: Museumsaufsichten, Auf- und
-Abbauten, Reinigung, Gästebetreuung,
+Personalkosten:
+Franken
+- Hausdienste: Museumsaufsichten, Auf- und Abbauten, Reinigung, Gästebetreuung, pro Stunde
+(Abrechnung nach Aufwand)
+- Technische Dienste für Beratungen mit Konzeptarbeiten und
+Bedienung der technischen Anlagen, pro Stunde
+(Abrechnung nach Aufwand)
+- Führerinnen und Führer ohne Garten, pro Führung
+mit Garten, pro Führung
+- Hochzeitsfotos im Barockgarten, Theatersaal und Galerie
+ausserhalb der Museumsöffnungszeiten, pro Stunde
 
-50 pro Stunde
+50.00
+80.00
+100.00
+120.00
+100.00
 
-- Technische Dienste für Beratungen mit Konzeptarbeiten und Bedienung der technischen Anlagen
-
-80 pro Stunde
-
-- Führerinnen und Führer
-ohne Garten
-mit Garten
-- Hochzeitsfotos im Barockgarten, Theatersaal und
-Galerie ausserhalb der Museumsöffnungszeiten
-
-100 pro Führung
-120 pro Führung
-100 pro Stunde
-
-4. Gebührenerlass
-Der Leiter Schloss Waldegg ist befugt, in besonderen Fällen Gebühren
+Schlussbestimmungen:
+- Mit dem schriftlichen Abschluss einer Miete gilt diese Benutzungs- und
+Gebührenordnung als genehmigt.
+- Mit dem Vollzug dieser Ordnung wird die Betriebsleitung Schloss Waldegg beauftragt.
+- Bei allfälligen Streitigkeiten aus den Mietverträgen gilt der Gerichtsstand Solothurn.
+- Der Leiter Schloss Waldegg ist befugt, in besonderen Fällen Gebühren
 teilweise oder ganz zu erlassen.
-2
-
-Vom Regierungsrat am 7. Juli 1992 genehmigt )
-
-________________
-1
-
-)
-)
+Vom Regierungsrat am 21. November 2006 genehmigt (RRB Nr.
+2006/2094).
+Inkrafttreten am 1. Januar 2007.
 
 2
-
-2
-
-Ziffer 3 Personalkosten Fassung vom 8. Dezember 2003.
-Genehmigung der Änderungen vom:
-- 16. April 1995 am 2. Mai 1995.
-Inkrafttreten der Änderungen vom:
-- 16. April 1995 am 2. Mai 1995;
-- 8. Dezember 2003 rückwirkend auf 16. Januar 2001.
