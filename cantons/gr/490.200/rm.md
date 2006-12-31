@@ -3,292 +3,158 @@ jurisdiction: "GR"
 number: "490.200"
 title: "Verordnung über die Kantonsbibliothek Graubünden"
 lang: "rm"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/46261/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/263313/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8656"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-490.200 Ordinaziun davart la biblioteca chantunala dal Grischun
+Ordinaziun davart la biblioteca chantunala dal Grischun
+
+dals 20-12-1994 (versiun dals 01-01-2007)
+
 relaschada da la regenza ils 20 da december 1994
-I.
 
-Intent ed object
-1 1
+# 1. Intent ed object
 
-Art.
+###### Art. 1 \* Intent
 
-Intent
+<sup>1</sup> Il chantun mantegna la biblioteca chantunala per promover la scienza, la furmaziun generala e la cultura.
 
-Il chantun mantegna la biblioteca chantunala per promover la scienza, la furmaziun generala e la cultura.
-Art.
+###### Art. 2 Object
 
-2
+<sup>1</sup> Questa ordinaziun regla las incumbensas e l'organisaziun da la biblioteca chantunala dal Grischun.
 
-Object
+# 2. Activitads da la biblioteca chantunala
 
-Questa ordinaziun regla las incumbensas e l'organisaziun da la biblioteca chantunala dal Grischun.
-II.
+###### Art. 3 Incumbensa
 
-Activitads da la biblioteca chantunala
+<sup>1</sup> La biblioteca chantunala dal Grischun ha l'incumbensa:
 
-Art.
+- a) da rimnar, da cataloghisar, da mantegnair e d'intermediar sco biblioteca d'archiv mediums che han ina relaziun cun il Grischun;
+- b) \* da facilitar sco biblioteca da studi e da furmaziun las activitads scientificas e culturalas en il chantun cun cumprar, cun cataloghisar e cun intermediar ils mediums respectivs cunzunt en las trais linguas chantunalas;
+- c) da promover sco post da cussegliaziun per bibliotecas ad access public en il chantun il svilup e la coordinaziun da bibliotecas grischunas.
 
-3
+<sup>2</sup> … \*
 
-Incumbensa
+###### Art. 4 \* Biblioteca d'archiv
 
-1 La biblioteca chantunala dal Grischun ha l'incumbensa:
+<sup>1</sup> La biblioteca chantunala rimna e cataloghisescha sco biblioteca d'archiv grischuna tut ils mediums che vegnan producids en il Grischun sco er tut ils mediums producids a l'exteriur dal Grischun che pertutgan il Grischun tras lur cuntegn u tras lur paternitad, oravant tut:
 
-a)
+- a) stampats (cudeschs, revistas, gasettas, rapports annuals, chartas da geografia, stampats accidentals etc.);
+- b) placats;
+- c) cartas illustradas, graficas e reproducziuns da maletgs;
+- d) mediums audiovisuals e multimedia.
 
-da rimnar, d'avrir, da mantegnair e d'intermediar sco biblioteca d'archiv mediums che han ina relaziun cun il
-Grischun;
+###### Art. 5 Deposita
 
-b) 2
+<sup>1</sup> La biblioteca chantunala po surpigliar entirs effectivs da cudeschs e relaschs ch'èn d'impurtanza per la vita culturala e spiertala dal Grischun e che na tutgan betg tar la collecziun d'ina autra instituziun. La surpigliada sto esser en l'interess da la publicitad ed ella sto esser purtabla per l'administraziun da la biblioteca chantunala.
 
-da facilitar sco biblioteca da studi e da furmaziun las activitads scientificas e culturalas en il chantun cun cumprar,
-avrir ed intermediar ils mediums respectivs cunzunt en las trais linguas chantunalas;
+###### Art. 6 \*…
 
-c)
+###### Art. 7 \* Decisiun d'acquist
 
-da promover sco post da cussegliaziun per bibliotecas ad access public en il chantun il svilup e la coordinaziun da
-bibliotecas grischunas.
+<sup>1</sup> Davart l'acquist dals mediums decidan la direcziun da la biblioteca ed ils referendaris spezialisads en il rom dal credit d'acquist.
 
-2 ...
+###### Art. 8 \*…
 
-3
+###### Art. 9 \* Scolaziun
 
-Art.
+<sup>1</sup> La biblioteca chantunala scolescha – en il rom da sias pussaivladads e tenor las directivas da l'associaziun da bibliotecas, da bibliotecarias e da bibliotecaris da la Svizra (BBS), da la lescha federala davart las scolas autas professiunalas e da l'uffizi federal per furmaziun professiunala e tecnologia (UFFT) – il persunal professiunal da biblioteca.
 
-4 4
+<sup>2</sup> Ella metta a disposiziun ses servetschs per scolar il persunal da las bibliotecas da scolas e vischnancas che na fa quai betg da professiun principala.
 
-Biblioteca d'archiv
+# 3. Collavuraziun cun autras instituziuns
 
-La biblioteca chantunala rimna e renda accessibels sco biblioteca d'archiv grischuna tut ils mediums che vegnan
-producids en il Grischun sco er tut ils mediums producids a l'exteriur dal Grischun che pertutgan il Grischun tras
-lur cuntegn u tras lur paternitad, oravant tut:
-a)
+###### Art. 10 \* Contact cun autras bibliotecas
 
-stampats (cudeschs, revistas, gasettas, rapports annuals, chartas da geografia, stampats accidentals etc.);
+<sup>1</sup> La biblioteca chantunala serva sco post da contact tranter las grondas bibliotecas da la Svizra e las bibliotecas pli pitschnas dal Grischun. Ella è represchentada en federaziuns professiunalas svizras.
 
-b)
+###### Art. 11 Post da cussegliaziun
 
-placats;
+<sup>1</sup> La biblioteca chantunala cusseglia las bibliotecas da scola, da vischnanca e regiunalas dal chantun Grischun. Per quest intent collavura ella stretgamain cun la cuminanza da lavur grischuna da cudeschs per la giuventetgna e cun la biblioteca populara dal Grischun.
 
-c)
+###### Art. 12 \* Collavuraziun
 
-cartas illustradas, graficas e reproducziuns da maletgs;
+<sup>1</sup> La biblioteca chantunala promova la collavuraziun tranter las bibliotecas, cunzunt en il sectur da l'automatisaziun da las bibliotecas. Ella prenda en mira ina partiziun da la lavur cun quellas bibliotecas publicas ed instituziuns dal chantun Grischun che furneschan prestaziuns sumegliantas a sias en il senn da l'artitgel 3 litera a e da l'artitgel 4.
 
-d)
+###### Art. 13 Access a bancas da datas estras
 
-mediums audivisuals e multimedia.
+<sup>1</sup> La biblioteca chantunala conceda tenor pussaivladad l'access a bancas da datas estras.
 
-Art.
+###### Art. 14 \*…
 
-5
+# 4. Taxas
 
-Deposita
+###### Art. 15 \* Utilisaziun
 
-La biblioteca chantunala po surpigliar entirs effectivs da cudeschs e relaschs ch'èn d'impurtanza per la vita culturala e
-spiertala dal Grischun e che na tutgan betg tar la collecziun d'ina autra instituziun. La surpigliada sto esser en l'interess
-da la publicitad ed ella sto esser purtabla per l'administraziun da la biblioteca chantunala.
-Art.
+<sup>1</sup> L'utilisaziun da la biblioteca chantunala è da princip suttamessa a taxas.
 
-6 5
+###### Art. 16 \* Prestaziuns spezialas
 
-Art.
+<sup>1</sup> Per prestaziuns spezialas vegnan mess a quint ils custs tenor ils princips dal dretg da finanzas.
 
-7 6
+# 5. Surveglianza ed administraziun
 
-Decisiun d'acquist
+###### Art. 17 Subordinaziun
 
-Davart l'acquist dals mediums decidan la direcziun da la biblioteca ed ils referendaris spezialisads en il rom dal credit
-d'acquist.
-Art.
+<sup>1</sup> La Biblioteca chantunala è suttamessa al Departament da furmaziun, ambient e cultura.
 
-8 7
+###### Art. 18 Cumissiun da biblioteca
 
-Art.
+<sup>1</sup> La cumissiun da biblioteca serva al sustegn ed al svilup dals fatgs chantunals da biblioteca. \*
 
-9 8
+<sup>2</sup> Ella consista da tschintg fin nov commembras u commembers che vegnan elegids dal departament sin proposta da la direcziun da la biblioteca e vegn presidiada da la direcziun da la biblioteca u da l'incumbensada respectivamain da l'incumbensà da biblioteca. \*
 
-Scolaziun
+<sup>3</sup> … \*
 
-1 La biblioteca chantunala scolescha – en il rom da sias pussaivladads e tenor las directivas da l'associaziun da
+###### Art. 19 Entrada en vigur
 
-bibliotecas, da bibliotecarias e bibliotecaris da la Svizra (BBS), da la lescha federala davart las scolas autas
-professiunalas e da l'uffizi federal per furmaziun professiunala e tecnologia (UFFT) – il persunal professiunal da
-biblioteca.
-2 Ella metta a disposiziun ses servetschs per scolar il persunal da las bibliotecas da scolas e vischnancas che na fa quai
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. da schaner 1995[^1] e remplazza l'ordinaziun davart la biblioteca chantunala dal Grischun dals 12 da fanadur 1967[^2].
 
-betg da professiun principala.
+Tabella da las modificaziuns - tenor conclus
 
-III.
-
-Collavuraziun cun autras instituziuns
-10 9
-
-Art.
-
-Contact cun autras bibliotecas
-
-La biblioteca chantunala serva sco post da contact tranter las grondas bibliotecas da la Svizra e las bibliotecas pli
-pitschnas dal Grischun. Ella è represchentada en federaziuns professiunalas svizras.
-Art.
-
-11
-
-Post da cussegliaziun
-
-La biblioteca chantunala cusseglia las bibliotecas da scola, da vischnanca e regiunalas dal chantun Grischun. Per quest
-intent collavura ella stretgamain cun la cuminanza da lavur grischuna da cudeschs per la giuventetgna e cun la biblioteca
-populara dal Grischun.
-12 10
-
-Art.
-
-Collavuraziun
-
-La biblioteca chantunala promova la collavuraziun tranter las bibliotecas, cunzunt en il sectur da l'automatisaziun da las
-bibliotecas. Ella prenda en mira ina partiziun da la lavur cun quellas bibliotecas publicas ed instituziuns dal chantun
-Grischun che furneschan prestaziuns sumegliantas a sias en il senn da l'artitgel 3 litera a) e da l'artitgel 4.
-Art.
-
-13
-
-Access a bancas da datas estras
-
-La biblioteca chantunala conceda tenor pussaivladad l'access a bancas da datas estras.
-Art.
-
-14 11
-
-IV.
-
-Taxas
-
-Art.
-
-15 12
-
-Utilisaziun
-
-L'utilisaziun da la biblioteca chantunala è da princip suttamessa a taxas.
-Art.
-
-16
-
-Prestaziuns spezialas
-
-Per prestaziuns spezialas vegnan mess a quint ils custs tenor la lescha davart la procedura en fatgs administrativs e
-constituziunals (LPAC) 13 .
-V.
-
-Surveglianza ed administraziun
-
-Art.
-
-17
-
-Subordinaziun
-
-La biblioteca chantunala è suttamessa al departament d'educaziun, cultura e protecziun da l'ambient.
-Art.
-
-18
-
-Cumissiun da biblioteca
-
-1
-
-14 La cumissiun da biblioteca serva al sustegn ed al svilup dals fatgs chantunals da biblioteca.
-
-2
-
-15 Ella consista da tschintg fin nov commembras u commembers che vegnan elegids dal departament sin proposta da
-
-la direcziun da la biblioteca e vegn presidiada da la direcziun da la biblioteca u da l'incumbensada respectivamain da
-l'incumbensà da biblioteca.
-3 ... 16
-
-Art.
-
-19
-
-Entrada en vigur
-
-Questa ordinaziun entra en vigur il 1. da schaner 1995 17 e remplazza l'ordinaziun davart la biblioteca chantunala dal
-Grischun dals 12 da fanadur 1967 18 .
-annotaziun finala
-1
-
-versiun tenor CR dals 27 d'october 1998
-
-2
-
-versiun tenor CR dals 27 d'october 1998
-
-3
-
-abolì tenor CR dals 27 d'october 1998
-
-4
-
-versiun tenor CR dals 27 d'october 1998
-
-5
-
-abolì tenor CR dals 27 d'october 1998
-
-6
-
-versiun tenor CR dals 27 d'october 1998
-
-7
-
-abolì tenor CR dals 27 d'october 1998
-
-8
-
-versiun tenor CR dals 27 d'october 1998
-
-9
-
-versiun tenor CR dals 27 d'october 1998
-
-10
-
-versiun tenor CR dals 27 d'october 1998
-
-11
-
-abolì tenor CR dals 27 d'october 1998
-
-12
-
-versiun tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
-
-13
-
-DG 370.500
-
-14
-
-versiun tenor CR dals 27 d'avrigl 2004; entra en vigur il 1. da fanadur 2004
-
-15
-
-versiun tenor CR dals 27 d'avrigl 2004; entra en vigur il 1. da fanadur 2004
-
-16
-
-abolì tenor CR dals 27 d'avrigl 2004; entra en vigur il 1. da fanadur 2004
-
-17
-
-publitgada en il FUC dals 13 da schaner 1995
-
-18
-
-CUL 1967, 405 e CUL 1978, 425
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 20-12-1994 | 01-01-1995 | relasch | emprima versiun | - |
+| 27-10-1998 | 27-10-1998 | Art. 1 | revisiun totala | - |
+| 27-10-1998 | 27-10-1998 | Art. 3 al. 1, b) | midada | - |
+| 27-10-1998 | 27-10-1998 | Art. 3 al. 2 | aboliziun | - |
+| 27-10-1998 | 27-10-1998 | Art. 4 | revisiun totala | - |
+| 27-10-1998 | 27-10-1998 | Art. 6 | aboliziun | - |
+| 27-10-1998 | 27-10-1998 | Art. 7 | revisiun totala | - |
+| 27-10-1998 | 27-10-1998 | Art. 8 | aboliziun | - |
+| 27-10-1998 | 27-10-1998 | Art. 9 | revisiun totala | - |
+| 27-10-1998 | 27-10-1998 | Art. 10 | revisiun totala | - |
+| 27-10-1998 | 27-10-1998 | Art. 12 | revisiun totala | - |
+| 27-10-1998 | 27-10-1998 | Art. 14 | aboliziun | - |
+| 16-12-2003 | 01-01-2004 | Art. 15 | revisiun totala | - |
+| 27-04-2004 | 01-07-2004 | Art. 18 al. 1 | midada | - |
+| 27-04-2004 | 01-07-2004 | Art. 18 al. 2 | midada | - |
+| 27-04-2004 | 01-07-2004 | Art. 18 al. 3 | aboliziun | - |
+| 21-12-2006 | 01-01-2007 | Art. 16 | revisiun totala | 2006, 5027 |
+
+Tabella da las modificaziuns - tenor element
+
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 20-12-1994 | 01-01-1995 | emprima versiun | - |
+| Art. 1 | 27-10-1998 | 27-10-1998 | revisiun totala | - |
+| Art. 3 al. 1, b) | 27-10-1998 | 27-10-1998 | midada | - |
+| Art. 3 al. 2 | 27-10-1998 | 27-10-1998 | aboliziun | - |
+| Art. 4 | 27-10-1998 | 27-10-1998 | revisiun totala | - |
+| Art. 6 | 27-10-1998 | 27-10-1998 | aboliziun | - |
+| Art. 7 | 27-10-1998 | 27-10-1998 | revisiun totala | - |
+| Art. 8 | 27-10-1998 | 27-10-1998 | aboliziun | - |
+| Art. 9 | 27-10-1998 | 27-10-1998 | revisiun totala | - |
+| Art. 10 | 27-10-1998 | 27-10-1998 | revisiun totala | - |
+| Art. 12 | 27-10-1998 | 27-10-1998 | revisiun totala | - |
+| Art. 14 | 27-10-1998 | 27-10-1998 | aboliziun | - |
+| Art. 15 | 16-12-2003 | 01-01-2004 | revisiun totala | - |
+| Art. 16 | 21-12-2006 | 01-01-2007 | revisiun totala | 2006, 5027 |
+| Art. 18 al. 1 | 27-04-2004 | 01-07-2004 | midada | - |
+| Art. 18 al. 2 | 27-04-2004 | 01-07-2004 | midada | - |
+| Art. 18 al. 3 | 27-04-2004 | 01-07-2004 | aboliziun | - |
+
+[^1]: publitgada en il FUC dals 13 da schaner 1995
+[^2]: CUL 1967, 405 e CUL 1978, 425
