@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/57967/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10969"
 format: "pdf"
 ---
@@ -41,9 +41,9 @@ die Aufsicht über die Gemeindearbeitsämter,
 
 b. die vertragliche Regelung der Zusammenarbeit zwischen den privaten Stellenvermittlungen und den
 regionalen Arbeitsvermittlungszentren,
-c.
-
 die Lösungssuche bei Massenentlassungen nach Artikel 335g OR 5 ,
+
+c.
 
 d. die Koordination der Tätigkeiten der tripartiten Kommission 2 .
 
@@ -59,44 +59,72 @@ Arbeitsvermittlungsregionen
 Der Kanton ist in fünf Arbeitsvermittlungsregionen eingeteilt:
 a.
 
-Arbeitsvermittlungsregion I:
-bestehend aus der Gemeinde Luzern, ohne Stellensuchende,
-deren Familienname mit dem Buchstaben A, B oder C beginnt 7
+Arbeitsvermittlungsregion
+I:
 
-b. Arbeitsvermittlungsregion II a:
-bestehend aus den Gemeinden Aesch, Altwis, Ballwil, Emmen,
-Ermensee, Eschenbach, Gelfingen, Hämikon, Herlisberg, Hitzkirch,
-Hochdorf, Hohenrain, Inwil, Lieli, Littau, Mosen, Müswangen, Rain,
+bestehend aus der Gemeinde Luzern
+7
 
-Retschwil, Römerswil, Rothenburg, Schongau, Sulz
+b.
+
+Arbeitsvermittlungsregion
+II a:
+
 c.
 
-Arbeitsvermittlungsregion II b:
-bestehend aus den Gemeinden Adligenswil, Buchrain, Dierikon,
-Ebikon, Gisikon, Greppen, Honau, Horw, Kriens, Meggen, Meierskappel,
-Root, Udligenswil, Vitznau, Weggis; zusätzlich Stellensuchende aus der
-Gemeinde Luzern, deren Familienname mit dem Buchstaben A, B oder C
-beginnt 7
+Arbeitsvermittlungsregion
+II b:
 
-d. Arbeitsvermittlungsregion III:
-bestehend aus den Gemeinden Altishofen, Beromünster, Buchs,
-Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee,
-Gunzwil, Hildisrieden, Knutwil, Kottwil, Kulmerau, Langnau, Mauensee,
-Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Pfeffikon,
-Reiden, Richenthal, Rickenbach, Roggliswil, Schenkon, Schlierbach,
-Schötz, Schwarzenbach, Sempach, Sursee, Triengen, Uffikon, Wauwil,
-Wilihof, Wikon, Winikon
+d.
+
+Arbeitsvermittlungsregion
+III:
+
 e.
 
-Arbeitsvermittlungsregion IV:
-bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz,
-Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli, Gettnau,
-Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Marbach,
-Menznau, Ohmstal, Romoos, Ruswil, Schüpfheim, Schwarzenberg,
-Ufhusen, Werthenstein, Wolhusen, Willisau-Land, Willisau-Stadt, Zell
+Arbeitsvermittlungsregion
+IV:
 
 §3
 1
+
+bestehend aus den Gemeinden
+Aesch, Altwis, Ballwil, Emmen,
+Ermensee, Eschenbach, Gelfingen,
+Hämikon, Hitzkirch, Hochdorf,
+Hohenrain, Inwil, Littau, Mosen,
+Müswangen, Rain, Retschwil,
+Römerswil, Rothenburg, Schongau,
+Sulz 7a
+bestehend aus den Gemeinden
+Adligenswil, Buchrain, Dierikon,
+Ebikon, Gisikon, Greppen, Honau,
+Horw, Kiens, Meggen,
+Meierskappel, Root, Udligenswil,
+Vitznau, Weggis 7
+bestehend aus den Gemeinden
+Altishofen, Beromünster, Büron,
+Dagmersellen, Ebersecken,
+Egolzwil, Eich, Ettiswil, Geuensee,
+Gunzwil, Hildisrieden, Knutwil,
+Mauensee, Nebikon, Neudorf,
+Neuenkirch, Nottwil, Oberkirch,
+Pfaffnau, Pfeffikon, Reiden,
+Rickenbach, Roggliswil, Schenkon,
+Schlierbach, Schötz, Sempach,
+Sursee, Triengen, Wauwil, Wikon,
+Winikon 7b
+bestehend aus den Gemeinden
+Alberswil, Altbüron, Buttisholz,
+Doppleschwand, Entlebuch,
+Escholzmatt, Fischbach, Flühli,
+Gettnau, Grossdietwil,
+Grosswangen, Hasle, Hergiswil,
+Luthern, Malters, Marbach,
+Menznau, Ohmstal, Romoos,
+Ruswil, Schüpfheim,
+Schwarzenberg, Ufhusen,
+Werthenstein, Wolhusen, Willisau 7b
 
 Regionale Arbeitsvermittlungszentren
 
@@ -117,6 +145,7 @@ wenn sie sich persönlich nicht genügend um zumutbare Arbeit bemühen (Art. 30 
 einen Kurs, zu dessen Besuch sie angewiesen worden sind, ohne entschuldbaren Grund nicht antreten
 oder diesen abbrechen (Art. 30 Abs. 1d AVIG); davon ausgenommen ist die Einstellung bei Ablehnung
 einer zugewiesenen zumutbaren Arbeit.
+
 b. Sie können Versicherte zum Besuch von Kursen zur Umschulung, Weiterbildung oder Eingliederung
 anhalten (Art. 59 ff. AVIG).
 c.
