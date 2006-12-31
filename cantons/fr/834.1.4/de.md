@@ -1,116 +1,79 @@
 ---
 jurisdiction: "FR"
 number: "834.1.4"
-title: "Gesetz über die Errichtung der öffentlich-rechtlichen Stiftung «Bellevue» für psychisch und geistig behinderte Personen"
+title: "Gesetz zur Aufhebung des Gesetzes über die Errichtung der öffentlich-rechtlichen Stiftung «Bellevue» für psychisch und geistig behinderte Personen und über ein Baurecht zu Gunsten der Stiftung «HorizonSud»"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/20818/de"
+version: "2007-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.4/versions/5561/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4764"
-format: "pdf"
+format: "lexwork"
 ---
 
 834.1.4
-Gesetz
-vom 8. Februar 1990
 
-über die Errichtung der öffentlich-rechtlichen Stiftung
-«Bellevue» für psychisch und geistig behinderte Personen
+Gesetz zur Aufhebung des Gesetzes über die Errichtung der öffentlich-rechtlichen Stiftung «Bellevue» für psychisch und geistig behinderte Personen und über ein Baurecht zu Gunsten der Stiftung «HorizonSud»
+
+vom 03.11.2006 (Fassung in Kraft getreten am 01.01.2007)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf die Artikel 52 und 59 des Schweizerischen Zivilgesetzbuches;
-gestützt auf den Artikel 27 des Einführungsgesetzes zum Schweizerischen
-Zivilgesetzbuch für den Kanton Freiburg;
-gestützt auf die spitalmedizinische Gesamtplanung vom 14. März 1989;
-nach Einsicht in die Botschaft des Staatsrates vom 20. November 1989;
+
+gestützt auf den Artikel 3 Abs. 3 des Gesetzes vom 8. Februar 1990 über die Errichtung der öffentlich-rechtlichen Stiftung «Bellevue» für psychisch und geistig behinderte Personen;
+
+nach Einsicht in die Botschaft des Staatsrats vom 19. September 2006;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-Art. 1
-Der Staatsrat wird ermächtigt, die Stiftung «Bellevue» des kantonalen
-öffentlichen Rechtes zu errichten und zu organisieren und den
-erforderlichen Beschluss zu erlassen. Diese Stiftung bezweckt die
-Aufnahme und die Beschäftigung von psychisch und geistig behinderten
-Personen.
-Art. 2
-Die Stiftung wird von einem Stiftungsrat verwaltet, dem sieben Mitglieder
-angehören; zwei Mitglieder werden vom Staatsrat bezeichnet, zwei vom
-Freiburger Gemeindeverband, zwei von Organisationen, die Behinderte
-betreuen, und eines von Pro Infirmis.
-Art. 3
-1 Das Eigentumsrecht der folgenden, im Grundbuch auf den Namen des
-Staates lautenden Gebäude wird unentgeltlich auf die Stiftung übertragen:
 
-1
+###### Art. 1 Aufhebung bisherigen Rechts
 
-Stiftung Bellevue für psychisch und geistig behinderte Personen – G
+<sup>1</sup> Das Gesetz vom 8. Februar 1990 über die Errichtung der öffentlich-rechtlichen Stiftung «Bellevue» für psychisch und geistig behinderte Personen (SGF 834.1.4) wird aufgehoben.
 
-Gemeinde
+###### Art. 2 Übertragung der Liegenschaften – Eigentum
 
-Grundstück-Nr.
+<sup>1</sup> Das Eigentum an den folgenden, im Grundbuch auf den Namen der Stiftung Bellevue eingetragenen Liegenschaften wird unentgeltlich an den Staat übertragen:
 
-Bezeichnung
+| Gemeinde | Grundstück-Nr. | Bezeichnung | Grundfläche |
+|---|---|---|---|
+| Marsens | 558 | Heim für Behinderte | 6920 m² |
+| Bulle | 762 | Wohnung und Platz | 769 m² |
 
-Grundfläche
+<sup>2</sup> Der Stand der Rechte über diese Liegenschaften geht aus Grundbuchauszügen vom 16. Mai 2006 hervor. Die Liegenschaften sind insbesondere nicht belastet durch ein im Grundbuch eingetragenes Grundpfandrecht.
 
-834.1.4
-Schatzung
-Franken
+###### Art. 3 Übertragung der Liegenschaften – Baurecht
 
-Heim für
-6920 m2 1 286 920.–
-Behinderte
-Bulle
-762
-Wohnung
-769 m2
-328 845.–
-und Platz
-2 Der Stand der Rechte auf diesen Liegenschaften ist aus zwei
-Grundbuchauszügen vom 2. November 1989 und 4. Januar 1990 und aus
-dem Teilungsverbal vom 4. Januar 1990 ersichtlich. Diese Liegenschaften
-sind insbesondere nicht belastet durch ein im Grundbuch eingetragenes
-Grundpfandrecht. Auf dem in Bulle gelegenen Gebäude besteht allerdings
-eine im Grundbuch nicht eingetragene Grundpfandsicherheit. Diese
-gewährleistet die Rückerstattung des vom Bund geleisteten Beitrages von
-173 330 Franken, falls die subventionierte Anstalt vor Ablauf von 25
-Jahren ihrer Zweckbestimmung entfremdet wird oder wenn die
-Liegenschaft an eine Körperschaft veräussert wird, deren gemeinnütziger
-Charakter nicht anerkannt ist. Dieses Grundpfandrecht wird von der
-Stiftung übernommen.
-3 Bei Auflösung der Stiftung fallen diese Liegenschaften wieder an den
-Staat zurück; er hat sie einer Zweckbestimmung zuzuführen, die derjenigen
-der Stiftung ähnlich ist.
-Marsens
+<sup>1</sup> Für die in Artikel 2 aufgeführten Grundstücke errichtet der Staat zugunsten der Stiftung HorizonSud (die Stiftung) ein auf Gegenleistung gründendes Baurecht nach den Artikeln 779 ff. des Schweizerischen Zivilgesetzbuches.
 
-558
+<sup>2</sup> Gibt die Stiftung ihre Tätigkeit vor Ablauf des Baurechts auf, so erlischt dieses. Die Grundstücke könnten weiterhin für gleichartige gemeinnützige Aufgaben verwendet werden.
 
-Art. 4
-1
-Der Gesamtarbeitsvertrag der Mitarbeiter, die Mitglieder der
-Freiburgischen Vereinigung der Institutionen für Behinderte und
-Gefährdete sind, ist für das Personal der Stiftung massgebend.
-2 Die erworbenen Rechte der Mitarbeiter, die vor Inkrafttreten des in
-Artikel 1 vorgesehenen Beschlusses der Gesetzgebung über das
-Dienstverhältnis und über die Besoldungen des Staatspersonals unterstellt
-waren, sind gewährleistet.
-3 ... 1)
-1) Übergangsbestimmung, die gegenstandslos geworden ist und die hier nicht
+###### Art. 4 Übertragung der Liegenschaften – Kosten
 
-wiedergegeben wird.
+<sup>1</sup> Die Übertragung erfolgt frei von Einregistrierungsgebühren und Handänderungssteuern. Die übrigen Kosten gehen zu Lasten der Stiftung.
 
-Art. 5
-Die Übertragung ist frei von Einregistrierungsgebühren. Alle weiteren
-Gebühren gehen zu Lasten der Stiftung.
+###### Art. 5 Übertragung der übrigen Güter
 
-2
+<sup>1</sup> Die übrigen Güter werden der Stiftung unentgeltlich übertragen.
 
-Stiftung Bellevue für psychisch und geistig behinderte Personen – G
+###### Art. 6 Personal
 
-834.1.4
+<sup>1</sup> Für das Personal der Stiftung gilt nach wie vor der Gesamtarbeitsvertrag, dem das Personal der Mitglieder der Freiburgischen Vereinigung der spezialisierten Institutionen unterstellt ist.
 
-Art. 6
-Der Staatsrat wird mit der Ausführung dieses Gesetzes beauftragt. Er
-bestimmt das Datum des Inkrafttretens. 1)
-1) Datum des Inkrafttretens: 1. Juli 1990 (StRB 19.6.1990).
+###### Art. 7 Inkrafttreten
 
-3
+<sup>1</sup> Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest.[^1]
+
+2006_137
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 03.11.2006 | Erlass | Grunderlass | 01.01.2007 | 2006_137 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 03.11.2006 | 01.01.2007 | 2006_137 |
+
+[^1]: Datum des Inkrafttretens: 1. Januar 2007 (StRB 19.12.2006).
