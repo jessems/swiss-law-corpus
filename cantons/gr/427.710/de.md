@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.710"
 title: "Vollziehungsverordnung über die staatliche Anerkennung der Ausweise der Theologischen Hochschule Chur"
 lang: "de"
-version: "1976-03-01"
-source: "https://www.lexfind.ch/tolv/46804/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8798"
 format: "pdf"
 ---
@@ -15,16 +15,19 @@ Gestützt auf Art. 6 der Verordnung über die Anerkennung der Ausweise der Theol
 Februar 1976 1
 von der Regierung erlassen am 8. März 1976
 I.
-Art.
 
 Anerkennungsverfahren
+
+Art.
+1
+
 1
 
 Gesuch
 
-1 Das Gesuch um staatliche Anerkennung der Abschlussausweise ist durch den Träger dem Erziehungsdepartement
+2 Das Gesuch um staatliche Anerkennung der Abschlussausweise ist durch den Träger dem Erziehungs-, Kultur- und
 
-(Departement) zuhanden der Regierung einzureichen.
+Umweltschutzdepartement (Departement) zuhanden der Regierung einzureichen.
 2 Dem begründeten Gesuch sind in zwei Exemplaren beizulegen:
 
 a)
@@ -61,7 +64,7 @@ Art.
 
 Prüfung
 
-Das Departement prüft, ob die in Artikel 4 der Verordnung 2 verlangten Voraussetzungen erfüllt sind. Es kann zur
+Das Departement prüft, ob die in Artikel 4 der Verordnung 3 verlangten Voraussetzungen erfüllt sind. Es kann zur
 Begutachtung Experten beiziehen.
 II.
 Art.
@@ -87,13 +90,13 @@ Vorschläge unterbreiten.
 
 Art.
 
-5
+5 4
 
 Ausweise
 
 Die Abschlussausweise (Diplom und Lizentiat) dürfen nach erfolgter Anerkennung durch die Regierung mit dem
 Aufdruck «Vom Kanton Graubünden staatlich anerkannter Ausweis» versehen werden. Sie sind vom Vorsteher des
-Erziehungsdepartementes mitzuunterzeichnen.
+Departementes mitzuunterzeichnen.
 Art.
 
 6
@@ -111,7 +114,7 @@ Schlussbestimmung
 Inkrafttreten
 
 Diese Vollziehungsverordnung tritt gleichzeitig mit der Verordnung über die Anerkennung der Ausweise der
-Theologischen Hochschule Chur in Kraft. 3
+Theologischen Hochschule Chur in Kraft. 5
 Endnoten
 
 1
@@ -120,8 +123,16 @@ BR 427.700
 
 2
 
-BR 427.700
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4286; am 1. Januar 2007 in Kraft getreten
 
 3
+
+BR 427.700
+
+4
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4286; am 1. Januar 2007 in Kraft getreten
+
+5
 
 Auf den 1. März 1976 in Kraft getreten
