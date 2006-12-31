@@ -1,103 +1,92 @@
 ---
 jurisdiction: "SZ"
 number: "330.211"
-title: "Kantonale Vollziehungsverordnung über Mass und Gewicht"
+title: "Kantonale Vollzugsverordnung zum Messgesetz"
 lang: "de"
-version: "1975-12-19"
-source: "https://www.lexfind.ch/tolv/81737/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16585"
 format: "pdf-layout"
 ---
 
-# Kantonale Vollziehungsverordnung über Mass und Gewicht[^1]
+# Kantonale Vollzugsverordnung zum Messgesetz[^1]
 
-(Vom 17. November 1975)
+(Vom 12. Dezember 2006)
 
 Der Regierungsrat des Kantons Schwyz,
 
-in Ausführung des Bundesgesetzes über Mass und Gewicht vom 24. Juni 1909 und der vom Bundesrat erlassenen Vollziehungsvorschriften,
+in Ausführung des Bundesgesetzes über das Messwesen vom 9. Juni 1977 (Messgesetz),[^2] der Messmittelverordnung vom 15. Februar 2006,[^3] der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^4] und der Verordnung über die Eich- und Kontrollgebühren im Messwesen vom 23. November 2005 (Eichgebührenverordnung),[^5]
 
 beschliesst:
 
-###### § 1 Aufsicht
+###### § 1 Eichkreis und Eichamt
 
-<sup>1</sup> Die Aufsicht über Mass und Gewicht steht dem Polizeidepartement zu.
+<sup>1</sup> Der Kanton bildet einen Eichkreis.
 
-<sup>2</sup> Vollzugsorgan ist das Polizeikommando.
+<sup>2</sup> Die Kantonspolizei führt das kantonale Eichamt. Das Eichamt besteht aus einem oder mehreren Eichmeistern und dem erforderlichen Hilfspersonal.
 
-###### § 2 Obliegenheiten der Aufsichtsbehörde
+<sup>3</sup> Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Geschlechter.
 
-Der Aufsichtsbehörde obliegen:
+###### § 2 Vollzug
 
-- a) die Aufsicht über den Eichmeister und über die ihm übergebenen Probemasse, Probegewichte und sonstigen Eichgerätschaften, soweit dies nicht durch die Inspektion des Bundesamtes für Mass und Gewicht geschieht;
-- b) die Kontrolle über die Einhaltung der Eichpflicht und über die Vornahme der Amtshandlungen der Eichmeister gemäss den Art. 3 und 12 ff. der Verordnung über Aufgaben und Befugnisse der Kantone im Mass- und Gewichtswesen, vom 12. März 1973;
-- c) die jährliche Berichterstattung über die Tätigkeit des Eichmeisters und über das Ergebnis der allgemeinen Nachschauen an den Regierungsrat.
+<sup>1</sup> Das Eichamt vollzieht die dem Kanton obliegenden Aufgaben im Messwesen.
 
-###### § 3 Eichkreis
+<sup>2</sup> Die Eichmeister sorgen im Eichkreis für den Vollzug der ihnen zugewiesenen Aufgaben. Sie vertreten sich gegenseitig.
 
-Der Kanton Schwyz umfasst einen Eichkreis.
+###### § 3 Aufsicht
 
-###### § 4 Eichmeister – a) Wahl
+<sup>1</sup> Das Militär- und Polizeidepartement übt die Aufsicht über die Tätigkeiten des Eichamts im Kanton aus.
 
-<sup>1</sup> Der Regierungsrat wählt auf vierjährige Amtsdauer einen vollamtlichen Eichmeister, der dem Polizeikorps angehört; er bestimmt die Stellvertretung. Die Amtsdauer fällt mit derjenigen der kantonalen Beamten zusammen.
+<sup>2</sup> Das Eichamt hat der Aufsichtsbehörde zuhanden des Bundesamtes jährlich über seine Vollzugstätigkeit Bericht zu erstatten.
 
-<sup>2</sup> Als Eichmeister sind nur Personen wählbar, die den vom Eidgenössischen Amt für Mass und Gewicht veranstalteten Instruktionskurs mit Erfolg bestanden haben.
+###### § 4 Zusammenarbeit
 
-###### § 5 b) Besoldung
+<sup>1</sup> Der Regierungsrat kann in Form von Verwaltungsvereinbarungen mit umliegenden Kantonen die Zusammenarbeit im Messwesen regeln.
 
-Die Besoldung richtet sich nach der Verordnung über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals.
+<sup>2</sup> Das Militär- und Polizeidepartement fördert die Zusammenarbeit mit den anderen Behörden des Kantons und anderer Kantone.
 
-###### § 6 c) Aufgaben
+###### § 5 Anforderungen an die Eichmeister
 
-<sup>1</sup> Zuständigkeit, Aufgaben und Pflichten des Eichmeisters werden durch die Art. 9 und 10 der Verordnung über Aufgaben und Befugnisse der Kantone im Mass- und Gewichtswesen, vom 12. März 1973, bestimmt.
+<sup>1</sup> Die Eichmeister müssen über die vom Bundesrecht vorgeschriebenen fachlichen Fähigkeiten verfügen, die für die Ausübung ihrer Tätigkeit notwendig sind und mindestens die vom Bundesamt durchgeführten Aus- und Weiterbildungskurse besuchen.
 
-<sup>2</sup> Der Eichmeister ist für die sachgemässe Aufbewahrung und den vollzähligen Bestand der vorgeschriebenen Normal- und Gebrauchsmasse, Gewichte und Ausrüstungsgegenstände verantwortlich. Verlorengegangene oder beschädigte Stücke sind zu ersetzen oder instandstellen zu lassen.
+<sup>2</sup> Soweit keine spezialrechtlichen Regelungen bestehen, richtet sich das Anstellungsverhältnis nach den Bestimmungen der Personal- und Besoldungsverordnung vom 26. Juni 1991.[^6]
 
-###### § 7 d) Nachschau
+###### § 6 Infrastruktur und Ausrüstung
 
-<sup>1</sup> Der Eichmeister führt periodisch die allgemeine Nachschau gemäss den Dienstanleitungen des Eidgenössischen Amtes für Mass und Gewicht durch. Er prüft sämtliche im Verkehr befindlichen Masse, Gewichte und Waagen auf ihre Richtigkeit. Beanstandete Masse, Gewichte und Waagen, die nicht im Anschluss an die Nachschau an Ort und Stelle instandgestellt werden können, sind auf schriftliche Aufforderung des Eichmeisters hin innert 3 Monaten zu ersetzen oder zu reparieren. Die Aufforderung muss den Namen und Vornamen oder die Firma des Besitzers sowie die Art der zu beanstandenden Mängel enthalten.
+Das Militär- und Polizeidepartement sorgt dafür, dass den Eichmeistern die zur Erfüllung ihrer Vollzugsaufgaben notwendige Infrastruktur und Ausrüstung zur Verfügung steht.
 
-<sup>2</sup> Der Eichmeister sorgt dafür, dass die Besitzer ihre Masse, Gewichte und Waagen sobald wie möglich zurückerhalten.
+###### § 7 Gebühren und Auslagen
 
-###### § 8 e) Berichte und Verzeichnis
+<sup>1</sup> Die Eichmeister erheben die Gebühren gemäss der Eichgebührenverordnung.
 
-<sup>1</sup> Der Eichmeister füllt über die tägliche Arbeit ein Rapportformular aus. Eine Kopie ist dem Polizeikommando zuzustellen.
+<sup>2</sup> Das Militär- und Polizeidepartement legt in einem Tarif die Benützungsgebühren für die öffentlichen Waagen sowie die Entschädigungsansätze für die Auslagen der Eichmeister nach der Eichgebührenverordnung fest.
 
-<sup>2</sup> Über die Nachschauen ist ein fortlaufendes Verzeichnis zu führen.
+###### § 8 Strafverfahren
 
-<sup>3</sup> Alljährlich bis spätestens Ende Januar liefert der Eichmeister der Aufsichtsbehörde einen Bericht über seine Tätigkeit ab.
+Die Strafverfolgung von Widerhandlungen gegen die Vorschriften des gesetzlichen Messwesens richtet sich nach den Vorschriften über die Strafprozessordnung vom 28. August 1974.[^7]
 
-###### § 9 Eichstätte
+###### § 9 Rechtsmittel
 
-<sup>1</sup> Die Aufsichtsbehörde stellt dem Eichmeister ein als Eichstätte dienendes Lokal zur Verfügung.
+Gegen Verfügungen des Eichamtes kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^8] Beschwerde beim Regierungsrat geführt werden.
 
-<sup>2</sup> Nacheichungen und Ausbesserungen im Anschluss an Nachschauen werden im Austauschverfahren vorgenommen.
+###### § 10 Aufhebung bisherigen Rechts
 
-###### § 10 Eichgeräte
+Mit Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschriften, namentlich die Kantonale Vollziehungsverordnung über Mass und Gewicht vom 17. November 1975[^9] sowie der Gebühren-Tarif für Wägungen auf öffentlichen Brückenwaagen und Viehwaagen vom 21. April 1980,[^10] aufgehoben.
 
-Die Eichstätte muss über die vorgeschriebenen technischen Ausrüstungen und amtlichen Stempel verfügen.
+###### § 11 Inkrafttreten
 
-###### § 11 Abgaben
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2007 in Kraft.[^11]
 
-<sup>1</sup> Für die amtliche Prüfung und Stempelung (das Eichen) und für das Nacheichen der eichpflichtigen Gegenstände entrichten die Eigentümer die bundesrechtlich festgesetzten Gebühren und den von der Aufsichtsbehörde festgelegten Spesenersatz.
+<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Ebenso haben die Eigentümer für die Kosten von Reparaturen eichpflichtiger Gegenstände, wie sie sich bei den Nachschauen ergeben, aufzukommen.
-
-###### § 12 Rechtsmittel
-
-Gegen Verfügungen des kantonalen Eichmeisters kann nach den Vorschriften über die Verwaltungsrechtspflege Beschwerde beim Regierungsrat geführt werden.
-
-###### § 13 Genehmigung
-
-Diese Verordnung bedarf der Genehmigung des Bundesrates.[^2]
-
-###### § 14 Inkraftsetzung
-
-<sup>1</sup> Die Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft.[^3] Sie wird in die Gesetzsammlung aufgenommen.
-
-<sup>2</sup> Alle ihr widersprechenden kantonalen Vorschriften, insbesondere die Ausführungsbestimmungen zur kantonalen Vollziehungsverordnung über Mass und Gewicht vom 6. Dezember 1930,[^4] werden aufgehoben.
-
-[^1]: GS 16-703.
-[^2]: Vom Eidg. Finanz- und Zolldepartement am 3. Februar 1976 genehmigt.
-[^3]: 19. Dezember 1975.
-[^4]: GS 11-3.
+[^1]: GS 21-103.
+[^2]: SR 941.20.
+[^3]: SR 941.210.
+[^4]: SR 941.292.
+[^5]: SR 941.298.1.
+[^6]: SRSZ 145.110.
+[^7]: SRSZ 233.110.
+[^8]: SRSZ 234.110.
+[^9]: GS 16-703.
+[^10]: Abl 1980 359.
+[^11]: Abl 2006 2176.
