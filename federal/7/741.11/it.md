@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (ONC)"
 short: "ONC"
 lang: "it"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20060301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20060301-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle norme della circolazione stradale
 741.11
 
 (ONC)1
-del 13 novembre 1962 (Stato 13 settembre 2005)
+del 13 novembre 1962 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 7 lettera a, 57 e 106 capoverso 1 della legge federale
@@ -1782,7 +1782,7 @@ Ciclopiste e corsie ciclabili
 1 I ciclisti devono dare la precedenza, se da una ciclopista o da una corsia ciclabile
 
 accedono alla carreggiata attigua e se, sorpassando, lasciano la corsia.
-2 I I velocipedi con rimorchio possono circolare sulle ciclopiste soltanto se non è
+2 I velocipedi con rimorchio possono circolare sulle ciclopiste soltanto se non è
 
 ostacolato l’altro traffico ciclistico. I pedoni possono usare la ciclopista dove mancano i marciapiedi e le strade pedonali.115
 3 I conducenti di altri veicoli possono circolare sulla corsia ciclabile delimitata da
@@ -2173,7 +2173,8 @@ carreggiate di zone con limite di velocità massimo di 30 km/h e zone d’incont
 d.
 
 carreggiate di strade secondarie, se lungo la strada mancano il marciapiede, il
-sentiero pedonale o la ciclopista e il volume di traffico nel momento dell’utenza è esiguo.
+sentiero pedonale o la ciclopista e il volume di traffico nel momento
+dell’utenza è esiguo.
 
 2 Per attività, segnatamente giuochi, praticate su un’area delimitata, può essere utilizzata l’area di traffico destinata ai pedoni e su strade secondarie con poco traffico
 (ad es. nei quartieri d’abitazione) tutta la superficie della carreggiata, nella misura in
@@ -3937,8 +3938,9 @@ di soccorso in caso di catastrofe;
 e.285 i trattori industriali, i carri con motore e i carri di lavoro come anche i loro
 rimorchi, nella misura in cui i veicoli siano utilizzati esclusivamente per trasporti agricoli durante le ore di divieto di circolare (art. 86 segg.);286
 f.287 i viaggi effettuati dalla Posta Svizzera nell’ambito del servizio universale che
-le incombe (art. 2 della legge del 30 aprile 1997288 sulle poste, LPO); in tali
-viaggi un quarto del volume di carico può essere occupato da merci da trasportare che rientrano nel settore dei servizi liberi (art. 9 LPO).
+le incombe (art. 2 della L del 30 apr. 1997288 sulle poste, LPO); in tali viaggi
+un quarto del volume di carico può essere occupato da merci da trasportare
+che rientrano nel settore dei servizi liberi (art. 9 LPO).
 5 Sono, inoltre, permessi i viaggi per soccorso in caso di infortuni o panne o in caso
 
 di guasti d’esercizio, segnatamente, nelle aziende pubbliche di trasporto e nel traffico
@@ -4032,20 +4034,18 @@ per spostamenti di veicoli e trasporti speciali che ostacolano la circolazione.2
 4 I permessi per circolare la domenica possono essere rilasciati per validi motivi nei
 
 casi indicati nel capoverso precedente e, inoltre, in caso di viaggi urgenti per manifestazioni, segnatamente per il trasporto di viveri e bevande. Se due giorni consecutivi
-cadono sotto il divieto di circolare la domenica (art. 91 cpv. 1), può essere rilasciato
-un permesso per il trasporto di derrate alimentari il secondo giorno (cpv. 3 lett. a).295
+
 290
 291
-292
 
 RS 817.0
-RS 817.02
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005
+[RU 1995 1491, 1996 1211, 1997 292 1145 1198 art. 24, 1998 108, 1999 303 I 8 1848
+2748 all. 5 n. 2, 2002 573, 2003 4793 I 4 4915, 2004 457 3035 3065 3553, 2005 1057
+1063 2695 II 15. RU 2005 5451 all. 2 I 1]. Vedi ora l'O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d'uso (RS 817.02).
+292 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005
 (RU 2004 5055).
 293 RS 783.0
 294 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2883).
-295 Per . introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2883).
 
 57
@@ -4054,6 +4054,8 @@ Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 200
 
 Circolazione stradale
 
+cadono sotto il divieto di circolare la domenica (art. 91 cpv. 1), può essere rilasciato
+un permesso per il trasporto di derrate alimentari il secondo giorno (cpv. 3 lett. a).295
 5 Per altri viaggi, il permesso è rilasciato solamente con il consenso dell’Ufficio
 
 federale. Se vi è urgenza, il Cantone può permettere, da sè, un viaggio indispensabile, informandone l’Ufficio federale.
@@ -4077,10 +4079,7 @@ per più viaggi e dei nuovi permessi duraturi deve essere trasmessa all’Uffici
 del 27 ott. 1976298 sull’ammissione alla circolazione di persone e veicoli, OAC),
 deve contenere indicazioni circa la natura della merce trasportata, i luoghi di carico e
 di destinazione, l’itinerario e il giorno del trasporto.299
-3 Contro la decisione di rifiuto dell’ultima istanza cantonale, è ammesso il ricorso al
-
-DATEC entro 30 giorni. Se è rilasciato un permesso, i Cantoni interessati possono
-ricorrere, nello stesso termine, allo stesso Dipartimento.
+3 ...300
 4 Il permesso può essere revocato in ogni momento, segnatamente in caso di abuso o
 
 se il motivo, per il quale è stato rilasciato, decade.
@@ -4096,30 +4095,37 @@ Manifestazioni vietate; eccezioni
 
 cuito alla presenza di pubblico tutte le siffatte gare in cui la stessa tratta è percorsa
 più volte senza interruzione.
-2 Sono, inoltre, vietate le manifestazioni, il cui regolamento permette ai concorrenti
-di eliminare gli avversari danneggiando il loro veicolo (corse di stock-car e simili), e
-le gare d’inseguimento degli aerostati con classificazione in base al tempo impiegato.
 
+295
 296
 297
 298
 299
+300
 
 58
 
+Per . introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2883).
 Introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1976 (RU 1976 2810).
 RS 741.51
 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2883).
+Abrogato dal n. II 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
 
 Norme di circolazione – O
 
 741.11
 
+2 Sono, inoltre, vietate le manifestazioni, il cui regolamento permette ai concorrenti
+di eliminare gli avversari danneggiando il loro veicolo (corse di stock-car e simili), e
+le gare d’inseguimento degli aerostati con classificazione in base al tempo impiegato.
 3 L’autorità cantonale può, tuttavia, permettere le gare di velocità con motoveicoli su
 prato, le gare d’abilità su terreno accidentato, le gare di velocità con veicoli speciali
-di 250 cm3 di cilindrata al massimo (ad es. go-kart) e gli slalom automobilistici.300
+di 250 cm3 di cilindrata al massimo (ad es. go-kart) e gli slalom automobilistici.301
 
 Art. 95
 
@@ -4147,13 +4153,27 @@ approntare controlli segreti; eccessi di velocità devono essere adeguatamente c
 Circa l’attestato di assicurazione, cfr. art. 30 e 31 dell’O del 20 nov. 1959
 sull’assicurazione dei veicoli (RS 741.31).
 
-Capo terzo: Disposizioni penali
+Capo terzo: Disposizioni penali302
 Art. 96
 
 (art. 103 cpv. 1 LCStr)
 
 Chiunque viola le disposizioni della presente ordinanza è punito con l’arresto o con
 la multa, se non è applicabile alcun’altra disposizione penale.
+
+301
+
+Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+(RU 2005 4487).
+302 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+
+59
+
+741.11
+
+Circolazione stradale
 
 Capo quarto: Disposizioni transitorie e finali
 Art. 97
@@ -4164,28 +4184,16 @@ Permessi
 1 Il DATEC può regolamentare dettagli tecnici e emanare istruzioni concernenti
 
 l’esecuzione della presente ordinanza. In casi speciali, l’USTRA può permettere
-deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.301 302
-
-300
-
-Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
-(RU 2005 4487).
-
-59
-
-741.11
-
-Circolazione stradale
-
+deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.303 304
 2 Sono riservate le prescrizioni speciali concernenti la circolazione dei veicoli mili-
 
 tari.
-Art. 98303
+Art. 98305
 
 Disposizione transitoria della modifica del 15 maggio 2002
 
 I veicoli già in circolazione che corrispondono alla definizione vigente prima del
-1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV304 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
+1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV306 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
 fino al 31 dicembre 2003 se provvisti di un contrassegno per velocipedi.
 Art. 99
 
@@ -4193,30 +4201,22 @@ Entrata in vigore; abrogazioni
 (art. 107 cpv. 1 e 3 LCStr)
 
 1 La presente ordinanza entra in vigore il 1° gennaio 1963.
-2 Alla stessa data entrano in vigore le disposizioni non ancora applicabili della legge
+2 Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr
 
-federale del 19 dicembre 1958305 sulla circolazione stradale e la legge federale del
-23 giugno 1961306 che modifica quella sulla circolazione stradale. L’articolo 12 della
-legge federale sulla circolazione stradale, è, tuttavia, applicabile ai veicoli a motore e
-ai rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie
-prescrizioni esecutive.
-3 Sono abrogati: la legge federale del 15 marzo 1932307 sulla circolazione degli
+e la legge federale del 23 giugno 1961307 che modifica quella sulla circolazione
+stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie prescrizioni esecutive.
+3 Sono abrogati: la legge federale del 15 marzo 1932308 sulla circolazione degli
 
 autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il
-decreto del Consiglio federale del 14 febbraio 1939308 concernente gli autoveicoli
+decreto del Consiglio federale del 14 febbraio 1939309 concernente gli autoveicoli
 impiegati pel trasporto di animali vivi.
 4 Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge
 
-federale del 15 marzo 1932309 sulla circolazione degli autoveicoli e dei velocipedi
+federale del 15 marzo 1932310 sulla circolazione degli autoveicoli e dei velocipedi
 restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono
-contrarie alla legge federale del 19 dicembre 1958310 sulla circolazione stradale o
-alle sue prescrizioni d’esecuzione. Il DATEC allestisce un elenco delle disposizioni
-ancora in vigore.
 
-301
-
-302
 303
+
 304
 305
 306
@@ -4234,26 +4234,27 @@ Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
 Abrogato dal n. I dell’O del 10 lug. 1972 (RU 1972 1777). Nuovo testo giusta il n. I
 dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 RS 741.41
-RS 741.01
 RS 741.01 art. 33 cpv. 1. e 2, e 49 cpv. 2.
 [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
 [CS 9 363]
 [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
-RS 741.01
 
 Norme di circolazione – O
 
 741.11
 
-Disposizioni finali della modificazione del 25 gennaio 1989311
+contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un
+elenco delle disposizioni ancora in vigore.
+
+Disposizioni finali della modifica del 25 gennaio 1989311
 Ad art. 3b cpv. 3
 L’obbligo per i ciclomotoristi di portare il casco vige a contare dal 1° gennaio 1990.
 Ad art. 41 cpv. 1 e 1bis
 L’articolo 41 capoversi 1 e 1bis è applicabile dal 1° luglio 1989
 
-Disposizioni finali della modificazione del 22 dicembre 1993312
+Disposizioni finali della modifica del 22 dicembre 1993312
 Ad art. 59a
 1 Il detentore di ogni autoveicolo immatricolato innanzi il 1° luglio 1994 ed equi-
 
@@ -4274,9 +4275,6 @@ l’equipaggiamento dei veicoli stradali313 previgente.
 
 braio 1995 è possibile rinunciare a una misurazione del fumo in occasione dei controlli successivi dei gas di scarico innanzi la prima messa in circolazione.
 
-Disposizione finale della modificazione del 22 ottobre 1997314
-Gli abiti, giusta l’articolo 48 capoverso 3 ONC, che non sono conformi alla norma
-svizzera SN 640 710 possono ancora essere usati fino al 31 dicembre 2000.
 311
 312
 313
@@ -4289,7 +4287,6 @@ RU 1994 167
 1992 536, 1993 2062, 1994 167 n. II 214 n. I, II 816 n. II 3 1326.
 RU 1995 4425 all. 1 n. I lett. a]. Vedi ora l’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali (RS 741.41).
-314 RU 1997 2404
 
 61
 
@@ -4297,29 +4294,36 @@ tecniche per i veicoli stradali (RS 741.41).
 
 Circolazione stradale
 
+Disposizione finale della modifica del 22 ottobre 1997314
+Gli abiti, giusta l’articolo 48 capoverso 3 ONC, che non sono conformi alla norma
+svizzera SN 640 710 possono ancora essere usati fino al 31 dicembre 2000.
+
+314
+
+62
+
+RU 1997 2404
+
+Norme di circolazione – O
+
+741.11
 Allegato I315
 
 315
 
-62
-
 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
-
-741.11
-
-Norme di circolazione – O
-
-Allegato II316
-
-316
-
-Abrogato dall’art. 72 n. 2 dell’O del 27 mag. 1981 sulla protezione degli animali
-(RS 455.1).
 
 63
 
 741.11
 
+Circolazione stradale
+
+Allegato II316
+
+316
+
 64
 
-Circolazione stradale
+Abrogato dall’art. 72 n. 2 dell’O del 27 mag. 1981 sulla protezione degli animali
+(RS 455.1).
