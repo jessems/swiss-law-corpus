@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d'exécution de la loi sur le notariat"
 lang: "fr"
-version: "2000-03-23"
-source: "https://www.lexfind.ch/tolv/170296/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/170300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi sur le notariat
+(RNot)
 
 E 6 05.01
 
@@ -41,7 +42,7 @@ Dans le cas prévu à l'article 29 de la loi, il est dressé en 2 exemplaires un
 
 Chapitre II Stage
 Art. 5 Certificat
-Peut demander un certificat officiel de stage le candidat qui s'est fait inscrire au début de son stage sur un registre tenu par le département des institutions (ci-après : département) et
+Peut demander un certificat officiel de stage le candidat qui s'est fait inscrire au début de son stage sur un registre tenu par le département des institutions (6) (ci-après : département) et
 qui justifie de l'accomplissement de ses obligations par des attestations qui lui sont délivrées tant par le ou les notaires dans les études desquels le stage s'est accompli que par le
 directeur du registre foncier, le préposé au registre du commerce et le président du Tribunal tutélaire.(3)
 Art. 6 Conditions
@@ -50,7 +51,7 @@ a) être citoyen suisse;
 b) être domicilié en Suisse;
 c) avoir l'exercice des droits civils;
 d) être âgé de 20 ans révolus;
-e) être titulaire d'une licence en droit délivrée par une université suisse;
+e) être titulaire d'une maîtrise universitaire en droit délivrée par une université suisse; (7)
 f) ne pas faire l'objet d'un jugement de faillite ou d'un acte de défaut de biens;
 g) n'avoir pas fait l'objet d'une condamnation à une peine privative de liberté en raison de faits contraires à la probité et à l'honneur, sauf si la condamnation a été radiée du casier
 judiciaire.(4)
@@ -60,15 +61,15 @@ occupation permanente.
 Chapitre III Examens
 Art. 7 Admission
 1 Ne peut être admis à subir l'examen prévu à l'article 41 de la loi que le candidat au bénéfice d'un certificat de stage, délivré par le département.
-2 Une session ne peut être organisée que si 2 candidats au moins le demandent. (2)
+2 Exception faite de l'épreuve sur le droit notarial, une session ne peut être organisée que si 2 candidats au moins le demandent. (7)
 3 Un émolument de 800 F doit être versé au département, préalablement à l'examen. (4)
 Art. 8 Commission d'examens
 Le Conseil d'Etat nomme les membres de la commission d'examens dont le tiers au moins sont des notaires.
-Art. 9 (4) Nature de l'examen
-1 L'examen comprend une épreuve sur les règles professionnelles, ainsi que des épreuves orales et écrites portant sur les connaissances théoriques et pratiques des candidats.
-2 L'épreuve sur les règles professionnelles est éliminatoire.
-Art. 10(4) Epreuve sur les règles professionnelles
-1 L'épreuve porte sur la déontologie notariale et la gestion d'une étude.
+Art. 9 (7) Nature de l'examen
+1 L'examen comprend une épreuve de droit notarial, ainsi que des épreuves orales et écrites portant sur les connaissances théoriques et pratiques des candidats.
+2 L'épreuve de droit notarial est éliminatoire.
+Art. 10 Epreuve de droit notarial (7)
+1 L'épreuve porte sur le droit notarial, la déontologie notariale et la gestion d'une étude. (7)
 2 Elle est passée devant une sous-commission formée de 2 notaires au moins.
 3 Le maximum est 6. L'épreuve est réussie si la note obtenue est au moins de 4.
 4 En cas de note égale ou supérieure à 5, l'épreuve est définitivement acquise.
@@ -79,25 +80,27 @@ l'établissement arbitraire d'un fait étant assimilé à une violation du droit
 Art. 11(4) Epreuves orales
 1 Les épreuves orales sont au nombre de 4.
 2 Elles portent sur les branches suivantes :
-a) le droit civil suisse;
-b) le droit commercial suisse, y compris la poursuite pour dettes et la faillite;
-c) le droit public fédéral et genevois, à l'exception des procédures civile et pénale;
-d) le droit international privé suisse.
+a) droit de la famille, droit des successions et droit international privé suisse;
+b) droit immobilier et droit des obligations;
+c) droit de l'entreprise et droit fiscal;
+d) droit genevois dans les matières concernant le notariat. (7)
 Art. 12(4) Epreuves écrites
 1 Les épreuves écrites sont au nombre de 4, dont 3 consistent dans la rédaction d'un acte notarié, à laquelle peuvent s'ajouter des questions ponctuelles.
 2 Elles portent sur les branches suivantes :
 a) droit civil (sauf droits réels);
-b) droits immobiliers;
+b) droit immobilier;(7)
 c) droit des sociétés;
 d) droit fiscal fédéral et genevois.
+3 Pour l'une des épreuves, au choix de la commission, le candidat sera noté sur la rédaction d'un acte; l'énoncé de cette épreuve tiendra compte de cette exigence formelle. (7)
+
 Art. 13(4) Modalités et notation
 1 La commission fixe les modalités de l'examen et en informe les candidats.
-
 2 Pour chaque épreuve le maximum est 6.
 3 Toute note égale ou supérieure à 5 est définitivement acquise, quels que soient les résultats obtenus aux autres épreuves.
 4 Pour le calcul de la moyenne, les épreuves écrites ont un coefficient 2 et les orales un coefficient 1.
 5 L'examen n'est réussi que si la moyenne générale obtenue est au moins de 4.
-6 Toute note inférieure ou égale à 1 entraîne l'échec de l'examen.
+6 Est éliminatoire toute note inférieure ou égale à 1, écrits et oraux confondus. Entraîne également l'échec le fait d'avoir au moins deux notes inférieures à 3 (écrits et oraux
+confondus).(7)
 7 En cas d'échec, le candidat ne peut se représenter au plus tôt qu'une année après.
 8 Si le candidat échoue à trois reprises, il ne peut se présenter à nouveau.
 Art. 13A(5) Recours
@@ -141,14 +144,13 @@ Sécurité des fonds appartenant à autrui
 de compensation, ni de nantissement.(2)
 5 Le notaire doit être en tout temps en mesure de remettre aux ayants droit tous les papiers-valeurs, titres et fonds qui lui ont été confiés. (2)
 
-Chapitre VII Dispositions finales
+Chapitre VII Dispositions finales et transitoires
 Art. 17 Clause abrogatoire
 Le règlement d'exécution de la loi sur le notariat, du 5 février 1943, est abrogé.
 Art. 18 Dispositions transitoires
-1 Les candidats inscrits au registre du stage avant le 21 janvier 1989 sont dispensés du stage à la Justice de paix et Tribunal tutélaire (3) et restent soumis aux dispositions du règlement
-d'exécution de la loi sur le notariat, du 5 février 1943.
-2 Dans un délai de 6 mois à partir de l'entrée en vigueur du règlement, les notaires en fonction doivent justifier, auprès du département, de l'existence des garanties prévues à l'article
-15. Dans le même délai, ils sont tenus de se conformer aux exigences de l'article 16.
+1 Les candidats titulaires d'une licence en droit ayant commencé leur stage avant l'entrée en vigueur des nouvelles dispositions demeurent soumis au régime des examens en vigueur
+au jour de leur inscription au registre du stage.
+2 Les candidats titulaires d'une licence en droit délivrée par une université suisse peuvent s'inscrire au stage et aux examens.
 
 RSG
 
@@ -156,7 +158,7 @@ Intitulé
 
 E 6 05.01
 
-R d'exécution de la loi sur le notariat
+R d’exécution de la loi sur le notariat
 
 Date d'adoption
 
@@ -175,19 +177,25 @@ Entrée en vigueur
 26.01.1996
 21.04.1999
 15.03.2000
+28.02.2006
+06.12.2006
 
 23.03.1996
 29.04.1999
 23.03.2000
+28.02.2006
+01.01.2007
 
 Modifications :
 1. n.t. : dénomination du département (5)
 2. n. : 7/3, ( d. : 15/6
+15/7) 15/6,
 (d. : 16/4
+16/5) 16/4;
 n.t. : 7/2, 9-13, 15/2
 3. n.t. : 5, 18/1
 4. n.t. : 6/1, 7/3, 9-13
 5. n. : 10/7, 13A
-
-15/7) 15/6,
-16/5) 16/4;
+6. n.t. : rectification selon 7C/1, B 2 05 (5)
+7. n. : 12/3;
+n.t. : 6/1e, 7/2, 9, 10 (note), 10/1, 11/2, 12/2b, 13/6, 18
