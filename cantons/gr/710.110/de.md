@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung zum Finanzhaushaltsgesetz"
 lang: "de"
-version: "2005-12-31"
-source: "https://www.lexfind.ch/tolv/43534/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -142,13 +142,17 @@ Finanzvermögen und Fremdmittel
 1 Das Finanzvermögen besteht neben den Kapitalanlagen und den vorsorglichen Landerwerbungen aus den flüssigen
 
 Mitteln, den Vorräten und den Guthaben.
-2 Das Finanzdepartement entscheidet über Geldmarktgeschäfte unbeschränkt. Es entscheidet im Rahmen der
+2
 
-Tresoreriebewirtschaftung über die Kapitalmarktanlagen und die Veräusserung von Finanzanlagen sowie die
-Neuaufnahme von langfristigem Fremdkapital von jeweils bis 10 Millionen Franken.
-3 Das Finanzdepartement hat für eine sichere und möglichst ertragsreiche Verwaltung des Finanzvermögens sowie für
+3 Das Departement für Finanzen und Gemeinden entscheidet über Geldmarktgeschäfte unbeschränkt. Es entscheidet
 
-die Beschaffung der notwendigen Finanzmittel zu sorgen.
+im Rahmen der Tresoreriebewirtschaftung über die Kapitalmarktanlagen und die Veräusserung von Finanzanlagen
+sowie die Neuaufnahme von langfristigem Fremdkapital von jeweils bis 10 Millionen Franken.
+3
+
+4 Das Departement für Finanzen und Gemeinden hat für eine sichere und möglichst ertragsreiche Verwaltung des
+
+Finanzvermögens sowie für die Beschaffung der notwendigen Finanzmittel zu sorgen.
 Art.
 
 13
@@ -225,7 +229,7 @@ b)
 
 c)
 
-3 100 Prozent auf Investitionsbeiträgen;
+5 100 Prozent auf Investitionsbeiträgen;
 
 d)
 
@@ -250,7 +254,7 @@ Abtragung eines Bilanzfehlbetrages
 
 1 Ein allfällig eingetretener Bilanzfehlbetrag ist mit Raten von mindestens 25 Prozent des Anfangswertes abzutragen. Die
 
-Tilgungsraten sind planmässig ab dem Budget des übernächsten Jahres zu berücksichtigen.
+Tilgungsraten sind plan-mässig ab dem Budget des übernächsten Jahres zu berücksichtigen.
 2 Ertragsüberschüsse der Laufenden Rechnung sind vollumfänglich zur Abtragung eines Bilanzfehlbetrages zu
 
 verwenden.
@@ -270,9 +274,11 @@ Spezialfinanzierungen
 1 Spezialfinanzierungen werden hauptsächlich aus zweckgebundenen Einnahmen gespiesen. Sie können ergänzend
 
 durch gesetzlich vorgesehene allgemeine Staatsmittel geäufnet werden.
-2 Sofern eine Zinspflicht besteht, werden Verpflichtungen und Vorschüsse der Spezialfinanzierungen zu den vom
+2
 
-Finanzdepartement festgelegten Zinssätzen verzinst.
+6 Sofern eine Zinspflicht besteht, werden Verpflichtungen und Vorschüsse der Spezialfinanzierungen zu den vom
+
+Departement für Finanzen und Gemeinden festgelegten Zinssätzen verzinst.
 3 Die Regierung löst jene Spezialfinanzierungen auf, deren Verwendungszweck entfallen ist oder nicht mehr sachgerecht
 
 verfolgt werden kann.
@@ -293,7 +299,7 @@ Interne Verrechnungen
 1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen für erbrachte Leistungen.
 2 Leistungen werden intern nur dann verrechnet, wenn sie für die Rechnungsstellung gegenüber Dritten und
 
-Spezialfinanzierungen sowie für den Nachweis der wirtschaftlichen Aufgabenerfüllung oder der Gesamtaufwendungen
+Spezialfinanzierungen sowie für den Nachweis der wirtschaftlichen Aufgabenerfüllung oder der Gesamtauf-wendungen
 erforderlich sind.
 Art.
 
@@ -355,10 +361,12 @@ Art.
 Budget und Jahresprogramm
 
 1 Die Regierung erlässt jährlich die Richtlinien und Zielsetzungen für die Erarbeitung des Budgets.
-2 Das Finanzdepartement koordiniert zeitlich und sachlich die Einreichung des Budgetentwurfs und erlässt die dafür
 
-nötigen Weisungen. Es ist ermächtigt, alle Anträge zu überprüfen und sie im Einvernehmen mit den Departementen und
-den kantonalen Gerichten zu berichtigen.
+7 Das Departement für Finanzen und Gemeinden koordiniert zeitlich und sachlich die Einreichung des Budgetentwurfs
+und erlässt die dafür nötigen Weisungen. Es ist ermächtigt, alle Anträge zu überprüfen und sie im Einvernehmen mit den
+Departementen und den kantonalen Gerichten zu berichtigen.
+2
+
 3 Dem Budgetentwurf sind die für die Überprüfung der Ausgaben und Einnahmen notwendigen Berechnungen und
 
 Unterlagen beizufügen.
@@ -395,10 +403,10 @@ Quantitative Kreditbindung
 
 1 Die Budgetkredite sind grundsätzlich einzuhalten. Kreditüberschreitungen sind nur in den Fällen nach Artikel 20 Absatz
 
-2 des Finanzhaushaltsgesetzes 4 zulässig.
+2 des Finanzhaushaltsgesetzes 8 zulässig.
 2 Grundsätzlich dürfen Verpflichtungen nur im Rahmen der Budgetkredite eingegangen werden. Darüber hinausgehende
 
-Verpflichtungen sind nur unter Vorbehalt der Kreditbewilligung durch die Geschäftsprüfungskommission des Grossen
+Verpflichtungen sind nur unter Vorbehalt der Kreditbewilligung durch die Geschäftsprüfungskom-mission des Grossen
 Rates zulässig. Davon ausgenommen sind Verpflichtungen im Rahmen von Verpflichtungskrediten sowie Ausgaben, für
 die nach Artikel 20 Absatz 2 des Finanzhaushaltsgesetzes kein Nachtragskredit nötig ist.
 Art.
@@ -424,9 +432,11 @@ anzufordern. Die entsprechenden Ausgaben dürfen erst getätigt werden, wenn die
 2 Nachtragskredite werden in der Regel nur beantragt, wenn eine besondere Notwendigkeit und Dringlichkeit
 
 ausgewiesen ist. Wenn möglich sind Nachtragskredite durch Minderausgaben zu kompensieren.
-3 Das Finanzdepartement überprüft die Nachtragskreditgesuche der Departemente und leitet sie an die Regierung
+3
 
-weiter.
+9 Das Departement für Finanzen und Gemeinden überprüft die Nachtragskreditgesuche der Departemente und leitet
+
+sie an die Regierung weiter.
 4 Die Finanzkontrolle legt der Geschäftsprüfungskommission des Grossen Rates Nachtragskreditanträge der Regierung
 
 und jene der kantonalen Gerichte nach Serien gesammelt vor.
@@ -439,15 +449,17 @@ Kreditüberschreitungen
 1 Werden nachtragskreditpflichtige Ausgaben ohne Kredit getätigt, unterbreitet die Regierung diese dem Grossen Rat
 
 zusammen mit der Staatsrechnung zur Entlastung. Über nachtragskreditbefreite Mehrausgaben nach Artikel 20 Absatz 2
-des Finanzhaushaltsgesetzes 5 ist er im Rahmen der Rechnungslegung summarisch zu orientieren.
+des Finanzhaushaltsgesetzes 10 ist er im Rahmen der Rechnungslegung summarisch zu orientieren.
 2 Mehrausgaben der kantonalen Gerichte gemäss Artikel 20 Absatz 2 Litera c des Finanzhaushaltsgesetzes sind
 
 vorgängig der Geschäftsprüfungskommission des Grossen Rates mitzuteilen.
-3 Mehrausgaben im Sinne von Artikel 20 Absatz 2 Litera d des Finanzhaushaltsgesetzes müssen durch kausal
+3
+
+11 Mehrausgaben im Sinne von Artikel 20 Absatz 2 Litera d des Finanzhaushaltsgesetzes müssen durch kausal
 
 verknüpfte, das gleiche Objekt oder Vorhaben betreffende Mehreinnahmen oder Minderausgaben im gleichen
-Rechnungsjahr vollständig ausgeglichen werden. Sie sind dem Finanzdepartement vorgängig mit entsprechendem
-Formular mitzuteilen.
+Rechnungsjahr vollständig ausgeglichen werden. Sie sind dem Departement für Finanzen und Gemeinden vorgängig mit
+entsprechendem Formular mitzuteilen.
 4 Die Departemente beschliessen über Kreditüberschreitungen im Sinne von Artikel 20 Absatz 2 Litera e des
 
 Finanzhaushaltsgesetzes (Schadenabwehr). Die Regierung ist darüber umgehend zu orientieren.
@@ -467,29 +479,29 @@ c)
 
 bis 50 000 Franken je Budgetkredit die Regierung mit besonderem Antragsformular.
 
-6 Mehrausgaben im Rahmen von Verpflichtungskrediten gemäss Artikel 20 Absatz 2 Litera g des
+6
 
-Finanzhaushaltsgesetzes von über 1 Mio. Franken bedürfen der vorgängigen Zustimmung des Finanzdepartementes.
+12 Mehrausgaben im Rahmen von Verpflichtungskrediten gemäss Artikel 20 Absatz 2 Litera g des
+
+Finanzhaushaltsgesetzes von über 1 Mio. Franken bedürfen der vorgängigen Zustimmung des Departementes für
+Finanzen und Gemeinden.
 Art.
 
-28
+28 13
 
-Personalkreditumlagerungen
+Kreditverwendung bei Stellenvakanzen und Dienstabwesenheiten
 
-Im Sinne von Artikel 20 Absatz 2 Litera h des Finanzhaushaltsgesetzes 6 können bei Stellenvakanzen und
-Dienstabwesenheiten die Budgetpositionen der Gehälter für das ständige Personal und die Aushilfen zusammengelegt
-werden. Dabei muss es sich um artgleiche oder ähnliche Dienstverrichtungen handeln. Derartige Kreditumlagerungen
-sind über das vorgesetzte Departement dem Personal- und Organisationsamt zur Bewilligung einzureichen. Sie sind
-betraglich zu beschränken.
+Bei Vakanzen und Dienstabwesenheiten auf Stellenplan-Stellen können die Dienststellen im Rahmen der
+Lohneinsparungen Aushilfen anstellen.
 Art.
 
 29
 
 Umlagerungen von Sachaufwandkrediten
 
-Im Sinne von Artikel 20 Absatz 2 Litera h des Finanzhaushaltsgesetzes 7 können Kreditumlagerungen innerhalb der
-Sachaufwandkonten (Kontengruppe 31) einer Dienststelle – ohne Nachweis einer besonderen Notwendigkeit und
-Dringlichkeit – bis 20 000 Franken durch das Departement und über 20 000 Franken durch die Regierung bewilligt
+Im Sinne von Artikel 20 Absatz 2 Litera h des Finanzhaushaltsgesetzes 14 können Kreditumlagerungen innerhalb der
+Sachaufwandkonten (Kontengruppe 31) einer Dienststelle - ohne Nachweis einer besonderen Notwen-digkeit und
+Dringlichkeit - bis 20 000 Franken durch das Departement und über 20 000 Franken durch die Regierung bewilligt
 werden.
 Art.
 
@@ -497,7 +509,7 @@ Art.
 
 Umlagerungen von Strassenbaukrediten
 
-Im Sinne von Artikel 20 Absatz 2 Litera h des Finanzhaushaltsgesetzes 8 können Umlagerungen innerhalb der
+Im Sinne von Artikel 20 Absatz 2 Litera h des Finanzhaushaltsgesetzes 15 können Umlagerungen innerhalb der
 Investitionskredite für den Ausbau der National-, Kantons- und Verbindungsstrassen (Kontengruppen 501) – ohne
 Nachweis einer besonderen Notwendigkeit und Dringlichkeit – bis 100 000 Franken pro Fall durch das Tiefbauamt, bis
 400 000 Franken pro Fall durch das Departement und über 400 000 Franken durch die Regierung bewilligt werden.
@@ -527,7 +539,6 @@ Kreditsumme beinhalten.
 3 Enthält ein Vorhaben sowohl finanzrechtlich neue als auch gebundene Ausgaben, sind diese zu ermitteln und
 
 auszuweisen.
-
 4 Die Kostenberechnung ist auf dem aktuellsten Preisstand vorzunehmen. Sofern eine künftige Teuerung zu
 
 berücksichtigen ist, ist der Verpflichtungskredit mit einer Preisklausel zu versehen.
@@ -546,17 +557,18 @@ Davon ausgenommen sind insbesondere Ersatzanschaffungen im Rahmen der Finanzplan
 Strassenprojekte.
 2
 
-9 Verpflichtungs- und Zusatzkredite sind dem Grossen Rat mit besonderer Botschaft zu beantragen, wenn sie dem
+16 Verpflichtungs- und Zusatzkredite sind dem Grossen Rat mit besonderer Botschaft zu beantragen, wenn sie dem
 
 fakultativen oder obligatorischen Finanzreferendum unterstehen. In den übrigen Fällen können sie ihm auch mit der
 Botschaft zum Budget oder zur Staatsrechnung beantragt werden, wobei die Regierung vorgängig dem Vorhaben
 zustimmen muss.
-10 In dringenden Fällen kann die Regierung Zusatzkredite, die nicht dem Finanzreferendum unterstehen, der
-Geschäftsprüfungskommission des Grossen Rates zuhanden des Grossen Rates mit einfachem Regierungsbeschluss
-beantragen. Die Geschäftsprüfungskommission kann diese dem Grossen Rat in der nächsten Session zum Entscheid
-vorlegen.
 3
 
+17 In dringenden Fällen kann die Regierung Zusatzkredite, die nicht dem Finanzreferendum unterstehen, der
+
+Geschäftsprüfungskommis-sion des Grossen Rates zuhanden des Grossen Rates mit einfachem Regierungsbeschluss
+beantragen. Die Geschäftsprüfungskommission kann diese dem Grossen Rat in der nächsten Session zum Entscheid
+vorlegen.
 Art.
 
 34
@@ -609,7 +621,7 @@ Art.
 
 Staatsrechnung
 
-1 Der Bericht zur Staatsrechnung besteht aus der Verwaltungs-, Bestandes-, Finanzierungs- und Mittelflussrechnung.
+1 Der Bericht zur Staatsrechnung besteht aus der Verwaltungs-, Bestan-des-, Finanzierungs- und Mittelflussrechnung.
 2 Er ist mit einem Anhang zu ergänzen, der über die Finanz- und Vermögenslage des Kantons näher Aufschluss gibt.
 
 Inhaltlich orientiert er sich an den allgemein anerkannten Normen der Rechnungslegung der öffentlichen Haushalte.
@@ -621,8 +633,8 @@ ein erläuternder Bericht mit den Beschlussanträgen an den Grossen Rat;
 b)
 
 der Vergleich mit dem Budget und der Vorjahresrechnung sowie die Begründung wesentlicher Abweichungen zum
-
 Voranschlag;
+
 c)
 
 die funktionale Gliederung der Ausgaben;
@@ -686,23 +698,11 @@ verrechnet werden.
 Kostenentwicklung anzupassen.
 Art.
 
-39
+39 18
 
 Gebührenfreiheit
 
-Mit Ausnahme von Verfahren vor dem Verwaltungsgericht werden keine Gebühren erhoben:
-a)
-
-in Verfahren betreffend Kantonsbeiträge;
-
-b)
-
-in personalrechtlichen Angelegenheiten;
-
-c)
-
-für Verrichtungen von geringem Aufwand.
-
+Für Verrichtungen von geringem Aufwand werden keine Gebühren erhoben.
 V.
 
 Beiträge
@@ -733,7 +733,7 @@ Art.
 Periodische Überprüfung
 
 Die Departemente überprüfen die Kantonsbeiträge periodisch aufgrund einer von der Regierung vorgegebenen
-Prioritätenordnung nach den Grundsätzen des Finanzhaushaltsgesetzes 11 .
+Prioritätenordnung nach den Grundsätzen des Finanzhaushaltsgesetzes 19 .
 Art.
 
 43
@@ -741,7 +741,6 @@ Art.
 Offene Beitragsverpflichtungen
 
 Die Dienststellen melden der Finanzverwaltung jeweils nach Ablauf eines Kalenderjahres den Stand der zugesicherten,
-
 abgelösten und noch offenen Beiträge.
 Art.
 
@@ -752,6 +751,7 @@ Beitragsminimum
 1 Kantonsbeiträge werden nur ausbezahlt, wenn sie pro Empfänger, Bereich und Jahr mindestens 500 Franken
 
 betragen.
+
 2 Vorbehalten bleiben Beiträge mit gesetzlicher Verpflichtung sowie Mitgliederbeiträge.
 
 Art.
@@ -761,7 +761,7 @@ Art.
 Zusicherungskompetenzen
 
 1 Grundsätzlich richtet sich die Zuständigkeit für die Zusicherung von Beiträgen nach der Spezialgesetzgebung.
-2 Liegen keine gesetzlichen Bestimmungen über die Zusicherungskompetenzen vor oder ist aufgrund der
+2 Liegen keine gesetzlichen Bestimmungen über die Zusicherungskom-petenzen vor oder ist aufgrund der
 
 Spezialgesetzgebung der Kanton beziehungsweise die Regierung für die Beitragsgewährung zuständig, wird diese
 Kompetenz wie folgt an die Departemente und Dienststellen übertragen:
@@ -788,13 +788,14 @@ Beiträgen sind die Dienststellen zuständig.
 Ausgabenkompetenzen).
 VI.
 Art.
+1
 
 Zuständigkeiten
 47
 
-Finanzdepartement
+Departement für Finanzen und Gemeinden 20
 
-1 Das Finanzdepartement hat insbesondere:
+21 Das Departement für Finanzen und Gemeinden hat insbesondere:
 
 a)
 
@@ -816,19 +817,17 @@ Haftung des Kantons als Strasseneigentümer. Diese werden vom Bau-, Verkehrs- un
 3 Es setzt jährlich die Zinssätze für die Aktiv- und Passivkapitalien, die Verzugs- und Vergütungszinsen, die Mahn- und
 
 Inkassogebühren sowie die massgebenden Beträge für Rückerstattungen fest.
-Art.
-
-48
+Art. 48 22
 
 Mitberichtsverfahren
 
-1 Neue Geschäfte mit namhaften Auswirkungen auf den allgemeinen Kantonshaushalt sind dem Finanzdepartement vor
+1 Neue Geschäfte mit namhaften Auswirkungen auf den allgemeinen Kantonshaushalt sind dem Departement für
 
-dem Beschluss für eine finanzwirtschaftliche oder finanzrechtliche Vorprüfung zuzustellen. Davon ausgenommen sind
-Geschäfte im Rahmen des ordentlichen Budgetvollzugs.
-2 Für das Mitberichtsverfahren sind dem Finanzdepartement in der Regel zwei Wochen, im Zusammenhang mit
+Finanzen und Gemeinden vor dem Beschluss für eine finanzwirtschaftliche oder finanzrechtliche Vorprüfung zuzustellen.
+Davon ausgenommen sind Geschäfte im Rahmen des ordentlichen Budgetvollzugs.
+2 Für das Mitberichtsverfahren sind dem Departement für Finanzen und Gemeinden in der Regel zwei Wochen, im
 
-Botschaften vier Wochen einzuräumen.
+Zusammenhang mit Botschaften vier Wochen einzuräumen.
 Art.
 
 49
@@ -836,14 +835,18 @@ Art.
 Kantonale Gerichte, Standeskanzlei und Departemente
 
 1 Die kantonalen Gerichte sind kreditmässig der Regierung gleichgestellt.
-2 Die Aufsichtskommission über Rechtsanwälte und die Notariatskommission fallen kreditmässig in den
+2
 
-Zuständigkeitsbereich des Justiz-, Polizei- und Sanitätsdepartementes.
+23 Die Aufsichtskommission über Rechtsanwälte und die Notariatskom-mission fallen kreditmässig in den
+
+Zuständigkeitsbereich des Departementes für Justiz, Sicherheit und Gesundheit.
 3 Die Standeskanzlei ist kreditmässig den Departementen gleichgestellt.
-4 Die kantonalen Gerichte und die Departemente können für ihren Finanzbereich Verfügungen und Weisungen erlassen.
+4
 
-Diese sind dem Finanzdepartement, der Finanzverwaltung und der Finanzkontrolle mitzuteilen.
+24 Die kantonalen Gerichte und die Departemente können für ihren Finanzbereich Verfügungen und Weisungen
 
+erlassen. Diese sind dem Departement für Finanzen und Gemeinden, der Finanzverwaltung und der Finanzkontrolle
+mitzuteilen.
 Art.
 
 50
@@ -854,8 +857,8 @@ Die Dienststellen:
 a)
 
 kontrollieren laufend die Beanspruchung der bewilligten Budget- und Verpflichtungskredite und sind für deren
-Einhaltung besorgt;
 
+Einhaltung besorgt;
 b)
 
 stellen die vorschriftsgemässe, sparsame und wirtschaftliche Verwendung ihrer Kredite und der ihnen anvertrauten
@@ -958,9 +961,8 @@ Einnahmenverzichte
 
 1 Der Verzicht auf Einnahmen gilt grundsätzlich als Ausgabe im Sinne von Artikel 9 Absatz 1 des
 
-Finanzhaushaltsgesetzes 12 .
-
-2 Auf die Einforderung von Guthaben darf nur ganz oder teilweise verzichtet werden, wenn:
+Finanzhaushaltsgesetzes 25 .
+2 Auf die Einforderung von Guthaben darf nur ganz oder teilweise ver-zichtet werden, wenn:
 
 a)
 
@@ -995,25 +997,26 @@ bis 5 000 Franken die mit dem Inkasso betraute Dienststelle;
 
 b)
 
-in den übrigen Fällen das Finanzdepartement.
+26 in den übrigen Fällen das Departement für Finanzen und Gemeinden.
 
 Art.
+1
 
 56
 
 Ausgabenberechtigte Personen
 
-1 Die Departemente können in erster Linie die jeweiligen Dienststellenleitenden und Stellvertretungen für ihren
+27 Die Departemente können in erster Linie die jeweiligen Dienststellenleitenden und Stellvertretungen für ihren
 
 Fachbereich als ausgabenberechtigt bezeichnen. In grösseren Dienststellen kann diese Kompetenz mit Zustimmung des
-Finanzdepartementes auch anderen Mitarbeitenden gewährt werden.
+Departementes für Finanzen und Gemeinden auch anderen Mitarbeitenden gewährt werden.
 2 Falls die Ausgabenkompetenz durch eine übergeordnete Instanz in besonderer Form (Regierungsbeschluss,
 
 Departementsverfügung) delegiert wurde, können die ausgabenberechtigten Personen der zuständigen Dienststelle
 sämtliche entsprechenden Zahlungen auslösen.
 3 Die Departementsvorstehenden sowie die Departementssekretärinnen und Departementssekretäre, die
 
-Gerichtspräsidien und deren Stellvertretungen sowie der Kanzleidirektion sind auch für alle ihnen unterstellten
+Gerichtspräsidien und deren Stellver-tretungen sowie der Kanzleidirektion sind auch für alle ihnen unterstellten
 Dienststellen und Fachbereiche ausgabenberechtigt.
 4 Wer durch eine Ausgabe begünstigt wird oder die entsprechende Leistung alleine bestellt hat, ist für diesem Fall nicht
 
@@ -1060,19 +1063,17 @@ Aufbewahrungspflicht
 
 Unterlagen des Rechnungswesens sind solange aufzubewahren, wie sie als Beweismittel sowie zur Festlegung von
 Schuld- und Forderungsverhältnissen zur Verfügung stehen müssen, mindestens jedoch während 10 Jahren.
-
 IX.
-
-Schlussbestimmungen
-
 Art.
 
+Schlussbestimmungen
 60
 
 Aufhebung von Erlassen
 
 Mit In-Kraft-Treten dieser Verordnung werden die Ausführungsbestimmungen zum Finanzhaushaltsgesetz vom 8.
-Dezember 1998 13 aufgehoben.
+
+Dezember 1998 28 aufgehoben.
 Art.
 
 61
@@ -1091,23 +1092,23 @@ BR 710.100
 
 3
 
-Fassung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 4
 
-BR 710.100
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 5
 
-BR 710.100
+Fassung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
 
 6
 
-BR 710.100
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 7
 
-BR 710.100
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 8
 
@@ -1115,20 +1116,81 @@ BR 710.100
 
 9
 
-Fassung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 10
 
-Einfügung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
+BR 710.100
 
 11
 
-BR 710.100
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 12
 
-BR 710.100
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 13
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+14
+
+BR 710.100
+
+15
+
+BR 710.100
+
+16
+
+Fassung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
+
+17
+
+Einfügung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
+
+18
+
+Fassung gemäss Art. 18, Ziff. 5 der Verordnung über die Kosten in Verwaltungsverfahren vom 12. Dezember 2006; am
+1. Januar 2007 in Kraft getreten.
+
+19
+
+BR 710.100
+
+20
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+21
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+22
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+23
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+24
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+25
+
+BR 710.100
+
+26
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+27
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+28
 
 AGS 1998, 4409 und Änderungen gemäss Register AGS
