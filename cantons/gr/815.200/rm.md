@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "815.200"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "rm"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/41517/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41521/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7922"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Art.
 
 2
 
-2. Regenza
+2. regenza
 
 La regenza:
 a)
@@ -71,7 +71,7 @@ Art.
 
 3
 
-Exigenzas
+Pretensiuns
 
 1 Il servetsch tecnic che vegn pretendì d'ina vischnanca è determinà, sche quella dispona per sasezza u ensemen cun
 
@@ -125,7 +125,7 @@ Departament
 Il departament dat las suandantas permissiuns:
 a)
 
-per far las revisiuns d'implants che cuntegnan liquids privlus per las auas (art. 23 LPA 5 );
+per far las revisiuns d'implants che cuntegnan liquids privlus per las auas (art. 23 LPA1));
 
 b)
 
@@ -133,7 +133,7 @@ per per aua (art. 29 LPA), cun resalva da l'artitgel 5 litera da questa ordinazi
 
 c)
 
-per excepziuns dal scumond da cuvrir u metter en bischens auas currentas (art. 38 al. 2 LPA 6 );
+per excepziuns dal scumond da cuvrir u metter en bischens auas currentas (art. 38 al. 2 LPA 5 );
 
 d)
 
@@ -146,7 +146,7 @@ sutterrana tar implants da fermada cun pitschna autezza da fermada art. 43 al. 5
 
 f)
 
-per l’explotaziun da gera, sablun ed auter material u per stgavaments preparatoris (art. 44 al. 1 LPA).
+per l’explotaziun da gera, sablun ed auter material u per stgavaments preparatorics (art. 44 al. 1 LPA).
 
 Art.
 
@@ -180,7 +180,7 @@ per eriger, midar ed engrondir implants che cuntegnan liquids prilus per las aua
 f)
 
 per remplazzar implants existents tras auters implants che quels numnads en l'artitgel 23 alineas 1 e 2 da
-l'ordinaziun davart la protecziun da las auas 7 (art. 23 al. 5 OPA);
+l'ordinaziun davart la protecziun da las auas 6 (art. 23 al. 5 OPA);
 
 g)
 
@@ -190,11 +190,11 @@ per excepziuns dal volumen d'utilisaziun permess per tancs, fixà per il sectur 
 h)
 
 per indrizs da manaschi e circulaziuns cun liquids privlus per las auas che retiran u portan chalur a l'aua u al terren
-(art. 37 al. 2 OPA, art. 28 LCPA 8 );
+(art. 37 al. 2 OPA, art. 28 LCPA 7 );
 
 i)
 
-per excepziuns dal scumond da remetter material d'alluviuns en las auas (art. 41 al. 1 LPA).
+für Ausnahmen vom Verbot, Treibgut ins Gewässer zurückzugeben (Art. 41 Abs. 1 GSchG).
 
 Art.
 
@@ -202,10 +202,10 @@ Art.
 
 Autoritad d'approvaziun tenor la legislaziun speziala
 
-1 Sch'in project è suttamess ad ina procedura d'approvaziun da la concessiun u dal project tenor la legislaziun speziala,
+1 Sch'in project è suttamess ad ina procedura d'approvaziun da la concessiun u dal project tenor la legislaziun
 
-è l'autoritad d'approvaziun respectiva cumpetenta per dar eventualas permissiuns necessarias tenor il dretg davart la
-protecziun da las auas.
+speziala, è l'autoritad d'approvaziun respectiva cumpetenta per dar eventualas permissiuns necessarias tenor il dretg
+davart la protecziun da las auas.
 2 Las permissiuns tenor il dretg davart la protecziun da las auas dastgan vegnir concedidas mo sche l'approvaziun da
 
 quella autoritad da permissiun, ch'è normalmain cumpetenta, è avant maun.
@@ -238,7 +238,7 @@ Art.
 1 Durant il temp d'exposiziun pon persunas cun dretg da far recurs inoltrar protestas tar la vischnanca.
 2
 
-9 Suenter la scadenza dal termin da protesta transmetta la vischnanca ils documents da dumonda inclusiv eventualas
+8 Suenter la scadenza dal termin da protesta transmetta la vischnanca ils documents da dumonda inclusiv eventualas
 
 protestas al post spezialisà per mauns da l'autoritad da permissiun cumpetenta. Sche la dumonda per ina permissiun dal
 dretg davart la protecziun da las auas stat en connex cun in project da construcziun, per il qual igl è necessari ina
@@ -250,7 +250,7 @@ communitgar quella a la petenta u al petent ed ad eventualas persunas che fan pr
 4 La vischnanca communitgescha la permissiun dal dretg da la protecziun da las auas ensemen cun la permissiun da
 
 construcziun.
-5 ... 10
+5 … 9
 
 Art.
 
@@ -278,11 +278,11 @@ Ulteriuras dumondas
 
 permissiun da construcziun u cun ina dumonda d'approvaziun speziala da la concessiun u dal project, ston vegnir
 inoltradas directamain al post spezialisà.
-2 Il post spezialisà publitgescha la dumonda en il fegl uffizial dal chantun ed expona ils documents da la dumonda durant
+2 10 Il post spezialisà publitgescha la dumonda en il fegl uffizial dal chantun ed expona ils documents da la dumonda
 
-20 dis tar l'uffizi per la protecziun da l'ambient per l'invista publica. Exceptadas da l'obligaziun da publicaziun e
-d'exposiziun èn las permissiuns, cunter il conceder da las qualas i n'exista betg il dretg da recurs tenor l'artitgel 12 alinea
-1 da la lescha davart la protecziun da la natira e da la patria 11 .
+durant 30 dis tar l'uffizi per l'invista publica. Exceptadas da l'obligaziun da publicaziun e d'exposiziun èn las permissiuns,
+cunter il conceder da las qualas i n'exista betg il dretg da recurs tenor l'artitgel 12 alinea 1 da la lescha davart la
+protecziun da la natira e da la patria.
 3 Durant il temp d'exposiziun pon persunas cun dretg da far recurs inoltrar protestas tar il post spezialisà.
 4 La communicaziun da la permissiun dal dretg da la protecziun da las auas a la petenta u al petent ed ad eventualas
 
@@ -290,7 +290,7 @@ persunas che fan protesta succeda directamain tras l'autoritads da permissiun.
 IV.
 Art.
 
-Communicaziuns
+Annunzias
 13
 
 Eveniments extraordinaris
@@ -336,11 +336,11 @@ Cun l'entrada en vigur da questa ordinaziun èn abolidas tut las prescripziuns c
 spezial:
 a)
 
-l'ordinaziun davart la protecziun da las auas dal cussegl grond dals 3 d'october 1973 12 ;
+l'ordinaziun davart la protecziun da las auas dal cussegl grond dals 3 d'october 1973 11 ;
 
 b)
 
-ils artitgels 19 fin 24 da l'ordinaziun davart l'economisaziun dals ruments dal 1. da zercladur 1989 13 .
+ils artitgels 19 fin 24 da l'ordinaziun davart l'economisaziun dals ruments dal 1. da zercladur 1989 12 .
 
 Art.
 
@@ -348,7 +348,7 @@ Art.
 
 Entrada en vigur
 
-Questa ordinaziun entra en vigur cun la lescha introductiva tar la lescha federala davart la protecziun da las auas 14
+Questa ordinaziun entra en vigur cun la lescha introductiva tar la lescha federala davart la protecziun da las auas 13
 (LCPA).
 annotaziun finala
 1
@@ -373,40 +373,37 @@ CS 814.20
 
 6
 
-CS 814.20
+CS 814.226.21
 
 7
 
-CS 814.226.21
-
-8
-
 DG 815.100
 
-9
+8
 
 versiun tenor l'ordinaziun davart l'aboliziun e l'adattaziun da relaschs dal cussegl grond en connex cun la revisiun da la
 lescha davart la planisaziun dal territori dal chantun Grischun (LPTGR); CUL 2005, FUC_1629; entra en vigur ensemen
 cun la revisiun da la lescha davart la planisaziun dal territori (LPTGR) il 1. da november 2005
 
-10
+9
 
 abolì tenor l'ordinaziun davart l'aboliziun e l'adattaziun da relaschs dal cussegl grond en connex cun la revisiun da la
 lescha davart la planisaziun dal territori dal chantun Grischun (LPTGR); CUL 2005, FUC_1629; entra en vigur ensemen
 cun la revisiun da la lescha davart la planisaziun dal territori (LPTGR) il 1. da november 2005
 
+10
+
+versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5022; entrà en vigur il 1. da schaner 2007
+
 11
-
-CS 451
-
-12
 
 CUL 1974, 424, CUL 1989, 2217 e CUL 1995, 3422
 
-13
+12
 
 CUL 1989, 2213
 
-14
+13
 
 il 1. d'october 1997
