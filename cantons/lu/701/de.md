@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/61102/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/61105/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
@@ -90,6 +90,7 @@ Rahmenkontrakt oder in Weisungen des vorgesetzten Departementes oder des Gemeind
 Alle umweltrelevanten Daten stehen kantonalen und kommunalen Behörden zur Verfügung.
 
 III. Luftreinhaltung
+
 1. Massnahmen im Baubewilligungsverfahren
 
 §7
@@ -130,13 +131,16 @@ werden.
 2. Massnahmen bei Feuerungsanlagen
 
 §9
+1
 
 Zuständigkeiten
 
-Die Gemeinden sorgen für Messung, Kontrolle und Sanierung der Feuerungsanlagen, die mit Heizöl «extra
-leicht» oder mit Gas betrieben werden und eine Feuerungswärmeleistung bis zu 350 kW aufweisen
-(Hausfeuerungen).
-1
+Die Gemeinden sorgen nach den Vorgaben der LRV für Messung, Kontrolle und Sanierung
+
+a. der Gas- und der Ölfeuerungsanlagen für Heizöl «extra leicht» mit einer Feuerungswärmeleistung bis
+350 kW,
+b. der Holzfeuerungsanlagen für ausschliesslich naturbelassenes Holz mit einer Feuerungswärmeleistung
+bis 70 kW. 4a
 
 Bei allen andern Feuerungsanlagen ist für Messung, Kontrolle und Sanierung die Dienststelle Umwelt und
 Energie zuständig.
@@ -255,13 +259,12 @@ Laserstrahlen vom 24. Januar 1996 7 .
 Es kann für Lärmmessungen und andere Kontrollen die Kantonspolizei beiziehen.
 
 § 19
-1
 
 Strassensanierungsprogramm und Mehrjahrespläne
 
 Das Bau-, Umwelt- und Wirtschaftdepartement 8 bearbeitet die Strassensanierungsprogramme und die
-
 Mehrjahrespläne zuhanden des Regierungsrates.
+1
 
 Die von den Gemeinden aufgestellten Strassensanierungsprogramme werden nach Überprüfung durch das
 Bau-, Umwelt- und Wirtschaftsdepartement durch Beschluss des Regierungsrates in das dem Bund
@@ -269,6 +272,7 @@ einzureichende kantonale Programm integriert.
 2
 
 V. Abfallbewirtschaftung
+
 1. Allgemeine Bestimmungen
 
 § 20
@@ -291,8 +295,8 @@ Es legt dem Regierungsrat die Abfallplanung zum Beschluss vor.
 
 Getränkeverpackungen
 
-Das Kantonale Laboratorium vollzieht die Bestimmungen nach der eidgenössischen Verordnung über
-Getränkeverpackungen vom 5. Juli 2000 10 .
+Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz 9a vollzieht die Bestimmungen nach
+der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000 10 .
 § 22
 
 Elektrische und elektronische Geräte
@@ -322,7 +326,6 @@ Stellungnahme ab, soweit der Regierungsrat für die Bewilligung zuständig ist.
 Deponienachsorge
 
 Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umweltschutz
-
 (Umweltschutzgesetz, USG) vom 7. Oktober 1983 14 der Abschluss, die Nachsorge und die Sanierung der
 Deponie.
 
@@ -511,9 +514,8 @@ Besondere Zuständigkeiten
 
 Das Bau-, Umwelt- und Wirtschaftsdepartement nimmt die Aufgaben im Zusammenhang mit der
 Verwendung umweltgefährdender Stoffe (Pflanzenbehandlungsmittel) an National- und Kantonsstrassen
-1
-
 wahr.
+1
 
 Die Strassenverwaltungsbehörde nimmt die Aufgaben im Zusammenhang mit der Verwendung von
 Auftaumitteln im öffentlichen Winterdienst wahr und erstellt für öffentliche Strassen, Wege und Plätze
@@ -527,6 +529,7 @@ keine anderen Zuständigkeiten festgelegt sind.
 3
 
 VIII. Schutz vor Schädigungen durch ausserordentliche Ereignisse
+
 1. Vorsorge, allgemeine Aufgaben
 
 § 37
@@ -573,8 +576,10 @@ Alarmierung und Information der Bevölkerung
 
 Die Alarmierung und die Information der Bevölkerung werden in einer Weisung des Bau-, Umwelt- und
 Wirtschaftsdepartementes geregelt.
+§ 41a 19
 
-§ 41a 19 Gefahrengutbeauftragtenverordnung
+Gefahrengutbeauftragtenverordnung
+
 Die Kantonsapothekerin oder der Kantonsapotheker vollzieht im Bereich der Strasse die Verordnung über
 Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern
 (Gefahrengutbeauftragtenverordnung) vom 15. Juni 2001 20 .
@@ -687,6 +692,7 @@ Dienststellen und der betroffenen Gemeinde in der Regel innert einem Monat. 25
 3
 
 X. Bearbeitungszeit
+
 § 49 26
 Bei Anfragen und ähnlichen Eingaben sind 90 Prozent der Fälle im Jahr innert 10 Arbeitstagen zu erledigen.
 Bei Gesuchen sind 90 Prozent der Fälle im Jahr innert 30 Arbeitstagen mit Entscheid zu erledigen.
@@ -733,4 +739,841 @@ Luzern, 15. Dezember 1998
 
 Im Namen des Regierungsrates
 Der Schultheiss: Paul Huber
+
 Der Staatsschreiber: Viktor Baumeler
+
+* G 1998 553
+1 SRL Nr. 700
+2 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 5, 7, 9, 10, 14, 16–18, 20,
+22, 25, 29–34, 36–38, 46 und 50 die Bezeichnung «Amt für Umweltschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+3 SRL Nr. 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 SR 814.318.142.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+4a Fassung gemäss Änderung vom 8. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 242).
+5 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+6 SR 814.018
+7 SR 814.49
+8 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 19, 33,
+36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
+9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+9a Gemäss Änderung vom 17. Februar 2006 der SRL Nr. 37, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde die Bezeichnung
+«Kantonales Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+10 SR 814.621
+11 SR 814.016
+12 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+13 SRL Nr. 735
+14 SR 814.01. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+15 SR 814.015
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+17 SR 814.013. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+18 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie,
+Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+19 Fassung gemäss Änderung vom 28. Januar 2003, in Kraft seit dem 1. Februar 2003 (G 2003 8).
+20 SR 741.622
+21 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 42–44
+die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+22 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
+
+23 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
+24 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
+25 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+26 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+27 SRL Nr. 736
+28 K 1989 1865 und G 1990 1 (SRL Nr. 701)
+29 K 1989 1865 und G 1990 1 (SRL Nr. 701)
+30 Vom Bund genehmigt am 24. Februar 1999.
+
+Anhang
+
+Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren
+
+1
+
+Verkehr
+
+11
+
+Strassenverkehr
+
+Nr.
+
+Anlagetyp
+
+*
+
+massgebliches Verfahren
+
+11.1 1
+11.2 2
+
+**
+
+11.3
+
+Andere Hochleistungsund
+Hauptverkehrsstrassen
+(HLS und HVS)
+
+11.4
+
+Parkhäuser und -plätze für Baubewilligungsverfahren (§ 196
+mehr als 300 Motorwagen Planungs- und Baugesetz vom 7.
+März 1989 [PBG] 5 )
+
+13
+
+Schifffahrt
+
+Nr.
+
+13.2
+
+Hauptstrassen, die mit
+Bundeshilfe ausgebaut
+werden (Art. 12
+Treibstoffzollgesetz vom
+22. März 1985 3 )
+
+Anlagetyp
+
+*
+
+Projektbewilligungsverfahren (§§
+69 ff. Strassengesetz vom 21.
+März 1995 4 )
+
+massgebliches Verfahren
+
+Industriehafen mit
+ortsfesten Lade- und
+Entlade-Einrichtungen
+
+Nutzungsplanungsverfahren
+(§§ 61 ff. PBG)
+
+13.3
+
+Bootshafen mit mehr als
+100 Bootsplätzen
+
+2
+
+21
+
+Erzeugung von Energie
+
+21.2
+
+**
+
+Thermische Anlagen zur
+Energieerzeugung mit einer
+Feuerleistung von mehr als
+100 MWth
+
+Plangenehmigungsverfahren
+(Art. 7 BG über die Arbeit in
+Industrie, Gewerbe und Handel
+[Arbeitsgesetz] vom 13. März
+1964 6 );
+falls kein
+Plangenehmigungsverfahren
+durchgeführt werden muss:
+Baubewilligungsverfahren (§
+196 PBG)
+
+21.3 7
+
+**
+
+Speicher- und
+Laufkraftwerke sowie
+Pumpspeicherwerke mit
+mehr als 3 MW
+
+Mehrstufige UVP:
+1. Stufe:
+in der Verordnung über die
+Umweltverträglichkeitsprüfung
+vom 19. Oktober 1988 8
+geregelt
+2. Stufe:
+Plangenehmigungsverfahren
+(Art. 7 Arbeitsgesetz), falls
+kein
+Plangenehmigungsverfahren
+durchgeführt werden muss:
+Baubewilligungsverfahren (§
+196 PBG)
+
+21.4 9
+
+Anlagen zur Nutzung der
+Erdwärme (einschliesslich
+der Wärme von
+Grundwasser) mit mehr als
+5 MWth
+
+21.5
+
+Gaswerke, Kokereien,
+Plangenehmigungsverfahren
+Kohleverflüssigungsanlagen (Art. 7 Arbeitsgesetz), falls
+**
+kein
+Erdölraffinerien
+Plangenehmigungsverfahren
+durchgeführt werden muss:
+Baubewilligungsverfahren (§
+
+21.6
+
+Konzessionsverfahren (§§ 10
+ff. Wassernutzungs- und
+Wasserversorgungsgesetz vom
+20. Januar 2003 10 )
+
+196 PBG)
+
+21.7
+
+Anlagen zur Gewinnung
+von Erdöl, Erdgas oder
+Kohle
+
+22
+
+Übertragung und Lagerung von Energie
+
+22.3
+
+Lager für Gas-, Brenn- und
+Treibstoff, die bei
+Normalbedingungen mehr
+als 50 000 m3 Gas bzw.
+5000 m3 Flüssigkeit
+enthalten
+
+22.4
+
+Kohlenlager mit mehr als
+50 000 m3 Lagerkapazität
+
+3
+
+Wasserbau
+
+Nr.
+
+Anlagetyp
+
+*
+
+Baubewilligungsverfahren (§
+196 PBG)
+
+massgebliches Verfahren
+
+30.1 11
+
+Werke zur Regulierung des
+Wasserstandes oder des
+Abflusses von natürlichen
+Seen von mehr als 0,5 km2
+mittlerer Seeoberfläche
+einschliesslich
+Betriebsvorschriften
+
+30.2 13
+
+Wasserbauliche
+Massnahmen wie:
+Verbauungen,
+Eindämmungen,
+Korrektionen, Geschiebeund
+Hochwasserrückhalteanlagen
+im Kostenvoranschlag von
+mehr als 15 Mio. Franken
+
+30.3 14
+
+Schüttungen in Seen von
+mehr als 10 000 m3
+
+Projektbewilligungsverfahren
+(§§ 22 ff. Wasserbaugesetz
+vom 30. Januar 1979 12 )
+
+Bewilligungsverfahren (§§ 34
+ff. Wasserbaugesetz 12 )
+
+30.4 15
+
+Ausbeutung von Kies, Sand
+und anderem Material aus
+Gewässern von mehr als
+50 000 m3 pro Jahr (ohne
+einmalige Entnahme aus
+Gründen der
+Hochwassersicherheit)
+
+4
+
+Entsorgung
+
+40.3
+
+Autoschredder-Anlagen
+
+40.4
+
+Inertstoffdeponien mit einem Projektbewilligungsverfahren
+Deponievolumen von mehr
+(§ 25 EGUSG 16 )
+als 500 000 m3
+
+40.5
+
+Reaktordeponien
+
+40.6
+
+Reststoffdeponien
+
+40.7
+
+Anlagen zum Sortieren,
+Behandeln, Verwerten oder
+Verbrennen von Abfällen
+mit einer
+Behandlungskapazität von
+mehr als 1000 t pro Jahr
+
+40.8
+
+Zwischenlager für mehr als
+1000 t flüssige oder mehr als
+5000 t feste oder
+schlammförmige
+Sonderabfälle
+
+40.9
+
+Abwasserreinigungsanlagen
+für eine Kapazität von mehr
+als 20 000
+Einwohnergleichwerten
+
+5
+
+Militärische Bauten und
+Anlagen
+
+50.5
+
+300-m-Schiessanlagen mit
+mehr als 15 Scheiben
+
+Baubewilligungsverfahren (§
+196 PBG)
+
+Projektgenehmigungsverfahren
+(§ 20 Einführungsgesetz zum
+Bundesgesetz über den Schutz
+der Gewässer vom 27. Januar
+1997 17 )
+
+Baubewilligungsverfahren (§
+196 PBG)
+
+6
+
+Nr.
+
+Sport, Tourismus und Freizeit
+
+Anlagetyp
+
+*
+
+massgebliches Verfahren
+
+60.2
+
+Pistenanlagen für
+motorsportliche
+Veranstaltungen
+
+60.3
+
+Skipisten mit
+Terrainveränderung von
+mehr als 2000 m2, die
+nicht im Verfahren über
+Luftseilbahnen oder
+Skilifte beurteilt worden
+sind
+
+60.4
+
+Beschneiungsanlagen,
+sofern die beschneite
+Fläche über 5 ha beträgt
+
+60.5
+
+Sportstadien mit
+ortsfesten
+Tribünenanlagen für mehr
+als 20 000 Zuschauer
+
+60.6
+
+Vergnügungsparks mit
+einer Fläche von mehr als
+75 000 m2 oder für eine
+Kapazität von mehr als
+4000 Besuchern pro Tag
+
+60.7
+
+Golfplätze mit neun und
+mehr Löchern
+
+7
+
+Industrielle Betriebe
+
+Nr.
+
+Anlagetyp
+
+*
+
+Baubewilligungsverfahren (§
+196 PBG)
+
+Nutzungsplanungsverfahren
+(§§ 61 ff. PBG)
+
+massgebliches Verfahren
+
+70.1
+
+**
+
+70.2
+
+Stahlwerke
+
+70.3
+
+Buntmetallwerke
+
+70.4
+
+Anlagen zur Aufbereitung
+und Verhüttung von
+Schrott und Altmetallen
+
+70.5
+
+Anlagen zur Synthese von
+chemischen Produkten
+mit mehr als 5000 m2
+Betriebsfläche oder einer
+Produktionskapazität von
+mehr als 1000 t pro Jahr
+
+70.6
+
+Anlagen für die
+Verarbeitung von
+chemischen Produkten
+mit mehr als 5000 m2
+Betriebsfläche oder einer
+Produktionskapazität von
+mehr als 10 000 t pro Jahr
+
+70.7
+
+Chemikalienlager mit
+einer Lagerkapazität von
+mehr als 1000 t
+
+70.8
+
+Sprengstoff- und
+Munitionsfabriken
+
+70.9
+
+Schlächtereien und
+fleischverarbeitende
+Betriebe mit einer
+Produktionskapazität von
+mehr als 5000 t im Jahr
+
+70.10
+
+Zementfabriken
+
+70.11
+
+Glashütten mit einer
+Produktionskapazität von
+mehr als 30 000 t im Jahr
+
+70.12
+
+Zellstoff-(Zellulose-)
+Fabriken mit einer
+Produktionskapazität von
+mehr als 50 000 t im Jahr
+
+Aluminiumhütten
+
+Plangenehmigungsverfahren
+(Art. 7 Arbeitsgesetz); falls
+kein
+Plangenehmigungsverfahren
+durchgeführt werden muss:
+Baubewilligungsverfahren (§
+196 PBG)
+
+Plangenehmigungsverfahren
+(Art. 7 Arbeitsgesetz); falls
+kein
+Plangenehmigungsverfahren
+durchgeführt werden muss:
+Baubewilligungsverfahren (§
+196 PBG)
+
+70.13
+
+Betriebe zur Gewinnung
+und Verarbeitung von
+Asbest und asbesthaltigen
+Materialien
+
+70.14
+
+Spanplattenwerke
+
+70.15
+
+Weitere Anlagen, deren
+Rohgasmassenstrom (bei
+Ausfall der
+Rauchgasreinigung) im
+Volllastbetrieb die
+Emissionsbegrenzungen
+nach LuftreinhalteVerordnung
+a. für Stoffe nach Anhang
+1 Ziffer 5 um mehr als das
+20-fache oder
+b. für andere Stoffe nach
+Anhang 1 um mehr als
+das 100-fache
+überschreitet
+
+8
+
+Andere Anlagen
+
+Nr.
+
+80.1
+
+Anlagetyp
+
+*
+
+massgebliches Verfahren
+
+Gesamtmeliorationen, d. h.
+Güterzusammenlegungen von
+mehr als 400 ha oder mit
+kulturtechnischen
+Massnahmen, wie
+Bewässerungen und
+Entwässerungen von
+Kulturland von mehr als 20 ha
+oder mit Terrainveränderungen
+von mehr als 5 ha, sowie
+generelle landwirtschaftliche
+Gesamterschliessungsprojekte
+von mehr als 400 ha
+
+Verfahren der Genehmigung
+des Vorprojekts (§ 75
+Kantonale
+Landwirtschaftsverordnung
+vom 3. November 1998 18 )
+
+80.2
+
+Generelle
+Waldzusammenlegungsprojekte
+und forstliche
+Erschliessungsprojekte von
+mehr als 400 ha (gemäss
+Perimeter der Vorstudie)
+
+80.3
+
+Kies- und Sandgruben,
+Steinbrüche und andere nicht
+der Energiegewinnung
+dienende Materialentnahmen
+aus dem Boden mit einem
+abbaubaren Gesamtvolumen
+von mehr als 300 000 m3
+
+80.4
+
+Anlagen für die Haltung
+Baubewilligungsverfahren (§
+landwirtschaftlicher Nutztiere
+196 PBG)
+mit mehr als
+– 125 Plätzen für Grossvieh
+(ausgenommen Alpställe)
+oder
+– 100 Plätzen für Mastkälber
+oder
+– 75 Plätzen für Mutterschweine
+oder
+– 500 Plätzen für Mastschweine
+oder
+– 6000 Plätzen für Legehennen
+oder
+– 6000 Plätzen für Mastpoulets
+oder
+– 1500 Masttruten
+
+80.5 19
+
+Einkaufszentren mit mehr als
+5000 m2 Verkaufsfläche
+
+Bebauungsplanverfahren; falls
+kein Bebauungsplan
+erforderlich:
+Gestaltungsplanverfahren (§§
+170 ff. PBG)
+
+80.6
+
+Güterumschlagsplätze und
+Verteilzentren mit mehr als
+20 000 m2 Lagerfläche
+
+Baubewilligungsverfahren (§
+196 PBG)
+
+80.7
+
+Ortsfeste Funkanlagen (nur
+Sendereinrichtungen) mit 500
+kW oder mehr Senderleistung
+
+Baubewilligungsverfahren (§
+196 PBG)
+
+80.8 20
+
+Betriebe, in denen mit
+gentechnisch veränderten oder
+pathogenen Organismen eine
+Tätigkeit der Klasse 3 oder 4
+nach der
+Einschliessungsverordnung
+vom 25. August 1999 21
+durchgeführt werden soll
+
+Plangenehmigungsverfahren
+(Art. 7 Arbeitsgesetz), falls kein
+Plangenehmigungsverfahren
+durchgeführt werden muss:
+Baubewilligungsverfahren (§
+196 PBG)
+
+*
+
+Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober
+1988 (SR 814.011) des Bundesrates.
+**
+
+Gemäss Artikel 13a Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt, Wald und Landschaft
+anzuhören.
+1
+
+Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+2
+
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+3
+
+SR 725.116.2
+
+4
+
+SRL Nr. 755
+
+5
+
+SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+6
+
+SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+7
+
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+8
+
+SR 814.011
+
+9
+
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+10
+
+SRL Nr. 770
+
+11
+
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+12
+
+SRL NR. 760
+
+13
+
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+14
+
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+15
+
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+16
+
+SRL Nr. 700
+
+17
+
+SRL Nr. 702
+
+18
+
+SRL Nr. 903
+
+19
+
+Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar
+2002 (G 2001 385).
+20
+
+Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+21
+
+SR 814.912
+
+Tabelle der Änderungen der Umweltschutzverordnung vom 15. Dezember 1998 (G 1998 553)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+
+17. 11. 00
+27. 11. 01
+
+—
+—
+
+G 2000 346
+G 2001 385
+
+§§ 19, 33, 36, 41–44
+§ 49; Anhang
+
+geändert
+geändert
+
+3.
+4.
+5.
+
+Änderung
+Planungs- und
+Baugesetz
+Änderung
+Änderung
+Änderung
+
+4. 12. 01
+28. 1. 03
+23. 3. 04
+
+—
+—
+—
+
+G 2001 435
+G 2003 8
+G 2004 166
+
+eingefügt
+geändert
+geändert
+
+6.
+
+Änderung
+
+8. 9. 06
+
+—
+
+G 2006 242
+
+§ 41a
+§ 41a
+§§ 11, 21, 23, 31, 48;
+Anhang
+§9
+
+1
+
+geändert
