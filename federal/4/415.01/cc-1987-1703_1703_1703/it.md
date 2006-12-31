@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Ordinanza del 21 ottobre 1987 sul promovimento della ginnastica e dello sport (Ordinanza sul promovimento dello sport)"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20050201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul promovimento della ginnastica e dello sport
 415.01
 
 (Ordinanza sul promovimento dello sport)1
-del 21 ottobre 1987 (Stato 25 gennaio 2005)
+del 21 ottobre 1987 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 2 della legge federale del 17 marzo 19722
@@ -150,7 +150,7 @@ Formazione di insegnanti di educazione fisica
 1 I candidati a un diploma federale di insegnante di educazione fisica devono seguire
 
 e portare a termine con successo i corsi universitari e quelli completivi organizzati
-dall’Ufficio federale dello sport (UFSPO) 9, sezione Scuola federale dello sport di
+dall’Ufficio federale dello sport (UFSPO)9, sezione Scuola federale dello sport di
 Macolin (sez. SFSM)10, secondo l’ordinanza del 21 ottobre 198711 concernente la
 formazione degli insegnanti di educazione fisica nelle università.
 2 L’organizzazione degli studi in scienze sportive con conseguimento di licenza o di
@@ -190,12 +190,12 @@ riunioni e manifestazioni sportive organizzate su piano nazionale.
 
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3018).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 RS 415.023
 
 3
@@ -1005,8 +1005,8 @@ corsi nel campo delle scienze sportive;
 Nuovo testo giusta il n. 2 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
 Introdotto dal n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4003).
 
@@ -1280,20 +1280,20 @@ designare delegati e gruppi di progetto per compiti speciali.
 nistrativo, la segreteria generale è subordinata all’UFSPO.
 
 Capitolo 9: Giurisdizione
-Art. 49
-1 Le decisioni di prima istanza pronunciate dall’UFSPO possono essere impugnate
-
-davanti al Dipartimento entro 30 giorni dalla notifica.
-2 Ai ricorsi contro decisioni di prima istanza o decisioni su ricorso del Dipartimento
-
-come anche contro disposizioni cantonali di ultima istanza sono applicate le disposizioni generali sulla giurisdizione federale amministrativa.
+Art. 4950
+La procedura di ricorso contro decisioni di prima istanza pronunciate dall’UFSPO è
+retta dalle disposizioni generali concernenti l’organizzazione giudiziaria.
 
 48
 49
+50
 
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3018).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
+Nuovo testo giusta il n. II 28 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 19
 
@@ -1309,20 +1309,20 @@ Abrogazione del diritto anteriore
 Sono abrogate:
 1.
 
-l’ordinanza del 26 giugno 197250 concernente la legge federale che promuove la ginnastica e lo sport;
+l’ordinanza del 26 giugno 197251 concernente la legge federale che promuove la ginnastica e lo sport;
 
 2.
 
-l’ordinanza del DMF del 21 dicembre 197251 concernente l’educazione fisica
+l’ordinanza del DMF del 21 dicembre 197252 concernente l’educazione fisica
 nella scuola;
 
 3.
 
-l’ordinanza del 20 dicembre 197252 sui sussidi alle attrezzature per l’educazione sportiva;
+l’ordinanza del 20 dicembre 197253 sui sussidi alle attrezzature per l’educazione sportiva;
 
 4.
 
-l’ordinanza del DMF del 27 febbraio 197353 concernente le domande di sussidi per gli impianti di ginnastica e sport.
+l’ordinanza del DMF del 27 febbraio 197354 concernente le domande di sussidi per gli impianti di ginnastica e sport.
 
 Art. 51
 
@@ -1330,10 +1330,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1988.
 
-50
 51
 52
 53
+54
 
 20
 
@@ -1467,8 +1467,8 @@ CA/CS
 
 21
 
-Allegato 154
-(Art. 23b–23e)
+Allegato 155
+(art. 23b–23e)
 
 Introdotto dall’O del 6 nov. 2002 (RU 2002 4003). Nuovo testo giusta il n. II dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4593).
 
@@ -1476,7 +1476,7 @@ massimo
 
 Giorno di campo
 
-54
+55
 
 Categoria
 massimo
@@ -1627,8 +1627,7 @@ Ginnastica e sport
 
 8–12
 
-1/ corso stagionale
-2
+1/2 corso stagionale
 
 × 0.5
 × 0.5
@@ -1658,8 +1657,7 @@ CA/CS
 
 3–7
 
-1/ CS
-2
+1/2 CS
 
 415.01
 
@@ -1726,8 +1724,7 @@ Dimensione del gruppo
 
 Durata della lezione
 
-1/ corso
-2
+1/2 corso
 stagionale
 
 8–16
@@ -1782,8 +1779,7 @@ CA/CS
 
 –
 
-1/ corso
-2
+1/2 corso
 stagionale
 
 × 0.8
@@ -1961,13 +1957,13 @@ CA
 
 Promovimento dello sport
 
-Allegato 255
-(Art. 23f)
+Allegato 256
+(art. 23f)
 
 Indennità per guide alpine patentate titolari
 di un riconoscimento G+S
 
-55
+56
 
 1.
 
@@ -1989,8 +1985,8 @@ Introdotto dall’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4003).
 
 Ginnastica e sport
 
-Allegato 356
-(Art. 23h)
+Allegato 357
+(art. 23h)
 
 Indennità per la formazione dei quadri
 1
@@ -2029,7 +2025,7 @@ I partecipanti hanno diritto:
 
 2.2
 
-56
+57
 
 26
 
@@ -2095,12 +2091,12 @@ direzione e del personale del corso con i mezzi di trasporto pubblici.
 
 Ginnastica e sport
 
-Allegato 457
-(Art. 23i)
+Allegato 458
+(art. 23i)
 
 Indennità per le commissioni consultive
 
-57
+58
 
 28
 
@@ -2128,8 +2124,8 @@ Introdotto dall’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4003).
 
 Promovimento dello sport
 
-Allegato 558
-(Art. 23j)
+Allegato 559
+(art. 23j)
 
 Indennità forfettaria per le federazioni
 1.
@@ -2141,7 +2137,7 @@ franchi
 
 2.
 
-58
+59
 
 a.
 
