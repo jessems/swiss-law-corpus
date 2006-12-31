@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740c"
 title: "Verordnung über die Einteilung der Kaminfegerkreise"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/59902/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11343"
 format: "pdf"
 ---
@@ -103,7 +103,7 @@ Gemeinde Emmen (ausgenommen Teil südlich der
 Seetalstrasse von Zollhaus bis Ende
 Schwanderhofstrasse)
 Gemeinden Ballwil, Gisikon, Hochdorf, Hohenrain,
-Honau, Inwil und Lieli
+Honau und Inwil 3
 Gemeinden Buchrain, Dierikon, Ebikon, Meierskappel
 und Root
 Gemeinden Aesch, Altwis, Ermensee, Eschenbach,
@@ -120,16 +120,16 @@ Aufgehoben
 Gemeinden Hergiswil, Menznau, Willisau-Land und
 Willisau-Stadt
 Gemeinden Alberswil, Ettiswil, Fischbach, Gettnau,
-Grossdietwil (ohne Enklaven), Kottwil, Luthern,
-Ohmstal, Ufhusen und Zell
+Grossdietwil (ohne Enklaven), Luthern, Ohmstal,
+Ufhusen und Zell 4
 Gemeinden Egolzwil, Grosswangen, Mauensee,
 Nebikon, Schötz und Wauwil
-Gemeinden Knutwil, Langnau, Reiden, Triengen,
-Wikon und Winikon
-Gemeinden Altbüron, Altishofen, Buchs,
-Dagmersellen, Ebersecken, Pfaffnau, Richenthal,
-Roggliswil und Uffikon sowie die beiden Enklaven
-der Gemeinde Grossdietwil
+Gemeinden Knutwil, Reiden (ohne Gemeindeteil
+Richenthal), Triengen, Wikon und Winikon 4
+Gemeinden Altbüron, Altishofen, Dagmersellen,
+Ebersecken, Pfaffnau, Reiden (Gemeindeteil
+Richenthal) und Roggliswil sowie die beiden
+Enklaven der Gemeinde Grossdietwil 4
 Gemeinden Doppleschwand, Entlebuch, Hasle,
 Romoos und Werthenstein (ausgenommen Postkreis
 Schachen)
@@ -138,7 +138,7 @@ Schüpfheim
 Aufgehoben
 Aufhebung bisherigen Rechts
 
-Der Beschluss des Regierungsrates über die Kaminfegerkreise vom 28. Juni 1985 3 wird aufgehoben.
+Der Beschluss des Regierungsrates über die Kaminfegerkreise vom 28. Juni 1985 5 wird aufgehoben.
 §3
 
 Inkrafttreten
@@ -150,3 +150,61 @@ Luzern, 28. September 1993
 Im Namen des Regierungsrates
 Der Schultheiss: Huber
 Der Staatsschreiber: Baumeler
+
+* G 1993 368
+1 SRL Nr. 740
+2 Fassung gemäss Änderung vom 14. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 2005 145).
+3 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+4 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+5 Der Beschluss wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
+
+Tabelle der Änderungen der Verordnung über die Einteilung der Kaminfegerkreise vom 28. September 1993 (G 1993 368)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+3.
+
+Änderung
+Änderung
+Änderung
+
+14. 6. 05
+13. 12. 05
+12. 12. 06
+
+—
+—
+—
+
+G 2005 145
+G 2005 501
+G 2006 404
+
+§1
+§1
+§1
+
+geändert
+geändert
+geändert
+
+1
