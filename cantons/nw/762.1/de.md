@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "762.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/63968/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12227"
 format: "pdf"
 ---
@@ -78,10 +78,10 @@ oder in einem Mitgliedstaat der europäischen Union haben, wird die Hälfte der 
 
 Art. 6
 
-Höhe der Familienzulagen 18
+Höhe der Familienzulagen 19
 
-1 Die Kinderzulage beträgt monatlich Fr. 200.-.
-2 Die Ausbildungszulage beträgt monatlich Fr. 225.-.
+1 Die Kinderzulage beträgt monatlich Fr. 220.–.
+2 Die Ausbildungszulage beträgt monatlich Fr. 250.–.
 
 Art. 7
 
@@ -632,3 +632,8 @@ In Kraft seit 1. Januar 2003
 18
 
 Fassung gemäss Landratsbeschluss vom 20. Oktober 2004, A 2004, 1716, A 2005, 117; in Kraft seit 1. Januar 2005
+
+19
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1772, A 2007, 1012, 1207; in Kraft seit 1. Januar
+2007
