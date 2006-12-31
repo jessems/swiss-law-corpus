@@ -4,8 +4,8 @@ sr: "941.293"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/254"
 title: "Ordonnance du 15 février 2006 sur les laboratoires de vérification"
 lang: "fr"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/254/20061030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-254-20061030-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/254/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-254-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les laboratoires de vérification
 
 941.293
 
-du 15 février 2006 (Etat le 2 mai 2006)
+du 15 février 2006 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1
@@ -276,15 +276,14 @@ Voies de droit
 1 Les personnes touchées par une décision d’un laboratoire de vérification peuvent
 
 faire opposition auprès dudit laboratoire dans les 30 jours qui suivent la notification.
-2 Les décisions sur opposition peuvent faire l’objet d’un recours devant le Départe-
+2 La procédure de recours contre les décisions sur opposition est régie par les dispo-
 
-ment fédéral de justice et police. Les dispositions de la procédure administrative
-fédérale sont applicables.
+sitions générales de la procédure fédérale.4
 Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 25 juin 1980 sur les laboratoires de vérification4 est abrogée.
+L’ordonnance du 25 juin 1980 sur les laboratoires de vérification5 est abrogée.
 Art. 14
 
 Dispositions transitoires
@@ -293,6 +292,21 @@ Dispositions transitoires
 
 continuent d’avoir cours pendant cinq ans après l’entrée en vigueur de la présente
 ordonnance.
+
+4
+
+5
+
+4
+
+Nouvelle teneur selon le ch. II 107 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+[RO 1980 932, 1983 1055 art. 4 let. f, 1997 2761]
+
+Laboratoires de vérification
+
+941.293
+
 2 Dans le délai fixé à l’al. 1, l’autorisation peut être adaptée aux présentes disposi-
 
 tions si les conditions requises sont remplies.
@@ -301,8 +315,11 @@ Art. 15
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 30 octobre 2006.
-4
 
-4
+5
 
-[RO 1980 932, 1983 1055 art. 4 let. f, 1997 2761]
+941.293
+
+6
+
+Commerce
