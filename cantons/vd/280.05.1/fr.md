@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "280.05.1"
 title: "ARRÊTÉ d'exécution de la loi du 18 mai 1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "1976-08-15"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7b7ed029-fe39-4dd9-88fa-5d77b09baaf3/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c85213fd-393b-4764-a506-8cd913464bf2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18831"
 format: "portal-html"
 ---
@@ -75,9 +75,9 @@ arrête
 
 ###### Art. 8[^9]
 
-<sup>1</sup> Le registre consiste en un répertoire alphabétique des débiteurs. Il est tenu sous forme de fiches cataloguées. Une fiche est établie pour chaque débiteur; elle contient les indications suivantes:
+<sup>1</sup> Le registre consiste en un répertoire alphabétique des débiteurs. Il est tenu sous forme de fiches cataloguées. Une fiche est établie pour chaque débiteur ; elle contient les indications suivantes :
 
-- a. les nom, prénoms, année de naissance et domicile du débiteur ainsi que le nom de son conjoint s'il est marié;
+- a. les nom, prénoms, année de naissance et domicile du débiteur ainsi que le nom de son conjoint s'il est marié ou de son partenaire s'il est lié par un partenariat enregistré ;
 - b. le numéro de chaque poursuite au cours de laquelle un acte de défaut de biens a été délivré, avec le nom, le prénom et le domicile du créancier, le nom du mandataire du créancier, la date et le montant de l'acte de défaut de biens.
 
 ###### Art. 9
