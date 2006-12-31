@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)"
 short: "ATSG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Sozialversicherungsrechts (ATSG)
 
 830.1
 
-vom 6. Oktober 2000 (Stand am 4. November 2003)
+vom 6. Oktober 2000 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 112 Absatz 1, 114 Absatz 1 und 117 Absatz 1
@@ -69,7 +69,7 @@ BBl 1991 II 910
 4
 BBl 1994 V 921
 5
-Im Bundesblatt nicht veröffentlicht; siehe AB 1999 N 1241 und 1244
+Im Bundesblatt nicht veröffentlicht; siehe AB 1999 N 1241 und 1244.
 6
 BBl 1999 4523
 
@@ -206,8 +206,21 @@ SR 210
 3
 
 830.1
+Art. 13a14
 
 Sozialversicherung
+
+Eingetragene Partnerschaft
+
+1 Solange eine eingetragene Partnerschaft dauert, ist sie im Sozialversicherungsrecht
+
+einer Ehe gleichgestellt.
+2 Stirbt eine Partnerin oder ein Partner, so ist die überlebende Person einem Witwer
+
+gleichgestellt.
+3 Die gerichtliche Auflösung einer eingetragenen Partnerschaft ist einer Scheidung
+
+gleichgestellt.
 
 3. Kapitel:
 Allgemeine Bestimmungen über Leistungen und Beiträge
@@ -238,6 +251,17 @@ Revision der Invalidenrente und anderer Dauerleistungen
 
 erheblich, so wird die Rente von Amtes wegen oder auf Gesuch hin für die Zukunft
 entsprechend erhöht, herabgesetzt oder aufgehoben.
+14
+
+4
+
+Eingefügt durch Anhang Ziff. 28 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+
+Allgemeiner Teil des Sozialversicherungsrechts
+
+830.1
+
 2 Auch jede andere formell rechtskräftig zugesprochene Dauerleistung wird von
 
 Amtes wegen oder auf Gesuch hin erhöht, herabgesetzt oder aufgehoben, wenn sich
@@ -247,14 +271,7 @@ Art. 18
 Höchstbetrag des versicherten Verdienstes
 
 Für Sozialversicherungen mit Geldleistungen, die gesetzlich in Prozenten des versicherten Verdienstes festgesetzt sind, bestimmt der Bundesrat dessen Höchstbetrag.
-
-4
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
 Art. 19
-
-830.1
 
 Auszahlung von Geldleistungen
 
@@ -300,6 +317,12 @@ Art. 21
 
 Ausübung eines Verbrechens oder Vergehens herbeigeführt oder verschlimmert, so
 können ihr die Geldleistungen vorübergehend oder dauernd gekürzt oder in schweren Fällen verweigert werden.
+5
+
+830.1
+
+Sozialversicherung
+
 2 Geldleistungen für Angehörige oder Hinterlassene werden nur gekürzt oder ver-
 
 weigert, wenn diese den Versicherungsfall vorsätzlich oder bei vorsätzlicher Ausübung eines Verbrechens oder Vergehens herbeigeführt haben.
@@ -307,13 +330,6 @@ weigert, wenn diese den Versicherungsfall vorsätzlich oder bei vorsätzlicher A
 
 Angehörige vorsehen, kann höchstens die Hälfte der Geldleistungen nach Absatz 1
 gekürzt werden. Für die andere Hälfte bleibt die Kürzung nach Absatz 2 vorbehalten.
-
-5
-
-830.1
-
-Sozialversicherung
-
 4 Entzieht oder widersetzt sich eine versicherte Person einer zumutbaren Behandlung
 oder Eingliederung ins Erwerbsleben, die eine wesentliche Verbesserung der
 Erwerbsfähigkeit oder eine neue Erwerbsmöglichkeit verspricht, oder trägt sie nicht
@@ -365,7 +381,13 @@ oder wenn damit eine Umgehung gesetzlicher Vorschriften bezweckt wird.
 
 bestätigen. In der Bestätigung sind Gegenstand, Umfang und Folgen des Verzichts
 und des Widerrufs festzuhalten.
+6
+
+Allgemeiner Teil des Sozialversicherungsrechts
+
 Art. 24
+
+830.1
 
 Erlöschen des Anspruchs
 
@@ -373,13 +395,6 @@ Erlöschen des Anspruchs
 
 dem Ende des Monats, für welchen die Leistung, und fünf Jahre nach dem Ende des
 Kalenderjahres, für welches der Beitrag geschuldet war.
-
-6
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
 2 Hat sich eine beitragspflichtige Person ihren Verpflichtungen durch eine strafbare
 
 Handlung entzogen, für die das Strafrecht eine längere Verjährungsfrist festsetzt, so
@@ -428,15 +443,14 @@ rungen sind verpflichtet, im Rahmen ihres Zuständigkeitsbereiches die interessi
 Personen über ihre Rechte und Pflichten aufzuklären.
 2 Jede Person hat Anspruch auf grundsätzlich unentgeltliche Beratung über ihre
 
-Rechte und Pflichten. Dafür zuständig sind die Versicherungsträger, denen gegenüber die Rechte geltend zu machen oder die Pflichten zu erfüllen sind. Für Beratungen, die aufwendige Nachforschungen erfordern, kann der Bundesrat die Erhebung
-von Gebühren vorsehen und den Gebührentarif festlegen.
-
-7
+Rechte und Pflichten. Dafür zuständig sind die Versicherungsträger, denen gegenüber die Rechte geltend zu machen oder die Pflichten zu erfüllen sind. Für Beratun7
 
 830.1
 
 Sozialversicherung
 
+gen, die aufwendige Nachforschungen erfordern, kann der Bundesrat die Erhebung
+von Gebühren vorsehen und den Gebührentarif festlegen.
 3 Stellt ein Versicherungsträger fest, dass eine versicherte Person oder ihre Angehö-
 
 rigen Leistungen anderer Sozialversicherungen beanspruchen können, so gibt er
@@ -491,17 +505,18 @@ Meldung bei veränderten Verhältnissen
 
 ist von den Bezügerinnen und Bezügern, ihren Angehörigen oder Dritten, denen die
 Leistung zukommt, dem Versicherungsträger oder dem jeweils zuständigen Durchführungsorgan zu melden.
-2 Erhält eine an der Durchführung der Sozialversicherung beteiligte Person oder
 
-Stelle Kenntnis davon, dass sich die für die Leistung massgebenden Verhältnisse
-geändert haben, so ist dies dem Versicherungsträger zu melden.
 8
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
-Art. 32
-
 830.1
+
+2 Erhält eine an der Durchführung der Sozialversicherung beteiligte Person oder
+
+Stelle Kenntnis davon, dass sich die für die Leistung massgebenden Verhältnisse
+geändert haben, so ist dies dem Versicherungsträger zu melden.
+Art. 32
 
 Amts- und Verwaltungshilfe
 
@@ -557,7 +572,13 @@ gung fest, wenn eine Partei die Zuständigkeit bestreitet.
 3 Der Versicherungsträger, der sich als unzuständig erachtet, tritt durch Verfügung
 
 auf die Sache nicht ein, wenn eine Partei die Zuständigkeit behauptet.
+
+9
+
+830.1
 Art. 36
+
+Sozialversicherung
 
 Ausstand
 
@@ -569,12 +590,6 @@ haben oder aus anderen Gründen in der Sache befangen sein könnten.
 
 den Ausstand eines Mitgliedes eines Kollegiums, so entscheidet das Kollegium unter
 Ausschluss des betreffenden Mitgliedes.
-9
-
-830.1
-
-Sozialversicherung
-
 Art. 37
 
 Vertretung und Verbeiständung
@@ -601,10 +616,30 @@ an die Parteien, so beginnt sie am Tag nach ihrer Mitteilung zu laufen.
 2 Bedarf sie nicht der Mitteilung an die Parteien, so beginnt sie am Tag nach ihrer
 
 Auslösung zu laufen.
-3 Fällt der letzte Tag auf einen Samstag, einen Sonntag oder einen am Wohnsitz oder
+2bis Eine Mitteilung, die nur gegen Unterschrift des Adressaten beziehungsweise der
 
-Sitz der Partei oder ihrer Vertretung vom kantonalen Recht anerkannten Feiertag, so
-endet die Frist am nächsten Werktag.
+Adressatin oder einer anderen berechtigten Person überbracht wird, gilt spätestens
+am siebenten Tag nach dem ersten erfolglosen Zustellungsversuch als erfolgt.15
+3 Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein vom Bundesrecht
+
+oder vom kantonalen Recht anerkannter Feiertag, so endet sie am nächstfolgenden
+Werktag. Massgebend ist das Recht des Kantons, in dem die Partei oder ihr Vertreter
+beziehungsweise ihre Vertreterin Wohnsitz oder Sitz hat.16
+
+15
+16
+
+10
+
+Eingefügt durch Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+Allgemeiner Teil des Sozialversicherungsrechts
+
+830.1
+
 4 Gesetzliche oder behördliche Fristen, die nach Tagen oder Monaten bestimmt sind,
 
 stehen still:
@@ -616,10 +651,7 @@ b.
 
 vom 15. Juli bis und mit dem 15. August;
 
-c.
-
-vom 18. Dezember bis und mit dem 1. Januar.
-
+c.17 vom 18. Dezember bis und mit dem 2. Januar.
 Art. 39
 
 Einhaltung der Fristen
@@ -643,25 +675,14 @@ Folgen treten nicht ein.
 3 Eine vom Versicherungsträger angesetzte Frist kann aus zureichenden Gründen
 
 erstreckt werden, wenn die Partei vor Ablauf der Frist darum nachsucht.
-
-10
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-Art. 41
-
-830.1
+Art. 4118
 
 Wiederherstellung der Frist
 
-1 Ist die gesuchstellende Person oder ihre Vertretung unverschuldeterweise abgehal-
-
-ten worden, binnen Frist zu handeln, so wird diese wiederhergestellt, sofern sie unter
-Angabe des Grundes binnen 10 Tagen nach Wegfall des Hindernisses darum
-ersucht.
-2 Wird die Wiederherstellung gewährt, so läuft die Frist für die versäumte Rechts-
-
-handlung von der Zustellung dieser Entscheidung an.
+Ist die gesuchstellende Person oder ihre Vertretung unverschuldeterweise abgehalten
+worden, binnen Frist zu handeln, so wird diese wieder hergestellt, sofern sie unter
+Angabe des Grundes innert 30 Tagen nach Wegfall des Hindernisses darum ersucht
+und die versäumte Rechtshandlung nachholt.
 Art. 42
 
 Rechtliches Gehör
@@ -676,6 +697,21 @@ Abklärung
 
 von Amtes wegen vor und holt die erforderlichen Auskünfte ein. Mündlich erteilte
 Auskünfte sind schriftlich festzuhalten.
+
+17
+18
+
+Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+11
+
+830.1
+
+Sozialversicherung
+
 2 Soweit ärztliche oder fachliche Untersuchungen für die Beurteilung notwendig und
 
 zumutbar sind, hat sich die versicherte Person diesen zu unterziehen.
@@ -711,13 +747,7 @@ Erwerbsausfall und Spesen.
 
 Androhung der Folgen die Abklärung in unentschuldbarer Weise verhindert oder
 erschwert hat.
-
-11
-
-830.1
 Art. 46
-
-Sozialversicherung
 
 Aktenführung
 
@@ -728,6 +758,10 @@ Art. 47
 Akteneinsicht
 
 1 Sofern überwiegende Privatinteressen gewahrt bleiben, steht die Akteneinsicht zu:
+
+19
+
+12
 
 a.
 
@@ -742,9 +776,16 @@ erlassene Verfügung geltend zu machen;
 
 c.
 
-Behörden, die zuständig sind für Beschwerden gegen auf Grund eines Sozialversicherungsgesetzes14 erlassene Verfügungen, für die zur Erfüllung dieser Aufgabe erforderlichen Daten;
+Behörden, die zuständig sind für Beschwerden gegen auf Grund eines
+Sozialversicherungsgesetzes19 erlassene Verfügungen, für die zur Erfüllung
+dieser Aufgabe erforderlichen Daten;
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+
+Allgemeiner Teil des Sozialversicherungsrechts
 
 d.
+
+830.1
 
 der haftpflichtigen Person und ihrem Versicherer für die Daten, die sie benötigen, um eine Rückgriffsforderung der Sozialversicherung zu beurteilen.
 
@@ -780,17 +821,6 @@ die gesuchstellende Person ein schützenswertes Interesse glaubhaft macht.
 begründen, wenn sie den Begehren der Parteien nicht voll entsprechen. Aus einer
 mangelhaften Eröffnung einer Verfügung darf der betroffenen Person kein Nachteil
 erwachsen.
-
-14
-
-12
-
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG - AS 1974 1051].
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
 4 Erlässt ein Versicherungsträger eine Verfügung, welche die Leistungspflicht eines
 
 anderen Trägers berührt, so hat er auch ihm die Verfügung zu eröffnen. Dieser kann
@@ -816,6 +846,12 @@ Formloses Verfahren
 
 fallen, können in einem formlosen Verfahren behandelt werden.
 2 Die betroffene Person kann den Erlass einer Verfügung verlangen.
+
+13
+
+830.1
+
+Sozialversicherung
 
 Art. 52
 
@@ -847,13 +883,6 @@ ihre Berichtigung von erheblicher Bedeutung ist.
 
 gegen die Beschwerde erhoben wurde, so lange wiedererwägen, bis er gegenüber der
 Beschwerdebehörde Stellung nimmt.
-
-13
-
-830.1
-
-Sozialversicherung
-
 Art. 54
 
 Vollstreckung
@@ -877,7 +906,7 @@ wird.
 2 Vollstreckbare Verfügungen und Einspracheentscheide, die auf Geldzahlung oder
 
 Sicherheitsleistung gerichtet sind, stehen vollstreckbaren Urteilen im Sinne von
-Artikel 80 des Bundesgesetzes vom 11. April 188915 über Schuldbetreibung und
+Artikel 80 des Bundesgesetzes vom 11. April 188920 über Schuldbetreibung und
 Konkurs gleich.
 Art. 55
 
@@ -886,10 +915,23 @@ Besondere Verfahrensregeln
 1 In den Artikeln 27–54 oder in den Einzelgesetzen nicht abschliessend geregelte
 
 Verfahrensbereiche bestimmen sich nach dem Verwaltungsverfahrensgesetz vom
-20. Dezember 196816.
+20. Dezember 196821.
+20
+21
+
+14
+
+SR 281.1
+SR 172.021
+
+Allgemeiner Teil des Sozialversicherungsrechts
+
+830.1
+
+1bis Der Bundesrat kann vorsehen, dass die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968 über den elektronischen Verkehr mit Behörden auch für Verfahren nach diesem Gesetz gelten.22
 2 Das Verfahren vor einer Bundesbehörde richtet sich nach dem Verwaltungsverfah-
 
-rensgesetz, ausser wenn sie über sozialversicherungsrechtliche Leistungen, Forderungen und Anordnungen entscheidet.
+rensgesetz vom 20. Dezember 1968, ausser wenn sie über sozialversicherungsrechtliche Leistungen, Forderungen und Anordnungen entscheidet.
 
 3. Abschnitt: Rechtspflegeverfahren
 Art. 56
@@ -908,20 +950,7 @@ Kantonales Versicherungsgericht
 
 Jeder Kanton bestellt ein Versicherungsgericht als einzige Instanz zur Beurteilung
 von Beschwerden aus dem Bereich der Sozialversicherung.
-
-15
-16
-
-14
-
-SR 281.1
-SR 172.021
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
 Art. 58
-
-830.1
 
 Zuständigkeit
 
@@ -943,6 +972,18 @@ Legitimation
 
 Zur Beschwerde ist berechtigt, wer durch die angefochtene Verfügung oder den
 Einspracheentscheid berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat.
+
+22
+
+Eingefügt durch Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+15
+
+830.1
+
+Sozialversicherung
+
 Art. 60
 
 Beschwerdefrist
@@ -957,9 +998,11 @@ Art. 61
 
 Verfahrensregeln
 
-Das Verfahren vor dem kantonalen Versicherungsgericht bestimmt sich unter Vorbehalt von Artikel 1 Absatz 3 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196817 nach kantonalem Recht. Es hat folgenden Anforderungen zu genügen:
+Das Verfahren vor dem kantonalen Versicherungsgericht bestimmt sich unter Vorbehalt von Artikel 1 Absatz 3 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196823 nach kantonalem Recht. Es hat folgenden Anforderungen zu genügen:
 
-17
+23
+
+16
 
 a.
 
@@ -978,13 +1021,6 @@ c.
 Das Versicherungsgericht stellt unter Mitwirkung der Parteien die für den
 Entscheid erheblichen Tatsachen fest; es erhebt die notwendigen Beweise
 und ist in der Beweiswürdigung frei.
-SR 172.021
-
-15
-
-830.1
-
-Sozialversicherung
 
 d.
 
@@ -1016,21 +1052,27 @@ h.
 
 Die Entscheide werden, versehen mit einer Begründung und einer Rechtsmittelbelehrung sowie mit den Namen der Mitglieder des Versicherungsgerichts schriftlich eröffnet.
 
+SR 172.021
+
+Allgemeiner Teil des Sozialversicherungsrechts
+
 i.
+
+830.1
 
 Die Revision von Entscheiden wegen Entdeckung neuer Tatsachen oder
 Beweismittel oder wegen Einwirkung durch Verbrechen oder Vergehen
 muss gewährleistet sein.
 
-Art. 62
+Art. 6224
 
-Eidgenössisches Versicherungsgericht
+Bundesgericht
 
-1 Gegen
+1 Gegen Entscheide der kantonalen Versicherungsgerichte kann nach Massgabe des
 
-Entscheide der kantonalen Versicherungsgerichte kann nach dem Bundesrechtspflegegesetz vom 16. Dezember 194318 Verwaltungsgerichtsbeschwerde
-beim Eidgenössischen Versicherungsgericht erhoben werden.
-
+Bundesgerichtsgesetzes vom 17. Juni 200525 beim Bundesgericht Beschwerde
+geführt werden.
+1bis Der Bundesrat regelt das Beschwerderecht der Durchführungsorgane der einzelnen Sozialversicherungen vor dem Bundesgericht.
 2 Für die Vollstreckbarkeit der vorinstanzlichen Beschwerdeentscheide ist Artikel 54
 
 sinngemäss anwendbar.
@@ -1050,18 +1092,7 @@ zusammen als eine Sozialversicherung.
 3 Die Koordination von Leistungen innerhalb einer Sozialversicherung richtet sich
 
 nach dem jeweiligen Einzelgesetz.
-
-18
-
-16
-
-SR 173.110
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
 Art. 64
-
-830.1
 
 Heilbehandlung
 
@@ -1071,6 +1102,10 @@ ausschliesslich von einer einzigen Sozialversicherung übernommen.
 2 Sind die Voraussetzungen des jeweiligen Einzelgesetzes erfüllt, so geht die Heil-
 
 behandlung im gesetzlichen Umfang und in nachstehender Reihenfolge zu Lasten:
+
+24
+25
+
 a.
 
 der Militärversicherung;
@@ -1087,9 +1122,20 @@ d.
 
 der Krankenversicherung.
 
+Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 173.110
+
+17
+
+830.1
+
+Sozialversicherung
+
 3 Der leistungspflichtige Sozialversicherungsträger übernimmt auch dann allein und
 
-uneingeschränkt die Heilungskosten bei stationärer Behandlung, wenn der Gesundheitsschaden nur zum Teil auf einen von ihm zu deckenden Versicherungsfall zurückzuführen ist.
+uneingeschränkt die Heilungskosten bei stationärer Behandlung, wenn der Gesundheitsschaden nur zum Teil auf einen von ihm zu deckenden Versicherungsfall
+zurückzuführen ist.
 4 Der
 
 leistungspflichtige Sozialversicherungsträger kommt ferner für ausserhalb
@@ -1123,9 +1169,6 @@ behalt der Überentschädigung kumulativ gewährt.
 2 Renten und Abfindungen werden nach den Bestimmungen des jeweiligen Einzel-
 
 gesetzes und in nachstehender Reihenfolge gewährt:
-
-19
-
 a.
 
 von der Alters- und Hinterlassenenversicherung oder der Invalidenversicherung;
@@ -1137,15 +1180,7 @@ von der Militärversicherung oder der Unfallversicherung;
 c.
 
 von der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge nach
-dem Bundesgesetz vom 25. Juni 198219 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG).
-
-SR 831.40
-
-17
-
-830.1
-
-Sozialversicherung
+dem Bundesgesetz vom 25. Juni 198226 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG).
 
 3 Hilflosenentschädigungen werden nach den Bestimmungen des jeweiligen Einzel-
 
@@ -1167,6 +1202,16 @@ Heilbehandlung und Geldleistungen
 rung in einer Heilanstalt auf, so kann der für die Heilbehandlung leistungspflichtige
 Sozialversicherungsträger je nach den Familienlasten der versicherten Person die
 Vergütung für die Unterhaltskosten in der Heilanstalt um einen festen Betrag herabsetzen. Dieser Abzug kann auf dem Taggeld oder der Rente einbehalten werden.
+26
+
+18
+
+SR 831.40
+
+Allgemeiner Teil des Sozialversicherungsrechts
+
+830.1
+
 2 Hält sich eine Bezügerin oder ein Bezüger einer Hilflosenentschädigung zu Lasten
 
 der Sozialversicherung in einer Heilanstalt auf, so entfällt für diese Zeit der
@@ -1205,14 +1250,9 @@ Vorleistung
 
 gen, bestehen aber Zweifel darüber, welche Sozialversicherung die Leistungen zu
 erbringen hat, so kann die berechtigte Person Vorleistung verlangen.
-
-18
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
 2 Vorleistungspflichtig sind:
+
+27
 
 a.
 
@@ -1230,9 +1270,17 @@ die Unfallversicherung für Leistungen, deren Übernahme durch die Unfallversich
 
 d.
 
-die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge nach BVG20
+die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge nach BVG27
 für Renten, deren Übernahme durch die Unfall- beziehungsweise Militärversicherung oder die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 nach BVG umstritten ist.
+
+SR 831.40
+
+19
+
+830.1
+
+Sozialversicherung
 
 3 Die berechtigte Person hat sich bei den in Frage kommenden Sozialversicherungen
 
@@ -1269,16 +1317,6 @@ Haftpflichtversicherer, so steht dieses auch dem in ihre Rechte eingetretenen Ve
 Person nicht entgegengehalten werden dürfen, können auch gegenüber dem
 Regressanspruch des Versicherungsträgers nicht vorgebracht werden.
 
-20
-
-SR 831.40
-
-19
-
-830.1
-
-Sozialversicherung
-
 5 Der
 
 Bundesrat erlässt Vorschriften über die Ausübung des Rückgriffsrechtes.
@@ -1300,6 +1338,13 @@ Dritten für den gleichen Zeitraum geschuldeten Ersatz den entsprechenden Schade
 
 Absatz 1 oder 2 gekürzt, so gehen die Ansprüche der versicherten Person und ihrer
 Hinterlassenen so weit auf den Versicherungsträger über, als dessen ungekürzte
+
+20
+
+Allgemeiner Teil des Sozialversicherungsrechts
+
+830.1
+
 Leistungen zusammen mit dem vom Dritten für den gleichen Zeitraum geschuldeten
 Ersatz den entsprechenden Schaden übersteigen würden.
 3 Die
@@ -1354,13 +1399,6 @@ Einschränkung des Rückgriffs
 1 Ein Rückgriffsrecht gegen den Ehegatten der versicherten Person, deren Verwand-
 
 te in auf- und absteigender Linie oder mit ihr in gemeinsamem Haushalt lebende
-
-20
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
 Personen steht dem Versicherungsträger nur zu, wenn sie den Versicherungsfall
 absichtlich oder grobfahrlässig herbeigeführt haben.
 2 Die gleiche Einschränkung gilt für den Rückgriffsanspruch aus einem Berufsunfall
@@ -1380,7 +1418,12 @@ hierüber regelmässig Bericht.
 
 einen Versicherungsträger ordnet der Bundesrat die notwendigen Massnahmen zur
 Wiederherstellung der gesetzmässigen Verwaltung an.
+21
+
+830.1
 Art. 77
+
+Sozialversicherung
 
 Berichterstattung und Statistik
 
@@ -1398,7 +1441,7 @@ Versicherungsträger, die für diese Organe verantwortlich sind.
 2 Die zuständige Behörde entscheidet durch Verfügung über Ersatzforderungen.
 3 Die subsidiäre Haftung des Bundes für ausserhalb der ordentlichen Bundesverwal-
 
-tung stehende Organisationen richtet sich nach Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195821.
+tung stehende Organisationen richtet sich nach Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195828.
 4 Für die Verfahren nach den Absätzen 1 und 3 gelten die Bestimmungen dieses
 
 Gesetzes. Ein Einspracheverfahren wird nicht durchgeführt. Die Artikel 3–9, 11, 12,
@@ -1407,27 +1450,16 @@ sinngemäss anwendbar.
 5 Personen, die als Organe oder Funktionäre eines Versicherungsträgers, einer Revi-
 
 sions- oder Kontrollstelle handeln oder denen durch die Einzelgesetze bestimmte
-Aufgaben übertragen wurden, unterliegen der gleichen strafrechtlichen Verantwortlichkeit wie Behördemitglieder und Beamte nach dem Strafgesetzbuch22.
-21
-22
-
-SR 170.32
-SR 311.0
-
-21
-
-830.1
+Aufgaben übertragen wurden, unterliegen der gleichen strafrechtlichen Verantwortlichkeit wie Behördemitglieder und Beamte nach dem Strafgesetzbuch29.
 Art. 79
-
-Sozialversicherung
 
 Strafbestimmungen
 
 1 Die
 
-allgemeinen Bestimmungen des Strafgesetzbuches23 sowie Artikel 6 des
-Bundesgesetzes vom 22. März 197424 über das Verwaltungsstrafrecht und Artikel
-258 des Bundesgesetzes vom 15. Juni 193425 über die Bundesstrafrechtspflege
+allgemeinen Bestimmungen des Strafgesetzbuches30 sowie Artikel 6 des
+Bundesgesetzes vom 22. März 197431 über das Verwaltungsstrafrecht und Artikel
+258 des Bundesgesetzes vom 15. Juni 193432 über die Bundesstrafrechtspflege
 finden Anwendung.
 2 Die Strafverfolgung ist Sache der Kantone.
 
@@ -1440,6 +1472,24 @@ Steuerfreiheit der Versicherungsträger
 Vermögenswerte ausschliesslich der Durchführung der Sozialversicherung, der
 Erbringung oder der Sicherstellung von Sozialversicherungsleistungen dienen, von
 den direkten Steuern des Bundes, der Kantone und der Gemeinden und von Erbschafts- und Schenkungssteuern der Kantone und Gemeinden befreit.
+28
+29
+30
+31
+32
+
+22
+
+SR 170.32
+SR 311.0
+SR 311.0
+SR 313.0
+SR 312.0
+
+Allgemeiner Teil des Sozialversicherungsrechts
+
+830.1
+
 2 Urkunden, die bei der Durchführung der Sozialversicherung im Verkehr mit den
 
 Versicherten oder mit Drittpersonen und anderen Organisationen verwendet werden,
@@ -1467,22 +1517,7 @@ dieses Gesetzes an auf Grund von Artikel 21 Absatz 1 und 2 neu festgesetzt.
 Kantone haben ihre Bestimmungen über die Rechtspflege diesem Gesetz
 innerhalb von fünf Jahren nach seinem Inkrafttreten anzupassen. Bis dahin gelten
 die bisherigen kantonalen Vorschriften.
-
-23
-24
-25
-
-22
-
-SR 311.0
-SR 313.0
-SR 312.0
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
 Art. 83
-
-830.1
 
 Änderung bisherigen Rechts
 
@@ -1502,12 +1537,12 @@ Referendum und Inkrafttreten
 
 Ablauf der Referendumsfrist oder mit seiner Annahme in der Volksabstimmung in
 Kraft.
-Datum des Inkrafttretens:26 1. Januar 2003
+Datum des Inkrafttretens:33 1. Januar 2003
 Art. 83 Abs. 2: 1. März 2001
 
-26
+33
 
-BRB vom 11. Sept. 2002 (AS 2002 3393)
+BRB vom 11. Sept. 2002 (AS 2002 3393).
 
 23
 
@@ -1515,18 +1550,18 @@ BRB vom 11. Sept. 2002 (AS 2002 3393)
 
 Sozialversicherung
 
-Anhang27
+Anhang34
 
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Geschäftsverkehrsgesetz vom 23. März 196228 (GVG)
+1. Geschäftsverkehrsgesetz vom 23. März 196235 (GVG)
 Ingress
 ...
 Art. 43 Abs. 3 Bst. g
 ...
 
-2. Verwaltungsverfahrensgesetz vom 20. Dezember 196829 (VwVG)
+2. Verwaltungsverfahrensgesetz vom 20. Dezember 196836 (VwVG)
 Ingress
 ...
 Art. 1 Abs. 3 zweiter Satz
@@ -1534,21 +1569,25 @@ Art. 1 Abs. 3 zweiter Satz
 Art. 3 Bst. dbis
 ...
 
-3. Kernenergiehaftpflichtgesetz vom 18. März 198330 (KHG)
+3. Kernenergiehaftpflichtgesetz vom 18. März 198337 (KHG)
 Ingress
 ...
-Art. 9 Abs. 1
-...
-27
-28
-29
-30
+34
+35
+
+36
+37
 
 24
 
 Bereinigt gemäss Ziff. I der V der BVers vom 21. Juni 2002 und des BG vom
 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453 3472 3475; BBl 2002 803).
-SR 171.11. Dieses Gesetz ist aufgehoben mit Ausnahme von Art. 8septies.
+[AS 1962 636, 1966 1325, 1970 1257, 1972 241 1486, 1974 1051 Ziff. II 1, 1978 688
+Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868, 1997 753 Ziff. II 760 Art. 1
+2022 Anhang Ziff. 4, 1998 646 1418 2847 Anhang Ziff. 8, 1999 468, 2000 273 2093,
+2001 114 Ziff. I 1, 2003 2119. AS 2003 3543 Anhang Ziff. I 3]
 SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 732.44. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -1556,34 +1595,35 @@ Allgemeiner Teil des Sozialversicherungsrechts
 
 830.1
 
-4. Strassenverkehrsgesetz vom 19. Dezember 1958 31 (SVG)
+Art. 9 Abs. 1
+...
+
+4. Strassenverkehrsgesetz vom 19. Dezember 195838 (SVG)
 Ingress
 ...
 Art. 80
 ...
 
-5. Luftfahrtgesetz vom 21. Dezember 1948 32 (LFG)
+5. Luftfahrtgesetz vom 21. Dezember 1948 39 (LFG)
 Ingress
 ...
 Art. 77 Abs. 1
 ...
 
-6. Zivildienstgesetz vom 6. Oktober 1995 33 (ZDG)
+6. Zivildienstgesetz vom 6. Oktober 199540 (ZDG)
 Ingress
 ...
 Art. 53 Abs. 2 Bst. b
 Aufgehoben
 
-7. Bundesgesetz vom 20. Dezember 1946 34 über die Alters- und
+7. Bundesgesetz vom 20. Dezember 194641 über die Alters- und
 Hinterlassenenversicherung (AHVG)
 Ingress
 ...
-Gliederungstitel vor Art. 1
-...
-31
-32
-33
-34
+38
+39
+40
+41
 
 SR 741.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 748.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
@@ -1596,6 +1636,8 @@ SR 831.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Sozialversicherung
 
+Gliederungstitel vor Art. 1
+...
 Art. 1
 ...
 Gliederungstitel vor Art. 1a
@@ -1632,14 +1674,14 @@ Art. 22ter Abs. 2 zweiter und dritter Satz
 ...
 Art. 41 Abs. 1
 ...
-Art. 42 Abs. 1 erster Satz
-...
 26
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
 830.1
 
+Art. 42 Abs. 1 erster Satz
+...
 Art. 43 Abs. 3
 ...
 Art. 43bis Abs. 1 erster Satz und 5 erster Satz
@@ -1660,15 +1702,16 @@ Art. 49b
 Aufgehoben
 Art. 50
 Aufgehoben
+
+27
+
+830.1
 Art. 50a Abs. 1–3 und 4 Einleitungssatz
 1 ...
 2 Aufgehoben
 3 ...
 4 ...
 
-27
-
-830.1
 Art. 52
 ...
 Art. 55 Abs. 1
@@ -1689,10 +1732,6 @@ Art. 71a
 ...
 Art. 72 Abs. 1
 ...
-Art. 84
-...
-Art. 85
-Aufgehoben
 
 28
 
@@ -1702,6 +1741,10 @@ Allgemeiner Teil des Sozialversicherungsrechts
 
 830.1
 
+Art. 84
+...
+Art. 85
+Aufgehoben
 Art. 85bis Abs. 1 und 2
 1 ...
 2 Aufgehoben
@@ -1725,17 +1768,16 @@ Schlussbestimmungen der Änderung vom 24. Juni 1977
 Bst. e
 ...
 
-8. Bundesgesetz vom 19. Juni 195935 über die Invalidenversicherung
-(IVG)
-Ingress
-...
-35
-
-SR 831.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
 29
 
 830.1
+
+Sozialversicherung
+
+8. Bundesgesetz vom 19. Juni 195942 über die Invalidenversicherung
+(IVG)
+Ingress
+...
 Gliederungstitel vor Art. 1
 ...
 Art. 1
@@ -1756,19 +1798,22 @@ Art. 7
 ...
 Art. 8 Abs. 4
 ...
+
+42
+
+30
+
+SR 831.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+
+Allgemeiner Teil des Sozialversicherungsrechts
+
+830.1
+
 Art. 9 Abs. 3
 ...
 Art. 10 Sachüberschrift und Abs. 2
 ...
 2 Aufgehoben
-
-30
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
 
 Art. 13 Abs. 1
 ...
@@ -1792,14 +1837,14 @@ Art. 34 Abs. 1 erster Satz und Buchstabe b, 4 und 5
 ...
 Art. 35 Abs. 4
 ...
-Art. 38bis Abs. 1
-...
-Art. 40 Abs. 2
-...
 
 31
 
 830.1
+Art. 38bis Abs. 1
+...
+Art. 40 Abs. 2
+...
 Art. 41
 Aufgehoben
 Art. 42 Abs. 1 und 2
@@ -1822,10 +1867,6 @@ Art. 52
 ...
 Art. 53
 ...
-Art. 55 Abs. 2
-...
-Art. 58
-...
 
 32
 
@@ -1835,6 +1876,10 @@ Allgemeiner Teil des Sozialversicherungsrechts
 
 830.1
 
+Art. 55 Abs. 2
+...
+Art. 58
+...
 Art. 59a
 ...
 Art. 60 Abs. 3
@@ -1857,14 +1902,13 @@ Schlussbestimmungen der Änderung vom 24. Juni 1977
 (9. AHV-Revision)
 Bst. e
 ...
-
 33
 
 830.1
 
 Sozialversicherung
 
-9. Bundesgesetz vom 19. März 196536 über Ergänzungsleistungen
+9. Bundesgesetz vom 19. März 196543 über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)
 Ingress
 ...
@@ -1889,7 +1933,7 @@ Art. 6 Abs. 2 und 3
 Art. 6a
 ...
 
-36
+43
 
 34
 
@@ -1914,7 +1958,7 @@ Art. 14 Abs. 1
 Art. 15a
 ...
 
-10. Bundesgesetz vom 25. Juni 198237 über die berufliche
+10. Bundesgesetz vom 25. Juni 198244 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)
 Ingress
 ...
@@ -1923,7 +1967,7 @@ Aufgehoben
 Art. 34a
 ...
 
-37
+44
 
 SR 831.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -1933,7 +1977,7 @@ SR 831.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Sozialversicherung
 
-11. Bundesgesetz vom 18. März 199438 über die Krankenversicherung
+11. Bundesgesetz vom 18. März 199445 über die Krankenversicherung
 (KVG)
 Ingress
 ...
@@ -1958,7 +2002,7 @@ Art. 21
 Art. 27
 ...
 
-38
+45
 
 36
 
@@ -2014,7 +2058,7 @@ Aufgehoben
 Art. 84a Abs. 1–4 und 5 Einleitungssatz
 1 ...
 2 Aufgehoben
-3-5 ...
+3–5 ...
 
 Gliederungstitel vor Artikel 85
 Aufgehoben
@@ -2046,7 +2090,7 @@ Art. 93a Abs. 2
 Art. 95
 Aufgehoben
 
-12. Bundesgesetz vom 20. März 198139 über die Unfallversicherung
+12. Bundesgesetz vom 20. März 198146 über die Unfallversicherung
 (UVG)
 Ingress
 ...
@@ -2059,7 +2103,7 @@ Gliederungstitel vor Art. 1a
 Art. 1a
 Bisheriger Art. 1
 
-39
+46
 
 SR 832.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -2239,7 +2283,7 @@ Art. 110
 Art. 114 und 115
 Aufgehoben
 
-13. Bundesgesetz vom 19. Juni 199240 über die Militärversicherung
+13. Bundesgesetz vom 19. Juni 199247 über die Militärversicherung
 (MVG)
 Ingress
 ...
@@ -2252,7 +2296,7 @@ Gliederungstitel vor Art. 1a
 Art. 1a
 bisheriger Art. 1
 
-40
+47
 
 SR 833.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -2381,7 +2425,7 @@ Art. 95a Abs. 1–5 und 6 Einleitungssatz
 1 ...
 2 Aufgehoben
 3 ...
-3 ...
+4 ...
 5 ...
 6 ...
 
@@ -2406,7 +2450,7 @@ Art. 107
 Art. 112 Abs. 1
 ...
 
-14. Erwerbsersatzgesetz vom 25. September 195241 (EOG)
+14. Erwerbsersatzgesetz vom 25. September 195248 (EOG)
 Ingress
 ...
 Gliederungstitel vor Art. 1
@@ -2424,7 +2468,7 @@ Art. 3
 Art. 17 Abs. 2 zweiter Satz
 ...
 
-41
+48
 
 50
 
@@ -2463,11 +2507,11 @@ Art. 29
 Art. 29a
 ...
 
-15. Bundesgesetz vom 20. Juni 195242 über die Familienzulagen
+15. Bundesgesetz vom 20. Juni 195249 über die Familienzulagen
 in der Landwirtschaft (FLG)
 Ingress
 ...
-42
+49
 
 SR 836.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -2498,11 +2542,11 @@ Art. 22
 Art. 25
 ...
 
-16. Arbeitslosenversicherungsgesetz vom 25. Juni 1982 43 (AVIG)
+16. Arbeitslosenversicherungsgesetz vom 25. Juni 1982 50 (AVIG)
 Ingress
 ...
 
-43
+50
 
 52
 
