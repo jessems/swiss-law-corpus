@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.140"
 title: "Verordnung über das Strafregister und die Leumundszeugnisse"
 lang: "de"
-version: "1992-09-01"
-source: "https://www.lexfind.ch/tolv/48219/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9086"
 format: "pdf"
 ---
@@ -17,14 +17,14 @@ I.
 Art.
 
 Strafregister
-1
+1 4
 
 Registerführung, Aufsicht
 
 Das kantonale Strafregister ist ein Bestandteil des schweizerischen Strafregisters. Es wird durch das Polizeikommando
-nach Massgabe der Verordnung des Bundesrates über das Strafregister (BRV) 4 geführt und erfasst alle Personen, die
+nach Massgabe der Verordnung des Bundesrates über das Strafregister (BRV) 5 geführt und erfasst alle Personen, die
 von den Behörden des Kantons verurteilt worden sind, sowie alle verurteilten Kantonsbürger (Art. 359 lit. b StGB, Art. 1
-lit. b BRV). Aufsichtsinstanz ist das Justiz-, Polizei- und Sanitätsdepartement Graubünden.
+lit. b BRV). Aufsichtsinstanz ist das Departement.
 Art.
 
 2
@@ -39,7 +39,7 @@ Steuerverwaltung,
 
 b)
 
-das Strassenverkehrsamt des Kantons Graubünden nach Massgabe von Art. 15 Abs. 3 BRV 5 ,
+das Strassenverkehrsamt des Kantons Graubünden nach Massgabe von Art. 15 Abs. 3 BRV 6 ,
 
 c)
 
@@ -62,17 +62,17 @@ Gebühren
 
 1 Die Gebühr für einen Strafregisterauszug an Private und Behörden in einem Zivilprozess oder im Interesse eines
 
-Privaten (Art. 18 BRV) 6 beträgt Fr. 15.–.
+Privaten (Art. 18 BRV) 7 beträgt Fr. 15.–.
 2 Bei nachgewiesener Bedürftigkeit kann diese Gebühr erlassen werden.
 
 Art.
 
-4
+4 8
 
 Löschung ausländischer Urteile
 
-Die zuständige Behörde zur Löschung von Urteilen ausländischer Gerichte, die Kantonsbürger betreffen (Art. 21 BRV) 7 ,
-ist das Justiz-, Polizei- und Sanitätsdepartement Graubünden.
+Die zuständige Behörde zur Löschung von Urteilen ausländischer Gerichte, die Kantonsbürger betreffen (Art. 21 BRV) 9 ,
+ist das Departement.
 Art.
 
 5
@@ -84,7 +84,7 @@ Meldepflicht
 über die schriftliche Mitteilung von Strafentscheiden.
 2 Für die Mitteilung von Urteilen zur Eintragung ins schweizerische und ins kantonale Strafregister sind die vom
 
-Schweizerischen Zentralpolizeibüro zur Verfügung gestellten amtlichen Formulare (Art. 19 BRV) 8 zu verwenden.
+Schweizerischen Zentralpolizeibüro zur Verfügung gestellten amtlichen Formulare (Art. 19 BRV) 10 zu verwenden.
 3 Für die Ausfertigung der Urteilsauszüge für das Strafregister sind ausser den Gerichtspräsidenten auch die
 
 Gerichtsaktuare und die zuständigen Beamten der Verwaltungsbehörden mit Strafbefugnissen zuständig.
@@ -106,7 +106,7 @@ Inhalt
 1 Ein Leumundszeugnis darf nur auf Grund eines beim Schweizerischen Zentralstrafregister angeforderten
 
 Strafregisterauszuges ausgestellt werden. Es sind darin die ungelöschten Einträge über die betreffende Person
-anzuführen oder der Vermerk anzubringen, dass kein solcher Eintrag vorliegt (Art. 16 Abs. 3 und Art. 17 Abs. 1 BRV). 9
+anzuführen oder der Vermerk anzubringen, dass kein solcher Eintrag vorliegt (Art. 16 Abs. 3 und Art. 17 Abs. 1 BRV). 11
 2 Für die Einholung des Strafregisterauszuges sind von den Gemeinden beim Strafregisterführer die erforderlichen
 
 amtlichen Formulare zu bestellen.
@@ -130,7 +130,7 @@ Art.
 Inkraftsetzung
 
 Diese Verordnung tritt am 1. September 1992 in Kraft. Sie ersetzt die Verordnung der Regierung über das kantonale
-Strafregister vom 11. November 1974 10 .
+Strafregister vom 11. November 1974 12 .
 Endnoten
 1
 
@@ -146,7 +146,7 @@ BR 350.000
 
 4
 
-SR 331
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4283; am 1. Januar 2007 in Kraft getreten
 
 5
 
@@ -162,12 +162,20 @@ SR 331
 
 8
 
-SR 331
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4283; am 1. Januar 2007 in Kraft getreten
 
 9
 
 SR 331
 
 10
+
+SR 331
+
+11
+
+SR 331
+
+12
 
 AGS 1974, 630 und Änderungen gemäss Sachwortregister BR
