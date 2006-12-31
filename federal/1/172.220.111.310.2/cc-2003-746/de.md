@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Verordnung des VBS vom 9. Dezember 2003 über das militärische Personal (V Mil Pers)"
 short: "V Mil Pers"
 lang: "de"
-version: "2005-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20050715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20050715-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 172.220.111.310.2
 
 (V Mil Pers)
-vom 9. Dezember 2003 (Stand am 12. Juli 2005)
+vom 9. Dezember 2003 (Stand am 19. Dezember 2006)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -45,10 +45,9 @@ Artikel 2 Absatz 1 BPV begründet wird, sind Berufsoffiziere.
 
 speziell für den Einsatz in den Berufsformationen Lehrverband Militärische Sicherheit, Armee-Aufklärungsdetachement oder Katastrophenhilfe-Bereitschaftskompanie vorgesehen sind (Art. 7 Abs. 2 Bst. b Ziff. 2–4 der Armeeorganisation vom
 4. Okt. 20022).
-3 Berufsoffiziere
+3 Berufsoffiziere und -unteroffiziere während der Grundausbildung gelten als An-
 
-und -unteroffiziere während der Grundausbildung gelten als
-Anwärterinnen und Anwärter.
+wärterinnen und Anwärter.
 Art. 3
 
 Geltungsbereich
@@ -106,13 +105,16 @@ Anstellungsvoraussetzungen für Berufsoffiziere
 bordoperateure, Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und
 -fotografen, können ab Beginn der Grundausbildung Personen angestellt werden,
 die:
-a.4 einen Abschluss einer universitären Hochschule oder einen staatlich anerkannten Abschluss einer Fachhochschule vorweisen oder die Zulassungsbedingungen der ETH Zürich zum Bachelor-Studiengang Berufsoffiziere
-erfüllen;
-b.
+a.4 einen Abschluss einer universitären Hochschule oder einen staatlich anerkannten Abschluss einer Fachhochschule vorweisen, die Zulassungsbedingungen der ETH Zürich zum Bachelor-Studiengang Berufsoffiziere erfüllen
+oder ein eidgenössisches Fähigkeitszeugnis nach dem Berufsbildungsgesetz
+vom 13. Dezember 20025 (BBG) vorweisen;
 
 4
+5
 
 2
+
+b.
 
 Kenntnisse in einer zweiten Landessprache aufweisen;
 
@@ -141,7 +143,8 @@ h.
 
 den Führerausweis der Kategorie B besitzen.
 
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2005 (AS 2005 2693).
+Fassung gemäss Ziff. I der V des VBS vom 12. Dez. 2006 (AS 2006 5273).
+SR 412.10
 
 Militärisches Personal
 
@@ -153,7 +156,7 @@ Bedarf des Arbeitgebers andere berufliche Qualifikationen im Sinne von Absatz 1
 Buchstabe a sowie andere militärische Voraussetzungen anerkennen.
 3 Die Anstellungsvoraussetzungen der Berufsmilitärpilotinnen und -piloten, Berufs-
 
-bordoperateure, Berufs-FLIR-Operateure und Berufsbordfotografinnen und -fotografen richten sich nach der Militärflugdienstverordnung vom 19. November 20035
+bordoperateure, Berufs-FLIR-Operateure und Berufsbordfotografinnen und -fotografen richten sich nach der Militärflugdienstverordnung vom 19. November 20036
 (MFV).
 Art. 6
 
@@ -162,8 +165,8 @@ Anstellungsvoraussetzungen für Fachberufsoffiziere
 Als Fachberufsoffiziere können Personen angestellt werden, die:
 a.
 
-einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem Berufsbildungsgesetz vom 13. Dezember 20026 (BBG) oder einen mindestens gleichwertigen Abschluss einer staatlich anerkannten Schule
-vorweisen;
+einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG7 oder einen mindestens gleichwertigen Abschluss einer
+staatlich anerkannten Schule vorweisen;
 
 b.
 
@@ -171,8 +174,7 @@ Kenntnisse in einer zweiten Landessprache aufweisen;
 
 c.
 
-die Eignungsabklärung für Fachberufsoffiziere der Berufsformationen
-bestanden haben;
+die Eignungsabklärung für Fachberufsoffiziere der Berufsformationen bestanden haben;
 
 d.
 
@@ -202,14 +204,9 @@ Anstellungsvoraussetzungen für Berufsunteroffiziere
 1 Als Berufsunteroffiziere können ab Beginn der Grundausbildung Personen ange-
 
 stellt werden, die:
-
-5
-6
-7
-
 a.
 
-einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG7 oder einen mindestens gleichwertigen Abschluss einer
+einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG8 oder einen mindestens gleichwertigen Abschluss einer
 staatlich anerkannten Schule vorweisen;
 
 b.
@@ -220,23 +217,24 @@ c.
 
 die Eignungsabklärung für Berufsunteroffiziere bestanden haben;
 
-d.
+d.9 einen Unteroffiziersgrad bekleiden;
+e.
+6
+7
+8
+9
 
-einen höheren Unteroffiziersgrad bekleiden;
-
+gute Qualifikationen aus den bisherigen Militärdienstleistungen besitzen;
 SR 512.271
 SR 412.10
 SR 412.10
+Fassung gemäss Ziff. I der V des VBS vom 12. Dez. 2006 (AS 2006 5273).
 
 3
 
 172.220.111.310.2
 
 Bundespersonal
-
-e.
-
-gute Qualifikationen aus den bisherigen Militärdienstleistungen besitzen;
 
 f.
 
@@ -261,7 +259,7 @@ Anstellungsvoraussetzungen für Fachberufsunteroffiziere
 Als Fachberufsunteroffiziere können Personen angestellt werden, die:
 a.
 
-einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG8 oder einen gleichwertigen Abschluss einer staatlich anerkannten Schule vorweisen;
+einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG10 oder einen gleichwertigen Abschluss einer staatlich anerkannten Schule vorweisen;
 
 b.
 
@@ -296,14 +294,14 @@ den Führerausweis der Kategorie B besitzen.
 Art. 9
 Als Berufssoldaten können Personen angestellt werden, die:
 
-8
-9
+10
+11
 
 4
 
 a.
 
-einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG9 oder einen mindestens gleichwertigen Abschluss einer
+einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG11 oder einen mindestens gleichwertigen Abschluss einer
 staatlich anerkannten Schule vorweisen;
 
 b.
@@ -319,16 +317,15 @@ d.
 
 gute Qualifikationen aus den bisherigen Militärdienstleistungen besitzen;
 
+e.
+
+einen untadeligen Leumund besitzen;
 SR 412.10
 SR 412.10
 
 Militärisches Personal
 
 172.220.111.310.2
-
-e.
-
-einen untadeligen Leumund besitzen;
 
 f.
 
@@ -366,28 +363,27 @@ eine Eignungsabklärung für Zeitmilitärs bestanden haben.
 
 1. Abschnitt: Grundausbildung
 Art. 11
-1 Die
+1 Die Grundausbildung für Berufsoffiziere, ausgenommen Berufsmilitärpilotinnen
 
-Grundausbildung für Berufsoffiziere ausgenommen Berufsmilitärpilotinnen
-und -piloten, Berufsbordoperateure, Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und –fotografen, besteht aus dem Bachelor-Studiengang Berufsoffizier an
-der ETH Zürich oder dem Diplomlehrgang der Militärakademie an der ETH Zürich
-nach der Verordnung vom 19. Mai 199310 über die Militärische Führungsschule. Der
-Chef der Armee kann in begründeten Ausnahmefällen von dieser Regel abweichen.
-
+und -piloten, Berufsbordoperateure, Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und -fotografen, besteht aus dem Bachelor-Studiengang Berufsoffizier
+an der ETH Zürich oder dem Diplomlehrgang oder der Militärschule 1 der Militärakademie an der ETH Zürich nach der Verordnung vom 24. September 200412 über
+die Militärakademie an der ETH Zürich. Der Chef der Armee kann in begründeten
+Ausnahmefällen von dieser Regel abweichen.13
 2 Die Grundausbildung für Berufsmilitärpilotinnen und -piloten, Berufsbordopera-
 
 teure, Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und -fotografen wird
-in der MFV11 geregelt.
+in der MFV14 geregelt.
 3 Die Grundausbildung für Berufsunteroffiziere besteht aus dem Grundausbildungs-
 
-lehrgang nach der Verordnung vom 9. Dezember 199612 über die Berufsunteroffiziersschule der Armee. Der Chef der Armee kann in begründeten Ausnahmefällen
+lehrgang nach der Verordnung vom 9. Dezember 199615 über die Berufsunteroffiziersschule der Armee. Der Chef der Armee kann in begründeten Ausnahmefällen
 von dieser Regel abweichen.
-10
-11
 12
+13
+14
+15
 
-[1993 1840. AS 2004 4319 Art. 16]. Heute: die V vom 24. Sept. 2004 über die
-Militärakademie an der ETH Zürich (SR 414.131.1).
+SR 414.131.1
+Fassung gemäss Ziff. I der V des VBS vom 12. Dez. 2006 (AS 2006 5273).
 SR 512.271
 [1997 553. AS 2005 2505 Art. 11]. Heute: die V des VBS vom 23. Juni 2005 über die
 Berufsunteroffiziersschule der Armee (SR 512.413).
@@ -400,8 +396,7 @@ Bundespersonal
 
 4 Die Grundausbildungen für Fachberufsoffiziere und -unteroffiziere sowie Berufs-
 
-soldaten sind bedarfsorientiert und funktionsbezogen. Sie finden während der
-Anstellungsdauer statt. Der Chef der Armee regelt die Einzelheiten.
+soldaten sind bedarfsorientiert und funktionsbezogen. Sie finden während der Anstellungsdauer statt. Der Chef der Armee regelt die Einzelheiten.
 5 Die Grundausbildung für Zeitmilitärs ist bedarfsorientiert und funktionsbezogen.
 
 Sie findet während der Anstellungsdauer statt. Der Chef der Armee regelt die Einzelheiten.
@@ -425,7 +420,7 @@ behalten sie ihre Anstellungsbedingungen für längstens drei Jahre.
 Verteidigung, als Chef Einsatz- und Laufbahnsteuerung Verteidigung, Chef Einsatzund Laufbahnsteuerung Teilstreitkraft Heer, Chef Einsatz- und Laufbahnsteuerung
 Teilstreitkraft Luftwaffe oder als Stabschef Generalstabsschule und Chef Lehrgänge
 zugewiesen wird, behalten ihre bisherigen Anstellungsbedingungen, solange sie die
-neue Funktion ausüben.13
+neue Funktion ausüben.16
 Art. 13
 
 Einsatzgruppen
@@ -454,7 +449,7 @@ Zusatzausbildung
 1 Die Zusatzausbildung befähigt die Berufsmilitärs für die Übernahme von Aufga-
 
 ben in einer höheren Einsatzgruppe oder Funktion.
-13
+16
 
 6
 
@@ -481,11 +476,11 @@ dienstlichen Bedürfnissen eingesetzt werden. Beim Vorliegen wichtiger Gründe
 kann im Einzelfall davon abgesehen werden.
 2 Zu den Einsätzen im Ausland gehören Ausbildungen im Truppenverband sowie
 
-Friedensförderungs- und Assistenzdienste.14
-3 Einsätze im Rahmen von friedenserhaltenden Aktionen und Guten Diensten sind
+Friedensförderungs- und Assistenzdienste.17
+3 Einsätze zur Friedensförderung erfolgen nach der Verordnung vom 2. Dezember
 
-freiwillig und erfolgen nach der Verordnung vom 24. April 199615 über den Einsatz
-von Personal bei friedenserhaltenden Aktionen und Guten Diensten.
+200518 über das Personal für die Friedensförderung, die Stärkung der Menscherechte
+und die humanitäre Hilfe.19
 Art. 17
 
 Versetzungen
@@ -508,11 +503,13 @@ vom Chef der Armee genehmigten Projektarbeit oder einer beruflichen Weiterbildun
 
 Einvernehmen mit dem Generalsekretariat VBS erfolgen.
 
-14
-15
+17
+18
+19
 
 Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2005 (AS 2005 2693).
-SR 172.221.104.4
+SR 172.220.111.9
+Fassung gemäss Ziff. I der V des VBS vom 12. Dez. 2006 (AS 2006 5273).
 
 7
 
@@ -539,11 +536,9 @@ Berufsmilitärs
 1 Die Arbeitszeit der Berufsoffiziere, einschliesslich der höheren Stabsoffiziere, und
 
 der Berufsunteroffiziere richtet sich nach dem dienstlichen Bedarf.
-2 Bei
+2 Bei ausserordentlicher zeitlicher Belastung soll ein Ausgleich durch Freizeit ge-
 
-ausserordentlicher zeitlicher Belastung soll ein Ausgleich durch Freizeit
-gewährt werden.
-
+währt werden.
 3 Arbeit an Sonntagen sowie an Feiertagen, die für die ganze Schweiz gelten, wird
 
 durch entsprechende Freizeit ausgeglichen.
@@ -710,13 +705,12 @@ am Arbeitsort ausbezahlt werden. Die Vergütung richtet sich nach Anhang 1.
 2 Bei
 
 Einsätzen mit der Truppe ausserhalb des Arbeitsortes sowie während der
-Grundausbildung und Weiterbildung weist der Arbeitgeber eine angemessene
-Unterkunft zu und regelt die Verpflegung.
+Grundausbildung und Weiterbildung weist der Arbeitgeber eine angemessene Unterkunft zu und regelt die Verpflegung.
 
 3 Für
 
 betrieblich notwendige Mahlzeiten bei der Truppe werden die effektiven
-Kosten nach der Verordnung des VBS vom 12. Dezember 199516 über die Verwaltung der Armee (VVA-VBS) zurückerstattet.
+Kosten nach der Verordnung des VBS vom 12. Dezember 199520 über die Verwaltung der Armee (VVA-VBS) zurückerstattet.
 4 Die übrigen Vergütungen für Auslagen richten sich nach der BPV.
 
 8. Kapitel: Persönliches Dienstfahrzeug
@@ -761,7 +755,7 @@ Berufsunteroffiziersanwärterinnen und -anwärtern während des Grundausbildungs
 
 offiziere richtet sich nach Artikel 71 Absatz 2 Buchstabe a BPV.
 
-16
+20
 
 SR 510.301.1
 
@@ -788,12 +782,10 @@ Art. 33
 
 Fahrzeugzuteilung
 
-1 Die
+1 Die FSPW beschafft einen Neuwagen oder teilt in besonderen Fällen einen Ge-
 
-FSPW beschafft einen Neuwagen oder teilt in besonderen Fällen einen
-Gebraucht-, Pool- oder Mietwagen zu. Für anspruchsberechtigte Anwärterinnen und
+braucht-, Pool- oder Mietwagen zu. Für anspruchsberechtigte Anwärterinnen und
 Anwärter wird kein Neuwagen beschafft.
-
 2 Wird ein Neuwagen beschafft, so können die Personen nach Artikel 30 Absatz 1
 
 ein Fahrzeug auswählen. Dieses muss den Ansätzen nach Artikel 32 sowie den
@@ -881,16 +873,16 @@ Haftung
 
 1 Die Haftung des Halters bei privater Verwendung des Fahrzeuges richtet sich nach
 
-den Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195817.
+den Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195821.
 2 Der Bund übernimmt das Haftpflicht- und Kaskorisiko für Dienst- und Privatfahr-
 
 ten.
 3 Bei beruflicher Verwendung des persönlichen Dienstfahrzeuges haftet der Halter
 
 gegenüber dem Bund nach den Bestimmungen des Verantwortlichkeitsgesetzes vom
-14. März 195818.
-17
-18
+14. März 195822.
+21
+22
 
 SR 741.01
 SR 170.32
@@ -903,7 +895,7 @@ Bundespersonal
 
 4 Im Milizdienst richtet sich die Haftung des Halters gegenüber dem Bund nach den
 
-Bestimmungen des Militärgesetzes vom 3. Februar 199519.
+Bestimmungen des Militärgesetzes vom 3. Februar 199523.
 
 9. Kapitel: Schlussbestimmungen
 Art. 39
@@ -913,16 +905,16 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung des VBS vom 24. Oktober 200120 über das Instruktionskorps
+Verordnung des VBS vom 24. Oktober 200124 über das Instruktionskorps
 (IKV-VBS);
 
 2.
 
-Verordnung des VBS vom 3. Dezember 199121 über das Überwachungsgeschwader (UeG-V VBS);
+Verordnung des VBS vom 3. Dezember 199125 über das Überwachungsgeschwader (UeG-V VBS);
 
 3.
 
-Verordnung des VBS vom 30. November 199522 über die Instruktorenwagen
+Verordnung des VBS vom 30. November 199526 über die Instruktorenwagen
 (VIW-VBS).
 
 Art. 40
@@ -954,10 +946,10 @@ für Zeitmilitärs
 
 Die Verträge der Zeitmilitärs, die mit einer Geltungsdauer bis maximal 31. Dezember 2004 abgeschlossen worden sind, werden nach altem Recht vollzogen, soweit
 
-19
-20
-21
-22
+23
+24
+25
+26
 
 14
 
@@ -1031,9 +1023,9 @@ Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und
 4800.–
 
 Für die übrigen Spesen gelten die Artikel 41 ff. der Verordnung des EFD vom
-6. Dezember 200123 zur Bundespersonalverordnung (VBPV), insbesondere:
+6. Dezember 200127 zur Bundespersonalverordnung (VBPV), insbesondere:
 
-23
+27
 
 16
 
