@@ -1,66 +1,63 @@
 ---
 jurisdiction: "NE"
 number: "414.321.3"
-title: "Règlement instituant l'obligation de subir un examen d'aptitude avant l'entrée en apprentissage dans les professions de mécanicien en automobiles et de réparateur en automobiles"
+title: "Règlement instituant de subir un test d'aptitudes avant l'entrée en apprentissage dans les professions de mécatronicien-ne d'automobiles, mécanicien-ne en maintenance d'automobiles et assistant-e en maintenance d'automobiles"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60608/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11471"
 format: "pdf"
 ---
 
 414.321.3
-7
-décembre
-1987
+29
+mai
+2007
 
 Règlement
-instituant l'obligation de subir un examen
-d'aptitude avant l'entrée en apprentissage
-dans les professions de mécanicien en automobiles
-et de réparateur en automobiles
-
-Etat au
-24 mai 2006
+instituant de subir un test d'aptitudes
+avant l'entrée en apprentissage dans les professions
+de mécatronicien-ne d'automobiles,
+mécanicien-ne en maintenance d'automobiles
+et assistant-e en maintenance d'automobiles
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
-vu la loi cantonale sur la formation professionnelle, du 23 juin 19812);
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
+vu la loi cantonale sur la formation professionnelle, du 22 février 20052);
 vu le préavis de l'Union professionnelle suisse de l'automobile, section
-neuchâteloise (ci-après: UPSA);
+neuchâteloise (ci-après: l'UPSA);
 considérant que les exigences toujours plus grandes requises des personnes
 exerçant une activité dans l'industrie de l'automobile et, plus spécialement, les
 responsabilités endossées à l'égard des tiers par ceux à qui sont confiés
 l'entretien et la réparation des véhicules à moteur, rendent nécessaires une
-sélection rigoureuse des candidats à l'apprentissage de mécanicien en
-automobiles et une formation plus poussée des apprentis de cette profession;
-sur la proposition du conseiller d'Etat, chef du département de l'Instruction
-publique,
+sélection rigoureuse des candidats à l'apprentissage dans le domaine des
+automobiles et une formation plus poussée des apprenants;
+sur la proposition de la conseillère d'Etat, cheffe du Département de
+l'éducation, de la culture et des sports,
 arrête:
 
-Article premier3) Le présent règlement s'applique à tous les jeunes gens
-désirant accomplir ou accomplissant un apprentissage de mécanicien en
-automobiles dans le canton, sauf:
-a) aux élèves à plein temps du Centre de formation professionnelle du Jura
-neuchâtelois (ci-après: CPJN);
-b) aux personnes qui ont obtenu un certificat fédéral de capacité, ou tout autre
-titre reconnu équivalent par le Département de l'éducation, de la culture et
-des sports, dans une des professions de l'Industrie de la mécanique autre
-que celles exercées dans les bureaux techniques et qui désirent accomplir
-un apprentissage complémentaire de mécanicien en automobiles.
-Art. 2 L'UPSA est habilitée à organiser en accord avec le CPJN, un examen
-d'aptitudes pour les candidats à l'apprentissage de mécanicien en
-automobiles. Dans ce but, l'UPSA peut faire appel aux services d'un
+Article premier Le présent règlement s'applique à tous les jeunes gens et
+toutes les jeunes filles désirant accomplir un apprentissage dans le domaine
+de la technique automobile dans le canton. Les personnes qui ont obtenu un
+certificat fédéral de capacité ou tout autre titre reconnu équivalent par le
+Département de l'éducation, de la culture et des sports dans une des
+professions de l'industrie de la mécanique autre que celles exercées dans les
+bureaux techniques et qui désirent accomplir un apprentissage
+complémentaire dans le domaine de l'automobile sont dispensées de ce test
+d'aptitudes.
+Art. 2 L'UPSA est habilitée à organiser, en collaboration avec le Centre
+interrégional de formation des Montagnes neuchâteloises (ci-après: CIFOM),
+un test d'aptitudes pour les candidat-e-s à un apprentissage dans le domaine
+de l'automobile. Dans ce but, l'UPSA peut faire appel aux services d'un
 psychologue privé dont les honoraires sont à sa charge.
 Art. 3 1L'examen d'aptitudes, qui est gratuit, a lieu au moins quatre mois
 avant la période normale d'entrée en apprentissage.
-RLN XIII 143
+
+FO 2007 No 39
 1)
 RS 412.10
 2)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 414.10
 
 1
 
@@ -72,42 +69,43 @@ portés, en temps opportun, à la connaissance du public, des écoles et des
 entreprises d'apprentissage.
 3
 
-Les candidats qui, pour des motifs valables, n'ont pu s'inscrire ou se présenter
-à la session ordinaire peuvent passer un examen en session spéciale dont les
-frais sont alors entièrement à leur charge ou à celle des entreprises qui
-désirent les engager.
-Art. 4 1Les jeunes gens qui ont subi l'examen d'aptitudes avec succès
-reçoivent une attestation établie par l'UPSA qu'ils sont tenus de présenter à
-l'entreprise à laquelle ils offrent leurs services. Cette attestation est exigée lors
-de la conclusion d'un contrat d'apprentissage.
+Les candidat-e-s qui, pour des motifs valables, n'ont pu s'inscrire ou se
+présenter à la session ordinaire, peuvent passer un test d'aptitudes en session
+spéciale dont les frais sont alors entièrement à leur charge ou à celle des
+entreprises qui désirent les engager.
+Art. 4 1Les jeunes gens et les jeunes filles qui ont subi le test d'aptitudes avec
+succès reçoivent une attestation établie par l'UPSA, qu'ils sont tenus de
+présenter à l'entreprise à laquelle ils offrent leurs services. Cette attestation est
+exigée lors de la conclusion d'un contrat d'apprentissage.
 2
 
 La délivrance de l'attestation n'implique pour l'UPSA aucune obligation de
 procurer une place d'apprentissage aux porteurs dudit document. Toutefois,
-elle s'efforce de placer les jeunes gens reconnus aptes à accomplir
-l'apprentissage et qui ne parviendraient pas à trouver une place par euxmêmes.
-Art. 5 La liste des candidats ayant réussi l'examen et celle des places
+elle s'efforce de placer les jeunes gens et les jeunes filles reconnus aptes à
+accomplir l'apprentissage et qui ne parviendraient pas à trouver une place par
+eux-mêmes.
+Art. 5 La liste des candidat-e-s ayant réussi le test et celle des places
 vacantes connues sont tenues à disposition des intéressés par le secrétariat
 de l'UPSA. Elles doivent être délivrées gratuitement sur simple demande.
-Art. 6 Les frais d'organisation des examens d'aptitudes sont à la charge de
-l'UPSA. Ceux de déplacement des candidats du lieu de leur domicile à celui
-des examens sont à la charge des intéressés.
-Art. 74) 1Le Département de l'éducation, de la culture et des sports est chargé
-de veiller à l'exécution du présent règlement qui abroge toute disposition
-contraire antérieure, en particulier le règlement du 21 novembre 19835).
+Art. 6 Les frais d'organisation des tests d'aptitudes sont à la charge de
+l'UPSA. Ceux de déplacement des candidat-e-s du lieu de leur domicile à celui
+des tests sont à la charge des intéressés.
+Art. 7 1Le Département de l'éducation, de la culture et des sports est chargé
+de veiller à l'exécution du présent arrêté qui abroge le règlement instituant
+l'obligation de subir un examen d'aptitudes avant l'entrée en apprentissage
+dans les professions de mécanicien en automobiles et de réparateur en
+automobiles, du 7 décembre 19873).
 2
 
-Il entre en vigueur le 1er janvier 1988.
+Il entre en vigueur rétroactivement au 1er janvier 2007.
 
 3
 
-Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
-de la législation neuchâteloise.
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
-4)
-5)
+3)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RLN X 21
+RLN XIII 143
