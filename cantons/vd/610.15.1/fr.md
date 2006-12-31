@@ -1,0 +1,320 @@
+---
+jurisdiction: "VD"
+number: "610.15.1"
+title: "RÈGLEMENT d'application de la loi du 22 février 2005 sur les subventions"
+lang: "fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/134410/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/24075"
+format: "pdf"
+---
+
+Adopté le 22.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+
+RÈGLEMENT
+d'application de la loi du 22 février 2005 sur les subventions
+(RLSubv)
+
+610.15.1
+
+du 22 novembre 2006
+
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+
+vu la loi du 22 février 2005 sur les subventions A
+vu le préavis du Département des finances
+arrête
+
+Chapitre I
+
+Disposition générale
+
+Art. 1
+Application différenciée
+1
+Les autorités et entités mentionnées dans le présent règlement appliquent les procédures et les règles relatives à l'octroi, au
+suivi, au contrôle et à l'examen des subventions en suivant les principes d'efficacité et d'efficience. A cet effet et dans une
+mesure strictement compatible avec la loi sur les subventions Aet le présent règlement, elles tiennent compte de la nature,
+du montant, du type et des caractéristiques de la subvention.
+
+Chapitre II
+
+Octroi des subventions
+
+Art. 2
+Formalisation de l'octroi
+1
+Préalablement à son octroi, la subvention fait l'objet d'une analyse formalisée.
+2
+L'autorité compétente désignée par la loi spéciale régissant la subvention (autorité compétente) formalise la procédure
+d'octroi, en fonction de la nature, du montant, du type et des caractéristiques de la subvention concernée, conformément
+aux lois spéciales et aux directives du Conseil d'Etat.
+Art. 3
+Octroi de la subvention
+1
+Un système de contrôle interne est mis en place par l'autorité compétente pour l'octroi de la subvention.
+Art. 4
+Contenu de la convention (art. 13 Lsubv)
+1
+Lorsque la subvention fait l'objet d'une convention de subventionnement, celle-ci contient les éléments suivants :
+a. objet et but de la subvention;
+b. bases légales avec, le cas échéant, les exceptions à la loi sur les subventions;
+c. montant global de la subvention, et le cas échéant annuel (avec la réserve quant à l'approbation du budget par les
+autorités compétentes);
+d. bases et modalités de calcul des subventions;
+e. forme sous laquelle la subvention sera versée (argent, contre-prestation, prestation en nature, etc.);
+f. périodicité et modalités du versement de la subvention;
+g. charges et conditions imposées au bénéficiaire (reddition de comptes, établissement de budgets / comptes, obligation
+de réviser ses comptes, etc.);
+h. durée et renouvellement de la subvention;
+i. autorité d'octroi, de suivi et de contrôle de la subvention;
+j. clause de résiliation;
+2
+De plus, les conventions de subventionnement peuvent contenir les éléments suivants :
+a. objectifs assignés au bénéficiaire;
+b. hypothèque légale, le cas échéant;
+c. réserve que les modifications législatives ultérieures à la signature de la convention priment cette dernière, sous
+réserve des droits acquis;
+d. réserve que, pour réaliser l'assainissement financier de l'Etat, le Grand Conseil peut, par voie de décret, réduire de
+manière linéaire et temporaire des subventions;
+e. précision qu'il n'existe pas de droit à l'octroi de la subvention.
+
+610.15.1
+
+R. d'applic LSubv
+
+Art. 5
+Garanties du requérant (art. 21 Lsubv)
+1
+Le requérant doit, en règle générale et dans la mesure de ses moyens, participer au financement de l'objet ou de la tâche
+pour lequel la subvention est requise.
+2
+Les éléments suivants doivent être pris en compte pour l'évaluation de la situation du requérant, en fonction de sa forme
+juridique :
+– revenus, fortune, charges, potentiel de ressources, compte d'exploitation, bilan, potentiel d'économies exploitables.
+3
+Au surplus, les directives du Conseil d'Etat précisent les informations à fournir par le requérant.
+Art. 6
+Subventions à l'exploitation (art. 23 Lsubv)
+1
+L'octroi de subventions à l'exploitation peut être subordonné à l'obligation de tenir une comptabilité. L'article 15, alinéa 4
+de la loi sur les finances Aest applicable.
+Art. 7
+Versement des subventions (art. 25 Lsubv)
+1
+Le versement des subventions à l'exploitation peut se faire par acomptes, fixés à l'avance en fonction des dépenses
+effectives présumées. Ces acomptes sont en principe versés mensuellement; ils ne peuvent être versés plus de trois mois
+avant la date du paiement effectif de la dépense engagée.
+2
+En principe, les subventions à l'investissement sont versées après présentation d'un décompte partiel. Le montant de
+l'acompte est proportionnel au rapport entre les dépenses subventionnables d'après le décompte partiel et le total des
+dépenses subventionnables d'après le devis approuvé. Le solde est versé après présentation et adoption du décompte final.
+
+Chapitre III
+
+Suivi, contrôle et examen des subventions
+
+Art. 8
+Formalisation du suivi et du contrôle (art. 27 Lsubv)
+1
+L'autorité compétente en matière d'octroi de la subvention est chargée du suivi et du contrôle de cette dernière.
+2
+Elle formalise les procédures de suivi et de contrôle des subventions, en fonction de la nature, du montant, du type et des
+caractéristiques de la subvention concernée, conformément aux lois spéciales et aux directives du Conseil d'Etat.
+3
+L'autorité compétente requiert du bénéficiaire de la subvention tous les renseignements utiles au suivi et au contrôle de la
+subvention.
+Art. 9
+Révisions des comptes du bénéficiaire des subventions (art. 17 LSubv)
+1
+Le bénéficiaire d'une subvention supérieure à 100'000 francs par an doit faire réviser ses comptes.
+2
+Les dispositions légales prescrivant au bénéficiaire l'obligation de se doter d'un organe de révision sont expressément
+réservées.
+3
+Au cas où le bénéficiaire doit faire réviser ses comptes en vertu du présent règlement, l'autorité compétente peut imposer
+des conditions au bénéficiaire quant à la révision de ses comptes.
+4
+Les honoraires de l'organe de révision sont à la charge du bénéficiaire.
+5
+Le versement de la subvention ne peut être effectué que lorsque le bénéficiaire désigne l'organe de révision aux conditions
+posées par la loi sur les subventions ou le présent règlement.
+Art. 10
+Inventaire (art. 9 Lsubv)
+1
+L'autorité compétente élabore et tient à jour l'inventaire des subventions.
+2
+Cet inventaire contient notamment les informations suivantes :
+– base légale de la subvention;
+– bénéficiaire/allocataire de la subvention;
+– forme et type de la subvention (art. 7, 12 et 13 Lsubv A);
+– montant de la subvention;
+– autorité chargée de l'octroi, du suivi et du contrôle de la subvention;
+– durée de la subvention;
+– évolution du montant de la subvention depuis son octroi.
+3
+Les directives du Conseil d'Etat peuvent préciser les règles applicables à la tenue de l'inventaire.
+4
+L'inventaire est consolidé au niveau départemental avant d'être transmis au département en charge des finances pour
+consolidation au sein de l'Etat de Vaud. A cette fin, l'autorité compétente est tenue de communiquer au département en
+charge des finances toute indication utile.
+Art. 11
+Examen des subventions (art. 28 Lsubv)
+1
+Les subventions sont examinées selon le plan adopté par le Conseil d'Etat, sur proposition du département en charge des
+finances.
+
+610.15.1
+
+Finances et comptabilité
+
+a) plan des subventions
+2
+Ce plan contient notamment la liste des subventions soumises à l'examen, les critères de ce dernier ainsi que les échéances
+applicables.
+3
+Le plan peut être actualisé tous les ans.
+Art. 12
+
+b) examen
+
+1
+
+Les départements sont chargés de déterminer, pour chaque subvention soumise à examen, l'entité la mieux à même
+d'assumer un examen de qualité, propre à satisfaire aux exigences requises par le plan et, lorsqu'il s'agit d'une entité interne,
+en fonction des ressources et des compétences qui peuvent entrer en ligne de compte pour procéder à cet exercice.
+2
+Les départements consolident le résultat des examens dans un rapport à l'attention du département en charge des finances.
+Art. 13
+
+c) rapport annuel adopté par le Conseil d'Etat
+
+1
+
+L'examen des subventions fait l'objet d'un rapport annuel adopté par le Conseil d'Etat.
+Ce rapport est consolidé par le département en charges des finances sur la base des rapports départementaux. Il est
+transmis au Conseil d'Etat, pour adoption.
+3
+Ce rapport permet au Conseil d'Etat d'identifier, le cas échéant, les propositions de modifications légales nécessaires à
+adapter ou à supprimer les subventions qui ne répondent pas aux critères posés à l'article 28, alinéa 1 Lsubv A. Ces
+propositions de modifications légales sont soumises pour préavis au département concerné par la subvention, avant
+l'adoption du rapport par le Conseil d'Etat.
+4
+Le rapport contient également le montant des subventions accordées par type de subvention pour le budget de l'année en
+cours, le montant inscrit dans les comptes de l'Etat de l'année précédente ainsi que celui mentionné dans le projet de budget
+prévu pour l'année suivante.
+2
+
+Chapitre IV
+
+Révocation des subventions
+
+Art. 14
+Taux d'intérêt (art. 29 Lsubv)
+1
+Le taux d'intérêt au sens de l'article 29 de la loi sur les subventions Acorrespond au taux d'intérêt moratoire fixé dans le
+règlement concernant la perception des contributions Bdu 1er janvier de chaque année.
+
+Chapitre V
+
+Entrée en vigueur
+
+Art. 15
+1
+
+Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2007.
+L'inventaire des subventions est consolidé par département, puis par le département en charge des finances, d'ici au 31
+décembre 2007.
+3
+Le plan des subventions, prévu à l'article 11 du présent règlement, est adopté par le Conseil d'Etat en 2007. L'examen des
+subventions concernées est effectué en 2008.
+2
+
+en vigueur
+Etat au 01.01.2007
+
+Tableau des modifications ( RLSubv )
+
+610.15.1
+
+Règlement d'application de la loi du 22 février 2005 sur les
+subventions (RLSubv)
+
+610.15.1-01
+
+du 22.11.2006
+
+(RA/FAO 05.12.2006)
+
+ev le 01.01.2007
+
+(RA/FAO 05.12.2006)
+
+modif. en
+bloc le 12.10.2016
+
+(RA/FAO 25.10.2016)
+
+ev le 01.01.2017
+
+(RA/FAO 25.10.2016)
+Actes liés
+
+Art.
+9
+
+Alinéa(s)
+t,1-4
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Tableau des commentaires (RLSubv)
+
+610.15.1
+
+en vigueur
+
+lien vers acte en vigueur
+
+Règlement d'application de la loi du 22 février 2005 sur les
+subventions (RLSubv)
+du 22.11.2006
+
+Préambule
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
+
+Art. 1
+
+lien vers article
+
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
+
+Art. 6
+
+lien vers article
+
+Comm. A : Loi du 20.09.2005 sur les finances (RSV 610.11)
+
+Art. 10
+
+lien vers article
+
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
+
+Art. 13
+
+lien vers article
+
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
+
+Art. 14
+
+lien vers article
+
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
+Comm. B : Règlement du 16.03.2005 concernant la perception des contributions (RSV 642.11.6)
