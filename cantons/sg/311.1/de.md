@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/77152/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/77153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "pdf"
 ---
@@ -618,38 +618,35 @@ IV. Schlussbestimmungen
 Strafbestimmungen
 Art. 55.62
 1
-Mit Haft oder Busse wird bestraft:
+Mit Busse wird bestraft:
 a) wer ohne behördliche Bewilligung einen medizinischen Beruf, einen
 anderen Beruf der Gesundheitspflege oder eine Heiltätigkeit ausübt;
 b) wer sich dafür empfiehlt;
 c) wer dabei Hilfe leistet;
 d) wer sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes
-oder der gestützt darauf erlassenen Verordnung zuwiderhandelt;
-e) wer vorsätzlich oder fahrlässig Tabakerzeugnisse und Raucherwaren mit
-Tabakersatzstoffen an Personen unter 16 Jahren verkauft.
+oder der gestützt darauf erlassenen Verordnung zuwiderhandelt.
 Beschlagnahme
 Art. 56.
-1 Das zuständige Departement63 kann bei Gefahr für die öffentliche
+1
+Das zuständige Departement63 kann bei Gefahr für die öffentliche
 Gesundheit beschlagnahmen:
 a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder
 gedient haben;
 b) Stoffe, die unrechtmässig abgegeben worden oder zur unrechtmässigen
 Abgabe bestimmt sind.
-2
-Es verfügt die Rückgabe, sobald keine Gefahr mehr besteht. Ist mit einer
+2 Es verfügt die Rückgabe, sobald keine Gefahr mehr besteht. Ist mit einer
 dauernden Gefahr zu rechnen, so verfügt es die Verwertung oder die
 Vernichtung. Der Eigentümer erhält den Verwertungserlös nach Abzug der
 Kosten.
-3
-Die Gesetzgebung über die Strafrechtspflege 64 bleibt vorbehalten.
+3 Die Gesetzgebung über die Strafrechtspflege 64 bleibt vorbehalten.
 Aufhebung bisherigen Rechts
 Art. 57.
-1 Es werden aufgehoben:
+1
+Es werden aufgehoben:
 a) das Gesetz über das Sanitätswesen vom 1. Januar 1894 65;
 b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27.
 Dezember 192666;
 c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886 67;
-
 d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14.
 Mai 194568.
 
@@ -668,7 +665,8 @@ lit. b, in Art. 12 Abs. 2 und in Art. 14 lit. c werden die Worte
 «Gemeindekrankenhaus» und «Krankenhaus» unter Anpassung
 an den Text durch «Gemeindespital» und «Spital» ersetzt.
 Art. 14 lit. a und d (neu).
-1 Die Gemeinden, die Beiträge aufgrund dieses Gesetzes
+1
+Die Gemeinden, die Beiträge aufgrund dieses Gesetzes
 beziehen, sind verpflichtet:
 a)eine Spitalkommission von fünf bis elf Mitgliedern
 einzusetzen, in welcher der Staat mit zwei bis drei
@@ -717,8 +715,8 @@ Art. 64.
 1 Die Regierung 74 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 Schlussbestimmungen des II. NG vom 2. Juni 199175
-
 II.
+
 Das Gesetz über die Krankenversicherung vom 16. Oktober 1966 76 wird wie
 folgt geändert:
 
@@ -729,20 +727,19 @@ Kranken- und Gesundheitspflege
 a) Grundsatz
 
 Art. 44bis (neu).
-1 Der Staat gewährt den von ihm anerkannten Krankenkassen
+1
+Der Staat gewährt den von ihm anerkannten Krankenkassen
 Beiträge an die Leistungen zur spitalexternen Pflege erkrankter
 Mitglieder.
 2 Die spitalexterne Pflege umfasst:
 a)Gemeindekrankenpflege;
 b)Hauspflege und Haushilfe.
-3
-Mitglieder, die nicht im Kanton St.Gallen wohnhaft sind,
+3 Mitglieder, die nicht im Kanton St.Gallen wohnhaft sind,
 fallen für die Beitragsgewährung ausser Betracht.
 b) Leistungen der Krankenkassen
 
 Art. 44ter (neu).
-1
-Die Regierung 77 setzt durch Verordnung Mindestleistungen
+1 Die Regierung 77 setzt durch Verordnung Mindestleistungen
 und anrechenbare Höchstleistungen der Krankenkasse fest.
 c) Beitragshöhe
 
@@ -770,8 +767,7 @@ c)Kosten des künstlerischen Schmuckes;
 d)Kosten, die offensichtlich auf unsorgfältige Projektierung
 oder Mängel in der Bauleitung zurückgehen.
 Art. 10 Abs. 2 lit. b.
-1
-Nicht anrechenbar sind:
+1 Nicht anrechenbar sind:
 b)Ausgaben, die zur Erfüllung des kantonalen
 Leistungsauftrages nicht notwendig sind, sowie
 unzweckmässige Ausgaben.
@@ -783,9 +779,9 @@ Staatsbeiträge an die Gemeindespitäler vom 16. April 1967 wird
 
 1 nGS 15-33. Vom Grossen Rat erlassen am 9. Mai 1979; nach unbenützter
 Referendumsfrist rechtsgültig geworden am 28. Juni 1979; in Vollzug ab 1.
-
 Juli 1980. Geändert durch Ziff. 4 des GRB über die Übernahme des
 Gemeindespitals Flawil durch den Staat vom 20. Juni 1986, nGS 21-128 (sGS
+
 321.24); Ziff. 4 des GRB über die Übernahme des Gemeindespitals
 Rorschach durch den Staat vom 26. Mai 1988, nGS 23-75 (sGS 321.21); Ziff.
 4 des GRB über die Übernahme des Gemeindespitals Altstätten durch den
@@ -802,7 +798,8 @@ vom 9. Juni 1996, nGS 31-79 (sGS 315.1); IV. NG vom 18. Juni 1998, nGS
 37-84 (sGS 320.2); Art. 19 des Bevölkerungsschutzgesetzes vom 29. Juni
 2004, nGS 39-117 (sGS 421.1); Abschnitt I der V über die Änderung des
 Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5 (sGS 311.110); V.
-Nachtrag vom 1. August 2006, nGS 41-51.
+Nachtrag vom 1. August 2006, nGS 41-51; Abschnitt II Ziff. 4 des III.
+Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 2 ABl 1978, 747.
 3 sGS 111.1.
 4 Gesundheit, SR 81.
@@ -856,8 +853,8 @@ Krankenversicherung.
 51 Geändert durch NG zum GG.
 52 Fassung gemäss IV. NG.
 53 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+54 Fassung gemäss IV. NG.
 
-54
 55
 56
 57
@@ -884,7 +881,6 @@ Krankenversicherung.
 78
 79
 
-Fassung gemäss IV. NG.
 Geändert durch Suchtgesetz.
 Eingefügt durch V. Nachtrag.
 Eingefügt durch V. Nachtrag.
@@ -892,7 +888,7 @@ Fassung gemäss IV. NG.
 Fassung gemäss IV. NG.
 Eingefügt durch NG.
 Eingefügt durch NG.
-Fassung gemäss V. Nachtrag.
+Geändert durch III. Nachtrag zum StP.
 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
 sGS 962.
 bGS 2, 3 (sGS 311.1).
