@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/107874/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -1117,9 +1117,9 @@ die ihm gegenüber ergangen sind, nicht nachkommt, wird mit Busse von 1000 Frank
 Franken bestraft.
 2 In schweren Fällen, insbesondere bei Ausführung von Bauvorhaben trotz rechtskräftigem Bauabschlag,
 
-bei Verletzung von Vorschriften aus Gewinnstreben und bei Rückfall kann die Busse bis auf 100 000
-Franken erhöht und überdies auf Haft erkannt werden. Ausserdem sind widerrechtliche Gewinne gemäss
-Artikel 58 des Schweizerischen Strafgesetzbuches [SR 311.0] einzuziehen.
+bei Verletzung von Vorschriften aus Gewinnstreben und im Wiederholungsfall kann die Busse bis auf 100
+000 Franken erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 70 und 71 des
+Schweizerischen Strafgesetzbuches [SR 311.0] einzuziehen. [Fassung vom 14. 12. 2004]
 3 In leichten Fällen beträgt die Busse 50 Franken bis 1000 Franken.
 
 Art. 51
@@ -3467,5 +3467,7 @@ BAG 01–65, in Kraft am 1. 11. 2001
 Feuerschutz- und Feuerwehrgesetz, BAG 02-67 (II.), in Kraft am 1. 1. 2003
 25.11.2004 G
 BAG 05–49, in Kraft am 1. 8. 2005
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006

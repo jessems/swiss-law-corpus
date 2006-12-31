@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/107874/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -1165,11 +1165,11 @@ conducteur de travaux ou entrepreneur, exécute ou fait exécuter un projet de c
 construire ou en violation des conditions, charges ou prescriptions ou celui qui ne se conforme pas aux
 instructions exécutoires qui lui ont été données dans une décision de police des constructions est puni
 d'une amende allant de 1000 à 40 000 francs.
-2 Dans les cas graves, notamment lorsqu'un projet de construction est réalisé malgré le refus exécutoire
+2 Dans les cas graves, notamment lorsqu’un projet de construction est réalisémalgré le refus exécutoire
 
-du permis de construire, que les prescriptions ont été violées par cupidité ou qu'il y a récidive, l'amende
-peut être portée à 100 000 francs au plus; une peine d'arrêts peut être prononcée. En outre, les gains
-illicites sont confisqués conformément à l'article 58 du Code pénal suisse [RS 311.0].
+du permis de construire, que les prescriptions ont été violées par cupidité ou qu’il y a récidive, l’amende
+peut être portée à 100000 francs au plus. En outre, les gains illicites sont confisqués conformément aux
+articles 70 et 71 du Code pénal suisse [RS 311.0]. [Teneur du 14. 12. 2004]
 3 Dans les cas de peu de gravité, l'amende est comprise entre 50 et 1000 francs.
 
 Art. 51
@@ -3605,5 +3605,7 @@ ROB 02–67 (II.); L sur la protection contre le feu et sur les sapeurs-pompiers
 1. 2003
 25.11.2004 L
 ROB 05–49; en vigueur dès le 1. 8. 2005
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
