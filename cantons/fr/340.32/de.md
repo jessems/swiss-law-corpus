@@ -1,100 +1,103 @@
 ---
 jurisdiction: "FR"
 number: "340.32"
-title: "Beschluss betreffend die beratende Kommission für die bedingte Strafentlassung"
+title: "Verordnung über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/20344/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4677"
 format: "pdf"
 ---
 
 340.32
-Beschluss
-vom 27. Januar 1975
+Verordnung
+vom 12. Dezember 2006
 
-betreffend die beratende Kommission für die bedingte
-Strafentlassung
+über die beratende Kommission für die bedingte
+Strafentlassung und die Abklärung der
+Gemeingefährlichkeit
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 38, 42 bis 45 und 100ter des Strafgesetzbuches vom
-21. Dezember 1937;
-gestützt auf das Westschweizerische Konkordat über den Vollzug der
-Strafen und Massnahmen gegenüber Erwachsenen, vom Bundesrat
-genehmigt am 2. September 1966;
-gestützt auf die Artikel 16 und 24 des Einführungsgesetzes vom 9. Mai
-1974 zum Schweizerischen Strafgesetzbuch;
-gestützt auf den Artikel 64 der Strafprozessordnung vom 11. Mai 1927;
-gestützt auf das Gesetz betreffend die administrative Einweisung von
-Personen, die die öffentliche Gesundheit oder Sicherheit gefährden, vom
-13. Mai 1942;
-gestützt auf das Gesetz über das Verfahren bei Verwaltungsbeschwerden,
-vom 24. Mai 1961;
-auf den Antrag der Landwirtschafts-, Polizei- und Militärdirektion,
+gestützt auf die Artikel 62d, 64b, 86 und 75a des Schweizerischen
+Strafgesetzbuches vom 21. Dezember 1937, mit den Änderungen vom
+13. Dezember 2002 und vom 24. März 2006 (StGB);
+gestützt auf Artikel 2 des Einführungsgesetzes vom 6. Oktober 2006 zum
+Strafgesetzbuch (EGStGB);
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-1 Für die bedingte Strafentlassung wird eine beratende Kommission
-gebildet (nachstehend Kommission genannt), die vom Staatsrat für die
-Dauer von vier Jahren ernannt wird.
-2 Sie gehört der Sicherheits- und Justizdirektion (die Direktion) an.
+Allgemeines
+1 Es wird eine beratende Kommission für die bedingte Strafentlassung und
+die Abklärung der Gemeingefährlichkeit (die Kommission) eingesetzt. Die
+Mitglieder der Kommission und ihre Stellvertreter werden vom Staatsrat
+für eine Dauer von vier Jahren ernannt.
+2 Die Kommission untersteht der Sicherheits- und Justizdirektion.
 Art. 2
+Zusammensetzung
 1 Die Kommission besteht aus:
-a) einem Kantonsrichter, der den Vorsitz führt;
+a) einer Kantonsrichterin oder einem Kantonsrichter; diese Person führt
+den Vorsitz;
+b) der Staatsanwältin oder dem Staatsanwalt, die oder der eine Substitutin
+oder einen Substituten delegieren kann;
+c) einer Präsidentin oder einem Präsidenten eines Bezirksgerichts;
+d) der Direktorin oder dem Direktor der Anstalten von Bellechasse, die
+oder der eine Adjunktin oder einen Adjunkten delegieren kann;
 1
 
-Beratende Kommission für die bedingte Strafentlassung – B
+Bedingte Strafentlassung, beratende Kommission – V
 
 340.32
 
-b) dem Staatsanwalt, der einen Substituten delegieren kann;
-c) einem Bezirksgerichtspräsidenten;
-d) dem Direktor der Anstalten von Bellechasse, der einen Adjunkten
-delegieren kann;
-e) dem Chef des Amtes für Strafvollzug;
-f) dem Chef des Amtes für Bewährungshilfe, der einen Adjunkten
-delegieren kann;
-g) einem Arzt, vorzugsweise einem Psychiater, der sich durch einen
-Stellvertreter ersetzen lassen kann;
-h) einem Psychologen, der sich durch einen Stellvertreter ersetzen lassen
-kann.
-2 Das Sekretariat wird vom Amt für Strafvollzug geführt.
+e) der Chefin oder dem Chef des Amts für Bewährungshilfe, die oder der
+eine Adjunktin oder einen Adjunkten delegieren kann;
+f) einer Psychiaterin oder einem Psychiater, die oder der über eine
+Stellvertretung verfügt;
+g) einer Psychologin-Psychotherapeutin oder einem PsychologenPsychotherapeuten, die oder der über eine Stellvertretung verfügt.
+2 Sie kann eine Subkommission zur Abklärung der Gemeingefährlichkeit
+der verurteilten Person gemäss Artikel 3 Abs. 2 bilden.
+3 Die Vorsteherin oder der Vorsteher des Amtes für Straf- und
+Massnahmenvollzug nimmt an den Sitzungen der Kommission mit
+beratender Stimme teil.
+4 Das Sekretariat wird vom Amt für Straf- und Massnahmenvollzug
+geführt.
 Art. 3
-1 Die Kommission nimmt zuhanden der Direktion Stellung:
-a) wenn eine Strafe von mehr als einem Jahr oder eine aufgrund des
-Strafgesetzbuches verfügte Massnahme zu einer bedingten oder einer
-probeweisen Entlassung führen kann;
-b) zur Gewährung oder Verweigerung des probeweisen Aufschubs der
-Landesverweisung im Zeitpunkt der bedingten Entlassung (Art. 55
-Abs. 2 StGB);
-c) zum Widerruf der bedingten oder der probeweisen Entlassung (Art. 38
-Ziff. 4, Art. 45 Ziff. 3 und Art. 100ter StGB) in denjenigen Fällen, zu
-denen sie Stellung genommen hat.
-2 Die Direktion kann die Stellungnahme der Kommission auch für andere
-Fälle einholen.
+Aufgaben
+1 Die Kommission nimmt zu Handen des Amtes für Straf- und
+Massnahmenvollzug Stellung:
+a) bevor dieses die bedingte Entlassung einer Person anordnet, die zu
+einer Strafe von mehr als zwei Jahren (Art. 86 StGB), zu einer
+stationären therapeutischen Massnahme (Art. 62 Abs. 1 und 62d StGB)
+oder zu Verwahrung (Art. 64a Abs. 1 und 64b StGB) verurteilt wurde;
+b) bevor dieses die Aufhebung einer stationären therapeutischen
+Massnahme (Art. 62c Abs. 1 und 62d StGB) anordnet.
+2 Sie klärt im Hinblick auf die Einweisung in eine offene Strafanstalt oder
+die Bewilligung von Vollzugsöffnungen die Gemeingefährlichkeit der
+verurteilten Person ab (Art. 75a Abs. 1 StGB).
 Art. 4
-...
-Art. 5
-1 Die Kommission tritt in der Regel einmal pro Trimester zusammen.
-2 Die Kommission oder eine Delegation von ihr hört den Verurteilten in
-den vom Gesetz vorgeschriebenen Fällen an. In den andern Fällen wird der
-Verurteilte angehört, wenn es die Kommission für nötig findet.
-3 Die Kommissionsmitglieder haben das Recht, die Person, deren Fall
-geprüft wird, in der Anstalt zu besuchen und zu befragen.
+Arbeitsweise
+1 Die Kommission tagt so oft wie nötig, jedoch mindestens ein Mal pro
+Quartal.
+2 Bei Bedarf hört die Kommission oder eine von ihr bezeichnete
+Delegation die verurteilten Personen an.
+3 Die Kommissionsmitglieder haben das Recht, die verurteilten Personen,
+deren Fall geprüft wird, in der Einrichtung oder Anstalt zu besuchen und
+zu befragen.
+4 Die Kommission fällt ihre Entscheide in der Sitzung. In dringenden
+Fällen kann sie jedoch auf dem Zirkulationsweg entscheiden.
+
 2
 
-Beratende Kommission für die bedingte Strafentlassung – B
+Bedingte Strafentlassung, beratende Kommission – V
 
 340.32
 
-4 Die
-
-Kommission fällt ihre Entscheide in der Sitzung. In dringenden
-Fällen entscheidet sie auf dem Zirkulationsweg.
-
+Art. 5
+Aufhebung
+Der Beschluss vom 27. Januar 1975 betreffend die beratende Kommission
+für die bedingte Strafentlassung (SGF 340.32) wird aufgehoben.
 Art. 6
-Dieser Beschluss tritt am 1. Februar 1975 in Kraft. Er ist im Amtsblatt zu
-veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im
-Sonderdruck herauszugeben.
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 3
