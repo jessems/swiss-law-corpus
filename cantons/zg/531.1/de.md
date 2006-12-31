@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "531.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/107164/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20308"
 format: "pdf"
 ---
@@ -18,20 +18,18 @@ vom 25. März 19651)
 Der Kantonsrat des Kantons Zug,
 zur Einführung des Bundesgesetzes über den Zivilschutz vom 23. März 19622)
 und des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz vom
-4. Oktober 19633),
-gestützt auf § 41 Bst. b der Kantonsverfassung4),
+4. Oktober 19633), gestützt auf § 41 Bst. b der Kantonsverfassung4),
 beschliesst:
 I. Zuständigkeit
 §1
-1. Im allgemeinen
+1. Im Allgemeinen
 1
 Zuständige kantonale Behörde für die Vollziehung der beiden Bundesgesetze ist, soweit dieses Gesetz nichts anderes vorschreibt, der Regierungsrat.
 2
 Der Regierungsrat kann auf dem Wege der Verordnung bestimmte Aufgaben der Sicherheitsdirektion5) oder, soweit es in der Natur der Aufgabe liegt,
 einer andern Direktion zur erstinstanzlichen Behandlung übertragen.
 3
-Der Sicherheitsdirektion5) ist das Amt für Zivilschutz unterstellt, dessen
-Aufgaben der Regierungsrat in einer Verordnung6) regelt.
+Der Sicherheitsdirektion5) ist das Amt für Zivilschutz und Militär6) unterstellt, dessen Aufgaben der Regierungsrat in einer Verordnung7) regelt.
 GS 19, 45
 SR 520.1
 3)
@@ -39,18 +37,20 @@ SR 520.2
 4)
 BGS 111.1
 5)
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 6)
+Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 797); in Kraft am 1. Jan. 2007.
+7)
 Siehe VV vom 20. Sept. 1965 zu den Vorschriften über den Zivilschutz (BGS 531.11).
 1)
 2)
 
 1
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 531.1
 §2
-2. Im besonderen
+2. Im Besonderen
 a) Schadenersatzansprüche
 Über Schadenersatzansprüche nach Art. 79 des Bundesgesetzes über den
 Zivilschutz entscheidet im Sinne von § 9 Abs. 2 des Gerichtsorganisationsgesetzes1) das Kantonsgericht oder der Gerichtspräsident als Einzelrichter.
@@ -75,7 +75,7 @@ An die Betriebs- und Verwaltungskosten des Zivilschutz-Ausbildungszentrums Schö
 Prozent der nach Abzug des Bundesbeitrages dem Kanton verbleibenden
 Kosten nach Massgabe der Teilnehmerzahl.2)
 2
-Reservierte, aber nicht belegte Kursplätze werden den betreffenden Gemeinden mit 1/3 der effektiven Kurskosten pro Teilnehmer und Kurstag, nach
+Reservierte, aber nicht belegte Kursplätze werden den betreffenden Gemeinden mit 1⁄3 der effektiven Kurskosten pro Teilnehmer und Kurstag, nach
 Abzug des Bundesbeitrages, in Rechnung gestellt. Ärztlich Dispensierte sind
 von der Verrechnung ausgenommen.3)
 3
@@ -133,7 +133,7 @@ BGS 162.1
 2)
 
 3
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 531.1
 § 91)
