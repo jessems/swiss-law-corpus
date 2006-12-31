@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.371"
 title: "Verordnung über die Organisation des Jugendheims Aarburg"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/1055/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/345"
 format: "pdf"
 ---
@@ -236,7 +236,8 @@ IV. Kosten
 § 11
 1
 Das Departement Volkswirtschaft und Inneres legt die Kostgeldansätze 1. Kostgeld
-und die Nebenkosten als Pauschalen fest. 5)
+und die Nebenkosten als Pauschalen fest. Es ist zuständig, mit dem Bund
+Vereinbarungen über Pauschalabgeltungen abzuschliessen. 5)
 2
 Mit dem Kostgeld, das die Betriebskosten decken soll, sind insbesondere
 die Verpflegung sowie die Betreuung und die Ausbildung abgegolten.
@@ -259,9 +260,9 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 übrige Führungsunterstützung (VRF) vom 29. Juni 2005, in Kraft seit 1.
 September 2005 (AGS 2005 S. 334).
 4) Schulgesetz vom 17. März 1981 (SAR 401.100)
-5) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 369).
+5) Fassung gemäss Ziffer I./3. der Verordnung über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 353).
 
 5
 
@@ -269,10 +270,14 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 V Organisation des Jugendheims Aarburg
 
+2bis
+
+Die Kostenverlegung bei Aufenthalten von administrativ zum Vollzug
+vormundschaftlicher Massnahmen Eingewiesenen erfolgt nach den einschlägigen Bestimmungen der Betreuungsgesetzgebung über die Kostenverteilung bei Aufenthalten in stationären Kinder- und Jugendeinrichtungen. 1)
+3
 Nicht vom Kostgeld gedeckte Auslagen sind von den Eingewiesenen,
 deren Eltern oder den unterstützungspflichtigen Gemeinwesen zu tragen.
 Die Deckung dieser Kosten ist nach Möglichkeit vorgängig sicherzustellen.
-3
 
 V. Disziplinarwesen
 
@@ -304,19 +309,13 @@ Die strafrechtliche Ahndung eines Disziplinarverstosses bleibt vorbehalten.
 1
 Die Eingewiesenen können innert drei Tagen seit Eröffnung der Disziplinarverfügung schriftlich und begründet Beschwerde beim Departement
 Volkswirtschaft und Inneres erheben. Die Frist ist gewahrt, wenn die
-Beschwerde innert drei Tagen dem Heimpersonal übergeben wird. 1)
-2
-Der Direktor überweist dem Departement Volkswirtschaft und Inneres
-Beschwerden der Eingewiesenen gegen Disziplinarverfügungen umgehend zusammen mit einer Stellungnahme. 2)
-3
-Dem Departement Volkswirtschaft und Inneres stehen die gleichen
-Disziplinarsanktionen zu wie dem Direktor. 1)
+Beschwerde innert drei Tagen dem Heimpersonal übergeben wird. 2)
 
-1) Fassung
+1) Eingefügt
 
-gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 369).
+durch Ziffer II./2. der Verordnung über die Einrichtungen für
+Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung)
+vom 8. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 214).
 2) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 369).
@@ -327,13 +326,19 @@ V Organisation des Jugendheims Aarburg
 
 253.371
 
+Der Direktor überweist dem Departement Volkswirtschaft und Inneres
+Beschwerden der Eingewiesenen gegen Disziplinarverfügungen umgehend zusammen mit einer Stellungnahme. 1)
+3
+Dem Departement Volkswirtschaft und Inneres stehen die gleichen
+Disziplinarsanktionen zu wie dem Direktor. 2)
 4
 Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in
 Disziplinarsachen, die eine Arreststrafe von mehr als 10 Tagen betreffen,
-können innert 20 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde (§ 51 VRPG 2)) angefochten werden. In den übrigen Fällen
-entscheidet das Departement Volkswirtschaft und Inneres endgültig. 3)
+können innert 20 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde (§ 51 VRPG 3)) angefochten werden. In den übrigen Fällen
+entscheidet das Departement Volkswirtschaft und Inneres endgültig. 4)
 5
-Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 4).
+Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 5).
+2
 
 VI. Rechtsschutz
 § 15
@@ -343,7 +348,7 @@ für Eingewiesene
 Eingewiesenen Beschwerde beim Direktor erheben.
 2
 Gegen Verfügungen und Beschwerdeentscheide des Direktors kann beim
-Departement Volkswirtschaft und Inneres Beschwerde erhoben werden. 5)
+Departement Volkswirtschaft und Inneres Beschwerde erhoben werden. 6)
 3
 Es gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. Vorbehalten bleiben die abweichenden Bestimmungen im Disziplinarwesen.
 § 16
@@ -351,23 +356,21 @@ Der Rechtsschutz der Angestellten richtet sich nach den Bestimmungen 2. Rechtssc
 für Angestellte
 des Personalgesetzes.
 
-VII. Schluss- und Übergangsbestimmungen
-§ 17
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt 1. Inkrafttreten
-mit Ausnahme des § 10 am 1. März 2004 in Kraft. § 10 tritt am 1. April
-2005 in Kraft.
 1) Fassung
 
 gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 369).
-2) Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 (SAR 271.100)
-3) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
+2) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 369).
-4) SAR 271.100
-5) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
+3) Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
+VRPG) vom 9. Juli 1968 (SAR 271.100)
+4) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 369).
+5) SAR 271.100
+6) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 369).
 
@@ -377,12 +380,19 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 V Organisation des Jugendheims Aarburg
 
+VII. Schluss- und Übergangsbestimmungen
+
+1. Inkrafttreten
+
 2. Aufhebung
 bisherigen Rechts
 
-1
-
+§ 17
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+mit Ausnahme des § 10 am 1. März 2004 in Kraft. § 10 tritt am 1. April
+2005 in Kraft.
 § 18
+1
 Mit Inkrafttreten dieser Verordnung werden die §§ 1–3, 4 lit. b und 8–14
 des Dekrets über die Organisation des kantonalen Jugendheims Aarburg
 vom 27. Oktober 1959 1) aufgehoben.
