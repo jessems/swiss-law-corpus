@@ -4,8 +4,8 @@ sr: "172.220.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/453"
 title: "Ordinanza del 17 ottobre 2001 sui collaboratori nominati per la durata della funzione (Ordinanza sulla durata della funzione)"
 lang: "it"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20031101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20031101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,44 +13,35 @@ format: "pdf"
 Ordinanza
 sui collaboratori nominati per la durata della funzione
 (Ordinanza sulla durata della funzione)
-del 17 ottobre 2001 (Stato 14 ottobre 2003)
+del 17 ottobre 2001 (Stato 27 settembre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20001 sul personale federale (LPers),
 ordina:
-
 Art. 1
 
 Campo d’applicazione
 
-1 La presente ordinanza disciplina i rapporti di lavoro del personale federale nomi-
+1 La presente ordinanza disciplina i rapporti di lavoro del personale federale nominato
 
-nato per la durata della funzione. Essa si applica in particolare ai seguenti impiegati:
-a.
-
-i membri delle Commissioni federali di ricorso e arbitrali (art. 9 cpv. 3
-LPers);
-
-b.
-
-i membri della Commissione svizzera di ricorso in materia d’asilo (art. 104
-cpv. 1 della l del 26 giu. 19982 sull’asilo e art. 8 cpv. 1 dell’O dell’11 ago.
-19993 concernente la Commissione svizzera di ricorso in materia d’asilo);
-
+per la durata della funzione. Essa si applica in particolare ai seguenti impiegati:
+a. e b. ...2
 c.
 
 gli impiegati dell’Assemblea federale e del Tribunale federale per quanto
-siano nominati per la durata della funzione e per quanto l’Assemblea federale e il Tribunale federale non disciplinino essi stessi queste assunzioni
-(art. 9 cpv. 4 LPers);
+siano nominati per la durata della funzione e per quanto l’Assemblea federale
+e il Tribunale federale non disciplinino essi stessi queste assunzioni (art. 9
+cpv. 4 LPers);
 
 d.
 
-l’uditore in capo dell’esercito, il procuratore generale della Confederazione,
-i procuratori generali supplenti della Confederazione, i procuratori pubblici
+l’uditore in capo dell’esercito, il procuratore generale della Confederazione, i
+procuratori generali supplenti della Confederazione, i procuratori pubblici
 della Confederazione e i loro supplenti (art. 9 cpv. 5 LPers e art. 32 cpv. 1
-dell’O del 3 lug. 20014 sul personale federale; OPers);
+dell’O del 3 lug. 20013 sul personale federale; OPers);
 
-e.5 i giudici istruttori federali (art. 15 cpv. 1 lett. e legge del 4 ott. 20026 sul Tribunale penale federale).
+e.4 i giudici istruttori federali (art. 15 cpv. 1 lett. e legge del 4 ott. 20025 sul
+Tribunale penale federale).
 2 Per quanto la presente ordinanza non preveda regolamentazioni speciali, si appli-
 
 cano le disposizioni dell’OPers.
@@ -61,19 +52,23 @@ Costituzione del rapporto di lavoro e durata della funzione
 1 Il rapporto di lavoro è costituito mediante una decisione di nomina sottoposta ad
 
 approvazione.
+2 Con gli impiegati da nominare per la durata della funzione non può essere convenuto
+
+alcun periodo di prova secondo l’articolo 8 capoverso 2 LPers.
+
 RU 2001 3042
 1
 RS 172.220.1
 2
-RS 142.31
+Abrogate dal n. 3 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
+(RU 2005 4595).
 3
-RS 142.317
-4
 RS 172.220.111.3
+4
+Introdotto dal n. 3 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del personale del
+Tribunale penale federale e del Tribunale amministrativo federale, in vigore dal
+1° nov. 2003 (RS 172.220.117).
 5
-Introdotto dal n. 3 dell’all. all’O del 26 set. 2003sui rapporti di lavoro del personale del
-Tribunale penale federale, in vigore dal 1° nov. 2003 (RS 172.220.117).
-6
 RS 173.71
 
 1
@@ -82,9 +77,6 @@ RS 173.71
 
 Personale federale
 
-2 Con gli impiegati da nominare per la durata della funzione non può essere conve-
-
-nuto alcun periodo di prova secondo l’articolo 8 capoverso 2 LPers.
 3 Il contenuto della decisione di nomina comprende almeno:
 
 a.
@@ -111,28 +103,30 @@ f.
 
 l’istituto e il piano di previdenza.
 
-4 La durata della funzione è retta dall’articolo 32 capoverso 2 OPers7 o dalle dispo-
+4 La durata della funzione è retta dall’articolo 32 capoverso 2 OPers6 o dalle dispo-
 
 sizioni legali speciali.
 Art. 3
 
 Fine del rapporto di lavoro
 
-1 L’autorità di nomina e l’impiegato possono risolvere in ogni momento il rapporto
+1 L’autorità di nomina e l’impiegato possono risolvere in ogni momento il rapporto di
 
-di lavoro mediante contratto di disdetta scritto.
-2 La fine unilaterale del rapporto di lavoro da parte dell’autorità di nomina o dell’impiegato è retta dall’articolo 32 capoversi 3 a 5 OPers8.
+lavoro mediante contratto di disdetta scritto.
+2 La fine unilaterale del rapporto di lavoro da parte dell’autorità di nomina o dell’im-
 
+piegato è retta dall’articolo 32 capoversi 3 a 5 OPers7.
 Art. 4
 
 Stipendio
 
 1 L’autorità di nomina determina nella decisione di nomina la classe di stipendio
 
-secondo l’articolo 36 OPers9 e lo stipendio iniziale secondo l’articolo 37 OPers.
+secondo l’articolo 36 OPers8 e lo stipendio iniziale secondo l’articolo 37 OPers.
 2 Lo stipendio aumenta il 1° gennaio di ogni anno del tre per cento dell’importo
-massimo del livello di valutazione A della classe di stipendio determinata, finché
-esso raggiunge questo importo.
+
+massimo del livello di valutazione A della classe di stipendio determinata, finché esso
+raggiunge questo importo.
 3 Non sono versati premi di riconoscimento secondo l’articolo 49 OPers.
 
 Art. 5
@@ -141,9 +135,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
+6
 7
 8
-9
 
 2
 
