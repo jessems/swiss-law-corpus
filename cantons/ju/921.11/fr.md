@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "921.11"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/45400/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8465"
 format: "pdf"
 ---
@@ -308,11 +308,16 @@ etc.).
 
 Le Département édicte les directives nécessaires.
 
+3
+
 b) Petites
 constructions
 non forestières
 
-3
+Pour les petites constructions ou installations non forestières en forêt, une
+autorisation exceptionnelle au sens de l'article 24 de la loi fédérale sur
+l'aménagement du territoire ne peut être délivrée qu'en accord avec le Service
+des forêts.
 
 Inclusion de
 forêts dans
@@ -322,13 +327,8 @@ d'affectation
 Art. 16 L'inclusion de forêts dans une zone d'affectation est subordonnée à
 une autorisation de défricher. L'article 4, lettre b, de l'ordonnance fédérale du
 30 novembre 1992 sur les forêts (OFo)5) est réservé.
-
-Pour les petites constructions ou installations non forestières en forêt, une
-autorisation exceptionnelle au sens de l'article 24 de la loi fédérale sur
-l'aménagement du territoire ne peut être délivrée qu'en accord avec le Service
-des forêts.
-
 SECTION 4 : Accès aux forêts et circulation en forêt
+
 Accès aux
 piétons
 
@@ -407,14 +407,10 @@ gros gibier abattu, sous réserve des restrictions prévues par la législation
 sur la chasse;
 b) les exploitants de biens-fonds agricoles ou d'installations autorisées
 lorsqu'ils ne disposent pas d'autres accès.
-2. Compétences
-des communes
-
 5
 
-d) Signalisation
-
-6
+2. Compétences
+des communes
 
 Pour autant qu'aucun intérêt public ne s'y oppose, les communes peuvent
 autoriser la circulation sur les routes forestières qui servent d'accès à des
@@ -422,6 +418,11 @@ zones de détente reconnues, à des fermes-auberges, à des pâturages boisés,
 etc., dans le cadre d'un plan de signalisation. Une convention annexée au
 plan règle la participation de la commune, des propriétaires et des autres
 personnes intéressés aux frais d'entretien.
+
+d) Signalisation
+
+6
+
 Le conseil communal établit le plan de signalisation des routes forestières
 ouvertes à la circulation et le soumet au Département pour approbation. La
 procédure, qui comprend un dépôt public, est réglée par voie de décret. Les
@@ -1004,20 +1005,15 @@ Garde forestier
 de triage
 
 Art. 57 1 Les tâches du garde forestier sont notamment les suivantes :
-−
-−
-−
-−
-
 direction et exécution de travaux forestiers confiés par le propriétaire;
 coordination de l'activité des propriétaires forestiers;
 collaboration à l'aménagement forestier;
 martelage des coupes dans les forêts privées et dans les forêts publiques
 par délégation de l'ingénieur forestier compétent selon l'article 41, alinéas 1
 et 2;
-− vulgarisation forestière;
-− collaboration à l'exercice de la police forestière;
-− récolte de données statistiques.
+vulgarisation forestière;
+collaboration à l'exercice de la police forestière;
+récolte de données statistiques.
 
 17
 
@@ -1226,10 +1222,10 @@ CHAPITRE XI : Dispositions pénales
 Contraventions
 
 Art. 74 1 Les infractions à la présente loi et à ses dispositions d'exécution
-sont punies des arrêts ou d'une amende de 20 000 francs au plus, à moins
-qu'elles ne constituent un délit ou une contravention en vertu de la loi fédérale
-sur les forêts. Dans les cas graves ou de récidive, l'amende peut être portée à
-50 000 francs. Si l'auteur a agi par négligence, il est passible de l'amende.
+sont punies d'une amende de 20 000 francs au plus, à moins qu'elles ne
+constituent un délit ou une contravention en vertu de la loi fédérale sur les
+forêts1). Dans les cas graves, l'amende peut être portée à 50 000 francs. Si
+l'auteur a agi par négligence, il est passible de l'amende.15)
 2
 
 La tentative et la complicité sont punissables.
@@ -1358,22 +1354,21 @@ transports, de l'énergie et de la communication le 30 novembre 1998
 L'article 29, alinéa 2, a été approuvé par le Département fédéral de justice et police le
 21 janvier 2004
 
-1)
-2)
-3)
-4)
-
-RS 921.0
-RSJU 101
-RSJU 701.1
-RS 700
-
 23
 
 921.11
-5)
 
+1)
+
+RS 921.0
+RSJU 101
+3)
+RSJU 701.1
+4)
+RS 700
+5)
 RS 921.01
+6)
 RS 210
 7)
 RS 211.412.11
@@ -1391,8 +1386,10 @@ Texte inséré dans ladite loi
 1 janvier 1999
 14)
 Nouvelle teneur selon le ch. l de la loi du 19 novembre 2003, en vigueur depuis le
-er
-1 février 2004
-6)
+1er février 2004
+15)
+Nouvelle teneur selon le ch. XXVll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+2)
 
 24
