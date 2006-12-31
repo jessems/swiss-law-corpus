@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/9652/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/9654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 gestützt auf § 6 Absatz 3 des Sachversicherungsgesetzes vom 12. Januar 1981 1 ,
 beschliesst:
 § 12
-Der Versicherungs-Index für das Jahr 2006 beträgt 122 Punkte.
+Der Versicherungs-Index für das Jahr 2007 beträgt 122 Punkte.
 §2
 Die Grundprämien der Feuer- und Elementarschadenversicherung betragen:
 a. 0.26 Fr. für Gebäude in der Prämienklasse 1;
@@ -69,10 +69,10 @@ f. Betriebsklasse 6
 3
 
 GS 27.690, SGS 350
-Fassung vom 4. Oktober 2005 (GS 35.678), in Kraft seit 1. Januar 2006.
+Fassung vom 18. August 2006 (GS 35.984), in Kraft seit 1. Januar 2007.
 Fassung vom 26. November 2002 (GS 34.715), in Kraft seit 1. Januar 2003.
 
-76 - 1.1.2006
+78 - 1.1.2007
 
 § 52
 Der Prämientarif je tausend Franken Versicherungswert für die freiwillige Wasserschadenversicherung beträgt:
