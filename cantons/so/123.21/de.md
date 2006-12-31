@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "123.21"
 title: "Verordnung über die Geschäftsführung der Amtschreibereien"
 lang: "de"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/77851/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/77854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15643"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Geschäftsführung
 der Amtschreibereien
 (Amtschreibereiverordnung)
-Beschluss des Obergerichts vom 17. Februar 1958
+Beschluss des Obergerichts vom 17. Februar 1958 (Stand 1. Januar 2007)
 
 Das Obergericht des Kantons Solothurn
 bis
@@ -31,8 +31,8 @@ b) das Güterrechtsregisteramt;
 2
 c) das Erbschaftsamt. )
 1bis
-Der Amtschreiber der Amtei Thal-Gäu führt das kantonale Handelsregi3
-steramt. )
+3
+... )
 2
 Sie ist Beurkundungsstelle:
 a) in allen Fällen, in denen das Gesetz den Amtschreiber als allein zuständig erklärt;
@@ -50,6 +50,7 @@ Der Amtschreiber ist Vorsteher der Amtschreiberei. Er hat für die ordnungsgemä
 Der Regierungsrat gibt jedem Amtschreiber einen oder mehrere Stellvertreter bei. Die sachliche Zuständigkeit des Stellvertreters ist derjenigen des
 Amtschreibers gleichgestellt. Im übrigen vertritt er den Amtschreiber,
 wenn dieser an der Amtsführung verhindert ist. Der Amtschreiber kann
+ihm bestimmte Geschäftsbereiche zur selbständigen Erledigung übertragen.
 ________________
 1
 
@@ -63,12 +64,11 @@ ________________
 BGS 211.1.
 § 1 Absatz 1 Fassung vom 11. April 2000 RVOV.
 bis
-§ 1 Absatz 1 eingefügt am 11. April 2000 RVOV.
+§ 1 Absatz 1 aufgehoben am 14. November 2006.
 
 1
 
 123.21
-ihm bestimmte Geschäftsbereiche zur selbständigen Erledigung übertragen.
 § 4.
 3. Weitere Angestellte
 Jeder Amtschreiberei wird durch den Regierungsrat die erforderliche Anzahl von Angestellten beigegeben. Diese stehen unter der Aufsicht des
@@ -106,6 +106,8 @@ zu verzeichnen.
 4. Inventarkontrolle: In ihr sind alle Inventare, Erbteilungen – sofern es
 sich nicht um blosse Teilungen von Liegenschaften handelt – sowie Güterausscheidungen – soweit sie nicht gestützt auf Ehevertrag erfolgen
 – aufzunehmen.
+5. Kontrolle der notariellen Urkunden: In ihr sind folgende vom Amtschreiber errichteten Urkunden aufzunehmen:
+a) die Verfügungen von Todes wegen;
 
 ________________
 1
@@ -117,8 +119,6 @@ ________________
 § 7 aufgehoben am 27. August 1986; GS 90, 528.
 
 123.21
-5. Kontrolle der notariellen Urkunden: In ihr sind folgende vom Amtschreiber errichteten Urkunden aufzunehmen:
-a) die Verfügungen von Todes wegen;
 b) alle übrigen öffentlichen Urkunden, wie Eheverträge, Verpfründungsverträge, soweit es sich nicht um Erbeinsetzungen handelt
 1
 und Beurkundungen aus dem Gesellschaftsrecht. )
@@ -141,6 +141,7 @@ von der Amtschreiberei erstellten Urkunden, die güter- oder erbrechtliche Bedeu
 
 § 10. ) V. Akteneinsicht
 1. anwendbares Recht
+1
 Für die Akteneinsicht und die Herausgabe von Akten gilt unter Vorbehalt
 der folgenden Bestimmungen die Verordnung über die Akteneinsicht und
 die Herausgabe von Akten der kantonalen Verwaltung (BGS 122.161.1).
@@ -157,10 +158,13 @@ Vorschrift geheimzuhalten sind.
 2
 Wird die Einsichtnahme verweigert, ist die Beschwerde an das Verwaltungsgericht zulässig (§ 21 EG ZGB).
 3
-Der Ammann, der Gemeindeschreiber und die Präsidenten der Bau-,
-Werk- und Planungskommission der Einwohnergemeinde können auf der
-Amtschreiberei vor dem Erwerb von Grundstücken zu öffentlichen Zwekken die Preise erfragen, zu denen im betreffenden Gebiet Grundstücke
-veräussert worden sind.
+6
+Der Gemeindepräsident ), der Gemeindeschreiber und die Präsidenten
+der Bau-, Werk- und Planungskommission der Einwohnergemeinde können auf der Amtschreiberei vor dem Erwerb von Grundstücken zu öffentlichen Zwecken die Preise erfragen, zu denen im betreffenden Gebiet
+Grundstücke veräussert worden sind.
+4
+Originalakten werden in der Regel nicht herausgegeben.
+
 ________________
 1
 
@@ -171,6 +175,8 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
@@ -179,13 +185,11 @@ Fassung vom 27. August 1986.
 Fassung vom 27. August 1986.
 § 10 Fassung vom 27. August 1986.
 § 11 Fassung vom 27. August 1986.
+Bezeichnung gemäss § 126 des Gemeindegesetzes vom 16. Februar 1982.
 
 3
 
 123.21
-4
-
-Originalakten werden in der Regel nicht herausgegeben.
 1
 
 § 12. ) 3. Kopien
@@ -229,14 +233,19 @@ Der Amtschreiber, der ein Rechtsgeschäft über Rechte an Grundstücken
 beurkundet, von denen sich einzelne in andern Grundbuchkreisen des
 Kantons befinden, hat von Amtes wegen und unter Zustellung eines Auszuges aus dem beurkundeten Rechtsgeschäft die Eintragung bei den an3
 dern Grundbuchämtern zu veranlassen. )
+4
 
+§ 16. ) 2. in andern Fällen
+In allen andern Fällen ist der Amtschreiber zuständig, der zuerst darum
+angegangen wird; die Beurkundung hat an seinem Amtssitz, ausnahmsweise an einem andern Ort des Kantons zu erfolgen (§ 6 EG ZGB).
 ________________
 1
 
 )
 )
 )
-
+4
+)
 2
 3
 
@@ -245,20 +254,18 @@ ________________
 § 12 Fassung vom 27. August 1986; GS 90, 528.
 § 15 Abs. 1 und 3 Fassung vom 27. August 1986.
 § 15 Abs. 4 Fassung vom 26. September 1995; GS 93, 661.
+§ 16 Fassung vom 27. August 1986; GS 90, 528.
 
 123.21
-1
-
-§ 16. ) 2. in andern Fällen
-In allen andern Fällen ist der Amtschreiber zuständig, der zuerst darum
-angegangen wird; die Beurkundung hat an seinem Amtssitz, ausnahmsweise an einem andern Ort des Kantons zu erfolgen (§ 6 EG ZGB).
 § 17. II. Ausstandsbestimmungen
 Der Amtschreiber hat sich unter Vorbehalt der bundesrechtlichen Ausstandsbestimmungen in folgenden Fällen in Ausstand zu begeben:
 a) in eigener Sache;
-b) in Sachen des Ehegatten, des Verlobten, der Verwandten und Verschwägerten in auf- und absteigender Linie ohne Beschränkung sowie
-der Verwandten und Verschwägerten in der Seitenlinie bis zum dritten
-Grad römischer Berechnung. Die Trennung der Ehe hebt den Aus2
-standsgrund der Schwägerschaft nicht auf; )
+b) in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin, der
+mit dem Amtschreiber eine faktische Lebensgemeinschaft führenden
+Person, der Verwandten und Verschwägerten in auf- und absteigender
+Linie ohne Beschränkung sowie der Verwandten und Verschwägerten
+1
+in der Seitenlinie bis zum dritten Grad römischer Berechnung; )
 c) in Sachen von Kollektiv- und Kommanditgesellschaften, an denen er
 beteiligt ist;
 d) in Sachen einer natürlichen oder juristischen Person, deren gesetzlicher
@@ -276,7 +283,7 @@ Gläubiger keinen Ausstand.
 
 III. Beurkundungsvoraussetzungen
 1. Identitätsnachweis
-3
+2
 Die Identität der Parteien und allfällig Mitwirkender ist zu prüfen. ... )
 § 19. 2. Prüfung der Geschäftsfähigkeit
 Der Amtschreiber hat sich über die Fähigkeit und über die Berechtigung
@@ -288,11 +295,18 @@ Die Parteien können sich, sofern die Stellvertretung gesetzlich möglich
 ist, durch handlungsfähige Dritte vertreten lassen.
 2
 Der Vertreter hat eine schriftliche und auf Verlangen beglaubigte Vollbis
-4
+3
 macht beizubringen (§ 14 EG ZGB) ).
 3
-5
+4
 Der Amtschreiber hat die Vollmachten zu prüfen. )
+5
+
+§ 21. ) 4. Güterrechtliche Verhältnisse und Familienwohnung
+Sind güterrechtliche Verhältnisse für eine rechtliche Erklärung von Belang, sind sie zu ermitteln.
+2
+Werden Rechte an Wohnräumen veräussert, beschränkt oder aufgegeben, ist zu ermitteln, ob es sich um die Wohnung der Familie des Verfügenden handelt (Art. 169 ZGB).
+1
 
 ________________
 1
@@ -307,34 +321,28 @@ ________________
 2
 3
 
-§ 16 Fassung vom 27. August 1986; GS 90, 528.
-§ 17 Abs. 1 lit. b Fassung vom 27. August 1986.
+§ 17 Absatz 1 Buchstabe b Fassung vom 23. Oktober 2006.
 § 18 Sätze 2 und 3 aufgehoben am 27. August 1986; GS 90, 528.
 § 20 Abs. 2 Fassung vom 27. August 1986.
 § 20 Abs. 3 beigefügt am 27. August 1986.
+§ 21 Fassung vom 22. Dezember 1987; GS 90, 1151.
 
 5
 
 123.21
-1
-
-§ 21. ) 4. Güterrechtliche Verhältnisse und Familienwohnung
-1
-Sind güterrechtliche Verhältnisse für eine rechtliche Erklärung von Belang, sind sie zu ermitteln.
-2
-Werden Rechte an Wohnräumen veräussert, beschränkt oder aufgegeben, ist zu ermitteln, ob es sich um die Wohnung der Familie des Verfügenden handelt (Art. 169 ZGB).
 § 22.
 
 IV. Form der Urkunde
 1. Papier
-1
 Zur Beurkundung soll nur Papier in genormten Formaten und in guter
 und starker Qualität verwendet werden.
 2
 Die Amtschreiberkonferenz bestimmt in Verbindung mit der kantonalen
-2
+1
 Drucksachenverwaltung Norm und Qualität. )
-3
+1
+
+2
 
 § 23. ) 2. Schrift und Änderungen
 Die Urkunden können von Hand oder mit Schreibmaschine geschrieben,
@@ -351,7 +359,7 @@ die vom Amtschreiber selber richtiggestellt werden können. Den Parteien
 ist die Berichtigung schriftlich mitzuteilen.
 1
 
-4
+3
 
 § 24. ) 3. Sprache
 1
@@ -368,7 +376,7 @@ und dabei zu bezeugen, dass die Übersetzung gewissenhaft erfolgt ist.
 Der Übersetzer kann zugleich Zeuge sein (§ 13 EG ZGB).
 4
 Beglaubigungen können auch in anderen Sprachen verurkundet werden.
-5
+4
 
 § 25. ) V. Beurkundungsverfahren
 1. Personenbezeichnung
@@ -376,6 +384,12 @@ Beglaubigungen können auch in anderen Sprachen verurkundet werden.
 In der Urkunde sind die Namen der Parteien sowie allfälliger Zeugen,
 Vertreter, Beistände, Bevollmächtigter, Übersetzer und Sachverständiger
 zu bezeichnen.
+2
+Die Personenbezeichnung der Parteien soll enthalten:
+a) bei natürlichen Personen: den Namen, mindestens einen ausgeschriebenen Vornamen, das Geburtsdatum, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft
+lebt oder nicht, den Heimatort oder die Staatszugehörigkeit, den
+Wohnort und die Adresse sowie bei verheirateten Frauen den ange5
+stammten Namen oder den Namen, den sie vor der Heirat trugen; )
 ________________
 1
 
@@ -391,25 +405,18 @@ ________________
 
 6
 
-§ 21 Fassung vom 22. Dezember 1987; GS 90, 1151.
 § 22 Abs. 2 Fassung vom 27. August 1986.
 § 23 Fassung vom 27. August 1986.
 § 24 Fassung vom 27. August 1986; GS 90, 528.
 § 25 Fassung vom 26. September 1995; GS 93, 661.
+§ 25 Absatz 2 Buchstabe a Fassung vom 23. Oktober 2006.
 
 123.21
-2
-
-Die Personenbezeichnung der Parteien soll enthalten:
-a) bei natürlichen Personen: den Namen, mindestens einen ausgeschriebenen Vornamen, das Geburtsdatum, den Zivilstand (verheiratet/nicht
-verheiratet), den Heimatort oder die Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten Frauen den angestammten
-Namen oder den Namen, den sie vor der Heirat trugen;
 b) bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht,
 sowie die Firmennummer wenn eine solche vom Handelsregister geführt wird.
 1
 
 § 26. ) 2. Vorbereitung
-1
 Der Amtschreiber hat die Beurkundung mit aller Sorgfalt vorzubereiten.
 2
 Er hat namentlich den Willen der Parteien zu ermitteln, diese über Form
@@ -418,6 +425,8 @@ Widersprüchen und Unklarheiten zu dringen und dafür zu sorgen, dass der
 Wille der Parteien klar und vollständig zum Ausdruck kommt.
 3
 Der Amtschreiber kann die Urkunde durch qualifizierte Angestellte vorbereiten lassen (§ 12 EG ZGB).
+1
+
 2
 
 § 27. ) 3. Beurkundungsvorgang
@@ -447,6 +456,10 @@ Kann ein Beteiligter nicht unterzeichnen, so hat er sein Handzeichen
 beizusetzen.
 2
 Ist er auch dazu nicht imstande, so ist dies vom Amtschreiber festzuhalten (§ 14 Abs. 5 EG ZGB).
+§ 30. 6. Mitwirkung Blinder
+Ist ein Blinder an der Beurkundung beteiligt, hat ihm der Amtschreiber die
+Urkunde vorzulesen. In der Urkunde ist die erfolgte Vorlesung festzustellen und die Unterschrift des Blinden zu beglaubigen. Ist der Blinde des
+Schreibens unkundig, ist § 29 anwendbar.
 
 ________________
 1
@@ -465,10 +478,6 @@ ________________
 7
 
 123.21
-§ 30. 6. Mitwirkung Blinder
-Ist ein Blinder an der Beurkundung beteiligt, hat ihm der Amtschreiber die
-Urkunde vorzulesen. In der Urkunde ist die erfolgte Vorlesung festzustellen und die Unterschrift des Blinden zu beglaubigen. Ist der Blinde des
-Schreibens unkundig, ist § 29 anwendbar.
 § 31. 7. Mitwirkung Stummer
 Eine Person, die zwar die Verlesung vernehmen kann, aber infolge
 Stummheit oder aus anderen Gründen nicht imstande ist, ihre Zustimmung
@@ -509,13 +518,18 @@ derlich. )
 
 VI. Verschiedene Vorschriften
 1. Genehmigungspflichtige Rechtsgeschäfte
+1
 Bei jedem Geschäft ist zu prüfen, ob es zur Gültigkeit der Zustimmung
 einer Behörde bedarf.
 2
 Sofern eine Zustimmung erforderlich ist, ist diese durch die Amtschreiberei einzuholen. Ausnahmsweise kann die Beibringung den Parteien überlassen werden.
-1
-
-________________
+3
+Muss eine öffentliche Urkunde oder eine Ausfertigung hiervon vor der
+Beibringung der Zustimmungserklärung herausgegeben werden, ist deren
+Fehlen in der Urkunde oder Ausfertigung zu erwähnen.
+§ 36. 2. Bedingte Rechtsgeschäfte
+Ist ein Rechtsgeschäft, das der grundbuchlichen Behandlung bedarf, im
+Zeitpunkt der Beurkundung noch bedingt oder befristet, so ist in der Ur________________
 1
 
 )
@@ -532,14 +546,7 @@ ________________
 § 34 Abs. 3 eingefügt am 22. Dezember 1987; GS 90, 1151.
 
 123.21
-3
-
-Muss eine öffentliche Urkunde oder eine Ausfertigung hiervon vor der
-Beibringung der Zustimmungserklärung herausgegeben werden, ist deren
-Fehlen in der Urkunde oder Ausfertigung zu erwähnen.
-§ 36. 2. Bedingte Rechtsgeschäfte
-Ist ein Rechtsgeschäft, das der grundbuchlichen Behandlung bedarf, im
-Zeitpunkt der Beurkundung noch bedingt oder befristet, so ist in der Urkunde zu vermerken, dass die Einschreibung im Tagebuch erst zu gesche1
+kunde zu vermerken, dass die Einschreibung im Tagebuch erst zu gesche1
 hen hat, wenn die Bedingung eingetreten oder die Frist abgelaufen ist... )
 § 37. 3. Mehrere Urkunden
 Werden mehrere Exemplare einer Urkunde errichtet, so ist in jeder die
@@ -576,6 +583,11 @@ Schweizerischen Obligationenrechts und der Eidgenössischen Handelsregisterveror
 1
 Das Güterrechtsregister (Hauptregister, Personenverzeichnis und Belege)
 wird beim Güterrechtsregisteramt aufbewahrt.
+2
+Die Einsicht in das Hauptbuch und die Sondergutsverzeichnisse steht
+jedermann offen, diejenige in die Belege dagegen nur den Beteiligten
+(Ehegatten und Erben).
+
 ________________
 1
 
@@ -597,11 +609,6 @@ ter
 9
 
 123.21
-2
-
-Die Einsicht in das Hauptbuch und die Sondergutsverzeichnisse steht
-jedermann offen, diejenige in die Belege dagegen nur den Beteiligten
-(Ehegatten und Erben).
 1
 
 § 42. ) IV. Registrierung güterrechtlicher Erklärungen
@@ -647,8 +654,13 @@ Abgabe hinzuweisen.
 Werden mehrere Grundstücke im gleichen Kaufvertrag veräussert, so hat
 der Vertrag neben der Gesamtkaufsumme auch den Kaufpreis für die
 einzelnen Grundstücke zu enthalten.
-
-________________
+§ 47. 5. Pfandhaftung
+1
+Werden Grundpfandschulden vom Käufer nicht übernommen, so ist
+dieser im Kauf auf die Fortdauer der Pfandhaftung hinzuweisen.
+2
+Wird im Kaufvertrag die Schuldpflicht für eine Forderung übernommen,
+für die ein auf dem Grundstück errichteter Inhaber- oder Eigentümer________________
 1
 
 )
@@ -662,13 +674,7 @@ ________________
 § 45 Fassung vom 27. August 1986; GS 90, 528.
 
 123.21
-§ 47. 5. Pfandhaftung
-1
-Werden Grundpfandschulden vom Käufer nicht übernommen, so ist
-dieser im Kauf auf die Fortdauer der Pfandhaftung hinzuweisen.
-2
-Wird im Kaufvertrag die Schuldpflicht für eine Forderung übernommen,
-für die ein auf dem Grundstück errichteter Inhaber- oder Eigentümerschuldbrief als Pfand haftet, ist darauf hinzuwirken, dass die Gläubigerund Schuldnerschaft am Schuldbrief auf den Käufer übertragen werden.
+schuldbrief als Pfand haftet, ist darauf hinzuwirken, dass die Gläubigerund Schuldnerschaft am Schuldbrief auf den Käufer übertragen werden.
 1
 
 § 48. ) 6. Nutzen und Gefahr
@@ -703,6 +709,9 @@ vorgemerkten Rechtes zu umschreiben. )
 
 § 51. 9. Behandlung von Gewinnbeteiligungsrechten
 Der Käufer ist durch die Amtschreiberei speziell über Bestand und Wirkung eines vorgemerkten Gewinnbeteiligungsrechtes zu orientieren und
+auf die Gefahr der Doppelzahlung aufmerksam zu machen. Die Tatsache
+dieser Aufklärung ist unter den allgemeinen Kaufsbedingungen aufzunehmen. Den Gewinnbeteiligungsberechtigten ist eine Anzeige nach Artikel 969 des Schweizerischen Zivilgesetzbuches zu erstatten.
+
 ________________
 1
 
@@ -720,8 +729,6 @@ ________________
 11
 
 123.21
-auf die Gefahr der Doppelzahlung aufmerksam zu machen. Die Tatsache
-dieser Aufklärung ist unter den allgemeinen Kaufsbedingungen aufzunehmen. Den Gewinnbeteiligungsberechtigten ist eine Anzeige nach Artikel 969 des Schweizerischen Zivilgesetzbuches zu erstatten.
 § 52. 10. Verschiedene Bestimmungen
 1
 Veräussert der Inhaber der elterlichen Gewalt Liegenschaften der Kinder,
@@ -765,6 +772,9 @@ dem Stichwörterverzeichnis mit Anleitung zu erfolgen.
 2
 Die Lage und der Umfang der Dienstbarkeit sind nach Möglichkeit in
 einem von den Parteien unterzeichneten Plane zu erzeigen.
+§ 57. 2. Näherbau- und andere Rechte
+Bei der Begründung von Näherbau- und anderen Rechten, die eine Aufhebung oder Abänderung von gesetzlichen Eigentumsbeschränkungen darstellen, ist abzuklären, ob nicht baugesetzliche oder baureglementarische
+Bestimmungen entgegen stehen.
 ________________
 1
 
@@ -784,9 +794,6 @@ ________________
 § 55 Abs. 2 aufgehoben am 27. August 1986.
 
 123.21
-§ 57. 2. Näherbau- und andere Rechte
-Bei der Begründung von Näherbau- und anderen Rechten, die eine Aufhebung oder Abänderung von gesetzlichen Eigentumsbeschränkungen darstellen, ist abzuklären, ob nicht baugesetzliche oder baureglementarische
-Bestimmungen entgegen stehen.
 § 58. 3. Anzeigepflicht nach Art. 743 und 744 ZGB
 Wenn bei Parzellierungen das Verfahren nach Artikel 743 und 744 des
 Schweizerischen Zivilgesetzbuches durchgeführt werden muss, ist im Begründungsakt zu bestimmen, welche Anzeigen zu erlassen sind.
@@ -828,6 +835,13 @@ Die Pfandverträge und Pfandtitel sind in der Regel nach den Mustervorlagen zu e
 Folgende Änderungen des Pfandvertrages bedürfen der öffentlichen
 Beurkundung: Pfandvermehrung, Erhöhung der Pfandsumme, Umwandlung der Pfandart, Umwandlung eines Schuldbriefes, Auswechslung der
 Forderung, Nachrücken von Grundpfandgläubigern.
+2
+Im übrigen genügt einfache Schriftlichkeit.
+5
+
+§ 65. ) 5. Nachrückungsrecht
+Bei Errichtung von Nachrückungsrechten hat die Formulierung nach den
+Mustervorlagen zu erfolgen, sofern die Parteien nichts anderes verlangen.
 ________________
 1
 
@@ -836,6 +850,8 @@ ________________
 )
 4
 )
+5
+)
 2
 3
 
@@ -843,19 +859,12 @@ ________________
 § 61 Fassung vom 27. August 1986.
 § 63 Fassung vom 27. August 1986.
 § 64 Fassung vom 27. August 1986.
+§ 65 Fassung vom 27. August 1986.
 
 13
 
 123.21
-2
-
-Im übrigen genügt einfache Schriftlichkeit.
 1
-
-§ 65. ) 5. Nachrückungsrecht
-Bei Errichtung von Nachrückungsrechten hat die Formulierung nach den
-Mustervorlagen zu erfolgen, sofern die Parteien nichts anderes verlangen.
-2
 
 § 66. ) 6. Einbinden
 Die Pfandverträge sind fortlaufend zu numerieren, jahrgangsweise mit
@@ -873,12 +882,18 @@ des Erblassers befinden, werden durch Vermittlung des Amtschreibers von
 der am Orte der gelegenen Sache zuständigen Person oder Behörde geschätzt (§ 180 EG ZGB).
 § 68. b) Kontrolle
 1
-Die vom Ammann erhaltenen Inventare und Vermögenslosigkeitsbescheinigungen sind mit dem Verzeichnis des Zivilstandsamtes zu vergleichen, und der Ammann ist nötigenfalls zur Erfüllung seiner Obliegenheiten anzuhalten.
+2
+Die vom Gemeindepräsidenten ) erhaltenen Inventare und Vermögenslosigkeitsbescheinigungen sind mit dem Verzeichnis des Zivilstandsamtes zu
+3
+vergleichen, und der Gemeindepräsident ) ist nötigenfalls zur Erfüllung
+seiner Obliegenheiten anzuhalten.
 2
 Die Vermögenslosigkeitsbescheinigungen sind einzubinden und zweckmässig aufzubewahren.
-§ 69. c) Versäumnis des Ammanns
-Wird festgestellt, dass ein Ammann bei Ausübung der Inventarobliegenheiten sich Versäumnisse zuschulden kommen lässt, ist der Amtschreiber
-zur Anzeige an den Regierungsrat verpflichtet (§ 184 EG ZGB).
+3
+
+§ 69. c) Versäumnis des Gemeindepräsidenten )
+3
+Wird festgestellt, dass ein Gemeindepräsident ) bei Ausübung der Inventarobliegenheiten sich Versäumnisse zuschulden kommen lässt, ist der Amtschreiber zur Anzeige an den Regierungsrat verpflichtet (§ 184 EG ZGB).
 3
 
 § 70. ) d) streitige Schätzung
@@ -890,41 +905,41 @@ nach dem Gebäudeversicherungsgesetz, die Wertschriften und Beweglichkeiten durc
 neu zu schätzen.
 3
 Können sich die Erben über den Wert trotz neuer Schätzung nicht einigen, sind sie durch den Amtschreiber an den Richter zu weisen.
+4
+Vorbehalten bleibt die landwirtschaftliche Sondergesetzgebung (§ 192
+EG ZGB).
+4
+
+§ 71. ) e) Erbenverzeichnis
+Der Amtschreiber hat das Erbenverzeichnis anhand zivilstandsamtlicher
+Ausweise zu überprüfen und nötigenfalls zu ergänzen.
 ________________
 1
 
 )
 )
 )
-
+4
+)
 2
 3
 
 14
 
-§ 65 Fassung vom 27. August 1986.
 § 66 Fassung vom 27. August 1986.
+Bezeichnung gemäss § 126 des Gemeindegesetzes vom 16. Februar 1982.
 § 70 Fassung vom 27. August 1986; GS 90, 528.
+§ 71 Fassung vom 27. August 1986.
 
 123.21
-4
-
-Vorbehalten bleibt die landwirtschaftliche Sondergesetzgebung (§ 192
-EG ZGB).
-1
-
-§ 71. ) e) Erbenverzeichnis
-Der Amtschreiber hat das Erbenverzeichnis anhand zivilstandsamtlicher
-Ausweise zu überprüfen und nötigenfalls zu ergänzen.
 § 72. f) Erbenruf
+1
 Ist eine öffentliche Aufforderung an die Berechtigten, sich binnen Jahresfrist zum Erbgang zu melden, notwendig, so ist sie vom Amtschreiber
 vorzunehmen (§ 195 EG ZGB).
 2
 Bei geringfügigem Nachlass kann mit Ermächtigung des Obergerichtes
-2
-auf die öffentliche Aufforderung verzichtet werden. )
 1
-
+auf die öffentliche Aufforderung verzichtet werden. )
 § 73.
 
 g) Feststellung von Verfügungen von Todes wegen und
@@ -941,7 +956,7 @@ Verfügungen von Todes wegen und Eheverträge sind den Erben nach
 dem Tode des Erblassers in der Regel mit der Einladung, spätestens aber
 an der Inventarsverhandlung durch den Amtschreiber zu eröffnen. Sofern
 die Erben nicht darauf verzichten, ist ihnen eine Kopie der Verfügung
-3
+2
 beziehungsweise des Ehevertrages auszuhändigen. )
 2
 Wenn ein Testament vorhanden ist und kein Inventar errichtet wird, ist
@@ -950,7 +965,7 @@ sind die Erben zu einer Verhandlung vorzuladen. Die Erben sind darauf
 aufmerksam zu machen, dass sie ein Inventar verlangen können. Wird die
 Errichtung eines Inventars verlangt, kann der Amtschreiber die Leistung
 eines angemessenen Vorschusses verlangen. Über die mündliche Eröffnung
-4
+3
 ist ein Protokoll aufzunehmen. ) Die bezüglichen Akten sind den Vermögenslosigkeitsbescheinigungen beizuheften.
 3
 Die Mitteilung an Bedachte unbekannten Aufenthaltes erfolgt durch
@@ -961,18 +976,20 @@ des Amtschreibers auch in weiteren Publikationsorganen.
 Der Amtschreiber entscheidet nach Einlieferung einer Verfügung von
 Todes wegen, ob die Erbschaft einstweilen den gesetzlichen Erben zu
 überlassen, oder ob die Vormundschaftsbehörde zur Anordnung der Erbschaftsverwaltung einzuladen ist. Er hört vor seinem Entscheid nach Möglichkeit die Beteiligten an.
+2
+Werden in der Verfügung von Todes wegen Willensvollstrecker bezeichnet, so ist ihnen unverzüglich von dieser Ernennung Kenntnis zu geben
+(§ 196 EG ZGB).
+
 ________________
 1
 
 )
 )
 )
-4
-)
+
 2
 3
 
-§ 71 Fassung vom 27. August 1986.
 § 72 Abs. 2 beigefügt am 27. August 1986; GS 90, 528.
 § 74 Abs. 1 Fassung vom 27. August 1986.
 Fassung vom 22. Dezember 1987; GS 90, 1151.
@@ -980,10 +997,6 @@ Fassung vom 22. Dezember 1987; GS 90, 1151.
 15
 
 123.21
-2
-
-Werden in der Verfügung von Todes wegen Willensvollstrecker bezeichnet, so ist ihnen unverzüglich von dieser Ernennung Kenntnis zu geben
-(§ 196 EG ZGB).
 1
 
 § 76. ) k) Erbenvertreter
@@ -1017,9 +1030,9 @@ a) Einladung der Erben
 Die Erben und ein allfälliger Willensvollstrecker sind innert nützlicher
 Frist zur Inventarsverhandlung einzuladen.
 2
-Nötigenfalls ist auch der Ammann zur Verhandlung beizuziehen (§ 186
-EG ZGB).
 4
+Nötigenfalls ist auch der Gemeindepräsident ) zur Verhandlung beizuziehen (§ 186 EG ZGB).
+5
 
 § 80. ) b) Vertretung und Ausbleiben der Erben
 1
@@ -1032,7 +1045,13 @@ vertreten.
 Den nicht anwesenden und nicht vertretenen Erben hat der Amtschreiber
 den Abschluss des Inventars schriftlich zur Kenntnis zu bringen (§ 190 EG
 ZGB).
+6
 
+§ 81. ) c) Beistandsbestellung
+1
+Für unbekannt abwesende Erben und für solche, die nicht selber einen
+Vertreter bezeichnen können, ernennt die Vormundschaftsbehörde auf
+Antrag des Amtschreibers einen Beistand.
 ________________
 1
 
@@ -1040,6 +1059,10 @@ ________________
 )
 )
 4
+)
+5
+)
+6
 )
 2
 3
@@ -1049,17 +1072,13 @@ ________________
 § 76 Fassung vom 27. August 1986. GS 90, 528.
 Fassung vom 27. August 1986.
 § 78 Abs. 2 Fassung vom 27. August 1986.
+Bezeichnung gemäss § 126 des Gemeindegesetzes vom 16. Februar 1982.
 § 80 Fassung vom 27. August 1986.
+§ 81 Fassung vom 27. August 1986; GS 90, 528.
 
 123.21
-1
-
-§ 81. ) c) Beistandsbestellung
-1
-Für unbekannt abwesende Erben und für solche, die nicht selber einen
-Vertreter bezeichnen können, ernennt die Vormundschaftsbehörde auf
-Antrag des Amtschreibers einen Beistand.
 2
+
 Die Vormundschaftsbehörde der Einwohnergemeinde am Wohnort des
 Erblassers ist zuständig:
 a) wenn der zu vertretende Erbe am Wohnort des Erblassers wohnt und
@@ -1069,7 +1088,7 @@ c) wenn ein Erbe nicht in der Lage ist, selber einen Vertreter zu bezeichnen;
 d) wenn der Erbe Schweizer und unbekannt abwesend ist.
 3
 Die Vormundschaftsbehörde der Bürgergemeinde am Wohnort des Erblassers ist zuständig, wenn der zu vertretende Erbe am Wohnort des Erblassers wohnt und zugleich Ortsbürger ist (§ 191 EG ZGB).
-2
+1
 
 § 82. ) d) Gang der Verhandlung
 1
@@ -1078,15 +1097,17 @@ Kenntnis gegeben. Allfällige Einwendungen und Vorbehalte sind nach
 Möglichkeit zu beseitigen. Wenn dies nicht möglich ist, so sind sie im Inventar anzumerken.
 2
 Das Inventar ist von den Erben zu unterzeichnen, selbst wenn über Einzelheiten keine Einigung erzielt werden konnte. Der Amtschreiber bestätigt die amtliche Mitwirkung (§ 189 EG ZGB).
-3
+2
 
 § 83. ) 3. Aufbau des Inventars
 a) Aufnahme der Aktiven und Passiven
 1
 Die Aufnahme der Aktiven im Inventar hat in der Regel nach der im ammannamtlichen Protokoll erzeigten Reihenfolge zu geschehen.
 2
-Im Inventar sind die Grundstücke einzeln mit vollständigem Liegenschaftenbeschrieb und mit der Schätzung des Ammanns aufzunehmen. Gegebenenfalls ist anzugeben, ob die Liegenschaften vor oder während der Ehe
-erworben worden sind. Bei jeder Liegenschaft ist der Erwerbsgrund anzugeben.
+Im Inventar sind die Grundstücke einzeln mit vollständigem Liegenschaf3
+tenbeschrieb und mit der Schätzung des Gemeindepräsidenten ) aufzunehmen. Gegebenenfalls ist anzugeben, ob die Liegenschaften vor oder
+während der Ehe erworben worden sind. Bei jeder Liegenschaft ist der
+Erwerbsgrund anzugeben.
 3
 Im Anschluss an die Liegenschaften sind die beweglichen Gegenstände
 der Gattung nach ausgeschieden, mit Angabe des Wertes aufzunehmen.
@@ -1100,6 +1121,11 @@ ist.
 Unterliegen Vermögenswerte einer Nutzniessung, ist der Kapitalwert der
 Nutzniessung zu errechnen. Dabei ist der vom Obergericht festgesetzte
 Zinsfuss anzuwenden.
+6
+Die Passiven sind nach Grundpfandschulden, laufenden Schulden (inkl.
+Forderungen nach Art. 334 ZGB) und Todesfallkosten gesondert aufzunehmen.
+7
+Die gesamten Aktiven und Passiven sind Wert Todestag aufzurechnen.
 
 ________________
 1
@@ -1111,19 +1137,13 @@ ________________
 2
 3
 
-§ 81 Fassung vom 27. August 1986; GS 90, 528.
 § 82 Fassung vom 27. August 1986.
 § 83 Fassung vom 27. August 1986.
+Bezeichnung gemäss § 126 des Gemeindegesetzes vom 16. Februar 1982.
 
 17
 
 123.21
-6
-
-Die Passiven sind nach Grundpfandschulden, laufenden Schulden (inkl.
-Forderungen nach Art. 334 ZGB) und Todesfallkosten gesondert aufzunehmen.
-7
-Die gesamten Aktiven und Passiven sind Wert Todestag aufzurechnen.
 1
 
 § 84. ) b) Bilanz
@@ -1170,6 +1190,11 @@ tar fest (§ 219 EG ZGB). )
 
 § 88. ) b) Inhalt des Teilungsvertrages
 Der Teilungsvertrag soll in der Regel die Verfügung über sämtliche Aktiven und Passiven enthalten. Wird nicht der gesamte Nachlass geteilt, muss
+aus dem Teilungsvertrag ersichtlich sein, was im Gesamteigentum der
+Erben verbleibt.
+2
+Wird nicht der Todestag als Teilungstag angenommen, ist eine neue
+Masse zu bilden.
 1
 
 ________________
@@ -1203,12 +1228,8 @@ ________________
 § 88 Fassung vom 27. August 1986.
 
 123.21
-aus dem Teilungsvertrag ersichtlich sein, was im Gesamteigentum der
-Erben verbleibt.
-2
-Wird nicht der Todestag als Teilungstag angenommen, ist eine neue
-Masse zu bilden.
 3
+
 Die genaue rechnerische Darstellung kann dem Amtschreiber überlassen
 und von diesem in einem Nachtrag verurkundet werden, ohne dass eine
 Mitwirkung der Parteien notwendig ist. Sofern die Erben nicht darauf
@@ -1247,6 +1268,8 @@ Wird kein Inventar errichtet, hat der Amtschreiber über die Ausschlagungserklä
 Erklärt der Erbe während der angesetzten Frist die Ausschlagung nicht, so
 3
 ist dies im Inventar festzuhalten ) (§ 200 EG ZGB).
+§ 94. c) Konkursamtliche Liquidation
+Schlagen alle nächsten gesetzlichen Erben die Erbschaft aus, sind die Akten dem Konkursrichter mit dem Antrag auf Eröffnung der konkursamtlichen Liquidation zu übermitteln (§ 201 EG ZGB).
 
 ________________
 1
@@ -1265,8 +1288,6 @@ Fassung vom 27. August 1986.
 19
 
 123.21
-§ 94. c) Konkursamtliche Liquidation
-Schlagen alle nächsten gesetzlichen Erben die Erbschaft aus, sind die Akten dem Konkursrichter mit dem Antrag auf Eröffnung der konkursamtlichen Liquidation zu übermitteln (§ 201 EG ZGB).
 § 95. d) Annahme der Erbschaft durch nachfolgende Erben
 Die Anzeige an den überlebenden Ehegatten, dass die Nachkommen die
 Erbschaft ausgeschlagen haben, und die Anfrage an nachfolgende Erben,
@@ -1314,7 +1335,9 @@ nach sich zieht (Art. 590 und 591 ZGB).
 Die Auskündung des Rechnungsrufes erfolgt zweimal im Amtsblatt, und
 zwar die erste sofort nach der Bewilligung, die zweite nach Ablauf der
 ersten Hälfte der Eingabefrist. Nach Ermessen des Amtschreibers und mit
-________________
+Zustimmung des Gesuchstellers oder andern Erben, kann sie auch in weitern Blättern erfolgen.
+3
+Wenn es wahrscheinlich ist, dass der Erblasser auch Schulden und Bürgschaften ausserhalb des Kantons eingegangen ist, oder Vermögen ausser________________
 1
 
 )
@@ -1333,9 +1356,7 @@ Fassung vom 27. August 1986.
 § 99 Abs. 1 Fassung vom 27. August 1986.
 
 123.21
-Zustimmung des Gesuchstellers oder andern Erben, kann sie auch in weitern Blättern erfolgen.
-3
-Wenn es wahrscheinlich ist, dass der Erblasser auch Schulden und Bürgschaften ausserhalb des Kantons eingegangen ist, oder Vermögen ausserhalb des Kantons besitzt, so hat die Auskündung nach Ermessen des Amtschreibers auch in ausserkantonalen Blättern zu erfolgen (§ 206 EG ZGB).
+halb des Kantons besitzt, so hat die Auskündung nach Ermessen des Amtschreibers auch in ausserkantonalen Blättern zu erfolgen (§ 206 EG ZGB).
 § 101. 3. Fortsetzung eines Geschäftes
 Über die Fortsetzung des Geschäftes des Erblassers durch einen Erben
 entscheidet der Amtschreiber. Über Sicherstellungsbegehren der Miterben
@@ -1371,14 +1392,14 @@ Folgen bei Unterlassung der Anmeldung (§ 212 EG ZGB).
 Die Veräusserung von Grundstücken des Erblassers hat durch Versteigerung zu erfolgen, sofern nicht alle Erben einem Verkauf aus freier Hand
 zustimmen. Die Liquidation des übrigen Vermögens erfolgt nach Ermessen
 des Amtschreibers.
-
-21
-
-123.21
 § 108. 4. Versteigerung
 Wird die gesamte Habschaft versteigert, hat die Versteigerung durch den
 Amtschreiber im Verfahren nach §§ 314-323 des Einführungsgesetzes zum
 Schweizerischen Zivilgesetzbuch zu erfolgen.
+
+21
+
+123.21
 § 109. 5. Konkursamtliche Liquidation
 Ist die Erbschaft überschuldet und verlangen die Nachlassgläubiger nicht
 von sich aus die konkursamtliche Liquidation, so hat sie der Amtschreiber
@@ -1413,8 +1434,12 @@ Dieses hat sich zu beziehen auf Ort und Zeit der Versammlung sowie auf
 das Zustandekommen jedes einzelnen Beschlusses.
 3
 Auf Verlangen der Antragsteller müssen auch gefallene Anträge ausdrücklich im Protokoll erwähnt werden. Das Protokoll ist durch den Vorsitzenden und den Protokollführer der Versammlung sowie durch den Amtschreiber zu unterzeichnen.
-
-________________
+§ 114. 2. Güterausscheidung
+a)Voraussetzung
+1
+Die Gerichtsschreibereien haben alle Gütertrennungs-, Ehescheidungsund Ehetrennungsurteile dem Amtschreiber des Wohnsitzes der Ehegatten
+zu übermitteln. Bei getrennten Wohnsitzen der Ehegatten innerhalb des
+Kantons ist der Amtschreiber am Wohnsitz des klagenden Ehegatten zu________________
 1
 
 )
@@ -1424,12 +1449,7 @@ ________________
 Fassung vom 27. August 1986; GS 90, 528.
 
 123.21
-§ 114. 2. Güterausscheidung
-a)Voraussetzung
-1
-Die Gerichtsschreibereien haben alle Gütertrennungs-, Ehescheidungsund Ehetrennungsurteile dem Amtschreiber des Wohnsitzes der Ehegatten
-zu übermitteln. Bei getrennten Wohnsitzen der Ehegatten innerhalb des
-Kantons ist der Amtschreiber am Wohnsitz des klagenden Ehegatten zuständig. Massgebend ist der Wohnsitz im Zeitpunkt der Rechtskraft des
+ständig. Massgebend ist der Wohnsitz im Zeitpunkt der Rechtskraft des
 1
 Urteils. )
 2
@@ -1466,12 +1486,17 @@ den Erbschaftsinventaren einzubinden.
 § 117. 3. Eigentumsinventar
 4
 Ist bei einem Inventar über die Vermögenswerte eines Ehegatten ) eine
-Schätzung nötig, kann diese durch die Parteien selber oder in ihrem Einverständnis durch den Ammann des Wohnsitzes vorgenommen werden.
-5
+Schätzung nötig, kann diese durch die Parteien selber oder in ihrem Ein5
+verständnis durch den Gemeindepräsident ) des Wohnsitzes vorgenommen
+werden.
+6
 
 § 118. ... )
 § 119. 4. Vormundschaftsinventar
-Die Aufnahme eines öffentlichen Inventars über das Vermögen eines Bevormundeten erfolgt auf Anordnung des Oberamtmannes durch den Amtschreiber.
+Die Aufnahme eines öffentlichen Inventars über das Vermögen eines Be7
+vormundeten erfolgt auf Anordnung des Vorstehers des Oberamtes )
+durch den Amtschreiber.
+
 ________________
 1
 
@@ -1482,6 +1507,10 @@ ________________
 )
 5
 )
+6
+)
+7
+)
 2
 3
 
@@ -1489,7 +1518,9 @@ ________________
 § 114 Abs. 3 Fassung vom 27. August 1986; GS 90, 528.
 § 115 Abs. 3 beigefügt am 27. August 1986.
 Fassung vom 22. Dezember 1987; GS 90, 1151.
+Bezeichnung gemäss § 126 des Gemeindegesetzes vom 16. Februar 1982.
 § 118 aufgehoben am 27. August 1986.
+Bezeichnung gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
 
 23
 
@@ -1503,14 +1534,16 @@ a) Prüfung der Bürgschaftsfähigkeit
 Bei der Beurkundung von Bürgschaften ist der Frage der Bürgschaftsfähigkeit gebührende Aufmerksamkeit zu schenken. Nötigenfalls ist vom
 Bürgen eine Erklärung über die vorhandene Bürgschaftsfähigkeit beizubringen.
 2
-Ist die Zustimmung des Ehegatten nötig und erfolgt diese nicht vor dem
-Amtschreiber, sind die Beglaubigung der Unterschrift oder deren Anerkennung durch den Gläubiger nötig.
+Ist die Zustimmung des Ehegatten, der eingetragenen Partnerin oder des
+eingetragenen Partners nötig und erfolgt diese nicht vor dem Amtschreiber, sind die Beglaubigung der Unterschrift oder deren Anerkennung
 1
+durch den Gläubiger nötig. )
+2
 
 § 122. ) b) Inhalt der Beurkundung
 Die Urkundsperson beurkundet, dass der Bürge über den Inhalt der Bürgschaftserklärung unterrichtet ist und dass er diese als seinem Willen entsprechend unterschrieben hat (§ 346 EG ZGB).
 § 123. c) Beurkundungsverfahren
-2
+3
 Die Beurkundung erfolgt auf der Bürgschaftsurkunde selbst. )
 § 124. d) Bürgschaftsregister, Inhalt
 Ein Doppel der Bürgschaftsurkunde ist nicht zu erstellen, dagegen ist der
@@ -1522,34 +1555,41 @@ c) Schuldner;
 d) sämtliche Bürgen, wobei anzugeben ist, wessen Bürgschaftserklärung
 beurkundet wurde;
 e) Schuld- und Kreditsumme und Höchsthaftung;
-f) Zustimmung des Ehegatten (§ 349 EG ZGB).
+f) Zustimmung des Ehegatten oder des eingetragenen Partners (§ 349 EG
+4
+ZGB). )
 § 125. e) Registerführung
+1
 Jede Eintragung im Register der Bürgschaftserklärungen ist für sich abzuschliessen und vom Amtschreiber zu unterzeichnen.
 2
 Es ist nicht öffentlich und darf auch nicht zur amtlichen Feststellung der
 Verpflichtungen oder Forderungen einer Person verwendet werden (§ 350
 EG ZGB).
-1
 
-§ 126. f) Erhöhung und Umwandlung
-Die öffentliche Beurkundung der Erhöhung des Haftungsbetrages und der
-Umwandlung einer einfachen Bürgschaft in eine solidarische, erfolgt nach
-den Vorschriften über die Beurkundung der Bürgschaftserklärung (§ 344
-Abs. 2 EG ZGB).
 ________________
 1
 
 )
 )
-
+)
+4
+)
 2
+3
 
 24
 
+§ 121 Absatz 2 Fassung vom 23. Oktober 2006.
 § 122 Fassung vom 27. August 1986; GS 90, 528.
 Fassung vom 27. August 1986.
+§ 124 Buchstabe f Fassung vom 23. Oktober 2006.
 
 123.21
+§ 126. f) Erhöhung und Umwandlung
+Die öffentliche Beurkundung der Erhöhung des Haftungsbetrages und der
+Umwandlung einer einfachen Bürgschaft in eine solidarische, erfolgt nach
+den Vorschriften über die Beurkundung der Bürgschaftserklärung (§ 344
+Abs. 2 EG ZGB).
 § 127. g) Vollmacht und Bürgschaftsversprechen
 Die öffentliche Beurkundung der Vollmacht zur Eingehung einer Bürgschaft und des Bürgschaftsversprechens erfolgt nach den allgemeinen
 Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch über die öffentliche Beurkundung (§ 345 EG ZGB).
@@ -1587,15 +1627,6 @@ Teile befinden (§ 315 EG ZGB).
 § 131. ) 3. Hilfspersonen
 Der Steigerungsbeamte kann, soweit notwendig und im Einvernehmen mit
 dem Steigerungshalter, Hilfspersonen beiziehen (§ 318 EG ZGB).
-5
-
-§ 132. ) 4. Versteigerungsbedingungen
-Der Steigerungsbeamte hat in Verbindung mit dem Steigerungshalter die
-Versteigerungsbedingungen aufzustellen.
-2
-Wird Mit- oder Gesamteigentum durch Verfügung des Richters zur Versteigerung gebracht und sind die Versteigerungsbedingungen nicht durch
-den Richter festgelegt, sind, wenn keine Einigung möglich ist, die Steigerungshalter an den Richter zurückzuweisen.
-1
 
 ________________
 1
@@ -1605,8 +1636,6 @@ ________________
 )
 4
 )
-5
-)
 2
 3
 
@@ -1615,13 +1644,20 @@ ________________
 bis
 § 130 eingefügt am 27. August 1986.
 § 131 Fassung vom 27. August 1986.
-§ 132 Fassung vom 27. August 1986.
 
 25
 
 123.21
-3
+1
 
+§ 132. ) 4. Versteigerungsbedingungen
+1
+Der Steigerungsbeamte hat in Verbindung mit dem Steigerungshalter die
+Versteigerungsbedingungen aufzustellen.
+2
+Wird Mit- oder Gesamteigentum durch Verfügung des Richters zur Versteigerung gebracht und sind die Versteigerungsbedingungen nicht durch
+den Richter festgelegt, sind, wenn keine Einigung möglich ist, die Steigerungshalter an den Richter zurückzuweisen.
+3
 Der Steigerungsbeamte hat die Versteigerung wenigstens eine Woche
 vor dem Versteigerungstag öffentlich bekanntzumachen (§ 316 EG ZGB).
 4
@@ -1660,6 +1696,17 @@ Beurkundung zu erstellen und vom Verkäufer und Erwerber zu unterzeichnen.
 4
 In allen Fällen hat der Steigerungsbeamte seine Unterschrift beizufügen
 (§ 322 EG ZGB).
+
+________________
+1
+
+)
+
+26
+
+§ 132 Fassung vom 27. August 1986.
+
+123.21
 § 137. 9. Einbinden der Akten
 Die Steigerungsprotokolle sind in angemessenen Abständen zu einem
 Band zusammenzufassen.
@@ -1669,16 +1716,6 @@ Band zusammenzufassen.
 1. Beglaubigung von Unterschriften
 Eine Unterschrift darf durch die Urkundsperson nur beglaubigt werden,
 wenn sie vor ihr beigesetzt worden ist, wenn der Aussteller sie persönlich
-________________
-1
-
-)
-
-26
-
-§ 138 Fassung vom 27. August 1986; GS 90, 528.
-
-123.21
 als die seine bezeichnet oder wenn sonstwie die Echtheit ausser Zweifel
 steht.
 § 139. 2. Beglaubigung von Abschriften
@@ -1690,13 +1727,14 @@ ihm gemachten Wahrnehmungen beurkundet werden. Er hat eine genaue
 Beschreibung des Zustandes oder Vorganges, wie er ihn wahrgenommen
 hat, abzufassen und dabei zu erwähnen, durch wen er zur Feststellung
 aufgefordert wurde.
-1
+2
 
 § 141. ) 4. Ausstandsgründe
 Die Beglaubigung ist unzulässig:
 a) in eigener Sache,
-b) in Sachen des Ehegatten, des Verlobten, der Kinder und der Eltern
-(§ 27 EG ZGB).
+b) in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin, der
+mit dem Beglaubigenden eine faktische Lebensgemeinschaft führen3
+den Person, der Kinder und der Eltern (§ 27 EG/ZGB). )
 
 E. Aufsicht und Beschwerdeführung
 § 142. 1. Aufsicht des Amtschreibers
@@ -1706,27 +1744,29 @@ Obergericht Beschwerde innert 10 Tagen nach Kenntnisnahme geführt
 werden (§ 224 EG ZGB).
 2
 Auf diese Beschwerden finden §§ 146 ff. entsprechend Anwendung.
-2
-
-§ 143. ) 2. Aufsicht des Obergerichts
+§ 143.4) 2. Aufsicht des Obergerichts
 Das Obergericht lässt die Geschäftsführung der Amtschreibereien jährlich
 durch den Amtschreiberei-Inspektor im Rahmen seines Pflichtenheftes
-prüfen. Es kann auch eigene Prüfungshandlungen vornehmen. Das Obergericht hält das Ergebnis der Prüfung im Geschäftsbericht des Obergerichtes fest.
-
 ________________
 1
 
 )
 )
-
+)
+4
+)
 2
+3
 
+§ 138 Fassung vom 27. August 1986; GS 90, 528.
 § 141 Fassung vom 22. Dezember 1987; GS 90, 1151.
+§ 141 Buchstabe b Fassung vom 23. Oktober 2006.
 § 143 Fassung vom 9. November 1999.
 
 27
 
 123.21
+prüfen. Es kann auch eigene Prüfungshandlungen vornehmen. Das Obergericht hält das Ergebnis der Prüfung im Geschäftsbericht des Obergerichtes fest.
 § 144. 3. Beschwerde an das Obergericht
 1
 Gegen Anordnungen oder andere Amtshandlungen des Amtschreibers
@@ -1772,10 +1812,6 @@ Das Obergericht kann die Beteiligten zu einer mündlichen Verhandlung
 vorladen.
 3
 Die Beratung des Gerichtes ist geheim.
-§ 149. 8. Folgen der Gutheissung
-1
-Findet das Obergericht die Beschwerde ganz oder teilweise begründet,
-hebt es die Anordnung des Amtschreibers ganz oder im Umfang der Gutheissung auf.
 
 ________________
 1
@@ -1794,8 +1830,11 @@ ________________
 § 146 Fassung vom 27. August 1986.
 
 123.21
+§ 149. 8. Folgen der Gutheissung
+1
+Findet das Obergericht die Beschwerde ganz oder teilweise begründet,
+hebt es die Anordnung des Amtschreibers ganz oder im Umfang der Gutheissung auf.
 2
-
 Es kann selbst die notwendigen neuen Anordnungen erlassen oder die
 Sache an den Amtschreiber zum Erlass einer neuen Anordnung oder zur
 Vornahme einer neuen Amtshandlung zurückweisen.
@@ -1825,27 +1864,22 @@ dem kantonalen Grundbuchinspektorat schriftlich mitzuteilen.
 F. Amtschreiberkonferenz
 2
 
-§ 153. ) 1. Zweck und Organisation
-1
-Zur Behandlung von Amtschreibereifragen und zur Erzielung einer gesetzeskonformen und einheitlichen Praxis versammeln sich die Amtschreiber
-nach Bedarf zur Amtschreiberkonferenz. Der Amtschreiberei-Inspektor
-3
-und ein Vertreter des Finanzdepartementes ) nehmen an diesen Konferenzen mit beratender Stimme teil. Die Amtschreiberkonferenz kann weitere
-Fachleute beiziehen.
-2
-Die Amtschreiberkonferenz wählt auf Amtsdauer einen Präsidenten,
-einen Vizepräsidenten und einen Protokollführer.
-3
-Der Präsident beruft die Konferenz nach Bedarf oder auf Begehren von
-drei Mitgliedern unter Angabe der Traktanden ein. Die Einladung ist dem
+§153. ) Führung der Amtschreibereien
+bis
+ter
+Die Führung der Amtschreibereien richtet sich nach § 18 und § 18 der
+Verordnung über die Organisation des Regierungsrates und der Verwal3
+tung )
 4
-Obergericht und dem Finanzdepartement ) zur Kenntnis zu bringen.
-5
 
 § 154. ) 2. Formulargestaltung
 Der Amtschreiberei-Inspektor erstellt Vorlagen für öffentliche Urkunden.
-Die Amtschreiberkonferenz nimmt zu den Entwürfen Stellung.
-
+5
+ter
+Die Fach-Amtschreiberkonferenz ) (§ 18 Absatz 2 der Verordnung über
+6
+die Organisation des Regierungsrates und der Verwaltung )nimmt zu den
+Entwürfen Stellung.
 ________________
 1
 
@@ -1856,14 +1890,17 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
 § 151 Fassung vom 27. August 1986; GS 90, 528.
-§ 153 Fassung vom 9. November 1999.
-neue Schreibweise ab 1. Januar 2001.
-neue Schreibweise ab 1. Januar 2001.
+§ 153 Fassung vom 14. November 2006.
+BGS 122.112.
 § 154 Fassung vom 9. November 1999.
+Bezeichnung Fassung vom 14. November 2006.
+BGS 122.112.
 
 29
 
@@ -1875,7 +1912,6 @@ ihr in Widerspruch stehenden Verordnungsbestimmungen aufgehoben,
 insbesondere die Verordnung vom 29. Dezember 1911 über die Geschäftsführung der Amtschreibereien.
 § 156. 2. Zeitpunkt des Inkrafttretens
 1
-
 Diese Verordnung tritt auf den 1. Juli 1958 in Kraft. ) Sie findet auch auf
 alle hängigen Verfahren Anwendung.
 
@@ -1886,14 +1922,13 @@ ________________
 
 30
 
-Änderung vom 27. August 1986:
-- vom Bundesrat am 21. November 1986 genehmigt
-- Inkrafttreten am 1. Januar 1987.
-Änderung vom 22. Dezember 1987:
-- vom Bundesrat am 5. Februar 1988 genehmigt
-- Inkrafttreten am 1. Januar 1988.
-Änderung vom 26. September 1995:
-- vom Eidg. Justiz- und Polizeidepartement am 3. Januar 1996 genehmigt
-- Inkrafttreten am 1. Januar 1996.
-Änderungen vom 9. November 1999 Inkrafttreten am 1. Februar 2000;
-Änderungen vom 11. April 2000 Inkrafttreten am 1. August 2001.
+Inkrafttreten der Änderungen vom:
+- 27. August 1986 am 1. Januar 1987; vom Bundesrat genehmigt am
+21. November 1986;
+- 22. Dezember 1987 am 1. Januar 1988; vom Bundesrat genehmigt am
+5. Februar 1988;
+- 26. September 1995 am 1. Januar 1996; vom Eidg. Justiz- und Polizeidepartement genehmigt am 3. Januar 1996;
+- 9. November 1999 am 1. Februar 2000;
+- 11. April 2000 am 1. August 2001;
+- 23. Oktober 2006 am 1. Januar 2007;
+- 14. November 2006 am 1. Januar 2007.
