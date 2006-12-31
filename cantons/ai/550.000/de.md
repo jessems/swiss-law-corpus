@@ -3,28 +3,28 @@ jurisdiction: "AI"
 number: "550.000"
 title: "Polizeigesetz"
 lang: "de"
-version: "2006-04-30"
-source: "https://www.lexfind.ch/tolv/187641/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/669"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-500
+550.000
 
 Polizeigesetz
 (PolG)
-vom 29. April 20011
+vom 29. April 2001 1
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
 beschliesst:
 
 I. Allgemeine Bestimmungen
 
-Art. 13
+Art. 1 3
 1
 
 Dieses Gesetz regelt Aufgaben und Befugnisse der Kantonspolizei.
@@ -62,9 +62,9 @@ Sie dürfen nicht zu einem Nachteil führen, der in einem Missverhältnis zum ve
 
 b) Verhältnismässigkeit
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-500
+550.000
 
 2
 
@@ -88,7 +88,7 @@ Datensammlungen
 
 Die Kantonspolizei führt die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben
 notwendigen Datensammlungen und betreibt dazu entsprechende Datenverarbeitungssysteme.
-Art. 61
+Art. 6 1
 
 Auskunft und
 Einsicht
@@ -116,7 +116,7 @@ Die Kantonspolizei kann Personendaten an Amts- und Polizeistellen des Bundes,
 der Kantone, Bezirke und Gemeinden bekanntgeben, soweit:
 a) dies der Erfüllung polizeilicher Aufgaben dient;
 b) dies der Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung durch
-den Empfänger dient;
+den Empfänger * dient;
 c) der Empfänger seinen Anspruch auf eine gesetzliche Grundlage stützen kann.
 2
 
@@ -124,11 +124,12 @@ An Private werden Daten nur ausnahmsweise und in wichtigen Fällen weitergegeben
 Beseitigung von Störungen dient.
 
 1 Ergänzt (Abs. 1) durch LdsgB vom 30. April 2006.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 3
 
-500
+550.000
 
 Art. 8
 1
@@ -149,7 +150,6 @@ Informationsberichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Festste
 
 Polizeiliche Informationsberichte umfassen grundsätzlich nur amtliche Informationen. Befragungen von Drittpersonen dürfen nur im ausdrücklichen Auftrag der ersuchenden Behörde vorgenommen werden.
 Art. 9
-
 1
 
 Das Departement kann unter Vorbehalt der Bestimmungen des Gesetzes über die
@@ -190,9 +190,9 @@ Polizeiposten informiert und auf ihre Rechte hingewiesen werden.
 Anhaltung und
 Identitätsfeststellung
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-500
+550.000
 
 4
 
@@ -233,7 +233,7 @@ worden sind.
 
 Die Durchsuchung ist so schonend als möglich durchzuführen. Mit Ausnahme der
 Durchsuchung auf Waffen dürfen Personen nur von Angehörigen des gleichen Geschlechts durchsucht werden.
-Art. 131
+Art. 13 1
 Beachtung der
 Intimsphäre,
 Kinder und Jugendliche
@@ -255,17 +255,17 @@ wird, darf mit Fesseln gesichert werden, wenn der Verdacht besteht, dass sie:
 a) Menschen angreifen, Widerstand leisten und/oder Sachen beschädigen wird;
 1 Ergänzt (Abs. 1) durch LdsgB vom 30. April 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 5
 
 b)
 c)
 
-500
+550.000
 
 fliehen wird oder befreit werden soll;
 sich töten oder verletzen wird.
-Art. 14a1
+Art. 14a 1
 
 Die Kantonspolizei kann im Rahmen des Vollzuges von Ausweisungsverfügungen
 im Sinne des Bundesgesetzes über den Aufenthalt und die Niederlassung der Ausländer vom 26. März 1931 (ANAG) sowie der Asylgesetzgebung Zwangsmassnahmen, insbesondere Fesselung und Medikation, anwenden.
@@ -293,28 +293,28 @@ e) Leichen, deren Identität nicht feststeht.
 
 Voraussetzungen
 
-Art. 172
+Art. 17 2
 Ohne besondere Anordnung der Untersuchungsbehörde ist die Beschaffung erkennungsdienstlicher Unterlagen unzulässig über:
 a) Personen, die ausschliesslich wegen Widerhandlungen gegen das Strassenverkehrsgesetz vom 19. Dezember 1958 verurteilt wurden;
 b) Kinder und Jugendliche im Sinne des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni 2003 (JStG).
 
 Ausnahmen
 
-Art. 183
+Art. 18 3
 Unterlagen des Erkennungsdienstes werden vernichtet:
 a) von Amtes wegen, wenn sich nachträglich herausstellt, dass sie zu Unrecht
 beschafft worden sind;
 b) auf Antrag des Betroffenen, wenn keine zureichenden Gründe für die weitere
 Aufbewahrung bestehen. Über Begehren entscheidet das Departement.
 1 Eingefügt durch LdsgB vom 25. April 2004. Ergänzt durch LdsgB vom 30. April 2006.
-2 Abgeändert durch LdsgB vom 30. April 2006.
+2 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten von lit. b: 1. Januar 2007).
 3 Abgeändert (lit. b) durch LdsgB vom 30. April 2006.
 
 Vernichtung erkennungsdienstlicher Unterlagen
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-500
+550.000
 
 6
 
@@ -363,14 +363,14 @@ Die Angehörigen der Kantonspolizei können zur Wohnsitznahme im Kanton oder in
 dessen Umgebung verpflichtet werden, wenn sie Polizei-, Bereitschafts-, Pikettoder Rettungsdienst zu leisten haben, der eine dauernde Anwesenheit im Kanton
 oder in dessen unmittelbarer Nähe erfordert.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 7
 
-500
+550.000
 
 V. Weitere Bestimmungen
 
-Art. 221
+Art. 22 1
 1
 
 Das Departement kann bestimmte Aufgaben im Bereich der Verkehrsregelung
@@ -444,9 +444,9 @@ bis zum Höchstbetrag von Fr. 5'000.— erheben.
 Kostenersatz,
 Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-500
+550.000
 
 8
 
@@ -461,7 +461,7 @@ Art. 27
 Inkrafttreten
 
 Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes.
-Art. 281
+Art. 28 1
 Vom Grossen Rat am 1. Oktober 2001 in Kraft gesetzt.
 
 1 Aufgehoben durch LdsgB vom 30. April 2006.
