@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
 title: "Loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20010701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,17 @@ sur l’approvisionnement économique du pays
 531
 
 (Loi sur l’approvisionnement du pays [LAP])
-du 8 octobre 1982 (Etat le 5 juin 2001)
+du 8 octobre 1982 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 31bis, al. 3, let. e, et 32, de la constitution fédérale1;2
+vu les art. 31bis, al. 3, let. e, et 32, de la constitution1,2
 vu le message du Conseil fédéral du 9 septembre 19813,
 arrête:
 
-Titre premier: Introduction
+Titre 1
+
+Introduction
+
 Art. 1
 
 But
@@ -42,23 +45,21 @@ en cas de menace et de surmonter des situations de grave pénurie ou de crise.
 
 a.
 
-Les denrées alimentaires, les médicaments et les autres biens indispensables
-pour couvrir les besoins journaliers, ainsi que les matières premières et
-auxiliaires destinées à l’agriculture, à l’industrie et à l’artisanat, les sources
+les denrées alimentaires, les médicaments et les autres biens indispensables
+pour couvrir les besoins journaliers, ainsi que les matières premières et auxiliaires destinées à l’agriculture, à l’industrie et à l’artisanat, les sources
 d’énergie et tous les moyens nécessaires à leur production;
 
 b.
 
-Les services de transports et de télécommunications;
+les services de transports et de télécommunications;
 
 c.
 
-Les installations d’entreposage et de stockage.
+les installations d’entreposage et de stockage.
 
 RO 1983 931
 1
-[RS 1 3; RO 1980 380, 1996 2502]. Aux dispositions mentionnées correspondent
-actuellement les art. 45, 46, al. 1, 102 et 147 de la cst. du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1980 380, 1996 2502]. Aux dispositions mentionnées correspondent actuellement les art. 45, 46, al. 1, 102 et 147 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
@@ -71,8 +72,12 @@ FF 1981 III 377
 
 Défense économique
 
-Titre deuxième: Mesures de défense nationale économique
-Chapitre premier: Principe
+Titre 2
+Chapitre 1
+
+Mesures de défense nationale économique
+Principe
+
 Art. 3
 1 Afin de se prémunir contre une menace directe ou indirecte ou contre une autre
 
@@ -80,11 +85,16 @@ manifestation de force, la Confédération assure l’approvisionnement du pays 
 biens et en services d’importance vitale; elle collabore à cette fin avec les cantons et
 l’économie privée.4
 2 L’état de préparation de la Confédération doit être adapté à la nature, à la gravité et
+
 à l’importance de la menace, de telle manière que, s’il le faut, les mesures de défense
 nationale économique puissent être mises en vigueur immédiatement.
 
-Chapitre 2: Etat de préparation permanent
-Section 1: Constitution de stocks
+Chapitre 2
+Section 1
+
+Etat de préparation permanent
+Constitution de stocks
+
 Art. 4
 
 Généralités
@@ -96,7 +106,8 @@ dans des domaines particuliers. L’économie privée et les pouvoirs publics co
 2 Le Conseil fédéral peut promouvoir, par des contrats et d’autres moyens appro-
 
 priés, la constitution, le maintien et l’accroissement de stocks. Il prévoit notamment
-de laisser en principe5 à leurs propriétaires les stocks constitués de plein gré, de façon à ce qu’ils puissent les utiliser dans leurs propres entreprises ou ravitailler la
+de laisser en principe5 à leurs propriétaires les stocks constitués de plein gré, de
+façon à ce qu’ils puissent les utiliser dans leurs propres entreprises ou ravitailler la
 clientèle, tout en se conformant à d’éventuelles prescriptions sur la réglementation
 des marchandises.
 3 ...6
@@ -121,17 +132,21 @@ selon leur capacité.
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 al. 1 LREC –
+RO 1974 1051].
 Abrogé par le ch. I de la LF du 24 mars 2000 (RO 2001 1439; FF 1999 8599).
 
 Approvisionnement économique du pays – LF
 
-531
+Section 2
 
-Section 2: Réserves obligatoires
+Réserves obligatoires
+
 Art. 6
 
 Contrat de stockage obligatoire
+
+531
 
 1 En vue de la constitution de réserves obligatoires, la Confédération conclut des
 
@@ -140,33 +155,38 @@ contrats avec des entreprises.
 
 a.
 
-La nature et la quantité de la marchandise à stocker,
+la nature et la quantité de la marchandise à stocker,
 
 b.
 
-L’entreposage, le traitement, la surveillance, le contrôle et le renouvellement
+l’entreposage, le traitement, la surveillance, le contrôle et le renouvellement
 de la marchandise à stocker,
 
 c.
 
-Le lieu d’entreposage,
+le lieu d’entreposage,
 
 d.
 
-Le financement et l’assurance,
+le financement et l’assurance,
 
 e.
 
-La couverture des frais d’entreposage, ainsi que les pertes résultant de baisses des prix et de la diminution de poids ou de qualité qui peuvent se produire durant l’entreposage.
+la couverture des frais d’entreposage, ainsi que les pertes résultant de baisses
+des prix et de la diminution de poids ou de qualité qui peuvent se produire
+durant l’entreposage.
 
-3 Le contrat de stockage obligatoire peut prévoir que le propriétaire de la réserve
+3 Le contrat de stockage obligatoire peut prévoir que le propriétaire de la réserve doit
 
-doit adhérer à une institution (art. 10) et détenir en permanence, à titre de réserve
-libre et en sus du volume stipulé dans le contrat, une quantité raisonnable de la marchandise à stocker.
+adhérer à une institution (art. 10) et détenir en permanence, à titre de réserve libre et
+en sus du volume stipulé dans le contrat, une quantité raisonnable de la marchandise
+à stocker.
 4 Les contrats de stockage obligatoire ne peuvent porter que sur des marchandises
 
-dont la maison qui constitue la réserve7 est propriétaire. Si des tiers ont, sur les réserves, des droits de propriété, ces marchandises ne peuvent faire l’objet d’un contrat de stockage obligatoire que si tous les ayants-droit s’obligent solidairement envers la Confédération et, le cas échéant, envers les banques qui financent la réserve
-obligatoire (art. 11).
+dont la maison qui constitue la réserve7 est propriétaire. Si des tiers ont, sur les
+réserves, des droits de propriété, ces marchandises ne peuvent faire l’objet d’un contrat de stockage obligatoire que si tous les ayants-droit s’obligent solidairement
+envers la Confédération et, le cas échéant, envers les banques qui financent la
+réserve obligatoire (art. 11).
 Art. 7
 
 Diminution ou suppression de réserves obligatoires.
@@ -182,7 +202,8 @@ gatoires est interdite.
 
 7
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 al. 1 LREC –
+RO 1974 1051].
 
 3
 
@@ -198,11 +219,15 @@ Mesures visant à assurer la constitution de réserves obligatoires8
 
 tance vitale qui sont importés, produits ou transformés dans le pays. Il peut prévoir
 des exceptions pour certains usages.9
-2 Pour ces marchandises, le Conseil fédéral détermine l’ampleur des besoins à couvrir ou fixe des quantités indicatives. Il veille à ce que les réserves soient réparties
-en fonction des besoins des diverses régions du pays et des exigences de la défense
+2 Pour ces marchandises, le Conseil fédéral détermine l’ampleur des besoins à cou-
+
+vrir ou fixe des quantités indicatives. Il veille à ce que les réserves soient réparties en
+fonction des besoins des diverses régions du pays et des exigences de la défense
 nationale.
 3 Est assujetti au stockage obligatoire celui qui importe de tels biens ou qui, en tant
-que producteur, entreprise de transformation ou commerçant, les met pour la première fois en circulation dans le pays. Le Conseil fédéral détermine le cercle des assujettis.10
+
+que producteur, entreprise de transformation ou commerçant, les met pour la première fois en circulation dans le pays. Le Conseil fédéral détermine le cercle des
+assujettis.10
 4 Le Conseil fédéral peut soumettre l’importation de ces biens au régime du permis
 
 et faire dépendre l’octroi de celui-ci de la conclusion d’un contrat de stockage.11
@@ -210,11 +235,12 @@ et faire dépendre l’octroi de celui-ci de la conclusion d’un contrat de sto
 
 soumis au stockage obligatoire.12
 6 On peut exceptionnellement renoncer à assujettir au stockage obligatoire celui qui
+
 s’est engagé envers l’organisation qui administre le fonds de garantie ou une institution analogue à assumer les mêmes obligations financières que celles qui résulteraient d’un contrat de stockage.13
 7 Le contrat de stockage peut prévoir que l’obligation de constituer des stocks puisse
+
 être partiellement exécutée par des tiers. Dans ce cas, la Confédération conclut avec
 un tiers un contrat de stockage séparé pour les quantités de biens concernées.14
-
 Art. 9
 
 Part disponible de la réserve obligatoire
@@ -269,9 +295,10 @@ l’approbation du Département fédéral de l’économie (DFE). Si, pour accom
 tâches, les branches économiques concernées font appel à des collectivités ou en
 constituent, les statuts de ces collectivités doivent eux aussi être approuvés par le
 DFE.15
-3 Si l’intérêt public l’exige, les statuts peuvent déroger aux dispositions du droit privé pour l’acquisition et la perte de la qualité de membre ainsi que pour l’obtention et
-l’utilisation des ressources.
+3 Si l’intérêt public l’exige, les statuts peuvent déroger aux dispositions du droit
 
+privé pour l’acquisition et la perte de la qualité de membre ainsi que pour l’obtention
+et l’utilisation des ressources.
 Art. 10a16
 
 Respect d’obligations internationales
@@ -293,17 +320,9 @@ les crédits bancaires; elle peut aussi permettre d’une autre manière l’obt
 crédits à un faible taux d’intérêt.
 2 Le Conseil fédéral règle la couverture des risques non assurables.
 
-Art. 11a18
-
-Prise en charge de frais de stockage obligatoire par la Confédération
-
-Si les frais de stockage et les pertes résultant de la baisse du prix de denrées alimentaires de base composant les réserves obligatoires qui sont à la fois importées et produites ou transformées à l’intérieur du pays ne peuvent plus être couverts à l’aide du
-fonds de garantie ou d’institutions analogues, la Confédération peut prendre à sa
-charge tout ou partie des frais non couverts. Le Conseil fédéral détermine les réserves pour lesquelles des contributions sont versées.
 15
 16
 17
-18
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
@@ -311,8 +330,6 @@ Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juill
 (RO 1995 1794 1795; FF 1994 IV 995).
 Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
-Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
 
 5
 
@@ -320,6 +337,13 @@ Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juille
 
 Défense économique
 
+Art. 11a18
+
+Prise en charge de frais de stockage obligatoire par la Confédération
+
+Si les frais de stockage et les pertes résultant de la baisse du prix de denrées alimentaires de base composant les réserves obligatoires qui sont à la fois importées et produites ou transformées à l’intérieur du pays ne peuvent plus être couverts à l’aide du
+fonds de garantie ou d’institutions analogues, la Confédération peut prendre à sa
+charge tout ou partie des frais non couverts. Le Conseil fédéral détermine les réserves pour lesquelles des contributions sont versées.
 Art. 12
 
 Sûretés pour la Confédération
@@ -341,9 +365,10 @@ Droit de disjonction de la Confédération
 1 Si le propriétaire d’une réserve est déclaré en faillite, ou si la faillite est ajournée
 
 conformément aux art. 72520, 764, 817 ou 903 du code des obligations21 , ou si le
-propriétaire est mis au bénéfice d’un sursis concordataire ou extraordinaire, la Confédération acquiert la propriété de la réserve obligatoire et, s’il y a lieu, les droits du
-propriétaire à des indemnités, dans la mesure où elle reprend les obligations que le
-propriétaire avait contractées en prenant le crédit bancaire.
+propriétaire est mis au bénéfice d’un sursis concordataire ou extraordinaire, la
+Confédération acquiert la propriété de la réserve obligatoire et, s’il y a lieu, les droits
+du propriétaire à des indemnités, dans la mesure où elle reprend les obligations que
+le propriétaire avait contractées en prenant le crédit bancaire.
 2 Si, au moment de la reprise ou à la fin de la liquidation de la réserve obligatoire, et
 
 après déduction de tous les frais, la contre-valeur de cette réserve et des droits à des
@@ -357,7 +382,25 @@ extraordinaire.
 intéressée par les marchandises qu’elle a reprises ou réalisées en vertu de son droit
 de disjonction, elle participe à la faillite ou au concordat pour le montant du découvert. En cas d’ajournement de la faillite ou de sursis extraordinaire, elle obtient,
 contre le débiteur, une créance productive d’intérêts et imprescriptible.
+
+18
+19
+20
+21
+
+6
+
+Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
+(RO 2001 1439 1442; FF 1999 8599).
+Actuellement «art. 725a».
+RS 220
+Actuellement «art. 725a».
+
+Approvisionnement économique du pays – LF
+
 Art. 14
+
+531
 
 Droit de gage de la Confédération
 
@@ -368,29 +411,16 @@ droits à des indemnités pour les créances garanties (art. 12), la Confédéra
 qualité de créancier gagiste en premier rang ne participant pas à la poursuite. Les
 droits de tiers sur la réserve obligatoire qui résultent de contrats ou de dispositions
 légales (art. 12, al. 2, 1re phrase) font immédiatement suite à celui de la Confédération et aux créances éventuelles du fonds de garantie.
-2 Les droits de tiers sur les réserves obligatoires ou sur les droits éventuels du débiteur ne peuvent être exercés que par voie de poursuite.
+2 Les droits de tiers sur les réserves obligatoires ou sur les droits éventuels du débi-
 
-19
-20
-21
-
-6
-
-Actuellement «art. 725a».
-RS 220
-Actuellement «art. 725a».
-
-Approvisionnement économique du pays – LF
-
+teur ne peuvent être exercés que par voie de poursuite.
 Art. 15
-
-531
 
 Action révocatoire
 
-Dans la mesure où la disjonction et le droit de gage ne suffisent pas à désintéresser
-la Confédération, elle est seule habilitée, en exerçant l’action révocatoire (art. 285 et
-s. de la LF du 11 avril 1889 sur la poursuite pour dettes et la faillite22), à attaquer les
+Dans la mesure où la disjonction et le droit de gage ne suffisent pas à désintéresser la
+Confédération, elle est seule habilitée, en exerçant l’action révocatoire (art. 285 et s.
+de la LF du 11 avril 1889 sur la poursuite pour dettes et la faillite22), à attaquer les
 actes par lesquels le débiteur a disposé de ses services obligatoires. L’action révocatoire de la Confédération se prescrit par dix ans.
 Art. 16
 
@@ -399,7 +429,8 @@ Impôts et autres redevances publiques
 1 Lors de la taxation pour les impôts directs de la Confédération, on tiendra équita-
 
 blement compte des risques particuliers qu’assument les propriétaires de réserves.
-Le Conseil fédéral règle les détails et assure la coordination avec les cantons en matière d’impôt cantonal direct.
+Le Conseil fédéral règle les détails et assure la coordination avec les cantons en
+matière d’impôt cantonal direct.
 2 Les contrats de stockage ne sont soumis à aucun droit de timbre ni à d’autres rede-
 
 vances analogues.
@@ -413,25 +444,6 @@ stockage de ces réserves ne peuvent être obtenus à des conditions raisonnable
 gré à gré, le DFE peut user du droit d’expropriation conformément à la loi fédérale
 du 20 juin 1930 sur l’expropriation23.
 
-Section 3: Stocks de la Confédération
-Art. 18
-1 La Confédération constitue des stocks pour ses besoins, en premier lieu pour assu-
-
-rer l’équipement et l’approvisionnement de l’armée.
-2 Elle peut constituer elle-même des stocks pour compléter les réserves obligatoires
-
-lorsque les propriétaires de celles-ci ne sont pas en mesure de constituer eux-mêmes
-des réserves suffisantes conformément aux art. 6 et suivants.
-
-Section 4: Exploitation de ressources indigènes
-Art. 19
-
-Sylviculture
-
-1 Pour assurer la défense nationale économique, le Conseil fédéral peut ordonner
-
-une intensification de l’exploitation des forêts.
-
 22
 23
 
@@ -442,9 +454,35 @@ RS 711
 
 531
 
+Section 3
+
 Défense économique
 
-2 Un fonds de compensation peut être créé pour couvrir les frais entraînés par l’intensification; il sera alimenté par des taxes prélevées de manière uniforme auprès des
+Stocks de la Confédération
+
+Art. 18
+1 La Confédération constitue des stocks pour ses besoins, en premier lieu pour assu-
+
+rer l’équipement et l’approvisionnement de l’armée.
+2 Elle peut constituer elle-même des stocks pour compléter les réserves obligatoires
+
+lorsque les propriétaires de celles-ci ne sont pas en mesure de constituer eux-mêmes
+des réserves suffisantes conformément aux art. 6 et suivants.
+
+Section 4
+
+Exploitation de ressources indigènes
+
+Art. 19
+
+Sylviculture
+
+1 Pour assurer la défense nationale économique, le Conseil fédéral peut ordonner une
+
+intensification de l’exploitation des forêts.
+2 Un fonds de compensation peut être créé pour couvrir les frais entraînés par l’in-
+
+tensification; il sera alimenté par des taxes prélevées de manière uniforme auprès des
 propriétaires de forêts lors de chaque coupe de bois.
 3 La
 
@@ -463,76 +501,90 @@ Le Conseil fédéral peut encourager par une aide financière ou par d’autres 
 appropriés les études, recherches et autres préparatifs en vue de l’approvisionnement
 du pays.
 
-Section 5: Transports et autres prestations
+Section 5
+
+Transports et autres prestations
+
 Art. 22
 1 Le Conseil fédéral prend les mesures nécessaires pour assurer des possibilités suf-
 
 fisantes de transport et de communications, maintenir ouvertes les voies de communication et assurer la disponibilité d’entrepôts.
+
+8
+
+Approvisionnement économique du pays – LF
+
+531
+
 2 Pour permettre l’exécution de certains transports en vue de l’approvisionnement du
+
 pays et pour assurer préalablement les moyens de transport nécessaires, la Confédération peut, sur requête motivée ou lorsqu’elle conclut elle-même un contrat de
 transport, faire bénéficier ces transports de l’assurance ou de la réassurance contre le
 risque de guerre et d’autres risques analogues.
 
-Chapitre 3: Mesures en cas d’aggravation de la menace
+Chapitre 3
+
+Mesures en cas d’aggravation de la menace
+
 Art. 23
 
 Mesures
 
-1 Lorsque l’approvisionnement en biens et en services d’importance vitale est sé-
+1 Lorsque l’approvisionnement en biens et en services d’importance vitale est sérieu-
 
-rieusement menacé ou perturbé en raison d’une guerre ou d’autres manifestations de
+sement menacé ou perturbé en raison d’une guerre ou d’autres manifestations de
 force, le Conseil fédéral peut prendre des mesures dans le but:
 a.
 
-8
-
-D’intensifier et d’adapter la production indigène dans l’agriculture (telles
+d’intensifier et d’adapter la production indigène dans l’agriculture (telles
 qu’exécution de programmes d’extension et d’exploitation, instauration d’un
 régime de culture et de livraison obligatoire) ainsi que dans les domaines de
 l’économie énergétique et de la mise en valeur de gisements et de succédanés;
 
-Approvisionnement économique du pays – LF
-
 b.
 
-531
-
-D’acquérir des marchandises (notamment par la voie d’actes juridiques ou
-de l’action commune des importateurs, y compris le financement de ces mesures, en couvrant les risques en matière de prix et les risques non assurables, ou encore par la voie de l’obligation de livrer);
+d’acquérir des marchandises (notamment par la voie d’actes juridiques ou de
+l’action commune des importateurs, y compris le financement de ces mesures, en couvrant les risques en matière de prix et les risques non assurables,
+ou encore par la voie de l’obligation de livrer);
 
 c.
 
-De créer et de maintenir des lieux de production;
+de créer et de maintenir des lieux de production;
 
 d.
 
-D’orienter la transformation, (notamment en fixant des procédés de production, des modes d’utilisation et des quantités);
+d’orienter la transformation, (notamment en fixant des procédés de production, des modes d’utilisation et des quantités);
 
 e.
 
-De limiter les exportations;
+de limiter les exportations;
 
 f.
 
-D’intensifier la constitution de réserves et de déplacer des stocks;
+d’intensifier la constitution de réserves et de déplacer des stocks;
 
 g.
 
-D’assurer une répartition équitable (notamment en attribuant des marchandises, en instaurant un contingentement, un rationnement ou un blocage, en
+d’assurer une répartition équitable (notamment en attribuant des marchandises, en instaurant un contingentement, un rationnement ou un blocage, en
 prévenant l’accaparement);
 
 h.
 
-De réduire la consommation;
+de réduire la consommation;
 
 i.
 
-D’assurer la prestation de services, en particulier les transports (notamment
-en instaurant l’obligation d’accomplir des prestations, en assurant la disponibilité de moyens de transport, en modifiant ou supprimant des prescriptions concernant l’obligation d’assurer l’exploitation, les transports,
-l’horaire et le plan de vol, en soumettant à autorisation l’aliénation ou
-l’immobilisation de moyens de transport).
+d’assurer la prestation de services, en particulier les transports (notamment
+en instaurant l’obligation d’accomplir des prestations, en assurant la disponibilité de moyens de transport, en modifiant ou supprimant des prescriptions concernant l’obligation d’assurer l’exploitation, les transports, l’horaire
+et le plan de vol, en soumettant à autorisation l’aliénation ou l’immobilisation de moyens de transport).
 
 2 Le Conseil fédéral règle en particulier l’utilisation des réserves obligatoires.
+
+9
+
+531
+
+Défense économique
 
 Art. 24
 
@@ -550,20 +602,15 @@ Réquisition
 
 1 Dès l’entrée en vigueur de mesures en cas d’aggravation de la menace au sens des
 
-art. 23 et 24, le Conseil fédéral peut accorder le droit de réquisition aux organes de
-la défense nationale économique.
+art. 23 et 24, le Conseil fédéral peut accorder le droit de réquisition aux organes de la
+défense nationale économique.
 2 Les préparatifs nécessaires sont effectués déjà en temps de paix.
 3 Le Conseil fédéral règle les détails.
 4 La réquisition de navires de haute mer, de chalands affectés au trafic international
+
 et de certains aéronefs fait l’objet d’une réglementation spéciale.
 
-9
-
-531
-
-Défense économique
-
-Titre troisième:
+Titre 3
 Mesures contre les graves pénuries dues à des perturbations
 des marchés
 Art. 26
@@ -585,7 +632,19 @@ Utilisation des réserves obligatoires
 Les réserves obligatoires constituées dans le cadre des mesures de défense nationale
 économique (art. 6 à 17) peuvent aussi être utilisées lorsque des mesures sont instaurées pour surmonter de graves pénuries dues à une perturbation des marchés (art. 28,
 al. 1, let. a).
+
+24
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+
+Approvisionnement économique du pays – LF
+
 Art. 28
+
+531
 
 Autres mesures
 
@@ -593,60 +652,44 @@ Autres mesures
 
 d’encouragement prises par la Confédération ne suffisent pas, le Conseil fédéral peut
 s’il le faut édicter, édicter pour la durée des graves pénuries, des prescriptions régissant des biens d’importance vitale déterminés en ce qui concerne:25
-a.26 La libération de réserves obligatoires;
+a.26 la libération de réserves obligatoires;
 b.
 
-Les quantités destinées à la fabrication, la transformation, la distribution et
-la consommation;
+les quantités destinées à la fabrication, la transformation, la distribution et la
+consommation;
 
 c.
 
-La réduction de la consommation;
+la réduction de la consommation;
 
 d.
 
-Les diverses utilisations des marchandises et leur répartition selon un ordre
+les diverses utilisations des marchandises et leur répartition selon un ordre
 de priorité établi en fonction de leur importance pour l’approvisionnement;
 
 e.
 
-La limitation des exportations;
+la limitation des exportations;
 
 f.
 
-La récupération et le recyclage de matériaux usagés;
+la récupération et le recyclage de matériaux usagés;
 
 g.
 
-Les succédanés.
+les succédanés.
 
 2 Si les mêmes conditions sont remplies, le Conseil fédéral peut aussi édicter des
 
 prescriptions relatives aux services d’importance vitale en fonction de leur importance pour l’approvisionnement.
-24
-25
-26
-
-10
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-
-Approvisionnement économique du pays – LF
-
-531
-
 3 Durant la validité des mesures prévues par le présent article, le Conseil fédéral peut
 
-ordonner la surveillance des prix, des biens et services en question. Il peut s’il le
-faut fixer des prix maximaux.
-4 Pour surmonter des pénuries, le Conseil fédéral peut, à titre de précaution, déléguer au DFE la compétence de libérer des réserves obligatoires dans le cadre de
-l’état de préparation permanent.27
+ordonner la surveillance des prix, des biens et services en question. Il peut s’il le faut
+fixer des prix maximaux.
+4 Pour surmonter des pénuries, le Conseil fédéral peut, à titre de précaution, déléguer
 
+au DFE la compétence de libérer des réserves obligatoires dans le cadre de l’état de
+préparation permanent.27
 Art. 29
 
 Mesures prises par la Confédération
@@ -661,7 +704,27 @@ Aussi longtemps que, du point de vue quantitatif, l’offre est suffisante, les 
 prévues au titre troisième de la présente loi ne peuvent être prises pour compenser
 des fluctuations de prix.
 
-Titre quatrième: Mesures administratives et peines conventionnelles
+25
+26
+27
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
+(RO 2001 1439 1442; FF 1999 8599).
+
+11
+
+531
+
+Défense économique
+
+Titre 4
+
+Mesures administratives et peines conventionnelles
+
 Art. 31
 
 Retrait d’avantages non patrimoniaux
@@ -683,22 +746,10 @@ présente loi, de ses dispositions d’exécution, de décisions ou de contrats,
 3 Si les marchandises ou avantages patrimoniaux ne sont plus en possession de celui
 
 qui les a acquis illicitement, la Confédération a droit, en lieu et place, à une indemnité d’un montant équivalent à l’avantage acquis illicitement.
-4 Les tiers qui, sans qu’il y ait eu faute de leur part, ont été lésés par le comporte-
-
-ment de personnes soumises à restitution peuvent exiger de l’organe compétent de la
-
-27
-
-Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
-
-11
-
-531
-
-Défense économique
-
+4 Les tiers qui, sans qu’il y ait eu faute de leur part, ont été lésés par le comportement
+de personnes soumises à restitution peuvent exiger de l’organe compétent de la
 Confédération la part qui leur revient sur les marchandises et les avantages patrimoniaux restitués.
+
 Art. 33
 
 Mesures administratives spéciales
@@ -708,51 +759,63 @@ provisoires à titre de précaution, retirer ou refuser des autorisations, impos
 restrictions en matière de livraisons ou d’acquisitions, réduire des attributions et
 prendre des mesures d’exécution aux frais de l’obligé s’il y a eu violation de dispositions de la présente loi, de ses dispositions d’exécution ou de décisions dans les
 domaines ci-après:28
+
+28
+
+12
+
 a.
 
-La constitution de réserves;
+la constitution de réserves;
 
 b.
 
-L’entreposage;
+l’entreposage;
 
 c.
 
-La fabrication;
+la fabrication;
 
 d.
 
-La transformation;
+la transformation;
 
 e.
 
-La distribution;
+la distribution;
 
 f.
 
-L’utilisation;
+l’utilisation;
 
 g.
 
-La consommation;
+la consommation;
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+
+Approvisionnement économique du pays – LF
 
 h.
 
-Les limitations à l’exportation;
+les limitations à l’exportation;
 
 i.
 
-Les prix;
+les prix;
 
 k.
 
-L’acquisition de biens;
+l’acquisition de biens;
 
 l.
 
-Les services.
+les services.
 
 Art. 34
+
+531
 
 Peines conventionnelles
 
@@ -763,9 +826,9 @@ obligatoire.
 
 montant à percevoir dans les limites de la peine stipulée. Si le principe même de la
 peine conventionnelle ou le montant requis est contesté, les organes compétents de
-la Confédération soumettent la cause à la commission pour les réserves obligatoires29(art. 39).
-3 Le propriétaire de la réserve qui se voit infliger une peine conventionnelle n’est
-pas délié pour autant de ses obligations contractuelles.
+la Confédération soumettent la cause au Tribunal administratif fédéral.29
+3 Le propriétaire de la réserve qui se voit infliger une peine conventionnelle n’est pas
+délié pour autant de ses obligations contractuelles.
 
 Art. 35
 
@@ -774,25 +837,12 @@ Décisions en matière de mesures administratives
 1 Les organes compétents de la Confédération notifient aux intéressés par voie de
 
 décision les mesures prévues aux art. 31 à 33.
-28
-29
-
-12
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Actuellement «Commission de recours DFE».
-
-Approvisionnement économique du pays – LF
-
-531
-
 2 Si, pour obtenir la restitution de marchandises ou d’avantages patrimoniaux, la
+
 Confédération a dû supporter des frais de procédure, les tiers lésés (art. 32, al. 4)
 prendront à leur charge ces frais au prorata de la contre-valeur des marchandises ou
 des avantages qui leur ont été restitués. L’organe compétent de la Confédération fixe
 ce montant par voie de décision.
-
 Art. 36
 
 Prescription
@@ -806,7 +856,19 @@ jour où elles ont pris naissance. Si la prétention que peut faire valoir la Co
 
 longtemps que la personne en cause ne peut être poursuivie en Suisse.
 3 Les prétentions que des personnes lésées peuvent faire valoir en vertu de l’art. 32,
+
 al. 4, se prescrivent par un an à compter du jour où ces personnes ont eu connaissance du recouvrement, par la Confédération, des marchandises ou avantages patrimoniaux acquis illicitement, mais au plus tard par cinq ans à compter du recouvrement.
+
+29
+
+Nouvelle teneur de la phrase selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+13
+
+531
+
+Défense économique
 
 Art. 37
 
@@ -818,65 +880,71 @@ tionnelles infligées n’empêche pas la poursuite pénale.
 2 Les organes compétents mentionneront dans leurs dénonciations (art. 50, al. 2) les
 
 mesures administratives déjà prises et les peines conventionnelles déjà infligées.
+Art. 37a30
 
-Titre cinquième: Protection juridique
-Art. 38
+Opposition
 
-Recours contre les décisions
+Le Conseil fédéral peut prévoir une procédure d’opposition pour les décisions rendues par l’Office fédéral pour l’approvisionnement économique du pays (office
+fédéral) en cas de menace aggravée ou de pénurie grave (art. 23 à 28).
 
-Sont autorités de recours:
-a.30 l’Office fédéral pour l’approvisionnement économique du pays (office fédéral), contre les décisions rendues par les unités des domaines de l’approvisionnement économique du pays (art. 53, al. 2) et par les organisations de
-l’économie privée qui sont appelées à prêter leur concours;
-b.31 La commission de recours DFE, contre les décisions rendues en première
-instance ou sur recours par l’office fédéral ainsi que contre les décisions rendues en dernière instance cantonale;
-30
-31
+Titre 5
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis
-le 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Protection juridique
 
-13
+Art. 3831
 
-531
+Recours
 
-Défense économique
+1 Les décisions rendues par les unités de domaines (art. 53, al. 2) et par les organisa-
 
-c.32 Le Tribunal fédéral, contre les décisions de la commission de recours DFE,
-dans la mesure où le recours de droit administratif est ouvert; dans les cas
-visés aux art. 23 à 28, les décisions de la commission de recours DFE sont
-définitives.
-d.
+tions de l’économie privée qui sont appelées à prêter leur concours peuvent faire
+l’objet d’un recours devant l’office fédéral.
+2 Les décisions rendues par les autorités cantonales de dernière instance peuvent
 
-...33
+faire l’objet d’un recours devant le Tribunal administratif fédéral.
+3 Au surplus, la procédure de recours est régie par les dispositions générales de la
 
-Art. 3934
+procédure fédérale.
+Art. 3932
 
 Litiges en matière de réserves obligatoires
 
-La commission de recours DFE statue comme commission d’arbitrage sur les litiges
-entre:
+Le Tribunal administratif fédéral statue sur action en cas de litige entre:33
+
+30
+31
+32
+33
+
+14
+
 a.
 
-Les parties aux contrats de stockage obligatoire;
+les parties aux contrats de stockage obligatoire;
 
 b.
 
-Les propriétaires de réserves obligatoires et des organisations de propriétaires de réserves obligatoires;
+les propriétaires de réserves obligatoires et des organisations de propriétaires
+de réserves obligatoires;
 
 c.
 
-La Confédération et des organisations de propriétaires de réserves obligatoires.
+la Confédération et des organisations de propriétaires de réserves obligatoires.
 
-Art. 40
+Introduit par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Procédure
+Approvisionnement économique du pays – LF
 
-La procédure devant le Tribunal fédéral est réglée par la loi fédérale d’organisation
-judiciaire du 16 décembre 194335, la procédure devant les autres autorités fédérales
-par la loi fédérale du 20 décembre 1968 sur la procédure administrative36 et, devant
-les autorités cantonales, par le droit cantonal dans les limites du droit fédéral.
+531
+
+Art. 4034
 Art. 41
 
 Tribunaux civils
@@ -885,7 +953,10 @@ Les tribunaux civils connaissent des litiges relatifs au droit de disjonction ou
 de la Confédération sur les réserves obligatoires et à d’autres prétentions éventuelles
 de la Confédération, ainsi que des actions révocatoires (art. 13 à 15).
 
-Titre sixième: Dispositions pénales
+Titre 6
+
+Dispositions pénales35
+
 Art. 42
 
 Violation de l’obligation de constituer des stocks
@@ -893,37 +964,17 @@ Violation de l’obligation de constituer des stocks
 1 Celui qui, intentionnellement et malgré une sommation, ne se sera pas conformé à
 
 l’obligation de constituer des stocks au sens de l’art. 5 ou à une décision lui enjoignant de conclure un contrat de stockage au sens de l’art. 8, al. 5, ou de payer des
-
-32
-33
-34
-35
-36
-
-14
-
-Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis
-le 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Abrogée par le ch. 24 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-RS 173.110
-RS 172.021
-
-Approvisionnement économique du pays – LF
-
-531
-
 prestations financières qui en découleraient au sens de l’art. 8, al. 6, sera puni de
-l’emprisonnement ou d’une amende de 100 000 francs au plus.37
+l’emprisonnement ou d’une amende de 100 000 francs au plus.36
 2 Encourra les mêmes peines celui qui, intentionnellement, aura réduit le volume ou
 
 altéré la qualité des marchandises composant une réserve convenue, pour le financement de laquelle il a bénéficié d’un crédit bancaire garanti par la Confédération.
 3 Si l’auteur a agi par négligence, il sera puni des arrêts ou d’une amende de 50 000
-francs au plus.
-4 Encourra lui aussi les arrêts ou une amende de 50 000 francs au plus celui qui, in-
 
-tentionnellement, aura réduit le volume ou altéré la qualité des marchandises composant une réserve convenue qui n’a pas été financée avec la garantie de la Confédération. Les violations bénignes de contrats ne sont pas punissables.
+francs au plus.
+4 Encourra lui aussi les arrêts ou une amende de 50 000 francs au plus celui qui,
+
+intentionnellement, aura réduit le volume ou altéré la qualité des marchandises composant une réserve convenue qui n’a pas été financée avec la garantie de la Confédération. Les violations bénignes de contrats ne sont pas punissables.
 5 Pour les contraventions tombant sous le coup des al. 3 et 4, l’action pénale et les
 
 peines se prescrivent par cinq ans, mais, en cas de suspension ou d’interruption,
@@ -937,41 +988,21 @@ Violation de l’obligation de fournir des renseignements
 indications inexactes ou incomplètes, sera puni de l’emprisonnement jusqu’à un an
 ou de l’amende.
 2 Celui qui, après avoir été invité à fournir des renseignements et menacé des peines
+
 prévues par le présent article, ne se sera pas acquitté de son obligation (art. 57, al. 1)
 sera puni des arrêts ou de l’amende.
-3 Encourra les mêmes peines celui qui n’aura pas fourni les renseignements qu’il est
-tenu de donner en vertu d’une clause d’un contrat.
+34
+35
 
-Art. 44
+36
 
-Violation de l’obligation de garder le secret
-
-1 L’art. 320 du code pénal suisse38 s’applique aux violations de l’obligation de gar-
-
-der le secret (art. 58).
-2 L’application d’autres dispositions du code pénal suisse ou du code pénal mili-
-
-taire39 est réservée.
-Art. 45
-
-Escroquerie en matière de prestations et de contributions
-
-1 Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif40
-
-s’appliquent à l’escroquerie en matière de prestations et de contributions, au faux
-dans les titres, à l’obtention frauduleuse d’une constatation fausse et à la suppression
-de titres.
-
-37
-38
-39
-40
-
+Abrogé par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-RS 311.0
-RS 321.0
-RS 313.0
 
 15
 
@@ -979,21 +1010,44 @@ RS 313.0
 
 Défense économique
 
+3 Encourra les mêmes peines celui qui n’aura pas fourni les renseignements qu’il est
+
+tenu de donner en vertu d’une clause d’un contrat.
+Art. 44
+
+Violation de l’obligation de garder le secret
+
+1 L’art. 320 du code pénal suisse37 s’applique aux violations de l’obligation de
+
+garder le secret (art. 58).
+2 L’application d’autres dispositions du code pénal suisse ou du code pénal mili-
+
+taire38 est réservée.
+Art. 45
+
+Escroquerie en matière de prestations et de contributions
+
+1 Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif39
+
+s’appliquent à l’escroquerie en matière de prestations et de contributions, au faux
+dans les titres, à l’obtention frauduleuse d’une constatation fausse et à la suppression
+de titres.
 2 La peine est cependant l’emprisonnement jusqu’à cinq ans ou une amende de
 100 000 francs au plus.
 
-Art. 45a41
+Art. 45a40
 
 Recel
 
 1 Celui qui aura acquis, reçu en don ou en gage, dissimulé ou aidé à négocier une
 
-chose dont il savait ou devait présumer qu’un tiers avait obtenue par un moyen punissable en vertu de la présente loi sera puni de l’emprisonnement jusqu’à cinq ans
-ou d’une amende de 100 000 francs au plus.
+chose dont il savait ou devait présumer qu’un tiers avait obtenue par un moyen
+punissable en vertu de la présente loi sera puni de l’emprisonnement jusqu’à cinq
+ans ou d’une amende de 100 000 francs au plus.
 2 Le receleur encourra la peine applicable à l’auteur de l’infraction préalable, si
 
 celle-ci est punie moins sévèrement.
-Art. 45b42
+Art. 45b41
 
 Entrave à l’action pénale
 
@@ -1001,9 +1055,30 @@ Entrave à l’action pénale
 aura soustrait une personne à la poursuite pénale ou à l’exécution d’une peine,
 celui qui aura contribué à assurer à l’auteur ou à un participant les avantages découlant d’une telle infraction,
 encourra la peine applicable à l’auteur.
-2. Celui qui, sans droit, aura contribué à rendre impossible l’exécution d’une mesure prise en vertu de la présente loi ou des dispositions d’exécution fondées sur
-cette loi sera puni de l’emprisonnement jusqu’à cinq ans ou d’une amende de
-100 000 francs au plus.
+2. Celui qui, sans droit, aura contribué à rendre impossible l’exécution d’une mesure
+prise en vertu de la présente loi ou des dispositions d’exécution fondées sur cette loi
+sera puni de l’emprisonnement jusqu’à cinq ans ou d’une amende de 100 000 francs
+au plus.
+37
+38
+39
+40
+41
+
+16
+
+RS 311.0
+RS 321.0
+RS 313.0
+Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
+(RO 1995 1018 1019; FF 1991 II 933).
+Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
+(RO 1995 1018 1019; FF 1991 II 933).
+
+Approvisionnement économique du pays – LF
+
+531
+
 3. Le juge pourra atténuer librement la peine ou exempter l’auteur de toute peine si
 les relations de celui-ci avec la personne par lui favorisée sont étroites.
 Art. 46
@@ -1025,35 +1100,22 @@ Contraventions à des mesures contre les graves pénuries
 
 art. 27 et 28 de la présente loi sera puni des arrêts ou d’une amende de 20 000 francs
 au plus.
-
-41
-42
-
-16
-
-Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
-(RO 1995 1018 1019; FF 1991 II 933).
-Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
-(RO 1995 1018 1019; FF 1991 II 933).
-
-Approvisionnement économique du pays – LF
-
-531
-
 2 Encourra les mêmes peines celui qui, intentionnellement et après avoir été menacé
 
 des peines prévues par le présent article
 a.
 
-N’aura pas obtempéré à une décision qui lui aura été notifiée ou
+n’aura pas obtempéré à une décision qui lui aura été notifiée ou
 
 b.
 
-Aura violé un contrat qui le lie,
+aura violé un contrat qui le lie,
 
-lorsque la décision ou le contrat se fondent sur les art. 27 et 28 ou sur une disposition édictée en vertu de ces articles.
+lorsque la décision ou le contrat se fondent sur les art. 27 et 28 ou sur une disposition
+édictée en vertu de ces articles.
 3 La tentative et la complicité sont punissables.
 4 Si l’auteur a agi par négligence, il sera puni d’une amende jusqu’à 10 000 francs.
+
 Les violations bénignes de contrats ne sont pas punissables.
 5 La poursuite des contraventions et les peines se prescrivent par cinq ans, mais en
 
@@ -1065,22 +1127,36 @@ Délits contre des mesures en cas d’aggravation de la menace
 1 Celui qui, intentionnellement, aura enfreint les dispositions édictées en vertu des
 
 art. 23 à 25 sera puni de l’emprisonnement jusqu’à cinq ans ou d’une amende de
-100 000 francs au plus.43
+100 000 francs au plus.42
 2 Encourra les mêmes peines celui qui, intentionnellement et après avoir été menacé
 
 des peines prévues par le présent article:
 a.
 
-N’aura pas obtempéré à une décision qui lui aura été notifiée ou
+n’aura pas obtempéré à une décision qui lui aura été notifiée ou
 
 b.
 
-Aura violé un contrat qui le lie,
+aura violé un contrat qui le lie,
 
 lorsque la décision ou le contrat se fondent sur les art. 23 à 25 ou sur une disposition
 édictée en vertu de ces articles.
-3 Si l’auteur a agi par négligence, il sera puni des arrêts ou d’une amende de
-50 000 francs au plus.44
+42
+
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
+(RO 1995 1018 1019; FF 1991 II 933).
+
+17
+
+531
+
+Défense économique
+
+3 Si
+
+l’auteur a agi par négligence, il sera puni des arrêts ou d’une amende de
+50 000 francs au plus.43
+
 4 La poursuite des contraventions au sens de l’al. 3 et les peines se prescrivent par
 
 cinq ans, mais en cas de suspension ou d’interruption lorsque ce délai est dépassé de
@@ -1089,29 +1165,10 @@ Art. 49
 
 Applicabilité du code pénal et du droit pénal administratif
 
-1 Les dispositions générales du code pénal suisse45 sont applicables.
-2 Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif46
-
-s’appliquent aux infractions commises dans une entreprise. Ils s’appliquent aussi
-aux entreprises et administrations des corporations et établissements de droit public.
-
-43
-44
-45
-46
-
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
-(RO 1995 1018 1019; FF 1991 II 933).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
-(RO 1995 1018 1019; FF 1991 II 933).
-RS 311.0
-RS 313.0
-
-17
-
-531
-
-Défense économique
+1 Les dispositions générales du code pénal suisse44 sont applicables.
+2 Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif45
+s’appliquent aux infractions commises dans une entreprise. Ils s’appliquent aussi aux
+entreprises et administrations des corporations et établissements de droit public.
 
 Art. 50
 
@@ -1120,7 +1177,9 @@ Poursuite pénale
 1 La poursuite pénale et le jugement des infractions incombent aux cantons, même
 
 dans les cas visés à l’art. 45.
-2 En cas d’infractions aux dispositions de la présente loi, l’office fédéral peut requérir les autorités cantonales d’ouvrir la procédure et de procéder à l’instruction.
+2 En cas d’infractions aux dispositions de la présente loi, l’office fédéral peut requé-
+
+rir les autorités cantonales d’ouvrir la procédure et de procéder à l’instruction.
 3 Tous les jugements, prononcés pénaux des autorités administratives et ordonnances
 
 de non-lieu seront communiqués dans les plus brefs délais, gratuitement et dans leur
@@ -1131,49 +1190,61 @@ Application de la loi sur les douanes
 
 Les infractions aux dispositions de la présente loi concernant le régime du permis
 d’importation (art. 8) et la limitation des exportations (art. 23 et 28) sont réprimées
-conformément à la loi fédérale du 1er octobre 1925 sur les douanes47.
+conformément à la loi fédérale du 1er octobre 1925 sur les douanes46.
 
-Titre septième: Dispositions d’exécution
+Titre 7
+
+Dispositions d’exécution
+
 Art. 52
 
 Principe
 
 1 Le Conseil fédéral est chargé de l’exécution de la présente loi et prend les mesures
 
-nécessaires à cette fin. Pour l’exécution des mesures en cas d’aggravation de la menace (art. 23 à 25), il peut habiliter le délégué (art. 53) et les unités des domaines de
-l’approvisionnement économique du pays à édicter des dispositions de portée générale.48
+nécessaires à cette fin. Pour l’exécution des mesures en cas d’aggravation de la
+menace (art. 23 à 25), il peut habiliter le délégué (art. 53) et les unités des domaines
+de l’approvisionnement économique du pays à édicter des dispositions de portée
+générale.47
+43
+44
+45
+46
+47
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
+(RO 1995 1018 1019; FF 1991 II 933).
+RS 311.0
+RS 313.0
+RS 631.0
+Nouvelle teneur de phrase selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+
+Approvisionnement économique du pays – LF
+
+531
+
 2 Il fait appel à la collaboration des cantons et à celle d’organisations de l’économie
+
 privée.
-3 Avant d’édicter des dispositions d’exécution, on consultera les cantons et organisations intéressés de l’économie privée. Des exceptions ne sont admises que si le
+3 Avant d’édicter des dispositions d’exécution, on consultera les cantons et organi-
+
+sations intéressés de l’économie privée. Des exceptions ne sont admises que si le
 maintien du secret ou l’urgence des mesures à prendre l’exigent.
 4 Le Conseil fédéral présentera à l’Assemblée fédérale un rapport sur les mesures
-
 prises en vertu des art. 23 à 25 ou 28 et 29. L’Assemblée fédérale peut exiger que
 ces mesures soient abrogées, modifiées ou complétées.
-Art. 52a49
+
+Art. 52a48
 
 Participation à des mesures internationales visant à assurer
 l’approvisionnement
 
 Le Conseil fédéral peut aussi prendre les mesures prévues aux art. 23, 24 et 26 à 28
 pour se conformer à des engagements internationaux visant à assurer l’approvisionnement en biens et en services d’importance vitale.
-47
-48
-49
-
-18
-
-RS 631.0
-Nouvelle teneur de phrase selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
-
-Approvisionnement économique du pays – LF
-
 Art. 53
-
-531
 
 Organes de la Confédération
 
@@ -1181,10 +1252,10 @@ Organes de la Confédération
 
 celui-ci est choisi dans les milieux de l’économie privée et subordonné au DFE. Le
 délégué dirige l’ensemble de l’organisation de l’approvisionnement économique du
-pays. Il répond de tous les préparatifs entrepris en vertu de la présente loi.50
+pays. Il répond de tous les préparatifs entrepris en vertu de la présente loi.49
 2 L’exécution de la présente loi incombe au délégué, à l’office fédéral et aux unités
-des domaines suivants de l’approvisionnement économique du pays:
 
+des domaines suivants de l’approvisionnement économique du pays:
 a.
 
 le domaine de l’alimentation;
@@ -1199,16 +1270,40 @@ le domaine des transports;
 
 d.
 
-le domaine du travail.51
+le domaine du travail.50
 
 3 Les unités des domaines sont composées de spécialistes qui exercent leurs fonc-
 
-tions à titre accessoire et sont choisis dans l’économie privée et dans les administrations cantonales et communales, ainsi que de fonctionnaires fédéraux.52 Ils peuvent
+tions à titre accessoire et sont choisis dans l’économie privée et dans les administrations cantonales et communales, ainsi que de fonctionnaires fédéraux.51 Ils peuvent
 entretenir un secrétariat permanent.
-4 Le Conseil fédéral peut, s’il le faut, instituer d’autres unités.53
+4 Le Conseil fédéral peut, s’il le faut, instituer d’autres unités.52
+
+48
+49
+50
+51
+52
+
+Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
+(RO 2001 1439 1442; FF 1999 8599).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+
+19
+
+531
+
+Défense économique
+
 5 Le Conseil fédéral peut confier des tâches à des offices fédéraux existants dans les
 
-limites de la présente loi; ils sont assimilés à cet égard aux unités de domaines.54
+limites de la présente loi; ils sont assimilés à cet égard aux unités de domaines.53
 6 Le Conseil fédéral règle les détails.
 
 Art. 54
@@ -1225,30 +1320,6 @@ d’ordonnance.
 3 Le Conseil fédéral surveille l’exécution de la présente loi par les cantons. Il agit, le
 
 cas échéant, à la place d’un canton défaillant, et aux frais de celui-ci.
-
-50
-51
-52
-53
-54
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-
-19
-
-531
-
-Défense économique
-
 Art. 55
 
 Organisations de l’économie privée
@@ -1270,14 +1341,31 @@ Obligation de fournir des renseignements
 ques qui leur ont été déléguées, aux organisations de l’économie privée, tous les renseignements nécessaires à l’exécution de la présente loi, mettre à la disposition de
 ces autorités et organisations tous les documents requis, en particulier les livres, la
 correspondance et les factures, et leur donner libre accès aux locaux.
-2 L’art. 79 de la loi fédérale du 15 juin 1934 sur la procédure pénale55 s’applique par
+2 L’art. 79 de la loi fédérale du 15 juin 1934 sur la procédure pénale54 s’applique par
 analogie.
 3 Nonobstant le secret de fonction, l’administration des douanes met les pièces et les
+
 données à la disposition de l’office fédéral et des organisations de l’économie privée
 appelées à coopérer lorsque cela s’avère indispensable à l’exécution de la présente
-loi.56
+loi.55
 
-Art. 5857
+53
+54
+55
+
+20
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+RS 312.0
+Nouvelle teneur selon le ch. 1 de l’annexe 2 de la loi du 21 juin 1996 sur l’imposition des
+huiles minérales, en vigueur depuis le 1er janv. 1997 (RS 641.61).
+
+Approvisionnement économique du pays – LF
+
+Art. 5856
+
+531
 
 Obligation de garder le secret
 
@@ -1285,34 +1373,19 @@ Quiconque collabore avec une unité de domaine ou avec une organisation de
 l’économie privée qui concourt à l’exécution de la présente loi est tenu de garder le
 secret.
 
-Titre huitième: Dispositions finales
+Titre 8
+
+Dispositions finales
+
 Art. 59
 
 Modification du droit en vigueur
 
-1. La loi fédérale du 1er octobre 1925 sur les douanes58 est modifiée comme il suit:
+1. La loi fédérale du 1er octobre 1925 sur les douanes57 est modifiée comme il suit:
 Art. 42, al. 3
 ...
-
-55
-56
-57
-58
-
-20
-
-RS 312.0
-Nouvelle teneur selon le ch. 1 de l’annexe 2 de la loi du 21 juin 1996 sur l’imposition des
-huiles minérales, en vigueur depuis le 1er janv. 1997 (RS 641.61).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-RS 631.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-Approvisionnement économique du pays – LF
-
-531
-
-2. La loi sur l’organisation de l’administration59 est modifiée comme il suit:
+2. La loi du 19 septembre 1978 sur l’organisation de l’administration58 est modifiée
+comme il suit:
 Art. 58, al. 1, let. C
 ...
 Art. 60
@@ -1321,38 +1394,22 @@ Abrogation du droit en vigueur
 
 1 Le Conseil fédéral fixe la date de l’abrogation de la loi fédérale du 30 septembre
 
-195560 sur la préparation de la défense nationale économique. Il peut abroger cette
-loi par étapes.61
-2 L’arrêté fédéral du 19 juin 198162 sur l’approvisionnement en énergie électrique
+195559 sur la préparation de la défense nationale économique. Il peut abroger cette
+loi par étapes.60
+2 L’arrêté fédéral du 19 juin 198161 sur l’approvisionnement en énergie électrique
 est abrogé dès l’entrée en vigueur de la présente loi.
 
-Art. 61
-
-Protection d’avoirs
-
-L’arrêté du Conseil fédéral du 12 avril 195763 protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles et
-l’arrêté du Conseil fédéral du 12 avril 195764 concernant la protection des papiersvaleurs et titres analogues par des mesures conservatoires demeurent applicables
-jusqu’à l’entrée en vigueur d’une législation spéciale sur la protection d’avoirs.
-Art. 62
-
-Référendum et entrée en vigueur
-
-1 La présente loi est soumise au référendum facultatif.
-2 Le Conseil fédéral fixe l’entrée en vigueur; il peut l’échelonner dans le temps.
-
-Date de l’entrée en vigueur: 1er septembre 198365
-Art. 22, al. 2: 1er juin 198666
+56
+57
+58
 
 59
-
 60
 61
-62
-63
-64
-65
-66
 
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+RS 631.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [RO 1979 114, 1983 170, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
 1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288
 annexe ch. 2 510 581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362
@@ -1361,15 +1418,38 @@ RO 1997 2022 art. 63].
 [RO 1956 89. RO 1983 949 art. 1, 1986 811 art. 1 al. 2]
 Voir RS 531.02 et 531.03
 [RO 1981 1801]
-RS 531.54
-RS 531.55
-Art. 2 de l’O du 6 juillet 1983 (RS 531.02).
-O du 7 mai 1986 (RS 531.03 art. 1 al. 1).
 
 21
 
 531
 
+Défense économique
+
+Art. 61
+
+Protection d’avoirs
+
+L’arrêté du Conseil fédéral du 12 avril 195762 protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles et
+l’arrêté du Conseil fédéral du 12 avril 195763 concernant la protection des papiersvaleurs et titres analogues par des mesures conservatoires demeurent applicables
+jusqu’à l’entrée en vigueur d’une législation spéciale sur la protection d’avoirs.
+Art. 62
+
+Référendum et entrée en vigueur
+
+1 La présente loi est soumise au référendum facultatif.
+2 Le Conseil fédéral fixe l’entrée en vigueur; il peut l’échelonner dans le temps.
+
+Date de l’entrée en vigueur: 1er septembre 198364
+Art. 22, al. 2: 1er juin 198665
+
+62
+63
+64
+65
+
 22
 
-Défense économique
+RS 531.54
+RS 531.55
+Art. 2 de l’O du 6 juillet 1983 (RS 531.02).
+O du 7 mai 1986 (RS 531.03 art. 1 al. 1).
