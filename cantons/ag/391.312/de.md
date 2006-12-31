@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "391.312"
 title: "Vollziehungsverordnung über die Bekämpfung der Rindertuberkulose"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/1819/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/698"
 format: "pdf"
 ---
@@ -429,11 +429,10 @@ Die Verfügungen des Departements Gesundheit und Soziales bzw. des
 Regierungsrates sind vollstreckbaren gerichtlichen Urteilen im Sinne von
 Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs
 gleichgestellt.
-§ 29
+§ 29 2)
 Widerhandlungen gegen die Vorschriften dieser Verordnung und gegen Strafdie auf Grund derselben getroffenen Verfügungen und Anordnungen bestimmungen
 werden gemäss § 20 des kantonalen Gesetzes über die Bekämpfung der
-Tuberkulose vom 10. Juli 1951 mit Haft oder Busse bestraft, soweit nicht
-eidgenössische Strafbestimmungen zur Anwendung kommen.
+Tuberkulose vom 10. Juli 1951 mit Busse bestraft, soweit nicht eidgenössische Strafbestimmungen zur Anwendung kommen.
 § 30
 Die Vollziehungsverordnung über die Bekämpfung der Rindertuberkulose Aufgehobenes
 vom 6. Dezember 1952 und der Abänderungsbeschluss hiezu vom 21. Recht
@@ -451,5 +450,14 @@ Veröffentlichung: 16. November 1963
 gemäss Ziff. 52 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 403).
+2) Fassung gemäss Ziffer I./5. der Verordnung über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 354).
 
 9
+
+391.312
+
+10
+
+VV Rindertuberkulose
