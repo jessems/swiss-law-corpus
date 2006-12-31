@@ -4,8 +4,8 @@ sr: "413.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/210"
 title: "Verordnung vom 7. Dezember 1998 über die schweizerische Maturitätsprüfung"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20030101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 413.12
 
-vom 7. Dezember 1998 (Stand am 19. März 2002)
+vom 7. Dezember 1998 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 39 Absatz 2 des ETH-Gesetzes vom 4. Oktober 19911,
@@ -32,9 +32,9 @@ Art. 1
 
 Grundsatz
 
-1 Diese Verordnung regelt die schweizerische Maturitätsprüfung zur Erlangung ei-
+1 Diese Verordnung regelt die schweizerische Maturitätsprüfung zur Erlangung eines
 
-nes gymnasialen Maturitätsausweises.
+gymnasialen Maturitätsausweises.
 2 Der
 
 nach dieser Verordnung ausgestellte Maturitätsausweis ist den kantonalen
@@ -48,10 +48,11 @@ Zuständigkeiten
 1 Die Durchführung der Prüfung obliegt der Schweizerischen Maturitätskommission
 
 (Kommission).
-2 Das Bundesamt für Bildung und Wissenschaft (Bundesamt) führt das Prüfungs-
+2 Das
 
-sekretariat und ist für die administrative Leitung der Maturitätsprüfung zuständig.
-
+Staatssekretariat für Bildung und Forschung (Staatssekretariat)5 führt das
+Prüfungssekretariat und ist für die administrative Leitung der Maturitätsprüfung
+zuständig.
 AS 1999 1414
 1
 SR 414.110
@@ -61,6 +62,10 @@ SR 811.11
 BBl 1995 II 318
 4
 SR 413.11
+5
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 1
 
@@ -81,9 +86,9 @@ Art. 4
 
 Anmeldung
 
-1 Die Kandidatinnen und Kandidaten melden sich beim Bundesamt zur Prüfung an,
+1 Die Kandidatinnen und Kandidaten melden sich beim Staatssekretariat zur Prüfung
 
-indem sie folgende Unterlagen einreichen:
+an, indem sie folgende Unterlagen einreichen:
 a.
 
 das Anmeldeformular;
@@ -95,7 +100,7 @@ das Formular mit den Personalien;
 c.
 
 das letzte Zeugnis einer Maturitätsschule, wenn deren Maturitätsausweise
-nach MAV5 anerkannt sind;
+nach MAV6 anerkannt sind;
 
 d.
 
@@ -111,18 +116,18 @@ die Maturaarbeit nach Artikel 15;
 
 g.
 
-...6
+...7
 
 2 Für die Angaben nach Absatz 1 Buchstaben a, b, d und e sind die Formulare des
-Bundesamtes zu verwenden.
 
-Art. 57
+Staatssekretariates zu verwenden.
+Art. 58
 
 Zulassung
 
 Ergibt die Prüfung der Anmeldeunterlagen, dass die Zulassungsbedingungen erfüllt
-sind, so teilt das Bundesamt dies dem Kandidaten oder der Kandidatin unter gleichzeitiger Angabe von Ort und Zeit der Prüfung sowie der Frist für die Bezahlung der
-Anmelde- und der Prüfungsgebühr und der Frist für einen allfälligen Prüfungsrückzug schriftlich mit.
+sind, so teilt das Staatssekretariat dies dem Kandidaten oder der Kandidatin unter
+gleichzeitiger Angabe von Ort und Zeit der Prüfung sowie der Frist für die Bezahlung der Anmelde- und der Prüfungsgebühr und der Frist für einen allfälligen Prüfungsrückzug schriftlich mit.
 Art. 6
 
 Hinderungsgrund
@@ -130,18 +135,19 @@ Hinderungsgrund
 Zur Gesamtprüfung oder zur zweiten Teilprüfung (Art. 20) ist nur zugelassen, wer
 im Jahr dieser Prüfung mindestens 18 Jahre alt wird. Liegen besondere Gründe vor
 (etwa Zuzug aus dem Ausland mit weiter fortgeschrittener Schulbildung), so können
-mit Bewilligung des Bundesamtes jüngere Kandidaten und Kandidatinnen zugelassen werden.
+mit Bewilligung des Staatssekretariats jüngere Kandidaten und Kandidatinnen
+zugelassen werden.
 
-5
 6
 7
+8
 
 2
 
 SR 413.11
 Aufgehoben durch Ziff. I der V vom 13. Febr. 2002 (AS 2002 363).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-363).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 363).
 
 Schweizerische Maturitätsprüfung
 
@@ -151,11 +157,10 @@ Art. 7
 
 Anmelde- und Prüfungsgebühr
 
-1 Die
+1 Die Anmelde- und Prüfungsgebühr richtet sich nach der Verordnung vom 4. Feb-
 
-Anmelde- und Prüfungsgebühr richtet sich nach der Verordnung vom
-4. Februar 19708 über Gebühren und Entschädigungen für die schweizerische Maturitätsprüfung.
-2 ...9
+ruar 19709 über Gebühren und Entschädigungen für die schweizerische Maturitätsprüfung.
+2 ...10
 
 2. Abschnitt: Prüfung und Maturitätszeugnis
 Art. 8
@@ -173,13 +178,15 @@ den sicheren Besitz der für die Sekundarstufe II grundlegenden Kenntnisse;
 
 b.
 
-die Beherrschung einer Landessprache und grundlegende Kenntnisse in anderen nationalen und fremden Sprachen; die Fähigkeit, sich klar, treffend
+die Beherrschung einer Landessprache und grundlegende Kenntnisse in
+anderen nationalen und fremden Sprachen; die Fähigkeit, sich klar, treffend
 und einfühlsam zu äussern sowie den Reichtum und die Besonderheit der
 mit einer Sprache verbundenen Kultur zu erkennen;
 
 c.
 
-geistige Offenheit, ein unabhängiges Urteil, eine entwickelte Intelligenz sowie Sensibilität in ethischen und musischen Belangen;
+geistige Offenheit, ein unabhängiges Urteil, eine entwickelte Intelligenz
+sowie Sensibilität in ethischen und musischen Belangen;
 
 d.
 
@@ -199,9 +206,9 @@ Art. 9
 
 Prüfungsziele und -inhalte
 
-1 Die Prüfungsziele und -inhalte für die einzelnen Fächer richten sich nach dem ge-
+1 Die Prüfungsziele und -inhalte für die einzelnen Fächer richten sich nach dem
 
-samtschweizerischen Rahmenlehrplan der EDK.
+gesamtschweizerischen Rahmenlehrplan der EDK.
 2 Sie sind in den Richtlinien (Art. 10) enthalten.
 
 Art. 10
@@ -212,8 +219,8 @@ Richtlinien
 
 Prüfungen in der deutschen, französischen und italienischen Schweiz. Diese enthalten:
 
-8
 9
+10
 
 SR 413.121
 Aufgehoben durch Ziff. I der V vom 13. Febr. 2002 (AS 2002 363).
@@ -259,24 +266,30 @@ Prüfungsleitung
 
 oder Sessionspräsidentin).
 2 Der Sessionspräsident oder die Sessionspräsidentin vertritt die Kommission im
+
 Prüfungsverfahren und trifft alle für die Durchführung der Prüfung notwendigen
-Anordnungen, soweit sie nicht andern Organen vorbehalten sind. Er oder sie bezeichnet die Experten und Expertinnen, die Examinatoren und Examinatorinnen sowie die Redaktoren und Redaktorinnen der schriftlichen Prüfungsaufgaben. Er oder
-sie sorgt für ein einheitliches Vorgehen bei der Bewertung der Prüfungsleistungen.
+Anordnungen, soweit sie nicht andern Organen vorbehalten sind. Er oder sie
+bezeichnet die Experten und Expertinnen, die Examinatoren und Examinatorinnen
+sowie die Redaktoren und Redaktorinnen der schriftlichen Prüfungsaufgaben. Er
+oder sie sorgt für ein einheitliches Vorgehen bei der Bewertung der Prüfungsleistungen.
 3 Die Sessionspräsidenten und -präsidentinnen treffen sich periodisch untereinander
+
 und mit den durch die Prüfung betroffenen Kreisen. Sie sorgen mit Hilfe der Fachverantwortlichen für die Harmonisierung der Aufgabenstellungen und Prüfungsanforderungen. Sie schlagen der Kommission Änderungen und Anpassungen der
 Richtlinien vor.
-
 Art. 12
 
 Examinatoren und Examinatorinnen sowie Experten
 und Expertinnen
 
-1 Die Examinatoren und Examinatorinnen korrigieren die schriftlichen Prüfungsarbeiten. Sie bereiten die mündlichen Prüfungen vor, führen sie durch und bewerten
+1 Die Examinatoren und Examinatorinnen korrigieren die schriftlichen Prüfungs-
+
+arbeiten. Sie bereiten die mündlichen Prüfungen vor, führen sie durch und bewerten
 die erbrachten Leistungen.
 2 Die Experten und Expertinnen nehmen an den mündlichen Prüfungen in den ver-
 
 schiedenen Fächern teil und nehmen Einsicht in die schriftlichen Arbeiten. Anhand
-der Leistungen in den schriftlichen und mündlichen Prüfungen nehmen sie eine Gesamtbeurteilung der Kandidaten und Kandidatinnen vor.
+der Leistungen in den schriftlichen und mündlichen Prüfungen nehmen sie eine
+Gesamtbeurteilung der Kandidaten und Kandidatinnen vor.
 Art. 13
 
 Zutritt zur Prüfung
@@ -293,7 +306,7 @@ Art. 14
 
 Prüfungsfächer, Maturitätsprofil
 
-1 Die Maturitätsprüfung wird in Übereinstimmung mit Artikel 9 Absatz 1 MAV10 in
+1 Die Maturitätsprüfung wird in Übereinstimmung mit Artikel 9 Absatz 1 MAV11 in
 
 neun Fächern abgenommen, nämlich in sieben Grundlagenfächern sowie in einem
 Schwerpunkt- und einem Ergänzungsfach.
@@ -365,7 +378,7 @@ Musik.
 
 4 Das Ergänzungsfach ist aus den folgenden Fächern auszuwählen:
 
-10
+11
 
 a.
 
@@ -402,7 +415,6 @@ Wirtschaft und Recht;
 i.
 
 Pädagogik/Psychologie;
-
 SR 413.11
 
 5
@@ -423,14 +435,15 @@ l.
 
 Sport.
 
-5 Eine Sprache,
+5 Eine
 
-die als Grundlagenfach belegt wird, kann nicht gleichzeitig als
+Sprache, die als Grundlagenfach belegt wird, kann nicht gleichzeitig als
 Schwerpunktfach gewählt werden. Ebenso ist die gleichzeitige Wahl eines Faches
 als Schwerpunkt- und Ergänzungsfach ausgeschlossen. Die Wahl von Bildnerischem
 Gestalten oder Musik als Schwerpunktfach schliesst die Wahl von Bildnerischem
 Gestalten, Musik oder Sport als Ergänzungsfach aus; ein Fach kann zudem nicht
-gleichzeitig als Grundlagen- und Ergänzungsfach gewählt werden.11
+gleichzeitig als Grundlagen- und Ergänzungsfach gewählt werden.12
+
 6 In einem Grundlagenfach findet die Prüfung auf einem erweiterten Niveau statt.
 
 Die Kandidaten und Kandidatinnen wählen dafür ein Fach aus der Gruppe zweite
@@ -446,8 +459,9 @@ Maturaarbeit
 
 sönlich eine grössere eigenständige Arbeit.
 2 Diese Arbeit wird im Rahmen der Maturitätsprüfung bewertet.
-3 Die Ziele, die Kriterien und das Verfahren der Bewertung werden in den Richtlinien näher dargestellt.
+3 Die Ziele, die Kriterien und das Verfahren der Bewertung werden in den Richt-
 
+linien näher dargestellt.
 Art. 16
 
 Rätoromanisch
@@ -456,9 +470,9 @@ Rätoromanisch
 
 Rätoromanisch zusammen mit der Prüfungssprache als Erstsprache geprüft wird.
 2 Beide Fächer werden schriftlich und mündlich geprüft und zu gleichen Teilen zur
-Ermittlung der Note des Fachs «Erstsprache» herangezogen.
 
-Art. 1712
+Ermittlung der Note des Fachs «Erstsprache» herangezogen.
+Art. 1713
 
 Zweisprachige Matur
 
@@ -470,8 +484,8 @@ Sprache ablegen.
 
 a.
 
-11
 12
+13
 
 6
 
@@ -480,8 +494,8 @@ Wirtschaft und Recht, Biologie, Chemie, Physik;
 
 Fassung des dritten Satzes gemäss Ziff. I der V vom 8. März 1999, in Kraft
 seit 1. Jan. 2003 (AS 1999 1424).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-363).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 363).
 
 Schweizerische Maturitätsprüfung
 
@@ -492,20 +506,22 @@ b.
 aus dem Kanon der Ergänzungsfächer: Geschichte, Geografie, Wirtschaft
 und Recht, Biologie, Chemie, Physik, Philosophie, Pädagogik/Psychologie.
 
-3 Mindestens ein Fach muss dem Bereich der Geistes- und Sozialwissenschaften an-
+3 Mindestens ein Fach muss dem Bereich der Geistes- und Sozialwissenschaften
 
-gehören.
+angehören.
 4 Die
 
 zweite Sprache kann unter den schweizerischen Landessprachen Deutsch,
-Französisch und Italienisch gewählt werden. Das Bundesamt kann Englisch zur
+Französisch und Italienisch gewählt werden. Das Staatssekretariat kann Englisch zur
 Wahl zulassen.
+
 5 Die Kommission kann die Prüfungsart den besonderen Anforderungen der zwei-
 
 sprachigen Matur anpassen.
 6 Sie kann die zur Verfügung stehenden Fächer schrittweise zur Wahl anbieten.
-7 Sie regelt die zur Wahl stehenden Fächer und das Prüfungsverfahren in den Richtlinien.
+7 Sie regelt die zur Wahl stehenden Fächer und das Prüfungsverfahren in den Richt-
 
+linien.
 Art. 18
 
 Prüfungsart
@@ -513,14 +529,20 @@ Prüfungsart
 1 In den Grundlagenfächern Erstsprache, zweite Landessprache, dritte Sprache und
 
 Mathematik sowie im Schwerpunktfach wird schriftlich und mündlich geprüft.
-2 In den Grundlagenfächern Naturwissenschaften sowie Geistes- und Sozialwissenschaften wird schriftlich geprüft.
+2 In den Grundlagenfächern Naturwissenschaften sowie Geistes- und Sozialwissen-
+
+schaften wird schriftlich geprüft.
 3 Im Ergänzungsfach wird mündlich geprüft.
-4 Im Fach Bildnerisches Gestalten wird schriftlich und praktisch geprüft. Ist es
+4 Im
+
+Fach Bildnerisches Gestalten wird schriftlich und praktisch geprüft. Ist es
 Schwerpunktfach, so kommt eine mündliche Prüfung hinzu. Die Prüfung im Fach
 Musik besteht aus einer instrumentalen oder vokalen Interpretation sowie einem
 mündlichen Teil. Ist es Schwerpunktfach, so kommt eine schriftliche Prüfung hinzu.
-5 Die Fächer, die in einer Fächergruppe zusammengeschlossen und mit einer einzigen Zeugnisnote versehen sind, werden zusammen geprüft.
 
+5 Die Fächer, die in einer Fächergruppe zusammengeschlossen und mit einer einzi-
+
+gen Zeugnisnote versehen sind, werden zusammen geprüft.
 Art. 19
 
 Dauer, Verfahren, Bewertung, Hilfsmittel
@@ -535,12 +557,8 @@ Gesamt- und Teilprüfungen
 
 in einer einzigen Prüfungssession ablegen (Gesamtprüfung) oder sie auf zwei Sessionen verteilen (Teilprüfungen).
 2 Bei einer Aufteilung der Prüfung auf zwei Sessionen ist mit der ersten Teilprüfung
+
 zu beginnen.
-3 Die erste Teilprüfung umfasst die Grundlagenfächer:
-
-a.
-
-Naturwissenschaften;
 
 7
 
@@ -548,13 +566,19 @@ Naturwissenschaften;
 
 Mittelschule
 
+3 Die erste Teilprüfung umfasst die Grundlagenfächer:
+
+a.
+
+Naturwissenschaften;
+
 b.
 
 Geistes- und Sozialwissenschaften;
 
 c.
 
-Bildnerisches Gestalten oder Musik.13
+Bildnerisches Gestalten oder Musik.14
 
 4 Die zweite Teilprüfung umfasst:
 
@@ -576,7 +600,7 @@ das Ergänzungsfach;
 
 d.
 
-die Präsentation der Maturaarbeit.14
+die Präsentation der Maturaarbeit.15
 
 Art. 21
 
@@ -592,17 +616,22 @@ und vom Examinator oder von der Examinatorin gemeinsam erteilt. In den Fächern
 mit verschiedenen Prüfungsarten wird die Schlussnote gemittelt und gegebenenfalls
 gerundet.
 3 Die Punktzahl ist die Summe der Noten in den neun Fächern. Die Noten in den
+
 Fächern zweite Landessprache, dritte Sprache, Mathematik, Bildnerisches Gestalten,
 Musik und im Ergänzungsfach zählen doppelt. Die Noten im Fach Erstsprache, im
 Bereich Naturwissenschaften, im Bereich Geistes- und Sozialwissenschaften, im
 Schwerpunktfach sowie im Grundlagenfach, das auf erweitertem Niveau gewählt
 wurde, zählen dreifach.
-
 Art. 22
 
 Bestehensnormen
 
 1 Die Prüfung ist bestanden, wenn der Kandidat oder die Kandidatin:
+
+14
+15
+
+8
 
 a.
 
@@ -613,12 +642,16 @@ b.
 zwischen 92 und 114.5 Punkten erreicht, in höchstens drei Fächern ungenügend ist und die Summe der Punkte aus allen Notenabweichungen von 4
 nach unten höchstens 7 Punkte beträgt.
 
+Eingefügt durch Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 363).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 363).
+
+Schweizerische Maturitätsprüfung
+
+413.12
+
 2 Die Prüfung ist nicht bestanden, wenn der Kandidat oder die Kandidatin:
-
-13
-14
-
-8
 
 a.
 
@@ -627,15 +660,6 @@ die in Absatz 1 erwähnten Bedingungen nicht erfüllt;
 b.
 
 ohne rechtzeitige Angabe triftiger Gründe der Prüfung fernbleibt;
-
-Eingefügt durch Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-363).
-Eingefügt durch Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-363).
-
-Schweizerische Maturitätsprüfung
-
-413.12
 
 c.
 
@@ -652,7 +676,8 @@ Sanktionen
 
 1 Das Mitbringen und die Benützung unerlaubter Hilfsmittel sowie andere Unred-
 
-lichkeiten haben die sofortige Zurückweisung von der Prüfung zur Folge. Die Zurückweisung wird dem Kandidaten oder der Kandidatin durch den Sessionspräsidenten oder die Sessionspräsidentin eröffnet. In diesem Falle gilt die Prüfung als
+lichkeiten haben die sofortige Zurückweisung von der Prüfung zur Folge. Die
+Zurückweisung wird dem Kandidaten oder der Kandidatin durch den Sessionspräsidenten oder die Sessionspräsidentin eröffnet. In diesem Falle gilt die Prüfung als
 nicht bestanden.
 2 In besonders schweren Fällen kann die Kommission den Ausschluss der fehlbaren
 
@@ -667,9 +692,9 @@ Prüfungsentscheid
 1 Examinator oder Examinatorin und Experte oder Expertin bestätigen schriftlich die
 
 Richtigkeit der gesetzten Noten.
-2 Im Anschluss an die Teil- oder Gesamtprüfung werden die Noten durch den Ex-
+2 Im Anschluss an die Teil- oder Gesamtprüfung werden die Noten durch den Exper-
 
-perten oder die Expertin und den Sessionspräsidenten oder die Sessionspräsidentin
+ten oder die Expertin und den Sessionspräsidenten oder die Sessionspräsidentin
 ratifiziert. Auch wird in jedem einzelnen Fall festgestellt, ob die Prüfung bestanden
 ist oder nicht.
 3 Der Sessionspräsident oder die Sessionspräsidentin spricht die Reifeerklärung aus.
@@ -702,6 +727,12 @@ e.
 
 gegebenenfalls den Vermerk «Zweisprachige Matur» mit Angabe der zweiten Sprache;
 
+9
+
+413.12
+
+Mittelschule
+
 f.
 
 die Unterschrift des Präsidenten oder der Präsidentin der Schweizerischen
@@ -710,12 +741,6 @@ Maturitätskommission und des Präsidenten oder der Präsidentin der Prüfungsse
 g.
 
 einen Hinweis auf die vorliegende Verordnung.
-
-9
-
-413.12
-
-Mittelschule
 
 2 Die Noten der ersten Teilprüfung und die Noten nicht bestandener Prüfungen wer-
 
@@ -729,6 +754,7 @@ Wiederholung der Prüfung
 
 Wiederholung können das Schwerpunkt- und das Ergänzungsfach ersetzt werden.
 2 Innerhalb von zwei Jahren nach einem ersten Misserfolg werden die Prüfungen in
+
 jenen Fächern erlassen, in denen mindestens die Note 5 erreicht wurde. Bei Fächern
 mit Noten unter 4 müssen und bei Fächern mit Note 4 oder 4,5 können die Prüfungen wiederholt werden. Die Note des letzten Prüfungsversuchs zählt.
 3 Bei einer Prüfungswiederholung sind die Anmelde- und Prüfungsgebühr (Art. 7)
@@ -749,33 +775,27 @@ Art. 28
 
 fungen durchführen. Diese stehen insbesondere Absolventinnen und Absolventen
 von ausländischen Maturitäten und von Berufsmaturitäten offen.
-2 Art und Anzahl der zu prüfenden Fächer richten sich nach den besonderen Regelungen der zuständigen Organe.
+2 Art und Anzahl der zu prüfenden Fächer richten sich nach den besonderen Rege-
 
-4. Kapitel: Beschwerdeverfahren
-Art. 29
-1 Die Kandidaten und Kandidatinnen können gegen Verfügungen der Kommission
-
-beim Eidgenössischen Departement des Innern Beschwerde führen.
-2 Für
-
-das Beschwerdeverfahren finden die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dez. 196815 Anwendung.
-
-15
+lungen der zuständigen Organe.
 
 10
-
-SR 172.021
 
 Schweizerische Maturitätsprüfung
 
 413.12
+
+4. Kapitel: Beschwerdeverfahren
+Art. 2916
+Das Beschwerdeverfahren gegen Verfügungen der Kommission richtet sich nach
+den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 5. Kapitel: Schlussbestimmungen
 Art. 30
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Dezember 197316 über die eidgenössischen Maturitätsprüfungen wird aufgehoben.
+Die Verordnung vom 17. Dezember 197317 über die eidgenössischen Maturitätsprüfungen wird aufgehoben.
 Art. 31
 
 Übergangsbestimmungen
@@ -786,7 +806,8 @@ Art. 31
 nach altem Recht abschliessen. Dabei gilt:
 a.
 
-die schriftlichen Prüfungen der Maturitätstypen A, B, D und E in der zweiten und dritten Landessprache, in Englisch, Russisch und Spanisch sowie in
+die schriftlichen Prüfungen der Maturitätstypen A, B, D und E in der zweiten
+und dritten Landessprache, in Englisch, Russisch und Spanisch sowie in
 Mathematik werden nach den Zielen, Inhalten und Verfahren durchgeführt
 und bewertet, wie sie in den Richtlinien für das normale Niveau festgelegt
 sind;
@@ -795,12 +816,12 @@ b.
 
 die schriftlichen Prüfungen des Maturitätstypus C in Mathematik werden
 nach den Zielen, Inhalten und Verfahren durchgeführt und bewertet, wie sie
-in den Richtlinien für das erweiterte Niveau festgelegt sind.17
+in den Richtlinien für das erweiterte Niveau festgelegt sind.18
 
 3 Die Kommission kann die volle Liste der in Artikel 14 Absätze 3 und 4 erwähnten
+
 Schwerpunkt- und Ergänzungsfächer schrittweise zur Wahl anbieten. Die zur Wahl
 stehenden Fächer sind in den Richtlinien festzuhalten.
-
 Art. 32
 
 Inkrafttreten
@@ -808,11 +829,15 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 16
-17
 
+17
+18
+
+Fassung gemäss Ziff. II 27 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 [AS 1974 196, 1982 2274, 1986 949, 1990 691]
-Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-363).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 363).
 
 11
 
