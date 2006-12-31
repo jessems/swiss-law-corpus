@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "220.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "1999-10-05"
-source: "https://www.lexfind.ch/tolv/48660/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9186"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ ALLGEMEINES 3
 
 Art.
 
-14
+1 4
 
 Betreibungs- und Konkurskreis
 
@@ -36,7 +36,7 @@ gewährleistet, kann die Aufsichtsbehörde die Zusammenlegung der Führung und V
 anderen Betreibungs- oder Konkursamtes anordnen.
 Art.
 
-25
+2 5
 
 Betreibungs- und Konkursbeamter/ -beamtin
 
@@ -54,15 +54,15 @@ wählbar.
 Stellvertretung.
 Art.
 
-36
+3 6
 
 Art.
 
-47
+4 7
 
 Art.
 
-58
+5 8
 
 Dienstverhältnis
 
@@ -83,9 +83,9 @@ Entschädigung
 9 Richten die Kreise beziehungsweise die Bezirke den Amtspersonen eine feste Besoldung aus, so fallen die
 
 Gebühren für die Schuld- und Konkursbetreibung in die Kreis- beziehungsweise Bezirkskasse.
-10 Fallen die Gebühren für die Schuld- und Konkursbetreibung den Amtspersonen zu, sind die Kreise
-beziehungsweise Bezirke gehalten, ihnen zusätzlich ein angemessenes Wartgeld beziehungsweise Zuschläge für die
-einzelnen Verfahren zu bezahlen.
+10 Fallen die Gebühren für die Schuld- und Konkursbetreibung den Amtspersonen zu, sind die Kreise beziehungsweise
+Bezirke gehalten, ihnen zusätzlich ein angemessenes Wartgeld beziehungsweise Zuschläge für die einzelnen Verfahren
+zu bezahlen.
 2
 
 3 Die Aufsichtsbehörde kann Richtlinien über Art und Höhe der Entschädigungen aufstellen und im Falle von Absatz 2
@@ -430,9 +430,10 @@ a) als Aufsichtsbehörde
 1 Beschwerden gemäss Artikel 17 des Bundesgesetzes 32 sowie Gesuche und Anzeigen sind schriftlich einzureichen.
 2 Die Aufsichtsbehörde holt die erforderlichen Vernehmlassungen ein und klärt den Sachverhalt von Amtes wegen ab.
 3 Ein Parteivortritt findet nicht statt.
-4 Im übrigen sind die Bestimmungen über das kantonale Verfahren in Verwaltungssachen 33 gemäss Artikel 3 ff. VVG
+4
 
-sinngemäss anwendbar.
+33 Im übrigen sind die Bestimmungen über das kantonale Verfahren in Verwaltungssachen sinngemäss anwendbar.
+
 Art.
 
 23
@@ -445,9 +446,10 @@ b) als Disziplinarbehörde
 
 mündliche Verhandlung durchzuführen.
 4 Der Disziplinarentscheid wird unter Angabe des Sachverhaltes und der wesentlichen Erwägungen schriftlich eröffnet.
-5 Im übrigen sind die Bestimmungen über das kantonale Verfahren in Verwaltungssachen 34 gemäss Artikel 3 ff. VVG
+5
 
-sinngemäss anwendbar.
+34 Im übrigen sind die Bestimmungen über das kantonale Verfahren in Verwaltungssachen sinngemäss anwendbar.
+
 Art.
 
 24
@@ -501,20 +503,22 @@ im Sinne von Artikel 80 des Bundesgesetzes gleichgestellt:
 1.
 
 vollstreckbare Entscheide und Verfügungen der zuständigen Behörden des Kantons, seiner Bezirke, Kreise und
-Gemeinden sowie der Körperschaften und selbständigen Anstalten des kantonalen öffentlichen Rechts
-über öffentlich-rechtliche Ansprüche;
+Gemeinden sowie der Körperschaften und selbständigen Anstalten des kantonalen öffentlichen Rechts über
+öffentlich-rechtliche Ansprüche;
 
 2.
 
 vollstreckbare Entscheide und Verfügungen natürlicher Personen sowie der in Formen des Zivilrechts organisierten
 juristischen Personen und Personengesellschaften, soweit sie im Rahmen übertragener Verwaltungsaufgaben
-
 über öffentlich-rechtliche Ansprüche verfügen;
+
 3.
-Art.
 
 Entscheide und Verfügungen der zuständigen Behörden anderer Kantone über öffentlich-rechtliche Ansprüche
 gemäss interkantonaler Übereinkommen.
+
+Art.
+
 28
 
 Depositenanstalt
@@ -543,7 +547,8 @@ Betreibungsbeamtin.
 2 Liegen Ausstandsgründe gemäss Artikel 10 des Bundesgesetzes 41 vor, so bezeichnet die kantonale Aufsichtsbehörde
 
 das zuständige Betreibungsamt.
-Gehen Pfändungsbegehren gegen Gemeinden ein, so ist dem kantonalen Gemeindeinspektorat durch das
+3 Gehen Pfändungsbegehren gegen Gemeinden ein, so ist dem kantonalen Gemeindeinspektorat 42 durch das
+
 Betreibungsamt Mitteilung zu erstatten.
 Art.
 
@@ -560,7 +565,9 @@ Art.
 Aufbewahrung der Akten
 
 1 Die Betreibungs- und Konkursämter sind verpflichtet, die nicht mehr benötigten Akten ordnungsgemäss zu archivieren.
-2 42 Die Kreise und die Bezirke haben hiefür die geeigneten Räumlichkeiten zur Verfügung zu stellen.
+2
+
+43 Die Kreise und die Bezirke haben hiefür die geeigneten Räumlichkeiten zur Verfügung zu stellen.
 
 VI.
 Art.
@@ -573,18 +580,18 @@ Aufhebung bisherigen Rechtes
 Die nachfolgenden grossrätlichen Erlasse werden aufgehoben:
 1.
 
-Ausführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs vom 23. November 1954 43 ;
+Ausführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs vom 23. November 1954 44 ;
 
 2.
 
 Vollzugsbestimmungen zu Artikel 4 des Bundesgesetzes vom 4. Dezember 1947 über die Schuldbetreibung gegen
-Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts vom 23. Mai 1950 44 .
+Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts vom 23. Mai 1950 45 .
 
 Art.
 
 34
 
-Amtsdauer der Betreibungs- und Konkursbeamten/-beamtinnen
+Amtsdauer der Betreibungs- und Konkursbeamten/ -beamtinnen
 
 1 Ab 1. Januar 1997 beginnt für alle Amtspersonen eine neue Amtsdauer von zwei Jahren.
 2 Soweit die bisherigen Amtsinhaber und Amtsinhaberinnen für die neue Amtsperiode von 1997/98 nicht oder nur für
@@ -617,8 +624,8 @@ Art.
 
 Inkrafttreten
 
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 45 dieser Verordnung nach der Genehmigung durch den
-Bund 46 .
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 46 dieser Verordnung nach der Genehmigung durch den
+Bund 47 .
 Endnoten
 1
 
@@ -751,11 +758,13 @@ SR 281.1
 
 33
 
-BR 370.500
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5015; am 1. Januar 2007 in Kraft getreten.
 
 34
 
-BR 370.500
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5015; am 1. Januar 2007 in Kraft getreten.
 
 35
 
@@ -787,20 +796,24 @@ SR 281.1
 
 42
 
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 1
+Nunmehr Amt für Gemeinden
 
 43
 
-aRB 409; AGS 1975, 875; AGS 1978, 381; AGS 1985, 1573
+Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 1
 
 44
 
-aRB 414
+aRB 409; AGS 1975, 875; AGS 1978, 381; AGS 1985, 1573
 
 45
 
-Mit RB vom 25. November 1996 auf den 1. Januar 1997 in Kraft gesetzt
+aRB 414
 
 46
+
+Mit RB vom 25. November 1996 auf den 1. Januar 1997 in Kraft gesetzt
+
+47
 
 Am 19. November 1996 vom EJPD genehmigt
