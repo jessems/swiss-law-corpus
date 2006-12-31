@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738"
 title: "Bundesgesetz vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz, BGBM)"
 short: "BGBM"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 943.02
 
 (Binnenmarktgesetz, BGBM)
-vom 6. Oktober 1995 (Stand am 20. Juni 2006)
+vom 6. Oktober 1995 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 94 und 951 der Bundesverfassung2,3
@@ -304,10 +304,10 @@ Verletzung der Auskunftspflicht
 
 1 Wer die Auskunftspflicht nach Artikel 8b nicht oder nicht richtig erfüllt, wird mit
 
-Busse bis zu 10 000 Franken bestraft.
+Busse bestraft.19
 2 Die Wettbewerbskommission verfolgt und beurteilt die Verletzung der Auskunfts-
 
-pflicht nach den Verfahrensvorschriften des Bundesgesetzes vom 22. März 197419
+pflicht nach den Verfahrensvorschriften des Bundesgesetzes vom 22. März 197420
 über das Verwaltungsstrafrecht.
 
 15
@@ -315,6 +315,7 @@ pflicht nach den Verfahrensvorschriften des Bundesgesetzes vom 22. März 197419
 17
 18
 19
+20
 
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
 (AS 2006 2363 2366; BBl 2005 465).
@@ -324,6 +325,8 @@ Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
 (AS 2006 2363 2366; BBl 2005 465).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
 (AS 2006 2363 2366; BBl 2005 465).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 SR 313.0
 
 5
@@ -339,17 +342,16 @@ Rechtsschutz
 
 öffentlichen Beschaffungswesens, sind in Form einer anfechtbaren Verfügung zu
 erlassen.
-2 Das kantonale Recht sieht wenigstens ein Rechtsmittel an eine verwaltungsunab-
+2 Das
 
-hängige Behörde vor.20
-2bis Die
+kantonale Recht sieht wenigstens ein Rechtsmittel an eine verwaltungsunabhängige Behörde vor.21
 
-Wettbewerbskommission kann Beschwerde erheben, um feststellen zu
-lassen, ob ein Entscheid den Zugang zum Markt in unzulässiger Weise beschränkt.21
+2bis Die Wettbewerbskommission kann Beschwerde erheben, um feststellen zu
+lassen, ob ein Entscheid den Zugang zum Markt in unzulässiger Weise beschränkt.22
 3 Erweist sich ein Rechtsmittel im Bereich des öffentlichen Beschaffungswesens als
 
 begründet und ist mit der Anbieterin oder dem Anbieter bereits ein Vertrag abgeschlossen worden, so stellt die Rechtsmittelinstanz lediglich fest, inwiefern die
-angefochtene Verfügung das massgebende Recht verletzt.22
+angefochtene Verfügung das massgebende Recht verletzt.23
 4 Für Verfügungen von Organen des Bundes gelten die allgemeinen Bestimmungen
 
 über die Bundesverwaltungsrechtspflege.
@@ -362,7 +364,7 @@ Gutachten und Anhörung der Wettbewerbskommission
 Verwaltungsbehörden sowie Rechtsprechungsorganen Gutachten über die Anwendung dieses Gesetzes erstatten.
 2 Sie kann im Verfahren vor Bundesgericht angehört werden.
 
-Art. 10a23
+Art. 10a24
 
 Veröffentlichung von Empfehlungen, Gutachten, Verfügungen
 und Urteilen
@@ -375,19 +377,19 @@ lichen.
 und Urteile, die in Anwendung dieses Gesetzes ergehen, unaufgefordert und in
 vollständiger Abschrift zu. Die Wettbewerbskommission sammelt diese Verfügungen und Urteile und kann sie periodisch veröffentlichen.
 
-20
 21
 22
 23
+24
 
 6
 
-Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
-(AS 2006 2363 2366; BBl 2005 465).
+Fassung gemäss Anhang Ziff. 138 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
 (AS 2006 2363 2366; BBl 2005 465).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
-(AS 2006 2363 2366; BBl 2005 465).
+Fassung gemäss Anhang Ziff. 138 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
 (AS 2006 2363 2366; BBl 2005 465).
 
@@ -414,11 +416,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:24
+Datum des Inkrafttretens:25
 Artikel 9 Absatz 1: 1. Juli 1998
 alle übrigen Bestimmungen: 1. Juli 1996
 
-24
+25
 
 BRB vom 17. Juni 1996 (AS 1996 1742)
 
