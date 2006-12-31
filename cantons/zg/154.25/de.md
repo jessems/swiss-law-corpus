@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.25"
 title: "Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/113504/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/113506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20961"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ BGS 154.21
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 154.25
 II. Entschädigungen für die einzelnen Tätigkeiten
@@ -132,7 +132,7 @@ Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 10
 Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 154.25
 2
@@ -209,12 +209,11 @@ des anrechenbaren Gehaltes pro Lebensjahr.
 4
 Falls das Ruhegehalt zusammen mit anderen Pensionen aus öffentlichrechtlichen Dienstverhältnissen sowie mit der AHV-Rente das um die Teuerung aufgewertete anrechenbare Gehalt übersteigt, wird es entsprechend gekürzt. Bei Änderung der Verhältnisse ist das Ruhegehalt neu festzulegen.
 5
-Die Witwe eines ehemaligen, vor dem 1. Januar 1983 aus dem Amte
-ausgeschiedenen Mitgliedes des Regierungsrates hat für die Dauer ihres Witwenstandes Anspruch auf eine Witwenrente. Diese beträgt
+Die Witwe eines ehemaligen, vor dem 1. Januar 1983 aus dem Amte ausgeschiedenen Mitgliedes des Regierungsrates hat für die Dauer ihres Witwenstandes Anspruch auf eine Witwenrente. Diese beträgt
 a) im Falle des Todes eines amtierenden Regierungsrates die Hälfte desjenigen Ruhegehaltes, das der Verstorbene bei zurückgelegtem 20. Amtsjahr
 erhalten hätte;
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 154.25
 b) im Falle des Todes eines aus dem Amte ausgeschiedenen Regierungsrates
@@ -222,6 +221,8 @@ die Hälfte desjenigen Ruhegehaltes, das dem Verstorbenen zugestanden
 hat. In diesem Falle ist die Witwe jedoch nur dann anspruchsberechtigt,
 wenn sie schon vor dem Ausscheiden ihres Ehegatten aus dem Amte mit
 ihm verheiratet war.
+Den gleichen Anspruch hat sinngemäss auch die überlebende Partnerin
+oder der überlebende Partner einer eingetragenen Partnerschaft.1)
 Berechnungsgrundlage bildet das Ruhegehalt vor einer allfälligen Kürzung. Die Kürzungsbestimmung findet auf die Witwenrente sinngemäss Anwendung.
 6
 Auf die Ruhegehälter der aus dem Amte ausgeschiedenen Mitglieder des
@@ -246,12 +247,17 @@ Invalidenrente zuzüglich 10 Prozent
 – nach mindestens 12 Amtsjahren bei freiwilligem Rücktritt.
 c) Erfolgte der Rücktritt nach Vollendung des 62. Altersjahres, so besteht unabhängig von der Mindestamtsdauer Anspruch auf eine Rente in Höhe der
 Invalidenrente zuzüglich 10 Prozent.
+3)
+
+6
+
+Fassung gemäss Ziff. III PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
+
+154.25
 d) Der Kanton erstattet der Kasse nach Massgabe der versicherungstechnischen Berechnungen die Ausfälle sowie die Versicherungsleistungen
 zurück, die über die im Pensionskassengesetz vorgesehenen Leistungen
 hinausgehen.
-6
 
-154.25
 IV. Schlussbestimmungen
 § 14
 Inkrafttreten
@@ -278,4 +284,4 @@ GS 23, 773
 2)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
