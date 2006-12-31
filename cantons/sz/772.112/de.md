@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.112"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/85122/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17264"
 format: "pdf-layout"
 ---
@@ -149,31 +149,34 @@ Die Gerätschaften für die Berufsfischerei sind im Anhang festgehalten.
 
 Schonzeiten:
 
-| Forellen | 1. Oktober | bis 25. Dezember |
-|---|---|---|
+Forellen 1. Oktober bis 25. Dezember
+
 | Rötel (Seesaibling) | 1. Oktober | bis 25. Dezember |
-| Albeli | 1. Oktober | bis 25. Dezember |
-| Balchen/Felchen | 15. Oktober | bis 25. Dezember |
+|---|---|---|
+
+Albeli 1. Oktober bis 25. Dezember Balchen/Felchen 15. Oktober bis 25. Dezember
+
 | Edelfisch (sommerlaichender Felchen) | 1. Juli | bis 31. Dezember |
-| Äsche | 15. Februar | bis 30. April |
-| Hecht | 1. März | bis 15. Mai |
-| Zander | 15. April | bis 31. Mai |
+|---|---|---|
+
+Äsche 15. Februar bis 30. April Hecht 1. März bis 15. Mai Zander 15. April bis 31. Mai
 
 ###### § 20[^7] b) Fangmindestmasse
 
 Die nachgenannten Fische müssen, gemessen von der Kopfspitze bis zu den Spitzen der natürlich ausgebreiteten Schwanzflosse, mindestens folgende Längen aufweisen:
 
-| Forellen | 35 cm |
+Forellen 35 cm Rötel 22 cm Albeli 22 cm Balchen/Felchen 30 cm
+
+| Balchen/Felchen im Alpnachersee | 25 cm |
 |---|---|
-| Rötel | 22 cm |
-| Albeli | 22 cm |
-| Balchen/Felchen | 30 cm |
 | Edelfisch (sommerlaichender Felchen) | 30 cm |
-| Äsche | 30 cm |
-| Hecht | 50 cm |
-| Zander | 40 cm |
+
+Äsche 30 cm Hecht 50 cm Zander 40 cm
+
 | Egli (Barsch) | 15 cm |
-| Aal | 50 cm |
+|---|---|
+
+Aal 50 cm
 
 ###### § 21 c) Fangzahlbeschränkung
 
@@ -254,14 +257,14 @@ Aufhebung bisheriger Bestimmungen
 
 <sup>3</sup> Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der Fischereikommission aufgehoben.[^11]
 
-[^1]: GS 19-5 mit Änderungen vom 3. November 1997 (GS 19-223), vom 18. Juni 1998 (GS 19-307), vom 13. Juni 2002 (Abl 2002 2060) und vom 6. Juni 2003 (Abl 2003 1170).
+[^1]: GS 19-5 mit Änderungen vom 3. November 1997 (GS 19-223), vom 18. Juni 1998 (GS 19-307), vom 13. Juni 2002 (GS 20-339), vom 6. Juni 2003 (GS 20-413) und vom 22. Juni 2006 (GS 21-95).
 [^2]: SRSZ 772.111.1.
 [^3]: Fassung vom 13. Juni 2002 (Abs. 3 – 8 neu).
 [^4]: Abs. 5 in der Fassung vom 13. Juni 2002.
 [^5]: Aufgehoben am 13. Juni 2002.
 [^6]: Fassung vom 6. Juni 2003.
-[^7]: Fassung vom 3. November 1997.
+[^7]: Fassung vom 22. Juni 2006.
 [^8]: 7. November 1994.
 [^9]: 15. Dezember 1994.
-[^10]: Änderung vom 18. Juni 1998 ist am 1. Dezember 1998; vom 13. Juni 2002 am 1. Januar 2003 (Abl 2002 2060) und vom 6. Juni 2003 am 1. August 2003 (Abl 2003 170) in Kraft getreten.
+[^10]: Änderung vom 18. Juni 1998 sind am 1. Dezember 1998; vom 13. Juni 2002 am 1. Januar 2003 (Abl 2002 2060), vom 6. Juni 2003 am 1. August 2003 (Abl 2003 170) und vom 22. Juni 2006 am 1. Januar 2007 (Abl 2006 2042) in Kraft getreten.
 [^11]: GS 17-333.
