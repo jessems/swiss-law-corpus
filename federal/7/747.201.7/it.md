@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Ordinanza del 14 marzo 1994 concernente la costruzione e l'esercizio dei battelli e degli impianti per il trasporto professionale di viaggiatori (Ordinanza sulla costruzione dei battelli, OCB)"
 short: "OCB"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20001001-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di navigazione
 747.201.7
 
 (Ordinanza sulla costruzione dei battelli, OCB)
-del 14 marzo 1994 (Stato 29 agosto 2000)
+del 14 marzo 1994 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 56 della legge federale del 3 ottobre 19751 sulla navigazione interna;
@@ -53,13 +53,12 @@ Art. 3
 
 Vigilanza
 
-1 Autorità di vigilanza per le imprese pubbliche di navigazione è l'Ufficio federale
+1 Autorità di vigilanza per le imprese pubbliche di navigazione è l’Ufficio federale
 
 dei trasporti (Ufficio federale).
 2 Autorità di vigilanza per le imprese di navigazione che non sono titolari di una
 
 concessione federale sono le autorità cantonali competenti.
-
 RU 1994 1011
 1
 RS 747.201
@@ -72,28 +71,28 @@ di viaggiatori, in vigore dal 1° gen. 1999 (RS 744.11).
 1
 
 747.201.7
-
 Art. 4
 
 Navigazione interna
 
 Emolumenti
 
-L'Ufficio federale riscuote emolumenti giusta l'ordinanza del 1° luglio 19874 sugli
-emolumenti relativi ai compiti dell'Ufficio federale dei trasporti.
+L’Ufficio federale riscuote emolumenti giusta l’ordinanza del 1° luglio 19874 sugli
+emolumenti relativi ai compiti dell’Ufficio federale dei trasporti.
 Art. 5
 
 Norme di diligenza
 
-1 La pianificazione, il calcolo e la costruzione dei battelli e delle installazioni devo-
+1 La pianificazione, il calcolo e la costruzione dei battelli e delle installazioni devono
 
-no essere eseguiti secondo le norme tecniche riconosciute e sotto la direzione di specialisti.
+essere eseguiti secondo le norme tecniche riconosciute e sotto la direzione di specialisti.
 2 Sono considerate norme tecniche riconosciute segnatamente le prescrizioni con-
 
 cernenti la costruzione di battelli promulgate da società di classificazione riconosciute nonché le norme internazionali che interessano la costruzione di battelli. In
-caso di imprecisioni e di dubbi, decide l'Ufficio federale.
-3 I pezzi dei battelli e delle installazioni devono garantire un esercizio sicuro ed essere costruiti in modo da permettere la manutenzione e i controlli.
-4 Per i pezzi d'importanza essenziale per la sicurezza occorre poter dimostrare che i
+caso di imprecisioni e di dubbi, decide l’Ufficio federale.
+3 I pezzi dei battelli e delle installazioni devono garantire un esercizio sicuro ed
+essere costruiti in modo da permettere la manutenzione e i controlli.
+4 Per i pezzi d’importanza essenziale per la sicurezza occorre poter dimostrare che i
 
 materiali utilizzati hanno le caratteristiche necessarie per il buon funzionamento.
 Art. 6
@@ -102,7 +101,7 @@ Considerazione di altri interessi
 
 1 Nella pianificazione, costruzione e manutenzione delle installazioni occorre tener
 
-conto delle esigenze della pianificazione del territorio, della protezione dell'ambiente, nonché della protezione della natura e del paesaggio.
+conto delle esigenze della pianificazione del territorio, della protezione dell’ambiente, nonché della protezione della natura e del paesaggio.
 2 Nella pianificazione e nella costruzione di battelli e installazioni occorre conside-
 
 rare adeguatamente le esigenze degli handicappati.
@@ -110,41 +109,44 @@ Art. 7
 
 Prescrizioni completive
 
-Per quanto la presente ordinanza e le sue disposizioni d'esecuzione non contemplino
+Per quanto la presente ordinanza e le sue disposizioni d’esecuzione non contemplino
 prescrizioni contrarie, sono applicabili:
 
 4
 
 5
+
 6
-7
 
 2
 
 a.
 
-per la costruzione, l'esercizio e la manutenzione delle parti elettriche dei battelli e delle installazioni, la legislazione federale sull'elettricità, in particolare
-l'ordinanza del 6 settembre 19895 concernente gli impianti elettrici a bassa
+per la costruzione, l’esercizio e la manutenzione delle parti elettriche dei battelli e delle installazioni, la legislazione federale sull’elettricità, in particolare
+l’ordinanza del 6 settembre 19895 concernente gli impianti elettrici a bassa
 tensione (O sugli impianti a bassa tensione OIBT);
 
 b.
 
-per le caldaie a vapore, per analogia l'ordinanza del 9 aprile 19256 concernente l'impianto e l'esercizio dei generatori di vapore e dei recipienti di vapore;
+per le caldaie a vapore, per analogia l’ordinanza del 9 aprile 19256 concernente l’impianto e l’esercizio dei generatori di vapore e dei recipienti di
+vapore;
 
-c.
-
-per le installazioni ad aria compressa, per analogia l'ordinanza del 19 marzo
-19387 concernente l'impianto e l'esercizio dei recipienti a pressione;
-[RU 1987 1052 1795, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 n. I3
-470 art. 55 cpv. 3. RU 1999 754 all. n. 1]. Vedi ora l’O del 25 nov. 1998 sugli
-emolumenti dell’UFT (RS 742.102).
-RS 734.27
+[RU 1987 1052 1795, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 n. I 3 470
+art. 55 cpv. 3. RU 1999 754 all. n. 1]. Vedi ora l’O del 25 nov. 1998 sugli emolumenti
+dell’UFT (RS 742.102).
+[RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4,
+1999 704 n. II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001
+concernente gli impianti elettrici a bassa tensione (RS 734.27).
 RS 832.312.11
-RS 747.312.12
 
 Costruzione dei battelli
 
 747.201.7
+
+c.
+
+per le installazioni ad aria compressa, per analogia l’ordinanza del 19 marzo
+19387 concernente l’impianto e l’esercizio dei recipienti a pressione;
 
 d.
 
@@ -163,59 +165,61 @@ Art. 8
 
 Deroghe alle prescrizioni
 
-1 In casi eccezionali l'autorità competente può ordinare misure che derogano alla
+1 In casi eccezionali l’autorità competente può ordinare misure che derogano alla
 
 presente ordinanza per evitare che persone o cose siano esposte a pericoli.
-2 In casi eccezionali può autorizzare deroghe quando vi siano condizioni d'esercizio
+2 In casi eccezionali può autorizzare deroghe quando vi siano condizioni d’esercizio
 
 semplici o nuove conoscenze tecniche e sia garantito il medesimo livello di sicurezza.
-3 In singoli casi può autorizzare per scopi speciali l'impiego di battelli che non sod-
+3 In singoli casi può autorizzare per scopi speciali l’impiego di battelli che non sod-
 
 disfano le prescrizioni della presente ordinanza, se ciò consente di evitare un onere
-sproporzionato. La sicurezza dei passeggeri e dell'equipaggio a bordo dev'essere garantita.
+sproporzionato. La sicurezza dei passeggeri e dell’equipaggio a bordo dev’essere
+garantita.
 Art. 9
 
 Riconoscimento di altri attestati
 
-L'autorità competente può rinunciare del tutto o parzialmente all'ispezione di singoli
-elementi di costruzione o del materiale di costruzione utilizzato se è esibito un attestato valido rilasciato da un'autorità svizzera o straniera o da un servizio d'ispezione
+L’autorità competente può rinunciare del tutto o parzialmente all’ispezione di singoli
+elementi di costruzione o del materiale di costruzione utilizzato se è esibito un attestato valido rilasciato da un’autorità svizzera o straniera o da un servizio d’ispezione
 o di omologazione riconosciuto.
 Art. 10
 
 Sorveglianza
 
-L'autorità competente sorveglia la costruzione, l'esercizio e la manutenzione dei
+L’autorità competente sorveglia la costruzione, l’esercizio e la manutenzione dei
 battelli e delle installazioni.
 Art. 11
 
 Collaborazione
 
 Le imprese di navigazione sono tenute a fornire in ogni momento ai rappresentanti
-dell'autorità competente informazioni, a garantir loro il trasporto gratuito e il libero
-accesso ai battelli e alle installazioni nonché a coudiuvarli gratuitamente nelle loro
+dell’autorità competente informazioni, a garantir loro il trasporto gratuito e il libero
+accesso ai battelli e alle installazioni nonché a coadiuvarli gratuitamente nelle loro
 ispezioni.
+
+7
+8
+9
+10
+
+RS 832.312.12
+RS 747.201.3
+[RU 1962 942, 1997 2779 n. II 40. RU 2001 267 art. 32 lett. i]
+RS 747.201.1
+
+3
+
+747.201.7
 Art. 12
+
+Navigazione interna
 
 Responsabilità delle imprese di navigazione
 
 Le imprese di navigazione provvedono affinché la costruzione dei battelli e delle
 installazioni nonché il loro esercizio e la loro manutenzione siano conformi alle prescrizioni.
-
-8
-9
-10
-
-RS 747.201.3
-RS 720.1
-RS 747.202.1
-
-3
-
-747.201.7
-
 Art. 13
-
-Navigazione interna
 
 Organizzazione d’esercizio
 
@@ -224,39 +228,31 @@ pubblica di navigazione nonché allo stato tecnico dei battelli e delle installa
 deve inoltre garantire la manutenzione.
 Art. 14
 
-Prescrizioni d'esercizio
+Prescrizioni d’esercizio
 
-Le imprese pubbliche di navigazione emanano le necessarie prescrizioni d'esercizio.
+Le imprese pubbliche di navigazione emanano le necessarie prescrizioni d’esercizio.
 Art. 15
 
 Obbligo di notifica delle imprese pubbliche di navigazione
 
-1 Le imprese pubbliche di navigazione presentano regolarmente all'Ufficio federale
+1 Le imprese pubbliche di navigazione presentano regolarmente all’Ufficio federale
 
-un rapporto sullo stato dei loro battelli e delle loro installazioni. Il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni11 (Dipartimento) emana prescrizioni sul genere, sull'ampiezza e sullo scadenzario delle notificazioni da trasmettere.
-2 Per il rimanente si applica l’ordinanza del 28 giugno 200012 concernente le inchieste sugli infortuni.13
+un rapporto sullo stato dei loro battelli e delle loro installazioni. Il Dipartimento
+federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni11 (Dipartimento) emana prescrizioni sul genere, sull’ampiezza e sullo scadenzario delle notificazioni da trasmettere.
+2 Per il rimanente si applica l’ordinanza del 28 giugno 200012 concernente le inchie-
+
+ste sugli infortuni.13
 
 Capitolo 2: Approvazione dei piani
 Art. 1614
 
 Installazioni per la navigazione
 
-Le disposizioni della legge federale del 20 dicembre 195715 e dell’ordinanza del
-2 febbraio 200016 sulla procedura d’approvazione dei piani di impianti ferroviari
-sono applicabili per analogia alla procedura d’approvazione dei piani relativi alle
-costruzioni e installazioni che servono esclusivamente o prevalentemente all’esercizio di un’impresa pubblica di navigazione e alle costruzioni e installazioni di terzi
-(impianti accessori).
-Art. 17
-
-Battelli
-
-1 I battelli possono essere costruiti, trasformati o rinnovati soltanto quando l'autorità
-
-competente ha approvato i piani e i calcoli.
-2 Qualora occorra acquistare battelli già esistenti, i relativi piani e calcoli devono
-
-essere approvati dall'autorità competente.
-3 L'autorità competente può esigere documenti supplementari.
+Le disposizioni della legge federale del 20 dicembre 1957 sulle ferrovie e
+dell’ordinanza del 2 febbraio 200015 sulla procedura d’approvazione dei piani di
+impianti ferroviari sono applicabili per analogia alla procedura d’approvazione dei
+piani relativi alle costruzioni e installazioni che servono esclusivamente o prevalentemente all’esercizio di un’impresa pubblica di navigazione e alle costruzioni e
+installazioni di terzi (impianti accessori).
 
 11
 12
@@ -264,7 +260,6 @@ essere approvati dall'autorità competente.
 14
 
 15
-16
 
 4
 
@@ -272,23 +267,33 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 RS 742.161
 Nuovo testo giusta il n. II 4 dell’all. all’O del 28 giu. 2000 concernente le inchieste sugli
 infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
-Nuovo testo giusta il n. II 5 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
-RS 742.101
+Nuovo testo giusta il n. II 5 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 RS 742.142.1
 
 Costruzione dei battelli
 
+Art. 17
+
 747.201.7
 
+Battelli
+
+1 I battelli possono essere costruiti, trasformati o rinnovati soltanto quando l’autorità
+
+competente ha approvato i piani e i calcoli.
+2 Qualora occorra acquistare battelli già esistenti, i relativi piani e calcoli devono
+
+essere approvati dall’autorità competente.
+3 L’autorità competente può esigere documenti supplementari.
 4 Per battelli, elementi di costruzione e oggetti dell’attrezzatura che sono utilizzati
 
-più volte nello stesso modo e per la medesima funzione l'autorità competente può
-semplificare la procedura d'approvazione dei piani.
+più volte nello stesso modo e per la medesima funzione l’autorità competente può
+semplificare la procedura d’approvazione dei piani.
 
 Capitolo 3: Autorizzazione d’esercizio
-Art. 1817
+Art. 1816
 
 Principio
 
@@ -301,21 +306,37 @@ Battelli
 1 Per i battelli la licenza di navigazione vale quale autorizzazione.
 2 I battelli senza licenza di navigazione possono essere impiegati soltanto per corse
 
-di prova. Le corse di prova devono essere autorizzate dall'autorità competente. A
-bordo possono trovarsi soltanto persone che partecipano direttamente alla costruzione o alla prova. L'autorità competente può vincolare l'autorizzazione per corse di
+di prova. Le corse di prova devono essere autorizzate dall’autorità competente. A
+bordo possono trovarsi soltanto persone che partecipano direttamente alla costruzione o alla prova. L’autorità competente può vincolare l’autorizzazione per corse di
 prova ad altre condizioni.
-3 L'ispezione d'ammissione, necessaria in virtù dell'articolo 96 dell'ordinanza dell'8
+3 L’ispezione
 
-novembre 197818 sulla navigazione interna ai fini del rilascio della licenza di navigazione, deve dimostrare che il battello soddisfa le esigenze della presente ordinanza
-e delle disposizioni d'esecuzione.
+d’ammissione, necessaria in virtù dell’articolo 96 dell’ordinanza
+dell’8 novembre 197817 sulla navigazione interna ai fini del rilascio della licenza di
+navigazione, deve dimostrare che il battello soddisfa le esigenze della presente ordinanza e delle disposizioni d’esecuzione.
 Art. 20
 
 Installazioni per la navigazione
 
-Effettuato il collaudo delle installazioni, l'Ufficio federale rilascia l'autorizzazione
-d'esercizio per le installazioni. Essa può essere vincolata a condizioni. Il collaudo
+Effettuato il collaudo delle installazioni, l’Ufficio federale rilascia l’autorizzazione
+d’esercizio per le installazioni. Essa può essere vincolata a condizioni. Il collaudo
 può comprendere una prova pratica.
+
+16
+
+17
+
+Nuovo testo giusta il n. II 5 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+RS 747.201.1
+
+5
+
+747.201.7
 Art. 21
+
+Navigazione interna
 
 Trasformazioni
 
@@ -323,21 +344,6 @@ Trasformazioni
 
 nata una nuova prova dei battelli e delle installazioni.
 2 Se del caso, la licenza di navigazione dovrà essere adeguata.
-
-17
-
-18
-
-Nuovo testo giusta il n. II 5 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
-RS 747.201.1
-
-5
-
-747.201.7
-
-Navigazione interna
 
 Capitolo 4: Costruzione ed attrezzatura dei battelli
 Sezione 1: Requisiti per la costruzione dei battelli
@@ -352,19 +358,19 @@ prevedibili e che siano rispettate le disposizioni in materia di protezione dell
 2 Il genere e le dimensioni dei battelli devono essere in sintonia con le condizioni
 
 locali e d’esercizio. Il Dipartimento suddivide le acque in zone.
-3 L'autorità competente può esigere che sia fornita la prova della sicurezza d'eserci-
+3 L’autorità competente può esigere che sia fornita la prova della sicurezza d’eserci-
 
-zio e dell'idoneità di elementi di costruzione e di oggetti dell'attrezzatura. Può esigere documenti attestanti le caratteristiche e la qualità dei materiali di costruzione.
+zio e dell’idoneità di elementi di costruzione e di oggetti dell’attrezzatura. Può esigere documenti attestanti le caratteristiche e la qualità dei materiali di costruzione.
 Art. 23
 
 Carico
 
-1 L'autorità competente stabilisce il numero massimo di passeggeri e il carico mas-
+1 L’autorità competente stabilisce il numero massimo di passeggeri e il carico mas-
 
 simo in tonnellate, tenendo conto del genere del battello, della stabilità, del francobordo, della distanza di sicurezza e della galleggiabilità in caso di falla.
-2 Su singoli battelli si può, con l'autorizzazione dell'autorità competente, contare tre
+2 Su singoli battelli si può, con l’autorizzazione dell’autorità competente, contare tre
 
-bambini di età inferiore a dodici anni come due adulti. L'autorità competente stabilisce di quanto può essere superato il numero massimo di passeggeri, considerando la
+bambini di età inferiore a dodici anni come due adulti. L’autorità competente stabilisce di quanto può essere superato il numero massimo di passeggeri, considerando la
 galleggiabilità in caso di falla, la stabilità, il francobordo e la distanza di sicurezza,
 nonché lo stato generale del battello. Il numero massimo di passeggeri non deve in
 nessun caso essere superato di più del 20 per cento.
@@ -372,9 +378,9 @@ Art. 24
 
 Stabilità
 
-1 La sufficiente stabilità del battello intatto (stabilità battello intatto) deve essere di-
+1 La sufficiente stabilità del battello intatto (stabilità battello intatto) deve essere
 
-mostrata notificando:
+dimostrata notificando:
 a.
 
 il momento di sbandamento dovuto allo spostamento laterale di persone;
@@ -385,33 +391,34 @@ il momento di sbandamento dovuto alla forza laterale del vento;
 
 c.
 
-il momento di sbandamento dovuto alla forza centrifuga in seguito all'evoluzione del battello.
+il momento di sbandamento dovuto alla forza centrifuga in seguito all’evoluzione del battello.
 
 2 La sufficiente stabilità del battello in caso di falla (stabilità in caso di falla) deve
 
-essere dimostrata per tutti gli stadi d'invasione compreso lo stadio finale.
+essere dimostrata per tutti gli stadi d’invasione compreso lo stadio finale.
+
+6
+
+Costruzione dei battelli
+
 Art. 25
+
+747.201.7
 
 Francobordo e distanza di sicurezza
 
 1 Il francobordo e la distanza di sicurezza risultano dal francobordo residuo, rispetti-
 
-vamente dalla distanza di sicurezza residua, e dall'immersione laterale dovuta a
+vamente dalla distanza di sicurezza residua, e dall’immersione laterale dovuta a
 sbandamento.
-2 Il francobordo residuo del battello carico e soggetto a sbandamento dev'essere su-
+2 Il francobordo residuo del battello carico e soggetto a sbandamento dev’essere
 
-periore a 0,20 m; la distanza di sicurezza residua del battello carico e soggetto a
-6
-
-Costruzione dei battelli
-
-747.201.7
-
+superiore a 0,20 m; la distanza di sicurezza residua del battello carico e soggetto a
 sbandamento dev’essere superiore a 0,20 m per i battelli con il ponte completamente
 coperto e superiore a 0,30 m per battelli in cui il ponte manca del tutto o parzialmente.
 3 Il francobordo minimo e la distanza di sicurezza minima di un battello dipendono
-dalla regione di navigazione (zona) in cui il battello naviga.
 
+dalla regione di navigazione (zona) in cui il battello naviga.
 Art. 26
 
 Galleggiabilità in caso di falla
@@ -419,23 +426,24 @@ Galleggiabilità in caso di falla
 1 Per ogni battello occorre dimostrare la galleggiabilità in caso di falla. Essa è dimo-
 
 strata se le prescrizioni concernenti la stabilità in caso di falla sono soddisfatte e se
-durante tutti gli stadi d'invasione, compreso lo stadio finale, il limite d'immersione
+durante tutti gli stadi d’invasione, compreso lo stadio finale, il limite d’immersione
 non è superato.
 2 Quale linea di sovrimmersione si considera una linea tracciata sul fasciame esterno
 
 del battello che unisce la prua e la poppa passando almeno 100 mm sotto il punto
-d'intersezione tra il fasciame e la superficie superiore del ponte delle paratie e almeno 100 mm sotto il punto più profondo in cui il fasciame esterno non è più impermeabile.
-3 Si considera caso di falla un'inondazione parziale del battello, la cui ampiezza di-
+d’intersezione tra il fasciame e la superficie superiore del ponte delle paratie e almeno 100 mm sotto il punto più profondo in cui il fasciame esterno non è più impermeabile.
+3 Si considera caso di falla un’inondazione parziale del battello, la cui ampiezza
 
-pende dalla classe del battello.
+dipende dalla classe del battello.
 Art. 27
 
 Paratie
 
-1 Ogni battello dev'essere provvisto di una paratia di collisione stagna.
-2 I battelli con una lunghezza superiore a 20 m alla linea d'acqua di costruzione de-
+1 Ogni battello dev’essere provvisto di una paratia di collisione stagna.
+2 I battelli con una lunghezza superiore a 20 m alla linea d’acqua di costruzione
 
-vono essere muniti di una paratia stagna a debita distanza dalla perpendicolare posteriore.
+devono essere muniti di una paratia stagna a debita distanza dalla perpendicolare
+posteriore.
 3 Occorre inoltre montare paratie stagne supplementari il cui numero e la cui posi-
 
 zione nel battello risultano dai requisiti della galleggiabilità in caso di falla.
@@ -443,13 +451,19 @@ Art. 28
 
 Posto del timoniere
 
-1 Il posto del timoniere dev'essere installato e costruito in modo da garantire una
+1 Il posto del timoniere dev’essere installato e costruito in modo da garantire una
 
 guida sicura del battello e una sufficiente visibilità sul percorso da seguire e sulle
 installazioni necessarie per approdare e per salpare.
-2 Al posto del timoniere, all'altezza della testa del conducente, il livello di rumore
-dei battelli, in condizioni d'esercizio normali, non deve oltrepassare i 70 dB (A).
-3 L'illuminazione del battello non deve disturbare il conducente.
+2 Al posto del timoniere, all’altezza della testa del conducente, il livello di rumore
+dei battelli, in condizioni d’esercizio normali, non deve oltrepassare i 70 dB (A).
+3 L’illuminazione del battello non deve disturbare il conducente.
+
+7
+
+747.201.7
+
+Navigazione interna
 
 Sezione 2: Requisiti delle macchine
 Art. 29
@@ -459,21 +473,16 @@ Installazioni delle macchine, impianti per combustibile
 1 Le macchine e i gruppi ausiliari nonché gli impianti annessi devono essere costruiti
 
 e montati in modo ineccepibile dal profilo della tecnica di sicurezza.
-
-7
-
-747.201.7
-
-Navigazione interna
-
 2 Sono per principio proibiti i motori principali o ausiliari alimentati da combustibili
 
-il cui punto di infiammabilità è inferiore a 55°C. Per piccoli battelli con motori fuoribordo l'autorità competente può, in singoli casi, autorizzare eccezioni, sempre che
+il cui punto di infiammabilità è inferiore a 55°C. Per piccoli battelli con motori fuoribordo l’autorità competente può, in singoli casi, autorizzare eccezioni, sempre che
 la sicurezza non ne risulti pregiudicata.
-3 Il propulsore del battello (elica, ruota a pale, ecc.) deve poter essere azionato e arrestato e invertire il senso di marcia in modo sicuro.
+3 Il propulsore del battello (elica, ruota a pale, ecc.) deve poter essere azionato e
+
+arrestato e invertire il senso di marcia in modo sicuro.
 4 I recipienti di combustibile devono essere montati in luoghi idonei e sicuri del
 
-battello. La distanza tra la parete del recipiente e lo scafo del battello dev'essere la
+battello. La distanza tra la parete del recipiente e lo scafo del battello dev’essere la
 più grande possibile. I recipienti devono essere costruiti in materiale idoneo alla
 conservazione continua di combustibili e resistere alle sollecitazioni prevedibili.
 Art. 30
@@ -483,47 +492,49 @@ Impianti di comando, timoneria
 1 I battelli devono essere equipaggiati con impianti di timoneria idonei ed affidabili
 
 corrispondenti al loro impiego, alle loro dimensioni principali e alle loro condizioni
-d'esercizio e che garantiscano una buona manovrabilità.
-2 Qualora non vi siano due dispositivi di comando indipendenti, dev'essere dispo-
+d’esercizio e che garantiscano una buona manovrabilità.
+2 Qualora non vi siano due dispositivi di comando indipendenti, dev’essere disponibile un dispositivo di comando d’emergenza completamente indipendente dal
+dispositivo principale.
+3 La posizione del timone dev’essere chiaramente riconoscibile nel posto del timo-
 
-nibile un dispositivo di comando d'emergenza completamente indipendente dal dispositivo principale.
-3 La posizione del timone dev'essere chiaramente riconoscibile nel posto del timo-
-
-niere e dai posti di governo all'aperto.
+niere e dai posti di governo all’aperto.
 Art. 31
 
-Impianti per l'esaurimento della sentina
+Impianti per l’esaurimento della sentina
 
 1 I battelli devono essere equipaggiati con impianti di esaurimento della sentina che
 
 consentano di vuotare i compartimenti delimitati da paratie.
-2 Le pompe di sentina devono essere auto-aspiranti. Devono essere mantenute co-
+2 Le
 
-stantemente pronte all'uso e poter essere impiegate facilmente e in modo sicuro. La
-quantità, la disposizione e l'azionamento delle pompe di sentina dipendono dalla
+pompe di sentina devono essere auto-aspiranti. Devono essere mantenute
+costantemente pronte all’uso e poter essere impiegate facilmente e in modo sicuro.
+La quantità, la disposizione e l’azionamento delle pompe di sentina dipendono dalla
 grandezza del battello.
-3 Gli impianti per l'esaurimento della sentina devono essere montati in modo da re-
 
-stare utilizzabili in caso di collisione o in caso di falla.
+3 Gli impianti per l’esaurimento della sentina devono essere montati in modo da
+
+restare utilizzabili in caso di collisione o in caso di falla.
 Art. 32
 
 Altri impianti
 
-Il Dipartimento emana disposizioni concernenti la costruzione, l'impiego e la sicurezza di altri impianti necessari all'esercizio del battello, come caldaie a vapore, impianti ad aria compressa, impianti elettrici e impianti analoghi.
+Il Dipartimento emana disposizioni concernenti la costruzione, l’impiego e la sicurezza di altri impianti necessari all’esercizio del battello, come caldaie a vapore,
+impianti ad aria compressa, impianti elettrici e impianti analoghi.
+
+8
+
+Costruzione dei battelli
+
+747.201.7
 
 Sezione 3: Disposizioni speciali in materia di costruzione
 Art. 33
 
 Scafo
 
-Lo scafo deve essere sufficientemente resistente per reggere alle sollecitazioni proprie dell'esercizio.
-8
-
-Costruzione dei battelli
-
+Lo scafo deve essere sufficientemente resistente per reggere alle sollecitazioni proprie dell’esercizio.
 Art. 34
-
-747.201.7
 
 Uscite di soccorso e vie di scampo
 
@@ -540,10 +551,13 @@ Art. 35
 Circolazione sul battello
 
 1 Le scale, le corsie e i pavimenti devono essere antisdrucciolevoli.
-2 Le scale devono trovarsi all’interno della soprastruttura del battello ed essere provviste di corrimano da entrambi i lati.
-3 I ponti all’aperto accessibili ai passeggeri devono essere circondati da un’impavesata o da una ringhiera di almeno 1 m di altezza, costruite in modo che i bambini
-piccoli non possano passarvi attraverso e cadere dal battello.
+2 Le scale devono trovarsi all’interno della soprastruttura del battello ed essere prov-
 
+viste di corrimano da entrambi i lati.
+3 I ponti all’aperto accessibili ai passeggeri devono essere circondati da un’impave-
+
+sata o da una ringhiera di almeno 1 m di altezza, costruite in modo che i bambini
+piccoli non possano passarvi attraverso e cadere dal battello.
 Art. 36
 
 Protezione contro gli incendi
@@ -553,8 +567,9 @@ Protezione contro gli incendi
 zione o rivestimenti del suolo devono essere difficilmente infiammabili. Vernici e
 lacche non devono bruciare facilmente. In caso d’incendio non devono sprigionare
 quantità pericolose di gas tossici o di fumo.
-2 È proibito l'impiego e l'immagazzinamento di combustibili liquidi con un punto
-d'infiammazione inferiore a 55°C a fini di riscaldamento, illuminazione o cucina.
+2 È proibito l’impiego e l’immagazzinamento di combustibili liquidi con un punto
+
+d’infiammazione inferiore a 55°C a fini di riscaldamento, illuminazione o cucina.
 
 Sezione 4: Attrezzatura
 Art. 37
@@ -564,57 +579,55 @@ Principio
 1 I battelli devono essere attrezzati conformemente alle loro dimensioni e allo scopo
 
 cui sono adibiti.
-2 L'attrezzatura prescritta deve essere mantenuta pronta all'uso e sempre custodita a
+2 L’attrezzatura prescritta deve essere mantenuta pronta all’uso e sempre custodita a
 
 bordo in un luogo idoneo.
 Art. 38
 
-Dispositivo dell'ancora
+Dispositivo dell’ancora
 
-1 I battelli devono essere muniti di un'ancora di guardia.
-2 I battelli che navigano su fiumi devono essere inoltre equipaggiati di un'ancora di
-
-poppa. Si può rinunciare all'ancora di poppa se il battello, in caso di guasto di un
-propulsore principale, può essere girato con la forza delle macchine.
+1 I battelli devono essere muniti di un’ancora di guardia.
 
 9
 
 747.201.7
 
-Art. 39
-
 Navigazione interna
+
+2 I battelli che navigano su fiumi devono essere inoltre equipaggiati di un’ancora di
+
+poppa. Si può rinunciare all’ancora di poppa se il battello, in caso di guasto di un
+propulsore principale, può essere girato con la forza delle macchine.
+Art. 39
 
 Dispositivi antincendio
 
 1 I battelli devono disporre di dispositivi antincendio costantemente pronti all’uso,
 
 con i quali possa essere combattuto efficacemente ogni genere d’incendio.
-2 L'attrezzatura antincendio minima comprende estintori nonché pompe e condotte
+2 L’attrezzatura antincendio minima comprende estintori nonché pompe e condotte
 
 antincendio.
-3 I dispositivi antincendio devono essere disposti in modo da essere facilmente ac-
+3I
 
-cessibili e contrassegnati chiaramente mediante targhette d'avvertimento.
+dispositivi antincendio devono essere disposti in modo da essere facilmente
+accessibili e contrassegnati chiaramente mediante targhette d’avvertimento.
 Art. 40
 
 Materiale di salvataggio
 
-1 Ogni
+1 Ogni battello adibito al trasporto di passeggeri deve essere attrezzato con una
 
-battello adibito al trasporto di passeggeri deve essere attrezzato con una
-quantità sufficiente di mezzi di salvataggio per l'equipaggio e per i passeggeri.
-
+quantità sufficiente di mezzi di salvataggio per l’equipaggio e per i passeggeri.
 2 A bordo gli attrezzi di salvataggio devono essere custoditi in modo che in caso di
 
 necessità possano essere raggiunti facilmente e in modo sicuro e che la loro distribuzione sia possibile senza indugio. Gli attrezzi di salvataggio ed eventuali mezzi
 ausiliari vanno sottoposti regolarmente a lavori di manutenzione.
-3 L'effettivo minimo di mezzi di salvataggio sui battelli che navigano su laghi am-
-
-monta al 50 per cento del numero di passeggeri massimo iscritto nella licenza di navigazione. Per i battelli che navigano su fiumi, l'autorità competente può autorizzare
-un'adeguata riduzione dell'effettivo di mezzi di salvataggio. Almeno il 10 per cento
-dei mezzi di salvataggio prescritti devono essere adatti anche per bambini.
-4 Il Dipartimento emana prescrizioni più dettagliate sull'effettivo dei mezzi di salva-
+3 L’effettivo minimo di mezzi di salvataggio sui battelli che navigano su laghi
+ammonta al 50 per cento del numero di passeggeri massimo iscritto nella licenza di
+navigazione. Per i battelli che navigano su fiumi, l’autorità competente può autorizzare un’adeguata riduzione dell’effettivo di mezzi di salvataggio. Almeno il 10 per
+cento dei mezzi di salvataggio prescritti devono essere adatti anche per bambini.
+4 Il Dipartimento emana prescrizioni più dettagliate sull’effettivo dei mezzi di salva-
 
 taggio nonché sul tipo di mezzi autorizzati.
 
@@ -628,17 +641,14 @@ Le installazioni devono essere costruite in modo che quando sono usate correttam
 delle persone.
 Art. 42
 
-Impianti d'approdo
+Impianti d’approdo
 
-1 Gli impianti d'approdo devono essere costruiti in modo che le persone non possano
+1 Gli impianti d’approdo devono essere costruiti in modo che le persone non possano
 
 cadere in acqua involontariamente.
-2 Gli impianti d'approdo devono essere equipaggiati con materiale di salvataggio e di
+2 Gli impianti d’approdo devono essere equipaggiati con materiale di salvataggio e
 
-regola devono disporre d'illuminazione.
-3 Nelle grandi stazioni i passeggeri devono poter disporre, per quanto possibile, di
-
-una sala d'attesa protetta.
+di regola devono disporre d’illuminazione.
 
 10
 
@@ -646,39 +656,42 @@ Costruzione dei battelli
 
 747.201.7
 
+3 Nelle grandi stazioni i passeggeri devono poter disporre, per quanto possibile, di
+una sala d’attesa protetta.
+
 Capitolo 6: Esercizio
 Art. 43
 
 Personale
 
-1 L'esercizio dei battelli può essere affidato soltanto a personale qualificato che ha
+1 L’esercizio dei battelli può essere affidato soltanto a personale qualificato che ha
 
 superato i dovuti esami.
-2 Il Dipartimento disciplina la formazione, l'esame e le condizioni di lavoro del per-
+2 Il Dipartimento disciplina la formazione, l’esame e le condizioni di lavoro del per-
 
 sonale di navigazione nelle imprese pubbliche di navigazione.
 Art. 44
 
 Equipaggio
 
-1 L'equipaggio dei battelli durante la navigazione dev'essere composto e istruito in
+1 L’equipaggio dei battelli durante la navigazione dev’essere composto e istruito in
 
 modo da garantire la sicurezza delle persone a bordo.
-2 Sui battelli in stazionamento sui quali si trovano passeggeri l'equipaggio può essere
+2 Sui battelli in stazionamento sui quali si trovano passeggeri l’equipaggio può esse-
 
-adeguatamente ridotto.
-3 Il Dipartimento stabilisce l'effettivo minimo dell'equipaggio sui battelli.
+re adeguatamente ridotto.
+3 Il Dipartimento stabilisce l’effettivo minimo dell’equipaggio sui battelli.
 
 Art. 45
 
 Conducente
 
-1 Il conducente del battello esercita l'autorità di comando a bordo. Provvede alla
+1 Il conducente del battello esercita l’autorità di comando a bordo. Provvede alla
 
-quiete e all'ordine.
-2 L'autorità competente rilascia in base ad un esame teorico e pratico la licenza di
+quiete e all’ordine.
+2 L’autorità competente rilascia in base ad un esame teorico e pratico la licenza di
+
 condurre. Questa può essere vincolata a condizioni.
-
 Art. 46
 
 Servizio di salvataggio e di sicurezza
@@ -687,7 +700,6 @@ Servizio di salvataggio e di sicurezza
 
 lo devono prestare immediatamente aiuto quando sentono segnali di soccorso o constatano che un altro battello o persona si trova in difficoltà.
 2 Le imprese di navigazione sono tenute ad istruire il loro personale di navigazione
-
 sul servizio di salvataggio e di sicurezza, ad eseguire regolarmente esercitazioni e a
 tenere un registro in merito.
 3 Il Dipartimento disciplina il servizio di salvataggio e di sicurezza.
@@ -696,28 +708,26 @@ Art. 47
 
 Impianti di segnalazione, di telecomunicazione e di navigazione
 
-1 Quando la sicurezza di circolazione o la sicurezza a bordo lo esigono, occorre in-
+1 Quando la sicurezza di circolazione o la sicurezza a bordo lo esigono, occorre
 
-stallare impianti di segnalazione, di telecomunicazione e di navigazione per garantire il collegamento tra il battello e la terra ferma e tra i battelli stessi.
-2 Tali impianti soggiacciono all'approvazione dei piani (art. 16).
+installare impianti di segnalazione, di telecomunicazione e di navigazione per garantire il collegamento tra il battello e la terra ferma e tra i battelli stessi.
+2 Tali impianti soggiacciono all’approvazione dei piani (art. 16).
 
+11
+
+747.201.7
 Art. 48
+
+Navigazione interna
 
 Condizioni nautiche difficili
 
 1 In caso di condizioni nautiche difficili, occorre limitare la navigazione o sospen-
 
 derla.
-
-11
-
-747.201.7
-
-Navigazione interna
-
 2 Le imprese pubbliche di navigazione emanano norme per gli incroci dei loro bat-
 
-telli di linea in condizioni di scarsa visibilità. Qualora vi siano divergenze d'opinione, l'Ufficio federale decide definitivamente.
+telli di linea in condizioni di scarsa visibilità. Qualora vi siano divergenze d’opinione, l’Ufficio federale decide definitivamente.
 
 Capitolo 7: Manutenzione
 Art. 49
@@ -725,7 +735,7 @@ Art. 49
 Principio
 
 Le imprese di navigazione devono provvedere alla manutenzione e al rinnovamento
-dei loro battelli e installazioni in modo che in ogni momento la sicurezza d'esercizio
+dei loro battelli e installazioni in modo che in ogni momento la sicurezza d’esercizio
 sia garantita.
 Art. 50
 
@@ -734,24 +744,30 @@ Controlli, ispezioni e libro di bordo
 1 Le imprese pubbliche di navigazione provvedono affinché i controlli e le ispezioni
 
 prescritte siano eseguiti per tempo e conformemente alle norme tecniche.
-2 Per ogni battello di un'impresa pubblica di navigazione deve essere tenuto un libro
+2 Per ogni battello di un’impresa pubblica di navigazione deve essere tenuto un libro
 
 di bordo in cui sono registrati i risultati dei controlli e delle ispezioni prescritte nonché i lavori di manutenzione e le rinnovazioni effettuate. Occorre pure registrare
-guasti tecnici nel corso dell'esercizio e i provvedimenti attuati.
+guasti tecnici nel corso dell’esercizio e i provvedimenti attuati.
 Art. 51
 
 Provvedimenti in caso di difetti
 
 1 Le imprese pubbliche di navigazione devono ritirare dalla circolazione i battelli
 
-che non soddisfano più i requisiti di sicurezza. L'Ufficio federale può limitare o
-proibire l'esercizio di tali battelli e ritirare la licenza di navigazione.
-2 Le imprese pubbliche di navigazione non possono più continuare ad utilizzare im-
+che non soddisfano più i requisiti di sicurezza. L’Ufficio federale può limitare o
+proibire l’esercizio di tali battelli e ritirare la licenza di navigazione.
+2 Le imprese pubbliche di navigazione non possono più continuare ad utilizzare
 
-pianti d'approdo che non offrono più sufficiente sicurezza. L'Ufficio federale può
+impianti d’approdo che non offrono più sufficiente sicurezza. L’Ufficio federale può
 ordinare la chiusura di detti impianti.
 
-Capitolo 8: Norme completive, rimedi giuridici e disposizioni penali
+12
+
+Costruzione dei battelli
+
+747.201.7
+
+Capitolo 8: Norme completive e disposizioni penali18
 Art. 52
 
 Contratto di trasporto
@@ -759,32 +775,14 @@ Contratto di trasporto
 Per il contratto di trasporto sono applicabili le prescrizioni della legge del 4 ottobre
 198519 sul trasporto pubblico e quelle della relativa ordinanza del 5 novembre
 198620.
-Art. 53
-
-Ricorsi
-
-Contro le decisioni dell'Ufficio federale può essere interposto ricorso. La procedura
-è retta dalle disposizioni generali sulla giurisdizione federale.
-
-19
-20
-
-12
-
-RS 742.40
-RS 742.401
-
-Costruzione dei battelli
-
+Art. 5321
 Art. 54
-
-747.201.7
 
 Disposizioni penali
 
 Le infrazioni alle prescrizioni della presente ordinanza e delle relative disposizioni
-d’esecuzione e decisioni sono punite giusta l’articolo 48 della legge federale sulla
-navigazione interna21.
+d’esecuzione e decisioni sono punite giusta l’articolo 48 della legge federale del 3
+ottobre 1975 sulla navigazione interna.
 
 Capitolo 9: Disposizioni finali
 Art. 55
@@ -796,12 +794,40 @@ Art. 56
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 9 agosto 197222 concernente la navigazione sottoposta a concessione o a permesso è modificata come segue:
+1. L’ordinanza del 9 agosto 197222 concernente la navigazione sottoposta
+a concessione o a permesso è modificata come segue:
 Art. 1 cpv. 1
 ...
 Art. 29 a 47 e 56 cpv. 2
 Abrogati
-2. L'ordinanza dell'8 novembre 197823 sulla navigazione sulle acque svizzere è modificata come segue:
+
+18
+
+19
+20
+21
+
+22
+
+Nuovo testo giusta il n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+RS 742.40
+RS 742.401
+Abrogato dal n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+[RU 1972 1895, 1974 1976, 1987 1052 art. 52 lett. d, 1988 1223 art. 42 cpv. 2, 1994 1011
+art. 56 cpv. 1, 1996 146 n. I 8. RU 1999 721 art. 52 cpv. 1 lett. b]
+
+13
+
+747.201.7
+
+Navigazione interna
+
+2. L’ordinanza dell’8 novembre 197823 sulla navigazione sulle acque svizzere
+è modificata come segue:
 Art. 42 a Rotta
 ...
 allegato 7, modello 3
@@ -810,46 +836,36 @@ Art. 57
 
 Disposizioni transitorie
 
-1 Le licenze di navigazione e i permessi di condurre rilasciati prima dell'entrata in
+1 Le licenze di navigazione e i permessi di condurre rilasciati prima dell’entrata in
 
 vigore della presente ordinanza restano valevoli.
-2 Le prescrizioni concernenti la costruzione e l'attrezzatura non sono in principio
+2 Le prescrizioni concernenti la costruzione e l’attrezzatura non sono in principio
 
-applicabili ai battelli che sono già in servizio all'entrata in vigore della presente or-
-
-21
-22
-23
-
-RS 747.201
-[RU 1972 1895, 1974 1976, 1987 1052 art. 52 lett. d, 1988 1223 art. 42 cpv. 2, 1996 146
-I . RU 1996 470 art. 52 cpv. 1 lett. b]
-RS 747.201.1. Le modificazioni qui appresso sono inserite nel testo menzionato.
-
-13
-
-747.201.7
-
-Navigazione interna
-
-dinanza. Nelle disposizioni d’esecuzione il Dipartimento stabilisce le eccezioni. Il
+applicabili ai battelli che sono già in servizio all’entrata in vigore della presente
+ordinanza. Nelle disposizioni d’esecuzione il Dipartimento stabilisce le eccezioni. Il
 periodo transitorio per adeguarsi alle nuove prescrizioni è di 4 anni.
-3 Per i battelli che al momento dell'entrata in vigore della presente ordinanza sono
+3 Per i battelli che al momento dell’entrata in vigore della presente ordinanza sono
 
 già impostati, è applicabile il diritto precedente.
 4 In caso di trasformazioni di battelli, occorre adeguare alle nuove prescrizioni sol-
 
 tanto le parti direttamente interessate dai lavori di trasformazione.
-5 Qualora s'intenda aumentare la capacità di un battello, l'autorità competente stabi-
+5 Qualora s’intenda aumentare la capacità di un battello, l’autorità competente stabi-
 
-lisce quali requisiti occorra soddisfare. Le ispezioni e le prove necessarie per l'autorizzazione di aumento di capacità saranno effettuate conformemente alle nuove prescrizioni.
-6 Le prescrizioni concernenti la costruzione e l'attrezzatura di installazioni per la na-
+lisce quali requisiti occorra soddisfare. Le ispezioni e le prove necessarie per l’autorizzazione di aumento di capacità saranno effettuate conformemente alle nuove prescrizioni.
+6 Le prescrizioni concernenti la costruzione e l’attrezzatura di installazioni per la
 
-vigazione non sono per principio applicabili alle installazioni che sono già in esercizio all'entrata in vigore della presente ordinanza. In caso di ampliamenti, trasformazioni o riparazioni importanti occorre provvedere all'adeguamento alle nuove prescrizioni.
+navigazione non sono per principio applicabili alle installazioni che sono già in
+esercizio all’entrata in vigore della presente ordinanza. In caso di ampliamenti, trasformazioni o riparazioni importanti occorre provvedere all’adeguamento alle nuove
+prescrizioni.
 Art. 58
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 1994.
 
+23
+
 14
+
+RS 747.201.1. Le modifiche qui appresso sono inserite nell’O menzionata.
