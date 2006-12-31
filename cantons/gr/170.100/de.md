@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/50199/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -16,9 +16,11 @@ gestützt auf Artikel 27 Absatz 5, 28 Absatz 3, 31, 32 Absatz 3 und 49 Absatz 2 
 nach Einsicht in den Bericht der Präsidentenkonferenz vom 19. September 2005,
 beschliesst:
 I.
-Art.
 
 Wahl und Konstituierung
+
+Art.
+
 1
 
 Grundlage der Verteilung
@@ -36,6 +38,9 @@ Die 120 Sitze des Grossen Rates werden auf die Kreise nach folgendem Verfahren v
 a)
 
 Vorwegverteilung:
+
+b)
+
 1.
 
 Die schweizerische Wohnbevölkerung des Kantons wird durch 120 geteilt. Die nächsthöhere ganze Zahl
@@ -53,17 +58,14 @@ Verteilung aus.
 
 Dieses Verfahren wird wiederholt, bis die verbleibenden Kreise die letzte Verteilungszahl erreichen.
 
-b)
-
 Hauptverteilung:
-Jeder verbliebene Kreis erhält so viele Sitze, als die letzte Verteilungszahl in seiner Bevölkerungszahl enthalten
-ist.
 
+Jeder verbliebene Kreis erhält so viele Sitze, als die letzte Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
 c)
 
 Restverteilung:
-Die restlichen Sitze werden auf die Kreise mit den grössten Restzahlen verteilt. Erreichen mehrere Kreise die
-gleiche Restzahl, so scheiden sie in der Reihenfolge der kleinsten Reste aus, die sich nach der Teilung ihrer
+Die restlichen Sitze werden auf die Kreise mit den grössten Restzahlen verteilt. Erreichen mehrere Kreise die gleiche
+Restzahl, so scheiden sie in der Reihenfolge der kleinsten Reste aus, die sich nach der Teilung ihrer
 Bevölkerungszahl durch die erste Verteilungszahl ergeben. Sind auch die Reste gleich, so entscheidet das Los.
 
 Art.
@@ -103,7 +105,6 @@ Art.
 Sessionen
 
 1 Der Grosse Rat versammelt sich zu den in der Geschäftsordnung 3 festgelegten Sessionen.
-
 2 Zusätzliche Sessionen finden statt, wenn der Grosse Rat oder die Präsidentenkonferenz sie beschliessen, oder
 
 mindestens 20 Ratsmitglieder sie verlangen.
@@ -207,7 +208,6 @@ Präsidentenkonferenz vor, leitet sie und sorgt für ihren geordneten Verlauf.
 3 Die Standesvizepräsidentin oder der Standesvizepräsident übernimmt die Aufgabe der Standespräsidentin
 
 beziehungsweise des Standespräsidenten, wenn diese oder dieser verhindert ist.
-
 4 Sind Standespräsidentin oder Standespräsident und Standesvizepräsidentin oder Standesvizepräsident verhindert,
 
 übernimmt das anwesende Ratsmitglied, das zuletzt Standespräsidentin oder Standespräsident war, den Vorsitz.
@@ -397,7 +397,6 @@ Art.
 2. Weitere Informationsrechte
 
 Die Kommissionen können im Rahmen ihres Auftrages überdies:
-
 a)
 
 im Einverständnis mit der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher
@@ -486,8 +485,7 @@ Art.
 
 34
 
-Kommission für Justiz und Sicherheit;
-besondere Informationsrechte
+Kommission für Justiz und Sicherheit; besondere Informationsrechte
 
 1 Die Kommission für Justiz und Sicherheit kann im Rahmen ihrer Aufsicht bezüglich Geschäftsführung und
 
@@ -501,8 +499,8 @@ schriftliche Berichte verlangen;
 b)
 
 die Präsidentinnen oder die Präsidenten zu den Beratungen beiziehen und zu den Rechenschaftsberichten
-befragen;
 
+befragen;
 c)
 
 die Herausgabe von Akten verlangen und in sämtliche Akten Einsicht nehmen;
@@ -616,7 +614,6 @@ Beschlussfähigkeit
 1 Um gültige Beschlüsse fassen zu können, muss wenigstens die Hälfte aller Mitglieder bei der Verhandlung und der
 
 Abstimmung anwesend sein.
-
 2 Soweit infolge gesetzlicher Ausstandsgründe die Hälfte der Mitgliederzahl nicht erreicht wird, ist der Rat gleichwohl
 
 beschlussfähig.
@@ -719,6 +716,7 @@ Art.
 Anfrage
 
 Die Anfrage verlangt von der Regierung Auskunft über wichtige Angelegenheiten.
+
 Art.
 
 49
@@ -749,16 +747,19 @@ Verfassungsbestimmung, eines Gesetzes, einer grossrätlichen Verordnung oder ein
 werden.
 
 2.
-Art.
 
 BESCHWERDEN
+
+Art.
+1
+
 52
 
 Zuständigkeit
 
-1 Der Grosse Rat beurteilt die Beschwerden, welche ihm durch das Gesetz ausdrücklich zugewiesen sind. Auf das
+5 Der Grosse Rat beurteilt die Beschwerden, welche ihm durch das Gesetz ausdrücklich zugewiesen sind. Auf das
 
-Verfahren finden die Bestimmungen des Verwaltungsgerichtsgesetzes 5 sinngemäss Anwendung.
+Verfahren finden die Bestimmungen des Verwaltungsrechtspflegegesetzes sinngemäss Anwendung.
 2 Die Instruktion obliegt der Kommission für Justiz und Sicherheit.
 
 Art.
@@ -792,9 +793,11 @@ ergangenen Kosten sowie über Spesenvergütung an die Parteien.
 2 Mutwilligen Beschwerdeführern kann er überdies eine Busse bis zu 500 Franken auferlegen.
 
 3.
-Art.
 
 AUFSICHTSBESCHWERDEN
+
+Art.
+
 56
 
 Instruktion und Antragstellung
@@ -806,9 +809,9 @@ instruiert.
 2 Die instruierende Kommission nimmt alle sachdienlichen Abklärungen vor und unterbreitet dem Grossen Rat auf die
 
 nächste Session hin Bericht und Antrag.
-3 Auf das Verfahren finden die Bestimmungen des Gesetzes über das Verfahren in Verfassungs- und
+3
 
-Verwaltungssachen 6 sinngemäss Anwendung.
+6 Auf das Verfahren finden die Bestimmungen des Verwaltungsrechtspflegegesetzes sinngemäss Anwendung.
 
 4.
 
@@ -822,8 +825,8 @@ Wahlbefugnisse
 
 Der Grosse Rat wählt gemäss Kantonsverfassung 7 seine Organe und Kommissionen, das Präsidium der Regierung, die
 Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes sowie weitere Amtsinhaberinnen und -inhaber nach
-Massgabe der Gesetzgebung. Dabei sind die Fraktionen in der Regel entsprechend ihrer Stärke zu berücksichtigen.
 
+Massgabe der Gesetzgebung. Dabei sind die Fraktionen in der Regel entsprechend ihrer Stärke zu berücksichtigen.
 Art.
 
 58
@@ -1040,11 +1043,13 @@ BR 320.000
 
 5
 
-BR 370.100
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3309, am 1. Januar 2007
+in Kraft getreten.
 
 6
 
-BR 370.500
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3309, am 1. Januar 2007
+in Kraft getreten.
 
 7
 
