@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2452_2452_2452"
 title: "Postgesetz vom 30. April 1997 (PG)"
 short: "PG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2452_2452_2452/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2452_2452_2452-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2452_2452_2452/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2452_2452_2452-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Postgesetz
 (PG)
-vom 30. April 1997 (Stand am 9. Dezember 2003)
+vom 30. April 1997 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 36 der Bundesverfassung1,2
@@ -23,7 +23,11 @@ beschliesst:
 
 1. Abschnitt: Zweck und Gegenstand
 Art. 1
-1 Dieses Gesetz bezweckt, die landesweite Versorgung mit Dienstleistungen im Postund Zahlungsverkehr sicherzustellen.
+1 Dieses
+
+Gesetz bezweckt, die landesweite Versorgung mit Dienstleistungen im
+Post- und Zahlungsverkehr sicherzustellen.
+
 2 Es regelt die Dienstleistungen, die von der Unternehmung «Die Schweizerische
 Post» (Post) im Post- und Zahlungsverkehr angeboten werden. Die Dienstleistungen
 der Post im Bereich der Personenbeförderung richten sich nach der Gesetzgebung
@@ -34,11 +38,13 @@ Art. 2
 
 Auftrag der Post
 
-1 Die Post erbringt einen ausreichenden Universaldienst, bestehend aus Dienstlei-
+1 Die Post erbringt einen ausreichenden Universaldienst, bestehend aus Dienstleis-
 
-stungen des Post- und Zahlungsverkehrs. Die Dienstleistungen des Postverkehrs
+tungen des Post- und Zahlungsverkehrs. Die Dienstleistungen des Postverkehrs
 umfassen die Annahme, die Abholung, den Transport und die Zustellung von Sendungen in der Regel an allen Werktagen, mindestens aber an fünf Tagen pro Woche.
-2 Die Post gewährleistet den freien Zugang zu den Dienstleistungen des Universaldienstes. Dieser muss in allen Landesteilen nach gleichen Grundsätzen, in guter
+2 Die Post gewährleistet den freien Zugang zu den Dienstleistungen des Universal-
+
+dienstes. Dieser muss in allen Landesteilen nach gleichen Grundsätzen, in guter
 Qualität und zu angemessenen Preisen angeboten werden.
 
 AS 1997 2452
@@ -78,9 +84,10 @@ b.
 
 die Beförderung von Paketen und abgehenden Briefpostsendungen im internationalen Verkehr.
 
-3 Der Bundesrat kann, insbesondere unter Berücksichtigung der einschlägigen europäischen Normen, weitere Dienstleistungen von den reservierten Diensten ausnehmen oder die Gewichtslimite nach Absatz 1 herabsetzen, wenn die Finanzierung
-eines ausreichenden Universaldienstes sichergestellt bleibt.
+3 Der Bundesrat kann, insbesondere unter Berücksichtigung der einschlägigen euro-
 
+päischen Normen, weitere Dienstleistungen von den reservierten Diensten ausnehmen oder die Gewichtslimite nach Absatz 1 herabsetzen, wenn die Finanzierung
+eines ausreichenden Universaldienstes sichergestellt bleibt.
 Art. 4
 
 Nicht reservierte Dienste
@@ -90,7 +97,8 @@ Nicht reservierte Dienste
 rinnen und Anbietern.
 2 Der Bundesrat legt die nicht reservierten Dienste so fest, dass ein ausreichender
 
-Universaldienst gewährleistet ist. Er berücksichtigt dabei das Angebot privater Anbieterinnen und Anbieter sowie die finanziellen Auswirkungen auf die Post.
+Universaldienst gewährleistet ist. Er berücksichtigt dabei das Angebot privater
+Anbieterinnen und Anbieter sowie die finanziellen Auswirkungen auf die Post.
 
 3. Abschnitt:
 Private Anbieterinnen und Anbieter nicht reservierter Postdienste
@@ -117,18 +125,18 @@ b.
 die arbeitsrechtlichen Vorschriften einhalten und die Arbeitsbedingungen
 der Branche gewährleisten.5
 
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4297 4298; BBl 2002 5096 5108).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4297 4298; BBl 2002 5096 5108).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4297 4298; BBl 2002 5096 5108).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4297 4298; BBl 2002 5096 5108).
 
 783.0
 
 Postgesetz
 
 3 Konzessionsbehörde ist das Eidgenössische Departement für Umwelt, Verkehr,
-Energie und Kommunikation (Departement).
 
+Energie und Kommunikation (Departement).
 Art. 6
 
 Konzessionsgebühren
@@ -137,12 +145,19 @@ Konzessionsgebühren
 
 weislich keine volle Kostendeckung erreicht, kann der Bundesrat festlegen, dass das
 Departement auf konzessionierten Postdiensten Gebühren erhebt.
-2 Die Gebühren bemessen sich nach den jährlichen mehrwertsteuerpflichtigen Umsätzen aus den konzessionspflichtigen Diensten.
-3 Der Ertrag aus den Konzessionsgebühren ist für die Finanzierung der nicht reservierten Dienste der Post zu verwenden.
+2 Die
+
+Gebühren bemessen sich nach den jährlichen mehrwertsteuerpflichtigen
+Umsätzen aus den konzessionspflichtigen Diensten.
+
+3 Der Ertrag aus den Konzessionsgebühren ist für die Finanzierung der nicht reser-
+
+vierten Dienste der Post zu verwenden.
 4 Die privaten Anbieterinnen und Anbieter, welche die ganze Schweiz einheitlich
+
 und zu distanzunabhängigen Tarifen mit ihren Dienstleistungen versorgen, werden
 von den Gebühren befreit.
-5 Der Bundesrat regelt die Erhebung der Konzessionsgebühren im einzelnen.
+5 Der Bundesrat regelt die Erhebung der Konzessionsgebühren im Einzelnen.
 
 Art. 7
 
@@ -168,18 +183,22 @@ b.
 
 die Konzessionsvorschriften nicht einhält.
 
-2 Beschwerden sind an die Rekurskommission des Departementes zu richten. Für das
-Verfahren sind die Bestimmungen über die Bundesverwaltungsrechtspflege anwendbar.
+2 ...6
 
 4. Abschnitt: Wettbewerbsdienste der Post
 Art. 9
 1 Die Post kann in Konkurrenz mit privaten Anbieterinnen und Anbietern im In- und
-Ausland über den Universaldienst hinaus:
 
+Ausland über den Universaldienst hinaus:
 a.
+
+6
 
 weitere Dienstleistungen und Produkte im Bereich des Post- und Zahlungsverkehrs sowie damit unmittelbar zusammenhängende Dienstleistungen und
 Produkte anbieten;
+
+Aufgehoben durch Anhang Ziff. 85 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 3
 
@@ -206,7 +225,7 @@ Art. 10
 
 Dienstleistungsangebot
 
-Die Post legt das Angebot ihrer Dienstleistungen im einzelnen fest. Sie berücksichtigt dabei die Bedürfnisse der Bevölkerung und der Wirtschaft sowie die technische
+Die Post legt das Angebot ihrer Dienstleistungen im Einzelnen fest. Sie berücksichtigt dabei die Bedürfnisse der Bevölkerung und der Wirtschaft sowie die technische
 Entwicklung.
 Art. 11
 
@@ -238,12 +257,13 @@ Datenbearbeitung
 
 1 Für das Bearbeiten von Personendaten durch die Post gelten die Artikel 12–15 des
 
-Bundesgesetzes vom 19. Juni 1992 über den Datenschutz6 (DSG). Die Aufsicht
+Bundesgesetzes vom 19. Juni 19927 über den Datenschutz (DSG). Die Aufsicht
 richtet sich nach den Bestimmungen für Bundesorgane (Art. 23 Abs. 2 DSG).
 2 Der Bundesrat kann die Voraussetzungen für die Weitergabe der Daten durch die
+
 Post an Dritte regeln.
 
-6
+7
 
 4
 
@@ -270,83 +290,88 @@ baren, die sich vorwiegend nach den entstehenden Kosten richten.
 Art. 15
 
 Vorzugspreise für die Beförderung von abonnierten Zeitungen
-und Zeitschriften7
+und Zeitschriften8
 
-1 Zur Erhaltung einer vielfältigen Presse gewährt die Post Vorzugspreise für abonnierte Zeitungen, vor allem für die Regional- und Lokalpresse, sowie für abonnierte
-Zeitschriften. Die Post legt die Preise insbesondere nach Massgabe der Erscheinungshäufigkeit, des Gewichts, der Auflage, des Formates und des Anteils an redaktionellem Text fest. Sie berücksichtigt zudem, welcher Anteil der Auflage zur Beförderung übergeben wird. Die Vorzugspreise müssen vom Departement genehmigt
-werden.
+1 Zur Erhaltung einer vielfältigen Presse gewährt die Post Vorzugspreise für abon-
+
+nierte Zeitungen, vor allem für die Regional- und Lokalpresse, sowie für abonnierte
+Zeitschriften. Die Post legt die Preise insbesondere nach Massgabe der Erscheinungshäufigkeit, des Gewichts, der Auflage, des Formates und des Anteils an redaktionellem Text fest. Sie berücksichtigt zudem, welcher Anteil der Auflage zur
+Beförderung übergeben wird. Die Vorzugspreise müssen vom Departement genehmigt werden.
 2 Der Bund leistet der Post für die ungedeckten Kosten aus der Gewährung der
 
-Vorzugspreise eine jährliche Abgeltung von 80 Millionen Franken.8
+Vorzugspreise eine jährliche Abgeltung von 80 Millionen Franken.9
 
 7. Abschnitt: Benützung von Boden im Gemeingebrauch
 Art. 16
-Die Post kann für das Aufstellen von Briefkästen, Wertzeichenautomaten und anderen zur Erfüllung des Universaldienstes erforderlichen Einrichtungen den im Gemeingebrauch stehenden Boden unentgeltlich benützen.
+Die Post kann für das Aufstellen von Briefkästen, Wertzeichenautomaten und anderen zur Erfüllung des Universaldienstes erforderlichen Einrichtungen den im
+Gemeingebrauch stehenden Boden unentgeltlich benützen.
+
+8
+9
+
+Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft vom 1. Jan. 2004
+bis spätestens 31. Dez. 2007 (AS 2003 784; BBl 2002 6965).
+Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft vom 1. Jan. 2004
+bis spätestens 31. Dez. 2007 (AS 2003 784; BBl 2002 6965).
+
+5
+
+783.0
+
+Post
 
 8. Abschnitt: Rechtsschutz
 Art. 17
 
 Grundsatz
 
-1 Streitigkeiten zwischen der Post und der Kundschaft werden durch die Zivilge-
+1 Streitigkeiten
 
-richte beurteilt.
-2 ...9
+zwischen der Post und der Kundschaft werden durch die Zivilgerichte beurteilt.
 
-7
-8
+2 ...10
 
-Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft vom 1. Jan. 2004 bis spätestens 31. Dez. 2007 (AS 2003 784; BBl 2002 6965).
-Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft vom 1. Jan. 2004 bis spätestens 31. Dez. 2007 (AS 2003 784; BBl 2002 6965).
-
-5
-
-783.0
-Art. 18
-
-Post
+Art. 1811
 
 Ausnahmen
 
-1 Verfügungen der Post über die Plazierung von Kundenbriefkästen oder über die
-
-Gewährung von Vorzugspreisen für die Beförderung von Zeitungen und Zeitschriften können bei der Rekurskommission des Departementes mit Beschwerde angefochten werden.
-2 Die Rekurskommission entscheidet endgültig. Für das Verfahren sind die Bestimmungen über die Bundesverwaltungsrechtspflege anwendbar.
+Gegen Verfügungen der Post über die Platzierung von Kundenbriefkästen oder über
+die Gewährung von Vorzugspreisen für die Beförderung von Zeitungen und Zeitschriften kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
 9. Abschnitt: Strafbestimmung
 Art. 19
-1 Wer vorsätzlich oder fahrlässig Sendungen im Bereich der reservierten Dienste unbefugt befördert oder wer Sendungen im Bereich der nicht reservierten Dienste ohne
-die erforderliche Konzession befördert, wird mit Busse bestraft.
+1 Wer vorsätzlich oder fahrlässig Sendungen im Bereich der reservierten Dienste
+
+unbefugt befördert oder wer Sendungen im Bereich der nicht reservierten Dienste
+ohne die erforderliche Konzession befördert, wird mit Busse bestraft.
 2 Die Widerhandlungen nach Absatz 1 werden vom Departement nach den Bestim-
 
-mungen des Verwaltungsstrafrechtsgesetzes10 verfolgt und beurteilt.
+mungen des Verwaltungsstrafrechtsgesetzes vom 22. März 197412 verfolgt und
+beurteilt.
 
 10. Abschnitt: Postverkehr in ausserordentlichen Lagen
 Art. 20
 1 Der Bundesrat bestimmt, welche Dienstleistungen die Post in ausserordentlichen
+
 Lagen zu erbringen hat. Er regelt die Abgeltung.
 2 Erfordert es eine ausserordentliche Lage, so kann der Bundesrat das notwendige
 
 Personal zum Dienst verpflichten.
 3 Vorbehalten bleiben die Bestimmungen über die Verfügungsgewalt des Generals
 
-nach Artikel 91 des Militärgesetzes11.
+nach Artikel 91 des Militärgesetzes vom 3. Februar 199513.
 
-11. Abschnitt: Schlussbestimmungen
-Art. 21
-
-Vollzug
-
-Der Bundesrat vollzieht dieses Gesetz.
-
-9
 10
 11
+12
+13
 
 6
 
 Aufgehoben durch Anhang Ziff. 23 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
+Fassung gemäss Anhang Ziff. 85 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 313.0
 SR 510.10
 
@@ -354,6 +379,12 @@ SR 510.10
 
 Postgesetz
 
+11. Abschnitt: Schlussbestimmungen
+Art. 21
+
+Vollzug
+
+Der Bundesrat vollzieht dieses Gesetz.
 Art. 22
 
 Weiterführung und Anpassung der Rechtsverhältnisse
@@ -361,11 +392,15 @@ Weiterführung und Anpassung der Rechtsverhältnisse
 1 Mit Inkrafttreten dieses Gesetzes übernimmt die Post die Rechte und Pflichten der
 
 PTT-Betriebe aus den öffentlich-rechtlichen Rechtsverhältnissen, die gestützt auf
-das Postverkehrsgesetz vom 2. Oktober 192412 begründet worden sind.
-2 Bei Dauerschuldverhältnissen stellt die Post ihrer Kundschaft rechtzeitig vor Inkrafttreten dieses Gesetzes die Allgemeinen Geschäftsbedingungen zu und setzt ihr
-eine angemessene Frist, um das Rechtsverhältnis aufzulösen. Lehnt eine Kundin
+das Postverkehrsgesetz vom 2. Oktober 192414 begründet worden sind.
+2 Bei
+
+Dauerschuldverhältnissen stellt die Post ihrer Kundschaft rechtzeitig vor
+Inkrafttreten dieses Gesetzes die Allgemeinen Geschäftsbedingungen zu und setzt
+ihr eine angemessene Frist, um das Rechtsverhältnis aufzulösen. Lehnt eine Kundin
 oder ein Kunde die Neuregelung innert dieser Frist schriftlich ab, so endet das
 Rechtsverhältnis mit Ablauf der Frist.
+
 3 Auf die vor Inkrafttreten dieses Gesetzes erlassenen Verfügungen sowie auf die im
 
 Zeitpunkt des Inkrafttretens hängigen Beschwerden ist das bisherige Recht anwendbar.
@@ -376,13 +411,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199813
+Datum des Inkrafttretens: 1. Januar 199815
 
-12
-13
+14
+15
 
 [BS 7 754]
-BRB vom 30. April 1997 (AS 1997 2457)
+BRB vom 30. April 1997 (AS 1997 2457).
 
 7
 
@@ -393,55 +428,66 @@ Post
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
-1. Das Postverkehrsgesetz vom 2. Oktober 192414 wird aufgehoben.
-2. Das Verantwortlichkeitsgesetz15 wird wie folgt geändert:
+1. Das Postverkehrsgesetz vom 2. Oktober 192416 wird aufgehoben.
+2. Das Verantwortlichkeitsgesetz vom 14. März 195817 wird wie folgt
+geändert:
 Art. 14bis Abs. 1 erster Satz
 ...
-3. Das Bundesgesetz vom 28. März 190516 betreffend die Haftpflicht der Eisenbahnund Dampfschiffahrtsunternehmungen und der Post wird wie folgt geändert:
+
+3. Das Bundesgesetz vom 28. März 190518 betreffend die Haftpflicht
+der Eisenbahn- und Dampfschifffahrtsunternehmungen und der Post
+wird wie folgt geändert:
 Titel
 ...
-4. Das Strafgesetzbuch17 wird wie folgt geändert:
+
+4. Das Strafgesetzbuch19 wird wie folgt geändert:
 Art. 321ter
 ...
-5. Das Eisenbahngesetz vom 20. Dezember 195718 wird wie folgt geändert:
+
+5. Das Eisenbahngesetz vom 20. Dezember 195720
+wird wie folgt geändert:
 Art. 88 Abs. 5
 Aufgehoben
-6. Das Bundesgesetz vom 18. Juni 199319 über die Personenbeförderung und die
-Zulassung als Strassentransportunternehmung wird wie folgt geändert:
-Art. 2
-...
-Art. 2a
-...
-14
 
-15
 16
+
 17
 18
 19
+20
 
 8
 
-[BS 7 754; AS 1949 827 Art. 1, 1967 1485 , 1969 1117 Ziff. II 1232, 1972 2667, 1974
-1857 Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1986 1974
-Art. 54 Ziff. 4, 1993 3128 Art. 22, 1995 5489].
-SR 170.32. Die hienach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 221.112.742. Die hienach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[BS 7 754; AS 1949 827 Art. 1, 1967 1485 , 1969 1117 Ziff. II 1232, 1972 2667,
+1974 1857 Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI,
+1986 1974 Art. 54 Ziff. 4, 1993 3128 Art. 22, 1995 5489]
+SR 170.32. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 221.112.742. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 311.0. Diese Änd. ist bereits durch Anhang Ziff. 2 des Fernmeldegesetzes vom
 30. April 1997 (SR 784.10) eingefügt.
-SR 742.101. Die hienach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 744.10. Die hienach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 742.101
 
 Postgesetz
 
 783.0
 
+6. Das Bundesgesetz vom 18. Juni 199321 über die Personenbeförderung
+und die Zulassung als Strassentransportunternehmung
+wird wie folgt geändert:
+Art. 2
+...
+Art. 2a
+...
 Art. 2b
 ...
 Art. 2c
 ...
 Art. 5 Abs. 1
 ...
+
+21
+
+SR 744.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 9
 

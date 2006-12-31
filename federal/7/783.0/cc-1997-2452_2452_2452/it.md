@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2452_2452_2452"
 title: "Legge del 30 aprile 1997 sulle poste (LPO)"
 short: "LPO"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2452_2452_2452/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2452_2452_2452-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2452_2452_2452/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2452_2452_2452-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulle poste
 783.0
 
 (LPO)
-del 30 aprile 1997 (Stato 9 dicembre 2003)
+del 30 aprile 1997 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 36 della Costituzione federale1;2
@@ -49,10 +49,6 @@ Posta garantisce il libero accesso alle prestazioni del servizio universale.
 Quest’ultimo deve essere di buona qualità e offerto in tutte le regioni del Paese
 secondo gli stessi principi e a prezzi equi.
 
-3 La Posta gestisce in tutto il Paese una rete capillare di uffici postali e assicura che
-
-le prestazioni del servizio universale siano disponibili per tutti i gruppi della popola-
-
 RU 1997 2452
 1
 [CS 1 3]. Questa disposizione corrisponde all’art. 92 della Cost. federale del 18 apr. 1999
@@ -69,7 +65,9 @@ Poste
 
 783.0
 
-zione in tutte le regioni, a una distanza ragionevole. Il recapito a domicilio avviene
+3 La Posta gestisce in tutto il Paese una rete capillare di uffici postali e assicura che
+
+le prestazioni del servizio universale siano disponibili per tutti i gruppi della popolazione in tutte le regioni, a una distanza ragionevole. Il recapito a domicilio avviene
 per principio in tutti gli insediamenti abitati tutto l’anno.4
 Art. 3
 
@@ -88,9 +86,8 @@ b.
 
 il trasporto dei pacchi del servizio internazionale e degli invii della postalettere a destinazione dell’estero.
 
-3 Il
+3 Il Consiglio federale può, tenendo conto segnatamente delle norme europee in
 
-Consiglio federale può, tenendo conto segnatamente delle norme europee in
 materia, escludere altre prestazioni dai servizi riservati o abbassare il limite di peso
 di cui al capoverso 1, a condizione che il finanziamento di un servizio universale
 sufficiente rimanga assicurato.
@@ -128,7 +125,6 @@ equivalenti a quelle usuali nel settore.5
 3 L’autorità concedente è il Dipartimento federale dell’ambiente, dei trasporti, delle
 
 energie e delle comunicazioni, denominato nel seguito «Dipartimento».
-
 4
 5
 
@@ -141,7 +137,7 @@ Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 200
 
 783.0
 
-LF
+L sulle poste
 
 Art. 6
 
@@ -150,31 +146,26 @@ Tasse di concessione
 1 Se,
 
 nonostante una gestione del servizio universale conforme ai dettami
-dell’economia di mercato, la Posta prova che le spese non sono integralmente
-coperte, il Consiglio federale può stabilire che il Dipartimento riscuota delle tasse
-per i servizi postali per i quali è stata rilasciata una concessione.
+dell’economia di mercato, la Posta prova che le spese non sono integralmente coperte, il Consiglio federale può stabilire che il Dipartimento riscuota delle tasse per i
+servizi postali per i quali è stata rilasciata una concessione.
 
 2 Le tasse sono calcolate in base ai fatturati annui soggetti all’imposta sul valore
-
 aggiunto, realizzati nel settore dei servizi in cui è previsto l’obbligo di concessione.
 3 Il ricavato delle tasse di concessione deve essere impiegato per il finanziamento dei
-
 servizi non riservati della Posta.
-4 Gli
+4 Gli operatori privati che garantiscono una distribuzione uniforme sull’intero terri-
 
-operatori privati che garantiscono una distribuzione uniforme sull’intero
-territorio nazionale sono esonerati dalla tassa, purché applichino tariffe indipendenti
+torio nazionale sono esonerati dalla tassa, purché applichino tariffe indipendenti
 dalla distanza.
-
 5 Il Consiglio federale regola in dettaglio la riscossione delle tasse di concessione.
 
 Art. 7
 
 Tasse amministrative
 
-1 Il Dipartimento riscuote le tasse amministrative per il rilascio, la modifica e la
+1 Il Dipartimento riscuote le tasse amministrative per il rilascio, la modifica e la sop-
 
-soppressione di concessioni.
+pressione di concessioni.
 2 Il Consiglio federale fissa le tasse amministrative.
 
 Art. 8
@@ -192,9 +183,7 @@ b.
 
 non osserva le prescrizioni sulle concessioni.
 
-2 I ricorsi vanno inoltrati alla commissione di ricorso del Dipartimento. Essi sotto-
-
-stanno alle disposizioni della procedura amministrativa federale.
+2 ...6
 
 Sezione 4: Servizi liberi della Posta
 Art. 9
@@ -212,15 +201,21 @@ prestazioni e prodotti su mandato di terzi, a condizione che possano essere
 assicurati nel quadro dell’impiego ordinario delle infrastrutture.
 
 2 Il Consiglio federale definisce i servizi liberi della Posta.
-3 Nel settore dei servizi liberi, la Posta sottostà alle stesse norme degli operatori
 
-privati, fatte salve le eccezioni previste dalla legge.
+6
+
+Abrogato dal n. 85 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
 3
 
 Poste
 
 783.0
 
+3 Nel settore dei servizi liberi, la Posta sottostà alle stesse norme degli operatori pri-
+
+vati, fatte salve le eccezioni previste dalla legge.
 4 È vietato utilizzare gli utili del servizio universale per ridurre il prezzo dei servizi
 
 liberi. La Posta deve provare di aver osservato il divieto; dalla contabilità devono
@@ -242,8 +237,7 @@ Condizioni generali
 
 a.
 
-sottrarsi, completamente o parzialmente, alla responsabilità derivante dal
-trasporto di invii postali non iscritti e a quella in cui incorre in caso di colpa
+sottrarsi, completamente o parzialmente, alla responsabilità derivante dal trasporto di invii postali non iscritti e a quella in cui incorre in caso di colpa
 lieve; e
 
 b.
@@ -264,10 +258,11 @@ Trattamento di dati
 
 1 Il trattamento di dati personali da parte della Posta sottostà alle disposizioni degli
 
-articoli 12–15 della legge federale del 19 giugno 19926 sulla protezione dei dati
+articoli 12–15 della legge federale del 19 giugno 19927 sulla protezione dei dati
 (LPD). La sorveglianza è esercitata conformemente alle disposizioni valevoli per gli
 organi federali (art. 23 cpv. 2 LPD).
 2 Il Consiglio federale può disciplinare le condizioni per la trasmissione dei dati a
+
 terzi da parte della Posta.
 
 Sezione 6: Prezzi della Posta
@@ -276,8 +271,7 @@ Art. 14
 Determinazione dei prezzi da parte della Posta
 
 1 La Posta stabilisce i prezzi delle sue prestazioni secondo principi commerciali.
-
-6
+7
 
 4
 
@@ -285,31 +279,27 @@ RS 235.1
 
 783.0
 
-LF
+L sulle poste
 
-2I
+2 I prezzi dei servizi riservati devono essere stabiliti secondo gli stessi principi, indi-
 
-prezzi dei servizi riservati devono essere stabiliti secondo gli stessi principi,
-indipendentemente dalla distanza e in modo che coprano i costi. Devono essere
-sottoposti per approvazione al Dipartimento.
-
+pendentemente dalla distanza e in modo che coprano i costi. Devono essere sottoposti per approvazione al Dipartimento.
 3 Con i grandi clienti la Posta può convenire i prezzi nei singoli casi, determinandoli
-prevalentemente in funzione dei relativi costi.
 
+prevalentemente in funzione dei relativi costi.
 Art. 15
 
-Prezzi preferenziali per il trasporto di giornali e periodici7
+Prezzi preferenziali per il trasporto di giornali e periodici8
 
 1 Allo scopo di salvaguardare una stampa diversificata, la Posta applica prezzi prefe-
 
 renziali ai giornali in abbonamento, segnatamente alle pubblicazioni regionali e
-locali, e ai periodici in abbonamento. Essa fissa i prezzi in base, soprattutto, alla
-frequenza di pubblicazione, al peso, alla tiratura, al formato e all’importanza della
-parte redazionale. Inoltre, tiene conto della quota della tiratura affidatale per il
-trasporto. I prezzi preferenziali devono essere approvati dal Dipartimento.
+locali, e ai periodici in abbonamento. Essa fissa i prezzi in base, soprattutto, alla frequenza di pubblicazione, al peso, alla tiratura, al formato e all’importanza della parte
+redazionale. Inoltre, tiene conto della quota della tiratura affidatale per il trasporto. I
+prezzi preferenziali devono essere approvati dal Dipartimento.
 2 La Confederazione versa ogni anno alla Posta un’indennità pari a 80 milioni di
 
-franchi per i costi non coperti causati dalla concessione di prezzi preferenziali.8
+franchi per i costi non coperti causati dalla concessione di prezzi preferenziali.9
 
 Sezione 7: Utilizzo del suolo pubblico
 Art. 16
@@ -323,26 +313,17 @@ Art. 17
 Principio
 
 1 Le controversie tra la Posta e i suoi clienti sono giudicate dai tribunali civili.
-2 ...9
-
-Art. 18
-
-Eccezioni
-
-1 Contro le decisioni della Posta concernenti l’ubicazione di buche delle lettere di
-
-clienti o l’applicazione di prezzi preferenziali per il trasporto di giornali e periodici
-si può inoltrare ricorso presso la commissione di ricorso del Dipartimento.
-
-7
+2 ...10
 
 8
-9
 
-Leggere: ”Prezzi preferenziali per il trasporto di giornali e periodici in abbonamento”,
-conformemente alle versioni tedesca e francese il cui rispettivo tenore è: ”Vorzugspreise
-für die Beförderung von abonnierten Zeitungen und Zeitschriften” e ”Prix préférentiels
-pour le transport de journaux et de périodiques en abonnement”.
+9
+10
+
+Leggere: «Prezzi preferenziali per il trasporto di giornali e periodici in abbonamento»,
+conformemente alle versioni tedesca e francese il cui rispettivo tenore è: «Vorzugspreise
+für die Beförderung von abonnierten Zeitungen und Zeitschriften» e «Prix préférentiels
+pour le transport de journaux et de périodiques en abonnement».
 Nuovo testo giusta il n. I della LF del 13 dic. 2002, in vigore dal 1° gen. 2004 ed
 al massimo fino al 31 dic. 2007 (RU 2003 784; FF 2002 6208).
 Abrogato dal n. 23 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
@@ -352,10 +333,13 @@ Abrogato dal n. 23 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
 Poste
 
 783.0
+Art. 1811
 
-2 La commissione di ricorso decide in modo definitivo. I ricorsi sottostanno alle
+Eccezioni
 
-disposizioni della procedura amministrativa federale.
+Le decisioni della Posta concernenti l’ubicazione di buche delle lettere di clienti o
+l’applicazione di prezzi preferenziali per il trasporto di giornali e periodici possono
+essere impugnate mediante ricorso al Tribunale amministrativo federale.
 
 Sezione 9: Disposizioni penali
 Art. 19
@@ -364,7 +348,8 @@ Art. 19
 senza esserne autorizzato o trasporta invii dei servizi non riservati senza la necessaria concessione, è punito con la multa.
 2 Le infrazioni secondo il capoverso 1 sono perseguite e giudicate dal Dipartimento
 
-in base alle disposizioni della legge federale sul diritto penale amministrativo10.
+in base alle disposizioni della legge federale del 22 marzo 197412 sul diritto penale
+amministrativo.
 
 Sezione 10: Servizio postale in situazioni straordinarie
 Art. 20
@@ -376,7 +361,7 @@ situazioni straordinarie. Esso disciplina il relativo indennizzo.
 personale occorrente a prestare servizio.
 3 Rimangono salve le disposizioni concernenti la facoltà del generale di disporre
 
-giusta l’articolo 91 della legge militare11.
+giusta l’articolo 91 della legge militare del 3 febbraio 199513.
 
 Sezione 11: Disposizioni finali
 Art. 21
@@ -384,34 +369,35 @@ Art. 21
 Esecuzione
 
 Il Consiglio federale è incaricato dell’esecuzione della presente legge.
+
+11
+12
+13
+
+6
+
+Nuovo testo giusta il n. 85 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 313.0
+RS 510.10
+
+783.0
+
+L sulle poste
+
 Art. 22
 
 Proseguimento e adeguamento dei rapporti giuridici
 
-1A
+1 A decorrere dall’entrata in vigore della presente legge, i diritti e gli obblighi
 
-decorrere dall’entrata in vigore della presente legge, i diritti e gli obblighi
 dell’azienda delle PTT risultanti dagli impegni di diritto pubblico convenuti in
-applicazione della legge del 2 ottobre 192412 sul servizio delle poste sono trasferiti
+applicazione della legge del 2 ottobre 192414 sul servizio delle poste sono trasferiti
 alla Posta.
 2 In caso di rapporto obbligatorio di durata, la Posta informa per tempo la clientela,
 
 prima dell’entrata in vigore della presente legge, sulle condizioni generali e fissa un
 congruo termine per sciogliere il rapporto giuridico. Se un cliente rifiuta per scritto
-10
-11
-12
-
-6
-
-RS 313.0
-RS 510.10
-[CS 7 698]
-
-783.0
-
-LF
-
 la nuova regolamentazione, il rapporto giuridico termina a decorrere dalla scadenza
 del termine.
 3 Le decisioni emanate prima dell’entrata in vigore della presente legge e i ricorsi
@@ -425,62 +411,69 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199813
+Data dell’entrata in vigore: 1° gennaio 199815
 
-13
+14
+15
 
+[CS 7 698]
 DCF del 29 ottobre 1997 (RU 1997 2457).
 
 7
 
-783.0
-
 Poste
+
+783.0
 
 Allegato
 
 Abrogazione e modifica del diritto vigente
-
-1. La legge del 2 ottobre 192414 sul servizio delle poste è abrogata.
-2. La legge sulla responsabilità15 è modificata come segue:
-Art. 14 bis cpv. 1 primo periodo
+1. La legge del 2 ottobre 192416 sul servizio delle poste è abrogata.
+2. La legge del 14 marzo 195817 sulla responsabilità è modificata
+come segue:
+Art. 14bis cpv. 1 primo periodo
 ...
-3. La legge federale del 28 marzo 190516 sulla responsabilità civile delle imprese di
-strade ferrate e di piroscafi, e delle poste è modificata come segue:
+
+3. La legge federale del 28 marzo 190518 sulla responsabilità civile
+delle imprese di strade ferrate e di piroscafi, e delle poste è modificata
+come segue:
 Titolo
 ...
-4. Il Codice penale17 è modificato come segue:
-Art. 321ter18
+
+4. Il Codice penale19 è modificato come segue:
+Art. 321ter 20
 ...
-5. La legge federale del 20 dicembre 195719 sulle ferrovie è modificata come segue:
+
+5. La legge federale del 20 dicembre 195721 sulle ferrovie è modificata
+come segue:
 Art. 88 cpv. 5
 Abrogato
 
-14
-15
 16
 17
 18
 19
+20
+21
 
 8
 
 [CS 7 698; RU 1949 851, 1967 1527, 1969 1139, 1972 2500, 1974 1857 all. n. 17,
 1975 2027, 1977 2117, 1979 1170, 1986 1974, 1993 3128 art. 22, 1995 5489].
-RS 170.32. Le modificazioni elencate qui appresso, sono state inserite nella L menzionata.
-RS 221.112.742. Le modificazioni elencate qui appresso, sono state inserite nella L
-menzionata.
-RS 311.0.
+RS 170.32. Le modifiche qui appresso sono state inserite nella L menzionata.
+RS 221.112.742. Le modifiche qui appresso sono state inserite nella L menzionata.
+RS 311.0
 Art. modificato dal n. 2 dell’all. alla LF del 30 apr. 1997 sulle telecomunicazioni
 (RS 784.10 ).
 RS 742.101
 
+L sulle poste
+
 783.0
 
-LF
-
-6. La legge federale del 18 giugno 199320 sul trasporto di viaggiatori e l’accesso alle
-professioni di trasportatore su strada è modificata come segue:
+6. La legge federale del 18 giugno 199322 sul trasporto di viaggiatori e
+l’accesso alle professioni di trasportatore su strada è modificata
+come segue:
 Art. 2
 ...
 Art. 2a
@@ -492,10 +485,9 @@ Art. 2c
 Art. 5 cpv. 1
 ...
 
-20
+22
 
-RS 744.10. Le modificazioni elencate qui appresso, sono state inserite nella L
-menzionata.
+RS 744.10. Le modifiche qui appresso sono state inserite nella L menzionata.
 
 9
 
