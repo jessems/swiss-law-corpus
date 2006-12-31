@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "420.500"
 title: "Gesetz über die Kindergärten im Kanton Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/47914/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47918/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9027"
 format: "pdf"
 ---
@@ -140,10 +140,10 @@ legale dimorano permanentemente.
 scuola dell'infanzia di un comune vicino, se la frequenza viene notevolmente agevolata grazie a un percorso più breve
 oppure meno disagevole o pericoloso. I comuni interessati accordano tra di loro un'eventuale retta scolastica, da versare
 dal comune di domicilio. In caso di controversie il Dipartimento dell'educazione decide l'assegnazione e la retta.
+7 Insegnanti di scuola dell'infanzia
+
 II.
 Art.
-
-7 Insegnanti di scuola dell'infanzia
 
 11 8
 
@@ -155,16 +155,27 @@ nazionale o di un permesso d’insegnamento rilasciato dall’Ufficio..
 2 ... 9
 
 Art.
+1
 
 12 10
 
 Formazione delle insegnanti di scuola dell'infanzia
 
-Il Governo regola in un'apposita ordinanza la formazione delle insegnanti di scuola dell'infanzia, come pure il
-conseguimento e il ritiro del diploma di insegnante di scuola dell’infanzia.
+11 Il Dipartimento può revocare l'autorizzazione all'insegnamento e annotare la revoca nel diploma di insegnante, se
+
+manca l'idoneità all'insegnamento. In caso di sostanziali modifiche della situazione, il Dipartimento può annullare la
+revoca e rilasciare alla persona interessata un diploma di insegnante senza annotazione.
+2
+
+12 Il Dipartimento può rendere note alle autorità scolastiche cantonali di assunzione la revoca e la nuova concessione
+
+dell'autorizzazione all'insegnamento e le notifica all'ufficio incaricato della gestione di una lista nazionale degli insegnanti
+ai quali è stata ritirata l'autorizzazione all'insegnamento.
+3 … 13
+
 Art.
 
-13 11
+13 14
 
 Scuole dell'infanzia di pratica
 
@@ -173,7 +184,7 @@ insegnanti di scuola dell'infanzia, il Governo può stipulare convenzioni con gl
 sussidi nei limiti di quanto stabilito nel preventivo.
 Art.
 
-14 12
+14 15
 
 Nomina, procedura
 
@@ -181,7 +192,7 @@ L'insegnante di scuola dell'infanzia è impiegata dell'ente responsabile della s
 conforma alle disposizioni sul diritto del personale dell'ente responsabile.
 Art.
 
-15 13
+15 16
 
 Obblighi
 
@@ -189,7 +200,7 @@ L'insegnante di scuola dell'infanzia gestisce la scuola dell'infanzia in conform
 d'intesa con l'ispettrice di scuola dell'infanzia competente nonché con l'ente responsabile.
 Art.
 
-16 14
+16 17
 
 Doppia occupazione di posti di insegnante di scuola dell'infanzia
 
@@ -198,45 +209,45 @@ dell'infanzia. Una tale assunzione non può comportare per il Cantone maggiori o
 del posto.
 Art.
 
-17 15
+17 18
 
 Rimunerazione
 
 1 L'insegnante di scuola dell'infanzia viene rimunerata dall'ente responsabile in base alle lezioni annue impartite.
+
 2 Il Gran Consiglio fissa lo stipendio minimo nell’ordinanza sullo stipendio degli insegnanti di scuola popolare e di scuola
 
-dell'infanzia nel Cantone dei Grigioni (OSIns) 16 . Lo stipendio minimo annuo senza la tredicesima mensilità va fissato tra
+dell'infanzia nel Cantone dei Grigioni (OSIns) 19 . Lo stipendio minimo annuo senza la tredicesima mensilità va fissato tra
 i 47'000 ed i 73'000 franchi. Questi importi corrispondono allo stato dell’indice nazionale dei prezzi al consumo di 109,1
 punti (indice base maggio 1993).
 Art.
+1
 
 18
 
 Supplenza
 
-1
-
-17 Per le insegnanti di scuola dell'infanzia che interrompono la propria attività per oltre una settimana, devono essere
+20 Per le insegnanti di scuola dell'infanzia che interrompono la propria attività per oltre una settimana, devono essere
 
 impiegate possibilmente delle supplenti.
 2 Spetta all'ente responsabile indennizzare la titolare e la supplente.
-3
 
-18 Per supplenze che sono in relazione alla formazione professionale permanente della titolare, il Cantone può versare
-
+21 Per supplenze che sono in relazione alla formazione professionale permanente della titolare, il Cantone può versare
 sussidi per una durata massima da esso fissata, all'insegnante di scuola dell'infanzia supplita e alla sua supplente per un
 ammontare del 10-50 percento delle spese computabili.
+3
+
 Art.
+1
 
 19
 
 Formazione permanente
 
-19 Il Cantone può promuovere la formazione permanente delle insegnanti di scuola dell'infanzia segnatamente
+22 Il Cantone può promuovere la formazione permanente delle insegnanti di scuola dell'infanzia segnatamente
+
 organizzando corsi e versando sussidi. Esso può dichiarare obbligatoria la frequenza di manifestazioni di formazione
 permanente.
-1
-
 2 Il Gran Consiglio stanzia l'apposito credito nel preventivo.
 3 Il Governo regola i particolari.
 
@@ -285,12 +296,12 @@ Art.
 
 Ispettrice della scuola dell'infanzia
 
-20 Per la consulenza delle insegnanti di scuola dell'infanzia e degli enti responsabili nonché per la sorveglianza delle
+23 Per la consulenza delle insegnanti di scuola dell'infanzia e degli enti responsabili nonché per la sorveglianza delle
 
 scuole dell'infanzia il Governo nomina delle ispettrici delle scuole dell'infanzia.
 2
 
-21 Per la consulenza delle insegnanti di scuola dell'infanzia in speciali problemi di conduzione e rapporti personali che
+24 Per la consulenza delle insegnanti di scuola dell'infanzia in speciali problemi di conduzione e rapporti personali che
 
 richiedono un aiuto di carattere pedagogico-curativo o psicologico, si può far capo al Servizio psicologico scolastico
 oppure, d'intesa con la competente ispettrice di scuola dell'infanzia, in casi motivati ad altre autorità specifiche.
@@ -314,22 +325,19 @@ Governo, Dipartimento dell'educazione
 2 Il Dipartimento dell'educazione funge da dipartimento competente. Esso prende le decisioni e disposizioni che gli
 
 spettano in base alla presente legge.
+
 Art.
 
-25
+25 25
 
 Vie legali
 
 1 Le decisioni della commissione per la scuola dell'infanzia concernenti questioni relative alla scuola dell'infanzia
 
-possono essere impugnate entro 14 giorni dalla comunicazione dal direttamente colpito presso l'autorità da designarsi
+possono essere impugnate entro 30 giorni dalla comunicazione dal direttamente colpito presso l'autorità da designarsi
 da parte del comune.
+2 Decisioni concernenti la scuola dell'infanzia possono essere impugnate entro 30 giorni presso il Dipartimento.
 
-2
-
-22 Decisioni concernenti la scuola dell’infanzia possono essere impugnate entro 14 giorni presso il Dipartimento.
-
-Quest’ultimo decide in via definitiva.
 IV.
 Art.
 
@@ -361,7 +369,7 @@ manifestazioni organizzate dalla scuola dell'infanzia;
 
 2.
 
-23 responsabilità civile delle insegnanti di scuola dell'infanzia e dei bambini durante l'esercizio della scuola
+26 responsabilità civile delle insegnanti di scuola dell'infanzia e dei bambini durante l'esercizio della scuola
 
 dell'infanzia.
 7 Il Governo fissa i minimali delle assicurazioni.
@@ -391,9 +399,9 @@ Art.
 
 28
 
-b) Sussidi allo stipendio di insegnanti di scuola dell'infanzia 24
+b) Sussidi allo stipendio di insegnanti di scuola dell'infanzia 27
 
-25 A seconda della capacità finanziaria del comune, il Cantone versa sussidi dal 10 fino al 50 percento dell’importo
+28 A seconda della capacità finanziaria del comune, il Cantone versa sussidi dal 10 fino al 50 percento dell’importo
 
 forfettario fissato dal Gran Consiglio nell’OSIns allo stipendio di insegnanti di scuola dell’infanzia. L’importo forfettario va
 fissato tra i 56'000 ed i 70'000 franchi. Questi importi corrispondono allo stato dell’indice nazionale dei prezzi al consumo
@@ -442,10 +450,10 @@ Art.
 
 Entrata in vigore
 
-1 Il Governo stabilisce la data d'entrata in vigore 26 della presente revisione.
+1 Il Governo stabilisce la data d'entrata in vigore 29 della presente revisione.
 2 A tal data è abrogata la legge del 19 giugno 1983 sulle scuole materne del Cantone dei Grigioni (legge sulle scuole
 
-materne) 27 .
+materne) 30 .
 Note finali
 1
 
@@ -493,18 +501,18 @@ scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
 
 11
 
-Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno di
-scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
+Testo giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo intercantonale sul riconoscimento dei
+diplomi scolastici e professionali del 25 aprile 2006, AGS 2006, FUC 2006_1804; entrato in vigore il 1° gen. 2007.
 
 12
 
-Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno di
-scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
+Testo giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo intercantonale sul riconoscimento dei
+diplomi scolastici e professionali del 25 aprile 2006, AGS 2006, FUC 2006_1804; entrato in vigore il 1° gen. 2007.
 
 13
 
-Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno di
-scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3407; entrato in vigore
+il 1° gen. 2007.
 
 14
 
@@ -518,7 +526,8 @@ scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
 
 16
 
-CSC 421.080
+Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno di
+scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
 
 17
 
@@ -532,8 +541,7 @@ scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
 
 19
 
-Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno di
-scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
+CSC 421.080
 
 20
 
@@ -547,8 +555,8 @@ scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
 
 22
 
-Testo giusta DGC del 20 aprile 2004, 738; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 558; PGC 2003/2004, 757; posto in vigore il 15 ago. 2004 con DG del 10 ago. 2004
+Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno di
+scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
 
 23
 
@@ -562,10 +570,25 @@ scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
 
 25
 
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3408; entrato in vigore il
+1° gen. 2007.
+
+26
+
 Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno di
 scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
 
-26
+27
+
+Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno di
+scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
+
+28
+
+Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno di
+scuola dell'infanzia 2005/2006 con DG del 1° mar. 2005
+
+29
 
 In data 16 giugno 1992 il Governo ha decretato:
 La revisione totale della legge sulle scuole dell'infanzia, accettata dal popolo il 17 maggio 1992, viene dichiarata in
@@ -577,6 +600,6 @@ l'art. 22 cpv. 2, se è prevista la cooperazione dell'ispettorato delle scuole d
 l‘art. 29 lett. b)
 Le presenti disposizioni vengono dichiarate in vigore per l'inizio dell'anno di scuola dell'infanzia 1993/94
 
-27
+30
 
 AGS 1983, 1162
