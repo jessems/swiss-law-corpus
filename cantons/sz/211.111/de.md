@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.111"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/83044/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16817"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Zivilstandskreise
 1
 
 Das Zivilstandswesen ist Sache der Gemeinden. Sie werden zu diesem Zweck
-zu fünf Zivilstandskreisen zusammen gefasst.
+zu fünf Zivilstandskreisen zusammengefasst.
 2
 Die einzelnen Kreise umfassen das Gebiet folgender Gemeinden:
 Zivilstandskreis Schwyz:
@@ -58,7 +58,8 @@ Zivilstandskreis Höfe:
 Wollerau, Freienbach, Feusisberg
 Dienstleistungszentrum: Freienbach.
 3
-Die als Dienstleistungszentren bezeichneten Gemeinden erfüllen für den Zivilstandskreis die Aufgaben des Zivilstandsamtes nach eidgenössischem und kantonalem Recht.
+Die als Dienstleistungszentren bezeichneten Gemeinden erfüllen für den Zivilstandskreis die Aufgaben des Zivilstandsamtes nach eidgenössischem und
+kantonalem Recht.
 
 §2
 
@@ -73,7 +74,7 @@ Das Zivilstandsinspektorat ist im Zivilstandswesen zuständig, soweit ihm das
 eidgenössische und kantonale Recht Aufgaben zuweist oder für die nicht eine
 andere Instanz zuständig ist.
 
-SRSZ 31.01.2004
+SRSZ 1.2.2007
 
 1
 
@@ -160,6 +161,8 @@ und die hinterlegten Dokumente sind der Meldung beizulegen.
 
 § 10
 
+6
+
 Zivilstandsereignisse mit Auslandbezug
 
 1
@@ -169,7 +172,9 @@ a) Namensführungen, sofern ausländisches Recht auf den Namen anwendbar
 ist oder sein könnte;
 b) Kindesanerkennungen, sofern der das Kind anerkennende Vater oder das
 Kind nicht Schweizer Bürger ist;
-c) Ehevorbereitungsverfahren, wenn die Braut oder der Bräutigam das Schweizer Bürgerrecht nicht besitzt.
+c) Ehevorbereitungsverfahren, wenn die Braut oder der Bräutigam das Schweizer Bürgerrecht nicht besitzt;
+d) Vorverfahren zur Eintragung einer Partnerschaft, wenn eine Partnerin oder
+ein Partner das Schweizer Bürgerrecht nicht besitzt.
 2
 Das Zivilstandsinspektorat kann einen Zivilstandskreis von der Vorlegungspflicht ganz oder teilweise befreien.
 § 11
@@ -193,15 +198,17 @@ Verfahren und Rechtsschutz
 1
 
 Das Verfahren richtet sich, soweit das Bundesrecht nicht ausdrücklich etwas
-6
+7
 anderes regelt, nach der Verordnung über die Verwaltungsrechtspflege.
-2
-Der Regierungsrat beurteilt Beschwerden gegen Amtshandlungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie des Zivilstandsinspektorates.
-SRSZ 31.01.2004
+
+SRSZ 1.2.2007
 
 3
 
 211.111
+2
+
+Der Regierungsrat beurteilt Beschwerden gegen Amtshandlungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie des Zivilstandsinspektorates.
 § 14
 
 Weisungen
@@ -210,14 +217,16 @@ Weisungen
 
 Das Zivilstandsinspektorat kann Weisungen erlassen, soweit das Bundesrecht
 und das kantonale Recht keine abschliessende Regelung vorsehen.
-2
 Diese sind für die Zivilstandsämter verbindlich.
+
+2
+
 § 15
 
 Strafverfahren
 
-Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössi7
-schen Zivilstandsverordnung richten sich nach den Vorschriften über die Straf8
+Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössi8
+schen Zivilstandsverordnung richten sich nach den Vorschriften über die Straf9
 prozessordnung.
 
 V. Übergangs- und Schlussbestimmungen
@@ -242,19 +251,21 @@ Aufhebung und Änderung von Erlassen
 
 1
 
-Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverord9
+Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverord10
 nung vom 15. Dezember 1987 aufgehoben.
-2
 Die nachstehenden Erlasse werden wie folgt geändert:
+
+2
+
 a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November
-10
+11
 1959:
 
 § 1 Abs. 1
 1
 Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsbeamten ausgestellt und unterzeichnet.
 b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar
-11
+12
 1990:
 
 § 21 Abs. 2
@@ -273,13 +284,14 @@ Veröffentlichung und Inkrafttreten
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten
 in die Gesetzsammlung aufgenommen.
 2
-12
-Sie tritt unter Vorbehalt der Genehmigung durch den Bund am 1. Januar
 13
+Sie tritt unter Vorbehalt der Genehmigung durch den Bund am 1. Januar
+14
 2004 in Kraft.
 1
 
-Abl 2003 1834.
+GS 20-434 mit Änderung vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21111a).
+2
 SR 210.
 3
 SR 210.
@@ -288,23 +300,25 @@ SR 211.112.1.
 5
 SRSZ 210.100.
 6
-SRSZ 234.110.
+Abs. 1 Bst. d neu eingefügt am 19. Dezember 2006.
 7
-SR 211.112.1.
+SRSZ 234.110.
 8
-SRSZ 233.110.
+SR 211.112.1.
 9
-GS 17-725.
+SRSZ 233.110.
 10
-SRSZ 113.111.
+GS 17-725.
 11
-SRSZ 575.111.
+SRSZ 113.111.
 12
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003.
+SRSZ 575.111.
 13
-Abl 2003 1838.
-2
+Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003.
+14
+Abl 2003 1838; Änderung vom 19. Dezember 2006 ist am 1. Januar 2007 (Abl 2007 51) in
+Kraft getreten.
 
-SRSZ 31.01.2004
+SRSZ 1.2.2007
 
 5
