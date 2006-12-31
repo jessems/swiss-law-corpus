@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "166.1"
 title: "Dekret betreffend die Taggelder und Reiseentschädigungen in der Gerichts- und Justizverwaltung"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/123365/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22201"
 format: "pdf"
 ---
@@ -153,12 +153,12 @@ des membres et des suppléants de la Chambre des avocats,
 des membres de la Commission de conciliation contre les discriminations dans les rapports de
 travail,
 
-se monte à 240 francs [Teneur du 4. 2. 2003] par jour de séance. Les personnes qui sont rémunérées par
+se monte à 245 francs [Teneur du 29. 1. 2007] par jour de séance. Les personnes qui sont rémunérées par
 le canton n'ont pas droit à une indemnité si leur activité est considérée comme du temps de travail
 rémunéré. [Alinéa 1 selon teneur du 4. 4. 2001]
 2 Le membre des organes de la justice ou des tribunaux cités au première alinéa reçoit une indemnité
 
-comprise entre 240 et 480 francs [Teneur du 4. 2. 2003] pour chaque affaire à laquelle il participe en tant
+comprise entre 245 et 492 francs [Teneur du 29. 1. 2007] pour chaque affaire à laquelle il participe en tant
 que rédacteur du rapport (rapporteur ou corapporteur). Le montant de l'indemnité est fixé par le président
 du tribunal ou de la chambre concerné suivant l'importance et le volume de l'affaire traitée.
 3 Pour les affaires très longues et très complexes, le président du tribunal peut, avec l'approbation de la
@@ -167,7 +167,7 @@ Direction de la justice, des affaires communales et des affaires ecclésiastique
 accorder une indemnité plus élevée au rapporteur.
 4 Pour le traitement de chaque affaire à laquelle le membre ne participe pas en tant que rédacteur du
 
-rapport, l'indemnité se monte à 66 francs [Teneur du 4. 2. 2003] .
+rapport, l'indemnité se monte à 68 francs [Teneur du 29. 1. 2007] .
 5 Lorsqu'un membre est chargé, par une ordonnance du président, de conduire des enquêtes officielles à
 
 l'occasion d'un litige ou de participer à l'instruction d'une affaire, il a droit à l'indemnité journalière normale.
@@ -177,10 +177,10 @@ Art. 10a [Introduit le 4. 4. 2001]
 Indemnité pour la Commission des recours en matière fiscale
 1 L'indemnité journalière des membres et des membres suppléants de la Commission des recours en
 
-matière fiscale se monte à 240 francs [Teneur du 4. 2. 2003] par jour de séance.
+matière fiscale se monte à 245 francs [Teneur du 29. 1. 2007] par jour de séance.
 2 Le vice-président ou la vice-présidente, les membres et les membres suppléants reçoivent une
 
-indemnité supplémentaire de 79 francs [Teneur du 4. 2. 2003] lorsqu'ils président une séance de la
+indemnité supplémentaire de 81 francs [Teneur du 29. 1. 2007] lorsqu'ils président une séance de la
 commission.
 3 Les membres et les membres suppléants reçoivent pour l'étude des dossiers une demi-indemnité
 
@@ -249,9 +249,9 @@ Indemnité
 1 Les juges et les membres-suppléants ordinaires des tribunaux d'arrondissement ont droit à l'indemnité
 
 journalière suivante:
-jusqu'à six jours de séance par mois 201 francs [Teneur du 4. 2. 2003] ,
-de sept à neuf jours de séance par mois 268 francs [Teneur du 4. 2. 2003] ,
-à partir de dix jours de séance par mois 335 francs [Teneur du 4. 2. 2003] .
+jusqu'à six jours de séance par mois 206 francs [Teneur du 29. 1. 2007] ,
+de sept à neuf jours de séance par mois 275 francs [Teneur du 29. 1. 2007] ,
+à partir de dix jours de séance par mois 343 francs [Teneur du 29. 1. 2007] .
 L'indemnité journalière de la catégorie correspondante est appliquée à l'ensemble des jours de séance.
 2 ... [Abrogé le 7. 11. 1996]
 
@@ -279,9 +279,9 @@ Indemnité
 juge des mineurs ont droit à l'indemnité journalière suivante lorsqu'ils siègent au tribunal collégial: [Teneur
 du 16. 3. 1995]
 
-jusqu'à six jours de séance par mois 201 francs [Teneur du 4. 2. 2003] ,
-de sept à neuf jours de séance par mois 268 francs [Teneur du 4. 2. 2003] ,
-à partir de dix jours de séance par mois 335 francs [Teneur du 4. 2. 2003] .
+jusqu'à six jours de séance par mois 206 francs [Teneur du 29. 1. 2007] ,
+de sept à neuf jours de séance par mois 275 francs [Teneur du 29. 1. 2007] ,
+à partir de dix jours de séance par mois 343 francs [Teneur du 29. 1. 2007] .
 L'indemnité journalière de la catégorie correspondante est appliquée à l'ensemble des jours de séance.
 [Teneur du 16. 3. 1995]
 2 Une indemnité de 32 francs [Teneur du 14. 12. 2000] par jour de séance est versée aux juges spécialisés
@@ -306,10 +306,10 @@ Art. 14
 Indemnité
 1 Les remplaçants légaux des fonctionnaires de district, s'ils ne sont pas fonctionnaires ou employés de
 
-l'Etat, touchent, pour leurs vacations, une indemnité journalière de 82 francs [Teneur du 4. 2. 2003] pour
-une participation inférieure à trois heures et de 144 francs [Teneur du 4. 2. 2003] pour une participation
+l'Etat, touchent, pour leurs vacations, une indemnité journalière de 84 francs [Teneur du 29. 1. 2007] pour
+une participation inférieure à trois heures et de 147 francs [Teneur du 29. 1. 2007] pour une participation
 comprise entre trois et cinq heures. En cas de participation supérieure à cinq heures, ils reçoivent un
-supplément de 34 francs [Teneur du 4. 2. 2003] . Ils ne reçoivent aucune indemnité les jours où leur
+supplément de 35 francs [Teneur du 29. 1. 2007] . Ils ne reçoivent aucune indemnité les jours où leur
 participation n'est pas requise.
 2 Dans les cas particuliers, notamment lors de remplacements de longue durée, la Direction de la justice,
 
@@ -364,3 +364,5 @@ ROB 02–71; en vigueur dès le 1. 7. 2001
 ROB 03–34; en vigueur dès le 1. 1. 2003
 15.6.2005 D
 ROB 05–69; en vigueur dès le 1. 9. 2005
+15./29.1.2007 D
+ROB 07–30; en vigueur dès le 1. 1. 2007
