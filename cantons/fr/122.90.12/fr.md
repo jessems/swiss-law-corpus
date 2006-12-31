@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.12"
 title: "Beschluss über die Personalverwaltung der Verwaltungseinheiten, die versuchsweise die Führung mit Leistungsauftrag anwenden"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/26780/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5820"
 format: "pdf"
 ---
@@ -94,10 +94,8 @@ Gestion par mandats de prestations, gestion du personnel – A
 
 2 Reste réservé également l’arrêté du 11 juillet 2000 relatif aux règles de
 
-gestion financière des unités administratives
+gestion financière des unités administratives appliquant,
 expérimental, la gestion par mandats de prestations.
-
-appliquant,
 
 à
 
@@ -124,8 +122,11 @@ l’unité ou par son remplaçant ou sa remplaçante.
 préavis du Service du personnel et d’organisation (ci-après : le Service),
 déléguer certaines compétences de décision à des cadres de l’unité.
 Art. 6
+
 Gestion des postes de travail
+
 1 La gestion des postes de travail est régie par les directives du Conseil
+
 d’Etat y relatives, sous réserve des dispositions suivantes :
 a) l’engagement de personnel additionnel par rapport aux équivalents
 plein-temps (EPT) budgétisés se fait sous contrat de droit privé, pour
@@ -167,7 +168,6 @@ Direction par objectifs et évaluation
 
 par objectifs et d’évaluation pour les cadres et le personnel.
 2 La direction par objectifs sera introduite progressivement, mais au plus
-
 tard le 1er janvier 2003 pour l’ensemble des unités administratives.
 3 Les systèmes de direction par objectifs et d’évaluation respectifs :
 a) font l’objet d’une consultation des cadres, du personnel et des
@@ -280,7 +280,7 @@ Gestion par mandats de prestations, gestion du personnel – A
 Art. 18
 Entrée en vigueur et publication
 1 Cet arrêté entre en vigueur le 1er janvier 2002 et expire le 31 décembre
-2006.
+2007.
 2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
 7
