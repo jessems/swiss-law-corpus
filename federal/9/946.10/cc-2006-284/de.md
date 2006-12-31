@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/284"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Schweizerische Exportrisikoversicherung (Exportrisikoversicherungsgesetz, SERVG)"
 short: "SERVG"
 lang: "de"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20060601-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 946.10
 
 (Exportrisikoversicherungsgesetz, SERVG)
-vom 16. Dezember 2005 (Stand am 16. Mai 2006)
+vom 16. Dezember 2005 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 100 Absatz 1 und 101 Absatz 1 der Bundesverfassung1,
@@ -177,10 +177,11 @@ Art. 11
 
 Versicherung
 
-1 Die SERV versichert Lieferungen und Dienstleistungen ins Ausland (Exportge-
+1 Die
 
-schäfte) gegen Rückstände im Zahlungseingang oder gegen andere Verluste aus
+SERV versichert Lieferungen und Dienstleistungen ins Ausland (Exportgeschäfte) gegen Rückstände im Zahlungseingang oder gegen andere Verluste aus
 Forderungen gegenüber staatlichen oder privaten Schuldnerinnen.
+
 2 Der Bundesrat konkretisiert im Rahmen der nachfolgenden Bestimmungen in einer
 
 Verordnung den Inhalt, den Abschluss und die Abwicklung des Versicherungsgeschäfts.
@@ -295,12 +296,10 @@ Art. 17
 
 Versicherungsleistungen
 
-1 Wird
+1 Wird eine Not leidende Forderung oder ein Schaden angemeldet, so leistet die
 
-eine notleidende Forderung oder ein Schaden angemeldet, so leistet die
 SERV den im Versicherungsvertrag festgelegten Anteil am nachgewiesenen Verlust
 oder Zahlungsrückstand.
-
 2 Die Versicherungsdeckung beträgt höchstens 95 Prozent des versicherten Betrags.
 
 Der Bundesrat legt die Maximalsätze der Versicherungsdeckung nach Risiken und
@@ -338,9 +337,9 @@ Art. 19
 
 Versicherungsfall
 
-1 Im Versicherungsfall gehen die notleidende Forderung samt Nebenrechten und das
+1 Im Versicherungsfall gehen die Not leidende Forderung samt Nebenrechten und
 
-Eigentum an nicht ausgeliefertem Exportgut im Ausmass ihrer Zahlung an die
+das Eigentum an nicht ausgeliefertem Exportgut im Ausmass ihrer Zahlung an die
 SERV über.
 2 Nach Eintreten des Versicherungsfalls ist die Versicherungsnehmerin verpflichtet,
 
@@ -659,9 +658,12 @@ Artikel 6 periodisch evaluiert werden.
 
 6. Abschnitt: Strafbestimmungen
 Art. 36
-1 Mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 200 000 Franken wird
+1 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätz-
 
-bestraft, wer vorsätzlich:
+lich:9
+
+9
+
 a.
 
 durch unrichtige oder unvollständige Angaben für sich oder eine andere Person den Abschluss einer Versicherung oder die Leistungen einer solchen
@@ -678,23 +680,24 @@ c.
 seinen Pflichten zur Vermeidung von Verlusten nach Artikel 16 Absatz 2
 nicht nachkommt;
 
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+
+9
+
+946.10
 d.
+
+Aussenhandel
 
 seinen Pflichten zur Unterstützung der SERV bei der Eintreibung oder zur
 Verwertung von nicht ausgeliefertem Exportgut nach Artikel 19 Absatz 2
 erster Satz nicht nachkommt.
 
 2 Strafbar ist auch die im Ausland begangene Tat.
-
-9
-
-946.10
-
-Aussenhandel
-
 3 Die Strafverfolgung auf Grund der besonderen Bestimmungen des Strafgesetz-
 
-buches9 bleibt in allen Fällen vorbehalten.
+buches10 bleibt in allen Fällen vorbehalten.
 4 Die Strafverfolgung obliegt den Kantonen. Sämtliche Urteile und Einstellungs-
 
 beschlüsse sind vollständig und unverzüglich der Bundesanwaltschaft mitzuteilen.
@@ -704,24 +707,21 @@ Art. 37
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Bundesgesetz vom 26. September 195810 über die Exportrisikogarantie wird
+1 Das Bundesgesetz vom 26. September 195811 über die Exportrisikogarantie wird
 
 aufgehoben.
-2 Das Bundesgesetz vom 24. März 200011 über den Abschluss von Schuldenkonso-
+2 Das Bundesgesetz vom 24. März 200012 über den Abschluss von Schuldenkonso-
 
 lidierungsabkommen wird wie folgt geändert:
 Art. 1 Abs. 1
-1 Der Bundesrat wird ermächtigt, Abkommen über die Konsolidierung einschliess-
-
-lich die Minderung von schweizerischen Forderungen, die dem Bund zustehen,
-abzuschliessen und die erforderlichen finanziellen Verpflichtungen einzugehen.
+...
 Art. 38
 
 Übergangsbestimmungen
 
 1 Garantien, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, werden wei-
 
-terhin auf Grund des Bundesgesetzes vom 26. September 195812 über die Exportrisikogarantie behandelt.
+terhin auf Grund des Bundesgesetzes vom 26. September 195813 über die Exportrisikogarantie behandelt.
 2 Absatz 1 gilt auch für Zusicherungen von Garantien, sofern bei der Zusicherung
 
 kein Vorbehalt neuen Rechts aufgenommen wurde.
@@ -734,31 +734,32 @@ Errichtung der SERV
 zes. Sie tritt an die Stelle des Fonds für die Exportrisikogarantie.
 2 Sie übernimmt die Aktiven und Passiven des Fonds sowie die Rechte und Pflichten
 
-der heutigen Exportrisikogarantie (ERG) nach dem Bundesgesetz vom 26. September 195813 über die Exportrisikogarantie.
-3 Der Bundesrat trifft folgende Vorkehren:
+der heutigen Exportrisikogarantie (ERG) nach dem Bundesgesetz vom 26. September 195814 über die Exportrisikogarantie.
 
-a.
-
-9
 10
 11
 12
 13
+14
 
 10
 
-Er bestimmt den Zeitpunkt der Übertragung der Aktiven und Passiven sowie
-der Rechte und Pflichten. Die Übertragung und notwendige Einträge erfolgen steuer- und gebührenfrei.
-
 SR 311.0
 [AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
-SR 973.20
+SR 973.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 [AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
 [AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
 
 Exportrisikoversicherungsgesetz
 
 946.10
+
+3 Der Bundesrat trifft folgende Vorkehren:
+
+a.
+
+Er bestimmt den Zeitpunkt der Übertragung der Aktiven und Passiven sowie
+der Rechte und Pflichten. Die Übertragung und notwendige Einträge erfolgen steuer- und gebührenfrei.
 
 b.
 
@@ -779,12 +780,12 @@ Art. 40
 
 Die Arbeitsverhältnisse der Angestellten der bisherigen Geschäftsstelle der ERG
 gehen auf den Zeitpunkt des Inkrafttretens dieses Gesetzes auf die SERV über.
-Vorbehalten bleiben die Ernennung der Direktorin oder des Direktors nach Artikel 24 Absatz 3 Buchstabe a dieses Gesetzes und Artikel 333 des Obligationenrechts14.
+Vorbehalten bleiben die Ernennung der Direktorin oder des Direktors nach Artikel 24 Absatz 3 Buchstabe a dieses Gesetzes und Artikel 333 des Obligationenrechts15.
 Art. 41
 
 Übergangsbestimmung zum Rechtsschutz
 
-Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200515 wird der
+Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200516 wird der
 Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt:
 Die Rekurskommission EVD beurteilt:
 1. als Schiedskommission Streitigkeiten aus Versicherungsverträgen;
@@ -796,15 +797,15 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:16 1. Januar 2007
+Datum des Inkrafttretens:17 1. Januar 2007
 Art. 3 und 22−27: 1. Juni 2006
 
-14
 15
 16
+17
 
 SR 220
-SR 173.32; BBl 2005 4093
+SR 173.32
 BRB vom 12. April 2006 (2006 1812).
 
 11
