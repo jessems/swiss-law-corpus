@@ -4,8 +4,8 @@ sr: "172.056.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/369"
 title: "Verordnung des UVEK vom 18. Juli 2002 über die Nichtunterstellung unter das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/369/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-369-20020901-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/369/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-369-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,14 +13,13 @@ format: "pdf"
 Verordnung des UVEK
 über die Nichtunterstellung unter das öffentliche
 Beschaffungsrecht
-vom 18. Juli 2002 (Stand am 27. August 2002)
+vom 18. Juli 2002 (Stand am 5. Dezember 2006)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie
 und Kommunikation
 gestützt auf Artikel 2b der Verordnung vom 11. Dezember 19951
 über das öffentliche Beschaffungswesen,
 verordnet:
-
 Art. 1
 
 Geltungsbereich
@@ -37,6 +36,7 @@ Gesuch
 Auftraggeberinnen und die Wettbewerbskommission (WEKO) können ein
 Gesuch um Befreiung von der Unterstellung unter das öffentliche Beschaffungsrecht
 stellen.
+
 2 Die dem Bundesrecht unterstellten Auftraggeberinnen reichen das Gesuch beim
 
 Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
@@ -61,12 +61,11 @@ SR 172.056.11
 2
 SR 0.172.052.68
 3
-SR 0.632.31; BBl 2001 5028
+SR 0.632.31
 
 1
 
 172.056.111
-
 Art. 4
 
 Weisungen an die Verwaltung
@@ -74,33 +73,36 @@ Weisungen an die Verwaltung
 Befreiung von der Unterstellung
 
 Sind die Voraussetzungen für die Befreiung von der Unterstellung erfüllt, so befreit
-das UVEK den Bereich oder Teilbereich von der Unterstellung. Die befreiten
-Bereiche oder Teilbereiche werden im Anhang dieser Verordnung aufgeführt.
-Art. 5
+das UVEK den Bereich oder Teilbereich von der Unterstellung. Die befreiten Bereiche oder Teilbereiche werden im Anhang dieser Verordnung aufgeführt.
+Art. 54
 
 Feststellungsverfügungen
 
 1 Erachtet das UVEK die Voraussetzungen für die Befreiung eines Bereichs oder
 
 Teilbereichs von der Unterstellung unter das öffentliche Beschaffungsrecht als nicht
-erfüllt, so kann die Gesuchstellerin vom UVEK eine Feststellungsverfügung verlangen; gegen diese kann Beschwerde bei der Rekurskommission für Wettbewerbsfragen geführt werden.
+erfüllt, so kann die Gesuchstellerin vom UVEK eine Feststellungsverfügung verlangen; gegen diese kann Beschwerde beim Bundesverwaltungsgericht geführt werden.
 2 Wird ein Bereich oder Teilbereich von der Unterstellung unter das öffentliche
 
 Beschaffungsrecht befreit, so kann jeder potenzielle Anbieter und jede potenzielle
 Anbieterin vom UVEK eine Feststellungsverfügung verlangen; gegen diese kann
-Beschwerde bei der Rekurskommission für Wettbewerbsfragen geführt werden.
+Beschwerde beim Bundesverwaltungsgericht geführt werden.
 Art. 6
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2002 in Kraft.
 
+4
+
 2
+
+Fassung gemäss Ziff. I der V des UVEK vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4777).
 
 Nichtunterstellung unter das öffentliche Beschaffungsrecht
 
 172.056.111
-
 Anhang
 
 Von der Unterstellung befreite Bereiche und Teilbereiche
