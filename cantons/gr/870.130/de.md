@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.130"
 title: "Verordnung über die Erhebung von Gebühren und Kosten von den Motorfahrzeug- und Fahrradhaltern im Kanton Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/40845/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7853"
 format: "pdf"
 ---
@@ -38,57 +38,55 @@ irgendwelcher Art etc.
 20.–
 
 c)
+
+4 Erstmaliges Ausstellen eines Führerausweises im
+
+Kreditkartenformat (FAK)
 d)
-2.
-
-4 Erstmaliges Ausstellen eines Führerausweises
-
-im Kreditkartenformat (FAK)
 
 70.–
 
-5 Ersatz eines FAK infolge Verlust oder
-Änderungen irgendwelcher Art
-
+5 Ersatz eines FAK infolge Verlust oder Änderungen
+irgendwelcher Art
 50.–
 
 6 Lernfahrausweise
 
-Sämtliche Prüfungs- und Ausweisgebühren sind im Voraus
-zu entrichten. Werden Führerausweise nicht innert Frist
-erworben, so kann nach Fristablauf eine entsprechende
-Rückvergütung beantragt werden.
-3.
+2.
 
-Führerausweise
+Sämtliche Prüfungs- und Ausweisgebühren sind im Voraus zu entrichten. Werden Führerausweise nicht innert Frist
+erworben, so kann nach Fristablauf eine entsprechende Rückvergütung beantragt werden.
+3.
 
 4.
 
 Art.
 
+Führerausweise
 a)
 
-7 Austausch eines ausländischen Führerausweises 200.–
+7 Austausch eines ausländischen Führerausweises
 
 b)
 
 ... 8
+
+200.–
 
 Fahrzeugausweise
 a)
 
 Neuer oder Duplikat für Mofa
 
-30.–
-
 b)
 
-Generelle Bewilligung für Ersatzfahrzeuge, pro
-Jahr und Fahrzeug
-
+Generelle Bewilligung für Ersatzfahrzeuge, pro Jahr
+und Fahrzeug
 30.–
 
 2
+
+30.–
 
 Prüfungsgebühren
 
@@ -210,41 +208,38 @@ q)
 
 12 Abbruch oder Zurückweisung einer
 
+Führerprüfung
+r)
+
 volle
 Prüfungsgebühr
 
-Führerprüfung
-
-3.
-
-r)
-
 13 Für Funktionsprüfungen bei Invaliden sowie die
-daraus resultierenden Eintragungen im Führer- /
-bzw. Fahrzeugausweis werden keine Kosten
-belastet.
 
+daraus resultierenden Eintragungen im Führer/bzw. Fahrzeugausweis werden keine Kosten
+belastet.
 s)
+3.
 
 14 Berufsmässige Personentransporte
 
 140.–
 
 Fahrzeugprüfungen 15
+
 Fahrzeug GG
 in kg
 
-Nachprüfungen typengeprüft
+Nachprüfungen
+
+typengeprüft
 
 teilweise
 typengeprüft
 
-nicht
-typengeprüft
+nicht typengeprüft
 
-bis
-
-1 000
+bis 1 000
 
 50.–
 
@@ -254,9 +249,7 @@ bis
 
 140.–
 
-bis
-
-3 500
+bis 3 500
 
 70.–
 
@@ -266,9 +259,7 @@ bis
 
 210.–
 
-bis
-
-6 000
+bis 6 000
 
 100.–
 
@@ -278,9 +269,7 @@ bis
 
 280.–
 
-bis
-
-12 000
+bis 12 000
 
 140.–
 
@@ -290,9 +279,7 @@ bis
 
 350.–
 
-bis
-
-18 000
+bis 18 000
 
 210.–
 
@@ -302,9 +289,7 @@ bis
 
 420.–
 
-bis
-
-32 000
+bis 32 000
 
 280.–
 
@@ -314,9 +299,7 @@ bis
 
 560.–
 
-über
-
-32 000
+über 32 000
 
 380.–
 
@@ -330,15 +313,13 @@ bis
 
 massgebend.
 4.
+a)
+b)
+c)
 
 Besondere Fälle 17
-a)
-
-b)
-
-Unbegründetes oder zu spät
-entschuldigtes Nichterscheinen zur
-Fahrzeugprüfung
+Unbegründetes oder zu spät entschuldigtes
+Nichterscheinen zur Fahrzeugprüfung
 
 volle Prüfungsgebühr
 
@@ -346,8 +327,6 @@ Abbruch oder Zurückweisung einer
 Fahrzeugprüfung
 
 volle Prüfungsgebühr
-
-c)
 
 18 Mängelnachprüfungen
 
@@ -368,24 +347,21 @@ verrechnet.
 
 e)
 
-20 Teilabnahmen, technische
+20 Teilabnahmen, technische Änderungen
 
-Änderungen und polizeilich
-gemeldete Mängel
+und polizeilich gemeldete Mängel
 
 Fr. 35.– pro angebrochene ¼
 Stunde.
 
+21 Verarbeitung der Reparaturbestätigungen
+
+20.–
+
 f)
-
-21 Verarbeitung der
-
-Reparaturbestätigungen
 Art.
 
 3 22
-
-20.–
 
 Besondere Gebühren und Bewilligungen
 
@@ -393,9 +369,9 @@ Besondere Gebühren und Bewilligungen
 
 a)
 
-24 Polizeilicher Einzug von Kontrollschildern und/oder
+24 Polizeilicher Einzug von Kontrollschildern
 
-Fahrzeugausweisen
+und/oder Fahrzeugausweisen
 
 200.–
 
@@ -407,44 +383,51 @@ Bescheinigungen aller Art
 
 c)
 
-Umbuchungsgebühr für nichteingelöste Nachnahmen
+Umbuchungsgebühr für nichteingelöste
+Nachnahmen
 
 5.–
 
-d)
-
-25 Wiederinverkehrssetzungs- inkl. Lagergebühr sowie
-
+25 Wiederinverkehrssetzungs- inkl.
+Lagergebühr sowie
 Wiederaushändigungsgebühr bei hinterlegten
 Sonderbewilligungen
-e)
 
 40.–
 
-26 Verfügungen im Administrativmassnahme- und
+d)
 
-Bussenverfahren gemäss Gesetz über das Verfahren in
-Verwaltungs- und Verfassungssachen bzw.
-Strafprozessordnung
+e)
+
+26 Verfügungen im Administrativmassnahme-
+
+und Bussenverfahren
+
 f)
-g)
-h)
 
-27 Verlängerung der Hinterlegungsdauer von
+gemäss
+Verwaltungsrechtspflegegesetz 27
+beziehungsweise
+Strafprozessordnung 28
+
+29 Verlängerung der Hinterlegungsdauer von
 
 Kontrollschildern jeweils
 
 50.–
 
-28 Bearbeitung des Prüfungsberichtes 13.20 A aus
-Selbstabnahmen
+g)
 
+30 Bearbeitung des Prüfungsberichtes 13.20 A
+aus Selbstabnahmen
 20.–
 
-29 Prüfung des Gesuchs bei erstmaliger Erteilung eines
+h)
 
-Kollektiv-Fahrzeugausweises (Händlerschild) und
-Augenschein
+31 Prüfung des Gesuchs bei erstmaliger
+
+Erteilung eines Kollektiv-Fahrzeugausweises
+(Händlerschild) und Augenschein
 
 i)
 
@@ -460,73 +443,77 @@ i)
 
 200.–
 
-30 Bearbeitungsgebühr bei Erteilung eines weiteren
+32 Bearbeitungsgebühr bei Erteilung eines
 
-Kollektiv-Fahrzeugausweises
+weiteren Kollektiv-Fahrzeugausweises
 
 100.–
 
 j)
 
-31 Bearbeitung Code 178
+33 Bearbeitung Code 178
 
 50.–
 
 k)
 
-32 Fähigkeitsprüfung für Bewerber um einen KollektivFahrzeugausweis
+34 Fähigkeitsprüfung für Bewerber um einen
+
+Kollektiv-Fahrzeugausweis
+l)
 
 240.–
 
-l)
+35 Prüfung des Gesuchs bei erstmaliger
 
-33 Prüfung des Gesuchs bei erstmaliger Erteilung der
-
-Bewilligung für Selbstabnahmen durch das Gewerbe
-(Besichtigung der Einrichtung)
+Erteilung der Bewilligung für Selbstabnahmen
+durch das Gewerbe (Besichtigung der
+Einrichtung)
 
 320.–
 
 m)
 
-34 Instruktion der Sachbearbeiter
+36 Instruktion der Sachbearbeiter
 
 240.–
 
 n)
 
-35 Inspektion der Fahrschulen
+37 Inspektion der Fahrschulen
 
 330.–
 
 o)
 
-36 Bewilligung zum Ablegen der Führerprüfung in einem
-anderen Kanton
+38 Bewilligung zum Ablegen der Führerprüfung
+
+in einem anderen Kanton
+p)
+
+39 Zulassungsbewilligung zur Ausbildung als
+
+Fahrlehrer inkl. Prüfung der Unterlagen
+q)
+
+240.–
+
+40 Zulassung Bewilligung für Ausbilder von
+
+Lastwagenführer-Lehrlingen
+r)
 
 30.–
 
-p)
-
-37 Zulassungsbewilligung zur Ausbildung als Fahrlehrer inkl.
-
-Prüfung der Unterlagen
-q)
-
-38 Zulassung Bewilligung für Ausbilder von Lastwagenführer-
-
-Lehrlingen
-r)
-s)
-
-240.–
 120.–
 
-39 Bewilligung von Reklameaufschriften an Linienfahrzeugen
+41 Bewilligung von Reklameaufschriften an
 
-(Art. 26/4 BAV)
+Linienfahrzeugen (Art. 26/4 BAV)
 
 200.–
+
+s)
 
 EDV-Auswertungen, pro Lauf
 
@@ -534,39 +521,40 @@ EDV-Auswertungen, pro Lauf
 
 t)
 
-EDV-Auswertungen, Kollektivbezüge, je Liste im Minimum
-
-u)
-
-Ärztliche, psychologische, psychotechnische und andere
-Untersuchungen gehen zu Lasten des Ausweisbewerbers
-resp. -Inhabers.
-
-v)
-
-40 Für besondere Amtshandlungen, die noch nicht
+EDV-Auswertungen, Kollektivbezüge, je Liste
+im Minimum
 
 20.–
 
-beschrieben wurden, z.B. Augenscheine, zeitlicher Aufwand
-für Expertisen usw. wird ein Betrag von Franken 70.– pro
-angebrochene halbe Stunde belastet.
+u)
+
+Ärztliche, psychologische, psychotechnische
+und andere Untersuchungen gehen zu Lasten
+des Ausweisbewerbers resp. -Inhabers.
+
+v)
+
+42 Für besondere Amtshandlungen, die noch
+nicht beschrieben wurden, z. B. Augenscheine,
+zeitlicher Aufwand für Expertisen usw. wird ein
+Betrag von Franken 70.– pro angebrochene
+halbe Stunde belastet.
+
 w)
 
-41 Dringlichkeitszuschlag für Amtshandlungen ausserhalb
-der üblichen Bearbeitungsfristen
+43 Dringlichkeitszuschlag für Amtshandlungen
 
+ausserhalb der üblichen Bearbeitungsfristen
 oder Terminvereinbarungen
 
-20.– bis zur vollen
-Grundgebühr
+20.– bis zur vollen Grundgebühr
 
-42 Bei ausserordentlichen Arbeitseinsätzen ausserhalb der üblichen Prüfungsorte werden die entsprechenden
+44 Bei ausserordentlichen Arbeitseinsätzen ausserhalb der üblichen Prüfungsorte werden die entsprechenden
 
 Mehrkosten nach den regierungsrätlichen Grundsätzen für die Selbstkostenverrechnung belastet.
 Art.
 
-4 43
+4 45
 
 Kontrollschilder und Signaltafeln
 
@@ -604,12 +592,12 @@ dieser Gebühr befreit.
 Halters 20 Franken verrechnet.
 3
 
-44 Teilt das Strassenverkehrsamt einer Halterin oder einem Halter wunschgemäss eine bestimmte oder bestimmbare
+46 Teilt das Strassenverkehrsamt einer Halterin oder einem Halter wunschgemäss eine bestimmte oder bestimmbare
 
 Kontrollschildnummer zu, so ist es berechtigt, eine Zusatzgebühr zu erheben.
 Art.
 
-5 45
+5 47
 
 Gebühren für Sonderbewilligungen
 
@@ -619,156 +607,130 @@ Für Sonderbewilligungen werden erhoben:
 Einzelbewilligungen;
 1.1
 
-46 Ausstellgebühr pro Bewilligung
+48 Ausstellgebühr pro Bewilligung
 
 1.2
 
-47 Zuschlagsgebühr für Überschreitung der
-
-50.–
+49 Zuschlagsgebühr für Überschreitung der
 
 gesetzlichen beziehungsweise signalisierten
 Gewichte auf Haupt- und Nebenstrassen:
-a)
-b)
 
-1.3
+50.–
 
-Pro angebrochene t/km über dem
-zugelassenen Gewicht
+a) Pro angebrochene t/km über dem zugelassenen
+Gewicht
 
 –.15
 
-Bei Überschreitung der zugelassenen
-Achslasten erhöht sich die Zuschlagsgebühr
-gemäss Buchstabe a) um 25 % für jede
-angebrochene Tonne
+b) Bei Überschreitung der zugelassenen Achslasten
+erhöht sich die Zuschlagsgebühr gemäss
+Buchstabe a) um 25 % für jede angebrochene
+Tonne
+1.3
 
-48 Zuschlagsgebühr für Überschreitung der
+50 Zuschlagsgebühr für Überschreitung der
 
 gesetzlichen beziehungsweise signalisierten
 Gewichte auf Nationalstrassen:
-a)
 
-Bis 30 km Fahrstrecke pro angebrochene 10
-t über dem zugelassenen Gewicht
-30.–
-
-b)
-c)
-d)
-e)
 2.
 
-Bis 60 km Fahrstrecke pro angebrochene
-10 t über dem zugelassenen Gewicht t
+a) Bis 30 km Fahrstrecke pro angebrochene 10 t
+über dem zugelassenen Gewicht
+
+30.–
+
+b) Bis 60 km Fahrstrecke pro angebrochene 10 t
+über dem zugelassenen Gewicht t
 
 60.–
 
-Bis 120 km Fahrstrecke pro angebrochene
-10 t über dem zugelassenen Gewicht
+c) Bis 120 km Fahrstrecke pro angebrochene 10 t
+über dem zugelassenen Gewicht
 
 120.–
 
-Bis 240 km Fahrstrecke pro angebrochene
-10 t über dem zugelassenen Gewicht
+d) Bis 240 km Fahrstrecke pro angebrochene 10 t
+über dem zugelassenen Gewicht
 
 240.–
 
-Über 240 km Fahrstrecke pro angebrochene
-10 t über dem zugelassenen Gewicht
+e) Über 240 km Fahrstrecke pro angebrochene 10 t
+über dem zugelassenen Gewicht
+
 480.–
 
-49 Jahresbewilligungen für bestimmte Strassenzüge:
+51 Jahresbewilligungen für bestimmte Strassenzüge:
 
 2.1
 
-50 Ausstellgebühr pro Bewilligung oder Duplikat
+52 Ausstellgebühr pro Bewilligung oder Duplikat
 
 2.2
 
 Zusatzgebühr für:
-a)
 
-Transporte besonderer Güter an Ladegabeln
-sowie Mitführen von Kleincontainern an
-geeigneten Zugfahrzeugen
+50.–
+
+a) Transporte besonderer Güter an Ladegabeln
+sowie Mitführen von Kleincontainern an geeigneten
+Zugfahrzeugen
 96.–
 
-b)
+2.3
 
-Gewerbliche Verwendung
-landwirtschaftlicher Fahrzeuge
+b) Gewerbliche Verwendung landwirtschaftlicher
+Fahrzeuge
 
 96.–
 
-Anbaugeräte an landwirtschaftlichen
+c) Anbaugeräte an landwirtschaftlichen
 Motorfahrzeugen
 
 24.–
 
-d)
-
-51 Landwirtschaftlicher Ausnahmeanhänger
+d) 53 Landwirtschaftlicher Ausnahmeanhänger
 
 120.–
 
-e)
-
-52 Arbeits- und Transportmotorfahrzeuge mit
-
-c)
-
-f)
-g)
-
-h)
-
-i)
-
-k)
-2.3
-
+e) 54 Arbeits- und Transportmotorfahrzeuge mit
 einer Höchstgeschwindigkeit bis 30 km/h
 
 120.–
 
-Arbeits- und Transportmotorfahrzeuge mit
-einer Höchstgeschwindigkeit über 30 km/h
+f) Arbeits- und Transportmotorfahrzeuge mit einer
+Höchstgeschwindigkeit über 30 km/h
 
 120.–
 
-53 Arbeits-, Wohn- und Sportgeräte-
-
-Anhänger bis zum gesetzlich zugelassenen
-Gewicht
+g) 55 Arbeits-, Wohn- und Sportgeräte-Anhänger
+bis zum gesetzlich zugelassenen Gewicht
 
 120.–
 
-Arbeits-, Wohn- und Sportgeräte-Anhänger
-über dem gesetzlich zugelassenen Gewicht,
-höchstens bis 40 t Gesamtzuggewicht
+h) Arbeits-, Wohn- und Sportgeräte-Anhänger über
+dem gesetzlich zugelassenen Gewicht, höchstens
+bis 40 t Gesamtzuggewicht
 
 120.–
 
-54 Schwertransportanhänger bis zu einem
-
-Betriebsgewicht des Zuges von 40 t und bis
-zur gesetzlich zugelassenen Achslast
+i) 56 Schwertransportanhänger bis zu einem
+Betriebsgewicht des Zuges von 40 t und bis zur
+gesetzlich zugelassenen Achslast
 
 400.–
 
-Überschreiten der gesetzlich zugelassenen
+k) Überschreiten der gesetzlich zugelassenen
 Masse durch das Transportgut
 
 120.–
+57 Werkinterner
 
-55 Werkinterner Verkehr: Bearbeitungsgebühr für
+Verkehr:
 
-erstmalige Erteilung
+Bearbeitungsgebühr für erstmalige Erteilung
 3.
-
-50.–
 
 250.–
 
@@ -777,27 +739,27 @@ Kosten für statische Nachprüfungen:
 
 Art.
 
-6 56
+6 58
 
 Art.
 
 7
 
-Bei Sonderbewilligungen, die eine statische
-Nachprüfung von Kunstbauten bedingen, werden
-dem Gesuchsteller die daraus verursachten Kosten
-durch das kant. Tiefbauamt verrechnet.
+Bei Sonderbewilligungen, die eine statische Nachprüfung von Kunstbauten bedingen, werden dem
+Gesuchsteller die daraus verursachten Kosten durch das kant. Tiefbauamt verrechnet.
 
 Gebühren für Ausnahmebewilligungen
 
 1 Für Ausnahmebewilligungen gemäss Artikel 2 der Vollziehungsverordnung der Regierung zur grossrätlichen
 
-Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr 57 beträgt die Gebühr Fr. 10.– bis Fr. 1 000.–.
+Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr 59 beträgt die Gebühr Fr. 10.– bis Fr. 1 000.–.
 2
 
-58 In besonderen Fällen kann diese Gebühr bis auf 5 000 Franken erhöht werden.
+60 In besonderen Fällen kann diese Gebühr bis auf 5 000 Franken erhöht werden.
 
-3 .... 59
+3 ...
+
+61
 
 Art.
 
@@ -806,11 +768,11 @@ Art.
 Gebührenerlass
 
 Für die Fahrzeuge des Kantons und der in Artikel 15 Absatz 1 der Vollziehungsverordnung der Regierung zur
-grossrätlichen Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr 60 erwähnten Personen werden
-keine Gebühren erhoben. 61 Über weitere Erlassgesuche entscheidet das Strassenverkehrsamt.
-Art.
+grossrätlichen Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr 62 erwähnten Personen werden
+keine Gebühren erhoben. 63 Über weitere Erlassgesuche entscheidet das Strassenverkehrsamt.
+9 64
 
-9 62
+Art.
 
 Erneuerung der Kontrollschilder, Vignetten und Ausweise für Fahrräder und Motorfahrräder
 
@@ -820,8 +782,7 @@ Ausgabestellen folgende jährliche Gebühren und Prämien erhoben:
 a)
 
 Fahrräder
-63 Vignettengebühr, inkl. Aufwandentschädigung und
-
+65 Vignettengebühr, inkl. Aufwandentschädigung und
 Kollektiv-Haftpflichtversicherung
 
 7.–
@@ -830,19 +791,19 @@ Fahrradhalter mit Privatversicherung beziehen die Vignette bei ihrer
 Versicherung. Die Gebühren für die Aufwandentschädigung und die kantonale Versicherungsprämie entfallen somit.
 b)
 
-64 Motorfahrräder
+66 Motorfahrräder
 
 Gebühr (Kontrollschild und/oder Vignette) inkl.
 Verwaltungskostenanteil
 Kollektiv-Haftpflichtversicherung
+
 c)
 
 25.–
 gemäss
 Versicherungsvertrag
 
-Tagesversicherung für Motorfahrräder Gem. Artikel 93
-VZV 65
+Tagesversicherung für Motorfahrräder Gem. Artikel 93 VZV 67
 für 24 Stunden
 
 7.–
@@ -859,11 +820,13 @@ die Hälfte des jährlichen Ansatzes.
 
 Franken.
 5 Für Mutationen gemäss Artikel 95 VZV sind die Ausgabestellen berechtigt, fünf Franken zu belasten.
-6 ... 66
+6 ...
 
 Art.
 
-10 67
+68
+
+10 69
 
 Ersatz verlorener Kontrollschilder und Vignetten für Motorfahrräder
 
@@ -874,7 +837,7 @@ Art.
 11
 
 Diese Verordnung tritt am 1. Januar 1978 in Kraft. Die Teilrevision vom 20. August 1984 tritt am 1. Januar 1985 in
-Kraft 68 .
+Kraft 70 .
 Endnoten
 1
 
@@ -978,15 +941,16 @@ Fassung gemäss RB vom 25. Februar 2003
 
 26
 
-Fassung gemäss RB vom 25. Februar 2003
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar 2007 in Kraft getreten.
 
 27
 
-Fassung gemäss RB vom 25. Februar 2003
+BR 370.100
 
 28
 
-Fassung gemäss RB vom 25. Februar 2003
+BR 350.000
 
 29
 
@@ -998,7 +962,7 @@ Fassung gemäss RB vom 25. Februar 2003
 
 31
 
-Einfügung gemäss RB vom 16. November 2004; tritt am 1. Januar 2005 in Kraft
+Fassung gemäss RB vom 25. Februar 2003
 
 32
 
@@ -1006,7 +970,7 @@ Fassung gemäss RB vom 25. Februar 2003
 
 33
 
-Fassung gemäss RB vom 25. Februar 2003
+Einfügung gemäss RB vom 16. November 2004; tritt am 1. Januar 2005 in Kraft
 
 34
 
@@ -1038,7 +1002,7 @@ Fassung gemäss RB vom 25. Februar 2003
 
 41
 
-Einfügung gemäss RB vom 25. Februar 2003
+Fassung gemäss RB vom 25. Februar 2003
 
 42
 
@@ -1046,39 +1010,39 @@ Fassung gemäss RB vom 25. Februar 2003
 
 43
 
-Fassung gemäss RB vom 25. Februar 2003
+Einfügung gemäss RB vom 25. Februar 2003
 
 44
 
-Einfügung gemäss RB vom 25. Februar 2003
+Fassung gemäss RB vom 25. Februar 2003
 
 45
 
-Fassung gemäss RB vom 23. November 1993
+Fassung gemäss RB vom 25. Februar 2003
 
 46
 
-Fassung gemäss RB vom 25. Februar 2003
+Einfügung gemäss RB vom 25. Februar 2003
 
 47
 
-Fassung gemäss RB vom 28. Juni 2005; tritt am 1. Januar 2006 in Kraft
+Fassung gemäss RB vom 23. November 1993
 
 48
 
-Fassung gemäss RB vom 28. Juni 2005; tritt am 1. Januar 2006 in Kraft
+Fassung gemäss RB vom 25. Februar 2003
 
 49
 
-Art. 5 Ziffer 2 tritt ab 1. Juli 1994 in Kraft
+Fassung gemäss RB vom 28. Juni 2005; tritt am 1. Januar 2006 in Kraft
 
 50
 
-Fassung gemäss RB vom 25. Februar 2003
+Fassung gemäss RB vom 28. Juni 2005; tritt am 1. Januar 2006 in Kraft
 
 51
 
-Fassung gemäss RB vom 25. Februar 2003
+Art. 5 Ziffer 2 tritt ab 1. Juli 1994 in Kraft
 
 52
 
@@ -1094,57 +1058,65 @@ Fassung gemäss RB vom 25. Februar 2003
 
 55
 
-Fassung gemäss RB vom 28. Juni 2005; tritt am 1. Januar 2006 in Kraft
+Fassung gemäss RB vom 25. Februar 2003
 
 56
 
-Aufgehoben gemäss RB vom 25. Februar 2003
+Fassung gemäss RB vom 25. Februar 2003
 
 57
 
-BR 870.110
+Fassung gemäss RB vom 28. Juni 2005; tritt am 1. Januar 2006 in Kraft
 
 58
 
-Fassung gemäss RB vom 25. Februar 2003
+Aufgehoben gemäss RB vom 25. Februar 2003
 
 59
 
-Aufgehoben gemäss RB vom 25. Februar 2003
+BR 870.110
 
 60
 
-BR 870.110
+Fassung gemäss RB vom 25. Februar 2003
 
 61
 
-Fassung gemäss RB vom 25. Februar 2003
+Aufgehoben gemäss RB vom 25. Februar 2003
 
 62
 
-Fassung gemäss RB vom 6. Juni 1995
+BR 870.110
 
 63
 
-Fassung gemäss RB vom 15. Juni 2004; tritt am 1. Januar 2005 in Kraft
+Fassung gemäss RB vom 25. Februar 2003
 
 64
 
-Fassung gemäss RB vom 16. November 2004; tritt am 1. Januar 2005 in Kraft
+Fassung gemäss RB vom 6. Juni 1995
 
 65
 
-SR 741.51
+Fassung gemäss RB vom 15. Juni 2004; tritt am 1. Januar 2005 in Kraft
 
 66
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 16. November 2004; tritt am 1. Januar 2005 in Kraft
 
 67
 
-Fassung gemäss RB vom 25. Februar 2003
+SR 741.51
 
 68
+
+Aufgehoben gemäss RB vom 27. Oktober 1998
+
+69
+
+Fassung gemäss RB vom 25. Februar 2003
+
+70
 
 Jene vom 2. Oktober 1989 am 1. Januar 1990; jene vom 23. November 1993 am 1. Januar 1994, ausgenommen Art. 5
 Ziffer 2 und jene vom 25. Februar 2003 am 1. April 2003.
