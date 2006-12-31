@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/41862/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41864/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -195,7 +195,7 @@ Diever general augmentà, utilisaziun speziala
 
 construcziun bassa.
 2 Ina concessiun da la regenza è necessaria per utilisaziuns da la via ch'èn spezialmain intensivas e da lunga durada.
-3 Tgi che basegna ina permissiun ed ina concessiun sto restituir tut ils custs ch'èn resultads per il chantun pervi da
+3 Tgi che basegna ina permissiun ed ina concessiun sto restituir tut ils custs ch'èn resultads per il chantun pervia da
 
 l'utilisaziun da la via. Las utilisadras ed ils utilisaders pon vegnir obligads da pajar prestaziuns anticipadas e prestaziuns
 da garanzia.
@@ -620,7 +620,7 @@ Obligaziun da tolerar
 vegnir utilisads temporarmain ils bains immobigliars da terzas persunas cunter ina indemnisaziun.
 3 Per la projectaziun sco er per la construcziun e per il mantegniment da las vias chantunalas ston vegnir toleradas las
 
-acziuns preparatorias necessarias sco inspecziuns, registraziuns dal territori, sondaziuns, stajaziuns e mesiraziuns per
+acziuns preparatoricas necessarias sco inspecziuns, registraziuns dal territori, sondaziuns, stajaziuns e mesiraziuns per
 regla senza indemnisaziun.
 4 Ils bains immobigliars cunfinants pon vegnir utilisads per ils indrizs necessaris per diriger e per segirar il traffic. Interess
 
@@ -633,7 +633,7 @@ Edifizis e stabiliments per lung da las vias chantunalas
 
 1 Tar la construcziun sco er tar transfurmaziuns u midadas essenzialas da l'intent d'edifizis e stabiliments per lung da las
 
-vias chantunalas ston vegnir resguardadas distanzas adequatas. La regenza regla ils detagls.
+vias chantunalas ston vegnir resguardadas distanzas adequatas. La regenza regla ils detagls;
 2 Sco edifizis e stabiliments valan spezialmain edifizis sur e sut terra, construcziuns moviblas, mirs, access, plazzas da
 
 parcar, tancadis, surpassadis e sutpassadis, indrizs da traffic, indrizs da transport, plazzas da deposit e midadas
@@ -805,9 +805,9 @@ annualmain ina taglia da traffic.
 2 La taglia vegn da princip calculada tenor la prestaziun fiscala u tenor il pais total dal vehichel, premess ch'i na ston betg
 
 vegnir applitgadas taxas fixas en cas spezials.
-3 La taglia importa maximalmain 3 000 francs per vehichels ch'èn suttamess a la taglia tenor la prestaziun fiscala e
+3 La taglia importa maximalmain 3.000 francs per vehichels ch'èn suttamess a la taglia tenor la prestaziun fiscala e
 
-maximalmain 5 000 francs per vehichels ch'èn suttamess a la taglia tenor il pais total.
+maximalmain 5.000 francs per vehichels ch'èn suttamess a la taglia tenor il pais total.
 4 Il cussegl grond fixescha las tariffas da taglia tenor ils alineas 2 e 3. El fixescha tge criteri da calculaziun che sto vegnir
 
 applitgà per las differentas categorias da vehichels.
@@ -889,7 +889,7 @@ Art.
 
 Taxas
 
-1 Il chantun incassescha taxas da 50 fin 25 000 francs per:
+1 Il chantun incassescha taxas da 50 fin 25'000 francs per:
 
 a)
 
@@ -950,19 +950,13 @@ quella, pon las chaschunadras u ils chaschunaders vegnir obligads da restabilir 
 
 restabilì sin lur custs.
 3 Disposiziuns en cas d'in privel direct per la via e per il traffic pon vegnir exequidas immediatamain.
-4 Dal rest sa drizza l'execuziun tenor la lescha davart la procedura en fatgs administrativs e constituziunals.
+4
+
+5 Dal rest sa drizza l'execuziun tenor la lescha davart la giurisdicziun administrativa 6 .
 
 Art.
 
-64
-
-Meds legals
-
-1 Disposiziuns da l'uffizi da construcziun bassa pon vegnir contestadas cun recurs tar il departament.
-2 Cunter disposiziuns d'emprima instanza sco er cunter decisiuns da recurs dal departament po vegnir recurrì tar la
-
-regenza.
-3 Cunter decisiuns da la regenza po vegnir recurrì tar la dretgira administrativa.
+64 7
 
 VIII.
 
@@ -974,12 +968,12 @@ Art.
 
 Aboliziun dal dretg vertent
 
-Cun il relasch da questa lescha vegn abolida la lescha davart las vias dal chantun Grischun dals 10 da mars 1985 5 .
+Cun il relasch da questa lescha vegn abolida la lescha davart las vias dal chantun Grischun dals 10 da mars 1985 8 .
 Art.
 
 66
 
-Disposiziuns transitorias
+Disposiziuns transitoricas
 
 1 Per las proceduras ch'èn pendentas il mument da l'entrada en vigur da questa lescha vala il dretg nov.
 2 Per las vias chantunalas ch'existan gia fin a las fracziuns communalas il mument che questa lescha entra en vigur,
@@ -993,8 +987,7 @@ Art.
 Entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-
-2 La regenza fixescha il termin da l'entrada en vigur 6 da questa lescha.
+2 La regenza fixescha il termin da l'entrada en vigur 9 da questa lescha.
 
 annotaziun finala
 1
@@ -1015,9 +1008,23 @@ pagina 321
 
 5
 
-CUL 1985, 1440, CUL 1998, 4156 e CUL 2005, FUC 850
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3324; entrà en vigur il
+1. da schaner 2007
 
 6
+
+DG 370.100
+
+7
+
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3324; entrà en vigur il
+1. da schaner 2007
+
+8
+
+CUL 1985, 1440, CUL 1998, 4156 e CUL 2005, FUC 850
+
+9
 
 il termin da referendum è scadì ils 7 da december 2005 senza esser vegnì duvrà; messa en vigur cun CR dals 20 da
 december 2005 per il 1. da schaner 2006
