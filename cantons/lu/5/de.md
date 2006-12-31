@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "5"
 title: "Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/53465/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/53467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10060"
 format: "pdf"
 ---
@@ -61,13 +61,15 @@ c. Ausländer müssen die Reisepässe oder die in Niederlassungsverträgen vorge
 Ausweise abgeben;
 d. von den neu zuziehenden zusammenlebenden Familien müssen neben dem Vater auch die volljährigen
 Kinder Ausweisschriften abgeben.
+
 §4
 
 b. Besondere Vorschriften
 
-Verheiratete Schweizer Bürger, die zur Einlage von Ausweisschriften verpflichtet sind, sollen sich zudem
-mit dem Familienbüchlein ausweisen. Verheiratete Ausländer sind gehalten, die entsprechenden Ausweise
-für die Ehefrau und allfällige Kinder abzugeben.
+Verheiratete Schweizer Bürger, die zur Einlage von Ausweisschriften verpflichtet sind, sollen zudem den
+Familienausweis vorlegen. Verheiratete Ausländer sind gehalten, die entsprechenden Ausweise für die
+Ehefrau und allfällige Kinder abzugeben. In eingetragener Partnerschaft lebende Personen weisen sich
+zusätzlich mit dem Partnerschaftsausweis oder mit einer entsprechenden Bescheinigung aus. 6a
 1
 
 Kantonsbürger, die in ihrer Heimatgemeinde wohnen und verbleiben, müssen keine Ausweisschriften
@@ -184,6 +186,7 @@ Einwohnerkontrolle
 Die Gemeindekanzleien haben zudem eine Einwohnerkontrolle in Karteiform zu führen. Sie soll neben den
 Personalien auch die Staats- und Konfessionszugehörigkeit, den Tag der Anmeldung, den früheren Wohnort,
 das Datum des Wegzuges und die Angabe des neuen Wohnortes enthalten.
+
 § 14
 
 Rückgabe der Ausweisschriften
@@ -214,8 +217,10 @@ Polizisten, die mit dem Einsammeln der Ausweisschriften beauftragt werden, haben
 angemessene Entschädigung durch die Gemeinde.
 2
 
-§ 15a 12 Kaution
+§ 15a 12
 1
+
+Kaution
 
 Eine Kaution haben Ausländer zu leisten, die
 
@@ -247,9 +252,9 @@ eingehalten werden.
 Sonderregelung für grössere Gemeinden
 
 Der Regierungsrat ist ermächtigt, für Gemeinden mit grösserer Bevölkerungsdichte besondere Verordnungen
+
 über das Schriftenkontrollwesen zu erlassen oder zu genehmigen, in denen die Anzeige des
 Wohnungswechsels innerhalb der Gemeinde vorgeschrieben und in denen die Logis- und Arbeitgeber sowie
-
 die Vermieter von Gewerbelokalen zur Anmeldung der Logis- und Arbeitnehmer und der Lokalmieter
 verpflichtet werden.
 § 18
@@ -302,6 +307,7 @@ Gemeindekanzleien (Kontrollbüro) die Führung dieser Kontrollen zu prüfen und 
 § 20b 16
 
 II. Zwangsmassnahmen im Ausländerrecht 17
+
 1. Allgemeines 18
 
 § 21 19
@@ -574,3 +580,224 @@ Luzern, 1. Dezember 1948
 Im Namen des Grossen Rates
 Der Präsident: A. Stalder
 Die Sekretäre: J. Niffeler, A. Ackermann
+
+* G XIV 115. Fassung des Titels gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+1 SR 142.20, Abkürzung ANAG. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 SR 143.12
+3 Fassung des Ingresses gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+4 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+5 Durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305) wurden die Randtitel (Marginalien) zu
+Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+6 SR 101
+6a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+7 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 6, 10,
+15a, 21–26, 29 und 31–35 die Bezeichnung «Fremdenpolizei» durch «Amt für Migration» ersetzt.
+7a Fassung gemäss Änderung des Gewerbepolizeigesetzes vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+8 Fassung gemäss Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G
+1990 513).
+9 SRL Nr. 38
+10 Aufgehoben durch Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991
+(G 1990 513).
+11 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 14, 20
+und 30 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+12 Eingefügt durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305).
+13 Fassung gemäss VRG, Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+14 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
+14a Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden die
+Bezeichnungen «Wirtschaftsdepartement» und «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+15 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+16 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+17 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+18 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+19 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+20 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+21 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+22 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+23 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+24 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+25 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+26 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+27 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+28 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+29 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+30 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+31 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+32 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+33 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+34 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+35 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+36 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+37 SRL Nr. 305
+38 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+39 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+40 SRL Nr. 40
+41 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+42 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+43 Gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5), wurde der frühere § 21 durch Änderung der
+Paragraphierung zu § 38. Die Sachüberschrift wurde gestrichen.
+44 G VII 293
+45 Das Gesetz über das Niederlassungswesen wurde am 4. Dezember 1948 im Kantonsblatt veröffentlicht (K 1948 1066). Es wurde am 15.
+Februar 1949 vom Bundesrat genehmigt und vom Regierungsrat auf den 1. April 1949 in Kraft erklärt. Die Referendumsfrist lief am 13.
+Januar 1949 unbenützt ab (K 1949 95).
+
+Tabelle der Änderungen des Gesetzes über die Niederlassung und den Aufenthalt sowie über die
+Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948 (G XIV 115)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Band/Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+30. 3. 71
+
+K 1971 593
+
+G XVIII 64
+
+§§ 14, 19, 20
+
+geändert
+
+2.
+
+Departementsgesetz
+VRG
+
+3. 7. 72
+
+K 1972 1115
+
+§ 19
+
+geändert
+
+3.
+4.
+
+EGUSG
+Änderung
+
+6. 3. 89
+22. 5. 89
+
+K 1989 494
+K 1989 946
+
+G XVIII 193,
+Anhang
+G 1989 197
+G 1989 305
+
+geändert
+geändert
+
+5.
+
+Datenschutzgesetz
+VRG
+Änderung
+
+2. 7. 90
+
+K 1990 1338
+
+G 1990 513
+
+§§ 14, 20
+Ingress
+Die Randtitel (Marginalien) wurden zu Sachüberschriften. Der Ausdruck «Amtsgehilfe»
+wird durch «Regierungsstatthalter» ersetzt
+§§ 15a, 20a, 20b
+§ 12
+
+13. 3. 95
+22. 10. 96
+
+K 1995 769
+K 1996 2890
+
+G 1995 169
+G 1997 5
+
+§ 19
+§§ 20a, 20b
+Titel, Ingress
+Titel vor § 1, Titel
+und Untertitel vor § 21,
+§§ 21, 22, Untertitel
+vor § 23, §§ 23–31,
+Untertitel vor § 32,
+§§ 32, 33, Untertitel vor
+§ 34, §§ 34, 35, Untertitel vor § 36, §§ 36, 37,
+Titel vor § 38
+§ 21 wurde § 38
+
+geändert
+aufgehoben
+geändert
+eingefügt
+
+6.
+7.
+
+8.
+9.
+10.
+
+Organisationsgesetz
+Gewerbepolizeigesetz, Änderung
+Änderung
+
+eingefügt
+geändert
+
+5. 6. 00
+
+K 2000 1492
+
+G 2000 273
+
+§ 20
+
+Änderung
+der Paragraphierung
+geändert
+
+3. 11. 04
+
+K 2004 2797
+
+G 2005 33
+
+§8
+
+geändert
+
+11. 9. 06
+
+K 2006 2196
+
+G 2006 316
+
+§4
+
+geändert
+
+1
