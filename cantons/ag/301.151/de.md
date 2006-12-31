@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/743/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -587,7 +587,9 @@ Fr.
 6.––
 6. Wild (Trichinenuntersuchung) je Tier
 Fr. 45.––
-b) Nichttierärztliche Kontrolle
+7. 1) Hausgeflügel und Hauskaninchen je Tier
+Fr.
+0.08
 
 1) Eingefügt
 
@@ -607,22 +609,18 @@ Februar 1997, in Kraft seit 1. April 1997 (AGS 1997 S. 70).
 
 Gebühren im Gesundheits- und Zivilschutzwesen
 
-1.
+b)
 
-2.
-3.
-4.
-5.
-
-Grundtaxe je Gang (inklusive allgemeine
+Nichttierärztliche Kontrolle
+1. Grundtaxe je Gang (inklusive allgemeine
 Überwachung der Schlacht- und Personalhygiene
 sowie die Schlachttieruntersuchung)
-Grossvieh (Rinder bis und mit 6 Monate,
+2. Grossvieh (Rinder bis und mit 6 Monate,
 Pferde) je Tier
-Kleinvieh (Kälber bis und mit 6 Monate,
+3. Kleinvieh (Kälber bis und mit 6 Monate,
 Schweine, Schafe, Ziegen) je Tier
-Anderes Schlachtvieh
-Zuchtschalenwild
+4. Anderes Schlachtvieh
+5. Zuchtschalenwild
 
 Fr.
 
@@ -640,20 +638,20 @@ Fr.
 4.50
 4.50
 
-§ 12 1)
+§ 12 2)
 
 Projektgenehmigungen
 
 § 13
 Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der
-Verordnung über die öffentlichen Schwimmbäder vom 29. Juli 1960 2)
+Verordnung über die öffentlichen Schwimmbäder vom 29. Juli 1960 3)
 betragen Fr. 200.– bis Fr. 800.–.
 2
 Für die Prüfung, Genehmigung und Abnahme von Schutzraumprojekten
 durch die Abteilung Militär und Bevölkerungsschutz wird eine nach der
-Grösse des Bauprojektes abgestufte Gebühr erhoben. 3)
+Grösse des Bauprojektes abgestufte Gebühr erhoben. 4)
 3
-Die Gebühren betragen: 4)
+Die Gebühren betragen: 5)
 a) bei Projekten mit
 1 bis 13 Schutzplätzen
 Fr. 210.–
@@ -678,23 +676,23 @@ Fr. 2'600.–
 4
 Für die Aufwendungen der Abteilung Militär und Bevölkerungsschutz
 im Zusammenhang mit der Mängelbehebung nach der Abnahme beträgt
-die Gebühr pro Nachkontrolle Fr. 260.–. 5)
+die Gebühr pro Nachkontrolle Fr. 260.–. 1)
 1
 
-1) Aufgehoben durch Verordnung vom 24. November 1999, in Kraft seit 1. Januar
+1) Eingefügt durch Verordnung vom 22. November 2006, in Kraft seit 1. Januar
+
+2007 (AGS 2006 S. 269).
+2) Aufgehoben durch Verordnung vom 24. November 1999, in Kraft seit 1. Januar
 
 2000 (AGS 1999 S. 381).
-2) SAR 325.111
-3) Fassung
+3) SAR 325.111
+4) Fassung
 
 gemäss Ziff. 28 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 373).
-4) Fassung gemäss Verordnung vom 20. November 1996, in Kraft seit 1. Januar
+5) Fassung gemäss Verordnung vom 20. November 1996, in Kraft seit 1. Januar
 1997 (AGS 1996 S. 381).
-5) Fassung gemäss Ziff. 28 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 373).
 
 10
 
@@ -702,9 +700,9 @@ Gebühren im Gesundheits- und Zivilschutzwesen
 
 301.151
 
-§ 13a 1)
+§ 13a 2)
 Die Gebühr für den Entscheid der Abteilung Militär und Bevölkerungs- Befreiung vom
-Schutzraumbau 2)
+Schutzraumbau 3)
 schutz über die Befreiung vom Schutzraumbau beträgt Fr. 210.–.
 § 14
 Bei Rückzug eines Bewilligungsgesuches kann auf die Erhebung einer Verzicht auf
@@ -715,15 +713,18 @@ Gebühr verzichtet werden.
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten
 am 1. August 1991 in Kraft.
 2
-Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitswesens vom 17. März 1975 3) ist aufgehoben.
+Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitswesens vom 17. März 1975 4) ist aufgehoben.
 
 1) Fassung
 
 gemäss Ziff. 28 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 373).
-2) Fassung gemäss Verordnung vom 24. November 1999, in Kraft seit 1. Januar
+2) Fassung gemäss Ziff. 28 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 373).
+3) Fassung gemäss Verordnung vom 24. November 1999, in Kraft seit 1. Januar
 2000 (AGS 1999 S. 381).
-3) AGS Bd. 9 S. 82; Bd. 13 S. 321
+4) AGS Bd. 9 S. 82; Bd. 13 S. 321
 
 11
