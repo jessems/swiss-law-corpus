@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.411"
 title: "Ausführungsbestimmungen über den Quellensteuertarif für natürliche Personen mit steuerlichem Wohnsitz oder Aufenthalt im Kanton"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/68412/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13344"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ausführungsbestimmungen
 über den Quellensteuertarif für natürliche Personen
 mit steuerlichem Wohnsitz oder Aufenthalt im
 Kanton
-vom 14. November 20051
+vom 5. Dezember 20061
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 33 der Vollziehungsverordnung zum Steuergesetz vom
@@ -25,11 +25,12 @@ Art. 1
 Grundlagen
 
 Bei der Berechnung des Quellensteuertarifs sind massgebend:
-a. eine mittlere Steuerbelastung der Gemeinden von 8,32 Einheiten,
-b. die Abzüge und der Einkommenssteuertarif des Kantons gemäss den
-Ausführungsbestimmungen vom 4. Februar 20033,
-c. die Abzüge und der auf den 1. Januar 2006 in Kraft tretende Tarif des
-Bundesgesetzes über die direkte Bundessteuer4.
+a. eine mittlere Steuerbelastung der Gemeinden von 8,1 Einheiten,
+b. die Abzüge und der Einkommenssteuertarif gemäss Steuergesetz vom
+30. Oktober 1994 (Stand per 1. Januar 2006)3,
+c. die Abzüge und die Einkommenssteuertarife gemäss Bundesgesetz über
+die direkte Bundessteuer vom 14. Dezember 1990 (Stand per 1. Januar
+2006)4.
 Art. 2
 
 Steuertarif
@@ -48,12 +49,12 @@ Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über den Quellensteuertarif für natürliche
 Personen mit steuerlichem Wohnsitz oder Aufenthalt im Kanton vom
-21. Oktober 20035 werden aufgehoben.
+14. November 20055 werden aufgehoben.
 Art. 4
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
+Diese Ausführungsbestimmungen treten am 1. Januar 2007 in Kraft.
 
 1
 2
@@ -61,8 +62,8 @@ Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
 4
 5
 
-ABl 2005, 1443
+ABl 2006, 1812
 GDB 641.41
-ABl 2003, 167
+GDB 641.4
 SR 642.11
-ABl 2003, 1239
+ABl 2005, 1443
