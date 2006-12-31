@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.1"
 title: "Dekret über die versuchsweise Einführung der Führung mit Leistungsauftrag in der Kantonsverwaltung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/18878/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4395"
 format: "pdf"
 ---
@@ -56,11 +56,8 @@ Leistungen;
 d) die Förderung einer wirkungsorientierten und kostengünstigen
 Verwaltung.
 Art. 4
-
 Versuchsphase
-
 1 In mehreren Bereichen der Kantonsverwaltung wird versuchsweise ein
-
 Projekt zur Führung mit Leistungsauftrag verwirklicht; die Versuchsphase
 dauert sechs Jahre ab Inkrafttreten dieses Dekrets.
 2 Der Staatsrat bezeichnet die Verwaltungseinheiten, die am Projekt
@@ -131,6 +128,7 @@ für die Erfüllung des Auftrags erforderlichen Kredite gewährt.
 2 Die ersten Mehrjahreskredite werden vom Staatsrat beschlossen und sind
 für den Grossen Rat nicht verbindlich. Dieser beschliesst über die
 Produktgruppenkredite im Rahmen des Voranschlags.
+
 Art. 9
 b) Gegenstand
 1 Für jede Produktgruppe wird ein Mehrjahreskredit gewährt. Er hat den
@@ -298,8 +296,11 @@ Führung mit Leistungsauftrag – D
 Art. 22
 1 Der Staatsrat wird mit dem Vollzug dieses Dekrets beauftragt, das am 1.
 Januar 2001 in Kraft tritt und am 31. Dezember 2006 abläuft. Artikel 4
-Abs. 6 bleibt jedoch vorbehalten.
+Abs. 6 bleibt jedoch vorbehalten. 1)
 2 Dieses Dekret ist allgemein verbindlich und untersteht dem fakultativen
 Referendum.
+1) Dieses Dekret ist durch die Verordnung vom 13.6.2006 bis zum 31.12.2007
+
+verlängert worden.
 
 7
