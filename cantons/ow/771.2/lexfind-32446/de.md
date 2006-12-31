@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "771.2"
-title: "Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden"
+title: "Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden --> 771.4"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/185867/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/185868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32446"
 format: "pdf"
 ---
@@ -39,7 +39,6 @@ zum Strassenverkehr und zur Schifffahrt;
 b. der Entzug von Lernfahr- und Führerausweisen sowie von Fahrlehrerbewilligungen mit Einschluss der Androhung des Entzuges
 (Verwarnung);
 c. die Erhebung der Fahrzeug- und der Schiffsteuer.
-
 2
 
 Es kann von den Regierungen der Vereinbarungskantone mit weiteren
@@ -49,10 +48,8 @@ Art. 3
 Unternehmerische Tätigkeit
 
 1
-
 Das VSZ ist in seiner unternehmerischen Tätigkeit frei, soweit diese mit
 den Aufgaben nach dieser Vereinbarung in Zusammenhang stehen.
-
 2
 
 Das VSZ kann namentlich:
@@ -69,22 +66,16 @@ Betriebsmittel
 Die Vereinbarungskantone stellen dem VSZ für die Betriebsaufnahme ein
 Dotationskapital von je Fr. 500 000.– zur Verfügung, das vom VSZ mit
 5.5 Prozent zu verzinsen ist.
-
 2
-
-Die Vereinbarungskantone verkaufen dem VSZ auf das Datum der Betriebsaufnahme die Einrichtungen, die Informatikmittel und das Mobiliar, die der
-Erfüllung seiner Aufgaben dienen. Sachmittel mit einem Buchwert unter
-Fr. 3 000.– werden kostenlos übergeben. Die Vereinbarungskantone
-gewähren dem VSZ in der Höhe des Kaufpreises ein zinsloses Darlehen,
-welches bis am 31. Dezember 2008 zu amortisieren ist.
-
 3
+
+...2
 
 Die Vereinbarungskantone können dem VSZ Darlehen gewähren, die zu
 marktüblichen Konditionen zu verzinsen sind.
 
-Vereinbarung über ein Verkehrssicherheitszentrum
-der Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
+Vereinbarung über ein Verkehrssicherheitszentrum der
+Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
 
 771.2
 
@@ -97,7 +88,6 @@ Interparlamentarische Geschäftsprüfungskommission
 
 Jeder Vereinbarungskanton kann in die interparlamentarische Geschäftsprüfungskommission zwei Mitglieder aus seinem Kantonsparlament
 abordnen.
-
 2
 
 Die Kommission konstituiert sich selbst.
@@ -137,26 +127,23 @@ Verwaltungsrat
 1. Zusammensetzung
 
 1
-
 Der aus fünf Mitgliedern bestehende Verwaltungsrat wird auf eine
 Amtsdauer von vier Jahren gewählt und besteht aus:
 a. je zwei von den beiden Regierungen bezeichneten Mitgliedern;
 b. einer von den beiden Regierungen auf Antrag der vier Mitglieder
 gemeinsam bezeichneten Präsidentin oder eines Präsidenten.
-
 2
 
 Der Verwaltungsrat gibt sich eine Geschäftsordnung und regelt darin
 insbesondere die Beschlussfassung, die Zeichnungsberechtigung sowie die
 Entschädigung seiner Mitglieder.
-
 3
 
 Die Geschäftsleiterin oder der Geschäftsleiter des VSZ hat beratende
 Stimme und Antragsrecht. Das Sekretariat wird vom VSZ geführt.
 
-Vereinbarung über ein Verkehrssicherheitszentrum
-der Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
+Vereinbarung über ein Verkehrssicherheitszentrum der
+Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
 Art. 9
 
 771.2
@@ -196,7 +183,6 @@ e. die öffentlich-rechtlichen Anstellungsverträge mit den Mitarbeiterinnen
 und Mitarbeitern abschliesst;
 f. dem Verwaltungsrat Rechenschaft ablegt;
 g. die Geschäfte des Verwaltungsrats vorbereitet.
-
 2
 
 Der Geschäftsleitung stehen im Übrigen alle Befugnisse zu, die nicht einem
@@ -210,7 +196,6 @@ Revisionsstelle
 
 Die Revisionsstelle prüft jährlich die Rechnung nach den gesetzlichen
 Vorschriften und anerkannten Revisionsgrundsätzen sowie die Ordnungsmässigkeit der Leistungs- und Wirkungsdaten.
-
 2
 
 Sie erstattet dem Verwaltungsrat Bericht und Antrag.
@@ -224,21 +209,18 @@ Verwaltungsverfahren und Rechtsmittel
 Das Verwaltungsverfahren und das Einspracheverfahren beim VSZ richten
 sich nach den Vorschriften des Verwaltungsverfahrensrechts des Kantons
 Nidwalden.
-
 2
-
 Gegen Verfügungen und Entscheide des VSZ kann binnen 20 Tagen nach
 erfolgter Zustellung schriftlich und begründet beim VSZ Einsprache erhoben
 werden.
-
 3
 
 Einspracheentscheide des VSZ können binnen 20 Tagen nach erfolgter
 Zustellung schriftlich und begründet mit Beschwerde angefochten werden
 beim Verwaltungsgericht:
 
-Vereinbarung über ein Verkehrssicherheitszentrum
-der Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
+Vereinbarung über ein Verkehrssicherheitszentrum der
+Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
 
 771.2
 
@@ -262,7 +244,6 @@ Betriebsführung und Organisation
 
 Das VSZ ist in seiner Betriebsführung und Organisation im Rahmen dieser
 Vereinbarung selbstständig.
-
 2
 
 Das VSZ ist unter Wahrung einer ständigen Qualitätssicherung nach
@@ -293,7 +274,6 @@ Das VSZ stellt sein Personal nach den Vorschriften der Gesetzgebung des
 Kantons Nidwalden öffentlich-rechtlich an. Der Verwaltungsrat nimmt die
 Aufgaben und Befugnisse wahr, welche die Personalgesetzgebung dem
 Landrat und dem Regierungsrat einräumt.
-
 2
 
 Über Streitigkeiten entscheidet das Verwaltungsgericht des Kantons
@@ -308,15 +288,16 @@ Vorschriften der Gesetzgebung des Kantons Nidwalden.
 
 V. Finanzhaushalt
 Art. 18
-1
 
 Rechnungslegung
 
-Das VSZ führt eine eigene Finanzbuchhaltung mit integrierter Kosten- und
-Leistungsrechnung.
+1
+Das VSZ führt eine Bilanz und Erfolgsrechnung sowie eine Kosten- und
+Leistungsrechnung, die einen Erfolgsausweis nach Abnehmergruppen
+und/oder Dienstleistungsgruppen ermöglicht.3
 
-Vereinbarung über ein Verkehrssicherheitszentrum
-der Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
+Vereinbarung über ein Verkehrssicherheitszentrum der
+Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
 
 771.2
 
@@ -325,21 +306,34 @@ der Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
 Das VSZ befolgt die Grundsätze ordnungsgemässer Rechnungslegung
 und nimmt Abschreibungen und Wertberichtigungen nach kaufmännischen
 Grundsätzen vor.
-Art. 19
+Art. 194
 
-Verwendung des Betriebsergebnisses
+Reservenbildung und Gewinnverwendung
 
 1
 
-Das VSZ äufnet mit dem Betriebsgewinn einen Reservefonds, welcher zur
-Deckung von Verlusten dient.
-
+Das nach Abzug von zusätzlichen Abschreibungen auf dem
+Anlagevermögen sowie Rückvergütungen ermittelte Jahresergebnis wird
+verwendet für:
+a. die Bildung allgemeiner Reserven zur Deckung allfälliger Verluste bis zur
+Erreichung des Betrags, der 30 Prozent des Dotationskapitals entspricht,
+b. die Bildung freier Reserven,
+c. einen allfälligen Gewinnvortrag auf das nächste Rechnungsjahr.
 2
 
-Bis zur Erreichung des Betrages, der 20 Prozent des Dotationskapitals
-entspricht, sind dem Reservefonds 50 Prozent des Betriebsgewinns
-zuzuweisen. Die restlichen Mittel stehen dem VSZ im Rahmen seiner
-Aufgabenerfüllung frei zur Verfügung.
+Die freien Reserven können eingesetzt werden:
+a. zur Finanzierung von Aktivitäten im Rahmen der Erfüllung und
+Verbesserung des Leistungsauftrags gemäss Art. 2 dieser Vereinbarung,
+b. für Ausschüttungen von je zur Hälfte an die Vereinbarungskantone,
+sofern die allgemeinen und freien Reserven zusammen 50 Prozent des
+Dotationskapitals übersteigen.
+Art. 19a5
+
+Entgelte für Dienstleistungen
+
+Für Dienstleistungen werden Marktpreise verlangt, die in der Regel
+kostendeckend sein müssen und einen angemessenen Gewinn
+ermöglichen.
 Art. 20
 
 Gebühren für hoheitliche Tätigkeiten
@@ -354,7 +348,6 @@ Entschädigung für Erhebung der Steuern
 
 Das VSZ wird von den Vereinbarungskantonen für die Veranlagung und
 den Bezug der Verkehrssteuern voll entschädigt.
-
 2
 
 Die Regierungen legen nach Anhörung des VSZ das Entschädigungsmodell und die Faktoren fest.
@@ -381,6 +374,11 @@ Dauer und Kündigung
 
 Die Vereinbarung gilt auf unbeschränkte Dauer.
 
+Vereinbarung über ein Verkehrssicherheitszentrum der
+Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
+
+771.2
+
 2
 
 Die Regierungen der Vereinbarungskantone können unter Einhaltung einer
@@ -394,17 +392,11 @@ Auflösung
 
 Bei Auflösung der Vereinbarung werden Aktiven und Passiven zu gleichen
 Teilen unter den Vereinbarungskantonen aufgeteilt.
-
 2
 
 Jeder Kanton haftet solidarisch für die während seiner Mitgliedschaft
 eingegangenen Verpflichtungen des VSZ.
-
-Vereinbarung über ein Verkehrssicherheitszentrum
-der Kantone Obwalden und Nidwalden (Vereinbarung VSZ)
 Art. 26
-
-771.2
 
 Streitigkeiten
 
@@ -415,34 +407,34 @@ Präsidentin oder einen Präsidenten bestimmen. Können sie sich nicht
 einigen, bestimmt die Präsidentin oder der Präsident der Staatsrechtlichen
 Kammer des Bundesgerichts das Präsidium des Schiedsgerichts. Das
 Verfahren richtet sich nach dem Zivilprozessrecht des Kantons Nidwalden.
-Art. 27
+Art. 276
 
-Übergangsbestimmung
-
-1
-
-Das VSZ übernimmt ab dem 1. Januar 2003 die Aufgaben der Strassenverkehr- und Schifffahrtsämter Obwalden und Nidwalden sowie deren
-Personal; die bisherigen Anstellungsverträge sind unter Besitzstandwahrung
-in Anstellungsverträge mit dem VSZ umzuwandeln.
-
-2
-
-Der Verwaltungsrat erlässt die erforderlichen Weisungen insbesondere für
-die Vorbereitung der betrieblichen Organisation, der Leistungsvereinbarung,
-des Globalbudgets sowie zur Einführung der Finanzbuchhaltung und der
-Kosten- und Leistungsrechnung.
 Art. 28
 
 Inkrafttreten
 
 Diese Vereinbarung tritt nach Zustimmung der
-zuständigen Organe auf den 1. Juli 2002 in Kraft.2
+zuständigen Organe auf den 1. Juli 2002 in Kraft.7
 
 1
+
 2
+3
+4
+5
+6
+7
 
 verfassungsmässig
 
-ABl 2002, 849/888 und 994
+ABl 2002, 849/888 und 994; geändert durch Nachtrag vom 27. November 2007
+(Zustimmung durch Regierungsrat Nidwalden am 27. November 2007, durch
+Regierungsrat Obwalden am 4. Dezember 2007), in Kraft rückwirkend seit 1. Januar
+2007 (ABl 2007, 1975)
+Aufgehoben durch Nachtrag vom 27. November 2007
+Geändert durch Nachtrag vom 27. November 2007
+Fassung gemäss Nachtrag vom 27. November 2007
+Eingefügt durch Nachtrag vom 27. November 2007
+Aufgehoben durch Nachtrag vom 27. November 2007
 Der Landrat Nidwalden hat der Vereinbarung am 22. Mai 2002, der Kantonsrat
 Obwalden am 28. Juni 2002 zugestimmt
