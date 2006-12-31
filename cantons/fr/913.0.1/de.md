@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "913.0.1"
 title: "Gesetz über die Verbesserung der Rindvieh-, Pferde- und Kleinviehzucht"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24457/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5480"
 format: "pdf"
 ---
@@ -97,7 +97,6 @@ Gemeindeschreibereien
 und
 den
 Viehinspektoren zugestellt. Die Schauplätze sind von den Gemeinden
-
 2
 
 Viehverbesserung – G
@@ -225,11 +224,11 @@ Verwaltungsgericht anfechtbar.
 Art. 17
 Strafbestimmungen
 1 Widerhandlungen gegen das vorliegende Gesetz werden mit einer Busse
-bis zu 300 Franken geahndet; in schweren Fällen kann eine Haftstrafe
-ausgefällt werden.
-2 Wer nicht anerkannte männliche Tiere zur Zucht verwendet, wird mit
-einer Busse von mindestens 50 Franken für das Rindvieh und die Pferde,
-und von mindestens 25 Franken für das Kleinvieh, pro Tier bestraft.
+bis zu 300 Franken geahndet; in schweren Fällen kann eine Busse bis zu
+10 000 Franken ausgesprochen werden.
+2 Wer nicht anerkannte männliche Tiere zur Zucht verwendet, wird pro
+Tier mit einer Busse von mindestens 100 Franken für das Rindvieh und die
+Pferde und von mindestens 50 Franken für das Kleinvieh bestraft.
 3 Bei Rückfall wird die Busse verdoppelt.
 4 Personen, welche die gesetzlichen eidgenössischen und kantonalen
 Anforderungen nicht erfüllen, gehen des Anrechtes auf die
