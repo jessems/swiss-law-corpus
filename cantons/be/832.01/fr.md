@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.01"
 title: "Gesetz über die Arbeit, Betriebe und Anlagen"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/104194/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20018"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ Loi
 sur le travail, les entreprises et les installations (LTEI)
 Le Grand Conseil du canton de Berne,
 vu l'article 81 de la Constitution du canton de Berne [Abrogée par la Constitution du canton de Berne du 6. 6.
-1993; RSB 101.1] , article 41 de la loi fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le
+1993; RSB 101.1], article 41 de la loi fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le
 commerce [RS 822.11] (loi sur le travail), l'article 15 de la loi fédérale du 20 mars 1981 sur le travail à
-domicile [RS 822.31] , l'article 85 de la loi fédérale du 20 mars 1981 sur l'assurance-accidents [RS 832.20]
+domicile [RS 822.31], l'article 85 de la loi fédérale du 20 mars 1981 sur l'assurance-accidents [RS 832.20]
 (LAA), l'article 6 de la loi fédérale du 19 mars 1976 sur la sécurité d'installations et d'appareils techniques
 [RS 819.1] et l'article 36 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement [RS
-814.01] ,
+814.01],
 sur proposition du Conseil-exécutif,
 arrête:
 I. But et domaine d'application
@@ -29,24 +29,34 @@ Article premier
 1 La présente loi exécute le droit fédéral et le complète dans les domaines suivants:
 
 a
-b
-c
-d
-e
 
 travail,
+
+b
+
 travail à domicile,
+
+c
+
 sécurité d'installations et d'appareils techniques,
+
+d
+
 assurance-accidents,
+
+e
+
 protection de l'environnement.
 
 2 Elle s'applique
 
 a
-b
 
 à tous les entreprises, installations, équipements et personnes qui sont assujettis aux lois
 fédérales correspondantes,
+
+b
+
 aux installations dont l'exploitation requiert des mesures servant à protéger la santé et
 l'environnement et à assurer la sécurité.
 
@@ -62,20 +72,20 @@ Direction de l'économie publique
 dernières, dans la mesure où celles-ci disposent du personnel et de la technique nécessaires.
 Art. 4
 Service compétent [Teneur du 29. 10. 1997]
-1 L'exécution de la législation fédérale selon l'article 1 er , 1 er alinéa, lettres a à d relève, sauf dispositions
+1 L'exécution de la législation fédérale selon l'article 1er , 1er alinéa, lettres a à d relève, sauf dispositions
 
 contraires de la législation, du service compétent de la Direction de l'économie publique [Teneur du 29. 10.
-1997] .
+1997].
 2 Les compétences d'exécution de la législation sur la protection de l'environnement sont régies par les
 
 dispositions de la législation spéciale.
+
 Art. 5
 Administration de district
-
 Le préfet ou la préfète est compétent(e) dans la mesure où des tâches lui sont attribuées ci-après.
 Art. 6
 Communes
-Les communes sont compétentes pour l'exécution, dans la mesure où des tâches leur sont attribuées ciaprès ou par délégation selon l'article 3, 2 e alinéa.
+Les communes sont compétentes pour l'exécution, dans la mesure où des tâches leur sont attribuées ciaprès ou par délégation selon l'article 3, 2e alinéa.
 Art. 7
 Organes de police
 Les autorités d'exécution peuvent faire appel aux organes de police, dans la mesure où il n'est pas
@@ -86,15 +96,23 @@ Service compétent [Teneur du 29. 10. 1997]
 1. Loi sur le travail
 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
 a
-b
-c
-d
-e
 
 mène les procédures en approbation des plans et en autorisation d'exploiter;
+
+b
+
 délivre les permis concernant la durée du travail;
+
+c
+
 procède à des contrôles dans les entreprises;
+
+d
+
 tient la liste des entreprises assujetties à la loi fédérale et
+
+e
+
 présente un rapport annuel à l'Office fédéral de l'industrie, des arts et métiers et du travail
 (OFIAMT).
 
@@ -102,20 +120,26 @@ Art. 9
 2. Loi sur le travail à domicile
 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
 a
-b
-c
 
 tient un registre des employeurs;
+
+b
+
 procède à des contrôles chez les employeurs et les travailleurs à domicile et
+
+c
+
 présente un rapport annuel à l'OFIAMT.
 
 Art. 10
 3. Sécurité d'installations et d'appareils techniques
 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
 a
-b
 
 accorde des dérogations pour monte-charge et autres installations de levage;
+
+b
+
 requiert l'interdiction d'installations et d'appareils techniques qui ne satisfont pas aux normes de
 sécurité.
 
@@ -123,25 +147,30 @@ Art. 11
 4. Loi sur l'assurance-accidents
 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
 a
-b
-c
 
 fixe les charges pour la prévention des accidents professionnels dans le cadre des procédures
 d'approbation et d'autorisation selon les articles 15 à 17;
+
+b
+
 procède à des contrôles dans les entreprises;
+
+c
+
 exige les indemnités de la Commission fédérale de coordination pour la sécurité au travail
 (CFST) et indemnise les communes en fonction de leurs dépenses, s'il y a eu délégation de
-tâches selon l'article 3, 2 e alinéa;
+tâches selon l'article 3, 2e alinéa;
 
 d
-e
 
 tient la liste des entreprises assujetties à la loi fédérale;
+
+e
+
 présente un rapport annuel à la CFST.
 
 Art. 12
 5. Protection de l'environnement
-
 1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] fixe aux entreprises
 
 industrielles et artisanales, les charges pour la protection de l'air, la protection contre le bruit, la protection
@@ -156,14 +185,20 @@ Art. 13
 Administration de district
 Les préfets et les préfètes
 a
-b
-c
-d
 
 surveillent l'application par les communes des lois fédérales et de leurs dispositions d'exécution;
+
+b
+
 exécutent les ordres du service compétent de la Direction de l'économie publique [Teneur du 29.
-10. 1997] ;
+10. 1997];
+
+c
+
 délivrent des autorisations d'employer des jeunes en âge de scolarité;
+
+d
+
 soutiennent le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
 dans ses tâches d'exécution et lui signalent en particulier les insuffisances qu'ils ont constatées.
 
@@ -171,15 +206,21 @@ Art. 14
 Communes
 Les communes
 a
-b
-c
-d
 
 surveillent le respect des lois fédérales et de leurs dispositions d'exécution;
+
+b
+
 avisent la préfecture des insuffisances qu'elles ont constatées;
+
+c
+
 exécutent les ordres du service compétent de la Direction de l'économie publique [Teneur du 29.
 10. 1997] ou de la préfecture et
-tiennent la liste de toutes les entreprises.
+
+d
+
+... [Abrogée le 12. 6. 2006]
 
 IV. Approbation et autorisation d'exploiter
 Art. 15
@@ -189,29 +230,31 @@ assimilée au sens de la loi sur le travail est soumise à une approbation préa
 autorisation d'exploiter.
 Art. 16
 Approbation d'installations
-1 Toute construction, transformation ou exploitation d'une installation selon l'article 1 er , 2 e alinéa, lettre b
+1 Toute construction, transformation ou exploitation d'une installation selon l'article 1er, 2e alinéa, lettre b
 
 est soumise à une approbation préalable.
 2 Le Conseil-exécutif désigne dans une ordonnance les installations soumises à approbation.
 3 S'il y a approbation des plans selon l'article 15, les installations soumises à approbation seront
 
 approuvées au cours de cette procédure.
+
 Art. 17
 Autorisation d'exploiter des installations
-1 Si l'exploitation des installations soumises à approbation comporte des dangers particuliers pour l'homme
+1 Si l'exploitation des installations soumises à approbation comporte des dangers particuliers pour
 
-et l'environnement, il convient, en plus de l'approbation, d'obtenir une autorisation d'exploiter.
+l'homme et l'environnement, il convient, en plus de l'approbation, d'obtenir une autorisation d'exploiter.
 2 L'autorisation obligatoire d'exploiter est fixée par l'autorité la délivrant
 
 a
-b
 
 dans la décision d'approbation d'installation, ou
+
+b
+
 a posteriori, s'il est constaté que l'exploitation de l'installation comporte des dangers particuliers.
 
 Art. 18
 Autorité délivrant approbations et autorisations
-
 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] délivre les
 approbations et les autorisations.
 Art. 19
@@ -258,6 +301,7 @@ selon l'article 16, le cas échéant en imposant que des mesures de protection s
 
 après la construction de l'installation, il est nécessaire d'obtenir une autorisation d'exploiter selon l'article
 17.
+
 Art. 24
 Notification
 1 Le préfet ou la préfète notifie l'approbation des plans ou de l'installation au requérant ou à la requérante,
@@ -269,21 +313,20 @@ décision de permis de construire.
 VI. Procédure en autorisation d'exploiter
 Art. 25
 Demande d'une autorisation d'exploiter
-
 1 L'exploitant ou l'exploitante d'une entreprise selon l'article 15 ou d'une installation selon l'article 17,
 
 soumises à autorisation, doit demander l'autorisation d'exploiter au service compétent de la Direction de
 l'économie publique [Teneur du 29. 10. 1997] avant de commencer l'exploitation.
-2 L'exploitation peut être commencée provisoirement avec l'accord du service compétent de la Direction de
+2 L'exploitation peut être commencée provisoirement avec l'accord du service compétent de la Direction
 
-l'économie publique [Teneur du 29. 10. 1997] , jusqu'à ce que l'autorisation d'exploiter soit délivrée.
+de l'économie publique [Teneur du 29. 10. 1997] , jusqu'à ce que l'autorisation d'exploiter soit délivrée.
 3 Le Conseil-exécutif règle les détails dans une ordonnance.
 
 Art. 26
 Octroi de l'autorisation d'exploiter
-1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] examine l'installation
+1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] examine
 
-et demande les corapports nécessaires.
+l'installation et demande les corapports nécessaires.
 2 Il délivre l'autorisation d'exploiter si la construction et l'équipement de l'entreprise correspondent à
 
 l'approbation des plans, ou l'installation réalisée à l'approbation de l'installation.
@@ -303,17 +346,18 @@ autorisations et autres prestations de services accordées en vertu de la prése
 2 Les communes sont habilitées à prélever des émoluments pour les approbations, autorisations et autres
 
 prestations de services accordées en vertu de la présente loi, dans la mesure où des tâches leur sont
-déléguées selon l'article 3, 2 e alinéa.
+déléguées selon l'article 3, 2e alinéa.
 VIII. Encouragement du travail à domicile
 Art. 30
 1 Le canton peut aider financièrement des organisations qui encouragent le travail à domicile, au moyen
 
 de subventions ou de cautionnements.
-2 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] fixe les subventions
+2 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] fixe les
 
-dans les limites de son budget annuel et demande les subventions fédérales.
+subventions dans les limites de son budget annuel et demande les subventions fédérales.
 IX. Voies de droit et dispositions pénales
 Art. 31
+
 Recours
 1 Les décisions et décisions sur recours des communes et du service compétent de la Direction de
 
@@ -321,13 +365,12 @@ l'économie publique [Teneur du 29. 10. 1997] peuvent être attaquées par voie 
 auprès de la Direction de l'économie publique.
 2 La procédure de recours est régie par les prescriptions de la loi sur la procédure et la juridiction
 
-administratives [RSB 155.21] .
+administratives [RSB 155.21].
 Art. 32
 Peines
 1 Sera puni d'une amende d'au moins 100 francs quiconque emploie sans autorisation un jeune en âge de
 
 scolarité.
-
 2 Dans les cas de très peu de gravité, l'auteur peut être exempté de toute peine.
 3 Les dispositions pénales de la législation fédérale sont réservées.
 
@@ -346,8 +389,8 @@ Poursuite pénale
 droits de partie dans la procédure pénale.
 Art. 35
 Communication de jugements
-Tous les jugements pénaux rendus en vertu de la présente loi sont communiqués au service compétent de
-la Direction de l'économie publique [Teneur du 29. 10. 1997] .
+Tous les jugements pénaux rendus en vertu de la présente loi sont communiqués au service compétent
+de la Direction de l'économie publique [Teneur du 29. 10. 1997] .
 X. Dispositions transitoire et finales
 Art. 36
 Disposition transitoire
@@ -366,12 +409,18 @@ Art. 39
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 4 novembre 1992
+
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le vice-chancelier: Krähenbühl
-ACE n o 1945 du 19 mai 1993: entrée en vigueur le 1 er juillet 1993
+ACE no 1945 du 19 mai 1993: entrée en vigueur le 1er juillet 1993
 Appendice
-4. 11. 1992 L BL 1993/53; en vigueur dès le 1. 7. 1993
+4.11.1992 L
+BL 1993/53; en vigueur dès le 1. 7. 1993
 Modifications
-30. 6. 1993 O BL 1993/494; en vigueur dès le 1. 7. 1993
-29. 10. 1997 O ROB 97-94; en vigueur dès le 1. 1. 1998
+30.6.1993 O
+BL 1993/494; en vigueur dès le 1. 7. 1993
+29.10.1997 O
+ROB 97–94; en vigueur dès le 1. 1. 1998
+12.6.2006 L
+ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
