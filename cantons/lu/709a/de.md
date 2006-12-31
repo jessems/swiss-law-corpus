@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "709a"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60972/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11538"
 format: "pdf"
 ---
@@ -59,16 +59,15 @@ Landschaftsschutzes und der Land- und Waldwirtschaft zusammen. 5
 Der Kanton kann die Gemeinden zur Mitwirkung bei seinen Erhebungen und Massnahmen heranziehen.
 
 § 3a 6
-1
 
 Zuständige Behörden
 
 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen besorgen die laufenden
-
 Geschäfte des Natur- und Landschaftsschutzes, soweit dieses Gesetz nichts anderes regelt. Sie wirken bei der
 Ausarbeitung und Durchführung von Naturschutzmassnahmen des Kantons mit, beraten die Gemeinden bei
 ihren Aufgaben in diesem Bereich und erteilen Ausnahmebewilligungen nach Artikel 22 Absätze 1 und 2 des
 Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.
+1
 
 2
 
@@ -210,6 +209,7 @@ Verfügung angeordnete Massnahmen selber zu treffen, haben sie die Ersatzvornahm
 3
 
 IV. Besondere Schutzobjekte
+
 1. Gegenstand
 
 § 12
@@ -655,6 +655,7 @@ Zwischentitel 23
 §§ 39–42 23
 
 VIII. Verfahren und Rechtsschutz
+
 1. Planungszonen 24
 
 § 43 25
@@ -716,7 +717,10 @@ Verwaltungsgericht angefochten werden, soweit der Regierungsrat über die Beschw
 Anordnungen trifft, an deren Änderung oder Aufhebung ein schutzwürdiges Interesse besteht.
 3
 
-§ 45a 29 Koordination, Veröffentlichung
+§ 45a 29
+
+Koordination, Veröffentlichung
+
 Verlangen es die Grundsätze der Verfahrenskoordination, erlässt der Regierungsrat mit seinen Entscheiden
 nach § 45 Absätze 1 und 2 zugleich alle weiteren, in der gleichen Sache erforderlichen Bewilligungen und
 Verfügungen anderer kantonaler Behörden. Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss §
@@ -844,10 +848,10 @@ anmerken lassen.
 
 Strafbestimmungen
 
-Mit Gefängnis bis zu einem Jahr oder Busse bis 100 000 Franken wird bestraft, wer vorsätzlich und ohne
-Berechtigung ein Objekt zerstört oder schwer beschädigt, das durch eine gestützt auf das Gesetz erlassene
-Verordnung oder Verfügung geschützt ist. In leichten Fällen, oder wenn der Täter fahrlässig handelt, ist die
-Strafe Haft oder Busse bis 40 000 Franken.
+Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich und ohne Berechtigung
+ein Objekt zerstört oder schwer beschädigt, das durch eine gestützt auf das Gesetz erlassene Verordnung oder
+Verfügung geschützt ist. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis
+40 000 Franken. 36a
 1
 
 2
@@ -858,6 +862,13 @@ a. eine Bedingung oder Auflage nicht erfüllt, die unter Hinweis auf diese Straf
 Gewährung eines kantonalen oder kommunalen Beitrags geknüpft wurde,
 b. einem Verbot zuwiderhandelt, das in einer gestützt auf dieses Gesetz erlassenen Verordnung oder einer
 Verfügung unter Hinweis auf diese Strafbestimmung erlassen wurde.
+§ 53a 36b
+
+Bereinigung von Strafbestimmungen in Bau- und Zonenreglementen
+
+Soweit Strafbestimmungen in Bau- und Zonenreglementen als Strafe gemäss § 53 Absatz 1 dieses Gesetzes
+Gefängnis bis zu einem Jahr oder Busse bis zu 100 000 Franken androhen, tritt an deren Stelle Freiheitsstrafe
+bis zu einem Jahr oder Geldstrafe. Soweit sie als Strafe Haft oder Busse androhen, tritt an deren Stelle Busse.
 
 X. Übergangs- und Schlussbestimmungen
 § 54
@@ -866,6 +877,7 @@ Gesetzesänderungen
 
 Das Gesetz über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen 37 und das
 Planungs- und Baugesetz werden gemäss Anhang geändert.
+
 § 55
 
 Verordnung des Regierungsrates
@@ -873,7 +885,6 @@ Verordnung des Regierungsrates
 Der Regierungsrat erlässt in einer Verordnung die erforderlichen Ausführungsbestimmungen, insbesondere
 die Einzelheiten und das Verfahren über die Pflegebeiträge, die Abgeltung von Mindererträgen und die
 Kostentragung sowie die Geldbeträge nach § 30.
-
 § 56
 
 Inkrafttreten
@@ -885,3 +896,131 @@ Luzern, 18. September 1990
 Im Namen des Grossen Rates
 Der Präsident: Joseph Hardegger
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1990 1866 und G 1990 572
+1 SR 101
+2 SR 451. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3 Fassung des Ingresses gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+4 GR 1989 1070
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+6 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+7 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+8 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), wurden der Absatz 1 und der Einleitungssatz von
+Absatz 4 neu gefasst.
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+11 Gemäss den Artikeln 5 und 18a des Bundesgesetzes über den Natur- und Heimatschutz stellt der Bundesrat nach Anhören der Kantone
+ein Inventar der Objekte von nationaler Bedeutung auf.
+12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+13 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+16 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+17 SR 910.1
+18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+19 SRL Nr. 601
+20 Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+22 SRL Nr. 610
+23 Der Zwischentitel «VII. Organisation» und die §§ 39–42 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004
+(G 2004 85), aufgehoben.
+24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+25 Die Sachüberschrift «Planungszonen» wurde durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85),
+aufgehoben.
+
+26 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+29 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+31 SRL Nr. 40
+32 SRL Nr. 755
+33 SRL Nr. 758a
+34 SRL Nr. 760
+35 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+36 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+36a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+36b Eingefügt durch Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+37 SRL Nr. 914
+38 Mit Anhang zum vorliegenden Gesetz wurden geändert:
+– Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 30. November 1981 (SRL Nr. 914).
+– Planungs- und Baugesetz vom 7. März 1989 (SRL Nr. 735).
+39 Das Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 wurde am 22. September 1990 im Kantonsblatt
+veröffentlicht (K 1990 1866). Die Referendumsfrist lief am 21. November 1990 unbenützt ab.
+
+Tabelle der Änderungen des Gesetzes über den Natur- und Landschaftsschutz vom 18. September
+1990 (G 1990 572)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Staatsbeitragsgesetz
+Änderung
+
+17. 9. 96
+
+K 1996 2542
+
+G 1996 275
+
+§ 35
+
+geändert
+
+19. 1. 04
+
+K 2004 161
+
+G 2004 85
+
+Titel vor § 39,
+§§ 39–42
+Ingress, §§ 3, 5, 6, 10, 17,
+18, 27, 29, 32, 36, Titel
+vor § 43, §§ 43–45, 47,
+48, 52
+§§ 3a, 3b, Titel vor § 44,
+§ 45a
+§ 53
+§ 53a
+
+aufgehoben
+
+2.
+
+3.
+
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+K 2006 2147
+
+G 2006 277
+
+1
+
+geändert
+
+eingefügt
+geändert
+eingefügt
