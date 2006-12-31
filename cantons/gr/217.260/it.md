@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.260"
 title: "Verordnung über die Gebühren für den Bezug von Auszügen und Auswertungen der Amtlichen Vermessung"
 lang: "it"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/48862/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48866/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9220"
 format: "pdf"
 ---
@@ -55,8 +55,7 @@ gli uffici del registro fondiario;
 
 c)
 
-l'Ufficio per l'agricoltura, il miglioramento delle strutture e la misurazione per l'uso interno all'Amministrazione
-cantonale.
+3 l'Ufficio per l'agricoltura e la geoinformazione per l'uso interno all'Amministrazione cantonale.
 
 2 Devono pagare soltanto le tasse amministrative dell'ufficio di rilascio, a condizione che ricorrano agli estratti e alle
 
@@ -113,7 +112,6 @@ d'esercizio, nonché i costi amministrativi. Essi hanno il diritto di ottenere i
 2 Se la disdetta del contratto non avviene per mano di utenti permanenti, in caso di un ottenimento di dati a posteriori per
 
 la superficie interessata non viene più riscossa alcuna tassa per i costi d'investimento.
-
 Art.
 
 6
@@ -158,8 +156,8 @@ Zone di scala
 Utenti permanenti (clienti
 importanti)
 
-altri utenti permanenti e
-utenti occasionali
+altri utenti permanenti
+e utenti occasionali
 
 da 1:250 a 500
 
@@ -263,6 +261,7 @@ Art.
 2. per dati in formato reticolare
 
 Per l'ottenimento di estratti in formato reticolare deve essere versata la seguente tassa di utilizzazione:
+
 Zone di scala
 
 per ogni zona richiesta
@@ -320,12 +319,15 @@ Ufficio di rilascio
 1 Per il rilascio di estratti e analisi della misurazione ufficiale è competente il geometra revisore o l'ufficio che gestisce il
 
 centro di geodati.
-2 Importanti richieste di dati nell'ambito di un contratto di utilizzazione permanente avvengono di regola tramite l'Ufficio
+2
 
-per l'agricoltura, il miglioramento delle strutture e la misurazione o tramite il centro di geodati.
-3 L'Ufficio per l'agricoltura, il miglioramento delle strutture e la misurazione è autorizzato a fornire dati a terzi per progetti
+4 Importanti richieste di dati nell'ambito di un contratto di utilizzazione permanente avvengono di regola tramite l'Ufficio
 
-che vengono svolti in virtù di una base legale base del diritto cantonale o del diritto federale.
+per l'agricoltura e la geoinformazione o tramite il centro di geodati.
+5 L'Ufficio per l'agricoltura e la geoinformazione è autorizzato a fornire dati a terzi per progetti che vengono svolti in
+virtù di una base legale base del diritto cantonale o del diritto federale.
+3
+
 Art.
 
 13
@@ -333,19 +335,20 @@ Art.
 Riscossione e distribuzione delle tasse
 
 1 L'ufficio di rilascio riscuote le tasse.
-2 Le tasse amministrative spettano all'ufficio di rilascio. Se l'Ufficio per l'agricoltura, il miglioramento delle strutture e la
 
-misurazione è ufficio di rilascio, il geometra revisore viene indennizzato secondo l'articolo 11 capoverso 2 per le sue
-spese e forniture di dati.
+6 Le tasse amministrative spettano all'ufficio di rilascio. Se l'Ufficio per l'agricoltura e la geoinformazione è ufficio di
+rilascio, il geometra revisore viene indennizzato secondo l'articolo 11 capoverso 2 per le sue spese e forniture di dati.
+2
+
 3 L'ufficio di rilascio versa annualmente al comune le tasse riscosse per i costi d'investimento e d'esercizio. Il conteggio
 
 deve essere trasmesso ai comuni e al Cantone.
-4 3 Se il centro di geodati è ufficio di rilascio, possono essergli assegnate le tasse per i costi d'esercizio versate dagli
+4 7 Se il centro di geodati è ufficio di rilascio, possono essergli assegnate le tasse per i costi d'esercizio versate dagli
 
 utenti permanenti nell'ambito del contratto di utilizzazione permanente.
 5 Le tasse di utilizzazione per estratti e analisi del piano corografico cantonale e quelle secondo l'ordinanza federale sulla
 
-riproduzione di dati della misurazione ufficiale (ORDMU) 4 spettano al Cantone.
+riproduzione di dati della misurazione ufficiale (ORDMU) 8 spettano al Cantone.
 Art.
 
 14
@@ -366,7 +369,6 @@ Disposizioni penali, transitorie e finali
 Abuso
 
 1 Chiunque ottiene estratti e analisi della misurazione ufficiale, può utilizzarli esclusivamente per uso proprio.
-
 2 Incaricati e persone che di redigono progetti ottengono gli estratti e le analisi in rappresentanza dei loro committenti e
 
 sono autorizzati a impiegarli esclusivamente per lo scopo designato.
@@ -398,7 +400,7 @@ Entrata in vigore
 
 1 La presente ordinanza entra in vigore il 1° maggio 2006, fatto salvo il capoverso 2, e sostituisce l'ordinanza sulle tasse
 
-per l'ottenimento di estratti e analisi della misurazione ufficiale del 19 dicembre 1995 5 .
+per l'ottenimento di estratti e analisi della misurazione ufficiale del 19 dicembre 1995 9 .
 2 L'articolo 13 capoverso 4 della presente ordinanza entra in vigore soltanto dopo che sarà stato fondato il centro di
 
 geodati con la partecipazione del Cantone dei Grigioni. Il Governo stabilisce l'entrata in vigore.
@@ -413,13 +415,29 @@ RS 510.622
 
 3
 
-Questo capoverso entra in vigore soltanto dopo che sarà stato fondato il centro di geodati con la partecipazione del
-Cantone dei Grigioni. Cfr. art. 18 cpv. 2.
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4282; entrato in vigore il 1° gen. 2007
 
 4
 
-RS 510.622
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4282; entrato in vigore il 1° gen. 2007
 
 5
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4282; entrato in vigore il 1° gen. 2007
+
+6
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4282; entrato in vigore il 1° gen. 2007
+
+7
+
+Questo capoverso entra in vigore soltanto dopo che sarà stato fondato il centro di geodati con la partecipazione del
+Cantone dei Grigioni. Cfr. art. 18 cpv. 2.
+
+8
+
+RS 510.622
+
+9
 
 AGS 1995, 3549

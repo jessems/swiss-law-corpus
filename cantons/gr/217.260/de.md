@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.260"
 title: "Verordnung über die Gebühren für den Bezug von Auszügen und Auswertungen der Amtlichen Vermessung"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/48862/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9220"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ die Grundbuchämter;
 
 c)
 
-das Amt für Landwirtschaft, Strukturverbesserungen und Vermessung für den kantonsinternen Gebrauch.
+3 das Amt für Landwirtschaft und Geoinformation für den kantonsinternen Gebrauch.
 
 2 Nur die Bearbeitungsgebühren der Abgabestelle zu bezahlen haben, sofern sie die Auszüge und Auswertungen für
 
@@ -113,7 +113,6 @@ nachgeführte Daten zu beziehen.
 2 Bei einer nicht durch Dauerbenutzende verursachte Kündigung des Vertrages wird bei einem späteren Datenbezug für
 
 die betreffende Fläche keine Gebühr an die Investitionskosten geschuldet.
-
 Art.
 
 6
@@ -161,8 +160,10 @@ Massstabsgebiete
 Dauerbenutzende
 (Grosskundschaft)
 
-übrige Dauerbenutzende und
-gelegentliche Benutzer/Benutzerinnen
+übrige
+Dauerbenutzende und
+gelegentliche
+Benutzer/Benutzerinnen
 
 1:250 bis 500
 
@@ -228,7 +229,8 @@ Massstabsgebiete
 
 Dauerbenutzende
 
-gelegentliche Benutzer/Benutzerinnen
+gelegentliche
+Benutzer/Benutzerinnen
 
 1:250 bis 500
 
@@ -255,6 +257,7 @@ Fr. 0.01/ha
 Fr. 0.05/ha
 
 2 Die Gebühren für die Betriebskosten sind auch beim Bezug von einzelnen Datenebenen voll zu entrichten.
+
 3 Die Benutzungsgebühr für einzelne Koordinatenwerte beträgt 1 Franken.
 
 Art.
@@ -322,13 +325,16 @@ Abgabestelle
 1 Zuständig für die Abgabe von Auszügen und Auswertungen der Amtlichen Vermessung ist der Nachführungsgeometer
 
 oder jene Stelle, welche die Geodatendrehscheibe betreibt.
-2 Grosse Datenbezüge im Rahmen eines Dauerbenutzungsvertrages erfolgen in der Regel über das Amt für
+2
 
-Landwirtschaft, Strukturverbesserungen und Vermessung oder über die Geodatendrehscheibe.
-3 Das Amt für Landwirtschaft, Strukturverbesserungen und Vermessung ist berechtigt, Daten an Dritte zu liefern für
+4 Grosse Datenbezüge im Rahmen eines Dauerbenutzungsvertrages erfolgen in der Regel über das Amt für
 
-Projekte, welche gestützt auf eine gesetzliche Grundlage im kantonalen Recht oder im Bundesrecht durchgeführt
-werden.
+Landwirtschaft und Geoinformation oder über die Geodatendrehscheibe.
+3
+
+5 Das Amt für Landwirtschaft und Geoinformation ist berechtigt, Daten an Dritte zu liefern für Projekte, welche gestützt
+
+auf eine gesetzliche Grundlage im kantonalen Recht oder im Bundesrecht durchgeführt werden.
 Art.
 
 13
@@ -336,21 +342,23 @@ Art.
 Erhebung und Verteilung der Gebühren
 
 1 Die Abgabestelle erhebt die Gebühren.
-2 Die Bearbeitungsgebühren stehen der Abgabestelle zu. Ist das Amt für Landwirtschaft, Strukturverbesserungen und
+2
 
-Vermessung Abgabestelle, so wird der Nachführungsgeometer für seine Aufwendungen und Datenlieferungen nach
-Artikel 11 Absatz 2 entschädigt.
+6 Die Bearbeitungsgebühren stehen der Abgabestelle zu. Ist das Amt für Landwirtschaft und Geoinformation
+
+Abgabestelle, so wird der Nachführungsgeometer für seine Aufwendungen und Datenlieferungen nach Artikel 11 Absatz
+2 entschädigt.
 3 Die Abgabestelle überweist der Gemeinde jährlich die bezogenen Gebühren für die Investitions- und Betriebskosten.
 
 Die Abrechnung ist den Gemeinden und dem Kanton zu unterbreiten.
 4
 
-3 Ist die Geodatendrehscheibe Abgabestelle, können ihr die von den Dauerbenutzenden erhobenen Gebühren für die
+7 Ist die Geodatendrehscheibe Abgabestelle, können ihr die von den Dauerbenutzenden erhobenen Gebühren für die
 
 Betriebskosten im Rahmen des Dauerbenutzungsvertrages zugesprochen werden.
 5 Die Benutzungsgebühren für Auszüge und Auswertungen aus dem kantonalen Übersichtsplan sowie jene nach der
 
-eidgenössischen Verordnung über die Reproduktion von Daten der Amtlichen Vermessung (RDAV) 4 stehen dem
+eidgenössischen Verordnung über die Reproduktion von Daten der Amtlichen Vermessung (RDAV) 8 stehen dem
 Kanton zu.
 Art.
 
@@ -361,7 +369,6 @@ Zahlungsfristen
 1 Die Gebühr für den Datenbezug von gelegentlichen Benutzern und Benutzerinnen wird innerhalb von 30 Tagen seit
 
 Mitteilung der Zahlungsverfügung fällig.
-
 2 Die Zahlungsmodalitäten für die Dauerbenutzenden und die Grosskundschaft werden vertraglich geregelt.
 
 IV.
@@ -408,7 +415,7 @@ In-Kraft-Treten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Mai 2006 in Kraft und ersetzt die Verordnung über die
 
-Gebühren für den Bezug von Auszügen und Auswertungen der Amtlichen Vermessung vom 19. Dezember 1995 5 .
+Gebühren für den Bezug von Auszügen und Auswertungen der Amtlichen Vermessung vom 19. Dezember 1995 9 .
 2 Artikel 13 Absatz 4 dieser Ausführungsbestimmungen tritt erst in Kraft, nachdem die Geodatendrehscheibe unter
 
 Beteiligung des Kantons Graubünden gegründet worden ist. Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens.
@@ -423,13 +430,29 @@ SR 510.622
 
 3
 
-Dieser Absatz tritt erst in Kraft, nachdem die Geodatendrehscheibe unter Beteiligung des Kantons Graubünden
-gegründet worden ist. Vgl. Art. 18 Abs.2.
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4282; am 1. Januar 2007 in Kraft getreten
 
 4
 
-SR 510.622
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4282; am 1. Januar 2007 in Kraft getreten
 
 5
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4282; am 1. Januar 2007 in Kraft getreten
+
+6
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4282; am 1. Januar 2007 in Kraft getreten
+
+7
+
+Dieser Absatz tritt erst in Kraft, nachdem die Geodatendrehscheibe unter Beteiligung des Kantons Graubünden
+gegründet worden ist. Vgl. Art. 18 Abs.2.
+
+8
+
+SR 510.622
+
+9
 
 AGS 1995, 3549
