@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "761.100"
 title: "Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/1188/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/411"
 format: "pdf"
 ---
@@ -650,9 +650,8 @@ Bussen bis Fr. 1'000.– durch bedingten Strafbefehl aus. Erhebt der Verurteilte
 der Strafbefehl aufgehoben und die Sache zur Anklageerhebung der
 Staatsanwaltschaft überwiesen 2).
 3
-Kommt für eine Übertretung eine Busse von über Fr. 1'000.– oder eine
-Haftstrafe in Frage, so erstattet der Gemeinderat Strafanzeige beim
-Bezirksamt.
+Kommt für eine Übertretung eine Busse von über Fr. 1'000.- in Frage, so
+erstattet der Gemeinderat Strafanzeige beim Bezirksamt. 3)
 1
 
 § 45
@@ -673,10 +672,12 @@ Abparzellierungsund
 Zweckentfremdungsverbote usw.;
 b) Bewilligungen für besondere Arten der Abwasserbeseitigung (Art.
 14, 15, 18 und 21 GSchG);
-c) Grundwasserschutzzonen und Grundwasserschutzareale (Art. 30 und
-31 GSchG);
 1) SAR 271.100
 2) Heute gilt für das Verfahren § 112 des Gemeindegesetzes (SAR 171.100).
+3) Fassung gemäss Ziffer I./14. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 331).
 
 13
 
@@ -684,10 +685,13 @@ c) Grundwasserschutzzonen und Grundwasserschutzareale (Art. 30 und
 
 EG zum eidg. Gewässerschutzgesetz
 
+c)
 d)
 e)
 f)
 
+Grundwasserschutzzonen und Grundwasserschutzareale (Art. 30 und
+31 GSchG);
 zusätzliche Umweltschutzmassnahmen (§§ 2, 24 EG GSchG);
 Mitbenützungsrecht an privaten Gewässerschutzanlagen (§ 18 Abs. 2
 EG GSchG);
@@ -728,11 +732,6 @@ sie die Nutzung der öffentlichen Gewässer betreffen.
 
 Text im betreffenden Erlass eingefügt.
 
-Vollzug
-
-§ 50
-Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
-
 1) Aufgehoben durch § 166 lit. h des Gesetzes über Raumplanung, Umweltschutz
 
 und Bauwesen (Baugesetz, BauG) vom 31. August 1999, in Kraft seit 1. Januar
@@ -747,7 +746,12 @@ vom 24. Dezember 1954, in Kraft seit 1. Januar 1955 (SAR 763.211).
 
 EG zum eidg. Gewässerschutzgesetz
 
+§ 50
+Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
+
 761.100
+
+Vollzug
 
 § 51
 Dieses Gesetz wird nach Annahme durch das Volk vom Regierungsrat in Inkrafttreten
