@@ -4,8 +4,8 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Ordinanza del 7 dicembre 1998 concernente la valorizzazione, l'importazione e l'esportazione di patate (Ordinanza sulle patate)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e l’esportazione di patate
 916.113.11
 
 (Ordinanza sulle patate)
-del 7 dicembre 1998 (Stato 7 dicembre 2004)
+del 7 dicembre 1998 (Stato 2 agosto 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoversi 2 e 4, 24 capoverso 1, 177 capoverso 1 e 180
@@ -70,9 +70,10 @@ Agricoltura
 
 Domande
 
-1 Le domande trasmesse per telefax sono ammesse, sempre che l’originale o il sup-
+1 Le domande trasmesse per telefax sono ammesse, sempre che l’originale o il
 
-porto di dati autorizzato dalle autorità competenti sia inoltrato il giorno feriale successivo (determinante è il timbro postale o, se la domanda è consegnata direttamente, l’annotazione d’entrata). Per stabilire la tempestività delle domande inviate
+supporto di dati autorizzato dalle autorità competenti sia inoltrato il giorno feriale
+successivo (determinante è il timbro postale o, se la domanda è consegnata direttamente, l’annotazione d’entrata). Per stabilire la tempestività delle domande inviate
 per telefax o per posta elettronica (e-mail) è determinante l’ora di trasmissione stampata sul fax o indicata nella comunicazione elettronica.
 2 Se una domanda è incompleta o compilata in modo scorretto, l’autorità competente
 
@@ -185,7 +186,7 @@ inoltrate all’organizzazione incaricata entro il 31 maggio dell’anno seguent
 4
 5
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4907).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4062).
@@ -318,7 +319,7 @@ secondo l’ordine d’entrata delle domande.
 
 9
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4907).
 
 5
@@ -369,7 +370,7 @@ patate destinate alla valorizzazione.
 categorie di merci:
 a.
 
-prodotti semilavorati per la fabbricazione di prodotti delle voci di tariffa
+prodotti semilavorati per la fabbricazione di prodotti delle voci di tariffa10
 2103.9000 e 2104.1000;
 
 b.
@@ -378,7 +379,7 @@ prodotti semilavorati, altri;
 
 c.
 
-prodotti finiti.10
+prodotti finiti.11
 
 4 L’attribuzione delle voci di tariffa per le singole categorie di merci è disciplinata in
 
@@ -397,10 +398,12 @@ scaglionamento nel tempo.
 gnati possono essere importati.
 
 10
+11
 
 6
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2004, in vigore dal 1° gen. 2005
+RS 632.10 allegato
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4907).
 
 916.113.11
@@ -484,8 +487,8 @@ asta.
 2 Per i prodotti semilavorati giusta l’articolo 18 capoverso 3 lettera a, hanno diritto a
 
 quote di contingente doganale soltanto coloro i quali sottopongono tali prodotti ad
-un’ulteriore lavorazione nella propria azienda.11
-Art. 2612
+un’ulteriore lavorazione nella propria azienda.12
+Art. 2613
 
 Capitolo 4: Disposizioni finali
 Art. 27
@@ -494,20 +497,20 @@ Esecuzione
 
 L’Ufficio federale esegue la presente ordinanza, nella misura in cui altre autorità non
 siano state incaricate della sua esecuzione.
-Art. 2813
+Art. 2814
 Art. 29
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-11
 12
 13
+14
 
 8
 
-Introdotto dal n. I dell'O del 10 nov. 2004, in vigore dal 1° gen. 2005
+Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4907).
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5419).
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5419).
@@ -516,9 +519,9 @@ Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2
 
 Patate
 
-Allegato
+Allegato15
 (art. 18 cpv. 4)
-Voce di tariffa14
+Voce di tariffa
 
 Designazione della merce
 
@@ -551,7 +554,7 @@ Prodotti finiti
 2004.9028, 9051
 2005.2021, 2022
 
-14
+15
 
 Patate, anche cotte in acqua o al vapore, congelate, importate nei
 limiti del contingente doganale n. 14
@@ -581,7 +584,8 @@ grasso o nell’olio, o prodotti estrusi, non congelate, importate nei
 limiti del contingente doganale n. 14 (ma non conservate nello
 zucchero)
 
-RS 632.10 allegato
+Aggiornato dal n. II 13 dell’all. 4 all’O del 28 giu. 2006 in vigore dal 1° gen. 2007
+(RU 2006 2995).
 
 9
 
@@ -605,6 +609,6 @@ non congelati, contenenti patate, importate nei limiti del contingente
 doganale n. 14 (eccettuati i legumi e ortaggi omogeneizzati delle
 sottovoci 2005.1000, nonché conservati con lo zucchero)
 
-2005.9021, 9051
+2005.9921, 9951
 
 10
