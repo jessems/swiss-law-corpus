@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/119073/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -20,49 +20,58 @@ gestützt auf Artikel 91 des Gesetzes vom 25. Juni 2003 über den Straf- und Mas
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 1. Anordnung des Vollzugs
-Art. 1
+Art. 1 [Fassung vom 13. 12. 2006]
 Personen mit Wohnsitz bzw. Aufenthalt im Kanton Bern
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter am Wohnsitz der Verurteilten oder – falls
+1 Das Amt für Freiheitsentzug und Betreuung (FB) bietet die zu unbedingter oder teilbedingter
 
-diese keinen Wohnsitz haben – an ihrem Aufenthaltsort bietet die zu einer unbedingten und im
-Normalvollzug zu vollstreckenden Strafe oder stationären Massnahme Verurteilten nach Rechtskraft des
-Urteils zum Straf- oder Massnahmenvollzug auf oder lässt sie dem Vollzug zuführen.
-2 Die Verurteilten werden zuhanden des Amts für Freiheitsentzug und Betreuung (FB) in ein
+gemeinnütziger Arbeit Verurteilten nach Rechtskraft des Urteils zum Vollzug der gemeinnützigen Arbeit
+auf.
+2 Die Regierungsstatthalterin oder der Regierungsstatthalter am Wohnsitz der Verurteilten oder, falls
 
-Regionalgefängnis überführt.
+diese keinen Wohnsitz haben, an ihrem Aufenthaltsort bietet die zu einer unbedingten oder teilbedingten
+Freiheitsstrafe oder stationären Massnahme Verurteilten nach Rechtskraft des Urteils zum Straf- bzw.
+Massnahmenvollzug auf oder lässt sie dem Vollzug zuführen.
+3 Die zu einer unbedingten oder teilbedingten Freiheitsstrafe oder stationären Massnahme Verurteilten
+
+werden zuhanden des FB in ein Regionalgefängnis überführt.
 Art. 2
 Personen mit Wohnsitz ausserhalb des Kantons Bern
-1 Das FB bietet die zu einer unbedingten Strafe oder einer stationären Massnahme Verurteilten mit
+1 Das FB bietet die zu unbedingter oder teilbedingter gemeinnütziger Arbeit Verurteilten mit Wohnsitz
 
-Wohnsitz ausserhalb des Kantons Bern nach Rechtskraft des Urteils zum Straf- oder Massnahmenvollzug
-ins Regionalgefängnis Bern auf oder lässt sie dem Vollzug zuführen.
-2 Es kann den Vollzug von kurzen Strafen im Rahmen der Rechtshilfe an einen anderen Kanton
+ausserhalb des Kantons Bern nach Rechtskraft des Urteils zum Vollzug der gemeinnützigen Arbeit auf.
+2 Das FB bietet die zu einer unbedingten oder teilbedingten Freiheitsstrafe oder einer stationären
 
-delegieren.
+Massnahme Verurteilten mit Wohnsitz ausserhalb des Kantons Bern nach Rechtskraft des Urteils zum
+Straf- bzw. Massnahmenvollzug ins Regionalgefängnis Bern auf oder lässt sie dem Vollzug zuführen.
+3 Es kann den Vollzug von gemeinnütziger Arbeit und von kurzen Freiheitsstrafen im Rahmen der
+
+Rechtshilfe an einen anderen Kanton delegieren.
 Art. 3
 Personen mit unbekanntem Aufenthalt
 Ist der Aufenthaltsort der Verurteilten unbekannt, werden diese durch das FB zur Verhaftung
 ausgeschrieben.
-Art. 4
-Personen, die durch das Gericht in Haft belassen werden
-1 Falls das Gericht bei der Urteilsfällung verfügt, dass die Verurteilten in Haft belassen werden, kann es
-
-ihnen den sofortigen Straf- und Massnahmenvollzug gewähren.
-2 Die Verurteilten werden zuhanden des FB in ein Regionalgefängnis überführt.
-
+Art. 4 [Fassung vom 13. 12. 2006]
+Personen, denen der vorzeitige Straf- und Massnahmenvollzug gewährt wird
+Falls das Gericht bei der Urteilsfällung den Verurteilten den sofortigen Antritt der Strafe oder Massnahme
+gewährt oder sie im vorzeitigen Straf- bzw. Massnahmenvollzug belässt, werden sie in eine
+Vollzugseinrichtung des FB überführt.
 Art. 5
 Übermittlung der Urteile und Strafakten
 Die Untersuchungsbehörden sowie die Gerichte teilen dem FB die Urteils- oder Beschlussformel
 unabhängig von der Rechtskraft unverzüglich mit, wenn
+
 a
 
-die sich im vorzeitigen oder ordentlichen Straf- und Massnahmenvollzug befindenden Personen
-freigesprochen oder zu einer bedingten Strafe verurteilt worden sind,
+die sich im vorzeitigen oder ordentlichen Straf- bzw. Massnahmenvollzug befindenden Personen
+freigesprochen oder zu einer Geldstrafe, zu gemeinnütziger Arbeit oder zu einer bedingten oder
+teilbedingten Freiheitsstrafe verurteilt worden sind, [Fassung vom 13. 12. 2006]
 
 b
 
-sie zu einer unbedingten Strafe oder zu einer Massnahme verurteilt worden sind und in den
-vorzeitigen bzw. ordentlichen Straf- oder Massnahmenvollzug zurückkehren,
+die sich im vorzeitigen oder ordentlichen Straf- bzw. Massnahmenvollzug befindenden Personen
+zu einer unbedingten oder teilbedingten Freiheitsstrafe oder zu einer Massnahme verurteilt
+worden sind und in den vorzeitigen oder ordentlichen Straf- bzw. Massnahmenvollzug
+zurückkehren, [Fassung vom 13. 12. 2006]
 
 c
 
@@ -70,8 +79,8 @@ die Verurteilten in Haft belassen oder neu in Haft gesetzt werden,
 
 d
 
-das Gericht den Verurteilten mit deren Einwilligung den sofortigen Antritt der Strafe oder
-Massnahme bewilligt hat oder
+das Gericht den Verurteilten mit deren Einwilligung den sofortigen Antritt der Freiheitsstrafe
+[Fassung vom 13. 12. 2006] oder Massnahme bewilligt hat oder
 
 e
 
@@ -98,38 +107,51 @@ Das FB kann Eingewiesene zur Fortsetzung des Vollzugs in eine andere Vollzugsein
 psychiatrische Klinik oder in eine anerkannte private Institution verlegen, wenn ihr Zustand, ihr Verhalten
 oder die Sicherheit dies notwendig machen, ihre Behandlung dies erfordert oder ihre Eingliederung
 dadurch eher erreicht wird.
-2. Strafaufschub und Vollstreckungsverjährung
-Art. 9
-Strafaufschub
+2. Aufschub des Straf- und Massnahmenantritts und Vollstreckungsverjährung [Titel Fassung vom
+13. 12. 2006]
+
+Art. 9 [Fassung vom 13. 12. 2006]
+Aufschub des Straf- und Massnahmenantritts
 1. Wohnsitz bzw. Aufenthalt im Kanton Bern
-Die Regierungsstatthalterin oder der Regierungsstatthalter am Wohnsitz der Verurteilten oder – falls diese
-keinen Wohnsitz haben – an ihrem Aufenthaltsort entscheidet über Gesuche um Strafaufschub.
+1 Das FB entscheidet beim Vollzug von gemeinnütziger Arbeit über Gesuche um Aufschub des
+
+Strafantritts.
+2 Beim Vollzug von Freiheitsstrafen und Massnahmen entscheidet die Regierungsstatthalterin oder der
+
+Regierungsstatthalter am Wohnsitz der Verurteilten oder - falls diese keinen Wohnsitz haben - an ihrem
+Aufenthaltsort über Gesuche um Aufschub des Straf- bzw. Massnahmenantritts.
 Art. 10
 2. Ausserkantonaler Wohnsitz
-Bei Verurteilten mit ausserkantonalem Wohnsitz entscheidet das FB über den Strafaufschub.
-Art. 11
+Bei Verurteilten mit ausserkantonalem Wohnsitz entscheidet das FB über den Aufschub des Straf- bzw.
+Massnahmenantritts [Fassung vom 13. 12. 2006] .
+Art. 11 [Fassung vom 13. 12. 2006]
 Vollstreckungsverjährung
-1 Ist der Eintritt der Vollstreckungsverjährung ungewiss, ruft die Regierungsstatthalterin oder der
+1 Ist der Eintritt der Vollstreckungsverjährung bei gemeinnütziger Arbeit ungewiss, ruft das FB den
 
-Regierungsstatthalter den Entscheid der Anklagekammer des Obergerichts an.
-2 Bei Verurteilten ohne Wohnsitz im Kanton Bern erfolgt dies durch das FB.
+Entscheid der Anklagekammer des Obergerichts an.
 
+2 Beim Vollzug von Freiheitsstrafen und Massnahmen ruft die Regierungsstatthalterin oder der
+
+Regierungsstatthalter den Entscheid an. Bei Verurteilten ohne Wohnsitz im Kanton Bern erfolgt dies durch
+das FB.
 3. Vollzugseinrichtungen
 3.1 Allgemein
 Art. 12
-Geschlossene Vollzugseinrichtung
-1 Geschlossene Vollzugseinrichtungen oder geschlossene Abteilungen einer offenen oder halboffenen
+Geschlossene Vollzugseinrichtungen [Fassung vom 13. 12. 2006]
+1 Geschlossene Vollzugseinrichtungen oder geschlossene Abteilungen einer offenen [Fassung vom 13. 12.
 
-Vollzugseinrichtung verfügen über besondere Sicherheitsvorkehrungen organisatorischer, personeller und
-baulicher Art.
+2006] Vollzugseinrichtung verfügen über besondere Sicherheitsvorkehrungen organisatorischer,
+
+personeller und baulicher Art.
 2 Die Einweisung in eine geschlossene Vollzugseinrichtung oder in eine geschlossene Abteilung einer
 
-offenen oder halboffenen Vollzugseinrichtung erfolgt aufgrund der Einschätzung des Rückfallpotenzials,
-der Gefährlichkeit, der Fluchtgefahr, unter Berücksichtigung der Strafdauer und der Schwere der Tat.
-
+offenen [Fassung vom 13. 12. 2006] Vollzugseinrichtung erfolgt aufgrund der Einschätzung des
+Rückfallpotenzials, der Gefährlichkeit, der Fluchtgefahr, unter Berücksichtigung der Strafdauer und der
+Schwere der Tat.
 Art. 13
-Offene oder halboffene Vollzugseinrichtung
-Die offenen oder halboffenen Vollzugseinrichtungen verfügen über geringere Sicherheitsvorkehrungen.
+Offene Vollzugseinrichtungen [Fassung vom 13. 12. 2006]
+Die offenen [Fassung vom 13. 12. 2006] Vollzugseinrichtungen verfügen über geringere
+Sicherheitsvorkehrungen.
 Art. 14
 Trennungsvorschriften
 1 In den Gefängnissen des Kantons Bern werden Frauen und Männer getrennt voneinander in
@@ -143,8 +165,8 @@ Art. 15
 Hausordnung
 1 Jede Vollzugseinrichtung des Straf- und Massnahmenvollzugs erlässt eine Hausordnung. Diese ist
 
-durch das Bundesamt für Justiz und durch die Polizei- und Militärdirektion zu genehmigen. Die
-Hausordnung enthält alle nötigen Detailvorschriften für die Durchführung des Vollzugs.
+durch die Polizei- und Militärdirektion zu genehmigen. [Fassung vom 13. 12. 2006] Die Hausordnung enthält
+alle nötigen Detailvorschriften für die Durchführung des Vollzugs.
 2 Die Eingewiesenen sind verpflichtet, sich an die Hausordnung und die Weisungen der
 
 Vollzugseinrichtung zu halten.
@@ -168,73 +190,113 @@ Strafen in der Form der Halbgefangenschaft.
 2. Anstalten Witzwil einschliesslich Eschenhof:
 a
 
-Strafvollzug in offenen, halboffenen und geschlossenen Abteilungen,
+Strafvollzug in offenen und geschlossenen Abteilungen, [Fassung vom 13. 12. 2006]
 
 b
 
-Strafen mit richterlich angeordneter ambulanter Behandlung gemäss Artikel 43 Absatz 1
-des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937 (StGB [SR 311.0]),
+Strafen mit richterlich angeordneter ambulanter Behandlung gemäss Artikel 63 Absatz 1
+[Fassung vom 13. 12. 2006] des Schweizerischen Strafgesetzbuchs vom 21. Dezember
+1937 (StGB [SR 311.0]),
 
 c
 
-Vollzug von Halbfreiheit.
+Vollzug von Arbeitsexternat und von Wohnexternat. [Fassung vom 13. 12. 2006]
 
 3. Anstalten Thorberg:
-Strafvollzug in geschlossenen oder speziell gesicherten Abteilungen.
-
-4. Massnahmenvollzugszentrum St. Johannsen:
-Strafen mit richterlich angeordneter ambulanter Behandlung gemäss Artikel 43 und 44
-StGB in halboffenen Abteilungen und im Rahmen der Aufnahmeabklärung in der
-geschlossenen Beobachtungs- und Triagestation.
-5. Anstalten Hindelbank einschliesslich Steinhof:
 a
 
-Strafvollzug in offenen, halboffenen und geschlossenen Abteilungen sowie in speziell
-gesicherten Abteilungen,
+Strafvollzug in geschlossenen oder speziell gesicherten Abteilungen,
 
 b
 
-Vollzug von Halbfreiheit.
+Strafen mit richterlich angeordneter ambulanter Behandlung gemäss Artikel 63 Absatz 1
+StGB. [Eingefügt am 13. 12. 2006]
 
-Art. 17
+4. Massnahmenvollzugszentrum St. Johannsen:
+a
+
+Strafen mit richterlich angeordneter ambulanter Behandlung gemäss Artikel 63 Absatz 1
+StGB in offenen Abteilungen und im Rahmen der Aufnahmeabklärung in der
+geschlossenen Beobachtungs- und Triagestation, [Fassung vom 13. 12. 2006]
+
+b
+
+Vollzug von Arbeitsexternat und von Wohnexternat. [Eingefügt am 13. 12. 2006]
+
+5. Anstalten Hindelbank einschliesslich Steinhof:
+a
+
+Strafvollzug in offenen und geschlossenen Abteilungen sowie in speziell gesicherten
+Abteilungen, [Fassung vom 13. 12. 2006]
+
+b
+
+Strafen mit richterlich angeordneter ambulanter Behandlung gemäss Artikel 63 Absatz 1
+StGB, [Fassung vom 13. 12. 2006]
+
+c
+
+Vollzug von Arbeitsexternat und von Wohnexternat. [Eingefügt am 13. 12. 2006]
+
+Art. 17 [Fassung vom 13. 12. 2006]
 Massnahmenvollzug
-
 1 Zum Vollzug strafrechtlicher Massnahmen an Erwachsenen stehen im Kanton Bern folgende
 
 Einrichtungen zur Verfügung:
 1. Anstalten Thorberg:
 a
 
-Verwahrung gemäss Artikel 42 StGB [ SR 311.0] ,
+Behandlung von psychischen Störungen gemäss Artikel 59 Absatz 3 Satz 2 StGB [ SR
+311.0],,
 
 b
 
-Verwahrung gemäss Artikel 43 Ziffer 1 Absatz 2 StGB.
+Verwahrung gemäss Artikel 64 StGB.
 
 2. Massnahmenvollzugszentrum St. Johannsen:
 a
 
-Verwahrung gemäss Artikel 42 StGB,
+Behandlung von psychischen Störungen gemäss Artikel 59 StGB,
 
 b
 
-Behandlung und Verwahrung gemäss Artikel 43 StGB,
+Suchtbehandlung gemäss Artikel 60 StGB,
 
 c
 
-Behandlung von Trunk- und Rauschgiftsüchtigen gemäss Artikel 44 StGB.
+Verwahrung gemäss Artikel 64 StGB,
+
+d
+
+Vollzug von Arbeitsexternat und von Wohnexternat.
 
 3. Anstalten Hindelbank:
-Massnahmen nach Artikel 42, Artikel 43 Ziffer 1 Absatz 2 und Artikel 44 Ziffer 3 und 6
-StGB.
-Art. 18
-Arbeitserziehungsmassnahmen
-1 In der Regel erfolgt der Vollzug der Arbeitserziehung gemäss Artikel 100bis StGB bei männlichen
+a
 
-jungen Erwachsenen in der konkordatlichen Arbeitserziehungsanstalt «Arxhof» (Kanton BL).
-2 Bei weiblichen jungen Erwachsenen kann der Vollzug der Arbeitserziehung gemäss Artikel 100bis in
+Behandlung von psychischen Störungen gemäss Artikel 59 Absatz 3 Satz 2 StGB,
 
-den Anstalten Hindelbank durchgeführt werden.
+b
+
+Suchtbehandlung gemäss Artikel 60 StGB,
+
+c
+
+Verwahrung gemäss Artikel 64 StGB,
+
+d
+
+Vollzug von Arbeitsexternat und von Wohnexternat.
+
+Art. 18 [Fassung vom 13. 12. 2006]
+Vollzug von Massnahmen für junge Erwachsene
+
+1 In der Regel erfolgt der Vollzug von Massnahmen für junge Erwachsene gemäss Artikel 61 StGB bei
+
+männlichen jungen Erwachsenen im konkordatlichen Massnahmenzentrum für junge Erwachsene „Arxhof"
+(Kanton BL).
+2 Bei weiblichen jungen Erwachsenen kann der Vollzug von Massnahmen für junge Erwachsene gemäss
+
+Artikel 61 StGB in den Anstalten Hindelbank durchgeführt werden.
 Art. 19
 Administrative und fürsorgerische Freiheitsentziehung
 1 Unter Berücksichtigung der Trennungsvorschriften kann die Freiheitsentziehung im besonderen Regime
@@ -263,12 +325,11 @@ Aufnahme
 
 psychisch kranker Eingewiesener, die aus Sicherheitsgründen nicht in ein anderes Spital eingewiesen
 werden können.
-
 2 Die in die Bewachungsstation Eingewiesenen sind in rechtlicher Hinsicht
 
 a
 
-im Straf- oder Massnahmenvollzug,
+im Straf- bzw. Massnahmenvollzug, [Fassung vom 13. 12. 2006]
 
 b
 
@@ -295,6 +356,7 @@ angerechnet.
 Art. 25
 Zuständigkeit
 Die Verantwortung und die Koordination im medizinisch-pflegerischen Bereich liegen bei der Direktion des
+
 Inselspitals. Für die Sicherheit und Betreuung der Bewachungsstation ist das FB zuständig.
 3.5 Fachkommissionen
 Art. 26
@@ -328,9 +390,7 @@ Die Fachkommissionen berichten der Amtsleitung FB jährlich über ihre Tätigkei
 Art. 30
 Entschädigung
 Die Mitglieder der Fachkommissionen werden entsprechend der Verordnung vom 2. Juli 1980 [BSG
-
 152.256] über die Taggelder und Reiseentschädigung der Mitglieder staatlicher Kommissionen entschädigt.
-
 4. Straf- und Massnahmenvollzugsregister
 Art. 31
 Grundsatz
@@ -339,20 +399,25 @@ elektronisches Straf- und Massnahmenvollzugsregister (SMVReg).
 Art. 32
 Zweck
 Das SMVReg bezweckt, den Vollzugsbehörden einen Überblick über die gegen eine Person
-ausgesprochenen Strafurteile mit zu vollziehenden oder bereits vollzogenen Freiheitsstrafen und
-strafrechtlichen Massnahmen zu verschaffen.
-Art. 33
+ausgesprochenen Strafurteile mit zu vollziehenden oder bereits vollzogenen Verurteilungen zu
+gemeinnütziger Arbeit, Freiheitsstrafen und strafrechtlichen Massnahmen zu verschaffen. [Fassung vom
+13. 12. 2006]
+
+Art. 33 [Fassung vom 13. 12. 2006]
 Datensammlung
-Im SMVReg werden Daten über Personen geführt,
+Im SMVReg werden Daten über Personen geführt, die
+
 a
 
-die durch die bernischen Justizbehörden zu einer unbedingten Freiheitsstrafe und/oder zu einer
-strafrechtlichen Massnahme verurteilt worden sind oder
+durch die bernischen Justizbehörden zu unbedingter oder teilbedingter gemeinnütziger Arbeit,
+einer unbedingten oder teilbedingten Freiheitsstrafe oder zu einer strafrechtlichen Massnahme
+verurteilt worden sind oder
 
 b
 
-die zu einer unbedingten Freiheitsstrafe und/oder zu einer strafrechtlichen Massnahme verurteilt
-worden sind, welche durch den Kanton Bern zu vollziehen ist.
+zu unbedingter oder teilbedingter gemeinnütziger Arbeit, einer unbedingten oder teilbedingten
+Freiheitsstrafe oder zu einer strafrechtlichen Massnahme verurteilt worden sind, die durch den
+Kanton Bern zu vollziehen ist.
 
 Art. 34
 Personendaten
@@ -404,11 +469,13 @@ Beruf,
 m Vormund,
 n
 
-unbedingte Freiheitsstrafen und strafrechtliche Massnahmen,
+unbedingte oder teilbedingte gemeinnützige Arbeit, unbedingte oder teilbedingte Freiheitsstrafen
+und strafrechtliche Massnahmen, [Fassung vom 13. 12. 2006]
 
 o
 
-Ort und Art des Straf- bzw. Massnahmenvollzugs,
+Ort und Art des Vollzugs der gemeinnützigen Arbeit und des Straf- bzw. Massnahmenvollzugs,
+[Fassung vom 13. 12. 2006]
 
 p
 
@@ -485,7 +552,6 @@ Art. 43
 Vollzugsplan durch Fachleute der Vollzugseinrichtung unter Einbezug der Eingewiesenen und unter
 Berücksichtigung ihrer individuellen Möglichkeiten festgelegt. Die Vollzugsbehörde kann auf die
 Vollzugsplanung Einfluss nehmen.
-
 2 Zur Erreichung des Vollzugsziels und im Hinblick auf eine Entlassung werden, ausgehend vom
 
 Einweisungsgrund, Teilziele und Progressionsstufen festgelegt, insbesondere in den Bereichen
@@ -511,6 +577,7 @@ Eingewiesenen angepasst. Dabei sind die internen und externen Differenzierungsm�
 zu prüfen.
 6. Durchführung des Vollzugs
 6.1 Unterkunft
+
 Art. 44
 1 Den Eingewiesenen wird in der Regel eine Einzelzelle zugewiesen.
 2 Eine Mehrfachzelle wird zugewiesen, wenn es bauliche und betriebliche Gründe gibt oder wenn Gefahr
@@ -558,7 +625,6 @@ angemessene religiöse Betreuung sicher.
 
 Gefangenenseelsorgerinnen und -seelsorgern, ob Gespräche oder Veranstaltungen zur religiösen
 Betreuung als amtliche oder private Besuche stattfinden können.
-
 Art. 48
 Einschränkungen
 Eingewiesene können aus Gründen der Sicherheit oder der Ordnung von der Teilnahme am Gottesdienst
@@ -570,6 +636,7 @@ Zur Gewährleistung der medizinischen Versorgung der Eingewiesenen schliesst die
 Vollzugseinrichtung mit Vertrauensärztinnen und Vertrauensärzten einen Vertrag ab. Diese können
 weitere Fachärztinnen und Fachärzte beiziehen. Für die Eingewiesenen besteht keine freie Arztwahl.
 Art. 50
+
 Gesundheitsschutz und Hygiene
 Die Eingewiesenen haben die notwendigen Massnahmen zum Gesundheitsschutz und zur Hygiene zu
 unterstützen und die ärztlichen Anordnungen sowie jene des Personals zu befolgen.
@@ -588,7 +655,8 @@ werden.
 Art. 52
 Kontrollierte Spritzenabgabe
 Im Einvernehmen mit den zuständigen Ärztinnen und Ärzten kann steriles Injektionsmaterial als
-infektionsprophylaktische Massnahme an drogensüchtige Personen abgegeben werden.
+infektionsprophylaktische Massnahme an drogenabhängige [Fassung vom 13. 12. 2006] Personen
+abgegeben werden.
 Art. 53
 Betäubungsmittelprävention
 Die Eingewiesenen werden regelmässig über gesundheitsfördernde Massnahmen bzw.
@@ -616,14 +684,15 @@ Möglichkeiten.
 Art. 56
 Arbeitsentgelt bei Arbeit, Aus- und Weiterbildung
 1. Grundsatz
-Die Eingewiesenen erhalten für ihre Arbeit ein Arbeitsentgelt, das sich in erster Linie an der Arbeitsleistung
-und am Verhalten am Arbeitsplatz bemisst. Für die Höhe des Arbeitsentgelts gelten die konkordatlichen
-Richtlinien.
+Die Eingewiesenen erhalten für ihre Arbeit ein Arbeitsentgelt, das sich in erster Linie an der
+Arbeitsleistung und am Verhalten am Arbeitsplatz bemisst. Für die Höhe des Arbeitsentgelts gelten die
+konkordatlichen Richtlinien.
 Art. 57
 2. Bewertung der Arbeitsleistung
 1 Bei der Bewertung der Arbeitsleistung ist den individuellen Möglichkeiten der Eingewiesenen Rechnung
 
 zu tragen.
+
 2 Die Arbeitsverantwortlichen führen mit den Eingewiesenen in der Regel monatlich ein Einzelgespräch,
 
 bei dem die Arbeitsleistungen besprochen und bewertet werden.
@@ -666,7 +735,6 @@ vorbehalten.
 Art. 63
 Auszahlung
 1 Beim Austritt aus der Vollzugseinrichtung wird den Eingewiesenen eine Schlussabrechnung vorgelegt.
-
 2 Die Leitung der Vollzugseinrichtung entscheidet, ob der Betrag ganz oder teilweise den Eingewiesenen
 
 oder deren Betreuungsorganen (Sozialdienste/Bewährungshilfe) ausgerichtet wird. Barauszahlungen
@@ -683,6 +751,7 @@ Unterstützung von Eingewiesenen oder Entlassenen zu überweisen.
 3 Effekten, Ausweisschriften und Geldbeträge werden weder den flüchtigen Personen noch ihrer
 
 Rechtsvertreterin bzw. ihrem Rechtsvertreter noch Drittpersonen nachgesandt, überwiesen oder
+
 übergeben.
 6.5 Freizeit und Beziehungen zur Aussenwelt
 Art. 65
@@ -726,7 +795,6 @@ Einschränkung der Wiedergutmachung
 Das Vollzugsregime der Eingewiesenen bestimmt, in welcher Form Wiedergutmachung geleistet werden
 kann.
 Art. 69
-
 Form der Wiedergutmachung
 1 Es gibt die direkte und die substitutive Wiedergutmachung. Sie kann in der Form von Arbeitsleistung,
 
@@ -743,6 +811,7 @@ deren Zustimmung zulässig.
 
 Wiedergutmachung zugunsten einer Opferhilfeberatungsstelle, einer sozialen oder therapeutischen
 Institution oder einer anderen gemeinnützigen Einrichtung geleistet werden.
+
 Art. 71
 Persönlichkeitsschutz
 1 Die Kontaktaufnahme zu Opfern oder ihnen nahe stehenden Personen gemäss Artikel 67 Absatz 1 hat
@@ -753,15 +822,15 @@ werden.
 
 ab, so kann lediglich substitutive Wiedergutmachung geleistet werden.
 8. Progressionsstufen und Beendigung des Vollzugs
-Art. 72
+Art. 72 [Fassung vom 13. 12. 2006]
 Progressionsstufen
-1 Die Progressionsstufen der Halbfreiheit bzw. des Wohn- und/oder Arbeitsexternats sowie die externe
+1 Die Progressionsstufen des Arbeitsexternats und des Wohnexternats sowie die externe Beschäftigung
 
-Beschäftigung dienen der schrittweisen Eingliederung der Verurteilten.
-2 In der Regel werden die Progressionsstufen der Halbfreiheit bzw. des Wohn- und/oder Arbeitsexternats
+dienen der schrittweisen Eingliederung der Verurteilten.
+2 In der Regel werden die Progressionsstufen des Arbeitsexternats und des Wohnexternats sowie der
 
-sowie der externen Beschäftigung nicht für Verurteilte aus einer geschlossenen Vollzugseinrichtung oder
-einer geschlossenen Abteilung einer offenen oder halboffenen Vollzugeinrichtung gewährt.
+externen Beschäftigung nicht für Verurteilte aus einer geschlossenen Vollzugseinrichtung oder einer
+geschlossenen Abteilung einer offenen Vollzugseinrichtung gewährt.
 Art. 73
 Durchführung
 Die Durchführung der Progressionsstufen erfolgt nach den bundesrechtlichen Vorschriften und den
@@ -775,75 +844,60 @@ Widerruf
 Die Einweisungs- und Vollzugsbehörde kann eine bewilligte Progressionsstufe widerrufen, wenn sich die
 Eingewiesenen nicht bewähren.
 Art. 76
-Bedingte und probeweise Entlassung
+Bedingte Entlassung [Fassung vom 13. 12. 2006]
 1 Sind die Voraussetzungen nach den Bestimmungen des StGB erfüllt, können die Eingewiesenen auf
 
 Gesuch hin oder von Amtes wegen, nach Einholen eines Berichts und Antrags der Leitung der
-Vollzugseinrichtung, durch das FB bedingt oder probeweise entlassen werden.
-2 Die bedingte oder probeweise Entlassung kann mit der Anordnung von Bewährungshilfe und Weisungen
+Vollzugseinrichtung, durch das FB bedingt entlassen werden, sofern das kantonale Recht nicht eine
+andere Zuständigkeit vorsieht. [Fassung vom 13. 12. 2006]
+2 Die bedingte Entlassung [Fassung vom 13. 12. 2006] kann mit der Anordnung von Bewährungshilfe und
 
-verbunden werden.
-
+Weisungen verbunden werden.
 Art. 77
 Unterstützung nach definitiver Entlassung
 Personen, die definitiv aus der Strafe oder Massnahme entlassen werden, können sich zwecks
 Unterstützung an die Bewährungshilfe des FB wenden.
-9. Besondere Vollzugsformen
-9.1 Allgemeine Bestimmungen
-Art. 78
-Besondere Vollzugsformen
-Besondere Vollzugsformen sind gestützt auf Artikel 16 SMVG
+9. Strafvollzugsformen [Titel Fassung vom 13. 12. 2006]
+9.1 Freiheitsstrafen [Titel Fassung vom 13. 12. 2006]
+Art. 78 [Fassung vom 13. 12. 2006]
+Vollzugsformen für Freiheitsstrafen
+Als Vollzugsformen für Freiheitsstrafen gelten
 a
 
 der tageweise Vollzug,
 
 b
 
-die Halbgefangenschaft und
+die Halbgefangenschaft,
 
 c
 
-die gemeinnützige Arbeit.
+der Normalvollzug.
 
 Art. 79
 Anwendungsbereich
 1. Tageweiser Vollzug
-Freiheitsstrafen von nicht mehr als zwei Wochen können im tageweisen Vollzug vollzogen werden.
-Art. 80
+Freiheitsstrafen von nicht mehr als vier [Fassung vom 13. 12. 2006] Wochen können im tageweisen Vollzug
+vollzogen werden.
+Art. 80 [Fassung vom 13. 12. 2006]
 2. Halbgefangenschaft
-Freiheitsstrafen von nicht mehr als zwölf Monaten können in der Form der Halbgefangenschaft vollzogen
-werden.
+1 Freiheitsstrafen von nicht mehr als zwölf Monaten werden in der Regel in der Form der
+
+Halbgefangenschaft vollzogen.
+2 Hat das Gericht eine Strafe von mehr als zwölf Monaten ausgesprochen und beträgt die Strafdauer nach
+
+Abzug der Untersuchungshaft weniger als sechs Monate, wird sie in der Regel in der Form der
+Halbgefangenschaft vollzogen.
 Art. 81
 3. Gemeinnützige Arbeit
-1 Freiheitsstrafen bis zu einer Dauer von höchstens drei Monaten können in der Form der gemeinnützigen
-
-Arbeit vollzogen werden.
-2 Die gemeinnützige Arbeit ist unentgeltlich zugunsten von sozialen Einrichtungen, von Werken im
-
-öffentlichen Interesse, von öffentlichen Verwaltungen oder von hilfsbedürftigen Personen (Begünstigte) zu
-leisten.
-3 Ein Tag Freiheitsentzug entspricht vier Stunden gemeinnütziger Arbeit. Pro Woche müssen in der Regel
-
-mindestens zehn Stunden gemeinnütziger Arbeit geleistet werden. Die vorgesehene Arbeitsleistung muss
-in der Regel ein Jahr nach Beginn abgeschlossen sein.
-4 Die Verurteilten haben die gemeinnützige Arbeit neben der bisherigen Arbeit oder Ausbildung zu leisten.
-
-Arbeitslosigkeit schliesst den Vollzug von Freiheitsstrafen in der Form der gemeinnützigen Arbeit nicht
-aus.
-Art. 82
+... [Aufgehoben am 13. 12. 2006]
+Art. 82 [Fassung vom 13. 12. 2006]
 4. Gemeinsame Bestimmungen
-1 Als Freiheitsstrafen gelten Haftstrafen, kurze Gefängnisstrafen und Umwandlungsstrafen. Treffen
-
-mehrere Freiheitsstrafen im Vollzug zusammen, sind diese als Einheit zu behandeln.
-2 Für die zur Bewilligung der besonderen Vollzugsform notwendige Berechnung der Strafdauer ist die vom
-
-Gericht ausgesprochene Strafe ohne Abzug von Untersuchungshaft oder bereits erstandener Teilstrafen
-massgebend. Bei mehreren Strafen wird auf die Gesamtdauer abgestellt.
+Treffen mehrere Freiheitsstrafen im Vollzug zusammen, werden diese entsprechend ihrer Gesamtdauer
+vollzogen.
 Art. 83
-Voraussetzungen
-1. Tageweiser Vollzug und Halbgefangenschaft
+Voraussetzungen [Fassung vom 13. 12. 2006]
 Der Freiheitsentzug in der Form des tageweisen Vollzugs oder der Halbgefangenschaft setzt voraus, dass
-
 a
 
 die betroffenen Personen während des Strafvollzugs ihrer bisherigen Arbeit oder
@@ -856,77 +910,60 @@ Verhältnisse nicht dagegen sprechen und
 
 c
 
-anzunehmen ist, sie werden der Belastung der besonderen Vollzugsform gewachsen sein und
-das entgegengebrachte Vertrauen nicht missbrauchen.
+anzunehmen ist, sie werden der Belastung der Vollzugsform [Fassung vom 13. 12. 2006]
+gewachsen sein und das entgegengebrachte Vertrauen nicht missbrauchen.
 
 Art. 84
-2. Gemeinnützige Arbeit
-Der Vollzug der Freiheitsstrafe in der Form der gemeinnützigen Arbeit setzt voraus dass,
-a
-
-eine geeignete Beschäftigung im gemeinnützigen Bereich zur Verfügung steht,
-
-b
-
-die betroffenen Personen bereit und in der Lage sind, die ihr zugewiesene Arbeit zu leisten,
-
-c
-
-sie weder flucht- noch gemeingefährlich sind und ihre persönlichen, familiären oder beruflichen
-Verhältnisse nicht dagegen sprechen und
-
-d
-
-anzunehmen ist, sie werden der Belastung der besonderen Vollzugsform gewachsen sein und
-das entgegengebrachte Vertrauen nicht missbrauchen.
-
+... [Aufgehoben am 13. 12. 2006]
 Art. 85
 Verfahren
-1. Gemeinsame Bestimmungen
+1. Tageweiser Vollzug [Fassung vom 13. 12. 2006]
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter kann Verurteilten, gestützt auf deren Gesuch,
 
-den Vollzug der Freiheitsstrafe in einer besonderen Vollzugsform bewilligen. Der Entscheid erfolgt mittels
-Verfügung.
+den Vollzug der Freiheitsstrafe in der Form des tageweisen Vollzugs [Fassung vom 13. 12. 2006] bewilligen.
+Der Entscheid erfolgt mittels Verfügung.
 2 Bei Verurteilten mit ausserkantonalem Wohnsitz ist das FB Bewilligungsbehörde und verantwortlich für
 
-die Durchführung des Strafvollzugs in der besonderen Vollzugsform.
+die Durchführung des Strafvollzugs in der Form des tageweisen Vollzugs [Fassung vom 13. 12. 2006] .
+Art. 85a [Eingefügt am 13. 12. 2006]
+2. Halbgefangenschaft
+1 Die Regierungsstatthalterin oder der Regierungsstatthalter prüft die Voraussetzungen für den Vollzug
+
+der Freiheitsstrafe in der Form der Halbgefangenschaft. Die Festlegung der Bedingungen für den Vollzug
+der Halbgefangenschaft und deren Änderungen sowie der Widerruf der Halbgefangenschaft erfolgen
+
+mittels Verfügung.
+2 Liegen die Voraussetzungen nicht vor, ordnet die Regierungsstatthalterin oder der Regierungsstatthalter
+
+den Vollzug der Freiheitsstrafe im Normalvollzug an. Auf Antrag der Verurteilten erfolgt die Anordnung des
+Normalvollzugs mittels Verfügung.
+3 Bei Verurteilten mit ausserkantonalem Wohnsitz ist das FB zuständige Behörde.
+
 Art. 86
-2. Tageweiser Vollzug und Halbgefangenschaft
+3. Gemeinsame Bestimmungen für tageweisen Vollzug und Halbgefangenschaft [Fassung vom 13. 12.
+2006]
+
 Für den Vollzug der Strafe in der Form des tageweisen Vollzugs oder der Halbgefangenschaft haben die
-Verurteilten eine Arbeitsbestätigung oder einen entsprechenden Nachweis zu erbringen.
+Verurteilten eine Arbeits- oder Ausbildungsbestätigung [Fassung vom 13. 12. 2006] oder einen
+entsprechenden Nachweis zu erbringen.
 Art. 87
-3. Gemeinnützige Arbeit
-1 Das Gesuch für den Vollzug einer Freiheitsstrafe in der Form der gemeinnützigen Arbeit ist innerhalb
-
-von zehn Tagen nach der Aufforderung zum Strafantritt beim zuständigen Regierungsstatthalteramt
-einzureichen.
-2 Die Verfügung ist der Gesuchstellerin oder dem Gesuchsteller zu eröffnen und dem FB mitzuteilen.
-
+... [Aufgehoben am 13. 12. 2006]
 Art. 88
 Durchführung
 1. Gemeinsame Bestimmungen
-Die Durchführung des Vollzugs in besonderen Vollzugsformen erfolgt grundsätzlich nach den
-konkordatlichen Richtlinien.
+Die Durchführung des Vollzugs der Freiheitsstrafe [Fassung vom 13. 12. 2006] erfolgt grundsätzlich nach
+den konkordatlichen Richtlinien.
 Art. 89
 2. Tageweiser Vollzug und Halbgefangenschaft
-1 Bewilligt die Regierungsstatthalterin oder der Regierungsstatthalter den tageweisen Vollzug oder die
+1 Der Vollzug in der Form des tageweisen Vollzugs und der Halbgefangenschaft wird in Gefängnissen des
 
-Halbgefangenschaft, wird dieser in Gefängnissen des Kantons Bern oder in einer vom FB anerkannten
-Einrichtung durchgeführt.
+Kantons Bern oder in einer vom FB anerkannten Einrichtung durchgeführt. [Fassung vom 13. 12. 2006]
 2 Das FB leistet oder organisiert bei längerer Halbgefangenschaft von Verurteilten die erforderliche
 
 Betreuung.
 Art. 90
-
 3. Gemeinnützige Arbeit
-1 Das FB stellt für die Durchführung der gemeinnützigen Arbeit in den Amtsbezirken Bern, Biel, Burgdorf
-
-und Thun die erforderlichen Arbeitsplätze bereit. Im übrigen Kantonsgebiet führt die
-Regierungsstatthalterin oder der Regierungsstatthalter die gemeinnützige Arbeit durch und stellt die
-erforderlichen Arbeitsplätze bereit.
-2 Das FB stellt sicher, dass genügend geeignete Arbeitsplätze für schwervermittelbare Verurteilte zur
-
-Verfügung stehen. Es schliesst dazu mit geeigneten Institutionen Vereinbarungen ab.
+... [Aufgehoben am 13. 12. 2006]
 9.2 Sonderbestimmungen für die Halbgefangenschaft
 Art. 91
 1 Verurteilten kann während des Vollzugs in der Form der Halbgefangenschaft im Rahmen der
@@ -954,47 +991,62 @@ d
 
 in den Wochen 25 – 32:
 
-von Samstag 06.00 Uhr bis Sonntag
-24.00 Uhr,
+von Samstag 06.00 Uhr bis
+Sonntag 24.00 Uhr,
 
 e
 
 ab Woche 33:
 
-von Freitag 17.00 Uhr bis Sonntag 24.00
-Uhr.
+von Freitag 17.00 Uhr bis
+Sonntag 24.00 Uhr.
 
 2 Gehen Verurteilte an Samstagen oder Sonntagen einer Arbeit nach, kann der Urlaub an arbeitsfreien
 
 Wochentagen bezogen werden.
-3 Es besteht kein Anspruch auf Ausgang oder Urlaub.
+3 ... [Aufgehoben am 13. 12. 2006]
 
-9.3 Sonderbestimmungen für die gemeinnützige Arbeit
+9.3 Gemeinnützige Arbeit [Titel Fassung vom 13. 12. 2006]
+Art. 91a [Eingefügt am 13. 12. 2006]
+Verfahren
+
+1 Das FB bestimmt eine Frist von höchstens zwei Jahren, innerhalb der die Verurteilten die gemeinnützige
+
+Arbeit zu leisten haben. Bei Verurteilungen zu gemeinnütziger Arbeit anstelle von Busse gemäss Artikel
+107 StGB beträgt die Frist ein Jahr.
+2 Treffen mehrere Verurteilungen zu gemeinnütziger Arbeit im Vollzug zusammen, werden sie gemeinsam
+
+vollzogen. Sind insgesamt mehr als 720 beziehungsweise 360 Stunden gemeinnützige Arbeit zu leisten,
+werden die Fristen nach Absatz 1 angemessen verlängert.
+Art. 91b [Eingefügt am 13. 12. 2006]
+Durchführung
+Das FB stellt für die Durchführung der gemeinnützigen Arbeit die erforderlichen Arbeitsplätze zur
+Verfügung und stellt sicher, dass genügend geeignete Arbeitsplätze für schwervermittelbare Verurteilte zur
+Verfügung stehen. Es schliesst dazu mit geeigneten Institutionen Vereinbarungen ab.
 Art. 92
 Pflichten der Verurteilten
-1 Die Verurteilten haben die Weisungen des Regierungsstatthalteramts und des FB sowie, hinsichtlich der
+1 Die Verurteilten haben die Weisungen des FB [Fassung vom 13. 12. 2006] sowie, hinsichtlich der ihnen
 
-ihnen obliegenden Pflichten im Rahmen des Arbeitsverhältnisses, diejenigen der Begünstigten zu
-befolgen.
+obliegenden Pflichten im Rahmen des Arbeitsverhältnisses, diejenigen der Begünstigten zu befolgen.
 2 Bleiben Verurteilte der Arbeit fern, so muss die versäumte Arbeitszeit auch dann nachgeholt werden,
 
 wenn das Fernbleiben entschuldigt ist.
-3 Während des Vollzugs melden die Verurteilten der zuständigen Behörde unverzüglich jeden
+3 Während des Vollzugs melden die Verurteilten dem FB [Fassung vom 13. 12. 2006] unverzüglich jeden
 
 Wohnsitzwechsel.
 Art. 93
-Widerruf, Zuweisung eines anderen Arbeitsplatzes
-1 Die Bewilligungsbehörde widerruft die Verfügung nach Artikel 85 Absatz 1 bzw. nach Artikel 85 Absatz
+Antrag auf Umwandlung, Zuweisung eines anderen Arbeitsplatzes [Fassung vom 13. 12. 2006]
+1 Das FB beantragt dem Gericht, welches das rechtskräftige Urteil gefällt hat, die Umwandlung in eine
 
-2, wenn die Verurteilten
+Geld- oder Freiheitsstrafe, wenn die Verurteilten trotz Mahnung [Einleitungssatz Fassung vom 13. 12. 2006]
 a
 
 ohne genügende Entschuldigung wiederholt der Arbeit fernbleiben oder die Arbeit abbrechen,
 
 b
 
-trotz Mahnung der zuständigen Stelle des FB mit der Arbeitsleistung hinter den Anforderungen
-zurückbleiben, die billigerweise an sie gestellt werden können,
+mit der Arbeitsleistung hinter den Anforderungen zurückbleiben, die billigerweise an sie gestellt
+werden können, [Fassung vom 13. 12. 2006]
 
 c
 
@@ -1011,11 +1063,12 @@ unzumutbar machen oder
 
 f
 
-im Verlauf des Vollzugs auf die Leistung gemeinnütziger Arbeit verzichten.
+im Verlauf des Vollzugs die Zustimmung zur Leistung gemeinnütziger Arbeit widerrufen. [Fassung
+vom 13. 12. 2006]
 
-2 Den Verurteilten ist, sofern nicht die Voraussetzungen für einen Widerruf nach Absatz 1 vorliegen, ein
+2 Den Verurteilten ist, sofern nicht die Voraussetzungen für einen Antrag auf Umwandlung [Fassung vom
 
-anderer Arbeitsplatz zuzuweisen, namentlich wenn
+13. 12. 2006] nach Absatz 1 vorliegen, ein anderer Arbeitsplatz zuzuweisen, namentlich wenn
 
 a
 
@@ -1026,13 +1079,7 @@ b
 die Verurteilten eine erwiesenermassen ungeeignete Arbeit nicht fortsetzen können.
 
 Art. 94
-Vollzug der Reststrafe
-1 Wird die Bewilligung widerrufen, ordnet die Bewilligungsbehörde den Vollzug der noch zu verbüssenden
-
-Freiheitsstrafe an.
-2 Die Reststrafe kann im Normalvollzug oder unter den gesetzlichen Voraussetzungen in einer anderen
-
-Vollzugsform verbüsst werden.
+... [Aufgehoben am 13. 12. 2006]
 Art. 95
 Haftpflicht und Unfallversicherung
 1 Der Kanton haftet Dritten gegenüber für die Schäden, die diesen von Verurteilten im Zusammenhang mit
@@ -1043,125 +1090,11 @@ des entsprechenden Teils der Forderung der Geschädigten an den Kanton.
 
 durch die gesetzliche Kranken- oder Unfallversicherung gedeckt sind.
 Art. 96
-Mitteilung
-1 Das FB benachrichtigt das Regierungsstatthalteramt unverzüglich, wenn
 
-a
-
-Verurteilte auf den Vollzug der Freiheitsstrafe in der Form der gemeinnützigen Arbeit verzichten,
-
-b
-
-ein Abbruch der Verbüssung der Strafe in der besonderen Vollzugsform der gemeinnützigen
-Arbeit angezeigt ist.
-
-2 Haben die Verurteilten die ihnen aufgetragene Arbeit geleistet, so teilt das FB dies dem
-
-Regierungsstatthalteramt mit.
-10. Bussenabverdienen
-Art. 97
-Grundsatz
-1 Das Bussenabverdienen ist unentgeltlich zugunsten von sozialen Einrichtungen, von Werken im
-
-öffentlichen Interesse, von öffentlichen Verwaltungen oder von hilfsbedürftigen Personen (Begünstigte) zu
-leisten.
-2 Der Stundenansatz für das Bussenabverdienen ist im Kanton Bern einheitlich auf 20 Franken
-
-festgesetzt.
-3 Die Verurteilten haben die Busse neben der bisherigen Arbeit oder Ausbildung abzuverdienen.
-
-Arbeitslosigkeit schliesst das Bussenabverdienen nicht aus.
-Art. 98
-Voraussetzungen
-Der Vollzug des Bussenabverdienens setzt voraus, dass
-a
-
-die betroffenen Personen ein Gesuch einreichen,
-
-b
-
-eine geeignete Beschäftigung im gemeinnützigen Bereich zur Verfügung steht,
-
-c
-
-sie bereit und in der Lage sind, die ihr zugewiesene Arbeit zu leisten und
-
-d
-
-anzunehmen ist, sie werden der Belastung der besonderen Vollzugsform gewachsen sein und
-das entgegengebrachte Vertrauen nicht missbrauchen.
-
-Art. 99
-Verfahren
-1 Das Gesuch zum Abverdienen einer Busse ist beim zuständigen Regierungsstatthalteramt einzureichen.
-
-2 Die Regierungsstatthalterin oder der Regierungsstatthalter entscheidet über die Gewährung des
-
-Bussenabverdienens.
-3 Die Verfügung ist der Gesuchstellerin oder dem Gesuchsteller zu eröffnen und dem FB mitzuteilen.
-4 Das FB sorgt in den Amtsbezirken Bern, Biel, Burgdorf und Thun für die Durchführung des
-
-Bussenabverdienens und bestimmt die Vollzugsmodalitäten. Im übrigen Kantonsgebiet führt die
-Regierungsstatthalterin oder der Regierungsstatthalter das Bussenabverdienen durch.
-5 Die zuständige Behörde setzt die Arbeitszeit fest. Sie kann gestatten, dass die Arbeit unterbrochen wird.
-
-Das Bussenabverdienen darf sich indessen nicht über eine unverhältnismässig lange Zeit erstrecken.
-Art. 100
-Durchführung des Bussenabverdienens
-Die zuständige Behörde stellt die für das Bussenabverdienen erforderlichen Arbeitsplätze bereit. Sie kann
-darüber Vereinbarungen abschliessen und dazu geeignete Institutionen beiziehen.
-Art. 101
-Bussenumwandlung in Haft und Zuweisung eines anderen Arbeitsplatzes
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter beantragt beim Gericht die Busse in Haft
-
-umzuwandeln, wenn die Bussenschuldner
-a
-
-ohne genügende Entschuldigung wiederholt der Arbeit fernbleiben oder die Arbeit abbrechen,
-
-b
-
-trotz Mahnung des FB mit der Arbeitsleistung hinter den Anforderungen zurückbleiben, die
-billigerweise an sie gestellt werden können,
-
-c
-
-wiederholt gegen die erteilten Weisungen verstossen,
-
-d
-
-durch sonstiges schuldhaftes Verhalten die Weiterbeschäftigung für die Begünstigten
-unzumutbar machen oder
-
-e
-
-im Verlauf des Vollzugs auf das Bussenabverdienen verzichten.
-
-2 Den Verurteilten ist, sofern nicht die Voraussetzungen für einen Widerruf nach Absatz 1 vorliegen, ein
-
-anderer Arbeitsplatz zuzuweisen, namentlich wenn
-a
-
-die Begünstigten die Weiterbeschäftigung ohne Verschulden der Verurteilten ablehnt,
-
-b
-
-die Verurteilten eine erwiesenermassen ungeeignete Arbeit nicht fortsetzen können.
-
-Art. 102
-Mitteilung
-Sobald die Busse abverdient ist, erstattet die Regierungsstatthalterin oder der Regierungsstatthalter der
-für das Inkasso zuständigen kantonalen Stelle Meldung. Diese schreibt die Busse daraufhin als getilgt ab.
-Art. 103
-Haftpflicht und Unfallversicherung
-1 Der Kanton haftet Dritten gegenüber für die Schäden, die diesen von Verurteilten im Zusammenhang mit
-
-dem Bussenabverdienen widerrechtlich zugefügt worden sind. Die Entschädigung erfolgt gegen Abtretung
-des entsprechenden Teils der Forderung der Geschädigten an den Kanton.
-2 Die Verurteilten, die ihre Freiheitsstrafe in der Form des Bussenabverdienens verbüssen, sind durch den
-
-Kanton gegen die Folgen von Unfällen versichert, soweit solche nicht durch die gesetzliche Kranken- oder
-Unfallversicherung gedeckt sind.
+... [Aufgehoben am 13. 12. 2006]
+10. ... [Titel aufgehoben am 13. 12. 2006]
+Art. 97 bis 103
+... [Aufgehoben am 13. 12. 2006]
 11. Bewährungshilfe
 Art. 104
 Durchgehende Betreuung
@@ -1169,7 +1102,6 @@ Während der Untersuchungshaft erfolgt die Betreuung in Absprache mit der zustä
 Verfahrensleitung, während des Straf- und Massnahmenvollzugs in Zusammenarbeit mit der
 Vollzugsbehörde und der Vollzugseinrichtung.
 Art. 105
-
 Berichterstattung
 1 Die Bewährungshelferinnen und Bewährungshelfer erstellen bei aussergewöhnlichen Vorfällen oder auf
 
@@ -1179,6 +1111,7 @@ Verurteilten.
 
 Die Bewährungshelferinnen und Bewährungshelfer informieren die Angeschuldigten oder Verurteilten über
 den Inhalt des Sozialberichts.
+
 Art. 106
 Mitwirkungspflichten
 Die betroffenen Personen sind verpflichtet, den ihnen im Urteil bzw. in der Verfügung auferlegten
@@ -1204,6 +1137,7 @@ Die freien Mitarbeiterinnen und Mitarbeiter leisten in Zusammenarbeit mit den Be
 Bewährungshelfern zwischenmenschliche Hilfe zur alltäglichen Lebensbewältigung.
 Art. 112
 3. Weiterbildung
+
 Die freien Mitarbeiterinnen und Mitarbeiter sind im Interesse ihrer Aufgabenerfüllung kontinuierlich
 weiterzubilden.
 Art. 113
@@ -1219,7 +1153,6 @@ Art. 114
 Entschädigung an Dritte
 Werden Aufgaben im Bereich der Bewährungshilfe oder des besonderen Strafvollzugs an Dritte delegiert,
 sind Art und Höhe der kantonalen Entschädigung in einem Leistungsvertrag festzuhalten.
-
 12. Kommission zur Überprüfung der Gemeingefährlichkeit von Straftätern (KGS)
 Art. 115
 Grundsatz
@@ -1258,7 +1191,9 @@ Art. 119
 Ausstand
 Die Ausstandsregeln des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG
 155.21]) sind massgebend.
+
 Art. 120
+
 Entschädigung
 Die Mitglieder der KGS werden entsprechend der Verordnung über die Taggelder und
 Reiseentschädigungen der Mitglieder staatlicher Kommissionen entschädigt.
@@ -1271,7 +1206,6 @@ Gestützt auf die konkordatlichen Richtlinien erlässt das FB Bestimmungen über
 gemeingefährlich beurteilten Personen.
 13. Disziplinarwesen, Schutz- und Sicherheitsmassnahmen
 13.1 Disziplinarwesen
-
 Art. 123
 Zweckbestimmungen
 Sind Ruhe, Ordnung und Sicherheit mit den ordentlichen Mitteln der Betreuung nicht aufrechtzuerhalten,
@@ -1325,7 +1259,6 @@ Belichtung gewährleisten. Er verfügt über einen eigenen Sanitärbereich.
 
 13.2 Schutz- und Sicherheit von Personen
 Art. 130
-
 Schutz- und Sicherheitsmassnahmen
 1 Gefährden Eingewiesene sich selbst oder andere oder besteht Fluchtgefahr gemäss Artikel 58 SMVG
 
@@ -1382,6 +1315,7 @@ Art. 134
 Krisen- und Notfallkonzept
 Die Leitung der Vollzugseinrichtung legt in einem Krisen- oder Notfallkonzept die Abläufe der Bewältigung
 besonderer Ereignisse fest wie
+
 a
 
 Brand,
@@ -1418,7 +1352,6 @@ Art. 135
 Einsatz von chemischen Reizstoffen, Waffen oder Diensthunden
 Das FB erlässt besondere Bestimmungen über den Einsatz von chemischen Reizstoffen, Waffen und
 Diensthunden.
-
 14. Personal im Straf- und Massnahmenvollzug
 Art. 136
 Personal
@@ -1440,8 +1373,8 @@ Art. 138
 Grundsatz
 1 Das FB trägt die Kosten des Vollzugs von Freiheitsstrafen und von stationären strafrechtlichen
 
-Massnahmen während der Dauer der ausgesprochenen, jedoch durch die Massnahme ersetzten oder
-aufgeschobenen Strafe gemäss der von der Polizei- und Militärdirektion jährlich festgelegten Kostgeldliste.
+Massnahmen während der Dauer der ausgesprochenen Grundstrafe gemäss der von der Polizei- und
+Militärdirektion jährlich festgelegten Kostgeldliste. [Fassung vom 13. 12. 2006]
 2 Die übrigen Vollzugskosten werden dem Lastenausgleich Sozialhilfe zugeführt. Sie werden vom FB
 
 vorfinanziert. Das zur Gewährung von Sozialhilfe zuständige Gemeinwesen prüft allfällige
@@ -1451,7 +1384,7 @@ Art. 139
 Übrige Vollzugskosten sind
 a
 
-die Kosten der Arbeitserziehungsmassnahmen an jungen Erwachsenen,
+die Kosten der Massnahmen für junge Erwachsene, [Fassung vom 13. 12. 2006]
 
 b
 
@@ -1482,7 +1415,6 @@ auf Rückerstattungsansprüche gegenüber Dritten dem Lastenausgleich Sozialhilf
 Provision vergütet werden. Die Provision bemisst sich nach den Bestimmungen des Gesetzes vom 11.
 Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG [BSG 860.1]).
 Art. 142
-
 Eingewiesene ohne Wohnsitz im Kanton Bern
 1 Das FB trägt unter den Voraussetzungen von Artikel 84 Absatz 3 SMVG [BSG 341.1] die ordentlichen
 
@@ -1528,9 +1460,10 @@ ordentlichen Vollzugskosten der Untersuchungshaft periodisch in Rechnung.
 3 In der Regel holt die Vollzugseinrichtung vorgängig bei den zuständigen Untersuchungsrichterämtern
 
 eine Kostengutsprache ein.
+
 15.2 Kostenbeteiligung
 Art. 146
-Ausserordentliche Vollzugskosten im Normalvollzug
+Ausserordentliche Vollzugskosten [Fassung vom 13. 12. 2006]
 1 Die Vollzugseinrichtung kann, unter Berücksichtigung der finanziellen Verhältnisse der Eingewiesenen
 
 bestimmen, ob und in welchem Ausmass die Inhaftierten die ausserordentlichen Vollzugskosten
@@ -1540,25 +1473,24 @@ mitfinanzieren müssen.
 
 dadurch der Saldo unter 2 500 Franken fallen würde.
 Art. 147
-Halbgefangenschaft und Halbfreiheit
+Vollzugskosten von Freiheitsstrafen [Fassung vom 13. 12. 2006]
 1 Erzielen die Verurteilten während des Vollzugs der Strafe in der Form von Halbgefangenschaft oder der
 
-Progressionsstufe der Halbfreiheit mit ihrer Arbeit, Ausbildung oder Beschäftigung ein Entgelt, so leisten
-sie einen Kostenbeitrag gemäss der von der Polizei- und Militärdirektion jährlich festgelegten Kostgeldliste.
-Das FB regelt das Inkasso.
-
+Progressionsstufe des Arbeitsexternats und des Wohnexternats [Fassung vom 13. 12. 2006] mit ihrer Arbeit,
+Ausbildung oder Beschäftigung ein Entgelt, so leisten sie einen Kostenbeitrag gemäss der von der Polizeiund Militärdirektion jährlich festgelegten Kostgeldliste. Das FB regelt das Inkasso.
 2 Auf begründetes Gesuch der Verurteilten kann die Bewilligungsbehörde ausnahmsweise von der
 
 Leistung eines Kostenbeitrags absehen oder diesen reduzieren.
 Art. 148
-Wohn- und/oder Arbeitsexternat
-1 Beim Vollzug der Progressionsstufe des Wohn- und/oder Arbeitsexternats kommen die betroffenen
+Vollzugskosten von Massnahmen [Fassung vom 13. 12. 2006]
+1 Beim Vollzug von Massnahmen in der Progressionsstufe des Arbeitsexternats und des Wohnexternats
 
-Personen nach Möglichkeit selbst für ihren Lebensunterhalt auf.
+kommen die betroffenen Personen nach Möglichkeit selbst für ihren Lebensunterhalt auf. [Fassung vom 13.
+12. 2006]
 2 Die Fachleute der Vollzugseinrichtung erstellen das Budget nach SKOS-Richtlinien [Richtlinien der
 
-Schweizerischen Konferenz für Sozialhilfe über die Ausgestaltung und Bemessung der Sozialhilfe, 3. Ausgabe,
-Dezember 2000] in Zusammenarbeit mit den Eingewiesenen.
+Schweizerischen Konferenz für Sozialhilfe über die Ausgestaltung und Bemessung der Sozialhilfe, 4. Ausgabe,
+April 2005] in Zusammenarbeit mit den Eingewiesenen.
 
 16. Weiterentwicklung des Straf- und Massnahmenvollzugs
 Art. 149
@@ -1592,3 +1524,99 @@ Der Staatsschreiber: Nuspliger
 Anhang
 5.5.2004 V
 BAG 04–31, in Kraft am 1. 7. 2004
+Änderung
+13.12.2006 V
+BAG 07–19, in Kraft am 1. 1. 2007
+Übergangsbestimmungen
+1. Abverdienen vom Bussen
+Das Abverdienen von Bussen, die in Anwendung des bisherigen Rechts ausgesprochen worden
+sind, ist unentgeltlich zu Gunsten von sozialen Einrichtungen, von Werken im öffentlichen
+Interesse, von öffentlichen Verwaltungen oder von hilfsbedürftigen Personen (Begünstigte) zu
+leisten. Die Bestimmungen der aufgehobenen Artikel 97 bis 103 finden Anwendung.
+2. Vollzug von altrechtlichen Freiheitsstrafen
+2.1 2.1 Anwendungsbereich
+Freiheitsstrafen, die in Anwendung des bisherigen Rechts ausgesprochen worden sind,
+können bis zu einer Dauer von vier Wochen im tageweisen Vollzug, bis zu einer Dauer
+von zwölf Monaten in Halbgefangenschaft und bis zu einer Dauer von drei Monaten in
+gemeinnütziger Arbeit vollzogen werden.
+Hat das Gericht eine Strafe von mehr als zwölf Monaten ausgesprochen und beträgt die
+Strafdauer nach Abzug der Untersuchungshaft weniger als sechs Monate, wird sie in
+der Regel in der Form der Halbgefangenschaft vollzogen.
+Treffen mehrere Freiheitsstrafen im Vollzug zusammen, werden diese als Einheit
+betrachtet und wird zum Vollzug auf die Gesamtdauer abgestellt.
+2.2 Voraussetzungen
+2.2.1 Tageweiser Vollzug und Halbgefangenschaft Die Voraussetzungen für den
+Vollzug der Freiheitsstrafe im tageweisen Vollzug und in der
+Halbgefangenschaft richten sich nach Artikel 83.
+2.2.2 Gemeinnützige Arbeit
+Der Vollzug der Freiheitsstrafe in der Form der gemeinnützigen Arbeit setzt
+voraus, dass
+a
+
+eine geeignete Beschäftigung im gemeinnützigen Bereich zur
+Verfügung steht,
+
+b
+
+die betroffenen Personen bereit und in der Lage sind, die ihnen
+zugewiesene Arbeit zu leisten,
+
+c
+
+sie weder flucht- noch gemeingefährlich sind und ihre persönlichen,
+familiären oder beruflichen Verhältnisse nicht dagegen sprechen und
+
+d
+
+anzunehmen ist, sie werden der Belastung der Vollzugsform
+gewachsen sein und das entgegengebrachte Vertrauen nicht
+missbrauchen.
+
+2.3 Verfahren
+2.3.1 Gemeinsame Bestimmungen
+Die Regierungsstatthalterin oder der Regierungsstatthalter kann Verurteilten,
+gestützt auf deren Gesuch, den Vollzug der Freiheitsstrafe im tageweisen
+Vollzug oder in gemeinnütziger Arbeit bewilligen. Der Entscheid erfolgt mittels
+Verfügung. Bei Verurteilten mit ausserkantonalem Wohnsitz ist das FB
+Bewilligungsbehörde und verantwortlich für die Durchführung des tageweisen
+Vollzugs, der Halbgefangenschaft und der gemeinnützigen Arbeit.
+2.3.2 Tageweiser Vollzug und Halbgefangenschaft
+Das Verfahren richtet sich nach Artikel 86.
+2.3.3 Gemeinnützige Arbeit
+Das Gesuch für den Vollzug einer Freiheitsstrafe in der Form der
+gemeinnützigen Arbeit ist innerhalb von zehn Tagen nach der Aufforderung
+zum Strafantritt beim zuständigen Regierungsstatthalteramt einzureichen.
+Die Verfügung ist der Gesuchstellerin oder dem Gesuchsteller zu eröffnen
+und dem FB mitzuteilen.
+2.4 Durchführung
+2.4.1 Gemeinsame Bestimmungen
+Die Durchführung des Vollzugs in der Form des tageweisen Vollzugs, der
+Halbgefangenschaft und der gemeinnützigen Arbeit richtet sich nach den
+Artikeln 88, 89, 91, 91 b und 92.
+2.4.2 Gemeinnützige Arbeit
+Die Verurteilten haben die gemeinnützige Arbeit neben der bisherigen Arbeit
+oder Ausbildung zu leisten. Arbeitslosigkeit schliesst den Vollzug von
+Freiheitsstrafen in der Form der gemeinnützigen Arbeit nicht aus.
+2.5 Widerruf, Zuweisung eines anderen Arbeitsplatzes
+Verzichten die Verurteilten auf den Vollzug der Freiheitsstrafe in der Form der
+gemeinnützigen Arbeit oder ist ein Abbruch der Verbüssung der Freiheitsstrafe in der
+Form der gemeinnützigen Arbeit angezeigt, benachrichtigt das FB die
+Regierungsstatthalterin oder den Regierungsstatthalter. Die Bewilligungsbehörde
+3. Dieses
+Übergangsbestimmungen
+finden bisimzum
+31.von
+Dezember
+2011
+Anwendung.
+widerruft
+bei Vorliegen eines Grundes
+Sinne
+Artikel 93
+Absatz
+1 die Verfügung.
+Unter den Voraussetzungen von Artikel 93 Absatz 2 weist das FB den Verurteilten einen
+anderen Arbeitsplatz zu.
+Wird die Bewilligung widerrufen, ordnet die Bewilligungsbehörde den Vollzug der noch
+zu verbüssenden Freiheitsstrafe an.
+Der Vollzug der Reststrafe richtet sich nach den Artikeln 78, 79, 80 und 82.
