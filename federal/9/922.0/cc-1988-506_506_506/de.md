@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)"
 short: "JSG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ wildlebender Säugetiere und Vögel
 922.0
 
 (Jagdgesetz, JSG)
-vom 20. Juni 1986 (Stand am 22. Dezember 2003)
+vom 20. Juni 1986 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24sexies Absatz 4, 24septies, 25 und 25bis
@@ -64,10 +64,6 @@ b.
 
 Raubtiere;
 
-c.
-
-Paarhufer;
-
 AS 1988 506
 1
 [BS 1 3; AS 1962 749, 1971 905, 1974 721, 1988 352]. Den genannten Bestimmungen
@@ -84,6 +80,10 @@ BBl 1983 II 1197
 922.0
 
 Jagd
+
+c.
+
+Paarhufer;
 
 d.
 
@@ -102,8 +102,11 @@ Grundsätze
 
 Verhältnisse sowie die Anliegen der Landwirtschaft und des Naturschutzes. Die
 nachhaltige Bewirtschaftung der Wälder und die natürliche Verjüngung mit standortgemässen Baumarten sollen sichergestellt sein.
-2 Sie bestimmen die Voraussetzungen für die Jagdberechtigung, legen das Jagdsystem und das Jagdgebiet fest und sorgen für eine wirkungsvolle Aufsicht.
+2 Sie bestimmen die Voraussetzungen für die Jagdberechtigung, legen das Jagdsys-
+
+tem und das Jagdgebiet fest und sorgen für eine wirkungsvolle Aufsicht.
 3 Sie führen nach den Vorschriften des Bundesrates eine Statistik über den Abschuss
+
 und den Bestand der wichtigsten Arten.
 4 Der Bundesrat bestimmt die für die Jagd verbotenen Hilfsmittel. Er lässt eine eid-
 
@@ -116,7 +119,6 @@ Jagdberechtigung
 2 Die Jagdberechtigung wird Bewerbern erteilt, die in einer vom Kanton festgelegten
 
 Prüfung nachweisen, dass sie über die erforderlichen Kenntnisse verfügen.
-
 3 Die Kantone können Personen, die sich auf die Jagdprüfung vorbereiten, und Jagd-
 
 gästen eine auf einzelne Tage beschränkte Jagdberechtigung erteilen.
@@ -150,7 +152,7 @@ vom 1. Februar bis 30. April
 
 e.
 
-Gemse
+Gämse
 vom 1. Januar bis 31. Juli
 
 f.
@@ -205,6 +207,7 @@ Waldschnepfe
 vom 15. Dezember bis 15. September
 
 2 Bei den Wildenten sind die folgenden Arten geschützt: Wildgänse, Halbgänsearten
+
 (Brandgans und Rostgans), Säger und Schwäne sowie Marmelenten, Scheckenten,
 Kragenenten, Ruderenten, Spatelenten und Kolbenenten.
 3 Während des ganzen Jahres können gejagt werden:
@@ -221,19 +224,19 @@ Rabenkrähe, Elster, Eichelhäher und verwilderte Haustaube.
 
 einschränken. Sie sind dazu verpflichtet, wenn der Schutz örtlich bedrohter Arten
 dies erfordert.
-5 Sie
+5 Sie können mit vorheriger Zustimmung des Eidgenössischen Departements für
 
-können mit vorheriger Zustimmung des Eidgenössischen Departements für
 Umwelt, Verkehr, Energie und Kommunikation4 (Departement) die Schonzeiten
 vorübergehend verkürzen, um zu grosse Bestände zu vermindern oder die Artenvielfalt zu erhalten.
-6 Der Bundesrat kann nach Anhören der Kantone die Liste der jagdbaren Arten ge-
+6 Der Bundesrat kann nach Anhören der Kantone die Liste der jagdbaren Arten
 
-samtschweizerisch beschränken, wenn es zur Erhaltung bedrohter Arten notwendig
-ist, oder unter Angabe der entsprechenden Schonzeiten erweitern, sofern die Bestände geschützter Arten die Jagd wieder zulassen.
+gesamtschweizerisch beschränken, wenn es zur Erhaltung bedrohter Arten notwendig ist, oder unter Angabe der entsprechenden Schonzeiten erweitern, sofern die
+Bestände geschützter Arten die Jagd wieder zulassen.
 
 4
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 3
 
@@ -247,7 +250,6 @@ Aussetzen von Tieren der jagdbaren Arten
 1 Die Kantone können jagdbare Tiere aussetzen, sofern geeigneter Lebensraum vor-
 
 handen und genügende Schonung gewährleistet ist.
-
 2 Tiere, die grossen Schaden anrichten oder die einheimische Artenvielfalt bedrohen,
 
 dürfen nicht ausgesetzt werden. Der Bundesrat bezeichnet die entsprechenden Tierarten.
@@ -260,23 +262,19 @@ Artenschutz
 1 Alle Tiere nach Artikel 2, die nicht zu einer jagdbaren Art gehören, sind geschützt
 
 (geschützte Arten).
+2 Die Kantone können mit vorheriger Zustimmung des Bundesamts für Umwelt5
 
-2 Die Kantone können mit vorheriger Zustimmung des Bundesamts für Umwelt,
-
-Wald und Landschaft5 (Bundesamt) den Abschuss von geschützten Tieren vorsehen,
-soweit der Schutz der Lebensräume oder die Erhaltung der Artenvielfalt es verlangt.
-Der Bundesrat bezeichnet die unter diese Bestimmung fallenden Arten.
-
+(Bundesamt) den Abschuss von geschützten Tieren vorsehen, soweit der Schutz der
+Lebensräume oder die Erhaltung der Artenvielfalt es verlangt. Der Bundesrat bezeichnet die unter diese Bestimmung fallenden Arten.
 3 Steinböcke können zur Regulierung der Bestände zwischen dem 1. September und
+
 dem 30. November gejagt werden. Die Kantone unterbreiten jährlich dem Departement eine Abschussplanung zur Genehmigung. Der Bundesrat erlässt die entsprechenden Vorschriften.
 4 Die Kantone sorgen für einen ausreichenden Schutz der wildlebenden Säugetiere
 
 und Vögel vor Störung.
-
 5 Sie regeln insbesondere den Schutz der Muttertiere und der Jungtiere während der
 
 Jagd sowie der Altvögel während der Brutzeit.
-
 6 Bei der Planung und Ausführung von Bauten und Anlagen, die den Schutz der
 
 wildlebenden Säugetiere und Vögel beeinträchtigen können, hört der Bund die Kantone an. Für Vorhaben, die Schutzgebiete von internationaler und nationaler Bedeutung beeinträchtigen, ist die Stellungnahme des Bundesamtes einzuholen.
@@ -287,6 +285,18 @@ Abschuss kranker und verletzter Tiere
 Wildhüter, Jagdaufseher und Revierpächter sind berechtigt, verletzte und kranke
 Tiere auch ausserhalb der Jagdzeit zu erlegen. Solche Abschüsse sind der kantonalen
 Jagdbehörde unverzüglich zu melden.
+
+5
+
+4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+922.0
+
+Bundesgesetz
+
 Art. 9
 
 Bewilligungen des Bundes
@@ -295,16 +305,7 @@ Bewilligungen des Bundes
 
 a.
 
-5
-
-4
-
 Tiere geschützter Arten sowie Teile davon oder daraus hergestellte Erzeugnisse ein-, durch- oder ausführen will;
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
-
-922.0
-
-Bundesgesetz
 
 b.
 
@@ -347,11 +348,22 @@ desrat aufgehoben oder durch gleichwertige ersetzt werden.
 Vollzugsorgane können jedoch den Abschuss von jagdbaren Tieren zulassen, wenn
 es für den Schutz der Lebensräume, für die Erhaltung der Artenvielfalt, zur Hege
 oder zur Verhütung von übermässigen Wildschäden notwendig ist.
+6 Zu den Wasser- und Zugvogelreservaten von internationaler und nationaler Bedeu-
 
-6 Zu den Wasser- und Zugvogelreservaten von internationaler und nationaler Be-
+tung und den eidgenössischen Jagdbanngebieten erlässt der Bundesrat die Schutzbestimmungen. Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen globale Abgeltungen an die Kosten für die Aufsicht dieser Reservate
+und Gebiete.6
 
-deutung und den eidgenössischen Jagdbanngebieten erlässt der Bundesrat die
-Schutzbestimmungen. Der Bund trägt 30–50 Prozent der Aufsichtskosten.
+6
+
+Fassung zweiter Satz gemäss Ziff. II 31 des BG vom 6. Okt. 2006 zur Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft
+seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+
+5
+
+922.0
+
+Jagd
 
 4. Abschnitt: Wildschaden
 Art. 12
@@ -362,31 +374,17 @@ Verhütung von Wildschaden
 2 Sie können jederzeit Massnahmen gegen einzelne geschützte oder jagdbare Tiere,
 
 die erheblichen Schaden anrichten, anordnen oder erlauben. Mit der Durchführung
-dieser Massnahmen dürfen sie nur Jagdberechtigte und Aufsichtsorgane beauftragen.6
-
-6
-
-Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von
-Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
-188; BBl 2001 3845).
-
-5
-
-922.0
-
-Jagd
-
+dieser Massnahmen dürfen sie nur Jagdberechtigte und Aufsichtsorgane beauftragen.7
 2bis Der Bundesrat kann geschützte Tierarten bezeichnen, bei denen das Bundesamt
-
-die Massnahmen nach Absatz 2 anordnet.7
-
+die Massnahmen nach Absatz 2 anordnet.8
 3 Die Kantone bestimmen, welche Selbsthilfemassnahmen gegen jagdbare Tiere zum
 
 Schutze von Haustieren, Liegenschaften und landwirtschaftlichen Kulturen zulässig
-sind.8 Der Bundesrat bezeichnet die geschützten Tierarten, gegen die solche Selbsthilfemassnahmen ergriffen werden dürfen.
+sind.9 Der Bundesrat bezeichnet die geschützten Tierarten, gegen die solche Selbsthilfemassnahmen ergriffen werden dürfen.
 4 Weist eine geschützte Tierart einen zu hohen Bestand auf und entsteht dadurch
-grosser Schaden oder eine erhebliche Gefährdung, so können die Kantone mit vorheriger Zustimmung des Departementes Massnahmen zur Verringerung des Bestandes treffen.
 
+grosser Schaden oder eine erhebliche Gefährdung, so können die Kantone mit vorheriger Zustimmung des Departements Massnahmen zur Verringerung des Bestandes
+treffen.
 Art. 13
 
 Entschädigung von Wildschaden
@@ -398,11 +396,38 @@ Nutztieren anrichten, wird angemessen entschädigt. Ausgenommen sind Schäden
 durch Tiere, gegen welche nach Artikel 12 Absatz 3 Selbsthilfemassnahmen ergriffen werden dürfen.
 
 2 Die Kantone regeln die Entschädigungspflicht. Entschädigungen sind nur insoweit
+
 zu leisten, als es sich nicht um Bagatellschäden handelt und die zumutbaren Massnahmen zur Verhütung von Wildschaden getroffen worden sind. Aufwendungen für
 Verhütungsmassnahmen können bei der Entschädigung von Wildschaden berücksichtigt werden.
-3 Für Wildschaden, der auf ein eidgenössisches Jagdbanngebiet zurückzuführen ist,
+3 Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen
 
-trägt der Bund 30 – 50 Prozent der Entschädigungskosten.
+globale Abgeltungen an die Kosten für die Entschädigung von Wildschaden, der auf
+ein eidgenössisches Jagdbanngebiet zurückzuführen ist.10
+7
+
+8
+
+9
+
+10
+
+6
+
+Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
+(AS 2003 187 188; BBl 2001 3845).
+Eingefügt durch Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
+(AS 2003 187 188; BBl 2001 3845).
+Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
+(AS 2003 187 188; BBl 2001 3845).
+Fassung gemäss Ziff. II 31 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+
+922.0
+
+Bundesgesetz
 
 4 Bund und Kantone beteiligen sich an der Vergütung von Schaden, der durch Tiere
 
@@ -410,36 +435,19 @@ bestimmter geschützter Arten verursacht wird. Der Bundesrat bestimmt nach Anhö
 
 5. Abschnitt: Information, Ausbildung und Forschung
 Art. 14
-1 Die Kantone sorgen dafür, dass die Bevölkerung über die Lebensweise der wildle-
+1 Die Kantone sorgen dafür, dass die Bevölkerung über die Lebensweise der wild-
 
-benden Tiere, ihre Bedürfnisse und ihren Schutz ausreichend informiert wird.
+lebenden Tiere, ihre Bedürfnisse und ihren Schutz ausreichend informiert wird.
 2 Sie regeln die Aus- und Weiterbildung der Wildschutzorgane und der Jäger. Für die
 
 zusätzliche Ausbildung der Wildschutzorgane der eidgenössischen Schutzgebiete
 führt der Bund entsprechende Kurse durch.
-7
-
-8
-
-6
-
-Eingefügt durch Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von
-Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
-188; BBl 2001 3845).
-Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von
-Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
-188; BBl 2001 3845).
-
-922.0
-
-Bundesgesetz
-
 3 Der Bund fördert die Erforschung der wildlebenden Tiere, ihrer Krankheiten und
 
 ihres Lebensraumes. Zu diesem Zweck kann das Bundesamt für geschützte Tiere
 Ausnahmen von den Schutzbestimmungen dieses Gesetzes bewilligen. Für Ausnahmebewilligungen, die jagdbare Tiere betreffen, sind die Kantone zuständig.
-
 4 Der Bund führt die Schweizerische Dokumentationsstelle für Wildforschung. Er
+
 fördert die Information der Öffentlichkeit und kann Forschungsstätten und anderen
 Einrichtungen von gesamtschweizerischer Bedeutung, welche der Bildung und Forschung dienen, Beiträge gewähren.
 5 Der Bundesrat erlässt Vorschriften über das Markieren von wildlebenden Säugetie-
@@ -452,9 +460,9 @@ Art. 15
 Haftpflicht
 
 1 Wer durch die Jagdausübung Schaden verursacht, haftet dafür.
-2 Im übrigen gelten die Bestimmungen des Obligationenrechts9 über die unerlaubten
+2 Im Übrigen gelten die Bestimmungen des Obligationenrechts11 über die unerlaub-
 
-Handlungen.
+ten Handlungen.
 Art. 16
 
 Versicherung
@@ -462,14 +470,23 @@ Versicherung
 1 Alle Jagdberechtigten müssen für ihre Haftpflicht eine Versicherung abschliessen.
 
 Der Bundesrat setzt die minimale Deckungssumme fest.
-
 2 Der Geschädigte hat bis zur vertraglichen Versicherungssumme ein Forderungs-
 
 recht unmittelbar gegen den Versicherer.
 
+11
+
+SR 220
+
+7
+
+922.0
+
+Jagd
+
 3 Einreden aus dem Versicherungsvertrag oder aus dem Bundesgesetz vom 2. April
 
-190810 über den Versicherungsvertrag können dem Geschädigten nicht entgegengehalten werden.
+190812 über den Versicherungsvertrag können dem Geschädigten nicht entgegengehalten werden.
 4 Der Versicherer hat ein Rückgriffsrecht gegen den Versicherungsnehmer oder den
 
 Versicherten, soweit er nach dem Versicherungsvertrag oder dem Bundesgesetz über
@@ -480,24 +497,13 @@ Art. 17
 
 Vergehen
 
-1 Mit Gefängnis bis zu einem Jahr oder mit Busse wird bestraft, wer vorsätzlich und
+1 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich
 
-ohne Berechtigung:
+und ohne Berechtigung:13
 a.
 
-9
-10
-
 Tiere jagdbarer und geschützter Arten jagt oder tötet sowie Tiere geschützter
-Arten einfängt, gefangenhält oder sich aneignet;
-SR 220
-SR 221.229.1
-
-7
-
-922.0
-
-Jagd
+Arten einfängt, gefangen hält oder sich aneignet;
 
 b.
 
@@ -529,7 +535,8 @@ Tiere aussetzt;
 
 h.
 
-Füchse, Dachse und Murmeltiere ausräuchert, begast, ausschwemmt oder anbohrt;
+Füchse, Dachse und Murmeltiere ausräuchert, begast, ausschwemmt oder
+anbohrt;
 
 i.
 
@@ -541,12 +548,29 @@ Art. 18
 
 Übertretungen
 
-1 Mit Haft oder Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich und ohne
+1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich und ohne Berechti-
 
-Berechtigung:
+gung:14
+
+12
+13
+14
+
+8
+
+SR 221.229.1
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+
+922.0
+
+Bundesgesetz
+
 a.
 
-jagdbare Tiere einfängt, gefangenhält, sich aneignet oder einführt, um sie
+jagdbare Tiere einfängt, gefangen hält, sich aneignet oder einführt, um sie
 auszusetzen;
 
 b.
@@ -587,18 +611,11 @@ weigert, sie den zuständigen Wildschutzorganen vorzuzeigen, wird mit Busse best
 5 Die Kantone können Widerhandlungen gegen kantonales Recht als Übertretungen
 
 ahnden.
-
-8
-
-922.0
-
-Bundesgesetz
-
 Art. 19
 
 Anwendung auf juristische Personen und Handelsgesellschaften
 
-Artikel 6 des Bundesgesetzes vom 22. März 197411 über das Verwaltungsstrafrecht
+Artikel 6 des Bundesgesetzes vom 22. März 197415 über das Verwaltungsstrafrecht
 ist anwendbar.
 Art. 20
 
@@ -617,7 +634,19 @@ eine Widerhandlung nach Artikel 17 als Täter, Anstifter oder Gehilfe vorsätzli
 
 2 Der Entzug gilt für die ganze Schweiz.
 3 Die Kantone können weitere Entzugsgründe sowie Verweigerungsgründe festlegen.
-Die gestützt darauf erlassenen administrativen Verfügungen gelten nur für den betreffenden Kanton.
+
+Die gestützt darauf erlassenen administrativen Verfügungen gelten nur für den
+betreffenden Kanton.
+
+15
+
+SR 313.0
+
+9
+
+922.0
+
+Jagd
 
 8. Abschnitt: Strafverfahren
 Art. 21
@@ -628,117 +657,86 @@ Strafverfolgung
 2 Widerhandlungen bei der Ein-, Durch- und Ausfuhr verfolgt und beurteilt das
 
 Bundesamt für Veterinärwesen. Liegt gleichzeitig eine Widerhandlung gegen das
-Zollgesetz vom 1. Oktober 192512 vor, so führt die Zollverwaltung die Untersuchung
-durch und trifft den Strafbescheid.
+Zollgesetz vom 18. März 200516 vor, so führt die Zollverwaltung die Untersuchung
+durch und erlässt den Strafbescheid.17
 3 Stellt eine Handlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche
 
-Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 9. März 197813, das Zollgesetz, das Lebensmittelgesetz vom
-8. Dezember 190514 oder das Tierseuchengesetz vom 1. Juli 196615 dar, so wird die
+Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 9. März 197818, das Zollgesetz, das Lebensmittelgesetz vom
+8. Dezember 190519 oder das Tierseuchengesetz vom 1. Juli 196620 dar, so wird die
 für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
-
-11
-12
-13
-14
-15
-
-SR 313.0
-SR 631.0
-SR 455
-[BS 4 475; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
-Art. 58 Bst. a]. Siehe heute das Lebensmittelgesetz vom 9. Okt. 1992 (SR 817.0).
-SR 916.40
-
-9
-
-922.0
-Art. 2216
-
-Jagd
+Art. 2221
 
 Mitteilungspflicht
 
 1 Jeder vom Richter verfügte Entzug der Jagdberechtigung ist dem Bundesamt mit-
 
 zuteilen.
+2 Das Bundesamt stellt den Kantonen eine Liste der Personen zu, denen die Jagd-
 
-2 Das Bundesamt stellt den Kantonen eine Liste der Personen zu, denen die Jagdbe-
-
-rechtigung entzogen wurde; diese Liste dient den Kantonen dazu, den Entzug der
+berechtigung entzogen wurde; diese Liste dient den Kantonen dazu, den Entzug der
 Jagdberechtigung auf ihrem Gebiet zu gewährleisten.
+3 Das
 
-3 Das Bundesamt darf diese Daten in einer elektronischen Datensammlung aufbe-
-
-wahren. Nach Ablauf des Entzugs der Jagdberechtigung löscht es die elektronischen
-Einträge und vernichtet die entsprechenden kantonalen Verfügungen. Es darf letztere
-in anonymisierter Form zu wissenschaftlichen oder statistischen Zwecken aufbewahren.
+Bundesamt darf diese Daten in einer elektronischen Datensammlung aufbewahren. Nach Ablauf des Entzugs der Jagdberechtigung löscht es die elektronischen Einträge und vernichtet die entsprechenden kantonalen Verfügungen. Es darf
+letztere in anonymisierter Form zu wissenschaftlichen oder statistischen Zwecken
+aufbewahren.
 Art. 23
 
 Schadenersatz
 
-In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im übrigen gelten die Bestimmungen des Obligationenrechts17.
-
-9. Abschnitt: Vollzug und Verfahren18
-Art. 24
-
-Vollzug durch den Bund19
-
-Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 25
-
-Vollzug durch die Kantone20
-
-1 Die Kantone vollziehen dieses Gesetz unter der Aufsicht des Bundes. Sie erteilen
-
-alle Bewilligungen, für die nach diesem Gesetz nicht eine Bundesbehörde zuständig
-ist.
+In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts22.
 
 16
-
 17
 18
 19
 20
+21
+
+22
 
 10
 
+SR 631.0
+Fassung des zweiten Satzes gemäss Anhang Ziff. 18 des BG vom 18. März 2005, in Kraft
+seit 1. Mai 2007 (SR 631.0).
+[...] Siehe heute .... (SR 455).
+[BS 4 475; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
+Art. 58 Bst. a]. Siehe heute das Lebensmittelgesetz vom 9. Okt. 1992 (SR 817.0).
+SR 916.40
 Fassung gemäss Ziff. VIII 1 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 SR 220
-Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft
-seit 1. Jan. 2004 (SR 814.91).
-Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft
-seit 1. Jan. 2004 (SR 814.91).
-Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft
-seit 1. Jan. 2004 (SR 814.91).
 
 922.0
 
 Bundesgesetz
 
+9. Abschnitt: Vollzug und Verfahren23
+Art. 24
+
+Vollzug durch den Bund24
+
+Der Bundesrat erlässt die Ausführungsbestimmungen.
+Art. 25
+
+Vollzug durch die Kantone25
+
+1 Die Kantone vollziehen dieses Gesetz unter der Aufsicht des Bundes. Sie erteilen
+
+alle Bewilligungen, für die nach diesem Gesetz nicht eine Bundesbehörde zuständig
+ist.
 2 Die kantonalen Ausführungsbestimmungen zur Verlängerung der Schonzeiten und
+
 Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4), zum Schutz der Tiere
-vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel (Art.
-7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur Gültigkeit der Genehmigung des Bundes.21
+vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel
+(Art. 7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur
+Gültigkeit der Genehmigung des Bundes.26
 3 Alle kantonalen Erlasse über die Jagd sind vor ihrem Inkrafttreten dem Bundesamt
 
 mitzuteilen.
-Art. 25a22
-
-Rechtspflege
-
-1 Das Beschwerdeverfahren richtet sich nach dem Bundesgesetz vom 20. Dezember
-
-196823 über das Verwaltungsverfahren und nach dem Bundesrechtspflegegesetz vom
-16. Dezember 194324.
-
-2 Gegen Verfügungen des Bundesamtes in Anwendung dieses Gesetzes kann bei der
-
-Rekurskommission UVEK Beschwerde geführt werden.
-3 Die erstinstanzlichen Rechtsmittelbehörden hören vor ihrem Entscheid das Bun-
-
-desamt an.
+Art. 25a27
 Art. 26
 
 Durchsuchungsrecht und Beschlagnahme
@@ -752,27 +750,30 @@ Art. 27
 
 Aufhebung und Änderung von Bundesgesetzen
 
-1. Das Bundesgesetz vom 10. Juni 192525 über Jagd und Vogelschutz wird aufgehoben.
-2. Das Bundesgesetz vom 1. Juli 196626 über den Natur- und Heimatschutz wird wie
-folgt geändert:
-Art. 23
-...
-21
-22
+1. Das Bundesgesetz vom 10. Juni 192528 über Jagd und Vogelschutz
+wird aufgehoben.
+
 23
 24
 25
 26
+27
 
+28
+
+Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003,
+in Kraft seit 1. Jan. 2004 (SR 814.91).
+Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003,
+in Kraft seit 1. Jan. 2004 (SR 814.91).
+Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003,
+in Kraft seit 1. Jan. 2004 (SR 814.91).
 Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft
-seit 1. Jan. 2004 (SR 814.91).
-SR 172.021
-SR 173.110
-[BS 9 544; AS 1954 559 Ziff. I 7, 1959 931 Art. 11 Bst. c, 1962 794, 1971 852, 1977
-1907 Art. 1, 2, 1981 497 Art. 1]
-SR 451. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003
+(SR 814.91). Aufgehoben durch Anhang Ziff. 128 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+[BS 9 544; AS 1954 559 Ziff. I 7, 1959 931 Art. 11 Bst. c, 1962 794, 1971 852,
+1977 1907 Art. 1, 2, 1981 497 Art. 1]
 
 11
 
@@ -780,7 +781,11 @@ SR 451. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Jagd
 
-3. Das Obligationenrecht27 wird wie folgt geändert:
+2. Das Bundesgesetz vom 1. Juli 196629 über den Natur- und Heimatschutz
+wird wie folgt geändert:
+Art. 23
+...
+3. Das Obligationenrecht30 wird wie folgt geändert:
 Art. 56 Abs. 3
 Aufgehoben
 Art. 28
@@ -800,12 +805,14 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 198828
+Datum des Inkrafttretens: 1. April 198831
 
-27
-28
+29
+30
+31
 
 12
 
+SR 451. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 220
-BRB vom 29. Febr. 1988 (AS 1988 516)
+BRB vom 29. Febr. 1988 (AS 1988 516).
