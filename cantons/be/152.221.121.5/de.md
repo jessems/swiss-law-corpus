@@ -3,285 +3,642 @@ jurisdiction: "BE"
 number: "152.221.121.5"
 title: "Verordnung über das Sanitätskollegium"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/127342/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/127352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22749"
 format: "pdf"
 ---
 
+1
+
 152.221.121.5
-30. Mai 1990
 
 Verordnung
 über das Sanitätskollegium
+vom 30.05.1990 (Stand 01.01.2007)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 9 Absatz 3 des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG) [BSG 811.01] und
-Artikel 4 Absatz 1 Buchstabe l der Verordnung vom 29. November 2000 über die Organisation und die
-Aufgaben der Gesundheits- und Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF) [BSG
-152.221.121], [Ingress Fassung vom 26. 10. 2005]
-auf Antrag der Gesundheitsdirektion,
+gestützt auf Artikel 9 Absatz 3 des Gesundheitsgesetzes vom 2. Dezember
+1984 (GesG)1) und Artikel 4 Absatz 1 Buchstabe l der Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheits- und
+Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF)2),
+auf Antrag der Gesundheitsdirektion, *
 beschliesst:
-I. Wahl und Organisation
+
+1 Wahl und Organisation
 Art. 1
 Gesamtkollegium
-1 Das Sanitätskollegium besteht aus höchstens dreiunddreissig Mitgliedern.
-2 Es wird in die medizinische, die zahnärztliche, die pharmazeutische und die tierärztliche Sektion
+1
+Das Sanitätskollegium besteht aus höchstens dreiunddreissig Mitgliedern.
+2
 
-unterteilt.
-3 Dem Gesamtkollegium und damit seinen Sektionen gehört eine Juristin oder ein Jurist an.
+Es wird in die medizinische, die zahnärztliche, die pharmazeutische und die
+tierärztliche Sektion unterteilt.
+3
 
+Dem Gesamtkollegium und damit seinen Sektionen gehört eine Juristin oder
+ein Jurist an.
 Art. 2
 Medizinische Sektion
-1 Die medizinische Sektion besteht aus höchstens fünfzehn Ärztinnen und Ärzten.
-2 Die Kantonsärztin oder der Kantonsarzt nimmt an den Sitzungen mit beratender Stimme teil. [Fassung
+1
+Die medizinische Sektion besteht aus höchstens fünfzehn Ärztinnen und
+Ärzten.
+2
 
-vom 26. 10. 2005]
-3 Ihre Zusammensetzung hat eine fachlich breit abgestützte medizinische Beurteilung der zu
+Die Kantonsärztin oder der Kantonsarzt nimmt an den Sitzungen mit beratender Stimme teil. *
+3
 
-bearbeitenden Geschäfte zu gewährleisten.
+Ihre Zusammensetzung hat eine fachlich breit abgestützte medizinische Beurteilung der zu bearbeitenden Geschäfte zu gewährleisten. *
 Art. 3
 Zahnärztliche Sektion
-1 Die zahnärztliche Sektion besteht aus höchstens sieben Zahnärztinnen und Zahnärzten.
-2 Die Kantonsärztin oder der Kantonsarzt nimmt an den Sitzungen mit beratender Stimme teil. [Fassung
+1
+Die zahnärztliche Sektion besteht aus höchstens sieben Zahnärztinnen und
+Zahnärzten.
+1)
 
-vom 26. 10. 2005]
-3 Die verschiedenen Fachrichtungen sind angemessen vertreten. [Entspricht dem bisherigen Absatz 2]
+BSG 811.01
+BSG 152.221.121
+* Änderungstabellen am Schluss des Erlasses
+1990 d 320 | f 330
+2)
+
+152.221.121.5
+
+2
+
+2
+
+Die Kantonsärztin oder der Kantonsarzt nimmt an den Sitzungen mit beratender Stimme teil. *
+3
+
+Die verschiedenen Fachrichtungen sind angemessen vertreten. 1)
 
 Art. 4
 Pharmazeutische Sektion
-1 Die pharmazeutische Sektion besteht aus höchstens fünf Apothekerinnen und Apothekern.
-2 Die Kantonsapothekerin oder der Kantonsapotheker nimmt an den Sitzungen mit beratender Stimme
+1
+Die pharmazeutische Sektion besteht aus höchstens fünf Apothekerinnen und
+Apothekern.
+2
 
-teil. [Fassung vom 26. 10. 2005]
+Die Kantonsapothekerin oder der Kantonsapotheker nimmt an den Sitzungen
+mit beratender Stimme teil. *
 Art. 5
 Tierärztliche Sektion
-1 Die tierärztliche Sektion besteht aus höchstens fünf Tierärztinnen und Tierärzten.
-2 Die Kantonstierärztin oder der Kantonstierarzt nimmt an den Sitzungen mit beratender Stimme teil.
+1
+Die tierärztliche Sektion besteht aus höchstens fünf Tierärztinnen und Tierärzten.
+2
 
-[Fassung vom 26. 10. 2005]
-
+Die Kantonstierärztin oder der Kantonstierarzt nimmt an den Sitzungen mit
+beratender Stimme teil. *
 Art. 6
-
 Vorsitz
-1 Jeder Sektion steht eine Präsidentin oder ein Präsident vor.
-2 Als Stellvertreterin oder Stellvertreter ist für jede Sektion eine Vizepräsidentin oder ein Vizepräsident zu
+1
+Jeder Sektion steht eine Präsidentin oder ein Präsident vor.
+2
 
-bestimmen.
-3 Die Präsidentin oder der Präsident der medizinischen Sektion beziehungsweise dessen oder deren
+Als Stellvertreterin oder Stellvertreter ist für jede Sektion eine Vizepräsidentin
+oder ein Vizepräsident zu bestimmen.
+3
 
-Stellvertreterin oder Stellvertreter präsidiert gleichzeitig das Gesamtkollegium.
+Die Präsidentin oder der Präsident der medizinischen Sektion beziehungsweise dessen oder deren Stellvertreterin oder Stellvertreter präsidiert gleichzeitig
+das Gesamtkollegium.
 Art. 7
 Wahl
-1 Die Mitglieder des Sanitätskollegiums und die Vorsitzenden des Gesamtkollegiums und der Sektionen
+1
+Die Mitglieder des Sanitätskollegiums und die Vorsitzenden des Gesamtkollegiums und der Sektionen werden auf Antrag der Gesundheits- und Fürsorgedirektion vom Regierungsrat gewählt. Die kantonalen Berufsverbände der Ärzte,
+Zahnärzte, Apotheker und Tierärzte reichen unverbindliche Wahlvorschläge
+ein. Die ordentliche Amtsdauer beträgt vier Jahre, wobei die Wiederwahlen jeweils auf den gleichen Zeitpunkt wie diejenigen für das Staatspersonal erfolgen. *
+2
 
-werden auf Antrag der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] vom Regierungsrat
-gewählt. Die kantonalen Berufsverbände der Ärzte, Zahnärzte, Apotheker und Tierärzte reichen
-unverbindliche Wahlvorschläge ein. Die ordentliche Amtsdauer beträgt vier Jahre, wobei die Wiederwahlen
-jeweils auf den gleichen Zeitpunkt wie diejenigen für das Staatspersonal erfolgen.
-2 Die Vizepräsidentinnen und Vizepräsidenten werden von den Mitgliedern der betreffenden Sektionen
+Die Vizepräsidentinnen und Vizepräsidenten werden von den Mitgliedern der
+betreffenden Sektionen bestimmt.
 
-bestimmt.
-3 Wählbar sind
+1)
+
+Entspricht dem bisherigen Absatz 2
+
+3
+3
+
+152.221.121.5
+Wählbar sind
 
 a
+b*
+c*
 
-im Kanton Bern zur selbständigen Berufsausübung zugelassene Ärztinnen und Ärzte,
-Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker sowie Tierärztinnen und Tierärzte
-mit eidgenössischem Diplom;
-
-b
-
-Dozentinnen und Dozenten, die in den Bereichen Medizin, Zahnmedizin, Veterinärmedizin oder
-Pharmazie an der Universität Bern tätig sind;
-
-c
-
-Juristinnen und Juristen mit bernischem Fürsprecherpatent oder mit juristischem
-Universitätsabschluss.
+im Kanton Bern zur selbständigen Berufsausübung zugelassene Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker sowie Tierärztinnen und Tierärzte mit eidgenössischem Diplom;
+Dozentinnen und Dozenten, die in den Bereichen Medizin, Zahnmedizin,
+Veterinärmedizin oder Pharmazie an der Universität Bern tätig sind;
+Juristinnen und Juristen mit bernischem Anwaltspatent oder mit juristischem Universitätsabschluss.
 
 Art. 8
 Beizug von aussenstehenden Sachverständigen
-Mit der Zustimmung der auftraggebenden Behörde können das Gesamtkollegium und dessen Sektionen
-aussenstehende Sachverständige zu den Sitzungen beiziehen oder von ihnen Gutachten einholen.
-Art. 9... [Aufgehoben am 26. 10. 2005]
+1
+Mit der Zustimmung der auftraggebenden Behörde können das Gesamtkollegium und dessen Sektionen aussenstehende Sachverständige zu den Sitzungen beiziehen oder von ihnen Gutachten einholen.
+Art. 9 *
 
-Art. 10
+…
+
+Art. 10 *
 Entschädigung
-Der Regierungsrat setzt durch Beschluss die Entschädigungen für die Präsidentin oder den Präsidenten
-des Gesamtkollegiums, für die Mitglieder, für die Referentinnen und Referenten gemäss Artikel 14 Absatz
-3, für die Mitglieder bei Zirkulationsbeschlüssen gemäss Artikel 17 Absatz 2 sowie für die
-Sitzungsteilnahmen aller Mitglieder fest. [Fassung vom 26. 10. 2005]
-II. Aufgaben und Tätigkeiten
+1
+Der Regierungsrat setzt durch Beschluss die Entschädigungen für die Präsidentin oder den Präsidenten des Gesamtkollegiums, für die Mitglieder, für die
+Referentinnen und Referenten gemäss Artikel 14 Absatz 3, für die Mitglieder
+bei Zirkulationsbeschlüssen gemäss Artikel 17 Absatz 2 sowie für die Sitzungsteilnahmen aller Mitglieder fest.
+
+2 Aufgaben und Tätigkeiten
 Art. 11
+
 Aufgaben
 1. Im allgemeinen
-1 Als Expertenkommission steht das Sanitätskollegium dem Regierungsrat, den Direktionen und den
+1
+Als Expertenkommission steht das Sanitätskollegium dem Regierungsrat, den
+Direktionen und den Polizei- und Gerichtsbehörden beratend zur Seite und
+überprüft alle ihm zur Begutachtung unterbreiteten Geschäfte.
+2
 
-Polizei- und Gerichtsbehörden beratend zur Seite und überprüft alle ihm zur Begutachtung unterbreiteten
-Geschäfte.
-2 Mit der Ermächtigung der zuständigen Behörde kann das Sanitätskollegium vermittelnd tätig werden.
-3 Das Sanitätskollegium verfolgt die Entwicklung im Gesundheitswesen. Sowohl dem Gesamtkollegium
+Mit der Ermächtigung der zuständigen Behörde kann das Sanitätskollegium
+vermittelnd tätig werden.
+3
 
-als auch den einzelnen Sektionen steht das Recht zu, bei den zuständigen Direktionen Anträge zur
-Verbesserung oder Förderung des bernischen Gesundheitswesens zu stellen.
-4 Das Sanitätskollegium wird nicht im Auftrage Privater tätig.
+Das Sanitätskollegium verfolgt die Entwicklung im Gesundheitswesen. Sowohl dem Gesamtkollegium als auch den einzelnen Sektionen steht das Recht
+zu, bei den zuständigen Direktionen Anträge zur Verbesserung oder Förderung
+des bernischen Gesundheitswesens zu stellen.
+4
 
-Art. 12 [Fassung vom 26. 10. 2005]
+Das Sanitätskollegium wird nicht im Auftrage Privater tätig.
 
+152.221.121.5
+
+4
+
+Art. 12 *
 2. Im besonderen
-Das Sanitätskollegium kann insbesondere zur Stellungnahme und Begutachtung in folgenden
-Angelegenheiten herangezogen werden:
+1
+Das Sanitätskollegium kann insbesondere zur Stellungnahme und Begutachtung in folgenden Angelegenheiten herangezogen werden:
 a
-
-Gesetzes- und Verordnungsentwürfe, die das öffentliche Gesundheitswesen betreffen;
-
-b
-
-... [Aufgehoben am 26. 10. 2005]
-
-c
-
-... [Aufgehoben am 26. 10. 2005]
-
+b*
+c*
 d
 
+Gesetzes- und Verordnungsentwürfe, die das öffentliche Gesundheitswesen betreffen;
+…
+…
 Berufsausübung durch Gesundheitsfachpersonen.
 
 Art. 13
 Zuständigkeiten
-1 Die auftraggebende Behörde kann bei Geschäften gemäss Artikel 12 Buchstabe a einen Beschluss des
+1
+Die auftraggebende Behörde kann bei Geschäften gemäss Artikel 12 Buchstabe a einen Beschluss des Gesamtkollegiums fordern. *
+2
 
-Gesamtkollegiums fordern. [Fassung vom 26. 10. 2005]
-2 Im übrigen entscheidet die Präsidentin oder der Präsident des Gesamtkollegiums, welche Geschäfte
+Im übrigen entscheidet die Präsidentin oder der Präsident des Gesamtkollegiums, welche Geschäfte dem Gesamtkollegium und welche der betreffenden
+Sektion zum Beschluss zu unterbreiten sind.
 
-dem Gesamtkollegium und welche der betreffenden Sektion zum Beschluss zu unterbreiten sind.
-III. Geschäftsgang
+3 Geschäftsgang
 Art. 14
 Geschäftsablauf
-1 Die auftraggebende Behörde stellt das Geschäft der Präsidentin oder dem Präsidenten des
+1
+Die auftraggebende Behörde stellt das Geschäft der Präsidentin oder dem
+Präsidenten des Gesamtkollegiums zur Stellungnahme oder Begutachtung
+zu. *
+2
 
-Gesamtkollegiums zur Stellungnahme oder Begutachtung zu. [Fassung vom 26. 10. 2005]
-2 Die Präsidentin oder der Präsident behandelt das Geschäft entweder im Plenum oder überweist es an
+Die Präsidentin oder der Präsident behandelt das Geschäft entweder im Plenum oder überweist es an eine Sektion zur definitiven Erledigung oder zur Vorberatung und Antragstellung zuhanden des Gesamtkollegiums. *
+3
 
-eine Sektion zur definitiven Erledigung oder zur Vorberatung und Antragstellung zuhanden des
-Gesamtkollegiums. [Fassung vom 26. 10. 2005]
-3 Die Präsidentin oder der Präsident des Gesamtkollegiums oder der zuständigen Sektion bestimmt für
+Die Präsidentin oder der Präsident des Gesamtkollegiums oder der zuständigen Sektion bestimmt für jedes Geschäft eine Referentin oder einen Referenten.1)
+4
 
-jedes Geschäft eine Referentin oder einen Referenten. [Absätze 3 bis 7 entsprechen den bisherigen Absätzen
-2 bis 6]
-4 Das Sanitätskollegium nimmt die zur Erfüllung eines ihm erteilten Auftrages erforderlichen
+Das Sanitätskollegium nimmt die zur Erfüllung eines ihm erteilten Auftrages
+erforderlichen Untersuchungshandlungen selbständig vor. 2)
+5
 
-Untersuchungshandlungen selbständig vor. [Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6]
-5 Die Geschäftserledigung erfolgt durch Zustellung des Berichts des Sanitätskollegiums an die
+Die Geschäftserledigung erfolgt durch Zustellung des Berichts des Sanitätskollegiums an die auftraggebende Direktion oder Behörde. 3)
 
-auftraggebende Direktion oder Behörde. [Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6]
-6 Über die Zustellung eines Gutachtens des Sanitätskollegiums an die Verfahrensbeteiligten entscheidet
+1)
+2)
+3)
 
-die auftraggebende Direktion oder Behörde. [Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6]
-7 Die Information der Öffentlichkeit über Gutachten des Sanitätskollegiums durch die auftraggebende
+Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
+Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
+Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
 
-Behörde hat in Absprache mit dem Sanitätskollegium zu erfolgen. [Absätze 3 bis 7 entsprechen den
-bisherigen Absätzen 2 bis 6]
+5
 
+152.221.121.5
+
+6
+
+Über die Zustellung eines Gutachtens des Sanitätskollegiums an die Verfahrensbeteiligten entscheidet die auftraggebende Direktion oder Behörde. 4)
+7
+
+Die Information der Öffentlichkeit über Gutachten des Sanitätskollegiums
+durch die auftraggebende Behörde hat in Absprache mit dem Sanitätskollegium
+zu erfolgen.2)
 Art. 15
 Sitzungen
-1 Die Präsidentin oder der Präsident des Gesamtkollegiums oder der betreffenden Sektion ruft die
+1
+Die Präsidentin oder der Präsident des Gesamtkollegiums oder der betreffenden Sektion ruft die Mitglieder zu Sitzungen ein, sooft es die Geschäfte verlangen.
+2
 
-Mitglieder zu Sitzungen ein, sooft es die Geschäfte verlangen.
-2 Jährlich findet mindestens eine Sitzung des Gesamtkollegiums statt.
-3 Die Gesundheits- und Fürsorgedirektion kann jederzeit zu Sitzungen aufbieten. [Eingefügt am 26. 10.
+Jährlich findet mindestens eine Sitzung des Gesamtkollegiums statt.
 
-2005]
+3
 
-Art. 16 [Fassung vom 26. 10. 2005]
+Die Gesundheits- und Fürsorgedirektion kann jederzeit zu Sitzungen aufbieten. *
+Art. 16 *
 Beschlussfassung, Stimmrecht
-1 Das Gesamtkollegium und die Sektionen sind beschlussfähig, wenn die Mehrheit der Mitglieder
+1
+Das Gesamtkollegium und die Sektionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+2
 
-anwesend ist.
-2 Das Gesamtkollegium und die Sektionen beschliessen mit dem einfachen Mehr der anwesenden
+Das Gesamtkollegium und die Sektionen beschliessen mit dem einfachen
+Mehr der anwesenden Mitglieder.
+3
 
-Mitglieder.
-3 Die Präsidentin oder der Präsident des Gesamtkollegiums oder der Sektionen stimmt mit und fällt bei
-
-Stimmengleichheit den Stichentscheid.
-
-Art. 16a [Eingefügt am 26. 10. 2005]
-Ausstand
-1 Nimmt das Gesamtkollegium oder eine der Sektionen in konkreten Einzelfällen, namentlich zur
-
-Berufsausübung durch Gesundheitsfachpersonen, Stellung, so müssen die Kollegiumsmitglieder in den
-Ausstand treten, wenn sie
+Die Präsidentin oder der Präsident des Gesamtkollegiums oder der Sektionen
+stimmt mit und fällt bei Stimmengleichheit den Stichentscheid.
+Art. 16a * Ausstand
+1
+Nimmt das Gesamtkollegium oder eine der Sektionen in konkreten Einzelfällen, namentlich zur Berufsausübung durch Gesundheitsfachpersonen, Stellung,
+so müssen die Kollegiumsmitglieder in den Ausstand treten, wenn sie
 a
-
-in der Sache ein persönliches Interesse haben,
-
 b
-
-eine Partei vertreten,
-
 c
 
+in der Sache ein persönliches Interesse haben,
+eine Partei vertreten,
 aus anderen Gründen in der Sache befangen sein könnten.
+2
+Die Kantonsärztin oder der Kantonsarzt, die Kantonsapothekerin oder der
+Kantonsapotheker und die Kantonstierärztin oder der Kantonstierarzt treten bei
+allen Geschäften, in denen sie einen Gutachtensauftrag erteilt haben oder als
+Vorinstanz beteiligt waren, in den Ausstand.
 
-2 Die Kantonsärztin oder der Kantonsarzt, die Kantonsapothekerin oder der Kantonsapotheker und die
+4)
+2)
 
-Kantonstierärztin oder der Kantonstierarzt treten bei allen Geschäften, in denen sie einen
-Gutachtensauftrag erteilt haben oder als Vorinstanz beteiligt waren, in den Ausstand.
+Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
+Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
+
+152.221.121.5
+
+6
+
 Art. 17
 Zirkulation
-1 Die Akten sind in der Regel vor den Sitzungen unter den Mitgliedern in Zirkulation zu setzen.
-2 Einfache oder dringende Fälle können aufgrund eines schriftlichen, motivierten Antrages der Referentin
+1
+Die Akten sind in der Regel vor den Sitzungen unter den Mitgliedern in Zirkulation zu setzen.
+2
 
-oder des Referenten auf dem Zirkulationsweg erledigt werden, sofern kein Mitglied des Gesamtkollegiums
-oder der zuständigen Sektion die Beratung verlangt.
-Art. 18
+Einfache oder dringende Fälle können aufgrund eines schriftlichen, motivierten Antrages der Referentin oder des Referenten auf dem Zirkulationsweg erledigt werden, sofern kein Mitglied des Gesamtkollegiums oder der zuständigen
+Sektion die Beratung verlangt.
+Art. 18 *
 Zeichnungsberechtigung
-Für die Beschlüsse des Gesamtkollegiums oder der Sektionen zeichnen die zuständigen Präsidentinnen
-und Präsidenten oder deren Stellvertreterinnen und Stellvertreter.
+1
+Für die Beschlüsse des Gesamtkollegiums oder der Sektionen zeichnen die
+zuständigen Präsidentinnen und Präsidenten oder deren Stellvertreterinnen
+und Stellvertreter.
 Art. 19
 Protokoll
-1 Von jeder Sitzung des Gesamtkollegiums und der Sektionen ist ein Protokoll zu erstellen.
-2 Das Gesamtkollegium und die einzelnen Sektionen bestimmen eine Protokollführerin oder einen
+1
+Von jeder Sitzung des Gesamtkollegiums und der Sektionen ist ein Protokoll
+zu erstellen.
+2
 
-Protokollführer. [Fassung vom 26. 10. 2005]
-3 Die Protokolle sind von der Protokollführerin oder dem Protokollführer und der Präsidentin oder dem
+Das Gesamtkollegium und die einzelnen Sektionen bestimmen eine Protokollführerin oder einen Protokollführer. *
+3
 
-Präsidenten des Gesamtkollegiums oder der einzelnen Sektionen zu unterzeichnen. [Fassung vom 26. 10.
-2005]
-
-Art. 20 [Fassung vom 26. 10. 2005]
+Die Protokolle sind von der Protokollführerin oder dem Protokollführer und der
+Präsidentin oder dem Präsidenten des Gesamtkollegiums oder der einzelnen
+Sektionen zu unterzeichnen. *
+Art. 20 *
 Sekretariat und Administration
-1 Die Gesundheits- und Fürsorgedirektion stellt der Präsidentin oder dem Präsidenten des
+1
+Die Gesundheits- und Fürsorgedirektion stellt der Präsidentin oder dem Präsidenten des Gesamtkollegiums die notwendigen finanziellen Mittel zur Führung
+eines Sekretariates zur Verfügung.
+2
 
-Gesamtkollegiums die notwendigen finanziellen Mittel zur Führung eines Sekretariates zur Verfügung.
-2 Bei Bedarf können im administrativen Bereich die Dienstleistungen der Gesundheits- und
+Bei Bedarf können im administrativen Bereich die Dienstleistungen der Gesundheits- und Fürsorgedirektion in Anspruch genommen werden.
+3
 
-Fürsorgedirektion in Anspruch genommen werden.
-3 Die Akten des Sanitätskollegiums werden bei der Präsidentin oder beim Präsidenten des
+Die Akten des Sanitätskollegiums werden bei der Präsidentin oder beim Präsidenten des Gesamtkollegiums registriert und aufbewahrt.
 
-Gesamtkollegiums registriert und aufbewahrt.
-IV. Aufsicht
+4 Aufsicht
 Art. 21
-1 Das Sanitätskollegium untersteht der Aufsicht des Regierungsrates.
-2 Es ist der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] administrativ beigeordnet.
+1
+Das Sanitätskollegium untersteht der Aufsicht des Regierungsrates.
+2
 
-V. Schlussbestimmungen
+Es ist der Gesundheits- und Fürsorgedirektion administrativ beigeordnet. *
+
+7
+
+152.221.121.5
+
+5 Schlussbestimmungen
 Art. 22
 Aufhebung von Erlassen
+1
 Das Reglement vom 3. September 1968 für das Sanitätskollegium wird aufgehoben.
-
 Art. 23
 Inkrafttreten
+1
 Diese Verordnung tritt auf den 1. Oktober 1990 in Kraft.
+
 Bern, 30. Mai 1990
+
 Im Namen des Regierungsrates
 Die Vizepräsidentin: Robert
 Der Staatsschreiber: Nuspliger
-Anhang
-30.5.1990 V
-GS 1990/320, in Kraft am 1. 10. 1990
-Änderungen
-10.3.1993 V
-GS 1993/218, in Kraft am 1. 1. 1993
-26.10.2005 V
-BAG 05–125, in Kraft am 1. 1. 2006
+
+152.221.121.5
+
+8
+
+Änderungstabelle - nach Beschluss
+Beschluss
+30.05.1990
+10.03.1993
+10.03.1993
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+25.10.2006
+
+Inkrafttreten
+01.10.1990
+01.01.1993
+01.01.1993
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2007
+
+Element
+Erlass
+Art. 7 Abs. 1
+Art. 21 Abs. 2
+Ingress
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3 Abs. 2
+Art. 4 Abs. 2
+Art. 5 Abs. 2
+Art. 7 Abs. 3, b
+Art. 9
+Art. 10
+Art. 12
+Art. 12 Abs. 1, b
+Art. 12 Abs. 1, c
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 15 Abs. 3
+Art. 16
+Art. 16a
+Art. 18
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 20
+Art. 7 Abs. 3, c
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+1990 d 320 | f 330
+1993 d 218 | f 231
+1993 d 218 | f 231
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+06-122
+
+9
+
+152.221.121.5
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Ingress
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3 Abs. 2
+Art. 4 Abs. 2
+Art. 5 Abs. 2
+Art. 7 Abs. 1
+Art. 7 Abs. 3, b
+Art. 7 Abs. 3, c
+Art. 9
+Art. 10
+Art. 12
+Art. 12 Abs. 1, b
+Art. 12 Abs. 1, c
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 15 Abs. 3
+Art. 16
+Art. 16a
+Art. 18
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 20
+Art. 21 Abs. 2
+
+Beschluss
+30.05.1990
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+10.03.1993
+26.10.2005
+25.10.2006
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+10.03.1993
+
+Inkrafttreten
+01.10.1990
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.1993
+01.01.2006
+01.01.2007
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.1993
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+1990 d 320 | f 330
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+1993 d 218 | f 231
+05-125
+06-122
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+05-125
+1993 d 218 | f 231
