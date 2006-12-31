@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zolltarifgesetz
 632.10
 
 (ZTG)
-vom 9. Oktober 1986 (Stand am 21. März 2006)
+vom 9. Oktober 1986 (Stand am 10. Oktober 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 28 und 29 der Bundesverfassung1,
@@ -115,6 +115,13 @@ sind.
 
 von Bedingungen abhängig machen oder mit Auflagen versehen.
 
+3. Abschnitt: Ausserordentliche Massnahmen
+Art. 6
+
+Notlage
+
+Der Bundesrat kann bei ausserordentlichen Umständen, namentlich bei verheerenden
+Elementarereignissen und bei Verknappung oder Verteuerung von Lebensmitteln
 4
 5
 6
@@ -131,13 +138,6 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Febr. 1992
 
 Zolltarifgesetz
 
-3. Abschnitt: Ausserordentliche Massnahmen
-Art. 6
-
-Notlage
-
-Der Bundesrat kann bei ausserordentlichen Umständen, namentlich bei verheerenden
-Elementarereignissen und bei Verknappung oder Verteuerung von Lebensmitteln
 und unentbehrlichen Waren, vorübergehend Zollerleichterungen und ausnahmsweise
 Zollbefreiung anordnen.
 Art. 7
@@ -165,6 +165,10 @@ Art. 911
 Gebiete des Zollwesens nach Artikel 16 des Internationalen Übereinkommens vom
 14. Juni 198313 über das Harmonisierte System zur Bezeichnung und Codierung der
 Waren empfohlenen Änderungen anzunehmen und den Generaltarif anzupassen.
+2 Er kann gemäss Artikel 3 Absatz 1 Buchstabe c dieses Übereinkommens Tarif-
+
+linien des Generaltarifs im Gebrauchstarif als statistische Linien führen, soweit
+dadurch keine Änderung der Zollbelastung eintritt.
 
 7
 8
@@ -176,11 +180,11 @@ Waren empfohlenen Änderungen anzunehmen und den Generaltarif anzupassen.
 
 Ursprünglich 5. Abschn. Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit
 1. Juli 1995 (AS 1995 1826 1828; BBl 1994 IV 950).
-Ursprünglich Art. 10
+Ursprünglich Art. 10.
 Ursprünglich 6. Abschn.
 Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 (AS 1997 2236 2237; BBl 1997 II 1).
-Ursprünglich Art. 11
+Ursprünglich Art. 11.
 Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 (AS 1997 2236 2237; BBl 1997 II 1).
 SR 0.632.11
@@ -191,10 +195,6 @@ SR 0.632.11
 
 Schweizerischer Zolltarif
 
-2 Er kann gemäss Artikel 3 Absatz 1 Buchstabe c dieses Übereinkommens Tarif-
-
-linien des Generaltarifs im Gebrauchstarif als statistische Linien führen, soweit
-dadurch keine Änderung der Zollbelastung eintritt.
 Art. 9a14
 
 Änderungen im Rahmen der WTO
@@ -219,19 +219,7 @@ scheidungsgrundlage für die Festsetzung der Zollansätze notwendigen Daten bez�
 Kompetenz dem Eidgenössischen Volkswirtschaftsdepartement übertragen.17
 4 Unter Vorbehalt von Artikel 13 Absatz 1 Buchstaben c und d dieses Gesetzes wer-
 
-den in den Artikeln 20–22 des Landwirtschaftsgesetzes18 folgende Grundsätze und
-Zuständigkeiten geregelt:
-
-14
-15
-
-16
-17
-18
-19
-
-4
-
+den in den Artikeln 20–22 des Landwirtschaftsgesetzes vom 29. April 199818 folgende Grundsätze und Zuständigkeiten geregelt:
 a.
 
 die Festlegung von Schwellenpreisen;
@@ -244,6 +232,24 @@ Zollkontingente;
 c.
 
 die Festlegung, Änderung und Verteilung von Zollkontingenten nach Artikel 4 Absatz 3 Buchstabe c für landwirtschaftliche Erzeugnisse.19
+
+Art. 11
+
+Schutzklauseln
+
+1 Nach Massgabe von Schutzklauseln in internationalen Abkommen im Agrarbereich
+
+kann der Bundesrat die Ansätze des Generaltarifs für landwirtschaftliche Erzeugnisse
+vorübergehend erhöhen.
+14
+15
+
+16
+17
+18
+19
+
+4
 
 Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 (AS 1997 2236 2237; BBl 1997 II 1).
@@ -264,14 +270,6 @@ in Kraft seit 1. Jan. 1999 (SR 910.1).
 
 Zolltarifgesetz
 
-Art. 11
-
-Schutzklauseln
-
-1 Nach Massgabe von Schutzklauseln in internationalen Abkommen im Agrarbereich
-
-kann der Bundesrat die Ansätze des Generaltarifs für landwirtschaftliche Erzeugnisse
-vorübergehend erhöhen.
 2 In dringenden Fällen entscheidet das Eidgenössische Volkswirtschaftsdepartement.
 3 Das
 
@@ -290,17 +288,17 @@ er gleichzeitig Antrag auf entsprechende Änderung des Gesetzes.
 2 Die entsprechenden Verordnungen gelten längstens bis zum Inkrafttreten der sie
 
 ablösenden Gesetzesänderung oder bis zum Tage, an dem die Vorlage von der Bundesversammlung oder vom Volk abgelehnt wird.
-Art. 13
+Art. 1321 22
 
 Vorläufige Anwendung von Abkommen und übrige Massnahmen
 
-1 Der Bundesrat erstattet der Bundesversammlung halbjährlich Bericht, wenn:
+1 Der Bundesrat erstattet der Bundesversammlung jährlich Bericht, wenn:23
 
 a.
 
 er Abkommen vorläufig anwendet (Art. 4 Abs. 1);
 
-b.21
+b.24
 
 Massnahmen nach den Artikeln 4–7 und 9a oder nach dem 6. Abschnitt
 getroffen werden;
@@ -320,9 +318,19 @@ oder geändert werden sollen.
 
 20
 21
+22
+23
+
+24
 
 Ursprünglich 4. Abschn. Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit
 1. Juli 1995 (AS 1995 1826 1828; BBl 1994 IV 950).
+Ursprünglich Art. 9.
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
+(AS 1995 1826 1828; BBl 1994 IV 950).
+Fassung gemäss Ziff. I 1 des BG vom 24. März 2006 über die Neuregelung der
+Berichterstattung auf dem Gebiet der Aussenwirtschaftspolitik, in Kraft seit 1. Jan. 2007
+(AS 2006 4097; BB1 2006 1831).
 Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 (AS 1997 2236 2237; BBl 1997 II 1).
 
@@ -332,7 +340,7 @@ Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 
 Schweizerischer Zolltarif
 
-8. Abschnitt:22 Schlussbestimmungen
+8. Abschnitt:25 Schlussbestimmungen
 Art. 14
 
 Zollexpertenkommission
@@ -355,7 +363,7 @@ Art. 16
 
 nummern nennen, dem Generaltarif dieses Gesetzes an und setzt die geänderten
 Bestimmungen gleichzeitig mit diesem Gesetz in Kraft.
-2 Das Zolltarifgesetz vom 19. Juni 195923 wird aufgehoben.
+2 Das Zolltarifgesetz vom 19. Juni 195926 wird aufgehoben.
 
 Art. 17
 
@@ -364,33 +372,33 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198824
+Datum des Inkrafttretens: 1. Januar 198827
 
-Schlussbestimmung25
+Schlussbestimmung28
 Der Bundesrat wird ermächtigt, im Generaltarif die Anpassungen vorzunehmen, welche aus dem Wegfall der Denaturierung von Brotgetreide im Zusammenhang mit der
 Aufhebung des Getreidegesetzes notwendig werden.
 
-22
-23
-24
 25
+26
+27
+28
 
 6
 
 Ursprünglich 7. Abschn. Die ursprünglichen Art. 12–15 wurden zu Art. 14–17.
 [AS 1959 1343]
 Art. 1 der V vom 4. Nov. 1987 (SR 632.101).
-Ziff. IV des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft
-seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
+Ziff. IV des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes,
+in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
 
 Zolltarifgesetz
 
 632.10
 Anhänge 1 und 2
 
-Generaltarif26
+Generaltarif29
 
-26
+29
 
 Der Generaltarif und seine Änd. werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom
 18. Juni 2004 (SR 170.512) in der Amtlichen Sammlung nicht veröffentlicht
@@ -399,8 +407,8 @@ Der Generaltarif und seine Änd. werden nach Art. 5 Abs. 1 des Publikationsgeset
 Ziff. I 9 2785 Art. 1, 1995 1829 Art. 1 4932 Art. 1 und 2 5366 Art. 1, 1996 3310 Art. 1,
 1997 2236 2632 Art. 1 2633 Art. 1 2831 Art. 1, 1998 1592 Art. 1, 1999 314 Art. 1 1514
 Art. 1 1709 Art. 1 1727 Art. 1, 2001 2091 Art. 1 2409 Art. 1 Abs. 2, 2002 3643,
-2003 529 Art. 1, 2005 503 Art. 1 und 2 5447 Art. 1, 2006 867; SR 641.51 Anhang Ziff. 1,
-641.61 Anhang 2 Ziff. 3).
+2003 529 Art. 1, 2005 503 Art. 1 und 2 5447 Art. 1, 2006 867 2995 Art. 1-3;
+SR 641.51 Anhang Ziff. 1, 641.61 Anhang 2 Ziff. 3).
 Der Text dieser Änd. kann bei der Oberzolldirektion, 3003 Bern, eingesehen werden.
 Ausserdem werden diese Änd. in den Generaltarif aufgenommen, der im Internet unter
 www.ezv.admin.ch publiziert wird.
