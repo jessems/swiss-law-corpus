@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "221.100"
 title: "Zivilprozessordnung"
 lang: "de"
-version: "2003-06-29"
-source: "https://www.lexfind.ch/tolv/18360/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4295"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ Schlichtungsverfahren bei Diskriminierungsstreitigkeiten . . . . . . . . . . . .
 19
 
 1
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -247,8 +247,6 @@ Eid kranker und auswärtiger Parteien . . . . . . . . . . . . . . . . . . . . . 
 
 32
 32
-32
-33
 33
 33
 34
@@ -257,6 +255,7 @@ Eid kranker und auswärtiger Parteien . . . . . . . . . . . . . . . . . . . . . 
 34
 35
 35
+35
 36
 36
 36
@@ -264,11 +263,12 @@ Eid kranker und auswärtiger Parteien . . . . . . . . . . . . . . . . . . . . . 
 37
 37
 37
-37
 38
 38
 38
 38
+39
+39
 
 VII. Richterliche Tätigkeit zur Erforschung des Sachverhalts . . . . . . . . . . .
 Anordnung weiterer Untersuchung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -284,11 +284,11 @@ Amtliche Erkundigungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 39
 39
 39
-39
 40
 41
 41
 41
+42
 
 VIII. Das Endurteil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Inhalt des Urteils . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -309,15 +309,15 @@ Gesuch um Aufhebung eines Kontumazurteils . . . . . . . . . . . . . . . . . . . 
 42
 42
 42
-42
-42
-42
+43
 43
 43
 43
 44
 44
 44
+45
+45
 45
 46
 46
@@ -332,12 +332,12 @@ Versöhnungsversuch . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Persönliches Erscheinen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 47
-47
-47
-47
+48
+48
+48
 
 3
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -351,7 +351,7 @@ Trennung oder Scheidung . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 48
 48
-48
+49
 
 II. In Wechselsachen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Klageerhebung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -363,8 +363,7 @@ Rechtsmittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Keine Gerichtsferien . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Domizilierte Wechsel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-49
-49
+50
 50
 50
 50
@@ -372,16 +371,17 @@ Domizilierte Wechsel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 51
 51
 51
-
-49
+51
 
 III. In Gleichstellungssachen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-51
+52
 
 IV. Im Verfahren vor Einzelrichter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 52
+
+49
 
 V. Im Verfahren vor Dreiergericht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -516,7 +516,7 @@ Hinterlegung streitiger Gegenstände . . . . . . . . . . . . . . . . . . . . . .
 71
 
 5
-1. 10. 2003 65
+1. 1. 2007 75
 
 Zivilprozessordnung
 
@@ -565,7 +565,7 @@ seit 1. 1. 2001).
 2)
 
 7
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -647,7 +647,7 @@ darin bestehen, dass er neben und gleich demselben schriftlich und
 mündlich seine Sache führt oder geradezu dessen Vertretung übernimmt.
 
 9
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -695,12 +695,19 @@ Zivilprozessordnung
 
 Staatsanwaltschaft
 § 27.17) Bei Streitigkeiten, welche die Feststellung des Bestehens oder
-Nichtbestehens einer Ehe, die Trennung, Scheidung oder Ungültigerklärung einer Ehe, die Feststellung des Bestehens oder Nichtbestehens eines Eltern- und Kindesverhältnisses, die Anfechtung der Vaterschaftsvermutung, die gerichtliche Entziehung oder Wiederherstellung
-der elterlichen Sorge, die Anfechtung der Anerkennung, die Feststellung der Vaterschaft (Vaterschaftsklage), die gerichtliche Entmündigung, die Beschränkung der Handlungsfähigkeit, die Aufhebung dieser
-beiden Massregeln oder die Verschollenerklärung bezwecken, kann
-ein Staatsanwalt der Gerichtsverhandlung beiwohnen und ist berechtigt, Anträge zu stellen, die Aufnahme von Beweisen zu beantragen,
-Fragen an die Parteien und Zeugen zu richten und Appellation zu ergreifen. Zu diesem Behuf ist ihm Gelegenheit zur Akteneinsicht zu
-geben und sind ihm die Termine mitzuteilen.
+Nichtbestehens einer Ehe oder einer eingetragenen Partnerschaft, die
+Trennung, Scheidung oder Ungültigerklärung einer Ehe, die Trennung,
+Auflösung oder Ungültigerklärung einer eingetragenen Partnerschaft,
+die Feststellung des Bestehens oder Nichtbestehens eines Eltern- und
+Kindesverhältnisses, die Anfechtung der Vaterschaftsvermutung, die
+gerichtliche Entziehung oder Wiederherstellung der elterlichen Sorge,
+die Anfechtung der Anerkennung, die Feststellung der Vaterschaft
+(Vaterschaftsklage), die gerichtliche Entmündigung, die Beschränkung
+der Handlungsfähigkeit, die Aufhebung dieser beiden Massregeln oder
+die Verschollenerklärung bezwecken, kann ein Staatsanwalt der Gerichtsverhandlung beiwohnen und ist berechtigt, Anträge zu stellen,
+die Aufnahme von Beweisen zu beantragen, Fragen an die Parteien
+und Zeugen zu richten und Appellation zu ergreifen. Zu diesem Behuf
+ist ihm Gelegenheit zur Akteneinsicht zu geben und sind ihm die Termine mitzuteilen.
 2
 
 18)
@@ -723,8 +730,8 @@ Schreiben der vertretenen Partei und andere Belege können nach Ermessen des Ger
 
 17)
 
-§ 27: Abs. 1 in der Fassung von Abschn. II., 1., des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000); Abs. 3 in der Fassung von § 250 des EG zum ZGB vom
-27. 4. 1911.
+§ 27: Abs. 1 in der Fassung von Abschn. II., 8., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01); Abs. 3 in der Fassung von § 250
+des EG zum ZGB vom 27. 4. 1911.
 18)
 § 27 Abs. 2 ist gegenstandslos; das Recht, wegen Ehebruchs Strafantrag zu stellen, stand gemäss Art. 214 Abs. 1 StGB dem beleidigten Ehegatten und nicht
 der Staatsanwaltschaft zu. Seit 1. 1. 1990 ist auch StGB 214 aufgehoben.
@@ -733,7 +740,7 @@ der Staatsanwaltschaft zu. Seit 1. 1. 1990 ist auch StGB 214 aufgehoben.
 seit 30. 6. 2002, SG. 291.100).
 
 11
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -826,7 +833,7 @@ dem an die Frist zu laufen beginnt, nicht mitgezählt.
 24)
 
 13
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -904,7 +911,7 @@ die Rechtshängigkeit.
 140.100); Abs. 4 beigefügt durch das letztgenannte EG.
 
 15
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -989,7 +996,7 @@ Bevollmächtigten aufzustellen, bei welchem alle auf diesen Prozess bezüglichen
 § 44 Abs. 1 in der Fassung des G vom 9. 11. 1972.
 
 17
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -1085,7 +1092,7 @@ nach Einreichung der schriftlichen Begründung.12)
 § 48 Abs. 2 hinzugefügt durch § 250 des EG zum ZGB vom 27. 4. 1911.
 
 19
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -1180,7 +1187,7 @@ ist.
 18)
 
 21
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -1261,7 +1268,7 @@ Das Protokoll dieser Verhandlung wird vom Gerichtsschreiber geführt und von den
 Berichtigung unterzeichnet und vom Präsidenten beglaubigt.
 
 23
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -1330,7 +1337,7 @@ noch in der Gerichtsverhandlung zulässig, kann aber allerdings dem
 Richter Veranlassung geben, bei Zuteilung der Kosten darauf Rücksicht zu nehmen.
 
 25
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -1416,7 +1423,7 @@ und nicht beantwortete erhebliche Tatsache sowie zu sonst nötiger Vervollständ
 § 86 aufgehoben durch G vom 16. 2. 1933.
 
 27
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -1493,7 +1500,7 @@ der Aussteller derselben eine in direkter Beziehung zu dem obschwebenden Rechtss
 und die Erheblichkeit ihres Inhalts.
 
 29
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -1572,7 +1579,7 @@ Partei oder befindet sie sich wegen doloser Entäusserung oder Vernichtung derse
 Inhalt als bewiesen angenommen.
 
 31
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -1591,19 +1598,37 @@ waren oder zur Mitteilung ihrer Wahrnehmungen jetzt unfähig sind.
 2
 Kinder können Zeugnis ablegen über alle Tatsachen, deren Erkenntnis ihrem Sinnes- und Denkvermögen möglich ist.
 3
-Wer bei einer Ehe- oder Familienberatung oder bei einer Stelle für
-Familienmediation für die Ehegatten tätig gewesen ist, kann weder
-Zeugnis ablegen noch Auskunftsperson sein.25a)
-§ 115. Als Zeugen können weder für noch wider einander abgehört
+Wer bei einer Ehe-, Partnerschafts- oder Familienberatung oder bei
+einer Stelle für Familienmediation für durch Ehe, Verlöbnis, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbundene
+Personen tätig gewesen ist, kann weder Zeugnis ablegen noch Auskunftsperson sein.26)
+§ 115.27) Als Zeugen können weder für noch wider einander abgehört
 werden:
 1. Verwandte in auf- und absteigender Linie;
-2. Ehegatten;
-3. Geschwister und deren Ehegatten.
+2. Ehegatten, Verlobte, eingetragene Partner und Personen, mit welchen eine faktische Lebensgemeinschaft geführt wird;
+3. Geschwister und deren Ehegatten, deren eingetragene Partner
+sowie die mit den Geschwistern eine faktische Lebensgemeinschaft führenden Personen.
 2
 Wenn aber das Gericht die Abhörung solcher Personen zur Aufklärung nötig erachtet, so können dieselben einvernommen und deren
-Aussagen mit gehöriger Vorsicht berücksichtigt werden.26)
+Aussagen mit gehöriger Vorsicht berücksichtigt werden.
+
+26)
+
+§ 114 Abs. 3 (beigefügt durch Abschn. II., 1., des GRB vom 8. 12. 1999) in der
+Fassung von Abschn. II., 8., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007;
+Ratschlag Nr. 05.1156.01).
+27)
+§ 115: Abs. 1 Ziff. 2 und 3 in der Fassung von Abschn. II., 8., des GRB vom
+18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01); Abs. 2 in der
+Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
+
+32
+
+Zivilprozessordnung
+
+221.100
+
 Recht zur Ablehnung des Zeugnisses
-§ 116.27) Das Zeugnis dürfen ablehnen:
+§ 116.28) Das Zeugnis dürfen ablehnen:
 1. diejenigen, welche durch dessen Ablegung zu ihrem Nachteil oder
 zu ihrer Schande aussagen müssten;
 2. Geistliche, Ärzte, Anwälte, Notare, der Beistand des Kindes gemäss Art. 146 ZGB sowie die Beauftragte/der Beauftragte für das
@@ -1613,26 +1638,7 @@ Natur nach geheim zu halten sind;
 3. Mitglieder sowie Schreiberinnen und Schreiber der Kantonalen
 Schlichtungsstelle für Diskriminierungsfragen über die vor der
 Schlichtungsstelle verhandelten Rechtsstreitigkeiten.
-
-25a)
-
-§ 114 Abs. 3 beigefügt durch Abschn. II., 1., des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
-§ 115 Abs. 2 in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
-27)
-§ 116: Abs. 1 Ziff. 2 in der Fassung von Abschn. II., 1., des GRB vom 8. 12. 1999
-(wirksam seit 1. 1. 2000); Abs. 1 Ziff. 3 beigefügt durch Abschn. IV des EG
-zum BG über die Gleichstellung von Frau und Mann vom 26. 6. 1996 (wirksam
-seit 1. 7. 1996, SG 140.100); Abs. 2 beigefügt durch GRB vom 14. 5. 2003 (wirksam seit 29. 6. 2003).
-26)
-
-32
-
-Zivilprozessordnung
-
-221.100
-
 2
-
 Die Aussagen über andere Berufsgeheimnisse kann das Gericht
 einer als Zeugin oder Zeuge geladenen Person erlassen, sofern diese
 ein besonderes berufliches Vertrauensverhältnis zur Verschwiegenheit
@@ -1654,6 +1660,22 @@ werden Zeugen in einer vom Gericht noch auferlegten Beweisantretung vorgeschlage
 dieselben in der mündlichen Gerichtsverhandlung bzw. in der Antwort
 auf die Beweisantretung anzubringen. Bietet er in letzterem Fall Gegenbeweis durch Zeugen an, so ist dem Hauptbeweisführer noch das
 Wort über deren Zulässigkeit zu gestatten.
+
+28)
+
+§ 116: Abs. 1 Ziff. 2 in der Fassung von Abschn. II., 1., des GRB vom 8. 12. 1999
+(wirksam seit 1. 1. 2000); Abs. 1 Ziff. 3 beigefügt durch Abschn. IV des EG zum
+BG über die Gleichstellung von Frau und Mann vom 26. 6. 1996 (wirksam seit
+1. 7. 1996, SG 140.100); Abs. 2 beigefügt durch GRB vom 14. 5. 2003 (wirksam
+seit 29. 6. 2003).
+
+33
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
 § 120. In der Regel hat das Gericht keine Zeugenabhörung vorzunehmen, bevor die dagegen erhobenen Einwendungen als unbegründet erfunden sind. Ausnahmsweise kann die Zeugenabhörung vorher
 stattfinden, wenn eine spätere Beibringung des Zeugen unmöglich
 oder erschwert wäre.
@@ -1668,15 +1690,7 @@ Der Präsident kann ausnahmsweise die Zeugen schon im Vorverfahren abhören; doc
 3
 Von mehreren Zeugen wird jeder einzeln in Abwesenheit der anderen vernommen, und etwaiger Verabredung der Zeugen unter sich
 oder mit den Parteien soll möglichst entgegengewirkt werden.
-33
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
 4
-
 Konfrontationen von Zeugen können von dem Gericht nach der Einzelabhörung ebenfalls angeordnet werden und im Notfall auch Gegenüberstellung von Parteien und Zeugen.
 § 123. Die Abhörung geschieht durch den Präsidenten, welcher den
 Zeugen nach Angabe des Namens und allfälliger weiterer in Betracht
@@ -1695,7 +1709,15 @@ Befragung der Zeugen
 Präsidenten über die durch ihn zu beweisenden erheblichen Tatsachen
 vernommen, und zwar insofern nötig über jede Tatsache mittelst einer
 besondern Frage. Der Zeuge hat sein Zeugnis frei und mündlich abzulegen, nicht aber nach schriftlicher Aufzeichnung bloss abzulesen.
+
+34
+
+Zivilprozessordnung
+
+221.100
+
 2
+
 Auf Anfrage des Präsidenten steht sodann auch den Richtern zu, an
 den Zeugen über erhebliche Punkte Fragen zu stellen.
 3
@@ -1708,13 +1730,6 @@ die Richtigkeit des Protokolls angehört und, falls sie begründet erfunden werd
 Vortrag der Parteien
 § 127. Findet die Zeugenabhörung nach der Duplik statt, so hat der
 Präsident den Parteien noch einen Vortrag darüber zu gestatten.
-
-34
-
-Zivilprozessordnung
-
-221.100
-
 Zeugnispflicht
 § 128. Die Ablegung von Zeugnissen ist eine jedermann obliegende
 Pflicht. Alle hier wohnhaften Personen, deren Einvernahme als Zeugen vom Richter erkannt worden ist, sind daher gehalten, zu diesem
@@ -1734,12 +1749,24 @@ Kosten und in eine Ordnungsbusse bis zu 50 Franken verfällt werden.
 Falls ein Zeuge auch zum zweiten Male ohne hinreichende vorherige
 Entschuldigung nicht erscheint, so ist er zu strafrichterlicher Ahndung
 zu verzeigen und kann auf Schadenersatz belangt werden. Das Gericht
-kann ihn auch zwangsweise vorführen lassen.28)
+kann ihn auch zwangsweise vorführen lassen.29)
 5
 Die Weigerung eines erschienenen Zeugen, auf die an ihn gestellten
 Fragen gehörig zu antworten oder seine Aussagen auf gesetzliche Art
 zu bekräftigen, kann vom Gericht dem Nichterscheinen gleichgestellt
 werden.
+
+29)
+
+§ 128 Abs. 4 in der Fassung des G vom 10. 3. 1966.
+
+35
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
 Abhörung auswärtiger Zeugen
 § 129. Sollen auswärts wohnende Zeugen abgehört werden und erscheinen dieselben nicht etwa freiwillig oder auf Weisung ihrer vorgesetzten Behörde zu diesem Behuf hier vor dem Richter, so muss die
 kompetente Behörde des Wohnorts jener Zeugen um deren Abhörung
@@ -1755,18 +1782,6 @@ haben, das Nötige gleich vom Richter aus angeordnet werden.
 Ist das Protokoll über die auswärts stattgehabte Zeugenabhörung
 eingelangt, so wird dasselbe durch den Gerichtspräsidenten den Parteien zur Einsicht gestellt und an einem folgenden Gerichtstag, wozu
 dieselben vorzuladen sind, vor Gericht verlesen, wobei alsdann die Bestimmungen des § 126 wieder in Anwendung kommen.
-
-28)
-
-§ 128 Abs. 4 in der Fassung des G vom 10. 3. 1966.
-
-35
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
 Abhörung kranker Zeugen
 § 130. Zeugen, die durch Krankheit oder körperliche Gebrechen
 oder andere Umstände am Erscheinen vor Gericht gehindert sind, können, wenn eine Verschiebung der Sache untunlich ist, durch ein Gerichtsmitglied und den Gerichtsschreiber einvernommen werden.
@@ -1782,6 +1797,13 @@ Geltendmachung von Einwendungen und allfälligen Vorschlag von
 Gegenfragen.
 § 134. Eine solche Zeugenabhörung findet vor Präsident und Gerichtsschreiber gemäss den Bestimmungen von den §§ 120ff. bzw. § 130
 statt. Das darüber aufgenommene Protokoll wird von der Gerichtsschreiberei aufbewahrt.
+
+36
+
+Zivilprozessordnung
+
+221.100
+
 § 135. Das Gericht kann dem Beweisführer, falls er in dem folgenden
 Rechtsstreit Kläger ist, eine Frist für Einbringung der Klage setzen,
 wenn die Gegenpartei es verlangt und ihr Begehren durch genügende
@@ -1795,13 +1817,6 @@ dem unbestrittenen, oder aus anderen Beweismitteln sich ergebenden
 Hergang der Sache, sowie auch der Zeugen Kenntnis vom Sachverhalt
 überhaupt. Demgemäss soll die Aussage eines einzigen Zeugen, wenn
 die Verhandlung Anhaltspunkte für das Gegenteil seiner Aussage bietet, keinen vollständigen Beweis bilden.
-
-36
-
-Zivilprozessordnung
-
-221.100
-
 Zeugenentschädigung
 § 138. Da die Ablegung eines Zeugnisses vor Gericht zu den allgemeinen Bürgerpflichten gehört, so haben hiefür nur ausnahmsweise
 Entschädigung anzusprechen:
@@ -1824,6 +1839,14 @@ ist.
 Jedoch sollen hiefür nur in wichtigen oder besonders zweifelhaften
 Fällen förmliche Eide, sonst aber Handgelübde an Eidesstatt auferlegt
 werden.
+
+37
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
 Zeit der Eidesleistung
 § 140. In appellabeln Fällen soll der auferlegte Eid oder das Handgelübde an Eidesstatt erst dann geleistet werden, wenn das betreffende
 Urteil in Rechtskraft erwachsen ist. Um Übereilung und Gewissensbeschwerung in so wichtiger Angelegenheit möglichst zu verhüten, soll
@@ -1835,14 +1858,6 @@ Vorladung der Gegenpartei
 Handgelübdes wird auch der Gegenpartei vorgeboten, ohne dass indessen ihr Nichterscheinen die Leistung des Eides oder Gelübdes hindern oder aufhalten soll. Die Gegenpartei kann inzwischen dem zum
 Eid oder Handgelübde durch Urteil verpflichteten Gegner die wirkliche Leistung desselben durch die Erklärung, dass sie darauf verzichte,
 nachlassen.
-
-37
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
 Eidesleistung
 § 142. Vor dem für die Leistung eines förmlichen Eides angesetzten
 Gerichtstag hat der Präsident den Eidespflichtigen über die Wichtigkeit des Eides und die Folgen des Meineides zu belehren oder kann ihn
@@ -1865,6 +1880,13 @@ Worte: Ihr werdet mit Handgelübd an Eidesstatt angeloben, dass etc.,
 vor, worauf die betreffende Partei mit einem lauten und vernehmlichen
 «Ja» zu antworten und dem Gerichtspräsidenten den Handschlag zu
 leisten hat.
+
+38
+
+Zivilprozessordnung
+
+221.100
+
 Eid von Korporationen
 § 144. Bei Parteien, die aus mehreren Personen bestehen, sowie bei
 Korporationen, steht es dem Gerichte zu, eine oder mehrere Personen
@@ -1884,12 +1906,6 @@ ist.
 Dagegen ist in allen Fällen unstatthaft, sich für Ableistung von Eiden
 oder Handgelübden durch andere Personen vertreten zu lassen.
 
-38
-
-Zivilprozessordnung
-
-221.100
-
 VII. Richterliche Tätigkeit zur Erforschung des Sachverhalts
 
 Anordnung weiterer Untersuchung
@@ -1907,7 +1923,16 @@ Augenschein
 Stelle für den Entscheid des Streites erforderlich ist, kann das Gericht
 einen Augenschein entweder in seiner Gesamtheit oder durch einen
 Ausschuss aus seiner Mitte nebst dem Gerichtsschreiber vornehmen.
+
+39
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
 2
+
 Die Parteien sind zu dem Augenschein vorzuladen, um die nötigen
 Erläuterungen zu erteilen. Nach Ermessen des Gerichts können dabei
 auch Zeugen oder Sachverständige an Ort und Stelle vernommen werden.
@@ -1929,13 +1954,6 @@ damit diese in einer Frist, welche der Präsident auf einen bis drei Tage
 vom Empfang der Anzeige an festzusetzen hat, ihre allfälligen Einwendungen gegen dieselben dem Präsidenten eingeben können, welcher
 darüber endgültig entscheidet. Auch steht den Parteien offen, vor der
 Instruktion dem Präsidenten bestimmte Fragen vorzuschlagen.
-39
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
 § 151. Bei Ernennung von Sachverständigen ist darauf zu sehen, dass
 dieselben mit den Parteien nicht nahe verwandt oder eng befreundet,
 noch überhaupt bei der betreffenden Sache beteiligt seien. Die Ernannten müssen der richterlichen Aufforderung Folge leisten und
@@ -1949,7 +1967,15 @@ kann ihr persönliches Erscheinen verfügt werden.
 2
 Den Parteien steht offen, nach Mitteilung des schriftlichen oder Anhörung des mündlichen Expertenbefundes, wozu ihnen vorzubieten ist,
 diesen Befund an den Schranken zu erörtern.
+
+40
+
+Zivilprozessordnung
+
+221.100
+
 3
+
 Präsident oder Gericht können aus genügenden Gründen auch eine
 wiederholte Untersuchung durch dieselben oder andere Sachverständige anordnen. Im allgemeinen bleibt die Würdigung der Gutachten
 von Sachverständigen dem Gerichte stets vorbehalten.
@@ -1960,7 +1986,7 @@ endgültig bestraft werden.
 Zeitversäumnis, je nach Beschaffenheit der Sache, eine mässige Entschädigung zuerkannt und über die daherigen Auslagen zugleich mit
 den Gerichtskosten entschieden werden.
 Körperliche Untersuchung
-§ 155a.29) Es kann eine Blutprobe oder eine andere körperliche Untersuchung angeordnet werden.
+§ 155a.30) Es kann eine Blutprobe oder eine andere körperliche Untersuchung angeordnet werden.
 2
 Jeder hat sich der Untersuchung zu unterziehen, es sei denn, er dürfe
 als Zeuge das Zeugnis verweigern oder es könnten ihm daraus erhebliche Nachteile für Körper oder Gesundheit entstehen. Der Präsident
@@ -1969,17 +1995,6 @@ kann Bestrafung wegen Ungehorsams androhen und zwangsweise Vorführung anordnen.
 Gegen Entscheide des Präsidenten kann innert zehn Tagen die Kammer angerufen werden. Kammerentscheide werden nach Anhören der
 Beteiligten gefällt und unterliegen der Beschwerde an den Ausschuss
 des Appellationsgerichts gemäss § 242.
-
-29)
-
-40
-
-§ 155a mit Titel eingefügt durch G vom 10. 3. 1966.
-
-Zivilprozessordnung
-
-221.100
-
 Vorsorglicher Augenschein und Expertise
 § 156. Schon vor wirklich anhängigem Prozess kann auf Antrag einer
 Partei vom Präsidenten vorsorglicher Augenschein oder vorsorgliche
@@ -1994,7 +2009,20 @@ Gegenständen festzustellen.
 Solche Verbalprozesse, welche von den beteiligten Parteien durch
 zwei oder mehrere gemeinschaftlich ernannte Sachverständige aufgenommen werden, haben die Beweiskraft eines Kompromisses in allen
 von den Experten einhellig begutachteten Tatumständen.
+
+30)
+
+§ 155a mit Titel eingefügt durch G vom 10. 3. 1966.
+
+41
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
 3
+
 Der instrumentierende Notar hat den Experten das Handgelübde
 auf unparteiische Ausübung ihrer Funktion abzunehmen.
 4
@@ -2015,13 +2043,6 @@ Präsident, bzw. das Gericht, wenn sie dies für angemessen erachten,
 den Parteien ganz oder auszugsweise mitteilen und ihnen in diesem
 Falle vor Fällung des Urteils noch einen Vortrag darüber gestatten.
 
-41
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
 VIII. Das Endurteil
 
 Inhalt des Urteils
@@ -2031,7 +2052,7 @@ verfällt sei und aufgrund welchen Tatbestandes und welcher rechtlichen Motive d
 2
 Umfangreiche Scheidungskonventionen dürfen mit entsprechendem
 Hinweis im Dispositiv als Anhang zum Urteil aufgenommen werden.
-In diesem Falle ist auch der Anhang entsprechend dem Urteil zu datieren und vom Gericht zu unterzeichnen.30)
+In diesem Falle ist auch der Anhang entsprechend dem Urteil zu datieren und vom Gericht zu unterzeichnen.31)
 Bedingtes Urteil
 § 160. Ein Endurteil kann auch bedingt erlassen werden in der Weise,
 dass eine Partei abgewiesen oder verurteilt wird, falls sie nicht binnen
@@ -2039,12 +2060,23 @@ einer ihr festzusetzenden Frist einen im Urteil anzugebenden Beweis
 beibringe oder antrete.
 2
 In diesem Fall gelten für die Beweisantretung und die Beweisverhandlung die Bestimmungen der §§ 95ff.
+31)
+
+42
+
+§ 159 Abs. 2 beigefügt durch Abschn. II., 1., des GRB vom 8. 12. 1999 (wirksam
+seit 1. 1. 2000).
+
+Zivilprozessordnung
+
+221.100
+
 § 161. Die Auferlegung eines Eides oder Handgelübdes an eine Partei (§ 139) hat stets so zu geschehen, dass das Urteil zum voraus die im
 Fall der Leistung oder Nichtleistung eintretenden Folgen festsetzt.
 Ausstellung des Entscheides
 § 162. Wenn gegen sofortige Fassung des Entscheides Bedenken obwalten oder die Zeit dazu mangelt, kann derselbe auf eine folgende Sitzung in Bedacht genommen oder ausgestellt werden.
-Eröffnung des Urteils31)
-§ 163.31) Das Gericht entscheidet, ob die Eröffnung mit mündlicher
+Eröffnung des Urteils32)
+§ 163.32) Das Gericht entscheidet, ob die Eröffnung mit mündlicher
 Begründung im Anschluss an die Verhandlung und Beratung oder
 nachträglich mit schriftlicher Begründung erfolgt.
 2
@@ -2054,24 +2086,9 @@ Nach eingelegter Appellation wird die schriftliche Begründung des
 mündlichen Urteils nachgeholt.
 Vorladung zur Publikation
 § 164. Zu der Eröffnung des Urteils in späterer Sitzung ist den Parteien von Amts wegen vorzubieten.
-
-30)
-
-§ 159 Abs. 2 beigefügt durch Abschn. II., 1., des GRB vom 8. 12. 1999 (wirksam
-seit 1. 1. 2000).
-31)
-§ 163 samt Titel in der Fassung des GRB vom 26. 6. 1996 (wirksam seit 1. 1.
-1997).
-
-42
-
-Zivilprozessordnung
-
-221.100
-
 § 165. Sowohl in diesem Fall als im Fall sofortiger Eröffnung (§ 163)
 gilt das Urteil als den Parteien mitgeteilt, auch wenn sie bei der Eröffnung nicht anwesend waren, sofern nur festgestellt ist, dass sie oder ihre
-Vertreter zu der betreffenden Sitzung vorgeladen waren.32)
+Vertreter zu der betreffenden Sitzung vorgeladen waren.33)
 Ausbleiben einer Partei
 § 166. Ist eine Partei zu der Verhandlung über die Streitsache oder zu
 einem Beweisverfahren nicht vor Gericht erschienen, so ist sie aller
@@ -2080,6 +2097,21 @@ Einreden gegen das gegnerischerseits Vorgebrachte oder das Beweisergebnis verlus
 Für dieses Urteil muss aber immerhin das vorliegende Aktenmaterial mit Einschluss des von der nicht erschienenen Partei Beigebrachten die Grundlage bilden, so dass der Nichterschienene nur soweit abgewiesen oder verurteilt werden kann, als nicht aus den Akten die
 Rechtmässigkeit seines Anspruchs oder seiner Bestreitung ersichtlich
 ist.
+
+32)
+
+§ 163 samt Titel in der Fassung des GRB vom 26. 6. 1996 (wirksam seit 1. 1.
+1997).
+33)
+Vgl. Art. 51 Abs. 1 lit. d und Abs. 2 des BG über die Organisation der Bundesrechtspflege vom 16. 12. 1943.
+
+43
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
 § 167. Erscheint eine Partei nicht zur Ableistung eines ihr auferlegten Eides oder Handgelübdes, so wird dies zu Protokoll genommen und
 treten die in § 161 für den Fall der Nichtleistung festgesetzten Folgen
 ein.
@@ -2091,18 +2123,6 @@ Prozesskosten
 § 169. Jedes Endurteil, ein bedingtes wie ein unbedingtes, soll auch
 über die Prozesskosten entscheiden, soweit nicht im Lauf des Prozesses
 durch Zwischenurteile bereits über einzelne verfügt worden ist.
-
-32)
-
-Vgl. Art. 51 Abs. 1 lit. d und Abs. 2 des BG über die Organisation der Bundesrechtspflege vom 16. 12. 1943.
-
-43
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
 Ordentliche Prozesskosten
 § 170. In der Regel ist die unterliegende Partei in die Bezahlung der
 ergangenen ordentlichen Prozesskosten zu verfällen, d. h. der sämtlichen für Verrichtungen des Gerichts und seiner Beamten zu zahlenden
@@ -2110,7 +2130,7 @@ Sporteln und der durch Einholung von Berichten, Expertenuntersuchungen, Augensch
 2
 In Scheidungsverfahren werden die ordentlichen Prozesskosten nach
 Massgabe der Leistungsfähigkeit der Parteien verlegt, soweit diese
-keine abweichende Regelung in einer Vereinbarung getroffen haben.33)
+keine abweichende Regelung in einer Vereinbarung getroffen haben.34)
 § 171. Wenn in einem Urteile die Parteien teilweise verfällt oder abgewiesen werden oder wenn die Streitsache nach Ermessen des Gerichts derart ist, dass die unterliegende Partei in guten Treuen zur Führung des Prozesses veranlasst war, so kann das Gericht die ordentlichen
 Kosten zur Hälfte oder in anderem billigen Verhältnis zwischen den
 Parteien teilen.
@@ -2118,34 +2138,30 @@ Parteien teilen.
 In gleicher Weise kann verfahren werden, wenn der Prozess durch
 Verschleppung seitens der siegenden Partei Mehrkosten verursacht
 hat.
+
+34)
+
+44
+
+§ 170 Abs. 2 beigefügt durch Abschn. II., 1., des GRB vom 8. 12. 1999 (wirksam
+seit 1. 1. 2000).
+
+Zivilprozessordnung
+
+221.100
+
 Ausserordentliche Prozesskosten
 § 172. Der unterliegenden Partei kann je nach dem Mass, in welchem
 sie im Unrecht erscheint, das Urteil noch die Bezahlung einer in fester
 Summe anzugebenden Entschädigung an die Gegenpartei für allfällige
 Anwaltskosten oder auch die volle Bezahlung dieser Anwaltskosten
 auflegen (ausserordentliche Prozesskosten).
-Kosten bei neuer Antwortfrist34)
-§ 172a.35) Dem Beklagten, welcher gemäss § 55 eine neue Frist verlangt hat, sind ohne Rücksicht auf den Ausgang des Prozesses sämtliche
+Kosten bei neuer Antwortfrist35)
+§ 172a.36) Dem Beklagten, welcher gemäss § 55 eine neue Frist verlangt hat, sind ohne Rücksicht auf den Ausgang des Prozesses sämtliche
 durch seine Säumnis entstandenen ordentlichen und ausserordentlichen Kosten, mindestens aber ein Fünftel der Urteilsgebühr und ein
 Fünftel der der Gegenpartei erwachsenen Vertretungskosten aufzuerlegen.
-
-33)
-
-§ 170 Abs. 2 beigefügt durch Abschn. II., 1., des GRB vom 8. 12. 1999 (wirksam
-seit 1. 1. 2000).
-34)
-Titel ist nicht Bestandteil des Gesetzestextes.
-35)
-§ 172a eingefügt durch G vom 16. 2. 1933.
-
-44
-
-Zivilprozessordnung
-
-221.100
-
 Kostenerlass
-§ 173.36) Parteien, welche unvermögend sind, die Prozesskosten zu
+§ 173.37) Parteien, welche unvermögend sind, die Prozesskosten zu
 bestreiten, können beim Präsidenten um Befreiung von den Prozesskosten einkommen. Der Präsident wird diesem Gesuche entsprechen, insofern die Armut des Gesuchstellers glaubhaft gemacht wird und seine
 Sache nicht von vornherein als eine trölerische erscheint. Kostenerlass
 kann auch nur für die einen bestimmten Betrag übersteigenden Gerichts- und Anwaltskosten bewilligt werden. Vor der Bewilligung des
@@ -2156,7 +2172,24 @@ Während des Prozesses ist das Gesuch um Bewilligung des Kostenerlasses nur noch
 seine Vermögenslage seit Beginn des Prozesses erheblich verändert
 hat. Die Bewilligung des Kostenerlasses kann entzogen werden, wenn
 es sich ergibt, dass die Voraussetzung dazu nicht oder nicht mehr vorhanden ist.
-§ 174.37) Die Partei, welche Kostenerlass geniesst, ist von der Erlegung der Prozesskosten und der Kautionsleistung für Kosten des Beklagten (§ 44) befreit. Falls sie im Prozess unterliegt, können von ihr, soweit Kostenerlass bewilligt ist, weder Gerichtskosten noch ausserordenliche Kosten gefordert werden; falls sie dagegen obsiegt und dadurch soviel erlangt, um die ihr allfällig obliegenden Kosten bestreiten
+
+35)
+
+Titel ist nicht Bestandteil des Gesetzestextes.
+§ 172a eingefügt durch G vom 16. 2. 1933.
+37)
+§§ 173 und 174 in der Fassung des GRB vom 28. 6. 1984 (wirksam seit 12. 8.
+1984).
+36)
+
+45
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
+§ 174.38) Die Partei, welche Kostenerlass geniesst, ist von der Erlegung der Prozesskosten und der Kautionsleistung für Kosten des Beklagten (§ 44) befreit. Falls sie im Prozess unterliegt, können von ihr, soweit Kostenerlass bewilligt ist, weder Gerichtskosten noch ausserordenliche Kosten gefordert werden; falls sie dagegen obsiegt und dadurch soviel erlangt, um die ihr allfällig obliegenden Kosten bestreiten
 zu können, kann sie zu deren Bezahlung angehalten werden. Wird der
 Partei, welche Kostenerlass geniesst, kein angemessener Ersatz ihrer
 ausserordentlichen Kosten zugesprochen oder können diese Kosten
@@ -2171,56 +2204,24 @@ und belegt spätestens in der Hauptverhandlung zu stellen.
 3
 Auf ihr Begehren ordnet der Präsident der Partei, welche Kostenerlass geniesst, falls sie dessen bedarf, einen Advokaten bei, welcher
 den Prozess als Armenanwalt für sie zu führen hat.
-
-36)
-
-§§ 173 und 174 in der Fassung des GRB vom 28. 6. 1984 (wirksam seit 12. 8.
-1984).
-37)
-§ 174: Siehe Fussnote 36.
-
-45
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
 Moderation
-§ 175.37a) Glaubt eine Partei, dass Ansätze der Gerichtskosten in einer
+§ 175.39) Glaubt eine Partei, dass Ansätze der Gerichtskosten in einer
 Prozesssache zu hoch seien, kann sie sich an den hiefür bestellten Gerichtsausschuss wenden, welcher nach schriftlicher Einvernahme der
 Parteien entscheiden und erforderlichenfalls die Rechnung ermässigen
 wird.
 Gesuch um Aufhebung eines Kontumazurteils
-§ 176.38) Gegenüber einem Urteil kann eine Partei, die zur Gerichtsverhandlung nicht erschienen ist, Wiedereinsetzung in den vorigen
+§ 176.40) Gegenüber einem Urteil kann eine Partei, die zur Gerichtsverhandlung nicht erschienen ist, Wiedereinsetzung in den vorigen
 Stand verlangen, wenn die Voraussetzungen von § 34b erfüllt sind.
 Wird das Begehren von einem Beklagten gestellt, der auch die Klagbeantwortung unterlassen hatte, so muss er auch diese Unterlassung gemäss § 34b rechtfertigen.
-2
-Das Gesuch muss innert zehn Tagen, nachdem die Partei von dem
-Urteil Kenntnis erhalten hat, bei dem Gerichte eingereicht werden,
-welches das Urteil erlassen hat. Es wird der Gegenpartei zu schriftlicher Vernehmlassung mitgeteilt. Das Gericht entscheidet darüber
-ohne mündliche Verhandlung.
-3
-Nach Verfluss von fünf Jahren seit Erlass des Urteils ist ein Aufhebungsgesuch nicht mehr zulässig.
-§ 177.39) Erweist sich das Wiedereinsetzungsbegehren als begründet,
-so wird das Urteil aufgehoben und im übrigen nach § 34b verfahren.
-Die Entscheide über die Aufhebung des Urteils unterliegen keiner Appellation.
-§ 178.40) Ein Wiedereinsetzungsbegehren hindert die Exekution des
-Urteils nicht, insofern nicht der Präsident ihre Einstellung verfügt.
-§§ 179–182.41)
 
-37a)
+38)
 
+§ 174: Siehe Fussnote 37.
 § 175 in der Fassung von § 29 des Advokaturgesetzes vom 15. 5. 2002 (wirksam
 seit 30. 6. 2002, SG 291.100).
+40)
 §§ 176–178 in der Fassung des G vom 16. 2. 1933.
 39)
-§ 177: Siehe Fussnote 38.
-40)
-§ 178: Siehe Fussnote 38.
-41)
-§§ 179–182 aufgehoben durch G vom 16. 2. 1933.
-38)
 
 46
 
@@ -2228,23 +2229,62 @@ Zivilprozessordnung
 
 221.100
 
-Zweiter Titel: Besondere Prozedurformen
-I. Eherecht, Eltern- und Kindesrecht, Vormundschaftsrecht42)
+2
 
-§ 183.43) Soweit nicht die nachfolgenden Modifikationen eintreten,
+Das Gesuch muss innert zehn Tagen, nachdem die Partei von dem
+Urteil Kenntnis erhalten hat, bei dem Gerichte eingereicht werden,
+welches das Urteil erlassen hat. Es wird der Gegenpartei zu schriftlicher Vernehmlassung mitgeteilt. Das Gericht entscheidet darüber
+ohne mündliche Verhandlung.
+3
+Nach Verfluss von fünf Jahren seit Erlass des Urteils ist ein Aufhebungsgesuch nicht mehr zulässig.
+§ 177.41) Erweist sich das Wiedereinsetzungsbegehren als begründet,
+so wird das Urteil aufgehoben und im übrigen nach § 34b verfahren.
+Die Entscheide über die Aufhebung des Urteils unterliegen keiner Appellation.
+§ 178.42) Ein Wiedereinsetzungsbegehren hindert die Exekution des
+Urteils nicht, insofern nicht der Präsident ihre Einstellung verfügt.
+§§ 179–182.43)
+
+Zweiter Titel: Besondere Prozedurformen
+I. Eherecht, Eltern- und Kindesrecht, Vormundschaftsrecht44)
+
+§ 183.45) Soweit nicht die nachfolgenden Modifikationen eintreten,
 gelten die im vorigen Titel aufgestellten Bestimmungen auch für Streitigkeiten, welche bezwecken: Trennung, Scheidung, Ungültigerklärung
-einer Ehe, Feststellung des Bestehens oder Nichtbestehens einer Ehe
-oder eines Eltern- und Kindesverhältnisses, Feststellung des Kindesverhältnisses zum Vater, Anfechtung der Vermutung der Vaterschaft
-und der Anerkennung, Entmündigung, Beschränkung der Handlungsfähigkeit, Aufhebung dieser beiden Massregeln, Verschollenerklärung.
+einer Ehe, Trennung, Auflösung, Ungültigerklärung einer eingetragenen Partnerschaft, Feststellung des Bestehens oder Nichtbestehens
+einer Ehe, einer eingetragenen Partnerschaft oder eines Eltern- und
+Kindesverhältnisses, Feststellung des Kindesverhältnisses zum Vater,
+Anfechtung der Vermutung der Vaterschaft und der Anerkennung,
+Entmündigung, Beschränkung der Handlungsfähigkeit, Aufhebung
+dieser beiden Massregeln, Verschollenerklärung.
+
+41)
+
+§ 177: Siehe Fussnote 40.
+§ 178: Siehe Fussnote 40.
+§§ 179–182 aufgehoben durch G vom 16. 2. 1933.
+44)
+Überschrift in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
+45)
+§ 183 in der Fassung von Abschn. II., 8., des GRB vom 18. 10. 2006 (wirksam
+seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+42)
+43)
+
+47
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
 Mündliche Verhandlung
 § 184. In kleineren sowie in einfachen oder dringlichen Fällen darf
 der Präsident die schriftliche Abfassung der Klage erlassen und die
-Sache sofort zur mündlichen Verhandlung weisen.44)
+Sache sofort zur mündlichen Verhandlung weisen.46)
 2
 Sämtliche Streitigkeiten über die Unterhaltspflicht der Eltern sowie
 über die Unterstützungspflicht der Verwandten werden in der Regel im
 mündlichen Verfahren entschieden; der prozessleitende Gerichtspräsident kann jedoch in komplizierten Verfahren einen Schriftenwechsel
-anordnen.45)
+anordnen.47)
 Versöhnungsversuch
 § 185. Der Präsident wird in allen Fällen, wo er es passend findet, die
 Parteien zu versöhnen suchen und kann dies in jedem Stadium des Prozesses tun.
@@ -2253,34 +2293,33 @@ Persönliches Erscheinen
 Vorführung zum zweiten Mal vorladen oder polizeilich vorführen lassen.
 § 187. Erscheint eine Partei an dem zur Verhandlung angesetzten
 Tage nicht vor Gericht, so kann dieses, falls ihm ihre Abhörung wünschenswert erscheint, die Verhandlung auf eine folgende Sitzung verschieben, zu welcher die säumige Partei nochmals vorzuladen und nötigenfalls polizeilich beizubringen ist.
-
-42)
-
-Überschrift in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
-§ 183 in der Fassung des G vom 15. 9. 1977.
-44)
-§ 184 Abs. 1 in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
-45)
-§ 184 Abs. 2 beigefügt durch G vom 15. 9. 1977.
-43)
-
-47
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
 Zugeständnis
 § 188. Das Gericht ist an die Zugeständnisse der Parteien nicht gebunden, sondern kann auch solchen Zugeständnissen gegenüber amtliche Erkundigungen einziehen und Fragen an Parteien und Zeugen
 richten.
-Vaterschaftsklage46)
-§ 189.47) Wird die Vaterschaftsklage während der Schwangerschaft
+Vaterschaftsklage48)
+§ 189.49) Wird die Vaterschaftsklage während der Schwangerschaft
 angehoben, so hat das Gericht, wenn vor Eintritt der Niederkunft keine
 ausreichende Sicherheit über die Vaterschaft zu gewinnen ist, auf Antrag des Beklagten oder von Amts wegen die Verhandlung bis zu jenem
 Zeitpunkt auszustellen.
+
+46)
+
+§ 184 Abs. 1 in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
+§ 184 Abs. 2 beigefügt durch G vom 15. 9. 1977.
+48)
+Titel in der Fassung des G vom 15. 9. 1977.
+49)
+§ 189 in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
+47)
+
+48
+
+Zivilprozessordnung
+
+221.100
+
 Scheidung und Trennung auf gemeinsames Begehren
-§ 190.48) Das gemeinsame Begehren ist schriftlich, von beiden Ehegatten unterzeichnet einzureichen.
+§ 190.50) Das gemeinsame Begehren ist schriftlich, von beiden Ehegatten unterzeichnet einzureichen.
 2
 Der Präsident prüft das Begehren und fordert die Parteien vor deren
 Anhörung zur Einreichung fehlender Unterlagen oder zur Ergänzung
@@ -2298,28 +2337,10 @@ Liegen die Voraussetzungen für eine Scheidung auf gemeinsames
 Begehren nicht vor, so weist der Präsident das Begehren mit einem der
 Appellation unterliegenden bedingten Endurteil ab und setzt den Parteien Frist, um das Scheidungsbegehren durch eine Klage zu ersetzen.
 Nach unbenutztem Ablauf der Frist wird das Scheidungsbegehren definitiv abgewiesen.
-§ 191.49) Zur Anhörung haben die Ehegatten persönlich zu erscheinen. Sie können sich durch einen Anwalt begleiten lassen. Die Begleitung durch eine andere Vertrauensperson ist möglich; diese kann jedoch auf Anordnung des Präsidenten ausgeschlossen werden.
-
-46)
-
-Titel in der Fassung des G vom 15. 9. 1977.
-§ 189 in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
-§§ 190 samt Titel, 191 und 192 samt Titel in der Fassung des Abschn. II., 1., des
-GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
-49)
-§ 191: Siehe Fussnote 48.
-47)
-48)
-
-48
-
-Zivilprozessordnung
-
-221.100
-
+§ 191.51) Zur Anhörung haben die Ehegatten persönlich zu erscheinen. Sie können sich durch einen Anwalt begleiten lassen. Die Begleitung durch eine andere Vertrauensperson ist möglich; diese kann jedoch auf Anordnung des Präsidenten ausgeschlossen werden.
 Neue Tatsachen und Beweismittel, Klagänderung bei Verfahren
 betreffend Trennung oder Scheidung
-§ 192.50) Neue Tatsachen und Beweismittel können bis zum dritten
+§ 192.52) Neue Tatsachen und Beweismittel können bis zum dritten
 Tage vor der Hauptverhandlung vorgebracht werden. Binnen gleicher
 Frist können neue Rechtsbegehren gestellt werden, sofern sie durch
 neue Tatsachen oder Beweismittel veranlasst worden sind.
@@ -2328,41 +2349,37 @@ Die dadurch entstehenden Kosten können unabhängig vom Ausgang
 des Verfahrens derjenigen Partei, welche neue Tatsachen oder Beweismittel geltend macht, auferlegt werden; diese kann zu einem entsprechenden Kostenvorschuss verhalten werden.
 3
 Im übrigen bleibt das allgemeine Novenrecht gemäss § 81 ZPO vorbehalten.
-§§ 193–196.51)
-
-II. In Wechselsachen
-
-Klageerhebung
-§ 197. Wenn ein Wechselverpflichteter, gegen den das schnelle Wechselrecht52) zur Anwendung gelangt ist, den Wechselbetrag hinterlegt,
-bzw. eine von dem Zivilgerichtspräsidenten als genügend erachtete Sicherheit geleistet hat, so hat der Wechselinhaber die Klage auf Zahlung
-oder Sicherstellung, unter Einlegung sämtlicher zur Begründung des
-Anspruchs dienenden Urkunden, längstens innerhalb acht Tagen53) bei
-dem Zivilgerichtspräsidenten einzureichen (vgl. Gesetz über Betreibung §§ 89 und 9054)).
+§§ 193–196.53)
 
 50)
 
-§ 192 samt Titel: Siehe Fussnote 48.
-§§ 193–196 aufgehoben durch § 250 des EG zum ZGB vom 27. 4. 1911.
+§§ 190 samt Titel, 191 und 192 samt Titel in der Fassung des Abschn. II., 1., des
+GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+§ 191: Siehe Fussnote 50.
 52)
-Das sogenannte schnelle Wechselrecht war das kantonale beschleunigte Betreibungsverfahren bei Wechselforderungen. Siehe jetzt die Wechselbetreibung gemäss Art. 177ff. des BG über Schuldbetreibung und Konkurs vom
-11. 4. 1889.
+§ 192 samt Titel: Siehe Fussnote 50.
 53)
-Jetzt innerhalb zehn Tagen gemäss Art. 184 Abs. 2 des BG über Schuldbetreibung und Konkurs vom 11. 4. 1889.
-54)
-Das G über Betreibung und Konkurs vom 8. 2. 1875 ist durch das EG zum BG
-über Schuldbetreibung und Konkurs vom 22. 6. 1891 aufgehoben worden.
+§§ 193–196 aufgehoben durch § 250 des EG zum ZGB vom 27. 4. 1911.
 51)
 
 49
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
 Zivilprozess
 
+II. In Wechselsachen
+
+Klageerhebung
+§ 197. Wenn ein Wechselverpflichteter, gegen den das schnelle Wechselrecht54) zur Anwendung gelangt ist, den Wechselbetrag hinterlegt,
+bzw. eine von dem Zivilgerichtspräsidenten als genügend erachtete Sicherheit geleistet hat, so hat der Wechselinhaber die Klage auf Zahlung
+oder Sicherstellung, unter Einlegung sämtlicher zur Begründung des
+Anspruchs dienenden Urkunden, längstens innerhalb acht Tagen55) bei
+dem Zivilgerichtspräsidenten einzureichen (vgl. Gesetz über Betreibung §§ 89 und 9056)).
 Verfügung auf die Klage
 § 198. In diesem Fall, sowie wenn ohne vorgängige Androhung des
-schnellen Wechselrechts55) der Wechselinhaber die Klage erhebt, teilt
+schnellen Wechselrechts57) der Wechselinhaber die Klage erhebt, teilt
 der Präsident die Klage dem Beklagten mit und gibt ihm eine kurze
 Frist zur schriftlichen Klagbeantwortung; zugleich setzt er, womöglich
 auf den nächsten Gerichtstag oder spätestens auf die darauf folgende
@@ -2376,7 +2393,30 @@ Gerichtsverhandlung
 vorbehalten, die Parteiverhandlungen nebst der Beweisführung zu
 Ende gebracht werden.
 Einreden
-§ 200.56) Widerklagen dürfen nicht stattfinden.
+§ 200.58) Widerklagen dürfen nicht stattfinden.
+
+54)
+
+Das sogenannte schnelle Wechselrecht war das kantonale beschleunigte Betreibungsverfahren bei Wechselforderungen. Siehe jetzt die Wechselbetreibung gemäss Art. 177ff. des BG über Schuldbetreibung und Konkurs vom
+11. 4. 1889.
+55)
+Jetzt innerhalb zehn Tagen gemäss Art. 184 Abs. 2 des BG über Schuldbetreibung und Konkurs vom 11. 4. 1889.
+56)
+Das G über Betreibung und Konkurs vom 8. 2. 1875 ist durch das EG zum BG
+über Schuldbetreibung und Konkurs vom 22. 6. 1891 aufgehoben worden.
+57)
+§ 198: Siehe Fussnote 54.
+58)
+§ 200 bestand ursprünglich aus 3 Absätzen; die beiden ersten Absätze sind
+durch das inzwischen dahingefallene G betreffend Einführung des BG über
+das Obligationenrecht vom 26. 6. 1882 aufgehoben worden.
+
+50
+
+Zivilprozessordnung
+
+221.100
+
 Urteil
 § 201. Das Urteil ist womöglich unmittelbar nach den Parteiverhandlungen und der Beweisführung zu fällen und alsdann wenigstens im
 Dispositiv im nämlichen Termin zu eröffnen.
@@ -2387,30 +2427,10 @@ bzw. er von der gegebenen Sicherheit zu entbinden.
 Wird der Beklagte verurteilt, so ist dem Kläger, sobald das Urteil
 Rechtskraft erlangt hat, die deponierte Summe zu behändigen, bzw.
 bleibt ihm die vom Beklagten bestellte Sicherheit verhaftet. Insofern
-nach dem Gesetz über Betreibung §8957) nicht deponiert wurde, ist dem
+nach dem Gesetz über Betreibung § 8959) nicht deponiert wurde, ist dem
 Beklagten aufzugeben, sofort den Kläger zu befriedigen, widrigenfalls
-es dem letzteren zusteht, sofort das schnelle Wechselrecht58) gegen den
+es dem letzteren zusteht, sofort das schnelle Wechselrecht60) gegen den
 säumigen Verurteilten nachzusuchen.
-
-55)
-
-§ 198: Siehe Fussnote 52.
-§ 200 bestand ursprünglich aus 3 Absätzen; die beiden ersten Absätze sind
-durch das inzwischen dahingefallene G betreffend Einführung des BG über
-das Obligationenrecht vom 26. 6. 1882 aufgehoben worden.
-57)
-Siehe jetzt Art. 182 des BG über Schuldbetreibung und Konkurs vom 11. 4.
-1889.
-58)
-Siehe Fussnote 52.
-56)
-
-50
-
-Zivilprozessordnung
-
-221.100
-
 Rechtsmittel
 § 202. Gegen das Urteil finden die überhaupt zulässigen Rechtsmittel mit den in den §§ 224, 228 und 233 angegebenen Modifikationen
 statt.
@@ -2424,50 +2444,41 @@ so kann der Wechselinhaber ein den Beklagten verfällendes Urteil
 nachsuchen, um sich desselben am Wohnort des Wechselverpflichteten
 zu bedienen, oder um später auf etwa sich im Kanton vorfindende
 Habe desselben pfändungsweise greifen zu können.
-§ 205.59)
-
-III. In Gleichstellungssachen60)
-
-§ 206.61) Verfahren, die dem eidgenössischen Gleichstellungsgesetz
-unterstehen, sind grundsätzlich mündlich.
-2
-Ein Schriftenwechsel wird vom Gericht angeordnet, wenn sich eine
-Sache im mündlichen Verfahren voraussichtlich nicht genügend darlegen lässt oder wenn eine Partei dies beantragt.
-§ 207.62) Das Gericht hat von Amtes wegen die für den Entscheid erheblichen Tatsachen zu erforschen. Es ist nicht an die Beweisanträge
-der Parteien gebunden.
-§ 208.63) Das Gericht sorgt für ein einfaches und rasches Verfahren.
-Es setzt namentlich Fristen und Verhandlungstermine in der Weise fest,
-dass eine rasche Erledigung des Prozesses gewährleistet ist.
-§§ 209–212.64)
+§ 205.61)
 
 59)
 
-§ 205 ist heute gegenstandslos und wird hier nicht abgedruckt.
-Abschn. III. mit §§ 206–208 eingefügt durch Abschn. IV des EG zum BG über
-die Gleichstellung von Frau und Mann vom 26. 6. 1996 (wirksam seit 1. 7. 1996,
-SG 140.100). Der ursprüngliche Abschn. III. In Expropriationssachen mit
-§§ 206–212 aufgehoben durch § 67 Ziff. 2 des Enteignungsgesetzes vom
-26. 6.1974.
-61)
-§ 206: Siehe Fussnote 60.
-62)
-§ 207: Siehe Fussnote 60.
-63)
-§ 208: Siehe Fussnote 60.
-64)
-§ 209–212: Siehe Fussnote 60.
+Siehe jetzt Art. 182 des BG über Schuldbetreibung und Konkurs vom 11. 4.
+1889.
 60)
+Siehe Fussnote 54.
+61)
+§ 205 ist heute gegenstandslos und wird hier nicht abgedruckt.
 
 51
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
 Zivilprozess
 
-IV. Im Verfahren vor Einzelrichter65)
+III. In Gleichstellungssachen62)
 
-§ 213.66) Für das Prozessverfahren vor dem Einzelrichter gelten,
+§ 206.63) Verfahren, die dem eidgenössischen Gleichstellungsgesetz
+unterstehen, sind grundsätzlich mündlich.
+2
+Ein Schriftenwechsel wird vom Gericht angeordnet, wenn sich eine
+Sache im mündlichen Verfahren voraussichtlich nicht genügend darlegen lässt oder wenn eine Partei dies beantragt.
+§ 207.64) Das Gericht hat von Amtes wegen die für den Entscheid erheblichen Tatsachen zu erforschen. Es ist nicht an die Beweisanträge
+der Parteien gebunden.
+§ 208.65) Das Gericht sorgt für ein einfaches und rasches Verfahren.
+Es setzt namentlich Fristen und Verhandlungstermine in der Weise fest,
+dass eine rasche Erledigung des Prozesses gewährleistet ist.
+§§ 209–212.66)
+
+IV. Im Verfahren vor Einzelrichter67)
+
+§ 213.68) Für das Prozessverfahren vor dem Einzelrichter gelten,
 unter Vorbehalt gesetzlicher Sonderbestimmungen, die Vorschriften
 der Zivilprozessordnung mit folgenden Abweichungen:
 2
@@ -2481,28 +2492,25 @@ Klage.
 4
 Sind in der Verhandlung beide Parteien erschienen, so kann der
 Richter nach ihrer Anhörung eine Vermittlung versuchen. Ein Vergleich ist von den Parteien zu unterzeichnen. Bleibt der Vermittlungsversuch erfolglos, so ist sofort in die gerichtliche Verhandlung einzutreten; ausnahmsweise können die Parteien auf einen zweiten Termin vorgeladen werden.
-5
-Das Urteil wird unter kurzer Begründung mündlich eröffnet. Erfolgt
-die Eröffnung nicht sofort nach der Parteiverhandlung, so sind die Parteien dazu vorzuladen.
-6
-Über die Verhandlungen vor dem Einzelrichter wird ein kurzes Protokoll geführt.67)
-§ 213a.68) Ist an der Verhandlung der Kläger nicht erschienen, so
-weist der Richter auf Antrag des Beklagten die Klage ab; ist der Beklagte nicht erschienen, so verurteilt der Richter denselben, sofern sich
-nicht aus dem Vortrage des Klägers der Ungrund oder die Unzulässigkeit der Klage ergibt. Ist keine Partei erschienen, so erklärt der Richter
-die Klage als desert; der Kläger trägt die Prozesskosten.
-2
-Der nicht erschienenen Partei ist das Urteil von Amtes wegen zuzustellen.
+62)
 
+Abschn. III. mit §§ 206–208 eingefügt durch Abschn. IV des EG zum BG über
+die Gleichstellung von Frau und Mann vom 26. 6. 1996 (wirksam seit 1. 7. 1996,
+SG 140.100). Der ursprüngliche Abschn. III. In Expropriationssachen mit
+§§ 206–212 aufgehoben durch § 67 Ziff. 2 des Enteignungsgesetzes vom
+26. 6.1974.
+63)
+§ 206: Siehe Fussnote 62.
+64)
+§ 207: Siehe Fussnote 62.
 65)
-
-Überschrift in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
-§ 213 in der Fassung von § 269 des EG zum ZGB vom 27. 4. 1911.
-§ 213 Abs. 6 durch einen zweiten Satz ergänzt gemäss G vom 30. 6. 1972. Dieser
-Satz wieder gestrichen durch GRB vom 8. 2. 1995 (wirksam seit 26. 3. 1995).
-68)
-§ 213a–213c beigefügt durch G vom 16. 2. 1933.
+§ 208: Siehe Fussnote 62.
 66)
+§ 209–212: Siehe Fussnote 62.
 67)
+Überschrift in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
+68)
+§ 213 in der Fassung von § 269 des EG zum ZGB vom 27. 4. 1911.
 
 52
 
@@ -2510,7 +2518,19 @@ Zivilprozessordnung
 
 221.100
 
-§ 213b.69) Diejenige Partei, welche zur Verhandlung nicht erschienen
+5
+
+Das Urteil wird unter kurzer Begründung mündlich eröffnet. Erfolgt
+die Eröffnung nicht sofort nach der Parteiverhandlung, so sind die Parteien dazu vorzuladen.
+6
+Über die Verhandlungen vor dem Einzelrichter wird ein kurzes Protokoll geführt.69)
+§ 213a.70) Ist an der Verhandlung der Kläger nicht erschienen, so
+weist der Richter auf Antrag des Beklagten die Klage ab; ist der Beklagte nicht erschienen, so verurteilt der Richter denselben, sofern sich
+nicht aus dem Vortrage des Klägers der Ungrund oder die Unzulässigkeit der Klage ergibt. Ist keine Partei erschienen, so erklärt der Richter
+die Klage als desert; der Kläger trägt die Prozesskosten.
+2
+Der nicht erschienenen Partei ist das Urteil von Amtes wegen zuzustellen.
+§ 213b.71) Diejenige Partei, welche zur Verhandlung nicht erschienen
 ist und durch das Urteil beschwert ist, kann innert zehn Tagen nach
 Zustellung des Urteils Einsprache gegen dasselbe erheben, sofern sie
 innert gleicher Frist die bisher ergangenen ordentlichen und ausserordentlichen Kosten bei der Zivilgerichtsschreiberei hinterlegt.
@@ -2519,18 +2539,40 @@ Sofern innert dieser Frist die Einsprache erfolgt und die Kosten hinterlegt sind
 setzt eine neue Gerichtsverhandlung an.
 3
 Der Partei, welche die Einsprache erhoben hat, sind die Kosten gemäss § 172a aufzuerlegen.
-§ 213c.70) Die Erklärung der Einsprache hindert die Einreichung
+§ 213c.72) Die Erklärung der Einsprache hindert die Einreichung
 eines Gesuches um Wiedereinsetzung in den früheren Stand nicht. Die
 Partei, welche Einsprache gegen ein Urteil erhoben hat, kann jedoch
 die Wiedereinsetzung in den früheren Stand nicht verlangen, wenn sie
 zu der infolge der Einsprache angesetzten Gerichtsverhandlung wieder
 nicht erscheint.
-§ 213d.71) Während des Verfahrens des Kündigungsschutzes gilt das
+§ 213d.73) Während des Verfahrens des Kündigungsschutzes gilt das
 Miet- und Pachtverhältnis vorläufig als erstreckt bis zur rechtskräftigen
 Erledigung des Prozesses durch die Staatliche Schlichtungsstelle für
 Mietstreitigkeiten oder durch den Einzelrichter und im Beschwerdefall
 bis zum Beschwerdeentscheid.
-§ 213e.72) Im Verfahren auf Gewährung des Gegendarstellungsrechts
+
+69)
+
+§ 213 Abs. 6 durch einen zweiten Satz ergänzt gemäss G vom 30. 6. 1972. Dieser
+Satz wieder gestrichen durch GRB vom 8. 2. 1995 (wirksam seit 26. 3. 1995).
+§ 213a–213c beigefügt durch G vom 16. 2. 1933.
+71)
+§ 213b: Siehe Fussnote 70.
+72)
+§ 213c: Siehe Fussnote 70.
+73)
+§ 213d (beigefügt durch G vom 30. 6. 1972) in der Fassung des GRB vom 8. 2.
+1995 (wirksam seit 26. 3. 1995).
+70)
+
+53
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
+§ 213e.74) Im Verfahren auf Gewährung des Gegendarstellungsrechts
 gemäss Art. 28l des Schweizerischen Zivilgesetzbuches kann die Partei,
 die zur Verhandlung nicht erschienen und durch das Urteil beschwert
 ist, keine Einsprache erheben.
@@ -2539,68 +2581,43 @@ Eine Wiedereinsetzung in den vorigen Stand kann in diesen Fällen
 nur bewilligt werden, wenn innert drei Tagen seit Zustellung des Urteils glaubhaft gemacht wird, dass der Gesuchsteller der Verhandlung
 ohne Verschulden ferngeblieben ist.
 
-69)
-
-§ 213b: Siehe Fussnote 68.
-§ 213c: Siehe Fussnote 68.
-§ 213d (beigefügt durch G vom 30. 6. 1972) in der Fassung des GRB vom 8. 2.
-1995 (wirksam seit 26. 3. 1995).
-72)
-§ 213e beigefügt durch GRB vom 9. 5. 1985 (wirksam seit 1. 7. 1985).
-70)
-71)
-
-53
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
-V. Im Verfahren vor Dreiergericht73)
+V. Im Verfahren vor Dreiergericht75)
 
 § 214. Für das Verfahren vor Dreiergericht gilt analog das in den
-§§213–213c vorgeschriebene Verfahren.74)
+§§ 213–213c vorgeschriebene Verfahren.76)
 2
 Der Vorsitzende kann ausnahmsweise ein Vorverfahren anordnen, in
 welchem die Parteien ihre Rechtsbegehren und Anträge zu stellen
 haben. Gleichzeitig haben sie die zur Unterstützung ihrer Rechtsbegehren dienenden Urkunden vorzulegen und weitere Beweismittel
 namhaft zu machen. Die nachträgliche Beibringung weiterer Belege
-oder Anbietung neuer Beweismittel ist alsdann nur im Sinne der Vorschrift des § 81 der Zivilprozessordnung zulässig.75)
+oder Anbietung neuer Beweismittel ist alsdann nur im Sinne der Vorschrift des § 81 der Zivilprozessordnung zulässig.77)
 3
 Der Vermittlungsversuch wird von dem Vorsitzenden entweder in
-der Gerichtsverhandlung oder im Vorverfahren gemacht.76)
+der Gerichtsverhandlung oder im Vorverfahren gemacht.78)
 
-VI. Im Verfahren vor den gewerblichen Schiedsgerichten77)
+VI. Im Verfahren vor den gewerblichen Schiedsgerichten79)
 
-§ 215.78) Im Verfahren vor den gewerblichen Schiedsgerichten gelten
+§ 215.80) Im Verfahren vor den gewerblichen Schiedsgerichten gelten
 die Bestimmungen von § 213 mit den in den §§ 216–218 enthaltenen
 Abweichungen.
-§ 216.79) Zu den Verhandlungen haben die Parteien in der Regel persönlich zu erscheinen. Für die im Handelsregister eingetragenen Firmen hat eine für die Firma einzeln oder kollektiv zeichnungsberechtigte Person zu erscheinen. Der Arbeitgeber kann sich durch einen gehörig bevollmächtigten Angestellten vertreten lassen, der Vorgesetzter
-der Gegenpartei oder mit der Streitsache aus eigener Wahrnehmung
-bekannt ist.
-2
-Der obsiegenden Partei ist eine Parteientschädigung nach den Bestimmungen von § 172 ZPO zuzusprechen. Vorbehalten bleibt ein anderslautender Entscheid des Gerichts aus Billigkeitsgründen.
 
-73)
+74)
 
+§ 213e beigefügt durch GRB vom 9. 5. 1985 (wirksam seit 1. 7. 1985).
 Überschrift in der Fassung von § 250 des EG zum ZGB vom 27. 4. 1911.
-§ 214 Abs. 1 in der Fassung des G vom 16. 2. 1933.
-§ 214 Abs. 2 in der Fassung des G vom 27. 6. 1895.
 76)
+§ 214 Abs. 1 in der Fassung des G vom 16. 2. 1933.
+77)
+§ 214 Abs. 2 in der Fassung des G vom 27. 6. 1895.
+78)
 § 214 Abs. 3 in der Fassung des G vom 27. 6. 1895, damals als § 215; durch § 250
 des EG zum ZGB ist dieser § 215 zu § 214 Abs. 3 geworden.
-77)
+79)
 Überschrift beigefügt durch § 250 des EG zum ZGB vom 27. 4. 1911.
-78)
+80)
 §§ 215–218, in der Fassung des G vom 12. 4. 1917, sind an die Stelle von alt § 215
 getreten; die alten §§ 216–218 sind schon früher aufgehoben worden. Siehe
-auch Fussnote 76.
-79)
-§ 216: Abs. 1 in der Fassung des G vom 12. 4. 1917; Abs. 2 (ursprünglich 4) in
-der Fassung des GRB vom 25. 10. 2001 (wirksam seit 9. 12. 2001); Abs 2 und 3
-aufgehoben durch denselben GRB. Siehe im übrigen Fussnote 78.
-74)
+auch Fussnote 78.
 75)
 
 54
@@ -2609,7 +2626,12 @@ Zivilprozessordnung
 
 221.100
 
-§ 217.80) Das Gericht hat von Amtes wegen die für den Entscheid erheblichen Tatsachen zu erforschen. Es ist nicht an die Beweisanträge
+§ 216.81) Zu den Verhandlungen haben die Parteien in der Regel persönlich zu erscheinen. Für die im Handelsregister eingetragenen Firmen hat eine für die Firma einzeln oder kollektiv zeichnungsberechtigte Person zu erscheinen. Der Arbeitgeber kann sich durch einen gehörig bevollmächtigten Angestellten vertreten lassen, der Vorgesetzter
+der Gegenpartei oder mit der Streitsache aus eigener Wahrnehmung
+bekannt ist.
+2
+Der obsiegenden Partei ist eine Parteientschädigung nach den Bestimmungen von § 172 ZPO zuzusprechen. Vorbehalten bleibt ein anderslautender Entscheid des Gerichts aus Billigkeitsgründen.
+§ 217.82) Das Gericht hat von Amtes wegen die für den Entscheid erheblichen Tatsachen zu erforschen. Es ist nicht an die Beweisanträge
 der Parteien gebunden.
 2
 Der Vorsitzende kann nach Einreichung des Klaggesuches oder im
@@ -2618,7 +2640,7 @@ welchem die Parteien ihre Rechnungsbegehren und Anträge zu stellen,
 ihre Urkunden vorzulegen und allfällige weitere Beweismittel namhaft
 zu machen haben. Die Leitung solcher Verfahren und die Kompetenz
 zum Erlass der hierbei zu treffenden Verfügungen kann einem Gerichtsschreiber übertragen werden. Davon ausgenommen sind Verfahren, die dem eidgenössischen Gleichstellungsgesetz unterstehen.
-§ 218.81) Wird vom Beklagten ein Gegenanspruch, insbesondere ein
+§ 218.83) Wird vom Beklagten ein Gegenanspruch, insbesondere ein
 Kompensations-Anspruch, einredeweise erhoben, der seiner rechtlichen Natur nach nicht der Gerichtsbarkeit der gewerblichen Schiedsgerichte unterliegt, und erfolgt Bestreitung, so hat das Gericht nur über
 den Klaganspruch zu entscheiden und zur Geltendmachung des Gegenanspruches bei der zuständigen Gerichtsstelle eine angemessene
 Frist zu setzen, es sei denn, der Beklagte erhebe eine Kompensationseinrede, die sich auch ohne Rücksicht auf Bestand und Fälligkeit der
@@ -2631,46 +2653,50 @@ Diese Bestimmungen finden entsprechende Anwendung, wenn im
 Verfahren vor einer andern Gerichtsstelle ein Gegenanspruch geltend
 gemacht wird, der vor die gewerblichen Schiedsgerichte gehört, gegenüber einem Klaganspruch, der seiner rechtlichen Natur nach nicht in
 die Gerichtsbarkeit der gewerblichen Schiedsgerichte fällt.
+81)
+
+§ 216: Abs. 1 in der Fassung des G vom 12. 4. 1917; Abs. 2 (ursprünglich 4) in
+der Fassung des GRB vom 25. 10. 2001 (wirksam seit 9. 12. 2001); Abs 2 und 3
+aufgehoben durch denselben GRB. Siehe im Übrigen Fussnote 80.
+82)
+§ 217: Abs. 1 in der Fassung des G vom 12. 4. 1917; Abs. 2 in der Fassung des
+GRB vom 19. 4. 1989 (wirksam seit 4. 6. 1989); Ziff. II. dieses GRB enthält folgende Übergangsbestimmung: Die bei Wirksamkeit dieser Änderung bereits
+eingereichten Klagen sind nach bisherigem Recht zu beurteilen. Schlusssatz
+von Abs. 2 beigefügt durch Abschn. IV des EG zum BG über die Gleichstellung von Frau und Mann vom 26. 6. 1996 (wirksam seit 1. 7. 1996, SG 140.100).
+Siehe im Übrigen auch Fussnote 80.
+83)
+§ 218: Siehe Fussnote 80.
+
+55
+1. 1. 2007 75
+
+221.100
+
+Zivilprozess
+
 4
+
 Erhebt der Beklagte einen Gegenanspruch, der, wie die Klage, auf
 dem Dienstverhältnis der Parteien beruht, aber den Streitwert von
-Fr. 30 000.–82) übersteigt, so setzt ihm das Gericht eine angemessene
+Fr. 30 000.–84) übersteigt, so setzt ihm das Gericht eine angemessene
 Frist zur Einreichung der Widerklage beim Zivilgericht. Wird die Frist
 benützt, so wird das Verfahren vor dem gewerblichen Schiedsgerichte
 erledigt und urteilt das Zivilgericht über Klage und Widerklage, wird
 sie nicht benützt, so wird das Verfahren vor dem gewerblichen Schiedsgerichte ohne Berücksichtigung des Gegenanspruchs des Beklagten
 und Widerklägers fortgesetzt.
 
-80)
-
-§ 217: Abs. 1 in der Fassung des G vom 12. 4. 1917; Abs. 2 in der Fassung des
-GRB vom 19. 4. 1989 (wirksam seit 4. 6. 1989); betr. Übergangsbestimmung:
-Siehe Fussnote 74. Schlusssatz von Abs. 2 beigefügt durch Abschn. IV des EG
-zum BG über die Gleichstellung von Frau und Mann vom 26. 6. 1996 (wirksam
-seit 1. 7. 1996, SG 140.100). Siehe im übrigen auch Fussnote 78.
-81)
-§ 218: Siehe Fussnote 78.
-82)
-§ 218 Abs. 4: Streitwert von Fr. 20 000.– auf Fr. 30 000.– erhöht durch GRB vom
-25. 10. 2001 (wirksam seit 9. 12. 2001).
-
-55
-1. 10. 2003 65
-
-221.100
-
-Zivilprozess
-
 VII. Im schiedsgerichtlichen Verfahren
-
-§ 219.83) Für das schiedsgerichtliche Verfahren gilt das Konkordat
+§ 219.85) Für das schiedsgerichtliche Verfahren gilt das Konkordat
 über die Schiedsgerichtsbarkeit vom 27. März 1969, vom Bundesrat genehmigt am 27. August 1969.
 
-83)
+84)
+
+§ 218 Abs. 4: Streitwert von Fr. 20 000.– auf Fr. 30 000.– erhöht durch GRB vom
+25. 10. 2001 (wirksam seit 9. 12. 2001).
+85)
+§ 219 in der Fassung des G vom 17. 12. 1970.
 
 56
-
-§ 219 in der Fassung des G vom 17. 12. 1970.
 
 Zivilprozessordnung
 
@@ -2720,7 +2746,7 @@ GRB.
 § 221 in der Fassung des G vom 14. 3. 1907.
 
 57
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -2810,7 +2836,7 @@ Tagen nach Bewilligung der Appellation stattzufinden.
 durch G vom 19. 12. 1929 beigefügt worden.
 
 59
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -2900,7 +2926,7 @@ Appellationsgerichtspräsidenten einzureichen. Für dessen Behandlung gelten die
 GRB vom 21. 4. 1983 (wirksam seit 5. 6. 1983).
 
 61
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -2996,7 +3022,7 @@ es dieselbe noch selber vorzunehmen.
 (wirksam seit 1. 1. 2000).
 
 63
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -3082,7 +3108,7 @@ Ziff. 6 eingefügt durch Abschn. II., 1., des GRB vom 8. 12. 1999 (wirksam seit
 1. 1. 2000).
 
 65
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -3161,7 +3187,7 @@ die Rechtsmittel der Appellation und der Beschwerde, sofern sie überhaupt zulä
 1. 1. 2000).
 
 67
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -3237,7 +3263,7 @@ sowie die Entscheide der Schätzungskommission im Expropriationsverfahren sind h
 Jetzt: Expropriationskommission.
 
 69
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
@@ -3327,7 +3353,7 @@ bis zu gütlicher Verständigung oder gerichtlichem Austrag.
 7)
 
 71
-1. 10. 2003 65
+1. 1. 2007 75
 
 221.100
 
