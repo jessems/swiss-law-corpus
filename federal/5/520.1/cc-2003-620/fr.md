@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi)"
 short: "LPPCi"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20050701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur la protection de la population et sur la protection civile
 (LPPCi)
-du 4 octobre 2002 (Etat le 12 juillet 2005)
+du 4 octobre 2002 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 61 de la Constitution1,
@@ -53,7 +53,8 @@ Art. 3
 
 Organisations partenaires
 
-Les organisations partenaires suivantes collaborent au sein de la protection de la population:
+Les organisations partenaires suivantes collaborent au sein de la protection de la
+population:
 a.
 
 la police, chargée du maintien de l’ordre et de la sécurité;
@@ -89,8 +90,7 @@ communication et de la télématique;
 e.
 
 la protection civile, chargée de protéger la population, d’assister les personnes en quête de protection, de protéger les biens culturels, d’appuyer les
-organes de conduite et les autres organisations partenaires ainsi que d’effectuer des travaux de remise en état et des interventions en faveur de la
-collectivité.
+organes de conduite et les autres organisations partenaires ainsi que d’effectuer des travaux de remise en état et des interventions en faveur de la collectivité.
 
 Art. 4
 
@@ -262,10 +262,10 @@ Art. 13
 
 Durée
 
-1 L’obligation de servir dans la protection civile commence au début de l’année du-
+1 L’obligation de servir dans la protection civile commence au début de l’année
 
-rant laquelle la personne astreinte atteint l’âge de 20 ans et s’étend jusqu’à la fin de
-l’année durant laquelle elle atteint l’âge de 40 ans.
+durant laquelle la personne astreinte atteint l’âge de 20 ans et s’étend jusqu’à la fin
+de l’année durant laquelle elle atteint l’âge de 40 ans.
 2 Le Conseil fédéral peut:
 
 a.
@@ -304,20 +304,20 @@ d’accomplir un service civil.
 Loi fédérale
 
 Art. 15
+1 Les
 
 Volontariat
 
-1 Les personnes suivantes peuvent s’engager volontairement dans la protection ci-
+personnes suivantes peuvent s’engager volontairement dans la protection
 
-vile:
+civile:
 a.
 
 les hommes libérés de l’obligation de servir dans la protection civile;
 
 b.
 
-les hommes soumis à l’obligation de servir dans l’armée qui ne sont plus
-astreints au service militaire ou au service civil;
+les hommes soumis à l’obligation de servir dans l’armée qui ne sont plus astreints au service militaire ou au service civil;
 
 c.
 
@@ -337,12 +337,15 @@ atteignent l’âge de 20 ans.
 2 Les cantons décident de l’admission des volontaires. Nul ne peut se prévaloir du
 
 droit d’être admis dans la protection civile.
-3 Les personnes qui s’engagent volontairement dans la protection civile ont les mê-
+3 Les
 
-mes droits et obligations que les personnes astreintes.
-4 A leur demande, elles sont libérées de l’obligation de servir dans la protection civile. En règle générale elles doivent effectuer au moins trois ans de service dans la
+personnes qui s’engagent volontairement dans la protection civile ont les
+mêmes droits et obligations que les personnes astreintes.
+
+4 A leur demande, elles sont libérées de l’obligation de servir dans la protection
+
+civile. En règle générale elles doivent effectuer au moins trois ans de service dans la
 protection civile.
-
 Art. 16
 
 Recrutement
@@ -364,9 +367,11 @@ Art. 18
 
 Personnel de réserve
 
-1 Les cantons peuvent incorporer des personnes astreintes dans le personnel de ré-
+1 Les
 
-serve.
+cantons peuvent incorporer des personnes astreintes dans le personnel de
+réserve.
+
 2 Les personnes incorporées dans le personnel de réserve ne doivent pas nécessaire-
 
 ment suivre une formation et ne peuvent se prévaloir du droit de servir dans la protection civile.
@@ -415,9 +420,9 @@ Art. 20
 
 Libération anticipée
 
-1 Les personnes astreintes nécessaires à une organisation partenaire peuvent être li-
+1 Les personnes astreintes nécessaires à une organisation partenaire peuvent être
 
-bérées à titre anticipé de l’obligation de servir dans la protection civile.
+libérées à titre anticipé de l’obligation de servir dans la protection civile.
 2 Le Conseil fédéral règle la procédure.
 3 Les cantons statuent sur la libération anticipée.
 
@@ -459,7 +464,8 @@ Art. 23
 Allocation pour perte de gain
 
 Les personnes qui effectuent un service de protection civile ont droit à une allocation
-pour perte de gain, conformément à la loi fédérale du 25 septembre 1952 sur le régime des allocations pour perte de gain en faveur des personnes servant dans
+pour perte de gain, conformément à la loi fédérale du 25 septembre 1952 sur le
+régime des allocations pour perte de gain en faveur des personnes servant dans
 l’armée, dans le service civil ou dans la protection civile3.
 Art. 24
 
@@ -560,9 +566,9 @@ Particuliers
 1 En cas d’alarme, toute personne est tenue de suivre les mesures et consignes pres-
 
 crites.
-2 Quiconque fournit de l’aide lors d’une intervention de la protection civile est as-
+2 Quiconque fournit de l’aide lors d’une intervention de la protection civile est
 
-suré conformément à la LAM6.
+assuré conformément à la LAM6.
 Art. 30
 
 Propriétaires d’immeubles et locataires
@@ -625,7 +631,8 @@ Cours de répétition
 
 Après avoir suivi l’instruction de base, les personnes astreintes sont convoquées
 chaque année à des cours de répétition de deux jours au moins et d’une semaine au
-plus. Les cadres et les spécialistes peuvent être convoqués chaque année à une semaine supplémentaire de cours.
+plus. Les cadres et les spécialistes peuvent être convoqués chaque année à une
+semaine supplémentaire de cours.
 Art. 37
 
 Service accompli dans l’administration de la protection civile
@@ -760,7 +767,8 @@ Obligation de construire
 
 1 Lors de la construction de maisons d’habitation, de homes et d’hôpitaux, les pro-
 
-priétaires d’immeubles doivent réaliser des abris, les équiper et, par la suite, les entretenir.
+priétaires d’immeubles doivent réaliser des abris, les équiper et, par la suite, les
+entretenir.
 2 Dans les zones où le nombre de places protégées est insuffisant, les communes
 
 veillent à combler ce déficit en réalisant des abris publics équipés.
@@ -777,7 +785,8 @@ Gestion, contributions de remplacement
 Confédération afin d’assurer un nombre et une répartition adéquats de places protégées.
 2 Si un propriétaire d’immeuble ne réalise pas d’abri privé, il est tenu de payer une
 
-contribution de remplacement. Celle-ci sert en premier lieu à financer les abris publics des communes. Si tous les abris requis sont réalisés, ou si le financement des
+contribution de remplacement. Celle-ci sert en premier lieu à financer les abris
+publics des communes. Si tous les abris requis sont réalisés, ou si le financement des
 abris manquants est assuré intégralement par les contributions de remplacement, le
 montant excédentaire de ces contributions peut être affecté à d’autres mesures de
 protection civile.
@@ -989,7 +998,8 @@ Art. 61
 Action récursoire
 
 Si la Confédération, les cantons et les communes ont versé des dommages-intérêts,
-ils peuvent intenter une action récursoire contre les instructeurs et les personnes astreintes qui ont causé le dommage intentionnellement ou par négligence grave.
+ils peuvent intenter une action récursoire contre les instructeurs et les personnes
+astreintes qui ont causé le dommage intentionnellement ou par négligence grave.
 
 9
 
@@ -1006,9 +1016,12 @@ Art. 62
 Responsabilité en cas de dommage causé à la Confédération,
 aux cantons et aux communes
 
-1 Les instructeurs et les personnes astreintes répondent du dommage qu’ils ont di-
+1 Les
 
-rectement causé à la Confédération, aux cantons et aux communes en violant, intentionnellement ou par négligence grave, leurs devoirs de service.
+instructeurs et les personnes astreintes répondent du dommage qu’ils ont
+directement causé à la Confédération, aux cantons et aux communes en violant,
+intentionnellement ou par négligence grave, leurs devoirs de service.
+
 2 Ils sont responsables du matériel qui leur a été confié et répondent des dommages
 
 et des pertes causés intentionnellement ou par négligence grave.
@@ -1036,9 +1049,9 @@ Art. 64
 
 Perte ou détérioration d’objets personnels
 
-1 Les instructeurs et les personnes astreintes supportent eux-mêmes le dommage ré-
+1 Les instructeurs et les personnes astreintes supportent eux-mêmes le dommage
 
-sultant de la perte ou de la détérioration de leurs objets personnels. La Confédération, les cantons et les communes leur versent une indemnité équitable lorsque le
+résultant de la perte ou de la détérioration de leurs objets personnels. La Confédération, les cantons et les communes leur versent une indemnité équitable lorsque le
 dommage est dû à un accident de service ou qu’il est la conséquence directe de
 l’exécution d’un ordre.
 2 Lorsque la faute est imputable à la personne lésée, l’indemnité peut être réduite de
@@ -1083,14 +1096,14 @@ Chapitre 8
 
 Voies de recours et procédure
 
-Art. 66
+Art. 6612
 
 Prétentions non pécuniaires
 
-Les décisions rendues par l’autorité cantonale de dernière instance, qui ne sont pas
-déclarées définitives en vertu de la présente loi et qui concernent des prétentions non
-pécuniaires, peuvent faire l’objet d’un recours, dans les 30 jours, devant le Département fédéral de la défense, de la protection de la population et des sports; ce dernier
-rend une décision définitive.
+Dans les causes concernant des prétentions non pécuniaires, les décisions qui ont été
+rendues par l’autorité cantonale de dernière instance et qui ne sont pas déclarées
+définitives par la présente loi peuvent faire l’objet d’un recours devant le Tribunal
+administratif fédéral.
 Art. 67
 
 Prétentions pécuniaires
@@ -1099,7 +1112,8 @@ Prétentions pécuniaires
 
 nal et communal, sur les demandes en dommages-intérêts et les actions récursoires
 liées à des prestations de service de protection civile cantonales ou communales.
-Leurs décisions peuvent faire l’objet d’un recours devant l’organe fédéral dont relève la protection civile.
+Leurs décisions peuvent faire l’objet d’un recours devant l’organe fédéral dont
+relève la protection civile.
 2 L’organe fédéral dont relève la protection civile statue sur les demandes en dom-
 
 mages-intérêts et les actions récursoires liées à des prestations de service de protection civile organisées ou réalisées par la Confédération.
@@ -1107,16 +1121,19 @@ mages-intérêts et les actions récursoires liées à des prestations de servic
 
 res de la Confédération ou sur celles qui sont dirigées contre cette dernière lorsqu’elles sont fondées sur la législation en matière de protection civile et qu’elles ne
 concernent pas la responsabilité en cas de dommages.
-4 Les décisions de l’organe fédéral dont relève la protection civile peuvent faire
-
-l’objet d’un recours devant la Commission fédérale de recours en matière de protection civile. Les décisions de cette commission peuvent faire l’objet d’un recours de
-droit administratif au Tribunal fédéral.
+4 ...13
 
 11
+12
+13
 
 16
 
 RS 220
+Nouvelle teneur selon le ch. 47 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. 47 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 520.1
 
@@ -1124,7 +1141,7 @@ Loi fédérale
 
 Chapitre 9
 
-Dispositions pénales
+Dispositions pénales14
 
 Art. 68
 
@@ -1143,7 +1160,8 @@ protection civile;
 b.
 
 a perturbé le déroulement des services d’instruction ou des interventions de
-la protection civile ou a empêché ou mis en péril l’activité de personnes astreintes;
+la protection civile ou a empêché ou mis en péril l’activité de personnes
+astreintes;
 
 c.
 
@@ -1152,7 +1170,8 @@ d’exécuter des mesures ordonnées par les autorités.
 
 2 Quiconque a agi par négligence est passible de l’amende. Dans les cas de peu de
 
-gravité, l’autorité cantonale ou communale compétente peut, lors de la première infraction, renoncer à l’ouverture d’une action pénale; elle peut donner un avertissement à la personne fautive.
+gravité, l’autorité cantonale ou communale compétente peut, lors de la première
+infraction, renoncer à l’ouverture d’une action pénale; elle peut donner un avertissement à la personne fautive.
 3 Est passible des arrêts ou de l’amende quiconque:
 
 a.
@@ -1189,10 +1208,12 @@ Infractions aux prescriptions d’exécution
 
 tion de la présente loi est passible de l’amende et, dans les cas graves ou en cas de
 récidive, des arrêts.
-2 Dans les cas de peu de gravité ou lorsque l’auteur a agi par négligence, l’autorité
 
-cantonale ou communale compétente peut renoncer à l’ouverture d’une action
-pénale; elle peut donner un avertissement à la personne fautive.
+14
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 
 17
 
@@ -1200,6 +1221,10 @@ pénale; elle peut donner un avertissement à la personne fautive.
 
 Protection de la population et protection civile
 
+2 Dans les cas de peu de gravité ou lorsque l’auteur a agi par négligence, l’autorité
+
+cantonale ou communale compétente peut renoncer à l’ouverture d’une action
+pénale; elle peut donner un avertissement à la personne fautive.
 Art. 70
 
 Poursuite pénale
@@ -1297,7 +1322,7 @@ Traitement de données
 fédéral dont relève la protection civile peut traiter les données personnelles concernant les personnes astreintes.
 2 Il a accès en ligne aux données du système d’information du personnel de l’armée
 
-(LF du 3 fév. 1995 sur l’armée et l’administration militaire12, art. 146, al. 3).
+(LF du 3 fév. 1995 sur l’armée et l’administration militaire15, art. 146, al. 3).
 Art. 73
 
 Communication de données
@@ -1307,9 +1332,9 @@ Communication de données
 dont relève la protection civile les données concernant les personnes astreintes dans
 la mesure où elles lui sont nécessaires pour exécuter les tâches qui lui incombent en
 vertu de la présente loi.
-2 Ils communiquent à l’assurance militaire13 les données qui lui sont nécessaires
+2 Ils communiquent à l’assurance militaire16 les données qui lui sont nécessaires
 
-pour exécuter les tâches qui lui incombent en vertu de la LAM14.
+pour exécuter les tâches qui lui incombent en vertu de la LAM17.
 3 Sur demande et dans des cas particuliers, l’organe fédéral chargé des questions de
 
 protection civile peut communiquer aux services de la Confédération, des cantons et
@@ -1335,14 +1360,14 @@ Dispositions d’exécution
 tection civile.
 3 L’exécution incombe pour le surplus aux cantons.
 
-12
-13
+15
+16
 
-14
+17
 
 RS 510.10
 Nouvelle expression selon le ch. II al. 1 let. c de la LF du 18 mars 2005 sur le transfert à
-la CNA de la gestion de l'assurance militaire, en vigueur depuis le 1er juillet 2005
+la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
 (RO 2005 2881 2883; FF 2004 2659).
 RS 833.1
 
@@ -1359,11 +1384,11 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-la loi fédérale du 17 juin 1994 sur la protection civile15;
+la loi fédérale du 17 juin 1994 sur la protection civile18;
 
 2.
 
-la loi fédérale du 4 octobre 1963 sur les constructions de protection civile16.
+la loi fédérale du 4 octobre 1963 sur les constructions de protection civile19.
 
 Art. 77
 
@@ -1372,11 +1397,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200417
+Date de l’entrée en vigueur: 1er janvier 200420
 
-15
-16
-17
+18
+19
+20
 
 20
 
