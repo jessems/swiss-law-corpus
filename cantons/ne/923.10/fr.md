@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "923.10"
 title: "Loi sur la faune aquatique"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/55586/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55588/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10475"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ août
 
 Loi
 sur la faune aquatique
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la pêche, du 21 juin 19911);
@@ -65,7 +69,9 @@ L'exercice de la pêche et la protection de la faune aquatique sont en outre
 régis par:
 a) le concordat intercantonal sur la pêche, du 24 avril 19682);
 b) le concordat sur la pêche dans le lac de Neuchâtel, du 21 mars 19803);
-
+c) la Convention entre les cantons de Berne et de Neuchâtel concernant
+l'exercice de la pêche dans les eaux frontières du canal de la Thielle, du 25
+septembre 19954);
 FO 1996 No 66
 1)
 RS 923.0
@@ -77,9 +83,6 @@ RSN 923.520; actuellement C du 18 septembre 2003 (FO 2003 N° 75)
 1
 
 923.10
-c) la Convention entre les cantons de Berne et de Neuchâtel concernant
-l'exercice de la pêche dans les eaux frontières du canal de la Thielle, du 25
-septembre 19954);
 d) l'Accord entre le Conseil fédéral suisse et le Gouvernement de la
 République française concernant l'exercice de la pêche et la protection des
 milieux aquatiques dans la partie du Doubs formant frontière entre les deux
@@ -149,14 +152,6 @@ aquatique.
 
 La pêche de poissons et d'écrevisses appartenant à des espèces menacées,
 selon la liste établie par le Conseil d'Etat, est interdite.
-
-4)
-
-2
-
-RSN 923.512
-
-923.10
 3
 
 Le Conseil d'Etat prend en outre les mesures nécessaires pour assurer la
@@ -165,6 +160,13 @@ protection, l'amélioration et, si possible, la reconstitution de leurs biotopes
 
 ll peut autoriser des élevages en pisciculture des espèces menacées.
 
+4)
+
+2
+
+RSN 923.512
+
+923.10
 Périodes de
 protection
 
@@ -241,21 +243,22 @@ conservatoires
 
 Art. 13
 
-5)
-
 1
 
 Le Conseil d'Etat prend les mesures nécessaires pour:
+
+a) assurer la préservation des ruisseaux, des rives naturelles et de la
+végétation aquatique servant de frayères aux poissons ou d'habitat à leur
+progéniture, ainsi que de la végétation riveraine;
+b) faciliter le frai naturel dans les affluents des principales rivières du canton.
+
+5)
 
 RS 923.01
 
 3
 
 923.10
-a) assurer la préservation des ruisseaux, des rives naturelles et de la
-végétation aquatique servant de frayères aux poissons ou d'habitat à leur
-progéniture, ainsi que de la végétation riveraine;
-b) faciliter le frai naturel dans les affluents des principales rivières du canton.
 2
 
 Il encourage également les mesures propres à améliorer les conditions de vie
@@ -700,9 +703,9 @@ Dispositions pénales
 Contraventions
 cantonales
 
-Art. 44 1A moins qu'elles ne soient visées par les dispositions pénales de la
+Art. 4413) 1A moins qu'elles ne soient visées par les dispositions pénales de la
 loi fédérale sur la pêche, les infractions à la présente loi et à ses dispositions
-d'exécution sont passibles des arrêts ou de l'amende.
+d'exécution sont passibles de l'amende.
 2
 
 La tentative et la complicité sont punissables.
@@ -751,12 +754,13 @@ d'exécution
 
 Art. 48 1Le Conseil d'Etat désigne les autorités compétentes et arrête les
 dispositions nécessaires à l'exécution de la présente loi.
-
 11)
-12)
 
 RSN 923.520
 RSN 922.10
+13)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+12)
 
 9
 
@@ -770,16 +774,16 @@ de droit
 
 Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
-la loi sur la procédure et la juridiction administratives, du 27 juin 197913), et par
+la loi sur la procédure et la juridiction administratives, du 27 juin 197914), et par
 la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22
-mars 198314).
+mars 198315).
 
 CHAPITRE 7
 Dispositions finales
 Abrogation du droit Art. 50
 antérieur
 
-La loi cantonale sur la pêche, du 14 mars 197815), est abrogée.
+La loi cantonale sur la pêche, du 14 mars 197816), est abrogée.
 
 Référendum
 
@@ -796,13 +800,13 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 23 octobre 1996.
 L'entrée en vigueur est fixée au 1er janvier 1998.
 
-13)
+14)
 
 RSN 152.130
 RSN 152.100
-15)
+16)
 RLN VI 879
-14)
+15)
 
 10
 
