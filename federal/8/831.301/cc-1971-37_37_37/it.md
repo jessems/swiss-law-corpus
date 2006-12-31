@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Ordinanza del 15 gennaio 1971 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (OPC-AVS/AI)"
 short: "OPC-AVS/AI"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.301
 
 (OPC-AVS/AI)1 2
-del 15 gennaio 1971 (Stato 20 dicembre 2005)
+del 15 gennaio 1971 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20003 sulla parte generale
@@ -145,15 +145,15 @@ il valore locativo dell’immobile abitato da uno dei coniugi.
 2
 
 Nuovo testo giusta il n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 1238). Vedi anche le disp. fin. lett. b di detta modificazione alla fine del
+(RU 1989 1238). Vedi anche le disp. fin. lett. b di detta modifica alla fine del
 presente testo.
 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3726).
 Nuovo testo giusta il n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 1238). Vedi anche le disp. fin. lett. b di detta modificazione alla fine del
+(RU 1989 1238). Vedi anche le disp. fin. lett. b di detta modifica alla fine del
 presente testo.
 Introdotto dal n. I dell’O del 21 ott. 1981 (RU 1981 1696). Nuovo testo giusta il n. I
 dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961). Vedi anche le disp.
-fin. di detta modificazione alla fine del presente testo.
+fin. di detta modifica alla fine del presente testo.
 Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
 
 831.301
@@ -434,7 +434,7 @@ vitali secondo la lettera a, per un grado di invalidità fra il 60 e meno del
 70 per cento.38
 
 Introdotto dal n. I dell’O del 7 dic. 1987 (RU 1987 1797). Vedi anche la disp. fin. di detta
-modificazione alla fine del presente testo.
+modifica alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3877).
 
@@ -724,7 +724,7 @@ siderazione nel quadro della partecipazione ai costi.
 10
 
 Introdotto dal n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 1238).
-Vedi anche le disp. fin. lett. a di detta modificazione alla fine del presente testo.
+Vedi anche le disp. fin. lett. a di detta modifica alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2961).
 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
@@ -1282,24 +1282,20 @@ III. Contenzioso
 Art. 38108
 1 L’Ufficio federale e gli uffici cantonali che si sono occupati dell’applicazione
 
-possono impugnare le decisioni del tribunale cantonale delle assicurazioni con
-ricorso di diritto amministrativo al Tribunale federale delle assicurazioni.109
-2 Le decisioni del tribunale cantonale delle assicurazioni sono notificate mediante
-
-invio raccomandato all’Ufficio federale e agli uffici cantonali che si sono occupati
-dell’applicazione.110
-3 Le decisioni dell’Ufficio federale possono essere impugnate direttamente con un
-ricorso di diritto amministrativo.111
+possono impugnare le decisioni del tribunale cantonale delle assicurazioni davanti al
+Tribunale federale.
+2 Le decisioni sono notificate alle autorità legittimate a ricorrere mediante invio
+raccomandato.
 
 C. Sussidi federali
-Art. 39112
+Art. 39109
 
 Importi dei sussidi
 
-1 ...113
+1 ...110
 2 Per la graduazione dei sussidi secondo la capacità finanziaria fanno stato le dispo-
 
-sizioni della legge federale del 19 giugno 1959114 concernente la perequazione
+sizioni della legge federale del 19 giugno 1959111 concernente la perequazione
 finanziaria tra i Cantoni.
 Art. 40
 
@@ -1310,26 +1306,19 @@ Fissazione dei sussidi
 dai Cantoni.
 2 Devono essere conteggiate separatamente le prestazioni complementari pagate a
 
-beneficiari di rendite di vecchiaia, rendite per superstiti, rendite d’invalidità e assegni per grandi invalidi. Il conteggio deve, in specie, dare informazioni sulle presta108
-109
-110
-111
-112
-113
-114
+beneficiari di rendite di vecchiaia, rendite per superstiti, rendite d’invalidità e assegni per grandi invalidi. Il conteggio deve, in specie, dare informazioni sulle prestazioni pagate. L’Ufficio federale definisce i particolari e può prescrivere l’uso di
+moduli obbligatori.
+3 I Cantoni, che affidano ai Comuni il compito di fissare e pagare le prestazioni complementari, devono verificare i conteggi dei Comuni e farne un riassunto per l’Ufficio federale secondo le sue istruzioni.
 
-Nuovo testo giusta il n. V dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2338).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3726).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3726).
-Introdotto dal n. 3 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
-(RU 1974 1594, 1975 900).
-Nuovo testo giusta l’art. 5 n. 6 dell’O del 21 dic. 1973 che disciplina la graduazione dei
+108
+
+Nuovo testo giusta il n. II 93 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+109 Nuovo testo giusta l’art. 5 n. 6 dell’O del 21 dic. 1973 che disciplina la graduazione dei
 contributi federali secondo la capacità finanziaria dei Cantoni (RS 613.12).
-Abrogato dal n. I dell’O del 2 dic. 1985 (RU 1985 2019).
-RS 613.1
+110 Abrogato dal n. I dell’O del 2 dic. 1985 (RU 1985 2019).
+111 RS 613.1
 
 19
 
@@ -1337,12 +1326,9 @@ RS 613.1
 
 Prestazioni complementari all’AVS e AI
 
-zioni pagate. L’Ufficio federale definisce i particolari e può prescrivere l’uso di
-moduli obbligatori.
-3 I Cantoni, che affidano ai Comuni il compito di fissare e pagare le prestazioni complementari, devono verificare i conteggi dei Comuni e farne un riassunto per l’Ufficio federale secondo le sue istruzioni.
 4 Il conteggio si riferisce all’anno civile e va presentato all’Ufficio federale entro il
 
-31 dicembre dell’anno in corso.115
+31 dicembre dell’anno in corso.112
 Art. 41
 
 Pagamento e anticipazioni
@@ -1364,7 +1350,7 @@ disposizioni della LPC o le prescrizioni esecutive, il pagamento dei sussidi pu�
 essere ritardato fino alla soppressione dei difetti.
 
 Capo secondo: Prestazioni delle istituzioni di utilità pubblica
-I. Sussidi dell’assicurazione per la vecchiaia, i superstiti e l’invalidità116
+I. Sussidi dell’assicurazione per la vecchiaia, i superstiti e l’invalidità113
 Art. 43
 
 Fissazione e pagamento
@@ -1377,18 +1363,22 @@ alla Fondazione Pro Juventute.
 2 Le istituzioni di utilità pubblica devono amministrare i sussidi separatamente. Esse
 
 devono preparare un bilancio preventivo annuo sull’uso dei sussidi federali. Sui sussidi e le prestazioni concesse con essi, deve essere tenuta una contabilità separata.
-Eventuali interessi devono essere usati per gli stessi scopi dei sussidi.117
+Eventuali interessi devono essere usati per gli stessi scopi dei sussidi.114
 3 Non più del 10 per cento dei sussidi può servire a compensare le spese di appli-
 
 cazione comprovate, nella misura in cui questi costi non siano già compensati
 nell’ambito di un contratto di prestazioni con l’AVS o l’AI. Per quelle che superano
-115
+i due milioni di franchi la percentuale massima è del 5 per cento. Sono considerate
+spese d’applicazione i salari e gli oneri sociali, le spese per i locali, il segretariato e i
+trasporti. L’Ufficio federale può stabilire le spese da prendere in considerazione e
+
+112
 
 Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994
 (RU 1993 2928).
-116 Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
+113 Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
 (RU 1978 420).
-117 Nuovo testo giusta il n. V dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
+114 Nuovo testo giusta il n. V dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
 (RU 1972 2338).
 
 20
@@ -1397,11 +1387,8 @@ Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 199
 
 OPC-AVS/AI
 
-i due milioni di franchi la percentuale massima è del 5 per cento. Sono considerate
-spese d’applicazione i salari e gli oneri sociali, le spese per i locali, il segretariato e i
-trasporti. L’Ufficio federale può stabilire le spese da prendere in considerazione e
 autorizzare una partecipazione più elevata alle spese, quando le prove corrispondenti
-sono prodotte.118
+sono prodotte.115
 4 L’articolo 42 è applicabile per analogia.
 
 Art. 44
@@ -1411,15 +1398,14 @@ Ripartizione
 1 Dei sussidi accordati alla Fondazione Pro Senectute, conformemente all’articolo 10
 
 capoverso 1 LPC, cinque sesti sono a disposizione degli organi cantonali. L’assegnazione dell’importo rimanente è decisa dal Comitato direttivo con il consenso
-dell’Ufficio federale.119
+dell’Ufficio federale.116
 2 Del sussidio assegnato all’Associazione Pro Infirmis, tre quarti sono distribuiti agli
 
 organi cantonali designati da questa istituzione e un quarto al segretariato centrale.
 3 Del sussidio assegnato all’Associazione Pro Juventute, un quarto è destinato ai
 
-Cantoni, e tre quarti sono messi a disposizione della segreteria centrale.120
+Cantoni, e tre quarti sono messi a disposizione della segreteria centrale.117
 4 I fondi messi a disposizione degli organi centrali delle istituzioni di utilità pubblica
-
 sono assegnati, a meno che non siano adoperati per prestazioni speciali, agli organi
 cantonali che non possono adempiere il loro compito solo con la loro quota parte.
 5 Le istituzioni di utilità pubblica stabiliscono una chiave di ripartizione dei sussidi
@@ -1432,7 +1418,7 @@ Art. 45
 Campo di attività delle istituzioni
 
 Le prestazioni, ai sensi dell’articolo 11 LPC, sono accordate:
-a.121 dalla Fondazione Pro Senectute agli uomini di più di 65 anni e alle donne di
+a.118 dalla Fondazione Pro Senectute agli uomini di più di 65 anni e alle donne di
 più di 62 anni;
 b.
 
@@ -1444,21 +1430,21 @@ c.
 dalla Fondazione Pro Juventute alle vedove di età inferiore ai 62 anni e agli
 orfani, in quanto queste persone non siano invalide.
 
-118
+115
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5637).
-119 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
+116 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
 (RU 1986 1204).
-120 Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
+117 Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
 (RU 1978 420).
-121 Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
+118 Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
 (RU 1978 420).
 
 21
 
 831.301
-Art. 46122
+Art. 46119
 
 Prestazioni complementari all’AVS e AI
 
@@ -1467,7 +1453,7 @@ Prestazioni ad invalidi bisognosi
 Delle prestazioni in denaro possono anche essere concesse agli invalidi bisognosi,
 non ammessi al beneficio di una rendita o un assegno per grandi invalidi dell’assicurazione per l’invalidità, che beneficeranno verosimilmente di una prestazione di questa assicurazione o a cui, a cagione dell’avvenuta integrazione o di una diminuzione
 del grado di invalidità, non può più essere accordata una tale prestazione.
-Art. 47123
+Art. 47120
 
 Disposizioni generali sulla erogazione delle prestazioni
 
@@ -1485,7 +1471,7 @@ Direttive
 
 Le direttive della Fondazione Pro Senectute, dell’Associazione Pro Infirmis e della
 Fondazione Pro Juventute devono contenere disposizioni riguardanti:
-a.124 la ripartizione dei sussidi tra gli organi nei singoli Cantoni;
+a.121 la ripartizione dei sussidi tra gli organi nei singoli Cantoni;
 b.
 
 le condizioni per l’assegnazione delle prestazioni;
@@ -1510,17 +1496,17 @@ g.
 
 la restituzione delle prestazioni indebitamente ricevute;
 
-h.125 la competenza dell’organo centrale d’impartire istruzioni agli organi cantonali circa l’applicazione delle direttive in generale e nei casi particolari.
+h.122 la competenza dell’organo centrale d’impartire istruzioni agli organi cantonali circa l’applicazione delle direttive in generale e nei casi particolari.
 
-122
+119
 
 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
 (RU 1986 1204).
-123 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
+120 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
 (RU 1986 1204).
-124 Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
+121 Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
 (RU 1978 420).
-125 Introdotta dal n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+122 Introdotta dal n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
 
 22
 
@@ -1538,7 +1524,7 @@ Controlli degli uffici di revisione e di controllo
 blica devono estendere il loro controllo ai sussidi federali, e ne faranno un rapporto
 speciale.
 2 Le istituzioni di utilità pubblica provvedono affinché i fondi usati dai loro organi
-cantonali siano sottoposti a un controllo periodico. I rapporti di controllo sono indirizzati agli organi centrali delle istituzioni di utilità pubblica e all’Ufficio federale.126
+cantonali siano sottoposti a un controllo periodico. I rapporti di controllo sono indirizzati agli organi centrali delle istituzioni di utilità pubblica e all’Ufficio federale.123
 3 L’Ufficio federale può affidare ad un ufficio di revisione precisi incarichi di con-
 
 trollo o esigere da lui indicazioni supplementari.
@@ -1574,12 +1560,12 @@ Tra gli organi cantonali
 
 eseguiscano doppie prestazioni. Il sussidio federale è concesso soltanto per una sola
 prestazione complementare durante il medesimo periodo. L’Ufficio federale può esigere inoltre dai Cantoni che essi prendano dei provvedimenti per riscontrare ed evitare i doppi versamenti.
-2 ...127
-126
+2 ...124
+123
 
 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
 (RU 1986 1204).
-127 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3726).
+124 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3726).
 
 23
 
@@ -1590,7 +1576,7 @@ Prestazioni complementari all’AVS e AI
 
 Tra gli organi cantonali e le istituzioni di utilità pubblica
 
-1 e 2 ...128
+1 e 2 ...125
 3 I Cantoni possono stipulare accordi con le istituzioni di utilità pubblica per coordi-
 
 nare l’attività di queste con quella degli organi cantonali che assegnano le prestazioni complementari.
@@ -1598,12 +1584,12 @@ Art. 54
 
 Tra le casse di compensazione e gli altri organi
 
-1 ...129
+1 ...126
 2 L’Ufficio federale può esigere che le casse di compensazione informino corrente-
 
 mente gli organi d’esecuzione sulle modificazioni del diritto alla rendita di persone
 ad esse note come beneficiarie di prestazioni complementari.
-Art. 54a130
+Art. 54a127
 
 Coordinamento con la riduzione dei premi nell’assicurazione
 malattie
@@ -1626,9 +1612,9 @@ ottobre dell’anno corrente per l’anno successivo.
 mentare, compreso l’ammontare forfettario per l’assicurazione obbligatoria malattie,
 è versata:
 
-128
-129
-130
+125
+126
+127
 
 24
 
@@ -1649,14 +1635,14 @@ Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1
 OPC-AVS/AI
 
 II. Vigilanza della Confederazione
-Art. 55131
+Art. 55128
 
 Ufficio federale delle assicurazioni sociali
 
 La vigilanza prescritta all’articolo 14 LPC è esercitata dall’Ufficio federale, che sorveglia l’applicazione uniforme delle prescrizioni legali e può, a tale scopo e con
 riserva della giurisprudenza, dare agli organi di esecuzione le istruzioni necessarie
 per l’applicazione delle disposizioni in generale ed in casi particolari.
-Art. 56132
+Art. 56129
 Art. 57
 
 Approvazione delle prescrizioni
@@ -1664,10 +1650,10 @@ Approvazione delle prescrizioni
 1 L’approvazione delle disposizioni cantonali giusta l’articolo 15 capoverso 1 LPC, e
 
 di qualsiasi altra prescrizione cantonale emanata sul fondamento di un’autorizzazione di legge, spetta alla Confederazione; tali disposizioni e prescrizioni dovranno
-essere presentate alla Cancelleria federale.133
+essere presentate alla Cancelleria federale.130
 2 Le istituzioni di utilità pubblica sottopongono le loro direttive all’approvazione
 
-dell’Ufficio federale.134
+dell’Ufficio federale.131
 3 L’Ufficio federale va informato di tutte le altre prescrizioni riguardanti le presta-
 
 zioni complementari, in specie delle istruzioni e direttive, come pure degli accordi ai
@@ -1685,14 +1671,14 @@ delle spese di medico, farmacia, cura ospedaliera, cura a domicilio e mezzi ausi
 
 devono adattare le loro direttive alle nuove prescrizioni e sottometterle all’approvazione dell’Ufficio federale.
 
-131
+128
 
 Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992
 (RU 1991 2119).
-132 Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4369).
-133 Nuovo testo giusta il n. 17 dell’all. dell’O del 30 gen. 1991 sull’approvazione di atti
+129 Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4369).
+130 Nuovo testo giusta il n. 17 dell’all. dell’O del 30 gen. 1991 sull’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione (RS 172.068).
-134 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
+131 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
 (RU 1986 1204).
 
 25
@@ -1706,10 +1692,10 @@ Entrata in vigore ed esecuzione
 
 1 La presente ordinanza entra in vigore il 1° gennaio 1971. Alla medesima data, è
 
-abrogata l’ordinanza del 6 dicembre 1965135 concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
+abrogata l’ordinanza del 6 dicembre 1965132 concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
 2 Il Dipartimento è incaricato della esecuzione
 
-Disposizioni finali della modificazione del 12 giugno 1989136
+Disposizioni finali della modifica del 12 giugno 1989133
 a. Applicazione del nuovo articolo 17a (rinuncia alla sostanza)
 1 Le parti della sostanza alle quali si ha rinunciato prima dell’entrata in vigore
 
@@ -1721,12 +1707,12 @@ b. Modificazione degli articoli 1 e 2
 Per le prestazioni complementari in corso, le modificazioni degli articoli 1 e 2 devono essere prese in considerazione al più tardi durante il prossimo esame periodico
 delle condizioni economiche (art. 30).
 
-Disposizione finale della modificazione del 29 novembre 1995137
+Disposizione finale della modifica del 29 novembre 1995134
 In caso di rendita di vecchiaia per coniugi in corso conformemente alle disposizioni
-transitorie della decima revisione dell’AVS138, ogni coniuge ha un diritto proprio a
+transitorie della decima revisione dell’AVS135, ogni coniuge ha un diritto proprio a
 prestazioni complementari in caso di separazione.
 
-Disposizioni finali della modificazione del 26 novembre 1997139
+Disposizioni finali della modifica del 26 novembre 1997136
 a. Modifica dell’articolo 1a OPC-AVS/AI
 1 La prestazione complementare annua spettante a coppie che, nel mese che precede
 l’entrata in vigore della 3a revisione PC, hanno diritto a una prestazione comple-
@@ -1737,11 +1723,11 @@ calcolata secondo il nuovo diritto dall’entrata in vigore della 3a revisione P
 capoverso 3 LPC non è applicabile al coniuge che vive in un ospizio o in un ospedale. In compenso, la prestazione complementare annua di detto coniuge è sottoposta
 ai limiti previsti nell’articolo 3a capoverso 2 LPC.
 
+132
+133
+134
 135
 136
-137
-138
-139
 
 26
 
