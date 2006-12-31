@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962"
 title: "Ordinanza del 14 giugno 1993 relativa alla legge federale sulla protezione dei dati (OLPD)"
 short: "OLPD"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20060701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sulla protezione dei dati
 235.11
 
 (OLPD)
-del 14 giugno 1993 (Stato 20 giugno 2006)
+del 14 giugno 1993 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6, 7, 8, 11, 16, 24 e 36 della legge federale del 19 giugno 19921
@@ -701,7 +701,8 @@ la descrizione dei campi di dati e delle unità organizzative che hanno accesso;
 
 f.
 
-il modo d’accesso degli utenti alla collezione di dati nonché l’estensione dell’accesso;
+il modo d’accesso degli utenti alla collezione di dati nonché l’estensione
+dell’accesso;
 
 g.
 
@@ -826,8 +827,8 @@ devono essere conservati a titolo di prova o per motivi di sicurezza.
 
 Capitolo 3:
 Registro delle collezioni di dati, Incaricato federale della protezione dei
-dati e della trasparenza e Commissione federale della protezione dei dati
-e della trasparenza11
+dati e della trasparenza e Procedura davanti al Tribunale
+amministrativo federale11
 Sezione 1: Registro e registrazione delle collezioni di dati
 Art. 28
 
@@ -855,8 +856,10 @@ collezione di dati l’Incaricato esamina sommariamente la liceità del trattame
 
 Nuovo testo giusta l’art. 27 n. 2 dell’O dell’8 sett. 1999 sull’archiviazione (RS 152.11).
 RS 152.1
-Nuovo espr. giusta il n. 3 dell’all. 2 dell’O del 24 mag. 2006 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.31). Di tale modificazione è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. II 24 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705). Di detta modifica é stato tenuto conto
+in tutto il presente testo.
 
 11
 
@@ -883,7 +886,7 @@ Sede e statuto
 1 Sede dell’Incaricato e del segretariato è Berna.
 2 I rapporti di servizio del segretariato dell’Incaricato sono retti dall’ordinamento dei
 
-funzionari12 e dalle relative disposizioni esecutive.
+funzionari del 30 giugno 192712 e dalle relative disposizioni esecutive.
 Art. 31
 
 Relazioni con altre autorità e privati
@@ -891,12 +894,11 @@ Relazioni con altre autorità e privati
 1 L’Incaricato comunica con il Consiglio federale tramite il capo del Dipartimento
 
 federale di giustizia e polizia. Questi trasmette al Consiglio federale rapporti e raccomandazioni dell’Incaricato, anche se non li approva.
-2 L’Incaricato comunica direttamente con le altre unità amministrative, il Tribunale
-federale, il Tribunale federale delle assicurazioni, le commissioni di arbitrato e di
-ricorso, le autorità estere di protezione dei dati e ogni altra autorità o persona privata
-sottoposta alla legislazione federale sulla protezione dei dati o a quella sul principio di
-trasparenza dell’amministrazione.13
+2 L’Incaricato comunica direttamente con le altre unità amministrative, i Tribunali
 
+della Confederazione, le autorità estere di protezione dei dati e ogni altra autorità o
+persona privata sottoposta alla legislazione federale sulla protezione dei dati o a quella
+sul principio di trasparenza dell’amministrazione.13
 Art. 32
 
 Documentazione
@@ -910,32 +912,36 @@ comunicano le loro decisioni in forma anonima nonché le loro direttive.14
 
 Gestisce un sistema d’informazioni autonomo per la documentazione, la registrazione
 delle pratiche e il registro delle collezioni.
-3 La Commissione federale della protezione dei dati e della trasparenza ha accesso alla
-documentazione scientifica dell’Incaricato.
 
 12
 13
+
 14
 
 12
 
-RS 172.221.10
-Nuovo testo giusta il n. 3 dell’all. 2 dell’O del 24 mag. 2006 sulla trasparenza,
-in vigore dal 1° lug. 2006 (RS 152.31).
+RS 172.221.10. Questi art. sono abrogati. Vedi ora la L del 24 mar. 2000 sul personale
+federale (RS 172.220.1).
+Nuovo testo giusta il n. II 24 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Nuovo testo giusta il n. 3 dell’all. 2 dell’O del 24 mag. 2006 sulla trasparenza,
 in vigore dal 1° lug. 2006 (RS 152.31).
 
 Protezione dei dati – O
 
-Art. 33
-
 235.11
+
+3 Il Tribunale amministrativo federale ha accesso alla documentazione scientifica
+
+dell’Incaricato.15
+Art. 33
 
 Emolumenti
 
 1 I pareri dell’Incaricato (art. 28 LPD) sono sottoposti a emolumento. Si applica
 
-l’ordinanza del 30 ottobre 1985 15 sulle tasse per le prestazioni dell’Ufficio federale di
+l’ordinanza del 30 ottobre 1985 16 sulle tasse per le prestazioni dell’Ufficio federale di
 giustizia.
 2 Non si prelevano emolumenti presso autorità federali o cantonali.
 
@@ -982,19 +988,23 @@ plementari relative in particolare alle possibilità di trattamento dei dati da 
 destinatario o alle misure di protezione dei dati.
 
 Sezione 3:
-Commissione federale della protezione dei dati e della trasparenza
-Art. 35
-1 La commissione può esigere che le siano presentati trattamenti di dati.
-2 Essa comunica le decisioni all’Incaricato.
-3 Per altro, si applica l’ordinanza del 3 febbraio 199316 concernente l’organizzazione e
-
-la procedura delle commissioni federali di ricorso e di arbitrato.
+Procedura davanti al Tribunale amministrativo federale
+Art. 3517
+1 Il Tribunale amministrativo federale può esigere che gli siano presentati trattamenti
+di dati.
 
 15
-16
 
-RS 172.041.14
-RS 173.31
+16
+17
+
+Nuovo testo giusta il n. II 24 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[RU 1985 1699, 1993 1260, 1999 3480 art. 17 n. 1. RU 2006 3371 art. 5]. Vedi ora l'O del
+5 lug. 2006 (RS 172.041.14).
+Nuovo testo giusta il n. II 24 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 13
 
@@ -1002,17 +1012,19 @@ RS 173.31
 
 Proprietà intellettuale
 
+2 Esso comunica le decisioni all’Incaricato.
+
 Capitolo 4: Disposizioni finali
 Art. 36
 
 Modificazione del diritto vigente
 
-1. e 2. ...17
-3. L’ordinanza dell’11 dicembre 198918 concernente il Servizio di controllo
+1. e 2. ...18
+3. L’ordinanza dell’11 dicembre 198919 concernente il Servizio di controllo
 amministrativo è modificata come segue:
 Art. 6 cpv. 2
 ...
-4. L’ordinanza del 31 agosto 199219sul sistema per il trattamento provvisorio dei dati
+4. L’ordinanza del 31 agosto 199220sul sistema per il trattamento provvisorio dei dati
 relativi alla protezione dello Stato è modificata come segue:
 Ingresso
 ...
@@ -1024,7 +1036,7 @@ Art. 20 cpv. 1
 ...
 Art. 22
 Abrogato
-5. L’ordinanza del 26 ottobre 198820 sul censimento federale della popolazione 1990
+5. L’ordinanza del 26 ottobre 198821 sul censimento federale della popolazione 1990
 è modificata come segue:
 Art 8 cpv. 2 primo periodo e cpv. 4
 2 Primo periodo abrogato
@@ -1032,11 +1044,10 @@ Art 8 cpv. 2 primo periodo e cpv. 4
 
 Art. 29 titolo
 ...
-
-17
 18
 19
 20
+21
 
 14
 
@@ -1050,11 +1061,11 @@ Protezione dei dati – O
 
 235.11
 
-6. L’ordinanza del 27 giugno 199021 sul sistema informatizzato per le indagini
+6. L’ordinanza del 27 giugno 199022 sul sistema informatizzato per le indagini
 di polizia è modificata come segue:
 Ingresso
 ...
-7. L’ordinanza del 1° dicembre 198622 sull’Ufficio centrale nazionale INTERPOL
+7. L’ordinanza del 1° dicembre 198623 sull’Ufficio centrale nazionale INTERPOL
 Svizzera è modificata come segue:
 Ingresso
 ...
@@ -1063,8 +1074,8 @@ Art. 14 cpv. 1
 Art. 16 cpv. 1
 ...
 Art. 17 cpv. 2 in fine
-...23
-8. L’ordinanza del 1° dicembre 198624 concernente il Servizio d’identificazione del
+...24
+8. L’ordinanza del 1° dicembre 198625 concernente il Servizio d’identificazione del
 Ministero pubblico della Confederazione è modificata come segue:
 Ingresso
 ...
@@ -1084,12 +1095,12 @@ presente ordinanza devono essere annunciate all’Incaricato entro il 30 giugno 
 cinque anni a decorrere dalla data dell’entrata in vigore della presente ordinanza per
 l’insieme dei trattamenti automatizzati di dati e delle collezioni esistenti.
 
-21
 22
 23
 24
+25
 
-[RU 1990 1070, 1991 ch. I 4, 1993 3293]
+[RU 1990 1070, 1991 ch. I 4, 1993 3293. RU 1995 3641 art. 23 cpv. 1]
 RS 351.21. Le modifiche qui appresso sono inserite nell’O menzionata.
 Questo art. ha attualmente un nuovo testo.
 [RU 1986 2346, 1990 1591 n. I 5 1879, 1992 1618 allegato n. 6, 1996 3099, 1998 1562 2337

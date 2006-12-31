@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962"
 title: "Verordnung vom 14. Juni 1993 zum Bundesgesetz über den Datenschutz (VDSG)"
 short: "VDSG"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über den Datenschutz
 235.11
 
 (VDSG)
-vom 14. Juni 1993 (Stand am 20. Juni 2006)
+vom 14. Juni 1993 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6, 7, 8, 11, 16, 24 und 36 des Bundesgesetzes
@@ -68,8 +68,7 @@ Datenschutz
 7 Wird Auskunft über Daten von verstorbenen Personen verlangt, so ist sie zu ertei-
 
 len, wenn der Gesuchsteller ein Interesse an der Auskunft nachweist und keine überwiegenden Interessen von Angehörigen der verstorbenen Person oder von Dritten
-entgegenstehen. Nahe Verwandtschaft sowie Ehe mit der verstorbenen Person
-begründen ein Interesse.
+entgegenstehen. Nahe Verwandtschaft sowie Ehe mit der verstorbenen Person begründen ein Interesse.
 Art. 2
 
 Ausnahmen von der Kostenlosigkeit
@@ -79,9 +78,7 @@ Ausnahmen von der Kostenlosigkeit
 den, wenn:
 a.
 
-der antragsstellenden Person in den zwölf Monaten vor dem Gesuch die
-gewünschten Auskünfte bereits mitgeteilt wurden und kein schutzwürdiges
-Interesse an einer neuen Auskunftserteilung nachgewiesen werden kann. Ein
+der antragstellenden Person in den zwölf Monaten vor dem Gesuch die gewünschten Auskünfte bereits mitgeteilt wurden und kein schutzwürdiges Interesse an einer neuen Auskunftserteilung nachgewiesen werden kann. Ein
 schutzwürdiges Interesse ist insbesondere gegeben, wenn die Personendaten
 ohne Mitteilung an die betroffene Person verändert wurden;
 
@@ -131,11 +128,9 @@ g.
 Kategorien der an der Datensammlung Beteiligten, das heisst Dritte, die in
 die Datensammlung Daten eingeben und Änderungen an den Daten vornehmen dürfen.
 
-2 Jeder
+2 Jeder Inhaber einer Datensammlung aktualisiert diese Angaben laufend. Der Be-
 
-Inhaber einer Datensammlung aktualisiert diese Angaben laufend. Der
-Beauftragte erfasst periodisch die erfolgten Änderungen.
-
+auftragte erfasst periodisch die erfolgten Änderungen.
 2
 
 2
@@ -405,7 +400,7 @@ im Ausland
 
 schen Gemeinschaften und bei internationalen Organisationen übermitteln Auskunftsgesuche, die bei ihnen gestellt werden, der zuständigen Stelle im eidgenössischen Departement für auswärtige Angelegenheiten. Das Departement regelt die
 Zuständigkeiten.3
-2 Im übrigen gelten für die Auskunftsbegehren über die Militärkontrolle im Ausland
+2 Im Übrigen gelten für die Auskunftsbegehren über die Militärkontrolle im Ausland
 
 die Bestimmungen der Verordnung vom 29. Oktober 19864 über das militärische
 Kontrollwesen.
@@ -463,8 +458,7 @@ Kategorien der Empfänger der Daten;
 
 g.
 
-Kategorien der an der Datensammlung Beteiligten, das heisst Dritte, die
-Daten in eine Datensammlung eingeben und verändern dürfen;
+Kategorien der an der Datensammlung Beteiligten, das heisst Dritte, die Daten in eine Datensammlung eingeben und verändern dürfen;
 
 h.
 
@@ -643,9 +637,8 @@ Projekte zur automatisierten Bearbeitung von Personendaten, damit die Erforderni
 3 Der Beauftragte und das ISB arbeiten im Rahmen ihrer Aktivitäten betreffend die
 
 technischen Massnahmen zusammen. Der Datenschutzbeauftragte holt die Stellungnahme des ISB ein, bevor er solche Massnahmen empfiehlt.
-4 Im übrigen ist die Bundesinformatikverordnung vom 23. Februar 20008 anwend-
+4 Im Übrigen ist die Bundesinformatikverordnung vom 23. Februar 20008 anwendbar.
 
-bar.
 Art. 21
 
 Bearbeitungsreglement
@@ -798,7 +791,7 @@ Bundes oder der Kantone sowie durch private Personen muss vom betroffenen Bundes
 3 Die Genehmigung kann erteilt werden, wenn ein enger Zusammenhang zwischen
 
 der vorgesehenen und derjenigen Datenbearbeitung besteht, für welche die persönliche Identifikationsnummer geschaffen wurde.
-4 Im übrigen wird die Verwendung der AHV-Nummer von der AHV-Gesetzgebung
+4 Im Übrigen wird die Verwendung der AHV-Nummer von der AHV-Gesetzgebung
 
 geregelt.
 Art. 26
@@ -842,8 +835,8 @@ zu Beweis- oder Sicherungszwecken erhalten bleiben müssen.
 
 3. Kapitel:
 Register der Datensammlungen, Eidgenössischer Datenschutz- und
-Öffentlichkeitsbeauftragter und Eidgenössische Datenschutz- und
-Öffentlichkeitskommission11
+Öffentlichkeitsbeauftragter und Verfahren vor dem
+Bundesverwaltungsgericht11
 1. Abschnitt: Register und Registrierung von Datensammlungen
 Art. 28
 
@@ -884,8 +877,8 @@ Bearbeitung empfehlen.
 
 12
 
-Ausdruck gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
-in Kraft seit 1. Juli 2006 (SR 152.31). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 235.11
 
@@ -909,11 +902,12 @@ Beziehungen zu anderen Behörden und privaten Personen
 
 schen Justiz- und Polizeidepartements. Dieser übermittelt dem Bundesrat alle Empfehlungen und Berichte des Datenschutzbeauftragten, selbst wenn er diesen nicht
 zustimmen kann.
-2 Der Beauftragte verkehrt direkt mit den anderen Verwaltungseinheiten, mit dem
+2 Der Beauftragte verkehrt direkt mit den anderen Verwaltungseinheiten, den eid-
 
-Bundesgericht, dem Eidgenössischen Versicherungsgericht, den Schieds- und
-Rekurskommissionen, den ausländischen Datenschutzbehörden und mit allen anderen Behörden und privaten Personen, die der Datenschutzgesetzgebung des Bundes
-oder der Gesetzgebung über das Öffentlichkeitsprinzip der Verwaltung unterstehen.13
+genössischen Gerichten, den ausländischen Datenschutzbehörden und mit allen
+anderen Behörden und privaten Personen, die der Datenschutzgesetzgebung des
+Bundes oder der Gesetzgebung über das Öffentlichkeitsprinzip der Verwaltung
+unterstehen.13
 Art. 32
 
 Dokumentation
@@ -926,27 +920,24 @@ Richtlinien mit.14
 
 verfügen. Er betreibt ein unabhängiges Informationssystem für die Dokumentation,
 die Aktenregistratur und das Register der Datensammlungen.
-3 Die Eidgenössische Datenschutz- und Öffentlichkeitskommission hat Zugriff auf
+3 Das Bundesverwaltungsgericht hat Zugriff auf die wissenschaftliche Dokumenta-
 
-die wissenschaftliche Dokumentation des Beauftragten.
-Art. 33
+tion des Beauftragten.15
 
-Gebühren
-
-1 Für die Gutachten (Art. 28 DSG) des Beauftragten wird eine Gebühr erhoben. Die
-
-Bestimmungen der Verordnung vom 30. Oktober 198515 über Gebühren für Dienstleistungen des Bundesamtes für Justiz sind anwendbar.
 12
 13
+
 14
 15
 
-SR 172.221.10
+SR 172.221.10. Siehe heute das Bundespersonalgesetz vom 24. März 2000
+(SR 172.220.1).
+Fassung gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 Fassung gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
 in Kraft seit 1. Juli 2006 (SR 152.31).
-Fassung gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
-in Kraft seit 1. Juli 2006 (SR 152.31).
-SR 172.041.14
+Fassung gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 13
 
@@ -954,6 +945,13 @@ SR 172.041.14
 
 Datenschutz
 
+Art. 33
+
+Gebühren
+
+1 Für die Gutachten (Art. 28 DSG) des Beauftragten wird eine Gebühr erhoben. Die
+
+Bestimmungen der Verordnung vom 30. Oktober 198516 über Gebühren für Dienstleistungen des Bundesamtes für Justiz sind anwendbar.
 2 Gegenüber Verwaltungseinheiten des Bundes, Behörden und der Kantone wird
 
 keine Gebühr erhoben.
@@ -998,19 +996,24 @@ Art und Umfang des Zugriffs der Benutzer auf die Daten der Datensammlung.
 über die zum Datenschutz getroffenen Massnahmen.
 
 3. Abschnitt:
-Eidgenössische Datenschutz- und Öffentlichkeitskommission
-Art. 35
-1 Die Kommission kann verlangen, dass ihr Datenbearbeitungen vorgelegt werden.
-2 Sie gibt dem Beauftragten ihre Entscheide bekannt.
-3 Im übrigen ist die Verordnung vom 3. Februar 199316 über Organisation und Ver-
+Verfahren vor dem Bundesverwaltungsgericht
+Art. 3517
+1 Das
 
-fahren eidgenössischer Rekurs- und Schiedskommissionen anwendbar.
+Bundesverwaltungsgericht kann verlangen, dass ihm Datenbearbeitungen
+vorgelegt werden.
+
+2 Es gibt dem Beauftragten seine Entscheide bekannt.
 
 16
+17
 
 14
 
-SR 173.31
+[AS 1985 1699, 1993 1260, 1999 3480 Art. 17 Ziff. 1. AS 2006 3371 Art. 5]. Siehe heute
+die V vom 5. Juli 2006 (SR 172.041.14).
+Fassung gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 235.11
 
@@ -1021,11 +1024,11 @@ Art. 36
 
 Änderung des bisherigen Rechts
 
-1.–2. ...17
-3. Die Verordnung vom 11. Dezember 198918 über die Dienststelle für Verwaltungskontrolle wird wie folgt geändert:
+1.–2. ...18
+3. Die Verordnung vom 11. Dezember 198919 über die Dienststelle für Verwaltungskontrolle wird wie folgt geändert:
 Art. 6 Abs. 2 erster Satz
 ...
-4. Die Verordnung vom 31. August 199219 über das provisorische
+4. Die Verordnung vom 31. August 199220 über das provisorische
 Staatsschutz-Informations-System wird wie folgt geändert:
 Ingress
 ...
@@ -1037,7 +1040,7 @@ Art. 20 Abs. 1
 ...
 Art. 22
 Aufgehoben
-5. Die Verordnung vom 26. Oktober 198820 über die Eidgenössische
+5. Die Verordnung vom 26. Oktober 198821 über die Eidgenössische
 Volkszählung 1990 wird wie folgt geändert:
 Art. 28 Abs. 2 erster Satz und Abs. 4
 2 Erster Satz aufgehoben
@@ -1046,10 +1049,10 @@ Art. 28 Abs. 2 erster Satz und Abs. 4
 Art. 29 Sachüberschrift
 ...
 
-17
 18
 19
 20
+21
 
 Aufgehoben durch Anhang Ziff. II 7 der Bundesinformatikverordnung vom
 23. Febr. 2000 [AS 2000 1227].
@@ -1063,11 +1066,11 @@ Aufgehoben durch Anhang Ziff. II 7 der Bundesinformatikverordnung vom
 
 Datenschutz
 
-6. Die Verordnung vom 27. Juni 199021 über das automatisierte Fahndungssystem
+6. Die Verordnung vom 27. Juni 199022 über das automatisierte Fahndungssystem
 wird wie folgt geändert:
 Ingress
 ...
-7. Die Verordnung vom 1. Dezember 198622 über das Nationale Zentralbüro
+7. Die Verordnung vom 1. Dezember 198623 über das Nationale Zentralbüro
 INTERPOL Schweiz wird wie folgt geändert:
 Ingress
 ...
@@ -1077,7 +1080,7 @@ Art. 16 Abs. 1
 ...
 Art. 17 Abs. 2 zweiter Satzteil
 ...
-8. Die Verordnung vom 1. Dezember 198623 über den Erkennungsdienst
+8. Die Verordnung vom 1. Dezember 198624 über den Erkennungsdienst
 der Bundesanwaltschaft wird wie folgt geändert:
 Ingress
 ...
@@ -1097,9 +1100,9 @@ anzumelden.
 
 innerhalb von fünf Jahren nach Inkrafttreten der vorliegenden Verordnung für sämtliche automatisierten Bearbeitungen und Datensammlungen zu verwirklichen.
 
-21
 22
 23
+24
 
 16
 
