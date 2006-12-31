@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "497.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Tierschutz"
 lang: "rm"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/46025/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46026/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8603"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ la regenza;
 
 b)
 
-il departement da l'intern e da l'economia publica;
+il departament da l'intern e da l'economia publica;
 
 c)
 
@@ -217,7 +217,7 @@ Art.
 
 c) annunzia
 
-L'uffizi chantunal da veterinari annunzia immediatamain sias decisiuns a l'uffizi federal da veterinaria.
+L'uffizi chantunal da veterinari annunzia immediatamain sias decisiuns a l'uffizi federal veterinar.
 Art.
 
 13
@@ -225,7 +225,7 @@ Art.
 d) terminaziun
 
 La possessura u il possessur da la permissiun sto communitgar la terminaziun dals experiments cun animals sin in
-formular spezial a l'uffizi chantunal da veterinari, e quai ul pli tard entaifer dus mais suenter la terminaziun dals
+formular spezial a l'uffizi chantunal da veterinari, e quai il pli tard entaifer dus mais suenter la terminaziun dals
 experiments. Sin dumonda sto la possessura u il possessur da la permissiun far in rapport curt per l'uffizi chantunal da
 veterinari davart l'andament da l'experiment.
 IV.
@@ -285,7 +285,7 @@ Indemnisaziuns
 l'ordinaziun davart ils collavuraturs en uffizi accessori dal chantun Grischun.
 2 Per la cooperaziun tar il giudicament da fatgs survegnan las expertas u ils experts ina indemnisaziun tenor la tariffa per
 
-veterinarias e veterinaris uffizials. 17
+veterinarias e veterinaris uffizials 17 .
 Art.
 
 18bis 18
@@ -295,31 +295,28 @@ Contribuziuns
 La regenza concluda davart las prestaziuns da contribuziuns en il senn da la lescha davart ils fatgs da veterinari 19 e
 fixescha las cundiziuns e pretensiuns.
 V.
-Art.
 
 Protecziun giuridica
+
+Art.
+VI.
+
 19 20
 
 Recurs
 
-1 Cunter disposiziuns dals organs executivs è admess il recurs administrativ al departament cumpetent tenor la lescha
+Procedura penala
 
-chantunala davart la procedura en fatgs administrativs e constituziunals 21 .
-2 Cunter las decisiuns e disposiziuns dals departaments è admess il recurs a la dretgira administrativa tenor la lescha
-
-chantunala davart la dretgira administrativa 22 .
-VI.
 Art.
 
-Procedura penala
 20
 
 Persecuziun penala
 
-1 La persecuziun penala sa drizza tenor las disposiziuns da la lescha davart procedura la penala. 23
+1 La persecuziun penala sa drizza tenor las disposiziuns da la lescha davart procedura la penala 21 .
 2 Sch'i vegn, en cas da surpassaments, da la bell'entschatta en dumonda mo ina multa, è – tenor l'ordinaziun davart la
 
-procedura penala administrativa 24 – il giudicament chaussa da la regenza.
+procedura penala administrativa 22 – il giudicament chaussa da la regenza.
 VII.
 
 Disposiziuns finalas
@@ -330,7 +327,7 @@ Art.
 
 Entrada en vigur
 
-Questa ordinaziun executiva vegn messa en vigur da la regenza suenter l'approvaziun da la confederaziun. 25
+Questa ordinaziun executiva vegn messa en vigur da la regenza suenter l'approvaziun da la confederaziun. 23
 Art.
 
 22
@@ -338,7 +335,6 @@ Art.
 Disposiziuns executivas
 
 La regenza relascha las disposiziuns executivas necessarias.
-
 annotaziun finala
 1
 
@@ -418,25 +414,18 @@ DG 914.000
 
 20
 
-versiun tenor CCG dals 26 da matg 1994; vesair A tar l'art. 2
+abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5017; entrà en vigur il 1. da schaner 2007
 
 21
 
-DG 370.500
+DG 350.000
 
 22
 
-DG 370.100
-
-23
-
-DG 350.000
-
-24
-
 DG 350.490
 
-25
+23
 
 approvada dal cussegl federal ils 18 da november 1982 e messa en vigur da la regenza per il 1. da schaner 1983,
 revisiun parziala dals 26 da matg 1994 dal DFE approvada ils 22 d'avust 1994 e messa en vigur cun CR dals 6 da

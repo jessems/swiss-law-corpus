@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "497.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Tierschutz"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/46025/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8603"
 format: "pdf"
 ---
@@ -294,14 +294,7 @@ Art.
 
 19 20
 
-Beschwerden
-
-1 Gegen Verfügungen der Vollzugsorgane ist die Verwaltungsbeschwerde an das zuständige Departement nach dem
-
-kantonalen Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen 21 zulässig.
-2 Gegen Entscheide und Verfügungen des Departementes ist der Rekurs an das Verwaltungsgericht nach dem
-
-kantonalen Gesetz über die Verwaltungsgerichtsbarkeit 22 zulässig.
+.
 VI.
 
 Strafverfahren
@@ -312,10 +305,10 @@ Art.
 
 Strafverfolgung
 
-1 Die Strafverfolgung richtet sich nach den Bestimmungen des Gesetzes über die Strafrechtspflege. 23
+1 Die Strafverfolgung richtet sich nach den Bestimmungen des Gesetzes über die Strafrechtspflege. 21
 2 Fällt bei Übertretungen zum vornherein nur Busse in Betracht, obliegt die Beurteilung der Regierung nach der
 
-Verordnung über das Verwaltungsstrafverfahren. 24
+Verordnung über das Verwaltungsstrafverfahren. 22
 VII.
 
 Schlussbestimmungen
@@ -326,7 +319,7 @@ Art.
 
 Inkrafttreten
 
-Diese Vollziehungsverordnung wird nach der Genehmigung durch den Bundesrat von der Regierung in Kraft gesetzt. 25
+Diese Vollziehungsverordnung wird nach der Genehmigung durch den Bundesrat von der Regierung in Kraft gesetzt. 23
 Art.
 
 22
@@ -413,25 +406,18 @@ BR 914.000
 
 20
 
-Fassung gemäss GRB vom 26. Mai 1994; siehe FN zu Art. 2
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_517; am 1. Januar 2007 in Kraft getreten.
 
 21
 
-BR 370.500
+BR 350.000
 
 22
 
-BR 370.l00
-
-23
-
-BR 350.000
-
-24
-
 BR 350.490
 
-25
+23
 
 Vom Bundesrat am 18. November 1982 genehmigt und von der Regierung auf den 1. Januar 1983 in Kraft gesetzt;
 Teilrevision vom 26. Mai 1994 vom EVD am 22. August 1994 genehmigt und mit RB vom 6. Dezember 1994 auf den 1.
