@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordonnance du 7 décembre 1998 concernant les suppléments et les aides dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -38,7 +38,7 @@ Art. 2
 
 Supplément versé pour le lait transformé en fromage
 
-1 La Confédération verse aux producteurs un supplément de 18 centimes par kilo-
+1 La Confédération verse aux producteurs un supplément de 15 centimes par kilo-
 
 gramme de lait transformé en fromage.5
 2 Lorsque dans une entreprise de transformation, la totalité du lait est ajustée à une
@@ -62,8 +62,8 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 4
 Abrogée par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5491).
 5
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er mai 2005
-(RO 2004 5481).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 893).
 6
 Nouvelle teneur selon le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3050)
@@ -88,11 +88,11 @@ Art. 3
 
 Supplément de non-ensilage
 
-1 La Confédération verse en plus aux producteurs un supplément de 4 centimes par
+1 La Confédération verse en plus aux producteurs un supplément de 3 centimes par
 
 kilo de lait de vaches nourries sans ensilage, si ce lait est transformé en fromage
-d’un des degrés de consistance suivants mentionnés à l’art. 55, al. 2, de l’ordonnance
-du 1er mars 1995 sur les denrées alimentaires9:
+d’un des degrés de consistance suivants mentionnés à l’art. 38, al. 2, de l’ordonnance
+du DFI du 23 novembre 2005 sur les denrées alimentaires d’origine animale9:10
 a.
 
 extra-dur;
@@ -103,13 +103,13 @@ dur; ou
 
 c.
 
-mi-dur.10
+mi-dur.11
 
 1bis Lorsque dans une entreprise de transformation, la totalité du lait est ajustée à une
 
 teneur en matière grasse déterminée par centrifugation avant la transformation en
 fromage, le supplément est multiplié par le facteur figurant à l’annexe 2, en fonction
-de la teneur en matière grasse.11
+de la teneur en matière grasse.12
 2 Ce supplément n’est versé que pour le lait qui a été transformé sans les additifs
 
 visés par la législation relative aux denrées alimentaires, à l’exception des cultures,
@@ -131,13 +131,16 @@ ments au service administratif (art. 17).
 9
 10
 11
+12
 
 2
 
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5491).
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 842).
-RS 817.02
+RS 817.022.108
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 893).
 Nouvelle teneur selon le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3050)
 Introduit par le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
@@ -164,7 +167,7 @@ Section 3
 
 Aides accordées dans le pays
 
-Art. 612
+Art. 613
 
 Aides pour le beurre
 
@@ -177,7 +180,7 @@ beurre une aide par kilogramme de matière grasse du lait. Une aide éventuelle 
 en application de l’al. 1 est préalablement déduite.
 3 Le droit aux aides naît au moment de la vente du beurre.
 
-Art. 6a13
+Art. 6a14
 
 Aide pour la matière grasse du lait contenue dans les glaces
 
@@ -212,8 +215,8 @@ qui, sous la forme de lait écrémé en poudre ou de lait écrémé, sert à la 
 
 a.
 
-12
 13
+14
 
 qui produisent et vendent ou utilisent eux-mêmes dans leur entreprise des
 concentrés de protéine, de la caséine acide, de la caséine-présure et des
@@ -250,7 +253,7 @@ Aides pour le lait écrémé affouragé
 
 La Confédération verse des aides pour le lait écrémé produit dans l’exploitation ou
 le lait écrémé du pays acheté, affouragé à l’état frais.
-Art. 8a14
+Art. 8a15
 
 Aide pour la poudre de lait entier et pour le lait concentré
 
@@ -264,7 +267,7 @@ L’aide est aussi octroyée si la poudre de lait entier est fabriquée dans l�
 grasse du lait.
 3 Le lait concentré non sucré produit à base de lait du pays est assimilé à la poudre
 
-de lait entier.15
+de lait entier.16
 Art. 9
 
 Montant
@@ -281,8 +284,8 @@ vice administratif.
 
 adressées au service administratif au moins une fois par an.
 
-14
 15
+16
 
 4
 
@@ -317,7 +320,7 @@ Versement
 a.
 
 du fromage des numéros du tarif 0406.10, 0406.20, 0406.30, ex 0406.40 et
-0406.90 de la loi du 9 octobre 1986 sur le tarif des douanes16, exporté vers
+0406.90 de la loi du 9 octobre 1986 sur le tarif des douanes17, exporté vers
 les pays ne faisant pas partie de la CE;
 
 b.
@@ -363,7 +366,7 @@ du tarif.
 
 l’accorder pour autant que les conditions visées aux art. 12, al. 1, let. b, et 13 soient
 remplies.
-16
+17
 
 RS 632.10 annexe
 
@@ -376,7 +379,7 @@ Agriculture
 4 La demande doit être accompagnée de la décision de l’office visée à l’al. 3 et de la
 
 déclaration d’exportation des autorités douanières suisses.
-5 ...17
+5 ...18
 
 Art. 16
 
@@ -440,10 +443,10 @@ Mandat de prestations
 
 portée, la procédure, les conditions et la rétribution des prestations exigées font
 l’objet d’un contrat.
-2 Le mandat de prestations est adjugé conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics18.
+2 Le mandat de prestations est adjugé conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics19.
 
-17
 18
+19
 
 6
 
@@ -506,7 +509,7 @@ vendues sans transformation;
 
 c.
 
-transformées dans l’entreprise.19
+transformées dans l’entreprise.20
 
 2bis Quant à la quantité de matière première transformée dans l’entreprise, il convient
 
@@ -521,15 +524,15 @@ le type de produits fabriqué;
 
 c.
 
-la quantité de produits fabriquée.20
+la quantité de produits fabriquée.21
 
 2ter Les données sont communiquées conformément à la structure de saisie prédéfinie
 
-par le service administratif.21
+par le service administratif.22
 
-19
 20
 21
+22
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
@@ -547,8 +550,8 @@ Agriculture
 3 L’utilisateur de lait est tenu de conserver pendant au moins trois ans les enregis-
 
 trements, rapports et justificatifs concernant les aides et les suppléments qui sont
-nécessaires aux contrôles.22
-Art. 21a23
+nécessaires aux contrôles.23
+Art. 21a24
 
 Mention d’utilisation
 
@@ -572,8 +575,8 @@ Exécution
 1 L’office est chargé de l’exécution de la présente ordonnance.
 2 L’office effectue des contrôles par sondage et ouvre une enquête s’il soupçonne
 
-des infractions.24
-3 Il ordonne des mesures administratives en vertu des art. 169 à 171 LAgr.25
+des infractions.25
+3 Il ordonne des mesures administratives en vertu des art. 169 à 171 LAgr.26
 
 Art. 23
 
@@ -582,10 +585,10 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 1er mai 1999.
 2 Elle a effet jusqu’au 30 avril 2009.
 
-22
 23
 24
 25
+26
 
 8
 
@@ -599,7 +602,7 @@ Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 2545).
 
 Soutien du prix du lait
 
-Annexe 126
+Annexe 127
 (art. 7, al. 4)
 
 Exigences qualitatives pour la poudre de lait écrémé servant
@@ -615,7 +618,7 @@ pH
 Solubilité
 Epreuve de filtration
 
-26
+27
 
 Exigence
 
@@ -645,7 +648,7 @@ Anciennement Annexe.
 
 Agriculture
 
-Annexe 227
+Annexe 228
 (art. 2, al. 2)
 
 Facteurs de conversion servant au calcul des suppléments
@@ -691,7 +694,7 @@ Facteur
 1.003
 1.000
 
-27
+28
 
 10
 
