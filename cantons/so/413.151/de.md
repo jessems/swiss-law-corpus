@@ -3,296 +3,210 @@ jurisdiction: "SO"
 number: "413.151"
 title: "Verordnung über den schulpsychologischen Dienst"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/77459/de"
+version: "2007-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.151/versions/3496/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15539"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.151
-Verordnung über den
-schulpsychologischen Dienst
-RRB vom 12. September 1980
+
+Verordnung über den schulpsychologischen Dienst
+
+Vom 12.09.1980 (Stand 01.01.2007)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Ziffer 5 des Volksbeschlusses betreffend den Ausbau des kinderpsychiatrischen und schulpsychologischen Dienstes des Kantons Solo1
-thurn vom 8. Dezember 1963 ) und auf § 16 Absatz 3 des Volksschulgeset2
-zes vom 14. September 1969 )
+
+gestützt auf Ziffer 5 des Volksbeschlusses betreffend den Ausbau des kinderpsychiatrischen und schulpsychologischen Dienstes des Kantons Solothurn vom 8. Dezember 1963[^1] und auf § 16 Absatz 3 des Volksschulgesetzes vom 14. September 1969[^2]
+
 beschliesst:
-§ 1.
-Aufgaben
-Der Kanton Solothurn führt für die Volksschule einen schulpsychologischen Dienst (nachfolgend SPD) zur Erfüllung von folgenden Aufgaben:
-1. Allgemein
-Untersuchung und Behandlung von Erziehungsschwierigkeiten,
-Leistungs- und Verhaltensstörungen.
-2. Im Speziellen
-Mitwirkung bei der Früherfassung und Einschulung von Kindern mit
-3
-Minderleistungen. )
-4
-− Mitwirkung bei der Einweisung in Kleinklassen ) und Sonderschulen, bei Rückversetzung in die Primarschule oder in die Oberschule
-sowie bei weiteren schulischen Massnahmen.
-− Abklärung bei Anträgen auf vorzeitigen Schuleintritt.
-− Befreiung vom Besuch des 9. Schuljahres aus charakterlichen Gründen.
-− Abklärung in Fällen, bei denen die Invalidenversicherung eine Begutachtung verlangt.
-− Abklärung bei weiteren schulischen Massnahmen nach Weisung des
-5
-Departementes für Bildung und Kultur ) im Einzelfall.
-− Mitwirkung im Rahmen der Lehrerausbildung und der Lehrerfortbildung.
-6
-− Mitwirkung bei der Schulentwicklung ).
-7
-3. Ausnahme Versetzungen von Kleinklassen ) in die Primar- oder in die
-Oberschule können, sofern Eltern, Lehrer und der Inspektor für Klein-
 
-________________
-1
+###### § 1 Aufgaben
 
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-2
-3
+<sup>1</sup> Der Kanton Solothurn führt für die Volksschule einen schulpsychologischen Dienst (nachfolgend SPD) zur Erfüllung von folgenden Aufgaben:[^3]
 
-BGS 413.15.
-BGS 413.111.
-Fassung vom 10. Januar 1995; GS 93, 436.
-Fassung vom 19. September 1983; GS 89, 317.
-neue Departementsbezeichnung ab 1. August 2000.
-Fassung vom 10. Januar 1995; GS 93, 436.
-Fassung vom 19. September 1983; GS 98, 317.
+- a) Allgemein: Untersuchung und Behandlung von Erziehungsschwierigkeiten, Leistungs- und Verhaltensstörungen.
+- b)\* Im Speziellen: Mitwirkung bei der Früherfassung und Einschulung von Kindern mit Minderleistungen:
+  -  Mitwirkung bei der Einweisung in Kleinklassen und Sonderschulen, bei Rückversetzung in die Primarschule oder in die Oberschule sowie bei weiteren schulischen Massnahmen;
+  -  Abklärung bei Anträgen auf vorzeitigen Schuleintritt;
+  -  Befreiung vom Besuch des 9. Schuljahres aus charakterlichen Gründen;
+  -  Abklärung in Fällen, bei denen die Invalidenversicherung eine Begutachtung verlangt;
+  -  Abklärung bei weiteren schulischen Massnahmen nach Weisung des Departementes für Bildung und Kultur[^4] im Einzelfall;
+  -  Mitwirkung im Rahmen der Lehrerausbildung und der Lehrerfortbildung;
+  -  Mitwirkung bei der Schulentwicklung.
+- c)\* Ausnahme: Versetzungen von Kleinklassen[^5] in die Primar- oder in die Oberschule können, sofern Eltern, Lehrer und der Inspektor für Kleinklassen und Sonderschulen einverstanden sind, ohne Mitwirkung des SPD erfolgen.
 
-1
+###### § 2\* Organisation
 
-413.151
-1
+<sup>1</sup> Der SPD wird in Regionalstellen aufgeteilt:
 
-klassen ) und Sonderschulen einverstanden sind, ohne Mitwirkung des
-SPD erfolgen.
-2
+- a) Zentralstelle Solothurn;
+- b) Regionalstelle Olten;
+- c) Regionalstelle Breitenbach.
 
-§ 2. ) Organisation
-Der SPD wird in Regionalstellen aufgeteilt:
-1. Zentralstelle Solothurn,
-2. Regionalstelle Olten,
-3. Regionalstelle Breitenbach.
-3
+###### § 3\* …
 
-§ 3. ... )
-4
+###### § 4\* b) Leitung
 
-§ 4. ) b) Leitung
-1
-Ein Psychologe amtet als kantonaler Leiter des SPD. Er vertritt diesen
-nach aussen und im Verkehr mit den ihm übergeordneten Instanzen. Er ist
-gleichzeitig Regionalstellenleiter.
-2
-Die Konferenz der Mitarbeiter des SPD steht ihm als beratendes Organ
-zur Seite.
-3
-Für die Regionalstelle ist ein Regionalstellenleiter zuständig.
-5
+<sup>1</sup> Ein Psychologe amtet als kantonaler Leiter des SPD. Er vertritt diesen nach aussen und im Verkehr mit den ihm übergeordneten Instanzen. Er ist gleichzeitig Regionalstellenleiter.
 
-§ 5. ... )
-6
+<sup>2</sup> Die Konferenz der Mitarbeiter des SPD steht ihm als beratendes Organ zur Seite.
 
-§ 6. ) d) Praktikanten
-Der SPD kann im Rahmen des Voranschlages Praktikanten einstellen.
-§ 7.
-e) weitere Mitarbeiter
-7
-Das Departement für Bildung und Kultur ) kann im Einvernehmen mit dem
-SPD für besondere Aufgaben geeignete Lehrer und Kindergärtnerinnen
-beiziehen.
-§ 8.
+<sup>3</sup> Für die Regionalstelle ist ein Regionalstellenleiter zuständig.
 
-Zuweisung
-a) Berechtigte
-8
-Berechtigt, den SPD in Anspruch zu nehmen, sind ):
-9
-1. Schüler, Eltern );
-2. Kindergärtnerin, Lehrer;
-3. Arzt, Schularzt;
-4. Psychiatrischer Dienst für Kinder und Jugendliche;
-5. Schul- und Vormundschaftsbehörden;
-6. Invalidenversicherung;
-7. Gerichte.
-________________
-1
+###### § 5\* …
 
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
-2
-3
+###### § 6\* d) Praktikanten
 
-2
+<sup>1</sup> Der SPD kann im Rahmen des Voranschlages Praktikanten einstellen.
 
-Fassung vom 19. September 1983; GS 89, 317.
-§ 2 Fassung vom 10. Januar 1995; GS 93, 436.
-§ 3 aufgehoben am 10. Januar 1995.
-§ 4 Fassung vom 10. Januar 1995.
-§ 5 aufgehoben am 10. Januar 1995.
-§ 6 Fassung vom 10. Januar 1995.
-neue Departementsbezeichnung ab 1. August 2000.
-Fassung vom 10. Januar 1995; GS 93, 436.
-Fassung vom 10. Januar 1995; GS 93, 436.
+###### § 7 e) weitere Mitarbeiter
 
-413.151
-1
+<sup>1</sup> Das Departement für Bildung und Kultur[^6] kann im Einvernehmen mit dem SPD für besondere Aufgaben geeignete Lehrer und Kindergärtnerinnen beiziehen.
 
-§ 9. ) b) Verfahren
-Eltern und Schüler können den SPD von sich aus in Anspruch nehmen, die
-übrigen nach § 8 Berechtigten nach Anhörung der Eltern.
-2
-Wenn die Eltern eine Abklärung der Situation ihres Kindes durch den
-Schulpsychologischen Dienst ablehnen und damit die gesetzliche Begutachtung durch diese Dienststelle verunmöglichen, entscheidet die zuständige Aufsichtsbehörde nach Anhörung der Eltern aufgrund eines Antrages
-der Kindergärtnerin beziehungsweise der Lehrkraft gemäss den vorhandenen Unterlagen.
-1
+###### § 8 Zuweisung a) Berechtigte
 
-§ 10. Vorgehen
-Das Vorgehen bei der Untersuchung von Kindern richtet sich nach folgen2
-den Grundsätzen ):
-1. Untersuchung;
-2. Feststellung der Diagnose;
-3. Aussprache mit den Berechtigten nach § 8 und mündliche Bekanntgabe des Befundes;
-4. Mündliche Orientierung der Eltern, schriftlicher Antrag mit Stellungnahme der Eltern an die zuständige Instanz und an die Eltern, Orientierung der Lehrer über die vorgeschlagenen Massnahmen;
-5. Beratungen und Behandlungen soweit nötig und durch den SPD mög3
-lich );
-3
-6. Zuweisung an andere Fachstellen soweit erforderlich ).
-bis 4
+<sup>1</sup> Berechtigt, den SPD in Anspruch zu nehmen, sind:\*
 
-§ 10 . ) Einschulungsabklärung
-In Abweichung von § 10 richtet sich das Vorgehen bei Einschulungsabklärungen nach folgenden Grundsätzen:
-1. In jeder Schulgemeinde hat die für die Primarschule zuständige Aufsichtsbehörde ein Einschulungsteam zu bilden, das sich wie folgt zusammensetzt:
-a) ein Mitglied der zuständigen Aufsichtsbehörde, Leitung;
-b) eine Vertretung der Kindergärtnerinnen;
-c) eine Vertretung der Einführungsklassenlehrkräfte;
-d) eine Vertretung der Unterstufenlehrkräfte;
-e) eine Vertretung des SPD.
-Das Team konstituiert sich im übrigen selbst.
-2. In kleinen Gemeinden kann das Einschulungsteam nach Absprache
-zwischen der zuständigen Aufsichtsbehörde und dem Schulpsychologischen Dienst reduziert werden.
-3. Aussprache des Teams mit den Eltern und bei Bedarf mit dem betroffenen Kind und der betroffenen Kindergärtnerin.
-4. Mündliche Orientierung der Eltern, schriftlicher Antrag mit Stellungnahme der Eltern an die zuständige Aufsichtsbehörde sowie zur
-Kenntnisnahme an die Eltern.
-________________
-1
+- a)\* Schüler, Eltern;
+- b) Kindergärtnerin, Lehrer;
+- c) Arzt, Schularzt;
+- d) Psychiatrischer Dienst für Kinder und Jugendliche;
+- e) Schul- und Vormundschaftsbehörden;
+- f) Invalidenversicherung;
+- g) Gerichte.
 
-)
-)
-)
-4
-)
-2
-3
+###### § 9\* b) Verfahren
 
-§ 9 Fassung vom 10. Januar 1995.
-Fassung vom 10. Januar 1995; GS 93, 436.
-Fassung vom 10. Januar 1995; GS 93, 436.
-bis
-§ 10 eingefügt am 10. Januar 1995; GS 93, 436.
+<sup>1</sup> Eltern und Schüler können den SPD von sich aus in Anspruch nehmen, die übrigen nach § 8 Berechtigten nach Anhörung der Eltern.
 
-3
+<sup>2</sup> Wenn die Eltern eine Abklärung der Situation ihres Kindes durch den Schulpsychologischen Dienst ablehnen und damit die gesetzliche Begutachtung durch diese Dienststelle verunmöglichen, entscheidet die zuständige Aufsichtsbehörde nach Anhörung der Eltern aufgrund eines Antrages der Kindergärtnerin beziehungsweise der Lehrkraft gemäss den vorhandenen Unterlagen.
 
-413.151
-5. Sofern sich dies als notwendig erweist, kann der Vertreter des SPD
-anstelle des Verfahrens gemäss Ziffer 3 eine Einzelfallabklärung gemäss dem Verfahren von § 10 durchführen.
-§ 11. Ort der Untersuchung
-1
-Die Untersuchung gemäss § 10 findet in der Regel im zuständigen Regio1
-nalzentrum statt. )
-2
-Bei Untersuchung am Wohnort haben die Gemeinden die dafür erforderlichen Räumlichkeiten zur Verfügung zu stellen.
-2
+###### § 10 Vorgehen
 
-§ 12. ) Kosten
-1
-Die Besoldungskosten (einschliesslich Sozialleistungen) des schulpsychologischen Dienstes werden nach Abzug allfälliger Leistungen der Invalidenversicherung nach den Vorschriften über die Aufteilung der Lehrerbesoldungskosten zwischen Kanton und Gemeinden aufgeteilt. Der Anteil
-der Gemeinden berechnet sich nach der Klassifikation der Einwohnergemeinden zur Berechnung des staatlichen Anteils an den Besoldungskosten
-für die Lehrkräfte an der Volksschule, an Kindergärten und an Musikschulen.
-2
-Die übrigen Kosten trägt der Kanton.
-§ 13. Schweigepflicht
-Die Mitarbeiter des SPD sind zur Geheimhaltung der beruflich wahrgenommenen Kenntnisse verpflichtet. Personen und Behörden, die einer
-gesetzlichen Schweigepflicht unterstehen, können im Bedarfsfall vom SPD
-die Abgabe von Gutachten über § 10 Ziffer 4 hinaus verlangen. Akten
-dürfen nur schulpsychologischen und psychiatrischen Dienststellen herausgegeben werden. Die Herausgabe von Akten an Personen, die einer gesetzlichen Schweigepflicht nicht unterstehen, bedarf der Zustimmung des
-Regierungsrates.
-§ 14. Zusammenarbeit
-Der Leiter des SPD ist zur Zusammenarbeit mit Behörden und Institutionen, die sich mit der Fürsorge für Kinder und Jugendliche befassen, verpflichtet.
-§ 15. Fortbildung
-Der Leiter des SPD unterbreitet Vorschläge für die Fortbildung des Fachpersonals.
-3
+<sup>1</sup> Das Vorgehen bei der Untersuchung von Kindern richtet sich nach folgenden Grundsätzen:[^7]\*
 
-§ 16. ) Unterstellung
-Der SPD untersteht administrativ dem Vorsteher des Amtes für Volksschule
-und Kindergarten. Der SPD ist fachtechnisch unabhängig.
+- a) Untersuchung;
+- b) Feststellung der Diagnose;
+- c) Aussprache mit den Berechtigten nach § 8 und mündliche Bekanntgabe des Befundes;
+- d) Mündliche Orientierung der Eltern, schriftlicher Antrag mit Stellungnahme der Eltern an die zuständige Instanz und an die Eltern, Orientierung der Lehrer über die vorgeschlagenen Massnahmen;
+- e)\* Beratungen und Behandlungen soweit nötig und durch den SPD möglich;
+- f)\* Zuweisung an andere Fachstellen soweit erforderlich.
 
-________________
-1
+###### § 10<sup>bis</sup>\* Einschulungsabklärung
 
-)
-)
-)
+<sup>1</sup> In Abweichung von § 10 richtet sich das Vorgehen bei Einschulungsabklärungen nach folgenden Grundsätzen:[^8]
 
-2
-3
+- a) In jeder Schulgemeinde hat die für die Primarschule zuständige Aufsichtsbehörde ein Einschulungsteam zu bilden, das sich wie folgt zusammensetzt:
+  -  ein Mitglied der zuständigen Aufsichtsbehörde, Leitung;
+  -  eine Vertretung der Kindergärtnerinnen;
+  -  eine Vertretung der Einführungsklassenlehrkräfte;
+  -  eine Vertretung der Unterstufenlehrkräfte;
+  -  eine Vertretung des SPD;
+  -  Das Team konstituiert sich im übrigen selbst.
+- b) In kleinen Gemeinden kann das Einschulungsteam nach Absprache zwischen der zuständigen Aufsichtsbehörde und dem Schulpsychologischen Dienst reduziert werden.
+- c) Aussprache des Teams mit den Eltern und bei Bedarf mit dem betroffenen Kind und der betroffenen Kindergärtnerin.
+- d) Mündliche Orientierung der Eltern, schriftlicher Antrag mit Stellungnahme der Eltern an die zuständige Aufsichtsbehörde sowie zur Kenntnisnahme an die Eltern.
+- e) Sofern sich dies als notwendig erweist, kann der Vertreter des SPD anstelle des Verfahrens gemäss Ziffer 3 eine Einzelfallabklärung gemäss dem Verfahren von § 10 durchführen.
 
-4
+###### § 11 Ort der Untersuchung
 
-§ 11 Abs. 1 Fassung vom 10. Januar 1995.
-§ 12 Fassung vom 24. Februar 1998.
-§ 16 Fassung vom 10. Januar 1995; GS 93, 436.
+<sup>1</sup> Die Untersuchung gemäss § 10 findet in der Regel im zuständigen Regionalzentrum statt.\*
 
-413.151
-§ 17. Vollzug
-1
-Das Departement für Bildung und Kultur ) trifft die zum Vollzug notwendigen Verfügungen.
-§ 18. Aufhebung geltenden Rechts
-2
-Die Verordnung über den SPD vom 1. Juni 1973 ) wird aufgehoben.
-§ 19. Inkrafttreten
-3
-Die Verordnung tritt mit der Publikation im Amtsblatt in Kraft. )
-Inkrafttreten am 18. September 1980
+<sup>2</sup> Bei Untersuchung am Wohnort haben die Gemeinden die dafür erforderlichen Räumlichkeiten zur Verfügung zu stellen.
 
-________________
-1
+###### § 12\* Kosten
 
-)
-)
-)
+<sup>1</sup> Der Kanton trägt die Kosten des schulpsychologischen Dienstes.
 
-2
-3
+###### § 13 Schweigepflicht
 
-neue Departementsbezeichnung ab 1. August 2000.
-GS 86,162.
-Inkrafttreten der Änderungen vom:
-- 10. Januar 1995 am 20. Januar 1995;
-- 24. Februar 1998 am1. Januar 1999.
+<sup>1</sup> Die Mitarbeiter des SPD sind zur Geheimhaltung der beruflich wahrgenommenen Kenntnisse verpflichtet. Personen und Behörden, die einer gesetzlichen Schweigepflicht unterstehen, können im Bedarfsfall vom SPD die Abgabe von Gutachten über § 10 Ziffer 4 hinaus verlangen. Akten dürfen nur schulpsychologischen und psychiatrischen Dienststellen herausgegeben werden. Die Herausgabe von Akten an Personen, die einer gesetzlichen Schweigepflicht nicht unterstehen, bedarf der Zustimmung des Regierungsrates.
 
-5
+###### § 14 Zusammenarbeit
+
+<sup>1</sup> Der Leiter des SPD ist zur Zusammenarbeit mit Behörden und Institutionen, die sich mit der Fürsorge für Kinder und Jugendliche befassen, verpflichtet.
+
+###### § 15 Fortbildung
+
+<sup>1</sup> Der Leiter des SPD unterbreitet Vorschläge für die Fortbildung des Fachpersonals.
+
+###### § 16\* Unterstellung
+
+<sup>1</sup> Der SPD untersteht administrativ dem Vorsteher des Amtes für Volksschule und Kindergarten. Der SPD ist fachtechnisch unabhängig.
+
+###### § 17 Vollzug
+
+<sup>1</sup> Das Departement für Bildung und Kultur trifft die zum Vollzug notwendigen Verfügungen.
+
+###### § 18 Aufhebung geltenden Rechts
+
+<sup>1</sup> Die Verordnung über den SPD vom 1. Juni 1973[^9] wird aufgehoben.
+
+###### § 19 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
+
+Inkrafttreten am 18. September 1980.
+
+GS 88, 442
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 12.09.1980 | 18.09.1980 | Erlass | Erstfassung | GS 88, 442 |
+| 19.09.1983 | 16.04.1984 | § 1 Abs. 1, b), 1. | geändert | - |
+| 19.09.1983 | 16.04.1984 | § 1 Abs. 1, c) | geändert | - |
+| 10.01.1995 | 20.01.1995 | § 1 Abs. 1, b) | geändert | - |
+| 10.01.1995 | 20.01.1995 | § 1 Abs. 1, b), 7. | geändert | - |
+| 10.01.1995 | 20.01.1995 | § 2 | totalrevidiert | - |
+| 10.01.1995 | 20.01.1995 | § 3 | aufgehoben | - |
+| 10.01.1995 | 20.01.1995 | § 4 | totalrevidiert | - |
+| 10.01.1995 | 20.01.1995 | § 5 | aufgehoben | - |
+| 10.01.1995 | 20.01.1995 | § 6 | totalrevidiert | - |
+| 10.01.1995 | 20.01.1995 | § 8 Abs. 1 | geändert | - |
+| 10.01.1995 | 20.01.1995 | § 8 Abs. 1, a) | geändert | - |
+| 10.01.1995 | 20.01.1995 | § 9 | totalrevidiert | - |
+| 10.01.1995 | 20.01.1995 | § 10 Abs. 1 | geändert | - |
+| 10.01.1995 | 20.01.1995 | § 10 Abs. 1, e) | geändert | - |
+| 10.01.1995 | 20.01.1995 | § 10 Abs. 1, f) | geändert | - |
+| 10.01.1995 | 20.01.1995 | § 10<sup>bis</sup> | eingefügt | - |
+| 10.01.1995 | 20.01.1995 | § 11 Abs. 1 | geändert | - |
+| 10.01.1995 | 20.01.1995 | § 16 | totalrevidiert | - |
+| 26.09.2006 | 01.01.2007 | § 12 | totalrevidiert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.09.1980 | 18.09.1980 | Erstfassung | GS 88, 442 |
+| § 1 Abs. 1, b) | 10.01.1995 | 20.01.1995 | geändert | - |
+| § 1 Abs. 1, b), 1. | 19.09.1983 | 16.04.1984 | geändert | - |
+| § 1 Abs. 1, b), 7. | 10.01.1995 | 20.01.1995 | geändert | - |
+| § 1 Abs. 1, c) | 19.09.1983 | 16.04.1984 | geändert | - |
+| § 2 | 10.01.1995 | 20.01.1995 | totalrevidiert | - |
+| § 3 | 10.01.1995 | 20.01.1995 | aufgehoben | - |
+| § 4 | 10.01.1995 | 20.01.1995 | totalrevidiert | - |
+| § 5 | 10.01.1995 | 20.01.1995 | aufgehoben | - |
+| § 6 | 10.01.1995 | 20.01.1995 | totalrevidiert | - |
+| § 8 Abs. 1 | 10.01.1995 | 20.01.1995 | geändert | - |
+| § 8 Abs. 1, a) | 10.01.1995 | 20.01.1995 | geändert | - |
+| § 9 | 10.01.1995 | 20.01.1995 | totalrevidiert | - |
+| § 10 Abs. 1 | 10.01.1995 | 20.01.1995 | geändert | - |
+| § 10 Abs. 1, e) | 10.01.1995 | 20.01.1995 | geändert | - |
+| § 10 Abs. 1, f) | 10.01.1995 | 20.01.1995 | geändert | - |
+| § 10<sup>bis</sup> | 10.01.1995 | 20.01.1995 | eingefügt | - |
+| § 11 Abs. 1 | 10.01.1995 | 20.01.1995 | geändert | - |
+| § 12 | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
+| § 16 | 10.01.1995 | 20.01.1995 | totalrevidiert | - |
+
+[^1]: BGS 413.15.
+[^2]: BGS 413.111.
+[^3]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^4]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+[^5]: Fassung im ganzen Erlass vom 19. September 1983; GS 98, 317.
+[^6]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+[^7]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^8]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^9]: GS 86, 162.
