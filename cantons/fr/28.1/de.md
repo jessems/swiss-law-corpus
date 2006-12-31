@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "28.1"
 title: "Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25396/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/25398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5626"
 format: "pdf"
 ---
@@ -17,9 +17,11 @@ betreffend Einführung des Bundesgesetzes über
 Schuldbetreibung und Konkurs
 
 Der Grosse Rat des Kantons Freiburg
-Im Hinblick auf das Bundesgesetz vom 11.
+Im Hinblick auf das Bundesgesetz
 Schuldbetreibung und Konkurs;
 auf Vorschlag des Staatsrates,
+
+vom 11.
 
 April 1889
 
@@ -297,8 +299,9 @@ Teilnahme an einer Pfändung ohne vorgängige Betreibung
 Art. 36
 1 Während der vierzigtägigen Frist können auch ohne vorgängige
 Betreibung an einer Pfändung teilnehmen (Bundesgesetz, Art. 111):
-a) die Ehefrau behufs gänzlicher oder teilweiser Bezahlung ihres nicht
-durch Pfandverwertung gedeckten, aber anerkannten oder versicherten
+a) der Ehegatte oder der eingetragene Partner des Schuldners behufs
+gänzlicher oder teilweiser Bezahlung ihres nicht durch
+Pfandverwertung gedeckten, aber anerkannten oder versicherten
 Vermögens;
 b) die Kinder für eine Forderung gegen ihren Vater oder ihre Mutter aus
 dem Verhältnis der elterlichen Gewalt;
@@ -310,13 +313,25 @@ Vorrecht der Frau des Gemeinschuldners
 Art. 37
 Die Frau des Gemeinschuldners hat für ihr nicht durch Pfandverwertung
 gedecktes, aber anerkanntes oder versichertes Vermögen ein Vorrecht auf
-die im Artikel 219 des Bundesgesetzes vorgesehene vierte
-Anweisungskasse.
+
 8
 
 28.1
 
 Schuldbetreibung und Konkurs – G
+
+die im Artikel
+Anweisungskasse.
+
+219
+
+des
+
+Bundesgesetzes
+
+vorgesehene
+
+vierte
 
 Rangordnung der Hypothekargläubiger (Bundesgesetz, Art. 157 und 219)
 Art. 38
@@ -343,6 +358,13 @@ Art. 41
 Kataster auf Vorweisung eines Auszuges des Zuspruchaktes
 vorgenommen.
 2 Der Auszug wird vom Beamten ausgestellt.
+
+9
+
+28.1
+
+Schuldbetreibung und Konkurs – G
+
 Art. 42
 Geschieht der Verkauf vermittelst
 Eigentumsänderung endgültig.
@@ -354,12 +376,6 @@ so
 ist
 
 die
-
-9
-
-Schuldbetreibung und Konkurs – G
-
-28.1
 
 Art. 43
 1 Geschieht der Verkauf auf einen bestimmten Termin, so wird der in 5
@@ -389,7 +405,6 @@ als handschriftliche Forderung fort, und bewahrt eintretenden Falls die
 (Bundesgesetz, Art. 26)
 Art. 48–52
 ...
-
 10
 
 Schuldbetreibung und Konkurs – G
