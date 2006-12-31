@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 2 05.21"
 title: "Règlement relatif aux taxes d'épuration et d'écoulement des eaux"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/174752/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/174756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31356"
 format: "pdf"
 ---
 
 Règlement relatif aux taxes d'épuration et
 d'écoulement des eaux
+(RTEpur)
 
 L 2 05.21
 
@@ -30,7 +31,7 @@ Art. 1 Autorité compétente
 Chapitre II Taxe annuelle d'épuration
 Art. 2 Mode de calcul de la taxe annuelle d'épuration
 1 La taxe annuelle d'épuration, proportionnelle à la consommation d'eau fournie par les Services industriels de Genève, les autres sociétés ou services de distribution d'eau et les
-installations privées de pompage permanentes ou temporaires, est fixée à 1,43 F par m3 dès le 1 er janvier 2005, TVA incluse. (11)
+installations privées de pompage permanentes ou temporaires, est fixée à 1,50 F par m3 dès le 1 er janvier 2007, TVA incluse. (14)
 2 Toutefois, pour les entreprises artisanales et industrielles, la taxe peut être majorée par le département jusqu'à concurrence de 10 fois le montant de base, dans les cas où les eaux
 usées de l'entreprise ne répondent pas aux exigences de l'ordonnance fédérale sur le déversement des eaux usées ou contiennent une charge polluante particulièrement élevée.
 Art. 3 Exonération
@@ -45,8 +46,8 @@ Art. 4 Abattement
 le coût du produit fini ou dans la plus-value apportée au produit.
 2 Les demandes d'abattement dûment motivées doivent être adressées au département, qui statue.
 Art. 5 Perception
-1 La taxe annuelle d'épuration figure sous l'indication « Taxe Etat de Genève pour le traitement des eaux d'égouts » sur la facture des Services industriels et des autres sociétés ou
-services de distribution d'eau; elle est perçue en même temps que les factures de ces établissements.
+1 La taxe annuelle d'épuration figure sous l'indication « Taxe Etat de Genève pour le traitement des eaux d'égouts » sur la facture des Services industriels de Genève et des autres
+sociétés ou services de distribution d'eau; elle est perçue en même temps que les factures de ces établissements.
 2 Pour les pompages privés, la taxe est perçue directement par le département. Le propriétaire des installations de pompage transmet, au moins une fois par année, le relevé des
 pompages et est responsable, à l'égard du département, de l'exactitude des relevés fournis et des compteurs.
 
@@ -92,9 +93,9 @@ Art. 10 Taxe d'écoulement pour les constructions ne comportant pas d'eaux usée
 Pour ces constructions, la taxe d'écoulement est fixée comme suit :
 a) pour les hangars, dépôts ou autres, 10 F par m 2 de surface construite;
 b) pour les parkings excédant 5 places, 10 F par m 2 de surface construite. La surface prise en considération est définie par l'aire de projection de la construction. Un abattement
+
 du montant de la taxe est accordé pour les parkings réalisés avec des matériaux perméables; le calcul est établi selon les directives du département des constructions et des
 technologies de l'information, au prorata de la surface concernée;
-
 c) pour les serres, 10 F par m 2 de surface construite. Un abattement du montant de la taxe est accordé pour les serres équipées d'une installation de rétention des eaux
 pluviales; le calcul est établi, selon les directives du département des constructions et des technologies de l'information, au prorata du débit évacué au réseau.
 Art. 11 Taxe complémentaire
@@ -102,7 +103,8 @@ En cas de changement d'affectation ou d'agrandissement de la surface construite,
 brute d'habitation, de plancher ou de la surface brute construite et pour les eaux résiduaires en fonction de leur quantité, conformément aux articles 7 à 10.
 Art. 12 Exigibilité
 La taxe est exigible à la délivrance de l'autorisation de construire ou lors du raccordement d'un bâtiment existant à l'égout public.
-Art. 13 Sont abrogés :
+Art. 13 Clause abrogatoire
+Sont abrogés :
 a) le règlement relatif à la contribution d'exploitation des stations d'épuration et ouvrages du réseau primaire, du 10 janvier 1969;
 b) le règlement relatif aux contributions d'épuration et d'écoulement des eaux, du 15 décembre 1961.
 Art. 14 Entrée en vigueur
@@ -114,7 +116,7 @@ Intitulé
 
 L 2 05.21
 
-R relatif aux taxes d'épuration et d'écoulement des eaux
+R relatif aux taxes d’épuration et d’écoulement des eaux
 
 Date d'adoption
 
@@ -137,6 +139,7 @@ Entrée en vigueur
 20.10.2004
 15.03.2006
 30.05.2006
+08.11.2006
 
 01.01.1994
 21.04.1994
@@ -151,6 +154,7 @@ Entrée en vigueur
 01.01.2005
 23.03.2006
 30.05.2006
+01.01.2007
 
 Modifications :
 1. n.t. : dénomination du département (1/1, 10/b)
@@ -165,4 +169,5 @@ Modifications :
 10. n.t. : 2/1
 11. n.t. : 2/1
 12. n.t. : 8/3
-13. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
+13. n.t. : rectification selon 7C/1, B 2 05 (1)
+14. n.t. : 2/1
