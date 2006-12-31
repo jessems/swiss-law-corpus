@@ -1,200 +1,1512 @@
 ---
 jurisdiction: "GR"
 number: "350.460"
-title: "Verordnung über den Straf- und Massnahmenvollzug im Kanton Graubünden"
+title: "Verordnung über den Justizvollzug im Kanton Graubünden --> 350.510"
 lang: "it"
-version: "1995-06-01"
-source: "https://www.lexfind.ch/tolv/48004/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48010/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9040"
 format: "pdf"
 ---
 
-350.460 Ordinanza sull'esecuzione delle pene e misure nel Cantone dei Grigioni (OPM)
-emanata dal Governo il 16 dicembre 1985
-giusta l'art. 28 Cost. 1 nonché gli art. 181 e 186 LGP 2
+350.460 Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni (Ordinanza sull'esecuzione giudiziaria)
+emanata dal Governo il 12 dicembre 2006
+visti gli art. 181 e 224 LGP 1 , art. 13a LDDS 2 e art. 49 AIMP 3
 I.
-
-Principi
-
 Art.
 
+In generale
 1
 
-Campo di applicazione
+Campo d'applicazione
 
-La presente ordinanza disciplina l'esecuzione delle pene privative della libertà personale e delle misure nel Cantone dei
-Grigioni.
+La presente ordinanza disciplina l'esecuzione di sanzioni penali, nonché l'assistenza riabilitativa e l'assistenza sociale
+nel Cantone dei Grigioni, fatte salve le disposizioni del diritto federale e cantonale, nonché le direttive della Commissione
+della Svizzera orientale per l'esecuzione delle pene 4 .
 Art.
 
 2
 
-Compiti dell'esecuzione
+Obiettivo dell'esecuzione
 
-Mediante l'esecuzione delle pene il detenuto dovrà essere reso capace in conformità al codice penale svizzero 3 di
-condurre in avvenire una vita imperniata sulla responsabilità sociale e senza commettere reati. L'esecuzione della pena
-privativa della libertà serve pure a proteggere la comunità da altri reati.
+1 L'obiettivo dell'esecuzione di sanzioni penali è la prevenzione di recidive. I condannati vengono per quanto possibile
+
+sostenuti nel miglioramento delle loro capacità di vivere esenti da pene.
+2 L'esecuzione di sanzioni privative della libertà è orientata ad un ritorno graduale alla vita in libertà.
+3 Sono fatte salve misure volte alla protezione della collettività, del personale e degli altri detenuti. Il condannato deve
+
+collaborare attivamente al raggiungimento dell'obiettivo dell'esecuzione.
+II.
+
+Ufficio per l'esecuzione giudiziaria
+
+1.
+
+DIREZIONE E ORGANIZZAZIONE
+
 Art.
 
 3
 
-Forma dell'esecuzione
+Articolazione
 
-Per quanto possibile e nei limiti del regolamento interno l'esecuzione dovrà essere adeguata alla condizioni generali
-della vita e preparare il detenuto al reinserimento nella vita in libertà.
+1 L'Ufficio si articola in particolare nelle seguenti sezioni:
+
+a)
+
+Esecuzione pene e misure (autorità collocante);
+
+b)
+
+Penitenziario Sennhof;
+
+c)
+
+Penitenziario Realta;
+
+d)
+
+Servizio di assistenza riabilitativa.
+
+2 Le sezioni sono dirette da un capo sezione. I capi sezione del Penitenziario Sennhof e del Penitenziario Realta sono
+
+chiamati direttori.
+
+2.
 Art.
 
+COMPETENZE
 4
 
-Posizione del detenuto
+In generale
 
-1 Il detenuto deve collaborare al raggiungimento dell'obiettivo previsto dall'esecuzione.
-2 Il detenuto è soggetto alle limitazioni della sua libertà personale prevista nella presente ordinanza e nel regolamento
+1 L'Ufficio è competente per l'esecuzione di sanzioni penali, nonché per l'esecuzione della detenzione preventiva, di
 
-interno. La direzione dello stabilimento può disporre ulteriori limitazioni o misure per mantenere la sicurezza o per
-prevenire turbamenti nell'esercizio dello stabilimento.
-II.
+sicurezza e in vista di estradizione, nonché della carcerazione preliminare e in vista del rinvio forzato.
+2 Per il resto l'Ufficio è competente per l'assistenza riabilitativa e l'assistenza sociale nel Cantone dei Grigioni, per la
+
+consulenza agli autori e per altri compiti assegnatigli per legge, ordinanza o direttiva.
 Art.
 
-Destinazione degli stabilimenti
 5
 
-Principio
+Esecuzione delle sentenze
 
-Per l'esecuzione di pene privative della libertà personale e di misure il Cantone gestisce lo Stabilimento di Realta a Cazis
-e quello del Sennhof a Coira.
+L'Ufficio
+a)
+
+esegue le pene detentive e le misure pronunciate da tribunali grigionesi e autorità di perseguimento penale, le pene
+detentive e le misure la cui espiazione è iniziata anticipatamente, nonché l'imposizione di lavoro di pubblica utilità
+(art. 181 cpv. 2 LGP 5 );
+
+b)
+
+svolge l'assistenza riabilitativa e controlla le norme di condotta imposte;
+
+c)
+
+esegue tutte le misure di protezione e tutte le pene secondo l'articolo 224 capoversi 1 e 2 LGP, d'intesa con il
+Magistrato dei minorenni;
+
+d)
+
+esegue le pene detentive e le misure pronunciate da tribunali militari, se il Cantone dei Grigioni è designato
+
+Cantone di esecuzione;
+e)
+
 Art.
 
+si assume l'esecuzione di sentenze extracantonali nell'ambito dell'ordinanza sul CP 6 o delega l'esecuzione di
+sentenze e di decisioni penali grigionesi ad altri Cantoni; lo stesso vale per le sentenze straniere secondo le
+regolamentazioni della legge federale sull'assistenza internazionale in materia penale e delle convenzioni
+internazionali determinanti.
 6
 
-Destinazione dello Stabilimento di Realta
+Preparazione, svolgimento e conclusione dell'esecuzione
 
-1 Lo Stabilimento di Realta è destinato ad accogliere i condannati primari, coloro che devono scontare una pena
+1 L'Ufficio è competente come segue in particolare per la liberazione, la liberazione condizionale e per le misure:
 
-d'arresto o i recidivi ai sensi dell'articolo 37 numero 2 capoverso 3 CP. 4 L'arresto viene scontato in un reparto separato.
-2 In base a una condanna penale vi vengono collocate le persone che devono scontare pene privative della libertà
+a)
 
-personale, di regola arresti, nonché di detenzione e di reclusione, in conformità alla convenzione;
-3 in base a decisioni delle autorità tutorie vengono collocate le persone che necessitano di misure di assistenza sociale.
-4 Resta riservata l'esecuzione di misure penali giusta la convenzione, per quanto lo Stabilimento vi si presti.
+concessione della liberazione condizionale (art. 86 CP 7 );
 
+b)
+
+periodo di prova in caso di liberazione condizionale (art. 87 CP);
+
+c)
+
+liberazione condizionale e definitiva da una misura terapeutica stazionaria (art. 62 e 62b CP);
+
+d)
+
+soppressione della misura di un trattamento ambulatoriale (art. 63a CP);
+
+e)
+
+esame e decisione della liberazione di internati (art. 64b CP);
+
+f)
+
+esame della liberazione e della soppressione di una misura terapeutica stazionaria (art. 62d CP);
+
+g)
+
+esame della soppressione di una misura ambulatoriale (art. 63a CP);
+
+h)
+
+controllo delle norme di condotta (art. 94 e 95 CP);
+
+i)
+
+trattamento della tossicodipendenza e insuccesso del periodo di prova in caso di misure terapeutiche stazionarie
+(art. 60 e 62a CP);
+
+j)
+
+esecuzione dell'interdizione dell'esercizio di una professione (art. 67a cpv. 3–5 CP);
+
+k)
+
+sospensione condizionale della pena residua (art. 62c cpv. 2 CP);
+
+l)
+
+interruzione dell'esecuzione (art. 92 CP);
+
+m)
+
+esecuzione e soppressione delle misure (art. 16 e segg. DPMin);
+
+n)
+
+esecuzione e liberazione condizionale della privazione della libertà (art. 27 e segg. DPMin);
+
+2 Inoltre dispone e sorveglia l'esecuzione delle sentenze giudiziarie concernenti l'internamento, il trattamento e
+
+l'assistenza a persone irresponsabili o di scemata responsabilità ai sensi degli articoli 59 e segg. CP e concernenti il
+collocamento in istituzioni ai sensi degli articoli 60 e 61 CP.
+
+3.
 Art.
 
+SEZIONE ESECUZIONE PENE E MISURE
 7
 
-Destinazione dello Stabilimento del Sennhof
+Compiti
 
-1 Lo Stabilimento del Sennhof funge da carcere preventivo e serve all'esecuzione dell'arresto di sicurezza nonché delle
+1 Alla sezione Esecuzione pene e misure competono in particolare la preparazione, lo svolgimento e la conclusione delle
 
-pene privative della libertà personale.
-2 A tal fine esso gestisce i seguenti reparti:
+azioni d'esecuzione conformemente agli articoli 5 e 6, nell'ambito dei compiti attribuiti dalla direzione dell'Ufficio.
+2 La sezione funge da mediatrice per interventi lavorativi nell'ambito del lavoro di pubblica utilità ed esegue la
+
+semiprigionia e programmi di apprendimento.
+3 Inoltre redige rapporti a destinazione delle autorità di perseguimento penale e dei tribunali o di altre autorità.
+
+4.
+Art.
+
+ISTITUZIONI D'ESECUZIONE
+8
+
+Istituzioni per l'esecuzione di pene e misure
+
+1 Il Cantone gestisce per l'esecuzione di pene detentive e di misure in particolare le istituzioni d'esecuzione Realta a
+
+Cazis e Sennhof a Coira. Queste istituzioni d'esecuzione sono stabilimenti concordatari del Concordato dei Cantoni della
+Svizzera orientale sull'esecuzione delle pene e delle misure.
+2 Le istituzioni d'esecuzione e le altre istituzioni necessarie servono all'esecuzione
 
 a)
 
-per l'esecuzione del carcere preventivo e dell'arresto di sicurezza;
+di pene e misure privative della libertà;
 
 b)
 
-per l'esecuzione di regola di pene di detenzione e in via eccezionale di pene di reclusione;
+della detenzione preventiva, di sicurezza e in vista di estradizione;
 
 c)
 
-per l'esecuzione di pene in regime di semiprigionia.
+di pene detentive in regime di semiprigionia, sotto forma di esecuzione per giorni e di alloggio e di lavoro in
+esternato;
 
-3 Vi possono inoltre essere collocate le persone che sono state:
+d)
 
-a)
+della carcerazione preliminare e in vista del rinvio forzato;
 
-condannate all'esecuzione di misure penali fino al loro collocamento definitivo in uno stabilimento ad opera della
-competente autorità d'esecuzione;
+e)
 
-b)
+di misure di protezione e pene prese nei confronti di minori;
 
-collocate in casi urgenti tramite le autorità tutorie, di regola soltanto per breve tempo;
+f)
 
-c)
+di pene e misure che per motivi di sicurezza, disciplinari o di spazio non possono temporaneamente essere eseguite
+altrove;
 
-arrestate dalla polizia e che devono essere estradate ad autorità straniere.
+g)
 
-4 Ove lo Stabilimento venga usato quale carcere preventivo, fanno stato le disposizioni dell'ordinanza sulla custodia e il
+della detenzione di persone che vengono trasferite;
 
-trattamento degli imputati in carcere preventivo del 9 dicembre 1974. 5 Per i detenuti in carcere preventivo valgono
-inoltre le disposizioni della presente ordinanza, per quanto l'esercizio dello Stabilimento lo richieda ed esse non siano in
-contraddizione con l'ordinanza di cui sopra.
-III.
+h)
+
+del fermo di polizia;
+
+i)
+
+della privazione della libertà a fini assistenziali.
+
 Art.
 
-Organizzazione
-8 6
+9
 
-Subordinazione
+Posizione dei collaboratori
 
-Lo Stabilimento di Realta e del Sennhof sono subordinati al Capo del Dipartimento di giustizia, polizia e sanità.
+1 Al di là degli obblighi generali del diritto del personale, i collaboratori sono tenuti ad astenersi da qualsiasi azione entro
+
+e al di fuori del proprio settore d'attività che possa compromettere la loro posizione nei confronti dei collocati.
+2 I collaboratori sono tenuti a rispettare gli atti normativi e le norme di condotta. Comportamenti sospetti di collocati ed
+
+eventi particolari devono essere notificati alla direzione dell'istituzione d'esecuzione.
 Art.
 
-9 7
+10
 
-Direzione dello stabilimento
+Aziende delle istituzioni d'esecuzione
 
-A ogni direttore compete la direzione del proprio stabilimento e delle aziende ad esso sottoposte. Egli prende tutte le
-decisioni risultanti dall'esecuzione della presente ordinanza nei limiti della sua subordinazione nonché degli atti legislativi
-e delle istruzioni vigenti, ove ciò non sia esplicitamente riservato ad altri servizi. In tal caso il direttore deve essere udito.
-Art.
+1 Le aziende delle istituzioni d'esecuzione vengono gestite come piccole aziende.
+2 Il lavoro nelle aziende serve in primo luogo a promuovere il reinserimento sociale. L'azienda deve essere gestita
 
-10 8
+secondo i principi dell'economicità e in base a criteri moderni e razionali.
+3 Ai collocati devono, per quanto possibile, essere offerti lavori e attività atti alla reintegrazione dopo la liberazione.
 
-Altri collaboratori
-
-1 Il personale è subordinato al direttore, a meno che norme speciali non prevedano una regolamentazione diversa.
-2 Oltre all'osservanza degli obblighi generali giusta il diritto del personale i collaboratori sono tenuti ad astenersi entro e
-
-fuori della sfera delle proprie attività da qualsiasi azione che potrebbe compromettere la loro posizione di fronte ai
-detenuti.
-3 I collaboratori sono tenuti all'osservanza degli atti legislativi e delle istruzioni. La direzione deve essere informata su
-
-comportamenti anomali di detenuti e su eventi straordinari.
 Art.
 
 11
 
-Formazione e perfezionamento professionali
+Penitenziario Realta
 
-Per quanto le condizioni d'esercizio lo consentano, al personale addetto all'esecuzione viene conferita la necessaria
-specializzazione.
+1 Il Penitenziario Realta viene gestito come penitenziario aperto. Esso serve all'esecuzione di pene detentive e misure.
+2 A questo scopo gestisce sezioni per:
+
+a)
+
+l'esecuzione di pene detentive;
+
+b)
+
+l'esecuzione di pene in regime di semiprigionia e per l'esecuzione per giorni;
+
+c)
+
+la privazione della libertà a fini assistenziali;
+
+d)
+
+misure di protezione e pene prese nei confronti di minori.
+
+3 Vengono collocati in particolare:
+
+a)
+
+condannati all'esecuzione di una pena o di una pena residua indipendentemente dalla sua durata;
+
+b)
+
+condannati all'internamento;
+
+c)
+
+condannati all'esecuzione di misure penali, fino al collocamento definitivo in un'istituzione d'esecuzione tramite la
+competente autorità d'esecuzione;
+
+d)
+
+in casi urgenti persone collocate tramite autorità tutorie, la permanenza deve di regola essere soltanto breve.
+
+4 È fatta salva l'esecuzione di misure penali in base al Concordato, per quanto il penitenziario sia adatto a questo tipo di
+
+esecuzione.
 Art.
 
 12
 
-Aziende
+Penitenziario Sennhof
 
-1 Le aziende vengono gestite sotto forma di piccoli esercizi, ai quali è preposto un capotecnico il quale opera nell'ambito
+1 Il Penitenziario Sennhof serve all'esecuzione della detenzione preventiva, di sicurezza e in vista di estradizione, di pene
 
-della sua subordinazione, della sua funzione e delle sue nozioni tecniche.
-2 Il lavoro nelle aziende ha come scopo principale quello di promuovere la risocializzazione. Esso dovrà essere svolto
-
-secondo i canoni dell'economicità e in base a cognizioni moderne e razionali.
-3 Per quanto possibile ai detenuti dovranno essere assegnati lavori e attività che potranno essere svolti anche dopo la
-
-liberazione dallo stabilimento.
-IV.
-Art.
-
-Collocamento, messa in libertà e trasferimento
-13
-
-Condizioni per il collocamento
-
-1 Per il collocamento in uno stabilimento occorre un ordine d'esecuzione oppure una decisione di collocamento
-
-dell'autorità competente.
-2 Su richiesta della direzione dello stabilimento a seconda del motivo dell'entrata in un secondo tempo occorre inviare:
+detentive, nonché della carcerazione preliminare e in vista del rinvio forzato.
+2 A questo scopo gestisce le seguenti sezioni per:
 
 a)
 
-la sentenza penale motivata per iscritto ed esecutoria;
+l'esecuzione della carcerazione preventiva, di sicurezza e in vista d'estradizione;
 
 b)
 
-in caso di arresto per motivi di sicurezza ai sensi dell'articolo 127 capoverso 2 LGP 9 il dispositivo scritto della
+l'esecuzione di pene detentive;
+
+c)
+
+l'esecuzione di pene in regime di semiprigionia e per l'esecuzione per giorni;
+
+d)
+
+l'esecuzione della carcerazione preliminare e in vista del rinvio forzato;
+
+e)
+
+misure di protezione e pene prese nei confronti di minori.
+
+3 Vengono collocati in particolare:
+
+a)
+
+condannati all'esecuzione di una pena o di una pena residua; di regola però nessun collocamento meno di sei mesi
+prima della data della liberazione condizionale;
+
+b)
+
+condannati all'internamento;
+
+c)
+
+condannati all'esecuzione di misure penali, fino al collocamento definitivo in un'istituzione d'esecuzione da parte
+dell'autorità d'esecuzione competente;
+
+d)
+
+in casi urgenti persone collocate tramite autorità tutorie, la permanenza deve di regola essere soltanto breve.
+
+4 Per l'esecuzione della detenzione preventiva fanno stato le disposizioni dell'ordinanza sulla custodia e il trattamento
+
+degli imputati in carcere preventivo del 9 dicembre 1974 8 .
+5 Per l'esecuzione della carcerazione preliminare e in vista del rinvio forzato fanno stato le disposizioni del Regolamento
+
+interno della Sezione carcerazione preliminare e in vista del rinvio forzato del Penitenziario Sennhof del 3 novembre
+2004.
+
+5.
+Art.
+
+SERVIZIO DI ASSISTENZA RIABILITATIVA
+13
+
+Compiti nel settore degli adulti
+
+1 Il Servizio di assistenza riabilitativa svolge i compiti sulla base degli articoli 93–96 CP 9 . Esso sorveglia in particolare
+
+l'osservanza di norme di condotta e propone eventualmente ammonimenti, l'imposizione di ulteriori norme di condotta,
+l'esecuzione della pena, il ripristino dell'esecuzione e il prolungamento del periodo di prova. Una volta trascorso il
+periodo di prova viene presentato rapporto all'istanza committente.
+2 La direzione dell'Ufficio può attribuire ulteriori sfere dei compiti.
+
+Art.
+
+14
+
+Compiti nel settore dei minori
+
+1 Il Servizio di assistenza riabilitativa è competente, nella sfera dei compiti attribuitagli dalla direzione dell'Ufficio, per
+
+l'esecuzione delle misure di protezione e pene prese nei confronti di minori, per la sostituzione e la soppressione delle
+misure giusta gli articoli 18 e 19 DPMin e per la liberazione condizionale dalla detenzione giusta gli articoli 28 e segg.
+DPMin.
+Art.
+
+15
+
+Altri compiti
+
+1 Il Servizio di assistenza riabilitativa è inoltre competente in particolare per:
+
+a)
+
+la consulenza agli autori;
+
+b)
+
+l'esecuzione di incarichi di accertamento per l'Ufficio della circolazione;
+
+c)
+
+la redazione di rapporti a destinazione delle autorità di perseguimento penale e dei tribunali o di altre autorità;
+
+d)
+
+la garanzia della consulenza sociale e dell'assistenza agli imputati e ai condannati; fa eccezione la consulenza
+sociale a persone collocate in istituzioni d'esecuzione che dispongono di personale specializzato proprio. La
+consulenza si estende anche alle persone la cui esecuzione di pene e di misure si svolge in istituzioni
+d'esecuzione extracantonali.
+
+e)
+
+il reclutamento, l'istruzione e l'accompagnamento di collaboratori volontari che assistono condannati e detenuti. I
+volontari assistono le persone loro affidate a titolo onorifico. Le spese in contanti possono essere indennizzate.
+
+III.
+
+Procedura per l'esecuzione
+
+1.
+
+TRASMISSIONE DELLE DECISIONI ED ESAME PRELIMINARE
+
+Art.
+
+16
+
+Trasmissione delle decisioni
+
+1 I tribunali e le autorità penali trasmettono senza indugio all'Ufficio le loro sentenze, decisioni di esecuzione e mandati
+
+penali.
+2 Se è stata allestita una perizia psichiatrica, anch'essa deve essere trasmessa all'Ufficio.
+
+Art.
+
+17
+
+Esame preliminare
+
+1 L'Ufficio esamina la propria competenza, l'esecutorietà e la questione di sanzioni pendenti in altri Cantoni e disciplina
+
+l'assunzione o la cessione dell'esecuzione.
+2 Se l'espiazione della pena è possibile con diverse forme d'esecuzione, l'Ufficio informa il condannato e gli fissa un
+
+termine per l'inoltro della domanda.
+
+2.
+Art.
+
+ESECUZIONE ANTICIPATA DI PENE E MISURE
+18
+
+Agevolazioni dell'esecuzione
+
+Se il detenuto si trova in fase di esecuzione anticipata di una pena o di una misura, le agevolazioni dell'esecuzione
+possono essere ordinate soltanto eccezionalmente e con il consenso del giudice istruttore competente rispettivamente,
+dopo la promozione dell'accusa, del presidente del tribunale competente.
+
+3.
+Art.
+
+LAVORO DI PUBBLICA UTILITà
+19
+
+Procedura
+
+1 In caso di condanna a svolgere un lavoro di pubblica utilità, l'Ufficio fissa al condannato un termine entro il quale egli
+
+deve prendere contatto con l'Ufficio. L'inosservanza colposa del termine è considerata come rinuncia a questa sanzione
+e viene comunicata al tribunale o all'autorità che ha ordinato il lavoro di pubblica utilità.
+2 Se il condannato non contatta l'Ufficio entro il termine fissato per svolgere il lavoro di pubblica utilità, l'Ufficio ne regola
+
+lo svolgimento.
+Art.
+
+20
+
+Tipo, forma e durata dell'esecuzione
+
+1 L'Ufficio stabilisce il tipo e la forma del lavoro di pubblica utilità da prestare.
+2 L'Ufficio stabilisce il periodo nel quale il condannato deve prestare lavoro di pubblica utilità. Esso può vincolare il lavoro
+
+di pubblica utilità a condizioni ed oneri. Programmi di apprendimento ordinati dall'Ufficio vengono dedotti dalla pena.
+3 Per settimana devono di regola essere prestate almeno otto ore di lavoro di pubblica utilità. Il lavoro di pubblica utilità
+
+deve essere prestato entro un periodo di al massimo due anni e in caso di contravvenzioni entro un anno.
+4 Il periodo inizia con il primo giorno di lavoro.
+
+Art.
+
+21
+
+Convenzione
+
+1 Il rapporto tra Ufficio, condannato e istituzione datrice di lavoro viene disciplinato in una convenzione. Essa contiene in
+
+particolare:
+a)
+
+il nome del condannato;
+
+b)
+
+il nome dell'istituzione datrice di lavoro;
+
+c)
+
+il tipo e la durata del lavoro di pubblica utilità;
+
+d)
+
+l'inizio dell'esecuzione e l'orario di lavoro;
+
+e)
+
+la dichiarazione con la quale la direzione responsabile dell'istituzione si assume il compito di sorvegliare il lavoro di
+pubblica utilità e di notificare senza indugio all'Ufficio l'inosservanza dell'obbligo al lavoro o altre irregolarità.
+
+2 Nella convenzione possono essere stabilite anche la partecipazione a programmi di apprendimento e misure di
+
+accompagnamento.
+3 Con la stipulazione della convenzione il condannato si impegna a rispettare gli accordi presi con l'Ufficio e l'istituzione
+
+datrice di lavoro.
+
+Art.
+
+22
+
+Modalità dell'esecuzione
+
+1 L'istituzione datrice di lavoro presenta rapporto sulle ore di lavoro prestate. Essa notifica all'Ufficio irregolarità e
+
+problemi nello svolgimento del lavoro.
+2 Il condannato si assume le spese personali necessarie per svolgere il lavoro di pubblica utilità, segnatamente le spese
+
+per recarsi al lavoro e le spese di vitto.
+3 Per quanto riguarda le condizioni quadro per lo svolgimento del lavoro di pubblica utilità si applicano le direttive della
+
+Commissione della Svizzera orientale per l'esecuzione delle pene concernenti l'esecuzione di lavoro di pubblica utilità.
+Art.
+
+23
+
+Settore d'intervento
+
+È considerata lavoro di pubblica utilità ai sensi dell'articolo 37 capoverso 2 CP 10 un'attività che:
+a)
+
+è nell'interesse di persone svantaggiate, della collettività, della protezione della natura o dell'ambiente e
+
+b)
+
+viene prestata presso un'istituzione dell'ente pubblico o presso un'organizzazione privata che persegue
+principalmente obiettivi ai sensi della lettera a.
+
+Art.
+
+24
+
+Adeguamento e modifica della regolamentazione dell'esecuzione
+
+1 Per ogni modifica della regolamentazione dell'esecuzione deve essere richiesto il consenso dell'Ufficio.
+2 Per motivi importanti l'Ufficio può interrompere l'esecuzione del lavoro di pubblica utilità e prolungare di conseguenza la
+
+durata di intervento entro i limiti della durata massima di due anni.
+Art.
+
+25
+
+Sospensione
+
+Se nei confronti del condannato viene avviata un'inchiesta penale per un delitto o un crimine e se egli si trova in
+detenzione preventiva, l'esecuzione del lavoro di pubblica utilità può essere sospesa al massimo per sei mesi.
+Art.
+
+26
+
+Cessazione
+
+1 Si pone fine al lavoro di pubblica utilità se il condannato:
+
+a)
+
+rinuncia alla continuazione del lavoro di pubblica utilità; la dichiarazione di rinuncia è irrevocabile;
+
+b)
+
+non rispetta, nonostante diffida, il piano d'intervento concordato con l'istituzione datrice di lavoro;
+
+c)
+
+non presta, nonostante diffida, il lavoro di pubblica utilità conformemente agli accordi o alle condizioni;
+
+d)
+
+si trova per oltre sei mesi in detenzione preventiva.
+
+2 L'Ufficio comunica la cessazione del lavoro di pubblica utilità, motivandola e indicando il numero di ore di lavoro di
+
+pubblica utilità prestate, al tribunale o all'autorità che lo ha ordinato.
+Art.
+
+27
+
+Fine dell'intervento lavorativo
+
+La fine dell'intervento lavorativo viene confermata al condannato.
+
+4.
+
+PENE DETENTIVE E INTERNAMENTO
+
+A.
+
+Forme di esecuzione
+
+Art.
+
+28
+
+Esecuzione per giorni
+
+1 Su domanda del condannato, le pene detentive non superiori a quattro settimane possono essere scontate per giorni.
+2 L'Ufficio ripartisce la pena detentiva su al massimo quattro periodi coincidenti con i giorni di riposo o di vacanze del
+
+condannato.
+3 L'esecuzione per giorni deve essere scontata entro tre mesi.
+
+Art.
+
+29
+
+Semiprigionia
+1. Ammissione
+
+1 Le pene detentive di una durata complessiva massima di un anno sono scontate in forma di semiprigionia se:
+
+a)
+
+non esiste un pericolo di fuga e nemmeno il rischio che il condannato commetta nuovi reati;
+
+b)
+
+il condannato ha il diritto di presenza in Svizzera;
+
+c)
+
+durante l'espiazione della pena il condannato può continuare a lavorare o seguire una formazione riconosciuta
+nella misura di almeno il 50 percento. Il lavoro domestico ed educativo, nonché i programmi occupazionali per i
+disoccupati sono equiparati;
+
+d)
+
+il condannato garantisce di rispettare le condizioni quadro della semiprigionia e il regolamento interno
+dell'istituzione d'esecuzione.
+
+2 L'Ufficio può rilasciare l'autorizzazione con condizioni o con oneri. Esso può richiedere che il condannato si dichiari
+
+disposto a partecipare a programmi di apprendimento.
+Art.
+
+30
+
+2. Contributo alle spese di vitto e alloggio
+
+1 Il condannato deve pagare un contribuito alle spese di vitto e alloggio. Questo deve essere garantito, insieme ad
+
+eventuali altre pretese dell'istituzione d'esecuzione della semiprigionia, mediante un anticipo in contanti all'inizio
+d'espiazione della pena.
+2 L'Ufficio stabilisce l'importo del contributo alle spese di vitto e alloggio e dell'anticipo in contanti.
+3 Su domanda del condannato, l'Ufficio può esentarlo del tutto o in parte dal pagamento del contributo alle spese di vitto
+
+e alloggio e dalla prestazione dell'anticipo se:
+a)
+
+i proventi rimanenti non coprirebbero il minimo vitale o
+
+b)
+
+verrebbe compromesso l'adempimento dei suoi obblighi assistenziali legali.
+
+Art.
+
+31
+
+Regolamentazioni comuni
+1. Durata determinante della pena
+
+1 Per l'ammissione all'esecuzione per giorni e alla semiprigionia è determinante la durata della pena senza condizionale
+
+o della pena unica pronunciata dall'autorità giudiziaria.
+2 La carcerazione preventiva e di sicurezza, nonché la pena scontata nell'esecuzione anticipata o in seguito al computo
+
+dell'esecuzione stazionaria di misure non vengono dedotte. Sono fatte salve pene residue ai sensi dell'articolo 79
+capoverso 1 CP inferiori a sei mesi.
+3 Diverse pene detentive vengono scontate insieme e la loro durata viene sommata.
+
+Art.
+
+32
+
+2. Modifica della durata determinante della pena
+
+1 Se, includendo una nuova pena passata in giudicato, la durata massima della pena determinante per l'ammissione alla
+
+semiprigionia viene superata, dopo aver stabilito la regolamentazione dell'esecuzione con il condannato, su domanda è
+possibile continuare a scontare la prima pena in semiprigionia, se non vi si oppongono motivi importanti.
+2 L'Ufficio revoca una regolamentazione dell'esecuzione adottata, se includendo una nuova pena passata in giudicato
+
+viene superata la durata massima della pena per l'ammissione all'esecuzione per giorni. Se non vi si oppongono motivi
+importanti, un periodo d'esecuzione già iniziato viene concluso.
+3 La nuova pena non può essere scontata in regime di esecuzione per giorni. Non è possibile l'espiazione in
+
+semiprigionia, se già la prima pena è stata espiata in questa forma. È fatto salvo l'articolo 47 capoverso 3 della presente
+ordinanza.
+Art.
+
+33
+
+Esecuzione in regime aperto
+
+1 Un condannato sconta la sua pena detentiva totalmente o parzialmente in un'istituzione d'esecuzione aperta se
+
+a)
+
+non entra in considerazione la semiprigionia e
+
+b)
+
+le limitate possibilità di sorveglianza e di controllo risultano sufficienti per evitare la fuga o nuovi reati e in particolare
+per proteggere la collettività.
+
+2 Alle stesse condizioni, anche l'internamento può essere scontato in parte in un'istituzione d'esecuzione aperta.
+
+Art.
+
+34
+
+Esecuzione in regime chiuso
+
+Sono considerate chiuse le istituzioni d'esecuzione o sezioni di istituzioni d'esecuzione che per via della loro struttura e
+della loro gestione sono atte ad evitare fughe o pericoli per terzi. Se non entrano in considerazione altre forme
+d'esecuzione, le pene detentive e l'internamento vengono scontati in regime chiuso.
+
+Art.
+
+35
+
+Lavoro e alloggio in esternato
+
+Il lavoro e l'alloggio in esternato sono le fasi precedenti la liberazione da una pena detentiva o dall'internamento. Essi
+servono alla graduale reintegrazione del condannato grazie al permesso di svolgere un lavoro o seguire una formazione
+fuori dall'istituzione d'esecuzione, nonché grazie all'alloggio esterno.
+B.
+Art.
+
+Avvio dell'esecuzione
+36
+
+Condannati in libertà
+1. Regolamentazione per l'esecuzione per giorni
+
+Se il condannato presenta domanda di espiare la pena sotto forma di esecuzione per giorni, la decisione spetta
+all'Ufficio. Quest'ultimo stabilisce la data d'inizio, nonché le date dei singoli periodi d'esecuzione e determina il luogo di
+esecuzione.
+Art.
+
+37
+
+2. Regolamentazione per la semiprigionia
+
+1 Se un condannato vuole scontare la pena in regime di semiprigionia, esso deve presentare una domanda entro il
+
+termine impostogli. Egli deve inoltrare una conferma del datore di lavoro, un certificato attestante un'attività lucrativa
+indipendente o un attestato di formazione, indicando il luogo di lavoro o il nome dell'istituto di formazione, nonché gli
+orari di lavoro o delle lezioni.
+2 Se i presupposti sono adempiuti, l'Ufficio autorizza la semiprigionia e fissa la data d'inizio per l'espiazione della pena e
+
+il luogo d'esecuzione. Nel fare questo tiene conto del luogo di domicilio e di lavoro o di formazione del condannato.
+3 L'Ufficio stipula con il condannato una convenzione d'esecuzione sui dettagli dell'esecuzione. Quest'ultima disciplina in
+
+particolare la partecipazione a programmi di apprendimento, speciali orari di lavoro, di presenza e di assenza, nonché il
+pagamento delle spese di esecuzione. La direzione dell'istituzione d'esecuzione emana norme di condotta da osservare
+per il lavoro esterno all'istituzione d'esecuzione e stipula gli accordi necessari con i datori di lavoro e i collocati.
+4 Il condannato è tenuto ad attenersi alla convenzione d'esecuzione e alle regolamentazioni interne dell'istituzione di
+
+esecuzione.
+Art.
+
+38
+
+3. Esecuzione in regime aperto e chiuso
+
+1 I condannati che non adempiono ai presupposti per l'ammissione all'esecuzione per giorni o per la semiprigionia o che
+
+non fanno uso di queste possibilità di esecuzione, vengono chiamati a scontare la pena detentiva in regime aperto o
+chiuso.
+2 L'Ufficio stabilisce la data d'inizio dell'espiazione della pena in modo che al condannato rimanga tempo sufficiente per
+
+regolare gli affari professionali e privati.
+3 Su domanda del condannato, esso può posticipare l'inizio dell'espiazione della pena se in questo modo:
+
+a)
+
+possono essere evitati notevoli rischi per la salute o altri notevoli svantaggi irreparabili e
+
+b)
+
+non viene né messa in dubbio l'esecuzione della pena né esistono rischi elevati per terzi.
+
+Art.
+
+39
+
+4. Arresto e consegna da parte della polizia
+
+1 Se il condannato non contatta l'Ufficio entro il termine impostogli, se non si presenta per l'espiazione ordinata della
+
+pena o è di ignota dimora, l'Ufficio può farlo ricercare allo scopo di scoprire la sua dimora o di arrestarlo e farlo
+consegnare dalla polizia.
+2 In questi casi l'Ufficio decide subito dopo l'arresto se il condannato debba scontare la sua pena dapprima in regime
+
+chiuso o se possa essere collocato in un'istituzione d'esecuzione aperta. Di regola non è più possibile l'esecuzione della
+pena in regime di esecuzione per giorni e di semiprigionia.
+Art.
+
+40
+
+Condannati detenuti
+
+1 Se il condannato si trova già in carcere, il passaggio a un altro tipo di detenzione in base alla sentenza nel frattempo
+
+passata in giudicato viene registrato negli atti. Si esamina se possa essere trasferito in un'istituzione d'esecuzione
+aperta.
+2 I condannati che al momento del passaggio in giudicato della loro sentenza rappresentano un elevato pericolo per terzi
+
+o per i quali esiste il rischio di fuga continuano a scontare la pena in regime chiuso.
+Art.
+
+41
+
+Mandato d'esecuzione e obbligo d'informazione
+
+1 L'Ufficio decide in quale istituzione d'esecuzione avviene l'esecuzione.
+
+2 Esso mette a disposizione dell'istituzione incaricata dell'esecuzione il mandato d'esecuzione provvisto dei principali dati
+
+dell'esecuzione, nonché una copia della sentenza motivata, eventuali perizie psichiatriche e le altre informazioni
+necessarie all'esecuzione.
+C.
+Art.
+
+Svolgimento e conclusione dell'esecuzione
+42
+
+Esecuzione per giorni
+1. Inizio dell'espiazione
+
+Il condannato deve presentarsi per l'inizio dell'espiazione della pena o del periodo d'esecuzione il giorno e l'ora indicati
+nel mandato d'esecuzione presso l'istituzione d'esecuzione designata dall'Ufficio.
+Art.
+
+43
+
+2. Congedi e uscite
+
+A chi sconta una pena detentiva in regime di esecuzione per giorni non vengono concessi né congedi né uscite.
+Art.
+
+44
+
+3. Cessazione
+
+Si pone fine all'esecuzione per giorni e l'esecuzione della pena avviene secondo l'articolo 39 capoverso 2 della presente
+ordinanza, se il condannato:
+a)
+
+non si presenta nell'istituzione d'esecuzione il giorno e l'ora stabiliti per l'esecuzione della pena o di un periodo di
+esecuzione;
+
+b)
+
+commette una grave infrazione disciplinare secondo l'articolo 121 capoverso 3 della presente ordinanza.
+
+Art.
+
+45
+
+Semiprigionia
+1. Comprova del posto di lavoro al momento dell'inizio dell'espiazione
+
+All'inizio dell'espiazione della pena, il condannato deve comprovare di adempiere ai presupposti dell'articolo 29
+capoverso 1 lettera c della presente ordinanza.
+Art.
+
+46
+
+2. Congedi e uscite, nonché altre modalità d'esecuzione
+
+1 Il congedo e l'uscita vengono concessi in base alle direttive della Commissione della Svizzera orientale concernenti la
+
+concessione di congedi e uscite.
+2 Per le altre modalità d'esecuzione fanno stato le direttive della Commissione della Svizzera orientale per l'esecuzione
+
+delle pene concernenti l'esecuzione della semiprigionia.
+Art.
+
+47
+
+3. Cessazione e sospensione
+
+1 Si pone fine alla semiprigionia e l'esecuzione della pena avviene secondo l'articolo 39 capoverso 2 della presente
+
+ordinanza, se il condannato:
+a)
+
+all'inizio dell'espiazione della pena non dispone di un'occupazione ammissibile o la perde durante l'esecuzione della
+pena e non dispone entro quattordici giorni di un'altra possibilità di impiego;
+
+b)
+
+rifiuta di versare l'anticipo in contanti o di pagare il contributo alle spese di vitto o
+
+c)
+
+commette una grave infrazione disciplinare secondo l'articolo 121 capoverso 3 della presente ordinanza.
+
+2 Si pone fine alla semiprigionia se il condannato inizia l'espiazione della pena in stato di ebrietà o sotto l'effetto di
+
+droghe.
+3 Se nei confronti del condannato viene avviata un'inchiesta penale per un delitto o un crimine, l'esecuzione della
+
+semiprigionia può essere interrotta e in caso di una condanna cessata.
+Art.
+
+48
+
+Regolamentazioni comuni per l'esecuzione in regime aperto e chiuso
+1. Cambio dell'istituzione d'esecuzione
+
+1 Durante l'esecuzione della pena il condannato può essere trasferito in un'altra istituzione d'esecuzione dello stesso
+
+tipo, se ciò risulta necessario:
+a)
+
+sulla base della situazione occupazionale o formativa;
+
+b)
+
+per motivi di salute;
+
+c)
+
+per motivi di sicurezza;
+
+d)
+
+al fine di ottimizzare la composizione dei detenuti.
+
+2 La direzione dell'istituzione d'esecuzione è autorizzata al trasferimento in casi urgenti. L'autorità collocante viene
+
+informata senza indugio del trasferimento.
+3 Si può anche procedere ad un trasferimento se ciò favorisce il contatto con la famiglia o con altre persone di riferimento
+
+importanti e facilita così il reinserimento. Il condannato non ha diritto ad un trasferimento in un'istituzione d'esecuzione di
+sua scelta.
+Art.
+
+49
+
+2. Trasferimento al regime chiuso
+
+Un trasferimento dal regime aperto al regime chiuso è ammesso soltanto:
+a)
+
+in relazione ad un'infrazione disciplinare;
+
+b)
+
+in caso di pericolo di fuga;
+
+c)
+
+a tutela della collettività;
+
+d)
+
+onde prevenire la messa in pericolo di terzi.
+
+Art.
+
+50
+
+3. Trasferimento dal regime chiuso al regime aperto
+
+Un condannato viene trasferito dal regime chiuso al regime aperto se non sussistono più circostanze particolari secondo
+l'articolo 76 capoverso 2 CP 11 e se in considerazione della rimanente pena da espiare il trasferimento è sensato per la
+reintegrazione.
+Art.
+
+51
+
+4. Congedi e uscite
+
+1 Il congedo e l'uscita vengono concessi in base alle direttive della Commissione della Svizzera orientale concernenti la
+
+concessione di congedi e uscite.
+2 Sono considerati congedi accompagnati i congedi durante i quali il condannato viene accompagnato da collaboratori
+
+dell'Ufficio o da persone designate da quest'ultimo.
+3 Alla concessione di congedi possono essere legate in particolare norme e condizioni relative al comportamento, al
+
+programma del congedo, all'ambiente sociale di accoglimento, all'obbligo di notifica e all'accompagnatore, nonché
+condizioni quadro per lo svolgimento di altri congedi.
+4 Ai condannati per i quali esiste il rischio di fuga non vengono concessi né uscite o né congedi. Essi vengono
+
+accompagnati dalla polizia o da collaboratori dell'istituzione d'esecuzione se esistono motivi per un congedo per il
+disbrigo di affari personali.
+Art.
+
+52
+
+5. Altri allentamenti delle misure d'esecuzione
+
+1 Nell'ambito dell'adempimento dei mandati delle aziende interne, i condannati con buone qualifiche possono essere
+
+autorizzati a svolgere interventi lavorativi temporanei al di fuori dell'istituzione d'esecuzione, su istruzione e sotto la
+sorveglianza di collaboratori responsabili dell'esecuzione. Per i condannati che scontano la pena in regime chiuso
+l'intervento lavorativo è possibile al più presto dopo aver scontato un terzo della pena.
+2 Per l'occupazione esterna senza sorveglianza da parte di collaboratori responsabili dell'esecuzione fanno stato le
+
+direttive della Commissione della Svizzera orientale per l'esecuzione delle pene concernenti la concessione dell'alloggio
+e del lavoro in esternato, nonché concernenti l'occupazione di collocati presso un datore di lavoro privato.
+3 I condannati per i quali esiste il rischio di fuga vengono esclusi dall'occupazione al di fuori dell'istituzione d'esecuzione.
+4 Il Dipartimento di giustizia, sicurezza e sanità è competente, nei limiti della legislazione federale, per l'introduzione a
+
+titolo sperimentale di forme d'esecuzione differenti.
+Art.
+
+53
+
+6. Interruzione della pena
+
+L'autorizzazione dell'interruzione della pena secondo l'articolo 92 CP 12 può essere legata a condizioni sul
+comportamento, sull'occupazione, sul luogo di dimora, sull'obbligo di notifica, nonché alla disposizione di una
+sorveglianza o assistenza.
+Art.
+
+54
+
+Lavoro e alloggio in esternato
+1. Ammissione e condizioni quadro
+
+1 Per i presupposti, le competenze decisionali e le condizioni quadro del lavoro e dell'alloggio in esternato fanno stato le
+
+direttive della Commissione della Svizzera orientale per l'esecuzione delle pene concernenti la concessione del lavoro e
+dell'alloggio in esternato, nonché concernenti l'occupazione di collocati impiegati presso un datore di lavoro privato.
+
+2 Affari personali, professionali e giuridici devono essere regolati durante l'orario di lavoro, il congedo o le uscite.
+
+Art.
+
+55
+
+2. Cessazione
+
+1 Il condannato viene rimesso in via provvisoria o definitiva in regime aperto o chiuso o di lavoro in esternato se:
+
+a)
+
+perde il suo posto di lavoro ed entro tre settimane non dispone di un'altra possibilità lavorativa;
+
+b)
+
+perde la possibilità di alloggio ed entro 14 giorni non si riesce a trovare un altro alloggio idoneo;
+
+c)
+
+abusa per altri scopi del tempo concessogli per il lavoro al di fuori dell'istituzione d'esecuzione;
+
+d)
+
+mostra un comportamento che non consente più di concedergli la necessaria fiducia o
+
+e)
+
+commette una grave infrazione disciplinare secondo l'articolo 121 capoverso 3 della presente ordinanza.
+
+2 Se nei confronti del condannato viene avviata un'inchiesta penale per un delitto o un crimine, l'ammissione al lavoro o
+
+all'alloggio in esternato può essere revocata.
+Art.
+
+56
+
+3. Contributo alle spese di vitto e alloggio
+
+1 Il condannato deve pagare un contribuito alle spese di vitto e alloggio. L'Ufficio ne stabilisce l'ammontare.
+2 Su domanda, il condannato può essere esentato del tutto o in parte dal pagamento del contributo alle spese di vitto e
+
+alloggio se:
+a)
+
+i proventi rimanenti non coprirebbero il minimo vitale o
+
+b)
+
+verrebbe compromesso l'adempimento dei suoi obblighi assistenziali legali.
+
+Art.
+
+57
+
+Liberazione condizionale
+
+1 Otto settimane prima della possibile data della liberazione del condannato, l'istituzione d'esecuzione informa
+
+quest'ultimo sulla possibilità di presentare una domanda di liberazione condizionale all'autorità collocante.
+2 Il condannato deve confermare per iscritto la rinuncia ad una tale domanda, indicandone i motivi.
+3 La direzione dell'istituzione d'esecuzione deve inoltrare la domanda all'Ufficio unitamente a un rapporto sulla condotta.
+4 Per la concessione della liberazione condizionale fanno stato le direttive della Commissione della Svizzera orientale per
+
+l'esecuzione delle pene concernenti la liberazione condizionale dall'esecuzione della pena.
+Art.
+
+58
+
+Assistenza riabilitativa in caso di liberazione condizionale
+
+L'assistenza riabilitativa in caso di liberazione condizionale viene disposta conformemente alle direttive della
+Commissione della Svizzera orientale per l'esecuzione delle pene concernenti l'assistenza riabilitativa in caso di
+liberazione condizionale.
+Art.
+
+59
+
+Diritto di proposta, rapporto sulla condotta e obbligo d'informazione
+
+1 Le istituzioni d'esecuzione possono presentare proposte di modifica delle modalità d'esecuzione.
+2 In relazione a domande di notevoli allentamenti delle misure d'esecuzione, le istituzioni d'esecuzione redigono a
+
+destinazione delle autorità o dei tribunali decidenti rapporti sulla condotta del condannato.
+3 I rapporti sulla condotta forniscono informazioni riguardo:
+
+a)
+
+al comportamento;
+
+b)
+
+al rispetto di convenzioni;
+
+c)
+
+al raggiungimento o al mancato raggiungimento di obiettivi od obiettivi parziali dell'esecuzione secondo il piano
+d'esecuzione;
+
+d)
+
+a cambiamenti notevoli nel comportamento rilevante in relazione al delitto;
+
+e)
+
+ai fatti relativi alle strutture sociali dopo una liberazione condizionale.
+
+4 Le istituzioni d'esecuzione informano immediatamente e di propria iniziativa l'autorità collocante circa avvenimenti
+
+straordinari che concernono il condannato.
+Art.
+
+60
+
+Delinquenti pericolosi
+
+1 La determinazione della pericolosità pubblica di delinquenti ai sensi dell'articolo 75a capoverso 3 CP 13 o di
+
+cambiamenti di questa classificazione avviene secondo le direttive della Commissione della Svizzera orientale per
+l'esecuzione delle pene concernenti l'esecuzione di pene detentive e misure privative della libertà in caso di delinquenti
+pericolosi.
+2 Il congedo e altri allentamenti delle misure d'esecuzione vengono concessi a tali condannati soltanto se si può partire
+
+dal presupposto che
+a)
+
+non sono più pericolosi o
+
+b)
+
+terzi possono essere protetti in misura sufficiente da un pericolo residuo, mediante misure di accompagnamento.
+
+5.
+
+MISURE TERAPEUTICHE
+
+A.
+
+Avvio dell'esecuzione
+
+Art.
+
+61
+
+Misure ambulatoriali
+1. Regolamentazione dell'esecuzione
+
+1 Lo svolgimento del trattamento ambulatoriale con sospensione della pena viene disciplinato dall'Ufficio insieme al
+
+condannato e al terapeuta. È fatto salvo l'articolo 63 capoverso 3 CP 14 .
+2 Con la regolamentazione dell'esecuzione il condannato si impegna a collaborare al fine di raggiungere gli obiettivi della
+
+terapia formulati insieme al terapeuta mediante contratto terapeutico.
+3 Egli deve essere reperibile in ogni momento della fase di trattamento e comunicare immediatamente all'Ufficio ogni
+
+cambiamento d'indirizzo.
+4 Con la regolamentazione dell'esecuzione il terapeuta si impegna a svolgere il trattamento in modo conforme alla legge,
+
+mirante a prevenire una recidiva, con orientamento al delitto e al problema, nonché a presentare rapporto all'Ufficio.
+5 Il terapeuta stabilisce insieme all'istituzione d'esecuzione un trattamento ambulatoriale senza sospensione della pena.
+
+L'istituzione d'esecuzione è responsabile per la messa a disposizione dell'infrastruttura e per il coordinamento della
+terapia con la pianificazione dell'esecuzione e il terapeuta è competente per l'esecuzione corretta del trattamento.
+Art.
+
+62
+
+2. Contratto terapeutico
+
+1 Il terapeuta stipula con il condannato un contratto terapeutico. In esso sono disciplinati gli obiettivi, la forma e lo
+
+svolgimento della terapia; una copia deve essere trasmessa all'istituzione d'esecuzione.
+2 Ciò vale di regola anche per terapie con orientamento alla prevenzione di delitti senza ordine giudiziario durante o
+
+indipendentemente da una privazione della libertà.
+Art.
+
+63
+
+Misure stazionarie
+1. Istituzioni d'esecuzione
+
+1 Le misure stazionarie secondo gli articoli 59 e 60 CP 15 vengono eseguite in cliniche e istituzioni terapeutiche statali o
+
+in istituzioni private riconosciute.
+2 Se esiste il pericolo che il condannato si dia alla fuga o commetta nuovi reati, la misura secondo l'articolo 59 CP viene
+
+attuata in un'istituzione psichiatrica o d'esecuzione delle misure chiusa oppure in un'istituzione d'esecuzione chiusa che
+disponga di una relativa offerta terapeutica.
+3 Le misure secondo l'articolo 61 CP vengono eseguite per i giovani uomini in un centro di misure per giovani adulti. Per
+
+questa misura, di regola le giovani donne vengono collocate nelle istituzioni d'esecuzione a Hindelbank o in un'altra
+istituzione per l'esecuzione delle misure prevista a questo scopo.
+Art.
+
+64
+
+2. Regolamentazione dell'esecuzione
+
+1 D'intesa con l'istituzione per l'esecuzione delle misure, l'Ufficio disciplina lo svolgimento del trattamento stazionario. La
+
+regolamentazione dell'esecuzione si conforma al concetto terapeutico e al piano d'esecuzione delle misure
+dell'istituzione. In presenza di circostanze particolari l'Ufficio può dare ulteriori istruzioni.
+2 L'avvio dell'esecuzione del trattamento stazionario si conforma all'articolo 38 capoverso 2 della presente ordinanza. Se
+
+ciò è giustificato da circostanze particolari, può essere autorizzato un rinvio.
+3 La regolamentazione dell'esecuzione fissa in modo vincolante il concetto terapeutico per il condannato. Quest'ultimo
+
+deve rispettare il regolamento interno dell'istituzione per l'esecuzione delle misure.
+4 L'istituzione per l'esecuzione delle misure è tenuta ad attuare la misura secondo il proprio concetto terapeutico in modo
+
+conforme alla legge, mirante a prevenire una recidiva, con orientamento al delitto e al problema, nonché a presentare
+rapporto all'Ufficio.
+Art.
+
+65
+
+Scioglimento dal segreto
+
+Firmando il contratto terapeutico o confermando la presa di conoscenza con la propria firma sulla regolamentazione
+dell'esecuzione, il condannato prende atto dell'obbligo di presentare rapporto e d'informazione del terapeuta, nonché
+dell'istituzione incaricata dell'attuazione della misura stazionaria rispettivamente ambulatoriale e scioglie questi dal
+segreto professionale nei confronti dell'Ufficio per quanto riguarda il raggiungimento degli obiettivi del trattamento e del
+suo decorso.
+Art.
+
+66
+
+Ricerca del luogo di dimora, arresto
+
+Se il condannato non contatta l'Ufficio entro il termine impostogli per il colloquio o per l'esecuzione della misura ordinati o
+se è di ignota dimora, l'Ufficio può farlo ricercare allo scopo di scoprire la sua dimora o di arrestarlo e farlo consegnare
+dalla polizia.
+Art.
+
+67
+
+Esecuzione di terapie stazionarie della dipendenza
+
+Per lo svolgimento e le condizioni quadro di terapie stazionarie della dipendenza fanno stato le direttive della
+Commissione della Svizzera orientale per l'esecuzione delle pene concernenti l'esecuzione di terapie stazionarie della
+dipendenza.
+B.
+Art.
+
+Svolgimento e conclusione
+68
+
+Consulenza sociale
+
+Allo scopo di promuovere l'integrazione sociale del condannato l'Ufficio può completare l'esecuzione della misura con
+una consulenza sociale.
+Art.
+
+69
+
+Cambio del terapeuta o dell'istituzione stazionaria
+
+Il terapeuta e l'istituzione per l'esecuzione delle misure possono essere cambiati soltanto con il consenso dell'Ufficio.
+Art.
+
+70
+
+Rapporto e informazione
+
+1 Su richiesta o a scadenze stabilite in precedenza il terapeuta e l'istituzione per l'esecuzione delle misure presentano
+
+rapporti sulla terapia o sul trattamento. Essi informano immediatamente e di propria iniziativa circa eventi straordinari e la
+ripetuta inosservanza degli accordi da parte del condannato.
+2 I rapporti forniscono informazioni riguardo:
+
+a)
+
+alla forma di trattamento applicata;
+
+b)
+
+all'osservanza degli accordi da parte del condannato;
+
+c)
+
+al raggiungimento o al mancato raggiungimento degli obiettivi della terapia o del trattamento;
+
+d)
+
+ai cambiamenti constatati;
+
+e)
+
+alla valutazione del pericolo di recidiva;
+
+f)
+
+alla necessità di continuare la terapia.
+
+3 Il terapeuta e l'istituzione per l'esecuzione delle misure possono richiedere modifiche delle modalità d'esecuzione.
+
+Art.
+
+71
+
+Congedi e uscite, lavoro e alloggio in esternato
+
+1 Congedi e uscite vengono concessi in base alle direttive della Commissione della Svizzera orientale concernenti la
+
+concessione di congedi e uscite.
+2 Per i presupposti, le competenze decisionali e le condizioni quadro del lavoro e dell'alloggio in esternato durante
+
+l'esecuzione stazionaria delle misure fanno stato le direttive della Commissione della Svizzera orientale per l'esecuzione
+delle pene concernenti la concessione del lavoro e dell'alloggio in esternato, nonché concernenti l'occupazione di
+collocati impiegati presso un datore di lavoro privato.
+Art.
+
+72
+
+Interruzione dell'esecuzione della misura
+
+L'autorizzazione dell'interruzione della misura secondo l'articolo 92 CP 16 può essere vincolata a condizioni sul
+comportamento, sull'ulteriore trattamento, sul luogo di dimora, sull'obbligo di notifica, nonché alla disposizione di una
+sorveglianza o assistenza.
+Art.
+
+73
+
+Delinquenti pericolosi
+
+La determinazione della pericolosità pubblica e la procedura per l'esecuzione si conformano all'articolo 60 della presente
+ordinanza.
+Art.
+
+74
+
+Inattuabilità della misura
+
+Se la misura non può essere eseguita secondo il metodo del terapeuta o secondo il concetto dell'istituzione per
+l'esecuzione delle misure, il caso del condannato viene rinviato all'Ufficio per nuova decisione, indicando i motivi e le
+raccomandazioni per l'ulteriore procedura.
+Art.
+
+75
+
+Violazione dell'obbligo di collaborazione
+
+1 Si tratta di una violazione dell'obbligo di collaborazione ai sensi dell'articolo 2 capoverso 3 della presente ordinanza se
+
+il condannato:
+a)
+
+per via del suo comportamento impedisce la stipulazione di un contratto terapeutico con il terapeuta;
+
+b)
+
+non rispetta la regolamentazione dell'esecuzione stabilita con l'Ufficio;
+
+c)
+
+non rispetta gli accordi con il terapeuta;
+
+d)
+
+non rispetta le regolamentazioni dell'istituzione per l'esecuzione delle misure;
+
+e)
+
+rifiuta il trattamento.
+
+2 In questi casi l'esecuzione della misura viene sospesa dopo un precedente ammonimento e la misura viene soppressa
+
+ai sensi dell'articolo 62c capoverso 1 CP 17 rispettivamente dell'articolo 63a capoverso 2 lettera b CP.
+IV.
+
+Esecuzione di pene detentive nelle istituzioni d'esecuzione dell'Ufficio
+
+1.
+
+IN GENERALE
+
+Art.
+
+76
+
+Obblighi dei collocati
+
+I condannati devono rispettare le prescrizioni concernenti l'esecuzione e il piano d'esecuzione, nonché dare seguito alle
+disposizioni dell'istituzione d'esecuzione. Essi devono astenersi da qualsiasi azione che comprometta lo svolgimento
+ordinato dell'esecuzione e il raggiungimento dell'obiettivo dell'esecuzione, nonché il mantenimento della sicurezza e
+dell'ordine.
+Art.
+
+77
+
+Posizione dei collocati
+
+I collocati sono soggetti alle limitazioni della loro libertà personale previste dalla presente ordinanza e dal regolamento
+interno. Per mantenere la sicurezza o per prevenire turbamenti nell'esercizio, la direzione dell'istituzione d'esecuzione
+può disporre ulteriori limitazioni o misure.
+
+2.
+Art.
+
+COLLOCAMENTO, LIBERAZIONE E TRASFERIMENTO
+78
+
+Condizioni per il collocamento
+
+1 Per il collocamento in un'istituzione d'esecuzione è necessario un incarico d'esecuzione o una decisione di
+
+collocamento dell'autorità competente.
+2 All'istituzione d'esecuzione vengono messi a disposizione a seconda del motivo di entrata:
+
+a)
+
+la sentenza penale motivata per iscritto ed esecutiva;
+
+b)
+
+in caso di carcerazione di sicurezza ai sensi dell'articolo 127 capoverso 2 LGP 18 il dispositivo scritto della
 sentenza;
 
 c)
@@ -203,270 +1515,157 @@ la decisione di ricollocamento;
 
 d)
 
-in caso di collocamento tutorio la decisione di collocamento.
+in caso di collocamento tutorio la decisione di collocamento;
 
-3 In caso di collocamento per ordine della polizia ai sensi dell'articolo 9 dell'ordinanza sulla Polizia cantonale 10 non
+e)
 
-basato sulla decisione scritta di un ufficio competente, il Comando di polizia oppure in casi urgenti il funzionario di polizia
-che esegue il collocamento deve consegnare alla direzione dello stabilimento un rapporto scritto sull'arresto e un elenco
-in duplice copia degli effetti personali del collocato firmato dallo stesso.
+perizie psichiatriche esistenti;
+
+f)
+
+un estratto recente del casellario giudiziale.
+
+3 In caso di collocamento per ordine della polizia non basato su una decisione scritta di un ufficio competente, il
+
+Comando di polizia oppure in casi urgenti l'agente di polizia che esegue il collocamento deve consegnare all'istituzione
+d'esecuzione il rapporto sull'arresto. Quale allegato al rapporto sull'arresto deve essere consegnato un elenco in duplice
+copia degli effetti personali del collocato firmato dallo stesso.
 Art.
 
-14
+79
 
 Effetti personali
 
-1 Chi entra in uno stabilimento può essere sottoposto a perquisizione.
+1 Chi entra in un'istituzione d'esecuzione può essere sottoposto a perquisizione.
 2 Le donne vengono perquisite da una donna oppure da un medico.
-3 Chi entra in uno stabilimento deve consegnare tutti gli effetti personali, il denaro in contanti e i documenti; egli può
+3 A chi entra in un'istituzione d'esecuzione devono essere ritirati tutti gli effetti personali, il denaro in contanti e i
 
-invece tenere l'orologio, gli oggetti per scrivere e la fede. Parimenti gli si devono lasciare quegli oggetti che per lui hanno
-un grande valore affettivo o che gli servono da passatempo, per quanto ciò sia conciliabile con la necessità di un
-regolamento interno della cella chiaro e facilmente controllabile e non sia in contraddizione con lo scopo della
-detenzione.
-4 Ai reclusi e carcerati nonché ai detenuti in esecuzione di misure ai sensi dell'articolo 42 CP 11 lo stabilimento mette a
+documenti. Gli si devono lasciare gli oggetti che per lui hanno un grande valore affettivo o che gli servono per il tempo
+libero o la formazione, per quanto ciò sia conciliabile con le necessità di ordine e sicurezza e non sia in contraddizione
+con lo scopo dell'esecuzione.
+4 Viene steso un elenco esatto degli effetti personali che il detenuto ha portato con sé; detto elenco informa anche sugli
 
-disposizione la biancheria personale e capi di vestiario.
-5 I detenuti in regime di semiprigionia, coloro che stanno scontando una pena di arresto e gli internati in esecuzione di
+oggetti che egli deve consegnare e su quelli che può conservare. Il denaro in contanti viene allibrato su un conto
+separato.
+5 A conferma della sua completezza ed esattezza l'elenco viene firmato dal collocato e da un collaboratore responsabile
 
-misure ai sensi degli articoli 43 e 44 CP 12 possono portare la propria biancheria personale e il proprio vestiario. Essi
-devono provvedere di persona a pulire gli stessi, a tenerli in ordine e a cambiarli regolarmente.
-6 Viene steso un elenco esatto degli effetti personali che il detenuto ha portato con sé; detto elenco informa anche sugli
-
-oggetti che egli deve consegnare e su quelli che può conservare. Il denaro in contanti viene allibrato su un conto a parte.
-7 A conferma della sua completezza ed esattezza l'elenco viene firmato dal detenuto e dal funzionario che lo prende in
-
-consegna. Se il detenuto si rifiuta di firmare, in sua vece deve farlo un secondo funzionario dello stabilimento.
-8 Nel limite del pretendibile la direzione dello stabilimento provvede a un'appropriata custodia degli oggetti consegnati.
+dell'esecuzione. Se il collocato si rifiuta di firmare, in sua vece deve farlo un secondo collaboratore responsabile
+dell'esecuzione.
+6 Nei limiti delle sue possibilità l'istituzione d'esecuzione provvede a un'appropriata custodia degli oggetti ritirati.
 
 Art.
 
-15
+80
 
 Visita d'entrata
 
-Chi entra in uno stabilimento viene interrogato sul proprio stato di salute. All'occorrenza si chiamerà un medico o uno
-psichiatra. Alla prima visita medica che segue l'entrata è obbligatorio consultare il medico dello stabilimento.
+Chi entra in un'istituzione d'esecuzione viene interrogato sul proprio stato di salute. All'occorrenza si ricorrerà ad un
+medico o ad uno psichiatra. Alla prima visita medica che segue l'entrata è obbligatorio consultare il medico
+dell'istituzione d'esecuzione.
 Art.
 
-16
+81
 
 Informazione
 
-1 Al momento della sua entrata il detenuto viene informato sui propri diritti e doveri, segnatamente anche sulla possibilità
-
-della liberazione condizionale e sul modo di chiederla.
-2 A tal fine gli viene consegnato un regolamento interno e su richiesta speciale anche una copia della presente
-
-ordinanza.
+Al momento della sua entrata il collocato viene informato sui propri diritti e doveri, in particolare anche sulla possibilità
+della liberazione condizionale e sul modo di chiederla. A tal fine gli viene consegnato un regolamento interno e su
+desiderio speciale anche una copia dell'ordinanza sull'esecuzione giudiziaria.
 Art.
 
-17
+82
 
-Piano dell'esecuzione
+Piano d'esecuzione
 
-Dopo l'entrata ed effettuati i necessari chiarimenti, per ogni detenuto che deve ancora scontare più di sei mesi della
-propria pena o misura deve essere allestito un piano provvisorio di esecuzione, purché i relativi presupposti personali
-siano adempiti.
+1 Dopo l'entrata ed effettuati i necessari chiarimenti, per ogni collocato che deve scontare una pena o misura viene
+
+allestito un piano d'esecuzione.
+2 Il piano d'esecuzione deve in particolare contenere indicazioni sull'assistenza, sulle possibilità di lavoro, di formazione e
+
+perfezionamento, sulla riparazione del danno, sulle relazioni con il mondo esterno e sulla preparazione alla vita in libertà.
+3 Per il resto fanno stato le direttive della Commissione della Svizzera Orientale per l'esecuzione delle pene concernenti
+
+la pianificazione dell'esecuzione.
 Art.
 
-18
+83
 
-Rimessa in libertà
+Liberazione
 
-1 La rimessa in libertà avviene una volta scontata la pena o su ordine dell'autorità competente.
-2 Prima di essere rimesso in libertà il detenuto deve attestare con una dichiarazione firmata di essere in buono stato di
+1 La liberazione avviene una volta scontata la pena o secondo la decisione dell'autorità di collocamento competente.
+2 Prima della liberazione il collocato deve attestare con una dichiarazione firmata di essere in buono stato di salute; in
 
-salute; in caso contrario egli può chiedere di consultare il medico dello stabilimento.
-3 Gli effetti depositati devono essere controllati e gli oggetti presi in consegna dallo stabilimento restituiti.
-4 Il credito del detenuto viene accertato e di regola consegnato allo stesso contro ricevuta firmata; le spese per
+caso contrario egli può chiedere di consultare il medico dell'istituzione d'esecuzione.
+3 Gli effetti depositati devono essere controllati e gli oggetti presi in consegna dall'istituzione d'esecuzione devono essere
 
-danneggiamenti all'interno dello stabilimento e per materiale mancante vengono dedotte (cfr. l'art. 41 cpv. 1 lett. a).
-Art.
+restituiti contro ricevuta firmata della persona da liberare.
+4 Il credito del collocato viene accertato e di regola consegnato allo stesso contro ricevuta firmata; vengono dedotte le
 
-19
+spese per danneggiamenti all'interno dell'istituzione d'esecuzione e per materiale mancante. Per il versamento della
+retribuzione sul conto vincolato fa stato l'articolo 94 capoverso 3 della presente ordinanza.
 
-Trasferimento
+3.
 
-1 Nei limiti dei criteri legali di collocamento l'autorità competente può disporre il trasferimento in un altro stabilimento per
-
-motivi d'ordine o problemi di spazio. Il trasferimento in una clinica psichiatrica o in un ospedale può avvenire anche per
-ordine del medico; in casi urgenti vi è autorizzata la direzione dello stabilimento. L'autorità collocante viene informata
-immediatamente del trasferimento.
-2 Non esiste diritto al collocamento in un determinato stabilimento.
-
-Art.
-
-20
-
-Interruzione
-
-L'interruzione dell'esecuzione penale è possibile solo in casi eccezionali (ad es. gravi problemi familiari) e su decisione
-scritta dell'autorità competente. In casi particolari l'autorità esecutiva può autorizzare in via eccezionale la direzione dello
-stabilimento a concedere un'interruzione della pena di tre giorni al massimo.
-
-V.
-Art.
-
-Forme speciali dell'esecuzione penale
-21
-
-Concorso di pene
-
-In caso di concorso di pene privative della libertà personale queste devono essere considerate un'unità.
-Art.
-
-22
-
-Semiprigionia
-
-1 Nel caso di pene detentive che non superano i sei mesi può essere disposta la semiprigionia. 13
-2 Il detenuto trascorre il riposo e il tempo libero in carcere e durante il giorno lavora fuori dallo stabilimento.
+REGOLAMENTO GENERALE DELL'ISTITUZIONE D'ESECUZIONE
 
 Art.
 
-23
-
-Presupposti per la semiprigionia
-
-1 L'esecuzione della pena in regime di semiprigionia presuppone che:
-
-a)
-
-motivi personali, familiari o professionali giustifichino questo favore;
-
-b)
-
-il rapporto di lavoro al momento dell'inizio della pena esista già da almeno due mesi;
-
-c)
-
-si possa presupporre che l'interessato non tradirà la fiducia in lui riposta;
-
-d)
-
-... 14
-
-2 In caso di mancata osservanza delle condizioni legate alla semiprigionia, questo speciale regime di esecuzione viene
-
-revocato.
-Art.
-
-24
-
-Disposizione della semiprigionia
-
-1 La semiprigionia può essere concessa dalla direzione dello stabilimento su domanda motivata del condannato.
-2 I detenuti in regime di semiprigionia devono essere sistemati in un luogo separato dagli altri detenuti.
-
-Art.
-
-25
-
-Esecuzione anticipata della pena
-
-Se il detenuto si trova nel regime d'esecuzione anticipata, le agevolazioni dell'esecuzione possono essere disposte solo
-in via eccezionale e con il consenso del competente giudice istruttore rispettivamente - dopo la messa in stato di accusa
-- del competente presidente del tribunale.
-Art.
-
-26
-
-Liberazione condizionale
-
-1 Al più tardi otto settimane prima della possibile data della sua rimessa in libertà il detenuto deve essere nuovamente
-
-informato dalla direzione dello stabilimento sulla possibilità di presentare una domanda scritta per ottenere la liberazione
-condizionale.
-2 La direzione deve inoltrare la domanda insieme ad un rapporto sulla condotta dell'interessato al Dipartimento di
-
-giustizia e polizia.
-3 Il richiedente deve essere informato sulla decisione prima della data della liberazione condizionale, con sufficiente
-
-anticipo per potersi preparare alla rimessa in libertà.
-Art.
-
-27
-
-Arresto
-
-1 Se una pena privativa della libertà personale viene eseguita sotto forma di arresto, il giorno in cui inizia a scontare la
-
-sua pena il detenuto deve decidere se eseguire un lavoro scelto da lui stesso oppure se partecipare al lavoro collettivo
-dello stabilimento.
-2 La direzione dello stabilimento decide se l'attività prescelta dal detenuto presenti sufficiente carattere di lavoro e possa
-
-essere riconosciuta come tale.
-Art.
-
-28 15
-
-Altre agevolazioni
-
-Con il consenso e in base alle istruzioni del Dipartimento di giustizia, polizia e sanità possono essere disposte altre
-forme di agevolazione oltre a quelle previste dalla presente ordinanza, ad esempio la semilibertà. Nei limiti della
-legislazione federale detto Dipartimento è pure competente per introdurre a titolo sperimentale forme diverse di
-esecuzione.
-VI.
-Art.
-
-Regolamento generale dello stabilimento
-29
+84
 
 Principio
 
-1 Il detenuto è corresponsabile della convivenza ordinata nello stabilimento.
-2 I doveri e le limitazioni che vengono imposti al detenuto ai fini del mantenimento della sicurezza e dell'ordine dello
+1 Il collocato è corresponsabile della convivenza ordinata nell'istituzione d'esecuzione.
+2 I doveri e le limitazioni che vengono imposti al collocato ai fini del mantenimento della sicurezza e dell'ordine
 
-stabilimento devono essere scelti in rapporto adeguato al loro scopo.
+nell'istituzione d'esecuzione devono essere scelti in rapporto adeguato al loro scopo.
 Art.
 
-30
+85
 
 Norme di comportamento
 
-1 Il detenuto deve attenersi all'orario stabilito (tempo di lavoro, tempo libero, riposo). Il suo comportamento nei confronti
+1 Il collocato deve attenersi all'orario dell'istituzione d'esecuzione (orario di lavoro, tempo libero, riposo). Il suo
 
-del personale, degli altri detenuti e di terzi non deve arrecare disturbo all'ordinata convivenza. Il detenuto deve eseguire
-gli ordini del personale anche se se ne sente aggravato. Egli non può abbandonare senza permesso un settore
-assegnatogli.
-2 Egli deve tenere in ordine e trattare con riguardo la sua cella e gli oggetti messigli a disposizione dallo stabilimento (cfr.
+comportamento nei confronti del personale, degli altri detenuti e di terzi non deve arrecare disturbo all'ordinata
+convivenza. Il collocato deve eseguire gli ordini del personale anche se se ne sente gravato. Egli non può abbandonare
+senza permesso un settore assegnatogli.
+2 Egli deve tenere in ordine e trattare con cura la sua cella e gli oggetti messigli a disposizione dall'istituzione
 
-l'art. 18 cpv. 1 e l'art. 41 cpv. 1 lett. c).
-3 Il detenuto deve denunciare immediatamente circostanze che rappresentano un pericolo per la vita di una persona.
+d'esecuzione.
+3 Il collocato deve denunciare immediatamente circostanze che rappresentano un pericolo per la vita di una persona.
 
 Art.
 
-31
+86
 
 Perquisizione ed esami di identificazione
 
-1 Il detenuto, i suoi oggetti e la cella possono essere perquisiti.
-2 Durante la perquisizione personale di detenuti di sesso maschile possono essere presenti soltanto uomini, durante
+1 Il collocato, i suoi oggetti e la cella possono essere perquisiti.
+2 Durante la perquisizione personale di collocati di sesso maschile possono essere presenti soltanto uomini, durante
 
-quella di detenute soltanto donne oppure un medico.
-3 La direzione dello stabilimento può disporre la perquisizione di un detenuto che rientra dopo un'assenza.
-4 Ogni detenuto può essere sottoposto a un esame di identificazione.
+quella di collocati di sesso femminile soltanto donne oppure il medico.
+3 La direzione dell'istituzione d'esecuzione può disporre la perquisizione di un collocato che rientra dopo un'assenza.
+4 Ogni collocato può essere sottoposto a un esame di identificazione.
 
 Art.
 
-32
+87
 
 Arresti
 
-Se un detenuto è evaso oppure si trattiene fuori dallo stabilimento senza essere autorizzato, si ordina immediatamente
-che venga arrestato e ricondotto. La direzione dello stabilimento può arrestarlo oppure ricondurlo nello stabilimento di
-propria iniziativa.
+Se un collocato è fuggito oppure si trattiene fuori dell'istituzione d'esecuzione senza essere autorizzato, si ordina
+immediatamente che venga arrestato e ricondotto. La direzione dell'istituzione d'esecuzione può arrestarlo oppure
+ricondurlo nello stabilimento di propria iniziativa.
 Art.
 
-33
+88
 
 Speciali misure di sicurezza
 
-1 Contro un detenuto possono essere disposte speciali misure di sicurezza, se a causa del suo comportamento oppure in
+1 Contro un collocato possono essere disposte speciali misure di sicurezza, se a causa del suo comportamento oppure
 
-base al suo stato psichico sussiste un elevato pericolo di evasione, di violenza contro persone o cose, di suicidio o di
-autolesione. Le speciali misure di sicurezza consentono di:
+per via del suo stato psichico sussiste un elevato pericolo di fuga, di violenza contro se stesso o contro terzi o il pericolo
+di danneggiamenti. Le speciali misure di sicurezza consentono di:
 a)
 
 sottrargli o negargli determinati oggetti;
@@ -491,696 +1690,1004 @@ f)
 
 ammanettarlo.
 
-2 Le misure di cui al capoverso 1 lettere a), c) ed e) sono consentite anche se il pericolo dell'evasione o un notevole
+2 Le misure di cui al capoverso 1 lettere a, c ed e sono consentite anche se un pericolo di fuga o un notevole turbamento
 
-turbamento del regolamento dello stabilimento non possono essere evitati in altro modo.
-3 E' consentito ammanettare un detenuto su ordine della direzione dello stabilimento per farlo uscire, accompagnarlo o
+del regolamento dell'istituzione d'esecuzione non possono essere evitati in altro modo.
+3 È consentito ammanettare un collocato su ordine della direzione dell'istituzione d'esecuzione per farlo uscire,
 
-trasportarlo, se l'elevato pericolo di evasione sussiste per altri motivi di quelli del capoverso 1.
+accompagnarlo o trasportarlo, anche se l'elevato pericolo di fuga sussiste per motivi diversi da quelli del capoverso 1.
 4 Le speciali misure di sicurezza possono essere mantenute soltanto fino a quando il loro scopo lo richiede.
 
 Art.
 
-34
+89
 
 Disposizione di speciali misure di sicurezza
 
-1 Le speciali misure di sicurezza vengono disposte dalla direzione dello stabilimento. In caso di pericolo anche altri
+1 Le speciali misure di sicurezza vengono disposte dalla direzione dell'istituzione d'esecuzione. In caso di pericolo
 
-collaboratori dello stabilimento possono disporre provvisoriamente dette misure, chiedendo immediatamente il consenso
-dello direzione.
-2 Se un detenuto è in trattamento o in osservazione del medico oppure se il suo stato psichico richiede la disposizione di
+imminente anche altri collaboratori dell'istituzione d'esecuzione possono disporre provvisoriamente dette misure. Deve
+immediatamente essere chiesto il consenso della direzione dell'istituzione d'esecuzione.
+2 Se un collocato è in trattamento o sotto osservazione del medico oppure se il suo stato psichico richiede la disposizione
 
-una determinata misura, occorre prima sentire il medico. Se ciò non è possibile a causa di pericolo incombente, si deve
-chiedere il suo parere non appena possibile.
-VII.
+della misura, occorre prima sentire il medico. Se ciò non è possibile a causa di pericolo imminente, si deve chiedere il
+suo parere non appena possibile.
 
-Colloqui con la direzione dello stabilimento
-
+4.
 Art.
 
-35
+COLLOQUIO CON LA DIREZIONE DELL'ISTITUZIONE D'ESECUZIONE
+90
 
-Udienze
+Colloqui
 
-1 Il detenuto può chiedere dei colloqui con la direzione dello stabilimento che in casi urgenti vengono concessi il giorno
+1 Il collocato può chiedere dei colloqui con la direzione dell'istituzione d'esecuzione che in casi urgenti vengono concessi
 
-stesso.
-2 Per il resto il personale dello stabilimento assiste il detenuto consigliandolo.
+il giorno stesso.
+2 Per il resto i collaboratori responsabili dell'esecuzione offrono al collocato un sostegno nella vita quotidiana
 
-VIII.
+dell'esecuzione.
 
-Lavoro, peculio e tasse giornaliere
-
+5.
 Art.
 
-36
+LAVORO, FORMAZIONE PROFESSIONALE, PECULIO E SPESE D'ESECUZIONE
+91
 
-Obbligo al lavoro
+Obbligo al lavoro, formazione professionale e perfezionamento
 
-1 A norma di legge (art. 37 n. 1 cpv. 2 CP 16 ) ogni condannato è obbligato al lavoro che, fatta eccezione per la
+1 A norma di legge (art. 81 CP 19 ) ogni detenuto è obbligato al lavoro. Fatti salvi la semiprigionia, nonché l'alloggio e il
 
-semiprigionia, viene svolto nelle aziende di proprietà dello stabilimento.
-2 Su richiesta i detenuti che stanno scontando una pena d'arresto possono eseguire il proprio lavoro nella loro cella, se i
+lavoro in esternato, il lavoro viene di regola svolto nelle aziende dell'istituzione d'esecuzione.
+2 Nei limiti delle sue possibilità l'istituzione d'esecuzione provvede a offerte per la formazione e il perfezionamento
 
-relativi presupposti sono adempiti.
+personali dei collocati.
+3 La partecipazione a misure di formazione e di perfezionamento è obbligatoria per i collocati che svolgono un
+
+apprendistato, una formazione professionale di base con attestato o un corso di qualificazione professionale.
+4 L'Ufficio sostiene programmi e progetti nell'ambito della promozione della formazione. Esso può delegare all'istituzione
+
+d'esecuzione la determinazione dei contenuti, la strutturazione e l'organizzazione.
 Art.
 
-37
+92
 
 Posto di lavoro
 
-1 Il detenuto sarà occupato in un lavoro conforme alle sue attitudini e capacità nonché alle possibilità e necessità delle
+1 Il lavoro viene assegnato secondo le attitudini e le capacità del collocato, nonché secondo le possibilità e le necessità
 
-aziende dello stabilimento. Per quanto sussistano la motivazione, i presupposti e la possibilità d'impiego, si tenderà a
-conferire una formazione empirica.
-2 Le norme aziendali e di prevenzione degli infortuni devono essere osservate. Il detenuto viene sorvegliato durante il
+delle aziende delle istituzioni d'esecuzione. Si mira allo svolgimento di apprendistati, formazioni professionali di base con
+attestato o corsi di qualificazione professionale se sono dati la motivazione, i presupposti e le possibilità d'impiego.
+2 Le norme d'esercizio e di prevenzione degli infortuni devono essere osservate. Il collocato viene sorvegliato durante il
 
-lavoro e deve eseguire gli ordini del capotecnico e dei guardiani.
+lavoro e deve eseguire gli ordini dei collaboratori responsabili dell'esecuzione.
 Art.
 
-38
+93
 
-Posto di lavoro fuori dallo stabilimento in regime di semiprigionia
+Valutazione
 
-In caso di regime di semiprigionia la direzione dello stabilimento impartisce le istruzioni da seguire per il lavoro fuori dallo
-stabilimento e prende i necessari accordi con il datore di lavoro e il detenuto.
+1 Il collocato viene periodicamente valutato in base alla sua condotta nell'esecuzione e sul posto di lavoro. Egli ha il
+
+diritto di chiedere informazioni sulla sua valutazione.
+2 La valutazione costituisce la base per il calcolo del peculio. Essa viene presa in considerazione anche per la
+
+concessione di uscite e congedi, nonché per i rapporti sulla condotta.
 Art.
 
-39
+94
 
-Qualifica
+Impiego della retribuzione
 
-1 Il detenuto viene periodicamente qualificato in base alla sua condotta e alle sue azioni, segnatamente alla
+1 Per l'entità, il calcolo, l'impiego e il versamento della retribuzione fanno stato le direttive della Commissione della
 
-responsabilità che gli è stata delegata, alla laboriosità, al rendimento nel lavoro, al modo di organizzare il suo tempo
-libero e al suo comportamento generale nella comunità dello stabilimento. Egli ha il diritto di informarsi presso la
-direzione sulla sua qualifica.
-2 La qualifica costituisce il fondamento per i rapporti sulla condotta, il calcolo del peculio, l'importo settimanale a
+Svizzera orientale per l'esecuzione delle pene concernenti la retribuzione in istituzioni d'esecuzione. In via eccezionale e
+in caso di eventi speciali la retribuzione può essere inferiore al minimo, il che deve essere comunicato all'interessato.
+2 In caso di arresto e di rifiuto del lavoro non viene versata alcuna retribuzione, in caso di inabilità al lavoro di cui il
 
-disposizione per acquisti e la regolamentazione del congedo.
-Art.
-
-40
-
-Peculio
-
-1 A ogni detenuto viene versato un peculio (percentuale retributiva) che si commisura in primo luogo alla sua qualifica. Il
-
-minimo e il massimo di questo peculio vengono stabiliti in base alla convenzione sull'esecuzione delle pene e misure dei
-Cantoni della Svizzera Orientale. 17 In via eccezionale e in caso di eventi speciali il peculio può essere inferiore al
-minimo, il che deve essere comunicato all'interessato.
-2 In caso di pena di arresto e di rifiuto del lavoro non viene versato alcun peculio, in caso di inabilità al lavoro di cui il
-
-detenuto non ha colpa viene versato il minimo, ad ogni modo non più di quanto l'interessato percepiva prima di diventare
+collocato non ha colpa viene versato il minimo, ad ogni modo non più di quanto l'interessato percepiva prima di diventare
 inabile al lavoro.
-18 Per le agevolazioni sottoforma di semiprigionia o di semilibertà il condannato deve versare un'indennità per vitto e
-alloggio da stabilirsi da parte del Dipartimento di giustizia, polizia e sanità.
-3
-
-Art.
-
-41
-
-Uso del peculio, credito
-
-1 Il peculio viene usato come segue:
+3 La retribuzione viene ripartita tra il conto vincolato e il conto libero, nonché usata per la riparazione del danno:
 
 a)
 
-una parte, di regola la metà, viene accreditata a un conto personale vincolato e versata il giorno della rimessa in
-libertà al detenuto in procinto di essere liberato, al Patronato o al tutore secondo gli accordi presi con i competenti
-organi assistenziali;
+tra il 30 e il 50 percento della retribuzione viene accreditato al conto vincolato e versato o eccezionalmente
+consegnato in contanti il giorno della liberazione al collocato oppure al tutore o al Servizio di assistenza
+riabilitativa a favore del collocato, secondo gli accordi presi con i competenti organi assistenziali. È fatta salva una
+partecipazione alle spese disposta dalle autorità competenti. In caso di divergenze decide la direzione
+dell'istituzione d'esecuzione;
 
 b)
 
-una parte, il cui ammontare viene fissato dalla direzione dello stabilimento, viene lasciata al detenuto per essere
-usata durante l'esecuzione (voce consumi);
+la parte rimanente della retribuzione viene accreditata al conto libero.
 
-c)
-
-il resto (voce tempo libero risp. di riserva) dopo aver udito il detenuto può essere usato per:
-aa)
-
-supplire alle spese di congedo in casi speciali;
-
-bb)
-
-adempiere un comprovato obbligo di mantenimento;
-
-cc)
-
-acquistare i necessari effetti personali, occhiali e simili;
-
-dd)
-
-pagare le spese di un trattamento dentistico;
-
-ee)
-
-risarcire danni causati;
-
-ff)
-
-saldare debiti e spese giudiziarie.
-
-2 Il credito e gli effetti di un detenuto deceduto, dopo deduzione delle spese passano ai suoi eredi.
-3 Se un detenuto evaso non ritorna allo stabilimento entro due anni oppure non può più essere catturato, i suoi effetti e il
-
-credito, per quanto lo stesso non debba essere usato per coprire danni causati, viene consegnato ai parenti prossimi. Se
-non si conoscono parenti, la direzione dello stabilimento dispone in merito; le somme in contanti devono essere
-consegnate alla cassa dello Stato.
-4 In caso di esecuzione di misure le relative spese devono essere coperte anche con i crediti lasciati in seguito a
-
-evasione o decesso (art. 189 LGP). 19
 Art.
 
-42 20
+95
 
-Tassa giornaliera
+Utilizzo del credito in caso di fuga o di decesso
 
-Le tasse giornaliere vengono stabilite dal Dipartimento di giustizia, polizia e sanità in conformità alla convenzione
-sull'esecuzione delle pene e misure dei Cantoni della Svizzera Orientale. 21 Per i collocati su ordine delle autorità tutorie
-valgono le stesse tariffe come per i detenuti in esecuzione di pena.
-IX.
+1 Il credito e gli effetti di un collocato deceduto passano, dopo deduzione delle spese, ai suoi eredi.
+
+3 Se un collocato fuggito non ritorna all'istituzione d'esecuzione entro due anni oppure non può più essere catturato, i
+
+suoi effetti e il credito, per quanto lo stesso non debba essere usato per coprire danni causati, vengono consegnati ai
+parenti prossimi. Se non si conoscono parenti, ne dispone la direzione dell'Ufficio.
+3 In caso di esecuzione di misure, i crediti lasciati in seguito a fuga o decesso devono essere utilizzati per coprire le
+
+spese d'esecuzione (art. 189 LGP 20 ).
 Art.
 
-Vitto e generi voluttuari
-43
+96
+
+Spese d'esecuzione
+
+Le spese d'esecuzione vengono fissate dall'Ufficio in conformità all'elenco delle spese d'esecuzione della Commissione
+della Svizzera orientale per l'esecuzione delle pene. Per i collocati tramite autorità tutorie vengono applicati gli stessi
+importi validi per i detenuti in fase di esecuzione della pena.
+
+6.
+Art.
+
+SALUTE E ASSISTENZA
+97
 
 Vitto
 
-Vengono passati tre pasti al giorno. Diete speciali vengono fornite soltanto su istruzione del medico.
+1 I collocati ricevono tre pasti al giorno. Viene garantita un'alimentazione equilibrata e sufficiente.
+2 Su prescrizione del medico dell'istituzione d'esecuzione vengono serviti pasti dietetici e alimentazione supplementare o
+
+complementi alimentari.
+3 Desideri speciali che i collocati motivano con la loro visione del mondo o religione vengono per quanto possibile presi in
+
+considerazione.
 Art.
 
-44
+98
 
-Generi voluttuari
+Medicamenti e generi voluttuari
 
-1 Il consumo di alcol, droghe e medicinali non ammessi o prescritti dal medico è vietato.
-2 In caso di fondato sospetto di consumo di generi voluttuari o di medicinali vietati la direzione dello stabilimento può
+1 Sono vietati il consumo, il possesso e il commercio di alcol, medicamenti non prescritti e di stupefacenti o sostanze con
 
-disporre l'analisi del sangue e/o dell'urina. In caso di risultato positivo le spese per il test sono a carico del detenuto.
-3 Il fumare viene disciplinato nel regolamento interno.
+effetti simili.
+2 L'istituzione d'esecuzione provvede ai controlli necessari (analisi delle urine, del sangue, della saliva, test del
 
-X.
+palloncino). In caso di risultato positivo le spese per il test sono a carico del collocato.
 Art.
 
-Igiene e cura dei malati
-45
+99
 
-Incapacità di scontare la pena
+Idoneità alla detenzione
 
-1 L'incapacità di scontare la pena può essere attestata soltanto con un certificato medico. Se questo manca o sussistono
+1 L'inidoneità alla detenzione può essere attestata soltanto tramite un certificato medico. Se questo manca
 
-dubbi fondati su questa incapacità, essa sarà verificata dal medico dello stabilimento.
-2
+rispettivamente se sussistono dubbi fondati sull'idoneità alla detenzione, essa sarà verificata dal medico e/o dallo
+psichiatra dell'istituzione d'esecuzione.
+2 L'Ufficio può in ogni caso disporre una visita speciale. La stessa competenza spetta al giudice istruttore riguardo a
 
-22 Il Dipartimento di giustizia, polizia e sanità può in ogni caso ordinare una visita speciale. La stessa competenza
-
-spetta al Procuratore pubblico riguardo ai detenuti in carcere preventivo.
+persone in detenzione preventiva.
 Art.
 
-46
+100
 
 Permanenza all'aperto
 
-Ad eccezione dei detenuti puniti con arresto disciplinare e per quanto la condizione personale lo consenta i detenuti
-hanno diritto a trattenersi ogni giorno all'aperto per almeno mezz'ora. A chi è sottoposto a una punizione disciplinare tale
-diritto spetta dal 4o giorno dell'esecuzione in poi.
+Tutti i collocati hanno il diritto di trattenersi ogni giorno all'aperto per almeno un'ora. Ciò vale anche per chi è sottoposto
+ad una punizione disciplinare.
 Art.
 
-47
+101
 
-Igiene personale
+Igiene del corpo e promozione della salute
 
-Due volte la settimana ai detenuti viene data la possibilità di fare una doccia. Una doccia a settimana è obbligatoria.
-Docce più frequenti all'occorrenza possono essere disposte dalla direzione dello stabilimento o dal medico.
+1 I collocati sono tenuti alla regolare igiene del corpo.
+2 L'istituzione d'esecuzione adotta misure volte alla promozione della salute, alla prevenzione di rischi per la salute e alla
+
+protezione contro malattie trasmissibili. I collocati sono tenuti ad assumersi la propria responsabilità.
 Art.
 
-48
+102
 
-Capelli
+Trattamento e assistenza medica e psichiatrica
 
-Il detenuto deve radersi regolarmente oppure tenere puliti e in ordine barba e baffi. Barba e capelli non devono
-disturbarlo mentre lavora.
+1 L'assistenza medica e psichiatrica spetta ai medici e agli psichiatri dell'istituzione d'esecuzione. In caso di necessità
+
+questi inviano il collocato da un medico e/o terapeuta specialista.
+2 Di regola il medico si reca nell'istituzione d'esecuzione una volta alla settimana. Il collocato deve annunciarsi per tempo
+
+per la visita in ambulatorio. In caso di malattia improvvisa e di infortuni l'interessato deve annunciarsi immediatamente. In
+caso di necessità sarà chiamato un medico.
+3 Per evitare rischi per la salute, la direzione dell'istituzione d'esecuzione può disporre visite e accertamenti medici e/o
+
+psichiatrici.
+4 I medici e gli psichiatri dell'istituzione d'esecuzione sono responsabili per il trattamento medico dei collocati. In caso di
+
+dubbio, dopo aver chiarito chi assumerà le spese, essi ricorrono ad un medico consulente, ma successivamente
+continuano loro stessi il trattamento. I collocati devono dare seguito agli ordini del medico. Il collocato non ha diritto a
+
+ricorrere ad un medico esterno di sua scelta.
+5 Trattamenti dentari vengono eseguiti soltanto in casi urgenti. Un ulteriore trattamento può essere autorizzato in
+
+presenza di una garanzia di assunzione delle spese. L'istituzione d'esecuzione designa il dentista.
 Art.
 
-49
+103
 
-Biancheria personale e da letto
+Ricovero in clinica o in ospedale
 
-Di regola scarpe, vestiario e biancheria vengono forniti dallo stabilimento. Per motivi sanitari il medico può ordinare che
-s'indossi biancheria propria e che si portino scarpe proprie. Lo stabilimento non risponde dell'usura e della perdita di capi
+1 Se lo stato di salute del collocato richiede un ricovero in una clinica o in un ospedale per il trattamento stazionario,
 
-privati di vestiario.
+l'istituzione d'esecuzione richiede dapprima il consenso all'autorità collocante. In casi urgenti la direzione dell'istituzione
+d'esecuzione provvede al ricovero in ospedale, informandone immediatamente l'ufficio collocante.
+2 In caso di collocati per i quali esiste il rischio di fuga o che sono pericolosi per la collettività deve essere garantita la
+
+sorveglianza.
 Art.
 
-50
+104
 
-Visita medica
+Spese di trattamento
 
-1 L'assistenza medica compete ai medici degli stabilimenti. Di regola ha luogo una visita medica alla settimana. Il
+1 Qualora le spese per il trattamento necessario da parte del medico generico non siano a carico dell'assicurazione
 
-detenuto deve annunciarsi per tempo per la visita in ambulatorio. In caso di malattia improvvisa e di infortuni l'interessato
-deve annunciarsi immediatamente. In caso di necessità sarà chiamato un medico.
-2 Il medico del penitenziario è pienamente responsabile dell'assistenza sanitaria al detenuto. In caso di dubbio egli, dopo
+malattia o infortuni del collocato, esse vengono assunte dal Cantone.
+2 Si procede ad un ulteriore trattamento medico, al ricovero in una clinica o in un ospedale, nonché si procurano occhiali,
 
-aver chiarito chi ne assumerà le spese, chiamerà a consulto un altro medico, ma successivamente continuerà egli stesso
-il trattamento. Il detenuto non ha diritto a chiamare un medico esterno di propria scelta.
+protesi e altri ausili medici o terapeutici soltanto se le spese vengono assunte dal collocato o se è stata garantita
+l'assunzione delle spese. L'istituzione d'esecuzione richiede la garanzia dell'assunzione delle spese all'autorità di
+assistenza competente o all'autorità collocante.
+3 In casi urgenti il trattamento viene disposto senza garanzia dell'assunzione delle spese. La garanzia dell'assunzione
+
+delle spese viene richiesta senza indugio a posteriori.
+4 Se collocati domiciliati nel Cantone dei Grigioni devono essere ricoverati in un'istituzione medica fuori Cantone, il
+
+Cantone si assume le spese supplementari.
+5 Le spese per la permanenza in ospedale o il trattamento in relazione a malattie o infortuni, che esistevano
+
+rispettivamente sono stati subiti già prima del collocamento nell'istituzione d'esecuzione, devono essere assunte dal
+collocato. Lo stesso vale, salvo in casi d'emergenza, per ferite o malattie causate intenzionalmente nell'istituzione
+d'esecuzione.
+6 Le spese per il trattamento di ferite o malattie, che il collocato subisce durante la permanenza non autorizzata al di fuori
+
+dell'istituzione d'esecuzione, devono essere assunte dal collocato stesso.
+7 Per il resto fanno stato le direttive dell'elenco delle spese d'esecuzione dichiarato vincolante della Commissione della
+
+Svizzera orientale per l'esecuzione delle pene.
 Art.
 
-51
-
-Spese per il medico
-
-1 Le spese per il trattamento medico sono a carico del Cantone, per quanto esse non possano essere coperte da casse
-
-malati o assicurazioni.
-2 Restano tra l'altro riservate le regolamentazioni giusta il concordato sulle spese dell'esecuzione penale. 23
-3 Le spese per il ricovero in ospedale o il trattamento di malattie intervenute o infortuni verificatisi già prima dell'entrata
-
-nello stabilimento devono essere addebitate al detenuto.
-4 Prima di ogni trattamento differibile si deve chiarire l'assunzione delle spese con l'ufficio collocante. Se la copertura
-
-delle spese non è garantita, il detenuto deve versare un deposito.
-5 Lo stesso dicasi, fatta eccezione per i casi di emergenza, per ferite o malattie provocate intenzionalmente nello
-
-stabilimento.
-6 Le spese per il trattamento di ferite o malattie subite dal detenuto durante una permanenza non autorizzata fuori dallo
-
-stabilimento devono essere assunte da lui stesso.
-Art.
-
-52
+105
 
 Assicurazioni
 
-1 L'assicurazione infortuni si conforma ai principi della convenzione concernente l'esecuzione di pene e misure dei
+1 L'istituzione d'esecuzione provvede all'assicurazione malattia del collocato prescritta per legge e alla copertura
 
-Cantoni della Svizzera Orientale. 24
-2 Il detenuto deve provvedere di persona a sistemare l'assicurazione malattia nonché l'AVS; le relative spese sono a suo
+assicurativa contro gli infortuni.
+2 Il collocato è responsabile per il pagamento dei contributi per l'assicurazione malattia e infortuni. Lo stesso vale per
 
-carico.
+l'assicurazione per la vecchiaia e per i superstiti (AVS) e l'assicurazione per l'invalidità (AI).
 Art.
 
-53
+106
 
-Trattamento dentistico
+Consulenza sociale
 
-Un trattamento dentistico viene disposto su domanda scritta se esso non è differibile. Le spese vengono regolate giusta
-l'articolo 51 della presente ordinanza.
+La consulenza sociale dei collocati viene fornita dal personale specializzato dell'istituzione d'esecuzione o dal Servizio di
+assistenza riabilitativa. Vengono fornite prestazioni durante l'esecuzione e prestazioni volte alla preparazione alla vita in
+libertà. D'intesa con l'Ufficio, in casi speciali ci si può anche avvalere della collaborazione di altre persone.
 Art.
 
-54
-
-Assistenza sociale
-
-L'assistenza ai detenuti compete in primo luogo al personale dello stabilimento. Gli organi del Patronato cantonale
-collaborano con la direzione dello stabilimento all'assistenza sociale e alla preparazione della rimessa in libertà. D'intesa
-con il Dipartimento di giustizia e polizia in casi speciali ci si può anche avvalere della collaborazione di altre persone.
-Art.
-
-55
+107
 
 Assistenza spirituale
 
-1 L'assistenza spirituale compete ai religiosi evangelici e cattolici nominati dal Dipartimento di giustizia e polizia. Per i
+1 L'assistenza spirituale compete ai religiosi evangelici e cattolici designati dall'Ufficio. Vengono regolarmente offerte
 
-detenuti che fanno parte di comunità religiose fuori dalle due Chiese di Stato, la direzione dello stabilimento può
-autorizzare la visita a proprie spese di un loro assistente spirituale.
-2 Ogni settimana e nei giorni festivi ha luogo di regola un culto di entrambe le Chiese di Stato. Singoli colloqui con
+funzioni religiose.
+2 Per i collocati che fanno parte di un'altra comunità religiosa la direzione dell'istituzione d'esecuzione può autorizzare la
 
-l'assistente spirituale non vengono calcolati nel numero delle visite consentite e di regola si svolgono senza sorveglianza.
-XI.
-Art.
+visita di un relativo assistente spirituale, a spese del collocato.
+3 I colloqui con l'assistente spirituale non vengono calcolati nel numero delle visite consentite. Di regola essi si svolgono
 
-Organizzazione del tempo libero
-56
+senza sorveglianza.
 
-Generalità
+7.
 
-Il personale dello stabilimento deve aiutare il detenuto ad organizzare il tempo libero.
-Art.
-
-57
-
-Biblioteca
-
-Il detenuto ha a disposizione la biblioteca dello stabilimento.
-Art.
-
-58
-
-Abbonamento a giornali
-
-In caso di detenzione prolungata la direzione dello stabilimento può concedere a un detenuto di abbonarsi a proprie
-spese a giornali o riviste. L'invio deve avvenire direttamente tramite la casa editrice.
-Art.
-
-59
-
-Acquisto di libri
-
-Con il consenso della direzione dello stabilimento il detenuto può acquistare a proprie spese libri, soprattutto testi
-didattici e letteratura specializzata.
-Art.
-
-60
-
-Radio/Televisione
-
-1 La possibilità di guardare la televisione e ascoltare la radio viene regolamentata dalla direzione dello stabilimento che
-
-può prevedere serate televisive comuni.
-2 In aggiunta possono essere organizzate altre manifestazioni quali serate musicali, conferenze, giochi ecc.
+ORGANIZZAZIONE DEL TEMPO LIBERO
 
 Art.
 
-61
+108
 
-Lavoro a mano come passatempo
+In generale
 
-La direzione dello stabilimento mette a disposizione dei detenuti un locale per i lavori a mano come passatempo. I
-particolari vengono stabiliti dal regolamento interno o dalla direzione.
+1 Per la promozione delle capacità fisiche, intellettuali e sociali dei collocati, nel tempo libero vengono offerte possibilità
+
+per l'attività sportiva, manuale e creativa, nonché per la formazione personale.
+2 Nei limiti delle sue possibilità l'istituzione d'esecuzione mette a disposizione spazi adatti. Essa può prevedere una
+
+partecipazione alle spese per le attività del tempo libero, che deve essere proporzionata alla retribuzione.
+3 I dettagli dell'organizzazione del tempo libero sono disciplinati nel regolamento interno e nelle direttive dell'istituzione
+
+d'esecuzione.
 Art.
 
-62
+109
 
-Giochi e sport
+Libri, giornali, abbonamenti
 
-Nel limite delle proprie possibilità la direzione dello stabilimento provvede all'attività sportiva dei detenuti durante il tempo
-libero. La partecipazione è facoltativa; la direzione decide sul diritto di partecipare.
+1 L'istituzione d'esecuzione mette a disposizione dei collocati una selezione di libri e giornali.
+2 Con il consenso dell'istituzione d'esecuzione i collocati possono a proprie spese acquistare libri, segnatamente testi
+
+didattici e letteratura specialistica. Lo stesso vale per gli abbonamenti a giornali o riviste, che devono essere consegnati
+direttamente dalla casa editrice.
+3 È vietato acquistare, possedere e trasmettere a terzi libri, giornali e riviste il cui contenuto non è conforme alle
+
+prescrizioni legali. L'istituzione d'esecuzione può in ogni momento eseguire dei controlli.
 Art.
 
-63
+110
 
-Perfezionamento professionale
+Radio e televisione, apparecchi informatici e per la riproduzione audio
 
-La direzione dello stabilimento adotta le misure necessarie al perfezionamento professionale dei detenuti.
-XII.
+1 Il possesso e l'utilizzo di apparecchi radio, televisori, apparecchi per la riproduzione audio e informatici vengono
 
-Contatti all'interno dello stabilimento
+disciplinati dall'istituzione d'esecuzione. Essa stabilisce in particolare le condizioni per l'affitto e l'acquisto privato di simili
+apparecchi.
+2 Non sono ammessi apparecchi che servono al collegamento con altri supporti informatici o al contatto con il mondo
 
+esterno, nonché supporti dati il cui contenuto non è conforme alle prescrizioni legali o che pregiudica la sicurezza e
+l'ordine nell'istituzione d'esecuzione.
+3 Gli apparecchi e i supporti dati possono essere controllati in ogni momento. In caso di abuso e violazione dell'ordine e
+
+della sicurezza, l'istituzione d'esecuzione può limitare o vietare il possesso e l'utilizzo.
+
+8.
 Art.
 
-64
+CONTATTI NELLE ISTITUZIONI D'ESECUZIONE
+111
 
-Contatto tra i detenuti
+Contatto tra i collocati
 
-Se non vengono impartite istruzioni diverse per motivi disciplinari o altri, i contatti verbali tra i detenuti non vengono
-limitati. I contatti per iscritto sono consentiti soltanto attraverso gli organi competenti per la censura epistolare.
+Se non sono stabilite norme diverse per motivi disciplinari o per altri motivi, i contatti verbali tra i collocati non vengono
+limitati. I contatti per iscritto sono di regola consentiti soltanto attraverso gli organi competenti per la censura epistolare.
 Art.
 
-65
+112
 
 Negozi giuridici
 
-1 I negozi giuridici tra detenuti (compra, scambio, donazione, prestito di oggetti, concessione di prestiti ecc.) o tra
+1 I negozi giuridici tra i collocati, in particolare l'acquisto, lo scambio, la donazione, il prestito di oggetti e la concessione di
 
-detenuti e impiegati sono per principio vietati.
-2 La direzione dello stabilimento può fare delle eccezioni, se ciò è nell'interesse del detenuto e conciliabile con
+prestiti, sono di principio vietati.1 Ciò vale anche per i negozi giuridici tra i collocati e i collaboratori responsabili
+dell'esecuzione.
+2 La direzione dell'istituzione d'esecuzione può ammettere eccezioni, se ciò è nell'interesse del collocato e conciliabile
 
-l'esecuzione della pena.
-XIII.
+con l'esecuzione della pena.
 
-Contatti con il mondo esterno
-
+9.
 Art.
 
-66
+CONTATTI CON IL MONDO ESTERNO
+113
 
-Generalità
+In generale
 
-Per le visite e la corrispondenza fanno stato le disposizioni dell'ordinanza sul codice penale svizzero del 13 novembre
-1973. 25 In caso di indizi concreti di abuso o in caso di abuso effettivo, ai detenuti che rappresentano un particolare
-rischio per la sicurezza possono essere limitati o sorvegliati anche gli invii postali oppure le visite di avvocati, assistenti
-spirituali e medici.
+In caso di indizi di abuso o in caso di abuso effettivo è possibile limitare o controllare anche gli invii postali oppure le
+visite di avvocati, assistenti spirituali e medici per i collocati che rappresentano un particolare rischio per la sicurezza.
 Art.
 
-67
+114
 
 Invii postali
 
-1 Entro un limite adeguato è consentito spedire e ricevere lettere. La posta in partenza e quella in arrivo è sottoposta al
+1 È consentito ricevere e inviare lettere entro limiti adeguati. La posta in uscita e quella in arrivo è sottoposta al controllo
 
-controllo della direzione dello stabilimento.
-2 Gli invii postali con contenuto sconveniente o non veritiero a seconda del rapporto personale con il destinatario non
+dell'istituzione d'esecuzione.
+2 Gli invii postali con contenuto sconveniente o non veritiero non vengono spediti e vengono riconsegnati al collocato.
 
-vengono spediti e vengono riconsegnati al detenuto. Nelle lettere non è consentito menzionare fatti che concernono altri
-detenuti. Gli invii postali di persone private atti a esercitare un influsso negativo sul destinatario (invito alla renitenza
-ecc.), non vengono consegnati.
-3 Il detenuto può ricevere pacchi postali secondo istruzione della direzione dello stabilimento.
+Nelle lettere non è consentito menzionare fatti che concernono altri detenuti.
+3 La posta in arrivo atta ad esercitare sul destinatario un influsso pregiudizievole per l'ordine e la sicurezza nell'istituzione
 
+d'esecuzione viene rispedita al mittente.
+4 Il collocato può ricevere e spedire pacchi postali secondo le istruzioni e della direzione dell'istituzione d'esecuzione. I
+
+pacchi in uscita e quelli in arrivo sono sottoposti a controllo.
 Art.
 
-68
+115
 
-Telefonate
+Telefono
 
-Il detenuto può essere autorizzato a fare delle telefonate che possono essere sorvegliate.
+I collocati sono autorizzati a fare telefonate secondo le istruzioni della direzione dell'istituzione d'esecuzione. Le
+telefonate possono essere controllate.
 Art.
 
-69
+116
 
 Visite
 
-1 Il detenuto può ricevere una visita alla settimana di familiari o altre persone a lui vicine. Per motivi di sicurezza di regola
+1 I collocati possono ricevere una visita alla settimana di familiari o altre persone a loro vicine. Per motivi di sicurezza, di
 
-ad ogni visita non vengono ammesse più di tre persone. In casi urgenti (questioni personali o affari) la direzione dello
-stabilimento può autorizzare altre visite.
-2 Il diritto alla visita spetta in primo luogo ai familiari adulti. Gli adolescenti e i bambini vengono ammessi soltanto su
+regola ad ogni visita vengono ammesse non più di tre persone adulte. In casi motivati, su richiesta la direzione
+dell'istituzione d'esecuzione può autorizzare altre visite.
+2 I visitatori devono legittimarsi.
+3 Gli adolescenti e i bambini sono ammessi soltanto su richiesta del collocato e solo se sono accompagnati da adulti. La
 
-esplicita richiesta del detenuto. I visitatori devono legittimarsi. Di regola la visita di ex-detenuti viene rifiutata.
-3 I colloqui con i membri di un'autorità, avvocati, assistenti spirituali, medici e assistenti sociali in funzione ufficiale non
+visita di ex detenuti può essere negata. Persone il cui contatto con il collocato pregiudica notevolmente lo scopo
+dell'esecuzione non sono ammesse alla visita.
+4 I colloqui con rappresentanti delle autorità, avvocati, assistenti spirituali, rappresentanti legali e altre persone in
 
-vengono calcolati come visite e di regola possono svolgersi senza sorveglianza.
-4 La direzione dello stabilimento fissa il giorno e l'orario delle visite.
-5 Nel parlatorio può essere presente un dipendente dello stabilimento.
-6 In caso di comportamento sconveniente di un visitatore o di chi riceve una visita i dipendenti possono interrompere
+funzione ufficiale non vengono calcolati come visite e di regola possono svolgersi senza sorveglianza.
+5 Il giorno e l'orario delle visite vengono fissati dalla direzione dell'istituzione d'esecuzione.
+6 Nei parlatori possono essere presenti collaboratori dell'istituzione d'esecuzione. I colloqui devono svolgersi in modo
 
-subito la visita e adottare le misure del caso.
-7 Il colloqui devono svolgersi in modo comprensibile e di regola in una lingua conosciuta dalla persona addetta alla
+comprensibile e di regola in una lingua conosciuta dai collaboratori responsabili dell'esecuzione. All'occorrenza la
+direzione dell'istituzione d'esecuzione può fare capo ad un interprete.
+7 In caso di comportamento sconveniente di un visitatore del collocato, i collaboratori responsabili dell'esecuzione
 
-sorveglianza. All'occorrenza la direzione dello stabilimento può chiamare un interprete.
+possono interrompere subito la visita e adottare le misure del caso.
+8 Alle persone che ripetutamente hanno violato le regole per le visite o che pregiudicano notevolmente in altro modo la
+
+sicurezza e l'ordine dell'istituzione d'esecuzione possono essere vietate le visite per al massimo tre mesi, in caso di
+recidiva per tutta la permanenza nell'istituzione. Il divieto permanente non vale per il coniuge o il convivente, per figli,
+genitori, fratelli e sorelle.
 Art.
 
-70
-
-Congedo
-
-1 A norma di legge non vi è diritto a congedo. Per principio un congedo viene concesso in base alla condotta e al
-
-rendimento sul lavoro del detenuto.
-2 Si distingue tra congedo per motivi particolari (matrimonio del detenuto, nascita o battesimo di un figlio, grave malattia o
-
-morte di un familiare ecc.), congedo per preparare la messa in libertà e congedo per coltivare i rapporti con il mondo
-esterno.
-3 Di regola il detenuto trascorre il congedo senza essere accompagnato, in caso di particolari circostanze con
-
-accompagnamento.
-4 Il detenuto in fase di istruttoria che si trova in esecuzione di pena anticipata, può ottenere un congedo soltanto con il
-
-consenso del competente giudice istruttore risp. - dopo trasmissione degli atti al tribunale - del presidente del tribunale.
-5 Per il resto la regolamentazione del congedo si conforma alle direttive della Commissione della Svizzera orientale per
-
-l'esecuzione delle pene. Di regola la direzione dello stabilimento decide liberamente, a meno che l'autorità collocante
-non abbia impartito istruzioni diverse.
-Art.
-
-71
+117
 
 Diritto di voto e di elezione
 
-Su richiesta ai detenuti si dà la possibilità di esercitare il diritto di voto e di elezione. Il detenuto deve procurarsi per
-proprio conto i relativi documenti.
-XIV.
+I collocati possono esercitare il diritto di voto e di elezione. Essi devono procurarsi per proprio conto il materiale
+elettorale e di voto.
+
+10.
+
+REGOLAMENTO INTERNO
+
+Art.
+
+118
+
+Emanazione
+
+La direzione dell'Ufficio emana, insieme ai direttori delle istituzioni d'esecuzione, dei regolamenti d'esercizio o interni.
+Essi devono essere approvati dal direttore del Dipartimento.
+Art.
+
+119
+
+Contenuto
+
+Per quanto lo richieda la relativa forma d'esecuzione, il regolamento interno disciplina in particolare le seguenti
+fattispecie:
+a)
+
+la procedura d'entrata e il controllo degli effetti personali e degli oggetti di valore, nonché il loro possesso nelle celle
+o nelle camere o il loro deposito;
+
+b)
+
+l'alloggio e il vestiario;
+
+c)
+
+l'inventario delle celle o delle camere;
+
+d)
+
+l'ordine del giorno, la consumazione dei pasti, gli orari di lavoro e di formazione, il tempo libero, nonché la libertà di
+movimento all'interno dell'istituzione d'esecuzione;
+
+e)
+
+il versamento e l'impiego della retribuzione o dello stipendio, nonché l'importo massimo che viene versato in
+contanti;
+
+f)
+
+il possesso di denaro in contanti;
+
+g)
+
+l'acquisto, il possesso e l'utilizzo di libri, riviste, apparecchi elettronici e il noleggio di apparecchi elettronici;
+
+h)
+
+l'acquisto di oggetti per l'uso proprio;
+
+i)
+
+la regolamentazione su cosa e quanto i collocati possano ricevere da terzi;
+
+j)
+
+l'igiene e il fumo;
+
+k)
+
+le attività sportive e altre attività del tempo libero;
+
+l)
+
+le visite mediche, dentarie e psichiatriche, nonché l'assistenza spirituale;
+
+m)
+
+le visite e l'utilizzo del telefono;
+
+n)
+
+l'uscita dall'istituzione per svolgere un'attività esterna e l'impiego della retribuzione.
+
+V.
+
+Regime disciplinare
+
+Art.
+
+120
+
+Principio
+
+Il regime disciplinare serve a mantenere l'ordine e la sicurezza nelle istituzioni d'esecuzione.
+Art.
+
+121
+
+Infrazioni disciplinari
+
+1 Infrazioni alla presente ordinanza, al regolamento interno e ad altre regolamentazioni delle istituzioni d'esecuzione,
+
+nonché infrazioni al piano d'esecuzione sono punite quali infrazioni disciplinari.
+2 In casi di lieve entità è possibile rinunciare a sanzioni disciplinari, se l'infrazione disciplinare può essere liquidata in altro
+
+modo.
+3 Sono considerati gravi infrazioni disciplinari:
+
+a)
+
+atti di violenza, minacce o un comportamento sconveniente nei confronti del personale, di altri detenuti o di terzi;
+
+b)
+
+evasione, fuga, tentativo di fuga e complicità nella fuga;
+
+c)
+
+rifiuto del lavoro e istigazione a rifiutare il lavoro, nonché mancato ritorno dall'attività esterna, dall'uscita o dal
+congedo;
+
+d)
+
+ritorno da un'attività esterna, dall'uscita o dal congedo in stato di ebrietà o sotto l'effetto di droghe;
+
+e)
+
+grave danneggiamento intenzionale;
+
+f)
+
+introduzione, produzione, possesso e trasmissione a terzi di armi, nonché di oggetti simili ad armi o adatti all'uso
+quali armi pericolose;
+
+g)
+
+introduzione, possesso, produzione e consumo o commercio di droghe e alcol;
+
+h)
+
+introduzione, esportazione e consegna a terzi di oggetti, documenti e denaro contante, aggirando i controlli;
+
+i)
+
+contatti non consentiti con persone al di fuori dell'istituzione d'esecuzione;
+
+j)
+
+gravi disturbi dell'ordine e della sicurezza;
+
+k)
+
+delitti di diritto comune perseguibili solo su querela, per quanto si rinunci ad una querela.
+
+Art.
+
+122
 
 Sanzioni disciplinari
 
+1 Sono consentite le seguenti sanzioni disciplinari:
+
+a)
+
+ammonizione;
+
+b)
+
+limitazione o revoca del diritto di disporre di mezzi finanziari fino a tre mesi;
+
+c)
+
+esclusione dalla partecipazione alle attività in comune e del tempo libero, manifestazioni e corsi fino a tre mesi, in
+caso di recidiva fino a sei mesi;
+
+d)
+
+limitazione o privazione di media scritti ed elettronici, nonché del possesso di apparecchi per la riproduzione audio
+e video fino a due mesi, in caso di recidiva fino a sei mesi;
+
+e)
+
+limitazione o revoca del diritto di visita e di corrispondenza fino a tre mesi;
+
+f)
+
+sospensione delle uscite e dei congedi fino a sei mesi;
+
+g)
+
+multa fino a fr. 200.–;
+
+h)
+
+isolamento in cella o in camera fino a 14 giorni;
+
+i)
+
+arresto fino a 20 giorni.
+
+2 Si possono unire fra loro diverse sanzioni disciplinari. Non è possibile disporre contemporaneamente l'arresto e la
+
+multa.
+3 Le limitazioni o il blocco dei contatti con l'esterno, la revoca del diritto di visita, nonché la sospensione delle uscite e dei
+
+congedi possono essere disposti soltanto se l'infrazione disciplinare è legata all'esercizio di questi diritti. Sono in ogni
+caso fatti salvi i contatti con le autorità, i rappresentanti legali e gli assistenti spirituali.
+4 L'arresto è consentito soltanto in caso di infrazioni disciplinari gravi o ripetute.
+
 Art.
 
-72
+123
 
-Presupposti
+Sospensione condizionale
 
-1 Se un detenuto contravviene colpevolmente ai doveri che gli sono imposti in base alla presente ordinanza, la direzione
+1 Se il comportamento finora tenuto dal collocato lo giustifica, l'esecuzione della sanzione disciplinare può essere
 
-dello stabilimento può disporre delle sanzioni disciplinari nei suoi confronti.
-2 Si rinuncia a una sanzione disciplinare se la direzione dello stabilimento è dell'avviso che un ammonimento sia
+sospesa, fissando un periodo di prova compreso tra uno e sei mesi. Per la durata del periodo di prova possono essere
+presi accordi particolari ed emanate norme di condotta.
+2 Se durante il periodo di prova il collocato commette un'altra infrazione disciplinare o non rispetta il piano d'esecuzione o
 
-sufficiente.
-3 Una sanzione disciplinare è consentita anche se a causa della medesima contravvenzione viene introdotta una
-
-procedura penale.
+accordi particolari, si procede all'esecuzione della sanzione disciplinare. In casi lievi può essere pronunciato un
+ammonimento e il periodo di prova può essere prolungato al massimo della metà della durata originaria.
 Art.
 
-73
+124
 
-Genere delle sanzioni disciplinari
+Confisca e sequestro
 
-1 Le sanzioni disciplinari consentite sono:
-
-1.
-
-l'ammonimento orale o scritto;
-
-2.
-
-la limitazione o l'abolizione fino alla durata di 30 giorni di vantaggi concessi al detenuto nonché il blocco di congedi;
-
-3.
-
-la segregazione cellulare (arresto) fino a 20 giorni.
-
-2 Il genere e l'estensione della misura vengono stabiliti in base al comportamento del colpevole e tenendo conto delle
-
-fattispecie oggettive e soggettive; l'arresto deve essere inflitto soprattutto per infrazioni disciplinari che rivelano una
-mentalità particolarmente riprovevole o che si verificano ripetutamente.
-3 Si possono unire fra loro diverse sanzioni disciplinari.
-
-4 Le misure di cui al capoverso 1 numero 2 dovranno essere disposte per quanto possibile soltanto se le infrazioni sono
-
-in rapporto con i vantaggi da limitare o da abolire. Ciò non vale nel caso del loro abbinamento con una segregazione
-cellulare.
+Gli oggetti utilizzati per commettere infrazioni disciplinari vengono confiscati. Essi vengono messi tra gli effetti personali
+se può essere accertata la proprietà. Se ciò non è possibile o se gli oggetti sono adatti unicamente a un uso illegale, essi
+vengono venduti a favore di un fondo a sostegno di detenuti o detenuti rilasciati oppure vengono distrutti, se la vendita
+non è possibile.
 Art.
 
-74
+125
+
+Restrizioni per particolari tipi di detenzione
+
+1 In caso di esecuzione in regime aperto, di semiprigionia e di lavoro in esternato, nonché di carcerazione preliminare e
+
+in vista di rinvio forzato le sanzioni disciplinari ai sensi dell'articolo 122 lettere c, d ed e possono essere comminate per al
+massimo un mese.
+2 In caso di semiprigionia e di lavoro in esternato la sospensione delle uscite o dei congedi può essere comminata per al
+
+massimo un mese.
+Art.
+
+126
+
+Trasferimento cautelativo
+
+In caso di infrazioni disciplinari gravi o ripetute, insieme alla decisione disciplinare può essere disposto un trasferimento
+preventivo fino alla decisione dell'autorità collocante ai sensi degli articoli 26, 44, 49 o 55, segnatamente:
+a)
+
+dall'esecuzione in regime aperto all'esecuzione in regime chiuso;
+
+b)
+
+dalla semiprigionia o dal lavoro in esternato all'esecuzione in regime aperto o chiuso;
+
+c)
+
+dall'alloggio in esternato al lavoro in esternato o all'esecuzione in regime aperto o chiuso.
+
+Art.
+
+127
 
 Esecuzione delle sanzioni disciplinari
+1. Multa
 
-1 Di regola le sanzioni disciplinari vengono eseguite immediatamente.
-2 Una sanzione disciplinare può essere pronunciata per intero o in parte con la condizionale fino a sei mesi.
-3 Per la segregazione il detenuto può essere sistemato in un apposito locale di arresto, che deve soddisfare i requisiti
+1 In caso di collocati che si trovano in esecuzione in regime aperto o chiuso, la multa viene dedotta dalla parte della
 
-richiesti a una cella destinata a una permanenza diurna e notturna. Salvo permesso speciale il detenuto non può
-arredare egli stesso questa cella, né tenervi oggetti personali, indossare abiti propri, fare delle compere, lavorare,
-ricevere giornali e riviste proprie nonché ascoltare la radio e vedere la televisione.
-Art.
-
-75
-
-Competenza in materia disciplinare
-
-1 Le sanzioni disciplinari vengono disposte dalla direzione dello stabilimento.
-
-26 L'autorità preposta decide nei casi in cui l'infrazione è rivolta contro il direttore. Di regola le sanzioni disciplinari
-devono essere eseguite in quello stabilimento la cui direzione le ha disposte.
-2
-
-3 Le sanzioni disciplinari disposte a carico di un detenuto di un altro stabilimento o durante il carcere preventivo, per
-
-quanto possibile e su richiesta vengono eseguite.
-Art.
-
-76
-
-Procedura
-
-1 La fattispecie deve essere chiarita. Il detenuto deve essere udito.
-2 Gli accertamenti vengono messi a verbale e devono contenere la deposizione dell'interessato.
-3 Prima di disporre una sanzione disciplinare a carico di una gestante o di un detenuto in cura da un medico, si deve
-
-sentire il parere del medico dello stabilimento.
-4
-
-27 La decisione viene comunicata oralmente al detenuto dalla direzione dello stabilimento e inoltre (ad eccezione
-
-dell'ammonimento orale) per iscritto con una breve motivazione. Il detenuto deve essere informato sul suo diritto di
-ricorrere.
-XV.
-
-Diritto di gravame/ricorso
+retribuzione destinata ad essere versata in contanti o agli acquisti. Fino al momento in cui la multa non è stata
+interamente pagata, al collocato non viene versato denaro in contanti, fatto salvo l'importo minimo necessario alla
+copertura di spese inevitabili rispettivamente l'acquisto di articoli urgentemente necessari.
+3 Le multe disciplinari confluiscono in un fondo a sostegno di detenuti o ex detenuti.
 
 Art.
 
-77 28
+128
 
-Gravame
+2. Arresto
 
-1 Il detenuto ha il diritto di presentare gravame scritto al direttore del relativo stabilimento con riserva dell'articolo 7
+1 L'arresto viene eseguito nelle apposite celle dell'istituzione d'esecuzione, dotate soltanto di un posto letto e
 
-capoverso 3 entro 20 giorni contro tutte le disposizioni e misure decise dal direttore responsabile dell'esecuzione delle
-pene e misure nonché contro il comportamento del personale.
-2 I gravami devono essere evasi dal direttore.
+dell'attrezzatura indispensabile per l'igiene. Il collocato può lasciare la cella soltanto per la permanenza all'aperto.
+
+2 Durante l'arresto il collocato rimane escluso dal lavoro, dalle attività del tempo libero, da manifestazioni e dagli acquisti.
+
+Egli non può fumare e non gli vengono concessi né visite né congedi. Non riceve alcun libro o giornale e non gli è
+permesso né scrivere né ricevere lettere. È fatto salvo il contatto con le autorità e il rappresentante legale.
+3 La direzione dell'istituzione d'esecuzione può concedere agevolazioni dell'esecuzione dell'arresto. Se motivi particolari,
+
+segnatamente di salute, lo richiedono, l'arresto può essere eseguito in una cella normale con un'attrezzatura ridotta.
+Art.
+
+129
+
+3. Trasferimento per l'esecuzione dell'arresto
+
+Per l'esecuzione dell'arresto i collocati in regime di semiprigionia, di lavoro in esternato o di esecuzione delle misure per
+giovani adulti possono essere trasferiti in un'istituzione d'esecuzione chiusa o in una sezione chiusa di un'istituzione
+d'esecuzione aperta.
+Art.
+
+130
+
+Competenza per decisioni disciplinari
+
+1 Le sanzioni disciplinari vengono disposte dalla direzione dell'istituzione d'esecuzione.
+2 Se l'infrazione è indirizzata contro il direttore decide l'Ufficio. Le sanzioni disciplinari devono di regola essere eseguite
+
+nell'istituzione d'esecuzione la cui direzione le ha disposte.
+3 Le sanzioni disciplinari disposte a carico di un collocato di un'altra istituzione d'esecuzione o durante la detenzione
+
+preventiva vengono eseguite a seconda delle possibilità e su richiesta.
+Art.
+
+131
+
+Procedura disciplinare
+
+1 Una volta accertata la fattispecie, al collocato viene data la possibilità di prendere posizione. La fattispecie e la presa di
+
+posizione devono essere fissate per iscritto.
+2 La decisione disciplinare viene presa, valutando ampiamente in particolare la gravità oggettiva dell'infrazione
+
+disciplinare, la condotta finora tenuta durante l'esecuzione e i moventi. La sanzione deve essere proporzionata
+all'infrazione disciplinare commessa ed essere atta ad evitare future violazioni della disciplina dell'istituzione
+d'esecuzione.
+3 La decisione disciplinare viene comunicata per iscritto, munita di una breve motivazione e dell'indicazione dei rimedi
+
+giuridici, e spiegata al collocato in una lingua che capisce. In caso di urgenza la decisione viene notificata oralmente e
+appena possibile confermata per iscritto.
+4 In caso di gravi infrazioni disciplinari viene informata l'autorità collocante.
 
 Art.
 
-78 29
+132
 
-Prosecuzione
+Diritto applicabile
 
-1 Le decisioni e le disposizioni della direzione possono essere impugnate entro 20 giorni dalla comunicazione con
+1 Per la valutazione di infrazioni disciplinari si applicano per analogia le disposizioni della parte generale del Codice
 
-gravame di diritto amministrativo presso il Dipartimento di giustizia, polizia e sanità.
-2 L'autorità di gravame/ricorso può attribuire effetto sospensivo al gravame/ricorso.
+penale.
+2 Per il resto trovano applicazione le direttive della Commissione della Svizzera orientale per l'esecuzione delle pene
 
-XVI.
+concernenti il diritto disciplinare negli stabilimenti concordatari.
+Art.
 
-Disposizioni finali
+133
+
+Prescrizione
+
+1 L'infrazione disciplinare si prescrive dopo sei mesi dal momento in cui l'infrazione è stata commessa. Il termine di
+
+prescrizione è sospeso durante una fuga.
+2 L'infrazione disciplinare non può più essere punita, se dal momento in cui è stata commessa è trascorso un anno.
+3 L'esecuzione di una sanzione disciplinare si prescrive dopo sei mesi.
+
+VI.
+Art.
+
+Diritto di ricorso
+134
+
+Ricorso
+
+1 Contro disposizioni e misure del direttore responsabile dell'esecuzione dell'istituzione d'esecuzione, nonché contro tutti
+
+gli ordini e il comportamento dei collaboratori responsabili dell'esecuzione il collocato può presentare ricorso scritto entro
+dieci giorni al direttore della relativa istituzione d'esecuzione, fatti salvi l'articolo 11 capoverso 3 lettere c e d, e l'articolo
+12 capoverso 3 lettere c e d.
+2 Il ricorso non ha effetto sospensivo.
 
 Art.
 
-79 30
+135
 
-Regolamento interno
+Impugnazione
 
-I due Stabilimenti del Sennhof e di Realta in applicazione della presente ordinanza emanano entrambi un regolamento
-interno, che per essere valido richiede l'approvazione del Dipartimento di giustizia, polizia e sanità.
+Le decisioni e le disposizioni del direttore possono essere impugnate mediante ricorso amministrativo all'Ufficio, entro
+dieci giorni dalla comunicazione.
+
+VII.
+
+Disposizioni transitorie e finali
+
 Art.
 
-80
+136
+
+Disposizioni transitorie
+
+1 Un lavoro di pubblica utilità autorizzato in base al vecchio diritto può essere continuato e portato a termine in base alle
+
+disposizioni del vecchio diritto oppure cessato. In caso di cessazione, l'esecuzione della pena residua avviene secondo il
+nuovo diritto in regime di semiprigionia o in regime aperto.
+2 L'esecuzione di sentenze pronunciate in base al vecchio diritto che prevedono una pena detentiva senza condizionale
+
+fino a tre mesi può avvenire ed essere portata a termine sotto forma di lavoro di pubblica utilità secondo le disposizioni
+del vecchio diritto oppure essere cessata, se l'autorizzazione viene rilasciata prima del 1° luglio 2007. In caso di
+cessazione, l'esecuzione della pena residua avviene secondo il nuovo diritto in regime di semiprigionia o in regime
+aperto.
+Art.
+
+137
+
+Abrogazione del
+diritto previgente
+
+Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti atti normativi:
+a) l'ordinanza concernente il patronato e il trattamento durante l'esecuzione di pene e di misure del 20 ottobre
+1975 21 ;
+l'ordinanza sull'esecuzione delle pene e misure nel Cantone dei Grigioni del 16 dicembre 1985 22 .
+
+b)
+Art.
+
+138
+
+Modifica del diritto previgente
+
+L'ordinanza sulla comunicazione scritta delle decisioni penali del 24 febbraio 1975 23 è modificata come segue:
+L'ordinanza sulla comunicazione scritta delle decisioni penali del 24 febbraio 1975 è modificata come segue:
+Art. 1 cpv. 2 lett. b:
+all'Ufficio competente quale autorità esecutiva (art. 181 e 183, nonché art. 224 LGP): tutte le decisioni con cui si
+infligge una pena privativa della libertà o una misura, condizionata o incondizionata, si impartiscono norme di
+condotta o si ordina l'assistenza riabilitativa; l'autorità cantonale esecutiva cura la trasmissione all'Ufficio
+cantonale del servizio sociale e la notifica alla competente autorità tutoria nei casi di cui all'articolo 371 CC;
+Art. 1 cpv. 2 lett. g:
+abrogata;
+Art. 1 cpv. 2 lett. o:
+all'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali tutte le decisioni relative a infrazioni alla
+legislazione sulla protezione degli animali, sulle epizoozie, sui medicamenti per uso veterinario e sulle derrate
+alimentari;
+Art. 1 cpv. 2 lett. p:
+all'Ufficio per l'agricoltura e la geoinformazione tutte le decisioni relative a infrazioni alla legislazione sull'agricoltura;
+Art. 1 cpv. 3 lett. b:
+all'Ufficio quale autorità esecutiva: immediatamente dopo la condanna tutte le decisioni nelle quali secondo gli articoli
+56–65 CP sono state disposte una misura o l'esecuzione immediata della pena.
+Art.
+
+139
 
 Entrata in vigore
 
-1 Il Governo dichiara in vigore la presente ordinanza dopo la sua approvazione da parte delle competenti autorità
+La presente ordinanza entra in vigore il 1° gennaio 2007.
+Appendice all'ordinanza sull'esecuzione giudiziaria
+Le seguenti direttive e raccomandazioni decise dalla Commissione della Svizzera orientale per l'esecuzione
+delle pene sono direttamente applicabili a complemento alla presente ordinanza sull'esecuzione giudiziaria:
+a)
 
-concordatarie e federali. 31
-2 Essa sostituisce l'ordinanza sull'esecuzione penale nel Cantone dei Grigioni del 10 aprile 1978, i regolamenti dello
+Direttive concernenti l'esecuzione di lavoro di pubblica utilità del 7 aprile 2006;
 
-Stabilimento del Sennhof del 1° luglio 1978 e dello Stabilimento di Realta del maggio 1978, come pure tutti gli atti
+b)
 
-legislativi in contraddizione con essa, che a tal data vengono abrogati.
+Direttive concernenti l'esecuzione della semiprigionia del 7 aprile 2006;
+
+c)
+
+Direttive concernenti la pianificazione dell'esecuzione del 7 aprile 2006;
+
+d)
+
+Direttive concernenti l'esecuzione di pene detentive e misure privative della libertà in caso di delinquenti pericolosi
+del 27 ottobre 2006;
+
+e)
+
+Direttive concernenti la retribuzione in istituzioni d'esecuzione del 7 aprile 2006
+
+f)
+
+Direttive concernenti il diritto disciplinare negli stabilimenti concordatari del 7 aprile 2006;
+
+g)
+
+Direttive concernenti la concessione di congedi e uscite del 7 aprile 2006;
+
+h)
+
+Direttive concernenti la concessione del lavoro e dell'alloggio in esternato, nonché concernenti l'occupazione di
+collocati impiegati presso un datore di lavoro privato del 7 aprile 2006;
+
+i)
+
+Direttive concernenti la liberazione condizionale dall'esecuzione della pena del 7 aprile 2006;
+
+k)
+
+Direttive concernenti l'assistenza riabilitativa in caso di liberazione condizionale del 7 aprile 2006;
+
+l)
+
+Direttive concernenti l'esecuzione di terapie stazionarie della dipendenza del 7 aprile 2006;
+
+m)
+
+Direttive concernenti la selezione e l'assunzione di personale responsabile dell'esecuzione giudiziaria del 1°
+maggio 2004;
+
+n)
+
+Direttive concernenti la formazione, l'aggiornamento e il perfezionamento professionale di personale responsabile
+dell'esecuzione giudiziaria del 1° maggio 2004;
+
+o)
+
+Elenco delle spese d'esecuzione delle istituzioni d'esecuzione del Concordato dei Cantoni della Svizzera orientale
+per l'esecuzione delle pene e delle misure, valido dal 1° gennaio 2007 / 1° gennaio 2008, del 27 ottobre 2006.
+
 Note finali
 1
 
-CSC 110.100
+CSC 350.000
 
 2
 
-CSC 350.000
+Ora LF sugli stranieri, RS 142.20
 
 3
 
-RS 311.0
-
-4
-
-RS 311.0
+RS 351.1
 
 5
 
-CSC 350.450
+CSC 350.000
 
 6
 
-Testo giusta DG dell‘11 apr. 1995; entrato in vigore il 1o giu. 1995
+RS 311.0
 
 7
 
-Testo giusta DG del 18 dic. 1990
+RS 311.0
 
 8
 
-Testo giusta DG del 18 dic. 1990
+CSC 350.450
 
 9
 
-CSC 350.000
+RS 311.0
 
 10
 
-CSC 613.100
+RS 311.0
 
 11
 
@@ -1192,15 +2699,15 @@ RS 311.0
 
 13
 
-Testo giusta DG del 13 lug. 1993
+RS 311.0
 
 14
 
-Abrogazione giusta DG del 13 lug. 1993
+RS 311.0
 
 15
 
-Testo giusta DG del 13 lug. 1993
+RS 311.0
 
 16
 
@@ -1208,60 +2715,28 @@ RS 311.0
 
 17
 
-CSC 350.400
+RS 311.0
 
 18
 
-Testo giusta DG del 13 lug. 1993
+CSC 350.000
 
 19
 
-CSC 350.000
+RS 311.0
 
 20
 
-Testo giusta DG del 13 lug. 1993
+CSC 350.000
 
 21
 
-CSC 350.400
+AGS 1975, 903 e AGS 2204, FUC 2004_4288
 
 22
 
-Testo giusta DG 13 lug. 1993
+AGS 1986, 1629 e modifiche secondo indice della Collezione ufficiale delle leggi cantonali
 
 23
 
-CSC 350.350
-
-24
-
-CSC 350.400
-
-25
-
-RS 311.01
-
-26
-
-Testo giusta DG del 13 lug. 1993
-
-27
-
-Testo giusta DG del 13 lug. 1993
-
-28
-
-Testo giusta DG dell‘11 apr. 1995
-
-29
-
-Testo giusta DG dell‘11 apr. 1995
-
-30
-
-Testo giusta DG del 13 lug. 1993
-
-31
-
-Dichiarata in vigore per il 1° ott. 1986 con DG del 15 set. 1986
+CSC 350.250
