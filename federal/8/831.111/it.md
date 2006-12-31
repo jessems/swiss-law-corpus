@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF)"
 short: "OAF"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.111
 
 (OAF)1
-del 26 maggio 1961 (Stato 28 marzo 2006)
+del 26 maggio 1961 (Stato 17 ottobre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -303,31 +303,30 @@ Aliquota di contribuzione per l’AVS/AI
 1I
 
 contributi degli assicurati che esercitano un’attività lucrativa ammontano al
-9,8 per cento del reddito determinante. Gli assicurati devono versare almeno il contributo minimo di 824 franchi annui.
+9,8 per cento del reddito determinante. Gli assicurati devono versare almeno il
+contributo minimo di 864 franchi annui.
 
 2 Gli assicurati che non esercitano un’attività lucrativa pagano, sulla base della loro
 
-sostanza e del reddito conseguito in forma di rendite, un contributo compreso fra 824
+sostanza e del reddito conseguito in forma di rendite, un contributo compreso fra 864
 e 9800 franchi annui. Il contributo è calcolato nel modo seguente:
-Sostanza o reddito annuo
-conseguito in forma di rendite
-moltiplicato per 20
+Sostanza o reddito annuo conseguito in forma di
+rendite moltiplicato per 20
 
-Contributo
-annuo
+Contributo annuo
 (AVS+AI)
 
-fr.
-
-fr.
-
 Supplemento per ogni 50 000 franchi
-ulteriori di sostanza o di reddito
-conseguito in forma di rendite
-moltiplicato per 20
+ulteriori di sostanza o di reddito in forma
+di rendite moltiplicato per 20
+
 fr.
 
-824
+fr.
+
+fr.
+
+864
 882
 3332
 9800
@@ -357,7 +356,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5633).
 Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta il n. I
-dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3343).
+dell’O del 22 set. 2006. in vigore dal 1° gen. 2007 (RU 2006 4149).
 
 5
 
@@ -641,7 +640,7 @@ Le donne assicurate facoltativamente, che prima dell’entrata in vigore della p
 modificazione, si sono sposate con un cittadino svizzero assicurato facoltativamente,
 continuano a essere assicurate.
 
-Disposizioni finali della modificazione del 18 ottobre 200070
+Disposizioni finali della modifica del 18 ottobre 200070
 1 Gli Svizzeri all’estero che risiedono in uno Stato membro della Comunità europea
 
 possono aderire all’assicurazione facoltativa sino al 31 marzo 2001. Dopo tale data,

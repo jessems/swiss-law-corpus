@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF)"
 short: "OAF"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et invalidité facultative
 831.111
 
 (OAF)1
-du 26 mai 1961 (Etat le 28 mars 2006)
+du 26 mai 1961 (Etat le 17 octobre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -157,7 +157,8 @@ Obligation de renseigner
 
 Les assurés sont tenus de donner à la représentation suisse, au service AVS/AI, à la
 caisse de compensation et à l’Office AI pour les assurés résidant à l’étranger, tous
-les renseignements nécessaires à l’application de l’assurance facultative; sur demande, ils établiront par pièces l’exactitude de leurs indications.
+les renseignements nécessaires à l’application de l’assurance facultative; sur
+demande, ils établiront par pièces l’exactitude de leurs indications.
 Art. 619
 
 B. Adhésion à l’assurance facultative20
@@ -314,28 +315,27 @@ Taux de cotisation AVS/AI
 1 Les cotisations des assurés exerçant une activité lucrative sont égales à 9,8 % du
 
 revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de
-824 francs par an.
+864 francs par an.
 2 Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise
-entre 824 et 9800 francs par an, déterminée sur la base de leur fortune et du revenu
-acquis sous forme de rente. La cotisation se calcule comme suit:
+entre 864 francs et 9800 francs par an, déterminée sur la base de leur fortune et du
+revenu acquis sous forme de rente. La cotisation se calcule comme suit:
 Fortune ou revenu annuel acquis sous forme
-de rente multiplié par 20
+de rente, multiplié par 20
 
 Cotisation
 annuelle
-(AVS+AI)
 
-Fr.
+fr.
 
-Fr.
+fr.
 
-Supplément pour chaque tranche
-supplémentaire de 50 000 francs de
-fortune, ou de revenu annuel sous forme
-de rente multiplié par 20
-Fr.
+Supplément pour chaque tranche de
+50 000 francs de fortune ou de revenu
+acquis sous forme de rente, multiplié
+par 20
+fr.
 
-824
+864
 882
 3332
 9800
@@ -367,7 +367,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5633).
 Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le
-ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3343).
+ch. I de l’O du 22 sept. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4149).
 
 5
 
@@ -630,7 +630,8 @@ Entrée en vigueur et exécution
 
 1 La présente ordonnance entre en vigueur le 1er juin 1961. Elle est également appli-
 
-cable aux demandes de prestations non liquidées au moment de son entrée en vigueur.
+cable aux demandes de prestations non liquidées au moment de son entrée en
+vigueur.
 2 L’ordonnance
 
 du 9 avril 1954 concernant l’assurance-vieillesse et survivants
@@ -656,7 +657,8 @@ pourront rester assurés jusqu’à l’âge légal de la retraite.
 3 Les ressortissants suisses qui, avant le 31 mars 2007, déplacent leur résidence d’un
 
 Etat membre de la Communauté européenne dans un Etat non membre restent assurés facultativement au-delà de cette date.
-4 Jusqu’au 31 décembre 2001, les personnes assurées facultativement qui remplissent les conditions d’adhésion de l’art. 1, al. 4, let..c, LAVS, sont, sur simple demande, transférées à la caisse de compensation de leur conjoint pour être assurées
+4 Jusqu’au 31 décembre 2001, les personnes assurées facultativement qui remplissent les conditions d’adhésion de l’art. 1, al. 4, let..c, LAVS, sont, sur simple
+demande, transférées à la caisse de compensation de leur conjoint pour être assurées
 obligatoirement.
 
 68

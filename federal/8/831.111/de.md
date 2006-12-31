@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)"
 short: "VFV"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.111
 
 (VFV)1
-vom 26. Mai 1961 (Stand am 28. März 2006)
+vom 26. Mai 1961 (Stand am 17. Oktober 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -192,7 +192,7 @@ Aufgehoben durch Ziff. III der V vom 11. Okt. 1972 (AS 1972 2507).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. April 2001
 (AS 2000 2828).
 Eingefügt durch Ziff. I der V vom 7. April 2004 (AS 2004 2027). Aufgehoben durch
-Ziff. II 1 der V vom 2. Nov. 2005, in Kraft seit 1. April 2006 (AS 2006 923).
+Ziff. II 1 der V vom 2. Nov. 2005, mit Wirkung seit 1. April 2006 (AS 2006 923).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. April 2001
 (AS 2000 2828).
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 686).
@@ -299,10 +299,10 @@ Beitragssatz für die AHV/IV
 
 1 Die Beiträge der erwerbstätigen Versicherten belaufen sich auf 9,8 Prozent des
 
-massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 824 Franken im Jahr entrichten.
+massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 864 Franken im Jahr entrichten.
 2 Nichterwerbstätige Versicherte bezahlen auf der Grundlage ihres Vermögens und
 
-ihres Renteneinkommens einen Beitrag zwischen 824 und 9800 Franken im Jahr.
+ihres Renteneinkommens einen Beitrag zwischen 864 und 9800 Franken im Jahr.
 Der Beitrag berechnet sich wie folgt:
 Vermögen bzw. mit 20 multipliziertes
 jährliches Renteneinkommen
@@ -310,16 +310,16 @@ jährliches Renteneinkommen
 Jahresbeitrag
 (AHV+IV)
 
-Fr.
+Franken
 
-Fr.
+Franken
 
 Zuschlag für je weitere 50 000 Franken
 Vermögen bzw. mit 20 multipliziertes
 jährliches Renteneinkommen
-Fr.
+Franken
 
-824
+864
 882
 3332
 9800
@@ -349,7 +349,7 @@ periode) festgesetzt, welche am 1. Januar jedes geraden Jahres beginnt. Fällt d
 34
 35
 
-Ursprünglich vor Art. 14
+Ursprünglich vor Art. 14.
 Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2828).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
@@ -357,7 +357,7 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5633).
 Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828). Fassung gemäss Ziff. I
-der V vom 20 Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3343).
+der V vom 22. Sept. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4149).
 
 5
 
@@ -379,9 +379,8 @@ von der Änderung der Einkommensgrundlagen an erzielten und auf ein Jahr berechn
 4 Das Einkommen und das Vermögen werden zu dem Kurs in Schweizer Franken
 
 umgerechnet, der zu Beginn der in den Absätzen 1 und 3 umschriebenen Beitragsperioden gilt.41
-Art. 14bis42
-Art. 14ter43
-
+Art. 14bis 42
+Art. 14ter 43
 Art. 15
 
 Fälligkeit
@@ -512,8 +511,7 @@ Auszahlung
 gleichskasse, die Auslandsvertretung oder den AHV/IV-Dienst in der Währung des
 Wohnsitzstaates ausgerichtet.54 Auf Verlangen sind sie von der Ausgleichskasse in
 Schweizerfranken an einen in der Schweiz bestellten Vertreter zu bezahlen. Sofern
-genügend Sicherheit besteht, kann die Ausgleichskasse die Auszahlung auf ein Postoder Bankkonto in der Schweiz oder im Wohnsitzstaat des Berechtigten
-zulassen.55 56
+genügend Sicherheit besteht, kann die Ausgleichskasse die Auszahlung auf ein Postoder Bankkonto in der Schweiz oder im Wohnsitzstaat des Berechtigten zulassen.55 56
 1bis ...57
 
 48
