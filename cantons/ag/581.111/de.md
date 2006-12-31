@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.111"
 title: "Verordnung zum Feuerwehrgesetz"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/3365/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/3367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1020"
 format: "pdf"
 ---
@@ -147,8 +147,9 @@ Umstände ist durch den Vertrauensarzt abzuklären
 Bei der Herabsetzung des Pflichtersatzes ist der in anderen Gemeinden
 und Kantonen geleistete Feuerwehrdienst anzurechnen.
 3
-Die Herabsetzung des Pflichtersatzes bei Ehegatten richtet sich nach der
-Summe der von beiden geleisteten Dienstjahre.
+Die Herabsetzung des Pflichtersatzes bei Ehegatten und in eingetragener
+Partnerschaft lebenden Personen richtet sich nach der Summe der von
+beiden geleisteten Dienstjahre. 1)
 § 9
 1
 Rekrutierung und Einteilung haben, sofern erforderlich, auf Beginn des Rekrutierung,
@@ -161,23 +162,29 @@ werden.
 2
 Feuerwehrpflichtige dürfen zu den Ersatzpflichtigen eingeteilt werden,
 sofern der Bedarf an aktiven Dienst Leistenden gedeckt ist oder bestehende organisatorische Verhältnisse dies erfordern.
+
+1) Fassung gemäss Ziffer 7 der Verordnung über die Anpassungen der kantonalen
+
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 180).
+
 3
+
+581.111
+
+Feuerwehrverordnung
+
 Bei wiederholtem Dienstversäumnis oder aus disziplinarischen Gründen
 kann der Gemeinderat Dienstpflichtige entlassen. Nach der Entlassung
 sind sie im Rahmen des Gesetzes ersatzpflichtig.
 
 3
 
-581.111
-
 Nichtbefolgung
 des Aufgebots
 (§ 14 FwG)
 
-Feuerwehrverordnung
-
 § 10
-1
 Als genügende Entschuldigung für die Nichtbefolgung von Aufgeboten
 gelten Krankheit und Militärdienst, dringende Ortsabwesenheit, schwere
 Krankheit oder Todesfall in der Familie sowie andere wichtige Gründe.
@@ -187,6 +194,7 @@ bestehen.
 3
 Für die vom Gemeinderat ausgefällten Ordnungsbussen gilt das im
 Gemeindeorganisationsgesetz 1) geregelte Straf- und Beschwerdeverfahren.
+1
 
 D. Lösch- und Rettungseinrichtungen
 
@@ -216,10 +224,6 @@ Entsprechend der im Einzelfall benötigten Wassermenge müssen in
 genügender Zahl Wasserbezugsorte (Überflurhydranten) vorhanden sein.
 Sie sind in der Regel in Abständen von 60 bis max. 100 m so zu setzen,
 dass alle sich im Hydrantenbereich befindenden Gebäude mit NormalSchlauchmaterial von max. 70 m Länge erreicht werden können.
-5
-Jede Gemeinde hat nach den Richtlinien des Amtes einen Hydrantenplan
-anzulegen und nachzuführen, der der Feuerwehr in genügender Anzahl
-zur Verfügung zu stellen ist.
 
 1) Heute: Gemeindegesetz (SAR 171.100)
 
@@ -229,6 +233,9 @@ Feuerwehrverordnung
 
 581.111
 
+Jede Gemeinde hat nach den Richtlinien des Amtes einen Hydrantenplan
+anzulegen und nachzuführen, der der Feuerwehr in genügender Anzahl
+zur Verfügung zu stellen ist.
 6
 Das Amt kann die Normierung oder Typenprüfung von Lösch- oder
 Rettungseinrichtungen und Geräten verlangen. Es ist auch berechtigt, alle
@@ -237,6 +244,7 @@ Neuanschaffungen einer fachmännischen Kontrolle zu unterziehen.
 Bei Gefahr von Bränden, die nicht mit Wasser gelöscht werden können,
 sind die erforderlichen Geräte und Speziallöschmittel von Gemeinden
 oder Betrieben auf ihre Kosten bereitzustellen.
+5
 
 § 12
 1
@@ -269,8 +277,7 @@ an die Ausbildung fest.
 dungskurse
 2
 Zur Ausbildung von Neueingeteilten, ferner zur Ausbildung und Weiterbildung von Chargierten und Spezialisten bzw. Spezialistinnen finden
-periodisch Kurse statt, die durch das Amt oder Fachstellen (Schweizerischer oder Aargauischer Feuerwehrverband, Bezirksfeuerwehrverbände
-usw.) bzw. unter deren Beizug durchgeführt werden.
+periodisch Kurse statt, die durch das Amt oder Fachstellen (Schweizeri-
 
 5
 
@@ -278,12 +285,14 @@ usw.) bzw. unter deren Beizug durchgeführt werden.
 
 Feuerwehrverordnung
 
+scher oder Aargauischer Feuerwehrverband, Bezirksfeuerwehrverbände
+usw.) bzw. unter deren Beizug durchgeführt werden.
+3
 Der Besuch kantonaler Ausbildungskurse setzt eine genügende feuerwehrtechnische Vorbildung voraus.
 4
 Gemeinden und Betriebe mit Betriebsfeuerwehren oder Löschgruppen
 haben für den Besuch der Ausbildungs- und Weiterbildungskurse zu
 sorgen.
-3
 
 Ernennung von
 Chargierten
@@ -323,7 +332,6 @@ d)
 e)
 f)
 
-g)
 6
 
 Chef/Chefin in der Abteilung
@@ -350,8 +358,6 @@ Detachementschef/-chefin
 Offizier/Offizierin des Stabes,
 sofern er bzw. sie nicht aus
 früheren Funktionen einen
-höheren Grad bekleidet
-Zugchef/-chefin
 
 Hptm
 Hptm
@@ -370,13 +376,16 @@ Lt/Oblt
 Lt
 Lt
 
-Lt/Oblt
-
-Unteroffizier
-
 581.111
 
 Feuerwehrverordnung
+
+g)
+
+höheren Grad bekleidet
+Zugchef/-chefin
+
+Lt/Oblt
 
 h)
 
@@ -397,6 +406,7 @@ k)
 
 Kpl/Wm
 
+Unteroffizier
 bzw. Unteroffizierin mit
 Offizierskurs/Lt
 Unteroffizier
