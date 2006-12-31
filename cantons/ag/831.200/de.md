@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.200"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/1921/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1923/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/722"
 format: "pdf"
 ---
@@ -64,10 +64,11 @@ Ausgaben
 Bei Personen, die nicht dauernd oder längere Zeit in einem Heim oder
 Spital leben (zu Hause wohnende Personen), werden als Ausgaben anerkannt: 3)
 a) 4) als Betrag für den allgemeinen Lebensbedarf pro Jahr im Sinne von
-Art. 3b Abs. 1 lit. a in Verbindung mit Art. 5 Abs. 1 lit. a des Bundesgesetzes:
-1. Fr. 17'640.– für Alleinstehende,
-2. Fr. 26'460.– für Ehepaare,
-3. Fr. 9'225.– für Waisen und Kinder, die einen Anspruch auf
+Art. 3b Abs. 1 lit. a in Verbindung mit Art. 5 Abs. 1 lit. a des
+Bundesgesetzes:
+1. Fr. 18'140.– für Alleinstehende,
+2. Fr. 27'210.– für Ehepaare,
+3. Fr. 9'480.– für Waisen und Kinder, die einen Anspruch auf
 eine Kinderrente der AHV oder IV begründen.
 Dabei gilt für die ersten zwei Kinder der volle
 Betrag, für zwei weitere Kinder je zwei Drittel
@@ -78,12 +79,9 @@ b)
 als Höchstbetrag für die Mietzinsausgaben im Sinne von Art. 3b
 Abs. 1 lit. b in Verbindung mit Art. 5 Abs. 1 lit. b des Bundesgesetzes:
 1. Fr. 13'200.– für Alleinstehende,
-2. Fr. 15'000.– für Ehepaare und Personen mit rentenberechtigten
-oder an der Rente beteiligten Kindern.
-
-Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital
-leben (in Heimen wohnende Personen), werden als Ausgaben anerkannt: 5)
-2
+2. Fr. 15'000.– für Ehepaare, eingetragene Partnerschaften und
+Personen mit rentenberechtigten oder an der Rente
+beteiligten Kindern. 5)
 
 1) Aufgehoben durch Gesetz vom 17. August 1999, in Kraft seit 1. Januar 2000
 
@@ -95,23 +93,25 @@ gemäss Verordnung über die Anpassungen des kantonalen
 Ergänzungsleistungsgesetzes an das geänderte Bundesgesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 vom 20. November 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 451).
-4) Fassung gemäss Verordnung vom 17. November 2004, in Kraft seit 1. Januar
-2005 (AGS 2004 S. 318).
-5) Fassung gemäss Verordnung über die Anpassung des Gesetzes über
+4) Fassung gemäss Verordnung über die Anpassungen des Gesetzes über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(Ergänzungsleistungsgesetz) vom 12. November 2003, in Kraft seit 1. Januar
-2004 (AGS 2003 S. 361).
+(Ergänzungsleistungsgesetz) vom 22. November 2006, in Kraft seit 1. Januar
+2007 (AGS 2006 S. 304).
+5) Fassung gemäss Ziffer 9 der Verordnung über den Vollzug des
+Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 116).
 3) Fassung
 
 2
 
 G Ergänzungsleistungen zur AHV und IV
 
-a)
-
 831.200
 
-als Tagestaxe im Sinne von Art. 3b Abs. 2 lit. a in Verbindung mit
+2
+Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital
+leben (in Heimen wohnende Personen), werden als Ausgaben anerkannt: 1)
+a) als Tagestaxe im Sinne von Art. 3b Abs. 2 lit. a in Verbindung mit
 Art. 5 Abs. 3 lit. a des Bundesgesetzes:
 1. maximal Fr. 85.– in Bezug auf Altersheime,
 2. maximal Fr. 136.– in Bezug auf Pflegeheime oder Spitäler,
@@ -132,23 +132,29 @@ Abs. 2 lit. b in Verbindung mit Art. 5 Abs. 1 lit. c des Bundesgesetzes.
 3
 Die in Absatz 2 lit. a Ziff. 1 und 2 genannten Beträge erhöhen sich um
 die Leistungen der Krankenkassen aus der obligatorischen Krankenpflegeversicherung.
-§ 4 1)
+§ 4 2)
 Als Einnahme wird der Vermögensverzehr bei Altersrentnern in Heimen Anrechenbare
 Einnahmen:
 und Spitälern auf 20 % des anrechenbaren Reinvermögens festgelegt.
 Vermögensverzehr
 
-§ 5 2)
+5 3)
+
+§
 Der beim anrechenbaren Reinvermögen zu berücksichtigende Freibetrag Freibetrag für
 selbst bewohntes
 für selbst bewohntes Wohneigentum wird auf Fr. 150'000.– festgelegt.
 Wohneigentum
 
-1) Fassung gemäss Gesetz vom 17. August 1999, in Kraft seit 1. Januar 2000
+1) Fassung
 
-(AGS 1999 S. 383).
+gemäss Verordnung über die Anpassung des Gesetzes über
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+(Ergänzungsleistungsgesetz) vom 12. November 2003, in Kraft seit 1. Januar
+2004 (AGS 2003 S. 361).
 2) Fassung gemäss Gesetz vom 17. August 1999, in Kraft seit 1. Januar 2000
-
+(AGS 1999 S. 383).
+3) Fassung gemäss Gesetz vom 17. August 1999, in Kraft seit 1. Januar 2000
 (AGS 1999 S. 383).
 
 3
