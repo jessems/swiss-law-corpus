@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.1"
 title: "Loi cantonale sur les forêts"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/55502/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10459"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ février
 
 Loi
 cantonale sur les forêts
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les forêts (LFo), du 4 octobre 19911), et l'ordonnance sur
@@ -44,12 +48,19 @@ quantité et de la diversité, par une sylviculture respectueuse de la nature en
 tenant compte des caractéristiques de la station;
 d) soutenir les propriétaires de forêts et l'économie sylvicole;
 e) promouvoir l'utilisation du bois indigène.
+1
+
 Champ
 d'application
 
 Art. 2
 
-1
+Définition de la
+forêt
+
+Art. 3 1Par forêt, on entend toutes les surfaces couvertes d'arbres ou
+d'arbustes forestiers à même d'exercer des fonctions forestières, sans égard à
+leur origine, à leur mode d'exploitation ou à leur désignation cadastrale.
 
 La présente loi s'applique à l'ensemble des forêts du canton.
 
@@ -57,18 +68,14 @@ La présente loi s'applique à l'ensemble des forêts du canton.
 
 Elle concerne également les produits ligneux de la forêt, ainsi que toutes les
 prestations fournies par elle.
-Définition de la
-forêt
 
-Art. 3 1Par forêt, on entend toutes les surfaces couvertes d'arbres ou
-d'arbustes forestiers à même d'exercer des fonctions forestières, sans égard à
-leur origine, à leur mode d'exploitation ou à leur désignation cadastrale.
 2
 
 Sont assimilés aux forêts:
 
 a) les pâturages boisés;
 b) les rives boisées des lacs et des cours d'eau;
+c) les tourbières boisées;
 FO 1996 No 13
 1)
 RS 921.0
@@ -78,7 +85,6 @@ RS 921.01
 1
 
 921.1
-c) les tourbières boisées;
 d) les surfaces non boisées ou improductives des biens-fonds forestiers;
 e) les biens-fonds faisant l'objet d'une obligation de reboisement.
 3
@@ -148,19 +154,19 @@ Section 2: Défrichement
 
 Principe
 
-2
-
 Art. 9 Aucun défrichement ne peut être entrepris dans une forêt sans avoir
 été autorisé par l'autorité fédérale ou cantonale compétente.
 
-921.1
 Compétence
 
 Art. 10 Le département est l'autorité cantonale compétente pour accorder,
 aux conditions prévues à l'article 5 de la loi fédérale sur les forêts (LFo), du 4
+
+2
+
+921.1
 octobre 1991, l'autorisation de défricher une surface ne dépassant pas 5000
 mètres carrés.
-
 Procédure
 
 Art. 11 1La demande de défrichement est adressée au service des forêts (ciaprès: le service), qui:
@@ -226,7 +232,13 @@ registre foncier
 Art. 15 Le service est l'autorité cantonale compétente pour faire inscrire au
 registre foncier la mention de l'obligation de fournir une compensation en
 nature ou de prendre des mesures de protection de la nature et du paysage.
+Section 3: Constructions, installations et exploitations en forêt
 
+Distance des
+constructions
+
+Art. 16 1Sauf dérogation accordée par le département, notamment en
+fonction de la situation, de la composition et de la hauteur prévisible du
 3)
 
 RSN 701.0
@@ -234,12 +246,6 @@ RSN 701.0
 3
 
 921.1
-Section 3: Constructions, installations et exploitations en forêt
-Distance des
-constructions
-
-Art. 16 1Sauf dérogation accordée par le département, notamment en
-fonction de la situation, de la composition et de la hauteur prévisible du
 peuplement, aucune construction ou installation ne peut être autorisée à moins
 de 30 mètres de la lisière de la forêt.
 2
@@ -306,6 +312,10 @@ moteur
 Art. 21 1La circulation de tout véhicule à moteur étranger à la gestion
 forestière ou des milieux naturels est interdite en forêt et sur les chemins
 forestiers.
+2
+
+Sont réservés les cas d'urgence, ainsi que l'usage de véhicules à moteur à
+des fins d'intérêt public.
 
 4)
 
@@ -314,10 +324,6 @@ forestiers.
 RSN 710
 
 921.1
-2
-
-Sont réservés les cas d'urgence, ainsi que l'usage de véhicules à moteur à
-des fins d'intérêt public.
 3
 
 La circulation est autorisée, pour les ayants droit, sur les chemins
@@ -395,8 +401,6 @@ l'environnement
 Art. 26 1L'utilisation en forêt
 l'environnement est interdite.
 
-5)
-
 de
 
 substances
@@ -405,11 +409,6 @@ dangereuses
 
 pour
 
-RSN 922.10
-
-5
-
-921.1
 2
 
 Les exceptions sont réglées dans la législation fédérale en matière de
@@ -418,6 +417,13 @@ protection de l'environnement.
 
 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires.
 
+5)
+
+RSN 922.10
+
+5
+
+921.1
 Dépôts en forêt
 
 Art. 27 1Le dépôt de matériaux d'extraction et de démolition, d'épaves,
@@ -501,14 +507,15 @@ ainsi que les milieux et les organisations intéressés.
 
 Celle-ci est présidée par le conseiller d'Etat, chef du département. Son
 secrétariat est assuré par le service.
-6
-
-921.1
 3
 
 La commission est un organe consultatif. Elle est consultée sur les questions
 importantes intéressant la politique forestière cantonale et l'application de la
 législation. Elle propose les mesures qui lui paraissent nécessaires.
+
+6
+
+921.1
 Section 2: Organisation forestière
 Division territoriale
 
@@ -580,15 +587,15 @@ cantonnement
 
 Art. 38 1Les forestiers de cantonnement doivent être titulaires du diplôme
 fédéral de forestier ESF ou d'un titre équivalent.
-
-7
-
-921.1
 2
 
 Ils relèvent administrativement de l'autorité exécutive du cantonnement. Sur le
 plan technique, ils sont chargés d'appliquer le plan de gestion en collaboration
 avec l'ingénieur d'arrondissement.
+
+7
+
+921.1
 3
 
 Leur nomination est soumise à la sanction du Conseil d'Etat.
@@ -664,6 +671,7 @@ le bois jusqu'à la ligne séparative du fonds voisin.
 
 Les plantations forestières faites en pleine terre agricole doivent être distantes
 des limites au moins de la moitié de la hauteur présumée de l'espèce plantée.
+
 8
 
 921.1
@@ -747,14 +755,13 @@ peuvent solliciter les conseils et l'appui du service.
 Le plan de gestion des forêts privées peut revêtir une forme simplifiée
 comprenant au moins les objectifs, les subdivisions de la forêt en unités et le
 plan des interventions sylviculturales.
-
-9
-
-921.1
 3
 
 Il est soumis à l'approbation du service.
 
+9
+
+921.1
 Section 3: Exploitation
 Plan annuel des
 travaux
@@ -833,6 +840,7 @@ Lorsque les forêts n'ont pas d'accès sur la voie publique, ou n'ont qu'un acc�
 insuffisant pour assurer leur exploitation, le passage sur le fonds voisin peut
 être exigé, par le trajet le plus court et le moins dommageable, moyennant
 paiement d'une indemnité équitable.
+
 10
 
 921.1
@@ -894,19 +902,13 @@ formation forestière.
 
 Il peut confier la formation des contremaîtres et des maîtres bûcherons à des
 institutions reconnues.
+1
+
 b) forestiers de
 cantonnement
 
 Art. 62
 
-1
-
-L'Etat assure la formation des forestiers de cantonnement.
-
-2
-
-Il peut conclure à cet effet des conventions avec d'autres cantons ou d'autres
-institutions publiques ou privées.
 c) apprentissage
 de forestierbûcheron
 
@@ -917,6 +919,14 @@ Vulgarisation
 
 Art. 64 1Le département veille à assurer la vulgarisation auprès des
 propriétaires de forêts.
+
+L'Etat assure la formation des forestiers de cantonnement.
+
+2
+
+Il peut conclure à cet effet des conventions avec d'autres cantons ou d'autres
+institutions publiques ou privées.
+
 2
 
 Lors du martelage, les agents du service forestier sont notamment tenus de
@@ -1070,17 +1080,17 @@ remboursement
 
 1
 
+e) procédure
+
+1
+
 L'Etat veille à la bonne exécution des mesures qu'il subventionne
 
 2
 
 En cas d'inexécution, ou d'exécution imparfaite, il peut révoquer la subvention
 et exiger le remboursement des montants versés.
-e) procédure
-
 Art. 78
-
-1
 
 Le Conseil d'Etat arrête la procédure d'octroi des subventions.
 
@@ -1124,10 +1134,10 @@ Dispositions pénales
 Contraventions
 cantonales
 
-Art. 81 1A moins qu'elles ne soient visées par les dispositions pénales de la
+Art. 817) 1A moins qu'elles ne soient visées par les dispositions pénales de la
 loi fédérale sur les forêts (LFo), du 4 octobre 1991, les infractions à la présente
-loi et à ses dispositions d'exécution sont passibles des arrêts ou de l'amende
-jusqu'à 20.000 francs.
+loi et à ses dispositions d'exécution sont passibles de l'amende jusqu'à 40.000
+francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -1176,18 +1186,21 @@ exigences de la loi.
 A défaut, elles seront maintenues aux conditions et selon les modalités
 arrêtées par le Conseil d'Etat. Leurs titulaires pourront au besoin bénéficier
 d'un délai pour s'adapter.
+
+6)
+7)
+
+14
+
+RSN 152.130
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+921.1
 b) procédures en
 cours
 
 Art. 85 1Les procédures en cours lors de l'entrée en vigueur de la présente loi
 sont soumises au nouveau droit.
-6)
-
-14
-
-RSN 152.130
-
-921.1
 2
 
 Elles seront traitées par les autorités nouvellement compétentes, auxquelles
@@ -1206,9 +1219,9 @@ antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) les articles 1 à 84 et 95 à 120 de la loi forestière, du 31 mai 19177);
+a) les articles 1 à 84 et 95 à 120 de la loi forestière, du 31 mai 19178);
 b) l'article 6 du décret concernant la protection des sites naturels du canton, du
-14 février 19668).
+14 février 19669).
 
 Référendum
 
@@ -1225,8 +1238,8 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 3 avril 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-7)
 8)
+9)
 
 RLN I 333
 RSN 461.303
