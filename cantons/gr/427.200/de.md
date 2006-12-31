@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.200"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/46977/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8830"
 format: "pdf"
 ---
@@ -202,13 +202,29 @@ Art.
 
 Angehörige der Hochschule
 1. Personal
+a) Anstellung 4
 
-1 Die Anstellungsverhältnisse richten sich nach der Verordnung über das Arbeitsverhältnis der Mitarbeitenden 4 des
+1 Die Anstellungsverhältnisse richten sich nach der Verordnung über das Arbeitsverhältnis der Mitarbeitenden 5 des
 
 Kantons Graubünden.
 2 Deren Bestimmungen gelten für die Hochschule in gleicher Weise wie für das Bildungszentrum für Gesundheit und
 
 Soziales.
+14a 6
+
+Art.
+
+b) Entzug der Unterrichtsberechtigung
+
+1 Das Departement kann die Unterrichtsberechtigung entziehen und den Entzug im Lehrdiplom vermerken, wenn die
+
+Eignung für die Lehrtätigkeit fehlt. Bei wesentlicher Änderung der Verhältnisse kann das Departement den Entzug
+widerrufen und der betroffenen Person ein Lehrdiplom ohne Vermerk ausstellen.
+2 Das Departement kann den Entzug und die Wiedereinräumung der Unterrichtsberechtigung den innerkantonalen
+
+schulischen Anstellungsbehörden bekannt geben und meldet diese der mit der Führung einer gesamtschweizerischen
+Liste über Lehrpersonen ohne Unterrichtsberechtigung betrauten Stelle.
+3 … 7
 
 Art.
 
@@ -289,16 +305,28 @@ IV.
 Art.
 
 Rechtspflege
-20
+20 8
 
 Rechtsweg
 
-1 Entscheide der Schulleitung können innert 14 Tagen an den Hochschulrat weitergezogen werden. Dieser entscheidet
+1 Entscheide der Schulleitung können an den Hochschulrat und dessen Entscheide an das Departement weitergezogen
 
-endgültig.
-2 Entscheide betreffend Nichtzulassung zum Studium sowie betreffend Nichtbestehen der Abschlussprüfung können
+werden.
+2 Die Rechtsmittelfrist beträgt:
 
-innert 14 Tagen an das Departement weitergezogen werden. Dieses entscheidet endgültig.
+a)
+
+zehn Tage bei Entscheiden betreffend Nichtzulassung zum Studium sowie betreffend Nichtbestehen der
+Abschlussprüfung;
+
+b)
+
+30 Tage in den übrigen Fällen.
+
+3
+
+9 Bei Beschwerden gemäss Absatz 2 Litera a entscheidet das Departement endgültig.
+
 Art.
 
 21
@@ -309,14 +337,16 @@ Titel
 2 Die Strafverfolgung wegen unbefugter Führung eines geschützten Titels bleibt vorbehalten.
 
 V.
-Art.
 
 Schlussbestimmungen
+
+Art.
+
 22
 
 Vollzug
 
-1 Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 5 .
+1 Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 10 .
 2 Das Departement kann Massnahmen unterstützen, welche der Zusammenarbeit und Koordination unter den einzelnen
 
 Institutionen im Hochschulbereich und im Bereich der Höheren Berufsbildung dienen.
@@ -327,7 +357,6 @@ Art.
 Vorkehren für Verselbstständigung
 
 Die Regierung trifft auf den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes sämtliche erforderlichen Vorkehren für die
-
 Verselbstständigung der Pädagogischen Hochschule. Sie ist befugt, sämtliche damit im Zusammenhang stehenden
 Rechtshandlungen vorzunehmen.
 Art.
@@ -362,22 +391,22 @@ Art.
 Änderung bisherigen Rechts
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
-Gesetz über die Kindergärten im Kanton Graubünden (Kindergartengesetz) vom 17. Mai 1992 6
+Gesetz über die Kindergärten im Kanton Graubünden (Kindergartengesetz) vom 17. Mai 1992 11
 
 1.
 
-Art. 11 Marginalie sowie Absätze 1 und 2
+Art. 11 Marginalie sowie Absätze 1 und 2:
 Anstellungsvoraussetzungen
 1 Als Lehrperson kann angestellt werden, wer im Besitz eines Bündner Diploms, eines schweizerisch anerkannten
 
 Ausbildungsabschlusses oder einer vom Amt erteilten Lehrbewilligung ist.
 2 Aufgehoben
 
-Gesetz für die Volksschulen des Kantons Graubünden (Schulgesetz) vom 26. November 2000 7 (BR 421.000)
+Gesetz für die Volksschulen des Kantons Graubünden (Schulgesetz) vom 26. November 2000 12 (BR 421.000)
 
 2.
 
-Art. 32 Marginalie sowie Absätze 1 und 2
+Art. 32 Marginalie sowie Absätze 1 und 2:
 Anstellungsvoraussetzungen
 1 Als Lehrperson für die Primarschule kann angestellt werden, wer das Bündner Lehrpatent, einen schweizerisch
 
@@ -392,7 +421,8 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz über die Pädagogische Fachhochschule vom 27. September 1998 8 wird aufgehoben.
+Das Gesetz über die Pädagogische Fachhochschule vom 27. September 1998 13 wird aufgehoben.
+
 Art.
 
 28
@@ -400,7 +430,7 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 9 dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 14 dieses Gesetzes.
 
 Endnoten
 1
@@ -417,25 +447,52 @@ Seite 1115
 
 4
 
-BR 170.400
+Fassung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 25. April 2006; AGS 2006, KA 2006_1797; am 1. Januar 2007 in Kraft
+getreten.
 
 5
 
-BR 427.205
+Nunmehr Personalgesetz, BR 170.400, und Anschlussgesetzgebung
 
 6
 
-BR 420.500
+Fassung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 25. April 2006; AGS 2006, KA 2006_1797; am 1. Januar 2007 in Kraft
+getreten.
 
 7
 
-BR 421.000
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten.
 
 8
 
-AGS 2000, 4627, AGS 2004, KA 1567 und AGS 2005, KA 2724
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten.
 
 9
 
-Die Referendumsfrist am 23. März 2005 unbenutzt abgelaufen. Mit RB vom 1. November 2005 mit Ausnahme von Artikel
-23 auf den 1. Januar 2006 in Kraft gesetzt. Artikel 23 tritt am 1. November 2005 in Kraft.
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3315, am 1. Januar
+2007 in Kraft getreten.
+
+10
+
+BR 427.205
+
+11
+
+BR 420.500
+
+12
+
+BR 421.000
+
+13
+
+AGS 2000, 4627, AGS 2004, KA 1567 und AGS 2005, KA 2724
+
+14
+
+Die Referendumsfrist am 23. März 2005 unbenutzt abgelaufen. Mit RB vom 1. November 2005 mit Ausnahme von
+Artikel 23 auf den 1. Januar 2006 in Kraft gesetzt. Artikel 23 tritt am 1. November 2005 in Kraft.
