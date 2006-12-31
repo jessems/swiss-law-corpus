@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/683"
 title: "Ordinanza del 26 novembre 2003 sull'attività fuori del servizio nelle società militari e nelle associazioni militari mantello (OASAM)"
 short: "OASAM"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ militari e nelle associazioni militari mantello
 512.30
 
 (OASAM)
-del 26 novembre 2003 (Stato 22 dicembre 2003)
+del 26 novembre 2003 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 62 capoverso 3 e 150 capoverso 1 della legge militare
@@ -186,9 +186,9 @@ b.
 
 è sostenuta dalla maggioranza delle società militari e delle associazioni militari mantello.
 
-2 Tale associazione può assumere e sostenere il coordinamento tra le società e le as-
+2 Tale associazione può assumere e sostenere il coordinamento tra le società e le
 
-sociazioni mantello che le sono affiliate nonché con il DDPS.
+associazioni mantello che le sono affiliate nonché con il DDPS.
 
 Sezione 3: Partecipazione
 Art. 8
@@ -275,9 +275,9 @@ rizzata conformemente all’articolo 5 sono indennizzati annualmente dalla Confe
 3 Le indennità sono versate soltanto quando un’attività volontaria fuori del servizio
 
 autorizzata è stata organizzata in Svizzera.
-4 Le indennità devono essere impiegate a favore dei membri delle società e delle as-
+4 Le indennità devono essere impiegate a favore dei membri delle società e delle
 
-sociazioni mantello, nonché a favore delle società e delle sezioni loro affiliate.
+associazioni mantello, nonché a favore delle società e delle sezioni loro affiliate.
 5 Le indennità sono calcolate in base al numero:
 
 a.
@@ -307,7 +307,8 @@ zioni mantello riconosciute, nonché delle società e delle sezioni loro affilia
 
 4
 
-RS 510.461
+[RU 1999 662. RU 2006 4787 n. I 1]. Vedi ora l'O dell'8 nov. 2006 sugli emolumenti del
+DDPS (RS 172.045.103).
 
 Attività fuori del servizio nelle società militari e nelle
 associazioni militari mantello – O
@@ -377,31 +378,8 @@ della presente ordinanza.
 
 Istruzione
 
-Sezione 7: Vie legali
-Art. 17
-
-Controversie di natura non patrimoniale
-
-1 Contro le decisioni di natura non patrimoniale dell’Aggruppamento Difesa fondate
-
-sulla presente ordinanza può essere interposto ricorso al DDPS entro 30 giorni dalla
-notifica.
-2 Sono applicabili le disposizioni della legge federale del 20 dicembre 19685 sulla
-
-procedura amministrativa.
-Art. 18
-
-Controversie di natura patrimoniale
-
-1 L’Aggruppamento Difesa decide sulle pretese contestate di natura patrimoniale
-
-della Confederazione o contro la Confederazione fondate sulla presente ordinanza.
-2 Contro le decisioni di prima istanza può essere interposto ricorso alla Commissione
-
-di ricorso del DDPS entro 30 giorni dalla notifica.
-3 La decisione della Commissione di ricorso del DDPS sottostà al ricorso di diritto
-
-amministrativo al Tribunale federale.
+Sezione 7:5 ...
+Art. 17 e 18
 
 Sezione 8: Disposizioni finali
 Art. 19
@@ -422,9 +400,12 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
 5
-6
 
 6
 
-RS 172.021
+6
+
+Abrogata dal n. II 36 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
 [RU 1999 1323]
