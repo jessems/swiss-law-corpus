@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20061001-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 3 ottobre 2006)
+del 31 agosto 1983 (Stato 19 dicembre 2006)
 
 II Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -1040,9 +1040,9 @@ cpv. 3).72
 4 Il servizio competente provvede affinché alla fine del mese l’assicurato disponga di
 
 una copia dello schedario «dati di controllo» o del modulo «indicazioni dell’assicurato».
-5 Per il resto, è applicabile l’articolo 83 capoversi 3 e 4 del Regolamento (CEE) n.
+5 Per il resto, è applicabile l’articolo 83 capoversi 3 e 4 del Regolamento (CEE)
 
-574/7273.74
+n. 574/7273.74
 Art. 2475
 
 Esame dell’idoneità al collocamento
@@ -1249,7 +1249,7 @@ servizio competente (art. 20a).92
 
 prestazione, soltanto se abbandona il campo d’azione della cassa. Salvo alla scadenza di un termine quadro, il mutamento deve aver luogo all’inizio di un periodo di
 controllo.
-2bis Durante il periodo in cui cercano un impiego, le persone che dimorano temporaneamente in Svizzera non possono mutare cassa. 93
+2bis Durante il periodo in cui cercano un impiego, le persone che dimorano temporaneamente in Svizzera non possono mutare cassa.93
 3 Al mutamento di cassa, la precedente trasmette elettronicamente i dati alla nuova e
 
 le consegna una copia della pratica del beneficiario. Su domanda, la cassa precedente fornisce alla nuova ogni altra indicazione necessaria.
@@ -1475,11 +1475,10 @@ e la formazione
 lato secondo la legge disciplinante gli assegni familiari del Cantone dove risiede
 l’assicurato. Per il resto, è applicabile l’articolo 76 del Regolamento (CEE)
 n. 574/72120.121
-2 Il
+2 La Segreteria di Stato dell’economia (SECO)122 comunica annualmente agli organi
+d’esecuzione, d’intesa con l’Ufficio federale delle assicurazioni sociali, le aliquote e
+i principali presupposti del diritto agli assegni.
 
-Segretariato di Stato dell’economia (SECO)122 comunica annualmente agli
-organi d’esecuzione, d’intesa con l’Ufficio federale delle assicurazioni sociali, le
-aliquote e i principali presupposti del diritto agli assegni.
 Art. 35
 
 Conteggio AVS per le indennità di disoccupazione
@@ -1488,7 +1487,7 @@ Conteggio AVS per le indennità di disoccupazione
 1 La cassa deduce la parte del contributo AVS/AI/IPG del lavoratore dalle indennità
 
 giornaliere secondo gli articoli 18 e seguenti e 61 della LADI.
-2 L’Ufficio federale delle assicurazioni sociali disciplina, d’intesa con il SECO, il
+2 L’Ufficio federale delle assicurazioni sociali disciplina, d’intesa con la SECO, il
 
 conteggio dei contributi con l’AVS/AI/IPG, l’annuncio dei redditi che devono essere
 iscritti nei conti individuali dell’AVS e la copertura dei costi risultanti.
@@ -2399,10 +2398,10 @@ b.
 durante 5 giorni di lavoro immediatamente precedenti e seguenti le vacanze
 aziendali.
 
-2 Nei casi di cui al capoverso 1 lettera b, il SECO può, su domanda del datore di
+2 Nei casi di cui al capoverso 1 lettera b, la SECO può, su domanda del datore di
 
 lavoro, accordare deroghe, se circostanze particolari consentono di escludere qualsiasi abuso. Il datore di lavoro deve presentare la domanda al servizio cantonale, che
-la trasmette al SECO con il suo preavviso.185
+la trasmette alla SECO con il suo preavviso.185
 Art. 54a186
 
 Oscillazioni stagionali del grado di occupazione
@@ -2518,8 +2517,8 @@ Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 
 OADI
 
-2 Il datore di lavoro deve annunciare il lavoro ridotto sul modulo del SECO.
-3 Il SECO può prevedere una procedura semplificata nel caso in cui, in circostanze
+2 Il datore di lavoro deve annunciare il lavoro ridotto sul modulo della SECO.
+3 La SECO può prevedere una procedura semplificata nel caso in cui, in circostanze
 
 immutate, un’azienda annuncia reiteratamente lavoro ridotto in un periodo di due
 anni (art. 35 cpv. 1 LADI).
@@ -2546,7 +2545,7 @@ l’azienda non appartiene più al campo d’attività locale o materiale della 
 
 biennio, può far valere indennità per lavoro ridotto presso un’altra cassa soltanto se
 soddisfa una delle condizioni di cui al capoverso 2.
-4 Il SECO può autorizzare un mutamento di cassa se il datore di lavoro prova che la
+4 La SECO può autorizzare un mutamento di cassa se il datore di lavoro prova che la
 
 cassa precedente non è in grado di sbrigare il caso conformemente alle prescrizioni o
 ha commesso gravi errori nel disbrigo di un caso antecedente.
@@ -2607,7 +2606,7 @@ da 551 a 1000 franchi in caso di colpa grave.
 
 2 Il servizio cantonale consegna senza indugio un doppio della decisione al datore di
 
-lavoro, alla cassa e al SECO.
+lavoro, alla cassa e alla SECO.
 3 Il datore di lavoro, su mandato della cassa, compensa per quanto possibile le ridu-
 
 zioni definitive con le indennità per lavoro ridotto non ancora pagate. La cassa è
@@ -2768,7 +2767,7 @@ Art. 69199
 Annuncio
 (art. 45 LADI)
 
-1 Il datore di lavoro è tenuto ad annunciare al servizio cantonale, sul modulo del
+1 Il datore di lavoro è tenuto ad annunciare al servizio cantonale, sul modulo della
 
 SECO, la perdita di lavoro dovuta ad intemperie, il più tardi il quinto giorno del
 mese civile successivo.
@@ -2881,7 +2880,8 @@ datore di lavoro.
 
 2 L’importo dei contributi alla previdenza professionale obbligatoria risulta dal regolamento dell’istituto di previdenza; la cassa preleva soltanto i contributi corrispondenti al salario coordinato.
 3 La cassa deduce la quota del lavoratore dall’indennità per insolvenza.
-4 Il SECO disciplina la procedura d’intesa con l’Ufficio federale delle assicurazioni
+4 La SECO disciplina la procedura d’intesa con l’Ufficio federale delle assicurazioni
+
 sociali.
 5 L’articolo 35 capoverso 3 è applicabile per analogia alla verifica delle deduzioni.
 
@@ -2934,7 +2934,7 @@ gli allegati alla cassa competente.
 4 Se il datore di lavoro non è oggetto di un’esecuzione forzata in Svizzera, è compe-
 
 tente la cassa pubblica del Cantone in cui si trova il precedente luogo di lavoro. Se
-esistono parecchi luoghi di lavoro in diversi Cantoni, il SECO designa la cassa competente.
+esistono parecchi luoghi di lavoro in diversi Cantoni, la SECO designa la cassa competente.
 5 Nel caso dell’articolo 51 lettera b LADI il lavoratore deve far valere il diritto
 
 all’indennità per insolvenza al più tardi 60 giorni dopo che il termine per la presentazione della domanda di fallimento è trascorso infruttuoso.205
@@ -2951,16 +2951,16 @@ Procedimenti ed azioni che possono cagionare spese
 (art. 54 LADI)
 
 La cassa può proporre procedimenti che le possono provocare spese soltanto con il
-consenso del SECO. Lo stesso vale per le azioni risultanti dal diritto sull’esecuzione.
+consenso della SECO. Lo stesso vale per le azioni risultanti dal diritto sull’esecuzione.
 Art. 80
 
 Crediti all’estero
 (art. 54 cpv. 2 LADI)
 
-1 Se un credito deve essere fatto valere all’estero, la cassa sottopone il caso al SECO
+1 Se un credito deve essere fatto valere all’estero, la cassa sottopone il caso alla
 
-con tutti gli atti.
-2 Il SECO può autorizzare la cassa a rinunciare all’esercizio dei suoi diritti, se l’esi-
+SECO con tutti gli atti.
+2 La SECO può autorizzare la cassa a rinunciare all’esercizio dei suoi diritti, se l’esi-
 
 gibilità del credito appare dubbia o se sono prevedibili complicazioni oppure spese
 sproporzionate.
@@ -3651,7 +3651,7 @@ Attestazione dell’organizzatore e provvedimenti di occupazione257
 
 tardi il terzo giorno lavorativo del mese seguente, un’attestazione a destinazione
 della cassa di disoccupazione, che riporta il numero dei giorni durante i quali l’assicurato è stato effettivamente occupato nonché le eventuali assenze.259
-2 e 3...260
+2 e 3 ...260
 
 Art. 96a261
 
@@ -3867,8 +3867,7 @@ Art. 103
 Obbligo delle casse di annunciare
 (art. 79 cpv. 1 LADI)
 
-Le casse annunciano al SECO i nomi ed ogni mutamento delle persone responsabili
-della loro gestione.
+Le casse annunciano alla SECO i nomi ed ogni mutamento delle persone responsabili della loro gestione.
 Art. 104
 
 Forma dei pagamenti
@@ -4527,14 +4526,14 @@ AVS in forma di una indennità globale.
 
 lavoro affiliati e l’importo medio dei contributi AVS/AI/IPG per datore di lavoro.
 L’Ufficio federale delle assicurazioni sociali stabilisce le aliquote di risarcimento
-d’intesa con il SECO.
+d’intesa con la SECO.
 3 L’Ufficio federale delle assicurazioni sociali determina gli anni di riferimento per
 
 il calcolo, fornisce gli elementi di calcolo e stabilisce i singoli risarcimenti.
 4 Le casse di compensazione AVS, le quali provino che il risarcimento non copre
 
 manifestamente le loro spese di riscossione dei contributi, possono esigere dall’Ufficio federale delle assicurazioni sociali un’adeguata indennità complementare.
-L’Ufficio risolve d’intesa con il SECO.
+L’Ufficio risolve d’intesa con la SECO.
 
 321
 322
@@ -4878,8 +4877,8 @@ Procedura
 
 1 Le decisioni dell’ultima istanza cantonale sono notificate alle parti, all’istanza
 
-precedente, al servizio cantonale e al SECO.
-2 Al SECO sono altresì notificate:
+precedente, al servizio cantonale e alla SECO.
+2 Alla SECO sono altresì notificate:
 
 a.
 
@@ -4940,20 +4939,12 @@ le decisioni su domande di condono secondo l’articolo 95 LADI;
 
 i.
 
-le decisioni su opposizione riguardo decisioni che devono essere notificate al
-SECO ai termini delle lettere a–h, come pure le decisioni su opposizione che
-devono essere emanate da un organo differente da quello che ha emanato la
-decisione (art. 100 cpv. 2 LADI).
+le decisioni su opposizione riguardo decisioni che devono essere notificate
+alla SECO ai termini delle lettere a–h, come pure le decisioni su opposizione
+che devono essere emanate da un organo differente da quello che ha emanato
+la decisione (art. 100 cpv. 2 LADI).
 
-Art. 129
-
-Ricorso al Consiglio federale
-(art. 101 LADI)
-
-Le decisioni su ricorso prese in ultima istanza cantonale, quelle del DFE e le decisioni della commissione di sorveglianza possono essere impugnate mediante ricorso
-al Consiglio federale, nella misura in cui non sia ammissibile il ricorso di diritto
-amministrativo, giusta l’articolo 129 della legge federale del 16 dicembre 1943346
-sulla organizzazione giudiziaria.
+Art. 129346
 Art. 129a347
 
 Relazione con il diritto europeo
@@ -4965,29 +4956,36 @@ l’Accordo del 21 giugno 1999348 tra la Confederazione Svizzera, da una parte, 
 Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle
 persone di cui all’articolo 121 lettera a LADI.
 
-345
-346
-347
-348
-
-Abrogata dal n. I dell’O del 28 mag. 2003 (RU 2003 1828).
-RS 173.110
-Introdotto dal n. I dell’O del 24 mar. 2004, in vigore dal 1° mag. 2004 (RU 2004 1715).
-RS 0.142.112.681
-
-73
-
-837.02
-
-Assicurazione contro la disoccupazione
-
 Titolo 5: Disposizioni finali
 Art. 130349
 
 Diritto previgente: abrogazione
 
 L’ordinanza 25 febbraio 1986350 sui ricorsi delle casse di disoccupazione concernenti le spese amministrative è abrogata.
+345
+346
+
+347
+348
+349
+350
+
+Abrogata dal n. I dell’O del 28 mag. 2003 (RU 2003 1828).
+Abrogato dal n. II 100 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Introdotto dal n. I dell’O del 24 mar. 2004, in vigore dal 1° mag. 2004 (RU 2004 1715).
+RS 0.142.112.681
+Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3097).
+[RU 1986 507]
+
+73
+
+837.02
 Art. 131
+
+Assicurazione contro la disoccupazione
 
 Disposizioni transitorie
 
@@ -5019,32 +5017,11 @@ Entrata in vigore
 76 capoversi 1 lettera c e 2.
 2 L’articolo 76 capoversi 1 lettera c e 2 entra in vigore il 1° gennaio 1985.
 
-Disposizione finale della modificazione del 25 aprile 1985354
+Disposizione finale della modifica del 25 aprile 1985354
 La presente modificazione è applicabile a tutti i casi che, al momento dell’entrata in
 vigore delle nuove disposizioni, non sono ancora passati in giudicato.
 
-349
-350
-351
-352
-353
-354
-
-74
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3097).
-[RU 1986 507]
-[RU 1977 208, 1982 166 1894. RU 1982 2184 art. 118 lett. a]
-Introdotto dal n. I dell’O dell’29 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 3591).
-RU 2005 3591
-RU 1985 648
-
-OADI
-
-837.02
-
-Disposizione finale della modificazione del 6 novembre 1996355
+Disposizione finale della modifica del 6 novembre 1996355
 1 Gli articoli 18–23, 25, 26 e 42 nella vigente versione356 sono applicabili sino alla
 data in cui il Cantone delega tali compiti ai servizi competenti in virtù del nuovo
 diritto, ma al più tardi sino al 31 dicembre 1997.
@@ -5052,20 +5029,25 @@ diritto, ma al più tardi sino al 31 dicembre 1997.
 
 tera c della LADI nella versione della modifica del 23 giugno 1995357 entra in vigore
 conformemente al capoverso 1 della presente disposizione transitoria.
-
+351
+352
+353
+354
 355
 356
-357
 
+74
+
+[RU 1977 208, 1982 166 1894. RU 1982 2184 art. 118 lett. a]
+Introdotto dal n. I dell’O dell’29 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 3591).
+RU 2005 3591
+RU 1985 648
 RU 1996 3071
 RU 1996 295
-RU 1996 273
-
-75
 
 837.02
 
-Assicurazione contro la disoccupazione
+OADI
 
 Allegato358
 (art. 41c cpv. 9)
@@ -5086,8 +5068,8 @@ Cantone di Ginevra
 
 120
 
-1° luglio 2006 –
-31 dicembre 2006
+1° gennaio 2007–
+31 marzo 2007
 
 Cantone di Neuchâtel,
 regione MS 103
@@ -5109,10 +5091,19 @@ Regione MS 084
 1° ottobre 2006–
 31 marzo 2007
 
+357
 358
+
+RU 1996 273
+Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dal n. I dell’O del
+15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. II dell’O del 16 giu. 2006
+(RU 2006 2489). Aggiornato dai n. I dell’O del 13 set. 2006 (RU 2006 3945) e
+dell’8 dic. 2006 (RU 2006 5373).
+
+75
+
+837.02
 
 76
 
-Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dal n. I dell’O del
-15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. II dell’O del 16 giu. 2006
-(RU 2006 2489). Aggiornato dal n. I dell’O del 13 set. 2006 (RU 2006 3945).
+Assicurazione contro la disoccupazione
