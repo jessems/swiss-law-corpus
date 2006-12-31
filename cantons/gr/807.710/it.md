@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.710"
 title: "Vollziehungsverordnung zum Gesetz über Bewuhrung und Verbauung der Flüsse und Wildbäche"
 lang: "it"
-version: "1995-02-28"
-source: "https://www.lexfind.ch/tolv/41789/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41791/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7942"
 format: "pdf"
 ---
@@ -38,8 +38,7 @@ Art.
 
 Sotto riserva dell'articolo 6 il Governo è autorizzato ad obbligare i comuni giusta gli articoli 2 e 4 della legge cantonale
 sull'arginamento a far eseguire i lavori sopra indicati per caso che vi abbiano un interesse vitale; resta però riservato agli
-stessi il diritto di risarcimento contro le corporazioni o i privati obbligati a prestazioni per diritto privato o per statuti. Tali
-decisioni del Governo possono essere impugnate dai colpiti con ricorso al Tribunale amministrativo.
+stessi il diritto di risarcimento contro le corporazioni o i privati obbligati a prestazioni per diritto privato o per statuti.
 Art.
 
 5
@@ -62,8 +61,7 @@ Art.
 
 Qualora in costruzioni di tal sorta si trattasse d'un interesse vitale di più comuni, il Governo dovrà, nel caso che non
 potesse essere raggiunto un accordo in quanto all'esecuzione e alla quota da prestarsi, decidere le rispettive difficoltà a
-misura dei vantaggi diretti ed indiretti, che i relativi lavori recheranno a singoli interessati. Tali decisioni del Governo
-possono essere impugnate dai colpiti con ricorso al Tribunale amministrativo.
+misura dei vantaggi diretti ed indiretti, che i relativi lavori recheranno a singoli interessati.
 Art.
 
 7
@@ -86,8 +84,8 @@ Art.
 La manutenzione dei lavori, che giusta l'articolo 21 della Costituzione federale dell'anno 1848 e l'artciolo 23 della
 presente Costituzione federale 11 furono sovvenzionati dalla Confederazione o che vengono ancora sovvenzionati, resta
 riservata a speciale decreto.
-
 Note finali
+
 1
 
 Protocollo della Commissione di Stato dell'apr. 1880, 15, 20; PGC feb. 1880, 111, giu. 1880, 44, 50, 67; approvazione del
@@ -111,8 +109,8 @@ Titolo della legge in vigore: LF sulla polizia delle acque
 
 6
 
-Testo giusta revisione tramite art. 1 cif. 20 dell'ordinanza del Gran Consiglio sull'adeguamento di atti legislativi all'art. 6
-cif. 1 CEDU e art. 98a OG
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5022; entrato in vigore il 1° gen. 2007
 
 7
 
@@ -125,8 +123,8 @@ all'art. 6 cif. 1 CEDU e art. 98a OG
 
 9
 
-Testo giusta revisione tramite art. 1 cif. 20 dell'ordinanza del Gran Consiglio sull'adeguamento di atti legislativi del
-Gran Consiglio all'art. 6 cif. 1 CEDU e art. 98a OG
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5021; entrato in vigore il 1° gen. 2007
 
 10
 
