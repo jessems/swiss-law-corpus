@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.1"
 title: "Subventionsgesetz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/20090/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4623"
 format: "pdf"
 ---
@@ -104,8 +104,7 @@ von gesetzlichen Bestimmungen über Subventionen die Grundsätze dieses
 Kapitels.
 Art. 9
 Gesetzmässigkeit
-1 Subventionen müssen auf einem allgemein verbindlichen Gesetz oder
-Dekret beruhen.
+1 Subventionen müssen auf einem Gesetz beruhen.
 2 Einmalige Finanzhilfen von weniger als 100 000 Franken oder
 periodische Finanzhilfen von weniger als 20 000 Franken pro Jahr können
 jedoch auf Reglementsstufe vorgesehen werden.
@@ -113,8 +112,11 @@ jedoch auf Reglementsstufe vorgesehen werden.
 dürfen nur dann erlassen werden, wenn die Subventionen den Grundsätzen
 der Zweckmässigkeit und der Subsidiarität entsprechen.
 Art. 10
+
 Zweckmässigkeit
+
 1 Eine Subvention ist zweckmässig, wenn die folgenden Voraussetzungen
+
 erfüllt sind:
 a) Die Aufgabe, für die sie vorgesehen ist, entspricht einem
 ausreichenden öffentlichen Interesse.
@@ -170,8 +172,7 @@ anrechenbaren Ausgaben;
 i) die für den Entscheid über die Gewährung der Subventionen und für
 die Nachkontrolle zuständige Behörde.
 2 Unter Vorbehalt von Artikel 9 Abs. 2 sind die in den Buchstaben a–e
-bezeichneten Punkte in allgemein verbindlichen Gesetzen oder Dekreten
-zu regeln.
+bezeichneten Punkte in Gesetzen zu regeln.
 Art. 14
 Der Gesetzesrevision unterstehende Subventionen
 Die Subventionen, deren Prozentsatz oder Betrag in einem Gesetz
@@ -208,13 +209,15 @@ Höchstbeträge oder ausnahmsweise Höchstsätze begrenzt werden.
 anrechenbaren Ausgaben in der Regel im Voraus bestimmt werden.
 Art. 18
 Subventionen nach erbrachten Leistungen
-1 Wenn immer möglich, muss die Gewährung von Pauschal- oder
+Wenn immer möglich, muss die Gewährung von Pauschal- oder
 Globalbeträgen, die sich auf die erbrachte Leistung beziehen, vorgezogen
 werden, wenn diese Form einen besseren Zielerreichungsgrad bewirkt.
 2 Ein Globalbetrag wird in der Regel im Rahmen eines Leistungsauftrags
 gewährt, der die qualitativen und quantitativen Anforderungen an die zu
 erbringenden Leistungen festlegt. Dieses Gesetz ist auf solche
 Subventionierungen anwendbar.
+1
+
 Art. 19
 Zeitliche Beschränkung der Gewährung
 Die Subventionen müssen in der Regel für eine beschränkte Dauer gewährt
@@ -238,21 +241,19 @@ Subventionsgesetz
 2
 
 Sollte das Gesamtvolumen der veranschlagten Nettosubventionen für
-Funktionsausgaben
-ein
-Viertel
-des
-gesamten
-kantonalen
-Steueraufkommens erreichen, so beantragt der Staatsrat dem Grossen Rat
-Änderungen von gesetzlichen Bestimmungen über Subventionen. Der
-Staatsrat regelt den Vollzug dieser Bestimmung im Einzelnen.
+Funktionsausgaben 22 % des gesamten kantonalen Steueraufkommens
+erreichen, so beantragt der Staatsrat dem Grossen Rat Änderungen von
+gesetzlichen Bestimmungen über Subventionen. Der Staatsrat regelt den
+Vollzug dieser Bestimmung im Einzelnen.
 3. KAPITEL
 Unmittelbar auf die Subventionen anwendbare Bestimmungen
 1. Allgemeine Grundsätze
 Art. 22
+
 Anrechenbare Ausgaben
+
 1 Anrechenbar sind nur Ausgaben, die tatsächlich entstanden sind und die
+
 für die wirtschaftliche und rationelle Erfüllung der Aufgabe erforderlich
 sind.
 2 Ausgaben, die die vom Staat angewandten Normen übersteigen, sind
@@ -293,10 +294,12 @@ so können die Subventionen zurückgefordert werden.
 2 Die Koordination des Verfahrens obliegt in der Regel derjenigen
 Behörde, die voraussichtlich die grösste Subvention gewährt.
 Art. 26
+
 Rechtsform
+
 1 Subventionen werden durch Entscheid der zuständigen Behörde gewährt
+
 oder verweigert.
-2
 Verfügt die zuständige Behörde jedoch über einen grossen
 Ermessensspielraum oder soll ausgeschlossen werden, dass die
 Empfängerin oder der Empfänger einseitig auf die Erfüllung der Aufgabe
@@ -314,6 +317,8 @@ Verwendung der Subvention und die wirtschaftliche und fristgerechte
 Erfüllung der Aufgabe sicherstellen;
 b) den für die Zahlung der Subvention vorgesehenen Zeitpunkt,
 gegebenenfalls die Dauer der Hilfe.
+2
+
 Art. 27
 Anwendbares Recht
 Gesuche um Subventionen sind nach dem Recht zu beurteilen, das im
@@ -321,9 +326,11 @@ Zeitpunkt gilt, in dem das Gesuch eingereicht wird.
 2. Voraussetzungen für die Gewährung
 Art. 28
 Allgemeine Voraussetzungen
-1 Für die Gewährung von Subventionen müssen folgende allgemeine
+Für die Gewährung von Subventionen müssen folgende allgemeine
 Voraussetzungen erfüllt sein:
 a) Es besteht eine genügende Rechtsgrundlage.
+1
+
 7
 
 Subventionsgesetz
@@ -360,8 +367,11 @@ Bei der Gewährung von Subventionen für Investitionen sind die
 Rechtsgrundlagen über das öffentliche Beschaffungswesen und die
 gesetzlichen Bestimmungen über die Baupolizei zu beachten.
 Art. 31
+
 Auskunftspflicht
+
 1 Die Gesuchstellerin oder der Gesuchsteller muss der zuständigen Behörde
+
 alle erforderlichen Auskünfte erteilen, soweit die Datenschutzgrundsätze
 der Zweckbindung und der Verhältnismässigkeit dies zulassen.
 2 Juristische Personen können insbesondere dazu angehalten werden, ihre
@@ -379,6 +389,7 @@ Subventionsgesetz
 3 Diese Pflichten bestehen auch nach Gewährung der Subvention weiter,
 
 sofern Kontrollen nötig sind.
+
 3. Verwaltung der Subventionen und periodische Kontrollen
 Art. 32
 Bindung der Verpflichtungen an die verfügbaren Kredite
@@ -470,6 +481,7 @@ Subventionsgesetz
 Hat die Empfängerin oder der Empfänger schuldhaft gehandelt oder
 rechtfertigen es andere Umstände, so erhebt die zuständige Behörde zudem
 einen vom Staatsrat festgesetzten Zins.
+
 Art. 38
 b) Ausnahmen
 1 Die zuständige Behörde verzichtet auf den Widerruf ihres Entscheids
@@ -527,21 +539,23 @@ beurteilt.
 Schlussbestimmungen
 Art. 42
 Übergangsbestimmungen
-1 Dieses Gesetz gilt für alle Subventionsgesuche, die nach seinem
+Dieses Gesetz gilt für alle Subventionsgesuche, die nach seinem
 Inkrafttreten eingereicht werden.
 2 Nach Ablauf einer Frist von drei Jahren seit dem Inkrafttreten dieses
 Gesetzes können Subventionen ohne genügende Rechtsgrundlage nicht
 mehr ausgerichtet werden.
 3 Öffentlich-rechtliche Verträge, die diesem Gesetz widersprechen, müssen
 angepasst werden, sofern und sobald es die Vertragsbedingungen erlauben.
+1
+
 Art. 43
 Anpassung der Spezialgesetzgebung
 Die Spezialgesetzgebung wird im Rahmen der in Artikel 35 festgelegten
 periodischen Überprüfungen der Subventionen angepasst.
 Art. 44
 Inkrafttreten
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
-Datum des Inkrafttretens fest. 1)
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt
+das Datum des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 2001 (StRB 20.3.2000).
 
 12
