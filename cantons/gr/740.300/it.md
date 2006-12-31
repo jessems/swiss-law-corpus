@@ -1,21 +1,22 @@
 ---
 jurisdiction: "GR"
 number: "740.300"
-title: "Hegereglement"
+title: "Kantonale Hegeverordnung"
 lang: "it"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/42620/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42623/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8021"
 format: "pdf"
 ---
 
-740.300 Regolamento sulla cura della selvaggina
+740.300 Ordinanza cantonale sulla cura della selvaggina (OCCS) 1
 emanato dal Governo il 14 gennaio 1991
-in base all'art. 23 della legge cantonale sulla caccia del 4 giugno 1989 1
+in base all'art. 23 della legge cantonale sulla caccia del 4 giugno 1989 2
+Scopo della cura 3
+
 I.
 Art.
 
-Scopo della cura 2
 1
 
 Scopo
@@ -40,11 +41,11 @@ Uso dei mezzi per la cura della selvaggina
 
 Art.
 
-2
+2 4
 
-Compiti dell'ispettorato
+Compiti dell'Ufficio per la caccia e la pesca
 
-L'Ispettorato della caccia e della pesca 3 usa i mezzi per la cura della selvaggina per
+L'Ufficio per la caccia e la pesca usa i mezzi per la cura della selvaggina per
 a)
 
 l'elaborazione e l'adeguamento periodico dei concetti per la cura della selvaggina;
@@ -77,16 +78,16 @@ III.
 Concetti per la cura della selvaggina e provvedimenti suscettibili di sussidio
 
 Art.
+1
 
 4
 
 Principio
 
-1 L'Ispettorato della caccia e della pesca 4 elabora insieme con le organizzazioni per la cura della selvaggina
+5 L'Ufficio per la caccia e la pesca elabora insieme con le organizzazioni per la cura della selvaggina dell'Associazione
 
-dell'Associazione dei cacciatori grigioni con licenza per ciascun distretto di caccia un concetto per la cura della
-selvaggina. In quest'ultimo vengono elencati i seguenti provvedimenti suscettibili di sussidio e fissati in funzione delle
-priorità:
+dei cacciatori grigioni con licenza per ciascun distretto di caccia un concetto per la cura della selvaggina. In quest'ultimo
+vengono elencati i seguenti provvedimenti suscettibili di sussidio e fissati in funzione delle priorità:
 a)
 
 riservare, curare, strutturare e mantenere spazi vitali importanti per la selvaggina e gli uccelli;
@@ -110,7 +111,7 @@ porre delle lecche saline.
 2 All'atto di elaborare i concetti si deve tener conto in modo particolare dei rapporti di proprietà, delle esigenze
 
 dell'agricoltura e dell'economia forestale, della protezione della natura nonché delle altre incidenze sullo spazio vitale.
-3 I singoli concetti per la cura della selvaggina devono inoltre esser opportunatamente coordinati.
+3 I singoli concetti per la cura della selvaggina devono inoltre esser opportunamente coordinati.
 
 Art.
 
@@ -130,21 +131,22 @@ b)
 le spese per il materiale e di trasporto;
 
 c)
+2
 
 le spese per la coltivazione dei prati a maggese in ragione della loro superficie.
+6 Il contributo per superficie ai sensi della lettera c) del presente articolo viene fissato annualmente dall'Ufficio per la
 
-2 Il contributo per superficie ai sensi della lettera c) del presente articolo viene fissato annualmente dall'Ispettorato della
-
-caccia e della pesca 5 d'intesa con l'Ufficio cantonale di agricoltura.
+caccia e la pesca d'intesa con l'Ufficio per l'agricoltura e la geoinformazione.
 Art.
+1
 
-6 6
+6
 
 Lecche saline e impianti di foraggiamento
 
-1 Le lecche saline e gli impianti di foraggiamento possono essere posati soltanto nel quadro dei concetti per la cura della
+7 Le lecche saline e gli impianti di foraggiamento possono essere posati soltanto nel quadro dei concetti per la cura
 
-selvaggina e su istruzione dell'Ispettorato della caccia e della pesca 7 , nonché con l'autorizzazione del competente
+della selvaggina e su istruzione dell'Ufficio per la caccia e la pesca, nonché con l'autorizzazione del competente
 guardiano della selvaggina capodistretto.
 2 I foraggi devono di regola essere procacciati mediante la cura dei prati a maggese.
 3 ... 8
@@ -159,9 +161,10 @@ Art.
 
 Domande di sussidio
 
-1 Le organizzazioni cantonali devono presentare entro il 30 novembre una domanda per ogni provvedimento di cura della
+9 Le organizzazioni cantonali devono presentare entro il 30 novembre una domanda per ogni provvedimento di cura
+della selvaggina suscettibile di sussidio all'Ufficio per la caccia e la pesca.
+1
 
-selvaggina suscettibile di sussidio all'Ispettorato cantonale della caccia e della pesca 9 .
 2 Restano riservati i provvedimenti relativi all'esecuzione di azioni di salvataggio della selvaggina e degli uccelli in
 
 situazioni straordinarie di carenza di cibo.
@@ -182,16 +185,16 @@ L'assicurazione dei sussidi avviene ad opera del competente dipartimento dopo av
 caccia.
 Art.
 
-10
+10 11
 
 Conteggio e pagamento
 
-1 I conteggi devono essere rimessi nell'anno dell'assicurazione del sussidio entro e non oltre il 30 novembre
+1 I conteggi devono essere rimessi nell'anno dell'assicurazione del sussidio entro e non oltre il 30 novembre all'Ufficio per
 
-all'Ispettorato della caccia e della pesca 11 .
-2 Il pagamento dei sussidi per prestazioni di cura della selvaggina fornite avviene ad opere dell'Ispettorato della caccia e
+la caccia e la pesca.
+2 Il pagamento dei sussidi per prestazioni di cura della selvaggina fornite avviene ad opera dell'Ufficio per la caccia e la
 
-della pesca in base ad un rapporto, confermato dal competente guardiano della selvaggina capodistretto che informa
+pesca in base ad un rapporto, confermato dal competente guardiano della selvaggina capodistretto che informa
 sull'esecuzione dei provvedimenti di cura della selvaggina e in base al conteggio esaminato dal medesimo.
 Disposizioni finali 12
 
@@ -202,20 +205,11 @@ Art.
 
 Art.
 
-12
+12 14
 
-Tutela giuridica
-
-1 Le decisioni dell'Ispettorato della caccia e della pesca 14 possono essere impugnate ai sensi dell'articolo 14 sgg. della
-
-legge sulla procedura nelle pratiche amministrative e costituzionali (LPAC) 15 con gravame di diritto amministrativo al
-dipartimento competente.
-2 Le decisioni del dipartimento, ai sensi dell'articolo 15 sgg. LPAC 16 possono essere impugnate presentando gravame
-
-al Governo.
 VI.
 
-... 17
+... 15
 
 Art.
 
@@ -223,40 +217,40 @@ Art.
 
 Entrata in vigore
 
-Il presente regolamento sostituisce il regolamento sulla cura della selvaggina del 13 maggio 1974 18 ed entra in vigore il
+Il presente regolamento sostituisce il regolamento sulla cura della selvaggina del 13 maggio 1974 16 ed entra in vigore il
 1o febbraio 1991.
 Art.
 
-14 19
+14 17
 
 Note finali
 1
 
-CSC 740.000
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
 
 2
 
-Testo giusta DG del 27 ott. 1998
+CSC 740.000
 
 3
 
-Ora Ufficio per la caccia e la pesca
+Testo giusta DG del 27 ott. 1998
 
 4
 
-Ora Ufficio per la caccia e la pesca
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
 
 5
 
-Ora Ufficio per la caccia e la pesca
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
 
 6
 
-Testo giusta DG del 27 ott. 1998
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
 
 7
 
-Ora Ufficio per la caccia e la pesca
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
 
 8
 
@@ -264,7 +258,7 @@ Abrogazione giusta DG del 27 ott. 1998
 
 9
 
-Ora Ufficio per la caccia e la pesca
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
 
 10
 
@@ -272,7 +266,7 @@ Abrogazione giusta DG del 27 ott. 1998
 
 11
 
-Ora Ufficio per la caccia e la pesca
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
 
 12
 
@@ -284,24 +278,16 @@ Abrogazione giusta DG del 27 ott. 1998
 
 14
 
-Ora Ufficio per la caccia e la pesca
+Abrogazione giusta DG del 7 nov. 2006; entrata in vigore il 1° gen. 2007
 
 15
 
-CSC 370.500
+Abrogazione giusta DG del 27 ott. 1998
 
 16
 
-CSC 370.500
+AGS 1974, 463
 
 17
-
-Abrogazione giusta DG del 27 ott. 1998
-
-18
-
-RC 1974, 463
-
-19
 
 Abrogazione giusta DG del 27 ott. 1998
