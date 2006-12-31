@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/59287/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11221"
 format: "pdf"
 ---
@@ -275,8 +275,8 @@ f.
 
 das Ausstellen eines Lernfahrausweises
 aller Kategorien (inkl.
-Gesuchsbearbeitung und Anmeldung zur
-Prüfung)
+Gesuchsbearbeitung und Anmeldekarte
+zur Prüfung)
 die Bearbeitung eines Gesuches für den
 Führerausweis der Spezialkategorien G
 und M sowie den Schiffsführerausweis
@@ -295,21 +295,21 @@ Kreditkartenformat (FAK) infolge
 Verlusts oder Änderungen irgendwelcher
 Art
 
-Fr. 80.– 18
+Fr. 70.– 18
 
 Fr. 20.–
 Fr. 50.–
 Fr. 30.–
 
-Fr. 60.–
-Fr. 40.–
+Fr. 50.– 18
+Fr. 35.– 18
 
 g.
 
 die Umschreibung eines ausländischen
 Führerausweises
 
-Fr. 100.–
+Fr. 90.– 18
 
 Gebührenfrei sind Adressänderungen innerhalb des Kantonsgebietes, das Eintragen der Änderung der
 Staatsangehörigkeit, das Eintragen oder die Löschung von Auflagen sowie die freiwillige Löschung von
@@ -383,10 +383,10 @@ Die Gebühren betragen für
 Fr.
 Fr.
 
-30.– 22
-20.– 22
+25.– 21a
+15.– 21a
 
-Fr. 15.–
+Fr. 10.– 21a
 Fr. 5.–
 Fr.
 
@@ -413,7 +413,7 @@ Post
 den Austausch der Kontrollschilder per
 Post
 
-Fr. 25.– 22
+Fr. 20.– 21a
 Fr. 20.– 22
 Fr. 12.–
 Fr.
@@ -429,8 +429,8 @@ Fr. 12.– 23
 Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und schwarzer Schrift auf einen
 anderen Halter oder eine andere Halterin im Rahmen von § 16c Absatz 2 der Strassenverkehrsverordnung
 vom 9. Dezember 1986 24 beträgt 70 Franken. Sie wird nicht erhoben bei der Übertragung von
-Kontrollschildern infolge Erbgangs oder Geschäftsübernahme beziehungsweise Namensänderung von
-Firmen, sofern das Fahrzeug dasselbe bleibt. 23
+Kontrollschildern infolge Geschäftsübernahme beziehungsweise Namensänderung von Firmen bei
+gleichbleibender Kombination Fahrzeug–Kontrollschildnummer sowie infolge Erbgangs. 21a
 3
 
 Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und schwarzer Schrift für
@@ -533,8 +533,8 @@ IV. Bewilligungen
 Sonderbewilligungen
 
 Die Gebühr für die Behandlung eines Gesuchs um die Bewilligung für Sonntags- und Nachtfahrten, für
-Ausnahmefahrzeuge, für Ausnahmetransporte und von werkinternem Verkehr auf öffentlichen Strassen
-sowie für die Erneuerung von Bewilligungen dieser Art beträgt 60 bis 500 Franken.
+Ausnahmefahrzeuge, für Ausnahmetransporte und für werkinternen Verkehr auf öffentlichen Strassen sowie
+für die Erneuerung einer solchen Bewilligung beträgt 50 bis 500 Franken.
 § 23
 
 Selbstabnahmebewilligung
@@ -661,27 +661,25 @@ Fahrschule (Art. 55 Abs. 2 VZV)
 die Behandlung eines Gesuchs um
 Steuererlass oder Steuerermässigung
 
-Fr.
-50.– 34
-Fr.
-50.– 34
-Fr.
-50.– 34
-Fr.
-20.– 34
-Fr.
-20.–
-
+Fr. 50.–
 34
 
-Fr.
-100.–
-
+Fr. 50.–
 34
 
-Fr.
-50.–
+Fr. 50.–
+34
 
+Fr. 20.–
+34
+
+Fr. 20.–
+34
+
+Fr. 100.–
+34
+
+Fr. 50.–
 34
 
 h.
@@ -709,24 +707,22 @@ Parkierungserleichterung für Ärztinnen und
 die Bescheinigung zur Befreiung von der
 Gurtentragpflicht
 
-Fr.
-130.– 35
-Fr.
+Fr. 130.–
 35
 
-260.–
-Fr. 20.– bis Fr.
-400.– 35
-Fr.
-25.–
+Fr. 260.–
+35
 
+Fr. 20.– bis Fr. 400.–
+35
+
+Fr. 25.–
 35a
 
-Fr.
-25.– 35a
-Fr.
-25.–
+Fr. 25.–
+35a
 
+Fr. 25.–
 35a
 
 V. Weitere Gebühren
@@ -777,3 +773,138 @@ Luzern, 30. Oktober 2001
 Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
+
+* G 2001 369
+1 SRL Nr. 776
+2 SR 747.201
+3 SRL Nr. 788a
+4 SRL Nr. 680
+5 SRL Nr. 40
+6 SRL Nr. 681. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+7 SRL Nr. 680
+8 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
+9 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 444).
+10 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+11 Fassung gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+12 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
+13 Eingefügt durch Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+14 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+15 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
+16 Fassung gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+17 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+18 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
+19 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
+20 Fassung gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+21 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+21a Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
+22 Fassung gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+23 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+24 SRL Nr. 777
+25 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+26 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+
+27 Gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006, wurde der Unterabsatz b neu gefasst und der Absatz 2
+aufgehoben (G 2005 481).
+28 Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 2 7. Oktober 1976 (SR 741.51). Auf diese
+Verordnung wird im Folgenden nicht mehr hingewiesen.
+29 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
+30 Gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583), wurde der Absatz 1c eingefügt und der
+Absatz 2 neu gefasst.
+31 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 425).
+32 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+33 Binnenschifffahrtsverordnung vom 8. November 1978 (SR 747.201.1)
+34 Gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27), wurde Unterabsatz a neu gefasst und ein neuer
+Unterabsatz b eingefügt. Die bisherigen Unterabsätze b–h wurden zu den Unterabsätzen c–i.
+35 Gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583), wurden die Unterabsätze h und i neu gefasst
+und der Unterabsatz j eingefügt.
+35a Eingefügt durch Änderung vom 4. April 2006, in Kraft seit dem 1. Mai 2006 (G 2006 56).
+36 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+37 G 1989 358 (SRL Nr. 778)
+38 G 1989 367 (SRL Nr. 791)
+
+Tabelle der Änderungen der Verordnung über den Gebührenbezug des Strassenverkehrsamtes
+vom 30. Oktober 2001 (G 2001 369)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+21. 2. 03
+
+—
+
+G 2003 27
+
+geändert
+
+2.
+3.
+4.
+5.
+6.
+7.
+
+Änderung
+Änderung
+Änderung
+Änderung
+Änderung
+Änderung
+
+16. 12. 03
+16. 12. 03
+7. 12. 04
+2. 12. 05
+4. 4. 06
+28. 11. 06
+
+—
+—
+—
+—
+—
+—
+
+G 2003 425
+G 2003 444
+G 2004 583
+G 2005 481
+G 2006 56
+G 2006 356
+
+§§ 5, 9, 14, 17–19,
+22, 24, 26
+§ 24
+§§ 6, 8, 14
+§§ 8, 10, 17–23, 25–27
+§§ 8, 9, 14, 17–19, 21
+§ 26
+§§ 17, 19, 22
+
+1
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
