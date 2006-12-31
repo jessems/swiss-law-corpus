@@ -1,18 +1,18 @@
 ---
 jurisdiction: "OW"
 number: "651.311"
-title: "Ausführungsbestimmungen zur interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee"
+title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/67449/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13146"
 format: "pdf"
 ---
 
 651.311
 Ausführungsbestimmungen
-zur interkantonalen Vereinbarung über die Fischerei
-im Vierwaldstättersee
+zur Vereinbarung über die Fischerei im
+Vierwaldstättersee
 vom 8. August 19941
 
 Die Fischereikommission
@@ -61,8 +61,7 @@ Gerätschaften, Behälter, Taschen und Fahrzeuge der Fischer zu überprüfen.
 Verbotene oder widerrechtlich eingesetzte Fanggeräte und damit erzielte
 Fänge sind einzuziehen.
 
-Ausführungsbestimmungen zur interkantonalen Vereinbarung
-über die Fischerei im Vierwaldstättersee
+AB zur Vereinbarung über die Fischerei im Vierwaldstättersee
 
 651.311
 
@@ -124,8 +123,7 @@ Fang und Handel von Fischnährtieren
 Der Fang von Fischnährtieren erfordert eine Bewilligung der kantonalen
 Behörde.
 
-Ausführungsbestimmungen zur interkantonalen Vereinbarung
-über die Fischerei im Vierwaldstättersee
+AB zur Vereinbarung über die Fischerei im Vierwaldstättersee
 § 113
 
 651.311
@@ -207,8 +205,7 @@ Angelruten mit einem künstlichen oder natürlichen Köder erlaubt.
 Seitenschnüre mit je einer einfachen Angel aufweisen.
 Anstelle der Hegene ist der Jucker erlaubt.
 
-Ausführungsbestimmungen zur interkantonalen Vereinbarung
-über die Fischerei im Vierwaldstättersee
+AB zur Vereinbarung über die Fischerei im Vierwaldstättersee
 
 651.311
 
@@ -282,6 +279,7 @@ Forellen
 Rötel
 Albeli
 Balchen/Felchen
+Balchen/Felchen im Alpnachersee
 Edelfisch (sommerlaichender Felchen)
 Äsche
 Hecht
@@ -293,6 +291,7 @@ Aal
 22 cm
 22 cm 10
 30 cm
+25 cm 11
 30 cm
 30 cm
 50 cm
@@ -308,8 +307,7 @@ Fangzahlbeschränkung
 Pro Tag und Sportfischer dürfen höchstens 25 Stück Felchenartige (Albeli,
 Balchen) gefangen werden.
 
-Ausführungsbestimmungen zur interkantonalen Vereinbarung
-über die Fischerei im Vierwaldstättersee
+AB zur Vereinbarung über die Fischerei im Vierwaldstättersee
 
 651.311
 
@@ -375,8 +373,7 @@ Beginn der Laichfischerei
 Der Beginn der Laichfischfänge wird durch die Geschäftsstelle festgelegt.
 Der Fang ist bis zum Ende der betreffenden Schonzeit einzustellen, wenn
 
-Ausführungsbestimmungen zur interkantonalen Vereinbarung
-über die Fischerei im Vierwaldstättersee
+AB zur Vereinbarung über die Fischerei im Vierwaldstättersee
 
 651.311
 
@@ -432,25 +429,23 @@ Genehmigung, Veröffentlichung,
 Aufhebung bisheriger Bestimmungen
 
 Diese Ausführungsbestimmungen treten nach Genehmigung durch das
-Eidgenössische Departement des Innern11, durch Beschluss der Fischereikommission12 auf den 1. Januar 1995 in Kraft.
+Eidgenössische Departement des Innern12, durch Beschluss der Fischereikommission13 auf den 1. Januar 1995 in Kraft.
 Sie sind durch die Kantone zu veröffentlichen.
 Mit der Annahme werden sämtliche den Ausführungsbestimmungen
 widersprechenden Beschlüsse der Fischereikommission aufgehoben.
 
 1
 
-2
-
 LB XXIII, 121; geändert durch Nachtrag vom 3. November 1997, in Kraft seit 1. Januar
 1998 (LB XXIV, 418), Nachtrag vom 18. Juni 1998, in Kraft seit 1. Dezember 1998
 (nicht veröffentlicht), Nachtrag vom 13. Juni 2002, in Kraft seit 1. Januar 2003
-(ABl 2002, 1536), und Nachtrag vom 6. Juni 2003, in Kraft seit 1. August 2003
-(ABl 2003, 756/794)
-GDB 651.3
+(ABl 2002, 1536), Nachtrag vom 6. Juni 2003, in Kraft seit 1. August 2003 (ABl 2003,
+756/794), und Nachtrag vom 22. Juni 2006, in Kraft seit 1. Januar 2007 (ABl 2006,
+1192)
 
-Ausführungsbestimmungen zur interkantonalen Vereinbarung
-über die Fischerei im Vierwaldstättersee
+AB zur Vereinbarung über die Fischerei im Vierwaldstättersee
 
+2
 3
 4
 5
@@ -461,7 +456,9 @@ Ausführungsbestimmungen zur interkantonalen Vereinbarung
 10
 11
 12
+13
 
+GDB 651.3
 Fassung gemäss Nachtrag vom 13. Juni 2002
 Geändert durch Nachtrag vom 13. Juni 2002
 Aufgehoben durch Nachtrag vom 13. Juni 2002
@@ -470,6 +467,7 @@ Geändert durch Nachtrag vom 6. Juni 2003
 Geändert durch Nachtrag vom 6. Juni 2003
 Geändert durch Nachtrag vom 6. Juni 2003
 Geändert durch Nachtrag vom 3. November 1997
+Eingefügt durch Nachtrag vom 22. Juni 2006
 Genehmigt am 7. November 1994
 Vom 15. Dezember 1994
 
