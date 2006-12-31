@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "497.110"
 title: "Dekret über den Schutz von Kulturdenkmälern"
 lang: "de"
-version: "1985-04-15"
-source: "https://www.lexfind.ch/tolv/1783/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/686"
 format: "pdf"
 ---
@@ -279,10 +279,10 @@ Gemeinden
 
 Strafbestimmungen
 
-§ 19
+§ 19 5)
 Wer diesem Dekret oder Verfügungen, die gestützt auf dieses erlassen
-werden, vorsätzlich oder fahrlässig zuwiderhandelt, wird gemäss
-§§ 219 ff. des Baugesetzes 5) mit Haft oder mit Busse bestraft.
+werden, vorsätzlich oder fahrlässig zuwiderhandelt, wird gemäss §§ 160
+ff. des Baugesetzes mit Busse bestraft.
 
 Beschwerde
 
@@ -300,7 +300,11 @@ werden.
 2) Heute: Departement Bildung, Kultur und Sport
 3) Heute: Departement Bildung, Kultur und Sport
 4) Heute: Departement Bildung, Kultur und Sport
-5) Heute: § 162 des Baugesetzes
+5) Fassung
+
+gemäss Ziffer 3 des Dekrets über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 14. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 256).
 6) Heute: Departement Bildung, Kultur und Sport
 
 6
