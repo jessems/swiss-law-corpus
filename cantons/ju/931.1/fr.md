@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "931.1"
 title: "Loi sur l'exploitation des matières premières minérales"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/47649/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8966"
 format: "pdf"
 ---
@@ -255,6 +255,11 @@ civile suffisante.
 
 Si le montant de l'assurance est jugé insuffisant, le Département peut
 en exiger l'augmentation.
+
+4
+
+931.1
+
 Extinction et
 retrait du permis
 de prospection
@@ -263,11 +268,6 @@ ou d'exploration
 Art. 18 1 Les permis de prospection et d'exploration prennent fin :
 a) à leur expiration;
 b) par renonciation.
-
-4
-
-931.1
-
 2
 
 Ils peuvent être retirés par le Gouvernement, sous réserve de recours à
@@ -288,8 +288,7 @@ en dépit d'avertissement, les dispositions de la présente loi, les
 prescriptions de la concession ou les charges spéciales;
 b) quand
 la
-situation financière
-du
+situation financière du
 concessionnaire
 s'est
 considérablement aggravée.
@@ -318,6 +317,11 @@ ou à l'exploitation ultérieure du gisement, ou sont reconnus dangereux
 pour la vie ou la santé, l'Office des eaux et de la protection de la nature
 fixe un délai pour mettre fin à ces actes, réparer ces omissions et écarter
 ces dangers.
+
+5
+
+931.1
+
 Obligation de
 secret
 
@@ -332,11 +336,6 @@ Cette obligation de secret prend fin trois ans après l'expiration du
 permis de prospection ou d'exploration, pour autant qu'une concession
 n'ait pas été accordée pour le même objet; dans tous les cas, l'obligation
 de secret s'éteint trois ans après l'expiration de la concession.
-
-5
-
-931.1
-
 3
 
 L'obligation de secret ne s'étend pas aux constatations faites en ce qui
@@ -375,6 +374,11 @@ bien-fonds d'autrui.
 
 Le permis de prospection ne peut être délivré qu'à des requérants
 remplissant les conditions de l'article 31.
+
+6
+
+931.1
+
 3
 
 La demande du permis de prospection sera présentée, avec les pièces
@@ -391,10 +395,6 @@ par les prospecteurs.
 6
 
 Le propriétaire foncier en cause sera entendu avant l'octroi du permis.
-
-6
-
-931.1
 
 7
 
@@ -437,8 +437,12 @@ Rapports
 Art. 28 Le prospecteur fournira les rapports, bulletins de travail, plans,
 cartes, profils et échantillons de roche exigés par l'Office des eaux et de
 la protection de la nature.
-SECTION 2 : L'exploitation
 
+7
+
+931.1
+
+SECTION 2 : L'exploitation
 Droit du
 concessionnaire
 
@@ -458,11 +462,6 @@ de la matière première minérale désignée par le permis de prospection, il
 peut revendiquer l'octroi d'une concession, pour autant qu'il remplisse les
 autres conditions légales. Le permis de prospection reste en vigueur
 pour les territoires non englobés par l'acte de concession.
-
-7
-
-931.1
-
 2
 
 Si d'autres matières premières minérales que celles recherchées sont
@@ -494,6 +493,11 @@ Les personnes morales doivent avoir leur siège en Suisse pendant
 toute la durée de la concession. Le conseil d'administration sera formé
 dans sa majorité de citoyens suisses domiciliés en Suisse, domicile qu'ils
 devront conserver pendant toute la durée de la concession.
+
+8
+
+931.1
+
 3
 
 Le requérant doit offrir les garanties nécessaires pour assurer un
@@ -515,11 +519,6 @@ c) la preuve qu'une exploitation est justifiée;
 d) la justification d'une assurance en responsabilité civile suffisante;
 e) la justification du financement;
 f) le programme de travail.
-
-8
-
-931.1
-
 2
 
 A la requête sera joint un plan de situation en deux exemplaires (extrait
@@ -552,6 +551,11 @@ relevant du droit public; les droits privés de tiers demeurent réservés.
 Les décisions prises sur les oppositions peuvent être attaquées auprès
 de la Cour administrative, conformément aux dispositions du Code de
 procédure administrative4).
+
+9
+
+931.1
+
 Acte de
 concession
 
@@ -578,11 +582,6 @@ concession
 
 Art. 36 1 La concession est accordée pour la durée maximum de
 cinquante ans.
-
-9
-
-931.1
-
 2
 
 Un droit d'exploitation d'une durée d'au moins trente ans peut être
@@ -605,6 +604,11 @@ d'application
 Art. 38 1 Les dispositions du présent chapitre s'appliquent à la
 prospection, à l'exploration et à l'exploitation de gisements de pétrole et
 de gaz naturel, ainsi qu'à tous les autres hydrocarbures solides, misolides, liquides ou gazeux.
+
+10
+
+931.1
+
 2
 
 Sous la désignation de pétrole, on entend par les dispositions qui
@@ -632,11 +636,6 @@ Sous la désignation d'exploration, on entend les forages et tous les
 travaux s'y rattachant en vue de la recherche de gisements de pétrole ou
 de gaz naturel, ainsi que la détermination de l'étendue et des possibilités
 d'exploitation d'une nappe de pétrole.
-
-10
-
-931.1
-
 3
 
 Sous la désignation d'exploitation, on entend l'extraction du pétrole ou
@@ -669,6 +668,11 @@ concession.
 
 Il devra y avoir dans tous les cas un établissement stable dans le
 canton du Jura.
+
+11
+
+931.1
+
 5
 
 La majorité du capital-actions doit se trouver en mains suisses. Lorsque
@@ -692,6 +696,9 @@ d'exploration et
 du
 concessionnaire
 
+Participation de
+l'Etat
+
 Art. 41 1 Si, par suite des travaux de prospection, d'exploration ou
 d'exploitation, on trouve d'autres matières premières minérales, le
 Département en sera informé sans retard.
@@ -702,14 +709,6 @@ concessionnaires ont droit à l'octroi de la concession pour les autres
 matières minérales découvertes par eux; demeurent réservés les
 gisements de sel et de minéraux propres à la production d'énergie
 atomique.
-
-11
-
-931.1
-
-Participation de
-l'Etat
-
 1
 Art. 42
 Les statuts de la société constituée prévoiront une
@@ -734,6 +733,11 @@ prospection
 Art. 43 1 Le permis de prospection donne le droit d'exécuter des travaux
 prévus à l'article 39, alinéa 1, dans le périmètre d'un territoire déterminé
 (territoire de prospection).
+
+12
+
+931.1
+
 2
 
 Le canton peut être divisé en plusieurs territoires de prospection; pour
@@ -759,18 +763,13 @@ ans. Il peut être prolongé chaque fois de deux ans, sur requête motivée.
 
 La prolongation sera refusée, si le prospecteur a manqué
 intentionnellement à ses obligation ou les a gravement négligées.
-
-12
-
-931.1
-
 3
 
 Le titulaire d'un permis de prospection peut en tout temps renoncer
 entièrement ou partiellement à l'exercice de son droit de prospection. La
 décision de renonciation sera communiquée par écrit au Département.
 La délimitation du territoire non compris dans la renonciation doit être
-approuvée par ce même Département .
+approuvée par ce même Département.
 Octroi du permis
 
 Art. 45 1 Le Département publie la demande de prospection dans le
@@ -789,6 +788,11 @@ prospection, ainsi que de ses moyens financiers.
 
 Le Département communiquera sa décision à chaque requérant, au
 plus tard dans les six mois suivant la fin du délai fixé pour s'annoncer.
+
+13
+
+931.1
+
 Obligations du
 prospecteur
 
@@ -819,11 +823,6 @@ situation en ce qui concerne les eaux souterraines.
 Le prospecteur adressera chaque semestre à l'Office des eaux et de la
 protection de la nature des rapports complets avec indications précises
 sur les travaux effectués et ceux qui sont encore prévus.
-
-13
-
-931.1
-
 Achèvement des
 travaux de
 prospection
@@ -852,6 +851,11 @@ d'exploration
 
 Art. 48 1 Le prospecteur a droit à l'octroi d'un permis d'exploration pour
 un ou plusieurs secteurs du territoire de prospection.
+
+14
+
+931.1
+
 2
 
 Le permis de prospection reste valable pour la partie du territoire non
@@ -884,11 +888,6 @@ plan;
 b) le programme des travaux projetés, avec indications concernant la
 situation, le genre et le but des travaux géologiques et géophysiques
 envisagés, ainsi que le projet de sondage.
-
-14
-
-931.1
-
 Durée du permis
 d'exploration
 
@@ -910,6 +909,11 @@ d'exploration
 Art. 52 1 Le titulaire du permis d'exploration est tenu de déterminer, au
 moyen de sondages profonds et de toutes autres mesures s'y rattachant,
 la présence d'un gisement et la possibilité de l'exploiter.
+
+15
+
+931.1
+
 2
 
 Si le titulaire du permis d'exploration a découvert un gisement de
@@ -945,11 +949,6 @@ d'exploration, avec renseignements détaillés concernant les résultats
 (y compris les sondages), et avec adjonction de plans et profils; ce
 rapport sera présenté dans le mois qui suit l'année de l'exercice en
 cours;
-
-15
-
-931.1
-
 b) un rapport dressé conformément à l'ordonnance sur les forages après
 chaque forage de pétrole ou de gaz naturel;
 c) un rapport final à fournir dans les six mois dès la renonciation à des
@@ -965,6 +964,11 @@ et géophysiques prévus, ainsi que les sondages projetés. Le début et
 la fin de chaque travail, de même que les modifications apportées au
 programme de sondage, doivent immédiatement être signalés au
 Département.
+
+16
+
+931.1
+
 8
 
 L'ordonnance sur les forages contiendra des prescriptions plus
@@ -1006,11 +1010,6 @@ prescriptions légales en vigueur.
 Le territoire d'exploitation doit se trouver dans les limites du territoire
 d'exploration; ses contours et sa superficie sont décrits dans l'acte de
 concession.
-
-16
-
-931.1
-
 Délivrance
 
 Art. 56 1 La concession d'exploitation ne peut être délivrée qu'au titulaire
@@ -1027,6 +1026,11 @@ Art. 57 1 La concession d'exploitation est accordée pour une durée de
 trente ans. La concession peut être renouvelée par le Gouvernement, qui
 a compétence de fixer de nouvelles conditions; l'article 37, alinéa 2, est
 applicable par analogie.
+
+17
+
+931.1
+
 2
 
 La demande de renouvellement sera adressée au Département au plus
@@ -1068,11 +1072,6 @@ La cessation de l'entreprise n'est admissible qu'en cas de renonciation
 
 Le concessionnaire présentera pour chaque année civile, un mois à
 l'avance, un plan d'exploitation.
-
-17
-
-931.1
-
 6
 
 Le concessionnaire fournira chaque année à l'Office des eaux et de la
@@ -1090,6 +1089,11 @@ l'Office des eaux et de la protection de la nature.
 
 Cet Office est autorisé à prendre connaissance des contrôles de
 production.
+
+18
+
+931.1
+
 4
 
 Si des contrôles doivent être effectués par suite de renseignements
@@ -1130,11 +1134,6 @@ antérieur, dans la mesure où l'exige le Département.
 
 Les litiges concernant l'obligation de remise et le montant de l'indemnité
 ressortissent à la Cour administrative.
-
-18
-
-931.1
-
 Renonciation à
 l'utilisation de la
 protection
@@ -1153,6 +1152,10 @@ concessionnaires, ainsi que leurs ayants cause, versent à l'Etat les
 prestations suivantes :
 a) des émoluments administratifs;
 b) des redevances pour la concession;
+
+19
+
+931.1
 c) des redevances pour la production.
 2
 
@@ -1192,11 +1195,6 @@ d'exploration ou concessionnaires ressortissent à la Cour administrative.
 
 Les litiges avec d'autres usufruitiers concernant l'étendue de leurs
 droits sont dévolus aux tribunaux civils.
-
-19
-
-931.1
-
 Recours
 
 Art. 66 Recours peut être formé devant la Cour administrative,
@@ -1209,6 +1207,11 @@ Art. 67 1 Est puni d'amende :
 a) celui qui prospecte sans permis les matières premières minérales;
 b) celui qui, sans être au bénéfice d'une concession, exploite des
 matières premières minérales soumises au droit régalien de l'Etat;
+
+20
+
+931.1
+
 c) celui qui contrevient à son devoir d'information, ou commence à
 monter des installations pour la prospection, l'exploration ou
 l'exploitation, sans être au bénéfice d'un permis de prospection ou
@@ -1218,11 +1221,8 @@ concession, ou néglige de suivre les instructions de l'autorité
 compétente.
 2
 
-Dans les cas graves, ainsi qu'en cas de récidive, une amende jusqu'à
-10 000 francs ou les arrêts seront prononcés. Il y a récidive lorsque celui
-qui a été condamné en vertu de la présente loi se rend coupable d'une
-nouvelle infraction contre cette loi dans un délai de trois ans à dater du
-jour où le jugement a acquis force exécutoire.
+Dans les cas graves, une amende jusqu'à 20 000 francs peut être
+prononcée.7)
 3
 
 Si l'infraction implique la soustraction d'émoluments ou de redevances
@@ -1246,11 +1246,6 @@ Demeure réservé le droit des autorités administratives d'annuler un
 permis ou une concession et, indépendamment de la poursuite pénale,
 d'ordonner la remise en l'état conforme à la loi, ou en l'état existant lors
 de la délivrance du permis ou de la concession.
-
-20
-
-931.1
-
 CHAPITRE VI : Dispositions finales
 Conclusion de
 concordats
@@ -1266,6 +1261,10 @@ Exécution
 
 Art. 69 Le Gouvernement est chargé de l'exécution de la présente loi, et
 il arrête les dispositions d'exécution nécessaires.
+
+21
+
+931.1
 
 Entrée en
 vigueur
@@ -1286,6 +1285,7 @@ Le secrétaire général : Joseph Boinay
 4)
 5)
 6)
+7)
 
 Loi du 4 novembre 1962 sur l'exploitation des matières premières minérales
 (RSB 931.1)
@@ -1293,7 +1293,9 @@ RSJU 752.41
 RS 210
 RSJU 175.1
 RS 220
-er
-1 janvier 1979
+1er janvier 1979
+Nouvelle teneur selon le ch. XXX de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
 
-21
+22
