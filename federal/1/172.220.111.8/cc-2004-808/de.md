@@ -4,27 +4,28 @@ sr: "172.220.111.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/808"
 title: "Verordnung vom 10. Dezember 2004 über eine Lohnzulage für das Bundespersonal im Jahr 2007"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/808/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-808-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/808/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-808-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-172.220.111.8
 Verordnung
-über einmalige Lohnzulagen für das Bundespersonal
-in den Jahren 2005 und 2006
-vom 10. Dezember 2004 (Stand am 17. Januar 2006)
+über eine Lohnzulage für das Bundespersonal
+im Jahr 20071
+
+172.220.111.8
+
+vom 10. Dezember 2004 (Stand am 27. Dezember 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 15 des Bundespersonalgesetzes vom 24. März 20001,
+gestützt auf Artikel 15 des Bundespersonalgesetzes vom 24. März 20002,
 verordnet:
 Art. 1
 
 Anrecht
 
-1 Einmalige unversicherte Zulagen zum Lohn erhalten in den Jahren 2005 und 2006
+1 Eine unversicherte Zulage zum Lohn erhalten im Jahr 2007 die Angestellten:3
 
-die Angestellten:
 a.
 
 der Departemente und der Bundeskanzlei;
@@ -32,7 +33,7 @@ der Departemente und der Bundeskanzlei;
 b.
 
 der Verwaltungseinheiten der dezentralen Bundesverwaltung nach Anhang
-der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19982, mit Ausnahme derjenigen des Eidgenössischen Departements des
+der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19984, mit Ausnahme derjenigen des Eidgenössischen Departements des
 Innern und des Eidgenössischen Instituts für Geistiges Eigentum;
 
 c.
@@ -43,21 +44,50 @@ d.
 
 der Eidgenössischen Gerichte und der Rekurskommissionen.
 
+1bis Amtierenden Magistratspersonen nach dem Bundesgesetz vom 6. Oktober 19895
+
+über Besoldung und berufliche Vorsorge der Magistratspersonen wird die Zulage
+ausgerichtet. Sie gilt nicht als Teuerungszulage im Sinne von Artikel 1 Absatz 2 des
+Bundesgesetzes vom 6. Oktober 1989 über Besoldung und berufliche Vorsorge der
+Magistratspersonen.6
 2 Anrecht auf die Zulage haben:
 
 a.
 
 Angestellte in einem unbefristeten Arbeitsverhältnis, wenn dieses vor dem
 1. Januar des Jahres der Fälligkeit bestand und sie im Zeitpunkt der Ausrichtung der Zulage in ungekündigtem Arbeitsverhältnis stehen oder infolge
-freiwilligem vorzeitigem Altersrücktritt oder Übertritt zu einem andern Arbeitgeber nach Absatz 1 gekündigt haben;
+freiwilligem vorzeitigem Altersrücktritt oder Übertritt zu einem andern
+Arbeitgeber nach Absatz 1 gekündigt haben;
 
+AS 2004 5261
+1
+Fassung gemäss Ziff. I der V vom 15. Dez. 2006, in Kraft bis 31. Dez. 2007
+(AS 2006 5625).
+2
+SR 172.220.1
+3
+Fassung gemäss Ziff. I der V vom 15. Dez. 2006, in Kraft bis 31. Dez. 2007
+(AS 2006 5625).
+4
+SR 172.010.1
+5
+SR 172.121
+6
+Eingefügt durch Ziff. I der V vom 15. Dez. 2006, in Kraft bis 31. Dez. 2007
+(AS 2006 5625).
+
+1
+
+172.220.111.8
 b.
+
+Bundespersonal
 
 Angestellte in einem befristeten Arbeitsverhältnis, wenn dieses vor dem
 1. Januar des Jahres der Fälligkeit bestand und die Frist bis mindestens
 31. Dezember dauert;
 
-c.3 Lernende.
+c.7 Lernende.
 Art. 2
 
 Höhe
@@ -65,28 +95,13 @@ Höhe
 1 Die Höhe der Zulage wird nach den Verhandlungen mit den Personalverbänden
 
 und im Rahmen der vom Parlament für Lohnmassnahmen bewilligten Kredite festgelegt.
-
-AS 2004 5261
-1
-SR 172.220.1
-2
-SR 172.010.1
-3
-Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2006 19).
-
-1
-
-172.220.111.8
-
-Bundespersonal
-
 2 Zur
 
 Bemessung der Zulage werden folgende Leistungen des Arbeitgebers im
 Zeitpunkt der Auszahlung herangezogen:
 a.
 
-der Lohn nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 20014
+der Lohn nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 20018
 (BPV);
 
 b.
@@ -122,8 +137,15 @@ b.
 Angestellte, deren Leistung der Beurteilung B entspricht und deren Lohn
 den Höchstbetrag der Beurteilungsstufe B übersteigt;
 
-c.5 Angestellte, denen bei tieferer Funktionsbewertung der bisherige Lohn
+c.9 Angestellte, denen bei tieferer Funktionsbewertung der bisherige Lohn
 nominal garantiert ist (Besitzstand);
+
+7
+8
+9
+
+2
+
 d.
 
 von ausserhalb der Bundesverwaltung eingetretene Angestellte während der
@@ -141,12 +163,17 @@ g.
 
 wiederbeschäftigte Rentenbezügerinnen und -bezüger;
 
-h.6
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2006 19).
+SR 172.220.111.3
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005 (AS 2006 19).
 
-Angestellte, welche sich zum Auszahlungszeitpunkt im unbezahlten Urlaub
+Lohnzulage für das Bundespersonal im Jahr 2007
+
+172.220.111.8
+
+h.10 Angestellte, welche sich zum Auszahlungszeitpunkt im unbezahlten Urlaub
 befinden, sind grundsätzlich von der Zulage ausgeschlossen. Es liegt im
 Ermessen der Dienststellen Ausnahmen zu gewähren.
-
 Art. 4
 
 Auszahlung
@@ -155,26 +182,11 @@ Auszahlung
 2 Sie wird vom Arbeitgeber ausbezahlt, mit dem die angestellte Person im Zeitpunkt
 der Auszahlung im Arbeitsverhältnis steht.
 
-4
-5
-6
-
-2
-
-SR 172.220.111.3
-Fassung gemäss Ziff. I der V vom 9. Dez. 2005 (AS 2006 19).
-Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2006 19).
-
-Einmalige Lohnzulagen für das Bundespersonal
-in den Jahren 2005 und 2006
-
 Art. 5
-
-172.220.111.8
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 18. Dezember 20027 über die Versicherung der Angestellten
+Die Verordnung vom 18. Dezember 200211 über die Versicherung der Angestellten
 der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA wird wie folgt
 geändert:
 Art. 3
@@ -183,11 +195,17 @@ Art. 6
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. Januar 2005 in Kraft und gilt bis 31. Dezember 2006.
+1 Diese Verordnung tritt am 1. Januar 2005 in Kraft und gilt bis 31. Dezember 2006.
+2 Die Geltungsdauer wird bis 31. Dezember 2007 verlängert.12
 
-7
+10
+11
+12
 
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2006 19).
 SR 172.222.020. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Eingefügt durch Ziff. I der V vom 15. Dez. 2006, in Kraft bis 31. Dez. 2007
+(AS 2006 5625).
 
 3
 
