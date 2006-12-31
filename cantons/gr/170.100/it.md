@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/50199/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50201/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -16,9 +16,11 @@ visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzion
 visto il rapporto della Conferenza dei presidenti del 19 settembre 2005,
 decide:
 I.
-Art.
 
 Elezione e costituzione
+
+Art.
+
 1
 
 Base di ripartizione
@@ -36,6 +38,9 @@ I 120 seggi del Gran Consiglio sono ripartiti tra i circoli nel modo seguente:
 a)
 
 Ripartizione preliminare:
+
+b)
+
 1.
 
 Il totale della popolazione svizzera residente è diviso per 120. Il quoziente arrotondato all'intero
@@ -53,12 +58,9 @@ dalla ripartizione successiva.
 
 L'operazione viene ripetuta fino a quando i circoli rimanenti raggiungono l'ultimo quoziente di ripartizione.
 
-b)
-
 Ripartizione principale:
-Ogni rimanente circolo ottiene tanti seggi quante volte l'ammontare della sua popolazione contiene l'ultimo
-quoziente.
 
+Ogni rimanente circolo ottiene tanti seggi quante volte l'ammontare della sua popolazione contiene l'ultimo quoziente.
 c)
 
 Ripartizione completiva:
@@ -736,9 +738,9 @@ Art.
 
 Competenza
 
-1 Il Gran Consiglio giudica i ricorsi attribuitigli espressamente dalla legge. Alla procedura si applicano per analogia le
+1 5 Il Gran Consiglio giudica i ricorsi attribuitigli espressamente dalla legge. Alla procedura si applicano per analogia le
 
-disposizioni della legge sul Tribunale amministrativo 5 .
+disposizioni della legge sulla giustizia amministrativa.
 2 L'istruttoria compete alla Commissione di giustizia e sicurezza.
 
 Art.
@@ -772,9 +774,11 @@ seconda istanza, nonché sul rimborso delle spese alle parti.
 2 Esso può inoltre infliggere una multa fino a 500 franchi a ricorrenti temerari.
 
 3.
-Art.
 
 RICORSI DI VIGILANZA
+
+Art.
+
 56
 
 Istruzione e presentazione della proposta
@@ -785,9 +789,9 @@ quelli contro i tribunali cantonali dalla Commissione di giustizia e sicurezza.
 2 La commissione istruente procede a tutti i chiarimenti opportuni e sottopone al Gran Consiglio per la successiva
 
 sessione un rapporto e una proposta.
-3 Alla procedura si applicano per analogia le disposizioni della legge sulla procedura nelle pratiche amministrative e
+3
 
-costituzionali 6 .
+6 Alla procedura si applicano per analogia le disposizioni della legge sulla giustizia amministrativa.
 
 4.
 
@@ -1021,11 +1025,13 @@ CSC 320.000
 
 5
 
-CSC 370.100
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3403; entrato in vigore il 1° gen.
+2007
 
 6
 
-CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3403; entrato in vigore il 1° gen.
+2007
 
 7
 
