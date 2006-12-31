@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/119792/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -19,31 +19,35 @@ zum Personalgesetz
 Der Regierungsrat beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1. Die Verordnung gilt auch für die Lehrverhältnisse des Staa- Geltungstes gemäss der Bundesgesetzgebung über die Berufsbildung9 sowie für bereich,
+§ 1. 1 Die Verordnung gilt auch für die Lehrverhältnisse des Staa- Geltungstes gemäss der Bundesgesetzgebung über die Berufsbildung9 sowie für bereich,
 Begriffe
 die Lehrverhältnisse der Berufe der Gesundheitspflege.
-Es werden bezeichnet
-a) als Amt: Ämter, Abteilungen und Betriebe, die einer Direktion des
+2 Es werden bezeichnet
+a. als Amt: Ämter, Abteilungen und Betriebe, die einer Direktion des
 Regierungsrates oder der Staatskanzlei unmittelbar unterstellt sind,
-b) als Gerichte: die dem Obergericht angegliederten Gerichte und die
+b. als Gerichte: die dem Obergericht angegliederten Gerichte und die
 Bezirksgerichte,
-c) als Betriebsangestellte: Angestellte des medizinisch-technischen,
+c. als Betriebsangestellte: Angestellte des medizinisch-technischen,
 handwerklichen, land- und forstwirtschaftlichen, Ökonomie-, Aufseher- und Hausdienstbereiches.
-§ 2. Die Direktionen und die obersten kantonalen Gerichte oder Stellenmit deren Ermächtigung die Ämter, Gerichte und Notariate erlassen beschreibungen
-für die Stellen in ihrem Bereich Stellenbeschreibungen. Diese dienen
-der Umschreibung von Aufgaben, Kompetenzen und Verantwortung
-der Stellen und bilden die Grundlage für die Einreihung sowie für die
-Mitarbeiterbeurteilung.
-Die Stellenbeschreibungen werden regelmässig sowie bei einer Änderung des Aufgabengebietes überprüft. Das Personalamt erlässt Richtlinien über den Inhalt und die Gestaltung der Stellenbeschreibungen.
-Das Obergericht erlässt für seinen Bereich entsprechende Richtlinien.
+§ 2. 1 Die Direktionen und die obersten kantonalen Gerichte Stellenoder mit deren Ermächtigung die Ämter, Gerichte und Notariate beschreibungen
+erlassen für die Stellen in ihrem Bereich Stellenbeschreibungen. Diese
+dienen der Umschreibung von Aufgaben, Kompetenzen und Verantwortung der Stellen und bilden die Grundlage für die Einreihung
+sowie für die Mitarbeiterbeurteilung.
+2 Die Stellenbeschreibungen werden regelmässig sowie bei einer Änderung des Aufgabengebietes überprüft. Das Personalamt erlässt Richtlinien über den Inhalt und die Gestaltung der Stellenbeschreibungen.
+3 Das Obergericht erlässt für seinen Bereich entsprechende Richtlinien.
 
 II. Arbeitsverhältnis
 A. Stellenplan
-§ 3. Der Stellenplan wird in der Regel pro Amt festgesetzt. Er Verwaltung
+§ 3.
 enthält:
-a) Grundsatz,
+
+1. 1. 07 - 55
+
+1
+
+Der Stellenplan wird in der Regel pro Amt festgesetzt. Er Verwaltung
+a. Grundsatz,
 Inhalt
-1. 1. 06 - 51
 
 1
 
@@ -51,49 +55,48 @@ Inhalt
 
 Vollzugsverordnung zum Personalgesetz
 
-a) die Anzahl der Stellen und deren prozentualer Umfang,
-b) die Zuordnung jeder Stelle zu einer Richtposition und Lohnklasse
+a. die Anzahl der Stellen und deren prozentualer Umfang,
+b. die Zuordnung jeder Stelle zu einer Richtposition und Lohnklasse
 gemäss dem Einreihungsplan.
-Der Stellenplan kann weitere Informationen, insbesondere die
+2 Der Stellenplan kann weitere Informationen, insbesondere die
 Richtposition präzisierende Funktionsbezeichnungen, enthalten.
-Die Stellenpläne werden regelmässig überprüft.
-b) Festsetzung
+3 Die Stellenpläne werden regelmässig überprüft.
+b. Festsetzung
 
-§ 4. Die Direktionen sind zuständig zur Festsetzung der Stellenpläne, soweit sich der Regierungsrat dies nicht selber vorbehält.
-Die Direktionen können ihre Ämter ermächtigen, den Stellenplan
-ganz oder teilweise selbstständig festzusetzen oder innerhalb desselben Stellen zu verschieben, umzuwandeln oder die organisatorische
+§ 4. 1 Die Direktionen sind zuständig zur Festsetzung der Stellenpläne, soweit sich der Regierungsrat dies nicht selber vorbehält.
+2 Die Direktionen können ihre Ämter ermächtigen, den Stellenplan ganz oder teilweise selbstständig festzusetzen oder innerhalb desselben Stellen zu verschieben, umzuwandeln oder die organisatorische
 Gliederung zu ändern.
 
-c) Gesamtpunktezahl der
+c. Gesamtpunktezahl der
 Stellen, weitere
 Vorgaben
 
-§ 5. Der Regierungsrat oder die Direktion können eine Gesamtpunktezahl für die Stellen vorgeben, die ohne ihre Genehmigung im
+§ 5. 1 Der Regierungsrat oder die Direktion können eine Gesamtpunktezahl für die Stellen vorgeben, die ohne ihre Genehmigung im
 Durchschnitt über ein Jahr nicht überschritten werden darf. Die Gesamtpunktezahl kann auch nur für einzelne Bereiche festgesetzt werden.
-Die Gesamtpunktezahl entspricht der Summe der Punkte pro
+2 Die Gesamtpunktezahl entspricht der Summe der Punkte pro
 Stelle. Die Punktezahl pro ganze Stelle entspricht deren Einreihungsklasse, bei Klassenrahmen deren oberster Lohnklasse.
-Die Verschiebung von Stellen zwischen Ämtern derselben Direktion bedarf deren Zustimmung. Die Direktionen können neue Stellen
+3 Die Verschiebung von Stellen zwischen Ämtern derselben Direktion bedarf deren Zustimmung. Die Direktionen können neue Stellen
 schaffen, sofern daraus kein finanzieller Mehraufwand entsteht.
 Bewirkt die Schaffung neuer Stellen eine finanzielle Mehrbelastung,
 bedarf es dazu der Genehmigung des Regierungsrates.
-Der Regierungsrat oder die Direktion können weitere Vorgaben
+4 Der Regierungsrat oder die Direktion können weitere Vorgaben
 und Auflagen für Stellenpläne festsetzen.
 
-d) Bearbeitung
+d. Bearbeitung
 der Stellenpläne
 
-§ 6. Die Direktionen gewährleisten gegenüber der Finanzdirektion den Überblick über die Stellenpläne und deren Auslastung.
-Die Direktionen bearbeiten die Stellenpläne mittels des zentralen
+§ 6. 1 Die Direktionen gewährleisten gegenüber der Finanzdirektion den Überblick über die Stellenpläne und deren Auslastung.
+2 Die Direktionen bearbeiten die Stellenpläne mittels des zentralen
 EDV-Programms oder auf dezentralen Personalinformationssystemen. Sie können diese Aufgabe an ihre Ämter delegieren.
-Das Personalamt erlässt Weisungen zur Gestaltung und Bearbeitung der Stellenpläne.
+3 Das Personalamt erlässt Weisungen zur Gestaltung und Bearbeitung der Stellenpläne.
 
-e) Zuständigkeit
+e. Zuständigkeit
 zur Einreihung,
 Verfahren
 
-§ 7. Stellen bis Lohnklasse 23 werden von der zur Festsetzung des
-Stellenplans zuständigen Instanz eingereiht.
-Die Einreihung ist gemäss §§ 8–10 Personalverordnung3 zu begründen und mit den zu ihrer Überprüfung notwendigen Unterlagen,
+§ 7. 1 Stellen bis Lohnklasse 23 werden von der zur Festsetzung
+des Stellenplans zuständigen Instanz eingereiht.
+2 Die Einreihung ist gemäss §§ 8–10 Personalverordnung3 zu begründen und mit den zu ihrer Überprüfung notwendigen Unterlagen,
 insbesondere der Stellenbeschreibung, zu dokumentieren. Das Personalamt berät und unterstützt die zuständigen Instanzen.
 
 2
@@ -102,16 +105,17 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Einreihungen ab Lohnklasse 17 und solche, die durch den Einreihungsplan und die Richtpositionsumschreibungen nicht eindeutig
+3 Einreihungen ab Lohnklasse 17 und solche, die durch den Einreihungsplan und die Richtpositionsumschreibungen nicht eindeutig
 bestimmt sind, sowie Klassenrahmen und Zweifelsfälle sind dem Personalamt vorgängig zur Begutachtung vorzulegen.
-§ 8. Die Direktion regelt die Aufsicht über die Stellenpläne. Sie f) Aufsicht über
+
+§ 8. 1 Die Direktion regelt die Aufsicht über die Stellenpläne. Sie f. Aufsicht über
 erstattet der Finanzdirektion zuhanden des Regierungsrates regel- die Stellenpläne
 mässig Bericht über die Stellenpläne und deren Auslastung.
-Das Personalamt wertet die Berichte zuhanden des Regierungsrates aus. Es überwacht die Einreihungsordnung und Entwicklung der
+2 Das Personalamt wertet die Berichte zuhanden des Regierungsrates aus. Es überwacht die Einreihungsordnung und Entwicklung der
 Personalbestände durch Auswertungen des zentralen Personalinformationssystems und regelmässige Einsichtnahme in die Stellenpläne in
 Zusammenarbeit mit den Direktionen.
-Das Personalamt führt Kontrolle über Vorgaben und Änderungen,
-die der Regierungsrat festsetzt oder genehmigt, sowie über die Verschiebung von Stellen zwischen Direktionen.
+3 Das Personalamt führt Kontrolle über Vorgaben und Änderungen, die der Regierungsrat festsetzt oder genehmigt, sowie über die
+Verschiebung von Stellen zwischen Direktionen.
 § 9. Der Regierungsrat legt einen Sozialstellenplan fest, um die SozialstellenWeiterbeschäftigung oder Wiedereingliederung von Angestellten zu plan
 erleichtern und die Beschäftigung und Eingliederung von Behinderten
 zu fördern.
@@ -121,18 +125,18 @@ Einreihung der Stellen sowie die Aufsicht über die Stellenpläne der
 Rechtspflege.
 
 B. Begründung und Dauer
-§ 11. Die öffentliche Ausschreibung von offenen Stellen erfolgt in Ausschreibung
-der Regel im Amtsblatt.
-Zuständig zur Ausschreibung ist die Anstellungsbehörde oder die
+§ 11. 1 Die öffentliche Ausschreibung von offenen Stellen erfolgt Ausschreibung
+in der Regel im Amtsblatt.
+2 Zuständig zur Ausschreibung ist die Anstellungsbehörde oder die
 von ihr bezeichnete Stelle.
-Die Ausschreibung erfolgt in weiblicher und in männlicher oder in
-geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf
+3 Die Ausschreibung erfolgt in weiblicher und in männlicher oder
+in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf
 die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
-Die Ausschreibung kann insbesondere unterbleiben
-a) wenn die Stelle durch Beförderung oder Versetzung innerhalb der
+4 Die Ausschreibung kann insbesondere unterbleiben
+a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der
 Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 3
 
@@ -140,45 +144,45 @@ Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 
 Vollzugsverordnung zum Personalgesetz
 
-b) in Bereichen, in denen die öffentliche Ausschreibung auf Grund der
+b. in Bereichen, in denen die öffentliche Ausschreibung auf Grund der
 erfahrungsgemäss grossen Fluktuation oder des fehlenden Stellenmarktes einen unverhältnismässigen Aufwand bedeuten würde.
 Anstellungsbehörde
 
-§ 12.21 Die Direktionen sind zuständig für:
-a) die Anstellung und Festsetzung des Lohnes,
-b) die Änderung des Beschäftigungsgrades,
-c) die Versetzung,
-d) die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27
+§ 12.20 1 Die Direktionen sind zuständig für:
+a. die Anstellung und Festsetzung des Lohnes,
+b. die Änderung des Beschäftigungsgrades,
+c. die Versetzung,
+d. die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27
 Personalverordnung3,
-e) den Stufenaufstieg, die Beförderung sowie die Rückstufung,
-f) die Entlassung aus dem Arbeitsverhältnis.
-Der Regierungsrat ist zuständig für die Anstellung und Entlassung,
+e. den Stufenaufstieg, die Beförderung sowie die Rückstufung,
+f. die Entlassung aus dem Arbeitsverhältnis.
+2 Der Regierungsrat ist zuständig für die Anstellung und Entlassung,
 die Festsetzung des Lohnes und die Versetzung der Angestellten ab Lohnklasse 24, die einem Mitglied des Regierungsrates oder der Staatsschreiberin bzw. dem Staatsschreiber direkt unterstellt sind. Die Direktion ist
 zuständig für Änderungen des Beschäftigungsgrades, Beförderungen,
 Stufenaufstieg, Rückstufungen und die Gewährung von Zulagen. Für die
 Staatsschreiberin oder den Staatsschreiber kommen die Befugnisse der
 Direktion der Präsidentin oder dem Präsidenten des Regierungsrates zu.
-Für die Anstellung und Entlassung, die Festsetzung des Lohnes
+3 Für die Anstellung und Entlassung, die Festsetzung des Lohnes
 und die Versetzung von Chefärztinnen und Chefärzten ist die Gesundheitsdirektion zuständig.
-Die Direktionen können ihre Zuständigkeiten gemäss Abs. 1 und 3
+4 Die Direktionen können ihre Zuständigkeiten gemäss Abs. 1 und 3
 ganz oder teilweise an ihre Ämter und Betriebe delegieren.
-Für die Gewährung von Zulagen gemäss §§ 26 Abs. 1 und 27 Personalverordnung3 ist das Einvernehmen mit dem Personalamt erforderlich.
+5 Für die Gewährung von Zulagen gemäss §§ 26 Abs. 1 und 27 Personalverordnung3 ist das Einvernehmen mit dem Personalamt erforderlich.
 
 Anstellung,
 Beginn
 des Arbeitsverhältnisses
 
-§ 13. Die Finanzdirektion und die obersten kantonalen Gerichte
+§ 13. 1 Die Finanzdirektion und die obersten kantonalen Gerichte
 regeln die Einzelheiten der Anstellungsverfügung nach übereinstimmenden Grundsätzen.
-Das Arbeitsverhältnis beginnt am Tage des Eintrittes gemäss Anstellungsverfügung.
+2 Das Arbeitsverhältnis beginnt am Tage des Eintrittes gemäss Anstellungsverfügung.
 
 Fiktives
 Eintrittsdatum
 
-§ 14. Zur Berechnung der Dienstjahre wird für alle Angestellten
-ungeachtet der Zahl der Anstellungen ein fiktives Eintrittsdatum festgesetzt. Dieses entspricht dem Zeitpunkt des Beginns der ersten, für
-die Berechnung der Dienstjahre zu berücksichtigenden Tätigkeit.
-Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den
+§ 14. 1 Zur Berechnung der Dienstjahre wird für alle Angestellten ungeachtet der Zahl der Anstellungen ein fiktives Eintrittsdatum
+festgesetzt. Dieses entspricht dem Zeitpunkt des Beginns der ersten,
+für die Berechnung der Dienstjahre zu berücksichtigenden Tätigkeit.
+2 Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den
 Staatsdienst angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer insgesamt sechs Monate oder 132 Arbeitstage übersteigen, wobei nur die diese Dauer übersteigende Zeit
 zu berücksichtigen ist.
 4
@@ -187,45 +191,46 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Das fiktive Eintrittsdatum wird durch die Anstellungsbehörde festgelegt und angepasst. Für Angestellte mit gleichzeitig mehreren Arbeitsverhältnissen ist diejenige Behörde zuständig, bei der die erste
+3 Das fiktive Eintrittsdatum wird durch die Anstellungsbehörde
+festgelegt und angepasst. Für Angestellte mit gleichzeitig mehreren
+Arbeitsverhältnissen ist diejenige Behörde zuständig, bei der die erste
 Anstellung erfolgt ist.
 
 C. Beendigung
-§ 15. Die Dauer der Kündigungsfrist richtet sich nach dem im Kündigungsfrist,
+§ 15. 1 Die Dauer der Kündigungsfrist richtet sich nach dem im Kündigungsfrist,
 Zeitpunkt der Kündigung laufenden Dienstjahr.
 Freistellung
-Die zur Kündigung zuständige Instanz kann Angestellte in begründeten Fällen während der Kündigungsfrist ohne Einfluss auf die Lohnfortzahlung freistellen. Vorbehalten bleibt die Anrechnung eines
+2 Die zur Kündigung zuständige Instanz kann Angestellte in begründeten Fällen während der Kündigungsfrist ohne Einfluss auf die
+Lohnfortzahlung freistellen. Vorbehalten bleibt die Anrechnung eines
 anderweitig erzielten Verdienstes.
-Die Freistellung ist schriftlich zu verfügen oder zu vereinbaren.
-§ 16. Ein sachlich zureichender Grund besteht namentlich, wenn Sachlich
-mangelhafte Leistungen oder unbefriedigendes Verhalten vorlie- zureichender
+3 Die Freistellung ist schriftlich zu verfügen oder zu vereinbaren.
+§ 16. 1 Ein sachlich zureichender Grund besteht namentlich, wenn Sachlich
+a. mangelhafte Leistungen oder unbefriedigendes Verhalten vorlie- zureichender
 Grund bei
 gen,
 Kündigung
-b) die Stelle aus organisatorischen oder wirtschaftlichen Gründen durch den Staat
+b. die Stelle aus organisatorischen oder wirtschaftlichen Gründen durch den Staat
 aufgehoben wird und eine andere, zumutbare Stelle nicht angeboten werden kann oder abgelehnt wird,
-c)21 die oder der Angestellte aus gesundheitlichen Gründen während
+c.20 die oder der Angestellte aus gesundheitlichen Gründen während
 langer Zeit wiederholt oder dauernd an der Erfüllung der Aufgaben verhindert ist. Die Lohnfortzahlung gemäss § 99 Abs. 2 und
 3 sowie § 108 Abs. 1 darf durch die Kündigung grundsätzlich nicht
 verkürzt werden.
-Vorbehalten bleiben die Bestimmungen der Statuten der Versicherungskasse für das Staatspersonal4 über die Entlassung altershalber.
-Kein sachlich zureichender Grund liegt insbesondere vor, wenn die
-Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
-a)
-
-§ 17.21 Die Abfindung wird festgesetzt durch:
+2 Vorbehalten bleiben die Bestimmungen der Statuten der Versicherungskasse für das Staatspersonal4 über die Entlassung altershalber.
+3 Kein sachlich zureichender Grund liegt insbesondere vor, wenn
+die Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
+§ 17.20 1 Die Abfindung wird festgesetzt durch:
 Abfindung,
 Entschädigung
-a) den Regierungsrat für das von ihm angestellte Personal,
+a. den Regierungsrat für das von ihm angestellte Personal,
 bei nicht
-b) die obersten kantonalen Gerichte für das Personal der Gerichte, gerechtfertigter
-c) die vorgesetzte Direktion im Einvernehmen mit dem Personalamt Kündigung
+b. die obersten kantonalen Gerichte für das Personal der Gerichte, gerechtfertigter
+c. die vorgesetzte Direktion im Einvernehmen mit dem Personalamt Kündigung
 für das übrige Personal.
-Die Abfindung wird als Einmalzahlung mit der Beendigung des
+2 Die Abfindung wird als Einmalzahlung mit der Beendigung des
 Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
 eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 5
 
@@ -233,37 +238,37 @@ eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
 
 Vollzugsverordnung zum Personalgesetz
 
-Wird einer oder einem Angestellten durch die bisherige Arbeitgeberin bzw. den bisherigen Arbeitgeber eine zumutbare neue Anstellung angeboten oder vermittelt, so wird die Abfindung unabhängig
+3 Wird einer oder einem Angestellten durch die bisherige Arbeitgeberin bzw. den bisherigen Arbeitgeber eine zumutbare neue Anstellung angeboten oder vermittelt, so wird die Abfindung unabhängig
 vom bisherigen und neuen Beschäftigungsgrad um das während der
 Abfindungsdauer erzielte Erwerbseinkommen gekürzt.
-In den übrigen Fällen wird die Abfindung um die Hälfte des
+4 In den übrigen Fällen wird die Abfindung um die Hälfte des
 während der Abfindungsdauer erzielten Erwerbseinkommens gekürzt.
-Unterlässt die oder der Angestellte die Information der verfügenden Stelle, so erkundigt sich diese nach Ablauf der Abfindungsdauer
+5 Unterlässt die oder der Angestellte die Information der verfügenden Stelle, so erkundigt sich diese nach Ablauf der Abfindungsdauer
 nach dem erzielten Einkommen und verfügt die Rückforderung.
+
 Kündigung
 im Zusammenhang mit der
 Leistung oder
 dem Verhalten
 
-§ 18.21 Wird eine Kündigung auf Grund mangelnder Leistung
+§ 18.20 1 Wird eine Kündigung auf Grund mangelnder Leistung
 oder unbefriedigenden Verhaltens in Aussicht genommen, ist dies der
 oder dem Angestellten im Rahmen einer Mitarbeiterbeurteilung zu
 eröffnen. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges
 Verfahren gemäss § 19 Abs. 2 PG2 treten. Die Bewährungsfrist beträgt
 ab dem zweiten Dienstjahr in der Regel drei bis sechs Monate; sie wird
 schriftlich angesetzt.
-Nach Ablauf der Bewährungsfrist wird eine Mitarbeiterbeurteilung durchgeführt. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG2 treten.
-Im Einvernehmen mit der Direktion oder dem zuständigen obersten kantonalen Gericht kann in Ausnahmefällen auf das Ansetzen
+2 Nach Ablauf der Bewährungsfrist wird eine Mitarbeiterbeurteilung durchgeführt. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG2 treten.
+3 Im Einvernehmen mit der Direktion oder dem zuständigen obersten kantonalen Gericht kann in Ausnahmefällen auf das Ansetzen
 einer Bewährungsfrist verzichtet werden, insbesondere wenn
-a) feststeht, dass die betroffene Person auch mit angemessenen Förderungsmassnahmen nicht in der Lage sein wird, die Bewährungsfrist zu bestehen,
-b) die betroffene Person nicht gewillt ist, ihre Leistung oder ihr Verhalten während der Bewährungsfrist zu ändern.
-Fällt die Mitarbeiterbeurteilung innerhalb eines Jahres seit Ablauf
-der Bewährungsfrist erneut ungenügend aus, kann nach Klärung des
-Sachverhalts ohne Ansetzen einer neuen Bewährungsfrist gekündigt
-werden.
-Bevor die Kündigung ausgesprochen wird, räumt die Anstellungsbehörde der betroffenen Person Gelegenheit zur schriftlichen Stellungnahme ein. Ergeben sich auf Grund der Anhörung oder anderer
-Umstände erhebliche Zweifel an der Berechtigung der Vorwürfe, trifft
-die zur Kündigung zuständige Instanz von Amtes wegen die erforderlichen Abklärungen.
+a. feststeht, dass die betroffene Person auch mit angemessenen Förderungsmassnahmen nicht in der Lage sein wird, die Bewährungsfrist zu bestehen,
+b. die betroffene Person nicht gewillt ist, ihre Leistung oder ihr Verhalten während der Bewährungsfrist zu ändern.
+4 Fällt die Mitarbeiterbeurteilung innerhalb eines Jahres seit Ablauf der Bewährungsfrist erneut ungenügend aus, kann nach Klärung
+des Sachverhalts ohne Ansetzen einer neuen Bewährungsfrist gekündigt werden.
+5 Bevor die Kündigung ausgesprochen wird, räumt die Anstellungsbehörde der betroffenen Person Gelegenheit zur schriftlichen
+Stellungnahme ein. Ergeben sich auf Grund der Anhörung oder anderer Umstände erhebliche Zweifel an der Berechtigung der Vorwürfe,
+trifft die zur Kündigung zuständige Instanz von Amtes wegen die
+erforderlichen Abklärungen.
 
 6
 
@@ -271,39 +276,38 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-§ 19.21 Dauert eine Dienstaussetzung wegen Krankheit oder Un- Invalidität
-fall länger als drei Monate und ist der Zeitpunkt der Wiederaufnahme
-der Arbeit ungewiss, ist der Direktion oder dem zuständigen obersten
-kantonalen Gericht schriftlich Bericht unter Beilage der bisherigen
-Arztzeugnisse zu erstatten. Die Direktion oder das zuständige oberste
-kantonale Gericht können eine vertrauensärztliche Untersuchung veranlassen.
-Ergibt sich aus dem vertrauensärztlichen Bericht, dass die betroffene Person voraussichtlich die volle Arbeitsfähigkeit in absehbarer
+§ 19.20 1 Dauert eine Dienstaussetzung wegen Krankheit oder Invalidität
+Unfall länger als drei Monate und ist der Zeitpunkt der Wiederaufnahme der Arbeit ungewiss, ist der Direktion oder dem zuständigen
+obersten kantonalen Gericht schriftlich Bericht unter Beilage der
+bisherigen Arztzeugnisse zu erstatten. Die Direktion oder das zuständige oberste kantonale Gericht können eine vertrauensärztliche
+Untersuchung veranlassen.
+2 Ergibt sich aus dem vertrauensärztlichen Bericht, dass die betroffene Person voraussichtlich die volle Arbeitsfähigkeit in absehbarer
 Zeit nicht wieder erlangt, ist das Arbeitsverhältnis je nach dem Grad
 der Invalidität ganz oder teilweise aufzulösen.
-Die Auflösung erfolgt in der Regel auf das Ende des dritten der
+3 Die Auflösung erfolgt in der Regel auf das Ende des dritten der
 Invaliderklärung folgenden Monats. Falls der Invaliderklärung eine
 Dienstaussetzung von mehr als drei Monaten vorausgegangen ist,
 erfolgt die Auflösung auf das Ende des der Invaliderklärung folgenden
 Monats. Die Auflösung ist der betroffenen Person mindestens einen
 vollen Monat im Voraus mitzuteilen.
-Die Dauer der Lohnfortzahlung gemäss § 99 Abs. 2 und 3 sowie
+4 Die Dauer der Lohnfortzahlung gemäss § 99 Abs. 2 und 3 sowie
 § 108 Abs. 1 darf grundsätzlich nicht verkürzt werden.
 
 D. Rechtsschutz
-§ 20. Werden Angestellte im Zusammenhang mit ihrer amtlichen Kostenersatz
+§ 20. 1 Werden Angestellte im Zusammenhang mit ihrer amtlichen Kostenersatz
 Tätigkeit auf dem Rechtsweg belangt oder erweist sich zur Wahrung
 ihrer Rechte gegenüber Dritten die Beschreitung des Rechtsweges als
 notwendig, so übernimmt der Staat mindestens die Kosten des erstinstanzlichen Rechtsschutzes. Die betroffene Person informiert die
 Direktion so rasch als möglich. Ausgenommen sind Auseinandersetzungen um geringfügige Übertretungen, die für Angestellte keine
 nachteiligen dienstlichen Folgen haben.
-In Auseinandersetzungen, bei denen der Staat Gegenpartei ist,
+2 In Auseinandersetzungen, bei denen der Staat Gegenpartei ist,
 bezahlt er angemessenen Ersatz der den Angestellten erwachsenden
 Kosten, wenn diesen keine schuldhafte Pflichtverletzung nachgewiesen wird.
-Ergibt das Verfahren, dass die oder der Angestellte die Amtspflichten vorsätzlich oder grobfahrlässig verletzt hat, kann sie oder er zur
-Rückerstattung der Kosten verpflichtet werden.
-Diese Bestimmungen sind auch nach der Beendigung des Arbeitsverhältnisses anwendbar.
+3 Ergibt das Verfahren, dass die oder der Angestellte die Amtspflichten vorsätzlich oder grobfahrlässig verletzt hat, kann sie oder er
+zur Rückerstattung der Kosten verpflichtet werden.
+4 Diese Bestimmungen sind auch nach der Beendigung des Arbeitsverhältnisses anwendbar.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 7
 
@@ -314,76 +318,77 @@ Vollzugsverordnung zum Personalgesetz
 E. Datenschutz
 Begriffe und
 Grundsätze
-a) Personalakten
+a. Personalakten
 
-§ 21. Personalakten im Sinne dieser Verordnung sind alle Dokumente, die sich mit Angestellten und deren Arbeitsverhältnis befassen.
-Zu den Personalakten gehören insbesondere
-a) der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
-b) Bewerbungsunterlagen,
-c) Akten, die im Rahmen des Anstellungsverfahrens angelegt werden, wie zusätzlich eingeholte Informationen, grafologische Gutachten, andere Eignungsabklärungen, Referenzauskünfte, Aktennotizen über Einstellungsgespräche, Auszüge aus dem Strafregister
+§ 21. 1 Personalakten im Sinne dieser Verordnung sind alle Dokumente, die sich mit Angestellten und deren Arbeitsverhältnis befassen.
+2 Zu den Personalakten gehören insbesondere
+a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
+b. Bewerbungsunterlagen,
+c. Akten, die im Rahmen des Anstellungsverfahrens angelegt werden, wie zusätzlich eingeholte Informationen, grafologische Gutachten, andere Eignungsabklärungen, Referenzauskünfte, Aktennotizen über Einstellungsgespräche, Auszüge aus dem Strafregister
 und Leumundsberichte,
-d) Verfügungen sowie die dazu gehörenden Akten,
-e) Akten über den Lohn und Versicherungen,
-f) Akten über Ferien, Urlaub und andere Dienstaussetzungen sowie
+d. Verfügungen sowie die dazu gehörenden Akten,
+e. Akten über den Lohn und Versicherungen,
+f. Akten über Ferien, Urlaub und andere Dienstaussetzungen sowie
 über Nebenbeschäftigungen und öffentliche Ämter,
-g) Mitarbeiterbeurteilungen im Original,
-h) Akten über Aus- und Weiterbildung sowie Karriereplanung,
-i) ärztliche Zeugnisse und Gutachten,
-j) Korrespondenz zwischen Angestellten und Arbeitgeber,
-k) Akten über besondere Ereignisse und Verfahren.
+g. Mitarbeiterbeurteilungen im Original,
+h. Akten über Aus- und Weiterbildung sowie Karriereplanung,
+i. ärztliche Zeugnisse und Gutachten,
+j. Korrespondenz zwischen Angestellten und Arbeitgeber,
+k. Akten über besondere Ereignisse und Verfahren.
 
-b) Personaldossier
+b. Personaldossier
 
-§ 22. Für alle Angestellten wird ein Personaldossier geführt. Es
+§ 22. 1 Für alle Angestellten wird ein Personaldossier geführt. Es
 umfasst sämtliche Personalakten über diese Person.
-Das Personaldossier kann in ein Haupt- und in Nebendossiers unterteilt werden. Nebendossiers können insbesondere angelegt werden
-für den Lohn, Versicherungen, ärztliche Zeugnisse und Gutachten sowie für bestimmte Ereignisse. Nebendossiers können auch für Daten
+2 Das Personaldossier kann in ein Haupt- und in Nebendossiers
+unterteilt werden. Nebendossiers können insbesondere angelegt werden für den Lohn, Versicherungen, ärztliche Zeugnisse und Gutachten
+sowie für bestimmte Ereignisse. Nebendossiers können auch für Daten
 mehrerer Personen angelegt werden.
-Haupt- und Nebendossiers sind mit einem Inhaltsverzeichnis zu
+3 Haupt- und Nebendossiers sind mit einem Inhaltsverzeichnis zu
 versehen. Das Hauptdossier enthält zudem ein Verzeichnis der Nebendossiers und gibt deren Standort an.
-Ausserhalb dieser Haupt- und Nebendossiers dürfen keine Personalakten geführt werden. Ausgenommen sind Aktennotizen, die
+4 Ausserhalb dieser Haupt- und Nebendossiers dürfen keine Personalakten geführt werden. Ausgenommen sind Aktennotizen, die
 ausschliesslich zum eigenen Gebrauch, als persönliche Arbeitshilfe
 oder Gedächtnisstütze, bestimmt sind und andern Stellen nicht bekannt gegeben werden dürfen. Sie sind zu vernichten, wenn
-a) sie in ihrer ursprünglichen oder einer andern Form zum Hauptoder Nebendossier gegeben werden,
-b) sie ihren Zweck erfüllt oder ihre Aktualität verloren haben,
+a. sie in ihrer ursprünglichen oder einer andern Form zum Hauptoder Nebendossier gegeben werden,
+b. sie ihren Zweck erfüllt oder ihre Aktualität verloren haben,
 8
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-c) der oder die Angestellte die Stelle wechselt,
-d) seit der Erstellung zwei Jahre vergangen sind.
-Grundsätzlich darf niemand sein eigenes Personaldossier führen.
-§ 23. Die Bestimmungen über die Personalakten und Personal- c) Elektronisch
+c. der oder die Angestellte die Stelle wechselt,
+d. seit der Erstellung zwei Jahre vergangen sind.
+5 Grundsätzlich darf niemand sein eigenes Personaldossier führen.
+§ 23. Die Bestimmungen über die Personalakten und Personal- c. Elektronisch
 dossiers sowie über die Beschaffung, Bekanntgabe und Aufbewahrung geführte Datenvon Personendaten gelten auch für elektronisch geführte Datensamm- sammlungen
 lungen.
-§ 24. Die Direktion, das zuständige oberste kantonale Gericht Organisasowie das Notariatsinspektorat bezeichnen für ihren Bereich die zur torische und
+§ 24. 1 Die Direktion, das zuständige oberste kantonale Gericht Organisasowie das Notariatsinspektorat bezeichnen für ihren Bereich die zur torische und
 Führung der Personaldossiers zuständigen Stellen und regeln den Zu- technische
 Massnahmen
 griff. Haupt- und Nebendossiers können durch verschiedene verantwortliche Organe geführt werden.
-Die Personalakten sind vor dem Zugriff, der Einsichtnahme und
+2 Die Personalakten sind vor dem Zugriff, der Einsichtnahme und
 vor Veränderungen durch unbefugte Personen zu schützen, insbesondere, wenn sie zur Bearbeitung von Personalgeschäften durch verschiedene Stellen versandt werden müssen. Sie werden verschlossen
 aufbewahrt.
-§ 25. Referenzen dürfen nur bei den Auskunftsstellen eingeholt Beschaffung von
+§ 25. 1 Referenzen dürfen nur bei den Auskunftsstellen eingeholt Beschaffung von
 Personendaten
 werden, die von der sich bewerbenden Person angegeben werden.
 bei Dritten
-Leumundsberichte, Sicherheitsüberprüfungen, grafologische Gutachten und andere Eignungsabklärungen dürfen nur mit Einwilligung des
-Bewerbers oder der Bewerberin eingeholt oder durchgeführt werden.
-§ 26. Die Direktionen und die obersten kantonalen Gerichte Meldepflichten
+2 Leumundsberichte, Sicherheitsüberprüfungen, grafologische Gutachten und andere Eignungsabklärungen dürfen nur mit Einwilligung
+des Bewerbers oder der Bewerberin eingeholt oder durchgeführt werden.
+§ 26. 1 Die Direktionen und die obersten kantonalen Gerichte Meldepflichten
 geben ihrem Personal diejenigen Daten bekannt, die in Personalinfor- der
 mationssystemen gespeichert sind, und deren Änderung gemeldet Angestellten
 werden muss.
-Die vorgesetzte Stelle leitet die Meldungen den zur Führung der
+2 Die vorgesetzte Stelle leitet die Meldungen den zur Führung der
 Personaldossiers und zur Bearbeitung der Personalinformationssysteme zuständigen Stellen weiter.
 § 27. Anträgen zu Personalgeschäften an die zuständige Stelle Bekanntgabe
 sind die zur Beurteilung notwendigen Personalakten, bei Beförderun- von Personengen insbesondere die entsprechende Mitarbeiterbeurteilung beizulegen. daten
-§ 28. Haupt- und Nebendossiers sind durch die zur Führung Aufbewahrung
+§ 28. 1 Haupt- und Nebendossiers sind durch die zur Führung Aufbewahrung
 zuständige Dienststelle periodisch zu überprüfen. Personalakten, die der Daten
 weder für die Aufgabe der betreffenden Dienststelle noch zur Durchführung des Arbeitsverhältnisses oder zur Erstellung eines Arbeitszeugnisses geeignet und notwendig sind, werden vernichtet. Vorbehalten bleiben die Vorschriften zur Übergabe von Akten an die Archive
 gemäss Archivgesetz6 und Archivverordnung7.
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 9
 
@@ -391,36 +396,37 @@ gemäss Archivgesetz6 und Archivverordnung7.
 
 Vollzugsverordnung zum Personalgesetz
 
-Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr auf Grund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der
+2 Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr auf Grund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der
 Angestellten aus dem Arbeitsverhältnis notwendig oder geeignet sind.
-Die noch notwendigen Unterlagen werden anschliessend während
-einer Dauer von zehn Jahren nach Ablauf des Austrittsjahres verschlossen aufbewahrt. Die zuständige Stelle legt ein Verzeichnis über
-diese Unterlagen an.
-Vorbehalten bleibt die längere Aufbewahrung von Unterlagen mit
-Zustimmung der oder des Angestellten.
+3 Die noch notwendigen Unterlagen werden anschliessend während einer Dauer von zehn Jahren nach Ablauf des Austrittsjahres
+verschlossen aufbewahrt. Die zuständige Stelle legt ein Verzeichnis
+über diese Unterlagen an.
+4 Vorbehalten bleibt die längere Aufbewahrung von Unterlagen
+mit Zustimmung der oder des Angestellten.
+
 Zentrales
 Personalinformationssystem
 
-§ 29.21 Das Personalmanagement- und Lohnabrechnungssystem
+§ 29.20 1 Das Personalmanagement- und Lohnabrechnungssystem
 (PALAS) dient der Lohnverarbeitung, der einheitlichen Anwendung
 des Personalrechts, dem Personalcontrolling, der Personalführung, der
 Erstellung der Personal- und Lohnstatistik und des Geschäftsberichts
 sowie dem Verkehr mit den Sozialversicherungen und der Versicherungskasse für das Staatspersonal.
-In PALAS dürfen folgende Personendaten der Angestellten bearbeitet werden:
-a) Name, Adresse, Telefonnummer, Geburtsdatum und Zivilstand,
-b) Staatsangehörigkeit, Bürgerort und Niederlassungsstatus ausländischer Staatsangehöriger,
-c) Geburtsdatum der Ehegattin, des Ehegatten, der eingetragenen
+2 In PALAS dürfen folgende Personendaten der Angestellten bearbeitet werden:
+a. Name, Adresse, Telefonnummer, Geburtsdatum und Zivilstand,
+b. Staatsangehörigkeit, Bürgerort und Niederlassungsstatus ausländischer Staatsangehöriger,
+c. Geburtsdatum der Ehegattin, des Ehegatten, der eingetragenen
 Partnerin oder des eingetragenen Partners,
-d) die notwendigen Daten zum Verkehr mit den Sozialversicherungsträgern und zur Erhebung der Quellensteuer,
-e) Hinweis auf andere Arbeitsverhältnisse,
-f) für den Bezug von Kinderzulagen: Name, Geburtsdatum und gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der
+d. die notwendigen Daten zum Verkehr mit den Sozialversicherungsträgern und zur Erhebung der Quellensteuer,
+e. Hinweis auf andere Arbeitsverhältnisse,
+f. für den Bezug von Kinderzulagen: Name, Geburtsdatum und gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der
 oder dem die Kinderzulage ausgerichtet wird.
-g) Stellenbeschreibung,
-h) Stellenplan,
-i) Ausbildung und berufliche Laufbahn,
-j) Personalentwicklung und -förderung, insbesondere Aus- und Weiterbildung,
-k) Absenzen und Urlaube,
-l) Bezüge der Angestellten, wie Dienstkleider oder Schlüssel,
+g. Stellenbeschreibung,
+h. Stellenplan,
+i. Ausbildung und berufliche Laufbahn,
+j. Personalentwicklung und -förderung, insbesondere Aus- und Weiterbildung,
+k. Absenzen und Urlaube,
+l. Bezüge der Angestellten, wie Dienstkleider oder Schlüssel,
 
 10
 
@@ -428,34 +434,35 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-m) Bewilligungen, insbesondere für Nebenbeschäftigungen und öffentliche Ämter,
-n) Mitarbeiterbeurteilung,
-o) weitere im Rahmen des Personalcontrollings notwendige Angaben.
-Zusätzlich werden die Daten zum Arbeitsverhältnis und zur Stelle
-bearbeitet, soweit dies für die Zweckbestimmung gemäss Abs. 1 notwendig ist, insbesondere die Daten über Eintritt und Anstellungsdauer, Einreihung und Lohn, Beschäftigungsgrad, Zulagen und Zahlungsmodalitäten.
-Die Direktionen und die obersten kantonalen Gerichte sowie die
+m. Bewilligungen, insbesondere für Nebenbeschäftigungen und öffentliche Ämter,
+n. Mitarbeiterbeurteilung,
+o. weitere im Rahmen des Personalcontrollings notwendige Angaben.
+3 Zusätzlich werden die Daten zum Arbeitsverhältnis und zur
+Stelle bearbeitet, soweit dies für die Zweckbestimmung gemäss Abs. 1
+notwendig ist, insbesondere die Daten über Eintritt und Anstellungsdauer, Einreihung und Lohn, Beschäftigungsgrad, Zulagen und Zahlungsmodalitäten.
+4 Die Direktionen und die obersten kantonalen Gerichte sowie die
 Ämter, Gerichte und Notariate haben nur Zugriff auf die Personendaten ihres Personals. Sie regeln die Zugriffsrechte im Einzelnen.
-§ 30.21 Zur Unterstützung ihres Personalwesens können die obers- Dezentrale
-ten kantonalen Gerichte sowie im Einvernehmen mit dem Personal- Personalamt die Direktionen folgende Daten in dezentralen Informations- informationssysteme
-systemen bearbeiten:
-a) Daten aus PALAS gemäss § 29,
-b) weitere für die Personalführung notwendige Daten, insbesondere
+§ 30.20 1 Zur Unterstützung ihres Personalwesens können die Dezentrale
+obersten kantonalen Gerichte sowie im Einvernehmen mit dem Per- Personalsonalamt die Direktionen folgende Daten in dezentralen Informa- informationssysteme
+tionssystemen bearbeiten:
+a. Daten aus PALAS gemäss § 29,
+b. weitere für die Personalführung notwendige Daten, insbesondere
 für die Zeit- und Leistungserfassung.
-Die Direktionen und die obersten kantonalen Gerichte regeln die
+2 Die Direktionen und die obersten kantonalen Gerichte regeln die
 Zugriffsrechte im Einzelnen.
-Der Regierungsrat setzt die Anforderungen an solche Systeme
+3 Der Regierungsrat setzt die Anforderungen an solche Systeme
 fest, das Personalamt diejenigen an die Schnittstellen zum PALAS.
-§ 31. Bei der Benützung technischer Einrichtungen, wie ins- Benützung
+§ 31. 1 Bei der Benützung technischer Einrichtungen, wie ins- Benützung
 besondere Telefonanlagen sowie EDV-Systemen, dürfen die für den technischer
 dienstlichen Gebrauch geeigneten und erforderlichen Daten aufge- Einrichtungen
 zeichnet werden.
-Daten über die private Benützung dieser Einrichtungen dürfen nur
-zur Gebührenverrechnung erhoben werden.
-Eine Aufzeichnung oder Auswertung der Daten zur Überwachung
+2 Daten über die private Benützung dieser Einrichtungen dürfen
+nur zur Gebührenverrechnung erhoben werden.
+3 Eine Aufzeichnung oder Auswertung der Daten zur Überwachung
 und Kontrolle der Angestellten ist durch organisatorische und technische Massnahmen zu unterbinden.
-Bei begründetem Verdacht auf missbräuchliche private Benützungen können Kontrollen durchgeführt werden.
+4 Bei begründetem Verdacht auf missbräuchliche private Benützungen können Kontrollen durchgeführt werden.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 11
 
@@ -468,30 +475,38 @@ A. Allgemeine Bestimmungen
 Funktionsbereiche,
 Richtpositionsumschreibungen
 
-§ 32. Die Funktionen werden in folgende Bereiche gegliedert:
+1:
+2:
+3:
+4:
+5:
+6:
+
+§ 32. 1 Die Funktionen werden in folgende Bereiche gegliedert:
 Administrative Funktionen,
 Technische und handwerkliche Funktionen,
 Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
 Medizinische, erzieherische und soziale Funktionen sowie Funktionen der Forschung,
-5: Land-, forst- sowie hauswirtschaftliche Funktionen und Funktionen
+Land-, forst- sowie hauswirtschaftliche Funktionen und Funktionen
 des Hausdienstes,
-6: Funktionen der Rechtspflege.
-Das Personalamt ordnet die Funktionen den Funktionsbereichen zu.
-Der Regierungsrat umschreibt die Richtpositionen für die Funktionsbereiche 1 bis 5, die obersten kantonalen Gerichte umschreiben
+Funktionen der Rechtspflege.
+2 Das Personalamt ordnet die Funktionen den Funktionsbereichen
+
+zu.
+3 Der Regierungsrat umschreibt die Richtpositionen für die Funktionsbereiche 1 bis 5, die obersten kantonalen Gerichte umschreiben
 übereinstimmend diejenigen für den Funktionsbereich 6.
 
 Klassenrahmen
 
-§ 33. Die zur Festsetzung des Stellenplans zuständige Instanz
+§ 33. 1 Die zur Festsetzung des Stellenplans zuständige Instanz
 kann ausnahmsweise im Stellenplan für eine Stelle einen Rahmen von
 höchstens drei Einreihungsklassen in höchstens zwei verschiedenen
 Richtpositionen festlegen. Dies gilt namentlich
-a) in Ausbildungsverhältnissen,
-b) für Stellen mit rasch änderndem Arbeitswert, insbesondere Stabsstellen, zur Vermeidung von Stellenplanänderungen in kurzen Abständen,
-c) in Bereichen mit erfahrungsgemäss häufigem Personalwechsel in
+a. in Ausbildungsverhältnissen,
+b. für Stellen mit rasch änderndem Arbeitswert, insbesondere Stabsstellen, zur Vermeidung von Stellenplanänderungen in kurzen Abständen,
+c. in Bereichen mit erfahrungsgemäss häufigem Personalwechsel in
 den Klassen 1 bis 8.
-In den Fällen nach Abs. 1 bestimmt die zur Festsetzung der Stellenpläne zuständige Instanz nach § 10 Personalverordnung3 die jeweilige
-Einreihungsklasse. Deren Neufestsetzung setzt eine entsprechende
+2 In den Fällen nach Abs. 1 bestimmt die zur Festsetzung der Stellenpläne zuständige Instanz nach § 10 Personalverordnung3 die jeweilige Einreihungsklasse. Deren Neufestsetzung setzt eine entsprechende
 Änderung des Arbeitswertes voraus.
 
 Teilzeitbeschäftigte
@@ -503,55 +518,50 @@ Lohnklasse
 
 § 35. Wo diese Verordnung auf Lohnklassen abstellt, ist die persönliche Lohnklasse der Angestellten massgebend, soweit nichts anderes bestimmt ist.
 
-1:
-2:
-3:
-4:
-
 12
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-§ 36. Anfangseinreihungen in den Leistungsstufen der Einrei- Anfangslohn
+§ 36. 1 Anfangseinreihungen in den Leistungsstufen der Einrei- Anfangslohn
 hungsklasse oder in einer Leistungsklasse müssen besonders begründet und in einer Leistungsklasse überdies von der vorgesetzten Direktion oder vom zuständigen obersten kantonalen Gericht genehmigt
 werden.
-Der Regierungsrat und die obersten kantonalen Gerichte können
+2 Der Regierungsrat und die obersten kantonalen Gerichte können
 nach übereinstimmenden Grundsätzen Richtlinien zur Festlegung des
 Anfangslohnes erlassen.
-§ 37. Ordentliche Beförderungstermine sind der 1. Januar und Termine für
+§ 37. 1 Ordentliche Beförderungstermine sind der 1. Januar und Termine für
 Beförderungen,
 der 1. Juli.
 Rückstufungen
-Beförderungen als Anerkennung für den Erwerb eines besondern und Zulagen
+2 Beförderungen als Anerkennung für den Erwerb eines besondern
+und Zulagen
 Fachausweises oder den Abschluss einer beruflichen Weiterbildung,
 an der ein hohes dienstliches Interesse besteht, können ausnahmsweise auch ausserhalb der ordentlichen Termine auf Beginn eines
-Monats vorgenommen werden.21
-Rückstufungen im Sinne der Personalverordnung3 sind unter Berücksichtigung der Kündigungsfrist jederzeit zulässig.21
-Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung3 sind nicht
+Monats vorgenommen werden.20
+3 Rückstufungen im Sinne der Personalverordnung3 sind unter Berücksichtigung der Kündigungsfrist jederzeit zulässig.20
+4 Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung3 sind nicht
 an die Beförderungstermine gebunden.
-§ 38. Der Regierungsrat beschliesst mit dem Voranschlag den Ergänzende
+§ 38. 1 Der Regierungsrat beschliesst mit dem Voranschlag den Ergänzende
 prozentualen Anteil der Lohnsumme für Stufenaufstiege und Beför- Bestimmungen
 derungen.
-Bei der Beförderung in die erste und zweite Leistungsklasse werden zunächst zum bisherigen Lohn drei Prozent des Minimums der
+2 Bei der Beförderung in die erste und zweite Leistungsklasse werden zunächst zum bisherigen Lohn drei Prozent des Minimums der
 Leistungsklasse addiert. Der neue Lohn wird um eine bis drei Stufen
 oberhalb dieses Minimalbetrages festgelegt. In begründeten Fällen
 können die vorgesetzte Direktion oder das zuständige oberste kantonale Gericht mehr als drei Stufen bewilligen.
-Das Verfahren zur Festsetzung des neuen Lohnes gemäss Abs. 2
+3 Das Verfahren zur Festsetzung des neuen Lohnes gemäss Abs. 2
 gilt auch, wenn eine Stelle neu eingereiht wird.
-§ 39. Der Regierungsrat regelt die Lohnabzüge für interne Ver- Interne
+§ 39. 1 Der Regierungsrat regelt die Lohnabzüge für interne Ver- Interne
 Verpflegung,
 pflegung.
 Dienst- und
-Die Abzüge für Dienstwohnungen sowie die Mietzinse für Per- Mietwohnung
+2 Die Abzüge für Dienstwohnungen sowie die Mietzinse für PerMietwohnung
 sonalmietwohnungen werden von den Direktionen auf Grund von
 Richtlinien der Finanzdirektion festgesetzt.
-Mit der Auflösung des Arbeitsverhältnisses haben die Angestellten
-die Dienstwohnung zu verlassen; die vorgesetzte Direktion ist bei der
-Suche nach einer angemessenen Ersatzwohnung behilflich. Vorbehalten bleiben angemessene Übergangslösungen bei Invalidität, Tod oder
-andern besondern Umständen.
-1. 1. 06 - 51
+3 Mit der Auflösung des Arbeitsverhältnisses haben die Angestellten die Dienstwohnung zu verlassen; die vorgesetzte Direktion ist bei
+der Suche nach einer angemessenen Ersatzwohnung behilflich. Vorbehalten bleiben angemessene Übergangslösungen bei Invalidität, Tod
+oder andern besondern Umständen.
+1. 1. 07 - 55
 
 13
 
@@ -560,31 +570,31 @@ andern besondern Umständen.
 Vollzugsverordnung zum Personalgesetz
 
 Lohnauszahlung
-a) Zeitpunkt,
+a. Zeitpunkt,
 Vorschüsse
 
-§ 40. Der Monatslohn wird in der Regel am 25. Tag des Kalendermonats ausbezahlt.
-Vorschüsse dürfen nur für den laufenden Monat und im Falle einer
+§ 40. 1 Der Monatslohn wird in der Regel am 25. Tag des Kalendermonats ausbezahlt.
+2 Vorschüsse dürfen nur für den laufenden Monat und im Falle einer
 Notlage der oder des Angestellten ausbezahlt werden. Der Vorschuss
 muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
 
-b) Zeitpunkt
+b. Zeitpunkt
 des Ein- und
 Austritts
 
-§ 41. Bei Eintritt oder Austritt oder bei Änderung des Arbeitsverhältnisses im Verlaufe eines Monats wird der Lohn nach den zum
+§ 41. 1 Bei Eintritt oder Austritt oder bei Änderung des Arbeitsverhältnisses im Verlaufe eines Monats wird der Lohn nach den zum
 Lohn berechtigenden Tagen einschliesslich der Sonntage berechnet.
-Bei Eintritt zu Beginn einer Woche wird der Lohn vom ersten
+2 Bei Eintritt zu Beginn einer Woche wird der Lohn vom ersten
 Montag an, bei Austritt auf das Ende einer Woche bis und mit dem
 letzten Sonntag ausgerichtet.
-Bei Eintritt am ersten Arbeitstag eines Monats wird der Lohn vom
-ersten Kalendertag dieses Monats an, bei Austritt am letzten Arbeitstag eines Monats bis zum letzten Kalendertag dieses Monats ausgerichtet.
+3 Bei Eintritt am ersten Arbeitstag eines Monats wird der Lohn
+vom ersten Kalendertag dieses Monats an, bei Austritt am letzten Arbeitstag eines Monats bis zum letzten Kalendertag dieses Monats ausgerichtet.
 
 Dienstkleider,
 militärische
 Uniform
 
-§ 42.21 Soweit besondere Dienstkleider notwendig sind, werden
+§ 42.20 Soweit besondere Dienstkleider notwendig sind, werden
 sie unentgeltlich zur Verfügung gestellt. Die Direktionen, die obersten
 kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen
 regeln deren Art, Zuteilung und Verwendungszeit.
@@ -599,11 +609,11 @@ Einmalzulagen
 und andere
 Anreize
 
-§ 44. Eine Zulage gemäss § 26 Abs. 3 Personalverordnung3 kann
+§ 44. 1 Eine Zulage gemäss § 26 Abs. 3 Personalverordnung3 kann
 als Auszeichnung an einzelne Personen oder Gruppen ausgerichtet
 werden. Sie ist bis zu höchstens Fr. 5000 pro Person und Jahr zulässig.
 Sie ist nicht VKS-versichert, jedoch AHV- und steuerpflichtig.
-Voraussetzung der Zulage sind besondere, die Erwartungen übersteigende qualitative oder quantitative Leistungen, wie die umfassende und effiziente Erfüllung des Leistungsauftrages oder von Zielvereinbarungen, die Bewältigung anspruchsvoller und erfolgreicher
+2 Voraussetzung der Zulage sind besondere, die Erwartungen übersteigende qualitative oder quantitative Leistungen, wie die umfassende und effiziente Erfüllung des Leistungsauftrages oder von Zielvereinbarungen, die Bewältigung anspruchsvoller und erfolgreicher
 Projektarbeiten oder ein besonderes Engagement, das zu Leistungssteigerungen führt oder sich positiv auf das Arbeitsklima auswirkt.
 Eine Mitarbeiterbeurteilung ist nicht erforderlich.
 
@@ -613,52 +623,54 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-An Stelle einer Zulage gemäss § 26 Abs. 3 oder 4 der Personalverordnung kann bezahlter Urlaub gewährt oder bis zu einem Wert
+3 An Stelle einer Zulage gemäss § 26 Abs. 3 oder 4 der Personalverordnung kann bezahlter Urlaub gewährt oder bis zu einem Wert
 von Fr. 500 ein Naturalgeschenk ausgerichtet werden. Urlaub ist zu
 gewähren, sofern die oder der Angestellte dies wünscht und der
-Betrieb es zulässt.21
-§ 45. Das Dienstaltersgeschenk wird nach dem Grundlohn zuzüg- Dienstalterslich Teuerungszulage und ständige Zulagen mit Lohncharakter, jedoch geschenk
-a) Bemessung
-ohne Kinderzulage, berechnet.
-Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25
+Betrieb es zulässt.20
+
+§ 45. 1 Das Dienstaltersgeschenk wird nach dem Grundlohn Dienstalterszuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter, geschenk
+a. Bemessung
+jedoch ohne Kinderzulage, berechnet.
+2 Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25
 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des
 Jahresgrundlohnes.17
-§ 46. Bei unterschiedlichem Beschäftigungsgrad richtet sich die b) UnterHöhe des Dienstaltersgeschenkes nach dem durchschnittlichen Be- schiedlicher
+§ 46. 1 Bei unterschiedlichem Beschäftigungsgrad richtet sich die b. UnterHöhe des Dienstaltersgeschenkes nach dem durchschnittlichen Be- schiedlicher
 Beschäftigungsschäftigungsgrad der letzten zehn bzw. fünf Jahre.
-grad, SonderIn besondern Fällen wird das Dienstaltersgeschenk von der Direk- fälle
-tion oder dem dazu ermächtigten Amt im Einvernehmen mit dem
-Personalamt und vom zuständigen obersten kantonalen Gericht festgesetzt.
-Vollbeschäftigte Angestellte, die noch in einer weiteren Funktion
+grad, Sonder2 In besondern Fällen wird das Dienstaltersgeschenk von der fälle
+Direktion oder dem dazu ermächtigten Amt im Einvernehmen mit
+dem Personalamt und vom zuständigen obersten kantonalen Gericht
+festgesetzt.
+3 Vollbeschäftigte Angestellte, die noch in einer weiteren Funktion
 teilzeitbeschäftigt sind, erhalten das Dienstaltersgeschenk nur für die
 Vollbeschäftigung.
-Bestehen mehrere Teilzeitanstellungen, wird das Dienstaltersgeschenk anteilmässig auf die Anstellungen aufgeteilt.21
-§ 47. Der mit Vollendung von 21 Dienstjahren auszurichtende c) Teilbetrag
+4 Bestehen mehrere Teilzeitanstellungen, wird das Dienstaltersgeschenk anteilmässig auf die Anstellungen aufgeteilt.20
+§ 47. 1 Der mit Vollendung von 21 Dienstjahren auszurichtende c. Teilbetrag
 Teilbetrag des nächstfälligen Dienstaltersgeschenkes beträgt
-a) 80%, wenn bis zur Fälligkeit ein Dienstjahr oder weniger fehlt,
-b) 60%, wenn mehr als ein, aber höchstens zwei,
-c) 45%, wenn mehr als zwei, aber höchstens drei,
-d) 30%, wenn mehr als drei, aber höchstens vier Dienstjahre fehlen.
-. . .18
-§ 48. . . .18
-d) Bezug
-Der Urlaub kann in Abschnitte unterteilt oder tageweise oder in als Urlaub
+a. 80%, wenn bis zur Fälligkeit ein Dienstjahr oder weniger fehlt,
+b. 60%, wenn mehr als ein, aber höchstens zwei,
+c. 45%, wenn mehr als zwei, aber höchstens drei,
+d. 30%, wenn mehr als drei, aber höchstens vier Dienstjahre fehlen.
+2 . . .18
+§ 48. 1 . . .18
+d. Bezug
+2 Der Urlaub kann in Abschnitte unterteilt oder tageweise oder in als Urlaub
 anderer geeigneter Form bezogen werden. Er kann bis zwei Jahre nach
 Fälligkeit bezogen werden. Das Amt, Gericht oder Notariat kann
 einen Aufschub bis zu einem weiteren Jahr gewähren.
-Die Dienstzeit während des Urlaubs wird angerechnet, und der
+3 Die Dienstzeit während des Urlaubs wird angerechnet, und der
 Versicherungsschutz bleibt aufrechterhalten.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 15
 
 177.111
-e) Auszahlung
+e. Auszahlung
 
 Vollzugsverordnung zum Personalgesetz
 
-§ 49. Die Auszahlung oder Teilauszahlung des Dienstaltersgeschenkes erfolgt im Monat der Fälligkeit.
-Die oder der Angestellte muss in der Regel bis spätestens drei
+§ 49. 1 Die Auszahlung oder Teilauszahlung des Dienstaltersgeschenkes erfolgt im Monat der Fälligkeit.
+2 Die oder der Angestellte muss in der Regel bis spätestens drei
 Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
 § 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet.
@@ -667,21 +679,21 @@ Auszahlung
 Besondere
 Anwendungsfälle
 
-§ 51. Der 13. Monatslohn wird ausgerichtet auf
-a) Teil-Jahreslöhne gemäss §§ 30–32 Personalverordnung3,
-b) ständigen, wiederkehrenden Zulagen mit Lohncharakter gemäss
+§ 51. 1 Der 13. Monatslohn wird ausgerichtet auf
+a. Teil-Jahreslöhne gemäss §§ 30–32 Personalverordnung3,
+b. ständigen, wiederkehrenden Zulagen mit Lohncharakter gemäss
 §§ 25, 26 Abs. 1 und 2 sowie 27 Personalverordnung3.
-Zulagen gemäss Abs. 1 lit. b werden in 12 gleichmässige Beträge
+2 Zulagen gemäss Abs. 1 lit. b werden in 12 gleichmässige Beträge
 aufgeteilt.
 
 Ausnahmen
 vom Anspruch
 
 § 52. Kein Anspruch auf den 13. Monatslohn besteht auf:
-a) Taggeldern und weiteren Vergütungen gemäss §§ 33–41 Personalverordnung3,
-b) Ersatz von Barauslagen,
-c) Vergütungen für Nacht-, Sonntags- und Schichtdienst,
-d) Kinderzulagen.
+a. Taggeldern und weiteren Vergütungen gemäss §§ 33–41 Personalverordnung3,
+b. Ersatz von Barauslagen,
+c. Vergütungen für Nacht-, Sonntags- und Schichtdienst,
+d. Kinderzulagen.
 
 Sonderfälle
 
@@ -696,12 +708,10 @@ Taggelder,
 Sitzungsgelder,
 Spesen
 
-§ 55.15 Die Taggelder gemäss §§ 34 und 35 sowie 37–39 Personalverordnung3 betragen für eine ganztägige Beanspruchung 1/260 des Jahreslohnes gemäss Erfahrungsstufe 0 der jeweiligen Einreihungsklasse.
-Soweit Gesetz oder Verordnung keine andere Regelung enthalten,
-wird den Kommissionen des Regierungsrates und seiner Direktionen
-sowie der obersten kantonalen Gerichte ein Sitzungsgeld gemäss den
-Ansätzen für die Kommissionen des Kantonsrates ausgerichtet. Darin
-inbegriffen ist die ordentliche Sitzungsvorbereitung.
+§ 55.15 1 Die Taggelder gemäss §§ 34 und 35 sowie 37–39 Personalverordnung3 betragen für eine ganztägige Beanspruchung 1/260 des Jahreslohnes gemäss Erfahrungsstufe 0 der jeweiligen Einreihungsklasse.
+2 Soweit Gesetz oder Verordnung keine andere Regelung enthalten, wird den Kommissionen des Regierungsrates und seiner Direktionen sowie der obersten kantonalen Gerichte ein Sitzungsgeld gemäss
+den Ansätzen für die Kommissionen des Kantonsrates ausgerichtet.
+Darin inbegriffen ist die ordentliche Sitzungsvorbereitung.
 
 16
 
@@ -709,14 +719,15 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Besondere Arbeiten im Auftrag der Kommission werden mit Fr. 70
+3 Besondere Arbeiten im Auftrag der Kommission werden mit Fr. 70
 pro Stunde entschädigt. Die Kommission kann im Einvernehmen mit
 der Direktion oder den obersten kantonalen Gerichten pauschale
 Stundenzahlen pro Aufgabe festlegen sowie für die Bearbeitung besonders anspruchsvoller Aufgaben den Stundenansatz auf höchstens
 das Doppelte erhöhen.
-Die Direktion und das Verwaltungsgericht können für die Übernahme besonderer Funktionen wie Präsidium oder Aktuariat pauschale Jahresentschädigungen bis höchstens Fr. 12 000 vorsehen.
-Den Kommissionen steht der Ersatz der Fahrauslagen vom Wohnort zum Sitzungsort zu.
-Beträgt die voraussichtliche oder tatsächliche Entschädigung der
+4 Die Direktion und das Verwaltungsgericht können für die Übernahme besonderer Funktionen wie Präsidium oder Aktuariat pauschale Jahresentschädigungen bis höchstens Fr. 12 000 vorsehen.
+5 Den Kommissionen steht der Ersatz der Fahrauslagen vom
+Wohnort zum Sitzungsort zu.
+6 Beträgt die voraussichtliche oder tatsächliche Entschädigung der
 Kommissionstätigkeit mindestens 20% der Jahresbesoldung gemäss
 Lohnklasse 18, Erfahrungsstufe 4, gelten die folgenden Bestimmungen
 des Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung3
@@ -726,27 +737,28 @@ IV. Teuerungszulage und Kinderzulagen
 A. Teuerungszulage
 § 56. Die Teuerungszulage wird ausgerichtet auf
 Besondere
-a) Jahreslöhnen oder Teilen davon gemäss §§ 30, 31 und 32 Personal- Anwendungsfälle
+a. Jahreslöhnen oder Teilen davon gemäss §§ 30, 31 und 32 Personal- Anwendungsfälle
 verordnung3,
-b) ständigen, wiederkehrenden Zulagen mit Lohncharakter gemäss
+b. ständigen, wiederkehrenden Zulagen mit Lohncharakter gemäss
 §§ 25, 26 Abs. 1 und 2 und 27 Personalverordnung3,
-c) Taggeldern und Vergütungen gemäss §§ 34 bis 39 Personalverordnung3.
-§ 57. Der Regierungsrat passt periodisch der Teuerung an
+c. Taggeldern und Vergütungen gemäss §§ 34 bis 39 Personalverordnung3.
+§ 57. 1 Der Regierungsrat passt periodisch der Teuerung an
 Periodische
-a)15 die Vergütungen für die Tätigkeit in Kommissionen und Neben- Anpassung,
+a. die Vergütungen für die Tätigkeit in Kommissionen und Neben- Anpassung,
 besondere
 ämtern,
 Vereinbarung,
 Zweifelsfälle
-b) den Ersatz von Barauslagen,
-c) Vergütungen für Nacht-, Sonntags-, Schicht- und Pikettdienst.
-Vorbehalten bleiben ferner Arbeitsverhältnisse, in denen der Lohn
+b. den Ersatz von Barauslagen,
+c. Vergütungen für Nacht-, Sonntags-, Schicht- und Pikettdienst.
+2 Vorbehalten bleiben ferner Arbeitsverhältnisse, in denen der Lohn
 oder die Entschädigung durch besondere Vereinbarung geregelt ist.
-In Zweifelsfällen in Bezug auf den Anspruch oder die Berechnung
-der Teuerungszulage entscheiden beim Personal der Verwaltung die
-Finanzdirektion und beim Personal der Rechtspflege die obersten kantonalen Gerichte.
+3 In Zweifelsfällen in Bezug auf den Anspruch oder die Berechnung der Teuerungszulage entscheiden beim Personal der Verwaltung
+die Finanzdirektion und beim Personal der Rechtspflege die obersten
+kantonalen Gerichte.
+15
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 17
 
@@ -758,14 +770,14 @@ B. Kinderzulagen
 Anspruch,
 Teilzeitbeschäftigung
 
-§ 58. Bei Eintritt oder Austritt im Laufe eines Kalendermonats
+§ 58. 1 Bei Eintritt oder Austritt im Laufe eines Kalendermonats
 wird die Zulage anteilmässig ausgerichtet.
-Bei Lohnkürzung wegen Krankheit, Unfall oder Militärdienst wird
-die Zulage ungekürzt ausgerichtet.
-Angestellte mit einem Beschäftigungsgrad von weniger als 44%
+2 Bei Lohnkürzung wegen Krankheit, Unfall oder Militärdienst
+wird die Zulage ungekürzt ausgerichtet.
+3 Angestellte mit einem Beschäftigungsgrad von weniger als 44%
 erhalten die Zulage im Verhältnis der tatsächlichen zu der für eine
 volle Zulage massgebenden Beschäftigung.
-Lohnzulagen und Vergütungen, die den Beschäftigungsgrad nicht
+4 Lohnzulagen und Vergütungen, die den Beschäftigungsgrad nicht
 verändern, wie namentlich die Vergütung von Überzeit bei Teilzeitbeschäftigten mit einem Beschäftigungsgrad von weniger als 44%,
 bewirken keinen Anspruch auf die Zulage.
 
@@ -773,10 +785,11 @@ Begrenzung
 der Zulage,
 Doppelbezug
 
-§ 59. Die Zulage darf im Monat und im Kalenderjahr pro Kind
+§ 59. 1 Die Zulage darf im Monat und im Kalenderjahr pro Kind
 den Betrag einer vollen Zulage nicht überschreiten.
-Vorbehalten bleiben Fälle erheblicher Schwankungen des Beschäftigungsgrades, für die ein Ausgleich bis auf den Jahresbetrag einer Zulage vorgenommen werden kann.
-Vollbeschäftigte Angestellte, die noch in einer weiteren Funktion
+2 Vorbehalten bleiben Fälle erheblicher Schwankungen des Beschäftigungsgrades, für die ein Ausgleich bis auf den Jahresbetrag einer
+Zulage vorgenommen werden kann.
+3 Vollbeschäftigte Angestellte, die noch in einer weiteren Funktion
 teilzeitbeschäftigt sind, erhalten die Zulage nur für die Vollbeschäftigung.
 
 Auswärts
@@ -796,10 +809,11 @@ Ausbildungsstätte, wie Schule, Lehr- oder Praktikumsbetrieb, beizubringen.
 Nachforderung,
 Rückerstattung
 
-§ 62. Angestellte, welche die ihnen zustehende Zulage nicht oder
-nicht vollständig erhalten haben, können den ihnen zustehenden Betrag rückwirkend auf fünf Jahre nachfordern, gerechnet ab dem Zeitpunkt, da die Forderung bei der Finanzdirektion schriftlich geltend
-gemacht wird.
-Eine zu Unrecht bezogene Zulage ist zurückzuerstatten. In Härtefällen können die Finanzdirektion für Personal der Verwaltung und die
+§ 62. 1 Angestellte, welche die ihnen zustehende Zulage nicht
+oder nicht vollständig erhalten haben, können den ihnen zustehenden
+Betrag rückwirkend auf fünf Jahre nachfordern, gerechnet ab dem
+Zeitpunkt, da die Forderung bei der Finanzdirektion schriftlich geltend gemacht wird.
+2 Eine zu Unrecht bezogene Zulage ist zurückzuerstatten. In Härtefällen können die Finanzdirektion für Personal der Verwaltung und die
 obersten kantonalen Gerichte für Personal der Rechtspflege die Rückerstattung ganz oder teilweise erlassen.
 
 18
@@ -808,43 +822,44 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Der Anspruch auf Rückerstattung verjährt ein Jahr, nachdem die
+3 Der Anspruch auf Rückerstattung verjährt ein Jahr, nachdem die
 Zahlstelle davon Kenntnis erhalten hat, spätestens jedoch fünf Jahre
 seit der unrechtmässigen Zahlung.
-§ 63. Die Zulage wird durch die Zahlstelle festgesetzt, welche den Festsetzung der
+
+§ 63. 1 Die Zulage wird durch die Zahlstelle festgesetzt, welche Festsetzung der
 Zulage, Abzüge,
-Lohn berechnet.
+den Lohn berechnet.
 Zweifelsfälle
-Für die Alters-, Hinterlassenen- und Invalidenversicherung, für die
-Arbeitslosenversicherung sowie für die Versicherungskasse für das
+2 Für die Alters-, Hinterlassenen- und Invalidenversicherung, für
+die Arbeitslosenversicherung sowie für die Versicherungskasse für das
 Staatspersonal bildet die Zulage nicht Bestandteil des anrechenbaren
 Lohnes.
-Die Zulage gilt nach dem Bundesgesetz über die Unfallversicherung10 als Bestandteil des versicherten Lohnes, ohne dass auf ihr eine
+3 Die Zulage gilt nach dem Bundesgesetz über die Unfallversicherung10 als Bestandteil des versicherten Lohnes, ohne dass auf ihr eine
 Prämie erhoben wird.
-Zweifelsfälle über den Anspruch auf die Zulage, über deren Berechnung oder Ausrichtung werden von den gemäss § 53 zuständigen
+4 Zweifelsfälle über den Anspruch auf die Zulage, über deren Berechnung oder Ausrichtung werden von den gemäss § 53 zuständigen
 Instanzen entschieden.
 
 V. Ersatz der dienstlichen Auslagen, Sachschaden
-§ 64. Als Spesen gelten die Auslagen, die den Angestellten in Grundsatz
+§ 64. 1 Als Spesen gelten die Auslagen, die den Angestellten in Grundsatz
 Ausübung ihrer Tätigkeit am Amtssitz oder auf Dienstreisen anfallen.
-Die Angestellten sind verpflichtet, ihre Spesen möglichst tief zu
+2 Die Angestellten sind verpflichtet, ihre Spesen möglichst tief zu
 halten. Aufwendungen, die für die Amtsausführung nicht notwendig
 sind, tragen sie selbst.
-§ 65. Grundsätzlich werden die anfallenden Spesen nach Spesen- Vergütung
+§ 65. 1 Grundsätzlich werden die anfallenden Spesen nach Spesen- Vergütung
 ereignis und gegen Beleg abgerechnet und vergütet.
-Die Direktionen, die obersten kantonalen Gerichte oder die von
+2 Die Direktionen, die obersten kantonalen Gerichte oder die von
 ihnen ermächtigten Amtsstellen können für Angestellte oder Berufsgruppen mit regelmässig anfallenden Spesen Pauschalen festlegen.
 Diese sind bei wesentlichen Änderungen der Verhältnisse, mindestens
-alle vier Jahre, zu überprüfen.21
-§ 66. Im Bereich des Zürcher Verkehrsverbundes können Bil- Fahrtkosten
-lette zweiter Klasse, ausserhalb des Verbundgebietes solche erster a) Öffentliche
+alle vier Jahre, zu überprüfen.20
+§ 66. 1 Im Bereich des Zürcher Verkehrsverbundes können Bil- Fahrtkosten
+lette zweiter Klasse, ausserhalb des Verbundgebietes solche erster a. Öffentliche
 Verkehrsmittel
 Klasse verrechnet werden.
-Wer regelmässig dienstlich öffentliche Verkehrsmittel benützt, erhält die Kosten eines Halbtaxabonnements vergütet. In diesen Fällen
-werden Billette zur halben Taxe entschädigt, in den übrigen Fällen zur
-vollen Taxe.
+2 Wer regelmässig dienstlich öffentliche Verkehrsmittel benützt,
+erhält die Kosten eines Halbtaxabonnements vergütet. In diesen Fällen werden Billette zur halben Taxe entschädigt, in den übrigen Fällen
+zur vollen Taxe.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 19
 
@@ -852,45 +867,46 @@ vollen Taxe.
 
 Vollzugsverordnung zum Personalgesetz
 
-Die Direktion oder das oberste kantonale Gericht können bei
+3 Die Direktion oder das oberste kantonale Gericht können bei
 dienstlichem Interesse Beiträge an weitere Abonnements bewilligen
 oder solche zur Verfügung stellen.
-b) Flugzeuge
 
-§ 67. Bei Benützung von Flugzeugen werden grundsätzlich die
+b. Flugzeuge
+
+§ 67. 1 Bei Benützung von Flugzeugen werden grundsätzlich die
 Kosten der Economy-Klasse entschädigt. Die Vergütung der BusinessKlasse ist in Ausnahmefällen zulässig.
-Es sind die günstigsten Flugverbindungen zu wählen, wobei
+2 Es sind die günstigsten Flugverbindungen zu wählen, wobei
 Rabattvereinbarungen mit Fluggesellschaften zu berücksichtigen sind.
-Die Finanzdirektion informiert über Rabattvereinbarungen und
+3 Die Finanzdirektion informiert über Rabattvereinbarungen und
 erlässt Richtlinien über das Buchen von Flugreisen.
 
-c) Private
+c. Private
 Fahrzeuge
 
-§ 68. Grundsätzlich sind für Dienstreisen öffentliche Verkehrsmittel zu benützen.
-Die Kosten für den Gebrauch eines privaten Fahrzeuges werden
+§ 68. 1 Grundsätzlich sind für Dienstreisen öffentliche Verkehrsmittel zu benützen.
+2 Die Kosten für den Gebrauch eines privaten Fahrzeuges werden
 nur vergütet, wenn durch dessen Benützung eine wesentliche Zeitoder Kostenersparnis erzielt wird oder die Verwendung der öffentlichen Verkehrsmittel unzumutbar ist oder solche nicht zur Verfügung
 stehen.
-Die Kilometerentschädigung beträgt für die Benützung eines
+3 Die Kilometerentschädigung beträgt für die Benützung eines
 Autos:
 60 Rp.
 Motorrades mit Hubraum über 50 cm3: 35 Rp.
 Motorfahrrades und Fahrrades:
 25 Rp.
-Massgebend für die Kilometerentschädigung ist der kürzeste oder
+4 Massgebend für die Kilometerentschädigung ist der kürzeste oder
 schnellste Weg vom Wohnort über die Dienststelle oder direkt nach
 den auswärtigen Arbeitsorten und von dort über die Dienststelle oder
 direkt zurück. Wird das private Fahrzeug täglich für den Arbeitsweg
 benützt, werden nur die zusätzlich zum normalen Arbeitsweg zurückgelegten Kilometer vergütet.
-In besondern Fällen können die Direktion, das zuständige oberste
+5 In besondern Fällen können die Direktion, das zuständige oberste
 kantonale Gericht oder das dazu ermächtigte Amt, Gericht oder Notariat die Kilometerentschädigung pauschal festlegen.
-Schäden an den anlässlich von Dienstreisen verwendeten Privatfahrzeugen und der Bonusverlust in der Haftpflichtversicherung werden nach Massgabe der Bestimmungen der von der Finanzdirektion
+6 Schäden an den anlässlich von Dienstreisen verwendeten Privatfahrzeugen und der Bonusverlust in der Haftpflichtversicherung werden nach Massgabe der Bestimmungen der von der Finanzdirektion
 abgeschlossenen Versicherung gedeckt. Einen Selbstbehalt dieser Versicherung trägt der Arbeitgeber, soweit er Fr. 300 übersteigt.
 
 Verpflegungskosten
 
-§ 69. Ein genereller Anspruch auf Entschädigung der auswärtigen Verpflegung besteht nicht.
-Bei Auslagen für die Verpflegung im Zusammenhang mit dienstlichen Tätigkeiten werden die tatsächlichen Kosten, welche Fr. 15
+§ 69. 1 Ein genereller Anspruch auf Entschädigung der auswärtigen Verpflegung besteht nicht.
+2 Bei Auslagen für die Verpflegung im Zusammenhang mit dienstlichen Tätigkeiten werden die tatsächlichen Kosten, welche Fr. 15
 übersteigen, höchstens aber Fr. 30, vergütet.
 20
 
@@ -898,41 +914,42 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Der Regierungsrat und die obersten kantonalen Gerichte regeln
+3 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 nach übereinstimmenden Grundsätzen die Ausrichtung von Beiträgen
 an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
-Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
-§ 70. Für Übernachtungen werden in der Regel die Ansätze für ÜbernachtungsHotels mittlerer Preislage vergütet. Auf Grund örtlicher Gegebenhei- kosten
+4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
+
+§ 70. 1 Für Übernachtungen werden in der Regel die Ansätze für ÜbernachtungsHotels mittlerer Preislage vergütet. Auf Grund örtlicher Gegebenhei- kosten
 ten können ausnahmsweise die Kosten einer höheren Preiskategorie
 entschädigt werden.
-Vergütet werden die tatsächlichen Hotelkosten einschliesslich
+2 Vergütet werden die tatsächlichen Hotelkosten einschliesslich
 Frühstück, aber ohne Privatauslagen.
 § 71. Bei Dienstreisen werden pro Tag Nebenauslagen pauschal Nebenauslagen
 gemäss folgenden Ansätzen vergütet: Für Abwesenheiten von mehr als
 fünf Stunden: Fr. 5
 acht Stunden: Fr. 10.
-§ 72. Dienstreisen ins Ausland bedürfen der Bewilligung durch Auslandreisen
+§ 72. 1 Dienstreisen ins Ausland bedürfen der Bewilligung durch Auslandreisen
 die Direktion, das zuständige oberste kantonale Gericht oder durch
 die dazu ermächtigten Ämter, Gerichte und Notariate. Den Anträgen
 sind ein detailliertes Programm und eine Kostenberechnung beizulegen.
-Die Vergütungen gemäss §§ 69 und 71 können angemessen erhöht
-werden.
-§ 73. Die Abrechnungen über Spesenvergütungen sind in der Abrechnung
+2 Die Vergütungen gemäss §§ 69 und 71 können angemessen
+erhöht werden.
+§ 73. 1 Die Abrechnungen über Spesenvergütungen sind in der Abrechnung
 Regel am Ende jeden Monats zusammen mit den Belegen und mit
 folgenden Angaben einzureichen:
-a) Ort und Zweck des auswärtigen Aufenthaltes,
-b) Dauer der Dienstreise,
-c) Höhe der vergütungsberechtigten Mehrauslagen für Hauptmahlzeiten,
-d) Nebenauslagen,
-e) Fahrtkosten bzw. Kilometerzahl,
-f) weitere Auslagen, wie Vergütungen für das Übernachten.
-Die oder der Vorgesetzte prüft die Abrechnungen.
-§ 74. Die Direktionen orientieren das Personalamt über Rege- Besondere
+a. Ort und Zweck des auswärtigen Aufenthaltes,
+b. Dauer der Dienstreise,
+c. Höhe der vergütungsberechtigten Mehrauslagen für Hauptmahlzeiten,
+d. Nebenauslagen,
+e. Fahrtkosten bzw. Kilometerzahl,
+f. weitere Auslagen, wie Vergütungen für das Übernachten.
+2 Die oder der Vorgesetzte prüft die Abrechnungen.
+§ 74. 1 Die Direktionen orientieren das Personalamt über Rege- Besondere
 lungen, die sie zum Vollzug der Vorschriften über den Ersatz von Bar- Regelungen
 auslagen erlassen.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 21
 
@@ -940,30 +957,31 @@ auslagen erlassen.
 
 Vollzugsverordnung zum Personalgesetz
 
-Sonderfälle, die durch die vorstehenden Bestimmungen nicht erfasst werden, werden von der Direktion im Einvernehmen mit dem
+2 Sonderfälle, die durch die vorstehenden Bestimmungen nicht erfasst werden, werden von der Direktion im Einvernehmen mit dem
 Personalamt sowie von den obersten kantonalen Gerichten geregelt.
+
 Private
 Benützung
 von Telefon, Fax
 und Computer
 
-§ 75. Die private Benützung von Telekommunikationsmitteln ist
-zu vergüten, soweit sie einen angemessenen Umfang übersteigt.
-Die Direktionen und die obersten kantonalen Gerichte regeln den
-regelmässigen Einzug dieser Taxen und deren Ablieferung an die
+§ 75. 1 Die private Benützung von Telekommunikationsmitteln
+ist zu vergüten, soweit sie einen angemessenen Umfang übersteigt.
+2 Die Direktionen und die obersten kantonalen Gerichte regeln
+den regelmässigen Einzug dieser Taxen und deren Ablieferung an die
 Staatskasse.
-Für die private Benützung von Fotokopierern und Druckern legen
-die Finanzdirektion für das Personal der Verwaltung, die obersten kantonalen Gerichte für das Personal der Rechtspflege Taxen fest.
-Stellen Angestellte ihre privaten Bürogeräte sowie Telefone an
+3 Für die private Benützung von Fotokopierern und Druckern
+legen die Finanzdirektion für das Personal der Verwaltung, die obersten kantonalen Gerichte für das Personal der Rechtspflege Taxen fest.
+4 Stellen Angestellte ihre privaten Bürogeräte sowie Telefone an
 ihrem Wohn- oder Arbeitsort regelmässig zur Verfügung, kann ihnen
 mit Zustimmung der nach Abs. 3 zuständigen Instanz eine Entschädigung oder ein Beitrag an die Anschaffungskosten ausgerichtet werden.
 
 Parkplätze
 
-§ 76. Angestellte, die für das Parkieren ihres privaten Motorfahrzeuges einen Platz innerhalb staatlicher oder vom Staat gemieteter
+§ 76. 1 Angestellte, die für das Parkieren ihres privaten Motorfahrzeuges einen Platz innerhalb staatlicher oder vom Staat gemieteter
 Liegenschaften benützen, haben dafür grundsätzlich eine Gebühr zu
 entrichten.
-Der Regierungsrat und die obersten kantonalen Gerichte regeln
+2 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 die Einzelheiten nach übereinstimmenden Grundsätzen.
 
 Sachschäden
@@ -982,7 +1000,7 @@ gelten der Grundlohn zuzüglich ständige Zulagen mit Lohncharakter.
 A. Ferien
 Ferienanspruch
 
-§ 79.21 Den voll- und teilzeitbeschäftigten Angestellten steht im
+§ 79.20 1 Den voll- und teilzeitbeschäftigten Angestellten steht im
 Kalenderjahr folgender Ferienanspruch zu:
 Bis und mit dem Kalenderjahr, in dem sie das
 20. Altersjahr vollenden, sowie als Lehrling
@@ -1002,37 +1020,35 @@ Vom Beginn des Kalenderjahres an, in dem sie das
 Vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 6 Wochen
-Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur
-Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch wird auf halbe Tage aufgerundet. Für zu viel
+2 Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis
+zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch wird auf halbe Tage aufgerundet. Für zu viel
 bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung
 vorbehalten.
-Bei unbezahltem Urlaub wird der Ferienanspruch für jeden vollen
-Monat der Abwesenheit um einen Zwölftel gekürzt. Bei vollständiger
-Dienstaussetzung wegen Krankheit und Nichtberufsunfalls wird der
-Ferienanspruch nach Ablauf der ersten drei Monate unabhängig vom
-Kalenderjahr für jeden weiteren vollen Monat der Abwesenheit um
-einen Zwölftel gekürzt.
-Sofern Angestellte während sechs zusammenhängender Monate
+3 Bei unbezahltem Urlaub wird der Ferienanspruch für jeden vollen Monat der Abwesenheit um einen Zwölftel gekürzt. Bei vollständiger Dienstaussetzung wegen Krankheit und Nichtberufsunfalls wird
+der Ferienanspruch nach Ablauf der ersten drei Monate unabhängig
+vom Kalenderjahr für jeden weiteren vollen Monat der Abwesenheit
+um einen Zwölftel gekürzt.
+4 Sofern Angestellte während sechs zusammenhängender Monate
 wieder ihr volles Pensum geleistet haben, werden frühere Dienstaussetzungen wegen Krankheit und Unfalls bei einer erneuten Dienstaussetzung für die Ferienkürzung nicht berücksichtigt.
-Für die Kürzung werden ein Bruchteil eines halben Tages auf den
+5 Für die Kürzung werden ein Bruchteil eines halben Tages auf den
 nächsten vollen Tag, ein Bruchteil eines ganzen Tages auf den nächsten
 halben Tag abgerundet. Sind die Ferien im laufenden Jahr bereits
 bezogen, erfolgt der Abzug vom Ferienanspruch des folgenden Jahres.
-§ 80. Der Ferienanspruch von Angestellten im Stundenlohn wird Stundenlohn
-unter Vorbehalt von Abs. 2 tageweise wie folgt berechnet:
-a) bei vier Wochen Ferien im Jahr: ein Ferientag auf 109 Arbeitsstunden,
-b) bei fünf Wochen Ferien im Jahr: ein Ferientag auf 87 Arbeitsstunden,
-c) bei sechs Wochen Ferien im Jahr: ein Ferientag auf 72 Arbeitsstunden.
-Der Ferienanspruch kann grundsätzlich nur für Angestellte im
+§ 80. 1 Der Ferienanspruch von Angestellten im Stundenlohn Stundenlohn
+wird unter Vorbehalt von Abs. 2 tageweise wie folgt berechnet:
+a. bei vier Wochen Ferien im Jahr: ein Ferientag auf 109 Arbeitsstunden,
+b. bei fünf Wochen Ferien im Jahr: ein Ferientag auf 87 Arbeitsstunden,
+c. bei sechs Wochen Ferien im Jahr: ein Ferientag auf 72 Arbeitsstunden.
+2 Der Ferienanspruch kann grundsätzlich nur für Angestellte im
 Stundenlohn mit einer Anstellungsdauer von längstens drei Monaten
 oder einem Beschäftigungsgrad von unter 40% durch einen Zuschlag
 zum Stundenlohn berücksichtigt werden.
-§ 81.21 Die Ferien sind so zu verteilen, dass sich die Angestellten Bezug
+§ 81.20 1 Die Ferien sind so zu verteilen, dass sich die Angestellten Bezug
 ohne Anstellung von Aushilfen gegenseitig vertreten können. Grund- der Ferien
 sätzlich sind zwei Ferienwochen pro Jahr zusammenhängend und im
 laufenden Kalenderjahr zu beziehen.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 23
 
@@ -1040,84 +1056,89 @@ laufenden Kalenderjahr zu beziehen.
 
 Vollzugsverordnung zum Personalgesetz
 
-Ferien, die im laufenden Kalenderjahr aus dienstlichen oder triftigen persönlichen Gründen nicht bezogen werden können, sollen in der
-Regel bis spätestens Mitte des folgenden Kalenderjahres nachbezogen
-werden. Übertragungen sowie der ausnahmsweise Vorbezug von Ferien bedürfen der Bewilligung der vorgesetzten Dienststelle.
+2 Ferien, die im laufenden Kalenderjahr aus dienstlichen oder triftigen persönlichen Gründen nicht bezogen werden können, sollen in
+der Regel bis spätestens Mitte des folgenden Kalenderjahres nachbezogen werden. Übertragungen sowie der ausnahmsweise Vorbezug
+von Ferien bedürfen der Bewilligung der vorgesetzten Dienststelle.
+
 Ruhetage,
 Krankheit,
 Unfall
 
-§ 82. Zusätzliche ganze oder halbe Ruhetage, die in die Ferien
+§ 82. 1 Zusätzliche ganze oder halbe Ruhetage, die in die Ferien
 fallen, werden nachgewährt, sofern es sich nicht um Samstage oder
 Sonntage handelt.
-Krankheits- und Unfalltage während der Ferien, die mit einem
+2 Krankheits- und Unfalltage während der Ferien, die mit einem
 ärztlichen Zeugnis belegt sind, werden nicht als Ferien gerechnet.
 
 Barabgeltung
 der Ferien
 
-§ 83. Nicht bezogene Ferien werden nicht in bar abgegolten. Ausgenommen bleiben
-a) der Ferienanspruch im Austrittsjahr, wenn das Arbeitsverhältnis
+§ 83. 1 Nicht bezogene Ferien werden nicht in bar abgegolten.
+Ausgenommen bleiben
+a. der Ferienanspruch im Austrittsjahr, wenn das Arbeitsverhältnis
 unter Wahrung der Kündigungsfrist aufgelöst wurde, die Ferien
 jedoch aus dienstlichen oder triftigen persönlichen Gründen vor
 Ablauf der Kündigungsfrist nicht mehr bezogen werden konnten,
-b)21 Ferien, die beim Tod der oder des Angestellten noch nicht bezogen sind.
-Die Abgeltung von Ferien bedarf der Bewilligung der Direktion
+b.20 Ferien, die beim Tod der oder des Angestellten noch nicht bezogen sind.
+2 Die Abgeltung von Ferien bedarf der Bewilligung der Direktion
 oder des zuständigen obersten kantonalen Gerichtes.
 
 B. Urlaub, Abordnungen
 Urlaub,
 Allgemeines
 
-§ 84. Wird für familiäre Ereignisse oder persönliche Angelegenheiten Urlaub im Umfang der notwendigen Zeit gewährt, ist die beanspruchte Arbeitszeit möglichst gering zu halten.
-Zur Bestimmung eines nach Arbeitstagen definierten Anspruchs
+§ 84. 1 Wird für familiäre Ereignisse oder persönliche Angelegenheiten Urlaub im Umfang der notwendigen Zeit gewährt, ist die beanspruchte Arbeitszeit möglichst gering zu halten.
+2 Zur Bestimmung eines nach Arbeitstagen definierten Anspruchs
 ist der jeweilige Beschäftigungsgrad massgebend.
-Bei überwiegenden dienstlichen Interessen kann die Gewährung
+3 Bei überwiegenden dienstlichen Interessen kann die Gewährung
 von Urlaub verweigert, oder es können Auflagen gemacht werden.
 
 Bezahlter
 Urlaub
-a) Familiäre
+a. Familiäre
 Ereignisse
 
-§ 85. Die Bestimmungen für Ereignisse im Zusammenhang mit
-Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse, solche im Zusammenhang mit der Ehegattin bzw. dem
-Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und
-den eingetragenen Partner oder die eingetragene Partnerin.21
-Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt, die
-zueinander in einem Verhältnis nach Abs. 1 stehen.
+§ 85. 1 Die Bestimmungen für Ereignisse im Zusammenhang mit
+Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des
+eingetragenen Partners, solche im Zusammenhang mit der Ehegattin
+bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.22
+2 Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt,
+die zueinander in einem Verhältnis nach Abs. 1 stehen.
 
 24
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
+3
 
-Für familiäre Ereignisse wird wie folgt Urlaub gewährt:
+Für familiäre Ereignisse wird wie folgt Urlaub gewährt:22
+
 Ereignis
 
 Urlaub
 
-a) Eigene Hochzeit
+a. Eigene Hochzeit oder Eintragung
+der eigenen Partnerschaft
 
 3 Arbeitstage
 
-b) Hochzeit eines eigenen Kindes,
-von Geschwistern,
-Vater oder Mutter
+b. Hochzeit oder Eintragung der
+Partnerschaft eines eigenen Kindes,
+von Geschwistern, Vater oder Mutter
 
 1 Arbeitstag
 
-c) Geburt eines eigenen Kindes
+c. Geburt eines eigenen Kindes
 
 3 Arbeitstage für den Vater
 
-d) Aufnahme eines Kindes
+d. Aufnahme eines Kindes
 in ein Pflegeverhältnis
 
 2 Arbeitstage für den Vater
 
-e) Krankheit oder Unfall in der Familie
+e. Krankheit oder Unfall in der Familie
 – wenn andere Hilfe fehlt
 
 – bei Familien mit eigenen
@@ -1125,6 +1146,7 @@ Kleinkindern oder Kindern
 im schulpflichtigen Alter
 – wenn ein Familienmitglied
 im Sterben liegt
+f.
 
 die notwendige Zeit,
 höchstens 2 Arbeitstage
@@ -1134,98 +1156,113 @@ höchstens 5 Arbeitstage
 pro Ereignis
 2 Arbeitstage
 
-f) Tod der Ehegattin oder des
-Ehegatten, eines Kindes
-oder der Eltern
+Tod der Ehegattin oder des
+Ehegatten, der eingetragenen
+Partnerin oder des eingetragenen
+Partners, eines Kindes oder der
+Eltern
 
 3 Arbeitstage
 
-g) Tod der Schwiegereltern,
+g. Tod der Schwiegereltern,
 von Schwiegertöchtern, Schwiegersöhnen und Geschwistern
 
 2 Arbeitstage
 
-h) Tod von Grosseltern, Ehegatten
-von Geschwistern, Geschwistern
-der Ehegattin oder des Ehegatten,
-Enkeln, Tanten oder Onkeln
+h. Tod von Grosseltern, Ehegatten
+oder eingetragenen Partnerinnen
+und Partnern von Geschwistern,
+Geschwistern der Ehegattin, des
+Ehegatten, der eingetragenen
+Partnerin oder des eingetragenen
+Partners, Enkeln, Tanten oder
+Onkeln
 
 1 Arbeitstag, im Falle der
 Erledigung von Formalitäten im Zusammenhang
 mit dem Todesfall
 2 Arbeitstage
 
-i) Tod anderer Verwandter
-oder von Dritten
+i.
 
 die notwendige Zeit
 zur Teilnahme an der
 Beerdigung, höchstens
 1 Arbeitstag
 
-1. 1. 06 - 51
+Tod anderer Verwandter
+oder von Dritten
+
+1. 1. 07 - 55
 
 25
 
 177.111
-b) Persönliche
+b. Persönliche
 Angelegenheiten
 
-Vollzugsverordnung zum Personalgesetz
+§ 86.
+gewährt:
 
-§ 86. Für persönliche Angelegenheiten wird wie folgt Urlaub gewährt:
+Vollzugsverordnung zum Personalgesetz
+1
+
+Für persönliche Angelegenheiten wird wie folgt Urlaub
+
 Ereignis
 
 Urlaub
 
-a) Arzt- und Zahnarztkonsultationen
+a. Arzt- und Zahnarztkonsultationen
 
 die notwendige Zeit
 
-b) Stellensuche in gekündigter Stellung
+b. Stellensuche in gekündigter Stellung
 
 die notwendige Zeit,
 höchstens 5 Arbeitstage,
 weitergehende Zeitaufwendungen sind zu
 kompensieren
 
-c) Wohnungs- und Zimmerwechsel
+c. Wohnungs- und Zimmerwechsel
 
 1 Arbeitstag
 
-d) An- und Abmeldung bei Behörden
+d. An- und Abmeldung bei Behörden
 
 die notwendige Zeit
 
+2
+
 Für Vorladungen vor Gericht oder vor eine andere Behörde wird
 bezahlter Urlaub im Umfang der notwendigen Zeit gewährt.
-Zur Erledigung unaufschiebbarer Angelegenheiten können Eltern
+3 Zur Erledigung unaufschiebbarer Angelegenheiten können Eltern
 die notwendige Zeit zur Begleitung ihrer Kinder beanspruchen, bis
 höchstens fünf Arbeitstage pro Kalenderjahr.
-c) Militär,
+c. Militär,
 Zivilschutz
 
-§ 87. Für freiwillige Militärsport- und Gebirgskurse der Armee
+§ 87. 1 Für freiwillige Militärsport- und Gebirgskurse der Armee
 wird bezahlter Urlaub für höchstens vier Kurse während des gesamten
 Arbeitsverhältnisses gewährt.
-Für militärische Marschgruppenanlässe wird die notwendige Zeit
+2 Für militärische Marschgruppenanlässe wird die notwendige Zeit
 gewährt, höchstens vier Tage pro Kalenderjahr.
-Für freiwillige Dienstleistungen im Zivilschutz wird die notwendige Zeit gewährt, pro Kalenderjahr jedoch höchstens 20 Arbeitstage,
+3 Für freiwillige Dienstleistungen im Zivilschutz wird die notwendige Zeit gewährt, pro Kalenderjahr jedoch höchstens 20 Arbeitstage,
 eingeschlossen obligatorische Dienstleistungen.
 
-d) Personalverbände
+d. Personalverbände
 
-§ 88. Vorstandsmitgliedern der Vereinigten Personalverbände
+§ 88. 1 Vorstandsmitgliedern der Vereinigten Personalverbände
 und deren Stellvertretung wird für interne Sitzungen die notwendige
 Zeit gewährt, jedoch höchstens zehn Arbeitstage pro Kalenderjahr.
-Für Sitzungen mit der Verwaltung wird die notwendige Zeit gewährt, für die Teilnahme als Delegierte oder Delegierter an gesamtschweizerischen Tagungen der betreffenden Organisation die notwendige Zeit, jedoch höchstens drei Arbeitstage pro Kalenderjahr.
-Amtsstellen, bei denen Vorstandsmitglieder oder Delegierte im
+2 Für Sitzungen mit der Verwaltung wird die notwendige Zeit gewährt, für die Teilnahme als Delegierte oder Delegierter an gesamtschweizerischen Tagungen der betreffenden Organisation die notwendige Zeit, jedoch höchstens drei Arbeitstage pro Kalenderjahr.
+3 Amtsstellen, bei denen Vorstandsmitglieder oder Delegierte im
 Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei der Arbeitszuteilung die Beanspruchung für die Verbandstätigkeit angemessen.
 
-e) Verschiedene
+e. Verschiedene
 Tätigkeiten
 
-§ 89.21 Für die Teilnahme an Feuerwehrübungen und Kaderkursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub
+§ 89.20 1 Für die Teilnahme an Feuerwehrübungen und Kaderkursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub
 gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in
 Ernstfällen wird die notwendige Zeit gewährt.
 26
@@ -1234,41 +1271,42 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Für ausserschulische Jugendarbeit im Sinne des Obligationenrechts
+2 Für ausserschulische Jugendarbeit im Sinne des Obligationenrechts
 sowie Jugend- und Sportkurse, Schützenmeister- und Jungschützenkurse und Samariterkurse werden gesamthaft höchstens 10 Arbeitstage Urlaub pro Jahr gewährt.
-Für Einsätze im Rahmen des betrieblichen Sanitätsdienstes wird
+3 Für Einsätze im Rahmen des betrieblichen Sanitätsdienstes wird
 die notwendige Zeit bewilligt.
-Funktionärinnen und Funktionären an kulturellen oder sportlichen Anlässen mit kantonaler, eidgenössischer oder internationaler
+4 Funktionärinnen und Funktionären an kulturellen oder sportlichen Anlässen mit kantonaler, eidgenössischer oder internationaler
 Bedeutung wird die notwendige Zeit bewilligt, jedoch höchstens drei
 Arbeitstage pro Kalenderjahr. Für Teilnehmende wird die notwendige
 Zeit, höchstens aber ein Arbeitstag pro Kalenderjahr bewilligt.
-§ 90. Für Einsätze im Rahmen friedenserhaltender Aktionen und f) Humanitäre
+
+§ 90. Für Einsätze im Rahmen friedenserhaltender Aktionen und f. Humanitäre
 Guter Dienste des Bundes sowie des Schweizerischen Katastrophen- Einsätze
 hilfskorps und des IKRK wird die notwendige Zeit gewährt, innerhalb
 von zwei Jahren höchstens vier Monate.
-§ 91. Die Direktionen, das zuständige oberste kantonale Gericht g) Zuständigoder die von ihnen ermächtigten Amtsstellen sind zuständig für die keiten
-Gewährung von bezahltem Urlaub.21
-Die Direktionen, das zuständige oberste kantonale Gericht und
+§ 91. 1 Die Direktionen, das zuständige oberste kantonale Gericht g. Zuständigoder die von ihnen ermächtigten Amtsstellen sind zuständig für die keiten
+Gewährung von bezahltem Urlaub.20
+2 Die Direktionen, das zuständige oberste kantonale Gericht und
 das Notariatsinspektorat können im Einzelfall für weitere Ereignisse,
 wie zur Erholung im Anschluss an eine schwere Krankheit oder einen
-Unfall, sowie in Zweifelsfällen bezahlten Urlaub gewähren.21
-. . .22
-§ 92. Unbezahlter Urlaub ist zu gewähren, wenn die dienstlichen Unbezahlter
+Unfall, sowie in Zweifelsfällen bezahlten Urlaub gewähren.20
+3 . . .21
+§ 92. 1 Unbezahlter Urlaub ist zu gewähren, wenn die dienst- Unbezahlter
 Urlaub
-Verhältnisse es gestatten.
-Die Direktionen, das zuständige oberste kantonale Gericht oder
+lichen Verhältnisse es gestatten.
+2 Die Direktionen, das zuständige oberste kantonale Gericht oder
 die von ihnen ermächtigten Amtsstellen sind zuständig für die Gewährung von unbezahltem Urlaub.
-. . .22
-§ 93. Als Abordnung gilt jede Delegation an eine Veranstaltung, Abordnung
+3 . . .21
+§ 93. 1 Als Abordnung gilt jede Delegation an eine Veranstaltung, Abordnung
 wie an einen Kongress, eine Tagung, an Aus- und Weiterbildungskurse.
-Abordnungen sind formell zu verfügen, ausgenommen solche bis
-zu fünf Arbeitstagen und solche für den Besuch von Kursen der internen Aus- und Weiterbildung.21
-§ 94. Für externe Weiterbildungsveranstaltungen können bezahl- Externe
-Weiterbildungster Urlaub und Beiträge gewährt werden.
+2 Abordnungen sind formell zu verfügen, ausgenommen solche bis
+zu fünf Arbeitstagen und solche für den Besuch von Kursen der internen Aus- und Weiterbildung.20
+§ 94. 1 Für externe Weiterbildungsveranstaltungen können be- Externe
+Weiterbildungszahlter Urlaub und Beiträge gewährt werden.
 
 veranstaltungen
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 27
 
@@ -1276,34 +1314,35 @@ veranstaltungen
 
 Vollzugsverordnung zum Personalgesetz
 
-Besteht an der Weiterbildung ein erhebliches privates Interesse der
-Angestellten, ist ein Rückforderungsvorbehalt vorzusehen für den
+2 Besteht an der Weiterbildung ein erhebliches privates Interesse
+der Angestellten, ist ein Rückforderungsvorbehalt vorzusehen für den
 Fall, dass das Arbeitsverhältnis aus Gründen aufgelöst wird, die bei
 dem oder der Angestellten liegen.
-Der Vorbehalt kann sämtliche Kosten, einschliesslich den Lohn,
+3 Der Vorbehalt kann sämtliche Kosten, einschliesslich den Lohn,
 umfassen und für die Dauer von höchstens vier Jahren seit dem Ende
 der Veranstaltung festgelegt werden.
-Die vollumfängliche Rückforderung der Kosten ist nur innerhalb
+4 Die vollumfängliche Rückforderung der Kosten ist nur innerhalb
 des ersten Jahres zulässig.
+
 Zuständigkeit
 für Abordnungen und
 Beiträge an
 externe Weiterbildungen
 
-§ 95. Für Abordnungen und die Bewilligung von Beiträgen an
+§ 95. 1 Für Abordnungen und die Bewilligung von Beiträgen an
 externe Weiterbildungsveranstaltungen sind die Direktion, das zuständige oberste kantonale Gericht und das Notariatsinspektorat zuständig.
-Sie können die Zuständigkeiten für Abordnungen an die Ämter,
-Gerichte und Notariate übertragen.21
+2 Sie können die Zuständigkeiten für Abordnungen an die Ämter,
+Gerichte und Notariate übertragen.20
 
-C. Elternschaft21
+C. Elternschaft20
 Mutterschaftsurlaub
 
-§ 96.21 Die Angestellte hat Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Kalenderwochen, der frühestens zwei
+§ 96.20 1 Die Angestellte hat Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Kalenderwochen, der frühestens zwei
 Wochen vor dem ärztlich bestimmten Niederkunftstermin beginnt.
 Muss die Angestellte ihre Tätigkeit wegen schwangerschaftsbedingter
 Beschwerden früher niederlegen, werden die letzten zwei Wochen der
 Abwesenheit vor der Niederkunft an den Mutterschaftsurlaub angerechnet.
-Beantragt die Angestellte den Aufschub der Mutterschaftsentschädigung wegen längeren Spitalaufenthalts des neugeborenen Kindes im
+2 Beantragt die Angestellte den Aufschub der Mutterschaftsentschädigung wegen längeren Spitalaufenthalts des neugeborenen Kindes im
 Sinne von Art. 16c Abs. 2 des Bundesgesetzes über den Erwerbsersatz
 für Dienstleistende und bei Mutterschaft, verschiebt sich der Beginn
 des bezahlten Mutterschaftsurlaubes entsprechend. Hat die Angestellte
@@ -1311,9 +1350,9 @@ ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten
 oder war sie die letzten zwei Wochen vor der Niederkunft wegen
 schwangerschaftsbedingter Beschwerden abwesend, wird diese Zeit an
 den Mutterschaftsurlaub angerechnet.
-Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf
+3 Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
-Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
+4 Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
 28
 
@@ -1321,31 +1360,32 @@ Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
 Vollzugsverordnung zum Personalgesetz
 
-Der Vater hat im 1. Lebensjahr des Kindes Anspruch auf einen
+5 Der Vater hat im 1. Lebensjahr des Kindes Anspruch auf einen
 Monat unbezahlten Urlaub. Beim Festlegen des Zeitpunkts und der
 Aufteilung des unbezahlten Urlaubs ist auf die betrieblichen Bedürfnisse Rücksicht zu nehmen.
-§ 97. Der Staat darf das Arbeitsverhältnis während der Schwan- Kündigungsgerschaft von Angestellten und in den 16 Wochen nach der Nieder- schutz,
+
+§ 97. 1 Der Staat darf das Arbeitsverhältnis während der Schwan- Kündigungsgerschaft von Angestellten und in den 16 Wochen nach der Nieder- schutz,
 kunft nicht kündigen. Die Kündigung während der Probezeit aus an- besondere
 Verhältnisse
 dern Gründen bleibt vorbehalten.
-Bei befristeten Arbeitsverhältnissen besteht der Anspruch auf
+2 Bei befristeten Arbeitsverhältnissen besteht der Anspruch auf
 Urlaub bis zum vereinbarten Austrittsdatum, sofern die Anstellungsbehörde nachweist, dass keine Fortsetzung des Arbeitsverhältnisses
 vorgesehen war.
-Für weitere Dienstaussetzungen gelten die Bestimmungen über
+3 Für weitere Dienstaussetzungen gelten die Bestimmungen über
 Krankheit. Ergänzend ist für den Schutz der Schwangeren und Mütter
 das Arbeitsgesetz sinngemäss anwendbar.
-Für besondere Verhältnisse im Einzelfall kann die Direktion im
+4 Für besondere Verhältnisse im Einzelfall kann die Direktion im
 Einvernehmen mit dem Personalamt oder das zuständige oberste kantonale Gericht eine angemessene Lösung treffen.
-§ 98.21 Bei der Begründung eines Pflegekind-Verhältnisses im Urlaub bei BeHinblick auf eine spätere Adoption wird § 96 sinngemäss angewendet. gründung eines
+§ 98.20 Bei der Begründung eines Pflegekind-Verhältnisses im Urlaub bei BeHinblick auf eine spätere Adoption wird § 96 sinngemäss angewendet. gründung eines
 Die Direktion, das zuständige oberste kantonale Gericht oder das PflegekindVerhältnisses
 Notariatsinspektorat legen den Urlaub der Elternteile im Einzelfall
 fest.
 D. Krankheit und Unfall
 1. Allgemeine Bestimmungen
-§ 99. Dienstaussetzungen wegen Krankheit und Unfalls im Sinne Lohndes Bundesgesetzes über die Unfallversicherung10 werden hinsichtlich fortzahlung
-der Lohnzahlung gleich behandelt.
-Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie
-folgt ausgerichtet:21
+§ 99. 1 Dienstaussetzungen wegen Krankheit und Unfalls im LohnSinne des Bundesgesetzes über die Unfallversicherung10 werden hin- fortzahlung
+sichtlich der Lohnzahlung gleich behandelt.
+2 Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie
+folgt ausgerichtet:20
 100%
 
 anschliessend 75%
@@ -1356,9 +1396,10 @@ im ersten Dienstjahr
 im zweiten Dienstjahr
 6 Monate
 6 Monate
-Vom dritten Dienstjahr an besteht Anspruch auf vollen Lohn während längstens zwölf Monaten.21
+3 Vom dritten Dienstjahr an besteht Anspruch auf vollen Lohn
+während längstens zwölf Monaten.20
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 29
 
@@ -1366,43 +1407,46 @@ Vom dritten Dienstjahr an besteht Anspruch auf vollen Lohn während längstens z
 
 Vollzugsverordnung zum Personalgesetz
 
-Besteht nach Ablauf der ordentlichen Lohnfortzahlung begründete Aussicht, dass die oder der Angestellte in absehbarer Zeit wieder
+4 Besteht nach Ablauf der ordentlichen Lohnfortzahlung begründete Aussicht, dass die oder der Angestellte in absehbarer Zeit wieder
 arbeitsfähig wird, oder ist die Wiederaufnahme der Arbeit oder die
 Auflösung des Arbeitsverhältnisses wegen Invalidität noch ungewiss,
 bewilligt die Direktion oder das zuständige oberste kantonale Gericht
 in der Regel die Weiterausrichtung von höchstens 75% des Lohnes bis
-zu einer gesamten Lohnfortzahlungsdauer von längstens zwei Jahren.21
-Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
+zu einer gesamten Lohnfortzahlungsdauer von längstens zwei Jahren.20
+5 Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
+
 Arztzeugnisse
 
-§ 100. Kranke oder verunfallte Angestellte haben ihre Vorgesetzten über ihre Dienstverhinderung so rasch als möglich zu verständigen
-und für eine Dienstaussetzung von mehr als einer Woche Dauer innert
-angemessener Frist ein ärztliches Zeugnis einzusenden. Die Vorgesetzten können auch für Dienstaussetzungen von weniger als einer Woche
-ein ärztliches Zeugnis verlangen.
-Dauert die Dienstaussetzung länger als einen Monat, sind in der
+§ 100. 1 Kranke oder verunfallte Angestellte haben ihre Vorgesetzten über ihre Dienstverhinderung so rasch als möglich zu verständigen und für eine Dienstaussetzung von mehr als einer Woche
+Dauer innert angemessener Frist ein ärztliches Zeugnis einzusenden.
+Die Vorgesetzten können auch für Dienstaussetzungen von weniger
+als einer Woche ein ärztliches Zeugnis verlangen.
+2 Dauert die Dienstaussetzung länger als einen Monat, sind in der
 Regel jeweils zu Beginn der folgenden Monate weitere ärztliche Zeugnisse einzureichen. Die Vorgesetzten halten Kontakt mit dem oder der
 kranken oder verunfallten Angestellten.
-Meldungen über die Dienstaussetzung von Notarinnen und Notaren sind dem Notariatsinspektorat zu erstatten.
+3 Meldungen über die Dienstaussetzung von Notarinnen und Notaren sind dem Notariatsinspektorat zu erstatten.
 
 Wiederholte
 Dienstaussetzungen,
 Teilarbeitsfähigkeit
 
-§ 101. Sofern Angestellte während sechs zusammenhängender
+§ 101. 1 Sofern Angestellte während sechs zusammenhängender
 Monate wieder ihr volles Pensum geleistet haben, werden frühere
 Dienstaussetzungen wegen Krankheit und Unfalls bei einer erneuten
 Dienstaussetzung für die Lohnzahlung nicht berücksichtigt.
-Dienstaussetzungen, die weniger als sechs Monate auseinander
+2 Dienstaussetzungen, die weniger als sechs Monate auseinander
 liegen, werden gesamthaft angerechnet, in der Regel jedoch längstens
 bis anderthalb Jahre vor der neuen Dienstaussetzung zurück.
-Werden Angestellte, die nach Ablauf der Lohnzahlung bei Krankheit oder Unfall wieder vollständig arbeitsfähig waren, erneut teilweise arbeitsunfähig, wird ihnen der volle Lohn während längstens
+3 Werden Angestellte, die nach Ablauf der Lohnzahlung bei
+Krankheit oder Unfall wieder vollständig arbeitsfähig waren, erneut
+teilweise arbeitsunfähig, wird ihnen der volle Lohn während längstens
 drei Monaten weiter ausgerichtet. Vorbehalten bleibt die Anrechnung
-allfälliger Taggelder.21
+allfälliger Taggelder.20
 
 Unfallversicherung
 
-§ 102. Die Versicherungsverträge für die obligatorische Unfallversicherung der nicht bei der SUVA versicherten Angestellten werden von der Finanzdirektion abgeschlossen.
-Der Staat übernimmt die Hälfte der Prämien für die Nichtberufsunfallversicherung.
+§ 102. 1 Die Versicherungsverträge für die obligatorische Unfallversicherung der nicht bei der SUVA versicherten Angestellten werden von der Finanzdirektion abgeschlossen.
+2 Der Staat übernimmt die Hälfte der Prämien für die Nichtberufsunfallversicherung.
 
 30
 
@@ -1410,37 +1454,41 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Die Finanzdirektion regelt mit einem Kollektiv-Versicherungsvertrag zusätzliche Leistungen zum Obligatorium. Der Beitritt zu
+3 Die Finanzdirektion regelt mit einem Kollektiv-Versicherungsvertrag zusätzliche Leistungen zum Obligatorium. Der Beitritt zu
 dieser Versicherung ist freiwillig. Die Prämien werden von den Angestellten getragen.
-Die Betreuung der Unfallversicherung, insbesondere der Verkehr
+4 Die Betreuung der Unfallversicherung, insbesondere der Verkehr
 mit dem Versicherungsträger, die Koordination mit den Direktionen
 und den obersten kantonalen Gerichten sowie die allgemeine Information des Personals, obliegt der Finanzdirektion.
-Die Finanzdirektion regelt besondere Verhältnisse in Bezug auf
+5 Die Finanzdirektion regelt besondere Verhältnisse in Bezug auf
 einzelne Personalgruppen, Ämter oder Gerichte nach Massgabe des
 Bundesrechts im Einvernehmen mit der Direktion oder den obersten
 kantonalen Gerichten.
-Die der SUVA unterstellten Ämter verkehren mit dieser direkt,
+6 Die der SUVA unterstellten Ämter verkehren mit dieser direkt,
 nehmen aber in grundsätzlichen Fragen Rücksprache mit der Finanzdirektion.
-Die Ämter und Gerichte übergeben neu eintretenden Angestellten
-die Wegleitung zur Unfallversicherung und informieren sie, ob sie für
-Nichtberufsunfall versichert sind. Die aus dem Arbeitsverhältnis oder
-der Nichtberufsunfallversicherung ausscheidenden Angestellten informieren sie schriftlich über die notwendige Meldung an ihren Krankenversicherer.
-Die Ämter und Gerichte sorgen für die korrekte Meldung der
+7 Die Ämter und Gerichte übergeben neu eintretenden Angestellten die Wegleitung zur Unfallversicherung und informieren sie, ob sie
+für Nichtberufsunfall versichert sind. Die aus dem Arbeitsverhältnis
+oder der Nichtberufsunfallversicherung ausscheidenden Angestellten
+informieren sie schriftlich über die notwendige Meldung an ihren
+Krankenversicherer.
+8 Die Ämter und Gerichte sorgen für die korrekte Meldung der
 Unfälle und die Weiterleitung des Unfallscheins an die Versicherungsträger.
-§ 103. Der Lohn kann gekürzt werden, wenn die Arbeitsunfähig- Vordienstliche
+
+§ 103. 1 Der Lohn kann gekürzt werden, wenn die Arbeitsunfähig- Vordienstliche
 keit ganz oder teilweise auf Krankheiten oder Unfallfolgen zurück- Krankheit,
 geht, die beim Diensteintritt bereits bestanden haben, ebenso, wenn Selbstverschulden
 der Unfall oder eine Krankheit von der betroffenen Person absichtlich
 oder grobfahrlässig herbeigeführt worden oder die Folge einer ausserberuflich bewusst eingegangenen, besonderen Gefährdung ist.
-In solchen Fällen setzt die Direktion im Einvernehmen mit dem Personalamt oder das zuständige oberste kantonale Gericht den Lohn fest.
-Bei Nichtberufsunfällen, die wegen groben Selbstverschuldens
+2 In solchen Fällen setzt die Direktion im Einvernehmen mit dem
+Personalamt oder das zuständige oberste kantonale Gericht den Lohn
+fest.
+3 Bei Nichtberufsunfällen, die wegen groben Selbstverschuldens
 oder durch Eingehen einer besonderen Gefährdung eingetreten sind,
 wird der Lohn in der Regel im gleichen Verhältnis gekürzt wie das Taggeld der obligatorischen Unfallversicherung.
-§ 104. Taggelder der Invalidenversicherung und der Militärver- Anrechnung
-sicherung während Dienstaussetzungen wegen Krankheit und Unfalls a) Taggelder
+§ 104. 1 Taggelder der Invalidenversicherung und der Militärver- Anrechnung
+sicherung während Dienstaussetzungen wegen Krankheit und Unfalls a. Taggelder
 werden grundsätzlich auf den Lohn angerechnet.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 31
 
@@ -1448,22 +1496,23 @@ werden grundsätzlich auf den Lohn angerechnet.
 
 Vollzugsverordnung zum Personalgesetz
 
-Taggelder der obligatorischen Unfallversicherung gehen an den
+2 Taggelder der obligatorischen Unfallversicherung gehen an den
 Staat, soweit der Lohnanspruch höher ist. In dem Umfang, in dem sie
 den Lohn übersteigen, werden sie den Angestellten ausbezahlt.
-b) Renten
 
-§ 105. Wird wegen Krankheit oder Unfalls eine Rente der obligatorischen Unfallversicherung, der Invalidenversicherung oder der
+b. Renten
+
+§ 105. 1 Wird wegen Krankheit oder Unfalls eine Rente der obligatorischen Unfallversicherung, der Invalidenversicherung oder der
 Militärversicherung zugesprochen, hat der Staat das Recht, den Lohn,
 den er trotz fehlender oder eingeschränkter Arbeitsfähigkeit geleistet
 hat, bis zum Betrag der für die entsprechende Periode nachzuzahlenden Rente beim Versicherer zurückzufordern.
-Im Falle künftiger Dienstaussetzungen wegen des Ereignisses, das
+2 Im Falle künftiger Dienstaussetzungen wegen des Ereignisses, das
 zur Rente geführt hat, entscheidet die Direktion im Einvernehmen mit
 der Finanzdirektion oder das zuständige oberste kantonale Gericht
 über die Anrechnung auf den Lohn.
-Wurde die Rente vor Eintritt in den Staatsdienst zugesprochen,
+3 Wurde die Rente vor Eintritt in den Staatsdienst zugesprochen,
 wird ihre Anrechnung bei der Anstellung geregelt.
-Die Rente wird nicht angerechnet, soweit ihr Grund, namentlich
+4 Die Rente wird nicht angerechnet, soweit ihr Grund, namentlich
 herabgesetzte Leistungsfähigkeit oder Notwendigkeit häufiger Arztoder Therapiebesuche, bei der Festsetzung des Lohnes berücksichtigt
 wurde oder sich nicht auf das Arbeitsverhältnis auswirkt.
 
@@ -1471,20 +1520,20 @@ Ansprüche
 gegenüber
 Dritten
 
-§ 106. Erkrankte oder verunfallte Angestellte haben Schadenersatzansprüche gegenüber Dritten bis zur Höhe des bezogenen Lohnes an den Staat abzutreten und bei der Geltendmachung solcher
+§ 106. 1 Erkrankte oder verunfallte Angestellte haben Schadenersatzansprüche gegenüber Dritten bis zur Höhe des bezogenen Lohnes an den Staat abzutreten und bei der Geltendmachung solcher
 Ansprüche mitzuwirken.
-Im Falle der Weigerung kann der Lohn entsprechend gekürzt
+2 Im Falle der Weigerung kann der Lohn entsprechend gekürzt
 werden.
 
 Gesundheitskontrolle
 
-§ 107. Die Direktionen können für Angestellte, die eine gesundheitsgefährdende Tätigkeit ausüben, regelmässige Gesundheitskontrollen sowie Austrittsuntersuchungen anordnen.
-Angestellten, die sich solchen Kontrollen nicht unterziehen, können die bei Krankheit vorgesehenen Leistungen verweigert werden.
+§ 107. 1 Die Direktionen können für Angestellte, die eine gesundheitsgefährdende Tätigkeit ausüben, regelmässige Gesundheitskontrollen sowie Austrittsuntersuchungen anordnen.
+2 Angestellten, die sich solchen Kontrollen nicht unterziehen, können die bei Krankheit vorgesehenen Leistungen verweigert werden.
 
 2. Besondere Bestimmungen für Berufsunfall und Berufskrankheit
 Grundsätze
 
-§ 108. Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung10
+§ 108. 1 Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung10
 wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden
 für die Lohnzahlung nicht zusammengezählt.
 
@@ -1494,14 +1543,15 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Vom dreizehnten Monat an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses
+2 Vom dreizehnten Monat an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses
 wegen Invalidität auf 80% reduziert.
-Im Umfang der staatlichen Leistungen gehen Ansprüche der Angestellten gegen haftpflichtige Dritte auf den Staat über.
-§ 109. Übersteigt der Bruttolohn den Höchstbetrag des in der Invalidität
+3 Im Umfang der staatlichen Leistungen gehen Ansprüche der Angestellten gegen haftpflichtige Dritte auf den Staat über.
+
+§ 109. 1 Übersteigt der Bruttolohn den Höchstbetrag des in der Invalidität
 obligatorischen Unfallversicherung versicherten Verdienstes, richtet und Tod
 der Staat die vom UVG-Versicherer festgesetzte Invaliditäts- oder
 Hinterlassenenrente auch auf dem nicht versicherten Verdienst aus.
-Eine Komplementärrente der Versicherungskasse für das Staatspersonal4 wird auf die Leistungen gemäss Abs. 1 angerechnet.
+2 Eine Komplementärrente der Versicherungskasse für das Staatspersonal4 wird auf die Leistungen gemäss Abs. 1 angerechnet.
 § 110. Bei Berufsunfällen von Angestellten und Mitgliedern von Nicht
 Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die obligatorisch
 Unfallversicherung10 versichert sind, erbringt der Staat die dort vorge- versicherte
@@ -1510,20 +1560,21 @@ sehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch
 die Unfallversicherung auf Grund des Haupterwerbs versichert ist.
 
 E. Leistungen im Todesfall
-§ 111. Im Todesfall wird der Lohn für den Sterbemonat weiter Bemessung
+§ 111. 1 Im Todesfall wird der Lohn für den Sterbemonat weiter Bemessung
 ausgerichtet. Den Hinterbliebenen im Sinne der Bestimmungen über
 die Versicherungskasse für das Staatspersonal wird der Lohn auch für
 die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein
 befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen
 Beendigung. Die Kinderzulagen werden für den Sterbemonat und die
-drei darauf folgenden Monate ausgerichtet.21
-Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf
-Ausrichtung eines Dienstaltersgeschenkes.
-Weitergehende Leistungen für Hinterbliebene von Angestellten,
+drei darauf folgenden Monate ausgerichtet.20
+2 Für die Bemessung ist der volle Lohn, unabhängig von einer
+vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch
+auf Ausrichtung eines Dienstaltersgeschenkes.
+3 Weitergehende Leistungen für Hinterbliebene von Angestellten,
 die nicht der Versicherungskasse für das Staatspersonal4 angehört haben, sowie in andern Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen
 obersten kantonalen Gericht festgesetzt.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 33
 
@@ -1538,13 +1589,13 @@ Schutzdienst,
 Zivildienst,
 Sonderfälle
 
-§ 112. Die Angestellten erhalten während ihrer Abwesenheit
+§ 112. 1 Die Angestellten erhalten während ihrer Abwesenheit
 wegen obligatorischen Militär- und Schutzdienstes sowie wegen Zivildienstes den vollen Lohn.
-Als obligatorischer Militär- und Schutzdienst gelten sämtliche
+2 Als obligatorischer Militär- und Schutzdienst gelten sämtliche
 Dienstleistungen, zu denen Dienstpflichtige gemäss der Bundesgesetzgebung verpflichtet werden können, auch solche von Frauen, die sich
 freiwillig zur Leistung von Militärdienst oder Schutzdienst gemeldet
-haben.21
-Der Regierungsrat und die obersten kantonalen Gerichte regeln
+haben.20
+3 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 übereinstimmend die Voraussetzungen für die Rückforderung von
 Lohnleistungen in Fällen, in denen bei Auflösung des Arbeitsverhältnisses die gesamte Dauer der Abwesenheit wegen Militär-, Schutzoder Zivildienst die gesamte Dauer der Tätigkeit im Staatsdienst überschreitet.
 
@@ -1552,11 +1603,11 @@ Freiwilliger
 Militär- und
 Schutzdienst
 
-§ 113. Für freiwilligen Militär- und Schutzdienst sowie für den
+§ 113. 1 Für freiwilligen Militär- und Schutzdienst sowie für den
 Beitritt zum Rotkreuz-Dienst ist die Zustimmung der vorgesetzten
 Dienststelle erforderlich. Diese ist in der Regel zu erteilen, wenn die
 betrieblichen Verhältnisse solche Dienstleistungen zulassen.
-Für die Ausrichtung des Lohnes gelten die Bestimmungen über
+2 Für die Ausrichtung des Lohnes gelten die Bestimmungen über
 obligatorische Dienstleistungen.
 
 Meldepflicht,
@@ -1570,10 +1621,9 @@ Gesuch um Verschiebung des Dienstes einzureichen.
 
 Erwerbsersatz
 
-§ 115. Die nach den Bestimmungen über den Erwerbsersatz ausgerichtete Entschädigung fällt in die Staatskasse. Ist der Lohnanspruch
-niedriger als die Entschädigung, wird der Betrag der Entschädigung
-ausbezahlt.
-Die Angestellten übergeben dem zuständigen Personaldienst die
+§ 115. 1 Die nach den Bestimmungen über den Erwerbsersatz
+ausgerichtete Entschädigung fällt in die Staatskasse. Ist der Lohnanspruch niedriger als die Entschädigung, wird der Betrag der Entschädigung ausbezahlt.
+2 Die Angestellten übergeben dem zuständigen Personaldienst die
 zur Geltendmachung des Erwerbsersatzes und von Unterstützungszulagen für Angehörige erforderlichen Unterlagen.
 
 34
@@ -1584,35 +1634,35 @@ Vollzugsverordnung zum Personalgesetz
 
 VII. Arbeitszeit
 A. Arbeitszeit, Überzeit
-§ 116. Die Arbeitszeit beträgt in der Regel 42 Stunden pro Grundsätze
+§ 116. 1 Die Arbeitszeit beträgt in der Regel 42 Stunden pro Grundsätze
 Woche. Sie wird grundsätzlich auf fünf Tage verteilt, wobei der Samstag und Sonntag arbeitsfrei sind.
-Die Arbeitszeit wird nach Massgabe der nachfolgenden Bestimmungen flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse der obersten kantonalen Gerichte für die Rechtspflege.
-Die jährliche Arbeitszeit beträgt bei einem vollen Pensum grundsätzlich brutto 2184 Stunden (52 Wochen⳯42 Stunden). Bei Teilzeitbeschäftigung wird die jährliche Arbeitszeit auf Grund des reduzierten
+2 Die Arbeitszeit wird nach Massgabe der nachfolgenden Bestimmungen flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse der obersten kantonalen Gerichte für die Rechtspflege.
+3 Die jährliche Arbeitszeit beträgt bei einem vollen Pensum grundsätzlich brutto 2184 Stunden (52 Wochen⳯42 Stunden). Bei Teilzeitbeschäftigung wird die jährliche Arbeitszeit auf Grund des reduzierten
 Beschäftigungsgrades ermittelt. Für die Berechnung der Netto-Jahresarbeitszeit werden der individuelle Ferienanspruch, die auf einen
 Wochentag fallenden Ruhetage sowie Arbeitszeitreduktionen vor
 Ruhetagen in Abzug gebracht.
-Der Regierungsrat und die obersten kantonalen Gerichte regeln
+4 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 die Dauer der Arbeitszeit in besonderen Fällen sowie die Schliessung
 der Verwaltung und der Rechtspflege über Weihnacht und Neujahr.
-Der Regierungsrat und die obersten kantonalen Gerichte können
+5 Der Regierungsrat und die obersten kantonalen Gerichte können
 weitere Regelungen zur flexiblen Gestaltung der Arbeitszeit sowie zur
 Beschäftigungssicherung erlassen.
-§ 117. Sofern der Regierungsrat und die obersten kantonalen Ruhetage,
+§ 117. 1 Sofern der Regierungsrat und die obersten kantonalen Ruhetage,
 Gerichte nicht in besondern Fällen eine abweichende Regelung tref- Öffnungszeiten
 fen, gelten neben den Samstagen und Sonntagen
-a) als zusätzliche ganze Ruhetage: Neujahrstag, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrtstag, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag. In den Bezirken ausser Zürich gilt auch der Fasnachtsmontag als Ruhetag,
-b) als zusätzliche halbe Ruhetage: Nachmittag des 24. Dezember, im
+a. als zusätzliche ganze Ruhetage: Neujahrstag, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrtstag, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag. In den Bezirken ausser Zürich gilt auch der Fasnachtsmontag als Ruhetag,
+b. als zusätzliche halbe Ruhetage: Nachmittag des 24. Dezember, im
 Bezirk Zürich auch die Nachmittage des Sechseläutens und des
 Knabenschiessens,
-c) als Arbeitstage mit einer reduzierten Sollzeit von sechs Stunden:
+c. als Arbeitstage mit einer reduzierten Sollzeit von sechs Stunden:
 die Tage vor Karfreitag und Auffahrt sowie der Silvester, an diesen
 Tagen wird der Arbeitsschluss, vorbehältlich abweichender Regelungen bei Schichtbetrieb und erhöhter Präsenzzeit, auf 15.00 Uhr
 festgesetzt.
-Zusätzliche ganze oder halbe Ruhetage, die auf Samstage oder
+2 Zusätzliche ganze oder halbe Ruhetage, die auf Samstage oder
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 35
 
@@ -1620,48 +1670,48 @@ teilweise gearbeitet wird.
 
 Vollzugsverordnung zum Personalgesetz
 
-Teilzeitbeschäftigten wird unabhängig von der gewählten Regelarbeitszeit ein ihrem Beschäftigungsgrad entsprechender Anteil an
+3 Teilzeitbeschäftigten wird unabhängig von der gewählten Regelarbeitszeit ein ihrem Beschäftigungsgrad entsprechender Anteil an
 Ruhetagen und Arbeitstagen mit reduzierter Sollzeit gewährt. Das
 Personalamt berechnet jeweils zu Jahresbeginn die auf solche Tage
 entfallenden Stunden.
-Bei durchgehendem Betrieb wird den Angestellten im Durchschnitt wöchentlich mindestens ein arbeitsfreier Tag gewährt. Im
+4 Bei durchgehendem Betrieb wird den Angestellten im Durchschnitt wöchentlich mindestens ein arbeitsfreier Tag gewährt. Im
 Kalenderjahr sollen mindestens 20 arbeitsfreie Tage auf Sonn- und
 allgemeine Feiertage fallen.
-Der Regierungsrat und die obersten kantonalen Gerichte legen die
-Öffnungszeiten der Ämter, Gerichte und Notariate fest. Diese Beschlüsse werden im Amtsblatt publiziert.
+5 Der Regierungsrat und die obersten kantonalen Gerichte legen
+die Öffnungszeiten der Ämter, Gerichte und Notariate fest. Diese Beschlüsse werden im Amtsblatt publiziert.
+
 Tagesrahmen,
 Sollzeit,
 Regelarbeitszeit
 
-§ 118. Als Tagesrahmen, innerhalb dessen die Arbeitsleistung zu
-erbringen ist, gilt die Zeit zwischen 06.00 und 20.00 Uhr.
-Sollzeit ist diejenige Arbeitszeit, welche gemäss den Bestimmungen über die wöchentliche Arbeitszeit und dem individuellen Beschäftigungsgrad im Durchschnitt pro Woche zu leisten ist. Die tägliche
+§ 118. 1 Als Tagesrahmen, innerhalb dessen die Arbeitsleistung
+zu erbringen ist, gilt die Zeit zwischen 06.00 und 20.00 Uhr.
+2 Sollzeit ist diejenige Arbeitszeit, welche gemäss den Bestimmungen über die wöchentliche Arbeitszeit und dem individuellen Beschäftigungsgrad im Durchschnitt pro Woche zu leisten ist. Die tägliche
 Sollzeit dient zur Berechnung des Arbeitszeitsaldos und darf 8 Stunden 24 Minuten nicht überschreiten.
-Als Regelarbeitszeit gilt die für den Regelfall vereinbarte Aufteilung der wöchentlichen Arbeitszeit.
-Die Regelarbeitszeit wird innerhalb des Tagesrahmens unter Berücksichtigung der betrieblichen und persönlichen Bedürfnisse vereinbart. Die Vereinbarung kann sich auf die tägliche Sollzeit beschränken
+3 Als Regelarbeitszeit gilt die für den Regelfall vereinbarte Aufteilung der wöchentlichen Arbeitszeit.
+4 Die Regelarbeitszeit wird innerhalb des Tagesrahmens unter Berücksichtigung der betrieblichen und persönlichen Bedürfnisse vereinbart. Die Vereinbarung kann sich auf die tägliche Sollzeit beschränken
 oder durch feste zeitliche Einteilungen ergänzt werden.
 
 Pausen
 
-§ 119. Bei einem Tagespensum von mehr als 6 Stunden ist eine
+§ 119. 1 Bei einem Tagespensum von mehr als 6 Stunden ist eine
 Pause von mindestens 30 Minuten einzuhalten. Sie gilt nicht als Arbeitszeit.
-Für zusätzliche Pausen können pro halben Arbeitstag höchstens 15
-Minuten auf die Arbeitszeit angerechnet werden.
+2 Für zusätzliche Pausen können pro halben Arbeitstag höchstens
+15 Minuten auf die Arbeitszeit angerechnet werden.
 
 Arbeitszeitsaldo
-a) Grundsatz
+a. Grundsatz
 
-§ 120. Der Arbeitszeitsaldo ergibt sich aus der täglich geleisteten
-anrechenbaren Arbeitszeit abzüglich der Sollzeit.
-Als anrechenbare Arbeitszeit gilt die während des Tagesrahmens
+§ 120. 1 Der Arbeitszeitsaldo ergibt sich aus der täglich geleisteten anrechenbaren Arbeitszeit abzüglich der Sollzeit.
+2 Als anrechenbare Arbeitszeit gilt die während des Tagesrahmens
 geleistete Arbeitszeit, eingeschlossen bewilligte und bezahlte Abwesenheiten; im Tag sind grundsätzlich höchstens 11 Stunden anrechenbar. In besonderen Fällen kann die Höchstarbeitszeit durch die
 Vorgesetzten ausgedehnt werden.
 
-b) Übertragung,
+b. Übertragung,
 Ausgleich und
 Vergütung
 
-§ 121. Mit dem Jahreswechsel darf ein positiver oder negativer
+§ 121. 1 Mit dem Jahreswechsel darf ein positiver oder negativer
 Arbeitszeitsaldo im Umfang von höchstens zwei Wochen-Sollzeiten
 übertragen werden.
 36
@@ -1670,43 +1720,44 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Ein diesen Umfang übersteigender negativer Arbeitszeitsaldo wird
-am Jahresende mit Überzeit oder Ferienguthaben verrechnet. Ein
+2 Ein diesen Umfang übersteigender negativer Arbeitszeitsaldo
+wird am Jahresende mit Überzeit oder Ferienguthaben verrechnet. Ein
 grösserer positiver Arbeitszeitsaldo verfällt grundsätzlich am Jahresende. Das Amt, Gericht oder Notariat kann den Übertrag bewilligen,
 wenn eine Kompensation innerhalb des Kalenderjahres aus dienstlichen oder triftigen persönlichen Gründen nicht möglich war.
-Bei Auflösung des Arbeitsverhältnisses ist der Arbeitszeitsaldo auf
-den Zeitpunkt des Austritts auszugleichen. Ein positiver Arbeitszeitsaldo ist ohne Zuschlag zu vergüten, sofern eine Kompensation aus
+3 Bei Auflösung des Arbeitsverhältnisses ist der Arbeitszeitsaldo
+auf den Zeitpunkt des Austritts auszugleichen. Ein positiver Arbeitszeitsaldo ist ohne Zuschlag zu vergüten, sofern eine Kompensation aus
 triftigen persönlichen Gründen nicht möglich war. Kann der positive
 Saldo aus zwingenden dienstlichen Gründen nicht mehr ausgeglichen
 werden, gilt er als Überzeit. Für Kaderangehörige ab Lohnklasse 24
 wird nur Mehrzeit ausbezahlt, wenn sie zusammen mit Überzeit mehr
 als 120 Stunden beträgt. Ein negativer Arbeitszeitsaldo kann mit dem
-Lohn verrechnet werden.21
+Lohn verrechnet werden.20
+
 § 122. An Samstagen und Sonntagen sowie ausserhalb des Tages- Arbeit an Samsrahmens oder des Arbeitsplatzes geleistete Arbeitszeit kann mit Zu- tagen und Sonnsowie
 stimmung des zuständigen Amtes, Gerichtes oder Notariates auf den tagen
 ausserhalb des
 Arbeitszeitsaldo angerechnet werden.
 Arbeitsplatzes
-§ 123.21 Bei bezahlter privater Abwesenheit wird höchstens die Private
+§ 123.20 Bei bezahlter privater Abwesenheit wird höchstens die Private
 Abwesenheiten
 vereinbarte Regelarbeitszeit als Arbeitszeit gutgeschrieben.
-§ 124. Ein positiver Arbeitszeitsaldo kann stundenweise oder Kompensation
+§ 124. 1 Ein positiver Arbeitszeitsaldo kann stundenweise oder Kompensation
 durch den Bezug von ganzen und halben Tagen kompensiert werden.
-Pro Kalenderjahr dürfen insgesamt höchstens fünfzehn ganze
+2 Pro Kalenderjahr dürfen insgesamt höchstens fünfzehn ganze
 Arbeitstage kompensiert werden.
-Die Kompensation kann nach Massgabe der betrieblichen Bedürfnisse eingeschränkt werden.
-§ 125. Als Überzeit gilt Arbeitszeit, welche über die vereinbarte Überzeit
-Regelarbeitszeit hinaus für bestimmte, klar abgegrenzte Zeiten und a) Begriff
+3 Die Kompensation kann nach Massgabe der betrieblichen Bedürfnisse eingeschränkt werden.
+§ 125. 1 Als Überzeit gilt Arbeitszeit, welche über die vereinbarte Überzeit
+Regelarbeitszeit hinaus für bestimmte, klar abgegrenzte Zeiten und a. Begriff
 ausserordentliche Aufträge geleistet wird, wenn dadurch bei einem
 vollen Pensum 42 Arbeitsstunden pro Woche oder bei Schichtdienst
 die gemäss Dienstplan zu leistende Wochenarbeitszeit überschritten
 werden.
-Überzeit muss durch die Vorgesetzten angeordnet oder ausnahmsweise im Nachhinein als solche genehmigt werden.
-Ist eine Kompensation innerhalb eines Monats aus betrieblichen
+2 Überzeit muss durch die Vorgesetzten angeordnet oder ausnahmsweise im Nachhinein als solche genehmigt werden.
+3 Ist eine Kompensation innerhalb eines Monats aus betrieblichen
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
-Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-1. 1. 06 - 51
+4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
+1. 1. 07 - 55
 
 37
 
@@ -1714,47 +1765,47 @@ Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspru
 
 Vollzugsverordnung zum Personalgesetz
 
-Für Überzeit von mehr als 20 Stunden im Kalendermonat ist jedenfalls die Zustimmung der Direktion oder des zuständigen obersten
+5 Für Überzeit von mehr als 20 Stunden im Kalendermonat ist jedenfalls die Zustimmung der Direktion oder des zuständigen obersten
 kantonalen Gerichtes einzuholen. Die Direktionen können diese Befugnis auf ihre Ämter, Abteilungen und Betriebe übertragen.
-b) Ausgleich
 
-§ 126. Überzeit ist grundsätzlich durch Gewährung entsprechender Freizeit auszugleichen. Der Ausgleich hat, sofern möglich, im
+b. Ausgleich
+
+§ 126. 1 Überzeit ist grundsätzlich durch Gewährung entsprechender Freizeit auszugleichen. Der Ausgleich hat, sofern möglich, im
 gleichen Kalenderjahr, bei Überzeitleistungen während der Nacht
 überdies so rasch als möglich, zu erfolgen.
-Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich,
+2 Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich,
 wird die Überzeit ausnahmsweise vergütet.
-. . .22
+3 . . .21
 
-c) Zeitzuschlag
+c. Zeitzuschlag
 und Vergütung
 
-§ 127. Angestellten bis Lohnklasse 16 wird bei Zeitausgleich für
+§ 127. 1 Angestellten bis Lohnklasse 16 wird bei Zeitausgleich für
 Überzeit ein Zeitzuschlag, bei Barvergütung ein Geldzuschlag von
-25% gewährt.21
-Der massgebende Stundenansatz für die Vergütung beträgt bei
+25% gewährt.20
+2 Der massgebende Stundenansatz für die Vergütung beträgt bei
 einer wöchentlichen Arbeitszeit von 42 Stunden = 1/2184 des Jahreslohnes. Besteht Anspruch auf eine Vergütung für Nacht-, Sonntagsund Schichtdienst, wird diese zusätzlich ausbezahlt, jedoch nicht zum
 massgebenden Stundenansatz hinzugezählt.
-Im Kalenderjahr werden grundsätzlich höchstens 120 Überstunden
+3 Im Kalenderjahr werden grundsätzlich höchstens 120 Überstunden
 vergütet. Die Direktion oder das zuständige oberste kantonale Gericht
-kann ausnahmsweise eine höhere Überstundenzahl vergüten.21
+kann ausnahmsweise eine höhere Überstundenzahl vergüten.20
 
-d) Kaderpersonal
+d. Kaderpersonal
 
-§ 128. Angestellten der Lohnklassen 24–29 steht bei erheblichen
+§ 128. 1 Angestellten der Lohnklassen 24–29 steht bei erheblichen
 angeordneten Überzeitleistungen, soweit es der Dienst gestattet, ein
 Zeitausgleich ohne Zeitzuschlag zu. Als erheblich gelten Überzeitleistungen von mehr als 120 Stunden im Jahr.
-Über die ausnahmsweise Vergütung der Überzeit für Angestellte
+2 Über die ausnahmsweise Vergütung der Überzeit für Angestellte
 der Klassen 24–29 entscheidet beim Personal der Verwaltung die
 Direktion, beim Personal der Rechtspflege das zuständige oberste
-kantonale Gericht. Die Vergütung erfolgt ohne Zuschlag.21
+kantonale Gericht. Die Vergütung erfolgt ohne Zuschlag.20
 
 Monatsabrechnung
 
-§ 129. Die Angestellten führen auf Vertrauensbasis eine persönliche Zeitbuchhaltung, in der sie die Arbeitszeiten und Abwesenheiten
+§ 129. 1 Die Angestellten führen auf Vertrauensbasis eine persönliche Zeitbuchhaltung, in der sie die Arbeitszeiten und Abwesenheiten
 aufführen. Die Vorgesetzten können jederzeit Einblick in diese Zeitbuchhaltung nehmen und bestätigen monatlich die Kenntnisnahme
 durch ihr Visum.
-Die einzelnen Angestellten sind verantwortlich für die Richtigkeit
-ihrer Monatsabrechnung.
+2 Die einzelnen Angestellten sind verantwortlich für die Richtigkeit ihrer Monatsabrechnung.
 
 38
 
@@ -1762,42 +1813,43 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Die Zeitverwaltung erfolgt manuell oder unter Zuhilfenahme der
+3 Die Zeitverwaltung erfolgt manuell oder unter Zuhilfenahme der
 bestehenden EDV-Infrastruktur.
-Die Direktionen können ihren Bedürfnissen entsprechend eine
+4 Die Direktionen können ihren Bedürfnissen entsprechend eine
 Projektzeiterfassung einführen.
+
 § 130. Die Ämter bestimmen mindestens eine Stelle für die Ad- Beauftragte
 ministration der Arbeitszeitregelung. Ihr obliegen, soweit die Direk- der Ämter
 tion nicht besondere Weisungen erteilt, insbesondere
-a) die Verwaltung der Jahreskontrolle über Dienstaussetzungen wegen Krankheit, Unfalls, bezahlten oder unbezahlten Urlaubs, Ferien und Militärdienst für alle Angestellten ihres Amtes. Diese
+a. die Verwaltung der Jahreskontrolle über Dienstaussetzungen wegen Krankheit, Unfalls, bezahlten oder unbezahlten Urlaubs, Ferien und Militärdienst für alle Angestellten ihres Amtes. Diese
 Jahreskontrollen werden auf Grund der Monatsabrechnungen
 nachgeführt und sind im Falle von Differenzen verbindlich.
-b) die Instruktion des neu eintretenden Personals.
+b. die Instruktion des neu eintretenden Personals.
 § 131. Die Direktionen oder die von ihnen hiezu ermächtigten Besondere
 Ämter können, soweit besondere Verhältnisse wie Schichtbetrieb, Verhältnisse,
 Teamarbeit oder erhöhte Präsenzzeiten es verlangen, besondere Ar- Abweichungen
 beitszeitregelungen festlegen.
 
 B. Nacht-, Sonntags-, Schicht- und Pikettdienst
-§ 132. Für sich aus dem Arbeitsverhältnis ergebende Arbeitsleis- Vergütung
-tungen in der Nacht zwischen 20.00 und 06.00 Uhr sowie an Samstagen für Nacht-,
+§ 132. 1 Für sich aus dem Arbeitsverhältnis ergebende Arbeits- Vergütung
+leistungen in der Nacht zwischen 20.00 und 06.00 Uhr sowie an Sams- für Nacht-,
 und
-und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Vergütung von SonntagsSchichtdienst,
-21
-Fr. 5.25 pro Stunde ausgerichtet.
+tagen und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Vergü- SonntagsSchichtdienst,
+20
+tung von Fr. 5.25 pro Stunde ausgerichtet.
 Zeitgutschrift
-Die Angestellten erhalten für einen Nachtdienst von mindestens
+2 Die Angestellten erhalten für einen Nachtdienst von mindestens
 acht Stunden zwischen 20.00 und 06.00 Uhr pro geleistete Stunde eine
 Zeitgutschrift von 20% zur Kompensation.
-Neujahrstag, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrtstag, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag
-sind einem Sonntag gleichgestellt.
-Bei regelmässiger Schicht-, Nacht-, Samstags- und Sonntagsarbeit
+3 Neujahrstag, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai,
+Auffahrtstag, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag sind einem Sonntag gleichgestellt.
+4 Bei regelmässiger Schicht-, Nacht-, Samstags- und Sonntagsarbeit
 wird die Vergütung gemäss Abs. 1 während Ferien und Mutterschaftsurlaub, bei Krankheit, Unfall sowie bei andern unverschuldeten und
 unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiterausgerichtet.
-§ 133. Die Direktionen, die obersten kantonalen Gerichte, die Pikettdienst
+§ 133. 1 Die Direktionen, die obersten kantonalen Gerichte, die Pikettdienst
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 39
 
@@ -1805,22 +1857,23 @@ dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei bes
 
 Vollzugsverordnung zum Personalgesetz
 
-Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
-Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 2.75 pro
+2 Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
+3 Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 2.75 pro
 Stunde Präsenzdienst und mit Fr. 1.60 pro Stunde Bereitschaftsdienst
-vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.21
+vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.20
+
 Besondere
 Verhältnisse
 
-§ 134. Die Gesundheitsdirektion regelt für die Ober- und Spitalärztinnen und -ärzte sowie für ihre Angestellten, die dem eidgenössischen Arbeitsgesetz unterstellt sind, den Ausgleich und die Vergütung
-von Überzeit und von Nacht-, Sonntags-, Schicht- und Pikettdienst.21
-Die Direktionen können im Einvernehmen mit dem Personalamt
+§ 134. 1 Die Gesundheitsdirektion regelt für die Ober- und Spitalärztinnen und -ärzte sowie für ihre Angestellten, die dem eidgenössischen Arbeitsgesetz unterstellt sind, den Ausgleich und die Vergütung
+von Überzeit und von Nacht-, Sonntags-, Schicht- und Pikettdienst.20
+2 Die Direktionen können im Einvernehmen mit dem Personalamt
 für weitere besondere Arbeitsverhältnisse pauschale Vergütungen für
 Nacht-, Sonntags- und Schichtdienst sowie für Pikettdienst festlegen.
 Sie können bei besondern Verhältnissen die Dauer des Nachtdienstes
 bis längstens 08.00 Uhr verlängern.
-Besondere Regelungen der Überzeit in andern Fällen bedürfen der
-Bewilligung der Direktion im Einvernehmen mit dem Personalamt
+3 Besondere Regelungen der Überzeit in andern Fällen bedürfen
+der Bewilligung der Direktion im Einvernehmen mit dem Personalamt
 oder der Bewilligung des zuständigen obersten kantonalen Gerichtes.
 
 VIII. Vollziehungsbestimmungen zu weiteren Rechten und Pflichten
@@ -1830,22 +1883,22 @@ Verfahren
 bei sexueller
 Belästigung
 
-§ 135. Der Staat sorgt durch geeignete präventive Massnahmen
+§ 135. 1 Der Staat sorgt durch geeignete präventive Massnahmen
 für den Schutz der Angestellten gegen sexuelle Belästigung und dafür,
 dass den Opfern sexueller Belästigungen keine weiteren Nachteile
 erwachsen.
-Das Personalamt steht den von sexueller Belästigung betroffenen
+2 Das Personalamt steht den von sexueller Belästigung betroffenen
 Personen als Anlaufstelle beratend und unterstützend zur Verfügung.
 Es kann mit der betroffenen Person und anderen Beteiligten, namentlich mit Vorgesetzten, Gespräche führen. Die obersten kantonalen Gerichte bezeichnen entsprechende Anlaufstellen für ihren Bereich.
-Eine Person, die sexuelle Belästigung geltend macht, oder der eine
-solche vorgeworfen wird, kann bei der zuständigen Direktion oder
-beim zuständigen obersten kantonalen Gericht die Einleitung einer
-Administrativuntersuchung beantragen.
+3 Eine Person, die sexuelle Belästigung geltend macht, oder der
+eine solche vorgeworfen wird, kann bei der zuständigen Direktion
+oder beim zuständigen obersten kantonalen Gericht die Einleitung
+einer Administrativuntersuchung beantragen.
 
 Mitarbeiterbeurteilung
-a) Grundsatz
+a. Grundsatz
 
-§ 136. Die Angestellten sind von den Vorgesetzten mindestens
+§ 136. 1 Die Angestellten sind von den Vorgesetzten mindestens
 alle zwei Jahre zu beurteilen, ferner in denjenigen Fällen, in denen
 Gesetz und Verordnungen eine zusätzliche Mitarbeiterbeurteilung
 vorschreiben.
@@ -1855,37 +1908,35 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Ziele der Mitarbeiterbeurteilung sind die Förderung des Personals
-sowie die Beurteilung der Leistungen und des Verhaltens.
-Gegenstand der Beurteilung bilden insbesondere die Arbeitsausführung, die Arbeitsergebnisse, die Selbstständigkeit und das Verhalten, ferner das Erreichen vereinbarter Ziele sowie bei Vorgesetzten die
+2 Ziele der Mitarbeiterbeurteilung sind die Förderung des Personals sowie die Beurteilung der Leistungen und des Verhaltens.
+3 Gegenstand der Beurteilung bilden insbesondere die Arbeitsausführung, die Arbeitsergebnisse, die Selbstständigkeit und das Verhalten, ferner das Erreichen vereinbarter Ziele sowie bei Vorgesetzten die
 Führungsfähigkeit.
-§ 137. Der Regierungsrat regelt die Anforderungen an die Be- b) Beurteilungsurteilungssysteme und das Beurteilungsverfahren für das Personal der systeme
+
+§ 137. 1 Der Regierungsrat regelt die Anforderungen an die Be- b. Beurteilungsurteilungssysteme und das Beurteilungsverfahren für das Personal der systeme
 und -verfahren
 Verwaltung. Er erlässt ein Muster-Beurteilungssystem.
-Die Direktionen können im Rahmen der Vorgaben des Regierungsrates und im Einvernehmen mit dem Personalamt auf ihre Bedürfnisse abgestimmte Beurteilungssysteme und -verfahren festlegen.
-Die Direktionen treffen im Einvernehmen mit dem Personalamt
+2 Die Direktionen können im Rahmen der Vorgaben des Regierungsrates und im Einvernehmen mit dem Personalamt auf ihre Bedürfnisse abgestimmte Beurteilungssysteme und -verfahren festlegen.
+3 Die Direktionen treffen im Einvernehmen mit dem Personalamt
 die erforderlichen Schulungsmassnahmen.
-Die obersten kantonalen Gerichte regeln nach übereinstimmenden
-Grundsätzen das Beurteilungssystem und das Beurteilungsverfahren
-für das Personal der Rechtspflege.
-§ 138. Die oder der direkte Vorgesetzte bespricht die Beurteilung c) Verfahrensmit der oder dem Angestellten im Rahmen eines Beurteilungs- und bestimmungen
-Förderungsgesprächs.
-Der Beurteilungsbogen ist von beiden Seiten zu unterzeichnen.
+4 Die obersten kantonalen Gerichte regeln nach übereinstimmenden Grundsätzen das Beurteilungssystem und das Beurteilungsverfahren für das Personal der Rechtspflege.
+§ 138. 1 Die oder der direkte Vorgesetzte bespricht die Beurtei- c. Verfahrenslung mit der oder dem Angestellten im Rahmen eines Beurteilungs- bestimmungen
+und Förderungsgesprächs.
+2 Der Beurteilungsbogen ist von beiden Seiten zu unterzeichnen.
 Mit ihrer Unterschrift bestätigen die Angestellten lediglich, dass ihnen
 die Beurteilung eröffnet und das Gespräch geführt worden ist. Sie können eigene Bemerkungen auf dem Beurteilungsbogen anbringen.
-Die Angestellten können eine Besprechung mit der oder dem
+3 Die Angestellten können eine Besprechung mit der oder dem
 nächsthöheren Vorgesetzten über die Beurteilung verlangen. Sie sind
 berechtigt, eine Person ihres Vertrauens beizuziehen.
-Der Beurteilungsbogen bildet Bestandteil der Personalakten. Der
-beurteilten Person wird eine Kopie übergeben.
-§ 139. Vor dem Austritt wird mit dem oder der Angestellten ein Austrittsgespräch,
+4 Der Beurteilungsbogen bildet Bestandteil der Personalakten.
+Der beurteilten Person wird eine Kopie übergeben.
+§ 139. 1 Vor dem Austritt wird mit dem oder der Angestellten ein Austrittsgespräch,
 Austrittsgespräch geführt.
 Arbeitszeugnis
-Arbeitszeugnisse werden spätestens auf den Zeitpunkt des Austrittes für die jeweils direkt unterstellten Angestellten durch die Vorsteherin oder den Vorsteher einer Direktion oder eines Amtes ausgestellt.
-Im Übrigen bestimmen die Direktionen oder die von ihnen ermächtigten Ämter die Zuständigkeiten. Mit dem Ausstellen von
+2 Arbeitszeugnisse werden spätestens auf den Zeitpunkt des Austrittes für die jeweils direkt unterstellten Angestellten durch die Vorsteherin oder den Vorsteher einer Direktion oder eines Amtes ausgestellt.
+3 Im Übrigen bestimmen die Direktionen oder die von ihnen ermächtigten Ämter die Zuständigkeiten. Mit dem Ausstellen von
 Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
-Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
-1. 1. 06 - 51
+4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
+1. 1. 07 - 55
 
 41
 
@@ -1914,21 +1965,23 @@ entscheidet die vorgesetzte Dienststelle über die Zulässigkeit der Annahme.
 
 Amtsgeheimnis
 
-§ 143. Angestellte dürfen sich als Partei, Zeugen oder gerichtliche Sachverständige über Wahrnehmungen in Ausübung ihrer Obliegenheiten nur äussern, wenn die Direktion oder das zuständige
+§ 143. 1 Angestellte dürfen sich als Partei, Zeugen oder gerichtliche Sachverständige über Wahrnehmungen in Ausübung ihrer Obliegenheiten nur äussern, wenn die Direktion oder das zuständige
 oberste kantonale Gericht sie dazu ermächtigt haben. Vorbehalten
 bleiben Auskunftspflichten im Sinne des Kantonsratsgesetzes.
-Die Direktionen können diese Kompetenz an die direkt unterstellten Ämter, Abteilungen und Betriebe, die obersten kantonalen Gerichte an die Gerichte oder an das Notariatsinspektorat delegieren.
-Diese Ermächtigung muss auch eingeholt werden, nachdem das
+2 Die Direktionen können diese Kompetenz an die direkt unterstellten Ämter, Abteilungen und Betriebe, die obersten kantonalen
+Gerichte an die Gerichte oder an das Notariatsinspektorat delegieren.
+3 Diese Ermächtigung muss auch eingeholt werden, nachdem das
 Arbeitsverhältnis aufgelöst worden ist.
 
 Nebenbeschäftigung
 
-§ 144. Zur Erteilung einer Bewilligung sind zuständig:
-a) für das Personal der Verwaltung die Direktion oder das von ihr ermächtigte Amt, im Falle der Mitwirkung in der Verwaltung einer
+§ 144. 1 Zur Erteilung einer Bewilligung sind zuständig:
+a. für das Personal der Verwaltung die Direktion oder das von ihr ermächtigte Amt, im Falle der Mitwirkung in der Verwaltung einer
 juristischen Person mit wirtschaftlichen Interessen die Direktion,
-b) für das Personal der Rechtspflege das zuständige oberste kantonale Gericht oder das dazu ermächtigte Gericht oder Notariatsinspektorat.
-Vor der Übernahme einer Nebenbeschäftigung ist die Anstellungsbehörde zu informieren. Diese entscheidet, ob eine Bewilligung eingeholt werden muss. Sie kann auch nachträglich und von sich aus das
-Einholen einer Bewilligung verlangen.21
+b. für das Personal der Rechtspflege das zuständige oberste kantonale Gericht oder das dazu ermächtigte Gericht oder Notariatsinspektorat.
+2 Vor der Übernahme einer Nebenbeschäftigung ist die Anstellungsbehörde zu informieren. Diese entscheidet, ob eine Bewilligung
+eingeholt werden muss. Sie kann auch nachträglich und von sich aus
+das Einholen einer Bewilligung verlangen.20
 
 42
 
@@ -1936,34 +1989,35 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Arbeitszeit, die für eine überwiegend im dienstlichen Interesse ausgeübte Nebenbeschäftigung beansprucht wird, muss nicht ausgeglichen
-werden. Die Nebeneinkünfte sind mit Ausnahme von Spesenentschädigungen in einem angemessenen Verhältnis zur aufgewendeten Arbeitszeit an die Staatskasse abzuliefern, ausser wenn die Arbeitszeit
+3 Arbeitszeit, die für eine überwiegend im dienstlichen Interesse
+ausgeübte Nebenbeschäftigung beansprucht wird, muss nicht ausgeglichen werden. Die Nebeneinkünfte sind mit Ausnahme von Spesenentschädigungen in einem angemessenen Verhältnis zur aufgewendeten
+Arbeitszeit an die Staatskasse abzuliefern, ausser wenn die Arbeitszeit
 ausgeglichen wird.
-Arbeitszeit, die für eine überwiegend im eigenen Interesse ausgeübte Nebenbeschäftigung beansprucht wird, ist grundsätzlich auszugleichen, ausgenommen bei gemeinnützigen Nebenbeschäftigungen
+4 Arbeitszeit, die für eine überwiegend im eigenen Interesse ausgeübte Nebenbeschäftigung beansprucht wird, ist grundsätzlich auszugleichen, ausgenommen bei gemeinnützigen Nebenbeschäftigungen
 bis zu einem halben Tag pro Woche. Der Zeitausgleich ist in keinem
 Fall als Überzeit zu qualifizieren. Mit der Bewilligung kann die Auflage verbunden werden, einen angemessenen Teil der Nebeneinkünfte
 an die Staatskasse abzuliefern, wenn der Ausgleich von Arbeitszeit
 nicht oder nur teilweise möglich ist.
-§ 145. Zur Bewilligung von öffentlichen Ämtern sind zuständig: Öffentliche
-a) für das Personal der Verwaltung die Direktion oder das dazu er- Ämter
+
+§ 145. 1 Zur Bewilligung von öffentlichen Ämtern sind zuständig: Öffentliche
+a. für das Personal der Verwaltung die Direktion oder das dazu er- Ämter
 mächtigte Amt, im Fall der Übernahme eines Mandates als Mitglied der Bundesversammlung oder des Kantonsrates der Regierungsrat,
-b) für das Personal der Rechtspflege das zuständige oberste kantonale
+b. für das Personal der Rechtspflege das zuständige oberste kantonale
 Gericht oder das dazu ermächtigte Gericht oder Notariatsinspektorat.
-Wird für das öffentliche Amt Arbeitszeit von mehr als einem halben
-Tag pro Woche beansprucht, ist diese grundsätzlich zu kompensieren.
-Die Angestellten können verpflichtet werden, einen angemessenen Teil der Nebeneinkünfte an die Staatskasse abzuliefern, wenn der
+2 Wird für das öffentliche Amt Arbeitszeit von mehr als einem halben Tag pro Woche beansprucht, ist diese grundsätzlich zu kompensieren.
+3 Die Angestellten können verpflichtet werden, einen angemessenen Teil der Nebeneinkünfte an die Staatskasse abzuliefern, wenn der
 vorgeschriebene Ausgleich von Arbeitszeit nicht oder nur teilweise
 möglich ist.
 § 146. Zur Einleitung einer vertrauensärztlichen Untersuchung Vertrauensdurch die Versicherungskasse für das Staatspersonal4 ist die Direktion ärztliche
 oder das zuständige oberste kantonale Gericht zuständig. Die Gesund- Untersuchung
 heitsdirektion kann diese Befugnis auf ihre Betriebe übertragen.
-§ 147.21 Machen Angestellte bei Ausübung ihrer dienstlichen Erfindungen
+§ 147.20 1 Machen Angestellte bei Ausübung ihrer dienstlichen Erfindungen
 Tätigkeit eine Erfindung oder wirken sie daran mit, so steht die Erfin- und Urheberan
 dung im Eigentum des Kantons. Bei Computerprogrammen liegt das rechte
 Computerausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann programmen
 den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 43
 
@@ -1971,7 +2025,7 @@ den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
 Vollzugsverordnung zum Personalgesetz
 
-Angestellte, denen die Auswertung einer Erfindung oder die Verwendung eines Computerprogramms von erheblicher wirtschaftlicher
+2 Angestellte, denen die Auswertung einer Erfindung oder die Verwendung eines Computerprogramms von erheblicher wirtschaftlicher
 oder technischer Bedeutung nicht überlassen wird, haben Anspruch
 auf eine angemessene Vergütung. Das Obligationenrecht gilt sinngemäss.
 
@@ -1980,26 +2034,26 @@ Einheitliche
 Anwendung des
 Personalrechts
 
-§ 148. Die Finanzdirektion erlässt die für den rechtsgleichen und
-einheitlichen Vollzug des Personalrechts in der Gesamtverwaltung erforderlichen ergänzenden Weisungen und Richtlinien. Für Weisungen
-administrativer und technischer Natur ist das Personalamt zuständig.
-Bei Meinungsverschiedenheiten zwischen der Finanzdirektion
+§ 148. 1 Die Finanzdirektion erlässt die für den rechtsgleichen
+und einheitlichen Vollzug des Personalrechts in der Gesamtverwaltung
+erforderlichen ergänzenden Weisungen und Richtlinien. Für Weisungen administrativer und technischer Natur ist das Personalamt zuständig.
+2 Bei Meinungsverschiedenheiten zwischen der Finanzdirektion
 oder dem Personalamt und einer andern Direktion wird das Geschäft
 dem Regierungsrat vorgelegt.
-Zur Kontrolle der einheitlichen Anwendung des Personalrechts
+3 Zur Kontrolle der einheitlichen Anwendung des Personalrechts
 kann das Personalamt Auswertungen im zentralen Personalinformationssystem durchführen.
-Stellt das Personalamt Verletzungen personalrechtlicher Bestimmungen fest, orientiert es über die Finanzdirektion die vorgesetzte
+4 Stellt das Personalamt Verletzungen personalrechtlicher Bestimmungen fest, orientiert es über die Finanzdirektion die vorgesetzte
 Direktion und holt bei Bedarf deren Stellungnahme ein. Bei Uneinigkeit erstattet es der Finanzdirektion Bericht. Es berichtet regelmässig
 der Finanzdirektion zuhanden des Regierungsrates über die Einhaltung der personalrechtlichen Bestimmungen.
 
 Personalamt
-a) Allgemeines
+a. Allgemeines
 
-§ 149. Das Personalamt begutachtet alle Personalgeschäfte, die
+§ 149. 1 Das Personalamt begutachtet alle Personalgeschäfte, die
 dem Regierungsrat zugewiesen oder von der Finanzdirektion zu genehmigen sind.
-Wo diese Verordnung im Einzelfall das Einvernehmen mit dem
+2 Wo diese Verordnung im Einzelfall das Einvernehmen mit dem
 Personalamt vorsieht, wird das Geschäft diesem vorgängig zur Stellungnahme vorgelegt. Bei Uneinigkeit ist nach § 148 Abs. 2 vorzugehen.
-Das Personalamt verkehrt mit den Ämtern, namentlich mit den
+3 Das Personalamt verkehrt mit den Ämtern, namentlich mit den
 dezentralen Personal- und Zahlstellen, direkt, mit den Direktionen in
 der Regel über deren Personalbeauftragte. Soweit es seine Aufgaben
 erfordern, holt es von den Direktionen und Ämtern die notwendigen
@@ -2013,37 +2067,37 @@ Vollzugsverordnung zum Personalgesetz
 177.111
 
 § 150. Das Personalamt
-b) Aufgaben
-a) erarbeitet und begutachtet rechtsetzende Erlasse, Richtlinien und im Einzelnen
+b. Aufgaben
+a. erarbeitet und begutachtet rechtsetzende Erlasse, Richtlinien und im Einzelnen
 Weisungen und bearbeitet grundsätzliche Fragen und Massnahmen
 im Personalwesen,
-b) stellt die Auslegung und Anwendung des Personalrechts und der
+b. stellt die Auslegung und Anwendung des Personalrechts und der
 Lohnordnung der Gesamtverwaltung nach rechtsgleichen und
 wirtschaftlichen Grundsätzen sicher, namentlich durch die Koordination der Praxis zwischen den Direktionen und die Abgabe von
 Empfehlungen,
-c) koordiniert zusammen mit der Finanzverwaltung die Budgetierung
+c. koordiniert zusammen mit der Finanzverwaltung die Budgetierung
 und Rechnungslegung des Personalaufwandes und erstellt die
 Personal- und Lohnstatistik,
-d) betreibt das zentrale Personalinformationssystem sowie die zentrale Lohnverarbeitung und koordiniert die Tätigkeit der dezentralen Zahlstellen,
-e) plant und entwickelt in Zusammenarbeit mit weiteren Fachstellen
+d. betreibt das zentrale Personalinformationssystem sowie die zentrale Lohnverarbeitung und koordiniert die Tätigkeit der dezentralen Zahlstellen,
+e. plant und entwickelt in Zusammenarbeit mit weiteren Fachstellen
 organisatorische, administrative und technische Hilfsmittel für die
 Personalführung,
-f) begutachtet Fragen aus einzelnen Arbeitsverhältnissen und wird
+f. begutachtet Fragen aus einzelnen Arbeitsverhältnissen und wird
 zum Mitbericht eingeladen in personalrechtlichen Rekursverfahren der Direktionen und vor dem Regierungsrat sowie in Beschwerde- und Klageverfahren vor Gericht,
-g) plant und organisiert die zentrale Aus- und Weiterbildung, führt
+g. plant und organisiert die zentrale Aus- und Weiterbildung, führt
 die Schulungsmassnahmen durch und ist verantwortlich für die
 Ausbildung der kaufmännischen und der Bürolehrlinge der Zentral- und der Bezirksverwaltung,
-h) sorgt für die angemessene Information und Instruktion der Dienststellen und des Personals über personelle Angelegenheiten und
+h. sorgt für die angemessene Information und Instruktion der Dienststellen und des Personals über personelle Angelegenheiten und
 leistet Öffentlichkeitsarbeit,
-i) berät im Einvernehmen mit den beteiligten Direktionen die Ämter
+i. berät im Einvernehmen mit den beteiligten Direktionen die Ämter
 und das Personal in personellen Angelegenheiten sowie in Versetzungs- und Wiedereingliederungsfällen, plant und koordiniert die
 Personalbetreuung,
-k) erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
-§ 151. Planung und Steuerung der Personalpolitik der Verwal- Personaltung erfolgen durch das Personalcontrolling. Das Personalamt und die controlling
+k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
+§ 151. 1 Planung und Steuerung der Personalpolitik der Verwal- Personaltung erfolgen durch das Personalcontrolling. Das Personalamt und die controlling
 Direktionen erheben dazu Kennzahlen.
-Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
+2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 45
 
@@ -2051,30 +2105,31 @@ Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstatte
 
 Vollzugsverordnung zum Personalgesetz
 
-Der Regierungsrat regelt die Einzelheiten und legt insbesondere
+3 Der Regierungsrat regelt die Einzelheiten und legt insbesondere
 die Kennzahlen fest, welche durch die Direktionen zu erheben und an
 das Personalamt weiterzuleiten sind.
-Die Direktionen legen fest, welche Kennzahlen in ihrem Bereich
+4 Die Direktionen legen fest, welche Kennzahlen in ihrem Bereich
 zusätzlich zu erheben sind, werten die Ergebnisse aus und ordnen
 Massnahmen an.
-Die obersten kantonalen Gerichte führen nach denselben Grundsätzen das Personalcontrolling je für ihren Bereich.
+5 Die obersten kantonalen Gerichte führen nach denselben Grundsätzen das Personalcontrolling je für ihren Bereich.
+
 Personalbeauftragte der
 Direktionen,
 Personaldienste
 
-§ 152. Die Direktionen ordnen die Organisation und Betreuung
+§ 152. 1 Die Direktionen ordnen die Organisation und Betreuung
 des Personalwesens in ihrem Bereich. Sie bezeichnen eine ihnen in der
 Regel direktunterstellte Personalbeauftragte oder einen Personalbeauftragten und regeln deren Aufgaben bei der Zusammenarbeit mit
 den Organen der Revision sowie des Personalcontrollings.
-Die oder der Personalbeauftragte
-a) koordiniert die Personalgeschäfte, bearbeitet sie zusammen mit
+2 Die oder der Personalbeauftragte
+a. koordiniert die Personalgeschäfte, bearbeitet sie zusammen mit
 den Ämtern und deren Personaldiensten und sorgt für den einheitlichen Vollzug des Personalrechts innerhalb der Direktion,
-b) berät und unterstützt die Ämter und das Personal der Direktion in
+b. berät und unterstützt die Ämter und das Personal der Direktion in
 personellen Fragen,
-c) bearbeitet personalrechtliche und personalpolitische Fragen für
+c. bearbeitet personalrechtliche und personalpolitische Fragen für
 die Direktion,
-d) stellt die Verbindung sicher zwischen der Direktion und dem Personalamt.
-Die Direktionen errichten nach Massgabe der Bedürfnisse Personaldienste in ihren Ämtern.
+d. stellt die Verbindung sicher zwischen der Direktion und dem Personalamt.
+3 Die Direktionen errichten nach Massgabe der Bedürfnisse Personaldienste in ihren Ämtern.
 
 X. Besondere Bestimmungen für einzelne Personalgruppen
 A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte14
@@ -2099,24 +2154,24 @@ B. Betriebsangestellte
 § 155. Die zuständigen Direktionen legen mit Zustimmung der Betriebsangestellte
 Finanzdirektion zusätzliche Vergütungen fest, insbesondere für:
 der Ämter der
-a) ständige Arbeiten mit Bitumen oder Kaltasphalt,
+a. ständige Arbeiten mit Bitumen oder Kaltasphalt,
 Baudirektion
-b) die Bedienung von Maschinen und Geräten für die Belagsarbeiten, und der
+b. die Bedienung von Maschinen und Geräten für die Belagsarbeiten, und der
 Volkswirtfür das Absanden geteerter Flächen oder grösserer zusammenhän- schaftsdirektion
 gender Flächen im Kaltverfahren, für Belagseinbau, Sandstrahlarbeiten im Fahrzeugunterhalt sowie für Bodenmarkierungsarbeiten und die Handhabung von Presslufthämmern,
-c) Arbeiten in Fäkalienwasser und in sehr schmutzigen Einrichtungen der Fernwärmeversorgung,
-d) Arbeiten im Fernwärmekanal und in Seitenstollen,
-e) Bau- und Grabarbeiten in nassem Baugrund,
-f) Arbeiten in stehenden oder fliessenden Gewässern, wie namentlich
+c. Arbeiten in Fäkalienwasser und in sehr schmutzigen Einrichtungen der Fernwärmeversorgung,
+d. Arbeiten im Fernwärmekanal und in Seitenstollen,
+e. Bau- und Grabarbeiten in nassem Baugrund,
+f. Arbeiten in stehenden oder fliessenden Gewässern, wie namentlich
 Abfischungen mit Elektrofanggerät oder Schilfschneideaktionen.
-§ 156. Das Werkgeschirr und das Holzwerkzeug werden in der BetriebsRegel bei Angestellten im Stundenlohn von der Abteilung Wald, bei angestellte
+§ 156. 1 Das Werkgeschirr und das Holzwerkzeug werden in der BetriebsRegel bei Angestellten im Stundenlohn von der Abteilung Wald, bei angestellte
 Angestellten im Akkordlohn von diesen selbst gestellt. Stellen die An- Staatswald
 gestellten eigenes Werkzeug zur Verfügung, wird ihnen hiefür eine
 vom Amt für Landschaft und Natur festgelegte Entschädigung ausgerichtet.
-Das Amt für Landschaft und Natur regelt die tägliche Arbeitszeit.
+2 Das Amt für Landschaft und Natur regelt die tägliche Arbeitszeit.
 Bei Akkordarbeit darf die Arbeitszeit 50 Stunden in der Woche und
 2184 Stunden im Jahrestotal nicht überschreiten.
-§ 157.21 Die wöchentliche Arbeitszeit der landwirtschaftlichen Landwirtschaftliche Angestellte
+§ 157.20 Die wöchentliche Arbeitszeit der landwirtschaftlichen Landwirtschaftliche Angestellte
 Angestellten beträgt im Jahresdurchschnitt höchstens 48 Stunden.
 § 158. Die zuständigen Direktionen regeln mit Zustimmung der BetriebsFinanzdirektion die Vergütung für Angestellte, die vorübergehend an angestellte
 ZentralArbeitsplätzen mit besonders schwerer oder schmutziger Arbeit oder der
@@ -2125,14 +2180,14 @@ solchen mit besonders starker Hitzeeinwirkung beschäftigt sind.
 des Wäschereibetriebes der
 Strafanstalt
 
-§ 159. Das Hausdienstpersonal für die Gebäude und Räume der Hausdienst
+§ 159. 1 Das Hausdienstpersonal für die Gebäude und Räume der Hausdienst
 Zentralverwaltung sowie auch der allenfalls im Auftragsverhältnis
 vom Hochbauamt betreuten Objekte ist der Hausdienstorganisation
 des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räume ausserhalb der Zentralverwaltung ist den von den
 zuständigen Direktionen beziehungsweise Organen der Rechtspflege
 bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 47
 
@@ -2140,9 +2195,10 @@ bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 
 Vollzugsverordnung zum Personalgesetz
 
-Befinden sich Dienststellen aus verschiedenen Zuständigkeitsbereichen in enger Nachbarschaft, ist der Reinigungsdienst innerhalb
+2 Befinden sich Dienststellen aus verschiedenen Zuständigkeitsbereichen in enger Nachbarschaft, ist der Reinigungsdienst innerhalb
 eines Gebäudes oder Gebäudekomplexes von derjenigen Stelle zu betreuen, der die Hausvorstandsaufgabe obliegt oder welche die grösste
 Reinigungsfläche aufweist.
+
 Zulage als
 Gruppenführerin oder
 Gruppenführer
@@ -2155,13 +2211,14 @@ Vorarbeiter einer Gruppe von in der Regel mindestens drei Mitarbeiterinnen oder 
 C. Besondere Arbeitsverhältnisse
 Aushilfen
 
-§ 161. Aushilfen sind Angestellte, die ausserhalb des Stellenplans
-befristet für längstens zwölf Monate angestellt werden.21
-Die Direktionen, die obersten kantonalen Gerichte oder die von
+§ 161. 1 Aushilfen sind Angestellte, die ausserhalb des Stellenplans befristet für längstens zwölf Monate angestellt werden.20
+2 Die Direktionen, die obersten kantonalen Gerichte oder die von
 ihnen ermächtigten Amtsstellen können im Rahmen des Voranschlags
-Aushilfen anstellen.21
-Für das Arbeitsverhältnis gilt diese Verordnung, soweit der Regierungsrat und die obersten kantonalen Gerichte keine besondern Vorschriften erlassen.
-Der Lohn wird gemäss einer Lohnklasse des Einreihungsplans festgelegt.
+Aushilfen anstellen.20
+3 Für das Arbeitsverhältnis gilt diese Verordnung, soweit der Regierungsrat und die obersten kantonalen Gerichte keine besondern
+Vorschriften erlassen.
+4 Der Lohn wird gemäss einer Lohnklasse des Einreihungsplans
+festgelegt.
 
 Praktikantinnen
 und
@@ -2169,17 +2226,16 @@ Praktikanten,
 Auditorinnen
 und Auditoren
 
-§ 162. Die Direktionen und die von ihnen ermächtigten Ämter
+§ 162. 1 Die Direktionen und die von ihnen ermächtigten Ämter
 können im Rahmen des Voranschlags Praktikantinnen und Praktikanten sowie Auditorinnen und Auditoren anstellen.
-Für deren Arbeitsverhältnis gilt diese Verordnung, soweit der Regierungsrat keine besondern Vorschriften erlässt. Er regelt die Entlöhnung mit besondern Richtlinien.
-Die Anstellung und Entlöhnung von Auditorinnen und Auditoren
-der Rechtspflege wird durch übereinstimmende Vorschriften der obersten kantonalen Gerichte im Einvernehmen mit der Finanzdirektion
-geregelt.
+2 Für deren Arbeitsverhältnis gilt diese Verordnung, soweit der Regierungsrat keine besondern Vorschriften erlässt. Er regelt die Entlöhnung mit besondern Richtlinien.
+3 Die Anstellung und Entlöhnung von Auditorinnen und Auditoren der Rechtspflege wird durch übereinstimmende Vorschriften der
+obersten kantonalen Gerichte im Einvernehmen mit der Finanzdirektion geregelt.
 
 Lehrlinge
 
-§ 163. Lehrstellen nach der Bundesgesetzgebung über die Berufsbildung9 sowie solche für die Berufe der Gesundheitspflege werden mit dem Stellenplan festgesetzt.
-Die Löhne für Lehrlinge nach der Bundesgesetzgebung über die
+§ 163. 1 Lehrstellen nach der Bundesgesetzgebung über die Berufsbildung9 sowie solche für die Berufe der Gesundheitspflege werden mit dem Stellenplan festgesetzt.
+2 Die Löhne für Lehrlinge nach der Bundesgesetzgebung über die
 Berufsbildung9 werden von der Finanzdirektion und von den obersten
 kantonalen Gerichten im Einvernehmen mit der Finanzdirektion im
 48
@@ -2190,26 +2246,26 @@ Vollzugsverordnung zum Personalgesetz
 
 Rahmen ortsüblicher Ansätze festgesetzt. Die Löhne für die Lehrlinge
 der Berufe der Gesundheitspflege werden von der Gesundheitsdirektion im Einvernehmen mit der Finanzdirektion festgelegt.
-Kaufmännische und Bürolehrlinge der Zentral- und Bezirksverwaltung werden vom Personalamt angestellt, andere Lehrlinge nach
+3 Kaufmännische und Bürolehrlinge der Zentral- und Bezirksverwaltung werden vom Personalamt angestellt, andere Lehrlinge nach
 Abs. 2 Satz 1 vom zuständigen Amt. Die Anstellung von Lehrlingen
 der Rechtspflege erfolgt durch die obersten kantonalen Gerichte, die
 Gerichte und die Notariate.
-Der Lehrvertrag untersteht dem öffentlichen Recht, vorbehältlich
+4 Der Lehrvertrag untersteht dem öffentlichen Recht, vorbehältlich
 der zwingenden Bestimmungen des Schweizerischen Obligationenrechts8.
 
 XI. Übergangs- und Schlussbestimmungen
-§ 164. Die Ämter und Gerichte übergeben den Angestellten das Abgabe von
+§ 164. 1 Die Ämter und Gerichte übergeben den Angestellten das Abgabe von
 Personalgesetz2 und die massgebenden Verordnungen oder eine Gesetz und
 gleichwertige Übersicht bei Beginn des Arbeitsverhältnisses und infor- Verordnungen
 mieren über Änderungen.
-Die Angestellten haben Anspruch auf kostenlosen Bezug von
+2 Die Angestellten haben Anspruch auf kostenlosen Bezug von
 neuen Ausgaben und Nachträgen der Verordnungen. Sie beziehen
 diese bei der für sie zuständigen Personaldienststelle.
 § 165. Soweit diese Verordnung nicht ausdrücklich etwas anderes Tage, Wochen,
 Monate
 bestimmt, gelten für die Berechnung von Ansprüchen
-a) als Arbeitstage die Arbeitstage der massgebenden 5-, 51/2- oder 6Tage-Woche,
-b) als Wochen oder Monate volle Wochen zu sieben Tagen oder volle
+a. als Arbeitstage die Arbeitstage der massgebenden 5-, 51/2- oder 6Tage-Woche,
+b. als Wochen oder Monate volle Wochen zu sieben Tagen oder volle
 tatsächliche Kalendermonate.
 § 166. Bei der Erteilung jeder Bewilligung wird deren Gültig- Dauer von
 Bewilligungen
@@ -2222,7 +2278,7 @@ die Berechnung der Dienstjahre mit berücksichtigt.
 Bestimmungen gemäss § 22 soll innert einer Legislaturperiode nach von Personaldossiers
 Inkrafttreten dieser Verordnung erfolgen.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 49
 
@@ -2232,22 +2288,22 @@ Aufhebung bisherigen Rechts
 
 Vollzugsverordnung zum Personalgesetz
 
-§ 169. Diese Verordnung tritt am 1. Juli 1999 in Kraft.
-Die nachstehenden Verordnungen, Vollziehungsbestimmungen
+§ 169. 1 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
+2 Die nachstehenden Verordnungen, Vollziehungsbestimmungen
 und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .11
-Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie
+3 Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie
 dem Personalgesetz2, der Personalverordnung3 und dieser Verordnung
 nicht widersprechen.
 
 1
 
 OS 55, 249.
-177.10.
-3 177.11.
-4 177.21.
+LS 177.10.
+3 LS 177.11.
+4 LS 177.21.
 5 Aufgehoben; OS 48, 389.
-6 432.11.
-7 432.111.
+6 LS 432.11.
+7 LS 432.111.
 8 SR 220.
 9 SR 412.10.
 10 SR 832.20.
@@ -2274,16 +2330,18 @@ Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar
 2005.
 18 Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar
 2005.
-19 Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 449). In Kraft seit
+19 Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit
 1. Januar 2005.
-20 Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit
-1. Januar 2005.
-21 Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In
+20 Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In
 Kraft seit 1. Januar 2006.
-22 Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550).
+21 Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550).
 In Kraft seit 1. Januar 2006.
+22 Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696).
+In Kraft seit 1. Januar 2007.
+23 Fassung gemäss RRB vom 6. Dezember 2006 (OS 61, 593). In Kraft seit
+1. Januar 2007.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 51
 
@@ -2377,7 +2435,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 53
 
@@ -2476,7 +2534,7 @@ Forstwart/in mbA
 Gärtner/in
 Hausmeister/in
 Hauswirtschaftliche/r Equipenchef/in
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 55
 
@@ -2576,7 +2634,7 @@ Polizeisoldat des Polizeikorps
 Programmierer/in
 Rechnungsführer/in
 Revisionsassistent/in
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 57
 
@@ -2676,7 +2734,7 @@ Stationsleiter/in
 Techniker/in
 Therapeut/in mbA
 Unterrichtsassistent/in
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 59
 
@@ -2776,7 +2834,7 @@ Revisor/in
 Sanitätschef/in
 Sektorleiter/in
 Stationsleiter/in
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 61
 
@@ -2873,7 +2931,7 @@ Chef/in des Rechnungswesens
 Controller/in mbA
 Habilitierte/r Oberassistent/in
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 63
 
@@ -2953,7 +3011,7 @@ Oberarzt/-ärztin
 Statthalter/in
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 2420
+Klasse 2419
 Amtschef/in
 Bezirksrichter/in
 Chef/in Fach- und Rechtsdienst
@@ -2972,7 +3030,7 @@ Leiter/in des Pflegedienstes
 Notar/in
 Staatsanwalt/-anwältin
 Statthalter/in
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 65
 
@@ -2980,7 +3038,7 @@ Statthalter/in
 
 Vollzugsverordnung zum Personalgesetz
 
-Klasse 2520
+Klasse 2519
 Amtschef/in
 Bezirksrichter/in
 Chefrevisor/in
@@ -2994,7 +3052,7 @@ Staatsanwalt/-anwältin
 Staatsarchivar/in
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
 Verwaltungsdirektor/in
-Klasse 2620
+Klasse 2619
 Amtschef/in
 Bezirksrichter/in
 Geschäftsleitende/r Notariatsinspektor/in
@@ -3006,7 +3064,7 @@ Major des Polizeikorps
 Sonderstaatsanwalt/-anwältin
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
 Verwaltungsdirektor/in
-Klasse 2720
+Klasse 2719
 Amtschef/in
 Chefarzt/-ärztin
 Hauptabteilungschef/in
@@ -3029,7 +3087,7 @@ Vollzugsverordnung zum Personalgesetz
 Oberstleutnant des Polizeikorps
 Präsident/in des Bezirksgerichts Zürich
 Verwaltungsdirektor/in
-Klasse 2920
+Klasse 2919
 Chef/in des Steueramtes
 Direktor/in der Flughafendirektion
 Kommandant/in (Oberst) des Polizeikorps
@@ -3038,31 +3096,31 @@ Präsident/in des Kirchenrates
 Staatsschreiber/in
 Verwaltungsdirektor/in des Universitätsspitals
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 67
 
 68
 
-63 090
-61 826
-60 561
-59 295
-58 031
-56 766
+63 405
+62 135
+60 864
+59 591
+58 321
+57 050
 
-55 500
-54 023
-52 548
-51 070
-49 594
-48 119
-46 643
-45 165
-43 694
+55 778
+54 293
+52 811
+51 325
+49 842
+48 360
+46 876
+45 391
+43 912
 
-42 167
-40 637
+42 378
+40 840
 
 1. Maximum
 Erfahrungsstufe 8
@@ -3090,342 +3148,342 @@ Leistungsstufe 1
 
 Lohnklasse
 
-42 737
-41 188
+42 951
+41 394
 
-56 232
-54 735
-53 239
-51 744
-50 246
-48 749
-47 255
-45 759
-44 264
+56 513
+55 009
+53 505
+52 003
+50 497
+48 993
+47 491
+45 988
+44 485
 
-63 926
-62 642
-61 362
-60 079
-58 796
-57 514
+64 246
+62 955
+61 669
+60 379
+59 090
+57 802
 
 2
 
 Beträge der Lohnklassen
 
-Anhang 2:19
+Anhang 2:23
 
-43 463
-41 886
+43 680
+42 095
 
-57 160
-55 638
-54 117
-52 596
-51 072
-49 552
-48 030
-46 510
-44 988
+57 446
+55 916
+54 388
+52 859
+51 327
+49 800
+48 270
+46 743
+45 213
 
-64 986
-63 680
-62 375
-61 071
-59 769
-58 464
+65 311
+63 998
+62 687
+61 376
+60 068
+58 756
 
 3
 
-44 329
-42 749
+44 551
+42 963
 
-58 307
-56 754
-55 200
-53 648
-52 093
-50 541
-48 990
-47 436
-45 884
+58 599
+57 038
+55 476
+53 916
+52 353
+50 794
+49 235
+47 673
+46 113
 
-66 291
-64 963
-63 630
-62 300
-60 968
-59 636
+66 622
+65 288
+63 948
+62 612
+61 273
+59 934
 
 4
 
-45 375
-43 785
+45 602
+44 004
 
-59 693
-58 103
-56 511
-54 922
-53 331
-51 739
-50 147
-48 556
-46 965
+59 991
+58 394
+56 794
+55 197
+53 598
+51 998
+50 398
+48 799
+47 200
 
-67 873
-66 510
-65 145
-63 784
-62 421
-61 056
+68 212
+66 843
+65 471
+64 103
+62 733
+61 361
 
 5
 
-46 620
-44 984
+46 853
+45 209
 
-61 343
-59 706
-58 071
-56 434
-54 799
-53 164
-51 528
-49 889
-48 255
+61 650
+60 005
+58 361
+56 716
+55 073
+53 430
+51 786
+50 138
+48 496
 
-69 755
-68 354
-66 951
-65 547
-64 147
-62 745
+70 104
+68 696
+67 286
+65 875
+64 468
+63 059
 
 6
 
-48 080
-46 390
+48 320
+46 622
 
-63 280
-61 590
-59 901
-58 211
-56 524
-54 835
-53 147
-51 457
-49 766
+63 596
+61 898
+60 201
+58 502
+56 807
+55 109
+53 413
+51 714
+50 015
 
-71 964
-70 518
-69 070
-67 623
-66 175
-64 728
+72 324
+70 871
+69 415
+67 961
+66 506
+65 052
 
 7
 
-49 775
-48 022
+50 024
+48 262
 
-65 526
-63 778
-62 027
-60 277
-58 526
-56 775
-55 027
-53 275
-51 527
+65 854
+64 097
+62 337
+60 578
+58 819
+57 059
+55 302
+53 541
+51 785
 
-74 527
-73 029
-71 528
-70 027
-68 528
-67 026
+74 900
+73 394
+71 886
+70 377
+68 871
+67 361
 
 8
 
-51 723
-49 901
+51 982
+50 151
 
-68 111
-66 290
-64 470
-62 649
-60 829
-59 007
-57 187
-55 366
-53 546
+68 452
+66 621
+64 792
+62 962
+61 133
+59 302
+57 473
+55 643
+53 814
 
-77 478
-75 916
-74 357
-72 794
-71 233
-69 674
+77 865
+76 296
+74 729
+73 158
+71 589
+70 022
 
 9
 
-53 946
-52 043
+54 216
+52 303
 
-71 060
-69 158
-67 257
-65 354
-63 454
-61 552
-59 650
-57 747
-55 846
+71 415
+69 504
+67 593
+65 681
+63 771
+61 860
+59 948
+58 036
+56 125
 
-80 839
-79 209
-77 579
-75 950
-74 320
-72 690
+81 243
+79 605
+77 967
+76 330
+74 692
+73 053
 
 10
 
-56 461
-54 467
+56 743
+54 739
 
-74 397
-72 404
-70 410
-68 419
-66 424
-64 434
-62 440
-60 446
-58 454
+74 769
+72 766
+70 762
+68 761
+66 756
+64 756
+62 752
+60 748
+58 746
 
-84 645
-82 936
-81 229
-79 521
-77 813
-76 104
+85 068
+83 351
+81 635
+79 919
+78 202
+76 485
 
 11
 
-59 291
-57 195
+59 587
+57 481
 
-78 149
-76 054
-73 960
-71 863
-69 768
-67 674
-65 577
-63 483
-61 386
+78 540
+76 434
+74 330
+72 222
+70 117
+68 012
+65 905
+63 800
+61 693
 
-88 928
-87 131
-85 335
-83 539
-81 743
-79 946
+89 373
+87 567
+85 762
+83 957
+82 152
+80 346
 
 12
 
-62 455
-60 244
+62 767
+60 545
 
-82 350
-80 139
-77 928
-75 718
-73 506
-71 297
-69 088
-66 877
-64 666
+82 762
+80 540
+78 318
+76 097
+73 874
+71 653
+69 433
+67 211
+64 989
 
-92 958
-91 822
-89 925
-88 031
-86 135
-84 242
+93 423
+92 281
+90 375
+88 471
+86 566
+84 663
 
 13
 
-65 977
-63 639
+66 307
+63 957
 
-87 021
-84 682
-82 344
-80 006
-77 668
-75 330
-72 992
-70 654
-68 316
+87 456
+85 105
+82 756
+80 406
+78 056
+75 707
+73 357
+71 007
+68 658
 
-98 288
-96 284
-94 279
-92 275
-91 027
-89 025
+98 779
+96 765
+94 750
+92 736
+91 482
+89 470
 
 14
 
-69 879
-67 400
+70 228
+67 737
 
-91 437
-89 714
-87 236
-84 755
-82 275
-79 797
-77 318
-74 836
-72 359
+91 894
+90 163
+87 672
+85 179
+82 686
+80 196
+77 705
+75 210
+72 721
 
-104 189
-102 063
-99 940
-97 813
-95 687
-93 564
+104 710
+102 573
+100 440
+98 302
+96 165
+94 032
 
 15
 
 177.111
 Vollzugsverordnung zum Personalgesetz
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
-109 942
-107 683
-106 179
-103 922
-101 663
-99 404
+110 492
+108 221
+106 710
+104 442
+102 171
+99 901
 
-97 144
-94 508
-91 874
-89 995
-87 359
-84 724
-82 087
-79 453
-76 817
+97 630
+94 981
+92 333
+90 445
+87 796
+85 148
+82 497
+79 850
+77 201
 
-74 180
-71 546
+74 551
+71 904
 
 1. Maximum
 Erfahrungsstufe 8
@@ -3453,288 +3511,288 @@ Leistungsstufe 1
 
 Lohnklasse
 
-78 908
-76 099
+79 303
+76 479
 
-103 414
-100 607
-97 800
-94 991
-92 186
-90 135
-87 330
-84 521
-81 716
+103 931
+101 110
+98 289
+95 466
+92 647
+90 586
+87 767
+84 944
+82 125
 
-117 093
-114 686
-112 282
-109 875
-107 469
-105 819
+117 678
+115 259
+112 843
+110 424
+108 006
+106 348
 
 17
 
 Beträge der Lohnklassen
 
-84 081
-81 089
+84 501
+81 494
 
-109 521
-107 284
-104 288
-101 295
-98 298
-95 303
-92 310
-90 072
-87 077
+110 069
+107 820
+104 809
+101 801
+98 789
+95 780
+92 772
+90 522
+87 512
 
-124 922
-122 356
-119 787
-117 222
-114 655
-112 087
+125 547
+122 968
+120 386
+117 808
+115 228
+112 647
 
 18
 
-89 728
-86 529
+90 177
+86 962
 
-117 010
-113 810
-110 610
-107 412
-104 969
-101 770
-98 570
-95 371
-92 172
+117 595
+114 379
+111 163
+107 949
+105 494
+102 279
+99 063
+95 848
+92 633
 
-133 465
-130 723
-127 980
-125 237
-122 495
-119 753
+134 132
+131 377
+128 620
+125 863
+123 107
+120 352
 
 19
 
-95 114
-91 692
+95 590
+92 150
 
-125 159
-121 737
-118 313
-114 890
-111 469
-108 047
-105 382
-101 959
-98 538
+125 785
+122 346
+118 905
+115 464
+112 026
+108 587
+105 909
+102 469
+99 031
 
-142 759
-139 826
-136 891
-133 958
-131 025
-128 093
+143 473
+140 525
+137 575
+134 628
+131 680
+128 733
 
 20
 
-101 780
-98 115
+102 289
+98 606
 
-133 996
-130 333
-126 669
-123 006
-119 341
-115 677
-112 014
-108 351
-105 443
+134 666
+130 985
+127 302
+123 621
+119 938
+116 255
+112 574
+108 893
+105 970
 
-152 840
-149 701
-146 559
-143 420
-140 278
-137 138
+153 604
+150 450
+147 292
+144 137
+140 979
+137 824
 
 21
 
-108 233
-105 064
+108 774
+105 589
 
-143 561
-139 635
-135 708
-131 784
-127 861
-123 934
-120 007
-116 082
-112 157
+144 279
+140 333
+136 387
+132 443
+128 500
+124 554
+120 607
+116 662
+112 718
 
-163 749
-160 385
-157 019
-153 656
-150 291
-146 927
+164 568
+161 187
+157 804
+154 424
+151 042
+147 662
 
 22
 
-116 014
-111 806
+116 594
+112 365
 
-153 884
-149 675
-145 469
-141 261
-137 053
-132 845
-128 638
-124 430
-120 222
+154 653
+150 423
+146 196
+141 967
+137 738
+133 509
+129 281
+125 052
+120 823
 
-175 524
-171 917
-168 309
-164 703
-161 098
-157 490
+176 402
+172 777
+169 151
+165 527
+161 903
+158 277
 
 23
 
-124 394
-119 882
+125 016
+120 481
 
-164 999
-160 488
-155 975
-151 464
-146 953
-142 440
-137 929
-133 417
-128 907
+165 824
+161 290
+156 755
+152 221
+147 688
+143 152
+138 619
+134 084
+129 552
 
-188 202
-184 334
-180 467
-176 600
-172 734
-168 866
+189 143
+185 256
+181 369
+177 483
+173 598
+169 710
 
 24
 
-133 399
-128 560
+134 066
+129 203
 
-176 944
-172 106
-167 266
-162 429
-157 590
-152 753
-147 914
-143 075
-138 238
+177 829
+172 967
+168 102
+163 241
+158 378
+153 517
+148 654
+143 790
+138 929
 
-201 826
-197 680
-193 532
-189 386
-185 238
-181 091
+202 835
+198 668
+194 500
+190 333
+186 164
+181 996
 
 25
 
-143 056
-137 866
+143 771
+138 555
 
-189 753
-184 564
-179 376
-174 188
-168 999
-163 808
-158 620
-153 433
-148 245
+190 702
+185 487
+180 273
+175 059
+169 844
+164 627
+159 413
+154 200
+148 986
 
-216 435
-211 989
-207 543
-203 093
-198 648
-194 199
+217 517
+213 049
+208 581
+204 108
+199 641
+195 170
 
 26
 
-153 391
-147 827
+154 158
+148 566
 
-203 463
-197 897
-192 334
-186 772
-181 208
-175 645
-170 083
-164 518
-158 953
+204 480
+198 886
+193 296
+187 706
+182 114
+176 523
+170 933
+165 341
+159 748
 
-232 073
-227 304
-222 536
-217 767
-212 998
-208 230
+233 233
+228 441
+223 649
+218 856
+214 063
+209 271
 
 27
 
-164 433
-158 471
+165 255
+159 263
 
-218 108
-212 144
-206 181
-200 215
-194 253
-188 290
-182 325
-176 362
-170 398
+219 199
+213 205
+207 212
+201 216
+195 224
+189 231
+183 237
+177 244
+171 250
 
-243 668
-238 556
-233 444
-228 333
-223 221
+244 886
+239 749
+234 611
+229 475
+224 337
 
 28
 
-176 211
-169 820
+177 092
+170 669
 
-233 730
-227 339
-220 947
-214 556
-208 165
-201 774
-195 383
-188 993
-182 601
+234 899
+228 476
+222 052
+215 629
+209 206
+202 783
+196 360
+189 938
+183 514
 
-255 641
-250 164
-244 684
-239 207
+256 919
+251 415
+245 907
+240 403
 
 29
 
