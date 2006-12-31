@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.221"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Änderung des Obligationenrechts (Miete und Pacht)"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/2096/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/754"
 format: "pdf"
 ---
@@ -182,9 +182,8 @@ des Vorsitzenden auf rechtzeitiges Gesuch hin vertreten lassen. Der
 Gegenpartei ist von der Bewilligung der Vertretung umgehend Kenntnis
 zu geben.
 2
-Die Vertretung durch den Ehegatten, die Eltern, mündige Kinder oder
-Geschwister und die Vertretung des Vermieters durch den Verwalter der
-Liegenschaft sind in allen Fällen gestattet.
+Die Vertretung durch den Ehegatten, den eingetragenen Partner, die
+Eltern, mündige Kinder oder Geschwister und die Vertretung des Vermieters durch den Verwalter der Liegenschaft sind in allen Fällen gestattet. 3)
 3
 Vertreter haben sich auf Verlangen der Schlichtungsbehörde durch eine
 schriftliche Vollmacht auszuweisen.
@@ -199,6 +198,10 @@ Die Bestellung eines unentgeltlichen Rechtsvertreters ist ausgeschlossen.
 
 (AGS Bd. 14 S. 373).
 2) SR 281.1
+3) Fassung gemäss Ziffer 6 der Verordnung über die Anpassungen der kantonalen
+
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 179).
 
 4
 
