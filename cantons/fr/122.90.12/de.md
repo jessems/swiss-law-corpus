@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.12"
 title: "Beschluss über die Personalverwaltung der Verwaltungseinheiten, die versuchsweise die Führung mit Leistungsauftrag anwenden"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/26780/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5820"
 format: "pdf"
 ---
@@ -300,7 +300,7 @@ Finanzverwaltung an den Staatsrat weitergeleitet.
 Art. 18
 Inkrafttreten und Veröffentlichung
 1 Dieser Beschluss tritt am 1. Januar 2002 in Kraft und gilt bis zum
-31. Dezember 2006.
+31. Dezember 2007.
 2 Er
 wird im Amtsblatt veröffentlicht und in die Amtliche
 Gesetzessammlung aufgenommen.
