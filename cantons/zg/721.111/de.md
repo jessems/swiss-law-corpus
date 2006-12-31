@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.111"
 title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2004-08-28"
-source: "https://www.lexfind.ch/tolv/101699/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19794"
 format: "pdf"
 ---
@@ -41,12 +41,13 @@ GS 26, 449
 BGS 721.11
 
 1
-1. 1. 2005 - 27
+2. A. – 1. 1. 2007 – 0
 
 721.111
 §2
 2. Kleinbauten
-Kleinbauten sind eingeschossige, nicht Wohn- oder Gewerbezwecken dienende Nebengebäude von höchstens 50 m2 Grundfläche, 3,50 m Gebäudehöhe und 5 m Firsthöhe. Die Einwohnergemeinden können in ihren Bauordnungen niedrigere Masse festlegen.
+Kleinbauten sind eingeschossige, nicht Wohn- oder Gewerbezwecken
+dienende Nebengebäude von höchstens 50 m2 Grundfläche, 3,50 m Gebäudehöhe und 5 m Firsthöhe. Die Einwohnergemeinden können in ihren Bauordnungen niedrigere Masse festlegen.
 §3
 3. Einkaufszentren
 1
@@ -122,7 +123,7 @@ Der Gebäudeabstand ist die kürzeste Entfernung zwischen zwei Gebäudefassaden.
 Fassung gemäss Änderung vom 1. Juni 2004 (GS 28, 95); in Kraft am 1. Juli 2004.
 
 3
-1. 1. 2005 - 27
+2. A. – 1. 1. 2007 – 0
 
 721.111
 3
@@ -204,7 +205,7 @@ der zweckbestimmten Geschossflächen zur gesamten anzurechnenden Ge1)
 Fassung gemäss Änderung vom 1. Juni 2004 (GS 28, 95); in Kraft am 1. Juli 2004.
 
 5
-1. 1. 2005 - 27
+2. A. – 1. 1. 2007 – 0
 
 721.111
 schossfläche zu ermitteln. Für diese Berechnung allein sind die Dachgeschossflächen anrechenbar. Wo die Baumassenziffer gilt, sind die Mindestnutzungsanteile nach dem Bauvolumen in Kubikmetern zu bestimmen.
@@ -269,10 +270,10 @@ Niveaulinien
 Niveaulinien bestimmen die Höhe der Strassen- oder Wegachse.
 2
 Sie sind für die zulässige Erdgeschosskote von Gebäuden massgebend.
-Bei Strassen und Wegen mit Gefälle gilt die Höhe der Niveaulinie in der Mitte der Strassenfassade des Gebäudes. Bei Bauten und Anlagen von über 25 m
-Länge gelten je die Höhen der Niveaulinien im ersten und letzten Drittel der
-Strassenfassade des Gebäudes. Bei zusammengesetzten Gebäuden ist die
-Niveaulinie für jeden Gebäudeteil gesondert zu ermitteln.
+Bei Strassen und Wegen mit Gefälle gilt die Höhe der Niveaulinie in der
+Mitte der Strassenfassade des Gebäudes. Bei Bauten und Anlagen von über
+25 m Länge gelten je die Höhen der Niveaulinien im ersten und letzten Drittel der Strassenfassade des Gebäudes. Bei zusammengesetzten Gebäuden ist
+die Niveaulinie für jeden Gebäudeteil gesondert zu ermitteln.
 § 231)
 Mehrfamilienhaus
 Als Mehrfamilienhäuser gelten Gebäude mit drei und mehr Wohneinheiten. Andere Wohngebäude, Reiheneinfamilienhäuser und Terrassenhäuser
@@ -286,7 +287,7 @@ um mindestens 3 m horizontal versetzt sind.
 Fassung gemäss Änderung vom 1. Juni 2004 (GS 28, 95); in Kraft am 1. Juli 2004.
 
 7
-1. 1. 2005 - 27
+2. A. – 1. 1. 2007 – 0
 
 721.111
 2. Abschnitt
@@ -313,7 +314,7 @@ zuständigen Dienststellen weiter, sobald sie Entscheide koordinieren muss.
 3. Baugesuch, Pläne und Beilagen im Besonderen
 1
 Dem Baugesuch sind folgende Pläne in dreifacher Ausfertigung, gefalzt
-im Format A4 (210297 mm) beizulegen:
+im Format A4 (210297 mm) beizulegen:
 a) Grundbuchplankopie (wo noch nicht erhältlich, ein Situationsplan) mit
 Angaben der Lage und Abstände der Bauten gegenüber Strassen, Nachbargrundstücken und Gebäuden sowie Baulinien; der strassenmässigen
 Erschliessung, der Baulinien, der Abwasserbeseitigung;
@@ -366,7 +367,7 @@ Der Gemeinderat kann Bewilligungen von Arealbebauungen, welche in
 der Regel drei Jahre seit Rechtskraft gültig sind, auf schriftliches Gesuch hin
 jeweils um höchstens zwei Jahre erstrecken.
 9
-1. 1. 2005 - 27
+2. A. – 1. 1. 2007 – 0
 
 721.111
 § 31
@@ -442,7 +443,7 @@ e) die Bewertung des alten Besitzstandes bzw. die Festsetzung der für Geldausgl
 2
 Die für die Umlegung wesentlichen öffentlich-rechtlichen Eigentumsbeschränkungen (Zonenpläne, Sondernutzungspläne usw.) sind zu belegen.
 11
-1. 1. 2005 - 27
+2. A. – 1. 1. 2007 – 0
 
 721.111
 § 37
@@ -481,7 +482,7 @@ b) bei Änderung von Dienstbarkeiten und Grundlasten, Vormerkungen und
 Anmerkungen ein Verzeichnis derselben nach altem und neuem Zustand;
 c) die erforderlichen Bewertungen.
 2
-Im übrigen gelten sinngemäss die Bestimmungen über die Landumlegung.
+Im Übrigen gelten sinngemäss die Bestimmungen über die Landumlegung.
 1)
 
 SR 210
@@ -531,7 +532,7 @@ d) Begehren um Sachleistung.
 Betroffene Rechte, die sich aus der Erwerbstabelle ergeben oder sonst
 offenkundig sind, werden von Amtes wegen berücksichtigt.
 13
-1. 1. 2005 - 27
+2. A. – 1. 1. 2007 – 0
 
 721.111
 § 43
@@ -550,6 +551,7 @@ seines Gebrauches erkennbar wird.
 Nachträgliche Forderungen und Begehren sind innerhalb von sechs Monaten geltend zu machen, seit die enteignete Person vom Bestand oder von
 der Inanspruchnahme oder der Schädigung des Rechtes Kenntnis erhalten
 hat. Sie erlöschen jedenfalls zehn Jahre nach Vollendung des Werkes.
+
 § 44
 5. Verteilung der Entschädigung
 1
@@ -567,8 +569,15 @@ die Berechtigten ist die Zustimmung der Grundpfand- und Grundlastberechtigten er
 6. Verteilungsplan für die Entschädigung
 1
 Können sich die Parteien über die Auszahlung der Entschädigung nicht
-einigen, entwirft die Schätzungskommission unter Beizug des Grundbuchamtes einen Verteilungsplan. Die Vorschriften über den Verteilungsplan bei
-der Zwangsverwertung von Grundstücken sind sinngemäss anzuwenden.
+einigen, entwirft die Schätzungskommission unter Beizug des Grundbuchund Vermessungsamtes1) einen Verteilungsplan. Die Vorschriften über den
+Verteilungsplan bei der Zwangsverwertung von Grundstücken sind sinngemäss anzuwenden.
+1)
+
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
+
+14
+
+721.111
 2
 Die Schätzungskommission legt den Verteilungsplan während 30 Tagen
 unter Anzeige an die Beteiligten auf. Diese können während der Auflagefrist
@@ -576,9 +585,6 @@ Einsprache erheben.
 3
 Die Schätzungskommission entscheidet über die Einsprachen und den
 Verteilungsplan.
-14
-
-721.111
 § 46
 7. Auszahlung von Enteignungsentschädigungen an Gläubiger
 1
@@ -586,13 +592,14 @@ Die Auszahlung an Grundpfand-, Grundlast- und Nutzniessungsberechtigte setzt vor
 hinterlegt.
 2
 Werden Grundpfandverschreibungen und Schuldbriefe vollständig
-gelöscht, lässt die Schätzungskommission durch das Grundbuchamt bei der
-Verteilung allen Pfandgläubigern für den ungedeckt bleibenden Betrag ihrer
-Forderungen einen Pfandausfallschein ausstellen.
+gelöscht, lässt die Schätzungskommission durch das Grundbuch- und Vermessungsamt1) bei der Verteilung allen Pfandgläubigern für den ungedeckt
+bleibenden Betrag ihrer Forderungen einen Pfandausfallschein ausstellen.
+
 § 47
 8. Grundbuch- und Titelbereinigung
 1
-Nach der Verteilung nimmt das Grundbuchamt die notwendigen Änderungen und Löschungen im Grundbuch sowie die Berichtigung oder Entkräftung der Pfandtitel vor.
+Nach der Verteilung nimmt das Grundbuch- und Vermessungsamt1) die
+notwendigen Änderungen und Löschungen im Grundbuch sowie die Berichtigung oder Entkräftung der Pfandtitel vor.
 2
 Ist ein Pfandtitel nicht eingereicht worden, so erfolgen die erforderlichen
 Löschungen oder Abänderungen im Grundbuch trotzdem. Diese sind durch
@@ -605,20 +612,22 @@ oder Abänderung strafbar wäre.
 Schlussbestimmungen
 § 48
 Kantonale Fachstelle
-Das Amt für Raumplanung ist die kantonale Fachstelle für Raumplanung1).
+Das Amt für Raumplanung ist die kantonale Fachstelle für Raumplanung2).
+1)
+2)
+
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
+Art. 31 Bundesgesetz über die Raumplanung vom 22. Juni 1979, SR 700.
+
+15
+2. A. – 1. 1. 2007 – 0
+
+721.111
 § 49
 Kommission für Natur- und Landschaftsschutz
 Die Natur- und Landschaftsschutzkommission kann den Behörden von
 Kanton und Gemeinden, welche das Natur- und Landschaftsschutzrecht vollziehen, in wichtigen Fällen schriftliche und mündliche Stellungnahmen
 unterbreiten und an Augenscheinen teilnehmen.
-1)
-
-Art. 31 Bundesgesetz über die Raumplanung vom 22. Juni 1979, SR 700
-
-15
-1. 1. 2005 - 27
-
-721.111
 § 501)
 Schätzungskommission
 Die Entschädigungen für Aufwendungen der Schätzungskommission
