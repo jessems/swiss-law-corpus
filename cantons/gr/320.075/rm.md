@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.075"
 title: "Kostentarif im Zivilverfahren"
 lang: "rm"
-version: "2002-08-13"
-source: "https://www.lexfind.ch/tolv/48422/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48426/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9131"
 format: "pdf"
 ---
@@ -28,53 +28,48 @@ Art.
 Procedura da mediaziun
 
 En la procedura davant la presidenta cirquitala sco mediatura
-resp. il president cirquital sco mediatur importa la taxa da
-dretgira:
+resp. davant il president cirquital sco mediatur importa la taxa
+da dretgira:
 Art.
 
 2 2
 
-fr.
+fr. 50.– fin 400.–
 
-50.– fin
-
-400.–
-
-Proceduras d'empima instanza
+Proceduras d'emprima instanza
 a) dispitas da dretg patrimonial
 
 En chaussas civilas concernent il dretg patrimonial valan las suandantas tariffas per las taxas da dretgira:
 –
 
-tar proceduras davant la derschadra singula u il
+tar proceduras davant la derschadra singula u davant il
 derschader singul
+fr. 100.– fin 3 000.–
 
-fr. 100.– fin 3000.–
+–
 
 tar proceduras davant la giunta da la dretgira
 districtuala
 
-fr. 500.– fin 8000.–
+fr. 500.– fin 8 000.–
 
 –
 
 tar proceduras davant la dretgira districtuala
 
-fr. 1000.– fin 20000.–
+fr. 1 000.– fin 20 000.–
 
 –
 
 tar proceduras davant la giunta da la dretgira
 chantunala u davant la dretgira chantunala
 
-fr. 500.– fin 20000.–
+fr. 500.– fin 20 000.–
 
-tar proceduras davant la presidenta u il president da la
-dretgira chantunala
+tar proceduras davant la presidenta u davant il
+president da la dretgira chantunala
 
-fr. 100.– fin 2000.–
-
-–
+fr. 100.– fin 2 000.–
 
 –
 
@@ -87,12 +82,14 @@ b) proceduras da dretg betg patrimonial
 Tar proceduras da dretg betg patrimonial importa la taxa da
 dretgira:
 
-fr. 500.– fin 8000.–
+fr. 500.– fin 8 000.–
 
-Tar decisiuns da la giunta da la dretgira districtuala en proceduras
-d'adopziun e sco autoritad d'emprima instanza en chaussas
-tutelaras:
+Tar decisiuns da la giunta da la dretgira districtuala en
+proceduras d'adopziun e sco autoritad d'emprima instanza en
+chaussas tutelaras:
+
 fr. 100.– fin 3 500.–
+
 Art.
 
 4 4
@@ -107,21 +104,16 @@ b)
 Art.
 
 per proceduras summaras, numnadamain per
-proceduras da cumond, per segirar ina cumprova
-periclitada
+proceduras da cumond uffizial, per segirar ina
+cumprova periclitada
 
-fr.
-
-50.– fin 3500.–
+fr. 50.– fin 3 500.–
 
 tar l'ordinaziun da mesiras u tar il relasch da
 disposiziuns sin dumonda d'ina partida u sin basa d'ina
-tractativa giudiziala (art. 1 ss., 8 LItCCS 5 , art. 2
-OECGtDO 6 )
+tractativa giudiziala (art. 1 ss., 8 LItCCS 6 )
 
-fr.
-
-50.– fin 4000.–
+fr. 50.– fin 4 000.–
 
 5 7
 
@@ -132,7 +124,7 @@ a)
 
 per la dretgira chantunala sco instanza d'appellaziun
 
-fr. 500.– fin 20000.–
+fr. 500.– fin 20 000.–
 
 b)
 c)
@@ -144,21 +136,21 @@ Art.
 per la giunta da la dretgira chantunala sco instanza da
 recurs
 
-fr. 100.– fin 5000.–
+fr. 100.– fin 5 000.–
 
-per la presidenta resp. il president da la dretgira
+per la presidenta resp. per il president da la dretgira
 chantunala sco instanza da recurs
 
-fr. 100.– fin 2500.–
+fr. 100.– fin 2 500.–
 
 per la giunta da la dretgira districtuala sco autoritad da
 surveglianza en chaussas tutelaras
 
-fr. 100.– fin 3000.–
+fr. 100.– fin 3 000.–
 
 tar recurs en la procedura da cumonds uffizials e cunter
 disposiziuns presidialas tenor l'art. 237 PC 8
-fr. 200.– fin 4000.–
+fr. 200.– fin 4 000.–
 6
 
 Cas spezials
@@ -201,17 +193,22 @@ Tariffas
 
 9 Las taxas per scrittiras importan per mintga pagina cumenzada:
 
-per l'exemplar original da decisiuns, per il protocol da las tractativas,
-per disposiziuns sco er per la correspundenza processuala e per
-citaziuns
+a)
 
-fr. 15.–
+b)
 
-per mintga fotocopia fatga en il rom da la procedura
+per l'exemplar original da decisiuns, per il protocol da
+las tractativas, per disposiziuns sco er per la
+correspundenza processuala e per citaziuns
+
+fr. 16.–
+
+per mintga fotocopia che vegn fatga en il rom da la
+procedura
 
 fr. 1.–
 
-2 Per documents che stattan tar las actas na dastgan vegnir quintadas naginas taxas per scittiras e per fotocopias.
+2 Per documents che stattan tar las actas na dastgan vegnir quintadas naginas taxas per scrittiras e per fotocopias.
 
 II.
 
@@ -240,12 +237,12 @@ Art.
 
 Perditgas
 
-1 A las perditgas che vegnan citadas avant dretgira per l'interrogaziun en in process, sto vegnir pajada ina indemnisaziun
+1 A las perditgas che vegnan citadas davant dretgira per l'interrogaziun en in process, sto vegnir pajada ina
 
-da perditgas da 20 francs per ura, però en total betg dapli che 100 francs per l'entir di. Il temp, per il qual la perditga
-vegn indemnisada, cumpiglia il viadi per vegnir e turnar e tut la durada che la perditga sto sa trategnair al lieu da
-dretgira.
+indemnisaziun da perditgas da 20 francs per ura, però en total betg dapli che 100 francs per l'entir di. Il temp, per il qual
+la perditga vegn indemnisada, cumpiglia il viadi per vegnir e per turnar e tut la durada che la perditga sto sa trategnair al
 
+lieu da dretgira.
 2 L'indemnisaziun per infurmaziuns en scrit da persunas privatas sa drizza tenor l'alinea 1.
 3 Per mintga past principal che sto vegnir mangià ordaifer, per la pernottaziun e per las spesas da viadi valan mintgamai
 
@@ -274,14 +271,6 @@ versiun tenor CR dals 13 d'avust 2002
 
 versiun tenor CR dals 13 d'avust 2002
 
-5
-
-DG 210.100
-
-6
-
-DG 210.200
-
 7
 
 versiun tenor CR dals 13 d'avust 2002
@@ -292,7 +281,8 @@ DG 320.000
 
 9
 
-versiun tenor CR dals 13 d'avust 2002
+versiun tenor l'art. 18 cifra 3 da l'ordinaziun davart ils custs en proceduras administrativas dals 12 da december 2006;
+entrà en vigur il 1. da schaner 2007
 
 10
 
