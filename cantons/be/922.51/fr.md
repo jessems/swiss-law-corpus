@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.51"
 title: "Verordnung über die Verhütung und Entschädigung von Wildschäden"
 lang: "fr"
-version: "2003-05-01"
-source: "https://www.lexfind.ch/tolv/100240/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/100251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19565"
 format: "pdf"
 ---
@@ -13,37 +13,44 @@ format: "pdf"
 22 novembre 1995
 
 Ordonnance
-concernant la prévention et l'indemnisation des dommages causés
-par le gibier
-(Ordonnance sur les dommages causés par le gibier; ODG)
+concernant la prévention et l’indemnisation des dommages causés
+par la faune sauvage (Ordonnance sur les dommages causés par la
+faune sauvage; ODFS) [Teneur du 18. 10. 2006]
 Le Conseil-exécutif du canton de Berne,
 vu l'article 34 de la loi du 25 mars 2002 sur la chasse et la protection de la faune sauvage (LCh) [RSB
 922.11], [Teneur du 26. 2. 2003]
 sur proposition de la Direction de l'économie publique,
 arrête:
 1. Prévention
-Article premier
-Mesures de protection
-1 Il y a lieu de prendre toutes les mesures que l'on peut raisonnablement exiger, en vue de la prévention
+Art. 1 [Teneur du 18. 10. 2006]
+Conseils, remise de produits de protection et tir d’animaux sauvages [Teneur du 18. 10. 2006]
+1 L’Inspection de la chasse conseille gratuitement la population, en particulier les personnes actives dans
 
-des dommages causés par le gibier.
-2 L'Inspection de la chasse ordonne les mesures appropriées, notamment la remise gratuite de produits
+l’agriculture et la sylviculture, en matière de mesures de prévention des dommages causés par la faune
+sauvage.
+2 Elle peut, à des fins de prévention des dommages causés par la faune sauvage, remettre gratuitement
 
-de protection ainsi que le tir de certains animaux – protégés ou dont la chasse est autorisée – qui causent
-des dommages importants.
+des produits de protection et ordonne le tir de certains animaux qui causent des dommages importants.
+3 La remise gratuite de produits de protection aux exploitants et exploitantes de forêts se fait
+
+exclusivement en faveur d’essences en station.
+4 En forêt, les mesures selon l’alinéa 2 sont prises de concert avec les forestiers de triage et forestières
+
+de triage compétents.
 Art. 2
 Contributions
-L'Inspection de la chasse peut allouer des contributions prélevées sur le Fonds des dommages causés
-par le gibier pour des mesures de prévention plus étendues, notamment en vue de la prévention de
-dommages dans les exploitations d'horticulteurs ou d'horticultrices, dans les pépinières ainsi que dans les
-forêts.
+L'Inspection de la chasse peut allouer des contributions prélevées sur le Fonds pour les dommages
+causés par la faune sauvage [Teneur du 18. 10. 2006] pour des mesures de prévention plus étendues,
+notamment en vue de la prévention de dommages dans les exploitations d'horticulteurs ou d'horticultrices,
+dans les pépinières ainsi que dans les forêts.
 2. Indemnisation
 Art. 3
 Obligation de réparer le dommage
-1 Le dommage causé à la forêt, aux cultures agricoles et aux animaux de rente ainsi que dans les refuges
+1 Le dommage causé à la forêt, aux cultures agricoles et aux animaux de rente par des animaux désignés
 
-fédéraux de chasse par des animaux désignés par le droit fédéral est indemnisé équitablement. [Teneur
-du 26. 2. 2003]
+par le droit fédéral est indemnisé équitablement, pour autant que l’exploitant lésé ou l’exploitante lésée a
+pris toutes les mesures raisonnablement exigibles pour prévenir des dommages causés par la faune
+sauvage. [Teneur du 18. 10. 2006]
 2 Ne sont pas réparés
 
 a
@@ -53,12 +60,12 @@ les dommages mineurs dont l'estimation ne dépasse pas 100 francs;
 b
 
 les dommages causés par des animaux contre lesquels la défense personnelle est autorisée
-conformément à l'article 46 LCh [RSB 922.11];
+conformément à l'article 8 de l’ordonnance du 26 février 2003 sur la chasse (OCh) [RSB
+922.111]; [Teneur du 18. 10. 2006]
 
 c
 
-les dommages qui auraient pu être évités par des mesures de protection que l'on peut
-raisonnablement exiger;
+... [Abrogée le 18. 10. 2006]
 
 d
 
@@ -75,8 +82,9 @@ les dommages causés aux arbres fruitiers et aux espèces d'arbres non conformes
 
 g
 
-les dommages aux herbages causés par des chamois, des cerfs, des bouquetins ainsi que par
-des sangliers sur des surfaces consacrées exclusivement à la pâture;
+les dommages aux herbages causés par des chamois, des cerfs, des bouquetins, ainsi que par
+des sangliers dans les zones d’estivage situées au-dessus de la limite de la forêt; [Teneur du 18.
+10. 2006]
 
 h
 
@@ -84,19 +92,21 @@ les dommages aux herbages causés par des chevreuils ainsi que
 
 i
 
-les dommages causés dans des domaines fédéraux, cantonaux ou communaux.
+les dommages causés à des biens fédéraux et cantonaux. [Teneur du 18. 10. 2006]
 
 3 Une contribution prélevée sur le Fonds pour les dommages causés par la faune sauvage peut être
 
 allouée dans les cas de rigueur, lors de dommages répétés causés également par des animaux dont la
-chasse est interdite. La Direction de l'économie publique statue définitivement sur les recours contre les
-décisions de contribution. [Teneur du 26. 2. 2003]
+chasse est interdite. [Teneur du 18. 10. 2006]
 4 Les dommages causés par le lynx, le castor, la loutre, l'aigle, l'ours ou le loup, doivent apparaître
 
 séparément. [Introduit le 26. 2. 2003]
 Art. 4
 Organes d'estimation
-1 L'estimation des dommages causés par le gibier est effectuée par les gardes-faune cantonaux.
+1 L’estimation des dommages causés par la faune sauvage est effectuée par les gardes-faune cantonaux.
+
+En forêt, l’estimation est effectuée de concert avec les forestiers de triage et forestières de triage
+compétents. [Teneur du 18. 10. 2006]
 2 L'Inspection de la chasse désigne les estimateurs ou les estimatrices en chef compétents pour
 
 l'estimation complémentaire.
@@ -128,21 +138,20 @@ Montant de l'indemnité
 L'Inspection de la chasse fixe le montant des indemnités ou des contributions.
 3. Versement des indemnités et indemnisation des organes d'estimation
 Art. 8
-Versement
-Les indemnités et les contributions sont versées à la fin d'un trimestre.
+... [Abrogé le 18. 10. 2006]
 Art. 9
 Indemnisation des organes d'estimation
-1 Les frais d'estimation sont indemnisés équitablement par le Fonds pour les dommages causés par la
+1 Les frais d’estimation des gardes-faune sont indemnisés équitablement par le Fonds pour les
 
-faune sauvage. [Teneur du 26. 2. 2003]
+dommages causés par la faune sauvage. [Teneur du 18. 10. 2006]
+
 2 ... [Abrogé le 26. 2. 2003]
 3 Les taux des indemnités sont fixés conformément aux prescriptions de l'ordonnance du 26 juin 1996 sur
 
 les traitements (OTr) [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01] . [Teneur du 26. 2.
 2003]
 
-4. Voies de droit, dispositions transitoire et finale
-
+4. Dispositions transitoires et dispositions finales [Teneur du 18. 10. 2006]
 Art. 10
 ... [Abrogé le 26. 2. 2003]
 Art. 11
@@ -159,6 +168,8 @@ le chancelier: Nuspliger
 Appendice
 22.11.1995 O
 ROB 96–2; en vigueur dès le 1. 2. 1996
-Modification
+Modifications
 26.2.2003 O
 ROB 03–29 (art. 38); O sur la chasse (OCh); en vigueur dès le 1. 5. 2003
+18.10.2006 O
+ROB 06–110; en vigueur dès le 1. 1. 2007
