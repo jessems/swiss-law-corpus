@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "946.1"
 title: "Gesetz über die Spielapparate und Spielsalons"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25136/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/25138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5590"
 format: "pdf"
 ---
@@ -28,18 +28,23 @@ Gegenstand und Zweck
 Art. 1
 Gegenstand
 1 Dieses Gesetz regelt:
-a) den Betrieb und die Benützung von Spielapparaten, die der
-Öffentlichkeit zugänglich sind;
+a) den Betrieb und die Benützung von Geschicklichkeitsspielautomaten
+und von Unterhaltungsapparaten, die der Öffentlichkeit zugänglich
+sind;
 b) den Betrieb und den Besuch von Spielsalons, die der Öffentlichkeit
 offenstehen.
-2 Die bundesrechtlichen Vorschriften über die Spielbanken bleiben
-vorbehalten.
+2…
 Art. 2
 Zweck
-1 Dieses Gesetz will das öffentliche Interesse wahren.
-2 Es will ausserdem:
-a) den schädlichen sozialen Folgen vorbeugen, die mit der Benützung von
-Spielapparaten und dem Besuch von Spielsalons verbunden sind;
+Dieses Gesetz bezweckt:
+a) einen sicheren und transparenten Spielbetrieb zu gewährleisten;
+b) sozialschädlichen
+Auswirkungen
+des
+Betriebs
+Geschicklichkeitsspielautomaten vorzubeugen;
+
+von
 
 1
 
@@ -47,28 +52,24 @@ Spielapparate und Spielsalons – G
 
 946.1
 
-b) die Jugend schützen.
+c) die Jugend zu schützen.
 Art. 3
-Begriffe
-In diesem Gesetz gelten folgende Begriffsbestimmungen:
-a) Ein Spielapparat ist ein Apparat oder eine Einrichtung, die gegen
-Entgelt ein Spiel zur Verfügung stellen, das ganz oder vorwiegend auf
-der Geschicklichkeit des Spielers beruht, unabhängig davon, ob sie
-durch Einführen eines Geldstückes in eine dazu dienende Vorrichtung
-oder mit einem andern vergleichbaren Verfahren betrieben werden
-können.
-b) Ein Geldspielapparat ist ein Spielapparat, der Geldgewinne
-ermöglicht.
-c) Ein Unterhaltungsapparat ist ein Spielapparat, der keine Geldgewinne
-ermöglicht.
+Definitionen
+Im Sinne dieses Gesetzes gelten folgende Begriffsbestimmungen:
+a) Als Spielapparate gelten die Geschicklichkeitsspielautomaten und die
+Unterhaltungsapparate.
+b) Ein Geschicklichkeitsspielautomat ist ein als solcher von der
+zuständigen Bundesbehörde homologierter Apparat.
+c) Unterhaltungsapparate sind alle Spielapparate, die keine Gewinne
+ermöglichen.
 d) Ein Betreiber von Spielapparaten ist eine natürliche oder juristische
 Person, die zu gewerblichen Zwecken einen oder mehrere
 Spielapparate betreibt, die in ihrem Eigentum stehen oder über die sie
 ausschliesslich verfügt.
-e) Ein Spielsalon ist ein Geschäftsraum, in dem mehr als drei der
-Öffentlichkeit zugängliche Spielapparate zur Verfügung stehen; ein
-Tischfussballspiel, eine Kegelbahn und ein Billardtisch werden nicht
-mitgezählt.
+e) Ein Spielsalon ist ein Geschäftsraum, in dem der Öffentlichkeit
+zugängliche Spielapparate eingerichtet sind und betrieben werden; die
+öffentlichen Gaststätten, die der Gesetzgebung über die öffentlichen
+Gaststätten und den Tanz unterstellt sind, gelten nicht als Spielsalons.
 2. KAPITEL
 Vollzugsorgane
 Art. 4
@@ -83,17 +84,15 @@ für den Vollzug dieses Gesetzes und dessen Ausführungsbestimmungen.
 2 Sie hat folgende Aufgaben:
 a) Sie erteilt und entzieht die Patente für den Betrieb von Spielsalons.
 b) Sie bewilligt die Unterbrechung des Betriebes eines Spielsalons.
+c) ...
+d) …
+3…
 2
 
 Spielapparate und Spielsalons – G
 
 946.1
 
-c) ...
-d) Sie nimmt die Ermessensveranlagung von Geldspielapparaten vor.
-3 Im Übrigen fällt sie die Entscheide, für die dieses Gesetz und seine
-Ausführungsbestimmungen nicht die Zuständigkeit einer andern Behörde
-vorsehen.
 1) Heute: Sicherheits- und Justizdirektion.
 
 Art. 6
@@ -102,15 +101,19 @@ Amt
 Direktion.
 2 Es hat ausserdem die folgenden Aufgaben:
 a) Es erteilt und entzieht die Betriebsbewilligungen für Spielapparate.
-b) Es setzt die Betriebsabgabe für Spielsalons und Unterhaltungsapparate
-fest.
-c) Es kontrolliert, begutachtet und beschlagnahmt gegebenenfalls die
+b) Es erneuert die Patente für den Betrieb von Spielsalons.
+c) Es zieht die Betriebsabgabe für die Spielapparate ein.
+d) Es kontrolliert, begutachtet und beschlagnahmt gegebenenfalls die
 Spielapparate.
+3
+Es fällt die Entscheide, für die dieses Gesetz und seine
+Ausführungsbestimmungen nicht die Zuständigkeit einer anderen
+Behörde vorsehen.
 Art. 7
 Kantonspolizei
 1 Die Kantonspolizei kontrolliert:
 a) die Betriebsbewilligungen für Spielapparate;
-b) die Zahl und die Standorte der Spielapparate;
+b) die Zahl und die Standorte der Geschicklichkeitsspielautomaten;
 c) die Einhaltung der Vorschriften über das Zutrittsalter;
 d) die Einhaltung der Öffnungs- und Schliessungszeiten der Spielsalons.
 2 Sie kann vom Amt mit der Vornahme weiterer Kontrollen beauftragt
@@ -119,27 +122,31 @@ Art. 8
 Oberamtmann
 Der Oberamtmann ist zuständig für die Anordnung der vorläufigen
 Schliessung eines Spielsalons bei Ordnungsstörungen.
-
-3
-
-946.1
-
-Spielapparate und Spielsalons – G
-
 3. KAPITEL
 Rechtsmittel
 Art. 9
-Die in Anwendung dieses Gesetzes getroffenen Entscheide können gemäss
-dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde
+1 Die in Anwendung dieses Gesetzes getroffenen Entscheide können
+gemäss dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde
 angefochten werden.
+
+3
+
+Spielapparate und Spielsalons – G
+
+946.1
+
+2 Gegen die Verfügungen über die Betriebsabgabe für Spielapparate kann
+
+jedoch innert dreissig Tagen eine Einsprache beim Amt eingereicht
+werden. Der Einspracheentscheid kann mit Beschwerde beim
+Verwaltungsgericht angefochten werden.
+
 2. TITEL
 Spielapparate
 1. KAPITEL
 Bewilligung
 Art. 10
-
-Umfang der Bewilligung
-a) Im Allgemeinen
+Bewilligungsverfahren
 1Der Betrieb eines Spielapparates setzt eine Bewilligung voraus; diese ist
 persönlich und unübertragbar und wird dem Betreiber des Apparates für
 einen bestimmten Ort erteilt.
@@ -149,23 +156,18 @@ einen bestimmten Ort erteilt.
 4 Das Ausführungsreglement bestimmt die Arten von Bewilligungen
 entsprechend der Beschaffenheit und Art des Spielapparates.
 Art. 11
-b) Persönliche Anforderungen
-Die Betriebsbewilligung kann einer juristischen
-handlungsfähigen natürlichen Person erteilt werden.
-
-oder
-
-einer
-
+…
 Art. 12
 Entzug der Bewilligung
-1 Die Betriebsbewilligung muss entzogen werden, wenn eine der
+Die Betriebsbewilligung muss entzogen werden, wenn eine der
 Bedingungen für deren Erteilung nicht mehr erfüllt ist oder der Betreiber
-der Spielapparate gegen die Artikel 13, 16, 18–22, 23 Abs. 2 oder 53 Abs.
-2 verstösst.
-2 Die Betriebsbewilligung kann entzogen werden, wenn der Betreiber einer
-öffentlichen Gaststätte gegen die Artikel 14, 15 oder 23 Abs. 1 und 3
+der Spielapparate gegen die Artikel 13, 16, 18, 19, 21, 22 oder 23 Abs. 2
 verstösst.
+2 Die Betriebsbewilligung kann entzogen werden, wenn der Betreiber einer
+öffentlichen Gaststätte gegen die Artikel 17a, 17b oder 23 Abs. 1 und 3
+verstösst.
+1
+
 4
 
 Spielapparate und Spielsalons – G
@@ -180,27 +182,22 @@ Betriebsort
 1 Spielapparate dürfen nur in den öffentlichen Gaststätten, die dem Gesetz
 über die öffentlichen Gaststätten und den Tanz unterstellt sind, und in
 Spielsalons betrieben werden.
-2 Der Betrieb von Geldspielapparaten ist jedoch verboten in den
-öffentlichen Gaststätten mit einem Patent G oder K. In den öffentlichen
-Gaststätten, für die ein Patent H oder I erforderlich ist, können
+2 Der Betrieb von Geschicklichkeitsspielautomaten ist jedoch verboten in
+den öffentlichen Gaststätten mit einem Patent G oder K. In den
+öffentlichen Gaststätten, für die ein Patent H oder I erforderlich ist, können
 Geldspielautomaten betrieben werden, wenn der Patentinhaber im Besitz
 eines kantonalen Fähigkeitsausweises für Betriebsführer öffentlicher
 Gaststätten sein muss.
 Art. 14
+…
+
 Standort der Apparate in öffentlichen Gaststätten
-1 Die Spielapparate sind an einem Ort aufzustellen, wo sie der
-Betriebsführer der öffentlichen Gaststätte unter ständiger Aufsicht hat.
-2 Es ist verboten, einen Spielapparat in einem Gang oder einem
-Treppenhaus aufzustellen.
-3 Der Betriebsführer der öffentlichen Gaststätte ist für die Einhaltung
-dieser Bestimmung verantwortlich.
+
 Art. 15
+…
+
 Anzahl der Apparate in öffentlichen Gaststätten
-1 Der Betriebsführer einer öffentlichen Gaststätte darf seiner Kundschaft
-nicht mehr als drei Spielapparate, wovon höchstens zwei
-Geldspielapparate, zur Verfügung stellen.
-2 Ein Tischfussballspiel, eine Kegelbahn und ein Billardtisch werden nicht
-mitgezählt.
+
 Art. 16
 Verbotene Apparate
 Sittenwidrige oder gefährliche Spielapparate sind verboten.
@@ -208,6 +205,9 @@ Art. 17
 Kontrolle und Beschlagnahme
 1 Die Behörde kann die Spielapparate jederzeit kontrollieren und
 begutachten.
+2 Sie kann die Apparate für eine Kontrolle oder Begutachtung
+beschlagnahmen, wenn Anhaltspunkte dafür bestehen, dass diese den
+gesetzlichen Vorschriften nicht entsprechen.
 
 5
 
@@ -215,49 +215,56 @@ Spielapparate und Spielsalons – G
 
 946.1
 
-2
+2. Geschicklichkeitsspielautomaten
+Art. 17a
 
-Sie kann die Apparate für eine Kontrolle oder Begutachtung
-beschlagnahmen, wenn Anhaltspunkte dafür bestehen, dass diese den
-gesetzlichen Vorschriften nicht entsprechen.
-2. Geldspielapparate
+Standort der Geschicklichkeitsspielautomaten in öffentlichen
+Gaststätten
+1 Die Geschicklichkeitsspielautomaten sind an einem Ort aufzustellen, wo
+sie der Betriebsführer unter ständiger Aufsicht hat.
+2 Es ist verboten, einen Geschicklichkeitsspielautomaten in einem Gang
+oder in einem Treppenhaus aufzustellen.
+3 Der Betriebsführer der öffentlichen Gaststätte ist für die Einhaltung
+dieser Bestimmung verantwortlich.
+Art. 17b Anzahl Apparate in öffentlichen Gaststätten
+Der Betriebsführer einer öffentlichen Gaststätte darf seiner Kundschaft
+nicht mehr als zwei Geschicklichkeitsspielautomaten zur Verfügung
+stellen.
 Art. 18
 Einsatz
 Der Einsatz darf zwei Franken je Spiel und Apparat nicht übersteigen.
 Art. 19
 Gewinn
-1 Erlaubt sind ausschliesslich Geldgewinne von höchstens fünfzig Franken.
-2 Geldspielapparate müssen durchschnittlich mindestens 85 % der Einsätze
-zurückerstatten. Dieser Prozentsatz bestimmt sich nach den Kriterien der
-Bundesbehörde, die über die Zulassung von Geldspielapparaten
-entscheidet.
+Der Wert der Gewinne darf höchstens 50 Franken betragen.
 Art. 20
+…
+
 Speicherung von Geld
-Geldspielapparate, die die Speicherung des Einsatzes oder des erzielten
-Gewinnes ermöglichen, sind verboten.
+
 Art. 21
 Zähler
-1 Jeder Geldspielapparat muss mit einem Zähler versehen sein, der die
-Einsätze und die Gewinne registriert.
+1 Jeder Geschicklichkeitsspielautomat muss mit einem Zähler versehen
+sein, der die Einsätze und die Gewinne registriert.
 2 Dieser Zähler muss vom Amt zugelassen sein.
 Art. 22
 Spielregeln
-Jeder Geldspielapparat muss die Spielregeln in klarer Weise in
-französischer und deutscher Sprache angeben.
+Jeder Geschicklichkeitsspielautomat muss die Spielregeln in klarer Weise
+in französischer und deutscher Sprache angeben.
 Art. 23
 Schutz der Jugendlichen
-1 Die Benützung von Geldspielapparaten ist Jugendlichen untersagt, die
-das 18. Altersjahr nicht vollendet haben.
+1 Die Benützung von Geschicklichkeitsspielautomaten ist Jugendlichen
+untersagt, die das 18. Altersjahr nicht vollendet haben.
 2 Dieses Verbot muss auf dem Apparat angeschlagen sein.
-3 Der Betriebsführer der öffentlichen Gaststätte ist verantwortlich für die
-Einhaltung der im ersten Absatz enthaltenen Vorschrift. Er muss jeden
-diesbezüglichen Verstoss der Polizei melden.
-
 6
 
 Spielapparate und Spielsalons – G
 
 946.1
+
+3 Der Betriebsführer der öffentlichen Gaststätte ist verantwortlich für die
+
+Einhaltung der im ersten Absatz enthaltenen Vorschrift. Er muss jeden
+diesbezüglichen Verstoss der Polizei melden.
 
 3. TITEL
 Spielsalons
@@ -276,6 +283,7 @@ Eigentümers einholen.
 4 Die Erteilung eines Patentes für einen Spielsalon entbindet nicht von der
 Pflicht, die für den Betrieb der im Spielsalon aufgestellten Spielapparate
 notwendigen Bewilligungen einzuholen.
+
 Art. 25
 b) Juristische Person
 Will eine juristische Person einen Spielsalon betreiben, so wird das Patent
@@ -292,21 +300,21 @@ c) die handlungsfähig ist;
 d) gegen die kein Verlustschein ausgestellt worden ist;
 e) die durch ihr Vorleben und ihr Verhalten die nötige Sicherheit dafür
 bietet, dass der Spielsalon nach den Bestimmungen dieses Gesetzes
-sowie den Vorschriften auf dem Gebiet der sozialen Sicherheit, des
-Arbeitsrechts und der Fremdenpolizei betrieben wird.
-
 7
 
 Spielapparate und Spielsalons – G
 
 946.1
 
+sowie den Vorschriften auf dem Gebiet der sozialen Sicherheit, des
+Arbeitsrechts und der Fremdenpolizei betrieben wird.
 Art. 27
 d) Tod des Patentinhabers
-Stirbt der Patentinhaber, so können der überlebende Ehegatte, die Kinder
-oder der Geschäftspartner den Betrieb des Spielsalons bis zum Ablauf des
-Patentes weiterführen, ohne selbst ein Patent zu besitzen, falls sie die in
-Artikel 26 angeführten Bedingungen erfüllen.
+Stirbt der Patentinhaber, so können der überlebende Ehegatte oder
+eingetragene Partner, die Kinder oder der Geschäftspartner des Betreibers
+den Betrieb des Spielsalons bis zum Ablauf des Patentes weiterführen,
+ohne selbst ein Patent zu besitzen, falls sie die in Artikel 26 angeführten
+Bedingungen erfüllen.
 Art. 28
 e) Im Bau oder im Umbau befindlicher Spielsalon
 1 Wenn ein Gebäude noch nicht erstellt ist oder umgebaut wird, so kann
@@ -327,8 +335,8 @@ Art. 30
 
 Entzug des Patentes
 a) Fakultativer Entzug
-Das Patent kann entzogen werden, wenn der Betreiber die ihm durch dieses
-Gesetz oder sein Ausführungsreglement auferlegten Pflichten nicht
+Das Patent kann entzogen werden, wenn der Betreiber die ihm durch
+dieses Gesetz oder sein Ausführungsreglement auferlegten Pflichten nicht
 beachtet.
 Art. 31
 b) Obligatorischer Entzug
@@ -338,15 +346,14 @@ erfüllt ist.
 2 Es muss ferner dem Patentinhaber entzogen werden:
 a) dessen Spielsalon zum zweiten Mal innert drei Jahren vorübergehend
 geschlossen werden musste;
-b) der zweimal innert fünf Jahren wegen schweren Verstosses gegen
-dieses Gesetz verurteilt wurde;
-
 8
 
 Spielapparate und Spielsalons – G
 
 946.1
 
+b) der zweimal innert fünf Jahren wegen schweren Verstosses gegen
+dieses Gesetz verurteilt wurde;
 c) in dessen Spielsalon schwerwiegende Ordnungsstörungen festgestellt
 oder stilwidrige Handlungen begangen wurden;
 d) der während mehr als vier aufeinanderfolgenden Monaten den
@@ -369,26 +376,22 @@ für je weitere 5000 Einwohner erteilt werden.
 der Einwohnerzahl erteilt werden.
 Art. 34
 Standort von Spielsalons
-1 Die Gemeinden können in einem Gemeindereglement vorsehen, dass
-Spielsalons nur in den Kern- sowie in den Industrie- und Gewerbezonen im
-Sinne des Raumplanungs- und Baugesetzes betrieben werden dürfen.
+1…
 2 Der Betrieb eines Spielsalons in der Nähe von Schulen, Spitälern und
 ähnlichen Anstalten ist verboten.
 3 Ein Spielsalon darf in den Räumlichkeiten einer öffentlichen Gaststätte
 oder eines Geschäftes weder eröffnet werden noch eine direkte Verbindung
 mit solchen Einrichtungen aufweisen.
 Art. 35
-Anzahl der Spielapparate
-1 In einem Spielsalon dürfen höchstens zwei Geldspielapparate aufgestellt
-werden.
-2 Die Anzahl der in einem Spielsalon betriebenen Unterhaltungsapparate
-ist nicht beschränkt.
+Anzahl der Geschicklichkeitsspielautomaten
+Der Betriebsführer eines Spielsalons darf seiner Kundschaft nicht mehr als
+fünf Geschicklichkeitsspielautomaten zur Verfügung stellen.
 
 9
 
-Spielapparate und Spielsalons – G
-
 946.1
+
+Spielapparate und Spielsalons – G
 
 Art. 36
 Sicherheit und Sauberkeit der Räumlichkeiten
@@ -401,20 +404,40 @@ die Räumlichkeiten festlegen.
 3. KAPITEL
 Betrieb des Spielsalons
 Art. 37
+
 Verbotene Tätigkeiten
+
 1 In Spielsalons dürfen nur Spielapparate betrieben werden.
 2 Verboten sind insbesondere jeglicher Verkauf und jegliche Vermietung;
-ausgenommen sind Automaten mit alkoholfreien Getränken und
+
+ausgenommen sind
 Lebensmitteln.
+
 Art. 38
+
+Automaten
+
+mit
+
+alkoholfreien
+
+Getränken
+
+und
+
 Öffnungszeiten
+
 1 Von Montag bis Samstag dürfen die Spielsalons von 09.00 bis 23.00 Uhr
+
 geöffnet werden.
+
 2 An Sonn- und Feiertagen dürfen sie von 14.00 bis 23.00 Uhr geöffnet
+
 werden.
+
 Art. 39
 Schutz der Minderjährigen
-1 Jugendliche, die das 18. Altersjahr noch nicht vollendet haben, haben
+1 Personen, die das 18. Altersjahr noch nicht vollendet haben, haben
 keinen Zutritt zu Spielsalons.
 2 Dieses Verbot muss beim Eingang zum Spielsalon angeschlagen werden.
 3 Der Betreiber des Spielsalons muss für die Einhaltung dieser
@@ -427,7 +450,6 @@ Ordnung in seinen Räumlichkeiten; wenn nötig, benachrichtigt er die
 Polizei.
 2 Er ergreift alle nötigen Massnahmen, damit die Nachbarschaft durch den
 Betrieb des Spielsalons nicht belästigt wird.
-
 10
 
 Spielapparate und Spielsalons – G
@@ -437,8 +459,11 @@ Spielapparate und Spielsalons – G
 3 Wenn die Umstände es erfordern, können ihm Auflagen für die Wahrung
 
 der öffentlichen Ruhe und Ordnung gemacht werden.
+
 4 Im Falle von Ordnungsstörungen kann die vorläufige Schliessung für die
+
 Dauer von bis zu dreissig Tagen angeordnet werden.
+
 Art. 41
 Pflichten des Kunden
 Der Kunde eines Spielsalons darf die Ordnung des Lokals nicht stören; er
@@ -462,11 +487,10 @@ Gebühren
 Der Staatsrat setzt den Tarif der Gebühren fest, die für die in Anwendung
 dieses Gesetzes getroffenen Entscheide erhoben werden.
 Art. 44
-
 Betriebsabgaben
-a) Spielapparat
 1 Die Betriebsabgabe für einen Spielapparat beträgt:
-a) für einen Geldspielapparat 5 ‰ der vom Zähler registrierten Einsätze;
+a) für einen Geschicklichkeitsspielautomaten 7 ‰ der registrierten
+Einsätze;
 
 11
 
@@ -478,21 +502,27 @@ b) für einen Unterhaltungsapparat, je nach der durch das
 Ausführungsreglement bestimmten Art des Apparates, mindestens 100
 und höchstens 500 Franken.
 2 Die Betriebsabgabe für Spielapparate wird jährlich erhoben.
-3 Sie wird nicht erhoben für Apparate, die in einem Spielsalon stehen.
+3
+2‰
+des
+Ertrags
+der
+Betriebsabgaben
+für
+Geschicklichkeitsspielautomaten werden für soziale Projekte im Rahmen
+der Prävention und der Suchtbekämpfung verwendet.
 Art. 45
-b) Spielsalon
-Die Betriebsabgabe für einen Spielsalon wird jährlich erhoben und
-entspricht dem doppelten Betrag der für die Gesamtzahl der im Lokal
-vorhandenen Spielapparate vorgesehenen Abgaben.
+…
 Art. 46
-Meldung der Einsätze bei Geldspielapparaten
+Meldung der Einsätze bei Geschicklichkeitsspielautomaten
 1 Der Betreiber muss dem Amt innert der von diesem gesetzten Frist für
-jeden Geldspielapparat den Betrag der am 31. Dezember jeden Jahres
-registrierten Einsätze melden und die nötigen Belege liefern.
+jeden Geschicklichkeitsspielautomaten den Betrag der am 31. Dezember
+jeden Jahres registrierten Einsätze melden und die nötigen Belege liefern.
 2 Er unterzeichnet und datiert die Meldung.
 Art. 47
-Ermessensveranlagung der Geldspielapparate
-1 Eine Ermessensveranlagung der Geldspielapparate findet statt, wenn:
+Ermessensveranlagung der Geschicklichkeitsspielautomaten
+1 Eine Ermessensveranlagung der Geschicklichkeitsspielautomaten findet
+statt, wenn:
 a) der Betreiber die Meldung nicht innert der gesetzten Frist einreicht;
 b) der Betreiber die Meldung nicht unterzeichnet;
 c) der Betrag der vom Zähler registrierten Einsätze aus technischen oder
@@ -506,9 +536,7 @@ Herabsetzung der Abgaben für Unterhaltungsapparate
 1 Die Betriebsabgabe für einen Unterhaltungsapparat wird auf die Hälfte
 herabgesetzt, wenn er während des ersten Halbjahres nicht mehr betrieben
 oder erst während des zweiten Halbjahres aufgestellt wird.
-2 In diesen Fällen wird die Betriebsabgabe für den Spielsalon um die
-Betriebsabgabe des entfernten oder neu aufgestellten Apparates
-herabgesetzt oder erhöht.
+2…
 
 12
 
@@ -528,37 +556,35 @@ Straf-, Übergangs- und Schlussbestimmungen
 Strafbestimmungen
 Art. 50
 Strafen
-1Mit einer Busse bis zu 2000 Franken, oder 5000 Franken bei Rückfall
-innert fünf Jahren seit der letzten Widerhandlung, wird bestraft:
+1 Mit einer Busse bis 2000 Franken oder bei Rückfall innert 5 Jahren seit
+der letzten Widerhandlung bis 10 000 Franken wird bestraft:
 a) wer ohne die nötige Betriebsbewilligung einen Spielapparat betreibt;
 b) der Betriebsführer einer öffentlichen Gaststätte, der in seinen
 Räumlichkeiten nichtbewilligte Spielapparate duldet;
 c) der Betreiber von Spielapparaten, der gegen die Vorschriften nach den
-Artikeln 13 Abs. 1, 16, 18–22, 23 Abs. 2, 52 Abs. 2 und 54 Abs. 1
-verstösst;
+Artikeln 13 Abs. 1, 16, 18, 19, 21, 22 und 23 Abs. 2 verstösst;
 d) der Betriebsführer einer öffentlichen Gaststätte, der gegen die
-Vorschriften nach den Artikeln 13 Abs. 2, 14, 15 und 23 Abs. 1 und 3
-verstösst;
+Vorschriften nach den Artikeln 13 Abs. 2, 17a, 17b und 23 Abs. 1 und
+3 verstösst;
 e) wer ohne Patent einen Spielsalon betreibt;
 f) der Betreiber eines Spielsalons, der gegen die Vorschriften nach den
-Artikeln 13 Abs. 2, 34 Abs. 3, 37, 38, 39 und 53 Abs. 3 verstösst;
+Artikeln 13 Abs. 2, 34 Abs. 3, 37, 38 und 39 verstösst;
 g) der Kunde, der sich weigert, die Anweisungen des Betriebsführers zu
 befolgen, und die Ordnung im Spielsalon stört.
-1bis Dasselbe gilt für Verstösse gegen die von den Artikeln 18, 19 Abs. 1,
-20, 35 Abs. 1 und 38 abweichenden Ausführungsbestimmungen.
+1bis Dasselbe gilt für Verstösse gegen die von den Artikeln 18, 19, 35 und
+38 abweichenden Ausführungsbestimmungen.
 2 Den im Schweizerischen Strafgesetzbuch vorgesehenen Strafen und
 Massnahmen untersteht:
 a) der Minderjährige, der die Ordnung im Spielsalon stört und sich
 weigert, die Anweisungen des Betreibers zu befolgen;
-
+b) der Minderjährige, der gegen die Artikel 23 Abs. 1 und 39 Abs. 1
+verstösst.
 13
 
 Spielapparate und Spielsalons – G
 
 946.1
 
-b) der Minderjährige, der gegen die Artikel 23 Abs. 1 und 39 Abs. 1
-verstösst.
 Art. 51
 Verfahren
 Die Strafe wird vom Oberamtmann gemäss der Strafprozessordnung
