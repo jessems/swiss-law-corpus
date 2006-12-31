@@ -3,192 +3,823 @@ jurisdiction: "VD"
 number: "172.125"
 title: "LOI sur la rémunération et les pensions des membres du Conseil d'Etat"
 lang: "fr"
-version: "2005-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cc522d20-316c-4b9b-b413-0b79d4d67793/html"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19470"
-format: "portal-html"
+format: "pdf"
 ---
 
+Adopté le 06.12.1967, entrée en vigueur le 01.01.1968 - Etat au 01.01.2007 (en vigueur)
+
 LOI
-
 sur la rémunération et les pensions des membres du Conseil d'Etat
-
 (Lr-CE)
+
+172.125
 
 du 6 décembre 1967
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 34 de la loi sur l'organisation du Conseil d'Etat du 10 novembre 1920[^1]
-
+vu l'article 34 de la loi sur l'organisation du Conseil d'Etat du 10 novembre 1920 A
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
-###### Art. 1 Salaire[^2]
+Art. 1
+Salaire 1, 2, 4, 6, 7, 8, 9, 10
+1
+Les membres du Conseil d'Etat reçoivent un salaire fixé à 199 324 francs, au niveau de 116,2 points de l'indice suisse des
+prix à la consommation (décembre 1982 = 100); ce salaire est adapté au renchérissement selon l'article 25, alinéas 1 et 2 de
+la loi sur le personnel de l'Etat de Vaud A.
+2
 
-<sup>1</sup> Les membres du Conseil d'Etat reçoivent un salaire fixé à 199 324 francs, au niveau de 116,2 points de l'indice suisse des prix à la consommation (décembre 1982 = 100); ce salaire est adapté au renchérissement selon l'article 25, alinéas 1 et 2 de la loi sur le personnel de l'Etat de Vaud[^3] .
+Les articles 30 à 35, 42 et 47 de cette loi s'appliquent par analogie aux membres du Conseil d'Etat.
 
-<sup>2</sup> Les articles 30 à 35, 42 et 47 de cette loi s'appliquent par analogie aux membres du Conseil d'Etat.
+3
 
-<sup>3</sup> Les indemnités découlant de représentation de l'Etat dans des sociétés ou entreprises entrent dans la caisse de l'Etat.
+Les indemnités découlant de représentation de l'Etat dans des sociétés ou entreprises entrent dans la caisse de l'Etat.
 
-<sup>4</sup> Les frais de représentation et de voiture des membres du Conseil d'Etat sont prévus au budget.
+4
 
-###### Art. 2[^4]
+Les frais de représentation et de voiture des membres du Conseil d'Etat sont prévus au budget.
 
-<sup>1</sup> Le président du Conseil d'Etat reçoit une indemnité de trois mille francs.
+Art. 2
+1
 
-###### Art. 2a Loi fédérale sur la prévoyance professionnelle[^5] {7}{9}[^6]
+Le président du Conseil d'Etat reçoit une indemnité de trois mille francs.
 
-<sup>1</sup> Les membres du Conseil d'Etat versent à l'Etat une cotisation de 9 pour cent de leur salaire à titre de participation à leur prévoyance professionnelle.
+Art. 2a
+Loi fédérale sur la prévoyance professionnelle A7, 9, 10
+1
+Les membres du Conseil d'Etat versent à l'Etat une cotisation de 9 pour cent de leur salaire à titre de participation à leur
+prévoyance professionnelle.
+Art. 2b 7, 9
+
+…
+
+Prévoyance garantie par l'Etat 3, 7
+a) Pension du conseiller d'Etat
+1
+Les membres du Conseil d'Etat ont droit à une pension lorsque:
+a. ils doivent résigner leur charge pour raison de santé;
+b. ils ne sont pas réélus après avoir exercé leur charge pendant quatre ans au moins;
+c. ils quittent volontairement leur charge, après l'avoir exercée pendant huit ans au moins.
+Art. 3
+
+Art. 4 7
+1
+
+La pension est égale à 50 % du dernier traitement touché conformément à l'article 1er, alinéa 1, lettre a.
+
+2
+
+Si le conseiller d'Etat a exercé ses fonctions pendant plus de huit ans, le taux de 50 % est augmenté d'un pour cent pour
+chaque année en plus; il ne peut cependant être supérieur à 55 %.
+3
+
+Si le conseiller d'Etat a exercé ses fonctions moins de huit ans dans le cas de l'article 3, alinéa1, lettre b, le taux de 50 %
+est réduit d'un pour cent par année en moins.
+4
+
+Les fractions d'année comptent pour une année pleine.
+
+Art. 4a 3, 7
+
+…
+
+Art. 5 3, 7
+
+…
+
+b) Pension de conjoint ou de partenaire enregistré 7, 11
+Art. 6
+1
+Le conjoint ou le partenaire enregistré d'un conseiller d'Etat décédé en fonction ou alors qu'il était pensionné reçoit une
+pension durant sa viduité,
+a. s'il a un ou plusieurs enfants donnant droit à une pension d'enfant selon l'article 7;
+b. s'il a 45 ans révolus;
+c. s'il est invalide et a droit à une demi-rente de l'assurance-invalidité fédérale Aau moins.
+2
+
+La pension est égale à 60 % de la pension dont bénéficiait le conseiller d'Etat ou dont il aurait bénéficié à la date de son
+décès s'il était devenu invalide.
+
+172.125
+
+L. rémunération et pensions des membres du Conseil d'Etat
+
+3
+
+Lorsque le mariage ou le partenariat enregistré a été contracté par un conseiller d'Etat pensionné avec une personne d'au
+moins quinze ans plus jeune que lui, la pension, calculée selon l'alinéa 2, est réduite de 3 % par année complète de
+différence d'âge dépassant quinze ans, mais de 50 % au maximum. Aucune déduction n'est opérée si un enfant est issu du
+mariage.
+Art. 6a 7, 11
+1
+
+Lorsqu'il n'a pas droit à une pension selon l'article 6, le conjoint ou le partenaire d'un conseiller d'Etat obtient une
+allocation unique qui s'élève
+– au quadruple de la pension de conjoint ou de partenaire selon l'article 6, s'il n'a pas 35 ans révolus lors du décès;
+– au quintuple, s'il a entre 35 et 40 ans révolus lors du décès;
+– au sextuple, s'il a plus de 40 ans révolus lors du décès.
+2
+
+L'allocation est réduite de moitié si le mariage ou le partenariat enregistré a duré moins d'une année.
+
+Art. 6b 7, 11
+1
+
+Le conjoint divorcé ou le partenaire avec lequel le partenariat enregistré a été dissous est assimilé au conjoint ou
+partenaire survivant, lorsque le mariage ou le partenariat avait duré plus de dix ans.
+2
+
+Toutefois, il n'a droit à des prestations que dans la mesure où le décès le prive d'une pension alimentaire que lui devait le
+conseiller d'Etat décédé.
+c) Pension d'enfant 3, 7
+Art. 7
+1
+Une pension est versée pour l'enfant d'un conseiller d'Etat pensionné ou décédé jusqu'à ce qu'il atteigne 18 ans révolus ou
+25 ans révolus s'il est en apprentissage, aux études ou s'il bénéficie de prestations en espèces de l'assurance-invalidité
+fédérale. A
+2
+
+La pension est égale à 20 % de la pension dont bénéficiait le conseiller d'Etat ou dont il aurait bénéficié à la date de son
+décès s'il était devenu invalide.
+Art. 7a 3, 5, 7 …
+d) Réduction 3, 7, 10, 11
+Art. 8
+1
+La pension d'un ancien conseiller d'Etat, les pensions de conjoint, de partenaire enregistré ou d'enfant sont réduites dans la
+mesure où, globalement ou cumulées avec
+– le traitement de fonctions publiques ou le revenu d'une autre activité lucrative du conseiller d'Etat,
+– les prestations résultant de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité Aou toute
+autre rente, pension, prestation financière en tenant lieu, reçue en raison d'une autre fonction ou activité, pour lesquelles
+les primes ou les cotisations ont été payées en tout ou en partie par l'employeur,
+– les prestations de l'assurance-accidents fédérale B, de l'assurance militaire Cou d'une autre assurance-maladie ou
+accidents obligatoire en vertu de la législation fédérale,
+– les prestations de l'assurance-invalidité Dou de l'assurance-vieillesse et survivants fédérale E, à l'exception des rentes de
+vieillesse,
+– elles excèdent le traitement d'un conseiller d'Etat en fonction (art. 1, al. 1).
+2
 
-###### Art. 2b …[^7]
+La comparaison se fait entre prestations de même nature; les prestations en capital versées à la place d'une rente, d'une
+pension ou d'un autre montant périodique sont converties en rente pour le calcul de la réduction.
+3
 
-###### Art. 3 Prévoyance garantie par l'Etat[^8] – a) Pension du conseiller d'Etat
+La réduction s'opère proportionnellement sur chaque prestation.
 
-<sup>1</sup> Les membres du Conseil d'Etat ont droit à une pension lorsque :
+4
 
-- a. ils doivent résigner leur charge pour raison de santé ;
-- b. ils ne sont pas réélus après avoir exercé leur charge pendant quatre ans au moins ;
-- c. ils quittent volontairement leur charge, après l'avoir exercée pendant huit ans au moins.
+Le calcul de la réduction est révisé en cas
+– de modification de la situation de famille,
+– de naissance, modification ou suppression du droit à l'une des prestations mentionnées à l'alinéa 1.
+e) Indexation 7, 10
+Art. 9
+1
+Les pensions mentionnées aux articles 3 à 7 sont indexées dans la même mesure que les pensions servies aux autres
+magistrats et collaborateurs de l'Etat de Vaud.
+f) Prestation de départ 3, 7
+Art. 10
+1
+Le conseiller d'Etat qui quitte sa charge sans avoir droit à une pension obtient une prestation de départ égale à 22 % du
+dernier traitement touché, multiplié par le nombre d'années de ses fonctions; les fractions d'année sont prises en
+considération.
+2
 
-<sup>2</sup> …
+Les articles 71 à 73 de la loi sur la Caisse de pensions de l'Etat de Vaud As'appliquent par analogie au transfert et au
+versement de la créance.
+g) Loi fédérale sur la prévoyance professionnelle 3, 7, 9
+Art. 11
+1
+Les membres du Conseil d'Etat ont droit au minimum aux prestations obligatoires selon la loi fédérale sur la prévoyance
+professionnelle A.
 
-###### Art. 4[^9]
+172.125
 
-<sup>1</sup> La pension est égale à 50 % du dernier traitement touché conformément à l'article 1er, alinéa 1, lettre a.
+Gouvernement
 
-<sup>2</sup> Si le conseiller d'Etat a exercé ses fonctions pendant plus de huit ans, le taux de 50 % est augmenté d'un pour cent pour chaque année en plus; il ne peut cependant être supérieur à 55 %.
+Art. 11a
+Information 3, 7, 9
+1
+L'ancien conseiller d'Etat ou ses ayants droit fournissent au Département des finances, à sa demande, tous renseignements
+permettant d'appliquer la présente loi.
+Art. 12
+1
 
-<sup>3</sup> Si le conseiller d'Etat a exercé ses fonctions moins de huit ans dans le cas de l'article 3, alinéa1, lettre b, le taux de 50 % est réduit d'un pour cent par année en moins.
+La présente loi entrera en vigueur le 1er janvier 1968.
 
-<sup>4</sup> Les fractions d'année comptent pour une année pleine.
+2
 
-###### Art. 4a …[^10]
+Elle abroge la loi du 28 mai 1952 sur les pensions des membres du Conseil d'Etat et du Tribunal cantonal, modifiée le 20
+février 1961, et le décret du 5 septembre 1955 fixant le traitement des membres du Conseil d'Etat et du Tribunal cantonal et
+celui du procureur général, modifié le 4 septembre 1961.
+Art. 13 7
 
-###### Art. 5 …[^11]
+…
 
-###### Art. 6 b) Pension de conjoint[^12]
+Art. 14
+Dispositions transitoires et finales 7
+1
+Les pensions qui ont pris cours avant le 1er janvier 1985, ainsi que celles qui en découleront, sont servies sans
+modification conformément à la législation abrogée sous laquelle elles sont nées.
+2
 
-<sup>1</sup> Le conjoint d'un conseiller d'Etat décédé en fonction ou alors qu'il était pensionné reçoit une pension durant sa viduité,
+L'article 9 leur est applicable.
 
-- a. s'il a un ou plusieurs enfants donnant droit à une pension d'enfant selon l'article 7;
-- b. s'il a 45 ans révolus;
-- c. s'il est invalide et a droit à une demi-rente de l'assurance-invalidité fédérale[^13] au moins.
+Art. 15
+1
 
-<sup>2</sup> La pension est égale à 60 % de la pension dont bénéficiait le conseiller d'Etat ou dont il aurait bénéficié à la date de son décès s'il était devenu invalide.
+Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-<sup>3</sup> Lorsque le mariage a été contracté par un conseiller d'Etat pensionné avec un conjoint d'au moins quinze ans plus jeune que lui, la pension, calculée selon l'alinéa 2, est réduite de 3 % par année complète de différence d'âge dépassant quinze ans, mais de 50 % au maximum. Aucune déduction n'est opérée, si un enfant est issu du mariage.
+Entrée en vigueur : 01.01.1968
 
-###### Art. 6a[^14]
+Historique des modifications (Lr-CE)
 
-<sup>1</sup> Lorsqu'il n'a pas droit à une pension selon l'article 6, le conjoint d'un conseiller d'Etat obtient une allocation unique qui s'élève
+172.125
 
-- au quadruple de la pension de conjoint selon l'article 6, s'il n'a pas 35 ans révolus lors de son veuvage;
-- au quintuple, s'il a entre 35 et 40 ans révolus lors de son veuvage;
-- au sextuple, s'il a plus de 40 ans révolus lors de son veuvage.
+en vigueur
+Etat au 01.01.2007
 
-<sup>2</sup> L'allocation est réduite de moitié si le mariage a duré moins d'une année.
+lien vers arborescence systématique
+actes liés
 
-###### Art. 6b[^15]
+Loi sur la rémunération et les pensions des membres du Conseil d'Etat (Lr-CE)
+lien vers acte en vigueur
 
-<sup>1</sup> Le conjoint divorcé est assimilé au conjoint survivant, lorsque le mariage avait duré plus de dix ans.
+du 06.12.1967
 
-<sup>2</sup> Toutefois, il n'a droit à des prestations que dans la mesure où le décès le prive d'une pension alimentaire que lui devait le conseiller d'Etat décédé.
+(RA/FAO 1967 344)
 
-###### Art. 7 c) Pension d'enfant[^16]
+Entrée en vigueur le 01.01.1968
 
-<sup>1</sup> Une pension est versée pour l'enfant d'un conseiller d'Etat pensionné ou décédé jusqu'à ce qu'il atteigne 18 ans révolus ou 25 ans révolus s'il est en apprentissage, aux études ou s'il bénéficie de prestations en espèces de l'assurance-invalidité fédérale.[^13]
+(RA/FAO 1967 344)
 
-<sup>2</sup> La pension est égale à 20 % de la pension dont bénéficiait le conseiller d'Etat ou dont il aurait bénéficié à la date de son décès s'il était devenu invalide.
+EMPL :
 
-###### Art. 7a …[^17]
+1er débat :
 
-###### Art. 8 d) Réduction[^18]
+2ème débat :
 
-<sup>1</sup> La pension d'un ancien conseiller d'Etat, les pensions de conjoint ou d'enfant sont réduites dans la mesure où, globalement ou cumulées avec
+29.11.1967 am 520
 
-le salaire de fonctions publiques ou le revenu d'une autre activité lucrative du conseiller d'Etat,
+29.11.1967 am 535
 
-les prestations résultant de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité[^5] ou toute autre rente, pension, prestation financière en tenant lieu, reçue en raison d'une autre fonction ou activité, pour lesquelles les primes ou les cotisations ont été payées en tout ou en partie par l'employeur,
+06.12.1967 pm 774
 
-les prestations de l'assurance-accidents fédérale[^19] , de l'assurance militaire[^20] ou d'une autre assurance-maladie ou accidents obligatoire en vertu de la législation fédérale,
+Titre changé par loi du 18.01.2005. Avant Loi sur les traitements et les pensions des membres du Conseil d'Etat
 
-les prestations de l'assurance-invalidité[^13] ou de l'assurance vieillesse et survivants fédérales[^21] , à l'exception des rentes de vieillesse,
+172.125-01
 
-elles excèdent le salaire d'un conseiller d'Etat en fonctions (art. 1, al. 1).
+modif. en bloc le 08.12.1971
 
-<sup>2</sup> La comparaison se fait entre prestations de même nature; les prestations en capital versées à la place d'une rente, d'une pension ou d'un autre montant périodique sont converties en rente pour le calcul de la réduction.
+(RA/FAO 1971 327)
 
-<sup>3</sup> La réduction s'opère proportionnellement sur chaque prestation.
+ev le 01.01.1972
 
-<sup>4</sup> Le calcul de la réduction est révisé en cas
+(RA/FAO 1971 327)
 
-- de modification de la situation de famille,
-- de naissance, modification ou suppression du droit à l'une des prestations mentionnées à l'alinéa 1.
+EMPL :
 
-###### Art. 9 e) Indexation[^22]
+1er débat :
 
-<sup>1</sup> Les pensions mentionnées aux articles 3 à 7 sont indexées dans la même mesure que les pensions servies aux autres magistrats et collaborateurs de l'Etat de Vaud.
+2ème débat :
 
-###### Art. 10 f) Prestation de départ[^23]
+06.12.1971 pm 259
 
-<sup>1</sup> Le conseiller d'Etat qui quitte sa charge sans avoir droit à une pension obtient une prestation de départ égale à 22 % du dernier traitement touché, multiplié par le nombre d'années de ses fonctions; les fractions d'année sont prises en considération.
+06.12.1971 pm 299
 
-<sup>2</sup> Les articles 71 à 73 de la loi sur la Caisse de pensions de l'Etat de Vaud s'appliquent par analogie au transfert et au versement de la créance.
+08.12.1971 pm 624
 
-###### Art. 11 g) Loi fédérale sur la prévoyance professionnelle[^24]
+Art.
+1
 
-<sup>1</sup> Les membres du Conseil d'Etat ont droit au minimum aux prestations obligatoires selon la loi fédérale sur la prévoyance professionnelle[^5] .
+Modification
 
-###### Art. 11a Information[^25]
+172.125-02
 
-<sup>1</sup> L'ancien conseiller d'Etat ou ses ayants droit fournissent au Département des finances, à sa demande, tous renseignements permettant d'appliquer la présente loi.
+Alinéa(s)
+1a
 
-###### Art. 12
+modif. en bloc le 27.11.1974
 
-<sup>1</sup> La présente loi entrera en vigueur le 1er janvier 1968.
+historique article
 
-<sup>2</sup> Elle abroge la loi du 28 mai 1952 sur les pensions des membres du Conseil d'Etat et du Tribunal cantonal, modifiée le 20 février 1961, et le décret du 5 septembre 1955 fixant le traitement des membres du Conseil d'Etat et du Tribunal cantonal et celui du procureur général, modifié le 4 septembre 1961.
+(RA/FAO 1974 292)
 
-###### Art. 13 …[^26]
+ev le 01.01.1975
 
-###### Art. 14 Dispositions transitoires et finales[^27]
+(RA/FAO 1974 292)
 
-<sup>1</sup> Les pensions qui ont pris cours avant le 1er janvier 1985, ainsi que celles qui en découleront, sont servies sans modification conformément à la législation abrogée sous laquelle elles sont nées.
+EMPL :
 
-<sup>2</sup> L'article 9 leur est applicable.
+1er débat :
 
-###### Art. 15
+2ème débat :
 
-<sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
+18.11.1974 pm 75
 
-[^1]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-[^2]: Historique: Modif. 1 du 08.12.1971 (Modification Al. 1 a; entrée en vigueur au 01.01.1972) / Modif. 2 du 27.11.1974 (Modification Al. 1 a; entrée en vigueur au 01.01.1975) / Modif. 4 du 26.02.1979 (Modification Al. 1 a; entrée en vigueur au 01.07.1979) / Modif. 6 du 17.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981) / Modif. 7 du 18.06.1984 (Modification Al. 2; entrée en vigueur au 01.01.1985) / Modif. 8 du 11.12.1989 (Modification Al. 1 a; entrée en vigueur au 01.01.1990) / Modif. 9 du 29.05.1990 (Modification Al. 1,3; entrée en vigueur au 01.04.1990) / Modif. 10 du 18.01.2005 (Modification Art. 1; entrée en vigueur au 01.03.2005) / Modif. 15 du 11.12.2018 (Abrogation Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 2, Al. 2-4; entrée en vigueur au 01.03.2019)
-[^3]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^4]: Historique: Modif. 13 du 17.12.2008 (Modification Art. 2; entrée en vigueur au 01.01.2009) / Modif. 15 du 11.12.2018 (Modification tArt; entrée en vigueur au 01.03.2019; Modification Al. 1; entrée en vigueur au 01.03.2019; Introduction Al. 2-4; entrée en vigueur au 01.03.2019)
-[^5]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^6]: Historique: Modif. 7 du 18.06.1984 (Introduction Art. 2a; entrée en vigueur au 01.01.1985) / Modif. 9 du 29.05.1990 (Modification Art. 2a; entrée en vigueur au 01.04.1990) / Modif. 10 du 18.01.2005 (Modification Art. 2a; entrée en vigueur au 01.03.2005) / Modif. 14 du 11.11.2014 (Modification Art. 2a; entrée en vigueur au 01.01.2015)
-[^7]: Historique: Modif. 7 du 18.06.1984 (Introduction Art. 2b; entrée en vigueur au 01.01.1985) / Modif. 9 du 29.05.1990 (Abrogation Art. 2b; entrée en vigueur au 01.04.1990)
-[^8]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 3; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Abrogation Al. 2; entrée en vigueur au 01.01.1985) / Modif. 12 du 20.11.2007 (Modification Al. 1; entrée en vigueur au 01.05.2008)
-[^9]: Historique: Modif. 7 du 18.06.1984 (Modification Art. 4; entrée en vigueur au 01.01.1985) / Modif. 12 du 20.11.2007 (Modification Art. 4; entrée en vigueur au 01.05.2008)
-[^10]: Historique: Modif. 3 du 24.05.1978 (Introduction Art. 4a; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Abrogation Art. 4a; entrée en vigueur au 01.01.1985) / Modif. 12 du 20.11.2007 (Modification Art. 4a; entrée en vigueur au 01.05.2008)
-[^11]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 5; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Abrogation Art. 5; entrée en vigueur au 01.01.1985)
-[^12]: Historique: Modif. 7 du 18.06.1984 (Modification Art. 6; entrée en vigueur au 01.01.1985) / Modif. 11 du 19.12.2006 (Modification Al. t,1,3; entrée en vigueur au 01.01.2007)
-[^13]: Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
-[^14]: Historique: Modif. 7 du 18.06.1984 (Introduction Art. 6a; entrée en vigueur au 01.01.1985) / Modif. 11 du 19.12.2006 (Modification Art. 6a; entrée en vigueur au 01.01.2007)
-[^15]: Historique: Modif. 7 du 18.06.1984 (Introduction Art. 6b; entrée en vigueur au 01.01.1985) / Modif. 11 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^16]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 7; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Modification Art. 7; entrée en vigueur au 01.01.1985)
-[^17]: Historique: Modif. 3 du 24.05.1978 (Introduction Art. 7a; entrée en vigueur au 26.07.1978) / Modif. 5 du 26.11.1979 (Introduction Al. 2; entrée en vigueur au 01.01.1980) / Modif. 7 du 18.06.1984 (Abrogation Art. 7a; entrée en vigueur au 01.01.1985)
-[^18]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 8; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Modification Art. 8; entrée en vigueur au 01.01.1985) / Modif. 10 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.03.2005) / Modif. 11 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^19]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
-[^20]: Loi fédérale du 19.06.1992 sur l'assurance militaire (RS 833.1)
-[^21]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-[^22]: Historique: Modif. 7 du 18.06.1984 (Modification Art. 9; entrée en vigueur au 01.01.1985) / Modif. 10 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.03.2005)
-[^23]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 10; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Modification Art. 10; entrée en vigueur au 01.01.1985) / Modif. 12 du 20.11.2007 (Modification Al. t,1; entrée en vigueur au 01.05.2008) / Modif. 14 du 11.11.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015)
-[^24]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 11; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Abrogation Art. 11; entrée en vigueur au 01.01.1985) / Modif. 9 du 29.05.1990 (Modification Art. 11; entrée en vigueur au 01.04.1990)
-[^25]: Historique: Modif. 3 du 24.05.1978 (Introduction Art. 11a; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Modification Art. 11a; entrée en vigueur au 01.01.1985) / Modif. 9 du 29.05.1990 (Modification Art. 11a; entrée en vigueur au 01.04.1990)
-[^26]: Historique: Modif. 7 du 18.06.1984 (Abrogation Art. 13; entrée en vigueur au 01.01.1985)
-[^27]: Historique: Modif. 7 du 18.06.1984 (Modification Art. 14; entrée en vigueur au 01.01.1985)
-[^28]: Loi fédérale du 17.12.1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.42)
+18.11.1974 pm 121
+
+27.11.1974 am 402
+
+Art.
+1
+
+172.125-03
+
+Alinéa(s)
+1a
+
+historique article
+
+Modification
+
+modif. en bloc le 24.05.1978
+
+(RA/FAO 1978 151)
+
+ev le 26.07.1978
+
+(RA/FAO 1978 151)
+
+EMPL :
+
+1er débat :
+
+2ème débat :
+
+16.05.1978 pm 492
+
+16.05.1978 pm 504
+
+24.05.1978 am 834
+
+Art.
+3
+4a
+5
+7
+7a
+8
+10
+11
+11a
+
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Introduction
+
+172.125-04
+
+Alinéa(s)
+
+modif. en bloc le 26.02.1979
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+(RA/FAO 1979 61)
+
+ev le 01.07.1979
+
+(RA/FAO 1979 61)
+
+EMPL :
+
+1er débat :
+
+2ème débat :
+
+20.02.1979 pm 2128
+
+20.02.1979 pm 2166
+
+26.02.1979 am 2281
+
+Art.
+1
+
+Modification
+
+Alinéa(s)
+1a
+
+historique article
+
+172.125-05
+
+modif. en bloc le 26.11.1979
+
+(RA/FAO 1979 472)
+
+ev le 01.01.1980
+
+(RA/FAO 1979 472)
+
+EMPL :
+
+1er débat :
+
+2ème débat :
+
+21.11.1979 am 220
+
+21.11.1979 am 226
+
+26.11.1979 pm 327
+
+Art.
+7a
+
+Introduction
+
+Alinéa(s)
+2
+
+172.125-06
+
+modif. en bloc le 17.09.1980
+
+historique article
+
+(RA/FAO 1980 264)
+
+ev le 01.01.1981
+
+(RA/FAO 1980 264)
+
+EMPL :
+
+1er débat :
+
+2ème débat :
+
+10.09.1980 pm 1363
+
+10.09.1980 pm 1411
+
+17.09.1980 am 1647
+
+Art.
+1
+
+Modification
+
+Alinéa(s)
+1
+
+172.125-07
+
+modif. en bloc le 18.06.1984
+
+historique article
+
+(RA/FAO 1984 190)
+
+ev le 01.01.1985
+
+(RA/FAO 1984 190)
+
+EMPL :
+
+1er débat :
+
+2ème débat :
+
+3ème débat :
+
+30.05.1984 pm
+1042
+
+30.5.84pm 1322,5.6.84 am1396,pm1425,
+12.6.84pm1522
+
+13.06.1984 am 1669 13.06.1984 pm
+1699
+
+18.06.1984 am
+1780
+
+Art.
+1
+2a
+2b
+3
+4
+4a
+5
+6a
+6b
+6
+7
+7a
+8
+9
+10
+11a
+11
+13
+14
+
+172.125-08
+
+Alinéa(s)
+2
+
+2
+
+Modification
+Introduction
+Introduction
+Abrogation
+Modification
+Abrogation
+Abrogation
+Introduction
+Introduction
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+
+modif. en bloc le 11.12.1989
+
+(RA/FAO 1989 483)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.1990
+
+(RA/FAO 1989 483)
+
+EMPL :
+
+1er débat :
+
+2ème débat :
+
+05.12.1983 pm 1545
+
+05.12.1989 pm 1564
+
+11.12.1989 pm 1827
+
+Art.
+1
+
+Modification
+
+172.125-09
+
+Alinéa(s)
+1a
+
+modif. en bloc le 29.05.1990
+
+(RA/FAO 1990 185)
+
+historique article
+
+ev le 01.04.1990
+
+(RA/FAO 1990 185)
+
+EMPL :
+
+1er débat :
+
+2ème débat :
+
+22.05.1990 am 621
+
+22.05.1990 am 652
+
+29.05.1990 am 829
+
+Art.
+
+Alinéa(s)
+
+1,3
+
+1
+2a
+2b
+11
+11a
+
+172.125-10
+lien vers version 10
+
+Modification
+
+historique article
+
+Modification
+Abrogation
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+
+modif. en bloc le 18.01.2005
+
+(RA/FAO 04.02.2005)
+
+ev le 01.03.2005
+
+(RA/FAO 25.03.2005)
+
+EMPL :
+
+1er débat :
+
+2ème débat :
+
+08.12.2004 pm 5995
+
+08.12.2004 pm 6144, 6145
+
+18.01.2005 am 6974
+
+Art.
+Titre
+1
+2a
+8
+9
+
+Alinéa(s)
+
+1
+1
+
+172.125-11
+lien vers version 11
+
+Art.
+6
+6a
+6b
+8
+
+Alinéa(s)
+t,1,3
+1
+1
+
+172.125-12
+lien vers version 12
+
+lien vers article
+lien vers article
+lien vers article
+lien vers article
+lien vers article
+
+Modification
+Modification
+Modification
+Modification
+Modification
+
+modif. en bloc le 19.12.2006
+
+(RA/FAO 29.12.2006)
+
+Modification
+Modification
+Modification
+Modification
+
+lien vers article
+lien vers article
+lien vers article
+lien vers article
+
+modif. en bloc le 20.11.2007
+
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.2007
+
+historique article
+historique article
+historique article
+historique article
+
+(RA/FAO 26.02.2008)
+lien vers texte FAO
+
+La version future est la version actuelle tant que la date d'entrée en vigueur n'est pas connue
+
+Art.
+
+Alinéa(s)
+
+(RA/FAO 20.02.2007)
+lien vers texte FAO
+
+(RA/FAO )
+
+172.125
+
+Tableau des commentaires (Lr-CE)
+
+en vigueur
+
+lien vers acte en vigueur
+
+Loi sur la rémunération et les pensions des membres du Conseil d'Etat (Lr-CE)
+du 06.12.1967
+Préambule
+Comm. A :
+
+Art. 1
+
+lien vers article
+
+Comm. A :
+
+Art. 2a
+
+lien vers article
+
+Comm. A :
+
+Art. 6
+
+lien vers article
+
+Comm. A :
+
+Art. 7
+
+lien vers article
+
+Comm. A :
+
+Art. 8
+
+lien vers article
+
+Comm. A :
+Comm. B :
+Comm. C :
+Comm. D :
+Comm. E :
+
+Art. 10
+
+lien vers article
+
+Comm. A :
+
+Art. 11
+
+lien vers article
+
+Comm. A :
