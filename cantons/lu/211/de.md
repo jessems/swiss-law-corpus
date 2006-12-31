@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "211"
 title: "Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/55992/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55993/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10545"
 format: "pdf"
 ---
@@ -12,8 +12,10 @@ format: "pdf"
 Verordnung
 über das Verfahren vor den Kommissionen für bäuerliches Erbrecht
 vom 3. Februar 1994 *
+
 Das Obergericht des Kantons Luzern,
-gestützt auf § 80 Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EGZGB) vom 20. November 200 0 1 , 2
+gestützt auf § 80 Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EGZGB) vom
+20. November 2000 1 , 2
 
 beschliesst:
 
@@ -47,22 +49,23 @@ Kommission. Der Kommissionspräsident kann ihn mit weiteren Aufgaben betrauen.
 §2
 
 Zuständigkeit
-a. sachliche
 
+a. sachliche
 1
 
 Die Kommission für bäuerliches Erbrecht hat laut § 78 EGZGB 3 folgende Befugnisse: 4
 
-1. Bestimmung des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem
-Gesamthandsverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss Artikel 11 ff. und 21 des
-Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) 5 ,
-2. Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15 BGBB,
-3. Teilung landwirtschaftlicher Gewerbe gemäss Artikel 16 BGBB, wobei vor Erlass des Entscheids die Genehmigung der
-Bewilligungsbehörde einzuholen ist.
+1. Bestimmung des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder
+einer Beteiligung an einem Gesamthandsverhältnis an einem solchen Gewerbe sowie eines
+landwirtschaftlichen Grundstücks gemäss Artikel 11 ff. und 21 des Bundesgesetzes über das bäuerliche
+Bodenrecht (BGBB) 5 ,
+
+2. Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15
+BGBB,
+3. Teilung landwirtschaftlicher Gewerbe gemäss Artikel 16 BGBB, wobei vor Erlass des Entscheids die
+Genehmigung der Bewilligungsbehörde einzuholen ist.
 
 b. örtliche
-2
-
 2
 
 Zuständig ist die Kommission jenes Amtes, in dem der Erblasser seinen letzten Wohnsitz hatte.
@@ -70,8 +73,8 @@ Zuständig ist die Kommission jenes Amtes, in dem der Erblasser seinen letzten W
 §3
 
 Ausstand
-a. Bekanntgabe der mitwirkenden Kommissionsmitglieder
 
+a. Bekanntgabe der mitwirkenden Kommissionsmitglieder
 Auf Ersuchen einer Partei sind die Namen der am Verfahren mitwirkenden Kommissionsmitglieder
 bekanntzugeben.
 1
@@ -92,10 +95,13 @@ a.
 es Partei ist oder an der Sache sonstwie ein eigenes Interesse hat;
 
 b. eine der folgenden Personen Partei ist:
-1. Ehegatte, Verlobter oder im gleichen Haushalt Lebende;
-2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder, Schwiegereltern, Schwiegersöhne oder Schwiegertöchter;
+1. Ehegatte, eingetragener Partner, Verlobter oder im gleichen Haushalt Lebende; 6
+2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern
+oder Kinder des eingetragenen Partners, Schwiegereltern, Eltern des eingetragenen Partners,
+Schwiegersöhne oder Schwiegertöchter; 6
 3. Verwandte oder Verschwägerte in der Seitenlinie bis zum Grad der Geschwisterkinder;
-4. Ehegatten von Geschwistern des eigenen Ehegatten;
+4. Ehegatten oder eingetragene Partner von Geschwistern des eigenen Ehegatten oder des
+eingetragenen Partners; 6
 5. Pflegeeltern oder Pflegekinder;
 c.
 
@@ -105,17 +111,20 @@ d. es in der gleichen Sache bereits als Mitglied einer Behörde oder als Beamter
 e.
 
 eine der folgenden Personen Parteivertreter ist:
-1. Ehegatte, Verlobter oder im gleichen Haushalt Lebende;
-2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder, Schwiegereltern, Schwiegersöhne oder Schwiegertöchter;
+1. Ehegatte, eingetragener Partner, Verlobter oder im gleichen Haushalt Lebende; 6
+
+2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern oder
+Kinder des eingetragenen Partners, Schwiegereltern, Eltern des eingetragenen Partners, Schwiegersöhne oder
+Schwiegertöchter; 6
 3. Geschwister;
 
 f.
 
-2
-
 es aus einem andern Grund als befangen erscheint.
 
-Die auf einer Ehe beruhenden Ausstandsgründe bleiben auch nach Auflösung der Ehe bestehen.
+Die auf einer Ehe oder eingetragenen Partnerschaft beruhenden Ausstandsgründe bleiben auch nach der
+Auflösung der Ehe und nach der Auflösung der eingetragenen Partnerschaft bestehen. 6
+2
 
 §5
 
@@ -181,9 +190,9 @@ Das Gesuch kann, sobald der Mangel behoben ist, erneuert werden.
 
 Ernennung eines nichtständigen Mitgliedes
 
-Sind die Voraussetzungen zur Einleitung des Verfahrens gegeben, so ersucht der Präsident den Gemeinderat jener Gemeinde, in der das
-landwirtschaftliche Gewerbe oder Grundstück gelegen ist, um Ernennung des nichtständigen Kommissionsmitgliedes.
-
+Sind die Voraussetzungen zur Einleitung des Verfahrens gegeben, so ersucht der Präsident den Gemeinderat
+jener Gemeinde, in der das landwirtschaftliche Gewerbe oder Grundstück gelegen ist, um Ernennung des
+nichtständigen Kommissionsmitgliedes.
 § 10
 
 Schriftliche Anträge
@@ -203,8 +212,6 @@ Vorladung zur mündlichen Verhandlung
 Nach Ablauf der Frist für die schriftlichen Anträge lädt der Präsident sämtliche Erben zu einer mündlichen
 Verhandlung vor, die in der Regel am Orte stattfindet, wo der Erblasser seinen letzten Wohnsitz hatte.
 1
-
-2
 
 2
 
@@ -279,15 +286,14 @@ von vorneherein offensichtlich unbegründet ist.
 
 Bereinigung der Streitfragen
 
-Aufgrund der Ergebnisse der mündlichen Verhandlung wird festgestellt, welche Begehren von den einzelnen Erben geltend gemacht werden
-und streitig sind.
-
+Aufgrund der Ergebnisse der mündlichen Verhandlung wird festgestellt, welche Begehren von den einzelnen
+Erben geltend gemacht werden und streitig sind.
 § 17
 
 Entscheid
 
-Die Kommission fällt ihren Entscheid in geheimer Beratung mit Stimmenmehrheit, wobei die Mitglieder zur Stimmabgabe verpflichtet sind.
-
+Die Kommission fällt ihren Entscheid in geheimer Beratung mit Stimmenmehrheit, wobei die Mitglieder zur
+Stimmabgabe verpflichtet sind.
 § 18
 
 Mitteilung
@@ -300,10 +306,8 @@ eingeleitet wurde, dieser ohne Verzug schriftlich mitgeteilt.
 
 Der Entscheid enthält:
 
-a.
-
-die Bezeichnung der urteilenden Kommission, die Namen der mitwirkenden Kommissionsmitglieder und des Aktuars;
-
+a. die Bezeichnung der urteilenden Kommission, die Namen der mitwirkenden Kommissionsmitglieder und
+des Aktuars;
 b. die Namen der Erben, die am Verfahren als Partei teilgenommen haben, sowie ihrer Vertreter;
 c.
 
@@ -324,7 +328,6 @@ den Rechtsspruch (Dispositiv);
 
 h. die Rechtsmittelbelehrung nach § 19;
 k. das Datum sowie die Unterschriften des präsidierenden Kommissionsmitgliedes und des Aktuars.
-
 § 19
 
 Anfechtung
@@ -357,18 +360,16 @@ Der rechtskräftige Entscheid ist für alle Erben rechtsverbindlich.
 
 Gütliche Erledigung der Streitsache
 
-Nehmen am Verfahren alle Erben teil und stimmen sie unterschriftlich einem Vergleich zu, so erklärt die Kommission die Streitsache für
-erledigt und entscheidet über die Kosten.
-
+Nehmen am Verfahren alle Erben teil und stimmen sie unterschriftlich einem Vergleich zu, so erklärt die
+Kommission die Streitsache für erledigt und entscheidet über die Kosten.
 § 22
-1
 
 Beschwerde
 
 Gegen den Entscheid über Ausstand und Ablehnung von Kommissionsmitgliedern oder des Aktuars (§ 6
-
 Abs. 1) kann bei Missachtung der Ausstands- und Ablehnungsgründe binnen 20 Tagen seit Zustellung beim
 Obergericht Beschwerde geführt werden.
+1
 
 Bei verweigerter oder verzögerter Rechtshilfe, rechtswidriger Begünstigung oder ungebührlicher
 Behandlung kann jederzeit beim Obergericht Beschwerde geführt werden.
@@ -376,7 +377,7 @@ Behandlung kann jederzeit beim Obergericht Beschwerde geführt werden.
 
 3
 
-Das Beschwerdeverfahren richtet sich nach den Vorschriften der Luzerner Zivilprozessordnung 6 .
+Das Beschwerdeverfahren richtet sich nach den Vorschriften der Luzerner Zivilprozessordnung 7 .
 
 § 23
 
@@ -433,9 +434,7 @@ zu tragen haben.
 
 2
 
-2
-
-In der Regel haben jene Parteien die Kosten zu tragen, die mit ihren Begehren unter-legen sind.
+In der Regel haben jene Parteien die Kosten zu tragen, die mit ihren Begehren unterlegen sind.
 
 3
 
@@ -454,12 +453,13 @@ Die Verfahrenskosten bestehen aus der Entscheidsgebühr und den Auslagen.
 Eine Vergütung für Partei- und Anwaltskosten wird nicht zugesprochen.
 
 § 28
+1
 
 Entscheidsgebühr
 
 Die Entscheidsgebühr beträgt in den Streitsachen, die mit einem Entscheid (§ 18) erledigt werden, 1 bis 3
+
 Promille des Anrechnungswertes des streitigen Gewerbes oder Grundstücks, jedoch mindestens 500 Franken.
-1
 
 Wird eine Streitsache gütlich erledigt (§ 21), so beträgt die Entscheidsgebühr höchstens zwei Drittel dieser
 Ansätze.
@@ -509,29 +509,31 @@ Kommission die Erhebung nicht von Amtes wegen anordnet.
 
 Inkasso
 
-Das Inkasso der Verfahrenskosten wird von der für die Archivierung der Akten zuständigen Amtsgerichtskanzlei besorgt.
-
+Das Inkasso der Verfahrenskosten wird von der für die Archivierung der Akten zuständigen
+Amtsgerichtskanzlei besorgt.
 § 33
 
 Entschädigung
 
-Die den Kommissionsmitgliedern und dem Aktuar zustehende Entschädigung wird in einem besonderen Erlass geregelt.
+Die den Kommissionsmitgliedern und dem Aktuar zustehende Entschädigung wird in einem besonderen
+Erlass geregelt.
 
 IV. Schlussbestimmungen
 § 34
 
 Aufhebung der bisherigen Verordnung
+
 a. Grundsatz
 
-Die Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 22. Februar 1962 7 wird aufgehoben.
-
+Die Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 22. Februar 1962 8
+wird aufgehoben.
 § 35
 
 b. Ausnahme
 
-Für Zuweisungsbegehren, die noch nach altem bäuerlichem Erbrecht zu beurteilen sind, bleiben diejenigen Bestimmungen der Verordnung vom
-22. Februar 1962 in Kraft, die altes Erbrecht zum Gegenstand haben, wie namentlich die §§ 2, 8 und 15.
-
+Für Zuweisungsbegehren, die noch nach altem bäuerlichem Erbrecht zu beurteilen sind, bleiben diejenigen
+Bestimmungen der Verordnung vom 22. Februar 1962 in Kraft, die altes Erbrecht zum Gegenstand haben,
+wie namentlich die §§ 2, 8 und 15.
 § 36
 
 Hängige Verfahren
@@ -548,10 +550,64 @@ Prozesshandlungen, die nach bisherigem Verfahrensrecht erfolgt sind, behalten ih
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Mai 1994 in Kraft. Sie ist im Kantonsblatt zu veröffent-lichen.
+Diese Verordnung tritt am 1. Mai 1994 in Kraft. Sie ist im Kantonsblatt zu veröffentlichen.
 
 Luzern, 3. Februar 1994
 
 Im Namen des Obergerichts
 Der Präsident: Ineichen
 Der Gerichtsschreiber: Meier
+
+* K 1994 1217 und G 1994 57
+1 SRL Nr. 200
+2 Fassung des Ingresses gemäss Änderung vom 17. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 141).
+3 SRL Nr. 200
+4 Fassung des Einleitungssatzes gemäss Änderung vom 17. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 141).
+5 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+6 Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 259).
+7 SRL Nr. 260a
+8 V XVI 400 (SRL Nr. 211)
+
+Tabelle der Änderungen der Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 3. Februar 1994 (G 1994 57)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+
+Änderung
+Änderung
+
+17. 5. 01
+5. 10. 06
+
+—
+—
+
+G 2001 141
+G 2006 259
+
+Ingress, § 2
+§4
+
+geändert
+geändert
+
+1
