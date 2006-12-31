@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "671.1"
 title: "Verordnung über den Schutz wildwachsender Pflanzen und freilebender Tiere"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/81276/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16462"
 format: "pdf"
 ---
@@ -307,30 +307,29 @@ Fischereiaufseher sowie die freiwilligen Pflanzen- oder Tierschutzaufseher
 haben Übertretungen der Vorschriften über den Schutz wildwachsender
 Pflanzen und freilebender Tiere anzuzeigen.
 Strafen
-Art. 25.
+Art. 25.34
 1
-Mit Haft oder Busse wird bestraft 34, wer:
+Mit Busse wird bestraft, wer:
 a) ohne Bewilligung der zuständigen Behörde geschützte Pflanzen oder
 geschützte Pilze pflückt, ausgräbt, ausreisst, wegführt, feilbietet, verkauft,
 kauft oder vernichtet;
-b) Weinbergschnecken mutwillig tötet oder zum Zwecke des Genusses oder
+b) Weinbergschnecken mutwillig tötet oder zum Zweck des Genusses oder
 des Erwerbs fängt;
 c) an Orten mit Vorkommen geschützter Pflanzen oder Tiere ohne
 Bewilligung ihren Lebensraum zerstört oder beeinträchtigt;
 d) den in Pflanzenschutzgebieten, Tierschutzgebieten oder in
 zusammengefassten Naturschutzgebieten geltenden besonderen
 Schutzvorschriften zuwiderhandelt;
-e)35 eine Pflanzendecke ohne Bewilligung abbrennt. Vorbehalten bleibt die
+e) eine Pflanzendecke ohne Bewilligung abbrennt. Vorbehalten bleibt die
 Unkrautbekämpfung an Strassenrändern mit Abflammgeräten.
 2
 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 3
 Die Bestrafung nach Bundesrecht bei Verletzung von eidgenössischen
-Vorschriften und darauf gestützten Verfügungen bleibt vorbehalten. 36
+Vorschriften und darauf gestützten Verfügungen bleibt vorbehalten.
 Wiederherstellung des früheren Zustandes
 Art. 26.
-1
-Unabhängig von der Bestrafung kann das Planungsamt 37 die
+1 Unabhängig von der Bestrafung kann das Planungsamt 35 die
 Wiederherstellung des früheren Zustandes verlangen und im
 Widersetzungsfalle die notwendigen Massnahmen auf Kosten des
 Zuwiderhandelnden durchführen lassen.
@@ -344,10 +343,9 @@ Rucksäcke und Taschen vorzeigen zu lassen.
 Sie haben widerrechtlich angeeignete oder feilgebotene Pflanzen und Pilze
 beziehungsweise widerrechtlich angeeignete oder gehaltene Tiere zu
 beschlagnahmen.
-3
-Der Untersuchungsbeamte bestimmt, was mit den beschlagnahmten
+3 Der Untersuchungsbeamte bestimmt, was mit den beschlagnahmten
 Pflanzen, Pilzen und Tieren zu geschehen hat. Vorbehalten bleibt die
-Einziehung.38
+Einziehung.36
 
 VI. Schluss- und Übergangsbestimmungen
 Schutzgebiete alten Rechts
@@ -363,8 +361,8 @@ Aufhebung bisherigen Rechts
 Art. 29.
 1
 Die Verordnung über den Schutz wildwachsender Pflanzen vom 25. April
-196139 und die Verordnung über den Schutz der freilebenden Tiere vom 9.
-Juni 197040 werden aufgehoben.
+196137 und die Verordnung über den Schutz der freilebenden Tiere vom 9.
+Juni 197038 werden aufgehoben.
 Vollzugsbeginn
 Art. 30.
 1
@@ -374,10 +372,10 @@ Vor dem Vollzugsbeginn dieser Verordnung beim Regierungsrat anhängige
 Gesuche um Erklärung zum Schutzgebiet werden nach altem Recht
 behandelt.
 
-Schlussbestimmungen des Nachtrags vom 29. Mai 198441
+Schlussbestimmungen des Nachtrags vom 29. Mai 198439
 II.
 1. Das Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7.
-Dezember 195142 wird wie folgt geändert:
+Dezember 195140 wird wie folgt geändert:
 
 Art. 21 lit. c bis.
 1
@@ -388,14 +386,14 @@ Art. 25 lit. a ter.
 1 In den Geschäftskreis des Baudepartementes fallen:
 ater)Natur- und Landschaftsschutz;
 2. Die Regierungsratsbeschlüsse über das Naturschutzgebiet Thurau bei Wil
-vom 25. Mai 197043, über das Pflanzenschutzgebiet Hoher KastenKamor-Schwämme-Chienberg vom 2. Juli 1974 44 und über das
+vom 25. Mai 197041, über das Pflanzenschutzgebiet Hoher KastenKamor-Schwämme-Chienberg vom 2. Juli 1974 42 und über das
 Naturschutzgebiet Dürrenmoos in Hemberg und St.Peterzell vom 5.
-November 197445 werden wie folgt geändert:
+November 197443 werden wie folgt geändert:
 
 In Art. 1, 3 und 5 wird die Bezeichnung «Volkswirtschaftsdepartement»
 ersetzt durch «Baudepartement».
 3. Der Regierungsratsbeschluss über das Naturschutzgebiet Fleuben in
-Altstätten vom 13. Juli 197146 wird wie folgt geändert:
+Altstätten vom 13. Juli 197144 wird wie folgt geändert:
 
 In Art. 1 und 3 wird die Bezeichnung «Volkswirtschaftsdepartement» ersetzt
 durch «Baudepartement».
@@ -407,11 +405,11 @@ gemäss den Vorschriften über den Naturschutz
 I. Geschützte Pflanzen
 A. Nach Bundesrecht
 1. Gemäss Art. 21 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli
-196647:
+196645:
 Die Ufervegetation (wie Schilf- und Binsenbestände usw.) der öffentlichen
 Gewässer.
 2. Gemäss Art. 23 der eidgenössischen Vollziehungsverordnung zum Bundesgesetz
-über den Natur- und Heimatschutz vom 27. Dezember 196648:
+über den Natur- und Heimatschutz vom 27. Dezember 196646:
 Hirschzunge
 Borstiger Streifenfarn
 Braunscher Streifenfarn
@@ -516,7 +514,7 @@ Edelrauten, alle kleinen alpinen Arten
 (Gymnadenia conopea)
 
 B. Nach st.gallischem Recht
-Gemäss Art. 6 und 7 der Naturschutzverordnung vom 17. Juni 197549:
+Gemäss Art. 6 und 7 der Naturschutzverordnung vom 17. Juni 197547:
 a) vollständiger Schutz wie gemäss Bundesgesetzgebung:
 Edelweiss
 (Leontopodium alpinum)
@@ -606,7 +604,7 @@ mit Früchten behangene Zweige der Stechpalme, Pfaffenhütchen und Eiben.
 II. Geschützte Tiere
 A. Nach Bundesrecht
 Gemäss Art. 24 Abs. 1 der eidgenössischen Vollziehungsverordnung zum Bundesgesetz
-über den Natur- und Heimatschutz vom 27. Dezember 196650;
+über den Natur- und Heimatschutz vom 27. Dezember 196648;
 a) Fledermäuse
 b) Kriechtiere (Schlangen, Eidechsen,
 Blindschleichen)
@@ -620,11 +618,11 @@ d) Rote Waldameise (Gruppe)
 (Formica rufa)
 
 B. Nach st.gallischem Recht
-Gemäss Art. 10 der Naturschutzverordnung vom 17. Juni 197551:
+Gemäss Art. 10 der Naturschutzverordnung vom 17. Juni 197549:
 Weinbergschnecken
 (Helix pomatia)
 Der Schutz freilebender Tiere nach andern Vorschriften, namentlich nach der
-Gesetzgebung über Jagd52, Vogelschutz53 und Fischerei 54 bleibt vorbehalten.
+Gesetzgebung über Jagd50, Vogelschutz51 und Fischerei 52 bleibt vorbehalten.
 
 1 nGS 10-63. In Vollzug ab 1. Oktober 1975. Geändert durch Art. 60 FV
 vom 11. November 1980, nGS 15-78 (sGS 854.11); Nachtrag vom 29. Mai
@@ -632,7 +630,8 @@ vom 11. November 1980, nGS 15-78 (sGS 854.11); Nachtrag vom 29. Mai
 Nachtrag vom 9. Februar 1988, nGS 23-25; Abschnitt II Ziff. 33 des VII.
 Nachtrags zur EDBO-MS vom 15. Januar 1996, 31-31 (sGS 143.4);
 Abschnitt II Ziff. 13 des III. Nachtrags zur Haushaltverordnung vom
-5. Dezember 2000, nGS 36-30 (sGS 151.53).
+5. Dezember 2000, nGS 36-30 (sGS 151.53); Abschnittt II Ziff. 2 des III.
+Nachtrags zur StPV vom 12. Dezember 2006, nGS 42-32 (sGS 962.11).
 2 SR 451.
 3 Aufgehoben, siehe nunmehr eidgV über den Natur- und Heimatschutz vom
 16. Januar 1991, SR 451.1.
@@ -659,8 +658,8 @@ zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01
 Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01;
 eidgV über die eidg Jagdbanngebiete vom 30. September 1991, SR 922.31;
 JG, sGS 853.1; JV, sGS 853.11.
-8 Vgl. namentlich BG über die Fischerei vom 21. Juni 1991, SR 923.0;
 
+8 Vgl. namentlich BG über die Fischerei vom 21. Juni 1991, SR 923.0;
 eidgV zum BG über die Fischerei vom 24. November 1993, SR 923.01; G
 über das Fischereiregal, sGS 854.1; FV, sGS 854.11.
 9 Vgl. namentlich eidgV über Pflanzenschutz vom 5. März 1962, SR 916.20.
@@ -690,30 +689,26 @@ SR 451.
 31 Geändert durch VII. Nachtrag zur EDBO-MS.
 32 Geändert durch III. Nachtrag zur Haushaltverordnung.
 33 Geändert durch III. Nachtrag zur Haushaltverordnung.
-34 Das Strafverfahren richtet sich nach Art. 244 ff. StP (Verfahren vor den
-Gemeindebehörden), sGS 962.1.
-35 Fassung gemäss III. Nachtrag.
-36 Das Strafverfahren richtet sich nach Art. 4 ff. StP (ordentliches
-Verfahren), sGS 962.1.
-37 Geändert durch VII. Nachtrag zur EDBO-MS.
-38 Vgl. Art. 58 des Schweizerischen Strafgesetzbuchs vom 21. Dezember
+34 Geändert durch III. Nachtrag zur StPV.
+35 Geändert durch VII. Nachtrag zur EDBO-MS.
+36 Vgl. Art. 58 des Schweizerischen Strafgesetzbuchs vom 21. Dezember
 1937, SR 311.0.
-39 nGS 2, 62.
-40 nGS 7, 111.
-41 nGS 19-42.
-42 sGS 141.3.
-43 sGS 671.511.
-44 sGS 671.513.
-45 sGS 671.514.
-46 sGS 671.512.
-47 BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+37 nGS 2, 62.
+38 nGS 7, 111.
+39 nGS 19-42.
+40 sGS 141.3.
+41 sGS 671.511.
+42 sGS 671.513.
+43 sGS 671.514.
+44 sGS 671.512.
+45 BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+46 Aufgehoben, nunmehr eidgV über den Natur- und Heimatschutz vom 16.
+Januar 1991, SR 451.1.
+47 sGS 671.1.
 48 Aufgehoben, nunmehr eidgV über den Natur- und Heimatschutz vom 16.
 Januar 1991, SR 451.1.
 49 sGS 671.1.
-50 Aufgehoben, nunmehr eidgV über den Natur- und Heimatschutz vom 16.
-Januar 1991, SR 451.1.
-51 sGS 671.1.
-52 BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0
+50 BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0
 (aufgehoben), nunmehr BG über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0; eidgVV
 zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01
@@ -721,7 +716,7 @@ zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01
 Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01;
 eidgV über die eidgenössischen Jagdbanngebiete, SR 922.31; JG, sGS 853.1;
 JV, sGS 853.11.
-53 BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0
+51 BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0
 (aufgehoben), nunmehr BG über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0; eidgVV
 zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01
@@ -729,7 +724,7 @@ zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01
 Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01;
 eidgV über die eidgenössischen Jagdbanngebiete, SR 922.31; JG, sGS 853.1;
 JV, sGS 853.11.
-54 Vgl. namentlich BG über die Fischerei vom 14. Dezember 1973
+52 Vgl. namentlich BG über die Fischerei vom 14. Dezember 1973
 (aufgehoben), nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0;
 eidgV zum BG über die Fischerei vom 24. November 1993, SR 923.01; G
 über das Fischereiregal, sGS 854.1; FV, sGS 854.11.
