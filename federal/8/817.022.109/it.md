@@ -4,20 +4,22 @@ sr: "817.022.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/802"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente i cereali, le leguminose, le proteine vegetali e i loro derivati"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-817.022.109
 Ordinanza del DFI
-concernente i cereali, le leguminose, le proteine vegetali
-e i loro derivati
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+concernente i cereali, le leguminose,
+le proteine vegetali e i loro derivati
+
+817.022.109
+
+del 23 novembre 2005 (Stato 12 dicembre 2006)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 25 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
-del 23 novembre 20051 sullederrate alimentari e gli oggetti d’uso (ODerr),
+del 23 novembre 20051 sulle derrate alimentari e gli oggetti d’uso (ODerr),
 ordina:
 
 Capitolo 1: Oggetto e campo d’applicazione
@@ -35,10 +37,7 @@ c.
 
 paste alimentari;
 
-d.
-
-tofu, bevanda di soia, tempeh e altri prodotti a base di proteine vegetali;
-
+d.2 tofu, tempeh e altri prodotti a base di proteine vegetali;
 e
 
 budini e creme.
@@ -63,6 +62,9 @@ i grani amidacei come grano saraceno, amaranto e quinoa.
 RU 2005 6087
 1
 RS 817.02
+2
+Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4965).
 
 1
 
@@ -265,10 +267,8 @@ a.
 tenore di acqua: al massimo 15 per cento in massa; per la fecola di patate al
 massimo 21 per cento in massa;
 
-b.
-
-tenore di ceneri (riferito alla sostanza secca): al massimo 1 per cento in
-massa.
+b.3 tenore di sali minerali (tenore di ceneri): al massimo 1 per cento in massa
+(riferito alla sostanza secca).
 
 Sezione 3: Procedimenti di trattamento
 Art. 12
@@ -290,7 +290,12 @@ devono essere caratterizzati in modo corrispondente.
 
 acido ascorbico, devono figurare nell’elenco degli ingredienti.
 
+3
+
 4
+
+Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4965).
 
 Cereali, leguminose, proteine vegetali e loro derivati
 
@@ -310,19 +315,14 @@ acida.
 
 a.
 
-il pane normale con ingredienti come latte, grasso o frutti;
+il pane normale con ingredienti come latte, grasso, frutti o fibre alimentari;
 
 b.
 
 la pasta cotta al forno, da farina speciale con o senza ingredienti come latte,
-grasso o frutti.
+grasso, frutti o fibre alimentari.4
 
-Art. 15
-
-Aggiunte nei pani speciali
-
-Ai pani speciali possono essere aggiunte fibre alimentari provenienti da frumento,
-mele, barbabietole ecc.
+Art. 155
 Art. 16
 
 Denominazione specifica
@@ -334,6 +334,10 @@ co», «pane bigio» o «pane integrale».
 
 segale, pane di farro, pane Graham, pane di cinque cereali, pane al latte, treccia al
 burro, pane per toast oppure pane ai frutti). Per tali pani valgono le seguenti esigenze:
+
+4
+5
+
 a.
 
 se il pane speciale viene denominato secondo una specie di cereale, la parte
@@ -353,21 +357,25 @@ se il pane speciale viene designato come «pane al latte magro», per la sua
 fabbricazione dev’essere stato impiegato almeno tanto latte quanta acqua
 (rispettivamente la corrispondente quantità di polvere di latte magro);
 
+Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4965).
+Abrogato dal n. I dell'O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4965).
+
+5
+
+817.022.109
 d.
+
+Art. 17
+
+Derrate alimentari e oggetti d'uso
 
 nella denominazione specifica si può accennare a un contenuto di burro
 (p. es. treccia al burro), se il prodotto presenta un contenuto di grasso di
 burro nella sostanza secca di almeno 70 g per chilogrammo. L’aggiunta di
 grassi o oli commestibili, nonché di margarina o minarina, è in questo caso
 vietata.
-
-5
-
-817.022.109
-Art. 17
-
-Derrate alimentari e oggetti d'uso
-
 Ulteriore caratterizzazione
 
 Se il pane normale è prodotto da farina normale alla quale sono stati aggiunti ingredienti secondo l’articolo 11 capoverso 3, questi, comprese le sostanze fonti naturali
@@ -395,6 +403,9 @@ Denominazione specifica
 
 Se nella denominazione specifica si fa menzione di uno degli ingredienti figuranti
 qui appresso, valgono le esigenze seguenti:
+
+6
+
 a.
 
 per il latte: 1 kg di prodotto deve contenere almeno 100 g di latte oppure la
@@ -417,24 +428,20 @@ d.
 
 per il miele: la parte di prodotto di panetteria deve contenere almeno la stessa quantità di miele e di sorte di zucchero;
 
-e.
+Cereali, leguminose, proteine vegetali e loro derivati
 
-per il grano integrale: la parte di farina deve contenere almeno 70 per cento
-in massa di prodotto di macinazione di grano integrale.
+e.
 
 Art. 20
 
+817.022.109
+
+per il grano integrale: la parte di farina deve contenere almeno 70 per cento
+in massa di prodotto di macinazione di grano integrale.
 Ulteriore caratterizzazione
 
 Se i prodotti di panetteria, gli articoli di panetteria di piccolo formato o gli articoli di
 biscotteria sono prodotti da farina normale alla quale sono stati aggiunti ingredienti
-
-6
-
-Cereali, leguminose, proteine vegetali e loro derivati
-
-817.022.109
-
 secondo l’articolo 11 capoverso 3, questi devono figurare nell’elenco degli ingredienti comprese le sostanze fonti naturali di acido ascorbico.
 
 Capitolo 4: Paste alimentari
@@ -483,6 +490,12 @@ a.
 
 gli ingredienti secondo l’articolo 22 capoverso 3;
 
+7
+
+817.022.109
+
+Derrate alimentari e oggetti d'uso
+
 b.
 
 le uova;
@@ -499,12 +512,6 @@ in guscio o congelate oppure 36 g di polvere di uovo intero per kg di prodotti d
 macinazione. Se vengono impiegate conserve di uova, il rapporto tra albume e tuorlo
 deve corrispondere a quello dell’uovo intero.
 
-7
-
-817.022.109
-
-Derrate alimentari e oggetti d'uso
-
 5 Nella denominazione specifica si può accennare al latte («paste alimentari al lat-
 
 te»), quando il prodotto contiene almeno 20 g di sostanza secca del latte per kg di
@@ -514,19 +521,16 @@ prodotto di macinazione.
 delle uova aggiunte dev’essere indicata nella denominazione specifica.
 
 Capitolo 5:
-Tofu, bevanda di soia, tempeh e altri prodotti a base
-di proteine vegetali
+Tofu, tempeh e altri prodotti a base di proteine vegetali6
 Art. 24
 
-Tofu, bevanda di soia, tempeh
+Tofu e tempeh7
 
 1 Il tofu è un prodotto ottenuto da fagioli di soia e acqua con l’aggiunta di una
 
 sostanza coagulante con o senza sottrazione di liquidi.
 2 Per la coagulazione possono essere usate le sostanze che figurano nell’allegato.
-3 La bevanda di soia («sojadrink») è l’estratto acquoso dei fagioli di soia ammollati e
-
-macinati e infine filtrato o decantato e cotto.
+3 ...8
 4 Il tempeh è un prodotto di fagioli di soia fermentato con colture adatte (p. es.
 
 Rhizopus Oligosporus). Lo si può ottenere anche da cereali.
@@ -540,8 +544,27 @@ cereali o di legumi e da altri ingredienti puramente vegetali, ma che non rientr
 i prodotti di cui all’articolo 24.
 2 La denominazione specifica è disciplinata nell’articolo 3 dell’ordinanza del DFI
 
-del 23 novembre 20052 sullacaratterizzazione e la pubblicità delle derrate alimentari. I prodotti surrogati della carne possono essere definiti, inoltre, come «fettina
+del 23 novembre 20059 sulla caratterizzazione e la pubblicità delle derrate alimentari. I prodotti surrogati della carne possono essere definiti, inoltre, come «fettina
 vegetale», «scaloppina vegetale», «ragù vegetale» ecc.
+
+6
+7
+8
+9
+
+8
+
+Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4965).
+Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4965).
+Abrogato dal n. I dell'O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4965).
+RS 817.022.21
+
+Cereali, leguminose, proteine vegetali e loro derivati
+
+817.022.109
 
 Capitolo 6: Budini e creme
 Art. 26
@@ -555,18 +578,7 @@ sorte di zuccheri, acqua o altri ingredienti.
 2 Essi possono contenere ingredienti che conferiscono sapore, come succo di frutto,
 
 cacao, farina di mandorle, noci macinate, frutta secca o costituenti di frutti e spezie.
-
-2
-
-8
-
-RS 817.022.21
-
-Cereali, leguminose, proteine vegetali e loro derivati
-
 Art. 27
-
-817.022.109
 
 Polveri per budini o per creme
 
