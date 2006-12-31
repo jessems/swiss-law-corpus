@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.41"
 title: "Gesetz über die Bernische Pensionskasse"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/125613/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/125620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22499"
 format: "pdf"
 ---
@@ -209,20 +209,23 @@ les prestations.
 Cette réglementation est limitée aux personnes à l'engagement desquelles le canton porte un intérêt
 particulier. En règle générale, des prêts remboursables seront accordés. Il en informe le Grand Conseil de
 manière appropriée.
-3 Il approuve le rapport et les comptes annuels et exerce la surveillance.
-4 Il nomme les représentants et les représentantes du canton en tant qu'employeur à la commission
+3 Il définit la stratégie à adopter par la collectivité responsable de l’établissement. [Teneur du 14. 12. 2004]
+4 Il établit dans le cadre de l’article 15, alinéa 2 le profil requis des représentants et des représentantes du
 
-administrative. Il désigne, dans la délégation des employeurs, une représentation équitable des
-organisations affiliées, dans la mesure où ces dernières ne disposent pas d'une représentation propre en
-fonction du nombre de leurs membres.
-5 Il peut édicter des dispositions sur la révision périodique de rentes versées suite à un licenciement qui
+canton en tant qu’employeur à la commission administrative. [Teneur du 14. 12. 2004]
+5 Il nomme les représentants et les représentantes de l'employeur à la commission administrative. Il
+
+désigne, dans la délégation des employeurs, une représentation équitable des organisations affiliées, dans
+la mesure où ces dernières ne disposent pas d'une représentation propre en fonction du nombre de leurs
+membres. [Teneur du 14. 12. 2004]
+6 Il peut édicter des dispositions sur la révision périodique de rentes versées suite à un licenciement qui
 
 n'est pas dû à la faute de la personne concernée ainsi que sur la garantie de l'application des dispositions
-réglementaires en matière de surassurance. [Introduit le 19. 11. 1998]
+réglementaires en matière de surassurance. [Ancien alinéa 5]
 V. Organisation, administration
 Art. 14
-Organes
 
+Organes
 Les organes de la CPB sont
 a
 
@@ -244,12 +247,19 @@ Composition et constitution
 
 affiliés et l'autre moitié les employeurs, les organisations affiliées devant à cet égard être prises en
 considération de manière équitable.
-2 La période de fonction des membres de la commission administrative est de quatre ans. La commission
+2 Les membres de la commission administrative possèdent les connaissances nécessaires, notamment
 
-se constitue elle-même.
-3 La commission administrative est habilitée à constituer des comités chargés de donner des préavis ou
+dans les domaines de la stratégie, de la conduite, de l’évaluation des risques et des assurances sociales
+ainsi que les compétences personnelles nécessaires, en particulier la capacité à travailler en équipe et à
+prendre des décisions. Les détails sont fixés dans le profil requis. [Teneur du 14. 12. 2004]
+3 La période de fonction des membres de la commission administrative est de quatre ans. La commission
 
-de régler de façon autonome certaines affaires et à faire appel à des tiers pour la conseiller.
+se constitue elle-même. [Anciens alinéas 2 et 3]
+4 La commission administrative est habilitée à constituer des comités chargés de donner des préavis ou
+
+de régler de façon autonome certaines affaires et à faire appel à des tiers pour la conseiller. [Anciens
+alinéas 2 et 3]
+
 Art. 16
 Tâches et attributions
 La commission administrative est l'organe dirigeant suprême; elle exerce la surveillance, le contrôle sur la
@@ -290,12 +300,16 @@ préparer l'assemblée des assurés;
 
 i
 
-préparer le rapport et les comptes annuels ainsi que les autres affaires à l'intention de
-l'assemblée des délégués des assurés et
+approuver le rapport et les comptes annuels; [Teneur du 14. 12. 2004]
 
 k
 
-établir un règlement régissant l'information des membres.
+préparer les affaires à l’intention de l’assemblée des délégués des assurés et [Teneur du 14. 12.
+2004]
+
+l
+
+établir un règlement régissant l'information des membres. [Ancienne lettre k]
 
 b) Assemblée des délégués des assurés
 Art. 17
@@ -307,15 +321,20 @@ une durée de quatre ans. Les organisations affiliées ainsi que les différente
 2 L'assemblée des délégués des assurés fixe dans un règlement, sur proposition de la commission
 
 administrative, la procédure d'élection, le nombre de ses membres et son organisation.
+
 Art. 18
 Tâches et attributions
-1 L'assemblée des délégués des assurés approuve le rapport et les comptes annuels à l'intention du
+1 L’assemblée des délégués des assurés prend connaissance du rapport et des comptes annuels ainsi
 
-Conseil-exécutif.
+que du rapport de l’organe de contrôle et de l’expert ou de l’experte agréée en matière de prévoyance
+professionnelle. [Teneur du 14. 12. 2004]
 2 Elle émet des propositions sur toutes les questions relatives à la CPB et est informée chaque année par
 
 la commission administrative et la direction du déroulement des affaires.
-3 Elle élit les représentants et les représentantes des affiliés à la commission administrative.
+3 Elle établit dans le cadre de l’article 15, alinéa 2 le profil requis des représentants et des représentantes
+
+des salariés à la commission administrative et élit ces représentants et ces représentantes. [Teneur du 14.
+12. 2004]
 
 c) Direction
 Art. 19
@@ -363,6 +382,7 @@ Droits acquis, prestations d'assurance
 
 Conseil-exécutif et la Police cantonale, doivent être repris dans les règlements de la CPB, sous réserve de
 modifications de la législation fédérale.
+
 Art. 24
 Personnel
 1 Les agents de la CAB qui étaient employés jusqu'alors en vertu des dispositions de droit public
@@ -373,7 +393,6 @@ de travail en un contrat soumis aux dispositions du Code des obligations.
 2 Les droits qu'ils ont acquis pendant leur engagement à la CAB concernant le traitement, les prestations
 
 sociales, le droit aux vacances et les prestations de la Caisse de pension sont garantis aux agents de la
-
 CAB dont l'engagement selon le droit public est transformé en engagement selon le Code des obligations
 lors du passage de la CAB à la CPB.
 Art. 25
@@ -413,13 +432,13 @@ Appendice
 30.6.1993 L
 BL 1993/475; en vigueur dès le 1. 1. 1994
 Modifications
+
 19.11.1998 L
 ROB 99–35 (II.); L sur le statut général de la fonction publique; en vigueur dès le 1. 7. 1999
 Dispositions transitoires
 1. Les collaboratrices et les collaborateurs qui, avant le 31 décembre 2002, pouvaient prétendre au
 versement d'une rente de raccordement de la CPB conformément à l'article 27a LPers continuent
 de la toucher conformément aux principes applicables au versement des prestations de la CPB.
-
 2. Les prestations accordées en vertu des réglementations spéciales édictées en application de
 l'article 15, 2e alinéa LSE continuent d'être versées selon les mêmes conditions après le 31
 décembre 2002.
@@ -437,3 +456,6 @@ ROB 02–65 (art. 13); L sur les prestations financières accordées aux membres
 vigueur dès le 1. 1. 2003
 16.9.2004 L
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
+14.12.2004 L
+ROB 05–29 (art. 56); L sur la Caisse d'assurance du corps enseignant bernois (LCACEB); en vigueur dès
+le 1. 1. 2007

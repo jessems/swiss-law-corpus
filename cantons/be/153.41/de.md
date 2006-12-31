@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.41"
 title: "Gesetz über die Bernische Pensionskasse"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/125613/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/125620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22499"
 format: "pdf"
 ---
@@ -209,21 +209,23 @@ Grundsätze betreffend Leistungen.
 übernimmt. Er beschränkt sich dabei auf Personen, an deren Anstellung der Kanton ein besonderes
 Interesse hat. In der Regel sind rückzahlbare Darlehen zu gewähren. Er orientiert über diese Fälle in
 geeigneter Form den Grossen Rat.
-3 Er genehmigt den Jahresbericht und die Jahresrechnung der BPK und übt die staatliche Aufsicht aus.
-4 Er wählt die Arbeitgebervertreterinnen und Arbeitgebervertreter des Kantons in die
+3 Er formuliert die Trägerschaftsstrategie. [Fassung vom 14. 12. 2004]
+4 Er erlässt im Rahmen von Artikel 15 Absatz 2 ein Anforderungsprofil für die Arbeitgebervertreterinnen
 
-Verwaltungskommission. Er bezeichnet eine angemessene Arbeitgebervertretung der angeschlossenen
-Organisationen, sofern diesen nach Massgabe der Zahl ihrer Mitglieder nicht eine eigene Vertretung
-zusteht.
-5 Er kann Bestimmungen erlassen zur periodischen Revision von Rentenleistungen infolge
+und Arbeitgebervertreter des Kantons in der Verwaltungskommission. [Fassung vom 14. 12. 2004]
+5 Er wählt die Arbeitgebervertreterinnen und Arbeitgebervertreter in die Verwaltungskommission. Er
+
+bezeichnet eine angemessene Arbeitgebervertretung der angeschlossenen Organisationen, sofern diesen
+nach Massgabe der Zahl ihrer Mitglieder nicht eine Vertretung zusteht. [Fassung vom 14. 12. 2004]
+6 Er kann Bestimmungen erlassen zur periodischen Revision von Rentenleistungen infolge
 
 unverschuldeter Entlassung sowie zur Sicherstellung der Anwendung der reglementarischen
-Überversicherungsbestimmungen. [Eingefügt am 19. 11. 1998]
+Überversicherungsbestimmungen. [Entspricht dem bisherigen Absatz 5]
 V. Organisation, Verwaltung
 Art. 14
 Organe
-Die Organe der BPK sind
 
+Die Organe der BPK sind
 a
 
 die gemäss Artikel 51 BVG [SR 831.40] paritätisch zusammengesetzte Verwaltungskommission,
@@ -243,12 +245,20 @@ Zusammensetzung und Konstituierung
 
 Vertretern der Arbeitnehmer und Arbeitgeber, wobei die angeschlossenen Organisationen angemessen zu
 berücksichtigen sind.
-2 Die Amtsdauer der Mitglieder der Verwaltungskommission beträgt vier Jahre. Die
+2 Ihre Mitglieder decken die nötigen fachlichen Kenntnisse insbesondere in den Bereichen Strategie,
 
-Verwaltungskommission konstituiert sich selbst.
-3 Die Verwaltungskommission kann Ausschüsse zur Vorberatung sowie selbständigen Erledigung ihrer
+Führung, Risikobeurteilung und Sozialversicherungswesen und die nötigen persönlichen Kompetenzen
+insbesondere in den Bereichen Teamfähigkeit und Entscheidkraft ab. Das Anforderungsprofil regelt die
+Einzelheiten. [Fassung vom 14. 12. 2004]
+3 Die Amtsdauer der Mitglieder der Verwaltungskommission beträgt vier Jahre. Die
 
-Geschäfte bilden und Dritte zur Beratung beiziehen.
+Verwaltungskommission konstituiert sich selbst. [Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2
+und 3]
+4 Die Verwaltungskommission kann Ausschüsse zur Vorberatung sowie selbständigen Erledigung ihrer
+
+Geschäfte bilden und Dritte zur Beratung beiziehen. [Die Absätze 3 und 4 entsprechen den bisherigen
+Absätzen 2 und 3]
+
 Art. 16
 Aufgaben und Kompetenzen
 Die Verwaltungskommission übt die oberste Leitung sowie die Aufsicht und Kontrolle über die
@@ -289,12 +299,16 @@ die Vorbereitung der Versichertenversammlung,
 
 i
 
-die Behandlung des Jahresberichtes, der Jahresrechnung und der übrigen Geschäfte zu Handen
-der Delegiertenversammlung der Versicherten und
+die Genehmigung des Jahresberichts und der Jahresrechnung, [Fassung vom 14. 12. 2004]
 
 k
 
-die Regelung der Information der Mitglieder.
+die Behandlung der Geschäfte zuhanden der Delegiertenversammlung der Versicherten und
+[Fassung vom 14. 12. 2004]
+
+l
+
+die Regelung der Information der Mitglieder. [Entspricht dem bisherigen Buchstaben k]
 
 b) Delegiertenversammlung der Versicherten
 Art. 17
@@ -306,16 +320,20 @@ und die Landesteile sind angemessen zu berücksichtigen.
 2 Die Delegiertenversammlung der Versicherten regelt auf Antrag der Verwaltungskommission das
 
 Wahlverfahren, ihre Mitgliederzahl und ihre Organisation in einem Reglement.
+
 Art. 18
 Aufgaben und Kompetenzen
-1 Die Delegiertenversammlung der Versicherten verabschiedet zu Handen des Regierungsrates den
+1 Die Delegiertenversammlung der Versicherten nimmt Kenntnis vom Jahresbericht und von der
 
-Jahresbericht und die Jahresrechnung.
+Jahresrechnung sowie vom Bericht der Kontrollstelle und der anerkannten Expertin oder des anerkannten
+Experten für berufliche Vorsorge. [Fassung vom 14. 12. 2004]
 2 Sie besitzt in allen Belangen der BPK ein Vorschlagsrecht und wird alljährlich von der
 
 Verwaltungskommission und der Direktion über den Geschäftsverlauf orientiert.
-3 Sie wählt die Arbeitnehmervertreterinnen und Arbeitnehmervertreter der Verwaltungskommission.
+3 Sie erlässt im Rahmen von Artikel 15 Absatz 2 ein Anforderungsprofil für die Arbeitnehmervertreterinnen
 
+und Arbeitnehmervertreter in der Verwaltungskommission und wählt die Arbeitnehmervertreterinnen und
+Arbeitnehmervertreter der Verwaltungskommission. [Fassung vom 14. 12. 2004]
 c) Direktion
 Art. 19
 Aufgaben, Organisation, Personal
@@ -364,6 +382,7 @@ erhalten.
 2 Die Leistungsgrundsätze der VKS sind samt den Sonderregelungen für den Regierungsrat und für das
 
 Polizeikorps unter Vorbehalt von Änderungen der Bundesgesetzgebung in die Reglemente der BPK zu
+
 übernehmen.
 Art. 24
 Personal
@@ -377,7 +396,6 @@ solches nach Obligationenrecht umwandeln.
 Mitarbeiterinnen und Mitarbeitern der VKS ist für die Dauer der Anstellung bei der BPK der Besitzstand
 zum Zeitpunkt des Wechsels in die BPK bezüglich Besoldung, Sozialleistungen, Ferienanspruch und
 Pensionskassenleistungen zu gewährleisten.
-
 Art. 25
 Vorbereitende Massnahmen
 Die Verwaltungskommission der VKS trifft die notwendigen Massnahmen und erlässt die erforderlichen
@@ -418,6 +436,7 @@ Die Artikel 1 Absatz 2, 13 Absätze 1 und 4, 20 Absatz 1 und 22 Absatz 3 treten 
 Anhang
 30.6.1993 G
 GS 1993/454, in Kraft am 1. 12. 1993 bzw. am 1. 1. 1994
+
 Änderungen
 19.11.1998 G
 über das öffentliche Dienstrecht, BAG 99–35 (II.), in Kraft am 1. 7. 1999
@@ -429,7 +448,6 @@ weiterhin nach den BPK-Leistungsgrundsätzen ausgerichtet.
 Sonderregelungen zugesprochen worden sind, werden unter den bisherigen Voraussetzungen
 auch nach dem 31. Dezember 2002 ausgerichtet.
 13.6.2000 G
-
 BAG 00–119, in Kraft am 1. 12. 2000
 Übergangsbestimmungen
 1. Das per 31. Dezember 1999 fehlende Deckungskapital der Kasse wird durch den Kanton bis am
@@ -443,3 +461,5 @@ Schuldverpflichtung fest, namentlich die Fälligkeitstermine für die Rückzahlu
 1. 1. 2003
 16.9.2004 G
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
+14.12.2004 G
+über die Bernische Lehrerversicherungskasse, BAG 05–29 (Art. 56), in Kraft am 1. 1. 2007
