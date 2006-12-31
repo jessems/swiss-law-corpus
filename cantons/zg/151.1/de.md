@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "151.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrates und der Direktionen"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/112906/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/112911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20901"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ GS 16, 281
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 151.1
 2
@@ -92,7 +92,8 @@ Ein Mitglied hat in den Ausstand zu treten:
 1. In eigener Sache; in Sachen einer Person, deren Vertreter, Vormund, Beistand oder Pflegevater es ist, oder wenn es sonst ein unmittelbares persönliches, wirtschaftliches oder anderweitiges Interesse am Geschäft hat;
 2. wenn es mit einer am Geschäft interessierten Person in auf- oder absteigender Linie im zweiten Grad einschliesslich blutsverwandt ist oder mit
 ihr im Verwandschaftsverhältnis eines Stiefvaters oder Stiefsohnes,
-Schwiegervaters oder Schwiegersohnes oder Schwagers steht.
+Schwiegervaters oder Schwiegersohnes oder Schwagers steht oder mit ihr
+durch eine eingetragene Partnerschaft verbunden ist.1)
 § 12
 Wohnsitz oder Bürgerrecht in einer Gemeinde verpflichten nicht zum
 Ausstand.
@@ -117,19 +118,26 @@ Der Landschreiber erstattet der Presse über die Verhandlungen einen
 kurzgefassten Bericht, dem aber keine Rechtsverbindlichkeit zukommt.
 1
 
+1
+
+1)
+
 § 15
 Zu den Sitzungen dürfen keine Drittpersonen zugezogen werden.
+
+Fassung gemäss Ziff. I PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
+
+3
+2. A. – 1. 8. 2007 – 2
+
+151.1
 2
 Deren Anhörung ist Sache der zuständigen Direktion oder einer vom
 Regierungsrat zu bestellenden Abordnung.
-1
 
-3
-2. A. – 1. 1. 2007 – 0
-
-151.1
 § 16
 Der Standesweibel bedient während der Sitzungen den Regierungsrat.
+
 III. Form der Beratung
 § 17
 Die Mitglieder sind verpflichtet, ihre Anträge, besonders in Beschwerdefällen, schriftlich, mit kurzgefasster Darstellung des Tatbestandes und
@@ -163,16 +171,15 @@ Bei gleichgeteilten Stimmen gibt der Vorsitzende ausserdem den Stichentscheid.
 Sind nur vier Mitglieder anwesend, so sind zur Beschlussfassung mindestens drei Stimmen erforderlich.
 1
 
-§ 21
-Jedes Mitglied nimmt an der Abstimmung teil; eine allfällige Enthaltung
-ist zu begründen.
-1
-
 4
 
 151.1
+§ 21
+Jedes Mitglied nimmt an der Abstimmung teil; eine allfällige Enthaltung
+ist zu begründen.
 2
 Jedes Mitglied ist berechtigt, eine kurz begründete Erklärung zu Protokoll abzugeben.
+1
 
 § 22
 Bei der Abstimmung ist zuerst über allfällige Ordnungsanträge zu entscheiden.
@@ -198,8 +205,8 @@ kein Gegenantrag vorliegt.
 Anträge abwesender Mitglieder können nicht in Beratung gezogen wer-
 
 den.
-2
 Dagegen ist es in dringenden Fällen dem Stellvertreter oder einem andern Mitglied gestattet, Anträge des abwesenden Mitgliedes mit dessen Einverständnis zur Behandlung zu bringen.
+2
 
 § 25
 Zur Vornahme von Wahlen ist die Anwesenheit von mindestens sechs
@@ -215,7 +222,7 @@ Auf Verlangen eines Mitgliedes ist auch in diesen Fällen geheim abzustimmen.
 1
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 151.1
 § 26
@@ -298,7 +305,7 @@ Verhinderung oder längerer Abwesenheit die Geschäfte zu führen hat.
 Fassung gemäss KRB vom 5. Nov. 1959 (GS 17, 554).
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 151.1
 § 38
@@ -385,7 +392,7 @@ Fassung gemäss KRB vom 5. Nov. 1959 (GS 17, 554). Vgl. § 9 des G vom 10. April
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 151.1
 § 451)
@@ -471,7 +478,7 @@ Vgl. § 15 des G vom 10. April 1967 über die Organisation der Staatsverwaltung 
 2)
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 151.1
 5. die Aufsicht über das Besoldungs- und Amtsbürgschaftswesen, die Ruhegehälter, sowie die Pensionskasse und die Sparkasse der Beamten und Angestellten;
@@ -551,7 +558,7 @@ Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Sta
 Heute Staatskasse.
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 151.1
 § 62
