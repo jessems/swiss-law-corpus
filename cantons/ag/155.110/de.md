@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.110"
 title: "Dekret über die Organisation des Obergerichts, des Handelsgerichts, des Versicherungsgerichts und des Verwaltungsgerichts"
 lang: "de"
-version: "2001-04-01"
-source: "https://www.lexfind.ch/tolv/1415/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/519"
 format: "pdf"
 ---
@@ -214,8 +214,8 @@ Gerichtsorganisationsdekret
 
 § 25
 1
-Die Beschwerdekammer in Strafsachen kann die Zuständigkeit im in- b) Zuständigkeit
-nerkantonalen Verhältnis abweichend von Art. 349 und 350 des Schweizerischen Strafgesetzbuches 1) regeln (§ 32 Abs. 2 StPO).
+Die Beschwerdekammer in Strafsachen kann die Zuständigkeit im inner- b) Zuständigkeit
+kantonalen Verhältnis abweichend von Art. 343 und 344 des Schweizerischen Strafgesetzbuches 1) regeln (§ 32 Abs. 2 StPO). 2)
 2
 Sie beurteilt Beschwerden gemäss § 213 StPO, namentlich gegen eine
 durchgeführte Überwachung des Post-, Telegramm- und Telefonverkehrs
@@ -233,7 +233,7 @@ a) Besetzung
 § 27
 Die Kammer für Vormundschaftswesen ist die Aufsichtsbehörde zweiter b) Zuständigkeit
 Instanz in Vormundschaftssachen (§ 59 Abs. 4 des Einführungsgesetzes
-zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom 27. März 1911 2)
+zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom 27. März 1911 3)
 und entscheidet über Beschwerden gegen Verfügungen des Bezirksamtes
 in Vormundschaftssachen (§ 2 Abs. 2 lit. c EG ZGB), namentlich auch
 gegen Entscheide über die Entziehung der elterlichen Gewalt (§ 55c Abs.
@@ -245,10 +245,13 @@ Die Schuldbetreibungs- und Konkurskommission entscheidet mit drei a) Besetzung
 Richtern.
 § 29
 Die Schuldbetreibungs- und Konkurskommission ist die obere Aufsichts- b) Zuständigkeit
-behörde über die Betreibungs- und Konkursämter und wählt die Kon-
+behörde über die Betreibungs- und Konkursämter und wählt die Kon1) SR 311.0
+2) Fassung
 
-1) SR 311.0
-2) SAR 210.100
+gemäss Ziffer 1 des Dekrets über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 14. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 254).
+3) SAR 210.100
 
 5
 
