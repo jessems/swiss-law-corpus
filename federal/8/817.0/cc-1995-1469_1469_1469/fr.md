@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)"
 short: "LDAl"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.0
 
 (Loi sur les denrées alimentaires, LDAl)1
-du 9 octobre 1992 (Etat le 20 juin 2006)
+du 9 octobre 1992 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 32ter, 64 et 69bis de la constitution2,3
@@ -329,8 +329,7 @@ leurs quantités maximales (valeurs limites);
 
 b.
 
-les concentrations maximales (valeurs limites) pour les substances étrangères
-et les composants;
+les concentrations maximales (valeurs limites) pour les substances étrangères et les composants;
 
 c.
 
@@ -362,7 +361,6 @@ notables touchant la protection de la santé. Elle peut également informer le p
 des connaissances scientifiques d’intérêt général en matière de nutrition, utiles
 notamment à la prévention des maladies et à la protection de la santé.
 2 Elle peut soutenir l’information et la recherche en matière de nutrition accomplies
-
 par d’autres institutions.
 
 Section 2
@@ -640,6 +638,7 @@ les marchandises soient conformes aux exigences légales. Il est tenu de les ana
 ou de les faire analyser, selon les règles de la bonne pratique de fabrication.
 2 Le contrôle officiel ne libère pas de l’autocontrôle.19
 3 Le Conseil fédéral règle les conditions auxquelles on peut renoncer à l’analyse
+
 dans un cas précis.
 4 Les détenteurs d’animaux ou les acquéreurs d’animaux de boucherie informent
 
@@ -680,9 +679,9 @@ Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 20
 
 Denrées alimentaires et divers objets usuels
 
-2 Les organes de contrôle peuvent prélever des échantillons et consulter au besoin les
+2 Les organes de contrôle peuvent prélever des échantillons et consulter au besoin
 
-bulletins de livraison, les recettes et les documents de contrôle.
+les bulletins de livraison, les recettes et les documents de contrôle.
 3 Dans l’accomplissement de leur tâche, ils ont accès, pendant les heures d’exploita-
 
 tion usuelles, aux biens-fonds, exploitations, locaux et véhicules.
@@ -700,7 +699,6 @@ nécessaires.
 l’inspecteur ou du contrôleur des viandes les locaux, les installations et le personnel
 auxiliaire appropriés.
 3 Le résultat du contrôle doit être notifié par écrit à l’intéressé; la notification sera
-
 remise à lui-même ou à son représentant, sur les lieux du contrôle.
 4 Lorsqu’un échantillon n’est pas contesté, le propriétaire peut exiger le rembourse-
 
@@ -1111,10 +1109,8 @@ Mise en garde publique
 additifs ou des objets usuels présentant un danger pour la santé ont été distribués à
 un nombre indéterminé de consommateurs, elles en informent le public et lui recommandent le comportement à adopter.
 2 L’autorité prend, si possible préalablement, l’avis des fabricants, des importateurs,
-
 des distributeurs ou des vendeurs, ainsi que des organisations de consommateurs.
 3 Lorsque la population de plusieurs cantons est menacée, il incombe aux autorités
-
 fédérales de publier des informations et des recommandations.
 
 Chapitre 5
@@ -1178,7 +1174,7 @@ Chapitre 7
 Section 1
 
 Dispositions pénales et voies de droit
-Dispositions pénales
+Dispositions pénales29
 
 Art. 47
 
@@ -1208,7 +1204,7 @@ présumé, ils mettent la santé en danger;
 
 d.
 
-... 29
+...30
 
 e.
 
@@ -1231,6 +1227,8 @@ tionnellement ou par négligence:
 
 29
 
+30
+
 a.
 
 enfreint les prescriptions relatives à l’hygiène à observer lors de la manutention de denrées alimentaires;
@@ -1252,11 +1250,10 @@ e.
 
 abattu sans droit des animaux en dehors des abattoirs autorisés;
 
-f.
-
-soustrait à l’examen, par les organes de contrôle, des denrées alimentaires,
-des additifs, des objets usuels, des locaux, des installations, des véhicules et
-des procédés de fabrication, ainsi que des animaux, des plantes, des minéAbrogée par le ch. I de la LF du 18 juin 2004, avec effet au 1er mars 2005
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+Abrogée par le ch. I de la LF du 18 juin 2004, avec effet au 1er mars 2005
 (RO 2005 971 972; FF 2004 1333 1343).
 
 17
@@ -1265,8 +1262,13 @@ des procédés de fabrication, ainsi que des animaux, des plantes, des minéAbro
 
 Denrées alimentaires et divers objets usuels
 
-raux ou des terrains utilisés pour la fabrication de denrées alimentaires,
+f.
+
+soustrait à l’examen, par les organes de contrôle, des denrées alimentaires,
+des additifs, des objets usuels, des locaux, des installations, des véhicules et
+des procédés de fabrication, ainsi que des animaux, des plantes, des minéraux ou des terrains utilisés pour la fabrication de denrées alimentaires,
 empêché ou entravé ce contrôle;
+
 g.
 
 fabriqué, traité, entreposé, transporté ou distribué des denrées alimentaires,
@@ -1289,8 +1291,8 @@ aura reproduites de manière incorrecte;
 
 l.
 
-enfreint les restrictions, fondées sur la présente loi, concernant la publicité en
-faveur des boissons alcooliques ou du tabac;
+enfreint les restrictions, fondées sur la présente loi, concernant la publicité
+en faveur des boissons alcooliques ou du tabac;
 
 m. enfreint les prescriptions relatives au mode de pesage des animaux abattus.
 2 La tentative et la complicité sont punissables.
@@ -1301,7 +1303,7 @@ Art. 49
 
 Infractions commises dans une entreprise, faux dans les titres
 
-Les art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif30
+Les art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif31
 s’appliquent également, dans le domaine régi par le droit sur les denrées alimentaires, aux autorités cantonales.
 Art. 50
 
@@ -1315,18 +1317,15 @@ surveillance dévolue à la Confédération peut obliger les autorités cantonal
 fondées sur la présente loi, relatives à l’importation, au transit et à l’exportation.
 3 Si un acte constitue à la fois une infraction selon l’al. 2, ainsi qu’une infraction à la
 
-loi fédérale du 9 mars 1978 sur la protection des animaux31, à la loi fédérale du
-1er octobre 1925 sur les douanes32, à la loi du 1er juillet 1966 sur les épizooties33, à la
-loi du 20 juin 1986 sur la chasse34 ou à la loi du 14 décembre 1973 sur la pêche35,
-poursuivie par l’Administration des douanes, la peine encourue pour l’infraction la
-plus grave sera appliquée; cette peine pourra être augmentée de façon appropriée.
-
-30
+loi fédérale du 9 mars 1978 sur la protection des animaux32, à la loi fédérale du
+1er octobre 1925 sur les douanes33, à la loi du 1er juillet 1966 sur les épizooties34, à la
+loi du 20 juin 1986 sur la chasse35 ou à la loi du 14 décembre 1973 sur la pêche36,
 31
 32
 33
 34
 35
+36
 
 18
 
@@ -1342,6 +1341,8 @@ Loi sur les denrées alimentaires
 
 817.0
 
+poursuivie par l’Administration des douanes, la peine encourue pour l’infraction la
+plus grave sera appliquée; cette peine pourra être augmentée de façon appropriée.
 4 Les cantons confèrent aux organes d’exécution du contrôle des denrées alimentai-
 
 res la qualité de fonctionnaire de la police judiciaire.
@@ -1371,12 +1372,11 @@ de recours selon le droit cantonal.
 2 Ils instituent une autorité de recours appelée à vérifier si les décisions prises par
 
 leurs organes d’exécution, y compris le pouvoir d’appréciation de ceux-ci, sont conformes à la présente loi.
-Art. 54
+Art. 5437
 
 Procédure fédérale
 
-Sauf disposition contraire de la présente loi, la procédure d’opposition et de recours
-est régie par les lois fédérales du 20 décembre 1968 sur la procédure administrative36 et d’organisation judiciaire du 16 décembre 194337.
+Sauf disposition contraire de la présente loi, la procédure d’opposition et la procédure de recours sont régies par les dispositions générales de la procédure fédérale.
 Art. 55
 
 Délais
@@ -1388,6 +1388,18 @@ trôle des denrées alimentaires est de dix jours (art. 24, 28 à 30).
 3 Le délai de recours contre les décisions prises dans le cadre de l’inspection des
 
 animaux avant et après l’abattage est de cinq jours (art. 26, 28 et 30).
+
+37
+
+Nouvelle teneur selon le ch. 94 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+19
+
+817.0
+
+Denrées alimentaires et divers objets usuels
+
 Art. 56
 
 Effet suspensif et mesures provisionnelles
@@ -1398,18 +1410,6 @@ sition ou à un recours.
 2 Si l’effet suspensif est accordé à une opposition ou à un recours, l’autorité de déci-
 
 sion ou de recours peut prendre des mesures provisionnelles.
-36
-37
-
-RS 172.021
-RS 173.110
-
-19
-
-817.0
-
-Denrées alimentaires et divers objets usuels
-
 Art. 57
 
 Responsabilité civile
@@ -1463,17 +1463,11 @@ Modification du droit en vigueur
 comme il suit:
 Art. 32, al. 2 et 2bis
 ...
-2. La loi du 1er juillet 1966 sur les épizooties42 est modifiée comme il suit:
-Art. 10b
-...
-Art. 52, al. 2 et 2bis
-...
 
 38
 39
 40
 41
-42
 
 20
 
@@ -1481,12 +1475,16 @@ Art. 52, al. 2 et 2bis
 [RS 4 687]
 [RS 4 711]
 RS 455. La modifications mentionnée ci-dessous est insérée dans ladite loi.
-RS 916.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 Loi sur les denrées alimentaires
 
 817.0
 
+2. La loi du 1er juillet 1966 sur les épizooties42 est modifiée comme il suit:
+Art. 10b
+...
+Art. 52, al. 2 et 2bis
+...
 3. La loi du 3 octobre 1951 sur l’agriculture43 est modifiée comme il suit:
 Art. 39a
 ...
@@ -1513,12 +1511,13 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Date de l’entrée en vigueur: 1er juillet 199545
-
+42
 43
 
 44
 45
 
+RS 916.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X,
 art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 931 942, 1979 2060,
 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857

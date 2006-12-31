@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Legge federale del 9 ottobre 1992 sulle derrate alimentari e gli oggetti d'uso (Legge sulle derrate alimentari, LDerr)"
 short: "LDerr"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -69,8 +69,8 @@ fabbricazione di derrate alimentari.
 
 RU 1995 1469
 1
-Abbreviazione rettificata dalla Commissione di redazione dell’AF [art. 33 LRC –
-RU 1974 1051].
+Abbreviazione rettificata dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974
+1051].
 2
 [CS 1 3. RU 1985 659]. A queste disposizioni corrispondono ora gli art. 97 cpv. 1, 105,
 118 cpv. 2 e 123 della Cost. federale del 18 apr. 1999 (RS 101).
@@ -1094,12 +1094,19 @@ Art. 46
 Il Consiglio federale disciplina il modo di calcolo del peso di macellazione.
 
 Capitolo 7: Disposizioni penali e protezione giuridica
-Sezione 1: Disposizioni penali
+Sezione 1: Disposizioni penali26
 Art. 47
 
 Delitti
 
 1 È punito con la detenzione o con la multa chiunque intenzionalmente:
+
+25
+26
+
+27
+
+16
 
 a.
 
@@ -1120,24 +1127,18 @@ mettano in pericolo la salute;
 
 d.
 
-...26
+...27
 
 e.
 
 importa o esporta derrate alimentari e oggetti d’uso che mettano in pericolo
 la salute.
 
-2 La pena è della detenzione sino a cinque anni o della multa, se l’autore ha agito per
-
-mestiere o a scopo di lucro.
-
-25
-26
-
-16
-
 Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1º giu. 2002
 (RU 2002 775 776; FF 1999 5092).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 Abrogato dal n. I della LF del 18 giu. 2004, con effetto dal 1° mar. 2005
 (RU 2005 971 972; FF 2004 1257 1267).
 
@@ -1145,6 +1146,9 @@ Legge sulle derrate alimentari
 
 817.0
 
+2 La pena è della detenzione sino a cinque anni o della multa, se l’autore ha agito per
+
+mestiere o a scopo di lucro.
 3 Se l’autore ha agito per negligenza, la pena è della detenzione sino a sei mesi o
 
 della multa.
@@ -1221,7 +1225,7 @@ Derrate alimentari e oggetti d'uso
 Infrazioni commesse nell’azienda, falsità in documenti
 
 Nel settore disciplinato dal diritto sulle derrate alimentari, gli articoli 6, 7 e 15 della
-legge federale del 22 marzo 197427 sul diritto penale amministrativo sono applicabili
+legge federale del 22 marzo 197428 sul diritto penale amministrativo sono applicabili
 anche alle autorità cantonali.
 Art. 50
 
@@ -1236,10 +1240,10 @@ avviare un procedimento.
 fondate sulla presente legge, concernenti l’importazione, il transito e l’esportazione.
 3 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2,
 
-come anche un’infrazione giusta la legge del 9 marzo 197828 sulla protezione degli
-animali, la legge del 1° ottobre 192529 sulle dogane, la legge del 1° luglio 196630
-sulle epizoozie, la legge federale del 20 giugno 198631 sulla caccia o quella del
-14 dicembre 197332 sulla pesca, perseguibile dall’Amministrazione delle dogane, è
+come anche un’infrazione giusta la legge del 9 marzo 197829 sulla protezione degli
+animali, la legge del 1° ottobre 192530 sulle dogane, la legge del 1° luglio 196631
+sulle epizoozie, la legge federale del 20 giugno 198632 sulla caccia o quella del 14
+dicembre 197333 sulla pesca, perseguibile dall’Amministrazione delle dogane, è
 applicata la pena incorsa per l’infrazione più grave; la pena può essere aumentata
 adeguatamente.
 4 I Cantoni conferiscono agli organi esecutivi del controllo delle derrate alimentari la
@@ -1264,12 +1268,12 @@ Procedura cantonale
 1 Nei limiti della presente legge, i Cantoni disciplinano la procedura d’opposizione e
 
 di ricorso secondo il diritto cantonale.
-27
 28
 29
 30
 31
 32
+33
 
 18
 
@@ -1288,12 +1292,12 @@ Legge sulle derrate alimentari
 2 Istituiscono un’autorità di ricorso incaricata di verificare se le decisioni dei loro
 
 organi esecutivi, compreso l’apprezzamento, sono conformi alla presente legge.
-Art. 54
+Art. 5434
 
 Procedura federale
 
 In quanto la presente legge non disponga altrimenti, la procedura di opposizione e di
-ricorso è disciplinata secondo la legge federale del 20 dicembre 196833 sulla procedura amministrativa quella del 16 dicembre 194334 sull’organizzazione giudiziaria.
+ricorso è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 Art. 55
 
 Termini
@@ -1322,7 +1326,6 @@ Responsabilità civile
 Gli enti collettivi rispondono del danno qualora, nell’esecuzione della presente
 legge, i loro organi hanno illecitamente:
 
-33
 34
 
 a.
@@ -1343,8 +1346,8 @@ d.
 respinto o accordato tardivamente una domanda di ripristino dell’effetto
 sospensivo.
 
-RS 172.021
-RS 173.110
+Nuovo testo giusta il n. 94 dell’all. della L 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 19
 
@@ -1403,8 +1406,8 @@ Art. 70 cpv. 1
 [CS 4 463; RU 1979 1758, 1985 1992 n. I 1, 1991 362 n. II 404]
 [CS 4 667]
 [CS 4 690]
-RS 455. La modificazione qui appresso è stata inserita nel testo menzionato.
-RS 916.40. Le modificazioni qui appresso sono state inserite nel testo menzionato.
+RS 455. La modifica qui appresso è stata inserita nel testo menzionato.
+RS 916.40. Le modifiche qui appresso sono state inserite nel testo menzionato.
 [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1971 1461 disp. fin. e trans. tit. X
 art. 6 n. 7, 1974 763, 1975 1088 1204, 1977 2249 I 921 931 942, 1979 2060,
 1982 1676 all n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 857 all. n. 25 2611,
