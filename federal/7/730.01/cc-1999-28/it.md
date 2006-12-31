@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordinanza sull'energia del 7 dicembre 1998 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20060701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza sull’energia
 730.01
 
 (OEn)
-del 7 dicembre 1998 (Stato 27 giugno 2006)
+del 7 dicembre 1998 (Stato 12 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 1 della legge del 26 giugno 19981 sull’energia
@@ -484,7 +484,7 @@ b.
 per le lavatrici domestiche: l’effetto pulente e l’effetto di centrifugazione;
 
 Abrogato dal n. I dell’O del 10 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4709).
-Nuovo testo giusta il n. I dell'O del 9 giu. 2006 (RU 2006 2411).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006 (RU 2006 2411).
 
 7
 
@@ -868,7 +868,7 @@ a.
 
 accreditati ai sensi dell’ordinanza del 17 giugno 199619 sull’accreditamento
 e la designazione;
-Nuovo testo giusta il n. I dell'O del 9 giu. 2006 (RU 2006 2411).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006 (RU 2006 2411).
 Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4709).
 RS 946.512
 
@@ -1016,27 +1016,18 @@ menti necessari a questa analisi.
 
 Ordinanza
 
-Capitolo 6: Emolumenti e disposizione penale
-Art. 27
+Capitolo 6: Disposizioni penali21
+Art. 2722
+Art. 2823
 
-Emolumenti
-
-1 Per la decisione di misure in rapporto con il controllo successivo (art. 22), l’Ufficio
-
-federale riscuote un emolumento in funzione del tempo impiegato e del grado di
-difficoltà (100–130 fr./ora).21
-2 Gli esborsi (spese, fotocopie, ecc.) vengono fatturati in più.
-
-Art. 2822
-
-Disposizione penale
+...24
 
 È punito secondo l’articolo 28 della legge chiunque, intenzionalmente o per negligenza:
 a.
 
 commercializza illegalmente impianti e apparecchi (art. 10);
 
-b.23
+b.25
 
 trascura di indicare o indica in modo illecito (art. 11):
 1. nel caso di impianti, veicolo e apparecchi: il consumo di energia;
@@ -1049,8 +1040,8 @@ filtro antiparticolato;
 nel caso degli apparecchi di cui all’articolo 11 capoverso 1 lettere b–d: oltre
 ai dati di cui al numero 1, gli effetti citati in detto articolo.
 
-c.24 non adempie all’obbligo di etichettatura (art. 1a);
-d.25 non adempie all’obbligo d’informazione (art. 1b).
+c.26 non adempie all’obbligo di etichettatura (art. 1a);
+d.27 non adempie all’obbligo d’informazione (art. 1b).
 
 Capitolo 7: Disposizioni finali
 Art. 29
@@ -1072,11 +1063,17 @@ il Cantone di ubicazione interessato non riceve alcun contributo globale della C
 23
 24
 25
+26
+27
 
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4709).
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse
+di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007 (RS 730.05).
+Abrogato dal n. 2 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
+vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
 Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 181).
-Nuovo testo giusta il n. I dell'O del 9 giu. 2006 (RU 2006 2411).
+Abrogata dal n. 1 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
+vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006 (RU 2006 2411).
 Introdotta dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4709).
 Introdotta dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4709).
 
@@ -1093,11 +1090,11 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza sull’energia del 22 gennaio 199226;
+l’ordinanza sull’energia del 22 gennaio 199228;
 
 b.
 
-l’ordinanza del 18 dicembre 199527 sulla riduzione del consumo specifico di
+l’ordinanza del 18 dicembre 199529 sulla riduzione del consumo specifico di
 carburante delle automobili.
 
 Art. 31
@@ -1109,8 +1106,8 @@ Entrata in vigore
 1999.
 2 L’articolo 17 entra in vigore il 1° gennaio 2000.
 
-26
-27
+28
+29
 
 16
 
@@ -1121,7 +1118,7 @@ Entrata in vigore
 
 Ordinanza
 
-Appendice 1.128
+Appendice 1.130
 (art. 7 cpv. 1, 10 cpv. 1–4, 11 cpv. 1 e 3, 21a cpv. 1 lett. c)
 
 Esigenze per la commercializzazione di scaldacqua,
@@ -1208,13 +1205,13 @@ ammesse (kWh per 24 h)
 
 a
 
-28
+30
 
 Per le capacità intermedie, procedere a un’interpolazione lineare.
 La capacità effettiva può essere inferiore alla capacità nominale al massimo
 del 5 %.
 
-Aggiornata dal n. II cpv. 1 dell'O del 9 giu. 2006 (RU 2006 2411).
+Aggiornata dal n. II cpv. 1 dell’O del 9 giu. 2006 (RU 2006 2411).
 
 17
 
@@ -1303,13 +1300,13 @@ Disciplinamento transitorio
 
 Gli impianti e apparecchi apparsi sul mercato prima dell’entrata in vigore
 della presente ordinanza devono rispondere alle esigenze e alla procedura di
-ammissione in virtù dell’ordinanza sull’energia del 22 gennaio 199229.
+ammissione in virtù dell’ordinanza sull’energia del 22 gennaio 199231.
 
 7.2
 
 L’articolo 10 capoverso 2 non si applica agli impianti e apparecchi menzionati nel numero 1.1 per i quali è stata rilasciata un’ammissione conformemente all’ordinanza sull’energia del 22 gennaio 1992.
 
-29
+31
 
 [RU 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 n. I 64]
 
@@ -1319,7 +1316,7 @@ L’articolo 10 capoverso 2 non si applica agli impianti e apparecchi menzionati
 
 Energia
 
-Appendice 1.230
+Appendice 1.232
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1, 21a cpv. 1 lett. c)
 
 Esigenze per la commercializzazione di frigoriferi e congelatori
@@ -1344,7 +1341,7 @@ non rientrano nel campo d’applicazione della presente appendice.
 
 Esigenze per la commercializzazione
 Le condizioni di commercializzazione corrispondono alla direttiva 96/57/CE
-del Parlamento europeo e del Consiglio del 3 settembre 199631 sui requisiti
+del Parlamento europeo e del Consiglio del 3 settembre 199633 sui requisiti
 di rendimento energetico di frigoriferi, congelatori e loro combinazioni di
 uso domestico.
 
@@ -1361,18 +1358,18 @@ a. il nome e l’indirizzo del produttore o del suo rappresentante domiciliato
 in Svizzera;
 b. una descrizione dell’apparecchio;
 
-30
+32
 
-31
+33
 
 20
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
 dell’O del 19 nov. 2003 (RU 2003 4747), dal n. II 1 dell’O del 10 nov. 2004
-(RU 2004 4709) e dal n. II cpv. 1 dell'O del 9 giu. 2006 (RU 2006 2411).
+(RU 2004 4709) e dal n. II cpv. 1 dell’O del 9 giu. 2006 (RU 2006 2411).
 GUCE n. L 236 del 18.9.1996, pag. 36.
-Il testo della direttiva può essere ottenuto, alle condizioni fissate dall'O del 23 nov. 2005
-sugli emolumenti per le pubblicazioni (RS 172.041.11), presso l'Ufficio federale delle
+Il testo della direttiva può essere ottenuto, alle condizioni fissate dall’O del 23 nov. 2005
+sugli emolumenti per le pubblicazioni (RS 172.041.11), presso l’Ufficio federale delle
 costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna o
 presso il Centro svizzero d’informazioni sulle regole tecniche (switec),
 Mühlebachstrasse 54, 8008 Zurigo.
@@ -1428,9 +1425,9 @@ Indicazione del consumo d’energia e caratterizzazione
 7.1
 
 Il consumo di energia e la caratterizzazione sono indicati conformemente:
-a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199232 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
+a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199234 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
 relative ai prodotti; e
-b. alla direttiva 94/2/CE della Commissione del 21 gennaio 199433 che
+b. alla direttiva 94/2/CE della Commissione del 21 gennaio 199435 che
 stabilisce modalità d’applicazione della direttiva 92/75/CEE per quanto
 riguarda l’etichettatura indicante il consumo d’energia dei frigoriferi
 elettrodomestici, dei congelatori elettrodomestici e delle relative combinazioni nella versione della direttiva 2003/66/CE.
@@ -1447,9 +1444,9 @@ Disposizione transitoria
 Gli apparecchi non conformi alla presente appendice devono essere ritirati
 dal mercato il 31 dicembre 2002 al più tardi.
 
-32
+34
 
-33
+35
 
 22
 
@@ -1469,9 +1466,9 @@ Mühlebachstrasse 54, 8008 Zurigo.
 Ordinanza
 
 730.01
-Appendice 2.134
+Appendice 2.136
 
-34
+36
 
 Abrogata dal n. II cpv. 1 dell’O del 4 set. 2002 (RU 2002 3005).
 
@@ -1481,9 +1478,9 @@ Abrogata dal n. II cpv. 1 dell’O del 4 set. 2002 (RU 2002 3005).
 
 Energia
 
-Appendice 2.2 e 2.335
+Appendice 2.2 e 2.337
 
-35
+37
 
 24
 
@@ -1493,7 +1490,7 @@ Abrogate dal n. II cpv. 2 dell’O del 7 dic. 2001 (RU 2002 181).
 
 Ordinanza
 
-Appendice 3.136
+Appendice 3.138
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazioni relative al consumo d’energia e alle proprietà delle
@@ -1518,20 +1515,20 @@ c. gli apparecchi con compartimenti di lavatura e di centrifugazione separati (p
 2.
 2.1
 
-36
-
-37
 38
+
 39
+40
+41
 
 Indicazioni e caratterizzazione
 Il consumo di energia, l’effetto pulente, l’effetto di centrifugazione e la
 caratterizzazione sono indicati conformemente:
-a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199237 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed indicazioni uniformi relative ai prodotti; e
-b. la direttiva 95/12/CE della Commissione del 23 maggio 199538 che stabilisce le modalità d’applicazione della direttiva 92/75/CEE per quanto
+a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199239 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed indicazioni uniformi relative ai prodotti; e
+b. la direttiva 95/12/CE della Commissione del 23 maggio 199540 che stabilisce le modalità d’applicazione della direttiva 92/75/CEE per quanto
 riguarda l’etichettatura indicante il consumo di energia delle lavatrici ad
 uso domestico, modificata dalla direttiva 96/89/CE della Commissione
-del 17 dicembre 199639.
+del 17 dicembre 199641.
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
 dell’O del 19 nov. 2003 (RU 2003 4747) e dal n. II cpv. 1 dell’O del 9 giu. 2006
@@ -1574,7 +1571,7 @@ dal mercato il 31 dicembre 2002 al più tardi.
 
 Ordinanza
 
-Appendice 3.240
+Appendice 3.242
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazione del consumo di energia delle asciugabiancheria
@@ -1600,9 +1597,9 @@ Indicazione del consumo di energia e caratterizzazione
 2.1
 
 Il consumo di energia e la caratterizzazione sono indicati conformemente:
-a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199241 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
+a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199243 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
 relative ai prodotti; e
-b. alla direttiva 95/13/CE della Commissione del 23 maggio 199542 che
+b. alla direttiva 95/13/CE della Commissione del 23 maggio 199544 che
 stabilisce le modalità d’applicazione della direttiva 92/75/CEE per
 quanto riguarda l’etichettatura indicante il consumo di energia delle
 asciugabiancheria ad uso domestico.
@@ -1618,9 +1615,9 @@ l’uso, ecc.).
 Omologazione energetica
 Il consumo d’energia e altre proprietà degli apparecchi designati nel numero 1 sono misurati conformemente alla norma europea EN 61121.
 
-40
-41
 42
+43
+44
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
 dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
@@ -1650,7 +1647,7 @@ dal mercato il 31 dicembre 2002 al più tardi.
 
 Ordinanza
 
-Appendice 3.343
+Appendice 3.345
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazioni relative al consumo di energia delle lampade
@@ -1682,7 +1679,7 @@ offerta separatamente per la vendita, per la locazione o per l’acquisto a
 rate o esposta, per esempio in quanto pezzo di ricambio, si applica la
 presente appendice.
 
-43
+45
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
 dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
@@ -1700,8 +1697,8 @@ Indicazione del consumo di energia e caratterizzazione
 2.1
 
 Il consumo di energia e la caratterizzazione sono indicati conformemente:
-a. alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199244 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
-b. alla direttiva 98/11/CE della Commissione del 27 gennaio 199845 che
+a. alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199246 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
+b. alla direttiva 98/11/CE della Commissione del 27 gennaio 199847 che
 stabilisce le modalità d’applicazione della direttiva 92/75/CEE del Consiglio per quanto riguarda l’etichettatura indicante l’efficienza energetica delle lampade per uso domestico.
 
 2.2
@@ -1722,9 +1719,9 @@ Disposizione transitoria
 Le lampade domestiche non conformi alla presente appendice devono essere
 ritirate dal mercato il 31 dicembre 2002 al più tardi.
 
-44
+46
 
-45
+47
 
 30
 
@@ -1745,7 +1742,7 @@ Mühlebachstrasse 54, 8008 Zurigo.
 
 Ordinanza
 
-Appendice 3.446
+Appendice 3.448
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazioni relative al consumo di energia e alle proprietà delle
@@ -1771,11 +1768,11 @@ Indicazioni e caratterizzazione
 2.1
 
 Il consumo di energia, l’effetto pulente, l’effetto di asciugatura e la caratterizzazione sono indicati conformemente:
-a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199247 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
+a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199249 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
 relative ai prodotti; e
-b. alla direttiva 97/17/CE della Commissione del 16 aprile 199748 che stabilisce le modalità di applicazione della direttiva 92/75/CEE per quanto
+b. alla direttiva 97/17/CE della Commissione del 16 aprile 199750 che stabilisce le modalità di applicazione della direttiva 92/75/CEE per quanto
 riguarda l’etichettatura indicante il consumo di energia delle lavastoviglie ad uso domestico, modificata dalla direttiva 1999/9/CE della
-Commissione del 26 febbraio 199949.
+Commissione del 26 febbraio 199951.
 
 2.2
 
@@ -1783,14 +1780,12 @@ Chiunque commercializza lavastoviglie domestiche deve provvedere affinché l’e
 sull’imballaggio e sui documenti di vendita (prospetto, istruzioni per l’uso,
 ecc.).
 
-3.
-46
-
-47
 48
-49
 
-Omologazione energetica
+49
+50
+51
+
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
 dell’O del 19 nov. 2003 (RU 2003 4747) e dal n. II cpv. 1 dell’O del 9 giu. 2006
 (RU 2006 2411).
@@ -1807,8 +1802,11 @@ Mühlebachstrasse 54, 8008 Zurigo.
 
 730.01
 
+3.
+
 Energia
 
+Omologazione energetica
 Il consumo d’energia e altre proprietà degli apparecchi designati nel numero 1 sono misurati conformemente alla norma europea EN 50242.
 
 4.
@@ -1823,7 +1821,7 @@ dal mercato il 31 dicembre 2002 al più tardi.
 
 Ordinanza
 
-Appendice 3.550
+Appendice 3.552
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazioni relative al consumo d’energia e alle proprietà delle
@@ -1849,9 +1847,9 @@ Indicazioni e caratterizzazione
 
 Il consumo di energia, l’effetto pulente e la caratterizzazione sono indicati
 conformemente:
-a. alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199251 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
+a. alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199253 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
 relative ai prodotti; e
-b. alla direttiva 96/60/CE della Commissione del 19 settembre 199652
+b. alla direttiva 96/60/CE della Commissione del 19 settembre 199654
 recante modalità d’applicazione della direttiva 92/75/CEE del Consiglio
 per quanto riguarda l’etichettatura indicante il consumo di energia delle
 lavasciuga biancheria domestiche.
@@ -1867,10 +1865,10 @@ l’uso, ecc.).
 Omologazione energetica
 Il consumo d’energia e altre proprietà degli apparecchi designati nel numero 1 sono misurati conformemente alla norma europea EN 50229.
 
-50
-
-51
 52
+
+53
+54
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
 dell’O del 19 nov. 2003 (RU 2003 4747) e dal n. II cpv. 1 dell’O del 9 giu. 2006
@@ -1901,7 +1899,7 @@ dal mercato il 31 dicembre 2002 al più tardi.
 
 Ordinanza
 
-Appendice 3.653
+Appendice 3.655
 (art. 7 cpv. 1 e 2, 11 cpv. 1 e 2)
 
 Indicazioni relative al consumo di carburante e alle emissioni di
@@ -1946,7 +1944,7 @@ carburanti deve essere indicata in termini percentuali conformemente alle
 figure 2–4 e 6–8. Le emissioni di CO2 e il relativo valore medio devono
 essere indicati in grammi per chilometro.
 
-53
+55
 
 Introdotta dal n. II cpv. 2 dell’O del 4 set. 2002 (RU 2002 3005). Nuovo testo giusta il
 n. II cpv. 2 dell’O del 9 giu. 2006 (RU 2006 2411).
@@ -2001,7 +1999,7 @@ fattore di correzione del peso (600 kg)
 mF:
 
 peso a vuoto del veicolo secondo l’articolo 1 capoverso 1
-dell’ordinanza del 19 giugno 199554 concernente le esigenze tecniche per i veicoli stradali (OETV) in kg
+dell’ordinanza del 19 giugno 199556 concernente le esigenze tecniche per i veicoli stradali (OETV) in kg
 
 Per i dati relativi al consumo e al peso a vuoto (mv e mF) è determinante
 l’approvazione del tipo che figura sul modello corrispondente. Se per la stessa approvazione del tipo sono menzionate diverse versioni/varianti di modelli con il peso a vuoto, il coefficiente di valutazione è determinato – distinguendo il tipo di cambio (manuale, automatico, sequenziale) e il numero di
@@ -2010,12 +2008,12 @@ valutazione o le categorie di efficienza energetica determinati valgono in
 seguito per tutte le versioni/varianti di modelli dello stesso tipo di cambio
 che figurano sull’approvazione del tipo. La densità utilizzata per convertire i
 litri (diesel, benzina) o i m3 (gas naturale CNG) in chilogrammi ammonta a:
-– 745 kg/m3 per la benzina55;
-– 829 kg/m3 per il diesel56;
+– 745 kg/m3 per la benzina57;
+– 829 kg/m3 per il diesel58;
 
-54
-55
 56
+57
+58
 
 36
 
@@ -2032,7 +2030,7 @@ Ordinanza
 –
 2.2.3
 
-0,654 kg/m3 per il gas naturale CNG57.
+0,654 kg/m3 per il gas naturale CNG59.
 
 I veicoli sono suddivisi in base al loro coefficiente di valutazione in una
 delle sette categorie di efficienza A, B, C, D, E, F o G, conformemente alle
@@ -2095,7 +2093,7 @@ Il Dipartimento fissa i limiti delle categorie di efficienza energetica. Li
 riesamina ogni due anni e se del caso li ridefinisce in base al rilevamento dei
 dati. Le nuove categorie di efficienza energetica sono comunicate dal Dipartimento prima del 31 gennaio dell’anno seguente. Entrano in vigore il 1° luglio.
 
-57
+59
 
 Conformemente alla Direttiva 80/1268/CEE del Consiglio, del 16 dicembre 1980, per il
 ravvicinamento delle legislazioni degli Stati Membri relative al consumo di carburante dei
@@ -2165,7 +2163,7 @@ L’impostazione è data dal numero 6.3.
 Procedura di omologazione energetica
 
 Il consumo di carburante e le emissioni di CO2 delle automobili sono determinati
-conformemente all’articolo 97 capoverso 5 OETV 58.
+conformemente all’articolo 97 capoverso 5 OETV 60.
 
 5
 5.1
@@ -2199,7 +2197,7 @@ gas, in m3 CNG per 100 chilometri, arrotondato alla prima cifra decimale;
 e. emissioni di CO2 in grammi per chilometro;
 f. categoria di efficienza energetica.
 
-58
+60
 
 RS 741.41
 
@@ -2993,7 +2991,7 @@ di CO2: x g/km (y g/km: media di tutti i modelli di vetture nuove)».
 
 Energia
 
-Appendice 3.759
+Appendice 3.761
 (art. 7 cpv. 1 e 2, 11 cpv. 1 e 2)
 
 Indicazioni relative al consumo d’energia dei forni elettrici
@@ -3020,9 +3018,9 @@ Indicazione del consumo di energia e caratterizzazione
 2.1
 
 Il consumo d’energia e la caratterizzazione sono indicati conformemente:
-a. alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199260 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
+a. alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199262 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
 relative ai prodotti; e
-b. alla direttiva 2002/40/CE della Commissione dell’8 maggio 200261 che
+b. alla direttiva 2002/40/CE della Commissione dell’8 maggio 200263 che
 stabilisce le modalità di applicazione della direttiva 92/75/CEE del Consiglio per quanto riguarda l’etichettatura indicante il consumo di energia
 dei forni elettrici per uso domestico.
 
@@ -3031,9 +3029,9 @@ dei forni elettrici per uso domestico.
 Chiunque commercializza forni elettrici deve provvedere affinché l’etichetta
 energetica figuri sui modelli d’esposizione di detti apparecchi, sull’imballaggio e sui documenti di vendita (prospetto, istruzioni per l’uso, ecc.).
 
-59
-60
 61
+62
+63
 
 50
 
@@ -3068,10 +3066,10 @@ dal mercato il 30 giugno 2004 al più tardi.
 
 Energia
 
-Appendice 3.862
+Appendice 3.864
 (art. 7 cpv. 1 e 2, 11 cpv. 1 e 2)
 
-Indicazione del consumo di energia dei condizionatori d'aria per
+Indicazione del consumo di energia dei condizionatori d’aria per
 uso domestico
 1
 
@@ -3079,7 +3077,7 @@ Campo di applicazione
 
 1.1
 
-I condizionatori d'aria per uso domestico alimentati dalla corrente di rete
+I condizionatori d’aria per uso domestico alimentati dalla corrente di rete
 soggiacciono alla procedura di omologazione energetica.
 
 1.2
@@ -3096,25 +3094,26 @@ Indicazione del consumo di energia e caratterizzazione
 2.1
 
 Il consumo di energia e la caratterizzazione sono indicati conformemente:
-a. alla Direttiva 92/75/CEE del Consiglio, del 22 settembre 199263 concernente l'indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l'etichettatura ed informazioni uniformi
+a. alla Direttiva 92/75/CEE del Consiglio, del 22 settembre 199265 concernente l’indicazione del consumo di energia e di altre risorse degli
+apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
 relative ai prodotti; e
-b. alla Direttiva 2002/31/CE della Commissione, del 22 marzo 200264, che
+b. alla Direttiva 2002/31/CE della Commissione, del 22 marzo 200266, che
 stabilisce le modalità di applicazione della direttiva 92/75/CEE per
-quanto riguarda l'etichettatura indicante il consumo di energia dei condizionatori d'aria per uso domestico.
+quanto riguarda l’etichettatura indicante il consumo di energia dei condizionatori d’aria per uso domestico.
 
 2.2
 
-Chi commercializza condizionatori d'aria per uso domestico deve avere cura
+Chi commercializza condizionatori d’aria per uso domestico deve avere cura
 che l’etichettaEnergia figuri sugli esemplari in esposizione di detti apparecchi, sull’imballaggio e nella documentazione di vendita (prospetto, istruzioni
 per l’uso).
 
-62
-63
 64
+65
+66
 
 52
 
-Introdotta dal n. II cpv. 3 dell'O del 9 giu. 2006 (RU 2006 2411).
+Introdotta dal n. II cpv. 3 dell’O del 9 giu. 2006 (RU 2006 2411).
 GU L 297 del 13.10.1992, pag. 16
 GU L 86 del 3.04.2002, pag. 26
 Il testo della direttiva può essere ottenuto, alle condizioni fissate dall’O del 23 nov. 2005
@@ -3147,7 +3146,7 @@ tolti dal mercato entro e non oltre il 31 dicembre 2006.
 
 Energia
 
-Appendice 465
+Appendice 467
 (art. 1c)
 
 Esigenze in materia di etichettatura e di contabilità
@@ -3191,7 +3190,7 @@ Vettori energetici non omologabili
 a
 b
 
-65
+67
 
 54
 
