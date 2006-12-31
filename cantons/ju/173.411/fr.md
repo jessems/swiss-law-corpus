@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411"
 title: "Décret concernant le traitement des magistrats, fonctionnaires et employés de la République et Canton du Jura"
 lang: "fr"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/49180/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49182/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9283"
 format: "pdf"
 ---
@@ -22,6 +22,7 @@ cantonale2),
 vu les articles 35 et 37 de la loi du 26 octobre 1978 sur le statut des
 magistrats, fonctionnaires et employés de la République et Canton du Jura3)4),
 arrête :
+
 Structure des
 traitements
 
@@ -36,12 +37,12 @@ f) la contribution de l'Etat aux assurances sociales et au régime des
 allocations familiales.7)
 2
 
-Droit au
-traitement
-
 Le traitement est versé chaque mois.
 
 3
+
+Droit au
+traitement
 
 Le droit au traitement court du jour de l'entrée au service de l'Etat et cesse le
 jour où ce service prend fin; les dispositions relatives à la jouissance du
@@ -127,6 +128,7 @@ du 1er janvier 1983.
 Le Gouvernement détermine la classification des emplois dans l'échelle des
 traitements en se fondant sur le résultat de la procédure d'évaluation; il peut
 s'en écarter dans des cas particuliers.
+
 3
 
 Il publie les cotations et les classes de traitement attribuées.
@@ -197,12 +199,14 @@ A l'expiration des périodes mentionnées au premier alinéa, les personnes
 qui ont donné satisfaction accèdent à la classe correspondant à leur fonction
 selon la classification des emplois (classe de fonction). Elles y débutent à la
 même annuité que celle dont elles bénéficiaient dans la classe d'attente.
+
 5
 
 Le traitement des personnes devant acquérir, en cours d'emploi, la formation
 de base requise pour une fonction considérée, est diminué d'une classe par
 année de formation; la classe de fonction est attribuée dès le début de l'année
 qui suit l'achèvement de la formation acquise en cours d'emploi.
+
 Augmentations
 annuelles
 
@@ -222,12 +226,14 @@ Il est loisible au Gouvernement de tenir compte, au moment de la
 nomination, d'une expérience professionnelle particulière et d'octroyer au
 fonctionnaire désigné une ou plusieurs augmentations annuelles s'ajoutant au
 traitement initial prévu pour la fonction.
+
 3
 
 Postérieurement à la nomination, le Gouvernement peut, à titre
 exceptionnel, au vu de l'excellence ou, au contraire, de l'insuffisance
 caractérisée des prestations d'un fonctionnaire, lui attribuer plus d'une
 augmentation annuelle ou lui refuser l'augmentation normalement échue.
+
 Allocation de
 couple
 
@@ -243,16 +249,18 @@ familiales prévues par la loi sur les allocations familiales.
 L'Etat s'affilie à la Caisse cantonale d'allocations familiales.
 
 Art. 7a13)
+
+4
+
+173.411
+
 Changements
 
 Art. 814) Les magistrats, fonctionnaires et employés doivent communiquer au
 Service du personnel, par la voie de service et par écrit, toute donnée et tout
 changement de situation liés à l'obtention des allocations familiales.
-4
-
-173.411
-
 Art. 915)
+
 Majoration ou
 réduction de
 traitements
@@ -288,8 +296,8 @@ complète accomplie depuis la naissance du droit à la précédente gratificatio
 l'alinéa 1.
 3
 
-En cas de décès, la gratification partielle est versée au conjoint ou aux
-enfants mineurs.
+En cas de décès, la gratification partielle est versée au conjoint,
+respectivement au partenaire enregistré, ou aux enfants mineurs.27)
 4
 
 …19)
@@ -306,6 +314,10 @@ spéciales
 Art. 13 Les indemnités pour travail supplémentaire, de même que celles de
 logement, d'habillement, etc., sont fixées par le Gouvernement.
 
+5
+
+173.411
+
 Traitement en
 cas de maladie,
 service militaire,
@@ -313,10 +325,6 @@ etc.
 
 Art. 14 Le traitement à payer en cas d'absence pour cause de maladie,
 service militaire, congé ou d'autres motifs, est réglé par le Gouvernement.
-
-5
-
-173.411
 
 Traitement après
 décès
@@ -333,10 +341,13 @@ pensions de la République et Canton du Jura à teneur des dispositions du
 décret régissant cette institution20), le Gouvernement peut, en cas de besoin
 particulier, étendre la jouissance du traitement de six autres mois encore au
 maximum.
+
 3
 
-Sont considérés comme proches le veuf ou la veuve, les enfants, les père et
-mère, les petits-enfants, les frères et sœurs.
+Sont considérés comme proches le veuf ou la veuve, le partenaire enregistré
+survivant, les enfants, les père et mère, les petits-enfants, les frères et
+sœurs.27)
+
 4
 
 Il est loisible à l'Etat de remplacer les prestations en nature par une
@@ -353,6 +364,7 @@ compétences sont déterminées par le Gouvernement.
 En cas de litige, elles sont transmises à la Cour administrative, exception
 faite des cas qui, en vertu du Code de procédure administrative21), sont de la
 compétence du Gouvernement.
+
 3
 
 L'article 36 de la loi sur les allocations familiales est applicable lors de
@@ -362,15 +374,12 @@ solidarité
 
 Art. 16a23) 1 Depuis le 1er janvier 1993, une contribution de solidarité est
 prélevée sur les traitements de base adaptés au coût de la vie.
-2
 
-−
-−
-−
-−
-−
-−
-−
+6
+
+173.411
+
+2
 
 Elle se calcule selon le barème suivant :
 Traitement annuel brut
@@ -385,14 +394,11 @@ de 52 001 à
 de 65 001 à
 100 000 francs :
 de 78 001 à
-à
 120 000 francs :
-de 100 001
+de 100 001 à
 à
 120 000 francs :
 supérieur
-
-6
 
 Contribution de solidarité
 1,00 %
@@ -402,8 +408,6 @@ Contribution de solidarité
 3,55 %
 4,00 %
 4,25 %
-
-173.411
 
 Art. 16b24) 1 A partir du 1er janvier 1996, les taux de la contribution de
 solidarité subissent une diminution annuelle de 25 % selon le tableau suivant :
@@ -450,6 +454,10 @@ Application
 Art. 17 Le Gouvernement est chargé de l'application du présent décret et
 établit les dispositions d'exécution nécessaires.
 
+7
+
+173.411
+
 Entrée en
 vigueur
 
@@ -464,17 +472,11 @@ Le secrétaire général : Joseph Boinay
 
 Annexe : classement des fonctions dans les diverses classes de traitement
 …15)
-
-7
-
-173.411
-
 Dispositions transitoires concernant l'article 3 : Passage du statut antérieur au statut
 nouveau (ch. II du décret du 6 décembre 1984)
 Article premier Principe
 1
-er
-Les agents de l'Etat sont classés, dès le 1 mars 1985, dans la classe de traitement
+Les agents de l'Etat sont classés, dès le 1er mars 1985, dans la classe de traitement
 désormais réservée à l'emploi qu'ils occupent.
 2
 Ils y obtiennent l'annuité qui, pour son montant, est immédiatement supérieure à celui qui a
@@ -487,8 +489,7 @@ maximum de la nouvelle classe, majoré du pourcentage nécessaire.
 Les compétences du Gouvernement précisées à l'article 5, alinéa 3, du présent décret
 demeurent réservées.
 Dispositions transitoires concernant l'article 11 (introduites par le ch. II du décret du
-er
-3 décembre 1981, en vigueur depuis le 1 janvier 1979)
+3 décembre 1981, en vigueur depuis le 1er janvier 1979)
 1
 Les années passées au service de l'administration bernoise ou du secrétariat de
 l'Assemblée constituante jurassienne sont prises en considération pour le calcul de la
@@ -499,93 +500,71 @@ Cette gratification est égale au traitement mensuel du maximum de la classe 11,
 des allocations de renchérissement échues au moment du versement, toutefois sans aucune
 allocation sociale; elle est proportionnelle au degré d'occupation moyen; l'article 11, alinéas
 1 et 3, du présent décret est applicable par analogie. (Nouvelle teneur du deuxième alinéa
-er
-selon le ch. II du décret du 6 décembre 1984, en vigueur depuis le 1 mars 1985)
+selon le ch. II du décret du 6 décembre 1984, en vigueur depuis le 1er mars 1985)
+
+8
+
+173.411
 
 1)
 
 Nouvelle teneur du titre selon le ch. I du décret du 6 décembre 1984, en vigueur depuis le
-er
-1 mars 1985
+1er mars 1985
 2)
 RSJU 101
 3)
 RSJU 173.11
 4)
 Nouvelle teneur du préambule selon le décret du 6 décembre 1984, en vigueur depuis le
-er
-1 mars 1985
+1er mars 1985
 5)
-er
-Nouvelle teneur selon le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1
+Nouvelle teneur selon le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1er
 mars 1985
 6)
 Suspendu(e) par la section 2 du décret du 21 octobre 1992 instaurant des mesures
-er
-d'économie en matière de frais de personnel, en vigueur du 1 janvier 1993 au
+d'économie en matière de frais de personnel, en vigueur du 1er janvier 1993 au
 31 décembre 1993; suspension prorogée jusqu'au 31 décembre 1995 par l'arrêté du
 Parlement du 22 septembre 1993 prorogeant les mesures d'économies appliquées en
 1993 et par l'arrêté du Parlement du 8 juin 1994 prorogeant les mesures d'économies en
 matière de frais du personnel; abrogée par la section 2 du décret du 22 décembre 1995
 instaurant des mesures d'économies définitives en matière de frais de personnel, en
-er
-vigueur depuis le 1 janvier 1996.
+vigueur depuis le 1er janvier 1996.
 7)
 Nouvelle teneur selon l'art. 43, al. 1, de la loi du 20 avril 1989 sur les allocations
-er
-familiales, en vigueur depuis le 1 juillet 1989 (RSJU 836.1)
+familiales, en vigueur depuis le 1er juillet 1989 (RSJU 836.1)
 8)
-er
-Abrogé par le ch. I du décret du 15 décembre 1989, en vigueur depuis le 1 janvier 1990
+Abrogé par le ch. I du décret du 15 décembre 1989, en vigueur depuis le 1er janvier 1990
 9)
 Voir dispositions transitoires en fin de texte
 10)
-er
-Introduit par le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1 mars 1985
+Introduit par le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1er mars 1985
 11)
-er
-Introduit par le ch. II du décret du 20 mai 1992, en vigueur depuis le 1 juillet 1992
+Introduit par le ch. II du décret du 20 mai 1992, en vigueur depuis le 1er juillet 1992
 12)
-er
-Introduit par le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1 mars 1985;
+Introduit par le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1er mars 1985;
 nouvelle teneur selon le ch. I du décret du 22 novembre 1995, en vigueur depuis le
-er
-1 janvier 1996.
-
-8
-
-173.411
+1er janvier 1996.
 13)
-
-er
-
-Introduit par le ch. I du décret du 20 juin 1985, en vigueur depuis le 1 octobre 1985;
+Introduit par le ch. I du décret du 20 juin 1985, en vigueur depuis le 1er octobre 1985;
 abrogé par l'art. 43, al. 1, de la loi du 20 avril 1989 sur les allocations familiales, en
-er
-vigueur depuis le 1 juillet 1989 (RSJU 836.1)
+vigueur depuis le 1er juillet 1989 (RSJU 836.1)
 14)
 Nouvelle teneur selon la section 2 du décret du 22 décembre 1995 instaurant des
 mesures d'économies définitives en matière de frais de personnel, en vigueur depuis le
-er
-1 janvier 1996
+1er janvier 1996
 15)
-er
-Abrogé par le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1 mars 1985
+Abrogé par le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1er mars 1985
 16)
 Nouvelle teneur selon le ch. I du décret du 3 décembre 1981, en vigueur depuis le
-er
-1 janvier 1979
+1er janvier 1979
 17)
-er
-Nouvelle teneur selon le ch. I du décret du 21 avril 1993, en vigueur depuis le 1 janvier
+Nouvelle teneur selon le ch. I du décret du 21 avril 1993, en vigueur depuis le 1er janvier
 1994
 18)
-er
-Introduit par le ch. I du décret du 21 avril 1993, en vigueur depuis le 1 janvier 1994
+Introduit par le ch. I du décret du 21 avril 1993, en vigueur depuis le 1er janvier 1994
 19)
 Abrogé par la section 2 du décret du 22 décembre 1995 instaurant des mesures
-er
-d'économies définitives en matière de frais de personnel, en vigueur depuis le 1 janvier
+d'économies définitives en matière de frais de personnel, en vigueur depuis le 1er janvier
 1996
 20)
 RSJU 173.51
@@ -593,27 +572,33 @@ RSJU 173.51
 RSJU 175.1
 22)
 Introduit par l'art. 43, al. 1, de la loi du 20 avril 1989 sur les allocations familiales, en
-er
-vigueur depuis le 1 juillet 1989 (RSJU 836.1)
+vigueur depuis le 1er juillet 1989 (RSJU 836.1)
 23)
 Introduit par la section 2 du décret du 21 octobre 1992 instaurant des mesures
-er
-d'économie en matière de frais de personnel, en vigueur du 1 janvier 1993 au 31
+d'économie en matière de frais de personnel, en vigueur du 1er janvier 1993 au 31
 décembre 1993; prorogé jusqu'au 31 décembre 1995 par l'arrêté du Parlement du 22
 septembre 1993 prorogeant les mesures d'économies appliquées en 1993 et par l'arrêté
 du Parlement du 8 juin 1994 prorogeant les mesures d'économies en matière de frais du
 personnel; nouvelle teneur selon la section 1 du décret du 22 décembre 1995 instaurant
-er
-des mesures d'économies en matière de frais de personnel, en vigueur du 1 janvier
+des mesures d'économies en matière de frais de personnel, en vigueur du 1er janvier
 1996 au 31 décembre 1999.
+
+9
+
+173.411
+
 24)
+
 Introduit par la section 1 du décret du 22 décembre 1995 instaurant des mesures
-er
-d'économies en matière de frais du personnel, en vigueur du 1 janvier 1996 au
+d'économies en matière de frais du personnel, en vigueur du 1er janvier 1996 au
 31 décembre 1999
 25)
 RSJU 173.413
 26) er
 1 janvier 1979
+27)
+Nouvelle teneur selon le ch. V de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(RSJU 211.2), en vigueur depuis le 1er janvier 2007
 
-9
+10
