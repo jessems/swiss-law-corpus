@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2006-02-24"
-source: "https://www.lexfind.ch/tolv/115179/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/115184/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -1777,6 +1777,33 @@ Stipendio fisso
 12-19
 (SG)
 
+DIREZIONE E SEGRETERIA GENERALE
+– Collaboratore(trice) personale
+– Funzionario(a) di direzione
+– Segretario(a) aggiunto(a)
+o Funzionario(a) amministrativo(a)
+– Impiegato(a) amministrativo(a)
+SERVIZI GENERALI
+Ufficio giuridico
+Ufficio della gestione finanziaria e del controlling
+Ufficio dei lavori sussidiati e degli appalti
+Ufficio delle domande di costruzione1)
+Ufficio dell’Aeroporto cantonale, Locarno
+– Capo (FD)
+– Delegato cantonale per l’aviazione civile (FD)
+– Capo staff
+– Capoufficio (FD)
+– Capoufficio (FD)
+– Capoufficio (FD)
+– Giurista o Economista
+– Addetto(a) all’educazione ambientale
+– Funzionario(a) tecnico(a) caposervizio
+– Capo campo
+– Ispettore(trice) caposervizio
+– Responsabile web (con diploma universitario o di scuola
+universitaria professionale o di SSIG, diploma federale o esperienza
+che ne attesti l’equivalenza)
+
 Classe speciale
 35 (38)
 35 (38)
@@ -1834,33 +1861,6 @@ Classe speciale
 18-19
 (SPAAS)
 
-DIREZIONE E SEGRETERIA GENERALE
-– Collaboratore(trice) personale
-– Funzionario(a) di direzione
-– Segretario(a) aggiunto(a)
-o Funzionario(a) amministrativo(a)
-– Impiegato(a) amministrativo(a)
-SERVIZI GENERALI
-Ufficio giuridico
-Ufficio della gestione finanziaria e del controlling
-Ufficio dei lavori sussidiati e degli appalti
-Ufficio delle domande di costruzione e dell’esame di impatto
-ambientale
-Ufficio dell’Aeroporto cantonale, Locarno
-– Capo (FD)
-– Delegato cantonale per l’aviazione civile (FD)
-– Capo staff
-– Capoufficio (FD)
-– Capoufficio (FD)
-– Capoufficio (FD)
-– Giurista o Economista
-– Addetto(a) all’educazione ambientale
-– Funzionario(a) tecnico(a) caposervizio
-– Capo campo
-– Ispettore(trice) caposervizio
-– Responsabile web (con diploma universitario o di scuola
-universitaria professionale o di SSIG, diploma federale o esperienza
-che ne attesti l’equivalenza)
 o Responsabile web (con maturità o certificati di formazione specifici
 per il web, o esperienza che ne attesti l’equivalenza)
 – Ispettore(trice) contabile
@@ -2359,37 +2359,6 @@ o Tecnico(a) disegnatore(trice)
 – Custode (degli stabili)
 
 (DR)
-Classe speciale
-35 (38)
-30 (32)
-28-31 (34)
-23
-17
-(USTAT)
-33 (36)
-32 (35)
-28-31 (34)
-27-28
-23-24
-23
-33 (36)
-28-31 (34)
-32 (35)
-25-28 (29)
-
-35 (38)
-32 (35)
-30 (32)
-32 (35)
-28-31 (34)
-28-31 (34)
-28-31 (34)
-28-30
-26-28
-26
-23-25
-23-25
-(CSI)
 
 Classe speciale
 Classe speciale
@@ -2418,15 +2387,6 @@ Classe speciale
 25
 23-26
 23-26
-23-26
-23-25
-23-25
-23-24
-23-24
-23-24
-23-24
-21-24
-23
 
 DIVISIONE DELLE RISORSE
 Ufficio della difesa contro gli incendi
@@ -2499,6 +2459,16 @@ Area dell’informatica decentralizzata e del servizio utente
 – Schedulatore(trice) di I
 – Organizzatore(trice)
 – Consulente informatico di III
+
+23-26
+23-25
+23-25
+23-24
+23-24
+23-24
+23-24
+21-24
+
 – Programmatore(trice) di I
 – Tecnico(a) di rete
 – Tecnico(a) delle telecomunicazioni
@@ -2507,8 +2477,40 @@ Area dell’informatica decentralizzata e del servizio utente
 – Operatore(trice) di post-elaborazione di I
 – Schedulatore(trice) di II
 – Tecnico(a) informatico
-– Segretario(a)
 
+Classe speciale
+35 (38)
+30 (32)
+28-31 (34)
+23
+17
+(USTAT)
+33 (36)
+32 (35)
+28-31 (34)
+27-28
+23-24
+23
+33 (36)
+28-31 (34)
+32 (35)
+25-28 (29)
+
+35 (38)
+32 (35)
+30 (32)
+32 (35)
+28-31 (34)
+28-31 (34)
+28-31 (34)
+28-30
+26-28
+26
+23-25
+23-25
+(CSI)
+
+23
 22
 21-22
 21-22
@@ -2518,6 +2520,50 @@ Area dell’informatica decentralizzata e del servizio utente
 21
 20
 18-19
+
+– Segretario(a)
+– Capo operaio(a) tipografo(a)
+– Programmatore(trice) di II
+– Consulente informatico di IV
+– Operatore(trice) di II
+– Operatore(trice) di post-elaborazione di II
+– Sostituto(a) capo operaio(a) tipografo(a)
+o Operaio(a) specialista di I (tipografo(a))
+– Operaio(a) specialista di II (tipografo(a))
+– Tipografo(a)
+SEZIONE DELLE RISORSE UMANE
+Area della gestione amministrativa
+Ufficio assunzioni
+Ufficio degli stipendi e delle assicurazioni
+Area della consulenza e dello sviluppo
+Centro di formazione e sviluppo
+– Caposezione (FD)
+– Capoufficio (FD)
+– Capoarea (FD)
+– Capoufficio e consulente interno SAP (FD)
+– Capoufficio (FD)
+– Assistente del personale
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Consulente SAP di I
+– Responsabile della sicurezza e della salute sul lavoro
+– Consulente SAP di II
+– Formatore(trice) aziendale con diploma
+– Caposervizio
+– Assistente di progetto
+– Caposervizio
+– Assistente del personale di II
+– Segretario(a) ispettore(trice)
+– Utente qualificato SAP
+– Segretario(a)
+– Segretario(a)
+SEZIONE DELLA LOGISTICA
+Area di gestione
+Area di programmazione
+Area di costruzione
+Area di manutenzione
+– Caposezione (FD)
+– Capo Area (FD)
+– Capo Progetto
 
 35 (38)
 33 (36)
@@ -2568,51 +2614,7 @@ Classe speciale
 Classe speciale
 35 (38)
 35 (38)
-35 (38)
-33 (36)
 
-– Capo operaio(a) tipografo(a)
-– Programmatore(trice) di II
-– Consulente informatico di IV
-– Operatore(trice) di II
-– Operatore(trice) di post-elaborazione di II
-– Sostituto(a) capo operaio(a) tipografo(a)
-o Operaio(a) specialista di I (tipografo(a))
-– Operaio(a) specialista di II (tipografo(a))
-– Tipografo(a)
-SEZIONE DELLE RISORSE UMANE
-Area della gestione amministrativa
-Ufficio assunzioni
-Ufficio degli stipendi e delle assicurazioni
-Area della consulenza e dello sviluppo
-Centro di formazione e sviluppo
-– Caposezione (FD)
-– Capoufficio (FD)
-– Capoarea (FD)
-– Capoufficio e consulente interno SAP (FD)
-– Capoufficio (FD)
-– Assistente del personale
-– Collaboratore(trice) scientifico(a) (con titolo accademico)
-– Consulente SAP di I
-– Responsabile della sicurezza e della salute sul lavoro
-– Consulente SAP di II
-– Formatore(trice) aziendale con diploma
-– Caposervizio
-– Assistente di progetto
-– Caposervizio
-– Assistente del personale di II
-– Segretario(a) ispettore(trice)
-– Utente qualificato SAP
-– Segretario(a)
-– Segretario(a)
-SEZIONE DELLA LOGISTICA
-Area di gestione
-Area di programmazione
-Area di costruzione
-Area di manutenzione
-– Caposezione (FD)
-– Capo Area (FD)
-– Capo Progetto
 – Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Funzionario(a) tecnico(a)
 – Consulente SAP di II
@@ -2649,9 +2651,9 @@ Ufficio del bollo
 – Vice direttore(trice) (FD)
 – Giurista capo del contenzioso (FD)
 – Capo ispettorato (FD)
-– Capoufficio (FD)
-– Capoufficio (FD)
 
+35 (38)
+33 (36)
 33 (36)
 32 (35)
 32 (35)
@@ -2665,7 +2667,62 @@ Ufficio del bollo
 30 (32)
 30 (32)
 28-31 (34)
+26-28 (29)
+26
+26
+25-28 (29)
+25
+23-25
+23-25
+23-24
+23-24
+23
+Classe speciale
+35 (38)
+30 (32)
+28-31 (34)
+23
+(SPE)
 
+35 (38)
+32 (35)
+30 (32)
+28-31 (34)
+28-30 (31)
+26-28
+25-28(29)
+25-26
+24
+23-24
+23
+
+35 (38)
+32 (35)
+30 (32)
+29-31
+28-29
+28-31 (34)
+28-31 (34)
+27-30 (31)
+25-28 (29)
+27-28
+27-28
+26-27
+24-26
+25-26
+25
+23-25
+24
+23
+
+35 (38)
+32 (35)
+32 (35)
+30 (32)
+28-31 (34)
+
+– Capoufficio (FD)
+– Capoufficio (FD)
 – Perito fiscale-capogruppo
 – Capoufficio (FD)
 – Giurista sostituto(a) capo del contenzioso
@@ -2679,18 +2736,6 @@ Ufficio del bollo
 – Ispettore(trice) fiscale di IA
 – Contabile capo
 – Giurista o Economista
-
-26-28 (29)
-26
-26
-25-28 (29)
-25
-23-25
-23-25
-23-24
-23-24
-23
-
 – Ispettore(trice) fiscale di II o I
 – Ispettore(trice)
 – Capo (raccolta informazioni)
@@ -2755,55 +2800,9 @@ Ufficio pianificazione agricola
 – Capoufficio (con titolo accademico) (FD)
 o Capoufficio (FD)
 – Economista
-– Economista per i crediti agricoli di investimento
-– Ingegnere(a) agronomo(a) aggiunto(a)
 
-Classe speciale
-35 (38)
-30 (32)
-28-31 (34)
-23
-(SPE)
-
-35 (38)
-32 (35)
-30 (32)
-28-31 (34)
-28-30 (31)
-26-28
-25-28(29)
-25-26
-24
-23-24
-23
-
-35 (38)
-32 (35)
-30 (32)
-29-31
-28-29
 28-31 (34)
 28-31 (34)
-27-30 (31)
-25-28 (29)
-27-28
-27-28
-26-27
-24-26
-25-26
-25
-23-25
-24
-23
-
-35 (38)
-32 (35)
-32 (35)
-30 (32)
-28-31 (34)
-28-31 (34)
-28-31 (34)
-
 28-31 (34)
 28-30 (31)
 25-28 (29)
@@ -2874,8 +2873,9 @@ Classe speciale
 28-31 (34)
 28-30 (32)
 26-28
-25
 
+– Economista per i crediti agricoli di investimento
+– Ingegnere(a) agronomo(a) aggiunto(a)
 – Ingegnere(a) agronomo(a)
 – Funzionario(a) tecnico(a)
 o Ingegnere(a) agricolo STS
@@ -2954,13 +2954,14 @@ direzione
 – Perito(a) revisore di I
 – Perito(a) revisore di II
 – Perito(a) revisore di III
-– Revisore
 
+25
 23
 21-22
 13-19
 12-19
 
+– Revisore
 – Segretario(a)
 – Segretario(a) aggiunto(a)
 o Funzionario(a) amministrativo(a)
@@ -2971,11 +2972,15 @@ Il Regolamento concernente le funzioni e le classiﬁcazioni dei dipendenti dell
 2005 è abrogato.
 Art. 3
 Il presente Regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra in vigore immediatamente.1)
+entra in vigore immediatamente.2)
 
 Pubblicato nel BU 2006, 79 e 429.
 
 Note:
 1)
+
+Ufficio modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 74.
+
+2)
 
 Entrata in vigore: 24 febbraio 2006 - BU 2006, 79.
