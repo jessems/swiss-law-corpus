@@ -1,19 +1,19 @@
 ---
 jurisdiction: "OW"
 number: "641.421"
-title: "Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2004 und 2005"
+title: "Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2006 und 2007"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/65110/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12594"
 format: "pdf"
 ---
 
 641.421
 Ausführungsbestimmungen
-über die Steuerveranlagung für die Perioden 2004
-und 2005
-vom 7. Dezember 20041
+über die Steuerveranlagung für die Perioden 2006
+und 2007
+vom 5. Dezember 20061
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober
@@ -21,8 +21,8 @@ gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober
 zum StG) vom 18. November 19943,
 beschliesst:
 
-I. Steuerperiode 2004
-A. Steuererklärung 2004
+I. Steuerperiode 2006
+A. Steuererklärung 2006
 Art. 1
 
 Formulare
@@ -30,31 +30,30 @@ Formulare
 1
 
 Das Steuererklärungsformular ist so ausgestaltet, dass die Veranlagungsbehörden die Angaben für die Veranlagung der Staats- und Gemeindesteuern und der direkten Bundessteuer daraus entnehmen können.
-
 2
+Für die Steuerperiode 2006, die im System der einjährigen Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2006 einverlangt.
 
-Für die Steuerperiode 2004, die im System der einjährigen Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2004 einverlangt.
 Art. 2
 
 Zustellung
 
 Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen
-Personen bis Ende Januar 2005 die Formulare für die Steuererklärung 2004
-zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die Unterlagen
-für die Selbstdeklaration bei der kantonalen Steuerverwaltung zu verlangen.
+Personen bis Ende Februar 2007 die Formulare für die Steuererklärung
+2006 zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die
+Unterlagen für die Selbstdeklaration bei der kantonalen Steuerverwaltung zu
+verlangen.
 Art. 3
 
 Einreichung
 
 1
 
-Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2004
+Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2006
 innert 60 Tagen nach deren Empfang vollständig und wahrheitsgetreu
 ausgefüllt, unterzeichnet und mit den erforderlichen Beilagen versehen der
 kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung
 nach Art. 47 Abs. 2 VV zum StG sind bei der kantonalen Steuerverwaltung
 einzureichen.
-
 2
 
 Die Steuererklärungsformulare der juristischen Personen sind innerhalb
@@ -66,15 +65,12 @@ Wegleitung und Auskünfte
 
 1
 
-Die kantonale Steuerverwaltung erlässt im Einvernehmen mit dem
-Finanzdepartement die Wegleitung über das Ausfüllen der Steuererklärung
-2004.
-
+Die kantonale Steuerverwaltung erlässt im Einvernehmen mit dem Finanzdepartement die Wegleitung über das Ausfüllen der Steuererklärung 2006.
 2
 
 Auskünfte erteilt die kantonale Steuerverwaltung.
 
-AB über die Steuerveranlagung für die Perioden 2004 und 2005
+AB über die Steuerveranlagung für die Perioden 2006 und 2007
 
 641.421
 
@@ -108,30 +104,30 @@ Mastpoulets
 2 000.–
 1 800.–
 1 300.–
-1 800.–
-1 440.–
-900.–
+1 900.–
+1 600.–
+1 000.–
 600.–
 360.–
 200.–
 80.–
 700.–
 350.–
-210.–
-280.–
-250.–
+160.–
+240.–
+220.–
 10.–
 2.50
 
-II. Steuerperiode 2005
+II. Steuerperiode 2007
 A. Hauptveranlagung
 Art. 6
 
 Steuerperiode
 
-Im Jahr 2005 erfolgt für die steuerpflichtigen natürlichen und juristischen
-Personen eine Neuveranlagung für die Staats- und Gemeindesteuer 2005
-und für die direkte Bundessteuer 2005.
+Im Jahr 2007 erfolgt für die steuerpflichtigen natürlichen und juristischen
+Personen eine Neuveranlagung für die Staats- und Gemeindesteuer 2007
+und für die direkte Bundessteuer 2007.
 B. Berechnungsgrundlagen
 Art. 7
 
@@ -139,7 +135,7 @@ Einkommen
 a. Allgemeines
 
 Für die Berechnung des steuerbaren Einkommens der natürlichen Personen
-sind die Einkünfte des Jahres 2005 massgebend. Zum steuerbaren
+sind die Einkünfte des Jahres 2007 massgebend. Zum steuerbaren
 Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte)
 bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen.
 Art. 8
@@ -153,9 +149,9 @@ Art. 9
 
 Vermögen
 
-Für das Vermögen ist der Stand am 31. Dezember 2005 massgebend.
+Für das Vermögen ist der Stand am 31. Dezember 2007 massgebend.
 
-AB über die Steuerveranlagung für die Perioden 2004 und 2005
+AB über die Steuerveranlagung für die Perioden 2006 und 2007
 
 641.421
 
@@ -169,7 +165,6 @@ Fälligkeit und Verfalltag
 Die Fälligkeit der periodisch veranlagten Staats- und Gemeindesteuern
 wird auf den 31. Oktober des Steuerjahres festgesetzt. Vorbehalten bleiben
 die Fälligkeiten für die übrigen Steuern und Bussen.
-
 2
 
 Als Verfalltag für die Berechnung der Ausgleichszinsen im Sinne von
@@ -180,7 +175,7 @@ Verzugszins
 
 Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss
 Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist im
-Kalenderjahr 2005 ein Verzugszins von fünf Prozent in Rechnung gestellt.
+Kalenderjahr 2007 ein Verzugszins von fünf Prozent in Rechnung gestellt.
 Art. 12
 
 Ausgleichszins
@@ -191,11 +186,12 @@ Art. 13
 
 Natürliche Personen
 
-Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit den Formularen, die ihnen durch die kantonale Steuerverwaltung
+Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer
+mit den Formularen, die ihnen durch die kantonale Steuerverwaltung
 zugestellt werden. Wer kein Formular erhält, kann dies bei der kantonalen
 Steuerverwaltung beziehen. Der Antrag ist, sofern Verrechnung mit den
-Staats- und Gemeindesteuern 2005 begehrt wird, zusammen mit der
-Steuererklärung 2004 der kantonalen Steuerverwaltung abzugeben.
+Staats- und Gemeindesteuern 2007 begehrt wird, zusammen mit der
+Steuererklärung 2006 der kantonalen Steuerverwaltung abzugeben.
 Art. 14
 
 Juristische Personen
@@ -209,12 +205,12 @@ Art. 15
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten am 1. Januar 2005 in Kraft.
+Diese Ausführungsbestimmungen treten am 1. Januar 2007 in Kraft.
 
 1
 2
 3
 
-ABl 2004, 1522
+ABl 2006, 1808
 GDB 641.4
 GDB 641.41
