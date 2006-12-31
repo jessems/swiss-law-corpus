@@ -1,27 +1,28 @@
 ---
 jurisdiction: "SO"
 number: "331.11"
-title: "Gesetz über den Vollzug von Freiheitsstrafen und sichernden Massnahmen"
+title: "Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/76903/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/76907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15424"
 format: "pdf"
 ---
 
 331.11
 Gesetz über den Vollzug von
-Freiheitsstrafen und sichernden
-Massnahmen
-Vom 3. März 1991
+Freiheitsstrafen, Ersatzfreiheitsstrafen,
+gemeinnütziger Arbeit, therapeutischen
+Massnahmen und Verwahrung1)
+Vom 3. März 1991 (Stand 1. Januar 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 21, 72 Absatz 1 und 97 der Kantonsverfassung vom
-8. Juni 1986, Artikel 37 Ziffer 3, 374, 376, 379 und 382 bis 391 des Schwei1
+8. Juni 1986, Artikel 37 Ziffer 3, 374, 376, 379 und 382 bis 391 des Schwei2
 zerischen Strafgesetzbuches vom 21. Dezember 1937 ), Artikel 4 und 6 der
 Verordnung (1) zum Schweizerischen Strafgesetzbuch vom 13. November
-2
-1973 ) und Artikel 1 der Verordnung 3 zum Schweizerischen Strafgesetz3
+3
+1973 ) und Artikel 1 der Verordnung 3 zum Schweizerischen Strafgesetz4
 buch vom 16. Dezember 1985 )
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 27. März 1990
@@ -31,23 +32,19 @@ I. Allgemeines
 § 1.
 1. Geltungsbereich
 1
-Dieses Gesetz regelt den Vollzug von Freiheitsstrafen und sichernden
-4
-Massnahmen nach dem Schweizerischen Strafgesetzbuch ).
+Dieses Gesetz regelt den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung nach dem Schweizerischen Strafgesetzbuch (StGB) vom 21. Dezember
+5 6
+1937 ). )
 2
-Andere Bestimmungen, insbesondere über den Vollzug der Untersu5
-6
+Andere Bestimmungen, insbesondere über den Vollzug der Untersu7
+8
 chungshaft ) und der fürsorgerischen Freiheitsentziehung ) bleiben vorbehalten.
 § 2.
 2. Konkordat
 Die Bestimmungen des Konkordates über den Vollzug von Strafen und
 Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht
-7
+9
 der Kantone der Nordwest- und Innerschweiz vom 4. März 1959 ) (nachfolgend Konkordat genannt) bleiben vorbehalten.
-2
-Der Kanton Solothurn kann mit Kantonen der andern Strafvollzugskonkordate zusammenarbeiten.
-3
-Der Regierungsrat ist zum Abschluss von Konkordaten ermächtigt.
 1
 
 ________________
@@ -62,17 +59,23 @@ ________________
 )
 6
 )
+7
+)
+8
+)
 2
 3
 
-7
+9
 
 )
 
+Titel Fassung vom 13. Dezember 2006.
 SR 311.01.
 SR 311.01.
 SR 311.03.
-SR 311.0.
+SR 311.0 (in der Fassung vom 13. Dezember 2002, BBl 2002, 8240).
+§ 1 Absatz 1 Fassung vom 13. Dezember 2006.
 Strafprozessordnung vom 7. Juni 1970; BGS 321.1.
 Einführungsgesetz zur fürsorgerischen Freiheitsentziehung vom 2. Dezember
 1984; BGS 212.233.12.
@@ -81,14 +84,32 @@ BGS 333.111.
 1
 
 331.11
-§ 3.
-3. Organe
-Der Vollzug der Freiheitsstrafen und der sichernden Massnahmen obliegt
-folgenden Instanzen:
+2
+
+Der Kanton Solothurn kann mit Kantonen der andern Strafvollzugskonkordate zusammenarbeiten.
+3
+Der Regierungsrat ist zum Abschluss von Konkordaten ermächtigt.
+bis 1
+
+§ 2 . ) Ausbildung des Personals
 1
-a) dem Polizei-Departement );
-b) der Abteilung Straf- und Massnahmenvollzug;
-c) den Verwaltungen der Strafanstalt Oberschöngrün und der Untersuchungs- und Bezirksgefängnisse;
+Die Ausbildung des Personals für die Vollzugsinstitutionen nach diesem
+Gesetz erfolgt am Schweizerischen Ausbildungszentrum für das Strafvollzugspersonal/SAZ in Fribourg.
+2
+Der Regierungsrat ist ermächtigt, entsprechende Vereinbarungen abzuschliessen.
+3
+Die Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und direktoren/KKJPD legt den interkantonalen Verteilschlüssel der Ausbildungskosten am SAZ und damit den auf den Kanton Solothurn entfallenden Anteil fest. Der Kantonsbeitrag unterliegt der Genehmigung durch
+den Regierungsrat.
+2
+
+§ 3. ) 3. Organe
+Der Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger
+Arbeit, therapeutischen Massnahmen und Verwahrung obliegt folgenden
+Instanzen:
+a) dem Departement;
+b) dem Amt für öffentliche Sicherheit (Abteilung Straf- und Massnahmenvollzug/Strafregister);
+c) den Verwaltungen der Anstalten des Straf- und Massnahmenvollzuges
+und der Untersuchungs- und Bezirksgefängnisse;
 d) der Jugendanwaltschaft.
 
 II. Vollzugseinrichtungen
@@ -100,29 +121,64 @@ a) Bestand
 Die Strafanstalt Oberschöngrün dient zum Vollzug von Freiheitsstrafen
 im Rahmen des Konkordats.
 2
-Die Untersuchungs- und Bezirksgefängnisse dienen zum Vollzug von
-Haftstrafen und kurzen Gefängnisstrafen.
+Die Untersuchungs- und Bezirksgefängnisse dienen dem Vollzug von
 3
-Massnahmen nach Artikel 43 des Schweizerischen Strafgesetzbuches
-können in der Anstalt Schachen oder in der kantonalen psychiatrischen
-2
-Klinik vollzogen werden. )
+Ersatzfreiheitsstrafen und kurzen Freiheitsstrafen. )
+3
+Massnahmen nach Artikel 59 und 64 StGB können in der Anstalt Scha4
+chen oder in der kantonalen psychiatrischen Klinik vollzogen werden. )
 4
-Massnahmen nach Artikel 44 des Schweizerischen Strafgesetzbuches
-können in der Anstalt Schachen vollzogen werden.
+Massnahmen nach Artikel 60 StGB können in der Anstalt Schachen oder
 5
-Während der Halbfreiheit kann die Strafe in privaten Heimen vollzogen
-werden.
+in der kantonalen psychiatrischen Klinik vollzogen werden. )
+5
+Während des Arbeits- und Wohnexternats gemäss Artikel 77a StGB kann
+6
+die Strafe in privaten Institutionen vollzogen werden. )
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+6
+)
+2
+
+2
+
+bis
+
+§ 2 eingefügt am 13. Dezember 2006.
+§ 3 Fassung vom 13. Dezember 2006.
+§ 4 Absatz 2 Fassung vom 13. Dezember 2006.
+§ 4 Absatz 3 Fassung vom 13. Dezember 2006.
+§ 4 Absatz 4 Fassung vom 13. Dezember 2006.
+§ 4 Absatz 5 Fassung vom 13. Dezember 2006.
+
+331.11
+6
+
+Die Halbgefangenschaft kann in privaten Institutionen vollzogen wer1
+den. )
 § 5.
 b) Anforderungen
 Die Vollzugseinrichtungen sind baulich, betrieblich und personell so auszugestalten, dass sie die ihnen zugewiesenen Aufgaben erfüllen können.
 § 6.
 c) Leitung
-1
-Die Strafanstalt Oberschöngrün wird von einem Direktor und die Untersuchungsgefängnisse Olten und Solothurn werden von je einem Verwalter
-geleitet.
+Die Strafanstalt Oberschöngrün und die Anstalt Schachen werden von
+einem Direktor, die Untersuchungsgefängnisse Olten und Solothurn von
+2
+einem Verwalter geleitet. )
 2
 Ihnen stehen alle Entscheidbefugnisse zu, soweit sie nicht andern Organen übertragen sind.
+1
+
 § 7.
 2. Ausserkantonale Anstalten
 1
@@ -133,37 +189,59 @@ ausserhalb des Konkordats.
 3
 Die Versetzung aus wichtigen Gründen bleibt vorbehalten.
 
+III. Anordnung des Vollzugs
+§ 8.
+1. Verfahren
+1
+3
+Das Amt für öffentliche Sicherheit ) verfügt gestützt auf das Strafurteil
+den Antritt der Strafe oder der Massnahme.
+2
+4
+Es ) bestimmt die Vollzugsform und die geeignete Anstalt, in welche die
+verurteilte Person eingewiesen wird.
+3
+Der vorzeitige Antritt des Straf- oder Massnahmenvollzuges richtet sich
+5
+nach den Bestimmungen der Strafprozessordnung vom 7. Juni 1970 ).
+4
+Bei Nichtantritt zum Vollzug oder bei Entweichung veranlasst das Amt
+die polizeiliche Anhaltung, und bei Personen mit unbekanntem Aufenthalt
+die Ausschreibung gemäss Verordnung über das automatisierte Fahn6 7
+dungssystem vom 19. Juni 1995/RIPOL ). )
+§ 9.
+2. Zuständigkeit des Jugendanwalts
+Bei Strafen und Massnahmen an Kindern und Jugendlichen, ausgenommen
+Bussen, ist der Jugendanwalt im Sinne von § 8 zuständig.
+
 ________________
 1
 
 )
 )
-
+)
+4
+)
+5
+)
+6
+)
+7
+)
 2
+3
 
-2
+§ 4 Absatz 6 angefügt am 13. Dezember 2006.
+§ 6 Absatz 1 Fassung vom 13. Dezember 2006.
+Bezeichnung Fassung vom 13. Dezember 2006.
+Fassung vom 13. Dezember 2006.
+BGS 321.1.
+SR 172.213.61.
+§ 8 Absatz 4 Fassung vom 13. Dezember 2006.
 
-heute Departement des Innern.
-§ 4 Absatz 3 Fassung vom 13. November 2002.
+3
 
 331.11
-III. Anordnung des Vollzugs
-§ 8.
-1. Verfahren
-1
-Die Abteilung Straf- und Massnahmenvollzug verfügt gestützt auf das
-Strafurteil den Antritt der Strafe oder der Massnahme.
-2
-Sie bestimmt die Vollzugsform und die geeignete Anstalt, in welche die
-verurteilte Person eingewiesen wird.
-3
-Der vorzeitige Antritt des Straf- oder Massnahmenvollzuges richtet sich
-1
-nach den Bestimmungen der Strafprozessordnung vom 7. Juni 1970 ).
-§ 9.
-2. Zuständigkeit des Jugendanwalts
-Bei Strafen und Massnahmen an Kindern und Jugendlichen, ausgenommen
-Bussen, ist der Jugendanwalt im Sinne von § 8 zuständig.
 § 10. 3. Besondere Vollzugsformen
 1
 Freiheitsstrafen, die tageweise oder in der Form der Halbgefangenschaft
@@ -173,12 +251,14 @@ vollziehen.
 Der Regierungsrat regelt die Einzelheiten.
 § 11. 4. Verschiebung und Unterbruch des Vollzugs
 1
-Die Abteilung Straf- und Massnahmenvollzug verschiebt oder unterbricht
-den Vollzug, wenn er wegen Krankheit der verurteilten Person für sie mit
-einer Gefahr verbunden wäre.
+1
+Das Amt für öffentliche Sicherheit ) verschiebt oder unterbricht den
+Vollzug, wenn er wegen Krankheit der verurteilten Person für sie mit einer
+Gefahr verbunden wäre.
 2
-Die Abteilung Straf- und Massnahmenvollzug kann den Vollzug auch aus
-andern wichtigen Gründen verschieben oder unterbrechen.
+2
+Das Amt für öffentliche Sicherheit ) kann den Vollzug auch aus andern
+wichtigen Gründen verschieben oder unterbrechen.
 
 IV. Zielsetzung des Vollzugs
 § 12. 1. Vollzugsziel
@@ -201,22 +281,26 @@ Beschränkungen müssen in einem angemessenen Verhältnis zu ihrem
 Zweck stehen.
 3
 Schädlichen Folgen des Freiheitsentzuges ist entgegenzuwirken.
-________________
-1
-
-)
-
-BGS 321.1.
-
-3
-
-331.11
 § 14. 3. Stufenweiser Vollzug
 1
 Den Verurteilten können bei längeren Freiheitsstrafen stufenweise Erleichterungen gewährt und mehr Verantwortung übertragen werden.
 2
 Der Regierungsrat regelt die Einzelheiten.
 
+________________
+1
+
+)
+)
+
+2
+
+4
+
+Bezeichnung Fassung vom 13. Dezember 2006.
+Bezeichnung Fassung vom 13. Dezember 2006.
+
+331.11
 V. Rechte und Pflichten der Insassen
 § 15. 1. Allgemein
 1
@@ -237,8 +321,8 @@ Für Insassen, die sich voraussichtlich länger als ein Jahr in der Strafanstalt
 Oberschöngrün aufhalten, erstellt die Verwaltung einen Vollzugsplan.
 § 16. 2. Hausordnungen
 1
-Das Polizei-Departement ) erlässt die Hausordnungen, soweit es sich nicht
-um Privatanstalten handelt.
+Das Departement ) erlässt die Hausordnungen, soweit es sich nicht um
+Privatanstalten handelt.
 § 17.
 
 3. Einzelne Rechte
@@ -260,23 +344,23 @@ Sie haben das Recht, mit dem Seelsorger zu sprechen.
 § 20. d) Unterkunft
 1
 Insassen der Strafanstalt Oberschöngrün verbringen die Ruhezeit in Einzelzellen.
-________________
-1
-
-)
-
-4
-
-heute Departement des Innern.
-
-331.11
 2
-
 Insassen der Untersuchungs- und Bezirksgefängnisse halten sich in der
 Regel in einer Einzelzelle auf. Die Hausordnung regelt die Ausnahmen.
 3
 Die Hausordnung bestimmt, in welchem Umfang die Insassen ihre Unterkunft selbst einrichten und welche persönlichen Gegenstände sie bei sich
 behalten dürfen.
+
+________________
+1
+
+)
+
+Bezeichnung Fassung vom 13. Dezember 2006.
+
+5
+
+331.11
 § 21. e) Arbeitsplatz
 1
 Die Arbeitszuteilung richtet sich nach den Fähigkeiten und Neigungen
@@ -316,13 +400,10 @@ Freizeitgestaltung.
 
 4. Kontakte mit der Aussenwelt
 a) Grundsatz
+1
 Die Beziehungen der Insassen zur Aussenwelt sind zu fördern, soweit es
 sich um aufbauende Kontakte handelt.
-1
-
-5
-
-331.11
+2
 Die Kontakte können beschränkt werden, wenn sie den Anstaltsbetrieb
 stören, die Insassen negativ beeinflussen oder wenn sie missbraucht werden.
 § 29.
@@ -331,6 +412,10 @@ b) Urlaub,
 Ausgang
 Die Strafanstalt Oberschöngrün bewilligt im Rahmen der Richtlinien des
 Konkordats Urlaub und Ausgang.
+
+6
+
+331.11
 § 30. c) Besuche
 Im Rahmen der Hausordnung dürfen die Insassen Besuche empfangen.
 § 31. d) Telefongespräche
@@ -367,35 +452,42 @@ Gehilfenschaft und Anstiftung zu Disziplinarvergehen können ebenfalls
 disziplinarisch bestraft werden.
 3
 Die strafrechtliche Verfolgung bleibt vorbehalten.
-
-6
-
-331.11
 § 35. 3. Verfahren
+1
 Der Sachverhalt ist abzuklären und schriftlich festzuhalten.
 2
 Der Insasse ist anzuhören.
 3
 Der Disziplinarentscheid wird dem Insassen schriftlich und mit einer
 Rechtsmittelbelehrung eröffnet.
-1
-
 § 36. 4. Disziplinarstrafen
 1
-Disziplinarstrafen sind:
-a) schriftlicher Verweis;
-b) Auferlegung von Beschränkungen bei Kontakten mit der Aussenwelt,
-bei der externen Arbeit und in der Freizeitgestaltung;
-c) Einschliessung bis zu 10 Tagen;
-d) Arrest bis zu 10 Tagen.
+Die Disziplinarstrafen richten sich nach Artikel 91 StGB. Unter Vorbehalt
+1
+einer konkordatlichen Regelung beträgt der Arrest höchstens zehn Tage. )
+________________
+1
+
+)
+
+§ 36 Absatz 1 Fassung vom 13. Dezember 2006.
+
+7
+
+331.11
 2
-Disziplinarstrafen nach literae c und d können bedingt auf eine Probezeit
-von höchstens 6 Monaten oder unbedingt ausgesprochen werden.
+
+Disziplinarstrafen nach Artikel 91 Absatz 2 Buchstabe d StGB können
+bedingt auf eine Probezeit von höchstens sechs Monaten oder unbedingt
+1
+ausgesprochen werden. )
 3
 Von einer Disziplinarstrafe kann abgesehen werden, wenn eine Rüge
 oder eine intensivere Betreuung des Insassen genügt.
 4
-Halbgefangene können disziplinarisch in den ordentlichen Vollzug versetzt werden.
+2
+Halbgefangene können disziplinarisch in den Normalvollzug ) versetzt
+werden.
 § 37. 5. Kontrollen
 Bei Verdacht auf strafbares Verhalten oder Disziplinarvergehen kann die
 Verwaltung Kontrollen, Durchsuchungen oder Urinproben anordnen.
@@ -403,35 +495,25 @@ Verwaltung Kontrollen, Durchsuchungen oder Urinproben anordnen.
 VII. Aufsicht
 § 38. 1. Allgemein
 Der Regierungsrat beaufsichtigt den Straf- und Massnahmenvollzug.
-§ 39. 2. Aufsichtskommission
-1
+3
+
+§ 39. ) Kommissionen
 Der Regierungsrat wählt eine Aufsichtskommission für die Anstalten des
-Straf- und Massnahmenvollzugs.
-2
-Der Direktor der Strafanstalt Oberschöngrün und ein Vertreter des Poli1
-zei-Departementes ) nehmen an den Sitzungen mit beratender Stimme
-teil.
+Straf- und Massnahmenvollzuges und eine Kommission zur Beurteilung
+der Gemeingefährlichkeit nach Artikel 62 d Absatz 2, Artikel 64 b Absatz 2
+und Artikel 75 a Absatz 1 StGB.
 
-________________
-1
-
-)
-
-heute Departement des Innern.
-
-7
-
-331.11
 VIII. Schlussbestimmungen
 § 40. 1. Rechtsmittel
 1
 Gegen Verfügungen einer Anstaltsverwaltung und gegen Verfügungen
-der Abteilung Straf- und Massnahmenvollzug kann innert 10 Tagen beim
-1
-Polizei-Departement ) Beschwerde eingereicht werden.
+4
+des Amtes für öffentliche Sicherheit ) kann innert 10 Tagen beim Depar5
+tement ) Beschwerde eingereicht werden.
 2
 Gegen Verfügungen des Jugendanwalts kann innert 10 Tagen bei der
-Jugendgerichtskammer des Obergerichts Beschwerde eingereicht werden.
+6
+Beschwerdekammer ) des Obergerichts Beschwerde eingereicht werden.
 § 41. 2. Kosten
 1
 Die Übernahme der Kosten des Straf- und Massnahmenvollzugs richtet
@@ -439,23 +521,50 @@ sich nach dem Konkordat.
 2
 Der Regierungsrat regelt die innerkantonale Übernahme der Kosten des
 Vollzugs.
-§ 42. 3. Förderung
+
+________________
 1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+8
+
+§ 36 Absatz 2 Fassung vom 13. Dezember 2006.
+Bezeichnung Fassung vom 13. Dezember 2006.
+§ 39 Fassung vom 13. Dezember 2006.
+Bezeichnung Fassung vom 13. Dezember 2006.
+Bezeichnung Fassung vom 13. Dezember 2006.
+Bezeichnung Fassung vom 13. Dezember 2006.
+
+331.11
+§ 42. 3. Förderung
 Der Regierungsrat fördert die Weiterentwicklung des Straf- und Massnahmenvollzugs.
 2
 Er kann mit Privatanstalten Vereinbarungen treffen.
 3
-Er kann mit der Zustimmung des Bundesrates abweichende Vollzugsforbis
-men im Sinne von Artikel 397 Absatz 4 StGB beschliessen.
+1
+... )
+1
+
 § 43. 4. Vollzugsrecht
 Der Regierungsrat erlässt die Vollzugsbestimmungen.
 2
-Er erlässt eine Verordnung über die Organisation der Schutzaufsicht und
-ermöglicht die durchgehende Betreuung.
+2
+... )
 1
 
 § 44. 5. Änderung der Strafprozessordnung
-1
+3
 Die Strafprozessordnung (StPO) vom 7. Juni 1970 ) wird wie folgt geändert:
 § 220 lautet neu:
 Der Vollzug von Freiheitsstrafen und sichernden Massnahmen richtet sich
@@ -468,37 +577,16 @@ b) durch wen und wie über Gegenstände zu verfügen ist, die nicht mehr
 aufzubewahren sind, dem Berechtigten nicht mehr zurückerstattet
 werden können und über deren Verwendung oder Vernichtung nicht
 gerichtlich entschieden wurde.
-
-________________
-1
-
-)
-
-8
-
-GS 85, 73 (BGS 321.1).
-
-331.11
 § 45. 6. Aufhebung bisherigen Rechts
 Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind
 aufgehoben.
 2
 Insbesondere sind aufgehoben:
-a) § 39 Ziffern 1, 3, 4, 6, 8, 9, 10 und 11, § 40 Absatz 4 und § 43 des Gesetzes über das kantonale Strafrecht und die Einführung des Schweizeri1
+a) § 39 Ziffern 1, 3, 4, 6, 8, 9, 10 und 11, § 40 Absatz 4 und § 43 des Gesetzes über das kantonale Strafrecht und die Einführung des Schweizeri4
 schen Strafgesetzbuches vom 14. September 1941 );
-2
+5
 b) § 164 der Strafprozessordnung vom 7. Juni 1970 ).
 1
-
-§ 46. 7. Inkrafttreten
-1
-Dieses Gesetz unterliegt dem obligatorischen Referendum.
-2
-Der Regierungsrat bestimmt das Inkrafttreten.
-3
-
-Inkrafttreten am 1. März 1992. )
-Publiziert im Amtsblatt vom 6. Februar 1992
 
 ________________
 1
@@ -506,13 +594,39 @@ ________________
 )
 )
 )
-
+4
+)
+5
+)
 2
 3
 
+§ 42 Absatz 3 aufgehoben am 13. Dezember 2006.
+§ 43 Absatz 2 aufgehoben am 13. Dezember 2006.
+GS 85, 73 (BGS 321.1).
 GS 75, 300 (BGS 311.1).
 GS 85, 73 (BGS 321.1).
-Inkrafttreten der Änderungen vom:
-- 13. November 2002 am 1. Januar 2003.
 
 9
+
+331.11
+§ 46. 7. Inkrafttreten
+1
+Dieses Gesetz unterliegt dem obligatorischen Referendum.
+2
+Der Regierungsrat bestimmt das Inkrafttreten.
+1
+
+Inkrafttreten am 1. März 1992. )
+Publiziert im Amtsblatt vom 6. Februar 1992.
+
+________________
+1
+
+)
+
+10
+
+Inkrafttreten der Änderungen vom:
+- 13. November 2002 am 1. Januar 2003:
+- 13. Dezember 2006 am 1. Januar 2007.
