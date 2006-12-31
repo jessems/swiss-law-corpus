@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.200"
 title: "Gesetz über Mutterschaftsbeiträge"
 lang: "it"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/44242/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44243/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8218"
 format: "pdf"
 ---
@@ -170,11 +170,11 @@ inoltrare la necessaria documentazione. Le persone cui è affidata l'esecuzione 
 segreto professionale.
 Art.
 
-13
+13 3
 
 Rimedi legali
 
-Le disposizioni emanate in base alla presente legge possono essere impugnate entro 20 giorni dal recapito con ricorso
+Le disposizioni emanate in base alla presente legge possono essere impugnate entro 30 giorni dal recapito con ricorso
 al Tribunale amministrativo.
 Art.
 
@@ -182,14 +182,14 @@ Art.
 
 Esecuzione
 
-Il Governo è competente per l'esecuzione della presente legge ed emana le necessarie disposizioni di attuazione. 3
+Il Governo è competente per l'esecuzione della presente legge ed emana le necessarie disposizioni di attuazione. 4
 Art.
 
 15
 
 Entrata in vigore
 
-Il Governo stabilisce la data dell'entrata in vigore 4 della presente legge.
+Il Governo stabilisce la data dell'entrata in vigore 5 della presente legge.
 Note finali
 1
 
@@ -201,8 +201,13 @@ Abrogazione giusta art. 21° della legge sull'assicurazione malattie e la riduzi
 
 3
 
-CSC 548.210
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3412; entrato in vigore il 1° gen.
+2007
 
 4
+
+CSC 548.210
+
+5
 
 Dichiarata in vigore per il 1o gen. 1992 con DG 17 dic. 1991

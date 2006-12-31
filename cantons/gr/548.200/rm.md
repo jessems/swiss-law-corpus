@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.200"
 title: "Gesetz über Mutterschaftsbeiträge"
 lang: "rm"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/44242/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44243/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8218"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Art.
 
 Dretg da prestaziuns
 
-Il dretg da prestaziuns è dà, sche
+Il dretg da prestaziuns è dà, sche:
 a)
 
 ils bains necessaris per viver na vegnan betg cuvrids da las entradas imputablas,
@@ -169,26 +169,26 @@ questa lescha e d'inoltrar ils documents necessaris. Las persunas ch'èn incumbe
 lescha èn suttamessas a l'obligaziun da mantegnair discreziun en quai che concerna lur percepziuns.
 Art.
 
-13
+13 3
 
 Meds legals
 
-Disposiziuns ch'èn vegnidas relaschadas sin basa da questa lescha pon vegnir contestadas cun recurs tar la dretgira
-administrativa, e quai entaifer 20 dis dapi la consegna.
+Cunter disposiziuns ch'èn vegnidas relaschadas sin basa da questa lescha po vegnir fatg recurs tar la dretgira
+administrativa, e quai entaifer 30 dis dapi la consegna.
 Art.
 
 14
 
 Execuziun
 
-La regenza è cumpetenta per l'execuziun e relascha las disposiziuns executivas necessarias 3 .
+La regenza è cumpetenta per l'execuziun e relascha las disposiziuns executivas necessarias 4 .
 Art.
 
 15
 
 Entrada en vigur
 
-La regenza fixescha il termin da l'entrada en vigur 4 da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur 5 da questa lescha.
 annotaziun finala
 1
 
@@ -200,8 +200,13 @@ abolì tenor l'art. 21a da la lescha davart l'assicuranza da malsauns e la reduc
 
 3
 
-DG 548.210
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3318; entrà en vigur il
+1. da schaner 2007
 
 4
+
+DG 548.210
+
+5
 
 messa en vigur cun CR dals 17 da december 1991 per il 1. da schaner 1992

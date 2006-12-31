@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.200"
 title: "Gesetz über Mutterschaftsbeiträge"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/44242/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8218"
 format: "pdf"
 ---
@@ -80,7 +80,7 @@ Hypothekarzinsen höchstens bis zur Höhe des Liegenschaftsertrages.
 
 c)
 
-.... 2
+... 2
 
 Art.
 
@@ -166,11 +166,11 @@ Auskünfte zu erteilen und die notwendigen Unterlagen einzureichen. Die mit dem 
 Personen unterliegen bezüglich ihren Wahrnehmungen der Schweigepflicht.
 Art.
 
-13
+13 3
 
 Rechtsmittel
 
-Gegen die gestützt auf dieses Gesetz ergangenen Verfügungen kann innert 20 Tagen seit Zustellung Rekurs beim
+Gegen die gestützt auf dieses Gesetz ergangenen Verfügungen kann innert 30 Tagen seit Zustellung Beschwerde beim
 Verwaltungsgericht eingereicht werden.
 Art.
 
@@ -178,14 +178,14 @@ Art.
 
 Vollzug
 
-Die Regierung ist für den Vollzug zuständig und erlässt die erforderlichen Ausführungsbestimmungen. 3
+Die Regierung ist für den Vollzug zuständig und erlässt die erforderlichen Ausführungsbestimmungen. 4
 Art.
 
 15
 
 Inkrafttreten
 
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 4 dieses Gesetzes.
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 5 dieses Gesetzes.
 Endnoten
 1
 
@@ -197,8 +197,13 @@ Aufhebung gemäss Art. 21a des Gesetzes über die Krankenversicherung und die Pr
 
 3
 
-BR 548.210
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3318, am 1. Januar 2007
+in Kraft getreten.
 
 4
+
+BR 548.210
+
+5
 
 Mit RB vom 17. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt
