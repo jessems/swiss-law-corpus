@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/800_800_800"
 title: "Ordinanza del 20 aprile 1988 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE)"
 short: "OITE"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/800_800_800/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-800_800_800-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/800_800_800/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-800_800_800-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e l’esportazione di animali e prodotti animali
 916.443.11
 
 (OITE)
-del 20 aprile 1988 (Stato 13 dicembre 2005)
+del 20 aprile 1988 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 10 della legge federale del 9 marzo 19781 sulla protezione degli
@@ -37,14 +37,6 @@ europea e la Confederazione Svizzera sul commercio di prodotti agricoli (di segu
 Accordo),10
 ordina:
 
-Capitolo 1: Disposizioni generali
-Sezione 1: Campo d’applicazione e definizioni
-Art. 1
-
-Campo d’applicazione
-
-La presente ordinanza si applica all’importazione, al transito e all’esportazione degli
-animali e delle merci seguenti, al confine doganale e territoriale:
 RU 1988 800
 1
 RS 455
@@ -62,7 +54,8 @@ RS 812.21
 7
 RS 611.010
 8
-RS 0.452
+[RU 1970 1211, 1990 97 art. 1 -3. RU 2006 1857 art. 37]. Vedi ora la Conv. del
+6 nov. 2003 (RS 0.452).
 9
 RS 0.916.026.81
 10
@@ -73,6 +66,17 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 
 916.443.11
 
+Agricoltura
+
+Capitolo 1: Disposizioni generali
+Sezione 1: Campo d’applicazione e definizioni
+Art. 1
+
+Campo d’applicazione
+
+La presente ordinanza si applica all’importazione, al transito e all’esportazione degli
+animali e delle merci seguenti, al confine doganale e territoriale:
+
 11
 12
 13
@@ -80,8 +84,6 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 15
 
 2
-
-Agricoltura
 
 1.
 
@@ -113,8 +115,6 @@ d. prodotti animali da foraggiamento;
 e. merci d’origine animale non destinate al foraggiamento;
 f. prodotti immunobiologici;
 g. materiale infettivo patogeno per gli animali;
-h. sostanze e oggetti che possono essere portatori di agenti epizootici,
-come altre derrate alimentari d’origine animale, rifiuti di derrate alimentari destinati al foraggiamento, fieno, paglia, materiale d’imballaggio e ingrassi d’origine animale.
 
 Introdotta dall’art. 314 n. 2 dell’O del 27 giu. 1995 sulle epizoozie, in vigore dal
 1° set. 1995 (RS 916.401).
@@ -128,10 +128,14 @@ Nuovo termine giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu.
 
 Importazione, transito ed esportazione di animali e prodotti animali
 
+h.
+
 Art. 2
 
 916.443.11
 
+sostanze e oggetti che possono essere portatori di agenti epizootici,
+come altre derrate alimentari d’origine animale, rifiuti di derrate alimentari destinati al foraggiamento, fieno, paglia, materiale d’imballaggio e ingrassi d’origine animale.
 Definizioni
 
 Nella presente ordinanza sono adoperate le seguenti abbreviazioni:
@@ -143,9 +147,7 @@ b.
 
 Animali: animali vivi;
 
-c.16
-
-Selvaggina: carne di animali elencati nell’articolo 4 capoverso 2 lettera c
+c.16 Selvaggina: carne di animali elencati nell’articolo 4 capoverso 2 lettera c
 dell’ordinanza del 23 novembre 200517 sulle derrate alimentari e gli oggetti
 d’uso.
 
@@ -190,25 +192,23 @@ dei dati che assicura la connessione con il sistema informatizzato di collegamen
 le autorità veterinarie della Comunità europea e della Norvegia. Hanno accesso al
 sistema: l’Ufficio federale, i veterinari cantonali, i veterinari di confine, i veterinari
 di controllo delle esportazioni e i veterinari ufficiali. Il sistema informa in merito alla
-provenienza, al luogo di destinazione, al contrassegno e allo status sanitario di
-animali e prodotti animali.18
 
 16
 17
-18
 
 Nuovo testo giusta il n. II 4 dell’all. all’O del 23 nov. 2005 concernente la macellazione e
 il controllo delle carni, in vigore dal 1° gen. 2006 ( RS 817.190).
 RS 817.02
-Introdotto dal n. I dell’O dell’8 mar. 2002 (RU 2002 1411). Nuovo testo giusta il n. I
-dell’O del 23 giu. 2004 (RU 2004 3113).
 
 3
 
 916.443.11
-Art. 4
 
 Agricoltura
+
+provenienza, al luogo di destinazione, al contrassegno e allo status sanitario di
+animali e prodotti animali.18
+Art. 4
 
 Servizio veterinario di confine
 
@@ -268,6 +268,23 @@ l’esportazione di animali.
 
 per le loro prestazioni di cui al capoverso 2 lettere a e b. L’Ufficio federale fattura
 tali indennità alle aziende d’esportazione.
+
+18
+19
+20
+
+4
+
+Introdotto dal n. I dell’O dell’8 mar. 2002 (RU 2002 1411). Nuovo testo giusta il n. I
+dell’O del 23 giu. 2004 (RU 2004 3113).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1411).
+RS 916.401
+
+Importazione, transito ed esportazione di animali e prodotti animali
+
+916.443.11
+
 4 I veterinari di controllo delle esportazioni fatturano ai detentori degli animali le
 
 prestazioni di cui al capoverso 2 lettera c secondo le tariffe dell’ordinanza del
@@ -275,21 +292,6 @@ prestazioni di cui al capoverso 2 lettera c secondo le tariffe dell’ordinanza 
 5 I veterinari ufficiali di cui all’articolo 302 dell’ordinanza del 27 giugno 1995 sulle
 
 epizoozie sono responsabili del controllo degli animali importati.
-19
-20
-21
-
-4
-
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1411).
-RS 916.401
-RS 916.472
-
-Importazione, transito ed esportazione di animali e prodotti animali
-
-916.443.11
-
 6 I veterinari di controllo delle esportazioni e i veterinari ufficiali sono tenuti a fre-
 
 quentare regolarmente i corsi di formazione e di perfezionamento.
@@ -330,7 +332,17 @@ Obbligo di informare per l’Amministrazione delle dogane
 L’Amministrazione delle dogane fornisce all’Ufficio federale, a domanda di
 quest’ultimo informazioni riguardo al fatti importanti per l’esecuzione della presente
 ordinanza, gli consente di esaminare gli atti e gli comunica indicazioni su l’importazione, il transito e l’esportazione di animali e merci.
+
+21
+
+RS 916.472
+
+5
+
+916.443.11
 Art. 8
+
+Agricoltura
 
 Cantoni
 
@@ -341,17 +353,8 @@ dagli organi doganali, il Cantone in cui si trovano o a cui sono destinati gli a
 le merci fornisce l’assistenza necessaria. 22
 2 Ove sussistano dubbi riguardo alla competenza, l’Ufficio federale decide dopo aver
 sentito l’autorità d’esecuzione dei Cantoni interessati.
-22
 
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1411).
-
-5
-
-916.443.11
 Art. 9
-
-Agricoltura
 
 Cooperazione di altri servizi
 
@@ -396,6 +399,18 @@ sono prodotte le autorizzazioni prescritte da altre disposizioni federali,
 segnatamente dalla legislazione sull’agricoltura.
 
 2 La validità dell’autorizzazione è limitata.
+
+22
+
+6
+
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1411).
+
+Importazione, transito ed esportazione di animali e prodotti animali
+
+916.443.11
+
 3 L’Ufficio federale decide quale malattia contagiosa o maligna va presa in conside-
 
 razione per la valutazione della situazione epizootica.
@@ -405,14 +420,7 @@ Agevolazioni
 
 L’Ufficio federale può accordare agevolazioni per l’importazione, il transito o
 l’esportazione se le condizioni sono particolarmente favorevoli e se non vi si oppongono motivi di protezione degli animali o di polizia delle epizoozie. È salvo l’articolo 42.
-
-6
-
-Importazione, transito ed esportazione di animali e prodotti animali
-
 Art. 13
-
-916.443.11
 
 Certificati
 
@@ -472,7 +480,12 @@ deve provvedere affinché gli invii esaminati siano reimballati e ricaricati.
 all’obbligo della denunzia mette gratuitamente a disposizione i mezzi ausiliari
 necessari per la visita.
 
+7
+
+916.443.11
 Art. 16
+
+Agricoltura
 
 Visita veterinaria di confine
 
@@ -484,16 +497,6 @@ visita veterinaria di confine prima dello sdoganamento.
 2 Gli organi del servizio veterinario di confine accettano gli invii alla visita se sono
 
 prodotti le autorizzazioni e i certificati richiesti.
-23
-
-RS 453
-
-7
-
-916.443.11
-
-Agricoltura
-
 3 La visita veterinaria di confine comprende il controllo delle autorizzazioni e dei
 
 certificati nonché:
@@ -540,27 +543,26 @@ Carte di passo
 
 all’esportazione, compila una carta di passo o un attestato equivalente. La carta di
 passo e l’attestato non sono necessari per l’immagazzinamento in un deposito doganale.
+
+23
+24
+
+8
+
+RS 453
+[RU 1984 679, 1995 1668, 1996 208 art. 2 lett. m. RU 2005 5451 all. n. I 11]
+
+Importazione, transito ed esportazione di animali e prodotti animali
+
+916.443.11
+
 2 La carta di passo o l’attestato per l’importazione e il transito autorizza il trasporto
 
 diretto di animali e di merci dall’ufficio doganale di entrata al luogo di destinazione
 nel Paese o all’ufficio doganale d’uscita. Esso serve da documento giustificativo nei
 confronti degli organi federali, cantonali e comunali di polizia delle epizoozie, di
 polizia degli alimenti come anche di protezione degli animali.25
-
-24
-25
-
-8
-
-RS 817.94
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1411).
-
-Importazione, transito ed esportazione di animali e prodotti animali
-
 Art. 19
-
-916.443.11
 
 Contestazione di invii
 
@@ -617,13 +619,24 @@ depositate in un magazzino doganale.
 4 Esse possono essere ripresentate alla visita veterinaria di confine se è stata elimi-
 
 nata la causa che ha provocato il rifiuto.
+
+25
+26
+
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1411).
+RS 631.0
+
+9
+
+916.443.11
 Art. 22
+
+Agricoltura
 
 Sequestro
 
 1 Il veterinario di confine sequestra:
-
-26
 
 a.
 
@@ -633,14 +646,6 @@ b.
 
 gli animali il cui trasporto è divenuto impossibile per motivi di protezione
 degli animali;
-
-RS 631.0
-
-9
-
-916.443.11
-
-Agricoltura
 
 c.
 
@@ -743,29 +748,30 @@ d.
 
 crostacei marini, molluschi ed echinodermi destinati all’alimentazione;
 
-e.
+e.31
 
-i pesci d’acquario e i pesci da tenere in biotopi da giardino che non figurano
-nell’allegato 3 dell’ordinanza del 24 novembre 199331 concernente la legge
+i pesci d’acquario e i pesci da tenere in stagni da giardino che non figurano
+nell’allegato 3 dell’ordinanza del 24 novembre 199332 concernente la legge
 federale sulla pesca;
 
 f.
 
 conigli domestici in invii di al massimo quattro animali provenienti da Paesi
-che non sono quelli della Comunità europea o la Norvegia.32
+che non sono quelli della Comunità europea o la Norvegia.33
 
 2 L’Ufficio federale sottopone, per rapporto e preavviso, la domanda d’importazione
 
 al veterinario cantonale competente nel luogo di destinazione, se è prescritta una
 quarantena o un’autorizzazione per la detenzione di animali secondo la legislazione
 sulla protezione degli animali. In tutti gli altri casi, l’autorizzazione è trasmessa, per
-conoscenza, al veterinario cantonale.33
+conoscenza, al veterinario cantonale.34
 3 L’Ufficio federale rilascia l’autorizzazione se:
 
 30
 31
 32
 33
+34
 
 a.
 
@@ -777,6 +783,8 @@ il veterinario cantonale ha confermato che sono adempiute le esigenze per
 l’esecuzione della quarantena;
 
 RS 916.401
+Nuovo testo giusta il n. III dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3951).
 RS 923.01
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3113).
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
@@ -793,15 +801,15 @@ il veterinario cantonale ha confermato che sono adempiute le esigenze della
 legislazione sulla protezione degli animali per la custodia degli animali al
 termine della quarantena;
 
-d.34 in caso di selvaggina da mettere in libertà, la legislazione sulla protezione
+d.35 in caso di selvaggina da mettere in libertà, la legislazione sulla protezione
 degli animali, sulla conservazione delle specie e sulla caccia non esclude la
 messa in libertà ed è stata rilasciata l’autorizzazione delle autorità competenti per la messa in libertà;
-e.35 per quanto concerne i pesci, i ciclostomi e i gamberi di acqua dolce, l’Ufficio
-federale dell’ambiente36 ha accertato che sono adempiute le esigenze
-dell’articolo 6 della legge federale del 21 giugno 199137 sulla pesca.
+e.36 per quanto concerne i pesci, i ciclostomi e i gamberi di acqua dolce, l’Ufficio
+federale dell’ambiente37 ha accertato che sono adempiute le esigenze
+dell’articolo 6 della legge federale del 21 giugno 199138 sulla pesca.
 3bis Per i pesci, i ciclostomi e i gamberi di acqua dolce provenienti dalla Comunità
 europea e dalla Norvegia, l’Ufficio federale esamina la domanda esclusivamente in
-considerazione delle esigenze poste dalla legislazione in materia di pesca.38
+considerazione delle esigenze poste dalla legislazione in materia di pesca.39
 4 L’Ufficio federale può far controllare da periti la situazione nel Paese d’origine e
 
 addossare le spese agli importatori interessati (art. 82). Inoltre, per motivi di protezione degli animali e di conservazione delle specie, può vincolare l’autorizzazione
@@ -834,21 +842,21 @@ il rispetto delle prescrizioni di protezione degli animali al momento del carico
 3 Per l’importazione di animali vivi provenienti dalla Comunità europea e dalla Nor-
 
 vegia sono applicabili le disposizioni dell’appendice 2 dell’allegato 11 dell’Accordo.
-Le indicazioni che devono essere contenute nei certificati sono pubblicate nel «Bollettino dell’Ufficio federale di veterinaria»39.40
-34
+Le indicazioni che devono essere contenute nei certificati sono pubblicate nel «Bollettino dell’Ufficio federale di veterinaria»40.41
 35
 36
 37
 38
 39
 40
+41
 
 12
 
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
-Nuovo testo giusta il n. 6 dell’all. 4 all’O del 24 nov. 1993 conc. la LF sulla pesca, in
-vigore dal 1° gen. 1994 (RS 923.01).
+Nuovo testo giusta il n. 6 dell’all. 4 all’O del 24 nov. 1993 conc. la LF sulla pesca,
+in vigore dal 1° gen. 1994 (RS 923.01).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di questa modifica
 è stato tenuto conto in tutto il presente testo.
 RS 923.0
@@ -858,7 +866,7 @@ Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU
 
 Importazione, transito ed esportazione di animali e prodotti animali
 
-Art. 26a41
+Art. 26a42
 
 916.443.11
 
@@ -866,14 +874,14 @@ Certificato genealogico e d’allevamento
 
 Tutti gli animali d’allevamento delle specie bovina, equina, suina, ovina e caprina
 devono essere accompagnati, al momento dell’importazione definitiva, da un certificato genealogico e d’allevamento conformemente all’articolo 20 dell’ordinanza del
-7 dicembre 199842 concernente l’allevamento di animali.
-Art. 2743
+7 dicembre 199843 concernente l’allevamento di animali.
+Art. 2744
 
 Visita veterinaria di confine
 
-1 Gli animali di cui all’articolo 1 cifra 1 devono sottostare alla visita veterinaria di
+1 Gli animali di cui all’articolo 1 numero 1 devono essere sottoposti alla visita vete-
 
-confine. Non è necessaria una visita veterinaria di confine:
+rinaria di confine. Non è necessaria una visita veterinaria di confine:45
 a.
 
 per gli animali addomesticati della specie equina provenienti dalla Comunità
@@ -895,11 +903,8 @@ d.
 per crostacei marini, molluschi ed echinodermi destinati all’alimentazione in
 invii di al massimo 2,5 kg;
 
-e.
-
-per i pesci d’acquario e i pesci da tenere in biotopi da giardino, fatta eccezione per i pesci che figurano nell’allegato 3 dell’ordinanza del 24 novembre
-199344 concernente la legge federale sulla pesca;
-
+e.46 per i pesci d’acquario e i pesci da tenere in stagni da giardino, fatta eccezione per i pesci che figurano nell’allegato 3 dell’ordinanza del 24 novembre
+199347 concernente la legge federale sulla pesca.
 2 La visita veterinaria di confine consiste in un controllo dei documenti, della corri-
 
 spondenza tra documenti e animali come pure degli animali stessi, o anche soltanto
@@ -914,28 +919,35 @@ di confine, come pure di pesci, ciclostomi e gamberi di acqua dolce della medesi
 provenienza, vengono controllati soltanto i documenti. Gli animali sono ammessi
 allo sdoganamento se i certificati corrispondono alle disposizioni di cui all’articolo
 26 capoverso 3.
-5 Gli animali di tutte le specie, per i quali la visita veterinaria di confine non è richie-
 
-sta oppure è richiesto soltanto un controllo dei documenti, sono controllati per
-campionatura e in presenza di un sospetto di epizoozia oppure di un’infrazione alla
-legislazione in materia di epizoozie o di protezione degli animali.
-
-41
 42
 43
 44
+45
+46
+47
 
 Introdotto dal n. I 19 dell’O del 7 dic. 1998 (RU 1999 303).
 RS 916.310
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3113).
+Nuovo testo giusta il n. III dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3951).
+Nuovo testo giusta il n. III dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3951).
 RS 923.01
 
 13
 
 916.443.11
-Art. 28
 
 Agricoltura
+
+5 Gli animali di tutte le specie, per i quali la visita veterinaria di confine non è richie-
+
+sta oppure è richiesto soltanto un controllo dei documenti, sono controllati per
+campionatura e in presenza di un sospetto di epizoozia oppure di un’infrazione alla
+legislazione in materia di epizoozie o di protezione degli animali.
+Art. 28
 
 Provvedimenti d’urgenza
 
@@ -952,7 +964,7 @@ dell’Ufficio federale.
 4 L’Ufficio federale, secondo le circostanze, ordina il rinvio, la macellazione o l’uccisione e l’eliminazione dell’animale sospetto d’epizoozia o di tutti gli animali
 dell’invio.
 
-Art. 2945
+Art. 2948
 
 Quarantena e sorveglianza veterinaria ufficiale
 
@@ -987,23 +999,21 @@ europea e dalla Norvegia.
 4 L’Ufficio federale può autorizzare l’importazione di altre specie animali senza qua-
 
 rantena e senza sorveglianza veterinaria ufficiale, se la situazione epizootica lo consente.
-5 La quarantena è disciplinata dall’articolo 68 dell’ordinanza del 27 giugno 199546
-sulle epizoozie nonché dalle condizioni e dagli oneri stabiliti dall’Ufficio federale
-nell’autorizzazione di importazione.
 
-45
-46
+48
 
 14
 
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
-RS 916.401
 
 Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.11
 
+5 La quarantena è disciplinata dall’articolo 68 dell’ordinanza del 27 giugno 199549
+sulle epizoozie nonché dalle condizioni e dagli oneri stabiliti dall’Ufficio federale
+nell’autorizzazione di importazione.
 6 Il veterinario cantonale disciplina i particolari dell’esecuzione in una decisione di
 quarantena. L’Ufficio federale, su proposta del veterinario cantonale, decide quali
 provvedimenti vanno presi se non sono adempiute le condizioni e gli oneri della
@@ -1019,7 +1029,7 @@ Cani e gatti domestici
 tificato veterinario attestante la vaccinazione preventiva antirabbica. La vaccinazione dev’essere stata fatta almeno 30 giorni prima dell’importazione. L’ultima vaccinazione non deve esser stata fatta da più di un anno. Per gli animali rivaccinati da
 meno di un anno non dev’essere osservato il termine di attesa di 30 giorni.
 1bis I cani domestici devono essere contrassegnati mediante un microchip o un
-tatuaggio leggibile.47
+tatuaggio leggibile.50
 2 Il certificato è rilasciato in lingua tedesca, francese, italiana o inglese e reca le
 
 seguenti indicazioni:
@@ -1031,7 +1041,7 @@ b.
 
 i connotati dell’animale (razza, sesso, colore, età ed eventuali marchi);
 
-bbis.48 numero del microchip;
+bbis.51 numero del microchip;
 c.
 
 l’attestazione che l’animale, prima della vaccinazione, è stato esaminato clinicamente da un veterinario ed è stato trovato in buona salute;
@@ -1051,22 +1061,18 @@ stici accompagnati.
 
 a.
 
+49
+50
+51
+
 i cani e i gatti domestici d’origine svizzera che sono stati temporaneamente
 all’estero e sono accompagnati da persone nonché i cani e i gatti domestici
 provenienti da Paesi dove non esistono casi di rabbia e in cui è vietata la
 vaccinazione; gli organi di controllo annunciano l’importazione al veterinario cantonale competente nel luogo di destinazione;
 
-b.49 i cani e i gatti domestici di età inferiore ai tre mesi accompagnati da un certificato di sanità stilato da un veterinario e provenienti da un Paese dove non
-esiste la rabbia urbana.
-
-47
-48
-49
-
+RS 916.401
 Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2006 (RU 2004 3113).
 Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2006 (RU 2004 3113).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1411).
 
 15
 
@@ -1074,6 +1080,8 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 
 Agricoltura
 
+b.52 i cani e i gatti domestici di età inferiore ai tre mesi accompagnati da un certificato di sanità stilato da un veterinario e provenienti da un Paese dove non
+esiste la rabbia urbana.
 5 I cani e i gatti domestici provenienti da Paesi dove esiste la rabbia urbana devono:
 
 a.
@@ -1082,22 +1090,22 @@ essere sottoposti a una visita veterinaria di confine; e
 
 b.
 
-essere messi in quarantena o sotto sorveglianza veterinaria ufficiale.50
+essere messi in quarantena o sotto sorveglianza veterinaria ufficiale.53
 
-6 L’Ufficio federale designa i Paesi dove esiste la rabbia urbana.51
+6 L’Ufficio federale designa i Paesi dove esiste la rabbia urbana.54
 7 Entro i dieci giorni successivi all’importazione, l’importatore deve notificare i cani
 
-domestici all’ufficio designato dal Cantone di domicilio conformemente all’articolo 16 capoverso 5 dell’ordinanza del 27 giugno 199552 sulle epizoozie.53
-Art. 3154
+domestici all’ufficio designato dal Cantone di domicilio conformemente all’articolo 16 capoverso 5 dell’ordinanza del 27 giugno 199555 sulle epizoozie.56
+Art. 3157
 
 Animali da macello
 
 1 L’Ufficio federale può determinare dove devono essere macellati gli animali che
 
-non sono originari della Comunità europea o della Norvegia.55
+non sono originari della Comunità europea o della Norvegia.58
 2 Gli animali da macello importati possono essere macellati soltanto in grandi azien-
 
-de che soddisfanno, sotto tutti gli aspetti, l’ordinanza del 23 novembre 200556 concernente la macellazione e il controllo delle carni. 57
+de che soddisfanno, sotto tutti gli aspetti, l’ordinanza del 23 novembre 200559 concernente la macellazione e il controllo delle carni.60
 3 Al momento dello scarico, tutti gli animali devono essere esaminati da un control-
 
 lore delle carni veterinario.
@@ -1108,20 +1116,10 @@ a.
 le rampe, le stalle, le vie di raccordo e i locali di macello non possono essere
 utilizzati contemporaneamente per animali esteri e animali indigeni;
 
-b.58 i sottoprodotti risultanti dalla macellazione di animali importati devono essere eliminati conformemente all’articolo 13 dell’ordinanza del 23 giugno
-200459 concernente l’eliminazione dei sottoprodotti di origine animale
+b.61 i sottoprodotti risultanti dalla macellazione di animali importati devono essere eliminati conformemente all’articolo 13 dell’ordinanza del 23 giugno
+200462 concernente l’eliminazione dei sottoprodotti di origine animale
 (OESPA).
-Art. 32
 
-Rane, crostacei, molluschi ed echinodermi destinati
-all’alimentazione
-
-1 In deroga all’articolo 25 capoverso 3, l’Ufficio federale rilascia l’autorizzazione
-
-per l’importazione di rane destinate all’alimentazione se:
-
-50
-51
 52
 53
 54
@@ -1130,9 +1128,14 @@ per l’importazione di rane destinate all’alimentazione se:
 57
 58
 59
+60
+61
+62
 
 16
 
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1411).
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
 RS 916.401
@@ -1148,8 +1151,16 @@ RS 916.441.22
 
 Importazione, transito ed esportazione di animali e prodotti animali
 
+Art. 32
+
 916.443.11
 
+Rane, crostacei, molluschi ed echinodermi destinati
+all’alimentazione
+
+1 In deroga all’articolo 25 capoverso 3, l’Ufficio federale rilascia l’autorizzazione
+
+per l’importazione di rane destinate all’alimentazione se:
 a.
 
 l’autorità competente del Paese d’origine conferma che si tratta di animali
@@ -1174,7 +1185,7 @@ gli animali sono trasportati in Svizzera senza subire danni e rapidamente;
 f.
 
 i contenitori di trasporto sono conformi all’articolo 55 dell’ordinanza del
-27 maggio 198160 sulla protezione degli animali e non sono sovraffollati;
+27 maggio 198163 sulla protezione degli animali e non sono sovraffollati;
 
 g.
 
@@ -1203,16 +1214,16 @@ professionale.
 2 All’importazione professionale di crostacei, molluschi ed echinodermi vivi desti-
 
 nati all’alimentazione si applicano parimente gli articoli 39 a 42 e 48.
-Art. 3461
+Art. 3464
 
 Estivazione, svernamento e pascolo giornaliero
 
 Per l’estivazione, lo svernamento e il pascolo giornaliero sono applicabili le disposizioni dell’appendice 5 dell’allegato 11 dell’Accordo. Il «Bollettino dell’ Ufficio
-federale di veterinaria»62 informa in merito alle indicazioni che devono essere contenute nei certificati.
+federale di veterinaria»65 informa in merito alle indicazioni che devono essere contenute nei certificati.
 
-60
-61
-62
+63
+64
+65
 
 RS 455.1
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3113).
@@ -1227,11 +1238,11 @@ Agricoltura
 
 Traffico di confine
 
-1 Gli abitanti della zona economica secondo la legge federale sulle dogane63 possono
+1 Gli abitanti della zona economica secondo la legge federale del 1° ottobre 192566
 
-sempre passare il confine nei due sensi con i loro animali per l’esecuzione di lavori
-agricoli e per altri scopi non commerciali, senza autorizzazione, senza certificati e
-senza visita veterinaria di confine. È eccettuato il traffico secondo l’articolo 34.
+sulle dogane possono sempre passare il confine nei due sensi con i loro animali per
+l’esecuzione di lavori agricoli e per altri scopi non commerciali, senza autorizzazione, senza certificati e senza visita veterinaria di confine. È eccettuato il traffico
+secondo l’articolo 34.
 2 Sono salve le convenzioni internazionali e l’articolo 3 capoverso 2.
 
 Sezione 2: Importazione di carne e prodotti a base di carne
@@ -1256,7 +1267,10 @@ b.
 
 sono adempiute le esigenze della presente ordinanza e della legislazione sulle derrate alimentari;
 
-c.64 ...
+c.
+
+...67
+
 4 L’autorizzazione di importazione, durante la sua validità, dà diritto all’importatore
 
 professionale riconosciuto di importare il numero desiderato di invii.
@@ -1266,8 +1280,8 @@ Importazione senza autorizzazione
 
 1 Non soggiacciono all’autorizzazione:
 
-63
-64
+66
+67
 
 18
 
@@ -1291,29 +1305,29 @@ Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.11
 
-d.65 gli invii di carne e di prodotti a base di carne che, giusta gli articoli 10, 13,
-14, 16, 19, 20, 21 e 27 dell’ordinanza del 10 luglio 192666 della legge sulle
-dogane, nonché l’articolo 5 dell’ordinanza del 30 gennaio 200267 sul commercio possono essere importati in franchigia;
-e.68 la selvaggina in corpi interi, eccettuati i cinghiali e gli animali da preda
+d.68 gli invii di carne e di prodotti a base di carne che, giusta gli articoli 10, 13,
+14, 16, 19, 20, 21 e 27 dell’ordinanza del 10 luglio 192669 della legge sulle
+dogane, nonché l’articolo 5 dell’ordinanza del 30 gennaio 200270 sul commercio possono essere importati in franchigia;
+e.71 la selvaggina in corpi interi, eccettuati i cinghiali e gli animali da preda
 (Carnivora), abbattuta in Europa da persone domiciliate in Svizzera e i pesci
 morti da esse pescati; la merce deve essere presentata allo sdoganamento
 come bagaglio accompagnato e la persona soggetta all’obbligo della denunzia deve provare all’ufficio doganale di essere autorizzata a esercitare la caccia o la pesca sul territorio di provenienza della merce;
-f.69 20 kg lordi di carne e di prodotti a base di carne per persona nel traffico
+f.72 20 kg lordi di carne e di prodotti a base di carne per persona nel traffico
 viaggiatori;
-g.70 altri invii dall’Europa con 20 kg al massimo di carne e prodotti carnei.
+g.73 altri invii dall’Europa con 20 kg al massimo di carne e prodotti carnei.
 1bis L’Ufficio federale può autorizzare l’importazione di cinghiali in corpi interi alle
 
 condizioni di cui al capoverso 1 lettera e se la situazione epizootica nella regione di
-provenienza è favorevole.71
+provenienza è favorevole.74
 2 Per motivi di polizia sanitaria l’Ufficio federale, d’intesa con l’Ufficio federale
 
 della sanità pubblica, può derogare al capoverso 1 lettera b.
 3 Gli articoli 39 a 48 non s’applicano alle importazioni che non soggiacciono alle
 
-autorizzazioni, eccettuate quelle di cui al capoverso 1 lettera c.72
+autorizzazioni, eccettuate quelle di cui al capoverso 1 lettera c.75
 4 Sono fatti salvi gli accordi internazionali, le limitazioni d’importazione di ordine
 
-economico, nonché gli articoli 3 capoverso 2, 46 capoversi 4 e 5 e 48 capoverso 2.73
+economico, nonché gli articoli 3 capoverso 2, 46 capoversi 4 e 5 e 48 capoverso 2.76
 Art. 38
 
 Importazione professionale
@@ -1324,10 +1338,7 @@ sciuto dall’Ufficio federale come importatore professionale.
 2 Il riconoscimento è rilasciato alle persone fisiche, alle società di persone e alle per-
 
 sone giuridiche che hanno la sede commerciale in Svizzera o sul territorio doganale
-svizzero.74
-65
-66
-67
+svizzero.77
 68
 69
 70
@@ -1335,6 +1346,9 @@ svizzero.74
 72
 73
 74
+75
+76
+77
 
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
@@ -1361,7 +1375,7 @@ Agricoltura
 
 3 L’importatore professionale deve abbonarsi al «Bollettino dell’Ufficio federale di
 
-veterinaria»75.76
+veterinaria»78.79
 4 Anche l’importatore riconosciuto deve essere in possesso di un’autorizzazione di
 
 importazione se è richiesta giusta gli articoli 25 e 36.
@@ -1419,7 +1433,7 @@ la designazione del contenuto;
 
 c.
 
-il Paese d’origine.77
+il Paese d’origine.80
 
 Art. 40
 
@@ -1429,9 +1443,9 @@ Presupposti nel Paese d’origine
 
 carne destinati all’importazione in Svizzera siano ottenuti, tagliati, lavorati, fabbricati, immagazzinati e trasportati conformemente ai principi igienici generalmente
 ammessi.
-75
-76
-77
+78
+79
+80
 
 20
 
@@ -1451,9 +1465,9 @@ equina, bovina, ovina, caprina e suina nonché di conigli, volatili domestici e 
 
 prodotti a base di carne i macelli, gli stabilimenti di tagliatura e le aziende di trasformazione nonché i depositi frigoriferi ammessi dalla Comunità europea.
 L’Ufficio federale può ammettere altre aziende, se queste ultime soddisfano le
-esigenze della legislazione svizzera in materia di derrate alimentari e epizoozie.78
+esigenze della legislazione svizzera in materia di derrate alimentari e epizoozie.81
 3bis L’Ufficio federale riconosce soltanto le imprese d’esportazione dei Paesi che lo
-informano regolarmente sulla situazione epizootica, sulla comparsa di focolai epizootici e sui risultati dei loro esami dei residui contenuti nella carne.79
+informano regolarmente sulla situazione epizootica, sulla comparsa di focolai epizootici e sui risultati dei loro esami dei residui contenuti nella carne.82
 4 L’Ufficio federale può far esaminare da periti la situazione nel Paese d’origine,
 
 segnatamente in macelli, stabilimenti di tagliatura e aziende di trasformazione nonché in depositi frigoriferi che forniscono carne o prodotti a base di carne in Svizzera.
@@ -1487,8 +1501,8 @@ carne d’animali delle specie equina, bovina, ovina, caprina e suina
 
 caprina e suina devono:
 
-78
-79
+81
+82
 
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3113).
 Introdotto dal n. I dell’O del 15 ago. 1990, in vigore dal 1° ott. 1990 (RU 1990 1357).
@@ -1501,13 +1515,13 @@ Agricoltura
 
 a.
 
-...80
+...83
 
 b.
 
 provenire da animali esaminati prima e dopo la macellazione;
 
-c.81
+c.84
 
 essere stati dichiarati adatti all’alimentazione umana dal controllo delle carni.
 
@@ -1549,13 +1563,13 @@ ovina, caprina e suina, nonché il certificato di salubrità corrispondente devo
 provvisti del bollo ufficiale del controllo delle carni del macello o dello stabilimento
 di tagliatura o di un marchio equivalente con il numero dell’azienda. La marcatura
 può essere omessa sulla carne disossata e sugli organi, se è apposta sull’imballaggio
-o all’interno di quest’ultimo.82
+o all’interno di quest’ultimo.85
 2 I recipienti di trasporto devono recare le indicazioni di cui all’articolo 39 capoverso
 5 e il numero dell’azienda d’esportazione riconosciuta; quelli contenenti carne devono recare inoltre la data della macellazione.
 
-80
-81
-82
+83
+84
+85
 
 22
 
@@ -1567,7 +1581,7 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 
 Importazione, transito ed esportazione di animali e prodotti animali
 
-Art. 4683
+Art. 4686
 
 916.443.11
 
@@ -1619,7 +1633,7 @@ carne e prodotti a base di carne di rane
 di pesce (caviale) destinate all’alimentazione.
 2 La carne e i prodotti a base di carne di rane devono provenire da animali:
 
-83
+86
 
 a.
 
@@ -1683,31 +1697,31 @@ igienico e microbiologico e i procedimenti fisici di trattamento.
 
 importati senza autorizzazione (art. 37 cpv. 1 lett. d, e, g), devono essere accompagnati da un certificato ai sensi dell’articolo 46 capoversi 4 e 5. Per gli invii soggetti
 ad autorizzazione può essere prodotto anche un certificato attestante un trattamento
-sufficiente di surgelamento.84
+sufficiente di surgelamento.87
 3 L’Ufficio federale può ammettere un certificato semplificato o rinunciare al certificato per la carne e i prodotti a base di carne di pesci, crostacei, molluschi ed echinodermi nonché in caso d’importazione per il fabbisogno personale o per l’impiego
 nella propria economia domestica.
 
-Sezione 2a:85 Importazione di latte e latticini
+Sezione 2a:88 Importazione di latte e latticini
 Art. 48a
-1 Gli invii di latte e latticini indicati nel capitolo 4 della tariffa doganale svizzera86
+1 Gli invii di latte e latticini indicati nel capitolo 4 della tariffa doganale svizzera89
 con peso lordo superiore a 20 kg e provenienti da altri paesi che non siano membri
 dell’UE o la Norvegia, sono accompagnati al momento dell’importazione da
 un’autorizzazione dell’ufficio federale e da un certificato di sanità e salubrità. Questi
 invii sono sottoposti alla visita veterinaria di confine presso l’ufficio doganale svizzero di entrata. Tutti gli altri invii vengono controllati secondo le disposizioni
-dell’ordinanza del 1° marzo 199587 su l’importazione, il transito e l’esportazione di
+dell’ordinanza del 1° marzo 199590 su l’importazione, il transito e l’esportazione di
 derrate alimentari e oggetti d’uso.
 
-84
-85
-86
 87
+88
+89
+90
 
 24
 
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
 Introdotta dal n. I dell’O del 9 apr. 2003, in vigore dal 1° lug. 2003 (RU 2003 1598).
-RS 632.10 allegato
+RS 632.10, Allegato
 [RU 1995 1751, 2002 675, 2004 3065 n. II 2. RU 2005 5451 all. 2 n. I 6]. Vedi ora l’O
 del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).
 
@@ -1770,12 +1784,12 @@ alle prescrizioni.
 
 3bis Per l’importazione dalla Comunità europea e dalla Norvegia sono applicabili le
 disposizioni dell’appendice 2 dell’allegato 11 dell’Accordo. Non sono necessarie
-autorizzazioni d’importazione. Il «Bollettino dell’Ufficio federale di veterinaria»88
-informa in merito alle indicazioni che devono essere contenute nei certificati.89
+autorizzazioni d’importazione. Il «Bollettino dell’Ufficio federale di veterinaria»91
+informa in merito alle indicazioni che devono essere contenute nei certificati.92
 4 Il certificato è valido 90 giorni.
 
-88
-89
+91
+92
 
 Ottenibile presso l’Ufficio federale di veterinaria, 3003 Berna
 Introdotto dal n. I dell’O dell’8 mar. 2002 (RU 2002 1411). Nuovo testo giusta il n. I
@@ -1790,15 +1804,15 @@ Agricoltura
 5 Ogni invio d’importazione sottostà alla visita veterinaria di confine. Di norma, gli
 
 invii provenienti dalla Comunità europea e dalla Norvegia sottostanno soltanto al
-controllo dei documenti.90
-Art. 49a91
+controllo dei documenti.93
+Art. 49a94
 
 Certificato genealogico e d’allevamento
 
 Il seme, gli ovuli non fecondati e gli embrioni di animali da allevamento delle specie
 bovina, equina, suina, ovina e caprina devono essere accompagnati, al momento
 dell’importazione, da un certificato genealogico e d’allevamento conformemente
-all’articolo 21 o 22 dell’ordinanza del 7 dicembre 199892 concernente l’allevamento
+all’articolo 21 o 22 dell’ordinanza del 7 dicembre 199895 concernente l’allevamento
 di animali.
 Art. 50
 
@@ -1818,25 +1832,26 @@ b.
 
 il veterinario cantonale ha confermato che dispositivi idonei sono a disposizione per la quarantena o l’isolamento;
 
-c.93 per quanto concerne le uova di pesce, l’Ufficio federale dell’ambiente ha accertato che sono adempiute le esigenze dell’articolo 6 della legge federale
-del 21 giugno 199194 sulla pesca.
+c.96 per quanto concerne le uova di pesce, l’Ufficio federale dell’ambiente ha
+accertato che sono adempiute le esigenze dell’articolo 6 della legge federale
+del 21 giugno 199197 sulla pesca.
 3 Gli invii d’importazione devono essere accompagnati da un certificato di sanità. Il
 certificato deve confermare (art. 13 cpv. 1 lett. e) che gli esami richiesti dall’Ufficio
 federale sono stati effettuati e che il territorio di provenienza, l’effettivo di provenienza e l’invio non presentano epizoozie (art. 11 cpv. 3).
 3bis Per l’importazione dalla Comunità europea e dalla Norvegia sono applicabili le
 disposizioni dell’appendice 2 dell’allegato 11 dell’Accordo. Per le uova da cova non
 è necessaria un’autorizzazione d’importazione. Il «Bollettino dell’Ufficio federale di
-veterinaria»95 informa in merito alle indicazioni che devono essere contenute nei
-certificati.96
+veterinaria»98 informa in merito alle indicazioni che devono essere contenute nei
+certificati.99
 4 Il certificato è valido dieci giorni.
 
-90
-91
-92
 93
 94
 95
 96
+97
+98
+99
 
 26
 
@@ -1856,19 +1871,19 @@ Importazione, transito ed esportazione di animali e prodotti animali
 5 Ogni invio d’importazione sottostà alla visita veterinaria di confine. Di norma, gli
 
 invii provenienti dalla Comunità europea e dalla Norvegia sottostanno soltanto al
-controllo dei documenti.97
+controllo dei documenti.100
 6 Nel luogo di destinazione la merce è collocata in quarantena o isolata. Gli invii
 
 d’importazione provenienti dalla Comunità europea e dalla Norvegia sottostanno a
 sorveglianza veterinaria ufficiale. Per la quarantena e la sorveglianza veterinaria
-ufficiale sono applicabili le disposizioni dell’articolo 29.98
+ufficiale sono applicabili le disposizioni dell’articolo 29.101
 
 Sezione 4: Importazione di foraggi
-Art. 5199
+Art. 51102
 
 Sottoprodotti di origine animale
 
-1 I sottoprodotti di origine animale ai sensi dell’articolo 3 capoverso 1 OESPA100
+1 I sottoprodotti di origine animale ai sensi dell’articolo 3 capoverso 1 OESPA103
 
 possono essere importati solamente con un’autorizzazione dell’Ufficio federale.
 Dopo l’importazione, devono essere eliminati secondo le prescrizioni dell’OESPA.
@@ -1903,10 +1918,10 @@ con il Paese di provenienza.
 
 3 L’Ufficio federale può rifiutare o ritirare l’autorizzazione se:
 
-97
-98
-99
 100
+101
+102
+103
 
 a.
 
@@ -1941,15 +1956,15 @@ Alimenti per cani e gatti
 1 Gli alimenti per cani e gatti concernenti prodotti di origine animale, eccettuate
 
 componenti del latte, possono essere importati soltanto con l’autorizzazione dell’Ufficio federale. L’autorizzazione è rilasciata se nell’azienda di fabbricazione sono
-adempiute le esigenze di sterilizzazione delle materie prime.101
+adempiute le esigenze di sterilizzazione delle materie prime.104
 2 Sugli imballaggi deve essere indicato chiaramente che si tratta di alimenti per
 
 animali. Inoltre devono essere menzionati il nome e l’indirizzo del fabbricante o del
 fornitore straniero della merce, in modo leggibile oppure in codice, nonché il Paese
-d’origine.102
+d’origine.105
 2bis Sugli imballaggi provenienti dalla Comunità europea, invece del Paese d’origine
 può essere indicata la Comunità europea. In questo caso il Paese d’origine deve
-essere indicato in codice.103
+essere indicato in codice.106
 3 Ogni invio d’importazione di oltre 20 kg lordi dev’essere accompagnato da un cer-
 
 tificato attestante l’assenza di epizoozie nella merce.
@@ -1963,25 +1978,23 @@ Importazione di foraggi per animali da reddito nell’agricoltura
 1 Per foraggi s’intendono i prodotti animali destinati al foraggiamento di animali da
 
 reddito nell’agricoltura come, in particolare, la farina di carne, di ossa, di sangue, di
-pesce e di piume, le conchiglie frantumate, i ciccioli e il grasso di mammiferi, nonché i miscugli di foraggi contenenti questi prodotti.104
+pesce e di piume, le conchiglie frantumate, i ciccioli e il grasso di mammiferi, nonché i miscugli di foraggi contenenti questi prodotti.107
 2 I foraggi possono essere importati soltanto con l’autorizzazione dell’Ufficio fede-
 
 rale. L’autorizzazione è rilasciata se nell’azienda di fabbricazione sono adempiute le
-esigenze di sterilizzazione delle materie prime.105
+esigenze di sterilizzazione delle materie prime.108
 3 L’Ufficio federale stabilisce quali esami devono essere effettuati per provare la
 
-sterilizzazione di cui all’allegato 4 OESPA106 e per determinare la composizione dei
-foraggi nell’azienda di provenienza.107
-4 Qualsiasi invio destinato all’importazione deve essere accompagnato da un certifi-
+sterilizzazione di cui all’allegato 4 OESPA109 e per determinare la composizione dei
+foraggi nell’azienda di provenienza.110
 
-cato attestante l’assenza di epizoozie nella merce.108
-101
-102
-103
 104
 105
 106
 107
+108
+109
+110
 
 28
 
@@ -1998,17 +2011,20 @@ Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.11
 
+4 Qualsiasi invio destinato all’importazione deve essere accompagnato da un certifi-
+
+cato attestante l’assenza di epizoozie nella merce.111
 5 Qualsiasi invio destinato all’importazione è sottoposto alla visita veterinaria di
 
-confine.109
-Art. 54110
+confine.112
+Art. 54113
 
 Alimenti per animali ricavati dai rifiuti
 
 1 Gli alimenti per animali secondo gli articoli 41–46 dell’ordinanza del 27 giugno
 
-1995111 sulle epizoozie possono essere importati solamente con l’autorizzazione
-dell’Ufficio federale. Dopo l’importazione, devono essere trattati secondo le prescrizioni dell’ordinanza sulle epizoozie.112
+1995114 sulle epizoozie possono essere importati solamente con l’autorizzazione
+dell’Ufficio federale. Dopo l’importazione, devono essere trattati secondo le prescrizioni dell’ordinanza sulle epizoozie.115
 2 L’Ufficio federale sottopone la domanda d’importazione, per rapporto e preavviso,
 
 al veterinario cantonale competente nel luogo di destinazione. Rilascia l’autorizzazione d’importazione se:
@@ -2038,27 +2054,23 @@ Art. 55
 
 Merci d’origine animale non destinata al foraggiamento
 
-1 Le merci seguenti possono essere importate solamente con un’autorizzazione del-
+1 Le
 
-l’Ufficio federale:
-a.113 sottoprodotti di origine animale ai sensi dell’articolo 3 capoverso 1
-OESPA114;
+merci seguenti possono essere importate solamente con un’autorizzazione
+dell’Ufficio federale:
+a.116 sottoprodotti di origine animale ai sensi dell’articolo 3 capoverso 1
+OESPA117;
+b.
 
-108
-109
-110
 111
 112
 113
 114
-
-b.
+115
+116
+117
 
 animale da preda (Carnivora) per la preparazione di trofei;
-
-c.
-
-altre merci quali trofei, pelli d’uccelli, piume e lana grezza non trattata;
 
 Nuovo testo giusta il n. 5 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
 Introdotto dal n. 5 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
@@ -2072,11 +2084,16 @@ RS 916.441.22
 29
 
 916.443.11
-d.
 
 Agricoltura
 
-materie prime grezze d’origine animale destinate alla fabbricazione di prodotti farmaceutici.115
+c.
+
+altre merci quali trofei, pelli d’uccelli, piume e lana grezza non trattata;
+
+d.
+
+materie prime grezze d’origine animale destinate alla fabbricazione di prodotti farmaceutici.118
 
 2 L’Ufficio federale sottopone la domanda d’importazione, per rapporto e preavviso,
 
@@ -2093,7 +2110,7 @@ deve confermare (art. 13 cpv. 1 lett. e) che la merce non presenta rischi di epi
 come trofeo, può essere importata, senza autorizzazione e senza visita veterinaria di
 confine, nell’ambito delle disposizioni dell’articolo 37 capoverso 1 lettera e se è
 stata tagliata e imballata separatamente.
-Art. 56116
+Art. 56119
 Art. 57
 
 Materiale infettivo
@@ -2117,11 +2134,11 @@ concime animale.
 
 coli simili che sono serviti da imballaggio per invii d’importazione.
 
-115
+118
 
 Nuovo testo giusta l’art. 29 n. 5 dell’O del 3 feb. 1993 concernente l’eliminazione dei
 rifiuti di origine animale [RU 1993 920].
-116 Abrogato dal n. II 16 dell’O del 17 ott. 2001 (RU 2001 3294).
+119 Abrogato dal n. II 16 dell’O del 17 ott. 2001 (RU 2001 3294).
 
 30
 
@@ -2162,7 +2179,7 @@ i cani e i gatti domestici; s’applica l’articolo 30.
 
 è richiesta alcuna autorizzazione. La visita veterinaria di confine comprende un
 controllo dei certificati e dei piani di trasporto. Sono fatti salvi gli esami in caso di
-sospetto di epizoozia e i controlli relativi all’osservanza delle prescrizioni sulla protezione degli animali.117
+sospetto di epizoozia e i controlli relativi all’osservanza delle prescrizioni sulla protezione degli animali.120
 Art. 60
 
 Trasporto di animali
@@ -2181,7 +2198,7 @@ modo da escludere qualsiasi propagazione di epizoozie.
 1bis Gli invii di latte e latticini con peso lordo superiore a 20 kg provenienti da altri
 
 paesi che non siano membri dell’UE o la Norvegia sono accompagnati durante il
-117
+120
 
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
 
@@ -2193,7 +2210,7 @@ Agricoltura
 
 transito da un certificato di sanità e salubrità secondo l’articolo 48a capoverso 3.
 Questi invii sono sottoposti alla visita veterinaria di confine presso l’ufficio doganale svizzero d’entrata, a meno che questa non sia già stata eseguita in un paese
-membro dell’UE o in Norvegia.118
+membro dell’UE o in Norvegia.121
 2 I veicoli vuoti che sono serviti per il trasporto di bestiame devono, prima del transito, essere ripuliti da residui di lettiera e di letame e disinfettati.
 
 Sezione 3: Controlli
@@ -2226,24 +2243,24 @@ doganale.
 nali sottostanno alla vigilanza dell’Ufficio federale.
 5 Le merci o il loro imballaggio non devono essere manipolati in modo tale che non
 
-possano più essere accertate né la loro origine, né le indicazioni riguardanti il controllo delle carni.119
+possano più essere accertate né la loro origine, né le indicazioni riguardanti il controllo delle carni.122
 6 La carne e i prodotti a base di carne depositati possono essere modificati (tagliati,
 reimballati, muniti di nuove designazioni, ecc.) solamente con l’approvazione e sotto
 la vigilanza degli organi del servizio veterinario di confine. Del rimanente sono
-applicabili gli articoli 96 e 97 dell’ordinanza del 10 luglio 1926120 della legge sulle
+applicabili gli articoli 96 e 97 dell’ordinanza del 10 luglio 1926123 della legge sulle
 dogane.
 7 Se la carne e i prodotti a base di carne sono destinati ai buffet di bordo di aeroporti
 
 internazionali, deve essere consegnato agli organi del servizio veterinario di confine
 un certificato. Esso deve confermare (art. 13 cpv. 1 lett. e):
 
-118
-119
+121
+122
 
 Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 1° lug. 2003 (RU 2003 1598).
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
-120 RS 631.01
+123 RS 631.01
 
 32
 
@@ -2301,11 +2318,11 @@ l’esportazione.
 2 Il riconoscimento è rilasciato per la durata di un anno civile se l’azienda soddisfa le
 esigenze poste dalla legislazione sulle epizoozie e dalla legislazione sulla protezione
 degli animali nonché eventuali esigenze supplementari della legislazione del Paese
-di destinazione.121
+di destinazione.124
 3 A domanda del Paese di destinazione, l’Ufficio federale può approvare condizioni
 
 non previste nel diritto svizzero.
-121
+124
 
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
@@ -2313,7 +2330,7 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 33
 
 916.443.11
-Art. 64a122
+Art. 64a125
 
 Agricoltura
 
@@ -2325,13 +2342,13 @@ riconoscimento nel caso in cui il Paese di destinazione degli animali esiga che 
 2 Il riconoscimento è rilasciato per la durata di un anno civile se l’azienda soddisfa le
 esigenze poste dalla legislazione sulle epizoozie e dalla legislazione sulla protezione
 degli animali nonché eventuali esigenze supplementari della legislazione del Paese
-di destinazione.123
+di destinazione.126
 
 Art. 65
 
 Vigilanza delle esportazioni di animali
 
-1 Il veterinario di controllo delle esportazioni124 (art. 5) vigila sull’osservanza delle
+1 Il veterinario di controllo delle esportazioni127 (art. 5) vigila sull’osservanza delle
 
 condizioni approvate dall’Ufficio federale, svolge o fa svolgere gli esami prescritti e
 compila i certificati veterinari ufficiali d’esportazione.
@@ -2355,26 +2372,26 @@ suina sottostà alla visita del servizio veterinario di confine, presso l’uffi
 d’uscita. Il veterinario di confine controlla segnatamente lo stato di salute e l’idoneità degli animali al trasporto nonché le indicazioni riportate nei certificati di
 accompagnamento.
 1bis Gli invii di animali delle specie equina, bovina, ovina, caprina e suina destinati
-all’esportazione verso la Comunità europea e la Norvegia sono esaminati per campionatura dal veterinario di confine.125
+all’esportazione verso la Comunità europea e la Norvegia sono esaminati per campionatura dal veterinario di confine.128
 2 Gli organi del servizio veterinario di confine sono autorizzati ad esaminare anche
 
 gli invii d’esportazione di altri animali.
 
-122
-123
-124
+125
+126
+127
 
 Introdotto dal n. I dell’O del 15 ago. 1990, in vigore dal 1° ott. 1990 (RU 1990 1357).
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
 Nuovo termine giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-125 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
+128 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
 
 34
 
 Importazione, transito ed esportazione di animali e prodotti animali
 
-Art. 68126
+Art. 68129
 
 916.443.11
 
@@ -2418,7 +2435,7 @@ il controllo veterinario di merci che non siano carne o prodotti a base di carne
 
 sanità pubblica, se:
 
-126
+129
 
 a.
 
@@ -2460,7 +2477,7 @@ a.
 l’azienda risponde alle esigenze poste dalla legislazione sulle derrate alimentari e sulle epizoozie come anche alle esigenze del Paese di destinazione
 eventualmente deroganti alla legislazione svizzera;
 
-b.127 il controllo delle carni nel macello è eseguito da veterinari o da controllori
+b.130 il controllo delle carni nel macello è eseguito da veterinari o da controllori
 delle carni non veterinari che lavorano sotto la direzione permanente di veterinari;
 c.
 
@@ -2498,7 +2515,7 @@ Vigilanza delle aziende d’esportazione
 
 zioni approvate dall’Ufficio federale, eseguono o fanno eseguire gli esami prescritti
 e compilano i certificati veterinari ufficiali d’esportazione.
-127
+130
 
 36
 
@@ -2511,12 +2528,12 @@ Importazione, transito ed esportazione di animali e prodotti animali
 
 2 A domanda del Paese importatore o dell’esportatore svizzero, l’Ufficio federale
 
-può eseguire da sè, all’occorrenza facendo capo a periti svizzeri o stranieri, i compiti
+può eseguire da sé, all’occorrenza facendo capo a periti svizzeri o stranieri, i compiti
 di cui al capoverso 1. In tal caso avverte previamente le autorità cantonali.
 3 A domanda del Paese importatore, dell’impresa d’esportazione o dell’esportatore
 
 svizzero, l’Ufficio federale esegue o fa eseguire, in caso di bisogno, esami sistematici se costituiscono una condizione indispensabile per il riconoscimento o per
-l’esportazione.128
+l’esportazione.131
 4 I recipienti per l’esportazione di carne e prodotti a base di carne devono recare il
 
 timbro ufficiale del veterinario di controllo delle esportazioni dell’azienda
@@ -2536,32 +2553,32 @@ bovina, ovina, caprina e suina sono esaminati dal servizio veterinario di confin
 conformemente agli articoli 15 a 24 e 81.
 1bis Gli invii di carne di animali delle specie equina, bovina, ovina, caprina e suina
 destinati all’esportazione verso la Comunità europea e la Norvegia sono esaminati
-per campionatura dal veterinario di confine.129
+per campionatura dal veterinario di confine.132
 2 Gli organi del servizio veterinario di confine sono autorizzati a controllare anche
 
 invii d’esportazione di carne di altre specie animali nonché di prodotti a base di
 carne.
-Art. 75130
+Art. 75133
 
 Costi
 
 I costi della procedura di riconoscimento sono a carico dell’impresa d’esportazione.
 Quelli delle altre prestazioni secondo gli articoli 69 a 74 sono a carico di chi le
 chiede (art. 82).
-Art. 75a131
+Art. 75a134
 
 Ossa e cotenne
 
 L’esportazione di ossa e cotenne è disciplinata dall’articolo 77.
 
-128
+131
 
 Nuovo testo giusta il n. I dell’O del 15 ago. 1990, in vigore dal 1° ott. 1990
 (RU 1990 1357).
-129 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
-130 Nuovo testo giusta il n. I dell’O del 15 ago. 1990, in vigore dal 1° ott. 1990
+132 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
+133 Nuovo testo giusta il n. I dell’O del 15 ago. 1990, in vigore dal 1° ott. 1990
 (RU 1990 1357).
-131 Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3113).
+134 Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3113).
 
 37
 
@@ -2589,17 +2606,17 @@ alimentari e i dispositivi medici ai sensi dell’articolo 2 capoverso 2 della l
 
 b.
 
-gli articoli 64–68 per le altre merci.132
+gli articoli 64–68 per le altre merci.135
 
 3 Gli organi del servizio veterinario di confine sono autorizzati a controllare gli invii
 
 d’esportazione menzionati nel capoverso 1.
-Art. 76a133
+Art. 76a136
 
 Uova da cova
 
 Le uova da cova e gli imballaggi di uova da cova destinati all’invio verso la Comunità europea e la Norvegia devono essere stampigliati singolarmente con l’indicazione di provenienza CH-… (numero dell’azienda di provenienza).
-Art. 77134
+Art. 77137
 
 Sottoprodotti di origine animale
 
@@ -2619,7 +2636,7 @@ b.
 
 il richiedente prova che, in caso di restrizioni delle importazioni decise dal
 Paese di destinazione, può eliminare la merce all’interno del Paese ai sensi
-dell’articolo 39 OESPA135;
+dell’articolo 39 OESPA138;
 
 c.
 
@@ -2630,13 +2647,13 @@ di destinazione.
 
 al veterinario cantonale competente per lo stabilimento di eliminazione di cui al
 capoverso 2 lettera b.
-132
+135
 
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
-133 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
-134 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3113).
-135 RS 916.441.22
+136 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
+137 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3113).
+138 RS 916.441.22
 
 38
 
@@ -2650,7 +2667,7 @@ origine animale esportati vengano notificate ogni mese all’Ufficio federale.
 5È
 
 fatta salva l’autorizzazione dell’Ufficio federale dell’ambiente basata sulle
-normative concernenti i rifiuti secondo la legge del 7 ottobre 1983136 sulla protezione dell’ambiente.
+normative concernenti i rifiuti secondo la legge del 7 ottobre 1983139 sulla protezione dell’ambiente.
 
 Capitolo 5: Divieti d’importazione, di transito e d’esportazione
 Sezione 1:
@@ -2661,11 +2678,11 @@ Art. 78
 
 articoli 20 capoverso 1 e 22 capoverso 2 lettera g della legge del 9 marzo 1978 sulla
 protezione degli animali e l’articolo 66 capoverso 1 lettere d ed h dell’ordinanza del
-27 maggio 1981137 sulla protezione degli animali (macellazione senza stordimento,
+27 maggio 1981140 sulla protezione degli animali (macellazione senza stordimento,
 amputazione degli artigli a gatti e altri felini, recisione delle orecchie e della coda ai
 cani, soppressione degli organi vocali, accorciatura del fusto della coda ai cavalli e
 accorciatura della coda ai bovini, interventi chirurgici per procurare orecchie cadenti
-ai cani).138
+ai cani).141
 2 Gli animali sottoposti a pratiche vietate conformemente al capoverso 1 non pos-
 
 sono essere importati se sono stati esportati dalla Svizzera allo scopo di attuare le
@@ -2673,22 +2690,22 @@ pratiche vietate.
 3 È vietata l’importazione di cani con orecchie e code recise. Non sottostanno a que-
 
 sto divieto i cani appartenenti a stranieri che vengono temporaneamente in Svizzera
-per vacanze o altri brevi soggiorni nonché le importazioni a titolo di trasloco di masserizie.139
+per vacanze o altri brevi soggiorni nonché le importazioni a titolo di trasloco di masserizie.142
 4 È vietata l’importazione di carne e prodotti a base di carne di tartarughe come
 
-anche di prodotti con debole tenore di carne di tartaruga e di prodotti che non presentano più la struttura tissurale della carne.140
+anche di prodotti con debole tenore di carne di tartaruga e di prodotti che non presentano più la struttura tissurale della carne.143
 
-136
-137
-138
 139
+140
+141
+142
 
 RS 814.01
 RS 455.1
 Nuovo testo giusta il n. III 2 dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
-140 Vedi anche l’art. 90 qui di seguito.
+143 Vedi anche l’art. 90 qui di seguito.
 
 39
 
@@ -2699,7 +2716,7 @@ Agricoltura
 Sezione 2: Divieti per motivi di polizia epizootica
 Art. 79
 
-Divieto d’importazione e di transito di scimmie e lemuri141
+Divieto d’importazione e di transito di scimmie e lemuri144
 
 1 Sono vietati l’importazione e il transito di scimmie (Simiae) e di proscimmie (Pro-
 
@@ -2725,7 +2742,7 @@ d.
 
 ad essere importati come masserizie.
 
-Art. 79a142
+Art. 79a145
 
 Altri divieti d’importazione e di transito
 
@@ -2748,9 +2765,9 @@ Sezione 1: Trasporti internazionali di animali
 Art. 80
 1 I trasporti di animali devono soddisfare:
 
-141
-142
-143
+144
+145
+146
 
 40
 
@@ -2761,7 +2778,7 @@ nel trasporto internazionale;
 
 b.
 
-la legge federale del 9 marzo 1978 sulla protezione degli animali e la pertinente ordinanza del 27 maggio 1981143.
+la legge federale del 9 marzo 1978 sulla protezione degli animali e la pertinente ordinanza del 27 maggio 1981146.
 
 Introdotta dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
@@ -2774,14 +2791,14 @@ Importazione, transito ed esportazione di animali e prodotti animali
 2 Nel caso di trasporti per ferrovia e su strada, gli animali devono disporre almeno
 
 della superficie di carico indicata nell’allegato 4 dell’ordinanza del 27 maggio 1981
-sulla protezione degli animali.144
+sulla protezione degli animali.147
 3 Chi trasporta a titolo professionale animali da e verso la Comunità europea e la
 
-Norvegia, necessita di un’autorizzazione dell’Ufficio federale.145
+Norvegia, necessita di un’autorizzazione dell’Ufficio federale.148
 4 Per il trasporto professionale di animali domestici delle specie equina, bovina,
 
 ovina, caprina e suina da e verso la Comunità europea e la Norvegia occorre stilare
-un piano di trasporto, se il trasporto dura più di otto ore.146
+un piano di trasporto, se il trasporto dura più di otto ore.149
 
 Sezione 2: Mezzi di trasporto, impianti e dispositivi
 Art. 81
@@ -2790,7 +2807,7 @@ disinfettati.
 2 Gli organi del servizio veterinario di confine controllano sul luogo ufficiale se i
 
 mezzi di trasporto, gli impianti e i dispositivi soddisfano le esigenze della legislazione sulle epizoozie, sulle derrate alimentari e sulla protezione degli animali. Essi
-ordinano le misure necessarie o annunciano il caso all’autorità competente.147
+ordinano le misure necessarie o annunciano il caso all’autorità competente.150
 3 Il veterinario di confine può ordinare la pulitura e la disinfezione di mezzi di tra-
 
 sporto, impianti e dispositivi.
@@ -2799,22 +2816,22 @@ Capitolo 7: Emolumenti
 Art. 82
 1 Gli emolumenti per le prestazioni di servizio dell’Ufficio federale sono disciplinati
 
-nell’ordinanza del 30 ottobre 1985148 sulle tasse dell’Ufficio federale di veterinaria.
+nell’ordinanza del 30 ottobre 1985151 sulle tasse dell’Ufficio federale di veterinaria.
 2 I Cantoni possono riscuotere emolumenti conformemente al diritto cantonale per le
 
 prestazioni di servizio fornite in esecuzione della presente ordinanza.
 
-144
-145
-146
 147
+148
+149
+150
 
 Nuovo testo giusta il n. III 2 dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1411).
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
-148 RS 916.472
+151 RS 916.472
 
 41
 
@@ -2828,7 +2845,7 @@ Art. 83
 
 Decisioni
 
-Alle autorizzazioni e alle altre decisioni è applicabile la legge federale del 20 dicembre 1968149 sulla procedura amministrativa.
+Alle autorizzazioni e alle altre decisioni è applicabile la legge federale del 20 dicembre 1968152 sulla procedura amministrativa.
 Art. 84
 
 Procedura di ricorso
@@ -2838,13 +2855,8 @@ Procedura di ricorso
 denunzia e i proprietari degli animali e delle merci contestati possono fare opposizione, per scritto, presso l’Ufficio federale, al più tardi il giorno feriale successivo
 alla notifica della decisione o entro cinque giorni, ove si tratti di contestazioni
 secondo la legge del 9 ottobre 1992 sulle derrate alimentari. L’opposizione non ha
-effetto sospensivo; questo può essere accordato dall’Ufficio federale su domanda.150
-2 Le decisioni dell’Ufficio federale possono essere impugnate con ricorso alla Com-
-
-missione di ricorso DFE151.152
-3 Alle procedure di opposizione e di ricorso è applicabile la legge federale del
-
-20 dicembre 1968153 sulla procedura amministrativa.
+effetto sospensivo; questo può essere accordato dall’Ufficio federale su domanda.153
+2 e 3...154
 4 Contro le decisioni degli organi cantonali e comunali può essere fatto ricorso pres-
 
 so il servizio designato dal Cantone.
@@ -2863,20 +2875,22 @@ quanto possibile, gli animali la cui importazione è vietata giusta l’articolo
 
 le merci importati illegalmente scoperti all’interno del Paese e informa le autorità
 cantonali competenti per l’esecuzione della legislazione sulle derrate alimentari e
-sulle epizoozie. Queste autorità prendono immediatamente i provvedimenti d’ur-
+sulle epizoozie. Queste autorità prendono immediatamente i provvedimenti d’urgenza per salvaguardare la salute dell’uomo e degli animali come la quarantena, gli
+esami, la mattazione o l’eliminazione innocua.
+3 Se scoprono all’interno del Paese animali o merci importati illegalmente, le autori-
 
-149
-150
+tà cantonali li sequestrano, prendono immediatamente i provvedimenti d’urgenza per
+salvaguardare la salute dell’uomo e degli animali e denunciano i fatti all’Ufficio
+federale. Gli animali sottoposti all’ordinanza del 19 agosto 1981155 sulla conserva152
+153
 
 RS 172.021
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1411).
-151 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è
-stato tenuto conto in tutto il presente testo.
-152 Nuovo testo giusta il n. 39 dell’all. n. 3 all’O del 3 feb. 1993 concernente l’organizzazione
-e la procedura delle commissioni federali di ricorso e di arbitrato, in
-vigore dal 1° gen. 1994 (RS 173.31).
-153 RS 172.021
+154 Abrogati dal n. II 104 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+155 RS 453
 
 42
 
@@ -2884,13 +2898,7 @@ Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.11
 
-genza per salvaguardare la salute dell’uomo e degli animali come la quarantena, gli
-esami, la mattazione o l’eliminazione innocua.
-3 Se scoprono all’interno del Paese animali o merci importati illegalmente, le autori-
-
-tà cantonali li sequestrano, prendono immediatamente i provvedimenti d’urgenza per
-salvaguardare la salute dell’uomo e degli animali e denunciano i fatti all’Ufficio
-federale. Gli animali sottoposti all’ordinanza del 19 agosto 1981154 sulla conservazione delle specie possono essere sequestrati dall’Ufficio federale, previa consultazione delle autorità cantonali. Se è già avviata un’inchiesta penale amministrativa,
+zione delle specie possono essere sequestrati dall’Ufficio federale, previa consultazione delle autorità cantonali. Se è già avviata un’inchiesta penale amministrativa,
 l’autorità che conduce l’inchiesta sequestra, per quanto possibile, gli animali o le
 merci e prende le misure necessarie dopo aver consultato le autorità cantonali.
 4 L’autorità che ha ordinato il sequestro sistema gli animali e le merci sequestrati, a
@@ -2928,20 +2936,8 @@ dell’Ufficio federale.
 2 L’Amministrazione delle dogane notifica ed esegue per conto dell’Ufficio federale
 
 i decreti penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta dell’Amministrazione delle dogane.
-3 Sono determinanti le fattispecie del Codice penale svizzero155 nonché della legislazione su la protezione degli animali, le epizoozie, le derrate alimentari, l’agricoltura
+3 Sono determinanti le fattispecie del Codice penale svizzero156 nonché della legislazione su la protezione degli animali, le epizoozie, le derrate alimentari, l’agricoltura
 e le dogane.
-
-154
-155
-
-RS 453
-RS 311.0
-
-43
-
-916.443.11
-
-Agricoltura
 
 Capitolo 9: Disposizioni finali
 Sezione 1: Esecuzione
@@ -2950,7 +2946,19 @@ Art. 87
 
 mia e al Dipartimento federale delle finanze e, dal profilo tecnico, all’Ufficio federale e all’Amministrazione delle dogane.
 2 Per assicurare un’esecuzione conforme e uniforme, l’Ufficio federale emana le
-necessarie istruzioni d’esecuzione di carattere tecnico.156
+necessarie istruzioni d’esecuzione di carattere tecnico.157
+156
+157
+
+RS 311.0
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1411).
+
+43
+
+916.443.11
+
+Agricoltura
 
 Sezione 2: Abrogazioni e modificazioni
 Art. 88
@@ -2960,56 +2968,63 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 13 giugno 1977157 sulla normativa veterinaria per l’importazione, il transito e l’esportazione di animali e di merci;
+l’ordinanza del 13 giugno 1977158 sulla normativa veterinaria per l’importazione, il transito e l’esportazione di animali e di merci;
 
 b.
 
-l’ordinanza n. 4/68 dell’Ufficio veterinario federale del 22 gennaio 1968158
+l’ordinanza n. 4/68 dell’Ufficio veterinario federale del 22 gennaio 1968159
 concernente l’importazione e il transito di scimmie;
 
 c.
 
-l’ordinanza (1/74) del 13 maggio 1974159 concernente l’importazione e il
+l’ordinanza (1/74) del 13 maggio 1974160 concernente l’importazione e il
 transito di pappagalli e cocorite.
 
 Art. 89
 
 Diritto vigente: modificazione
 
-1. L’ordinanza del 27 maggio 1981160 sulla protezione degli animali
+1. L’ordinanza del 27 maggio 1981161 sulla protezione degli animali
 è modificata come segue:
 Art. 66 cpv. 1 lett. h
 ...
-
-156
-157
-158
-159
-160
-
-44
-
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1411).
-[RU 1977 1194, 1981 1248 art. 24 n. 1, 1984 679 art. 17 cpv. 2]
-[RU 1968 224]
-[RU 1974 1001]
-RS 455.1. Le mod. qui appresso sono inserite nell’O menzionata.
-
-Importazione, transito ed esportazione di animali e prodotti animali
-
-916.443.11
-
-2. L’ordinanza del 26 maggio 1936161 sulle derrate alimentari è modificata
+2. L’ordinanza del 26 maggio 1936162 sulle derrate alimentari è modificata
 come segue:
 Art. 127 cpv. 5
 ...
-3. L’ordinanza federale dell’11 ottobre 1957162 concernente l’ispezione delle carni è
+3. L’ordinanza federale dell’11 ottobre 1957163 concernente l’ispezione delle carni è
 modificata come segue:
 Art. 1 cpv. 3
 ...
 Art. 73
 ...
+
+158
+159
+160
+161
+162
+
+[RU 1977 1194, 1981 1248 art. 24 n. 1, 1984 679 art. 17 cpv. 2]
+[RU 1968 224]
+[RU 1974 1001]
+RS 455.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+[CS 4 473; RU 1948 499, 1951 132, 1952 905, 1954 1415, 1957 953 art. 120 cpv. 2 1009,
+1960 318, 1963 1198, 1964 941 1476, 1965 411 1316, 1966 525, 1967 1565, 1969 245,
+1971 162, 1972 373 art. 91 1977, 1973 II 962, 1975 653 662 1436, 1976 1718,
+1978 1585, 1979 1760, 1980 216 1155 1514, 1981 1364 2004, 1982 1966 2304,
+1983 254, 1984 427 602 876, 1985 633, 1986 418 1924 n. II 1, 1987 530 art. 14 1727,
+1988 1345, 1989 2365 2498, 1991 370 allegato n. 7 1981 n. II 2, 1993 920 art. 29 n. 2
+1996 838 art. 37. RU 1995 1491 art. 439 lett. a].
+163 [RU 1957 953, 1964 59, 1970 159, 1971 776, 1985 43, 1987 820, 1993 3373 n. II 2,
+1995 1666 all. 3 n. 1. RU 1997 1121 n. III 1]
+
+44
+
+Importazione, transito ed esportazione di animali e prodotti animali
+
+916.443.11
+
 Art. 74
 Abrogato
 Art. 80 cpv. 1 lett. b e c
@@ -3024,26 +3039,7 @@ Art. 108 cpv. 3
 ...
 Art. 111
 Abrogato
-
-161
-
-[CS 4 473; RU 1948 499, 1951 132, 1952 905, 1954 1415, 1957 953 art. 120 cpv. 2 1009,
-1960 318, 1963 1198, 1964 941 1476, 1965 411 1316, 1966 525, 1967 1565, 1969 245,
-1971 162, 1972 373 art. 91 1977, 1973 II 962, 1975 653 662 1436, 1976 1718,
-1978 1585, 1979 1760, 1980 216 1155 1514, 1981 1364 2004, 1982 1966 2304,
-1983 254, 1984 427 602 876, 1985 633, 1986 418 1924 n. II 1, 1987 530 art. 14 1727,
-1988 1345, 1989 2365 2498, 1991 370 allegato n. 7 1981 n. II 2, 1993 920 art. 29 n. 2
-1996 838 art. 37. RU 1995 1491 art. 439 lett. a].
-162 [RU 1957 953, 1964 59, 1970 159, 1971 776, 1985 43, 1987 820, 1993 3373 n. II 2,
-1995 1666 all. 3 n. 1. RU 1997 1121 n. III 1]
-
-45
-
-916.443.11
-
-Agricoltura
-
-4. L’ordinanza del 15 dicembre 1967163 sulle epizoozie è modificata come segue:
+4. L’ordinanza del 15 dicembre 1967164 sulle epizoozie è modificata come segue:
 Art. 2
 ...
 Art. 14 n. 14.1
@@ -3051,12 +3047,27 @@ Art. 16 n. 16.3
 ...
 Art. 61 n. 61.3
 ...
-5. L’ordinanza del 1° maggio 1974164 concernente la preparazione, l’importazione,
+5. L’ordinanza del 1° maggio 1974165 concernente la preparazione, l’importazione,
 il commercio e il controllo di prodotti immunobiologici per uso veterinario è
 modificata come segue:
 Art. 3 n. 3.2.2, 3.2.3, 3.2.4
 Abrogati
-6. L’ordinanza del 30 ottobre 1985165 sulle tasse dell’Ufficio federale
+
+164
+
+[RU 1967 2100, 1971 371, 1974 840 1130, 1976 1136, 1977 1194 art. 84 cpv. 1,
+1978 325, 1980 1064, 1981 572 art. 72 n. 4, 1982 1300, 1984 1039, 1985 1346, 1988 206,
+1990 375, 1991 370 all. n. 22 1333, 1993 920 art. 29 n. 4 3373.
+RU 1995 3716 art. 314 n. 1]
+165 [RU 1974 915, 1993 879 all. 3 n. 40. RU 1995 3805 art. 32]
+
+45
+
+916.443.11
+
+Agricoltura
+
+6. L’ordinanza del 30 ottobre 1985166 sulle tasse dell’Ufficio federale
 di veterinaria (OTUFV) è modificata come segue:
 Art. 15, periodo introduttivo e tavola lett. a, e ed f
 ...
@@ -3069,23 +3080,8 @@ Titolo precedente l’articolo 21
 Art. 21 titolo e cpv. 1 lett. b e d
 ...
 
-163
-
-[RU 1967 2100, 1971 371, 1974 840 1130, 1976 1136, 1977 1194 art. 84 cpv. 1,
-1978 325, 1980 1064, 1981 572 art. 72 n. 4, 1982 1300, 1984 1039, 1985 1346, 1988 206,
-1990 375, 1991 370 all. n. 22 1333, 1993 920 art. 29 n. 4 3373.
-RU 1995 3716 art. 314 n. 1]
-164 [RU 1974 915, 1993 879 all. 3 n. 40. RU 1995 3805 art. 32]
-165 RS 916.472. Le mod. qui appresso sono inserite nell’O menzionata.
-
-46
-
-Importazione, transito ed esportazione di animali e prodotti animali
-
-916.443.11
-
 Sezione 3: Disposizione transitoria
-Art. 90166
+Art. 90167
 
 Disposizione transitoria della modifica del 23 giugno 2004
 
@@ -3098,6 +3094,9 @@ Art. 91
 2 Entrano in vigore soltanto il 1° gennaio 1989:
 
 166
+167
+
+46
 
 a.
 
@@ -3108,15 +3107,13 @@ b.
 
 l’articolo 55 capoverso 1 lettere b, c, e ed f.
 
+RS 916.472. Le modifiche qui appresso sono inserite nell’O menzionata.
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3113).
 
-47
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.11
-
-Agricoltura
-
-Allegato167
+Allegato168
 
 Divieti di importazione e di transito nel traffico viaggiatori
 Tipo di merce
@@ -3152,10 +3149,16 @@ a
 Prodotti che nel traffico di merci commerciali devono essere sottoposti a un
 controllo veterinario di confine.
 
-167
+168
 
 Abrogato dal n. III 2 dell’O del 14 mag. 1997 (RU 1997 1121). Nuovo testo giusta
 il n. III 2 dell’O del 16 ott. 2002 (RU 2002 4065). Aggiornato dal n. II dell’O del
 23 giu. 2004 (RU 2004 3113).
 
+47
+
+916.443.11
+
 48
+
+Agricoltura
