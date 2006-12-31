@@ -4,8 +4,8 @@ sr: "916.310.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/53"
 title: "Ordonnance de l'OFAG du 7 décembre 1998 sur l'octroi de contributions dans l'élevage"
 lang: "fr"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20060201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’octroi de contributions dans l’élevage
 
 916.310.31
 
-du 7 décembre 1998 (Etat le 31 janvier 2006)
+du 7 décembre 1998 (Etat le 12 décembre 2006)
 
 L’Office fédéral de l’agriculture,
 vu les art. 6 et 28 de l’ordonnance du 7 décembre 1998 sur l’élevage1,
@@ -105,43 +105,43 @@ a.
 
 vaches (portantes ou non)
 
-1150
+1050
 
 b.
 
 génisses portantes
 
-1150
+1050
 
 c.
 
 vaches suitées
 
-1450
+1300
 
 d.
 
-taureaux (âgés de 9 à 24 mois)
+taureaux (9 à 24 mois)
 
-950
+850
 
 e.
 
-jeunes taureaux (âgés de 4 à 6 mois)
+jeune bétail (4 à 6 mois)
 
-350
+320
 
 f.
 
-jeune bétail (âgé de 7 à 9 mois)
+jeune bétail (7 à 9 mois)
 
-500
+450
 
 g.
 
-jeune bétail femelle (âgé de 10 à 20 mois)
+jeune bétail femelle (10 à 20 mois)
 
-650
+600. 4
 
 2 L’exportation vers d’autres pays donne droit, pour toutes les catégories, à des
 
@@ -159,22 +159,25 @@ d’ascendance.
 
 2
 3
+4
 
 2
 
-Introduite par le ch. I de l'O de l'OFAG du 16 déc. 2005, en vigueur depuis le
+Introduite par le ch. I de l’O de l’OFAG du 16 déc. 2005, en vigueur depuis le
 1er fév. 2006 (RO 2006 117).
-Nouvelle teneur selon le ch. I de l'O de l'OFAG du 16 déc. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 déc. 2005, en vigueur depuis le
 1er fév. 2006 (RO 2006 117).
+Nouvelle teneur selon le ch. I de l'O de l’OFAG du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5245).
 
 Octroi de contributions dans l’élevage
 
 916.310.31
 
-Art. 64
+Art. 65
 Contributions à l’exportation d’équidés
 
-Art. 75
+Art. 76
 
 Les contributions à l’exportation d’équidés des races reconnues s’élèvent à:
 a.
@@ -209,12 +212,12 @@ Entrée en vigueur
 Art. 9
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-4
 5
+6
 
-Abrogé par le ch. I de l'O de l'OFAG du 16 déc. 2005, avec effet au 1er fév. 2006
+Abrogé par le ch. I de l’O de l’OFAG du 16 déc. 2005, avec effet au 1er fév. 2006
 (RO 2006 117).
-Nouvelle teneur selon le ch. I de l'O de l'OFAG du 16 déc. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 déc. 2005, en vigueur depuis le
 1er fév. 2006 (RO 2006 117).
 
 3
