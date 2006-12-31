@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "540.12"
 title: "Verordnung über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/8061/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/8062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2215"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 1
 
-Verordnung über den Fähigkeitsausweis und
-gleichwertige Nachweise zur Führung eines
-gastwirtschaftlichen Betriebes1
+Verordnung
+über den Fähigkeitsausweis und gleichwertige Nachweise
+zur Führung eines gastwirtschaftlichen Betriebes1
 Vom 28. April 1998
 
 540.12
@@ -32,10 +32,11 @@ konstituiert sich selbst und zieht zu den Prüfungen erforderlichenfalls weitere
 Fachleute bei.
 2
 Mitglieder der Prüfungskommission haben in Ausstand zu treten, wenn Angestellte ihrer Betriebe geprüft werden, ferner bei der Prüfung der Ehegattin oder
-des Ehegatten, der oder des Verlobten, der Verwandten und Verschwägerten in
-auf- und absteigender Linie wie auch in der Seitenlinie bis und mit dem dritten
-Grad sowie bei Personen, deren gesetzlicher Vertreter oder Bevollmächtigter sie
-sind.
+des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners,
+der faktischen Lebenspartnerin oder des faktischen Lebenspartners, der oder des
+Verlobten, der Verwandten und Verschwägerten in auf- und absteigender Linie
+wie auch in der Seitenlinie bis und mit dem dritten Grad sowie bei Personen,
+deren gesetzlicher Vertreter oder Bevollmächtigter sie sind.1
 1
 
 GS 33.0121
@@ -67,6 +68,18 @@ Die Direktion kann den Bewerberinnen und Bewerbern die nachgesuchte
 Bewilligung zur Führung eines gastwirtschaftlichen Betriebes in besonders
 dringenden Fällen ausnahmsweise schon vor der Ablegung der Fachprüfungen,
 unter dem Vorbehalt der bestandenen Prüfung, erteilen.
+§ 24
+1
+2
+3
+4
+
+Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
+GS 21.425, SGS 540
+Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
+Aufgehoben am 11. April 2006 (GS 35.923), mit Wirkung ab 1. Mai 2006.
+
+78 - 1.1.2007
 
 §5
 Folgende Fächer werden geprüft:
@@ -78,39 +91,24 @@ e. Betriebsführung (Betriebsübernahmen, Mietrecht, Haftung, Mitarbeiterführun
 usw.)
 f. Lohnwesen und Sozialversicherungsrecht
 
-1 1
+1 2
 
 2
+
 Der Prüfungsstoff bestimmt sich nach den Richtlinien der Berufsverbände
 (Gastro-Suisse).
 3
 Die Prüfung erfolgt in deutscher Sprache und in der Regel schriftlich. Die
-Direktion erlässt nach Bedarf weitere Weisungen.2
-
-§ 24
-
+Direktion erlässt nach Bedarf weitere Weisungen.3
 §6
 1
-Die Leistungen in den Prüfungen werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.3
-2
-Die Prüfung gilt als bestanden, wenn keine Note der Prüfungsfächer gemäss
-
+Die Leistungen in den Prüfungen werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.4
 1
 2
 3
 4
 
-1
-2
-3
-
-Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
-GS 21.425, SGS 540
-Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
-Aufgehoben am 11. April 2006 (GS 35.923), mit Wirkung ab 1. Mai 2006.
-
-77 - 1.9.2006
-
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
 Fassung vom 18. Januar 2000 (GS 33.1058), in Kraft seit 1. Februar 2000.
 Fassung vom 12. März 2002 (GS 34.452), in Kraft seit 15. März 2002.
@@ -118,7 +116,9 @@ Fassung vom 12. März 2002 (GS 34.452), in Kraft seit 15. März 2002.
 540.12
 
 3
+2
 
+Die Prüfung gilt als bestanden, wenn keine Note der Prüfungsfächer gemäss
 § 5 Absatz 1 den Wert 4.0 unterschreitet.1
 3
 Haben Kandidatinnen und Kandidaten die Prüfung nicht bestanden, können sie
@@ -157,4 +157,4 @@ Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
 Aufgehoben am 11. April 2006 (GS 35.923), mit Wirkung ab 1. Mai 2006.
 GS 24.455, SGS 540.12
 
-77 - 1.9.2006
+78 - 1.1.2007
