@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.10"
 title: "Loi sur les établissements publics"
 lang: "fr"
-version: "2001-05-01"
-source: "https://www.lexfind.ch/tolv/58101/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/58103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10995"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ février
 Loi
 sur les établissements publics (LEP)
 
-Etat en
-mai 2001
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 2 mai 1990, et d'une commission
@@ -1219,8 +1220,8 @@ CHAPITRE 7
 Dispositions pénales
 Pénalités
 
-Art. 90 1Toute infraction aux dispositions de la présente loi ou de ses
-dispositions d'exécution est punie des arrêts ou de l'amende.
+Art. 9012) 1Toute infraction aux dispositions de la présente loi ou de ses
+dispositions d'exécution est punie de l'amende.
 2
 
 La tentative et la complicité sont punissables.
@@ -1247,19 +1248,23 @@ au même titre que l'hôte.
 Tapage ou trouble
 nocturne
 
-Art. 92 Quiconque fait du tapage dans un établissement public ou un cercle
+Art. 9213) Quiconque fait du tapage dans un établissement public ou un cercle
 ou trouble gravement de toute autre manière la paix et le bon ordre est
-punissable des arrêts ou de l'amende, pour autant qu'il ne tombe pas sous le
-coup des articles 35 (scandale) ou 37 (ivresse publique) du code pénal
-neuchâtelois, du 20 novembre 194012).
+punissable de l'amende, pour autant qu'il ne tombe pas sous le coup des
+articles 35 (scandale) ou 37 (ivresse publique) du code pénal neuchâtelois, du
+20 novembre 194014).
 
 11)
+
+RSN 152.130
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+13)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+14)
+RSN 312.0
 12)
 
 16
-
-RSN 152.130
-RSN 312.0
 
 933.10
 CHAPITRE 8
@@ -1291,19 +1296,19 @@ Dispositions
 modifiées
 
 Art. 95 1L'article 28 de la loi sur la police du commerce, du 30 septembre
-199113), est complété par la disposition suivante:
-Art. 2814)
+199115), est complété par la disposition suivante:
+Art. 2816)
 2
 
 Le chapitre 4 de la loi sur la police du commerce est complété par la section
 10 suivante:
-Art. 80a à 80c15)
+Art. 80a à 80c17)
 Dispositions
 abrogées
 
 Art. 96 Dès l'entrée en vigueur de la présente loi, la loi sur les établissements
 publics, les cercles, les débits de boissons alcooliques et autres
-établissements analogues, du 2 juillet 196216), est abrogée.
+établissements analogues, du 2 juillet 196218), est abrogée.
 
 Promulgation
 
@@ -1321,14 +1326,14 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 23 juin 1993.
 L'entrée en vigueur est fixée avec effet au 1er juillet 1993.
 
-13)
+15)
 
 RSN 941.01
 Texte inséré dans ladite loi
-15)
+17)
 Texte inséré dans ladite loi
-16)
+18)
 RLN III 146
-14)
+16)
 
 17
