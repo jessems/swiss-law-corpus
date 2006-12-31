@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.095"
 title: "Tarifordnung für Organisationen der häuslichen Pflege und Betreuung"
 lang: "rm"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/45311/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45312/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8446"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 506.095 Reglament da tariffas per organisaziuns da la tgira e da l'assistenza a chasa
 sa basond sin l'art. 27 da la lescha per promover la tgira da malsauns 1
 relaschà da la regenza ils 26 da settember 1994
-Art.
-
 1 2
+
+Art.
 
 Tariffaziun
 1. prestaziuns da tgira
@@ -25,19 +25,17 @@ prestaziuns e da l'associaziun chantunala da las cassas da malsauns grischunas e
 relaziun senza contract valan las tariffas relaschadas da la regenza.
 2 ... 3
 
-Art.
-1
-
 2 4
+
+Art.
 
 2. prestaziuns da tegnairchasa
 
-5 Las tariffas per las prestaziuns da tegnairchasa ston vegnir fixadas uschia ch'ellas cuvran en general almain 20
+1 … 5
 
-pertschient da las expensas per questas prestaziuns.
+6 La tariffa maximala vegn fixada sin 25 francs l'ura, la tariffa minimala sin 22 francs l'ura. A partir da la 31avla ura per
+mais importa la tariffa maximala 20 francs l'ura e la tariffa minimala 18 francs l'ura.
 2
-
-6 La tariffa maximala vegn fixada sin 20 francs l'ura, la tariffa minimala sin 14 francs l'ura.
 
 3
 
@@ -139,11 +137,11 @@ numer da l'artitgel tenor CR dals 7 da fanadur 1998
 
 5
 
-versiun tenor CR dals 7 da fanadur 1998
+abolì tenor CR dals 7 da november 2006; entrà en vigur il 1. da schaner 2007
 
 6
 
-versiun tenor CR dal 1. d'avrigl 2003
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
 
 7
 
@@ -159,7 +157,7 @@ versiun tenor CR dals 7 da fanadur 1998
 
 10
 
-versiun marginalia tenor CR dals 11 da favrer 1997
+versiun marginala tenor CR dals 11 da favrer 1997
 
 11
 
