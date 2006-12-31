@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "975.2"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/65944/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12780"
 format: "pdf"
 ---
@@ -176,8 +176,7 @@ Widerhandlungen
 1
 
 Wer Vorschriften dieses Gesetzes oder Verfügungen, die gestützt auf
-dieses Gesetz erlassen sind, zuwiderhandelt, wird mit Haft oder Busse
-bestraft.
+dieses Gesetz erlassen sind, zuwiderhandelt, wird mit Busse bestraft.8
 2
 
 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
@@ -189,8 +188,8 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden die damit im Widerspruch
 stehenden Vorschriften aufgehoben, insbesondere:
 a. das Gesetz über die Handhabung der Sonn- und Festtagspolizei vom
-24. April 18878;
-b. das Ladenschlussgesetz vom 14. Mai 19399.
+24. April 18879;
+b. das Ladenschlussgesetz vom 14. Mai 193910.
 Art. 13
 
 Vollzugsvorschriften
@@ -218,17 +217,21 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 7
 8
 9
+10
 
 LB XV, 160; geändert durch das Markt- und Gewerbegesetz vom 20. Februar 1994, in
 Kraft seit 1. Juli 1994 (LB XXIII, 14), das Gesetz über die Bereinigung des Landbuches
 (Bereinigungsgesetz) vom 30. November 2000, in Kraft seit 1. Januar 2001 (ABl 2000,
-1371), und das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli
-2005 (ABl 2005, 553)
+1371), das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005
+(ABl 2005, 553), und das Einführungsgesetz zur Änderung des Strafgesetzbuches und
+des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in
+Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
 GDB 101
 GDB 101
 SR 822.11
 Aufgehoben durch Art. 2 Abs. 2 des Bereinigungsgesetzes vom 30. November 2000
 Geändert durch Art. 29 Abs. 2 des Markt- und Gewerbegesetzes vom 20. Februar 1994
 Aufgehoben durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. I.5.)
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 19.)
 LB II, 1
 LB VII, 310
