@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "142.251"
 title: "Verordnung über Taggelder und Spesen"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/186903/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/186904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2323"
 format: "pdf"
 ---
 
-909
+956
 
 Ausserrhodische Gesetzessammlung
 Ausserrhodische Gesetzessammlung
@@ -18,39 +18,31 @@ Ausserrhodische Gesetzessammlung
 
 Verordnung
 über Taggelder und Spesen
-Änderung vom 20. Juni 2005
-Der Kantonsrat des Kantons Appenzell Ausserrhoden
+Änderung vom 25. September 20061)
+Der Kantonsrat von Appenzell Ausserrhoden
 beschliesst:
 I.
 Die Verordnung vom 11. Juni 1990 über Taggelder und Spesen wird wie folgt
 geändert:
-
-IIa. Zulagen
-Art. 11a
-Neben den Taggeldern und Spesen werden im Sinne einer Grundentschädigung pro Amtsjahr folgende Zulagen ausgerichtet:
-a) Kantonsratspräsidentin / Kantonsratspräsident
-Fr. 4000.–
-b) Staatswirtschaftliche Kommission
-Präsidium:
-Fr. 4000.–
-Mitglieder:
-Fr. 3000.–
-c) Finanzkommission
-Präsidium:
-Fr. 2000.–
-Ständige Mitglieder:
-Fr. 1000.–
-d) Landes-Bau- und Strassenkommission
-Mitglieder
-Fr. 1200.–
+Art. 3, aufgehoben.
+Art. 4
 1
-
+Für die Sitzungen der vom Regierungsrat gewählten Kommissionen, bei Abordnungen, Konferenzen, Inspektionen usw. werden ausgerichtet:
+– ganzer Tag
+Fr. 150.–
+– halber Tag
+Fr. 75.–
 2
-Bei einem Rücktritt oder einer Ersatzwahl während eines Amtsjahres wird die
-Zulage pro rata ausgerichtet.
-3
-
-Die Zulage wird jeweils am Ende eines abgelaufenen Amtsjahres ausbezahlt.
+Kommissionspräsidenten, die nicht dem Regierungsrat angehören und
+nicht vom Kantonsrat gewählt werden, erhalten pro Sitzung eine Zulage von
+Fr. 30.–.
+Art. 11 Abs. 2 Satz 2, aufgehoben.
+Überschrift IIa., aufgehoben.
+Art. 11a, aufgehoben.
 
 II.
-Diese Änderung tritt am 1. Juni 2005 in Kraft.
+Diese Änderung tritt am 1. Januar 2007 in Kraft.
+
+1)
+
+Vgl. Änderung der Geschäftsordnung des Kantonsrates (bGS 141.2) vom 25. September 2006 (lf. Nr. 955)
