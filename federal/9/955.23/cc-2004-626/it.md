@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordinanza del 25 agosto 2004 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20060529-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di riciclaggio di denaro
 955.23
 
 (OURD)
-del 25 agosto 2004 (Stato 23 maggio 2006)
+del 25 agosto 2004 (Stato 21 novembre 2006)
 
 Il Consiglio federale svizzero,
 vista la legge del 10 ottobre 19971 sul riciclaggio di denaro (LRD);
@@ -210,13 +210,19 @@ Accesso ai sistemi d’informazione
 
 1 Per adempiere i suoi compiti legali, l’Ufficio di comunicazione può verificare
 
-mediante una procedura di richiamo (on line) se il nome della persona che gli è stato
-comunicato o denunciato è registrato in una delle seguenti banche dati:
+mediante una procedura di richiamo (on line) se il nome della persona oggetto della
+comunicazione o della denuncia è registrato in una delle seguenti banche dati:5
 a.
 
 sistema di ricerca informatizzato di persone e oggetti RIPOL;
 
-b.5 Sistema d’informazione centrale sulla migrazione (SIMIC);
+b.6 sistema d’informazione centrale sulla migrazione SIMIC;
+bbis.7sistema automatizzato di registrazione delle persone AUPER;
+
+5
+6
+7
+
 c.
 
 sistema informatizzato di gestione e indice informatizzato delle persone e dei
@@ -230,14 +236,11 @@ e.
 
 casellario giudiziale informatizzato VOSTRA.
 
-2 Il titolare della collezione di dati può autorizzare l’Ufficio di comunicazione ad
-
-accedere ad altri dati.
-
-5
-
-Nuovo testo giusta il n. 14 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
-d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
+Nuovo testo giusta il n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4641).
+Nuovo testo giusta il n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4641).
+Introdotta n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4641).
 
 3
 
@@ -245,6 +248,9 @@ d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.5
 
 Riciclaggio di denaro
 
+2 Il titolare della collezione di dati può autorizzare l’Ufficio di comunicazione ad
+
+accedere ad altri dati.
 Art. 6
 
 Ricerca di informazioni
@@ -303,20 +309,20 @@ intrapresi a condizione che circostanze particolari non vi si oppongano.
 2 Se l’affare è stato trasmesso a un’autorità di perseguimento penale, non può essere
 
 fornita alcuna informazione all’intermediario finanziario senza una previa autorizzazione da parte dell’autorità in questione.
+
+4
+
+Ufficio di comunicazione
+
 Art. 10
+
+955.23
 
 Informazione delle autorità di vigilanza
 
 1 L’Ufficio di comunicazione può informare le autorità di vigilanza designate dalle
 
 leggi specifiche e l’autorità di controllo per la lotta contro il riciclaggio di denaro sui
-
-4
-
-Ufficio di comunicazione
-
-955.23
-
 passi intrapresi se le denunce ai sensi dell’articolo 2 lettere b–d sono sporte da tali
 autorità.
 2 Se constata che un intermediario finanziario non ha osservato i suoi obblighi di
@@ -384,6 +390,11 @@ autorità federali e cantonali di perseguimento penale;
 b.
 
 autorità federali e cantonali di polizia;
+5
+
+955.23
+
+Riciclaggio di denaro
 
 c.
 
@@ -392,12 +403,6 @@ autorità di vigilanza designate da leggi specifiche secondo l’articolo 12 LRD
 d.
 
 autorità di controllo per la lotta contro il riciclaggio di denaro.
-
-5
-
-955.23
-
-Riciclaggio di denaro
 
 2 Se è a conoscenza del fatto che un’autorità di perseguimento penale sta già condu-
 
@@ -472,14 +477,14 @@ b.
 domande di assistenza amministrativa e giudiziaria secondo gli articoli 12 e
 13;
 
+955.23
+
+Ufficio di comunicazione
+
 c.
 
 comunicazioni delle autorità di polizia concernenti le inchieste condotte
 prima dell’apertura di un’inchiesta di polizia giudiziaria;
-
-955.23
-
-Ufficio di comunicazione
 
 d.
 
@@ -538,7 +543,7 @@ b.
 
 le persone e le società, nei riguardi delle quali esiste il sospetto fondato di
 appartenenza a un’organizzazione criminale ai sensi dell’articolo 260ter
-oppure di finanziamento del terrorismo ai sensi dell’articolo 260quinquies CP6;
+oppure di finanziamento del terrorismo ai sensi dell’articolo 260quinquies CP8;
 
 c.
 
@@ -557,7 +562,7 @@ Codificazione
 
 La trasmissione dei dati del GEWA è codificata dall’inizio alla fine.
 
-6
+8
 
 RS 311.0
 
@@ -614,9 +619,9 @@ Art. 19
 
 Sicurezza dei dati e aggiornamento
 
-1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 19937 relativa alla legge
+1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 19939 relativa alla legge
 
-federale sulla protezione dei dati e dall’ordinanza del 26 settembre 20038 sull’informatica nell’Amministrazione federale.
+federale sulla protezione dei dati e dall’ordinanza del 26 settembre 200310 sull’informatica nell’Amministrazione federale.
 2 L’Ufficio federale di polizia stabilisce in un regolamento di trattamento dei dati le
 
 misure tecniche e organizzative intese a impedire il trattamento non autorizzato dei
@@ -627,8 +632,8 @@ Accesso al GEWA
 
 1 Hanno accesso al GEWA mediante una procedura di richiamo on line:
 
-7
-8
+9
+10
 
 8
 
@@ -748,8 +753,8 @@ Art. 24
 Controllo
 
 I dati personali sono trasmessi, su richiesta, alle autorità federali e cantonali di
-vigilanza e all’Incaricato federale della protezione dei dati per l’esercizio delle loro
-funzioni di controllo.
+vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza11 per
+l’esercizio delle loro funzioni di controllo.
 Art. 25
 
 Comunicazione di dati
@@ -784,19 +789,25 @@ Informazione delle persone interessate
 
 Il trattamento delle domande d’informazione concernenti i dati del GEWA è retto
 dall’articolo 14 LUC.
+
+11
+
+10
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+
+Ufficio di comunicazione
+
 Art. 28
+
+955.23
 
 Durata della conservazione e cancellazione dei dati
 
 1 L’Ufficio di comunicazione conserva i dati memorizzati nel GEWA per dieci anni al
 
 massimo a partire dalla loro registrazione. Le registrazioni sono cancellate singolarmente.
-10
-
-Ufficio di comunicazione
-
-955.23
-
 2 Se una persona figura in diverse registrazioni, l’Ufficio di comunicazione cancella
 
 soltanto i dati il cui termine di conservazione è scaduto. I dati relativi alla persona
@@ -806,29 +817,37 @@ Art. 29
 Consegna di dati e documenti all’Archivio federale
 
 La consegna di dati e documenti dell’Ufficio di comunicazione all’Archivio federale
-è disciplinata dalla legge federale del 26 giugno 1998 9 sull’archiviazione e dalle
-relative ordinanze d’esecuzione10.
+è disciplinata dalla legge federale del 26 giugno 199812 sull’archiviazione e dalle
+relative ordinanze d’esecuzione13.
 
 Capitolo 7: Disposizioni finali
 Art. 30
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 16 marzo 199811 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
+L’ordinanza del 16 marzo 199814 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
 Art. 31
 
-Entrata in vigore
+Entrata in vigore e durata di validità15
 
-La presente ordinanza entra in vigore il 1° ottobre 2004 con effetto sino al 31 dicembre 2006.
+1 La presente ordinanza entra in vigore il 1° ottobre 2004 con effetto sino al 31
 
-9
-10
-11
+dicembre 2006.
+2 La validità della presente ordinanza è prorogata fino al 31 dicembre 2008.16
+
+12
+13
+14
+15
+16
 
 RS 152.1
 RS 152.11/.22
 [RU 1998 905, 2000 1369 art. 30 n. 2, 2002 96 art. 30 111 art. 19 n. 2 4362,
 2003 3687 all. n. II 6]
+Nuovo testo giusta il n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4641).
+Introdotto dal n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4641).
 
 11
 

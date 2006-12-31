@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Verordnung vom 25. August 2004 über die Meldestelle für Geldwäscherei (MGwV)"
 short: "MGwV"
 lang: "de"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20060529-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 955.23
 
 (MGwV)
-vom 25. August 2004 (Stand am 23. Mai 2006)
+vom 25. August 2004 (Stand am 21. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Geldwäschereigesetz vom 10. Oktober 19971 (GwG)
@@ -208,7 +208,8 @@ a.
 
 automatisiertes Fahndungssystem RIPOL;
 
-b.5 Zentrales Migrationsinformationssystem (ZEMIS);
+b.5 zentrales Migrationsinformationssystem ZEMIS;
+bbis.6automatisiertes Personenregistratursystem AUPER;
 c.
 
 informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem IPAS;
@@ -224,11 +225,13 @@ vollautomatisiertes Strafregister VOSTRA.
 2 Der Inhaber der Datensammlung kann die Meldestelle ermächtigen, auf weitere
 
 Daten zuzugreifen.
-
 5
+6
 
-Fassung gemäss Anhang 3 Ziff. 14 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
+Fassung gemäss Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4641).
+Eingefügt durch Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4641).
 
 3
 
@@ -261,8 +264,7 @@ die Person oder Gesellschaft polizeilich aktenkundig ist;
 c.
 
 die angezeigte Person über einen Wohnsitz in der Schweiz verfügt, das
-Recht hat, sich in der Schweiz aufzuhalten, und befugt ist, hier einer
-Erwerbstätigkeit nachzugehen;
+Recht hat, sich in der Schweiz aufzuhalten, und befugt ist, hier einer Erwerbstätigkeit nachzugehen;
 
 d.
 
@@ -462,8 +464,7 @@ Amts- und Rechtshilfeersuchen nach den Artikeln 12 und 13;
 
 c.
 
-Mitteilungen über polizeiliche Ermittlungen, die vor der Eröffnung eines
-gerichtspolizeilischen Ermittlungsverfahrens durchgeführt werden;
+Mitteilungen über polizeiliche Ermittlungen, die vor der Eröffnung eines gerichtspolizeilischen Ermittlungsverfahrens durchgeführt werden;
 
 d.
 
@@ -525,13 +526,12 @@ b.
 
 Personen und Gesellschaften, gegen die der begründete Verdacht besteht,
 dass sie einer kriminellen Organisation im Sinne von Artikel 260ter angehören oder die Finanzierung des Terrorismus im Sinne von Artikel 260quinquies
-StGB6 unterstützen;
+StGB7 unterstützen;
 
 c.
 
 Personen, gegen die der begründete Verdacht besteht, dass sie Straftaten
-vorbereiten, begehen oder unterstützten, bei denen die Mitwirkung einer
-Organisation nach Buchstabe b vermutet wird.
+vorbereiten, begehen oder unterstützten, bei denen die Mitwirkung einer Organisation nach Buchstabe b vermutet wird.
 
 3 Über Drittpersonen, auf die die Kriterien nach den Absätzen 1 und 2 nicht zutref-
 
@@ -542,7 +542,7 @@ Chiffrierung
 
 Die Übertragung von Daten des GEWA muss während des gesamten Übertragungsvorganges in chiffrierter Form erfolgen.
 
-6
+7
 
 SR 311.0
 
@@ -601,9 +601,9 @@ Art. 19
 
 Datensicherheit und Protokollierung
 
-1 Für die Datensicherheit gelten die Verordnung vom 14. Juni 19937 zum Bundes-
+1 Für die Datensicherheit gelten die Verordnung vom 14. Juni 19938 zum Bundes-
 
-gesetz über den Datenschutz und die Bundesinformatikverordnung vom 26. September 20038.
+gesetz über den Datenschutz und die Bundesinformatikverordnung vom 26. September 20039.
 2 Das Bundesamt für Polizei regelt in einem Datenbearbeitungsreglement die orga-
 
 nisatorischen und technischen Massnahmen, die unbefugtes Bearbeiten der Daten
@@ -614,21 +614,20 @@ Zugriff auf das GEWA
 
 1 Zugriff auf das GEWA haben mittels eines Online-Abrufverfahrens:
 
-7
 8
+9
 
 8
 
 a.
 
-die Polizei- und Strafverfolgungsbehörden des Bundes und der Kantone,
-deren gesetzliche Aufgabe der Kampf gegen die Geldwäscherei, das organisierte Verbrechen und die Terrorismusfinanzierung ist: im Rahmen von
+die Polizei- und Strafverfolgungsbehörden des Bundes und der Kantone, deren gesetzliche Aufgabe der Kampf gegen die Geldwäscherei, das organisierte Verbrechen und die Terrorismusfinanzierung ist: im Rahmen von
 Voruntersuchungen und von gerichtspolizeilichen Ermittlungen;
 
 b.
 
-der Dienst für Analyse und Prävention des Bundesamtes für Polizei: zur
-Erstellung von Analysen über die Geldwäscherei, das organisierte Verbrechen und die Terrorismusfinanzierung;
+der Dienst für Analyse und Prävention des Bundesamtes für Polizei: zur Erstellung von Analysen über die Geldwäscherei, das organisierte Verbrechen
+und die Terrorismusfinanzierung;
 
 c.
 
@@ -729,8 +728,8 @@ Art. 24
 Kontrolle
 
 Die Personendaten werden den Aufsichtsbehörden des Bundes und der Kantone
-sowie dem Eidgenössischen Datenschutzbeauftragten auf Verlangen übermittelt,
-damit diese ihre Kontrollfunktion erfüllen können.
+sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten10 auf
+Verlangen übermittelt, damit diese ihre Kontrollfunktion erfüllen können.
 Art. 25
 
 Weitergabe von Daten
@@ -771,8 +770,12 @@ Dauer der Aufbewahrung und Löschen der Daten
 
 die Meldestelle während höchsten zehn Jahren aufbewahrt. Die Einträge werden
 einzeln gelöscht.
+10
 
 10
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 955.23
 
@@ -787,31 +790,41 @@ Art. 29
 Übergabe der Daten und der Dokumente an das Bundesarchiv
 
 Die Ablieferung von Daten und Unterlagen der Meldestelle an das Bundesarchiv
-richtet sich nach dem Archivierungsgesetz vom 26. Juni 19989 und nach seinen
-Ausführungsvorschriften10.
+richtet sich nach dem Archivierungsgesetz vom 26. Juni 199811 und nach seinen
+Ausführungsvorschriften12.
 
 7. Kapitel: Schlussbestimmungen
 Art. 30
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. März 199811 über die Meldestelle für Geldwäscherei wird
+Die Verordnung vom 16. März 199813 über die Meldestelle für Geldwäscherei wird
 aufgehoben.
 Art. 31
 
-Inkrafttreten
+Inkrafttreten und Geltungsdauer14
 
-Diese Verordnung tritt am 1. Oktober 2004 in Kraft und gilt bis zum 31. Dezember
+1 Diese Verordnung tritt am 1. Oktober 2004 in Kraft und gilt bis zum 31. Dezember
+
 2006.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2008 verlän-
 
-9
-10
+gert.15
+
 11
+12
+13
+14
+15
 
 SR 152.1
 SR 152.11/.22
 [AS 1998 905, 2000 1369 Art. 30 Ziff. 2, 2002 96 Art. 30 111 Art. 19 Ziff. 2 4362,
 2003 3687 Anhang Ziff. II 6]
+Fassung gemäss Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4641).
+Eingefügt durch Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4641).
 
 11
 
