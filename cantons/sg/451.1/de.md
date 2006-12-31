@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/72844/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14416"
 format: "pdf"
 ---
@@ -55,26 +55,28 @@ erfasst oder die Anordnungen des Gemeinderates nicht ausreichen.
 2 Sie wirkt nach Möglichkeit mit den beteiligten Gemeindebehörden
 zusammen.
 b) Notverordnungen
-Art. 5.
-1 Die Regierung 6 kann für beschränkte Zeit die zur Abwehr einer schweren
+Art. 5.6
+1
+Die Regierung kann für beschränkte Zeit die zur Abwehr einer schweren
 und unmittelbaren Gefährdung oder Störung der öffentlichen Sicherheit und
 Ordnung erforderlichen Notverordnungen erlassen und für Widerhandlungen
-Haft, Busse oder Verweis androhen.
-2 Notverordnungen werden längstens ein Jahr angewendet. 7
+Busse oder Verweis androhen.
+2 Notverordnungen werden längstens ein Jahr angewendet.
 Aufsicht über die Kantonspolizei
 Art. 6.
-1 Die Regierung 8 übt die Oberaufsicht über die Kantonspolizei aus.
+1
+Die Regierung 7 übt die Oberaufsicht über die Kantonspolizei aus.
 2 Das unmittelbare Aufsichts- und Weisungsrecht steht dem zuständigen
-Departement9 zu.
+Departement8 zu.
 
 Verfügung über die Polizeikräfte der Gemeinde
 Art. 7.
-1 Wenn besondere Vorkommnisse es erfordern, kann die Regierung 10 nach
+1 Wenn besondere Vorkommnisse es erfordern, kann die Regierung 9 nach
 Anhören des Gemeinderates für begrenzte Zeit über die Polizeikräfte der
 Gemeinde verfügen.
 
 2. Bezirksammann
-Art. 8.11
+Art. 8.10
 
 3. Gemeinderat
 Polizeiliche Anordnungen
@@ -107,16 +109,16 @@ a) wirken bei der Wahrung der öffentlichen Sicherheit und Ordnung mit und
 treffen bei unmittelbarer Gefährdung oder Störung die unaufschiebbaren
 Massnahmen;
 b) führen Ermittlungen gemäss der Gesetzgebung über die
-Strafrechtspflege12 durch;
+Strafrechtspflege11 durch;
 c) überwachen und regeln den Verkehr auf öffentlichen Strassen gemäss der
-Gesetzgebung über den Strassenverkehr13;
+Gesetzgebung über den Strassenverkehr12;
 d) führen Aufträge von Verwaltungsorganen und Gerichten aus, soweit die
 polizeiliche Mithilfe in Gesetzen oder Verordnungen vorgesehen oder zum
-Vollzug von Gesetzen und Verordnungen unerlässlich ist;14
+Vollzug von Gesetzen und Verordnungen unerlässlich ist;13
 e) unterstützen die Unfall- und Verbrechensverhütung;
 f) leisten Hilfe bei Unglücksfällen und suchen nach vermissten Personen.
 Gemeindepolizeiliche Aufgaben
-Art. 13.15
+Art. 13.14
 1 Gemeindepolizeiliche Aufgaben sind:
 a) die Ausübung der Sicherheitspolizei;
 b) die Überwachung des ruhenden Verkehrs;
@@ -151,32 +153,32 @@ Kommandant
 Art. 17.
 1
 Der Polizeikommandant führt die Kantonspolizei und ist für ihre Aus- und
-Weiterbildung verantwortlich.16
+Weiterbildung verantwortlich.15
 2 Er kann Disziplinarfälle selber erledigen, wenn als Massnahme nur ein
-Verweis in Frage kommt.17
+Verweis in Frage kommt.16
 Wahl
 Art. 18.
 1
-Die Regierung wählt die Offiziere, das zuständige Departement 18 die
-übrigen Angehörigen der Kantonspolizei.19
+Die Regierung wählt die Offiziere, das zuständige Departement 17 die
+übrigen Angehörigen der Kantonspolizei.18
 2 Wer in die Kantonspolizei eintreten will, muss in der Regel eine
 Polizeischule besucht haben.
 Grenzpolizei und Seepolizei
 Art. 19.
-1 Die Regierung 20 kann grenzpolizeiliche und seepolizeiliche Aufgaben
+1 Die Regierung 19 kann grenzpolizeiliche und seepolizeiliche Aufgaben
 Beamten und Angestellten übertragen, die nicht der Kantonspolizei
 angehören.
 Hilfskräfte
-Art. 20.21
+Art. 20.20
 1
-Das zuständige Departement22 kann in besonderen Fällen Privaten
+Das zuständige Departement21 kann in besonderen Fällen Privaten
 verkehrspolizeiliche Aufgaben übertragen.
 2 Es kann Vereinbarungen über die Zusammenarbeit mit Privaten für den
 Transport von Häftlingen abschliessen.
 3 Das Polizeikommando regelt den Einsatz der Privaten.
 Polizeiassistenzdienst
 a) Grundsatz
-Art. 20bis.23
+Art. 20bis.22
 1
 Die Regierung kann zur Unterstützung der Kantonspolizei für die
 Bewältigung von ausserordentlichen Lagen einen unbewaffneten
@@ -186,7 +188,7 @@ Der Polizeiassistenzdienst wird aus Schutzdienstpflichtigen gebildet. Die
 Kantonspolizei trägt die Verantwortung und die Kosten für die fachliche
 Ausbildung und den Einsatz.
 b) Einsatz
-Art. 20ter.24
+Art. 20ter.23
 1 Die Kantonspolizei kann Angehörige des Polizeiassistenzdienstes einsetzen
 für:
 a) Zutrittskontrollen und Objektschutz;
@@ -200,7 +202,7 @@ Polizeikorps.
 Der Polizeikommandant bietet die Angehörigen des Polizeiassistenzdienstes
 für den Einsatz auf.
 Rechtsbeistand
-Art. 21.25
+Art. 21.24
 1
 Das zuständige Departement kann Polizeibeamten, Hilfskräften und
 Angehörigen des Polizeiassistenzdienstes einen Rechtsbeistand bestellen,
@@ -212,7 +214,7 @@ Ergänzende Vorschriften
 
 Art. 22.
 1
-Die Regierung 26 erlässt durch Verordnung27 ergänzende Vorschriften über:
+Die Regierung 25 erlässt durch Verordnung26 ergänzende Vorschriften über:
 a) die Organisation der Kantonspolizei;
 b) die Disziplinarrechtspflege in Fällen, wo als Massnahme nur ein Verweis
 in Frage kommt;
@@ -228,7 +230,7 @@ Polizeikräfte unterhalten.
 2
 Sie regelt Stellung und Einsatz durch Reglement.
 Stadtpolizei St.Gallen
-Art. 24.28
+Art. 24.27
 1
 In der politischen Gemeinde St.Gallen erfüllt die Stadtpolizei die
 gemeindepolizeilichen Aufgaben.
@@ -251,13 +253,13 @@ Die Kantonspolizei erfüllt die gemeindepolizeilichen Aufgaben, soweit die
 Gemeinde keine Polizeikräfte unterhält.
 2
 Sie überwacht den ruhenden Verkehr, soweit dadurch keine
-ausserordentliche Beanspruchung entsteht.29
+ausserordentliche Beanspruchung entsteht.28
 3
-Das zuständige Departement30 kann mit der Gemeinde vereinbaren, dass die
+Das zuständige Departement29 kann mit der Gemeinde vereinbaren, dass die
 Kantonspolizei gemeindepolizeiliche Aufgaben wahrnimmt, die über die
-gesetzliche Verpflichtung hinausgehen.31
+gesetzliche Verpflichtung hinausgehen.30
 Vergütung
-Art. 27.32
+Art. 27.31
 1 Die Gemeinde vergütet dem Kanton für die Dienstleistungen der
 Kantonspolizei Fr. 1700.- je 100 Einwohner. Der Ansatz wird der Teuerung
 angepasst.
@@ -271,45 +273,50 @@ gemeindepolizeilicher Aufgaben, die über die gesetzliche Verpflichtung
 hinausgehen.
 
 4. Polizeiliche Befugnisse
-Feststellung der Personalien
-a) fahndungspolizeiliche Kontrolle33
-Art. 28.
+Anhaltung
+Art. 28.32
 1
-Die Polizei kann im Rahmen fahndungspolizeilicher Kontrollen eine Person
-zur Feststellung ihrer Personalien anhalten.
+Die Polizei kann im Zuge einer Fahndung oder zur Aufdeckung einer
+strafbaren Handlung eine Person anhalten, ihre Identität feststellen und
+abklären, ob nach ihr oder nach Sachen, die sich in ihrem Gewahrsam
+befinden, gefahndet wird.
 2
 Die angehaltene Person kann zum Polizeiposten geführt werden, wenn sie
-keine Angaben macht oder unrichtiger Angaben verdächtigt wird und ihre
-Identität nicht auf andere Weise feststellbar ist.
-b) Fahrzeugführer34
-Art. 28bis.35
+keine Angaben macht oder unrichtiger Angaben verdächtigt wird und die
+Verdachtsgründe oder ihre Identität nicht auf andere Weise feststellbar sind.
+3 Nach Abklärung der Personalien und allfälliger Verdachtsgründe wird die
+angehaltene Person entlassen, wenn die Voraussetzungen für die
+Einbringung33 nicht gegeben sind. Überprüfung der Anhaltung und
+Entschädigung für ungesetzlichen oder unverschuldeten Freiheitsentzug
+richten sich nach Art. 42ter dieses Gesetzes.
+Feststellung der Personalien des Fahrzeugführers
+
+Art. 28bis.34
 1
 Die Polizei kann den Halter eines Motorfahrzeuges und jeden, dem ein
 solches zum Gebrauch überlassen wurde, zur Auskunft verpflichten, wer das
 Fahrzeug geführt oder wem er es überlassen hat.
 2
 Die Auskunft kann verweigern, wer ein Zeugnisverweigerungsrecht nach
-
-dem Gesetz über die Strafrechtspflege36 hat.
-
+dem Gesetz über die Strafrechtspflege hat.
 Wegweisung
 Art. 29.
-1 Die Polizei kann vorübergehend Personen von einem Ort wegweisen oder
+1
+Die Polizei kann vorübergehend Personen von einem Ort wegweisen oder
 fernhalten, wenn sie:
 a) ernsthaft und unmittelbar gefährdet sind;
 b) den Einsatz von Polizeikräften, Feuerwehr oder Rettungsdiensten
 behindern.
 Kontrolle von Behältnissen
 Art. 30.
-1
-Die Polizei kann im Rahmen fahndungspolizeilicher Kontrollen Personen
+1 Die Polizei kann im Rahmen fahndungspolizeilicher Kontrollen Personen
 verpflichten, mitgeführte Behältnisse zu öffnen und den Inhalt vorzuzeigen.
 2
 Sie kann die Behältnisse durchsuchen, wenn der dringende Verdacht
-besteht, dass sich darin Gegenstände befinden, die der Beschlagnahme37
+besteht, dass sich darin Gegenstände befinden, die der Beschlagnahme35
 unterliegen. Vorbehalten bleiben die Bestimmungen des Gesetzes über die
-Strafrechtspflege über die Durchsuchung von Papieren38.
-Durchsuchung von Personen 39
+Strafrechtspflege über die Durchsuchung von Papieren36.
+Durchsuchung von Personen 37
 Art. 31.
 1
 Die Polizei kann Personen durchsuchen, die:
@@ -334,22 +341,32 @@ ausschliesslich der Aufdeckung strafbarer Handlungen und der Fahndung
 nach den Tätern sowie der Kontrolle des Strassenverkehrs.
 b) erkennungsdienstliche Unterlagen
 aa) Begriff
-Art. 33.
-1 Erkennungsdienstliche Unterlagen sind fotografische Aufnahmen,
-Fingerabdrücke und ähnliche Unterlagen.
+Art. 33.38
+1
+Erkennungsdienstliche Unterlagen sind fotografische Aufnahmen,
+Fingerabdrücke, Spuren und Proben zur Erstellung eines DNA-Profils und
+ähnliche Unterlagen.
 bb) Voraussetzungen
-Art. 34.
+Art. 34.39
 1
 Die Polizei kann erkennungsdienstliche Unterlagen beschaffen über:
-a) Personen, die zu einer Zuchthaus- oder einer unbedingten Gefängnisstrafe
-verurteilt sind;
-b) Personen, die wegen eines Verbrechens oder Vergehens festgenommen
-oder verhaftet worden sind;
+a) Personen, die zu einer unbedingten Freiheitsstrafe verurteilt sind. Die
+Probenahme zum Zweck der DNA-Analyse erfolgt auf Anordnung des
+Präsidenten des urteilenden Gerichts;
+b) Personen, die eines Verbrechens oder Vergehens verdächtigt werden,
+insbesondere wenn sie eingebracht, festgenommen oder verhaftet worden
+sind;
+b bis) Personen, soweit dies erforderlich ist, um ihre Spuren von solchen
+verdächtiger Personen zu unterscheiden;
 c) Personen, deren Identität nicht auf andere Weise feststellbar ist,
-insbesondere wenn sie unrichtiger Angaben verdächtigt werden;
-d) Personen, die des Landes verwiesen wurden oder gegen die eine
-Einreisesperre besteht;
+insbesondere wenn sie unrichtiger Angaben verdächtigt werden oder
+wegen ihres Alters, eines Unfalls, dauernder Krankheit, Behinderung,
+physischer Störung oder Bewusstseinsstörung über ihre Identität nicht
+Auskunft geben können;
+d) Personen, die ausgewiesen wurden oder gegen die eine Einreisesperre
+besteht;
 e) Leichen, deren Identität nicht feststeht.
+
 cc) Ausnahmen
 Art. 35.
 1
@@ -364,20 +381,16 @@ Art. 36.
 1
 Unterlagen des Erkennungsdienstes werden vernichtet:
 a) von Amtes wegen, wenn sich nachträglich herausstellt, dass sie zu Unrecht
-
 beschafft worden sind;
 b) auf Antrag des Betroffenen, wenn keine zureichenden Gründe für die
 weitere Aufbewahrung bestehen. ...42. Die Regierung 43 kann durch
 Verordnung Mindestfristen für die Aufbewahrung vorschreiben.
-
 c) elektronisch gespeicherte Daten
 aa) Auskunft und Berichtigung
 Art. 37.
-1
-Dem Betroffenen wird auf Antrag Auskunft über die zu seiner Person
+1 Dem Betroffenen wird auf Antrag Auskunft über die zu seiner Person
 elektronisch gespeicherten Daten erteilt.
-2
-Auskunft kann aus wichtigen öffentlichen Interessen verweigert werden.
+2 Auskunft kann aus wichtigen öffentlichen Interessen verweigert werden.
 3
 Fehlerhafte Daten werden berichtigt.
 bb) Zuständigkeit
@@ -411,11 +424,11 @@ Stunden dauern. Ist bei Fremdgefährdung anzunehmen, dass der Gewahrsam
 länger als 24 Stunden notwendig ist, beantragt die Polizei dem Haftrichter
 spätestens 24 Stunden nach dem Freiheitsentzug die Verlängerung des
 Gewahrsams.
-3
-Der Haftrichter kann den Gewahrsam auf längstens acht Tage verlängern.
+3 Der Haftrichter kann den Gewahrsam auf längstens acht Tage verlängern.
 b) Verfahren
 Art. 41.48
-1 Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei
+1
+Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei
 den Gewahrsam so bald als möglich dem Amtsarzt oder der
 Vormundschaftsbehörde des Wohnorts oder, bei Gefahr im Verzug, des
 Aufenthaltsorts der in Gewahrsam genommenen Person.
@@ -424,35 +437,33 @@ Die Polizei teilt der in Gewahrsam genommenen Person die Gründe mit,
 sobald diese ansprechbar ist, und protokolliert deren Stellungnahme. Auf
 Verlangen der in Gewahrsam genommenen Person benachrichtigt sie so bald
 als möglich einen Angehörigen oder eine andere von ihr bezeichnete Person.
-3
-Der Haftrichter entscheidet so bald als möglich, spätestens drei Tage nach
+3 Der Haftrichter entscheidet so bald als möglich, spätestens drei Tage nach
+
 dem Freiheitsentzug, über den Antrag auf Verlängerung des Gewahrsams. Die
 in Gewahrsam genommene Person erhält Gelegenheit, zum Antrag Stellung
 zu nehmen. Der Haftrichter kann gefährdeten Personen Gelegenheit zur
 Stellungnahme geben oder eine mündliche Verhandlung anordnen.
+
 c) Vollzug
 Art. 42.49
-1 Der Gewahrsam wird in geeigneten Räumen vollzogen.
-2
-Der Amtsarzt sorgt für die ärztliche Betreuung der in Gewahrsam
+1
+Der Gewahrsam wird in geeigneten Räumen vollzogen.
+2 Der Amtsarzt sorgt für die ärztliche Betreuung der in Gewahrsam
 genommenen Person.
 d) Beendigung
 Art. 42bis.50
-
-1
-
-Die Polizei entlässt die in Gewahrsam genommene Person nach Anordnung
+1 Die Polizei entlässt die in Gewahrsam genommene Person nach Anordnung
 des Haftrichters oder wenn von ihr keine Gefährdung mehr ausgeht.
 Vorbehalten bleiben vormundschaftliche Anordnungen oder ein
 Festnahmebefehl des Untersuchungsrichters.
-2
-Sie informiert gefährdete Personen auf Verlangen über die Entlassung.
-3 Der in Gewahrsam genommenen Person werden auf Verlangen Datum
+2 Sie informiert gefährdete Personen auf Verlangen über die Entlassung.
+3
+Der in Gewahrsam genommenen Person werden auf Verlangen Datum
 sowie Zeitpunkt des Beginns und des Endes des Gewahrsams bescheinigt.
-
 e) Überprüfung und Entschädigung
 Art. 42ter.51
-1 Die in Gewahrsam genommene Person kann durch die Anklagekammer
+1
+Die in Gewahrsam genommene Person kann durch die Anklagekammer
 überprüfen lassen, ob die Anordnung des Gewahrsams rechtmässig und ob
 dieser aufgrund der Sachlage zum Zeitpunkt der Überprüfung begründet war.
 2 Ungesetzlicher oder unverschuldeter Freiheitsentzug gibt ihr Anspruch auf
@@ -460,8 +471,7 @@ Schadenersatz und Genugtuung gegenüber dem Staat. Wer den
 Entschädigungsfall vorsätzlich oder grobfahrlässig verursacht hat, kann
 gegenüber dem Staat ersatzpflichtig erklärt werden. Vorbehalten bleiben
 Ansprüche nach dem Verantwortlichkeitsgesetz. 52
-3
-Das Gesuch um Überprüfung oder Entschädigung ist der Anklagekammer
+3 Das Gesuch um Überprüfung oder Entschädigung ist der Anklagekammer
 innert eines Jahres nach Entlassung aus dem Gewahrsam schriftlich und
 begründet einzureichen. Die Anklagekammer gibt dem zuständigen
 Departement53 Gelegenheit zur Stellungnahme. Sie kann eigene Erhebungen
@@ -469,28 +479,25 @@ durchführen. Sie entscheidet aufgrund der Akten abschliessend.
 Wegweisung und Rückkehrverbot bei häuslicher Gewalt
 a) Gründe und Dauer
 Art. 43.54
-1
-Die Polizei kann eine Person, die andere Personen ernsthaft gefährdet, aus
+1 Die Polizei kann eine Person, die andere Personen ernsthaft gefährdet, aus
 deren Wohnung und ihrer unmittelbaren Umgebung wegweisen sowie die
 Rückkehr für zehn Tage verbieten.
 b) Information
 Art. 43bis.55
-1
-Die Polizei informiert die weggewiesene Person schriftlich:
+1 Die Polizei informiert die weggewiesene Person schriftlich:
 a) auf welchen räumlichen Bereich sich Wegweisung und Rückkehrverbot
 beziehen;
 b) über die Folgen der Missachtung der amtlichen Verfügung;
 c) dass die Verfügung vom Haftrichter genehmigt werden muss;
 d) über Beratungs- und Therapieangebote.
-2
+2 Sie informiert die gefährdete Person über:
 
-Sie informiert die gefährdete Person über:
 1. den Inhalt der Wegweisungsverfügung;
 2. geeignete Beratungsstellen;
 3. die Möglichkeit zur Anrufung des Zivilrichters.
+3
 
-3 Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei
-
+Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei
 die Wegweisung so bald als möglich der Vormundschaftsbehörde des
 Wohnorts oder, bei Gefahr im Verzug, des Aufenthaltsorts der betroffenen
 Personen.
@@ -499,11 +506,13 @@ c) Vollzug
 Art. 43ter.56
 1 Die Polizei nimmt der weggewiesenen Person alle Schlüssel zur Wohnung
 ab.
-2 Die weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände des
+2
+Die weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände des
 persönlichen Bedarfs mitzunehmen. Sie bezeichnet eine Zustelladresse.
-3
-Die Polizei kann die Einhaltung des Rückkehrverbots von sich aus
+3 Die Polizei kann die Einhaltung des Rückkehrverbots von sich aus
+
 kontrollieren.
+
 d) Genehmigung
 Art. 43quater.57
 1
@@ -516,15 +525,12 @@ nicht erfüllt sind. Er begründet seinen Entscheid summarisch und eröffnet ihn
 den Betroffenen so bald als möglich, spätestens drei Tage nach der
 Wegweisung. Der Entscheid ist abschliessend.
 e) Verlängerung
-
 Art. 43quinquies. 58
-1
-Hat die gefährdete Person innert sieben Tagen nach Wegweisung beim
+1 Hat die gefährdete Person innert sieben Tagen nach Wegweisung beim
 Zivilrichter um Anordnung von Schutzmassnahmen ersucht, verlängert sich
 das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um zehn
 Tage.
-2
-Der Zivilrichter informiert die Polizei unverzüglich über den Eingang des
+2 Der Zivilrichter informiert die Polizei unverzüglich über den Eingang des
 Gesuchs. Die Polizei teilt die Verlängerung den Betroffenen mit.
 Körperlicher Zwang
 Art. 44.
@@ -534,12 +540,14 @@ geboten ist und weniger schwerwiegende Mittel sich nicht eignen.
 Waffengebrauch
 a) im allgemeinen
 Art. 45.
-1 Die Polizei gebraucht die Waffe als letztes Mittel. Der Waffengebrauch
+1
+Die Polizei gebraucht die Waffe als letztes Mittel. Der Waffengebrauch
 muss unmissverständlich angedroht werden, wenn es die Umstände nicht
 ausschliessen.
 b) Schusswaffen
 Art. 46.
-1 Der Gebrauch der Schusswaffe ist rechtmässig, wenn:
+1
+Der Gebrauch der Schusswaffe ist rechtmässig, wenn:
 a) die Polizei oder Dritte auf gefährliche Weise angegriffen oder mit einem
 gefährlichen Angriff unmittelbar bedroht werden;
 b) Personen, die ein schweres Vergehen oder Verbrechen begangen haben
@@ -568,11 +576,11 @@ vormundschaftlichen Aufsicht entzieht, polizeilich zugeführt wird.
 handeln.
 Hilfeleistung
 Art. 49.
-1
-Die Polizei leistet einem durch ihren Einsatz Verletzten Hilfe und Beistand.
+1 Die Polizei leistet einem durch ihren Einsatz Verletzten Hilfe und Beistand.
 
 IV. Besondere Vorschriften
 Hilfeleistung Privater
+
 Art. 50.
 1 Bei einem Unglücksfall oder bei Gemeingefahr kann die Polizei jedermann
 zu einer zumutbaren Hilfeleistung verpflichten.
@@ -584,16 +592,14 @@ angewendet.
 Verhinderung strafbarer Handlungen
 a) Grundsatz
 Art. 50bis.60
-1 Der Vorsteher des zuständigen Departementes 61 kann den Post-, Telefon-
-
-und Telegrafenverkehr einer Person überwachen lassen oder technische
+1
+Der Vorsteher des zuständigen Departementes 61 kann den Post-, Telefonund Telegrafenverkehr einer Person überwachen lassen oder technische
 Überwachungsgeräte einsetzen, um ein Verbrechen oder Vergehen, dessen
 Schwere oder Eigenart den Eingriff rechtfertigt, zu verhindern, wenn
 bestimmte Tatsachen auf die Vorbereitung einer solchen Tat schliessen
 lassen.
 2 Art. 114 bis 114f des Gesetzes über die Strafrechtspflege 62 werden
 sachgemäss angewendet.
-
 b) Mitteilung
 Art. 50ter. 63
 1 Der Vorsteher des zuständigen Departementes 64 teilt dem Betroffenen nach
@@ -602,15 +608,15 @@ wichtige öffentliche Interessen beeinträchtigt werden.
 2 Gegen die Überwachung kann bei der Regierung65 Rekurs erhoben werden.
 Privatdetektive
 Art. 51.
-1 Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer
+1
+Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer
 Bewilligung des zuständigen Departementes66.
 2 Die Bewilligung wird natürlichen Personen erteilt, die handlungsfähig sind
 und nach Vorleben und Ausbildung für eine einwandfreie Berufsausübung
 hinreichend Gewähr bieten.
 3 Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung
 nicht mehr bestehen.
-4
-Die Regierung 67 regelt die Einzelheiten durch Verordnung68.
+4 Die Regierung 67 regelt die Einzelheiten durch Verordnung 68.
 Bewachungsunternehmen
 Art. 51bis.69
 1
@@ -621,8 +627,7 @@ a) Betriebsinhaber, Geschäftsleitung und Personal hinreichend Gewähr für
 eine einwandfreie Erfüllung der übernommenen Bewachungs-, Ordnungsund Sicherheitsaufgaben bieten;
 b) der Gesuchsteller den Abschluss einer für die Art und den Umfang des
 Geschäfts ausreichende Haftpflichtversicherung nachweist.
-3
-Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung
+3 Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung
 nicht mehr bestehen oder die mit der Bewilligung auferlegten Pflichten
 schwerwiegend oder wiederholt verletzt werden.
 4
@@ -631,8 +636,7 @@ Kostenersatz
 Art. 52.
 1 Wer polizeiliche Massnahmen verursacht, kann zum Ersatz der Kosten
 verpflichtet werden.
-2
-Die Regierung 70 regelt durch Verordnung die Vergütung für Einsätze der
+2 Die Regierung 70 regelt durch Verordnung die Vergütung für Einsätze der
 Kantonspolizei, insbesondere für:
 a) den Ordnungsdienst bei privaten Veranstaltungen,
 b) den besonderen Schutz Privater,
@@ -646,6 +650,7 @@ und wahrheitsgetreuen Ausfüllen des Hotelmeldescheins aufzufordern. Für
 Gästegruppen genügt die Teilnehmerliste des Veranstalters.
 2
 Hotelmeldeschein und Listen von Gästegruppen sind der Polizei zur
+
 Verfügung zu stellen.
 
 V. Schlussbestimmungen
@@ -655,7 +660,6 @@ Art. 53. 72
 b) Gesetz über die Verhütung und Bekämpfung des Alkoholmissbrauchs
 Art. 54. 73
 c) Einführungsgesetz zum Schweizerischen Strafgesetzbuch
-
 Art. 55. 74
 d) Gesetz über die Verwaltunsrechtspflege
 Art. 56. 75.
@@ -676,14 +680,6 @@ Vollzugsbeginn
 Art. 60.
 1 Die Regierung 79 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Schlussbestimmungen des Nachtragsgesetzes vom 18. Juni 199880
-III.
-Das Gesetz über die Strafrechtspflege vom 9. August 1954 81 wird wie folgt
-geändert:
-
-Art. 251 Abs. 1 zweiter Satz (neu). Vorbehalten bleibt Art. 51 Abs. 1 dieses
-Gesetzes.
-
 1 nGS 15-69; nGS 29-22. Vom Grossen Rat erlassen am 27. Februar 1980;
 nach unbenützter Referendumsfrist rechtsgültig geworden am 10. April 1980;
 Art. 13, 19 und 24 in Vollzug ab 1. Juli 1980, die übrigen Bestimmungen in
@@ -697,46 +693,47 @@ nGS 35-15 (sGS 140.1); II. NG vom 4. April 2002, nGS 37-43; III. Nachtrag
 vom 3. August 2004, nGS 39-118; Art. 21 des Bevölkerungsschutzgesetzes
 vom 29. Juni 2004, nGS 39-117 (sGS 421.1); Abschnitt II Ziff. 1 der V über
 die Änderung des Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5
-(sGS 311.110).
+(sGS 311.110); Abschnitt II Ziff. 6 des III. Nachtrags zum StP vom
+21. November 2006, nGS 42-30 (sGS 962.1).
 2 ABl 1979, 855.
 3 sGS 111.1.
 4 Fassung gemäss NG.
 5 Fassung gemäss NG.
-6 Fassung gemäss NG.
-7 Geändert durch StVG.
-8 Fassung gemäss NG.
-9 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
-10 Fassung gemäss NG.
-11 Aufgehoben durch NG zum StVG.
-12 StP, sGS 962.1, und VV dazu, sGS 962.11.
-13 SR 741; sGS 711.
-14 Art. 8 PV, sGS 451.11.
-15 Fassung gemäss II. NG.
-16 Art. 3 PV, sGS 451.11.
-17 Art. 47 ff. PV, sGS 451.11.
-18 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
+6 Geändert durch III. Nachtrag zum StP.
+7 Fassung gemäss NG.
+8 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
+9 Fassung gemäss NG.
+10 Aufgehoben durch NG zum StVG.
+11 StP, sGS 962.1, und VV dazu, sGS 962.11.
+12 SR 741; sGS 711.
+13 Art. 8 PV, sGS 451.11.
+14 Fassung gemäss II. NG.
+15 Art. 3 PV, sGS 451.11.
+16 Art. 47 ff. PV, sGS 451.11.
+17 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
+18 Fassung gemäss NG.
 19 Fassung gemäss NG.
-20 Fassung gemäss NG.
-21 Fassung gemäss II. NG.
-22 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
+20 Fassung gemäss II. NG.
 
+21 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
+22 Eingefügt durch Bevölkerungsschutzgesetz, sGS 421.1.
 23 Eingefügt durch Bevölkerungsschutzgesetz, sGS 421.1.
-24 Eingefügt durch Bevölkerungsschutzgesetz, sGS 421.1.
-25 Geändert durch Bevölkerungsschutzgesetz, sGS 421.1.
-26 Fassung gemäss NG.
-27 PV, sGS 451.11.
-28 Geändert durch Bevölkerungsschutzgesetz, sGS 421.1.
-29 Eingefügt durch NG.
-30 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
-31 Eingefügt durch NG.
-32 Fassung gemäss III. Nachtrag.
-33 Randtitel geändert durch Art. 16 UeStG.
-34 Eingefügt durch Art. 16 UeStG.
-35 Eingefügt durch Art. 16 UeStG.
-36 sGS 962.1.
-37 Art. 106 ff. StP, sGS 962.1.
-38 Art. 112 ff. StP, sGS 962.1.
-39 Vgl. Art. 115 ff. StP, sGS 962.1; Art. 64 Abs. 1 PV, sGS 451.11.
+24 Geändert durch Bevölkerungsschutzgesetz, sGS 421.1.
+25 Fassung gemäss NG.
+26 PV, sGS 451.11.
+27 Geändert durch Bevölkerungsschutzgesetz, sGS 421.1.
+28 Eingefügt durch NG.
+29 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
+30 Eingefügt durch NG.
+31 Fassung gemäss III. Nachtrag.
+32 Geändert durch III. Nachtrag zum StP.
+33 Art. 114 StP, sGS 962.1.
+34 Geändert durch III. Nachtrag zum StP.
+35 Art. 106 ff. StP, sGS 962.1.
+36 Art. 112 ff. StP, sGS 962.1.
+37 Vgl. Art. 115 ff. StP, sGS 962.1; Art. 64 Abs. 1 PV, sGS 451.11.
+38 Geändert durch III. Nachtrag zum StP.
+39 Geändert durch III. Nachtrag zum StP.
 40 SR 741.
 41 Art. 82 und 89 des Schweizerischen Strafgesetzbuchs vom 21. Dezember
 1937, SR 311.0.
@@ -778,5 +775,3 @@ die Änderung des Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5
 77 nGS 12-39 (sGS 451.1).
 78 nGS 16-52 (sGS 151.1).
 79 Fassung gemäss NG.
-80 nGS 33-106.
-81 sGS 962.1.
