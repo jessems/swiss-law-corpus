@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP)"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20061001-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -807,37 +807,20 @@ Le ordinanze qui appresso sono modificate come segue:
 1. Ordinanza del 14 giugno 199911 sull’organizzazione del
 Dipartimento federale dell’economia
 Art. 6 cpv. 4
-4 Il Dipartimento può affidare all’UFFT dei compiti in relazione con l’Istituto uni-
-
-versitario federale per la formazione professionale (IUFFP) che sono di competenza
-dipartimentale.
+...
 Art. 15a
+...
 
-Istituto universitario federale per la formazione professionale
-
-1 L’IUFFP è il centro di competenze della Confederazione per l’insegnamento e la
-
-ricerca nei campi della pedagogia per la formazione professionale, della formazione
-professionale e dello sviluppo professionale.
-2 L’organizzazione
-
-e i compiti dell’Istituto universitario sono disciplinati
-nell’ordinanza IUFFP del 14 settembre 200512.
-
-2. Ordinanza quadro del 20 dicembre 200013 relativa alla legge
+2. Ordinanza quadro del 20 dicembre 200012 relativa alla legge
 sul personale federale
 Art. 2 cpv. 4
-4 Anche l’Istituto universitario federale per la formazione professionale è datore di
-
-lavoro ai sensi dell’articolo 3 capoverso 1 LPers.
+...
 
 11
 12
-13
 
-RS 172.216.1
-RS 412.106.1
-RS 172.220.11
+RS 172.216.1. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+RS 172.220.11. La modificazione qui appresso é stata inserita nell’O menzionata.
 
 13
 
