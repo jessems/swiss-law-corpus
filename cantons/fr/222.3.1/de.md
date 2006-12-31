@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.3.1"
 title: "Ausführungsgesetz über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/24834/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5535"
 format: "pdf"
 ---
@@ -90,7 +90,6 @@ Mietvertrag und nichtlandwirtschaftlicher Pachtvertrag – G
 
 seine Stelle.
 4 Bei Ausstand des Vorsitzenden und des stellvertretenden Vorsitzenden
-
 ernennt der Staatsrat einen Vorsitzenden oder stellvertretenden
 Vorsitzenden der anderen Kommissionen als Stellvertreter oder wenn nötig
 einen Ad-hoc-Stellvertreter.
@@ -145,13 +144,14 @@ Vorladung
 1 Die Parteien werden mindestens zehn Tage zum voraus mit
 eingeschriebenem Brief unter Angabe des Gegenstandes der Sitzung
 vorgeladen.
-2 Dient die gemietete Sache der Familie als Wohnung und bezieht sich der
-Streit auf die Gültigkeit der Kündigung oder die Erstreckung des
-Mietverhältnisses, so wird auch der Ehegatte des Mieters vorgeladen, und
-zwar mit eingeschriebener separater Post.
+2 Dient die gemietete Sache der Familie oder dem Paar als Wohnung und
+bezieht sich der Streit auf die Gültigkeit der Kündigung oder die
+Erstreckung des Mietverhältnisses, so wird auch der Ehegatte oder der
+eingetragene Partner des Mieters vorgeladen, und zwar mit
+eingeschriebener separater Post.
 Art. 12
 Verbeiständung und Vertretung
-1 Die Parteien nehmen persönlich an der Sitzung teil. Der Artikel 106
+Parteien nehmen persönlich an der Sitzung teil. Der Artikel 106
 Abs. 2 der Zivilprozessordnung vom 28. April 1953 bleibt vorbehalten.
 2 Die Parteien können sich vor der Kommission durch eine zur Ausübung
 des Anwaltsberufes zugelassene Person vertreten oder verbeiständen
@@ -161,6 +161,8 @@ oder den Verwalter der Mietsache ermächtigen, die Parteien zu
 verbeiständen oder zu vertreten. Der Beistand oder der Vertreter muss eine
 schriftliche Vollmacht vorweisen können, die angibt, ob er zu einem
 Vergleich ermächtigt ist.
+1 Die
+
 Art. 13
 
 Nichterscheinen
@@ -173,7 +175,6 @@ Zivilprozessordnung vom 28. April 1953 gilt sinngemäss.
 Schlichtung als nicht zustande gekommen betrachtet. Ist die Kommission
 zum Entscheid verpflichtet, so kann sie diesen auch in Abwesenheit des
 Betroffenen fällen.
-
 4
 
 Mietvertrag und nichtlandwirtschaftlicher Pachtvertrag – G
@@ -189,12 +190,9 @@ zweckdienlich, so kann sie sich zurückziehen und einen
 Schlichtungsvorschlag ausarbeiten, der den beiden Parteien unverzüglich
 unterbreitet wird.
 Art. 15
-
 Protokoll
-
 1 Über die Schlichtungssitzung wird ein Protokoll geführt.
 2 Darin wird insbesondere festgehalten:
-
 a) die Zusammensetzung der Kommission;
 b) die Namen und Adressen der Parteien und gegebenenfalls ihrer
 Vertreter oder Beistände;
@@ -218,8 +216,9 @@ Die Eröffnung des Protokolls an die Parteien erfolgt entweder
 unverzüglich oder innert kurzer Frist mit eingeschriebener Sendung.
 2 Kommt es zu einem Entscheid, so wird den Parteien nur der Entscheid,
 und zwar mit eingeschriebener Sendung, eröffnet.
-3 Das Protokoll oder der Entscheid wird auch dem Ehegatten des Mieters
-eröffnet, sofern die Bedingungen nach Artikel 11 Abs. 2 erfüllt sind.
+3 Das Protokoll oder der Entscheid wird auch dem Ehegatten oder dem
+eingetragenen Partner des Mieters eröffnet, sofern die Bedingungen nach
+Artikel 11 Abs. 2 erfüllt sind.
 1
 
 5
@@ -230,9 +229,9 @@ Mietvertrag und nichtlandwirtschaftlicher Pachtvertrag – G
 
 4 Eine Kopie des Protokolls oder des Entscheids wird dem Amt zugestellt.
 5 Im Protokoll oder im Entscheid wird auch erwähnt, dass die Parteien
+
 berechtigt sind, die Streitsache innert 30 Tagen nach der Eröffnung an das
 Mietgericht weiterzuziehen.
-
 Art. 18
 Ergänzendes Recht
 1 Das Verfahren soll so einfach wie möglich sein. Die Beweismittel sind so
@@ -318,6 +317,7 @@ Mietvertrag und nichtlandwirtschaftlicher Pachtvertrag – G
 Wurde ein Fall einer Kommission oder der richterlichen Behörde
 vorgelegt, so werden die hinterlegten Mieten entsprechend dem Entscheid
 oder dem Vergleich, der das Verfahren beendete, aufgeteilt.
+
 5. KAPITEL
 Verschiedene Bestimmungen
 Art. 26
