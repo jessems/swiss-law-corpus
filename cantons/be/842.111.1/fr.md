@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/103148/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/103166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ arrête:
 I. Objet
 Art. 1
 La présente ordonnance règle la mise en œuvre de l'obligation de s'assurer (art. 6 de la loi fédérale du 18
-mars 1994 sur l'assurance-maladie [LAMal] [RS 832.10] ) et la réduction des primes d'assurance obligatoire
+mars 1994 sur l'assurance-maladie [LAMal] [RS 832.10]) et la réduction des primes d'assurance obligatoire
 des soins (art. 65 LAMal) ainsi que la demeure de l'assuré ou de l'assurée (art. 9 de l'ordonnance du
-Conseil fédéral du 27 juin 1995 sur l'assurance-maladie [OAMal] [RS 832.102] ).
+Conseil fédéral du 27 juin 1995 sur l'assurance-maladie [OAMal] [RS 832.102]).
 II. Obligation de s'assurer
 Art. 2
 Obligation de s'assurer [Teneur du 29. 10. 2003]
@@ -33,159 +33,172 @@ assurée. [Teneur du 29. 10. 2003]
 2 Sur requête, l'Office des assurances sociales et de la surveillance des fondations (OASSF) exempte de
 
 l'obligation de s'assurer, par voie de décision, les personnes qui remplissent les conditions prévues à
-l'article 2, alinéas 2 à 8 OAMal [RS 832.102] . [Teneur du 29. 10. 2003]
+l'article 2, alinéas 2 à 8 OAMal [RS 832.102]. [Teneur du 29. 10. 2003]
 3 Sur requête, l'OASSF soumet à l'obligation de s'assurer, par voie de décision, les personnes qui
 
 remplissent les conditions prévues aux articles 3 ou 6 OAMal. [Ancien alinéa 2]
 Art. 3
 Affiliation à un assureur
-1 Lors de l'affiliation à un assureur, l'OASSF tient compte de la situation personnelle de la personne devant
+1 Lors de l'affiliation à un assureur, l'OASSF tient compte de la situation personnelle de la personne
 
-être assurée et de la nécessité de répartir équitablement les personnes à assurer entre les assureurs
-présents sur le territoire du canton de Berne.
+devant être assurée et de la nécessité de répartir équitablement les personnes à assurer entre les
+assureurs présents sur le territoire du canton de Berne.
 2 L'assureur doit confirmer l'affiliation au service compétent de la JCE au plus tard 30 jours après le
 
 prononcé de la décision.
 III. Réduction des primes
 Art. 4
 Situation personnelle
-1 Sont considérées comme enfants les personnes qui ont au maximum 18 ans révolus dans l'année civile.
-2 Sont considérées comme jeunes les personnes qui ont au minimum 19 ans révolus et au maximum 25
+1 Sont considérées comme enfants les personnes de moins de 18 ans révolus. [Teneur du 30. 8. 2006]
+2 Sont considérées comme jeunes adultes les personnes de plus de 18 ans révolus qui n’ont pas encore
 
-ans révolus dans l'année civile.
+25 ans révolus. [Teneur du 30. 8. 2006]
 3 Toutes les autres personnes sont considérées comme adultes.
 
 Art. 5
 Situation familiale
-1 Sont réputés membres de la famille les personnes qui au 1 er janvier de l'année civile n'ont pas encore
+1 Les jeunes adultes sont réputés membres de la famille s’ils sont célibataires et qu’ils n’ont pas de
 
-atteint l'âge de 30 ans révolus et dont le revenu net est inférieur à 18 000 francs par année ou qui ne
-subviennent pas eux-mêmes durablement à leur entretien.
+revenu propre, ou alors qu’ils perçoivent soit un revenu au sens de l’article 6 inférieur à 12 000 francs par
+année, soit un revenu supérieur à 12 000 francs par année, mais pas durablement. [Teneur du 30. 8. 2006]
 
-2 Sont également réputés membres de la famille les enfants, les jeunes et les personnes au sens de
+2 Sont également réputées membres de la famille les personnes qui n’habitent pas dans le canton.
 
-l'alinéa 1 qui n'habitent pas dans le canton.
-3 Les familles monoparentales sont composées de la mère ainsi que des enfants, des jeunes et des
+[Teneur du 30. 8. 2006]
+3 Les familles monoparentales sont composées de la mère ainsi que des enfants et des jeunes adultes
 
-personnes au sens de l'alinéa 1, sauf si ces derniers vivent chez le père ou ont vécu chez le père avant de
-prendre un domicile propre.
+célibataires, sauf si ceux-ci vivent chez le père ou ont vécu chez le père avant de prendre un domicile
+propre. [Teneur du 30. 8. 2006]
 4 Ne sont pas réputés membres de la famille les personnes qui ont 18 ans révolus et qui ont droit à une
 
 rente d'invalidité.
 Art. 6
 Situation financière
 a Définition du revenu et de la fortune
-1 La situation financière est déterminée sur la base du revenu net ainsi que de cinq pour cent de la fortune
+1 La situation financière est déterminée sur la base du revenu net au sens des articles 30 à 39 de la loi du
 
-nette.
-2 Le revenu net est défini aux articles 30ss de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] . Il
+21 mai 2000 sur les impôts (LI) [RSB 661.11] ainsi que de cinq pour cent de la fortune nette au sens des
+articles 48 à 63 LI. [Teneur du 30. 8. 2006]
+2 Le revenu net est corrigé comme suit: [Alinéa 2 selon teneur du 30. 8. 2006]
 
-convient cependant
 a
+
+les revenus et les gains exonérés d’impôts sont ajoutés;
+
 b
+
+le montant de l’entretien des biens-fonds excédant un pour cent de la valeur officielle est ajouté;
+
 c
+
+dans le cas des communautés héréditaires et des communautés de copropriétaires, les charges
+excédant le rendement des biensfonds ne sont pas prises en considération;
+
 d
+
+les versements bénévoles faits en espèces, les cotisations de membre et les libéralités au sens
+de l’article 38, alinéa 1, lettres k et m LI ne sont pas pris en considération;
+
 e
+
+les dépenses occasionnées par le séjour hors du domicile durant la semaine ne sont pas prises
+en considération;
+
 f
+
+les excédents de pertes et les pertes au sens de l’article 35 LI sont ajoutés;
+
 g
+
+la déduction accordée aux époux qui exercent tous deux une activité lucrative et la déduction
+accordée pour le conjoint qui seconde l’autre dans son entreprise au sens de l’article 38, alinéa 2
+LI ne sont pas prises en considération;
 
 h
 
+les cotisations de prévoyance professionnelle (2e pilier) qui ne sont pas comprises dans le calcul
+du salaire net II et n’ont pas été comptabilisées comme charges sont ajoutées;
+
 i
 
-d'y ajouter les revenus et gains exonérés d'impôts;
-d'admettre, pour l'entretien de biens-fonds, un pour cent au maximum de la valeur officielle pour
-les maisons individuelles ou jumelées et 2,5 pour cent au maximum pour les maisons locatives;
-de ne pas prendre en compte, pour les communautés héréditaires et les communautés de
-copropriétaires, les charges excédant le rendement des biens-fonds; [Teneur du 29. 10. 2003]
-de ne pas déduire les versements bénévoles faits en espèces, les cotisations de membre et les
-libéralités au sens de l'article 38, alinéa 1, lettres i et l LI; [Anciennes lettres c à f]
-de ne pas prendre en compte les dépenses occasionnées par le séjour hors du domicile durant
-la semaine; [Anciennes lettres c à f]
-d'y ajouter les excédents de pertes et les pertes au sens de l'article 35 LI; [Anciennes lettres c à f]
-de ne pas prendre en compte la déduction accordée aux époux qui exercent tous deux une
-activité lucrative et la déduction accordée pour le conjoint qui seconde l'autre dans son entreprise
-au sens de l'article 38, alinéa 2 LI; [Anciennes lettres c à f]
-d'y ajouter, dans le cas de primes pour ancienneté de service, le montant exonéré d'impôts (art.
-20, al. 1 LI); [Teneur du 29. 10. 2003]
-de prendre en compte les frais provoqués par la maladie, les accidents ou l'invalidité au sens de
-l'article 38, alinéa 1, lettre h LI. [Introduite le 24. 10. 2001]
+les cotisations de prévoyance individuelle liée (3e pilier a) jusqu’à concurrence du montant
+maximal admis par le droit fédéral pour les personnes exerçant une activité lucrative dépendante
+sont ajoutées;
 
-3 La fortune nette est déterminée conformément aux articles 48ss LI. La fortune en usufruit est réputée
+k
 
-élément de la fortune de l'usufruitier ou de l'usufruitière. Les biens-fonds sont pris en compte en fonction
-de leur valeur vénale, laquelle est déterminée selon les règles applicables à l'évaluation des immeubles
-dans les procédures de répartition intercantonale de l'impôt.
-4 En cas d'assujettissement partiel dans le canton (art. 8 LI), il convient de prendre en compte la totalité du
+les frais provoqués par la maladie ou les accidents au sens de l’article 38, alinéa 1, lettre h LI
+sont ajoutés.
 
-revenu et de la fortune.
-5 Les personnes dont la fortune brute indiquée dans la dernière déclaration d'impôt dépasse 1 million de
+3 La fortune en usufruit est réputée élément de la fortune de l’usufruitier ou de l’usufruitière. Les biens-
 
-francs n'ont pas droit à la réduction des primes. [Introduit le 29. 10. 2003]
+fonds sont pris en compte en fonction de leur valeur vénale, laquelle est déterminée selon les règles
+applicables à l’évaluation des immeubles dans les procédures de répartition intercantonale de l’impôt.
+[Teneur du 30. 8. 2006]
+4 En cas d'assujettissement partiel dans le canton (art. 8 LI), il convient de prendre en compte la totalité
+
+du revenu et de la fortune.
+5 Les personnes dont la fortune brute dépasse 750 000 francs n’ont pas droit à la réduction des primes.
+
+[Teneur du 30. 8. 2006]
+
 Art. 7 [Teneur du 29. 10. 2003]
 b Calcul du revenu et de la fortune
 1 Le revenu net et la fortune nette sont déterminés sur la base de la taxation fiscale entrée en force de la
 
-dernière période fiscale. En l'absence d'un tel document, il convient de se fonder sur la taxation provisoire
-de la dernière période fiscale ou sur la taxation entrée en force de l'avant-dernière période fiscale.
+dernière période fiscale. Tant que cette décision n’est pas disponible, il convient de se fonder sur la
+taxation provisoire de la dernière période fiscale ou sur la taxation entrée en force de l’avant-dernière
+période fiscale. [Teneur du 30. 8. 2006]
 2 Pour les personnes imposées à la source, le revenu et la fortune de l'année précédente sont pris par
 
 analogie comme base de calcul.
-Art. 8
-c Cas particuliers
-Si les données fiscales ne reflètent que de manière insuffisante la situation financière, il conviendra de
-prendre en compte dans le calcul de cette dernière l'évolution de la fortune et les ressources effectivement
-utilisées pour l'entretien.
+Art. 8 [Teneur du 30. 8. 2006]
 
+c Cas particuliers
+Si les données fiscales ne reflètent que de manière insuffisante la situation financière, l’OASSF prend en
+compte dans le calcul de cette dernière l’évolution de la fortune et les ressources effectivement utilisées
+pour l’entretien.
 Art. 8a [Introduit le 29. 10. 2003]
 d Personnes résidant à l'étranger
-Pour les personnes résidant à l'étranger et assurées en Suisse, il convient de prendre en considération les
-frais d'entretien dans le pays de résidence.
+Pour les personnes résidant à l'étranger et assurées en Suisse, il convient de prendre en considération
+les frais d'entretien dans le pays de résidence.
 Art. 9
 Déductions sociales
-1 Dans le calcul du revenu à prendre en compte, il convient de prendre en considération les charges
+1 Dans le calcul du revenu déterminant, il convient de prendre en compte les charges supplémentaires
 
-supplémentaires résultant de la situation personnelle et familiale et de déduire du revenu net la somme
-suivante: [Teneur du 29. 10. 2003]
-fr.
+résultant de la situation personnelle et familiale et de déduire du revenu net la somme suivante: [Teneur du
+30. 8. 2006]
+
+CHF
 a
 
 pour les personnes mariées,
 
-16 000.–
-[Teneur du 23.
-10. 2002]
+13 000.–
 
 b
 
-pour les personnes à la tête d'une famille monoparentale d'un ou de
-plusieurs enfants, jeunes ou adultes réputés membres de la famille au
-sens de l'article 5,
-
-5 700.–
+pour les personnes seules qui
+6 500.–
+forment une famille
+monoparentale avec des
+personnes au sens de l’article 5,
 
 c
 
-pour les personnes seules tenant un ménage indépendant,
+pour les personnes seules qui ne 2 200.–
+sont pas réputées membres
+d’une famille au sens de l’article
+5,
 
-2 200.–
+d
 
-d [Teneur
-
-pour chaque enfant
-
-8 500.–
-
-du 29. 10.
-2003]
-
-e [Introduite pour chaque jeune et pour chaque adulte réputé membre de la famille
-le 29. 10.
-au sens de l'article 5
+pour les enfants et les jeunes
+adultes réputés membres de la
+famille au sens de l’article 5,
 
 10 000.–
 
-2003]
 2 La fortune nette est diminuée de 17 000 francs par membre de la famille.
 
 Art. 10
@@ -195,194 +208,462 @@ a Principe
 2 Le montant de la réduction dépend de la commune
 
 a
+
+dans laquelle l'ayant droit était domicilié le 1er septembre de l'année civile précédant celle sur
+laquelle porte la réduction des primes;
+
 b
+
+dans laquelle un ayant droit nouvellement arrivé dans le canton a emménagé après le 1er
+septembre;
+
 c
 
-dans laquelle l'ayant droit était domicilié le 1 er septembre de l'année civile précédant celle sur
-laquelle porte la réduction des primes;
-dans laquelle un ayant droit nouvellement arrivé dans le canton a emménagé après le 1 er
-septembre;
-dans laquelle les parents d'enfants, de jeunes et d'adultes réputés membres de la famille au sens
-de l'article 5 étaient domiciliés dans les cas prévus aux lettres a ou b.
+dans laquelle les parents de personnes réputées membres de la famille au sens de l’article 5
+étaient domiciliés dans les cas prévus aux lettres a ou b . [Teneur du 30. 8. 2006]
 
 3 Dans les districts de Berne et de Bienne, la réduction s'élève aux montants mensuels suivants: [Teneur
 
-du 29. 10. 2003]
+du 30. 8. 2006]
 
-a adultes
+a
 
-fr.
+Adultes
+
+CHF
 
 1.
 
-pour lesquels le revenu à prendre en compte ne dépasse pas 18 000 francs
+dont le revenu
+déterminant ne dépasse
+pas 8000 francs
 
-155.–
+170.–
 
 2.
 
-pour lesquels le revenu à prendre en compte est supérieur à 18 000 francs mais ne 100.–
-dépasse pas 24 000 francs
+dont le revenu
+125.–
+déterminant est supérieur
+à 8001 francs mais ne
+dépasse pas 16 000
+francs
+
+b
+
+c
 
 3.
 
-pour lesquels le revenu à prendre en compte est supérieur à 24 000 francs mais ne 60.–
-dépasse pas 33 000 francs
+dont le revenu
+85.–
+déterminant est supérieur
+à 16 001 francs mais ne
+dépasse pas 24 000
+francs
 
-b jeunes
+4.
+
+dont le revenu
+45.–
+déterminant est supérieur
+à 24 001 francs mais ne
+dépasse pas 34 000
+francs
+
+Jeunes adultes qui ne sont
+pas réputés membres de
+la famille de leurs parents
+en vertu de l’article 5
 1.
 
-pour lesquels le revenu à prendre en compte ne dépasse pas 18 000 francs
+dont le revenu
+déterminant ne dépasse
+pas 8000 francs
+
+2.
+
+dont le revenu
+100.–
+déterminant est supérieur
+à 8001 francs mais ne
+dépasse pas 16 000
+francs
+
+3.
+
+dont le revenu
+70.–
+déterminant est supérieur
+à 16 001 francs mais ne
+dépasse pas 24 000
+francs
+
+4.
+
+dont le revenu
+40.–
+déterminant est supérieur
+à 24 001 francs mais ne
+dépasse pas 34 000
+francs
+
+Les jeunes adultes
+bénéficient d’une réduction
+des primes de 50 pour
+cent s’ils font partie de la
+famille conformément à
+l’article 5 et que le revenu
+déterminant de cette
+dernière est inférieur à 34
+000 francs, ou s’ils sont en
+formation et que leur
+revenu déterminant ne
+dépasse pas 34 000
+francs. Le montant de la
+réduction est calculé sur la
+base de la prime moyenne
+exigée des jeunes adultes
+l’année précédente par les
+20 assureurs les moins
+chers dans la région 1.
+
+125.–
+
+d
+
+Les enfants bénéficient
+d’une réduction des
+primes de 50 pour cent si
+le revenu déterminant de
+la famille est inférieur à 34
+000 francs. Le montant de
+la réduction est calculé sur
+la base de la prime
+moyenne exigée des
+enfants l’année
+précédente par les 20
+assureurs les moins chers
+dans la région 1.
+
+4 Dans les districts d’Aarberg, de Berthoud, de Courterlary, de Moutier, de La Neuveville, de Nidau, de
+
+Cerlier, de Büren, de Fraubrunnen, de Konolfingen, de Laupen, de Thoune, de Schwarzenbourg et de
+Seftigen, la réduction s’élève aux montants mensuels suivants: [Teneur du 30. 8. 2006]
+a
+
+b
+
+Adultes
+
+CHF
+
+1.
+
+dont le revenu
+déterminant ne dépasse
+pas 8000 francs
+
+150.–
+
+2.
+
+dont le revenu
+110.–
+déterminant est supérieur
+à 8001 francs mais ne
+dépasse pas 16 000
+francs
+
+3.
+
+dont le revenu
+75.–
+déterminant est supérieur
+à 16 001 francs mais ne
+dépasse pas 24 000
+francs
+
+4.
+
+dont le revenu
+40.–
+déterminant est supérieur
+à 24 001 francs mais ne
+dépasse pas 34 000
+francs
+
+Jeunes adultes qui ne sont
+pas réputés membres de
+la famille de leurs parents
+en vertu de l’article 5
+1.
+
+dont le revenu
+déterminant ne dépasse
+pas 8000 francs
+
+110.–
+
+2.
+
+dont le revenu
+90.–
+déterminant est supérieur
+à 8001 francs mais ne
+dépasse pas 16 000
+francs
+
+3.
+
+dont le revenu
+60.–
+déterminant est supérieur
+à 16 001 francs mais ne
+dépasse pas 24 000
+francs
+
+4.
+
+dont le revenu
+35.–
+déterminant est supérieur
+à 24 001 francs mais ne
+dépasse pas 34 000
+francs
+
+c
+
+Les jeunes adultes
+bénéficient d'une réduction
+des primes de 50 pour
+cent s’ils font partie de la
+famille conformément à
+l’article 5 et que le revenu
+déterminant de cette
+dernière est inférieur à 34
+000 francs, ou s’ils sont en
+formation et que leur
+revenu déterminant ne
+dépasse pas 34 000
+francs. Le montant de la
+réduction est calculé sur la
+base de la prime moyenne
+exigée des jeunes adultes
+l’année précédente par les
+20 assureurs les moins
+chers dans la région 2.
+
+d
+
+Les enfants bénéficient
+d’une réduction des
+primes de 50 pour cent si
+le revenu déterminant de
+la famille est inférieur à 34
+000 francs. Le montant de
+la réduction est calculé sur
+la base de la prime
+moyenne exigée des
+enfants l’année
+précédente par les 20
+assureurs les moins chers
+dans la région 2.
+
+5 Dans les districts de l’Oberhasli, du Haut-Simmental, de Gessenay, de Wangen, de Trachselwald, de
+
+Signau, du Bas-Simmental, de Frutigen, d’Interlaken et d’Aarwangen, la réduction s’élève aux montants
+mensuels suivants: [Teneur du 30. 8. 2006]
+a
+
+b
+
+Adultes
+
+CHF
+
+1.
+
+dont le revenu
+déterminant ne dépasse
+pas 8000 francs
+
+2.
+
+dont le revenu
+100.–
+déterminant est supérieur
+à 8001 francs mais ne
+dépasse pas 16 000
+francs
+
+3.
+
+dont le revenu
+70.–
+déterminant est supérieur
+à 16 001 francs mais ne
+dépasse pas 24 000
+francs
+
+4.
+
+dont le revenu
+40.–
+déterminant est supérieur
+à 24 001 francs mais ne
+dépasse pas 34 000
+francs
+
+Jeunes adultes qui ne sont
+pas réputés membres de
+la famille de leurs parents
+en vertu de l’article 5
+
+140.–
+
+1.
+
+dont le revenu
+déterminant ne dépasse
+pas 8000 francs
+
+2.
+
+dont le revenu
+80.–
+déterminant est supérieur
+à 8001 francs mais ne
+dépasse pas 16 000
+francs
+
+3.
+
+dont le revenu
+55.–
+déterminant est supérieur
+à 16 001 francs mais ne
+dépasse pas 24 000
+francs
+
+4.
+
+dont le revenu
+30.–
+déterminant est supérieur
+à 24 001 francs mais ne
+dépasse pas 34 000
+francs
+
+c
+
+Les jeunes adultes
+bénéficient d’une réduction
+des primes de 50 pour
+cent s’ils font partie de la
+famille conformément à
+l’article 5 et que le revenu
+déterminant de cette
+dernière est inférieur à 34
+000 francs, ou s’ils sont en
+formation et que leur
+revenu déterminant ne
+dépasse pas 34 000
+francs. Le montant de la
+réduction est calculé sur la
+base de la prime moyenne
+exigée des jeunes adultes
+l’année précédente par les
+20 assureurs les moins
+chers dans la région 3.
+
+d
+
+Les enfants bénéficient
+d’une réduction des
+primes de 50 pour cent si
+le revenu déterminant de
+la famille est inférieur à 34
+000 francs. Le montant de
+la réduction est calculé sur
+la base de la prime
+moyenne exigée des
+enfants l’année
+précédente par les 20
+assureurs les moins chers
+dans la région 3.
 
 100.–
 
-2.
-
-pour lesquels le revenu à prendre en compte est supérieur à 18 000 francs mais ne 65.–
-dépasse pas 24 000 francs
-
-3.
-
-pour lesquels le revenu à prendre en compte est supérieur à 24 000 francs mais ne 60.–
-dépasse pas 33 000 francs
-
-c enfants
-
-55.–
-
-4 Dans les districts d'Aarberg, de Berthoud, de Courterlary, de Moutier, de La Neuveville, de Nidau, de
-
-Cerlier, de Büren, de Fraubrunnen, de Konolfingen, de Laupen, de Thoune, de Schwarzenbourg et de
-Seftigen, la réduction s'élève aux montants mensuels suivants: [Teneur du 29. 10. 2003]
-a adultes
-
-fr.
-
-1.
-
-pour lesquels le revenu à prendre en compte ne dépasse pas 18 000 francs
-
-135.–
-
-2.
-
-pour lesquels le revenu à prendre en compte est supérieur à 18 000 francs mais ne 85.–
-dépasse pas 24 000 francs
-
-3.
-
-pour lesquels le revenu à prendre en compte est supérieur à 24 000 francs mais ne 50.–
-dépasse pas 33 000 francs
-
-b jeunes
-1.
-
-pour lesquels le revenu à prendre en compte ne dépasse pas 18 000 francs
-
-2.
-
-pour lesquels le revenu à prendre en compte est supérieur à 18 000 francs mais ne 55.–
-dépasse pas 24 000 francs
-
-3.
-
-pour lesquels le revenu à prendre en compte est supérieur à 24 000 francs mais ne 50.–
-dépasse pas 33 000 francs
-
-c enfants
-
-90.–
-
-50.–
-
-5 Dans les districts de l'Oberhasli, du Haut-Simmental, de Gessenay, de Wangen, de Trachselwald, de
-
-Signau, du Bas-Simmental, de Frutigen, d'Interlaken et d'Aarwangen, la réduction s'élève aux montants
-mensuels suivants: [Teneur du 29. 10. 2003]
-a adultes
-
-fr.
-
-1.
-
-pour lesquels le revenu à prendre en compte ne dépasse pas 18 000 francs
-
-130.–
-
-2.
-
-pour lesquels le revenu à prendre en compte est supérieur à 18 000 francs mais ne 80.–
-dépasse pas 24 000 francs
-
-3.
-
-pour lesquels le revenu à prendre en compte est supérieur à 24 000 francs mais ne 50.–
-dépasse pas 33 000 francs
-
-b jeunes
-1.
-
-pour lesquels le revenu à prendre en compte ne dépasse pas 18 000 francs
-
-2.
-
-pour lesquels le revenu à prendre en compte est supérieur à 18 000 francs mais ne 50.–
-dépasse pas 24 000 francs
-
-3.
-
-pour lesquels le revenu à prendre en compte est supérieur à 24 000 francs mais ne 50.–
-dépasse pas 33 000 francs
-
-c enfants
-
-80.–
-
-50.–
-
 6 Pour les personnes ne résidant pas en Suisse, les montants mensuels sont calculés sur les bases
 
-suivantes: [Introduit le 29. 10. 2003]
-a adultes et jeunes
+suivantes: [Teneur du 30. 8. 2006]
+a
+
+Adultes et jeunes adultes
+qui ne sont pas réputés
+membres de la famille de
+leurs parents en vertu de
+l’article 5 et
+
+b
+
 1.
 
-pour lesquels le revenu à prendre
-en compte ne dépasse pas 18 000
-francs
+dont le revenu
+déterminant ne dépasse
+pas 8000 francs:
 
-60 pour cent du
-montant moyen de la
-prime dans le pays de
-résidence
+50 pour cent du montant
+moyen de la prime dans
+le pays de résidence;
 
 2.
 
-pour lesquels le revenu à prendre
-en compte est supérieur à 18 000
-francs mais ne dépasse pas 24 000
-francs
-
-40 pour cent du
-montant moyen de la
-prime dans le pays de
-résidence
+dont le revenu
+40 pour cent du montant
+déterminant est supérieur moyen de la prime dans
+à 8001 francs mais ne
+le pays de résidence;
+dépasse pas 16 000
+francs:
 
 3.
 
-pour lesquels le revenu à prendre
-en compte est supérieur à 24 000
-francs mais ne dépasse pas 33 000
-francs
+dont le revenu
+27,5 pour cent du
+déterminant est supérieur montant moyen de la
+à 16 001 francs mais ne prime dans le pays de
+dépasse pas 24 000
+résidence;
+francs:
 
-20 pour cent du
-montant moyen de la
-prime dans le pays de
-résidence
+4.
 
-b Pour les enfants, la réduction
-s'élève à 80 pour cent du montant
-moyen de la prime dans le pays de
-résidence.
+dont le revenu
+15 pour cent du montant
+déterminant est supérieur moyen de la prime dans
+à 24 001 francs mais ne le pays de résidence.
+dépasse pas 34 000
+francs:
+
+Les enfants et les jeunes
+adultes bénéficient d’une
+réduction à hauteur de 50
+pour cent du montant
+moyen de la prime dans le
+pays de résidence s'ils
+font partie de la famille
+conformément à l’article 5
+et que le revenu
+déterminant de cette
+dernière est inférieur à 34
+000 francs, ou s’ils sont
+en formation et que leur
+revenu déterminant ne
+dépasse pas 34 000
+francs.
+
 Art. 11
 b Aides sociales
 Les bénéficiaires de prestations sociales, d'aides matérielles dans le cadre du régime applicable aux
@@ -406,39 +687,52 @@ cette dernière.
 Art. 13
 Constatation du droit
 1 Le droit à la réduction des primes est constaté chaque année, en règle générale d'office.
-2 Les personnes suivantes doivent déposer une demande de réduction des primes:
+
+2 Les personnes suivantes doivent déposer une demande de réduction des primes: [Alinéa 2 selon teneur
+
+du 30. 8. 2006]
 
 a
+
+les personnes imposées à la source et celles qui l’ont été partiellement l’année précédente;
+
 b
+
+les jeunes adultes célibataires qui, pendant l’année considérée, perçoivent un revenu au sens de
+l’article 6 inférieur à 12 000 francs;
+
 c
+
+les personnes qui n’ont indiqué aucun revenu dans la dernière déclaration d’impôt ou qui ont été
+taxées par appréciation;
+
 d
+
+les personnes qui, en vertu de l’accord du 21 juin 1999 entre la Confédération suisse, d’une part,
+et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des
+personnes [RS 0.142.112.681], sont assurées obligatoirement dans l’assurance-maladie suisse et
+ne résident pas en Suisse;
+
 e
 
-les personnes qui tirent l'essentiel de leur revenu d'une activité lucrative indépendante,
-les personnes imposées à la source,
-les personnes célibataires, âgées de moins de 30 ans au 1 er janvier de l'année civile et qui ont
-un revenu net, corrigé selon l'article 6, inférieur à 12 000 francs, [Teneur du 29. 10. 2003]
-les personnes qui interrompent leur activité lucrative sans percevoir de salaire pendant cinq mois
-ou plus par année, [Teneur du 29. 10. 2003]
-les personnes qui n'ont indiqué aucun revenu dans la dernière déclaration d'impôt, [Teneur du 29.
-10. 2003]
+les jeunes adultes en formation qui ne sont pas réputés membres d’une famille en vertu de
+l’article 5, dans la mesure où ils entendent se prévaloir d’un droit à une réduction des primes de
+50 pour cent.
 
-f
-
-les personnes qui, en vertu de l'accord du 21 juin 1999 entre la Confédération suisse, d'une part,
-et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des
-personnes [RS 0.142.112.681] , sont assurées obligatoirement dans l'assurance-maladie suisse et
-ne résident pas en Suisse. [Introduite le 29. 10. 2003]
-
-3 La demande peut être déposée en tout temps, mais seulement pour l'année civile en cours.
+3 ... [Abrogé le 30. 8. 2006]
 4 La demande de réduction des primes peut être formulée pour la personne assurée
 
 a
+
+par son conjoint ou sa conjointe, par son ou sa partenaire enregistrée ou par un parent ou une
+parente, [Teneur du 30. 8. 2006]
+
 b
+
+par des tiers ou par des autorités qui s'en occupent ou la soutiennent financièrement, ou
+
 c
 
-par son conjoint ou sa conjointe, ou par un parent ou une parente,
-par des tiers ou par des autorités qui s'en occupent ou la soutiennent financièrement, ou
 par son employeur.
 
 Art. 14
@@ -451,7 +745,7 @@ droit.
 
 Art. 15
 Naissance et fin du droit
-1 Le droit à la réduction des primes de l'assurance obligatoire des soins prend naissance le 1 er janvier.
+1 Le droit à la réduction des primes de l'assurance obligatoire des soins prend naissance le 1er janvier.
 
 [Teneur du 29. 10. 2003]
 2 Le droit prend fin dès que les conditions de la réduction des primes ne sont plus remplies.
@@ -461,11 +755,13 @@ Nouvelle définition du droit
 1 Le droit à la réduction des primes doit être redéfini en cours d'année lorsque
 
 a
-b
 
 la situation familiale de la personne assurée s'est modifiée, ou
-que sa situation financière actuelle a changé de manière durable dans une proportion d'au moins
-30 pour cent. Les cas de rigueur sont réservés. [Teneur du 29. 10. 2003]
+
+b
+
+que son revenu actuel a changé de manière durable dans une proportion d’au moins 30 pour
+cent. [Teneur du 30. 8. 2006]
 
 2 La nouvelle définition du droit prend effet à compter de la date du changement. Elle ne peut avoir d'effet
 
@@ -476,26 +772,30 @@ Suspension de la réduction des primes
 La réduction des primes d'assurance obligatoire des soins doit être provisoirement suspendue ou
 diminuée lorsque
 a
+
+sur la base de la taxation fiscale provisoire, il s’avère que le droit va prendre fin ou que son
+montant va diminuer; [Teneur du 30. 8. 2006]
+
 b
 
-sur la base de la déclaration d'impôt déposée, il s'avère que le droit va prendre fin ou que son
-montant va diminuer;
 pour l'avant-dernière période fiscale, il n'existe pas de taxation fiscale, même provisoire.
 
 Art. 18
 Versement de la réduction des primes
 1 La réduction des primes est en principe versée à l'assureur.
-2 La réduction des primes peut être exceptionnellement versée directement à la personne assurée sur un
+2 Si la réduction des primes ne peut pas être accordée par l’intermédiaire de l’assureur, son montant est
 
-compte bancaire ou postal qu'elle aura désigné. Le versement a lieu chaque trimestre pour la période
-écoulée, l'ayant droit pouvant être tenu de prouver qu'il n'a pas d'arriérés de primes d'assurance
-obligatoire des soins.
+versé directement à la personne assurée sur un compte bancaire ou postal que cette dernière aura
+désigné. Le versement a lieu chaque trimestre pour la période écoulée. [Teneur du 30. 8. 2006]
 3 Pour les familles, la réduction des primes doit être versée sur un compte bancaire ou postal commun.
 
 Les conjoints peuvent exiger des versements séparés.
 4 Pour les bénéficiaires de prestations sociales, la réduction des primes peut être versée par
 
 l'intermédiaire du service compétent de la commune.
+5 Les actes de défaut de biens cédés à l’OASSF en application de l’article 28 LiLAMAM [RSB 842.11] sont
+
+compensés avec les avoirs découlant de la réduction des primes. [Introduit le 30. 8. 2006]
 IV. Collaboration avec les tiers
 Art. 19
 Communes
@@ -511,7 +811,6 @@ d'assurance obligatoire des soins, les données suivantes de tous les habitants 
 Nom, prénom, adresse, date de naissance, nom et prénom des parents et des parents nourriciers, nom et
 prénom des enfants, numéro AVS, état civil, date d'arrivée et ancien domicile ou date de départ et
 nouveau domicile.
-
 3 Les services compétents des communes annoncent à l'OASSF les bénéficiaires d'aides sociales.
 
 Art. 20
@@ -523,9 +822,9 @@ personnes physiques imposables dans le canton:
 Nom, prénom, adresse, date de naissance, numéro d'identification cantonal, numéro AVS, état civil, dates
 de l'arrivée dans le canton ou de départ du canton, structure du ménage, ainsi que données concernant
 les enfants qui habitent en dehors du canton.
-2 L'Intendance cantonale des impôts met, par le biais d'une procédure d'appel, à la disposition de l'OASSF
+2 L'Intendance cantonale des impôts met, par le biais d'une procédure d'appel, à la disposition de
 
-des informations supplémentaires sur le revenu et la fortune de toutes les personnes physiques
+l'OASSF des informations supplémentaires sur le revenu et la fortune de toutes les personnes physiques
 imposables dans le canton, qui sont nécessaires à la mise en œuvre de la réduction des primes.
 Art. 21
 Caisse de compensation du canton de Berne (CCB)
@@ -539,48 +838,52 @@ de l'AVS, naissance et fin du droit aux prestations complémentaires à l'AVS et
 
 Art. 22
 Assureurs
-1 L'OASSF peut, pour la mise en œuvre de l'obligation de s'assurer et de la réduction des primes
+1 L'OASSF peut, pour la mise en uvre de l'obligation de s'assurer et de la réduction des primes
 
 d'assurance obligatoire des soins, conclure des contrats de collaboration avec les assureurs.
-2 Les assureurs mettent gratuitement à la disposition de l'OASSF, pour la mise en œuvre de l'obligation de
+2 Les assureurs mettent gratuitement à la disposition de l'OASSF, pour la mise en uvre de l'obligation de
 
 s'assurer, les données suivantes de tous leurs membres assurés dans le canton:
 Nom, prénom, adresse, numéro d'assuré, dates du début et de la fin de l'assurance.
-3 Les assureurs mettent en outre gratuitement à la disposition de l'OASSF, pour la mise en œuvre de la
+3 Les assureurs mettent en outre gratuitement à la disposition de l'OASSF, pour la mise en uvre de la
 
 réduction des primes, les données suivantes de tous leurs membres assurés dans le canton:
 Montant de la prime d'assurance obligatoire des soins et indication d'éventuels arriérés de prime de la part
 de la personne assurée.
+4 Les assureurs peuvent demander à l’OASSF la compensation des primes et des participations aux coûts
+
+qu’ils n’arrivent pas à recouvrer en application de l’article 28 LiLAMAM pour autant que les assurés aient
+été domiciliés dans le canton de Berne au moment où ils ont contracté leur dette. [Introduit le 30. 8. 2006]
 V. Protection de la personnalité
 Art. 23
 Protection de la personnalité
-1 Afin de protéger les droits de la personnalité des personnes concernées, l'OASSF met sur pied un
+1 Afin de protéger les droits de la personnalité des personnes concernées, l’OASSF exploite un système
 
-système de contrôle interne.
-2 Un organe de contrôle indépendant examine périodiquement la mise en œuvre de ce système et remet à
+de gestion de la protection des données. [Teneur du 30. 8. 2006]
+2 Un organe de contrôle indépendant examine périodiquement la mise en uvre de ce système et remet à
 
 la JCE un rapport sur les contrôles effectués.
-3 La directive S02 de l'Office fédéral de l'informatique s'applique par analogie pour les mesures en matière
+3 ... [Abrogé le 30. 8. 2006]
 
-de sécurité des données.
 Art. 24
 Conservation des dossiers
 Les données collectées sur une personne sont détruites
 a
-b
 
 six ans après que le droit à la réduction des primes a pris fin, ou
+
+b
+
 six ans après que la compétence du canton de Berne de mettre en œuvre l'obligation de
 s'assurer a pris fin.
 
 VI. Disposition transitoire et dispositions finales
 Art. 25
-
 Disposition transitoire
 1 Pour l'année 2001, la situation financière sera déterminée conformément aux articles 8 à 10 de
 
 l'ordonnance du 25 octobre 1995 sur la mise en œuvre du régime de l'assurance obligatoire et la réduction
-des primes dans l'assurance-maladie obligatoire [RSB 842.114] .
+des primes dans l'assurance-maladie obligatoire [RSB 842.114].
 2 Le revenu à prendre en compte sera calculé, pour l'année 2001, sur la base du revenu net et de la
 
 fortune nette (chiffre 9) de la taxation entrée en force pour la période fiscale 1999/2000. En l'absence d'un
@@ -601,16 +904,23 @@ L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cant
 émoluments; OEmo) [RSB 154.21] est modifiée comme suit:
 Art. 27
 Entrée en vigueur
-1 La présente ordonnance entre en vigueur le 1 er janvier 2001, sous réserve de l'alinéa 2.
-2 L'article 6 n'entre en vigueur que le 1 er janvier 2002.
+
+1 La présente ordonnance entre en vigueur le 1er janvier 2001, sous réserve de l'alinéa 2.
+2 L'article 6 n'entre en vigueur que le 1er janvier 2002.
 
 Berne, le 25 octobre 2000
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 Appendice
-25. 10. 2000 O ROB 00–110; en vigueur dès le 1. 1. 2001 et le 1. 1. 2002
+25.10.2000 O
+ROB 00–110; en vigueur dès le 1. 1. 2001 et le 1. 1. 2002
 Modifications
-24. 10. 2001 O ROB 01–82; en vigueur dès le 1. 1. 2002
-23. 10. 2002 O ROB 02–79; en vigueur dès le 1. 1. 2003
-29. 10. 2003 O ROB 03–105; en vigueur dès le 1. 1. 2004
+24.10.2001 O
+ROB 01–82; en vigueur dès le 1. 1. 2002
+23.10.2002 O
+ROB 02–79; en vigueur dès le 1. 1. 2003
+29.10.2003 O
+ROB 03–105; en vigueur dès le 1. 1. 2004
+30.8.2006 O
+ROB 06–92; en vigueur dès le 1. 1. 2007
