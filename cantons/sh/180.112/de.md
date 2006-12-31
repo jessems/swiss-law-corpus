@@ -1,110 +1,138 @@
 ---
 jurisdiction: "SH"
 number: "180.112"
-title: "Verordnung über die Spesenvergütungen an das Staatspersonal"
+title: "Verordnung über die Spesenvergütungen beim Kanton Schaffhausen"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/72556/de"
+version: "2007-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.112/versions/685/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14358"
-format: "pdf"
+format: "lexwork"
 ---
 
-Verordnung
-über die Spesenvergütungen
-an das Staatspersonal
-vom 14. Januar 1992
+180.112
+
+Verordnung über die Spesenvergütungen beim Kanton Schaffhausen
+
+(Spesenverordnung)
+
+Vom 19.12.2006 (Stand 01.01.2007)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 26 des Personalgesetzes vom 26. Oktober 1970 1),
-verordnet:
 
-I.
+gestützt auf Art. 21 Abs. 1 lit. e des Personalgesetzes vom 3. Mai 2004,
 
-Allgemeines
+beschliesst:
 
-§ 1
-1 Diese Verordnung regelt die Vergütung von Spesen, die dem Staatspersonal aus Dienstreisen und anderer Amtstätigkeit erwachsen.
-2 Für die Polizei, das EKS, das handwerkliche Personal der Staatsforstverwaltung, das Unterhaltspersonal des Tiefbauamtes, den Schuldienst,
+# 1 Allgemeines
 
-den schulzahnärztlichen Dienst sowie für weitere Dienststellen, Anstalten und Betriebe bleiben besondere Regelungen des Regierungsrates
-vorbehalten.
-§ 2
-1 Dienstreisen ausserhalb des Kantons sind vor Antritt vom Vorgesetzten zu bewilligen. Für Dienstreisen ins Ausland (Ausnahme: Grenzregion)
+###### § 1
 
-ist vorgängig die Bewilligung des Regierungsrates einzuholen.
-2 Verwaltungsinterne Rapporte, Konferenzen und Besprechungen dürfen nicht in Restaurants, Hotels und so weiter verlegt werden, wenn
+<sup>1</sup> Diese Verordnung regelt die Vergütung von Spesen, die den Mitarbeitenden beim Kanton Schaffhausen aus Dienstreisen und anderer dienstlicher Tätigkeit erwachsen.
 
-Verwaltungsräume zur Verfügung stehen.
+<sup>2</sup> Vorgesetzte Stelle im Sinne dieser Verordnung ist die Departementsleitung, die Regierungspräsidentin bzw. der Regierungspräsident, die Staatsschreiberin bzw. der Staatsschreiber bzw. sind die Gerichtspräsidentinnen bzw. die Gerichtspräsidenten.
 
-II.
+<sup>3</sup> Nachfolgende Abgeltungen sind mittels Spesenformular in der Regel monatlich, spätestens aber vierteljährlich zusammen mit den Originalquittungen und entsprechend kontiert der zur Prüfung beauftragten Stelle einzureichen. Sie sind durch die Dienststellenleitenden bzw. für diese durch die vorgesetzte Stelle zu überprüfen bzw. zu bewilligen und zu unterschreiben. Für effektive Auslagen muss zwingend ein entsprechender Beleg vorliegen.
 
-Verpflegung und Übernachten
+<sup>4</sup> Vorbehalten bleiben besondere Regelungen des Regierungsrates, insbesondere für bestimmte Gegenstände, einzelne Bereiche oder Personalkategorien.
 
-§ 3
-1 Die Auslagen für Verpflegung werden wie folgt vergütet:
+<sup>5</sup> Diese Bestimmungen gelten sinngemäss auch für selbstständige öffentlich-rechtliche Anstalten, deren Mitarbeitende dem Personalgesetz unterstellt sind, soweit sie nichts anderes geregelt haben.
 
-a) Tagespauschale bei Dienstreisen innerhalb des Kantonsgebietes bis
-Fr. 25.-;
-b) Tagespauschale bei Dienstreisen ausserhalb des Kantonsgebietes bis
-Fr. 35.-.
-2 Höhere Entschädigungen werden nur in begründeten Fällen und gegen Vorlage der Rechnung ausgerichtet.
-3 Für das Übernachten werden die effektiven Kosten vergütet, sofern diese angemessen sind.
+# 2 Verpflegung und Übernachtung
 
-III.
+###### § 2
 
-Reiseentschädigungen
+<sup>1</sup> Die Auslagen für Verpflegung werden bei einer ganztägigen Dienstreise mit einer Pauschale von Fr. 40.00 abgegolten. Darin enthalten sind allfällige Auslagen für Frühstück, Mittagessen, Zwischenverpflegungen, Getränke sowie weitere kleine Auslagen wie beispielsweise Kurztelefonate.
 
-§ 4
-Dienstreisen sind wenn möglich mit öffentlichen Verkehrsmitteln auszuführen. Die Benützung des privaten Fahrzeuges ist nur gestattet, wenn
-dadurch eine wesentliche Zeitersparnis erzielt wird oder wenn bei Mitnahme anderer Mitarbeiter und Mitarbeiterinnen Reisekosten eingespart
-werden.
-§ 5
-1 Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Billettkosten der 2. Klasse vergütet. Die Kosten der 1. Klasse werden den
+<sup>2</sup> Ist bei einer Dienstreise unter 6 Stunden das Mittagessen zwingend auswärts einzunehmen, so können die effektiven Auslagen bis maximal Fr. 30.00 verrechnet werden.
 
-Mitarbeiterinnen und Mitarbeitern ab Lohnband 10 vergütet sowie den Mitarbeiterinnen und Mitarbeitern tieferer Lohnbänder in Begleitung von
-Personen, denen die 1. Klasse vergütet wird. 3)
-2 Dem Staatspersonal, das häufig Dienstfahrten zu machen hat, werden die Kosten des Halbpreis-Abonnements entschädigt. Das Personalamt
+<sup>3</sup> Der Anspruch auf eine Vergütung des Nachtessens besteht nur, wenn die Ankunft in Schaffhausen nach 20:00 Uhr erfolgt. Dabei können die effektiven Auslagen bis maximal Fr. 30.00 verrechnet werden.
 
-gibt jährlich die Voraussetzungen für die Vergütung des Abonnements bekannt.
-§ 6
-1 Bei Benützung des privaten Motorfahrzeuges für dienstliche Fahrten betragen die Entschädigungen für den gefahrenen Kilometer ab Amtssitz:
+<sup>4</sup> Höhere Entschädigungen werden nur in begründeten Fällen mit Zustimmung der vorgesetzten Stelle und gegen Vorlage der Rechnung ausgerichtet.
 
-Auto 55 Rappen
+<sup>5</sup> Ist eine Übernachtung erforderlich, so werden für das Nachtessen pauschal Fr. 30.00 vergütet und für die Übernachtung inkl. Frühstück die effektiven Kosten abgegolten. Unangemessen hohe Übernachtungskosten können gekürzt werden.
 
-bis 6000 km im Jahr
+<sup>6</sup> Sind anlässlich eines Besuches Gäste zu bewirten, so können die effektiven Auslagen bis maximal Fr. 40.00 pro Person verrechnet werden. Höhere Vergütungen benötigen die Zustimmung der vorgesetzten Stelle.
 
-50 Rappen
+<sup>7</sup> Sind beim Besuch einer Tagung, Veranstaltung oder ähnliches die Verpflegungsleistungen eingeschlossen, werden keine zusätzlichen Entschädigungen ausgerichtet.
 
-ab 6001 km im Jahr
+# 3 Reiseentschädigungen
 
-2 Mitarbeiter und Mitarbeiterinnen mit dem gleichen Reiseziel sind ohne besondere Entschädigung mitzunehmen.
+###### § 3
 
-3 Sofern das eigene Fahrzeug bei regelmässigen Dienstfahrten durch Materialtransporte, Fahrten in schwierigem Gelände und dergleichen
+<sup>1</sup> Dienstreisen sind wenn möglich mit öffentlichen Verkehrsmitteln auszuführen. Die Benützung des privaten Fahrzeuges ist nur gestattet, wenn dadurch eine wesentliche Zeitersparnis erzielt wird oder wenn bei Mitnahme anderer Mitarbeitenden Reisekosten eingespart werden.
 
-ausserordentlich stark beansprucht wird, kann das zuständige Departement im Einvernehmen mit der Finanzkontrolle und dem Personalamt
-einen Zuschlag von 10 Rappen/km gewähren. Mit diesem Zuschlag sind alle Ansprüche aus der Zurverfügungstellung und Benützung des
-eigenen Fahrzeuges abgegolten.
-4 Für Dienstfahrten mit privatem Fahrzeug schliesst der Kanton eine Kollektiv-Kaskoversicherung ab.
+<sup>2</sup> Für Dienstreisen innerhalb der Stadt Schaffhausen und der Gemeinde Neuhausen am Rheinfall werden nur die Kosten der öffentlichen Verkehrsmittel (Mehrfahrten- oder Tageskarten-Tarif) vergütet. In besonderen Fällen werden gestützt auf eine Bewilligung der vorgesetzten Stelle und im Einvernehmen mit dem Personalamt die Kosten eines privaten Fahrzeuges abgegolten.
 
-§ 7
-Bei regelmässiger Benützung des eigenen Motorfahrzeuges zu dienstlichen Zwecken kann der Regierungsrat an Stelle der in § 6 genannten
-Ansätze ausnahmsweise Pauschalvergütungen festsetzen.
+<sup>3</sup> Auslandreisen über die Grenzregion hinaus benötigen die Zustimmung der vorgesetzten Stelle.
 
-IV.
+###### § 4
 
-Schlussbestimmungen
+<sup>1</sup> Für Dienstreisen mit der Bahn werden grundsätzlich die Kosten 2. Klasse übernommen. Die Kosten der 1. Klasse werden ausserhalb des Kantons Schaffhausen den Mitarbeitenden ab Lohnband 10 vergütet sowie den Mitarbeitenden tieferer Lohnbänder in Begleitung von Personen, denen die 1. Klasse vergütet wird. In diesem Falle ist die Spesenabrechnung entsprechend zu kommentieren.
 
-§ 8
-Die Spesenrechnungen sind in der Regel monatlich, spätestens aber vierteljährlich, auf besonderem Formular einzureichen.
-§ 9
-1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1992 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 2) und in die kantonale
+<sup>2</sup> Wenn aufgrund häufiger Dienstfahrten erwartet werden kann, dass sich ein Halbpreis-Abonnement bezahlt macht, übernimmt der Arbeitgeber die Kosten. Die Dienststellenleitenden melden dem Personalamt jährlich die bezugsberechtigten Mitarbeitenden.
 
-Gesetzessammlung aufzunehmen.
-2 Sie ersetzt die Verordnung des Regierungsrates vom 9. April 1974 über die Spesenvergütung an das Staatspersonal.
+<sup>3</sup> Sind Mitarbeitende sehr oft dienstlich unterwegs und hat sich bestätigt, dass ein Generalabonnement günstiger ist, kann dieses im Einvernehmen mit dem Personalamt durch die vorgesetzte Stelle genehmigt werden.
 
-Fussnoten:
-Amtsblatt 1992, S. 82; Rechtsbuch 1964, Nr. 27
-1) SHR 180.100.
-2) Amtsblatt 1992, S. 82.
-3) Fassung gemäss RRB vom 27. September 2005, in Kraft getreten am 1.
-November 2005 (Amtsblatt 2005, S. 1259).
+###### § 5
+
+<sup>1</sup> Bei Benützung eines Privatfahrzeuges für dienstliche Fahrten betragen die Entschädigungen für den gefahrenen Kilometer ab Arbeitsort:
+
+- a) Auto:
+- b) Motorrad und Roller:
+- c) Kleinmotorrad:
+
+<sup>2</sup> Mitarbeitende mit dem gleichen Reiseziel sind ohne besondere Entschädigung im Privatauto mitzunehmen.
+
+<sup>3</sup> Sofern das eigene Fahrzeug bei regelmässigen Dienstfahrten durch Materialtransporte, Fahrten in schwierigem Gelände und dergleichen ausserordentlich stark beansprucht wird, kann die vorgesetzte Stelle im Einvernehmen mit dem Personalamt einen Zuschlag von Fr. 0.15/km gewähren. Mit diesem Zuschlag sind alle Ansprüche aus der Zurverfügungstellung und Benützung des eigenen Fahrzeuges abgegolten. Vorbehalten bleibt § 6.
+
+<sup>4</sup> Bei regelmässiger Benützung des eigenen Motorfahrzeuges zu dienstlichen Zwecken kann der Regierungsrat an Stelle der genannten Ansätze ausnahmsweise Pauschalvergütungen festsetzen.
+
+<sup>5</sup> Falls regelmässig mehr als 10'000 km pro Jahr mit dem privaten Fahrzeug zu erbringen sind, ist in Absprache mit dem zuständigen Departement und dem Personalamt der Einsatz bzw. die Anschaffung eines Dienstfahrzeuges zu prüfen.
+
+###### § 6
+
+<sup>1</sup> Schäden an den anlässlich von Dienstfahrten verwendeten Privatfahrzeugen und der Bonusverlust in der Haftpflichtversicherung sind nach Massgabe und im Umfang der abgeschlossenen Versicherungen gedeckt. Einen Selbstbehalt dieser Versicherung trägt der Arbeitgeber. Insbesondere bei grobfahrlässigem Selbstverschulden oder bei Vorsatz entsteht kein Entschädigungsanspruch.
+
+<sup>2</sup> Nach Eintritt eines Schadenfalles, für welchen Leistungen beansprucht werden, ist unverzüglich Meldung an die jeweils zuständige Stelle zu erstatten; bei Unfallereignissen ist der Unfallrapport einzureichen.
+
+# 4 Telekommunikationsmittel
+
+###### § 7
+
+<sup>1</sup> Über betrieblich notwendige Telefoneinrichtungen und Netzzugriffe in Wohnungen von Mitarbeitenden sowie über die Anschaffung von betrieblich notwendigen Mobiltelefonen entscheidet die vorgesetzte Stelle auf ein schriftliches Gesuch hin.
+
+<sup>2</sup> Der Kanton übernimmt die Abonnementsgebühren für die bewilligten Telefoneinrichtungen, Netzzugriffe und Mobiltelefone sowie die Taxen dienstlicher Gespräche. Die technische Bereitstellung des Internetzugriffes im privaten Umfeld ist Sache der Mitarbeitenden.
+
+<sup>3</sup> Bei privater Nutzung der zur Verfügung gestellten Einrichtungen kann der Arbeitgeber auch eine Kostenbeteiligung an den Abonnementsgebühren erheben. Die Kostenbeteiligung ist in der schriftlich erteilten Genehmigung (Abs. 1) zu regeln.
+
+<sup>4</sup> Werden dienstliche Gespräche mit dem privaten Telefon oder in öffentlichen Telefonanlagen geführt, besteht Anspruch auf die Taxentschädigung, davon ausgenommen bleibt § 2 Abs. 1. Eine allfällige Übernahme von Abonnementsgebühren ist durch die vorgesetzte Stelle schriftlich zu genehmigen.
+
+###### § 8
+
+<sup>1</sup> Andere Auslagen für dienstliche Notwendigkeiten werden nach dem belegten, effektiven Aufwand entschädigt und sind entsprechend zu begründen.
+
+# 5 Schlussbestimmungen
+
+###### § 9
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2007 in Kraft.
+
+<sup>2</sup> Sie ersetzt die Verordnung vom 14. Januar 1992 über die Spesenvergütungen an das Staatspersonal.
+
+<sup>3</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2006, S. 1803
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.12.2006 | 01.01.2007 | Erlass | Erstfassung | Abl. 2006, S. 1803 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.12.2006 | 01.01.2007 | Erstfassung | Abl. 2006, S. 1803 |
+
+[^1]: Amtsblatt 2006, S. 1803.
