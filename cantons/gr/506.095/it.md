@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.095"
 title: "Tarifordnung für Organisationen der häuslichen Pflege und Betreuung"
 lang: "it"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/45311/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45312/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8446"
 format: "pdf"
 ---
@@ -28,15 +28,13 @@ valgono le tariffe emanate dal Governo.
 2 4
 
 Art.
-1
 
 2. Prestazioni d'economia domestica
 
-5 Le tariffe per le prestazioni d'economia domestica devono essere fissate di maniera che coprano almeno il 20
+1 … 5
 
-percento delle spese per queste prestazioni.
-6 La tariffa massima viene fissata a 20 franchi all'ora, quella minima a 14 franchi all'ora. Il Governo fissa la tariffa
-massima rispettivamente quella minima annualmente.
+6 La tariffa massima viene fissata a 25 franchi all'ora, quella minima a 22 franchi all'ora. A partire dalla 31a ora mensile
+la tariffa massima ammonta a 20 franchi all'ora e quella minima a 18 franchi all'ora.
 2
 
 3
@@ -141,11 +139,11 @@ Numerazione giusta DG del 7 lug. 1998
 
 5
 
-Testo giusta DG del 7 lug. 1998
+Abrogazione giusta DG del 7 nov. 2006; entrata in vigore il 1° gen. 2007
 
 6
 
-Testo giusta DG del 1° apr. 2003
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 200
 
 7
 

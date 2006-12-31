@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.095"
 title: "Tarifordnung für Organisationen der häuslichen Pflege und Betreuung"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/45311/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8446"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 506.095 Tarifordnung für Organisationen der häuslichen Pflege und Betreuung
 Gestützt auf Art. 27 Gesetz über die Förderung der Krankenpflege 1
 von der Regierung erlassen am 26. September 1994
-Art.
-
 1 2
+
+Art.
 
 Tarifgestaltung
 1. Pflegerische Leistungen
@@ -25,20 +25,17 @@ Leistungserbringern und dem Kantonalverband Bündnerischer Krankenkassen vereinb
 genehmigten Tarife. Im vertragslosen Zustand gelten die von der Regierung erlassenen Tarife.
 2 ... 3
 
-Art.
-
 2 4
+
+Art.
 
 2. Hauswirtschaftliche Leistungen
 
-5 Die Tarife für die hauswirtschaftlichen Leistungen sind so festzulegen, dass sie grundsätzlich mindestens 20 Prozent
+1 … 5
 
-1
-
-der Aufwendungen für diese Leistungen decken.
+6 Der Maximaltarif wird auf 25 Franken pro Stunde, der Minimaltarif auf 22 Franken pro Stunde festgelegt. Ab der 31.
+Stunde pro Monat beträgt der Maximaltarif 20 Franken pro Stunde und der Minimaltarif 18 Franken pro Stunde.
 2
-
-6 Der Maximaltarif wird auf 20 Franken pro Stunde, der Minimaltarif auf 14 Franken pro Stunde festgelegt.
 
 3
 
@@ -99,9 +96,7 @@ Art.
 2. Hauswirtschaftliche Leistungen
 
 Für Nacht- und Wochenendeinsätze kann ein Zuschlag verrechnet werden (Ansatz Fr. 5.– pro Arbeitsstunde).
-Art.
-
-6a 11
+Art. 6a 11
 
 Wegpauschale
 
@@ -139,11 +134,11 @@ Artikelnummer gemäß RB vom 7. Juli 1998
 
 5
 
-Fassung gemäß RB vom 7. Juli 1998
+Aufgehoben gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten
 
 6
 
-Fassung gemäss RB vom 1. April 2003
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten
 
 7
 
