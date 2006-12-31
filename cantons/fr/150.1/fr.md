@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/27363/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/27371/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
@@ -210,11 +210,8 @@ choisir un ou plusieurs représentants. Si ceux-ci ne sont pas choisis dans le
 délai imparti, l’autorité désigne un ou plusieurs représentants parmi les
 requérants.
 Art. 14
-
 b) Cas particuliers
-
 1 Seules les personnes autorisées à exercer la profession d’avocat peuvent
-
 agir comme mandataires dans les affaires portées devant le Tribunal
 administratif ou devant la Commission d’expropriation.
 2 Toutefois, en matière d’assurances sociales et en matière fiscale, la
@@ -237,15 +234,12 @@ Principe
 2 Elle ne peut pas être créée ou modifiée par accord entre l’autorité et les
 parties.
 Art. 16
-
 Examen de la compétence
-
 1 L’autorité examine d’office si elle est compétente.
 2 Si elle tient une autre autorité pour compétente, elle lui transmet aussitôt
 le dossier et en avise les parties.
 3 L’autorité qui a des doutes sur sa compétence procède à un échange de
 vues avec l’autorité qu’elle estime être compétente.
-
 Art. 17
 Contestation par une partie
 Lorsqu’une partie conteste la compétence ou l’incompétence de l’autorité,
@@ -288,35 +282,33 @@ d’Etat, le Tribunal administratif ou le Tribunal cantonal, le conflit est
 tranché par le Grand Conseil.
 2. Récusation
 Art. 21
-
 Motifs
-
 1 La personne appelée à instruire une affaire, à prendre une décision ou à
-
 collaborer à la prise de celle-ci doit se récuser, d’office ou sur requête :
-a) si elle-même, son conjoint, son fiancé, ses parents ou alliés en ligne
-directe, ou jusqu’au quatrième degré inclusivement en ligne collatérale,
-le mari de la sœur ou la femme du frère de son conjoint, la personne
-dont elle est le tuteur ou le curateur ou qui fait ménage commun avec
-elle, sont directement intéressés à l’affaire ;
+a) si elle-même, son conjoint, son partenaire enregistré, son fiancé, ses
+parents ou alliés en ligne directe, ou jusqu’au quatrième degré
+inclusivement en ligne collatérale, le conjoint ou le partenaire
+enregistré de la sœur ou du frère de son conjoint ou de son partenaire
+enregistré, la personne dont elle est le tuteur ou le curateur ou qui fait
+ménage commun avec elle sont directement intéressés à l’affaire ;
 b) si elle appartient à un organe d’une personne morale ou d’une société
 directement intéressée à l’affaire ;
 c) si elle est intervenue précédemment dans l’affaire à un autre titre ;
-d) si elle est le mandataire d’une partie ou le parent ou l’allié en ligne
-directe ou le conjoint du mandataire ;
+d) si elle est le mandataire d’une partie ou le parent, l’allié en ligne
+directe, le conjoint ou le partenaire enregistré du mandataire ;
 e) si elle se trouve avec une partie dans un rapport d’amitié étroite ou
 d’inimitié personnelle, d’obligation ou de dépendance particulière ;
-f) si d’autres motifs sérieux sont de nature à faire douter de son
-impartialité.
+
 7
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
-2 La dissolution du mariage ne fait point cesser le motif de récusation pour
-
-cause d’alliance.
+f) si d’autres motifs sérieux sont de nature à faire douter de son
+impartialité.
+2 La dissolution du mariage ou du partenariat ne fait point cesser le motif
+de récusation pour cause d’alliance.
 3 Les membres du Conseil d’Etat ou de l’organe exécutif d’une corporation
 de droit public n’ont pas à se récuser dans les affaires non contentieuses
 concernant des institutions à l’administration desquelles ils appartiennent
@@ -329,13 +321,11 @@ retard.
 qu’elle a connaissance du cas de récusation.
 Art. 23
 Avis
-La personne qui se récuse est tenue d’en aviser aussitôt l’autorité
+1 La personne qui se récuse est tenue d’en aviser aussitôt l’autorité
 hiérarchique dont elle dépend ou l’autorité collégiale dont elle est membre
 et de lui en indiquer le motif.
 2 La personne ou, le cas échéant, l’autorité collégiale dont elle est membre
 avise aussi la partie lorsque celle-ci a demandé la récusation.
-1
-
 Art. 24
 Contestation
 1 Si la personne dont la récusation est demandée conteste le motif de
@@ -354,16 +344,17 @@ Conséquences
 2 A défaut d’un suppléant ou d’un nombre suffisant de suppléants,
 l’autorité hiérarchique ou, s’agissant d’une autorité collégiale, l’autorité de
 nomination désigne un ou des suppléants extraordinaires.
-3 L’autorité de récusation au sens de l’article 24 décide si les actes
-accomplis par la personne récusée doivent être répétés.
 8
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
-4 Dans le cas d’une décision du Conseil d’Etat, les conséquences de la
+3
 
+L’autorité de récusation au sens de l’article 24 décide si les actes
+accomplis par la personne récusée doivent être répétés.
+4 Dans le cas d’une décision du Conseil d’Etat, les conséquences de la
 récusation sont déterminées par la loi régissant l’organisation de cette
 autorité.
 Art. 26
@@ -394,13 +385,14 @@ Art. 29
 Prolongation
 
 1 Le délai fixé par la loi ne peut pas être prolongé.
-2 Le délai imparti par l’autorité peut être prolongé pour des motifs
+2
+
+Le délai imparti par l’autorité peut être prolongé pour des motifs
 suffisants si la partie en fait la demande avant l’expiration. Il ne peut pas
 être prolongé plus de deux fois.
 3 Lorsque l’autorité refuse de prolonger un délai, le requérant dispose d’un
 délai de trois jours dès la communication du refus pour procéder à l’acte
 requis.
-
 9
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -428,22 +420,18 @@ l’acte omis doit être accompli dans ce même délai.
 4. Déroulement de la procédure
 Art. 32
 Principes
-La procédure est écrite. Au besoin, l’autorité peut aussi procéder
+1 La procédure est écrite. Au besoin, l’autorité peut aussi procéder
 oralement.
 2 Les délibérations de l’autorité ne sont pas publiques. Le Tribunal
 administratif peut toutefois prévoir, dans son règlement, des cas où ses
 délibérations sont publiques.
-1
-
 Art. 33
 Convocation
-L’autorité convoque les personnes dont la comparution se révèle
+1 L’autorité convoque les personnes dont la comparution se révèle
 nécessaire, par écrit, dix jours au plus tard avant la date fixée. Sont
 réservés les cas d’urgence et les ententes contraires.
 2 La convocation est signée et mentionne l’objet de la comparution et les
 conséquences éventuelles d’un défaut.
-1
-
 Art. 34
 
 Communications
@@ -517,6 +505,7 @@ Art. 40
 e) Contestations
 Les contestations sur la langue de la procédure sont tranchées par une
 décision incidente.
+
 Art. 41
 Mesures provisionnelles et sûretés
 1 L’autorité peut prendre, d’office ou sur requête, les mesures
@@ -558,13 +547,15 @@ Discipline
 la procédure, doivent s’abstenir d’enfreindre les convenances et d’user de
 procédés abusifs.
 2 L’autorité peut infliger au contrevenant un blâme ou une amende
-disciplinaire jusqu’à 200 francs ; dans les cas graves ou en cas de récidive,
-ce montant peut être augmenté jusqu’à 500 francs. L’amende n’est pas
-convertible en arrêts.
+disciplinaire jusqu’à 1000 francs ; dans les cas graves ou en cas de
+récidive, ce montant peut être augmenté jusqu’à 2000 francs.
 5. Etablissement des faits
 Art. 45
+
 Principes
+
 1 L’autorité procède d’office aux investigations nécessaires pour établir les
+
 faits pertinents, sans être limitée par les allégués et les offres de preuves
 des parties.
 2 Elle apprécie les allégués des parties et les preuves selon sa libre
@@ -589,15 +580,14 @@ Coopération des parties
 a) Obligation
 Les parties sont tenues de collaborer à l’établissement des faits :
 a) lorsqu’elles s’en prévalent ;
-
+b) lorsque la loi leur impose un devoir plus étendu de renseigner ou de
+révéler.
 13
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
-b) lorsque la loi leur impose un devoir plus étendu de renseigner ou de
-révéler.
 Art. 48
 b) Etendue
 Les parties sont tenues en particulier :
@@ -608,12 +598,10 @@ c) de tolérer l’inspection d’une chose ou de lieux ou de se soumettre à un
 expertise.
 Art. 49
 c) Refus
-Lorsqu’une partie ne prête pas le concours qu’on peut exiger d’elle,
+1 Lorsqu’une partie ne prête pas le concours qu’on peut exiger d’elle,
 l’autorité peut déclarer ses conclusions irrecevables ou statuer sur la base
 du dossier.
 2 Les parties sont informées des conséquences possibles de leur attitude.
-1
-
 Art. 50
 Coopération des autorités
 1 Les autorités peuvent requérir auprès des autorités administratives les
@@ -635,6 +623,8 @@ utiles qu’elles détiennent et de tolérer l’inspection d’une chose ou de 
 2 Les tiers peuvent refuser de participer à l’administration de moyens de
 preuve qui se rapportent à des faits sur lesquels ils pourraient refuser de
 témoigner.
+3 L’article 44 s’applique par analogie au tiers qui refuse, sans motif
+légitime, de participer à l’administration des preuves.
 
 14
 
@@ -642,10 +632,6 @@ Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
-3
-
-L’article 44 s’applique par analogie au tiers qui refuse, sans motif
-légitime, de participer à l’administration des preuves.
 Art. 52
 Expertise
 1 Lorsque l’établissement de certains faits exige des connaissances
@@ -669,19 +655,22 @@ b) Obligation de témoigner et exceptions
 1 Toute personne qui n’est pas partie à la procédure est tenue de témoigner
 lorsqu’elle en est requise.
 2 Peuvent refuser de témoigner :
-a) les conjoints des parties et leurs parents et alliés en ligne directe et en
-ligne collatérale jusqu’au quatrième degré inclusivement ;
+a) les conjoints ou les partenaires enregistrés des parties et leurs parents et
+alliés en ligne directe et en ligne collatérale jusqu’au quatrième degré
+inclusivement ;
 b) les personnes que la révélation des faits sur lesquels elles sont
 interrogées exposerait à des poursuites pénales, à un grave déshonneur
-ou à un dommage pécuniaire certain, ou y exposerait leur conjoint ou
-leurs parents ou alliés en ligne directe et au deuxième degré en ligne
-collatérale ;
+ou à un dommage pécuniaire certain, ou y exposerait leur conjoint, leur
+partenaire enregistré ou leurs parents ou alliés en ligne directe et au
+deuxième degré en ligne collatérale ;
 c) les personnes tenues au secret professionnel et visées par l’article 321
 ch. 1 du code pénal suisse, lorsqu’elles sont interrogées sur des faits
 qui, d’après cette disposition, rentrent dans le secret professionnel, et
 ce même si l’intéressé a consenti à la révélation du secret.
 3 L’autorité peut dispenser le témoin de révéler d’autres secrets
 professionnels, ainsi qu’un secret industriel ou commercial, lorsque,
+malgré les mesures de précautions prévues à l’article 61, l’intérêt du
+témoin à garder le secret l’emporte sur celui de la partie à la révélation.
 
 15
 
@@ -689,13 +678,16 @@ Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
-malgré les mesures de précautions prévues à l’article 61, l’intérêt du
-témoin à garder le secret l’emporte sur celui de la partie à la révélation.
 4 L’article 44 s’applique par analogie à la personne qui refuse, sans motif
+
 légitime, de témoigner.
+
 Art. 55
+
 c) Cas particuliers
+
 1 A moins qu’il ne s’agisse d’élucider les faits dans une procédure relative
+
 à la sûreté intérieure ou extérieure du pays, les personnes suivantes qui
 participent à la publication d’informations peuvent refuser de témoigner
 sur le contenu et la source de leurs informations :
@@ -739,10 +731,9 @@ et d’argumenter en droit.
 preuves requises, si ces moyens n’apparaissent pas d’emblée dénués de
 pertinence. Elle prend en considération les moyens tardifs, s’ils paraissent
 décisifs.
-3 Si l’administration d’une preuve est susceptible d’entraîner des frais
-élevés, l’autorité peut la subordonner à la condition que la partie
-requérante en avance les frais, en tout ou en partie. Les articles 128 al. 3 et
-143 al. 1 sont réservés.
+3 Si l'administration d'une preuve est susceptible d'entraîner des frais
+élevés, l'autorité peut la subordonner à la condition que la partie requérante
+en avance les frais, en tout ou en partie. L'article 128 al. 4 est réservé.
 4 L’autorité invite s’il y a lieu les parties à préciser, rectifier ou compléter
 leurs moyens.
 Art. 60
@@ -857,6 +848,7 @@ Art. 71
 Autorités d’exécution
 Les autorités administratives pourvoient elles-mêmes à l’exécution de
 leurs décisions.
+
 1
 
 19
@@ -869,6 +861,7 @@ Code de procédure et de juridiction administrative (CPJA)
 
 par l’autorité administrative compétente en première instance ou par celle
 qui est désignée à cet effet par l’autorité juridictionnelle.
+
 Art. 72
 Décisions pécuniaires
 1 Les décisions portant obligation de payer une somme d’argent ou de
@@ -890,19 +883,22 @@ conformément aux prescriptions de la législation y relative.
 3 L’autorité n’emploie pas des moyens de contrainte plus rigoureux que ne
 l’exigent les circonstances.
 Art. 74
+
 b) Sanctions
+
 1 L’inexécution peut faire l’objet d’une sanction administrative ou pénale
+
 dans les cas prévus par la loi.
-2 Hormis ces cas, une poursuite pénale peut être engagée lorsqu’une
+Hormis ces cas, une poursuite pénale peut être engagée lorsqu’une
 personne ne s’est pas conformée à une décision qui lui a été signifiée sous
-la menace des peines d’arrêts ou d’amende prévues à l’article 292 du code
-pénal suisse.
+la menace de la peine d’amende prévue à l’article 292 du code pénal
+suisse.
+
+2
+
 Art. 75
-
 Procédure
-
 1 Avant de recourir à un moyen de contrainte, l’autorité en menace l’obligé
-
 et lui impartit un délai approprié pour s’exécuter ; elle attire son attention
 sur les sanctions qu’il peut encourir. L’avertissement peut être signifié
 dans la décision elle-même ou dans un acte postérieur.
@@ -966,11 +962,8 @@ Code de procédure et de juridiction administrative (CPJA)
 
 2. Mémoire de recours
 Art. 80
-
 Dépôt
-
 1 Le mémoire de recours est adressé ou remis à l’autorité de recours en
-
 deux exemplaires.
 2 Si le deuxième exemplaire manque ou si, en raison du nombre de parties
 à la procédure, des exemplaires supplémentaires sont nécessaires, l’autorité
@@ -988,8 +981,11 @@ sortent du cadre des questions qui ont été l’objet de la procédure
 antérieure. Il peut en revanche faire valoir des faits et moyens de preuve
 qui n’ont pas été invoqués dans cette procédure.
 Art. 82
+
 Réparation des informalités
+
 1 Si le mémoire ne satisfait pas aux exigences de l’article 81 al. 2 ou si les
+
 conclusions ou les motifs ne sont pas exprimés avec une clarté suffisante,
 l’autorité impartit au recourant un bref délai pour remédier aux
 informalités constatées, à moins que le recours ne soit manifestement
@@ -1021,11 +1017,8 @@ dépôt du recours.
 l’autorité inférieure l’avait retiré ; la demande de restitution est traitée sans
 délai.
 Art. 85
-
 Effet dévolutif
-
 1 Dès le dépôt du recours, le pouvoir de traiter l’affaire qui en est l’objet
-
 passe à l’autorité de recours.
 2 Toutefois, l’autorité inférieure peut, jusqu’à l’envoi de ses observations
 au mémoire de recours, modifier ou annuler la décision attaquée. Elle
@@ -1046,13 +1039,10 @@ a) En général
 membre ou à une délégation.
 3 Une personne ne peut pas prendre part à l’instruction d’un recours formé
 contre une décision au prononcé de laquelle elle a participé.
-
 Art. 87
 b) Recours au Conseil d’Etat
-Les recours au Conseil d’Etat sont instruits par le Ministère public.
+1 Les recours au Conseil d’Etat sont instruits par le Ministère public.
 Lorsque celui-ci n’est pas en mesure d’instruire, notamment par suite de
-1
-
 23
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -1085,6 +1075,7 @@ même temps l’autorité inférieure à produire son dossier.
 2 L’autorité porte les observations à la connaissance du recourant. Si les
 besoins de l’instruction ou d’autres circonstances le justifient, elle lui
 donne la possibilité de présenter des contre-observations.
+
 Art. 90
 b) Règles particulières
 1 L’autorité d’instruction peut renoncer à un échange d’écritures lorsque le
@@ -1108,8 +1099,11 @@ Code de procédure et de juridiction administrative (CPJA)
 2 Les débats sont publics. Le huis clos peut cependant être prononcé si un
 
 intérêt public ou privé l’exige.
+
 3 Le procès-verbal de l’audience est tenu conformément aux dispositions
+
 du code de procédure civile.
+
 Art. 92
 Conciliation
 L’autorité de recours peut rechercher la conciliation des parties si l’affaire
@@ -1135,6 +1129,7 @@ contributions publiques et d’assurances sociales.
 décision attaquée à l’avantage ou au détriment d’une partie, sans égard à
 ses conclusions.
 3 L’autorité n’est en aucun cas liée par les motifs invoqués par les parties.
+
 Art. 96
 b) Réforme au détriment d’une partie
 1 Dans les cas où elle y est habilitée, l’autorité de recours peut modifier la
@@ -1154,6 +1149,7 @@ Code de procédure et de juridiction administrative (CPJA)
 
 partie, elle doit l’en informer préalablement, lui indiquer les raisons qui
 peuvent justifier une aggravation et lui impartir un délai pour s’exprimer.
+
 Art. 97
 Incompatibilité
 1 Une personne ne peut pas prendre part au jugement d’un recours formé
@@ -1162,8 +1158,11 @@ contre une décision au prononcé de laquelle elle a participé.
 lorsque le recours est tranché par une autorité administrative collégiale
 dont elle est membre.
 Art. 98
+
 Décision
+
 1 Lorsque le recours est déclaré recevable, l’autorité de recours confirme
+
 ou annule, totalement ou partiellement, la décision attaquée.
 2 En cas d’annulation, elle statue elle-même sur l’affaire ou la renvoie à
 l’autorité inférieure, s’il y a lieu avec des instructions impératives.
@@ -1276,8 +1275,11 @@ Code de procédure et de juridiction administrative (CPJA)
 3 Si elle admet le bien-fondé de la requête, l’autorité annule la décision
 
 contestée et statue à nouveau.
+
 4 Pour le surplus, les articles 80 à 83, 86 à 94, 99 et 100 s’appliquent par
+
 analogie à la procédure de révision.
+
 Art. 108 Interprétation
 1 Sur requête d’une partie, l’autorité interprète sa décision lorsqu’elle
 contient des obscurités ou des contradictions dans le dispositif ou entre le
@@ -1323,6 +1325,7 @@ Code de procédure et de juridiction administrative (CPJA)
 
 statuer ou tarde à se prononcer est le Conseil d’Etat, le Tribunal
 administratif ou le Tribunal cantonal.
+
 Art. 112 Dénonciation ou plainte
 1 Chacun peut dénoncer en tout temps à l’autorité supérieure les faits qui
 appellent dans l’intérêt public une intervention contre une autorité soumise
@@ -1387,8 +1390,8 @@ Le recours auprès d’une autorité supérieure n’est recevable qu’après
 épuisement des voies préalables de réclamation ou de recours.
 Art. 119 Recours direct à l’autorité supérieure
 1 Lorsqu’une autorité qui, si elle était saisie d’un recours, ne statuerait pas
-définitivement, a prescrit, dans un cas d’espèce, à une autorité inférieure de
-prendre une décision déterminée ou lui a donné des instructions sur le
+définitivement, a prescrit, dans un cas d’espèce, à une autorité inférieure
+de prendre une décision déterminée ou lui a donné des instructions sur le
 contenu d’une décision, le recours doit être interjeté auprès de l’autorité de
 
 31
@@ -1405,7 +1408,7 @@ pouvoir d’examen que l’autorité inférieure non saisie.
 statue sur l’affaire et la renvoie à l’autorité inférieure ne sont pas
 assimilées à des instructions au sens de l’alinéa 1.
 Art. 120 Recours contre les décisions incidentes
-Les décisions incidentes sont susceptibles d’un recours séparé
+1 Les décisions incidentes sont susceptibles d’un recours séparé
 lorsqu’elles concernent la compétence, la récusation, la langue de la
 procédure, l’effet suspensif et l’assistance judiciaire gratuite.
 2 Dans les autres cas, les décisions incidentes ne sont susceptibles d’un
@@ -1413,12 +1416,14 @@ recours séparé que si elles sont de nature à causer un préjudice irréparabl
 à une partie.
 3 Une décision incidente n’est en aucun cas sujette à recours, si la décision
 au fond ne l’est pas en elle-même. L’article 88 al. 2, 2e phr., est réservé.
-1
-
 CHAPITRE 2
 Action de droit administratif
-Art. 121 Cas
+Art. 121
+
+Cas
+
 1 L’action de droit administratif est ouverte dans les cas de contestations
+
 relatives à des prétentions de droit public au sujet desquelles l’autorité
 administrative n’a pas la compétence de prendre une décision.
 2 Ces prétentions peuvent concerner en particulier :
@@ -1440,7 +1445,7 @@ Code de procédure et de juridiction administrative (CPJA)
 
 b) les corporations et autres personnes morales de droit public cantonal
 entre elles.
-2 Les particuliers et les institutions privées chargées de tâches de droit
+2 Les particuliers et les institutions privées chargés de tâches de droit
 public sont assimilés à des personnes de droit public.
 Art. 123 Compétence du Tribunal administratif
 Le Tribunal administratif connaît en instance cantonale unique de toutes
@@ -1475,12 +1480,17 @@ Code de procédure et de juridiction administrative (CPJA)
 150.1
 
 Art. 128 b) Avance de frais
-1 Hormis le cas visé à l’article 59 al. 3, l’autorité ne peut exiger une avance
-de frais que si la partie est domiciliée à l’étranger ou n’a pas de résidence
-fixe.
-2 Elle impartit à la partie un délai convenable pour déposer l’avance et
-l’avertit que, à ce défaut, elle n’entrera pas en matière sur sa requête.
-3 La partie est libérée de l’avance si elle ne dispose pas des ressources
+1 Hormis le cas visé à l’article 59 al. 3, les autorités administratives ne
+peuvent exiger une avance de frais que si la partie est domiciliée à
+l’étranger ou n’a pas de résidence fixe. Il en va de même pour les autorités
+de la juridiction administrative visées à l’article 3 al. 2 let. a.
+2 Dans les affaires portées devant le Tribunal administratif, la partie est
+tenue de fournir une avance de frais fixée par l’autorité en garantie du
+paiement des frais de procédure présumés. Il en va de même pour les
+autorités visées à l’article 3 al. 2 let. b et c.
+3 L’autorité impartit à la partie un délai convenable pour déposer l’avance
+et l’avertit que, à ce défaut, sa requête sera déclarée irrecevable.
+4 La partie est libérée de l’avance si elle ne dispose pas des ressources
 suffisantes pour supporter les frais d’une procédure.
 Art. 129 c) Réduction et remise
 Les frais de procédure peuvent, d’office ou sur requête, être réduits ou
@@ -1505,15 +1515,17 @@ en proportion.
 2 Des frais peuvent être mis à la charge de la partie qui obtient gain de
 cause si elle les a occasionnés sans nécessité, par sa faute ou en violation
 des règles de procédure.
-3 Lorsque l’autorité de recours admet le recours et statue elle-même sur
-l’affaire (art. 98 al. 2), elle statue aussi sur les frais de procédure afférents
-à la décision attaquée.
 
 34
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
+
+3 Lorsque l’autorité de recours admet le recours et statue elle-même sur
+
+l’affaire (art. 98 al. 2), elle statue aussi sur les frais de procédure afférents
+à la décision attaquée.
 
 Art. 132 b) Répartition
 1 Lorsque plusieurs parties à la procédure succombent, les frais sont
@@ -1543,10 +1555,6 @@ instance a pris une nouvelle décision (art. 85 al. 2), aucun frais n’est mis 
 la charge du recourant, sauf si la nouvelle décision repose sur des faits ou
 des moyens de preuve que le recourant aurait déjà pu invoquer dans la
 procédure antérieure.
-Art. 136 Exemption
-Les dispositions légales qui prévoient l’exemption totale ou partielle des
-frais de procédure sont réservées, notamment celles en matière
-d’assurances sociales.
 
 35
 
@@ -1554,6 +1562,10 @@ Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
+Art. 136 Exemption
+Les dispositions légales qui prévoient l’exemption totale ou partielle des
+frais de procédure sont réservées, notamment celles en matière
+d’assurances sociales.
 CHAPITRE 2
 Indemnité de partie
 Art. 137 Principe
@@ -1578,22 +1590,20 @@ Art. 140 Contenu
 L’indemnité de partie comprend :
 a) les frais de représentation ou d’assistance ;
 b) les autres frais de la partie, notamment ses frais de déplacement.
-Art. 141
-
-Charge de l’indemnité
-
+Art. 141 Charge de l’indemnité
 1 L’indemnité est mise à la charge de la ou des parties qui succombent.
-
 Lorsque plusieurs parties sont tenues au paiement de l’indemnité, la
 répartition s’opère conformément à l’article 132, applicable par analogie.
-2 Les frais de représentation et d’assistance des avocats sont dus
-directement à ceux-ci par la partie condamnée à les supporter.
-
 36
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
+
+2
+
+Les frais de représentation et d’assistance des avocats sont dus
+directement à ceux-ci par la partie condamnée à les supporter.
 
 CHAPITRE 3
 Assistance judiciaire gratuite
@@ -1621,15 +1631,17 @@ Art. 148 Voie de droit
 de l’indemnité allouée au défenseur désigné peut faire l’objet d’une
 réclamation auprès de l’autorité qui a statué, lorsque seule cette partie de la
 décision est contestée.
-2 Lorsque la décision sur réclamation émane d’une autorité qui ne statue
-pas en dernière instance cantonale, elle peut être attaquée auprès de
-l’autorité de recours compétente sur le fond.
 
 37
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
+
+2 Lorsque la décision sur réclamation émane d’une autorité qui ne statue
+
+pas en dernière instance cantonale, elle peut être attaquée auprès de
+l’autorité de recours compétente sur le fond.
 
 TITRE V
 Dispositions finales
