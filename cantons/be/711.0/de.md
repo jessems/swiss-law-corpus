@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.0"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/108653/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20456"
 format: "pdf"
 ---
@@ -515,10 +515,10 @@ Enteigneten in angemessenem Umfang die Parteikosten zu ersetzen. Der Enteigner t
 den Vollzug der Enteignung.
 2 Für das Verfahren vor der Schätzungskommission auf Bestimmung der Höhe und der Art der
 
-Entschädigung hat in der Regel der Enteigner die Verfahrenskosten zu tragen. Bei mutwilliger
-Prozessführung oder wenn der Enteignete wesentlich mehr verlangt, als ihm für den Fall einer gütlichen
-Erledigung angeboten worden ist und als ihm zugesprochen wird, können die Partei- und
-Verfahrenskosten anders verlegt werden.
+Entschädigung hat in der Regel der Enteigner die Verfahrenskosten zu tragen und dem Enteigneten die
+Parteikosten zu ersetzen. Bei mutwilliger Prozessführung oder wenn der Enteignete wesentlich mehr
+verlangt, als ihm für den Fall einer gütlichen Erledigung angeboten worden ist und als ihm zugesprochen
+wird, können die Partei- und Verfahrenskosten anders verlegt werden.
 3 ... [Aufgehoben am 7. 2. 2000]
 
 B. Erteilung des Enteignungsrechtes
@@ -610,13 +610,13 @@ a Wahl Amtsdauer und Aufsicht
 1 Der Grosse Rat wählt für jeden Schätzungskreis auf eine Amtsdauer von vier Jahren den Präsidenten,
 
 den Stellvertreter und sechs Mitglieder zur Besetzung der Schätzungskommission.
-2 Der Präsident und der Stellvertreter müssen Inhaber des bernischen Fürsprecher- oder
+2 Der Präsident und der Stellvertreter müssen Inhaber des bernischen Anwalts- oder Notariatspatentes
 
-Notariatspatentes sein.
-3 Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grade in der Seitenlinie oder
+[Fassung vom 28. 3. 2006] sein.
+3 Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grade in der Seitenlinie,
 
-durch Ehe miteinander verbundene Personen dürfen nicht gleichzeitig Mitglieder einer
-Schätzungskommission sein. [Fassung vom 14. 3. 1995]
+durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft miteinander verbundene
+Personen dürfen nicht gleichzeitig Mitglieder einer Schätzungskommission sein. [Fassung vom 8. 9. 2005]
 4 Die Schätzungskommissionen stehen unter der Aufsicht des Grossen Rates. [Entspricht dem bisherigen
 
 Absatz 3]
@@ -830,6 +830,7 @@ Art. 60
 2. Anpassung des Gesetzes über die Bauvorschriften vom 26. Januar 1958 Lastenausgleich
 Die Artikel 27, 34 und 37 des Gesetzes vom 26. Januar 1958 über die Bauvorschriften [Aufgehoben, jetzt
 Baugesetz vom 9. 6. 1985; BSG 721.0] erhalten folgenden Wortlaut:
+
 Art. 61
 3. Aufgehobenes Recht
 Mit dem Inkrafttreten dieses Gesetzes werden alle damit im Widerspruch stehenden Bestimmungen
@@ -872,3 +873,7 @@ GS 1992/332, in Kraft am 15. 12. 1992
 BAG 00–63, in Kraft am 1. 10. 2000
 20.11.2002 G
 BAG 03–48, in Kraft am 1. 8. 2003
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
+28.3.2006 G
+Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
