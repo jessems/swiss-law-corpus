@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "815.100"
 title: "Gesetz über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/1082/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/359"
 format: "pdf"
 ---
@@ -679,10 +679,9 @@ Versicherungsrungsgericht des Kantons Aargau Beschwerde erhoben werden. Die geri
 Beschwerde muss eine zusammengefasste Darstellung des Sachverhalts,
 ein Rechtsbegehren und eine kurze Begründung enthalten. Das Versicherungsgericht entscheidet endgültig.
 § 33
-Sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder StrafVergehen des Schweizerischen Strafgesetzbuches vorliegt, wird mit bestimmungen
+Sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder StrafVergehen des Schweizerischen Strafgesetzbuches vorliegt, wird mit einer bestimmungen
 a) Vergehen
-Gefängnis bis zu sechs Monaten oder mit Busse bis zu Fr. 10'000.–
-bestraft:
+Geldstrafe bis zu 180 Tagessätzen bestraft 4):
 a) wer sich vorsätzlich durch unwahre oder unvollständige Angaben
 oder in anderer Weise ganz oder teilweise der Beitragspflicht entzieht,
 b) wer vorsätzlich durch unwahre oder unvollständige Angaben oder in
@@ -690,8 +689,6 @@ anderer Weise sich oder einem andern eine Leistung auf Grund dieses Gesetzes ver
 zukommt,
 c) wer vorsätzlich die Schweigepflicht verletzt oder bei Durchführung
 dieses Gesetzes seine Stellung als Organ oder Funktionär zum Nachteil Dritter oder zum eigenen Vorteil missbraucht.
-2
-Beide Strafen können verbunden werden.
 1
 
 1) Eingefügt durch Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
@@ -703,6 +700,11 @@ Beide Strafen können verbunden werden.
 3) Eingefügt durch Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
 
 (AGS 2005 S. 157).
+4) Fassung des Einleitungssatzes gemäss Ziffer I./16. der Übergangsverordnung
+
+über die Umsetzung der neuen Bundesgestzgebung im Strafrecht und
+Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 332).
 
 13
 
@@ -710,6 +712,9 @@ Beide Strafen können verbunden werden.
 
 G Kinderzulagen für Arbeitnehmer
 
+2
+
+Beide Strafen können verbunden werden.
 Die Ausgleichskassen sind verpflichtet, strafbare Handlungen der
 zuständigen Instanz anzuzeigen.
 
