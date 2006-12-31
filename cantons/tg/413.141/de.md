@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.141"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Berufs- und Mittelschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/89383/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/89385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18051"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ das Thurgauer Bildungszentrum für Gesundheitsberufe, in Kraft gesetzt auf den
 2006.
 3) 177.112
 
-2/2006
+1/2007
 
 1
 
@@ -73,15 +73,17 @@ Untertitel Nebenbeschäftigungen, öffentliche Ämter gemäss den
 Für Lehrkräfte am Bildungszentrum für Gesundheit gelten zusätzlich die
 §§ 42 bis 46, 52 bis 54, 62 Absatz 3, 63, 65 bis 67 und 70 bis 72 der
 Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals als ergänzendes Recht.
-3
-Die übrigen Bestimmungen der Verordnung über die Rechtsstellung des
-Staatspersonals sind nicht anwendbar.
+1)3 Lehrkräfte am Landwirtschaftlichen Bildungs- und Beratungszentrum
+Arenenberg unterstehen der Verordnung des Regierungsrates über die
+Rechtsstellung des Staatspersonals, unter Vorbehalt der Bestimmungen
+über den Bildungsurlaub; für Lehrkräfte mit einer Anstellung an einer
+anderen kantonalen Schule bleibt die dort begründete Rechtsstellung
+massgeblich.
+1)4 Im Übrigen sind die Bestimmungen der Verordnung über die Rechtsstellung des Staatspersonals nicht anwendbar.
 
 Zuständigkeiten
 
 Hauptlehrkraft
-
-2
 
 § 3
 1
@@ -101,16 +103,25 @@ Zuständiges Departement ist das Departement für Erziehung und Kultur.
 1
 Als Hauptlehrkraft kann eingesetzt werden, wer über die folgenden Voraussetzungen verfügt:
 1. Lehrerfahrung;
-2. ein Lizenziat, ein gleichwertiges Diplom oder eine abgeschlossene
+1) Fassung gemäss RRV vom 7. März 2006 betreffend die Änderung der RRV über
+
+die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft (Berufsbildungsverordnung I), in Kraft gesetzt auf den 1. Januar 2007.
+
+2
+
+1/2007
+
+Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+
+413.141
+
+2.
+
+ein Lizenziat, ein gleichwertiges Diplom oder eine abgeschlossene
 Ausbildung für bestimmte Funktionen;
 3. in der Regel das Diplom für das höhere Lehramt oder einen gleichwertigen Ausweis.
 2
 Das Amt entscheidet über die Anerkennung von Ausbildung oder Ausweis.
-
-2/2006
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
 § 5
 1
 Lehrbeauftragte 2 haben sich über ein Patent für Lehrkräfte oder über
@@ -133,14 +144,6 @@ oder die Rektorin in der Regel einen Stellvertreter oder eine Stellvertreterin e
 Für Teilzeitbeschäftigte und während des Schuljahres ein- oder austretende Lehrkräfte gelten anteilmässige Rechte und Pflichten, unter
 Vorbehalt von abweichenden Vorgaben für die Stelle oder gemäss dieser
 Verordnung sowie von Vereinbarungen.
-2
-Bei unbefristeten Teilzeitarbeitsverhältnissen mit variablem Beschäftigungsgrad ist eine Bandbreite festzulegen, zwischen deren oberem und
-unterem Wert nicht mehr als 40 % einer vollen Anstellung liegen darf.
-Liegen die geleisteten Arbeitszeiten während dreier Jahre ununterbrochen
-über dem oberen Grenzwert, hat die Lehrkraft Anspruch auf eine
-entsprechende Anpassung der Bandbreite.
-
-413.141
 
 Berufsschullehrbeauftragte
 
@@ -156,17 +159,25 @@ Schuljahres
 
 2006.
 
-2/2006
+1/2007
 
 3
 
 413.141
 
-Mehrfachanstellungen
-
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
+Bei unbefristeten Teilzeitarbeitsverhältnissen mit variablem Beschäftigungsgrad ist eine Bandbreite festzulegen, zwischen deren oberem und
+unterem Wert nicht mehr als 40 % einer vollen Anstellung liegen darf.
+Liegen die geleisteten Arbeitszeiten während dreier Jahre ununterbrochen
+über dem oberen Grenzwert, hat die Lehrkraft Anspruch auf eine
+entsprechende Anpassung der Bandbreite.
+2
+
+Mehrfachanstellungen
+
 § 8a 1)
+1
 Von Mehrfachanstellungen wird gesprochen, wenn eine Person gleichzeitig mehrere Dienstverhältnisse oder bezahlte Engagements im Rahmen
 von Kommissionen, im Nebenamt oder als Expertin und Experte beim
 Kanton inne hat.
@@ -174,15 +185,12 @@ Kanton inne hat.
 Der maximale Beschäftigungsgrad aller kantonalen Anstellungen und
 Engagements darf 110 % nicht übersteigen. In begründeten Fällen können
 zeitlich beschränkte Ausnahmen bewilligt werden.
-1
 
 II. Entstehung des Arbeitsverhältnisses
 Ausschreibung
 
 Rechtsnatur der
 Anstellung
-
-Anstellungsinstanz
 
 § 9
 1
@@ -199,12 +207,6 @@ eines Entscheides.
 3)3 Mit Lehrkräften, die auf der Weiterbildungsstufe unterrichten, und
 Praxislehrkräften können Verträge abgeschlossen werden. An Stelle der
 Rechtsstellungs- und Besoldungsverordnung gilt das Obligationenrecht.
-§ 11
-1
-Rektoren oder Rektorinnen sowie die übrigen Mitglieder der Schulleitung werden durch das Departement angestellt, die übrigen Lehrkräfte
-durch den Rektor oder die Rektorin.
-2
-Die Anstellungsinstanz ist auch für die Auflösung zuständig.
 
 1) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
 
@@ -216,16 +218,18 @@ Die Anstellungsinstanz ist auch für die Auflösung zuständig.
 
 4
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
-413.141
-
-Die Aufgaben und Rechte der Berufsschulkommissionen gemäss Berufsbildungsverordnung 1) bleiben gewahrt.
-
+§ 11
+1
+Rektoren oder Rektorinnen sowie die übrigen Mitglieder der Schulleitung werden durch das Departement angestellt, die übrigen Lehrkräfte
+durch den Rektor oder die Rektorin.
+2
+Die Anstellungsinstanz ist auch für die Auflösung zuständig.
 3
-
+Die Aufgaben und Rechte der Berufsschulkommissionen gemäss Berufsbildungsverordnung 1) bleiben gewahrt.
 § 12
 Der Rektor oder die Rektorin legt die Erstanstellungs- und Beförderungsentscheide im Voraus dem zuständigen Amt vor, das die Anstellungsvoraussetzungen prüft und die Besoldungseinstufung festlegt. Ausgenommen sind die Entscheide für Stellvertretungen.
 § 13
@@ -247,9 +251,11 @@ Neu eingestellte Lehrkräfte durchlaufen eine obligatorische Berufseinführung v
 können davon ausgenommen werden.
 2
 Während der Zeit der Berufseinführung werden die Lehrkräfte ein Lohnband tiefer besoldet und durch eine Mentoratsperson betreut.
-3
-Das Departement erlässt ergänzende Richtlinien.
 1
+
+413.141
+
+Anstellungsinstanz
 
 Genehmigung
 
@@ -264,7 +270,7 @@ für Berufsschullehrkräfte
 
 1) 412.211
 
-2/2006
+1/2007
 
 5
 
@@ -272,19 +278,21 @@ für Berufsschullehrkräfte
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
+3
+
 Berufseinführung
 für Mittelschullehrkräfte
 
+Beginn
+
+Das Departement erlässt ergänzende Richtlinien.
+
 § 16
+1
 Neu eingestellte Lehrkräfte durchlaufen eine obligatorische Berufseinführung. Davon ausgenommen werden können erfahrene Lehrkräfte, die
 bereits an einer anderen Schule unterrichtet haben.
 2
 Das Departement erlässt die notwendigen Richtlinien.
-
-Beginn
-
-1
-
 § 17
 Hält der Anstellungsentscheid nichts anderes fest oder ergibt sich nichts
 anderes aus den Umständen, beginnt das Arbeitsverhältnis mit dem Anfang des nächsten Semesters am 1. August oder 1. Februar.
@@ -313,7 +321,7 @@ dies im Interesse der Schule liegt, wobei es zu befristen ist;
 
 6
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -372,7 +380,7 @@ Kündigungsfristen und -termine
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
 
-2/2006
+1/2007
 
 7
 
@@ -427,7 +435,7 @@ Besoldungsverordnung, in Kraft gesetzt auf den 1. Juli 2005.
 
 8
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -478,7 +486,7 @@ Unzeit
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
 
-2/2006
+1/2007
 
 9
 
@@ -536,7 +544,7 @@ Bezahlter Urlaub wird gewährt für Urlaub aus persönlichen oder familiären Gr
 Für J+S-Aus- und -Weiterbildungskurse, für die ein Anspruch auf Entschädigung aus der Erwerbsersatzordnung besteht, wird bezahlter Urlaub
 bis zu fünf Tagen pro Kalenderjahr gewährt.
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -583,7 +591,7 @@ Bildungsurlaub
 
 2006.
 
-2/2006
+1/2007
 
 11
 
@@ -661,7 +669,7 @@ zwei Tagen bezahlter Urlaub. Auf Verlangen ist ein ärztliches Zeugnis
 
 12
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -715,7 +723,7 @@ Besoldungsverordnung, in Kraft gesetzt auf den 1. Juli 2005.
 2) 177.22
 3) 177.223
 
-2/2006
+1/2007
 
 13
 
@@ -728,6 +736,8 @@ Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 Arbeitszeugnis
 
 Information
+
+Mitwirkung
 
 die nachträgliche Reduktion des Pensums führt zur gestaffelten Kürzung der Altersentlastung, eine Reduktion um mehr als zwei Drittel
 des Pensums schliesst sie aus.
@@ -751,9 +761,6 @@ ihr oder ihre Gesamtheit auswirken.
 3
 Die Information erfolgt über die Rektoren und Rektorinnen.
 § 37
-
-Mitwirkung
-
 1)1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt
 der Kanton vor Erlass, materieller Änderung oder Aufhebung von
 personalrechtlichen Bestimmungen sowie in grundlegenden Personal-,
@@ -772,7 +779,7 @@ Kanton sie zur Mitwirkung bei.
 
 14
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -811,7 +818,7 @@ die Stelle auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie die
 Stelle auf Ende des Frühlingssemesters verlässt.
 1
 
-2/2006
+1/2007
 
 Einreihung
 
@@ -879,7 +886,7 @@ des Grossen Rates über die Besoldung der Lehrkräfte 2).
 
 16
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -937,7 +944,7 @@ Beiträge
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
 
-2/2006
+1/2007
 
 17
 
@@ -994,7 +1001,7 @@ Mitarbeitergespräche geführt.
 Zuständig für die Durchführung der Standortbestimmung ist der Rektor
 oder die Rektorin.
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1034,7 +1041,7 @@ Er erlässt eine schriftliche Empfehlung zu Handen des Rektors oder der
 Rektorin, die auch der Lehrkraft mitgeteilt wird.
 1
 
-2/2006
+1/2007
 
 Beurteilung und
 Folgen
@@ -1091,7 +1098,7 @@ Für den Unterricht an der Übungsschule Kreuzlingen gelten auf Primarund Realsc
 
 20
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1138,7 +1145,7 @@ Lehrkräfte mit einem Pensum ab 50 % können verpflichtet werden, bis
 zu vier Lektionen pro Woche mehr oder weniger als im Anstellungsentscheid vorgesehen zu erteilen, bei einem Pensum unter 50 % beträgt
 der Umfang zwei Lektionen.
 
-2/2006
+1/2007
 
 Lehrkräfte mit
 unterschiedlichen
@@ -1211,7 +1218,7 @@ Der Rektor oder die Rektorin kann den Besuch von Kursen und anderen
 der Weiterbildung dienenden Veranstaltungen in der unterrichtsfreien Zeit
 anordnen.
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1263,7 +1270,7 @@ Anstellung
 
 2006.
 
-2/2006
+1/2007
 
 23
 
@@ -1328,7 +1335,7 @@ Berufsschulen vom 14. Dezember 1999 auf den 1. August 2005.
 
 24
 
-2/2006
+1/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1373,7 +1380,7 @@ im Verhältnis der individuellen Differenz zwischen Besoldung Ende
 2003 und Zielwert auf alle Lehrkräfte verteilt. Die maximale Anpassung pro Jahr und Person umfasst ein Viertel dieser Differenz.
 3. Lohnerhöhungen im Rahmen dieser Überführung gelten als individuelle Besoldungserhöhungen im Sinne von § 12 der Verordnung
 
-2/2006
+1/2007
 
 413.141
 
@@ -1438,7 +1445,7 @@ sind, die erforderlichen Detailanpassungen im Übergang vor.
 
 26
 
-2/2006
+1/2007
 
 413.141
 
@@ -1489,7 +1496,7 @@ und IKA), Detailhandel (Handelsrecht und Rechnungswesen)
 Ohne anrechenbaren
 Abschluss
 
-2/2006
+1/2007
 
 Lehrbeauftragte 1
 
@@ -1553,7 +1560,7 @@ Abschluss
 
 4
 
-2/2006
+1/2007
 
 413.141
 
@@ -1609,7 +1616,7 @@ Ohne anrechenbaren
 Abschluss
 Turnen alle Stufen
 
-2/2006
+1/2007
 
 3
 
@@ -1713,7 +1720,7 @@ Studenten
 
 30
 
-2/2006
+1/2007
 
 413.141
 
@@ -1740,7 +1747,7 @@ Lehrpatent für Textilarbeit/
 Werken und Hauswirtschaft
 Fähigkeitsausweis für Berufe
 
-2/2006
+1/2007
 
 Hauptlehrkräfte
 
@@ -1828,4 +1835,4 @@ Sonderzone
 
 32
 
-2/2006
+1/2007
