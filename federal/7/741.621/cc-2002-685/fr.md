@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordonnance du 29 novembre 2002 relative au transport des marchandises dangereuses par route (SDR)"
 short: "SDR"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20050701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ par route (SDR)
 
 741.621
 
-du 29 novembre 2002 (Etat le 12 juillet 2005)
+du 29 novembre 2002 (Etat le 12 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 30, al. 4, 103 et 106 de la loi fédérale du 19 décembre 1958
@@ -194,7 +194,7 @@ Formation des conducteurs
 1 En collaboration avec les associations intéressées, les autorités cantonales organi-
 
 sent la formation prescrite des conducteurs qui effectuent des transports de marchandises dangereuses ainsi que les examens ad hoc.
-2 La Confédération forme elle-même les conducteurs qu'elle emploie.10
+2 La Confédération forme elle-même les conducteurs qu’elle emploie.10
 
 Art. 9
 
@@ -229,7 +229,7 @@ effectuées hors de la voie publique.
 
 10
 
-Nouvelle teneur selon le ch. I de l'O du 29 juin 2005 (RO 2005 2719).
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2005 (RO 2005 2719).
 
 3
 
@@ -248,8 +248,8 @@ manière permanente.
 polluer les eaux doivent être pompés d’un véhicule à un autre, cette opération ne doit
 pas avoir lieu sur des emplacements d’où ces liquides pourraient atteindre facilement
 une nappe d’eau superficielle ou souterraine ou s’écouler directement dans une
-canalisation. Lorsque l’on doit remplir ou vider régulièrement des quantités
-relativement importantes, il y a lieu d’observer en outre les prescriptions sur la protection des eaux.
+canalisation. Lorsque l’on doit remplir ou vider régulièrement des quantités relativement importantes, il y a lieu d’observer en outre les prescriptions sur la protection
+des eaux.
 3 Tant les expéditeurs que les personnes qui remplissent les citernes sont responsa-
 
 bles du respect des prescriptions lors des opérations de remplissage.
@@ -318,14 +318,12 @@ prescriptions relatives au transport des marchandises dangereuses, elle le commu
 a.
 
 à l’autorité cantonale compétente et à l’Office fédéral des transports s’il
-s’agit d’un véhicule immatriculé en Suisse ou d’une entreprise qui y est
-domiciliée;
+s’agit d’un véhicule immatriculé en Suisse ou d’une entreprise qui y est domiciliée;
 
 b.
 
 à l’autorité compétente de l’Etat d’immatriculation s’il s’agit d’un véhicule
-immatriculé dans un Etat membre de l’UE ou d’une entreprise qui y est
-domiciliée.
+immatriculé dans un Etat membre de l’UE ou d’une entreprise qui y est domiciliée.
 
 2 L’office fédéral recueille les informations en provenance des Etats membres de
 
@@ -385,7 +383,7 @@ le nombre et le genre de sanctions infligées.
 
 Section 3
 
-Dispositions pénales
+Dispositions pénales13
 
 Art. 19
 
@@ -419,6 +417,8 @@ Infractions aux dispositions sur la manutention de la marchandise
 
 Sera puni des arrêts ou de l’amende:
 
+13
+
 6
 
 a.
@@ -433,6 +433,10 @@ b.
 celui qui aura chargé ou déchargé une marchandise dangereuse en négligeant
 de prendre les mesures de protection appropriées lorsqu’une matière libérée
 crée un danger pour l’environnement.
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 
 Transport des marchandises dangereuses par route
 
@@ -540,7 +544,7 @@ l’EGI, un expert qu’elle aura désigné en accord avec l’Office fédéral.
 
 4 Lors des contrôles annuels prescrits pour les véhicules transportant des marchan-
 
-dises dangereuses (voir art. 33 OETV13), les citernes fixes ou démontables mentionnées dans le permis de circulation seront contrôlées visuellement, ainsi que leurs
+dises dangereuses (voir art. 33 OETV14), les citernes fixes ou démontables mentionnées dans le permis de circulation seront contrôlées visuellement, ainsi que leurs
 équipements.
 Art. 26
 
@@ -565,7 +569,7 @@ pour la sécurité.
 
 de contrôle ou une attestation de contrôle.
 
-13
+14
 
 8
 
@@ -608,21 +612,21 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 17 avril 1985 relative au transport des marchandises dangereuses
 
-par route14 est abrogée.
+par route15 est abrogée.
 2 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 4 mars 1996 sur les amendes d’ordre15
+1. Ordonnance du 4 mars 1996 sur les amendes d’ordre16
 Annexe 1, ch. 104 et 105
 ...
 2. Ordonnance du 19 juin 1995 concernant les exigences techniques requises
-pour les véhicules routiers16
+pour les véhicules routiers17
 Art. 1, al. 4
 ...
 Art. 3, al. 3, let. r
 ...
-14
 15
 16
+17
 
 [RO 1985 620 , 1989 2482, 1994 3006 art. 36 ch. 3, 1995 4425 annexe 1 ch. II 11 4866,
 1997 422 ch. II, 1998 1796 art. 1 ch. 18 et art. 6, 1999 751 ch. II, 2002 419 1183]
@@ -637,18 +641,18 @@ ordonnance.
 Circulation routière
 
 3. Ordonnance du 19 juin 1995 régissant les émoluments de l’Office fédéral
-des routes dans le domaine de la législation sur la circulation routière17
+des routes dans le domaine de la législation sur la circulation routière18
 Annexe 1, ch. 3
 ...
-4. Ordonnance du 20 novembre 1959 sur l’assurance des véhicules18
+4. Ordonnance du 20 novembre 1959 sur l’assurance des véhicules19
 Art. 12, al. 1
 ...
 5. Ordonnance du 19 juin 1995 sur la réception par type des véhicules
-routiers19
+routiers20
 Annexe 1, ch. 2.3, 7e tiret
 Abrogé
 6. Ordonnance du 15 juin 2001 sur les conseillers à la sécurité pour le transport
-de marchandises dangereuses par route, par rail ou par voie navigable20
+de marchandises dangereuses par route, par rail ou par voie navigable21
 Art. 3, let. b
 ...
 Art. 30
@@ -656,8 +660,8 @@ Art. 30
 Disposition transitoire
 
 Les inscriptions figurant dans les permis de circulation des véhicules citernes
-(art. 1521 de l’ordonnance du 17 avril 1985 relative au transport des marchandises
-dangereuses par route22) remplacent, jusqu’au prochain changement de détenteur ou
+(art. 1522 de l’ordonnance du 17 avril 1985 relative au transport des marchandises
+dangereuses par route23) remplacent, jusqu’au prochain changement de détenteur ou
 contrôle du véhicule, le certificat d’agrément exigé selon l’ADR.
 Art. 31
 
@@ -665,12 +669,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-17
 18
 19
 20
 21
 22
+23
 
 10
 
@@ -684,16 +688,16 @@ RO 1994 3006
 Transport des marchandises dangereuses par route
 
 741.621
-Appendices 1 et 223
-Appendice 324
-
-23
+Appendices 1 et 224
+Appendice 325
 
 24
 
+25
+
 Ces appendices et leurs modifications ne sont publiés ni dans le RO, ni dans le RS.
-Des tirés à part peuvent être obtenus auprès de l’OFCL, vente des publications fédérales,
-3003 Berne (voir RO 2002 4224, 2005 2351).
+Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne, www.bundespublikationen.ch (voir RO 2002 4224, 2005 2351, 2006 4905).
 Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
 Des tirés à part peuvent être obtenus auprès de l’OFCL, vente des publications fédérales,
 3003 Berne (voir RO 2002 4224).

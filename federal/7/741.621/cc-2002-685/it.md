@@ -5,15 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR)"
 short: "SDR"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20050701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 741.621
 Ordinanza
 concernente il trasporto di merci pericolose su strada (SDR)
-del 29 novembre 2002 (Stato 12 luglio 2005)
+del 29 novembre 2002 (Stato 12 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 103 e 106 della legge federale del 19 dicembre 19581
@@ -231,7 +231,7 @@ delle acque.
 
 10
 
-Nuovo testo giusta il n. I dell'O del 29 giu. 2005 (RU 2005 2719).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2005 (RU 2005 2719).
 
 3
 
@@ -365,7 +365,13 @@ il numero e il tipo di sanzioni inflitte.
 2 Le comunicazioni sono trasmesse nella forma prescritta dall’Ufficio federale.
 3 L’Ufficio federale trasmette ogni anno le comunicazioni alla Commissione dell’UE.
 
-Sezione 3: Disposizioni penali
+5
+
+741.621
+
+Circolazione stradale
+
+Sezione 3: Disposizioni penali13
 Art. 19
 
 Infrazioni alle disposizioni sulla spedizione della merce
@@ -375,12 +381,6 @@ a.
 
 affida al trasporto o trasporta una merce pericolosa che l’ordinanza non
 permette di trasportare;
-
-5
-
-741.621
-
-Circolazione stradale
 
 b.
 
@@ -419,6 +419,11 @@ Art. 21
 Infrazioni alle disposizioni sul trasporto della merce
 
 È punito con l’arresto o con la multa chiunque:
+
+13
+
+6
+
 a.
 
 trasporta o fa trasportare merci pericolose con un veicolo o con una cisterna
@@ -442,14 +447,19 @@ d.
 disattende le prescrizioni relative al contrassegno e all’identificazione dei
 veicoli che trasportano o hanno trasportato merce pericolosa.
 
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
+chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della
+LF del 13. dic. 2002 (RU 2006 3459).
+
+Trasporto di merci pericolose su strada
+
 Art. 22
+
+741.621
 
 Infrazioni commesse dal vettore e dal detentore del veicolo
 
 È punito con l’arresto o con la multa chiunque:
-
-6
-
 a.
 
 in qualità di vettore o detentore di un veicolo, lascia o fa trasportare merci
@@ -459,11 +469,7 @@ b.
 
 non ottempera ai controlli obbligatori.
 
-Trasporto di merci pericolose su strada
-
 Art. 23
-
-741.621
 
 Ostacoli al controllo dell’autorità
 
@@ -512,25 +518,24 @@ designato da quest’ultimo d’intesa con l’Ufficio federale.
 
 4 In occasione dei controlli annuali prescritti per i veicoli adibiti al trasporto di merci
 
-pericolose (cfr. art. 33 OETV)13, le cisterne fisse, come pure i loro equipaggiamenti
+pericolose (cfr. art. 33 OETV)14, le cisterne fisse, come pure i loro equipaggiamenti
 menzionati nella licenza di circolazione, devono essere controllati visualmente.
-Art. 26
-
-Comunicazioni su eventi riguardanti merci pericolose
-
-I Cantoni trasmettono all’Ufficio federale le comunicazioni su eventi riguardanti
-merci pericolose.
-
-13
+14
 
 RS 741.41
 
 7
 
 741.621
-Art. 27
+Art. 26
 
 Circolazione stradale
+
+Comunicazioni su eventi riguardanti merci pericolose
+
+I Cantoni trasmettono all’Ufficio federale le comunicazioni su eventi riguardanti
+merci pericolose.
+Art. 27
 
 Svolgimento dei controlli
 
@@ -572,55 +577,46 @@ Art. 29
 
 Abrogazione e modifica del diritto previgente
 
-1 L’ordinanza del 17 aprile 198514 concernente il trasporto di merci pericolose su
+1 L’ordinanza del 17 aprile 198515 concernente il trasporto di merci pericolose su
 
 strada è abrogata.
 2 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 4 marzo 199615 concernente le multe disciplinari
-Allegato 1 n. 104 e 105
-...
-
-14
 15
 
 8
 
 [RU 1985 620, 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 n. II 11 4866,
 1997 422 n. II, 1998 1796 art. 1 n. 18 e art. 6 , 1999 751 n. II, 2002 1183 419].
-RS 741.031. La modificazione qui appresso é stata inserita nel testo menzionato.
 
 Trasporto di merci pericolose su strada
 
 741.621
 
-2. Ordinanza del 19 giugno 199516 concernente le esigenze tecniche
+1. Ordinanza del 4 marzo 199616 concernente le multe disciplinari
+Allegato 1 n. 104 e 105
+...
+2. Ordinanza del 19 giugno 199517 concernente le esigenze tecniche
 per i veicoli stradali
 Art. 1 cpv. 4
 ...
 Art. 3 cpv. 3 lett. r
 ...
-3. Ordinanza del 19 giugno 199517 concernente gli emolumenti dell’Ufficio
+3. Ordinanza del 19 giugno 199518 concernente gli emolumenti dell’Ufficio
 federale delle strade in materia di legislazione sulla circolazione stradale
 Allegato 1 n. 3
 ...
-4. Ordinanza del 20 novembre 195918 sull’assicurazione dei veicoli
+4. Ordinanza del 20 novembre 195919 sull’assicurazione dei veicoli
 Art. 12 cpv. 1
 ...
-5. Ordinanza del 19 giugno 199519 concernente l’approvazione del tipo
+5. Ordinanza del 19 giugno 199520 concernente l’approvazione del tipo
 di veicolo stradale
 Appendice 1 n. 2.3 lemma 7
 Abrogato
-6. Ordinanza del 15 giugno 200120 sugli addetti alla sicurezza per il trasporto di
+6. Ordinanza del 15 giugno 200121 sugli addetti alla sicurezza per il trasporto di
 merci pericolose su strada, per ferrovia e per via navigabile
 Art. 3 lett. b
 ...
-Art. 30
-
-Disposizione transitoria
-
-Iscrizioni nelle licenze di circolazione di veicoli cisterna secondo l’articolo 15 21
-dell’ordinanza del 17 aprile 198522 concernente il trasporto di merci pericolose su
 
 16
 17
@@ -628,22 +624,25 @@ dell’ordinanza del 17 aprile 198522 concernente il trasporto di merci pericolo
 19
 20
 21
-22
 
-RS 741.41. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-RS 741.091. La modificazione qui appresso è stata inserita nel testo menzionato.
-RS 741.31. La modificazione qui appresso è stata inserita nel testo menzionato.
+RS 741.031. La modifica qui appresso é inserita nell’O menzionata.
+RS 741.41. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 741.091. La modifica qui appresso è inserita nell’O menzionata.
+RS 741.31. La modifica qui appresso è inserita nell’O menzionata.
 RS 741.511
-RS 741.622. La modificazione qui appresso è stata inserita nel testo menzionato.
-RU 1994 3006
-[RU 1985 620]
+RS 741.622. La modifica qui appresso è inserita nell’O menzionata.
 
 9
 
 741.621
+Art. 30
 
 Circolazione stradale
 
+Disposizione transitoria
+
+Iscrizioni nelle licenze di circolazione di veicoli cisterna secondo l’articolo 15 22
+dell’ordinanza del 17 aprile 198523 concernente il trasporto di merci pericolose su
 strada sostituiscono il certificato d’ammissione richiesto in virtù dell’ADR fino al
 successivo cambio di detentore o al successivo esame del veicolo.
 Art. 31
@@ -652,23 +651,29 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
+22
+23
+
 10
+
+RU 1994 3006
+[RU 1985 620]
 
 Trasporto di merci pericolose su strada
 
 741.621
-Appendici 1–223
-Appendice 324
-
-23
+Appendici 1–224
+Appendice 325
 
 24
 
-Il testo delle Appendici e delle loro modifiche non viene pubblicato né nella RU né nella
-RS. Gli estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica
-(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
-(RU 2002 4224, 2005 2351).
-Il testo dell’Appendice, e le relative modifiche, non é pubblicato né nella RU né nella RS.
+25
+
+Il testo delle appendici e delle loro modifiche non è pubblicato né nella RU né nella RS. Gli
+estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
+Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch (RU 2002 4224,
+2005 2351, 2006 4905).
+Il testo dell’appendice, e le relative modifiche, non é pubblicato né nella RU né nella RS.
 Gli estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica
 (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
 (RU 2002 4224).
