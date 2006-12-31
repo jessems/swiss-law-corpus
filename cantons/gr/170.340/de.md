@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente"
 lang: "de"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/50042/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
 format: "pdf"
 ---
@@ -12,15 +12,16 @@ format: "pdf"
 170.340 Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente
 Von der Regierung erlassen am 22. Dezember 1969
 Art.
+1
 
 1
 
-1 Folgende in Artikel 28 des Einführungsgesetzes vom 5. März 1944 zum Schweizerischen Zivilgesetzbuch 1
+1 Folgende in Artikel 15 des Einführungsgesetzes vom 12. Juni 1994 zum Schweizerischen Zivilgesetzbuch 2)
 
-aufgezählten Geschäfte werden dem Justiz- und Polizeidepartement zur Erledigung zugewiesen:
+aufgezählten Geschäfte werden dem Departement für Justiz, Sicherheit und Gesundheit zur Erledigung zugewiesen:
 a)
 
-... 2
+... 3
 
 b)
 
@@ -28,41 +29,41 @@ Bewilligung von Namensänderungen gemäss Artikel 30 ZGB
 
 c)
 
-... 3
+... 4
 
 d)
 
-Ermächtigung zur Kindesannahme gemäss Artikel 267 ZGB.
+…5
 
 2 ...
 
-4
+6
 
 Art.
 
-2 5
-
-Die Ausrichtung von Beiträgen aufgrund von Artikel 76 des Schulgesetzes 6 steht dem Erziehungsdepartement zu.
-Art.
-
-3 7
+2 7
 
 Art.
 
-4 8
+3 8
 
 Art.
 
-5 9
+4 9
+
+Art.
+
+5 10
 
 Art.
 
 6
 
-10 Die Arbeitsvergebungen für vom Kanton mit Beiträgen unterstützte Werke von Gemeinden, Gemeindeverbänden,
-Genossenschaften und dergleichen unterliegen der Genehmigung
 1
 
+11 Die Arbeitsvergebungen für vom Kanton mit Beiträgen unterstützte Werke von Gemeinden, Gemeindeverbänden,
+
+Genossenschaften und dergleichen unterliegen der Genehmigung
 a)
 
 durch die Regierung, wenn die Vergebungssumme je Unternehmer mehr als 300 000 Franken beträgt;
@@ -78,21 +79,19 @@ beträgt.
 
 2
 
-11 Übersteigt die Vergebungssumme je Unternehmer die Toleranzgrenze gemäss der jeweils geltenden «Weisung der
+12 Übersteigt die Vergebungssumme je Unternehmer die Toleranzgrenze gemäss der jeweils geltenden «Weisung der
 
 Regierung für die Vergebung und die Subventionierung von Arbeiten durch den Kanton», unterliegt die Arbeitsvergebung
 in jedem Fall der Genehmigung durch die Regierung.
 3
 
-12 Ausgenommen von der Genehmigungspflicht sind Arbeitsvergebungen für die vom Kanton subventionierten Werke
+13 Ausgenommen von der Genehmigungspflicht sind Arbeitsvergebungen für die vom Kanton subventionierten Werke
 
 des Schul-, Sanitäts- und Forstwesens.
 Art.
 
-7 13
+7 14
 
-Das Finanz- und Militärdepartement ernennt die Zivilkommissäre gemäss Artikel 89 Absatz 3 des Bundesbeschlusses
-über die Verwaltung der Armee vom 30. März 1949. 14
 Art.
 
 8
@@ -113,14 +112,13 @@ der Beschluss des Kleinen Rates vom 8. Juni 1965 betreffend Arbeitsvergebung bei
 Ausführungsbestimmungen zur Personalverordnung tritt erst mit der dafür erforderlichen Revision der
 Personalverordnung in Kraft. 17
 Endnoten
-
 1
 
-ZGB siehe SR 210; EG zum ZGB siehe BR 210.100
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4280; am 1. Januar 2007 in Kraft getreten
 
 2
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+ZGB siehe SR 210; EG zum ZGB siehe BR 210.100
 
 3
 
@@ -132,44 +130,44 @@ Aufgehoben gemäss RB vom 27. Oktober 1998
 
 5
 
-Fassung gemäss AGS 1990, 2413
+Aufgehoben gemäss Anhang 2 RVOV; AGS 2006, KA 4280; am 1. Januar 2007 in Kraft getreten
 
 6
 
-BR 421.000
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 7
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss Anhang 2 RVOV; AGS 2006, KA 4280; am 1. Januar 2007 in Kraft getreten
 
 8
 
-Aufgehoben gemäss Art. 54 lit. c RAB z FHG, BR 710.110
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 9
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss Art. 54 lit. c RAB z FHG, BR 710.110
 
 10
+
+Aufgehoben gemäss RB vom 27. Oktober 1998
+
+11
 
 Fassung gemäss Revision durch Art. 1 Ziff. 1 der Verordnung über die Entlastung der Regierung vom 12. März 1996;
 AGS 1996, 3567; auf den 1. April 1996 in Kraft getreten
 
-11
+12
 
 Fassung gemäss RB vom 21. März 1988
 
-12
+13
 
 Fassung gemäss RB vom 9. Dezember 1997
 
-13
-
-Fassung gemäss Verordnung über die Entlastung der Regierung vom 12. März 1996; siehe FN zu Art. 6 Abs. 1
-
 14
 
-SR 510.30
+Aufgehoben gemäss Anhang 2 RVOV; AGS 2006, KA 4281; am 1. Januar 2007 in Kraft getreten
 
 15
 
