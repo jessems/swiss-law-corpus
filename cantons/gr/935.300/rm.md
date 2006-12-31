@@ -3,350 +3,178 @@ jurisdiction: "GR"
 number: "935.300"
 title: "Vollziehungsverordnung zum Bundesgesetz über das Messwesen"
 lang: "rm"
-version: "1994-07-01"
-source: "https://www.lexfind.ch/tolv/39757/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/263438/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7752"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-935.300 Ordinaziun executiva tar la lescha federala da metrologia
-sa basond sin l'art. 15 al. 3 da la constituziun chantunala 1
-relaschada dal cussegl grond ils 4 da mars 1994 2
-Art.
+Ordinaziun executiva tar la lescha federala da metrologia
 
-1
+dals 04-03-1994 (versiun dals 01-01-2007)
 
-Designaziuns
+sa basond sin l'art. 15 al. 3 da la constituziun chantunala[^1].
 
-Nua che questa ordinaziun utilisescha noziuns che menziuneschan mo la schlattaina masculina u feminina, valan quellas
-noziuns per domaduas schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa ordinaziun.
-Art.
+relaschada dal cussegl grond ils 3 da mars 1994[^2]
 
-2
+###### Art. 1 Designaziuns
 
-Intent
+<sup>1</sup> Nua che questa ordinaziun utilisescha noziuns che menziuneschan mo la schlattaina masculina u feminina, valan quellas noziuns per omaduas schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa ordinaziun.
 
-Questa ordinaziun regla l'execuziun da la legislaziun federala da metrologia en il chantun 3 .
-Art.
+###### Art. 2 Intent
 
-3
+<sup>1</sup> Questa ordinaziun regla l'execuziun da la legislaziun federala davart la metrologia en il chantun.[^3]
 
-Organisaziun ed autoritads
+###### Art. 3 Organisaziun ed autoritads
 
-1 L'uffizi da polizia ha la surveglianza da l'execuziun da la legislaziun federala da metrologia.
-2 Il bullader è suttamess al schef da l'uffizi da polizia.
-3 Il bullader po engaschar assistents da bullaziun u forzas auxiliaras per incumbensas betg polizialas.
+<sup>1</sup> L'uffizi da polizia ha la surveglianza da l'execuziun da la legislaziun federala davart la metrologia.
 
-Art.
+<sup>2</sup> Il bullader è suttamess al schef da l'uffizi da polizia.
 
-4
+<sup>3</sup> Il bullader po engaschar assistents da bullaziun u forzas auxiliaras per incumbensas betg polizialas.
 
-Circul da bullaziun
+###### Art. 4 Circul da bullaziun
 
-1 Il chantun Grischun furma in unic circul da bullaziun.
-2 En cas da basegn po la regenza ordinar d'instituir ulteriurs circuls da bullaziun. Per mintga circul da bullaziun vegn
+<sup>1</sup> Il chantun Grischun furma in unic circul da bullaziun.
 
-nominà almain in bullader.
-Art.
+<sup>2</sup> En cas da basegn po la regenza ordinar d'instituir ulteriurs circuls da bullaziun. Per mintga circul da bullaziun vegn nominà almain in bullader.
 
-5
+###### Art. 5 Uffizi da bullaziun
 
-Uffizi da bullaziun
+<sup>1</sup> L'uffizi da bullaziun sa chatta a Cuira. La regenza po ordinar il transferiment da l'uffizi da bullaziun.
 
-L'uffizi da bullaziun sa chatta a Cuira. La regenza po ordinar il transferiment da l'uffizi da bullaziun.
-Art.
+###### Art. 6 Bullader
 
-6
+<sup>1</sup> Ils bulladers èn collavuraturs chantunals en uffizi accessoric tenor l'artitgel 2 alinea 4 da l'ordinaziun davart la relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun.[^4]
 
-Bullader
+<sup>2</sup> L'elecziun dals bulladers vegn fatga tras la regenza per ina durada illimitada.
 
-1 Ils bulladers èn collavuraturs chantunals en uffizi accessori tenor l'artitgel 2 alinea 4 da l'ordinaziun davart la relaziun da
+<sup>3</sup> Ils bulladers èn obligads visavi il schef da l'uffizi da polizia.
 
-lavur da las collavuraturas e dals collavuraturs dal chantun Grischun 4 .
-2 L'elecziun dals bulladers vegn fatga tras la regenza per ina durada illimitada.
-3 Ils bulladers vegnan obligads dal schef da l'uffizi da polizia.
+###### Art. 7 Inspecturs da stadairas publicas
 
-Art.
+<sup>1</sup> Ils inspecturs da stadairas publicas vegnan tschernids dal schef da l'uffizi da polizia sin proposta dal bullader. Ils inspecturs da stadairas publicas vegnan obligads dal bullader.
 
-7
+<sup>2</sup> Els èn suttamess a la surveglianza dal bullader che procura er per lur instrucziun e per lur furmaziun supplementara.
 
-Inspecturs da stadairas publicas
+###### Art. 8 Incumbensas dal bullader
 
-1 Ils inspecturs da stadairas publicas vegnan tschernids dal schef da l'uffizi da polizia sin proposta dal bullader. Ils
+<sup>1</sup> Il bullader procura per l'applicaziun e per la realisaziun correcta da la legislaziun federala davart la metrologia.
 
-inspecturs da stadairas vegnan obligads dal bullader.
-2 Els èn suttamess a la surveglianza dal bullader che procura er per lur instrucziun e per lur furmaziun supplementara.
+<sup>2</sup> En il cas singul ha el spezialmain las suandantas incumbensas:
 
-Art.
+- a) bullar tut ils apparats da mesiraziun ch'èn suttamess a l'obligaziun da bullar e tut quels che vegnan duvrads u mess a disposiziun en il commerzi ed en l'industria;
+- b) exequir las incumbensas che resultan da l'ordinaziun federala davart las decleraziuns[^5];
+- c) incassar las taxas;
+- d) bullar ils apparats per mesirar las svapurs;
+- e) manar ils registers cun las stadairas suttamessas a l'obligaziun da bullar;
+- f) far inspecziuns posteriuras periodicas sco er la controlla generala dals instruments da mesiraziun duvrads e mess a disposiziun en il commerzi ed en il traffic;
+- g) survegliar ils inspecturs da stadairas publicas;
+- h) rapportar davart ils fatgs da bullaziun;
+- i) confiscar instruments da mesiraziun inadmissibels.
 
-8
+<sup>3</sup> Il bullader dastga engaschar assistents da bullaziun cun scolaziun u forzas auxiliaras mo per ademplir las incumbensas tenor las literas a-d.
 
-Incumbensas dal bullader
+<sup>4</sup> Al bullader èsi scumandà da far commerzi cun instruments da mesiraziun u da reparar u da mantegnair tals per terzas persunas.
 
-1 Il bullader procura per l'applicaziun e per la realisaziun correcta da la legislaziun federala davart la metrologia.
-2 En il cas singul ha el spezialmain las suandantas incumbensas:
+###### Art. 9 Instruments da mesiraziun dal bullader
 
-a)
+<sup>1</sup> Tut ils instruments da mesiraziun dal bullader èn proprietad dal chantun.
 
-bullar tut ils apparats da mesiraziun ch'èn suttamess a l'obligaziun da bullar e tut quels che vegnan duvrads u mess
-a disposiziun en il commerzi ed en l'industria;
+<sup>2</sup> Ils meds auxiliars necessaris per realisar las lavurs da bullaziun sco er il material da diever metta il chantun gratuitamain a disposiziun al bullader.
 
-b)
+###### Art. 10 Apparats da pasar publics
 
-exequir las incumbensas che resultan da l'ordinaziun federala davart las decleraziuns 5 ;
+<sup>1</sup> Apparats da pasar publics èn stadairas da punt che stattan a disposiziun a mintgin per pasar rauba. Il bullader maina in register dals apparats da pasar publics.
 
-c)
+<sup>2</sup> Il possessur d'ina stadaira da punt publica basegna ina permissiun da l'autoritad da surveglianza per il manaschi da sia stadaira.
 
-incassar las taxas;
+<sup>3</sup> La permissiun vegn concedida, sch'i vegn garantì in manaschi correct ed in mantegniment irreproschabel da la stadaira da punt publica sco er sch'in inspectur da stadairas publicas è vegnì designà.
 
-d)
+###### Art. 11 Manaschi dals apparats da pasar publics
 
-bullar ils apparats per mesirar las svapurs;
+<sup>1</sup> Las stadairas da punt publicas ston vegnir tegnidas regularmain avertas ils lavurdis. Las uras da pasar ston vegnir publitgadas en furma adattada.
 
-e)
+<sup>2</sup> Las taxas per il diever da stadairas da punt publicas vegnan fixadas da la regenza.
 
-manar ils registers cun las stadairas suttamessas a l'obligaziun da bullar;
+###### Art. 12 Inspecziun
 
-f)
+<sup>1</sup> Per far l'inspecziun sto vegnir dà al bullader da tut temp access illimità a fatschentas, a garaschas, a locals da magasin e da producziun, a manaschis da restauraziun e d'hotellaria averts per il public sco er ad autras instituziuns da vendita e da commerzi.
 
-far inspecziuns posteriuras periodicas sco er la controlla generala dals instruments da mesiraziun duvrads e mess a
-disposiziun en il commerzi ed en il traffic;
+###### Art. 13 Responsabladad
 
-g)
+<sup>1</sup> L'utilisader dals instruments è responsabel che las prescripziuns davart ils fatgs da bullaziun e da metrologia vegnian observadas. Il proprietari è subsidiarmain responsabel che las prescripziuns decisivas vegnian observadas.
 
-survegliar ils inspecturs da stadairas publicas;
+###### Art. 14 Mesira, confiscaziun dals instruments da mesiraziun
 
-h)
+<sup>1</sup> Sch'ils instruments da mesiraziun vegnan duvrads illegalmain, procura il bullader immediatamain ch'il stadi legal vegnia restabilì.
 
-rapportar davart ils fatgs da bullaziun;
+<sup>2</sup> Sch'i n'è betg pussaivel da restabilir immediatamain il stadi legal, po il bullader impedir l'ulteriur diever da l'instrument da mesiraziun cun al confiscar u cun al plumbar u cun autras mesiras adattadas. Resalvà resta l'artitgel 248 dal cudesch penal.[^6]
 
-i)
+###### Art. 15 \*…
 
-confiscar instruments da mesiraziun inadmissibels.
+###### Art. 16 Procedura penala
 
-3 Il bullader dastga engaschar assistents da bullaziun cun scolaziun u forzas auxiliaras mo per ademplir las incumbensas
+<sup>1</sup> En cas da cuntravenziuns cunter la lescha federala davart la metrologia ston il bullader ed ils assistents da bullaziun avisar quai en scrit a l'uffizi da polizia che fa la denunzia penala.
 
-tenor las literas a-d.
-4 Al bullader èsi scumandà da far commerzi cun instruments da mesiraziun u da reparar u da mantegnair tals per terzas
+<sup>2</sup> La persecuziun penala ed il giudicament da las cuntravenziuns cunter la lescha federala davart la metrologia[^7] è chaussa da las autoritads penalas ordinarias.
 
-persunas.
-Art.
+###### Art. 17 Taxas e spesas
 
-9
+<sup>1</sup> Per realisar las lavurs da bullaziun incassa il bullader las taxas e las indemnisaziuns ch'èn fixadas en l'ordinaziun federala davart las taxas da bullaziun[^8] da l'utilisader da l'instrument da mesiraziun.
 
-Instruments da mesiraziun dal bullader
+<sup>2</sup> Supplementarmain a las taxas pon vegnir messas a quint spezialmain las spesas da viadi, per il transport dals pais, per il diever d'apparats spezials e per l'engaschament da forzas auxiliaras. Las tariffas da las spesas vegnan fixadas da la regenza.
 
-1 Tut ils instruments da mesiraziun dal bullader èn proprietad dal chantun.
-2 Ils meds auxiliars necessaris per realisar las lavurs da bullaziun sco er il material da diever metta il chantun
+<sup>3</sup> Las taxas e las spesas vegnan messas a quint dal bullader ed incassadas al lieu.
 
-gratuitamain a disposiziun al bullader.
-Art.
+###### Art. 18 Indemnisaziun dal bullader
 
-10
+<sup>1</sup> Il bullader da il dretg da l'entir retgav da tut las taxas da bullaziun e da tut las spesas.
 
-Apparats da pasar publics
+<sup>2</sup> Sch'i na pon vegnir incassadas ni taxas ni indemnisaziuns, ha il bullader il dretg da vegnir indemnisà per las spesas tras il chantun.
 
-1 Apparats da pasar publics èn stadairas da punt che stattan a disposiziun a mintgin per pasar rauba. Il bullader maina in
+<sup>3</sup> Per exequir l'ordinaziun davart las decleraziuns sco er per realisar l'inspecziun posteriura generala vegn indemnisà il bullader tenor la tariffa per ura da l'ordinaziun federala davart las taxas da bullaziun[^9].
 
-register dals apparats da pasar publics.
-2 Il possessur d'ina stadaira da punt publica basegna ina permissiun da l'autoritad da surveglianza per il manaschi da sia
+<sup>4</sup> L'indemnisaziun per exequir las lavurs generalas da biro, per mantegnair il material en proprietad statala, per manar il register dals utilisaders, dals proprietaris e dals producents d'instruments da mesiraziun ch'èn suttamess a l'obligaziun da bullar sco er per examinar ils pais da l'uffizi da bullaziun vegn fatga cun pajar ina pauschala che vegn fixada da la regenza.
 
-stadaira.
-3 La permissiun vegn concedida, sch'i vegn garantì in manaschi correct ed in mantegniment irreproschabel da la stadaira
+<sup>5</sup> L'indemnisaziun da las spesas imputablas dal bullader vegn fatga tenor las tariffas da las disposiziuns executivas tar l'ordinaziun dal persunal.[^10]
 
-da punt publica sco er sch'in inspectur da stadairas publicas è vegnì designà.
-Art.
+###### Art. 19 Responsabladad
 
-11
+<sup>1</sup> Il chantun Grischun è responsabel per ils donns ch'il bullader u las forzas auxiliaras ch'el ha engaschà chaschunan cun exequir las lavurs da bullaziun.
 
-Manaschi apparats da pasar publics
+<sup>2</sup> Il regress al bullader sa drizza tenor la lescha davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg public.[^11]
 
-1 Las stadairas da punt publicas ston vegnir tegnidas regularmain avertas ils lavurdis. Las uras da pasar ston vegnir
+###### Art. 20 Midada d'ulteriurs relaschs[^12]
 
-publitgadas en furma adattada.
-2 Las taxas per il diever da stadairas da punt publicas vegnan fixadas da la regenza.
+###### Art. 21 Entrada en vigur
 
-Art.
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. da fanadur 1994 e remplazza l'ordinaziun executiva tar la lescha federala davart la metrologia dals 24 da matg 1983.[^13]
 
-12
+Tabella da las modificaziuns - tenor conclus
 
-Inspecziun
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 04-03-1994 | 01-07-1994 | relasch | emprima versiun | - |
+| 31-08-2006 | 01-01-2007 | Art. 15 | aboliziun | 2006, 5024 |
 
-Per far l'inspecziun sto vegnir dà al bullader da tut temp access illimità a fatschentas, a garaschas, a locals da magasin e
-da producziun, a manaschis da restauraziun e d'hotellaria averts per il public sco er ad autras instituziuns da vendita e
-da commerzi.
-Art.
+Tabella da las modificaziuns - tenor element
 
-13
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 04-03-1994 | 01-07-1994 | emprima versiun | - |
+| Art. 15 | 31-08-2006 | 01-01-2007 | aboliziun | 2006, 5024 |
 
-Responsabladad
-
-L'utilisader dals instruments è responsabel che las prescripziuns davart ils fatgs da bullaziun e da metrologia vegnian
-observadas. Il proprietari è subsidiarmain responsabel che las prescripziuns decisivas vegnian observadas.
-Art.
-
-14
-
-Mesira, confiscaziun dals instruments da mesiraziun
-
-1 Sch'ils instruments da mesiraziun vegnan duvrads illegalmain, procura il bullader immediatamain ch'il stadi legal vegnia
-
-restabilì.
-2 Sch'i n'è betg pussaivel da restabilir immediatamain il stadi legal, po il bullader impedir l'ulteriur diever da l'instrument
-
-da mesiraziun cun al confiscar u cun al plumbar u cun autras mesiras adattadas. Resalvà resta l'artitgel 248 dal cudesch
-penal 6 .
-Art.
-
-15
-
-Meds legals
-
-1 Cunter disposiziuns da l'uffizi da polizia po vegnir fatg recurs tenor ils artitgels 15 ss. da la lescha davart la procedura
-
-en fatgs administrativs e constituziunals 7 tar il departament da giustia, polizia e sanitad entaifer 20 dis dapi la
-communicaziun.
-2 Decisiuns dal departament pon vegnir contestadas cun in recurs tar la dretgira administrativa.
-
-Art.
-
-16
-
-Procedura penala
-
-1 En cas da cuntravenziuns cunter la lescha federala davart la metrologia ston il bullader ed ils assistents da bullaziun
-
-avisar quai en scrit a l'uffizi da polizia che fa la denunzia penala.
-2 La persecuziun penala ed il giudicament da las cuntravenziuns cunter la lescha federala davart la metrologia 8 è
-
-chaussa da las autoritads penalas ordinarias.
-
-Art.
-
-17
-
-Taxas e spesas
-
-1 Per realisar las lavurs da bullaziun incassa il bullader las taxas e las indemnisaziuns ch'èn fixadas en l'ordinaziun
-
-federala davart las taxas da bullaziun 9 da l'utilisader da l'instrument da mesiraziun.
-2 Supplementarmain a las taxas pon vegnir messas a quint spezialmain las spesas da viadi, per il transport dals pais, per
-
-il diever d'apparats spezialas e per l'engaschament da forzas auxiliaras. Las tariffas da las spesas vegnan fixadas da la
-regenza.
-3 Las taxas e las spesas vegnan messas a quint dal bullader ed incassadas al lieu.
-
-Art.
-
-18
-
-Indemnisaziun dal bullader
-
-1 Il bullader da il dretg da l'entir retgav da tut las taxas da bullaziun e da tut las spesas.
-2 Sch'i na pon vegnir incassadas ni taxas ni indemnisaziuns, ha il bullader il dretg da vegnir indemnisà per las spesas
-
-tras il chantun.
-3 Per exequir l'ordinaziun davart las decleraziuns sco er per realisar l'inspecziun posteriura generala vegn indemnisà il
-
-bullader tenor la tariffa per ura da l'ordinaziun federala davart las taxas da bullaziun 10 .
-4 L'indemnisaziun per exequir las lavurs generalas da biro, per mantegnair il material da proprietad statala, per manar il
-
-register dals utilisaders, dals proprietaris e dals producents d'instruments da mesiraziun ch'èn suttamess a l'obligaziun
-da bullar sco er per examinar ils pais da l'uffizi da bullaziun succeda cun pajar ina pauschala che vegn fixada da la
-regenza.
-5 L'indemnisaziun da las spesas imputablas dal bullader succeda tenor las tariffas da las disposiziuns executivas tar
-
-l'ordinaziun dal persunal 11 .
-Art.
-
-19
-
-Responsabladad
-
-1 Il chantun Grischun è responsabel per ils donns ch'il bullader u las forzas auxiliaras ch'el ha engaschà chaschunan cun
-
-exequir las lavurs da bullaziun.
-2 Il regress al bullader sa drizza tenor la lescha davart la responsabladad da las autoritads, dals funcziunaris e da las
-
-corporaziuns da dretg public 12 .
-Art.
-
-20
-
-Midada d'ulteriurs relaschs
-
-1 L'ordinaziun davart la partiziun chantunala da polizia vegn midada sco suonda:
-2 Titel: Ordinaziun davart l'uffizi da polizia
-3 Art. 1. L'uffizi chantunal da polizia (uffizi) è suttamess al departament da giustia, polizia e sanitad. A quel èn er
-
-suttamess...
-4 Art. 2. L'uffizi è cumpetent per la polizia d'esters, per ils passaports e las patentas, per la polizia da gieus, per ils pais e
-
-las mesiras e per autras incumbensas che vegnan delegadas ad el tras leschas, ordinaziuns u directivas.
-5 Art. 3. Per regla vegn tschernì in cumissari districtual per mintga district politic. Resguardond las relaziuns spezialas po
-
-la regenza far in'autra repartiziun e surdar incumbensas da cumissariat a las vischnancas, a l'uffizi u a la polizia
-chantunala.
-6 ...
-7 Art. 4. eliminar.
-
-Art.
-
-21
-
-Entrada en vigur
-
-Questa ordinaziun entra en vigur il 1. da fanadur 1994 e remplazza l'ordinaziun executiva tar la lescha federala da
-metrologia dals 24 da matg 1983 13 .
-annotaziun finala
-1
-
-DG 110.100
-
-2
-
-M dals 16 da november 1993, 321; PCG 1993/94, 1004
-
-3
-
-CS 941.20
-
-4
-
-DG 170.400
-
-5
-
-CS 941.281
-
-6
-
-CS 311.0
-
-7
-
-DG 370.500
-
-8
-
-CS 941.20
-
-9
-
-CS 941.298.1
-
-10
-
-CS 941.298.1
-
-11
-
-DG 170.410
-
-12
-
-DG 170.050
-
-13
-
-CUL 1983, 1153
+[^1]: La nova constituziun na cuntegna naginas normas da delegaziun correspundentas (cf. art. 103 al. 1 e 2 CC); DG 110.100
+[^2]: M dals 16 da november 1993, 321; PCG 1993/94, 1004
+[^3]: CS 941.20
+[^4]: ussa art. 3 al. 4 da la lescha dal persunal; DG 170.400
+[^5]: CS 941.281
+[^6]: CS 311.0
+[^7]: CS 941.20
+[^8]: CS 941.298.1
+[^9]: CS 941.298.1
+[^10]: ussa art. 25 ss. ordinaziun dal persunal, DG 170.410
+[^11]: DG 170.050
+[^12]: Las midadas dal dretg vertent na vegnan betg inditgadas.
+[^13]: AGS 1983, 1153
