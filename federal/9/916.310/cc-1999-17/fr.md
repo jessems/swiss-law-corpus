@@ -4,8 +4,8 @@ sr: "916.310"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/17"
 title: "Ordonnance du 7 décembre 1998 sur l'élevage"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/17/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-17-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/17/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-17-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’élevage
 
 916.310
 
-du 7 décembre 1998 (Etat le 13 décembre 2005)
+du 7 décembre 1998 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 24, al. 1, 144, al. 2, 145, al. 2, 146 et 177, al. 1,
@@ -75,10 +75,6 @@ c.
 dispose de statuts juridiquement valables permettant à chaque éleveur de
 devenir membre de l’organisation lorsqu’il remplit les conditions statutaires;
 
-d.
-
-a des objectifs précis quant à la sélection d’au moins une race ou une population, justifiés par un programme d’élevage ou de préservation de la race;
-
 RO 1999 95
 1
 RS 910.1
@@ -89,16 +85,20 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 1
 
 916.310
+d.
 
 Agriculture
+
+a des objectifs précis quant à la sélection d’au moins une race ou une population, justifiés par un programme d’élevage ou de préservation de la race;
 
 e.
 
 gère un herd-book conformément aux exigences prévues à l’art. 3;
 
-f.
+f.3
 
-met sur pied des épreuves de productivité;
+met sur pied des épreuves de productivité et réalise des estimations de la
+valeur d’élevage conformément aux exigences fixées aux art. 4 et 5;
 
 g.
 
@@ -109,16 +109,18 @@ h.
 garantit sur les plans du personnel, de la technique, de l’organisation et des
 finances, un travail rationnel dans les domaines bénéficiant de contributions;
 
-i.
+i.4
 
-exerce ses activités zootechniques selon l’art. 1 en vertu des règles généralement reconnues au plan international;
+exerce ses activités zootechniques selon l’art. 1 de manière neutre et en vertu
+des règles généralement reconnues au plan international;
 
 k.
 
-fournit les services prévus à l’art. 1 en garantissant à toutes les organisations
-d’insémination artificielle autorisées le même traitement et les mêmes conditions.
+...5.
 
-2 Les demandes de reconnaissance sont adressées à l’office, accompagnées des pièces nécessaires.
+2 Les demandes de reconnaissance sont adressées à l’office, accompagnées des piè-
+
+ces nécessaires.
 3 La durée de validité de la reconnaissance est illimitée. Mais lorsque les circonstances le justifient, elle peut être limitée.
 4 Tout changement intervenu dans les conditions ayant justifié la reconnaissance est
 
@@ -140,12 +142,31 @@ qui possèdent les signes distinctifs de la race concernée.
 3 A l’intérieur d’une section ou d’un chapitre, les animaux peuvent être inscrits sépa-
 
 rément suivant les classes de qualité, compte tenu de leur ascendance, de leur identité et de leurs performances.
-4 La gestion du herd-book fait l’objet d’un règlement comprenant au moins les
+3bis Les mâles reconnus porteurs de tares héréditaires doivent être désignés comme
+tels.6
 
-points suivants:
+3
+4
+5
+6
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4861).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4861).
+Abrogée par le ch. I de l’O du 8 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 4861).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4861).
+
+916.310
+
+O sur l'élevage
+
+4 La gestion du herd-book fait l’objet d’un règlement comprenant au moins les
+
+points suivants:
 a.
 
 définition des caractéristiques de la race concernée;
@@ -167,10 +188,6 @@ e.
 évaluation des données du herd-book, de l’appréciation des animaux, des
 résultats des épreuves de productivité et de performances et estimation de la
 valeur d’élevage;
-
-916.310
-
-O sur l'élevage
 
 f.
 
@@ -235,28 +252,52 @@ i.
 
 publication des résultats.
 
-Art. 5
-
-Estimation de la valeur d’élevage et évaluation des données
-zootechniques
-
-1 La valeur d’élevage d’un animal est estimée selon des principes scientifiques,
-
-compte tenu des performances de l’animal et de celles de ses proches parents.
-2 Les organisations d’élevage fixent la procédure qui doit être utilisée pour l’esti-
-
-mation de la valeur d’élevage et l’évaluation statistique des autres données zootechniques.
-3 Les résultats de l’estimation de la valeur d’élevage et de l’évaluation des données
-
-zootechniques sont régulièrement publiés, afin d’être accessibles à tous les éleveurs.
-Les mâles porteurs de tares héréditaires doivent être déclarés.
-4 Les modalités de l’évaluation font l’objet d’un règlement.
-
 3
 
 916.310
+Art. 57
 
 Agriculture
+
+Estimation de la valeur d’élevage
+
+1 La valeur d’élevage d’un animal est estimée selon des méthodes scientifiques
+
+reconnues au plan international.
+2 Après consultation des stations d’insémination qui produisent dans le pays, les
+
+organisations d’élevage édictent des règlements comprenant les points suivants:
+a.
+
+genre et ampleur de l’estimation de la valeur d’élevage;
+
+b.
+
+description de la procédure appliquée pour estimer la valeur d’élevage;
+
+c
+
+données servant à l’estimation et à l’échange des données;
+
+d
+
+dates des évaluations;
+
+e
+
+mesures d’assurance de la qualité;
+
+f
+
+conditions liées à la publication;
+
+g
+
+financement de l’estimation de la valeur d’élevage.
+
+3 Les règlements des organisations d’élevage de bovins doivent garantir le testage
+
+d’un nombre optimal de jeunes taureaux nés dans le pays de même que la compétitivité internationale.
 
 Section 3
 
@@ -290,6 +331,18 @@ Contributions pour l’élevage bovin
 1 Les contributions fédérales pour l’élevage bovin s’élèvent au maximum à 15 mil-
 
 lions de francs par an.
+
+7
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4861).
+
+916.310
+
+O sur l'élevage
+
 2 Les
 
 contributions allouées aux organisations d’élevage se calculent d’après le
@@ -305,9 +358,7 @@ b.
 
 4 francs par appréciation de la conformation.
 
-4 La Confédération participe aux coûts du contrôle laitier et du contrôle de la per-
-
-formance carnée en octroyant, par vache gardée dans une exploitation affiliée au
+4 La Confédération participe aux coûts du contrôle laitier et du contrôle de la performance carnée en octroyant, par vache gardée dans une exploitation affiliée au
 herd-book et par période de lactation, une contribution modulée en fonction de la
 capacité financière du canton concerné. Cette contribution varie entre 17 et 27 francs
 au maximum pour le contrôle laitier et entre 11 et 18 francs au maximum pour le
@@ -316,8 +367,6 @@ par le canton atteigne, avec la contribution fédérale, le montant fixé par l�
 la période comptable. Celui-ci s’élève au plus à 40 francs pour le contrôle laitier et à
 26 francs pour le contrôle de la performance carnée.
 5 Dans les cas suivants, seule la moitié de la contribution est octroyée:
-
-4
 
 a.
 
@@ -331,10 +380,6 @@ C);
 c.
 
 contrôle laitier fait sans examen de la composition du lait.
-
-916.310
-
-O sur l'élevage
 
 6 Lorsque deux au moins des trois cas mentionnés à l’al. 5 surviennent simultané-
 
@@ -372,7 +417,13 @@ c.
 4 Si la somme prévue à l’al. 1 ne suffit pas à couvrir les contributions indiquées à
 
 l’al. 3, celles-ci sont réduites en proportion par l’office.
+
+5
+
+916.310
 Art. 9
+
+Agriculture
 
 Contributions pour l’élevage porcin
 
@@ -408,12 +459,6 @@ s’élèvent au maximum à 900 000 francs par an.
 
 contributions allouées aux organisations d’élevage se calculent d’après le
 nombre d’animaux inscrits au herd-book et le nombre de contrôles laitiers.
-
-5
-
-916.310
-
-Agriculture
 
 3 Elles s’élèvent au maximum à:
 
@@ -458,6 +503,12 @@ Contributions pour la préservation des races suisses
 1 Les contributions fédérales pour la préservation des races suisses s’élèvent au
 
 maximum à 500 000 francs par an.
+6
+
+916.310
+
+O sur l'élevage
+
 2 Par race suisse, on entend une race qui a son origine en Suisse ou dont l’élevage est
 
 attesté dans notre pays depuis au moins 50 ans.
@@ -485,7 +536,7 @@ programmes de préservation «in situ» et «ex situ» et analyses scientifiques
 5 Les cantons participent aux programmes destinés à la préservation des races en
 
 proportion des dépenses globales qu’ils consacrent à l’encouragement de l’élevage.
-Art. 12a3
+Art. 12a8
 
 Contribution pour la préservation de la race
 des Franches-Montagnes
@@ -494,17 +545,6 @@ des Franches-Montagnes
 
 s’élève au maximum à 580 000 francs.
 2 Les juments suitées donnent droit à une contribution.
-3
-
-6
-
-Introduit par le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2639).
-
-916.310
-
-O sur l'élevage
-
 3 Celle-ci s’élève au maximum à 200 francs par jument.
 4 Toute jument identifiée, inscrite au herd-book, qui a un poulain enregistré et iden-
 
@@ -524,7 +564,18 @@ Compte tenu des moyens dont elle dispose, la Confédération peut participer fin
 des produits de l’économie animale, pour autant que celles-ci soient d’un intérêt
 public.
 
+8
+
+Introduit par le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2639).
+
+7
+
+916.310
+
 Chapitre 2
+
+Agriculture
 
 Haras fédéral
 
@@ -559,92 +610,30 @@ e.
 participe à des manifestations zootechniques et à d’autres manifestations
 importantes pour l’élevage;
 
-7
-
-916.310
 f.
-
-Agriculture
 
 prête ses installations pour la formation, les épreuves de performances et
 l’encouragement de la vente des chevaux du pays, notamment des francsmontagnards.
 
 3 Pour ses services et ses débours, le haras prélève des émoluments, conformément à
 
-l’ordonnance du 7 décembre 1998 sur les émoluments de l’OFAG4.
+l’ordonnance du 7 décembre 1998 sur les émoluments de l’OFAG9.
 
-Chapitre 3
-Régime de l’autorisation pour les organisations d’insémination
-artificielle
-Art. 15
+Chapitre 310 ...
+Art. 15 à 18
 
-Conditions prévalant pour une autorisation
-
-1 Celui qui prélève, stocke ou commercialise la semence de taureaux doit être au
-
-bénéfice d’une autorisation de l’office.
-2 L’autorisation est accordée, après consultation des cantons, si le requérant
-
-a.
-
-a la personnalité juridique;
-
-b.
-
-a son siège ou son domicile en Suisse;
-
-c.
-
-dispose de bâtiments et installations appropriés pour la garde de taureaux et
-le prélèvement de semence, a engagé le personnel qualifié, produit et commercialise sur le marché intérieur la semence prélevée sur des taureaux élevés dans le pays;
-
-d.
-
-présente des contrats où est défini, d’entente avec les organisations d’élevage
-reconnues en vertu de l’art. 2, le testage des jeunes taureaux. Les contrats
-règlent les modalités du testage de la descendance, en particulier l’échange
-des données, l’évaluation et la publication des résultats ainsi que les indemnités.
-
-3 L’autorisation est accordée pour cinq ans au plus.
-
-Art. 16
-
-Demande d’autorisation
-
-1 La demande d’autorisation comprend les indications et documents nécessaires à
-
-l’appréciation ainsi qu’une copie de l’autorisation du Service vétérinaire cantonal
-portant sur l’ouverture d’un centre d’insémination.
-2 Tout demande de renouvellement de l’autorisation est présentée au moins un an
-
-avant l’expiration de celle-ci.
-3 Tout changement intervenu dans les conditions ayant justifié l’autorisation est
-
-communiqué à l’office.
-
-4
+9
+10
 
 8
 
-[RO 1998 3088. RO 2000 2698 art. 14 ch. 2]. Voir actuellement l’O du 18 oct. 2000 sur
-les émoluments perçus par l’Office fédéral de l’agriculture (RS 910.11).
+[RO 1998 3088. RO 2000 2698 art. 14 ch. 2]. Voir actuellement l’O du 16 juin 2006
+relative aux émoluments perçus par l’Office fédéral de l’agriculture (RS 910.11).
+Abrogé par le ch. I de l’O du 8 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 4861).
 
 916.310
 
 O sur l'élevage
-
-Art. 17
-
-Donneurs de semence
-
-En matière d’insémination artificielle des bovins, seule la semence de taureaux admis au herd-book d’une organisation d’élevage suisse ou étrangère peut être commercialisée et mise en place.
-Art. 18
-
-Remise obligatoire des données
-
-En vertu de l’art. 55 de l’ordonnance du 27 juin 1995 sur les épizooties5, les organisations d’insémination artificielle autorisées envoient chaque année à l’office les
-pièces relatives à la production, l’achat, la vente et la mise en place de la semence,
-répartie selon les races et les catégories de taureaux.
 
 Chapitre 4
 Mise dans le commerce d’animaux d’élevage, de leur semence, d’ovules
@@ -707,16 +696,6 @@ l.
 nom et adresse de l’ancien propriétaire;
 
 m. ascendance: numéros de herd-book des parents et grands-parents;
-5
-
-RS 916.401
-
-9
-
-916.310
-
-Agriculture
-
 n.
 
 résultats des épreuves de productivité, nom et adresse du service compétent
@@ -735,7 +714,12 @@ q.
 nom du service chargé de la délivrance en caractères d’imprimerie, ainsi que
 signature légale.
 
+9
+
+916.310
 Art. 21
+
+Agriculture
 
 Certificat d’ascendance et d’élevage pour la semence et les ovules
 d’animaux d’élevage
@@ -780,8 +764,19 @@ Exceptions
 Lorsqu’il y a changement de propriétaire à l’intérieur du pays, il n’est pas nécessaire
 que les animaux d’élevage femelles, les ovules et les embryons soient accompagnés
 d’un certificat d’ascendance ou d’élevage, pour autant que l’acheteur y renonce.
+Art. 23a11
+
+Semence de taureaux
+
+Pour l’insémination artificielle des bovins, seule la semence de taureaux admis au
+herd-book d’une organisation d´élevage suisse ou étrangère peut être commercialisée et mise en place.
+
+11
 
 10
+
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4861).
 
 916.310
 
@@ -790,53 +785,50 @@ O sur l'élevage
 Section 2
 Importation d’animaux d’élevage et de semence de taureaux
 dans le cadre des contingents tarifaires
-Art. 246
+Art. 2412
 
 Permis général d’importation
 
 1 L’importation d’animaux et de semence de taureaux figurant sous les numéros
 
-0101, 0102, 0103, 0104 et 0511 du tarif douanier7 nécessite un permis général
+0101, 0102, 0103, 0104 et 0511 du tarif douanier13 nécessite un permis général
 d’importation.
 2 Les animaux considérés comme effets de déménagement, dot ou patrimoine héré-
 
 ditaire sont importés sans permis.
-Art. 25
+Art. 2514
 
 Attribution des parts de contingent tarifaire
 
-1 ...8
-2 Ont
+1 Les parts de contingent tarifaire de porcs, de moutons, de chèvres et de semence de
 
-droit à un contingent tarifaire de semence de taureaux les organisations
-d’insémination artificielle autorisées, les éleveurs inséminant leurs propres animaux
-ainsi que les organisations d’élevage et associations d’éleveurs reconnus qui distribuent la semence importée par l’intermédiaire d’une organisation d’insémination
-artificielle autorisée.
+taureaux sont attribuées d’après l’ordre d’arrivée des demandes à l’office (système
+du fur et à mesure).
+2 Les contingents tarifaires partiels des animaux de l’espèce bovine sont attribués par
 
-3 Les parts de contingent tarifaire de chevaux, de porcs, de moutons, de chèvres et de
-semence de taureaux sont attribuées par l’office d’après l’ordre d’arrivée des
-demandes (système du fur et à mesure).9
-3bis Les contingents tarifaires partiels des animaux de l’espèce bovine sont attribués
-par adjudication.10
-4 ...11
-5 L’attribution à un ayant droit d’une part de contingent tarifaire de semence de taureaux prend en compte le volume des inséminations probables.
+adjudication.
+3 Des parts de contingent tarifaire de semence de taureaux peuvent être attribuées
 
-6
-7
-8
-9
-10
-11
+aux stations d’insémination produisant dans le pays, lorsque celles-ci testent régulièrement des taureaux nés en Suisse et qu’elles ont vendu en moyenne, les deux dernières années précédant l’année contingentaire, au moins 50 % de semence de taureaux indigènes. Ce pourcentage doit être attesté au moyen d’enregistrements relatifs
+à la production, à l’achat et à la vente de semence, répartis par race et par catégorie
+de taureaux.
+4 Des parts de contingent tarifaire peuvent être attribuées aux nouvelles stations
+
+d’insémination durant les deux premières années d’activité, pour autant que celles-ci
+produisent et vendent de la semence de taureaux indigènes.
+5 Les parts de contingent tarifaire de semence de taureaux attribuées à une station
+
+d’insémination s’élèvent au maximum à 50 % du volume des inséminations escomptées durant l’année concernée.
+
+12
+13
+14
 
 Nouvelle teneur selon le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2639).
 RS 632.10 annexe
-Abrogé par le le ch. I de l’O du 18 oct. 2000 (RO 2000 2639).
-Nouvelle teneur selon le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2639).
-Introduit par le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2639).
-Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4931).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4861).
 
 11
 
@@ -847,7 +839,7 @@ Agriculture
 
 Conditions particulières régissant l’attribution des parts
 de contingent tarifaire de porcs, de moutons
-et de chèvres d’élevage12
+et de chèvres d’élevage15
 
 1 Dans le cadre des parts de contingent tarifaire, les éleveurs ne peuvent importer des
 
@@ -875,70 +867,45 @@ e.
 2 Les cabris et les agneaux sous la mère qui n’ont pas plus de quinze jours sont
 
 importés au taux du contingent sans être imputés au contingent s’ils descendent de la
-mère à importer, preuves à l’appui.13
-Art. 27
-
-Conditions particulières régissant l’attribution des parts
-de contingent tarifaire de chevaux d’élevage
-
-1 Dans le cadre des parts de contingent tarifaire, seuls peuvent être importés:
-
-a.
-
-les étalons inscrits au herd-book d’une organisation d’élevage reconnue officiellement dans le pays d’origine et approuvés comme reproducteurs;
-
-b.14 les juments figurant au herd-book d’une organisation d’élevage reconnue
-dans le pays d’origine et utilisées, preuves à l’appui, comme reproductrices,
-ayant donc des descendants, ou alors étant portantes depuis au moins trois
-mois, preuves à l’appui, au moment du passage de la frontière, après avoir
-été couvertes par un étalon approuvé comme reproducteur dans le pays
-d’origine.
-2 Lorsqu’un étalon est châtré dans les douze mois suivant le dédouanement, sans
-
-autorisation de l’office, un dédouanement complémentaire au taux hors contingent
-est nécessaire.
-3 Les poulains sous la mère (âgés de six mois au plus) peuvent être importés au taux
-du contingent sans être imputés au contingent, si
-
-12
-13
-14
-
-12
-
-a.
-
-la mère du poulain a été exportée portante au moyen d’un passavant;
-
-b.
-
-le poulain descend de la jument, preuves à l’appui, et dispose d’une carte
-d’identité établie par l’organisation d’élevage concernée qui est reconnue.
-
-Nouvelle teneur selon le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2639).
-Nouvelle teneur selon le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2639).
-Nouvelle teneur selon le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2639).
-
-916.310
-
-O sur l'élevage
-
-Art. 27a15
+mère à importer, preuves à l’appui.16
+Art. 2717
+Art. 27a18
 
 Conditions particulières régissant l’attribution des parts
 de contingent tarifaire des animaux de l’espèce bovine
 
 1 70 % du contingent tarifaire sont attribués par adjudication avant le début de la
 
-période contingentaire, 30 % au cours du premier semestre de ladite période.16
-2 ...17
+période contingentaire, 30 % au cours du premier semestre de ladite période.19
+2 ...20
 3 Les veaux des races à viande qui n’ont pas plus de six mois sont importés au taux
 
 du contingent sans être imputés au contingent s’ils descendent de la mère à importer,
 preuves à l’appui.
+
+15
+16
+17
+18
+19
+20
+
+12
+
+Nouvelle teneur selon le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2639).
+Nouvelle teneur selon le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2639).
+Abrogé par le ch. III de l’O du 9 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2535).
+Introduit par le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2639).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4931).
+Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4931).
+
+916.310
+
+O sur l'élevage
 
 Chapitre 5
 
@@ -951,7 +918,7 @@ Contributions à l’exportation
 1 Dans les limites des crédits autorisés, l’exportation d’animaux d’élevage de toutes
 
 les espèces dont l’ascendance est attestée et l’exportation d’animaux de rente de
-l’espèce bovine peuvent donner droit à des contributions durant une période définie.18
+l’espèce bovine peuvent donner droit à des contributions durant une période définie.21
 2 Le Département fédéral de l’économie (département) fixe périodiquement le mon-
 
 tant maximum des contributions, compte tenu de la situation régnant sur le marché
@@ -977,29 +944,9 @@ l’exportation.
 
 tière, et l’éleveur en est informé.
 4 L’office peut accorder une avance aux organisations d’élevage.
-
-15
-16
-17
-18
-
-Introduit par le le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2639).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4931).
-Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4931).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5565).
-
-13
-
-916.310
-
-Agriculture
-
 5 Pour couvrir leurs dépenses, les organisations d’élevage peuvent prélever une taxe
 
-par animal exporté ; le montant de celle-ci doit être approuvé par le département.
+par animal exporté; le montant de celle-ci doit être approuvé par le département.
 6 L’office surveille le travail des organisations d’élevage et effectue des inspections
 
 par sondages à la frontière.
@@ -1013,7 +960,18 @@ Art. 30
 Exécution
 
 L’office est chargé de l’exécution, dans la mesure où la LAgr ou la présente ordonnance n’en disposent pas autrement.
+
+21
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5565).
+
+13
+
+916.310
 Art. 31
+
+Agriculture
 
 Surveillance des organisations
 
@@ -1027,7 +985,7 @@ Dispositions transitoires
 
 1 Les contributions au Centre des épreuves d’engraissement et d’abattage du porc, de
 
-Sempach, sont versées jusqu’à sa dissolution, mais au plus tard jusqu’au 31 décembre 2000, en vertu de l’ordonnance du 28 janvier 1998 sur l’élevage19.
+Sempach, sont versées jusqu’à sa dissolution, mais au plus tard jusqu’au 31 décembre 2000, en vertu de l’ordonnance du 28 janvier 1998 sur l’élevage22.
 2 Les contributions à la restructuration du herd-book des porcs, moutons et chèvres
 
 sont versées jusqu’au 31 décembre 2000, en vertu de l’ordonnance du 28 janvier
@@ -1035,18 +993,18 @@ sont versées jusqu’au 31 décembre 2000, en vertu de l’ordonnance du 28 jan
 3 Les contributions à la propagande octroyées aux organisations d’élevage sont ver-
 
 sées jusqu’au 31 décembre 1999, en vertu de l’ordonnance du 18 juin 1979 sur la
-vente du bétail20.
+vente du bétail23.
 Art. 33
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-19
-20
+22
+23
 
 14
 
 [RO 1998 691]
 [RO 1979 861 1146, 1977 355, 1978 1710, 1983 738, 1984 759, 1987 741 883,
-1992 1547, 1993 879 annexe 3 ch. 27 2950, 1995 139]
+1992 1547, 1993 879 annexe 3 ch. 27 2950, 1995 139. RO 1999 295 art. 3 let. a]
