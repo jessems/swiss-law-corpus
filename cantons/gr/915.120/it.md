@@ -3,15 +3,15 @@ jurisdiction: "GR"
 number: "915.120"
 title: "Ausführungsbestimmungen zum Meliorationsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/40217/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40222/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7797"
 format: "pdf"
 ---
 
 915.120 Disposizioni esecutive della legge sulle bonifiche fondiarie del Cantone dei Grigioni
 emanate dal Governo il 25 novembre 2003
-visto l’art. 43 dell’ordinanza d'esecuzione della legge sulle bonifiche fondiarie del 19 novembre 19801
+visto l’art. 43 dell’ordinanza d'esecuzione della legge sulle bonifiche fondiarie del 19 novembre 1980 1
 I.
 
 Sussidi di investimento alle bonifiche
@@ -56,6 +56,8 @@ Gruppo 1
 
 (capacità finanziaria molto forte)
 
+20 %
+
 Gruppo 2
 
 (capacità finanziaria forte)
@@ -68,10 +70,13 @@ Gruppo 3
 
 6%
 
-20 %
+Gruppi 4 – 5
 
-Gruppi 4 – 5 (capacità finanziaria debole e aventi diritto
-a compensazione) 0 %
+(capacità finanziaria debole e aventi diritto a
+compensazione)
+
+0%
+
 2 La percentuale della partecipazione cantonale e comunale fissata per tappa vale in via definitiva per questa tappa.
 3 Se la Confederazione riduce i sussidi per via della capacità finanziaria di un comune, il Governo può rinunciare
 
@@ -155,14 +160,15 @@ Ammontare dei sussidi
 3 I sussidi vengono fissati dal Governo tenendo conto della situazione finanziaria del richiedente.
 
 Art.
+1
 
 9
 
 Domanda
 
-1 La domanda di sussidio deve essere inoltrata all’Ufficio per l'agricoltura, il miglioramento delle strutture e la
+7 La domanda di sussidio deve essere inoltrata all’Ufficio per l'agricoltura e la geoinformazione, unitamente alla
 
-misurazione, unitamente alla documentazione necessaria, prima dell’inizio dei lavori.
+documentazione necessaria, prima dell’inizio dei lavori.
 2 Per lavori già eseguiti non vengono versati sussidi.
 
 Art.
@@ -208,3 +214,7 @@ RS 913.1
 6
 
 CSC 915.100, art. 49
+
+7
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4303; entrato in vigore il 1° gen. 2007
