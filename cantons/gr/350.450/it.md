@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.450"
 title: "Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen"
 lang: "it"
-version: "1995-05-01"
-source: "https://www.lexfind.ch/tolv/48011/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48013/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9041"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Ordinamento carcerario
 5 4
 
 A parte le deroghe sottoindicate, gli imputati in carcere preventivo sono soggetti all'ordinamento interno dello
-Stabilimento del Sennhof. 5 Questo deve essere approvato dal Dipartimento di giustizia, polizia e sanità.
+Stabilimento del Sennhof. 5 Questo deve essere approvato dal Dipartimento di giustizia, sicurezza e sanità.
 Art.
 
 6
@@ -198,14 +198,14 @@ Art.
 21 16
 
 Le spese del carcere preventivo vengono messe in conto dalla Procura pubblica. Si calcola l'importo giornaliero stabilito
-dal Dipartimento di giustizia, polizia e sanità. Le frazioni di giorno valgono come un giorno intero. Il Dipartimento di
-giustizia, polizia e sanità, consultato il Dipartimento delle finanze e militare, adegua l'importo con apposita ordinanza
-all'indice nazionale dei prezzi di consumo.
+dal Dipartimento di giustizia, sicurezza e sanità. Le frazioni di giorno valgono come un giorno intero. Il Dipartimento di
+giustizia, sicurezza e sanità, consultato il Dipartimento delle finanze e dei comuni, adegua l'importo con apposita
+ordinanza all'indice nazionale dei prezzi di consumo.
 Art.
 
 22
 
-La presente ordinanza entra in vigore il lo gennaio 1975 e sostituisce l'ordinanza sulla custodia e il trattamento degli
+La presente ordinanza entra in vigore il 1° gennaio 1975 e sostituisce l'ordinanza sulla custodia e il trattamento degli
 imputati in carcere preventivo del 21 novembre 1958. 17
 Note finali
 1
@@ -222,7 +222,7 @@ Testo giusta DG del 27 feb. 2001
 
 4
 
-Testo giusta DG del 7 mar. 1995; entrato in vigore il 1o mag. 1995
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4284; entrato in vigore il 1° gen. 2007
 
 5
 
@@ -270,7 +270,7 @@ Testo giusta DG del 27 feb. 2001
 
 16
 
-Testo giusta DG del 7 mar. 1995
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4285; entrato in vigore il 1° gen. 2007
 
 17
 
