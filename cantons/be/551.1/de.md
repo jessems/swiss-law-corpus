@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2005-06-03"
-source: "https://www.lexfind.ch/tolv/111582/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -304,14 +304,13 @@ Schwierigkeiten feststellen lässt;
 
 b
 
-an Personen, die zu einer Zuchthaus- oder einer unbedingten Gefängnisstrafe verurteilt sind oder
-gegen die eine freiheitsentziehende sichernde Massnahme gemäss Strafgesetzbuch verhängt
-wurde;
+an Personen, die zu einer Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende
+Massnahme gemäss Strafgesetzbuch verhängt wurde; [Fassung vom 14. 12. 2004]
 
 c
 
-an Personen, die gerichtlich oder administrativ des Landes verwiesen werden oder gegen die
-eine Einreisesperre besteht;
+an Personen, die administrativ des Landes verwiesen werden oder gegen die eine Einreisesperre
+besteht; [Fassung vom 14. 12. 2004]
 
 d
 
@@ -413,7 +412,7 @@ Die Polizei darf unmündige Personen in ihre Obhut nehmen, um sie den Sorgeberec
 zuständigen Vormundschaftsbehörde zuzuführen.
 Art. 32
 Polizeilicher Gewahrsam und Sicherheitsgewahrsam
-1. Voraussetzugen [Fassung vom 14. 9. 2004]
+1. Voraussetzungen [Fassung vom 14. 9. 2004]
 1 Die Polizei kann eine Person in ihre Obhut nehmen und festhalten, wenn
 
 a
@@ -436,7 +435,7 @@ Flucht entzogen hat oder
 d
 
 dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordneten
-Wegweisung, Ausweisung, Landesverweisung oder Auslieferung erforderlich ist.
+Wegweisung, Ausweisung oder Auslieferung erforderlich ist. [Fassung vom 14. 12. 2004]
 
 2 Vorbehalten bleiben die Bestimmungen des Gesetzes über das Strafverfahren sowie
 
@@ -985,7 +984,9 @@ alles zu unterlassen, was die Erfüllung der Aufgaben der Polizei beeinträchtig
 2 Privatdetektive und private Sicherheitsunternehmen haben alles zu unterlassen, was zu
 
 Verwechslungen mit Polizeiorganen führen könnte.
-3 Die Verletzung einer Verhaltenspflicht gemäss den Absätzen 1 oder 2 wird mit Haft oder Busse bestraft.
+3 Die Verletzung einer Verhaltenspflicht gemäss den Absätzen 1 oder 2 wird mit Busse [Fassung vom 14.
+
+12. 2004] bestraft.
 
 11. Schlussbestimmungen
 Art. 63
@@ -1007,7 +1008,9 @@ Folgende Erlasse werden geändert:
 [Aufgehoben durch G vom 1. 12. 1996 über die Ruhe an öffentlichen Feiertagen; BSG 555.1]
 
 4. Gesetz vom 4. März 1973 über den Strassenverkehr und die Besteuerung der
-Strassenfahrzeuge: [BSG 761.11]
+Strassenfahrzeuge: [Aufgehoben durch Kantonales Strassenverkehrsgesetz vom 27. 3. 2006, BSG
+761.11]
+
 5. Gesetz vom 15. März 1995 über die Regierungsstatthalterinnen und Regierungsstatthalter
 (RstG): [BSG 152.321]
 6. Gesetz vom 15. März 1995 über das Strafverfahren (StrV): [BSG 321.1]
@@ -1027,7 +1030,9 @@ BAG 97–135, in Kraft am 1. 1. 1998
 11.6.2001 G
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
 25.3.2002 G
-Feuerschutz- und Feuerwehrgesetz, BAG 02-67 (II.), in Kraft am 1. 1. 2003
 
+Feuerschutz- und Feuerwehrgesetz, BAG 02-67 (II.), in Kraft am 1. 1. 2003
 14.9.2004 G
 BAG 05–47, in Kraft am 3. 6. 2005 [RRB Nr. 1849 vom 1. Juni 2005]
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007

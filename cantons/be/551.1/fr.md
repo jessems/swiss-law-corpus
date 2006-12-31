@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "fr"
-version: "2005-06-03"
-source: "https://www.lexfind.ch/tolv/111582/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -84,9 +84,9 @@ la législation n'en dispose pas autrement.
 et des avis de sinistre.
 Art. 7
 Délégation de compétences à la police municipale de Berne
-Le Conseil-exécutif est habilité à déléguer par contrat à la police municipale de Berne des tâches de police
-particulières sur le territoire de la ville de Berne, et à en définir les modalités financières, sous réserve des
-compétences ordinaires en matière d'autorisation de dépenses.
+Le Conseil-exécutif est habilité à déléguer par contrat à la police municipale de Berne des tâches de
+police particulières sur le territoire de la ville de Berne, et à en définir les modalités financières, sous
+réserve des compétences ordinaires en matière d'autorisation de dépenses.
 Art. 8
 Délégation de tâches de police judiciaire à d'autres communes
 1 La Direction de la police et des affaires militaires est habilitée à conclure avec les autres communes, à
@@ -298,14 +298,14 @@ difficultés considérables;
 
 b
 
-à l'encontre des personnes qui ont été condamnées à une peine de réclusion ou à une peine
-d'emprisonnement ferme ou auxquelles a été infligée une mesure de sûreté privative de liberté
-au sens du Code pénal;
+à l’encontre des personnes qui ont été condamnées à une peine privative de liberté ou
+auxquelles a été infligée une mesure entraînant une privation de liberté au sens du Code pénal;
+[Teneur du 14. 12. 2004]
 
 c
 
-à l'encontre des personnes qui font l'objet d'une mesure d'expulsion judiciaire ou administrative
-ou d'une interdiction d'entrée;
+à l’encontre des personnes qui font l’objet d’une mesure d’expulsion administrative ou d’une
+interdiction d’entrée; [Teneur du 14. 12. 2004]
 
 d
 
@@ -360,7 +360,7 @@ décisions rendues en vertu de l'alinéa 1, lettre f sont notifiées à la victi
 2004]
 3 Le recours formé contre une décision de renvoi ou d'interdiction d'accès n'a pas effet suspensif. Les
 
-dispositions de l'article 68, alinéas 4 et 5 de la loi du 23 mai 1989 sur la procédure et la juridicition
+dispositions de l'article 68, alinéas 4 et 5 de la loi du 23 mai 1989 sur la procédure et la juridiction
 administratives (LPJA) [RSB 155.21] sont réservées. [Introduit le 14. 9. 2004]
 Art. 29a [Introduit le 14. 9. 2004]
 Violence domestique
@@ -963,11 +963,13 @@ de s'abstenir de tout acte pouvant gêner la police dans l'accomplissement de se
 2 Les détectives privés et les entreprises privées de gardiennage s'abstiennent de tout acte qui puisse
 
 entraîner une confusion avec les organes de la police.
-3 La violation d'une des obligations énoncées au 1er ou au 2e alinéa est punie des arrêts ou de l'amende.
+3 La violation d'une des obligations énoncées au 1er ou au 2e alinéa est punie de l'amende [Teneur du 14.
+
+12. 2004].
 
 11. Dispositions finales
-Art. 63
 
+Art. 63
 Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires de la présente loi.
 Art. 64
@@ -1009,3 +1011,5 @@ ROB 02–67 (II.); L sur la protection contre le feu et sur les sapeurs-pompiers
 1. 2003
 14.9.2004 L
 ROB 05–47; en vigueur dès le 3. 6. 2005 [ACE no 1849 du 1 er juin 2005]
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
