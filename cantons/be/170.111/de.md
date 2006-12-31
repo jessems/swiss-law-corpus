@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/122609/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -344,7 +344,7 @@ Art. 35
 1 Über die Beratung der Gemeindeorgane ist Protokoll zu führen.
 2 Die Gemeinde regelt die Art, den Mindestinhalt und die Genehmigung des Protokolls.
 
-VI. Rechtssetzung
+VI. Rechtsetzung
 Art. 36
 Inhalt des Organisationsreglementes
 Das Organisationsreglement bestimmt mindestens
@@ -518,7 +518,8 @@ Art. 55
 1 Die rechtskräftige Busse ist innert 30 Tagen an die Gemeinde zu bezahlen.
 2 Wird die Busse nicht innert Frist bezahlt, überweist die Gemeinde die Bussenverfügung dem
 
-zuständigen Gerichtskreis zur Umwandlung in Haft (Art. 49 Ziff. 3 Strafgesetzbuch, StGB [SR 311.0]).
+zuständigen Gerichtskreis zur Bestimmung der Ersatzfreiheitsstrafe (Art. 36 Abs. 2 i.V.m. 106 Abs. 5 StGB
+[SR 311.0]). [Fassung vom 26. 4. 2006]
 Art. 56
 Einzug gerichtlich festgelegter Bussen
 Der Kanton zieht die gerichtlich festgesetzten Bussen ein und leitet die eingegangenen Beträge an die
@@ -672,8 +673,8 @@ Burgergemeinden und burgerliche Korporationen, Gemeindeverbände und Schwellenko
 Bestandesrechnung eine Bilanzsumme von weniger als 1 000 000 Franken oder deren Laufende
 Rechnung einen Umsatz von weniger als 100 000 Franken aufweisen. Massgebend ist dabei je der
 Durchschnitt der drei vorangehenden Rechnungsjahre.
-Art. 65
 
+Art. 65
 Finanzplan bei Bilanzfehlbeträgen
 1 Budgetiert eine Gemeinde einen Bilanzfehlbetrag oder weist sie einen solchen in der Jahresrechnung
 
@@ -751,6 +752,7 @@ Regierungsstatthalter zuhanden des Amtes für Gemeinden und Raumordnung über da
 Art. 69
 Zeitliche Bindung
 1 Die im Voranschlag beschlossenen Ausgaben erfolgen im betreffenden Jahr.
+
 2 Im Finanzhaushaltsjahr nicht verwendete Voranschlagskredite verfallen.
 
 Art. 70
@@ -816,6 +818,7 @@ nachweisbar ist.
 
 Art. 76
 Passiven
+
 Die Passiven werden gebildet aus
 a
 
@@ -891,9 +894,9 @@ Wiederbeschaffungswerte und Einlagen in die Spezialfinanzierung Abwasser.
 2.5 Bewertungsgrundsätze und Abschreibungen
 Art. 81
 Finanzvermögen
+
 1 Das Finanzvermögen wird zu seinem Beschaffungs- oder Herstellungswert bilanziert.
 2 Es ist abzuschreiben, wenn Wertverminderungen oder Verluste eingetreten sind.
-
 3 Ist der Verkehrswert höher als die Gestehungskosten, wird nicht aufgewertet. Gewinne werden erst
 
 ausgewiesen, wenn die Anlage verkauft oder im Baurecht abgegeben worden ist. Vorbehalten bleibt Artikel
@@ -958,11 +961,11 @@ nicht zu verzinsen.
 3 Die Einlage in diese Spezialfinanzierung muss bei der Übertragung des Verwaltungsvermögens
 
 erfolgen, um die Aufwertung zu neutralisieren.
+
 4 Beim Verkauf oder Teilverkauf der Beteiligung kann der Gemeinderat Entnahmen aus der
 
 Spezialfinanzierung vornehmen oder diese auflösen, wenn dadurch die entsprechende öffentliche Aufgabe
 der Gemeinde zu einem Teil oder ganz entfällt.
-
 5 Werden gebührenfinanzierte Vermögenswerte zu einem anderen als dem Buchwert übertragen, so ist
 
 für jede Aufgabenart eine separate Spezialfinanzierung «Übertragung Verwaltungsvermögen» zu bilden.
@@ -1028,9 +1031,9 @@ Mehrwertsteuer
 Unterliegen von den Gemeinden vereinnahmte Entgelte der Mehrwertsteuer, ist diese zusätzlich zu den
 erhobenen Gebühren, Beiträgen oder sonstigen Abgaben geschuldet, soweit die Gemeinden keine eigene
 Regelung treffen.
+
 2.8 Zweckbestimmte Zuwendungen Dritter (verwaltete unselbständige Stiftungen)
 Art. 92
-
 Grundsatz
 1 Zweckbestimmte Zuwendungen Dritter sind im Rahmen der Zweckbestimmung zu verwenden.
 2 Enthält die Zweckbestimmung keine abweichende Regelung, verwendet der Gemeinderat die Mittel. Er
@@ -1072,7 +1075,7 @@ die Aussagekraft und Vergleichbarkeit der Jahresrechnungen sicherzustellen.
 2 Interne Verrechnungen, insbesondere von Zinsen und Abschreibungen, sind auf der Basis der wahren
 
 Aufwendungen und Erträge vorzunehmen, wenn eine Spezialfinanzierung betroffen ist.
-2.10 Sonderrechungen und Gemeindeunternehmen [Fassung vom 23. 2. 2005]
+2.10 Sonderrechnungen und Gemeindeunternehmen [Fassung vom 23. 2. 2005]
 Art. 95
 Zulässigkeit und Integration
 1 Soweit die Erfüllung besonderer Aufgaben einen eigenen Rechnungskreis erfordert, kann die Gemeinde
@@ -1191,11 +1194,11 @@ Gebundene Ausgaben
 
 Modalitäten kein Entscheidungsspielraum besteht.
 2 Der Gemeinderat beschliesst gebundene Ausgaben.
+
 3 Ein Beschluss über einen gebundenen Verpflichtungskredit ist gemäss Artikel 34 zu veröffentlichen,
 
 wenn er die ordentliche Kreditzuständigkeit des Gemeinderates für neue Ausgaben übersteigt.
 Art. 102
-
 Trennungsverbot
 Ausgaben, die sich gegenseitig bedingen, sind als Gesamtausgabe zu beschliessen.
 Art. 103
@@ -1251,6 +1254,7 @@ beschlossen hat.
 3 Die Abrechnung über Verpflichtungskredite der Stimmberechtigten ist in Gemeinden mit einem
 
 Parlament diesem zur Kenntnis zu bringen.
+
 Art. 110
 Voranschlagskredit
 1 Jeder Betrag, der einem Konto der Verwaltungsrechnung zugeordnet ist, stellt einen Voranschlagskredit
@@ -1311,9 +1315,9 @@ wirkungsorientiert zu führen.
 2 Die Justiz-, Gemeinde- und Kirchendirektion legt den Minimalinhalt dieses Nachweises und das
 
 Verfahren fest.
+
 Art. 117 [Fassung vom 25. 6. 2003]
 Wirkungs- und leistungsorientierte Führung
-
 1 Die kommunalen Aufgaben werden als Produkte umschrieben. Mehrere Produkte können zu einer
 
 Produktegruppe zusammengefasst werden.
@@ -1378,10 +1382,10 @@ durchführen.
 
 Art. 123
 Befähigung
+
 1 Die Rechnungsprüfungsorgane müssen befähigt sein, ihre Aufgaben bei der zu prüfenden Gemeinde zu
 
 erfüllen.
-
 2 Eine Person ist zur Prüfung der Gemeinderechnung befähigt, wenn sie über ausreichende Kenntnisse
 
 des Gemeindefinanzhaushaltes, des Rechnungswesens und der Revision von Gemeinderechnungen
@@ -1438,10 +1442,10 @@ Bedeutung sind.
 Art. 129
 Pflicht zur Anlage eines Archivs
 1 Jede Gemeinde führt ein Archiv.
+
 2 Es können gemeinsame Archivräume verwendet werden. Das Archivgut ist nach Gemeinden getrennt
 
 aufzubewahren.
-
 3 Öffentlich-rechtliche und privatrechtliche Organisationen, die für eine Gemeinde dauernd eine öffentliche
 
 Aufgabe erfüllen, führen in diesem Umfang ein Archiv.
@@ -1508,7 +1512,6 @@ erforderlichen Wiedergabemittel bereit.
 4 Das Kopieren und die Herausgabe von Archivgut können verweigert werden, wenn die Gefahr einer
 
 Beschädigung besteht.
-
 Art. 136
 Aufbewahrungsfristen
 1 Das Amt für Gemeinden und Raumordnung legt in einer Weisung für die einzelnen Dokumente fest,
@@ -1570,8 +1573,8 @@ sind.
 2 Das Amt für Gemeinden und Raumordnung kann jederzeit alle erforderlichen Unterlagen verlangen und
 
 die Gemeinden zu Kontrollzwecken besuchen.
-Art. 143
 
+Art. 143
 Passation der Jahresrechnung
 1 Die Gemeinden reichen die beschlossene Jahresrechnung vor Ende Juli in gebundener oder gehefteter
 
@@ -1643,8 +1646,8 @@ Gemeindeverbindung ersichtlich sein.
 Nachbarkantonen die Stellung interkantonaler Gemeindeverbindungen zu regeln.
 XII. Übergangs- und Schlussbestimmungen
 Art. 147
-Rechnungsprüfung
 
+Rechnungsprüfung
 1 Rechnungsprüfungsorgane, die bei Inkrafttreten dieser Verordnung im Amt sind, können ihre Amtsdauer
 
 vollenden, auch wenn sie den Anforderungen an die Befähigung gemäss Artikel 123 und 124 nicht
@@ -1706,8 +1709,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 16.12.1998 V
 BAG 99–7, in Kraft am 1. 1. 1999
-Änderungen
 
+Änderungen
 25.10.2000 V
 über die Denkmalpflege, BAG 00–113 (Art. 43), in Kraft am 1. 1. 2001
 25.6.2003 V
@@ -1718,3 +1721,5 @@ BAG 05–22, in Kraft am 1. 5. 2005
 Die Vorschriften über den erweiterten Anhang zur Jahresrechnung (Art. 80a), über die Integration von
 Gemeindeunternehmen (Art. 95 Abs. 2) sowie über das zu führende Verzeichnis (Art. 97) finden erstmals
 Anwendung für die Ablage der Jahresrechnung 2006.
+26.4.2006 V
+BAG 06–51, in Kraft am 1. 1. 2007
