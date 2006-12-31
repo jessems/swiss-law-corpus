@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.120"
 title: "Dekret über den Beitrag des Kantons an die Besoldung des Gemeindepräsidiums"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/71842/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14217"
 format: "pdf"
 ---
@@ -25,15 +25,15 @@ für Gemeinden mit
 1’000 oder weniger Einwohnerinnen und Einwohnern
 
 Fr.
-6'968
+7'046.--
 
 1’001 bis 5’000 Einwohnerinnen und Einwohnern
 
-8'333
+8'437.--
 
 über 5’000 Einwohnerinnen und Einwohnern
 
-12'415
+12'558.--
 
 § 2
 Teuerung
@@ -49,5 +49,5 @@ Fussnoten:
 Amtsblatt 2005, S. 1279
 1) In Kraft getreten am 1. November 2005 (Amtsblatt 2005, S. 1278).
 2) Amtsblatt 2005, S. 1279.
-3) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft getreten am 1. Januar
-2006 (Amtsblatt 2005, S. 1776).
+3) Fassung gemäss RRB vom 19. Dezember 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1800).
