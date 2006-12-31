@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/33_33_33"
 title: "Ordonnance du 3 décembre 1973 sur les droits de timbre (OT)"
 short: "OT"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20060701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les droits de timbre
 641.101
 
 (OT)
-du 3 décembre 1973 (Etat le 20 juin 2006)
+du 3 décembre 1973 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 22, let. a, et 54 de la loi fédérale du 27 juin 1973
@@ -31,11 +31,16 @@ Art. 1
 
 Administration fédérale des contributions
 
-L’Administration fédérale des contributions arrête les instructions générales et prend
-les décisions particulières qu’exige la perception des droits de timbre; elle fixe la
-forme et le contenu des formules pour la déclaration de la qualité de contribuable,
+1 L’Administration
+
+fédérale des contributions arrête les instructions générales et
+prend les décisions particulières qu’exige la perception des droits de timbre; elle fixe
+la forme et le contenu des formules pour la déclaration de la qualité de contribuable,
 ainsi que pour les relevés, déclarations d’impôt, registres et questionnaires.
-Art. 23
+
+2 Elle a qualité pour recourir devant le Tribunal fédéral.3
+
+Art. 24
 
 Comptabilité du contribuable
 
@@ -45,16 +50,13 @@ constater et de prouver avec certitude, sans trop de difficultés, les faits dé
 pour l’assujettissement fiscal et la fixation des droits. Le commerçant de titres, qui
 n’est pas astreint à tenir une comptabilité en vertu du droit des obligations, doit
 appliquer par analogie les dispositions de l’ordonnance du 24 avril 2002 concernant
-la tenue et la conservation des livres de comptes4 pour tenir leur registre du droit de
+la tenue et la conservation des livres de comptes5 pour tenir leur registre du droit de
 timbre de négociation.
 2 Si le contribuable tient et conserve sa comptabilité par des moyens électroniques
 
 ou par des moyens analogues, la consultation de toutes les opérations et sommes
 essentielles du point de vue fiscal, depuis la pièce comptable originale jusqu’aux
 comptes annuels et relevés d’impôt, doit être garantie.
-3 La comptabilité doit être conservée avec soin et ordre et tenue à l’abri des effets
-
-dommageables. L’Administration fédérale des contributions doit pouvoir la consulter et la contrôler dans un délai convenable.
 
 RO 1974 33
 1
@@ -62,9 +64,13 @@ RS 641.10
 2
 Nouvelle teneur selon le ch. I de l’O du 9 mars 1998 (RO 1998 961).
 3
+Introduit par le ch. II 44 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+4
 Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
 (RO 2006 2349).
-4
+5
 RS 221.431
 
 1
@@ -73,6 +79,9 @@ RS 221.431
 
 Impôts
 
+3 La comptabilité doit être conservée avec soin et ordre et tenue à l’abri des effets
+
+dommageables. L’Administration fédérale des contributions doit pouvoir la consulter et la contrôler dans un délai convenable.
 4 Le contribuable mettra gratuitement à la disposition de l’Administration fédérale
 
 des contributions le personnel, les appareils et les instruments auxiliaires en tant
@@ -118,6 +127,13 @@ créance et à assurer son recouvrement.
 
 servation des actes de défaut de biens et pour l’exécution d’une créance constatée
 par un acte de défaut de biens.
+
+2
+
+641.101
+
+OT
+
 Art. 6
 
 Constitution de sûretés
@@ -125,23 +141,11 @@ Constitution de sûretés
 1 Les sûretés demandées selon l’art. 43 de la loi doivent être constituées par des
 
 gages, des cautionnements, des garanties ou des assurances de cautionnement, conformément à l’ordonnance du 21 juin 1957 sur la constitution de sûretés en faveur de
-la Confédération5.
-5
-
-2
-
-[RO 1957 509, 1975 2373 art. 19 al. 1 let. b. RO 1986 154 art. 51 ch. 3]. Voir
-actuellement l’art. 49 de l’O du 5 avril 2006 sur les finances de la Confédération
-(RS 611.01).
-
-641.101
-
-OT
-
+la Confédération6.
 2 Les sûretés fournies sont libérées dès que les droits, intérêts et frais qu’elles garan-
 
 tissent ont été payés ou que la cause de la garantie a disparu.
-3 ...6
+3 ...7
 
 Art. 7
 
@@ -154,7 +158,7 @@ l’Administration fédérale des contributions a informé le bureau cantonal du
 du commerce que les droits de timbre dus ont été payés.
 2 L’al. 1 est applicable à la radiation d’une autre entreprise au sens de l’art. 10 de
 
-l’ordonnance du 7 juin 1937 sur le registre du commerce7, si l’Administration fédérale des contributions a informé le bureau cantonal du registre du commerce que
+l’ordonnance du 7 juin 1937 sur le registre du commerce8, si l’Administration fédérale des contributions a informé le bureau cantonal du registre du commerce que
 l’entreprise est devenue contribuable en vertu de la loi fédérale sur les droits de timbre.
 Art. 8
 
@@ -179,10 +183,14 @@ de laquelle le paiement a été effectué.
 cables par analogie; la demande est rejeté lorsque le requérant ne satisfait pas à ses
 obligations de donner des renseignements et que le droit à la restitution ne peut être
 déterminé sans les renseignements requis par l’Administration fédérale des contributions.
-
 6
-7
 
+7
+8
+
+[RO 1957 509, 1975 2373 art. 19 al. 1 let. b. RO 1986 154 art. 51 ch. 3]. Voir
+actuellement l’art. 49 de l’O du 5 avril 2006 sur les finances de la Confédération
+(RS 611.01).
 Abrogé par le ch. 13 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
 procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
 RS 221.411
@@ -198,7 +206,7 @@ Impôts
 
 Droit de timbre d’émission
 Droit sur les actions, sur les bons de participation et sur
-les parts sociales de sociétés à responsabilité limitée8
+les parts sociales de sociétés à responsabilité limitée9
 
 Art. 9
 
@@ -213,28 +221,28 @@ dans les trente jours après l’inscription, selon un relevé établi sur formu
 Pour les droits de participation qui sont émis dans le cadre d’une augmentation
 conditionnelle du capital, le droit doit être payé dans les trente jours après
 l’expiration du trimestre durant lequel les droits de participation ont été émis, selon
-un relevé établi sur formule officielle.9
+un relevé établi sur formule officielle.10
 2 Le relevé doit être accompagné de l’acte authentique relatif à la création ou à
 
 l’augmentation du capital, d’un exemplaire signé des statuts ou du procès-verbal de
 l’assemblée générale ayant décidé la modification des statuts, de la décision du conseil d’administration relative à l’augmentation autorisée du capital, du prospectus
 d’émission et, en cas d’apports en nature, du contrat d’apport, du bilan d’entrée et
 d’une déclaration sur formule officielle concernant la valeur vénale des apports,
-ainsi que de l’attestation de vérification du réviseur.10
-3 ...11
+ainsi que de l’attestation de vérification du réviseur.11
+3 ...12
 4 Toute société anonyme, société en commandite par actions ou société à responsabi-
 
 lité limitée suisse est tenue de remettre spontanément à l’Administration fédérale des
 contributions, dans les trente jours qui suivent l’approbation du compte annuel, le
 rapport de gestion ou une copie signée du compte annuel (bilan et compte de pertes
 et profits).
-5 ...12
+5 ...13
 
-8
 9
 10
 11
 12
+13
 
 4
 
@@ -280,7 +288,7 @@ Droit sur les bons de jouissance de sociétés anonymes,
 sociétés en commandite par actions et sociétés à
 responsabilité limitée
 
-Art. 1113
+Art. 1114
 1 Toute société anonyme, société en commandite par actions ou société à responsabi-
 
 lité limitée suisse qui décide la création de bons de jouissance est tenue d’adresser
@@ -304,7 +312,7 @@ de chaque trimestre de l’exercice pour les bons de jouissance qui ont été
 
 jouissance, et du prospectus d’émission.
 
-13
+14
 
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
 (RO 1993 228).
@@ -346,7 +354,7 @@ taxation est notifiée par une décision au sens de l’art. 38 de la loi.
 cation de la taxation.
 
 24 ...
-Art. 13 à 1514
+Art. 13 à 1515
 
 25
 
@@ -358,12 +366,12 @@ Exonération
 
 1 La demande d’exonération selon l’art. 6, al. 1, let. a, c, d, f et g, de la loi doit être
 
-adressée à l’Administration fédérale des contributions.15 Elle doit indiquer les motifs
+adressée à l’Administration fédérale des contributions.16 Elle doit indiquer les motifs
 et les moyens de preuve; les pièces invoquées comme moyens de preuve seront
 jointes à la demande.
 
-14
 15
+16
 
 6
 
@@ -394,11 +402,10 @@ les actionnaires ou associés, ainsi que leurs créances converties en droits de
 
 gnements et pièces justificatives nécessaires sur tous les faits qui pourraient être
 importants pour le sursis ou la remise; si le requérant ne satisfait pas à cette obligation, la demande est rejetée.
-3 Les décisions sur réclamation de l’Administration fédérale des contributions con-
+3 Le recours contre les décisions sur réclamation de l’Administration fédérale des
 
-cernant le sursis à la perception ou la remise de droits de timbre peuvent être attaquées, conformément aux art. 44 ss de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative16, dans les trente jours à compter de la notification, par la
-voie du recours au Département fédéral des finances17.
+contributions concernant le sursis à la perception ou la remise des droits de timbre
+est régi par les dispositions générales de la procédure fédérale.17
 
 2618
 
@@ -417,16 +424,18 @@ du titre pour la durée totale de celui-ci.
 remboursement partiel du droit, pour les années non encore commencées de la durée
 de l’obligation, que si celle-ci, en vertu d’un droit d’option accordé lors de son émission, est convertie en nouveaux droits de participation qui, selon l’art. 5, al. 1, let. a,
 de la loi, sont soumis au droit d’émission.
+3 Est considérée comme durée maximale (art. 9a, let. a et b, de la loi) la période
 
-16
+allant du jour de la libération jusque et y compris au jour où échoit l’obligation du
+débiteur envers le créancier. Pour les titres dont la durée contractuelle n’est pas
+
 17
 
 18
 
-RS 172.021
-Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l’adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié).
+Nouvelle teneur selon le ch. II 44 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 Introduit par le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
 (RO 1993 228).
 
@@ -436,10 +445,6 @@ Introduit par le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 
 
 Impôts
 
-3 Est considérée comme durée maximale (art. 9a, let. a et b, de la loi) la période
-
-allant du jour de la libération jusque et y compris au jour où échoit l’obligation du
-débiteur envers le créancier. Pour les titres dont la durée contractuelle n’est pas
 fixée, les dix années suivant la date de l’émission sont considérées comme durée
 maximale; si le titre n’est pas remboursé durant cette période, une nouvelle durée
 maximale commence pour laquelle un droit est de nouveau dû.
@@ -489,7 +494,9 @@ vité commerciale.
 2 Les sociétés, les institutions de prévoyance professionnelle et de prévoyance liée
 
 ainsi que les pouvoirs publics mentionnés à l’art. 13, al. 3, let. d et f de la loi sont
-assujettis au droit six mois après l’expiration de l’exercice au cours duquel les condi19
+assujettis au droit six mois après l’expiration de l’exercice au cours duquel les condi
+
+19
 
 8
 
