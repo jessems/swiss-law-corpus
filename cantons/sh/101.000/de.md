@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "101.000"
 title: "Verfassung des Kantons Schaffhausen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/71224/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14100"
 format: "pdf"
 ---
@@ -54,8 +54,8 @@ Verantwortung und Pflichten
 3 Sie erfüllt die Pflichten, die ihr durch Verfassung und Gesetz übertragen werden.
 
 Art. 7
-Rechtsstaatlich- keit, Treu und Glauben
 
+Rechtsstaatlich- keit, Treu und Glauben
 1 Staatliches Handeln muss auf einem Rechtssatz beruhen, im öffentlichen Interesse liegen und
 
 verhältnismässig sein.
@@ -102,8 +102,8 @@ a) die persönliche Freiheit
 b) der Schutz der Privatsphäre
 c) das Recht auf Ehe und Familie oder auf eine andere Form des Zusammenlebens
 d) die Glaubens- und Gewissensfreiheit
-e) die Meinungs-, Informations- und Medienfreiheit
 
+e) die Meinungs-, Informations- und Medienfreiheit
 f) die Freiheit von Unterricht, Lehre und Forschung
 g) die Freiheit des künstlerischen Ausdrucks
 h) die Vereinigungs-, Versammlungs- und Koalitionsfreiheit
@@ -150,7 +150,6 @@ Verfahrens- garantien
 1 Jede Person hat in Verfahren vor Gerichts- und Verwaltungsinstanzen Anspruch auf gleiche und gerechte
 
 Behandlung und auf Beurteilung innert angemessener Frist.
-
 2 Personen, die nicht über die erforderlichen Mittel verfügen, haben Anspruch auf unentgeltliche
 
 Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint. Soweit es zur Wahrung ihrer Rechte
@@ -194,6 +193,7 @@ f) Kinder und Jugendliche sowie Personen im erwerbsfähigen Alter sich nach ihre
 aus- und weiterbilden können
 g) Kinder und Jugendliche in ihrer Entwicklung zu selbständigen und sozial verantwortlichen Personen
 gefördert und in ihrer sozialen, kulturellen und politischen Integration unterstützt werden.
+
 2 Kanton und Gemeinden setzen sich dafür ein, dass jede Person gegen die wirtschaftlichen Folgen von
 
 Alter, Invalidität, Krankheit, Unfall, Arbeitslosigkeit, Mutterschaft, Verwaisung und Verwitwung gesichert
@@ -244,6 +244,7 @@ der Wohnbevölkerung auf die Wahlkreise verteilt. Jedem Wahlkreis wird mindesten
 
 Art. 26
 Abberufung
+
 1 1'000 Stimmberechtigte können die Gesamterneuerung des Kantonsrates oder des Regierungsrates
 
 verlangen. Das Gesetz regelt das Verfahren.
@@ -289,8 +290,8 @@ Volksabstimmung oder stellt ihr einen Gegenvorschlag gegenüber.
 
 eine Vorlage im Sinne der Initiative aus.
 Art. 30
-Gegenvorschlag
 
+Gegenvorschlag
 1 Der Kantonsrat kann sowohl einem ausgearbeiteten Entwurf als auch einer Vorlage, die er aufgrund einer
 
 allgemeinen Anregung ausgearbeitet hat, einen Gegenvorschlag gegenüberstellen.
@@ -333,6 +334,7 @@ h) weitere Beschlüsse des Kantonsrates, wenn das Gesetz es vorschreibt
 i) Beschlüsse, welche der Kantonsrat von sich aus zur Abstimmung bringen will.
 Art. 33
 Fakultative Volksabstim- mung
+
 1 Die Stimmberechtigten können verlangen, dass der Volksabstimmung unterstellt werden
 
 a) Gesetze, denen mindestens 4/5 der anwesenden Mitglieder des Kantonsrates zugestimmt haben
@@ -386,7 +388,6 @@ Grundsätze
 
 Art. 38
 Gesetzmässig- keitsgrundsatz
-
 1 Wer öffentliche Aufgaben wahrnimmt, ist an die Verfassung, das übergeordnete Recht und die gestützt
 
 darauf erlassenen Vorschriften gebunden.
@@ -427,13 +428,12 @@ Angehörige der kantonalen Verwaltung, die dem Regierungsrat oder einem seiner M
 unterstellt sind, können auch nicht im Kantonsrat Einsitz nehmen.
 3 Das Gesetz kann für einzelne Behörden weitere Unvereinbarkeiten festlegen.
 
-Art. 43
+Art. 43 5)
 Persönliche Unvereinbarkeit
 
 Der gleichen Behörde dürfen mit Ausnahme des Kantonsrates, der Gemeindeparlamente und des
-Verfassungsrates nicht gleichzeitig angehören: Ehepaare, Konkubinatspaare, Eltern und Kinder,
-Geschwister.
-
+Verfassungsrates nicht gleichzeitig angehören: Ehepaare, Paare in eingetragener Partnerschaft,
+Konkubinatspaare, Eltern und Kinder, Geschwister.
 Art. 44
 Verpflichtung auf Verfassung und Gesetz
 
@@ -476,13 +476,13 @@ Organe in Ausübung amtlicher Tätigkeit widerrechtlich verursachen.
 3 Das Gesetz regelt die Haftung der Behördenmitglieder sowie der Arbeitnehmerinnen und Arbeitnehmer
 
 gegenüber dem Kanton und den anderen Trägern öffentlicher Aufgaben.
+
 4.2
 
 Aufgabenübertragung
 
 Art. 49
 Aufgabenübertragung zwischen Behörden
-
 1 Rechtsetzungs- und Ausgabenbefugnisse des Volkes können dem Kantonsrat oder dem Regierungsrat
 
 übertragen werden, sofern sich die Übertragung auf ein bestimmtes Gebiet beschränkt und das Gesetz ihren
@@ -524,11 +524,11 @@ Kantonsrat
 Art. 52
 Stellung, Zusammen- setzung
 1 Der aus 80 Mitgliedern bestehende Kantonsrat übt unter Vorbehalt der Volksrechte die oberste Gewalt aus.
+
 2 Er ist die gesetzgebende Behörde und übt die Oberaufsicht über die staatlichen Organe des Kantons aus.
 3 Durch Verfassung und Gesetz können ihm wichtige Verwaltungsentscheide übertragen werden.
 
 Art. 53
-
 Rechtsetzung
 1 Der Kantonsrat erlässt unter Vorbehalt der Rechte des Volkes die kantonalen Gesetze.
 2 Für ausführende Bestimmungen kann er Dekrete erlassen, soweit die Verfassung oder das Gesetz ihn
@@ -566,6 +566,7 @@ d) Ausgaben, soweit sie nicht in die Kompetenz des Regierungsrates fallen, unter
 und 33.
 Art. 57
 Weitere Befugnisse und Aufgaben
+
 1 Der Kantonsrat
 
 a) beschliesst über die Gegenstände, die der Volksabstimmung unterliegen, ausser dem Begehren auf
@@ -614,13 +615,13 @@ die oberste leitende und vollziehende Behörde des Kantons.
 2 Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
 
 Art. 61
+
 Unvereinbarkeit
 
 Die Mitglieder des Regierungsrates dürfen keine bezahlte private Tätigkeit ausüben. In
 Erwerbsunternehmen können sie nur in Vertretung des Kantons tätig sein.
 Art. 62
 Stellung im Kantonsrat
-
 1 Der Regierungsrat hat das Recht, dem Kantonsrat Anträge zu stellen.
 2 Seine Mitglieder nehmen in der Regel an den Sitzungen des Kantonsrates mit beratender Stimme teil.
 
@@ -661,11 +662,11 @@ oder zu deren Abschluss ihn das Gesetz ermächtigt.
 Art. 66
 Finanzbefugnisse
 1 Der Regierungsrat verwaltet das Kantonsvermögen.
+
 2 Er verabschiedet Voranschlag und Kantonsrechnung zuhanden des Kantonsrates.
 3 Er beschliesst über
 
 a) neue einmalige Ausgaben bis 100'000 Franken und neue jährlich wiederkehrende Ausgaben bis 20'000
-
 Franken
 b) Verfügungsgeschäfte über Liegenschaften des Finanzvermögens bis 1 Mio. Franken.
 4 Er nimmt die erforderlichen Darlehen und Anleihen auf.
@@ -707,7 +708,6 @@ Kantonsrat sicher.
 3 Das Gesetz kann vorsehen, dass bestimmte Aufgaben der kantonalen Verwaltung auf regionaler Ebene
 
 oder durch besondere Kommissionen oder selbständige Organisationen erfüllt werden.
-
 Art. 70
 Übertragung von Entscheidungsbefugnissen
 1 Der Regierungsrat kann seine Entscheidungsbefugnisse auf andere Organe übertragen, wenn ihn das
@@ -795,7 +795,7 @@ Gesetzgebung sowie Zuständigkeitskonflikte zwischen Verwaltungs- und Rechtspfle
 das Gesetz seiner Aufsicht unterstellt. 4)
 4 Soweit gesetzliche Vorschriften fehlen oder eine gesetzliche Ermächtigung besteht, erlässt das Obergericht
 
-die notwendigen Verordnungen zur Ausübung der richterlichen Tätigkeit. 4)
+die notwendigen Verordnungen zur Ausübung der richterlichen Tätigkeit 4)
 5
 
 Öffentliche Aufgaben
@@ -806,10 +806,10 @@ Allgemeines
 
 Art. 79
 Grundsätze
+
 1 Der Kanton orientiert sich bei der Erfüllung seiner Aufgaben an den Bedürfnissen und am Wohlergehen
 
 aller.
-
 2 Der Kanton erfüllt eine Aufgabe nur
 
 a) wenn das private Angebot nicht ausreicht oder
@@ -856,10 +856,10 @@ Verkehr
 1 Kanton und Gemeinden sorgen für eine sichere, zweckmässige und umweltschonende Verkehrsordnung
 
 für alle am Verkehr Teilnehmenden.
+
 2 Sie setzen sich für eine möglichst umweltverträgliche Bewältigung des Verkehrsaufkommens ein und
 
 fördern das Umsteigen auf umweltfreundliche Verkehrsmittel.
-
 Art. 84
 Wasser, Energie, Entsorgung
 1 Kanton und Gemeinden stellen die Wasserversorgung sicher und treffen Massnahmen für eine
@@ -907,9 +907,9 @@ Ziele
 
 Erziehung und Bildung haben zum Ziel, die Entwicklung zu selbstverantwortlichen Persönlichkeiten, den
 Willen zur sozialen Gerechtigkeit und die Verantwortung für die Umwelt zu fördern.
+
 Art. 89
 Auftrag
-
 1 Kanton und Gemeinden sorgen für ein umfassendes Bildungsangebot, das allen im Kanton Wohnenden
 
 zugänglich ist, und sichern den Zugang zu weiterführenden Schulen.
@@ -960,7 +960,6 @@ Kantonalbank
 Der Kanton kann im Interesse der regionalen Volkswirtschaft eine Bank führen oder sich an einer solchen
 beteiligen.
 Art. 95
-
 Regalrechte
 1 Der Kanton hält die Regalrechte gemäss Gesetz.
 2 Er kann die Nutzungsrechte Gemeinden oder Privaten übertragen.
@@ -1002,6 +1001,7 @@ wirtschaftlichen Leistungsfähigkeit der Steuerpflichtigen zu beachten.
 2 Die Steuern sind so zu bemessen, dass die gesamte Belastung der steuerpflichtigen Personen nach sozialen
 
 Grundsätzen tragbar ist, die Leistungsfähigkeit der Wirtschaft nicht überfordert, der Wille zur Einkommensund Vermögenserzielung nicht geschwächt und die Selbstvorsorge gefördert werden.
+
 Art. 100
 Finanzausgleich
 1 Der Kanton fördert mit dem Finanzausgleich die Entwicklung zu leistungsfähigen Gemeinden und erstrebt
@@ -1051,9 +1051,9 @@ Gemeinde- autonomie
 Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich selbst zu organisieren, ihre
 Behörden zu wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen, die erforderlichen Abgaben zu
 erheben und ihre öffentlichen Sachen selbständig zu verwalten.
+
 Art. 106
 Zusammenarbeit zwischen den Gemeinden
-
 1 Der Kanton fördert die Zusammenarbeit zwischen den Gemeinden. Er kann sich an der Zusammenarbeit
 
 beteiligen. Er unterstützt die Interessen der Gemeinden über die Kantonsgrenzen hinweg.
@@ -1103,8 +1103,8 @@ Mitgliedschaft
 
 Art. 111
 Kirchgemeinden
-1 Die anerkannten Kirchen können sich in Kirchgemeinden mit eigener Rechtspersönlichkeit gliedern.
 
+1 Die anerkannten Kirchen können sich in Kirchgemeinden mit eigener Rechtspersönlichkeit gliedern.
 2 Sie regeln in ihrem Organisationsstatut die Aufsicht über die Kirchgemeinden und deren Finanzhaushalt
 
 sowie die Wahl ihrer Geistlichen.
@@ -1154,8 +1154,8 @@ dahin.
 Übergangs- und Schlussbestimmungen
 
 Art. 117
-In-Kraft-Treten
 
+In-Kraft-Treten
 1 Die Kantonsverfassung wird auf einen vom Kantonsrat festgesetzten Zeitpunkt in Kraft gesetzt 1).
 2 Auf diesen Zeitpunkt wird die Verfassung des Kantons Schaffhausen vom 24. März 1876 aufgehoben 2).
 
@@ -1196,8 +1196,7 @@ eingereicht werden, wandelt der Kantonsrat in Vorlagen zur Teilrevision der neue
 Art. 123
 Veröffentlichung
 
-Die Verfassung ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung
-aufzunehmen.
+Die Verfassung ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Von der Bundesversammlung genehmigt am 15. September 2003 (Ständerat) und 24. September 2003
 (Nationalrat)
@@ -1215,3 +1214,7 @@ vorläufig in Kraft (Amtsblatt 2002, S. 1974).
 4) Fassung gemäss KRB vom 17. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1798, S. 1824); von der Bundesversammlung genehmigt
 am 5. Oktober 2005 (Ständerat) und 6. Oktober 2005 (Nationalrat).
+
+5) Eingefügt gemäss KRB vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 1547, S. 1549); von der Bundesversammlung genehmigt
+am 3. März 2008 (Ständerat) und 6. März 2008 (Nationalrat).
