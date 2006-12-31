@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "220.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "it"
-version: "1999-10-05"
-source: "https://www.lexfind.ch/tolv/48660/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48664/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9186"
 format: "pdf"
 ---
@@ -419,9 +419,10 @@ a) quale autorità di vigilanza
 2 L'autorità di vigilanza si procura le necessarie prese di posizione e appura la fattispecie d'ufficio.
 3 Non ha luogo una comparsa delle parti.
 
-4 Per il resto sono applicabili per analogia le disposizioni sulla procedura cantonale nelle pratiche amministrative 31
+4
 
-giusta gli articoli 3 sgg. LPAC.
+31 Per il resto sono applicabili per analogia le disposizioni sulla procedura cantonale nelle pratiche amministrative.
+
 Art.
 
 23
@@ -434,9 +435,10 @@ b) quale autorità disciplinare
 
 un dibattimento.
 4 La decisione disciplinare viene comunicata per iscritto indicando la fattispecie ed i considerandi essenziali.
-5 Per il resto sono applicabili per analogia le disposizioni sulla procedura cantonale nelle pratiche amministrative 32
+5
 
-giusta gli articoli 3 sgg. LPAC.
+32 Per il resto sono applicabili per analogia le disposizioni sulla procedura cantonale nelle pratiche amministrative.
+
 Art.
 
 24
@@ -454,7 +456,7 @@ d) quale autorità di ricorso
 1 A meno di disposizioni di altro tenore, il ricorso contro le decisioni delle autorità giudiziarie deve essere presentato
 
 entro dieci giorni dinanzi alla Commissione del Tribunale cantonale. Nell'atto di ricorso va indicato con breve motivazione
-quali sono i punti impugnati e quali le modifiche proposte,
+quali sono i punti impugnati e quali le modifiche proposte.
 2 Nuovi fatti e mezzi di prova sono ammessi, nella misura in cui il diritto federale non disponga diversamente.
 3 La presidente o il presidente del Tribunale cantonale non entra nel merito di ricorsi tardivi o manifestamente infondati
 
@@ -510,7 +512,6 @@ Stabilimento di deposito
 
 Lo stabilimento di deposito giusta gli articoli 9 e 24 della legge federale 37 e la Banca Cantonale Grigione con le sue
 agenzie. Il Governo può stabilire altri stabilimenti di deposito.
-
 Art.
 
 29
@@ -532,7 +533,7 @@ diritto cantonale pubblico è l'ufficiale ordinario delle esecuzioni.
 l'ufficio esecuzioni competente.
 3 Se vengono presentate domande di pignoramento contro dei comuni, l'ufficio esecuzioni deve informare l'Ispettorato
 
-cantonale dei comuni.
+cantonale dei comuni 40 .
 Art.
 
 31
@@ -550,7 +551,7 @@ Custodia degli atti
 1 Gli uffici esecuzioni e fallimenti sono tenuti ad archiviare regolarmente gli atti che non servono più.
 2
 
-40 I circoli e i distretti a tal fine devono mettere a disposizione dei locali idonei.
+41 I circoli e i distretti a tal fine devono mettere a disposizione dei locali idonei.
 
 VI.
 
@@ -565,12 +566,12 @@ Abrogazioni
 Sono abrogati i seguenti atti legislativi emanati dal Gran Consiglio:
 1.
 
-L'ordinanza esecutiva della legge federale sull'esecuzione e sul fallimento del 23 novembre 1954 41 ,
+L'ordinanza esecutiva della legge federale sull'esecuzione e sul fallimento del 23 novembre 1954 42 ,
 
 2.
 
 Le disposizioni di attuazione dell'articolo 4 della legge federale del 4 dicembre 1947 sull'esecuzione per debiti
-contro i comuni e altre corporazioni del diritto pubblico cantonale del 23 maggio 1959 42 .
+contro i comuni e altre corporazioni del diritto pubblico cantonale del 23 maggio 1959 43 .
 
 Art.
 
@@ -609,8 +610,8 @@ Art.
 
 Entrata in vigore
 
-Il Governo stabilisce la data dell'entrata in vigore 43 della presente ordinanza dopo l'approvazione da parte della
-Confederazione. 44
+Il Governo stabilisce la data dell'entrata in vigore 44 della presente ordinanza dopo l'approvazione da parte della
+Confederazione. 45
 Note finali
 1
 
@@ -734,11 +735,13 @@ CSC 320.000
 
 31
 
-CSC 370.500
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5016; entrato in vigore il 1° gen. 2007
 
 32
 
-CSC 370.500
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5016; entrato in vigore il 1° gen. 2007
 
 33
 
@@ -770,20 +773,24 @@ RS 281.1
 
 40
 
-Testo giusta DGC del 5 ott. 1999; vedo nota all'art. 1
+Ora Ufficio per i comuni
 
 41
 
-PDG 409, AGS 1975, 875; AGS 1978, 381; AGS 1985, 1573
+Testo giusta DGC del 5 ott. 1999; vedo nota all'art. 1
 
 42
 
-PDG 414
+PDG 409, AGS 1975, 875; AGS 1978, 381; AGS 1985, 1573
 
 43
 
-Entrata in vigore al 1o gen. 1997 con DG del 25 nov. 1996
+PDG 414
 
 44
+
+Entrata in vigore al 1o gen. 1997 con DG del 25 nov. 1996
+
+45
 
 Approvata dal DFGP in data 19 nov. 1996
