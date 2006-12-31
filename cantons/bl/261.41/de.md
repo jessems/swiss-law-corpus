@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "261.41"
 title: "Verordnung über den Straf- und Massnahmevollzug"
 lang: "de"
-version: "2002-02-01"
-source: "https://www.lexfind.ch/tolv/10335/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/10337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2804"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ Personen, für welche der Kanton Basel-Landschaft Vollzugskanton ist oder deren
 Vollzug von anderen Kantonen übernommen wurden sowie an Personen, welche
 von einem anderen Kanton in eine Anstalt des Kantons Basel-Landschaft eingewiesen werden.
 2
-Vorbehalten bleiben die Bestimmungen über die Arbeitserziehungsanstalt
-Arxhof2 .
+Vorbehalten bleiben die Bestimmungen über das Massnahmezentrum für junge
+Erwachsene Arxhof.2
 
 1
 
@@ -86,11 +86,11 @@ Die zu unbedingten Freiheitsstrafen Verurteilten werden unter Vorbehalt von
 4
 
 GS 18.592, SGS 241
-Heute: Verordnung vom 3.12.1973 über die Arbeitserziehungsanstalt Arxhof, GS 25.314, SGS 266.1.
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
 GS 27.672, SGS 242
 Vergleiche Berichtigung vom 4. November 1991 (GS 30.695).
 
-69 - 1.9.2002
+78 - 1.1.2007
 
 B.
 
@@ -159,7 +159,7 @@ vorbehältlich besonderer Auflagen im Einzelfall sowie Absatz 2 in der Verfü-
 
 GS 29.677, SGS 175
 
-69 - 1.9.2002
+78 - 1.1.2007
 
 261.41
 
@@ -284,7 +284,7 @@ Fassung vom 22. Oktober 1996 (GS 32.591), in Kraft seit 15.November 1996.
 Fassung vom 22. Oktober 1996 (GS 32.591), in Kraft seit 15.November 1996.
 Ergänzung vom 22. Oktober 1996 (GS 32.591), in Kraft seit 15.November 1996.
 
-69 - 1.9.2002
+78 - 1.1.2007
 
 261.41
 
