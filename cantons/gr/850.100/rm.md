@@ -1,472 +1,331 @@
 ---
 jurisdiction: "GR"
 number: "850.100"
-title: "Verordnung über die amtlichen Schätzungen"
+title: "Gesetz über die amtlichen Schätzungen"
 lang: "rm"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/41044/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41054/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7872"
 format: "pdf"
 ---
 
-850.100 Ordinaziun davart las stimaziuns uffizialas
-relaschada dal cussegl grond ils 6 d'october 1999 1
+850.100
+
+Lescha davart las stimaziuns uffizialas (LSU)
+dals 30 d'avust 2006
+Il cussegl grond dal chantun Grischun 1),
+sa basond sin l'art. 31 da la constituziun chantunala 2),
+suenter avair gì invista da la missiva da la regenza dals 30 da matg
+2006 3),
+concluda:
+
 I.
 
-Objects da stimaziun
+Disposiziuns generalas
 
-Art.
+Art. 1
+1
+Questa lescha regla la realisaziun da stimaziuns uffizialas en il chantun Object ed
+incumbensas
+Grischun.
+2
+Sco stimaziuns uffizialas valan las valurs da bains immobigliars che vegnan eruidas da las cumissiuns da stimaziun sin dumonda u d'uffizi sco er
+ils dretgs da giudida e las chaussas ch'èn colliads cun quai.
+3
+Sin dumonda po l'uffizi da stimaziun (uffizi) far giudicats da stimaziun.
+Art. 2
+Objects da
+A norma da questa lescha vegnan stimads:
+stimaziun
+4)
+a) ils bains immobigliars en il senn da l'art. 655 CCS ;
+b) ils dretgs parzials d'associaziuns dal dretg chantunal;
+c) ils edifizis che n'èn betg ina part integrala d'in bain immobigliar;
+d) ils objects ed ils indrizs che n'èn betg parts integralas d'in edifizi, ma
+che ston vegnir assicurads ensemen cun l'edifizi;
+e) parts integralas ed accessoris tar stabiliments commerzials ed industrials.
+
+1) PCG 2006/2007, 167
+2) DG 110.100
+3) pagina 347
+4) CS 210
+
+1-7-2008
 
 1
 
-Objects da stimaziun
+850.100
 
-A norma da questa ordinaziun vegnan stimads:
-a)
+Lescha davart las stimaziuns uffizialas
 
-ils bains immobigliars en il senn da l'artitgel 655 CCS 2 ;
+II.
+Organs da
+stimaziun
 
-b)
+Cumpetenzas
 
-ils dretgs parzials da corporaziuns e sumegliants dretgs da giudida dal dretg chantunal;
+Art. 3
+1
+Il chantun vegn dividì en districts da stimaziun.
+2
+Mintga district da stimaziun vegn manà d'ina manadra u d'in manader da
+district.
+3
+Las stimaziuns vegnan fatgas da la cumissiun da stimaziun.
+Art. 4
+1
+La surveglianza suprema da las stimaziuns chantunalas è chaussa da la
+regenza. Ella fixescha ils districts da stimaziun e regla la realisaziun da las
+stimaziuns uffizialas.
+2
+Il departament surveglia la realisaziun da las stimaziuns uffizialas.
+3
+L'uffizi relascha las directivas a las stimadras ed als stimaders e procura
+per lur scolaziun.
+4
+Las vischnancas designeschan las stimadras ed ils stimaders communals
+agriculs e betg agriculs.
 
-c)
-
-ils edifizis che n'èn betg ina part integrala d'in bain immobigliar;
-
-d)
-
-ils utensils ed indrizs che n'èn betg ina part integrala d'in edifizi, ma che ston vegnir assicurads cun l'edifizi;
-
-e)
-
-apparegnientschas ed indrizs tar stabiliments commerzials ed industrials.
-
-Art.
+III.
+Obligaziun da
+stimaziun
 
 2
-
-Egualitad da las schlattainas
-
-Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa ordinaziun sa refereschan a domaduas
-schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa ordinaziun.
-II.
 
 Organisaziun
 
-Art.
+Realisaziun da la stimaziun
+
+Art. 5
+1
+Suttamess a l'obligaziun da stimaziun èn:
+1. edifizis novs;
+2. midadas da construcziun e renovaziuns, sche
+a) l'import che vegn impundì per mintga bain immobigliar inclusiv
+las parts integralas, ils accessoris, ils custs accessoris e las
+atgnas prestaziuns è essenzial u
+b) las midadas vi da l'object existent chaschunan in engrondiment
+dal volumen construì;
+3. midadas d'utilisaziun d'objects agriculs e betg agriculs independentamain da l'import impundì e d'in engrondiment dal volumen construì;
+2
+La regenza po ordinar la dimensiun e las excepziuns d'ina obligaziun da
+stimaziun tar midadas da construcziun e tar renovaziuns.
+3
+Suenter ch'il project è terminà, sto la stimaziun uffiziala vegnir dumandada senza retard en scrit da la proprietaria u dal proprietari tar il district
+da stimaziun ch'è cumpetent per quel lieu.
+4
+Las stimaziuns dals bains immobigliars surbajegiads ston per regla vegnir revedidas mintga 10 onns, e quai vischnanca per vischnanca.
+5
+Tar implants idraulics e tar implants da transport vegnan las stimaziuns
+da la valur da rendita e da la valur commerziala fatgas per mintga unitad
+economica. Ellas ston per regla vegnir revedidas mintga tschintg onns.
+
+1-7-2008
+
+Lescha davart las stimaziuns uffizialas
+
+Art. 6
+Las suandantas valurs ston vegnir stimadas:
+a) la valur da nov;
+b) la valur actuala;
+c) la valur da locaziun;
+d) la valur da rendita;
+e) la valur commerziala.
+
+850.100
+
+Valurs da
+stimaziun
+
+Art. 7
+1
+Metoda da
+Las valurs da stimaziun ston s'orientar al martgà.
+valitaziun
+2
+Per stimar la valur da rendita da bains immobigliars agriculs vala l'instrucziun respectiva da la confederaziun.
+Art. 8
+1
+Tar l'elavuraziun da la stimaziun ston las proprietarias ed ils proprietaris, Obligaziuns e
+da
+en cas da proprietad en condomini l'administraziun, sco er las autoritads dretgs
+cooperar
+cooperar sin dumonda da las cumissiuns da stimaziun.
+2
+Las adressatas ed ils adressats da la stimaziun han il dretg da prender invista da las actas da stimaziun, uschenavant che nagins interess publics
+impurtants u interess privats degns da vegnir protegids na s'opponan.
+3
+Igl è permess da conceder invista da las actas e da dar infurmaziuns a
+terzas persunas, sche quellas pon far valair in interess giustifitgà.
+4
+Sch'ina proprietaria u sch'in proprietari impedescha u renda nunpussaivla
+ina stimaziun uffiziala, sto ella u el surpigliar ils custs che resultan da
+quai.
+Art. 9
+La stimaziun ed il quint da taxas vegnan communitgads a la proprietaria u Communicaziun
+la stimaziun e
+al proprietari – en cas da proprietad en condomini er a l'administraziun – da
+dal quint da taxas
+en furma d'ina disposiziun.
+Art. 10
+Stimadras e stimaders u expertas ed experts ston prender recusaziun, sche: Recusaziun
+a) ellas sezzas u els sezs, conjugalas u conjugals, spusas u spus,
+parentas u parents e quinadas u quinads en lingia ascendenta e
+descendenta u en lingia laterala fin il segund grad u persunas ch'èn
+colliadas cun las stimadras u cun ils stimaders tras partenadi registrà
+u facticamain tras ina communitad da vita èn participads a l'object u a
+la procedura da stimaziun;
+b) igl exista ina relaziun d'interess u da dependenza tranter ellas u els e
+tranter las proprietarias u ils proprietaris;
+
+1-7-2008
 
 3
 
-Organs da stimaziun
+850.100
 
-1 La stimaziun vegn fatga d'ina cumissiun chantunala da stimaziun. Quella consista d'in parsura u d'in stimader
-
-chantunal e mintgamai d'in stimader communal en uffizi accessori.
-2
-
-3 Sch'igl èn avant maun valurs da stimaziun da bains immobigliars cumparegliabels u sch'i sa tracta da bains
-
-immobigliars ch'èn simpels da stimar u da tals che valan pauc, po la stimaziun vegnir fatga d'in commember da la
-cumissiun sulet.
-Art.
-
-4
-
-Districts da stimaziun, surveglianza
-
-1 La regenza divida il chantun en districts da stimaziun ed ha la surveglianza davart las stimaziuns.
-2 L'uffizi da stimaziun procura per l'execuziun da questa ordinaziun.
-
-Art.
-
-5 4
-
-Elecziun
-
-1 L'elecziun dals collavuraturs sa drizza tenor l'ordinaziun dal persunal.
-2 Las suprastanzas communalas elegian – suenter avair consultà l'uffizi da stimaziun – ils stimaders communals agriculs
-
-e na agriculs e lur substituts.
-3 La limita da vegliadetgna dals stimaders en uffizi accessori sa drizza tenor l’ordinaziun chantunala dal persunal.
-
-Art.
-1
-
-6
-
-Cumposiziun
-
-5 Il parsura fixescha la cumpilaziun da las cumissiuns.
-
-2 Per stimaziuns che pretendan enconuschientschas spezialas pon vegnir consultads experts.
-
-III.
-Art.
-
-Realisaziun da la stimaziun
-7
-
-Valur da stimaziun
-
-1 La stimaziun vegn fatga tenor il reglament relaschà da la regenza 6 .
-2 L'uffizi da stimaziun relascha las instrucziuns per ils stimaders e procura per lur scolaziun.
-3 Las suandantas valurs ston vegnir stimadas:
-
-a)
-
-las valurs d'assicuranza dals edifizis;
-
-b)
-
-la valur da rendita;
-
+Lescha davart las stimaziuns uffizialas
 c)
 
-la valur commerziala.
-
-4 Las valurs da stimaziun ston s'orientar al martgà. Per la stimaziun da la valur da rendita da bains immobigliars agriculs
-
-vala mintgamai l'instrucziun da la confederaziun.
-Art.
-1
-
-8
-
-Stimaziun tenor vischnancas, revisiuns
-
-7 Las stimaziuns dals bains immobigliars surbajegiads ston per regla vegnir revedidas tenor vischnancas mintga 10
-
-onns. La regenza fixescha la successiun da questas stimaziuns da revisiun.
-2 Per la stimaziun tenor vischnancas mettan las vischnancas a disposiziun gratuitamain lur meds da planisaziun ed in
-
-local adattà.
-Art.
-
-9
-
-Procedura da stimaziun:
-1. introducziun ed adattaziun
-
-1 Per mintga bain immobigliar surbajegià sto il proprietari – suenter ch'igl è vegnì construì in edifizi sin quel u suenter
-
-midadas essenzialas dumandar en scrit ina stimaziun uffiziala tar la cumissiun da stimaziun cumpetenta.
-2 Sch'il proprietari tralascha da dumandar la stimaziun per ses edifizi entaifer sis mais dapi che las lavurs da
-
-construcziun essenzialas èn finidas, sto il bain immobigliar vegnir stimà d'uffizi u sin dumonda da la vischnanca.
-3 Ils proprietaris, l'institut d'assicuranza d'edifizis e l'autoritad chantunala da taglia pon pretender da tut temp en scrit sin
-
-agens custs ina stimaziun nova dal bain immobigliar tar la cumissiun da stimaziun cumpetenta.
-4 Las stimaziuns pon – suenter midadas da l'object da stimaziun – vegnir adattadas sin dumonda, sche quai è pussaivel
-
-a moda fidada senza far ina stimaziun nova.
-Art.
-
-10
-
-2. preparaziun da la stimaziun
-
-1 La cumissiun da stimaziun procura ils documents necessaris per la stimaziun. Ils proprietaris, ils administraturs tar
-
-proprietad en condomini, l'institut d'assicuranza d'edifizis, las autoritads da taglia, ils registers funsils e las vischnancas
-ston metter a disposiziun gratuitamain quests documents.
-2 Al proprietari sto vegnir communitgà il termin da la stimaziun e la cumposiziun da la cumissiun.
-
-Art.
-
-11 8
-
-3. realisaziun da la stimaziun
-
-1 Tar objects ch'èn vegnids stimads gia pli baud e tar ils quals i n'èn betg vegnidas fatgas midadas essenzialas, na
-
-succeda da princip nagina inspecziun. La regenza regla ils detagls.
-2 En cas d'ina inspecziun sto vegnir dada als stimaders la pussaivladad d'entrar en tut ils locals. Ins sto dar ad els tut las
-
-infurmaziuns necessarias.
-Art.
-
-12
-
-4. communicaziun da la stimaziun
-
-1 Mintga stimaziun sto vegnir communitgada. Ella sto cuntegnair spezialmain las valurs stimadas tenor l'artitgel 7, las
-
-valurs dal terren sco er las valurs da locaziun.
-2 Ella vegn tramessa cun l'indicaziun dals meds legals al proprietari, tar proprietad en condomini er a l'administratur.
-3 Ils retschaviders da la communicaziun da stimaziun han il dretg da prender invista da tut las actas da stimaziun.
-4 Tar stimaziuns singulas ston ils resultats da la stimaziun vegnir communitgads entaifer 20 dis dapi la stimaziun.
-5 Per orientaziun sto vegnir tramess mintgamai in exemplar da la disposiziun da stimaziun a la vischnanca, a l'institut
-
-d'assicuranza d'edifizis, a l'administraziun chantunala da taglia ed al register funsil cumpetent.
-Art.
-
-13
-
-Recusaziun
-
-Ils stimaders ed ils experts prendan recusaziun, sche:
-a)
-
-els sezs, lur conjugals, spus, parents e quinads en lingia ascendenta e descendenta u en lingia laterala fin il
-segund grad en participads;
-
-b)
-
-tranter els ed il proprietari exista ina relaziun d'interess u da dependenza;
-
-c)
-
-i ston vegnir stimads edifizis, ils quals els han construì u transfurmà ils ultims trais onns sco architect u sco
-impressari;
+i ston vegnir stimads objects, ch'ellas u ch'els han construì u transfurmà ils ultims trais onns sco planisadras u sco planisaders respectivamain sco impressarias u sco impressaris;
+autras circumstanzas las u als laschan parair implitgads.
 
 d)
-
-sche autras circumstanzas als laschan parair implitgads.
-
-Art.
-
-14
 
 Secret d'uffizi
 
-1 Davart observaziuns fatgas durant la stimaziun sto vegnir mantegnida discreziun.
-2 A terzas persunas èsi permess da conceder invista da las actas e da dar infurmaziuns, sche quellas pon far valair in
+Ediziun da datas
 
-interess giustifitgà.
-Art.
+Art. 11
+Las persunas d'uffizi ch'èn participadas a la stimaziun èn obligadas a la discreziun.
+Art. 12
 1
+Las indicaziuns ch'èn necessarias per l'execuziun da questa lescha ston
+vegnir messas a disposiziun, sche quai vegn dumandà da l'uffizi.
+2
+L'institut d'assicuranza d'edifizis 1), l'administraziun chantunala e
+communala da taglia, l'inspecturat dal register funsil ed il register da
+commerzi 2), ils uffizis dal register funsil sco er l'uffizi d'agricultura,
+meglieraziun da structura e mesiraziun 3) dastgan avair access a las datas
+da l'uffizi ch'èn necessarias per ademplir lur incumbensas, e quai cun agid
+d'ina procedura d'invista electronica.
 
-15
-
-Meds legals:
-1. protesta
-
-9 Ils proprietaris e – tar proprietad en condomini – ils administraturs per l'immobiglia entira èn autorisads da far protesta
-
-en scrit cunter la stimaziun e cunter il quint da taxas tar l'uffizi da stimaziun, e quai entaifer 30 dis dapi la
-communicaziun.
-2 ... 10
-
-Art.
-
-16
-
-2. recurs
-
-La decisiun da protesta po vegnir contestada tar la dretgira administrativa cun recurs entaifer 20 dis dapi la
-communicaziun.
 IV.
+Recurs tar la
+direcziun
 
-Indemnisaziuns e taxas
-
-Art.
-
-17
-
-Custs da la stimaziun
-
-1 Ils custs da las stimaziuns uffizialas vegnan cuvrids d'indemnisaziuns e da taxas che vegnan incassadas dals
-
-utilisaders da las valurs da stimaziun e dals proprietaris.
-2 La regenza fixescha las tariffas sin fundament d'in quint integral dals custs en il rom da las disposiziuns dals artitgels
-
-18 fin 20.
-Art.
-
-18
-
-Part dals custs
-
-1 Per far las stimaziuns e per duvrar las valurs da las stimaziuns uffizialas vegnan incassadas las suandantas parts dals
-
-custs:
-a)
-
-da las vischnancas maximalmain 20 raps per mintga 1 000 francs da la valur fiscala da las stimaziuns currentas;
-
-b)
-
-da l’institut d'assicuranza d'edifizis mintg’onn maximalmain 3½ raps per mintga 1 000 francs da la valur
-d'assicuranza da tut ils stabiliments;
-
-c)
-
-da l’administraziun chantunala da taglia maximalmain 20 raps per mintga 1 000francs da la valur fiscala da las
-stimaziuns currentas;
-
-d)
-
-dals auters uffizis chantunals che surpiglian datas ils custs en proporziun cun las expensas per la registraziun ed il
-transferiment.
-
-2 Las parts dals custs che las vischnancas ston pajar vegnan taxadas en la disposiziun da stimaziun cun indicaziun dals
-
-meds legals tenor ils artitgels 15 e 16 e messas a quint periodicamain.
-3 Tar l'institut d'assicuranza d'edifizis e tar ils uffizis chantunals vegnan las parts dals custs messas a quint mintgamai la
-
-fin da l'onn.
-Art.
+Art. 13
 1
-
-19
-
-Taxas:
-1. per stimaziuns
-
-11 Il proprietari u il petent sto pajar las suandantas taxas:
-
-a)
-
-per l'emprima stimaziun da bains immobigliars, inclusiv indrizs, appartegnientschas e parts integralas maximalmain
-1,2 promil da la valur commerziala;
-
-b)
-
-per l’emprima stimaziun da proprietad en condomini, cumproprietad cun urden d’utilisaziun e d’administraziun,
-inclusiv indrizs, appartegnientschas e parts integralas maximalmain 1,3 promil da la valur commerziala, la quala
-vegn incassada a quint dals proprietaris tar l'administraziun da la cuminanza da proprietaris en condomini
-respectivamain tar ils singuls cumproprietaris;
-
-c)
-
-per stimaziuns novas, sch’i n’è vegnì midà nagut vi dal bain immobigliar dapi l'ultima stimaziun maximalmain, 0,7
-promil da la valur commerziala;
-
-d)
-
-per revisiuns e stimaziuns novas, sch’igl èn vegnidas fatgas midadas u renovaziuns vi dal bain immobigliar dapi
-
-l'ultima stimaziun, maximalmain 1,7 promil da la summa impundida;
-e)
-
-per stimaziuns da revisiun e stimaziuns novas, sch'igl è vegnida furmada – dapi l'ultima stimaziun – proprietad en
-condomini u cumproprietad cun urden d’utilisaziun e d’administraziun, maximalmain 0,3 promil da la valur
-commerziala;
-
-f)
-
-per stimaziuns betg suveranas vegn fatga la facturaziun tenor las expensas.
-
-12 La taxa minimala importa en tut ils cas 400 francs per mintga bain immobigliar surbajegià e 100 francs per mintga
-bain immobigliar betg surbajegià.
+Las proprietarias ed ils proprietaris u – en cas da proprietad en condomini – l'administraziun per l'immobiglia entira èn autorisads da far recurs en
+scrit cunter la stimaziun e cunter il quint da taxas tar l'uffizi, e quai entaifer 30 dis dapi la communicaziun.
 2
+Cunter la decisiun da l'uffizi po vegnir fatg recurs tar la dretgira administrativa entaifer 30 dis dapi la communicaziun.
 
-3 Sch'il proprietari ha tralaschà da dumandar ina stimaziun uffiziala tar construcziuns novas u midadas essenzialas tenor
-
-l'artitgel 9, ha el da pajar la taxa correspundenta.
-4 Per stimaziuns tenor l'artitgel 8 da questa ordinaziun na vegnan incassadas naginas taxas dal proprietari.
-
-Art.
-
-20
-
-2. en la procedura da recurs
-
-1 13 Sch'ina stimaziun contestada u in quint da taxas contestà vegn confermà dal tuttafatg u per part en la procedura da
-
-recurs, sto il recurrent pajar ina taxa dal stadi fin 500 francs.
-2 14 Sche las expensas da l'instanza da recurs surpassan considerablamain quest rom da taxas, vegn la taxa dal stadi
-
-calculada tenor la lescha davart la procedura en fatgs administrativs e constituziunals.
-Art.
-
-21
-
-Refusa da la cooperaziun
-
-Sch'in proprietari impedescha u impussibilitescha ina stimaziun, sto el surpigliar ils custs che resultan.
 V.
+Custs da la
+stimaziun
 
-Disposiziuns finalas
+Custs e taxas
 
-Art.
-
-22
-
-Aboliziun dal dretg vertent
-
-Relaschs che cuntrafan a questa ordinaziun vegnan abolids, cunzunt l'ordinaziun davart las stimaziuns uffizialas dals 28
-da matg 1986 15 .
-Art.
-
-23
-
-Entrada en vigur
-
-La regenza fixescha il termin da l'entrada en vigur da questa ordinaziun 16 .
-annotaziun finala
+Art. 14
 1
-
-M dals 16 da favrer 1999, 25; PCG 1999/2000, 464
-
+Ils custs da las stimaziuns uffizialas vegnan cuvrids cun parts dals custs e
+cun taxas che vegnan incassadas da las utilisadras e dals utilisaders da las
+valurs da stimaziun sco er da las proprietarias e dals proprietaris.
 2
+A norma da l'interess fixescha la regenza mintga onn las tariffas per las
+parts dals custs e per las taxas, e quai sin basa d'in quint integral dals
+custs.
 
-CS 210
-
-3
-
-versiun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
+1)
+2)
+3)
 
 4
 
-versiun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
+Meds legals
+
+ussa assicuranza d'edifizis dal Grischun
+correctamain: … a l'inspecturat dal register funsil e register da commerzi
+ussa uffizi d'agricultura e da geoinfurmaziun
+1-7-2008
+
+Lescha davart las stimaziuns uffizialas
+
+850.100
+
+Art. 15
+1
+Per far las stimaziuns e per duvrar las valurs da las stimaziuns uffizialas Parts dals custs
+vegnan incassadas las suandantas parts dals custs:
+a) da las vischnancas maximalmain 20 raps per mintga 1 000 francs da
+la valur fiscala da las stimaziuns currentas;
+b) da l'institut d'assicuranza d'edifizis 1) mintga onn maximalmain 3,5
+raps per mintga 1 000 francs da la valur d'assicuranza da tut ils
+edifizis assicurads;
+c) da l'administraziun chantunala da taglia maximalmain 20 raps per
+mintga 1 000 francs da la valur fiscala da las stimaziuns currentas;
+d) dals auters uffizis chantunals che surpiglian datas ils custs en l'autezza da las expensas proporziunalas per la registraziun e per il transferiment.
+2
+En cas da segundas stimaziuns e da stimaziuns posteriuras d'implants
+idraulics e d'implants da transport importan las parts dals custs da las
+vischnancas e da l'administraziun chantunala da taglia maximalmain 5
+raps per mintga 1 000 francs da la valur fiscala.
+Art. 16
+1
+Il rom per la taxa che sto vegnir pajada da las proprietarias e dals pro- Taxas per
+da
+prietaris u da las petentas e dals petents importa 100 francs fin 20 000 proceduras
+stimaziun
+francs per mintga bain immobigliar.
+2
+Entaifer il rom da las taxas sto la taxa da stimaziun vegnir calculada sco
+suonda:
+a) en cas d'edifizis novs u en cas da novas stimaziuns maximalmain 1,2
+promils da la valur commerziala respectivamain da la valur actuala,
+sch'i ston vegnir stimadas mo la valur da nov e la valur actuala;
+b) en cas da midadas da construcziun ed en cas da renovaziuns maximalmain 1,2 promils da l'import impundì;
+c) en cas d'ina midada en proprietad en condomini u en cumproprietad
+cun urden da giudida e d'administraziun maximalmain 0,3 promils da
+la valur commerziala.
+3
+Per giudicats da stimaziun vegn fatga la facturaziun tenor las expensas.
+
+VI.
+
+Disposiziuns finalas
+
+Art. 17
+1
+Proceduras ch'èn gia instradadas il mument da l'entrada en vigur da que- Dretg transitoric
+sta lescha vegnan manadas a fin tenor il dretg vertent.
+2
+Per decisiuns che vegnan communitgadas suenter che questa lescha è entrada en vigur, sa drizza la procedura tenor il dretg nov.
+1)
+
+ussa assicuranza d'edifizis dal Grischun
+
+1-7-2008
 
 5
 
-versiun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
+850.100
+
+Referendum ed
+entrada en vigur
+
+Lescha davart las stimaziuns uffizialas
+
+Art. 18
+1
+Questa lescha è suttamessa al referendum facultativ.
+2
+La regenza fixescha il termin da l'entrada en vigur 1) da questa lescha.
+
+1) il termin da referendum è scadì ils 13 da december 2006 senza esser vegnì du-
+
+vrà; messa en vigur cun CR dals 19 da december 2006 per il 1.da schaner 2007
 
 6
 
-DG 850.120
-
-7
-
-versiun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
-
-8
-
-versiun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
-
-9
-
-versiun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
-
-10
-
-aboliziun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
-
-11
-
-versiun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
-
-12
-
-versiun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
-
-13
-
-versiun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
-
-14
-
-integraziun tenor CCG dals 27 d'avust 2003; M dals 11 da mars 2003 davart l'examinaziun da las structuras e da las
-prestaziuns per sanar las finanzas dal chantun; PCG 2003/2004, 300; entra en vigur il 1. da schaner 2004
-
-15
-
-CUL 1987, 1765
-
-16
-
-messa en vigur cun CR dals 29 da november 1999 per il 1. da schaner 2000
+1-7-2008
