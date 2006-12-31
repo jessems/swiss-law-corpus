@@ -1,511 +1,602 @@
 ---
 jurisdiction: "BE"
 number: "168.11"
-title: "Gesetz über die Fürsprecher"
+title: "Kantonales Anwaltsgesetz"
 lang: "fr"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/123273/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22190"
 format: "pdf"
 ---
 
 168.11
-6 février 1984
+28 mars 2006
 
 Loi
-sur les avocats (LA)
+sur les avocats et les avocates (LA)
 Le Grand Conseil du canton de Berne,
+vu les articles 14 et 34 de la loi fédérale du 23 juin 2000 sur la libre circulation des avocats (loi sur les
+avocats, LLCA) [RS 935.61],
 sur proposition du Conseil-exécutif,
 arrête:
-I. De la représentation en justice par des avocats
-Article premier
-Notion
-1 Est représentant en justice quiconque représente ou assiste une partie devant les tribunaux ou une
+1. Brevet d’avocat, examen d’avocat et entretien de vérification
+Art. 1
+Octroi du brevet et titre professionnel
+1 La Cour suprême octroie le brevet d’avocat à toute peronne qui a passé avec succès l’examen d’avocat
 
-autorité de justice administrative.
-2 La préparation à titre professionnel de procédures judiciaires pour un mandant est assimilée à une
+et qui remplit les conditions personnelles énoncées à l’article 8, alinéa 1, lettres a et b LLCA.
+2 Le brevet d’avocat autorise son ou sa titulaire à se prévaloir du titre professionnel d’«avocat» ou
 
-représentation en justice.
+«avocate», d’«Anwalt» ou «Anwältin», ou de «Rechtsanwalt» ou «Rechtsanwältin». Le titre de
+«Fürsprecher» ou «Fürsprecherin» est également admis.
 Art. 2
-Exclusivité
-1 Le droit de représenter des tiers devant les tribunaux civils et pénaux de même que devant les autorités
+Admission à l’examen d’avocat
+Est admise à se présenter à l’examen toute personne
+a
 
-de justice administrative revient au titulaire d'un brevet d'avocat bernois ou d'une autorisation de pratiquer
-le barreau dans le canton de Berne.
-2 Demeurent réservées les prescriptions particulières de lois ou décrets autorisant d'autres personnes à
+qui possède une licence ou un diplôme de master en droit délivrés par une université suisse, ou
+un diplôme équivalent délivré par une université de l’un des Etats qui ont conclu avec la Suisse
+un accord de reconnaissance mutuelle des diplômes, et
 
-représenter en justice.
-II. De l'avocat
-Art. 3 [Teneur du 29. 6. 1999]
-1. Brevet d'avocat
-1.1 Octroi du brevet
-La Cour suprême octroie le brevet d'avocat à toute personne qui jouit de l'exercice des droits civils, a une
-bonne réputation, a passé avec succès l'examen bernois d'avocat et est assermentée.
+b
+
+qui a effectué un stage.
+
+Art. 3
+Commission des examens
+1 L’examen d’avocat est organisé par une commission des examens qui décide également de la réussite
+
+de l’examen. Le président ou la présidente statue sur l’admission à l’examen.
+2 Le président ou la présidente, le vice-président ou la vice-présidente et les autres membres de la
+
+commission des examens sont nommés par la Cour suprême.
+3 La procédure devant la commission des examens est régie par les dispositions de la loi du 23 mai 1989
+
+sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
 Art. 4
-1.2 Examens d'avocat
-1 Le Conseil-exécutif édicte un règlement sur les examens d'avocat [Abrogé; actuellement O du 19. 10. 1994
-
-sur l'examen d'avocat; RSB 168.221.1] . Il consulte à cet effet la Cour suprême, le Tribunal administratif
-[Teneur du 17. 9. 1992] , l'Université et l'Association des avocats bernois.
-2 Le règlement d'examen fixe la composition de la commission d'examen et la nomination de ses
-
-membres, et règle la matière et l'organisation de l'examen ainsi que les émoluments.
-Art. 5
-1.3 Assermentation
-1 Lors de la remise du brevet, l'avocat prête devant la Cour suprême le serment suivant: «Je jure
-
-d'observer la Constitution et les lois constitutionnelles de l'Etat, de défendre consciencieusement les
-intérêts qui me sont confiés et de coopérer loyalement à l'administration de la justice, aussi vrai que Dieu
-m'assiste.»
-2 Au lieu du serment, il pourra faire la promesse solennelle suivante: «Je promets sur mon honneur et ma
-
-conscience d'observer la Constitution et les lois constitutionnelles de l'Etat, de défendre
-consciencieusement les intérêts qui me sont confiés et de coopérer loyalement à l'administration de la
-justice.»
-Art. 6
-
-2. Candidat au barreau
-1 Un candidat au barreau peut être autorisé à représenter une partie en justice par l'avocat chez lequel il
-
-accomplit le stage pratique exigé pour l'examen d'avocat.
-2 Pour les représentations d'office, le juge doit donner son accord.
-3 Les actes de procédures du candidat sont assimilés à ceux de l'avocat ayant donné son autorisation.
-4 L'autorisation est donnée par écrit pour chaque audience; elle habilite le candidat à représenter ou à
-
-assister la partie intéressée et à exercer un moyen de recours à l'audience. Elle n'autorise toutefois pas le
-candidat à signer des mémoires ou à déposer un recours écrit.
-5 Si le juge estime la présence de l'avocat nécessaire, il peut l'exiger.
-6 Si le candidat contrevient à ses devoirs professionnels, la Chambre des avocats peut lui retirer le droit de
-
-représenter des tiers en justice.
-Art. 7
-3. Autorisation de pratiquer le barreau
-1 L'autorisation de pratiquer le barreau est délivrée à toute personne jouissant d'une bonne réputation et
-
-de l'exercice des droits civils, qui atteste de ses aptitudes professionnelles par un certificat de capacité
-établi par un autre canton, et qui n'a pas encouru dans son activité antérieure d'avocat de sanctions
-disciplinaires graves ou répétées. Les mesures disciplinaires qui remontent à plus de dix ans ne sont pas
-prises en considération. [Teneur du 29. 6. 1999]
-2 Sur demande, le requérant produira un certificat de l'autorité de surveillance dont il dépendait.
-3 La Cour suprême délivre une autorisation générale et le président de la Cour suprême une autorisation
-
-limitée à une procédure particulière.
-4 Le titulaire d'une autorisation de pratiquer le barreau a les mêmes droits et devoirs que l'avocat bernois,
-
-sous réserve de dispositions contraires de la loi.
-III. Des devoirs de l'avocat
-Art. 8
-Dignité du comportement
-1 L'avocat se montrera digne de la considération et de la confiance qu'exige sa profession.
-2 Il observe les règles du barreau et de la collégialité généralement reconnues.
-
-Art. 9
-Indépendance
-1 L'avocat exerce sa profession en toute indépendance, sous son propre nom et sous sa propre
-
-responsabilité. Il peut constituer un rapport de collaboration avec d'autres avocats.
-2 L'avocat peut tenir une étude commune avec d'autres avocats ou des personnes exerçant une autre
-
-profession. [Teneur du 26. 11. 1997]
-3 Il lui est interdit d'accepter et d'exécuter un mandat lorsqu'il se trouve avec des tiers dans un rapport
-
-juridique qui entrave son indépendance, ou lorsqu'il entre dans un tel rapport après l'acceptation du
-mandat.
-Art. 10
-Loyauté et discrétion
-1 L'avocat doit loyauté et discrétion à son mandant.
-2 Ses employés sont également tenus par le secret professionnel; il doit les y rendre attentifs.
-3 Il doit être en mesure de restituer en tout temps les valeurs qui lui sont confiées.
-4 Le droit de compensation et de rétention est réservé.
-
-Art. 11
-Conscience professionnelle
-1 L'avocat défend les intérêts de son mandant en n'usant que des moyens prévus par la loi, et exerce au
-
-plus près de sa conscience le mandat qui lui est confié.
-2 Il dissuadera son mandant d'engager des procès manifestement dépourvus de chances de succès et
-
-l'incitera à liquider les litiges à l'amiable.
-Art. 12
-Représentation d'office
-1 L'avocat est tenu d'accepter les défenses d'office ou les représentations dans les procédures pour
-
-lesquelles l'assistance judiciaire est accordée.
-2 Il est dispensé de cette obligation s'il fait valoir des motifs plausibles. La décision appartient au juge qui
-
-désigne l'avocat d'office.
-3 L'avocat remplit ce mandat au plus près de sa conscience comme n'importe quel autre mandat.
-
-Art. 13
-Défense de représenter des intérêts contraires
-L'avocat doit refuser un mandat lorsqu'il a déjà conseillé un autre mandant ayant des intérêt contraires
-dans la même affaire ou lorsqu'il pourrait porter préjudice aux intérêts qui lui ont été confiés par un tiers.
-Art. 14
-Interdiction de faire de la publicité excessive
-1 Toute publicité excessive est interdite à l'avocat.
-2 Il ne doit ni promettre, ni verser, ni accepter de rétribution quelle qu'elle soit pour les transmissions de
-
-mandats.
-3 Il évitera de rechercher toute sensation pouvant lui profiter.
-
-Art. 15
-Conservation des dossiers
-L'avocat doit conserver les dossiers pendant dix ans.
-IV. Des honoraires de l'avocat
-Art. 16
-Tarif
-1 Le Grand Conseil fixe par voie de décret les honoraires de l'avocat [RSB 168.81] pour les litiges
-
-juridiques.
-2 Pour les travaux effectués par un avocat dans les affaires non contentieuses, l'Association des avocats
-
-bernois établira un tarif conventionnel qui s'inspirera des règles d'estimation du décret et sera soumis à
-l'approbation de la Chambre des avocats.
-Art. 17
-Stipulations d'honoraires et cession interdites
-1 Il est interdit à l'avocat de conclure des conventions lui accordant tout ou partie du montant obtenu par le
-
-procès à titre d'honoraires ou de prendre à sa charge les frais du procès en cas d'issue défavorable.
-2 L'avocat ne peut ni se faire céder, ni recevoir en gage des créances litigieuses.
-
-V. De la surveillance
-1. La chambre des avocats
-Art. 18
-Compétence
-1 La Chambre des avocats
-
-–
-–
-
-exerce la surveillance disciplinaire sur les avocats pratiquant le barreau;
-statue sur les requêtes concernant l'établissement des notes d'honoraires;
-
-–
-–
-
-se prononce sur les demandes en libération du secret professionnel;
-décide du retrait et de la restitution du brevet d'avocat et de l'autorisation d'exercer.
-
-2 Elle se prononce sur les projets de lois qui touchent la profession d'avocat.
-
-Art. 19
-Composition
-1 La Chambre des avocats se compose du président, de huit membres et huit suppléants.
-2 La présidence est exercée par le président de la Cour suprême ou un autre juge d'appel désigné par la
-
-Cour suprême.
-3 Quatre membres sont des juges, quatre membres des avocats pratiquant le barreau établis dans le
-
-canton de Berne. Un juge et un avocat doivent être de langue maternelle française. Il en va de même pour
-les suppléants. [Teneur du 29. 6. 1999]
-4 Le secrétariat est assuré par le greffier ou un greffier de chambre de la Cour suprême. Ses tâches sont
-
-définies dans un règlement.
-Art. 20
-1 L'autorité électorale est la Cour suprême.
-2 La Cour suprême élit les membres et suppléants qui sont des avocats pratiquant le barreau sur double
-
-proposition de l'Association des avocats bernois.
-Art. 21
-Durée de fonction
-1 La période de fonction est de quatre ans, une seule réélection étant possible.
-2 Les élections complémentaires sont faites pour le reste de la période de fonction.
-
-Art. 22
-... [Abrogé le 29. 6. 1999]
-Art. 23
-Quorum
-1 La Chambre des avocats peut délibérer et statuer valablement lorsque, outre le président, six membres
-
-au moins sont présents, avocats et juges étant en nombre égal.
-2 Au besoin, le président désigne celui des membres qui doit se retirer.
-
-Art. 24
-Délibération et jugement
-1 La Chambre des avocats délibère en l'absence des parties et rend ses jugements à la majorité des voix
-
-des membres présents.
-2 Les jugements peuvent être rendus par voie circulatoire, à moins qu'un membre de la Chambre ne
-
-demande que la cause fasse l'objet d'une délibération en séance.
-3 Le président ne vote pas, il départage en cas d'égalité de voix.
-
-Art. 25
-Frais
-1 La Chambre des avocats statue sur les frais judiciaires dans son jugement.
-2 Le Conseil-exécutif fixe les émoluments de la Chambre des avocats dans une ordonnance. [Teneur du
-
-24. 3. 1994]
-3 En règle générale, les frais [Teneur du 24. 3. 1994] sont supportés par la partie qui succombe. Ils peuvent
-
-toutefois être mis à la charge des deux parties lorsqu'un tel mode de répartition est justifié. En cas de
-procédure d'office, ils peuvent être mis à la charge de l'Etat.
-4 En règle générale, la partie qui succombe supporte les dépens de la partie adverse.
-
-5 Les décisions relatives aux frais sont exécutoires au même titre que les jugements.
-
-Art. 26
-Notification
-Les décisions de la Chambre des avocats seront dûment motivées par écrit, et notifiées aux parties par
-acte judiciaire.
-Art. 26a [Introduit le 29. 6. 1999]
-Recours devant le Tribunal administratif
-1 L'avocat peut recourir contre la décision de la Chambre des avocats auprès du Tribunal administratif
-
-dans les cas suivants:
+Ordonnance sur l’examen d’avocat
+Le Conseil-exécutif règle par voie d’ordonnance
 a
+
+le stage,
+
 b
+
+les autres conditions d’admission à l’examen,
+
 c
 
-retrait du brevet d'avocat ou de l'autorisation de pratiquer le barreau et refus de les restituer,
-suspension dans l'exercice de la profession ou condamnation à une amende d'au moins 1000
-francs,
-fixation des honoraires.
+l’objet et le déroulement de l’examen,
 
-2 Le mandant peut lui aussi recourir auprès du Tribunal administratif contre la décision de la Chambre des
-
-avocats relative à la fixation des honoraires.
-3 Dans les autres cas, la Chambre des avocats décide en dernier ressort.
-4 Les motifs pouvant être invoqués lors du recours devant le Tribunal administratif sont
-
-a
-b
-
-la constatation inexacte ou incomplète des faits,
-d'autres violations du droit, y compris celles commises dans l'exercice du pouvoir d'appréciation.
-
-Art. 27
-Secret de fonction
-Le président, les membres et le secrétaire sont tenus de garder le secret sur l'objet et le déroulement de la
-procédure.
-Art. 28
-Dossiers
-1 Le tiers qui demande à consulter un dossier doit justifier d'un intérêt légitime.
-2 Le président de la Chambre des avocats donne à la personne mise en cause dans le dossier la
-
-possibilité de se prononcer sur la demande.
-3 Cette décision peut être déférée à la Chambre des avocats dans les dix jours à compter de la
-
-notification.
-Art. 28a [Introduit le 29. 6. 1999]
-Droit applicable
-Sauf dispositions contraires de la présente loi, la loi sur la procédure et la juridiction administratives [RSB
-155.21] est applicable à la procédure devant la Chambre des avocats.
-2. Surveillance disciplinaire
-Art. 29
-Etendue de la surveillance
-Sont soumis à la surveillance de la Chambre des avocats, dans l'exercice de leur profession:
-a
-b
-
-les avocats pratiquant le barreau dans le canton de Berne;
-les avocats d'autres cantons pratiquant le barreau pour l'activité qu'ils exercent dans le canton de
-Berne, à moins qu'ils ne soient soumis à la surveillance des autorités d'un autre canton.
-
-Art. 30
-Dénonciation et plainte
-1 Les tribunaux, les autorités d'instruction pénale et les autorités administratives sont tenus d'annoncer à
-
-la Chambre des avocats les violations des obligations professionnelles dont ils ont connaissance,
-commises par un avocat. La Chambre des avocats peut également engager la procédure d'office.
-2 Celui qui s'estime lésé par le comportement d'un avocat peut déposer plainte. Il n'est partie à la
-
-procédure que s'il déclare expressément vouloir exercer des droits de partie.
-3 Seul l'avocat qui s'estime lésé par la violation des règles de collégialité a qualité pour porter plainte.
-
-Art. 31
-Ouverture de la procédure disciplinaire
-1 Le président de la Chambre des avocats invite l'avocat mis en cause à se prononcer sur les griefs de la
-
-plainte, et ouvre la procédure disciplinaire.
-2 S'il considère la dénonciation ou la plainte manifestement mal fondée, il peut, avec l'accord de deux
-
-membres de la Chambre, renoncer à ouvrir la procédure. La décision sera notifiée au dénonciateur ou au
-plaignant et à l'avocat en cause.
-3 En cas d'arrangement à l'amiable dans les cas de plainte pour violation des règles de la collégialité,
-
-aucune suite ne sera donnée à la procédure disciplinaire.
-Art. 32
-Administration des preuves
-1 La Chambre des avocats établit les faits d'office.
-2 Le président peut déléguer l'administration des preuves à certains membres de la Chambre des avocats.
-3 Les parties peuvent demander à être entendues personnellement.
-4 ... [Abrogé le 29. 6. 1999]
-
-Art. 33
-Prise de position des parties
-L'administration des preuves close, le président donne aux parties la faculté de compulser le dossier et
-leur fixe un délai pour présenter par écrit ou oralement leurs observations sur le résultat de la procédure,
-devant la Chambre des avocats.
-Art. 34
-Sanctions disciplinaires
-1 L'avocat qui contrevient à ses obligations professionnelles peut être puni disciplinairement:
-
-a
-b
-c
 d
 
-d'une réprimande;
-d'une amende d'ordre de dix mille francs au plus;
-d'une suspension pour une durée d'un mois au moins et de deux ans au plus;
-du retrait du brevet ou de l'autorisation de pratiquer le barreau.
+les émoluments d’examen,
 
-2 Les amendes d'ordre peuvent être cumulées avec d'autres sanctions disciplinaires.
-3 Dans les cas de peu de gravité, l'avocat peut faire l'objet d'un avertissement en lieu et place d'une
+e
 
-sanction.
-4 La Chambre des avocats tient un contrôle des sanctions disciplinaires prononcées. Elles sont radiées
+les indemnités des examinateurs et examinatrices,
 
-après dix ans.
-Art. 35
-Publication
-1 Le retrait du brevet d'avocat sera publié dans la Feuille officielle.
-2 Lorsque cela paraît opportun, le retrait de l'autorisation de pratiquer le barreau est publié, sinon il est
+f
 
-communiqué par écrit aux tribunaux et aux autorités administratives du canton de Berne. Le retrait de
-l'autorisation de pratiquer le barreau est communiqué à l'autorité du canton qui a délivré le certificat de
-capacité.
-3 En cas de suspension, l'alinéa 2 est applicable par analogie.
+la composition de la commission des examens,
 
-Art. 36
+g
 
-Prescription
-1 La poursuite disciplinaire se prescrit par trois ans, dès la violation de l'obligation professionnelle; elle est
+la nomination des membres de la commission des examens,
 
-interrompue par toute mesure de poursuite ordonnée par la Chambre des avocats.
-2 Elle s'éteint dans tous les cas, cinq ans après la violation de l'obligation professionnelle. Si toutefois
+h
 
-celle-ci constitue un acte punissable pénalement soumis à une prescription plus longue par le droit pénal,
-cette prescription s'applique à la poursuite disciplinaire.
-Art. 37
-Information du public
-La Chambre des avocats peut, dans la mesure où l'intérêt public l'exige, donner au public des informations
-sur une procédure disciplinaire.
-3. Fixation de la note d'honoraires des avocats
-Art. 38
-Fixation des honoraires à la requête du mandant
-1 Le mandant peut faire examiner la note d'honoraires de l'avocat en ce qui concerne sa conformité et sa
+les autres compétences du président ou de la présidente de la commission des examens.
 
-concordance avec les tarifs, et en faire fixer le montant. Le même droit appartient à la partie responsable
-du paiement de la note.
-2 Si la note d'honoraires est inférieure à 8000 francs, l'examen de la note et la fixation de son montant
+Art. 5
+Epreuve d’aptitude et entretien de vérification
+1 La commission des examens dirige l’épreuve d’aptitude au sens de l’article 31 LLCA [RS 935.61] et
 
-peuvent être confiés à une délégation de trois membres composée du président, d'un juge et d'un avocat
-désignés par la Chambre des avocats. [Teneur du 29. 6. 1999]
-3 L'avocat en cause est invité à se prononcer. L'administration des preuves se déroule selon les principes
+l’entretien de vérification des compétences professionnelles au sens de l’article 32 LLCA.
+2 Le Conseil-exécutif règle par voie d’ordonnance
 
-de la procédure disciplinaire.
-4 Si la note d'honoraires est exagérée ou n'est pas conforme aux tarifs, la Chambre des avocats en fixe le
-
-montant, pour autant que les parties n'ont pas convenu dudit montant dans les limites admises.
-5 Les dispositions de l'article 25 s'appliquent par analogie aux frais en cas de recours. [Introduit le 29. 6.
-
-1999]
-
-Art. 39
-Procédure disciplinaire
-Si en établissant la note d'honoraires, l'avocat contrevient manifestement à ses obligations
-professionnelles, la Chambre des avocats ouvre une procédure disciplinaire.
-Art. 40
-Fixation des honoraires à la demande de l'avocat
-1 Tant qu'il n'a pas présenté sa note d'honoraires au mandant, l'avocat peut demander la fixation de ses
-
-honoraires et de ses débours.
-2 La requête sera motivée et contiendra une proposition chiffrée.
-
-4. Libération du secret professionnel
-Art. 41
-Motifs, procédure
-1 La Chambre des avocats peut libérer l'avocat du secret professionnel lorsque ses intérêts personnels à
-
-la révélation d'un fait priment ceux du mandant au maintien du secret dans une mesure telle que le devoir
-de discrétion ne peut plus être exigé.
-2 Le devoir de discrétion ne peut plus être exigé notamment lorsqu'il empêche l'avocat de se défendre
-
-dans une procédure pénale ou disciplinaire dirigée contre lui, de repousser des attaques contre son
-honneur ou de détourner un préjudice matériel important et injustifié.
-3 L'avocat seul peut demander à être délié du secret professionnel. Sa requête est soumise au mandant
-
-pour qu'il puisse se prononcer.
-VI. Perte et restitution du brevet et de l'autorisation de pratiquer le barreau
-
-Art. 42
-Expiration du brevet d'avocat
-1 Le brevet d'avocat ou l'autorisation de pratiquer le barreau expire lorsque son titulaire est privé
-
-durablement de l'exercice des droits civils. [Teneur du 29. 6. 1999]
-2 La Chambre des avocats constate d'office l'expiration du brevet ou de l'autorisation.
-
-Art. 43
-Retrait du brevet d'avocat et de l'autorisation de pratiquer le barreau
-1 La Chambre des avocats retire d'office le brevet d'avocat ou l'autorisation de pratiquer le barreau lorsque
-
-le titulaire a porté atteinte à la dignité et à la considération du barreau d'une manière si grave qu'il ne peut
-plus être considéré comme honorable et digne de confiance.
-2 Les prescriptions de la procédure disciplinaire sont applicables par analogie.
-
-Art. 44
-Restitution
-1 La Chambre des avocats restitue sur requête le brevet d'avocat ou l'autorisation de pratiquer le barreau
-
-lorsque les motifs du retrait sont caducs.
-2 Elle peut assortir la restitution de directives et la subordonner à des charges et conditions.
-
-VII. Dispositions pénales
-Art. 45
-Le juge pénal punira des arrêts ou de l'amende de deux mille francs au plus, celui qui
 a
+
+l’objet et le déroulement de l’épreuve et de l’entretien,
+
 b
 
-aura exercé la profession d'avocat sans y être autorisé,
-aura usé du titre d'avocat sans être titulaire du brevet d'avocat ou d'un certificat de capacité
-délivré par un autre canton.
+les émoluments dus pour l’épreuve et pour l’entretien,
 
-VIII. Dispositions finales
-1. Abrogation et modifications de textes législatifs
+c
+
+les indemnités des examinateurs et examinatrices.
+
+Art. 6
+Voies de droit
+1 Les décisions de la commission des examens et celles de son président ou de sa présidente sont
+
+susceptibles de recours devant le Tribunal administratif.
+2 Un recours formé contre le résultat d’un examen ne peut invoquer qu’une violation du droit.
+
+2. Représentation en justice
+Art. 7
+Monopole des avocats
+1 Le droit de représenter des tiers devant les tribunaux civils et pénaux ainsi que devant les autorités de
+
+justice administrative appartient à toute personne inscrite au registre des avocats et des avocates du
+canton de Berne ou bénéficiant de la garantie de la libre circulation au sens de la loi fédérale sur les
+avocats.
+2 Les prescriptions particulières de lois ou de décrets prévoyant des exceptions au monopole des avocats
+
+sont réservées.
+Art. 8
+Stagiaires
+1 Les avocats et les avocates peuvent autoriser les stagiaires qu’ils forment conformément aux exigences
+
+requises pour l’examen d’avocat à représenter des tiers en justice.
+2 Les autorisations émanant d’avocats ou d’avocates commis d’office requièrent l’approbation du tribunal
+
+ou de l’autorité qui dirige la procédure.
+3 Les actes de procédure des stagiaires sont assimilés à ceux des avocats et des avocates ayant donné
+
+leur autorisation.
+4 L’autorisation est donnée par écrit pour chaque audience. Elle habilite le ou la stagiaire à représenter la
+
+partie intéressée et à exercer un moyen de recours à l’audience, mais ne lui confère pas le droit de signer
+des mémoires ou de déposer des recours écrits.
+5 Si le ou la stagiaire contrevient à ses devoirs professionnels, la Chambre des avocats peut lui retirer le
+
+droit de représenter des tiers en justice.
+3. Règles professionnelles
+Art. 9
+Règles professionnelles, secret professionnel
+Les avocats et les avocates habilités à représenter des tiers en justice sont soumis aux règles et au
+secret professionnels au sens de la loi fédérale sur les avocats.
+Art. 10
+Assurance responsabilité civile professionnelle
+L’assurance responsabilité civile professionnelle doit satisfaire aux conditions suivantes:
+
+a
+
+le montant assuré est d’au moins un million de francs par dommage;
+
+b
+
+la protection d’assurance s’étend aux dommages causés au cours de la pratique professionnelle,
+même s’ils ne sont connus qu’une fois que cette dernière a pris fin.
+
+Art. 11
+Conservation des dossiers
+Les avocats et les avocates doivent conserver les dossiers pendant dix ans.
+4. Chambre des avocats
+Art. 12
+Compétences
+La Chambre des avocats
+a
+
+tient le registre des avocats et des avocates ainsi que le tableau des avocats et des avocates des
+Etats membres de l’UE ou de l’AELE;
+
+b
+
+exerce la surveillance disciplinaire;
+
+c
+
+statue sur les demandes en libération du secret professionnel.
+
+Art. 13
+Composition
+1 La Chambre des avocats se compose du président ou de la présidente, de huit membres et de huit
+
+membres-suppléants.
+2 La présidence est exercée par un membre de la Cour suprême.
+3 Quatre membres sont des juges, et les quatre autres sont des avocats ou des avocates inscrits au
+
+registre. Un membre de la magistrature et un membre du barreau au moins doivent être de langue
+maternelle française. Les mêmes règles s’appliquent aux membres-suppléants.
+4 Le secrétariat est assuré par la Cour suprême.
+
+Art. 14
+Durée du mandat
+1 L’autorité de nomination est la Cour suprême.
+2 Les membres et les membres-suppléants inscrits au registre des avocats et des avocates sont nommés
+
+sur proposition de l’Association des avocats bernois.
+Art. 15
+Nomination
+1 Le mandat dure quatre ans et peut être reconduit à deux reprises.
+2 Les nominations complémentaires interviennent pour le reste de la durée du mandat.
+
+Art. 16
+Quorum
+1 Pour traiter des affaires, la Chambre des avocats se compose du président ou de la présidente ainsi que
+
+du nombre requis de membres, la magistrature et le barreau étant représentés à parts égales.
+2 Elle statue
+
+a
+
+dans la composition de sept membres sur les sanctions disciplinaires au sens de l’article 17,
+alinéa 1, lettres d et e LLCA [RS 935.61];
+
+b
+
+dans la composition de cinq membres sur les sanctions disciplinaires au sens de l’article 17,
+alinéa 1, lettres a , b et c LLCA;
+
+c
+
+dans la composition de trois membres dans les autres cas.
+
+3 Le président ou la présidente détermine la composition de l’autorité appelée à statuer.
+
+Art. 17
+Délibération et décision
+1 La Chambre des avocats délibère en l’absence des parties.
+2 Les décisions peuvent être rendues par voie de circulation, à moins qu’un membre ne demande une
+
+délibération en séance.
+Art. 18
+Secret de fonction
+Les membres de la Chambre des avocats sont tenus de garder le secret sur la procédure.
+Art. 19
+Information du public
+La Chambre des avocats peut, dans la mesure où l’intérêt public l’exige, publier des informations au sujet
+d’une procédure.
+Art. 20
+Emoluments, remboursement des dépens
+1 Le Conseil-exécutif fixe les émoluments de la Chambre des avocats par voie d’ordonnance.
+2 Il existe un droit au remboursement des dépens en vertu de l’article 36. Le montant du remboursement
+
+est calculé en application de l’article 41.
+Art. 21
+Procédure
+Sauf prescription contraire de la présente loi, la procédure devant la Chambre des avocats est régie par
+les dispositions de la loi sur la procédure et la juridiction administratives.
+Art. 22
+Voies de droit
+Les décisions de la Chambre des avocats sont susceptibles de recours devant le Tribunal administratif.
+5. Registre des avocats et des avocates
+Art. 23
+Demande d’inscription
+1 Les demandes d’inscription au registre des avocats et des avocates doivent être adressées par écrit à la
+
+Chambre des avocats.
+2 La demande mentionne le nom, le prénom, la date de naissance, le lieu d’origine ou la nationalité et
+
+l’adresse professionnelle de l’avocat ou de l’avocate ainsi que, le cas échéant, le nom de l’étude.
+3 La demande doit être accompagnée
+
+a
+
+d’une copie du brevet d’avocat;
+
+b
+
+d’un document attestant que l’avocat ou l’avocate a l’exercice des droits civils;
+
+c
+
+d’un extrait du casier judiciaire;
+
+d
+
+d’extraits des registres des poursuites de la commune de domicile et de celle du siège de l’étude;
+
+e
+
+d’une déclaration personnelle selon laquelle l’avocat ou l’avocate est en mesure d’exercer son
+activité professionnelle en toute indépendance;
+
+f
+
+de la preuve qu’une assurance responsabilité civile professionnelle a été conclue.
+
+4 Les documents énumérés à l’alinéa 3, lettres b à d ne doivent pas dater de plus de trois mois.
+
+Art. 24
+Inscription
+1 La Chambre des avocats décide de l’inscription au registre des avocats et des avocates après avoir
+
+constaté que
+a
+
+l’avocat ou l’avocate titulaire d’un brevet cantonal remplit les conditions énoncées aux articles 7
+et 8 LLCA [RS 935.61];
+
+b
+
+l’avocat ou l’avocate ressortissant d’un Etat membre de l’UE ou de l’AELE remplit les conditions
+énoncées à l’article 30, alinéa 1 LLCA.
+
+2 Une copie de la décision d’inscription doit être communiquée pour information à l’Association des
+
+avocats bernois.
+Art. 25
+Mention de l’inscription dans les relations d’affaires
+1 Les personnes inscrites au registre des avocats et des avocates le signalent dans leurs relations
+
+d’affaires en ajoutant la mention «avocat inscrit au barreau du canton de Berne» ou «avocate inscrite au
+barreau du canton de Berne», ou encore «avocat inscrit au barreau» ou «avocate inscrite au barreau» à
+leur adresse commerciale en même temps que la mention éventuelle de leur qualité de membre de
+l’Association des avocats bernois ou de la Fédération suisse des avocats.
+2 La mention de l’inscription au registre des avocats et des avocates ne peut pas être utilisée pendant la
+
+durée d’une interdiction de pratiquer.
+Art. 26
+Devoir d’annoncer
+Les avocats et les avocates annoncent sans délai à la Chambre des avocats toute modification des
+données enregistrées.
+Art. 27
+Radiation
+1 Lorsqu’une des conditions à l’inscription au registre des avocats et des avocates n’est plus remplie, la
+
+Chambre des avocats décide de la radiation de l’inscription.
+2 Les tribunaux, les autorités administratives et les autorités de poursuite pénale informent la Chambre
+
+des avocats des faits susceptibles d'entraîner une radiation du registre des avocats et des avocates.
+Art. 28
+Publication
+1 L’inscription d’une personne au registre des avocats et des avocates et sa radiation sont publiées dans
+
+l’Amtsblatt des Kantons Bern et dans la Feuille officielle du Jura bernois.
+2 Les noms et les adresses commerciales des personnes inscrites au registre des avocats et des
+
+avocates sont publiés. La Chambre des avocats prend les mesures techniques et organisationnelles
+nécessaires pour assurer la sécurité de l'exploitation d'une publication sur Internet.
+Art. 29
+Frais
+Les frais de la procédure devant la Chambre des avocats sont à la charge de l’avocat ou de l’avocate.
+6. Tableau des avocats et des avocates des Etats membres de l’UE ou de l’AELE
+Art. 30
+1 Les demandes d’inscription au tableau des avocats et des avocates des Etats membres de l’UE ou de
+
+l’AELE au sens de l’article 28 LLCA doivent être adressées à la Chambre des avocats.
+2 La Chambre des avocats décide de l’inscription au tableau des avocats et des avocates pour autant que
+
+la personne concernée prouve son habilitation à exercer dans son Etat de provenance (art. 28, al. 2
+LLCA).
+3 Les articles 26 à 29 s’appliquent par analogie.
+
+7. Surveillance disciplinaire
+Art. 31
+
+Surveillance
+1 Les avocats et les avocates habilités à représenter des tiers conformément à l’article 7, alinéa 1 sont
+
+soumis à la surveillance de la Chambre des avocats pour leurs activités dans le canton de Berne.
+2 Les personnes inscrites au registre des avocats et des avocates du canton de Berne sont également
+
+soumises à la surveillance de la Chambre des avocats pour les activités qu’elles exercent dans un autre
+canton si l’autorité de surveillance de ce canton décline sa compétence.
+Art. 32
+Dénonciation, communication et ouverture d’office de la procédure
+1 Les faits qui semblent appeler une intervention contre un avocat ou une avocate peuvent être dénoncés
+
+à la Chambre des avocats.
+2 La personne qui dénonce n’a pas de droits de partie dans la procédure disciplinaire, mais peut
+
+demander que des informations sur la liquidation de sa dénonciation lui soient fournies.
+3 L’obligation imposée aux tribunaux, aux autorités administratives et aux autorités de poursuite pénale
+
+d’annoncer à la Chambre des avocats les faits susceptibles de constituer une violation des règles
+professionnelles est régie par l’article 15 LLCA.
+4 La Chambre des avocats peut également ouvrir la procédure d’office.
+
+Art. 33
+Ouverture d’une procédure disciplinaire
+1 Avant d’ouvrir une procédure disciplinaire, le président ou la présidente de la Chambre des avocats
+
+invite en règle générale l’avocat ou l’avocate en cause à se prononcer sur les griefs formulés à son
+encontre.
+2 Si la communication ou la dénonciation est manifestement infondée ou que l’avocat ou l’avocate ne
+
+relève pas de la surveillance de la Chambre des avocats, il est possible de renoncer à ouvrir une
+procédure disciplinaire sans entendre l’avocat ou l’avocate en cause.
+3 La Chambre des avocats peut également renoncer à ouvrir une procédure disciplinaire si la prise de
+
+position de l’avocat ou de l’avocate montre à l’évidence l’absence de violation des règles professionnelles.
+Art. 34
+Constatation des faits
+La constatation des faits est régie par les dispositions de la loi sur la procédure et la juridiction
+administratives. Le président ou la présidente peut confier l’administration des preuves à des membres de
+la Chambre des avocats.
+Art. 35
+Frais de procédure
+1 Les frais de procédure sont mis à la charge de l’avocat ou de l’avocate dans la mesure où une violation
+
+des règles professionnelles est constatée.
+2 Si la Chambre des avocats renonce à ouvrir une procédure disciplinaire ou en cas de non-lieu, les frais
+
+de procédure sont en règle générale supportés par le canton. Ils peuvent toutefois être mis, entièrement
+ou en partie, à la charge
+a
+
+de l’avocat ou de l’avocate, s’il ou elle a provoqué la procédure en faisant preuve de mauvaise foi
+ou de négligence grave, ou en a entravé le déroulement d’une manière répréhensible au regard
+du droit;
+
+b
+
+de l’auteur de la dénonciation, s’il a agi de mauvaise foi ou fait preuve de négligence grave.
+
+Art. 36
+Remboursement des dépens et indemnité de partie
+1 Si une violation des règles professionnelles est constatée, l’avocat ou l’avocate n’a droit ni au
+
+remboursement de ses dépens ni à une indemnité de partie.
+2 Si la Chambre des avocats renonce à ouvrir une procédure disciplinaire, l’avocat ou l’avocate n’a en
+
+règle générale droit ni au remboursement de ses dépens ni à une indemnité de partie.
+
+3 En cas de non-lieu, l’avocat ou l’avocate a droit à une indemnité de partie appropriée. Ses dépens ne
+
+peuvent lui être remboursés que si la gravité des griefs formulés à son encontre a imposé une
+représentation par un avocat ou une avocate.
+4 Le remboursement des dépens ou l’indemnité de partie peuvent être refusés ou réduits si l’avocat ou
+
+l’avocate a provoqué la procédure en faisant preuve de mauvaise foi ou de négligence grave, ou en a
+entravé le déroulement d’une manière répréhensible au regard du droit.
+5 L’auteur de la dénonciation peut être condamné au remboursement des dépens ou au versement de
+
+l’indemnité de partie s’il a agi de mauvaise foi ou fait preuve de négligence grave.
+8. Libération du secret professionnel
+Art. 37
+Requête
+L’avocat ou l’avocate peut adresser par écrit une requête de libération du secret professionnel à la
+Chambre des avocats lorsque son mandant ou sa mandante refuse de donner son accord ou qu’il n’est
+pas possible de le lui demander.
+Art. 38
+Libération
+1 La Chambre des avocats libère du secret professionnel l’avocat ou l’avocate dont l’intérêt à la révélation
+
+d’un fait l’emporte nettement sur celui du mandant ou de la mandante au maintien du secret.
+2 L’intérêt de l’avocat ou de l’avocate à la révélation d’un fait l’emporte en particulier nettement lorsque le
+
+secret professionnel l’empêche de se défendre dans une procédure pénale ou disciplinaire engagée à son
+encontre, de repousser des attaques contre son honneur ou d’éviter un préjudice matériel important et
+injustifié.
+3 Lorsqu’il n’est pas possible de demander l’accord du mandant ou de la mandante, la Chambre des
+
+avocats statue compte tenu de sa volonté présumée.
+Art. 39
+Frais
+Les frais de procédure sont mis à la charge de la partie qui succombe à moins que des circonstances
+particulières ne justifient une répartition différente.
+9. Honoraires et remboursement des dépens
+Art. 40
+Honoraires
+1 Les honoraires de l’avocat ou de l’avocate sont déterminés par le biais d’une convention passée avec le
+
+mandant ou la mandante.
+2 En l’absence de convention, le tarif prévu à l’article 41 est applicable. La situation économique du
+
+mandant ou de la mandante peut être prise en considération lors de la détermination des honoraires.
+3 L’obligation faite à l’avocat ou à l’avocate de renseigner son mandant ou sa mandante sur les modalités
+
+de facturation et de l’informer du montant des honoraires dus est régie par l’article 12, lettre i LLCA.
+Art. 41
+Remboursement des dépens
+1 Le Conseil-exécutif fixe par voie d’ordonnance le tarif qu’appliquent les tribunaux et les autorités de
+
+justice administrative en matière de remboursement des dépens.
+2 Le tarif se compose de barèmes-cadres pour les litiges de droit civil, de droit administratif et de droit
+
+pénal. En matière civile et en cas d’action de droit administratif, la valeur litigieuse est déterminante.
+3 A l’intérieur d’un barème-cadre, le montant du remboursement des dépens est déterminé en fonction
+
+a
+
+du temps requis pour le traitement de l’affaire et
+
+b
+
+de l’importance et de la complexité du litige.
+
+4 Dans les procédures d’action et de recours relevant du droit des assurances sociales, le montant du
+
+remboursement des dépens est déterminé en fonction de l’importance et de la complexité du litige, sans
+tenir compte de la valeur litigieuse.
+5 Le remboursement des dépens peut s’écarter du montant des honoraires.
+
+10. Avocats et avocates commis d’office
+Art. 42
+Rémunération
+1 Le canton rémunère les avocats et les avocates commis d’office à raison de deux tiers du montant du
+
+remboursement des dépens fixé conformément au tarif. La même règle s’applique dans le cas de
+démarches entreprises pour obtenir l’assistance judiciaire gratuite. Les débours et la taxe sur la valeur
+ajoutée sont remboursés en sus.
+2 Les communes rémunèrent selon les mêmes principes les avocats et les avocates commis d’office dans
+
+les procédures engagées devant leurs propres autorités.
+3 La rémunération est fixée dans un jugement ou une décision.
+4 L’avocat ou l’avocate ne peut pas demander le versement d’honoraires de la part de sa clientèle. Son
+
+droit d’exiger le remboursement ultérieur du dernier tiers de ses honoraires selon les dispositions relatives
+à l’assistance judiciaire gratuite est réservé.
+Art. 43
+Voies de droit
+1 L’avocat ou l’avocate, la partie représentée et la Direction de la justice, des affaires communales et des
+
+affaires ecclésiastiques peuvent attaquer la fixation de la rémunération au moyen
+a
+
+d’un recours devant la Cour d’appel en matière civile,
+
+b
+
+d’un recours devant la chambre pénale compétente en matière pénale,
+
+c
+
+d’un recours de droit administratif devant le Tribunal administratif en matière administrative.
+
+2 Le délai de recours est de 30 jours. Pour l’avocat ou l’avocate et pour la partie représentée, il court dès
+
+la notification de la fixation de la rémunération, et pour la Direction de la justice, des affaires communales
+et des affaires ecclésiastiques, dès la réception de la demande de paiement de l’avocat ou de l’avocate.
+3 La fixation de la rémunération par la Cour suprême ou par le Tribunal administratif n’est pas susceptible
+
+de recours sur le plan cantonal.
+4 La fixation de la rémunération par la commune est susceptible de recours administratif devant le préfet
+
+ou la préfète. La décision préfectorale peut faire l’objet d’un recours de droit administratif devant le
+Tribunal administratif.
+11. Dispositions pénales
+Art. 44
+Sera punie d’une amende de 20 000 francs au plus la personne qui
+a
+
+pratique le barreau sans y être autorisée;
+
+b
+
+se prévaut du titre professionnel d’avocat ou d’avocate sans être titulaire du brevet d’avocat ni
+être habilitée à en faire usage conformément aux articles 11 et 33 LLCA [RS 935.61];
+
+c
+
+utilise un autre titre professionnel d’avocat sans y être habilitée en application des articles 11, 24,
+27, alinéa 2 et 33 LLCA;
+
+d
+
+mentionne à tort son inscription au registre des avocats et des avocates dans ses relations
+d’affaires.
+
+12. Disposition transitoire et dispositions finales
+Art. 45
+Utilisation du titre professionnel
+Toute personne titulaire du brevet d’avocat (Fürsprecherpatent) bernois au moment de l’entrée en vigueur
+de la présente loi peut également se prévaloir, en allemand, des titres d’«Anwalt » ou «Anwältin», ou de
+«Rechtsanwalt» ou «Rechtsanwältin».
+
 Art. 46
-1. Abrogation de textes législatifs
-Les textes législatifs suivants sont abrogés:
-–
-–
-–
-–
-–
-–
-–
-
-loi du 10 décembre 1980 sur les avocats;
-article 420 de la loi du 7 juillet 1918 sur la procédure civile du canton de Berne [RSB 271.1] ;
-article 45, 2 e alinéa de la loi du 20 mai 1928 sur la procédure pénale du canton de Berne
-[Abrogée par Code du 15. 3. 1995 de procédure pénale; RSB 321.1] ;
-décret du 10 avril 1858 concernant l'adaptation d'un règlement pour l'examen des avocats;
-décret du 28 novembre 1919 instituant une Chambre des avocats;
-règlement du 14 septembre 1918 concernant le droit des candidats au ministère d'avocat
-d'occuper en justice;
-règlement du 21 novembre 1936 sur la formation pratique des candidats au barreau.
-
+Admission des notaires à l’examen d’avocat
+Toute personne ayant obtenu le brevet de notaire bernois en application des dispositions en vigueur
+jusqu’au 31 décembre 1994 est admise à l’examen d’avocat.
 Art. 47
-2. Modification de textes législatifs
-Les textes législatifs suivants sont modifiés:
-1. La loi du 6 février 1980 sur l'aide à l'encaissement et le versement provisionnel de contributions
-d'entretien pour enfants [RSB 213.22] est complétée comme suit:
-2. Le décret du 6 septembre 1956 concernant la Commission cantonale des recours [Abrogé par L
-du 23. 11. 1999 sur la Commission des recours en matière fiscale; RSB 661.611] est modifié et
-complété comme suit:
-
-2. Entrée en vigueur
+Modification d’actes législatifs
+Les actes législatifs suivants sont modifiés:
+1. Loi du 23 mai 1989 loi sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]:
+2. Loi du 14 mars 1995 sur l’organisation des juridictions civile et pénale (LOJ) [RSB 161.1]:
+3. Loi du 22 novembre 1989 sur la privation de liberté à des fins d’assistance et sur d’autres
+mesures de l’assistance personnelle (LPLA) [RSB 213.316]:
+4. Code de procédure civile du canton de Berne du 7 juillet 1918 (CPC) [RSB 271.1]:
+5. Code de procédure pénale du 15 mars 1995 (CPP) [RSB 321.1]:
+6. Loi du 21 janvier 1993 sur le régime applicable aux mineurs délinquants (LRM) [RSB 322.1]:
+7. Loi du 16 septembre 1992 sur les subventions cantonales (LCSu) [RSB 641.1]:
+8. Loi du 3 octobre 1965 sur l’expropriation [RSB 711.0]:
 Art. 48
-Le Conseil-exécutif fixe la date d'entrée en vigueur [1. 1. 1985] de la présente loi.
-Berne, 6 février 1984
+Abrogation d’actes législatifs
+Les actes législatifs suivants sont abrogés:
+1. loi du 6 février 1984 sur les avocats (LA) (RSB 168.11),
+2. décret du 6 novembre 1973 sur les honoraires des avocats (RSB 168.81).
+Art. 49
+Entrée en vigueur
+La présente loi entre en vigueur le 1er janvier 2007.
+Berne, le 28 mars 2006
 Au nom du Grand Conseil,
-le président: Bärtschi
-le vice-chancelier: Nuspliger
+le président: Koch
+le vice-chancelier: Krähenbühl
 Appendice
-6. 2. 1984 L BL 1984/33; en vigueur dès le 1. 1. 1985
-Modifications
-19. 2. 1986 L BL 1986/122; en vigueur dès le 1. 1. 1987
-17. 9. 1992 D BL 1992/346; en vigueur dès le 15. 12. 1992
-24. 3. 1994 L ROB 94–89 (II); L sur les finances de l'Etat de Berne; en vigueur dès le 1. 1. 1995
-26. 11. 1997 L ROB 98–26 (II.); L sur le notariat; en vigueur dès le 1. 7. 1998
-29. 6. 1999 L ROB 00–6; en vigueur dès le 1. 3. 2000
+28.3.2006 L
+ROB 06–94; en vigueur dès le 1. 1. 2007
