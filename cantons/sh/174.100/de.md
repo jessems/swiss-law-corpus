@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "174.100"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/71201/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14095"
 format: "pdf"
 ---
@@ -25,6 +25,8 @@ Art. 1
 Zweck
 
 Dieses Gesetz dient dem Schutz der Grundrechte von Personen, über die öffentliche Organe Daten bearbeiten.
+1/2005
+
 Art. 2
 Begriffe
 
@@ -88,6 +90,8 @@ Erhebung
 2 Werden Personendaten systematisch, namentlich mit Fragebogen, erhoben, müssen Rechtsgrundlage und Zweck der Bearbeitung
 
 bekanntgegeben werden. In den übrigen Fällen sind diese Angaben der befragten Person auf Wunsch bekanntzugeben.
+1/2005
+
 Art. 8
 Bekanntgabe a) allgemein
 1 Personendaten dürfen von öffentlichen Organen bekanntgegeben werden, wenn:
@@ -169,6 +173,8 @@ Zentrales Register
 3 Gemeinden und andere öffentliche Einrichtungen können ein eigenes zentrales Register führen oder vom Regierungsrat damit beauftragt
 
 werden.
+1/2005
+
 Art. 17
 Vernichtung und Archivierung
 1 Nicht mehr benötigte Personendaten sind zu vernichten. Das verantwortliche Organ legt für die Datensammlung fest, wann die Personendaten
@@ -241,6 +247,8 @@ b) erteilt den betroffenen Personen Auskunft über ihre Rechte;
 c) vermittelt zwischen verantwortlichen Organen und betroffenen Personen;
 d) berät die verantwortlichen Organe in Fragen des Datenschutzes und der Datensicherheit.
 2 Über ihre Tätigkeit erstattet sie dem Wahlorgan jährlich oder nach Bedarf Bericht. Diese Berichte werden unverändert veröffentlicht.
+1/2007
+
 Art. 26
 Befugnisse
 
@@ -265,7 +273,7 @@ Art. 28
 Strafbestimmung
 
 Wer als beauftragte Person für das Bearbeiten von Persondendaten gemäss Art. 13 ohne anderslautende ausdrückliche Ermächtigung des
-auftraggebenden Organs Personendaten für sich oder andere verwendet oder anderen bekanntgibt, wird mit Haft oder Busse bestraft.
+auftraggebenden Organs Personendaten für sich oder andere verwendet oder anderen bekanntgibt, wird mit Busse 8) bestraft.
 Art. 29
 Aufhebung bisherigen Rechts
 
@@ -294,3 +302,6 @@ Amtsblatt 1995 S. 317; Rechtsbuch 1964, Nr. 7a
 6) Amtsblatt 1995, S. 317.
 7) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
+8) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 913, S. 1545).
+1/200701-1
