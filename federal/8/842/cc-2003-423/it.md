@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
 title: "Legge federale del 21 marzo 2003 che promuove un'offerta di alloggi a pigioni e prezzi moderati (Legge sulla promozione dell'alloggio, LPrA)"
 short: "LPrA"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e prezzi moderati
 842
 
 (Legge sulla promozione dell’alloggio, LPrA)
-del 21 marzo 2003 (Stato 6 aprile 2004)
+del 21 marzo 2003 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 108 della Costituzione federale1;
@@ -427,6 +427,8 @@ possiede una sostanza non superiore a un determinato limite.
 nato limite.
 3 Il Consiglio federale disciplina i dettagli. Esso stabilisce in particolare:
 
+6
+
 a.
 
 l’ammontare del capitale proprio necessario;
@@ -443,19 +445,17 @@ d.
 
 le condizioni alle quali è consentita in via eccezionale la locazione.
 
+Legge sulla promozione dell’alloggio
+
 Art. 29
+
+842
 
 Verifica delle condizioni per la riduzione degli interessi
 
 1 I servizi competenti verificano il rispetto dei limiti determinanti in materia di red-
 
 dito, sostanza e occupazione delle abitazioni.
-6
-
-Legge sulla promozione dell’alloggio
-
-842
-
 2 I proprietari devono fornire loro le informazioni occorrenti.
 
 Art. 30
@@ -511,6 +511,12 @@ b.
 
 fideiussioni al regresso per ipoteche di grado posteriore;
 
+7
+
+842
+
+Condizioni d'abitazione
+
 c.
 
 mutui senza interessi o a saggi d’interesse favorevoli;
@@ -519,12 +525,7 @@ d.
 
 partecipazioni al capitale.
 
-7
-
-842
 Art. 35
-
-Condizioni d'abitazione
 
 Fideiussioni
 
@@ -581,17 +582,17 @@ Controllo
 1 L’Ufficio federale controlla regolarmente l’attività delle organizzazioni mantello,
 
 delle centrali d’emissione, degli istituti di fideiussione ipotecaria e delle altre istituzioni.
-2 Tali organismi sono tenuti a riferire all’Ufficio federale, in particolare sull’effica-
-
-cia della loro attività.
 
 8
 
 Legge sulla promozione dell’alloggio
 
-Art. 40
-
 842
+
+2 Tali organismi sono tenuti a riferire all’Ufficio federale, in particolare sull’effica-
+
+cia della loro attività.
+Art. 40
 
 Sospensione straordinaria delle misure di promozione
 
@@ -654,7 +655,6 @@ l’articolo 34 lettera d;
 b.
 
 fideiussioni e fideiussioni al regresso secondo gli articoli 11 lettera b, 23 lettera b e 34 lettere a e b.
-
 9
 
 842
@@ -841,31 +841,27 @@ Protezione giuridica
 1 Le decisioni di istituti di fideiussione ipotecaria, organizzazioni mantello e altre
 
 istituzioni sono impugnabili mediante ricorso all’Ufficio federale.
-2 Le
-
-decisioni e le decisioni su ricorso dell’Ufficio federale sono impugnabili
-mediante ricorso alla Commissione di ricorso DFE.
+2 ...10
 3 Per il rimanente si applicano le disposizioni generali sulla procedura federale.
 
 7
 8
 9
+10
 
 12
 
 RS 616.1
 RS 220
 RS 616.1
+Abrogato dal n. 116 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 
 Legge sulla promozione dell’alloggio
 
-Art. 57
-
 842
 
-Controversie relative a mandati di prestazione
-
-Sulle controversie relative a mandati di prestazione fra l’Ufficio federale e gli incaricati decide la Commissione di ricorso DFE quale commissione arbitrale.
+Art. 5711
 
 Sezione 9: Disposizioni finali
 Art. 58
@@ -875,17 +871,17 @@ Diritto previgente: abrogazione
 I seguenti atti normativi sono abrogati:
 1.
 
-legge federale del 19 marzo 196510 per promuovere la costruzione d’abitazioni;
+legge federale del 19 marzo 196512 per promuovere la costruzione d’abitazioni;
 
 2.
 
-decreto federale dell’11 marzo 197111 concernente il finanziamento suppletivo della costruzione d’abitazioni.
+decreto federale dell’11 marzo 197113 concernente il finanziamento suppletivo della costruzione d’abitazioni.
 
 Art. 59
 
 Disposizioni transitorie
 
-1 Le domande presentate in virtù della legge federale del 4 ottobre 197412 che pro-
+1 Le domande presentate in virtù della legge federale del 4 ottobre 197414 che pro-
 
 muove la costruzione d’abitazioni e l’accesso alla loro proprietà (LCAP) e per le
 quali prima dell’entrata in vigore della presente legge non era stata emanata alcuna
@@ -910,9 +906,10 @@ all’entrata in vigore della presente legge, sono giudicate dall’Ufficio fede
 mente le fideiussioni che ha accordato in virtù della LCAP per immobili locativi e
 rinunciare quale garante al diritto di regresso se:
 
-10
 11
 12
+13
+14
 
 a.
 
@@ -925,6 +922,9 @@ altri creditori interessati rinunciano in misura considerevole ai loro crediti;
 c.
 
 il proprietario investe nuovi mezzi per il finanziamento.
+
+Abrogato dal n. 116 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 [RU 1966 449, 1970 891, 1973 448 1115, 1977 2249 I 622, 1991 362 II 415,
 1992 288 all. n. 40]
 [RU 1971 348]
@@ -941,7 +941,7 @@ Art. 60
 Mutui accordati secondo il diritto anteriore
 
 Con l’entrata in vigore della presente legge, l’Ufficio federale amministra i mutui
-accordati in virtù del decreto federale del 7 ottobre 194713 inteso a promuovere la
+accordati in virtù del decreto federale del 7 ottobre 194715 inteso a promuovere la
 costruzione di alloggi per il personale della Confederazione.
 Art. 61
 
@@ -950,10 +950,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 200314
+Data dell’entrata in vigore: 1° ottobre 200316
 
-13
-14
+15
+16
 
 14
 
