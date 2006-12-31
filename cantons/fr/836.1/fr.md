@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/22657/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "pdf"
 ---
@@ -82,7 +82,7 @@ Sont considérés comme enfants donnant droit aux allocations familiales :
 a) les enfants de parents mariés ou non mariés ;
 b) les enfants reconnus ou ayant fait l’objet d’un jugement déclaratif de
 paternité ;
-c) les enfants du conjoint de l’ayant droit ;
+c) les enfants du conjoint ou du partenaire enregistré de l’ayant droit ;
 d) les enfants adoptés et les enfants recueillis ;
 e) les frères et sœurs de l’ayant droit, s’il en assume l’entretien d’une
 façon prépondérante et durable.
@@ -117,17 +117,13 @@ d’allocations en vertu de la présente loi et de prescriptions légales d’au
 cantons, les dispositions des accords bilatéraux entre la Suisse et l’Union
 européenne sont applicables par analogie.
 Art. 9
-
 f) Exercice du droit
-
 1 Pour faire valoir son droit aux allocations familiales, l’ayant droit doit
-
 remettre une formule de demande dûment remplie à la caisse de
 compensation compétente.
 2 L’exercice de ce droit appartient à l’ayant droit ou à son représentant
-légal, à son conjoint, à ses parents ou grands-parents ainsi qu’au tiers ou à
-l’autorité pouvant exiger, conformément à l’article 12, que les allocations
-familiales lui soient versées.
+légal, à son conjoint ou son partenaire enregistré, à ses parents ou grandsparents ainsi qu’au tiers ou à l’autorité pouvant exiger, conformément à
+l’article 12, que les allocations familiales lui soient versées.
 3 Il doit fournir toutes les preuves utiles.
 Art. 10
 g) Obligation de renseigner
@@ -160,8 +156,8 @@ s’éteint cinq ans après la fin du mois pour lequel elles étaient dues.
 naissance du droit, les allocations familiales ne sont allouées que pour les
 vingt-quatre mois précédant le dépôt de la demande. Elles sont allouées
 pour une période antérieure si l’ayant droit ne pouvait pas connaître les
-faits ouvrant droit à prestations et qu’il présente sa demande dans les douze
-mois dès le moment où il en a eu connaissance.
+faits ouvrant droit à prestations et qu’il présente sa demande dans les
+douze mois dès le moment où il en a eu connaissance.
 1
 
 Art. 14
@@ -214,12 +210,12 @@ au sens du code civil suisse (CCS).
 inscrits dans un registre suisse des naissances.
 Art. 19 1) d) Montants
 1 L’allocation mensuelle pour enfant est fixée au minimum à :
-– 220 francs pour chacun des deux premiers enfants ;
-– 240 francs pour le troisième enfant et chacun des suivants ;
+– 230 francs pour chacun des deux premiers enfants ;
+– 250 francs pour le troisième enfant et chacun des suivants ;
 2 L’allocation mensuelle de formation professionnelle est fixée au
 minimum à :
-– 280 francs pour chacun des deux premiers enfants ;
-– 300 francs pour le troisième enfant et chacun des suivants.
+– 290 francs pour chacun des deux premiers enfants ;
+– 310 francs pour le troisième enfant et chacun des suivants.
 3 L’allocation de naissance ou d’accueil s’élève au montant minimal de
 1500 francs.
 4 Le Conseil d’Etat peut, après entente des milieux intéressés, modifier les
@@ -263,11 +259,8 @@ plus, pour autant que ni des rentes pour enfants de l’AVS ou de l’AI ni des
 prestations de même nature prévues par d’autres dispositions légales ne
 soient versées.
 Art. 22
-
 b) Les personnes sans activité lucrative de condition modeste
-
 1 A droit aux allocations familiales toute personne n’exerçant pas d’activité
-
 lucrative et ayant son domicile dans le canton depuis six mois au
 minimum, à la condition que son revenu et sa fortune déterminants
 n’atteignent pas les limites fixées par le Conseil d’Etat et pour autant que
@@ -483,12 +476,13 @@ Art. 41
 VI. Dispositions pénales
 Art. 42
 1. Contraventions
-Celui qui, en violation de son obligation, donne sciemment ou par grave
-négligence des renseignements inexacts ou refuse d’en donner, celui qui
-s’oppose à un contrôle ordonné par l’autorité compétente ou le rend
-impossible de toute autre manière, celui qui ne remplit pas les formules
-prescrites ou ne les remplit pas de façon véridique sera puni des arrêts ou
-d’une amende.
+Sera puni de l’amende celui qui :
+a) en violation de son obligation, donne sciemment ou par grave
+négligence des renseignements inexacts ou refuse d’en donner ;
+b) s’oppose à un contrôle ordonné par l’autorité compétente ou le rend
+impossible de toute autre manière ;
+c) ne remplit pas les formules prescrites ou ne les remplit pas de façon
+véridique.
 Art. 43
 2. Poursuite et jugement
 La poursuite et le jugement des infractions à la présente loi ont lieu
@@ -509,10 +503,6 @@ Art. 45
 a) Moratoire d’un an
 
 ...
-Art. 46
-b) Litiges pendants
-L’ancien droit reste applicable aux litiges pendants lors de l’entrée en
-vigueur de la présente loi.
 
 11
 
@@ -520,6 +510,10 @@ Allocations familiales – L
 
 836.1
 
+Art. 46
+b) Litiges pendants
+L’ancien droit reste applicable aux litiges pendants lors de l’entrée en
+vigueur de la présente loi.
 Art. 47
 c) Droits acquis
 Les caisses professionnelles ou interprofessionnelles déjà reconnues lors
