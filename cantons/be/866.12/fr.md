@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "866.12"
 title: "Verordnung über Zuschüsse für minderbemittelte Personen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/101693/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19793"
 format: "pdf"
 ---
@@ -24,42 +24,47 @@ sur proposition de la Direction de la santé publique et de la prévoyance socia
 arrête:
 Art. 1 [Teneur du 27. 10. 2004]
 Limites de revenu
-Les limites de revenu selon l'article 5, alinéa 1 du décret sur les allocations [RSB 866.1] sont fixées comme
-suit:
+Les limites de revenu selon l'article 5, alinéa 1 du décret sur les allocations [RSB 866.1] sont fixées
+comme suit:
 a
 
 personnes seules
 
-18 440 francs
+18 940 francs [Teneur du 29. 11.
+2006]
 
 b
 
 couples
 
-27 660 francs
+28 410 francs [Teneur du 29. 11.
+2006]
 
 Art. 2 [Teneur du 27. 10. 2004]
 Supplément pour enfants mineurs
 Le supplément pour enfants selon l'article 5, alinéa 1 du décret sur les allocations [RSB 866.1] est fixé
 comme suit:
 a
-
-les deux premiers enfants, chacun
-
-9 225 francs
-
 b
+c
 
-les troisième et quatrième enfants,
+les deux premiers enfants,
 chacun
 
-6 150 francs
+9 480 francs [Teneur du 29. 11.
 
-c
+les troisième et quatrième
+enfants, chacun
+
+6 320 francs [Teneur du 29. 11.
 
 les autres enfants, chacun
 
-3 075 francs
+3 160 francs [Teneur du 29. 11.
+
+2006]
+2006]
+2006]
 
 Art. 3
 Montant de fortune librement disponible
@@ -79,14 +84,14 @@ enfants
 
 Art. 4
 Montant librement disponible
-Le montant librement disponible selon l'article 7, 3e alinéa du décret sur les allocations [RSB 866.1] est fixé
-à 3000 francs.
+Le montant librement disponible selon l'article 7, 3e alinéa du décret sur les allocations [RSB 866.1] est
+fixé à 3000 francs.
 Art. 5
 Abrogation d'un texte législatif
+
 L'arrêté du Conseil-exécutif du 30 octobre 1996 concernant les allocations spéciales en faveur des
 personnes de condition modeste; fixation des limites de revenu et du supplément pour enfants est abrogé
 et retiré du Recueil systématique des lois bernoises (RSB 866.12).
-
 Art. 6
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 1998.
@@ -106,3 +111,5 @@ ROB 01–26; en vigueur dès le 1. 1. 2001
 ROB 03–10; en vigueur dès le 1. 1. 2003
 27.10.2004 O
 ROB 04–88; en vigueur dès le 1. 1. 2005
+29.11.2006 O
+ROB 07–16; en vigueur dès le 1. 1. 2007
