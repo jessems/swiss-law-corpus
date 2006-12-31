@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "211.100"
 title: "Legge di applicazione e complemento del Codice civile svizzero"
 lang: "it"
-version: "2006-12-15"
-source: "https://www.lexfind.ch/tolv/103607/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/103613/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19958"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ una sola parte in applicazione del CCS e del riformato CO sono di competenza dei
 Sono specialmente considerati tali:
 1 Competenza:
 a) in riguardo a disposizioni del CCS
-. 1. la dichiarazione di scomparsa (art. da 35 a 38); 2)
+. 1. la dichiarazione di scomparsa (art. da 35 a 38);2)
 . 2. ...3)
 . 3. ...4)
 . 4. ...5)
@@ -102,10 +102,10 @@ cpv. 2, art. 11 Tit. fin.);22)
 15. le designazioni sull’assunzione, licitazione o divisione dell’azienda (621 cpv. 1); 29)
 16. i provvedimenti che concernono gli atti di amministrazione della comproprietà (647 cpv. 2, n. 1); 30)
 17. l’ammissibilità dell’opposizione ad atti di disposizione di un comproprietario (712 c, cpv. 3); 31)
-18. lo scioglimento della proprietà per piani (712 f); 32)
+18. lo scioglimento della proprietà per piani (712 f);32)
 19. l’autorizzazione a iscrivere l’ipoteca legale (712 i, cpv. 2, 839, 961) 33)
 20. la nomina e la revoca dell’amministratore della comproprietà (712 q, e 712 r); 34)
-21. le misure di garanzia verso l’usufruttuario (da 760 a 763 e 775); 35)
+21. le misure di garanzia verso l’usufruttuario (da 760 a 763 e 775);35)
 22. i provvedimenti conservativi in materia di pegni immobiliari (808 e 811); 36)
 23. le misure concernenti la rappresentanza degli interessati nei titoli di pegno (860 cpv. 3); 37)
 24. i provvedimenti relativi all’estinzione ed alla radiazione del diritto reale (976 e 33 c del regolamento
@@ -127,7 +127,7 @@ sulla gestione della società anonima (art. 656c cpv. 3, 697 cpv. 4);44)
 
 2);47)
 9. La revoca di un revisore della società anonima (art. 727e cpv. 3); 48)
-10. Il nominativo dell’ufficio di revisione (art. 727f cpv. 2); 49)
+10. Il nominativo dell’ufficio di revisione (art. 727f cpv. 2);49)
 11. La revoca e la nomina dei liquidatori della società anonima, della società a garanzia limitata o della
 società cooperativa (art. 741 cpv. 2, 823 e 913 cpv. 1);50)
 12. provvedimenti tendenti ad assicurare al socio l’esercizio del diritto di controllo sulla gestione delle
@@ -135,12 +135,26 @@ società cooperative (art. 857 cpv. 3);51)
 13. La sospensione degli atti contro il fideiussore solidale (art. 496 cpv. 2 e 501 cpv. 2); 52)
 14. La domanda di veriﬁca dell’opera a mezzo di periti e della dichiarazione di collaudo (art. 367 cpv.
 2).53)
+c) in riguardo a disposizioni della
+legge federale del 18 giugno 2004
+sull’unione domestica registrata54)
+1. il ricorso dell’interdetto contro il diniego da parte del rappresentante legale del consenso a registrare
+l’unione domestica (art. 3 cpv. 2);55)
+2. la ﬁssazione di contributi pecuniari per il mantenimento dell’unione domestica registrata (art. 13 cpv. 2
+e 3);56)
+3. l’autorizzazione del giudice concernente le misure relative all’abitazione comune (art. 14 cpv. 2); 57)
+4. l’autorizzazione e la revoca del potere di rappresentare l’unione domestica registrata (art. 15 cpv. 2 e
+4);58)
+5. l’ingiunzione ai partner registrati o a terzi a dare le informazioni sui redditi, la sostanza ed i debiti e a
+produrre i documenti necessari (art. 16 cpv. 2);59)
+6. le misure in caso di sospensione della vita comune (art. 17 cpv. 2 e 4); 60)
+7. le misure per la protezione dei beni di un partner registrato (art. 20, 22, 23, 24). 61)
 2. Procedura
-Art. 554)
+Art. 562)
 La procedura per i casi elencati nel precedente articolo è stabilita dal Codice di procedura civile
 (art. 361 e segg. CPC).
 IV Assistenza tra parenti Procedura
-Art. 655)
+Art. 663)
 Il Pretore è pure l’autorità competente per la ﬁssazione ed il riparto dell’obbligo dell’assistenza
 tra parenti; la procedura è quella stabilita dagli art. 425 - 429 del Codice di procedura civile.
 V Provvisionali
@@ -148,9 +162,9 @@ Art. 7
 Per le misure provvisionali, in quanto non riguardino una procedura già in corso come gli articoli
 precedenti, si osservano le norme della procedura civile.
 VI. Azioni di nullità del matrimonio, di divorzio e separazione e
-di accertamento e contestazione della filiazione56)
+di accertamento e contestazione della filiazione64)
 1
-Art. 857)
+Art. 865)
 La procedura per le azioni di nullità del matrimonio, di divorzio e di separazione personale, di
 accertamento e di contestazione della ﬁliazione è stabilita dal Codice di procedura civile, osservate le
 norme del diritto federale.
@@ -160,23 +174,39 @@ matrimonio nei casi previsti dagli art. 105 e 106 CCS.
 3
 La facoltà di cui al cpv. 2 può essere esercitata anche dalla municipalità dei Comuni di attinenza e di
 domicilio, i quali hanno diritto di stare in causa per conto proprio.
-VII Autorità competenti in materia provvisionale del CO 58)
-Art. 959)
+Azioni di annullamento e
+di scioglimento dell’unione
+domestica registrata
+1
+Art. 8a66) La procedura per le azioni di annullamento e di scioglimento dell’unione domestica registrata è
+stabilita dal codice di procedura civile, osservate le norme del diritto federale.
+2
+L’autorità di vigilanza sullo stato civile è l’autorità competente per proporre d’uﬃcio l’azione di
+annullamento dell’unione domestica registrata nel caso previsto dall’art. 9 cpv. 2 della legge federale del 18
+giugno 2004 sull’unione domestica registrata.
+3
+La facoltà di cui al cpv. 2 può essere esercitata anche dalla municipalità dei Comuni di attinenza e di
+domicilio, i quali hanno diritto a stare in causa per conto proprio.
+VII. Autorità competenti in materia
+
+provvisionale del CO 67)
+Art. 968)
 Il pretore è l’autorità competente prevista dagli articoli 435, 444 cpv. 2, 445 cpv. 1 e 453 del
 Libro V del CO.
 Il suo intervento dovrà chiedersi colla procedura dei giudizi provvisionali.
-VIII Autorità competenti in materia di commercio del bestiame
-Art. 1060) Al Pretore ed al Giudice di pace, giusta le rispettive competenze, spettano le mansioni previste
+VIII. Autorità competenti in materia
+di commercio del bestiame
+Art. 1069) Al Pretore ed al Giudice di pace, giusta le rispettive competenze, spettano le mansioni previste
 dall’art. 202 cpv. 1 CO; la procedura è quella stabilita dagli art. 401 - 403 del Codice di procedura civile.
 Autorità competente per le controversie in materia di locazione
-e di affitto61)
-Art. 10a62)
+e di affitto70)
+Art. 10a71)
 Il pretore è l’Autorità giudiziaria competente a decidere, dopo l’intervento dell’Uﬃcio di
 conciliazione, tutte le controversie in materia di locazione di locali d’abitazione e commerciali e di affitto.
 Autorità competente per ordinare la pubblicazione della
 risposta a norma
-dell’art. 28l CCS63)
-Art. 10b64) Il pretore è l’Autorità giudiziaria competente a decidere le richieste tendenti ad ottenere che sia
+dell’art. 28l CCS72)
+Art. 10b73) Il pretore è l’Autorità giudiziaria competente a decidere le richieste tendenti ad ottenere che sia
 ordinata la pubblicazione della risposta a norma dell’art. 28l CCS.
 B Autorità amministrative
 I Competenze:
@@ -186,79 +216,78 @@ I sindaci sono competenti, nei limiti della loro giurisdizione territoriale, per
 provvedimenti:
 1. ricevere le notizie di rinvenimento d’infante e provvedere alla iscrizione nel registro dello stato civile
 (46 cpv. 2);
-
-2. ...65)
-3. ...66)
+2. ...74)
+3. ...75)
 4. ricevere gli avvisi circa le cose ritrovate (720) ed autorizzarne la vendita agli incanti previa
 pubblicazione (721 cpv. 2);
 5. prendere, sulla domanda del capo di famiglia, i provvedimenti necessari ad impedire che un infermo o
 debole di mente abbia ad esporre sè stesso od altri a pericolo o danno (333 cpv. 3).
 I sindaci sono pure le autorità competenti previste dagli art. 204 cpv. 3 e 427 cpv. 3 del Libro V CCS
-(CO).67)
-Nel caso dell’art. 268b dello stesso libro sono autorità competenti la polizia od i sindaci. 68)
+(CO).76)
+Nel caso dell’art. 268b dello stesso libro sono autorità competenti la polizia od i sindaci. 77)
 2. della municipalità locale
 Art. 12
 La municipalità locale è competente per i seguenti oggetti:
 1. sorvegliare le fondazioni che per il loro carattere appartengono al comune (84 cpv. 1);
-2. ...69)
-3. ...70)
+2. ...78)
+3. ...79)
 4. proibire l’accesso a pascoli o boschi nell’interesse della coltura (699);
-5. introdurre azione di contestazione di riconoscimento (art. 259 cpv. 2 n. 3, 260 a cpv. 1 CCS); 71)
+5. introdurre azione di contestazione di riconoscimento (art. 259 cpv. 2 n. 3, 260 a cpv. 1 CCS);80)
 6. esser convenuta nelle azioni di accertamento della ﬁliazione paterna ove il padre sia morto ed i suoi
-ascendenti, discendenti e collaterali manchino (art. 261 cpv. 2 CCS).72)
-...73)
+ascendenti, discendenti e collaterali manchino (art. 261 cpv. 2 CCS).81)
+...82)
 È pure di competenza della municipalità locale la domanda di adempimento di un onere accettato da un
-donatario, in quanto tale onere ridondi a vantaggio del rispettivo comune (art. 246 CO).74)
+donatario, in quanto tale onere ridondi a vantaggio del rispettivo comune (art. 246 CO).83)
 3. della municipalità del comune di attinenza
 Art. 13
 La municipalità del luogo di attinenza è competente per i seguenti oggetti:
-75)
+84)
 1. ...
-2. ...76)
-3. contestazione del riconoscimento (art. 259 cpv. 2 cifra 3, 260 a cpv. 1 CCS); 77)
+2. ...85)
+3. contestazione del riconoscimento (art. 259 cpv. 2 cifra 3, 260 a cpv. 1 CCS);86)
 4. promovimento della dichiarazione di scomparsa (550).
 La municipalità del luogo di domicilio può pure compiere questi atti quando ad essa possa incombere
 l’obbligo dell’assistenza o quando agisca nell’interesse di una successione o di una tutela aperta nel
 comune.
+
 4. Della Divisione della giustizia e del Dipartimento delle
 istituzioni
-a) Principio78)
+a) Principio87)
 1La Divisione della giustizia è l’autorità superiore di vigilanza sulle fondazioni a carattere
-Art. 1479)
+Art. 1488)
 comunale.
 2Essa è autorità di vigilanza unica sulle altre fondazioni.
 3Il Dipartimento delle istituzioni è competente per modiﬁcare, su proposta dell’autorità di vigilanza, il ﬁne o
 l’organizzazione di una fondazione o gli oneri che ne pregiudicano il ﬁne (art. 85 e 86 CCS) e per accertare
 la soppressione di una fondazione (art. 88 cpv. 1 CCS).
-b) Appello80)
-Art. 1581)
+b) Appello89)
+Art. 1590)
 Le decisioni della Divisione della giustizia e del Dipartimento delle istituzioni in materia di
 fondazioni sono impugnabili alla Camera civile del Tribunale di appello entro venti giorni; sono riservati i
 ricorsi alla Commissione federale di ricorso giusta l'art. 74 della legge federale sulla previdenza
 professionale per la vecchiaia, i superstiti e l'invalidità.
-5. Del Dipartimento delle istituzioni 82)
-Art. 15a83) 1Il Dipartimento delle istituzioni è competente:
+5. Del Dipartimento delle istituzioni 91)
+Art. 15a92) 1Il Dipartimento delle istituzioni è competente:
 a) per l'autorizzazione a cambiare il nome (art. 30 cpv. 1 e 2 CCS)
 b) per pronunciare l'adozione (art. 268 CCS).
 2Ogni decisione del Dipartimento delle istituzioni nelle materie di cui al cpv. 1 può essere impugnata
 mediante appello alla Camera civile del Tribunale d'appello entro venti giorni.
 6. Del Dipartimento delle finanze e dell'economia
 1Il Dipartimento delle ﬁnanze e dell'economia è l'autorità competente a rilasciare
-Art. 15b84)
+Art. 15b93)
 l'autorizzazione a emanare fedi di deposito (art. 482 cpv. 1 CO) ed a inﬂiggere l'ammenda agli emittenti non
-
 autorizzati (art. 1155 cpv. 2 CO).
 2Contro le decisioni del Dipartimento delle ﬁnanze e dell'economia in materia di autorizzazione a emanare
 fedi di deposito è dato ricorso al Consiglio di Stato. Contro le decisioni del Consiglio di Stato è dato ricorso
 al Tribunale cantonale amministrativo. È applicabile la legge di procedura per le cause amministrative.
 3
 Contro la multa inﬂitta dal Dipartimento delle ﬁnanze e dell’economia è dato ricorso alla Pretura penale nel
-termine di quindici giorni giusta le disposizioni della legge di procedura per le contravvenzioni.85)
+termine di quindici giorni giusta le disposizioni della legge di procedura per le contravvenzioni.94)
 7. Del Consiglio di Stato
-a) In generale86)
-Art. 1687) 1Il Consiglio di Stato è competente:
+a) In generale95)
+Art. 1696) 1Il Consiglio di Stato è competente:
 a) per l'istanza di scioglimento di un'associazione (art. 78 CCS);
-b) ...88)
+b) ...97)
 c)
 per la sorveglianza dei sorteggi per i titoli emessi per serie ed annullamenti di titoli estratti (art. 882
 CCS);
@@ -268,28 +297,28 @@ relativo registro e le operazioni connesse nonché per l'autorizzazione in gener
 (art. 907-915 CCS);
 e) per la domanda di adempimento di un onere accettato da un donatario, quando detto onere risulti a
 vantaggio di più comuni, di uno o più distretti o del Cantone (art. 246 cpv. 2 CO).
-2 89)
+2 98)
 ...
-b) In materia di tasse90)
-Art. 16a91) Il Consiglio di Stato ﬁssa in via di regolamento le tasse applicabili in materia di fondazioni, che
+b) In materia di tasse99)
+Art. 16a100) Il Consiglio di Stato ﬁssa in via di regolamento le tasse applicabili in materia di fondazioni, che
 possono raggiungere un massimo di fr. 1000.-.
 c) In materia di mediazione matrimoniale
 1
-Art. 16b92)
-L’esercizio a titolo professionale della mediazione matrimoniale o di ricerca di partner nei
+Art. 16b101) L’esercizio a titolo professionale della mediazione matrimoniale o di ricerca di partner nei
 confronti di persone all’estero, o per conto di persone all’estero, sottostà all’autorizzazione e alla vigilanza
 del Consiglio di Stato.
 2
 Contro le decisioni del Consiglio di Stato è ammesso il ricorso al Tribunale cantonale amministrativo nel
 termine di quindici giorni.
 TITOLO II
+
 Disposizioni organiche e di diritto cantonale
 CAPITOLO PRIMO
 Disposizioni generali
 A. Uffici dei registri
 I Organizzazione
 1
-Art. 1793)
+Art. 17102)
 L’uﬃcio del registro fondiario è incaricato della conservazione e direzione del registro
 fondiario, compresi i registri provvisori ed i precedenti registri delle ipoteche.
 2
@@ -309,28 +338,20 @@ I. In genere
 Art. 19
 Gli istrumenti, i brevetti e gli inventari notarili sono atti pubblici.
 Sono pure atti pubblici i contratti di vendita e permuta di beni immobili stesi da un segretario comunale a
-norma della legge 20 aprile 1914, quando il loro valore non supera i fr. 2000.--.94)
+norma della legge 20 aprile 1914, quando il loro valore non supera i fr. 2000.--.103)
 2 Istromento
 Art. 20
-
 La forma del pubblico istromento, quale è prevista dalla legge notarile vigente, è mantenuta
-
 generalmente come forma dell’atto pubblico.
 3 Brevetto
 a) Forma
-Art. 2195)
-
-La forma del brevetto è prevista dalla legge notarile vigente.
-
+Art. 21104) La forma del brevetto è prevista dalla legge notarile vigente.
 b) Oggetti
-Art. 2296)
-
-Gli atti che possono essere fatti per brevetto sono indicati dalla legge notarile vigente.
-
+Art. 22105) Gli atti che possono essere fatti per brevetto sono indicati dalla legge notarile vigente.
 II Inventario notarile
-Art. 2397) L’inventario notarile vien fatto per brevetto secondo le norme della procedura civile.
+Art. 23106) L’inventario notarile vien fatto per brevetto secondo le norme della procedura civile.
 III. Autenticazione
-Art. 2498) Quando la legge prescrive solo l’autenticazione delle ﬁrme o della data, questa viene fatta dal
+Art. 24107) Quando la legge prescrive solo l’autenticazione delle ﬁrme o della data, questa viene fatta dal
 notaio secondo le norme stabilite dalla legge notarile.
 L’autenticazione di ﬁrme può essere fatta anche dal segretario comunale o da altro dipendente comunale
 espressamente designato dal Municipio, se cumulativamente:
@@ -342,13 +363,14 @@ tali persone, domiciliate nel rispettivo comune e personalmente conosciute, le q
 fatto le premesse ﬁrme (o hanno dichiarato di averle fatte), dichiara pure che dell’autenticazione è stata
 presa nota al protocollo delle risoluzioni municipali o nell’apposito registro delle autenticazioni.
 IV Rubrica dei brevetti
-Art. 2599) I notai tengono una rubrica speciale per l’iscrizione di tutte le autenticazioni di atti o ﬁrme fatte
+Art. 25108) I notai tengono una rubrica speciale per l’iscrizione di tutte le autenticazioni di atti o ﬁrme fatte
 in forma privata, indicandone la data, la natura dell’atto ed il nome dei firmatari.
 Vi menzioneranno pure tutti gli inventari di cui fossero richiesti o che fossero aﬃdati alla loro custodia,
 nonché l’iscrizione di tutti gli altri atti ricevuti in forma di brevetto.
 Tutte queste iscrizioni ed annotazioni devono portare un numero d’ordine progressivo.
 V Lingua dell’atto
-Art. 26100) Gli atti ricevuti dal notaio nella forma del pubblico istromento devono essere in lingua italiana.
+Art. 26109) Gli atti ricevuti dal notaio nella forma del pubblico istromento devono essere in lingua italiana.
+
 I testamenti pubblici, i contratti successori ed i vitalizi possono essere stesi anche in altra lingua,
 limitatamente all’indicazione di ultima volontà o della volontà contrattuale.
 Gli altri atti pubblici possono essere interamente stesi anche in altra lingua, purché il notaio, le parti e i testi
@@ -375,7 +397,6 @@ all’albo comunale, a norma di speciali regolamenti.
 CAPITOLO SECONDO
 Del diritto delle persone
 A. Godimento dei diritti civici
-
 Rinvio
 Art. 30
 pubblico.
@@ -384,18 +405,18 @@ Il godimento dei diritti civici si perde a vita, o temporaneamente, nei casi det
 
 B. Stato civile
 (Art. 40 CCS)
-I. Circondari e organizzazione101)
-Art. 31102) Il Consiglio di Stato deﬁnisce mediante regolamento i circondari dello Stato civile, ﬁssa le sedi
+I. Circondari e organizzazione110)
+Art. 31111) Il Consiglio di Stato deﬁnisce mediante regolamento i circondari dello Stato civile, ﬁssa le sedi
 degli uffici regionali e stabilisce la ripartizione delle competenze operative tra gli stessi e l’ufficio centrale.
 1. Gestione dei circondari
-Art. 31a103) La gestione degli uﬃci circondariali dello Stato civile è amministrata e coordinata dall’uﬃcio
+Art. 31a112) La gestione degli uﬃci circondariali dello Stato civile è amministrata e coordinata dall’uﬃcio
 centrale.
 2. Ufficiali dello Stato civile e supplenti
-Art. 31b104) L’Uﬃcio centrale e le sedi circondariali dello Stato civile comprendono un uﬃciale dello Stato
+Art. 31b113) L’Uﬃcio centrale e le sedi circondariali dello Stato civile comprendono un uﬃciale dello Stato
 civile e almeno un supplente.
 a) Nomina
 1
-Art. 31c105) Gli uﬃciali dello Stato civile e i supplenti sono nominati dal Consiglio di Stato e scelti tra
+Art. 31c114) Gli uﬃciali dello Stato civile e i supplenti sono nominati dal Consiglio di Stato e scelti tra
 persone aventi:
 a) i requisiti previsti dalla legislazione federale;
 b)
@@ -404,17 +425,15 @@ equivalente riconosciuta dall’Autorità di vigilanza.
 2
 Il regolamento stabilisce i requisiti e l’autorità competente a designare il supplente straordinario.
 b) Nei comuni
-Art. 31d106) I sindaci e i vicesindaci possono essere designati dal Consiglio di Stato uﬃciali dello stato
+Art. 31d115) I sindaci e i vicesindaci possono essere designati dal Consiglio di Stato uﬃciali dello stato
 civile con esercizio limitato alla sola celebrazione delle nozze nei rispettivi comuni di nomina.
-c) Esclusione
-Art. 31e107) L’uﬃciale dello stato civile o il suo supplente non può procedere a un’operazione (iscrizione,
-autenticazione, formalità di matrimonio, ecc.) che concerne la sua persona o il suo coniuge, uno dei suoi
-ascendenti o discendenti, fratelli o sorelle germani, consanguinei o uterini, oppure il coniuge di queste
-persone, la sua ﬁdanzata o il suo ﬁdanzato, ovvero una persona della quale sia il suo tutore, l’adottato o
-l’adottante.
-II. Vigilanza e appello108)
+Art. 31e
+
+…116)
+
+II. Vigilanza e appello117)
 1
-Art. 32109)
+Art. 32118)
 Il servizio dello stato civile del Cantone è soggetto alla sorveglianza del Dipartimento delle
 istituzioni.
 2
@@ -426,20 +445,19 @@ alla Camera civile del Tribunale di appello.
 III. …
 Art. 33
 
-…110)
+…119)
 
-IV. Azioni di rettificazione111)
+IV. Azioni di rettificazione120)
 1
 Art. 34
-La rettificazione giudiziale degli atti di stato civile (art. 42 CCS) si propone al pretore. 112)
+La rettificazione giudiziale degli atti di stato civile (art. 42 CCS) si propone al pretore. 121)
 2La domanda può essere presentata da un interessato, dall’uﬃciale dello stato civile - con l’autorizzazione
-dell’autorità di vigilanza - e dal Dipartimento delle istituzioni.113)
+dell’autorità di vigilanza - e dal Dipartimento delle istituzioni.122)
 3L’istanza è notiﬁcata alla controparte, se esiste, e pubblicata, ove occorra, nel Foglio uﬃciale, con
 l’indicazione di un termine entro il quale gli interessati possono rispondere.
 C. Persone giuridiche di diritto pubblico
 (Art. 59 CCS)
 I Enti comunitativi
-
 Art. 35
 I patriziati, i vicinati e le degagne, le parrocchie e le fondazioni ecclesiastiche hanno la
 personalità giuridica e l’esercizio dei diritti civili in conformità della relativa legislazione particolare.
@@ -461,51 +479,51 @@ sussidio subordinato all’approvazione dei loro statuti, conseguono la personal
 approvazione da parte del Consiglio di Stato.
 CAPITOLO TERZO
 Del diritto di famiglia
-A. Adozione114)
+A. Adozione123)
 (Art. 264 CCS)
-I Competenza115)
-Art. 38116) Il Dipartimento delle istituzioni è competente per pronunciare l’adozione (art. 268 CCS).
+I Competenza124)
+Art. 38125) Il Dipartimento delle istituzioni è competente per pronunciare l’adozione (art. 268 CCS).
 Contro il diniego dell’adozione è dato ricorso al Tribunale di appello.
-II Contestazione117)
-Art. 38a118) L'adozione può essere contestata giudizialmente giusta gli art. 269 e seguenti CCS, mediante
+II Contestazione126)
+Art. 38a127) L'adozione può essere contestata giudizialmente giusta gli art. 269 e seguenti CCS, mediante
 azione da presentare alla Camera civile del Tribunale di appello entro sei mesi dal momento in cui fu
 conosciuto il motivo della contestazione e, in ogni caso, entro due anni dall'adozione; alla procedura sono
 applicabili l'art. 419a e l'art. 420 del Codice di procedura civile.
-III Appello119)
-Art. 38b120) Le decisioni del Dipartimento delle istituzioni giusta l'art. 265d cpv. 2 CCS sulla possibilità di
+III Appello128)
+Art. 38b129) Le decisioni del Dipartimento delle istituzioni giusta l'art. 265d cpv. 2 CCS sulla possibilità di
 prescindere dal consenso del genitore all'adozione, sono impugnabili alla Camera civile del Tribunale di
 appello entro venti giorni.
+
 IV Vigilanza sul collocamento degli adottandi
-Art. 38c121) 1Il Consiglio di Stato provvede alla vigilanza sul collocamento degli adottandi minorenni.
+Art. 38c130) 1Il Consiglio di Stato provvede alla vigilanza sul collocamento degli adottandi minorenni.
 2Chi si occupa di questi collocamenti a titolo professionale o non professionale o in relazione alla sua
 professione deve avere un'autorizzazione rilasciata dall'autorità designata dal regolamento.
 3Sono stabilite in via di regolamento le condizioni per il collocamento degli adottandi e quelle per la
 concessione dell'autorizzazione agli enti e alle persone di cui al secondo capoverso.
 V. Ricorso
-Art. 38d122) Le decisioni del Consiglio di Stato in materia di collocamento in vista d'adozione e di
+Art. 38d131) Le decisioni del Consiglio di Stato in materia di collocamento in vista d'adozione e di
 autorizzazione al collocamento di minorenni in vista d'adozione sono impugnabili alla Camera civile del
 Tribunale di appello; è applicabile la legge di procedura per le cause amministrative.
-B. Autorità parentale 123)
+B. Autorità parentale 132)
 (Art. 296 CCS)
 I. Privazione dell'autorità parentale
-1. Legittimazione124)
-Art. 39125) L’organizzazione e la procedura in materia di tutele e curatele è disciplinata da speciale legge.
+1. Legittimazione133)
+Art. 39134) L’organizzazione e la procedura in materia di tutele e curatele è disciplinata da speciale legge.
 2. Procedura
-Art. 39a126) L'autorità di vigilanza sulle tutele e curatele, uditi i genitori, il minorenne capace di
+Art. 39a135) L'autorità di vigilanza sulle tutele e curatele, uditi i genitori, il minorenne capace di
 discernimento, la persona o l'autorità che ha chiesto la misura e assunte le informazioni del caso, se
-
 ricorrono i motivi legali, pronuncia, con giudizio motivato, la privazione dell'autorità parentale; uguale
 competenza spetta alla delegazione tutoria nei casi previsti dall'art. 312 CCS.
 II. Misure provvisionali e spese
-Art. 39b127) 1L'autorità di vigilanza sulle tutele e curatele può adottare d'uﬃcio o a istanza di parte le misure
+Art. 39b136) 1L'autorità di vigilanza sulle tutele e curatele può adottare d'uﬃcio o a istanza di parte le misure
 provvisionali richieste dalle circostanze; in questo ambito essa può decidere misure normalmente di
 competenza della delegazione tutoria.
 2L'autorità che ha pronunciato la decisione statuisce sulle spese.
 III. Ripristino dell'autorità parentale
-Art. 39c128) Il ripristino dell'autorità parentale può essere ordinato, su istanza del genitore che ne è stato
+Art. 39c137) Il ripristino dell'autorità parentale può essere ordinato, su istanza del genitore che ne è stato
 privato o d'ufficio, dall'autorità che ha pronunciato la privazione.
 IV. Appello
-Art. 39d129) 1Le decisioni dell'autorità di vigilanza sulle tutele e curatele in materia di privazione e di
+Art. 39d138) 1Le decisioni dell'autorità di vigilanza sulle tutele e curatele in materia di privazione e di
 ripristino dell'autorità parentale e le decisioni in materia di misure provvisionali sono impugnabili alla
 Camera civile del Tribunale di appello secondo le modalità previste dall'art. 54a della presente legge.
 2Tanto in prima istanza quanto in sede di ricorso, l’autorità competente può pronunciare la privazione della
@@ -513,14 +531,14 @@ custodia parentale, la curatela educativa o altre misure opportune anche quando 
 dell’autorità parentale o la revoca della stessa.
 Art. 40-42bis
 
-...130)
-C. Ricerca della paternità131)
+...139)
+C. Ricerca della paternità140)
 (Art. 307 CCS)
 
 Art. 43-44
 
-...132)
-D. Procedura d’interdizione133)
+...141)
+D. Procedura d’interdizione142)
 (Art. 373 CCS)
 
 Art. 45
@@ -529,66 +547,66 @@ Art. 47
 Art. 47a
 Art. 48
 
-...134)
-...135)
-...136)
-...137)
-...138)
-E. Tutela dei condannati, volontaria e inabilitazione 139)
+...143)
+...144)
+...145)
+...146)
+...147)
 
+E. Tutela dei condannati, volontaria e inabilitazione 148)
 Art. 49
 
-...140)
-F. Dell’organizzazione della tutela 141)
+...149)
+F. Dell’organizzazione della tutela 150)
 (Art. 361 CCS)
 
 Art. 50
-...142)
+...151)
 Art. 51
-...143)
-Art. 52-53 ...144)
+...152)
+Art. 52-53 ...153)
 Art. 54
-...145)
-Art. 54a-54b ...146)
-G. Nomina del tutore, del curatore e dell’assistente 147)
+...154)
+Art. 54a-54b ...155)
+G. Nomina del tutore, del curatore e dell’assistente 156)
 Art. 55
 Art. 56
 Art. 57
 
-...148)
-...149)
-...150)
-H. Amministrazione della tutela 151)
+...157)
+...158)
+...159)
+H. Amministrazione della tutela 160)
 (Art. 398 e 430 CCS)
 
 Art. 58
-...152)
-Art. 59
-...153)
-Art. 60-61 ...154)
-Art. 62
-...155)
-Art. 63
-...156)
-Art. 64
-...157)
-Art. 65
-...158)
-Art. 66
-...159)
-Art. 67
-...160)
-Art. 68
 ...161)
-Art. 69-73 ...162)
+Art. 59
+...162)
+Art. 60-61 ...163)
+Art. 62
+...164)
+Art. 63
+...165)
+Art. 64
+...166)
+Art. 65
+...167)
+Art. 66
+...168)
+Art. 67
+...169)
+Art. 68
+...170)
+Art. 69-73 ...171)
 Art. 74
-...163)
-Art. 74a ...164)
-I. Asili di famiglia 165)
+...172)
+Art. 74a ...173)
+I. Asili di famiglia 174)
 (Art. 349 CCS)
 Art. 75
 
-...166)
+...175)
 CAPITOLO IV
 Delle successioni
 A. Legittima dei fratelli e delle sorelle
@@ -596,16 +614,17 @@ A. Legittima dei fratelli e delle sorelle
 
 Art. 76
 
-...167)
+...176)
 B Successioni vacanti
 
 Devoluzione
-Art. 77168) Nei casi contemplati dagli art. 466 e 555 CCS la successione o la frazione di successione
+Art. 77177) Nei casi contemplati dagli art. 466 e 555 CCS la successione o la frazione di successione
 vacante è devoluta al Cantone.
 Il comune ticinese, al quale sarebbe toccato l’obbligo dell’assistenza o, in mancanza, il comune ticinese
 dell’ultimo domicilio, è dal Cantone ammesso a partecipare in ragione d’un quarto.
 C. Testamenti
 I Testamento pubblico
+
 Art. 78
 I testamenti pubblici sono celebrati dai notai in conformità degli art. da 499 a 503 CCS nella
 forma dell’istrumento.
@@ -631,7 +650,6 @@ pretore, non appena gli sia nota la morte del testatore, per la sua pubblicazion
 Il pretore, accertato il decesso, ﬁssa a tal uopo sollecitamente una udienza, dandone avviso a tutti gli eredi
 conosciuti (557 cpv. 2).
 Se sono notiﬁcati più testamenti della medesima persona il pretore dispone perché siano tutti pubblicati in
-
 ordine di data e possibilmente con unico atto (557 cpv. 3).
 2 Forma
 Art. 82
@@ -671,7 +689,8 @@ tutelandi non provveduti di tutore o curatore;
 b. se è ordinata dal pretore a richiesta di uno degli eredi.
 II Inventario
 1 Assicurativo
-Art. 88169) L’inventario prescritto dall’art. 553 CCS è ordinato dal pretore e viene eseguito giusta le norme
+Art. 88178) L’inventario prescritto dall’art. 553 CCS è ordinato dal pretore e viene eseguito giusta le norme
+
 stabilite dal Codice di procedura civile (art. 466 e segg.).
 2 Fiscale
 Art. 89
@@ -681,16 +700,16 @@ III ...
 1 ...
 Art. 90
 
-170)
+179)
 
 Art. 91
 
-171)
+180)
 
 2 ...
 
 3 Grida per beneficio d’inventario a) Contenuto
-Art. 92172) L’inventario successorale per l’adizione di eredità con beneﬁcio d’inventario (art. 580-592 CCS)
+Art. 92181) L’inventario successorale per l’adizione di eredità con beneﬁcio d’inventario (art. 580-592 CCS)
 viene eseguito giusta le norme stabilite dal Codice di procedura civile (art. 474). La grida (art. 582 CCS)
 viene pubblicata dal pretore ad istanza dell’erede legittimato (art. 580 cpv. 1 CCS) o del Consiglio di Stato
 in caso di successione vacante (art. 77 LAC) e deve contenere:
@@ -701,7 +720,6 @@ c.
 la comminatoria che i crediti non notiﬁcati saranno soggetti alle conseguenze previste dall’art. 590
 CCS;
 d. l’indicazione del giorno della scadenza.
-
 Sono dispensati dalla contraddizione i crediti apparenti dai pubblici registri o che risultano già inventariati
 (art. 583 CCS).
 b) Pubblicazione e termini
@@ -713,7 +731,7 @@ modo indicato dalle circostanze, tenuto calcolo di tutti gli interessi.
 Il termine per le contraddizioni è ﬁssato dal pretore, secondo le circostanze ed è di un mese almeno dalla
 prima pubblicazione (582).
 4 Invito a deliberare
-Art. 94173) Accertato il passivo e terminate le operazioni di stima, entro il termine ﬁssato o prorogato dal
+Art. 94182) Accertato il passivo e terminate le operazioni di stima, entro il termine ﬁssato o prorogato dal
 pretore, il notaio o l’incaricato alla confezione dell’inventario dichiara che questo è chiuso e dà
 comunicazione della chiusura entro cinque giorni al pretore. Questi ne tiene nota a verbale e dirige tosto a
 ciascuno erede l’invito a pronunciarsi entro un mese sull’accettazione dell’eredità.
@@ -741,6 +759,7 @@ Art. 98
 I notai devono comunicare al Consiglio di Stato per i provvedimenti di suo istituto, ogni
 disposizione a causa di morte implicante la creazione di una fondazione (493) o fatta a ﬁne determinato ad
 una pluralità di persone che non costituisce una persona giuridica (539 cpv. 2).
+
 TITOLO III
 Dei diritti reali
 CAPITOLO I
@@ -748,18 +767,17 @@ Disposizioni generali
 (Art. 660a, 660b, 664 e 669 CCS)
 Spostamenti di terreno permanenti
 a) designazione
-Art. 99174) La designazione dei terreni interessati da spostamenti di terreno permanenti (art. 660a CCS)
+Art. 99183) La designazione dei terreni interessati da spostamenti di terreno permanenti (art. 660a CCS)
 avviene a norma della legge sui territori soggetti a pericoli naturali.
 b) nuova determinazione confini
-Art. 99a175) La determinazione, entro il perimetro della zona in movimento permanente, dei nuovi conﬁni a
+Art. 99a184) La determinazione, entro il perimetro della zona in movimento permanente, dei nuovi conﬁni a
 norma dell’art. 660b CCS avviene secondo le disposizioni della legge sul raggruppamento e la permuta dei
 terreni, applicabile per analogia.
 Cose di dominio pubblico
-Art. 99b176) Le cose senza padrone e quelle di dominio pubblico soggette alla sovranità del Cantone sono
+Art. 99b185) Le cose senza padrone e quelle di dominio pubblico soggette alla sovranità del Cantone sono
 disciplinate dalla legge sul demanio pubblico e da leggi speciali.
 Le cose appartenenti al demanio pubblico dei Comuni, Patriziati, Consorzi, Parrocchie ed altri enti pubblici
 minori sono disciplinate dalle rispettive leggi organiche e dai regolamenti locali.
-
 Trasferimento per legge
 Art. 100
 I terreni di origine patriziale, o vicinale, che con l’estendersi delle costruzioni e dei traﬃci hanno
@@ -783,7 +801,7 @@ II Muri comuni
 Art. 103
 Ogni muro che sino alla sua sommità serve di divisione tra ediﬁci, corti o giardini ed anche tra
 fondi della stessa natura ed allo stesso livello si presume comune, se non vi è titolo o segno in contrario
-(302 CCT)177)
+(302 CCT)186)
 2 Eccezioni:
 a) per segni del muro
 Art. 104
@@ -799,6 +817,7 @@ Art. 106
 Il muro situato fra un giardino o una vigna ed un altro fondo di diversa natura, è presunto di
 ragione del proprietario del giardino o della vigna, e così del campo o del prato anziché del zerbo o del
 bosco (303 § 2 CCT).
+
 d) per rapporto con altre opere
 Art. 107
 Il muro fra due fondi si ritiene del proprietario di quello che è già cinto da altri lati, o di quello
@@ -823,7 +842,6 @@ Art. 110
 Ogni comproprietario può fabbricare appoggiando ad un muro comune e immettervi travi ﬁno
 alla metà della grossezza del muro.
 È vietato ogni altro incavo od apertura (306 CCT).
-
 5 Usi vietati e distanze
 a) Uso del muro
 Art. 111
@@ -864,6 +882,7 @@ Art. 117
 Ogni comproprietario del muro comune può, all’oggetto di crearsi il comodo di una cantina od
 altro sotterraneo, fare l’escavazione necessaria e spingere le fondamenta del muro comune alla profondità
 che gli è conveniente, prestando però all’altro comproprietario una adeguata cauzione per la sicurezza della
+
 casa, ossia per il compenso dei danni contingibili in causa della suddetta escavazione e pagando questi
 danni nel caso che si verificassero (312 CCT).
 III Riparazioni obbligatorie
@@ -887,7 +906,6 @@ b) Appoggio ad altra fabbrica
 Art. 121
 Al muro di stillicidio e senza porte o ﬁnestre, piantato sul conﬁne, può il vicino appoggiarsi con
 altra fabbrica, pagando la metà del valore del muro stesso e del terreno su cui è piantato, a stima di periti. Il
-
 muro diventa comune divisorio, ed allo stesso sono applicabili i disposti degli art. 115, 116 e 117 (330 § 4
 CCT).
 c) Riscatto di area intermedia
@@ -929,6 +947,7 @@ Art. 127
 Queste ﬁnestre a luce non possono aprirsi che all’altezza di metri due al disopra del pavimento
 o suolo della camera che si vuole illuminare, se questa è a pianterreno, e di metri uno e cinquanta
 centimetri al disopra dei pavimenti se essa è ai piani superiori (333 CCT).
+
 c) Maniera
 Art. 128 Le finestre a semplice luce devono essere munite di ferriate o grate di ferro, infisse.
 Le aperture delle ferriate non saranno maggiori di dodici centimetri e mezzo; le grate saranno a maglia
@@ -950,7 +969,6 @@ Art. 131 Il proprietario deve far costruire i tetti in maniera che le acque piov
 compatibilmente coi regolamenti edilizi, sulla via pubblica; egli non può farle cadere sul fondo del vicino
 (336 CCT).
 2 Per convenzione
-
 Art. 132
 Può nondimeno essere imposta per convenzione la servitù dello stillicidio, consistente
 nell’obbligo del fondo serviente di ricevere le acque che vi cadono dal fondo dominante (337 CCT).
@@ -989,6 +1007,7 @@ Art. 138
 Ogni siepe che divide due fondi si reputa comune, eccetto che un sol fondo sia in istato di
 essere cinto, o si abbia titolo, segno o possesso sufficiente in contrario.
 Gli alberi situati nella siepe comune appartengono per indiviso ai due proprietari: ciascuno di essi può
+
 chiedere che siano abbattuti (317 CCT).
 3 Siepi vive
 a) Distanza
@@ -1014,7 +1033,6 @@ Art. 141
 Le siepi morte potranno piantarsi liberamente in confine e sulla linea dei termini (320 CCT).
 
 5 Mezzi di cinta pericolosi
-
 Art. 142 È vietato lungo le strade pubbliche, di far uso di mezzi di cinta atti a ferire gravemente uomini od
 animali, come ﬁli metallici a spine artiﬁciali o frammenti di vetri, se posti a meno di due metri d’altezza dal
 livello della strada.
@@ -1051,6 +1069,7 @@ del fondo e soprattutto a non pregiudicare la condotta d’acqua del vicino.
 Con ciò non acquista il diritto di proprietà del canale, ma solo il diritto di acquedotto e di accesso per lo
 spurgo e le riparazioni.
 Tale diritto dovrà essere inscritto nel registro fondiario (731 CCS).
+
 2 Presunzione di proprietà
 Art. 149
 Le rogge, gli acquedotti ecc., quando non consti direttamente da altro titolo, si presumono
@@ -1074,7 +1093,6 @@ Sono riservate le disposizioni di diritto pubblico sull’utilizzazione delle ac
 2 Dalle strade pubbliche e private
 Art. 152
 Ognuno dal suo lato può introdurre nel proprio fondo le acque così piovane che continue, che
-
 scorrono per le strade pubbliche, o per accessi o sentieri anche privati ma comuni con altri vicini, a
 preferenza del proprietario del fondo inferiore, purché non rechi danno alle fabbriche od ai fondi dei vicini,
 salvo i diritti che altri vi avesse acquisito (292 CCT).
@@ -1112,6 +1130,7 @@ quanto riguarda le pergole in confine.
 Art. 159
 Se il fondo vicino è allo stato di bosco o selva, si può piantare ogni sorta di piante ﬁno a mezzo
 metro dal confine, ritenuta la reciprocità in favore del vicino.
+
 II Tolleranza decennale
 Art. 160
 Qualora siano state piantate o lasciate crescere senza diritto delle piante ad una distanza
@@ -1133,8 +1152,7 @@ amministrativa.
 E. Restrizioni di diritto pubblico
 I ...
 1 ...
-
-Art. 164...178)
+Art. 164...187)
 2 Per sè stanti
 Art. 165
 Anche indipendentemente da un piano regolatore, i comuni potranno ottenere tali regolamenti
@@ -1172,18 +1190,19 @@ pubblica utilità (art. 711) è applicabile la legge cantonale sull’espropriaz
 F. Diritti di passaggio
 I Norme di esercizio Usi locali
 Art. 171 Chi ha il semplice diritto di passo non può passare con bestiame, nè con carro o carretto.
+
 Nel diritto di condur bestie è compreso l’uso dei carretti a mano e nel diritto di passaggio con carro, quello
 del carro a due o più bestie (297 CCT).
 Per quanto non è previsto da questa disposizione è riservato ogni altro uso e regolamento locale.
 Raccolta di funghi bacche e simili
-Art. 171a179)
+Art. 171a188)
 Le modalità di esercizio, dei limiti e i diritti relativi all’art. 699 CCS sono riservati ai
 Municipi, sentite le Amministrazioni patriziali e in conformità del regolamento cantonale sulla protezione
 della flora e della fauna.
 CAPITOLO III
 Diritti di pegno
 A Interesse legale
-Art. 172180) Il tasso massimo dell’interesse per i crediti garantiti da pegno immobiliare è ﬁssato al 10 (dieci)
+Art. 172189) Il tasso massimo dell’interesse per i crediti garantiti da pegno immobiliare è ﬁssato al 10 (dieci)
 per cento.
 B. Pegno immobiliare
 (Art. da 796 a 828 CCS)
@@ -1192,7 +1211,6 @@ I Limitazione per gli enti pubblici
 Art. 173
 Di regola i beni del demanio pubblico, dei comuni, patriziati ed altre corporazioni di diritto
 pubblico non sono soggetti ad ipoteca.
-
 Eccezionalmente, l’ipoteca può essere consentita dal Consiglio di Stato, nell’interesse dell’ente pubblico,
 quando ciò sia per provvedere i fondi per la costruzione, ampliamento e miglioramenti dei beni ipotecati.
 Sono beni del demanio pubblico quelli che sono vincolati ad un servizio pubblico obbligatorio per il comune,
@@ -1204,7 +1222,7 @@ Gli enti sopra menzionati possono costituire in pegno i beni immobili del loro p
 nelle forme stabilite dalla legge organica comunale e patriziale.
 I beni pertinenti ai servizi pubblici monopolizzati si ritengono di patrimonio privato.
 3 Autorizzazione governativa
-Art. 175181) Il Consiglio di Stato può autorizzare il Comune od il Patriziato, ad istanza della municipalità od
+Art. 175190) Il Consiglio di Stato può autorizzare il Comune od il Patriziato, ad istanza della municipalità od
 amministrazione, a contrarre mutuo ed a costituire in pegno gli immobili del patrimonio privato dell’ente,
 ancorché non consentiti dai due terzi dei presenti all’assemblea (LOC, art. 31 e 61 cpv. 2), quando la
 risoluzione sia stata approvata dalla maggioranza assoluta e risulti d’altronde che l’operazione stessa è
@@ -1229,6 +1247,7 @@ La notiﬁcazione dovrà inoltre contenere l’oﬀerta, in nome del compratore 
 prezzo od il valore dichiarato ai creditori aventi grado utile, e la dichiarazione di acconsentire alla vendita
 ove ne sia fatta domanda a norma dell’articolo seguente.
 b) Domanda di vendita
+
 Art. 178
 Entro il termine di un mese dalla detta notiﬁcazione, qualunque dei creditori inscritti il cui credito
 cogli accessori non sia intieramente coperto dal prezzo o dal valore dichiarato, o qualunque dei relativi
@@ -1253,7 +1272,6 @@ Nel compilarla l’uﬃciale si attiene alle norme stabilite dagli art. 146, 147
 esecuzione e sul fallimento.
 Le contestazioni relative hanno luogo a norma dell’art. 148 della legge medesima.
 d) Termini
-
 Art. 180
 parti.
 
@@ -1272,9 +1290,9 @@ III Ipoteche legali
 Art. 183
 Sono riconosciute le seguenti ipoteche legali senza l’obbligo d’iscrizione nel registro fondiario
 (836):
-1. 182)allo Stato e ai Comuni, sopra tutti gli immobili situati nel Cantone, per il pagamento di tutte le
+1. 191)allo Stato e ai Comuni, sopra tutti gli immobili situati nel Cantone, per il pagamento di tutte le
 imposte cantonali e comunali che hanno una relazione particolare con l’immobile;
-2. 183)
+2. 192)
 3. ai consorzi di arginatura, miglioramento del suolo, raggruppamento di terreni e simili per i rispettivi
 contributi sopra tutti i beni situati nel comprensorio.
 Tutte queste ipoteche legali hanno il medesimo ordine e prevalgono agli altri pegni immobiliari.
@@ -1294,12 +1312,13 @@ I Pegno sul bestiame
 Art. 186
 Le operazioni di pegno sul bestiame senza trasferimento del possesso (885) potranno essere
 fatte solo dalla Banca dello Stato e dagli istituti di prestito e dalle società cooperative a ciò specialmente
-autorizzate dal Consiglio di Stato184)
+
+autorizzate dal Consiglio di Stato193)
 La concessione conferisce la privativa dell’esercizio nel territorio per il quale essa è fatta.
 I consorzi di allevamento e le società di assicurazione del bestiame saranno prese in ispeciale
 considerazione.
 II Istituti di prestito a pegno
-1 Autorizzazione185)
+1 Autorizzazione194)
 Art. 187
 L‘autorizzazione ad esercitare un istituto di prestito a pegno (907-915) è data dal Consiglio di
 Stato, sotto riserva della istituzione dell’esercizio di stato.
@@ -1309,8 +1328,8 @@ Il Consiglio di Stato ﬁssa mediante regolamento i requisiti per il rilascio de
 per la revoca della stessa, le disposizioni circa l'esercizio del prestito a pegno, le esigenze della contabilità
 e le relative modalità di controllo, la vigilanza da parte del Dipartimento competente, le misure disciplinari, la
 tassa di autorizzazione, per un massimo di fr. 1000.- e la tassa annua di esercizio, per un massimo di fr.
-500.-.186)
-Art. 187a187)
+500.-.195)
+Art. 187a196)
 Contro ogni decisione del Consiglio di Stato e del Dipartimento competente in materia di
 prestito a pegno è dato ricorso al Tribunale cantonale amministrativo entro quindici giorni.
 2 Incanti
@@ -1319,19 +1338,15 @@ Art. 188
 La vendita degli oggetti (910) avviene a mezzo dell’ufficio delle esecuzioni.
 
 3 Obbligazioni fondiarie
-
-Art. 189
-
-...188)
+Art. 189 ...197)
 CAPITOLO QUARTO
 Possesso e registro fondiario
 A Azioni possessorie
 (Art. da 926 a 929 CCS)
-
 I ...
 Art. 190
 
-...189)
+...198)
 
 II Provvedimenti d’urgenza
 Art. 191 Così l’attore come il convenuto possono chiedere al pretore delle misure provvisionali, in ispecie
@@ -1349,7 +1364,7 @@ Eccezionalmente la liquidazione del danno può essere rinviata a nuovo giudizio.
 IV ...
 Art. 193
 
-...190)
+...199)
 B. Registro fondiario
 
 I Rinvio
@@ -1359,7 +1374,8 @@ saranno regolate da speciali decreti legislativi.
 TITOLO IV
 DELLE OBBLIGAZIONI
 I Responsabilità dei funzionari
-Art. 195191) La responsabilità degli enti pubblici e degli agenti pubblici è regolata da una legge speciale.
+Art. 195200) La responsabilità degli enti pubblici e degli agenti pubblici è regolata da una legge speciale.
+
 II Incanti pubblici
 1 Norma
 Art. 196 Riservate le disposizioni di legge sull’esecuzione e il fallimento, gli incanti pubblici prescritti dalla
@@ -1370,12 +1386,12 @@ mediante affissione all’albo del comune dove si trovano i beni e dei due vicin
 2 ...
 Art. 197
 
-...192)
+...201)
 
 III ...
 Art. 197bis
 
-...193)
+...202)
 TITOLO V
 DISPOSIZIONI TRANSITORIE
 A Diritto di famiglia e successorio
@@ -1387,8 +1403,7 @@ saranno proseguite e decise colle norme della legge 26 gennaio 1903.
 II Regime dei beni
 1 Regime legale anteriore al 1° gennaio 1912
 a) Conservazione di fronte ai terzi
-
-Art. 199194) I coniugi sposati, senza convenzione matrimoniale che intendono rendere opponibile ai terzi il
+Art. 199203) I coniugi sposati, senza convenzione matrimoniale che intendono rendere opponibile ai terzi il
 loro precedente regime di beni, devono fare insieme, anteriormente al 1° gennaio 1912, un’analoga
 dichiarazione scritta all’Ufficio dei registri del loro domicilio per l’iscrizione nel registro dei beni matrimoniali.
 b) Abbandono nei rapporti fra coniugi
@@ -1402,7 +1417,7 @@ prima dell’entrata in vigore del CCS, nel senso dell’art. 10 del Titolo ﬁn
 anteriormente al 1° gennaio 1912, all’uﬃcio dei registri del loro domicilio per l’iscrizione nel registro dei beni
 matrimoniali.
 3 Controversie circa il regime anteriore
-Art. 201a195)
+Art. 201a204)
 La competenza per giudicare in merito a controversie fra coniugi che mantengono il
 regime matrimoniale del diritto anteriore (art. 9 e) e 10 b) Tit. Fin. CC) è demandata al giudice competente
 per le misure giudiziarie a protezione dell’unione coniugale (art. 4 cifra 5 LAC e 419 CPC).
@@ -1425,23 +1440,24 @@ tutele non più ammissibili secondo il Codice stesso segnatamente quelle sui min
 madre (274).
 La soppressione delle singole tutele deve essere preceduta dal rendimento deﬁnitivo dei conti alla
 municipalità da parte del curatore.
+
 In tutti i casi previsti dall’art. 290 CCS, la delegazione tutoria si fa consegnare un inventario della sostanza
 dei figli.
 Il Consiglio di Stato provvederà per l’esecuzione di questo articolo.
 B Diritti reali ed ipoteche preesistenti
 Art. 205
 
-...196)
+...205)
 
 Riscatto
-Art. 206197) Qualora una parte di ediﬁcio non abbia i requisiti dell’art. 712 b del Codice civile svizzero,
+Art. 206206) Qualora una parte di ediﬁcio non abbia i requisiti dell’art. 712 b del Codice civile svizzero,
 abbia inoltre un valore di poca entità e rappresenti per il suo proprietario un’utilità minima, il proprietario
 della parte principale può domandarne all’ufficiale del registro fondiario il riscatto al giusto valore.
 L’uﬃciale del registro fondiario decide dopo aver fatto allestire, se necessario, i piani dal geometra e dopo
 aver proceduto ad un esperimento di conciliazione. La decisione dell’uﬃciale del registro fondiario può
 essere impugnata entro 30 giorni davanti al Pretore che giudica secondo la procedura stabilita dagli art. 361
 - 372 del Codice di procedura civile. È esclusa la competenza del Giudice di pace: è riservata quella del
-Tribunale di appello come agli art. 302 - 305 del Codice di procedura civile.198)
+Tribunale di appello come agli art. 302 - 305 del Codice di procedura civile.207)
 Il riscatto non può essere chiesto dopo che sia stato eﬀettuato l’adeguamento della proprietà per piani
 originaria.
 1 Altri diritti aboliti
@@ -1449,7 +1465,6 @@ Art. 207
 Gli altri diritti reali esistenti a norma delle leggi cantonali, ma che non possono più essere
 costituiti secondo il CCS, come l’anticresi, il livello e le piantagioni sul fondo altrui (678 e 20 Tit. ﬁn.), sono
 mantenuti fino alla loro estinzione e regolati, in difetto di titolo, secondo la consuetudine.
-
 2 Loro iscrizione
 Art. 208
 Tutti questi diritti devono essere menzionati nel registro fondiario e nei registri provvisori
@@ -1485,9 +1500,10 @@ renderanno imprescrittibile il credito che garantiscono senza bisogno di rinnova
 §. Le delegazioni emesse dagli Istituti di credito prima dell’entrata in vigore del CCS, sotto forma di
 obbligazioni ipotecarie rappresentanti delle quote determinate in un prestito ipotecario unico, sono pariﬁcate
 in genere ai titoli di prestito con garanzia immobiliare disciplinati dagli art. 875 CCS e seguenti con le
-conseguenze previste dall’art. 33 del titolo finale del Codice stesso199)
+conseguenze previste dall’art. 33 del titolo finale del Codice stesso208)
 2 Posti di pegno
-Art. 213200) I creditori garantiti da ipoteche costituite prima dell’entrata in vigore del CCS, conservano il
+
+Art. 213209) I creditori garantiti da ipoteche costituite prima dell’entrata in vigore del CCS, conservano il
 diritto di subentrare nel grado delle ipoteche precedenti.
 Questo diritto sarà annotato d’ufficio nel registro fondiario.
 3 Ipoteche legali
@@ -1509,27 +1525,15 @@ delle quote (art. 7, n. 4 e 6, legge ipotecaria e art. 837 e 838 CCS), non iscri
 potranno essere iscritte fino a tre mesi dall’entrata in vigore del nuovo Codice.
 TITOLO VI
 DISPOSIZIONI DIVERSE ED ABROGATIVE
-Art. 217
-
-Col 1°gennaio 1912 restano abrogati:
-
-a.
-b.
-c.
-d.
-e.
-
-il Codice civile ticinese del 15 novembre 1882 e le successive variazioni dello stesso;
-la legge sulle curatele del 6 giugno 1846;
-la legge sullo stato civile e sul matrimonio del 4 dicembre 1878;
-la legge ipotecaria 21 ottobre 1891;
-ed ogni altra incompatibile od in contraddizione colla presente.
-
+Art. 217 Col 1°gennaio 1912 restano abrogati:
+a. il Codice civile ticinese del 15 novembre 1882 e le successive variazioni dello stesso;
+b. la legge sulle curatele del 6 giugno 1846;
+c. la legge sullo stato civile e sul matrimonio del 4 dicembre 1878;
+d. la legge ipotecaria 21 ottobre 1891;
+e. ed ogni altra incompatibile od in contraddizione colla presente.
 Art. 218
 La presente legge di natura urgente, riservata, in quanto necessaria, la ratiﬁca del Consiglio
-201)
-federale,
-entra in vigore col 1° gennaio 1912 ad eccezione degli art. 199 e 201 che entrano in vigore col
+federale,210)entra in vigore col 1° gennaio 1912 ad eccezione degli art. 199 e 201 che entrano in vigore col
 1° luglio 1911.
 
 Pubblicata nel BU 1911, 69.
@@ -1601,7 +1605,6 @@ modifica: BU 1966, 365.
 19)
 Cifra modiﬁcata dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125; precedente
 modifica: BU 1966, 365.
-
 20)
 Cifra modiﬁcata dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125; precedente
 modifica: BU 1966, 365.
@@ -1705,7 +1708,6 @@ Cifra modiﬁcata dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415; in
 47)
 Cifra modiﬁcata dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415; introdotta dal L
 20.4.1966 - BU 1966, 365;
-
 48)
 
 Cifra introdotta dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415.
@@ -1731,253 +1733,257 @@ Cifra introdotta dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415.
 Cifra introdotta dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415.
 
 54)
-Art. modiﬁcato dal DL 17.2.1971; in vigore dal 1.1.1972 - BU 1971, 267; precedente modiﬁca:
-BU 1925, 19; BU 1966, 365.
+
+Nota marginale introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
+
 55)
-Art. modiﬁcato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265; precedente
-modifica: BU 1925, 19.
+
+Cifra introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
+
 56)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
+
+Cifra introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
+
 57)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358); precedenti modifiche: BU 1925, 19; BU 1978, 25; BU 1989, 265.
+
+Cifra introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
+
 58)
 
-Marginale modificata dalla L 15.6.1937; in vigore dal 1.7.1937 - BU 1937, 205.
+Cifra introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
 
 59)
 
-Art. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
+Cifra introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
 
 60)
-Art. modiﬁcato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265; precedente
-modifica: BU 1925, 19.
+
+Cifra introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
+
 61)
 
-Nota marginale modificata dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80.
+Cifra introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
 
 62)
-Numero e art. modiﬁcati dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80; precedenti
-modifiche: BU 1970, 163; BU 1993, 25.
+Art. modiﬁcato dal DL 17.2.1971; in vigore dal 1.1.1972 - BU 1971, 267; precedente modiﬁca:
+BU 1925, 19; BU 1966, 365.
 63)
+Art. modiﬁcato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265; precedente
+modifica: BU 1925, 19.
+64)
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal
+1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
+
+65)
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
+3.2.2000 R provvisorio - BU 1999, 358); precedenti modifiche: BU 1925, 19; BU 1978, 25; BU 1989, 265.
+66)
+
+Art. introdotto dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
+
+67)
+
+Marginale modificata dalla L 15.6.1937; in vigore dal 1.7.1937 - BU 1937, 205.
+
+68)
+
+Art. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
+
+69)
+Art. modiﬁcato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265; precedente
+modifica: BU 1925, 19.
+70)
 
 Nota marginale modificata dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80.
 
-64)
+71)
+Numero e art. modiﬁcati dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80; precedenti
+modifiche: BU 1970, 163; BU 1993, 25.
+72)
+
+Nota marginale modificata dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80.
+
+73)
 Numero e art. modiﬁcati dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80; introdotto
 dalla L 2.11.1987 - BU 1988, 64.
-65)
+74)
 1988, 335.
 
 Cifra abrogata dalla L 24.10.1988; in vigore dal 6.12.1988 (materialmente dal 1.1.1998 - BU
 
-66)
-
-Cpv. introdotto dalla L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
-
-67)
-
-Cpv. introdotto dalla L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
-
-68)
-Cpv. abrogato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 375; introdotta dalla L
-14.1.1925 - BU 1925, 19.
-69)
-
-Cifra abrogata dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265.
-
-70)
-
-Cifra abrogata dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265.
-
-71)
-
-Cifra introdotta dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
-
-72)
-
-Cifra introdotta dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
-
-73)
-Cpv. abrogato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265; precedente modiﬁca:
-BU 1978, 25.
-74)
-
-Cpv. introdotto dalla L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
-
 75)
 
-Cifra abrogata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
+Cpv. introdotto dalla L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
 
 76)
 
-Cifra abrogata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
+Cpv. introdotto dalla L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
 
 77)
-
-Cifra modificata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
-
+Cpv. abrogato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 375; introdotta dalla L
+14.1.1925 - BU 1925, 19.
 78)
 
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Cifra abrogata dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265.
 
 79)
-Art. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente modiﬁca:
-BU 1978, 25.
+
+Cifra abrogata dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265.
+
 80)
 
-Nota marginale introdotta dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Cifra introdotta dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
 
 81)
-Art. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente modiﬁca:
-BU 1925, 19.
+
+Cifra introdotta dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
+
 82)
-
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-
+Cpv. abrogato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265; precedente modiﬁca:
+BU 1978, 25.
 83)
-Numero e art. modiﬁcati dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedenti
-modifiche: BU 1966, 28; BU 1989, 265.
+
+Cpv. introdotto dalla L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
+
 84)
-Art. modiﬁcato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 212 e 281; introdotto dalla L
-30.9.1996 - BU 1997, 47.
+
+Cifra abrogata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
+
 85)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 130.
+Cifra abrogata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
 
 86)
 
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Cifra modificata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
 
 87)
-Art. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedenti modiﬁche:
-BU 1966, 128; BU 1973, 201; BU 1989, 265; BU 1994, 143.
+
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+
 88)
-Lett. abrogata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358).
+Art. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente modiﬁca:
+BU 1978, 25.
 89)
-Cpv. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358).
-90)
 
 Nota marginale introdotta dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
+90)
+Art. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente modiﬁca:
+BU 1925, 19.
 91)
-Numero e art. modiﬁcati dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente
-modifica: BU 1982, 111.
 92)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
+
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Numero e art. modiﬁcati dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedenti
+
+modifiche: BU 1966, 28; BU 1989, 265.
 93)
-Art. modiﬁcato dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 392; precedente modiﬁca:
-BU 1988, 125.
+Art. modiﬁcato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 212 e 281; introdotto dalla L
+30.9.1996 - BU 1997, 47.
 94)
-Cpv. modiﬁcato dal DL 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 509; precedenti
-modifiche: BU 1963, 3; BU 1985, 217.
+
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 130.
+
 95)
 
-Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
 96)
-
-Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
-
+Art. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedenti modiﬁche:
+BU 1966, 128; BU 1973, 201; BU 1989, 265; BU 1994, 143.
 97)
-
-Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
-
+Lett. abrogata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
+3.2.2000 R provvisorio - BU 1999, 358).
 98)
-
-Art. modificato dalla L 26.1.2004; in vigore dal 5.4.2004 - BU 2004, 169.
-
+Cpv. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
+3.2.2000 R provvisorio - BU 1999, 358).
 99)
 
-Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
+Nota marginale introdotta dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
 100)
-
-Art. modificato dalla L 23.2.1983; in vigore dal 1.6.1985 - BU 1985, 217.
-
+Numero e art. modiﬁcati dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente
+modifica: BU 1982, 111.
 101)
-
-Nota marginale modificata dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
-
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000
+R provvisorio - BU 1999, 358).
 102)
-Art. modiﬁcato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; precedenti modiﬁche:
-BU 1925, 19; BU 1954, 171; BU 1999, 358; BU 2000, 25.
+Art. modiﬁcato dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 392; precedente modiﬁca:
+BU 1988, 125.
 103)
-
-Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
-
+Cpv. modiﬁcato dal DL 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 509; precedenti
+modifiche: BU 1963, 3; BU 1985, 217.
 104)
 
-Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
+Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 
 105)
 
-Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
+Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 
 106)
 
-Art. introdotto dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 140.
+Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 
 107)
 
-Art. introdotto dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 140.
+Art. modificato dalla L 26.1.2004; in vigore dal 5.4.2004 - BU 2004, 169.
 
 108)
 
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 
 109)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358); precedenti modifiche: BU 1954, 171; BU 1978, 25; BU 1997, 47.
+
+Art. modificato dalla L 23.2.1983; in vigore dal 1.6.1985 - BU 1985, 217.
+
 110)
-Art. abrogato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; precedenti modiﬁche:
-BU 1954, 171; BU 1979, 31.
+
+Nota marginale modificata dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
+
 111)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
+Art. modiﬁcato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; precedenti modiﬁche:
+BU 1925, 19; BU 1954, 171; BU 1999, 358; BU 2000, 25.
 112)
-Cpv. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358).
+
+Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
+
 113)
-Cpv. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedenti modiﬁche:
-BU 1954, 171; BU 1978, 25.
+
+Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
+
 114)
 
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
 
 115)
 
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Art. introdotto dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 140.
 
 116)
-Art. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente modiﬁca:
-BU 1973, 201.
+Art. abrogato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579; precedente modiﬁca: BU
+2005, 140.
 117)
 
 Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
 118)
-Numero e art. modiﬁcati dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente
-modifica: BU 1973, 201.
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
+3.2.2000 R provvisorio - BU 1999, 358); precedenti modifiche: BU 1954, 171; BU 1978, 25; BU 1997, 47.
+
 119)
-
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-
+Art. abrogato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; precedenti modiﬁche:
+BU 1954, 171; BU 1979, 31.
 120)
-Numero e art. modiﬁcati dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente
-modifica: BU 1973, 201.
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal
+1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
 121)
-
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-
+Cpv. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al
+3.2.2000 R provvisorio - BU 1999, 358).
 122)
-
-Art. introdotto dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 212 e 281.
-
+Cpv. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedenti modiﬁche:
+BU 1954, 171; BU 1978, 25.
 123)
 
 Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
@@ -1987,289 +1993,322 @@ Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
 125)
-Art. modiﬁcato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367. Precedenti modiﬁche:
-BU 1951, 87; BU 1973, 201; BU 1978, 25; BU 1997, 47.
+Art. modiﬁcato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente modiﬁca:
+BU 1973, 201.
 126)
 
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
 127)
-
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-
+Numero e art. modiﬁcati dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente
+modifica: BU 1973, 201.
 128)
 
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
 129)
+Numero e art. modiﬁcati dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente
+modifica: BU 1973, 201.
+130)
 
 Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
-130)
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1973, 201; BU 1978, 25.
 131)
+
+Art. introdotto dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 212 e 281.
+
+132)
 
 Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 
-132)
+133)
+
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+
+134)
+Art. modiﬁcato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367. Precedenti modiﬁche:
+BU 1951, 87; BU 1973, 201; BU 1978, 25; BU 1997, 47.
+135)
+
+Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+
+136)
+
+Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+
+137)
+
+Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+
+138)
+
+Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+
+139)
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1973, 201; BU 1978, 25.
+140)
+
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+
+141)
 1978, 25.
 
 Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modiﬁca: BU
 
-133)
+142)
 
 Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 
-134)
+143)
 Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
 1951, 87; BU 1997, 47.
-135)
+144)
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
 1925, 19; 1951, 87; BU 1989, 265; BU 1997, 47.
-136)
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1951, 87; BU 1997, 47.
-137)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; introdotto dalla L
-30.9.1996: BU 1997, 47.
-138)
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1951, 87; BU 1997, 47.
-139)
-
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
-
-140)
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1951, 87; BU 1997, 47.
-141)
-
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
-
-142)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1993, 357 e 359.
-143)
-1997, 47.
-
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modiﬁca: BU
-
-144)
-
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367.
 
 145)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1925, 19; BU 1978, 25; BU 1993, 357 e 360; BU 1997, 47.
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1951, 87; BU 1997, 47.
 146)
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; introdotto dalla L
 30.9.1996: BU 1997, 47.
 147)
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1951, 87; BU 1997, 47.
+148)
 
 Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 
-148)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1925, 19; BU 1978, 25; BU 1993, 357 e 359; BU 1997, 47.
 149)
-1925, 19.
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1951, 87; BU 1997, 47.
+150)
+
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+
+151)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1993, 357 e 359.
+152)
+1997, 47.
 
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modiﬁca: BU
 
-150)
+153)
 
 Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367.
 
-151)
+154)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1925, 19; BU 1978, 25; BU 1993, 357 e 360; BU 1997, 47.
+155)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; introdotto dalla L
+30.9.1996: BU 1997, 47.
+156)
 
 Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 
-152)
+157)
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1925, 19; BU 1993, 357 e 359.
-
-153)
+1925, 19; BU 1978, 25; BU 1993, 357 e 359; BU 1997, 47.
+158)
 1925, 19.
 
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modiﬁca: BU
 
-154)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1993, 357 e 359.
-155)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1925, 19; BU 1993, 357 e 359.
-156)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1993, 357 e 359.
-157)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1925, 19; BU 1993, 357 e 359.
-158)
-1925, 19.
-
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modiﬁca: BU
-
 159)
 
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357.
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367.
 
 160)
-1925, 19.
-
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modiﬁca: BU
-
-161)
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedenti modiﬁche:
-BU 1925, 19; BU 1978, 25.
-162)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1993, 357 e 359.
-163)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1925, 19; BU 1978, 25; BU 1982, 111; BU 1993, 357 e 359.
-164)
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
-1993, 357 e 359.
-165)
 
 Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 
-166)
-Art. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-167)
+161)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1925, 19; BU 1993, 357 e 359.
+162)
+1925, 19.
 
-Art. abrogato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modiﬁca: BU
+
+163)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1993, 357 e 359.
+164)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1925, 19; BU 1993, 357 e 359.
+165)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1993, 357 e 359.
+166)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1925, 19; BU 1993, 357 e 359.
+167)
+1925, 19.
+
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modiﬁca: BU
 
 168)
 
-Art. modificato dalla L 1.12.1921; in vigore dal 20.1.1922 - BU 1922, 21.
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357.
 
 169)
+1925, 19.
+
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modiﬁca: BU
+
+170)
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedenti modiﬁche:
+BU 1925, 19; BU 1978, 25.
+171)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1993, 357 e 359.
+172)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1925, 19; BU 1978, 25; BU 1982, 111; BU 1993, 357 e 359.
+173)
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modiﬁche: BU
+1993, 357 e 359.
+174)
+
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+
+175)
+Art. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000
+R provvisorio - BU 1999, 358).
+176)
+
+Art. abrogato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
+
+177)
+
+Art. modificato dalla L 1.12.1921; in vigore dal 20.1.1922 - BU 1922, 21.
+
+178)
 Art. modiﬁcato dal DL 17.2.1971; in vigore dal 1.1.1972 - BU 1971, 267; precedente modiﬁca:
 BU 1925, 19.
-170)
+179)
 
 Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 
-171)
+180)
 
 Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 
-172)
+181)
 
 Art. modificato dal DL 17.2.1971; in vigore dal 1.1.1972 - BU 1971, 267.
 
-173)
+182)
 
 Art. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.;
 
-174)
+183)
 
 Art. modificato dalla L 14.3.1994; in vigore dal 17.5.1994 - BU 1994, 143. Cfr. art. 99b.
 
-175)
+184)
 
 Art. introdotto dalla L 14.3.1994; in vigore dal 17.5.1994 - BU 1994, 143.
 
-176)
+185)
 Corrisponde al vecchio art. 99, modiﬁcato dalla L 14.3.1994 - BU 1994, 143; precedenti
 modifiche: BU 1969, 153; BU 1987, 221.
-177)
+186)
 
 Codice civile del Cantone Ticino del 15.11.1882 - BU 1882, 249.
 
-178)
+187)
 
 Art. abrogato dalla L 15.1.1940; in vigore dal 1.1.1941 - BU 1940, 241.
 
-179)
+188)
 
 Art. introdotto dalla L 28.4.1992; in vigore dal 1.1.1995 - BU 1994, 523.
 
-180)
+189)
 Art. modiﬁcato dalla L 25.2.1992; in vigore dal 3.4.1992 - BU 1992, 129; precedente modiﬁca:
 BU 1972, 59.
-181)
+190)
 
 Art. modificato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265.
 
-182)
+191)
 Cifra modiﬁcata dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 216; precedente modiﬁca:
 BU 1925, 19.
-183)
+192)
 
 Cifra abrogata dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 216.
 
-184)
+193)
 
 Cpv. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
 
-185)
+194)
 
 Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
-186)
+195)
 
 Cpv. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
-187)
+196)
 
 Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
-188)
+197)
 
 Art. abrogato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 
-189)
-
-Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
-
-190)
-
-Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
-
-191)
-
-Art. modificato dalla L 24.10.1988; in vigore dal 1.1.1990 - BU 1989, 337.
-
-192)
-
-Art. abrogato dalla LF 21.12.1937 (CPS); in vigore dal 1.1.1942 - RS 311.0
-
-193)
-Art. abrogato dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415; introdotto dal DL
-15.6.1937 - BU 1937, 205.
-194)
-
-Art. modificato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
-
-195)
-
-Art. introdotto dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
-
-196)
-
-Art. abrogato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
-
-197)
-
-Art. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
-
 198)
 
-Cpv. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
+Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 
 199)
 
-Cpv. introdotto dal DL 6.7.1916; in vigore dal 10.10.1916 - BU 1916, 109.
+Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 
 200)
 
-Art. modificato dal DL 1.12.1916; in vigore dal 19.12.1916 - BU 1916, 166.
+Art. modificato dalla L 24.10.1988; in vigore dal 1.1.1990 - BU 1989, 337.
 
 201)
+
+Art. abrogato dalla LF 21.12.1937 (CPS); in vigore dal 1.1.1942 - RS 311.0
+
+202)
+Art. abrogato dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415; introdotto dal DL
+15.6.1937 - BU 1937, 205.
+203)
+
+Art. modificato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
+
+204)
+
+Art. introdotto dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
+
+205)
+
+Art. abrogato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
+
+206)
+
+Art. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
+
+207)
+
+Cpv. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
+
+208)
+
+Cpv. introdotto dal DL 6.7.1916; in vigore dal 10.10.1916 - BU 1916, 109.
+
+209)
+
+Art. modificato dal DL 1.12.1916; in vigore dal 19.12.1916 - BU 1916, 166.
+
+210)
 
 Art. modificato dal DL 1.12.1916; in vigore dal 19.12.1916 - BU 1916, 166.
