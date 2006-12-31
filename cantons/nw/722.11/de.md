@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "722.11"
 title: "Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz der Gewässer"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/64367/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12336"
 format: "pdf"
 ---
@@ -310,8 +310,8 @@ Sanierungsplan, Kanalisationsrichtplan und generelles Kanalisationsprojekt
 1 Der Kanton erstellt für die Anpassung oder Aufhebung aller verunreinigenden Einleitungen und Versickerungen einen
 kantonalen Sanierungsplan.
 2 Die Gemeinden haben gemäss den Bestimmungen der Bundesgesetzgebung einen Kanalisationsrichtplan und ein
-generelles Kanalisa-tionsprojekt zu erstellen; die bestehenden generellen Kanalisationsprojekte, die den Vorschriften
-des Bundesrechtes nicht entsprechen, müssen diesen angepasst werden.
+generelles Kanalisationsprojekt zu erstellen; die bestehenden generellen Kanalisationsprojekte, die den Vorschriften des
+Bundesrechtes nicht entsprechen, müssen diesen angepasst werden.
 3 Die Fristen für die Erstellung von Kanalisationsrichtplänen und generellen Kanalisationsprojekten sowie für die
 Anpassung bestehender Kanalisationsprojekte werden durch den Regierungsrat festgesetzt.
 4 Das generelle Kanalisationsprojekt und der Zonenplan der Gemeinde sind in Übereinstimmung zu bringen; der
@@ -658,13 +658,14 @@ Strafnorm
 
 Widerhandlungen gegen die Bestimmungen der kantonalen Gesetzgebung über den Gewässerschutz und der sich
 darauf stützenden Verfügungen und Entscheide werden, sofern nicht die Strafbestimmungen des Bundesrechts zur
-Anwendung gelangen, mit Busse oder Haft bestraft.
+Anwendung gelangen, mit Busse 17 bestraft.
 § 46
 
 Rechtskraft
 
 1 Diese Vollziehungsverordnung untersteht dem fakultativen Referendum.
 2 Sie tritt unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 46 des Organisationsgesetzes 8 in
+
 Kraft.
 3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Vollziehungsverordnung
 vom 6. April 1968 zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz der Gewässer gegen
@@ -734,3 +735,7 @@ NG 265.5
 16
 
 Fassung gemäss Landratsbeschluss vom 26. Januar 2005, A 2005, 153, 1258; in Kraft seit 1. September 2005
+
+17
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
