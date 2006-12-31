@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.0"
 title: "Loi sur l'aide au logement"
 lang: "fr"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/53366/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/53367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10041"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ décembre
 Loi
 sur l'aide au logement (LAL)
 
-Etat en
-janvier 1996
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 13 novembre 1985,
@@ -315,8 +316,6 @@ Mesures
 d'encouragement
 
 Art. 24 Les mesures d'encouragement sont les suivantes:
-a) cautionnement d'emprunts;
-b) garantie d'un plan d'échelonnement des charges.
 
 Cautionnement
 d'emprunts
@@ -333,6 +332,10 @@ Art. 26 1L'Etat peut garantir des avances consenties afin de réduire les
 charges du logement dans le cadre d'un plan prévoyant leur adaptation
 périodique jusqu'au remboursement intégral des avances et des intérêts
 composés calculés sur celle-ci.
+
+a) cautionnement d'emprunts;
+b) garantie d'un plan d'échelonnement des charges.
+
 2
 
 Le plan d'échelonnement des charges doit être approuvé par l'autorité qui
@@ -529,8 +532,8 @@ radiation.
 Dispositions
 pénales
 
-Art. 41 Celui qui contrevient à la loi ou à ses dispositions d'application sera
-puni des arrêts ou de l'amende.
+Art. 4111) Celui qui contrevient à la loi ou à ses dispositions d'application sera
+puni de l'amende.
 
 CHAPITRE 7
 Dispositions transitoires et finales
@@ -538,9 +541,9 @@ Abrogation
 
 Art. 42 La présente loi abroge toutes dispositions contraires, notamment:
 a) les articles 19 à 27 du décret concernant l'encouragement à la construction
-de logements, du 25 mars 196811);
+de logements, du 25 mars 196812);
 b) les articles premier à 9 du décret concernant l'encouragement à la
-construction de logements, du 21 mars 197212).
+construction de logements, du 21 mars 197213).
 Art. 43 Le Conseil d'Etat prend toutes mesures utiles pour la dissolution de la
 fondation de droit privé créée et régie par les articles 19 à 27 du décret
 concernant l'encouragement de la construction de logements, du 25 mars
@@ -565,9 +568,11 @@ Loi promulguée par arrêté du 2 avril 1986.
 L'entrée en vigueur est fixée avec effet au 1er juillet 1986.
 
 11)
-12)
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RSN 841.25
+13)
 RSN 841.26
+12)
 
 7
