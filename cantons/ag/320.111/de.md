@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.111"
 title: "Verordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/7/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/8/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2"
 format: "pdf"
 ---
@@ -304,10 +304,8 @@ zuhanden des Bundesrates über den Vollzug des eidgenössischen Epidemiengesetze
 
 Strafbestimmung
 
-§ 24
-Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Art. 35 des Eidgenössischen Epidemiengesetzes vom 18.
-Dezember 1970 5) mit Haft oder Busse bestraft.
-
+§ 24 5)
+Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Art. 35 des Eidgenössischen Epidemiengesetzes vom 18. Dezember 1970 6) mit Busse bestraft.
 1) SR 818.61
 2) SR 818.61
 3) Fassung
@@ -318,7 +316,10 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 4) Fassung gemäss Ziff. 39 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 388).
-5) SR 818.101
+5) Fassung gemäss Ziffer I./4. der Verordnung über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 353).
+6) SR 818.101
 
 6
 
