@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Legge federale del 15 dicembre 2000 sulla protezione contro le sostanze e i preparati pericolosi (Legge sui prodotti chimici, LPChim)"
 short: "LPChim"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20050801-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge federale
 sulla protezione contro le sostanze e i preparati pericolosi
 (Legge sui prodotti chimici, LPChim)
-del 15 dicembre 2000 (Stato 30 novembre 2004)
+del 15 dicembre 2000 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 110 capoverso 1 lettera a e 118 capoverso 2 lettera a
@@ -77,7 +77,7 @@ FF 2000 590
 813.1
 Art. 3
 
-Commercio dei veleni
+Prodotti chimici
 
 Sostanze e preparati pericolosi
 
@@ -149,9 +149,9 @@ di domande d’omologazione per sostanze attive e preparati, nonché di altre
 notifiche e che è responsabile di coordinare le procedure e di pronunciare le
 decisioni necessarie;
 
-813.1
+Legge
 
-Prodotti chimici
+813.1
 
 i.
 
@@ -223,7 +223,7 @@ proprietà e pericoli sotto il profilo della salute, nonché sulle necessarie mi
 
 813.1
 
-Commercio dei veleni
+Prodotti chimici
 
 2 Il Consiglio federale emana prescrizioni concernenti il tipo, il contenuto e l’esten-
 
@@ -283,7 +283,7 @@ limitate nel tempo.
 
 813.1
 
-Prodotti chimici
+Legge
 
 Art. 11
 
@@ -343,7 +343,7 @@ singole vecchie sostanze.
 
 813.1
 
-Commercio dei veleni
+Prodotti chimici
 
 a.
 
@@ -419,7 +419,7 @@ le indicazioni essenziali per l’identificazione del prodotto;
 
 813.1
 
-Prodotti chimici
+Legge
 
 c.
 
@@ -513,7 +513,7 @@ stabilire la classificazione e la caratterizzazione di singole sostanze pericolo
 813.1
 Art. 20
 
-Commercio dei veleni
+Prodotti chimici
 
 Pubblicità
 
@@ -584,7 +584,7 @@ appaiono adeguate alla situazione dell’impresa. L’esecuzione di questa dispo
 
 813.1
 
-Prodotti chimici
+Legge
 
 è retta, fatti salvi gli articoli 42 e 45, dalla legge sul lavoro del 13 marzo 19643 e
 dalla legge federale del 20 marzo 19814 sull’assicurazione contro gli infortuni.
@@ -652,7 +652,7 @@ RS 832.20
 813.1
 Art. 29
 
-Commercio dei veleni
+Prodotti chimici
 
 Informazioni sull’aria all’interno di locali
 
@@ -705,7 +705,7 @@ presente legge e le comunicano alla Confederazione.
 
 813.1
 
-Prodotti chimici
+Legge
 
 Sezione 2: Confederazione
 Art. 33
@@ -796,7 +796,7 @@ di notifica comune.
 813.1
 Art. 36
 
-Commercio dei veleni
+Prodotti chimici
 
 Delega di compiti esecutivi
 
@@ -856,7 +856,7 @@ RS 946.51
 
 813.1
 
-Prodotti chimici
+Legge
 
 2 Entro i limiti delle attribuzioni conferitegli dalla presente legge, può concludere
 accordi di diritto internazionale pubblico che esulano dall’articolo 14 capoverso 1
@@ -934,7 +934,7 @@ Chiunque assume compiti secondo la presente legge soggiace all’obbligo del seg
 813.1
 Art. 44
 
-Commercio dei veleni
+Prodotti chimici
 
 Confidenzialità delle indicazioni
 
@@ -994,19 +994,12 @@ Il Consiglio federale stabilisce le tasse per l’esecuzione da parte delle auto
 
 813.1
 
-Prodotti chimici
+Legge
 
-Capitolo 6: Rimedi giuridici
+Capitolo 6:6 ...
 Art. 48
-1 Le decisioni pronunciate dalle autorità federali e fondate sulle presente legge sono
 
-impugnabili dinanzi alla Commissione di ricorso in materia di prodotti chimici. La
-medesima via di ricorso è data contro decisioni di terzi che adempiono compiti esecutivi della Confederazione.
-2 I Servizi di valutazione coinvolti nella procedura dinanzi all’autorità inferiore sono
-invitati ad uno scambio di scritti secondo l’articolo 57 della legge federale del
-20 dicembre 19686 sulla procedura amministrativa.
-
-Capitolo 7: Disposizioni penali
+Capitolo 7: Disposizioni penali7
 Art. 49
 
 Delitti
@@ -1051,18 +1044,10 @@ contravviene a misure ordinate in applicazione della clausola di salvaguardia
 2 Qualora da delitti di cui al capoverso 1 risulti un grave pericolo per gli esseri
 
 umani la pena è la detenzione fino a cinque anni o la multa fino a 500 000 franchi.
+3 È punito con la detenzione o con la multa chiunque intenzionalmente:
 
 6
-
-RS 172.021
-
-15
-
-813.1
-
-Commercio dei veleni
-
-3 È punito con la detenzione o con la multa chiunque intenzionalmente:
+7
 
 a.
 
@@ -1075,6 +1060,18 @@ b.
 viola l’obbligo di diligenza nell’utilizzare sostanze o preparati pericolosi
 mettendo consapevolmente in pericolo la vita o la salute di altre persone
 (art. 8, 21, 23 e 25 cpv. 1);
+
+Abrogato dal n. 90 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+
+15
+
+813.1
+
+Prodotti chimici
 
 c.
 
@@ -1119,8 +1116,6 @@ Contravvenzioni
 
 1 È punito con l’arresto o la multa fino a 20 000 franchi chiunque intenzionalmente:
 
-16
-
 a.
 
 viola prescrizioni relative al controllo autonomo (art. 5);
@@ -1153,10 +1148,6 @@ g.
 viola il suo obbligo di comunicazione alle autorità esecutive cantonali
 (art. 25 cpv. 2);
 
-813.1
-
-Prodotti chimici
-
 h.
 
 viola l’obbligo d’informazione oppure fornisce alle autorità esecutive indicazioni errate (art. 42 cpv. 2);
@@ -1172,6 +1163,13 @@ per infrazioni di sue prescrizioni esecutive il Consiglio federale può comminar
 l’arresto o la multa fino a 20 000 franchi se il reato è intenzionale e la multa se il
 colpevole ha agito per negligenza.
 4 Il tentativo e la complicità sono punibili.
+
+16
+
+813.1
+
+Legge
+
 5 In casi di esigua gravità si può rinunciare al perseguimento penale e ad infliggere
 
 una pena.
@@ -1182,7 +1180,7 @@ Art. 51
 
 Infrazioni commesse nell’azienda
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 19747 sul diritto penale amministrativo sono applicabili per i reati secondo la presente legge.
+Gli articoli 6 e 7 della legge federale del 22 marzo 19748 sul diritto penale amministrativo sono applicabili per i reati secondo la presente legge.
 Art. 52
 
 Perseguimento penale, denuncia
@@ -1205,22 +1203,9 @@ Disposizioni transitorie
 
 1 I dati rilevati dal Centro di documentazione tossicologica secondo il diritto previ-
 
-gente (art. 18 della L del 21 mar. 19698 sui veleni), in particolare quelli della lista
+gente (art. 18 della L del 21 mar. 19699 sui veleni), in particolare quelli della lista
 dei veleni (art. 4 della legge sui veleni), possono essere recepiti e ulteriormente
 utilizzati nel registro dei prodotti (art. 27), sempre che abbiano rilevanza per l’esecuzione della presente legge.
-
-7
-8
-
-RS 313.0
-RS 813.0
-
-17
-
-813.1
-
-Commercio dei veleni
-
 2 Le sostanze e i preparati che sono imballati e caratterizzati conformemente alle
 
 disposizioni previgenti possono essere immessi dal fabbricante ancora per un anno
@@ -1230,6 +1215,20 @@ in vigore della presente legge. Per tali sostanze e preparati l’elaborazione e
 
 all’entrata in vigore della presente legge si trovano già sul mercato, il Consiglio
 federale stabilisce una procedura semplice di notifica o di omologazione. Nel contempo prevede per questi casi un’adeguata proroga dei termini di cui al capoverso 2.
+
+8
+9
+
+RS 313.0
+[RU 1972 360, 1977 2249, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4, 1985 660,
+1991 362 II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004 4763 all. n. I]
+
+17
+
+813.1
+
+Prodotti chimici
+
 4 Le procedure di omologazione di sostanze e preparati ancora pendenti all’entrata in
 
 vigore della presente legge sono continuate e concluse dagli organi federali competenti secondo la presente legge e conformemente alle disposizioni della medesima.
@@ -1244,181 +1243,86 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne stabilisce l’entrata in vigore.
 
-Data dell’entrata in vigore:9
-art. 19 cpv. 2 lett. a e d, 34 cpv. 1 lett. e, 38, 49 cpv. 3 lett. e, all. n° II 2 (art. 39 cpv. 1bis della
-legge sulla protezione dell’ambiente): 1° gennaio 2005
-l’entrata in vigore delle altre disposizioni sarà determinata ulteriormente.
+Data dell’entrata in vigore: 1° agosto 200510
+art. 19 cpv. 2 lett. a e d, 34 cpv. 1 lett. e, 38, 49 cpv. 3 lett. e, all. n° II 2 (art. 39 cpv. 1bis
+della L sulla protezione dell’ambiente): 1° gennaio 200511
 
-9
+10
+11
 
 18
 
-DCF del 10 nov. 2004 (RU 2004 4780)
+O del 18 mag. 2005 (RU 2005 2293)
+DCF del 10 nov. 2004 (RU 2004 4781)
+
+Legge
 
 813.1
-
-Prodotti chimici
-
 Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge del 21 marzo 196910 sui veleni è abrogata.
+La legge del 21 marzo 196912 sui veleni è abrogata.
 II
 Le leggi federali qui appresso sono modificate come segue:
-
-1. Legge sulle dogane del 1° ottobre 192511
+1. Legge sulle dogane del 1° ottobre 192513
 Ingresso
-visti gli articoli 28–30 e 34ter della Costituzione federale12,
 ...
 Art. 109 cpv. 1 lett. f
-1 Istanze di ricorso sono:
-
-f.
-
-la Commissione di ricorso in materia di prodotti chimici per decisioni pronunciate dagli uffici doganali relative a sostanze pericolose per l’ambiente secondo
-la legge del 7 ottobre 198313 sulla protezione dell’ambiente (art. 26–29).
-
+...
 2. Legge del 7 ottobre 198314 sulla protezione dell’ambiente
 Ingresso
-visti gli articoli 24septies e 24novies capoversi 1 e 3 della Costituzione federale15,
 ...
 Art 7 cpv. 5 e 6ter
-5 Per sostanze s’intendono gli elementi chimici e i loro composti allo stato naturale o
-
-ottenuti mediante un processo produttivo. Sono loro equiparati i preparati (composti,
-miscele, soluzioni) e gli oggetti che contengono tali sostanze.
-10
-11
+...
+Art. 27 cpv. 2
+...
+Art. 39 cpv. 1bis, 2 lett. abis e 3 primo periodo
+...
+Art. 44 cpv. 3
+...
 12
 13
 14
-15
 
-RS 813.0
-RS 631.0
-Queste disposizioni corrispondono agli art. 101 e 133 della Costituzione federale
-del 18 apr. 1999 (RS 101).
-RS 814.01
-RS 814.01
-Queste disposizioni corrispondono agli art. 74 e 120 della Costituzione federale del
-18 apr. 1999 (RS 101).
+[RU 1972 360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4,
+1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7]
+RS 631.0. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 814.01. Le modifiche qui appresso sono inserite nella L menzionata.
 
 19
 
 813.1
-
-Commercio dei veleni
-
-6ter Per
-
-utilizzazione s’intende qualsiasi attività relativa a sostanze, organismi o
-rifiuti, segnatamente la produzione, l’importazione, l’esportazione, la messa in commercio, l’impiego, il deposito, il trasporto o lo smaltimento.
-Art. 27 cpv. 2
-
-2 Il Consiglio federale emana prescrizioni relative al tipo, al contenuto e all’entità
-
-dell’informazione dell’acquirente.
-Art. 39 cpv. 1bis, 2 lett. abis e 3 primo periodo
-1bis ...16
-2 Esso può stipulare accordi internazionali su:
-
-abis. sostanze pericolose per l’ambiente (art. 26–29);
-3 Prima di emanare ordinanze o di concludere accordi internazionali, consulta i
-
-Cantoni e le cerchie interessate; per le sostanze pericolose per l’ambiente sono
-applicabili le prescrizioni generali sulla procedura di consultazione. ...
-Art. 44 cpv. 3
-3 Determina quali dati rilevati sulle sostanze e sugli organismi in base alle legisla-
-
-zioni sui prodotti chimici, sulle derrate alimentari, sugli agenti terapeutici, sull’agricoltura, sulle epidemie e sulle epizoozie devono essere messi a disposizione dell’Ufficio federale.
 Art. 47 cpv. 4 primo periodo
-4 Le informazioni riservate ottenute nell’ambito dell’esecuzione della presente legge
-
-possono essere trasmesse ad autorità estere e ad organizzazioni internazionali soltanto se un accordo internazionale, decisioni di organizzazioni internazionali o una
-legge federale lo prevedono. ...
+...
 Art. 54 cpv. 2 e 3
-2 Sono riservate le norme procedurali derogatorie applicabili ai ricorsi contro le
-
-decisioni di cui all’articolo 41 capoversi 2 e 3. Prima di pronunciare la loro decisione, le autorità di ricorso di prima istanza sentono l’Ufficio federale.
-3 Contro le decisioni dell’Ufficio federale relative a sostanze pericolose per l’am-
-
-biente (art. 26–29) può essere interposto ricorso alla Commissione di ricorso in
-materia di prodotti chimici.
-
-16
-
-20
-
-La modificazione è stata inserita nell’O menzionata.
-
-Prodotti chimici
-
-813.1
-
-3. Legge del 18 dicembre 197017 sulle epidemie
+...
+3. Legge del 18 dicembre 197015 sulle epidemie
 Ingresso
-visti gli articoli 31bis capoverso 2, 64bis e 69 della Costituzione federale18,
 ...
 Art. 31
 Abrogato
-
-4. Legge del 28 aprile 199819 sull’agricoltura
+4. Legge del 29 aprile 199816 sull’agricoltura
 Ingresso
-visti gli articoli 31bis, 31octies, 32 e 64bis della Costituzione federale20,
 ...
 Art. 166 cpv. 2bis
-2bis Le decisioni delle autorità federali di cui al capoverso 2 che concernono l’importazione, l’esportazione o l’immissione in commercio di prodotti fitosanitari possono
-essere impugnate dinanzi alla Commissione di ricorso in materia di prodotti chimici.
-I Servizi di valutazione implicati nella procedura dinanzi all’autorità inferiore sono
-invitati ad uno scambio di scritti secondo l’articolo 57 della legge federale del
-20 dicembre 196821 sulla procedura amministrativa.
-
-17
-18
-19
-20
-21
-
-RS 818.101
-Queste disposizioni corrispondono agli art. 95, 118 e 123 della Costituzione federale
-del 18 apr. 1999 (RS 101).
-RS 910.1
-Queste disposizioni corrispondono agli art. 45, 46 cpv. 1, 102–104, 123 e 147 della
-Costituzione federale del 18 apr. 1999 (RS 101).
-RS 172.021
-
-21
-
-813.1
-
-Commercio dei veleni
-
-5. La legge federale del 25 marzo 197722 sugli esplosivi
+...
+5. La legge federale del 25 marzo 197717 sugli esplosivi
 Ingresso
-visti gli articoli 20 capoverso 1, 31bis capoverso 2, 32 capoverso 3, 34ter, 40bis, 64bis,
-69bis e 85 numero 7 della Costituzione federale23,
 ...
 Art. 1 cpv. 3
-3 Restano riservate le disposizioni federali concernenti il materiale bellico e la prote-
-
-zione contro le sostanze e i preparati pericolosi, in quanto la presente legge o
-un’ordinanza d’esecuzione non contengano prescrizioni speciali.
+...
 Art. 40 cpv. 4
-4 Le disposizioni penali della presente legge prevalgono sugli articoli 49 e 50 della
+...
 
-legge del 15 dicembre 200024 sui prodotti chimici e sugli articoli 112 e 113 della
-legge del 20 marzo 198125 sull’assicurazione contro gli infortuni.
+15
+16
+17
 
-22
-23
-24
-25
+20
 
-22
+RS 818.101. La modifica qui appresso é inserita nella L menzionata.
+RS 910.1. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 941.41. Le modifiche qui appresso sono inserite nella L menzionata.
 
-RS 941.41
-Queste disposizioni corrispondono agli art. 60 cpv. 1, 95 cpv. 1, 107, 110, 123 cpv. 1, 118 e 173
-cpv. 1 lett. b della Costituzione federale del 18 apr. 1999 (RS 101).
-RS 813.1
-RS 832.20
+Prodotti chimici
