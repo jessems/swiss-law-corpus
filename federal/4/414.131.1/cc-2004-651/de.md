@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/651"
 title: "Verordnung vom 24. September 2004 über die Militärakademie an der ETH Zürich (VMilAk)"
 short: "VMilAk"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/651/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-651-20041001-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/651/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-651-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 414.131.1
 
 (VMilAk)
-vom 24. September 2004 (Stand am 12. Oktober 2004)
+vom 24. September 2004 (Stand am 1. Januar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19951,
@@ -54,10 +54,9 @@ Art. 4
 
 Zulassung
 
-1 Die
+1 Die Zulassungsbedingungen für Berufsoffiziere zum Bachelor-Studiengang Be-
 
-Zulassungsbedingungen für Berufsoffiziere zum Bachelor-Studiengang
-Berufsoffizier richten sich nach der Verordnung vom 10. September 20022 über die
+rufsoffizier richten sich nach der Verordnung vom 10. September 20022 über die
 Zulassung zu den Studien an der Eidgenössischen Technischen Hochschule Zürich.
 
 AS 2004 4319
@@ -150,7 +149,7 @@ Rahmen der Sicherheitspolitik an der ETH Zürich beteiligen.
 
 2
 
-Militärakademie an der ETH Zürich
+Militärakademie an der ETH Zürich. V
 
 Art. 8
 
@@ -162,16 +161,89 @@ Diplomlehrgang
 
 bereits über einen Abschluss einer universitären Hochschule oder einen staatlich
 anerkannten Abschluss einer Fachhochschule verfügen.
-2 Eine Diplomarbeit und die Diplomprüfung schliessen den Diplomlehrgang ab.
+2 Eine
 
+Diplomarbeit und die Diplomprüfung schliessen den Diplomlehrgang ab.
+Anstelle der Diplomarbeit kann auch ein Praktikum absolviert werden.3
+Art. 8a4
+
+Militärschulen
+
+1 Die MILAK führt die einjährige Militärschule 1 für Berufsoffiziere durch, die über
+
+ein eidgenössisches Fähigkeitszeugnis nach dem Berufsbildungsgesetz vom
+13. Dezember 20025 verfügen.
+2 Die MILAK führt die einjährige Militärschule 2 für Berufsoffiziere durch, die die
+
+Militärschule 1 mit Erfolg abgeschlossen haben und anschliessend mindestens
+während drei Jahren als Berufsoffiziere eingesetzt worden sind.
+3 Die Ausbildungen an den Militärschulen 1 und 2 beinhalten folgende Bereiche:
+
+a.
+
+Menschenführung;
+
+b.
+
+Kommunikation;
+
+c.
+
+Strategie;
+
+d.
+
+Sicherheitspolitik;
+
+e.
+
+Militärgeschichte;
+
+f.
+
+Militärsoziologie;
+
+g.
+
+Militärpsychologie und Militärpädagogik;
+
+h.
+
+militärische Fachausbildung;
+
+i.
+
+allgemein bildender Unterricht.
+
+4 Die Militärschule 1 wird mit einer Schlussprüfung abgeschlossen, die Militär-
+
+schule 2 mit einer Diplomarbeit und einer Schlussprüfung.
 Art. 9
 
 Zusatzausbildung und Weiterbildung
 
 1 Die MILAK führt Zusatzausbildungslehrgänge für Berufsoffiziere durch.
 2 Die MILAK kann Weiterbildungskurse für Berufsoffiziere durchführen.
+3 Die MILAK prüft die Kenntnisse und Fähigkeiten der Absolventen der Zusatzaus-
 
+bildungslehrgänge sowie der obligatorischen Weiterbildungskurse.6
+
+3
+4
+5
+6
+
+Fassung gemäss Ziff. I der V vom 8. Dez. 2006 (AS 2006 5337).
+Eingefügt durch Ziff. I der V vom 8. Dez. 2006 (AS 2006 5337).
+SR 412.10
+Eingefügt durch Ziff. I der V vom 8. Dez. 2006 (AS 2006 5337).
+
+3
+
+414.131.1
 Art. 10
+
+Hochschule
 
 Weitere Lehrgänge und Kurse
 
@@ -221,13 +293,7 @@ sichtigt die ETH Zürich die Lehrkräfte der MILAK.
 4 Die MILAK kann weitere Referenten und Referentinnen regelmässig zum Unter-
 
 richt beiziehen.
-
-3
-
-414.131.1
 Art. 13
-
-Hochschule
 
 Disziplinarrecht, Strafrecht und Disziplinarstrafrecht
 
@@ -241,9 +307,16 @@ Art. 14
 
 Diplom mit der Bezeichnung «Bachelor of Arts ETH in Staatswissenschaften» und
 das vom Chef der Armee und vom Direktor der MILAK unterzeichnete Eidgenössische Diplom als Berufsoffizier.
-2 Erfolgreiche Absolventen des Diplomlehrgangs erhalten das vom Chef der Armee
 
-und vom Direktor der MILAK unterzeichnete Eidgenössische Diplom als Berufsoffizier.
+4
+
+Militärakademie an der ETH Zürich. V
+
+414.131.1
+
+2 Erfolgreiche Absolventen des Diplomlehrgangs oder der Militärschule 2 erhalten
+
+das vom Chef der Armee und vom Direktor der MILAK unterzeichnete Eidgenössische Diplom als Berufsoffizier.7
 3 Für die übrigen Lehrgänge und Kurse kann der Direktor der MILAK Zertifikate
 
 abgeben.
@@ -258,15 +331,24 @@ Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. Mai 19933 über die Militärische Führungsschule wird aufgehoben.
+Die Verordnung vom 19. Mai 19938 über die Militärische Führungsschule wird aufgehoben.
 Art. 17
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2004 in Kraft.
 
-3
+7
+8
 
-4
-
+Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5337).
 [AS 1993 1840]
+
+5
+
+414.131.1
+
+6
+
+Hochschule
