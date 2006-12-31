@@ -3,14 +3,14 @@ jurisdiction: "LU"
 number: "713"
 title: "Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau-Land und Grosswangen"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60731/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11494"
 format: "pdf"
 ---
 
 Verordnung
-zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau-Land und Grosswangen
+zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau und Grosswangen
 vom 29. Januar 1971 *
 
 Der Regierungsrat des Kantons Luzern,
@@ -40,7 +40,7 @@ b. eine Landschaftsschutzzone, die das übrige Gebiet umfasst.
 
 Das Schutzgebiet ist auf einem Plan 1:5000 eingezeichnet, welcher Bestandteil dieser Verordnung ist.
 
-Der Plan liegt auf den Gemeindekanzleien von Willisau-Land und Grosswangen sowie auf der Dienststelle
+Der Plan liegt auf den Gemeindekanzleien von Willisau und Grosswangen sowie auf der Dienststelle
 Umwelt und Energie 4 zur Einsicht auf.
 3
 
@@ -175,9 +175,9 @@ V. Straf- und Schlussbestimmungen 15
 Strafbestimmungen
 
 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
-53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Gefängnis bis
-zu einem Jahr oder mit Busse bis zu 100 000 Franken bestraft. In leichten Fällen oder wenn der Täter oder
-die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40 000 Franken.
+53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit
+Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die
+Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. 17
 1
 
 Wer gegen die Vorschriften in den §§ 4, 5 Absatz 1, 6, 7, 8 und 9 Absatz 2 verstösst, wird gemäss § 53
@@ -196,3 +196,84 @@ Luzern, 29. Januar 1971
 Im Namen des Regierungsrates
 Der Schultheiss: Muheim
 Der Staatsschreiber: Krieger
+
+* V XVIII 22. Gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501), wurde im Titel und in § 2 die
+Bezeichnung «Willisau-Land» durch «Willisau» ersetzt.
+1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+3 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+4 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2, 3 und 9 die Bezeichnung «Amt
+für Natur- und Heimatschutz» bzw. «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+5 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+6 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+7 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+8 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+9 SRL Nr. 735
+10 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+11 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+12 SRL Nr. 736
+13 SR 451
+14 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+15 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+17 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+Tabelle der Änderungen der Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau und Grosswangen vom 29. Januar 1971 (V XVIII 22)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+23. 3. 04
+
+—
+
+G 2004 176
+
+aufgehoben
+geändert
+
+2.
+3.
+
+Änderung
+Änderung
+
+13. 12. 05
+12. 12. 06
+
+—
+—
+
+G 2005 501
+G 2006 451
+
+§§ 14–16
+Ingress, §§ 5, 7, 11–13,
+Titel vor § 17, § 17
+Erlasstitel, § 2
+§ 17
+
+1
+
+geändert
+geändert
