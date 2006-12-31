@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
 lang: "it"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/39808/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39810/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -18,12 +18,12 @@ I.
 Art.
 
 Competenze
-1
+1 3
 
 Dipartimento, Servizio
 
-Il dipartimento competente per la promozione dello sviluppo economico è il Dipartimento dell’interno e dell’economia
-pubblica (Dipartimento). Il servizio cantonale è l’Ufficio dell'economia e del turismo (UET).
+Il dipartimento competente per la promozione dello sviluppo economico è il Dipartimento dell’economia pubblica e
+socialità (Dipartimento). Il servizio cantonale è l’Ufficio dell'economia e del turismo (UET).
 II.
 Art.
 
@@ -73,8 +73,11 @@ Istituzioni
 
 1 Possono venire accordati sussidi ad istituzioni se
 
-a) con ciò vengono create le basi di economia politica o aziendale per lo sviluppo di strategie e concetti di
+a)
+
+con ciò vengono create le basi di economia politica o aziendale per lo sviluppo di strategie e concetti di
 realizzazione per settori, regioni e PMI e se
+
 b)
 
 viene osservato l’accordo di prestazioni da verificare ogni anno.
@@ -84,7 +87,7 @@ viene osservato l’accordo di prestazioni da verificare ogni anno.
 economica dei Grigioni e se di regola sono riconosciute a livello internazionale.
 3 Possono venire accettate adesioni che si trovano in correlazione diretta con gli obiettivi della legge sullo sviluppo
 
-economico 3 .
+economico 4 .
 Art.
 
 6
@@ -200,8 +203,11 @@ Sussidi o mutui, presupposti
 
 1 Possono venire accordati sussidi o mutui a progetti di esercizi ricettivi se
 
-a) la Società Svizzera di Credito Alberghiero (SCA) non partecipa al finanziamento. Per progetti di particolare
+a)
+
+la Società Svizzera di Credito Alberghiero (SCA) non partecipa al finanziamento. Per progetti di particolare
 importanza per l’economia regionale il Cantone può completare le prestazioni della SCA;
+
 b)
 
 il progetto contribuisce in modo determinante ad assicurare un’offerta turistica competitiva nella regione;
@@ -237,8 +243,11 @@ b)
 
 con il progetto si raggiunge una promozione del turismo;
 
-c) il progetto corrisponde a concetti regionali, viene coordinato con altre misure di promozione e tiene conto delle
+c)
+
+il progetto corrisponde a concetti regionali, viene coordinato con altre misure di promozione e tiene conto delle
 infrastrutture esistenti;
+
 d)
 
 sono state fornite prestazioni proprie ragionevoli e le possibili prestazioni di terzi sono state esaurite e
@@ -377,7 +386,7 @@ Art.
 Aiuto agli investimenti
 
 Il Cantone sostiene le organizzazioni regionali nell’elaborazione e nella realizzazione di concetti di sviluppo regionali e
-dei programmi pluriennali conformemente alla legge federale sull'aiuto agli investimenti nelle regioni montane (LIM) 4 .
+dei programmi pluriennali conformemente alla legge federale sull'aiuto agli investimenti nelle regioni montane (LIM) 5 .
 Art.
 
 23
@@ -465,14 +474,14 @@ Art.
 Abrogazione del diritto previgente
 
 Al momento dell’entrata in vigore della presente ordinanza vengono abrogate le disposizioni di attuazione dell’ordinanza
-sull’incremento economico nel Cantone dei Grigioni del 23 marzo 1998 5 .
+sull’incremento economico nel Cantone dei Grigioni del 23 marzo 1998 6 .
 Art.
 
 30
 
 Entrata in vigore
 
-L’ordinanza entra in vigore contemporaneamente alla legge sulla promozione dello sviluppo economico 6 .
+L’ordinanza entra in vigore contemporaneamente alla legge sulla promozione dello sviluppo economico 7 .
 Note finali
 1
 
@@ -484,16 +493,20 @@ CSC 932.100
 
 3
 
-CSC 932.100
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4306; entrato in vigore il 1° gen. 2007
 
 4
 
-RS 901.1
+CSC 932.100
 
 5
 
-AGS 1998, 4050
+RS 901.1
 
 6
+
+AGS 1998, 4050
+
+7
 
 1° nov. 2004
