@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "921.1"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/63035/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11988"
 format: "pdf"
 ---
@@ -42,11 +42,10 @@ Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dez
 4.
 
 die von den politischen Gemeinden in einem Reglement bezeichneten weiteren Feiertage.
-
 2 Neujahr, Karfreitag, Auffahrt, Fronleichnam, Maria Himmelfahrt, Allerheiligen, Maria Empfängnis und Weihnachtstag
+
 sind im Sinne des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) 2 den Sonntagen
 gleichgestellt.
-
 Art. 3
 
 Sonntags- und Feiertagsruhe
@@ -184,7 +183,7 @@ Art. 9
 Strafbestimmung
 
 Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der sich darauf stützenden Erlasse und Verfügungen
-werden mit Haft oder Busse bestraft.
+werden mit Busse 6 bestraft.
 Art. 10
 
 Aufhebung bisherigen Rechts
@@ -227,3 +226,7 @@ A 1980, 751
 5
 
 A 1980, 1095, 1329
+
+6
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
