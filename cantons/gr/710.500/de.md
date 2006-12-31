@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.500"
 title: "Verordnung über den Sport-Fonds"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/43516/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8121"
 format: "pdf"
 ---
@@ -159,9 +159,11 @@ Art.
 Ausgabenkompetenz
 
 1 Über die Ausrichtung von Beiträgen bis 5 000 Franken entscheidet das Departement.
-2 Über die Ausrichtung der jährlichen Pauschalbeiträge und von Beiträgen über 5 000 Franken entscheidet die
 
-Regierung endgültig.
+3 Über die Ausrichtung der jährlichen Pauschalbeiträge und von Beiträgen über 5 000 Franken entscheidet die
+Regierung.
+2
+
 Art.
 
 11
@@ -200,10 +202,7 @@ Art.
 
 13
 
-Beschwerde
-
-Gegen Entscheide des Departementes können unmittelbar Betroffene innert 20 Tagen bei der
-Sportförderungskommission Beschwerde erheben. Diese entscheidet endgültig.
+…4
 III.
 Art.
 
@@ -219,7 +218,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Mit dem In-Kraft-Treten dieser Verordnung wird das Reglement über die Verwaltung und Verteilung der Sport-TotoGewinnanteile vom 25. Mai 1987 3 aufgehoben.
+Mit dem In-Kraft-Treten dieser Verordnung wird das Reglement über die Verwaltung und Verteilung der Sport-TotoGewinnanteile vom 25. Mai 1987 5 aufgehoben.
 Art.
 
 16
@@ -245,5 +244,15 @@ BR 710.100
 BR 170.420
 
 3
+
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5028; am 1. Januar 2007 in Kraft getreten.
+
+4
+
+Aufgehoben gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5028; am 1. Januar 2007 in Kraft getreten.
+
+5
 
 AGS 1987, 1809; AGS 1992, 2679 und AGS 1995, 3328
