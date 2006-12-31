@@ -1,289 +1,322 @@
 ---
 jurisdiction: "FR"
 number: "342.15"
-title: "Reglement über den auf die in eine Arbeitserziehungsanstalt eingewiesenen jungen Erwachsenen anwendbaren stufenweisen Vollzug"
+title: "Empfehlung über die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/22091/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5042"
 format: "pdf"
 ---
 
 342.15
-Reglement
-vom 24. April 1989
+Empfehlung
+vom 27. Oktober 2006
 
-über den auf die in eine Arbeitserziehungsanstalt
-eingewiesenen jungen Erwachsenen anwendbaren
-stufenweisen Vollzug
+über die Gewährung von Ausgangsbewilligungen für
+erwachsene und junge erwachsene Verurteilte
 
-Die westschweizerische Konferenz der für den Straf- und
-Massnahmenvollzug zuständigen kantonalen Behörden
-(Konferenz)
-gestützt auf das Konkordat vom 22. Oktober 1984 über den Vollzug von
-Strafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den
-westschweizerischen Kantonen und im Kanton Tessin (Konkordat),
-
-beschliesst:
-KAPITEL I
-Allgemeine Bestimmungen
-Art. 1
-Anwendungsbereich
-1. Das vorliegende Reglement bestimmt die wesentlichen Grundsätze des
-auf Eingewiesene in eine Arbeitserziehungsanstalt anwendbaren
-stufenweisen Vollzugs.
-2. Das Reglement der Konkordatsanstalten und ihre Erziehungskonzepte
-regeln die praktische Durchführung des stufenweisen Vollzugs.
-Art. 2
-Ziel des stufenweisen Vollzugs
-1. Die Einweisung in eine Arbeitserziehungsanstalt soll den Betroffenen
-dazu führen:
-a) sich zu bessern und sich den Regeln des gesellschaftlichen Lebens
-anzupassen;
-b) sich eine durch das Bundesgesetz über die Berufsbildung
-anerkannte Berufsbildung anzueignen.
-
+Die Westschweizer Konferenz der in Straf- und
+Massnahmenvollzugsfragen zuständigen kantonalen Behörden
+gestützt auf die Artikel 84 Abs. 6, 75a und 90 Abs. 4 des Schweizerischen
+Strafgesetzbuches mit den Änderungen vom 13. Dezember 2002 (StGB);
+gestützt auf die Verordnung vom 29. September 2006 zum Strafgesetzbuch
+und zum Militärstrafgesetz (V-StGB-MStG);
+gestützt auf Artikel 4 des Konkordats vom 22. Oktober 1984 über den
+Straf- und Massnahmenvollzug an Erwachsenen und jungen Erwachsenen
+in den westschweizerischen Kantonen und im Kanton Tessin;
+gestützt auf den Beschluss der Westschweizer Konferenz der in Straf- und
+Massnahmenvollzugsfragen zuständigen kantonalen Behörden vom
+21. September 2006;
+in Erwägung:
+Das neue Sanktionenrecht tritt am 1. Januar 2007 in Kraft; es werden neue
+Normen und Grundsätze eingeführt, andere werden gestrichen (z.B.
+Verzicht auf das Kriterium Verurteilung als Ersttäter/Rückfalltäter – vgl.
+Art. 37 Ziff. 1 Abs. 2 und Ziff. 2 aStGB). Im Bereich der Kontakte der
+gefangenen Personen mit der Aussenwelt setzt das StGB klare Grundsätze
+und betont, dass die in der Praxis und durch die Konkordatsbestimmungen
+eingeführten Ausgangsbewilligungen (Urlaub, unbegleitete oder begleitete
+Ausgänge) den gefangenen Personen erteilt werden, um ihnen
+Beziehungen zur Aussenwelt zu ermöglichen, ihre Freilassung
+vorzubereiten und ferner, wenn wichtige Gründe vorliegen (Regelung
+wichtiger persönlicher und rechtlicher Angelegenheiten, die keine
+Aufschiebung zulassen und die Anwesenheit des Betroffenen erfordern).
+Dennoch ist die Gewährung von Ausgang verknüpft mit den Bedingungen,
+dass das Verhalten der gefangenen Person während des Strafvollzugs dem
+Ausgang nicht entgegensteht, dass nicht zu erwarten ist, dass die
+gefangene Person flieht oder weitere Straftaten begeht. Es ist Sache der
 1
 
-Stufenweiser Vollzug bei jungen Erwachsenen – R
+Verurteilte, Ausgangsbewilligungen – Empfehlung
 
 342.15
 
-2. Der stufenweise Vollzug soll dem Eingewiesenen gestatten,
-Verantwortung wahrzunehmen und sich aktiv auf seine Entlassung
-vorzubereiten.
-3. Zu diesem Zweck begünstigt das Anstaltssystem eine im Rahmen der
-Plazierungsbedingungen und der Persönlichkeit des Eingewiesenen
-bestmögliche, individuelle und stufenweise Betreuung.
-KAPITEL II
-Modalitäten des stufenweisen Vollzugs
-Art. 3
-Phasen des stufenweisen Vollzugs
-1. Unter Vorbehalt einer möglichen bedingten Entlassung umfasst der
-stufenweise Vollzug folgende Phasen:
-a) eine Periode der Beobachtung;
-b) eine Periode im geschlossenen Vollzug;
-c) eine Periode im offenen Vollzug;
-d) eine Periode in Halbfreiheit;
-e) eine Periode im Externat, falls sich diese als nötig erweist.
-2. Die Einweisungsbehörde kann die Phasen des stufenweisen Vollzugs
-im Interesse des Eingewiesenen abändern.
-Art. 4
-Beobachtungsperiode
-Die Beobachtungsperiode in der geschlossenen Abteilung erlaubt ein
-besseres Kennenlernen des Eingewiesenen.
-Art. 5
-Geschlossener Vollzug
-Die mindestens zwei Monate dauernde Periode des geschlossenen
-Vollzugs ist die Phase, während welcher der Eingewiesene unter Aufsicht
-im Anstaltsbereich arbeitet und dort auch die übrige Zeit verbringt, ohne
-einen Anspruch auf Urlaub zu haben.
-Art. 6
-Offener Vollzug
-1. Die Periode im offenen Vollzug ist eine Übergangsperiode, in welcher
-der Eingewiesene grössere Freiheiten erhält, die ihm im Hinblick auf
-seine Verlegung in die Halbfreiheit zur Übernahme von grösserer
-Verantwortung verhelfen soll. Diese Periode dauert in der Regel nicht
-länger als sechs Monate.
+zuständigen Behörde, Bedingungen festzusetzen, die von der gefangenen
+Person eingehalten werden müssen (in gewissen Fällen können zusätzlich
+technische Massnahmen getroffen werden).
+Die von den Kantonen bezeichneten zuständigen Behörden haben demnach
+zu prüfen, ob die gefangene Person, die eine Ausgangsbewilligung
+beantragt, die Bedingungen dafür erfüllt. Gemäss heutiger Praxis sind bei
+dieser Beurteilung verschiedene Elemente zu berücksichtigen (z.B. Art der
+Straftat, Dauer der Strafen und Massnahmen, psychischer Zustand,
+Benehmen und Haltung, Dauer des Aufenthaltes, ernsthafte Bindungen zu
+unserem Land, Gemeingefährlichkeit).
+In gewissen Fällen haben die von den Kantonen bestimmten zuständigen
+Behörden die Stellungnahme der Kommission nach Artikel 75a und 90
+Abs. 4bis StGB einzuholen. Diese gibt ihre Beurteilung ab in den Fällen
+nach Artikel 62d Abs. 2 StGB, bei Vollzugsöffnungen (z.B.
+Ausgangsbewilligungen) und für die Beurteilung der Gemeingefährlichkeit
+der gefangenen Person (die gefangene Person hat ein Verbrechen nach
+Artikel 64 Abs. 1 StGB begangen, die Vollzugsbehörde kann sich
+hinsichtlich der Gemeingefährlichkeit der gefangenen Person nicht klar
+festlegen).
+Diese
+bundesrechtlichen
+Bestimmungen
+machen
+eine
+neue
+Konkordatsregelung und somit die Aufhebung des Reglements R-5/1 vom
+27. Oktober 2003 über die Gewährung von Ausgangsbewilligungen für
+erstmalige und rückfällige erwachsene Häftlinge erforderlich.
+Das geltende Konkordat wird durch jenes vom 10. April 2006 ersetzt
+(Konkordat über den strafrechtlichen Freiheitsentzug an Erwachsenen); die
+kantonalen Parlamente werden über den Beitritt entscheiden. In Anbetracht
+dieser Situation ist es angebracht, dieses Reglement vorübergehend durch
+Empfehlungen zu ersetzen. Ab dem Inkrafttreten des Konkordats vom 10.
+April 2006 wird die Konferenz so weit als nötig ein neues Reglement
+aufgrund der Praxis und der gemachten Erfahrungen erlassen.
+Auf Antrag der Konkordatskommission und der Westschweizer
+Kommission der Schutzaufsichtsämter vom 29. September 2006,
 
+empfiehlt:
+Art. 1
+Grundsätze
+1 Ausgangsbewilligungen gelten:
+a) für den Urlaub, der eines der Mittel darstellt, um dem Inhaftierten die
+Pflege von Beziehungen zur Aussenwelt und die Vorbereitung seiner
 2
 
-Stufenweiser Vollzug bei jungen Erwachsenen – R
+Verurteilte, Ausgangsbewilligungen – Empfehlung
 
 342.15
 
-2. Der Eingewiesene kommt in den Genuss eines wöchentlichen Urlaubs,
-und es kann ihm gestattet werden, einen Teil seiner Freizeit ausserhalb
-der Anstalt zu verbringen.
-Art. 7
-Halbfreiheit
-1. Die Periode der Halbfreiheit ist die Phase, während welcher der
-Eingewiesene als Lehrling oder Angestellter arbeitet oder in einer
-offiziell anerkannten Lehrinstitution seine Ausbildung fortsetzt, dabei
-seine Unterkunft jedoch noch in einer Konkordatsanstalt hat und
-zudem den Regeln des offenen Vollzugs unterstellt ist. Diese Periode
-soll es dem Eingewiesenen erlauben, sich die für die Rückkehr in das
-freie Leben notwendige Unabhängigkeit anzueignen.
-2. Auf Vorschlag der Anstaltsdirektion (Direktion) kann die
-Einweisungsbehörde den Übertritt eines Eingewiesenen in die
-Halbfreiheit bewilligen unter der Bedingung:
-a) dass der Eingewiesene dies ausdrücklich verlangt;
-b) dass er für die Durchführung dieser Massnahmen unter diesen
-Voraussetzungen fähig scheint;
-c) dass man über sein Verhalten eine günstige Prognose abgeben
-kann;
-d) dass er wenigstens sechs Monate in geschlossenem und offenem
-Vollzug verbracht hat;
-e) dass er die Möglichkeit hat, eine seinen Fähigkeiten entsprechende
-Arbeit bei einem Arbeitgeber auszuüben, oder dass ihm gestattet
-wird, zu seiner beruflichen Weiterbildung eine offiziell anerkannte
-Lehrinstitution zu besuchen;
-f) dass er die Direktion gegenüber dem Arbeitgeber oder dem
-Verantwortlichen der Institution bezüglich seiner strafrechtlichen
-Einweisung von ihrer amtlichen Schweigepflicht entbindet.
-Art. 8
-Externat
-1. Das Externat ist die Phase, während welcher der Eingewiesene unter
-der Kontrolle der Direktion ausserhalb der Anstalt arbeitet und wohnt.
-2. Dieses System ist eine Zwischenphase nach derjenigen der Halbfreiheit
-und vor der bedingten Entlassung. Wenn diese Art der Betreuung für
-die soziale Wiedereingliederung des Eingewiesenen als geeignet
-erscheint, so ist diese Phase zwischen Halbfreiheit und bedingter
-Entlassung einzuschalten.
+Entlassung zu ermöglichen. Der Grundsatz der Gewährung von Urlaub
+muss im Vollzugsplan für Strafen und Massnahmen vorgesehen
+werden;
+b) für unbegleitete Ausgänge, die der gefangenen Person gewährt werden,
+damit sie sich persönlichen, beruflichen und rechtlichen
+Angelegenheiten, die nicht aufgeschoben werden können und für die
+ihre Anwesenheit ausserhalb der Anstalt unerlässlich ist, widmen kann;
+c) für begleitete Ausgänge, die aus einem besonderen Grund gewährt
+werden; die Anstaltsdirektionen sind befugt, begleitete Ausgänge aus
+medizinischen Gründen zu bewilligen.
+2 Die Ausgangsbewilligung darf weder die Wirkungen der Verurteilung bei
+der Vorbeugung verhindern noch die öffentliche Sicherheit beeinträchtigen
+oder die Allgemeinheit gefährden, insbesondere in Fällen der Verwahrung.
+Art. 2
+Geltungsbereich
+Diese Empfehlung gilt für Personen, die ihre freiheitsentziehenden
+Strafen oder Massnahmen im offenen oder geschlossenen Vollzug
+verbüssen.
+2
+Sie gilt sinngemäss für die Halbgefangenschaft, die kurzen
+Freiheitsstrafen, das Arbeitsexternat sowie den Vollzug von Massnahmen
+und den Vollzug der Strafe vor der Verwahrung.
+3 Für gefangene Personen im vorzeitigen Straf- oder Massnahmenvollzug
+kann nur ein begleiteter oder unbegleiteter Ausgang bewilligt werden. Die
+Gerichtsbehörde muss ihre Zustimmung erteilen.
+4 Für die anderen Vollzugsregime (verstärkte Sicherheit, lebenslängliche
+Verwahrung für als gemeingefährlich eingestufte Verurteilte) wird die
+Konferenz besondere Bestimmungen erlassen. Die Artikel 75a und 90 Abs.
+4bis StGB bleiben vorbehalten.
+1
 
+Art. 3
+
+Bedingungen für die Erlangung einer Ausgangsbewilligung
+
+1 Um eine Ausgangsbewilligung, einen Urlaub oder einen unbegleiteten
+
+Ausgang erlangen zu können, muss die gefangene Person:
+a) eine Ausgangsbewilligung formell beantragen, was frühestens nach
+einem Aufenthalt von 2 Monaten in der gleichen Anstalt und
+frühestens nach Verbüssen von mindestens einem Drittel der Strafe
+möglich ist;
+b) Beweismittel beibringen, um aufzuzeigen, dass die Erteilung der
+Ausgangsbewilligung mit dem Schutzbedürfnis der Öffentlichkeit
+vereinbar ist;
 3
 
-Stufenweiser Vollzug bei jungen Erwachsenen – R
+Verurteilte, Ausgangsbewilligungen – Empfehlung
 
 342.15
 
-3. Das Externat, welches frühestens nach Beendigung einer Periode von
-drei Monaten in Halbfreiheit eintreten kann, wird von der
-Einweisungsbehörde nach Begutachtung durch die Direktion
-beschlossen.
-4. Der Eingewiesene ist der Kontrolle der Direktion unterstellt, welche im
-Einverständnis mit der Einweisungsbehörde von Fall zu Fall die
-Verhaltensregeln in schriftlicher Form festlegt.
-Art. 9
-Rückversetzung
-1. Im Falle der Missachtung der für die Halbfreiheit oder das Externat
-geltenden Vorschriften kann die Einweisungsbehörde die
-Rückversetzung des Eingewiesenen in eine frühere Phase des
-stufenweisen Vollzugs verfügen.
-2. Aus schwerwiegenden Gründen kann die Direktion die Halbfreiheit
-oder das Externat provisorisch aufheben; sie benachrichtigt davon
-unverzüglich die Einweisungsbehörde.
-KAPITEL III
-Urlaub
-Art. 10
-Grundsätze
-1. Die Gewährung von Urlaub ist eines der Mittel, die der
-Einweisungsbehörde und der Direktion zur Verfügung stehen, um die
-Rückkehr des Eingewiesenen in die Freiheit vorzubereiten und ihm zu
-gestatten, seine Beziehungen zur Aussenwelt zu erhalten,
-wiederherzustellen oder neu zu schaffen.
-2. Der Eingewiesene hat keinen Rechtsanspruch auf Urlaub.
-3. Der Urlaub darf der Einweisungsmassnahme weder im Sinn der
-General- und Spezialprävention noch der öffentlichen Sicherheit und
-Ordnung zuwiderlaufen.
-Art. 11
-Bedingungen und Modalitäten
-1. Urlaub kann nur einem Eingewiesenen gewährt werden, der sich gut
-aufführt, zufriedenstellend arbeitet und fähig scheint, die
-Urlaubsbedingungen einhalten zu können. Zudem muss er über
-genügend Erspartes verfügen, um die für den Urlaub notwendigen
-Auslagen bestreiten zu können. Das interne Anstaltsreglement kann die
-Urlaubsgewährung zusätzlichen Bedingungen unterstellen.
-
+c) nachweisen, dass sie sich aktiv um die im Vollzugsplan für die Strafen
+und
+Massnahmen
+vorgesehenen
+Zielsetzungen
+für
+eine
+Wiedereingliederung
+bemüht
+hat
+und
+dass
+ein
+solches
+Ausgangsbewilligungsgesuch im Plan vorgesehen ist;
+d) durch ihr Verhalten während der Inhaftierung beweisen, dass sie das
+geforderte Vertrauen in ihre Person verdient;
+e) über eine genügende aus Arbeitsleistung erworbene Geldsumme oder
+ihrem Konto gutgeschriebene Vergütung verfügt.
+2 Die ausserordentlichen Gründe für die Bewilligung eines unbegleiteten
+Ausgangs bleiben vorbehalten.
+3 Für die Erlangung einer Ausgangsbewilligung oder einer Bewilligung für
+begleiteten Ausgang setzt die zuständige Behörde die Bedingungen von
+Fall zu Fall fest.
+4 Im Weiteren können die vom Kanton bezeichneten zuständigen Behörden
+je nach den Umständen folgende Sicherheiten verlangen:
+a) den Beweis, dass die Ausweispapiere der gefangenen Person bei einer
+Schweizer Behörde hinterlegt sind;
+b) weitere Garantien, die einen reibungslosen Verlauf des Ausgangs
+gewährleisten;
+c) zusätzliche technische Sicherheitsmassnahmen, mit denen die
+gefangene Person einverstanden sein muss.
+Art. 4
+Häufigkeit und Dauer der Ausgangsbewilligung
+1 Die gefangene Person kann höchstens alle 2 Monate einen Urlaub
+erhalten.
+2 Aus besonderen Gründen kann die zuständige Behörde durch Aufteilung
+der Urlaubsgewährung von diesem Zeitplan abweichen.
+3 Die Urlaubsdauer wird nach folgender Skala festgesetzt:
+– 1. und 2. Urlaub, höchstens 24 Stunden
+– 3. und 4. Urlaub, höchstens 36 Stunden
+– 5. und 6. Urlaub, höchstens 48 Stunden
+– ab dem 7. Urlaub, höchstens 54 Stunden.
+4 Die gefangenen Personen, deren Ausgänge gemäss Vollzugsplan
+reibungslos verlaufen sind und die nicht in den Genuss des
+Arbeitsexternats gelangen können, haben die Möglichkeit, wöchentlich
+Ausgang nach folgender Skala zu erhalten:
+– 1. Monat: 52 Stunden
 4
 
-Stufenweiser Vollzug bei jungen Erwachsenen – R
+Verurteilte, Ausgangsbewilligungen – Empfehlung
 
 342.15
 
-2. Bei der Festlegung der Urlaubsbedingungen ist den Interessen der
-Opfer und den Umständen der begangenen Tat Rechnung zu tragen.
-3. Wenn sich der Eingewiesene zu seiner Familie oder zu Drittpersonen
-begeben will, so kann deren vorherige Zustimmung verlangt werden.
-4. Jeder beurlaubte Eingewiesene muss im Besitz eines Urlaubsscheins
-sein, der wenigstens folgende Angaben enthält:
-a) das Urlaubsdatum;
-b) die Zeit der Entlassung und der Rückkehr;
-c) die Ortschaft(en), in die sich der Eingewiesene begibt;
-d) den Geldbetrag, der dem Eingewiesenen ausgehändigt wurde;
-e) die Verpflichtung, sich anständig zu benehmen;
-f) das Verbot, das schweizerische Territorium zu verlassen.
-5. Eine Kopie dieser Vorschriften wird vorgängig zugestellt:
-a) der Einweisungsbehörde;
-b) der Polizei des Kantons des Anstaltsortes, des Urteilskantons sowie
-des oder der Kantone, wohin sich der Eingewiesene begibt;
-c) dem Vormund.
-6. Der dem Eingewiesenen von der Direktion ausgestellte Urlaubsschein
-gilt als Passierschein während der Urlaubsdauer.
-7. Die Urlaubsdauer kann stufenweise bis zu 54 Stunden betragen.
-Art. 12
-Verfahren
-1. Ein erster Urlaub kann dem Eingewiesenen frühestens nach einem
-zweimonatigen Anstaltsaufenthalt gewährt werden.
-2. Die Einweisungsbehörde ist nach Begutachtung durch die Direktion
-zuständig für die Gewährung des ersten Urlaubs und dessen
-Modalitäten.
-3. Die Direktion ist zuständig für die Bewilligung der nachfolgenden
-Urlaube und deren Modalitäten.
-4. Bei Misserfolg des Urlaubs oder Begehung von Straftaten während des
-Urlaubs kann die Einweisungsbehörde der Direktion das Recht auf
-Urlaubsgewährung entziehen.
-5. Die Direktion unterrichtet die Einweisungsbehörde über jeden
-bewilligten Urlaub und erstellt zu ihren Handen einen Bericht, falls die
-Bedingungen der Urlaubsgewährung nicht eingehalten worden sind.
+– 2. Monat: 72 Stunden
+– 3. Monat: 86 Stunden
+– 4. Monat: 124 Stunden
+– 5. Monat: 172 Stunden.
+Die
+zuständigen
+Behörden
+können
+die
+Erteilung
+dieser
+Ausgangsbewilligungen an die Anstaltsdirektion delegieren.
+5 Die Dauer eines unbegleiteten Ausgangs beträgt in der Regel höchstens
+12 Stunden, die Reisezeit inbegriffen; sie darf in keinem Fall 16 Stunden
+überschreiten.
+6 Die Dauer eines begleiteten Ausgangs beträgt in der Regel 4 Stunden. Sie
+darf 8 Stunden, inklusive Reisezeit, nicht überschreiten.
+Art. 5
+Zuständige Behörden
+1 Unter Vorbehalt von Absatz 2 entscheiden die vom Urteilskanton
+bezeichneten zuständigen Behörden (vgl. ebenfalls Art. 75a und 90 Abs.
+4bis StGB) über das Ausgangsgesuch.
+2 Die Anstaltsdirektion entscheidet:
+a) über einen unbegleiteten oder begleiteten Ausgang, wenn der erste
+Urlaub erfolgreich verlaufen ist und die zuständige Behörde dies
+genehmigt hat;
+b) über ein Urlaubsgesuch, das von einer gefangenen Person, die ihre
+Strafe in Form des Arbeitsexternats verbüsst, eingereicht wurde.
+Die Bestimmungen der Artikel 75a und 90 Abs. 4bis StGB bleiben
+vorbehalten.
+3 Bei der Festsetzung der Bedingungen für die Erteilung einer
+Ausgangsbewilligung tragen die zuständigen Behörden insbesondere den
+Interessen des Opfers und den Umständen der begangenen Straftat
+Rechnung.
+Art. 6
+Stellungnahme
+1 Zu jedem von den zuständigen Behörden des Urteilskantons
+entschiedenen Ausgangsgesuch gibt die Anstaltsdirektion vorgängig ihre
+Stellungnahme ab.
+2 Es kann auch die Stellungnahme der Ämter für Bewährungshilfe
+eingeholt werden.
 
 5
 
-Stufenweiser Vollzug bei jungen Erwachsenen – R
+Verurteilte, Ausgangsbewilligungen – Empfehlung
 
 342.15
 
-Art. 13
-Sonderurlaub
-1. Sonderurlaub kann dem Eingewiesenen zur Erledigung persönlicher,
-beruflicher oder rechtlicher Angelegenheiten gewährt werden, wenn
-dafür seine Anwesenheit ausserhalb der Anstalt unumgänglich ist und
-die Angelegenheit keine Verschiebung zulässt.
-2. Die Einweisungsbehörde bestimmt von Fall zu Fall die Dauer des
-Sonderurlaubs und kann eine Begleitung anordnen.
-Art. 14
-In eine Strafuntersuchung verwickelte Eingewiesene
-Für Eingewiesene, gegen welche eine Strafuntersuchung läuft, kann die
-Einweisungsbehörde oder die Direktion einen Sonderurlaub oder einen
-ordentlichen Urlaub nur mit Zustimmung der zuständigen Gerichtsbehörde
-gewähren.
-KAPITEL IV
-Schlussbestimmungen
-Art. 15
-Aufhebung des früheren Rechts
-Alle
-dem
-vorliegenden
-Reglement
-widersprechenden
-Konkordatsbestimmungen sind aufgehoben, insbesondere:
-a) der Beschluss Nr. F-3 bezüglich des während einer Dauer von fünf
-Jahren probeweise eingeführten Systems der Arbeit und Unterkunft im
-Externat in der Arbeitserziehungsanstalt von Pramont;
-b) der Beschluss Nr. F-4 bezüglich die Versetzung in Halbfreiheit der
-StGB Verurteilten, die in
-die
-gemäss
-Artikel
-100bis
-Arbeitserziehungsanstalt von Pramont eingewiesen wurden;
-c) der Beschluss Nr. F-5 bezüglich die Urlaubsbewilligung der gemäss
-Artikel
-100bis
-StGB
-Verurteilten,
-welche
-in
-die
-Arbeitserziehungsanstalt von Pramont eingewiesen wurden.
-Art. 16
-Eidgenössische Bewilligung des Externats
-Zur Organisation der Massnahme der Arbeitserziehung im Externat ab dem
-15. April 1990 bleibt die Bewilligungserneuerung des Eidgenössischen
-Justiz- und Polizeidepartements vorbehalten.
-Art. 17
-Inkrafttreten
-1. Das vorliegende Reglement wurde von den Mitgliedern der Konferenz
-einstimmig angenommen.
+3 Will sich die gefangene Person zu ihrer Familie oder zu Drittpersonen
+
+begeben, so können die zuständigen Behörden vorgängig deren
+Zustimmung einholen.
+
+Art. 7
+Ausgangsschein
+1 Jede ausgangsberechtigte Person muss im Besitz eines Passierscheins
+(Ausgangsschein) sein, der folgende Angaben umfassen muss:
+a) das Austritts- und das Rückkehrdatum;
+b) die Zeit des Ausgangsbeginns und der Rückkehr;
+c) den Ort oder die Ortschaften, wohin sich die gefangene Person begibt;
+d) den Geldbetrag, der der gefangenen Person ausgehändigt wurde;
+e) die Verpflichtung, sich anständig zu benehmen;
+f) das Verbot, das Gebiet der Schweiz zu verlassen.
+2 Eine Kopie des Ausgangsscheins wird vorgängig versandt an:
+a) die Behörden, die den Entscheid getroffen haben;
+b) die Polizei des Kantons des Anstaltsstandorts, des Urteilskantons und
+des oder der Kantone, wohin sich die gefangene Person begibt;
+c) gegebenenfalls den Vormund oder die Vormündin;
+d) das Amt für Bewährungshilfe oder den Sozialfürsorgedienst der
+Anstalt;
+e) gegebenenfalls die Familie oder die Drittpersonen, zu denen sich die
+gefangene Person begibt (Art. 6 Abs. 3 weiter oben).
+Art. 8
+Gefangene Person in der Phase des Arbeitsexternats
+Die gefangene Person, die sich in der Phase des Arbeitsexternats befindet,
+kann Urlaub nach der Skala in Artikel 4 Abs. 4 weiter oben erhalten.
+Art. 9
+Gefangene Person im Strafuntersuchungsverfahren
+Für gefangene Personen, gegen die eine Strafuntersuchung läuft, können
+die zuständigen Behörden eine Ausgangsbewilligung nur mit der
+vorgängigen Zustimmung der zuständigen Gerichtsbehörde gewähren.
+Art. 10
+Widerruf der gewährten Ausgangsbewilligung
+Erfüllt die gefangene Person, der eine Ausgangsbewilligung gewährt
+wurde, deren Bedingungen nicht mehr und können die zuständigen
+Behörden noch keinen Entscheid treffen, so kann die Anstaltsdirektion den
+Ausgang aus schwer wiegenden Gründen oder als vorsorgliche Massnahme
 6
 
-Stufenweiser Vollzug bei jungen Erwachsenen – R
+Verurteilte, Ausgangsbewilligungen – Empfehlung
 
 342.15
 
-2. Es wird ab dem 1. September 1989 in Kraft treten nach Annahme
-durch die Konkordatskantone entsprechend ihrem eigenen Recht.
+vorläufig sperren. Sie informiert unverzüglich die zuständigen Behörden
+darüber.
+Art. 11
+Schlussbestimmungen
+1 Folgende Erlasse werden aufgehoben:
+– der Beschluss E-9/1 vom 24. April 1989 über die Gewährung des
+ersten Urlaubs für erstmalige und rückfällige erwachsene Häftlinge in
+den Konkordatsanstalten;
+– das Reglement R-5/1 vom 27. Oktober 2003 über die Gewährung von
+Ausgangsbewilligungen für erstmalige und rückfällige erwachsene
+Häftlinge.
+2 Nach Inkrafttreten des Konkordates der lateinischen Schweiz vom
+10. April 2006 über den Freiheitsentzug an Erwachsenen wird die
+Konferenz ein neues Reglement erlassen.
+3 Die Konferenz lädt die Regierungen der lateinischen Schweiz ein, ihre
+kantonalen Regelungen über die Ausgangsbewilligungen anzupassen.
+4 Diese Empfehlung tritt am 1. Januar 2007 in Kraft.
 
-Genehmigung durch Beschluss vom 13.11.1989
+Genehmigung durch Verordnung vom 19.12.2006
 
 7
