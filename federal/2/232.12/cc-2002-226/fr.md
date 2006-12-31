@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Loi fédérale du 5 octobre 2001 sur la protection des designs (Loi sur les designs, LDes)"
 short: "LDes"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.12
 
 (Loi sur les designs, LDes)
-du 5 octobre 2001 (Etat le 21 décembre 2004)
+du 5 octobre 2001 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 122 et 123 de la Constitution1,
@@ -319,7 +319,8 @@ Dépôt multiple
 1 Des
 
 designs qui appartiennent à la même classe de produits en vertu de
-l’Arrangement de Locarno du 8 octobre 1968 instituant une classification internationale pour les dessins et modèles industriels3 peuvent faire l’objet d’un dépôt multiple.
+l’Arrangement de Locarno du 8 octobre 1968 instituant une classification internationale pour les dessins et modèles industriels3 peuvent faire l’objet d’un dépôt
+multiple.
 2 Le Conseil fédéral peut limiter le dépôt multiple quant aux dimensions et au poids.
 
 Art. 21
@@ -548,12 +549,11 @@ b.
 
 impartis pour revendiquer une priorité.
 
-Section 2
+Section 29
 
-Recours
+...
 
 Art. 32
-Les décisions de l’Institut peuvent faire l’objet d’un recours auprès de la Commission de recours en matière de propriété intellectuelle.
 
 Section 3
 
@@ -589,6 +589,9 @@ Action en exécution d’une prestation
 1 Le titulaire qui subit ou risque de subir une violation de ses droits peut demander
 
 au tribunal:
+
+9
+
 a.
 
 de l’interdire, si elle est imminente;
@@ -602,14 +605,16 @@ c.
 d’obliger le défendeur à indiquer la provenance et le nombre des objets en sa
 possession fabriqués illicitement, et à désigner les destinataires et le nombre
 des objets qui ont été remis à des acquéreurs industriels.
+Abrogée par le ch. 22 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
 9
 
 232.12
 
 Propriété industrielle
 
-2 Sont réservées les actions intentées en vertu du code des obligations9 qui tendent
-
+2 Sont réservées les actions intentées en vertu du code des obligations10 qui tendent
 au paiement de dommages-intérêts, à la réparation du tort moral ainsi qu’à la remise
 du gain en vertu des dispositions sur la gestion d’affaires.
 3 L’action en exécution d’une prestation ne peut être intentée qu’après l’enregistre-
@@ -624,7 +629,7 @@ Art. 36
 
 Confiscation dans la procédure civile
 
-Le tribunal peut ordonner la confiscation assortie de la réalisation ou de10 la destruction des objets fabriqués illicitement, ou des instruments, de l’outillage et des autres
+Le tribunal peut ordonner la confiscation assortie de la réalisation ou de11 la destruction des objets fabriqués illicitement, ou des instruments, de l’outillage et des autres
 moyens destinés principalement à leur fabrication.
 Art. 37
 
@@ -644,7 +649,7 @@ violation risque de lui causer un préjudice difficilement réparable.
 
 la conservation des preuves, à déterminer la provenance des objets fabriqués illicitement, à préserver l’état de fait ou à assurer l’exécution provisoire des actions en
 prévention ou en cessation du trouble.
-3 Pour le surplus, les art. 28c à 28f du code civil11 sont applicables par analogie.
+3 Pour le surplus, les art. 28c à 28f du code civil12 sont applicables par analogie.
 4 L’art. 35, al. 4, est applicable par analogie.
 
 Art. 39
@@ -654,9 +659,9 @@ Publication du jugement
 Sur requête de la partie qui obtient gain de cause, le tribunal peut ordonner la publication du jugement aux frais de l’autre partie. Il détermine le mode et l’étendue de la
 publication.
 
-9
 10
 11
+12
 
 10
 
@@ -707,7 +712,7 @@ Art. 42
 
 Infractions commises dans le cadre de la gestion d’une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif12
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif13
 s’appliquent aux infractions commises dans la gestion d’une entreprise par un subordonné, un mandataire ou un représentant.
 Art. 43
 
@@ -729,7 +734,7 @@ Confiscation dans la procédure pénale
 Même en cas d’acquittement, le tribunal peut ordonner la confiscation ou la destruction des objets fabriqués illicitement ainsi que des instruments, de l’outillage et des
 autres moyens destinés principalement à leur fabrication.
 
-12
+13
 
 RS 313.0
 
@@ -844,9 +849,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 200213
+Date de l’entrée en vigueur: 1er juillet 200214
 
-13
+14
 
 ACF du 8 mars 2002 (RO 2002 1468).
 
@@ -861,30 +866,30 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels14 est abrogée.
+La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels15 est abrogée.
 II
 Le droit en vigueur est modifié comme suit:
 
-1. Code des obligations15
+1. Code des obligations16
 Art. 332
 ...
 Art. 332a
 Abrogé
 
 2. Loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut
-fédéral de la Propriété intellectuelle16
+fédéral de la Propriété intellectuelle17
 Préambule
 ...
 Art. 2, al. 1, let. a
 ...
 
-3. Loi fédérale du 28 août 1992 sur la protection des marques17
+3. Loi fédérale du 28 août 1992 sur la protection des marques18
 Préambule
 ...
-14
 15
 16
 17
+18
 
 14
 
@@ -901,7 +906,7 @@ Designs – Loi
 Art. 38, al. 3
 ...
 
-4. Loi fédérale du 25 juin 1954 sur les brevets d’invention18
+4. Loi fédérale du 25 juin 1954 sur les brevets d’invention19
 Préambule
 ...
 Art. 29, al. 3
@@ -909,7 +914,7 @@ Art. 29, al. 3
 Art. 61, al. 3
 ...
 
-18
+19
 
 RS 232.14. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
