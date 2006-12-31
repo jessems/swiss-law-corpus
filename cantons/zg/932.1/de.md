@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/110977/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/110980/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20684"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ BGS 111.1
 2)
 
 1
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 932.1
 §3
@@ -83,7 +83,7 @@ worden ist, hat die Jagdprüfung zu wiederholen.
 
 2
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 932.1
 §6
@@ -102,7 +102,7 @@ Patentarten und Gebühren
 Das Jagdpatent kann erteilt werden für die Jagd auf Hirsche, die Niederwildjagd, die Winterjagd auf Wasserwild, die Winterjagd auf Haarraubwild
 und für ausserordentliche Hege- oder Reduktionsabschüsse.
 2
-Der Regierungsrat legt die Gebühren fest. Diese sind dem jeweiligen Abschusskontingent anzupassen. Sie dürfen in ihrer Gesamtheit die ausgewiesenen Aufwendungen des Kantons für das Jagdwesen nicht übersteigen.
+Der Regierungsrat legt die Gebühren fest. Diese sind dem jeweiligen Abschusskontingent anzupassen. Sie dürfen in ihrer Gesamtheit die ausgewiesenen Aufwändungen des Kantons für das Jagdwesen nicht übersteigen.
 3
 Ausserkantonale Patentbewerber bezahlen einen Zuschlag von 100 %
 der massgebenden Patentgebühr.
@@ -121,10 +121,10 @@ Das Jagdpatent verpflichtet den Jäger zur weidmännischen Ausübung
 der Jagd und zur Hege des Wildes, insbesondere zur Mitarbeit bei Wildbestandesaufnahmen, Wildseuchenbekämpfung, Wildschadenverhütung und dergleichen.
 1)
 
-Fassung gemäss § 12 Abs. 1 Bst. c) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000
+Fassung gemäss § 12 Abs. 1 Bst. c DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 3
-1. 1. 2000 - 12
+2. A. – 1. 1. 2007 – 0
 
 932.1
 2
@@ -164,29 +164,23 @@ Jagdzeiten
 1
 Die Direktion des Innern1) legt die Jagdzeiten innerhalb folgender Grenzen fest:
 a) Jagd auf Hirsche
-1. September
-bis 15. Oktober
+1. September bis 15. Oktober
 b) Jagd auf Rehwild, auf Hasen
 und Fasane
-1. Oktober
-bis 30. November
+1. Oktober bis 30. November
 c) Jagd auf Wildschweine
-1. September
-bis 31. Januar
+1. September bis 31. Januar
 d) Jagd auf Fuchs und Marder
-1. September
-bis 15. Februar
+1. September bis 15. Februar
 e) Jagd auf Dachs
-1. September
-bis 15. Januar
+1. September bis 15. Januar
 f) Jagd auf Wasserwild
-1. Oktober
-bis 31. Januar
+1. Oktober bis 31. Januar
 1)
 
 4
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 932.1
 2
@@ -218,7 +212,7 @@ Der Kanton sorgt im Rahmen des ökologischen Ausgleichs dafür, dass
 die Artenvielfalt und die Lebensräume der einheimischen und ziehenden
 wildlebenden Säugetiere und Vögel erhalten bleiben. Das Bundesgesetz über
 den Natur- und Heimatschutz2) sowie das Gesetz über den Natur- und Landschaftsschutz3) sind anwendbar.4)
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 SR 451
 3)
 BGS 432.1
@@ -229,7 +223,7 @@ Fassung gemäss Änderung durch § 26 des G über den Natur- und Landschaftsschu
 2)
 
 5
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 932.1
 2
@@ -238,11 +232,11 @@ Waldareal. Die Baudirektion vollzieht entsprechende Massnahmen in den
 übrigen Gebieten. Vorbehalten bleibt die abweichende Zuständigkeitsregelung gemäss §§ 3, 6 und 7 des Gesetzes über den Natur- und Landschaftsschutz2).3)
 3
 Die Gemeindebehörden weisen die zuständige kantonale Behörde auf
-mögliche Pflegemassnahmen und notwendige Schutzvorkehren hin. In dringenden Fällen ergreifen die Gemeindebehörden selbständig vorsorgliche
+mögliche Pflegemassnahmen und notwendige Schutzvorkehren hin. In dringenden Fällen ergreifen die Gemeindebehörden selbstständig vorsorgliche
 Schutzmassnahmen.
 § 18
 Kantonsbeiträge
-Der Regierungsrat kann Beiträge an die ausgewiesenen Aufwendungen
+Der Regierungsrat kann Beiträge an die ausgewiesenen Aufwändungen
 von Institutionen gewähren, die sich der Förderung geschützter Tierarten im
 Sinne von Art. 7 des Bundesgesetzes4) und dem Vogelschutz widmen.
 
@@ -267,7 +261,7 @@ Land- und Forstwirtschaft
 Land- und Forstwirtschaft haben auf die Erhaltung naturnaher Lebensräume für das Wild Rücksicht zu nehmen.
 2
 Waldränder und Wildäsungspflanzen sind zu schonen.
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 BGS 432.1
 Fassung gemäss Änderung durch § 26 des G über den Natur- und Landschaftsschutz vom 1. Juli 1993
 (GS 24, 273).
@@ -318,15 +312,15 @@ anderen geeigneten Vorrichtungen zu versehen.
 2
 Die Zuständigkeit richtet sich nach den §§ 19 ff. der Verordnung über
 den Strassenverkehr und die Strassensignalisation vom 22. Februar 19773).
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
-Fassung gemäss § 4 Bst. b) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss § 4 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 3)
 BGS 751.21
 1)
 2)
 
 7
-1. 1. 2000 - 12
+2. A. – 1. 1. 2007 – 0
 
 932.1
 3
@@ -377,8 +371,8 @@ Für Bagatellschäden werden keine Vergütungen geleistet.
 
 8
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
-Fassung gemäss § 35 EG Waldgesetz vom 17. Dezember 1998 (GS 26, 311); in Kraft am 1. April 1999.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss § 35 EG Waldgesetz vom 17. Dez. 1998 (GS 26, 311); in Kraft am 1. April 1999.
 
 932.1
 6. Abschnitt
@@ -418,11 +412,11 @@ Vorschlagsrecht zu. Der Vorsteher oder die Vorsteherin der Direktion des Innern1
 1)
 2)
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
-Fassung gemäss § 12 Abs. 1 Bst. b) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
+Fassung gemäss § 12 Abs. 1 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 9
-1. 1. 2000 - 12
+2. A. – 1. 1. 2007 – 0
 
 932.1
 § 36
@@ -436,14 +430,13 @@ d) die Polizei.
 2
 Die Aufsichtsorgane sind verpflichtet, sich bei der Jagdaufsicht und
 Wildhut gegenseitig zu unterstützen. Sie sind zur Vornahme polizeilicher Ermittlungen befugt.
-
 8. Abschnitt
 Strafbestimmungen und Schadenersatz
 § 37
 Übertretungen
 1
-Wer vorsätzlich Bestimmungen dieses Gesetzes sowie der gestützt darauf erlassenen Verordnungen und Vorschriften verletzt, wird mit Haft oder
-Busse bis zu Fr. 20 000.– bestraft.
+Wer vorsätzlich Bestimmungen dieses Gesetzes sowie der gestützt darauf erlassenen Verordnungen und Vorschriften verletzt, wird mit Busse bis zu
+Fr. 20 000.– bestraft.1)
 2
 Versuch und Gehilfenschaft sind strafbar.
 3
@@ -461,6 +454,10 @@ die einzelnen Wildarten zu bemessen ist.
 2
 Wird ein Wildtier durch einen Patentinhaber widerrechtlich erlegt, wird
 es einem allfällig bestehenden Abschusskontingent angerechnet.
+1)
+
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+
 10
 
 932.1
@@ -500,4 +497,4 @@ Natur- und Landschaftsschutz vom 1. Juli 1993.
 2)
 
 11
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
