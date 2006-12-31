@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.100"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2000-11-26"
-source: "https://www.lexfind.ch/tolv/40068/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7781"
 format: "pdf"
 ---
@@ -167,20 +167,16 @@ auf.
 
 Art.
 
-9
+9 12
 
-Rechtsmittel
-
-Gegen Rodungsverfügungen des Departementes kann innert 20 Tagen beim kantonalen Verwaltungsgericht Rekurs
-erhoben werden.
 Art.
 
 10
 
 Rodungsersatz
 
-1 ... 12
-2 ... 13
+1 ... 13
+2 ... 14
 3 Vor Inangriffnahme der Rodung kann eine Sicherstellung des Ersatzes verlangt werden.
 
 Art.
@@ -202,9 +198,9 @@ Art.
 
 Ausgleich
 
-14
+15
 
-15 Durch Rodungsbewilligungen entstehende Vorteile sind vom Verursacher abzugelten und entsprechen 50 Prozent
+16 Durch Rodungsbewilligungen entstehende Vorteile sind vom Verursacher abzugelten und entsprechen 50 Prozent
 
 der Wertdifferenz des Grundstückes vor und nach der Rodung.
 3 Die Mittel aus dem Ausgleich erheblicher Vorteile bei Rodungen werden dem Rodungsersatzfonds zugewiesen.
@@ -224,10 +220,9 @@ der nutzungsplanerischen Auflage nach kantonalem Raumplanungsgesetz Gebrauch mac
 Planauflageverfahren durchführen. Die in den Auflageplänen enthaltenen Waldfeststellungen treten in Kraft, sofern und
 soweit nicht innerhalb der Auflagefrist beim Departement Einsprache erhoben und eine förmliche
 Departementsverfügung erlassen wird.
-3 Gegen Waldfeststellungsverfügungen des Departementes kann innert 20 Tagen beim kantonalen Verwaltungsgericht
-
-Rekurs erhoben werden.
+3 … 17
 4 Die Kosten gehen zu Lasten des Gesuchstellers.
+
 5 Die Regierung regelt die Einzelheiten des Verfahrens für die Waldfeststellung.
 
 2.
@@ -247,7 +242,9 @@ Regierung, die im gleichen Verfahren den Subventionsentscheid fällt.
 
 Nutzungsplanung und Baubewilligung. Bei Waldstrassen und Verbauungen tritt diese Wirkung auch hinsichtlich allfälliger
 ausserhalb des Waldareals gelegener Abschnitte ein.
-3 Gegen das öffentlich aufzulegende Projekt kann während der Auflagefrist von 20 Tagen schriftlich bei der Regierung
+3
+
+18 Gegen das öffentlich aufzulegende Projekt kann während der Auflagefrist von 30 Tagen schriftlich bei der Regierung
 
 Einsprache erhoben werden. Die Projektauflage erfolgt in der betroffenen Gemeinde.
 4 Zur Einsprache ist berechtigt:
@@ -266,7 +263,11 @@ c)
 gesamtschweizerische Umweltschutzorganisationen, sofern und soweit ihnen auch die
 Verwaltungsgerichtsbeschwerde an das Bundesgericht offensteht.
 
-5 Gegen die Projektgenehmigung kann innert 20 Tagen beim kantonalen Verwaltungsgericht Rekurs erhoben werden.
+5
+
+19 Gegen die Projektgenehmigung kann innert 30 Tagen beim kantonalen Verwaltungsgericht Beschwerde erhoben
+
+werden.
 6 Forstliche Kleinbauten und -anlagen bewilligt die Standortgemeinde.
 7 Das zuständige Kreisforstamt und der Waldeigentümer sind anzuhören.
 
@@ -278,7 +279,7 @@ Nichtforstliche Bauten und Anlagen im Wald
 
 1 Nichtforstliche Bauten und Anlagen im Wald bedürfen nebst der Rodungsbewilligung auch einer Ausnahmebewilligung
 
-gemäss Bundesgesetz über die Raumplanung vom 22. Juni 1979 (RPG). 16
+gemäss Bundesgesetz über die Raumplanung vom 22. Juni 1979 (RPG). 20
 2 Die Regierung regelt die zweckmässige Koordination der Verfahren.
 
 Art.
@@ -287,7 +288,7 @@ Art.
 
 Nichtforstliche Kleinbauten und -anlagen im Wald
 
-1 ... 17
+1 ... 21
 2 Ausnahmebewilligungen nach Raumplanungsgesetz bedürfen der Zustimmung des Kreisforstamtes. Allfällige forstliche
 
 Auflagen sind in die raumplanerische Ausnahmebewilligung zu integrieren.
@@ -298,7 +299,7 @@ Art.
 
 Einbezug von Wald in Nutzungspläne
 
-18 Die Zuweisung von Wald zu einer Nutzungszone bedarf einer Rodungsbewilligung.
+22 Die Zuweisung von Wald zu einer Nutzungszone bedarf einer Rodungsbewilligung.
 
 2 Die Überlagerung von Wald mit zusätzlichen Nutzungen ist nur zulässig, wenn die Funktionen des Waldes nicht
 
@@ -314,38 +315,36 @@ Abgrenzung von Wald und Bauzonen
 Gesetzes sind in den Zonenplänen im Bereiche von Bauzonen die Waldgrenzen genau einzutragen.
 2 ...
 
-19
+23
 
 3 Einzelheiten über das Verfahren regelt die Regierung.
 
 3.
-
-BETRETEN UND BEFAHREN DES WALDES
-
 Art.
 
+BETRETEN UND BEFAHREN DES WALDES
 19
-
-1 ...
-
-20
-
-2 ...
-
-21
-
-3
 
 Zugänglichkeit
 
-22 Kurzfristige Einschränkungen der Zugänglichkeit des Waldes können durch die Gemeinde festgelegt werden.
+1 ...
+
+24
+
+2 ...
+
+25
+
+3
+
+26 Kurzfristige Einschränkungen der Zugänglichkeit des Waldes können durch die Gemeinde festgelegt werden.
 
 4 Längerfristige Einschränkungen werden im Rahmen der forstlichen Planung oder in den verschiedenen Projekten
 
 festgelegt.
 5
 
-23 In Nussbaum- und Kastanienselven ist das Sammeln von Früchten den Eigentümern vorbehalten.
+27 In Nussbaum- und Kastanienselven ist das Sammeln von Früchten den Eigentümern vorbehalten.
 
 6 Die Durchführung von grossen Veranstaltungen im Wald bedarf einer Bewilligung der zuständigen Gemeinde. Diese ist
 
@@ -375,7 +374,7 @@ die Erfüllung öffentlicher Aufgaben.
 machen.
 4
 
-24 Der Vollzug obliegt den Gemeinden.
+28 Der Vollzug obliegt den Gemeinden.
 
 4.
 
@@ -403,7 +402,7 @@ Waldabstand
 1 Die Gemeinden regeln den Abstand von Bauten und Anlagen gegenüber dem Wald im Rahmen der Nutzungsplanung.
 2
 
-25 Die Regierung legt die Mindestabstände fest.
+29 Die Regierung legt die Mindestabstände fest.
 
 Art.
 
@@ -427,8 +426,8 @@ Naturgefahren
 Lawinen-, Rutsch-, Erosions- und Steinschlagverbauungen zu sichern. Ebenso ist der forstliche Bachverbau
 sicherzustellen.
 2 Die Ausscheidung von Gefahrenzonen obliegt dem kantonalen Forstdienst.
+3 Der Erlass von Gefahrenzonenplänen erfolgt im Nutzungsplanverfahren gemäss kantonalem Raumplanungsgesetz. 30
 
-3 Der Erlass von Gefahrenzonenplänen erfolgt im Nutzungsplanverfahren gemäss kantonalem Raumplanungsgesetz. 26
 4 Die Regierung setzt Kommissionen zur Beurteilung der Gefahrenzonen ein.
 
 IV.
@@ -468,7 +467,9 @@ Waldentwicklungsplan
 
 der Waldbewirtschaftung. Er wird unter der Leitung des kantonalen Forstdienstes und unter Beizug der Gemeinden
 ausgearbeitet.
-2 Der Waldentwicklungsplan wird während 20 Tagen beim kantonalen Forstinspektorat27 und in den betroffenen
+2
+
+31 Der Waldentwicklungsplan wird während 30 Tagen beim kantonalen Forstinspektorat und in den betroffenen
 
 Gemeinden zur Einsicht aufgelegt.
 3 Die Publikation erfolgt im Kantonsamtsblatt.
@@ -487,7 +488,7 @@ Forstlicher Betriebsplan
 sind darin zu berücksichtigen.
 2 Ein forstlicher Betriebsplan ist von allen Waldeigentümern mit mehr als 40 Hektaren Waldfläche und für alle Wälder mit
 
-besonderer Schutzfunktion auszuarbeiten. Er bedarf der Genehmigung des Forstinspektorates 28 .
+besonderer Schutzfunktion auszuarbeiten. Er bedarf der Genehmigung des Forstinspektorates 32 .
 3 Nutzungsverzichte und die Anordnung von minimalen Pflegemassnahmen müssen in der Regel im Betriebsplan
 
 ausgewiesen werden.
@@ -527,11 +528,10 @@ Art.
 Kahlschlagverbot
 
 1 Kahlschläge und kahlschlagähnliche Holznutzungen sind verboten.
-
 2 Von diesem Verbot ausgenommen sind die gemäss Bundesgesetz vorgesehenen Massnahmen zur Verjüngung von
 
 Lichtbaumarten sowie die flächenmässige Nutzung von Niederwald.
-3 Ausnahmebewilligungen werden durch das kantonale Forstinspektorat 29 erteilt.
+3 Ausnahmebewilligungen werden durch das kantonale Forstinspektorat 33 erteilt.
 
 Art.
 
@@ -567,12 +567,10 @@ Veräusserung und Teilung
 von Wald bedürfen der Bewilligung des Departementes.
 2 Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach dem Bundesgesetz vom 4. Oktober 1991 über
 
-das bäuerliche Bodenrecht, 30 so werden die Bewilligungsverfahren vereinigt und durch einen Gesamtentscheid
+das bäuerliche Bodenrecht, 34 so werden die Bewilligungsverfahren vereinigt und durch einen Gesamtentscheid
 abgeschlossen.
 3 Privatwaldungen mit einer Gesamtfläche von weniger als zwei Hektaren dürfen nicht aufgeteilt werden.
-4 Gegen Entscheide gemäss Absatz 1 und 2 kann innert 20 Tagen beim kantonalen Verwaltungsgericht Rekurs erhoben
-
-werden.
+4 … 35
 
 2.
 Art.
@@ -624,6 +622,7 @@ Ausbildung und Beratung
 1 Der Kanton fördert, beaufsichtigt und koordiniert die Aus- und Weiterbildung des Forstpersonals. Er beteiligt sich an der
 
 Stiftung, die die Interkantonale Försterschule Maienfeld (IFM) betreibt.
+
 2 Die Regierung erlässt Vorschriften über die minimale Ausbildung der Waldarbeiter.
 3 Der Kanton sorgt für die unentgeltliche Beratung der Waldeigentümer, sofern diese im öffentlichen Interesse liegt.
 4 Der Kanton fördert die Ausbildung und Übungen zur Waldbrandbekämpfung.
@@ -695,12 +694,12 @@ ausgenommen sind dringliche Massnahmen im Sinne von Artikel 36 dieses Gesetzes.
 6 Der Kanton entrichtet den Revierträgerschaften einen Teil der Lohnkosten für die Revierförster. Damit werden die vom
 
 Kanton verlangten Leistungen abgegolten. Die Höhe des Kantonsbeitrages legt der Grosse Rat in der
-Vollziehungsverordnung 31 fest.
+Vollziehungsverordnung 36 fest.
 7 Unrechtmässig bezogene Beiträge sind zurückzuerstatten.
 
 Art.
 
-42 32
+42 37
 
 Beiträge
 
@@ -727,36 +726,35 @@ die Aus- und Weiterbildung des Forstpersonals.
 
 Art.
 
-43 33
+43 38
 
 Art.
 
-44 34
+44 39
 
 Art.
 
-45 35
+45 40
 
 Art.
 
 46
 
 1 ...
+2
 
 Kredite
 
-36
+41
 
-37 Die Investitionskredite werden durch den Kanton ausgelöst, welcher für die Sicherstellung der Rückzahlung haftet.
-
-2
+42 Die Investitionskredite werden durch den Kanton ausgelöst, welcher für die Sicherstellung der Rückzahlung haftet.
 
 3 ...
 
 VI.
 Art.
 
-38
+43
 
 Strafbestimmungen
 47
@@ -770,25 +768,23 @@ und Verfügungen verstösst, sofern die Übertretung nicht bereits nach Bundesre
 3 Übertretungen der Vorschriften von Artikel 20 dieses Gesetzes werden durch die Gemeinden mit Busse bis zu 5000
 
 Franken geahndet.
+44 Die Gemeinden können sodann Widerhandlungen gegen kommunales Recht als Übertretungen ahnden, sofern
+diese nicht bereits nach eidgenössischem oder kantonalem Recht unter Strafe gestellt sind.
 4
 
-39 Die Gemeinden können sodann Widerhandlungen gegen kommunales Recht als Übertretungen ahnden, sofern
-
-diese nicht bereits nach eidgenössischem oder kantonalem Recht unter Strafe gestellt sind.
 Art.
 
 48
 
-Strafverfolgung:
-Zuständige Behörde, Strafanzeige
+Strafverfolgung: Zuständige Behörde, Strafanzeige
 
-1 Vergehen gemäss Artikel 42 WaG 40 werden durch den Strafrichter beurteilt.
+1 Vergehen gemäss Artikel 42 WaG 45 werden durch den Strafrichter beurteilt.
 2 Übertretungen gemäss Artikel 43 WaG und Übertretungen des kantonalen Forstrechtes werden durch das
 
 Departement beurteilt.
 3 Vergehen sind der Staatsanwaltschaft, Übertretungen dem zuständigen Kreisforstamt oder dem kantonalen
 
-Forstinspektorat 41 anzuzeigen. Die
+Forstinspektorat 46 anzuzeigen. Die
 Kreisämter und die Kantonspolizei sind jedoch zur Entgegennahme aller
 Strafanzeigen verpflichtet.
 Art.
@@ -797,7 +793,7 @@ Art.
 
 Verfahren
 
-Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung 42 über das Strafverfahren vor
+Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung 47 über das Strafverfahren vor
 Verwaltungsbehörden.
 Art.
 
@@ -817,18 +813,8 @@ VERFAHREN
 
 Art.
 
-51
+51 48
 
-Rechtspflege
-
-1 Das Beschwerdeverfahren gegen Verfügungen, die aufgrund dieses Gesetzes erlassen werden, richtet sich nach dem
-
-Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen, 43 sofern dieses Gesetz nicht etwas anderes
-bestimmt.
-2 Entscheide der Regierung oder des Departementes können mit Rekurs beim Verwaltungsgericht angefochten werden,
-
-wenn gemäss Artikel 98a des Bundesgesetzes über die Organisation der Bundesrechtspflege (OG) 44 eine
-letztinstanzliche Beurteilung durch ein kantonales Gericht erforderlich ist.
 Art.
 
 52
@@ -842,6 +828,7 @@ kantonale Enteignungsrecht beanspruchen.
 2 Sofern nicht der Kanton Bauherr ist, wird die Enteignungsbewilligung durch das Departement erteilt.
 
 3Erstreckt sich der Gegenstand der Enteignung auf Gebiet mehrerer Kantone, ist das Enteignungsrecht des Bundes
+
 anwendbar.
 
 2.
@@ -849,13 +836,14 @@ anwendbar.
 VOLLZUG
 
 Art.
-1 ...
 
 53
 
 Zuständigkeit des Kantons
 
-45
+49
+
+1 ...
 
 2 Der Vollzug dieses Gesetzes obliegt der Regierung.
 
@@ -866,9 +854,9 @@ Art.
 
 Zuständigkeit der Gemeinden
 
-46 Die Gemeinden können in Übereinstimmung mit dem übergeordneten Recht eine Gemeindewaldordnung erlassen.
+50 Die Gemeinden können in Übereinstimmung mit dem übergeordneten Recht eine Gemeindewaldordnung erlassen.
 
-Diese bedarf der Zustimmung des Forstinspektorates 47 .
+Diese bedarf der Zustimmung des Forstinspektorates 51 .
 2 Sofern eine Gemeinde keine Waldordnung erlässt, gilt die Normalwaldordnung des Kantons.
 
 Art.
@@ -877,7 +865,7 @@ Art.
 
 Forstorganisation
 
-1 Organe des Forstdienstes sind das kantonale Forstinspektorat 48 sowie die Kreis- und Revierforstämter.
+1 Organe des Forstdienstes sind das kantonale Forstinspektorat 52 sowie die Kreis- und Revierforstämter.
 2 Innerhalb der Forstkreise sind die Waldflächen in Forstreviere eingeteilt.
 3 Der Kantonsforstinspektor leitet und beaufsichtigt den Forstdienst.
 4 Als Leiter eines Kreisforstamtes können nur Forstingenieure gewählt werden, die im Besitze des eidgenössischen
@@ -898,11 +886,11 @@ Aufhebung bisherigen Rechts
 Diesem Gesetze widersprechende Bestimmungen sind aufgehoben, insbesondere:
 1.
 
-das Forstgesetz des Kantons Graubünden vom 6. Oktober 1963; 49
+das Forstgesetz des Kantons Graubünden vom 6. Oktober 1963; 53
 
 2.
 
-Artikel 3 Buchstabe a Ziffer 7 des Wirtschaftsförderungsgesetzes vom 23. September 1990. 50
+Artikel 3 Buchstabe a Ziffer 7 des Wirtschaftsförderungsgesetzes vom 23. September 1990. 54
 
 Art.
 
@@ -929,8 +917,8 @@ Art.
 
 Inkrafttreten
 
-Dieses Gesetz wird nach Annahme durch das Volk und der Genehmigung durch den Bund 51 von der Regierung in
-Kraft 52 gesetzt.
+Dieses Gesetz wird nach Annahme durch das Volk und der Genehmigung durch den Bund 55 von der Regierung in
+Kraft 56 gesetzt.
 Endnoten
 1
 
@@ -978,7 +966,8 @@ SR 921.0
 
 12
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar
+2007 in Kraft getreten.
 
 13
 
@@ -990,27 +979,30 @@ Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 
 
 15
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 16
 
-SR 700
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 17
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar
+2007 in Kraft getreten.
 
 18
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar 2007
+in Kraft getreten.
 
 19
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar 2007
+in Kraft getreten.
 
 20
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+SR 700
 
 21
 
@@ -1022,59 +1014,61 @@ Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 23
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 24
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 25
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 26
 
-BR 801.100
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 27
 
-Nunmehr Amt für Wald
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 28
 
-Nunmehr Amt für Wald
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 29
 
-Nunmehr Amt für Wald
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 30
 
-SR 211.412.11
+BR 801.100
 
 31
 
-AGS 1995, 3395
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar 2007
+in Kraft getreten.
 
 32
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Nunmehr Amt für Wald
 
 33
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Nunmehr Amt für Wald
 
 34
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+SR 211.412.11
 
 35
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar
+2007 in Kraft getreten.
 
 36
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+AGS 1995, 3395
 
 37
 
@@ -1086,56 +1080,73 @@ Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 
 
 39
 
-Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 40
 
-SR 921.0
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 41
 
-Nunmehr Amt für Wald
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 42
 
-BR 350.000
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 43
 
-BR 370.500
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 44
 
-SR 173.110
+Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 45
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+SR 921.0
 
 46
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
+Nunmehr Amt für Wald
 
 47
 
-Nunmehr Amt für Wald
+BR 350.000
 
 48
 
-Nunmehr Amt für Wald
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3331, am 1. Januar
+2007 in Kraft getreten.
 
 49
 
-AGS 1964, 410
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 50
 
-BR 932.100
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2 Abs. 1
 
 51
 
-Mit Entscheid vom 17. März 1995 vom EDI genehmigt
+Nunmehr Amt für Wald
 
 52
+
+Nunmehr Amt für Wald
+
+53
+
+AGS 1964, 410
+
+54
+
+BR 932.100
+
+55
+
+Mit Entscheid vom 17. März 1995 vom EDI genehmigt
+
+56
 
 Mit RB vom 26. September 1995 auf den 1. Januar 1996 in Kraft gesetzt
