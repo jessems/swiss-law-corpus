@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.700"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/17865/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/17871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4165"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Abschn. A vom Eidgenössischen Departement des Innern genehmigt am 18. 2.
 Durch die Übergangsverordnung vom 23. 12. 1997 zur Umsetzung der 3. ELGRevision (wirksam seit 1. 1. 1998, SG 832.720) sind die §§ 3, 4, 5, 6, 14 und 18 dieses G geändert worden. Da die Änderungen zeitlich maximal auf ein Jahr befristet sind, wurde darauf verzichtet, die Änderungen im vorliegenden Erlass einzubauen.
 
 1
-1. 5. 2004 67
+1. 1. 2007 75
 
 832.700
 
@@ -76,11 +76,8 @@ Vermögensverzehr6)
 § 5.6) Der gemäss Art. 3c Abs. 1 lit. c des Bundesgesetzes als Einnahme anzurechnende Vermögensverzehr wird bei Altersrentnerinnen und -rentnern in Heimen und Spitälern gestützt auf Art. 5 Abs. 3
 lit. b des Bundesgesetzes auf zwanzig Prozent festgesetzt.
 2
-Lebt von beiden Ehegatten nur eine Person im Heim oder Spital, beträgt der Vermögensverzehr einen Zehntel.
-Mietzins7)
-§ 6.7) Als Ausgabe für den Mietzins gemäss Art. 3b Abs. 1 lit. b des
-Bundesgesetzes werden höchstens die in Art. 5 Abs. 1 lit. b genannten
-Beträge anerkannt. Vorbehalten bleibt Art. 5 Abs. 2 des Bundesgesetzes.
+Lebt von beiden Ehegatten oder eingetragenen Partnerinnen oder
+Partnern nur eine Person im Heim oder Spital, beträgt der Vermögensverzehr einen Zehntel.
 
 4)
 
@@ -89,9 +86,9 @@ seit 1. 1. 1999).
 § 4: Abs. 1 geändert durch GRB vom 14. 10. 1998 (wirksam seit 1. 1. 1999);
 Abs. 5 in der Fassung desselben GRB.
 6)
-§ 5 samt Titel in der Fassung des GRB vom 19. 11. 2003 (wirksam seit 1. 4. 2004).
-7)
-§ 6 samt Titel: Siehe Fussnote 4.
+§ 5: Titel und Abs. 1 in der Fassung des GRB vom 19. 11. 2003 (wirksam seit 1. 4.
+2004); Abs. 2 in der Fassung von Abschn. II., 14., des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
 5)
 
 2
@@ -100,6 +97,10 @@ Ergänzungsleistungen zur AHV/IV: G
 
 832.700
 
+Mietzins7)
+§ 6.7) Als Ausgabe für den Mietzins gemäss Art. 3b Abs. 1 lit. b des
+Bundesgesetzes werden höchstens die in Art. 5 Abs. 1 lit. b genannten
+Beträge anerkannt. Vorbehalten bleibt Art. 5 Abs. 2 des Bundesgesetzes.
 Rückerstattung und Erlass
 § 7.8) Zu Unrecht bezogene Ergänzungsleistungen sind zurückzuerstatten. Für die Rückforderung und den Erlass gelten die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
 2
@@ -129,23 +130,25 @@ Verfügung zu stellen.
 3
 Die mit der Durchführung dieses Gesetzes betrauten Organe haben
 über vertrauliche Wahrnehmungen Verschwiegenheit zu bewahren.
-Meldepflicht
-§ 10. Die Anspruchs- und Inkassoberechtigten sind verpflichtet, Änderungen in ihren persönlichen und wesentliche Veränderungen in
-ihren wirtschaftlichen Verhältnissen dem zuständigen Amt unverzüglich zu melden.
 
+7)
 8)
 
+§ 6 samt Titel: Siehe Fussnote 4.
 § 7 Abs. 1 und 2 in der Fassung des GRB vom 22. 1. 2003, angenommen in der
 Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1.
 2003).
 
 3
-1. 5. 2004 67
+1. 1. 2007 75
 
 832.700
 
 AHV und IV / Alters- und Invalidenhilfe
 
+Meldepflicht
+§ 10. Die Anspruchs- und Inkassoberechtigten sind verpflichtet, Änderungen in ihren persönlichen und wesentliche Veränderungen in
+ihren wirtschaftlichen Verhältnissen dem zuständigen Amt unverzüglich zu melden.
 Finanzierung
 § 11. Die nach Abzug des Bundesbeitrages verbleibenden jährlichen
 Aufwendungen und Verwaltungskosten für Ergänzungsleistungen und
@@ -170,9 +173,9 @@ beim Eidgenössischen Versicherungsgericht Verwaltungsgerichtsbeschwerde nach de
 Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1.
 2003).
 10)
-§§ 12a, 22a, 24a und 25a eingefügt durch GRB vom 22. 1. 2003, angenommen in
-der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am
-25. 1. 2003).
+§§ 12a, 24a und 25a eingefügt durch GRB vom 22. 1. 2003, angenommen in der
+Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1.
+2003).
 11)
 § 12a: Gesetzestitel redaktionell berichtigt.
 12)
@@ -218,12 +221,10 @@ der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am
 25. 1. 2003); Abs. 2 2. Satz beigefügt durch GRB vom 19. 11. 2003 (wirksam seit
 1. 4. 2004).
 15)
-§§ 15, 18 samt Titel, 22 und 24 samt Titel in der Fassung des GRB vom 22. 1.
-2003, angenommen in der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1.
-2003, publiziert am 25. 1. 2003).
+§§ 15, 22 und 24 samt Titel in der Fassung des GRB vom 22. 1. 2003, angenommen in der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1. 2003).
 
 5
-1. 5. 2004 67
+1. 1. 2007 75
 
 832.700
 
@@ -238,35 +239,38 @@ er wieder Anspruch auf die Beihilfe.
 Maximale Höhe der Beihilfe an zu Hause Wohnende17)
 § 18.17) Die maximale Höhe der kantonalen Beihilfe an zu Hause
 Wohnende entspricht der Differenz zwischen dem Betrag für den allgemeinen Lebensbedarf für die Ergänzungsleistungen und demjenigen
-für die kantonale Beihilfe. Als Betrag für den allgemeinen Lebensbedarf für die kantonale Beihilfe wird ab 1. Januar 2003 bei Alleinstehenden 18 740 Franken, bei Ehepaaren 28 110 Franken und bei Waisen
-9780 Franken anerkannt.
+für die kantonale Beihilfe. Als Betrag für den allgemeinen Lebensbedarf für die kantonale Beihilfe wird ab 1. Januar 2003 bei Alleinstehenden 18 740 Franken, bei Ehepaaren und in eingetragener Partnerschaft
+lebenden Paaren 28 110 Franken und bei Waisen 9780 Franken anerkannt.
 2
 Die Beträge für den allgemeinen Lebensbedarf für die kantonale
 Beihilfe sind vom Regierungsrat bei jeder Anpassung der Beträge für
 den allgemeinen Lebensbedarf bei den Ergänzungsleistungen der
 Preisentwicklung anzupassen. Massgebend ist der Basler Index der
 Konsumentenpreise.
-Beginn und Erlöschen der Anspruchsberechtigung
-§ 19. Der Anspruch auf die Beihilfe besteht erstmals für den Monat,
-in dem die Anmeldung eingereicht worden ist und sämtliche gesetzlichen Voraussetzungen erfüllt sind. Vorbehalten bleibt § 20 Abs. 1. Der
-Anspruch erlischt auf Ende des Monats, in dem eine der Voraussetzungen dahingefallen ist.
-2
-In Abweichungen von Abs. 1 sind bei Heimaufenthalten für die Berechnung des Anspruchs, insbesondere im Eintritts- und im Austrittsmonat, nur die Kosten für die effektiven Aufenthaltstage zu berücksichtigen. Vorbehalten bleiben die im Falle von vorübergehender Abwesenheit vertraglich vereinbarten Reservationstaxen.18)
+3
+Der Regierungsrat hat den Betrag für den allgemeinen Lebensbedarf
+so festzusetzen, dass die Differenz zwischen dem allgemeinen Lebensbedarf für die kantonale Beihilfe und dem allgemeinen Lebensbedarf
+für die Ergänzungsleistungen an zu Hause Wohnende für Alleinstehende mindestens CHF 1'000, für Ehepaare mindestens CHF 1'500
+und für Waisen mindestens CHF 500 beträgt. Sind diese Differenzbeträge erreicht, kommt Abs. 2 nicht mehr zur Anwendung.
+
 16)
 
 § 17 samt Titel aufgehoben durch GRB vom 22. 1. 2003, angenommen in der
 Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1.
 2003).
 17)
-§ 18 samt Titel: Siehe Fussnote 15. Abschn. II des GRB vom 22. 1. 2003 enthält
-folgende Übergangsbestimmung: Bei zu Hause wohnhaften Ehepaaren, die bei
-Inkrafttreten dieser Gesetzesänderung bereits eine kantonale Beihilfe beziehen, werden als Betrag für den allgemeinen Lebensbedarf 28 770 Franken
-anerkannt; § 18 Abs. 2 findet keine Anwendung. Sobald der in § 18 Abs. 1 festgelegte Betrag für Beihilfe beziehende Ehepaare aufgrund dessen Anpassung
-an die Teuerung gemäss § 18 Abs. 2 den Betrag von 28 770 Franken erreicht
-oder darüber hinaus ansteigt, spätestens aber mit der übernächsten Anpassung
-des Beihilfe-Lebensbedarfs gemäss § 18 Abs. 2, gilt für alle Beihilfe beziehenden Ehepaare der gemäss § 18 festgesetzte Betrag für den allgemeinen Lebensbedarf.
-18)
-§ 19 Abs. 2 beigefügt durch GRB vom 22. 1. 2003, angenommen in der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1. 2003).
+§ 18: Titel sowie Abs. 2 in der Fassung des GRB vom 22. 1. 2003, angenommen
+in der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am
+25. 1. 2003); Abschn. II dieses GRB enthält folgende Übergangsbestimmung:
+Bei zu Hause wohnhaften Ehepaaren, die bei Inkrafttreten dieser Gesetzesänderung bereits eine kantonale Beihilfe beziehen, werden als Betrag für den
+allgemeinen Lebensbedarf 28 770 Franken anerkannt; § 18 Abs. 2 findet keine
+Anwendung. Sobald der in § 18 Abs. 1 festgelegte Betrag für Beihilfe beziehende Ehepaare aufgrund dessen Anpassung an die Teuerung gemäss § 18
+Abs. 2 den Betrag von 28 770 Franken erreicht oder darüber hinaus ansteigt,
+spätestens aber mit der übernächsten Anpassung des Beihilfe-Lebensbedarfs
+gemäss § 18 Abs. 2, gilt für alle Beihilfe beziehenden Ehepaare der gemäss § 18
+festgesetzte Betrag für den allgemeinen Lebensbedarf. Abs. 1 in der Fassung
+von Abschn. II., 14., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01; Abs. 3 beigefügt durch GRB vom 13. 9. 2006 (wirksam
+seit 1. 1. 2007; Ratschlag Nr. 06.0579.01/03.7495.03).
 
 6
 
@@ -274,6 +278,12 @@ Ergänzungsleistungen zur AHV/IV: G
 
 832.700
 
+Beginn und Erlöschen der Anspruchsberechtigung
+§ 19. Der Anspruch auf die Beihilfe besteht erstmals für den Monat,
+in dem die Anmeldung eingereicht worden ist und sämtliche gesetzlichen Voraussetzungen erfüllt sind. Vorbehalten bleibt § 20 Abs. 1. Der
+Anspruch erlischt auf Ende des Monats, in dem eine der Voraussetzungen dahingefallen ist.
+2
+In Abweichungen von Abs. 1 sind bei Heimaufenthalten für die Berechnung des Anspruchs, insbesondere im Eintritts- und im Austrittsmonat, nur die Kosten für die effektiven Aufenthaltstage zu berücksichtigen. Vorbehalten bleiben die im Falle von vorübergehender Abwesenheit vertraglich vereinbarten Reservationstaxen.18)
 § 20. Wird die Anmeldung für die Beihilfe innert sechs Monaten seit
 der Zustellung der Verfügung über eine Rente der Eidgenössischen Alters- und Hinterlassenenversicherung oder der Eidgenössischen Invalidenversicherung eingereicht, so beginnt der Anspruch im Monat der
 Einreichung des Anmeldeformulars zum Bezug der eidgenössischen
@@ -294,33 +304,36 @@ Rückforderungen von zu Unrecht bezogenen Ergänzungsleistungen
 und Beihilfen können mit laufenden Beihilfen an zu Hause Wohnende
 verrechnet werden. Die Grenze für die Verrechnung bildet das betreibungsrechtliche Existenzminimum gemäss SchKG Art. 93, unabhängig
 von der Höhe des Roheinkommens des Bezügers bzw. der Bezügerin.
-Rückerstattung rechtmässig bezogener Beihilfen
-§ 22a.21) Rechtmässig bezogene Beihilfen sind aus dem Nachlass
-einer bisherigen oder früheren Bezügerin oder eines bisherigen oder
-früheren Bezügers oder des an der Beihilfe beteiligten Ehegatten zurückzuerstatten, sofern weder Ehegatten, Blutsverwandte in auf- und
-absteigender Linie, noch Partnerinnen oder Partner aus einer bis dahin
-mindestens 5 Jahre dauernden Lebensgemeinschaft das Erbe antreten.
-2
-Diese Rückerstattungsansprüche verjähren nach Ablauf von fünf
-Jahren, seitdem das zuständige Amt von ihrem Entstehen Kenntnis erhalten hat, in jedem Fall aber nach Ablauf von zehn Jahren seit der letzten Beihilfezahlung.
 
-19)
+18)
 
+§ 19 Abs. 2 beigefügt durch GRB vom 22. 1. 2003, angenommen in der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1. 2003).
 § 20 Abs. 1 in der Fassung des GRB vom 22. 1. 2003, angenommen in der
 Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1.
 2003).
 20)
 § 22: Siehe Fussnote 15.
-21)
-§ 22a: Siehe Fussnote 10.
+19)
 
 7
-1. 5. 2004 67
+1. 1. 2007 75
 
 832.700
 
 AHV und IV / Alters- und Invalidenhilfe
 
+Rückerstattung rechtmässig bezogener Beihilfen
+§ 22a.21) Rechtmässig bezogene Beihilfen sind aus dem Nachlass
+einer bisherigen oder früheren Bezügerin oder eines bisherigen oder
+früheren Bezügers oder des an der Beihilfe beteiligten Ehegatten oder
+der an der Beihilfe beteiligten eingetragenen Partnerin oder des an der
+Beihilfe beteiligten eingetragenen Partners zurückzuerstatten, sofern
+weder Ehegatten, eingetragene Partnerinnen oder Partner, Blutsverwandte in auf- und absteigender Linie, noch Partnerinnen oder Partner
+aus einer bis dahin geführten faktischen Lebensgemeinschaft das Erbe
+antreten.
+2
+Diese Rückerstattungsansprüche verjähren nach Ablauf von fünf
+Jahren, seitdem das zuständige Amt von ihrem Entstehen Kenntnis erhalten hat, in jedem Fall aber nach Ablauf von zehn Jahren seit der letzten Beihilfezahlung.
 Pfändung, Verpfändung und Abtretung von Ansprüchen
 § 23. Die Ansprüche auf Beihilfen dürfen weder verpfändet noch mit
 Arrest belegt noch in eine Konkursmasse einbezogen werden. Jede Abtretung oder Verpfändung solcher Leistungen ist nichtig.
@@ -335,6 +348,25 @@ Beschwerde
 Sozialversicherungsgerichtsgesetzes (SVGG)24) und des ATSG.
 2
 Das Sozialversicherungsgericht entscheidet endgültig.
+
+21)
+
+§ 22a eingefügt durch GRB vom 22. 1. 2003, angenommen in der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1. 2003); Abs. 1
+in der Fassung von Abschn. II., 14., des GRB vom 18. 10. 2006 (wirksam seit
+1. 1. 2007; Ratschlag Nr. 05.1156.01).
+22)
+§ 24 samt Titel: Siehe Fussnote 15.
+23)
+§ 24a: Siehe Fussnote 10.
+24)
+§ 24a: Gesetzestitel redaktionell berichtigt.
+
+8
+
+Ergänzungsleistungen zur AHV/IV: G
+
+832.700
+
 Anwendung eidgenössischen Rechts
 § 25. Soweit dieses Gesetz keine besonderen Bestimmungen aufstellt, gelten hinsichtlich der kantonalen Beihilfen die Vorschriften der
 Bundesgesetzgebung über die Ergänzungsleistungen.
@@ -347,25 +379,6 @@ im Kanton Basel-Stadt erhalten Beiträge an die Kosten des Umweltschutzabonnemen
 Nordwestschweiz.
 2
 Die Vergünstigung des Jahresabonnementes beträgt 50%. Der Regierungsrat kann eine reduzierte Vergünstigung des Monatsabonnementes beschliessen.
-
-22)
-
-§ 24 samt Titel: Siehe Fussnote 15.
-§ 24a: Siehe Fussnote 10.
-§ 24a: Gesetzestitel redaktionell berichtigt.
-25)
-Titel C beigefügt durch GRB vom 22. 1. 2003, angenommen in der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1. 2003).
-26)
-§ 25a: Siehe Fussnote 10.
-23)
-24)
-
-8
-
-Ergänzungsleistungen zur AHV/IV: G
-
-832.700
-
 Koordination mit anderen Sozialleistungen
 § 26. Bei Zusammentreffen von Ansprüchen auf Beiträge des Kantons an Krankenkassenprämien, Selbstbehalte und Franchisen und auf
 Ergänzungsleistungen und Beihilfen regelt der Regierungsrat die Anspruchsberechtigung.
@@ -375,5 +388,11 @@ Altershilfe vom 10. Dezember 1970 und das Gesetz betreffend Kantonale Invalidenh
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 wird am 1. Januar 1988 wirksam.
 
+25)
+
+Titel C beigefügt durch GRB vom 22. 1. 2003, angenommen in der Volksabstimmung vom 18. 5. 2003 (wirksam seit 1. 1. 2003, publiziert am 25. 1. 2003).
+26)
+§ 25a: Siehe Fussnote 10.
+
 9
-1. 5. 2004 67
+1. 1. 2007 75
