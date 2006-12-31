@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.000"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "it"
-version: "2000-11-26"
-source: "https://www.lexfind.ch/tolv/40559/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40565/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7829"
 format: "pdf"
 ---
@@ -388,10 +388,9 @@ Art.
 
 3. Tasse e indennizzi
 
-1 La riscossione di spese e tasse si conforma alle disposizioni della legge sulla procedura nelle pratiche amministrative e
+1 13 La riscossione di spese si conforma alle disposizioni della legge sulla giustizia amministrativa 14 e della relativa
 
-costituzionali 13 e della relativa ordinanza concernente le spese di procedura nelle pratiche amministrative e
-costituzionali 14 .
+ordinanza.
 2 Il Gran Consiglio è autorizzato a stabilire speciali disposizioni sulle tasse per l'attività di tutte le autorità e i funzionari
 
 incaricati dell'esecuzione della presente legge nonché delle relative disposizioni esecutorie e d'attuazione e disciplina il
@@ -407,20 +406,24 @@ TUTELA GIURIDICA
 
 Art.
 
-29
+29 15
 
 Mezzo d'impugnazione
 
 1 Se è competente un ufficio subordinato, una persona giuridica del diritto pubblico o un'organizzazione privata investita
 
-di potere di sovranità, secondo la legge cantonale sulla procedura nelle pratiche amministrative e costituzionali 15 il
-gravame di diritto amministrativo al dipartimento competente è ammesso, se non sono stabiliti speciali giudizi
-d'impugnazione e procedure nella presente legge oppure nelle ordinanze d'esecuzione del Gran Consiglio.
+di potere di sovranità, il ricorso amministrativo al dipartimento competente è ammesso.
+2 Contro le decisioni e i disposti del dipartimento è ammesso il ricorso al Tribunale amministrativo.
+3 Restano riservate le disposizioni del diritto federale e cantonale su speciali mezzi d'impugnazione e procedure.
 
-2 Contro le decisioni e i disposti dei dipartimenti è ammesso il ricorso al Tribunale amministrativo secondo la legge
+Art.
 
-cantonale sulla giustizia amministrativa 16 .
-3 Restano riservati speciali mezzi d'impugnazione del diritto federale.
+29a 16
+
+Sussidi
+
+Decisioni del dipartimento su sussidi ai quali non esiste alcun diritto legale possono essere impugnate mediante ricorso
+al Governo. Quest'ultimo decide in via definitiva.
 
 B
 Art.
@@ -633,19 +636,22 @@ Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
 
 13
 
-CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3419; entrato in vigore il
+1° gen. 2007
 
 14
 
-CSC 370.600
+CSC 370.100
 
 15
 
-CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3419; entrato in vigore il
+1° gen. 2007
 
 16
 
-CSC 370.100
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3419; entrata in vigore
+il 1° gen. 2007
 
 17
 
