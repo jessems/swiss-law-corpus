@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20050701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sulla protezione civile
 520.1
 
 (LPPC)
-del 4 ottobre 2002 (Stato 12 luglio 2005)
+del 4 ottobre 2002 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 61 della Costituzione federale1;
@@ -117,12 +117,10 @@ Art. 5
 
 Compiti della Confederazione
 
-1 D’intesa
+1 D’intesa con i Cantoni, la Confederazione può coordinare l’intervento o, all’oc-
 
-con i Cantoni, la Confederazione può coordinare l’intervento o,
-all’occorrenza, assumere la condotta in caso di eventi che colpiscono più Cantoni,
-l’intero Paese o le zone limitrofe dei Paesi confinanti.
-
+correnza, assumere la condotta in caso di eventi che colpiscono più Cantoni, l’intero
+Paese o le zone limitrofe dei Paesi confinanti.
 2 Il Consiglio federale assicura il coordinamento nel settore della protezione della
 
 popolazione e il coordinamento di quest’ultima con altri strumenti della politica di
@@ -292,13 +290,13 @@ b.
 gli uomini soggetti all’obbligo militare prosciolti dall’obbligo di prestare
 servizio militare o civile;
 
-520.1
-
-Legge federale
-
 c.
 
 gli uomini prosciolti dall’obbligo di prestare servizio militare o civile;
+
+520.1
+
+Legge federale
 
 d.
 
@@ -651,11 +649,10 @@ Art. 42
 
 Soppressione di centri d’istruzione della protezione civile
 
-1 In
+1 In caso di soppressione di un centro d’istruzione della protezione civile, con con-
 
-caso di soppressione di un centro d’istruzione della protezione civile, con
-conseguente cambiamento d’utilizzazione o alienazione, i sussidi federali devono
-essere rimborsati.
+seguente cambiamento d’utilizzazione o alienazione, i sussidi federali devono essere
+rimborsati.
 
 9
 
@@ -695,9 +692,7 @@ Art. 44
 
 Esenzione dai dazi
 
-Il materiale della protezione civile che la Confederazione importa dall’estero
-(prodotti semifabbricati e prodotti finiti) è equiparato per quanto riguarda i dazi al
-materiale bellico secondo l’articolo 14 numero 17 della legge federale del 1° ottobre
+Il materiale della protezione civile che la Confederazione importa dall’estero (prodotti semifabbricati e prodotti finiti) è equiparato per quanto riguarda i dazi al materiale bellico secondo l’articolo 14 numero 17 della legge federale del 1° ottobre
 19257 sulle dogane e l’articolo 22 dell’ordinanza del 10 luglio 19268 della legge
 sulle dogane.
 
@@ -1014,14 +1009,13 @@ alla prescrizione e alla sua interruzione. È considerata azione anche la richie
 risarcimento inviata per scritto alla Confederazione, ai Cantoni e ai Comuni.
 
 Capitolo 8: Protezione giuridica e procedimento
-Art. 66
+Art. 6612
 
 Pretese non pecuniarie
 
 In caso di controversie di natura non pecuniaria, contro le decisioni dell’autorità
 cantonale di ultima istanza non considerate definitive ai sensi della presente legge è
-ammissibile entro trenta giorni il ricorso al Dipartimento federale della difesa, della
-protezione della popolazione e dello sport; quest’ultimo decide definitivamente.
+ammissibile il ricorso al Tribunale amministrativo federale.
 Art. 67
 
 Pretese pecuniarie
@@ -1040,16 +1034,17 @@ federale responsabile della protezione civile decide sulle pretese di
 natura pecuniaria della Confederazione o nei confronti di essa quando sono fondate
 sulla presente legge e non concernono la responsabilità per danni.
 
-4 Le
-
-decisioni dell’organo federale responsabile della protezione civile possono
-essere impugnate presso la Commissione federale di ricorso competente in materia
-di protezione civile. Le decisioni di quest’ultima possono essere impugnate mediante
-ricorso di diritto amministrativo al Tribunale federale.
+4 ...13
 
 11
+12
+13
 
 RS 220
+Nuovo testo giusta il n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 
 15
 
@@ -1057,7 +1052,7 @@ RS 220
 
 Protezione della popolazione e protezione civile
 
-Capitolo 9: Disposizioni penali
+Capitolo 9:14 Disposizioni penali
 Art. 68
 
 Infrazioni alla legge
@@ -1122,6 +1117,19 @@ con l’arresto.
 
 comunale competente può rinunciare a un’azione penale; può limitarsi ad ammonire
 il colpevole.
+
+14
+
+16
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+
+520.1
+
+Legge federale
+
 Art. 70
 
 Perseguimento penale
@@ -1129,13 +1137,6 @@ Perseguimento penale
 1 Il perseguimento e il giudizio degli atti per cui la presente legge commina una pena
 
 spettano ai Cantoni.
-
-16
-
-Legge federale
-
-520.1
-
 2 Tutte le decisioni penali e le dichiarazioni di non doversi procedere devono essere
 
 comunicate, in copia integrale e gratuitamente, al Ministero pubblico della Confederazione; quest’ultimo informa l’organo federale responsabile della protezione civile.
@@ -1221,7 +1222,7 @@ responsabile della protezione civile può trattare i dati personali riguardanti 
 della protezione civile.
 2 Esso ha accesso mediante procedura di richiamo ai dati del sistema di gestione del
 
-personale dell’esercito (L militare del 3 feb. 199512, art. 146 cpv. 3).
+personale dell’esercito (L militare del 3 feb. 199515, art. 146 cpv. 3).
 Art. 73
 
 Comunicazione di dati
@@ -1230,9 +1231,9 @@ Comunicazione di dati
 
 le della protezione civile i dati relativi ai militi della protezione civile, per quanto
 questi siano necessari all’adempimento dei compiti secondo la presente legge.
-2 Essi comunicano inoltre i dati all'assicurazione militare13, il quale li utilizza nello
+2 Essi comunicano inoltre i dati all’assicurazione militare16, il quale li utilizza nello
 
-svolgimento dei suoi compiti secondo la LAM14.
+svolgimento dei suoi compiti secondo la LAM17.
 3 Su richiesta e in casi particolari, l’organo federale responsabile della protezione
 
 civile può comunicare i dati personali concernenti i militi della protezione civile
@@ -1255,49 +1256,50 @@ Disposizioni esecutive
 protezione civile.
 3 Per il resto, l’esecuzione spetta ai Cantoni.
 
-Art. 76
+15
+16
 
-Diritto previgente: abrogazione
-
-Le seguenti leggi federali sono abrogate:
-1.
-12
-13
-
-14
+17
 
 18
 
-Legge federale del 17 giugno 199415 sulla protezione civile;
-
 RS 510.10
 Nuova espr. giusta in n. II cpv. 1 lett. c della LF del 18 mar. 2005 sul trasferimento della
-gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881
-2883; FF 2004 2493).
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005
+(RU 2005 2881 2883; FF 2004 2493).
 RS 833.1
 
 520.1
 
 Legge federale
 
+Art. 76
+
+Diritto previgente: abrogazione
+
+Le seguenti leggi federali sono abrogate:
+1.
+
+Legge federale del 17 giugno 199418 sulla protezione civile;
+
 2.
+
+Legge federale del 4 ottobre 196319 sull’edilizia di protezione civile.
+
 Art. 77
 
-Legge federale del 4 ottobre 196316 sull’edilizia di protezione civile.
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200417
+Data dell’entrata in vigore: 1° gennaio 200420
 
-15
-16
-17
+18
+19
 
 [RU 1994 2626, 1995 1227 allegato n. 9, 1996 1445 allegato n. 14]
 [RU 1964 486, 1978 50 n. II, 1980 1786, 1985 1649 n. II, 1994 2667]
-DCF del 30 ott. 2003 (RU 2003 4205).
 
 19
 
