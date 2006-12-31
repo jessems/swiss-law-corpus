@@ -4,8 +4,8 @@ sr: "232.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/880_880_880"
 title: "Ordonnance du 11 mai 1977 sur la protection des variétés"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20060801-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la protection des variétés
 
 232.161
 
-du 11 mai 1977 (Etat le 4 juillet 2006)
+du 11 mai 1977 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1 et 3, 13, al. 2, 14, 36, al. 3, et 54 de la loi fédérale
@@ -148,7 +148,7 @@ services chargés de l’examen;
 RS 172.021
 Nouvelle teneur selon le ch. I de l’O du 11 juin 1990 (RO 1990 1030).
 
-Protection des variétés - O
+Protection des variétés – O
 
 b.
 
@@ -268,7 +268,7 @@ Homogénéité
 
 4
 
-Protection des variétés - O
+Protection des variétés – O
 
 232.161
 
@@ -386,7 +386,7 @@ RS 0.232.112.4
 Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
 (RO 1997 869).
 
-Protection des variétés - O
+Protection des variétés – O
 
 Art. 17
 
@@ -542,7 +542,7 @@ bureau dresse lui-même cette récapitulation, laquelle est réputée correcte j
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2633).
 
-Protection des variétés - O
+Protection des variétés – O
 
 Art. 20
 
@@ -672,7 +672,7 @@ effet. A défaut, le déposant ne peut exiger que son avis soit pris en considé
 
 10
 
-Protection des variétés - O
+Protection des variétés – O
 
 Art. 26
 
@@ -795,7 +795,7 @@ protection ou du rejet de la demande (art. 31 de la loi).
 
 RS 172.021
 
-Protection des variétés - O
+Protection des variétés – O
 
 232.161
 
@@ -937,7 +937,7 @@ licence incompatible avec elle n’est inscrite pour la même variété.
 
 Abrogé par le ch. I de l’O du 16 juin 2006, avec effet au 1er août 2006 (RO 2006 2633).
 
-Protection des variétés - O
+Protection des variétés – O
 
 Art. 40
 
@@ -1051,17 +1051,13 @@ Section 1
 Dispositions finales
 Juridiction administrative
 
-Art. 47
+Art. 4723
 
-Recours administratif
+Recours
 
-1 Les décisions du bureau peuvent faire l’objet d’un recours devant la Commission
-
-de recours en matière de propriété intellectuelle (art. 25 de la loi).23
-2 Lorsqu’un document servant de preuve n’est pas rédigé dans une langue officielle
-ni en anglais, la présentation d’une traduction certifiée conforme, dans une langue
-officielle ou en anglais, peut être ordonnée. Si une telle traduction n’est pas déposée
-dans le délai imparti à cet effet, le document servant de preuve n’est pas pris en considération. Au demeurant, la procédure est régie par la PA24.
+Le recours contre les décisions du bureau est régi par les dispositions générales de la
+procédure fédérale.
+Art. 4824
 
 23
 
@@ -1069,18 +1065,17 @@ dans le délai imparti à cet effet, le document servant de preuve n’est pas p
 
 16
 
-Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 3 fév. 1993 concernant
-l’organisation et la procédure des commissions fédérales de recours et d’arbitrage,
-en vigueur depuis le 1er janv. 1994 (RS 173.31).
-RS 172.021
+Nouvelle teneur selon le ch. II 23 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+Abrogé par le ch. 5 l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et
+la procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
 
-Protection des variétés - O
-
-232.161
-
-Art. 4825
+Protection des variétés – O
 
 Section 2
+
+232.161
 
 Commission de spécialistes
 
@@ -1096,18 +1091,13 @@ Entrée en vigueur
 Art. 50
 La présente ordonnance entre en vigueur le 1er juin 1977.
 
-25
-
-Abrogé par le ch. 5 l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et
-la procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
-
 17
 
 232.161
 
 Propriété industrielle
 
-Annexe 126
+Annexe 125
 (art. 4, al. 1)
 
 Liste des espèces
@@ -1187,7 +1177,7 @@ Broméliacées
 Crucifères
 Buxacées
 
-26
+25
 
 18
 
@@ -1196,7 +1186,7 @@ Anciennement annexe. Nouvelle teneur selon le ch. II de l’O du 11 juin 1990
 
 232.161
 
-Protection des variétés - O
+Protection des variétés – O
 
 Latin
 
@@ -1402,7 +1392,7 @@ Pteridacées
 
 232.161
 
-Protection des variétés - O
+Protection des variétés – O
 
 Latin
 
@@ -1490,7 +1480,7 @@ La protection porte aussi sur toute espèce produite par hybridation d’espèce
 
 Propriété industrielle
 
-Annexe 227
+Annexe 226
 (art. 43, al. 1)
 
 Taxes pour prestations de services et décisions
@@ -1524,7 +1514,7 @@ Rappel en cas de factures non payées
 
 100
 
-27
+26
 
 22
 

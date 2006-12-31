@@ -4,8 +4,8 @@ sr: "232.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/880_880_880"
 title: "Ordinanza dell'11 maggio 1977 sulla protezione delle varietà"
 lang: "it"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20060801-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla protezione delle varietà
 
 232.161
 
-dell’11 maggio 1977 (Stato 4 luglio 2006)
+dell’11 maggio 1977 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoversi 1 e 3, 13 capoverso 2, 14, 36 capoverso 3, e 54
@@ -303,13 +303,13 @@ c.
 danno scandalo pubblico o che inducono in errore, segnatamente qualora
 siano composte con il nome botanico o usuale designante un’altra specie
 oppure se possono far sorgere idee erronee riguardo alla provenienza, alle
-caratteristiche o al valore della varietà, al costitutore o al titolare (art. 6 cpv.
-2 lett. a e b della legge).
+caratteristiche o al valore della varietà, al costitutore o al titolare (art. 6
+cpv. 2 lett. a e b della legge).
 
 3 Se la stessa varietà è già stata depositata o registrata in un altro Stato dell’Unione,
 la denominazione utilizzata dev’essere ripresa, sempreché non sussistano motivi
-d’esclusione secondo il capoverso 2, la denominazione non convenga per motivi linguistici o il titolare rende verosimile che vi si oppone il diritto di un terzo (art. 6 cpv.
-3 della legge).
+d’esclusione secondo il capoverso 2, la denominazione non convenga per motivi linguistici o il titolare rende verosimile che vi si oppone il diritto di un terzo (art. 6
+cpv. 3 della legge).
 4 L’Ufficio pubblica, nel Foglio svizzero dei brevetti, disegni e marchi (art. 40
 
 cpv. 3) l’elenco delle specie che devono essere considerate vicine al momento
@@ -1014,19 +1014,12 @@ Abrogato
 
 Capitolo 5. Disposizioni finali
 Sezione 1. Giurisdizione amministrativa
-Art. 47
+Art. 4724
 
-Ricorso amministrativo
+Ricorso
 
-1 Contro le decisioni dell’Ufficio, è ammesso il ricorso alla Commissione di ricorso
-
-in materia di proprietà intellettuale (art. 25 della legge).24
-2 Se un documento probatorio non è redatto in una lingua ufficiale né in inglese, può
-
-essere ordinata la presentazione di una traduzione, certificata conforme, in una lingua ufficiale o in inglese. Se una siffatta traduzione non è presentata entro il termine
-stabilito al riguardo, del documento probatorio non è tenuto conto. Del rimanente
-alla procedura è applicabile la PA25.
-Art. 4826
+I ricorsi contro le decisioni dell’Ufficio sono retti dalle disposizioni generali concernenti l’organizzazione giudiziaria.
+Art. 4825
 
 Sezione 2. Commissione di specialisti
 Art. 49
@@ -1035,17 +1028,16 @@ Numero dei membri e regolamento
 
 La Commissione di specialisti (art. 55 della legge) è composta di 15 membri al
 massimo. Il Dipartimento federale dell’economia emana il regolamento della Commissione e ne designa i membri.
+
 24
 
 25
-26
 
 16
 
-Nuovo testo giusta il n. 5 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione
-e la procedura delle comissioni federali di ricorso e di arbitrato,
-in vigore dal 1° gen. 1994 (RS 173.31).
-RS 172.021
+Nuovo testo giusta il n. II 23 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Abrogato dal n. 5 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione e la
 procedura delle commissioni federali di ricorso e di arbitrato (RS 173.31).
 
@@ -1063,7 +1055,7 @@ La presente ordinanza entra in vigore il 1° giugno 1977.
 
 Proprietà intellettuale
 
-Allegato 127
+Allegato 126
 (art. 4 cpv. 1)
 
 Elenco delle specie
@@ -1145,7 +1137,7 @@ Crucifere
 Buddleiacee
 Buxacee
 
-27
+26
 
 18
 
@@ -1446,7 +1438,7 @@ appartenenti a diverse famiglie, di cui almeno una menzionata nell’elenco
 
 Proprietà intellettuale
 
-Allegato 228
+Allegato 227
 (art. 43 cpv. 1)
 
 Tasse per prestazioni e decisioni
@@ -1480,7 +1472,7 @@ Solleciti per fatture
 
 100
 
-28
+27
 
 22
 

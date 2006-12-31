@@ -4,8 +4,8 @@ sr: "232.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/880_880_880"
 title: "Sortenschutzverordnung vom 11. Mai 1977"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20060801-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Sortenschutzverordnung
 
 232.161
 
-vom 11. Mai 1977 (Stand am 6. Juli 2006)
+vom 11. Mai 1977 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absätze 1 und 3, 13 Absatz 2, 14, 36 Absatz 3 und 54
@@ -182,7 +182,8 @@ sein. Die einmal gewählte Amtssprache ist grundsätzlich beizubehalten.
 2 Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, müssen von einer
 
 Übersetzung in eine Amtssprache begleitet sein. Das Büro kann eine amtliche
-Beglaubigung der Übersetzung verlangen. Vorbehalten bleiben die Artikel 22 Absatz 1 Buchstabe c, 24 Absatz 3 und 47 Absatz 2.
+Beglaubigung der Übersetzung verlangen. Vorbehalten bleiben die Artikel 22
+Absatz 1 Buchstabe c, 24 Absatz 3 und 47 Absatz 2.
 
 8
 9
@@ -651,9 +652,9 @@ Art. 26
 
 Anmeldung einer neuen Sortenbezeichnung
 
-Die Anmeldung einer neuen Sortenbezeichnung nach den Artikeln 14 und 17 Absatz
-2 ist in dreifacher Ausfertigung auf amtlichem Formular (Formular B) beim Büro
-einzureichen. Auf das weitere Verfahren finden die Artikel 14 und 23–25 sinngemäss Anwendung.
+Die Anmeldung einer neuen Sortenbezeichnung nach den Artikeln 14 und 17
+Absatz 2 ist in dreifacher Ausfertigung auf amtlichem Formular (Formular B) beim
+Büro einzureichen. Auf das weitere Verfahren finden die Artikel 14 und 23–25 sinngemäss Anwendung.
 Art. 27
 
 Andere Anträge
@@ -907,8 +908,8 @@ Veröffentlichungen
 a.
 
 die Eintragung des Sortenschutzes in das Sortenschutzregister, unter Angabe
-der Ordnungsnummer, der Gattung oder Art, zu der die geschützte Sorte gehört, der Sortenbezeichnung, des Schutzinhabers und gegebenenfalls seines
-Vertreters, des Züchters, wenn dieser nicht der Schutzinhaber ist, des
+der Ordnungsnummer, der Gattung oder Art, zu der die geschützte Sorte
+gehört, der Sortenbezeichnung, des Schutzinhabers und gegebenenfalls seines Vertreters, des Züchters, wenn dieser nicht der Schutzinhaber ist, des
 Datums der Anmeldung und deren Bekanntmachung sowie gegebenenfalls
 des Prioritätslands und -datums;
 
@@ -1001,14 +1002,12 @@ Aufgehoben
 
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Verwaltungsrechtspflege
-Art. 47
+Art. 4724
 
-Verwaltungsbeschwerde
+Beschwerde
 
-1 Gegen
-
-Verfügungen des Büros kann bei der Rekurskommission für geistiges
-Eigentum Beschwerde erhoben werden (Art. 25 des Gesetzes)24.
+Die Verfügungen des Büros unterliegen der Beschwerde nach den allgemeinen
+Bestimmungen über die Bundesrechtspflege.
 
 23
 24
@@ -1016,22 +1015,14 @@ Eigentum Beschwerde erhoben werden (Art. 25 des Gesetzes)24.
 16
 
 SR 172.041.1
-Fassung gemäss Anhang 3 Ziff. 5 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen, in Kraft seit 1. Jan. 1994
-(SR 173.31).
+Fassung gemäss Ziff. II 23 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 Sortenschutzverordnung
 
 232.161
 
-2 Falls eine Beweisurkunde weder in einer Amtssprache noch in englischer Sprache
-
-abgefasst ist, kann die Vorlegung einer als richtig bescheinigten Übersetzung in eine
-Amtssprache oder in die englische Sprache angeordnet werden. Wird eine solche
-Übersetzung nicht innerhalb der dafür angesetzten Frist eingereicht, so bleibt die
-Beweisurkunde unberücksichtigt. Im Übrigen richtet sich das Verfahren nach dem
-VwVG25.
-Art. 4826
+Art. 4825
 
 2. Abschnitt: Fachausschuss
 Art. 49
@@ -1046,9 +1037,7 @@ Art. 50
 Diese Verordnung tritt am 1. Juni 1977 in Kraft.
 
 25
-26
 
-SR 172.021
 Aufgehoben durch Anhang 3 Ziff. 5 der V vom 3. Febr. 1993 über Organisation und
 Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
 
@@ -1058,7 +1047,7 @@ Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
 
 Gewerblicher Rechtsschutz
 
-Anhang 127
+Anhang 126
 (Art. 4 Abs. 1)
 
 Artenverzeichnis
@@ -1140,7 +1129,7 @@ Kreuzblütler
 Buddlejagewächse
 Buchsbaumgewächse
 
-27
+26
 
 18
 
@@ -1442,7 +1431,7 @@ Liste aufgeführt ist.
 
 Gewerblicher Rechtsschutz
 
-Anhang 228
+Anhang 227
 (Art. 43 Abs. 1)
 
 Gebühren für Dienstleistungen und Verfügungen
@@ -1476,7 +1465,7 @@ Mahnung für Rechnungen
 
 100
 
-28
+27
 
 22
 
