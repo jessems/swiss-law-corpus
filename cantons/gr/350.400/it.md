@@ -1,464 +1,270 @@
 ---
 jurisdiction: "GR"
 number: "350.400"
-title: "Vereinbarung der Kantone Zürich, Glarus, Schaffhausen, Appenzell AR, Appenzell IR, St. Gallen, Graubünden und Thurgau über den Vollzug freiheitsentziehender Strafen und Massnahmen gemäss Schweizerischem Strafgesetzbuch und Versorgungen gemäss eidgenössischem und kantonalem Recht"
+title: "Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004"
 lang: "it"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/48030/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48037/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9047"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-350.400 Convenzione dei Cantoni di Zurigo, Glarona, Sciaffusa, Appenzello Esterno, Appenzello Interno, San
-Gallo, Grigioni e Turgovia concernente l'esecuzione delle pene privative della libertà personale, delle misure
-secondo il Codice penale svizzero e dei ricoveri secondo il diritto federale e cantonale
-Approvata dal Consiglio federale il 31 marzo 1976
-Al fine di attuare, nella Svizzera Orientale, l'esecuzione delle pene e delle misure secondo i principi del Codice penale
-svizzero 1 (CP), i Cantoni di Zurigo, Glarona, Sciaffusa, Appenzello Esterno, Appenzello Interno, San Gallo, Grigioni e
-Turgovia, in applicazione dell'articolo 7 della Costituzione federale 2 e dell'articolo 383 capoverso 2 CP,
-convengono quanto segue: 3
-I.
-Art.
+Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure
 
-Organizzazione
-1
+I Cantoni di Zurigo, Glarona, Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Grigioni e Turgovia stipulano il Concordato dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure con lo scopo di ripartire e coordinare i compiti relativi alla pianificazione, alla costruzione e alla gestione delle istituzioni d'esecuzione, di rendere possibile un'esecuzione conforme ai diritti fondamentali efficiente ed economica, nonché di uniformare l'esecuzione per poter raggiungere al meglio gli obiettivi dell'esecuzione.
+
+# I. Introduzione
+
+###### Art. 1
+
+Campo di applicazione
+
+1 Il Concordato si applica all'esecuzione:
+
+a) delle pene senza condizionale pronunciate nei Cantoni concordatari, nonché delle misure terapeutiche stazionarie e degli internamenti di adulti;
+
+b) delle sanzioni nei confronti di adulti e minori, nella misura in cui l'esecuzione avviene in istituzioni d'esecuzione che servono all'esecuzione comune (stabilimenti concordatari).
+
+2 I Cantoni concordatari si informano reciprocamente sulle loro pianificazioni e costruzioni nell'intero settore della privazione della libertà e coordinano le loro offerte per quanto possibile e in modo opportuno.
+
+# II. Organizzazione
+
+###### Art. 2
 
 Commissione per l'esecuzione delle pene
 
-1 L'organo superiore della Convenzione è la Commissione della Svizzera Orientale per l'esecuzione delle pene (detta qui
+1 L'organo supremo del Concordato è la Commissione per l'esecuzione delle pene. Essa si compone di un membro del governo di ogni Cantone concordatario.
 
-di seguito "Commissione"), composta di un rappresentante ciascuno dei governi dei Cantoni partecipanti.
-2 La Commissione vigila sull'attuazione della Convenzione. Emana le disposizioni esecutive, 4 designa gli organi
+2 La Commissione per l'esecuzione delle pene:
 
-necessari, prende le decisioni risultanti dall'applicazione della Convenzione e statuisce in caso di controversie. Ha inoltre
-la facoltà die emanare le direttive necessarie. Queste possono essere dichiarate vincolanti con il consenso di tutti i
-partecipanti. La Commissione si riunisce almeno una volta per anno civile. Elegge il presidente ed il vicepresidente. Per
-il resto, regola da sé la propria procedura.
-Art.
+a) esercita la vigilanza sull'applicazione e sull'interpretazione del Concordato e decide in caso di controversie;
 
-2
+b) designa gli organi necessari;
 
-Segreteria e ufficio centrale
+c) emana direttive per la collaborazione nel settore dell'esecuzione e per l'organizzazione dell'esecuzione, che con il consenso di tutti i partecipanti possono essere dichiarate vincolanti;
 
-1 La Commissione elegge quale organo esecutivo l'ufficio centrale, composto del direttore, che sbriga anche gli affari di
+d) decide con il consenso dei Cantoni di ubicazione quali istituzioni d'esecuzione in quanto stabilimenti concordatari adempiono a compiti d'esecuzione comuni, e pianifica l'offerta necessaria nei luoghi d'esecuzione;
 
-segreteria della Commissione, di un funzionario esecutivo e di un direttore di uno stabilimento per l'esecuzione delle
-pene o delle misure.
-2 I compiti dell'ufficio centrale sono stabiliti dalla Commissione nelle disposizioni esecutive. 5
-3 Le spese della segreteria e dell'ufficio centrale sono sostenute dai Cantoni partecipanti in proporzione al numero degli
+e) stabilisce le spese di vitto e di alloggio per gli stabilimenti concordatari;
 
-abitanti risultante dall'ultimo censimento federale della popolazione. Può anche essere stabilita una somma base.
-II.
-Art.
+f) può rilasciare a istituzioni gestite privatamente l'autorizzazione ad eseguire pene sotto forma di semiprigionia e di lavoro in esternato, trattamenti stazionari di autori di reati con disturbi psichici e con tossicomania o altra dipendenza, misure per giovani adulti, nonché sanzioni della legge sul diritto penale minorile;
 
-Ripartizione dei compiti esecutivi
-3
+g) prende posizione in merito a progetti di legge o rapporti della Confederazione oppure in merito a trattati internazionali o rapporti di organizzazioni internazionali.
+
+3 La Commissione per l'esecuzione delle pene si riunisce almeno due volte per anno civile. Essa elegge tra i suoi membri il presidente e il suo sostituto. Le decisioni vengono prese a maggioranza semplice. Ogni Cantone ha un voto. In caso di parità di voti decide il presidente. Per il resto la Commissione per l'esecuzione delle pene regola da sé la propria procedura.
+
+###### Art. 3
+
+Ufficio centrale
+
+1 La Commissione per l'esecuzione delle pene designa l'ufficio centrale quale organo esecutivo, composto dal segretariato del Concordato quale direzione, nonché da una rappresentanza ciascuna della conferenza specializzata dei direttori degli stabilimenti, di quella delle autorità di collocamento e d'esecuzione, nonché di quella dell'assistenza riabilitativa.
+
+2 L'ufficio centrale:
+
+a) riconosce e analizza sviluppi sovracantonali nel settore dell'esecuzione delle pene e delle misure, fa proposte alla Commissione per l'esecuzione delle pene ed esegue le sue decisioni;
+
+b) garantisce la collaborazione tra gli organi del Concordato;
+
+c) accetta proposte delle conferenze specializzate e le elabora;
+
+d) promuove la collaborazione tra i Concordati;
+
+e) trasmette ai Cantoni informazioni di cui questi hanno bisogno per adempiere ai loro compiti e fornisce raccomandazioni sull'applicazione e sull'interpretazione del Concordato e delle direttive.
+
+3 Per il resto la Commissione per l'esecuzione delle pene regola i compiti e l'organizzazione dell'ufficio centrale in un regolamento.
+
+###### Art. 4
+
+Segretariato
+
+1 La Commissione per l'esecuzione delle pene designa il segretariato del Concordato.
+
+2 Il segretariato del Concordato:
+
+a) dirige l'ufficio centrale e, per quanto possibile, prende parte alle sedute delle conferenze specializzate;
+
+b) prepara le sedute della Commissione per l'esecuzione delle pene;
+
+c) informa i Cantoni sulle novità più importanti nel settore dell'esecuzione, fornisce loro consulenza nei singoli casi d'esecuzione e fornisce raccomandazioni nell'interesse di un'occupazione equilibrata degli stabilimenti concordatari;
+
+d) esegue tutti i compiti non assegnati ad un altro organo.
+
+3 Le spese del segretariato del Concordato vengono sostenute dai Cantoni concordatari in proporzione al numero di abitanti risultante dall'ultimo censimento federale della popolazione. La Commissione per l'esecuzione delle pene può stabilire una somma base.
+
+###### Art. 5
+
+Conferenze specializzate
+
+1 Esistono conferenze specializzate:
+
+a) dei direttori degli stabilimenti;
+
+b) delle autorità di collocamento e d'esecuzione;
+
+c) dell'assistenza riabilitativa.
+
+2 Le conferenze specializzate servono allo scambio intercantonale di esperienze e informazioni specifiche. Esse riconoscono sviluppi e tendenze nel settore dell'esecuzione delle pene e delle misure, nonché del settore degli stabilimenti e dei penitenziari, e fanno proposte all'ufficio centrale all'attenzione della Commissione per l'esecuzione delle pene.
+
+3 Esse regolano da sé la propria procedura.
+
+###### Art. 6
+
+Commissione specializzata per la verifica della pericolosità sociale
+
+1 La Commissione per l'esecuzione delle pene e delle misure istituisce una Commissione specializzata composta da rappresentanze delle autorità d'azione penale, delle autorità d'esecuzione e della psichiatria per la verifica della pericolosità sociale di autori di reati e designa la presidenza.
+
+2 Su proposta del Cantone competente per l'esecuzione, la Commissione specializzata valuta la pericolosità di autori di reati e fornisce raccomandazioni:
+
+a) nei casi prescritti dal diritto federale;
+
+b) qualora la pericolosità sociale di un autore di reati non possa essere chiaramente determinata dall'autorità d'esecuzione, qualora sussistano dubbi riguardo alla misura da adottare o qualora, nonostante il riconoscimento della pericolosità sociale, si prenda in considerazione un'attenuazione delle misure d'esecuzione.
+
+3 Per il resto la Commissione per l'esecuzione delle pene regola i compiti e l'organizzazione della Commissione specializzata in un regolamento. Le spese per la valutazione vengono assunte dal Cantone competente per l'esecuzione.
+
+# III. Stabilimenti concordatari
+
+###### Art. 7
+
+Ripartizione dei compiti d'esecuzione
+
+1 Su riserva dell'approvazione dei crediti necessari da parte delle istanze competenti secondo il diritto cantonale, i Cantoni concordatari si impegnano a mettere a disposizione, a potenziare e a gestire le seguenti istituzioni d'esecuzione per l'esecuzione comune delle pene detentive, delle misure privative della libertà, nonché del collocamento di minori e della privazione della libertà secondo il diritto penale minorile:
+
+Cantone di Zurigo Penitenziario Pöschwies (penitenziario chiuso) Sedi del penitenziario Pöschwies (penitenziario aperto)
+
+Centro per l'esecuzione delle misure Uitikon (misure per giovani adulti, nonché misure di protezione e privazione della libertà per minori)
+
+Cantone di Appenzello Penitenziario Gmünden (penitenziario aperto)
+
+esterno
+
+Cantone di San Gallo Penitenziario Saxerriet (penitenziario aperto)
+
+Centro per l'esecuzione delle misure Bitzi (esecuzione delle misure, in particolare trattamento di disturbi psichici e di dipendenze)
+
+Cantone dei Grigioni Penitenziario Sennhof (penitenziario chiuso)
+
+Penitenziario Realta (penitenziario aperto)
+
+Cantone di Turgovia Centro per l'esecuzione delle misure per giovani adulti Kalchrain (misure per giovani adulti, nonché misure di protezione e privazione della libertà per minori)
+
+2 Su proposta del Cantone di ubicazione, la Commissione per l'esecuzione delle pene può assegnare ad altre istituzioni d'esecuzione compiti d'esecuzione comuni, qualora l'istituzione d'esecuzione soddisfi i requisiti e le regole stabilite nel presente Concordato e nelle direttive.
+
+3 Su proposta del Cantone d'ubicazione la Commissione per l'esecuzione delle pene decide sulla modifica della destinazione allo scopo di uno stabilimento concordatario o sullo svincolo dello stesso da compiti d'esecuzione comuni.
+
+###### Art. 8
+
+Personale
+
+Affinché il mandato d'esecuzione legale possa essere adempiuto e i prin-cipi d'esecuzione possano essere rispettati, i Cantoni concordatari provvedono:
+
+a) all'assunzione di un numero sufficiente di collaboratori idonei nelle istituzioni d'esecuzione;
+
+b) alla formazione, alla formazione continua e al perfezionamento professionale del personale.
+
+# IV. Attuazione dell'esecuzione
+
+###### Art. 9
 
 Principio
 
-1 I Cantoni partecipanti s'impegnano ad eseguire giusta gli articoli 4 e 5 le pene e misure privative della libertà che essi
+1 I Cantoni concordatari si impegnano ad eseguire le pene detentive e le misure privative della libertà, della cui esecuzione sono incaricati, negli stabilimenti concordatari.
 
-devono eseguire secondo il CP. 6 Le misure di diritto tutorio e cantonale, sempre che le norme cantonali lo permettano,
-devono, se possibile, essere eseguite conformemente agli articoli 4 e 5.
-2 È fatta salva la cessione dell'esecuzione ad un Cantone non partecipe della Convenzione, giusta l'articolo 3
+2 L'esecuzione si conforma alle prescrizioni per le singole istituzioni d'esecuzione. Esse vengono emanate dal Cantone che gestisce l'istituzione d'esecuzione. Esse devono essere approvate dalla Commissione per l'esecuzione delle pene.
 
-dell'ordinanza federale (1) del 13 novembre 1973 7 sul CP e l'articolo 4 capoverso 2 del Concordato del 23 giugno
-1944 8 concernente le spese di esecuzione delle pene e di altre misure.
-Art.
+3 Sono fatti salvi:
 
-4
+a) l'esecuzione di pene detentive in un penitenziario del Cantone competente per l'esecuzione, se per motivi di tempo o personali la persona interessata non può essere collocata in uno stabilimento concordatario;
 
-Pene e misure
-a) nei confronti di uomini
+b) l'esecuzione sotto forma di semiprigionia o nell'ambito dell'alloggio e del lavoro in esternato;
 
-L'esecuzione nei confronti di uomini avviene:
-1.
+c) la cessione dell'esecuzione ad un Cantone che non fa parte del Concordato;
 
-2.
+d) il collocamento in un'istituzione d'esecuzione al di fuori del Concordato nel caso singolo per motivi di sicurezza, per ottimizzare la composizione dei detenuti o se in questo modo viene facilitato il reinserimento in base alla situazione occupazionale o di formazione o con riguardo all'ambiente familiare. Nella misura in cui il Cantone collocante sia competente per decisioni, esso applica il presente Concordato e le direttive della Commissione per l'esecuzione delle pene.
 
-per arresti e detenzioni fino a tre mesi (art. 37bis e 39 CP): 9
-a)
+###### Art. 10
 
-nelle carceri dei Cantoni;
+Competenza
 
-b)
+1 Il Cantone collocante:
 
-nello stabilimento di Realta e nel penitenziario di Gmünden;
+a) designa nel singolo caso l'istituzione d'esecuzione adeguata;
 
-per detenzioni superiori ai tre mesi e reclusioni:
-10 a)
+b) coordina la pianificazione dell'intera esecuzione, incluso il periodo di prova dopo la liberazione dall'istituzione d'esecuzione; esso trasmette le informazioni e la documentazione necessarie all'adempimento dei compiti all'istituzione d'esecuzione, all'assistenza riabilitativa e agli altri servizi coinvolti nell'esecuzione;
 
-b)
+c) decide su regimi aperti, come l'autorizzazione di congedi, il trasferimento in un penitenziario aperto, l'esecuzione sotto forma di lavoro in esternato, nonché di alloggio e lavoro in esternato, la liberazione condizionale, nonché la sospensione dell'esecuzione. Esso può delegare la competenza per l'autorizzazione di congedi, nonché di alloggio e lavoro in esternato alla direzione dell'istituzione d'esecuzione.
 
-nei penitenziari di Saxerriet e Gmünden nonché negli stabilimenti di Realta e Bitzi in caso di condannati
-primari ai sensi dell'articolo 37 numero 2 capoverso 2 CP 11 o di recidivi ai sensi dell'articolo 37 numero 2
-capoverso 3 CP;
-nel penitenziario di Regensdorf, in caso di recidivi o di condannati primari che, per circostanze speciali (art.
-37 numero 2 cpv. 2 secondo periodo CP 12 ), devono essere collocati in uno stabilimento chiuso;
+2 L'istituzione d'esecuzione:
 
-13 c)
+1. accetta le persone assegnatele nei limiti della sua capacità di accoglienza e le rilascia secondo le disposizioni del Cantone collocante;
 
-3.
+2. allestisce, in collaborazione con il collocato, il piano d'esecuzione entro i limiti delle direttive del Cantone collocante;
 
-in reparti separati delle carceri cantonali, che dispongono di installazioni e di possibilità di lavoro per una
-permanenza superiore ai tre mesi;
+3. coinvolge in caso di necessità l'assistenza riabilitativa o servizi specializzati, in particolare nella preparazione della liberazione;
 
-14 per internamenti giusta l'articolo 42 CP: 15 nello stabilimento di Regensdorf oppure in un altro stabilimento
+4. presenta rapporto al Cantone collocante, se esso lo richiede, in caso di eventi straordinari come gravi infrazioni disciplinari, infortunio o decesso della persona collocata e in caso di trasmissione di domande.
 
-idoneo;
-4.
+###### Art. 11
 
-16 per misure giusta l'articolo 43 numero 1 capoverso 1 CP 17 (collocamento in una casa di salute o di custodia): in
+Piano d'esecuzione
 
-una clinica psichiatrica oppure in un altro stabilimento idoneo;
-5.
+1 Il piano d'esecuzione è uno strumento di pianificazione volto a concretizzare nel singolo caso gli obiettivi dell'esecuzione. Esso elenca le misure, nonché i mezzi pedagogici e terapeutici con i quali devono essere raggiunti questi obiettivi.
 
-per misure giusta l'articolo 43 numero 1 capoverso 2 CP 18 (internamento): in uno stabilimento adeguato, finché
-non sarà disponibile uno stabilimento o reparto di stabilimento psicoterapeutico chiuso;
+2 A seconda della durata di permanenza in un'istituzione d'esecuzione e delle condizioni di vita attese dopo la liberazione, esso contiene indicazioni in merito all'assistenza necessaria e al bisogno di terapia, al lavoro, alla formazione e al perfezionamento scolastici e professionali, alla riparazione del danno, alle relazioni con il mondo esterno e alla preparazione della liberazione. Il piano d'esecuzione viene regolarmente verificato e se necessario adeguato.
 
-6.
+###### Art. 12
 
-per misure giusta l'articolo 44 CP:2
+Trasferimento
 
-7.
+1 Qualora il collocato risulti non idoneo all'esecuzione nell'istituzione d'esecuzione indicata o qualora il suo comportamento provochi difficoltà tali da renderlo ingestibile, o qualora l'esecuzione della sanzione non possa essere continuata per motivi di salute, la direzione dell'istituzione d'esecuzione richiede il trasferimento al Cantone collocante. In caso di disaccordo il segretariato del Concordato funge da mediatore.
 
-a)
+2 In caso di trasferimento, gli atti relativi all'esecuzione, inclusi il piano d'esecuzione e il rapporto sullo stato dell'attuazione, vengono trasmessi alla nuova istituzione d'esecuzione.
 
-in un asilo per alcolizzati o in un altro stabilimento adeguato, qualora si tratti di un alcolizzato;
-
-b)
-
-in una clinica psichiatrica, qualora l'alcolizzato necessiti di trattamento medico;
-
-c)
-
-in una clinica psichiatrica o in un altro stabilimento adeguato, qualora si tratti di un tossicomane;
-
-19 per educazione al lavoro giusta l'articolo 100bis CP 20 nelle case di educazione al lavoro Uitikon-Waldegg e
-
-Kalchrain;
-8.
-
-Art.
-
-21 per ricoveri in virtù del diritto federale o cantonale:
-
-a)
-
-nelle case di educazione al lavoro Uitikon e Kalchrain se si tratta di giovani adulti suscettibili di educazione;
-
-b)
-
-in casi particolari nello stabilimento di Realta;
-
-c)
-
-in un altro stabilimento idoneo.
-
-5
-
-b) nei confronti di donne
-
-L'esecuzione nei confronti di donne avviene, fatte salve disposizioni derogatorie in singoli casi:
-a)
-
-per pene fino a tre mesi, nelle carceri dei Cantoni,
-
-b)
-
-per pene e misure più lunghe, in uno stabilimento designato dalla Commissione.
-
-Art.
-
-6
-
-Stabilimenti per l'esecuzione delle pene o delle misure
-
-Fermo stante lo stanziamento dei crediti occorrenti da parte delle autorità competenti secondo il diritto cantonale e ferma
-stante la concessione dei contributi federali consentiti dalla legge, i Cantoni qui sotto citati s'impegnano ad approntare,
-potenziare e gestire gli stabilimenti seguenti per l'esecuzione delle pene e delle misure nell'ambito della Convenzione:
-1.
-
-tutti i Cantoni partecipanti, nell'ambito del diritto cantonale, le loro carceri, per l'esecuzione di arresti e di brevi
-detenzioni giusta l'articolo 4 numeri 1 e 2 lettera c);
-
-2.
-
-22 il Cantone di Zurigo:
-
-3.
-
-a)
-
-il penitenziario di Regensdorf per l'esecuzione di pene privative della libertà personale giusta l'articolo 4
-numero 2 lettera b) e internamenti giusta l'articolo 4 numero 3;
-
-b)
-
-la casa di educazione al lavoro di Uitikon-Waldegg per l'esecuzione dell'educazione al lavoro giusta l'articolo
-4 numeri 7 e 8 lettera a);
-
-23 il Cantone di Appenzello AR: il penitenziario di Gmünden per l'esecuzione di pene privative della libertà
-
-personale di breve durata giusta l'articolo 4 numero 1 lettera b) e di pene privative della libertà personale
-pronunciate nei confronti di condannati primari ai sensi dell'articolo 4 numero 2 lettera a);
-4.
-
-24 il Cantone di San Gallo: il penitenziario di Saxerriet e lo stabilimento Bitzi per pene privative della libertà
-
-pronunciate nei confronti di condannati primari ai sensi dell'articolo 4 numero 2 lettera a);
-5.
-
-25 il Cantone dei Grigioni: lo stabilimento di Realta per l'esecuzione di pene privative della libertà di breve durata
-
-pronunciate nei confronti di condannati primari ai sensi dell'articolo 4 numero 2 lettera a) e di internamenti giusta
-l'articolo 4 numero 8 lettera b);
-6.
-
-26 il Cantone di Turgovia: la casa d'educazione al lavoro di Kalchrain, per l'esecuzione dell'educazione al lavoro
-
-giusta l'articolo 4 numeri 7 e 8 lettera a).
-Art.
-
-7
-
-Sentenze delle autorità penali federali
-
-Le disposizioni degli articoli 4 a 6 valgono anche per pene privative della libertà personale e misure inflitte da sentenze
-delle autorità penali della Confederazione la cui esecuzione è affidata ad uno dei Cantoni partecipanti.
-III.
-Art.
-
-Applicazione della Convenzione
-8
-
-Designazione dello stabilimento per l'esecuzione delle pene o delle misure
-
-Il Cantone collocante designa in ogni singolo caso lo stabilimento che, giusta gli articoli 4 e 5 della Convenzione, entra in
-linea di conto per l'esecuzione.
-Art.
-
-9
-
-Potere decisionale
-
-1 Le decisioni previste dagli articoli 38, 40, 42 a 45, 100bis, 100ter e 394 CP 27 e dal diritto cantonale in materia di
-
-ricovero spettano al Cantone collocante sempre che un'autorità della Confederazione non sia competente.
-2 È fatta salva la delega di competenze decisionali nel singolo caso.
-
-Art.
-
-10
-
-Obbligo d'esecuzione
-
-1 Il Cantone incaricato dell'esecuzione è tenuto ad accettare, nei limiti della capienza dei suoi stabilimenti, le persone
-
-destinategli, ed a rilasciarle secondo le disposizioni del Cantone collocante.
-2 In caso di difficoltà particolari al momento dell'assunzione dell'esecuzione o durante quest'ultima, va ricercata una
-
-soluzione negoziata con il Cantone collocante.
-Art.
-
-11
-
-Prescrizioni d'esecuzione
-
-1 L'esecuzione avviene secondo le prescrizioni valide per i singoli stabilimenti. Esse sono emanate dal Cantone che
-
-gestisce lo stabilimento.
-2 Le prescrizioni devono tener conto degli intenti del CP.
-3 Esse devono essere presentate per approvazione alla Commissione.
-
-Art.
-
-12
+###### Art. 13
 
 Spese d'esecuzione
 
-1 Il Cantone collocante deve rimborsare al Cantone esecutore le spese d'esecuzione e quelle per la consegna e il
+1 Il Cantone collocante rimborsa al Cantone esecutore le spese d'esecuzione e quelle per il collocamento e la liberazione. Esso può esercitare il regresso contro altri obbligati al pagamento.
 
-rilascio. Esso può esercitare il regresso contro altri obbligati al pagamento.
-2 L'ammontare delle spese di sostentamento, le spese accessorie e le modalità di pagamento sono regolati dalla
+2 La Commissione per l'esecuzione delle pene fissa l'ammontare delle spese di vitto e di alloggio in considerazione dei compiti delle singole istituzioni d'esecuzione e determina quali prestazioni vengono indennizzate con queste spese. Essa stabilisce gli standard minimi che devono essere soddisfatti per poter richiedere le rispettive spese di vitto e di alloggio.
 
-Commissione.
-IV.
-Art.
+###### Art. 14
 
-Disposizioni finali
-13
+Partecipazione alle spese
 
-Accordi con altri concordati e Cantoni
+Il collocato:
 
-1 La Commissione stipula con altri concordati gli accordi necessari in virtù della presente Convenzione, segnatamente
+a) paga attingendo al suo peculio acquisti personali, in particolare tabacchi, generi voluttuari, articoli da toilette e abbonamenti a giornali, nonché le spese per congedi e le tasse per l'utilizzazione di apparecchi radio, televisivi e telefonici;
 
-anche per quanto concerne il collocamento di persone che, durante l'esecuzione, necessitano di cure ospedaliere.
-2 Accordi generali di singoli Cantoni partecipanti con altri Cantoni o concordati soggiacciono all'approvazione della
+b) partecipa in misura adeguata alle spese della semiprigionia, del lavoro in esternato, nonché dell'alloggio e del lavoro in esternato;
 
-Commissione.
-Art.
+c) si assume le spese per i contributi all'assicurazione sociale, per particolari misure di perfezionamento e di rientro, per quanto possibile ed esigibile.
 
-14
+# V. Disposizioni finali
 
-Modificazione della Convenzione
+###### Art. 15
 
-La modificazione dei fini o la chiusura di uno stabilimento sono decise dalla Commissione su richiesta del Cantone che
-gestisce lo stabilimento.
-Art.
+Convenzioni con altri concordati e Cantoni
 
-15
+1 La Commissione per l'esecuzione delle pene stipula le convenzioni necessarie con altri concordati, in particolare in riferimento al collocamento di donne e di detenuti malati.
 
-Denunzia
+2 Convenzioni generali di singoli Cantoni con altri Cantoni o concordati necessitano dell'approvazione della Commissione per l'esecuzione delle pene.
 
-1 Ogni Cantone può, con preavviso di cinque anni, denunziare la Convenzione per la fine di un anno civile, la prima volta
+###### Art. 16
 
-per il 31 dicembre 1990, mediante dichiarazione scritta al presidente della Commissione.
-2 Con il recesso dei Cantoni di Zurigo, Grigioni, San Gallo e Turgovia la Convenzione diviene interamente caduca.
+Disdetta
 
-Art.
+1 Ogni Cantone può, con un preavviso di cinque anni, denunciare il Concordato per la fine di un anno civile mediante dichiarazione scritta.
 
-16
+2 Per quanto necessario, i Cantoni rimanenti procedono ad una nuova ripartizione dei compiti d'esecuzione.
+
+###### Art. 17
+
+Abrogazione della Convenzione precedente
+
+La Convenzione del 31 marzo 1976 è abrogata.
+
+###### Art. 18
 
 Entrata in vigore
 
-1 La Convenzione entra in vigore approvata che sia dal Consiglio federale. 28
-
-2 La Commissione decide la data d'attuazione. 29
-
-Art.
-
-17
-
-Abrogazione della Convenzione attuale
-
-Con l'attuazione della presente Convenzione è abrogata quella del 27 gennaio 1956. 30
-Note finali
-1
-
-RS 311.0
-
-2
-
-RS 101
-
-3
-
-Adesione del Cantone dei Grigioni in base al DGC del 20 nov. 1975 (M del 25 ago. 1975, 293; PGC 1975/76, 442), CSC
-350.395 (non tradotto); dichiarazioni d'adesione dei Cantoni di Zurigo 26 nov. 1975, Glarona 26 mar. 1976, Sciaffusa 17
-nov. 1975, Appenzello Esterno 5 ago. 1975, Appenzello Interno 18 mar. 1976, San Gallo 17 feb. 1976, Turgovia 22 dic.
-1975
-
-4
-
-CSC 350.410 (non tradotte)
-
-5
-
-CSC 350.410 (non tradotte)
-
-6
-
-RS 311.0
-
-7
-
-RS 311.01
-
-8
-
-CSC 350.350
-
-9
-
-RS 311.0
-
-10
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-11
-
-RS 311.0
-
-12
-
-RS 311.0
-
-13
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-14
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-15
-
-RS 311.0
-
-16
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-17
-
-RS 311.0
-
-18
-
-RS 311.0
-
-19
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-20
-
-RS 311.0
-
-21
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-22
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-23
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-24
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-25
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-26
-
-Testo riveduto giusta decisione del 20 nov. 1987 della Commissione d'esecuzione penale della Svizzera Orientale
-
-27
-
-RS 311.0
-
-28
-
-Approvata dal Consiglio federale il 31 mar. 1976 con le seguenti riserve: ad art. 4 numero 1 b):
-gli art. 37bis numero 1 cpv. 1 e 39 numero 2 CP (cfr. anche l'art. 42 numero 2 CP) vietano di eseguire in simili
-stabilimenti pene di arresto e di detenzione;
-ad art. 4 numero 2 c): giusta gli art. 37bis e 39 numero 2 CP i detenuti che stanno scontando delle pene di arresto e di
-detenzione devono essere sistemati non solo in luogo separato dai detenuti in esecuzione di misure, ma anche da
-quelli in esecuzione di altre pene privative della libertà personale (fatta eccezione per determinate pene detentive ai
-sensi dell'art. 37bis numero 2 CP)
-
-29
-
-Entrata in vigore il 1° lug. 1976; le modifiche del 20 nov. 1987 sono state messe in vigore il 1° gen. 1989
-
-30
-
-aRB 482
+La Commissione per l'esecuzione delle pene fissa l'entrata in vigore del presente Concordato.
