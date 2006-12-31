@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/105837/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/105852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -920,7 +920,7 @@ Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] und des
 Art. 47 [Fassung vom 6. 2. 2001]
 2. Strafbestimmungen
 2.1 Verstoss gegen Vorschriften
-Mit Haft oder mit Busse wird bestraft:
+Mit Busse bis zu 50 000 Franken wird bestraft, [Fassung vom 14. 12. 2004]
 a
 
 wer eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen bewilligungspflichtigen
@@ -942,10 +942,11 @@ d
 wer eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder von Auflagen
 nach Artikel 19a ausübt.
 
-Art. 48
+Art. 48 [Fassung vom 14. 12. 2004]
 2.2 Andere Widerhandlungen
 Wer anderen Vorschriften dieses Gesetzes oder der auf ihm beruhenden Erlasse zuwiderhandelt, wird mit
-Busse, in schweren Fällen oder bei wiederholten Zuwiderhandlungen mit Haft oder Busse bestraft.
+Busse bestraft. In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann auf Busse bis zu 50
+000 Franken erkannt werden.
 Art. 49
 2.3 Widerhandlungen in Geschäftsbetrieben durch Beauftragte
 1 Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juristischen Person, Kollektiv- oder
@@ -984,8 +985,8 @@ der Verletzung zugunsten des Staates Bern.
 steht dem Staate ihm gegenüber eine Ersatzforderung in der Höhe des unrechtmässigen Vorteils zu.
 2. Einführungs- und Übergangsbestimmungen
 Art. 51
-Bewilligungen
 
+Bewilligungen
 Bei Inkrafttreten dieses Gesetzes bestehende Bewilligungen behalten ihre Gültigkeit für die vorgesehene
 Dauer. Ein Widerruf oder Entzug richtet sich nach den Vorschriften dieses Gesetzes.
 Art. 52
@@ -1036,8 +1037,8 @@ GS 1993/211, in Kraft am 1. 1. 1993
 GS 1993/233, in Kraft am 1. 1. 1994
 II.
 Der Fonds zur Krankheitsbekämpfung wird auf den 1. Januar 1994 aufgelöst. Ein allfälliger Aktiv- oder
-Passivsaldo ist im Jahre 1994 bei der Lastenverteilung zwischen Staat und Gemeinden gemäss Artikel 43
 
+Passivsaldo ist im Jahre 1994 bei der Lastenverteilung zwischen Staat und Gemeinden gemäss Artikel 43
 des Gesundheitsgesetzes zu berücksichtigen.
 25.6.1996 G
 BAG 97–3, in Kraft am 1. 2. 1997
@@ -1068,5 +1069,7 @@ b
 eine gegebenenfalls vom Regierungsrat auf dem Verordnungsweg vorgesehene
 beschränkte Bewilligungsdauer.
 
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 5.6.2005 G
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
