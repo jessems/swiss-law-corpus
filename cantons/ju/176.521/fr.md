@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.521"
 title: "Décret fixant les émoluments et autres indemnités en matière de juridiction pénale"
 lang: "fr"
-version: "1992-01-29"
-source: "https://www.lexfind.ch/tolv/50530/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9552"
 format: "pdf"
 ---
@@ -91,14 +91,10 @@ dossier aux sociétés d'assurances, l'émolument est de 10 à 65 francs.
 
 Exemptions
 
-Art. 6 En première instance, il n'est perçu aucun émolument pour :
-− la conversion d'une amende en arrêts (art. 49, ch. 3, CP5));
-− l'exclusion, par décision postérieure au jugement, de la conversion
-d'une amende en arrêts (art. 49, ch. 3, al. 2, CP);
-− la radiation d'un jugement au casier judiciaire au cas où le condamné a
-subi l'épreuve avec succès (art. 41, ch. 4, et 49, ch. 4, CP);
-− la radiation d'un jugement au casier judiciaire en vertu de l'article 80,
-chiffre 2, du Code pénal suisse.
+Art. 67) En première instance, il n'est perçu aucun émolument pour le
+prononcé des peines privatives de liberté de substitution pour des
+amendes ou des peines pécuniaires prononcées par une autorité
+administrative (art. 36, al. 2, et 106, al. 5, CP5)).
 SECTION 2 : Emoluments
 d'instruction
 
@@ -143,6 +139,7 @@ brigade routière, expertises judiciaires, auditions de témoins ou autres
 actes semblables), ou si l'opposition n'est retirée qu'après une
 administration de preuves, un émolument supplémentaire de 20 à 200
 francs est perçu.
+
 Jugement sans
 débats
 
@@ -160,10 +157,10 @@ préjudicielles
 
 Art. 11 Pour les décisions incidentes et préjudicielles, l'émolument est le
 suivant :
-− dans les affaires ressortissant au juge unique
-− dans les affaires ressortissant au Tribunal de district
-− dans les affaires ressortissant à la Cour pénale
-− dans les affaires ressortissant à la Cour criminelle
+dans les affaires ressortissant au juge unique
+dans les affaires ressortissant au Tribunal de district
+dans les affaires ressortissant à la Cour pénale
+dans les affaires ressortissant à la Cour criminelle
 
 Décisions au
 fond
@@ -179,7 +176,7 @@ Fr.
 à
 
 Art. 12 Pour débattre et juger au fond, l'émolument est le suivant :
-− dans les affaires ressortissant au juge unique
+dans les affaires ressortissant au juge unique
 
 130.- à
 
@@ -189,13 +186,12 @@ Fr.
 Dans les cas occasionnant peu de frais, le juge peut
 réduire l'émolument minimal jusqu'à concurrence de
 la moitié.
-
 3
 
 176.521
-− dans les affaires ressortissant au Tribunal de district
-− dans les affaires ressortissant à la Cour pénale
-− dans les affaires ressortissant à la Cour criminelle
+dans les affaires ressortissant au Tribunal de district
+dans les affaires ressortissant à la Cour pénale
+dans les affaires ressortissant à la Cour criminelle
 
 170.- à 2 600.170.- à 2 600.200.- à 10 500.-
 
@@ -262,8 +258,8 @@ selon les principes suivants :
 a)
 
 Indemnité de comparution :
-− 8 à 15 francs si le témoin n'a pas été retenu en tout plus d'un demijour;
-− 15 à 25 francs s'il a été retenu plus longtemps.
+8 à 15 francs si le témoin n'a pas été retenu en tout plus d'un demijour;
+15 à 25 francs s'il a été retenu plus longtemps.
 Les enfants de moins de quinze ans n'ont droit qu'au minimum des
 indemnités.
 
@@ -274,14 +270,14 @@ Perte de salaire : 180 francs par jour au maximum.
 c)
 
 Indemnité de déplacement et de subsistance :
-− remboursement des frais en cas d'utilisation d'un moyen de
+remboursement des frais en cas d'utilisation d'un moyen de
 transport public (chemin de fer : 2ème classe);
-− indemnité kilométrique de 50 centimes pour l'aller et le retour,
+indemnité kilométrique de 50 centimes pour l'aller et le retour,
 lorsqu' aucun moyen de transport public ne peut être utilisé ou
 lorsque les horaires sont défavorables. L'indemnité est calculée
 pour le trajet le plus court;
-− indemnité pour un repas principal : 15 à 25 francs;
-− indemnité pour la nuitée, petit déjeuner compris : 35 à 65 francs.
+indemnité pour un repas principal : 15 à 25 francs;
+indemnité pour la nuitée, petit déjeuner compris : 35 à 65 francs.
 Si, pour cause de maladie, d'infirmité, de vieillesse ou d'autres
 circonstances, le témoin a dû faire usage d'un moyen de transport
 particulier, les dépenses nécessaires de ce chef lui sont
@@ -372,6 +368,7 @@ Le secrétaire : Jean-Claude Montavon
 4)
 5)
 6)
+7)
 
 Conformément à l'art. 23, al. 3, de la loi sur les émoluments, les montants des
 émoluments sont sujets à indexation; voir arrêtés du Gouvernement
@@ -381,5 +378,8 @@ RSJU 181.1
 RSJU 321.1
 RS 311.0
 Introduit par le ch. l du décret du 29 janvier 1992
+Nouvelle teneur selon le ch. Vl de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
 
 7
