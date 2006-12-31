@@ -4,8 +4,8 @@ sr: "817.022.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/802"
 title: "Verordnung des EDI vom 23. November 2005 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und deren Erzeugnisse
 
 817.022.109
 
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -39,9 +39,9 @@ c.
 
 Teigwaren;
 
-d.
+d.2
 
-Tofu, Sojadrink, Tempeh und andere Produkte aus Pflanzenproteinen;
+Tofu, Tempeh und andere Produkte aus Pflanzenproteinen;
 
 e.
 
@@ -67,6 +67,9 @@ stärkehaltige Körnerfrüchte wie Buchweizen, Amarant und Quinoa.
 AS 2005 6087
 1
 SR 817.02
+2
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4965).
 
 1
 
@@ -210,6 +213,10 @@ Art. 11
 1 Der Wassergehalt von Müllereiprodukten darf 16 Massenprozent nicht übersteigen.
 
 Vorbehalten bleibt Absatz 5 Buchstabe a.
+2 Normalmehle
+
+müssen folgende Mineralstoffgehalte (Aschegehalt) aufweisen
+(bezogen auf die Trockensubstanz):
 
 3
 
@@ -217,10 +224,6 @@ Vorbehalten bleibt Absatz 5 Buchstabe a.
 
 Lebensmittel und Gebrauchsgegenstände
 
-2 Normalmehle
-
-müssen folgende Mineralstoffgehalte (Aschegehalt) aufweisen
-(bezogen auf die Trockensubstanz):
 a.
 
 Weissmehl
@@ -262,9 +265,8 @@ a.
 Wassergehalt: höchstens 15 Massenprozent; bei Kartoffelstärke höchstens
 21 Massenprozent;
 
-b.
-
-Aschegehalt (bezogen auf die Trockensubstanz): höchstens 1 Massenprozent.
+b.3 Mineralstoffgehalt (Aschegehalt): höchstens 1 Massenprozent (bezogen auf
+die Trockensubstanz).
 
 3. Abschnitt: Behandlungsverfahren
 Art. 12
@@ -283,7 +285,12 @@ Art. 13
 
 Ascorbinsäurequelle, müssen im Verzeichnis der Zutaten aufgeführt werden.
 
+3
+
 4
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4965).
 
 Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
 
@@ -302,19 +309,14 @@ Wasser, Speisesalz sowie Backhefe oder Sauerteig hergestellt worden ist.
 
 a.
 
-Normalbrot mit Zutaten wie Milch, Fett oder Früchten;
+Normalbrot mit Zutaten wie Milch, Fett, Früchten oder Nahrungsfasern;
 
 b.
 
-der gebackene Teig aus Spezialmehl mit oder ohne Zutaten wie Milch, Fett
-oder Früchten.
+der gebackene Teig aus Spezialmehl mit oder ohne Zutaten wie Milch, Fett,
+Früchten oder Nahrungsfasern.4
 
-Art. 15
-
-Zusätze in Spezialbroten
-
-Spezialbroten dürfen Nahrungsfasern aus Weizen, Äpfeln, Rüben usw. zugesetzt
-werden.
+Art. 155
 Art. 16
 
 Sachbezeichnung
@@ -326,6 +328,10 @@ bezeichnet werden.
 
 brot, Grahambrot, Fünfkornbrot, Milchbrot, Butterzopf, Toastbrot oder Früchtebrot).
 Dabei gelten folgende Anforderungen:
+
+4
+5
+
 a.
 
 Wird ein Spezialbrot nach einer Getreideart benannt, so muss der Anteil des
@@ -350,6 +356,11 @@ In der Sachbezeichnung darf auf einen Buttergehalt hingewiesen werden
 (z. B. «Butterzopf»), wenn das Erzeugnis in der Trockenmasse einen Butterfettgehalt von mindestens 70 g pro Kilogramm aufweist. Die Zugabe von
 Speisefetten und -ölen sowie von Margarinen und Minarinen ist in diesem
 Fall nicht erlaubt.
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4965).
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4965).
 
 5
 
@@ -496,19 +507,16 @@ bene Eierart in der Sachbezeichnung angegeben werden.
 
 Lebensmittel und Gebrauchsgegenstände
 
-5. Kapitel:
-Tofu, Sojadrink, Tempeh und andere Produkte aus Pflanzenproteinen
+5. Kapitel: Tofu, Tempeh und andere Produkte aus Pflanzenproteinen6
 Art. 24
 
-Tofu, Sojadrink, Tempeh
+Tofu und Tempeh7
 
 1 Tofu ist ein Erzeugnis, das hergestellt wird aus Sojabohnen und Wasser unter
 
 Zusatz eines Koagulierungsmittels mit oder ohne Abscheidung von Flüssigkeit.
 2 Zur Koagulierung dürfen die Mittel gemäss Anhang verwendet werden.
-3 Sojadrink ist der wässerige Extrakt aus der eingeweichten und zermahlenen Soja-
-
-bohne, der anschliessend gefiltert oder dekantiert und gekocht wird.
+3 ...8
 4 Tempeh ist ein Erzeugnis aus Sojabohnen, das mit geeigneten Kulturen (z. B.
 
 Rhizopus oligosporus) fermentiert wird. Es kann auch aus Getreide hergestellt
@@ -523,7 +531,7 @@ nen oder Proteinen aus Hülsenfrüchten und aus weiteren rein pflanzlichen Zutat
 hergestellt werden und die nicht Produkte nach Artikel 24 sind.
 2 Die Sachbezeichnung richtet sich nach Artikel 3 der Verordnung des EDI vom
 
-23. November 20052 über die Kennzeichnung und Anpreisung von Lebensmitteln.
+23. November 20059 über die Kennzeichnung und Anpreisung von Lebensmitteln.
 Fleischersatzprodukte können zusätzlich als «vegetarisches Schnitzel», «vegetarisches Plätzli», «vegetarisches Ragout» usw. bezeichnet werden.
 
 6. Kapitel: Pudding, Crème
@@ -546,10 +554,19 @@ Pudding- und Crèmepulver
 Puddig- und Crèmepulver muss bei Zubereitung nach Gebrauchsanweisung ein
 Lebensmittel nach Artikel 26 ergeben.
 
-2
+6
+7
+8
+9
 
 8
 
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4965).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4965).
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4965).
 SR 817.022.21
 
 Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse

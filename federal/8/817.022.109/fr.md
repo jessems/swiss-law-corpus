@@ -4,8 +4,8 @@ sr: "817.022.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/802"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les céréales, les légumineuses, les protéines végétales et leurs dérivés"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ les protéines végétales et leurs dérivés
 
 817.022.109
 
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 12 décembre 2006)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -40,11 +40,7 @@ c.
 
 pâtes;
 
-d.
-
-tofu, boissons à base de soja, tempeh et autres produits à base de protéines
-végétales;
-
+d.2 tofu, tempeh et autres produits à base de protéines végétales;
 e.
 
 pouding, crème.
@@ -74,6 +70,9 @@ que le sarrasin, l’amarante et le quinoa.
 RO 2005 6087
 1
 RS 817.02
+2
+Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4965).
 
 1
 
@@ -277,10 +276,8 @@ a.
 la teneur en eau ne peut excéder 15 % masse, et 21 % masse dans le cas de la
 fécule de pomme de terre;
 
-b.
-
-la teneur en cendres, rapportée à la matière sèche, ne peut excéder 1 %
-masse.
+b.3 la teneur en sels minéraux (teneur en cendres) ne peut excéder 1 % masse
+(rapporté à la matière sèche).
 
 Section 3
 
@@ -308,7 +305,12 @@ céréale utilisée.
 
 riches en acide ascorbique, doit figurer dans la liste des ingrédients.
 
+3
+
 4
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4965).
 
 Céréales, légumineuses, protéines végétales et leurs dérivés
 
@@ -329,20 +331,15 @@ male, d’eau, de sel comestible, de levure de boulangerie ou de levain-chef.
 
 a.
 
-du pain additionné d’autres ingrédients tels que lait, matières grasses ou
-fruits;
+du pain additionné d’autres ingrédients tels que lait, matières grasses, fruits
+ou fibres alimentaires;
 
 b.
 
 de la pâte cuite au four, obtenue à partir de farine spéciale, additionnée ou
-non d’ingrédients tels que lait, matières grasses ou fruits.
+non d’ingrédients tels que lait, matières grasses, fruits ou fibres alimentaires.4
 
-Art. 15
-
-Additions admises dans le pain spécial
-
-Les pains spéciaux peuvent être additionnés de fibres alimentaires extraites de blé,
-de pommes, de carottes, etc.
+Art. 155
 Art. 16
 
 Dénomination spécifique
@@ -356,6 +353,10 @@ pain spécial doit porter une dénomination correspondant à sa composition
 (p. ex. pain de seigle, pain d’épeautre, pain de graham, pain aux cinq céréales, pain
 au lait, tresse au beurre, pain pour toasts ou pain aux fruits). La dénomination doit
 satisfaire aux exigences suivantes:
+
+4
+5
+
 a.
 
 si la dénomination d’un pain spécial comporte le nom d’une céréale, le pourcentage de farine provenant de ladite céréale doit être:
@@ -374,19 +375,23 @@ si un pain spécial est désigné comme «pain au lait écrémé», on doit util
 au moins autant de lait écrémé (ou l’équivalent de poudre de lait écrémé)
 que d’eau pour sa fabrication;
 
-d.
-
-la dénomination spécifique peut mentionner une teneur en beurre (p. ex.
-«tresse au beurre») si le produit en contient au moins 70 g par kilogramme
-de matière sèche. L’addition de graisses ou d’huiles comestibles, de margarine ou de minarine n’est dans ce cas pas admise.
+Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4965).
+Abrogé par le ch. I de l'O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4965).
 
 5
 
 817.022.109
+d.
+
 Art. 17
 
 Denrées alimentaires et divers objets usuels
 
+la dénomination spécifique peut mentionner une teneur en beurre (p. ex.
+«tresse au beurre») si le produit en contient au moins 70 g par kilogramme
+de matière sèche. L’addition de graisses ou d’huiles comestibles, de margarine ou de minarine n’est dans ce cas pas admise.
 Indications complémentaires
 
 Si du pain est fabriqué à partir de farine normale à laquelle ont été incorporés des
@@ -513,18 +518,16 @@ c.
 
 le lait.
 
-4 La dénomination spécifique peut mentionner les œufs («pâtes aux œufs») lorsque
-
-le produit contient au moins 135 g d’œufs en coquille ou d’œufs congelés ou 36 g
-d’œufs entiers secs par kilogramme de produit de mouture. Si on utilise des conser-
-
 7
 
 817.022.109
 
 Denrées alimentaires et divers objets usuels
 
-ves d’œufs, le rapport entre blanc et jaune d’œuf devra être le même que pour l’œuf
+4 La dénomination spécifique peut mentionner les œufs («pâtes aux œufs») lorsque
+
+le produit contient au moins 135 g d’œufs en coquille ou d’œufs congelés ou 36 g
+d’œufs entiers secs par kilogramme de produit de mouture. Si on utilise des conserves d’œufs, le rapport entre blanc et jaune d’œuf devra être le même que pour l’œuf
 entier.
 5 La dénomination spécifique peut mentionner le lait («pâtes au lait»), lorsque le
 
@@ -535,19 +538,16 @@ produit de mouture.
 le genre des œufs ajoutés doit être indiqué dans la dénomination spécifique.
 
 Chapitre 5
-Tofu, boissons à base de soja, tempeh et autres produits
-à base de protéines végétales
+Tofu, tempeh et autres produits à base de protéines végétales6
 Art. 24
 
-Tofu, boissons à base de soja, tempeh
+Tofu et tempeh7
 
 1 Le tofu est un produit, égoutté ou non, fabriqué à partir de fèves de soja et d’eau,
 
 avec addition d’un agent coagulant.
 2 Peuvent être utilisés les agents coagulants répertoriés dans l’annexe.
-3 Les boissons à base de soja sont des extraits aqueux obtenus, après filtrage ou
-
-décantation et après cuisson, à partir de fèves de soja trempées et broyées.
+3 ...8
 4 Le tempeh est un produit à base de fèves de soja, fermentées au moyen de cultures
 
 appropriées (p. ex. Rhizopus oligosporus). Il peut être fabriqué à partir de céréales.
@@ -561,9 +561,26 @@ partir de protéines de céréales ou de protéines de légumineuses et d’autr
 2 La
 
 dénomination spécifique est régie par l’art. 3 de l’ordonnance du DFI du
-23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires2. Les
+23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires9. Les
 succédanés de viande peuvent porter une dénomination complémentaire telle que
 «escalope végétarienne», «burger végétarien», «ragoût végétarien», etc.
+
+6
+7
+8
+9
+
+8
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4965).
+Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4965).
+Abrogé par le ch. I de l'O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4965).
+RS 817.022.21
+
+Céréales, légumineuses, protéines végétales et leurs dérivés
 
 Chapitre 6
 
@@ -573,22 +590,13 @@ Art. 26
 
 Pouding, crème
 
+817.022.109
+
 1 Le pouding et la crème sont des préparations pâteuses ou visqueuses obtenues à
 
 partir de produits de mouture ou d’amidons provenant de céréales, de légumineuses,
 de pommes de terre ou autres tubercules, additionnées de lait, de matières grasses,
 d’œufs, de sucres, d’eau ou d’autres ingrédients.
-
-2
-
-8
-
-RS 817.022.21
-
-Céréales, légumineuses, protéines végétales et leurs dérivés
-
-817.022.109
-
 2 Ils peuvent contenir des ingrédients de saveur tels que jus de fruits, cacao, amandes
 
 ou noix moulues, fruits secs ou parties de fruits et épices.
