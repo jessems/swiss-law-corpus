@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.500"
 title: "Gesetz über die Erhebung der Handänderungssteuer"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/82038/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16643"
 format: "pdf"
 ---
@@ -96,7 +96,13 @@ auf- oder absteigender Linie sowie an Geschwister und deren Nachkommen
 infolge Erbteilung oder Vermächtnis;
 d) Handänderungen im Zwangsvollstreckungsverfahren, soweit der Erwerber
 zugleich Pfandgläubiger oder Pfandbürge ist und der Veräusserungserlös
-seine Forderung nicht deckt.
+seine Forderung nicht deckt;
+e) Handänderungen zwischen eingetragenen Partnerinnen und Partnern im
+Sinne des eidgenössischen Partnerschaftsgesetzes, Handänderungen zur
+Abgeltung der Unterhaltsbeiträge und der vermögensrechtlichen Ansprüche
+bei Auflösung einer eingetragenen Partnerschaft und Handänderungen an
+den überlebenden eingetragenen Partner bzw. die überlebende eingetragene
+Partnerin.
 2
 Adoptiv- und Pflegekinder gelten als Nachkommen.
 §6
@@ -115,11 +121,12 @@ d) die Umwandlung von Gesamteigentum in Miteigentum und umgekehrt, ohne
 dass die Person oder der Umfang der Beteiligung ändern;
 e) die körperliche Teilung von gemeinschaftlichem Grundeigentum, soweit die
 zugeteilten Liegenschaftsparzellen den bisherigen Anteilen entsprechen;
-f) Handänderungen infolge Umstrukturierung sowie Ersatzbeschaffung im
-Sinne der §§ 20 Abs. 1, 67 Abs. 1 und 3 und 68 Abs. 1a des Steuergesetzes vom 9. Februar 2000. Bei einer Verletzung der Sperrfrist wird die Handänderungssteuer nacherhoben. Die §§ 20 Abs. 2 und 67 Abs. 2 des Steuergesetzes gelten sinngemäss.
 2
 
 172.500
+f) Handänderungen infolge Umstrukturierung sowie Ersatzbeschaffung im
+Sinne der §§ 20 Abs. 1, 67 Abs. 1 und 3 und 68 Abs. 1a des Steuergesetzes vom 9. Februar 2000. Bei einer Verletzung der Sperrfrist wird die Handänderungssteuer nacherhoben. Die §§ 20 Abs. 2 und 67 Abs. 2 des Steuergesetzes gelten sinngemäss.
+
 II. Steuerbemessung
 §7
 
@@ -169,6 +176,11 @@ Wurde eine ziffermässige Gegenleistung nicht vereinbart, liegt ganz oder teilwe
 Bei nichtlandwirtschaftlichen Grundstücken wird vermutet, dass der Steuerschatzungswert dem Verkehrswert entspricht; in allen andern Fällen, wo keine
 steueramtliche Verkehrswertschätzung vorliegt, setzt die Veranlagungsinstanz
 den Verkehrswert allenfalls auf Grund einer fachmännischen Begutachtung fest.
+SRSZ 1.2.2007
+
+3
+
+172.500
 III. Steuerveranlagung
 § 12
 
@@ -180,14 +192,7 @@ Urkundspersonen, die kantonale Steuerverwaltung und das Handelsregisteramt
 melden nach Massgabe der vom Regierungsrat zu erlassenden Weisungen der
 Veranlagungsbehörde steuerbare Handänderungen. Der Pflichtige ist auf die
 Steuer aufmerksam zu machen.
-
-SRSZ 1.2.2007
-
-3
-
-172.500
 2
-
 Bei steuerbaren Handänderungen, welche eine Grundbucheintragung nicht
 erfordern, hat der Steuerpflichtige der Veranlagungsbehörde innert 30 Tagen
 nach Eintritt der Handänderung den Abgabetatbestand zu melden.
@@ -220,7 +225,6 @@ Bei Handänderungen gemäss § 13 Abs. 1 verzichtet das Grundbuchamt auf den
 sofortigen Bezug der Steuer, wenn die steuerpflichtige Person das Steuertreffnis
 gemäss vorläufiger Einschätzung durch eine unwiderrufliche und unbefristete
 Bankgarantie oder ebensolche solidarische Bankbürgschaft sicherstellt.
-
 IV. Strafbestimmungen
 § 15
 
@@ -234,15 +238,15 @@ sofern nicht einer der in § 16 erwähnten Straftatbestände erfüllt ist.
 2. Steuerhinterziehung und Hinterziehungsversuch
 
 Wer als Steuerpflichtiger durch Verletzung der ihm obliegenden Mitwirkungspflichten oder durch Verschweigen von Tatsachen oder durch unrichtige Angaben schuldhaft bewirkt, dass keine oder eine zu niedrige Steuer erhoben wird,
+
+4
+
+172.500
 wird nebst der Nachzahlung der vorenthaltenen Steuer mit einer Busse belegt,
 welche den Steuerbetrag nicht überschreiten darf.
 2
 Der vorsätzlich begangene Steuerhinterziehungsversuch wird mit einer Busse
 geahndet, welche die Hälfte des Steuerbetrages nicht überschreiten darf.
-
-4
-
-172.500
 § 17
 
 6
@@ -250,8 +254,7 @@ geahndet, welche die Hälfte des Steuerbetrages nicht überschreiten darf.
 3. Zuständige Behörde
 
 Der Gemeinderat erlässt die Nachzahlungs- und Strafverfügung.
-
-§ 17 a
+§ 17a
 
 7
 
@@ -261,14 +264,12 @@ Die §§ 175 bis 177, 204 und 208 des Steuergesetzes vom 9. Februar 2000
 sind sinngemäss anwendbar.
 
 V. Rechtsmittel und Bezug der Steuer
-
 § 18
 
 1. Beschwerde
 
 Gegen die Veranlagungs-, Nachzahlungs- und Strafverfügung kann nach den
 Vorschriften über die Verwaltungsrechtspflege Beschwerde beim Verwaltungsgericht erhoben werden.
-
 § 19
 
 2. Entrichtung der Steuer
@@ -282,7 +283,6 @@ Ein zuviel hinterlegter Steuerbetrag wird innert der gleichen Frist nebst Zins
 dem Steuerpflichtigen zurückerstattet.
 3
 Der Regierungsrat bestimmt den Zinsfuss.
-
 § 20
 
 8
@@ -295,7 +295,6 @@ Der Gemeinderat kann die Steuer unter den in § 194 Abs. 1 des Steuergesetzes vo
 stunden oder erlassen.
 2
 Diese Verfügungen sind endgültig.
-
 § 21
 
 4. Verjährung
@@ -319,7 +318,7 @@ VI. Schluss- und Übergangsbestimmungen
 1
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die fakulta9
-tive Handänderungssteuer zugunsten der Gemeinden, vom 4. Dezember 1920 ,
+tive Handänderungssteuer zugunsten der Gemeinden, vom 4. Dezember 1920,
 aufgehoben.
 2
 Auf Steuertatbestände, die vor dem Inkrafttreten dieses Gesetzes eingetreten
@@ -344,15 +343,16 @@ GS 16-863 mit Änderungen vom 23. März 1994 (GS 18-412), vom 9. Februar 2000 (S
 Angenommen in der Volksabstimmung vom 4. Dezember 1977 mit 10601 Ja gegen 9416 Nein
 (AbI 1977 1003).
 3
-Abs. 1 Buchstaben a und b in der Fassung vom 9. Februar 2000.
+Abs. 1 Bst. a und b in der Fassung vom 9. Februar 2000; Abs. 1 Bst. e neu eingefügt am 23.
+November 2005.
 4
+Bst. f in der Fassung vom 23. November 2005.
 5
 6
 7
 8
 9
 
-Buchstabe f in der Fassung vom 23. November 2005..
 Fassung vom 9. Februar 2000.
 Fassung vom 9. Februar 2000, Abs. 2 aufgehoben.
 Fassung vom 23. November 2005.
