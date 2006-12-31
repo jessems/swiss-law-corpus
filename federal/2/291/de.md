@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20050601-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Bundesgesetz
 291
 
 (IPRG)
-vom 18. Dezember 1987 (Stand am 3. Mai 2005)
+vom 18. Dezember 1987 (Stand am 18. April 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
 und auf Artikel 64 der Bundesverfassung2,
-nach Einsicht in eine Botschaft des Bundesrates vom 10. November 19823, 4
+nach Einsicht in eine Botschaft des Bundesrates vom 10. November 19823,4
 beschliesst:
 
 1. Kapitel: Gemeinsame Bestimmungen
@@ -727,7 +727,8 @@ schem Recht.
 Internationales Privatrecht
 
 Art. 45
-III. Eheschliessung im Ausland
+III. Eheschliessung im
+Ausland
 
 1 Eine im Ausland gültig geschlossene Ehe wird in der Schweiz
 
@@ -738,7 +739,12 @@ Wohnsitz in der Schweiz, so wird die im Ausland geschlossene Ehe
 anerkannt, wenn der Abschluss nicht in der offenbaren Absicht ins
 Ausland verlegt worden ist, die Vorschriften des schweizerischen
 Rechts über die Eheungültigkeit zu umgehen.8
-Art. 45a9
+3 Eine
+
+im Ausland gültig geschlossene Ehe zwischen Personen
+gleichen Geschlechts wird in der Schweiz als eingetragene Partnerschaft anerkannt.9
+
+Art. 45a10
 IV. Mündigkeit
 
 Unmündige mit Wohnsitz in der Schweiz werden mit der Eheschliessung in der Schweiz oder mit der Anerkennung der im Ausland geschlossenen Ehe mündig.
@@ -756,6 +762,12 @@ Art. 47
 
 2. Heimatzuständigkeit
 
+8
+9
+10
+
+12
+
 Haben die Ehegatten weder Wohnsitz noch gewöhnlichen Aufenthalt
 in der Schweiz und ist einer von ihnen Schweizer Bürger, so sind für
 Klagen oder Massnahmen betreffend die ehelichen Rechte und
@@ -763,23 +775,11 @@ Pflichten die Gerichte oder Behörden am Heimatort zuständig, wenn
 es unmöglich oder unzumutbar ist, die Klage oder das Begehren am
 Wohnsitz oder am gewöhnlichen Aufenthalt eines der Ehegatten zu
 erheben.
-Art. 48
-
-II. Anwendbares
-Recht
-1. Grundsatz
-
-8
-9
-
-12
-
-1 Die ehelichen Rechte und Pflichten unterstehen dem Recht des
-
-Staates, in dem die Ehegatten ihren Wohnsitz haben.
 
 Fassung gemäss Anhang Ziff. 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
+Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004,
+in Kraft seit 1. Jan. 2007 (SR 211.231).
 Eingefügt durch Ziff. II 2 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
 (AS 1995 1126 1131; BBl 1993 I 1169).
 
@@ -787,7 +787,16 @@ Eingefügt durch Ziff. II 2 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
 
 Bundesgesetz
 
+Art. 48
+II. Anwendbares
+Recht
+1. Grundsatz
+
+1 Die ehelichen Rechte und Pflichten unterstehen dem Recht des
+
+Staates, in dem die Ehegatten ihren Wohnsitz haben.
 2 Haben die Ehegatten ihren Wohnsitz nicht im gleichen Staat, so
+
 unterstehen die ehelichen Rechte und Pflichten dem Recht des
 Wohnsitzstaates, mit dem der Sachverhalt in engerem Zusammenhang steht.
 3 Sind nach Artikel 47 die schweizerischen Gerichte oder Behörden
@@ -796,7 +805,7 @@ am Heimatort zuständig, so wenden sie schweizerisches Recht an.
 Art. 49
 2. Unterhaltspflicht
 
-Für die Unterhaltspflicht zwischen Ehegatten gilt das Haager Übereinkommen vom 2. Oktober 197310 über das auf die Unterhaltspflichten anzuwendende Recht.
+Für die Unterhaltspflicht zwischen Ehegatten gilt das Haager Übereinkommen vom 2. Oktober 197311 über das auf die Unterhaltspflichten anzuwendende Recht.
 Art. 50
 
 III. Ausländische
@@ -811,6 +820,8 @@ Ehegatten ergangen sind.
 3. Abschnitt: Ehegüterrecht
 Art. 51
 I. Zuständigkeit
+
+11
 
 Für Klagen oder Massnahmen betreffend die güterrechtlichen Verhältnisse sind zuständig:
 a.
@@ -832,18 +843,6 @@ in den übrigen Fällen die schweizerischen Gerichte oder
 Behörden, die für Klagen oder Massnahmen betreffend die
 Wirkungen der Ehe zuständig sind (Art. 46, 47).
 
-Art. 52
-II. Anwendbares
-Recht
-1. Rechtswahl
-a. Grundsatz
-
-10
-
-1 Die güterrechtlichen Verhältnisse unterstehen dem von den Ehe-
-
-gatten gewählten Recht.
-
 SR 0.211.213.01
 
 13
@@ -852,6 +851,15 @@ SR 0.211.213.01
 
 Internationales Privatrecht
 
+Art. 52
+II. Anwendbares
+Recht
+1. Rechtswahl
+a. Grundsatz
+
+1 Die güterrechtlichen Verhältnisse unterstehen dem von den Ehe-
+
+gatten gewählten Recht.
 2 Die Ehegatten können wählen zwischen dem Recht des Staates, in
 
 dem beide ihren Wohnsitz haben oder nach der Eheschliessung
@@ -1104,6 +1112,68 @@ wenn der beklagte Ehegatte mit der Anerkennung der Entscheidung in der Schweiz e
 
 Internationales Privatrecht
 
+Kapitel 3a:12 Eingetragene Partnerschaft
+Art. 65a
+I. Anwendung
+des dritten
+Kapitels
+
+Die Bestimmungen des dritten Kapitels gelten für die eingetragene
+Partnerschaft sinngemäss, mit Ausnahme der Artikel 43 Absatz 2
+und 44 Absatz 2.
+Art. 65b
+
+II. Zuständigkeit
+am Eintragungsort bei Auflösung
+
+Haben die Partnerinnen oder Partner keinen Wohnsitz in der
+Schweiz und ist keine oder keiner von ihnen Schweizer Bürger, so
+sind für Klagen oder Begehren betreffend Auflösung der eingetragenen Partnerschaft die schweizerischen Gerichte am Eintragungsort
+zuständig, wenn es unmöglich oder unzumutbar ist, die Klage oder
+das Begehren am Wohnsitz einer der Personen zu erheben.
+Art. 65c
+
+III. Anwendbares Recht
+
+1 Kennt das nach den Bestimmungen des dritten Kapitels anwend-
+
+bare Recht keine Regeln über die eingetragene Partnerschaft, so ist
+schweizerisches Recht anwendbar; vorbehalten bleibt Artikel 49.
+2 Zusätzlich
+
+zu den in Artikel 52 Absatz 2 bezeichneten Rechten
+können die Partnerinnen oder Partner das Recht des Staates wählen,
+in dem die Partnerschaft eingetragen worden ist.
+Art. 65d
+
+IV. Entscheidungen oder
+Massnahmen des
+Eintragungsstaats
+
+12
+
+18
+
+Ausländische Entscheidungen oder Massnahmen werden in der
+Schweiz anerkannt, wenn:
+a.
+
+sie im Staat ergangen sind, in dem die Partnerschaft eingetragen worden ist; und
+
+b.
+
+es unmöglich oder unzumutbar war, die Klage oder das
+Begehren in einem Staat zu erheben, dessen Zuständigkeit in
+der Schweiz gemäss den Bestimmungen des dritten Kapitels
+anerkannt ist.
+
+Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004,
+in Kraft seit 1. Jan. 2007 (SR 211.231).
+
+291
+
+Bundesgesetz
+
 4. Kapitel: Kindesrecht
 1. Abschnitt:
 Entstehung des Kindesverhältnisses durch Abstammung
@@ -1153,16 +1223,16 @@ Art. 70
 III. Ausländische
 Entscheidungen
 
-18
-
 Ausländische Entscheidungen betreffend die Feststellung oder
 Anfechtung des Kindesverhältnisses werden in der Schweiz anerkannt, wenn sie im Staat des gewöhnlichen Aufenthaltes des Kindes,
 in dessen Heimatstaat oder im Wohnsitz- oder im Heimatstaat der
 Mutter oder des Vaters ergangen sind.
 
+19
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 2. Abschnitt: Anerkennung
 Art. 71
@@ -1213,14 +1283,14 @@ Absatz 1 genannten Staaten ergangen sind.
 Art. 74
 IV. Legitimation
 
+20
+
 Für die Anerkennung einer im Ausland erfolgten Legitimation gilt
 Artikel 73 sinngemäss.
 
-19
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 3. Abschnitt: Adoption
 Art. 75
@@ -1280,11 +1350,11 @@ desverhältnis im Sinne des schweizerischen Rechts wesentlich
 abweichende Wirkungen haben, werden in der Schweiz nur mit den
 Wirkungen anerkannt, die ihnen im Staat der Begründung zukommen.
 
-20
+21
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 4. Abschnitt: Wirkungen des Kindesverhältnisses
 Art. 79
@@ -1341,18 +1411,18 @@ Heimatrecht anzuwenden.
 40), den Schutz Minderjähriger (Art. 85) und das Erbrecht (Art. 90–
 95) sind vorbehalten.
 
-21
+22
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Art. 83
 2. Unterhaltspflicht
 
 1 Für die Unterhaltspflicht zwischen Eltern und Kind gilt das Haager
 
-Übereinkommen vom 2. Oktober 197311 über das auf Unterhaltspflichten anzuwendende Recht.
+Übereinkommen vom 2. Oktober 197313 über das auf Unterhaltspflichten anzuwendende Recht.
 2 Soweit das Übereinkommen die Ansprüche der Mutter auf Unter-
 
 halt und Ersatz der durch die Geburt entstandenen Kosten nicht
@@ -1375,7 +1445,7 @@ Art. 85
 
 keit der schweizerischen Gerichte oder Behörden, das anwendbare
 Recht und die Anerkennung ausländischer Entscheidungen oder
-Massnahmen das Haager Übereinkommen vom 5. Oktober 196112
+Massnahmen das Haager Übereinkommen vom 5. Oktober 196114
 über die Zuständigkeit der Behörden und das anzuwendende Recht
 auf dem Gebiet des Schutzes von Minderjährigen.
 2 Das Übereinkommen gilt sinngemäss für Volljährige oder für Per-
@@ -1388,17 +1458,17 @@ Vertragsstaaten haben.
 schweizerischen Gerichte oder Behörden sind ausserdem
 zuständig, wenn es für den Schutz einer Person oder deren Vermögen unerlässlich ist.
 
-11
-12
-
-22
+13
+14
 
 SR 0.211.213.01
 SR 0.211.231.01
 
+23
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 6. Kapitel: Erbrecht
 Art. 86
@@ -1455,6 +1525,9 @@ in der Schweiz
 1 Der Nachlass einer Person mit letztem Wohnsitz in der Schweiz
 
 Art. 90
+
+24
+
 untersteht schweizerischem Recht.
 2 Ein Ausländer kann jedoch durch letztwillige Verfügung oder Erb-
 
@@ -1462,11 +1535,10 @@ vertrag den Nachlass einem seiner Heimatrechte unterstellen. Diese
 Unterstellung fällt dahin, wenn er im Zeitpunkt des Todes diesem
 Staat nicht mehr angehört hat oder wenn er Schweizer Bürger
 geworden ist.
-23
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Art. 91
 2. Letzter
@@ -1502,7 +1574,7 @@ Art. 93
 
 1 Für die Form der letztwilligen Verfügung gilt das Haager Überein-
 
-kommen vom 5. Oktober 196113 über das auf die Form letztwilliger
+kommen vom 5. Oktober 196115 über das auf die Form letztwilliger
 Verfügungen anwendbare Recht.
 2 Dieses Übereinkommen gilt sinngemäss auch für die Form anderer
 
@@ -1527,15 +1599,15 @@ zur Zeit des Vertragsabschlusses.
 2 Unterstellt ein Erblasser im Vertrag den ganzen Nachlass seinem
 
 Heimatrecht, so tritt dieses an die Stelle des Wohnsitzrechts.
-13
-
-24
+15
 
 SR 0.211.312.1
 
+25
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 3 Gegenseitige Verfügungen von Todes wegen müssen dem Wohn-
 
@@ -1588,22 +1660,22 @@ Sachen
 
 sind die schweizerischen Gerichte am Wohnsitz oder, wenn ein solcher fehlt, diejenigen am gewöhnlichen Aufenthalt des Beklagten
 zuständig.
-2 Hat der Beklagte in der Schweiz weder Wohnsitz noch gewöhnli-
+2 Hat der Beklagte in der Schweiz weder Wohnsitz noch gewöhn-
 
-chen Aufenthalt, so sind die schweizerischen Gerichte am Ort der
+lichen Aufenthalt, so sind die schweizerischen Gerichte am Ort der
 gelegenen Sache zuständig.
 
-25
+26
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
-Art. 98a14
+Art. 98a16
 3. Kulturgut
 
 Für Klagen auf Rückführung von Kulturgut nach Artikel 9 des
-Kulturgütertransfergesetzes vom 20. Juni 200315 ist das Gericht am
+Kulturgütertransfergesetzes vom 20. Juni 200317 ist das Gericht am
 Wohnsitz oder Sitz der beklagten Partei oder am Ort, an dem das
 Kulturgut sich befindet, zuständig.
 Art. 99
@@ -1660,18 +1732,18 @@ gültig.
 
 tumsvorbehalts nicht entgegengehalten werden.
 
-14
-15
-
-26
+16
+17
 
 Eingefügt durch Art. 32 Ziff. 3 des Kulturgütertransfergesetzes vom 20. Juni 2003,
 in Kraft seit 1. Juni 2005 (SR 444.1).
 SR 444.1
 
+27
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 103
 d. Eigentumsvorbehalt an
@@ -1726,13 +1798,13 @@ anwendbare Recht.
 Art. 107
 c. Transportmittel
 
-Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeugen und anderen Transportmitteln sind vorbehalten.
+28
 
-27
+Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeugen und anderen Transportmitteln sind vorbehalten.
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Art. 108
 III. Ausländische 1 Ausländische
@@ -1791,11 +1863,11 @@ der Schutz der Immaterialgüter beansprucht wird.
 
 die Parteien nach Eintritt des schädigenden Ereignisses stets vereinbaren, dass das Recht am Gerichtsort anzuwenden ist.
 
-28
+29
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 3 Verträge über Immaterialgüterrechte unterstehen den Bestimmun-
 
@@ -1860,13 +1932,13 @@ Voraussetzungen von Artikel 120 Absatz 1 entspricht, sind nach
 Wahl des Konsumenten die schweizerischen Gerichte zuständig:
 a.
 
-am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten, oder
+30
 
-29
+am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten, oder
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 b.
 
@@ -1890,7 +1962,7 @@ Gerichte an seinem Wohnsitz oder an seinem gewöhnlichen Aufenthalt zuständig.
 Arbeits- und Lohnbedingungen sind zudem die Schweizer Gerichte
 am Ort zuständig, an den der Arbeitnehmer für einen begrenzten
 Zeitraum und zur Verrichtung auch nur eines Teils seiner Arbeit aus
-dem Ausland entsandt worden ist.16
+dem Ausland entsandt worden ist.18
 Art. 116
 II. Anwendbares
 Recht
@@ -1925,17 +1997,17 @@ erbringen soll, ihren gewöhnlichen Aufenthalt hat oder, wenn sie den
 Vertrag aufgrund einer beruflichen oder gewerblichen Tätigkeit
 geschlossen hat, in dem sich ihre Niederlassung befindet.
 
-16
-
-30
+18
 
 Eingefügt durch Anhang Ziff. 1 des BG vom 8. Okt. 1999 über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004
 (SR 823.20).
 
+31
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 3 Als charakteristische Leistung gilt namentlich:
 
@@ -1964,7 +2036,7 @@ Garanten oder des Bürgen.
 Art. 118
 2. Im besonderen 1 Für den Kauf beweglicher körperlicher Sachen gilt das Haager
 a. Kauf
-Übereinkommen vom 15. Juni 195517 betreffend das auf internatiobeweglicher
+Übereinkommen vom 15. Juni 195519 betreffend das auf internatiobeweglicher
 körperlicher
 nale Kaufverträge über bewegliche körperliche Sachen anzuwenSachen
 
@@ -1988,7 +2060,9 @@ Art. 120
 c. Verträge mit
 Konsumenten
 
-17
+19
+
+32
 
 1 Verträge über Leistungen des üblichen Verbrauchs, die für den per-
 
@@ -2008,11 +2082,9 @@ Rechtshandlungen vorgenommen hat, oder
 
 SR 0.221.211.4
 
-31
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 c.
 
@@ -2072,11 +2144,11 @@ baren Recht oder dem Recht am Abschlussort entspricht.
 verschiedenen Staaten, so genügt es, wenn die Form dem Recht
 eines dieser Staaten entspricht.
 
-32
+33
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 3 Schreibt
 
@@ -2132,11 +2204,11 @@ unterstellt ist, aufgrund dessen die Bereicherung stattgefunden hat.
 ungerechtfertigter Bereicherung dem Recht des Staates, in dem die
 Bereicherung eingetreten ist; die Parteien können vereinbaren, dass
 das Recht am Gerichtsort anzuwenden ist.
-33
+34
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 3. Abschnitt: Unerlaubte Handlungen
 Art. 129
@@ -2185,14 +2257,12 @@ Gerichtsdomizil hat.
 
 einer Datensammlung können bei den in Artikel 129 genannten
 Gerichten oder bei den schweizerischen Gerichten am Ort, wo die
-Datensammlung geführt oder verwendet wird, eingereicht werden.18
+Datensammlung geführt oder verwendet wird, eingereicht werden.20
 Art. 131
 3. Unmittelbares
 Forderungsrecht
 
-18
-
-34
+20
 
 Für Klagen aufgrund eines unmittelbaren Forderungsrechts gegen
 den Haftpflichtversicherer sind die schweizerischen Gerichte am Ort
@@ -2201,9 +2271,11 @@ der Niederlassung des Versicherers oder diejenigen am Handlungsoder am Erfolgsor
 Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz,
 in Kraft seit 1. Juli 1993 (SR 235.1).
 
+35
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 132
 II. Anwendbares
@@ -2239,7 +2311,7 @@ Art. 134
 2. Im besonderen
 a. Strassenverkehrsunfälle
 
-Für Ansprüche aus Strassenverkehrsunfällen gilt das Haager Übereinkommen vom 4. Mai 197119 über das auf Strassenverkehrsunfälle
+Für Ansprüche aus Strassenverkehrsunfällen gilt das Haager Übereinkommen vom 4. Mai 197121 über das auf Strassenverkehrsunfälle
 anwendbare Recht.
 
 b. Produktemängel
@@ -2265,15 +2337,15 @@ Staat ohne sein Einverständnis in den Handel gelangt ist.
 bung eines Produktes ausländischem Recht, so können in der
 Schweiz keine weitergehenden Leistungen zugesprochen werden, als
 nach schweizerischem Recht für einen solchen Schaden zuzusprechen wären.
-19
+21
+
+36
 
 SR 0.741.31
 
-35
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Art. 136
 c. Unlauterer
@@ -2337,17 +2409,16 @@ Erfolges in diesem Staat rechnen musste.
 Gegendarstellungsrecht gegenüber periodisch erscheinenden
 Medien richtet sich ausschliesslich nach dem Recht des Staates, in
 dem das Druckerzeugnis erschienen ist oder von dem aus die Radiooder Fernsehsendung verbreitet wurde
-
-36
+37
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 3 Absatz 1 ist auch anwendbar auf Ansprüche aus Verletzung der
 
 Persönlichkeit durch das Bearbeiten von Personendaten sowie aus
-Beeinträchtigung des Rechts auf Auskunft über Personendaten.20
+Beeinträchtigung des Rechts auf Auskunft über Personendaten.22
 Art. 140
 3. Besondere
 Bestimmungen
@@ -2401,16 +2472,16 @@ Schulden unterstehen.
 2 Die Durchführung des Rückgriffs untersteht dem gleichen Recht
 
 wie die Schuld des Rückgriffsverpflichteten. Fragen, die nur das
-Verhältnis zwischen Gläubiger und Rückgriffsberechtigtem betref20
+Verhältnis zwischen Gläubiger und Rückgriffsberechtigtem betref22
+
+38
 
 Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz,
 in Kraft seit 1. Juli 1993 (SR 235.1).
 
-37
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 fen, unterstehen dem Recht, das auf die Schuld des Rückgriffsberechtigten anwendbar ist.
 3 Ob einer Einrichtung, die öffentliche Aufgaben wahrnimmt, ein
@@ -2469,15 +2540,15 @@ IV. Verjährung
 und Erlöschen
 einer Forderung
 
-38
-
 1 Verjährung und Erlöschen einer Forderung unterstehen dem auf die
 
 Forderung anwendbaren Recht.
 
+39
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 2 Bei der Verrechnung untersteht das Erlöschen dem Recht der For-
 
@@ -2503,6 +2574,8 @@ in dem der Beklagte seinen gewöhnlichen Aufenthalt hatte
 und die Ansprüche mit einer Tätigkeit an diesem Ort zusammenhängen.
 
 2 Eine ausländische Entscheidung wird ferner anerkannt:
+
+40
 
 a.
 
@@ -2539,11 +2612,9 @@ f.
 wenn sie Ansprüche aus unerlaubter Handlung betrifft, am
 Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
-39
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 10. Kapitel: Gesellschaftsrecht
 Art. 150
@@ -2594,13 +2665,13 @@ die schweizerischen Gerichte am Ort, an dem die Gesellschaft tatsächlich verwal
 Art. 153
 3. Schutzmassnahmen
 
-40
-
 Für Massnahmen zum Schutze des in der Schweiz gelegenen Vermögens von Gesellschaften mit Sitz im Ausland sind die schweizerischen Gerichte oder Behörden am Ort des zu schützenden Vermögenswertes zuständig.
+
+41
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 154
 III. Anwendbares Recht
@@ -2681,11 +2752,11 @@ sich deren Schutz nach schweizerischem Recht.
 getragen, so richtet sich der Schutz ihres Namens oder ihrer Firma
 nach dem auf den unlauteren Wettbewerb (Art. 136) oder nach dem
 
-41
+42
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 auf die Persönlichkeitsverletzung anwendbaren Recht (Art. 132, 133
 und 139).
@@ -2735,25 +2806,25 @@ schweizerische Rechtsform möglich ist.
 Schweiz
 2
 Der Bundesrat kann die Unterstellung unter das schweizerische
-a. Grundsatz21
+a. Grundsatz23
 
 Recht auch ohne Berücksichtigung des ausländischen Rechts zulassen, insbesondere wenn erhebliche schweizerische Interessen es
 erfordern.
 
-21
-
-42
+23
 
 Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 
+43
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 162
 b. Massgeblicher
-Zeitpunkt22
+Zeitpunkt24
 
 1 Eine Gesellschaft, die nach schweizerischem Recht eintragungs-
 
@@ -2767,9 +2838,9 @@ Anpassung an das schweizerische Recht erfolgt ist.
 3 Eine Kapitalgesellschaft hat vor der Eintragung durch den Bericht
 
 eines besonders befähigten Revisors im Sinne von Artikel 727b des
-Obligationenrechts23 nachzuweisen, dass ihr Grundkapital nach
-schweizerischem Recht gedeckt ist.24
-Art. 16325
+Obligationenrechts25 nachzuweisen, dass ihr Grundkapital nach
+schweizerischem Recht gedeckt ist.26
+Art. 16327
 2. Verlegung
 der Gesellschaft
 von der Schweiz
@@ -2783,24 +2854,26 @@ nach dem ausländischen Recht fortbesteht.
 2 Die Gläubiger sind unter Hinweis auf die bevorstehende Änderung
 
 des Gesellschaftsstatuts öffentlich zur Anmeldung ihrer Forderungen
-aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 200326
+aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 200328
 findet sinngemäss Anwendung.
 3 Die Bestimmungen über vorsorgliche Schutzmassnahmen im Falle
 
-internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes vom 8. Oktober 198227 sind vorbehalten.
-Art. 163a28
+internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes vom 8. Oktober 198229 sind vorbehalten.
+Art. 163a30
 3. Fusion
 a. Fusion vom
 Ausland in die
 Schweiz
 
-22
-23
 24
 25
 26
 27
 28
+29
+30
+
+44
 
 1 Eine schweizerische Gesellschaft kann eine ausländische Gesell-
 
@@ -2820,17 +2893,15 @@ SR 531
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 
-43
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 schaft anwendbare Recht dies gestattet und dessen Voraussetzungen
 erfüllt sind.
 2 Im Übrigen untersteht die Fusion dem schweizerischen Recht.
 
-Art. 163b29
+Art. 163b31
 b. Fusion von
 der Schweiz
 ins Ausland
@@ -2854,12 +2925,12 @@ zerischen Rechts zu erfüllen, die für die übertragende Gesellschaft
 gelten.
 3 Die Gläubiger sind unter Hinweis auf die bevorstehende Fusion in
 
-der Schweiz öffentlich zur Anmeldung ihrer Ansprüche aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 200330 findet
+der Schweiz öffentlich zur Anmeldung ihrer Ansprüche aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 200332 findet
 sinngemäss Anwendung.
 4 Im Übrigen untersteht die Fusion dem Recht der übernehmenden
 
 ausländischen Gesellschaft.
-Art. 163c31
+Art. 163c33
 c. Fusionsvertrag 1 Der
 
 Fusionsvertrag hat den zwingenden gesellschaftsrechtlichen
@@ -2872,11 +2943,9 @@ gewählten Recht. Bei Fehlen einer Rechtswahl untersteht der Fusionsvertrag dem 
 dem Staat, dessen Rechtsordnung die übernehmende Gesellschaft
 untersteht.
 
-29
-30
 31
-
-44
+32
+33
 
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
@@ -2884,11 +2953,13 @@ SR 221.301
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 
+45
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
-Art. 163d32
+Art. 163d34
 4. Spaltung und
 Vermögensübertragung
 
@@ -2906,7 +2977,7 @@ einen anderen Rechtsträger übertragenden Gesellschaft.
 
 Artikel 163c Absatz 2 vermutungsweise das Recht der sich spaltenden Gesellschaft Anwendung. Das gilt sinngemäss auch für den
 Übertragungsvertrag.
-Art. 16433
+Art. 16435
 5. Gemeinsame
 Bestimmungen
 a. Löschung im
@@ -2916,7 +2987,7 @@ Handelsregister
 
 kann nur gelöscht werden, wenn durch einen Bericht eines besonders
 befähigten Revisors bestätigt wird, dass die Forderungen der Gläubiger im Sinne von Artikel 46 des Fusionsgesetzes vom 3. Oktober
-200334 sichergestellt oder erfüllt worden sind oder dass die Gläubiger mit der Löschung einverstanden sind.
+200336 sichergestellt oder erfüllt worden sind oder dass die Gläubiger mit der Löschung einverstanden sind.
 2 Übernimmt
 
 eine ausländische Gesellschaft eine schweizerische,
@@ -2924,9 +2995,11 @@ schliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft
 zusammen oder spaltet sich eine schweizerische Gesellschaft in
 ausländische Gesellschaften auf, so muss überdies:
 
-32
-33
 34
+35
+36
+
+46
 
 a.
 
@@ -2945,13 +3018,11 @@ Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft se
 1. Juli 2004 (SR 221.301).
 SR 221.301
 
-45
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
-Art. 164a35
+Art. 164a37
 b. Betreibungsort 1 Übernimmt eine ausländische Gesellschaft eine schweizerische,
 und Gerichtsschliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft
 stand
@@ -2959,14 +3030,14 @@ stand
 zusammen oder spaltet sich eine schweizerische Gesellschaft in
 ausländische Gesellschaften auf, so kann die Klage auf Überprüfung
 der Anteils- oder Mitgliedschaftsrechte gemäss Artikel 105 des
-Fusionsgesetzes vom 3. Oktober 200336 auch am schweizerischen
+Fusionsgesetzes vom 3. Oktober 200338 auch am schweizerischen
 Sitz des übertragenden Rechtsträgers erhoben werden.
 
 2 Der
 
 bisherige Betreibungsort und Gerichtsstand in der Schweiz
 bleibt bestehen, bis die Forderungen der Gläubiger oder Anteilsinhaber sichergestellt oder befriedigt sind.
-Art. 164b37
+Art. 164b39
 
 c. Verlegung,
 Fusion, Spaltung
@@ -2979,8 +3050,7 @@ der Schweiz als gültig anerkannt, wenn sie nach den beteiligten
 Rechtsordnungen gültig sind.
 Art. 165
 
-VII. Ausländische
-Entscheidungen38
+VII. Ausländische Entscheidungen40
 
 1 Ausländische Entscheidungen über gesellschaftsrechtliche Ansprü-
 
@@ -3004,12 +3074,10 @@ Schweiz anerkannt, wenn sie im Staat ergangen sind, in dem der
 Ausgabeort der Beteiligungspapiere oder Anleihen liegt und der
 Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
-35
-36
 37
 38
-
-46
+39
+40
 
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
@@ -3019,9 +3087,11 @@ Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft s
 Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 
+47
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 11. Kapitel: Konkurs und Nachlassvertrag
 Art. 166
@@ -3047,9 +3117,10 @@ hält.
 
 2 Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist
 
-ein Verfahren nach Artikel 50 Absatz 1 des Schuldbetreibungs- und
-Konkursgesetzes39 bis zur Rechtskraft des Kollokationsplanes nach
-Artikel 172 dieses Gesetzes zulässig.
+ein Verfahren nach Artikel 50 Absatz 1 des Bundesgesetzes vom
+11. April 188941 über Schuldbetreibung- und Konkurs bis zur
+Rechtskraft des Kollokationsplanes nach Artikel 172 dieses Gesetzes
+zulässig.
 Art. 167
 II. Verfahren
 1. Zuständigkeit
@@ -3070,31 +3141,32 @@ Massnahmen
 
 Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die
 sichernden Massnahmen nach den Artikeln 162–165 und 170 des
-Schuldbetreibungs- und Konkursgesetzes40 anordnen.
+Bundesgesetzes vom 11. April 188942 über Schuldbetreibung- und
+Konkurs anordnen.
+Art. 169
 
 3. Veröffentlichung
 
 1 Die Entscheidung über die Anerkennung des ausländischen Kon-
 
-Art. 169
 kursdekrets wird veröffentlicht.
 2 Diese Entscheidung wird dem Betreibungsamt, dem Konkursamt,
 
 dem Grundbuchamt und dem Handelsregister am Ort des Vermögens
-sowie gegebenenfalls dem eidgenössischen Institut für geistiges
-39
-40
+41
+42
+
+48
 
 SR 281.1
 SR 281.1
-
-47
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
-Eigentum41 mitgeteilt. Das Gleiche gilt für den Abschluss und die
+sowie gegebenenfalls dem eidgenössischen Institut für geistiges
+Eigentum43 mitgeteilt. Das Gleiche gilt für den Abschluss und die
 Einstellung des Konkursverfahrens sowie für den Widerruf des Konkurses.
 Art. 170
 III. Rechtsfolgen
@@ -3114,8 +3186,9 @@ schuss gebildet.
 Art. 171
 2. Anfechtungsklage
 
-Die Anfechtungsklage untersteht den Artikeln 285–292 des Schuldbetreibungs- und Konkursgesetzes42. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten
-Konkursgläubiger erhoben werden.
+Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11. April 188944 über Schuldbetreibung- und Konkurs.
+Sie kann auch durch die ausländische Konkursverwaltung oder durch
+einen dazu berechtigten Konkursgläubiger erhoben werden.
 
 3. Kollokationsplan
 
@@ -3125,25 +3198,22 @@ Art. 172
 a.
 
 die pfandversicherten Forderungen nach Artikel 219 des
-Schuldbetreibungs- und Konkursgesetzes43, und
+Bundesgesetzes vom 11. April 188945 über Schuldbetreibung- und Konkurs, und
 
-b.44 die nicht pfandgesicherten, aber privilegierten Forderungen
+b.46 die nicht pfandgesicherten, aber privilegierten Forderungen
 von Gläubigern mit Wohnsitz in der Schweiz.
-2 Zur Kollokationsklage nach Artikel 250 des Bundesgesetzes über
+2 Zur Kollokationsklage nach Artikel 250 des Bundesgesetzes vom
 
-Schuldbetreibung und Konkurs sind nur Gläubiger nach Absatz 1
-berechtigt.
+11. April 1889 über Schuldbetreibung und Konkurs sind nur Gläubiger nach Absatz 1 berechtigt.
 3 Ist ein Gläubiger in einem ausländischen Verfahren, das mit dem
 
 Konkurs in Zusammenhang steht, teilweise befriedigt worden, so ist
 dieser Teil nach Abzug der ihm entstandenen Kosten im schweizerischen Verfahren auf die Konkursdividende anzurechnen.
 
-41
-42
 43
 44
-
-48
+45
+46
 
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 SR 281.1
@@ -3151,14 +3221,17 @@ SR 281.1
 Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
+49
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 173
 4. Verteilung
 a. Anerkennung
-des ausländischen Kollokationsplanes
+des ausländischen
+Kollokationsplanes
 
 1 Bleibt
 
@@ -3173,14 +3246,12 @@ ausländische Kollokationsplan anerkannt worden ist.
 schweizerische Gericht zuständig, welches das ausländische Konkursdekret anerkannt hat. Es überprüft insbesondere, ob die Forderungen von Gläubigern mit Wohnsitz in der Schweiz im ausländischen Kollokationsplan angemessen berücksichtigt worden sind.
 Diese Gläubiger werden angehört.
 Art. 174
-b. Nichtanerkennung des ausländischen
-Kollokationsplanes
-
 1 Wird der ausländische Kollokationsplan nicht anerkannt, so ist ein
-
-Überschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der
-Schweiz gemäss Artikel 219 Absatz 4 des Bundesgesetzes über
-Schuldbetreibung und Konkurs45 zu verteilen.46
+b. Nichtanerkennung des ausÜberschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der
+ländischen
+KollokationsSchweiz gemäss Artikel 219 Absatz 4 des Bundesgesetzes vom
+planes
+11. April 188947 über Schuldbetreibung und Konkurs zu verteilen.48
 2 Das Gleiche gilt, wenn der Kollokationsplan nicht innert der vom
 
 Richter angesetzten Frist zur Anerkennung vorgelegt wird.
@@ -3200,8 +3271,10 @@ Art. 176
 I. Geltungsbereich. Sitz des
 Schiedsgerichts
 
-45
-46
+47
+48
+
+50
 
 1 Die Bestimmungen dieses Kapitels gelten für Schiedsgerichte mit
 
@@ -3212,11 +3285,9 @@ SR 281.1
 Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
-49
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 2 Die Bestimmungen dieses Kapitels gelten nicht, wenn die Parteien
 
@@ -3271,11 +3342,11 @@ betraut, so muss er diesem Begehren stattgeben, es sei denn, eine
 summarische Prüfung ergebe, dass zwischen den Parteien keine
 Schiedsvereinbarung besteht.
 
-50
+51
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 180
 2. Ablehnung
@@ -3330,14 +3401,15 @@ Art. 183
 und sichernde
 Massnahmen
 
+52
+
 1 Haben die Parteien nichts anderes vereinbart, so kann das Schieds-
 
 gericht auf Antrag einer Partei vorsorgliche oder sichernde Massnahmen anordnen.
-51
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 2 Unterzieht sich der Betroffene nicht freiwillig der angeordneten
 
@@ -3401,14 +3473,13 @@ Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilent
 1 Der Entscheid ergeht nach dem Verfahren und in der Form, welche
 
 Art. 189
-
-52
-
 die Parteien vereinbart haben.
+
+53
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 2 Fehlt eine solche Vereinbarung, so wird er mit Stimmenmehrheit
 
@@ -3449,42 +3520,40 @@ wenn der Entscheid mit dem Ordre public unvereinbar ist.
 
 genannten Gründen angefochten werden; die Beschwerdefrist
 beginnt mit der Zustellung des Vorentscheides.
-Art. 191
+Art. 19149
 2. Beschwerdeinstanz
 
-1 Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht.
+Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht.
+Das Verfahren richtet sich nach Artikel 77 des Bundesgerichtsgesetzes vom 17. Juni 200550.
 
-Das Verfahren richtet sich nach den Bestimmungen des Bundesrechtspflegegesetzes vom 16. Dezember 194347 betreffend staatsrechtliche Beschwerde.
-2 Die Parteien können vereinbaren, dass anstelle des Bundesgerichtes
-
-der Richter am Sitz des Schiedsgerichtes entscheidet; dessen Entscheid ist endgültig. Die Kantone bezeichnen hierfür eine einzige
-Instanz.
-Art. 192
 X. Verzicht auf
 Rechtsmittel
 
-47
-
 1 Hat keine der Parteien Wohnsitz, gewöhnlichen Aufenthalt oder
 
-eine Niederlassung in der Schweiz, so können sie durch eine ausdrückliche Erklärung in der Schiedsvereinbarung oder in einer späteren schriftlichen Übereinkunft die Anfechtung der Schiedsent-
-
-SR 173.110
-
-53
-
-291
-
-Internationales Privatrecht
-
-scheide vollständig ausschliessen; sie können auch nur einzelne
+Art. 192
+eine Niederlassung in der Schweiz, so können sie durch eine ausdrückliche Erklärung in der Schiedsvereinbarung oder in einer späteren schriftlichen Übereinkunft die Anfechtung der Schiedsentscheide vollständig ausschliessen; sie können auch nur einzelne
 Anfechtungsgründe gemäss Artikel 190 Absatz 2 ausschliessen.
 2 Haben
 
 die Parteien eine Anfechtung der Entscheide vollständig
 ausgeschlossen und sollen die Entscheide in der Schweiz vollstreckt
+
+49
+50
+
+54
+
+Fassung gemäss Anhang Ziff. 8 des Bundesgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.110).
+SR 173.110
+
+291
+
+Bundesgesetz
+
 werden, so gilt das New Yorker Übereinkommen vom 10. Juni
-195848 über die Anerkennung und Vollstreckung ausländischer
+195851 über die Anerkennung und Vollstreckung ausländischer
 Schiedssprüche sinngemäss.
 Art. 193
 XI. Vollstreckbarkeitsbescheinigung
@@ -3501,9 +3570,10 @@ Schiedsspruch nach den Bestimmungen dieses Gesetzes ergangen
 ist; eine solche Bescheinigung ist der gerichtlichen Hinterlegung
 gleichwertig.
 Art. 194
-XII. Ausländische Schiedssprüche
+XII. Ausländische
+Schiedssprüche
 
-Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 195849 über
+Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 195852 über
 die Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 
 13. Kapitel: Schlussbestimmungen
@@ -3512,18 +3582,6 @@ Aufhebung und Änderung des geltenden Bundesrechts
 Art. 195
 Die Aufhebung und Änderung des geltenden Bundesrechts stehen im
 Anhang; dieser ist Bestandteil des Gesetzes.
-
-48
-49
-
-54
-
-SR 0.277.12
-SR 0.277.12
-
-291
-
-Bundesgesetz
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 196
@@ -3536,6 +3594,18 @@ gen, die vor Inkrafttreten dieses Gesetzes entstanden und abgeschlossen sind, be
 
 gen, die vor Inkrafttreten dieses Gesetzes entstanden, aber auf Dauer
 angelegt sind, beurteilen sich nach bisherigem Recht. Mit dem
+51
+52
+
+SR 0.277.12
+SR 0.277.12
+
+55
+
+291
+
+Internationales Privatrecht
+
 Inkrafttreten dieses Gesetzes richtet sich die Wirkung nach neuem
 Recht.
 Art. 197
@@ -3570,20 +3640,14 @@ Für Begehren auf Anerkennung oder Vollstreckung ausländischer
 Entscheide, die beim Inkrafttreten dieses Gesetzes hängig sind, richten sich die Voraussetzungen der Anerkennung oder Vollstreckung
 nach diesem Gesetz.
 
-55
-
-291
-
-Internationales Privatrecht
-
 3. Abschnitt: Referendum und Inkrafttreten
 Art. 200
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198950
+Datum des Inkrafttretens: 1. Januar 198953
 
-50
+53
 
 56
 
@@ -3598,13 +3662,21 @@ Anhang
 Aufhebung und Änderung des geltenden Bundesrechts
 I. Aufhebung des geltenden Bundesrechts
 Es werden aufgehoben:
+
+54
+55
+56
+57
+58
+59
+
 a.
 
-das Bundesgesetz vom 25. Juni 189151 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
+das Bundesgesetz vom 25. Juni 189154 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
 
 b.
 
-Artikel 418b Absatz 2 des Obligationenrechts52;
+Artikel 418b Absatz 2 des Obligationenrechts55;
 
 c.
 
@@ -3612,37 +3684,22 @@ Artikel 14 der Schluss- und Übergangsbestimmungen zum Obligationenrecht;
 
 d.
 
-Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 195853;
+Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 195856;
 
 e.
 
-Artikel 30 des Bundesgesetzes vom 26. September 189054 betreffend den
+Artikel 30 des Bundesgesetzes vom 26. September 189057 betreffend den
 Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 
 f.
 
-Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 190055 betreffend die
+Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 190058 betreffend die
 gewerblichen Muster und Modelle;
 
 g.
 
-Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 197556 über den
+Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 197559 über den
 Schutz von Pflanzenzüchtungen.
-
-II. Änderung des geltenden Bundesrechts
-1. Bundesrechtspflegegesetz vom 16. Dezember 194357
-Art. 43 Randtitel und Abs. 1
-...
-Art. 43a
-...
-
-51
-52
-53
-54
-55
-56
-57
 
 [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1]
 SR 220
@@ -3652,7 +3709,6 @@ AS 1993 274 Art. 74]
 [BS 2 881; AS 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang Ziff. 9,
 1995 1784 5050 Anhang Ziff. 3. AS 2002 1456 Anhang Ziff. 1]
 SR 232.16
-SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 57
 
@@ -3660,6 +3716,12 @@ SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Internationales Privatrecht
 
+II. Änderung des geltenden Bundesrechts
+1. Bundesrechtspflegegesetz vom 16. Dezember 194360
+Art. 43 Randtitel und Abs. 1
+...
+Art. 43a
+...
 Art. 48 Abs. 1bis
 ...
 Art. 49
@@ -3668,30 +3730,56 @@ Art. 50 Abs. 1bis
 ...
 Art. 55 Abs. 1 Bst. c
 ...
-Art. 60 Abs. 1 Bst. c58
+Art. 60 Abs. 1 Bst. c
 ...
-Art. 61 Abs. 159
+Art. 61 Abs. 1
 ...
+
+60
+
+58
+
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
+Ziff. II, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75
+Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508
+Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6
+2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang
+Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang
+Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35
+1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543
+Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
+Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
+
+Bundesgesetz
+
+291
+
 Art. 68 Abs. 1 und 1bis
 ...
 Art. 85 Bst. c
 ...
 
-2. Bundesgesetz vom 25. Juni 195460 betreffend die Erfindungspatente
+2. Bundesgesetz vom 25. Juni 195461 betreffend die Erfindungspatente
 Art. 75 Abs. 1 Bst. b
 ...
 
-3. Bundeszivilprozess vom 4. Dezember 194761
+3. Bundeszivilprozess vom 4. Dezember 194762
 Art. 2 Abs. 2
 ...
-58
-59
-60
+
 61
+62
 
-58
-
-Dieser Art. ist heute aufgehoben.
-Dieser Art. ist heute aufgehoben.
 SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+
+59
+
+291
+
+60
+
+Internationales Privatrecht
