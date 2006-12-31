@@ -4,15 +4,15 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/122"
 title: "Ordonnance du DFJP du 14 mars 2001 relative à l'exploitation des centres d'enregistrement"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20040401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 142.311.23
 Ordonnance du DFJP
 relative à l’exploitation des centres d’enregistrement
-du 14 mars 2001 (Etat le 6 avril 2004)
+du 14 mars 2001 (Etat le 27 décembre 2006)
 
 Le Département fédéral de justice et police,
 vu l’art. 26, al. 3, de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -25,8 +25,9 @@ Champ d’application
 
 transit et aux logements de secours gérés par la Confédération (logements de la
 Confédération).
-2 L’Office fédéral des réfugiés (office) précise, dans un règlement interne, les mesures d’organisation liées à l’exploitation des logements de la Confédération.
+2 L’Office fédéral des migrations2 (office) précise, dans un règlement interne, les
 
+mesures d’organisation liées à l’exploitation des logements de la Confédération.
 Art. 2
 
 Heures d’ouverture
@@ -59,12 +60,13 @@ sonnes du même sexe.
 3 L’office verse au dossier de l’intéressé les documents de voyage et les pièces
 
 d’identité saisis.
-4 La consommation d’alcool est interdite dans les logements de la Confédération.
-
 RO 2001 891
 RS 142.31
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 1
+2
 
 1
 
@@ -72,6 +74,7 @@ RS 142.31
 
 Droit de cité. Etablissement. Séjour
 
+4 La consommation d’alcool est interdite dans les logements de la Confédération.
 5 Les objets saisis sont restitués à leur propriétaire à son départ, à l’exception des
 
 armes interdites, lesquelles sont remises à la police. S’agissant des denrées alimentaires, elles peuvent être remises pour être consommées à l’extérieur.
@@ -119,20 +122,20 @@ le week-end, du vendredi à 9 heures au dimanche à 19 heures.
 3 Ces dispositions s’appliquent également aux jours fériés, à partir de 9 heures la
 
 veille.
-4 ...2
-5 L’office est habilité à édicter, par un règlement interne, d’autres prescriptions ap-
+4 ...3
+5 L’office est habilité à édicter, par un règlement interne, d’autres prescriptions
 
-plicables aux sorties.
+applicables aux sorties.
+
+3
 
 2
 
-2
-
-Abrogé par le ch. I de l'O du DFJP du 24 mars 2004 (RO 2004 1655).
+Abrogé par le ch. I de l’O du DFJP du 24 mars 2004 (RO 2004 1655).
 
 Exploitation des centres d'enregistrement
 
-Art. 8a3
+Art. 8a4
 
 142.311.23
 
@@ -164,22 +167,18 @@ requérants d’asile et des personnes à protéger.
 4 Si le refus de l’autorisation de sortie porte sur plus d’un jour ou s’il intervient plu-
 
 sieurs fois de suite, l’autorité rend, à la demande expresse de l’intéressé, une décision susceptible de faire l’objet d’un recours.
-Art. 8b4
+Art. 8b5
 
 Exclusion du centre d’enregistrement
 
-1 Les requérants d’asile et les personnes à protéger qui, par leur comportement, met-
+1 Les requérants d’asile et les personnes à protéger qui, par leur comportement,
 
-tent en danger d’autres personnes dans le centre d’enregistrement, perturbent la
-tranquillité ou refusent d’obéir aux ordres du personnel, peuvent être exclus du centre d’enregistrement pour une durée maximale de 24 heures.
+mettent en danger d’autres personnes dans le centre d’enregistrement, perturbent la
+tranquillité ou refusent d’obéir aux ordres du personnel, peuvent être exclus du
+centre d’enregistrement pour une durée maximale de 24 heures.
 2 L’exclusion du centre d’enregistrement fait l’objet d’une décision.
 
-Art. 8c5
-
-Recours contre des mesures
-
-Le Département fédéral de justice et police statue sur les recours formés contre les
-mesures visées aux art. 8a et 8b.
+Art. 8c6
 Art. 9
 
 Contacts
@@ -193,13 +192,14 @@ représentants légaux disponible dans les logements de la Confédération.
 
 transmis à leurs destinataires.
 
-3
 4
 5
+6
 
-Introduit par le ch. I de l'O du DFJP du 24 mars 2004 (RO 2004 1655).
-Introduit par le ch. I de l'O du DFJP du 24 mars 2004 (RO 2004 1655).
-Introduit par le ch. I de l'O du DFJP du 24 mars 2004 (RO 2004 1655).
+Introduit par le ch. I de l’O du DFJP du 24 mars 2004 (RO 2004 1655).
+Introduit par le ch. I de l’O du DFJP du 24 mars 2004 (RO 2004 1655).
+Introduit par le ch. I de l’O du DFJP du 24 mars 2004 (RO 2004 1655). Abrogé par le
+ch. I de l'O du DFJP du 13 déc. 2006 (RO 2006 5609).
 
 3
 
