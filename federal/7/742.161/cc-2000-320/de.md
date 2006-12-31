@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/320"
 title: "Verordnung vom 28. Juni 2000 über die Meldung und die Untersuchung von Unfällen und schweren Vorfällen beim Betrieb öffentlicher Verkehrsmittel (Unfalluntersuchungsverordnung, VUU)"
 short: "VUU"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/320/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-320-20001001-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/320/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-320-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,11 +18,11 @@ von Unfällen und schweren Vorfällen beim Betrieb
 742.161
 
 (Unfalluntersuchungsverordnung, VUU)
-vom 28. Juni 2000 (Stand am 29. August 2000)
+vom 28. Juni 2000 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 15, 95 und 97 des Eisenbahngesetzes vom 20. Dezember
-19571 (EBG),
+gestützt auf die Artikel 15, 95 und 97 des Eisenbahngesetzes
+vom 20. Dezember 19571 (EBG),
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -100,7 +100,8 @@ einen grossen Sachschaden oder einen Störfall im Sinne der Störfallverordnung 
 
 f.
 
-Schwerer Vorfall: Ereignis, das beinahe zu einem Unfall geführt hätte, wobei der Eintritt dieses Ereignisses nicht durch die allfällig dafür vorgesehenen automatischen Sicherheitsvorkehrungen verhindert worden wäre;
+Schwerer Vorfall: Ereignis, das beinahe zu einem Unfall geführt hätte,
+wobei der Eintritt dieses Ereignisses nicht durch die allfällig dafür vorgesehenen automatischen Sicherheitsvorkehrungen verhindert worden wäre;
 
 g.
 
@@ -119,19 +120,9 @@ Unfalluntersuchungsstelle
 1 Die Unfalluntersuchungsstelle wird von einer hauptamtlichen Leiterin oder einem
 
 hauptamtlichen Leiter geführt. Ihr gehören zudem haupt- oder nebenamtliche Untersuchungsleiterinnen und Untersuchungsleiter an.
-2
+2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-Das Eidgenössische Departement
-Kommunikation (Departement) ernennt:
-
-für
-
-Umwelt,
-
-Verkehr,
-
-Energie
-
+tion (Departement) ernennt:
 a.
 
 die Leiterin oder den Leiter der Unfalluntersuchungsstelle;
@@ -139,8 +130,6 @@ die Leiterin oder den Leiter der Unfalluntersuchungsstelle;
 b.
 
 die hauptamtlichen Untersuchungsleiterinnen und Untersuchungsleiter.
-
-und
 
 3 Die Leiterin oder der Leiter der Unfalluntersuchungsstelle ernennt:
 
@@ -176,9 +165,9 @@ Art. 5
 
 Meldestelle
 
-1 Die Unfalluntersuchungsstelle und das Bundesamt für Verkehr (Bundesamt) führen
+1 Die Unfalluntersuchungsstelle und das Bundesamt für Verkehr (Bundesamt) füh-
 
-eine gemeinsame Meldestelle, der die Ereignisse nach Artikel 7 zu melden sind.
+ren eine gemeinsame Meldestelle, der die Ereignisse nach Artikel 7 zu melden sind.
 2 Die Meldestelle muss jederzeit erreichbar sein.
 
 3. Kapitel: Meldeverfahren
@@ -239,8 +228,7 @@ Schriftliche Meldung an das Bundesamt
 
 a.
 
-Unfälle, schwere Vorfälle, Ereignisse mit leichten Verletzungen, wesentliche
-Störungen und Gefahrgutereignisse;
+Unfälle, schwere Vorfälle, Ereignisse mit leichten Verletzungen, wesentliche Störungen und Gefahrgutereignisse;
 
 3
 
@@ -250,13 +238,12 @@ Eisenbahnen
 
 b.
 
-grössere Explosionen und Brände von Fahrzeugen sowie der Sicherheit
-dienenden Betriebsanlagen;
+grössere Explosionen und Brände von Fahrzeugen sowie der Sicherheit dienenden Betriebsanlagen;
 
 c.
 
-aussergewöhnliche Ereignisse, die auf ein technisches Versagen von
-sicherheitsrelevanten Bauteilen, Sicherheitseinrichtungen oder auf mangeloder fehlerhafte Sicherheitsmassnahmen zurückzuführen sind;
+aussergewöhnliche Ereignisse, die auf ein technisches Versagen von sicherheitsrelevanten Bauteilen, Sicherheitseinrichtungen oder auf mangel- oder
+fehlerhafte Sicherheitsmassnahmen zurückzuführen sind;
 
 d.
 
@@ -289,8 +276,8 @@ von den Seilbahn- und den Standseilbahnunternehmungen:
 Ein- und Ausfahren sowie von Bremsen und Klemmvorrichtungen.
 
 3 Die schriftliche Meldung hat nach den Vorgaben des Bundesamtes innerhalb von
-30 Tagen nach dem Ereignis zu erfolgen.
 
+30 Tagen nach dem Ereignis zu erfolgen.
 Art. 10
 
 Halbjährliche Meldungen
@@ -306,8 +293,8 @@ Folge haben;
 
 b.
 
-von den Eisenbahnunternehmungen Entgleisungen und Zusammenstösse,
-die sich im Rangierdienst ereignet haben.
+von den Eisenbahnunternehmungen Entgleisungen und Zusammenstösse, die
+sich im Rangierdienst ereignet haben.
 
 Unfalluntersuchungsverordnung
 
@@ -364,11 +351,9 @@ Einleitung
 1 Die Unfalluntersuchungsstelle entscheidet, ob eine Unfalluntersuchung einzuleiten
 
 ist.
-2
+2 Sie bestimmt die für die Untersuchungsleitung verantwortliche Person und ent-
 
-Sie bestimmt die für die Untersuchungsleitung verantwortliche Person und
-entscheidet über den Beizug von Sachverständigen.
-
+scheidet über den Beizug von Sachverständigen.
 4
 5
 
@@ -378,7 +363,6 @@ SR 235.1
 5
 
 742.161
-
 Art. 16
 
 Eisenbahnen
@@ -392,7 +376,8 @@ sowie der Sachverständigen von der nächstgelegenen und erreichbaren Station bi
 zur Unfallstelle zu organisieren.
 2 Sie hat der Unfalluntersuchungsstelle das für die Untersuchungshandlungen an der
 
-Unfallstelle unmittelbar notwendige Personal sowie die technischen Hilfsmittel unentgeltlich zur Verfügung zu stellen.
+Unfallstelle unmittelbar notwendige Personal sowie die technischen Hilfsmittel
+unentgeltlich zur Verfügung zu stellen.
 Art. 17
 
 Koordination mit Strafverfolgungsbehörden
@@ -400,9 +385,9 @@ Koordination mit Strafverfolgungsbehörden
 1 Die Strafverfolgungsbehörden und die Unfalluntersuchungsstelle koordinieren ihre
 
 Tätigkeiten.
-2 Sind keine Strafverfolgungsbehörden beteiligt, so entscheidet die Unfalluntersu-
+2 Sind
 
-chungsstelle allein.
+keine Strafverfolgungsbehörden beteiligt, so entscheidet die Unfalluntersuchungsstelle allein.
 Art. 18
 
 Sicherungsmassnahmen und Bewachungspflicht
@@ -410,36 +395,24 @@ Sicherungsmassnahmen und Bewachungspflicht
 1 Die notwendigen Sicherungs- und Rettungsarbeiten können ohne Einschränkungen
 
 vorgenommen werden.
-2 Die Verantwortlichen der betroffenen Unternehmungen, die Strafverfolgungsbe-
+2 Die
 
-hörden oder gegebenenfalls die Ortsbehörden sorgen dafür, dass ansonsten keine
+Verantwortlichen der betroffenen Unternehmungen, die Strafverfolgungsbehörden oder gegebenenfalls die Ortsbehörden sorgen dafür, dass ansonsten keine
 Veränderungen an der Unfallsituation vorgenommen werden.
+
 3 Tote dürfen nur mit dem Einverständnis der zuständigen Strafverfolgungsbehörde
 
 geborgen werden. Diese holt vorgängig die Zustimmung der Unfalluntersuchungsstelle ein. Die Zustimmung der Unfalluntersuchungsstelle ist in Fällen von offensichtlicher Selbsttötung nicht erforderlich.
-4
+4 Die vorgenommenen Veränderungen an der Unfallsituation sind zu dokumentieren.
+5 Daten,
 
-Die vorgenommenen
-dokumentieren.
-
-Veränderungen
-
-an
-
-der
-
-Unfallsituation
-
-sind
-
-zu
-
-5 Daten, Gespräche und Funktionszustände der Sicherungseinrichtungen, die der
-
+Gespräche und Funktionszustände der Sicherungseinrichtungen, die der
 Klärung der Ursachen und Umstände des Ereignisses dienen könnten, sind von den
 Verantwortlichen der beteiligten Unternehmungen zuhanden der Untersuchungsorgane unverzüglich zu sichern.
-6 Die zuständige Strafverfolgungsbehörde entscheidet über Art und Umfang der
 
+6 Die
+
+zuständige Strafverfolgungsbehörde entscheidet über Art und Umfang der
 Sicherungsmassnahmen und der Bewachung sowie über die Freigabe der Unfallstelle. Sie holt vorgängig die Zustimmung der Unfalluntersuchungsstelle ein.
 Art. 19
 
@@ -460,9 +433,11 @@ Zutritt zur Unfallstelle
 1 Die zuständige Strafverfolgungsbehörde entscheidet, wer Zutritt zur Unfallstelle
 
 hat. Sie holt vorgängig die Zustimmung der Unfalluntersuchungsstelle ein.
-2 Die Sicherungs- und Rettungsequipen sowie die Strafverfolgungsbehörden des
+2 Die
 
+Sicherungs- und Rettungsequipen sowie die Strafverfolgungsbehörden des
 Bundes, der Kantone und der Gemeinden haben ohne Einschränkung Zutritt.
+
 3 Den
 
 Vertretern des Bundesamtes sowie den bevollmächtigten Personen eines
@@ -473,23 +448,23 @@ Art. 21
 
 Untersuchungshandlungen
 
-1
+1 Die
 
-Die Unfalluntersuchungsstelle kann auf Untersuchungshandlungen verzichten,
+Unfalluntersuchungsstelle kann auf Untersuchungshandlungen verzichten,
 wenn diese in Bezug auf die zu erwartenden Ergebnisse einen unverhältnismässig
 hohen Aufwand verursachen würden.
+
 2 Sie kann zur Bearbeitung besonderer Fachfragen Aufträge erteilen.
 3 Zur Auswertung der Informationen von Aufzeichnungsgeräten können die Einrich-
 
 tungen der Herstellerfirmen, der Unternehmungen, der Strafverfolgungsbehörden
 des Bundes und der Kantone oder der ausländischen Unfalluntersuchungsbehörden
 verwendet werden.
-4 Das Bundesamt für Meteorologie und Klimatologie und das Eidgenössische
-Institut für Schnee und Lawinenforschung erstellen im Auftrag der
-Unfalluntersuchungsstelle einen Bericht über die Wetterlage und die
-Lawinensituation. Die Unfalluntersuchungsstelle hat diese Stellen unverzüglich zu
-beauftragen.
+4 Das Bundesamt für Meteorologie und Klimatologie und das Eidgenössische Insti-
+
+tut für Schnee und Lawinenforschung erstellen im Auftrag der Unfalluntersuchungsstelle einen Bericht über die Wetterlage und die Lawinensituation. Die Unfalluntersuchungsstelle hat diese Stellen unverzüglich zu beauftragen.
 5 Die Unternehmungen erstellen auf Anordnung der Unfalluntersuchungsstelle eine
+
 Niederschrift der auf Tonträgern gespeicherten Gespräche und drucken die in den
 Aufzeichnungsgeräten gespeicherten Daten aus. Die Unfalluntersuchungsstelle kann
 soweit möglich auch die Datenträger verlangen. Die Unternehmungen müssen die
@@ -506,18 +481,17 @@ Anträge auf Untersuchungshandlungen
 zuständigen Behörden des Bundes und der Kantone sowie weitere Personen, die ein
 besonderes rechtliches Interesse am Ausgang der Untersuchung glaubhaft machen,
 können Untersuchungshandlungen bei der Unfalluntersuchungsstelle beantragen.
-2
+2 Die Unfalluntersuchungsstelle kann Anträge auf Untersuchungshandlungen ableh-
 
-Die Unfalluntersuchungsstelle kann Anträge auf Untersuchungshandlungen
-ablehnen, wenn:
+nen, wenn:
 a.
 
 die Untersuchungshandlung voraussichtlich keinen wesentlichen Beitrag
 zum Erreichen des Untersuchungszwecks leistet;
+
 7
 
 742.161
-
 b.
 
 Eisenbahnen
@@ -530,17 +504,14 @@ einem Missverhältnis zum erwarteten Ergebnis steht.
 nach Absatz 2 Buchstabe b ablehnen würde, gleichwohl durchführen oder anordnen,
 wenn die Kosten dafür von der Antragstellerin oder vom Antragsteller übernommen
 werden.
-4 Der Entscheid der Unfalluntersuchungsstelle kann innerhalb von zehn Tagen seit
+4 ...6
 
-der Eröffnung mit Beschwerde bei der Rekurskommission UVEK angefochten
-werden.
 Art. 23
 
 Freigabe der Unfallgegenstände
 
 Über die Freigabe von Unfallgegenständen oder deren Bestandteilen entscheidet die
-zuständige Strafverfolgungsbehörde. Sie holt vorgängig die Zustimmung der
-Unfalluntersuchungsstelle ein.
+zuständige Strafverfolgungsbehörde. Sie holt vorgängig die Zustimmung der Unfalluntersuchungsstelle ein.
 Art. 24
 
 Zwischenbericht
@@ -556,18 +527,13 @@ Untersuchungsbericht und Sicherheitsempfehlungen
 1 Die Unfalluntersuchungsstelle fasst die Ergebnisse der Untersuchung in einem
 
 schriftlichen Bericht zusammen.
-2 Der Untersuchungsbericht gibt Auskunft über die beteiligten Personen und
-Unternehmungen, die beteiligten Verkehrsmittel und Verkehrsinfrastrukturen, den
-Ereignishergang, das Ausmass der Personen- und Sachschäden, die Ergebnisse der
-Untersuchungshandlungen, der Gutachten und der Ursachenanalyse.
-3 Er
+2 Der Untersuchungsbericht gibt Auskunft über die beteiligten Personen und Unter-
 
-wird an die von der Untersuchung direkt Betroffenen und an ihr direkt
-Beteiligten, an das Bundesamt sowie an Personen und Stellen versandt, die ein
-schutzwürdiges Interesse am Ergebnis der Untersuchung glaubhaft machen. Die
-Berechtigung zur Einsichtnahme in den Bericht richtet sich während laufenden
-Ermittlungen der Strafverfolgungsbehörden nach Artikel 32 Absatz 2.
+nehmungen, die beteiligten Verkehrsmittel und Verkehrsinfrastrukturen, den Ereignishergang, das Ausmass der Personen- und Sachschäden, die Ergebnisse der Untersuchungshandlungen, der Gutachten und der Ursachenanalyse.
+3 Er wird an die von der Untersuchung direkt Betroffenen und an ihr direkt Beteilig-
 
+ten, an das Bundesamt sowie an Personen und Stellen versandt, die ein schutzwürdiges Interesse am Ergebnis der Untersuchung glaubhaft machen. Die Berechtigung zur Einsichtnahme in den Bericht richtet sich während laufenden Ermittlungen
+der Strafverfolgungsbehörden nach Artikel 32 Absatz 2.
 4 Der Untersuchungsbericht stellt keine Verfügung dar.
 5 Die Unfalluntersuchungsstelle richtet nötigenfalls Sicherheitsempfehlungen an das
 
@@ -578,19 +544,25 @@ Abschluss ohne Untersuchungsbericht
 
 Die Unfalluntersuchungsstelle kann die Untersuchung ohne Untersuchungsbericht
 einstellen oder abschliessen, wenn aufgrund der ersten Untersuchungshandlungen
-feststeht, dass weitere Untersuchungshandlungen keine zweckdienlichen Erkenntnisse erbringen. Dieser Entscheid ist in einem Kurzprotokoll zu begründen.
+6
+
 8
+
+Aufgehoben durch Ziff. II 68 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
 
 Unfalluntersuchungsverordnung
 
-Art. 27
-
 742.161
+
+feststeht, dass weitere Untersuchungshandlungen keine zweckdienlichen Erkenntnisse erbringen. Dieser Entscheid ist in einem Kurzprotokoll zu begründen.
+Art. 27
 
 Fristen
 
 1 Die Untersuchung ist innerhalb von zwölf Monaten abzuschliessen.
 2 Kann diese Frist nicht eingehalten werden, so meldet die Untersuchungsleitung
+
 dies der Unfalluntersuchungsstelle und begründet die Verzögerung. Die Unfalluntersuchungsstelle setzt eine angemessene Nachfrist.
 
 3. Abschnitt: Besondere Verfahrensbestimmungen
@@ -613,8 +585,7 @@ verwandt oder verschwägert oder durch Ehe, Verlobung oder Kindesannahme verbund
 
 c.
 
-bei einer betroffenen Unternehmung angestellt, Mitglied von deren
-Leitungsorganen oder mit deren Rechnungsprüfung betraut sind;
+bei einer betroffenen Unternehmung angestellt, Mitglied von deren Leitungsorganen oder mit deren Rechnungsprüfung betraut sind;
 
 d.
 
@@ -628,9 +599,8 @@ aus anderen Gründen in der Sache befangen erscheinen.
 
 2 Sie haben der Leiterin oder dem Leiter der Unfalluntersuchungsstelle zu melden,
 
-wenn sie an einer betroffenen Unternehmung beteiligt sind, zum Beispiel als
-Aktionär oder Genossenschafter.
-3 Ist der Ausstand streitig, so entscheidet die Rekurskommission UVEK.
+wenn sie an einer betroffenen Unternehmung beteiligt sind, zum Beispiel als Aktionär oder Genossenschafter.
+3 ...7
 
 Art. 29
 
@@ -638,16 +608,14 @@ Zeuginnen und Zeugen, Auskunftspersonen
 
 1 Zeuginnen und Zeugen sind vor der Einvernahme über das Zeugnisverweigerungs-
 
-recht nach dem Bundesstrafrechtspflegegesetz vom 15. Juni 19346 sowie über die
+recht nach dem Bundesstrafrechtspflegegesetz vom 15. Juni 19348 sowie über die
 strafrechtlichen Folgen eines falschen Zeugnisses zu belehren.
-2 Personen, von denen vermutet werden kann, dass sie an der Auslösung eines
+7
 
-Ereignisses unmittelbar beteiligt gewesen sind, dürfen nicht als Zeuginnen oder
-Zeugen, sondern nur als Auskunftspersonen einvernommen werden; sie sind auf ihr
-Aussageverweigerungsrecht aufmerksam zu machen.
+8
 
-6
-
+Aufgehoben durch Ziff. II 68 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
 SR 312.0
 
 9
@@ -656,9 +624,14 @@ SR 312.0
 
 Eisenbahnen
 
-3 Vorbehalten bleiben die Bestimmungen des Beamtengesetzes vom 30. Juni 19277
+2 Personen, von denen vermutet werden kann, dass sie an der Auslösung eines
 
-und des Verantwortlichkeitsgesetzes vom 14. März 19588.
+Ereignisses unmittelbar beteiligt gewesen sind, dürfen nicht als Zeuginnen oder
+Zeugen, sondern nur als Auskunftspersonen einvernommen werden; sie sind auf ihr
+Aussageverweigerungsrecht aufmerksam zu machen.
+3 Vorbehalten bleiben die Bestimmungen des Beamtengesetzes vom 30. Juni 19279
+
+und des Verantwortlichkeitsgesetzes vom 14. März 195810.
 Art. 30
 
 Einvernahmeprotokoll
@@ -687,37 +660,27 @@ Aktennotiz
 
 Untersuchung der Unfallgegenstände, der Augenschein, Massnahmen zur
 Rekonstruktion des Ereignisherganges, Informationsgespräche und ähnliche Untersuchungshandlungen werden in einer Aktennotiz festgehalten.
-2 Die Aktennotiz ist mit dem Datum ihrer Erstellung zu versehen und von der
 
-Untersuchungsleitung oder von der beauftragten Person zu unterzeichnen.
+2 Die Aktennotiz ist mit dem Datum ihrer Erstellung zu versehen und von der Unter-
+
+suchungsleitung oder von der beauftragten Person zu unterzeichnen.
 Art. 32
 
 Akteneinsicht
 
 1 Die vom Untersuchungsverfahren direkt Betroffenen, das Bundesamt, die kantona-
 
-len Strafverfolgungsbehörden, die Bundesanwaltschaft und bevollmächtigte
-Personen eines beteiligten fremden Staates können Akteneinsicht bei der
-Unfalluntersuchungsstelle verlangen. Andere Behörden des Bundes und der
-Kantone und andere Personen haben Akteneinsicht, wenn sie ein besonderes
-rechtliches Interesse am Ausgang der Untersuchung glaubhaft machen.
+len Strafverfolgungsbehörden, die Bundesanwaltschaft und bevollmächtigte Personen eines beteiligten fremden Staates können Akteneinsicht bei der Unfalluntersuchungsstelle verlangen. Andere Behörden des Bundes und der Kantone und andere
+Personen haben Akteneinsicht, wenn sie ein besonderes rechtliches Interesse am
+Ausgang der Untersuchung glaubhaft machen.
 2 Solange allfällige Strafverfahren nicht abgeschlossen sind, kann die Akteneinsicht
 
 nur über die zuständigen Untersuchungsbehörden oder Gerichte verlangt werden.
-3 Die Unfalluntersuchungsstelle darf die Akteneinsicht einschränken,
 
-verweigern
-
-oder aufschieben:
-a.
-
-7
-8
-
+9
 10
 
-wenn wesentliche öffentliche Interessen des Bundes, insbesondere die innere
-und äussere Sicherheit der Eidgenossenschaft, oder der Kantone die Geheimhaltung erfordern;
+10
 
 SR 172.221.10
 SR 170.32
@@ -725,6 +688,16 @@ SR 170.32
 Unfalluntersuchungsverordnung
 
 742.161
+
+3 Die
+
+Unfalluntersuchungsstelle darf die Akteneinsicht einschränken, verweigern
+oder aufschieben:
+a.
+
+wenn wesentliche öffentliche Interessen des Bundes, insbesondere die innere
+und äussere Sicherheit der Eidgenossenschaft, oder der Kantone die
+Geheimhaltung erfordern;
 
 b.
 
@@ -735,15 +708,10 @@ c.
 solange das Interesse der Unfalluntersuchung oder einer anderen mit dem
 Ereignis in Zusammenhang stehenden, noch nicht abgeschlossenen Untersuchung es erfordert.
 
-4
-
-Der Entscheid der Unfalluntersuchungsstelle über die Akteneinsicht kann
-innerhalb von zehn Tagen seit der Eröffnung mit Beschwerde bei der
-Rekurskommission UVEK angefochten werden.
+4 ...11
 5 Ist die Untersuchung abgeschlossen, stellt die Unfalluntersuchungsstelle die Akten
 
-auf Verlangen den zuständigen Untersuchungs-, Gerichts- und Verwaltungsbehörden für ihre mit dem Ereignis in Zusammenhang stehenden Verfahren zur
-Verfügung.
+auf Verlangen den zuständigen Untersuchungs-, Gerichts- und Verwaltungsbehörden für ihre mit dem Ereignis in Zusammenhang stehenden Verfahren zur Verfügung.
 Art. 33
 
 Auferlegung der Kosten
@@ -752,13 +720,13 @@ Auferlegung der Kosten
 
 nen auferlegt, die ein Ereignis vorsätzlich oder grobfahrlässig verursacht haben. Die
 Kosten können nur innerhalb eines Jahres seit Kenntnis des rechtskräftigen Urteils
-oder Entscheids eines Gerichtes oder einer Verwaltungsbehörde, mit dem der
-Vorsatz oder die Grobfahrlässigkeit festgestellt worden ist, mit Verfügung geltend
+oder Entscheids eines Gerichtes oder einer Verwaltungsbehörde, mit dem der Vorsatz oder die Grobfahrlässigkeit festgestellt worden ist, mit Verfügung geltend
 gemacht werden.
 2 Die durch spezielle Aufträge der Unfalluntersuchungsstelle entstandenen Kosten
 
 gelten als Untersuchungskosten.
 3 Kosten für polizeiliche Aufgaben im Zusammenhang mit einem Ereignis gelten
+
 nicht als Untersuchungskosten.
 4 Die Kosten der Untersuchungshandlungen, die nach Artikel 22 Absatz 3 durchge-
 
@@ -771,7 +739,18 @@ Sicherheitsempfehlungen
 
 Das Bundesamt unterrichtet die Unfalluntersuchungsstelle innerhalb von sechs
 Monaten nach Zustellung der Sicherheitsempfehlungen über die getroffenen Massnahmen oder über die Gründe, weshalb es auf Massnahmen verzichtet.
+
+11
+
+Aufgehoben durch Ziff. II 68 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
+
+11
+
+742.161
 Art. 35
+
+Eisenbahnen
 
 Wiederaufnahme der Untersuchung
 
@@ -779,35 +758,28 @@ Wiederaufnahme der Untersuchung
 
 neue wesentliche Tatsachen bekannt, so nimmt die Unfalluntersuchungsstelle von
 sich aus oder auf Antrag die Untersuchung wieder auf.
-2 Gegen die Ablehnung eines Antrags auf Wiederaufnahme kann innerhalb von
-
-30 Tagen Beschwerde bei der Rekurskommission UVEK erhoben werden; diese entscheidet endgültig.
-
-11
-
-742.161
-
-Eisenbahnen
+2 ...12
 
 4. Abschnitt: Veröffentlichung
 Art. 36
 
 Schlussberichte
 
-1
+1 Die
 
-Die Unfalluntersuchungsstelle erstellt aus dem Untersuchungsbericht einen
+Unfalluntersuchungsstelle erstellt aus dem Untersuchungsbericht einen
 Schlussbericht, welcher der Veröffentlichung dient. Im Schlussbericht werden ausschliesslich die Unternehmungen, Instandhaltungsbetriebe sowie die Herstellerfirmen der betroffenen Verkehrsmittel- und Infrastrukturbestandteile mit Namen
 genannt.
 
-2 Die Unfalluntersuchungsstelle veröffentlicht den Schlussbericht. Die Veröffentli-
+2 Die Unfalluntersuchungsstelle veröffentlicht den Schlussbericht. Die Veröffent-
 
-chung kann über elektronische Datenträger erfolgen.
-3 Eisenbahn-, Seilbahn- und Schifffahrtsunternehmungen, Instandhaltungsbetriebe
+lichung kann über elektronische Datenträger erfolgen.
+3 Eisenbahn-,
 
+Seilbahn- und Schifffahrtsunternehmungen, Instandhaltungsbetriebe
 sowie Organisationen, die sich mit Fragen der Verkehrssicherheit befassen, sowie
-die zuständigen Behörden des Bundes und der Kantone erhalten eine Mitteilung
-über neu veröffentlichte Schlussberichte.
+die zuständigen Behörden des Bundes und der Kantone erhalten eine Mitteilung über
+neu veröffentlichte Schlussberichte.
 Art. 37
 
 Ausländische Berichte
@@ -829,30 +801,34 @@ Art. 39
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und Änderung bisherigen Rechts ist im Anhang geregelt.
+
+12
+
+12
+
+Aufgehoben durch Ziff. II 68 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
+
+Unfalluntersuchungsverordnung
+
 Art. 40
+
+742.161
 
 Übergangsbestimmung
 
 Untersuchungen von Ereignissen, die sich vor dem 1. Oktober 2000 ereignet haben,
-werden nach der Verordnung vom 11. November 19259 betreffend das bei
-Gefährdungen oder Unfällen im Bahn- und Schiffsbetriebe zu beobachtenden
-Verfahren durchgeführt.
-
-9
-
-12
-
-[BS 7 111; AS 1976 46]
-
-Unfalluntersuchungsverordnung
-
+werden nach der Verordnung vom 11. November 192513 betreffend das bei Gefährdungen oder Unfällen im Bahn- und Schiffsbetriebe zu beobachtenden Verfahren
+durchgeführt.
 Art. 41
-
-742.161
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
+
+13
+
+[BS 7 111; AS 1976 46]
 
 13
 
@@ -865,59 +841,66 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 11. November 192510 betreffend das bei Gefährdung oder
+Die Verordnung vom 11. November 192514 betreffend das bei Gefährdung oder
 Unfällen im Bahn- und Schiffsbetrieb zu beobachtende Verfahren wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 1. Dezember 1999 11 über die Mitteilung kantonaler
+
+1. Verordnung vom 1. Dezember 199915 über die Mitteilung kantonaler
 Strafentscheide
 Art. 1 Ziff. 9 und 10
 ...
-2. Eisenbahnverordnung vom 23. November 1983 12
+
+2. Eisenbahnverordnung vom 23. November 198316
 Art. 9 Abs. 2
 ...
-Art. 15 Abs. 2
-...
-3. Seilbahnverordnung vom 10. März 1986 13
-Art. 9 Abs. 2
-...
-4. Schiffbauverordnung vom 14. März 1994 14
 Art. 15 Abs. 2
 ...
 
-10
-11
-12
-13
+3. Seilbahnverordnung vom 10. März 198617
+Art. 9 Abs. 2
+...
+
 14
+15
+16
+17
 
 14
 
 [BS 7 111; AS 1976 46]
-SR 312.3. Die hiernach aufgeführten Änderungen sind eingefügt in der genannten V.
+[AS 2000 2 2103 Anhang 2 Ziff. 1, 2001 3294 Ziff. II 2]
 SR 742.141.1. Die hiernach aufgeführten Änderungen sind eingefügt in der genannten V.
-SR 743.12. Die hiernach aufgeführte Änderung ist eingefügt in der genannten V.
-SR 747.201.7. Die hiernach aufgeführte Änderung ist eingefügt in der genannten V.
+[AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1994 1233 Art. 145, 1997 1008 Anhang Ziff. 6,
+1999 754 Anhang Ziff. 5, 2000 2103 Anhang Ziff. II 3. AS 2007 39 Art. 70 Bst. a]
 
 Unfalluntersuchungsverordnung
 
 742.161
 
-5. Verordnung vom 25. November 1998 15 über die Personenbeförderungskonzession
+4. Schiffbauverordnung vom 14. März 199418
+Art. 15 Abs. 2
+...
+
+5. Verordnung vom 25. November 199819 über die
+Personenbeförderungskonzession
 Art. 48 Abs. 3
 ...
-6. Verordnung vom 13. Dezember 1999 16 über die Änderung des
-Bundesratsbeschlusses betreffend die Inkraftsetzung der Änderung des
-Eisenbahngesetzes vom 20. März 1998:
+
+6. Verordnung vom 13. Dezember 199920 über die Änderung des
+Bundesratsbeschlusses betreffend die Inkraftsetzung der Änderung
+des Eisenbahngesetzes vom 20. März 1998:
 Ablauf der Referendumsfrist und Inkraftsetzung
 Abs. 2
 2 Es wird, mit Ausnahme von Artikel 15, auf den 1. Januar 1999 in Kraft gesetzt.
 
 Artikel 15 wird auf den 1. Oktober 2000 in Kraft gesetzt.
 
-15
-16
+18
+19
+20
 
+SR 747.201.7. Die hiernach aufgeführte Änderung ist eingefügt in der genannten V.
 SR 744.11. Die hiernach aufgeführte Änderung ist eingefügt in der genannten V.
 AS 2000 106
 

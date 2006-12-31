@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/320"
 title: "Ordinanza del 28 giugno 2000 sulla notifica e l'inchiesta relative a infortuni e incidenti gravi nell'esercizio dei mezzi pubblici di trasporto (Ordinanza concernente le inchieste sugli infortuni, OII)"
 short: "OII"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/320/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-320-20001001-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/320/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-320-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulla notifica e l’inchiesta relative a infortuni e incidenti
 gravi nell’esercizio dei mezzi pubblici di trasporto
 (Ordinanza concernente le inchieste sugli infortuni, OII)
-del 28 giugno 2000 (Stato 12 dicembre 2000)
+del 28 giugno 2000 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15, 95 e 97 della legge del 20 dicembre 19571 sulle ferrovie (Lferr),
@@ -69,7 +69,8 @@ ferita grave: lesione corporale di una persona il cui trattamento rende necessar
 
 c.
 
-ferita lieve: lesione corporale di una persona che rende necessarie cure mediche ambulatoriali;
+ferita lieve: lesione corporale di una persona che rende necessarie cure
+mediche ambulatoriali;
 
 RU 2000 2103
 1
@@ -137,22 +138,15 @@ b.
 gli specialisti disponibili in caso di necessità.
 
 4 Sotto il profilo amministrativo, l’Ufficio d’inchiesta è subordinato alla segreteria
-generale del Dipartimento.
 
+generale del Dipartimento.
 Art. 4
 
 Cooperazione internazionale
 
 L’Ufficio d’inchiesta segue l’evoluzione internazionale in materia di inchieste sugli
 infortuni e vi partecipa nei limiti delle sue possibilità.
-Art. 5
 
-Servizio di notifica
-
-1 L’Ufficio d’inchiesta e l’Ufficio federale dei trasporti (Ufficio federale) gestiscono un
-
-servizio di notifica comune al quale vanno notificati gli eventi in virtù dell’articolo 7.
-2 Il servizio di notifica deve essere raggiungibile in ogni momento.
 3
 
 2
@@ -161,7 +155,16 @@ RS 814.012
 
 Inchieste sugli infortuni
 
+Art. 5
+
 742.161
+
+Servizio di notifica
+
+1 L’Ufficio d’inchiesta e l’Ufficio federale dei trasporti (Ufficio federale) gestiscono
+
+un servizio di notifica comune al quale vanno notificati gli eventi in virtù dell’articolo 7.
+2 Il servizio di notifica deve essere raggiungibile in ogni momento.
 
 Capitolo 3: Procedura di notifica
 Art. 6
@@ -172,7 +175,9 @@ Servizi soggetti all’obbligo di notifica
 
 impresa designa i servizi tenuti a notificare gli eventi che si verificano
 nell’esercizio.
+
 2 Le imprese ferroviarie che utilizzano l’infrastruttura di un’altra impresa notificano
+
 gli eventi secondo l’articolo 7 al gestore dell’infrastruttura interessata. Quest’ultimo
 deve trasmettere immediatamente le notifiche al servizio di notifica.
 3 La notifica deve precisare se le autorità preposte al procedimento penale sono state
@@ -211,8 +216,8 @@ Trasmissione della notifica
 
 federale gli eventi che gli sono notificati immediatamente.
 2 In caso di presunzione fondata di violazione di una legge amministrativa, l’Ufficio
-d’inchiesta avvisa le autorità competenti preposte al procedimento penale.
 
+d’inchiesta avvisa le autorità competenti preposte al procedimento penale.
 Art. 9
 
 Notifica scritta all’Ufficio federale
@@ -221,8 +226,13 @@ Notifica scritta all’Ufficio federale
 
 a.
 
-gli infortuni, gli incidenti gravi, gli eventi che comportano ferite lievi, le
-perturbazioni importanti e gli eventi concernenti merci pericolose;
+gli infortuni, gli incidenti gravi, gli eventi che comportano ferite lievi, le perturbazioni importanti e gli eventi concernenti merci pericolose;
+
+3
+
+742.161
+
+Ferrovie
 
 b.
 
@@ -238,15 +248,9 @@ d.
 
 gli eventi imputabili a sabotaggio.
 
-3
-
-742.161
-
-Ferrovie
-
 2 Indipendentemente dal capoverso 1, i seguenti eventi devono essere notificati per
-scritto all’Ufficio federale:
 
+scritto all’Ufficio federale:
 a.
 
 da parte delle imprese ferroviarie:
@@ -271,13 +275,17 @@ da parte delle imprese funiviarie (incluse le imprese di funicolari):
 5. il mancato funzionamento di impianti di accelerazione e di decelerazione al momento dell’entrata e dell’uscita del veicolo, nonché di freni
 e di dispositivi di bloccaggio.
 
-3 La notifica scritta deve aver luogo entro 30 giorni dall’evento, secondo le indicazioni dell’Ufficio federale.
+3 La notifica scritta deve aver luogo entro 30 giorni dall’evento, secondo le indica-
 
+zioni dell’Ufficio federale.
 Art. 10
 
 Notifiche semestrali
 
 Soltanto ogni sei mesi gli eventi seguenti devono essere notificati all’Ufficio federale, secondo le sue indicazioni:
+
+4
+
 a.
 
 da parte di tutte le imprese: i suicidi e i tentativi manifesti di suicidio, per
@@ -288,7 +296,11 @@ b.
 da parte delle imprese ferroviarie: i deragliamenti e le collisioni avvenuti nel
 servizio di manovra.
 
+Inchieste sugli infortuni
+
 Art. 11
+
+742.161
 
 Notifica di incidenti rilevanti
 
@@ -298,21 +310,10 @@ Art. 12
 
 Notifica di eventi a uffici d’inchiesta esteri
 
-1 L’Ufficio d’inchiesta notifica infortuni e incidenti gravi avvenuti sul territorio na-
+1 L’Ufficio d’inchiesta notifica infortuni e incidenti gravi avvenuti sul territorio
 
-zionale svizzero, nei quali sono coinvolte imprese estere, all’autorità competente
+nazionale svizzero, nei quali sono coinvolte imprese estere, all’autorità competente
 dello Stato di provenienza dell’impresa interessata.
-
-4
-
-4
-
-RS 814.012
-
-Inchieste sugli infortuni
-
-742.161
-
 2 La notifica non deve comportare dati personali degni di particolare protezione ai
 
 sensi dell’articolo 3 della legge federale del 19 giugno 19925 sulla protezione dei
@@ -328,6 +329,7 @@ Competenza
 
 mente all’articolo 7.
 2 Su domanda di altre autorità o degli interessati, l’Ufficio d’inchiesta può indagare
+
 anche su eventi che devono essere notificati conformemente agli articoli 9 e 10 lettera b.
 3 La valutazione penale e civile dei risultati dell’inchiesta rimane di competenza
 
@@ -346,30 +348,32 @@ Art. 15
 Apertura dell’inchiesta
 
 1 L’Ufficio d’inchiesta decide se deve essere aperta un’inchiesta.
-2 Designa la persona responsabile dell’inchiesta e decide in merito alla consulta-
+2 Designa la persona responsabile dell’inchiesta e decide in merito alla consultazione
+di periti.
 
-zione di periti.
-Art. 16
-
-Compiti del gestore dell’infrastruttura
-
-1 Se necessario e nella misura delle sue possibilità, il gestore dell’infrastruttura deve
-
-organizzare il trasporto dei membri dell’Ufficio d’inchiesta e dei periti dalla più vicina stazione raggiungibile al luogo dell’infortunio.
-2 Deve fornire i mezzi tecnici e il personale immediatamente necessario all’inchiesta
-sul luogo dell’infortunio e metterli a disposizione gratuitamente dell’Ufficio d’inchiesta.
-
+4
 5
 
+RS 814.012
 RS 235.1
 
 5
 
 742.161
-
-Art. 17
+Art. 16
 
 Ferrovie
+
+Compiti del gestore dell’infrastruttura
+
+1 Se necessario e nella misura delle sue possibilità, il gestore dell’infrastruttura deve
+
+organizzare il trasporto dei membri dell’Ufficio d’inchiesta e dei periti dalla più
+vicina stazione raggiungibile al luogo dell’infortunio.
+2 Deve fornire i mezzi tecnici e il personale immediatamente necessario all’inchiesta
+
+sul luogo dell’infortunio e metterli a disposizione gratuitamente dell’Ufficio d’inchiesta.
+Art. 17
 
 Coordinamento con le autorità preposte al procedimento penale
 
@@ -385,11 +389,16 @@ Misure di sicurezza e obbligo di sorveglianza
 
 1 Le misure conservative e di salvataggio possono essere attuate senza restrizioni.6
 2 I responsabili delle imprese interessate, le autorità preposte al procedimento penale
+
 o, se del caso, le autorità locali provvedono affinché non sia apportato alcun mutamento sul luogo dell’infortunio.
-3 I morti possono essere rimossi soltanto con l’autorizzazione dell’autorità competente preposta al procedimento penale. Quest’ultima chiede dapprima il consenso
+3 I morti possono essere rimossi soltanto con l’autorizzazione dell’autorità compe-
+
+tente preposta al procedimento penale. Quest’ultima chiede dapprima il consenso
 dell’Ufficio d’inchiesta. Il consenso non è necessario nei casi manifesti di suicidio.
 4 I mutamenti apportati sul luogo dell’infortunio devono essere documentati.
-5 I dati, le conversazioni e lo stato dei dispositivi conservativi, che potrebbero servire a chiarire le cause e le circostanze dell’evento, devono essere immediatamente
+5 I dati, le conversazioni e lo stato dei dispositivi conservativi, che potrebbero ser-
+
+vire a chiarire le cause e le circostanze dell’evento, devono essere immediatamente
 messi al sicuro dai responsabili delle imprese interessate, all’attenzione degli organi
 d’inchiesta.7
 6 L’autorità competente preposta al procedimento penale decide circa la natura e
@@ -403,18 +412,6 @@ Provvedimenti cautelari
 
 Le autorità preposte al procedimento penale e i responsabili dell’impresa interessata
 prendono nota dei nomi e degli indirizzi delle persone che potrebbero fornire informazioni utili sullo svolgimento dell’evento.
-Art. 20
-
-Accesso al luogo dell’infortunio
-
-1 L’autorità competente preposta al procedimento penale decide chi ha accesso al
-
-luogo dell’infortunio. Chiede dapprima il consenso dell’Ufficio d’inchiesta.
-2 Le squadre di soccorso e di salvataggio così come le autorità preposte al procedi-
-
-mento penale della Confederazione, dei Cantoni e dei Comuni hanno libero accesso
-al luogo dell’infortunio.
-3 L’accesso deve essere accordato ai rappresentanti dell’Ufficio federale, alle persone autorizzate da uno Stato estero e ad altre persone che rendono credibile un inte-
 
 6
 7
@@ -428,9 +425,22 @@ RU 2000 2845
 
 Inchieste sugli infortuni
 
+Art. 20
+
 742.161
 
-resse giuridico al risultato dell’inchiesta, purché non sia ostacolato il corso della
+Accesso al luogo dell’infortunio
+
+1 L’autorità competente preposta al procedimento penale decide chi ha accesso al
+
+luogo dell’infortunio. Chiede dapprima il consenso dell’Ufficio d’inchiesta.
+2 Le squadre di soccorso e di salvataggio così come le autorità preposte al procedi-
+
+mento penale della Confederazione, dei Cantoni e dei Comuni hanno libero accesso
+al luogo dell’infortunio.
+3 L’accesso deve essere accordato ai rappresentanti dell’Ufficio federale, alle per-
+
+sone autorizzate da uno Stato estero e ad altre persone che rendono credibile un interesse giuridico al risultato dell’inchiesta, purché non sia ostacolato il corso della
 medesima.
 Art. 21
 
@@ -444,8 +454,13 @@ costi sproporzionati rispetto ai risultati previsti.
 
 utilizzati i dispositivi delle ditte di fabbricazione, delle imprese, delle autorità preposte al procedimento penale della Confederazione e dei Cantoni o delle autorità estere
 che indagano sull’infortunio.
-4 Per ordine dell’Ufficio d’inchiesta, l’Ufficio federale di meteorologia e climatologia e l’Istituto federale per lo studio della neve e delle valanghe allestiscono un rapporto sulle condizioni atmosferiche e delle valanghe. L’Ufficio d’inchiesta deve incaricare immediatamente questi servizi.
-5 Per ordine dell’Ufficio d’inchiesta, le imprese trascrivono le conversazioni registrate su nastri sonori e stampano i dati memorizzati negli apparecchi di registrazione. L’Ufficio d’inchiesta può anche richiedere, per quanto possibile, copie dei
+4 Per ordine dell’Ufficio d’inchiesta, l’Ufficio federale di meteorologia e climatolo-
+
+gia e l’Istituto federale per lo studio della neve e delle valanghe allestiscono un rapporto sulle condizioni atmosferiche e delle valanghe. L’Ufficio d’inchiesta deve
+incaricare immediatamente questi servizi.
+5 Per ordine dell’Ufficio d’inchiesta, le imprese trascrivono le conversazioni regi-
+
+strate su nastri sonori e stampano i dati memorizzati negli apparecchi di registrazione. L’Ufficio d’inchiesta può anche richiedere, per quanto possibile, copie dei
 supporti di dati. Le imprese devono conservare gli originali.
 6 Le registrazioni originali possono essere cancellate soltanto con l’autorizzazione
 dell’autorità competente preposta al procedimento penale. Questa chiede dapprima il
@@ -468,21 +483,19 @@ l’operazione non contribuisce presumibilmente in misura essenziale al consegui
 b.
 
 il dispendio presumibile per l’operazione è sproporzionato rispetto al risultato previsto.
-
-3 L’Ufficio d’inchiesta può tuttavia eseguire o ordinare ugualmente le operazioni
-d’inchiesta che rifiuterebbe conformemente al capoverso 2 lettera b se il richiedente
-se ne assume le spese.
-4 La decisione dell’Ufficio d’inchiesta può essere impugnata entro dieci giorni dalla
-
-sua notifica con ricorso presso la commissione di ricorso del DATEC.
-
 7
 
 742.161
 
-Art. 23
-
 Ferrovie
+
+3 L’Ufficio d’inchiesta può tuttavia eseguire o ordinare ugualmente le operazioni
+
+d’inchiesta che rifiuterebbe conformemente al capoverso 2 lettera b se il richiedente
+se ne assume le spese.
+4 ...9
+
+Art. 23
 
 Consegna degli oggetti relativi all’infortunio
 
@@ -499,9 +512,10 @@ Art. 25
 Rapporto d’inchiesta e raccomandazioni di sicurezza
 
 1 L’Ufficio d’inchiesta riassume i risultati dell’inchiesta in un rapporto scritto.
-2 Il rapporto informa sulle persone e imprese coinvolte, i mezzi di trasporto e le in-
+2 Il rapporto informa sulle persone e imprese coinvolte, i mezzi di trasporto e le
 
-frastrutture di trasporto coinvolti, la dinamica dell’evento, l’entità dei danni alle persone e materiali, i risultati delle operazioni d’inchiesta, delle perizie e dell’analisi
+infrastrutture di trasporto coinvolti, la dinamica dell’evento, l’entità dei danni alle
+persone e materiali, i risultati delle operazioni d’inchiesta, delle perizie e dell’analisi
 delle cause.
 3 Il rapporto è spedito alle persone direttamente interessate o coinvolte, all’Ufficio
 
@@ -511,14 +525,27 @@ al procedimento penale il diritto alla consultazione del rapporto è retto dall�
 32 capoverso 2.
 4 Il rapporto non è una decisione.
 5 Se necessario, l’Ufficio d’inchiesta inoltra all’Ufficio federale raccomandazioni in
-materia di sicurezza.
 
+materia di sicurezza.
 Art. 26
 
 Conclusione senza rapporto d’inchiesta
 
 L’Ufficio d’inchiesta può interrompere o chiudere l’inchiesta senza allestire un rapporto se dalle prime misure dell’inchiesta risulta che ulteriori operazioni non porterebbero a risultati utili. Questa decisione deve essere motivata in un verbale conciso.
+
+9
+
+8
+
+Abrogato dal n. II 68 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+
+Inchieste sugli infortuni
+
 Art. 27
+
+742.161
 
 Termini
 
@@ -527,12 +554,6 @@ Termini
 
 fica all’Ufficio d’inchiesta e motiva il ritardo. L’Ufficio d’inchiesta stabilisce una
 proroga adeguata.
-
-8
-
-Inchieste sugli infortuni
-
-742.161
 
 Sezione 3: Speciali disposizioni di procedura
 Art. 28
@@ -550,12 +571,13 @@ b.
 sono parenti o affini in linea diretta o di secondo o terzo grado della linea
 collaterale di una persona coinvolta nell’evento o colpita dall’infortunio, di
 un proprietario, di un esercente di un mezzo di trasporto coinvolto o di
-un’infrastruttura di trasporto coinvolta o di un’altra persona interessata al risultato della procedura o sono legati a una di queste persone per matrimonio,
-fidanzamento o adozione;
+un’infrastruttura di trasporto coinvolta o di un’altra persona interessata al
+risultato della procedura o sono legati a una di queste persone per matrimonio, fidanzamento o adozione;
 
 c.
 
-sono impiegati presso l’impresa coinvolta, membri del suo consiglio di amministrazione o incaricati della revisione dei suoi conti;
+sono impiegati presso l’impresa coinvolta, membri del suo consiglio di
+amministrazione o incaricati della revisione dei suoi conti;
 
 d.
 
@@ -569,21 +591,38 @@ sono implicati nell’affare per altre ragioni.
 2 Devono avvisare il capo dell’Ufficio d’inchiesta se hanno interessi in un’impresa
 
 coinvolta, ad esempio se sono azionisti o soci.
-3 Se la ricusazione è controversa decide la commissione di ricorso del DATEC.
+3 ...10
 
 Art. 29
 
 Testimoni, informatori
 
-1 Prima dell’interrogatorio, i testimoni devono essere informati del loro diritto di
+1 Prima dell’interrogatorio, i testimoni devono essere informati del loro diritto di non
 
-non deporre in virtù della legge federale del 15 giugno 19349 sulla procedura penale, nonché delle conseguenze penali di una falsa testimonianza.
+deporre in virtù della legge federale del 15 giugno 193411 sulla procedura penale,
+nonché delle conseguenze penali di una falsa testimonianza.
 2 Le persone di cui si sospetta che possano essere state coinvolte direttamente nel
+verificarsi dell’infortunio non possono essere interrogate come testimoni, bensì soltanto come informatori; devono inoltre essere rese attente al loro diritto di non
+deporre.
 
-verificarsi dell’infortunio non possono essere interrogate come testimoni, bensì soltanto come informatori; devono inoltre essere rese attente al loro diritto di non deporre.
+10
+
+11
+
+Abrogato dal n. II 68 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+RS 312.0
+
+9
+
+742.161
+
+Ferrovie
+
 3 Sono fatte salve le disposizioni dell’ordinamento dei funzionari del 30 giugno
 
-192710 e della legge del 14 marzo 195811 sulla responsabilità.
+192712 e della legge del 14 marzo 195813 sulla responsabilità.
 Art. 30
 
 Verbale degli interrogatori
@@ -593,22 +632,8 @@ Verbale degli interrogatori
 persone sentite e le persone che effettuano l’interrogatorio firmano i verbali. Se una
 persona sentita non firma, occorre indicarne la ragione.
 2 La registrazione sonora è autorizzata soltanto d’intesa con la persona sentita o se,
+
 in base alle circostanze, non è possibile la stesura di un verbale scritto.
-
-9
-10
-11
-
-RS 312.0
-RS 172.221.10
-RS 170.32
-
-9
-
-742.161
-
-Ferrovie
-
 3 Il luogo, la data e l’ora dell’interrogatorio devono essere riportati nel verbale o
 
 nella registrazione sonora.
@@ -633,11 +658,18 @@ Consultazione degli atti
 1 Le persone direttamente interessate dalla procedura d’inchiesta, l’Ufficio federale,
 
 le autorità cantonali preposte al procedimento penale, il Ministero pubblico della
-Confederazione e le persone autorizzate da uno Stato estero coinvolto possono domandare la consultazione degli atti presso l’Ufficio d’inchiesta. Le altre autorità
+Confederazione e le persone autorizzate da uno Stato estero coinvolto possono
+domandare la consultazione degli atti presso l’Ufficio d’inchiesta. Le altre autorità
 della Confederazione e dei Cantoni e altre persone possono consultare gli atti soltanto se rendono credibile un particolare interesse giuridico al risultato dell’inchiesta.
 2 Finché determinati procedimenti penali non siano conclusi, la consultazione degli
+
 atti può essere domandata soltanto per il tramite delle autorità inquirenti o giudiziarie competenti.
 3 L’Ufficio d’inchiesta può limitare, rifiutare o differire la consultazione degli atti:
+
+12
+13
+
+10
 
 a.
 
@@ -651,13 +683,17 @@ c.
 
 fintanto che l’interesse dell’inchiesta sull’infortunio o di un’altra inchiesta
 relativa all’evento e non ancora conclusa lo richieda.
+RS 172.221.10
+RS 170.32
 
-4 La decisione dell’Ufficio d’inchiesta sulla consultazione degli atti può essere im-
+Inchieste sugli infortuni
 
-pugnata entro dieci giorni dalla sua notifica con ricorso presso la commissione di
-ricorso del DATEC.
+742.161
+
+4 ...14
 5 Una volta conclusa l’inchiesta, l’Ufficio d’inchiesta mette gli atti a disposizione
-delle autorità inquirenti, giudiziarie e amministrative competenti che ne fanno domanda per le loro procedure.
+delle autorità inquirenti, giudiziarie e amministrative competenti che ne fanno
+domanda per le loro procedure.
 
 Art. 33
 
@@ -667,13 +703,6 @@ Spese
 
 un infortunio intenzionalmente o per negligenza grave. Le spese possono essere fatte
 valere mediante decisione solo entro un anno dalla notifica della sentenza o della
-
-10
-
-Inchieste sugli infortuni
-
-742.161
-
 decisione cresciuta in giudicato, emessa da un giudice o da un’autorità amministrativa, con la quale sono state accertate l’intenzione o la negligenza grave.
 2 Le spese dovute a mandati speciali dell’Ufficio d’inchiesta rientrano nelle spese
 dell’inchiesta.
@@ -681,8 +710,8 @@ dell’inchiesta.
 
 dell’inchiesta.
 4 Le spese delle operazioni d’inchiesta eseguite in virtù dell’articolo 22 capoverso 3
-possono essere successivamente condonate al richiedente se queste operazioni d’inchiesta hanno contribuito in misura determinante, contro ogni aspettativa, a raggiungere lo scopo perseguito dall’inchiesta.
 
+possono essere successivamente condonate al richiedente se queste operazioni d’inchiesta hanno contribuito in misura determinante, contro ogni aspettativa, a raggiungere lo scopo perseguito dall’inchiesta.
 Art. 34
 
 Raccomandazioni di sicurezza
@@ -697,35 +726,43 @@ Riapertura dell’inchiesta
 
 gono nuovi fatti essenziali, l’Ufficio d’inchiesta, d’ufficio o su domanda, riapre
 l’inchiesta.
-2 Contro il rifiuto di una domanda di riapertura dell’inchiesta può essere interposto
+2 ...15
 
-ricorso entro 30 giorni alla commissione di ricorso del DATEC; quest’ultima decide
-definitivamente.
+14
+
+15
+
+Abrogato dal n. II 68 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. II 68 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+
+11
+
+742.161
+
+Ferrovie
 
 Sezione 4: Pubblicazione
 Art. 36
 
 Rapporti finali
 
-1 Sulla base del rapporto d’inchiesta, l’Ufficio d’inchiesta allestisce un rapporto fi-
+1 Sulla base del rapporto d’inchiesta, l’Ufficio d’inchiesta allestisce un rapporto
 
-nale destinato alla pubblicazione. Nel rapporto finale sono nominate esclusivamente
-le imprese, le aziende di manutenzione nonché le ditte che fabbricano gli elementi
+finale destinato alla pubblicazione. Nel rapporto finale sono nominate esclusivamente le imprese, le aziende di manutenzione nonché le ditte che fabbricano gli elementi
 interessati dei mezzi di trasporto e delle infrastrutture.
-2 L’Ufficio d’inchiesta pubblica il rapporto finale. Può utilizzare un supporto elettronico.
+2 L’Ufficio d’inchiesta pubblica il rapporto finale. Può utilizzare un supporto elet-
+
+tronico.
 3 Le imprese ferroviarie, funiviarie e di navigazione, le aziende di manutenzione, le
 
 organizzazioni che si occupano di questioni della sicurezza dei trasporti nonché le
 autorità competenti della Confederazione e dei Cantoni ricevono una nota relativa
 alla pubblicazione di nuovi rapporti finali.
-
-11
-
-742.161
-
 Art. 37
-
-Ferrovie
 
 Rapporti esteri
 
@@ -749,7 +786,7 @@ Art. 40
 Disposizione transitoria
 
 Le inchieste su eventi che si sono verificati prima del 1° ottobre 2000 sono effettuate
-secondo l’ordinanza dell’11 novembre 192512 concernente la procedura da seguire
+secondo l’ordinanza dell’11 novembre 192516 concernente la procedura da seguire
 in casi di messa in pericolo della sicurezza delle ferrovie e della navigazione o
 d’infortuni accaduti durante l’esercizio.
 Art. 41
@@ -758,7 +795,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2000.
 
-12
+16
 
 12
 
@@ -767,43 +804,42 @@ La presente ordinanza entra in vigore il 1° ottobre 2000.
 Inchieste sugli infortuni
 
 742.161
-
 Allegato
 (art. 39)
 
 Diritto previgente: abrogazione e modifica
 I
-L’ordinanza dell’11 novembre 192513 concernente la procedura da seguire in casi di
-messa in pericolo della sicurezza delle ferrovie e della navigazione o d’infortuni accaduti durante l’esercizio è abrogata.
+L’ordinanza dell’11 novembre 192517 concernente la procedura da seguire in casi di
+messa in pericolo della sicurezza delle ferrovie e della navigazione o d’infortuni
+accaduti durante l’esercizio è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 1° dicembre 199914 concernente la comunicazione di decisioni
-penali cantonali
+
+1. Ordinanza del 1° dicembre 199918 concernente la comunicazione
+di decisioni penali cantonali
 Art. 1 n. 9 e 10
 ...
-2. Ordinanza del 23 novembre 198315 sulle ferrovie
+
+2. Ordinanza del 23 novembre 198319 sulle ferrovie
 Art. 9 cpv. 2
 ...
-Art. 15 cpv. 2
-...
-3. Ordinanza del 10 marzo 198616 sugli impianti di trasporto a fune
-Art. 9 cpv. 2
-...
-4. Ordinanza del 14 marzo 199417 sulla costruzione dei battelli
 Art. 15 cpv. 2
 ...
 
-13
-14
-15
-16
+3. Ordinanza del 10 marzo 198620 sugli impianti di trasporto a fune
+Art. 9 cpv. 2
+...
+
 17
+18
+19
+20
 
 [CS 7 111; RU 1976 46]
-RS 312.3. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 742.141.1. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 743.12. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 747.201.7. La modificazione qui appresso è inserita nell’O menzionata.
+[RU 2000 2 2103 all. 2 n. 1, 2001 3294 n. II 2]
+RS 742.141.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 1986 632, 1991 1476 art. 34 n. 4, 1994 1233 art. 145, 1997 1008 all. n. 6, 1999 754
+all. n. 5, 2000 2538 2777, 2005 4957. RU 2007 39 art. 70 lett. a
 
 13
 
@@ -811,22 +847,30 @@ RS 747.201.7. La modificazione qui appresso è inserita nell’O menzionata.
 
 Ferrovie
 
-5. Ordinanza del 25 novembre 199818 sulla concessione per il trasporto di viaggiatori
+4. Ordinanza del 14 marzo 199421 sulla costruzione dei battelli
+Art. 15 cpv. 2
+...
+
+5. Ordinanza del 25 novembre 199822 sulla concessione per il trasporto
+di viaggiatori
 Art. 48 cpv. 3
 ...
-6. Ordinanza del 13 dicembre 199919 che modifica la decisione del Consiglio
-federale concernente l’entrata in vigore della modifica della legge sulle ferrovie del
-20 marzo 1998:
+
+6. Ordinanza del 13 dicembre 199923 che modifica la decisione
+del Consiglio federale concernente l’entrata in vigore della modifica
+della legge sulle ferrovie del 20 marzo 1998:
 Referendum inutilizzato ed entrata in vigore
 Cpv. 2
 2 Ad eccezione dell’articolo 15, la presente legge entra in vigore il 1° gennaio 1999.
 
 L’articolo 15 entra in vigore il 1° ottobre 2000.
 
-18
-19
+21
+22
+23
 
 14
 
-RS 744.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 747.201.7. La modifica qui appresso è inserita nell’O menzionata.
+RS 744.11. Le modifiche qui appresso sono inserite nell’O menzionata.
 RU 2000 106
