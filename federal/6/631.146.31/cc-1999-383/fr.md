@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 19 décembre 2006)
+du 20 septembre 1999 (Etat le 30 janvier 2007)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -173,7 +173,8 @@ du 30 nov. 2005 (RO 2005 5731), du 30 déc. 2005 (RO 2006 75), du 16 janv. 2006
 du 19 avril 2006 (RO 2006 1431), du 31 mai 2006 (RO 2006 2405), du 14 juin 2006
 (RO 2006 2407), du 30 juin 2006 (RO 2006 2859), du 31 juillet 2006 (RO 2006 3245),
 du 12 sept. 2006 (RO 2006 3923), du 28 sept. 2006 (RO 2006 4129), du 31 oct. 2006
-(RO 2006 4543) et du 30 nov. 2006 (RO 2006 5349).
+(RO 2006 4543), du 30 nov. 2006 (RO 2006 5349), du 12 déc. 2006 (RO 2006 5705) et
+du 29 déc. 2006 (RO 2007 223).
 RS 632.10 annexe
 
 631.146.31
@@ -568,7 +569,7 @@ exempt
 2.—
 1.85
 —.50
-6.50
+4.50
 
 —.60
 
@@ -578,7 +579,7 @@ exempt
 
 8.––
 
-11.––
+8.––
 
 5
 
@@ -610,21 +611,6 @@ pour l’alimentation
 humaine sans résidus
 pour l’affouragement
 
-12.50
-
-pour la fabrication de
-pâtes
-pour usages techniques
-pour usages techniques
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour la fabrication
-d’alcool ou pour usages
-techniques
-
-48.—
-
 1102.
 1102.
 1102.
@@ -633,8 +619,8 @@ techniques
 90 59
 
 20 10
-30 10
-90 41
+90 51
+90 61
 
 Farine de maïs
 Farine de riz
@@ -648,6 +634,17 @@ forme de pellets, de céréales
 11 99 – – autres
 13 90 – – de maïs
 13 90 – – de maïs
+
+pour la fabrication de
+pâtes
+pour usages techniques
+pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour la fabrication
+d’alcool ou pour usages
+techniques
 
 – – d’autres céréales
 19 19 – – – de seigle, de méteil ou de triticale pour l’alimentation
@@ -684,10 +681,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+6.50
+
 20.—
 20.—
 20.—
 
+48.—
 4.50
 40.—
 4.50
@@ -806,7 +806,7 @@ humaine
 10.—
 10.—
 
-12.60
+10.80
 
 —.60
 
@@ -913,7 +913,7 @@ avec résidus pour
 l’affouragement
 
 10.—
-14.40
+12.60
 
 10.—
 10.—
@@ -927,7 +927,7 @@ l’affouragement
 
 1.50
 10.—
-3.85
+2.80
 
 631.146.31
 
@@ -951,7 +951,7 @@ pour la fabrication
 d’extraits de malt pour
 denrées alimentaires
 
-4.95
+3.85
 
 pour la fabrication de
 dextrine et de glucose
@@ -1657,8 +1657,6 @@ Autres graisses et huiles végétales
 29 99
 30 91
 30 99
-40 91
-40 99
 50 19
 50 91
 50 99
@@ -1667,6 +1665,8 @@ Autres graisses et huiles végétales
 90 19
 90 28
 90 29
+90 38
+90 39
 90 98
 90 99
 1515.
@@ -1674,10 +1674,10 @@ Autres graisses et huiles végétales
 19 91 (y compris l’huile de jojoba) et leurs
 29 91 fractions, même raffinées, mais non
 30 91 chimiquement modifiées
-40 91
 50 91
 90 18
 90 28
+90 38
 90 98
 
 1516.
@@ -1865,10 +1865,10 @@ Pulpes de tomates, d’une teneur en
 Légumes à cosse, écossés, précuits ou
 40 10 étuvés, séchés, en récipients de plus
 51 10 de 5 kg
-90 11
+99 11
 2005.
 Peperoncini (capsicum annuum L.),
-9011 en récipients de plus de 50 kg
+9911 en récipients de plus de 50 kg
 2008.
 Pulpes
 19 10
@@ -2139,8 +2139,8 @@ rectangulaires, imbibées d’eau
 3920.
 Autres plaques, feuilles et pellicules
 10 00/ en matières plastiques non alvéolaires,
-71 90 autres qu’en fibre vulcanisée, non
-73 00/ renforcées ni stratifiées ni pareillement
+73 00 autres qu’en fibre vulcanisée, non
+79 90/ renforcées ni stratifiées ni pareillement
 99 00 associées à d’autres matières, sans
 support
 
@@ -2371,18 +2371,14 @@ No du tarif
 5210.
 5211.
 5212.
-5402.
-5402.
 
 Désignation de la marchandise
-
-Emploi
 
 Taux du droit
 Fr. par 100 kg
 brut
 
-11 00/
+11 00
 19 00
 11 00
 Batiste, calicot, cambric, mousseline,
@@ -2406,7 +2402,7 @@ pour le guipage
 
 –.50
 
-11 00/
+11 00
 19 00
 11 00
 Tissus de coton, écrus ou crémés sur
@@ -2414,36 +2410,44 @@ Tissus de coton, écrus ou crémés sur
 19 00
 11 00/
 19 00
-11 00/
+11 00
 19 00
 11 00/
 19 00
 11 00
 21 00
-Fils de multifilaments de polyamide,
-10 00 titrant de 220 à 5500 décitex
 
+5402.
+
+Fils de multifilaments de polyamide,
+11 00 titrant de 220 à 5500 décitex
+19 00
+5402.
 Fils de filaments synthétiques (autres
-10 00 que les fils à coudre), en polyamide,
-41 00 écrus, blanchis ou matés en blanc, non
-51 00 texturés, simples, de 16,7 décitex ou
-moins, non conditionnés pour la vente au
-détail
+11 00 que les fils à coudre), en polyamide,
+19 00 écrus, blanchis ou matés en blanc, non
+44 00 texturés, simples, de 16,7 décitex ou
+45 00 moins, non conditionnés pour la vente au
+51 00 détail
 5402.
 Fils de multifilaments de polyester,
-pour la fabrication de
 20 00 titrant de 220 à 5500 décitex
+5402.
+
+Emploi
+
+Cordura, fils texturés de polyamide,
+31 00 titrant de 180 à 370 dtex
+5402.
+Cordura, fils texturés de polyamide,
+32 00 titrant de 560 dtex
+
+pour la fabrication de
 cordes, cordelettes,
 rubans et sangles
-5402.
-Cordura, fils texturés de polyamide,
 pour le retordage ou le
-31 00 titrant de 180 à 370 dtex
 tissage
-5402.
-Cordura, fils texturés de polyamide,
 pour le retordage ou le
-32 00 titrant de 560 dtex
 tissage
 
 10.—
@@ -2470,12 +2474,12 @@ Fils de filaments synthétiques
 texturés, non conditionnés pour la vente
 au détail
 5404.
-Monofilaments (élastomères) en poly10 00 uréthane, écrus, blanchis ou matés en
+Monofilaments (élastomères) en poly11 00 uréthane, écrus, blanchis ou matés en
 blanc
 5404.
 Monofilaments synthétiques, d’une
-10 00 longueur maximale de 1,5 m, même en
-bottes ou mélangés à d’autres fibres
+11 00/ longueur maximale de 1,5 m, même en
+19 00 bottes ou mélangés à d’autres fibres
 5404.
 5407.
 
@@ -2612,8 +2616,6 @@ Autres tissus de fibres synthétiques
 29 20
 91 10
 91 20
-92 10
-92 20
 99 10
 99 20
 5516.
@@ -2645,6 +2647,7 @@ conditionnements similaires
 6403.
 Souliers
 19 00
+7019.
 
 Emploi
 
@@ -2686,10 +2689,12 @@ fabrication de chiffons
 pour la fabrication de
 patins à glace ou à
 roulettes
-
-48.—
+Sacs-filtres en nontissé de polyester avec pour la fabrication de
 
 5. —
+
+48.—
+27.—
 
 23
 
@@ -2701,11 +2706,7 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
-7019.
-
-Sacs-filtres en nontissé de polyester avec
 90 90 couches intermédiaires en fibres de verre
-7204.
 Véhicules automobiles, usagés, en fer
 49 00 ou en acier
 7225.
@@ -2721,6 +2722,9 @@ Aluminium sous forme brute
 7605.
 Fils en aluminium
 21 00
+
+7204.
+
 8408.
 
 24
@@ -2730,7 +2734,6 @@ Moteurs à piston, à allumage par
 
 Emploi
 
-pour la fabrication de
 filtres
 pour découpage au
 shredder
@@ -2752,7 +2755,6 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-27.—
 exempt
 —.20
 

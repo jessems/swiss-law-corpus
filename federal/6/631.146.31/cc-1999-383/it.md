@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 19 dicembre 2006)
+del 20 settembre 1999 (Stato 27 dicembre 2006)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -167,8 +167,8 @@ del 31 ott. 2005 (RU 2005 4955), del 30 nov. 2005 (RU 2005 5733) del 30 nov. 200
 del 16 mar. 2006 (RU 2006 1073), del 31 mar. 2006 (RU 2006 1257), del 19 apr. 2006
 (RU 2006 1431), del 31 mag. 2006 (RU 2006 2405), del 14 giu. 2006 (RU 2006 2407),
 del 30 giu. 2006 (RU 2006 2859), del 31 lug. 2006 (RU 2006 3245), del 12 set. 2006
-(RU 2006 3923), del 28 set. 2006 (RU 2006 4129), del 31 ott. 2006 (RU 2006 4543) e del
-30 nov. 2006 (RU 2006 5349).
+(RU 2006 3923), del 28 set. 2006 (RU 2006 4129), del 31 ott. 2006 (RU 2006 4543), del
+30 nov. 2006 (RU 2006 5349) e del 12 dic. 2006 (RU 2006 5705).
 RS 632.10, All.
 
 631.146.31
@@ -640,14 +640,14 @@ per il foraggiamento
 90 59
 
 20 10
-30 10
-90 41
+90 51
+90 61
 
 Altri cereali
 
 Farina di granturco
 Farina di riso
-Farine di altri cereali, non denaturati
+Farine di altri cereali
 
 Semole, semolini e agglomerati in forma
 di pellets, di cereali
@@ -1673,8 +1673,6 @@ favore
 Fr. / 100 kg
 peso lordo
 
-40 91
-40 99
 50 19
 50 91
 50 99
@@ -1683,6 +1681,8 @@ peso lordo
 90 19
 90 28
 90 29
+90 38
+90 39
 90 98
 90 99
 1515.
@@ -1699,10 +1699,10 @@ Altri grassi e oli vegetali (compreso
 19 91 l’olio di ioioba) e loro frazioni, fissi,
 29 91 anche raffinati, ma non modificati
 30 91 chimicamente
-40 91
 50 91
 90 18
 90 28
+90 38
 90 98
 
 10 91
@@ -1746,11 +1746,10 @@ effetto della loro miscelazione con altre
 materie prime e sostanze. Un semplice
 
 per raffinazione successiva e poi fabbricazione
-di grassi ed oli
-commestibili
+di grassi ed oli commestibili
 (La raffinazione successiva comprende una o
 più delle seguenti fasi
-della raffinazione :
+della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
@@ -1874,6 +1873,8 @@ per la raffinazione
 
 22.29
 
+31.68
+
 per usi tecnici
 
 4.94
@@ -1896,8 +1897,6 @@ per l’ulteriore
 lavorazione industriale
 
 3.—
-
-31.68
 
 6.—
 
@@ -1935,10 +1934,10 @@ Polpe di pomodori, il cui tenore in
 Legumi da granella, sgranati, precotti o
 40 10 evaporati, disseccati, in recipienti di più
 51 10 di 5 kg
-90 11
+99 11
 2005.
 Peperoncini (capsicum annuum L.),
-90 11 in recipienti eccedenti 50 kg
+99 11 in recipienti eccedenti 50 kg
 2008.
 Polpe
 19 10
@@ -2222,9 +2221,9 @@ rettangolari inzuppate d’acqua
 3920.
 Altre lastre, altri fogli e pellicole di
 10 00/ materie plastiche non alveolari, diversi
-71 90 da quelli di fibra vulcanizzata, non
-73 00/ rinforzati né stratificati, né parimenti
-99 00 associati a altre materie, senza supporto
+73 00 da quelli di fibra vulcanizzata, non
+79 90/ rinforzati né stratificati, né parimenti
+99 00 associati ad altre materie, senza supporto
 
 4104.
 4105.
@@ -2384,7 +2383,7 @@ Tessuti batista, calicò, cambrì mussolina,
 19 00 greggi, di peso non eccedente 60 g
 per m2
 5210.
-11 00/
+11 00
 19 00
 
 per la fabbricazione di
@@ -2447,7 +2446,6 @@ Voce di tariffa
 5210.
 5211.
 5212.
-5402.
 
 Fondamenti per la riscossione del dazio
 
@@ -2459,7 +2457,7 @@ Tessuti batista, calicò, cambrì mussolina, ricami industriali
 
 10.—
 
-11 00/
+11 00
 19 00
 11 00
 Tessuti di cotone, greggi o cremati su
@@ -2480,21 +2478,23 @@ spirale
 
 11 00/
 19 00
-11 00/
+11 00
 19 00
 11 00/
 19 00
 11 00
 21 00
-Filati da multifilamenti di poliammidi,
-10 00 aventi un titolo di 220 à 5500 decitex
 
+Filati da multifilamenti di poliammidi,
+11 00 aventi un titolo di 220–5500 decitex
+19 00
+5402.
 Filati di filamenti sintetici (diversi dai
-10 00 filati per cucire), di poliammidi, greggi,
-41 00 imbianchiti od appannati in bianco, non
-51 00 testurizzati, non ritorti, di 16,7 decitex o
-meno, non condizionati per la vendita al
-minuto
+11 00 filati per cucire), di poliammidi, greggi,
+19 00 imbianchiti od appannati in bianco, non
+44 00 testurizzati, non ritorti, di 16,7 decitex o
+45 00 meno, non condizionati per la vendita al
+51 00 minuto
 5402.
 Filati da multifilamenti di poliesteri,
 20 00 aventi un titolo di 220 à 5500 decitex
@@ -2552,12 +2552,12 @@ Designazione della merce
 5404.
 
 Monofili (fili di elastomero) di
-10 00 poliuretano, greggi, imbianchiti od
+11 00 poliuretano, greggi, imbianchiti od
 appannati in bianco
 5404.
 Monofili sintetici, della lunghezza di
-10 00 1,5 m al massimo, anche in fasci,
-misti con altre fibre
+11 00/ 1,5 m al massimo, anche in fasci,
+19 00 misti con altre fibre
 5404.
 Lamelle di polipropilene fibrillate
 90 00
@@ -2680,8 +2680,6 @@ Altri tessuti di fibre sintetiche dis11 10 continue, greggi, imbianchiti o tinti
 29 20
 91 10
 91 20
-92 10
-92 20
 99 10
 99 20
 5516.

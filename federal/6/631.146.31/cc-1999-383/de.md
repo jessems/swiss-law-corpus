@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 19. Dezember 2006)
+vom 20. September 1999 (Stand am 27. Dezember 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -167,7 +167,8 @@ Jan. 2006 (AS 2006 217), vom 16. März 2006 (AS 2006 1073), vom 31. März 2006 (
 2006 1257), vom 19. April 2006 (AS 2006 1431), vom 31. Mai 2006 (AS 2006 2405),
 vom 14. Juni 2006 (AS 2006 2407), vom 30. Juni 2006 (AS 2006 2859), vom 31. Juli
 2006 (AS 2006 3245), vom 12. Sept. 2006 (AS 2006 3923), vom 28. Sept. 2006 (AS 2006
-4129), vom 31. Okt. 2006 (AS 2006 4543) und vom 30. Nov. 2006 (AS 2006 5349).
+4129), vom 31. Okt. 2006 (AS 2006 4543), vom 30. Nov. 2006 (AS 2006 5349) und vom
+12. Dez. 2006 (AS 2006 5705).
 SR 632.10 Anhang
 
 631.146.31
@@ -277,7 +278,7 @@ Ziegengattung sowie
 Kaninchen und das
 Hausgeflügel)
 zum Austreiben, für
-die Schnittblumenproduktion
+die Schnittblumenpro-
 
 50.—
 
@@ -300,6 +301,7 @@ die Schnittblumenproduktion
 
 Zollordnung im allgemeinen
 
+duktion
 Tarifnummer
 
 Warenbezeichnung
@@ -578,8 +580,8 @@ Futtermittelanfall
 6
 
 20 10
-30 10
-90 41
+90 51
+90 61
 
 Mehl von Reis
 Mehl von anderem Getreide
@@ -1572,8 +1574,6 @@ Rapsöl, Rüböl oder Senföl und ihre
 29 99
 30 91
 30 99
-40 91
-40 99
 50 19
 50 91
 50 99
@@ -1582,6 +1582,8 @@ Rapsöl, Rüböl oder Senföl und ihre
 90 19
 90 28
 90 29
+90 38
+90 39
 90 98
 90 99
 
@@ -1680,10 +1682,10 @@ Speiseölen und -fetten
 19 91
 29 91
 30 91
-40 91
 50 91
 90 18
 90 28
+90 38
 90 98
 10 91
 10 99
@@ -1869,11 +1871,11 @@ zur Herstellung von
 koch- oder tafelfertigen
 51 10 in Behältnissen von mehr als 5 kg
 Suppen und Saucen
-90 11
+99 11
 2005.
 Peperoncini (capsicum annuum L.),
 zur industriellen
-90 11 in Behältnissen von mehr als 50 kg
+99 11 in Behältnissen von mehr als 50 kg
 Weiterverarbeitung
 
 8
@@ -2203,8 +2205,8 @@ getränkten Platten
 3920.
 Andere Platten, Blätter und Folien aus
 10 00/ kompakten Kunststoffen, andere als aus
-71 90 Vulkanfiber, weder verstärkt,
-73 00/ geschichtet noch auf ähnliche Weise
+73 00 Vulkanfiber, weder verstärkt,
+79 90/ geschichtet noch auf ähnliche Weise
 99 00 mit anderen Stoffen vereinigt, ohne
 Unterlage
 
@@ -2226,8 +2228,7 @@ Faserzement
 zur Herstellung von
 fotografischen Filmen,
 auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion;
-Herstellung von antistatisierten oder
+für die lichtempfindliche Emulsion; Herstellung von antistatisierten oder
 beschichteten Folien
 zum Bedrucken oder
 Beschriften
@@ -2350,7 +2351,7 @@ Batist-, Calicot-, Cambric-, Mousseline-,
 11 00/ Nansooc-, Percal- und Voilegewebe aus
 19 00 Baumwolle, roh, mit einem Quadratmetergewicht von nicht mehr als 60 g
 5210.
-11 00/
+11 00
 19 00
 5212.
 11 00
@@ -2360,18 +2361,18 @@ Batist-, Calicot-, Cambric-, Mousseline-,
 19 00 Baumwolle, roh, mit einem Quadratmetergewicht von mehr als 60 g, jedoch
 nicht mehr als 120 g
 5210.
-11 00/
+11 00
 19 00
 5212.
 11 00
-5208.
+5208
 Gewebe aus Baumwolle, roh oder
 12 00/ rohcremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
 5209.
 11 00/
 19 00
 5210.
-11 00/
+11 00
 19 00
 
 Verwendung
@@ -2422,8 +2423,8 @@ Stickerei
 Tarifnummer
 
 5211.
+
 5212.
-5402.
 
 Zollordnung im allgemeinen
 
@@ -2431,19 +2432,20 @@ Warenbezeichnung
 
 11 00
 21 00
-Multifilament-Garne aus Polyamid, im
-10 00 Titerbereich von 220 bis 5500 Dezitex
 
+Multifilament-Garne aus Polyamid, im
+11 00 Titerbereich von 220 bis 5500 Dezitex
+19 00
+5402.
 Synthetische Filamentgarne (andere als
-10 00 Nähgarne) aus Polyamid, roh, gebleicht
-41 00 oder weiss mattiert, nicht texturiert,
-51 00 ungezwirnt, von 16,7 Dezitex oder
-weniger, nicht in Aufmachung für den
-Einzelverkauf
+11 00 Nähgarne) aus Polyamid, roh, gebleicht
+19 00 oder weiss mattiert, nicht texturiert,
+44 00 ungezwirnt, von 16,7 Dezitex oder
+45 00 weniger, nicht in Aufmachung für den
+51 00 Einzelverkauf
 5402.
 Multifilament-Garne aus Polyester, im
 20 00 Titerbereich von 220 bis 5500 Dezitex
-
 5402.
 
 Cordura, texturierte Garne aus
@@ -2457,11 +2459,11 @@ Synthetische Filamentgarne (Elastomer49 00 fäden) aus Polyurethan, roh, gebleic
 texturiert, nicht in Aufmachung für den
 Einzelverkauf
 5404.
-Monofile (Elastomerfäden) aus Polyu10 00 rethan, roh, gebleicht oder weiss mattiert
+Monofile (Elastomerfäden) aus Polyu11 00 rethan, roh, gebleicht oder weiss mattiert
 5404.
 Synthetische Monofile in Längen von
-10 00 höchstens 1,5 m, auch in Bündeln mit
-anderen Fasern gemischt
+11 00/ höchstens 1,5 m, auch in Bündeln mit
+19 00 anderen Fasern gemischt
 
 22
 
@@ -2510,8 +2512,7 @@ Umzwirnen
 zum Umspinnen oder
 Umzwirnen
 zur Herstellung von
-Bürsten- und Pinsel
-waren, Besen und
+Bürsten- und Pinselwaren, Besen und
 Staubwischern
 zur Herstellung von
 Seilen, Kordeln,
@@ -2643,8 +2644,6 @@ Andere Gewebe aus synthetischen
 29 20
 91 10
 91 20
-92 10
-92 20
 99 10
 99 20
 5516.
@@ -2686,8 +2685,11 @@ Glasfasermatten
 7204.
 Gebrauchte Automobile aus Eisen
 49 00 oder Stahl
+Tarifnummer
 
 24
+
+Warenbezeichnung
 
 Verwendung
 
@@ -2741,14 +2743,19 @@ Filtern
 
 zum Shreddern
 
+Verwendung
+
 27.—
 frei
+
+Zollansatz
 
 631.146.31
 
 Zollbegünstigungsverordnung
 
-Tarifnummer
+Fr. je 100 kg
+brutto
 
 7225.
 
@@ -2757,17 +2764,9 @@ Tarifnummer
 7605.
 8408.
 
-Warenbezeichnung
-
 Elektrobleche aus Siliciumstahl, in
 11 11/ Tafeln oder Bändern, ohne Rücksicht
 19 90 auf die Breite
-
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 zum Bau des
 elektrischen Teiles
