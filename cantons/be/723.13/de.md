@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "723.13"
 title: "Dekret über das Normalbaureglement"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/107779/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107788/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20376"
 format: "pdf"
 ---
@@ -312,15 +312,15 @@ Baubewilligungsverfahren
 
 725.1].
 
-Art. 26 [Fassung vom 11. 9. 1984]
+Art. 26
 Verantwortlichkeit; Strafen
 1 Bauherr, Architekt, Ingenieur, Bauleiter und Bauunternehmer sind, jeder im Bereich seiner Tätigkeit, für
 
-die Befolgung der Bauvorschriften verantwortlich.
+die Befolgung der Bauvorschriften verantwortlich. [Fassung vom 11. 9. 1984]
 2 Widerhandlungen werden nach den Bestimmungen des Baugesetzes mit Busse von 1000 Franken bis
 
-40 000 Franken bestraft. In schweren Fällen kann die Busse bis auf 100 000 Franken erhöht und überdies
-auf Haft erkannt werden. In leichten Fällen beträgt die Busse 50 Franken bis 1000 Franken.
+40 000 Franken bestraft. In schweren Fällen kann die Busse bis auf 100 000 Franken erhöht werden. In
+leichten Fällen beträgt die Busse 50 Franken bis 1000 Franken. [Fassung vom 14. 12. 2004]
 XI. Schlussbestimmung
 Art. 27
 
@@ -340,3 +340,12 @@ GS 1984/129; in Kraft am 1. 1. 1986
 GS 1993/696; in Kraft am 1. 1. 1994
 23.3.1994 D
 BAG 94–79, in Kraft am 1. 1. 1995
+14.12.2004 D
+betreffend die Gebühren in Strafsachen, BAG 06–81, in Kraft am 1. 1. 2007
+RRB Nr. 1671 vom 6. September 2006 (BAG 06–89):
+3.
+Die weiteren vom Grossen Rat am 14. Dezember 2004 beschlossenen Änderungen des Dekretes vom 7.
+November 1996 betreffend die Gebühren in Strafsachen mit indirekten Änderungen des Dekretes vom 25.
+November 1876 betreffend das Begräbniswesen, des Dekretes vom 10. Februar 1970 über das
+Normalbaureglement sowie des Dekretes vom 22. März 1994 über das Baubewilligungsverfahren
+(Baubewilligungsdekret, BewD) treten am 1. Januar 2007 in Kraft.
