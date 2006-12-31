@@ -4,8 +4,8 @@ sr: "941.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/194"
 title: "Ordonnance du 12 avril 2000 sur la monnaie (O sur la monnaie)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20040101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la monnaie
 (O sur la monnaie)
-du 12 avril 2000 (Etat le 16 décembre 2003)
+du 12 avril 2000 (Etat le 16 mai 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 1, 4, 5 et 6 de la loi fédérale du 22 décembre 1999 sur l’unité monétaire et
@@ -77,7 +77,7 @@ Cupronickel
 
 2 fr.
 1 fr.
-1/2 fr.
+½ fr.
 
 27
 23
@@ -94,31 +94,6 @@ Cannelures
 Cupronickel
 Cupronickel
 Cupronickel
-
-RO 2000 1203
-1
-RS 941.10
-2
-RS 611.010
-
-1
-
-941.101
-
-Commerce
-
-Valeur nominale
-
-Diamètre
-(millimètres)
-
-Poids
-(grammes)
-
-Tranche
-(marque distinctive)
-
-Alliage
 
 20 c.
 10 c.
@@ -139,25 +114,28 @@ Surface lisse
 Cupronickel
 Cupronickel
 Bronze
-d’aluminium
+d’aluminium.3
 
-1 c.
-
-16
-
-1,5
-
-Surface lisse
-
-Bronze
-
+RO 2000 1203
+1
+RS 941.10
+2
+RS 611.010
 3
+Nouvelle teneur selon l’art. 2 de l’O du 12 avril 2006 sur la mise hors cours des pièces
+d’un centime, en vigueur depuis le 1er janv. 2007 (RS 941.103.3).
+
+1
+
+941.101
+
+Commerce
 
 2 Le Département fédéral des finances (DFF) fixe la composition exacte des alliages
+
 des monnaies ainsi que les tolérances applicables aux alliages et aux dimensions des
 monnaies. Le Bureau central du contrôle des métaux précieux vérifie la conformité
 légale des monnaies sortant de frappe.
-
 Art. 3
 
 Mise hors cours
@@ -166,11 +144,10 @@ Mise hors cours
 
 risation émises par la Confédération ont pouvoir libératoire jusqu’à la date de leur
 mise hors cours.
+2 La mise hors cours de monnaies est régie par des dispositions particulières. Le
 
-2 La mise hors cours de monnaies est régie par des dispositions particulières. Le DFF
-
-fixe le tarif auquel les monnaies mises hors cours sont reprises après expiration du
-délai d’échange.
+DFF fixe le tarif auquel les monnaies mises hors cours sont reprises après expiration
+du délai d’échange.
 Art. 4
 
 Programme de frappe
@@ -186,42 +163,34 @@ Approvisionnement en monnaie
 La Poste Suisse et les Chemins de fer fédéraux secondent la Banque nationale suisse
 lors de la mise en circulation des monnaies courantes et du retrait des monnaies courantes, des monnaies commémoratives et des monnaies de thésaurisation.
 2 Les monnaies sont en principe remises et reprises par la Banque nationale suisse,
-
 La Poste Suisse et les Chemins de fer fédéraux à leur valeur nominale. Pour les
 monnaies courantes que l’acquéreur n’utilise pas dans le trafic des paiements et dont
 le coût de revient est supérieur à la valeur nominale, le DFF fixe un prix couvrant les
 frais.
-
 3 Les caisses de La Poste Suisse et des Chemins de fédéraux échangent les monnaies
 
 dans les limites de leur encaisse.
-
 4 Les gros consommateurs de monnaies et les déposants de grandes quantités de
 
 monnaies peuvent être assujettis à des conditions spéciales.
-3
-
-2
-
-Nouvelle teneur selon l'art. 2 de l'O du 26 nov. 2003 sur la mise hors cours de monnaies
-courantes, en vigueur depuis le 1er janv. 2004 (RS 941.103.2).
-
-Ordonnance sur la monnaie
-
 Art. 6
-
-941.101
 
 Retrait de la circulation
 
 1 La Banque nationale suisse retire de la circulation les monnaies usées, détériorées
 
 ou qui n’ont plus cours.
-
 2 Les monnaies usées sont remboursées à leur valeur nominale; pour les monnaies
 
 détériorées, une déduction peut être opérée sur la valeur nominale.
+
+2
+
+Ordonnance sur la monnaie
+
 Art. 7
+
+941.101
 
 Fausse monnaie
 
@@ -239,10 +208,9 @@ conformément aux prescriptions de la procédure pénale fédérale.
 criptions techniques. Elle rend inutilisables les pièces contrefaites ou falsifiées. La
 Monnaie fédérale exécute les décisions des autorités judiciaires et administratives
 compétentes concernant la destruction des pièces contrefaites ou falsifiées.
+4 La Banque nationale remplace à leur valeur nominale les pièces de monnaie sus-
 
-4 La Banque nationale remplace à leur valeur nominale les pièces de monnaie
-suspectes qui s’avèrent authentiques.
-
+pectes qui s’avèrent authentiques.
 Art. 8
 
 Abrogation du droit en vigueur
