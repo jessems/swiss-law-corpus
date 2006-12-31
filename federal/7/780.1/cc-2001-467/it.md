@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/467"
 title: "Legge federale del 6 ottobre 2000 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT)"
 short: "LSCPT"
 lang: "it"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20061201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -116,10 +116,9 @@ capoverso 1, 195, 197, 221 capoversi 1 e 2, 223 numero 1, 224 capoverso 1,
 b.7 articoli 62 capoversi 1 e 3, 63 numeri 1 primo e terzo comma e 2, 64 numeri 1 primo comma e 2, 74, 86, 86a, 87, 89 capoverso 1, 91, 93 numero 2,
 102, 103 numero 1, 104 capoverso 2, 105, 106 capoversi 1 e 2, 108–113,
 115–117, 119, 121, 130 numeri 1 e 2, 132, 135 capoversi 1, 2 e 4, 137a,
-137b, 139-142, 149 capoverso 1, 150 capoverso 1, 151a, 151c, 153–156, 160
-capoversi 1 e 2, 161 numero 1 primo e terzo comma, 162 capoversi 1 e 3,
-164, 165 numero 1 primo e terzo comma, 166 numero 1 dal primo al quarto
-comma, 167 numero 1, 168 numero 1, 169 capoverso 1, 169a numero 1 pri-
+137b, 139–142, 149 capoverso 1, 150 capoverso 1, 151a, 151c, 153–156,
+160 capoversi 1 e 2, 161 numero 1 primo e terzo comma, 162 capoversi 1 e
+3, 164, 165 numero 1 primo e terzo comma, 166 numero 1 dal primo al quarto comma, 167 numero 1, 168 numero 1, 169 capoverso 1, 169a numero 1
 
 5
 
@@ -133,17 +132,18 @@ svizzero il Prot. facoltativo del 25 mag. 2000 alla Conv. sui diritti del fanciu
 1° dic. 2006 (RU 2006 5437 5440; FF 2005 2513).
 RS 311.0
 Nuovo testo giusta il n. I 2 della LF del 21 mar. 2003 (Finanziamento del terrorismo),
-in vigore dal 1° ott. 2003 (RO 2003 3043 3047; FF 2002 4815).
+in vigore dal 1° ott. 2003 (RU 2003 3043 3047; FF 2002 4815).
 
-Corrispondenza postale e traffico delle telecomunicazioni - LF
+Corrispondenza postale e traffico delle telecomunicazioni – LF
 
 780.1
 
-mo comma e numero 2, 170 capoverso 1, 171a capoverso 1, 171b, 172
+primo comma e numero 2, 170 capoverso 1, 171a capoverso 1, 171b, 172
 numero 1 e 177 del Codice penale militare del 13 giugno 19278 (CPM).
 c.
 
-articoli 34 e 35 della legge federale del 13 dicembre 19969 sul materiale bellico;
+articoli 34 e 35 della legge federale del 13 dicembre 19969 sul materiale
+bellico;
 
 d.
 
@@ -152,7 +152,8 @@ del 23 dicembre 195910 sull’energia nucleare;
 
 e.
 
-articolo 60 capoverso 1 lettere g-i, m e o della legge del 7 ottobre 198311 sulla protezione dell’ambiente;
+articolo 60 capoverso 1 lettere g–i, m e o della legge del 7 ottobre 198311
+sulla protezione dell’ambiente;
 
 f.
 
@@ -164,11 +165,11 @@ collegamento non sia possibile individuare le persone che chiamano.
 nata per reprimere i reati di cui alle disposizioni seguenti:
 a.
 
-articoli 139 numeri 2 e 3, 272-274 e 305bis numero 2 del Codice penale;
+articoli 139 numeri 2 e 3, 272–274 e 305bis numero 2 del Codice penale;
 
 b.
 
-articolo 131 numeri 2-4 del Codice penale militare;
+articolo 131 numeri 2–4 del Codice penale militare;
 
 c.
 
@@ -216,9 +217,9 @@ invii o comunicazioni.
 
 RS 321.0
 RS 514.51
-[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n.
-1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1]. Vedi
-ora la LF del 21 marzo 2003 sull'energia nucleare (RS 732.1).
+[RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954,
+2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1]. Vedi ora la L del
+21 mar. 2003 sull’energia nucleare (RS 732.1)
 RS 814.01
 RS 946.202
 Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
@@ -252,7 +253,7 @@ utilizzi l’indirizzo postale o il collegamento di telecomunicazione.
 4 Qualora risulti dalle indagini che una persona indiziata cambia in rapida successione il collegamento di telecomunicazione, l’autorità d’approvazione può autorizzare, a titolo eccezionale, la sorveglianza di tutti i collegamenti identificati utilizzati
 dalla persona indiziata, senza nuova approvazione per ogni singolo caso. Ogni cambiamento dev’essere comunicato al servizio mediante un ordine di sorveglianza.
 Ogni mese e a sorveglianza conclusa, l’autorità che l’ha ordinata presenta un rapporto, per approvazione, all’autorità d’approvazione (art. 7 cpv. 1).
-5 In caso di sorveglianza secondo i capoversi 1-4, l’autorità che l’ha ordinata adotta
+5 In caso di sorveglianza secondo i capoversi 1–4, l’autorità che l’ha ordinata adotta
 
 provvedimenti affinché le persone che si occupano delle indagini non possano venire
 a conoscenza di registrazioni estranee all’oggetto delle indagini.
@@ -293,7 +294,7 @@ quando si tratta di reprimere un reato:
 1. dal procuratore generale della Confederazione,
 2. dai giudici istruttori federali,
 
-Corrispondenza postale e traffico delle telecomunicazioni - LF
+Corrispondenza postale e traffico delle telecomunicazioni – LF
 
 3.
 4.
@@ -358,17 +359,18 @@ al servizio.
 17
 18
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuovo testo giusta il n. 18 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
 
 5
 
 780.1
-Art. 8
 
 Misure di sorveglianza
+
+Art. 8
 
 Utilizzazione delle informazioni
 
@@ -392,10 +394,11 @@ Art. 9
 
 Scoperte casuali
 
-1 Qualora durante la sorveglianza siano scoperti reati diversi da quelli indicati nel-
+1 Qualora
 
-l’ordine di sorveglianza, le informazioni raccolte possono essere utilizzate contro la
-persona indiziata se tali reati:
+durante la sorveglianza siano scoperti reati diversi da quelli indicati
+nell’ordine di sorveglianza, le informazioni raccolte possono essere utilizzate contro
+la persona indiziata se tali reati:
 a.
 
 si aggiungono a quelli presunti; oppure
@@ -438,7 +441,7 @@ b.
 alle persone il cui indirizzo postale o collegamento di telecomunicazione è
 stato sorvegliato, eccettuati i telefoni pubblici.
 
-Corrispondenza postale e traffico delle telecomunicazioni - LF
+Corrispondenza postale e traffico delle telecomunicazioni – LF
 
 780.1
 
@@ -465,11 +468,8 @@ sa da quella che ha ordinato la sorveglianza, la comunicazione è effettuata dal
 
 persona contro la quale è stata rivolta la sorveglianza può ricorrere entro
 30 giorni dalla comunicazione per carenti legalità e proporzionalità della sorveglianza:
-a.
-
-contro ordini di sorveglianza delle autorità civili della Confederazione: alla
-Camera d’accusa del Tribunale federale;
-
+a.19 contro ordini di sorveglianza delle autorità civili della Confederazione: alla
+Corte dei reclami penali del Tribunale penale federale;
 b.
 
 contro ordini di sorveglianza dei giudici istruttori militari: al Tribunale
@@ -495,6 +495,9 @@ Compiti del servizio
 1 Nell’ambito della sorveglianza della corrispondenza postale, il servizio svolge i
 
 compiti seguenti:
+
+19
+
 a.
 
 esamina se la sorveglianza concerna uno dei reati di cui all’articolo 3 capoversi 2 o 3 e se sia stata ordinata da un’autorità competente; se l’ordine di
@@ -508,16 +511,19 @@ sorveglianza;
 c.
 
 comunica senza indugio all’autorità d’approvazione la fine della sorveglianza;
+Nuovo testo giusta il n. 84 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
-d.
-
-controlla per quale durata è stata autorizzata la sorveglianza e vi pone fine
-alla scadenza del termine, sempreché non ne sia stata chiesta la proroga;
 7
 
 780.1
 
 Misure di sorveglianza
+
+d.
+
+controlla per quale durata è stata autorizzata la sorveglianza e vi pone fine
+alla scadenza del termine, sempreché non ne sia stata chiesta la proroga;
 
 e.
 
@@ -552,7 +558,7 @@ zione degli utenti nonché i dati relativi al traffico e alla fatturazione.
 3 Il fatto stesso della sorveglianza e tutte le informazioni che la concernono soggiac-
 
 ciono, nei confronti di terzi, al segreto postale e delle telecomunicazioni (art. 321ter
-CP19).
+CP20).
 
 Sezione 4: Sorveglianza del traffico delle telecomunicazioni
 Art. 13
@@ -564,7 +570,7 @@ Compiti del servizio
 della sorveglianza del traffico delle telecomunicazioni, il servizio
 svolge i compiti seguenti:
 
-19
+20
 
 8
 
@@ -583,16 +589,16 @@ riceve dagli offerenti il traffico di telecomunicazione deviato della persona
 sorvegliata, lo registra e consegna i documenti e i supporti di dati all’autorità
 che ha ordinato la sorveglianza;
 
+RS 311.0
+
+Corrispondenza postale e traffico delle telecomunicazioni – LF
+
+780.1
+
 d.
 
 provvede all’installazione di collegamenti diretti; questi ultimi non sono
 registrati dal servizio;
-
-RS 311.0
-
-Corrispondenza postale e traffico delle telecomunicazioni - LF
-
-780.1
 
 e.
 
@@ -665,7 +671,7 @@ nome, indirizzo e, se disponibile, professione dell’utente;
 b.
 
 elementi d’indirizzo di cui all’articolo 3 lettera f della legge del 30 aprile
-199720 sulle telecomunicazioni;
+199721 sulle telecomunicazioni;
 
 c.
 
@@ -674,13 +680,8 @@ genere di collegamento.
 2 Su richiesta, il servizio fornisce esclusivamente alle seguenti autorità informazioni
 
 in merito ai dati di cui al capoverso 1:
-a.
 
-20
-
-autorità federali e cantonali che hanno il diritto di ordinare o approvare una
-sorveglianza del traffico delle telecomunicazioni, allo scopo di determinare i
-collegamenti e le persone da sorvegliare;
+21
 
 RS 784.10
 
@@ -689,6 +690,12 @@ RS 784.10
 780.1
 
 Misure di sorveglianza
+
+a.
+
+autorità federali e cantonali che hanno il diritto di ordinare o approvare una
+sorveglianza del traffico delle telecomunicazioni, allo scopo di determinare i
+collegamenti e le persone da sorvegliare;
 
 b.
 
@@ -730,24 +737,23 @@ codificazioni da loro introdotte.
 
 dati possono essere resi accessibili al servizio anche mediante procedura di richiamo.
 5bis Durante almeno due anni dopo l’inizio della relazione commerciale con il cliente, gli offerenti devono altresì poter fornire le informazioni di cui all’articolo 14
-anche relativamente a persone che si sono allacciate alla telefonia mobile senza sottoscrivere un abbonamento.21
+anche relativamente a persone che si sono allacciate alla telefonia mobile senza sottoscrivere un abbonamento.22
 6 Il Consiglio federale disciplina i dettagli. Se necessario, può prevedere che la
 
 comunicazione sia gratuita e abbia luogo 24 ore su 24.
-
-21
+22
 
 10
 
 Introdotto dal n. I 2 della LF del 21 mar. 2003 (Finanziamento del terrorismo), in vigore
 dal 1° ago. 2004 (RU 2003 3043, 2004 3693; FF 2002 4815).
 
-Corrispondenza postale e traffico delle telecomunicazioni - LF
+Corrispondenza postale e traffico delle telecomunicazioni – LF
 
 780.1
 
 7 Il fatto stesso della sorveglianza e tutte le informazioni che la concernono soggiacciono, nei confronti di terzi, al segreto postale e delle telecomunicazioni (art. 321ter
-CP22).
+CP23).
 8 I proprietari di reti interne alle aziende e i centralini privati debbono garantire l’ac-
 
 cesso alle persone incaricate dal servizio e rilasciare loro le necessarie informazioni.
@@ -783,10 +789,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200223
+Data dell’entrata in vigore: 1° gennaio 200224
 
-22
 23
+24
 
 RS 311.0
 DCF del 31 ott. 2001 (RU 2001 3106).
@@ -802,7 +808,7 @@ Allegato
 Modifica del diritto vigente
 Gli atti legislativi seguenti sono modificati come segue:
 
-1. Codice penale24
+1. Codice penale25
 Ingresso
 ...
 Art. 179octies
@@ -810,7 +816,7 @@ Art. 179octies
 Art. 400bis
 Abrogato
 
-2. Legge federale del 15 giugno 193425 sulla procedura penale
+2. Legge federale del 15 giugno 193426 sulla procedura penale
 Ingresso
 ...
 Art. 66
@@ -820,19 +826,19 @@ Abrogati
 Art. 72
 Abrogato
 
-24
 25
+26
 
 12
 
-RS 311.0. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-RS 312.0. Le modificazioni qui appresso sono state inserite nel testo menzionato.
+RS 311.0. Le modifiche qui appresso sono state inserite nel testo menzionato.
+RS 312.0. Le modifiche qui appresso sono state inserite nel testo menzionato.
 
-Corrispondenza postale e traffico delle telecomunicazioni - LF
+Corrispondenza postale e traffico delle telecomunicazioni – LF
 
 780.1
 
-3. Procedura penale militare26
+3. Procedura penale militare del 23 marzo 197927
 Ingresso
 ...
 Art. 70
@@ -840,25 +846,25 @@ Art. 70
 Art. 71–73
 Abrogati
 
-4. Legge del 20 marzo 198127 sull’assistenza in materia penale
+4. Legge del 20 marzo 198128 sull’assistenza in materia penale
 Ingresso
 ...
 Art. 18a
 ...
 
-5. Legge del 30 aprile 199728 sulle telecomunicazioni
+5. Legge del 30 aprile 199729 sulle telecomunicazioni
 Ingresso
 ...
 Art. 44
 ...
 
-26
 27
 28
+29
 
-RS 322.1. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-RS 351.1. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-RS 784.10. Le modificazioni qui appresso sono state inserite nel testo menzionato.
+RS 322.1. Le modifiche qui appresso sono state inserite nel testo menzionato.
+RS 351.1. Le modifiche qui appresso sono state inserite nel testo menzionato.
+RS 784.10. Le modifiche qui appresso sono state inserite nel testo menzionato.
 
 13
 
