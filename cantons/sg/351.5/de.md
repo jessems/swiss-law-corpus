@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.5"
 title: "Ergänzungsleistungsgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/73772/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/73773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14601"
 format: "pdf"
 ---
@@ -173,24 +173,13 @@ Ergänzungsleistungen.30
 
 IV. Finanzierung
 Grundsatz
-Art. 16.
-1
-Ergänzungsleistungen nach diesem Gesetz, die nicht durch Beiträge des
-Bundes gedeckt werden, tragen:
-a)
-b)
-
-der Staat
-die politischen Gemeinden
-
-zu 40 Prozent;
-zu 60 Prozent.31
-
+Art. 16.31
+1 Ergänzungsleistungen nach diesem Gesetz, die nicht durch Beiträge des
+Bundes gedeckt werden, tragen der Staat und die politischen Gemeinden je
+zur Hälfte.
 2
-
 Die politische Gemeinde trägt die Verwaltungskosten der
 Gemeindezweigstelle, der Staat die übrigen Verwaltungskosten.
-
 Anteil
 a) Staat
 Art. 17. 32
@@ -198,8 +187,7 @@ Art. 17. 32
 
 b) politische Gemeinde
 Art. 18.
-1
-Der Anteil der politischen Gemeinde wird nach der Einwohnerzahl am Ende
+1 Der Anteil der politischen Gemeinde wird nach der Einwohnerzahl am Ende
 des Vorjahrs ermittelt.
 2
 Grundlage bildet die eidgenössische Statistik des jährlichen
@@ -221,15 +209,16 @@ Art. 42 lit. a bis.
 Beim Versicherungsgericht können mit Rekurs angefochten
 werden:
 abis)Verfügungen der Ausgleichskasse des Kantons St.Gallen
-
 über Ergänzungsleistungen;
-
 Aufhebung bisherigen Rechts
 Art. 21.
+
 1
+
 Das Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-,
 Hinterlassenen- und Invalidenversicherung vom 20. März 196635 wird
 aufgehoben.
+
 Übergangsbestimmung
 Art. 22.
 1 Die Anrechnung der Krankheitskosten, die vor Vollzugsbeginn dieses
@@ -243,7 +232,8 @@ Dieses Gesetz wird nach Genehmigung des Bundes ab 1. Januar 1992
 angewendet.
 Finanzreferendum
 Art. 24.
-1 Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und
+1
+Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und
 Initiative37 dem obligatorischen Finanzreferendum.
 
 Schlussbestimmungen des II. Nachtragsgesetzes vom 6. November
@@ -282,10 +272,11 @@ vom Bundesrat genehmigt am 29. November 1991; in Vollzug ab 1. Januar
 1992. Geändert durch NG vom 12. August 1993, nGS 28-93; Art. 18 des EG
 zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und
 Invalidenversicherung vom 13. Januar 1994, nGS 29-84 (sGS 350.1); II. NG
-
 vom 6. November 1997, nGS 32-94; Art. 47 SHG vom 27. September 1998,
 nGS 33-104 (sGS 381.1); III. NG vom 14. Januar 1999, nGS 34-29; IV.
-Nachtrag vom 26. September 2004, nGS 39-114.
+Nachtrag vom 26. September 2004, nGS 39-114; Abschnitt II des II.
+Nachtrags zum StG vom 24. September 2006, nGS 41-85 (sGS 811.1).
+
 2 ABl 1991, 305.
 3 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung, SR 831.3.
@@ -332,7 +323,7 @@ Hinterlassenen- und Invalidenversicherung, sGS 350.1.
 29 Geändert durch EG zur Bundesgesetzgebung über die Alters-,
 Hinterlassenen- und Invalidenversicherung, sGS 350.1.
 30 Eingefügt durch III. NG.
-31 Abs. 1 geändert durch SHG, sGS 381.1.
+31 Geändert durch II. Nachtrag zum StG.
 32 Aufgehoben durch II. NG.
 33 Überholt durch SHG, sGS 381.1.
 34 sGS 951.1.
