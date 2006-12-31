@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.1"
 title: "Gesetz über die Stipendien und Ausbildungsdarlehen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29172/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6151"
 format: "pdf"
 ---
@@ -70,8 +70,9 @@ und
 Art. 4
 Subsidiarität
 Die Ausbildungsbeiträge werden gewährt, wenn die finanziellen
-Möglichkeiten des Bewerbers, seiner Eltern und seines Ehegatten nicht
-ausreichen, um die Ausbildungskosten zu decken.
+Möglichkeiten des Bewerbers, seiner Eltern und seines Ehegatten oder
+seines eingetragenen Partners nicht ausreichen, um die Ausbildungskosten
+zu decken.
 Art. 5
 
 Arten von Ausbildungsbeiträgen
@@ -85,10 +86,12 @@ Die Stipendien sind einmalige oder wiederkehrende Geldleistungen, die
 nicht zurückbezahlt werden müssen.
 Art. 7
 c) Darlehen
-1 Die Darlehen sind Ausbildungsbeiträge, die nach Abschluss der
+Die Darlehen sind Ausbildungsbeiträge, die nach Abschluss der
 Ausbildung zurückbezahlt werden müssen.
 2 Das Ausführungsreglement setzt die Bedingungen für die Gewährung und
 die Rückzahlung fest.
+1
+
 2. KAPITEL
 Bedingungen und Verfahren für die Gewährung von
 Ausbildungsbeiträgen
@@ -129,19 +132,25 @@ Ausbildungsbeiträge nicht höher als der Betrag, der für die
 kostengünstigste Ausbildung gewährt würde. Die interkantonalen
 Vereinbarungen bleiben vorbehalten.
 Art. 11
+
 b) im Ausland
+
 1 Für eine Ausbildung im Ausland werden Ausbildungsbeiträge gewährt.
-2 Wird die Ausbildung, die im Ausland erworben wird, auch in der
+2
+
+Wird die Ausbildung, die im Ausland erworben wird, auch in der
 Schweiz angeboten, so sind die Ausbildungsbeiträge nicht höher als der
 Betrag, der für die kostengünstigste Ausbildung in der Schweiz gewährt
 würde. Die internationalen Vereinbarungen bleiben vorbehalten.
+
 Art. 12
 Höhe der Ausbildungsbeiträge
-1 Für die Berechnung der Höhe der Ausbildungsbeiträge werden
+Für die Berechnung der Höhe der Ausbildungsbeiträge werden
 berücksichtigt einerseits:
 a) die tatsächlichen Ausbildungskosten;
 b) die finanziellen Möglichkeiten der Eltern des Bewerbers;
-c) die finanziellen Möglichkeiten des Bewerbers und seines Ehegatten,
+c) die finanziellen Möglichkeiten des Bewerbers und seines Ehegatten
+oder seines eingetragenen Partners,
 und anderseits die zur Verfügung stehenden finanziellen Mittel.
 2
 Die finanziellen Möglichkeiten werden grundsätzlich unter
@@ -152,6 +161,7 @@ Ausführungsreglement vorgesehenen Grenzen berücksichtigt.
 Ausbildungsbeiträge anfordert, das 25. Altersjahr erfüllt und eine erste
 Ausbildung abgeschlossen, so werden die Einkommen der Eltern teilweise
 berücksichtigt.
+1
 
 3
 
