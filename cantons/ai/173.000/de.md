@@ -3,22 +3,24 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2005-04-24"
-source: "https://www.lexfind.ch/tolv/187454/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-181
+173.000
 
 Gerichtsorganisationsgesetz (GOG)
-vom 25. April 19991
+vom 25. April 1999 1
+
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
 beschliesst:
+
 A. Einleitung
 Art. 1
 1
@@ -48,13 +50,13 @@ Die Bezirke bilden zwei Gerichtskreise:
 Gerichtskreis Appenzell.
 2. Der Bezirk Oberegg bildet den Gerichtskreis Oberegg.
 
-1 Mit Revisionen vom 29. April 2001, 28. April 2002, 27. April 2003 und 24. April 2005.
+1 Mit Revisionen vom 29. April 2001, 28. April 2002, 27. April 2003, 24. April 2005 und 30. April 2006.
 
 Gerichtskreise
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-181
+173.000
 
 2
 
@@ -77,7 +79,7 @@ Art. 5
 Bezirksgericht
 
 Den Bezirksgerichten gehören als Mitglieder Richter in der erforderlichen Zahl an.
-Art. 61
+Art. 6 1
 
 a. Appenzell
 
@@ -115,13 +117,14 @@ Der Präsident weist die Geschäfte zu.
 4
 
 Um Recht zu sprechen, müssen beim Gesamtgericht mindestens fünf Richter anwesend sein; die Kommissionen müssen vollzählig sein. Als Ersatzrichter sind die
+
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 1 Abgeändert (Abs. 2 und 3) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 3
 
-181
+173.000
 
 anderen Mitglieder des Bezirksgerichtes Oberegg und nötigenfalls des Bezirksgerichtes Appenzell beizuziehen.
 Art. 8
@@ -134,29 +137,26 @@ Schlichtungsstelle
 2
 
 Der Präsident und der Sekretär amten in beiden Gerichtskreisen.
-Art. 9
+Art. 9 1
 
 1
 
-Für den inneren und den äusseren Landesteil besteht je ein Jugendgericht im Sinne
-von Art. 369 StGB.
+Für den inneren und den äusseren Landesteil besteht je ein Jugendgericht im Sinne des Bundesgesetzes über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom
+20. Juni 2003.
 
 Jugendgericht
 
 2
 
 Das Jugendgericht besteht aus dem Präsidenten, zwei ordentlichen Richtern und
-zwei Ersatzrichtern, welche jährlich vom Grossen Rat in die entsprechende Funktion gewählt werden.
+zwei Ersatzrichtern, welche jährlich vom Grossen Rat in die entsprechende Funktion
+gewählt werden.
 3
 
 Zur Beschlussfassung bedarf es einer Dreierbesetzung.
-
-4
-
-Entscheide des Jugendgerichtes können innert 30 Tagen mit Beschwerde an die
-Kommission für Strafentscheide des Kantonsgerichtes weitergezogen werden.
 3. Kanton
 Art. 10
+
 1
 
 Das Kantonsgericht besteht aus einem Präsidenten und zwölf Mitgliedern.
@@ -180,12 +180,15 @@ Ersatzrichter in den Abteilungen und in den Kommissionen sind die anderen Mitgli
 Die Bezirksrichter sind Ersatzrichter, sofern eine ordentliche Besetzung nicht mit
 den übrigen Kantonsrichtern möglich ist.
 
+1 Abgeändert durch das Gesetz über die Jugendstrafprozessordnung (JStPO) vom 24. April 2005
+(Inkrafttreten: 1. Januar 2007).
+
 Kantonsgericht
 a. Konstituierung
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-181
+173.000
 
 4
 
@@ -211,8 +214,7 @@ Es bestehen folgende ständige Kommissionen:
 3. Kommission für Entscheide in Strafsachen.
 4
 
-Zudem besteht ein Schiedsgericht im Sinne von Art. 89 KVG und Art. 57 UVG
-(Vorsitzender und je ein Vertreter der Versicherer und der betroffenen Leistungserbringer).
+Zudem besteht ein Schiedsgericht im Sinne von Art. 89 KVG und Art. 57 UVG (Vorsitzender und je ein Vertreter der Versicherer und der betroffenen Leistungserbringer).
 5
 
 Um Recht zu sprechen, müssen bei den Abteilungen mindestens fünf Richter anwesend sein; die Kommissionen müssen vollzählig sein.
@@ -222,7 +224,7 @@ Befugnisse
 Im Allgemeinen
 
 Die Gerichte organisieren und verwalten sich im Rahmen der Gesetzgebung selbst.
-Art. 131
+Art. 13 1
 
 Wahl des Gerichtspersonals
 
@@ -240,7 +242,7 @@ Der Jugendgerichtspräsident und der Jugendgerichtsvizepräsident wählen den Ju
 4
 
 Die Personalverordnung findet sinngemäss Anwendung.
-Art. 142
+Art. 14 2
 
 Bezirksgericht
 
@@ -249,10 +251,10 @@ Die Bezirksgerichte werden zu Beginn jedes Amtsjahres durch den Bezirksgerichtsp
 1 Abgeändert (Abs. 2 - 4) durch LdsgB vom 24. April 2005.
 2 Neue Fassung durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 5
 
-181
+173.000
 
 Art. 15
 1
@@ -273,9 +275,7 @@ Amtssitz
 
 III. Dienstrecht
 Art. 17
-Richter, Gerichtsschreiber und Personal sind zur Verschwiegenheit verpflichtet.
-Insbesondere dürfen sie nichts über die Beratung des Gerichtes und über die
-Stimmabgabe der Richter verlauten lassen.
+Richter, Gerichtsschreiber und Personal sind zur Verschwiegenheit verpflichtet. Insbesondere dürfen sie nichts über die Beratung des Gerichtes und über die Stimmabgabe der Richter verlauten lassen.
 
 Amtsgeheimnis
 a. Grundsatz
@@ -307,26 +307,26 @@ Art. 20
 Die Aufsicht obliegt:
 a) dem Bezirksgerichtspräsidenten über die Vermittler und die Schlichtungsstelle;
 b) dem Kantonsgerichtspräsidenten über die Rechtspflege im Allgemeinen, insbesondere über die Bezirksgerichtspräsidenten, die Bezirksgerichte und die Jugendgerichte.
+
+Zuständigkeit
+
 2
 
 Bezirksgerichte und Jugendgerichte erstatten dem Kantonsgerichtspräsidenten
 jährlich Statistiken über ihre Amtstätigkeit. Ein Fall gilt in der Statistik als erledigt,
 wenn der Endentscheid versandt ist.
+Art. 21
+Die Aufsichtsbehörde kann Weisungen über die Geschäftsführung erteilen.
 
-Zuständigkeit
+Weisungen
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-181
+173.000
 
 6
 
-Art. 21
-Weisungen
-
-Die Aufsichtsbehörde kann Weisungen über die Geschäftsführung erteilen.
 Art. 22
-
 Oberaufsicht des
 Grossen Rates
 
@@ -398,16 +398,16 @@ Art. 27
 
 Ändert die Zusammensetzung des Gerichtes während des Verfahrens, ist dies den
 Beteiligten mitzuteilen.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-7
-
-181
-
 2
 
 Die Verhandlungen sind auf Antrag oder von Amtes wegen zu wiederholen, soweit
 es im Interesse Beteiligter liegt.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+7
+
+173.000
+
 Art. 28
 1
 
@@ -420,15 +420,17 @@ c. Zirkulationsbeschlüsse
 
 Zirkulationsbeschlüsse bedürfen der Einstimmigkeit der Richter und sind als solche
 zu kennzeichnen. Jeder Richter kann Beratung verlangen.
-Art. 291
+Art. 29 1
 1
 
 Vermittler, Mitglieder der Schlichtungsstelle für Mietverhältnisse, Richter und Gerichtsschreiber treten in Ausstand, wenn sie:
-a) selbst, ihre Verlobten oder Ehegatten, ihre Verwandten bis und mit dem vierten
-Grad, ihre Verschwägerten bis und mit dem zweiten Grad, ihre Pflege- oder
-Stiefeltern oder ihre Pflege- und Stiefkinder an der Angelegenheit persönlich beteiligt sind; der Ausstandsgrund der Verschwägerung besteht nach Auflösung
-der Ehe fort;
-b) Vertreter, Beauftragte, Angestellte oder Organe einer an der Angelegenheit beteiligten Person sind oder in der Sache Auftrag erteilt haben;
+a) selbst, Personen, die mit Ihnen verheiratet sind, in eingetragener Partnerschaft
+leben oder eine faktische Lebensgemeinschaft führen, ihre Verwandten und
+Verschwägerten in gerader Linie oder bis zum zweiten Grad in der Seitenlinie,
+Personen, sofern deren Ehegatten oder eingetragene Partner Geschwister sind,
+ihre Pflege- oder Stiefeltern oder ihre Pflege- und Stiefkinder an der Angelegenheit persönlich beteiligt sind;
+b) Vertreter, Beauftragte, Angestellte oder Organe einer an der Angelegenheit
+beteiligten Person sind oder in der Sache Auftrag erteilt haben;
 c) als öffentlich-rechtlicher Angestellter, Richter oder Gerichtsschreiber in einer
 anderen Instanz in der gleichen Sache bereits mitgewirkt haben;
 d) aus anderen Gründen befangen erscheinen.
@@ -454,13 +456,14 @@ c) von anderen Richtern und von Gerichtsschreibern eines Gerichtes dessen Präsi
 
 Vorbehalten bleibt die Aufhebung eines unter Verletzung der Ausstandspflicht zustande gekommenen Entscheides im Rechtsmittelverfahren.
 
-1 Abgeändert (Abs. 1 lit. c) durch LdsgB vom 27. April 2003.
+1 Abgeändert (Abs. 1 lit. c) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1 lit. a) durch LdsgB
+vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
 b. Entscheid
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-181
+173.000
 
 8
 
@@ -479,18 +482,18 @@ Die Vertreter haben sich mit einer entsprechenden Vollmacht auszuweisen.
 Die im Kanton niedergelassenen, praktizierenden Rechtsanwälte sind verpflichtet,
 die Vertretung einer Partei, der die unentgeltliche Rechtspflege oder die amtliche
 Verteidigung bewilligt wird, zu einem reduzierten Tarif zu übernehmen.
-Art. 31a1
+Art. 31a 1
 Bevollmächtigte
 Regel
 
 1
 
-Soweit das Gesetz es nicht ausdrücklich ausschliesst, kann eine Partei die Prozessführung oder Verbeiständung vor den Gerichten dem Ehegatten, einem Verwandten bis und mit dem vierten Grade, dem Schwiegervater, Schwiegersohn oder
-Schwager übertragen.
+Soweit das Gesetz es nicht ausdrücklich ausschliesst, kann eine Partei die Prozessführung oder Verbeiständung vor den Gerichten Personen, die mit ihr verheiratet sind, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen, ihren Verwandten und Verschwägerten in gerader Linie oder bis zum
+zweiten Grade in der Seitenlinie übertragen.
 2
 
 Die Handlungen und Unterlassungen des Bevollmächtigten sind für den Vollmachtgeber ebenso verbindlich, wie wenn sie von ihm selbst ausgegangen wären.
-Art. 31b2
+Art. 31b 2
 Vollmacht
 a. Form
 
@@ -504,8 +507,7 @@ Vormünder haben sich über ihre Vertretungsbefugnis durch eine Bescheinigung de
 Vormundschaftsbehörde auszuweisen.
 3
 
-Bei mangelhaftem Ausweis über die Prozessvollmacht entscheidet das Gericht
-über die Zulassung den Umständen gemäss. Es kann bei fehlendem Ausweis der
+Bei mangelhaftem Ausweis über die Prozessvollmacht entscheidet das Gericht über die Zulassung den Umständen gemäss. Es kann bei fehlendem Ausweis der
 betreffenden Partei eine Notfrist ansetzen, ihn beizubringen.
 Art. 31c 3
 b. Umfang
@@ -513,22 +515,24 @@ b. Umfang
 Eine allgemeine Prozessvollmacht berechtigt zur Vornahme aller im Streite notwendigen oder nützlichen Rechtshandlungen, dagegen nicht zur Übertragung der Vollmacht auf einen andern, zum Abschluss eines Vergleiches, zum Abstand vom Prozesse, zur Stellung eines Konkursbegehrens und zur Entgegennahme des
 Streitobjektes. Hierfür bedarf es einer besonderen Ermächtigung.
 
-1 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
+1 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002). Abgeändert durch
+LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 2 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
 3 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 9
 
-181
+173.000
 
-Art. 31d1
+Art. 31d 1
 1
 
 Die Prozessvollmacht erlischt mit dem Tode, mit dem Verlust der Handlungsfähigkeit und dem Konkurse des Vollmachtgebers oder des Bevollmächtigten. Tritt dieser
-Fall beim Vollmachtgeber ein, so bleibt der Bevollmächtigte verpflichtet, die zur Wahrung der Interessen des Auftraggebers erforderlichen Vorkehren zu treffen, bis der
-Rechtsnachfolger oder die zur Interessenwahrung verpflichtete Behörde in der Lage
-ist, es selbst zu tun.
+Fall beim Vollmachtgeber ein, so bleibt der Bevollmächtigte verpflichtet, die zur
+Wahrung der Interessen des Auftraggebers erforderlichen Vorkehren zu treffen, bis
+der Rechtsnachfolger oder die zur Interessenwahrung verpflichtete Behörde in der
+Lage ist, es selbst zu tun.
 
 c. Erlöschen
 
@@ -536,12 +540,12 @@ c. Erlöschen
 
 Die Vollmacht erlischt ferner durch Widerruf seitens des Vollmachtgebers oder
 durch Verzicht des Bevollmächtigten. Im letztern Falle ist der Bevollmächtigte aber
-verpflichtet, noch während 14 Tagen für den Vollmachtgeber zu handeln, soweit dies
-nötig ist, um ihn vor Rechtsnachteilen zu schützen.
+verpflichtet, noch während 14 Tagen für den Vollmachtgeber zu handeln, soweit
+dies nötig ist, um ihn vor Rechtsnachteilen zu schützen.
 3
 
 Widerruf und Verzicht sind der Gegenpartei und dem Gerichte mitzuteilen; sie erlangen diesem gegenüber erst Gültigkeit mit dieser Mitteilung.
-Art. 31e2
+Art. 31e 2
 1
 
 Ohne Vollmacht vorgenommene Prozesshandlungen sind nichtig. Der ohne Vollmacht handelnde Vertreter ist zur Bezahlung sämtlicher Prozesskosten zu verurteilen. Weitere Schadenersatzansprüche bleiben vorbehalten.
@@ -552,7 +556,7 @@ Vollmacht
 2
 
 Bei nachträglicher Ermächtigung gelten jedoch die vorgenommenen Prozesshandlungen als genehmigt.
-Art. 31f3
+Art. 31f 3
 1
 
 Vor Vermittleramt kann sich eine Partei durch eine handlungsfähige Person vertreten lassen.
@@ -561,41 +565,42 @@ Vor Vermittleramt
 
 2
 
-Bei Streitigkeiten unter Kantonseinwohnern ist die Parteivertretung nur in Fällen von
-erwiesener Krankheit oder längerer dringender Landesabwesenheit zulässig.
+Bei Streitigkeiten unter Kantonseinwohnern ist die Parteivertretung nur in Fällen
+von erwiesener Krankheit oder längerer dringender Landesabwesenheit zulässig.
 3
 
 Will eine Partei sich vertreten lassen, so ist die Gegenpartei sofort davon zu verständigen. Wird diese Mitteilung unterlassen, so kann die Gegenpartei auf Kosten
 des Fehlbaren einen neuen Vorstand verlangen.
-Art. 31g4
-In Ehestreitsachen, Vaterschaftsprozessen, Nachlass- und Notstundungsverfahren
-ist vor Gericht nur eine Verbeiständung, nicht aber eine Vertretung zulässig. Über
-Ausnahmen entscheidet das Gericht.
+Art. 31g 4
+In Ehestreitsachen, Streitigkeiten aus eingetragener Partnerschaft, Vaterschaftsprozessen, Nachlass- und Notstundungsverfahren ist vor Gericht nur eine Verbeistän-
+
 1 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
 2 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
 3 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002). Abgeändert (Abs. 1
 und 3) durch LdsgB vom 27. April 2003.
-4 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
+4 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002). Ergänzt durch LdsgB
+vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
 Verbeiständung
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-181
+173.000
 
 10
 
+dung, nicht aber eine Vertretung zulässig. Über Ausnahmen entscheidet das Gericht.
 Art. 32
 Amtssprache
 
 Richter, Beteiligte und mitwirkende Dritte bedienen sich der deutschen Sprache.
-Art. 33
 
 Übersetzung und
 andere Hilfsmittel
 
 1
 
+Art. 33
 Können sich Richter, Beteiligte und mitwirkende Dritte nicht verständigen, wie es
 die Wahrung des rechtlichen Gehörs erfordert, zieht der Richter einen Übersetzer
 oder eine andere geeignete Hilfsperson bei.
@@ -606,7 +611,7 @@ Die Vorschriften über die Sachverständigen werden sinngemäss angewendet.
 3
 
 Mündliche Aussagen können in solchen Fällen durch schriftliche ersetzt werden.
-Art. 34
+Art. 34 1
 
 Öffentlichkeit der
 Verhandlungen
@@ -621,9 +626,8 @@ Verhandlungen vor dem Richter sind öffentlich. Die Urteilsberatungen sind gehei
 Die Öffentlichkeit ist ausgeschlossen:
 a) wenn ohne Verhandlung aufgrund schriftlicher Eingaben entschieden wird;
 b) vor dem Vermittler und vor der Schlichtungsstelle;
-c) in Prozessen aus Ehe-, Verwandtschafts- und Vormundschaftsrecht;
-d) in der Jugendstrafrechtspflege;
-e) wenn ein überwiegendes öffentliches Interesse oder schutzwürdige Privatinteressen es erfordern.
+c) in Prozessen aus Ehe-, Verwandtschafts- und Vormundschaftsrecht sowie eingetragener Partnerschaft;
+d) wenn ein überwiegendes öffentliches Interesse oder schutzwürdige Privatinteressen es erfordern.
 3
 
 Der Gerichtspräsident kann im Fall des Ausschlusses der Öffentlichkeit einzelne
@@ -649,20 +653,24 @@ Veröffentlichung
 1
 
 Der Richter kann Entscheide von allgemeinem Interesse in geeigneter Weise bekanntgeben.
+
+1 Aufgehoben (Abs. 2 lit. d, bisherige lit. e wird zu lit. d) durch JStPO vom 24. April 2005 (Inkrafttreten:
+1. Januar 2007) Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+11
+
+173.000
+
 2
 
 Die Gerichte veröffentlichen Entscheide von grundsätzlicher Bedeutung im Geschäftsbericht über die Staatsverwaltung und Rechtspflege.
 3
 
 Die Namen der Beteiligten werden in der Regel nicht erwähnt.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-11
-
-181
-
 II. Geschäftsordnung
 Art. 37
+
 1
 
 Die Geschäfte des Gerichtes, der Abteilungen und Kommissionen leitet deren Präsident.
@@ -698,8 +706,9 @@ Präsidialentscheid
 2
 
 Er begründet das Erkenntnis kurz und setzt den Beteiligten eine Frist von sieben
-Tagen an, innert welcher durch einfache Erklärung ein Entscheid des Gerichtes verlangt werden kann.
-Art. 401
+Tagen an, innert welcher durch einfache Erklärung ein Entscheid des Gerichtes
+verlangt werden kann.
+Art. 40 1
 1
 
 Der Gerichtsschreiber:
@@ -707,9 +716,6 @@ a) hat im Gericht beratende Stimme mit Antragsrecht, führt Protokolle und verfa
 die Entscheide;
 b) wirkt auf Verlangen des Präsidenten in Einzelrichterfällen mit;
 c) erlässt im Auftrage des Präsidenten prozessleitende Verfügungen.
-
-Gerichtsschreiber
-
 2
 
 Er steht unter der unmittelbaren Aufsicht des Gerichtspräsidenten seiner Instanz.
@@ -718,21 +724,24 @@ Er steht unter der unmittelbaren Aufsicht des Gerichtspräsidenten seiner Instan
 
 Sofern ein Gerichtsschreiber in den Ausstand tritt oder wenn andere Gründe es
 rechtfertigen, wird von der Standeskommission auf Antrag des zuständigen Gerichtspräsidenten ein ausserordentlicher Gerichtsschreiber gewählt.
-Art. 41
-Richter, Gerichtsschreiber und Rechtsanwälte tragen in den Verhandlungen dunkle
-Kleidung.
 
 1 Ergänzt (Abs. 1 lit. c) durch LdsgB vom 29. April 2001.
 
-Kleidung
+Gerichtsschreiber
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-181
+173.000
 
 12
 
+Art. 41
+Kleidung
+
+Richter, Gerichtsschreiber und Rechtsanwälte tragen in den Verhandlungen dunkle
+Kleidung.
 Art. 42
+
 Gerichtspolizei
 a. Vorkehren
 
@@ -788,32 +797,30 @@ Unzuständiger
 Richter
 
 Eingaben an einen unzuständigen Richter werden der zuständigen Behörde überwiesen. Der Absender ist zu benachrichtigen.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+13
+
+173.000
+
 IV. Eröffnung von Mitteilungen und Entscheiden
 Art. 47
+1
+
+Vorladungen, Entscheide und andere Mitteilungen des Richters werden in der Regel durch die Post, wenn notwendig durch die Polizei, zugestellt.
 
 Art der Eröffnung
 
-1
-
-Vorladungen, Entscheide und andere Mitteilungen des Richters werden in der Regel
-durch die Post, wenn notwendig durch die Polizei, zugestellt.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-13
-
-181
-
 2
 
-Ist der Aufenthaltsort des Empfängers unbekannt, wird die Mitteilung, von Entscheiden der Rechtsspruch, im amtlichen Publikationsorgan veröffentlicht. Der Richter
-kann zusätzlich eine andere Art der Veröffentlichung anordnen. Die Veröffentlichung
-ist auch zulässig, wenn die Zahl der Empfänger sehr gross oder schwer bestimmbar
-ist.
+Ist der Aufenthaltsort des Empfängers unbekannt, wird die Mitteilung, von Entscheiden der Rechtsspruch, im amtlichen Publikationsorgan veröffentlicht. Der Richter kann zusätzlich eine andere Art der Veröffentlichung anordnen. Die Veröffentlichung ist auch zulässig, wenn die Zahl der Empfänger sehr gross oder schwer
+bestimmbar ist.
 Art. 48
 1
 
 Eine Zustelladresse in der Schweiz haben zu bezeichnen:
-a) Beteiligte, die längere Zeit von ihrem schweizerischen Wohnsitz abwesend sind;
+a) Beteiligte, die längere Zeit von ihrem schweizerischen Wohnsitz abwesend
+sind;
 b) Beteiligte, die im Ausland wohnen.
 
 Zustelladresse
@@ -857,6 +864,15 @@ grundsätzlich Gebühren bis Fr. 20’000.—.
 2
 
 Der Gebührenrahmen erhöht sich in besonders aufwendigen Fällen und bei Streitwerten von mehr als Fr. 1’000’000.— auf das Doppelte.
+
+Gebühren
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+173.000
+
+14
+
 3
 
 Der Gebührenrahmen ist indexgebunden (Landesindex der Konsumentenpreise,
@@ -865,20 +881,10 @@ Stand 31. März 1999).
 
 Die nähere Ausgestaltung des Gebührentarifs wird durch den Grossen Rat auf dem
 Verordnungsweg geregelt.
-
-Gebühren
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-181
-
-14
-
 Art. 52
 Andere Gerichtskosten
 
 Die Kosten für Augenscheine, Zeugenbefragungen, Expertisen usw. werden entsprechend dem tatsächlichen Aufwand zu den Gerichtsgebühren hinzugerechnet.
-Art. 53
 
 Unentgeltliche
 Rechtspflege
@@ -886,8 +892,10 @@ a. Voraussetzungen
 
 1
 
-Eine Partei hat Anspruch auf Bewilligung der unentgeltlichen Rechtspflege, wenn ihr
-die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die Prozesskosten aufzubringen.
+Art. 53
+Eine Partei hat Anspruch auf Bewilligung der unentgeltlichen Rechtspflege, wenn
+ihr die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die
+Prozesskosten aufzubringen.
 2
 
 Die unentgeltliche Rechtspflege wird nicht bewilligt:
@@ -905,12 +913,12 @@ a) die Befreiung von Vorschüssen und Sicherheitsleistungen;
 b) die Befreiung von den amtlichen Kosten;
 c) die Bestellung eines Rechtsvertreters; dieser wird durch den Staat entschädigt,
 sofern kein Rückgriff auf die kostenpflichtige Gegenpartei möglich ist.
-Art. 55
 
 c. Verfahren
 
 1
 
+Art. 55
 Gesuche um unentgeltliche Rechtspflege können mit einer kurzen Begründung,
 unter Einreichung der Akten und Angabe der Parteibegehren im Hauptverfahren,
 jederzeit beim jeweiligen Gericht gestellt werden.
@@ -927,20 +935,20 @@ Art. 56
 d. Entzug
 
 Die Bewilligung zur unentgeltlichen Rechtspflege wird entzogen, soweit die Voraussetzungen nicht erfüllt waren oder im Laufe des Verfahrens dahinfallen.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+15
+
+173.000
+
 Art. 57
-
-e. Nachforderung
-
 1
 
 Wenn die wirtschaftlichen Verhältnisse einer Partei, insbesondere bei günstigem
 Prozessausgang, es gestatten, kann sie zur Nachzahlung der gesamten, vom Staat
 übernommenen Kosten, verpflichtet werden.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-15
-
-181
+e. Nachforderung
 
 2
 
@@ -989,8 +997,9 @@ Vorladungen
 a. Form
 
 Art. 62
-Wer auf Vorladungen hin innert einer halben Stunde nach der festgesetzten Zeit unentschuldigt nicht erscheint oder die Beteiligung an der Verhandlung ablehnt, kann
-als ausgeblieben betrachtet werden.
+Wer auf Vorladungen hin innert einer halben Stunde nach der festgesetzten Zeit
+unentschuldigt nicht erscheint oder die Beteiligung an der Verhandlung ablehnt,
+kann als ausgeblieben betrachtet werden.
 
 b. Ausbleiben
 
@@ -1004,19 +1013,19 @@ Fristenlauf.
 Wird eine Frist nach Monaten bemessen, endet sie am Tag, der durch seine Zahl
 dem Tag der Fristeröffnung entspricht, oder, wenn der Tag fehlt, am letzten Tag des
 Monats.
+
+Fristenlauf
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+173.000
+
+16
+
 3
 
 Wird eine Eingabe rechtzeitig einer unzuständigen Stelle eingereicht, gilt die Frist
 als eingehalten, wenn die Überweisung an die zuständige Stelle vorgeschrieben ist.
-
-Fristenlauf
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-181
-
-16
-
 Art. 64
 Wiederherstellung
 a. Voraussetzung
@@ -1031,9 +1040,9 @@ Der Richter kann die Wiederherstellung anordnen, wenn den Säumigen ein leichtes
 Verschulden trifft oder wenn der Verfahrensgegner zustimmt.
 3
 
-Die Wiederherstellung kann auch erfolgen, nachdem ein Endentscheid ergangen ist.
+Die Wiederherstellung kann auch erfolgen, nachdem ein Endentscheid ergangen
+ist.
 Art. 65
-
 b. Zuständigkeit
 
 Über die Wiederherstellung entscheidet der Richter, bei dem der Vorladungstermin
@@ -1076,24 +1085,22 @@ b) der Entscheid über die Wiederherstellung einer Rechtsmittelfrist nach den Vo
 2
 
 Für andere Entscheide bleiben die Vorschriften über die Rechtsverweigerungsbeschwerde vorbehalten.
-Art. 69
-Gerichtsferien
-a. Dauer
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+17
+
+173.000
+
+Art. 69
 Die Gerichtsferien dauern:
 a) vom siebten Tage vor Ostern bis und mit dem siebten Tage nach Ostern;
 b) vom 15. Juli bis und mit 15. August;
+c) vom 18. Dezember bis und mit 2. Januar.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-17
+Gerichtsferien
+a. Dauer
 
-c)
-
-181
-
-vom 18. Dezember bis und mit 2. Januar.
 Art. 70
-
 1
 
 Während der Gerichtsferien stehen gesetzliche und richterliche Fristen still. Ausgenommen bleiben Fristen, die drei Monate und mehr betragen.
@@ -1103,14 +1110,13 @@ b. Wirkung
 2
 
 Die Beteiligten dürfen nicht zu Verhandlungen aufgeboten werden.
-Art. 711
+Art. 71 1
 
 1
 
 Die Gerichtsferien gelten nicht:
 a) vor dem Vermittler und vor der Schlichtungsstelle;
-b) in ehe-, miet-, pacht- und arbeitsrechtlichen Streitigkeiten, wenn in erster Instanz
-der Bezirksgerichtspräsident zuständig ist;
+b) in ehe-, miet-, pacht- und arbeitsrechtlichen Streitigkeiten, wenn in erster Instanz der Bezirksgerichtspräsident zuständig ist;
 c) im summarischen und im beschleunigten Verfahren;
 d) in Streitigkeiten über die fürsorgerische Freiheitsentziehung.
 
@@ -1152,28 +1158,28 @@ Art. 74
 
 Die Ablehnung der Erläuterung kann mit dem gleichen Rechtsmittel weitergezogen
 werden wie der Entscheid, dessen Erläuterung beantragt wird.
-2
-
-Entspricht der Richter dem Gesuch, eröffnet er den Entscheid neu.
-
 1 Abgändert (lit. b) durch LdsgB vom 29. April 2001.
 
 c. Weiterzug
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-181
+173.000
 
 18
 
+2
+
+Entspricht der Richter dem Gesuch, eröffnet er den Entscheid neu.
 Art. 75
+
 Berichtigung
 
 Offenkundige Versehen eines Entscheides, wie Schreibfehler, Rechnungsirrtümer
 oder irrige Bezeichnung der Beteiligten lässt der Gerichtspräsident ohne weiteres
 berichtigen.
-D. Schlussbestimmung1
-Art. 76 - 802
+D. Schlussbestimmung 1
+Art. 76 - 80 2
 Art. 81
 
 Inkrafttreten
