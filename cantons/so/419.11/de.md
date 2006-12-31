@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "419.11"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/76067/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/76072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15201"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 419.11
 Gesetz über Ausbildungsbeiträge
 (Stipendiengesetz)
-Vom 30. Juni 1985
+Vom 30. Juni 1985 (Stand 1. Januar 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 31 Ziffer 1 und Artikel 50 Absatz 2 der Kantonsverfassung vom 23. Oktober 1887
@@ -130,30 +130,35 @@ Für die Beitragsgewährung massgebende Grundlagen
 Ausbildungsbeiträge entsprechen grundsätzlich den anerkannten Ausbildungs- und Lebenshaltungskosten des Bewerbers, abzüglich dessen zumutbarer Eigenleistungen, der zumutbaren Leistungen seiner Eltern, seines Ehegatten oder anderer gesetzlich Verpflichteter sowie Leistungen
 Dritter.
 2
-Wenn der Bewerber das 25. Altersjahr überschritten hat und
-a) verheiratet ist oder
+Wenn der Bewerber oder die Bewerberin das 25. Altersjahr überschritten
+hat und
+a) verheiratet ist, in eingetragener Partnerschaft lebt oder
 b) eine erste Ausbildung abgeschlossen hat und mindestens seit zwei
 Jahren von den Eltern finanziell unabhängig ist,
 wird von den Eltern ein Beitrag nur vorausgesetzt, wenn diese in guten
-wirtschaftlichen Verhältnissen leben. Vorbehalten bleibt Absatz 3.
+1
+wirtschaftlichen Verhältnissen leben. Vorbehalten bleibt Absatz 3. )
 3
-Wenn sich beide Ehegatten in Ausbildung befinden, wird die Beitragsberechtigung für jeden Gatten aufgrund seiner Verhältnisse, unter Berücksichtigung der finanziellen Verhältnisse seiner Eltern beziehungsweise der
-für seine Ausbildung Pflichtigen festgesetzt.
+Wenn sich beide Ehegatten oder beide eingetragenen Partner in Ausbildung befinden, wird die Beitragsberechnung für jede Person aufgrund
+ihrer Verhältnisse, unter Berücksichtigung der finanziellen Verhältnisse
+ihrer Eltern beziehungsweise der für ihre Ausbildung Pflichtigen, festge2
+setzt. )
 1
 
 § 9.
 Beitragshöhe
 1
-1
-Die Stipendien betragen pro Ausbildungsjahr höchstens: )
-a) 13’000 Franken für Ledige;
-b) 18’000 Franken für Verheiratete;
-c) 26’000 Franken für verheiratete Bewerber zusammen, wenn sich beide
-in einer Ausbildung befinden.
+Die Stipendien betragen pro Ausbildungsjahr höchstens:
+a) 13'000 Franken für Ledige;
+b) 18'000 Franken für zwei Personen, die miteinander verheiratet sind
+oder in eingetragener Partnerschaft leben;
+c) zusammen 26'000 Franken für Bewerber, die miteinander verheiratet
+sind oder in eingetragener Partnerschaft leben, wenn sich beide in ei3
+ner Ausbildung befinden. )
 Leben Kinder von Bewerbern in deren Haushalt, so wird der Höchstansatz
 pro Kind um 3000 Franken erhöht.
 2
-2
+4
 Darlehen können bis zu einem Betrag von 15’000 Franken ) pro Jahr, aber
 höchstens bis zu einem Gesamtbetrag von 50’000 Franken, gewährt werden.
 3
@@ -168,34 +173,42 @@ Verhältnissen angepasst werden.
 § 10. Pflichten der Beitragsempfänger
 1
 Beitragsempfänger haben der Stipendienabteilung des Departementes
-3
+5
 für Bildung und Kultur ) alle für die Zusprechung und Bemessung der
 Ausbildungsbeiträge erheblichen Umstände wahrheitsgetreu innert Monatsfrist schriftlich zu melden, insbesondere:
-a) Änderung der Studienrichtung;
-b) Übertritt in eine andere Ausbildungsstätte;
-c) Wohnsitzwechsel des Bewerbers und dessen Eltern;
-d) Unterbruch des Studiums;
 ________________
 1
 
 )
-
+)
+)
+4
+)
+5
+)
 2
-
-)
-)
-
 3
 
-Beiträge festgesetzt durch KRB vom 4. Juli 1990; GS 91, 679.
-Inkrafttreten am 16. Oktober 1990.
+§ 8 Absatz 2 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+§ 8 Absatz 3 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+§ 9 Absatz 1 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
 Fassung vom 4. Juli 1990; GS 91, 679.
 neue Departementsbezeichnung ab 1. August 2000.
 
 3
 
 419.11
-e) Änderungen der massgebenden Einkommens- und Vermögensverhältnisse ;
+a)
+b)
+c)
+d)
+e)
+
+Änderung der Studienrichtung;
+Übertritt in eine andere Ausbildungsstätte;
+Wohnsitzwechsel des Bewerbers und dessen Eltern;
+Unterbruch des Studiums;
+Änderungen der massgebenden Einkommens- und Vermögensverhältnisse ;
 f) Änderung des Zivilstandes;
 g) Abschluss oder Abbruch des Studiums.
 2
@@ -228,20 +241,19 @@ Der Kantonsrat bewilligt mit dem Voranschlag die für die Ausrichtung
 von Stipendien, Darlehen und weiteren kantonalen Beiträgen erforderlichen Mittel.
 2
 Bundesbeiträge fallen dem Kanton zu.
-§ 14. Zuständigkeit der Stipendienabteilung
+§ 14. Zuständigkeit des Regierungsrates
 Der Regierungsrat erlässt die Vollzugsbestimmungen. Er regelt insbesondere:
-a) die Arten der anerkannten Ausbildungsziele und Ausbildungsstätten (§
-2);
+a) die Arten der anerkannten Ausbildungsziele und Ausbildungsstätten
+(§ 2);
 b) den Begriff des stipendienrechtlichen Wohnsitzes (§ 5 Abs. 1);
 c) Bemessung, Sicherstellung, Rückzahlung und Einzelheiten der Verzinsung der Darlehen (§ 7 Abs. 2);
 d) die Einzelheiten der für die Beitragsgewährung massgebenden
 Grundlagen (§ 8 Abs. 1);
-e) die Modalitäten der Rückerstattung (§ 11).
-
 4
 
 419.11
-§ 15. Zuständigkeit des Regierungsrates
+e) die Modalitäten der Rückerstattung (§ 11).
+§ 15. Zuständigkeit der Stipendienabteilung
 Für alle Verfügungen aufgrund dieses Gesetzes ist die Stipendienabteilung
 1
 des Departementes für Bildung und Kultur ) zuständig.
@@ -249,7 +261,7 @@ des Departementes für Bildung und Kultur ) zuständig.
 Gegen Verfügungen der Stipendienabteilung kann innert 10 Tagen beim
 2
 Departement für Bildung und Kultur ) Beschwerde erhoben werden. Ent3
-scheide des Departementes für Bildung und Kultur )können innert 10
+scheide des Departementes für Bildung und Kultur ) können innert 10
 Tagen an das Verwaltungsgericht weitergezogen werden.
 § 17. Aufhebung des kantonalen Stipendienfonds
 Der durch das Gesetz über Stipendien und Ausbildungsdarlehen vom
@@ -296,6 +308,7 @@ neue Departementsbezeichnung ab 1. August 2000.
 GS 83, 82.
 GS 85,573.
 Inkrafttreten der Änderungen vom:
-- 25. Juni 2003 am 1. August 2003.
+- 25. Juni 2003 am 1. August 2003;
+- 28. Juni 2006 am 1. Januar 2007.
 
 5
