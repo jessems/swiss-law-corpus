@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/122054/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -32,9 +32,10 @@ II. Président du tribunal
 1 Sous réserve de dispositions légales dérogatoires, le président du tribunal est compétent en matière de
 
 mesures et d'ordonnances à prendre ou à rendre en procédure sommaire.
-2 Cela concerne notamment les dispositions suivantes du Code civil suisse, du Code des obligations et de
+2 Cela concerne notamment les dispositions suivantes du Code civil suisse, du Code des obligations, de
 
-la présente loi:
+la loi fédérale du 18 juin 2004 sur le partenariat enregistré entre personnes du même sexe (loi sur le
+partenariat enregistré, LPart) et de la présente loi: [Teneur du 8. 9. 2005]
 CCS [Teneur du 19. 2. 2004]
 Art. 28 l. Réponse dans les médias;
 Art. 35. Déclaration d'absence;
@@ -62,8 +63,8 @@ Art. 604, 3e al. Mesures conservatoires à ordonner pour la sauvegarde des droit
 insolvable;
 Art. 611, 2e al. Formation des lots dans les partages;
 Art. 612, 3e al. Décision quant au mode de la vente aux enchères de certains biens de la succession;
-Art. 647, 2e al., ch. 1. Décision ordonnant l'exécution d'actes d'administration indispensables en cas de
 
+Art. 647, 2e al., ch. 1. Décision ordonnant l'exécution d'actes d'administration indispensables en cas de
 copropriété;
 Art. 662, 3e al. Inscription au registre foncier à ordonner en cas de prescription extraordinaire;
 Art. 699, 1er al. Défense d'entrer dans les forêts et pâturages d'autrui et de s'approprier les baies,
@@ -123,8 +124,8 @@ en matière de procédure de contrôle spécial d'une société anonyme;
 Art. 697 h, 2e al. Octroi du droit de consulter les comptes annuels, les comptes de groupe et les rapports
 de révision aux créanciers et créancières;
 Art. 699, 4e al. Convocation de l'assemblée générale à la demande d'actionnaires;
-Art. 706 a, 2e al. Désignation d'un représentant ou d'une représentante de la société anonyme quand le
 
+Art. 706 a, 2e al. Désignation d'un représentant ou d'une représentante de la société anonyme quand le
 conseil d'administration attaque une décision de l'assemblée générale;
 Art. 727 e, 3e al. Révocation du réviseur ou de la réviseuse d'une société anonyme;
 Art. 727 f, 2e et 4e al. Désignation d'un organe de révision d'une société anonyme à la requête du préposé
@@ -140,6 +141,14 @@ Art. 1165, 3e al. Convocation, à la requête de créanciers, de l'assemblée de
 emprunts par obligation;
 Art. 2, 2e al. des dispositions finales. Dissolution d'une société anonyme qui n'adapte pas ses statuts au
 nouveau droit.
+LPart [Introduit le 8. 9. 2005]
+Art. 13, al. 2 et 3 Décisions relatives au devoir d'entretien;
+Art. 14, al. 2 Autorisation d’un partenaire enregistré lors d’actes juridiques concernant la demeure
+commune;
+Art. 15, al. 2 et 4 Extension et retrait du pouvoir de représentation d’un partenaire enregistré;
+Art. 16, al. 2 Obligation de fournir des renseignements;
+Art. 17, al. 2 et 4 Mesures lors de la suspension de la vie commune;
+Art. 20, 22, 23, 24 Mesures en vue de protéger les biens d’un partenaire enregistré.
 Li
 Art. 118. Autorisation de porter des défenses en matière possessoire;
 3 ... [Abrogé le 22. 11. 1989]
@@ -148,8 +157,8 @@ Art. 3 [Teneur du 14. 3. 1995]
 2. Compétence en procédure ordinaire [Teneur du 22. 11. 1989]
 1 Le président du tribunal est compétent dans tous les cas devant être tranchés en procédure ordinaire
 
-qui relèvent du Code civil suisse, du Code des obligations et de la présente loi à moins qu'ils ne soient
-attribués à une autre juridiction.
+qui relèvent du Code civil suisse, du Code des obligations, de la loi sur le partenariat enregistré et de la
+présente loi à moins qu'ils ne soient attribués à une autre juridiction. [Teneur du 8. 9. 2005]
 2 Il est toujours compétent dans les cas ci-après prévus par le Code civil suisse: [Alinéa 2 selon teneur du
 
 19. 2. 2004]
@@ -167,11 +176,19 @@ Art. 373. Pour prononcer l'interdiction;
 Art. 12 a du titre final. Pour prononcer la révocation des adoptions qui ont eu lieu avant l'entrée en vigueur
 des nouvelles dispositions de la loi fédérale du 30 juin 1972 modifiant le Code civil suisse, et qui ne sont
 pas soumises au nouveau droit.
+3 Il est toujours compétent dans les cas ci-après prévus par la loi sur le partenariat enregistré: [Introduit le
+
+8. 9. 2005]
+
+Art. 3, al. 2 Refus du consentement à l’enregistrement du partenariat
+Art. 9 et 10 Déclaration d’annulation du partenariat enregistré
+Art. 29 à 34 Dissolution du partenariat enregistré.
 Art. 4 [Teneur du 14. 3. 1995]
 III. Office des locations
 L'office des locations est l'autorité de conciliation compétente pour connaître des litiges ayant trait aux
 baux à loyer et aux baux à ferme non agricoles de choses immobilières conformément aux articles 274 a,
 1er alinéa et 301 CO.
+
 Art. 5 [Teneur du 22. 11. 1989]
 B. Autorités administratives
 I. Président du conseil municipal (maire)
@@ -183,7 +200,6 @@ famille atteintes de maladie mentale ou faibles d'esprit;
 Art. 720 et 721, 2e al. Pour recevoir avis des choses trouvées et en permettre la vente aux enchères
 publiques.
 Art. 6
-
 II. Conseil municipal
 1 Le conseil municipal ou l'autorité désignée par la commune sont compétents dans les cas ci-après
 
@@ -232,9 +248,14 @@ Art. 246, 2e al. Pour poursuivre contre le donataire l'exécution d'une charge i
 ou de plusieurs communes du même district.
 Art. 8 [Teneur du 26. 11. 1998]
 IV. Ministère public
-1 Le Ministère public est compétent dans les cas ci-après prévus par le Code civil suisse:
 
+1 Le Ministère public est compétent dans les cas ci-après pré-vus par le Code civil suisse et par la loi sur
+
+le partenariat enregistré: [Teneur du 8. 9. 2005]
+CCS [Teneur du 8. 9. 2005]
 Art. 106. Pour intenter l'action en annulation du mariage.
+LPart [Introduit le 8. 9. 2005]
+Art. 9, al. 2 Pour intenter l’action en annulation du partenariat enregistré.
 2 Les compétences attribuées aux magistrats du Ministère public par les lois en vigueur sont réservées.
 
 Art. 9 [Teneur du 14. 3. 1995]
@@ -245,7 +266,6 @@ CCS [Teneur du 19. 2. 2004]
 Art. 15 et 431. Pour prononcer l'émancipation;
 Art. 30. Pour autoriser les changements de nom;
 Art. 78. Pour demander la dissolution d'une association dont le but est illicite ou contraire aux mours;
-
 Art. 84. Pour exercer la surveillance sur les fondations qui par leur destination relèvent du canton, d'un ou
 de plusieurs districts ou de plusieurs communes;
 Art. 85 et 86. Pour modifier l'organisation ou la destination des fondations;
@@ -288,6 +308,7 @@ la forme des actes notariés sont déterminés par les dispositions de la légis
 3 Les formes spéciales prescrites par le Code civil suisse et leurs effets quant à la validité de certains
 
 actes demeurent réservés.
+
 Art. 12
 ... [Abrogé le 8. 2. 1978]
 Art. 13 [Teneur du 14. 3. 1995]
@@ -301,7 +322,6 @@ II. Publication spéciale
 1. Dans la Feuille officielle
 Les publications prévues dans les articles 36, 140, 167, 248, 351, 353, 358, 375, 377, 386, 397, 431, 435,
 440, 555, 558, 582, 662, 43 Titre final du CCS, 359 a CO et 68, 141, 1er alinéa, 142, 2e alinéa, et 143, 3e
-
 alinéa Li, doivent en outre toujours s'effectuer par insertion dans la Feuille officielle.
 Art. 15
 2. Triple publication
@@ -336,8 +356,14 @@ Art. 18 [Teneur du 26. 11. 1998]
 2 Le Conseil-exécutif peut édicter par voie d'ordonnance des prescriptions qui dérogent au droit régissant
 
 la fonction publique ou qui le complètent.
+Art. 18a [Introduit le 28. 11. 2006]
+3. Harmonisation des registres des habitants avec INFOSTAR
+Les offices de l’état civil transmettent les modifications de la banque de données centrale selon l’article
+45a du Code civil suisse du 10 décembre 1907 (CC) [RS 210] aux communes compétentes pour la tenue
+
+des registres des habitants. La transmission peut intervenir par voie électronique.
 Art. 19 [Teneur du 26. 11. 1998]
-3. Prescriptions du Conseil-exécutif [Teneur du 26. 11. 1998]
+4. Prescriptions du Conseil-exécutif [Teneur du 28. 11. 2006]
 1 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution du droit fédéral et du droit cantonal.
 2 Il règle notamment par voie d'ordonnance
 
@@ -422,6 +448,7 @@ sur l'aide sociale. [Teneur du 11. 6. 2001]
 
 Art. 21 [Teneur du 22. 11. 1989]
 B. Registre des régimes matrimoniaux [Teneur du 22. 11. 1989]
+
 1 Les offices du registre du commerce sont compétents pour recevoir les déclarations d'adoption de la
 
 législation du nouveau domicile faites en conformité des articles 52 ss LDIP.
@@ -445,7 +472,6 @@ mesures provisoires qui lui paraissent nécessaires.
 2 Le préfet statue après avoir entendu les père et mère, si possible, et pris les informations nécessaires; il
 
 communique sa décision aux père et mère et à l'autorité tutélaire.
-
 Art. 23
 II. Son rétablissement
 1 La demande en restitution de la puissance paternelle, avec énonciation des motifs à l'appui, est
@@ -508,7 +534,6 @@ ecclésiastiques [Teneur du 29. 10. 1997] délivre l'autorisation pour l'exploit
 conformément à l'article 316 CCS [RS 210] et aux dispositions d'exécution. [Ancien alinéa 3]
 Art. 26a [Introduit le 22. 11. 1989]
 2. Surveillance
-
 a exercée par l'autorité tutélaire ou un autre office
 L'autorité tutélaire ou un autre office désigné par la commune exerce la surveillance sur tous les enfants
 placés se trouvant dans la commune. En matière d'assistance aux enfants, ces organes sont habilités à
@@ -549,6 +574,7 @@ suprême. Les dispositions de l'article 23 a, 3e alinéa sont applicables par an
 du 14. 3. 1995]
 
 Art. 26d [Teneur du 14. 3. 1995]
+
 b Droit procédural applicable [Teneur du 14. 3. 1995]
 Pour ce qui est de la compétence et de la procédure, les voies de recours en matière de placement
 d'enfants sont régies par la présente loi, par la loi sur la procédure et la juridiction administratives [RSB
@@ -568,7 +594,6 @@ Si l'autorité de tutelle modifie des décisions touchant les intérêts de l'en
 CCS [RS 210]), les dispositions relatives à l'audition de l'enfant au sens de l'article 304e du Code de
 procédure civile du 7 juillet 1918 (CPC) [RSB 271.1] s'appliquent par analogie.
 Art. 27 [Teneur du 23. 6. 1993]
-
 F. Organisation de la tutelle
 I. Autorités de tutelle
 1. Autorité tutélaire ordinaire
@@ -603,6 +628,7 @@ alinéa 2 CCS; [Teneur du 19. 2. 2004]
 6. pour demander la déclaration d'absence dans le cas de l'article 550 CCS [RS 210].
 Art. 30
 4. Autorités de surveillance
+
 1 L'autorité de surveillance en matière de tutelle est en première instance le préfet et en instance
 
 supérieure le Conseil-exécutif.
@@ -625,7 +651,6 @@ la demande au préfet. Le conjoint et les parents débiteurs au sens de l'articl
 de l'exercice des droits civils en attendant qu'il soit statué sur la demande.
 Art. 32 [Teneur du 14. 3. 1995]
 2. En cas de consentement de la personne à interdire
-
 1 Le préfet entend personnellement la personne à interdire afin de se forger par lui-même une opinion.
 
 L'audition a lieu dans l'environnement habituel de la personne en cause si cette dernière le demande ou si
@@ -666,6 +691,7 @@ de tenir compte de la situation particulière de ceux-ci pour ce qui est de la c
 4 Le juge peut ordonner les compléments d'enquête qui lui paraissent nécessaires. Son jugement rendu, il
 
 le communique à toutes les personnes en cause, et dès qu'il est passé en force de chose jugée, le
+
 transmet au préfet. [Introduit le 14. 3. 1995]
 Art. 36 [Teneur du 14. 3. 1995]
 c Recours
@@ -724,6 +750,7 @@ autorités tutélaires de la commune bourgeoise de Berne.
 
 attaqués dans un délai de dix jours devant la Cour d’appel de la Cour suprême. L’article 23a est applicable
 par analogie à la procédure.
+
 Art. 41
 IV. Tuteur officiel [Teneur du 14. 3. 1995]
 Un tuteur officiel permanent peut être institué par exercer la tutelle quand il n'y a pas de personne apte à
@@ -742,7 +769,6 @@ L'inventaire public prévu à l'article 398, 3e alinéa, CCS sera dressé selon 
 l'inventaire public du droit successoral; l'administrateur de la masse est alors remplacé par le tuteur, le
 conseil légal [Teneur du 22. 11. 1989] ou le curateur.
 Art. 44
-
 VII. Garde des titres et autres, placement des avoirs en liquide [Teneur du 14. 3. 1995]
 1 L'autorité tutélaire prendra en sa garde les titres, objets de prix, documents importants et autres choses
 
@@ -804,7 +830,6 @@ y convoquer le tuteur et le pupille (art. 48 Li).
 
 de l'autorité tutélaire et fixe, en arrêtant le compte, le reliquat dû par le tuteur au pupille ou par celui-ci au
 tuteur.
-
 3 L'apurement sera transcrit dans le compte et communiqué à l'autorité tutélaire, ainsi qu'au pupille si c'est
 
 possible.
@@ -839,6 +864,7 @@ débours et à une indemnisation par voie d'ordonnance.
 principes énoncés dans la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP) [RSB
 620.0].
 Art. 53b [Introduit le 19. 2. 2004]
+
 XII. Privation de liberté à des fins d'assistance
 La privation de liberté à des fins d'assistance est régie par les dispositions de la loi spéciale.
 Art. 54
@@ -856,7 +882,6 @@ Art. 56
 ... [Abrogé le 22. 11. 1989]
 Art. 57 [Teneur du 20. 5. 1973]
 B. Successions en déshérence
-
 Les successions en deshérence sont dévolues à l'Etat. La moitié de la succession revient à la commune
 du dernier domicile du défunt.
 Art. 58
@@ -889,6 +914,7 @@ Ce fonctionnaire fait dresser inventaire
 1. lorsqu'un héritier est ou doit être placé sous tutelle;
 2. lorsqu'un héritier est absent en permanence et sans représentant;
 3. à la demande d'un des héritiers;
+
 4. quand le père ou la mère sont morts et qu'il y a des enfants mineurs.
 Art. 61 [Teneur du 21. 5. 2000]
 2. Mode de procéder
@@ -910,7 +936,6 @@ D. Bénéfice d'inventaire (Inventaire public)
 I. Autorité compétente
 La demande en bénéfice d'inventaire doit être faite par écrit au préfet du district où le défunt avait son
 dernier domicile.
-
 Art. 64
 II. Mode de procéder
 1. En général
@@ -948,6 +973,7 @@ Art. 67
 
 est tenu de prendre les mesures nécessaires pour qu'elles soient continuées, mais sans danger pour les
 créanciers.
+
 2 L'héritier qui voudra continuer les affaires du défunt devra y avoir été autorisé par le préfet, lequel fixera
 
 aussi, à la demande des autres héritiers, les sûretés qu'il aura à fournir (art. 585 CCS).
@@ -969,7 +995,6 @@ Art. 70
 ... [Abrogé le 21. 5. 2000]
 Art. 71
 VI. Autres cas d'inventaire public
-
 Les règles ci-dessus concernant le bénéfice d'inventaire (art. 63 à 70) s'appliquent par analogie aux
 successions en deshérence (art. 592 CCS).
 Art. 72 [Teneur du 21. 5. 2000]
@@ -1003,6 +1028,7 @@ fortune nette.
 
 l’inventaire.
 Art. 74 [Teneur du 21. 6. 1995]
+
 III. Estimation des immeubles en cas de partages successoraux
 Dans les partages successoraux, la valeur vénale des immeubles est fixée, conformément aux articles
 617, 618 et 619 CCS, par la commission d'estimation des lettres de rente.
@@ -1025,7 +1051,6 @@ I. Terres nouvelles [Teneur du 21. 6. 1995]
 
 terrain, changements de cours ou de niveau des eaux publiques, recul d'un glacier, ou d'autre manière
 encore, appartiennent à l'Etat.
-
 2 L'Etat peut attribuer ces terres aux propriétaires des fonds contigus ou les destiner à l'entretien du cours
 
 d'eau.
@@ -1064,6 +1089,7 @@ permanent au sens de l'article 660a CCS [RS 210].
 Art. 79 [Teneur du 7. 6. 1970]
 C. Droits de voisinage
 I. Constructions et plantations:
+
 1. Distances à la limite
 1 Pour les constructions qui dépassent, en n'importe quel point, le sol naturel de plus de 1,20 m, une
 
@@ -1085,7 +1111,6 @@ Art. 79b [Introduit le 7. 6. 1970]
 Les parties saillantes du bâtiment, telles qu'avant-toits, perrons et balcons, ne peuvent empiéter que de
 1,20 m au plus sur la distance à la limite, à compter du mur extérieur.
 Art. 79c [Introduit le 7. 6. 1970]
-
 4. Fosses d'aisances et à fumier
 1 Les installations destinées à recueillir les excréments, le purin, le fumier et d'autres détritus malodorants
 
@@ -1120,6 +1145,7 @@ c Exhaussement
 Chaque copropriétaire a le droit d'exhausser le mur coupe-feu ou de l'approfondir. Il supporte seul les
 frais qui résultent de ces travaux. Si le voisin bâtit en contiguïté au nouveau pan de mur, il paiera
 l'indemnité prévue à l'article 79f, 2e alinéa, ci-dessus.
+
 Art. 79h [Introduit le 7. 6. 1970]
 7. Murs de soutènement et talus
 a Obligation de construire; exécution
@@ -1145,7 +1171,6 @@ Art. 79k [Introduit le 7. 6. 1970]
 1 Les clôtures, telles que palissades, murs et haies, peuvent être établies à la limite si elles n'excèdent
 
 pas une hauteur de 1,20 m à compter du sol naturel du fonds le plus élevé.
-
 2 Les clôtures plus hautes seront éloignées de la limite d'une distance équivalant à l'excédent de leur
 
 hauteur, mais au maximum de 3 m.
@@ -1192,6 +1217,7 @@ protection de la nature et du patrimoine, ainsi que de la protection des allées
 Art. 79n [Introduit le 7. 6. 1970]
 11. Utilisation de murs placés à la limite
 Le voisin a le droit, sans être tenu à indemnité, d'établir, aux murs et aux parois situés à ou sur la limite,
+
 des installations qui ne causent point de dommages, notamment des espaliers.
 Art. 79o [Introduit le 7. 6. 1970]
 12. Droit de passage sur le fonds voisin
@@ -1213,7 +1239,6 @@ Art. 81
 III. Ouvrages servant à la vidange des forêts
 Les propriétaires dont les bois et forêts ne sont pas reliés suffisamment à une voie publique, peuvent
 exiger, contre pleine et entière indemnité, que leur soit concédé le droit d'établir les ouvrages nécessaires
-
 pour la vidange, telles que dévaloirs, glissoirs, etc.
 Art. 82
 IV. Droits de passage, de barre et d'irrigation et clôtures
@@ -1252,6 +1277,7 @@ II. Ouvrages de protection contre les éléments
 L'Etat et les communes ont le droit d'exiger, contre pleine et entière indemnité, la cession des terrains et
 l'établissement des servitudes foncières qui sont nécessaires pour construire des ouvrages de protection
 contre les phénomènes naturels tels qu'avalanches, tourmentes de neige, éboulements, inondations, etc.
+
 Les ouvrages existants qui servent à pareille fin ne peuvent pas être supprimés sans l'assentiment du
 conseil municipal.
 Art. 85
@@ -1268,7 +1294,6 @@ Est applicable au captage et à la dérivation des sources et des eaux souterrai
 26 mai 1907 sur l'utilisation des forces hydrauliques [Abrogée; actuellement L du 23. 11. 1997 sur l'utilisation
 des eaux; RSB 752.41].
 Art. 102
-
 F. Forêts et pâturages communs, etc., qui ne peuvent être partagés
 On ne peut partager les forêts, alpages, pâturages, fontaines et ruisseaux qui appartiennent à une
 corporation d'allmend ou à quelque autre association de ce genre, ou dont l'exploitation ou l'usage
@@ -1306,6 +1331,7 @@ registre de ces droits.
 2 Les droits d'alpage peuvent être aliénés et donnés en gage; toutefois il est interdit de les diviser en parts
 
 moindres qu'un quart de droit de pacage pour une vache et d'inscrire de telles parts au registre.
+
 3 Les contrats de vente et de mise en gage requièrent la forme authentique dans la mesure où le droit
 
 fédéral le prescrit pour des transactions immobilières. [Teneur du 21. 6. 1995]
@@ -1328,7 +1354,6 @@ I. Purge hypothécaire
 demande et que l'acquéreur y consent. [Teneur du 21. 6. 1995]
 Art. 108
 II. Créances de la Caisse hypothécaire
-
 La loi sur la Caisse hypothécaire, du 18 juillet 1875 [Abrogée, actuellement L du 7. 2. 1990 sur la DezenniumFinanz AG (LDFAG); abrogée le 5. 11. 2003 (ROB 03–108); RSB 951.11], est, jusqu'à sa révision, modifiée et
 complétée comme il suit:
 Art. 109
@@ -1362,10 +1387,10 @@ intéressés, pour les contributions que les propriétaires fonciers doivent ré
 pour l'établissement et l'entretien de rues, de routes, de trottoirs, de canaux d'égouts, de
 conduites d'eau et d'éclairage et autres ouvrages analogues. Il est loisible aux communes de
 faire inscrire pareille hypothèque dans le registre foncier;
+
 7. en faveur de la commune, en rang postérieur à tous les autres droits de gage, sur les immeubles
 des propriétaires fonciers ayant bénéficié de l'aide matérielle, pour assurer le remboursement de
 cette dernière en vertu de la loi sur l'aide sociale. [Introduit le 11. 6. 2001]
-
 Art. 110
 IV. Cédules hypothécaires et lettres de rente
 1. Contreseing
@@ -1382,7 +1407,6 @@ Art. 113 [Teneur du 21. 6. 1995]
 1 Les commissions d'estimation officielle des lettres de rente sont compétentes pour procéder à
 
 l'estimation officielle
-
 a
 
 du montant de la purge hypothécaire, conformément à l'article 107 Li,
@@ -1423,6 +1447,7 @@ IV. Droit de rétention de l'Etat
 exécutoire, un droit légal de rétention, découlant du droit public, sur les effets et les espèces trouvés en sa
 possession lors de son arrestation, de même que sur les objets, marchandises et valeurs séquestrés au
 cours de la procédure pénale. Ce droit n'existe que dans la mesure où les objets en question devraient
+
 être restitués au prévenu. Les objets insaisissables au sens de l'article 92 de la loi sur la poursuite [RS
 281.1] ne sont pas soumis à ce droit de rétention.
 2 Le juge instructeur doit prendre en cours d'instruction les mesures nécessaires à garantir le droit de
@@ -1451,7 +1476,6 @@ exécutoire, attribuer au lésé qui en fait la demande tout ou partie du produi
 acquis force de chose jugée. La décision est susceptible d'appel lorsque le produit de la réalisation ou le
 montant réclamé atteint 8000 francs. [Teneur du 14. 3. 1995]
 Art. 118 [Teneur du 22. 11. 1989]
-
 K. Protection de la possession par la voie pénale
 I. Défense comminatoire
 Si le possesseur d'un bien-fonds lui en fait la demande, le juge l'autorisera à porter une défense menaçant
@@ -1482,6 +1506,7 @@ La Direction de la justice, des affaires communales et des affaires ecclésiasti
 aux prescriptions fédérales, ordonner le recours au traitement électronique des données pour la tenue du
 registre foncier.
 Art. 122 [Teneur du 14. 3. 1995]
+
 II. Bureaux d'arrondissement du registre foncier
 1. Répartition en arrondissements [Teneur du 14. 3. 1995]
 1 Les registres fonciers des communes sont tenus par treize bureaux d'arrondissement.
@@ -1570,6 +1595,7 @@ dispositions de la loi sur le personnel.
 Art. 126
 IV. Inscription au registre foncier
 1. Immeubles du domaine public
+
 Les immeubles du domaine public appartenant soit à l'Etat, soit aux communes, seront immatriculés au
 registre foncier.
 Art. 127
@@ -1586,7 +1612,6 @@ Art. 131
 ... [Abrogé le 15. 1. 1996]
 Chapitre VI: Des obligations
 Art. 132 [Teneur du 16. 2. 1977]
-
 A. Enchères
 I. Ventes aux enchères publiques
 1 La vente aux enchères publiques doit être annoncée publiquement au moins huit jours à l'avance. Ce
@@ -1620,6 +1645,7 @@ B. Défense de morceler
 ... [Abrogé le 5. 12. 1986]
 Art. 136 [Teneur du 14. 3. 1995]
 C. Consignation de loyers ou de fermages [Teneur du 14. 3. 1995]
+
 La consignation de loyers ou de fermages au sens des articles 259g et 288, 1er alinéa CO s'effectue à
 l'office des locations du lieu où est située la chose louée ou affermée.
 Art. 137
@@ -1641,7 +1667,6 @@ Art. 138a
 Art. 139 [Teneur du 14. 3. 1995]
 G. Registre du commerce
 1. Organisation et autorité de surveillance [Teneur du 14. 3.1995]
-
 1 Le canton de Berne est divisé en quatre régions du registre du commerce, à savoir le Jura bernois-
 
 Seeland, Berne-Mittelland, l'Emmental-Haute-Argovie et l'Oberland bernois. Chaque région constitue un
@@ -1666,11 +1691,16 @@ dénonce à la Direction de la justice, des affaires communales et des affaires 
 1989]
 2 ... [Abrogé le 22. 11. 1989]
 
+Art. 140a [Introduit le 22. 11. 1989]
+III. Publication de l'inscription d'un représentant d'indivision
+Les inscriptions portant sur les représentants d'indivision (art. 341, 3e al. CCS) seront publiées une fois
+dans la Feuille officielle cantonale.
 Art. 141 à 156
 ... [Abrogés le 22. 11. 1989]
 Titre troisième: Dispositions transitoires
 Chapitre premier: De la famille
 Art. 157
+
 Biens de famille
 Les dispositions de la loi du 6 mai 1837 [RSB 212.225.1] demeurent réservées pour les caisses et
 fondations de famille qui existent encore dans l'ancienne partie du canton.
@@ -1698,7 +1728,6 @@ pour l'excédent créé des cédules hypothécaires.
 3 La case hypothécaire ne subira pas de changement.
 
 Art. 161
-
 2. Créances hypothécaires résultant d'une délégation de dette
 1 Il sera créé de même dans l'année qui suivra l'entrée en vigueur du Code civil suisse un nouveau titre
 
@@ -1754,7 +1783,6 @@ faire annoter ce droit au registre foncier conformément à l'article 814 du Cod
 Art. 167
 C. Registre foncier fédéral
 I. Introduction
-
 1 Le registre foncier fédéral sera introduit sur la base du cadastre des communes et des feuillets du
 
 registre foncier cantonal (loi du 27 juin 1909 [Abrogée par L du 14. 3. 1995 sur l'organisation des juridictions
@@ -1786,6 +1814,7 @@ en servitudes foncières) et inscrits comme tels, ou bien ils doivent être ment
 convenable.
 Art. 170 [Teneur du 14. 3.1995]
 IV. Direction des travaux de révision et d'introduction [Teneur du 14. 3.1995]
+
 1 Le Conseil-exécutif nomme un conservateur du registre foncier spécial chargé de diriger les travaux de
 
 révision des registres fonciers cantonaux et d'introduire le registre foncier fédéral pour l'ensemble du
@@ -1813,7 +1842,6 @@ La loi fédérale du 25 juin 1891 sur la condition de droit civil des citoyens �
 211.435.1] est applicable par analogie aux ressortissants d'une partie du canton qui sont domiciliés dans
 l'autre (art. 61 1er al. [Actuellement article 59, 1er alinéa] du Titre final CCS).
 Art. 174
-
 ... [Abrogé]
 Art. 175
 ... [Abrogé par le CPCB du 7. 7. 1918; RSB 271.1]
@@ -1843,6 +1871,7 @@ ne soient réservées par le Code civil suisse.
 2 Il en sera de même des dispositions de droit civil en vigueur dans le Jura bernois et Laufonnais [Teneur
 
 du 21. 6. 1978], en particulier du Code civil français et du Code de procédure civile français.
+
 3 Seront notamment abrogés les actes législatifs mentionnés dans le second appendice de la présente loi.
 
 Art. 178
@@ -1871,7 +1900,6 @@ Appendice
 BL II/391; en vigueur dès le 1. 1. 1912
 Modifications
 3.9.1939 L
-
 BL V/421 L concernant les préfets (art. 24); RSB 152.321; en vigueur dès le 1. 1. 1940
 29.10.1944 L
 BL 1944/141; L sur les impôts directs de l'Etat et des communes (art. 235); RSB 661.11; en vigueur dès le
@@ -1881,7 +1909,7 @@ BL 1952/33; L sur la réforme judiciaire (art. 5); en vigueur dès le 1. 8. 1952
 22.10.1961 L
 BL 1961/235; L sur la justice administrative (art. 94, ch. 7); RSB 155.21; en vigueur dès le 1. 1. 1962
 3.12.1961 L
-BL 1961/331; L sur les uvres sociales (art. 148); RSB 860.1; en vigueur dès le 1. 7. 1962
+BL 1961/331; L sur les œuvres sociales (art. 148); RSB 860.1; en vigueur dès le 1. 7. 1962
 26.5.1963 L
 BL 1963/81; L sur les améliorations foncières et les bâtiments agricoles (art. 75); RSB 913.1; en vigueur
 dès le 1. 10. 1963
@@ -1897,6 +1925,7 @@ d'attributions administratives du Conseil-exécutif (art. 18); en vigueur dès l
 BL 1970/234; en vigueur dès le 1. 1. 1971
 5.3.1972 L
 BL 1972/87; en vigueur dès le 1. 4. 1972
+
 6.9.1972 L
 BL 1972/301; en vigueur dès le 1. 1. 1973
 6.2.1973 L
@@ -1923,7 +1952,6 @@ BL 1993/445; en vigueur dès le 1. 1. 1994
 BL 1993/714; en vigueur dès le 1. 1. 1994
 24.3.1994 L
 ROB 94–89 (II.); L sur les finances de l'Etat de Berne; en vigueur dès le 1. 1. 1995
-
 21.6.1995 L
 ROB 95–109 (art. 21); L sur le droit foncier rural et le bail à ferme agricole; en vigueur dès le 1. 1. 1996
 14.3.1995 L
@@ -1934,7 +1962,7 @@ ROB 96–60 (Art. 54); L sur la mensuration officielle; en vigueur dès le 1. 9.
 29.10.1997 O
 ROB 97–96; en vigueur dès le 1. 1. 1998
 9.9.1997 L
-ROB 98–12 (II.); L sur les uvres sociales; en vigueur dès le 1. 7. 1998
+ROB 98–12 (II.); L sur les œuvres sociales; en vigueur dès le 1. 7. 1998
 26.11.1998 L
 ROB 99–60; en vigueur dès le 1. 1. 2000
 21.5.2000 L
@@ -1949,3 +1977,9 @@ ROB 04–70 (II.); Code de procédure civile du canton de Berne (CPC); en vigueu
 ROB 05–46; en vigueur dès le 1. 8. 2005
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
+
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
+28.11.2006 L
+ROB 07–50 (art. 16); L sur l'harmonisation des registres officiels (LReg); en vigueur dès le 1. 7. 2007
