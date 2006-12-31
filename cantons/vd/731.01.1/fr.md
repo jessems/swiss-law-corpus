@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "731.01.1"
 title: "RÈGLEMENT d'application de la loi du 5 septembre 1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public et de la loi du 12 mai 1948 réglant l'occupation et l'exploitation des eaux souterraines dépendant du domaine public cantonal"
 lang: "fr"
-version: "2002-09-23"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e438afcd-9800-41ca-9638-131b650fb7e6/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a692e7df-2c0b-49c8-b4a7-49af13ff59af/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18466"
 format: "portal-html"
 ---
@@ -506,23 +506,13 @@ arrête
 
 <sup>2</sup> Les réseaux doivent être conçus de manière à ménager le plus possible la beauté des sites et à limiter au strict minimum les supports des lignes aériennes dans les terres cultivables.
 
-###### Art. 72 Ristournes aux communes[^37]
+###### Art. 72 …[^37]
 
-<sup>1</sup> Le concessionnaire verse aux communes vaudoises dont il dessert directement les abonnés, une ristourne annuelle proportionnelle aux recettes brutes de la vente du courant sur leur territoire, abstraction faite des ventes à bas prix pour certaines applications industrielles (électrothermie, etc.).
+###### Art. 73 …[^38]
 
-<sup>2</sup> Les conventions de distribution conclues avec les communes contiendront toutes dispositions y relatives.
+###### Art. 74 …[^39]
 
-###### Art. 73 Barème[^38]
-
-<sup>1</sup> Le Conseil d'Etat arrête un barème fixant le montant minimum de la ristourne due aux communes.
-
-###### Art. 74 Droits acquis[^39]
-
-<sup>1</sup> Les communes restent au bénéfice des droits acquis en vertu des conventions de distribution actuellement en vigueur.
-
-###### Art. 75 Contestations[^40]
-
-<sup>1</sup> Les contestations entre concessionnaires et communes concernant la ristourne sont tranchées par le Conseil d'Etat, sous réserve de l'article 48 LUFH.
+###### Art. 75 …[^40]
 
 ###### Art. 76 Monopole des installations[^41]
 
