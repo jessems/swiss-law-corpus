@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Verordnung vom 29. Oktober 2003 über den Militärsport"
 short: "VATT"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Truppe
 512.38
 
 (VATT)
-vom 29. Oktober 2003 (Stand am 18. November 2003)
+vom 29. Oktober 2003 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes
@@ -47,7 +47,7 @@ den Armeewettkampf im Schiessen;
 
 c.
 
-die Tätigkeiten des «Conseil International du Sport Militaire, CISM» ;
+die Tätigkeiten des «Conseil International du Sport Militaire, CISM»;
 
 d.
 
@@ -369,34 +369,7 @@ Finanzverwaltung eine Unfallversicherung ab für nicht militärversicherte Perso
 die an ausserdienstlichen Tätigkeiten nach dieser Verordnung teilnehmen dürfen.
 
 3. Kapitel: Schlussbestimmungen
-Art. 28
-
-Rechtsschutz
-
-1 Gegen Verfügungen nicht vermögensrechtlicher Art der Gruppe Verteidigung, die
-
-sich auf diese Verordnung stützen, kann innert 30 Tagen beim Eidgenössischen
-Departement für Verteidigung, Bevölkerungsschutz und Sport Beschwerde geführt
-werden. Im übrigen gelten die Bestimmungen des Bundesgesetzes vom 20. Dezember 19683 über das Verwaltungsverfahren.
-2 Gegen Verfügungen vermögensrechtlicher Art der Gruppe Verteidigung, die sich
-
-auf diese Verordnung stützen, kann innert 30 Tagen bei der Rekurskommission des
-Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport
-
-2
-3
-
-6
-
-SR 833.1
-SR 172.021
-
-Ausserdienstliche Tätigkeit der Truppe
-
-512.38
-
-Beschwerde geführt werden. Der Beschwerdeentscheid der Rekurskommission
-unterliegt der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+Art. 283
 Art. 29
 
 Vollzug
@@ -404,7 +377,21 @@ Vollzug
 Die Gruppe Verteidigung vollzieht diese Verordnung und erlässt die nötigen Weisungen. Sie legt insbesondere die Einzelheiten fest über:
 a.
 
+2
+3
+
+6
+
 die Trainingskurs- und Wettkampftätigkeit von Kadern sowie Wettkämpferinnen und Wettkämpfern in den verschiedenen Disziplinen des CISM;
+
+SR 833.1
+Aufgehoben durch Ziff. II 38 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+
+Ausserdienstliche Tätigkeit der Truppe
+
+512.38
 
 b.
 
