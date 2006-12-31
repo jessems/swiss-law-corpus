@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "773.100"
 title: "Energiegesetz des Kantons Aargau"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/1361/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/493"
 format: "pdf"
 ---
@@ -473,8 +473,9 @@ Energiegesetz
 
 § 29
 1
-Wer Bestimmungen dieses Gesetzes, den gestützt darauf erlassenen Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse
-bis Fr. 50'000.– oder Haft bestraft.
+Wer Bestimmungen dieses Gesetzes, den gestützt darauf erlassenen
+Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit
+Busse bis Fr. 50'000.– bestraft. 1)
 2
 Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen
 durch Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser,
@@ -493,12 +494,12 @@ Die Verfolgungsverjährung beträgt 5 Jahre.
 1
 Die Verwaltungsstrafe kann für sich oder neben Massnahmen des Verwaltungszwanges angeordnet werden.
 2
-Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches 1) Anwendung.
+Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches 2) Anwendung.
 § 31
 Für Untersuchung und Beurteilung der Übertretung dieses Gesetzes sind
 die strafrichterlichen Behörden zuständig.
 2
-Der Gemeinderat kann Bussen bis Fr. 500.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung 2). Kommt eine Busse von über Fr. 500.– oder eine Haftstrafe in
+Der Gemeinderat kann Bussen bis Fr. 500.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung 3). Kommt eine Busse von über Fr. 500.– oder eine Haftstrafe in
 Frage, so erstattet der Gemeinderat beim Bezirksamt Strafanzeige.
 3
 Kanton und Gemeinden haben im Strafverfahren die Rechte einer Partei
@@ -512,9 +513,12 @@ Inkraftsetzung
 
 § 32
 Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+1) Fassung gemäss Ziffer I./15. der Übergangsverordnung über die Umsetzung der
 
-1) SR 311.0
-2) SAR 171.100
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 331).
+2) SR 311.0
+3) SAR 171.100
 
 10
 
