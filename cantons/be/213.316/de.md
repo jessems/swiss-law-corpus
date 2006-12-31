@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "de"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/121588/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/121599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -158,8 +158,8 @@ anordnen kann.
 Art. 14
 Zuständigkeit
 1. Grundsatz
-Hat eine vormundschaftliche Behörde die Unterbringung oder Zurückbehaltung angeordnet, so befindet sie
-auch über die Entlassung; in den andern Fällen entscheidet darüber die Anstaltsleitung.
+Hat eine vormundschaftliche Behörde die Unterbringung oder Zurückbehaltung angeordnet, so befindet
+sie auch über die Entlassung; in den andern Fällen entscheidet darüber die Anstaltsleitung.
 Art. 15
 2. Übertragung der Befugnis zur Entlassung
 1 Die Behörde kann in ihrem Entscheid über die Freiheitsentziehung die Befugnis zur Entlassung einer
@@ -448,9 +448,10 @@ vornherein aussichtslos erscheint oder die verlangten Prozesshandlungen offensic
 unzulässig sind.
 Art. 48
 Entschädigung des beigeordneten Rechtsbeistandes
-1 Die Entschädigung des beigeordneten Rechtsbeistandes wird durch das Dekret über die
+1 Die Entschädigung des beigeordneten Rechtsbeistandes wird durch die Bestimmungen des Kantonalen
 
-Anwaltsgebühren geregelt.
+Anwaltsgesetzes vom 28. März 2006 (KAG) [BSG 168.11] über die amtlich bestellten Anwältinnen und
+Anwälte geregelt. [Fassung vom 28. 3. 2006]
 2 Die betroffene Person hat dem Staat im Falle ihres Unterliegens die dem Rechtsbeistand
 
 zugesprochene Entschädigung zurückzuerstatten, wenn ihr die Bestellung eines Rechtsbeistandes nach
@@ -553,3 +554,5 @@ BAG 00–64, in Kraft am 1. 10. 2000
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
 18.4.2003 G
 BAG 04–8, in Kraft am 1. 3. 2004
+28.3.2006 G
+Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
