@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.41"
 title: "Vollziehungsverordnung zum Steuergesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/66461/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/66463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12910"
 format: "pdf"
 ---
@@ -179,8 +179,8 @@ ganzen Gebäudes mit Hilfe der Protokollmietwerte ermittelt.
 4
 
 Bei gemischter Wohn- und Geschäftsnutzung basiert der Mietwert der
-selbstbenutzten Wohnung auf dem durch die Schätzungskommission
-festgestellten anteiligen Steuerwert.
+selbstbenutzten Wohnung auf dem durch die amtliche Schätzung
+festgestellten anteiligen Steuerwert.6
 Art. 11
 
 b. ausserordentliche Bemessung
@@ -294,7 +294,7 @@ Unterhaltskosten gleichgestellt werden können.
 Als Pauschalabzug für Unterhaltskosten können geltend gemacht werden:
 a. 10 Prozent der Bruttoerträge, wenn das Erstellungsjahr der Gebäude zu
 Beginn der Steuerperiode nicht mehr als zehn Jahre zurückliegt;
-b. 20 Prozent der Bruttoerträge für ältere Gebäude.6
+b. 20 Prozent der Bruttoerträge für ältere Gebäude.7
 5
 Der Pauschalabzug nach Art. 34 Abs. 4 StG ist zulässig bis zu einem
 Bruttoertrag je Grundstück von Fr. 80 000.–. Der Regierungsrat regelt
@@ -329,13 +329,13 @@ Abzugsfähige Steuern (Art. 36 Bst. e StG)
 
 Zu den abziehbaren Steuern gehören insbesondere jene auf dem Umsatz
 von Gütern und Dienstleistungen und die Stempelabgaben.
-Art. 197
+Art. 198
 
 Kinderabzug (Art. 37 Bst. b StG)
 
 Der Kinderabzug steht dem Inhaber der elterlichen Sorge bzw. der
 elterlichen Obhut zu.
-Art. 208
+Art. 209
 
 Vollziehungsverordnung zum Steuergesetz
 
@@ -389,13 +389,11 @@ Schätzung von Grundstücken (Art. 45, 46 und 47 StG)
 
 1
 Die Schätzungswerte (Ertragswert, Realwert, Verkehrswert, Steuerwert)
-werden durch die kantonale Schätzungskommission gemäss dem
-Schätzungs- und Grundpfandgesetz9 und der zugehörigen Verordnung10
-festgelegt.
+werden nach den Bestimmungen des Schätzungs- und Grundpfandgesetzes10 und der zugehörigen Verordnung11 festgelegt.12
 2
 
 Der Netto-Steuerwert für die nichtlandwirtschaftlichen Grundstücke beträgt
-100 Prozent des Steuerwerts.11
+100 Prozent des Steuerwerts.13
 Art. 24
 
 Hausrat (Art. 43 Abs. 4 StG)
@@ -403,28 +401,29 @@ Hausrat (Art. 43 Abs. 4 StG)
 Hausrat und persönliche Gebrauchsgegenstände umfassen Möbel, Geschirr,
 Kleider, Wäsche, Hobbygeräte, ausgenommen Motorfahrzeuge und
 Sammlungen jeder Art.
-Vierter Abschnitt: Sachliche Bemessung12
-Art. 2513
-1
+Vierter Abschnitt: Sachliche Bemessung14
+Art. 2515
 
 Bemessung bei Selbstständigerwerbenden
 (Art. 62 StG und 63 StG)
+
+1
 
 Die Bemessung des Einkommens bei selbstständiger Erwerbstätigkeit
 gemäss Art. 62 Abs. 2 StG gilt auch bei Aufnahme oder Aufgabe der
 Erwerbstätigkeit oder bei neuer Festlegung des Zeitpunktes für den
 Geschäftsabschluss, wenn das daraus resultierende Geschäftsjahr mehr
 oder weniger als zwölf Monate umfasst.
-
-Vollziehungsverordnung zum Steuergesetz
-
-641.41
-
 2
 
 Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen
 Umfang für die Bemessung des für die Steuerperiode massgeblichen
 Einkommens herangezogen.
+
+Vollziehungsverordnung zum Steuergesetz
+
+641.41
+
 3
 
 Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des
@@ -437,7 +436,6 @@ Steuerpflicht, können die ordentlichen Gewinne für die Satzbestimmung nur
 auf Grund der Dauer des Geschäftsjahres auf zwölf Monate umgerechnet
 werden.
 4
-
 Die ordentlichen Gewinne eines Geschäftsjahres, das zwölf oder mehr
 Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger
 Steuerpflicht nicht umgerechnet.
@@ -473,13 +471,14 @@ Ein Zweck ist gemeinnützig, wenn er im Interesse der Allgemeinheit liegt
 und zudem nach dem Willen der juristischen Person die Leistungen in
 uneigennütziger Weise erbracht werden.
 2
+
 Im Interesse der Allgemeinheit kann insbesondere die Förderung von
 Schule, Kunst und Wissenschaft, von sozialer Fürsorge, öffentlicher
 Wohlfahrt, Kultur und Sport, Heimat- und Naturschutz liegen.
 3
-
 Von der Steuerpflicht befreit sind insbesondere Zweckverbände von
 Gemeinden und öffentlich-rechtlichen Korporationen sowie Genossenschaften, die ausschliesslich öffentliche Aufgaben erfüllen, wie Kehrichtoder Kadaververwertung und Abwasserreinigung.
+
 Art. 27
 
 Gewinnsteuer (Art. 77 bis 86 StG)
@@ -488,22 +487,22 @@ Die für die Besteuerung der natürlichen Personen geltenden Bestimmungen
 dieser Verordnung über die Abschreibungen (Art. 13) und über die
 Ersatzbeschaffung (Art. 14) gelten sinngemäss auch für die Besteuerung der
 juristischen Personen.
-Art. 2814
+Art. 2816
 
 Änderung des Steuerstatus (Art. 81 Abs. 5 StG)
 
 Bei der Änderung des Steuerstatus gemäss Art. 81 Abs. 5 StG werden die
 stillen Reserven im Zeitpunkt der Anerkennung als Holdinggesellschaft oder
 der Übertragung der Beteiligungen festgestellt. Die Feststellung des
-
-Vollziehungsverordnung zum Steuergesetz
-
-641.41
-
 Umfanges der stillen Reserven gilt als anfechtbare Verfügung im Sinne von
 Art. 205 StG; sie ist den von der Umstrukturierung betroffenen
 Kapitalgesellschaften oder Genossenschaften zu eröffnen.
+
+Vollziehungsverordnung zum Steuergesetz
+
 Art. 29
+
+641.41
 
 Nettoertrag aus Beteiligungen (Art. 88 Abs. 1 und 2 StG)
 
@@ -515,18 +514,17 @@ als Ertrag verbucht und dem steuerbaren Reingewinn zugerechnet worden
 sind.
 2
 
-... 15
+... 17
 
 Art. 30
 
 Holdinggesellschaften (Art. 89 StG)
 
 1
-
 Für die Beurteilung, ob die Beteiligungen oder die Erträge aus den
 Beteiligungen von Kapitalgesellschaften oder Genossenschaften mindestens
 zwei Drittel der gesamten Aktiven oder Erträge ausmachen, ist von den
-Verkehrswerten auszugehen. 16
+Verkehrswerten auszugehen. 18
 2
 
 Die vorübergehende Unterschreitung einer dieser Grenzen hat den Verlust
@@ -534,13 +532,13 @@ des Holdingprivilegs nicht zur Folge, sofern die gesetzlichen Voraussetzungen in
 Frist wieder erfüllt werden.
 3
 
-...17
+...19
 
 4
 
-...18
+...20
 
-Art. 3119
+Art. 3121
 
 Art. 32
 
@@ -595,21 +593,21 @@ Erster Abschnitt: Steuerbehörden
 Art. 37
 
 Ausführungsbestimmungen (Art. 49, 165, 244 und 248 Abs. 3
-StG sowie Art. 10 VVStG) 20
+StG sowie Art. 10 VVStG) 22
 
 Die vom Regierungsrat für jede Steuerperiode zu erlassenden
 Ausführungsbestimmungen (Art. 165 Abs. 2 StG) sind im Amtsblatt zu
 veröffentlichen. Darin werden insbesondere geregelt:
 a. die Frist für die allgemeine Zustellung der Steuererklärungsformulare
 sowie die Frist für die Einreichung der Steuererklärung durch die
-Steuerpflichtigen; 21
+Steuerpflichtigen; 23
 b. Fälligkeiten, Zahlungsfristen und die Höhe des Verzugs- und
-Ausgleichszinses; 22
+Ausgleichszinses; 24
 c. die massgeblichen Faktoren zur Ermittlung des Eigenmietwertes
 landwirtschaftlicher Gebäude aufgrund des Schätzungsprotokolles;
 d. allfälliger Ausgleich der kalten Progression;
 e. mittlerer Verkehrswert der Viehhabe.
-Art. 37a23
+Art. 37a25
 
 Veranlagungsbehörde (Art. 167 StG)
 
@@ -629,7 +627,7 @@ Im interkommunalen Verhältnis gelten die gleichen Ausscheidungsregeln
 wie im interkantonalen Verhältnis. Dabei ist dem Wohnort des
 Steuerpflichtigen in der Regel ein Vorausanteil von einem Fünftel des
 Geschäftsergebnisses zuzuweisen.
-Art. 3924
+Art. 3926
 
 Art. 40
 1
@@ -657,12 +655,12 @@ Die kantonale Steuerverwaltung führt in Zusammenarbeit mit der
 Einwohnerkontrolle ein Verzeichnis aller sicher oder mutmasslich in der
 Gemeinde steuerpflichtigen Personen. Das Verzeichnis ist jeweils auf
 Beginn jedes Steuerjahres durch Vergleich mit den Akten der
-Einwohnerkontrolle und mit andern geeigneten Unterlagen zu bereinigen.25
+Einwohnerkontrolle und mit andern geeigneten Unterlagen zu bereinigen.27
 2
 Die kantonale Steuerverwaltung ist ermächtigt, nähere Weisungen über die
 Anlegung des Verzeichnisses zu erlassen.
 
-Art. 4226
+Art. 4228
 
 Art. 43
 
@@ -675,7 +673,7 @@ Ersatzmitglieder anwesend sind. Bei Stimmengleichheit hat die Vorsitzende
 oder der Vorsitzende den Stichentscheid.
 
 Zweiter Abschnitt: Allgemeine Verfahrensgrundsätze
-Art. 4427
+Art. 4429
 
 Mitwirkungspflicht der Gemeinden (Art. 179 Abs. 1 und 2 StG)
 
@@ -688,7 +686,7 @@ Urkundspersonen (Art. 179 StG)
 
 Die Urkundspersonen melden der kantonalen Steuerverwaltung innert
 30 Tagen Rechtsgeschäfte, die eine steuerbegründende Veräusserung ohne
-Eintragung im Grundbuch zum Gegenstand haben.28
+Eintragung im Grundbuch zum Gegenstand haben.30
 Art. 46
 
 Berechnung der Fristen (Art. 186 StG)
@@ -714,11 +712,11 @@ Vollziehungsverordnung zum Steuergesetz
 641.41
 
 Dritter Abschnitt: Veranlagungsverfahren
-Art. 4729
+Art. 4731
 
 Steuererklärung
 a. Pflicht zur Einreichung, Fristerstreckungen
-(Art. 190 Abs. 1 StG, Art. 186 StG) 30
+(Art. 190 Abs. 1 StG, Art. 186 StG) 32
 
 1
 
@@ -733,7 +731,7 @@ Behörde einzureichen.
 
 Für Fristerstreckungen, die auf Gesuch hin gewährt werden und mehr als
 sechs Monate über die Einreichungsfrist hinaus gehen, wird eine Gebühr
-von Fr. 50.– erhoben.31
+von Fr. 50.– erhoben.33
 Art. 48
 
 b. Abgabe der Formulare (Art. 190 Abs. 1 und 2 StG)
@@ -742,12 +740,12 @@ b. Abgabe der Formulare (Art. 190 Abs. 1 und 2 StG)
 Das Steuererklärungsverfahren wird durch öffentliche Aufforderung zur
 Einreichung der Steuererklärung eingeleitet (Art. 37 dieser Verordnung).
 2
-Die Steuererklärungsformulare werden durch die kantonale Steuerverwaltung zugestellt.32
+Die Steuererklärungsformulare werden durch die kantonale Steuerverwaltung zugestellt.34
 3
 
 Wer keine Formulare erhält, hat diese zu verlangen.
 
-Art. 4933
+Art. 4935
 
 c. formelle Prüfung (Art. 190 Abs. 4 und Art. 191 StG)
 
@@ -762,14 +760,14 @@ Steuerpflichtige, welche die Steuererklärung nicht rechtzeitig eingereicht
 oder die von der zuständigen Behörde zur Behebung formeller Mängel
 angesetzte Frist missachtet haben, werden unter Hinweis auf die Folgen der
 Unterlassung schriftlich gemahnt.
-Art. 49a34
+Art. 49a36
 
 d. Mahngebühren (Art. 190 Abs. 4 StG)
 
 Für die mit eingeschriebenem Brief eröffneten Mahnungen sind den
 Steuerpflichtigen je Fr. 30.– als Mahngebühr in Rechnung zu stellen.
-Art. 5035
-Art. 5136
+Art. 5037
+Art. 5138
 
 Art. 52
 
@@ -794,9 +792,9 @@ Vollziehungsverordnung zum Steuergesetz
 641.41
 
 schaftliche Grundstücke gemäss Art. 47 Abs. 3 StG bzw. des
-Ertragswertes für landwirtschaftliche Grundstücke berücksichtigt; 37
+Ertragswertes für landwirtschaftliche Grundstücke berücksichtigt; 39
 b. die aus den ausgewiesenen Schulden gemäss Buchstabe a anfallenden
-Schuldzinsen werden zu einem Drittel angerechnet; 38
+Schuldzinsen werden zu einem Drittel angerechnet; 40
 c. im Kanton erzieltes steuerbares Einkommen und im Kanton gelegenes
 steuerbares Vermögen werden zum Höchstsatz besteuert.
 3
@@ -833,7 +831,7 @@ Bezugsprovision bei Quellensteuern (Art. 209 StG)
 
 1
 Bei Quellensteuern beträgt die Bezugsprovision an die Schuldner der
-steuerbaren Leistung zwei Prozent der geschuldeten Quellensteuer.39
+steuerbaren Leistung zwei Prozent der geschuldeten Quellensteuer.41
 2
 
 Der Regierungsrat regelt die Abrechnungsfristen.
@@ -877,19 +875,19 @@ Steuerrechnung (Art. 246 StG)
 1
 
 Die zuständige Behörde stellt den Steuerpflichtigen jeweils per Ende Mai
-die Steuerrechnung für die Einkommens-, Vermögens-, Aufwand-, Gewinnund Kapitalsteuern zu.40
+die Steuerrechnung für die Einkommens-, Vermögens-, Aufwand-, Gewinnund Kapitalsteuern zu.42
 2
 
 Liegt zu diesem Zeitpunkt noch keine definitive Veranlagung vor, so erfolgt
 eine provisorische Rechnungstellung.
-Art. 5941
+Art. 5943
 
 Art. 60
 
-Mahngebühren (Art. 249 StG) 42
+Mahngebühren (Art. 249 StG) 44
 
 Die erste Mahnung erfolgt kostenlos. Für weitere Mahnungen sind den
-Steuerpflichtigen je Fr. 30.– als Mahngebühr in Rechnung zu stellen.43
+Steuerpflichtigen je Fr. 30.– als Mahngebühr in Rechnung zu stellen.45
 Art. 61
 
 Pfandrechtsverfügung (Art. 262 StG)
@@ -910,7 +908,7 @@ Steuerforderung bekanntzugeben.
 
 Für Rechtsmittel gegen Entscheide über das Steuerpfandrecht gelten die
 Bestimmungen über das Rechtsmittelverfahren bei Veranlagungen sinngemäss.
-Art. 6244
+Art. 6246
 
 Kaufverträge (Art. 261 und 262 StG)
 
@@ -927,15 +925,15 @@ Besteht ernsthafter Verdacht, dass ein Steuervergehen begangen wurde,
 erstattet die kantonale Steuerverwaltung der zuständigen Strafuntersuchungsbehörde Anzeige.
 
 Achter Teil: Schlussbestimmungen
-Erster Abschnitt: Kostentragung und zuständige Behörden45
+Erster Abschnitt: Kostentragung und zuständige Behörden47
 Art. 64
 1
 
-Kostentragung 46
+Kostentragung 48
 
 Der Kanton trägt die Personal- und Sachkosten für die Tätigkeit der
 Veranlagungsbehörde und der mit dem Steuerbezug (Inkasso- und
-Mahnwesen) beauftragten Verwaltungsstelle.47
+Mahnwesen) beauftragten Verwaltungsstelle.49
 
 Vollziehungsverordnung zum Steuergesetz
 
@@ -946,8 +944,8 @@ Vollziehungsverordnung zum Steuergesetz
 Unterliegt ein Gemeinwesen in einem Verfahren vor der Steuerrekurskommission oder vor dem Verwaltungsgericht, hat die für den
 angefochtenen Entscheid zuständige Behörde die auferlegten Kosten zu
 tragen.
-Zweiter Abschnitt: Steueranteile48
-Art. 6549
+Zweiter Abschnitt: Steueranteile50
+Art. 6551
 
 Ablieferung der Gemeindeanteile
 
@@ -958,7 +956,7 @@ Steuerbezug (Mahn- und Inkassowesen) verantwortlich ist.
 2
 
 Den Einwohnergemeinden werden ihre Steueranteile durch die zuständige
-Behörde abgeliefert.50
+Behörde abgeliefert.52
 Art. 66
 
 Haftung und Überweisung
@@ -969,18 +967,18 @@ Der Kanton ist den Einwohnergemeinden und den anspruchsberechtigten
 Gemeinden gegenüber für den richtigen Bezug und die rechtzeitige
 Ablieferung der Steueranteile verantwortlich und haftet für die Handlungen
 und Unterlassungen der Verwaltungsangestellten gemäss dem kantonalen
-Haftungsgesetz51. 52
+Haftungsgesetz53. 54
 2
 
 Der Kanton hat die Steueranteile innert 30 Tagen nach Eingang der
 Steuern den anspruchsberechtigten Gemeinden zu überweisen. Bei
 verspäteter Ablieferung ist ein Verzugszins gemäss Art. 37 dieser
-Verordnung zu bezahlen.53
+Verordnung zu bezahlen.55
 3
 
 Der Regierungsrat kann Richtlinien erlassen über die einheitliche
 Abrechnung.
-Art. 6754
+Art. 6756
 
 Prüfung der Steuerbuchhaltung
 
@@ -999,7 +997,7 @@ Dritter Abschnitt:
 Art. 68
 
 Schluss- und Übergangsbestimmungen zur
-Vollziehungsverordnung vom 18. November 199455
+Vollziehungsverordnung vom 18. November 199457
 
 Durchführung von Steueranrechnungen
 
@@ -1024,7 +1022,7 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung werden die ihr widersprechenden
 Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung vom
-14. Dezember 197956 zum Steuergesetz.
+14. Dezember 197958 zum Steuergesetz.
 Art. 71
 
 Inkrafttreten
@@ -1033,17 +1031,17 @@ Diese Verordnung tritt gleichzeitig mit dem Steuergesetz auf den 1. Januar
 1995 in Kraft.
 
 Vierter Abschnitt: Schluss- und Übergangsbestimmungen zum
-Nachtrag vom 25. Juni 199957
-Art. 7258
+Nachtrag vom 25. Juni 199959
+Art. 7260
 
-Anwendung des neuen Rechts59
+Anwendung des neuen Rechts61
 
 Das geänderte Recht findet erstmals Anwendung auf die am 1. Januar 2001
 beginnende Steuerperiode.
 
 Fünfter Abschnitt: Schluss- und Übergangsbestimmungen zum
-Nachtrag vom 21. September 200060
-Art. 7361
+Nachtrag vom 21. September 200062
+Art. 7363
 
 Anwendung des neuen Rechts
 
@@ -1052,10 +1050,10 @@ beginnende Steuerperiode.
 
 Sechster Abschnitt:
 
-Art. 7463
+Art. 7465
 
 Schluss- und Übergangsbestimmungen zum
-Nachtrag vom 14. Oktober 200562
+Nachtrag vom 14. Oktober 200564
 
 Anwendung des neuen Rechts
 
@@ -1074,10 +1072,6 @@ beginnende Steuerperiode.
 9
 10
 11
-12
-13
-14
-15
 
 LB XXIII, 267; geändert durch Nachtrag vom 5. September 1996, in Kraft seit 1. Januar
 1997 (LB XXIV, 67), Nachtrag vom 17. Dezember 1998, in Kraft seit 1. März 1999
@@ -1088,25 +1082,29 @@ Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September
 2001, in Kraft seit 1. Januar 2002 (ABl 2001, Anhang: Abstimmungsvorlage vom
 2. Dezember 2001, S. 48), das Gesetz über das Entlastungsprogramm (GAP) für den
 Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005 (ABl 2004, 1486),
-und Nachtrag vom 14. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, Anhang:
-Abstimmungsvorlage vom 11. Dezember 2005, S. 34)
+Nachtrag vom 14. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, Anhang:
+Abstimmungsvorlage vom 11. Dezember 2005, S. 34), und das Gesetz über die
+amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und
+Grundpfandgesetz) vom 26. Oktober 2006, in Kraft seit 1. Januar 2007 (ABl 2006,
+1567)
 GDB 641.4
 Fassung gemäss Nachtrag vom 14. Oktober 2005
 Aufgehoben durch Nachtrag vom 14. Oktober 2005
 Geändert durch Nachtrag vom 14. Oktober 2005
+Geändert durch Art. 24 Abs. 2 Bst. a des Schätzungs- und Grundpfandgesetzes vom
+26. Oktober 2006
 Abs. 4 geändert durch Nachtrag vom 21. September 2000
 Fassung gemäss Nachtrag vom 14. Oktober 2005
 Aufgehoben durch Nachtrag vom 14. Oktober 2005
 GDB 213.7
 GDB 213.71
-Geändert durch Nachtrag vom 14. Oktober 2005
-Geändert durch Nachtrag vom 25. Juni 1999
-Fassung gemäss Nachtrag vom 25. Juni 1999
-Fassung gemäss Nachtrag vom 21. September 2000
-Aufgehoben durch Nachtrag vom 21. September 2000
 
 Vollziehungsverordnung zum Steuergesetz
 
+12
+13
+14
+15
 16
 17
 18
@@ -1155,9 +1153,18 @@ Vollziehungsverordnung zum Steuergesetz
 61
 62
 63
+64
+65
 
 641.41
 
+Geändert durch Art. 24 Abs. 2 Bst. b des Schätzungs- und Grundpfandgesetzes vom
+26. Oktober 2006
+Geändert durch Nachtrag vom 14. Oktober 2005
+Geändert durch Nachtrag vom 25. Juni 1999
+Fassung gemäss Nachtrag vom 25. Juni 1999
+Fassung gemäss Nachtrag vom 21. September 2000
+Aufgehoben durch Nachtrag vom 21. September 2000
 Geändert durch Nachtrag vom 21. September 2000
 Aufgehoben durch Nachtrag vom 21. September 2000
 Aufgehoben durch Nachtrag vom 21. September 2000
