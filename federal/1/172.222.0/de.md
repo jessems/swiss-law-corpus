@@ -4,16 +4,18 @@ sr: "172.222.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/107"
 title: "Bundesgesetz vom 23. Juni 2000 über die Pensionskasse des Bundes (PKB-Gesetz)"
 lang: "de"
-version: "2004-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20041218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20041218-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-172.222.0
 Bundesgesetz
 über die Pensionskasse des Bundes
+
+172.222.0
+
 (PKB-Gesetz)
-vom 23. Juni 2000 (Stand am 28. Dezember 2004)
+vom 23. Juni 2000 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 111, 113 und 173 Absatz 2 der Bundesverfassung1,
@@ -48,7 +50,8 @@ d.
 der dezentralisierten Verwaltungseinheiten nach Artikel 2 Absatz 3 RVOG,
 sofern die spezialgesetzlichen Bestimmungen nichts anderes vorsehen;
 
-e.6 des Bundesstrafgerichts sowie der eidgenössischen Schieds- und Rekurskommissionen nach den Artikeln 71a–71c des Bundesgesetzes vom 20. Dezember 19687 über das Verwaltungsverfahren, einschliesslich der Richterinnen und Richter;
+e.6 des Bundesverwaltungsgerichts und des Bundesstrafgerichts, einschliesslich
+der Richterinnen und Richter;
 
 AS 2001 707
 1
@@ -58,14 +61,18 @@ BBl 1999 5223
 3
 SR 172.010
 4
-SR 171.11
+[AS 1962 636, 1966 1325, 1970 1257, 1972 241 1486, 1974 1051 Ziff. II 1, 1978 688
+Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868, 1997 753 Ziff. II 760 Art. 1
+2022 Anhang Ziff. 4, 1998 646 1418 2847 Anhang Ziff. 8, 1999 468, 2000 273 2093,
+2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543 Anhang
+Ziff. I 3]. Heute: das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
 5
 SR 783.1
 6
-Fassung gemäss Anhang Ziff. 6 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. Aug. 2003 (SR 173.71).
-7
-SR 172.021
+Fassung gemäss Anhang Ziff. 13 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 1
 
@@ -73,10 +80,9 @@ SR 172.021
 
 Pensionskasse des Bundes
 
-f.
+f.7
 
-der Eidgenössischen Gerichte nach dem Bundesrechtspflegegesetz vom
-16. Dezember 19438;
+des Bundesgerichts;
 
 g.
 
@@ -130,19 +136,21 @@ Grundsätze
 
 1 Versicherte Verdienste bis zum Zweifachen des oberen Grenzbetrages von Arti-
 
-kel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 19829 über die berufliche Alters-,
+kel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 19828 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge (BVG) sind im Leistungsprimat versichert
 (Kernplan).
 2 Jeder Arbeitgeber bestimmt für sein Personal, welche Lohnteile, die über dem
 
-Betrag von Absatz 1 liegen, versicherbar sind und in welchem vom Kernplan gemäss Absatz 1 finanziell getrennten Versicherungsplan diese Lohnbestandteile
+Betrag von Absatz 1 liegen, versicherbar sind und in welchem vom Kernplan
+gemäss Absatz 1 finanziell getrennten Versicherungsplan diese Lohnbestandteile
 versichert werden; er konsultiert vorgängig die Kassenkommission.
+7
 8
-9
 
 2
 
-SR 173.110
+Fassung gemäss Anhang Ziff. 13 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 831.40
 
 172.222.0
@@ -181,17 +189,20 @@ Waisenrente.
 2 Der Bundesrat bestimmt die volle Versicherungsdauer. Bei Invaliden- und Hinter-
 
 lassenenrenten wird die Versicherungsdauer angenommen, die das Mitglied im Zeitpunkt des reglementarischen Rücktrittsalters erreicht hätte.
-3 Anspruch auf eine Invalidenrente haben Personen, die im Sinne der eidgenössischen Invalidenversicherung (IV) rentenberechtigt sind und bei Eintritt der Arbeitsunfähigkeit, deren Ursache zur Invalidität geführt hat, bei der Pensionskasse des
-Bundes versichert waren.
+3 Anspruch auf eine Invalidenrente haben Personen, die im Sinne der eidgenössischen Invalidenversicherung (IV) rentenberechtigt sind und bei Eintritt der
+Arbeitsunfähigkeit, deren Ursache zur Invalidität geführt hat, bei der Pensionskasse
+des Bundes versichert waren.
 4 Sofern der Arbeitgeber die volle Finanzierung übernimmt, können in besonderen
 
-Fällen auch Invalidenrenten ausgerichtet werden, wenn gemäss medizinischer Untersuchung lediglich eine Berufsinvalidität vorliegt. Der Bundesrat regelt die Einzelheiten.
+Fällen auch Invalidenrenten ausgerichtet werden, wenn gemäss medizinischer
+Untersuchung lediglich eine Berufsinvalidität vorliegt. Der Bundesrat regelt die
+Einzelheiten.
 5 Der Bundesrat legt auf Antrag der Kassenkommission die Anpassung der Renten
 
 an die Teuerung fest; die Höhe der Anpassung richtet sich nach dem dafür zur
 Verfügung stehenden Vermögensertrag. Der Entscheid des Bundesrates hat keine
 Auswirkungen auf die Renten der ehemaligen Bundesangestellten, die ihre Rente im
-Zeitpunkt der Anpassung von einer anderen Vorsorgeeinrichtung beziehen.10
+Zeitpunkt der Anpassung von einer anderen Vorsorgeeinrichtung beziehen.9
 6 Solange keine Altersrente der AHV bezogen wird, längstens aber bis zum Errei-
 
 chen des ordentlichen Rentenalters, richtet die Pensionskasse des Bundes den Bezügerinnen und Bezügern einer Altersrente auf Verlangen eine Überbrückungsrente
@@ -200,7 +211,7 @@ aus. Die Überbrückungsrente ist ganz oder teilweise rückzahlbar.
 Bezügerinnen und Bezügern längstens bis zur Entstehung des Anspruchs auf eine
 ganze Rente der IV oder auf eine Altersrente der AHV ein fester Zuschlag ausge-
 
-10
+9
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft bis 30. Juni 2007
 (AS 2004 5265; BBl 2004 5415).
@@ -213,7 +224,7 @@ Pensionskasse des Bundes
 
 richtet. Der Arbeitgeber übernimmt die volle Finanzierung. Der feste Zuschlag muss
 von den Versicherten nicht zurückbezahlt werden.
-Art. 5a11
+Art. 5a10
 
 Ausserordentliche Teuerungsanpassung durch die Arbeitgeber
 
@@ -224,7 +235,8 @@ sowie auf den Renten des Personals der dezentralisierten Verwaltungseinheiten oh
 eigene Rechtspersönlichkeit eine angemessene ausserordentliche Anpassung an die
 Teuerung beschliessen. Sein Entscheid hat keine Auswirkungen auf die Renten der
 ehemaligen Bundesangestellten, die im Zeitpunkt der ausserordentlichen Anpassung
-ihre Rente von einer anderen Pensionskasse als der Pensionskasse des Bundes beziehen oder einem andern Arbeitgeber als dem Bundesrat zugeordnet sind.
+ihre Rente von einer anderen Pensionskasse als der Pensionskasse des Bundes
+beziehen oder einem andern Arbeitgeber als dem Bundesrat zugeordnet sind.
 2 Arbeitgeber nach Artikel 3 Buchstaben c und d können für ihre Rentnerinnen und
 
 Rentner eine ausserordentliche Teuerungsanpassung beschliessen.
@@ -255,7 +267,7 @@ Freiwillige Arbeitgeberbeiträge
 
 Die Arbeitgeber können Beiträge für besondere Zwecke entrichten.
 
-11
+10
 
 4
 
@@ -279,8 +291,8 @@ eigener Rechtspersönlichkeit. Sie kann im Handelsregister eingetragen werden.
 2 Der Bundesrat bestimmt die Firma und den Geschäftssitz.
 3 Die Pensionskasse des Bundes führt für ihre Mitglieder die berufliche Vorsorge
 
-nach diesem Gesetz durch. Sie ist an die zwingenden Bestimmungen des BVG12 und
-des Freizügigkeitsgesetzes vom 17. Dezember 199313 gebunden und im Register für
+nach diesem Gesetz durch. Sie ist an die zwingenden Bestimmungen des BVG11 und
+des Freizügigkeitsgesetzes vom 17. Dezember 199312 gebunden und im Register für
 die berufliche Vorsorge eingetragen.
 4 Der Bundesrat kann der Pensionskasse des Bundes weitere Aufgaben übertragen,
 
@@ -317,8 +329,8 @@ Organe
 
 Die Organe der Pensionskasse des Bundes sind:
 
+11
 12
-13
 
 a.
 
@@ -383,7 +395,7 @@ Art. 13
 Verantwortlichkeit
 
 Die Verantwortlichkeit der mit der Geschäftsführung, Verwaltung und Kontrolle der
-Pensionskasse betrauten Personen richtet sich nach dem BVG14.
+Pensionskasse betrauten Personen richtet sich nach dem BVG13.
 Art. 14
 
 Datenbearbeitung
@@ -395,7 +407,7 @@ notwendigen Personendaten der Versicherten und deren Angehörigen.
 
 schützenswerte Personendaten bearbeiten:
 
-14
+13
 
 6
 
@@ -481,16 +493,18 @@ d.
 
 ausreichende Liquidität.
 
+2 Der Bundesrat legt die Anlagestrategie fest und regelt die Verwendung der Ver-
+
+mögenserträge; er achtet dabei in erster Linie auf die Äufnung der notwendigen
+Reserven und Rückstellungen. Soweit darüber hinaus Vermögenserträge zur Verfü-
+
 7
 
 172.222.0
 
 Pensionskasse des Bundes
 
-2 Der Bundesrat legt die Anlagestrategie fest und regelt die Verwendung der Ver-
-
-mögenserträge; er achtet dabei in erster Linie auf die Äufnung der notwendigen
-Reserven und Rückstellungen. Soweit darüber hinaus Vermögenserträge zur Verfügung stehen, sind die Erträge auf dem Deckungskapital insbesondere für den Einbau
+gung stehen, sind die Erträge auf dem Deckungskapital insbesondere für den Einbau
 der Teuerung zu verwenden.
 Art. 18
 
@@ -519,7 +533,8 @@ vor Erlass oder Änderung der Ausführungsbestimmungen anzuhören.
 
 a.
 
-die Voraussetzungen, den Umfang, den Beginn und das Ende sowie Beschränkungen der Mitgliedschaft bei der Pensionskasse;
+die Voraussetzungen, den Umfang, den Beginn und das Ende sowie
+Beschränkungen der Mitgliedschaft bei der Pensionskasse;
 
 b.
 
@@ -558,13 +573,13 @@ j.
 
 die Voraussetzungen für die Leistung einer Invalidenrente und die Voraussetzungen für die Ausrichtung eines festen Zuschlages;
 
-172.222.0
-
-Bundespersonal
-
 k.
 
 die Fälle, in denen im Einverständnis mit den Betroffenen besondere Versicherungslösungen getroffen werden können.
+
+172.222.0
+
+Bundespersonal
 
 3 Der Bundesrat kann seine Zuständigkeiten zur Regelung einzelner Bereiche nach
 
@@ -644,13 +659,13 @@ setzt wird und die bei Inkrafttreten der neuen Ausführungsbestimmungen das
 
 des eine Invalidenrente oder einen festen Zuschlag beziehen, erhalten diese Renten
 weiterhin, auch wenn die Voraussetzungen für den Bezug dieser Renten nach neuem
+Recht nicht mehr erfüllt sind. Vorbehalten bleibt eine Änderung des Gesundheitszustandes der betroffenen Personen.
 9
 
 172.222.0
 
 Pensionskasse des Bundes
 
-Recht nicht mehr erfüllt sind. Vorbehalten bleibt eine Änderung des Gesundheitszustandes der betroffenen Personen.
 3 Bis die Anlagen nach Artikel 24 getätigt sind, garantiert der Bund den Rentnerin-
 
 nen und Rentnern nach Artikel 1 Absatz 1 Buchstaben a, b, e und f den gleichen
@@ -681,7 +696,8 @@ Inkrafttreten dieses Gesetzes zuständig. Der Bundesrat kann der Pensionskasse d
 Bundes die Zuständigkeit für die Vermögensverwaltung früher übertragen.
 4 Die Eidgenössische Finanzverwaltung kann die Verwaltung des Vermögens der
 
-Pensionskasse des Bundes in deren Auftrag auch nach Ablauf der in Absatz 3 genannten Frist weiterführen.
+Pensionskasse des Bundes in deren Auftrag auch nach Ablauf der in Absatz 3
+genannten Frist weiterführen.
 Art. 25
 
 Schwankungsreserven
@@ -692,17 +708,22 @@ bilanz beziehungsweise der Deckungskapitalien gemäss Artikel 29 Absatz 3 betrag
 zieht die Arbeitgeber gemäss ihrem Anteil am Deckungskapital der aktiven Versicherten sowie der Rentnerinnen und Rentner zur Deckung entstehender Kosten
 heran. Sofern der Kostenbeitrag für den einzelnen Arbeitgeber eine schwerwiegende
 finanzielle Härte zur Folge hat, kann der Bund ganz oder teilweise darauf verzichten.
+2 Ungeachtet der Garantie des Bundes nach Absatz 1 darf die Pensionskasse des
+
+Bundes Wertschwankungsreserven äufnen, bevor die übrigen notwendigen Reserven
+und Rückstellungen vollständig gebildet sind.14
+
+14
 
 10
+
+Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft bis 30. Juni 2007
+(AS 2004 5265; BBl 2004 5415).
 
 172.222.0
 
 Bundespersonal
 
-2 Ungeachtet der Garantie des Bundes nach Absatz 1 darf die Pensionskasse des
-
-Bundes Wertschwankungsreserven äufnen, bevor die übrigen notwendigen Reserven
-und Rückstellungen vollständig gebildet sind.15
 Art. 26
 
 Fehlbetragsschuld
@@ -711,7 +732,7 @@ Fehlbetragsschuld
 
 teilung des Fehlbetrages der bisherigen Pensionskasse (PKB) auf die Arbeitgeber
 definitiv fest. Dabei übernimmt der Bund den ausschliesslich durch die Einführung
-des Freizügigkeitsgesetzes vom 17. Dezember 199316 bedingten Fehlbetragsanteil
+des Freizügigkeitsgesetzes vom 17. Dezember 199315 bedingten Fehlbetragsanteil
 der angeschlossenen Organisationen.
 2 Der Bund verzinst seine Fehlbetragsschuld gemäss Absatz 1 mit 4 Prozent. Der
 
@@ -730,7 +751,8 @@ die Voraussetzungen und die Begrenzung der Übernahme.
 wird in der Bestandesrechnung des Bundes aktiviert und zu Lasten der Erfolgsrechnung späterer Jahre abgeschrieben.
 6 Der Bund garantiert die Leistungen der Pensionskasse, solange eine Fehlbetrags-
 
-schuld des Bundes besteht. Er zieht die Arbeitgeber gemäss ihrem Anteil am Deckungskapital der aktiven Versicherten sowie der Rentnerinnen und Rentner zur
+schuld des Bundes besteht. Er zieht die Arbeitgeber gemäss ihrem Anteil am
+Deckungskapital der aktiven Versicherten sowie der Rentnerinnen und Rentner zur
 Deckung entstehender Kosten heran. Sofern der Kostenbeitrag für den einzelnen
 Arbeitgeber eine schwerwiegende finanzielle Härte zur Folge hat, kann der Bund
 ganz oder teilweise darauf verzichten.
@@ -739,11 +761,9 @@ ganz oder teilweise darauf verzichten.
 Art. 27
 Bis längstens zwei Jahre nach Inkrafttreten dieses Gesetzes nimmt der Bundesrat die
 Kompetenzen der Kassenkommission wahr. Er kann einzelne Befugnisse der Direktion der Pensionskasse übertragen. Die Kassenkommission ist vor Erlass der Ausführungsbestimmungen, der Statuten und Reglemente sowie vor wichtigen Entscheidungen anzuhören.
-15
-16
 
-Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft bis 30. Juni 2007
-(AS 2004 5265; BBl 2004 5415).
+15
+
 SR 831.42
 
 11
@@ -819,21 +839,21 @@ Art. 30
 
 Aufhebung der PKB-Statuten
 
-Die Aufhebung der PKB-Statuten vom 24. August 199417 durch den Bundesrat wird
+Die Aufhebung der PKB-Statuten vom 24. August 199416 durch den Bundesrat wird
 genehmigt.
 Art. 31
 
 Änderung bisherigen Rechts
 
-1. Beamtengesetz vom 30. Juni 192718
+1. Beamtengesetz vom 30. Juni 192717
 Art. 48 Abs. 1–5ter
 Aufgehoben
-2. Finanzhaushaltgesetz vom 6. Oktober 1989 19
+2. Finanzhaushaltgesetz vom 6. Oktober 1989 18
 Ingress
 ...
 Art. 36 Abs. 4
 ...
-3. Postorganisationsgesetz vom 30. April 199720
+3. Postorganisationsgesetz vom 30. April 199719
 Ingress
 ...
 Art. 15 Abs. 1 dritter Satz
@@ -845,16 +865,21 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 200121
+Datum des Inkrafttretens: 1. März 200120
+
+16
 17
 18
+
 19
 20
-21
 
 [AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
 SR 172.221.10
-SR 611.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
+Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
+Ziff. 7, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191, 2004 1633 Ziff. I 6 1985
+Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]
 SR 783.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 BRB vom 21. Febr. 2001 (AS 2001 719).
 
