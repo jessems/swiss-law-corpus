@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.11"
 title: "Vorsorgereglement über die Leistungen und Beiträge der Bernischen Lehrerversicherungskasse (BLVK)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/116097/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/116118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21217"
 format: "pdf"
 ---
@@ -23,10 +23,13 @@ Bernische Lehrerversicherungskasse (BLVK)
 Unterdorfstrasse 5
 Postfach
 3072 Ostermundigen 2
-Bern, 4. Mai 2005
 Anhang
 4.5.2005 R
 BAG 05–37, in Kraft am 1. 6. 2005
-Änderung
+Änderungen
 5.7.2006 R
 BAG 06–80, in Kraft am 1. 6. 2005 bzw. 1. 1. 2006
+2.5.2007 R
+BAG 07–58, in Kraft am 1. 1. 2007
+4.7.2007 R
+BAG 07–77, in Kraft am 1. 1. 2007
