@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/81882/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ hauptberuflich in der Schweiz erwerbstätig sind.
 Der Nebenerwerbstarif gemäss § 89 Abs. 2 Buchstabe a StG wird angewendet,
 wenn die wöchentliche Arbeitszeit weniger als 15 Stunden und das monatliche
 Bruttoeinkommen weniger als 2 000 Franken beträgt.
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 1
 
@@ -164,10 +164,12 @@ Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer
 zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
 § 13
 
+4
+
 4. Bezugsgrenze
 
 Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Bruttoeinkünfte
-die für die direkte Bundessteuer festgelegte Limite nicht erreichen.
+die für die direkte Bundessteuer festgelegte Limite nicht erreichen. Für Kapitalleistungen aus Vorsorge beträgt die Limite zweitausend Franken.
 
 IV. Organisation und Verfahren
 § 14
@@ -183,7 +185,7 @@ a) Im Allgemeinen
 Soweit keine besonderen Verfahrensbestimmungen bestehen, richtet sich das
 Verfahren sinngemäss nach den allgemeinen Vorschriften des Steuergesetzes
 und dessen übrigen Ausführungsbestimmungen.
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 3
 
@@ -196,10 +198,12 @@ Beruht der streitige Quellensteuerabzug sowohl auf Bundesrecht wie auf kantonale
 kantonalrechtliche Quellensteuern massgebenden kantonalen Verfahrensvorschriften.
 § 17
 
+5
+
 3. Mitwirkung anderer Behörden
 
-Die Gemeinden und die kantonale Fremdenpolizei sind verpflichtet, der kantonalen Steuerverwaltung nach deren Weisung kostenlos quellensteuerrelevante
-Sachverhalte zu melden.
+Die Gemeinden, die kantonale Fremdenpolizei und das kantonale Amt für Industrie, Gewerbe und Arbeit sind verpflichtet, der kantonalen Steuerverwaltung
+nach deren Weisung kostenlos quellensteuerrelevante Sachverhalte zu melden.
 § 18
 
 4. Pflichten der Schuldner der steuerbaren Leistungen
@@ -235,12 +239,14 @@ c) Doppelbesteuerungsabkommen
 
 Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge sind auch dann um die Quellensteuer zu kürzen, wenn sie auf Grund eines Doppelbesteuerungsabkommens
 im Wohnsitzstaat steuerbar sind.
-2
-Renten aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen der gebundenen Selbstvorsorge sind nur dann um die Quellensteuer zu
-kürzen, wenn nicht ein Doppelbesteuerungsabkommen das Recht zur Besteuerung dem Wohnsitzstaat zuweist. Kommt die Besteuerungsbefugnis dem aus4
+4
 
 172.311
-ländischen Wohnsitzstaat zu, kann der Steuerabzug unterbleiben, wenn und
+2
+
+Renten aus Einrichtungen der beruflichen Vorsorge und aus anerkannten
+Formen der gebundenen Selbstvorsorge sind nur dann um die Quellensteuer zu
+kürzen, wenn nicht ein Doppelbesteuerungsabkommen das Recht zur Besteuerung dem Wohnsitzstaat zuweist. Kommt die Besteuerungsbefugnis dem ausländischen Wohnsitzstaat zu, kann der Steuerabzug unterbleiben, wenn und
 solange der Wohnsitz in diesem Staat vom Empfänger der steuerbaren Leistung
 nachgewiesen wird.
 3
@@ -249,7 +255,7 @@ Im Übrigen sind die Schuldner der steuerbaren Leistungen nach den §§ 95 bis
 Kanton befreit.
 § 20a
 
-4
+6
 
 d) Meldepflicht der Arbeitgeber
 
@@ -264,22 +270,31 @@ a) Fälligkeit
 Die an der Quelle zu erhebende Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig.
 § 22
 
+7
+
 b) Abrechnungs- und Zahlungsfristen
 
 1
 
 Die Schuldner der steuerbaren Leistungen haben innert 30 Tagen nach Ablauf
 der Abrechnungsperiode im Sinne von § 19 der kantonalen Steuerverwaltung
-eine Abrechnung einzureichen und den Steuerbetrag zu überweisen.
+eine Abrechnung einzureichen.
+1a
+Nach Rechnungsstellung durch die Steuerverwaltung ist der Steuerbetrag
+innert 30 Tagen zu bezahlen.
 2
 Die Steuerverwaltung ist ermächtigt, abweichende Vereinbarungen zu treffen.
 § 23
+
+8
 
 c) Zinsen
 
 1
 
-Auf Quellensteuern, die nicht fristgerecht überwiesen werden, wird ein Verzugszins berechnet.
+Auf Quellensteuern, deren Abrechnungen verspätet eingereicht werden, sowie
+auf in Rechnung gestellten Quellensteuern, die nicht fristgerecht überwiesen
+werden, wird ein Verzugszins berechnet.
 2
 Auf zu viel bezahlten Quellensteuern wird ein Vergütungszins entrichtet, der
 frühestens am Tag nach Ablauf der Zahlungsfrist zu laufen beginnt.
@@ -293,18 +308,19 @@ d) Rückerstattung
 
 Das Verfahren betreffend Rückerstattungsgesuche, insbesondere hinsichtlich
 Kirchensteuer und individueller Abzüge, richtet sich nach § 157 StG. Eine Verfügung ergeht nur, wenn der Abzug umstritten ist.
+SRSZ 1.2.2007
+
+5
+
+172.311
 2
+
 Weist ein Doppelbesteuerungsabkommen das Besteuerungsrecht an einer Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten Form der gebundenen Selbstvorsorge dem Wohnsitzstaat zu, wird die
 Steuer der steuerpflichtigen Person zinslos zurückerstattet, wenn sie innerhalb
 von drei Jahren seit deren Fälligkeit einen entsprechenden Antrag stellt und dem
 Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat.
 3
 Bei verspäteten Gesuchen gilt das Antragsrecht als verwirkt.
-SRSZ 31.1.2003
-
-5
-
-172.311
 § 25
 
 6. Erlass
@@ -349,13 +365,16 @@ V. Schlussbestimmungen
 Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem
 31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen unterworfen. Zuvor angefallene Leistungen werden nach
 bisherigem Recht besteuert.
+6
+
+172.311
 § 30
 
-2. Inkrafttreten und Aufhebung bisherigen Rechts
-5
+2. In-Kraft-Treten und Aufhebung bisherigen Rechts
+9
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft und ersetzt
-6
+10
 die Verordnung über die Quellensteuer vom 20. Dezember 1994.
 § 31
 
@@ -363,23 +382,30 @@ die Verordnung über die Quellensteuer vom 20. Dezember 1994.
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
-6
-
-172.311
 1
 
-Abl 2001 343 mit Änderung vom 4. Juni 2002 (Abl 2002 957).
+GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213) und vom 19. Dezember 2006 (GS
+21-108).
+2
 SRSZ 172.200.
 3
 SR 642.11.
 4
-Neu eingefügt am 4. Juni 2002.
+Fassung vom 19. Dezember 2006.
 5
-Abl 2001 348; Änderung vom 4. Juni 2002 am 1. Juni 2002 in Kraft gesetzt (Abl 2002 957).
+Fassung vom 19. Dezember 2006.
 6
+Neu eingefügt am 4. Juni 2002.
+7
+Abs. 1 und 1a (neu) in der Fassung vom 19. Dezember 2006.
+8
+Abs. 1 in der Fassung vom 19. Dezember 2006.
+9
+Abl 2001 348. In-Kraft-Treten der Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002
+957) und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297).
+10
 GS 18-523.
-2
 
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 7
