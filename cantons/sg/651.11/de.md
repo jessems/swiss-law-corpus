@@ -3,16 +3,15 @@ jurisdiction: "SG"
 number: "651.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/70822/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/70824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14024"
 format: "pdf"
 ---
 
 651.11
 
-Verordnung
-zum Einführungsgesetz zur eidgenössischen
+Verordnung zum Einführungsgesetz zur eidgenössischen
 Waldgesetzgebung
 vom 7. Dezember 1999 1
 Die Regierung des Kantons St.Gallen
@@ -49,72 +48,58 @@ Art. 4.
 im Wald.
 
 3. Forstorganisation
-Forstkreise 6
-Art. 5.
-1
-Das Kantonsgebiet wird in folgende Forstkreise eingeteilt:
-a) Forstkreis St.Gallen: Bezirke St.Gallen, Gossau, Wil und
-Untertoggenburg, ausgenommen die politische Gemeinde Ganterschwil;
-b) Forstkreis Rheintal: Bezirke Rorschach, Unterrheintal und Oberrheintal,
-ausgenommen die politische Gemeinde Rüthi und die Enklave Lienz;
-c) Forstkreis Werdenberg: Bezirk Werdenberg, politische Gemeinde Rüthi
-und Enklave Lienz;
-d) Forstkreis Sargans: Bezirk Sargans, ausgenommen die politische
-Gemeinde Quarten;
-e) Forstkreis See: Bezirke See und Gaster und politische Gemeinde Quarten;
-f) Forstkreis Toggenburg: Bezirke Obertoggenburg, Neutoggenburg und
-Alttoggenburg und die politische Gemeinde Ganterschwil.
-Forstreviere7
-Art. 6.
-1
-Das Volkswirtschaftsdepartement teilt die Forstkreise in Forstreviere ein.
-Revierförster8
+Waldregion
+a) Bestand6
+Art. 5.7
+1 Der Kanton hat folgende Waldregionen:
+a) Waldregion 1: politische Gemeinden St.Gallen, Wittenbach,
+Häggenschwil, Muolen, Mörschwil, Goldach, Steinach, Berg, Tübach,
+Untereggen, Eggersriet, Rorschacherberg, Rorschach, Jonschwil,
+Oberuzwil, Uzwil, Flawil, Degersheim, Wil, Bronschhofen, Zuzwil,
+Oberbüren, Niederbüren, Niederhelfenschwil, Lütisburg, Kirchberg,
+Gossau, Andwil, Waldkirch und Gaiserwald;
+b) Waldregion 2: politische Gemeinden Thal, Rheineck, St.Margrethen, Au,
+Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten,
+Eichberg, Oberriet, Rüthi, Sennwald, Gams, Grabs, Buchs, Sevelen und
+Wartau;
+c) Waldregion 3: politische Gemeinden Sargans, Vilters-Wangs, Bad Ragaz,
+Pfäfers, Mels, Flums, Walenstadt und Quarten;
+d) Waldregion 4: politische Gemeinden Amden, Weesen, Schänis, Benken,
+Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon,
+Rapperswil-Jona, Eschenbach, Goldingen und St.Gallenkappel;
+e) Waldregion 5: politische Gemeinden Wildhaus, Alt St.Johann, Stein,
+Nesslau-Krummenau, Ebnat-Kappel, Wattwil, Lichtensteig,
 
-Art. 7.
-1 Auf Anstellung und Besoldung des Revierförsters werden die
-Bestimmungen über das Staatspersonal9 sachgemäss angewendet.
-2 Das Kantonsforstamt umschreibt die Aufgaben des Revierförsters in einem
-Pflichtenheft.
-Reviergenossenschaft10
-a) Einberufung und Leitung der Versammlung
-Art. 8.
-1 Hat die Reviergenossenschaft kein Exekutivorgan bestellt, beruft die
-zuständige Gemeindebehörde die Versammlung ein und leitet die
-Verhandlungen.
-2
-Umfasst das Revier Wald in mehreren politischen Gemeinden, ist die
-Gemeinde mit dem grössten Anteil am Waldertragswert zuständig.
-3 Mitglieder, die zusammen wenigstens einen Fünftel der Stimmen auf sich
-vereinen, können die Einberufung der Versammlung verlangen.
-b) Stimmrecht
-Art. 9.
+Oberhelfenschwil, Brunnadern, Hemberg, St.Peterzell, Krinau, Bütschwil,
+Mosnang, Mogelsberg und Ganterschwil.
+
+b) Aufgaben8
+Art. 6.9
 1
-Jedem Mitglied der Genossenschaft kommt für je Fr. 5000.- Ertragswert
-seines Waldes eine Stimme zu, wenigstens aber eine Stimme.
-2
-Der politischen Gemeinde kommt für je Fr. 20 000.- Ertragswert des
-Waldes in ihrem Gebiet eine Stimme zu, wenigstens aber eine Stimme.
-c) Beschlussfassung
-Art. 10.
-1 Die Reviergenossenschaft trifft ihre Beschlüsse mit der Mehrheit der
-abgegebenen Stimmen.
-2
-Bei Stimmengleichheit gibt das verhandlungsleitende Mitglied der
-Versammlung den Stichentscheid.
-d) Mitwirkung des Kantonsforstamtes
-Art. 11.
-1
-Das Kantonsforstamt nimmt an den Versammlungen der
-Reviergenossenschaft mit beratender Stimme teil.
+Die hoheitlichen Aufgaben und die Unterstützungsaufgaben der Waldregion
+werden im Anhang zu diesem Erlass bezeichnet.
+Waldrat
+a) Beschlussfassung 10
+Art. 7.11
+1 Der Waldrat trifft seine Beschlüsse mit der Mehrheit der abgegebenen
+Stimmen. Bei Stimmengleichheit gibt der Präsident den Stichentscheid.
+Entschädigung12
+Art. 8.13
+1 Die Mitglieder und der Präsident des Waldrates werden nach der
+Verordnung über die Vergütungen an Kommissionen und Experten der
+staatlichen Verwaltung vom 10. Februar 197014 entschädigt.
+Art. 9.15
+Art. 10.16
+Art. 11.17
 
 II. Schutz des Waldes vor Eingriffen
 1. Rodung
-Verfahren11
+Verfahren18
 Art. 12.
 1
 Das Rodungsverfahren richtet sich nach dem Gesetz über die
-Verfahrenskoordination in Bausachen vom 18.Juni 199812.
-Kaution13
+Verfahrenskoordination in Bausachen vom 18.Juni 199819.
+Kaution20
 Art. 13.
 1 Zur Sicherstellung des Realersatzes wird in der Regel eine Kaution erhoben.
 Ausgenommen sind Bund und Kanton sowie die politischen Gemeinden.
@@ -126,7 +111,7 @@ Die Bareinlage wird nach der Sicherstellung des Realersatzes samt Zinsen
 zurückerstattet.
 
 2. Wald und Raumplanung
-Forstrechtliche Bewilligung14
+Forstrechtliche Bewilligung21
 Art. 14.
 1 Die forstrechtliche Bewilligung wird erteilt, wenn der Standort sachgerecht
 ist und Funktion oder Bewirtschaftung des Waldes nicht gefährdet oder
@@ -136,28 +121,29 @@ Von der forstrechtlichen Bewilligungspflicht ausgenommen sind jagdliche
 Reviereinrichtungen.
 
 3. Betreten und Befahren des Waldes
-Einzäunungen15
+Einzäunungen22
 Art. 15.
 1
 Einschränkungen der allgemeinen Zugänglichkeit des Waldes durch
 Einzäunungen und andere Massnahmen sind zulässig, wenn sie im
 öffentlichen Interesse liegen und notwendig sind, insbesondere zum Schutz
-
 wertvoller Lebensräume von Tieren und Pflanzen, zur Waldverjüngung oder
 zum Schutz vor Gefahren.
-
-Reiten und Radfahren 16
+Reiten und Radfahren 23
 Art. 16.
 1 Im Wald sind Reiten und Radfahren auf öffentlichen Strassen und Wegen
-erlaubt. Vorbehalten sind Einschränkungen, die sich aus der Umsetzung17 des
+erlaubt. Vorbehalten sind Einschränkungen, die sich aus der Umsetzung24 des
 Waldentwicklungsplans sowie von Reit- und Radwegkonzepten oder aus
-übergeordnetem Recht18 ergeben.
+übergeordnetem Recht25 ergeben.
+
 2 Auf privaten Strassen und Wegen sind Radfahren und Reiten erlaubt, soweit
+
 der Waldentwicklungsplan oder entsprechende Rad- und Reitwegkonzepte
 dies vorsehen. Solange diese Grundlagen fehlen, sind Radfahren und Reiten
 auf privaten Strassen und Wegen zulässig, wenn sie mehr als zwei Meter breit
 sind.
-Motorfahrzeugverkehr19
+
+Motorfahrzeugverkehr26
 Art. 17.
 1
 Waldstrassen dürfen mit Motorfahrzeugen befahren werden:
@@ -175,10 +161,10 @@ Zur Durchführung von Veranstaltungen kann das Befahren der
 Waldstrassen mit Motorfahrzeugen im Einzelfall bewilligt werden. Zuständig
 ist bei bewilligungspflichtigen Veranstaltungen das Kantonsforstamt, sonst
 die politische Gemeinde.
-Signalisation20
+Signalisation27
 Art. 18.
 1 Für Verbote nach Art. 15 Abs. 3 des Einführungsgesetzes zur
-eidgenössischen Waldgesetzgebung vom 29. November 199821 ordnet das
+eidgenössischen Waldgesetzgebung vom 29. November 199828 ordnet das
 Kantonsforstamt nach Anhörung des Polizeikommandos eine entsprechende
 Signalisation und allenfalls weitere Massnahmen an.
 2
@@ -188,11 +174,10 @@ Polizeikommandos eine entsprechende Signalisation und allenfalls weitere
 Massnahmen an.
 
 4. Veranstaltungen
-Meldepflicht22
+Meldepflicht29
 a) meldepflichtige Veranstaltungen
 Art. 19.
-1
-Meldepflichtige Veranstaltungen sind:
+1 Meldepflichtige Veranstaltungen sind:
 a) rad-, reit- und flugsportliche Veranstaltungen mit mehr als 50
 Teilnehmenden;
 b) hundesportliche Veranstaltungen mit mehr als 10 Hunden;
@@ -204,7 +189,7 @@ e) Kriegs- und Kampfspiele.
 Veranstaltungen mit mehr als 150 Teilnehmenden oder Besuchern sind in
 jedem Fall meldepflichtig.
 b) Verfahren und Zuständigkeit
-Art. 20.
+Art. 20.30
 1
 Die Meldung erfolgt schriftlich und rechtzeitig an die politische Gemeinde,
 auf deren Gebiet der infrastrukturelle Schwerpunkt der Veranstaltung liegt.
@@ -217,16 +202,15 @@ Die zuständige Gemeindebehörde prüft die Auswirkungen der gemeldeten
 Veranstaltung und schliesst das Verfahren innert Monatsfrist ab mit:
 a) der schriftlichen Mitteilung, dass der Durchführung der Veranstaltung
 nichts entgegensteht;
-
 b) der Ausarbeitung einer einvernehmlichen Regelung über die wald- und
 lebensraumverträgliche Durchführung der Veranstaltung unter Beizug des
-Kreisoberförsters und des Wildhüters;
+Regionalförsters und des Wildhüters;
 c) der schriftlichen Mitteilung, dass die Veranstaltung bewilligungspflichtig
 ist und die Eingabe dem Kantonsforstamt weitergeleitet wird.
 4 Kommt keine einvernehmliche Regelung nach lit. b dieses Absatzes
 zustande, gilt das Vorhaben als bewilligungspflichtig.
+Bewilligungspflicht31
 
-Bewilligungspflicht23
 a) bewilligungspflichtige Veranstaltungen
 Art. 21.
 1
@@ -239,35 +223,34 @@ d) meldepflichtige Veranstaltungen in Waldreservaten, Naturschutzgebieten
 oder Kern- und Schongebieten nach kantonalem Richtplan;
 e) Veranstaltungen, für die keine einvernehmliche Regelung nach Art. 20
 Abs. 3 lit. b dieser Verordnung zustande gekommen ist.
-2 Veranstaltungen mit mehr als 300 Teilnehmenden oder Besuchern sind in
+2
+Veranstaltungen mit mehr als 300 Teilnehmenden oder Besuchern sind in
 jedem Fall bewilligungspflichtig.
 b) Verfahren und Zuständigkeit
-Art. 22.
-1
-Das Kantonsforstamt ist für die Erteilung der Bewilligung zuständig.
-2
-Es holt vor seinem Entscheid die Stellungnahmen der betroffenen Stellen
-des Staates und der Gemeinden ein.
+Art. 22.32
+1 Das Kantonsforstamt ist für die Erteilung der Bewilligung zuständig.
+2 Es holt vor seinem Entscheid die Stellungnahmen der betroffenen Stellen
+des Kantons und der Gemeinden ein.
 3
 Es entscheidet spätestens innert drei Monaten nach Eingang der Meldung
 bei der Gemeinde. Kann der Entscheid nicht innert dieser Frist erfolgen, teilt
 es den Verfahrensbeteiligten die voraussichtliche Behandlungsfrist unter
-Angabe der Gründe mit.24
+Angabe der Gründe mit.33
 c) Bewilligung
 Art. 23.
-1
-Die Bewilligung wird erteilt, wenn die Veranstaltung zu keiner
+1 Die Bewilligung wird erteilt, wenn die Veranstaltung zu keiner
 übermässigen Störung oder Gefährdung des Waldes oder der
 Lebensgemeinschaft von Tieren und Pflanzen führt.
 2
 Für periodisch stattfindende Veranstaltungen kann unter dem Vorbehalt
 unveränderter Verhältnisse eine Pauschalbewilligung zur mehrmaligen
 Durchführung erteilt werden.
-3 Vorbehalten bleibt die Zustimmung des Waldeigentümers für Nutzungen,
+3
+Vorbehalten bleibt die Zustimmung des Waldeigentümers für Nutzungen,
 die über das ortsübliche Mass hinausgehen.
 
 5. Schutz vor anderen Beeinträchtigungen
-Nachteilige Nutzungen25
+Nachteilige Nutzungen34
 Art. 24.
 1
 Als nachteilige Nutzungen gelten insbesondere:
@@ -278,11 +261,12 @@ bezeichneten Strassen und Wege.
 
 III. Pflege und Nutzung des Waldes
 1. Bewirtschaftung des Waldes
-Waldentwicklungsplan26
+Waldentwicklungsplan35
 a) Inhalt
-Art. 25.
+Art. 25.36
 1
-Der Waldentwicklungsplan legt insbesondere fest:
+Der Waldentwicklungsplan orientiert sich an den Waldzielen 37 und legt
+insbesondere fest:
 a) Waldfunktionen und deren Gewichtung;
 b) Ziele der Waldentwicklung;
 c) Flächen mit besonderer Zielsetzung;
@@ -291,9 +275,8 @@ e) weiteres Vorgehen bezüglich Koordination der Aufgaben und
 Abstimmung der Interessen.
 b) Grundlagen
 Art. 26.
-
-1 Grundlagen des Waldentwicklungsplanes sind insbesondere:
-
+1
+Grundlagen des Waldentwicklungsplanes sind insbesondere:
 a) Angaben über die Standortverhältnisse;
 b) Gefahrenkataster und Gefahrenkarten;
 c) Erhebungen der Wildschadensituation und Konzepte zur
@@ -303,9 +286,9 @@ e) Waldreservatskonzepte;
 f) bestehende Inventare und Pläne von Bund, Kanton und Gemeinden.
 
 c) Richtlinien
-Art. 27.
+Art. 27.38
 1
-Das Volkswirtschaftsdepartement erlässt Richtlinien über das Verfahren.
+Das Kantonsforstamt erlässt Richtlinien über das Verfahren.
 2
 Es regelt darin insbesondere:
 a) Planungsablauf;
@@ -316,13 +299,12 @@ e) Koordination mit der Raumplanung;
 f) Kontrollverfahren.
 d) Anpassung
 Art. 28.
-1
-Der Waldentwicklungsplan wird angepasst, wenn sich die Verhältnisse
+1 Der Waldentwicklungsplan wird angepasst, wenn sich die Verhältnisse
 wesentlich geändert haben oder wenn wesentliche neue Bedürfnisse
 vorliegen.
 2
 Er wird nach spätestens 20 Jahren gesamthaft überprüft und angepasst.
-Betriebsplan27
+Betriebsplan39
 a) Inhalt
 Art. 29.
 1
@@ -339,21 +321,20 @@ Art. 30.
 1
 Der Betriebsplan wird angepasst, wenn sich die Verhältnisse wesentlich
 geändert haben oder wenn wesentliche neue Bedürfnisse vorliegen.
-Waldreservate 28
+Waldreservate 40
 Art. 31.
 1
 Das Kantonsforstamt erstellt ein Waldreservate-Konzept.
 2
 Gestützt auf die Waldentwicklungspläne werden die Reservate sachgemäss
-nach dem Verfahren für Schutzzonen und Schutzverordnungen29
+nach dem Verfahren für Schutzzonen und Schutzverordnungen41
 ausgeschieden. Zuständige Behörde ist das Kantonsforstamt.
 3
 Ergänzend zu den planerischen Massnahmen können mit den
 Waldeigentümern Schutz- und Beitragsvereinbarungen getroffen werden.
-4
-Schutzmassnahmen werden für eine Dauer von wenigstens 50 Jahren
+4 Schutzmassnahmen werden für eine Dauer von wenigstens 50 Jahren
 festgelegt.
-Bewirtschaftungsgrundsätze30
+Bewirtschaftungsgrundsätze42
 Art. 32.
 1
 Der Wald wird nachhaltig bewirtschaftet.
@@ -363,51 +344,83 @@ a) standortheimische Baumarten;
 b) natürliche Waldverjüngung;
 c) vielfältige Alters- und Bestandesstrukturen;
 d) Arten- und Lebensraumvielfalt.
-Schlaganzeichnung 31
-Art. 33.
+Holzschlagbewilligung43
+Art. 33.44
 1
-Gesuche für Holzschläge sind dem Revierförster rechtzeitig einzureichen.
-Dieser legt Gesuche von mehr als 50 Festmetern dem Kreisoberförster vor.
+Gesuche für Holzschläge sind dem zuständigen Förster rechtzeitig
+einzureichen.
 2
 Die Bewilligung für den Holzschlag wird verweigert, wenn
 Nachbarbestände durch Wind, Schnee, Sonne oder Insektenbefall wesentlich
 gefährdet oder Waldfunktionen erheblich beeinträchtigt werden.
 
 2. Verhütung und Behebung von Schäden am Wald
-Waldschäden32
+Waldschäden45
 Art. 34.
-1
-Die Meldung von Waldschäden, die durch jagdbare Säugetiere verursacht
-werden, richtet sich nach der Jagdgesetzgebung 33.
+1 Die Meldung von Waldschäden, die durch jagdbare Säugetiere verursacht
+werden, richtet sich nach der Jagdgesetzgebung 46.
 
 IV. Förderungsmassnahmen und Finanzierung
-Förderung der Holzverwendung34
-Art. 35.
+
+Förderung der Holzverwendung47
+Art. 35.48
 1
-Der Staat fördert bei seinen Tätigkeiten die Verwendung von Holz als Bauund Werkstoff sowie als Energieträger.
-2 Bei der Planung eigener oder von ihm subventionierter Bauten prüft er
+Der Kanton fördert bei seinen Tätigkeiten die Verwendung von Holz als
+Bau- und Werkstoff sowie als Energieträger.
+2
+Bei der Planung eigener oder von ihm subventionierter Bauten prüft er
 Möglichkeiten zur Verwendung einheimischen Holzes. Er berücksichtigt
 dabei die Richtlinie des Baudepartementes zur ökologischen Vorbildfunktion
 der öffentlichen Hand bei Bauten.
-Aufteilung der Gemeindebeiträge 35
-Art. 36.
-1 Umfasst ein Forstrevier Wald in mehreren politischen Gemeinden, werden
-die Gemeindebeiträge an die Beförsterungskosten im Verhältnis der
-Waldertragswerte der Gemeindegebiete aufgeteilt.
-Kostentragung durch Dritte36
+Kantonsbeiträge an Verbesserungen der Bewirtschaftungsbedingungen 49
+Art. 36.50
+1
+Ein Betrieb der Waldwirtschaft weist eine hinreichende Betriebsgrösse nach
+Art. 30bis des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung
+vom 29. November 199851 auf, wenn er:
+a) wenigstens 800 Hektaren eigene oder fremde Waldfläche zur
+Bewirtschaftung hat;
+b) eine durchschnittliche jährliche Nutzung von wenigstens 6000
+Kubikmetern aufweist.
+Kosten der Waldregion aufgrund des Leistungsauftrags 52
+a) Kostenschlüssel 53
+Art. 36bis.54, 55
+1 Die Waldfläche bemisst sich nach der Gesamtwaldfläche gemäss kantonaler
+Forststatistik, die Einwohnerzahl nach der ständigen Einwohnerzahl56.
+b) Veranlagung und Bezug der Waldeigentümeranteile 57
+Art. 36ter.58 , 59
+1 Das Kantonsforstamt teilt der politischen Gemeinde den für Veranlagung
+und Bezug der Kostenanteile der Waldeigentümer nötigen Beitragssatz mit.
+Weitere Kosten der Waldregion
+a) Kostenteiler
+Art. 36quater.60 , 61
+1 Die politischen Gemeinden und die Waldeigentümer der Waldregion regeln
+die Deckung des Fehlbetrags nach Art. 34quinquies Abs. 3 des
+Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom
+29. November 1998 62 durch Vereinbarung.
+2
+Kommt keine Vereinbarung zustande, verfügt der Waldrat.
+b) Verfahren
+Art. 36quinquies.63 , 64
+1 Der Waldrat bezieht bei der politischen Gemeinde den ganzen auf ihr
+Gemeindegebiet entfallenden Anteil am Fehlbetrag. Die Verfügung ist bei der
+Verwaltungsrekurskommission anfechtbar.65
+2
+Die politische Gemeinde kann den auf die Waldeigentümer entfallenden
+Anteil am Fehlbetrag mit der Grundsteuer beziehen.
+Kostentragung durch Dritte66
 Art. 37.
 1 Das Kantonsforstamt führt das Kostenverlegungsverfahren durch.
 2
 Das Verfahren richtet sich nach den Vorschriften des Strassengesetzes vom
-12. Juni 198837.
+12. Juni 198867.
 3
 Der Kostenverlegungsentscheid kann bei der Verwaltungsrekurskommission
-angefochten werden38.
-Forstreserve39
+angefochten werden68.
+Forstreserve69
 a) Verminderung und Erhöhung des Waldvermögens
 Art. 38.
-1
-Als Verminderungen des Waldvermögens gelten insbesondere:
+1 Als Verminderungen des Waldvermögens gelten insbesondere:
 a) Übernutzung;
 b) Waldverkauf;
 c) Einräumung von Dienstbarkeiten.
@@ -417,8 +430,10 @@ c) Einräumung von Dienstbarkeiten.
 3. Ablösung von Dienstbarkeiten;
 4. forstliche Verbesserung.
 b) Anlage des Vermögens
+
 Art. 39.
-1 Zulässige Vermögensanlagen sind:
+1
+Zulässige Vermögensanlagen sind:
 a) Postcheck- und Bankguthaben in Schweizer Franken;
 b) erstklassige Obligationen schweizerischer Emittenten;
 c) erstklassige Aktien schweizerischer Unternehmen;
@@ -428,18 +443,16 @@ b und c dieses Absatzes verwalten.
 insgesamt 10 Prozent des Gesamtwertes der Forstreserve nicht übersteigen.
 c) Aufsicht über Forstreserve
 Art. 40.
-1
-Das Kantonsforstamt überwacht die Einlagen und bewilligt die Entnahmen.
+1 Das Kantonsforstamt überwacht die Einlagen und bewilligt die Entnahmen.
 
 V. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Gebührentarif
 Art. 41.
 Der Gebührentarif für die Staats- und Gemeindeverwaltung vom 4. Juli
-199540 wird wie folgt geändert:
+199570 wird wie folgt geändert:
 
 Der Titel vor Ziff. 21.15 «Forstgesetz vom 21. Oktober 1970»
-
 wird ersetzt durch «Einführungsgesetz zur eidgenössischen
 Waldgesetzgebung vom 29. November 1998» .
 Nr.
@@ -451,79 +464,240 @@ und Art. 24 Abs. 2)
 
 b) Jagdverordnung
 Art. 42.
-Die Jagdverordnung vom 31. Oktober 1995 41 wie folgt geändert:
+Die Jagdverordnung vom 31. Oktober 1995 71 wie folgt geändert:
 
 Art. 26 wird aufgehoben.
 Aufhebung bisherigen Rechts
 Art. 43.
-1
-Die Vollzugsverordnung zum Forstgesetz vom 17. August 1971 42 wird
+1 Die Vollzugsverordnung zum Forstgesetz vom 17. August 1971 72 wird
 aufgehoben.
 Übergangsbestimmungen
 Art. 44.
-1 Auf die bei Vollzugsbeginn hängigen Verfahren wird das neue Recht
+1
+Auf die bei Vollzugsbeginn hängigen Verfahren wird das neue Recht
 angewendet.
 Vollzugsbeginn
 Art. 45.
-1 Diese Verordnung wird ab 1. Januar 2000 angewendet.
-Der Präsident der Regierung:
-Dr. Walter Kägi, Landammann
-Der Vizestaatssekretär:
-Fürsprecher Georg Wanner
+1
+Diese Verordnung wird ab 1. Januar 2000 angewendet.
+
+Schlussbestimmung des Nachtrag vom 7. November 200673
+III.
+Angewendet werden:
+a) Art. 36bis bis 36quinquies dieses Erlasses ab 1. Januar 2009;
+b) die übrigen Bestimmungen ab 1. Januar 2007.
+
+Anhang
+Bezeichnung der hoheitlichen Aufgaben und der Unterstützungsaufgaben der
+Waldregion74
+
+A. Hoheitliche Aufgaben
+Ziff.
+
+1
+1.1
+
+Schutz des Waldes vor Eingriffen
+Rodung (Beurteilung, Kontrolle)
+
+1.2
+1.3
+1.4
+1.5
+1.6
+
+Rodungsersatz (Beurteilung, Kontrolle)
+Waldfeststellung (Erarbeitung von Plangrundlagen, Beurteilung, Kontrolle)
+bauliche Vorhaben bzw. Bauten und Anlagen im Wald (Beurteilung, Kontrolle)
+Waldabstand (Beurteilung, Kontrolle)
+Einschränkung der freien Zugänglichkeit des Waldes (Beurteilung, Anordnung,
+Kontrolle)
+1.7 Veranstaltung (Beurteilung, Kontrolle)
+1.8 nachteilige Nutzung (Beurteilung, Kontrolle)
+2
+Pflege und Nutzung des Waldes
+2.1 Waldentwicklungsplan (Leitung, Bearbeitung und Umsetzung der
+Waldentwicklungsplanung)
+2.2 Gefahrenkataster und Gefahrenkarte
+2.2.1 Grundlagenbeschaffung für Gefahrenkartierung und Schutzmassnahmen im
+Bereich Naturgefahren
+2.2.2 Dokumentation der Schadenereignisse (Ereigniskataster)
+2.3 Waldreservat
+2.3.1 Grundlagenbeschaffung
+2.3.2 Vorbereitung der Reservatsverträge
+2.3.3 Planung und Kontrolle der Massnahmen
+2.4 Bewirtschaftung
+2.4.1 Schutzfunktion: Beurteilung des Schutzwaldzustandes sowie Planung und
+Anordnung der erforderlichen Pflegeeingriffe im Schutzwald
+2.4.2 Nutzfunktion: Beurteilung
+2.4.3 Biodiversität: Planung von Massnahmen zur Förderung der Arten- und
+Lebensraumvielfalt, für Waldrandaufwertungen und für Vernetzungen
+2.4.4 Wohlfahrtsfunktion: Erarbeitung von Nutzungs- und Bewirtschaftsungskonzepten
+für Wälder mit vorrangiger Erholungsfunktion
+2.4.5 Erteilung von Holzschlagbewilligungen
+2.4.6 Umsetzung von Weisungen über die Begründung und Pflege von Jungwald
+2.5 forstliches Vermehrungsgut
+2.5.1 Saatgutbeschaffung
+2.5.2 Kontrolle der Herkunft
+2.6 Verwendung umweltgefährdender Stoffe im Wald (Beurteilung, Kontrolle)
+2.7 Veräusserung und Teilung von Wald (Beurteilung)
+2.8 Waldschäden
+2.8.1 Erhebung und Beurteilung von Waldschäden
+2.8.2 Planung, Anordnung und Kontrolle der erforderlichen Massnahmen
+2.9 Wald und Wild
+2.9.1 jagdliche Planung: Grundlagenbeschaffung und Mitwirkung (z.B. Begehungen
+usw.)
+2.9.2 Mitarbeit bei Wald-Wild-Konzepten
+3
+Förderungsmassnahmen und Finanzierung
+3.1 Projekte und Massnahmen mit Bundes- und/oder Kantonsbeiträgen
+3.1.1 Bedarfs-, Ausführungs- und Kreditplanung
+3.1.2 fachliche Begleitung
+3.1.3 Kontrolle
+3.2 Forstreserve: Einlagen und Entnahmen (Beurteilung)
+4
+Leistungs- und Programmvereinbarungen
+4.1 Leistungsvereinbarungen «Waldregion-Forstbetrieb»
+4.2 Programmvereinbarungen mit den Waldeigentümern (Beiträge an Massnahmen)
+5
+Aus- und Weiterbildung / Information
+5.1 Organisation und Durchführung von Aus- und Weiterbildungsveranstaltungen für
+das Forstpersonal, die Waldeigentümer, die Behörden und die Öffentlichkeit
+5.2 Information der Behörden und der Öffentlichkeit
+6
+Weitere Aufgaben
+6.1 Mitarbeit in Projekten, welche den Wald betreffen (z.B. Projekte der
+Raumplanung, der Landwirtschaft usw.)
+6.2 Mitberichte, Berichterstattungen, Erhebungen, (Nutzungs-) Kontrollen
+6.3 Kontrolle des Vollzugs anderer, für den Wald relevanter Gesetzgebungsbereiche
+(insbesondere Jagd-, Naturschutz- und Umweltschutzgesetzgebung)
+7
+Widerhandlungen gegen die Waldgesetzgebung
+7.1 Ausübung der polizeilichen Befugnisse
+7.2 Erstattung von Anzeigen
+
+B.Unterstützungsaufgaben
+Ziff.
+
+1
+1.1
+1.2
+1.3
+
+Beratung der Waldeigentümer
+Forstprojekte
+Umsetzung spezieller Vorgaben und Projekte
+Holzernte und überbetriebliche Maschineneinsätze
+
+1.4
+1.5
+1.6
+1.7
+1.8
+1.9
+2
+2.1
+2.2
+3
+
+Holzeinmessung
+(regionale) Holzvermarktung
+überbetriebliche Zusammenarbeit und Konzepte für Betriebsgemeinschaften
+Betriebsabrechnung und Erhebung von Betriebskennziffern
+Arbeitssicherheit und Sicherheit von Werken
+Förderung der einheimischen Holzverwendung (Projektmitarbeit)
+Aus- und Weiterbildung
+Unterstützung bei der Lehrlingsausbildung und Praktikantenbetreuung
+Mitarbeit bei der forstlichen Aus- und Weiterbildung (Lehr-/Instruktorentätigkeit)
+Berater-, Experten- und Gutachtertätigkeit, Mitarbeit in Kommissionen
 
 1 Im Amtsblatt veröffentlicht am 20. Dezember 1999, ABl 1999, 2727; in
-Vollzug ab 1.Januar 2000.
+Vollzug ab 1.Januar 2000. Geändert durch Nachtrag vom 7. November 2006,
+nGS 41-81.
 2 sGS 651.1.
 3 SR 921 und sGS 65.
 4 Art. 1 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 5 Art. 16 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-6 Art. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-7 Art. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-8 Art. 3 und 5 lit. a des EG zur eidgenössischen Waldgesetzgebung, sGS
+6 Art. 3 Abs. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+7 Fassung gemäss Nachtrag.
+8 Art. 4 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+9 Fassung gemäss Nachtrag.
+10 Art. 5 f. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+11 Fassung gemäss Nachtrag.
+12 Art. 5ter Abs. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+13 Fassung gemäss Nachtrag.
+14 sGS 145.1.
+15 Aufgehoben durch Nachtrag.
+16 Aufgehoben durch Nachtrag.
+17 Aufgehoben durch Nachtrag.
+18 Art. 6 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+19 sGS 731.2.
+20 Art. 7 Abs. 2 lit. b des EG zur eidgenössischen Waldgesetzgebung, sGS
 651.1.
-9 sGS 143.2.
-10 Art. 4 und 5 lit. b des EG zur eidgenössischen Waldgesetzgebung, sGS
+21 Art. 13 Abs. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS
 651.1.
-11 Art. 6 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-12 sGS 731.2.
-13 Art. 7 Abs. 2 lit. b des EG zur eidgenössischen Waldgesetzgebung, sGS
+22 Art. 15 Abs. 1 des EG zur eidgenössischen Waldgesetzgebung, sGS
 651.1.
-14 Art. 13 Abs. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS
-651.1.
-15 Art. 15 Abs. 1 des EG zur eidgenössischen Waldgesetzgebung, sGS
-651.1.
-16 Art. 15 Abs. 2 und 3 des EG zur eidgenössischen Waldgesetzgebung,
+23 Art. 15 Abs. 2 und 3 des EG zur eidgenössischen Waldgesetzgebung,
 sGS 651.1.
-17 Vgl. Art. 15 Abs. 3 des EG zur eidgenössischen Waldgesetzgebung, sGS
+24 Vgl. Art. 15 Abs. 3 des EG zur eidgenössischen Waldgesetzgebung, sGS
 651.1.
-18 Vgl. Art. 43 Abs.1 des eidg Strassenverkehrsgesetzes vom 19. Dezember
+25 Vgl. Art. 43 Abs.1 des eidg Strassenverkehrsgesetzes vom 19. Dezember
 1958, SR 741.01.
-19 Art. 16 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-20 Art. 15 Abs. 3 und Art. 16 des EG zur eidgenössischen
+26 Art. 16 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+27 Art. 15 Abs. 3 und Art. 16 des EG zur eidgenössischen
 Waldgesetzgebung, sGS 651.1.
-21 sGS 651.1.
-22 Art. 17 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-23 Art. 18 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-24 Vgl. Art. 5 f. VKoV, sGS 731.21.
-25 Art. 19 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-26 Art. 20 f. des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-
-27 Art. 22 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-28 Art. 23 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-29 Art. 29 ff. BauG, sGS 731.1.
-30 Art. 24 Abs. 1 und 2 des EG zur eidgenössischen Waldgesetzgebung,
+28 sGS 651.1.
+29 Art. 17 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+30 Fassung gemäss Nachtrag.
+31 Art. 18 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+32 Fassung gemäss Nachtrag.
+33 Vgl. Art. 5 f. VKoV, sGS 731.21.
+34 Art. 19 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+35 Art. 20 f. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+36 Fassung gemäss Nachtrag.
+37 Art. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+38 Fassung gemäss Nachtrag.
+39 Art. 22 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+40 Art. 23 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+41 Art. 29 ff. BauG, sGS 731.1.
+42 Art. 24 Abs. 1 und 2 des EG zur eidgenössischen Waldgesetzgebung,
 sGS 651.1.
-31 Art. 24 Abs. 3 des EG zur eidgenössischen Waldgesetzgebung, sGS
-651.1.
-32 Art. 26 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-33 Art. 49 ff. JG, sGS 853.1; Art. 48 JV, sGS 853.11.
-34 Art. 29 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-35 Art. 33 Abs. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS
-651.1.
-36 Art. 35 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-37 Art. 77 ff. StrG, sGS 732.1.
-38 Art. 41 lit. g VRP, sGS 951.1.
-39 Art. 38 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-40 sGS 821.5.
-41 sGS 853.11.
-42 nGS 30-30 (sGS 651.11).
+43 Art. 24 Abs. 3 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+44 Fassung gemäss Nachtrag.
+45 Art. 26 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+46 Art. 49 ff. JG, sGS 853.1; Art. 48 JV, sGS 853.11.
+47 Art. 29 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+48 Fassung gemäss Nachtrag.
+
+49 Art. 30bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+50 Fassung gemäss Nachtrag.
+51 sGS 651.1.
+52 Art. 32 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+53 Art. 34 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+54 Eingefügt durch Nachtrag.
+55 In Vollzug ab 1. Januar 2009.
+56 Grundlage ist die eidgenössische Statistik des jährlichen
+Bevölkerungsstandes: Bundesstatistikgesetz, SR 431.01, sowie eidgV über
+die Durchführung von statistischen Erhebungen des Bundes, SR 431.012.1,
+Anhang 1.
+57 Art. 34bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+58 Eingefügt durch Nachtrag.
+59 In Vollzug ab 1. Januar 2009.
+60 Eingefügt durch Nachtrag.
+61 In Vollzug ab 1. Januar 2009.
+62 sGS 651.1.
+63 Eingefügt durch Nachtrag.
+64 In Vollzug ab 1. Januar 2009.
+65 Art. 41 Bst. g des Gesetzes über die Verwaltungsrechtspflege, sGS
+951.1.
+66 Art. 35 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+67 Art. 77 ff. StrG, sGS 732.1.
+68 Art. 41 lit. g VRP, sGS 951.1.
+69 Art. 38 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+70 sGS 821.5.
+71 sGS 853.11.
+72 nGS 30-30 (sGS 651.11).
+73 nGS 41-81.
+74 Art. 4 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1,
+und Art. 6 dieses Erlasses.
