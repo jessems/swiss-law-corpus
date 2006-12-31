@@ -4,8 +4,8 @@ sr: "0.275.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/2436_2436_2436"
 title: "Convention du 16 septembre 1988 concernant la compétence judiciaire et l'exécution des décisions en matière civile et commerciale (avec prot. et décl.)"
 lang: "fr"
-version: "2005-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2436_2436_2436/20050629/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2436_2436_2436-20050629-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2436_2436_2436/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2436_2436_2436-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19901
 Instrument de ratification déposé par La Suisse le 18 octobre 1991
 Entrée en vigueur pour la Suisse le 1er janvier 1992
 
-(Etat le 2 août 2005)
+(Etat le 1er janvier 2007)
 
 Préambule
 Les Hautes Parties contractantes à la présente convention,
@@ -935,7 +935,7 @@ aux Pays-Bas, que d’un pourvoi en cassation,
 
 –
 
-au Danemark, que d’un recours devant le òjesteret, avec l’autorisation du
+au Danemark, que d’un recours devant le højesteret, avec l’autorisation du
 ministre de la justice,
 
 –
@@ -1844,7 +1844,7 @@ levée à tout moment.
 
 32
 
-[RS 1 3]. Voir actuellement l'art. 30 de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3]. Voir actuellement l’art. 30 de la Constitution du 18 avril 1999 (RS 101).
 
 Compétence judiciaire et exécution des cécisions
 en matière civile et commerciale – Conv.
@@ -2243,16 +2243,16 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de l’Office fédérale de la justice
+de l’Office fédéral de la justice
 http://www.ofj.admin.ch/themen/v-lugue/Ratifikationsliste-f.pdf
 obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
 Réserves et déclarations
 Suisse14
-Conformément à l’art. 1 du protocole no 1, la Confédération suisse se réserve le droit
-de ne pas reconnaître ni exécuter en Suisse un jugement rendu dans un autre Etat
-contractant lorsque
+Conformément à l’art. Ibis du protocole no 1, la Confédération suisse se réserve le
+droit de ne pas reconnaître ni exécuter en Suisse un jugement rendu dans un autre
+Etat contractant lorsque
 a)
 
 la compétence du tribunal qui a prononcé la décision est fondée uniquement
@@ -2273,9 +2273,30 @@ prévue par le présent paragraphe.
 
 Conformément à l’art. IV, al. 2, du protocole no 1, la Confédération suisse se réserve
 le droit d’exiger l’observation d’autres modes de transmission, entre officiers ministériels, d’actes en provenance et à destination de la Suisse.
-
+Le 12 décembre 2006, la Suisse déclare avoir modifier l’autorité compétente annoncée à l’art. 37, al. 2, et à l’art. 41:15
+Art. 37, al. 2
+«– en Suisse, que d’un recours devant le Tribunal fédéral/Bundesgericht/Tribunale federale;»
 14
+15
 
 42
 
 Art. 1 al. 3 de l’AF du 14 déc. 1990 (RO 1991 2435)
+RO 2007 1339
+
+Compétence judiciaire et exécution des cécisions
+en matière civile et commerciale – Conv.
+
+0.275.11
+
+Art. 41
+«– en Suisse, que d’un recours devant le Tribunal fédéral/Bundesgericht/Tribunale federale;»
+Cette modification a pris effet le 1er janvier 2007.
+
+43
+
+0.275.11
+
+44
+
+Prcédure civile

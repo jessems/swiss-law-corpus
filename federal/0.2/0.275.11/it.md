@@ -4,8 +4,8 @@ sr: "0.275.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/2436_2436_2436"
 title: "Convenzione del 16 settembre 1988 concernente la competenza giurisdizionale e l'esecuzione delle decisioni in materia civile e commerciale (con Protocollo e Dichiarazioni)"
 lang: "it"
-version: "2005-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2436_2436_2436/20050629/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2436_2436_2436-20050629-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2436_2436_2436/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2436_2436_2436-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19901
 Istrumenti di ratificazione depositati dalla Svizzera il 18 ottobre 1991
 Entrata in vigore per la Svizzera il 1° gennaio 1992
 
-(Stato 2 agosto 2005)
+(Stato 1° gennaio 2007)
 
 Preambolo
 Le alte Parti contraenti della presente convenzione,
@@ -1725,7 +1725,7 @@ in qualsiasi momento.
 
 32
 
-[CS 1 3]. Vedi ora l'art. 30 della Cst. del 18 aprile 1999 (RS 101).
+[CS 1 3]. Vedi ora l’art. 30 della Cst. del 18 aprile 1999 (RS 101).
 
 Competenza giurisdizionale ed esecuzione delle decisioni
 in materia civile e commerciale – Conv.
@@ -2016,7 +2016,7 @@ Fatto a Lugano, il 16 settembre millenovecentottantotto.
 
 Procedura civile
 
-Campo d’applicazione il 29 giugno 2005
+Campo d’applicazione il 29 maggio 2007
 Stati partecipanti
 
 Ratificazione
@@ -2033,7 +2033,7 @@ Islanda
 Italia
 Lussemburgo
 Norvegia
-Paesi Bassi*
+Paesi Bassi
 Polonia*
 Portogallo
 Regno Unito*
@@ -2173,6 +2173,19 @@ dichiarazione prevista dal presente paragrafo.
 Conformemente all’articolo IV capoverso 2 del Protocollo n. 1, la Confederazione
 Svizzera si riserva il diritto di esigere l’osservanza di altri modi di trasmissione, tra
 pubblici ufficiali ministeriali, di atti provenienti dalla Svizzera o ad essa destinati.
+Il 12 dicembre 2006, la Svizzera dichiara di aver modificato l’autorità competente di
+cui all’articolo 37 capoverso 2 e all’articolo 41: 15
+Art. 37 cpv. 2
+«– ricorso davanti al Tribunale federale/Bundesgericht/Tribunal fédéral, in
+Svizzera;»
+Art. 41
+«– ricorso davanti al Tribunale federale/Bundesgericht/Tribunal fédéral, in
+Svizzera;»
+Questa modifica ha effetto dal 1° gennaio 2007.
+
+15
+
+RU 2007 1339
 
 43
 
