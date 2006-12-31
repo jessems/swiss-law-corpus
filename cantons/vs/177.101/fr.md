@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/182041/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/182043/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ format: "pdf"
 Règlement
 concernant la loi sur la profession d'avocat
 du 20 février 2002
-
 Le Conseil d'Etat du canton du Valais
 vu les articles 4 alinéa 2, 9, 13 alinéa 7, 15 et 23 alinéa 2 de la loi sur la
 profession d'avocat pratiquant la représentation en justice (loi sur la profession
@@ -24,25 +23,32 @@ sur la proposition du département de l'économie, des institutions et de la
 sécurité,
 arrête:
 
-Section 1: Stage
-Article premier Autorisation de stage: a) principe
+Section 1:
+
+Stage
+
+Article premier
+Autorisation de stage: a) principe
 1
 L'admission au stage d'avocat fait l'objet d'une autorisation délivrée par le
 département compétent.
 2
 Le stage ne peut être commencé valablement qu'après l'obtention de
 l'autorisation.
-Art. 2
+Art. 2 2
+
 b) requête
+
 1
+
 La personne qui entend accomplir un stage d'avocat dans le canton en fait la
-demande écrite au département compétent en justifiant qu'elle remplit les
-conditions légales prévues par l'article 5 de la loi sur la profession d'avocat.
+demande écrite au département compétent en établissant qu'elle est titulaire
+d'une licence, d'un master ou d'un bachelor en droit délivré par une université
+suisse, ou d'un diplôme équivalent au sens de l'article 7 de la loi fédérale sur la
+libre circulation des avocats.
 2
 La demande doit être accompagnée:
-a) d'une attestation de licence en droit délivrée par une université suisse ou de
-diplôme équivalent délivré par une université de l'un des Etats qui ont
-conclu avec la Suisse un accord de reconnais sance mutuelle des diplômes;
+a) abrogé;
 b) d'une ou de plusieurs attestations d'engagement auprès de maîtres de stage
 reconnus selon l'article 4;
 c) d'un extrait du casier judiciaire;
@@ -54,17 +60,16 @@ Durée et modalités du stage
 1
 Le stage consiste en un travail assidu d'une durée minimale de deux ans.
 2
-Le stage s'effectue en principe à plein temps. Le département compétent peut
-autoriser une réduction du temps de travail pour de justes motifs. Cette
+2Le stage s'effectue en principe à plein temps. Le département compétent
+peut autoriser une réduction du temps de travail pour de justes motifs. Cette
 réduction ne doit cependant pas excéder 50 pour cent En cas de réduction du
 temps de travail, la durée minimum du stage est prolongée en proportion.
+3
+Les interruptions de stage d'une durée supérieure à huit semaines entraînent
+une prolongation correspondante du stage.
 
 177.101
--23
-
-Les interruptions de stage d'une durée supérieure à huit semaines entraînent
-une prolongation corres pondante du stage.
-Art. 4
+-2Art. 4
 Formation durant le stage: a) en général
 1
 Les maîtres de stage du service public et les avocats maîtres de stage se
@@ -110,7 +115,10 @@ ceux mis sur pied par l'Ordre des avocats valaisans ou par l'Association
 valaisanne des avocats et notaires stagiaires;
 d) comparaître et plaider devant les tribunaux.
 
-Section 2: Examen
+Section 2:
+
+Examen
+
 Art. 8
 Dispositions générales: a) principes
 1
@@ -119,12 +127,12 @@ aptitudes nécessaires à l'exercice de la profession d'avocat.
 2
 Il porte sur les connaissances juridiques, théoriques et pratiques, notamment
 sur les branches principales du droit matériel et de la procédure, ainsi que sur
-
-177.101
--3la déontologie.
+la déontologie.
 3
 Il comprend un examen écrit et un examen oral.
-Art. 9
+
+177.101
+-3Art. 9
 b) sessions
 1
 Il y a deux sessions d'examen par année, l'une au printemps et l'autre en
@@ -134,11 +142,16 @@ L'examen écrit a lieu dans les premières quinzaines de mai et de novembre.
 3
 La date des épreuves orales est fixée par la commission des examens; les
 candidats en sont avisés au moins une semaine à l'avance.
-Art. 101
-c) inscription à l'examen et émolument
+Art. 10 1,2 c) inscription à l'examen et émolument
 1
+
 Le département compétent décide, en première instance, de l'admission d'un
 candidat à l'examen.
+1bis
+Est seul admis à l'examen le stagiaire titulaire d'une licence ou d'un master
+en droit délivrés par une université suisse, ou d'un diplôme équivalent au sens
+de l'article 7 alinéa 1 lettre a de la loi fédérale sur la libre circulation des
+avocats.
 2
 Les demandes d'inscription à l'examen sont adressées par écrit au
 département au plus tard le 1er avril pour la session de printemps et le
@@ -161,9 +174,12 @@ concernant la récusation s'appliquent aux membres de la commission.
 En cas de récusation des membres ou de leurs suppléants, le Conseil d'Etat
 désigne les remplaçants; la composition de la commission doit rester celle
 prévue par la loi et le présent règlement.
-Art. 121
+Art. 12 1
+
 b) rémunération
+
 1
+
 Les membres de la commission des examens d'avocat perçoivent les
 indemnités suivantes:
 a) 300 francs pour la préparation des thèmes;
@@ -186,20 +202,17 @@ b) épreuves orales
 L'examen oral comporte deux parties.
 2
 La première partie comprend une interrogation portant sur:
-a) les branches principales de l'examen écrit, soit le droit privé et la procédure
-civile, le droit pénal et la procédure pénale, le droit public et la procédure
-administrative;
+a) les branches principales de l'examen écrit, soit le droit privé et la
+procédure civile, le droit pénal et la procédure pénale, le droit public et la
+procédure administrative;
 b) la poursuite pour dettes et faillite, le droit international privé, ainsi que la
 législation sur le barreau et la déontologie.
 3
 La deuxième partie consiste en une plaidoirie basée sur le dossier d'une
 affaire pendante devant un tribunal ou sur un thème choisi par la commission.
 Art. 15
-
 Déroulement de l'examen: a) principes
-
 1
-
 L'examen est subi en langue française ou allemande, au choix du candidat.
 2
 Le candidat qui a réussi l'examen écrit est admis à l'examen oral.
@@ -291,9 +304,12 @@ administratives.
 3
 Le candidat qui entend invoquer la violation d'une prescription légale ou
 réglementaire survenue avant ou pendant un examen doit, sous peine de
-déchéance, s'en prévaloir dès qu'il en a connais sance.
+déchéance, s'en prévaloir dès qu'il en a connaissance.
 
-Section 3: Autorités de surveillance
+Section 3:
+
+Autorités de surveillance
+
 Art. 23
 Règles de procédure
 1
@@ -301,11 +317,11 @@ Les plaintes et les réponses à la Chambre de surveillance doivent être
 déposées en deux exemplaires.
 2
 Les décisions de la Chambre sont communiquées:
+a) à l'autorité cantonale de surveillance des avocats;
+b) au département compétent;
 
 177.101
--6a) à l'autorité cantonale de surveillance des avocats;
-b) au département compétent;
-c) au département des finances qui est chargé de l'encaissement des amendes
+-6c) au département des finances qui est chargé de l'encaissement des amendes
 et des frais;
 d) au bâtonnier de l'Ordre des avocats.
 3
@@ -334,7 +350,10 @@ est versé à la fin de chaque année civile par la caisse de l'Etat.
 Pour le surplus, la rémunération des membres de la Chambre est régie par
 l'arrêté du Conseil d'Etat sur les indemnités de commissions.
 
-Section 4: Dispositions finales et transitoires
+Section 4:
+
+Dispositions finales et transitoires
+
 Art. 26
 Abrogation
 Sont abrogées toutes les dispositions contraires au présent règlement, en
@@ -354,22 +373,29 @@ Le chancelier d'Etat: Henri v. Roten
 
 177.101
 -7Intitulé et modifications
-R concernant la loi sur la profession d’avocat
-du 20 février 2002
+R concernant la loi sur la profession
+d'avocat du 20 février 2002
 1
-R concernant la loi sur le notariat du 7 septembre
-2005: n.t: art. 10, 12
+R concernant la loi sur le notariat du 7
+septembre 2005: n.t: art. 10, 12
+2
+Modification du 15 novembre 2006: n.t.: art.
+2, 10
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
+Powered by TCPDF (www.tcpdf.org)
+
 Publication
+RO/VS 2002, 190
 
 Entrée en
 vigueur
-
-RO/VS 2002, 190
-
 1.6.2002
 
-BO No 46, 2005
+RO/VS 2005, 240
 
 1.1.2006
+
+BO No 47/2006
+
+1.1.2007
