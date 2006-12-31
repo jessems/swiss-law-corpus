@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/38"
 title: "Ordonnance du 18 décembre 2002 relative à l'assurance des employés de l'administration fédérale dans la Caisse fédérale de pensions PUBLICA (OAEP)"
 short: "OAEP"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ dans la Caisse fédérale de pensions PUBLICA
 172.222.020
 
 (OAEP)
-du 18 décembre 2002 (Etat le 20 décembre 2005)
+du 18 décembre 2002 (Etat le 27 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 4, al. 2 et 3, de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale
@@ -69,9 +69,9 @@ RS 220
 
 Agents fédéraux
 
-b.7 employés des commissions fédérales de recours et d’arbitrage, du Tribunal
-pénal fédéral et des unités administratives qui lui sont subordonnées, des
-services du Parlement et du Tribunal fédéral;
+b.7 employés du Tribunal administratif fédéral, du Tribunal pénal fédéral et des
+unités administratives qui lui sont subordonnées, des services du Parlement
+et du Tribunal fédéral;
 c.
 
 personnes engagées à l’étranger par le Département fédéral des affaires
@@ -96,10 +96,8 @@ Art. 310
 
 Salaire annuel déterminant
 
-Les prestations de l’employeur prévues au chap. 4 OPers11 et qui ne sont pas mentionnées dans la présente ordonnance ainsi que les allocations prévues par
-l’ordonnance du 10 décembre 2004 concernant les allocations uniques versées au
-personnel de la Confédération en 2005 et en 200612 ne sont pas assurées dans le
-cadre des plans de prévoyance.
+Les prestations de l’employeur prévues au chap. 4 OPers11 et qui ne sont pas mentionnées dans la présente ordonnance ainsi que les allocations prévues par l’ordonnance du 10 décembre 2004 concernant l’allocation versée au personnel de la
+Confédération en 200712 ne sont pas assurées dans le cadre des plans de prévoyance.
 Art. 4
 
 Assurance dans le plan de base et dans le plan complémentaire
@@ -112,27 +110,23 @@ le plan de base, et ceux assurés dans le plan complémentaire.
 plan complémentaire.
 
 7
-
 8
 
 9
 10
-
 11
 12
 
 2
 
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
-de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er nov. 2003
-(RS 172.220.117).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 7 sept. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2005 4595).
 Introduite par l’art. 42 ch. 2 de l’O du 2 déc. 2005 sur le personnel affecté à la promotion
 de la paix, au renforcement des droits de l’homme et à l’aide humanitaire
 (RS 172.220.111.9).
 RS 172.220.111.9
-Nouvelle teneur selon l’art. 5 de l’O du 10 déc. 2004 concernant les allocations uniques
-versées au personnel de la Confédération en 2005 et en 2006, en vigueur jusqu’au
-31 déc. 2006 (RS 172.220.111.8).
+Nouvelle teneur selon le ch. II de l'O du 15 déc. 2006, en vigueur jusqu'au 31 déc. 2007
+(RO 2006 5625).
 RS 172.220.111.3
 RS 172.220.111.8
 
@@ -356,10 +350,10 @@ montant fixé à l’art. 14 O-OPers25;
 
 6
 
-Mise à jour selon le ch. II de l’O du 22 déc. 2004 (RO 2005 3), le ch. I de l’O du
-22 déc. 2004 (RO 2005 9) et l’art. 42 ch. 2 de l’O du 2 déc. 2005 sur le personnel affecté
-à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire
-(RS 172.220.111.9).
+Mise à jour selon le ch. II de l’O du 22 déc. 2004 (RO 2005 3), le ch. I de l’O
+du 22 déc. 2004 (RO 2005 9) et l’art. 42 ch. 2 de l’O du 2 déc. 2005 sur le personnel
+affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide
+humanitaire (RS 172.220.111.9).
 RS 172.220.111.3
 RS 831.40
 RS 172.220.111.9
@@ -408,8 +402,7 @@ de coordination
 l. l’indemnité de risques selon l’art. 19,
 OPers-PDHH;
 
-pas de montant
-de coordination
+pas de montant de coordination
 
 m. le salaire mensuel supérieur des employés
 de la Confédération selon l’art. 21, al. 2,
@@ -492,7 +485,8 @@ i.
 les personnes qui sont engagées en vertu de l’OPers-PDHH30, à l’exception
 du personnel désigné à l’art. 12, al. 2 de cette dernière ordonnance.
 
-Mise à jour selon l’art. 42 ch. 2 de l’O du 2 déc. 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire
+Mise à jour selon l’art. 42 ch. 2 de l’O du 2 déc. 2005 sur le personnel affecté à la
+promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire
 (RS 172.220.111.9).
 RS 831.20
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,

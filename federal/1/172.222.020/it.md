@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/38"
 title: "Ordinanza del 18 dicembre 2002 sull'assicurazione degli impiegati dell'Amministrazione federale nella Cassa pensioni della Confederazione PUBLICA (OAIP)"
 short: "OAIP"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione degli impiegati
 dell’Amministrazione federale nella Cassa pensioni
 della Confederazione PUBLICA
 (OAIP)
-del 18 dicembre 2002 (Stato 20 dicembre 2005)
+del 18 dicembre 2002 (Stato 27 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 capoversi 2 e 3 della legge CPC del 23 giugno 20001;
@@ -65,13 +65,14 @@ RS 220
 
 Personale federale
 
-b.7 delle commissioni federali di arbitrato e di ricorso, del Tribunale penale
-federale e delle unità amministrative subordinategli dal punto di vista amministrativo, dei Servizi del Parlamento e del Tribunale federale;
+b.7 del Tribunale amministrativo federale, del Tribunale penale federale e delle
+unità amministrative subordinategli dal punto di vista amministrativo, dei
+Servizi del Parlamento e del Tribunale federale;
 c.
 
 occupati all’estero dal Dipartimento federale degli affari esteri (DFAE)
 (personale locale) e per i quali il DFAE è tenuto al versamento di contributi
-all’AVS,
+all’AVS;
 
 d.8 assunti conformemente all’ordinanza del 2 dicembre 2005 9 sul personale
 impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo
@@ -88,8 +89,8 @@ Art. 310
 Stipendio annuo determinante
 
 Le prestazioni del datore di lavoro secondo il capitolo 4 OPers11 non menzionate nella
-presente ordinanza e le indennità secondo l’ordinanza del 10 dicembre 200412 concernente il versamento di un’indennità unica al personale dell’Amministrazione
-federale nel 2005 e nel 2006 non sono assicurate nei piani di previdenza.
+presente ordinanza e le indennità secondo l’ordinanza del 10 dicembre 200412 concernente il versamento di un’indennità al personale dell’Amministrazione federale nel
+2007 non sono assicurate nei piani di previdenza.
 Art. 4
 
 Assicurazione nel piano di base e nel piano complementare
@@ -105,20 +106,18 @@ complementare.
 8
 9
 10
-
 11
 12
 
 2
 
-Nuovo testo giusta il n. 4 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
-personale del Tribunale penale federale, in vigore dal 1° nov. 2003 (RS 172.220.117).
+Nuovo testo giusta il n. 5 dell’all. all’O del 7 set. 2005, in vigore dal 1° gen. 2007
+(RU 2005 4595).
 Introdotta dall’art. 42 n. 2 dell’O del 2 dic. 2005 sul personale impiegato per la promozione
 della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario (RS 172.220.111.9).
 RS 172.220.111.9
-Nuovo testo giusta l’art. 5 dell’O del 10 dic. 2004 concernente il versamento di
-un’indennità unica al personale dell’Amministrazione federale nel 2005 e nel 2006, in
-vigore fino al 31 dic. 2006 (RS 172.220.111.8).
+Nuovo testo giusta il n. II dell’O del 15 dic. 2006, in vigore fino al 31 dic. 2007
+(RU 2006 5625).
 RS 172.220.111.3
 RS 172.220.111.8
 
@@ -242,7 +241,7 @@ degli impiegati della Confederazione di cui all’articolo 12 capoverso 2
 OPers-PRA19, ma al massimo lo stipendio versato dal dipartimento da cui
 proviene l’impiegato. L’evoluzione dello stipendio secondo l’articolo 39
 capoversi 1–5 OPers e gli adeguamenti straordinari di salario secondo
-l’articolo 40 capoverso 4 OPers fino al massimo del livello di valutazione A;
+l’articolo 40 capoverso 4 OPers fino al massimo del livello di valutazione A
 
 b.
 
@@ -257,7 +256,7 @@ d.
 lo stipendio annuo coordinato determinante secondo l’articolo 23 capoverso 1
 lettera c degli Statuti della CPC del 24 agosto 199420 di impiegati che al
 momento dell’entrata in vigore della presente ordinanza hanno compiuto il
-55° anno di età (art. 71 cpv. 1 OCPC 1)
+55° anno di età (art. 71 cpv. 1 OCPC 1).
 
 Aggiornato dall’art. 42 n. 2 dell’O del 2 dic. 2005 sul personale impiegato per la
 promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario
@@ -328,8 +327,8 @@ di coordinamento
 f. i premi al merito secondo gli articoli 47 e 114 capoverso 2 lettera g OPers, nella misura in cui superino
 l’importo secondo l’articolo 14 O-OPers25
 
-nessun importo
-di coordinamento
+nessun importo di
+coordinamento
 
 21
 
@@ -355,24 +354,24 @@ nella Cassa pensioni della Confederazione PUBLICA
 Importo di coordinamento
 (art. 12 OCPC 2)
 
-g. le indennità speciali secondo gli articoli 48, 115 lettera nessun importo
-e nonché 116a OPers, ad eccezione delle indennità per di coordinamento
+g. le indennità speciali secondo gli articoli 48, 115 lettera nessun importo di
+e nonché 116a OPers, ad eccezione delle indennità per coordinamento
 il lavoro a squadre secondo l’articolo 15 O-Opers
 h. i premi di riconoscimento secondo l’articolo 49
 OPers
 
-nessun importo
-di coordinamento
+nessun importo di
+coordinamento
 
 i. le indennità in funzione del mercato del lavoro
 secondo l’articolo 50 OPers
 
-nessun importo
-di coordinamento
+nessun importo di
+coordinamento
 
-nessun importo
+nessun importo di
 j. la parte conservata del guadagno assicurato secondo
-l’articolo 25 capoversi 2 e 3 degli statuti della CPC del di coordinamento
+l’articolo 25 capoversi 2 e 3 degli statuti della CPC del coordinamento
 24 agosto 199426 prima dell’entrata in vigore della
 presente ordinanza (art. 71 cpv. 2 OCPC 1)
 k. l’indennità d’impiego secondo l’articolo
@@ -391,24 +390,15 @@ nessun importo
 di coordinamento
 
 n. per gli impiegati secondo l’allegato 3 lettera i:
+1. lo stipendio mensile,
+2. l’evoluzione dello stipendio,
+3. la compensazione del rincaro secondo l’articolo 44
+capoverso 2 lettere a–b OPers.
 
 come per la lettera a
 
-1.
-
 25
 26
-
-lo stipendio mensile,
-
-2.
-
-l’evoluzione dello stipendio,
-
-3.
-
-la compensazione del rincaro secondo l’articolo
-44 capoverso 2 lettere a–b OPers.
 
 RS 172.220.111.31
 [RU 1995 533 3705, 1999 2450 2451. RU 2004 301 art. 1]
@@ -483,6 +473,6 @@ promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto uman
 RS 831.20
 [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 cpv. 3, 1991 857 all. n. 4,
 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2, all. n. 1,
-1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1].
-Vedi attualmente l’O del 13 dic. 2002 (RS 412.10).
+1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557
+all. n. I 1]. Vedi ora l’O del 13 dic. 2002 (RS 412.10).
 RS 172.220.111.9
