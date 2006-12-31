@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.52"
 title: "Lotteriegesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/99642/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -300,10 +300,12 @@ erhoben werden. Dieser entscheidet endgültig.
 8. Strafen und Verwaltungsmassnahmen
 Art. 31
 Strafbestimmungen
-1 Wer ohne Bewilligung eine Tombola oder ein Lotto durchführt, wird mit Busse bis zu 10 000 Franken
+1 Wer ohne Bewilligung eine Tombola oder ein Lotto durchführt, wird mit Busse bestraft. [Fassung vom 14.
 
-bestraft.
-2 Widerrechtliche Gewinne sind gemäss Artikel 58 des Strafgesetzbuches einzuziehen.
+12. 2004]
+2 Widerrechtliche Gewinne sind gemäss den Artikeln 70 und 71 des Strafgesetzbuches einzuziehen.
+
+[Fassung vom 14. 12. 2004]
 3 Ist die Widerhandlung im Geschäftsbetrieb einer juristischen Person, einer Kollektiv- oder
 
 Kommanditgesellschaft begangen worden, haftet diese solidarisch für Bussen, Kosten und Abgaben. Im
@@ -314,6 +316,7 @@ Strafverfahren stehen ihr die Rechte einer Partei zu.
 Strafurteilen Kenntnis zu geben.
 Art. 32
 Bewilligungssperre
+
 1 Werden bei der Vorbereitung oder Durchführung einer Tombola oder eines Lottos Auflagen oder
 
 Vorschriften missachtet oder wird vollstreckbaren Anordnungen der Aufsichtsbehörde nicht Folge geleistet,
@@ -372,7 +375,6 @@ verfassungsmässigen Finanzkompetenzen.
 3 Für die Bestimmung der massgebenden Ausgabenhöhe gelten die Grundsätze des
 
 Finanzhaushaltrechts.
-
 4 Werden für ein Vorhaben sowohl ordentliche Staatsmittel als auch Lotteriegelder beansprucht, sind
 
 beide Ausgaben zusammenzuzählen und der finanzkompetenten Behörde in einer einheitlichen Vorlage
@@ -439,7 +441,6 @@ Regierungsrat erhoben werden. [Fassung vom 13. 9. 2004]
 3 Nimmt die Direktion einen in der Zuständigkeit des Regierungsrates oder des Grossen Rates liegenden
 
 Beitrag in Aussicht, der unter einem betragsmässigen Antrag der Gesuchstellerin oder des Gesuchstellers
-
 liegt, ist deren oder dessen Argumenten im Vortrag Rechnung zu tragen.
 Art. 44
 Kontrolle, Rückerstattung von Beiträgen
@@ -523,8 +524,8 @@ Fonds für kulturelle Aktionen
 
 aller Art.
 Art. 48
-Grundsätze für die Ausrichtung von Beiträgen
 
+Grundsätze für die Ausrichtung von Beiträgen
 1 Beiträge aus dem Lotteriefonds und dem Fonds für kulturelle Aktionen werden in der Regel nur
 
 ausgerichtet
@@ -558,6 +559,16 @@ Absätzen 2 bis 4]
 Gebäuden werden grundsätzlich nicht gewährt. [Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
 5 Es können auch Darlehen gewährt werden. [ Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
 
+Art. 48a [Eingefügt 25. 6. 2003]
+1 Gestützt auf entsprechende Leistungsvereinbarungen werden wiederkehrende Beiträge an juristische
+
+Personen mit Sitz im Kanton Bern, welche ausschliesslich gemeinnützige oder wohltätige Zwecke
+verfolgen, gewährt.
+2 Der Regierungsrat erlässt Bestimmungen über die massgebenden Kriterien.
+3 Die Polizei- und Militärdirektion schliesst die Leistungsvereinbarungen ab.
+4 Pro Jahr stehen maximal 15 Prozent der dem Lotteriefonds zufliessenden Reinertragsanteile für
+
+wiederkehrende Beiträge zur Verfügung.
 Art. 49
 Mitwirkung der Polizei- und Militärdirektion
 Der Regierungsrat regelt die Mitwirkung der Polizei- und Militärdirektion bei der Ausrichtung von Beiträgen
@@ -603,7 +614,6 @@ Der Regierungsrat kann ergänzende Bestimmungen über die Verwendung des Sportfo
 über Voraussetzungen und Umfang von Beiträgen erlassen.
 IV. ... [Titel Aufgehoben am 25. 6. 2003]
 1. ... [Titel Aufgehoben am 25. 6. 2003]
-
 Art. 54 bis 56
 ... [Aufgehoben am 25. 6. 2003]
 2. ... [Titel Aufgehoben am 25. 6. 2003]
@@ -635,6 +645,7 @@ Art. 76
 
 2. Fonds
 Art. 77
+
 Auflösung und Umbenennung von Fonds
 1 Der Fonds für ländliche Denkmalpflege der Erziehungsdirektion und der Verkehrsfonds der Bau-,
 
@@ -648,7 +659,6 @@ für Sport), der Fonds für Sportanlässe (Verwaltung: Staatskanzlei) und der Fo
 Schiesswesen (Verwaltung: Polizei- und Militärdirektion) werden auf den Zeitpunkt des Inkrafttretens
 dieses Gesetzes aufgelöst und ihre Mittel in den Sportfonds der Erziehungsdirektion überführt.
 3. Errichtung der SEVA Lotteriegenossenschaft
-
 Art. 78
 Übernahmevertrag
 Der vom Regierungsrat abzuschliessende Übernahmevertrag wird vom Grossen Rat zusammen mit der
@@ -691,6 +701,7 @@ betreffend die Lotterien und die gewerbsmässigen Wetten,
 2. Verordnung vom 3. August 1926 betreffend Glücksspiele und Totalisatoren,
 3. Verordnung vom 21. Mai 1946 über die Verwendung des dem Kanton Bern zufallenden Anteils
 aus den Sport-Toto-Wettbewerben,
+
 4. Verordnung vom 27. August 1986 über die Verwendung von Lotteriegeldern.
 Art. 83
 Inkrafttreten
@@ -701,7 +712,6 @@ Die Präsidentin: Zbinden
 Der Staatsschreiber: Nuspliger
 RRB Nr. 3751 vom 20. Oktober 1993:
 Inkraftsetzung auf den 1. Januar 1994
-
 Anhang
 4.5.1993 G
 GS 1993/293, in Kraft am 1. 1. 1994
@@ -713,7 +723,7 @@ BAG 98–59, in Kraft am 1. 1. 1999
 14.4.2003 G
 BAG 03–121, in Kraft am 1. 1. 2004
 25.6.2003 G
-BAG 03–120, in Kraft am 1. 1. 2004
+BAG 03–120, in Kraft am 1. 1. 2004 bzw. 1. 1. 2007 (Art. 48a)
 II.
 Übergangsbestimmungen
 1. Die SEVA Lotteriegenossenschaft wird auf den 1. Januar 2004 von Gesetzes wegen aufgelöst,
@@ -729,3 +739,5 @@ Gewinnausschüttung für das Jahr 2002, ausbezahlt im Jahre 2003.
 Umsetzung von Artikel 48a zur Gewährung wiederkehrender Beiträge.
 13.9.2004 G
 Sonderstatutsgesetz, BAG 05–43 (Art. 71), in Kraft am 1. 1. 2006
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
