@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "650.100"
 title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "2004-12-09"
-source: "https://www.lexfind.ch/tolv/10725/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/10727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2870"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ zwei Dritteln aus Grundstücken fliesst.
 SG 111.100.
 
 1
-1. 1. 2005 69
+1. 1. 2007 75
 
 650.100
 
@@ -77,7 +77,7 @@ Steuerbefreite Handänderungen
 a) Handänderungen an die Nachkommen, Adoptivnachkommen,
 Stief- und Pflegekinder;
 b) Handänderungen im Rahmen einer Erbteilung;
-c) Handänderungen zwischen Ehegatten;
+c) Handänderungen zwischen Ehegatten und zwischen eingetragenen Partnern;
 d) Handänderungen im Zuge einer güterrechtlichen Auseinandersetzung;
 e) Handänderungen infolge körperlicher Teilung von gemeinschaftlichem Grundeigentum (Realteilung) sowie Aufteilung in Stockwerkeigentum, insoweit die zugeteilten Grundstücke den bisherigen Anteilsverhältnissen entsprechen;
 f) Handänderungen bei Umstrukturierungen; die Bestimmungen
@@ -88,10 +88,12 @@ Steuern gelten sinngemäss.
 
 2
 
-§ 4: Abs. 1 lit. f in der Fassung des GRB vom 21. 10. 2004 (wirksam seit 9. 12.
-2004; Ratschlag Nr. 9348); Abs. 1 lit. g–i aufgehoben durch denselben GRB;
-Abschn. II dieses GRB enthält folgende Übergangsbestimmung: Diese Änderung findet erstmals Anwendung auf Umstrukturierungstatbestände, die sich
-ab dem 1. Juli 2004 verwirklicht haben.
+§ 4: Abs. 1 lit. c in der Fassung von Abschn. II., 13., des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01); Abs. 1 lit. f in der Fassung
+des GRB vom 21. 10. 2004 (wirksam seit 9. 12. 2004; Ratschlag Nr. 9348); Abs. 1
+lit. g–i aufgehoben durch denselben GRB vom 21. 10. 2004; Abschn. II dieses
+GRB enthält folgende Übergangsbestimmung: Diese Änderung findet erstmals Anwendung auf Umstrukturierungstatbestände, die sich ab dem 1. Juli
+2004 verwirklicht haben.
 
 Handänderungssteuer: G
 
@@ -116,9 +118,8 @@ solches verzichtet;
 d) wer später in die Rechte der Erwerber oder Erwerberinnen aus
 einem steuerbaren Erwerbsgeschäft eintritt;
 e) wer Anteilsrechte an einer Immobiliengesellschaft erwirbt, soweit
-er dadurch alleine, gemeinsam mit dem Ehepartner oder mit ihm
-gesellschaftsrechtlich verbundenen Personen über 50 Prozent des
-nominellen oder des stimmberechtigten Aktienkapitals, Stammkapitals oder Genossenschaftskapitals erlangt oder schon innegehabt hat.
+er dadurch alleine, gemeinsam mit dem Ehepartner, dem eingetragenen Partner oder mit ihm gesellschaftsrechtlich verbundenen
+Personen über 50 Prozent des nominellen oder des stimmberechtigten Aktienkapitals, Stammkapitals oder Genossenschaftskapitals erlangt oder schon innegehabt hat.1b)
 2
 Bei Erwerb eines Grundstücks im Sinne von § 4 Abs. 2 lit. a ist der
 Veräusserer oder die Veräussererin steuerpflichtig.
@@ -126,24 +127,27 @@ Steuerbefreite Personen
 § 6. Keine Handänderungssteuer schulden
 a) der Bund, der Kanton und seine Gemeinden;
 b) Körperschaften, Stiftungen und Anstalten, die nach § 66 des Gesetzes über die direkten Steuern von der Steuerpflicht befreit sind,
-sofern die Grundstücke unmittelbar zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken erworben werden;1b)
+sofern die Grundstücke unmittelbar zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken erworben werden;1c)
 c) wer durch Bundes- oder durch das baselstädtische Recht von der
 Handänderungssteuerpflicht ausgenommen ist.
 
 1b)
 
+§ 5 Abs. 1 lit. e in der Fassung von Abschn. II., 13., des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+1c)
 § 6 lit b in der Fassung von § 233 des Steuergesetzes vom 12. 4. 2000 (wirksam
 seit 1. 1. 2001, SG 640.100).
 
 3
-1. 1. 2005 69
+1. 1. 2007 75
 
 650.100
 
 Spezielle Steuern und Abgaben
 
 Steuerbemessung
-§ 7.1c) Die Handänderungssteuer bemisst sich nach dem Entgelt, welches für den Erwerb des Grundstücks vereinbart worden ist, mindestens aber nach dem zur Zeit des Erwerbs anwendbaren Steuerwert des
+§ 7.1d) Die Handänderungssteuer bemisst sich nach dem Entgelt, welches für den Erwerb des Grundstücks vereinbart worden ist, mindestens aber nach dem zur Zeit des Erwerbs anwendbaren Steuerwert des
 Grundstücks gemäss § 46 des Gesetzes über die direkten Steuern.
 2
 Sofern ein Werkvertrag mit dem Erwerbsvertrag derart verbunden
@@ -184,7 +188,7 @@ Rechtskraft.
 2
 Fällt das Rechtsgeschäft nachträglich dahin, entfällt die Steuerforderung. Eine bereits bezahlte Handänderungssteuer wird samt Zins zurückerstattet. Der Rückerstattungszins entspricht dem vom Regierungsrat bei den direkten Steuern festgelegten Vergütungszins für natürliche Personen.
 
-1c)
+1d)
 
 4
 
@@ -238,7 +242,7 @@ Alle Personen, die an einem steuerbaren Rechtsgeschäft beteiligt
 sind, erteilen darüber auf Anfrage der zuständigen Behörde Auskunft.
 
 5
-1. 1. 2005 69
+1. 1. 2007 75
 
 650.100
 
