@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.1"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/61406/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/61408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11606"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les communes (LCo)
 
 Etat au
 er
-1 janvier 2004
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -211,11 +211,12 @@ Incompatibilités, exclusions
 Incompatibilités
 A. absolues
 
-Art. 174) 1Les époux, parents et alliés jusqu'au troisième degré inclusivement,
-ne peuvent siéger ensemble au bureau du Conseil général, au Conseil
-communal ou à la commission scolaire. Toutefois, dans les communes de
-moins de quatre cents habitants, le Conseil d'Etat peut autoriser des
-dérogations.
+Art. 174) 1Les époux, partenaires enregistrés au sens de la loi fédérale ou
+cantonale sur le partenariat, personnes menant de fait une vie de couple,
+parents ou alliés jusqu’au troisième degré inclusivement, ne peuvent siéger
+ensemble au bureau du Conseil général, au Conseil communal ou à la
+commission scolaire. Toutefois, dans les communes de moins de quatre cents
+habitants, le Conseil d’Etat peut autoriser des dérogations.
 2
 
 Les membres du Conseil d'Etat et le chancelier d'Etat ne peuvent faire partie
@@ -225,12 +226,8 @@ employés communaux, à l'exception du corps enseignant, ne peuvent faire
 4)
 
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-Teneur selon L du 27 mars 1984 (RLN X 217) et L du 17 octobre 1984 (RLN XI 90), L du 25
-er
-o
-juin 1990 (RLN XV 145) avec effet au 1 janvier 1991, L du 24 juin 1996 (FO 1996 N 49) et
-er
-L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 24 juin 1996 (FO 1996 No 49), L du 19 juin 2001 (FO 2001 N° 47) avec
+effet au 1er janvier 2002 et L du 31 octobre 2006 (FO 2006 N° 85)
 
 3
 
@@ -248,22 +245,31 @@ scolaire dont ils dépendent. Cette règle s'applique également aux membres de
 la direction et au personnel administratif des établissements scolaires.
 5
 
-Le conjoint, les parents et alliés jusqu'au deuxième degré d'un membre du
-personnel d'une école ne peuvent faire partie de la commission de cette école.
+Le conjoint, le partenaire enregistré au sens de la loi fédérale ou cantonale
+sur le partenariat, les personnes menant de fait une vie de couple, les parents
+et alliés jusqu’au deuxième degré d’un membre du personnel d’une école ne
+peuvent faire partie de la commission de cette école.
 B. relatives
 
-Art. 18 1Aucun membre du Conseil communal ne peut assister à une
-discussion, ni prendre part à une décision dans laquelle il aurait un intérêt ou
-qui concernerait:
+Art. 185) 1Aucun membre du Conseil général, du Conseil communal ou d’une
+commission ne peut assister à une discussion dans laquelle il aurait un intérêt
+ou qui concernerait:
 a) une personne à laquelle il est ou a été uni par le mariage;
-b) un de ses parents ou alliés jusqu'au troisième degré inclusivement.
+b) une personne à laquelle il est ou a été lié par un partenariat enregistré
+fédéral ou cantonal;
+c) une personne avec laquelle il mène de fait une vie de couple;
+d) un de ses parents ou alliés jusqu'au troisième degré inclusivement.
 2
 
-Les cas de récusation sont soumis à l'appréciation du Conseil communal.
+Les cas de récusation sont soumis à l’appréciation de l’autorité à laquelle
+appartient le membre récusable.
+3
+
+La présente disposition n’est pas applicable lors d’une élection.
 
 Exclusions
 
-Art. 195) Les membres du Conseil général, du Conseil communal ou de la
+Art. 196) Les membres du Conseil général, du Conseil communal ou de la
 commission scolaire cessent de faire partie de ces autorités:
 a) immédiatement, lorsqu'ils ne remplissent plus les conditions d'éligibilité,
 notamment s'ils cessent d'avoir leur domicile dans la commune ou s'ils sont
@@ -276,8 +282,22 @@ mandat, l'autorité compétente étant celle à laquelle ils appartiennent.
 
 CHAPITRE 3
 Conseil général
-Art. 206)
-Art. 217)
+Art. 207)
+Art. 218)
+
+5)
+6)
+7)
+8)
+
+4
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+Abrogé par L du 17 octobre 1984 (RLN XI 90)
+Abrogé par L du 17 octobre 1984 (RLN XI 90)
+
+171.1
 Convocations
 
 Art. 22 Le Conseil général se réunit aux époques fixes déterminées par le
@@ -292,17 +312,6 @@ Délibérations
 Art. 23 1Le Conseil général ne peut prendre de décisions valables que si les
 membres présents forment la majorité absolue du nombre total des membres
 effectifs.
-5)
-6)
-7)
-
-4
-
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-Abrogé par L du 17 octobre 1984 (RLN XI 90)
-Abrogé par L du 17 octobre 1984 (RLN XI 90)
-
-171.1
 2
 
 Toutefois, si une première convocation ne réunit pas cette majorité, les
@@ -333,7 +342,7 @@ Les procès-verbaux, ainsi que toutes pièces émanant du Conseil général,
 doivent être signés par le président et le secrétaire.
 Attributions
 
-Art. 258) Le Conseil général a les attributions suivantes:
+Art. 259) Le Conseil général a les attributions suivantes:
 1. Il élit au scrutin secret, à la majorité absolue, l'élection tacite étant réservée:
 a) son bureau pour un an;
 b) les membres du Conseil communal, lorsque le règlement lui en donne la
@@ -349,6 +358,15 @@ d) les membres d'autres commissions lorsque la loi ou le règlement
 communal lui attribue cette compétence.
 2. Il arrête ou modifie les règlements communaux sous réserve de la sanction
 du Conseil d'Etat.
+
+9)
+
+Teneur selon L du 22 mars 1972 et L du 24 juin 1996 (FO 1996 No 49) et L du 19 juin 2001
+(FO 2001 N° 47) avec effet au 1er janvier 2002
+
+5
+
+171.1
 3. Il adopte le budget communal, vote les crédits, les emprunts et
 engagements financiers et statue sur les comptes qui lui sont présentés
 annuellement par le Conseil communal.
@@ -359,14 +377,6 @@ rapportent:
 a) aux impositions communales;
 b) aux traitements des fonctionnaires, employés et agents communaux;
 c) à la création de nouveaux emplois;
-8)
-
-Teneur selon L du 22 mars 1972 et L du 24 juin 1996 (FO 1996 No 49) et L du 19 juin 2001
-(FO 2001 N° 47) avec effet au 1er janvier 2002
-
-5
-
-171.1
 d) à l'acceptation des dons et legs faits à la commune;
 e) aux participations et garanties financières prévues aux articles 50 et 51;
 f) aux actions judiciaires que la commune pourrait introduire, ainsi qu'aux
@@ -385,7 +395,9 @@ Conseil communal
 Composition et
 mode d'élection
 
-Art. 269)
+Bureau
+
+Art. 2610)
 
 1
 
@@ -395,8 +407,6 @@ Le Conseil communal se compose de trois, cinq ou sept membres.
 
 Le nombre de membres du Conseil communal et leur mode d'élection sont
 fixés par le règlement de la commune.
-Bureau
-
 Art. 27 1Le Conseil communal élit, chaque année ou pour la période
 administrative, son bureau dont les membres sortants sont immédiatement
 rééligibles.
@@ -418,6 +428,14 @@ Délibérations
 
 Art. 29 1Le Conseil communal siège sur convocation du président ou à la
 demande de deux de ses membres.
+
+10)
+
+6
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+
+171.1
 2
 
 Le Conseil communal ne peut prendre de décision valable que si les membres
@@ -432,19 +450,9 @@ Les procès-verbaux des séances sont régulièrement tenus et signés.
 
 Attributions
 
-Art. 3010) Le Conseil communal exerce, dans les limites des lois, des
+Art. 3011) Le Conseil communal exerce, dans les limites des lois, des
 décisions du Conseil général et du budget, les attributions suivantes:
 1. Il représente la commune à l'égard des tiers.
-
-9)
-10)
-
-6
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-
-171.1
 2. a) Il administre et conserve les biens de la commune et fait dans ce but
 tous les actes nécessaires;
 b) il place les capitaux disponibles conformément à l'article 46 ci-après;
@@ -479,6 +487,13 @@ voirie, la police locale, celle des étrangers et les polices sanitaires,
 rurale, du feu, des constructions, des foires et marchés;
 g) il procède aux recensements, à l'organisation des élections et votations,
 à la publication et à l'affichage des actes officiels;
+11)
+
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+
+7
+
+171.1
 h) il veille à la destruction des animaux nuisibles.
 6. Il est compétent pour:
 a) prendre les mesures conservatoires dans les litiges intéressant la
@@ -488,10 +503,6 @@ intentés;
 c) introduire action, transiger, acquiescer et se désister lorsque les
 tribunaux ordinaires du canton sont compétents pour juger la cause
 souverainement;
-
-7
-
-171.1
 d) porter plainte et se constituer plaignant dans un procès pénal, lorsque la
 commune est victime d'une infraction.
 7. Enfin, le Conseil communal est chargé de toutes les affaires ressortissant à
@@ -532,7 +543,7 @@ autre membre désigné.
 
 Actes d'origine
 
-Art. 3411) 1Le registre des familles, tenu par l'officier de l'état civil, tient lieu de
+Art. 3412) 1Le registre des familles, tenu par l'officier de l'état civil, tient lieu de
 rôle des ressortissants. Les personnes inscrites dans ce registre ont droit à la
 délivrance des actes d'origine constatant qu'elles sont ressortissantes de la
 commune.
@@ -544,9 +555,16 @@ d'origine délivrés.
 
 Le Conseil d'Etat édicte la réglementation d'application du droit fédéral sur
 l'acte d'origine.
+12)
+
+8
+
+Teneur selon L du 19 octobre 1982 (RLN VIII 105)
+
+171.1
 Contrôle fiduciaire
 
-Art. 3512) 1Le Conseil communal est tenu de faire procéder, au moins une fois
+Art. 3513) 1Le Conseil communal est tenu de faire procéder, au moins une fois
 au cours de chaque période administrative, à un contrôle fiduciaire des
 comptes communaux, réalisé selon les directives du département.
 2
@@ -558,17 +576,9 @@ Cautionnement
 Art. 36 L'administrateur communal doit fournir un cautionnement ou être mis
 au bénéfice d'une assurance-cautionnement dont le montant est déterminé par
 l'importance des opérations de la commune. Il en est de même lorsque les
-11)
-12)
-
-8
-
-Teneur selon L du 19 octobre 1982 (RLN VIII 105)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-
-171.1
 fonctions d'administrateur ou de caissier sont remplies par un conseiller
 communal ou toute autre personne.
+
 Vérifications de
 caisse
 
@@ -590,7 +600,7 @@ ladite loi et du concordat concernant la garantie réciproque pour l'exécution
 légale des prestations dérivant du droit public.
 Archives
 
-Art. 3913) 1Toute commune est tenue d'avoir un local sûr, sec et à l'abri du
+Art. 3914) 1Toute commune est tenue d'avoir un local sûr, sec et à l'abri du
 feu, pour y déposer ses archives.
 2
 
@@ -619,6 +629,15 @@ extraordinaire est soumise au référendum financier obligatoire. Les
 contributions spéciales ne sauraient dépasser au total, pour chaque
 contribuable, dix pour-cent de son impôt communal.
 
+13)
+14)
+
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+Teneur selon L du 9 octobre 1989 (RLN XV 24)
+
+9
+
+171.1
 TITRE V
 Gestion communale
 CHAPITRE PREMIER
@@ -626,18 +645,9 @@ Finances
 Principes de la
 gestion financière
 
-Art. 4214) 1Les finances de la commune sont gérées conformément aux
+Art. 4215) 1Les finances de la commune sont gérées conformément aux
 principes de la légalité, de l'équilibre budgétaire, de l'emploi économe et
 judicieux des moyens, du paiement par l'utilisateur, de la rémunération des
-13)
-14)
-
-Teneur selon L du 9 octobre 1989 (RLN XV 24)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-
-9
-
-171.1
 avantages économiques et de la non-affectation des impôts communaux
 ordinaires.
 2
@@ -646,7 +656,7 @@ Le Conseil d'Etat édicte la réglementation d'exécution qui définit ces princ
 la comptabilité et les types de crédit.
 Emprunts
 
-Art. 4315) L'ensemble des biens communaux garantit les emprunts.
+Art. 4316) L'ensemble des biens communaux garantit les emprunts.
 
 Gages immobiliers Art. 44
 
@@ -691,9 +701,18 @@ obligations hypothécaires proprement dites et des livrets d'épargne,
 appartenant aux communes, doivent être déposés à la Banque cantonale
 neuchâteloise.
 
+15)
+16)
+
+10
+
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+
+171.1
 Dons et legs
 
-Art. 4916) Les biens donnés ou légués aux communes avec affectation
+Art. 4917) Les biens donnés ou légués aux communes avec affectation
 spéciale doivent être utilisés conformément à leur destination et cela tant et
 aussi longtemps que celle-ci est justifiée.
 
@@ -706,15 +725,6 @@ Art. 50 Sous réserve d'autorisation du Conseil d'Etat, les communes peuvent
 participer financièrement à la création ou au maintien d'entreprises privées
 présentant un intérêt général.
 
-15)
-16)
-
-10
-
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-
-171.1
 Garanties
 financières
 
@@ -774,6 +784,13 @@ fonds communaux
 Art. 55 1Les transferts d'immeubles ou de droits immobiliers entre différents
 fonds appartenant à une commune sont soumis à l'autorisation du Conseil
 d'Etat.
+17)
+
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+
+11
+
+171.1
 2
 
 La mutation au registre foncier intervient gratuitement, sur présentation de
@@ -786,22 +803,16 @@ privé ou inversement.
 Autorisation du
 département
 
-Art. 5617) Lorsqu'une transaction immobilière ne peut pas être précisée dans
+Art. 5618) Lorsqu'une transaction immobilière ne peut pas être précisée dans
 l'arrêté d'approbation du Conseil d'Etat, le département sera chargé
 ultérieurement, sur requête du Conseil communal, d'autoriser le notaire à
 instrumenter les actes.
-17)
 
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-
-11
-
-171.1
 CHAPITRE 4
 Budget
 Elaboration
 
-Art. 5718) 1Dans le dernier trimestre de l'année, le Conseil communal soumet
+Art. 5719) 1Dans le dernier trimestre de l'année, le Conseil communal soumet
 au Conseil général le budget de l'exercice suivant.
 2
 
@@ -815,7 +826,7 @@ Le budget indique en outre, pour information, les crédits, votés ou à voter,
 concernant les immeubles du patrimoine financier.
 Approbation
 
-Art. 5819) 1Le budget, après avoir été voté par le Conseil général, doit être
+Art. 5820) 1Le budget, après avoir été voté par le Conseil général, doit être
 soumis à l'approbation du département avant le 31 décembre qui précède
 l'exercice auquel il se rapporte.
 2
@@ -832,7 +843,7 @@ CHAPITRE 5
 Comptes
 Approbation
 
-Art. 5920) 1Les comptes de la commune sont arrêtés au 31 décembre et
+Art. 5921) 1Les comptes de la commune sont arrêtés au 31 décembre et
 rendus dans les quatre premiers mois de l'année suivante par le Conseil
 communal au Conseil général.
 2
@@ -844,10 +855,6 @@ fonctionnement et un compte des investissements.
 Dès leur adoption par le Conseil général, ils doivent être transmis avec les
 éventuels tableaux ou indicateurs requis par le département à l'examen et à
 l'approbation de ce dernier.
-Plan comptable
-
-Art. 6021) Les comptes communaux sont présentés selon plan comptable et la
-réglementation édictés par le Conseil d'Etat.
 
 18)
 
@@ -862,33 +869,38 @@ Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 12
 
 171.1
+Plan comptable
+
+Art. 6022) Les comptes communaux sont présentés selon plan comptable et la
+réglementation édictés par le Conseil d'Etat.
+
 CHAPITRE 6
-Marchés publics22)
+Marchés publics23)
 Principe
 
-Art. 6123) 1Les marchés publics de construction, de fournitures et de services
+Art. 6124) 1Les marchés publics de construction, de fournitures et de services
 des communes sont régis par la loi cantonale sur les marchés publics (LCMP),
-du 23 mars 199924).
+du 23 mars 199925).
 2
 
 Sont réservées les dispositions particulières résultant d'accords internationaux
 ou intercantonaux liant le canton et les pouvoirs adjudicateurs qui en
 dépendent.
-Art. 6225)
+Art. 6226)
 b) exclusion des
 conseillers
 communaux
 
-Art. 6326) Aucun marché de la commune ne doit être adjugé, quelle que soit
+Art. 6327) Aucun marché de la commune ne doit être adjugé, quelle que soit
 la procédure applicable, à un membre du Conseil communal.
-Art. 6427)
+Art. 6428)
 
 CHAPITRE 7
 Amortissements
 Principe
 Taux
 
-Art. 6528) Les amortissements auxquels procèdent les communes sont
+Art. 6529) Les amortissements auxquels procèdent les communes sont
 déterminés selon la législation cantonale et la réglementation d'application
 édictée par le Conseil d'Etat.
 
@@ -896,7 +908,7 @@ TITRE VI
 Syndicats intercommunaux
 Définition
 
-Art. 6629) 1Sous le nom de syndicat intercommunal, deux ou plusieurs
+Art. 6630) 1Sous le nom de syndicat intercommunal, deux ou plusieurs
 communes peuvent unir leurs efforts en vue d'assumer en commun des tâches
 déterminées.
 2
@@ -909,40 +921,43 @@ Des lois spéciales peuvent déclarer obligatoire l'adhésion à un syndicat.
 
 Syndicat régional
 
-Art. 66a30) 1Sous le nom de syndicat régional, on désigne un syndicat
+Art. 66a31) 1Sous le nom de syndicat régional, on désigne un syndicat
 intercommunal dans lequel certaines tâches, dites principales, sont assumées
-en commun par toutes les communes membres et d'autres tâches, dites
-secondaires, par certaines d'entre elles seulement.
-2
 
-Les communes membres ne supportent financièrement que les tâches
-auxquelles elles ont formellement accepté de participer.
 22)
 
-Teneur selon L du 23 mars 1999 (FO 1999 N° 26)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 Teneur selon L du 23 mars 1999 (FO 1999 N° 26)
 24)
-RSN 601.72
-25)
-Abrogé par L du 4 novembre 2003 (FO 2003 N° 87)
-26)
 Teneur selon L du 23 mars 1999 (FO 1999 N° 26)
+25)
+RSN 601.72
+26)
+Abrogé par L du 4 novembre 2003 (FO 2003 N° 87)
 27)
-Abrogé par L du 23 mars 1999 (FO 1999 N° 26)
+Teneur selon L du 23 mars 1999 (FO 1999 N° 26)
 28)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+Abrogé par L du 23 mars 1999 (FO 1999 N° 26)
 29)
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 30)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+31)
 Teneur selon L du 26 juin 1989 (RSN 150.10)
 23)
 
 13
 
 171.1
+en commun par toutes les communes membres et d'autres tâches, dites
+secondaires, par certaines d'entre elles seulement.
+2
+
+Les communes membres ne supportent financièrement que les tâches
+auxquelles elles ont formellement accepté de participer.
 Droit applicable
 
-Art. 6731) Le syndicat est régi par son règlement général, les autres
+Art. 6732) Le syndicat est régi par son règlement général, les autres
 règlements élaborés par ses organes, les dispositions du présent titre et,
 subsidiairement, les dispositions de la présente loi qui sont applicables par
 analogie.
@@ -958,7 +973,7 @@ Le règlement général ne devient exécutoire que lorsqu'il a été sanctionné
 le Conseil d'Etat.
 Règlement
 
-Art. 6932) 1Le règlement général, sous réserve de dispositions légales
+Art. 6933) 1Le règlement général, sous réserve de dispositions légales
 impératives, définit le fonctionnement et les compétences des organes du
 syndicat et fixe de manière équitable les droits et obligations des membres.
 2
@@ -986,7 +1001,7 @@ des communes membres n'assumant en commun que des tâches secondaires.
 Adhésion au
 syndicat
 
-Art. 7033) 1La commune qui entend devenir membre du syndicat doit en faire
+Art. 7034) 1La commune qui entend devenir membre du syndicat doit en faire
 adopter le règlement général par le Conseil général.
 2
 
@@ -997,29 +1012,27 @@ général de celui-ci.
 Les mêmes règles valent pour l'adhésion à un syndicat régional. Toutefois, si la
 commune ne participe qu'à une ou plusieurs tâches secondaires, l'arrêté du
 Conseil général adoptant le règlement général le précise expressément.
+
+32)
+
+Teneur selon L du 26 juin 1989 (RSN 150.10)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+34)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+33)
+
+14
+
+171.1
 Modification du
 règlement
 
-Art. 7134) 1Le règlement général peut être modifié par décision des deux tiers
+Art. 7135) 1Le règlement général peut être modifié par décision des deux tiers
 des membres présents du Conseil intercommunal.
 2
 
 Cependant, la modification du but du syndicat nécessite en outre l'approbation
 du Conseil général de chaque commune membre.
-
-31)
-
-Teneur selon L du 26 juin 1989 (RSN 150.10)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-33)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-34)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-32)
-
-14
-
-171.1
 3
 
 Dans le Conseil régional et pour les modifications relatives à des tâches
@@ -1027,7 +1040,7 @@ secondaires, la majorité requise est calculée sur les représentants présents
 communes concernées.
 Organes légaux
 
-Art. 7235)
+Art. 7236)
 
 1
 
@@ -1078,7 +1091,7 @@ le budget et statue sur les comptes; il délibère et vote sur les règlements
 nécessaires à l'accomplissement des tâches assumées par le syndicat.
 D. Décisions
 
-Art. 7636) 1Sauf dispositions contraires de la loi ou du règlement général, les
+Art. 7637) 1Sauf dispositions contraires de la loi ou du règlement général, les
 décisions sont prises à la majorité simple des membres présents du Conseil
 intercommunal.
 2
@@ -1086,24 +1099,25 @@ intercommunal.
 Dans le Conseil régional et pour les décisions relatives à des tâches
 secondaires, la majorité requise est calculée sur les représentants présents des
 communes concernées.
-Conseil régional
-Incompatibilités
-relatives
-
-Art. 76a37) Les membres du Conseil régional ne délibèrent et votent que sur les
-objets relevant des tâches auxquelles leur commune participe.
 
 35)
 
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 37)
-Introduit par L du 24 juin 1996 (FO 1996 No 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 36)
 
 15
 
 171.1
+Conseil régional
+Incompatibilités
+relatives
+
+Art. 76a38) Les membres du Conseil régional ne délibèrent et votent que sur les
+objets relevant des tâches auxquelles leur commune participe.
+
 Comité
 A. Composition et
 durée du
@@ -1123,10 +1137,6 @@ A. Composition et
 durée du
 mandat
 
-Art. 78a38) 1Les membres du comité scolaire sont élus pour la durée de
-quatre ans par le Conseil intercommunal parmi les électeurs communaux.
-L'article 74, alinéas 2 et 3, est applicable par analogie.
-
 1
 
 Le comité fonctionne de la même manière qu'un Conseil communal.
@@ -1137,21 +1147,23 @@ Il a, sous réserve du règlement général, des compétences analogues à celle
 d'un Conseil communal. En particulier, il représente le syndicat à l'égard des
 tiers; il nomme les agents et employés; il pourvoit à l'exécution des décisions
 et règlements.
-
+Art. 78a39) 1Les membres du comité scolaire sont élus pour la durée de
+quatre ans par le Conseil intercommunal parmi les électeurs communaux.
+L'article 74, alinéas 2 et 3, est applicable par analogie.
 2
 
 Le règlement général fixe le nombre des membres du comité scolaire.
 
 B. Compétences
 
-Art. 78b39) Les compétences du comité scolaire sont déterminées par les lois
+Art. 78b40) Les compétences du comité scolaire sont déterminées par les lois
 scolaires.
 
 Comité régional
 Incompatibilités
 relatives
 
-Art. 78c40) 1Les membres du comité régional sont élus pour l'exercice de
+Art. 78c41) 1Les membres du comité régional sont élus pour l'exercice de
 tâches déterminées.
 2
 
@@ -1160,7 +1172,7 @@ desquelles ils ont été élus.
 Autonomie du
 syndicat
 
-Art. 7941) 1Les décisions du syndicat sont exécutoires sans l'approbation des
+Art. 7942) 1Les décisions du syndicat sont exécutoires sans l'approbation des
 communes membres.
 2
 
@@ -1184,28 +1196,31 @@ revanche, il peut percevoir des contre-prestations pour les services qu'il rend.
 Budget
 Comptes
 
-Art. 8142) 1Le syndicat tient une comptabilité indépendante selon les règles de
+Art. 8143) 1Le syndicat tient une comptabilité indépendante selon les règles de
 la comptabilité communale.
-2
-
-Le budget et les comptes sont adoptés par le Conseil intercommunal, puis
-soumis à l'approbation du département.
-
 38)
 
-Introduit par L du 27 mars 1984 (RLN X 217)
+o
+
+Introduit par L du 24 juin 1996 (FO 1996 N 49)
 Introduit par L du 27 mars 1984 (RLN X 217)
 40)
-Introduit par L du 24 juin 1996 (FO 1996 No 49)
+Introduit par L du 27 mars 1984 (RLN X 217)
 41)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+Introduit par L du 24 juin 1996 (FO 1996 No 49)
 42)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+43)
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 39)
 
 16
 
 171.1
+2
+
+Le budget et les comptes sont adoptés par le Conseil intercommunal, puis
+soumis à l'approbation du département.
 3
 
 Dès leur adoption, le budget et les comptes sont communiqués aux
@@ -1235,7 +1250,7 @@ mesure de payer.
 Syndicats
 intercantonaux
 
-Art. 84a43) 1Les syndicats auxquels appartiennent également des communes
+Art. 84a44) 1Les syndicats auxquels appartiennent également des communes
 d'autres cantons sont soumis en règle générale à la législation et à la
 juridiction du canton dans lequel se déroule la partie la plus importante de leur
 activité.
@@ -1274,24 +1289,22 @@ Assemblée
 générale
 
 Art. 88 Le fonds de réserve et de secours des communes est supprimé.
-
-Institutions déjà
-existantes
-
-Art. 90 Les institutions intercommunales déjà existantes, que leurs
-caractéristiques apparentent aux syndicats intercommunaux régis par les
-
 Art. 89 Les communes qui, lors de l'entrée en vigueur de la présente loi, ne
 possèdent pas un Conseil général électif, conserveront leur assemblée
 générale jusqu'à la fin de la période administrative en cours.
 
-43)
+44)
 
 Introduit par L du 28 avril 1980 (RLN VII 660)
 
 17
 
 171.1
+Institutions déjà
+existantes
+
+Art. 90 Les institutions intercommunales déjà existantes, que leurs
+caractéristiques apparentent aux syndicats intercommunaux régis par les
 articles 66 et suivants de la présente loi, devront être adaptées à celle-ci dans
 les cinq ans à compter de son entrée en vigueur.
 
@@ -1304,14 +1317,14 @@ Art. 91 Sont abrogées toutes les dispositions contraires à la présente loi,
 notamment:
 a) la loi sur les communes, du 5 mars 1888, et ses modifications ultérieures;
 b) sous réserve de l'article 89 de la présente loi, les articles 104, 112, 148 et
-149 de la loi sur l'exercice des droits politiques, du 21 novembre 194444).
+149 de la loi sur l'exercice des droits politiques, du 21 novembre 194445).
 
 Dispositions
 modifiées
 
 Art. 92 Les articles 107, 108 et 146 de la loi sur l'exercice des droits
-politiques, du 21 novembre 194445), sont abrogés et remplacés par les
-dispositions suivantes46).
+politiques, du 21 novembre 194446), sont abrogés et remplacés par les
+dispositions suivantes47).
 
 Exécution
 
@@ -1321,13 +1334,13 @@ et fixera la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 26 mars 1965 et entrée en vigueur le
 1er mai 1965.
 
-44)
+45)
 
 RLN I 862
 RSN 141
-46)
+47)
 Texte inséré dans ladite loi
-45)
+46)
 
 18
 
