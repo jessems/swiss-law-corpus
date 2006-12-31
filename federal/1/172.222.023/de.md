@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/58"
 title: "Verordnung vom 18. Dezember 2002 über den Unterstützungsfonds für das Bundespersonal (VUFB)"
 short: "VUFB"
 lang: "de"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20031101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Unterstützungsfonds für das Bundespersonal
 (VUFB)
-vom 18. Dezember 2002 (Stand am 14. Oktober 2003)
+vom 18. Dezember 2002 (Stand am 27. September 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 Absatz 5 des Bundesgesetzes vom 23. Juni 20001
@@ -49,11 +49,6 @@ a.
 
 Verwaltungseinheiten nach Artikel 6 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19984;
 
-b.
-
-Parlamentsdienste nach Artikel 8novies des Geschäftsverkehrsgesetzes vom
-23. März 19625;
-
 AS 2003 299
 1
 SR 172.222.0
@@ -67,11 +62,16 @@ SR 172.010.1
 1
 
 172.222.023
+b.
 
 Bundespersonal
 
-c.6 des Bundesstrafgerichts nach dem Strafgerichtsgesetz vom 4. Oktober 20027
-sowie der eidgenössische Schieds- und Rekurskommissionen nach den Artikeln 71a–71c des Bundesgesetzes vom 20. Dezember 19688 über das Verwaltungsverfahren;
+Parlamentsdienste nach Artikel 8novies des Geschäftsverkehrsgesetzes vom
+23. März 19625;
+
+c.6 Bundesstrafgericht nach dem Strafgerichtsgesetz vom 4. Oktober 20027 und
+Bundesverwaltungsgericht nach dem Verwaltungsgerichtsgesetz vom
+17. Juni 20058;
 d.
 
 Bundesgericht nach dem Bundesrechtspflegegesetz vom 16. Dezember
@@ -92,9 +92,9 @@ Unterstützungsfonds kann den Destinatären und Destinatärinnen subsidiär
 finanzielle Hilfe leisten, wenn sie keine gesetzlichen oder vertraglichen Leistungen
 in Anspruch nehmen können oder diese nicht ausreichen.
 
-2 Leistungen
+2 Leistungen werden nur an Destinatäre oder Destinatärinnen mit Kooperations-
 
-werden nur an Destinatäre oder Destinatärinnen mit Kooperationsbereitschaft und nur nach vorausgehender professioneller Beratung ausgerichtet.
+bereitschaft und nur nach vorausgehender professioneller Beratung ausgerichtet.
 3 Die Leistungen bestehen aus:
 
 a.
@@ -131,10 +131,10 @@ Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. I, 1992 641
 2022 Anhang Ziff. 4, 1998 646 Ziff. I, II, 1418 2847 Anhang Ziff. 8, 1999 468,
 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543
 Anhang Ziff. I 3]. Heute: das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
-Fassung gemäss Anhang Ziff. 5 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
-des Personals, in Kraft seit 1. Nov. 2003 (SR 172.220.117).
+Fassung gemäss Anhang Ziff. 6 der V vom 7. Sept. 2005, in Kraft seit 1. Jan. 2007
+(AS 2005 4595).
 SR 173.71
-SR 172.021
+SR 173.32
 SR 173.110
 
 Unterstützungsfonds
@@ -358,9 +358,11 @@ Fondsrat ist beschlussfähig, wenn mindestens je drei Vertreterinnen oder
 Vertreter der Arbeitgeberschaft und der Arbeitnehmerschaft anwesend sind. Die
 Beschlüsse werden mit einfachem Mehr gefasst. Bei Stimmengleichheit entscheidet
 der oder die Vorsitzende.
-3 Beschlüsse können auch auf dem Zirkularweg gefasst werden. Sie kommen zustande, wenn drei Viertel der Mitglieder einem Antrag zustimmen. Derartige Beschlüsse
-sind ins Protokoll der nächsten Sitzung aufzunehmen.
 
+3 Beschlüsse können auch auf dem Zirkularweg gefasst werden. Sie kommen zustan-
+
+de, wenn drei Viertel der Mitglieder einem Antrag zustimmen. Derartige Beschlüsse
+sind ins Protokoll der nächsten Sitzung aufzunehmen.
 Art. 14
 
 Geschäftsstelle
@@ -387,7 +389,6 @@ beratung für die Bundesverwaltung (PSB) im EPA geführt.
 5
 
 172.222.023
-
 Art. 15
 
 Bundespersonal
@@ -444,5 +445,4 @@ Art. 20
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2003 in Kraft.
-
 6
