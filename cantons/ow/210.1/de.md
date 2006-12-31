@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/67130/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "pdf"
 ---
@@ -77,7 +77,7 @@ Die Gebühren und Besoldungen, welche das Zivilgesetzbuch oder das
 vorliegende Einführungsgesetz vorsieht, werden durch eine kantonsrätliche
 Verordnung7 festgesetzt.
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 210.1
 
@@ -141,7 +141,7 @@ Juristische Persönlichkeit erlangen gemäss Art. 59 des Zivilgesetzbuches:
 1. die Einwohner-, Bürger- und Kirchgemeinden;
 2. die Klöster und die kirchlichen Anstalten;
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 210.1
 
@@ -211,7 +211,7 @@ ist
 
 die
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 Art. 39
 
@@ -276,7 +276,7 @@ Die Entscheidungen der Vormundschaftsbehörde sind den Beteiligten
 schriftlich zuzustellen und es kann dagegen innert zehn (420) Tagen
 Beschwerde an den Regierungsrat erhoben werden.
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 Art. 61
 
@@ -357,7 +357,7 @@ Der Vormund hat Anspruch auf eine Entschädigung aus dem Vermögen des
 Bevormundeten, welche der aufgewendeten Mühewaltung und dem
 Vermögen des Bevormundeten entspricht.
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 Art. 68
 
@@ -422,7 +422,7 @@ Die Anordnung einer Inventaraufnahme im Falle der Einsetzung eines
 Nacherben, sowie die allfällige Erbschaftsverwaltung (490) wird durch den
 Einwohnergemeinderat am Wohnsitz des Erblassers verfügt.
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 Art. 76
 
@@ -487,7 +487,7 @@ Aufforderung an die Erben
 Die Aufforderung an die Erben, sich zum Erbgang zu melden (555), erfolgt
 durch den Einwohnergemeinderat am Wohnsitz des Erblassers.
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 Art. 85
 
@@ -570,7 +570,7 @@ Die vorsorglichen Massnahmen auf Begehren der Miterben (604 Abs. 3)
 zur Sicherung der Erbschaft werden vom Einwohnergemeinderate
 angeordnet.
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 Art. 93
 
@@ -638,7 +638,7 @@ Gemeinderschaft gilt der 1. März und der 1. Wintermonat.
 
 einer
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 210.1
 
@@ -707,7 +707,7 @@ Bäume und Sträucher
 Das Kappen von Obstbäumen ist dem Eigentümer des anstossenden
 Grundstückes untersagt. Er hat Anspruch auf den Anries (688).
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 210.1
 
@@ -797,7 +797,7 @@ notwendig werden, so hat der Inhaber des dienenden Grundstückes nur
 insoweit eine Entschädigung zu beanspruchen, als er für die Löschung einen
 Ersatz geleistet hat.
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
 210.1
 
@@ -852,17 +852,13 @@ Art. 11535
 
 Flurkommission
 
-1
-
-Die beteiligten Grundeigentümer wählen nach der Festsetzung des
-vorläufigen Perimeterkreises durch die Schätzungskommission eine
-Flurkommission, welche die Statuten, den Plan und den Kostenvoranschlag
-aufstellt.
+Die beteiligten Grundeigentümer wählen eine Flurkommission, welche den
+vorläufigen Perimeterkreis, die Statuten, den Plan und den Kostenvoranschlag aufstellt.36
 2
+
 Der Regierungsrat kann diese Aufgabe auf Ersuchen der beteiligten
 Grundeigentümer gegen entsprechende Entschädigung der kantonalen
 Verwaltung übertragen.
-
 Art. 116
 
 Statuten
@@ -870,13 +866,13 @@ Statuten
 Die Statuten müssen enthalten:
 1. Bestimmungen über Leitung und Ausführung des Unternehmens;
 2. Bezeichnung und Umschreibung der beteiligten Grundstücke;
+3. Bestimmungen über Deckung der Erstellungs- und Unterhaltungskosten.
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
+
+Art. 117
 
 210.1
-
-3. Bestimmungen über Deckung der Erstellungs- und Unterhaltungskosten.
-Art. 117
 
 Plan und Kostenvoranschlag
 
@@ -889,7 +885,6 @@ Auflage von Statuten, Plan und Kostenvoranschlag,
 Einsprachen
 
 1
-
 Die Statuten, sowie Plan und Kostenvoranschlag sind während wenigstens
 14 Tagen zur Einsicht der Beteiligten auf der Gemeindekanzlei derjenigen
 Gemeinden aufzulegen, in deren Gebiet die beteiligten Grundstücke liegen.
@@ -905,7 +900,6 @@ Genehmigung von Statuten, Plan und Kostenvoranschlag,
 Erledigung der Einsprachen
 
 1
-
 Statuten, Plan und Kostenvoranschlag unterliegen der Genehmigung des
 Regierungsrates.
 2
@@ -939,40 +933,40 @@ Festlegung der Beitragshöhe
 Die Festlegung der Grundlagen für die Berechnung der Beiträge, welche die
 Eigentümer der Grundstücke an das Unternehmen zu leisten haben, sowie
 die Feststellung des ihnen aus dem Unternehmen erwachsenden Nutzens
-obliegen der Schätzungskommission. Für das Festlegen des Perimetergebiets gemäss Wasserbaugesetz kann sie Fachleute beiziehen. Die
-Bestimmungen des Schätzungs- und Grundpfandgesetzes sind sinngemäss
-anwendbar.36
+obliegen der Flurkommission.37 Für das Festlegen des Perimetergebiets
+gemäss Wasserbaugesetz kann sie Fachleute beiziehen. Die Bestimmungen
+des Schätzungs- und Grundpfandgesetzes sind sinngemäss anwendbar.38
 Art. 121
 
 Konstituierung, Zwangsenteignung
 
 1
-
 Durch die Genehmigung der Statuten, des Planes und Kostenvoranschlages ist die Flurgenossenschaft gesetzlich konstituiert.
 2
-
 Die Genehmigung berechtigt die Flurgenossenschaft, die zur Ausführung
 des Unternehmens erforderlichen Grundstücke und Rechtsamen auf dem
 Wege der Zwangsenteignung zu erwerben und die beteiligten Grundeigentümer zur Leistung eines verhältnismässigen Beitrages anzuhalten.
+
 Art. 122
-1
 
 Beginn der Arbeiten, Veränderungen und Ergänzungen
+
+1
 
 Die Ausführung der Arbeiten darf erst nach Genehmigung der Vorlagen
 durch den Regierungsrat in Angriff genommen werden. Der Beginn ist durch
 die Flurkommission rechtzeitig öffentlich bekannt zu machen.
-
-EG zum ZGB
-
-210.1
-
 2
 
 Wenn sich im Verlaufe der Ausführung des Unternehmens Veränderungen
 oder Ergänzungen als notwendig herausstellen, so wird sie der
 Regierungsrat nach Anhörung der Beteiligten anordnen.
+
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
+
 Art. 123
+
+210.1
 
 Neueinteilung der Grundstücke
 
@@ -995,16 +989,15 @@ Art. 125
 Streitigkeiten unter den Beteiligten
 
 1
-
 Alle Streitigkeiten, die sich aus dem Unternehmen unter den Beteiligten
 ergeben, werden im Rekurswege durch den Regierungsrat entschieden.
 Diejenigen Mitglieder, welche bei der Ausführung des Unternehmens
 mitgewirkt haben, befinden sich im Ausstand und es ergänzt sich der
 Regierungsrat aus den Mitgliedern des Kantonsrates.
 2
-
 Entschädigungen an Dritte haben gemäss der kantonalen Gesetzgebung
 über Zwangsenteignung zu erfolgen.
+
 Art. 126
 
 Neue Flureinteilung, Öffentliche Beurkundung
@@ -1020,7 +1013,7 @@ Kanalisation
 1
 
 Bei der Durchführung einer Kanalisation durch eine Gruppe von Häusern
-oder Liegenschaften37 finden Art. 114 bis 126 des vorliegenden Gesetzes
+oder Liegenschaften39 finden Art. 114 bis 126 des vorliegenden Gesetzes
 entsprechende Anwendung.
 2
 
@@ -1035,20 +1028,20 @@ Fortleitung von Quellen
 
 Die Fortleitung von Quellen ausserhalb des Kantons (705) bedarf der
 Bewilligung des Regierungsrates.
-Art. 128bis38
-
-EG zum ZGB
+Art. 128bis40
 
 Art. 129
-
-210.1
+1
 
 Abwasser
 
-1
-
 Wer einen Brunnen zuleitet, ist verpflichtet, für unschädliche Fortleitung
 des Abwassers zu sorgen. Der Nachbar, durch dessen Grundstück das
+
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
+
+210.1
+
 Wasser am nächsten und unschädlichsten abgeleitet werden kann, ist
 verpflichtet, die Ableitung gegen vollen Ersatz des dadurch entstehenden
 Schadens zu gestatten.
@@ -1089,13 +1082,13 @@ Reklametafeln, Landschaftsschutz, Zwangsenteignung
 
 Der Regierungsrat wird eine Verordnung erlassen über das Verbot oder die
 Besteuerung von Reklametafeln, Affichen und andere der Reklame
-dienenden Aufschriften.39
+dienenden Aufschriften.41
 2
 
 Er ist berechtigt, zum Schutze und zur Erhaltung von Altertümern,
 Naturdenkmälern, Bäumen und seltenen Pflanzen, zur Sicherung der
 Landschafts- und Ortschaftsbilder und Aussichtspunkte vor Verunstaltung im
-Verordnungswege die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.40
+Verordnungswege die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.42
 3
 
 Diese Befugnis kann vom Regierungsrate auch auf die Gemeinden
@@ -1106,29 +1099,28 @@ Staat und Gemeinden sind berechtigt, Gegenstände der in Absatz 2 dieses
 Artikels aufgezählten Arten auf dem Wege der Zwangsenteignung, und
 besonders auch durch Errichtung einer öffentlich-rechtlichen Dienstbarkeit
 zu schützen und zugänglich zu machen.
-
-EG zum ZGB
-
-210.1
-
 k. Baurecht und Enteignung
-Art. 13341
+Art. 13343
 
 Art. 134
 
 Enteignung und Entschädigung
 
 1
-
 Wenn bei Enteignungen dem Expropriaten selbst ein Vorteil erwächst, so
 soll der Wert desselben bei Zumessung der Entschädigungssumme in
 Berücksichtigung gezogen werden.
+
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
+
+210.1
+
 2
+
 Bei Enteignung von Wasserkräften kann, wo die besondern Umstände dies
 als angezeigt erscheinen lassen, die Entschädigung ganz oder teilweise
 durch Zuweisung von elektrischer Kraft geleistet werden.
-
-Art. 13542
+Art. 13544
 
 Art. 136
 
@@ -1152,7 +1144,7 @@ Anlagen, Bäume, Zierpflanzen und dgl.
 
 Die Gemeinden und Ortsgemeinden sind berechtigt, Bestimmungen
 aufzustellen:
-1.43
+1.45
 2. über die Bedingungen, unter welchen Privatstrassen errichtet werden
 dürfen und unter welchen dieselben von der Gemeinde oder
 Ortsgemeinde übernommen werden;
@@ -1171,16 +1163,12 @@ Strassen und auf öffentlichen Plätzen.
 im Rekursfalle der Regierungsrat, unter Berücksichtigung der in Art. 127
 dieses Gesetzes enthaltenen Grundsätze.
 3
-
 Die auf Grundlage dieses Artikels erlassenen Vorschriften unterliegen der
 Genehmigung des Regierungsrates.
-Art. 138 und 13944
 
-EG zum ZGB
+Art. 138 und 13946
 
 Art. 140
-
-210.1
 
 Entschädigung bei veränderten Abstandsgrenzen
 
@@ -1191,16 +1179,21 @@ Wertverminderung erleidet, so hat er ein Anrecht auf Entschädigung. Die
 Entschädigung kann auch durch Überlassung von hinter dem Grundstück
 gelegenem Land geleistet werden.
 
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
+
+210.1
+
 V. Grundpfandrecht
 Zinsfuss, Schatzung, Belastungsgrenze und Kündigung
-Art. 141 bis 16145
+Art. 141 bis 16147
 
 VI. Fahrnispfand
-Art. 16246
+Art. 16248
 
 Viehverpfändung
 
 1
+
 Die Verschreibungsprotokolle über Viehverpfändung (885) werden durch
 die Betreibungsbeamten in den Gemeinden geführt.
 2
@@ -1219,7 +1212,7 @@ hievon Kenntnis zu geben.
 
 VII. Grundbuchrecht
 a. Grundbuch
-Art. 16347
+Art. 16349
 
 Kreiseinteilung, Wahlbehörde, Wahlvoraussetzungen
 
@@ -1241,12 +1234,11 @@ für die Wahl zum Grundbuchverwalter erforderlich sind.
 Den Beamten und Angestellten der Grundbuchverwaltung ist es untersagt,
 Grundstücke zum Kauf oder Verkauf zu vermitteln oder selber
 gewerbsmässig Liegenschaftsgeschäfte zu tätigen.
-Art. 16448
+Art. 16450
 
 Verantwortlichkeit, Kaution
 
 1
-
 Die Beamten und Angestellten der Grundbuchverwaltung sind gegenüber
 dem Kanton für allen Schaden verantwortlich, der durch ihr Verschulden in
 der Grundbuchverwaltung entsteht.
@@ -1254,25 +1246,25 @@ der Grundbuchverwaltung entsteht.
 
 Sie haben für allseitig treue Pflichterfüllung der Amtspflichten eine Kaution
 zu leisten. Die Art und Höhe der Kaution bestimmt der Regierungsrat.
-
-EG zum ZGB
-
 Art. 165
-
-210.1
 
 Verordnung betreffend Grundbuchwesen
 
 Über die Führung des Grundbuches, über die Beaufsichtigung des
 Grundbuchwesens durch den Regierungsrat und die Gebühren wird vom
-Kantonsrat eine Verordnung49 erlassen.
+Kantonsrat eine Verordnung51 erlassen.
 Art. 166
 
 Vorläufige Eintragungen
 
 Über vorläufige Eintragungen ins Grundbuch (961) entscheidet der
 Kantonsgerichtspräsident (966).
+
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
+
 Art. 167
+
+210.1
 
 Nicht eingetragene Grundstücke
 
@@ -1284,13 +1276,13 @@ aufgenommenen Grundstücke (662) wird durch den Kantonsgerichtspräsidenten beur
 
 Derselbe ordnet auch die erforderlichen Veröffentlichungen an.
 
-Art. 16850
+Art. 16852
 
 Löschung eines dinglichen Rechtes
 
 Über die Anfechtungsklage einer Löschung oder den Untergang eines
 dinglichen Rechtes (976) entscheidet der Kantonsgerichtspräsident.
-b. Grundbuchbereinigung51
+b. Grundbuchbereinigung53
 Art. 169
 
 Liegenschaftsverzeichnis, Bereinigung der Grundlasten,
@@ -1330,12 +1322,7 @@ Liegenschaftsverzeichnis und Dienstbarkeitenbereinigung werden hergestellt
 auf Grundlage der Grundbücher, Gültenprotokolle und der vorhandenen
 Vermessungen, sowie von Kauf- und Marchbriefen, Urteilen und
 Schiedssprüchen, Abkommen und den bestehenden Grenzmarchen.
-
-EG zum ZGB
-
 Art. 172
-
-210.1
 
 Aufnahme ins Grundbuch
 
@@ -1349,12 +1336,17 @@ Anmeldungspflicht
 
 Derjenige, welcher an oder auf der Liegenschaft eines Dritten Rechte
 beansprucht, welche sich weder aus dem Grundbuch, noch aus dem
+
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
+
+210.1
+
 Gültenprotokoll ergeben, hat dieselben binnen nützlicher Frist zuständigen
 Ortes anzumelden. Erfolgt eine solche Anmeldung nicht, so können diese
 Rechte später nur dann noch geltend gemacht werden, wenn der
 Berechtigte nachweist, dass diese Anmeldung ohne sein Verschulden
 unterlassen wurde.
-Art. 17452
+Art. 17454
 
 Fristen
 
@@ -1390,7 +1382,7 @@ sowie über die Gebühren wird durch eine vom Kantonsrate auf Vorlage des
 Regierungsrates zu erlassende Verordnung festgesetzt.
 
 C. Ausführungs- und Übergangsbestimmungen
-Art. 17853
+Art. 17855
 
 Art. 179
 
@@ -1399,12 +1391,7 @@ Güterrechtsverhältnisse
 Wollen die Ehegatten ihre Rechtsverhältnisse auch unter sich dem neuen
 Recht unterstellen, so haben sie eine gemeinsame, schriftliche Erklärung
 beim Führer des Güterrechtsregisters einzureichen.
-
-EG zum ZGB
-
 Art. 180
-
-210.1
 
 Ehevertrag
 
@@ -1412,21 +1399,20 @@ Soll ein Ehevertrag, der vor Inkrafttreten des Zivilgesetzbuches
 abgeschlossen worden ist, auch nach dessen Inkrafttreten Dritten
 gegenüber seine Wirkung bewahren, so ist er beim Führer des
 Güterrechtsregisters anzumelden (107).
+
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
+
 Art. 181
+
+210.1
 
 Vollziehung einer Auflage
 
 Die Klage auf Vollziehung einer Auflage (59, 273h der Anwendungs- und
 Einführungsbestimmungen) wird von derjenigen Behörde erhoben, welche
 das in Frage kommende öffentliche Interesse zu vertreten hat.
-Art. 182
+Art. 18256
 
-Wahlen
-
-Die Wahl der öffentlichen Schreiber54, des Güterrechtsregisterführers, der
-Schatzungskommission und der Grundbuchführer55 hat durch die zuständige
-Behörde vor dem Inkrafttreten des Schweizerischen Zivilgesetzbuches zu
-erfolgen.
 Art. 183
 1
 
@@ -1469,11 +1455,20 @@ Genehmigung erteilt.
 13
 14
 15
+16
+
+17
+18
+19
+20
 
 LB V, 17; geändert durch LB V, 224 und 353, XI, 137, XIII, 61 und 347, XIV, 330, XVI,
-91, XVII, 300, XVIII, 259, XIX, 318, XX, 56 und 308, XXIV, 76 und 320, XXV, 345, und
-das Wasserbaugesetz vom 31. Mai 2001, in Kraft seit 1. Januar 2002 (ABl 2001,
-Anhang [Abstimmungsvorlage vom 2. Dezember 2001, S. 12])
+91, XVII, 300, XVIII, 259, XIX, 318, XX, 56 und 308, XXIV, 76 und 320, XXV, 345,
+sowie das Wasserbaugesetz vom 31. Mai 2001, in Kraft seit 1. Januar 2002 (ABl 2001,
+Anhang [Abstimmungsvorlage vom 2. Dezember 2001, S. 12]), und das Gesetz über
+die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und
+Grundpfandgesetz) vom 26. Oktober 2006, in Kraft seit 1. Januar 2007 (ABl 2006,
+1567)
 SR 211
 Aufgehoben durch das Gesetz über die Gerichtsorganisation vom 22. September 1996
 (LB XXIV, 76)
@@ -1485,13 +1480,7 @@ Aufgehoben durch Art. 37 des Beurkundungsgesetzes vom 30. November 1980
 Vgl. Gebührentarif im Zivilstandswesen vom 23. Oktober 1973 (LB XIV, 295), V über
 die Beurkundungs-, Grundbuch- und Schatzungsgebühren vom 29. Februar 1980
 (LB XVII, 232), sowie Nachtrag dazu vom 18. Oktober 1985 (LB XIX, 263), V über die
-öffentliche
-Beurkundung
-vom
-19. Dezember
-1980
-(LB XVII,313),
-und
+öffentliche Beurkundung vom 19. Dezember 1980 (LB XVII, 313), und
 Gebührenordnung für die Staatsverwaltung vom 26. Januar 1979 (LB XVII, 8)
 Geändert durch Art. 23 Abs. 1 Bst. b des Schätzungs- und Grundpfandgesetzes vom
 8. Juni 1986 (LB XIX, 318)
@@ -1504,15 +1493,19 @@ Aufgehoben durch Nachtrag vom 15. Oktober 1999 (LB XXV, 345)
 Aufgehoben durch Art. 11 der AB zum Eherecht vom 25. August 1987 (LB XX, 56)
 Aufgehoben durch Art. 10 Abs. 2 der AB zum Kindes- und Adoptionsrecht vom
 6. Dezember 1977 (LB XVI, 91)
+Teilweise überholt durch Art. 106 und Art. 120 Ziff. 5 der V über das Zivilstandswesen
+vom 1. Juni 1953 (SR 211.112.1) und durch Art. 260 ff. ZGB, Fassung gemäss BG
+vom 25. Juni 1976 (SR 210)
+Geändert durch Art. 10 Abs. 1 der AB zum Kindes- und Adoptionsrecht vom
+6. Dezember 1977 (LB XVI, 91)
+Aufgehoben durch Art. 10 Abs. 2 der AB zum Kindes- und Adoptionsrecht vom
+6. Dezember 1977 (LB XVI, 91)
+Aufgehoben durch Art. 77 Bst. k des G über die Gerichtsorganisation vom 4. März
+1973 (LB XIII, 61)
+Geändert durch Art. 30 des Sozialhilfegesetzes vom 23. Oktober 1983 (LB XVIII, 259)
 
-EG zum ZGB
+Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB)
 
-16
-
-17
-18
-19
-20
 21
 22
 23
@@ -1533,43 +1526,34 @@ EG zum ZGB
 38
 39
 40
-
 41
 42
+
 43
 44
 45
 46
-
 47
 48
-49
 
+49
 50
 51
+
 52
 53
 54
 55
+56
 
 210.1
 
-Teilweise überholt durch Art. 106 und Art. 120 Ziff. 5 der V über das Zivilstandswesen
-vom 1. Juni 1953 (SR 211.112.1) und durch Art. 260 ff. ZGB, Fassung gemäss BG
-vom 25. Juni 1976 (SR 210)
-Geändert durch Art. 10 Abs. 1 der AB zum Kindes- und Adoptionsrecht vom
-6. Dezember 1977 (LB XVI, 91)
-Aufgehoben durch Art. 10 Abs. 2 der AB zum Kindes- und Adoptionsrecht vom
-6. Dezember 1977 (LB XVI, 91)
-Aufgehoben durch Art. 77 Bst. k des G über die Gerichtsorganisation vom 4. März
-1973 (LB XIII, 61)
-Geändert durch Art. 30 des Sozialhilfegesetzes vom 23. Oktober 1983 (LB XVIII, 259)
 Aufgehoben durch Art. 31 Bst. c des Sozialhilfegesetzes vom 23. Oktober 1983
 (LB XVIII, 259)
 Geändert durch Art. 78 des Staatsverwaltungsgesetzes vom 8. Juni 1997 (LB XXIV,
 320)
-Art. 63 Abs. 2 wurde gestrichen. Siehe Kommentar Kaufmann zu Art. 374 ZGB, Seite
-121
+Art. 63 Abs. 2 wurde gestrichen. Siehe Kommentar Kaufmann zu Art. 374 ZGB,
+Seite 121
 Geändert durch Art. 23 Abs. 1 Bst. d des Schätzungs- und Grundpfandgesetzes vom
 8. Juni 1986 (LB XIX, 318)
 Abs. 2 aufgehoben durch Nachtrag vom 5. März 1989 (LB XX, 308)
@@ -1589,6 +1573,10 @@ Fassung gemäss Art. 23 Abs. 1 Bst. f des Schätzungs- und Grundpfandgesetzes vo
 8. Juni 1986 (LB XIX, 318)
 Fassung gemäss Art. 23 Abs. 1 Bst. g des Schätzungs- und Grundpfandgesetzes vom
 8. Juni 1986 (LB XIX, 318)
+Geändert durch Art. 24 Abs. 1 Bst. a des Schätzungs- und Grundpfandgesetzes vom
+26. Oktober 2006
+Satz 1 geändert durch Art. 24 Abs. 1 Bst. b des Schätzungs- und Grundpfandgesetzes
+vom 26. Oktober 2006
 Geändert durch Art. 54 des Wasserbaugesetzes vom 31. Mai 2001
 Korrektur eines redaktionellen Fehlers: Es muss Liegenschaften heissen, nicht
 Liegenschaftsbesitzer
@@ -1618,9 +1606,7 @@ Geändert durch Art. 77 Bst. k des G über die Gerichtsorganisation vom 4. März
 Vgl. Bereinigungsverordnung vom 6. September 1985 (LB XIX, 237)
 Fassung gemäss Art. 13 des G betreffend Ergänzung des EG zum ZGB vom 26. April
 1914 (LB V, 224)
-Aufgehoben durch Art. 24 Bst. a des Schätzungs- und Grundpfandgesetzes vom 8.
-Juni 1986 (LB XIX, 318)
-Begriff überholt durch Art. 2 des Beurkundungsgesetzes vom 30. November 1980
-(LB XVII, 300); neuer Begriff «Urkundsperson»
-Begriff überholt durch Art. 5 der V über das Grundbuch vom 29. Februar 1980 (LB XVII,
-226): neuer Begriff «Grundbuchverwalter»
+Aufgehoben durch Art. 24 Bst. a des Schätzungs- und Grundpfandgesetzes vom
+8. Juni 1986 (LB XIX, 318)
+Aufgehoben durch Art. 24 Abs. 1 Bst. c des Schätzungs- und Grundpfandgesetzes
+vom 26. Oktober 2006
