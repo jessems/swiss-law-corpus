@@ -3,23 +3,25 @@ jurisdiction: "AI"
 number: "177.410"
 title: "Verordnung über die Honorare der Anwälte"
 lang: "de"
-version: "2003-06-23"
-source: "https://www.lexfind.ch/tolv/187489/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/4987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1359"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-272
+177.410
 
 Verordnung über die
 Honorare der Anwälte (AnwHV)
-vom 7. Oktober 20021
+vom 7. Oktober 2002 1
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 9 Abs. 1 des Anwaltsgesetzes vom 28. April 2002 (AnwG),2
+gestützt auf Art. 9 Abs. 1 des Anwaltsgesetzes vom 28. April 2002 (AnwG), 2
 beschliesst:
+
 A. Allgemeine Bestimmungen
 Art. 1
 1
@@ -33,7 +35,7 @@ Geltungsbereich
 
 2
 
-Die Bestimmungen dieser Honorarordnung werden in Steuerstreitigkeiten vor Verwaltungsgericht (Art. 8 VerwGG) auf den eidgenössisch dipl. Steuerexperten* sachgemäss angewendet.
+Die Bestimmungen dieser Honorarordnung werden in Steuerstreitigkeiten vor Verwaltungsgericht (Art. 8 VerwGG) auf den eidgenössisch dipl. Steuerexperten * sachgemäss angewendet.
 Art. 2
 1
 
@@ -52,15 +54,15 @@ Art. 3
 Vom Honorar nach dieser Honorarordnung kann abgewichen werden, soweit dieses
 in einem krassen Missverhältnis zu den Bemühungen des Rechtsanwalts steht.
 
-1 Mit Revision vom 23. Juni 2003.
+1 Mit Revisionen vom 23. Juni 2003 und 20. November 2006.
 2 Titel und Ingress abgeändert durch GrRB vom 23. Juni 2003.
-* Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Abweichungen
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-272
+177.410
 
 2
 
@@ -74,8 +76,7 @@ Begründungspflicht
 
 1
 
-Überschreitet der Rechtsanwalt das mittlere Honorar, hat er dies in der Honorarnote
-zu begründen.
+Überschreitet der Rechtsanwalt das mittlere Honorar, hat er dies in der Honorarnote zu begründen.
 2
 
 Unterschreitet der Richter das mittlere Honorar, begründet er dies im Entscheid.
@@ -84,7 +85,8 @@ Art. 6
 Honorar nach
 Ermessen
 
-Reicht der Rechtsanwalt keine Honorarnote ein, werden die Parteikosten in den gesetzlich zulässigen Fällen nach Ermessen zugesprochen.
+Reicht der Rechtsanwalt keine Honorarnote ein, werden die Parteikosten in den
+gesetzlich zulässigen Fällen nach Ermessen zugesprochen.
 Art. 7
 
 Rechtliches Gehör
@@ -98,15 +100,14 @@ Anwaltsgeheimnis
 Der Rechtsanwalt ist vom Anwaltsgeheimnis befreit, soweit dies zur Durchsetzung
 seiner Ansprüche nach dieser Honorarordnung erforderlich ist.
 B. Honorarbemessung
+
 1. Honorar nach Streitwert
 Art. 9
-
 Grundsatz
 
 1
 
-Der Streitwert richtet sich sachgemäss nach den Bestimmungen des Gesetzes
-über die Zivilprozessordnung für den Kanton Appenzell I.Rh., wobei jedoch Klage
+Der Streitwert richtet sich sachgemäss nach den Bestimmungen des Gesetzes über die Zivilprozessordnung für den Kanton Appenzell I.Rh., wobei jedoch Klage
 und Widerklage zusammengerechnet werden.
 2
 
@@ -132,18 +133,21 @@ d) über
 3'600.— + 8,8 % des Streitwertes
 e) über 100'000.— bis 500'000.—
 9'100.— + 3,3 % des Streitwertes
+f) über 500'000.— bis 1'000'000.—
+12'600.— + 2,6 % des Streitwertes
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-272
+177.410
 
 3
 
-f) über 500'000.— bis 1'000'000.—
-g) über 1'000'000.— bis 2'000'000.—
-h) über 2'000'000.—
+g)
+h)
 
-12'600.— + 2,6 % des Streitwertes
+über 1'000'000.— bis 2'000'000.—
+über 2'000'000.—
+
 15'600.— + 2,6 % des Streitwertes
 37'600.— + 1,2 % des Streitwertes
 
@@ -187,24 +191,29 @@ Der einzelne Zuschlag beträgt 10 bis 40 % des Grundhonorars. Die Zuschläge dü
 2. Honorarpauschale
 Art. 15
 Innerhalb des für eine Pauschale gesetzten Rahmens wird das Grundhonorar nach
-den besonderen Umständen, namentlich nach Art und Umfang der Bemühungen, der
-Schwierigkeit des Falles und den wirtschaftlichen Verhältnissen der Beteiligten, bemessen.
+den besonderen Umständen, namentlich nach Art und Umfang der Bemühungen,
+der Schwierigkeit des Falles und den wirtschaftlichen Verhältnissen der Beteiligten,
+bemessen.
 
 Grundsatz
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-272
+177.410
 
 4
 
-Art. 16
+Art. 16 1
 Ehe-, Verwandtschafts- und
-Vormundschaftssachen
+Vormundschaftssachen sowie
+eingetragene
+Partnerschaft
 
 1
 
-In Ehe-, Verwandtschafts- und Vormundschaftssachen beträgt das Honorar pauschal Fr. 1'200.— bis Fr. 6'500.—.
+In Ehe-, Verwandtschafts- und Vormundschaftssachen sowie in Angelegenheiten
+der eingetragenen Partnerschaft beträgt das Honorar pauschal Fr. 1'200.— bis Fr.
+6'500.—.
 2
 
 Für vorsorgliche Massnahmen kann ein Zuschlag von 10 bis 40 % des Grundhonorars erhoben werden.
@@ -223,7 +232,7 @@ Verwaltungsgerichtsverfahren
 
 Im Verfahren vor der verwaltungsgerichtlichen Abteilung des Kantonsgerichts beträgt das Honorar pauschal Fr. 1'000.— bis Fr. 10'000.—.
 3. Honorar nach Zeitaufwand
-Art. 19
+Art. 19 2
 
 Grundsatz
 
@@ -234,12 +243,11 @@ a) in Zivilstreitsachen, wenn ein Streitwert nicht oder nur schwierig zu ermitte
 b) in Fällen, für die diese Honorarordnung keine besondere Regelung trifft.
 2
 
-In Ehe-, Verwandschafts- und Vormundschaftssachen sowie im Strafprozess kann
-der Rechtsanwalt das Honorar nach Zeitaufwand bemessen.
+In Ehe-, Verwandschafts- und Vormundschaftssachen, in Angelegenheiten der eingetragenen Partnerschaft sowie im Strafprozess kann der Rechtsanwalt das Honorar nach Zeitaufwand bemessen.
 3
 
 Unnötiger Aufwand fällt ausser Betracht.
-Art. 20
+Art. 20 3
 
 Stundenansatz
 
@@ -250,19 +258,22 @@ Das mittlere Honorar beträgt Fr. 200.— je Stunde.
 2
 
 Es kann zur Berücksichtigung besonderer Umstände um bis zu einem Viertel unteroder überschritten werden.
+
+1 Marginalie und Abs. 1 ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+2 Abs. 2 ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+3 Abs. 3 ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+5
+
+177.410
+
 3
 
-In der güterrechtlichen Auseinandersetzung kann es erhöht werden für Ansprüche
-von:
+In der güterrechtlichen Auseinandersetzung und für die Ausarbeitung von Vermögensverträgen zwischen eingetragenen Partnern kann es erhöht werden für Ansprüche von:
 a) über Fr. 250'000.— auf Fr. 300.—;
 b) über Fr. 500'000.— auf Fr. 350.—;
 c) über Fr. 1'000'000.— auf Fr. 400.—.
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-5
-
-272
-
 4. Unentgeltliche Rechtspflege oder amtliche Verteidigung
 Art. 21
 Bei unentgeltlicher Rechtspflege oder amtlicher Verteidigung wird das Honorar um
@@ -271,7 +282,7 @@ einen Fünftel herabgesetzt.
 Allgemeiner
 Grundsatz
 
-Art. 22
+Art. 22 1
 1
 
 Das Honorar des unentgeltlichen Vertreters in Ehe-, Familien- und Verwandtschaftssachen und des amtlichen Verteidigers wird grundsätzlich als Pauschale
@@ -281,11 +292,13 @@ Honorarpauschale
 
 2
 
-In aussergewöhnlichen Fällen kann das Honorar ausnahmsweise nach Zeitaufwand
-bemessen werden.
+In aussergewöhnlichen Fällen kann das Honorar ausnahmsweise nach Zeitaufwand bemessen werden.
 3
 
 Für die unentgeltliche Rechtsberatung in Scheidungssachen, welche zu einer Einigung führt, beträgt das Honorar pauschal Fr. 1'000.— bis Fr. 3'000.—.
+4
+
+Abs. 1 - 3 dieses Artikels gelangen in Angelegenheiten der eingetragenen Partnerschaft und deren Auflösung sinngemäss zur Anwendung.
 Art. 23
 1
 
@@ -296,37 +309,41 @@ bei der Gegenpartei einzutreiben.
 Für den nicht gedeckten Teil haftet bis zur Höhe des herabgesetzten Honorars der
 Staat. Im Ausmass der Entschädigung geht die Forderung auf Ersatz der Parteikosten an den Staat über.
 
-Honorar des unentgeltlichen Vertreters bei Obsiegen
+Honorar des unentgeltlichen
+Vertreters bei
+Obsiegen
 
 Art. 24
 Der unentgeltliche Vertreter und der amtliche Verteidiger dürfen von ihrem Mandanten kein zusätzliches Honorar fordern.
 
+1 Abs. 4 angefügt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+
 Anspruch gegenüber dem
 Mandanten
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+177.410
+
+6
+
 5. Besondere Bestimmungen
 Art. 25
+Umfang
+
 Das Honorar im Hauptverfahren schliesst ein:
 a) im Zivilprozess die vorprozessualen Bemühungen und das Vermittlungsverfahren;
 b) im Strafprozess das Untersuchungsverfahren.
-
-Umfang
-
 Art. 26
+
+Rechtsmittelverfahren
+
 Wird das Honorar nach dem Streitwert oder als Pauschale bemessen, beträgt es für
 das Rechtsmittelverfahren:
 a) im schriftlichen Verfahren 20 bis 50 %;
 b) im Verfahren mit mündlicher Verhandlung 40 bis 75 %.
-
-Rechtsmittelverfahren
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-
-272
-
-6
-
 Art. 27
+
 Unvollständiger
 Prozess
 
@@ -350,7 +367,8 @@ a) effektiv
 
 1
 
-Zu den Barauslagen gehören insbesondere die Kosten für Fahrten, Versand, Fernmeldedienstleistungen und notwendige Kopien.
+Zu den Barauslagen gehören insbesondere die Kosten für Fahrten, Versand,
+Fernmeldedienstleistungen und notwendige Kopien.
 2
 
 Es können berechnet werden:
@@ -371,23 +389,25 @@ Versand-, Fernmelde- und Kopierkosten können pauschal mit vier Prozent des Hono
 
 Soweit Untersuchungs- oder Parteiakten einen ausserordentlichen Umfang haben,
 können zusätzliche Kopierkosten berechnet werden.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+7
+
+177.410
+
 Art. 30
+Die Mehrwertsteuer wird zum Honorar und den Barauslagen hinzugerechnet.
+
 Mehrwertsteuer
 
-Die Mehrwertsteuer wird zum Honorar und den Barauslagen hinzugerechnet.
 C. Übergangs- und Schlussbestimmungen
 
 Art. 31
-Übergangsbestimmung
-
 Diese Verordnung findet Anwendung für die Instanz, bei der das Verfahren im Zeitpunkt ihres Inkrafttretens anhängig ist.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-7
+Übergangsbestimmung
 
-272
-
-Art. 321
+Art. 32 1
 Art. 33
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
