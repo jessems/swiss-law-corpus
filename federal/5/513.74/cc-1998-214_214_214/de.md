@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/214_214_214"
 title: "Verordnung vom 8. Dezember 1997 über den Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten (VEMZ)"
 short: "VEMZ"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Verordnung
 über den Einsatz militärischer Mittel für zivile
 und ausserdienstliche Tätigkeiten
 
-510.212
+513.74
 
 (VEMZ)
-vom 8. Dezember 1997 (Stand am 30. Dezember 2003)
+vom 8. Dezember 1997 (Stand am 28. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19951 (MG),
@@ -28,16 +28,11 @@ Art. 12
 Diese Verordnung regelt für zivile und ausserdienstliche Tätigkeiten:
 a.
 
-den Einsatz von Truppen im Ausbildungsdienst und Berufsformationen
-sowie der Logistikbetriebe;
+den Einsatz von Truppen im Ausbildungsdienst, von Berufsformationen sowie der Logistikbetriebe;
 
 b.
 
-die Lufteinsätze; und
-
-c.
-
-die leihweise Abgabe von Armeematerial.
+die Lufteinsätze.
 
 2. Abschnitt: Truppeneinsatz
 Art. 2
@@ -55,32 +50,35 @@ b.
 
 Die Gesuchsteller können ihre Aufgaben nachweisbar mit den eigenen Mitteln nicht bewältigen.
 
+c.4 Die Hilfe kann nachweisbar nicht von militärischen Vereinen, Verbänden,
+Organisationen oder vom Zivilschutz geleistet werden.
+
 AS 1998 214
 1
 SR 510.10
 2
+Fassung gemäss Art. 9 der Gebührenverordnung VBS vom 8. Nov. 2006, in Kraft seit
+1. Jan. 2007 (SR 172.045.103).
+3
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5093).
-3
+4
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5093).
 
 1
 
-510.212
+513.74
 
 Organisation und Verwaltung
 
-c.4 Die Hilfe kann nachweisbar nicht von militärischen Vereinen, Verbänden,
-Organisationen oder vom Zivilschutz geleistet werden.
 d.
 
 Mit dem Einsatz ist ein Ausbildungs- und Trainingseffekt verbunden.
 
 e.
 
-Die Truppe ist aufgrund ihrer Ausbildung und Ausrüstung geeignet, die
-Hilfe zu leisten.
+Die Truppe ist aufgrund ihrer Ausbildung und Ausrüstung geeignet, die Hilfe zu leisten.
 
 f.
 
@@ -129,7 +127,9 @@ Armee.
 3 Gesuche militärischer Vereine, Verbände und Organisationen um Truppeneinsätze
 
 für die Unterstützung ausserdienstlicher Tätigkeiten sind bei Grossanlässen zwei
-4
+Jahre im Voraus, bei sonstigen Anlässen sechs Monate im Voraus dem Führungsstab
+der Armee einzureichen.
+
 5
 6
 7
@@ -137,8 +137,6 @@ für die Unterstützung ausserdienstlicher Tätigkeiten sind bei Grossanlässen 
 
 2
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5093).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -149,10 +147,8 @@ SR 510.213
 
 Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten
 
-510.212
+513.74
 
-Jahre im Voraus, bei sonstigen Anlässen sechs Monate im Voraus dem Führungsstab
-der Armee einzureichen.
 4 Der Führungsstab der Armee entscheidet über die Gesuche. Bei Einsätzen von
 
 besonderer politischer Tragweite entscheidet das Eidgenössische Departement für
@@ -166,9 +162,8 @@ Einsätze an Übungsobjekten
 
 objekten im Rahmen der fachtechnischen Ausbildung sind über die zuständige
 Territorialregion einzureichen. Diese unterbreitet die Gesuche dem Heer zur Entscheidung.10
-2
+2 Gesuche können bewilligt werden, wenn:
 
-Gesuche können bewilligt werden, wenn:
 a.
 
 mit dem Einsatz ein Ausbildungs- und Trainingseffekt verbunden ist;
@@ -185,30 +180,20 @@ Art. 6
 
 Einsatz
 
-1
+1 Die in der Bewilligung bezeichnete Stelle regelt den Einsatz der Truppe im Ein-
 
-Die in der Bewilligung bezeichnete Stelle regelt den Einsatz der Truppe im Einvernehmen mit dem Gesuchsteller. Dieser trägt die Einsatzverantwortung.
+vernehmen mit dem Gesuchsteller. Dieser trägt die Einsatzverantwortung.
+2 Der Truppenkommandant führt die Truppe im Einsatz.
+3 Die Truppe führt das für ihren Einsatz notwendige Armeematerial mit. Zusätzli-
 
-2
-
-Der Truppenkommandant führt die Truppe im Einsatz.
-
-3 Die Truppe verfügt bei ihrem Einsatz über das für die Grundbereitschaft zugeteilte
-
-Material. Sie kann zusätzliches Armeematerial leihweise anfordern (Art. 10–12).11
+ches Armeematerial muss vom Gesuchsteller separat angefordert werden (Art. 10).11
 Art. 7
 
 Kostenübernahme
 
-1
+1 Der Gesuchsteller übernimmt in der Regel die Kosten der zusätzlich entstehenden
 
-Der Gesuchsteller übernimmt in der Regel die Kosten der zusätzlich entstehenden
 Aufwendungen für:
-
-9
-10
-11
-
 a.
 
 die Verpflegung;
@@ -221,37 +206,34 @@ c.
 
 den Transport.
 
+2 Die Truppe beziehungsweise das VBS übernimmt die Verpflegungskosten, wenn
+
+Angehörige der Armee bei ausserdienstlichen Tätigkeiten militärischer Verbände,
+Vereine und Organisationen als Funktionäre oder als Dienstpersonal eingesetzt werden.
+9
+10
+11
+
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5093).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5093).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
+Fassung gemäss Art. 9 der Gebührenverordnung VBS vom 8. Nov. 2006, in Kraft seit
+1. Jan. 2007 (SR 172.045.103).
 
 3
 
-510.212
+513.74
 
 Organisation und Verwaltung
 
-2
+3 Kommt der Gesuchsteller für die Verpflegung auf, wird seine Kostenbeteiligung
 
-Die Truppe beziehungsweise das VBS übernimmt die Verpflegungskosten, wenn
-Angehörige der Armee bei ausserdienstlichen Tätigkeiten militärischer Verbände,
-Vereine und Organisationen als Funktionäre oder als Dienstpersonal eingesetzt werden.
-
-3
-
-Kommt der Gesuchsteller für die Verpflegung auf, wird seine Kostenbeteiligung
 im entsprechenden Ausmass des der Truppe zustehenden Verpflegungskredits gekürzt.
+4 ...12
+5 Das Generalsekretariat VBS entscheidet über Ausnahmen von der Kostenbeteili-
 
-4
-
-Die Gebühren und Kosten für zusätzliches leihweise bezogenes Armeematerial sowie für dessen allfällige Instandstellung und Ersatz richten sich nach Artikel 12.
-
-5
-
-Das Generalsekretariat VBS entscheidet über Ausnahmen von der Kostenbeteiligung.
+gung.
 Art. 8
 
 Bauwerke
@@ -263,115 +245,56 @@ Art. 9
 
 Haftung
 
-1
+1 Die Haftung der Truppe und der Angehörigen der Armee richtet sich nach Artikel
 
-Die Haftung der Truppe und der Angehörigen der Armee richtet sich nach Artikel
 135 MG. Der Gesuchsteller hat sich vertraglich zu verpflichten, den Bund für Leistungen an Dritte schadlos zu halten beziehungsweise auf Schadenersatzansprüche
 gegenüber dem Bund zu verzichten; vorbehalten bleiben Ansprüche gegen den Bund
 aus grobfahrlässiger und vorsätzlicher Schadenszufügung.
+2 Die Truppe kündigt Einsätze, bei denen mit Land- und Sachschäden zu rechnen ist,
 
-2
-
-Die Truppe kündigt Einsätze, bei denen mit Land- und Sachschäden zu rechnen ist,
 rechtzeitig dem Oberfeldkommissär an. Dieser kann den zuständigen Feldkommissär
 zur Beratung der Truppe einsetzen.
+3 Für Werke, die von der Truppe errichtet worden sind, haftet der Eigentümer. Bleibt
 
-3
-
-Für Werke, die von der Truppe errichtet worden sind, haftet der Eigentümer. Bleibt
 der Bund Eigentümer, hat der Gesuchsteller eine Schadloserklärung nach Absatz 1
 abzugeben.
 
-3. Abschnitt: Leihweise Abgabe von Armeematerial
+3. Abschnitt:13 Abgabe von zusätzlichem Armeematerial
 Art. 10
+1 Gesuche um Abgabe von zusätzlichem Armeematerial, die der Armee von natürlichen oder juristischen Personen anlässlich von Einsätzen nach Artikel 1 gestellt
+werden, sind an die zuständige Territorialregion, solche für Spezialmaterial der
+Luftwaffe an die Logistikbasis der Armee weiterzuleiten.
+2 Die Abgabe dieses zusätzlichen Materials und die Vereinbarung des privatrecht-
 
-Voraussetzungen
-
-1
-
-Die Armee kann Armeematerial auf Gesuch hin leihweise an natürliche und juristische Personen für zivile und ausserdienstliche Tätigkeiten abgeben.
-
-2
-
-Armeematerial darf nicht abgegeben werden, wenn es der Geheimhaltung unterliegt oder wenn die Einsatzbereitschaft der Armee beeinträchtigt würde; davon ausgenommen sind die Rüstungsunternehmen des Bundes.12
-
-3
-
-Der Gesuchsteller darf das Armeematerial nicht weiter vermieten.
-
+lichen Entgelts richten sich nach den entsprechenden Weisungen des VBS.
+Art. 11 und 12
+Aufgehoben
 12
+13
 
 4
 
-Fassung gemäss Ziff. II der V vom 11. Nov. 1998 (AS 1998 2653).
+Aufgehoben durch Art. 9 der Gebührenverordnung VBS vom 8. Nov. 2006, mit Wirkung
+seit 1. Jan. 2007 (SR 172.045.103).
+Fassung gemäss Art. 9 der Gebührenverordnung VBS vom 8. Nov. 2006, in Kraft seit
+1. Jan. 2007 (SR 172.045.103).
 
 Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten
 
-510.212
-
-4
-
-Die zivilen Unternehmen dürfen durch die Abgabe nicht übermässig konkurrenziert werden.
-Art. 1113
-
-Zuständigkeit und Entscheid
-
-1 Gesuche um leihweise Abgabe von Armeematerial für zivile und ausserdienstliche
-
-Tätigkeiten sind an die zuständige Territorialregion, solche für Spezialmaterial der
-Luftwaffe direkt an die Betriebe der Luftwaffe zu richten.
-2 Die Logistikbasis der Armee beziehungsweise die Betriebe der Luftwaffe ent-
-
-scheiden über die Abgabe von Material für zivile und ausserdienstliche Tätigkeiten.
-3 Ist die Materialabgabe von besonderer politischer Tragweite, so entscheidet das
-
-Departement auf Antrag der Logistikbasis der Armee beziehungsweise der Betriebe
-der Luftwaffe.
-Art. 12
-
-Gebühren, Kosten und Auflagen
-
-1
-
-Bei ziviler Nutzung muss der Gesuchsteller für das leihweise zur Verfügung gestellte Armeematerial eine Gebühr bezahlen. Sie wird nach den Vorschriften über
-die Gebühren für Dienstleistungen des VBS erhoben. Für ausserdienstliche Tätigkeiten wird das Material grundsätzlich gebührenfrei ausgeliehen.
-
-2
-
-Die Kosten für die Instandstellung und den Ersatz von beschädigtem oder verlorenem, leihweise abgegebenem Armeematerial gehen zu Lasten des Gesuchstellers.
-
-3 Die Logistikbasis der Armee beziehungsweise die Betriebe der Luftwaffe ent-
-
-scheiden, ob der Gesuchsteller zum Abschluss eines speziellen Versicherungsschutzes zu verpflichten ist, und legen allenfalls weitere Auflagen fest.14
+513.74
 
 4. Abschnitt: Lufteinsätze
 Art. 13
 
 Voraussetzungen
 
-1
+1 Für Lufttransporte und weitere Lufteinsätze zur Unterstützung ziviler und ausser-
 
-Für Lufttransporte und weitere Lufteinsätze zur Unterstützung ziviler und ausserdienstlicher Tätigkeiten gelten die Voraussetzungen nach Artikel 2 Absatz 1 sinngemäss.
+dienstlicher Tätigkeiten gelten die Voraussetzungen nach Artikel 2 sinngemäss.14
+2 Die Sicherheit der Besatzung und des eingesetzten Lufttransportmittels muss beim
 
-2
-
-Die Sicherheit der Besatzung und des eingesetzten Lufttransportmittels muss beim
 Einsatz gewährleistet sein.
-
-13
-14
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
-
-5
-
-510.212
 Art. 1415
-
-Organisation und Verwaltung
 
 Bewilligung
 
@@ -396,23 +319,24 @@ Art. 16
 
 Unterstützung ziviler Polizeieinsätze
 
-1
+1 Der Kommandant Luftwaffe kann für zeitlich beschränkte zivile Polizeieinsätze
 
-Der Kommandant Luftwaffe kann für zeitlich beschränkte zivile Polizeieinsätze
 sowie für die entsprechende Ausbildung Armeehelikopter mit Militärpiloten zur
 Verfügung stellen. Die Militärpiloten üben keine Polizeigewalt aus.
-
 2 Polizeiorgane richten ihr Gesuch an den Bundessicherheitsdienst, der es mit sei-
 
 nem Antrag an das Kommando Luftwaffe weiterleitet.17
 Art. 17
-1
-
-2
 
 Zuständigkeiten, Gebühren und Auflagen
 
-Das Kommando Luftwaffe:
+1 Das Kommando Luftwaffe:
+
+14
+15
+16
+17
+
 a.
 
 beantragt die Flugkredite und überwacht deren Einhaltung;
@@ -422,38 +346,32 @@ b.
 erfasst die Personen- und Materialtransporte sowie weitere Lufteinsätze für
 die statistische Auswertung.
 
-Das VBS genehmigt die budgetierten Flugkredite.
+Fassung gemäss Art. 9 der Gebührenverordnung VBS vom 8. Nov. 2006, in Kraft seit
+1. Jan. 2007 (SR 172.045.103).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5093).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5093).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5093).
 
-3
+5
 
-Der Gesuchsteller hat für Lufttransporte und weitere Lufteinsätze bei denen Berufs- oder Milizmilitärpiloten eingesetzt werden, eine Gebühr zu bezahlen. Sie wird
-von der Luftwaffe nach den Vorschriften über die Gebühren für Dienstleistungen
-des VBS erhoben. Für die Ausleihe von Armeematerial gilt Artikel 11.
+513.74
 
-4
+Organisation und Verwaltung
 
-Das Kommando Luftwaffe entscheidet, ob der Gesuchsteller zum Abschluss eines
+2 Das VBS genehmigt die budgetierten Flugkredite.
+3 Der Gesuchsteller hat für Lufttransporte und weitere Lufteinsätze, bei denen Be-
+
+rufs- oder Milizmilitärpiloten eingesetzt werden, eine Gebühr zu bezahlen. Sie wird
+von der Luftwaffe nach der Gebührenverordnung VBS vom 8. November 200618
+erhoben. Für die Abgabe von zusätzlichem Armeematerial gilt Artikel 10.19
+4 Das Kommando Luftwaffe entscheidet, ob der Gesuchsteller zum Abschluss eines
 speziellen Versicherungsschutzes zu verpflichten ist.
 
-15
-16
-17
-
-6
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
-
-Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten
-
-510.212
-
 5. Abschnitt: Schlussbestimmungen
-Art. 1818
+Art. 1820
 
 Vollzug
 
@@ -462,7 +380,7 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. November 199519 über den Einsatz militärischer Mittel für
+Die Verordnung vom 29. November 199521 über den Einsatz militärischer Mittel für
 zivile und ausserdienstliche Tätigkeiten wird aufgehoben.
 Art. 20
 
@@ -472,15 +390,14 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 18
 19
+20
+21
 
+6
+
+SR 172.045.103
+Fassung gemäss Art. 9 der Gebührenverordnung VBS vom 8. Nov. 2006, in Kraft seit
+1. Jan. 2007 (SR 172.045.103).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5093).
 [AS 1996 152]
-
-7
-
-510.212
-
-8
-
-Organisation und Verwaltung
