@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.211"
 title: "Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/81474/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16533"
 format: "pdf-layout"
 ---
@@ -19,11 +19,11 @@ gestützt auf § 10 des Gesetzes vom 17. September 1965 über Ergänzungsleistun
 
 beschliesst:
 
-###### § 1 Geltendmachung des Anspruches
+###### § 1[^3] Geltendmachung des Anspruches
 
 <sup>1</sup> Der Anspruch auf Ergänzungsleistung ist mit ausgefülltem Anmeldeformular unter Beilage aller erforderlichen Unterlagen und Ausweise bei der wohnörtlichen Zweigstelle der kantonalen Ausgleichskasse geltend zu machen.
 
-<sup>2</sup> Zur Anmeldung berechtigt sind der Rentenberechtigte, sein gesetzlicher Vertreter, sein Ehegatte, seine Blutsverwandten in auf- und absteigender Linie, seine Geschwister, sowie die Drittperson oder die Behörde, die ihn regelmässig unterstützen oder betreuen.
+<sup>2</sup> Zur Anmeldung berechtigt sind der Rentenberechtigte, sein gesetzlicher Vertreter, sein Ehegatte, sein eingetragener Partner, seine Blutsverwandten in auf- und absteigender Linie, seine Geschwister, sowie die Drittpersonen oder die Behörde, die ihn regelmässig unterstützen oder betreuen.
 
 ###### § 2 Aufgaben der Zweigstellen
 
@@ -47,7 +47,7 @@ Die Ergänzungsleistung wird in der Regel dem Anspruchsberechtigten ausbezahlt. 
 
 Kosten für Arzt, Zahnarzt, Arznei und Krankenpflege sowie für Hilfsmittel werden nach den Anordnungen der Ausgleichskasse überwiesen.
 
-###### § 5a[^3] Heimtaxen
+###### § 5a[^4] Heimtaxen
 
 Die maximal anrechenbare Heimtaxe für Bewohner von Invalidenwohnheimen entspricht dem Höchstbetrag der anerkannten Aufenthaltskosten für Bewohner eines Altersheimes (§ 2a Abs. 2 des Gesetzes). Vorbehalten bleibt ein vom Bundesamt für Sozialversicherung festgelegter höherer Ansatz.
 
@@ -65,16 +65,18 @@ Die Ausgleichskasse erlässt die für die Durchführung erforderlichen administr
 
 Der Kanton überweist der Ausgleichskasse rechtzeitig die zur Auszahlung der Ergänzungsleistungen erforderlichen Mittel.
 
-###### § 9[^4] Rechtspflege
+###### § 9[^5] Rechtspflege
 
 ###### § 10 Inkrafttreten
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 1971 in Kraft. Sie ersetzt jene vom 22. Dezember 1965.[^5]
+<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 1971 in Kraft.[^6] Sie ersetzt jene vom 22. Dezember 1965.[^7]
 
 <sup>2</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 15-827 mit Änderungen vom 23. Dezember 1974 (GS 16-619) und vom 28. November 2000 (Abl 2000 1901).
+[^1]: GS 15-827 mit Änderungen vom 23. Dezember 1974 (GS 16-619), vom 28. November 2000 (GS 19-647) und vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111c).
 [^2]: GS 15-169.
-[^3]: Neu eingefügt am 28. November 2000 (Änderung vom Eidg. Departement des Innern am 25. Januar 2001 genehmigt) und auf den 1. Januar 2001 in Kraft gesetzt.
-[^4]: Aufgehoben am 23. Dezember 1974.
-[^5]: GS 15-172.
+[^3]: Abs. 2 in der Fassung vom 19. Dezember 2006.
+[^4]: Neu eingefügt am 28. November 2000 (Änderung vom Eidg. Departement des Innern am 25. Januar 2001 genehmigt) und auf den 1. Januar 2001 in Kraft gesetzt.
+[^5]: Aufgehoben am 23. Dezember 1974.
+[^6]: Inkrafttreten der Änderungen: vom 28. November 2000 am 1. Januar 2001 (Abl 2000 1901) und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51).
+[^7]: GS 15-172.
