@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.13"
 title: "Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis"
 lang: "de"
-version: "2005-04-01"
-source: "https://zh.odat.ch/cc/821.13-050.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/821.13-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21868"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,22 +26,22 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-Dieser Normalarbeitsvertrag findet Anwendung auf alle Arbeitsverhältnisse zwischen Arbeitnehmenden, die vorwiegend in einem landwirtschaftlichen Betrieb im Kanton Zürich beschäftigt sind, und ihren Arbeitgebenden.
+<sup>1</sup> Dieser Normalarbeitsvertrag findet Anwendung auf alle Arbeitsverhältnisse zwischen Arbeitnehmenden, die vorwiegend in einem landwirtschaftlichen Betrieb im Kanton Zürich beschäftigt sind, und ihren Arbeitgebenden.
 
-Soweit nichts anderes schriftlich vereinbart wird, ist er nicht anwendbar auf
+<sup>2</sup> Soweit nichts anderes schriftlich vereinbart wird, ist er nicht anwendbar auf
 
-- a) öffentlichrechtlich angestellte Arbeitnehmende,
-- b) teilzeitlich angestellte Arbeitnehmende mit einem Pensum von weniger als 50 Prozent,
-- c) über 65-jährige Arbeitnehmende,
-- d) Arbeitnehmende mit Behinderungen, die Leistungen der IV nach Bundesrecht beziehen.
+- a. öffentlichrechtlich angestellte Arbeitnehmende,
+- b. teilzeitlich angestellte Arbeitnehmende mit einem Pensum von weniger als 50 Prozent,
+- c. über 65-jährige Arbeitnehmende,
+- d. Arbeitnehmende mit Behinderungen, die Leistungen der IV nach Bundesrecht beziehen.
 
 ###### § 2 Wirkung
 
-Der Normalarbeitsvertrag gilt, soweit nicht für einzelne Vertragsgegenstände schriftlich etwas anderes vereinbart wurde.
+<sup>1</sup> Der Normalarbeitsvertrag gilt, soweit nicht für einzelne Vertragsgegenstände schriftlich etwas anderes vereinbart wurde.
 
-Für Lehrverhältnisse gelten die nachfolgenden Bestimmungen nur so weit, als der Lehrvertrag oder das Berufsbildungsrecht keine abweichenden Regelungen vorsehen.
+<sup>2</sup> Für Lehrverhältnisse gelten die nachfolgenden Bestimmungen nur so weit, als der Lehrvertrag oder das Berufsbildungsrecht keine abweichenden Regelungen vorsehen.
 
-Vorbehalten bleiben die zwingenden Vorschriften des Bundes und des kantonalen Rechts.
+<sup>3</sup> Vorbehalten bleiben die zwingenden Vorschriften des Bundes und des kantonalen Rechts.
 
 # II. Dauer und Beendigung des Arbeitsverhältnisses
 
@@ -51,11 +51,15 @@ Der erste Monat eines Arbeitsverhältnisses gilt als Probezeit.
 
 ###### § 4 Kündigung
 
-Das Arbeitsverhältnis kann von beiden Parteien wie folgt gekündigt werden:
+<sup>1</sup> Das Arbeitsverhältnis kann von beiden Parteien wie folgt gekündigt werden:
 
-- a) während der Probezeit jederzeit mit einer Kündigungsfrist von sieben Tagen,
-- b) nach Ablauf der Probezeit bis und mit fünftem Dienstjahr mit einer Kündigungsfrist von zwei Monaten auf das Ende eines Kalendermonats,
-- c) ab dem sechsten Dienstjahr mit einer Kündigungsfrist von drei Monaten auf das Ende eines Kalendermonats. Wird Arbeitnehmenden von Arbeitgebenden im Arbeitsvertrag eine Wohnung vermietet oder zur Verfügung gestellt, erlischt mit der Auflösung des Arbeitsverhältnisses auch der Anspruch auf die Benützung der Wohnung. Das Arbeitsrecht geht in diesen Fällen dem Mietrecht vor. Bei einer fristlosen Kündigung durch den Arbeitgeber sowie bei Kündigung während der Probezeit wird ein mit dem Arbeitsvertrag verbundener Mietvertrag auf das Ende des der Kündigung folgenden Monats aufgelöst. Ist die Wohnung dem Arbeitnehmenden zur Verfügung gestellt, so erlischt der Anspruch auf Benützung der Wohnung sofort.
+- a. während der Probezeit jederzeit mit einer Kündigungsfrist von sieben Tagen,
+- b. nach Ablauf der Probezeit bis und mit fünftem Dienstjahr mit einer Kündigungsfrist von zwei Monaten auf das Ende eines Kalendermonats,
+- c. ab dem sechsten Dienstjahr mit einer Kündigungsfrist von drei Monaten auf das Ende eines Kalendermonats.
+
+<sup>2</sup> Wird Arbeitnehmenden von Arbeitgebenden im Arbeitsvertrag eine Wohnung vermietet oder zur Verfügung gestellt, erlischt mit der Auflösung des Arbeitsverhältnisses auch der Anspruch auf die Benützung der Wohnung. Das Arbeitsrecht geht in diesen Fällen dem Mietrecht vor.
+
+<sup>3</sup> Bei einer fristlosen Kündigung durch den Arbeitgeber sowie bei Kündigung während der Probezeit wird ein mit dem Arbeitsvertrag verbundener Mietvertrag auf das Ende des der Kündigung folgenden Monats aufgelöst. Ist die Wohnung dem Arbeitnehmenden zur Verfügung gestellt, so erlischt der Anspruch auf Benützung der Wohnung sofort.
 
 # III. Einsatz und Weiterbildung
 
@@ -65,27 +69,27 @@ Die Arbeitnehmenden sind ihren Fähigkeiten entsprechend einzusetzen, soweit die
 
 ###### § 6 Aus- und Weiterbildung
 
-Der Besuch von Kursen und Vorträgen zur Aus- und Weiterbildung soll im Rahmen des Möglichen grosszügig gestattet und gefördert werden.
+<sup>1</sup> Der Besuch von Kursen und Vorträgen zur Aus- und Weiterbildung soll im Rahmen des Möglichen grosszügig gestattet und gefördert werden.
 
-Kurse und Vorträge werden nicht auf Ferien und Freizeit angerechnet, wenn ihr Besuch vom Arbeitgebenden angeordnet wurde.
+<sup>2</sup> Kurse und Vorträge werden nicht auf Ferien und Freizeit angerechnet, wenn ihr Besuch vom Arbeitgebenden angeordnet wurde.
 
 # IV. Arbeitszeit, Freizeit, Ferien und Urlaub
 
 ###### § 7 Arbeitszeit
 
-Die wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 55 Stunden.
+<sup>1</sup> Die wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 55 Stunden.
 
-Arbeitnehmende haben bei Bedarf die ihnen zumutbaren Überstunden zu leisten. Diese sind innerhalb von drei Monaten spätestens ab Jahresende mit Ferien oder Freizeit von gleicher Dauer oder entsprechender Lohnzahlung mit einem 25-prozentigen Lohnzuschlag zu vergüten.
+<sup>2</sup> Arbeitnehmende haben bei Bedarf die ihnen zumutbaren Überstunden zu leisten. Diese sind innerhalb von drei Monaten spätestens ab Jahresende mit Ferien oder Freizeit von gleicher Dauer oder entsprechender Lohnzahlung mit einem 25-prozentigen Lohnzuschlag zu vergüten.
 
-Arbeitgebende haben eine schriftliche, genaue Kontrolle der Überstunden zu führen und während fünf Jahren nach Abschluss des Arbeitsverhältnisses aufzubewahren.
+<sup>3</sup> Arbeitgebende haben eine schriftliche, genaue Kontrolle der Überstunden zu führen und während fünf Jahren nach Abschluss des Arbeitsverhältnisses aufzubewahren.
 
-Arbeitnehmenden ist bis zum vollendeten 18. und ab dem vollendeten 60. Altersjahr ist eine zusammenhängende tägliche Ruhezeit von mindestens zehn Stunden zu gewähren.
+<sup>4</sup> Arbeitnehmenden ist bis zum vollendeten 18. und ab dem vollendeten 60. Altersjahr ist eine zusammenhängende tägliche Ruhezeit von mindestens zehn Stunden zu gewähren.
 
-Arbeitnehmende haben Anspruch auf folgende bezahlte Ruhe- und Essenspausen, sofern sie den Arbeitsplatz nicht verlassen dürfen (Art. 15 Abs. 1 und 2 Arbeitsgesetz[^3]):
+<sup>5</sup> Arbeitnehmende haben Anspruch auf folgende bezahlte Ruhe- und Essenspausen, sofern sie den Arbeitsplatz nicht verlassen dürfen (Art. 15 Abs. 1 und 2 Arbeitsgesetz[^3]):
 
-- a) eine Viertelstunde bei einer täglichen Arbeitszeit von mehr als fünfeinhalb Stunden,
-- b) eine halbe Stunde bei einer täglichen Arbeitszeit von mehr als sieben Stunden,
-- c) eine Stunde bei einer täglichen Arbeitszeit von mehr als neun Stunden.
+- a. eine Viertelstunde bei einer täglichen Arbeitszeit von mehr als fünfeinhalb Stunden,
+- b. eine halbe Stunde bei einer täglichen Arbeitszeit von mehr als sieben Stunden,
+- c. eine Stunde bei einer täglichen Arbeitszeit von mehr als neun Stunden.
 
 ###### § 8 Freizeit
 
@@ -93,20 +97,24 @@ Arbeitnehmende haben Anspruch auf eineinhalb freie Tage pro Woche. Mindestens ei
 
 ###### § 9 Ferien
 
-Arbeitnehmende haben folgenden Anspruch auf bezahlte Ferien pro Jahr:
+<sup>1</sup> Arbeitnehmende haben folgenden Anspruch auf bezahlte Ferien pro Jahr:
 
-- a) Jugendliche bis zum vollendeten 20. Lebensjahr 5 Wochen
-- b) ab dem vollendeten 50. Altersjahr 5 Wochen
-- c) übrige 4 Wochen Die Arbeitgebenden bestimmen den Zeitpunkt der Ferien. Auf die Wünsche der Arbeitnehmenden ist so weit Rücksicht zu nehmen, als dies mit den Interessen des Betriebes vereinbar ist. Die Ferien können in gegenseitigem Einverständnis aufgeteilt werden, wobei mindestens zwei Ferienwochen pro Dienstjahr zusammenhängen müssen.
+- a. Jugendliche bis zum vollendeten 20. Lebensjahr 5 Wochen
+- b. ab dem vollendeten 50. Altersjahr 5 Wochen
+- c. übrige 4 Wochen
+
+<sup>2</sup> Die Arbeitgebenden bestimmen den Zeitpunkt der Ferien. Auf die Wünsche der Arbeitnehmenden ist so weit Rücksicht zu nehmen, als dies mit den Interessen des Betriebes vereinbar ist. Die Ferien können in gegenseitigem Einverständnis aufgeteilt werden, wobei mindestens zwei Ferienwochen pro Dienstjahr zusammenhängen müssen.
 
 ###### § 10 Urlaub
 
-Arbeitnehmende haben bei folgenden Ereignissen Anspruch auf bezahlten Urlaub, ohne dass ihnen diese Tage als freie Tage oder als Ferien angerechnet werden:
+<sup>1</sup> Arbeitnehmende haben bei folgenden Ereignissen Anspruch auf bezahlten Urlaub, ohne dass ihnen diese Tage als freie Tage oder als Ferien angerechnet werden:
 
-- a) eigene Heirat; Tod des Ehegatten; Tod von Verwandten, in auf- und absteigender Linie, von Stief- und Adoptivkindern: drei Tage,
-- b) Niederkunft der Ehegattin; Wechsel der eigenen Wohnung: zwei Tage,
-- c) Taufe und Heirat eines eigenen, Stief- und Adoptivkindes; Tod von Geschwistern, Schwiegereltern, Schwägerinnen und Schwäger: einen Tag,
-- d) militärische Aushebung und Inspektion: die nötige Zeit.
+- a. eigene Heirat; Tod des Ehegatten; Tod von Verwandten, in auf- und absteigender Linie, von Stief- und Adoptivkindern: drei Tage,
+- b. Niederkunft der Ehegattin; Wechsel der eigenen Wohnung: zwei Tage,
+- c. Taufe und Heirat eines eigenen, Stief- und Adoptivkindes; Tod von Geschwistern, Schwiegereltern, Schwägerinnen und Schwäger: einen Tag,
+- d. militärische Aushebung und Inspektion: die nötige Zeit.
+
+<sup>2</sup> Diese Bestimmungen gelten sinngemäss für eingetragene Partnerschaften.[^4]
 
 ###### § 11 Ersatz für Kost und Logis
 
@@ -116,41 +124,40 @@ Arbeitnehmende in Hausgemeinschaft haben Anspruch auf Kost und Logis, auch währ
 
 ###### § 12 Art und Höhe des Lohnes
 
-Der Lohn soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der Arbeitnehmenden entsprechen. Die Arbeitgebenden haben ihn jährlich wenigstens einmal zu überprüfen und unter Berücksichtigung der Leistungen und der Dienstjahre sowie einer allfälligen Teuerung anzupassen.
+<sup>1</sup> Der Lohn soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der Arbeitnehmenden entsprechen. Die Arbeitgebenden haben ihn jährlich wenigstens einmal zu überprüfen und unter Berücksichtigung der Leistungen und der Dienstjahre sowie einer allfälligen Teuerung anzupassen.
 
-Leben die Arbeitnehmenden in Hausgemeinschaft mit den Arbeitgebenden, bilden Unterkunft und Verpflegung einen Teil des Lohnes. Sie werden nach den Ansätzen der AHV bewertet.
+<sup>2</sup> Leben die Arbeitnehmenden in Hausgemeinschaft mit den Arbeitgebenden, bilden Unterkunft und Verpflegung einen Teil des Lohnes. Sie werden nach den Ansätzen der AHV bewertet.
 
-Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohns nicht berücksichtigt werden; sie sind ohne Abzüge auszurichten.
+<sup>3</sup> Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohns nicht berücksichtigt werden; sie sind ohne Abzüge auszurichten.
 
 ###### § 13 Auszahlung des Lohnes
 
-Der Lohn ist samt Zulagen spätestens am Ende jedes Monats auszuzahlen, Überstunden spätestens am Ende des auf die endgültige Abrechnung (§ 7 Abs. 2) folgenden Monats.
+<sup>1</sup> Der Lohn ist samt Zulagen spätestens am Ende jedes Monats auszuzahlen, Überstunden spätestens am Ende des auf die endgültige Abrechnung (§ 7 Abs. 2) folgenden Monats.
 
-Mit der Auszahlung des Lohns haben die Arbeitgebenden den Arbeitnehmenden eine schriftliche Lohnabrechnung zu übergeben, woraus Abzüge und Zulagen klar ersichtlich sind.
+<sup>2</sup> Mit der Auszahlung des Lohns haben die Arbeitgebenden den Arbeitnehmenden eine schriftliche Lohnabrechnung zu übergeben, woraus Abzüge und Zulagen klar ersichtlich sind.
 
 ###### § 14 Lohn bei Arbeitsverhinderung
 
-Ist das Arbeitsverhältnis für eine Dauer von mehr als drei Monaten eingegangen oder dauert es länger als drei Monate und werden die Arbeitnehmenden aus Gründen, die in ihrer Person liegen (wie Militär- oder Zivildienst, Schwangerschaft, Niederkunft, Krankheit, Unfall, Erfüllung gesetzlicher Pflichten) ohne eigenes Verschulden an der Arbeitsleistung verhindert, besteht ein Anspruch auf Bar- und Naturallohn. Der Anspruch beträgt
+<sup>1</sup> Ist das Arbeitsverhältnis für eine Dauer von mehr als drei Monaten eingegangen oder dauert es länger als drei Monate und werden die Arbeitnehmenden aus Gründen, die in ihrer Person liegen (wie Militär- oder Zivildienst, Schwangerschaft, Niederkunft, Krankheit, Unfall, Erfüllung gesetzlicher Pflichten) ohne eigenes Verschulden an der Arbeitsleistung verhindert, besteht ein Anspruch auf Bar- und Naturallohn. Der Anspruch beträgt
 
-| a) im ersten und zweiten Dienstjahr: | 1 Monat |
-|---|---|
-| b) im dritten bis fünften Dienstjahr: | 2 Monate |
-| c) im sechsten bis zehnten Dienstjahr: | 3 Monate |
-| d) ab dem elften Dienstjahr: | 4 Monate |
+- a. im ersten und zweiten Dienstjahr: 1 Monat
+- b. im dritten bis fünften Dienstjahr: 2 Monate
+- c. im sechsten bis zehnten Dienstjahr: 3 Monate
+- d. ab dem elften Dienstjahr: 4 Monate
 
-Sind Arbeitnehmende wegen der Ausübung eines öffentlichen Amts an der Arbeit verhindert und wird diese Tätigkeit lohnähnlich entschädigt, so sind die Arbeitgebenden berechtigt, den Bar- und Naturallohn für die Abwesenheitszeit in Abzug zu bringen.
+<sup>2</sup> Sind Arbeitnehmende wegen der Ausübung eines öffentlichen Amts an der Arbeit verhindert und wird diese Tätigkeit lohnähnlich entschädigt, so sind die Arbeitgebenden berechtigt, den Bar- und Naturallohn für die Abwesenheitszeit in Abzug zu bringen.
 
-Die Lohnausfallentschädigung aus einer von den Arbeitgebenden mindestens zur Hälfte mitfinanzierten Erwerbsausfallversicherung fällt diesen im Rahmen zu, in dem sie zur Lohnfortzahlung verpflichtet sind.
+<sup>3</sup> Die Lohnausfallentschädigung aus einer von den Arbeitgebenden mindestens zur Hälfte mitfinanzierten Erwerbsausfallversicherung fällt diesen im Rahmen zu, in dem sie zur Lohnfortzahlung verpflichtet sind.
 
 ###### § 15 Dienstaltersgeschenke
 
-Arbeitnehmende haben folgenden Anspruch auf Dienstaltersgeschenke
+<sup>1</sup> Arbeitnehmende haben folgenden Anspruch auf Dienstaltersgeschenke
 
-| a) nach fünf Dienstjahren | einen halben Monatslohn |
+| a. nach fünf Dienstjahren | einen halben Monatslohn |
 |---|---|
-| b) periodisch nach fünf weiteren Dienstjahren | jeweils einen Monatslohn |
+| b. periodisch nach fünf weiteren Dienstjahren | jeweils einen Monatslohn |
 
-Sie haben keinen Anspruch auf Umwandlung eines Dienstaltersgeschenks in Ferien.
+<sup>2</sup> Sie haben keinen Anspruch auf Umwandlung eines Dienstaltersgeschenks in Ferien.
 
 # VI. Versicherungsschutz, Arbeitssicherheit und Arbeitshygiene
 
@@ -160,31 +167,31 @@ Die Arbeitgebenden haben vom Bruttolohn (Barlohn und Naturallohn) der Arbeitnehm
 
 ###### § 17 Berufliche Vorsorge
 
-Die Arbeitgebenden haben die Arbeitnehmenden gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^4] bei einer Pensionskasse zu versichern. Die Arbeitgebenden übernehmen mindestens die Hälfte der Prämie.
+Die Arbeitgebenden haben die Arbeitnehmenden gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^5] bei einer Pensionskasse zu versichern. Die Arbeitgebenden übernehmen mindestens die Hälfte der Prämie.
 
 ###### § 18 Unfallversicherung
 
-Die Arbeitgebenden haben die Arbeitnehmenden gemäss Bundesgesetz über die Unfallversicherung (UVG)[^5] gegen Berufs- und Nichtberufsunfälle sowie Berufskrankheiten zu versichern. Die Prämien für die Versicherung der Berufsunfälle und -krankheiten tragen die Arbeitgebenden, jene für die Nichtberufsunfallversicherungen die Arbeitnehmenden.
+<sup>1</sup> Die Arbeitgebenden haben die Arbeitnehmenden gemäss Bundesgesetz über die Unfallversicherung (UVG)[^6] gegen Berufs- und Nichtberufsunfälle sowie Berufskrankheiten zu versichern. Die Prämien für die Versicherung der Berufsunfälle und -krankheiten tragen die Arbeitgebenden, jene für die Nichtberufsunfallversicherungen die Arbeitnehmenden.
 
-Sind die Arbeitnehmenden durch einen Unfall oder eine Berufskrankheit an der Arbeitsleistung verhindert, fällt die Lohnausfallentschädigung für die Dauer der Lohnfortzahlung den Arbeitgebenden zu.
+<sup>2</sup> Sind die Arbeitnehmenden durch einen Unfall oder eine Berufskrankheit an der Arbeitsleistung verhindert, fällt die Lohnausfallentschädigung für die Dauer der Lohnfortzahlung den Arbeitgebenden zu.
 
 ###### § 19 Krankentaggeldversicherung
 
-Die Arbeitgebenden haben zu Gunsten der Arbeitnehmenden eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)[^6] abzuschliessen.
+<sup>1</sup> Die Arbeitgebenden haben zu Gunsten der Arbeitnehmenden eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)[^7] abzuschliessen.
 
-Zu versichern ist ein pro Arbeitsjahr einmal aufgeschobenes Krankentaggeld in der Höhe von 80% des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab dem 31. Krankheitstag.
+<sup>2</sup> Zu versichern ist ein pro Arbeitsjahr einmal aufgeschobenes Krankentaggeld in der Höhe von 80% des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab dem 31. Krankheitstag.
 
-Das Krankengeld ist stets der eingetretenen Lohnentwicklung anzupassen. Die Versicherung hat das Taggeld im Maximum 720 Tage innerhalb von 900 aufeinander folgenden Tagen zu bezahlen, auch wenn das Arbeitsverhältnis vor Krankheitsende aufgelöst wird.
+<sup>3</sup> Das Krankengeld ist stets der eingetretenen Lohnentwicklung anzupassen. Die Versicherung hat das Taggeld im Maximum 720 Tage innerhalb von 900 aufeinander folgenden Tagen zu bezahlen, auch wenn das Arbeitsverhältnis vor Krankheitsende aufgelöst wird.
 
-Während der Aufschubzeit der Krankentaggeldversicherung haben die Arbeitgebenden den Arbeitnehmenden die gleichen Leistungen wie die der Versicherung zu bezahlen. Die Leistungen der Arbeitgebenden während der Aufschubzeit sowie diejenigen der Versicherung gelten als Lohnzahlung im Sinne von § 14 Abs. 1 bzw. Art. 324a OR[^2].
+<sup>4</sup> Während der Aufschubzeit der Krankentaggeldversicherung haben die Arbeitgebenden den Arbeitnehmenden die gleichen Leistungen wie die der Versicherung zu bezahlen. Die Leistungen der Arbeitgebenden während der Aufschubzeit sowie diejenigen der Versicherung gelten als Lohnzahlung im Sinne von § 14 Abs. 1 bzw. Art. 324a OR[^2].
 
-Die Arbeitgebenden übernehmen mindestens die Hälfte der Prämien der Taggeldversicherung.
+<sup>5</sup> Die Arbeitgebenden übernehmen mindestens die Hälfte der Prämien der Taggeldversicherung.
 
 ###### § 20 Krankenpflegeversicherung
 
-Die Arbeitgebenden haben bei Abschluss des Arbeitsvertrages sicherzustellen, dass die Arbeitnehmenden im Sinne von Art. 3 KVG[^6] für Krankenpflege versichert sind.
+<sup>1</sup> Die Arbeitgebenden haben bei Abschluss des Arbeitsvertrages sicherzustellen, dass die Arbeitnehmenden im Sinne von Art. 3 KVG[^7] für Krankenpflege versichert sind.
 
-Unterlassen es die Arbeitnehmenden, sich zu versichern, haben die Arbeitgebenden der zuständigen Wohnsitzgemeinde Meldung zu machen.
+<sup>2</sup> Unterlassen es die Arbeitnehmenden, sich zu versichern, haben die Arbeitgebenden der zuständigen Wohnsitzgemeinde Meldung zu machen.
 
 ###### § 21 Einhaltung der Versicherungspflicht
 
@@ -196,9 +203,9 @@ Die Arbeitnehmenden haben den Arbeitgebenden den Beginn einer Arbeitsunfähigkei
 
 ###### § 23 Arbeitssicherheit und Arbeitshygiene
 
-Die Arbeitgebenden sind verpflichtet, ausreichende Massnahmen zur Sicherung der Arbeitshygiene, der Arbeitssicherheit, der Unfall- und der allgemeinen Schadensverhütung zu ergreifen, um die Gesundheit und das Leben der Arbeitnehmenden zu schützen. Die Arbeitnehmenden sind verpflichtet diese Massnahmen zu unterstützen und gewissenhaft einzuhalten.
+<sup>1</sup> Die Arbeitgebenden sind verpflichtet, ausreichende Massnahmen zur Sicherung der Arbeitshygiene, der Arbeitssicherheit, der Unfall- und der allgemeinen Schadensverhütung zu ergreifen, um die Gesundheit und das Leben der Arbeitnehmenden zu schützen. Die Arbeitnehmenden sind verpflichtet diese Massnahmen zu unterstützen und gewissenhaft einzuhalten.
 
-Die Arbeitgebenden sind verpflichtet, die Vorschriften gemäss der EKAS-Richtlinie 6508 über den Beizug von Arbeitsärzten und anderen Spezialisten der Arbeitssicherheit zu erfüllen.
+<sup>2</sup> Die Arbeitgebenden sind verpflichtet, die Vorschriften gemäss der EKAS-Richtlinie 6508 über den Beizug von Arbeitsärzten und anderen Spezialisten der Arbeitssicherheit zu erfüllen.
 
 # VII. Zivilrechtspflege
 
@@ -221,13 +228,14 @@ Die Vertreter der Arbeitgebenden und Arbeitnehmenden treffen sich auf Wunsch ein
 
 # Anhang Arbeitsvertrag
 
-  - 1. Zwischen ________________________________ als Arbeitgeber(in) und ______________________________________ als Arbeitnehmer(in) AHV-Nr. ____________________________________________________ wird mit Beginn am _______________ ein Arbeitsvertrag abgeschlossen. Der/die Arbeitnehmer(in) übernimmt im Betrieb des/der Arbeitgebers(-geberin) eine Stelle als __________________________________
+  - 1. Zwischen ________________________________ als Arbeitgeber(in) und ______________________________________ als Arbeitnehmer(in) AHV-Nr. ____________________________________________________ wird mit Beginn am _______________ ein Arbeitsvertrag abgeschlossen. Der/die Arbeitnehmer(in) übernimmt im Betrieb des/der Arbeitgebers(-geberin) eine Stelle als
 - 2. Für den Arbeitsvertrag gelten grundsätzlich die Bestimmungen des vorstehenden Normalarbeitsvertrages.
 - 3. Besondere Vereinbarungen: Ort Datum Der/die Arbeitgeber(in): Der/die Arbeitnehmer(in): Bezugsstellen des Normalarbeitsvertrages: Kantonale Drucksachen- und Materialzentrale KDMZ, 8090 Zürich Zürcher Bauernverband, Nüschelerstrasse 35, 8001 Zürich
 
 [^1]: OS 60, 89.
 [^2]: SR 220.
 [^3]: SR 822.11.
-[^4]: SR 831.40.
-[^5]: SR 832.20.
-[^6]: SR 832.10.
+[^4]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 494; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^5]: SR 831.40.
+[^6]: SR 832.20.
+[^7]: SR 832.10.
