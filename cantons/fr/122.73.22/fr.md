@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.22"
 title: "Beschluss über die Bestandteile des massgebenden AHV-Lohnes für die Berechnung des koordinierten Lohnes der Pensionskasse des Staatspersonals"
 lang: "fr"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/24168/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5436"
 format: "pdf"
 ---
@@ -41,6 +41,7 @@ compensation des vacances non prises ;
 h) toute autre indemnité à caractère occasionnel ;
 i) la part d’honoraires rétrocédée aux médecins des hôpitaux et services
 cantonaux ou l’indemnité compensatoire y relative ;
+
 1
 
 122.73.22
@@ -60,8 +61,8 @@ d) la prime de fidélité ;
 e) les prestations en nature ;
 f) le paiement des vacances à l’heure effective ;
 g) l’indemnité forfaitaire permanente pour inconvénients de service du
-personnel de la Police cantonale et de la Prison centrale et l’indemnité
-forfaitaire pour inconvénients de service des gardes-faune ;
+personnel de la Police cantonale et des prisons et l’indemnité forfaitaire
+pour inconvénients de service des gardes-faune ;
 h) le supplément extraordinaire de traitement ;
 i) tout autre élément à caractère permanent octroyé sur décision du
 Conseil d’Etat.
@@ -72,10 +73,7 @@ l’établissement des comptes d’avoirs de vieillesse.
 Art. 4
 1 Cet arrêté entre en vigueur le 1er janvier 1994.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 2
-
-122.73.22
-
-3
