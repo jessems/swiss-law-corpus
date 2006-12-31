@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 833.11
 
 (MVV)
-vom 10. November 1993 (Stand am 20. Dezember 2005)
+vom 10. November 1993 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über
-den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)
+gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
+über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)
 sowie auf die Artikel 81 Absatz 2 und 108 des Bundesgesetzes vom 19. Juni 19922
 über die Militärversicherung (Gesetz),3
 verordnet:
@@ -367,24 +367,24 @@ des versicherten Jahresverdienstes nach Artikel 15, zuzüglich der Prämie, welc
 reduziert:
 a.
 
-um 48 % bei einem Lohn bis zum Höchsbetrag der Beurteilungsstufe A der
-Lohnklasse 10,
+um 48 % bei einem Lohn bis zum Höchstbetrag der Beurteilungsstufe A der
+Lohnklasse 10;
 
 b.
 
-um 27 % bei einem Lohn welcher den Höchstbetrag gemäss Buchstabe a
-übersteigt bis zum Höchsbetrag der Beurteilungsstufe A der Lohnklasse 13,
+um 27 % bei einem Lohn, welcher den Höchstbetrag gemäss Buchstabe a
+übersteigt, bis zum Höchstbetrag der Beurteilungsstufe A der Lohnklasse 13;
 
 c.
 
-um 12 % bei einem Lohn welcher den Höchsbetrag gemäss Buchstabe b
-übersteigt bis zum Höchstbetrag der Beurteilungsstufe A der Lohnklasse 16.
+um 12 % bei einem Lohn, welcher den Höchstbetrag gemäss Buchstabe b
+übersteigt, bis zum Höchstbetrag der Beurteilungsstufe A der Lohnklasse 16.
 
 3 Als massgebender Lohn für die Reduktion gemäss Absatz 2 gilt der Lohn gemäss
 
 Artikel 36 der Bundespersonalverordnung vom 3. Juli 200128 (BPV), inklusive
-Funktionszulagen, Sonderzulagen und Arbeitsmarktzulagen gemäss Artikel 46, 48
-und 50 BPV.
+Funktionszulagen, Sonderzulagen und Arbeitsmarktzulagen gemäss den Artikeln 46,
+48 und 50 BPV.
 4 Die Prämien werden direkt vom Lohn abgezogen.
 
 Art. 8a29
@@ -563,7 +563,7 @@ und bei der Invalidenrente
 1 Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des
 
 Gesetzes für die Ermittlung des Taggeldes und der Invalidenrente nach Artikel 40
-Absatz 3 des Gesetzes beträgt 133 798 Franken.41
+Absatz 3 des Gesetzes beträgt 137 545 Franken.41
 2 Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird
 
 nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 des Gesetzes oder des Grades der Invalidität
@@ -601,8 +601,8 @@ berücksichtigt. Naturaleinkommen und Spesen werden nach den üblichen fiskalisc
 SR 832.10
 Fassung gemäss Anhang Ziff. 5 der V vom 27. Juni 1995 über die Krankenversicherung,
 in Kraft seit 1. Jan. 1996 (SR 832.102).
-Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 27. Okt. 2004, in Kraft seit
-1. Jan. 2005 (SR 833.12).
+Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 1. Nov. 2006, in Kraft seit
+1. Jan. 2007 (SR 833.12).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 
@@ -613,8 +613,7 @@ Verordnung
 5 Bei Hausfrauen, Hausmännern, Söhnen oder Töchtern, die im Haushalt oder im
 
 familieneigenen Betrieb ohne Normallohn mitarbeiten, gilt als versicherter Verdienst
-der Lohn, der einer fremden Arbeitskraft für die gleiche Tätigkeit in der
-betreffenden Familie bezahlt werden müsste.
+der Lohn, der einer fremden Arbeitskraft für die gleiche Tätigkeit in der betreffenden Familie bezahlt werden müsste.
 6 Bei selbständigen Landwirten wird der versicherte Verdienst in der Regel nach
 
 Erfahrungswerten aufgrund der Nutzfläche sowie der Berg- und Tallage des Betriebes und des Viehbestandes festgesetzt.
@@ -1033,31 +1032,27 @@ Rückforderung der Kosten eines rechtmässig anbegehrten unentgeltlichen
 Rechtsbeistandes beim Versicherten ist ausgeschlossen.
 Art. 3467
 
-Verwaltungsgerichtsbeschwerde durch das BAG
+Beschwerde durch das BAG
 
-1 Die
+1 Die kantonalen Schiedsgerichte nach Artikel 27 des Gesetzes und die kantonalen
 
-kantonalen Schiedsgerichte nach Artikel 27 des Gesetzes, die kantonalen
-Versicherungsgerichte nach Artikel 57 ATSG68 und die Eidgenössische Datenschutzkommission stellen ihre Entscheide dem Bundesamt für Gesundheit (BAG)
-zu.
-2 Das BAG ist berechtigt, diese Entscheide durch Verwaltungsgerichtsbeschwerde
+Versicherungsgerichte nach Artikel 57 ATSG stellen ihre Entscheide dem Bundesamt für Gesundheit (BAG) zu.
+2 Das BAG ist berechtigt, gegen diese Entscheide Beschwerde beim Bundesgericht
 
-beim Bundesgericht anzufechten.
+zu erheben.
 
 65
 66
 67
-
-68
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 Ursprünglich Art. 35. Aufgehoben durch Ziff. I der V vom 11. Sept. 2002
-(AS 2002 3937). Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit
-1. Juli 2005 (AS 2005 2885).
-SR 830.1
+(AS 2002 3937). Fassung gemäss Ziff. II 99 der V vom 8. Nov. 2006 über die
+Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 
 15
 
@@ -1065,16 +1060,16 @@ SR 830.1
 
 Militärversicherung
 
-4a. Abschnitt:69 Datenbekanntgabe
+4a. Abschnitt:68 Datenbekanntgabe
 Art. 34a
 
 Kosten der Bekanntgabe und Publikation von Daten
 
-1 In den Fällen nach Artikel 95a Absatz 6 der Gesetzes wird eine Gebühr erhoben,
+1 In den Fällen nach Artikel 95a Absatz 6 des Gesetzes wird eine Gebühr erhoben,
 
 wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder
 besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
-Artikeln 14 und 16 der Verordnung vom 10. September 196970 über Kosten und
+Artikeln 14 und 16 der Verordnung vom 10. September 196969 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für
 
@@ -1083,27 +1078,27 @@ Publikationen nach Artikel 95a Absatz 4 des Gesetzes wird eine kostendeckende Ge
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 wichtigen Gründen ermässigt oder erlassen werden.
-Art. 34b71
-Art. 3572
+Art. 34b70
+Art. 3571
 
-5. Abschnitt:73 Führung der Militärversicherung74
-Art. 35a75
+5. Abschnitt:72 Führung der Militärversicherung73
+Art. 35a74
 
 Aufgaben
 
 1 Die Schweizerische Unfallversicherungsanstalt (SUVA) führt die Militärversiche-
 
-rung als eigene Sozialversicherung gemäss der zwischen ihr und dem Bund
-geschlossenen Vereinbarung.
+rung als eigene Sozialversicherung gemäss der zwischen ihr und dem Bund geschlossenen Vereinbarung.
 2 Im Rahmen der Vereinbarung bestimmt die SUVA die Organisation und die Stel-
 
 lung des Personals.
 3 Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilperso-
 
-nen, für die der Bund nach dem Militärgesetz vom 3. Februar 199576 haftet, klärt die
+nen, für die der Bund nach dem Militärgesetz vom 3. Februar 199575 haftet, klärt die
 Militärversicherung für das Schadenzentrum des Eidgenössischen Departements für
 Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt ab und nimmt gegebenenfalls die medizinische Beurteilung vor.
 
+68
 69
 70
 71
@@ -1111,7 +1106,6 @@ Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt ab und nimmt gegeben
 73
 74
 75
-76
 
 16
 
@@ -1132,42 +1126,42 @@ SR 510.10
 
 Verordnung
 
-Art. 35b77
+Art. 35b76
 
-6. Abschnitt:78 Schlussbestimmungen
+6. Abschnitt:77 Schlussbestimmungen
 Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. März 196479 über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 196880 betreffend die Unterstellung von Zivilpersonen
+Die Verordnung vom 20. März 196478 über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 196879 betreffend die Unterstellung von Zivilpersonen
 unter die Militärversicherung werden aufgehoben.
 Art. 37
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 28. Oktober 199281 über die Anpassung
+1. Die Verordnung vom 28. Oktober 199280 über die Anpassung
 der Leistungen der Militärversicherung an die Lohn- und Preisentwicklung wird wie
 folgt geändert:
 Art. 5 und 7
 Aufgehoben
-2. Die Verordnung vom 22. Februar 198982 über den Einsatz von Personal
+2. Die Verordnung vom 22. Februar 198981 über den Einsatz von Personal
 bei friedenserhaltenden Aktionen und Guten Diensten wird wie folgt geändert:
 Art. 8 Abs. 1 und 3
 ...
-Art. 3883
+Art. 3882
 Art. 39
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
+76
 77
 78
 79
 80
 81
 82
-83
 
 Aufgehoben durch Ziff. I der V vom 27. April 2005, mit Wirkung seit 1. Juli 2005
 (AS 2005 2885).

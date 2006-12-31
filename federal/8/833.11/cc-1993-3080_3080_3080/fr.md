@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 20 décembre 2005)
+du 10 novembre 1993 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -537,7 +537,7 @@ Conventions
 1 Les conventions réglant la collaboration et les tarifs conformément à l’art. 26 de la
 
 loi, qui ont été conclues entre l’assurance militaire et les médecins, dentistes, chiropraticiens et membres du personnel paramédical, doivent avoir une portée nationale.
-2 ... 37
+2 ...37
 3 Le délai de dénonciation des conventions sur la collaboration et les tarifs est d’au
 
 moins six mois.38
@@ -568,7 +568,7 @@ de l’indemnité journalière ou de la rente d’invalidité
 1 Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en
 
 compte pour le calcul de l’indemnité journalière et de la rente d’invalidité selon
-l’art. 40, al. 3, de la loi, s’élève à 133 798 francs.41
+l’art. 40, al. 3, de la loi, s’élève à 137 545 francs.41
 2 Le gain qui dépasse le montant maximum du gain assuré n’est pas pris en compte.
 
 Est réservée la détermination du taux d’incapacité de travail selon l’art. 28, al. 3, de
@@ -589,8 +589,8 @@ Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1
 RS 832.10
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
 en vigueur depuis le 1er janv. 1996 (RS 832.102).
-Nouvelle teneur selon l’art. 7 de l’O AM du 27 oct. 2004 sur l’adaptation, en vigueur
-depuis le 1er janv. 2005 (RS 833.12).
+Nouvelle teneur selon l’art. 7 de l’O AM du 1er nov. 2006 sur l’adaptation, en vigueur
+depuis le 1er janv. 2007 (RS 833.12).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
@@ -1070,18 +1070,17 @@ Art. 3467
 
 Assurance militaire
 
-Recours de droit administratif formé par l’OFSP
+Recours formé par l’OFSP
 
-1 Les tribunaux arbitraux cantonaux prévus à l’art. 27 de la loi, les tribunaux canto-
+1 Les tribunaux arbitraux cantonaux prévus à l’art. 27 de la loi et les tribunaux can-
 
-naux des assurances prévus à l’art. 57 LPGA68 et la commission fédérale de la
-protection des données doivent communiquer leurs décisions à l’Office fédéral de la
-santé publique (OFSP).
-2 L’OFSP a qualité pour former un recours de droit administratif contre les décisions
+tonaux des assurances prévus à l’art. 57 LPGA doivent communiquer leurs décisions
+à l’Office fédéral de la santé publique (OFSP).
+2 L’OFSP a qualité pour former un recours devant le Tribunal fédéral contre les
 
-prévues à l’al. 1 auprès du Tribunal fédéral.
+décisions visées à l’al. 1.
 
-Section 4a69 Communication de données
+Section 4a68 Communication de données
 Art. 34a
 
 Frais de communication et de publication de données
@@ -1091,7 +1090,7 @@ Frais de communication et de publication de données
 communication de données nécessite de nombreuses copies ou autres reproductions
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative70.
+procédure administrative69.
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -1100,8 +1099,8 @@ l’art. 95a, al. 4, de la loi.
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 pour d’autres justes motifs.
 
-Art. 34b71
-Art. 3572
+Art. 34b70
+Art. 3571
 
 67
 
@@ -1109,14 +1108,13 @@ Art. 3572
 69
 70
 71
-72
 
 16
 
 Anciennement art. 35. Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3937).
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juillet 2005
-(RO 2005 2885).
-RS 830.1
+Nouvelle teneur selon le ch. II 99 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2919).
 RS 172.041.0
@@ -1127,28 +1125,28 @@ Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2919).
 
 Ordonnance
 
-Section 573
+Section 572
 
-Gestion de l’assurance militaire74
+Gestion de l’assurance militaire73
 
-Art. 35a75
-1 La Caisse nationale suisse en cas d’accidents (CNA) gère l’assurance militaire en
+Art. 35a74
+1 La Caisse nationale suisse d’assurance en cas d’accidents (CNA) gère l’assurance
 
-temps qu’assurance sociale à part entière selon la convention passée entre elle et la
-Confédération.
+militaire en temps qu’assurance sociale à part entière selon la convention passée
+entre elle et la Confédération.
 2 Dans le cadre de cette convention, la CNA règle l’organisation et le statut du
 
 personnel.
 3 En cas de demandes en dommages et intérêts pour des affections causées à des
 
 civils et dont répond la Confédération conformément à la loi fédérale du 3 février
-1995 sur l’armée et l’administration militaire76, l’assurance militaire élucide les faits
+1995 sur l’armée et l’administration militaire75, l’assurance militaire élucide les faits
 pour le compte du Centre de dommages du Département fédéral de la défense, de la
 protection de la population et des sports et, le cas échéant, procède à l’appréciation
 médicale.
-Art. 35b77
+Art. 35b76
 
-Section 678
+Section 677
 
 Dispositions finales
 
@@ -1156,8 +1154,9 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 mars 196479 sur l’assurance militaire et l’arrêté du Conseil fédéral du 8 mai 196880 mettant les civils au bénéfice de l’assurance militaire sont abrogés.
+L’ordonnance du 20 mars 196478 sur l’assurance militaire et l’arrêté du Conseil fédéral du 8 mai 196879 mettant les civils au bénéfice de l’assurance militaire sont abrogés.
 
+72
 73
 74
 75
@@ -1165,7 +1164,6 @@ L’ordonnance du 20 mars 196479 sur l’assurance militaire et l’arrêté du 
 77
 78
 79
-80
 
 Introduit par le ch. I de l’O du 6 juin 1994 (RO 1994 1400).
 Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juillet 2005
@@ -1187,24 +1185,25 @@ Assurance militaire
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 28 octobre 199281 sur l’adaptation des prestations de l’assurance militaire à l’évolution des salaires et des prix est modifiée
+1. L’ordonnance du 28 octobre 199280 sur l’adaptation des prestations
+de l’assurance militaire à l’évolution des salaires et des prix est modifiée
 comme il suit:
 Art. 5 et 7
 Abrogés
-2. L’ordonnance du 22 février 198982 sur l’engagement de personnel dans des
+2. L’ordonnance du 22 février 198981 sur l’engagement de personnel dans des
 actions de maintien de la paix et de bons offices est modifiée comme il suit:
 Art. 8, al. 1 et 3
 ...
-Art. 3883
+Art. 3882
 Art. 39
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
+80
 81
 82
-83
 
 18
 
