@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700.1
 
 (OPT)
-del 28 giugno 2000 (Stato 22 dicembre 2003)
+del 28 giugno 2000 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 giugno 19791 sulla pianificazione del territorio (LPT),
@@ -682,7 +682,7 @@ Conformità alla zona agricola
 Art. 34
 
 Conformità alla zona agricola di edifici ed impianti in generale
-(art. 16a cpv. 1-3 LPT)
+(art. 16a cpv. 1–3 LPT)
 
 700.1
 
@@ -709,7 +709,7 @@ i prodotti sono coltivati nella regione e oltre la metà nell’azienda d’ubic
 b.
 
 la preparazione, l’immagazzinamento o la vendita non sono di carattere
-industriale-commerciale; e
+industriale–commerciale; e
 
 c.
 
@@ -751,8 +751,8 @@ b.
 alla domanda è accluso il contratto che istituisce la comunità firmata da tutti
 i membri; e
 
-Nuovo testo giusta il n. III dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4873).
+Nuovo testo giusta il n. III dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
 
 11
 
@@ -806,7 +806,8 @@ l’azienda può presumibilmente esistere a lungo termine soltanto con il reddit
 b.
 
 la superficie coltivata in modo indipendente dal suolo non supera il 35 per
-cento della superficie coltivata destinata all’orticoltura e al giardinaggio dell’azienda, ma in ogni caso non supera i 5000 m2.
+cento della superficie coltivata destinata all’orticoltura e al giardinaggio
+dell’azienda, ma in ogni caso non supera i 5000 m2.
 
 2 La produzione è considerata non dipendente dal suolo se non sussiste una relazione
 
@@ -840,7 +841,7 @@ cantonale, e nei quali l’insediamento duraturo dev’essere rafforzato in vist
 sviluppo auspicabile del territorio, i Cantoni possono autorizzare, siccome d’ubicazione vincolata (art. 24 lett. a LPT):
 a.
 
-la modifica dell’utilizzazione di edifici esistenti che comprendono abitazioni, per scopi abitativi extra-agricoli, se dopo la modifica gli edifici sono
+la modifica dell’utilizzazione di edifici esistenti che comprendono abitazioni, per scopi abitativi extra–agricoli, se dopo la modifica gli edifici sono
 abitati tutto l’anno;
 
 b.
@@ -997,7 +998,7 @@ in misura minima da quella dell’edificio o dell’impianto preesistente.
 Art. 42a4
 
 Trasformazione di edifici abitativi agricoli in vista di
-un’utilizzazione a scopi abitativi extra-agricoli (art. 24d cpv. 1 LPT)
+un’utilizzazione a scopi abitativi extra–agricoli (art. 24d cpv. 1 LPT)
 
 1 Nel quadro dell’articolo 24d capoversi 1 e 3 LPT, sono ammessi gli ampliamenti
 
@@ -1154,8 +1155,9 @@ della pianificazione del territorio nei Cantoni.
 3 Esso dirige l’organo di coordinamento interno all’amministrazione istituito dal
 
 Consiglio federale.
-4 Esso può interporre ricorso di diritto amministrativo (art. 34 cpv. 1 LPT).
+4 Esso è autorizzato, nell’ambito della pianificazione territoriale, a presentare ricorso
 
+secondo le disposizioni generali concernenti l’organizzazione giudiziaria.5
 Art. 49
 
 Coordinazione della procedura
@@ -1163,9 +1165,9 @@ Coordinazione della procedura
 L’obbligo di coordinazione della procedura da parte dell’autorità cantonale a cui
 compete decidere sui progetti edilizi fuori della zona edificabile (art. 25 cpv. 2 LPT)
 si applica per analogia in conformità dell’articolo 4a dell’ordinanza del 4 ottobre
-19935 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
+19936 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
 l’autorizzazione di una eccezione ai divieti di divisione materiale e di frazionamento
-giusta l’articolo 60 della legge federale del 4 ottobre 19916 sul diritto fondiario
+giusta l’articolo 60 della legge federale del 4 ottobre 19917 sul diritto fondiario
 rurale o se occorre emanare una decisione d’accertamento secondo cui il fondo in
 questione non soggiace al campo d’applicazione della legge federale sul diritto
 fondiario rurale.
@@ -1173,29 +1175,31 @@ Art. 50
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 2 ottobre 19897 sulla pianificazione del territorio è abrogata.
-Art. 51
-
-Modifica del diritto vigente
-
-L’ordinanza del 4 ottobre 19938 sul diritto fondiario rurale è modificata come segue:
+L’ordinanza del 2 ottobre 19898 sulla pianificazione del territorio è abrogata.
 
 5
+
 6
 7
 8
 
+Nuovo testo giusta il n. II 57 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 RS 211.412.110
 RS 211.412.11
 [RU 1989 1985, 1996 1534]
-RS 211.412.110. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 17
 
 700.1
+Art. 51
 
 Sistemazione nazionale, regionale e locale del territorio
 
+Modifica del diritto vigente
+
+L’ordinanza del 4 ottobre 19939 sul diritto fondiario rurale è modificata come segue:
 Titolo prima dell’articolo 4a
 ...
 Art. 4a
@@ -1210,7 +1214,7 @@ Disposizioni transitorie
 
 1 Le procedure pendenti al momento dell’entrata in vigore della presente ordinanza e
 
-della modifica della LPT del 20 marzo 19989 sono giudicate secondo il nuovo
+della modifica della LPT del 20 marzo 199810 sono giudicate secondo il nuovo
 diritto.
 2 Procedure ricorsuali pendenti sono portate a termine secondo il diritto vigente nella
 
@@ -1222,7 +1226,9 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° settembre 2000
 
 9
+10
 
 18
 
+RS 211.412.110. Le modifiche qui appresso sono inserite nell’O menzionata.
 RU 2000 2042

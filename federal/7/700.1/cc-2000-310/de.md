@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Raumplanungsverordnung
 700.1
 
 (RPV)
-vom 28. Juni 2000 (Stand am 22. Dezember 2003)
+vom 28. Juni 2000 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
@@ -382,7 +382,7 @@ sungen und die nötigen Grundlagen in enger Zusammenarbeit mit dem Bundesamt.
 Sie berücksichtigt dabei die Richtplanung der Kantone.
 2 Das Bundesamt vermittelt bei räumlichen Konflikten zwischen den Bundesstellen
 
-sowie zwischen Bund und Kantonen. Es stellt zuhanden des antragstellenden Departementes fest, ob die Voraussetzungen erfüllt sind, um die Planung als Konzept oder
+sowie zwischen Bund und Kantonen. Es stellt zuhanden des antragstellenden Departements fest, ob die Voraussetzungen erfüllt sind, um die Planung als Konzept oder
 Sachplan im Sinne von Artikel 13 RPG verabschieden zu können.
 3 Die zuständige Bundesstelle und das Bundesamt stellen die für die Konzept- und
 
@@ -458,7 +458,7 @@ Verabschiedung
 
 1 Der Bundesrat verabschiedet die Konzepte und Sachpläne sowie deren Anpassun-
 
-gen auf Antrag des in der Sache zuständigen Departementes.
+gen auf Antrag des in der Sache zuständigen Departements.
 2 Er
 
 stellt in Wahrnehmung seines planerischen Ermessens insbesondere sicher,
@@ -562,7 +562,7 @@ Richtwerte des Bundes
 
 1 Das
 
-Departement legt mit Zustimmung des Eidgenössischen Volkswirtschaftsdepartementes Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für
+Departement legt mit Zustimmung des Eidgenössischen Volkswirtschaftsdepartements Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für
 deren Aufteilung auf die Kantone fest; die Verfügung wird im Bundesblatt veröffentlicht.
 
 2 Das Bundesamt für Landwirtschaft unterrichtet die Kantone über Untersuchungen
@@ -875,7 +875,7 @@ Nichtlandwirtschaftliche Nebenbetriebe (Art. 24b RPG)
 
 einen betriebsnahen nichtlandwirtschaftlichen Nebenbetrieb einzurichten, steht ausschliesslich landwirtschaftlichen Gewerben im Sinne des bundesrechtlichen Begriffs
 gemäss Artikel 7 des Bundesgesetzes vom 4. Oktober 19913 über das bäuerliche
-Bodenrecht offen. Diese müssen, um weiterbestehen zu können, auf das dadurch erzielte Zusatzeinkommen angewiesen sein. Die Gesuchstellerin oder der Gesuchsteller hat dies mit einem Betriebskonzept nachzuweisen.
+Bodenrecht offen. Diese müssen, um weiter bestehen zu können, auf das dadurch erzielte Zusatzeinkommen angewiesen sein. Die Gesuchstellerin oder der Gesuchsteller hat dies mit einem Betriebskonzept nachzuweisen.
 3
 
 SR 211.412.11
@@ -1095,41 +1095,41 @@ Aufgaben und Kompetenzen des Bundesamtes
 Bundes, für die Zusammenarbeit mit den Kantonen und für die Förderung der
 Raumplanung in den Kantonen.
 3 Es leitet das vom Bundesrat eingesetzte bundesinterne Koordinationsorgan.
-4 Es kann Verwaltungsgerichtsbeschwerde (Art. 34 Abs. 1 RPG) erheben.
+4 Es
+
+ist im Bereich der Raumplanung zur Beschwerde nach den allgemeinen
+Bestimmungen über die Bundesrechtspflege berechtigt.5
 
 Art. 49
 
 Verfahrenskoordination
 
 Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG)
-besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 19935 über das
+besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 19936 über das
 bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60 des
-Bundesgesetzes vom 4. Oktober 19916 über das bäuerliche Bodenrecht oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht
+Bundesgesetzes vom 4. Oktober 19917 über das bäuerliche Bodenrecht oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht
 dem Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht untersteht.
 Art. 50
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 2. Oktober 19897 über die Raumplanung wird aufgehoben.
+Die Verordnung vom 2. Oktober 19898 über die Raumplanung wird aufgehoben.
 Art. 51
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 4. Oktober 19938 über das bäuerliche Bodenrecht wird wie
+Die Verordnung vom 4. Oktober 19939 über das bäuerliche Bodenrecht wird wie
 folgt geändert:
-Gliederungstitel vor Art. 4a
-
-...
-Art. 4a
-...
-Gliederungstitel vor Art. 5
-Aufgehoben
 
 5
+
 6
 7
 8
+9
 
+Fassung gemäss Ziff. II 57 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 SR 211.412.110
 SR 211.412.11
 [AS 1989 1985, 1996 1534]
@@ -1141,6 +1141,12 @@ SR 211.412.110. Die hiernach aufgeführten Änd. sind eingefügt in der genannte
 
 Landes-, Regional- und Ortsplanung
 
+Gliederungstitel vor Art. 4a
+...
+Art. 4a
+...
+Gliederungstitel vor Art. 5
+Aufgehoben
 Art. 5 Sachüberschrift
 ...
 Art. 52
@@ -1149,7 +1155,7 @@ Art. 52
 
 1 Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom
 
-20. März 19989 hängig sind, werden nach neuem Recht beurteilt.
+20. März 199810 hängig sind, werden nach neuem Recht beurteilt.
 2 Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt,
 
 sofern das neue Recht für den Gesuchsteller oder die Gesuchstellerin nicht günstiger
@@ -1160,7 +1166,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2000 in Kraft.
 
-9
+10
 
 18
 
