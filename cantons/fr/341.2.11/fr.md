@@ -1,605 +1,833 @@
 ---
 jurisdiction: "FR"
 number: "341.2.11"
-title: "Reglement der Bezirksgefängnisse"
+title: "Gefängnisreglement"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/19069/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4428"
 format: "pdf"
 ---
 
 341.2.11
 Règlement
-du 4 juillet 1995
+du 12 décembre 2006
 
-des prisons de district (RPD)
+des prisons
 
 Le Conseil d’Etat du canton de Fribourg
-Vu les articles 126 à 128 et 130 de la loi du 22 novembre 1949
-d’organisation judiciaire ;
-Vu les articles 23 et 24 de la loi du 9 mai 1974 d’application du code
-pénal ;
-Sur la proposition de la Direction de la justice, de la police et des affaires
-militaires,
+Vu les articles 74 à 85, 91, 92 et 373 à 380 du code pénal suisse du
+21 décembre 1937, dans sa teneur selon les modifications du 13 décembre
+2002 et du 24 mars 2006 (ci-après : CP) ;
+Vu l’article 126 de la loi du 22 novembre 1949 d’organisation judiciaire ;
+Vu les articles 117, 118 et 247 du code du 14 novembre 1996 de procédure
+pénale (CPP) ;
+Vu l’article 15 de la loi du 6 octobre 2006 d’application du code pénal
+(LACP) ;
+Sur la proposition de la Direction de la sécurité et de la justice,
 
-Arrête :
-1. Dispositions générales
+Décrète :
+CHAPITRE PREMIER
+Dispositions générales
 Art. 1
-Objet
-1 Le présent règlement détermine :
-a) l’organisation et le fonctionnement des prisons de district ;
-b) les droits et les obligations des personnes qui y sont détenues.
-2 Sont réservées les dispositions spéciales, notamment celles du code pénal
-et celles du concordat du 22 octobre 1984 sur l’exécution des peines et
-mesures concernant les adultes et les jeunes adultes dans les cantons
-romands et du Tessin (ci-après : le concordat).
-Art. 2
-Etat des prisons
-1 L’Etat dispose de six prisons de district situées à Tafers, Bulle, Morat,
-Romont, Estavayer-le-Lac et Châtel-Saint-Denis.
-2 Dans le district de la Sarine, la Prison centrale fait office de prison de
-district. Elle est régie par un règlement particulier.
-
+Champ d’application
+1 Le présent règlement régit :
+a) l’affectation des prisons ;
+b) la gestion des prisons ;
+c) les droits et les devoirs des personnes qui sont détenues dans les
+prisons.
+2 Il fixe certaines dispositions particulières relatives aux collaborateurs et
+collaboratrices du Service des prisons.
+3 Sont réservées les dispositions spéciales, notamment celles du code
+pénal, du code pénal militaire, du code de procédure pénale, du concordat
+latin du 10 avril 2006 sur la détention pénale des adultes (ci-après : le
 1
 
-Prisons de district – R
+Prisons – R
 
 341.2.11
 
+concordat), du concordat du 24 mars 2005 sur l’exécution de la détention
+pénale des personnes mineures des cantons romands, avec leurs
+dispositions d’exécution, et du règlement concernant la détention en
+matière de droit des étrangers.
+Art. 2
+
+Affectation
+a) En général
+1 Les prisons peuvent être affectées :
+a) à la détention avant jugement (y compris la détention pour motif de
+sûreté et la détention en vue d’extradition) ;
+b) à l’exécution ferme des courtes peines privatives de liberté ;
+c) à l’exécution de peines sous forme de journées séparées et de semidétention ;
+d) à l’exécution de peines privatives de liberté sous forme de travail
+externe ou de travail et logement externes ;
+e) à la détention administrative, en application de la législation sur le
+séjour et l’établissement des étrangers ;
+f) à la détention des personnes mineures (détention avant jugement ou
+exécution de peines prononcées par la justice pénale des mineurs) ;
+g) aux arrêts militaires.
+2 La Direction de la sécurité et de la justice règle par des directives
+l’affectation de chaque prison.
 Art. 3
-Affectation des prisons
-1 En principe, les prisons de district accueillent uniquement les adultes du
-sexe masculin.
-2 Elles sont affectées :
-a) à la détention préventive (y compris notamment la détention pour motif
-de sûreté et la détention en vue d’extradition) ;
-b) à l’exécution d’arrêts et de courtes peines d’emprisonnement ;
-c) à l’exécution de peines par journées séparées et sous forme de semidétention ;
-d) à l’exécution de peines sous forme de semi-liberté.
-3 La Direction de la sécurité et de la justice règle par des directives
-l’affectation de chacune des prisons de district.
+b) Séparation des catégories de personnes détenues
+1 Les personnes qui se trouvent en détention avant jugement, les personnes
+qui exécutent une peine privative de liberté ou une mesure et les personnes
+détenues en application de la législation sur les étrangers doivent être
+séparées les unes des autres.
+2 Les personnes mineures sont séparées des adultes et les hommes sont
+séparés des femmes.
+3 Il peut être dérogé à ces règles en cas de nécessité, sauf pour ce qui
+concerne les personnes mineures.
 Art. 4
-
-Séparation des catégories de détenus
-
-1 Les détenus en détention préventive (ci-après : les détenus en préventive)
-
-sont séparés des détenus en exécution de peine.
-2 Exceptionnellement, il peut être dérogé à cette règle dans des cas de
-
-nécessité.
-Art. 5
-
-Droits et devoirs des détenus
-a) Droits
-1 Les détenus ont droit à un traitement correct et respectueux de leur
-personne.
-2 Leurs droits ne sont limités que dans la mesure exigée par le but de la
-détention et la bonne marche de la prison.
-3 Les restrictions doivent être proportionnelles au but poursuivi.
-Art. 6
-b) Devoirs
-1 Les détenus doivent observer les dispositions du présent règlement.
-2 Ils doivent se conformer aux ordres généraux ou particuliers et sont
-soumis au régime disciplinaire prévu par le présent règlement.
-3 Ils sont responsables du dommage causé à l’Etat lorsqu’ils provoquent,
-intentionnellement ou par négligence grave, des dégâts ou des mesures
-entraînant des frais. Le montant de l’indemnité due peut partiellement être
-prélevée sur le pécule ou sur le compte personnel du détenu.
-
+Gestion
+1 Le Service des prisons (ci-après : le Service) assure la gestion et le bon
+fonctionnement des prisons. Celles-ci sont décentralisées en fonction des
+besoins, conformément à la liste figurant dans l’annexe 2 au présent
+règlement.
 2
 
-Prisons de district – R
+Prisons – R
 
 341.2.11
 
-2. Organes
+2 Le fonctionnement des prisons est assuré par un surveillant-chef ou une
+
+surveillante-cheffe, chargé-e de veiller à la bonne marche de la prison, au
+maintien de la sécurité et de l’ordre ainsi qu’au traitement correct des
+personnes détenues. Le surveillant-chef ou la surveillante-cheffe dirige le
+personnel de surveillance et d’encadrement, en organise le travail et en
+assume l’instruction ; il ou elle dispose de deux remplaçants ou
+remplaçantes.
+3 Le ou la chef-fe du Service émet les directives nécessaires ; ces directives
+sont soumises à la Direction de la sécurité et de la justice pour
+approbation.
+Art. 5
+
+Personnel
+a) Généralités
+1 Outre le surveillant-chef ou la surveillante-cheffe, le personnel du
+Service comprend :
+a) les collaborateurs et collaboratrices chargés de la surveillance et de
+l’encadrement (agents ou agentes de détention) ;
+b) les collaborateurs et collaboratrices chargés de l’administration et de
+l’intendance ;
+c) l’infirmier ou l’infirmière de prison.
+2 La Direction de la sécurité et de la justice confie à un ou plusieurs
+médecins de prison la tâche de gérer le service médical des prisons, en
+collaboration avec l’infirmier ou l’infirmière de prison.
+3 L’intervention des aumôniers catholique et protestant ainsi que, le cas
+échéant, des représentants d’autres religions (cf. art. 37 à 39) fait l’objet
+d’un contrat de prestation, conformément à la législation spéciale.
+Art. 6
+b) Formation de base et formation continue
+Les collaborateurs et collaboratrices du Service doivent suivre en cours
+d’emploi la formation nécessaire à l’exercice de leur fonction.
 Art. 7
-Responsable des prisons de district
-1 Le chef de la police des districts (ci-après : le responsable des prisons de
-district) veille au bon fonctionnement des prisons.
-2 Il a sous ses ordres les chefs de district (ci-après : chefs de prison).
-3 Il prend toutes les décisions qui ne sont pas réservées à un autre organe.
-Art. 8
-Chef de prison
-1 Le chef de prison dirige la prison de son district et veille à la bonne
-marche de la prison, au maintien de la sécurité et de l’ordre ainsi qu’au
-traitement correct des détenus.
-2 Il a sous ses ordres, pour assurer le bon fonctionnement de la prison, les
-gardiens qui lui sont attribués ainsi que les gendarmes stationnés dans le
-district.
-Art. 9
-Inspecteur des prisons
-1 Le directeur de la Prison centrale assure le contrôle des conditions de
-détention dans les prisons de district.
-2 Il inspecte régulièrement ces prisons et fait rapport à la Direction de la
-sécurité et de la justice.
-3. Accueil des détenus
-Art. 10
-Communications
-L’autorité qui ordonne la mise en détention communique au chef de prison
-ses décisions et les éventuelles particularités du régime de détention
-applicables au détenu.
-Art. 11
-Formalités d’entrée
-1 Tout nouvel arrivant est inscrit dans le registre d’écrou, avec mention de
-son identité, du motif de son incarcération, de la date et de l’heure d’entrée
-ainsi que de l’autorité qui a ordonné la mise en détention.
-2 Si le nouvel arrivant est malade ou blessé ou s’il existe des doutes quant à
-son aptitude à supporter son incarcération, l’assistance d’un médecin est
-requise.
-3 Un entretien d’entrée a lieu avec le chef de prison, en principe dans les
-quarante-huit heures, sauf si le détenu est mis au bénéfice de l’exécution
+c) Assermentation
+Au terme de la période probatoire, les collaborateurs et collaboratrices du
+Service et le ou la chef-fe du Service prêtent serment ou font la promesse
+solennelle devant le conseiller d’Etat-Directeur ou la conseillère d’EtatDirectrice.
+
 3
 
-Prisons de district – R
+Prisons – R
 
 341.2.11
 
-sous forme de semi-détention, sous forme de semi-liberté ou par journées
-séparées.
-Art. 12
-Information
-1 Chaque détenu doit pouvoir consulter le présent règlement. Il en reçoit
-sur demande un exemplaire.
-2 En outre, chaque détenu reçoit une feuille de renseignements, dans la
-mesure du possible dans sa langue maternelle ou dans une langue qu’il
-connaît, indiquant ses droits et devoirs les plus importants et le
-fonctionnement de la prison.
-Art. 13
-
-Contrôle d’entrée
-
-1 A son arrivée, chaque détenu fait l’objet d’un contrôle concernant ses
-
-effets et comprenant, en règle générale, une fouille ; l’article 26 al. 2 et 3
-est applicable.
-2 Le chef de prison détermine les objets qui peuvent être emportés dans la
-cellule. Sont notamment admis les effets prévus pour les soins corporels,
-les habits de rechange, le tabac, la lecture, du matériel pour écrire,
-l’alliance, une montre, les souvenirs ainsi que des objets qui permettent
-aux détenus de s’occuper et d’organiser leurs loisirs. Sont réservées les
-directives émises par le magistrat compétent pour les détenus en
-préventive.
-3 Les médicaments en la possession du détenu lui sont retirés ; ils sont
-administrés sur ordre médical.
-4 L’argent est déposé contre quittance. Le détenu peut en disposer. Sur
-demande, il est informé de la situation de son compte.
-5 Les détenus bénéficiant d’un régime d’exécution facilitée peuvent
-conserver leur argent.
-Art. 14
-
-Inventaire
-
-1 Les effets retirés sont mentionnés dans un inventaire. L’inventaire doit
-
-être signé par le détenu qui en reçoit un double contresigné.
-2 Les effets retirés sont rendus contre quittance lors de la mise en liberté.
+Art. 8
+d) Habillement
+1 Les collaborateurs et collaboratrices du Service portent un uniforme ou
+un habit de service.
+2 Ils ne sont pas armés pour leur service.
+Art. 9
+e) Mesures de contrainte
+1 Les collaborateurs et collaboratrices chargés de la surveillance et de
+l’encadrement peuvent prendre, à l’encontre des personnes détenues, des
+mesures de contrainte, à condition que celles-ci soient exigées par les
+circonstances et qu’elles obéissent au principe de proportionnalité. Le
+surveillant-chef ou la surveillante-cheffe en est informé-e.
+2 Le ou la chef-fe du Service doit être avisé-e de toute mesure prise à
+l’encontre de tiers. Il en va de même en cas de recours à la contrainte
+physique à l’égard de personnes détenues.
+3 Le ou la chef-fe du Service détermine, par directives, le genre des
+mesures de contrainte qui peuvent être prises à l’encontre des personnes
+détenues.
+CHAPITRE 2
+Droits et devoirs généraux des personnes détenues
+Art. 10
+Droits
+1 Les personnes détenues ont droit à un traitement correct et respectueux
+de leur personne. Elles bénéficient en outre de tous les droits que leur
+confèrent le présent règlement ou d’autres dispositions légales.
+2 Chaque personne détenue a le droit de s’entretenir avec le surveillantchef ou la surveillante-cheffe ou avec le ou la chef-fe du Service.
+3 Les droits des personnes détenues ne sont limités que dans la mesure
+exigée par le but de la détention et la bonne marche de la prison.
+Art. 11
+Devoirs
+1 Les personnes détenues doivent observer les dispositions du présent
+règlement.
+2 Elles doivent se conformer aux ordres généraux ou particuliers et sont
+soumises au régime disciplinaire prévu par le présent règlement.
 
 4
 
-Prisons de district – R
+Prisons – R
 
 341.2.11
 
-4. Service intérieur et travail
-Art. 15
-Cellule
-1 En règle générale, les détenus en préventive sont placés dans une cellule
-individuelle ; les détenus en exécution de peine peuvent être placés dans
-des cellules communes.
-2 Chaque détenu est responsable de l’ordre et de la propreté dans sa cellule.
-Il est responsable des dégâts causés au mobilier et aux installations,
-conformément à l’article 6 al. 3 du présent règlement.
-Art. 16
-Habillement
-1 Les détenus portent leurs propres habits.
-2 Ceux qui ne possèdent pas de linge de corps en quantité suffisante en sont
-pourvus sur demande.
-Art. 17
-Tranquillité
-Les détenus ne doivent pas perturber le repos des autres et la tranquillité
-dans la prison.
-Art. 18
-
-Travail
-a) Détenus en exécution de peine
-1 Les détenus en exécution de peine peuvent être tenus de travailler.
-2 Ils peuvent se procurer eux-mêmes un travail dans les limites compatibles
-avec la bonne marche de la prison. Un travail peut leur être attribué s’ils ne
-font pas usage de cette possibilité.
-3 Des travaux à l’extérieur de la prison ne sont attribués à un détenu
-qu’avec son accord et pour autant qu’il n’existe pas de risque de fuite.
-Art. 19
-b) Détenus en préventive
-1 Les détenus en préventive ne sont pas astreints à travailler.
-2 Sur demande, il peuvent se procurer, avec l’autorisation du magistrat
-compétent, un travail dans les limites compatibles avec la bonne marche de
-la prison.
-Art. 20
-c) Pécule et rémunération
-1 Pour le travail qui leur a été attribué, les détenus reçoivent un pécule
-conformément aux articles 376 et suivants du code pénal. Les décisions de
+Art. 12
+Traitement des données personnelles des personnes détenues
+1 Le Service tient un dossier administratif pour chaque personne détenue,
+dans lequel sont réunis les données personnelles nécessaires à l’exécution
+des peines et le plan d’exécution de la sanction pénale. Ces données sont
+collectées, avant ou en cours de détention, notamment auprès des autorités
+judiciaires et des autorités de placement.
+2 Un dossier de santé doit en outre être tenu pour chaque personne détenue,
+conformément aux dispositions de l’article 34 du présent règlement.
+3 Le traitement des données personnelles est régi, pour le surplus, par les
+dispositions de la législation sur la protection des données.
+CHAPITRE 3
+Accueil des personnes détenues
+Art. 13
+Communications
+1 Les autorités judiciaires communiquent par écrit au Service des prisons
+leurs décisions et les éventuelles particularités du régime de détention
+applicable à la personne détenue, conformément aux dispositions de
+l’article 247 CPP.
+2 Elles peuvent exceptionnellement communiquer oralement leurs
+décisions ; celles-ci devront ensuite être confirmées par écrit.
+Art. 14
+Formalités d’entrée
+1 Toute nouvelle personne détenue est inscrite dans le registre d’écrou,
+avec mention de son identité, du motif de son incarcération, des date et
+heure d’entrée ainsi que de l’autorité qui a ordonné la mise en détention.
+2 Si la personne concernée est malade ou blessée ou s’il existe des doutes
+quant à son aptitude à supporter son incarcération, l’assistance du
+personnel de santé est requise.
+3 Un entretien d’entrée a lieu avec le surveillant-chef ou la surveillantecheffe ou avec l’une des personnes chargées de son remplacement, en
+principe dans les quarante-huit heures, sauf si la personne détenue est mise
+au bénéfice de l’exécution par journées séparées, sous la forme de semidétention, sous la forme de travail externe ou sous la forme de travail et
+logement externes.
+4 Le ou la chef-fe du Service établit un plan simplifié d’exécution de la
+sanction pénale, conformément à la réglementation concordataire.
 
 5
 
-Prisons de district – R
-
 341.2.11
 
-la Conférence romande des autorités cantonales compétentes en matière
-pénitentiaire s’appliquent par analogie.
-2 Pour les autres travaux, les détenus ont droit à l’intégralité du salaire y
-relatif.
-Art. 21
-Repas
-1 Les détenus reçoivent trois repas par jour.
-2 Ils ne peuvent pas se faire livrer des repas de l’extérieur.
-Art. 22
-Alimentation particulière
-Une nourriture particulière est servie, sur demande, notamment :
-a) aux détenus ayant besoin, sur ordonnance médicale, d’un régime
-alimentaire spécial ;
-b) aux détenus qui, selon leurs convictions religieuses, observent
-certaines règles alimentaires.
-Art. 23
-Achats privés
-Les achats à l’extérieur sont réglés par le chef de prison.
-Art. 24
-Médicaments, alcool, stupéfiants
-1 La consommation et la détention de médicaments non prescrits, de
-boissons alcooliques, de stupéfiants ainsi que d’autres substances ayant des
-effets analogues sont interdites.
-2 Les médicaments prescrits par le médecin sont administrés sous contrôle.
-Art. 25
-Hygiène
-1 Chaque détenu est tenu de respecter les règles de l’hygiène et de faire
-chaque jour sa toilette, notamment le matin au lever.
-2 Il doit utiliser au moins une fois par semaine les douches mises à sa
-disposition aux heures fixées par le chef de prison.
-Art. 26
-Contrôles, fouilles
-1 Les détenus peuvent être fouillés ainsi que leurs effets personnels et leur
-cellules.
-2 Les fouilles corporelles doivent être exécutées par une personne du même
-sexe, dans un local séparé.
+Prisons – R
+
+Art. 15
+Informations
+1 Chaque personne détenue reçoit une feuille de renseignements indiquant
+ses droits et devoirs principaux et les règles de fonctionnement internes de
+la prison. Un exemplaire du présent règlement est remis à la personne
+détenue, sur demande.
+2 Dans la mesure du possible, les personnes détenues de langue étrangère
+reçoivent la feuille de renseignements dans leur langue maternelle ou dans
+une langue qu’elles connaissent.
+Art. 16
+Contrôle d’entrée
+1 Lors de son arrivée, la personne détenue est fouillée, et ses effets sont
+contrôlés. L’article 29 al. 2 et 3 s’applique à la fouille.
+2 Le ou la chef-fe du Service détermine par directives les objets qui
+peuvent être emportés dans la cellule. Sont réservées les directives émises
+par le magistrat ou la magistrate compétent-e pour les personnes en
+détention avant jugement.
+3 Les médicaments en possession de la personne détenue sont retirés et
+administrés seulement sur ordre médical.
+4 L’argent est déposé contre quittance. La personne détenue peut disposer
+de son argent pour ses dépenses justifiées. Sur demande, elle est informée
+de la situation de son compte.
+5 Les personnes détenues bénéficiant d’un régime d’exécution facilitée
+peuvent conserver leur argent.
+Art. 17
+
+Inventaire
+
+1 Les effets retirés sont mentionnés dans un inventaire. L’inventaire ainsi
+
+que ses modifications ultérieures doivent être signés par la personne
+détenue ou par une personne autorisée par celle-ci.
+2 Les effets retirés sont rendus contre quittance lors de la mise en liberté.
+Sont réservés les objets qui peuvent faire l’objet d’un séquestre,
+notamment en vertu de la législation sur les armes et les munitions.
 
 6
 
-Prisons de district – R
+Prisons – R
 
 341.2.11
 
-3 Les détenus peuvent être astreints à une fouille intime si l’on soupçonne
+CHAPITRE 4
+Service intérieur et travail
+Art. 18
+Cellule
+1 En règle générale, les personnes qui se trouvent en détention avant
+jugement disposent d’une cellule individuelle. Les personnes détenues en
+exécution de peine peuvent être placées dans des cellules communes.
+2 Chaque personne détenue est responsable de l’ordre et de la propreté
+dans sa cellule. Elle est responsable des dégâts causés au mobilier et aux
+installations.
+Art. 19
+Habillement
+1 Les personnes détenues portent leurs propres habits ; les règles de
+l’hygiène doivent être respectées.
+2 Celles qui ne possèdent pas de linge de corps en quantité suffisante
+doivent pouvoir en obtenir.
+Art. 20
+Tranquillité
+Les personnes détenues ne doivent pas perturber le repos des autres et la
+tranquillité dans la prison.
+Art. 21
 
-que des objets ou des substances non autorisés ont été introduits dans la
-prison. Cette fouille doit être exécutée par un médecin ou par du personnel
-médical.
-4 Le chef de prison peut ordonner une analyse d’urine ou un test de
-l’haleine en cas de soupçon de consommation de drogues ou d’alcool.
-Art. 27
+Travail
+a) Personnes en exécution de peine
+1 Les personnes détenues en exécution de peine sont en principe tenues de
+travailler.
+2 Elles peuvent se procurer elles-mêmes un travail adéquat à l’intérieur de
+la prison, dans les limites compatibles avec la bonne marche de la prison.
+Un travail peut leur être imposé si elles ne font pas usage de cette
+possibilité.
+3 Les dispositions régissant la semi-détention, le travail externe ainsi que le
+travail et le logement externes au sens du code pénal sont réservées.
 
-Mesures spéciales de sécurité
-
-1 Des mesures spéciales de sécurité peuvent être prises à l’encontre de
-
-détenus qui présentent un risque élevé d’évasion ou que l’on soupçonne de
-vouloir commettre des lésions corporelles, se blesser intentionnellement ou
-endommager des objets.
-2 Sont notamment considérés comme mesures de sécurité spéciales :
-a) le retrait d’objets utilitaires et d’objets faisant partie des installations ;
-b) le transfert dans une autre cellule ou dans une autre prison.
-3 Les mesures sont appliquées aussi longtemps qu’il est nécessaire.
-5. Santé.
-Art. 28
-Promenade
-1 Les détenus qui n’exercent pas d’activité professionnelle à l’extérieur de
-la prison ont la possibilité d’effectuer chaque jour une promenade d’au
-moins une heure dans la mesure où la configuration des lieux le permet.
-2 La séparation des différentes catégories de détenus (art. 4) est également
-applicable aux promenades.
-3 Les détenus présentant un risque d’évasion font leur promenade
-individuellement.
-Art. 29
-
-Service médical
-a) En général
-1 Les détenus malades ou blessés ont droit à une assistance médicale.
-2 Le médecin de prison (ci-après : le médecin) intervient sur demande du
-détenu ; si les circonstances l’exigent, le médecin est appelé d’office.
-3 Les détenus qui désirent une consultation médicale s’annoncent au
-personnel de service qui contacte le médecin. Dans les cas urgents, le
-médecin et le chef de prison sont avisés immédiatement.
-
+Art. 22
+b) Personnes en détention avant jugement
+1 Les personnes en détention avant jugement ne sont pas astreintes à
+travailler.
+2 Sur demande, elles peuvent se procurer un travail adéquat à l’intérieur de
+l’établissement, dans les limites compatibles avec la bonne marche de la
+prison, avec l’autorisation du magistrat ou de la magistrate compétent-e.
 7
 
-Prisons de district – R
-
 341.2.11
 
-Art. 30
-b) Cas particuliers
-1 Le médecin peut faire appel à des spécialistes.
-2 Les détenus qui doivent être hospitalisés en raison de souffrances
-physiques ou psychiques sont transférés sur ordre du médecin et avec
-l’accord de l’autorité compétente dans un établissement hospitalier. En cas
-d’urgence, le chef de prison peut ordonner lui-même l’hospitalisation.
-L’autorité qui a ordonné la détention est informée.
-3 Des soins dentaires ne sont dispensés qu’en cas d’urgence.
-Art. 31
-c) Frais
-1 Les frais médicaux et pharmaceutiques sont supportés par l’Etat lorsque
-les moyens personnels du détenu ne permettent pas de les couvrir ou
-lorsque aucune assurance ni aucune institution ne les prend en charge.
-2 Sont réservées les dispositions spéciales du concordat relatives à la prise
-en charge des frais lors de l’exécution de peines.
-6. Assistance sociale et spirituelle
-Art. 32
+Prisons – R
 
-Assistance sociale
-a) Service de probation
-1 Le Service de probation est chargé du service social des prisons.
-2 Il a notamment pour tâches d’aider les détenus à résoudre les problèmes
-relatifs à leur situation personnelle, matérielle et familiale ainsi que de
-régler les relations des détenus avec les autorités et avec les tiers, en
-particulier avec l’employeur.
-Art. 33
+Art. 23
+c) Rémunération
+1 Pour leur travail, les personnes détenues reçoivent une rémunération,
+conformément à l’article 83 du code pénal. La réglementation du concordat
+s’applique pour le surplus.
+2 Le ou la chef-fe du Service est autorisé-e à prélever sur le compte de la
+personne détenue les montants nécessaires à la réparation du préjudice
+causé intentionnellement ou par négligence.
+Art. 24
 
-b) Autres institutions et personnes
+Repas
 
-1 Avec l’autorisation de l’autorité qui a ordonné la détention, les tuteurs et
+1 Les personnes détenues reçoivent trois repas par jour.
+2
 
-les collaborateurs des services sociaux peuvent rendre visite aux détenus
-en dehors des heures de visites.
-2 En outre, l’arrêté fixant le statut des visiteurs des détenus est réservé.
-Art. 34
+Le cuisinier ou la cuisinière établit chaque semaine une planification
+équilibrée des menus. Les modifications éventuelles doivent être notées sur
+le plan. Sont réservées les prisons qui se procurent les repas à l’extérieur.
+3 Il est interdit aux personnes détenues de se faire livrer des repas ou des
+boissons de l’extérieur.
+Art. 25
+Alimentation particulière
+Une nourriture particulière est servie, sur demande, notamment :
+a) aux personnes détenues ayant besoin, sur ordonnance médicale, d’un
+régime alimentaire spécial ;
+b) aux personnes détenues qui, selon leurs convictions religieuses,
+observent certaines règles alimentaires.
+Art. 26
+Achats privés
+L’approvisionnement au kiosque de la prison et les achats à l’extérieur
+sont réglés par des directives du ou de la chef-fe du Service.
+Art. 27
+Médicaments, alcool, drogues
+La consommation et la détention de médicaments non prescrits, de
+boissons alcooliques, de drogues ainsi que d’autres substances ayant des
+effets analogues sont interdites.
+2 Les médicaments prescrits par le médecin sont administrés sous contrôle.
+1
 
-Assistance spirituelle
-a) Aumônier
-1 La Direction de la sécurité et de la justice désigne pour chaque prison de
-district un ou plusieurs aumôniers.
-2 Chaque détenu peut faire appel à l’aide d’un aumônier ainsi désigné.
-
+Art. 28
+Hygiène
+1 Chaque personne détenue est tenue de respecter les règles de l’hygiène et
+de faire chaque jour sa toilette, notamment le matin au lever.
+2 Elle doit utiliser au moins une fois par semaine les douches mises à sa
+disposition aux heures fixées.
 8
 
-Prisons de district – R
-
 341.2.11
 
-3 L’aumônier
+Prisons – R
 
-peut rendre visite aux détenus en dehors des heures de
-visites ; il peut s’entretenir avec les détenus sans être surveillé.
-Art. 35
-b) Autres personnes
-Les membres d’une confession pour laquelle aucun aumônier n’est désigné
-peuvent recevoir un représentant de leur religion dans le cadre de la
-réglementation des visites.
-Art. 36
-c) Restrictions
-Les visites des aumôniers et des personnes visées à l’article 35 peuvent
-être limitées ou suspendues pour des raisons de sécurité. Pour les détenus
-en préventive, les restrictions imposées par le magistrat compétent sont en
-outre réservées.
-7. Loisirs
-Art. 37
-Loisirs en commun
-Les détenus en exécution de peine peuvent, dans la mesure où la
-configuration des locaux le permet, passer leur temps libre ensemble.
-Toutefois, ils peuvent être consignés en cellule si des raisons de sécurité le
-commandent.
-Art. 38
-Lecture
-1 Les détenus peuvent emprunter des ouvrages à la bibliothèque de la
-prison.
-2 Ils peuvent, à leurs frais, commander des livres et s’abonner à des
-journaux ou à des revues.
-Art. 39
+Art. 29
+Contrôles, fouilles
+1 Les personnes détenues, leurs effets personnels et leurs cellules peuvent
+être fouillés dans les cas prévus par l’article 85 CP.
+2 Les fouilles corporelles doivent être exécutées par une personne du même
+sexe, dans un local séparé.
+3 Les personnes détenues peuvent être astreintes à une fouille intime, si
+l’on soupçonne que des objets ou des substances non autorisés ont été
+introduits dans l’établissement. Cette fouille doit être exécutée par un
+médecin de prison ou par l’infirmier ou l’infirmière de prison, selon les
+modalités fixées par le service médical.
+4 Une analyse d’urine ou de l’haleine peut être ordonnée par le ou la
+chef-fe du Service, par le surveillant-chef ou la surveillante-cheffe ou par
+l’une des personnes chargées de les remplacer en cas de soupçon de
+consommation de drogues ou d’alcool.
+Art. 30
+Mesures de sécurité spéciales
+1 Des mesures de sécurité spéciales peuvent être prises à l’encontre des
+personnes détenues qui présentent un risque élevé d’évasion ou que l’on
+soupçonne de vouloir faire usage de violence, se blesser intentionnellement
+ou endommager des objets.
+2 Sont notamment considérés comme mesures de sécurité spéciales :
+a) le retrait d’objets utilitaires et d’objets faisant partie des installations ;
+b) le transfert dans une cellule aménagée à cet effet (cellule de sécurité) ;
+c) le changement périodique de cellule ;
+d) le transfert dans une autre prison.
+3 Les mesures sont prononcées par le ou la chef-fe du Service, par le
+surveillant-chef ou la surveillante-cheffe ou par l’une des personnes
+chargées de les remplacer. Elles sont appliquées aussi longtemps qu’elles
+s’avèrent nécessaires.
+CHAPITRE 5
+Service médical
+Art. 31
 
-Appareils et instruments
-réglés de cas en cas la détention et l’utilisation d’appareils et
-d’instruments tels que :
-a) micro-ordinateurs, machines à écrire, appareils de photo ou caméras
-vidéo ;
-b) radios, télévisions, tourne-disques, lecteurs de cassettes ou de disques
-compacts ;
-c) instruments de musique.
-2 L’utilisation d’un enregistreur est soumise à autorisation.
-1 Sont
+En général
+
+1 Les personnes détenues malades ou blessées ont droit à une assistance
+
+médicale adaptée aux circonstances.
 
 9
 
-Prisons de district – R
+Prisons – R
 
 341.2.11
 
+2 Le médecin de prison intervient à la demande de la personne détenue ou
+
+des collaborateurs ou collaboratrices du Service ; si les circonstances
+l’exigent, le médecin est appelé d’office.
+3 Les personnes détenues qui désirent une consultation médicale
+s’annoncent au personnel de service qui en informe l’infirmier ou
+l’infirmière de prison. Dans les cas d’urgence, le médecin et le ou la
+chef-fe du Service sont informés immédiatement.
+4 L’article 14 al. 2 est réservé.
+Art. 32
+Cas particuliers
+1 Le médecin de prison peut faire appel à des spécialistes.
+2 Les personnes détenues qui doivent être hospitalisées en raison de
+souffrances physiques ou psychiques sont transférées sur ordre du médecin
+de prison dans un établissement hospitalier. En cas d’urgence, le ou la
+chef-fe du Service peut ordonner l’hospitalisation. L’autorité qui a ordonné
+la détention sera informée sans délai.
+3 Des soins dentaires ne sont dispensés qu’en cas d’urgence.
+Art. 33
+Frais
+1 Les frais médicaux et pharmaceutiques sont supportés par l’Etat lorsque
+les moyens personnels de la personne détenue ne permettent pas de les
+couvrir ou lorsqu’aucune autre prise en charge n’est possible.
+2 Dans les cas de semi-détention, de travail externe ou de travail et
+logement externes, il n’y a aucune prise en charge, la législation sur les
+assurances sociales étant applicable.
+3 Les dispositions concordataires concernant la prise en charge des frais
+lors de l’exécution de peines s’appliquent par analogie.
+Art. 34
+Dossier de santé
+1 Les données concernant la santé de chaque personne détenue doivent être
+contenues dans un dossier géré par l’infirmier ou l’infirmière de prison, en
+collaboration avec tous les professionnels de la santé concernés.
+2 Pendant la détention, la communication de données sur la santé à la
+personne détenue ou à des tiers ne peut être faite que par l’intermédiaire
+d’un médecin de prison.
+3 En cas de transfert d’une personne détenue dans un autre établissement
+de détention, le nouveau médecin traitant peut demander au médecin ou à
+l’infirmier ou l’infirmière de prison des informations sur la santé de la
+personne détenue, dans la mesure où cela est nécessaire pour sa prise en
+10
+
+Prisons – R
+
+341.2.11
+
+charge médicale. Avec l’accord de la personne détenue, l’ensemble du
+dossier de santé peut être transmis au nouveau médecin traitant.
+CHAPITRE 6
+Encadrement social et spirituel
+Art. 35
+
+Encadrement social
+a) Service de probation
+1 Le Service de probation est chargé du service social pour les personnes
+détenues adultes dans les prisons.
+2 Il a notamment pour tâches d’aider les personnes détenues à résoudre les
+problèmes relatifs à leur situation matérielle et familiale ainsi que de régler
+les relations des personnes détenues avec les autorités et avec les tiers, en
+particulier avec l’employeur.
+Art. 36
+b) Autres institutions et personnes
+1 Le Service de l’enfance et de la jeunesse prend en charge les personnes
+détenues mineures, en tenant compte des besoins particuliers de cette
+catégorie de personnes détenues.
+2 Avec l’autorisation de l’autorité qui a ordonné la détention, les tuteurs ou
+tutrices généraux et les collaborateurs et collaboratrices des services
+sociaux peuvent rendre visite aux personnes détenues en dehors des heures
+des visites.
+3 L’arrêté du 18 novembre 1986 fixant le statut des visiteurs des détenus
+s’applique en outre aux visiteurs bénévoles.
+Art. 37
+
+Encadrement spirituel
+a) Aumônerie
+1 Les personnes détenues peuvent demander à voir un aumônier de prison
+ou, lorsqu’elles appartiennent à une confession non représentée par un
+aumônier de prison, un représentant reconnu de leur religion.
+2 Les aumôniers de prison et les représentants religieux peuvent rendre
+visite aux personnes détenues en dehors des heures officielles des visites ;
+ils peuvent s’entretenir avec les personnes détenues sans être surveillés.
+Art. 38
+b) Services religieux
+Les personnes détenues peuvent assister aux services religieux célébrés ou
+diffusés dans la prison.
+
+11
+
+341.2.11
+
+Prisons – R
+
+Art. 39
+c) Restrictions
+Les visites des aumôniers et des représentants religieux et le droit
+d’assister aux services religieux peuvent être limités ou suspendus pour des
+raisons de sécurité et d’ordre. Pour les personnes en détention avant
+jugement, sont en outre réservées les restrictions imposées par le magistrat
+ou la magistrate compétent-e.
+CHAPITRE 7
+Loisirs, activités
 Art. 40
+Promenade
+1 Les personnes détenues qui ne poursuivent pas d’activité professionnelle
+à l’extérieur de la prison ont la possibilité d’effectuer chaque jour une
+sortie d’au moins une heure. Dans la mesure où la configuration des lieux
+le permet, cette sortie se fait en plein air.
+2 La séparation des différentes catégories de personnes détenues (art. 3) est
+également applicable aux sorties en plein air.
+3 Les personnes détenues qui présentent un risque d’évasion font leur
+promenade individuellement.
+Art. 41
+Loisirs en commun
+1 Les personnes détenues en exécution de peine peuvent, dans la mesure où
+la configuration des lieux le permet, passer leur temps libre ensemble.
+2 Toutefois, pour des raisons de sécurité, les personnes détenues peuvent
+être consignées en cellule.
+Art. 42
+
+Lecture
+
+1 Les personnes détenues peuvent emprunter des ouvrages à la bibliothèque
+
+de la prison.
+
+2 Elles peuvent, à leurs frais, commander des livres et s’abonner à des
+
+journaux ou à des revues.
+
+Art. 43
+Appareils et instruments
+1 Sont réglées, de cas en cas ou par directive, la détention et l’utilisation
+d’appareils et d’instruments tels que :
+a) ordinateurs portables, machines à écrire, appareils de photos ou
+caméras vidéo ;
+b) radios, télévisions, lecteurs de disques compacts, etc. ;
+12
+
+341.2.11
+
+Prisons – R
+
+c) instruments de musique.
+2 L’utilisation d’un enregistreur est soumise à autorisation.
+3 L’article 53 al. 2 est réservé.
+Art. 44
 Travaux d’agrément
-1 Les détenus peuvent, à leurs frais, exécuter des travaux artistiques, du
-bricolage ou d’autres travaux d’agrément dans leur cellule ou dans des
-locaux prévus à cet effet.
+1 Les personnes détenues peuvent, à leurs frais, exécuter des travaux
+artistiques, du bricolage ou d’autres travaux d’agrément dans leur cellule
+ou dans des locaux prévus à cet effet.
 2 Les outils et les matériaux qui peuvent être utilisés sont déterminés de cas
 en cas.
-Art. 41
+Art. 45
 Cours par correspondance
-Les détenus peuvent, à leurs frais, suivre des cours par correspondance.
-Art. 42
+1 Les personnes détenues peuvent, à leurs frais, suivre des cours par
+correspondance.
+2 La réglementation concordataire s’applique pour le surplus.
+Art. 46
 Autorisations et restrictions
-1 Pour les détenus en préventive, la pratique des loisirs prévus aux articles
-37 à 41 est soumise à l’autorisation du magistrat compétent.
+1 Pour les personnes en détention avant jugement, la pratique des loisirs
+prévus aux articles 41 à 45 est soumise à l’autorisation du magistrat ou de
+la magistrate compétent-e.
 2 Les loisirs peuvent être restreints ou supprimés pour des raisons d’ordre
-ou de sécurité.
-8. Relations avec l’extérieur
-Art. 43
+et de sécurité ou à titre de sanctions disciplinaires.
+CHAPITRE 8
+Relations avec l’extérieur
+Art. 47
 
 Principes
 
-1 Les détenus peuvent, dans les limites du présent règlement, recevoir des
+1 Les personnes détenues peuvent, dans les limites du présent règlement,
 
-visites dans les locaux prévus à cet effet, envoyer et recevoir des lettres ou
-des paquets et utiliser le téléphone.
-2 Pour les détenus en préventive, les relations avec l’extérieur sont
-soumises à l’autorisation du magistrat compétent.
-Art. 44
-
+recevoir des visites dans les locaux prévus à cet effet, envoyer et recevoir
+des lettres ou des paquets et utiliser le téléphone.
+2 Pour les personnes en détention avant jugement, les relations avec
+l’extérieur sont soumises à l’autorisation du magistrat ou de la magistrate
+compétent-e.
+Art. 48
 Restrictions
-
 1 Les visites, la réception et l’envoi de lettres et de paquets ainsi que les
-
 communications téléphoniques sont contrôlés. Si les circonstances le
-permettent, le chef de prison peut renoncer à effectuer de tels contrôles. La
-surveillance secrète des visites n’est pas autorisée.
-2 Les visites et les autres contacts avec l’extérieur peuvent être restreints ou
-supprimés pour des raisons d’ordre ou de sécurité. Si un colis n’est pas
-distribué, l’expéditeur est informé que celui-ci est à sa disposition.
-3 En présence d’une volumineuse correspondance dans une langue autre
-que le français ou l’allemand, le chef de prison peut exiger du détenu le
-paiement de l’avance des frais de traduction. En cas de non-paiement, la
-correspondance est retournée à son expéditeur.
-
-10
-
-Prisons de district – R
+13
 
 341.2.11
 
-Art. 45
-Autorités et défenseurs
+Prisons – R
+
+permettent, le ou la chef-fe du Service peut renoncer à effectuer de tels
+contrôles. La surveillance secrète des visites n’est pas autorisée.
+2 Les visites et les autres contacts avec l’extérieur peuvent être restreints
+ou supprimés pour des raisons d’ordre ou de sécurité. Si un colis n’est pas
+distribué, l’expéditeur ou l’expéditrice est informé-e que celui-ci est à sa
+disposition.
+3 En présence d’une volumineuse correspondance dans une langue autre
+que le français ou l’allemand, le ou la chef-fe du Service peut exiger de la
+personne détenue le paiement à l’avance des frais de traduction. En cas de
+non-paiement, la correspondance est renvoyée à son expéditeur ou à son
+expéditrice.
+Art. 49
+Autorités et défenseur-e-s
 1 La correspondance et les communications téléphoniques avec les
-autorités et les défenseurs ne sont pas contrôlées.
-2 Les autres relations avec les autorités et les défenseurs ne peuvent être
+autorités et les défenseur-e-s ne sont pas contrôlées.
+2 Les autres relations avec les autorités et les défenseur-e-s ne peuvent être
 restreintes que pour de justes motifs.
-Art. 46
+Art. 50
 
 Visites
-a) Principe
-Les détenus peuvent recevoir des visites chaque semaine pendant une
-heure. L’horaire est déterminé par le chef de prison.
-Art. 47
+a) Principes
+1 Les personnes détenues peuvent recevoir des visites chaque week-end,
+pendant une heure. L’horaire est déterminé par voie de directives.
+2 Pour des motifs particuliers, des visites en dehors des heures ordinaires
+peuvent être autorisées.
+3 Les personnes qui ont été détenues dans la prison ne sont en principe pas
+autorisées à venir en visite pendant les deux ans suivant leur départ de la
+prison.
+Art. 51
+
 b) Modalités
-1 En règle générale, le nombre de visiteurs, par détenu, ne doit pas dépasser
-deux personnes.
-2 Les visiteurs doivent se conformer aux instructions du personnel de la
-prison ; sur demande, ils doivent justifier de leur identité et indiquer le
-motif de leur visite.
+
+1 En règle générale, le nombre de visiteurs ou visiteuses, par personne
+
+détenue, ne doit pas dépasser deux personnes.
+Les visiteurs ou visiteuses doivent se conformer aux instructions du
+personnel de la prison ; sur demande, ils doivent justifier de leur identité et
+indiquer le motif de leur visite.
 3 La remise d’objets lors des visites ne peut se faire qu’avec l’autorisation
 du personnel de la prison.
 4 Pour des raisons de sécurité, la visite peut être soumise à la condition que
-le visiteur accepte de se laisser fouiller.
-Art. 48
-Paquets
-Les objets contenus dans les paquets ne sont remis au détenu que dans la
-mesure où leur possession est autorisée.
-Art. 49
-Téléphone
-L’utilisation du téléphone est réglée par le chef de prison. Seuls les appels
-téléphoniques urgents sont transmis aux détenus.
-Art. 50
-Argent
-1 Les visiteurs peuvent remettre au personnel de l’argent liquide pour les
-détenus. L’argent est remis contre quittance.
-2 La gestion de cet argent est régie par l’article 13 al. 4 et 5.
-Art. 51
-Exercice des droits civiques
-Les détenus peuvent exercer leur droit de vote par correspondance selon la
-législation en la matière.
-11
+le visiteur ou la visiteuse accepte de se laisser fouiller.
+2
 
-Prisons de district – R
+14
+
+Prisons – R
 
 341.2.11
 
 Art. 52
-Congés
-Les congés sont réglés par la législation spéciale.
-9. Dispositions disciplinaires
+Paquets
+Les objets contenus dans les paquets ne sont remis à la personne détenue
+que dans la mesure où leur possession est autorisée.
 Art. 53
+Téléphone
+1 L’utilisation du téléphone est réglée par le ou la chef-fe du Service. Seuls
+les appels téléphoniques urgents sont transmis aux personnes détenues.
+2 L’usage de téléphones mobiles est interdit.
+Art. 54
+Argent
+1 Les visiteurs ou visiteuses sont autorisés à donner de l’argent liquide aux
+personnes détenues. L’argent est remis au personnel contre quittance.
+2 La gestion de cet argent est régie par l’article 16 al. 4 et 5.
+Art. 55
+Exercice des droits civiques
+1 Les personnes détenues qui entendent exercer leur droit de vote par
+correspondance se procurent, par leurs propres soins, les documents
+nécessaires.
+2 Le vote par correspondance n’est soumis à aucun contrôle.
+Art. 56
+Autorisations de sortie
+Les autorisations de sortie sont réglées par les dispositions concordataires.
+CHAPITRE 9
+Dispositions disciplinaires
+Art. 57
 Infractions
-1 Tout détenu qui contrevient aux dispositions du présent règlement ou aux
-instructions du chef de prison, qui désobéit aux ordres du personnel ou qui
-entrave le bon fonctionnement de la prison est passible d’une sanction
-disciplinaire. La complicité et l’instigation sont également punissables.
-2 Peuvent notamment entraîner une sanction :
+1 Toute personne détenue qui contrevient de manière fautive au présent
+règlement ou aux directives et instructions y relatives, qui désobéit aux
+ordres du personnel ou qui entrave le bon fonctionnement de la prison est
+passible d’une sanction disciplinaire. La complicité et l’instigation sont
+également punissables.
+2 Sont notamment considérés comme fautes disciplinaires :
 a) l’évasion et la tentative d’évasion ;
 b) la consommation et la détention de drogues, d’alcool et d’autres
 substances ayant des effets analogues ;
-c) l’acquisition et la détention d’armes ou d’objets dangereux ;
-d) la perturbation du déroulement du travail et, lorsque le détenu est
-astreint au travail, le refus de travailler ;
-e) le non-respect des conditions d’un congé ;
-f) les contacts interdits avec des personnes extérieures à la prison ou avec
-d’autres détenus ;
-g) tout acte qui constitue une infraction pénale.
-Art. 54
-Sanctions disciplinaires
-1 Les sanctions disciplinaires sont :
-a) le blâme ;
-b) l’imposition de restrictions pour une durée de trente jours au plus ;
-c) les arrêts en cellule forte jusqu’à quinze jours.
-2 Peuvent être infligées comme restrictions l’interdiction d’effectuer des
-achats, l’interdiction ou la diminution des relations avec l’extérieur, à
-l’exception de celles avec les autorités et les défenseurs, ainsi que la
-privation de travail, de loisirs et de tabac. Les restrictions doivent être
-proportionnées à la gravité de l’infraction.
-3 Aucune restriction ne peut être apportée à l’assistance médicale, sociale
-et spirituelle, à la correspondance ainsi que, dès le troisième jour, à la
-promenade.
-4 Les sanctions disciplinaires peuvent être cumulées.
-12
+c) l’acquisition et la détention d’armes et d’objets dangereux ;
+15
 
-Prisons de district – R
+Prisons – R
 
 341.2.11
 
-5 La responsabilité civile et pénale est réservée.
-
-Art. 55
-Compétence et procédure
-1 Les sanctions disciplinaires sont prononcées par le responsable des
-prisons de district. Toutefois, les arrêts en cellule forte d’une durée de huit
-jours et plus sont prononcés par la Direction de la sécurité et de la justice.
-2 Les sanctions disciplinaires sont prises après audition du détenu. Le
-blâme et les arrêts en cellule forte sont notifiés par écrit ; les restrictions
-prévues à l’article 54 al. 1 let. b sont communiquées oralement.
-3 L’autorité qui a ordonné la mise en détention est avisée des sanctions
-prononcées.
-10. Protection juridique
-Art. 56
-Entretien avec le chef de prison
-Le détenu a le droit de s’entretenir avec le chef de prison. L’entretien
-sollicité, oralement ou par écrit, doit avoir lieu dans un bref délai.
-Art. 57
-Plaintes
-1 Le détenu a le droit de formuler des plaintes contre le personnel et contre
-le chef de prison. La plainte doit être déposée dans les dix jours qui suivent
-le comportement incriminé.
-2 Les plaintes sont adressées au responsable des prisons de district,
-oralement ou par écrit ; la plainte orale est consignée dans un procèsverbal, signé par le détenu.
+d) la perturbation du déroulement du travail et, lorsque la personne
+détenue est astreinte au travail, le refus de travailler ;
+e) le non-respect des conditions d’un congé ;
+f) les contacts interdits avec des personnes extérieures à la prison ou avec
+d’autres personnes détenues ;
+g) tout acte qui constitue une infraction pénale.
+3 La responsabilité civile et pénale est réservée.
 Art. 58
-Recours
-1 Les décisions du responsable des prisons de district peuvent faire l’objet
-d’un recours auprès de la Direction de la sécurité et de la justice.
-2 Le recours n’a pas d’effet suspensif, sauf décision contraire du
-responsable des prisons de district ou de la Direction de la sécurité et de la
+Sanctions disciplinaires
+1 Les sanctions disciplinaires sont :
+a) l’avertissement sous forme écrite ;
+b) l’imposition de restrictions, proportionnelles aux infractions, pour une
+durée de trente jours au plus ;
+c) l’amende jusqu’à 1000 francs ;
+d) les arrêts en cellule forte jusqu’à quinze jours.
+2 Peut être infligée comme restrictions notamment la suppression
+temporaire, complète ou partielle, de la possibilité de disposer de
+ressources financières, des activités de loisirs et des relations avec le
+monde extérieur. Ces restrictions peuvent être prononcées contre une
+personne détenue subissant des arrêts en cellule forte.
+3 Aucune restriction ne peut être apportée à l’assistance médicale, sociale
+et spirituelle, à la correspondance ainsi qu’à la promenade en plein air. Les
+personnes détenues subissant des arrêts en cellule forte ne peuvent
+cependant bénéficier de la promenade qu’après le troisième jour.
+4 Les sanctions disciplinaires peuvent être cumulées.
+Art. 59
+Compétence
+1 Les sanctions disciplinaires sont prononcées par le ou la chef-fe du
+Service ou par le surveillant-chef ou la surveillante-cheffe. Toutefois, les
+arrêts en cellule forte d’une durée de dix jours et plus sont prononcées par
+la Direction de la sécurité et de la justice.
+2 L’autorité qui a prononcé la mise en détention est avisée des sanctions
+prononcées.
+Art. 60
+Procédure
+1 Les sanctions disciplinaires sont prononcées après audition de la
+personne détenue. Les sanctions d’arrêts en cellule forte sont notifiées par
+16
+
+Prisons – R
+
+341.2.11
+
+écrit. Les autres sanctions disciplinaires sont notifiées verbalement ; elles
+sont confirmées par écrit si la personne concernée le demande dans les
+cinq jours.
+2 Le surveillant-chef ou la surveillante-cheffe, ou les personnes chargées
+de son remplacement, est compétent-e pour prendre, avant ou pendant
+l’enquête, toutes les mesures de sûreté nécessaires afin de garantir le bon
+déroulement de l’enquête (consignement de la personne détenue en cellule,
+mesures de contrainte, …) ; il ou elle en avise au plus tôt le ou la chef-fe
+du Service.
+3 Le service médical de la prison est informé lorsqu’une personne détenue
+subit des arrêts en cellule forte.
+4 La procédure est régie, pour le surplus, par le code de procédure et de
+juridiction administrative.
+CHAPITRE 10
+Protection juridique
+Art. 61
+Plaintes
+1 Chaque personne détenue a le droit de formuler des plaintes contre le ou
+la chef-fe et le personnel du Service. La plainte doit être déposée dans les
+dix jours qui suivent le comportement incriminé.
+2 Les plaintes sont adressées au ou à la chef-fe du Service oralement ou par
+écrit ; la plainte orale est consignée dans un procès-verbal, signé par la
+personne détenue.
+3 Les plaintes contre le ou la chef-fe du Service sont déposées sous pli
+fermé auprès de celui-ci, à l’attention de la Direction de la sécurité et de la
 justice.
+4 La plainte fait l’objet d’une décision.
+Art. 62
+Recours
+1 Les décisions du ou de la chef-fe du Service peuvent faire l’objet d’un
+recours auprès de la Direction de la sécurité et de la justice.
+2 Le recours n’a pas d’effet suspensif, sauf décision contraire du ou de la
+chef-fe du Service ou de l’autorité de recours.
 3 Pour le surplus, le code de procédure et de juridiction administrative est
 applicable.
 
-13
+17
 
-Prisons de district – R
+Prisons – R
 
 341.2.11
 
-11. Dispositions finales
-Art. 59
-Abrogation
-L’arrêté du 17 janvier 1881 sur les geôles (RSF 341.2.11) est abrogé.
-Art. 60
-Entrée en vigueur
-1 Le présent règlement entre en vigueur le 1er août 1995.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
+CHAPITRE 11
+Dispositions finales
+Art. 63
+Droit transitoire
+Jusqu’à l’entrée en vigueur des dispositions du concordat latin du 10 avril
+2006 sur la détention pénale des adultes et de ses dispositions d’exécution,
+les recommandations édictées le 27 octobre 2006 par la Conférence
+romande des autorités cantonales compétentes en matière pénitentiaire
+s’appliquent.
+Art. 64
+Abrogations
+Sont abrogés :
+a) le règlement du 4 juillet 1995 des prisons de district (RPD) (RSF
+341.2.11) ;
+b) le règlement du 6 juillet 1993 de la Prison centrale (RSF 341.2.21).
+Art. 65
+Modifications
+Les textes suivants sont modifiés selon les dispositions figurant dans
+l’annexe 1, qui fait partie intégrante du présent règlement :
+1. le règlement du 8 avril 1997 concernant la détention en matière de droit
+des étrangers (RSF 114.22.13) ;
+2. le règlement du 17 décembre 2002 du personnel de l’Etat (RPers) (RSF
+122.70.11) ;
+3. l’arrêté du 19 novembre 1990 concernant la classification des fonctions
+du personnel de l’Etat (RSF 122.72.21) ;
+4. l’arrêté du 30 novembre 1993 fixant les éléments du salaire
+déterminant AVS qui ne font pas partie du salaire coordonné de la
+Caisse de prévoyance du personnel de l’Etat (RSF 122.73.22) ;
+5. le règlement du 10 décembre 1973 concernant le Service de probation
+(RSF 340.42) ;
+6. l’arrêté du 18 novembre 1986 fixant le statut des visiteurs des détenus
+(RSF 340.43) ;
+7. l’arrêté du 11 décembre 2001 fixant le prix facturé pour une journée de
+détention à la Prison centrale et dans les prisons de district (RSF
+341.2.16) ;
+8. l’arrêté du 23 décembre 1991 sur les agents auxiliaires de la Police
+cantonale (RSF 551.23).
+18
 
-14
+Prisons – R
+
+341.2.11
+
+Art. 66
+Entrée en vigueur
+Le présent règlement entre en vigueur le 1er janvier 2007.
+
+ANNEXE 1
+Modifications de textes de rang réglementaire
+Les textes de rang réglementaire mentionnés à l’article 65 sont modifiés
+comme il suit :
+…
+
+ANNEXE 2
+Liste des prisons
+Le Service des prisons comprend les prisons suivantes :
+1. la Prison centrale, à Fribourg
+2. la Prison de Bulle
+3. la Prison de Romont (cette prison n’est ouverte que lorsque les
+prisons de Fribourg et de Bulle ne parviennent plus à faire face aux
+besoins).
+
+19
