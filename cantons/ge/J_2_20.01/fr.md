@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/172135/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/172136/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -187,7 +187,7 @@ Art. 19(12) Cas de nécessité
 1 L'autorité compétente peut exceptionnellement autoriser l'assuré à séjourner pour un temps limité hors de son domicile, lorsqu'il ne peut être raisonnablement exigé de lui qu'il y
 demeure.
 2 Les cas de nécessité sont notamment :
-a) l'ensevelissement à l'étranger du conjoint, d'un parent en ligne directe, d'un frère ou une sœur (maximum 5 jours ouvrables);
+a) l'ensevelissement à l'étranger du conjoint, du partenaire enregistré, d'un parent en ligne directe, d'un frère ou d'une sœur (maximum 5 jours ouvrables); (16)
 b) en cas de maladie grave, l'obtention d'un traitement ou d'un avis médical spécialisé qui ne peut être obtenu dans le canton. La durée de l'absence est fixée sur avis d'un
 médecin-conseil de l'office;
 c) une hospitalisation d'urgence de l'assuré (maximum 15 jours ouvrables).
@@ -441,7 +441,7 @@ Date d'adoption Entrée en vigueur
 
 J 2 20.01
 
-R d'exécution de la loi en matière de chômage
+R d’exécution de la loi en matière de chômage
 
 03.12.1984
 
@@ -489,6 +489,8 @@ n.t. : section 2 du chap. II du titre II, 8, 15, 16-20
 11.05.2005
 15. n.t. : rectification selon 7C/1, B 2 05 (2)
 28.02.2006
+16. n.t. : 19/2a
+01.11.2006
 
 09.10.1986
 24.03.1988
@@ -500,6 +502,8 @@ n.t. : section 2 du chap. II du titre II, 8, 15, 16-20
 
 Modifications :
 
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+
 05.10.1996
 05.08.1997
 
@@ -510,3 +514,4 @@ Modifications :
 01.01.2004
 19.05.2005
 28.02.2006
+01.01.2007
