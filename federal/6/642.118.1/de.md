@@ -4,24 +4,25 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Verordnung des EFD vom 10. Februar 1993 über den Abzug der Berufskosten unselbstständig Erwerbstätiger bei der direkten Bundessteuer (Berufskostenverordnung)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über den Abzug von Berufskosten
-der unselbständigen Erwerbstätigkeit
+Verordnung des EFD
+über den Abzug von Berufskosten der
+unselbständigen Erwerbstätigkeit
 bei der direkten Bundessteuer
 
 642.118.1
 
-vom 10. Februar 1993 (Stand am 1. November 2005)
+(Berufskostenverordnung)1
+vom 10. Februar 1993 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf Artikel 26 des Bundesgesetzes vom 14. Dezember 19901
+gestützt auf Artikel 26 des Bundesgesetzes vom 14. Dezember 19902
 über die direkte Bundessteuer (DBG)
-sowie Artikel 1 Buchstabe a der Verordnung vom 18. Dezember 19912
+sowie Artikel 1 Buchstabe a der Verordnung vom 18. Dezember 19913
 über Kompetenzzuweisungen bei der direkten Bundessteuer an das
 Finanzdepartement,
 verordnet:
@@ -44,19 +45,24 @@ Die Abzüge für Berufskosten stehen jedem unselbständig erwerbenden Ehegatten
 zu. Bei Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des anderen
 Ehegatten sind sie zulässig, wenn ein Arbeitsverhältnis besteht und hierüber mit den
 Sozialversicherungen abgerechnet wird.
-Art. 3
+Art. 34
 
 Festlegung der Pauschalansätze
 
-Das Eidgenössische Finanzdepartement setzt die Pauschalansätze (Art. 5 Abs. 3, 6
-Abs. 1 und 2, 7 Abs. 1, 9 Abs. 2 sowie 10) für jedes Bemessungsjahr fest und gibt
-sie in einem Anhang zu dieser Verordnung bekannt.
-
+Das Eidgenössische Finanzdepartement legt die Pauschalansätze (Art. 5 Abs. 3, Art.
+6 Abs. 1 und 2, Art. 7 Abs. 1, Art. 9 Abs. 2 sowie Art. 10) fest und gibt sie in einem
+Anhang zu dieser Verordnung bekannt.
 AS 1993 1363
 1
-SR 642.11
+Fassung gemäss Ziff. I der V des EFD vom 3. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4887).
 2
+SR 642.11
+3
 SR 642.118
+4
+Fassung gemäss Ziff. I der V des EFD vom 3. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4887).
 
 1
 
@@ -78,11 +84,9 @@ Fahrkosten
 
 Benützung der öffentlichen Verkehrsmittel die tatsächlich entstehenden Auslagen
 abgezogen werden.
-2 Bei
+2 Bei Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen ab-
 
-Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen
-abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
-
+ziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
 3 Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung
 
 objektiv nicht zumutbar, so können die Kosten des privaten Fahrzeugs gemäss den
@@ -96,9 +100,9 @@ Art. 6
 
 Mehrkosten für Verpflegung
 
-1 Mehrkosten für Verpflegung können gemäss den Pauschalen nach Artikel 3 abge-
+1 Bei Mehrkosten für Verpflegung ist ausschliesslich der Pauschalabzug nach Arti-
 
-zogen werden, wobei der Nachweis höherer Kosten ausgeschlossen ist:
+kel 3 zulässig:
 a.
 
 wenn der Steuerpflichtige wegen grosser Entfernung zwischen Wohn- und
@@ -107,29 +111,36 @@ Hause einnehmen kann; oder
 
 b.
 
-bei durchgehender Schicht- oder Nachtarbeit.
+bei durchgehender Schicht- oder Nachtarbeit.5
 
-2 Nur der halbe Abzug ist zulässig, wenn die Verpflegung vom Arbeitgeber verbil-
+2 Nur der halbe Abzug ist zulässig, wenn die Verpflegung vom Arbeitgeber anders
 
-ligt wird (Beiträge in bar, Abgabe von Gutscheinen usw.) oder wenn sie in einer
-Kantine, einem Personalrestaurant oder einer Gaststätte des Arbeitgebers eingenommen werden kann.
-3 Kein
+als in bar verbilligt wird (Abgabe von Gutscheinen) oder wenn sie in einer Kantine,
+einem Personalrestaurant oder einer Gaststätte des Arbeitgebers eingenommen
+werden kann.6
+3 Kein Abzug ist mangels Mehrkosten zulässig, wenn der Arbeitgeber bei der Be-
 
-Abzug ist mangels Mehrkosten zulässig, wenn der Arbeitgeber bei der
-Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze
-unterschreitet oder wenn sich der Steuerpflichtige zu Preisen verpflegen kann, die
-unter diesen Bewertungsansätzen liegen.
-
+wertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich der Steuerpflichtige zu Preisen verpflegen kann, die unter
+diesen Bewertungsansätzen liegen.
 4 Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt,
 sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
-5 Die Anzahl Tage mit Schicht- oder Nachtarbeit ist vom Arbeitgeber im Lohnausweis anzugeben.
+5
+6
 
 2
 
-Abzug von Berufskosten der unselbständigen Erwerbstätigkeit
+Fassung gemäss Ziff. I der V des EFD vom 3. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4887).
+Fassung gemäss Ziff. I der V des EFD vom 3. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4887).
+
+Berufskostenverordnung
 
 642.118.1
 
+5 Der Arbeitgeber muss die Anzahl Tage mit Schicht- oder Nachtarbeit sowie den
+
+Arbeitsort auf Verlangen bescheinigen.7
 6 Der Pauschalabzug nach Absatz 1 oder 2 kann nicht gleichzeitig mit jenem nach
 
 Artikel 9 Absatz 2 beansprucht werden.
@@ -141,8 +152,7 @@ Art. 7
 
 lagen für Berufswerkzeuge (inkl. EDV-Hard- und -Software), Fachliteratur, privates
 Arbeitszimmer, Berufskleider, besonderen Schuh- und Kleiderverschleiss, Schwerarbeit usw. als Pauschale nach Artikel 3 abgezogen werden. Vorbehalten bleiben der
-Nachweis höherer Kosten (Art. 4) sowie der Abzug der Weiterbildungs- und
-Umschulungskosten (Art. 8).
+Nachweis höherer Kosten (Art. 4) sowie der Abzug der Weiterbildungs- und Umschulungskosten (Art. 8).
 2 Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbständige Erwerbs-
 
 tätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
@@ -169,12 +179,19 @@ Zimmer abziehbar.
 4 Als notwendige Fahrkosten sind abziehbar die Kosten der regelmässigen Heimkehr
 
 an den steuerlichen Wohnsitz sowie die Fahrkosten zwischen auswärtiger Unterkunft und Arbeitsstätte gemäss Artikel 5.
-Art. 10
+Art. 108
 
-Gelegentlicher Nebenerwerb
+Nebenerwerb
 
-Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten ist ein
-Pauschalabzug nach Artikel 3 zulässig. Der Nachweis höherer Kosten bleibt vorbehalten (Art. 4).
+Für die mit einer Nebenerwerbstätigkeit verbundenen Berufskosten ist ein Pauschalabzug nach Artikel 3 zulässig. Der Nachweis höherer Kosten bleibt vorbehalten
+(Art. 4).
+7
+8
+
+Fassung gemäss Ziff. I der V des EFD vom 3. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4887).
+Fassung gemäss Ziff. I der V des EFD vom 3. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4887).
 
 3
 
@@ -185,34 +202,40 @@ Steuern
 
 Schlussbestimmungen
 
-1 Die Verordnung des Eidgenössischen Finanzdepartements vom 7. Mai 19923 über
+1 Die Verordnung des Eidgenössischen Finanzdepartements vom 7. Mai 19929 über
 
 den Abzug von Berufsauslagen bei der direkten Bundessteuer wird aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-3
+Übergangsbestimmung zur Änderung vom 3. November 200610
+Für Ausnahmefälle, in welchen für die Steuerperiode 2007 der alte Lohnausweis
+verwendet wird, gilt das bisherige Recht bis zum 31. Dezember 2007.
+
+9
+10
 
 4
 
 [AS 1992 1166]
+AS 2006 4887
 
 642.118.1
 
-Abzug von Berufskosten der unselbständigen Erwerbstätigkeit
+Berufskostenverordnung
 
-Anhang4
+Anhang11
 (Art. 3)
-Die Pauschalansätze nach Artikel 3 betragen für das Bemessungsjahr 2006:
+Die Pauschalansätze nach Artikel 3 betragen ab dem Steuerjahr 2007:
 Fahrkosten privater Fahrzeuge
 (Art. 5 Abs. 3)
 – Fahrräder,
 Motorfahrräder,
 im Jahr
-Kleinmotorrädera
-– Motorräderb
-pro Fahrkilometerc
+Kleinmotorräder12
+– Motorräder13
+pro Fahrkilometer14
 – Autos
-pro Fahrkilometerc
+pro Fahrkilometer7
 Mehrkosten für Verpflegung
 a. Bei auswärtiger Verpflegung
 bzw. Schicht- oder Nachtarbeit
@@ -231,7 +254,7 @@ b. Bei auswärtigem Wochenaufenthalt
 im Tag
 im Jahr
 im Tag
-– Gekürzter Abzugd
+– Gekürzter Abzug15
 im Jahr
 
 Fr.
@@ -240,50 +263,52 @@ Fr.
 –.40
 –.65
 
-14.—
-3000.—
-7.—
-1500.—
-28.—
-6000.—
-21.—
-4500.—
+15.—
+3200.—
+7.50
+1600.—
+30.—
+6400.—
+22.50
+4800.—
 
 Übrige Berufskosten
 (Art. 7 Abs. 1)
 3 % des Nettolohns,
 mindestens im Jahr
 höchstens im Jahr
-Gelegentlicher Nebenerwerb
-(Art. 10)
-20 % der Nettoeinkünfte,
-mindestens im Jahr
-höchstens im Jahr
-a
-b
-c
-
-d
-
-4
 
 1900.—
 3800.—
 
-700.—
-2200.—
+20 % der Nettoeinkünfte,
+mindestens im Jahr
+höchstens im Jahr
 
+800.—
+2400.—
+
+Nebenerwerb
+(Art. 10)
+
+11
+
+12
+13
+14
+
+15
+
+Eingefügt durch Ziff. I der V des EFD vom 29. Juni 1994 (AS 1994 1673).
+Fassung gemäss Ziff. I der V des EFD vom 19. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3247).
 Hubraum bis 50 cm3, Kontrollschild mit gelbem Grund.
 Hubraum über 50 cm3, Kontrollschild mit weissem Grund.
-Vorbehalten bleibt Art. 5 Abs. 4 (Abstufung im Verhältnis zur Fahrleistung,
+Vorbehalten bleibt Artikel 5 Absatz 4 (Abstufung im Verhältnis zur Fahrleistung,
 Beschränkung für Hin- und Rückfahrt über Mittag auf den vollen Abzug für auswärtige
 Verpflegung).
-Der gekürzte Abzug ist anzuwenden, wenn gemäss Art. 6 Ab. 2 für eine der beiden
+Der gekürzte Abzug ist anzuwenden, wenn gemäss Artikel 6 Absatz 2 für eine der beiden
 täglichen Hauptmahlzeiten nur ein halber Abzug zulässig ist.
-
-Eingefügt durch Ziff. I der V des EFD vom 29. Juni 1994 (AS 1994 1673). Fassung
-gemäss Ziff. I der V des EFD vom 22. Juli 2004 (AS 2004 3559). Bereinigt gemäss Ziff. I
-der V des EFD vom 23. Sept. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4815).
 
 5
 
