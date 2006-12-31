@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "635.0"
 title: "Loi concernant la perception de droits de mutation sur les transferts immobiliers"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/60031/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11359"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ sur les transferts immobiliers
 
 Etat au
 er
-1 juillet 2004
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 1990, et d'une commission
@@ -114,9 +114,12 @@ b) les acquisitions de l'Etat;
 c) les remaniements parcellaires subventionnées;
 d) les acquisitions par voie successorale ou résultant du partage d'une
 communauté héréditaire;
-e) les attributions consécutives à la dissolution du régime matrimonial;
-f) les transferts entre époux ou entre parents en ligne directe ainsi qu'entre
-partenaires enregistrés, dès que leur partenariat a duré au moins deux ans.
+e) les attributions consécutives à la dissolution du régime matrimonial ou à la
+dissolution du partenariat enregistré fédéral;
+f) les transferts entre époux, entre partenaires enregistrés au sens de la loi
+fédérale sur le partenariat, ou entre parents en ligne directe;
+g) les transferts entre partenaires enregistrés au sens de la loi cantonale sur le
+partenariat, dès que leur partenariat a duré au moins deux ans.
 
 Immeubles
 nouvellement
@@ -139,11 +142,6 @@ Echanges
 
 Art. 105) 1En cas d'échange, les lods sont perçus au taux de 2,2% sur la
 valeur des immeubles échangés, et au taux de 3,3% sur la soulte éventuelle.
-2
-
-En matière agricole, viticole et forestière, les échanges de terrain ayant pour
-but d'arrondir la propriété foncière sont exonérés des lods. Toutefois, lorsque
-l'échange donne lieu à une soulte, les lods au taux de 3,3% sont dus sur celleci.
 
 3)
 4)
@@ -151,11 +149,17 @@ l'échange donne lieu à une soulte, les lods au taux de 3,3% sont dus sur celle
 
 2
 
-Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1er juillet 2004
+Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1er juillet 2004 et L du 31
+octobre 2006 (FO 2006 N° 85)
 Teneur selon L du 24 juin 1996 (FO 1996 N° 49)
 Teneur selon L du 24 juin 1996 (FO 1996 N° 49)
 
 635.0
+2
+
+En matière agricole, viticole et forestière, les échanges de terrain ayant pour
+but d'arrondir la propriété foncière sont exonérés des lods. Toutefois, lorsque
+l'échange donne lieu à une soulte, les lods au taux de 3,3% sont dus sur celleci.
 Première
 acquisition
 destinée à
@@ -226,11 +230,6 @@ compter de sa notification.
 
 La décision sur réclamation est notifiée au contribuable. Elle lui indique les
 voies et délai de recours.
-Recours
-
-Art. 17 Toute décision sur réclamation peut faire l'objet d'un recours au
-département désigné par le Conseil d'Etat, puis au Tribunal administratif,
-
 6)
 
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
@@ -238,6 +237,10 @@ Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 3
 
 635.0
+Recours
+
+Art. 17 Toute décision sur réclamation peut faire l'objet d'un recours au
+département désigné par le Conseil d'Etat, puis au Tribunal administratif,
 conformément à la loi sur la procédure et la juridiction administratives, du 27
 juin 19797).
 
@@ -291,25 +294,24 @@ Art. 23 Les amendes auxquelles donnent lieu les actes accomplis en fraude
 des lods sont garanties par une hypothèque légale, aux mêmes conditions que
 les lods.
 
+7)
+8)
+
+4
+
+RSN 152.130
+RSN 211.1
+
+635.0
 CHAPITRE 6
 Dispositions finales
 Renvoi
 
 Art. 249) Pour autant que la présente loi n'en dispose pas autrement, les
 dispositions de la loi sur les contributions directes concernant la procédure de
-7)
-8)
-9)
-
-4
-
-RSN 152.130
-RSN 211.1
-Teneur selon L du 21 mars 2000 (RSN 631.0), avec effet au 1er janvier 2001
-
-635.0
 taxation et de perception, les infractions, la révision, la rectification d'erreur de
 calcul ou d'écriture, la réclamation et le recours sont applicables par analogie.
+
 Mesures
 d'exécution
 
@@ -352,20 +354,12 @@ c) la loi exemptant du droit de mutation les échanges de terrain arrondissant l
 propriété foncière, du 14 février 188320);
 d) le décret portant réduction des lods en cas d'aliénation d'un immeuble
 nouvellement construit, du 15 février 196621);
-e) le décret concernant l'exonération des lods en cas de fusion d'entreprises
-ou d'une opération analogue, du 11 octobre 197822).
 
-Référendum
+9)
 
-Art. 29 La présente loi est soumise au référendum facultatif.
-
-Promulgation
-
-Art. 30 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
-10)
-
+Teneur selon L du 21 mars 2000 (RSN 631.0), avec effet au 1er janvier 2001
 RLN III 407
+11)
 Texte inséré dans ladite L
 12)
 Texte inséré dans ladite L
@@ -387,13 +381,21 @@ RLN I 46
 RLN I 57
 21)
 RLN III 701
-22)
-RLN VII 132
-11)
+10)
 
 5
 
 635.0
+e) le décret concernant l'exonération des lods en cas de fusion d'entreprises
+ou d'une opération analogue, du 11 octobre 197822).
+Référendum
+
+Art. 29 La présente loi est soumise au référendum facultatif.
+
+Promulgation
+
+Art. 30 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
+l'exécution de la présente loi.
 2
 
 Il fixe la date de son entrée en vigueur.
@@ -401,4 +403,8 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 15 janvier 1992. L'entrée en vigueur est
 fixée au 1er janvier 1992.
 
+22)
+
 6
+
+RLN VII 132
