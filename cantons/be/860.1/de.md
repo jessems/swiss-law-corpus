@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/102719/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/102736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -441,7 +441,10 @@ Bevorschussung von ausstehenden Drittleistungen.
 2 Die Hilfe kann ausnahmsweise auch durch Sachleistungen, durch Kostengutsprachen oder durch
 
 Abgabe von Gutscheinen erbracht werden.
-3 Auf Antrag eines Ehegatten kann die Hilfe aufgeteilt und beiden Ehegatten separat ausgerichtet werden.
+3 Auf Antrag eines Ehegatten oder einer in eingetragener Partnerschaft lebenden Person kann die Hilfe
+
+aufgeteilt und beiden Ehegatten oder beiden eingetragenen Partnerinnen oder Partnern separat
+ausgerichtet werden. [Fassung vom 8. 9. 2005]
 4 Die Bevorschussung von Unterhaltsbeiträgen für Kinder und die Inkassohilfe richten sich nach der
 
 besonderen Gesetzgebung.
@@ -462,6 +465,7 @@ sind, deren Realisierung im Zeitpunkt des Gesuchs nicht möglich oder nicht zumu
 
 Art. 35
 Hilfe bei Integrationsmassnahmen
+
 1 Der Sozialdienst prüft mit der bedürftigen Person Massnahmen, die zur beruflichen oder sozialen
 
 Integration beitragen können.
@@ -526,14 +530,21 @@ Sozialdienst kann in diesem Fall beim Versicherer die Auszahlung an ihn verlange
 4 Personen, die ihre Bedürftigkeit in grober Weise selbst verschuldet haben, müssen die bezogene
 
 wirtschaftliche Hilfe zurückerstatten, sobald sie dazu in der Lage sind.
+
 5 Personen, die unrechtmässig wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung samt
 
 Zins verpflichtet.
-Art. 41
-Ehepaare
-Die einer Ehefrau oder einem Ehemann gewährte wirtschaftliche Hilfe ist auch vom jeweilig andern nach
-Massgabe der ihr oder ihm familienrechtlich obliegenden Unterhalts- und Beistandspflichten
-zurückzuerstatten, sofern ein Rückerstattungsgrund nach Artikel 40 vorliegt.
+Art. 41 [Fassung vom 8. 9. 2005]
+Ehe und eingetragene Partnerschaft
+1 Die Ehefrau, der Ehemann oder die in eingetragener Partnerschaft lebende Person hat grundsätzlich
+
+auch die der jeweilig anderen Person gewährte wirtschaftliche Hilfe zurückzuerstatten, sofern ein
+Rückerstattungsgrund nach Artikel 40 vorliegt.
+2 Ob die Rückerstattung geltend gemacht werden kann, beurteilt sich nach Massgabe der
+
+familienrechtlichen oder auf Grund von Artikel 13 des Bundesgesetzes vom 18. Juni 2004 über die
+eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG [SR 211.231])
+obliegenden Unterhalts- und Beistandspflichten.
 Art. 42
 Drittpersonen
 1 Erben und andere Personen sind zur Rückerstattung der von einer verstorbenen Person bezogenen
@@ -587,12 +598,12 @@ Rückerstattungsanspruch mehr.
 5 Der Rückerstattungsanspruch, der durch ein Grundpfand sichergestellt ist, unterliegt keiner Verjährung.
 
 5. Zuständigkeit
+
 Art. 46
 Wohnsitz- und Aufenthaltsgemeinde
 1 Die Gewährung der Sozialhilfe an Personen mit Aufenthalt im Kanton obliegt der Gemeinde, in der die
 
 bedürftige Person ihren zivilrechtlichen Wohnsitz hat.
-
 2 Die Gewährung der Sozialhilfe obliegt der Aufenthaltsgemeinde, wenn kein Wohnsitz im Kanton besteht
 
 oder wenn eine Person ausserhalb der Wohnsitzgemeinde auf sofortige Hilfe angewiesen ist.
@@ -651,6 +662,7 @@ Verfügung.
 
 ist jedoch auch für diese Entscheide eine Verfügung zu erlassen.
 Art. 52
+
 Beschwerde
 1 Gegen Verfügungen der Sozialdienste kann bei der Regierungsstatthalterin oder beim
 
@@ -708,12 +720,12 @@ IV. Leistungsangebote der institutionellen Sozialhilfe
 1. Allgemeines
 Art. 58
 Institutionelle Leistungsangebote
+
 1 Die institutionellen Leistungsangebote umfassen stationäre und nichtstationäre Leistungen,
 
 insbesondere der Vorsorge, Beratung und Betreuung, Pflege und Therapie, Unterbringung, Erziehung und
 Bildung, Beschäftigung und Integration.
 2 Die Leistungen werden von öffentlichen oder privaten Trägerschaften erbracht (Leistungserbringer).
-
 3 Die institutionellen Leistungsangebote sind bei ausgewiesenem Bedarf grundsätzlich allen Personen mit
 
 Wohnsitz oder Aufenthalt im Kanton zugänglich.
@@ -776,7 +788,6 @@ Ausbildungs- und Praktikumsplätze zur Verfügung stellen.
 nachträgliche Kontrolle der Wirkung der Leistungsangebote ermöglichen.
 Art. 64
 Wirkungskontrolle
-
 1 Die institutionellen Leistungsangebote und die erbrachten Leistungen werden regelmässig auf ihre
 
 Wirkung hin überprüft.
@@ -834,13 +845,13 @@ und Pflegeabteilungen in Spitälern.
 Art. 69
 Gesundheitsförderung und Suchthilfe
 1. Leistungsangebote
+
 1 Die Gesundheits- und Fürsorgedirektion stellt in Zusammenarbeit mit den Gemeinden die erforderlichen
 
 Angebote der allgemeinen Gesundheitsförderung, der Suchtprävention und der Suchthilfe bereit.
 2 Zu den Angeboten gehören die Leistungen insbesondere von Einrichtungen zur Prävention, Beratung
 
 und Information, Früherkennung, Betreuung und Behandlung.
-
 Art. 70
 2. Fonds für Suchtprobleme
 1 Unter der Bezeichnung «Fonds für Suchtprobleme» besteht eine Spezialfinanzierung im Sinne von
@@ -905,6 +916,7 @@ Organisationen des Sozialwesens gewähren.
 Entwicklung und Umsetzung von neuen Präventions- und Integrationsmodellen, Anreizsystemen und
 Abgeltungsformen ausgerichtet sind.
 4. Leistungsabgeltung
+
 Art. 74
 Gewährung von Beiträgen
 1 Die Leistungen der Leistungserbringer werden vom Kanton oder von den Gemeinden mit Beiträgen
@@ -971,6 +983,7 @@ die Aufwendungen gemäss besonderer Gesetzgebung.
 2 Der Regierungsrat erlässt nähere Vorschriften über die anrechenbaren Aufwendungen.
 
 Art. 80
+
 Aufwand der Gemeinden
 1 Lastenausgleichsberechtigt sind folgende Aufwendungen der Gemeinden:
 
@@ -1047,11 +1060,11 @@ Ausführungsbestimmungen
 
 übertragen.
 Art. 85
-Strafbestimmung
 
+Strafbestimmung
 Wer Leistungen oder Beiträge des Kantons oder der Gemeinden durch unrichtige oder unvollständige
-Angaben oder durch Verschweigung von Tatsachen erwirkt, wird mit Haft oder Busse bestraft.
-Fahrlässiges Handeln ist nicht strafbar.
+Angaben oder durch Verschweigung von Tatsachen erwirkt, wird mit Busse [Fassung vom 14. 12. 2004]
+bestraft. Fahrlässiges Handeln ist nicht strafbar.
 Art. 86
 Übergangsrecht
 1 Bei Inkrafttreten dieses Gesetzes hängige Gesuche und Verfahren werden in formeller und materieller
@@ -1103,9 +1116,9 @@ Art. 89
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 3. Dezember 1961 über das Fürsorgewesen,
+
 2. Dekret vom 17. September 1968 über die Aufwendungen des Staates und der Gemeinden für
 Fürsorgeheime,
-
 3. Verordnung vom 29. Juni 1962 über die Aufwendungen des Staates und der Gemeinden für
 besondere Wohlfahrts- und Fürsorgeeinrichtungen,
 4. Verordnung vom 13. März 1974 über die Bekämpfung des Alkoholismus,
@@ -1125,5 +1138,9 @@ BAG 01–84, in Kraft am 1. 1. 2002
 Änderungen
 26.6.2003 G
 über die Organisation des Regierungsrates und der Verwaltung, BAG 03–111 (II.), in Kraft am 1. 1. 2004
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 5.6.2005 G
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
