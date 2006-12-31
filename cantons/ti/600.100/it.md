@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "600.100"
 title: "Legge sulla gestione e sul controllo finanziario dello Stato"
 lang: "it"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/107575/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107577/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20355"
 format: "pdf"
 ---
@@ -18,23 +18,23 @@ DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 20 marzo 1985 n. 2910 del Consiglio di Stato,
 d e c r e t a :
 Capitolo I
-Campo d’ applicazione e principi della gestione e del controllo finanziario 2)
-Campo d’ applicazione
+Campo d’applicazione e principi della gestione e del controllo finanziario 2)
+Campo d’applicazione
 1
 Art. 1
-Questa legge disciplina, nell’ ambito della pianiﬁcazione cantonale, la gestione ﬁnanziaria dello
-Stato, in particolare la pianiﬁcazione ﬁnanziaria, il preventivo, il consuntivo, il controlling e l’ analisi
+Questa legge disciplina, nell’ambito della pianiﬁcazione cantonale, la gestione ﬁnanziaria dello
+Stato, in particolare la pianiﬁcazione ﬁnanziaria, il preventivo, il consuntivo, il controlling e l’analisi
 finanziaria, nonché il controllo della gestione finanziaria e dei crediti.3)
 2
-La legge si applica all’ Amministrazione cantonale, comprese le sue aziende la cui autonomia non è
+La legge si applica all’Amministrazione cantonale, comprese le sue aziende la cui autonomia non è
 disciplinata da una legislazione speciale federale o cantonale.
 Principi
 Art. 2
 La gestione finanziaria è retta dai principi:
 a) della legalità;
-b) dell’ equilibrio finanziario;
+b) dell’equilibrio finanziario;
 c) della parsimonia;
-d) dell’ economicità;
+d) dell’economicità;
 e) della causalità;
 f) della compensazione dei vantaggi;
 g) del divieto del vincolo delle imposte principali.
@@ -46,13 +46,13 @@ Le spese necessitano di una base legale.
 Una base legale sussiste in particolare quando una spesa corrente o di investimento è la conseguenza
 immediata o prevedibile:
 a) di leggi e decreti legislativi cantonali;
-b) dell’ applicazione di norme imperative del diritto federale;
+b) dell’applicazione di norme imperative del diritto federale;
 c) di sentenze giudiziarie.
 3
-In particolare, sono considerate conseguenze prevedibili di una legge o un decreto legislativo l’
-acquisizione e la sostituzione dei mezzi materiali e del personale necessario alla relativa attività
+In particolare, sono considerate conseguenze prevedibili di una legge o un decreto legislativo
+l’acquisizione e la sostituzione dei mezzi materiali e del personale necessario alla relativa attività
 amministrativa corrente, mentre sono esclusi i nuovi investimenti.
-Principio dell’ equilibrio finanziario
+Principio dell’equilibrio finanziario
 Art. 4
 Il conto di gestione corrente deve essere pareggiato a medio termine.
 Principio della parsimonia
@@ -61,9 +61,9 @@ Art. 5
 Prima di procedere a una spesa devono essere esaminate la sua necessità e la sopportabilità
 dei costi diretti e indiretti che ne derivano.
 2
-Le spese devono essere eﬀettuate nell’ ordine dettato dalle priorità deﬁnite dalla pianiﬁcazione, in
+Le spese devono essere eﬀettuate nell’ordine dettato dalle priorità deﬁnite dalla pianiﬁcazione, in
 particolare dalle linee direttive.
-Principio dell’ economicità
+Principio dell’economicità
 Art. 6
 Per ogni decisione deve essere scelta la variante che permetta di raggiungere gli obiettivi
 prefissati nel modo più economico.
@@ -76,18 +76,18 @@ ragionevolmente esigibili (tenuto conto degli obiettivi della legge e della loro
 
 economica).
 2
-Per particolari vantaggi economici derivanti dall’ emanazione di norme legali o dall’ utilizzazione di strutture
+Per particolari vantaggi economici derivanti dall’emanazione di norme legali o dall’utilizzazione di strutture
 pubbliche devono essere prelevati contributi.
 3
-La legislazione speciale ﬁssa le modalità e l’ importanza di questi contributi, che non devono però superare
+La legislazione speciale ﬁssa le modalità e l’importanza di questi contributi, che non devono però superare
 i costi effettivi.
 Principio del divieto del vincolo delle
 imposte principali
 Art. 8
-Per la copertura di singole spese attraverso ﬁnanziamenti speciali o per l’ ammortamento
-immediato di determinate spese non possono essere prelevate quote ﬁsse dell’ imposta sul reddito e sulla
-sostanza delle persone ﬁsiche, dell’ imposta sull’ utile e sul capitale delle persone giuridiche, come pure
-delle imposte di successione e donazione.
+Per la copertura di singole spese attraverso ﬁnanziamenti speciali o per l’ammortamento
+immediato di determinate spese non possono essere prelevate quote ﬁsse dell’imposta sul reddito e sulla
+sostanza delle persone ﬁsiche, dell’imposta sull’utile e sul capitale delle persone giuridiche, come pure delle
+imposte di successione e donazione.
 Capitolo II
 Principi e struttura della contabilità
 Principi
@@ -99,28 +99,28 @@ finanziaria, del patrimonio e dei debiti dello Stato.
 In particolare deve permettere di:
 a) eseguire confronti tra gestioni di anni diversi e con dati di altri enti pubblici;
 b) calcolare i costi relativi ai singoli servizi e alle singole prestazioni;
-c)
-eseguire analisi macroeconomiche che mettano in evidenza l’ eﬀetto delle entrate e delle spese
-correnti e di investimento dello Stato sull’ economia del Cantone.
+c) eseguire analisi macroeconomiche che mettano in evidenza l’eﬀetto delle entrate e delle spese correnti
+e di investimento dello Stato sull’economia del Cantone.
 3
 A tale scopo sono previsti il piano ﬁnanziario, il preventivo, il consuntivo, il bilancio patrimoniale, la
 contabilità analitica, il controllo dei crediti, il controlling e la statistica finanziaria.
 4
-La contabilità dev’ essere tenuta osservando i seguenti principi:
-a) principio dell’ universalità: si devono contabilizzare tutte le entrate, le uscite e gli ammortamenti;
-b) principio dell’ integrità: è vietata la compensazione tra entrate e uscite;
+La contabilità dev’essere tenuta osservando i seguenti principi:
+a) principio dell’universalità: si devono contabilizzare tutte le entrate, le uscite e gli ammortamenti;
+b) principio dell’integrità: è vietata la compensazione tra entrate e uscite;
 c) principio della speciﬁcazione e della chiarezza: le operazioni ﬁnanziarie vengono registrate secondo il
 piano contabile e la nomenclatura vigenti;
-d) principio dell’ annualità: il periodo contabile è l’ anno civile;
-e) principio dell’ unità e della completezza: è tenuta un’ unica contabilità generale per l’ Amministrazione
+d) principio dell’annualità: il periodo contabile è l’anno civile;
+e)
+principio dell’unità e della completezza: è tenuta un’unica contabilità generale per l’Amministrazione
 cantonale; essa contiene tutte le operazioni del periodo;
 f)
-principio della competenza: le operazioni ﬁnanziarie sono di regola contabilizzate al momento dell’
-emissione rispettivamente della ricezione delle fatture e dei conteggi.
+principio della competenza: le operazioni ﬁnanziarie sono di regola contabilizzate al momento
+dell’emissione rispettivamente della ricezione delle fatture e dei conteggi.
 g) principio della specialità qualitativa, quantitativa e temporale: un credito non può essere utilizzato che
-per l’ obiettivo ﬁssato dal conto di preventivo (specialità qualitativa) e l’ utilizzazione del credito è
-limitata sia all’ importo autorizzato dal preventivo (specialità quantitativa) che al periodo di preventivo
-(specialità temporale).
+per l’obiettivo ﬁssato dal conto di preventivo (specialità qualitativa) e l’utilizzazione del credito è limitata
+sia all’importo autorizzato dal preventivo (specialità quantitativa) che al periodo di preventivo (specialità
+temporale).
 Bilancio patrimoniale
 1
 Art. 10
@@ -134,33 +134,33 @@ Attivi
 
 Art. 11
 Gli attivi si compongono dei beni patrimoniali e di quelli amministrativi, degli anticipi ai
-finanziamenti speciali e dell’ eventuale disavanzo riportato.
+finanziamenti speciali e dell’eventuale disavanzo riportato.
 2
-Sono deﬁniti beni patrimoniali i beni che non servono direttamente all’ esecuzione di compiti pubblici e che
+Sono deﬁniti beni patrimoniali i beni che non servono direttamente all’esecuzione di compiti pubblici e che
 possono quindi essere alienati. Essi comprendono pure la liquidità, i crediti e i transitori attivi.
 3
-I beni amministrativi servono direttamente all’ esecuzione di un compito pubblico. Si tratta in particolare
+I beni amministrativi servono direttamente all’esecuzione di un compito pubblico. Si tratta in particolare
 degli investimenti e dei contributi per investimenti.
 4
-Il disavanzo riportato consiste nell’ eccedenza degli impegni verso terzi e verso i ﬁnanziamenti speciali
+Il disavanzo riportato consiste nell’eccedenza degli impegni verso terzi e verso i ﬁnanziamenti speciali
 rispetto al valore totale dei beni amministrativi e patrimoniali.
 Passivi
 1
 Art. 12
-I passivi si compongono del capitale dei terzi, degli impegni verso i ﬁnanziamenti speciali e dell’
-eventuale capitale proprio.
+I passivi si compongono del capitale dei terzi, degli impegni verso i ﬁnanziamenti speciali e
+dell’eventuale capitale proprio.
 2
 Il capitale dei terzi consiste nei debiti, negli accantonamenti e nei transitori passivi.
 3
 
 3
 
-Il capitale proprio consiste nell’ eccedenza del valore totale dei beni amministrativi e patrimoniali rispetto al
+Il capitale proprio consiste nell’eccedenza del valore totale dei beni amministrativi e patrimoniali rispetto al
 totale degli impegni.
 Finanziamenti speciali
 1
 Art. 13
-I finanziamenti speciali sono vincolati per legge all’ adempimento di un compito pubblico.
+I finanziamenti speciali sono vincolati per legge all’adempimento di un compito pubblico.
 2
 I versamenti nei ﬁnanziamenti speciali non possono eccedere le relative entrate vincolate o gli importi
 preventivati.
@@ -175,7 +175,7 @@ raggiunto convenientemente e ne informa il Gran Consiglio in sede di consuntivo.
 Impegni condizionali6)
 1
 Art. 14
-L’ assunzione di impegni mediante ﬁdeiussioni o altre garanzie deve essere autorizzata da leggi
+L’assunzione di impegni mediante ﬁdeiussioni o altre garanzie deve essere autorizzata da leggi
 o decreti legislativi.
 2
 Fideiussioni e altre garanzie prestate a favore di terzi vengono annotate in calce al bilancio.
@@ -191,25 +191,25 @@ correzioni (ammortamenti o rivalutazioni) imposte dalle circostanze.
 Il trapasso dai beni patrimoniali a quelli amministrativi avviene al valore di acquisizione o costruzione, e
 aggiungendo un congruo interesse. Il valore di trapasso non può tuttavia eccedere quello di mercato.
 3
-I beni amministrativi che non sono più necessari all’ esecuzione di compiti pubblici vengono trasferiti
+I beni amministrativi che non sono più necessari all’esecuzione di compiti pubblici vengono trasferiti
 contabilmente nei beni patrimoniali.
 4
-L’ alienazione di beni patrimoniali avviene al prezzo di mercato e per pubblico concorso, salvo i casi
+L’alienazione di beni patrimoniali avviene al prezzo di mercato e per pubblico concorso, salvo i casi
 giustificati da provata utilità pubblica.
 5
 I prestiti e le partecipazioni vanno di regola valutati secondo criteri commerciali.
 Conto amministrativo
 1
 Art. 16
-Il conto amministrativo contiene le uscite e le entrate che servono all’ adempimento dei compiti
+Il conto amministrativo contiene le uscite e le entrate che servono all’adempimento dei compiti
 pubblici; esso si compone del conto di gestione corrente e del conto degli investimenti.
 2
-Le uscite sono costituite dall’ utilizzazione di beni patrimoniali per l’ esecuzione di compiti pubblici.
+Le uscite sono costituite dall’utilizzazione di beni patrimoniali per l’esecuzione di compiti pubblici.
 3
 Le entrate sono costituite:
 dai movimenti finanziari che aumentano il capitale proprio o diminuiscono il disavanzo riportato;
-dai proventi dell’ alienazione di beni amministrativi;
-dalle prestazioni di terzi per l’ acquisizione di beni amministrativi.
+dai proventi dell’alienazione di beni amministrativi;
+dalle prestazioni di terzi per l’acquisizione di beni amministrativi.
 Conto di gestione corrente
 Art. 17
 Il conto di gestione corrente contiene le spese e i ricavi del relativo periodo contabile. Essi
@@ -229,7 +229,7 @@ secondo principi commerciali.
 Il disavanzo riportato è da ammortizzare a medio termine, tenendo conto della situazione economica
 generale.
 5
-L’ ammortamento dei beni delle aziende speciali può essere oggetto di disposizioni particolari.
+L’ammortamento dei beni delle aziende speciali può essere oggetto di disposizioni particolari.
 Contabilizzazioni interne
 1
 Art. 19
@@ -239,24 +239,24 @@ Le contabilizzazioni interne sono accrediti e addebiti tra due servizi amministr
 2
 
 Si deve procedere a contabilizzazioni interne in particolare se queste sono necessarie per una fatturazione
-più precisa delle prestazioni a terzi o ai ﬁnanziamenti speciali, per assicurare un’ economica esecuzione dei
+più precisa delle prestazioni a terzi o ai ﬁnanziamenti speciali, per assicurare un’economica esecuzione dei
 compiti pubblici o per confrontare i costi tra diverse unità amministrative.
 3
 Contabilizzazioni interne, utilizzate esclusivamente a ﬁni di calcolazione di costi, sono eseguite unicamente
-nell’ ambito della contabilità analitica.8)
+nell’ambito della contabilità analitica.8)
 Conto degli investimenti9)
 1
 Art. 2010)
 Il conto degli investimenti considera i movimenti ﬁnanziari che servono alla creazione di
 importanti beni amministrativi propri o sussidiati, con una durata di utilizzazione di più anni.
 2
-Il conto degli investimenti deve indicare l’ investimento lordo e netto, l’ autoﬁnanziamento e l’ avanzo o il
+Il conto degli investimenti deve indicare l’investimento lordo e netto, l’autoﬁnanziamento e l’avanzo o il
 disavanzo totale.
 Contabilità analitica11)
 1
 Art. 2112)
-Per la determinazione del costo di specifiche prestazioni o di servizi fatturati all’ esterno e per l’
-ottenimento di una gestione più economica può essere elaborata una contabilità analitica a titolo
+Per la determinazione del costo di speciﬁche prestazioni o di servizi fatturati all’esterno e per
+l’ottenimento di una gestione più economica può essere elaborata una contabilità analitica a titolo
 complementare.
 2
 Sugli oggetti di calcolo vengono di regola rappresentati i costi pieni. I criteri di calcolo e di riparto dei costi
@@ -265,65 +265,66 @@ Unità amministrative autonome
 1
 Art. 21a13) Le unità amministrative autonome che in base ad un mandato di prestazione sono ﬁnanziate
 tramite un budget globale sottostanno alle norme di questa legge, riservate le seguenti deroghe:
-a) deroga al principio della specialità qualitativa, quantitativa e temporale della spesa previsto all’ art. 9
+a)
+deroga al principio della specialità qualitativa, quantitativa e temporale della spesa previsto all’art. 9
 cpv. 3 lett. g;
-b) deroga all’ obbligo di presentare le richieste di crediti suppletori secondo l’ art. 25;
-c) deroga al principio della decadenza dei crediti non utilizzati previsto all’ art. 27 cpv. 2;
+b) deroga all’obbligo di presentare le richieste di crediti suppletori secondo l’art. 25;
+c) deroga al principio della decadenza dei crediti non utilizzati previsto all’art. 27 cpv. 2;
 d)
-deroga al divieto di sorpasso del credito di preventivo nei casi non espressi dall’ art. 29, purché il
+deroga al divieto di sorpasso del credito di preventivo nei casi non espressi dall’art. 29, purché il
 superamento sia coperto da risparmi realizzati negli anni precedenti o ammortizzato nei due anni
-successivi all’ esercizio.
+successivi all’esercizio.
 2
-Restano invece valide le norme relative all’ allestimento del preventivo e del consuntivo secondo gli art. 31
+Restano invece valide le norme relative all’allestimento del preventivo e del consuntivo secondo gli art. 31
 cpv. 1 e 32 cpv. 1 di questa legge.
 Capitolo III
 Crediti
 Credito di impegno
 1
 Art. 22
-Il credito d’ impegno autorizza l’ assunzione di impegni ﬁnanziari ﬁno all’ importo di spesa
-stabilito e per uno speciﬁco scopo, la cui realizzazione è di durata limitata, e può coprire più di un esercizio
+Il credito d’impegno autorizza l’assunzione di impegni ﬁnanziari ﬁno all’importo di spesa stabilito
+e per uno speciﬁco scopo, la cui realizzazione è di durata limitata, e può coprire più di un esercizio
 annuale.14)
 2
-Il credito d’ impegno va chiesto in particolare per investimenti propri, contributi a terzi di gestione e
-investimento, come pure per impegni condizionali (secondo l’ art. 14).
+Il credito d’impegno va chiesto in particolare per investimenti propri, contributi a terzi di gestione e
+investimento, come pure per impegni condizionali (secondo l’art. 14).
 3
 Le quote annue di utilizzazione vanno iscritte al lordo nel preventivo.
 4
-La richiesta di crediti d’ impegno di competenza del Gran Consiglio deve essere accompagnata da un
+La richiesta di crediti d’impegno di competenza del Gran Consiglio deve essere accompagnata da un
 messaggio esplicativo.
 5
-Modiﬁche sostanziali del progetto a cui è destinato un credito d’ impegno devono essere sottoposte
-preventivamente all’ istanza che l’ ha concesso.
+Modiﬁche sostanziali del progetto a cui è destinato un credito d’impegno devono essere sottoposte
+preventivamente all’istanza che l’ha concesso.
 6
-Un credito d’ impegno viene stralciato se il suo scopo è conseguito o se la realizzazione della relativa
-opera è abbandonata o ridimensionata. La competenza è del Gran Consiglio se il credito era stato
-concesso da quest’ ultimo.
+Un credito d’impegno viene stralciato se il suo scopo è conseguito o se la realizzazione della relativa opera
+è abbandonata o ridimensionata. La competenza è del Gran Consiglio se il credito era stato concesso da
+quest’ultimo.
 7
-Un credito d’ impegno decade automaticamente se la realizzazione dell’ opera non è iniziata entro 5 anni
+Un credito d’impegno decade automaticamente se la realizzazione dell’opera non è iniziata entro 5 anni
 dalla sua approvazione.
 8
-Il conto relativo ad un credito d’ impegno deve essere chiuso immediatamente dopo l’ ultimazione dell’
-opera.
-Crediti d’ opera
+Il conto relativo ad un credito d’impegno deve essere chiuso immediatamente dopo l’ultimazione
+dell’opera.
+Crediti d’opera
 Art. 23
-Un credito d’ impegno destinato a una singola opera è detto credito d’ opera.
+Un credito d’impegno destinato a una singola opera è detto credito d’opera.
 Credito-quadro
 1
 Art. 24
 Il credito quadro serve alla realizzazione di un programma articolato in più interventi.
 2
-Per il credito quadro valgono tutti i principi applicabili al credito d’ impegno.
+Per il credito quadro valgono tutti i principi applicabili al credito d’impegno.
 3
 
 3
 
-Con la decisione su un credito quadro va stabilita l’ istanza competente per la sua suddivisione in singoli
-crediti d’ impegno.
+Con la decisione su un credito quadro va stabilita l’istanza competente per la sua suddivisione in singoli
+crediti d’impegno.
 Credito suppletorio
 1
 Art. 25
-Il credito suppletorio è il complemento di un credito quadro o d’ impegno.
+Il credito suppletorio è il complemento di un credito quadro o d’impegno.
 2
 Il credito suppletorio deve essere chiesto se il sorpasso prevedibile o accertato sarà di almeno il 10% del
 credito originario e superiore a 100'000.-- franchi. Per sorpassi inferiori è suﬃciente chiedere la ratiﬁca ad
@@ -331,25 +332,25 @@ opera terminata.15)
 3
 La richiesta relativa deve essere presentata appena il sorpasso diventa prevedibile.
 4
-Se un credito quadro o d’ impegno si basa su un indice dei prezzi, il credito per i costi supplementari dovuti
+Se un credito quadro o d’impegno si basa su un indice dei prezzi, il credito per i costi supplementari dovuti
 unicamente al rincaro può essere richiesto con il messaggio sul preventivo annuale. Nel caso di un
-abbassamento dell’ indice dei prezzi, il credito è ridotto in modo corrispondente.
-Procedura d’ urgenza
+abbassamento dell’indice dei prezzi, il credito è ridotto in modo corrispondente.
+Procedura d’urgenza
 1
 Art. 26
-In caso d’ urgenza, il Consiglio di Stato può disporre degli anticipi ﬁnanziari necessari,
+In caso d’urgenza, il Consiglio di Stato può disporre degli anticipi ﬁnanziari necessari,
 informando immediatamente il Gran Consiglio.
 2
-Per urgenza va inteso un evento imprevedibile che richiede la realizzazione immediata di un’ opera per
+Per urgenza va inteso un evento imprevedibile che richiede la realizzazione immediata di un’opera per
 evitare che un ritardo provochi spese o danni ancora più elevati.
 3
 Entro tre mesi il Consiglio di Stato presenta il messaggio esponendo i motivi per i quali si è adottata la
-procedura d’ urgenza.
+procedura d’urgenza.
 Credito di preventivo
 1
 Art. 27
 Mediante il credito di preventivo, il Gran Consiglio autorizza il Consiglio di Stato a procedere ad
-una determinata spesa sino a concorrenza dell’ importo fissato.
+una determinata spesa sino a concorrenza dell’importo fissato.
 2
 I crediti di preventivo decadono con chiusura del periodo annuale per il quale furono concessi.
 Nuove spese in preventivo
@@ -364,22 +365,22 @@ non ricorrenti che non raggiungono i franchi 200'000.-ricorrenti che non raggiun
 possono essere approvate dal Gran Consiglio insieme con il preventivo; il Consiglio di Stato deve
 giustificarle singolarmente nel relativo messaggio.16)
 3
-Se nuove spese nei limiti del cpv. 2 dovessero rivelarsi necessarie in modo imprevisto nel corso dell’ anno,
+Se nuove spese nei limiti del cpv. 2 dovessero rivelarsi necessarie in modo imprevisto nel corso dell’anno,
 il Consiglio di Stato può ordinarle avvisando immediatamente il Gran Consiglio. Nel messaggio sul
-consuntivo esse saranno giustiﬁcate singolarmente, con i motivi che ne hanno impedito l’ inserimento nel
+consuntivo esse saranno giustiﬁcate singolarmente, con i motivi che ne hanno impedito l’inserimento nel
 preventivo.
 Sorpasso di crediti di preventivo
 1
 Art. 29
 Il sorpasso di crediti di preventivo è consentito unicamente per le spese che:
 sono la conseguenza necessaria di norme legali;
-rappresentano lo spostamento temporale di investimenti per i quali esistono i crediti d’ impegno;
+rappresentano lo spostamento temporale di investimenti per i quali esistono i crediti d’impegno;
 sono coperte da un ricavo corrispondente nello stesso periodo annuo;
 sono compensate da risparmi in voci di spesa simili.
 2
 Di questi sorpassi si deve riferire al Gran Consiglio in sede di consuntivo.
 Controllo dei crediti
-Art. 29a17) L’ eﬃcacia, l’ economicità e la realizzazione degli obiettivi dei crediti, sia per investimenti propri
+Art. 29a17) L’eﬃcacia, l’economicità e la realizzazione degli obiettivi dei crediti, sia per investimenti propri
 sia quali contributi a terzi di gestione e investimenti, devono essere costantemente monitorati.
 Capitolo IV
 Piano finanziario, preventivo e consuntivo
@@ -397,19 +398,18 @@ c) probabile fabbisogno finanziario e possibilità di finanziamento;
 d) evoluzione del patrimonio e dei debiti;
 e) ripercussioni finanziarie degli interventi indicati nelle Linee direttive.
 3
-Il Consiglio di Stato sottopone il piano ﬁnanziario al Gran Consiglio per discussione. In occasione della
-presentazione dei preventivi il Consiglio di Stato segnala al Gran Consiglio i cambiamenti signiﬁcativi del
-piano finanziario.
+Il Consiglio di Stato sottopone il piano ﬁnanziario e le relative modiﬁche al Gran Consiglio secondo la
+procedura prevista dalla legge sulla pianificazione cantonale.18)
 Preventivo
 1
 Art. 31
-Il preventivo deve rispecchiare la struttura organizzativa dell’ Amministrazione e il piano dei
-conti allestito secondo le direttive della conferenza dei direttori cantonali delle finanze.
+Il preventivo deve rispecchiare la struttura organizzativa dell’Amministrazione e il piano dei conti
+allestito secondo le direttive della conferenza dei direttori cantonali delle finanze.
 2
 Il preventivo è elaborato tenendo conto del piano ﬁnanziario, e deve essere accompagnato da un
 adeguato commento e da riassunti statistici.
 3
-Il preventivo deve essere trasmesso al Gran Consiglio entro il 15 ottobre e approvato prima dell’ inizio del
+Il preventivo deve essere trasmesso al Gran Consiglio entro il 15 ottobre e approvato prima dell’inizio del
 periodo contabile.
 4
 Se al 1° gennaio il preventivo non è ancora stato approvato, il Consiglio di Stato è autorizzato ad eseguire
@@ -421,114 +421,116 @@ Il consuntivo deve avere la stessa struttura del preventivo ed è allestito seco
 principi.
 2
 Il consuntivo deve essere completato con:
-a) il bilancio patrimoniale, corredato dalle indicazioni sugli impegni condizionali; 18)
+a) il bilancio patrimoniale, corredato dalle indicazioni sugli impegni condizionali; 19)
 b) la spiegazione delle differenze significative con il preventivo;
-c) l’ elenco dei crediti quadro e d’ impegno con gli importi utilizzati e ancora disponibili;
+c) l’elenco dei crediti quadro e d’impegno con gli importi utilizzati e ancora disponibili;
 d) il conto dei flussi di capitali;
 e) la ripartizione funzionale delle uscite e delle entrate.
 3
-Il consuntivo e il rendiconto devono essere trasmessi al Gran Consiglio entro il 15 aprile dell’ anno
+Il consuntivo e il rendiconto devono essere trasmessi al Gran Consiglio entro il 15 aprile dell’anno
 successivo.
 Capitolo V
 Organi e competenze
 Consiglio di Stato
 Art. 33
 Il Consiglio di Stato ha segnatamente le seguenti competenze:
-a) l’ elaborazione del progetto di preventivo e del consuntivo annuale da trasmettere al Gran Consiglio;
-b) l’ elaborazione e l’ aggiornamento annuale del piano finanziario;
-c) l’ assunzione di impegni per l’ esecuzione delle spese incluse nel preventivo, se non vi è una delega
+a) l’elaborazione del progetto di preventivo e del consuntivo annuale da trasmettere al Gran Consiglio;
+b) l’elaborazione e l’aggiornamento annuale del piano finanziario;
+c)
+l’assunzione di impegni per l’esecuzione delle spese incluse nel preventivo, se non vi è una delega
 particolare ai dipartimenti;
-d) la concessione di sorpassi di credito entro i limiti dell’ art. 29 di questa legge;
+d) la concessione di sorpassi di credito entro i limiti dell’art. 29 di questa legge;
 e)
-l’ acquisizione, l’ alienazione e la gestione di beni immobili che non sono destinati durevolmente all’
-adempimento di compiti pubblici (beni patrimoniali);19)
+l’acquisizione, l’alienazione e la gestione di beni immobili che non sono destinati durevolmente
+all’adempimento di compiti pubblici (beni patrimoniali);20)
 f)
 il cambiamento di destinazione di beni amministrativi, in quanto ciò non implichi investimento in opere
 edili;
 g) il trasferimento nei beni patrimoniali di beni amministrativi mobili non più necessari;
-h) …20)
+h) …21)
 i)
-l’ abbandono di crediti inesigibili o in manifesta sproporzione con i costi di esazione, se non vi è una
+l’abbandono di crediti inesigibili o in manifesta sproporzione con i costi di esazione, se non vi è una
 delega esplicita ai dipartimenti.
 l)
-la designazione dei servizi che sono oggetto di una contabilità analitica ai sensi dell’ art. 21 di questa
-legge.21)
-Dipartimento delle finanze e dell’ economia
-Art. 3422) Al Dipartimento delle finanze e dell’ economia sono affidati i seguenti compiti:
-a) l’ organizzazione di tutto il sistema contabile, degli inventari e dell’ archiviazione dei documenti contabili
+la designazione dei servizi che sono oggetto di una contabilità analitica ai sensi dell’art. 21 di questa
+legge.22)
+Dipartimento delle finanze e dell’economia
+Art. 3423) Al Dipartimento delle finanze e dell’economia sono affidati i seguenti compiti:
+a) l’organizzazione di tutto il sistema contabile, degli inventari e dell’archiviazione dei documenti contabili
 che devono essere comunque conservati per almeno 10 anni in originale oppure, ove la forza legale
-sia garantita, in copia o su altri supporti d’ informazione;
+sia garantita, in copia o su altri supporti d’informazione;
 b) la formulazione di progetti di regolamenti di applicazione sulla gestione ﬁnanziaria e sulla richiesta di
 crediti;
-c) l’ emanazione di direttive sulla gestione finanziaria;
+c) l’emanazione di direttive sulla gestione finanziaria;
 d)
-la preparazione del progetto di piano ﬁnanziario, di preventivo e di consuntivo all’ attenzione del
+la preparazione del progetto di piano ﬁnanziario, di preventivo e di consuntivo all’attenzione del
 Consiglio di Stato;
-
 e)
+l’esame periodico, all’indirizzo del Consiglio di Stato, dell’evoluzione delle spese e dell’adeguatezza
 
-l’ esame periodico, all’ indirizzo del Consiglio di Stato, dell’ evoluzione delle spese e dell’ adeguatezza
 delle entrate;
-f)
 la presa di posizione sulle conseguenze ﬁnanziarie e la legalità delle proposte di messaggio e di
 risoluzione governativa, nonché sui sorpassi dei crediti di preventivo;
 g) la tenuta della contabilità;
 h) …
-i) l’ acquisizione di mezzi finanziari a breve, medio e lungo termine;
+i) l’acquisizione di mezzi finanziari a breve, medio e lungo termine;
 l) la gestione della tesoreria, in particolare la gestione e il piazzamento sicuro e a condizioni favorevoli dei
 beni patrimoniali mobili;
 m) la compilazione di statistiche finanziarie e il coordinamento di quelle elaborate da altri servizi;
-n) l’ autorizzazione ad altri servizi di tenere contabilità separate e ausiliarie, sentito il Controllo cantonale
+n) l’autorizzazione ad altri servizi di tenere contabilità separate e ausiliarie, sentito il Controllo cantonale
 delle finanze;
 o) la consulenza agli altri dipartimenti in materia finanziaria;
-p) la gestione e l’ organizzazione delle attività di controlling nonché la gestione dei dati, le informazioni
-finanziarie e l’ analisi critica della spesa;
+p)
+la gestione e l’organizzazione delle attività di controlling nonché la gestione dei dati, le informazioni
+finanziarie e l’analisi critica della spesa;
 q)
-la veriﬁca e il preavviso al Consiglio di Stato per quanto riguarda le priorità nell’ introduzione della
-contabilità analitica presso i servizi dell’ Amministrazione;
+la veriﬁca e il preavviso al Consiglio di Stato per quanto riguarda le priorità nell’introduzione della
+contabilità analitica presso i servizi dell’Amministrazione;
 r)
-la deﬁnizione delle direttive d’ introduzione, l’ implementazione e la gestione della contabilità analitica
-presso i servizi dell’ Amministrazione che ne fanno richiesta, nel rispetto delle esigenze contabili del
+la deﬁnizione delle direttive d’introduzione, l’implementazione e la gestione della contabilità analitica
+presso i servizi dell’Amministrazione che ne fanno richiesta, nel rispetto delle esigenze contabili del
 Cantone e delle direttive emanate.
+f)
+
 Dipartimenti
 1
 Art. 35
 I Dipartimenti sono responsabili:
 a)
 di formulare le richieste di credito da inserire nel Piano ﬁnanziario e nel preventivo, e le richieste di
-credito quadro e d’ impegno;
-b) di formulare le richieste di trasferimento di crediti nei limiti fissati dell’ art. 29 della presente legge;
-c) d’ eseguire il monitoraggio costante delle spese e delle entrate di loro competenza e di valutare la loro
+credito quadro e d’impegno;
+b) di formulare le richieste di trasferimento di crediti nei limiti fissati dell’art. 29 della presente legge;
+c) d’eseguire il monitoraggio costante delle spese e delle entrate di loro competenza e di valutare la loro
 adeguatezza e opportunità;
 d) di utilizzare parsimoniosamente ed economicamente crediti e valori loro affidati;
 e) di far valere le pretese finanziarie dello Stato verso terzi;
 f)
-di tenere il controllo dei crediti quadro, d’ impegno e di preventivo, nonché gli altri libri ed inventari loro
+di tenere il controllo dei crediti quadro, d’impegno e di preventivo, nonché gli altri libri ed inventari loro
 prescritti;
 g) di formulare le proposte di pagamento con la relativa documentazione;
 h) di gestire le partecipazioni amministrative nei settori di loro competenza, sentito il Dipartimento delle
-finanze e dell’ economia.23)
+finanze e dell’economia.24)
 2
-Una contabilizzazione può essere eseguita unicamente sulla base di un documento scritto emanato dall’
-istanza competente.
+Una contabilizzazione può essere eseguita unicamente sulla base di un documento scritto emanato
+dall’istanza competente.
 3
 Le funzioni di chi è competente ad ordinare una spesa e di chi è incaricato di liquidarla sono di regola
 sottoposte alla separazione personale.
 4
 Una proroga della riscossione di un credito può essere concessa unicamente se questo non viene
-ulteriormente messo in pericolo. Se possibile deve essere richiesta un’ adeguata garanzia.
+ulteriormente messo in pericolo. Se possibile deve essere richiesta un’adeguata garanzia.
 Capitolo VI
-Controllo cantonale delle finanze 24)
+Controllo cantonale delle finanze 25)
 Statuto e competenze del Controllo cantonale
-delle finanze25)
+delle finanze26)
 1
-Art. 3626)
-Il Controllo cantonale delle ﬁnanze è l’ organo amministrativo superiore del Cantone in materia
+Art. 3627)
+Il Controllo cantonale delle ﬁnanze è l’organo amministrativo superiore del Cantone in materia
 di controllo della gestione ﬁnanziaria. Esso coadiuva il Consiglio di Stato per la sorveglianza in materia
-finanziaria e amministrativa e il Gran Consiglio per l’ esercizio dell’ alta vigilanza.
+finanziaria e amministrativa e il Gran Consiglio per l’esercizio dell’alta vigilanza.
 2
 I l Controllo cantonale delle ﬁnanze è organicamente autonomo e indipendente; il Consiglio di Stato
-stabilisce a quale dei suoi membri, escluso il direttore del Dipartimento delle ﬁnanze e dell’ economia, è
+stabilisce a quale dei suoi membri, escluso il direttore del Dipartimento delle ﬁnanze e dell’economia, è
 attribuito amministrativamente.
 3
 Esso ha un potere illimitato di veriﬁca e può eﬀettuare in qualsiasi momento dei controlli con o senza
@@ -537,95 +539,95 @@ Delle verifiche particolari possono essere attribuite al Controllo cantonale del
 dal Consiglio di Stato,
 dalla Commissione della gestione del Gran Consiglio, previa informazione al Consiglio di Stato, che ne
 può completare il mandato.
-Tali compiti devono tenere conto delle risorse a disposizione e dell’ attività regolare annuale pianificata.
+Tali compiti devono tenere conto delle risorse a disposizione e dell’attività regolare annuale pianificata.
 4
 Se un mandato di controllo esige particolari conoscenze tecniche, il Controllo cantonale delle ﬁnanze può
-
-chiedere l’ aiuto di esperti.
+chiedere l’aiuto di esperti.
 5
+
+5
+
 Il direttore del Controllo cantonale delle ﬁnanze è nominato dal Consiglio di Stato con consultazione della
 Commissione della gestione del Gran Consiglio.
 6
-Il Regolamento d’ applicazione del Controllo cantonale delle ﬁnanze è emanato dal Consiglio di Stato con il
+Il Regolamento d’applicazione del Controllo cantonale delle ﬁnanze è emanato dal Consiglio di Stato con il
 preavviso della Commissione della gestione del Gran Consiglio.
 7
 Il Controllo cantonale delle ﬁnanze tratta direttamente con il Consiglio di Stato, con i Dipartimenti, con la
 Cancelleria di Stato, con i servizi e le altre istanze sottoposte al suo controllo e con la Commissione della
 gestione del Gran Consiglio, previa informazione al Consiglio di Stato.
 8
-Il Controllo cantonale delle ﬁnanze elabora annualmente il proprio programma d’ attività che trasmette al
+Il Controllo cantonale delle ﬁnanze elabora annualmente il proprio programma d’attività che trasmette al
 Consiglio di Stato e alla Commissione della gestione del Gran Consiglio. Esso allestisce semestralmente il
-proprio rapporto dell’ attività svolta, che sarà discusso sia con il Consiglio di Stato sia con la Commissione
+proprio rapporto dell’attività svolta, che sarà discusso sia con il Consiglio di Stato sia con la Commissione
 della gestione del Gran Consiglio.
 Principi
-Art. 3727)
+Art. 3728)
 Il Controllo cantonale delle ﬁnanze esercita la sua attività di controllo secondo i principi
 contenuti nella presente legge e secondo quelli generalmente applicati in materia di revisione.
 Estensione dei controlli
 1
-Art. 3828)
-L’ attività del Controllo cantonale delle ﬁnanze si estende a tutta l’ Amministrazione cantonale
-e alle aziende statali la cui autonomia non è disciplinata da una legislazione speciale federale o cantonale.
+Art. 3829)
+L’attività del Controllo cantonale delle ﬁnanze si estende a tutta l’Amministrazione cantonale e
+alle aziende statali la cui autonomia non è disciplinata da una legislazione speciale federale o cantonale.
 2
 Il Controllo cantonale delle ﬁnanze può esaminare enti pubblici e privati ai quali lo Stato delega un compito
 pubblico, concede aiuti finanziari o ai quali partecipa finanziariamente.
 Compiti
 1
 
-Art. 3929)
+Art. 3930)
 Al Controllo cantonale delle finanze competono in particolare:
 a) la verifica dal profilo legale, contabile ed economico della gestione finanziaria e della tenuta dei conti;
 b) il controllo dei libri contabili e della relativa documentazione tenuti dai servizi;
 c) il controllo dei valori e degli inventari del patrimonio statale;
 d)
-l’ esame e la coordinazione delle attività dei servizi dell’ amministrazione con compiti speciﬁci di
+l’esame e la coordinazione delle attività dei servizi dell’amministrazione con compiti speciﬁci di
 revisione e di controllo interni;
-e) …;
+e) …
 f)
-la partecipazione all’ elaborazione di prescrizioni sulle procedure decisionali, il servizio dei pagamenti,
+la partecipazione all’elaborazione di prescrizioni sulle procedure decisionali, il servizio dei pagamenti,
 la tenuta degli inventari e dei conti, il controllo e la revisione;
-g) l’ esame dell’ organizzazione del sistema contabile e delle casse, in modo da garantire l’ eﬃcacia delle
+g) l’esame dell’organizzazione del sistema contabile e delle casse, in modo da garantire l’eﬃcacia delle
 misure di controllo interno;
-h) la verifica del controllo interno presso i servizi dell’ Amministrazione;
+h) la verifica del controllo interno presso i servizi dell’Amministrazione;
 i)
-l’ esame delle applicazioni informatiche sia in fase di sviluppo sia in fase di esercizio, nell’ ambito del
+l’esame delle applicazioni informatiche sia in fase di sviluppo sia in fase di esercizio, nell’ambito del
 controllo interno e della gestione finanziaria;
-l) la verifica della razionalità dell’ organizzazione interna dei servizi dell’ Amministrazione.
+l) la verifica della razionalità dell’organizzazione interna dei servizi dell’Amministrazione.
 2
 A l Controllo cantonale delle ﬁnanze non possono essere attribuite operazioni di natura contabile o
 finanziaria.
-Obbligo d’ informazione
+Obbligo d’informazione
 1
-Art. 4030)
+Art. 4031)
 Le decisioni di natura ﬁnanziaria e contabile del Gran Consiglio, del Consiglio di Stato e dei
 dipartimenti, sono da trasmettere al Controllo cantonale delle finanze.
 2
 Gli organi sottoposti alla vigilanza del Controllo cantonale delle ﬁnanze devono prestare la loro
-collaborazione e mettere a disposizione di quest’ ultimo tutte le informazioni, la documentazione, e gli
-accessi ai loro sistemi informatici, necessari all’ esecuzione di suoi compiti. In tali ambiti, non possono
-invocare l’ obbligo del segreto d’ ufficio.
+collaborazione e mettere a disposizione di quest’ultimo tutte le informazioni, la documentazione, e gli
+accessi ai loro sistemi informatici, necessari all’esecuzione di suoi compiti. In tali ambiti, non possono
+invocare l’obbligo del segreto d’ufficio.
 3
 Gli organi amministrativi con compiti di vigilanza ﬁnanziaria trasmettono i loro rapporti di controllo al
 Controllo cantonale delle finanze. Questo può pronunciarsi sul seguito da dare a tali rapporti.
 Rapporti di revisione
 1
-Art. 4131)
+Art. 4132)
 Il Controllo cantonale delle finanze redige in forma scritta i suoi rapporti di revisione.
 2
-Sulle osservazioni contenute nei rapporti, il Dipartimento o l’ uﬃcio interessato devono prendere posizione
+Sulle osservazioni contenute nei rapporti, il Dipartimento o l’uﬃcio interessato devono prendere posizione
 scritta entro due mesi.
 3
 In caso di divergenze il Consiglio di Stato decide in modo definitivo sui rapporti di revisione contestati.
 4
 Nel caso di rilievi di una certa gravità, il Controllo cantonale delle ﬁnanze informa il Dipartimento
-competente, il Consiglio di Stato, il Dipartimento delle ﬁnanze e dell’ economia e il Presidente della
+competente, il Consiglio di Stato, il Dipartimento delle ﬁnanze e dell’economia e il Presidente della
 Commissione della gestione.
 Il Controllo cantonale delle finanze può proporre gli opportuni provvedimenti.
 5
+Se il Controllo cantonale delle ﬁnanze scopre un’azione punibile amministrativamente o penalmente, esso
 
-5
-
-Se il Controllo cantonale delle ﬁnanze scopre un’ azione punibile amministrativamente o penalmente, esso
 lo comunica al Dipartimento interessato e al Consiglio di Stato, che prendono immediatamente le misure
 necessarie, e informa il Presidente della Commissione della gestione.
 Capitolo VII
@@ -636,15 +638,15 @@ La presente legge abroga la legge sulla gestione ﬁnanziaria e la contabilità 
 luglio 1975.
 Art. 43
 
-…32)
+…33)
 
 Entrata in vigore e pubblicazione
 1
 Art. 44
-Trascorsi i termini per l’ esercizio del diritto di referendum la presente legge è pubblicata nel
+Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
 2
-Il Consiglio di Stato fissa la data e le modalità dell’ entrata in vigore 33).
+Il Consiglio di Stato fissa la data e le modalità dell’entrata in vigore 34).
 
 Pubblicata nel BU 1986, 225.
 
@@ -719,7 +721,7 @@ Art. introdotto dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 18)
 
-Lett. modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Cpv. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 573.
 
 19)
 
@@ -727,31 +729,31 @@ Lett. modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 20)
 
-Lett. abrogata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Lett. modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 21)
 
-Lett. introdotta dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Lett. abrogata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 22)
 
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Lett. introdotta dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 23)
 
-Cpv. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 24)
 
-Titolo del capitolo modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Cpv. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 25)
 
-Nota marginale modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Titolo del capitolo modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 26)
 
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Nota marginale modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 27)
 
@@ -775,8 +777,12 @@ Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 32)
 
-Art. abrogato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 
 33)
+
+Art. abrogato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+
+34)
 
 Entrata in vigore: 1° gennaio 1987 - BU 1986, 225.
