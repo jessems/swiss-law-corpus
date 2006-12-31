@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Kantonsratsreglement"
 lang: "de"
-version: "2006-04-05"
-source: "https://www.lexfind.ch/tolv/76855/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/76863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "pdf"
 ---
@@ -197,7 +197,7 @@ Rates verlangt wird. Im übrigen prüft der Kommissionspräsident, ob die
 Ersatzwahl rechtmässig ist.
 Art. 14ter.35
 Staatswirtschaftliche Kommission
-Art. 15. 36
+Art. 15.36
 1 Die Staatswirtschaftliche Kommission prüft aufgrund der Berichte und
 durch eigene Kontrollen:37
 a) die Amtsführung der Regierung, der ihr unterstellten Verwaltung und der
@@ -207,14 +207,16 @@ c) die Erfüllung der vom Kantonsrat der Regierung erteilten Aufträge.
 2
 Sie kann dem Kantonsrat beantragen, erteilte Aufträge als vordringlich zu
 erklären und für ihre Erledigung eine Frist anzusetzen.
-3 Vorbehalten bleiben die Befugnisse der Rechtspflege- und der
+3 Sie berät Berichte und Anträge der Regierung über Fristverlängerungen zur
+Behandlung von Initiativbegehren vor.
+4
+Vorbehalten bleiben die Befugnisse der Rechtspflege- und der
 Finanzkommission sowie einer ausnahmsweise bestellten besonderen
 Kommission.
 Finanzkommission
+
 Art. 16. 38
-
 1
-
 Die Finanzkommission berät Voranschlag und Staatsrechnung vor und prüft
 durch eigene Kontrollen den gesamten Finanzhaushalt und die Finanzplanung
 des Staates. Sie kann auch zum Finanzgebaren der selbständigen öffentlichen
@@ -225,7 +227,6 @@ besondere Kommission einsetzt.
 3
 Besoldungsvorlagen werden in der Regel der Finanzkommission
 zugewiesen. Sie kann hiefür erweitert werden.
-
 Art. 17. 40
 1
 
@@ -255,7 +256,8 @@ sechs Jahre beschränkt.
 2
 Der Kommissionspräsident darf der Kommission insgesamt acht Jahre
 angehören, davon höchstens sechs Jahre als Präsident.
-3 Diese Beschränkungen gelten nicht für die Redaktionskommission.
+3
+Diese Beschränkungen gelten nicht für die Redaktionskommission.
 4 45
 ...
 b) nichtständige Kommissionen
@@ -267,8 +269,7 @@ Der Kantonsrat bestellt besondere Kommissionen für Vorlagen, die nicht
 durch Reglement oder Beschluss einer ständigen Kommission zugewiesen
 werden. Er bestimmt die Mitgliederzahl und die Fraktion, die den Präsidenten
 stellt. Ausnahmsweise wählt er die Mitglieder und den Präsidenten.
-2
-Ist die Behandlung einer Vorlage dringlich, so beschliesst das Präsidium
+2 Ist die Behandlung einer Vorlage dringlich, so beschliesst das Präsidium
 über die Kommissionsbestellung.
 c) gemeinsame Bestimmungen
 
@@ -285,8 +286,7 @@ Die Kommission kann im Rahmen ihres Auftrages:
 a) die das Geschäft betreffenden Akten einsehen; in Akten, die unter das
 Amtsgeheimnis48 fallen, nimmt die Kommission durch eine Abordnung
 Einblick;
-49
-b) Mitarbeiter des Staates und seiner Anstalten über Sachverhalte befragen;
+b)49 Mitarbeiter des Staates und seiner Anstalten über Sachverhalte befragen;
 c) Besichtigungen durchführen;
 d) sachverständige Dritte befragen und Gutachten einholen;
 e) Interessenvertreter anhören.
@@ -294,8 +294,8 @@ e) Interessenvertreter anhören.
 Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine
 Verantwortlichkeitsklage,50 so kann die Kommission Auskunftspersonen
 einvernehmen.
-3
-Ergeben sich aus Vorladungen und Gutachten erhebliche Kosten, so ist die
+
+3 Ergeben sich aus Vorladungen und Gutachten erhebliche Kosten, so ist die
 
 Zustimmung des Präsidiums einzuholen.
 4
@@ -325,7 +325,8 @@ Versammlungen und Kommissionen, denen sie angehören.
 Die Vertretungen erstatten dem Kantonsrat periodisch Bericht.
 Bestellung und Erneuerung
 Art. 23quater.54
-1 Der Kantonsrat wählt die Vertretungen zu Beginn der Amtsdauer.
+1
+Der Kantonsrat wählt die Vertretungen zu Beginn der Amtsdauer.
 2
 Er legt auf Antrag des Präsidiums Grösse und Zusammensetzung der
 Vertretungen fest. Dabei berücksichtigt er Ziel und Zweck der
@@ -350,7 +351,8 @@ Vorbehalten bleibt die Wahl der Vertretungen.
 2
 Der Kantonsrat legt auf Antrag des Präsidiums den Schlüssel für die
 Zuteilung der Kommissionssitze an die Fraktionen fest.
-3 Der Präsident der vorberatenden Kommission soll in der Regel einer
+3
+Der Präsident der vorberatenden Kommission soll in der Regel einer
 anderen Fraktion angehören als der Vorsteher des zuständigen Departementes.
 Vorbereitung der Geschäfte
 Art. 26. 57
@@ -361,7 +363,8 @@ Art. 27.
 1
 Die Fraktionssekretariate unterstützen die Mitglieder der Fraktion in der
 Amtstätigkeit.
-2 Sie haben Anspruch auf Unterlagen und Auskünfte wie die Ratsmitglieder.
+2
+Sie haben Anspruch auf Unterlagen und Auskünfte wie die Ratsmitglieder.
 
 5. Mitglieder
 Vereidigung
@@ -375,11 +378,10 @@ zu erfüllen, überhaupt die öffentliche Wohlfahrt nach Euern Kräften zu
 fördern, so, wie Ihr es vor Gott und Eurem Gewissen verantworten möget.»
 2
 Nach Vorlesen der Eidesformel ist bei erhobenen Schwurfingern die
+
 Schwurformel nachzusprechen: «Was mir vorgelesen wurde, schwöre ich zu
 tun und zu halten, so wahr mir Gott helfe.»
-
 3
-
 Der Pflichteid wird zu Beginn der Amtsdauer dem gesamten Kantonsrat
 unter dem Geläute aller Glocken der Kathedrale und der St.Laurenzen-Kirche
 vom Ratsmitglied, das die erste Sitzung des Kantonsrates nach einer
@@ -401,20 +403,17 @@ Mitglieder, die das Gelübde leisten, haben es unterzeichnet dem Präsidenten
 einzureichen. Dieser gibt dem Rat davon Kenntnis.
 c) Verweigerung
 Art. 30.
-1
-Wer weder Eid noch Gelübde leistet, darf an den Verhandlungen nicht
+1 Wer weder Eid noch Gelübde leistet, darf an den Verhandlungen nicht
 teilnehmen.
 Würdiges Verhalten
 Art. 31.
-1
-Die Mitglieder sollen sich bei den Verhandlungen der Würde des Rates
+1 Die Mitglieder sollen sich bei den Verhandlungen der Würde des Rates
 entsprechend verhalten und dies auch durch angemessene Kleidung zum
 Ausdruck bringen.
 Interessenbindung
 a) Offenlegung
 Art. 31bis.59
-1
-Bei Amtsantritt legt das Mitglied offen:
+1 Bei Amtsantritt legt das Mitglied offen:
 a) berufliche Tätigkeit und Arbeitgeber;
 b) Tätigkeit in Führungs- und Aufsichtsgremien wirtschaftlicher
 Unternehmen und Körperschaften, Anstalten und Stiftungen des privaten
@@ -424,58 +423,60 @@ Interessengruppen und Verbände;
 d) Mitwirkung in Kommissionen und anderen Organen von Bund, Kanton
 und Gemeinde;
 e) Ausübung wichtiger politischer Ämter.
-2 Das Mitglied meldet wesentliche Veränderungen laufend.
-3
-Bevor sich das Mitglied zu Geschäften äussert, die seine Interessen
+2
+Das Mitglied meldet wesentliche Veränderungen laufend.
+3 Bevor sich das Mitglied zu Geschäften äussert, die seine Interessen
 unmittelbar berühren oder jene Dritter, zu denen es eine wesentliche
 persönliche oder rechtliche Beziehung hat, gibt es seine Interessenbindung
 bekannt.
 b) Register
 Art. 31ter.60
-1 Die Staatskanzlei führt ein Register über die Angaben der Ratsmitglieder.
-2
-Das Register ist öffentlich.
+1
+Die Staatskanzlei führt ein Register über die Angaben der Ratsmitglieder.
+2 Das Register ist öffentlich.
 Ausstand
 Art. 32. 61
-1 Ein Mitglied hat in Ausstand zu treten, wenn:
+1
+Ein Mitglied hat in Ausstand zu treten, wenn:
 a) die Gültigkeit seiner Wahl angefochten ist;
 b) es selbst, ein nächster Angehöriger oder ein privater Auftraggeber an
 einem nicht allgemeinverbindlichen Beschluss des Kantonsrates ein
 unmittelbares privates Interesse hat.
 Rechte
 Art. 33.
-1
-Die Mitglieder haben das Recht:
+1 Die Mitglieder haben das Recht:
 a) sich an der Diskussion zu beteiligen;
 b) zu Vorlagen und zum Verfahren Anträge zu stellen;
 c) Motionen, Postulate, Interpellationen und Einfache Anfragen einzureichen.
 Anspruch auf Unterlagen und Auskünfte
 Art. 34.
 1 Die Mitglieder haben unentgeltlich Anspruch auf:
+
 a) die staatlichen Veröffentlichungen, die zur Ausübung ihres Amtes
 erforderlich sind;
-
 b) mündliche oder schriftliche Auskünfte über Sach- und einfache
 Rechtsfragen, wenn die Auskünfte für die Abklärung eines Antrages oder
 eines Vorstosses notwendig sind.
 
 Einführung
 Art. 35. 62
-1
-Das Präsidium sorgt für die allgemeine Einführung neuer Mitglieder des
+1 Das Präsidium sorgt für die allgemeine Einführung neuer Mitglieder des
 Kantonsrates in die Amtstätigkeit.
 Verantwortlichkeit
 Art. 36. 63
-1 Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen
+1
+Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen
 Kommissionen äussern, nur dem Kantonsrat selbst verantwortlich.64
-2 Der Präsident des Kantonsrates mahnt mündlich oder schriftlich Mitglieder
+2
+Der Präsident des Kantonsrates mahnt mündlich oder schriftlich Mitglieder
 zur Ordnung, die:
 a) Vorschriften des Reglementes missachten;
 b) durch ihre Äusserungen oder ihr Verhalten die Würde des Rates, einzelner
 Mitglieder, anderer Behörden oder von Mitbürgern verletzen;
 c) aus ihrem Amt für sich oder für andere einen privaten Vorteil zu erlangen
 suchen.
-3 Der Präsident kann einem Mitglied im Wiederholungsfall oder bei
+3
+Der Präsident kann einem Mitglied im Wiederholungsfall oder bei
 schwerem Verstoss eine Rüge erteilen oder das Wort entziehen. Bei
 besonders schwerer Verfehlung kann er es aus dem Sitzungssaal weisen. Über
 Einsprachen entscheidet der Kantonsrat.
@@ -484,18 +485,15 @@ Einsprachen entscheidet der Kantonsrat.
 Mitglieder der Regierung
 a) Mitwirkungsrechte
 Art. 37. 66
-1
-Die Regierung lässt an den Sitzungen des Kantonsrates ihre Vorlagen und
+1 Die Regierung lässt an den Sitzungen des Kantonsrates ihre Vorlagen und
 Anträge durch die zuständigen Mitglieder vertreten. Diese haben beratende
 Stimme und das Recht, Anträge zu stellen. Die Mitglieder der Regierung
 erhalten die Beratungsunterlagen wie die Mitglieder des Kantonsrates.
-2
-Der Vorsteher des zuständigen Departementes vertritt die Regierung in den
+2 Der Vorsteher des zuständigen Departementes vertritt die Regierung in den
 Sitzungen der vorberatenden Kommission.
 b) Eidesleistung
 Art. 38. 67
-1
-Die Mitglieder der Regierung leisten bei Amtsantritt und vor Beginn der
+1 Die Mitglieder der Regierung leisten bei Amtsantritt und vor Beginn der
 Amtsdauer vor dem Kantonsrat den Pflichteid oder das Handgelübde.
 2 Die Eidesformel lautet: «Ihr werdet schwören: die Verfassung und Gesetze
 getreulich zu halten, die Pflichten Eures Amtes mit aller Gewissenhaftigkeit,
@@ -505,8 +503,7 @@ Kräften zu fördern, redlich, treu und ohne Falsch, so wie Ihr es vor Gott und
 Eurem Gewissen verantworten möget.» Nach Vorlesen der Eidesformel ist bei
 erhobenen Schwurfingern die Schwurformel nachzusprechen: «Was mir
 vorgelesen wurde, schwöre ich zu tun und zu halten, so wahr mir Gott helfe.»
-3
-Die Handgelübde-Formel lautet: «Ihr werdet geloben: die Verfassung und
+3 Die Handgelübde-Formel lautet: «Ihr werdet geloben: die Verfassung und
 Gesetze getreulich zu halten, die Pflichten Eures Amtes mit aller
 Gewissenhaftigkeit, ohne Ansehen der Person, zu erfüllen, dafür weder Geld
 noch Gabe, sei es mittelbar oder unmittelbar, anzunehmen und die öffentliche
@@ -517,27 +514,27 @@ rechte Hand und sprechen nach: «Das gelobe ich.»
 Regierung
 a) Vorlagen und Anträge
 Art. 39. 68
-1 Die Regierung unterbreitet dem Kantonsrat die erforderlichen Vorlagen.
-2
-Sie hat das Recht, zu Vorlagen und Anträgen aus dem Rat Stellung zu
+1
+Die Regierung unterbreitet dem Kantonsrat die erforderlichen Vorlagen.
+2 Sie hat das Recht, zu Vorlagen und Anträgen aus dem Rat Stellung zu
 nehmen.
 b) Vollzug
 Art. 40. 69
-1 Die Regierung vollzieht die Beschlüsse des Kantonsrates, soweit dieses
-Reglement nichts anderes bestimmt.
-Departement
-
-Art. 41. 70
 1
-Das zuständige Departement stellt der vorberatenden Kommission den
+Die Regierung vollzieht die Beschlüsse des Kantonsrates, soweit dieses
+Reglement nichts anderes bestimmt.
+
+Departement
+Art. 41. 70
+1 Das zuständige Departement stellt der vorberatenden Kommission den
 Sekretär zur Verfügung.
-2 Es beschafft der Kommission die verlangten Unterlagen und ist bei der
+2
+Es beschafft der Kommission die verlangten Unterlagen und ist bei der
 Ausarbeitung von Kommissionsanträgen behilflich.
 3 Es erteilt Auskünfte an Mitglieder des Kantonsrates.
 Beamte und Angestellte
 Art. 42. 71
-1
-Der Kantonsrat fordert die notwendigen Dienste und Auskünfte von
+1 Der Kantonsrat fordert die notwendigen Dienste und Auskünfte von
 Beamten und Angestellten durch Vermittlung des zuständigen Departementes
 an.
 2
@@ -557,21 +554,20 @@ Staatskanzlei an der Diskussion zu beteiligen.73
 3 Er hat im Präsidium beratende Stimme.
 b) Pflichteid
 Art. 44. 74
-1
-Der Staatssekretär leistet den Pflichteid oder das Handgelübde vor dem
+1 Der Staatssekretär leistet den Pflichteid oder das Handgelübde vor dem
 Kantonsrat zusammen mit den Mitgliedern der Regierung.
 Protokollführer
 Art. 45. 75
 1
 Das Präsidium bezeichnet im Einvernehmen mit der Regierung die
 Protokollführer für die Verhandlungen des Kantonsrates.
-2 Die Protokollführer stehen unter unmittelbarer Aufsicht und Leitung des
+2
+Die Protokollführer stehen unter unmittelbarer Aufsicht und Leitung des
 Staatssekretärs.
 3 Der erste Protokollführer vertritt den Staatssekretär im Verhinderungsfall.
 Staatskanzlei
 Art. 46.76
-1
-Die Staatskanzlei besorgt unter Leitung des Staatssekretärs die Sekretariatsund Kanzleigeschäfte des Kantonsrates, indem sie insbesondere:
+1 Die Staatskanzlei besorgt unter Leitung des Staatssekretärs die Sekretariatsund Kanzleigeschäfte des Kantonsrates, indem sie insbesondere:
 a) Protokolle und Beschlüsse des Kantonsrates ausfertigt und zustellt;
 b) die Medien im Auftrag des Kantonsrates und seiner Kommissionen
 informiert;
@@ -585,19 +581,20 @@ unmittelbar erteilt oder Anfragen an das zuständige Departement
 weiterleitet;
 h) den Besuch der Kantonsratsverhandlungen durch geführte Gruppen
 organisiert.
-2 Der Staatskanzlei untersteht der Weibeldienst des Kantonsrates.
-3
-Sie stellt dem Kantonsrat Dokumente und Daten in elektronischer Form zur
+2
+Der Staatskanzlei untersteht der Weibeldienst des Kantonsrates.
+3 Sie stellt dem Kantonsrat Dokumente und Daten in elektronischer Form zur
 Verfügung. Sie unterstützt die elektronische Kommunikation zwischen den
 Organen und den Mitgliedern des Kantonsrates.
 Finanzkontrolle
 Art. 47.
-1
-Die kantonale Finanzkontrolle 77 besorgt das Sekretariat der
+1 Die kantonale Finanzkontrolle 77 besorgt das Sekretariat der
 Finanzkommission.
-2 Sie unterstützt die Finanzkommission. Insbesondere stellt sie ihre
+2
+Sie unterstützt die Finanzkommission. Insbesondere stellt sie ihre
 Revisionsberichte zur Verfügung und führt Revisionsaufträge aus.
 3 Anderen Kommissionen vermittelt sie Unterlagen und Auskünfte auf
+
 Verlangen.
 
 8. Sitzungs- und Arbeitsräume
@@ -617,14 +614,15 @@ Art. 50.
 1
 Der Kommissionspräsident setzt nach Anhören des zuständigen
 Departementes Ort und Zeit der Kommissionssitzung fest.
-2
-Über weitere Kommissionssitzungen entscheidet die Kommission. 80
+2 Über weitere Kommissionssitzungen entscheidet die Kommission. 80
 Sekretär
 Art. 51.
-1 Verfügt die Kommission über kein Sekretariat, so bezeichnet der
+1
+Verfügt die Kommission über kein Sekretariat, so bezeichnet der
 Kommissionspräsident im Einvernehmen mit dem zuständigen Departement
 in der Regel einen Mitarbeiter des Departementes als Sekretär.81
-2 Der Sekretär führt unter Aufsicht des Kommissionspräsidenten das
+2
+Der Sekretär führt unter Aufsicht des Kommissionspräsidenten das
 Protokoll, steht ihm für weitere Dienstleistungen zur Verfügung und
 übermittelt der Staatskanzlei die erforderlichen Angaben und Mitteilungen.
 Weitere Teilnehmer
@@ -647,9 +645,9 @@ Staatsverwaltung, von Sachverständigen und von Interessenvertretern auf die
 Befragung.84
 Einladung
 Art. 54.
-1
-In der Regel stellt das zuständige Departement die Einladungen zu. 85
-2 Organisatorische Mitteilungen obliegen dem Sekretär.
+1 In der Regel stellt das zuständige Departement die Einladungen zu. 85
+2
+Organisatorische Mitteilungen obliegen dem Sekretär.
 Entschuldigung und Rücktritt
 Art. 55.
 1 Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, so
@@ -665,10 +663,9 @@ Der Sekretär führt die Anwesenheitskontrolle der vorberatenden
 Kommission.
 2 Zu Beginn jeder Sitzung haben sich die Mitglieder in eine Liste einzutragen.
 Der Kommissionspräsident kann bei längeren Sitzungen die Anwesenheit der
+
 Mitglieder ein zweites Mal feststellen lassen.
-
 3
-
 Wer sich innert einer Stunde nicht einträgt, gilt als abwesend.
 
 Beratungsfähigkeit
@@ -677,8 +674,7 @@ Art. 56.
 anwesend ist.
 Zirkulationsbeschluss
 Art. 57.
-1
-Die Kommission kann auf Antrag des Präsidenten einen
+1 Die Kommission kann auf Antrag des Präsidenten einen
 Zirkulationsbeschluss fassen, wenn:
 a) eine Sitzung nicht mehr rechtzeitig durchgeführt werden kann;
 b) nebensächliche Punkte zu bereinigen sind.
@@ -692,7 +688,8 @@ Art. 58. 88
 1
 Soweit nichts anderes bestimmt ist, gelten für Kommissionen die
 Verfahrensregeln des Kantonsates.
-2 Der Präsident stimmt mit und gibt bei Stimmengleichheit den
+2
+Der Präsident stimmt mit und gibt bei Stimmengleichheit den
 Stichentscheid.
 3 Die Kommissionsmitglieder dürfen zum gleichen Gegenstand mehr als
 zweimal sprechen.
@@ -717,22 +714,26 @@ Art. 61. 93
 Der Sekretär übermittelt die Kommissionsanträge unmittelbar nach
 Abschluss der Beratungen der Staatskanzlei zur Weiterleitung an den
 Kantonsrat.
-2 Wesentlichen Anträgen lässt die Kommission eine kurze Erläuterung und
+2
+Wesentlichen Anträgen lässt die Kommission eine kurze Erläuterung und
 Begründung zuhanden des Kantonsrates und der Medien beigeben.
 3 Die finanziellen Auswirkungen eines Antrages sind kurz darzulegen.
 Berichte
 a) schriftliche
 Art. 62. 94
 1 Die Kommission kann dem Kantonsrat schriftlich Bericht erstatten.
-2 Die Kommission unterbreitet dem Kantonsrat einen schriftlichen Bericht,
+2
+Die Kommission unterbreitet dem Kantonsrat einen schriftlichen Bericht,
 wenn sie beantragt, auf eine Vorlage nicht einzutreten oder diese in den
 Grundzügen zu ändern.
-3 Die Rechtspflegekommission, die Staatswirtschaftliche Kommission und die
+3
+Die Rechtspflegekommission, die Staatswirtschaftliche Kommission und die
 Finanzkommission erstatten dem Kantonsrat über das Ergebnis ihrer Prüfung
 in der Regel schriftlich Bericht.
 b) mündliche
 Art. 63.
-1 Soweit kein schriftlicher Bericht unterbreitet wird, lässt die Kommission
+1
+Soweit kein schriftlicher Bericht unterbreitet wird, lässt die Kommission
 durch ihren Präsidenten mündlich Bericht erstatten.95
 2 Die Kommission kann einen anderen Berichterstatter bezeichnen.
 3
@@ -987,14 +988,12 @@ noch die bereits in der Rednerliste eingetragenen Mitglieder, der Vertreter der
 Regierung122 und zuletzt der Berichterstatter der vorberatenden Kommission
 das Wort.
 d) Schluss der Diskussion
-Art. 89.
-1
-Wird Schluss der Diskussion verlangt und von der Mehrheit der
+Art. 89.123
+1 Wird Schluss der Diskussion verlangt und von der Mehrheit der
 Ratsmitglieder beschlossen, so wird die Diskussion sofort abgebrochen.
 2 Der Präsident hat vor der Beschlussfassung auf diese Folge hinzuweisen.
-3
-Der Rat kann dem Berichterstatter der vorberatenden Kommission und der
-Regierung123 eine kurze abschliessende Stellungnahme gestatten.
+3 Dem Berichterstatter der vorberatenden Kommission und der Regierung
+steht eine kurze abschliessende Stellungnahme zu.
 e) Abschluss
 Art. 90.
 1
@@ -1032,24 +1031,25 @@ beschliessen.
 Präsident darauf. Nach einer Eintretensdiskussion entfällt die Abstimmung
 über das Eintreten.
 Spezialdiskussion
-Art. 94.
-1 Dem Eintreten folgt die Spezialdiskussion. 127
-2
-Darin können Anträge auf Änderungen oder Ergänzungen gestellt werden.
+Art. 94.127
+1 Dem Eintreten folgt die Spezialdiskussion.
+2 In der Spezialdiskussion werden die Bestimmungen der Vorlage einzeln
+beraten.
 Aufträge
 Art. 95.
-1 Bei der Beratung einer Vorlage können der vorberatenden Kommission, der
+1
+Bei der Beratung einer Vorlage können der vorberatenden Kommission, der
 Regierung128 oder dem Präsidium Aufträge erteilt werden.
 Rückkommensanträge
 Art. 96.
-1 Der Präsident fragt am Ende der Spezialdiskussion, ob
+1
+Der Präsident fragt am Ende der Spezialdiskussion, ob
 Rückkommensanträge gestellt werden.
 2 Der Antragsteller kann darlegen, wie er die Vorlage im Fall des
 Rückkommens geändert sehen will.
 Erledigung
 Art. 97.
-1
-Eine Vorlage kann nur durch Beratung und Verabschiedung, durch
+1 Eine Vorlage kann nur durch Beratung und Verabschiedung, durch
 Nichteintreten oder durch Ablehnung vom Geschäftsverzeichnis abgesetzt
 werden.
 Zweimalige Beratung
@@ -1066,8 +1066,7 @@ b) erste Lesung
 Art. 99.
 1 Der Rat kann in der ersten Lesung die einzelnen Bestimmungen der Vorlage
 annehmen, ändern, streichen oder zurückweisen.
-2
-Wird eine Bestimmung an die Kommission oder an die Regierung 131
+2 Wird eine Bestimmung an die Kommission oder an die Regierung 131
 zurückgewiesen, so wird die erste Lesung in bezug auf diese Bestimmung
 ausgesetzt.
 3 Der Kommissionsberichterstatter kann Anregungen zur Prüfung auf die
@@ -1084,25 +1083,26 @@ andere Bestimmungen der Vorlage zurückkommen.
 durchberaten.
 3 Werden in der zweiten Lesung Anträge eingebracht, die mit den
 Gegenständen der ersten Lesung nicht in unmittelbarem Zusammenhang
-stehen oder nicht spruchreif erscheinen, so sind sie entweder abzulehnen oder
 
+stehen oder nicht spruchreif erscheinen, so sind sie entweder abzulehnen oder
 unter Aussetzen der zweiten Lesung zum Gegenstand einer ersten Lesung zu
 machen.
 
 d) Anträge der Redaktionskommission
 Art. 101.133
-1
-Die Redaktionskommission prüft die Vorlage in der Regel nach der ersten
+1 Die Redaktionskommission prüft die Vorlage in der Regel nach der ersten
 Lesung. Sie unterbreitet der vorberatenden Kommission ihre Anträge sowie
 Hinweise auf inhaltliche Unklarheiten.
 2 Nach der zweiten Lesung bereinigt die Redaktionskommission ihre Anträge
 und lässt sie so bald als möglich dem Kantonsrat austeilen.
-3 Stellt die Redaktionskommission Widersprüche, Unklarheiten oder
+3
+Stellt die Redaktionskommission Widersprüche, Unklarheiten oder
 offensichtliche Lücken fest, so kann sie dem Rat die Wiederaufnahme der
 zweiten Lesung über diese Punkte beantragen.
 e) Schlussabstimmung
 Art. 102.
-1 Die Schlussabstimmung findet in der Regel am letzten Sessionstag statt.
+1
+Die Schlussabstimmung findet in der Regel am letzten Sessionstag statt.
 2 Vor der Schlussabstimmung eröffnet der Präsident die Diskussion über die
 Anträge der Redaktionskommission sowie die allgemeine Diskussion, in
 welcher das Beratungsergebnis gewürdigt und zur Schlussabstimmung
@@ -1116,8 +1116,7 @@ dem Eintreten artikel- oder ziffernweise durchberaten.
 durchgeführt.
 b) Voranschlag und Staatsrechnung
 Art. 104.
-1
-Der Voranschlag wird abschnittweise, die Staatsrechnung
+1 Der Voranschlag wird abschnittweise, die Staatsrechnung
 departementsweise durchberaten.
 2 Am Ende der Beratung wird über die mit der Vorlage verbundenen Anträge
 abgestimmt.
@@ -1131,41 +1130,39 @@ d) Berichte
 Art. 106.135
 1 Berichte, insbesondere Amtsberichte der vom Kantonsrat beaufsichtigten
 Behörden, werden in der Regel abschnittweise beraten.
-2 Nach der Spezialdiskussion stellt der Präsident Kenntnisnahme des
+2
+Nach der Spezialdiskussion stellt der Präsident Kenntnisnahme des
 Berichtes fest.
 c) parlamentarische Vorstösse
 
 Allgemeines
 a) Einreichung
 Art. 107.136
-1 Mitglieder und Fraktionen können Motionen, Postulate, Interpellationen und
+1
+Mitglieder und Fraktionen können Motionen, Postulate, Interpellationen und
 Einfache Anfragen einreichen. Kommissionen können Motionen und
 Postulate einreichen.
 2 Motionen, Postulate und Interpellationen können während, Einfache
 Anfragen auch ausserhalb der Session eingereicht werden. Motionen und
 Postulate einer Kommission können mit den Anträgen zu einer Vorlage auch
 ausserhalb der Session eingereicht werden.
-3
-Der Wortlaut samt Liste der Unterzeichner wird spätestens am Ende der
+3 Der Wortlaut samt Liste der Unterzeichner wird spätestens am Ende der
 Session zur Verfügung gestellt.
 b) Dringlichkeit
-Art. 108.
-1 Der Rat kann die Behandlung einer Motion, eines Postulates oder einer
+Art. 108.137
+1 Der Rat kann die Behandlung einer Motion, eines Postulats oder einer
 Interpellation dringlich erklären, wenn der Antrag am ersten Sessionstag
-gestellt wird.137
 
+innert zweier Stunden nach Sitzungsbeignn gestellt wird.
 2 In diesem Fall wird die Motion, das Postulat oder die Interpellation in der
-
 gleichen Session behandelt.
-3 ...138
 
 c) Rückzug, Umwandlung und Übernahme
 Art. 109.
 1 Der Erstunterzeichner kann:
-a)139 eine Motion zurückziehen oder unter Anpassung des Wortlauts in ein
+a)138 eine Motion zurückziehen oder unter Anpassung des Wortlauts in ein
 Postulat oder in eine Interpellation umwandeln;
-140
-b) ein Postulat zurückziehen oder unter Anpassung des Wortlauts in eine
+b)139 ein Postulat zurückziehen oder unter Anpassung des Wortlauts in eine
 Interpellation umwandeln;
 c) eine Interpellation zurückziehen oder in eine Einfache Anfrage
 umwandeln.
@@ -1176,15 +1173,15 @@ Mitunterzeichner übernommen werden.
 3 Einfache Anfragen können vom Fragesteller zurückgezogen werden.
 d) Zulassung
 Art. 110.
-1
-Wird von der Regierung 141, vom Präsidium oder aus der Mitte des Rates die
+1 Wird von der Regierung 140, vom Präsidium oder aus der Mitte des Rates die
 Zulässigkeit eines Vorstosses bestritten, so unterbreitet das Präsidium dem
 Rat einen kurzen Bericht und einen Antrag.
-2 Der Vorstoss kann nicht behandelt werden, bevor der Rat über die
+2
+Der Vorstoss kann nicht behandelt werden, bevor der Rat über die
 Zulassung beschlossen hat.
 Motion und Postulat
 a) Motion
-Art. 111.142
+Art. 111.141
 1 Mit der Motion erhält die Regierung den Auftrag, den Entwurf einer
 Verfassungsrevision, eines Gesetzes oder eines Kantonsratsbeschlusses
 vorzulegen. Der Auftrag kann Richtlinien über den Inhalt des Entwurfs
@@ -1192,7 +1189,7 @@ umfassen.
 2 Die Motion kann mit einer kurzen schriftlichen Begründung versehen
 werden.
 b) Postulat
-Art. 112.143
+Art. 112.142
 1 Das Postulat enthält den Auftrag an die Regierung:
 a) über einen in die Zuständigkeit des Kantonsrates fallenden Gegenstand
 Bericht zu erstatten und allenfalls Antrag zu stellen;
@@ -1201,22 +1198,26 @@ Gegenstand Bericht zu erstatten.
 c) Einreichung
 Art. 113.
 1 Die Motion oder das Postulat hat den Auftrag knapp zu umschreiben.
-2 Der Präsident weist weitschweifige Motionen und Postulate zur Kürzung an
-den Erstunterzeichner zurück.144
-d) Stellungnahme der Regierung145
-Art. 114.146
-1 Die Regierung 147 nimmt zu den eingereichten Motionen und Postulaten in
+2
+Der Präsident weist weitschweifige Motionen und Postulate zur Kürzung an
+den Erstunterzeichner zurück.143
+d) Stellungnahme der Regierung144
+Art. 114.145
+1 Die Regierung 146 nimmt zu den eingereichten Motionen und Postulaten in
 der Regel auf die nächste Session durch schriftlichen Antrag Stellung.
 e) Eintreten
-Art. 115.148
-1 Der Präsident stellt fest, ob Eintreten auf die Motion oder das Postulat
+Art. 115.147
+1
+Der Präsident stellt fest, ob Eintreten auf die Motion oder das Postulat
 bekämpft wird.
-2 Wird Eintreten nicht bekämpft, stellt der Präsident Eintreten des Rates auf
+2
+Wird Eintreten nicht bekämpft, stellt der Präsident Eintreten des Rates auf
 die Motion oder das Postulat fest.
-3 Wird Eintreten bekämpft, erhält der Erstunterzeichner für höchstens 15
-Minuten das Wort zur Begründung. Will die Regierung die Motion oder das
-Postulat bekämpfen oder eine besondere Erklärung abgeben, erhält ihr
-Vertreter für höchstens 15 Minuten das Wort.
+3 Wird Eintreten bekämpft, wird eine Eintretensdiskussion geführt. Der
+Erstunterzeichner erhält für höchstens 15 Minuten das Wort zur Begründung,
+anschliessend, wer sich an der Diskussion beteiligen will. Will die Regierung
+die Motion oder das Postulat bekämpfen oder eine besondere Erklärung
+abgeben, erhält ihr Vertreter für höchstens 15 Minuten das Wort.
 4 Der Kantonsrat kann eine Motion unter Anpassung des Wortlauts in ein
 Postulat umwandeln. Zuerst wird über Umwandlung, dann über Eintreten
 abgestimmt.
@@ -1228,11 +1229,11 @@ die Spezialdiskussion.
 2 Es können Anträge auf Änderung gestellt werden. Hierauf entscheidet der
 Rat über die Gutheissung der Motion oder des Postulates.
 g) Motionen und Postulate von Kommissionen und Fraktionen
-Art. 117.149
+Art. 117.148
 1
 
 h) Weiterbehandlung
-Art. 118.150
+Art. 118.149
 1 Die Regierung erstattet dem Kantonsrat jährlich Bericht über die
 gutgeheissenen Motionen und Postulate.
 2 Der Kantonsrat kann eine Motion abschreiben, wenn:
@@ -1262,30 +1263,30 @@ a) Einreichung
 Art. 119.
 1
 Die Interpellation enthält Fragen über einen Gegenstand der Staatstätigkeit.
-...151
+...150
 2 Die Interpellation soll die Fragen kurz und klar umschreiben.
 3 Der Präsident weist weitschweifige Interpellationen zur Kürzung an den
-Erstunterzeichner zurück.152
-b) Antwort153
-Art. 120.154
-1 Die Regierung155 antwortet in der Regel schriftlich.
+Erstunterzeichner zurück.151
+b) Antwort152
+Art. 120.153
+1 Die Regierung154 antwortet in der Regel schriftlich.
 2
 Sie kann im Zusammenhang mit der Behandlung einer Vorlage während
 höchstens fünfzehn Minuten mündlich antworten.
-3 156
+3 155
 ...
-c) Antwort 157
-Art. 121.158
+c) Antwort 156
+Art. 121.157
 1
 
 d) Diskussion
-Art. 122.159
-1 Dem Interpellanten und allenfalls dem Vertreter der Regierung steht nach
-der Beantwortung eine kurze Stellungnahme von höchstens drei Minuten
-Dauer zu.
+Art. 122.158
+1 Dem Erstunterzeichner der Interpellation und allenfalls dem Vertreter der
+Regierung steht nach der Beantwortung eine kurze Stellungnahme von
+höchstens drei Minuten Dauer zu.
 2 Der Kantonsrat kann Diskussion beschliessen.
 Einfache Anfrage
-Art. 123.160
+Art. 123.159
 1 Die Einfache Anfrage enthält eine Frage über einen Gegenstand der
 Staatstätigkeit. Sie wird nur vom Fragesteller unterzeichnet.
 2 Die Antwort der Regierung soll knapp sein und wird dem Kantonsrat
@@ -1295,17 +1296,17 @@ Behandlung des Amtsberichtes oder einer Interpellation.
 
 Zuständigkeit von Präsidium und Kommissionen
 Art. 124.
-1 Ist die Regierung161 zur Behandlung eines Vorstosses nicht zuständig, so
+1 Ist die Regierung160 zur Behandlung eines Vorstosses nicht zuständig, so
 tritt das Präsidium oder die ständige Kommission an ihre Stelle.
 d) Fragestunde
 
-Art. 125 und 126. 162
+Art. 125 und 126. 161
 1
 
 e) Eingaben
 
 Überweisung
-Art. 127.163
+Art. 127.162
 1 An den Kantonsrat gerichtete Eingaben werden der
 Rechtspflegekommission überwiesen. Diese kann sie einer anderen ständigen
 Kommission überweisen.
@@ -1313,19 +1314,19 @@ Kommission überweisen.
 Das Präsidium kann die Regierung einladen, dem Kantonsrat einen Bericht
 zu unterbreiten.
 Rückweisung
-Art. 127bis. 164
+Art. 127bis. 163
 1 Der Kommissionspräsident weist weitschweifige oder Sitte und Anstand
 verletzende Eingaben zur Behebung der Mängel zurück.
 2 Er kann die Nichtbehandlung für den Fall androhen, dass die Mängel nicht
 innert gesetzter Frist behoben werden.
 Nichteintreten
-Art. 127ter. 165
+Art. 127ter. 164
 1 Die ständige Kommission kann Eingaben, die offensichtlich unhaltbar sind
 oder ausserhalb der Zuständigkeit des Kantonsrates liegen, durch
 Nichteintreten erledigen, wenn der Beschluss ohne Gegenstimme zustande
 kommt. Andernfalls entscheidet der Kantonsrat.
 Berichterstattung
-Art. 128.166
+Art. 128.165
 1 Die ständige Kommission erstattet dem Kantonsrat über die ihr
 überwiesenen Eingaben mündlich Bericht, soweit sie diese nicht von sich aus
 erledigen konnte.
@@ -1333,7 +1334,7 @@ erledigen konnte.
 Antrag.
 
 3. Abstimmungen
-a) allgemein167
+a) allgemein166
 
 Eröffnung
 Art. 129.
@@ -1348,7 +1349,7 @@ Regel zunächst in eventueller Abstimmung Änderungsanträge einander und
 der obsiegende dem Hauptantrag gegenübergestellt.
 2
 In der Gegenüberstellung wird zuerst über einen Antrag aus der Mitte des
-Rates und dann über den Antrag der Regierung168 oder der Kommission
+Rates und dann über den Antrag der Regierung167 oder der Kommission
 abgestimmt.
 3
 Abweichungen sind zulässig, soweit sie einer klaren Willensbildung dienen.
@@ -1357,7 +1358,7 @@ Art. 131.
 1 Ist eine Abstimmungsfrage teilbar, so kann jedes Mitglied Teilung
 verlangen.
 Erforderliche Mehrheit
-Art. 132.169
+Art. 132.168
 1 In der Abstimmung entscheidet die Mehrheit der stimmenden Mitglieder.
 
 2 Es sind jedoch erforderlich:
@@ -1380,30 +1381,30 @@ Stimme des Präsidenten
 Art. 133.
 1 Der Präsident stimmt nur, wenn Stimmengleichheit festgestellt ist.
 2 Er kann stimmen, wenn eine bestimmte Stimmenzahl vorgeschrieben ist.
-b) Abstimmung mit elektronischer Abstimmungsanlage170
+b) Abstimmung mit elektronischer Abstimmungsanlage169
 
 Stimmabgabe
-Art. 133bis.171
+Art. 133bis.170
 1
 Abgestimmt wird mit der elektronischen Abstimmungsanlage.
 2 Das Präsidium kann Richtlinien erlassen.
 3 Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne
-elektronische Abstimmungsanlage172.
+elektronische Abstimmungsanlage171.
 Bekanntgabe des Ergebnisses
 a) Anzeige
-Art. 133ter. 173
+Art. 133ter. 172
 1 Abstimmungsergebnis und Abstimmungsverhalten werden auf
 Bildschirmen angezeigt.
 2 Der Präsident gibt das Abstimmungsergebnis bekannt.
 b) Namensliste
-Art. 133quater.174
+Art. 133quater.173
 1 Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer
 Namensliste ausgedruckt.
 2 Die Namensliste wird öffentlich zugänglich gemacht.
-c) Abstimmung ohne elektronische Abstimmungsanlage 175
+c) Abstimmung ohne elektronische Abstimmungsanlage 174
 
 Voraussetzungen
-Art. 133quinquies.176
+Art. 133quinquies.175
 1
 Ohne die elektronische Abstimmungsanlage wird abgestimmt:
 a) in besonderen Fällen auf Anordnung des Präsidenten;
@@ -1418,14 +1419,14 @@ unzweifelhaft vorhanden sei, wird die Abstimmung wiederholt.
 b) Abzählen
 Art. 135.
 1 Durch Aufstehen zum Zweck des Abzählens wird abgestimmt:
-a)177 wenn nach Wiederholung der Abstimmung die Stimmenzähler das
+a)176 wenn nach Wiederholung der Abstimmung die Stimmenzähler das
 Handmehr nicht unzweifelhaft feststellen;
-abis)178 wenn ein Ratsmitglied es verlangt;
-b)179 zur Festlegung der nach Art. 132 Abs. 2 dieses Reglementes
+abis)177 wenn ein Ratsmitglied es verlangt;
+b)178 zur Festlegung der nach Art. 132 Abs. 2 dieses Reglementes
 erforderlichen Stimmenanteile;
-c)180
+c)179
 c) Namensaufruf
-Art. 136.181
+Art. 136.180
 
 1
 
@@ -1435,7 +1436,7 @@ nicht teilgenommen hat.
 
 4. Wahlen
 Wahlvorschläge der Fraktionen
-Art. 137.182
+Art. 137.181
 1 Die Fraktionen unterbreiten dem Kantonsrat Wahlvorschläge.
 2 Diese werden den Ratsmitgliedern spätestens zu Beginn der Sitzung
 zugestellt.
@@ -1463,7 +1464,7 @@ Geheime Wahl
 a) im allgemeinen
 Art. 141.
 1 Wahlen sind geheim, soweit dieses Reglement nicht offene Stimmabgabe
-vorschreibt.183 Der Präsident stimmt mit.
+vorschreibt.182 Der Präsident stimmt mit.
 2
 Die Stimmenzähler übergeben den an ihrem Platz anwesenden Mitgliedern
 den Stimmzettel. Der Präsident gibt die Zahl der ausgeteilten Stimmzettel
@@ -1497,21 +1498,21 @@ Kandidat mit der geringsten Stimmenzahl aus der Wahl. Bei
 Stimmengleichheit zieht der Präsident das Los.
 
 d) Eidesleistung
-Art. 143bis. 184
+Art. 143bis. 183
 1 Die vom Kantonsrat gewählten Behördemitglieder leisten bei Amtsantritt
 vor dem Kantonsrat den Pflichteid oder das Handgelübde.
 
-5. Protokoll und Aufzeichnung 185
+5. Protokoll und Aufzeichnung 184
 Kurzprotokoll
-Art. 144.186
+Art. 144.185
 1
-Die Staatskanzlei veröffentlicht nach Sessionsschluss im Amtsblatt 187 ein
+Die Staatskanzlei veröffentlicht nach Sessionsschluss im Amtsblatt 186 ein
 Kurzprotokoll über die Verhandlungen des Kantonsrates.
 2 Für Beschlüsse, die nicht in der Gesetzessammlung veröffentlicht werden,
 ist das Kurzprotokoll massgebend.
 Kantonsratsprotokoll
 a) Inhalt
-Art. 145.188
+Art. 145.187
 1
 Das Kantonsratsprotokoll enthält:
 a) die Bezeichnung der Beratungsgegenstände und -unterlagen;
@@ -1524,11 +1525,10 @@ wenn elektronisch abgestimmt wurde. Das Abstimmungsergebnis wird
 angegeben, wenn abgezählt oder geheim gewählt wurde, zusätzlich das
 Abstimmungsverhalten bei Abstimmung durch Namensaufruf.
 3
-In den Anhang zum Protokoll werden die Beschlüsse des Kantonsrates
-aufgenommen, soweit sie nicht im Amtsblatt oder in der Gesetzessammlung
-veröffentlicht werden.
+Im Amtsblatt werden die Beschlüsse des Kantonsrates veröffentlicht, soweit
+sie nicht in der Gesetzessammlung veröffentlicht werden.
 b) Form
-Art. 146.189
+Art. 146.188
 1
 Die Staatskanzlei erstellt das Protokoll in elektronischer Form ohne Verzug
 und teilt mit, ab wann es zur Verfügung steht.
@@ -1537,69 +1537,75 @@ Kurzfassung ohne Namensnennung erstellt.
 3
 Gedruckte Auszüge des Protokolls werden auf Verlangen zugestellt.
 c) Berichtigungen
-Art. 147.190
+Art. 147.189
 1
 Über die Berichtigung von Fehlern im Protokoll entscheidet das Präsidium
 aufgrund einer Einsprache oder von Amtes wegen.
-2 Einsprachen können innert 14 Tagen, nachdem das Protokoll zur Verfügung
-gestellt wurde, der Staatskanzlei schriftlich eingereicht werden.
+2 Einsprachen können innert vierzehn Tagen, nachdem das Protokoll zur
+Verfügung gestellt wurde, der Staatskanzlei schriftlich eingereicht werden.
 3
-Die Berichtigung wird ohne Verzug in das Protokoll aufgenommen.
-Art. 147bis.191
+Die Berichtigung wird ohne Verzug im Protokoll vorgenommen.
+Art. 147bis.190
 d) Beilagen
-Art. 148.192
-1 Beratungsunterlagen und -ergebnisse werden als Beilagen zum
+Art. 148.191
+1
+Beratungsunterlagen und -ergebnisse werden als Beilagen zum
 Kantonsratsprotokoll aufbewahrt.
 Aufzeichnung
 a) Aufnahme im Wortlaut
-Art. 149.193
+Art. 149.192
 1 Die Verhandlungen des Kantonsrates können zur Erleichterung der
 Protokollführung durch technische Hilfsmittel im Wortlaut aufgenommen
 werden.
-2 Der Kantonsrat kann in besonderen Fällen ein Wortprotokoll beschliessen.
+2
+Der Kantonsrat kann in besonderen Fällen ein Wortprotokoll beschliessen.
 b) elektronisches Abstimmen
-Art. 149bis.194
+Art. 149bis.193
 1
 Die elektronischen Daten der Abstimmungen werden gespeichert, bis das
 Kantonsratsprotokoll massgeblich geworden ist, anschliessend gelöscht.
 
 IV. Entschädigungen
-1. Mitglieder des Kantonsrates195
-
+1. Mitglieder des Kantonsrates194
 Sitzungen
-Art. 150.196
+
+Art. 150.195
 1
 Die Mitglieder des Kantonsrates erhalten für jede Sitzung des Kantonsrates
 und seiner Kommissionen, an der sie teilnehmen, ein Taggeld.
-2
-Wer am gleichen Tag an zwei Sitzungen teilnimmt, erhält ein erhöhtes
+2 Wer am gleichen Tag an zwei Sitzungen teilnimmt, erhält ein erhöhtes
 Taggeld, wenn jede Sitzung mindestens zwei Stunden dauert.
-3 Wer wenigstens an der Hälfte der Sitzung teilnimmt, erhält ein halbes
+3
+Wer wenigstens an der Hälfte der Sitzung teilnimmt, erhält ein halbes
 Taggeld.
 4
 Mitglieder, die ausserhalb des Sitzungsortes wohnen, erhalten je
 Sitzungstag einen Entfernungszuschlag je Strassenkilometer der Hin- und der
 Rückfahrt von und zu ihrem Wohnort.
+Infrastruktur
+Art. 150bis.196
+1
+Die Mitglieder des Kantonsrates erhalten einen Infrastrukturbeitrag je Jahr.
 Besondere Aufträge
 Art. 151.197
 1
 Kommissionsmitglieder, die im Auftrag der Kommission Besichtigungen
 und Besprechungen durchführen, erhalten Taggeld und Entfernungszuschlag
 wie für Sitzungen.
-2
-Mitglieder des Präsidiums, die den Kantonsrat an einem Anlass vertreten,
+2 Mitglieder des Präsidiums, die den Kantonsrat an einem Anlass vertreten,
 erhalten Taggeld und Entfernungszuschlag.
 Kontrolle
 Art. 152.198
-1
-Die Entschädigungen für Sitzungen des Kantonsrates werden aufgrund der
+1 Die Entschädigungen für Sitzungen des Kantonsrates werden aufgrund der
 Anwesenheitskontrolle ausgerichtet.
-2 Die Entschädigungen für Kommissionssitzungen und für besondere
+2
+Die Entschädigungen für Kommissionssitzungen und für besondere
 Aufträge werden aufgrund der vom Kommissionspräsidenten, vom Sekretär
 oder von der Staatskanzlei geprüften Listen ausgerichtet.
 Verpflegung und Unterkunft
 Art. 153.
-1 Dauert eine Kommissionssitzung mindestens drei Stunden, so gehen die
+1
+Dauert eine Kommissionssitzung mindestens drei Stunden, so gehen die
 Kosten der gemeinsamen Verpflegung zulasten des Staates.
 2
 Bei mehrtägigen Kommissionssitzungen trägt der Staat auch die Kosten der
@@ -1607,18 +1613,20 @@ gemeinsam bestellten Unterkunft. In diesem Fall wird der
 Entfernungszuschlag nur einmal ausgerichtet.
 Härtefälle
 Art. 154.199
-1 In Härtefällen wird Mitgliedern des Kantonsrates, die wegen der Teilnahme
+1
+In Härtefällen wird Mitgliedern des Kantonsrates, die wegen der Teilnahme
 an Sitzungen oder der Übernahme besonderer Aufträge einen Verdienstausfall
 erleiden, eine zusätzliche Entschädigung von höchstens zwei Dritteln des
 Taggeldes ausgerichtet.
-2 Die Ausrichtung der zusätzlichen Entschädigung ordnet der Präsident der
+2
+Die Ausrichtung der zusätzlichen Entschädigung ordnet der Präsident der
 Fraktion an, der das Mitglied angehört.
 Mitglieder der Vertretungen
 Art. 154bis.200
-1 Die Mitglieder des Kantonsrates werden für ihre Tätigkeit in Vertretungen
+1
+Die Mitglieder des Kantonsrates werden für ihre Tätigkeit in Vertretungen
 entschädigt.
-2
-Die Entschädigung richtet sich nach den Bestimmungen dieses Reglementes
+2 Die Entschädigung richtet sich nach den Bestimmungen dieses Reglementes
 über die Entschädigung der Mitglieder des Kantonsrates.
 
 2. Präsidenten und Berichterstatter
@@ -1627,26 +1635,27 @@ Art. 155.201
 1
 Der Präsident des Kantonsrates und die Kommissionspräsidenten erhalten
 für die von ihnen geleiteten Sitzungen das doppelte Taggeld.
-Aufwandentschädigung
+Funktionsentschädigung
 Art. 156.202
 1
-Der Präsident des Kantonsrates und die Präsidenten der Rechtspflege-, der
-Staatswirtschaftlichen und der Finanzkommission erhalten eine jährliche
-Aufwandentschädigung.
-2
-Diese wird vom Präsidium festgesetzt.
+Präsident und Vizepräsident des Kantonsrates erhalten eine
+Repräsentationsentschädigung je Amtsjahr.
+2 Die Präsidenten der ständigen Kommissionen erhalten eine
+Aufwandentschädigung je Jahr.
+3
+Das Präsidium legt die Höhe fest.
+
 Ausserordentliche Entschädigung
 Art. 157.
 1 Das Präsidium kann Präsidenten und Berichterstattern von Kommissionen
 eine ausserordentliche Entschädigung zusprechen, wenn sie durch ihre
-
 Aufgabe ungewöhnlich beansprucht werden.
 
 3. Fraktionen
 a) Fraktionssitzungen
 
-Entschädigung der Mitglieder
-a) Sitzungen
+Entschädigung
+a) Mitglieder
 Art. 158.203
 1
 Die Mitglieder des Kantonsrates werden je Session entschädigt für je eine
@@ -1659,10 +1668,16 @@ Jahr entschädigt.
 3 Zur Vorbereitung der Beratung anspruchsvoller Vorlagen kann das
 Präsidium die Ausrichtung der Entschädigung für eine zusätzliche
 Fraktionssitzung beschliessen.
-4 Fraktionspräsidenten erhalten für die von ihnen geleiteten
-Fraktionssitzungen eine Zulage in der Höhe eines Taggeldes.
-b) Berechnung
-Art. 158bis. 204
+b) Präsidenten
+Art. 158bis.204
+1
+Die Fraktionspräsidenten erhalten für die von ihnen geleiteten
+Fraktionssitzungen das doppelte Taggeld.
+2 Sie erhalten eine Aufwandentschädigung je Jahr.
+3
+Das Präsidium legt die Höhe der Aufwandentschädigung fest.
+c) Berechnung
+Art. 158ter. 205
 1 Für die ausserhalb der Sitzungstage des Kantonsrates stattfindende
 vorbereitende Fraktionssitzung erhalten die teilnehmenden Mitglieder des
 Kantonsrates Taggeld und Entfernungszuschlag wie für die Sitzungen des
@@ -1677,7 +1692,7 @@ Sitzungen des Kantonsrates.
 b) übrige Fraktionstätigkeit
 
 Fraktionsvergütung
-Art. 159.205
+Art. 159.206
 1 Die Fraktion erhält vom Staat eine jährliche Vergütung für die Vorbereitung
 der Ratsgeschäfte.
 2
@@ -1685,34 +1700,33 @@ Die Vergütung erstreckt sich auf den Personal- und Sachaufwand des
 Sekretariates sowie auf die Beschaffung von Unterlagen für die
 Fraktionstätigkeit.
 Festsetzung
-Art. 160.206
-1
-Die Fraktionsvergütung setzt sich zusammen aus einem Grundbetrag und
+Art. 160.207
+1 Die Fraktionsvergütung setzt sich zusammen aus einem Grundbetrag und
 einem Zuschlag für jedes Fraktionsmitglied.
 2
 Mitglieder des Kantonsrates, die keiner Fraktion angehören, erhalten eine
 jährliche Vergütung in der Höhe des Zuschlags für jedes Fraktionsmitglied.
-Art. 161.207
+Art. 161.208
 1
 
 V. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 162.
 1
-Das Reglement des Grossen Rates vom 5. Mai 1953 208 wird aufgehoben.
+Das Reglement des Grossen Rates vom 5. Mai 1953 209 wird aufgehoben.
 Vollzugsbeginn
 Art. 163.
-1 Dieses Reglement wird ab 1. Mai 1980 angewendet.
+
+1
+
+Dieses Reglement wird ab 1. Mai 1980 angewendet.
 
 1 Fassung gemäss VI. Nachtrag.
-2 nGS 14-85; nGS 22-2; nGS 26-31; nGS 31-28; nGS 34-2; nGS 38-1. In
-Vollzug ab 1. Mai 1980. Geändert durch Nachtrag vom 27. November 1986,
-nGS 22-1; II. Nachtrag vom 20. Februar 1991, nGS 26-30; III. Nachtrag vom
-1. Dezember 1994, nGS 30-2; IV. Nachtrag vom 3. Dezember 1998, nGS 34-
-
-1; V. Nachtrag vom 29. November 2001, nGS 37-1; VI. Nachtrag vom
-25. September 2002, nGS 37-76; VII. Nachtrag vom 21. September 2004,
-nGS 39-98; VIII. Nachtrag vom 4. April 2006, nGS 41-35.
+2 nGS 14-85; nGS 22-2; nGS 26-31; nGS 31-28; nGS 34-2; nGS 38-1; nGS
+41-36; nGS 41-66. In Vollzug ab 1. Mai 1980. Geändert durch Nachtrag vom
+27. November 1986, nGS 22-1; II. Nachtrag vom 20. Februar 1991, nGS 2630; III. Nachtrag vom 1. Dezember 1994, nGS 30-2; IV. Nachtrag vom
+3. Dezember 1998, nGS 34-1; V. Nachtrag vom 29. November 2001, nGS 371; VI. Nachtrag vom 25. September 2002, nGS 37-76; VII. Nachtrag vom
+21. September 2004, nGS 39-98; VIII. Nachtrag vom 4. April 2006, nGS 4135; IX. Nachtrag vom 26. September 2006, nGS 41-65.
 3 Nunmehr als Präsidium bezeichnet.
 4 Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6:
 «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
@@ -1756,11 +1770,8 @@ Kantonalbank, sGS 861.1 (aufgehoben); Art. 8 GVG, sGS 873.1.
 33 Fassung gemäss VI. Nachtrag.
 34 Fassung gemäss VI. Nachtrag.
 35 Aufgehoben durch VI. Nachtrag.
-36 Fassung gemäss VI. Nachtrag.
-37 Art. 6 Abs. 3 lit. b UG, sGS 217.11; Art.5 Abs. 2 des EG zum BG über
-die Alters- und Hinterlassenenversicherung, sGS 351.1 (aufgehoben); Art. 11
-und 13 des G über die St.Gallische Kantonalbank, sGS 861.1 (aufgehoben);
-Art. 8 GVG, sGS 873.1.
+36 Fassung gemäss IX. Nachtrag.
+37 Art. 6 Abs. 3 Bst. b UG, sGS 217.11; Art. 8 GVG, sGS 873.1.
 38 Fassung gemäss VI. Nachtrag.
 39 Art. 6 Abs. 3 lit. b UG, sGS 217.11; Art.5 Abs. 2 des EG zum BG über
 die Alters- und Hinterlassenenversicherung, sGS 351.1 (aufgehoben); Art. 11
@@ -1775,6 +1786,7 @@ Art. 8 GVG, sGS 873.1.
 46 Fassung gemäss VI. Nachtrag.
 47 Fassung gemäss Nachtrag.
 48 Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen
+
 Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 49 Fassung gemäss IV. Nachtrag.
 50 Siehe auch Art. 12 Abs. 3 DG, sGS 161.3; Art. 19 Abs. 2 und 3 StP, sGS
@@ -1782,7 +1794,6 @@ Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 51 Fassung gemäss VI. Nachtrag.
 52 Fassung gemäss VII. Nachtrag.
 53 Fassung gemäss VII. Nachtrag.
-
 54 Eingefügt durch VII. Nachtrag.
 55 Fassung gemäss VI. Nachtrag.
 56 Fassung gemäss VII. Nachtrag.
@@ -1848,14 +1859,14 @@ Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 114 Fassung gemäss VI. Nachtrag.
 115 Fassung gemäss VI. Nachtrag.
 116 Fassung gemäss VI. Nachtrag.
-117 Fassung gemäss VI. Nachtrag.
-118 Fassung gemäss VI. Nachtrag.
-119 Fassung gemäss VIII. Nachtrag.
-120 Fassung gemäss VIII. Nachtrag.
-121 Fassung gemäss VI. Nachtrag.
-122 Fassung gemäss IV. Nachtrag.
-123 Fassung gemäss IV. Nachtrag.
 
+117
+118
+119
+120
+121
+122
+123
 124
 125
 126
@@ -1921,18 +1932,18 @@ Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 186
 187
 188
-189
-190
-191
-192
-193
-194
-195
 
+Fassung gemäss VI. Nachtrag.
+Fassung gemäss VI. Nachtrag.
+Fassung gemäss VIII. Nachtrag.
+Fassung gemäss VIII. Nachtrag.
+Fassung gemäss VI. Nachtrag.
+Fassung gemäss IV. Nachtrag.
+Fassung gemäss IX. Nachtrag.
 Fassung gemäss VI. Nachtrag.
 Art. 41 RIG, sGS 125.1.
 Fassung gemäss VI. Nachtrag.
-Fassung gemäss IV. Nachtrag.
+Fassung gemäss IX. Nachtrag.
 Fassung gemäss IV. Nachtrag.
 Art. 4 ff. RIG, sGS 125.1.
 Art. 10 RIG, sGS 125.1.
@@ -1942,8 +1953,7 @@ Fassung gemäss VI. Nachtrag.
 Fassung gemäss VI. Nachtrag.
 Fassung gemäss VI. Nachtrag.
 Fassung gemäss VIII. Nachtrag.
-Fassung gemäss Nachtrag.
-Abs. 3 aufgehoben durch II. Nachtrag.
+Fassung gemäss IX. Nachtrag.
 Fassung gemäss II. Nachtrag.
 Fassung gemäss II. Nachtrag.
 Fassung gemäss IV. Nachtrag.
@@ -1953,7 +1963,7 @@ Fassung gemäss III. Nachtrag.
 Fassung gemäss IV. Nachtrag.
 Fassung gemäss Nachtrag.
 Fassung gemäss IV. Nachtrag.
-Fassung gemäss VI. Nachtrag.
+Fassung gemäss IX. Nachtrag.
 Aufgehoben durch III. Nachtrag.
 Fassung gemäss VI. Nachtrag.
 Zweiter Satz aufgehoben durch II. Nachtrag.
@@ -1964,7 +1974,7 @@ Fassung gemäss IV. Nachtrag.
 Abs. 3 aufgehoben durch III. Nachtrag.
 Aufgehoben durch II. Nachtrag.
 Aufgehoben durch II. Nachtrag.
-Fassung gemäss VI. Nachtrag.
+Fassung gemäss IX. Nachtrag.
 Fassung gemäss VI. Nachtrag.
 Fassung gemäss IV. Nachtrag.
 Aufgehoben durch II. Nachtrag.
@@ -1993,26 +2003,28 @@ Fassung gemäss VI. Nachtrag.
 Fasssung gemäss V. Nachtrag.
 Fassung gemäss VI. Nachtrag.
 Art. 7 GGA, sGS 0.1.
+Fassung gemäss IX. Nachtrag.
 Fassung gemäss VIII. Nachtrag.
-Fassung gemäss VIII. Nachtrag.
-Fassung gemäss VIII. Nachtrag.
-Aufgehoben durch VIII. Nachtrag.
-Fassung gemäss VI. Nachtrag.
-Fassung gemäss VIII. Nachtrag.
-Fassung gemäss VI. Nachtrag.
-Fassung gemäss VI. Nachtrag.
 
-196 Fassung gemäss VI. Nachtrag.
+189 Fassung gemäss IX. Nachtrag.
+190 Aufgehoben durch VIII. Nachtrag.
+191 Fassung gemäss VI. Nachtrag.
+192 Fassung gemäss VIII. Nachtrag.
+193 Fassung gemäss VI. Nachtrag.
+194 Fassung gemäss VI. Nachtrag.
+195 Fassung gemäss VI. Nachtrag.
+196 Eingefügt durch IX. Nachtrag.
 197 Fassung gemäss VI. Nachtrag.
 198 Fassung gemäss VI. Nachtrag.
 199 Fassung gemäss VI. Nachtrag.
 200 Fassung gemäss VII. Nachtrag.
 201 Fassung gemäss VI. Nachtrag.
-202 Fassung gemäss VI. Nachtrag.
-203 Fassung gemäss VI. Nachtrag.
-204 Fassung gemäss VI. Nachtrag.
-205 Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der
+202 Fassung gemäss IX. Nachtrag.
+203 Fassung gemäss IX. Nachtrag.
+204 Fassung gemäss IX. Nachtrag.
+205 Eingefügt durch IX. Nachtrag.
+206 Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der
 Fraktionen des Kantosrates, sGS 131.12.
-206 Fassung gemäss VI. Nachtrag.
-207 Aufgehoben durch Nachtrag.
-208 nGS 11-11 und nGS 12-90 (sGS 131.11).
+207 Fassung gemäss VI. Nachtrag.
+208 Aufgehoben durch Nachtrag.
+209 nGS 11-11 und nGS 12-90 (sGS 131.11).
