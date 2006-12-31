@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "419.12"
 title: "Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2000-08-01"
-source: "https://www.lexfind.ch/tolv/78363/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/78366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15719"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung zum Gesetz über
 Ausbildungsbeiträge
 (Stipendienverordnung)
-RRB vom 2. Juli 1985
+RRB vom 2. Juli 1985 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 14 des Gesetzes über Ausbildungsbeiträge (Stipendien1
@@ -33,13 +33,13 @@ Schulen;
 c) Ausbildung am Schweizerischen Institut für Berufspädagogik;
 d) Studium an öffentlichen Universitäten und technischen und wirtschaftswissenschaftlichen Hochschulen;
 e) Ausbildung in lehrvertraglich geregelten Berufs- oder Anlehren in
-Industrie, Gewerbe, Handel, Verkehr, Land- und Forstwirtschaft, Verwaltung und öffentlichen Diensten sowie in medizinischen Hilfsberufen ;
-f) Ausbildung an Fachschulen, Heimerzieher- und Sozialarbeiterschulen ;
+Industrie, Gewerbe, Handel, Verkehr, Land- und Forstwirtschaft, Verwaltung und öffentlichen Diensten sowie in medizinischen Hilfsberufen;
+f) Ausbildung an Fachschulen, Heimerzieher- und Sozialarbeiterschulen;
 g) Bäuerinnenausbildung an der kantonalen hauswirtschaftlichen Schule
 Wallierhof;
 h) Unter Vorbehalt von § 2 dieser Verordnung die Weiterbildung nach
 dem Bundesgesetz über die Berufsbildung, Vorbereitungskurse für die
-Berufs- oder höhere Fachprüfung und Umschulungs- und Weiterbildungskurse an vom Bund anerkannten Institutionen ;
+Berufs- oder höhere Fachprüfung und Umschulungs- und Weiterbildungskurse an vom Bund anerkannten Institutionen;
 i)
 
 Ausbildung an höheren technischen und landwirtschaftlichen Lehranstalten, höheren Wirtschafts- und Verwaltungsschulen, heilpädagogischen und psychologischen Seminarien, Dolmetscherschulen und
@@ -57,15 +57,19 @@ BGS 419.11.
 419.12
 k) Ausbildung an Konservatorien und Schulen für künstlerische Berufe.
 2
-Im Einzelfall entscheidet die Stipendienabteilung des Erziehungs-Departements (im folgenden Stipendienabteilung genannt) über die Anerkennung der Ausbildung.
+Im Einzelfall entscheidet die Stipendienabteilung des Departementes für
+1
+Bildung und Kultur ) (im folgenden Stipendienabteilung genannt) über die
+Anerkennung der Ausbildung.
 § 2.
 Berufliche Fortbildung
-1
 An den Besuch von Schulen und Kursen zur beruflichen Fortbildung werden keine Beiträge geleistet.
 2
 Als berufliche Fortbildung gilt der Besuch von Schulen und Kursen zur
 Erhaltung und Neuerwerbung von Kenntnissen in einer bereits erreichten
 Berufsstufe.
+1
+
 § 3.
 Zweiter Bildungsweg G § 2 Abs. 3
 Als Absolventen des zweiten Bildungsweges gelten Personen, die bereits
@@ -103,7 +107,14 @@ normalerweise benötigt wird.
 Bei der Beitragsgewährung ist die in der betreffenden Ausbildung bereits
 absolvierte Zeit mitzuberücksichtigen, unabhängig davon, ob dafür Beiträge ausgerichtet wurden oder nicht.
 
+________________
+1
+
+)
+
 2
+
+neue Departementsbezeichnung ab 1. August 2000.
 
 419.12
 II. Bemessung der Stipendien
@@ -123,21 +134,23 @@ c) Reisekosten vom Wohn- zum Ausbildungsort (Auslagen für den günstigsten Fahr
 d) Lebenshaltungskosten bis zu folgenden Höchstbeträgen:
 - Unterkunft und Verpflegung:
 3
-- 4800 Franken ) bei Unterkunft und Verpflegung zu Hause,
+- 4'800 Franken ) bei Unterkunft und Verpflegung zu Hause,
 4
-- 6000 Franken ) bei Unterkunft zu Hause und Mittagessen auswärts,
-- 10400 Franken bei Unterkunft und Verpflegung auswärts. Bei Lehrlingen, Mittelschülern und Fachschülern bis zum zurückgelegten 20. Altersjahr wird Unterkunft im Elternhaus vorausgesetzt, sofern der Ausbildungsort vom Wohnort der Eltern des Bewerbers in der Regel in5
-nerhalb einer Stunde erreichbar ist. )
-- Kleidung/Wäsche: 600 Franken bei Lehrlingen, Mittelschülern und Fachschülern bis zum zurückgelegten 20. Altersjahr bzw. 1800 Franken bei
-6
-allen übrigen ledigen Personen; 3500 Franken für Verheiratete. )
-- Krankenversicherung, Arzt: 1200 Franken für Ledige bzw. 2500 Franken
+- 6'000 Franken ) bei Unterkunft zu Hause und Mittagessen auswärts,
+- 10'400 Franken bei Unterkunft und Verpflegung auswärts. Bei
+Lehrlingen, Mittelschülern und Fachschülern bis zum zurückgelegten 20. Altersjahr wird Unterkunft im Elternhaus vorausgesetzt, sofern der Ausbildungsort vom Wohnort der Eltern des Bewerbers in
+5
+der Regel innerhalb einer Stunde erreichbar ist. )
+- Kleidung/Wäsche: 600 Franken bei Lehrlingen, Mittelschülern und
+Fachschülern bis zum zurückgelegten 20. Altersjahr bzw. 1'800 Franken bei allen übrigen ledigen Personen; 3'500 Franken für Verheira6
+tete und eingetragene Partner. )
+- Krankenversicherung, Arzt: 1'200 Franken für Ledige bzw. 2'500
 7
-für Verheiratete. )
+Franken für Verheiratete und eingetragene Partner. )
 2
-Für Verheiratete gelten pro Jahr höchstens 31’500 Franken zuzüglich
-8
-3000 Franken je Kind, als anrechenbare Lebenshaltungskosten. )
+Für Verheiratete und eingetragene Partner gelten pro Jahr höchstens
+31'500 Franken zuzüglich 3'000 Franken je Kind als anrechenbare Lebens8
+haltungskosten. )
 3
 Liegen die Ausbildungs- und Lebenshaltungskosten eines Bewerbers
 wesentlich über den anerkannten Ansätzen, kann dies die Stipendienabteilung bei der Festsetzung der Stipendien angemessen berücksichtigen.
@@ -150,13 +163,7 @@ a) Grundsatz
 1
 Die zumutbaren jährlichen Leistungen der Eltern des Bewerbers sind in
 einer Tabelle im Anhang dieser Verordnung festgesetzt.
-2
-Massgebend für die zu berücksichtigenden Verhältnisse ist im Einzelfall
-die rechtskräftige Steuerveranlagung des vorletzten Jahres.
-3
-Den Eltern gleichgestellt sind
-a) der überlebende Elternteil und, wenn die Erbschaft noch nicht geteilt
-ist, die Erbengemeinschaft;
+
 ________________
 1
 
@@ -183,14 +190,22 @@ Fassung vom 9. Juli 1991; GS 92, 165.
 Fassung vom 9. Juli 1991; GS 92, 165.
 Fassung vom 9. Juli 1991; GS 92, 165.
 Fassung vom 12. September 1995; GS 93, 643.
-Fassung vom 12. September 1995; GS 93, 643.
-Fassung vom 9. Juli 1991; GS 92, 165.
-Fassung vom 9. Juli 1991; GS 92, 165.
+§ 6 Absatz 1 Buchstabe d Lemma 2 Fassung vom 21. November 2006.
+§ 6 Absatz 1 Buchstabe d Lemma 3 Fassung vom 21. November 2006.
+§ 6 Absatz 2 Fassung vom 21. November 2006.
 § 7 Fassung vom 19. Juni 2000
 
 3
 
 419.12
+2
+
+Massgebend für die zu berücksichtigenden Verhältnisse ist im Einzelfall
+die rechtskräftige Steuerveranlagung des vorletzten Jahres.
+3
+Den Eltern gleichgestellt sind
+a) der überlebende Elternteil und, wenn die Erbschaft noch nicht geteilt
+ist, die Erbengemeinschaft;
 b) Adoptiveltern.
 4
 Die Unterstützungspflicht der Stiefeltern wird angemessen berücksichtigt.
@@ -237,10 +252,6 @@ wird voll als Eigenleistung angerechnet. Lehrlingen wird ein Freibetrag
 von 1000 Franken zugestanden.
 2
 In Härtefällen kann der Freibetrag erhöht werden.
-§ 11. b) ohne vertraglichen Ausbildungslohn
-Bewerber ohne vertraglichen Ausbildungslohn, die pro Jahr mehr als fünf
-Wochen Ferien beziehen, haben grundsätzlich folgenden Eigenerwerb zu
-erbringen:
 
 ________________
 1
@@ -264,6 +275,10 @@ Fassung vom 1. Juli 1986; GS 90, 505.
 § 10 Fassung vom 13. Dezember 1988; GS 91, 236.
 
 419.12
+§ 11. b) ohne vertraglichen Ausbildungslohn
+Bewerber ohne vertraglichen Ausbildungslohn, die pro Jahr mehr als fünf
+Wochen Ferien beziehen, haben grundsätzlich folgenden Eigenerwerb zu
+erbringen:
 a) Mittelschüler, Seminaristen,
 1
 Fachschüler in Erstausbildung
@@ -281,17 +296,18 @@ angerechnet. )
 In jedem Fall wird das Reinvermögen des Bewerbers, soweit es 30’000
 4
 Franken ) übersteigt, angerechnet und auf die voraussichtlich noch verbleibende Dauer der Ausbildung verteilt.
-§ 13.
-
-d) Berücksichtigung des Einkommens und Vermögens der
-Ehegatten
-1
-Dem Nettoeinkommen des Bewerbers werden mit Ausnahme eines Freibetrages von 20’000 Franken auch das tatsächliche und, sofern der Bewerber verheiratet und kinderlos ist, das nach den Umständen mögliche
-Nettoeinkommen seines Ehegatten zugerechnet.
-2
-Das 50’000 Franken übersteigende Reinvermögen des Ehegatten wird im
-Umfang von 10% berücksichtigt.
 5
+
+§ 13. ) d) Berücksichtigung des Einkommens und Vermögens der
+Ehegatten oder des eingetragenen Partners
+1
+Dem Nettoeinkommen des Bewerbers werden mit Ausnahme eines Freibetrages von 20'000 Franken auch das tatsächliche und, sofern der Bewerber verheiratet ist oder in eingetragener Partnerschaft lebt und kinderlos
+ist, das nach den Umständen mögliche Nettoeinkommen seines Ehegatten
+oder seines eingetragenen Partners angerechnet.
+2
+Das 50'000 Franken übersteigende Reinvermögen des Ehegatten oder
+seines eingetragenen Partners wird im Umfang von 10% berücksichtigt.
+6
 
 § 14. ) Beiträge Dritter G § 8 Abs. 1
 1
@@ -306,12 +322,7 @@ reduziert werden.
 Stipendien Dritter, insbesondere auch Stipendien von Einwohner- oder
 Bürgergemeinden, sind in vollem Umfang anzurechnen, sofern sie nicht
 dazu dienen, einen Härtefall zu mildern.
-§ 15. Veränderte Verhältnisse
-Verändern sich die für die Berechnung massgebenden Faktoren, kann das
-Stipendium auf Gesuch hin neu festgesetzt werden, wenn aus wirtschaftlichen Gründen die Ausbildung sonst nicht mehr fortgesetzt werden könnte.
-§ 16. Beurlaubung
-Für die Zeit einer Beurlaubung von der Ausbildung besteht kein Anspruch
-auf Beiträge. Ausbildungsbeiträge sind entsprechend zu kürzen.
+
 ________________
 1
 
@@ -322,6 +333,8 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
@@ -329,11 +342,18 @@ Fassung vom 9. Juli 1991; GS 92, 165.
 Fassung vom 9. Juli 1991; GS 92, 165.
 Fassung vom 1. Juli 1986; GS 90, 505.
 Fassung vom 1. Juli 1986; GS 90, 505.
+§ 13 Fassung vom 21. November 2006.
 § 14 Fassung vom 13. Dezember 1988.
 
 5
 
 419.12
+§ 15. Veränderte Verhältnisse
+Verändern sich die für die Berechnung massgebenden Faktoren, kann das
+Stipendium auf Gesuch hin neu festgesetzt werden, wenn aus wirtschaftlichen Gründen die Ausbildung sonst nicht mehr fortgesetzt werden könnte.
+§ 16. Beurlaubung
+Für die Zeit einer Beurlaubung von der Ausbildung besteht kein Anspruch
+auf Beiträge. Ausbildungsbeiträge sind entsprechend zu kürzen.
 § 17.
 
 Mindeststipendium nach G § 9 Abs. 3 bei einer Ausbildung von
@@ -351,48 +371,42 @@ gesetzlichen Vertreters notwendig.
 2
 Darlehen können insbesondere ausbezahlt werden, wenn
 a) der geleistete Stipendienbetrag die von der Verordnung anerkannten
-1
-Ausbildungskosten ungedeckt lässt oder )
-b) ausserordentliche oder unvorhersehbare Lebenshaltungs- oder Ausbildungskosten anfallen
-und die finanziellen Möglichkeiten des Bewerbers, seines Ehegatten oder
-seiner Eltern es verunmöglichen, diese Ausgaben zu bestreiten.
+Ausbildungskosten ungedeckt lässt oder
+b) ausserordentliche oder unvorhersehbare Lebenshaltungs- oder Ausbildungskosten anfallen und die finanziellen Möglichkeiten des Bewerbers, seines Ehegatten, seines eingetragenen Partners oder seiner El1
+tern es verunmöglichen, diese Ausgaben zu bestreiten. )
 § 19. Bemessung
 Die Höhe der Darlehen bemisst sich nach den vom Bewerber tatsächlich
 ausgewiesenen Ausbildungskosten und dessen wirtschaftlichen Verhältnissen.
 § 20. Auszahlung und Sicherstellung
+1
 Die Stipendienabteilung zahlt Darlehen nur gegen eine schriftliche
 Schuldanerkennung aus. Anstelle unmündiger Bewerber hat der Vertreter
 der elterlichen Gewalt bzw. der gesetzliche Vertreter die Schuldanerkennung zu unterzeichnen.
 2
 Die Stipendienabteilung kann von den Darlehensnehmern für die empfangenen Darlehen Sicherstellung verlangen. Ab einer Darlehenshöhe von
 30’000 Franken ist eine Solidarbürgschaft zu leisten.
-1
-
-§ 21. Verzinsung und Rückzahlung
-1
-Soweit Darlehen zu verzinsen sind, ist dafür der durchschnittliche auf
-¼% gerundete Zinsfuss für Althypotheken im 1. Rang der Kantonalbanken
-gemäss dem Bulletin der Schweizerischen Nationalbank jeweiliger Stand
-2
-November des Vorjahres massgebend. )
-2
-Sie sind innert acht Jahren nach Abschluss der Ausbildung nach einem
-zusammen mit der Stipendienabteilung erstellten Plan zurückzuzahlen.
 
 ________________
 1
 
 )
-)
-
-2
 
 6
 
-Fassung vom 1. Juli 1986; GS 90, 505.
-§ 21 Abs. 1 Fassung vom 12. September 1995; GS 93, 643.
+§ 18 Absatz 2 Fassung vom 21. November 2006.
 
 419.12
+§ 21. Verzinsung und Rückzahlung
+Soweit Darlehen zu verzinsen sind, ist dafür der durchschnittliche auf
+¼% gerundete Zinsfuss für Althypotheken im 1. Rang der Kantonalbanken
+gemäss dem Bulletin der Schweizerischen Nationalbank jeweiliger Stand
+1
+November des Vorjahres massgebend. )
+2
+Sie sind innert acht Jahren nach Abschluss der Ausbildung nach einem
+zusammen mit der Stipendienabteilung erstellten Plan zurückzuzahlen.
+1
+
 IV. Rückerstattung
 § 22. Bei Täuschung oder Zweckentfremdung G § 11 Abs .1
 Ausbildungsbeiträge, die durch unwahre Angaben oder Verheimlichung
@@ -423,6 +437,16 @@ Die für die Bewerbung notwendigen Formulare sind unter Vorbehalt der
 Absätze 2 und 3 bei der Stipendienabteilung ZU beziehen.
 2
 Schüler der Kantonsschulen Solothurn und Olten, des Regionalen Gymnasiums Laufental-Thierstein sowie Absolventen des Arbeitslehrerinnen- und
+________________
+1
+
+)
+
+§ 21 Absatz 1 Fassung vom 12. September 1995; GS 93, 643.
+
+7
+
+419.12
 des Kindergärtnerinnenseminars haben die Formulare bei der Schulleitung
 zu beziehen und einzureichen. Diese leitet sie mit ihrer Stellungnahme
 gesamthaft der Stipendienabteilung weiter.
@@ -435,10 +459,6 @@ Gesuche
 a) Inhalt
 Gesuche um Ausbildungsbeiträge sind jeweils für ein Jahr einzureichen.
 Sie haben Aufschluss zu geben über
-
-7
-
-419.12
 a) die Familien- und persönlichen Verhältnisse des Bewerbers, soweit dies
 für die Beurteilung des Gesuches notwendig ist;
 b) das Ausbildungsziel, die voraussichtliche Dauer der Ausbildung und die
@@ -446,24 +466,26 @@ zu besuchende Ausbildungsstätte;
 c) die bisherige Ausbildung des Bewerbers;
 d) die Ausbildungskosten;
 e) sämtliche Einnahmen des Bewerbers, seiner Eltern und gegebenenfalls
-seines Ehegatten.
 1
+seines Ehegatten oder seines eingetragenen Partners. )
+2
 
 § 28. ) b) Beilagen
 1
 Dem ersten Gesuch sind beizulegen:
 a) ein Ausweis darüber, dass der Bewerber regulärer Schüler der im Gesuch genannten Ausbildungsstätte ist;
-b) die rechtskräftige Steuerveranlagung des vorletzten Jahres des Bewerbers, seiner Eltern und gegebenenfalls seines Ehegatten einschliesslich
-Faktoren zur Veranlagung.
+b) die rechtskräftige Steuerveranlagung des vorletzten Jahres des Bewerbers, seiner Eltern und gegebenenfalls seines Ehegatten oder seines
+3
+eingetragenen Partners einschliesslich Faktoren zur Veranlagung. )
 2
 Den folgenden Gesuchen sind nur noch beizulegen:
 a) Angaben über den Stand der Ausbildung (Zwischenzeugnisse, Prüfungsausweise, künftige Ausbildungsdauer usw.)
-b) die rechtskräftige Steuerveranlagung des vorletzten Jahres des Bewerbers, seiner Eltern und gegebenenfalls seines Ehegatten einschliesslich
-Faktoren zur Veranlagung.
-2
+c) die rechtskräftige Steuerveranlagung des vorletzten Jahres des Bewerbers, seiner Eltern und gegebenenfalls seines Ehegatten oder seines
+4
+eingetragenen Partners einschliesslich Faktoren zur Veranlagung. )
+5
 
 § 29. ) Eingabefristen
-1
 Gesuche um Ausbildungsbeiträge sind, unter Vorbehalt der Absätze 2
 und 3, einzureichen:
 a) bei Beginn der Ausbildung in der ersten Jahreshälfte bis spätestens
@@ -472,34 +494,46 @@ b) bei Beginn der Ausbildung in der zweiten Jahreshälfte bis spätestens
 15. November.
 2
 Schüler der Kantonsschulen Solothurn und Olten, des Regionalen Gymnasiums Laufental-Thierstein sowie Absolventen des Arbeitslehrerinnen- und
+1
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+8
+
+§ 27 Buchstabe e Fassung vom 21. November 2006.
+§ 28 Fassung vom 19. Juni 2000.
+§ 28 Absatz 1 Buchtabe b Fassung vom 21. November 2006.
+§ 28 Absatz 2 Buchtabe b Fassung vom 21. November 2006.
+§ 29 Fassung vom 7. April 1987. GS 90, 844.
+
+419.12
 des Kindergärtnerinnenseminars haben ihre Gesuche innert drei Wochen
 nach Beginn des Schuljahres der Schulleitung abzugeben.
-3
 Falls die Ausbildung in der ersten Jahreshälfte beginnt, haben Schüler der
 gewerblich-industriellen und der kaufmännischen Berufsschulen ihre Gesuche bis spätestens 31. Juli bei der Stipendienabteilung einzureichen.
 4
 Treffen Gesuche verspätet ein, so werden die Beiträge im Verhältnis zur
 zeitlichen Verspätung gekürzt, soweit der Bewerber keine ernsthaften
 Entschuldigungsgründe vorbringen kann.
+3
+
 § 30. Meldepflicht G § 10
 Für Schüler der Kantonsschulen Solothurn und Olten, des Regionalen
 Gymnasiums Laufental-Thierstein sowie für Absolventen des Arbeitslehrerinnen- und des Kindergärtnerinnenseminars sind Mutationen im Sinne
 von § 10 des Gesetzes von der betreffenden Schulleitung zu melden.
-________________
-1
-
-)
-)
-
-2
-
-8
-
-§ 28 Fassung vom 19. Juni 2000.
-§ 29 Fassung vom 7. April 1987. GS 90, 844.
-
-419.12
 § 31. Auszahlung von Stipendien
+1
 Stipendien werden, unter Vorbehalt von Absatz 2, in zwei gleichen Raten
 auf Anweisung der Stipendienabteilung von der Staatskasse ausbezahlt.
 2
@@ -510,8 +544,6 @@ Vor Bezug der zweiten Rate ist der Stipendienabteilung eine Bescheinigung über 
 Raten, die für das Wintersemester nicht bis spätestens 15. Dezember und
 für das Sommersemester nicht bis spätestens 15. Juni bezogen werden,
 verfallen.
-1
-
 § 32. Auszahlung von Darlehen
 Darlehen werden in der Regel nicht in Raten ausbezahlt.
 § 33. Auszahlungsort
@@ -530,27 +562,12 @@ ter 2
 § 34 . ) Übergangsregelung und Überbrückung der Bemessungslücke
 Für das Kalenderjahr 2000 ist für die zu berücksichtigenden Verhältnisse
 im Einzelfall die rechtskräftige Steuerveranlagung des Jahres 1999, für die
-Kalenderjahre 2001 und 2002 die ordentliche Veranlagung des Steuerjahres 2000, ohne Berücksichtigung einer allfälligen Revision nach § 277 des
-Gesetzes über die Staats- und Gemeindesteuern gemäss Kantonsratsbeschluss vom 30. Juni 1999 massgebend.
-§ 35. Aufhebung bisheriger Vorschriften
-Mit dem Inkrafttreten dieser Verordnung werden alle damit in Widerspruch stehenden Erlasse aufgehoben, insbesondere die Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge (Stipendienverordnung) vom
-3
-4
-11. September 1973 ), die dazugehörenden Tabellen vom 1. Oktober 1979 )
-5
-und der Regierungsratsbeschluss vom 26. Januar 1972 ).
-
 ________________
 1
 
 )
 )
-3
-)
-4
-)
-5
-)
+
 2
 
 bis
@@ -558,24 +575,40 @@ bis
 § 34 eingefügt am 29. März 1988; GS 91, 36.
 ter
 § 34 eingefügt am 19. Juni 2000.
-GS 86, 215.
-In der amtlichen Sammlung nicht publiziert.
-In der amtlichen Sammlung nicht publiziert.
 
 9
 
 419.12
-§ 36. Inkrafttreten
+Kalenderjahre 2001 und 2002 die ordentliche Veranlagung des Steuerjahres 2000, ohne Berücksichtigung einer allfälligen Revision nach § 277 des
+Gesetzes über die Staats- und Gemeindesteuern gemäss Kantonsratsbeschluss vom 30. Juni 1999 massgebend.
+§ 35. Aufhebung bisheriger Vorschriften
+Mit dem Inkrafttreten dieser Verordnung werden alle damit in Widerspruch stehenden Erlasse aufgehoben, insbesondere die Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge (Stipendienverordnung) vom
 1
+2
+11. September 1973 ), die dazugehörenden Tabellen vom 1. Oktober 1979 )
+3
+und der Regierungsratsbeschluss vom 26. Januar 1972 ).
+§ 36. Inkrafttreten
+4
 Diese Verordnung tritt am 1. August 1985 in Kraft. )
 
 ________________
 1
 
 )
+)
+)
+4
+)
+2
+3
 
 10
 
+GS 86, 215.
+In der amtlichen Sammlung nicht publiziert.
+In der amtlichen Sammlung nicht publiziert.
 Inkrafttreten der Änderungen vom:
 - 12. September 1995 am 1. Januar 1996;
-- 19. Juni 2000 am 1. August 2000.
+- 19. Juni 2000 am 1. August 2000;
+- 21. November 2006 am 1. Januar 2007.
