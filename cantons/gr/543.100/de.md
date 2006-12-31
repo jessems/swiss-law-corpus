@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "543.100"
 title: "Gesetz über die berufliche Vorsorge"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/44857/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8343"
 format: "pdf"
 ---
@@ -44,16 +44,8 @@ Schwierigkeit der Sache und sind von den Leistungsempfängerinnen oder Leistungs
 zu tragen.
 Art.
 
-3
+3 5
 
-Rechtspflege
-
-1 Das Verwaltungsgericht beurteilt als einzige Instanz Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und
-
-Anspruchsberechtigten.
-2 Auf das Verfahren finden Artikel 10 und 11 der Verordnung über das Verfahren in Sozialversicherungsstreitsachen 5
-
-entsprechende Anwendung.
 Art.
 
 4
@@ -82,7 +74,8 @@ SR 210
 
 5
 
-BR 542.300
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3318, am 1. Januar
+2007 in Kraft getreten.
 
 6
 
