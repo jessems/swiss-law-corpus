@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF)"
 short: "OV-WBF"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Volkswirtschaftsdepartement
 (OV–EVD)
-vom 14. Juni 1999 (Stand am 4. April 2006)
+vom 14. Juni 1999 (Stand am 14. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 55 des Regierungs- und
@@ -112,8 +112,7 @@ als Mitglied des Bundesrates und Chef oder Chefin des Departements.
 
 b.
 
-Es ist betraut mit Strategie, Planung, Controlling und Koordination auf
-Departementsstufe.
+Es ist betraut mit Strategie, Planung, Controlling und Koordination auf Departementsstufe.
 
 c.
 
@@ -126,8 +125,7 @@ Es stellt Logistikdienste bereit.
 
 e.
 
-Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf
-Departementsstufe.
+Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf Departementsstufe.
 
 2 Dem Generalsekretariat unterstellt sind das Büro für Konsumentenfragen (Art. 12)
 
@@ -148,12 +146,12 @@ Art. 5
 
 Staatssekretariat für Wirtschaft
 
-1 Das Staatssekretariat für Wirtschaft (seco) ist das Kompetenzzentrum des Bundes
+1 Das Staatssekretariat für Wirtschaft (SECO) ist das Kompetenzzentrum des Bun-
 
-für alle Kernfragen der Wirtschaftspolitik einschliesslich der Arbeitsmarktpolitik,
-der Aussenwirtschaftspolitik und, gemeinsam mit der Direktion für Entwicklung und
-Zusammenarbeit (DEZA) des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA), der Entwicklungspolitik und Ostzusammenarbeit.
-2 Das seco verfolgt insbesondere folgende Ziele:
+des für alle Kernfragen der Wirtschaftspolitik einschliesslich der Arbeitsmarktpolitik, der Aussenwirtschaftspolitik und, gemeinsam mit der Direktion für Entwicklung
+und Zusammenarbeit (DEZA) des Eidgenössischen Departements für auswärtige
+Angelegenheiten (EDA), der Entwicklungspolitik und Ostzusammenarbeit.
+2 Das SECO verfolgt insbesondere folgende Ziele:
 
 a.
 
@@ -192,8 +190,7 @@ Es gestaltet das öffentliche Arbeitnehmerschutzrecht sowie die Rahmenbedingunge
 
 i.
 
-Es unterstützt die Eingliederung oder Wiedereingliederung von Stellensuchenden in den Arbeitsprozess und gewährleistet ein angemessenes
-Ersatzeinkommen für Arbeitslose.
+Es unterstützt die Eingliederung oder Wiedereingliederung von Stellensuchenden in den Arbeitsprozess und gewährleistet ein angemessenes Ersatzeinkommen für Arbeitslose.
 
 j.
 
@@ -206,10 +203,9 @@ Es betreibt die Schweizerische Akkreditierungsstelle (SAS), die private und
 
 3 Im Bereich der Entwicklungs- und Ostzusammenarbeit sind die Aufgaben und
 
-Zuständigkeiten des seco in besonderen Erlassen4 festgelegt.
-4 Das seco ist zuständig für die wirtschaftspolitische Gesetzgebung; vorbehalten
+Zuständigkeiten des SECO in besonderen Erlassen4 festgelegt.
 
-bleiben die arbeitsmarktlichen Aufgaben des Eidgenössischen Justiz- und Polizeide3
+3
 4
 
 Eingefügt durch Ziff. III 3 der V vom 10. März 2006 (AS 2006 1089).
@@ -225,7 +221,9 @@ von globaler Bedeutung in Entwicklungsländern (SR 172.018).
 
 Bundeskanzlei und eidgenössische Departemente
 
-partements (EJPD) im Ausländer- und Flüchtlingswesen und die privatrechtliche
+4 Das SECO ist zuständig für die wirtschaftspolitische Gesetzgebung; vorbehalten
+
+bleiben die arbeitsmarktlichen Aufgaben des Eidgenössischen Justiz- und Polizeidepartements (EJPD) im Ausländer- und Flüchtlingswesen und die privatrechtliche
 Gesetzgebung.
 Art. 6
 
@@ -241,8 +239,7 @@ zuständigen Organisationen insbesondere folgende Ziele:
 a.
 
 Im Bereich der Berufsbildung sichert und stärkt es Qualität und Attraktivität
-der Berufsbildung entsprechend den sich wandelnden Bedürfnissen des
-Arbeitsmarktes nach Fachkräften.
+der Berufsbildung entsprechend den sich wandelnden Bedürfnissen des Arbeitsmarktes nach Fachkräften.
 
 b.
 
@@ -255,12 +252,13 @@ Wissen in innovative Produkte und Verfahren.
 
 3 Innerhalb des BBT ist die Kommission für Technologie und Innovation (KTI) das
 
-Kompetenzzentrum für Innovationsförderung sowie Wissens- und Technologietransfer. Organisation und Aufgaben der KTI werden durch besondere Erlasse5
-geregelt.
-4 Das BBT führt das Schweizerische Institut für Berufspädagogik. Dieses ist das
+Kompetenzzentrum für Innovationsförderung sowie Wissens- und Technologietransfer. Organisation und Aufgaben der KTI werden durch besondere Erlasse5 geregelt.
+4 Aufgaben
 
-Kompetenzzentrum des Bundes im Bereich der Aus- und Fortbildung der Ausbildenden in der Berufsbildung. Organisation und Aufgaben werden durch besondere
-Erlasse6 geregelt.
+im Zusammenhang mit dem Eidgenössischen Hochschulinstitut für
+Berufsbildung (EHB), die in die Zuständigkeit des Departements fallen, kann dieses
+dem BBT übertragen.6
+
 5 Im Politikbereich von Bildung, Forschung und Technologie tragen das BBT und
 
 das Staatssekretariat7 des EDI gemeinsam die Verantwortung für die strategische
@@ -273,7 +271,6 @@ Bundesamt für Landwirtschaft
 1 Das Bundesamt für Landwirtschaft (BLW) ist das Kompetenzzentrum des Bundes
 
 für den Agrarsektor.
-2 Das BLW verfolgt insbesondere folgende Ziele:
 
 5
 6
@@ -283,8 +280,8 @@ für den Agrarsektor.
 
 V vom 17. Dez. 1982 über Bundesbeiträge zur Förderung von Technologie und
 Innovation (SR 823.312).
-Art. 48 des BG vom 13. Dez. 2002 über die Berufsbildung (SR 412.10). V vom
-7. Sept. 1983 über das Schweizerische Institut für Berufspädagogik (SR 412.104.7).
+Fassung gemäss Anhang Ziff. 1 der EHB-Verordnung vom 14. Sept. 2005, in Kraft seit
+1. Jan. 2007 (SR 412.106.1).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
@@ -292,12 +289,12 @@ Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
 172.216.1
 
+2 Das BLW verfolgt insbesondere folgende Ziele:
+
 a.
 
-Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur
-sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung
-der natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur
-dezentralen Besiedlung des Landes.
+Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung der
+natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur dezentralen Besiedlung des Landes.
 
 b.
 
@@ -351,7 +348,7 @@ Es sorgt für den Schutz der Tiere vor Schmerzen, Leiden oder Schäden und
 für die nachhaltige Nutzung frei lebender Tiere.
 
 Art. 114 und 115 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
-V vom 26. Nov. 2003 über die landwirtschaftliche Forschung (SR 915.7).
+V vom 9. Juni 2006 über die landwirtschaftliche Forschung (SR 915.7).
 Art. 147 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
 Art. 14 der Tierzuchtverordnung vom 7. Dez. 1998 (SR 916.310).
 SR 232.16
@@ -370,20 +367,18 @@ d.
 
 Es fördert die Öffnung der Märkte für Tiere und tierische Produkte.
 
-3 Dem
+3 Dem BVET ist als Forschungsanstalt das Institut für Viruskrankheiten und Im-
 
-BVET ist als Forschungsanstalt das Institut für Viruskrankheiten und
-Immunprophylaxe (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes
-im Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von
+munprophylaxe (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes im
+Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung
+gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von
 Impfstoffen für Tiere.
-
 4 Das BVET nimmt im Bereich der Lebensmittelgesetzgebung die Aufgaben im
 
 Zusammenhang mit der Mast, der Schlachtung und der Fleischgewinnung wahr,
 kontrolliert die Ein-, Durch- und Ausfuhr von Fleisch und Fleischerzeugnissen und
 sorgt für die Sicherung der Qualität der Milch und anderer Lebensmittel tierischer
-Herkunft; im Übrigen ist der Lebensmittelbereich Sache des Bundesamtes für
-Gesundheit (BAG) des EDI.
+Herkunft; im Übrigen ist der Lebensmittelbereich Sache des Bundesamtes für Gesundheit (BAG) des EDI.
 Art. 9
 
 Bundesamt für wirtschaftliche Landesversorgung
@@ -397,9 +392,7 @@ Ziele:
 a.
 
 Es mindert die Risiken von Störungen der Versorgung mit lebenswichtigen
-Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine
-jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der
-Kantone.
+Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der Kantone.
 
 b.
 
@@ -440,8 +433,7 @@ Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
 a.
 
-Es fördert die Wohnraumbeschaffung für benachteiligte Gruppen, den
-genossenschaftlichen Wohnungsbau, die Erhaltung der bestehenden Wohnbausubstanz und das Wohneigentum.
+Es fördert die Wohnraumbeschaffung für benachteiligte Gruppen, den genossenschaftlichen Wohnungsbau, die Erhaltung der bestehenden Wohnbausubstanz und das Wohneigentum.
 
 b.
 
@@ -472,10 +464,9 @@ der Preise, die nicht das Ergebnis wirksamen Wettbewerbs sind.
 2 Ziele der Preisüberwachungen sind die Verhinderung und Beseitigung von miss-
 
 bräuchlichen Preisen sowie die Schaffung von Transparenz.
-3 Organisation
+3 Organisation und Aufgaben der Preisüberwachung werden durch besondere Erlas-
 
-und Aufgaben der Preisüberwachung werden durch besondere
-Erlasse13 geregelt.
+se13 geregelt.
 Art. 12
 
 Das Büro für Konsumentenfragen
@@ -512,13 +503,12 @@ päischen Integration und in diesem Bereich gemeinsames ständiges Koordinations
 2 Es ist unmittelbar dem Staatssekretär des EDA und dem Staatssekretär des Depar-
 
 tements unterstellt und bildet den Dienst für die Europäische Union (EU-Dienst) der
-Politischen Direktion des EDA und des seco.
+Politischen Direktion des EDA und des SECO.
 3 Es nimmt insbesondere folgende Aufgaben wahr:
 
 a.
 
-Es beobachtet und analysiert die europäische Integrationsentwicklung,
-bereitet Entscheidungen in Integrationsangelegenheiten vor und instruiert die
+Es beobachtet und analysiert die europäische Integrationsentwicklung, bereitet Entscheidungen in Integrationsangelegenheiten vor und instruiert die
 Schweizerische Mission bei der EU.
 
 b.
@@ -620,6 +610,55 @@ tungsgerichtsbeschwerden befugt (Art. 103 Bst. b Bundesrechtspflegegesetz vom
 16. Dez. 194317).18
 3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse19 geregelt.
 
+16
+17
+
+18
+19
+
+Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
+Kartellgesetz vom 6. Okt. 1995 (SR 251).
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff.
+II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992
+288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
+Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
+Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art.
+11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003
+2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985
+Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art.
+131. Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 1067).
+Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
+Kartellgesetz vom 6. Okt. 1995 (SR 251).
+Luftfahrtgesetz vom 21. Dez. 1948 (SR 748.0).
+
+9
+
+172.216.1
+Art. 15a20
+
+Bundeskanzlei und eidgenössische Departemente
+
+Eidgenössisches Hochschulinstitut für Berufsbildung
+
+1 Das EHB ist das Kompetenzzentrum des Bundes für Lehre und Forschung in der
+
+Berufspädagogik, der Berufsbildung und der Berufsentwicklung.
+2 Organisation und Aufgaben des Hochschulinstituts werden durch die EHB-Ver-
+
+ordnung vom 14. September 200521 geregelt.
+Art. 15b22
+
+Die Schweizerische Exportrisikoversicherung
+
+Organisation und Aufgaben der Schweizerischen Exportrisikoversicherung (SERV)
+sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200523 geregelt.
+
 4. Kapitel: Schlussbestimmungen
 Art. 16
 
@@ -634,41 +673,48 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-16
-17
-18
-19
-
-20
-
-der Bundesratsbeschluss vom 15. Januar 194620 über die Organisation des
+der Bundesratsbeschluss vom 15. Januar 194624 über die Organisation des
 Bundesamtes für Industrie, Gewerbe und Arbeit;
 
-Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
-Kartellgesetz vom 6. Okt. 1995 (SR 251).
-SR 173.110
-Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 1067).
-Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
-Kartellgesetz vom 6. Okt. 1995 (SR 251).
-Luftfahrtgesetz vom 21. Dez. 1948 (SR 748.0).
-[BS 1 423; AS 1948 123]
-
-9
-
-172.216.1
 b.
 
-Bundeskanzlei und eidgenössische Departemente
-
-die Verordnung vom 1. Juli 199221 über das Institut für Viruskrankheiten
+die Verordnung vom 1. Juli 199225 über das Institut für Viruskrankheiten
 und Immunprophylaxe.
 
-2 Die Verordnung vom 9. Mai 197922 über die Aufgaben der Departemente, Grup-
+2 Die Verordnung vom 9. Mai 197926 über die Aufgaben der Departemente, Grup-
 
 pen und Ämter wird wie folgt geändert:
 7. Abschnitt (Art. 12 und 13)
 Aufgehoben
-3 Die Delegationsverordnung vom 28. März 199023 wird wie folgt geändert:
+
+20
+21
+22
+23
+24
+25
+26
+
+10
+
+Eingefügt durch Anhang Ziff. 1 der EHB-Verordnung vom 14. Sept. 2005, in Kraft seit
+1. Jan. 2007 (SR 412.106.1).
+SR 412.106.1
+Eingefügt durch Art. 30 Ziff. 1 der V vom 25. Okt. 2006 über die Schweizerische
+Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (SR 946.101).
+SR 946.10
+[BS 1 423; AS 1948 123]
+[AS 1992 1506]
+[AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
+Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909, 2000 243 Anhang Ziff. 3 291 Anhang
+Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1. AS 2001 267
+Art. 32 Bst. a]
+
+Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
+
+172.216.1
+
+3 Die Delegationsverordnung vom 28. März 199027 wird wie folgt geändert:
 
 6. Abschnitt (Art. 20 und 21)
 Aufgehoben
@@ -681,36 +727,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-21
-22
+27
 
-23
-
-10
-
-[AS 1992 1506]
-[AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
-Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909, 2000 243 Anhang Ziff. 3 291 Anhang
-Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1. AS 2001 267
-Art. 32 Bst. a]
 [AS 1990 606, 1996 2239, 1998 660, 1999 913, 2000 243 Anhang Ziff. 4 291 Anhang
 Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art. 32 Bst. c]
-
-Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
-
-172.216.1
-Beilage
-
-...24
-
-24
-
-Text eingefügt in der RVOV.
 
 11
 
 172.216.1
 
+Bundeskanzlei und eidgenössische Departemente
+
+Beilage
+...28
+
+28
+
 12
 
-Bundeskanzlei und eidgenössische Departemente
+Text eingefügt in der RVOV.

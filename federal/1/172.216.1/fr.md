@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Ordonnance du 14 juin 1999 sur l'organisation du Département fédéral de l'économie, de la formation et de la recherche (Org DEFR)"
 short: "Org DEFR"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ du Département fédéral de l’économie
 172.216.1
 
 (Org DFE)
-du 14 juin 1999 (Etat le 4 avril 2006)
+du 14 juin 1999 (Etat le 14 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 43, al. 2, et l’art. 55 de la loi fédérale du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration1 (LOGA),
+gouvernement et de l’administration (LOGA)1,
 vu l’art. 28 de l’ordonnance du 25 novembre 1998 sur l’organisation du
-gouvernement et de l’administration2 (OLOGA),
+gouvernement et de l’administration (OLOGA)2,
 arrête:
 
 Chapitre 1
@@ -40,9 +40,9 @@ nécessaires au développement durable d’une économie novatrice, compétitive
 créatrice d’emploi. En poursuivant ces objectifs, il prend en compte les dimensions
 nationale, européenne et globale ainsi que les impératifs du développement durable.
 
-2 Dans les trois domaines politiques centraux qui relèvent de sa compétence, le dé-
+2 Dans les trois domaines politiques centraux qui relèvent de sa compétence, le
 
-partement poursuit notamment les objectifs suivants:
+département poursuit notamment les objectifs suivants:
 a.
 
 politique économique générale: promouvoir une économie intérieure et extérieure concurrentielle qui se distingue par une évolution régulière, assure la
@@ -77,7 +77,8 @@ Chancellerie fédérale et départements fédéraux
 
 Principes régissant les activités du département
 
-Le département poursuit ses objectifs et accomplit ses tâches en respectant les principes généraux régissant l’activité administrative selon l’art. 11 OLOGA et en observant les principes suivants:
+Le département poursuit ses objectifs et accomplit ses tâches en respectant les principes généraux régissant l’activité administrative selon l’art. 11 OLOGA et en
+observant les principes suivants:
 a.
 
 il prend des décisions qui sont conformes aux principes de l’économie de
@@ -85,7 +86,8 @@ marché et tiennent compte des impératifs de la politique sociale, environnemen
 
 b.
 
-il travaille en collaboration avec le secteur économique et les partenaires sociaux;
+il travaille en collaboration avec le secteur économique et les partenaires
+sociaux;
 
 c.
 
@@ -152,12 +154,12 @@ Secrétariat d’Etat à l’économie
 
 172.216.1
 
-1 Le Secrétariat d’Etat à l’économie (seco) est le centre de compétence de la Confé-
+1 Le Secrétariat d’Etat à l’économie (SECO) est le centre de compétence de la
 
-dération pour toutes les questions centrales liées à la politique économique, en particulier la politique du marché du travail, la politique économique extérieure et, en
-commun avec la Direction du développement et de la coopération du Département
-fédéral des affaires étrangères (DFAE), la politique de développement ainsi que la
-coopération avec les pays de l’Est.
+Confédération pour toutes les questions centrales liées à la politique économique, en
+particulier la politique du marché du travail, la politique économique extérieure et,
+en commun avec la Direction du développement et de la coopération du Département fédéral des affaires étrangères (DFAE), la politique de développement ainsi
+que la coopération avec les pays de l’Est.
 2 Il poursuit notamment les objectifs suivants:
 
 a.
@@ -206,14 +208,15 @@ favoriser les relations entre les partenaires sociaux;
 k.3 gérer le Service d’accréditation suisse (SAS), qui accrédite en Suisse des
 organismes privés et publics d’essais et d’évaluation de la conformité selon
 les prescriptions internationales reconnues.
-3 Les tâches et compétences du seco dans le domaine de la coopération au dévelop-
+3 Les tâches et compétences du SECO dans le domaine de la coopération au déve-
 
-pement et de la coopération avec les pays de l’Est sont réglées dans des actes législatifs particuliers4.
+loppement et de la coopération avec les pays de l’Est sont réglées dans des actes
+législatifs particuliers4.
 
 3
 4
 
-Introduite par le ch. III 3 de l'O du 10 mars 2006 (RO 2006 1089).
+Introduite par le ch. III 3 de l’O du 10 mars 2006 (RO 2006 1089).
 O du 12 déc. 1977 sur la coopération au développement et l’aide humanitaire
 internationale (RS 974.01).
 O du 6 mai 1992 sur la coopération renforcée avec les Etats d’Europe de l’Est
@@ -227,7 +230,7 @@ de programmes et de projets en faveur de l’environnement global (RS 172.018).
 
 Chancellerie fédérale et départements fédéraux
 
-4 Le seco est compétent en matière de législation sur la politique économique; les
+4 Le SECO est compétent en matière de législation sur la politique économique; les
 
 tâches du Département fédéral de justice et police (DFJP) concernant la politique du
 marché du travail dans les domaines des étrangers et des réfugiés ainsi que la législation en matière de droit privé sont réservées.
@@ -256,39 +259,41 @@ suisse des hautes écoles;
 c.
 
 dans le domaine de la technologie et de l’innovation: promouvoir les activités novatrices et les capacités d’innovation, notamment par une application
-rapide des nouvelles connaissances au travers de produits et de procédés novateurs;
+rapide des nouvelles connaissances au travers de produits et de procédés
+novateurs;
 
 3 La Commission pour la technologie et l’innovation (CTI) est, au sein de l’OFFT, le
 
 centre de compétence pour la promotion de l’innovation et pour le transfert des connaissances et des technologies. L’organisation et les tâches de la CTI sont réglées
 dans des actes législatifs particuliers5.
-4 L’OFFT dirige l’Institut suisse de pédagogie pour la formation professionnelle
+4 Le département peut confier à l’OFFT des tâches liées à l’Institut fédéral des
 
-(ISPFP). Celui-ci est le centre de compétence de la Confédération pour la formation
-et le perfectionnement des enseignants dans le domaine de la formation professionnelle. L’organisation et les tâches de l’ISPFP sont réglées dans des actes législatifs
-particuliers6.
-
-5
-6
-
-4
-
-O du 17 déc. 1982 sur l’octroi de subsides pour l’encouragement de la technologie et de
-l’innovation (RS 823.312).
-Art. 48 de la LF du 13 déc. 2002 sur la formation professionnelle (RS 412.10);
-O du 7 sept. 1983 concernant l’Institut suisse de pédagogie pour la formation
-professionnelle (RS 412.104.7).
-
-Organisation du Département fédéral de l'économie
-
-172.216.1
-
+hautes études en formation professionnelle (IFFP) qui relève de la compétence
+départementale.6
 5 S’agissant de la politique de la formation, de la recherche et de la technologie,
 
 l’OFFT et le Secrétariat d’Etat7 du DFI assument, en commun, la responsabilité de la
 planification stratégique des prestations et des ressources. L’OFFT assume la responsabilité primaire de la politique fédérale dans le domaine de la formation professionnelle, des hautes écoles spécialisées et de la technologie, y compris les tâches, au
 niveau international, de la politique en matière de technologie.
+
+5
+6
+7
+
+4
+
+O du 17 déc. 1982 sur l’octroi de subsides pour l’encouragement de la technologie et de
+l’innovation (RS 823.312).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 sept. 2005 sur l’IFFP, en vigueur
+depuis le 1er janv. 2007 (RS 412.106.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Organisation du Département fédéral de l'économie
+
 Art. 7
+
+172.216.1
 
 Office fédéral de l’agriculture
 
@@ -308,7 +313,8 @@ b.
 
 créer et garantir des conditions-cadre favorables permettant la production et
 l’écoulement de denrées agricoles en Suisse et à l’étranger, des prestations
-écologiques de l’agriculture par une exploitation compatible avec l’environnement et un développement de l’agriculture acceptable du point de vue social.
+écologiques de l’agriculture par une exploitation compatible avec l’environnement et un développement de l’agriculture acceptable du point de vue
+social.
 
 3 Les stations fédérales de recherches et d’essais sont subordonnées à l’OFAG. Elles
 sont les centres de compétences de la Confédération pour les questions relevant de la
@@ -325,26 +331,7 @@ pour l’alimentation et l’agriculture (comité suisse de la FAO).
 
 sont dévolues par la loi fédérale du 20 mars 1975 sur la protection des obtentions
 végétales10.
-
-7
-8
-9
-10
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Art. 114 et 115 de la LF du 29 avril 1998 sur l’agriculture (RS 910.1);
-O du 26 nov. 2003 sur la recherche agronomique (RS 915.7).
-Art. 147 de la LF du 29 avril 1998 sur l’agriculture (RS 910.1);
-art. 14 de l’O du 7 déc. 1998 sur l’élevage (RS 916.310).
-RS 232.16
-
-5
-
-172.216.1
 Art. 8
-
-Chancellerie fédérale et départements fédéraux
 
 Office vétérinaire fédéral
 
@@ -354,6 +341,23 @@ dans les domaines de la santé animale, de la protection des animaux et de la pr
 2 Se fondant sur les résultats de la recherche scientifique, il poursuit notamment les
 
 objectifs suivants:
+
+8
+9
+10
+
+Art. 114 et 115 de la LF du 29 avril 1998 sur l’agriculture (RS 910.1);
+O du 9 juin 2006 sur la recherche agronomique (RS 915.7).
+Art. 147 de la LF du 29 avril 1998 sur l’agriculture (RS 910.1);
+art. 14 de l’O du 7 déc. 1998 sur l’élevage (RS 916.310).
+RS 232.16
+
+5
+
+172.216.1
+
+Chancellerie fédérale et départements fédéraux
+
 a.
 
 garantir que les animaux sont exempts d’épizooties transmissibles à d’autres
@@ -391,13 +395,11 @@ Office fédéral pour l’approvisionnement économique du pays
 
 1 L’Office fédéral pour l’approvisionnement économique du pays (OFAE) est le
 
-centre de compétence de la Confédération pour les mesures visant à pallier les perturbations de l’approvisionnement du pays en biens et en services d’importance vitale.
+centre de compétence de la Confédération pour les mesures visant à pallier les perturbations de l’approvisionnement du pays en biens et en services d’importance
+vitale.
 2 En collaboration avec l’économie privée, l’OFAE poursuit notamment les objectifs
 
 suivants:
-
-6
-
 a.
 
 réduire les risques de perturbation de l’approvisionnement en biens et services d’importance vitale par un état de préparation adéquat et une organisation opérationnelle en tout temps de l’économie privée, de la Confédération
@@ -405,33 +407,45 @@ et des cantons;
 
 b.
 
-en cas de perturbation de l’approvisionnement en biens et services d’importance vitale, veiller conjointement avec l’économie privée à ce que les importations, les stocks, la consommation, les services et la logistique soient
+en cas de perturbation de l’approvisionnement en biens et services d’importance vitale, veiller conjointement avec l’économie privée à ce que les
+importations, les stocks, la consommation, les services et la logistique soient
 coordonnés au mieux grâce à des mesures de réglementation appropriées;
-
-Organisation du Département fédéral de l'économie
 
 c.
 
-172.216.1
-
-encourager la coopération et la solidarité internationales pour assurer la sécurité de l’approvisionnement.
+encourager la coopération et la solidarité internationales pour assurer la
+sécurité de l’approvisionnement.
 
 3 L’organisation de l’approvisionnement économique du pays est réglée dans des
 
 actes législatifs particuliers11.
+11
+
+6
+
+Art. 53 de la loi du 8 oct. 1982 sur l’approvisionnement économique du pays (RS 531);
+O du 6 juillet 1983 d’organisation de l’approvisionnement du pays (RS 531.11).
+
+Organisation du Département fédéral de l'économie
+
 Art. 10
+
+172.216.1
 
 Office fédéral du logement
 
 1 L’Office fédéral du logement (OFL) est le centre de compétence de la Confédéra-
 
-tion en matière de politique du logement; il est compétent en ce qui concerne les mesures d’aide à la construction et à l’accession à la propriété de logements et il accomplit des tâches relevant du droit du bail à loyer.
+tion en matière de politique du logement; il est compétent en ce qui concerne les
+mesures d’aide à la construction et à l’accession à la propriété de logements et il
+accomplit des tâches relevant du droit du bail à loyer.
 2 Il poursuit notamment les objectifs suivants:
 
 a.
 
-aider les groupes de personnes défavorisés à se procurer des logements, encourager la construction de logements en coopérative, assurer le maintien du
-domaine bâti et favoriser l’accession à la propriété de logements;
+aider les groupes de personnes défavorisés à se procurer des logements,
+encourager la construction de logements en coopérative, assurer le maintien
+du domaine bâti et favoriser l’accession à la propriété de logements;
 
 b.
 
@@ -451,8 +465,8 @@ obligatoire générale.
 3 L’OFL
 
 assume, en matière de droit du bail à loyer, les tâches prévues à
-l’art. 34septies de la constitution12; pour le reste, le droit du bail à loyer relève du
-DFJP.
+l’art. 34septies de la constitution fédérale12; pour le reste, le droit du bail à loyer relève
+du DFJP.
 
 Section 3
 Autres unités de l’administration fédérale centrale
@@ -470,12 +484,9 @@ et d’instaurer la transparence en matière de prix.
 
 législatifs particuliers13.
 
-11
 12
 13
 
-Art. 53 de la loi du 8 oct. 1982 sur l’approvisionnement économique du pays (RS 531);
-O du 6 juillet 1983 d’organisation de l’approvisionnement du pays (RS 531.11).
 [RS 1 3; RO 1987 282]. Voir actuellement l’art. 109 de la Constitution du 18 avril 1999
 (RS 101).
 LF du 20 déc. 1985 concernant la surveillance des prix (RS 942.20).
@@ -507,7 +518,7 @@ commun et permanent de coordination, au sens de l’art. 55 LOGA, du départemen
 et du DFAE.
 2 Il est directement subordonné au secrétaire d’Etat du DFAE et au secrétaire d’Etat
 
-du département et constitue le service chargé des affaires ayant trait à l’Union européenne au sein de la Direction politique du DFAE et du seco.
+du département et constitue le service chargé des affaires ayant trait à l’Union européenne au sein de la Direction politique du DFAE et du SECO.
 3 Il assume notamment les tâches suivantes:
 
 a.
@@ -542,17 +553,11 @@ Organe d’exécution et commission d’admission pour le service civil
 pétence de la Confédération pour le service civil. Il veille à l’organisation efficace
 des affectations des personnes astreintes au service civil (personnes astreintes) et à la
 garantie de l’utilité économique du service civil.
-2 L’organe d’exécution assume notamment les tâches suivantes:
-
-a.
 
 14
 15
 
 8
-
-réceptionner les demandes d’admission, exécuter la procédure d’instruction
-et organiser les auditions personnelles des requérants;
 
 LF du 5 oct. 1990 sur l’information des consommatrices et des consommateurs
 (RS 944.0).
@@ -561,6 +566,13 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4537).
 Organisation du Département fédéral de l'économie
 
 172.216.1
+
+2 L’organe d’exécution assume notamment les tâches suivantes:
+
+a.
+
+réceptionner les demandes d’admission, exécuter la procédure d’instruction
+et organiser les auditions personnelles des requérants;
 
 b.
 
@@ -599,6 +611,8 @@ compétence de la Confédération pour les questions de concurrence et les quest
 relevant de la loi sur le marché intérieur16.
 2 La Comco poursuit notamment les objectifs suivants:
 
+16
+
 a.
 
 favoriser la concurrence dans l’intérêt d’une économie de marché fondée sur
@@ -608,6 +622,15 @@ b.
 
 favoriser l’accès sans discrimination au marché intérieur suisse.
 
+LF du 6 oct. 1995 sur le marché intérieur (RS 943.02).
+Loi du 6 oct. 1995 sur les cartels (RS 251).
+
+9
+
+172.216.1
+
+Chancellerie fédérale et départements fédéraux
+
 2bis Elle est, dans son domaine de compétences, autorisée à former des recours de
 
 droit administratif (art. 103, let. b, de la LF d’organisation judiciaire du
@@ -615,6 +638,25 @@ droit administratif (art. 103, let. b, de la LF d’organisation judiciaire du
 3 L’organisation et les tâches de la Comco sont réglées dans des actes législatifs par-
 
 ticuliers19.
+Art. 15a20
+
+Institut fédéral des hautes études en formation professionnelle
+
+1 L’IFFP est le centre de compétences de la Confédération pour l’enseignement et la
+
+recherche dans les domaines de la formation professionnelle, de la pédagogie professionnelle et du développement professionnel.
+2 L’organisation
+
+et les tâches de l’institut sont réglées dans l’ordonnance du
+14 septembre 2005 sur l’Institut fédéral des hautes études en formation professionnelle21.
+
+Art. 15b22
+
+Assurance suisse contre les risques à l’exportation
+
+L’organisation et les tâches de l’Assurance suisse contre les risques à l’exportation
+(ASRE) sont régies par la loi fédérale du 16 décembre 2005 sur l’Assurance suisse
+contre les risques à l’exportation23.
 
 Chapitre 4
 
@@ -625,25 +667,46 @@ Art. 16
 Règlement d’organisation
 
 Le département édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
-16
 17
+
 18
 19
 
-LF du 6 oct. 1995 sur le marché intérieur (RS 943.02).
-Loi du 6 oct. 1995 sur les cartels (RS 251).
-RS 173.110
-Introduit par le ch. I de l'O du 10 mars 2006 (RO 2006 1067).
+20
+21
+22
+23
+
+10
+
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II
+1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445
+annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847
+annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe
+ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3
+1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003
+2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch.
+II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]. Voir
+actuellement la loi du 17 juin 2005 sur le Tribunal fédéral (RS 173.110).
+Introduit par le ch. I de l’O du 10 mars 2006 (RO 2006 1067).
 LF du 6 oct. 1995 sur le marché intérieur (RS 943.02).
 Loi du 6 oct. 1995 sur les cartels (RS 251).
 LF du 21 déc. 1948 sur l’aviation (RS 748.0).
+Introduit par le ch. 1 de l’annexe à l’O du 14 sept. 2005 sur l’IFFP, en vigueur depuis le
+1er janv. 2007 (RS 412.106.1).
+RS 412.106.1
+Introduit par l’art. 30 ch. 1 de l’O du 25 oct. 2006 sur l’Assurance suisse contre les
+risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RS 946.101).
+RS 946.10
 
-9
+Organisation du Département fédéral de l'économie
 
-172.216.1
 Art. 17
 
-Chancellerie fédérale et départements fédéraux
+172.216.1
 
 Abrogations et modifications du droit en vigueur
 
@@ -652,20 +715,20 @@ Abrogations et modifications du droit en vigueur
 a.
 
 l’arrêté du Conseil fédéral du 15 janvier 1946 sur l’organisation de l’Office
-fédéral de l’industrie, des arts et métiers et du travail20;
+fédéral de l’industrie, des arts et métiers et du travail24;
 
 b.
 
-l’ordonnance du 1er juillet 1992 concernant l’Institut de virologie et d’immunoprophylaxie21.
+l’ordonnance du 1er juillet 1992 concernant l’Institut de virologie et d’immunoprophylaxie25.
 
 2 L’ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements
 
-et des offices22 est modifiée comme suit:
+et des offices26 est modifiée comme suit:
 Section 7 (art. 12 et 13)
 Abrogée
 3 L’ordonnance du 28 mars 1990 donnant aux départements et aux services qui leur
 
-sont subordonnés la compétence de régler certaines affaires23 est modifiée comme
+sont subordonnés la compétence de régler certaines affaires27 est modifiée comme
 suit:
 Section 6 (art. 20 et 21)
 Abrogée
@@ -678,13 +741,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1999.
 
-20
-21
-22
+24
+25
+26
 
-23
-
-10
+27
 
 [RS 1 397; RO 1948 115]
 [RO 1992 1506]
@@ -694,21 +755,17 @@ ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267 ar
 [RO 1990 606, 1996 2239, 1998 660, 1999 913, 2000 243 annexe ch. 4 291 annexe
 ch. II 3 1239 art. 12 ch. 2 1837 art. 19 ch. 2. RO 2001 267 art. 32 let. c]
 
-Organisation du Département fédéral de l'économie
-
-172.216.1
-Annexe
-
-...24
-
-24
-
-Texte inséré dans l’OLOGA (RS 172.010.1).
-
 11
 
 172.216.1
 
+Chancellerie fédérale et départements fédéraux
+
+Annexe
+...28
+
+28
+
 12
 
-Chancellerie fédérale et départements fédéraux
+Texte inséré dans l’OLOGA (RS 172.010.1).
