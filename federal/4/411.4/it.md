@@ -4,8 +4,8 @@ sr: "411.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/281"
 title: "Legge federale del 14 dicembre 2001 che promuove l'impiego delle tecnologie dell'informazione e della comunicazione nelle scuole"
 lang: "it"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/281/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-281-20020801-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/281/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-281-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ dell’informazione e della comunicazione nelle scuole
 
 411.4
 
-del 14 dicembre 2001 (Stato 23 luglio 2002)
+del 14 dicembre 2001 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63 della Costituzione federale1;
 visto il messaggio del Consiglio federale del 22 agosto 20012,
 decreta:
-
 Art. 1
 
 Principi
@@ -98,8 +97,7 @@ gli obiettivi;
 b.
 
 l’infrastruttura TIC, i mezzi ausiliari pedagogici e didattici nonché l’entità e
-il contenuto della formazione e del perfezionamento dei docenti (stato
-attuale e intenti);
+il contenuto della formazione e del perfezionamento dei docenti (stato attuale e intenti);
 
 c.
 
@@ -167,6 +165,7 @@ Sistema elettronico d’informazione e di documentazione
 
 documentazione accessibile al pubblico per l’impiego delle TIC nelle scuole.
 2 Il sistema contiene informazioni sui contenuti formativi e sul materiale didattico
+
 nonché indicazioni sulla loro applicazione; consente inoltre lo scambio di esperienze.
 3 Per detto sistema, la Confederazione può fornire anche proprie prestazioni TIC.
 3
@@ -213,12 +212,7 @@ una stima dei costi.
 3 Per il resto sono applicabili le disposizioni della legge del 5 ottobre 19904 sui sus-
 
 sidi.
-Art. 10
-
-Rimedi giuridici
-
-Le decisioni dell’ufficio federale sono impugnabili dinanzi alla Commissione di
-ricorso del DFE.
+Art. 105
 Art. 11
 
 Esecuzione
@@ -233,12 +227,15 @@ Disposizioni finali
 2 Il Consiglio federale ne stabilisce l’entrata in vigore.
 3 La durata di validità della presente legge è limitata a cinque anni.
 
-Data dell'entrata in vigore: 1° agosto 20025
+Data dell’entrata in vigore: 1° agosto 20026
 
 4
 5
+6
 
 RS 616.1
+Abrogato dal n. 34 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 DCF del 29 mag. 2002 (RU 2002 1901)
 
 3
