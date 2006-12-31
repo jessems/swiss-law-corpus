@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.6"
 title: "Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten"
 lang: "fr"
-version: "2001-11-01"
-source: "https://www.lexfind.ch/tolv/28487/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6053"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ ou cantonales.
 2 La prise en charge des frais d’impression et de la distribution des listes
 électorales est réglée par la législation en matière de droits politiques.
 3 Les indemnités octroyées aux groupes parlementaires du Grand Conseil
-sont réglées par la loi portant règlement du Grand Conseil.
+sont réglées par la législation sur le Grand Conseil.
 Art. 2
 
 Contribution aux frais de campagne électorale
