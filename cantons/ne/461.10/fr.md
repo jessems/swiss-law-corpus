@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.10"
 title: "Loi sur la protection de la nature"
 lang: "fr"
-version: "2000-02-01"
-source: "https://www.lexfind.ch/tolv/60716/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11491"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ juin
 Loi
 sur la protection de la nature
 
-Etat en
-février 2000
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la nature et du paysage, du 1er juillet
@@ -775,13 +776,13 @@ Dispositions pénales
 Contraventions
 cantonales
 
-Art. 55 1A moins qu'elles ne soient visées par les dispositions pénales de la
+Art. 559) 1A moins qu'elles ne soient visées par les dispositions pénales de la
 loi fédérale sur la protection de la nature et du paysage, les infractions à la
-
 5)
 6)
 7)
 8)
+9)
 
 10
 
@@ -789,10 +790,11 @@ RSN 710
 Abrogé par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
 Abrogé par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
 Abrogé par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
+Teneur selon L du 31 octobre 2006 (FO 2006 No 85)
 
 461.10
-présente loi et à ses dispositions d'exécution sont passibles des arrêts ou de
-l'amende jusqu'à 20.000 francs.
+présente loi et à ses dispositions d'exécution sont passibles de l'amende
+jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -849,11 +851,12 @@ se donnent connaissance des infractions qu'elles constatent.
 Procédure
 
 Art. 60 Sauf disposition contraire de la présente loi, la procédure est régie par
-la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19799).
+la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+197910).
 
 Recours
 
-Art. 6110) Les décisions des communes peuvent faire l'objet d'un recours au
+Art. 6111) Les décisions des communes peuvent faire l'objet d'un recours au
 département, celles du département auprès du Tribunal administratif.
 
 Voies de droit des
@@ -867,9 +870,8 @@ de même que les associations d'importance cantonale reconnues par le
 Conseil d'Etat, qui, aux termes de leurs statuts, se vouent à la protection de la
 nature et du paysage ou à des tâches semblables par pur idéal ont qualité
 pour:
-
-9)
 10)
+11)
 
 RSN 152.130
 Teneur selon L du 25 mars 1996 (RSN 720.0)
@@ -937,24 +939,22 @@ des sites
 
 Art. 68 Les articles premier, alinéa 1, 2, 10, 11, alinéa 1, et 13, alinéa 2, ainsi
 que le titre du chapitre 3 de la loi sur la protection des monuments et des sites,
-du 26 octobre 196411), sont abrogés et remplacés par les dispositions
+du 26 octobre 196412), sont abrogés et remplacés par les dispositions
 suivantes:
 
 2
 
 Ses biens sont transférés au fonds cantonal pour la protection de la nature.
 
-Article premier12)
-Art. 213)
-Art. 1014)
-Art. 1115)
-Art. 1316)
+Article premier13)
+Art. 214)
+Art. 1015)
+Art. 1116)
+Art. 1317)
 
-11)
+12)
 
 Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
-Texte inséré dans ladite loi
-13)
 Texte inséré dans ladite loi
 14)
 Texte inséré dans ladite loi
@@ -962,7 +962,9 @@ Texte inséré dans ladite loi
 Texte inséré dans ladite loi
 16)
 Texte inséré dans ladite loi
-12)
+17)
+Texte inséré dans ladite loi
+13)
 
 12
 
@@ -972,8 +974,8 @@ améliorations
 foncières
 
 Art. 69 L'article 5 de la loi sur les améliorations foncières, du 17 décembre
-198017), est abrogé et remplacé par la disposition suivante:
-Art. 518)
+198018), est abrogé et remplacé par la disposition suivante:
+Art. 519)
 
 Abrogation du droit Art. 70
 antérieur
@@ -981,9 +983,10 @@ antérieur
 Sont abrogées dès l'entrée en vigueur de la présente loi:
 
 a) la loi concernant la protection de la faune et de la flore, du 24 février
-196419);
+196420);
+
 b) la loi instituant un fonds cantonal pour la promotion de l'environnement
-naturel, du 11 février 199220).
+naturel, du 11 février 199221).
 Référendum
 
 Art. 71 La présente loi est soumise au référendum facultatif.
@@ -999,15 +1002,15 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 31 août 1994.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1995.
 
-17)
+18)
 
 RLN VII 983; actuellement L du 10 novembre 1999 (RSN 913.1)
 Texte inséré dan ladite loi
-19)
-RLN III 400
 20)
+RLN III 400
+21)
 RLN XVI 424
-18)
+19)
 
 13
 
@@ -1198,7 +1201,6 @@ Recours ........................................................................
 59
 60
 61
-
 15
 
 461.10
