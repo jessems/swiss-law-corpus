@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20061001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de fruits et de plantes horticoles
 916.121.10
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 27 juin 2006)
+du 7 décembre 1998 (Etat le 2 août 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 21, al. 2 et 4, art. 177, 180, al. 3, art. 181, al. 3, et 185, al. 3,
@@ -96,7 +96,8 @@ b.
 durant la période soumise au THC conformément à l’annexe 1 du tarif douanier (période administrée), jusqu’aux et à partir des dates fixées par l’office.
 Les dates limites sont fixées en fonction de l’offre présumée des marchandises suisses du même genre et de qualité marchande. Sont réputées du même
 genre les marchandises qui, quel que soit leur emballage, figurent dans le
-même numéro du tarif et, le cas échéant, dans la même clé statistique.
+même numéro du tarif, le même groupe de numéros du tarif selon l’annexe 3
+et, le cas échéant, dans la même clé statistique.7
 
 2 Lorsque l’office autorise des parties de contingents tarifaires à l’importation hors
 
@@ -111,44 +112,48 @@ Autorisations à l’importation des parties de contingents tarifaires
 autorise à l’importation des parties de contingents tarifaires dans la
 mesure de la demande à satisfaire lorsque l’offre d’une marchandise suisse du même
 genre et de qualité marchande ne suffit pas à satisfaire les besoins hebdomadaires
-présumés.
+présumés. Lors de la libération, la clé statistique ne sert de critère indiquant qu’une
+marchandise est du même genre que pour les marchandises des numéros du tarif
+0705.1911 et 0709.9041.8
 
 2 Il n’autorise pas à l’importation des parties de contingents tarifaires lorsque l’offre
 
 d’une marchandise suisse du même genre et de qualité marchande suffit à couvrir les
 besoins hebdomadaires présumés. S’applique durant cette période le THC réduit fixé
-dans l’annexe 1 de l’ordonnance du 7 décembre 1998 sur les importations agricoles7.
+dans l’annexe 1 de l’ordonnance du 7 décembre 1998 sur les importations agricoles9.
 Il peut être modifié par le Département fédéral de l’économie (département).
 3 L’office peut, en dérogation à l’al. 2, autoriser à l’importation:
+
+a.
 
 6
 7
 8
+9
 
 2
-
-a.
 
 des parties de contingents tarifaires lorsque l’offre de fruits ou de légumes
 suisses n’est pas en mesure de couvrir les besoins de l’industrie de transformation pour la fabrication des produits des positions tarifaires 0710/0713,
 0811/0813, 2001/2009 et 2202;
-
-b.
-
-du 1er avril jusqu’au 14 juin, des parties de contingents tarifaires de pommes
-des positions tarifaires 0808.1022 et 0808.1032, dans la limite de 2500 t,
-lorsqu’il convient d’élargir l’assortiment.8
-
 RS 632.10 annexe
+Nouvelle teneur de la phrase selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 2527).
+Phrase introduite par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2527).
 RS 916.01
-Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
-(RO 2000 392).
 
 Importation et exportation de légumes, de fruits et de plantes horticoles
 
-Art. 6
+b.
 
 916.121.10
+
+du 1er avril jusqu’au 14 juin, des parties de contingents tarifaires de pommes
+des positions tarifaires 0808.1022 et 0808.1032, dans la limite de 2500 t,
+lorsqu’il convient d’élargir l’assortiment.10
+
+Art. 6
 
 Répartition des parties d’un contingent tarifaire
 
@@ -169,21 +174,27 @@ l’office;
 b.
 
 les autres marchandises: en fonction des importations au TC et au THC
-effectuées l’année précédente par les ayants droit.9
+effectuées l’année précédente par les ayants droit.11
 
 2 Les parties d’un contingent tarifaire autorisées à l’importation selon l’art. 5, al. 3,
 
-let. a, sont réparties au prorata des quantités demandées.10 L’office peut lier
+let. a, sont réparties au prorata des quantités demandées.12 L’office peut lier
 l’attribution des parts à des charges visant à garantir que les marchandises importées
 soient affectées à une transformation industrielle. Les importations effectuées suivant la répartition au prorata des quantités demandées ne sont pas prises en compte
 pour la répartition en fonction des critères de l’al. 1.
-Art. 711
+Art. 713
 
 Charges
 
 1 Le titulaire d’un PGI doit organiser ses importations de manière à éviter que des
 
 stocks de marchandise importée ne soient encore disponibles:
+
+10
+11
+12
+13
+
 a.
 
 au début de la période administrée,
@@ -192,25 +203,14 @@ b.
 
 le jour suivant la date fixée selon l’art. 4, al. 1, let. b, ou
 
-c.12 le jour suivant la fin de la période, de durée limitée, durant laquelle l’importation de la partie de contingent tarifaire est autorisée sans attribution
-(annexe 2 de l’O du 12 janv. 2000 sur l’autorisation des importations relative
-à l’OIELFP13).
-
-9
-10
-11
-12
-13
-
+Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
+(RO 2000 392).
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004
 (RO 2004 3443).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 936).
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
 (RO 2000 392).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
-(RO 2001 330).
-RS 916.121.100
 
 3
 
@@ -218,6 +218,9 @@ RS 916.121.100
 
 Agriculture
 
+c.14 le jour suivant la fin de la période, de durée limitée, durant laquelle l’importation de la partie de contingent tarifaire est autorisée sans attribution
+(annexe 2 de l’O du 12 janv. 2000 sur l’autorisation des importations relative
+à l’OIELFP15).
 2 On entend par quantités de marchandises disponibles celles qui sont dans le circuit
 
 de commercialisation à la date considérée; ne sont pas prises en compte les quantités
@@ -233,7 +236,7 @@ Tolérances particulières à l’importation pour les envois
 Une quantité de fruits frais et de légumes frais n’excédant pas 20 kg bruts peut être
 importée sans PGI et au TC dans tous les types de trafic lorsque cette quantité est
 destinée à un usage personnel.
-Art. 914
+Art. 916
 
 Contrôle de conformité à l’exportation
 
@@ -260,6 +263,8 @@ Augmentation du contingent tarifaire
 L’office peut temporairement augmenter le contingent tarifaire no 16:
 
 14
+15
+16
 
 4
 
@@ -273,18 +278,21 @@ b.
 s’il est prouvé que les récoltes de légumes suisses destinés à la congélation
 et à la conservation ont subi des pertes;
 
-c.
-
-afin d’assurer l’attribution d’une quantité minimale aux nouveaux requérants.
-
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
+(RO 2001 330).
+RS 916.121.100
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 936).
 
 Importation et exportation de légumes, de fruits et de plantes horticoles
 
-Art. 1115
+c.
 
 916.121.10
+
+afin d’assurer l’attribution d’une quantité minimale aux nouveaux requérants.
+
+Art. 1117
 
 Attribution des parts de contingent tarifaire
 
@@ -292,8 +300,7 @@ L’office attribue les parts de contingent tarifaire en fonction des critères 
 a.
 
 35 % selon les importations effectuées au TC et au THC pendant une
-période de trois ans qui échoit le 30 septembre de l’année précédant la
-période contingentaire;
+période de trois ans qui échoit le 30 septembre de l’année précédant la période contingentaire;
 
 b.
 
@@ -311,27 +318,27 @@ Contingent tarifaire
 
 1 La période contingentaire court du 1er mai au 25 octobre.
 1bis Pour l’échelonnement dans le temps (art. 13) et l’attribution (art. 14), le contingent tarifaire no 13 et le contingent tarifaire no 105 selon l’annexe 2 de l’ordonnance
-du 8 mars 2002 sur le libre-échange16 sont additionnés (contingent tarifaire agrégé).17
+du 8 mars 2002 sur le libre-échange18 sont additionnés (contingent tarifaire agrégé).19
 2 Les fleurs coupées fraîches peuvent être importées au TC si l’office autorise à
 
 l’importation des parties du contingent tarifaire.
 3 Selon les besoins du marché et l’offre suisse, l’office peut augmenter le contingent
 
 tarifaire no 13.
-4 ...18
+4 ...20
 
-Art. 1319
+Art. 1321
 
 Echelonnement dans le temps du contingent tarifaire
 
 L’office répartit le contingent tarifaire agrégé sur des périodes de sept à quatorze
 jours.
 
-15
-16
 17
 18
 19
+20
+21
 
 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er oct. 2006
 (RO 2006 2527).
@@ -355,10 +362,10 @@ Attribution des parts de contingent tarifaire
 1 L’office attribue les parts du contingent tarifaire agrégé aux ayants droit en fonc-
 
 tion des importations qu’ils ont effectuées au TC et au THC durant les périodes de
-l’année précédente fixées selon l’art. 13.20
-2 L’attribution intervient au cours du mois d’avril.21 Lorsque le poids total des parts
+l’année précédente fixées selon l’art. 13.22
+2 L’attribution intervient au cours du mois d’avril.23 Lorsque le poids total des parts
 d’un ayant droit est inférieur à 3000 kg bruts, les parts peuvent être utilisées librement pendant la période allant du 1er mai au 25 octobre.
-3 ...22
+3 ...24
 4 Les quantités supplémentaires prévues à l’art. 12, al. 3, sont réparties en fonction
 
 de:
@@ -371,12 +378,12 @@ b.
 la prestation en faveur de la production suisse; l’office fixe un barème
 d’attribution des parts de contingent tarifaire pour les contrats d’achat de
 marchandises suisses relatifs à la période contingentaire concernée; les
-contrats d’achat doivent parvenir à l’office dans un délai fixé par lui.23
+contrats d’achat doivent parvenir à l’office dans un délai fixé par lui.25
 
 5 Lorsque la somme des parts de contingent attribuées selon les al. 1 et 4, let. b,
 
 additionnée de 200 tonnes brutes, est inférieure à la moyenne des importations au
-TC et au THC des trois périodes contingentaires précédentes, la différence est compensée par une augmentation de la quantité fixée à l’al. 4, let a. La quantité complémentaire est répartie selon la procédure d’adjudication.24
+TC et au THC des trois périodes contingentaires précédentes, la différence est compensée par une augmentation de la quantité fixée à l’al. 4, let a. La quantité complémentaire est répartie selon la procédure d’adjudication.26
 
 Section 4
 
@@ -396,11 +403,11 @@ des besoins du marché.
 
 répartition des contingents tarifaires.
 
-20
-21
 22
 23
 24
+25
+26
 
 6
 
@@ -427,8 +434,8 @@ aux enchères.
 2 Il
 
 attribue les parts du contingent tarifaire du contingent n° 20 au cours du
-deuxième semestre.25
-Art. 1726
+deuxième semestre.27
+Art. 1728
 
 Attribution des parts du contingent tarifaire no 31
 
@@ -442,13 +449,13 @@ Section 5
 
 Plants d’arbres fruitiers
 
-Art. 1827
-Art. 18a28
+Art. 1829
+Art. 18a30
 
 Libération du contingent de plants d’arbres fruitiers
 
 Le contingent tarifaire n° 104 (plants d’arbres fruitiers) figurant à l’annexe 2 de
-l’ordonnance du 8 mars 2002 sur le libre-échange29 est libéré à raison des parties de
+l’ordonnance du 8 mars 2002 sur le libre-échange31 est libéré à raison des parties de
 contingent tarifaire suivantes:
 Partie de contingent tarifaire
 
@@ -470,12 +477,12 @@ Période réservée à l’importation au taux du contingent
 
 1er décembre au 31 décembre
 
-25
-26
-
 27
 28
+
 29
+30
+31
 
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5551).
@@ -506,7 +513,7 @@ Office fédéral de l’agriculture
 
 L’office fixe par voie d’ordonnance les dates prévues à l’art. 4, al. 1, let. b, à l’art. 6,
 al. 1, let. a, à l’art. 11, let. b, et à l’art. 14, al. 4, ainsi que les parties des contingents
-tarifaires prévues à l’art. 5, al. 1 et 3, let. b, et à l’art. 12, al. 3.30 Il publie le contenu
+tarifaires prévues à l’art. 5, al. 1 et 3, let. b, et à l’art. 12, al. 3.32 Il publie le contenu
 de la présente ordonnance et ses modifications dans les bureaux de douane. Il peut,
 de plus, les diffuser par des moyens électroniques. Les modifications de
 l’ordonnance ne sont pas publiées dans le Recueil officiel des lois fédérales; elles y
@@ -517,7 +524,7 @@ Service du contrôle de conformité
 
 1 L’office charge une organisation privée de l’exécution du contrôle de conformité
 
-aux normes de la Communauté européenne.31
+aux normes de la Communauté européenne.33
 2 Le mandat de prestation est attribué par contrat, pour une période maximum de
 
 quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de contrôle de conformité.
@@ -537,7 +544,7 @@ Art. 21
 Relevé des données
 
 Les cantons répondent du relevé des données prévues à l’art. 28 de l’ordonnance du
-7 décembre 1998 sur les importations agricoles32.
+7 décembre 1998 sur les importations agricoles34.
 Art. 22
 
 Services de coordination
@@ -546,9 +553,9 @@ Services de coordination
 
 l’art. 21 et d’effectuer d’autres tâches.
 
-30
-31
 32
+33
+34
 
 8
 
@@ -565,7 +572,7 @@ Importation et exportation de légumes, de fruits et de plantes horticoles
 2 Il
 
 peut charger les services de coordination de relever les données prévues à
-l’art. 28 de l’ordonnance du 7 décembre 1998 sur les importations agricoles33.
+l’art. 28 de l’ordonnance du 7 décembre 1998 sur les importations agricoles35.
 
 3 Le mandat de prestation est attribué par contrat, pour une période maximum de
 
@@ -594,7 +601,7 @@ d’acquitter le THC sur la marchandise importée en trop.
 
 l’art. 7, al. 2, ne peut ou ne veut pas communiquer le nom du titulaire du PGI qui les
 a importées, il est tenu de les écarter lui-même du marché selon l’al. 1, let. a, ou
-d’acquitter le THC selon la let. b.34
+d’acquitter le THC selon la let. b.36
 
 Section 4
 
@@ -605,7 +612,7 @@ Art. 24
 Exécution
 
 L’office est chargé de l’exécution de la présente ordonnance.
-Art. 2535
+Art. 2537
 
 Disposition transitoire de la modification du 23 juin 2004
 
@@ -617,9 +624,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-33
-34
 35
+36
+37
 
 RS 916.01
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -633,7 +640,7 @@ de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004 (RO 2004 3443).
 
 Agriculture
 
-Annexe 136
+Annexe 138
 (art. 1 et 2)
 Organisation de
 marché
@@ -683,37 +690,36 @@ ou non:
 Fleurs coupées
 0603.
 
-0603.1031/1039
-0603.1041/1049
-0603.1051
-0603.1059
-0603.1061
-0603.1069
+0603.1110/1120
+0603.1210/1220
+0603.1310/1320
+0603.1410/1420
 
-36
+38
 
 10
 
 Fleurs et boutons de fleurs, coupés, pour bouquets ou pour ornements,
 frais, séchés, blanchis, teints, imprégnés ou autrement préparés:
 – frais:
-– – du 1er mai au 25 octobre:
-– – – oeillets
-– – – roses
-– – – autres:
-– – – – dans les limites du contingent tarifaire (c. no 13):
-– – – – – ligneux
-– – – – – autres
-– – – – autres:
-– – – – – ligneux
-– – – – – autres
+– – roses:
+– – – du 1er mai au 25 octobre
+– – œillets:
+– – – du 1er mai au 25 octobre
+– – orchidées:
+– – – du 1er mai au 25 octobre
+– – chrysanthèmes:
+– – – du 1er mai au 25 octobre
+– – autres:
+– – – du 1er mai au 25 octobre:
 
 Mise à jour selon le ch. II de l’O du 10 janv. 2001 (RO 2001 330), le ch. 16 de l’annexe
-à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I de l’O du 26 juin 2002 (RO 2002 2509) et
+à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I de l’O du 26 juin 2002 (RO 2002 2509),
 le ch. 7 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif des douanes annexé
 à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en relation avec l’accord
-du 26 octobre 2004 entre la Suisse et la CE sur les produits agricoles transformés,
-en vigueur depuis le 1er fév. 2005 (RO 2005 503).
+du 26 oct. 2004 entre la Suisse et la CE sur les produits agricoles transformés
+(RO 2005 503), le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2527) et le ch. II 14 de
+l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2995).
 
 Importation et exportation de légumes, de fruits et de plantes horticoles
 
@@ -721,9 +727,21 @@ Organisation de
 marché
 No du tarif
 
+0603.1911
+0603.1919
+0603.1921
+0603.1929
+
 916.121.10
 
 Désignation de la marchandise
+
+– – – – importés dans les limites du contingent tarifaire (c. no 13):
+– – – – – ligneux
+– – – – – autres
+– – – – autres:
+– – – – – ligneux
+– – – – – autres
 
 Légumes frais et fruits frais
 0702.
@@ -731,7 +749,8 @@ Tomates, à l’état frais ou réfrigéré:
 0702.0010/0019
 – tomates cerises (cherry)
 0702.0020/0029
-– tomates Peretti (forme allongée)
+– tomates Peretti (forme allongée), excepté les tomates dites
+Sugo-Peretti importées entre le 20 août et le 23 septembre
 0702.0030/0039
 – autres tomates d’un diamètre de 80 mm ou plus (tomates charnues)
 0702.0090/0099
@@ -803,18 +822,6 @@ ou réfrigéré:
 – – – salades «iceberg» sans feuille externe
 0705.1120/1129
 – – – Batavia et autres salades «iceberg»
-0705.1191/1199
-– – – autres
-– – autres:
-0705.1910/1919
-– – – laitues romaines
-– – – attughino:
-0705.1920/1929
-– – – – feuille de chêne
-0705.1930/1939
-– – – – lollo rouge
-0705.1940/1949
-– – – – autre lollo
 
 11
 
@@ -828,9 +835,15 @@ No du tarif
 
 Désignation de la marchandise
 
-0705.1950/1959
-0705.1990/1999
+0705.1191/1199
 
+– – – autres
+– – autres:
+– – – laitues romaines
+– – – lattughino:
+– – – – feuille de chêne
+– – – – lollo rouge
+– – – – autre lollo
 – – – – autres
 – – – autres
 – chicorées:
@@ -876,16 +889,13 @@ Légumes à cosse, écossés ou non, à l’état frais ou réfrigéré:
 – – autres
 – autres légumes à cosse:
 – – pour l’alimentation humaine
-Autres légumes, à l’état frais ou réfrigéré:
-– artichauts
-– asperges:
-– – asperges vertes
-– aubergines
-– céleris autres que les céleris-raves:
-– – céleri-branche vert
-– – céleri-branche blanchi
-– – autres
 
+0705.1910/1919
+0705.1920/1929
+0705.1930/1939
+0705.1940/1949
+0705.1950/1959
+0705.1990/1999
 0705.2110/2119
 0705.2910/2919
 0705.2920/2929
@@ -916,13 +926,6 @@ Autres légumes, à l’état frais ou réfrigéré:
 0708.2041/2049
 0708.2091/2099
 0708.9080/9089
-0709.
-0709.1010/1019
-0709.2010/2019
-0709.3010/3019
-0709.4010/4019
-0709.4020/4029
-0709.4090/4099
 
 12
 
@@ -936,8 +939,16 @@ No du tarif
 
 Désignation de la marchandise
 
-0709.7010/7019
+0709.
 
+Autres légumes, à l’état frais ou réfrigéré:
+– asperges:
+– – asperges vertes
+– aubergines
+– céleris autres que les céleris-raves:
+– – céleri-branche vert
+– – céleri-branche blanchi
+– – autres
 – – épinards, tétragones (épinards de Nouvelle-Zélande)
 – autres:
 – – cardons
@@ -947,6 +958,7 @@ Désignation de la marchandise
 – – courgettes (y compris les fleurs de courgettes)
 – – bettes (côtes de bettes et bettes à tondre)
 – – mâche (rampon et doucette)
+– – artichauts
 Pommes, poires et coings, frais:
 – – autres pommes:
 – – – à découvert
@@ -973,6 +985,12 @@ Autres fruits, frais, à l’exclusion des fruits broyés ou de ceux qui se sont
 – mûres de ronce
 – groseilles à grappes, y compris le cassis
 
+0709.2010/2019
+0709.3010/3019
+0709.4010/4019
+0709.4020/4029
+0709.4090/4099
+0709.7010/7019
 0709.9011/9019
 0709.9020/9029
 0709.9030/9039
@@ -980,6 +998,7 @@ Autres fruits, frais, à l’exclusion des fruits broyés ou de ceux qui se sont
 0709.9050/9059
 0709.9060/9069
 0709.9070/9079
+0709.9083/9089
 0808.
 0808.1021/1029
 0808.1031/1039
@@ -996,7 +1015,7 @@ Autres fruits, frais, à l’exclusion des fruits broyés ou de ceux qui se sont
 0810.1010/1019
 0810.2010/2019
 0810.2020/2029
-0810.3010/3019
+0810.9093/9095
 
 Légumes congelés
 0710.
@@ -1009,12 +1028,25 @@ Légumes, non cuits ou cuits à l’eau ou à la vapeur, congelés:
 0710.3011/3019
 – épinards, tétragones (épinards de Nouvelle-Zélande)
 – autres légumes:
+
+13
+
+916.121.10
+
+Agriculture
+
+Organisation de
+marché
+No du tarif
+
+Désignation de la marchandise
+
 0710.8011/8019
+
 – – carottes, choux-fleurs, choux de Bruxelles, choux-brocolis,
 choux-raves, salsifis (scorsonères), bettes, laitues romaines,
 poireaux, rhubarbe, céleri, oignons comestibles et courgettes:
 – mélanges de légumes:
-0710.9011/9019
 – – contenant en poids 10 % et plus de pois, haricots, épinards,
 tétragones (épinards de Nouvelle-Zélande), carottes, choux-fleurs,
 choux de Bruxelles, choux-brocolis, choux-raves, salsifis
@@ -1022,17 +1054,7 @@ choux de Bruxelles, choux-brocolis, choux-raves, salsifis
 oignons comestibles et courgettes, même contenant
 de la pomme de terre
 
-13
-
-916.121.10
-
-Organisation de
-marché
-No du tarif
-
-Agriculture
-
-Désignation de la marchandise
+0710.9011/9019
 
 Fruits à cidre et produits de fruits
 0808.
@@ -1096,21 +1118,36 @@ pas 2 l
 – – – jus de légumes:
 2202.9071/9079
 – – – – mélanges contenant du jus de fruits à pépins
-2206.
-Autres boissons fermentées (cidre, poiré, hydromel, par exemple);
-mélanges de boissons fermentées et mélanges de boissons fermentées et
-de boissons non alcooliques, non dénommés ni compris ailleurs:
-2206.0011/0019
-– cidre et poiré
 
 14
 
 Importation et exportation de légumes, de fruits et de plantes horticoles
 
 916.121.10
-Annexe 237
-(art. 1 et 9)
 
+Organisation de
+marché
+No du tarif
+
+Désignation de la marchandise
+
+2206.
+
+Autres boissons fermentées (cidre, poiré, hydromel, par exemple);
+mélanges de boissons fermentées et mélanges de boissons fermentées et
+de boissons non alcooliques, non dénommés ni compris ailleurs:
+– cidre et poiré
+
+2206.0011/0019
+
+15
+
+916.121.10
+
+Agriculture
+
+Annexe 239
+(art. 1 et 9)
 Organisation de marché
 No du tarif
 
@@ -1170,16 +1207,17 @@ les épinards (JO L 146 06.06.87 p. 36).
 Modifié en dernier lieu par le règlement no 386/2005
 (JO L 62 09.03.05 p. 3)
 
-37
+39
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 12 oct. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5203).
+16
 
-15
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 12 oct. 2005 (RO 2005 5203).
+Mise à jour par le ch. II 14 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis
+le 1er janv. 2007 (RO 2006 2995).
+
+Importation et exportation de légumes, de fruits et de plantes horticoles
 
 916.121.10
-
-Agriculture
 
 Organisation de marché
 No du tarif
@@ -1236,15 +1274,6 @@ les haricots (JO L 129 11.05.01 p. 4).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
-0709.1010/1019
-
-Règlement (CE) no 1466/2003 de la Commission du
-19 août 2003 fixant la norme de commercialisation
-applicable aux artichauts et modifiant le règlement (CE)
-no 963/98 (JO L 210 20.08.03 p. 6).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
-
 0709.2010/2090
 
 Règlement (CE) no 2377/1999 de la Commission du
@@ -1253,17 +1282,6 @@ applicable aux asperges (JO L 287 10.11.99 p. 6).
 Modifié en dernier lieu par le règlement no 1050/2005
 (JO L 173 06.07.05 p. 3)
 
-16
-
-Importation et exportation de légumes, de fruits et de plantes horticoles
-
-916.121.10
-
-Organisation de marché
-No du tarif
-
-Normes communautaires concernant les légumes frais et les fruits frais
-
 0709.3010/3019
 
 Règlement (CEE) no 1292/81 de la Commission du
@@ -1271,6 +1289,17 @@ Règlement (CEE) no 1292/81 de la Commission du
 les aubergines (JO L 129 15.05.81 p. 38).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
+
+17
+
+916.121.10
+
+Agriculture
+
+Organisation de marché
+No du tarif
+
+Normes communautaires concernant les légumes frais et les fruits frais
 
 0709.5100
 
@@ -1297,12 +1326,21 @@ n° 1292/81 (JO L 252 04.10.03 p. 11).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
+0709.9083/9089
+
+Règlement (CE) no 1466/2003 de la Commission du
+19 août 2003 fixant la norme de commercialisation
+applicable aux artichauts et modifiant le règlement (CE)
+no 963/98 (JO L 210 20.08.03 p. 6).
+Modifié en dernier lieu par le règlement no 907/2004
+(JO L 163 30.04.04 p. 50)
+
 0802.2190
 
 Règlement (CE) no 1284/2002 de la Commission du
 15 juillet 2002 fixant la norme de commercialisation
 applicable aux noisettes en coques (JO L 187 16.07.02 p. 14).
-Modifié en dernier lieu par le règlement no 907/2004
+Modifié en dernier lieu par le règlement no° 907/2004
 (JO L 163 30.04.04 p. 50)
 
 0802.3190
@@ -1322,6 +1360,17 @@ avocats (JO L 119 08.05.97 p. 13).
 Modifié en dernier lieu par le règlement no 387/2005
 (JO L 62 09.03.05 p. 5)
 
+18
+
+Importation et exportation de légumes, de fruits et de plantes horticoles
+
+916.121.10
+
+Organisation de marché
+No du tarif
+
+Normes communautaires concernant les légumes frais et les fruits frais
+
 0806.1011/1012
 
 Règlement (CE) no 2789/1999 de la Commission du
@@ -1329,16 +1378,6 @@ Règlement (CE) no 2789/1999 de la Commission du
 applicable aux raisins de table (JO L 336 29.12.99 p. 13).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
-17
-
-916.121.10
-
-Agriculture
-
-Organisation de marché
-No du tarif
-
-Normes communautaires concernant les légumes frais et les fruits frais
 
 0807.1100
 
@@ -1394,6 +1433,17 @@ Règlement (CE) no 1861/2004 de la Commission du
 applicable aux pêches et aux nectarines
 (JO L 325 28.10.04 p. 10)
 
+19
+
+916.121.10
+
+Agriculture
+
+Organisation de marché
+No du tarif
+
+Normes communautaires concernant les légumes frais et les fruits frais
+
 0809.4012/4094
 
 Règlement (CE) no 1168/1999 de la Commission du
@@ -1401,17 +1451,6 @@ Règlement (CE) no 1168/1999 de la Commission du
 aux prunes (JO L 141 04.06.99 p. 5).
 Modifié en dernier lieu par le règlement no 379/2005
 (JO L 59 05.03.05 p. 16)
-
-18
-
-Importation et exportation de légumes, de fruits et de plantes horticoles
-
-916.121.10
-
-Organisation de marché
-No du tarif
-
-Normes communautaires concernant les légumes frais et les fruits frais
 
 0810.1010/1019
 
@@ -1434,10 +1473,49 @@ numéros
 fruits et légumes frais de différentes espèces dans un même
 emballage de vente (JO L 7 11.01.03 p. 65)
 
-19
+20
+
+Importation et exportation de légumes, de fruits et de plantes horticoles
+
+916.121.10
+Annexe 340
+(art. 4)
+
+Organisation de marché
+Groupe de numéros du tarif (désignation)
+
+Numéro du tarif
+
+Légumes frais et fruits frais
+1. Groupe «tomates»
+
+0702.0030/0039
+0702.0090/0099
+
+2. Groupe «lollos»
+
+0705.1930/1939
+0705.1940/1949
+
+3. Groupe «haricots»
+
+0708.2041/2049
+0708.2091/2099
+
+4. Groupe «céleris en branches»
+
+0709.4010/4019
+0709.4020/4029
+
+40
+
+Introduite par le ch. II al. 2 de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2527).
+
+21
 
 916.121.10
 
-20
+22
 
 Agriculture
