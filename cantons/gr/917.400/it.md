@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "917.400"
 title: "Ausführungsbestimmungen zur Verordnung über den Rebbau und die Einfuhr von Wein"
 lang: "it"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/40172/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40174/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7793"
 format: "pdf"
 ---
@@ -25,11 +25,11 @@ Le presenti disposizioni esecutive disciplinano l'esecuzione dell'ordinanza fede
 (Ordinanza sul vino) 3 nel Cantone dei Grigioni.
 Art.
 
-2
+2 4
 
 Autorità competenti
 
-L'esecuzione compete al Dipartimento dell'interno e dell'economia pubblica (Dipartimento), nella misura in cui non sia
+L'esecuzione compete al Dipartimento dell'economia pubblica e socialità (Dipartimento), nella misura in cui non sia
 conferita al Servizio specializzato di viticoltura (Servizio specializzato) o al Laboratorio cantonale e controllo delle derrate
 alimentari (Laboratorio).
 Art.
@@ -185,7 +185,7 @@ Vitigni ammessi
 
 1 Sono ammessi alla coltivazione soltanto i vitigni elencati nell'ordinanza dell'Ufficio federale dell'agricoltura (Ufficio
 
-federale) concernente l'elenco dei vitigni e l'esame delle varietà del 7 dicembre 1998 4 .
+federale) concernente l'elenco dei vitigni e l'esame delle varietà del 7 dicembre 1998 5 .
 2 Per l’impianto di varietà, che non figurano nell'elenco dei vitigni, va sottoscritto un accordo con il Servizio specializzato.
 
 III.
@@ -234,7 +234,7 @@ Designazione
 
 Zone di produzione
 
-5 I seguenti comuni vengono raggruppati in zone di produzione unitarie:
+6 I seguenti comuni vengono raggruppati in zone di produzione unitarie:
 
 a)
 
@@ -256,7 +256,7 @@ Rapporti di taglio
 1 La quantità di vino del comune situato in una zona di produzione, sotto il cui nome viene messo in commercio, deve
 
 ammontare almeno al 51 per cento.
-6 Il vino che viene messo in commercio con il nome di un comune della Bündner Herrschaft, può contenere al massimo
+7 Il vino che viene messo in commercio con il nome di un comune della Bündner Herrschaft, può contenere al massimo
 il 10 per cento di vino proveniente dai comuni della Churer Rheintal. Questa disposizione si applica per la prima volta per
 l'annata 2004.
 2
@@ -418,7 +418,7 @@ Art.
 
 Entrata in vigore, abrogazione del diritto previgente
 
-Le presenti disposizioni esecutive entrano in vigore il 1° luglio 2002 e sostituiscono quelle del 24 agosto 19997 .
+Le presenti disposizioni esecutive entrano in vigore il 1° luglio 2002 e sostituiscono quelle del 24 agosto 1999 8 .
 Note finali
 
 1
@@ -435,16 +435,20 @@ RS 916.140
 
 4
 
-RS 916.143.5
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4304; entrato in vigore il 1° gen. 2007
 
 5
 
-Testo giusta DG del 2 nov. 2004; entra in vigore con effetto retroattivo al 1° ott. 2004
+RS 916.143.5
 
 6
 
-Introduzione giusta DG del 2 nov. 2004; entra in vigore con effetto retroattivo al 1° ott. 2004
+Testo giusta DG del 2 nov. 2004; entra in vigore con effetto retroattivo al 1° ott. 2004
 
 7
+
+Introduzione giusta DG del 2 nov. 2004; entra in vigore con effetto retroattivo al 1° ott. 2004
+
+8
 
 AGS 1999, 4523
