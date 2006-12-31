@@ -4,8 +4,8 @@ sr: "916.146"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182"
 title: "Verordnung vom 28. Mai 1997 über die Kontrolle des Handels mit Wein"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 916.146
 
-vom 28. Mai 1997 (Stand am 7. Dezember 2004)
+vom 28. Mai 1997 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 68 Absatz 3, 69, 177 Absatz 1 und 180 Absatz 3
@@ -322,16 +322,11 @@ erforderlich sind.
 sion und der Geschäftsstelle die für ihre Tätigkeit sachdienlichen Informationen.17
 Art. 1118
 
-4. Abschnitt: Rechtsschutz und Aufsicht
-Art. 12
-
-Rechtsschutz
-
-Gegen die Festlegung von Gebühren kann beim Bundesamt für Landwirtschaft
-Beschwerde erhoben werden.
+4. Abschnitt: Aufsicht19
+Art. 1220
 Art. 13
 
-Aufsicht
+...21
 
 Die Kommission untersteht der Aufsicht des Departements. Sie unterbreitet diesem
 jährlich den Geschäftsbericht und die Jahresrechnung zur Genehmigung.
@@ -340,6 +335,11 @@ jährlich den Geschäftsbericht und die Jahresrechnung zur Genehmigung.
 16
 17
 18
+19
+
+20
+
+21
 
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1382).
@@ -348,6 +348,15 @@ der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 1382).
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1382).
 Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1382).
+Fassung gemäss Ziff. II 102 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+Aufgehoben durch Ziff. II 102 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+Aufgehoben durch Ziff. II 102 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
 
 5
 
@@ -363,17 +372,17 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 12. Mai 195919 über den Handel mit Wein;
+die Verordnung vom 12. Mai 195922 über den Handel mit Wein;
 
 b.
 
-die Verordnung des EDI vom 1. Juli 196120 über den Handel mit Wein.
+die Verordnung des EDI vom 1. Juli 196123 über den Handel mit Wein.
 
 Art. 15
 
 Änderung bisherigen Rechts
 
-Das Weinstatut vom 23. Dezember 197121 wird wie folgt geändert:
+Das Weinstatut vom 23. Dezember 197124 wird wie folgt geändert:
 Art. 18 Abs. 1 und 2
 ...
 Art. 39 Abs. 2
@@ -384,7 +393,7 @@ Art. 16
 
 Betriebe, die im Zeitpunkt des Inkrafttretens dieser Verordnung über eine Weinhandelsbewilligung nach altem Recht verfügen und die unter die Meldepflicht nach dieser Verordnung fallen, gelten im Sinne von Artikel 1 als angemeldet. Dasselbe gilt
 für Betriebe mit provisorischer Bewilligung.
-Art. 16a22
+Art. 16a25
 
 Übergangsbestimmung zur Änderung vom 8. März 2002
 
@@ -397,10 +406,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
-19
-20
-21
 22
+23
+24
+25
 
 6
 
