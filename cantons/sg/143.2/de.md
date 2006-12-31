@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.2"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/77045/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/77048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15448"
 format: "pdf"
 ---
@@ -101,21 +101,8 @@ Der Mitarbeiter wird vor der Rückstufung angehört. Er kann eine
 schriftliche Begründung verlangen.
 
 Ibis. Besoldung für Chefärzte, Institutsleiter und Leitende Ärzte4
-Jahresbesoldung
-Art. 9bis. 5
-1
-Die Jahresbesoldung der Chefärzte, Institutsleiter und Leitenden Ärzte
-richtet sich nach Ziff. 1 des Anhangs D zu dieser Verordnung.
-Variable Besoldungselemente
-Art. 9ter. 6
-1
-Zusätzlich zur Jahresbesoldung können variable Besoldungselemente
-vereinbart werden in Form:
-a) einer Beteiligung an den Bruttohonorareinnahmen aus der Behandlung
-stationärer Privatpatienten;
-b) einer Umsatzbeteiligung.
-2
-Die Höhe richtet sich nach Ziff. 2 des Anhangs D zu dieser Verordnung.
+Art. 9bis.5
+Art. 9ter. 6.
 
 II. Entschädigungen
 Überzeitentschädigung und Zulagen
@@ -133,12 +120,12 @@ Staates zur Verfügung.
 Der Voranschlag des Vorjahres ist für die Berechnung massgebend.
 Bonussystem
 Art. 12.
-1 Mit Angehörigen des Kaders kann ein variables Besoldungselement
+1
+Mit Angehörigen des Kaders kann ein variables Besoldungselement
 vereinbart werden. In diesem Fall wird die Jahresbesoldung herabgesetzt.
 Treueprämie
 Art. 13.7
-1
-Eine Treueprämie wird ausgerichtet nach Vollendung:
+1 Eine Treueprämie wird ausgerichtet nach Vollendung:
 a) des 10. und des 15. Dienstjahres in der Höhe eines halben Monatsgehaltes;
 b) des 25. Dienstjahres in der Höhe eines Monatsgehaltes.
 2
@@ -149,17 +136,19 @@ III. Besoldung unter besonderen Umständen
 Besoldung während Krankheit und Unfall
 a) Grundsatz
 Art. 14.
-1 Die Besoldung wird voll oder teilweise ausgerichtet:
+1
+Die Besoldung wird voll oder teilweise ausgerichtet:
 a) bei Krankheit während längstens zwölf Monaten innert drei Jahren;
 b) bei Unfall während längstens zwei Jahren.
 2
 Sie kann in Ausnahmefällen länger ausgerichtet werden.
 b) Kürzung und Verrechnung
+
 Art. 15.
-1
-Ist die Krankheit oder der Unfall auf grobes Selbstverschulden
+1 Ist die Krankheit oder der Unfall auf grobes Selbstverschulden
 zurückzuführen, kann die Besoldung gekürzt oder verweigert werden.
-2 Lohnersatzansprüche gegenüber Dritten, die aus unerlaubter Handlung oder
+2
+Lohnersatzansprüche gegenüber Dritten, die aus unerlaubter Handlung oder
 nach Gesetz für den Lohnausfall haften, werden bis zur Höhe der Besoldung
 zuzüglich Sozialzulagen dem Staat abgetreten.
 Mutterschaftsentschädigung
@@ -168,10 +157,10 @@ Art. 16.8
 Die Mutterschaftsentschädigung richtet sich nach der Bundesgesetzgebung 9
 über die Mutterschaftsentschädigung, soweit diese Bestimmung nichts
 anderes vorsieht.
-2
-Sie wird als Lohnfortzahlung nach der Geburt während 16 Wochen
+2 Sie wird als Lohnfortzahlung nach der Geburt während 16 Wochen
 ausgerichtet.
-3 Sie wird nach dem AHV-pflichtigen Erwerbseinkommen vor der Geburt
+3
+Sie wird nach dem AHV-pflichtigen Erwerbseinkommen vor der Geburt
 bemessen.
 Besoldung während des Militär-, Zivilschutz- oder des zivilen Ersatzdienstes
 a) Grundsatz
@@ -181,21 +170,20 @@ Die volle Besoldung wird ausgerichtet während folgender Militär- und
 Zivilschutzdienstleistungen:
 a) Wiederholungskursen;
 b) taktisch-technischen Kursen.
-2
-Während der übrigen Militär- oder Zivilschutzdienstleistungen sowie
+2 Während der übrigen Militär- oder Zivilschutzdienstleistungen sowie
 während des zivilen Ersatzdienstes werden im ersten Monat die volle
 Besoldung, während der restlichen Zeit ausbezahlt:
 1. dem verheirateten oder unterstützungspflichtigen Personal 90 Prozent;
 2. dem übrigen Personal 70 Prozent.
-3 Für teilzeitbeschäftigtes Personal erfolgt die Besoldung sachgemäss.
+3
+Für teilzeitbeschäftigtes Personal erfolgt die Besoldung sachgemäss.
 4
 Die Leistungen der Erwerbsersatzordnung werden an diese Bezüge
 angerechnet. Sind die Leistungen der Erwerbsersatzordnung höher als die
 Besoldung zuzüglich Sozialzulagen, werden diese ausgerichtet.
 b) andere Dienste
 Art. 18.
-1
-Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei
+1 Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei
 Rettungsdiensten, können die Bestimmungen nach Art. 17 dieser Verordnung
 sachgemäss angewendet werden.
 Besoldungsnachgenuss
@@ -208,10 +196,10 @@ Besoldung im Sterbemonat.
 2
 Hinterlassene sind der überlebende Ehegatte, die Kinder, die Eltern, die
 Enkel und die Geschwister des Verstorbenen.
-3 Gibt es keine bezugsberechtigten Hinterlassenen, wird die Besoldung bis
+3
+Gibt es keine bezugsberechtigten Hinterlassenen, wird die Besoldung bis
 Ende des Sterbemonats ausbezahlt.
-4
-Die Hinterlassenen von nichtständigem Personal haben keinen Anspruch auf
+4 Die Hinterlassenen von nichtständigem Personal haben keinen Anspruch auf
 Besoldungsnachgenuss.
 Abgangsentschädigung
 Art. 20.
@@ -225,22 +213,23 @@ zusprechen.
 IV. Allgemeine Besoldungsänderungen
 Grundsatz
 Art. 21.
-1
-Die Jahresbesoldungen sowie Entschädigungen und Zulagen nach Art. 10
+1 Die Jahresbesoldungen sowie Entschädigungen und Zulagen nach Art. 10
 dieser Verordnung werden in der Regel jährlich neu festgelegt.
 2
 Die Regierung bestimmt die Änderung im Rahmen der mit dem
 Staatsvoranschlag bewilligten Kredite durch Verordnung. Sie berücksichtigt
 die Entwicklung der Lebenshaltungskosten, die allgemeine Wirtschafts- und
+
 Arbeitsmarktlage sowie die Finanzlage des Staates.
 3
 Die Änderung erfolgt in der Regel auf Beginn eines Kalenderjahres.
+
 Begrenzung
 Art. 22.
-1
-Die jährliche Änderung weicht von der Jahresteuerung gemäss Landesindex
+1 Die jährliche Änderung weicht von der Jahresteuerung gemäss Landesindex
 der Konsumentenpreise nicht mehr als 3 Prozentpunkte ab.
-2 Der Landesindex der Konsumentenpreise kann höchstens um 6 Prozent
+2
+Der Landesindex der Konsumentenpreise kann höchstens um 6 Prozent
 über- und 6 Prozent unterschritten werden.
 3
 Massgebend ist der Stand des Landesindexes der Konsumentenpreise im
@@ -296,18 +285,34 @@ Art. 28.
 1
 Departemente und Staatskanzlei legen im Einvernehmen mit dem
 Personalamt die Neueinstufung des Personals nach neuer Besoldungsordnung
-
 fest.
 2
 Der Anspruch auf die Besoldungshöhe und die Besoldungsklasse, der nach
 bisherigem Recht zum Zeitpunkt des Vollzugsbeginns dieser Verordnung
 besteht, bleibt gewahrt.
-
 b) Familienzulagen
-Art. 29.
-1
-Mitarbeiter, denen Ende 1996 eine Familienzulage ausgerichtet wird,
-erhalten diese weiterhin während 10 Jahren nach bisherigem Recht.
+Art. 29.13
+1 Mitarbeiter, denen Ende 2006 eine Familienzulage ausgerichtet wird,
+erhalten diese auf Antrag weiterhin nach bisherigem Recht, wenn das
+
+massgebende Einkommen Fr. 50 000.- nicht übersteigt.
+2
+Das massgebende Einkommen ordentlich besteuerter Mitarbeiter entspricht
+dem nach kantonalem Steuerrecht definitiv veranlagten steuerbaren
+Einkommen der vorletzten Steuerperiode:
+1. zuzüglich die Beiträge an die gebundene Selbstvorsorge (Säule 3a);
+2. zuzüglich die Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge,
+soweit diese den Betrag von Fr. 10 000.- übersteigen;
+3. zuzüglich den Liegenschaftsaufwand, soweit dieser den Pauschalabzug
+von 20 Prozent der Mieteinnahmen übersteigt.
+3
+Das massgebende Einkommen quellenbesteuerter Personen entspricht 85
+Prozent des Jahresbruttoeinkommens, das der Quellensteuer des vorletzten
+Jahres zugrunde liegt. Teilzeitbruttoeinkommen werden auf 100 Prozent
+hochgerechnet.
+4 Bei einem massgebenden Einkommen zwischen Fr. 50 000.- und
+Fr. 52 520.- reduziert sich die Familienzulage um den Betrag, der Fr. 50 000.übersteigt.
+
 c) Kinderzulagen
 Art. 30.
 1
@@ -322,40 +327,6 @@ Rates wie folgt angewendet:
 a) Art. 26 ab 1. Juli 1996;
 b) die übrigen Bestimmungen ab 1. Januar 1997.
 
-Übergangsbestimmungen des Nachtrags vom 10. November und
-15. Dezember 199813
-1.Allgemeines
-Anstellungsverträge, die am 1. Januar 1999 bestehen, werden unter Vorbehalt
-von Ziff. 2 und 3 dieser Übergangsbestimmungen weiterhin angewendet.
-
-2.Jahresbesoldung
-Übersteigt die vertraglich vereinbarte Jahresbesoldung einschliesslich
-allfälliger Funktionszulagen den Ansatz der Besoldungsklasse A 37, wird der
-diesen Ansatz übersteigende Anteil der Besoldung um einen Fünftel gekürzt.
-
-3.Variable Besoldungselemente
-3.1.Beteiligung an den Bruttohonorareinnahmen
-Ist eine Beteiligung an den Bruttohonorareinnahmen aus der Behandlung
-stationärer Privatpatienten vereinbart und liegt die gesamte Besoldung unter
-dem Ansatz der Besoldungsklasse A 37, beträgt der Anteil des Arztes:
-
-an den ersten
-an den weiteren
-
-Fr. 60 000.-Fr. 38 012.35
-
-70 Prozent;
-60 Prozent.
-
-Massgebend für die Bestimmung des Arztanteils sind die
-Bruttohonorareinnahmen des Kalenderjahres.
-
-3.2.Umsatzbeteiligung
-Ist eine Umsatzbeteiligung vereinbart, werden die im Jahr 1997
-angewendeten Prozentsätze und Höchstbeträge der Umsatzbeteiligungen um
-einen Fünftel gekürzt, höchstens aber soweit, als die gesamte Besoldung
-dadurch nicht unter den Ansatz der Besoldungsklasse A 37 sinkt.
-
 Schlussbestimmung des IV. Nachtrags vom 11. November 200314
 II.
 Für die bis 31. Dezember 2004 vollendeten Dienstjahre wird für
@@ -366,21 +337,14 @@ ausbezahlt, der nach vollendetem 15. und nach vollendetem 25. Dienstjahr
 zustehende Anteil jedoch nur soweit, als er nicht durch die Treueprämie nach
 neuem Recht abgegolten wird.
 
-Bestimmung des VI. Nachtrags vom 2. November 200415
-
-I.
-Der Nachtrag vom 10. November und 15. Dezember 1998 zur
-Besoldungsverordnung vom 27. Februar 199616. wird bis 31. Dezember 2006
-angewendet.
-
-Schlussbestimmung des VII. Nachtrags vom 8. März 200517
+Schlussbestimmung des VII. Nachtrags vom 8. März 200515
 II.
 Das Übergangsrecht richtet sich nach den Übergangsbestimmungen der
 Änderung des Bundesgesetzes über die Erwerbsersatzordnung für
 Dienstleistende in Armee, Zivildienst und Zivilschutz vom 3. März 2003 zur
-Mutterschaftsentschädigung18.
+Mutterschaftsentschädigung16.
 
-Anhang A 19;20
+Anhang A 17;18
 Klassenordnung für das Verwaltungspersonal
 
 Klasse A 01
@@ -400,12 +364,6 @@ Fr. 33 949.50 bis Fr.
 Klasse A 04
 Fr. 36 064.60 bis Fr.
 44 359.90
-Klasse A 05
-Fr. 38 179.70 bis Fr.
-46 961.20
-Klasse A 06
-Fr. 40 549.60 bis Fr.
-49 877.10
 
 Verwaltungsangestellter II
 
@@ -419,6 +377,13 @@ Verwaltungsangestellter IV
 
 Verwaltungsangestellte IV
 
+Klasse A 05
+Fr. 38 179.70 bis Fr.
+46 961.20
+Klasse A 06
+Fr. 40 549.60 bis Fr.
+49 877.10
+
 Verwaltungsangestellter V
 
 Verwaltungsangestellte V
@@ -430,25 +395,14 @@ Verwaltungsangestellte VI
 Klasse A 07
 Fr. 42 928.60 bis Fr.
 52 803.40
-Klasse A 08
-Fr. 45 306.30 bis Fr.
-55 727.10
-Klasse A 09
-Fr. 47 678.80 bis Fr.
-58 643.00
-Klasse A 10
-Fr. 50 362.00 bis Fr.
-61 96.30
-Klasse A 11
-Fr. 53 305.20 bis Fr.
-65 565.50
-Klasse A 12
-Fr. 55 988.40 bis Fr.
-68 867.50
 
 Verwaltungsangestellter VII
 
 Verwaltungsangestellte VII
+
+Klasse A 08
+Fr. 45 306.30 bis Fr.
+55 727.10
 
 Chemielaborant I
 Verwaltungsangestellter VIII
@@ -456,18 +410,19 @@ Verwaltungsangestellter VIII
 Chemielaborantin I
 Verwaltungsangestellte VIII
 
+Klasse A 09
+Fr. 47 678.80 bis Fr.
+58 643.00
+Klasse A 10
+Fr. 50 362.00 bis Fr.
+61 96.30
+
 Chemielaborant II
 Technischer Mitarbeiter I
 Verwaltungsangestellter IX
 Chemielaborant III
 Technischer Mitarbeiter II
 Verwaltungsangestellter X
-Chemielaborant IV
-Technischer Mitarbeiter III
-Verwaltungsangestellter XI
-Chemielaborant V
-Technischer Mitarbeiter IV
-Verwaltungsangestellter XII
 
 Chemielaborantin II
 Technische Mitarbeiterin I
@@ -475,9 +430,27 @@ Verwaltungsangestellte IX
 Chemielaborantin III
 Technische Mitarbeiterin II
 Verwaltungsangestellte X
+
+Klasse A 11
+Fr. 53 305.20 bis Fr.
+65 565.50
+
+Chemielaborant IV
+Technischer Mitarbeiter III
+Verwaltungsangestellter XI
+
 Chemielaborantin IV
 Technische Mitarbeiterin III
 Verwaltungsangestellte XI
+
+Klasse A 12
+Fr. 55 988.40 bis Fr.
+68 867.50
+
+Chemielaborant V
+Technischer Mitarbeiter IV
+Verwaltungsangestellter XII
+
 Chemielaborantin V
 Technische Mitarbeiterin IV
 Verwaltungsangestellte XII
@@ -539,14 +512,6 @@ Sachbearbeiterin III
 Sozialarbeiterin/-pädagogin III
 Technische Mitarbeiterin VIII
 
-Klasse A 16
-Fr. 66 054.30 bis Fr.
-81 246.10
-
-Klasse A 17
-Fr. 69 227.60 bis Fr.
-85 151.30
-
 Fachlehrer II an landw. Schulen
 Landw. Betriebsberater II
 Polizeigefreiter I
@@ -556,21 +521,6 @@ Rechnungsführer III
 Sachbearbeiter IV
 Sozialarbeiter/-pädagoge IV
 Technischer Mitarbeiter IX
-
-Fachlehrerin II an landw. Schulen
-Landw. Betriebsberaterin II
-Polizeigefreiter I
-Polizeimann II mbA
-Polizeimann III
-Rechnungsführerin III
-Sachbearbeiterin IV
-Sozialarbeiterin/-pädagogin IV
-Technische Mitarbeiterin IX
-
-Klasse A 18
-Fr. 72 660.90 bis Fr.
-89 373.70
-
 Architekt I
 Betriebswirtschafter I
 Dipl. Architekt I
@@ -604,32 +554,16 @@ Polizeiwachtmeister I
 Rechnungsführer V
 Sachbearbeiter VI
 Technischer Mitarbeiter XI
-Architekt III
-Betriebswirtschafter III
-Dipl. Architekt III
-Dipl. Chemiker I
-Dipl. Ingenieur III
-Dipl. Sozialarbeiter/-pädagoge III
-Experte SVA III
-Fachlehrer V an landw. Schulen
-Fachspezialist I
-Ingenieur III
-Jurist I
-Landw. Betriebsberater V
-Lehrer I an einer Mittel- oder
-Berufsschule
-Leitender Mitarbeiter II
-Polizeifeldweibel I
-Polizeikorporal II mbA
-Polizeikorporal III
-Polizeiwachtmeister I mbA
-Polizeiwachtmeister II
-Rechnungsführer VI
-Revisor I
-Steuerkommissär I
-Technischer Mitarbeiter XII
-Volkswirtschafter I
 
+Fachlehrerin II an landw. Schulen
+Landw. Betriebsberaterin II
+Polizeigefreiter I
+Polizeimann II mbA
+Polizeimann III
+Rechnungsführerin III
+Sachbearbeiterin IV
+Sozialarbeiterin/-pädagogin IV
+Technische Mitarbeiterin IX
 Architektin I
 Betriebswirtschafterin I
 Dipl. Architektin I
@@ -663,6 +597,53 @@ Polizeiwachtmeister I
 Rechnungsführerin V
 Sachbearbeiterin VI
 Technische Mitarbeiterin XI
+
+Klasse A 16
+Fr. 66 054.30 bis Fr.
+81 246.10
+
+Klasse A 17
+Fr. 69 227.60 bis Fr.
+85 151.30
+
+Klasse A 18
+Fr. 72 660.90 bis Fr.
+89 373.70
+
+Klasse A 19
+Fr. 76 108.50 bis Fr.
+93 614.30
+
+Klasse A 20
+Fr. 79 547.00 bis Fr.
+97 843.20
+
+Architekt III
+Betriebswirtschafter III
+Dipl. Architekt III
+Dipl. Chemiker I
+Dipl. Ingenieur III
+Dipl. Sozialarbeiter/-pädagoge III
+Experte SVA III
+Fachlehrer V an landw. Schulen
+Fachspezialist I
+Ingenieur III
+Jurist I
+Landw. Betriebsberater V
+Lehrer I an einer Mittel- oder
+Berufsschule
+Leitender Mitarbeiter II
+Polizeifeldweibel I
+Polizeikorporal II mbA
+Polizeikorporal III
+Polizeiwachtmeister I mbA
+Polizeiwachtmeister II
+Rechnungsführer VI
+Revisor I
+Steuerkommissär I
+Technischer Mitarbeiter XII
+Volkswirtschafter I
+
 Architektin III
 Betriebswirtschafterin III
 Dipl. Architektin III
@@ -689,25 +670,9 @@ Steuerkommissärin I
 Technische Mitarbeiterin XII
 Volkswirtschafterin I
 
-Klasse A 19
-Fr. 76 108.50 bis Fr.
-93 614.30
-
-Klasse A 20
-Fr. 79 547.00 bis Fr.
-97 843.20
-
 Klasse A 21
 Fr. 83 249.40 bis Fr.
 102 395.80
-
-Klasse A 22
-Fr. 86 954.40 bis Fr.
-106 954.90
-
-Klasse A 23
-Fr. 90 927.20 bis Fr.
-111 840.30
 
 Architekt IV
 Betriebswirtschafter IV
@@ -811,6 +776,22 @@ Steuerkommissärin III
 Technische Mitarbeiterin XIV
 Volkswirtschafterin III
 
+Klasse A 22
+Fr. 86 954.40 bis Fr.
+106 954.90
+
+Klasse A 23
+Fr. 90 927.20 bis Fr.
+111 840.30
+
+Klasse A 24
+Fr. 94 892.20 bis Fr.
+116 716.60
+
+Klasse A 25
+Fr. 98 865.00 bis Fr.
+121 604.60
+
 Architekt VI
 Architektin VI
 Betriebswirtschafter VI
@@ -856,60 +837,50 @@ Technischer Mitarbeiter XV
 Technische Mitarbeiterin XV
 Volkswirtschafter IV
 Volkswirtschafterin IV
-
-Klasse A 24
-Fr. 94 892.20 bis Fr.
-116 716.60
-
 Architekt VII
-Betriebswirtschafter VII
-Dipl. Architekt VII
-Dipl. Chemiker V
-Dipl. Ingenieur VII
-Fachspezialist V
-Gerichtsschreiber III
-Ingenieur VII
-Jurist V
-Landw. Betriebsberater IX
-Landwirtschaftslehrer III
-Lehrer V an einer Mittel- oder
-Berufsschule
-Leitender Mitarbeiter VI
-Polizeiadjutant I
-Polizeifeldweibel IV mbA
-Rechnungsführer X
-Revisor V
-Steuerkommissär V
-Technischer Mitarbeiter XVI
-Untersuchungsrichter I
-Volkswirtschafter V
-
 Architektin VII
+Betriebswirtschafter VII
 Betriebswirtschafterin VII
+Dipl. Architekt VII
 Dipl. Architektin VII
+Dipl. Chemiker V
 Dipl. Chemikerin V
+Dipl. Ingenieur VII
 Dipl. Ingenieurin VII
+Fachspezialist V
 Fachspezialistin V
+Gerichtsschreiber III
 Gerichtsschreiberin III
+Ingenieur VII
 Ingenieurin VII
+Jurist V
 Juristin V
+Landw. Betriebsberater IX
 Landw. Betriebsberaterin IX
+Landwirtschaftslehrer III
 Landwirtschaftslehrerin III
+Lehrer V an einer Mittel- oder
 Lehrerin V an einer Mittel- oder
 Berufsschule
+Berufsschule
+Leitender Mitarbeiter VI
 Leitende Mitarbeiterin VI
 Polizeiadjutant I
+Polizeiadjutant I
 Polizeifeldweibel IV mbA
+Polizeifeldweibel IV mbA
+Rechnungsführer X
 Rechnungsführerin X
+Revisor V
 Revisorin V
+Steuerkommissär V
 Steuerkommissärin V
+Technischer Mitarbeiter XVI
 Technische Mitarbeiterin XVI
+Untersuchungsrichter I
 Untersuchungsrichterin I
+Volkswirtschafter V
 Volkswirtschafterin V
-
-Klasse A 25
-Fr. 98 865.00 bis Fr.
-121 604.60
 
 Architekt VIII
 Betriebswirtschafter VIII
@@ -1016,25 +987,6 @@ Revisor VIII
 Steuerkommissär VIII
 Untersuchungsrichter IV
 Volkswirtschafter VIII
-
-Betriebswirtschafterin X
-Dipl. Architektin X
-Dipl. Chemikerin VIII
-Dipl. Ingenieurin X
-Fachspezialistin VIII
-Gerichtsschreiberin VI
-Juristin VIII
-Landw. Betriebsberaterin XII
-Landwirtschaftslehrerin VI
-Lehrerin VIII an einer Mittel- oder
-Berufsschule
-Leitende Mitarbeiterin IX
-Polizeioberleutnant I
-Revisorin VIII
-Steuerkommissärin VIII
-Untersuchungsrichterin IV
-Volkswirtschafterin VIII
-
 Klasse A 28
 Betriebswirtschafter XI
 Fr. 113 155.90 bis Fr. Dipl. Architekt XI
@@ -1056,6 +1008,44 @@ Staatsanwalt-Stellvertreter I
 Steuerkommissär IX
 Untersuchungsrichter V
 Volkswirtschafter IX
+
+Betriebswirtschafterin X
+Dipl. Architektin X
+Dipl. Chemikerin VIII
+Dipl. Ingenieurin X
+Fachspezialistin VIII
+Gerichtsschreiberin VI
+Juristin VIII
+Landw. Betriebsberaterin XII
+Landwirtschaftslehrerin VI
+Lehrerin VIII an einer Mittel- oder
+Berufsschule
+Leitende Mitarbeiterin IX
+Polizeioberleutnant I
+Revisorin VIII
+Steuerkommissärin VIII
+Untersuchungsrichterin IV
+Volkswirtschafterin VIII
+Betriebswirtschafterin XI
+Dipl. Architektin XI
+Dipl. Chemikerin IX
+Dipl. Ingenieurin XI
+Fachspezialistin IX
+Gerichtsschreiberin VII
+Juristin IX
+Landw. Betriebsberaterin XIII
+Landwirtschaftslehrerin VII
+Lehrerin IX an einer Mittel- oder
+Berufsschule
+Leitende Mitarbeiterin X
+Polizeihauptmann I
+Polizeioberleutnant II
+Revisorin IX
+Staatsanwalt-Stellvertreterin I
+Steuerkommissärin IX
+Untersuchungsrichterin V
+Volkswirtschafterin IX
+
 Klasse A 29
 Betriebswirtschafter XII
 Fr. 118 176.50 bis Fr. Dipl. Architekt XII
@@ -1076,45 +1066,6 @@ Steuerkommissär X
 Staatsanwalt-Stellvertreter II
 Untersuchungsrichter VI
 Volkswirtschafter X
-
-Betriebswirtschafterin XI
-Dipl. Architektin XI
-Dipl. Chemikerin IX
-Dipl. Ingenieurin XI
-Fachspezialistin IX
-Gerichtsschreiberin VII
-Juristin IX
-Landw. Betriebsberaterin XIII
-Landwirtschaftslehrerin VII
-Lehrerin IX an einer Mittel- oder
-Berufsschule
-Leitende Mitarbeiterin X
-Polizeihauptmann I
-Polizeioberleutnant II
-Revisorin IX
-Staatsanwalt-Stellvertreterin I
-Steuerkommissärin IX
-Untersuchungsrichterin V
-Volkswirtschafterin IX
-Betriebswirtschafterin XII
-Dipl. Architektin XII
-Dipl. Chemikerin X
-Dipl. Ingenieurin XII
-Gerichtsschreiberin VIII
-Juristin X
-Landw. Betriebsberaterin XIV
-Landwirtschaftslehrerin VIII
-Lehrerin X an einer Mittel- oder
-Berufsschule
-Leitende Mitarbeiterin XI
-Polizeihauptmann II
-Polizeioberleutnant III
-Revisorin X
-Steuerkommissärin X
-Staatsanwalt-Stellvertreterin II
-Untersuchungsrichterin VI
-Volkswirtschafterin X
-
 Klasse A 30
 Betriebswirtschafter XIII
 Fr. 123 470.10 bis Fr. Dipl. Architekt XIII
@@ -1149,6 +1100,24 @@ Staatsanwalt-Stellvertreter IV
 Untersuchungsrichter VIII
 Volkswirtschafter XII
 
+Betriebswirtschafterin XII
+Dipl. Architektin XII
+Dipl. Chemikerin X
+Dipl. Ingenieurin XII
+Gerichtsschreiberin VIII
+Juristin X
+Landw. Betriebsberaterin XIV
+Landwirtschaftslehrerin VIII
+Lehrerin X an einer Mittel- oder
+Berufsschule
+Leitende Mitarbeiterin XI
+Polizeihauptmann II
+Polizeioberleutnant III
+Revisorin X
+Steuerkommissärin X
+Staatsanwalt-Stellvertreterin II
+Untersuchungsrichterin VI
+Volkswirtschafterin X
 Betriebswirtschafterin XIII
 Dipl. Architektin XIII
 Dipl. Chemikerin XI
@@ -1181,15 +1150,23 @@ Volkswirtschafterin XII
 
 Klasse A 32
 Fr. 168 138.10
-
-Überklasse
-
-Überklasse
-
 Klasse A 33
 Fr. 177 899.80
 Klasse A 34
 Fr. 187 666.70
+
+Überklasse
+
+Überklasse
+
+Überklasse
+
+Überklasse
+
+Überklasse
+
+Überklasse
+
 Klasse A 35
 Fr. 197 428.40
 Klasse A 36
@@ -1209,15 +1186,7 @@ Fr. 216 955.70
 
 Überklasse
 
-Überklasse
-
-Überklasse
-
-Überklasse
-
-Überklasse
-
-Anhang B 21;22
+Anhang B 19;20
 Klassenordnung für Ärzte, pflegerisches Fach- und Hilfspersonal
 (Anmerkung: Sobald die neuen offiziellen Funktionsbezeichnungen im
 Gesundheitsbereich bekannt sind, erfolgt eine Anpassung.)
@@ -1302,6 +1271,14 @@ Pflegeassistent II
 Mitarbeiterin Labor V
 Pflegeassistentin II
 
+Klasse B 12
+Fr. 55 988.40 bis Fr.
+68 867.50
+
+Klasse B 13
+Fr. 58 623.50 bis Fr.
+72 107.10
+
 Mitarbeiter Labor VI
 Pflegeassistent III
 Pfleger I
@@ -1344,15 +1321,6 @@ Med.-techn. Radiologieassistentin
 I
 Mitarbeiterin Pathologie II
 Pflegerin IV
-
-Klasse B 12
-Fr. 55 988.40 bis Fr.
-68 867.50
-
-Klasse B 13
-Fr. 58 623.50 bis Fr.
-72 107.10
-
 Entbindungspfleger I
 Hebamme I
 Ernährungsberater III
@@ -1379,6 +1347,18 @@ Techn. Operationsassistentin I
 Klasse B 14
 Fr. 60 756.80 bis Fr.
 74 730.50
+
+Klasse B 15
+Fr. 63 407.50 bis Fr.
+77 989.60
+
+Klasse B 16
+Fr. 66 054.30 bis Fr.
+81 246.10
+
+Klasse B 17
+Fr. 69 227.60 bis Fr.
+85 151.30
 
 Anästhesie-/Operationspfleger I
 Dipl. Therapeut I
@@ -1416,11 +1396,6 @@ Pflegerin VI
 Techn. Operationsassistentin I
 mbA
 Techn. Operationsassistentin II
-
-Klasse B 15
-Fr. 63 407.50 bis Fr.
-77 989.60
-
 Anästhesie-/Operationspfleger II Anästhesie-/Operationsschwester
 Dipl. Therapeut II
 II
@@ -1458,11 +1433,6 @@ Gesundheitswesen
 Techn. Operationsassistentin III
 Unterrichtsassistentin I im
 Gesundheitswesen
-
-Klasse B 16
-Fr. 66 054.30 bis Fr.
-81 246.10
-
 Anästhesie-/Operationspfleger III Anästhesie-/Operationsschwester
 Dipl. Therapeut III
 III
@@ -1509,53 +1479,52 @@ Gesundheitswesen
 Techn. Operationsassistentin IV
 Unterrichtsassistentin II im
 Gesundheitswesen
-Anästhesie-/Operationspfleger IV Anästhesie-/Operationsschwester
+Anästhesie-/Operationspfleger IV
 Dipl. Therapeut IV
-IV
 Entbindungspfleger V
-Dipl. Therapeutin IV
 Krankenpfleger DN1 VI mbA
-Hebamme V
 Krankenpfleger DN2 IV mbA
-Krankenschwesterr DN1 VI mbA
 Krankenpfleger DN2 V
-Krankenschwester DN2 IV mbA
 Leitender Med. Laborant II
-Krankenschwester DN2 V
 Leitender MTRA II
-Leitende Med. Laborantin II
 Leitender Therapeut II
-Leitende MTRA II
 Leiter Ernährungsberatung IV
-Leitende Therapeutin II
 Med. Laborant VIII
-Leiterin Ernährungsberatung IV
-Med.-techn. Radiologieassistent Med. Laborantin VIII
+Med.-techn. Radiologieassistent
 VI
-Med.-techn. Radiologieassistentin
 Mitarbeiter Pathologie VII
-VI
 Oberpfleger I
-Mitarbeiterin Pathologie VII
 Stationsleiter II
-Oberschwester I
 Stv. Oberpfleger II
-Stationsleiterin II
 Techn. Operationsassistent IV
-Stv. Oberschwester II
 mbA
-Techn. Operationsassistentin IV
 Techn. Operationsassistent V
-mbA
 Unterrichtsassistent III im
-Techn. Operationsassistentin V
-Gesundheitswesen
-Unterrichtsassistentin III im
 Gesundheitswesen
 
-Klasse B 17
-Fr. 69 227.60 bis Fr.
-85 151.30
+Anästhesie-/Operationsschwester
+IV
+Dipl. Therapeutin IV
+Hebamme V
+Krankenschwesterr DN1 VI mbA
+Krankenschwester DN2 IV mbA
+Krankenschwester DN2 V
+Leitende Med. Laborantin II
+Leitende MTRA II
+Leitende Therapeutin II
+Leiterin Ernährungsberatung IV
+Med. Laborantin VIII
+Med.-techn. Radiologieassistentin
+VI
+Mitarbeiterin Pathologie VII
+Oberschwester I
+Stationsleiterin II
+Stv. Oberschwester II
+Techn. Operationsassistentin IV
+mbA
+Techn. Operationsassistentin V
+Unterrichtsassistentin III im
+Gesundheitswesen
 
 Klasse B 18
 Fr. 72 660.90 bis Fr.
@@ -1727,13 +1696,6 @@ Oberpfleger VII
 Schulleiter V im
 Gesundheitswesen
 Stv. Oberpfleger VIII
-Assistenzarzt mit FMH
-Assistenzarzt V ohne FMH
-Lehrer VII im Gesundheitswesen
-Leiter Pflegedienst II
-Oberpfleger VIII
-Schulleiter VI im
-Gesundheitswesen
 
 Assistenzärztin IV ohne FMH
 Lehrerin VI im Gesundheitswesen
@@ -1742,6 +1704,19 @@ Oberschwester VII
 Schulleiterin V im
 Gesundheitswesen
 Stv. Oberschwester VIII
+
+Klasse B 24
+Fr. 94 892.20 bis Fr.
+116 716.60
+
+Assistenzarzt mit FMH
+Assistenzarzt V ohne FMH
+Lehrer VII im Gesundheitswesen
+Leiter Pflegedienst II
+Oberpfleger VIII
+Schulleiter VI im
+Gesundheitswesen
+
 Assistenzärztin mit FMH
 Assistenzärztin V ohne FMH
 Lehrerin VII im Gesundheitswesen
@@ -1750,11 +1725,26 @@ Oberschwester VIII
 Schulleiterin VI im
 Gesundheitswesen
 
+Klasse B 25
+Fr. 98 865.00 bis Fr.
+121 604.60
+
 Leiter Pflegedienst III
 Oberassistenzarzt I
 Oberpfleger IX
 Schulleiter VII im
 Gesundheitswesen
+
+Leiterin Pflegedienst III
+Oberassistenzärztin I
+Oberschwester IX
+Schulleiterin VII im
+Gesundheitswesen
+
+Klasse B 26
+Fr. 103 357.80 bis Fr.
+127 130.90
+
 Leiter Pflegedienst IV
 Oberassistenzarzt II
 Oberpfleger X
@@ -1762,11 +1752,6 @@ Schulleiter VIII im
 Gesundheitswesen
 Spitalfacharzt I
 
-Leiterin Pflegedienst III
-Oberassistenzärztin I
-Oberschwester IX
-Schulleiterin VII im
-Gesundheitswesen
 Leiterin Pflegedienst IV
 Oberassistenzärztin II
 Oberschwester X
@@ -1774,48 +1759,39 @@ Schulleiterin VIII im
 Gesundheitswesen
 Spitalfachärztin I
 
+Klasse B 27
+Fr. 108 126.20 bis Fr.
+132 992.60
+
 Spitalfacharzt II
 
 Spitalfachärztin II
+
+Klasse B 28
+Fr. 113 155.90 bis Fr.
+139 183.20
 
 Spitalfacharzt III
 
 Spitalfachärztin III
 
+Klasse B 29
+Fr. 118 176 50 bis Fr.
+145 358.20
+
 Spitalfacharzt IV
 
 Spitalfachärztin IV
+
+Klasse B 30
+Fr. 123 470.10 bis Fr.
+151 867.30
 
 Oberarzt I
 Spitalfacharzt V
 
 Oberärztin I
 Spitalfachärztin V
-
-Klasse B 24
-Fr. 94 892.20 bis Fr.
-116 716.60
-
-Klasse B 25
-Fr. 98 865.00 bis Fr.
-121 604.60
-
-Klasse B 26
-Fr. 103 357.80 bis Fr.
-127 130.90
-
-Klasse B 27
-Fr. 108 126.20 bis Fr.
-132 992.60
-Klasse B 28
-Fr. 113 155.90 bis Fr.
-139 183.20
-Klasse B 29
-Fr. 118 176 50 bis Fr.
-145 358.20
-Klasse B 30
-Fr. 123 470.10 bis Fr.
-151 867.30
 
 Klasse B 31
 Fr. 128 763.70 bis Fr.
@@ -1829,30 +1805,31 @@ Oberärztin II
 
 Überklassen gemäss Anhang A
 
-Anhang C 23;24
+Anhang C 21;22
 Klassenordnung für das Betriebs-, Dienst- und Strassenpersonal
 
 Klasse C 01
 Fr. 29 610.10 bis Fr. 36 419.50
-Klasse C 02
-Fr. 31 778.50 bis Fr. 39 085.80
-Klasse C 03
-Fr. 33 949.50 bis Fr. 41 757.30
 
 Betriebsangestellter I
 
 Betriebsangestellte I
 
+Klasse C 02
+Fr. 31 778.50 bis Fr. 39 085.80
+
 Betriebsangestellter II
 
 Betriebsangestellte II
 
+Klasse C 03
+Fr. 33 949.50 bis Fr. 41 757.30
+Klasse C 04
+Fr. 36 064.60 bis Fr. 44 359.90
+
 Betriebsangestellter III
 
 Betriebsangestellte III
-
-Klasse C 04
-Fr. 36 064.60 bis Fr. 44 359.90
 
 Betriebsangestellter IV
 
@@ -1860,25 +1837,26 @@ Betriebsangestellte IV
 
 Klasse C 05
 Fr. 38 179.70 bis Fr. 46 961.20
-Klasse C 06
-Fr. 40 549.60 bis Fr. 49 877.10
-Klasse C 07
-Fr. 42 928.60 bis Fr. 52 803.40
 
 Betriebsangestellter V
 
 Betriebsangestellte V
 
+Klasse C 06
+Fr. 40 549.60 bis Fr. 49 877.10
+
 Betriebsangestellter VI
 
 Betriebsangestellte VI
 
+Klasse C 07
+Fr. 42 928.60 bis Fr. 52 803.40
+Klasse C 08
+Fr. 45 306.30 bis Fr. 55 727.10
+
 Betriebsangestellter VII
 
 Betriebsangestellte VII
-
-Klasse C 08
-Fr. 45 306.30 bis Fr. 55 727.10
 
 Angelernter Handwerker I
 Betriebsangestellter VIII
@@ -1893,30 +1871,11 @@ Angelernter Handwerker II
 Betriebsangestellter IX
 Koch I
 Strassenwärter I
-
-Angelernte Handwerkerin II
-Betriebsangestellte IX
-Köchin I
-Strassenwärterin I
-
-Klasse C 10
-Fr. 50 362.00 bis Fr. 61 946.30
-
 Chauffeur I
 Handwerker I
 Hausw. Betriebsleiter I
 Koch II
 Strassenwärter II
-
-Chauffeuse I
-Handwerkerin I
-Hausw. Betriebsleiterin I
-Köchin II
-Strassenwärterin II
-
-Klasse C 11
-Fr. 53 305.20 bis Fr. 65 565.50
-
 Aufseher I
 Chauffeur II
 Gruppenleiter I
@@ -1925,6 +1884,15 @@ Hausw. Betriebsleiter II
 Koch III
 Strassenwärter III
 
+Angelernte Handwerkerin II
+Betriebsangestellte IX
+Köchin I
+Strassenwärterin I
+Chauffeuse I
+Handwerkerin I
+Hausw. Betriebsleiterin I
+Köchin II
+Strassenwärterin II
 Aufseherin I
 Chauffeuse II
 Gruppenleiterin I
@@ -1932,9 +1900,6 @@ Handwerkerin II
 Hausw. Betriebsleiterin II
 Köchin III
 Strassenwärterin III
-
-Klasse C 12
-Fr. 55 988.40 bis Fr. 68 867.50
 
 Aufseher II
 Chauffeur III
@@ -1969,6 +1934,18 @@ Hausw. Betriebsleiterin IV
 Hauswartin III
 Köchin V
 Strassenwärterin V
+
+Klasse C 10
+Fr. 50 362.00 bis Fr. 61 946.30
+
+Klasse C 11
+Fr. 53 305.20 bis Fr. 65 565.50
+
+Klasse C 12
+Fr. 55 988.40 bis Fr. 68 867.50
+
+Klasse C 13
+Fr. 58 623.50 bis Fr. 72 107.10
 
 Klasse C 14
 Fr. 60 756.80 bis Fr. 74 730.50
@@ -2006,12 +1983,6 @@ Koch VII
 Küchenchef I
 Leitender Hauswart II
 Leiter Werkstätte II
-Gruppenleiter VI
-Handwerker VII
-Hausw. Betriebsleiter VII
-Küchenchef II
-Leitender Hauswart III
-Leiter Werkstätte III
 
 Gruppenleiterin V
 Handwerkerin VI
@@ -2021,18 +1992,23 @@ Köchin VII
 Küchenchefin I
 Leitende Hauswartin II
 Leiterin Werkstätte II
+
+Klasse C 16
+Fr. 66 054.30 bis Fr. 81 246.10
+
+Gruppenleiter VI
+Handwerker VII
+Hausw. Betriebsleiter VII
+Küchenchef II
+Leitender Hauswart III
+Leiter Werkstätte III
+
 Gruppenleiterin VI
 Handwerkerin VII
 Hausw. Betriebsleiterin VII
 Küchenchefin II
 Leitende Hauswartin III
 Leiterin Werkstätte III
-
-Klasse C 13
-Fr. 58 623.50 bis Fr. 72 107.10
-
-Klasse C 16
-Fr. 66 054.30 bis Fr. 81 246.10
 
 Klasse C 17
 Fr. 69 227.60 bis Fr. 85 151.30
@@ -2043,6 +2019,11 @@ Küchenchef III
 Leitender Hauswart IV
 Leiter Werkstätte IV
 Techn. Abteilungsleiter I
+Hausw. Betriebsleiter IX
+Küchenchef IV
+Leiter Werkhof I
+Leiter Werkstätte V
+Techn. Abteilungsleiter II
 
 Gruppenleiterin VII
 Hausw. Betriebsleiterin VIII
@@ -2050,16 +2031,6 @@ Küchenchefin III
 Leitende Hauswartin IV
 Leiterin Werkstätte IV
 Techn. Abteilungsleiterin I
-
-Klasse C 18
-Fr. 72 660.90 bis Fr. 89 373.70
-
-Hausw. Betriebsleiter IX
-Küchenchef IV
-Leiter Werkhof I
-Leiter Werkstätte V
-Techn. Abteilungsleiter II
-
 Hausw. Betriebsleiterin IX
 Küchenchefin IV
 Leiterin Werkhof I
@@ -2114,121 +2085,29 @@ Küchenchefin VIII
 Leiterin Werkhof V
 Techn. Abteilungsleiterin VI
 
-Anhang D 25
-Besoldung der Chefärzte, Institutsleiter und Leitenden Ärzte
+Klasse C 18
+Fr. 72 660.90 bis Fr. 89 373.70
 
-1.Jahresbesoldung26
-In der Regel erhalten als Jahresbesoldung:
+Anhang D 23
 
-a)
-b)
-
-Chefärzte und Institutsleiter
-Leitende Ärzte
-
-Fr. 141 870.-;
-Fr. 139 641.-.
-
-In besonderen Fällen, insbesondere wenn keine variablen
-Besoldungselemente vereinbart sind, kann die Jahresbesoldung erhöht
-werden:
-
-a) bei Chefärzten und Institutsleitern auf höchstens
-b) bei Leitenden Ärzten auf höchstens
-
-Fr. 300 000.-;
-Fr. 200 000.-.
-
-2.Variable Besoldungselemente
-2.1. Beteiligung an den Bruttohonorareinnahmen
-
-Wird eine Beteiligung an den Bruttohonorareinnahmen aus der Behandlung
-stationärer Privatpatienten vereinbart, beträgt der Anteil des Arztes:
-
-an den ersten
-an den weiteren
-an den weiteren
-an den weiteren
-an den Bruttohonorareinnahmen über
-
-Fr. 60 000.Fr. 125 000.Fr. 180 000.Fr. 185 000.Fr. 550 000.-
-
-58 Prozent;
-50 Prozent,
-40 Prozent;
-27 Prozent;
-23 Prozent.
-
-Die Regierung legt die Honorarstufen neu fest, wenn die Teuerung gemäss
-Landesindex der Konsumentenpreise seit der letzten Festlegung wenigstens
-10 Prozent beträgt.
-2.1bis.Abweichungen
-
-Wird eine Beteiligung an den Bruttohonorareinnahmen aus der Behandlung
-stationärer Privatpatienten vereinbart und einigen sich der Chefarzt, die
-Institutsleiter, die Leitenden Ärzte und die Oberärzte mit besonderen
-Funktionen einer Klinik, eines Fachbereichs oder eines Institutes, ihre Anteile
-gemeinsam zu äufnen, kann anstelle der Honorarabstufung nach Ziff. 2.1. ein
-fester Anteil an den Bruttohonorareinnahmen festgelegt werden.
-Der Verwaltungsdirektor oder der Verwaltungsleiter legt den festen Anteil
-jährlich so fest, dass die Summe der frankenmässigen Anteile der Ärzte mit
-Beteiligung an den Bruttohonorareinnahmen aus der Behandlung stationärer
-Privatpatienten oder mit Umsatzbeteiligung im gesamten Spital nicht höher
-ist als bei der Anwendung der Anteilsätze nach Ziff. 2.1.
-
-Der Chefarzt oder der Institutsleiter legt jährlich im Voraus in Absprache mit
-den Leitenden Ärzten und den Oberärzten mit besonderen Funktionen fest,
-nach welchem Schlüssel die gemeinsam geäufneten Honoraranteile verteilt
-werden. Dabei berücksichtigt er insbesondere die Bruttohonorareinnahmen,
-welche die Beteiligten erzielen, ihre akademische Funktion, ihre
-Forschungstätigkeit und ihren Einsatz für Klinik-, Fachbereichs- oder
-Institutsaufgaben.
-Bei Anständen über den Schlüssel entscheidet eine Kommission, die sich aus
-je einem Vertreter der beteiligten Ärztekategorien und dem
-Verwaltungsdirektor oder Verwaltungsleiter als Vorsitzenden zusammensetzt.
-Bei Stimmengleichheit entscheidet der Vorsitzende. Die Vertreter für die
-beteiligten Ärztekategorien wählen:
-a) die Chefärztekonferenz des Kantonsspitals St.Gallen, wenn ein Chefarzt
-des Kantonsspitals St.Gallen oder ein Institutsleiter beteiligt ist oder die
-Landspital- Chefärztekonferenz, wenn ein anderer Chefarzt beteiligt ist;
-b) der Verein Leitender Ärzte des Kantons St.Gallen, wenn ein Leitender
-Arzt beteiligt ist;
-c) der Verein der Oberärzte mit besonderen Funktionen des Kantons
-St.Gallen, wenn ein Oberarzt beteiligt ist.
-2.2. Umsatzbeteiligung
-
-Wird eine Umsatzbeteiligung vereinbart, beträgt sie höchstens:
-
-a)
-b)
-
-bei Chefärzten und Institutsleitern
-bei Leitenden Ärzten
-
-Fr. 500 000.-;
-Fr. 300 000.-.
-
-Die Regierung legt die Grenzwerte für die Umsatzbeteiligungen neu fest,
-wenn die Teuerung gemäss Landesindex der Konsumentenpreise seit der
-letzten Festlegung wenigstens 10 Prozent beträgt.
-2.3. Massgeblicher Landesindexstand
-
-Ziff. 2 des Anhangs D zu dieser Verordnung basiert auf dem Stand des
-Landesindex für Konsumentenpreise vom November 1993 (138,9).
-
-1 nGS 31-91; nGS 38-68. Vom Grossen Rat genehmigt am 7. Mai 1996; in
-Vollzug mit Ausnahme von Art. 26 dieser V ab 1. Januar 1997; Art. 26 dieser
-V in Vollzug ab 1. Juli 1996. Geändert durch Nachtrag vom 10. November
-und 15. Dezember 1998, nGS 34-44; II. Nachtrag vom 30. Oktober 2001,
-nGS 37-2; III. Nachtrag vom 20. August 2002, nGS 38-3; IV. Nachtrag vom
-11. November 2003, nGS 39-101; VI. Nachtrag vom 2. November 2004, nGS
-40-2; V. Nachtrag vom 28. September 2004, nGS 40-33; VII. Nachtrag vom
-8. März 2005, nGS 40-49.
+1 nGS 31-91; nGS 38-68; nGS 40-65. Vom Grossen Rat genehmigt am
+7. Mai 1996; in Vollzug mit Ausnahme von Art. 26 dieser V ab 1. Januar
+1997; Art. 26 dieser V in Vollzug ab 1. Juli 1996. Geändert durch Nachtrag
+vom 10. November und 15. Dezember 1998, nGS 34-44; II. Nachtrag vom
+30. Oktober 2001, nGS 37-2; III. Nachtrag vom 20. August 2002, nGS 38-3;
+IV. Nachtrag vom 11. November 2003, nGS 39-101; VI. Nachtrag vom
+2. November 2004, nGS 40-2; V. Nachtrag vom 28. September 2004, nGS
+40-33; VII. Nachtrag vom 8. März 2005, nGS 40-49; VIII. Nachtrag vom
+16. Mai 2006, nGS 42-2; Art. 22 der V über die Besoldung der
+Kaderärztinnen und Kaderärzte vom 19. September 2006, nGS 42-9 (sGS
+320.41).
 2 sGS 140.1.
 3 sGS 143.20.
 4 Eingefügt durch Nachtrag.
-5 Eingefügt durch Nachtrag.
-6 Eingefügt durch Nachtrag.
+5 Aufgehoben durch V über die Besoldung der Kaderärztinnen und
+Kaderärzte.
+6 Aufgehoben durch V über die Besoldung der Kaderärztinnen und
+Kaderärzte
 7 Fassung gemäss IV. Nachtrag.
 8 Fassung gemäss VII. Nachtrag.
 9 Art. 16 b ff. des eidg Erwerbsersatzgesetzes vom 25. September 1952, SR
@@ -2237,24 +2116,20 @@ SR 834.11.
 10 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 11 sGS 143.7.
+
 12 nGS 27-1 (sGS 143.2).
-13 nGS 34-44.
+13 Fassung gemäss VIII. Nachtrag.
 14 nGS 39-101.
-15 nGS 40-2.
-16 nGS 34-44 (sGS 143.2)
-17 nGS 40-49.
-18 BBl 2003, 6614.
+15 nGS 40-49.
+16 BBl 2003, 6614.
+17 Ansätze für das Jahr 2002; diese werden nach Art. 21 dieses Erlasses
+angepasst.
+18 Fassung gemäss V. Nachtrag.
 19 Ansätze für das Jahr 2002; diese werden nach Art. 21 dieses Erlasses
 angepasst.
-20 Fassung gemäss V. Nachtrag.
+20 Fassung gemäss III. Nachtrag.
 21 Ansätze für das Jahr 2002; diese werden nach Art. 21 dieses Erlasses
-
 angepasst.
 22 Fassung gemäss III. Nachtrag.
-23 Ansätze für das Jahr 2002; diese werden nach Art. 21 dieses Erlasses
-angepasst.
-24 Fassung gemäss III. Nachtrag.
-25 Eingefügt durch Nachtrag; Fassung gemäss II. Nachtrag; in Vollzug bis
-31. Dezember 2006.
-26 Ansätze für das Jahr 1998; diese werden nach Art. 21 dieses Erlasses
-angepasst.
+23 Aufgehoben durch V über die Besoldung der Kaderärztinnen und
+Kaderärzte.
