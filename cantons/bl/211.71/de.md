@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.71"
 title: "Verordnung über die Gebühren zum Zivilrecht"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/10758/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/10760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2876"
 format: "pdf"
 ---
@@ -90,7 +90,7 @@ Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
 Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
 Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 § 4b7
 Vorbereitung durch Dritte
@@ -253,7 +253,7 @@ Fassung vom 29. November 1994 (GS 31.830), in Kraft seit 1. Januar 1995.
 Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
 Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 § 147
 Beurkundungsgebühren
@@ -289,32 +289,39 @@ Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
 
 5
 
-1
+211.71
 
-II.
+6
+10
+
+II.1
+Familienrecht
+2
 2a.
+Ehevertrag sowie Vermögensvertrag, auch in Verbindung mit erbrechtlichen Verfügungen (ZGB 184 und
+PartG 3 25)
 2b.
+Änderung
 2c.
+Aufhebung
 3a.
+Aufnahme eines Inventars mit öffentlicher Urkunde (ZGB
+195a)
 3b.
+Aufnahme eines Scheidungsinventars (EG ZGB 14)
+3c.4 Aufnahme eines Inventars der eigenen Vermögenswerte
+(PartG11 20)
 4
+Errichtung einer Familienstiftung (ZGB 335)
 5a.
+Errichtung einer Gemeinderschaft (ZGB 337)
 5b.
-III.2
+Änderung einer Gemeinderschaft
+III.5
 6a.
 6b.
 7a.
 
-Familienrecht
-Ehevertrag, auch in Verbindung mit erbrechtlichen Verfügungen (ZGB 184)
-Änderung
-Aufhebung
-Aufnahme eines Inventars mit öffentlicher Urkunde (ZGB
-195a)
-Aufnahme eines Scheidungsinventars (EG ZGB 14)
-Errichtung einer Familienstiftung (ZGB 335)
-Errichtung einer Gemeinderschaft (ZGB 337)
-Änderung einer Gemeinderschaft
 Erbrecht
 Errichtung einer öffentlichen letztwilligen Verfügung
 (ZGB 498, 499)
@@ -322,7 +329,29 @@ Errichtung einer öffentlichen letztwilligen Verfügung
 Errichtung eines Erbvertrags, auch in Verbindung mit
 güter- und sachenrechtlichen Verfügungen (ZGB 512)
 
+7b.
+
+Änderung eines Erbvertrags
+
+IV.
+8
+9a.6
+
+Sachenrecht
+Aufhebung des Teilungsanspruchs bei Miteigentum
+(ZGB 650)
+Verträge auf Eigentumsübertragung (ZGB 657)
+
+9b.7
+
+Tauschverträge
+
+9c.8
+
+Realteilung von Gesamt- und Miteigentum
+
 400-2'000 Fr.
+
 400-2'000 Fr.
 200-600 Fr.
 400-2'000 Fr.
@@ -330,74 +359,40 @@ güter- und sachenrechtlichen Verfügungen (ZGB 512)
 400-2'000 Fr.
 400-2'000 Fr.
 400-2'000 Fr.
+400-2'000 Fr.
 
 400-2'000 Fr.
 400-2'000 Fr.
 400-2'000 Fr.
+400-2'000 Fr.
 
-7b.
+100-300 Fr.
+Aufwandgebühren
+gemäss § 2a
+Aufwandgebühren
+gemäss § 2a
+Aufwandgebühren
+gemäss § 2a
 
-Änderung eines Erbvertrags
+Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+SR 211.231
+Ergänzung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
+Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
 
-IV.
-8
-9a.3
-
-Sachenrecht
-Aufhebung des Teilungsanspruchs bei Miteigentum
-(ZGB 650)
-Verträge auf Eigentumsübertragung (ZGB 657)
-
-9b.4
-
-Tauschverträge
-
-9c.5
-
-Realteilung von Gesamt- und Miteigentum
-
-10
-
-Aufhebung oder Änderung einer gesetzlichen Eigentumsbeschränkung (ZGB 680)
+78 - 1.1.2007
 
 100-300 Fr.
 
 11
 
-Vereinbarung über Aufhebung oder Änderung des gesetzlichen Vorkaufsrechts im Miteigentums- oder Baurechtsverhältnis (ZGB 682, GBV 71a)
-
-100-300 Fr.
-
-1
-2
-3
-4
-5
-
-Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-
-77 - 1.9.2006
-
-400-2'000 Fr.
-
-100-300 Fr.
+Vereinbarung über Aufhebung oder Änderung des ge100-300 Fr.
+setzlichen Vorkaufsrechts im Miteigentums- oder Baurechtsverhältnis (ZGB 682, GBV 71a)
 Aufwandgebühren
-gemäss § 2a
-Aufwandgebühren
-gemäss § 2a
-Aufwandgebühren
-gemäss § 2a
-
-211.71
-
-6
-
-Aufwandgebühren
-12a.6 Begründungsakt für Stockwerkeigentum, Vertrag oder
+12a.1 Begründungsakt für Stockwerkeigentum, Vertrag oder
 gemäss § 2a
 Erklärung (ZGB 712d)
 12b. Änderung sowie Aufhebung des Stockwerkeigentums
@@ -442,17 +437,7 @@ Bei Grundbuchgeschäften wird für die Abwicklung des Geldverkehrs
 (Bezug und Auszahlung von Darlehenskapitalien und Kaufpreisen, Abrechnungen usw.) eine Gebühr von 500-2'000 Fr. erhoben.
 V.
 19 6
-207
 
-Obligationenrecht
-Ersatz der Unterschrift (OR 15)
-50-200 Fr.
-Unmöglichkeit der Rückgabe eines Schuldscheines (OR
-200-500 Fr.
-90)
-Aufwandgebühren
-21a. 8 Grundstückkauf (OR 216 I)
-gemäss § 2a
 1
 2
 3
@@ -462,31 +447,51 @@ gemäss § 2a
 7
 8
 
+Aufhebung oder Änderung einer gesetzlichen Eigentumsbeschränkung (ZGB 680)
+
+1
+2
+3
+4
+5
+6
+
+Obligationenrecht
+Ersatz der Unterschrift (OR 15)
+
 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
 Ergänzung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
 Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+
+50-200 Fr.
 
 211.71
 
 7
+201
+
+Unmöglichkeit der Rückgabe eines Schuldscheines (OR
+200-500 Fr.
+90)
+Aufwandgebühren
+21a.2 Grundstückkauf (OR 216 I)
+gemäss § 2a
 
 21b. Vorverträge (OR 216 II)
 400-2'000 Fr.
-21c.1 Kaufs- und Rückkaufsrechte über Grundstücke (OR 216 Aufwandgebühren
+3
+Aufwandgebühren
+21c. Kaufs- und Rückkaufsrechte über Grundstücke (OR 216
 gemäss § 2a
 II)
 21d. Vorkaufsrechte über Grundstücke
 200-2'000 Fr.
-2
 Aufwandgebühren
-22.
-Tausch (OR 237)
-23a.3 Schenkung von Grundstücken (OR 243)
+22.4 Tausch (OR 237)
+23a.5 Schenkung von Grundstücken (OR 243)
 
 gemäss § 2a
 Aufwandgebühren
@@ -501,12 +506,84 @@ Schenkungsvertrag (OR 247)
 
 100-2'000 Fr.
 
-24.4
+24.6
 
 Verkehrswertschätzung von Grundstücken durch die
 Steuerverwaltung, sofern das Rechtsgeschäft nicht zu
 Stande kommt
 Bürgschaftserklärung (OR 493)
+
+Aufwandgebühren
+gemäss § 2a
+
+25a.7 Errichtung und Änderung eines Verpfründungsvertrags
+400-2'000 Fr.
+(OR 522)
+25b. zusätzlich für damit verbundene Eigentumsübertragungen von Liegenschaften
+Grundbuchgebühr für Eigentumsübertragungen gemäss § 16 Ziffer 3a.
+hienach
+8
+26a. Gründung einer Aktiengesellschaft (OR 620 ff.)
+800-1'500 Fr.
+Für damit verbundene Eigentumsübertragungen von Liegenschaften
+durch Singularsukzession (Sacheinlagen) ist zusätzlich die
+Beurkundungs- und Grundbuchgebühr für Eigentumsübertragungen gemäss § 14 Ziffer 9a und § 16 Ziffer 3a zu berechnen.
+26a bis9 Nachliberierung
+500-1'500 Fr.
+10
+gleiche Gebühr
+26b. Kapitalerhöhung (ordentliche, genehmigte, bedingte),
+wie Ziffer 26a
+Generalversammlungsbeschluss (OR 650)
+
+1 Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
+2 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+3 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+4 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+5 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+6 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+7 Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
+8 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+9 Ergänzung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
+10 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+
+78 - 1.1.2007
+
+211.71
+
+8
+26c. ...11
+26d. Kapitalherabsetzung und Protokolle anderer Generalversammlungsbeschlüsse sowie weitere Verrichtungen.
+
+200-2'000 Fr.
+
+27
+
+Kommanditaktiengesellschaft (OR 764 ff.)
+gleiche Gebühr wie Ziffer 26 a-d hievor
+28a. Gesellschaft mit beschränkter Haftung (OR 772 ff.)
+gleiche Gebühr wie Ziffer 26 a-d hievor
+28b. 2 Abtreten eines Gesellschaftsanteils (OR 791)
+200-1'500 Fr.
+29 3
+Wechselproteste (OR 1034)
+200-1'000 Fr.
+30 4
+Checkproteste (OR 1128)
+200-1'000 Fr.
+VI.5
+30a.
+30b.
+30c.
+30d.
+30
+
+30f.
+
+VII.7
+31
+31.bis
+32 8
 
 1
 2
@@ -516,80 +593,8 @@ Bürgschaftserklärung (OR 493)
 6
 7
 8
-9
 
-Kommanditaktiengesellschaft (OR 764 ff.)
-gleiche Gebühr wie Ziffer 26 a-d hievor
-
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Ergänzung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Aufgehoben am 21. Dezember 2004 (GS 35.433), mit Wirkung ab 1. Januar 2005.
-
-77 - 1.9.2006
-
-28a. Gesellschaft mit beschränkter Haftung (OR 772 ff.)
-gleiche Gebühr wie Ziffer 26 a-d hievor
-1
-28b. Abtreten eines Gesellschaftsanteils (OR 791)
-200-1'500 Fr.
-29 2
-Wechselproteste (OR 1034)
-200-1'000 Fr.
-30 3
-Checkproteste (OR 1128)
-200-1'000 Fr.
-VI.4
-30a.
-30b.
-30c.
-30d.
-30
-
-Aufwandgebühren
-gemäss § 2a
-
-25a.5 Errichtung und Änderung eines Verpfründungsvertrags
-400-2'000 Fr.
-(OR 522)
-25b. zusätzlich für damit verbundene Eigentumsübertragungen von Liegenschaften
-Grundbuchgebühr für Eigentumsübertragungen gemäss § 16 Ziffer 3a.
-hienach
-26a. 6 Gründung einer Aktiengesellschaft (OR 620 ff.)
-800-1'500 Fr.
-Für damit verbundene Eigentumsübertragungen von Liegenschaften
-durch Singularsukzession (Sacheinlagen) ist zusätzlich die
-Beurkundungs- und Grundbuchgebühr für Eigentumsübertragungen gemäss § 14 Ziffer 9a und § 16 Ziffer 3a zu berechnen.
-26a bis7 Nachliberierung
-500-1'500 Fr.
-gleiche Gebühr
-26b. 8 Kapitalerhöhung (ordentliche, genehmigte, bedingte),
-wie Ziffer 26a
-Generalversammlungsbeschluss (OR 650)
-9
-26c. ...
-26d. Kapitalherabsetzung und Protokolle anderer Generalver- 200-2'000 Fr.
-sammlungsbeschlüsse sowie weitere Verrichtungen.
-27
-
-211.71
-
-8
-
-30f.
-
-VII.6
-31
-31.bis
-32 7
-338
-
-Fusionsgesetz 5
+Fusionsgesetz 6
 Fusionsbeschluss (FusG 20), pro Rechtsträger
 200-800 Fr.
 Spaltungsbeschluss (FusG 44), pro Rechtsträger
@@ -610,22 +615,8 @@ Beurkundung einer privaten Baulandumlegung (BauG
 Aufteilung und Vereinigung von Grundstücken
 Öffentliche Beurkundung von Willlenserklärungen, die
 nach Gesetz dieser Form nicht bedürfen
-Urkunden über Tatbestände, Hergänge und rechtliche
-Verhältnisse, die in diesem Abschnitt nicht aufgezählt
-sind, wie Verlosungen, Wettbewerbe usw.
 
-VIII.9 Beglaubigungen
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-
+Aufgehoben am 21. Dezember 2004 (GS 35.433), mit Wirkung ab 1. Januar 2005.
 Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
 Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
 Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
@@ -633,59 +624,73 @@ Ergänzung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
 SR 221.301
 Fassung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
 Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-Fassung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
 
 400-4'000 Fr.
 200-4000 Fr.
 200-2'000 Fr.
-200-2'000 Fr.
-
-211.71
 
 9
-34
-351
+339
 
+Urkunden über Tatbestände, Hergänge und rechtliche
+Verhältnisse, die in diesem Abschnitt nicht aufgezählt
+sind, wie Verlosungen, Wettbewerbe usw.
+
+VIII.2 Beglaubigungen
+34
 Beglaubigung einer Unterschrift oder eines Handzeichens (EG ZGB 23b)
+353
 Beglaubigung einer Abschrift, einer Fotokopie oder eines
 Auszuges (EG ZGB 23b)
 
-§ 152
-Erbschaftsgebühren
-1a.
-Aufbewahrung einer Verfügung von Todes wegen oder
-eines Ehevertrages (ZGB 504, 505, 512 ff.; EG ZGB 14)
-1b.
-1c.
-2.3
-3
-4a.4
-4b.5
-4c.
-5.7
+211.71
+
+10
+
+200-2'000 Fr.
+
+81
+8b.
+9.3
 
 10-100 Fr.
 10-500 Fr.
 
-40-100 Fr.
+4
 
+§ 15
+Erbschaftsgebühren
+5
+1a.
+Aufbewahrung einer Verfügung von Todes wegen, eines
+40-100 Fr.
+Ehevertrages oder eines Vermögensvertrages (ZGB 504,
+505, 512 ff., PartG 6 25; EG ZGB 14)
+1b.
 Auswechseln einer Verfügung oder von Beilagen
 20-100 Fr.
+1c.
 Deponierung von weiteren Verfügungen oder Beilagen
 20-100 Fr.
+2.7
 Willensvollstreckung durch das Erbschaftsamt oder den Aufwandgebühren
 gemäss § 2a
 Bezirksschreiber (ZGB 517 ff.)
+3
 Siegelung einer Erbschaft (ZGB 552; EG ZGB 61)
 200-1'000 Fr.
-Aufnahme eines Erbschaftsinventars (ZGB 553, 581; EG Aufwandgebühren
+4a.8 Aufnahme eines Erbschaftsinventars (ZGB 553, 581; EG Aufwandgebühren
 gemäss § 2a
 ZGB 62)
+9
+4b.
 Aufnahme eines Nebeninventars auf Antrag der Behör200-2'000 Fr.
 de, welche das Hauptinventar erstellt
-...6
+4c.
+...10
+11
 Aufwandgebühren
+5.
 Erbschaftsverwaltung (ZGB 554, 555; EG ZGB 64)
 gemäss § 2a
 
@@ -693,47 +698,38 @@ gemäss § 2a
 6a.
 6b.
 7
-88
-8b.
-9.10
 
 Eröffnung einer Verfügung von Todes wegen (ZGB 557,
 558):
 für die Eröffnung selbst
 für die Anzeigen an die Erben und Vermächtnisnehmer
 Ausstellung einer Erbgangsbeurkundung bzw. Erbenbescheinigung (ZGB 559)
-Erbenermittlung
-...9
-Aufnahme eines öffentlichen Inventars (ZGB 581)
-
-10a. Anordnung eines Rechnungsrufes (ZGB 582; EG ZGB
-65)
 
 1 Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-2 Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
-3 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-4 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-5 Fassung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
-6 Aufgehoben am 17. Januar 2006 (GS 35.875), rückwirkend ab 1. Januar 2006.
+2 Fassung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
+3 Fassung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
+4 Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
+5 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+6 SR 211.231
 7 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-8 Fassung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
-9 Aufgehoben am 21. Dezember 2004 (GS 35.433), mit Wirkung ab 1. Januar 2005.
-10 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+8 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+9 Fassung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
+10 Aufgehoben am 17. Januar 2006 (GS 35.875), rückwirkend ab 1. Januar 2006.
+11 Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 50-300 Fr.
 je 20-100 Fr.
 50-1'000 Fr.
-50-2'000 Fr.
-Aufwandgebühren
-gemäss § 2a
-
-100 Fr.
 
 211.71
+Erbenermittlung
+...2
+Aufnahme eines öffentlichen Inventars (ZGB 581)
 
-10
+10a. Anordnung eines Rechnungsrufes (ZGB 582; EG ZGB
+65)
 10b. Vormerkung der eingegangenen oder von Amtes wegen
 aufgenommenen Anmeldung im Inventar, pro Eingabe
 (ZGB 582, 583)
@@ -745,11 +741,11 @@ Handänderungs- und Schuldübernahmeanzeigen
 Auflage des Inventars (ZGB 584)
 13
 Aufforderung zur Erklärung über den Erwerb der Erbschaft (ZGB 567 f., 587)
-14.1
+14.4
 
 Erbschaftsliquidation (ZGB 593 ff.)
 
-15a.2 Erbteilungsvertrag (ZGB 607 ff., 634 ff.)
+15a.5 Erbteilungsvertrag (ZGB 607 ff., 634 ff.)
 15b. Antrag auf Erbteilung (GBV 18)
 15c. Erbenverhandlung (EG ZGB 69)
 16
@@ -761,9 +757,33 @@ Die Bezirksschreiberei setzt die Entschädigung des Erbenvertreters nach dem Arb
 berufsüblichen Ansatz.
 18
 für aufwendige Akteneinsicht
-19 3
+6
+19
 Weitere Verfügungen und Verrichtungen im Erbschaftswesen, die in diesem Abschnitt nicht aufgezählt sind
+§ 167
+1
+2
+3
+4
+5
+6
+7
 
+Grundbuchgebühren
+
+Fassung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
+Aufgehoben am 21. Dezember 2004 (GS 35.433), mit Wirkung ab 1. Januar 2005.
+Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+Fassung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
+Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
+
+50-2'000 Fr.
+Aufwandgebühren
+gemäss § 2a
+
+100 Fr.
 20 Fr.
 
 je 20 Fr.
@@ -783,44 +803,49 @@ gemäss § 2a
 50-500 Fr.
 30-1'000 Fr.
 
-§ 164
-Grundbuchgebühren
-1
-Eröffnung eines Grundbuchblattes (ZGB 943, 945)
-50-200 Fr.
-2
-Liegenschaftsbeschreibung (GBV 4):
-Änderung im Beschrieb, Mutation (GBV 85 ff.)
-20-100 Fr. pro Grundstück
-3
-Eigentum (ZGB 958):
-Aufwandgebühren
-3a.5 Eintragung eines Eigentumsüberganges (GBV 31 ff.)
-gemäss § 2a
-1
-2
-3
-4
-5
-
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Fassung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
-Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-
 11
 
 211.71
 
 12
 
+1
+2
+
+Eröffnung eines Grundbuchblattes (ZGB 943, 945)
+50-200 Fr.
+Liegenschaftsbeschreibung (GBV 4):
+Änderung im Beschrieb, Mutation (GBV 85 ff.)
+20-100 Fr. pro Grundstück
+Eigentum (ZGB 958):
+Aufwandgebühren
+Eintragung eines Eigentumsüberganges (GBV 31 ff.)
+
+5c.
+
+gemäss § 2a
+
+3
+3a.1
 3b.
 3c.
 3d.
 
-...1
-...2
+3e.4
+
+3f.
+
+4
+4a.
+4b.
+4c.
+5
+5a.5
+
+2
+
+...
+...3
 Umwandlung eines Gesamthandsverhältnisses in ein
 anderes, ohne Veränderung im Personalbestand (Erbengemeinschaft, einfache Gesellschaft, Kollektivgesellschaft, Kommanditgesellschaft, Gütergemeinschaft)
 20 Fr. pro Grundstück
@@ -840,13 +865,54 @@ Löschung:
 Grundpfandrechte (ZGB 837 ff., 958; GBV 40 ff.):
 Aufwandgebühren
 Eintragung (auch Erhöhung)
+gemäss § 2a
 
+5b.
+
+1
+2
+3
+4
+5
+
+Änderung an Grundpfandrechten (Pfandentlassungen
+und -vermehrungen, Änderung der Darlehensbestimmungen, Titelnachführung usw.)
+50-200 Fr. pro Grundpfandrecht
+
+Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+Aufgehoben am 17. Januar 2006 (GS 35.875), rückwirkend ab 1. Januar 2006.
+Aufgehoben am 17. Januar 2006 (GS 35.875), rückwirkend ab 1. Januar 2006.
+Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
+
+78 - 1.1.2007
+
+211.71
+Eintragung der Gläubigerrechte
+50 Fr. pro Grundpfandrecht
+
+5d.
+
+Löschung
+
+5
+
+50-200 pro Grundpfandrecht
+Neuausstellung amortisierter Titel sowie Erstellen von
+100-1'000 Fr.
+Eigentümerschuldbriefen
+
+5f.
 6
 6a.
 
+Umwandlung von Grundpfandrechten
 Anmerkungen (ZGB 962, GBV 78 ff.):
 Eintrag, Änderung oder Löschung
 
+100-1'000 Fr.
+
+30-100 Fr. pro Grundstück
 6b.
 
 Eintragung von Zubehör (ZGB 644)
@@ -862,21 +928,6 @@ Vormerkungen (ZGB 960, 961; GBV 70 ff.) Eintragung,
 
 Grundbucheinsicht:
 Grundbuchauszug (GBV 105 ff.)
-
-3e.3
-
-3f.
-
-4
-4a.
-4b.
-4c.
-5
-5a.4
-
-211.71
-
-30-100 Fr. pro Grundstück
 
 50 Fr. pro Grundstück
 
@@ -898,55 +949,35 @@ Gebühren für Viehverpfändungen
 Verschreibungsprotokoll
 1b. Mitteilungen, Löschungsermächtigungen
 1c.2 Mitwirkung der Beauftragten für die Landwirtschaft
-
-10–50 Fr.
-10 Fr.
-10–50 Fr.
-
-gemäss § 2a
-
-5b.
-
-5c.
-5d.
-5
-5f.
-
-1
-2
-3
-4
-
-Änderung an Grundpfandrechten (Pfandentlassungen
-und -vermehrungen, Änderung der Darlehensbestimmungen, Titelnachführung usw.)
-50-200 Fr. pro Grundpfandrecht
-Eintragung der Gläubigerrechte
-50 Fr. pro Grundpfandrecht
-Löschung
-50-200 pro Grundpfandrecht
-Neuausstellung amortisierter Titel sowie Erstellen von
-100-1'000 Fr.
-Eigentümerschuldbriefen
-Umwandlung von Grundpfandrechten
-
-Aufgehoben am 17. Januar 2006 (GS 35.875), rückwirkend ab 1. Januar 2006.
-Aufgehoben am 17. Januar 2006 (GS 35.875), rückwirkend ab 1. Januar 2006.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-Fassung vom 17. Januar 2006 (GS 35.875), rückwirkend in Kraft seit 1. Januar 2006.
-
-77 - 1.9.2006
-
 § 16b3
 Gebühren des Obligationenrechts (EG OR)
 1
 Durchführung von Versteigerungen gemäss EG OR
 2
 Erteilung von Bewilligungen für Fahrnisversteigerungen (EG OR 1, 3)
+
+1
+2
 3
-Bewilligung für die berufsmässige Ehe- und Partnerschaftsvermittlung (EG OR 12)
+
+Ergänzung vom 23. November 1993 (GS 31.417), in Kraft seit 1. Januar 1994.
+Fassung vom 12. Oktober 1999 (GS 33.800), in Kraft seit 1. Januar 2000.
+Ergänzung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
+
+10–50 Fr.
+10 Fr.
+10–50 Fr.
 
 1'000-10'000 Fr.
 50-500 Fr.
+
+211.71
+
+13
+3
+
+Bewilligung für die berufsmässige Ehe- und Partnerschaftsvermittlung (EG OR 12)
+
 50-3'000 Fr.
 
 4
@@ -961,28 +992,7 @@ C.
 Gebühren für die Gemeinden; Entschädigung für Vormünder,
 Beiräte und Beistände
 
-100-1'000 Fr.
-
-1
-2
-3
-
-Ergänzung vom 23. November 1993 (GS 31.417), in Kraft seit 1. Januar 1994.
-Fassung vom 12. Oktober 1999 (GS 33.800), in Kraft seit 1. Januar 2000.
-Ergänzung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
-
-211.71
-
-13
-
-14
-
-211.71
-
-6
-1
-
-§ 17
+§ 171
 Vormundschaftsgebühren
 1
 Zustimmungsbedürftige Rechtsgeschäfte (ZGB 134 Absatz 3, 287, 298a Absatz 1, 320, 404, 412, 419, 421)
@@ -1017,7 +1027,9 @@ c. für die Einkommensverwaltung 1% der Einkünfte;
 d. für die persönliche Betreuung 400–2'000 Fr.;
 e. für die Amtsführung ausserhalb der Buchstaben a–d nach der Mühe, die sie
 notwendigerweise verursacht, 100–5'000 Fr.
-Ist die Entschädigung aufgrund dieser Ansätze als eindeutig zu niedrig oder zu
+
+14
+
 hoch zu qualifizieren für die Amtsführung, die notwendigerweise zu leisten war,
 kann die Vormundschaftsbehörde die Entschädigung angemessen erhöhen bzw.
 reduzieren.
@@ -1029,14 +1041,7 @@ Ist die Rechnungsperiode kürzer als zwei Jahre, so besteht der Anspruch auf
 die Entschädigungen im Sinne von Absatz 2 Buchstaben a–d pro rata temporis.
 5
 Auslagen, die beansprucht werden, sind zu belegen.
-1
-2
-
-Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
-Fassung vom 19. November 1996 (GS 32.667), in Kraft seit 1. Januar 1997.
-
-77 - 1.9.2006
-
+6
 Wer als Anwaltin oder Anwält oder Treuhänderin oder Treuhänder mit Fachoder gleichwertigem Ausweis eine Vormundschaft, Beiratschaft oder Beistandschaft wahrnimmt, kann ein Honorar nach dem anwendbaren Berufstarif nur für
 diejenigen Verrichtungen beanspruchen, für die berufsspezifische Kenntnisse
 notwendig sind. Ansonsten erfolgt die Entschädigung nach Massgabe von
@@ -1058,7 +1063,33 @@ Erbschaftsgebühren
 3. Mitwirkung des Gemeinderates bei Augenscheinen, Schätzungen und dergleichen, pro Mitglied
 30 Fr. pro Stunde (angebrochene Stunden werden voll berechnet)
 § 212
+
+Ist die Entschädigung aufgrund dieser Ansätze als eindeutig zu niedrig oder zu
+
 § 21a 3
+
+1
+2
+
+1
+2
+3
+
+Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
+Fassung vom 19. November 1996 (GS 32.667), in Kraft seit 1. Januar 1997.
+
+78 - 1.1.2007
+
+211.71
+
+Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
+Aufgehoben am 9. Dezember 2002 (GS 34.721), mit Wirkung ab 1. Januar 2003.
+Aufgehoben am 9. Dezember 2002 (GS 34.721), mit Wirkung ab 1. Januar 2003.
+
+211.71
+
+15
+
 § 22
 Weitere Gebühren
 1 Leumundszeugnis
@@ -1070,17 +1101,6 @@ Weitere Gebühren
 4. Beglaubigung einer Abschrift, einer Fotokopie oder eines Auszuges
 5–100 Fr. pro ganze oder angebrochene Seite
 
-1
-2
-3
-
-Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
-Aufgehoben am 9. Dezember 2002 (GS 34.721), mit Wirkung ab 1. Januar 2003.
-Aufgehoben am 9. Dezember 2002 (GS 34.721), mit Wirkung ab 1. Januar 2003.
-
-211.71
-
-15
 D.
 
 Übergangs- und Schlussbestimmungen
@@ -1092,45 +1112,48 @@ Die Verordnung vom 23. Juni 1981 1 über den Heimatschein wird wie folgt geände
 
 Änderung der Verordnung über die Einführung des
 Sperrfristbeschlusses
-Die Verordnung vom 17. Oktober 1989 3 über die Einführung des Bundesbeschlusses über die Sperrfrist für die Veräusserung nichtlandwirtschaftlicher
+Die Verordnung vom 17. Oktober 19893 über die Einführung des Bundesbeschlusses über die Sperrfrist für die Veräusserung nichtlandwirtschaftlicher
 Grundstücke und die Veröffentlichung von Eigentumsübertragungen vom
 6.10.1989 wird wie folgt geändert: ...4
-§ 255
-Übergangsregelung der Änderung vom 9. Dezember 2002
-Für die bei Inkrafttreten der Änderung vom 9. Dezember 2002 hängigen Geschäfte richten sich die Gebühren nach der bis zum 31. Dezember 2002 geltenden Regelung .
 
 16
-2
 
-Ist für Gebühren, die nach dem 31. Dezember 2005 in Rechnung gestellt
-werden, die bis zum 31. Dezember 2005 geltende Fassung günstiger, so ist diese
-anzuwenden.
-§ 26
-Aufhebung bisherigen Rechtes
-Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-a. die Verordnung vom 8. April 1976 1 zum Schweizerischen Zivilgesetzbuch
-und zum Gemeindegesetz (Gebührenverordnung)
-b. die Verordnung vom 22. Dezember 1987 2 über Gebühren betreffend das
-Eherecht.
-§ 27
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1991 in Kraft.
-
-§ 25a 6
-§ 25b 7
-Übergangsregelung für die Änderung vom 16. Dezember 2003
-Für die bei Inkrafttreten der Änderung vom 16. Dezember 2003 hängigen Geschäfte richten sich die Gebühren nach der bis zum 31. Dezember 2003 geltenden Regelung.
-§ 25c 8
+§ 25c1
 Übergangsregelung für die Änderung vom 1. Januar 2005
 Für die bei In-Kraft-Treten der Änderung vom 21. Dezember 2004 hängigen
 Geschäfte richten sich die Gebühren nach der bis zum 31. Dezember 2004
 geltenden Regelung.
 § 25d
 Übergangsregelung für die Änderung vom 17. Januar 2006
-1
 Für die Gebühren, die nach dem 31. Dezember 2005 in Rechnung gestellt
 werden, gelten grundsätzlich die Ansätze gemäss der Fassung vom 17. Januar
 2006.
+2
+Ist für Gebühren, die nach dem 31. Dezember 2005 in Rechnung gestellt
+werden, die bis zum 31. Dezember 2005 geltende Fassung günstiger, so ist diese
+anzuwenden.
+
+1
+
+§ 26
+Aufhebung bisherigen Rechtes
+Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+a. die Verordnung vom 8. April 19762 zum Schweizerischen Zivilgesetzbuch
+und zum Gemeindegesetz (Gebührenverordnung)
+b. die Verordnung vom 22. Dezember 1987 3 über Gebühren betreffend das
+Eherecht.
+§ 27
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 1991 in Kraft.
+
+§ 255
+Übergangsregelung der Änderung vom 9. Dezember 2002
+Für die bei Inkrafttreten der Änderung vom 9. Dezember 2002 hängigen Geschäfte richten sich die Gebühren nach der bis zum 31. Dezember 2002 geltenden Regelung .
+§ 25a 6
+§ 25b 7
+Übergangsregelung für die Änderung vom 16. Dezember 2003
+Für die bei Inkrafttreten der Änderung vom 16. Dezember 2003 hängigen Geschäfte richten sich die Gebühren nach der bis zum 31. Dezember 2003 geltenden Regelung.
+
 1
 2
 3
@@ -1138,7 +1161,6 @@ werden, gelten grundsätzlich die Ansätze gemäss der Fassung vom 17. Januar
 5
 6
 7
-8
 
 GS 27.738, SGS 113.14
 GS 30.505
@@ -1147,14 +1169,15 @@ GS 30.505
 Fassung vom 9. Dezember 2002 (GS 34.721), in Kraft seit 1. Januar 2003.
 Aufgehoben am 9. Dezember 2002 (GS 34.721), mit Wirkung ab 1. Januar 2003.
 Ergänzung vom 16. Dezember 2003 (GS 34.1362), in Kraft seit 1. Januar 2004.
-Ergänzung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 211.71
 
 1
 2
+3
 
+Ergänzung vom 21. Dezember 2004 (GS 35.433), in Kraft seit 1. Januar 2005.
 GS 26.67
 GS 29.553
