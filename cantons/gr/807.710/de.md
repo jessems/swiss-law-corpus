@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.710"
 title: "Vollziehungsverordnung zum Gesetz über Bewuhrung und Verbauung der Flüsse und Wildbäche"
 lang: "de"
-version: "1995-02-28"
-source: "https://www.lexfind.ch/tolv/41789/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7942"
 format: "pdf"
 ---
@@ -31,15 +31,14 @@ Art.
 Die Regierung führt die Aufsicht über das Wasserbauwesen im ganzen Kanton. Sie sorgt dafür, dass die notwendigen,
 vom öffentlichen Interesse gebotenen Arbeiten nach Massgabe des Bundesgesetzes über die Wasserbaupolizei im
 Hochgebirge 5 durch die Pflichtigen ausgeführt und unterhalten werden.
-4 6
-
 Art.
+
+4 6
 
 Unter Vorbehalt der Bestimmungen des Artikels 6 ist die Regierung befugt, die Gemeinden gemäss Artikel 2 und 4 des
 kantonalen Wuhrgesetzes zur Ausführung der obbezeichneten Arbeiten anzuhalten, insofern sie ein wesentliches
 Interesse daran haben, wobei denselben jedoch der Rückgriff auf privatrechtlich oder statutarisch verpflichtete
-Korporationen und Private zusteht. Diesbezügliche Entscheide der Regierung können von den Betroffenen mit Rekurs
-an das Verwaltungsgericht weitergezogen werden.
+Korporationen und Private zusteht.
 Art.
 
 5
@@ -54,19 +53,16 @@ schädliche Benutzung der Gewässer stattfindet.
 
 dadurch entstandenen Schaden. Zuwiderhandelnde werden nach Artikel 13 des Bundesgesetzes betreffend die
 Wasserbaupolizei im Hochgebirge 7 bestraft.
-3 ....
+3 ... 8
 
 Art.
-
-8
 
 6 9
 
 Wo bei derartigen Bauten ein wesentliches Interesse mehrerer Gemeinden in Frage steht, hat die Regierung, wenn über
 die Ausführung und Beitragsleistung eine Vereinbarung nicht erzielt werden kann, über die daherigen Anstände nach
 Massgabe der direkten und indirekten Vorteile, welche den einzelnen Interessenten aus dem betreffenden Werke
-erwachsen, zu entscheiden. Diesbezügliche Entscheide der Regierung können von den Betroffenen mit Rekurs an das
-Verwaltungsgericht weitergezogen werden.
+erwachsen, zu entscheiden.
 Art.
 
 7
@@ -88,8 +84,8 @@ Art.
 
 Die Unterhaltung von Werken, welche gemäss Artikel 21 der Bundesverfassung vom Jahre 1848 und Artikel 23 der
 gegenwärtigen Bundesverfassung 11 vom Bunde subventioniert worden sind und noch subventioniert werden, bleibt
-
 besonderer Beschlussfassung vorbehalten.
+
 Endnoten
 1
 
@@ -114,8 +110,8 @@ Titel nunmehr BG über die Wasserbaupolizei; SR 721.10
 
 6
 
-Fassung gemäss Revision durch Art. 1 Ziff. 20 GrV über die Anpassung grossrätlicher Erlasse an Art. 6 Ziff. 1 EMRK
-und Art. 98a OG; AGS 1995, 3421
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5022; am 1. Januar 2007 in Kraft getreten.
 
 7
 
@@ -127,7 +123,8 @@ Aufhebung gemäss Anpassungserlass; siehe FN zu Art. 4
 
 9
 
-Fassung gemäss Anpassungserlass; siehe FN zu Art. 4
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5021; am 1. Januar 2007 in Kraft getreten.
 
 10
 
