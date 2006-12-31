@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.250"
 title: "Verordnung über die schriftliche Mitteilung von Strafentscheiden"
 lang: "de"
-version: "2004-02-15"
-source: "https://www.lexfind.ch/tolv/48134/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9063"
 format: "pdf"
 ---
@@ -48,10 +48,10 @@ dem Adhäsionskläger,
 
 dem allfälligen gesetzlichen Vertreter des Beurteilten;
 
-3 dem zuständigen Departement als Vollzugsinstanz (Art. 181 und 183 StPO 4 ) im Doppel alle Entscheide, in
+3 dem zuständigen Amt als Vollzugsinstanz (Art. 181 und 183 sowie Art. 224 StPO 4 ) alle Entscheide, in welchen
 
-welchen eine bedingt oder unbedingt zu vollziehende Freiheitsstrafe oder Massnahme ausgefällt, Weisungen
-erteilt oder die Schutzaufsicht angeordnet wurde; die kantonale Vollzugsbehörde besorgt die Weiterleitung an das
+eine bedingt oder unbedingt zu vollziehende Freiheitsstrafe oder Massnahme ausgefällt, Weisungen erteilt oder
+die Bewährungshilfe angeordnet werden; die kantonale Vollzugsbehörde besorgt die Weiterleitung an das
 kantonale Sozialamt sowie die Meldung an die zuständige Vormundschaftsbehörde in den Fällen, die unter Artikel
 371 ZGB 5 fallen;
 c)
@@ -82,20 +82,19 @@ f)
 
 g)
 
-9 dem Bau-. Verkehrs- und Forstdepartement alle Entscheide, welche eine Verurteilung wegen vorsätzlicher
+... 9
 
-Tierquälerei beinhalten;
 h)
 
 10 Dem kantonalen Amt für Jagd und Fischerei alle Entscheide bezüglich Jagd- und Fischereikontraventionen.;
 
 i)
 
-.... 11
+... 11
 
 k)
 
-.... 12
+... 12
 
 l)
 
@@ -103,43 +102,57 @@ l)
 
 m)
 
-.... 14
+... 14
+
+n)
+
+15 dem Erziehungs-, Kultur- und Umweltschutzdepartement alle Entscheide gegen Lehrpersonen.
+
+o)
+
+16 dem Amt für Lebensmittelsicherheit und Tiergesundheit alle Entscheide betreffend Widerhandlung gegen die
+
+Tierschutz-, Tierseuchen-, Tierarzneimittel- und Lebensmittelgesetzgebung;
+p)
+
+17 dem Amt für Landwirtschaft und Geoinformation alle Entscheide betreffend Widerhandlung gegen die
+
+Landwirtschaftsgesetzgebung.
 
 3 2. im Dispositiv:
 
 a)
 
-.... 15
+... 18
 
 b)
 
-16 dem Departement als Vollzugsinstanz unmittelbar nach erfolgter Verurteilung alle Entscheide, in welchen nach
+19 dem Amt als Vollzugsinstanz unmittelbar nach erfolgter Verurteilung alle Entscheide, in welchen nach Artikel 56-
 
-Artikel 42, 43, 44 und 100bis StGB 17 eine Massnahme oder der sofortige Strafantritt verfügt wurde;
-
+65 StGB eine Massnahme oder der sofortige Strafantritt verfügt wurde;
 c)
 
 dem Geschädigten beziehungsweise seinem gesetzlichen Vertreter;
 
 d)
 
-.... 18
+... 20
 
 e)
 
-19 der Standesbuchhaltung alle Entscheide, ausgenommen Strafmandate, bei welchen keine Untersuchung durch
+21 der Standesbuchhaltung alle Entscheide, ausgenommen Strafmandate, bei welchen keine Untersuchung durch
 
 die Staatsanwaltschaft vorausging;
 4 3. im Auszug mittels Formular:
 
-20 der Staatsanwaltschaft zuhanden des kantonalen Strafregisterführers nach Massgabe der bundesrätlichen
+22 der Staatsanwaltschaft zuhanden des kantonalen Strafregisterführers nach Massgabe der bundesrätlichen
 
 a)
 
-Verordnung über das Strafregister 21
+Verordnung über das Strafregister 23
 b)
 
-.... 22
+... 24
 
 Art.
 
@@ -149,12 +162,12 @@ Art.
 
 Vergehen gegen die Ehre und unlauterer Wettbewerb
 
-23 Entscheide, die Vergehen gegen die Ehre und unlauteren Wettbewerb betreffend, sind den am Verfahren
+25 Entscheide, die Vergehen gegen die Ehre und unlauteren Wettbewerb betreffend, sind den am Verfahren
 
 unmittelbar Beteiligten, nämlich dem Strafkläger und dem Strafbeklagten, sowie der Staatsanwaltschaft mitzuteilen.
 2 Liegt eine Amtsehrverletzung vor, erfolgt die Zustellung an die Staatsanwaltschaft in drei Exemplaren.
 
-24 Der Standesbuchhaltung sind Entscheide über Amtsehrverletzungen im Dispositiv mitzuteilen. Im übrigen finden die
+26 Der Standesbuchhaltung sind Entscheide über Amtsehrverletzungen im Dispositiv mitzuteilen. Im übrigen finden die
 Bestimmungen von Artikel 1 Ziffer 1 und 3 entsprechend Anwendung.
 3
 
@@ -172,7 +185,7 @@ nach Massgabe der Artikel 1 und 2 mit.
 Entscheide, die im Schuld- oder Strafspruch mit der Berufung angefochten wurden, im Auszug mit.
 Art.
 
-4 25
+4 27
 
 Übertretungen fiskalischer Bundesgesetze
 
@@ -203,7 +216,7 @@ Jugendstrafverfahren
 
 Art.
 
-5 26
+5 28
 
 Verfahren gegen Kinder
 
@@ -219,27 +232,27 @@ Verfahren gegen Jugendliche
 1 Der Jugendanwalt teilt seine Einzelrichterentscheide dem gesetzlichen Vertreter des beurteilten Jugendlichen und dem
 
 Staatsanwalt mit.
-2 27 Die Bezirksgerichtsausschüsse als Jugendgerichte teilen ihre Entscheide dem gesetzlichen Vertreter des
+2 29 Die Bezirksgerichtsausschüsse als Jugendgerichte teilen ihre Entscheide dem gesetzlichen Vertreter des
 
 Jugendlichen, dem Verteidiger und dreifach dem Jugendanwalt mit.
+
 3
 
-28 Der Jugendanwalt und die Bezirksgerichtsausschüsse als Jugendgerichte teilen alle Entscheide, in denen zu
+30 Der Jugendanwalt und die Bezirksgerichtsausschüsse als Jugendgerichte teilen alle Entscheide, in denen zu
 
 vollziehende Strafen oder Massnahmen ausgesprochen wurden, dem kantonalen Sozialamt mit. Bei Widerruf des
 bedingten Vollzuges einer Busse oder einer Einschliessungsstrafe eines ausserkantonalen Gerichts nach Artikel 41
 Ziffer 3 Absatz 3 StGB ist der Entscheid dieser Gerichtsinstanz zuhanden der zuständigen Vollzugsbehörde mitzuteilen.
+31 Der Jugendanwalt und die Bezirksgerichtsausschüsse als Jugendgerichte teilen der Staatsanwaltschaft ihre Urteile
+im Auszug mittels Formular zuhanden des Strafregisterführers mit, wenn wegen eines Verbrechens oder Vergehens eine
+Massnahme oder eine Einschliessungsstrafe ausgesprochen wurde (Art. 11 BRV über das Strafregister 32 .
 4
 
-29 Der Jugendanwalt und die Bezirksgerichtsausschüsse als Jugendgerichte teilen der Staatsanwaltschaft ihre Urteile
-
-im Auszug mittels Formular zuhanden des Strafregisterführers mit, wenn wegen eines Verbrechens oder Vergehens eine
-
-Massnahme oder eine Einschliessungsstrafe ausgesprochen wurde (Art. 11 BRV über das Strafregister 30 .
-31 Die Bestimmungen des Artikels 1 Ziffer 1 Litera d, e und l und Ziffer 2 Litera c und e finden im übrigen sinngemäss
-Anwendung.
 5
 
+33 Die Bestimmungen des Artikels 1 Ziffer 1 Litera d, e und l und Ziffer 2 Litera c und e finden im übrigen sinngemäss
+
+Anwendung.
 Art.
 
 7
@@ -308,7 +321,7 @@ Fassung gemäss RB vom 27. März 2000
 
 3
 
-Fassung gemäss RB vom 27. Oktober 1998
+Fassung gemäss Artikel 138 der Justizvollzugsverordnung; BR 350.460; am 1. Januar 2007 in Kraft getreten.
 
 4
 
@@ -332,7 +345,7 @@ Fassung gemäss RB vom 20. Januar 2004, tritt am 15. Februar 2004 in Kraft
 
 9
 
-Fassung gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss Artikel 138 der Justizvollzugsverordnung; BR 350.460; am 1. Januar 2007 in Kraft getreten.
 
 10
 
@@ -356,15 +369,15 @@ Aufgehoben gemäss RB vom 10. Dezember 2002
 
 15
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 16
 
-Fassung gemäss RB vom 27. Oktober 1998
+Einfügung gemäss Artikel 138 der Justizvollzugsverordnung; BR 350.460; am 1. Januar 2007 in Kraft getreten.
 
 17
 
-SR 311.0
+Einfügung gemäss Artikel 138 der Justizvollzugsverordnung; BR 350.460; am 1. Januar 2007 in Kraft getreten.
 
 18
 
@@ -372,27 +385,27 @@ Aufgehoben gemäss RB vom 27. Oktober 1998
 
 19
 
-Fassung gemäss RB vom 27. Oktober 1998
+Fassung gemäss Artikel 138 der Justizvollzugsverordnung; BR 350.460; am 1. Januar 2007 in Kraft getreten.
 
 20
 
-Fassung gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 21
 
-SR 331
+Fassung gemäss RB vom 27. Oktober 1998
 
 22
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 27. Oktober 1998
 
 23
 
-Fassung gemäss RB vom 27. Oktober 1998
+SR 331
 
 24
 
-Fassung gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 25
 
@@ -404,11 +417,11 @@ Fassung gemäss RB vom 27. Oktober 1998
 
 27
 
-Fassung gemäss RB vom 27. März 2000
+Fassung gemäss RB vom 27. Oktober 1998
 
 28
 
-Fassung gemäss RB vom 27. März 2000
+Fassung gemäss RB vom 27. Oktober 1998
 
 29
 
@@ -416,8 +429,16 @@ Fassung gemäss RB vom 27. März 2000
 
 30
 
-SR 331
+Fassung gemäss RB vom 27. März 2000
 
 31
+
+Fassung gemäss RB vom 27. März 2000
+
+32
+
+SR 331
+
+33
 
 Fassung gemäss RB vom 27. Oktober 1998
