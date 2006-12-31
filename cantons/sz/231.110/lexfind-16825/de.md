@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Gerichtsordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/83087/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf-layout"
 ---
@@ -31,7 +31,7 @@ A. Allgemeine Bestimmungen
 
 <sup>3</sup> Die Mitglieder der Gerichte und die Gerichtsschreiber können nicht gleichzeitig dem Gemeinderat, dem Bezirksrat, dem Regierungsrat, dem Kantonsrat, einer anderen Justizbehörde desselben Gemeinwesens oder der oberen Instanz angehören.
 
-<sup>4</sup> Demselben Gericht können nicht gleichzeitig Personen als Richter oder Schreiber angehören, die miteinander verheiratet, im ersten oder zweiten Grad verwandt oder verschwägert sind.
+<sup>4</sup> Demselben Gericht können nicht gleichzeitig Personen als Richter oder Schreiber angehören, die miteinander verheiratet sind, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen, im ersten oder zweiten Grad verwandt oder verschwägert sind.
 
 <sup>5</sup> Wahlverfahren, Amtszwang und Amtsdauer der Gerichts-, Anklage- und Untersuchungsbehörden werden durch die Verfassung, die übrige Gesetzgebung und diese Verordnung geregelt. Die Amtsdauer beträgt vier Jahre.
 
@@ -63,11 +63,7 @@ Die Parteivertretung vor Gericht ist den Richtern und Schreibern dieses Gerichte
 
 <sup>2</sup> Entscheide über Kompetenzkonflikte sind endgültig.
 
-###### § 5a[^5] Aufrechterhaltung der Rechtsprechung im Notfall
-
-<sup>1</sup> Kann ein Bezirksgericht seine Aufgaben infolge äusserer Umstände nicht mehr erfüllen, so sorgt das Kantonsgericht für die Wiederherstellung von dessen Funktionsfähigkeit, indem es interimistische Mitglieder des Gerichts ernennt oder ein anderes Gericht vorübergehend mit der Wahrnehmung von dessen Obliegenheiten betraut.
-
-<sup>2</sup> Können das Kantonsgericht oder das Verwaltungsgericht infolge äusserer Umstände ihre Aufgaben nicht mehr erfüllen, ist der Kantonsrat ermächtigt, die zur Wiederherstellung der Funktionsfähigkeit notwendigen, vorübergehenden Anordnungen zu treffen.
+###### § 5a[^5]
 
 ## B. Vermittler
 
@@ -119,9 +115,9 @@ Der Einzelrichter beurteilt Einsprachen gegen Strafverfügungen und Einziehungsv
 
 Der Einzelrichter beurteilt Einsprachen gegen Strafbefehle der Untersuchungsrichter der Bezirke.
 
-###### § 15 c) Mahnung und Friedensbürgschaft
+###### § 15[^14] c) Friedensbürgschaft
 
-Der Einzelrichter bzw. der Gerichtspräsident ist zuständig zum Erlass einer förmlichen Mahnung nach Art. 41 des Strafgesetzbuches und der Friedensbürgschaft als selbstständige Massnahme.
+Der Einzelrichter ist zuständig zum Erlass der Friedensbürgschaft nach Art. 66 des Strafgesetzbuches als selbständige Massnahme. Parteien sind der Bedrohte als Strafkläger und der Angeklagte.
 
 ## D. Bezirksgericht
 
@@ -131,7 +127,7 @@ Der Einzelrichter bzw. der Gerichtspräsident ist zuständig zum Erlass einer f�
 
 <sup>2</sup> Es besteht aus einem Präsidenten, sechs Richtern und sieben Ersatzrichtern.
 
-###### § 17[^14] Gerichtsleitung und Kanzlei
+###### § 17[^15] Gerichtsleitung und Kanzlei
 
 Das Bezirksgericht wählt die Vizepräsidenten und die Einzelrichter aus seiner Mitte und stellt Gerichtsschreiber, Weibel und Kanzleipersonal an.
 
@@ -141,7 +137,7 @@ Das Bezirksgericht wählt die Vizepräsidenten und die Einzelrichter aus seiner 
 
 <sup>2</sup> Wenn die Geschäftslast es rechtfertigt, kann das Kantonsgericht einem Bezirksgericht die Bildung selbstständiger Gerichtsabteilungen mit mindestens drei Mitgliedern bewilligen.
 
-###### § 19[^15] Zuständigkeit – a) als Zivilgericht
+###### § 19[^16] Zuständigkeit – a) als Zivilgericht
 
 Das Bezirksgericht entscheidet, sofern nicht ein anderes Gericht zuständig ist, erstinstanzlich alle Streitigkeiten mit einem Streitwert von wenigstens Fr. 8000.- oder deren Streitwert nach der Natur der Sache nicht geschätzt werden kann.
 
@@ -149,9 +145,9 @@ Das Bezirksgericht entscheidet, sofern nicht ein anderes Gericht zuständig ist,
 
 Das Bezirksgericht beurteilt unter Vorbehalt der Zuständigkeit des Einzelrichters, der Untersuchungsrichter und des kantonalen Strafgerichtes alle Verbrechen und Vergehen.
 
-## E. Kantonales Strafgericht und Jugendgericht[^16]
+## E. Kantonales Strafgericht und Jugendgericht[^17]
 
-###### § 21[^17] Bestand
+###### § 21[^18] Bestand
 
 <sup>1</sup> Das kantonale Strafgericht besteht aus einem Präsidenten, vier weiteren Richtern und fünf Ersatzrichtern.
 
@@ -163,34 +159,35 @@ Das Bezirksgericht beurteilt unter Vorbehalt der Zuständigkeit des Einzelrichte
 
 Das kantonale Strafgericht ist nur bei Vollbesetzung beschlussfähig.
 
-###### § 23[^18] Zuständigkeit – a) als Strafgericht
+###### § 23[^19] Zuständigkeit – a) als Strafgericht
 
-<sup>1</sup> Das kantonale Strafgericht beurteilt Anklagen, die betreffen:
+Das kantonale Strafgericht beurteilt Anklagen wegen
 
-- a) die Verbrechen und Vergehen, sofern die gesetzlich angedrohte Freiheitsstrafe die Dauer von drei Jahren übersteigt, ausgenommen Art. 134 des Strafgesetzbuches sowie folgende Fälle nach Strafgesetzbuch, sofern der eingetretene oder beabsichtigte Deliktsbetrag Fr. 10 000.- nicht übersteigt:
+- a) Verbrechen. Davon ausgenommen sind Art. 134 des Strafgesetzbuches so- wie folgende Tatbestände bei einem Deliktsbetrag von weniger als Fr. 12 000.-:
   - - Veruntreuung, Art. 138 Ziffer 1
   - - Diebstahl, Art. 139 Ziffer 1, 2 und 4
   - - Unrechtmässige Entziehung von Energie, Art. 142 Abs. 2
-  - - Unbefugte Datenbeschaffung, Art. 143 Abs. 1
+  - - Unbefugte Datenbeschaffung, Art. 143
   - - Betrug, Art. 146
   - - Betrügerischer Missbrauch einer Datenverarbeitungsanlage, Art. 147
   - - Check- und Kreditkartenmissbrauch, Art. 148
+  - - Ungetreue Geschäftsbesorgung, Art. 158 Ziffer 1 Abs. 3 und Ziffer 2
   - - Hehlerei, Art. 160
   - - Betrügerischer Konkurs und Pfändungsbetrug, Art. 163 Ziffer 1
   - - Gläubigerschädigung durch Vermögensverminderung, Art. 164 Ziffer 1
-  - - Misswirtschaft, Art. 165 Ziffer 1
+  - - Misswirtschaft, Art. 165
   - - Urkundenfälschung, Art. 251 Ziffer 1
   - - Unterdrückung von Urkunden, Art. 254 Abs. 1
-- b) folgende Verbrechen und Vergehen nach Strafgesetzbuch mit einer angedrohten Freiheitsstrafe bis zu drei Jahren:
+- b) folgende Vergehen:
   - - Tötung auf Verlangen, Art. 114
   - - Kindestötung, Art. 116
   - - Strafbarer Schwangerschaftsabbruch, Art. 118 Abs. 3
-  - - Einfache Körperverletzung an einem Wehrlosen, Art. 123 Ziffer 2 Abs. 3
-  - - Ungetreue Geschäftsbesorgung, Art. 158 Ziffer 1 Abs. 1 und 2
+  - - Einfache Körperverletzung an einem Wehrlosen, Art. 123 Ziffer 2 Abs. 2
+  - - Ungetreue Geschäftsbesorgung, Art. 158 Ziffer 1 Abs. 1 und 2, bei einem Deliktsbetrag von mindestens Fr. 12 000.--
   - - Ausnützen der Kenntnis vertraulicher Tatsachen, Art. 161
   - - Kursmanipulation, Art. 161<sup>bis</sup>
-  - - Betrügerischer Konkurs und Pfändungsbetrug, Art. 163 Ziffer 2, in einem Betrag von über Fr. 10 000.-
-  - - Gläubigerschädigung durch Vermögensverminderung, Art. 164 Ziffer 2, in einem Betrag von über Fr. 10 000.-
+  - - Betrügerischer Konkurs und Pfändungsbetrug, Art. 163 Ziffer 2, bei einem Deliktsbetrag von mindestens Fr. 12 000.-
+  - - Gläubigerschädigung durch Vermögensverminderung, Art. 164 Ziffer 2, bei einem Deliktsbetrag von mindestens Fr. 12 000.-
   - - Sexuelle Handlungen mit Kindern, Art. 187 Ziffer 4
   - - Sexuelle Handlungen mit Abhängigen, Art. 188 Ziffer 1
   - - Sexuelle Handlungen mit Anstaltspfleglingen, Gefangenen, Beschuldigten, Art. 192 Abs. 1
@@ -199,7 +196,7 @@ Das kantonale Strafgericht ist nur bei Vollbesetzung beschlussfähig.
   - - Verursachung einer Explosion, Art. 223 Ziffer 1 Abs. 2
   - - Gefährdung durch Sprengstoffe und giftige Gase in verbrecherischer Absicht, Art. 224 Abs. 2
   - - Gefährdung ohne verbrecherische Absicht, fahrlässige Gefährdung, Art. 225 Abs. 2
-    - - Verursachen einer Überschwemmung oder eines Einsturzes, Art. 227 Ziffer 1 Abs. 2
+  - - Verursachen einer Überschwemmung oder eines Einsturzes, Art. 227 Ziffer 1 Abs. 2
     - - Beschädigung von elektrischen Anlagen, Wasserbauten und Schutzvorrichtungen, Art. 228 Ziffer 1 Abs. 2
     - - Geldfälschung, Art. 240 Abs. 2
     - - Geldverfälschung, Art. 241 Abs. 2
@@ -211,19 +208,13 @@ Das kantonale Strafgericht ist nur bei Vollbesetzung beschlussfähig.
     - - Aufforderung und Verleitung zur Verletzung militärischer Dienstpflichten, Art. 276 Ziffer 1
     - - Geldwäscherei, Art. 305<sup>bis</sup> Ziffer 1
     - - Mangelnde Sorgfalt bei Finanzgeschäften, Art. 305<sup>ter</sup> Abs. 1
+  - c) Steuervergehen nach Bundes- und kantonalem Verwaltungsrecht.
 
-<sup>2</sup> Das kantonale Strafgericht beurteilt Anklagen, die folgende Vergehen nach dem kantonalen Steuergesetz (StG) und dem Bundesgesetz über die direkte Bundessteuer (DBG) betreffen:
+###### § 24[^20] b) als Jugendgericht
 
-- - Steuerbetrug, § 226 StG; Art. 186 DBG
-- - Veruntreuung von Quellensteuern, § 227 StG; Art. 187 DBG
+Das Jugendgericht beurteilt alle strafbaren Handlungen von Jugendlichen unter Vorbehalt der Zuständigkeit des Jugendanwaltes und des Einzelrichters.
 
-###### § 24[^19] b) als Jugendgericht
-
-<sup>1</sup> Das Jugendgericht beurteilt alle strafbaren Handlungen von Jugendlichen unter Vorbehalt der Zuständigkeit des Jugendanwaltes, des Einzelrichters, des Untersuchungsbeamten in Kinderstrafsachen und der Kinderschutzkommission.
-
-<sup>2</sup> Es behandelt Beschwerden gegen Entscheide der Untersuchungsbeamten für Kinderstrafsachen und der Kinderschutzkommission endgültig.
-
-###### § 24a[^20] c) Einzelrichter
+###### § 24a[^21] c) Einzelrichter
 
 <sup>1</sup> Der Präsident des Strafgerichtes amtet als Einzelrichter.
 
@@ -235,13 +226,13 @@ Das kantonale Strafgericht ist nur bei Vollbesetzung beschlussfähig.
 
 ## F. Kantonsgericht
 
-###### § 25[^21] Bestand
+###### § 25[^22] Bestand
 
 <sup>1</sup> Das Kantonsgericht besteht aus dem Präsidenten und zwölf Kantonsrichtern.
 
 <sup>2</sup> Es bezeichnet seine Kammern und Einzelrichter.
 
-###### § 26[^22] Gerichtsleitung und Kanzlei
+###### § 26[^23] Gerichtsleitung und Kanzlei
 
 Das Kantonsgericht wählt die Vizepräsidenten aus seiner Mitte und stellt Gerichtsschreiber, Weibel und Kanzleipersonal an.
 
@@ -255,7 +246,7 @@ Das Kantonsgericht wählt die Vizepräsidenten aus seiner Mitte und stellt Geric
 
 <sup>4</sup> Die Kammern des Kantonsgerichtes sind beschlussfähig, wenn mindestens drei Richter mitwirken.
 
-###### § 28[^23] Zuständigkeit
+###### § 28[^24] Zuständigkeit
 
 <sup>1</sup> Die Zivilkammer beurteilt Berufungen in Zivilsachen sowie als erste Instanz jene Fälle, die durch Verständigung der Parteien unmittelbar beim Kantonsgericht eingeleitet werden und der Berufung ans Bundesgericht unterliegen.
 
@@ -269,17 +260,17 @@ Das Kantonsgericht wählt die Vizepräsidenten aus seiner Mitte und stellt Geric
 
 <sup>6</sup> Der Präsident ist befugt, einen Streitfall auch dem Gesamtgericht zur Beurteilung zu unterbreiten.
 
-###### § 29[^24] Präsidialentscheid
+###### § 29[^25] Präsidialentscheid
 
 Der Präsident kann über genehmigungsbedürftige Vereinbarungen und über verspätete oder unzulässige Rechtsmittel entscheiden.
 
-###### § 30[^25] Formulare
+###### § 30[^26] Formulare
 
 Das Kantonsgericht kann für die Gerichts- und Untersuchungsbehörden verbindliche Formulare erlassen.
 
 ## G. Verwaltungsgericht
 
-###### § 31[^26] Bestand und Kammernbildung
+###### § 31[^27] Bestand und Kammernbildung
 
 <sup>1</sup> Das Verwaltungsgericht besteht aus dem Präsidenten und sechs weitern Richtern.
 
@@ -291,7 +282,7 @@ Das Kantonsgericht kann für die Gerichts- und Untersuchungsbehörden verbindlic
 
 <sup>3</sup> Der Präsident ist befugt, einen Streitfall auch dem Gesamtgericht zur Beurteilung zu unterbreiten.
 
-###### § 32[^27] Gerichtsleitung und Kanzlei
+###### § 32[^28] Gerichtsleitung und Kanzlei
 
 Das Verwaltungsgericht wählt die Vizepräsidenten aus seiner Mitte und stellt Gerichtsschreiber und Kanzleipersonal an.
 
@@ -303,23 +294,23 @@ Das Verwaltungsgericht wählt die Vizepräsidenten aus seiner Mitte und stellt G
 
 <sup>3</sup> Die einzelne Kammer ist beschlussfähig, wenn mindestens drei Richter mitwirken.
 
-###### § 34[^28] Einzelrichter
+###### § 34[^29] Einzelrichter
 
 Der Präsident oder ein vom Verwaltungsgericht bezeichneter Richter beurteilen Verwaltungsgerichtsbeschwerden und weitere Geschäfte als Einzelrichter in den durch die Verordnung über die Verwaltungsrechtspflege und die übrige Gesetzgebung vorgesehenen Fällen.
 
-###### § 35[^29] Zuständigkeit
+###### § 35[^30] Zuständigkeit
 
 <sup>1</sup> Das Verwaltungsgericht beurteilt Verwaltungsgerichtsbeschwerden und verwaltungsgerichtliche Klagen nach Massgabe der Verordnung über die Verwaltungsrechtspflege und der übrigen Gesetzgebung.
 
 <sup>2</sup> Es ist das kantonale Versicherungsgericht im Sinne der Bundesgesetzgebung.
 
-<sup>3</sup> Es ist Beschwerdeinstanz im Sinne von Art. 17 des Bundesgesetzes über die Hilfe an Opfer von Straftaten.[^30]
+<sup>3</sup> Es ist Beschwerdeinstanz im Sinne von Art. 17 des Bundesgesetzes über die Hilfe an Opfer von Straftaten.[^31]
 
 # II. Untersuchungs- und Anklagebehörden
 
 ## A. Allgemeine Bestimmungen
 
-###### § 36[^31] Untersuchungsbehörden
+###### § 36[^32] Untersuchungsbehörden
 
 <sup>1</sup> Die Untersuchung wird bei Straffällen, die in die Zuständigkeit des kantonalen Strafgerichtes fallen, vom kantonalen Verhöramt, im Übrigen vom Bezirksamt geführt.
 
@@ -329,15 +320,13 @@ Der Präsident oder ein vom Verwaltungsgericht bezeichneter Richter beurteilen V
 
 <sup>4</sup> In Jugendstrafsachen führt der Jugendanwalt die Untersuchung.
 
-<sup>5</sup> In Kinderstrafsachen führt der Untersuchungsbeamte für Kinderstrafsachen die Untersuchung.
+<sup>5</sup> Die Staatsanwaltschaft ist berechtigt, die Untersuchung einzelner Straffälle ausserordentlichen Untersuchungsrichtern zu übertragen.
 
-<sup>6</sup> Die Staatsanwaltschaft ist berechtigt, die Untersuchung einzelner Straffälle ausserordentlichen Untersuchungsrichtern zu übertragen.
+###### § 37[^33] Anklagebehörden
 
-###### § 37[^32] Anklagebehörden
+<sup>1</sup> Die Anklage vertreten vor den kantonalen Gerichten die Staatsanwaltschaft, in Jugendstrafsachen die Jugendanwaltschaft und vor den Bezirksgerichten die Bezirksämter.
 
-<sup>1</sup> Die Anklage vertreten vor den kantonalen Gerichten die Staatsanwaltschaft, vor den Bezirksgerichten die Bezirksämter und in Haftfällen sowie nach Absprache die Staatsanwaltschaft.
-
-<sup>2</sup> In Jugendstrafsachen vertritt der Jugendanwalt die Anklage.
+<sup>2</sup> In Verfahren, in denen die Untersuchungsbehörde Untersuchungshaft oder vorsorgliche Unterbringung angeordnet hat, sowie nach Absprache vertritt die Staatsanwaltschaft die Anklage auch in Jugendstrafsachen und vor Bezirksgericht.
 
 ###### § 38 Hilfsorgane
 
@@ -345,7 +334,7 @@ Für die Führung der Untersuchung verfügen die Untersuchungs- und Anklagebehö
 
 ## B. Bezirksamt
 
-###### § 39[^33] Bestand und Stellvertretung
+###### § 39[^34] Bestand und Stellvertretung
 
 <sup>1</sup> Der Bezirksrat wählt die Untersuchungsrichter und bestellt die Sachbearbeiter mit Einvernahmebefugnissen sowie das Kanzleipersonal und bezeichnet den Geschäftsleiter des Bezirksamtes.
 
@@ -363,19 +352,17 @@ Die Bezirksämter stehen unter der Aufsicht der Staatsanwaltschaft.
 
 ## C. Verhöramt
 
-###### § 42[^34] Bestand
+###### § 42[^35] Bestand
 
 <sup>1</sup> Der Regierungsrat wählt die kantonalen Untersuchungsrichter, stellt die Sachbearbeiter mit Einvernahmebefugnissen und das Kanzleipersonal an und bezeichnet den Geschäftsleiter des Verhöramtes.
 
 <sup>2</sup> Der Geschäftsleiter des Verhöramtes ist für dessen Organisation und für die unmittelbare Führung der Amtsstelle und der Mitarbeiter verantwortlich. Er vertritt die Amtsstelle nach aussen.
 
-<sup>3</sup> Nach Zuteilung eines Straffalles ist jeder Untersuchungsrichter für dessen Durchführung verantwortlich.
+###### § 43[^36]
 
-###### § 43[^35]
+###### § 44[^37] Zuständigkeit
 
-###### § 44[^36] Zuständigkeit
-
-<sup>1</sup> Das Verhöramt ist zuständige Behörde nach Art. 24 des Konkordates über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen.[^37]
+<sup>1</sup> Das Verhöramt ist zuständige Behörde nach Art. 24 des Konkordates über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen.[^38]
 
 <sup>2</sup> Die Untersuchungsrichter führen in allen Fällen gemäss § 23 dieser Verordnung die Untersuchungen.
 
@@ -387,11 +374,11 @@ Das Verhöramt steht unter der Aufsicht der Staatsanwaltschaft.
 
 ## D. Staatsanwaltschaft
 
-###### § 46[^38] Bestand
+###### § 46[^39] Bestand
 
 Der Kantonsrat wählt den Staatsanwalt und dessen Vertreter.
 
-###### § 47[^39] Aufgabe
+###### § 47[^40] Aufgabe
 
 <sup>1</sup> Der Staatsanwalt besorgt die ihm durch diesen Erlass, die Strafprozessordnung und die übrige Gesetzgebung übertragenen Aufgaben.
 
@@ -405,39 +392,27 @@ Der Kantonsrat wählt den Staatsanwalt und dessen Vertreter.
 
 ## E. Jugendanwaltschaft
 
-###### § 49[^40] Bestand
+###### § 49[^41] Bestand
 
-<sup>1</sup> Der Regierungsrat wählt die Jugendanwälte sowie die Stellvertreter und bestellt die Sachbearbeiter mit Einvernahmebefugnissen sowie das Kanzleipersonal.
+<sup>1</sup> Der Regierungsrat wählt die Jugendanwälte sowie die Stellvertreter. Er kann Sachbearbeiter mit Einvernahmebefugnissen bestellen.
 
 <sup>2</sup> Der Regierungsrat bestimmt den Amtskreis der Jugendanwälte.
 
-###### § 50[^41] Aufgabe und Aufsicht
+###### § 50[^42] Aufgabe und Aufsicht
 
 <sup>1</sup> Die Jugendanwälte besorgen die ihnen durch diesen Erlass und die Strafprozessordnung übertragenen Aufgaben.
 
 <sup>2</sup> Sie stehen unter der Aufsicht der Staatsanwaltschaft.
 
-## F. Untersuchungsbeamte für Kinderstrafsachen[^42]
-
-###### § 51[^43] Bestand
-
-Der Gemeinderat wählt die Untersuchungsbeamten für Kinderstrafsachen und die Stellvertreter für die Dauer von vier Jahren.
-
-###### § 51a[^44] Aufgabe
-
-Die Untersuchungsbeamten für Kinderstrafsachen besorgen die ihnen durch diesen Erlass und die Strafprozessordnung übertragenen Aufgaben.
-
-###### § 51b[^45] Aufsicht
-
-Die Untersuchungsbeamten für Kinderstrafsachen stehen unter der Aufsicht der Staatsanwaltschaft.
+###### §§ 51 – 51b[^43]
 
 # III. Ausstand
 
-###### § 52[^46] Ausschluss
+###### § 52[^44] Ausschluss
 
 <sup>1</sup> Richter, Vermittler, Gerichtsschreiber, Untersuchungs- und Anklagebehörden sowie das Kanzleipersonal sind von der Ausübung ihres Amtes ausgeschlossen:
 
-- a) in eigener Sache, in Sachen ihres Ehegatten oder Verlobten, ihrer Bluts- und Adoptivverwandten oder Verschwägerten in gerader Linie und bis zum 4. Grad der Seitenlinie, ferner, wenn sie oder eine dieser Personen mit einer Rückgriffsklage zu rechnen haben;
+- a) in eigener Sache, in Sachen ihres Ehegatten oder Verlobten, ihres eingetragenen Partners oder faktischen Lebenspartners, ihrer Bluts- und Adoptivverwandten oder Verschwägerten in gerader Linie und bis zum 4. Grad der Seitenlinie, ferner, wenn sie oder eine dieser Personen mit einer Rückgriffsklage zu rechnen haben;
 - b) in Sachen ihres Mündels, ihres Verbeiständeten oder Pflegekindes;
 - c) in Sachen einer juristischen Person, deren Verwaltung sie angehören;
 - d) wenn sie in der Sache an einem Entscheid unterer Instanzen mitgewirkt oder als Schiedsrichter teilgenommen haben, sowie wenn sie als Bevollmächtigte gehandelt oder zu gerichtlichen Handlungen Auftrag gegeben haben;
@@ -476,7 +451,7 @@ Wer durch ungerechtfertigte Verzögerung des Begehrens zusätzliche Umtriebe ver
 
 <sup>2</sup> Dem, der den Ausstand selber verlangt, darf er auf die gewissenhafte Erklärung hin, dass ein Ausstandsgrund vorliege, nicht verweigert werden. Der Ausstand kann ihm auch aus andern zureichenden Gründen bewilligt werden.
 
-###### § 58[^47] Entscheid
+###### § 58[^45] Entscheid
 
 <sup>1</sup> Über ein streitiges Ausstandsbegehren entscheidet die Aufsichtsbehörde.
 
@@ -492,7 +467,7 @@ Wer durch ungerechtfertigte Verzögerung des Begehrens zusätzliche Umtriebe ver
 
 <sup>3</sup> Die Anfechtbarkeit erlischt in jedem Fall mit dem Ablauf der ordentlichen Rechtsmittelfrist.
 
-###### § 60[^48] Ausserordentliche Stellvertretung und Besetzung
+###### § 60[^46] Ausserordentliche Stellvertretung und Besetzung
 
 <sup>1</sup> Braucht der Staatsanwalt, ein Einzelrichter oder Vermittler wegen des Ausstandes oder sonstiger Verhinderung einen ausserordentlichen Stellvertreter, so wird dieser von der Aufsichtsbehörde ernannt.
 
@@ -528,30 +503,30 @@ Wer durch ungerechtfertigte Verzögerung des Begehrens zusätzliche Umtriebe ver
 
 <sup>2</sup> Es beaufsichtigt mittelbar oder unmittelbar die der Aufsicht der Bezirksgerichte und der Bezirksgerichtspräsidenten unterstellten Ämter.
 
-###### § 63a[^49] Aufsicht des Verwaltungsgerichts
+###### § 63a[^47] Aufsicht des Verwaltungsgerichts
 
 Das Verwaltungsgericht beaufsichtigt die Schatzungskommissionen für Expropriationen der Bezirke und des Kantons.
 
-###### § 64[^50] Berichterstattung
+###### § 64[^48] Berichterstattung
 
 <sup>1</sup> Das kantonale Strafgericht und die Bezirksgerichte erstatten dem Kantonsgericht jährlich Bericht über ihre Tätigkeit und diejenige der Einzelrichter und der unter der Aufsicht der Bezirksgerichte und der Bezirksgerichtspräsidenten stehenden Ämter.
 
 <sup>2</sup> Die Schatzungskommissionen für Expropriationen der Bezirke und des Kantons erstatten dem Verwaltungsgericht jährlich Bericht über ihre Tätigkeit.
 
-###### § 65[^51] Aufsicht der Bezirksgerichtspräsidenten
+###### § 65[^49] Aufsicht der Bezirksgerichtspräsidenten
 
 <sup>1</sup> Die Bezirksgerichtspräsidenten üben die Aufsicht über die Vermittler sowie die Konkurs- und Betreibungsämter aus.
 
 <sup>2</sup> Sie instruieren die Vermittler.
 
-###### § 66[^52] Amtseinweisungen
+###### § 66[^50] Amtseinweisungen
 
 <sup>1</sup> Es werden vor der Aufnahme der Funktion in ihr Amt eingewiesen und vereidigt:
 
 - a) die Präsidenten des Kantons-, Verwaltungs- und Strafgerichtes sowie der Staatsanwalt und dessen Vertreter durch den Kantonsratspräsidenten;
 - b) die Mitglieder und Gerichtsschreiber des Kantonsgerichtes sowie die Bezirksgerichtspräsidenten durch den Kantonsgerichtspräsidenten;
 - c) die Mitglieder und der Gerichtsschreiber des Verwaltungsgerichtes, des kantonalen Strafgerichtes und der Bezirksgerichte durch deren Präsidenten;
-- d) die Untersuchungsrichter und Jugendanwälte sowie deren Vertreter durch den Vorsteher des Justizdepartementes;
+- a) die Untersuchungsrichter und Jugendanwälte sowie deren Vertreter durch den Vorsteher des zuständigen Departementes;
 - e) die Vermittler und ihre Stellvertreter durch die Bezirksgerichtspräsidenten.
 
 <sup>2</sup> Über die Amtseinweisung ist Protokoll zu führen.
@@ -570,7 +545,7 @@ Das Verwaltungsgericht beaufsichtigt die Schatzungskommissionen für Expropriati
 
 <sup>3</sup> Vorbehalten bleibt die Pflicht der Aufsichtsbehörde, gegen Missstände von Amtes wegen einzuschreiten.
 
-###### § 68[^53] Verfahren
+###### § 68[^51] Verfahren
 
 <sup>1</sup> Richtet sich die Beschwerde gegen einen bestimmten Entscheid oder eine bestimmte Handlung, so ist sie innert zehn Tagen seit der Mitteilung oder Kenntnis einzureichen. In anderen Fällen ist sie solange zulässig, als ein rechtliches Interesse des Beschwerdeführers besteht.
 
@@ -580,7 +555,7 @@ Das Verwaltungsgericht beaufsichtigt die Schatzungskommissionen für Expropriati
 
 <sup>4</sup> Die Aufsichtsbehörde oder ihr Vorsitzender können vorsorgliche Massnahmen anordnen.
 
-###### § 69[^54] Weiterzug
+###### § 69[^52] Weiterzug
 
 Beschwerdeentscheide der untergeordneten Aufsichtsbehörden können innert zehn Tagen seit der Mitteilung an das Kantonsgericht weitergezogen werden.
 
@@ -594,21 +569,28 @@ Die Bestimmungen über Verfahren und Weiterzug finden auch Anwendung auf Beschwe
 
 Die Gerichte sowie die Untersuchungs- und Anklagebehörden sind befugt, Amtshandlungen auf dem Gebiet des ganzen Kantons vorzunehmen.
 
-###### § 72[^55] Amtshandlungen ausserhalb des Kantons
+###### § 72[^53] Amtshandlungen ausserhalb des Kantons
 
 <sup>1</sup> Amtshandlungen ausserhalb des Kantons bedürfen der Bewilligung der zuständigen ausserkantonalen Behörde.
 
 <sup>2</sup> Die Amtshandlungen erfolgen nach schwyzerischem Recht, soweit nicht das am Ort ihrer Vornahme geltende Recht seine Beachtung verlangt.
 
-<sup>3</sup> Für Strafsachen bleibt Art. 355 des Strafgesetzbuches[^56] vorbehalten, soweit nicht die Bestimmungen des Konkordates über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen[^57] zur Anwendung kommen.
+<sup>3</sup> Für Strafsachen bleibt Art. 359 des Strafgesetzbuches vorbehalten, soweit nicht die Bestimmungen des Konkordates über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen[^54] zur Anwendung kommen.
 
-###### § 73[^58] Amtshandlungen auswärtiger Behörden
+###### § 73[^55] Amtshandlungen auswärtiger Behörden
 
-<sup>1</sup> Behörden anderer Kantone haben für Amtshandlungen auf dem Gebiet des Kantons Schwyz in Zivilsachen eine Bewilligung des Kantonsgerichtspräsidenten und in Verwaltungssachen eine Bewilligung des Verwaltungsgerichtspräsidenten einzuholen. In Strafsachen erteilt der Kantonsgerichtspräsident den Gerichten und das Bezirksamt am Ort der Amtshandlung bzw. das Kantonsverhöramt nach Massgabe der Zuständigkeit den Untersuchungs- und Vollzugsbehörden anderer Kantone die Bewilligung nach Art. 355 des Strafgesetzbuches,[^59] soweit nicht die Bestimmungen des Konkordates über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen[^60] zur Anwendung kommen.
+<sup>1</sup> Behörden anderer Kantone haben für Amtshandlungen auf dem Gebiet des Kantons Schwyz eine Bewilligung einzuholen.
 
-<sup>2</sup> Mit Zustimmung der zuständigen Bundesbehörde können auch Amtshandlungen ausländischer Behörden bewilligt werden, wenn wichtige Gründe es erfordern und nicht schutzwürdige Interessen der Betroffenen entgegenstehen. In Strafsachen erteilt der Staatsanwalt die Bewilligung, sofern dafür nicht der Kantonsgerichtspräsident zuständig ist. Auf Verlangen des Betroffenen hat der für die Rechtshilfe zuständige schwyzerische Richter oder Beamte der Einvernahme usw. beizuwohnen und zu überwachen, dass der Rahmen der bewilligten Amtshandlung nicht überschritten wird. Vorbehalten bleibt überdies § 75.
+<sup>2</sup> Zuständig für die Bewilligungserteilung sind:
 
-###### § 74[^61] Zulässigkeit der Rechtshilfe
+- a) in Zivilsachen der Kantonsgerichtspräsident;
+- b) in Verwaltungssachen der Verwaltungsgerichtspräsident.
+
+<sup>3</sup> In Strafsachen erteilt der Kantonsgerichtspräsident den Gerichten und das Bezirksamt am Ort der Amtshandlung bzw. das Kantonsverhöramt nach Massgabe der Zuständigkeit den Untersuchungs- und Vollzugsbehörden anderer Kantone die Bewilligung nach Art. 359 des Strafgesetzbuches, soweit nicht die Bestimmungen des Konkordates über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen und § 44 Abs. 1 dieser Verordnung zur Anwendung kommen.
+
+<sup>4</sup> Mit Zustimmung der zuständigen Bundesbehörde können auch Amtshandlungen ausländischer Behörden bewilligt werden, wenn wichtige Gründe es erfordern und nicht schutzwürdige Interessen der Betroffenen entgegenstehen. In Strafsachen erteilt der Staatsanwalt die Bewilligung, sofern dafür nicht der Kantonsgerichtspräsident zuständig ist. Auf Verlangen des Betroffenen hat der für die Rechtshilfe zuständige schwyzerische Richter oder Beamte der Einvernahme usw. beizuwohnen und zu überwachen, dass der Rahmen der bewilligten Amtshandlung nicht überschritten wird. Vorbehalten bleibt überdies § 75.
+
+###### § 74[^56] Zulässigkeit der Rechtshilfe
 
 <sup>1</sup> Ordnungsgemässen Rechtshilfebegehren wird entsprochen, wenn die Rechtshilfehandlung in den Aufgabenbereich der schwyzerischen Gerichte und Untersuchungsbehörden fällt.
 
@@ -616,20 +598,23 @@ Die Gerichte sowie die Untersuchungs- und Anklagebehörden sind befugt, Amtshand
 
 - a) Die für die andere Rechtshilfe (Art. 63 ff. IRSG) zuständigen kantonalen Behörden sind:
   - - der Strafgerichtspräsident für Rechtshilfeersuchen ausländischer Gerichte;
-  - - die Staatsanwaltschaft für Rechtshilfeersuchen ausländischer Untersuchungs- und Vollzugsbehörden. Sie können mit der Ausführung der Rechtshilfeersuchen die Untersuchungsrichter des Kantons oder der Bezirke beauftragen.
+  - - die Staatsanwaltschaft für Rechtshilfeersuchen ausländischer Untersuchungs- und Vollzugsbehörden.
+
+Sie können mit der Ausführung der Rechtshilfeersuchen die Untersuchungsrichter des Kantons oder der Bezirke beauftragen.
+
 - b) Das Verhöramt und die Bezirksämter führen die stellvertretende Strafverfolgung (Art. 85 ff. IRSG) nach Massgabe ihrer Zuständigkeit durch.
 - c) Das kantonale Strafgericht ist das für das Exequaturverfahren (Art. 105 f. IRSG) zuständige Gericht.
 - d) Die Staatsanwaltschaft nimmt die Ersuchen des Internationalen Strafgerichtshofes entgegen, wenn die Zentralstelle des Bundes den Kanton Schwyz für den Vollzug zuständig erklärt hat. Sie kann nach Massgabe der Zuständigkeit die Untersuchungsrichter des Kantons und der Bezirke oder das Polizeikommando mit der Ausführung beauftragen.
 
 <sup>3</sup> Rechtshilfe in Zivil- und Verwaltungsgerichtssachen kann verweigert werden, wenn feststeht, dass der ausländische Staat nicht Gegenrecht hält. Sie kann unter Bedingungen oder Auflagen gewährt werden, namentlich unter der Auflage, dass die Ergebnisse der Erhebung in der Schweiz von den Behörden des ersuchenden Staates nur insoweit verwendet werden dürfen, als die Rechtshilfe bewilligt wurde.
 
-###### § 75[^62] Verfahren der Rechtshilfe
+###### § 75[^57] Verfahren der Rechtshilfe
 
 <sup>1</sup> Die Rechtshilfe wird unter Anwendung des schwyzerischen Rechts von den Behörden nach Massgabe ihrer Zuständigkeit gewährt. Auf Verlangen der ersuchenden Behörde und mit dem Einverständnis des Betroffenen kann auch ein anderes Verfahren eingehalten werden.
 
-<sup>2</sup> Die Rechtshilfe kann von der Leistung eines Kostenvorschusses oder einer Kostengutsprache abhängig gemacht werden. Vorbehalten bleibt Art. 354 des Strafgesetzbuches.
+<sup>2</sup> Die Rechtshilfe kann von der Leistung eines Kostenvorschusses oder einer Kostengutsprache abhängig gemacht werden. Vorbehalten bleibt Art. 358 des Strafgesetzbuches.
 
-<sup>3</sup> Zwischenstaatliche Vereinbarungen und das Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen[^63] bleiben vorbehalten. Soweit nichts anderes bestimmt ist, wird der Verkehr mit ausländischen Behörden durch die Bundesbehörden vermittelt.
+<sup>3</sup> Zwischenstaatliche Vereinbarungen und das Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen[^58] bleiben vorbehalten. Soweit nichts anderes bestimmt ist, wird der Verkehr mit ausländischen Behörden durch die Bundesbehörden vermittelt.
 
 ###### § 76 Unterstützung privater Rechtsverfolgung
 
@@ -651,7 +636,7 @@ Die Gerichte sowie die Untersuchungs- und Anklagebehörden sind befugt, Amtshand
 
 <sup>4</sup> Er bestellt nötigenfalls ausserordentliche Gerichtsschreiber.
 
-###### § 78[^64] Leitung des Verfahrens
+###### § 78[^59] Leitung des Verfahrens
 
 <sup>1</sup> Der Präsident versammelt das Gericht und ergänzt es nötigenfalls durch Ersatzrichter. Er bezeichnet den Referenten.
 
@@ -659,7 +644,7 @@ Die Gerichte sowie die Untersuchungs- und Anklagebehörden sind befugt, Amtshand
 
 <sup>3</sup> Zudem kann der Präsident über Kostenvorschüsse, Prozesskautionen, unentgeltliche Rechtspflege und über die aufschiebende Wirkung von Rechtsmitteln entscheiden, bei Nichtleisten von Kostenvorschuss oder Prozesskaution sowie im Falle von § 95 Abs. 3 ZPO auf Nichteintreten erkennen und bei Rückzug, Anerkennung, Vergleich oder wenn das Verfahren aus anderen Gründen gegenstandslos geworden ist, die Abschreibung des Verfahrens verfügen. Werden Rechtsmittel ergriffen, so kann er Vernehmlassungen erstatten.
 
-###### § 79[^65] Vorsorgliche Massnahmen
+###### § 79[^60] Vorsorgliche Massnahmen
 
 <sup>1</sup> Der Präsident trifft die geeigneten Massnahmen, wenn glaubhaft gemacht wird, dass einer Partei ein nicht leicht wiedergutzumachender Nachteil, besonders durch Veränderung des bestehenden Zustandes drohe.
 
@@ -667,13 +652,13 @@ Die Gerichte sowie die Untersuchungs- und Anklagebehörden sind befugt, Amtshand
 
 <sup>3</sup> Die Massnahmen fallen mit der Rechtskraft des Endentscheides dahin, wenn das Gericht oder der Präsident nichts Abweichendes anordnen. Für die Änderung und die Aufhebung solcher Massnahmen, die Sicherstellung und die Schadenersatzpflicht gelten §§ 181 bis 184 ZPO.
 
-###### § 80 Sitzungspolizei
+###### § 80[^61] Sitzungspolizei
 
 <sup>1</sup> Der Präsident sorgt in den Verhandlungen für Ruhe und Ordnung.
 
 <sup>2</sup> Er kann Personen wegweisen, in Fällen wiederholter grober Ordnungsstörungen auch Parteien und Parteivertreter.
 
-<sup>3</sup> Personen, die sich seinen Verfügungen widersetzen, kann er mit Ordnungsbusse belegen oder für höchstens zwölf Stunden in Haft setzen.
+<sup>3</sup> Personen, die sich seinen Verfügungen widersetzen, kann er mit Ordnungsbusse belegen oder für höchstens zwölf Stunden die Freiheit entziehen.
 
 ###### § 81 Stellvertretung
 
@@ -733,7 +718,7 @@ Die Richter, Vermittler, Gerichtsschreiber und das weitere Personal des Gerichte
 
 Kein Mitglied darf ohne zureichende Gründe einer Gerichtssitzung fernbleiben. Dauert die Abwesenheit eines Richters länger als einen Monat, so ist beim Gerichtspräsidenten ein Urlaub einzuholen.
 
-###### § 90[^66] Gerichtsschreiber
+###### § 90[^62] Gerichtsschreiber
 
 <sup>1</sup> An den Verhandlungen und Beratungen nimmt der Gerichtsschreiber mit beratender Stimme und Antragsrecht teil.
 
@@ -741,15 +726,15 @@ Kein Mitglied darf ohne zureichende Gründe einer Gerichtssitzung fernbleiben. D
 
 <sup>3</sup> Auf den Beizug eines Gerichtsschreibers kann verzichtet werden, wenn seine Mitwirkung für die Protokollführung nicht erforderlich ist. Vorbehalten bleibt § 9.
 
-###### § 91[^67] Öffentlichkeit
+###### § 91[^63] Öffentlichkeit
 
 <sup>1</sup> Die Verhandlungen und die mündliche Eröffnung der Entscheide sind bei allen Gerichten öffentlich. Bild- und Tonaufnahmen sind unzulässig.
 
-<sup>2</sup> Nicht öffentlich sind Prozesse in Familienrechtssachen, Verfahren gegen Kinder und Jugendliche sowie Verhandlungen über Beschwerden aus dem Abgaberecht.
+<sup>2</sup> Nicht öffentlich sind Prozesse in Familienrechtssachen, Verhandlungen über Beschwerden aus dem Abgaberecht sowie in der Regel Verfahren gegen Jugendliche.
 
 <sup>3</sup> Das Gericht kann die Öffentlichkeit zudem ausschliessen, wenn eine Gefährdung der öffentlichen Sicherheit und Ordnung oder von Sitte und Anstand zu befürchten ist, sowie wenn die schutzwürdigen Interessen eines Beteiligten es erfordern. Vorbehalten bleibt auch der Ausschluss der Öffentlichkeit auf Grund spezieller Bestimmungen betreffend das Steuerstrafverfahren.
 
-###### § 92[^68] Zirkularbeschlüsse
+###### § 92[^64] Zirkularbeschlüsse
 
 Die Gerichte können Entscheide auf dem Zirkularweg fassen, sofern sämtliche Richter einem Entwurf zustimmen und der Gerichtsschreiber unterzeichnet.
 
@@ -759,7 +744,7 @@ Die Gerichte können Entscheide auf dem Zirkularweg fassen, sofern sämtliche Ri
 
 <sup>2</sup> Die Mehrheit der Stimmen entscheidet. Ergibt sich bei gerader Zahl der Richter Stimmengleichheit, so macht jene Ansicht Recht, für welche sich der Präsident ausspricht, im Strafprozess indessen die für den Angeklagten günstigere Ansicht.
 
-###### § 94[^69] Gerichtsferien
+###### § 94[^65] Gerichtsferien
 
 <sup>1</sup> Keine Verhandlungen finden statt, und gesetzliche und richterlich bestimmte Fristen stehen still:
 
@@ -819,7 +804,7 @@ Ins Protokoll sind aufzunehmen:
 
 <sup>4</sup> Im Untersuchungsverfahren hat der Aussagende das Protokoll zu unterzeichnen. Kann oder will er es nicht unterzeichnen, ist dies unter Angabe des Grundes anzumerken.
 
-###### § 101a[^70] Einvernahme von Kindern als Opfer
+###### § 101a[^66] Einvernahme von Kindern als Opfer
 
 <sup>1</sup> Einvernahmen von Kindern als Opfer nach Art. 10c des Opferhilfegesetzes werden auf einen Ton- und Bildträger aufgezeichnet. Die Aussagen des Kindes werden nicht protokolliert.
 
@@ -827,13 +812,15 @@ Ins Protokoll sind aufzunehmen:
 
 <sup>3</sup> Der Ton- und Bildträger bildet Bestandteil der Akten.
 
-###### § 102[^71] Aufbewahrung
+###### § 102[^67] Aufbewahrung
 
 <sup>1</sup> In den Protokollen darf nichts unleserlich gemacht werden.
 
 <sup>2</sup> Bei Protokollen in Reinschrift sind Streichungen und Ergänzungen vom Protokollführer zu beglaubigen.
 
 <sup>3</sup> Die Spruchbücher sind dauernd und die Protokolle sowie andere Akten 30 Jahre aufzubewahren. Diese Frist beträgt bei Strafsachen, welche sich auf Vergehen oder Verbrechen beziehen, 50 Jahre.
+
+<sup>4</sup> Polizei-, Untersuchungs-, Gerichts- und Vollzugsakten betreffend Übertretungen von Jugendlichen sind acht Jahre nach rechtskräftiger Verfahrenserledigung zu vernichten.
 
 ###### § 103 Beweiskraft
 
@@ -871,7 +858,7 @@ Die Endentscheide werden zudem chronologisch geordnet in besonderen Spruchbüche
 
 <sup>2</sup> Die Gerichtspräsidenten und die Untersuchungsrichter können Ausnahmen bewilligen.
 
-## D. Vorladungen und andere Zustellungen[^72]
+## D. Vorladungen und andere Zustellungen[^68]
 
 ###### § 109 Form
 
@@ -890,7 +877,7 @@ Die Vorladung enthält:
 - e) für die Parteien: den Zweck der Verhandlung;
 - f) Datum und Unterschrift des Richters oder eines Kanzleiangestellten.
 
-###### § 111[^73] Frist
+###### § 111[^69] Frist
 
 Vorladungen sind mindestens fünf Tage, in Strafsachen wenigstens 48 Stunden vor dem Termin auszuhändigen. In dringenden Fällen bleibt die Verkürzung dieser Fristen vorbehalten.
 
@@ -918,7 +905,7 @@ Vorladungen sind mindestens fünf Tage, in Strafsachen wenigstens 48 Stunden vor
 
 <sup>2</sup> Vorladungen für Personen, die ausserhalb des Kantons wohnen, werden durch Vermittlung der zuständigen Behörde ihres Aufenthaltsortes zugestellt. In der Schweiz kann die Zustellung auch durch die Post erfolgen.
 
-###### § 115[^74] Gescheiterte Zustellung
+###### § 115[^70] Gescheiterte Zustellung
 
 <sup>1</sup> Kann die Zustellung nicht erfolgen, so wird sie wiederholt. Wird die zweite Zustellung bei der Post nicht abgeholt, gilt sie als zugestellt.
 
@@ -958,7 +945,7 @@ Die Bestimmungen über die Vorladung gelten sinngemäss für andere Zustellungen
 
 <sup>3</sup> Die Erstreckung kann vom Amtes wegen erfolgen.
 
-###### § 122[^75] Richterliche Fristen
+###### § 122[^71] Richterliche Fristen
 
 <sup>1</sup> Richterliche Fristen sollen der Bedeutung des Streitfalles entsprechend angesetzt werden und in der Regel nicht weniger als zehn und nicht mehr als 30 Tage dauern.
 
@@ -988,7 +975,7 @@ Die Bestimmungen über die Vorladung gelten sinngemäss für andere Zustellungen
 
 ###### § 126 Androhung der Säumnisfolgen
 
-<sup>1</sup> Wo des Gesetz die Folgen der Säumnis einer Frist oder Verhandlung nicht festsetzt, bestimmt sie das Gericht.
+<sup>1</sup> Wo das Gesetz die Folgen der Säumnis einer Frist oder Verhandlung nicht festsetzt, bestimmt sie das Gericht.
 
 <sup>2</sup> Die Androhung darf nicht weitergehen, als der ordnungsgemässe Fortgang des Prozesses es erfordert.
 
@@ -1016,7 +1003,7 @@ Die Bestimmungen über die Vorladung gelten sinngemäss für andere Zustellungen
 
 ## F. Form und Inhalt der Entscheide
 
-###### § 130[^76] Benennung
+###### § 130[^72] Benennung
 
 <sup>1</sup> Über die Sache selbst wird ein Urteil erlassen.
 
@@ -1028,7 +1015,7 @@ Die Bestimmungen über die Vorladung gelten sinngemäss für andere Zustellungen
 
 <sup>2</sup> Andere gerichtliche Entscheide unterschreibt der Vorsitzende oder der Gerichtsschreiber.
 
-###### § 132[^77] Zivilentscheide
+###### § 132[^73] Zivilentscheide
 
 Die Endentscheide in Zivilsachen enthalten:
 
@@ -1053,7 +1040,7 @@ Die Endentscheide in Zivilsachen enthalten:
 
 Prozessleitende Entscheide in Zivilsachen bedürfen der Begründung nur, wenn sie durch Rekurs anfechtbar sind.
 
-###### § 134[^78] Strafentscheide
+###### § 134[^74] Strafentscheide
 
 Die Strafurteile enthalten:
 
@@ -1067,7 +1054,7 @@ Die Strafurteile enthalten:
 - h) den Entscheid über die Schuldfrage und die daraus sich ergebenden Folgen sowie den Entscheid über Schadenersatz, Kosten und Entschädigungen;
 - i) die Rechtsmittelbelehrung gemäss § 132 Buchstabe c Ziff. 3 dieser Verordnung sowie gegebenenfalls die Nichtigkeitsbeschwerde.
 
-###### § 135[^79]
+###### § 135[^75]
 
 <sup>1</sup> Die Gerichte können auf die Begründung des Endentscheides verzichten und ihn nur im Dispositiv mitteilen. Statt einer Rechtsmittelbelehrung wird den Parteien angezeigt, dass sie innert 20 Tagen seit dieser Mitteilung schriftlich eine Begründung verlangen können, ansonsten der Entscheid in Rechtskraft erwachse. Strafentscheide erster Instanz sind zu begründen, sofern der Angeklagte nicht ausdrücklich verzichtet.
 
@@ -1095,7 +1082,7 @@ In Rechtsmittelentscheiden kann das Gericht auf die Darstellung und die Entschei
 
 <sup>2</sup> Der Entscheid in der Sache ist den Parteien auf Verlangen im Dispositiv sofort nach der Urteilsfällung zuzustellen.
 
-###### § 139[^80] Strafentscheide
+###### § 139[^76] Strafentscheide
 
 <sup>1</sup> Dem Angeklagten oder zu seinen Handen dem Verteidiger, dem Straf- oder Zivilkläger, der Anklagebehörde, dem Staatsanwalt, soweit nötig der Vollzugsbehörde und bei Anordnung einer Massnahme auch der zuständigen Vormundschaftsbehörde wird der Urteilsspruch in Strafsachen unverzüglich schriftlich mitgeteilt.
 
@@ -1129,7 +1116,7 @@ Offenkundige Versehen, wie Schreibfehler, Rechnungsirrtümer und irrige Bezeichn
 
 # VI. Kosten
 
-###### § 143[^81] Bestandteile
+###### § 143[^77] Bestandteile
 
 Die Parteien haben nach den Bestimmungen über die Kostenauflage zu bezahlen:
 
@@ -1161,7 +1148,7 @@ Gebühr und Auslagen dürfen nicht auferlegt werden:
 
 <sup>3</sup> Der Regierungsrat kann auf Antrag des Kantons- oder des Verwaltungsgerichtes das Rechnungs- und Kassawesen von Gerichts- und Verwaltungsstellen zusammenlegen.
 
-###### § 147[^82] Verjährung
+###### § 147[^78] Verjährung
 
 Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschriften des Obligationenrechts sind sinngemäss anwendbar.
 
@@ -1177,7 +1164,7 @@ Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschrifte
 
 <sup>2</sup> Die von den Parteien bezahlten Gebühren fallen in die Gemeindekasse.
 
-###### § 150[^83] Besoldungen und Gebühren
+###### § 150[^79] Besoldungen und Gebühren
 
 <sup>1</sup> Die Gehälter der in der Rechtspflege der Bezirke stehenden Personen legt der jeweilige Bezirk fest. Der Regierungsrat ist berechtigt, Minimalentschädigungen festzulegen.
 
@@ -1189,19 +1176,27 @@ Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschrifte
 
 # VII. Übergangsbestimmungen
 
-###### § 151[^84] Übergangsbestimmung zur Änderung vom 16. Oktober 2002
+###### § 151[^80] Übergangsbestimmung zur Änderung vom 16. Oktober 2002
 
 Für die beim Inkrafttreten dieser Verordnung hängigen Verfahren richtet sich die Zuständigkeit nach der bisherigen Gerichtsordnung. Hingegen bestimmt sich für Verfügungen, Beschlüsse und Urteile, welche nach Inkrafttreten der revidierten Verordnung entschieden werden, die Weiterziehbarkeit nach neuem Recht.
 
-###### § 152[^85] Aufhebung bisherigen Rechts
+###### § 152[^81] Aufhebung bisherigen Rechts
 
-Auf den Zeitpunkt des Inkrafttretens dieser Verordnung wird der Kantonsratsbeschluss vom 29. Januar 1935 über die Wahl der eidgenössischen Geschworenen[^86] aufgehoben.
+Auf den Zeitpunkt des Inkrafttretens dieser Verordnung wird der Kantonsratsbeschluss vom 29. Januar 1935 über die Wahl der eidgenössischen Geschworenen[^82] aufgehoben.
 
-###### § 153[^87] Übergangsbestimmung zur Änderung vom 27. November 2003
+###### § 153[^83] Übergangsbestimmung zur Änderung vom 27. November 2003
 
 Für die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren richtet sich die Zuständigkeit nach der bisherigen Gerichtsordnung. Im Übrigen findet nach Inkrafttreten der revidierten Verordnung neues Recht Anwendung.
 
-###### §§ 154 – 157[^88]
+###### § 154[^84] Übergangsbestimmung zur Änderung vom 15. Februar 2006
+
+<sup>1</sup> Die laufenden Amtsperioden der Untersuchungsbeamten für Kinderstrafsachen enden mit dem Inkrafttreten dieses Beschlusses.
+
+<sup>2</sup> Für hängige Verfahren richtet sich die Zuständigkeit nach der bisherigen Gerichtsordnung. Davon ausgenommen sind die Verfahren vor den Untersuchungsbeamten für Kinderstrafsachen. Sie werden von der Jugendanwaltschaft übernommen.
+
+<sup>3</sup> Im Übrigen gilt neues Recht.
+
+###### §§ 155 – 157[^85]
 
 # VIII. Schlussbestimmungen
 
@@ -1211,17 +1206,17 @@ Für die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren richt
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^89]
+<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^86]
 
 ## Übergangsbestimmung zur Änderung vom 14. Dezember 1995
 
 Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden nach bisherigem Recht zu Ende geführt. Für Verfügungen und Entscheide, welche nach Inkrafttreten der revidierten Verordnungen eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 
-[^1]: GS 16-427 mit Änderungen vom 3. Februar 1982 (GS 17-353), vom 30. November 1983 (GS 17-457), vom 1. Dezember 1988 (GS 17-808), vom 27. Oktober 1993 (GS 18-360) vom 23. März 1994 (GS 18-392), vom 14. Dezember 1995 (GS 19-79), vom 9. Februar 2000 (Steuergesetz, GS 19-556), vom 16. Oktober 2002 (GS 20-278), vom 27. November 2003 (GS 20-439), vom 16. August 2004 (Berichtigung, GS 20-580) und vom 16. März 2005 (GBZ, GS 21-18).
+[^1]: GS 16-427 mit Änderungen vom 3. Februar 1982 (GS 17-353), vom 30. November 1983 (GS 17-457), vom 1. Dezember 1988 (GS 17-808), vom 27. Oktober 1993 (GS 18-360) vom 23. März 1994 (GS 18-392), vom 14. Dezember 1995 (GS 19-79), vom 9. Februar 2000 (Steuergesetz; GS 19-556), vom 16. Oktober 2002 (GS 20-278), vom 27. November 2003 (GS 20-439), vom 16. August 2004 (Berichtigung; GS 20-580), vom 16. März 2005 (GBZ; GS 21-18) vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61a) und vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98c).
 [^2]: SRSZ 100.000.
-[^3]: Überschrift und Abs. 4 in der Fassung vom 1. Dezember 1988; Abs. 1, 3 und 5 in der Fassung vom 16. Oktober 2002.
+[^3]: Überschrift in der Fassung vom 1. Dezember 1988; Abs. 1, 3 und 5 in der Fassung vom 16. Oktober 2002 und Abs. 4 in der Fassung vom 22. November 2006..
 [^4]: Fassung vom 16. Oktober 2002 (Satz 2 neu).
-[^5]: Neu eingefügt am 16. März 2005.
+[^5]: Aufgehoben am 15. Februar 2006.
 [^6]: Fassung vom 1. Dezember 1988.
 [^7]: Abs. 1 in der Fassung vom 16. Oktober 2002 und Abs. 2 in der Fassung vom 27. November 2003.
 [^8]: Abs. 2 in der Fassung vom 1. Dezember 1988.
@@ -1230,79 +1225,76 @@ Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden n
 [^11]: Abs. 2 in der Fassung vom 27. November 2003.
 [^12]: Fassung vom 16. Oktober 2002 (Abs. 2 aufgehoben).
 [^13]: Fassung vom 1. Dezember 1988.
-[^14]: Fassung vom 27. November 2003.
+[^14]: Fassung vom 15. Februar 2006.
 [^15]: Fassung vom 27. November 2003.
-[^16]: Fassung vom 1. Dezember 1988.
-[^17]: Abs. 3 in der Fassung vom 16. Oktober 2002.
-[^18]: Abs. 1 in der Fassung vom 16. Oktober 2002 und Abs. 2 in der Fassung vom 9. Februar 2000.
-[^19]: Abs. 1 in der Fassung vom 1. Dezember 1988; Abs. 2 neu eingefügt am 16. Oktober 2002.
-[^20]: Abs. 1 und 2 Bst. a und b in der Fassung vom 1. Dezember 1988; Abs. 2 Bst. c neu eingefügt am 16. Oktober 2002.
-[^21]: Abs. 2 in der Fassung vom 27. November 2003.
-[^22]: Fassung vom 16. Oktober 2002.
-[^23]: Abs. 1 und 5 (neu) in der Fassung vom 1. Dezember 1988, der bisherige Abs. 5 wird zu Abs. 6.
-[^24]: Fassung vom 27. November 2003.
-[^25]: Fassung vom 1. Dezember 1988.
-[^26]: Abs. 2 Bst. b in der Fassung vom 9. Februar 2000.
-[^27]: Fassung vom 16. Oktober 2002.
-[^28]: Fassung vom 14. Dezember 1995.
-[^29]: Abs. 2 neu eingefügt am 1. Dezember 1988 und Abs. 3 am 14. Dezember 1995.
-[^30]: SR 312.5.
-[^31]: Abs. 3 und 5 (neu) in der Fassung vom 16. Oktober 2002; bisheriger Abs. 5 wird zu Abs. 6.
-[^32]: Abs. 1 in der Fassung vom 16. Oktober 2002.
-[^33]: Abs. 1 in der Fassung vom 16. Oktober 2002.
-[^34]: Fassung vom 16. Oktober 2002.
-[^35]: Aufgehoben am 16. Oktober 2002.
-[^36]: Abs. 1 neu eingefügt am 23. März 1994, Abs. 1 und 2 werden zu Abs. 2 und 3.
-[^37]: AS 1993 2876 ff.
-[^38]: Fassung vom 1. Dezember 1988.
-[^39]: Abs. 2 neu eingefügt am 16. Oktober 2002.
-[^40]: Abs. 1 in der Fassung vom 16. Oktober 2002.
-[^41]: Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 16. Oktober 2002.
-[^42]: Neu eingefügt am 16. Oktober 2002.
-[^43]: Fassung vom 16. Oktober 2002.
-[^44]: Neu eingefügt am 16. Oktober 2002.
-[^45]: Neu eingefügt am 16. Oktober 2002.
-[^46]: Fassung vom 16. Oktober 2002.
-[^47]: Abs. 2 in der berichtigten Fassung vom 16. August 2004 und Abs. 3 in der Fassung vom 16. Oktober 2002.
-[^48]: Abs. 2 in der Fassung vom 1. Dezember 1988; Überschrift und Abs. 1, 3, 4 (neu) und 5 (neu) in der Fassung vom 16. März 2005.
-[^49]: Neu eingefügt am 27. November 2003.
-[^50]: Abs. 2 neu eingefügt am 27. November 2003.
-[^51]: Abs. 2 neu eingefügt am 1. Dezember 1988.
-[^52]: Abs. 1 Bst. a, d und e (neu) in der Fassung vom 1. Dezember 1988.
-[^53]: Abs. 4 neu eingefügt am 1. Dezember 1988.
-[^54]: Fassung vom 1. Dezember 1988.
-[^55]: Abs. 3 in der Fassung vom 23. März 1994.
-[^56]: SR 311.0.
-[^57]: AS 1993 2876 ff.
-[^58]: Abs. 2 Fassung vom 1. Dezember 1988 und Abs. 1 Fassung vom 23. März 1994.
-[^59]: SR 311.0.
-[^60]: AS 1993 2876 ff.
-[^61]: Abs. 1, 2 Bst. a und c und Abs. 3 in der Fassung vom 3. Februar 1982; Abs. 2 Bst. b in der Fassung vom 1. Dezember 1988 und Abs. 2 Bst. d neu eingefügt am 16. Oktober 2002.
-[^62]: Abs. 1 in der Fassung vom 1. Dezember 1988 und Abs. 3 Satz 2 in der Fassung vom 27. Oktober 1993 und Satz 1 in der Fassung vom 23. März 1994.
-[^63]: AS 1993 2876 ff.
-[^64]: Abs. 3 in der Fassung vom 1. Dezember 1988.
-[^65]: Fassung vom 1. Dezember 1988.
-[^66]: Abs. 3 in der Fassung vom 1. Dezember 1988.
-[^67]: Abs. 2 in der Fassung vom 16. Oktober 2002 und Abs. 3 in der Fassung vom 9. Februar 2000.
+[^16]: Fassung vom 27. November 2003.
+[^17]: Fassung vom 1. Dezember 1988.
+[^18]: Abs. 3 in der Fassung vom 16. Oktober 2002.
+[^19]: Fassung vom 15. Februar 2006; Bst. c neu und bisheriger Abs. 2 aufgehoben.
+[^20]: Fassung vom 15. Februar 2006; bisheriger Abs. 2 aufgehoben.
+[^21]: Abs. 1 und 2 Bst. a und b in der Fassung vom 1. Dezember 1988; Abs. 2 Bst. c neu eingefügt am 16. Oktober 2002.
+[^22]: Abs. 2 in der Fassung vom 27. November 2003.
+[^23]: Fassung vom 16. Oktober 2002.
+[^24]: Abs. 1 und 5 (neu) in der Fassung vom 1. Dezember 1988, der bisherige Abs. 5 wird zu Abs. 6.
+[^25]: Fassung vom 27. November 2003.
+[^26]: Fassung vom 1. Dezember 1988.
+[^27]: Abs. 2 Bst. b in der Fassung vom 9. Februar 2000.
+[^28]: Fassung vom 16. Oktober 2002.
+[^29]: Fassung vom 14. Dezember 1995.
+[^30]: Abs. 2 neu eingefügt am 1. Dezember 1988 und Abs. 3 am 14. Dezember 1995.
+[^31]: SR 312.5.
+[^32]: Abs. 3 in der Fassung vom 16. Oktober 2002. Bisheriger Abs. 5 in der Fassung vom 15. Februar 2006 aufgehoben; bisheriger Abs. 6 wird zu Abs. 5.
+[^33]: Fassung vom 15. Februar 2006.
+[^34]: Abs. 1 in der Fassung vom 16. Oktober 2002.
+[^35]: Fassung vom 16. Oktober 2002; Abs. 3 am 15. Februar 2006 aufgehoben.
+[^36]: Aufgehoben am 16. Oktober 2002.
+[^37]: Abs. 1 neu eingefügt am 23. März 1994, Abs. 1 und 2 werden zu Abs. 2 und 3.
+[^38]: AS 1993 2876 ff.
+[^39]: Fassung vom 1. Dezember 1988.
+[^40]: Abs. 2 neu eingefügt am 16. Oktober 2002.
+[^41]: Abs. 1 in der Fassung vom 15. Februar 2002.
+[^42]: Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 16. Oktober 2002.
+[^43]: Aufgehoben (inkl. Abschnittstitel F) am 15. Februar 2006.
+[^44]: Abs. 1 Bst. a in der Fassung vom 22. November 2006; Rest in der Fassung vom 16. Oktober 2002.
+[^45]: Abs. 2 in der berichtigten Fassung vom 16. August 2004 und Abs. 3 in der Fassung vom 16. Oktober 2002.
+[^46]: Abs. 2 in der Fassung vom 1. Dezember 1988; Überschrift und Abs. 1, 3, 4 (neu) und 5 (neu) in der Fassung vom 16. März 2005.
+[^47]: Neu eingefügt am 27. November 2003.
+[^48]: Abs. 2 neu eingefügt am 27. November 2003.
+[^49]: Abs. 2 neu eingefügt am 1. Dezember 1988.
+[^50]: Abs. 1 Bst. a und e (neu) in der Fassung vom 1. Dezember 1988 sowie Bst. d in der Fassung vom 15. Februar 2006.
+[^51]: Abs. 4 neu eingefügt am 1. Dezember 1988.
+[^52]: Fassung vom 1. Dezember 1988.
+[^53]: Abs. 3 in der Fassung vom 15. Februar 2006.
+[^54]: SRSZ 233.220.1.
+[^55]: Abs. 1, 2 und 3 (neu) in der Fassung vom 15. Februar 2006; bisheriger Abs. 2 wird zu Abs. 4.
+[^56]: Abs. 1, 2 Bst. a und c und Abs. 3 in der Fassung vom 3. Februar 1982; Abs. 2 Bst. b in der Fassung vom 1. Dezember 1988 und Abs. 2 Bst. d neu eingefügt am 16. Oktober 2002.
+[^57]: Abs. 1 in der Fassung vom 1. Dezember 1988, Abs. 2 in der Fassung vom 15. Februar 2006 und Abs. 3 Satz 2 in der Fassung vom 27. Oktober 1993 und Satz 1 in der Fassung vom 23. März 1994.
+[^58]: AS 1993 2876 ff.
+[^59]: Abs. 3 in der Fassung vom 1. Dezember 1988.
+[^60]: Fassung vom 1. Dezember 1988.
+[^61]: Abs. 3 in der Fassung vom 15. Februar 2006.
+[^62]: Abs. 3 in der Fassung vom 1. Dezember 1988.
+[^63]: Abs. 2 in der Fassung vom 15. Februar 2006 und Abs. 3 in der Fassung vom 9. Februar 2000.
+[^64]: Fassung vom 1. Dezember 1988.
+[^65]: Abs. 1 Bst. b in der Fassung vom 1. Dezember 1988, Abs. 2 in der Fassung vom 14. Dezember 1995 und Abs. 3 in der Fassung vom 9. Februar 2000.
+[^66]: Neu eingefügt am 16. Oktober 2002.
+[^67]: Abs. 3 in der Fassung vom 1. Dezember 1988 und Abs. 4 neu eingefügt am 15. Februar 2006.
 [^68]: Fassung vom 1. Dezember 1988.
-[^69]: Abs. 1 Bst. b in der Fassung vom 1. Dezember 1988, Abs. 2 in der Fassung vom 14. Dezember 1995 und Abs. 3 in der Fassung vom 9. Februar 2000.
-[^70]: Neu eingefügt am 16. Oktober 2002.
-[^71]: Abs. 3 in der Fassung vom 1. Dezember 1988.
-[^72]: Fassung vom 1. Dezember 1988.
-[^73]: Fassung vom 1. Dezember 1988.
-[^74]: Fassung vom 1. Dezember 1988.
-[^75]: Abs. 1 in der Fassung vom 1. Dezember 1988.
-[^76]: Abs. 2 in der Fassung vom 1. Dezember 1988.
-[^77]: Bst. c Ziffer 3 in der Fassung vom 27. November 2003.
-[^78]: Bst. i in der Fassung vom 1. Dezember 1988.
-[^79]: Fassung vom 27. November 2003.
-[^80]: Abs. 1, 3 und 4 (neu) in der Fassung vom 1. Dezember 1988.
-[^81]: Bst. d neu eingefügt am 16. Oktober 2002.
-[^82]: Fassung vom 1. Dezember 1988.
-[^83]: Abs. 3 neu eingefügt mit § 240 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16-601); Abs. 4 neu eingefügt am 1. Dezember 1988.
-[^84]: Fassung vom 16. Oktober 2002.
-[^85]: Fassung vom 1. Dezember 1988.
-[^86]: GS 11-280.
-[^87]: Neu eingefügt am 27. November 2003.
-[^88]: Aufgehoben am 1. Dezember 1988.
-[^89]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 3. Februar 1982 am 1. Januar 1983 (GS 17-354), vom 30. November 1983 am 25. Januar 1984 (Abl 1984 91)a, vom 1. Dezember 1988 am 1. Februar 1989 (GS 17-808), vom 23. März 1994 am 7. Juni 1994 (GS 18-393), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 9. Februar 2000 am 1. Januar 2001 (Abl 2000 1529), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 27. November 2003 am 1. Februar 2004 (Abl 2004 42) und vom 16. März 2005 am 1. Januar 2006 (Abl 2005 2011).
+[^69]: Fassung vom 1. Dezember 1988.
+[^70]: Fassung vom 1. Dezember 1988.
+[^71]: Abs. 1 in der Fassung vom 1. Dezember 1988.
+[^72]: Abs. 2 in der Fassung vom 1. Dezember 1988.
+[^73]: Bst. c Ziffer 3 in der Fassung vom 27. November 2003.
+[^74]: Bst. i in der Fassung vom 1. Dezember 1988.
+[^75]: Fassung vom 27. November 2003.
+[^76]: Abs. 1, 3 und 4 (neu) in der Fassung vom 1. Dezember 1988.
+[^77]: Bst. d neu eingefügt am 16. Oktober 2002.
+[^78]: Fassung vom 1. Dezember 1988.
+[^79]: Abs. 3 neu eingefügt mit § 240 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16-601); Abs. 4 neu eingefügt am 1. Dezember 1988.
+[^80]: Fassung vom 16. Oktober 2002.
+[^81]: Fassung vom 1. Dezember 1988.
+[^82]: GS 11-280.
+[^83]: Neu eingefügt am 27. November 2003.
+[^84]: Neu eingefügt am 15. Februar 2006.
+[^85]: Aufgehoben am 1. Dezember 1988.
+[^86]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 3. Februar 1982 am 1. Januar 1983 (GS 17-354), vom 30. November 1983 am 25. Januar 1984 (Abl 1984 91)a, vom 1. Dezember 1988 am 1. Februar 1989 (GS 17-808), vom 23. März 1994 am 7. Juni 1994 (GS 18-393), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 9. Februar 2000 am 1. Januar 2001 (Abl 2000 1529), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 27. November 2003 am 1. Februar 2004 (Abl 2004 42), vom 16. März 2005 am 1. Januar 2006 (Abl 2005 2011), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) und vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51)..
