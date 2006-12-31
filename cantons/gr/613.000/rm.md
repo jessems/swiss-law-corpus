@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "rm"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/43981/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43984/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -121,7 +121,7 @@ indemnisaziun permanentamain las incumbensas da la polizia communala.
 4 Ella po reglar contractualmain cun ina vischnanca che las incumbensas da la polizia chantunala vegnian surdadas
 
 cunter indemnisaziun a la polizia communala, uschenavant che quai para dad esser raschunaivel per la chaussa e che
-las premissas organisatorias e persunalas èn ademplidas.
+las premissas organisatoricas e persunalas èn ademplidas.
 II.
 Art.
 
@@ -228,7 +228,7 @@ mesira da segirezza che privescha da la libertad;
 
 c)
 
-ch'è vegnida prendida en fermanza u arrestada pervi d'in delict u pervi d'in crim;
+ch'è vegnida prendida en fermanza u arrestada pervia d'in delict u pervia d'in crim;
 
 d)
 
@@ -365,7 +365,7 @@ tutelaras;
 
 c)
 
-transmetta la disposiziun per prender enconuschientscha al presidi da la dretgira districtuala aifer 24 uras dapi la
+trametta la disposiziun per prender enconuschientscha al presidi da la dretgira districtuala entaifer 24 uras dapi la
 spedida.
 
 2 Durant la durada da la spedida resp. dal scumond da returnar po la persuna spedida far recurs cunter la disposiziun da
@@ -374,15 +374,17 @@ la polizia chantunala tar il presidi da la dretgira districtuala u la persuna pe
 dretgira districtuala che la spedida vegnia prolungada. Quel:
 a)
 
-examinescha la disposiziun aifer 5 dis dapi l'entrada da la dumonda;
+examinescha la disposiziun entaifer 5 dis dapi l'entrada da la dumonda;
 
 b)
 
 po prolungar en cas motivads la spedida per maximalmain 30 dis.
 
-3 Per la procedura pon vegnir applitgadas confurm al senn las disposiziuns dals artitgels 61 fin 63 da la lescha
+3
 
-introductiva tar il cudesch civil svizzer 4 . Il presidi da la dretgira districtuala decida definitivamain.
+4 Per la procedura pon vegnir applitgadas confurm al senn las disposiziuns dals artitgels 61 fin 63 da la lescha
+
+introductiva tar il cudesch civil svizzer 5 . Il recurs sa drizza tenor l'artitgel 12 da la lescha introductiva.
 Art.
 
 17
@@ -442,6 +444,7 @@ Art.
 Metter pe en bains immobigliars
 
 Sch'igl è necessari per ademplir l'incumbensa da polizia dastga la polizia metter pe en bains immobigliars.
+
 Art.
 
 20
@@ -558,8 +561,8 @@ la polizia chantunala u cunter terzas persunas;
 b)
 
 per fermar persunas che han commess in grev crim u in grev delict u che vegnan suspectadas fermamain d'avair
-commess quai e ch'emprovan da mitschar da l'arrestaziun u da la privaziun da la libertad;
 
+commess quai e ch'emprovan da mitschar da l'arrestaziun u da la privaziun da la libertad;
 c)
 
 sche infurmaziuns u constataziuns motiveschan la tschertezza u il ferm suspect che persunas sajan in privel per il
@@ -572,7 +575,7 @@ per liberar ostagis;
 e)
 
 per evitar in crim grev u in delict grev vi d'implants, il qual smanatscha directamain ed il qual munta in privel spezial
-per la publicitad pervi da ses potenzial da donn.
+per la publicitad pervia da ses potenzial da donn.
 
 2 Sche las circumstanzas permettan quai, sto in cler avertiment preceder il diever da l'arma da fieu.
 
@@ -587,7 +590,7 @@ Infurmaziun
 1 La polizia chantunala infurmescha la publicitad davart eveniments ch'èn d'interess public, uschenavant che interess
 
 surordinads n'impedeschan betg quai.
-2 L'infurmaziun davart proceduras penalas sa drizza tenor la lescha davart la procedura penala 5 e tenor la legislaziun
+2 L'infurmaziun davart proceduras penalas sa drizza tenor la lescha davart la procedura penala 6 e tenor la legislaziun
 
 da la confederaziun.
 VI.
@@ -611,7 +614,7 @@ Art.
 
 Datas davart persunas ch'èn prontas d'utilisar violenza
 
-1 La polizia chantunala è autorisada d'elavurar datas davart persunas ch'èn prontas d'utilisar violenza e da transmetter
+1 La polizia chantunala è autorisada d'elavurar datas davart persunas ch'èn prontas d'utilisar violenza e da trametter
 
 quellas datas a posts periclitads ed a persunas periclitadas.
 2 Autoritads, uffizis e persunas singulas han il dretg da communitgar e da dar infurmaziuns a la polizia chantunala davart
@@ -623,8 +626,8 @@ Art.
 
 Transmissiun da datas
 
-La polizia chantunala po transmetter datas da persunas a terzas persunas, uschenavant che quai è previs tenor la
-lescha u indispensabel per:
+La polizia chantunala po trametter datas da persunas a terzas persunas, uschenavant che quai è previs tenor la lescha u
+indispensabel per:
 a)
 
 ademplir las incumbensas da polizia u
@@ -662,9 +665,10 @@ Art.
 
 Dretg da persunal
 
-1 Uschenavant che questa lescha e las disposiziuns executivas respectivas 6 na cuntegnan naginas disposiziuns
+1 Uschenavant che questa lescha e las disposiziuns executivas respectivas 7 na cuntegnan naginas disposiziuns
 
 spezialas, vala per las polizistas e per ils polizists il dretg chantunal da persunal.
+
 2 Per polizistas e per polizists exista in'obligaziun da domicil e da translocaziun. La regenza regla ils detagls e las
 
 excepziuns.
@@ -741,7 +745,7 @@ Midada dal dretg vertent
 Las leschas qua sutvart vegnan midadas sco suonda:
 1.
 
-Lescha da vischnancas dal chantun Grischun dals 28 d'avrigl 1974 7
+Lescha da vischnancas dal chantun Grischun dals 28 d'avrigl 1974 8
 Art. 4 lit. f
 la polizia communala, sco il quità per la quietezza, la segirezza e l'urden; la polizia sanitara; la polizia stradala, da
 construcziun e da fieu; la polizia da mastergn e d'economia;
@@ -755,14 +759,14 @@ quint cun in'acziun da la polizia.
 Art. 101 al. 2
 2 En spezial pon ils organs da la polizia chantunala vegnir mess a disposiziun a las vischnancas.
 
+Lescha davart la procedura penala (PP) dals 8 da zercladur 1958 9
+
 2.
 
-Lescha davart la procedura penala (PP) dals 8 da zercladur 1958 8
-
 Art. 69 al. 1
-1 Per las persunas che lavuran en la procedura penala exista in'obligaziun da denunzia per tut ils acts chastiabels,
+1 Per las persunas che lavuran en la procedura penala exista in'obligaziun da denunzia per tut ils acts chastiabels, dals
 
-dals quals ellas survegnan enconuschientscha en lur posiziun uffiziala, per ulteriuras autoritads e per ulteriurs
+quals ellas survegnan enconuschientscha en lur posiziun uffiziala, per ulteriuras autoritads e per ulteriurs
 collavuraturs dal chantun, uschenavant che quella è prescritta en auters relaschs. L'obligaziun da denunzia croda
 dentant per persunas che pon sa referir tenor l'artitgel 90 al dretg da refusar da dar perditga.
 Art. 71 al. 2 e 3
@@ -776,17 +780,17 @@ Art.
 
 38
 
-Disposiziun transitoria
+Disposiziun transitorica
 
-Aifer dus onn dapi l'entrada en vigur da questa lescha ston las vischnancas adattar lur disposiziuns existentas davart las
-incumbensas, la scolaziun e l'equipament da la polizia communala.
+Entaifer dus onns dapi l'entrada en vigur da questa lescha ston las vischnancas adattar lur disposiziuns existentas
+davart las incumbensas, la scolaziun e l'equipament da la polizia communala.
 Art.
 
 39
 
 Disposiziuns executivas
 
-La regenza relascha las disposiziuns executivas 9 necessarias.
+La regenza relascha las disposiziuns executivas 10 necessarias.
 Art.
 
 40
@@ -794,7 +798,7 @@ Art.
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur 10 da questa lescha.
+2 La regenza fixescha il termin da l'entrada en vigur 11 da questa lescha.
 
 annotaziun finala
 1
@@ -811,29 +815,34 @@ DG 350.000
 
 4
 
-DG 210.100
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3319; entrà en vigur il
+1. da schaner 2007
 
 5
 
-DG 350.000
+DG 210.100
 
 6
 
-DG 613.100
+DG 350.000
 
 7
 
-DG 175.050
+DG 613.100
 
 8
 
-DG 350.000
+DG 175.050
 
 9
 
-DG 613.100
+DG 350.000
 
 10
+
+DG 613.100
+
+11
 
 il termin da referendum è scadì ils 26 da schaner 2005 senza ch'el saja vegnì duvrà; messa en vigur cun CR dals 21 da
 zercladur 2005 per il 1. da fanadur 2005
