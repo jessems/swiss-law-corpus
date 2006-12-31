@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "531.11"
 title: "Vollziehungsverordnung zu den Vorschriften über den Zivilschutz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/112366/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/112370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20834"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Fassung gemäss Änderung vom 15. Jan. 2002 (GS 27, 335); in Kraft am 1. Jan. 20
 2)
 
 1
-1. 1. 2003 - 21
+2. A. – 1. 1. 2007 – 0
 
 531.11
 § 31)
@@ -87,16 +87,17 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2
 
 531.11
-f) ordnet die Ersatzvornahme im Sinne von Artikel 11 des Bundesgesetzes
-über die baulichen Massnahmen im Zivilschutz an;
+f) ordnet die Ersatzvornahme im Sinne von Art. 11 des Bundesgesetzes über
+die baulichen Massnahmen im Zivilschutz an;
 g) verzeigt Schutzdienstpflichtige bei Widerhandlungen gegen das Gesetz
 und ordnet den Ausschluss von der Schutzdienstleistung an.
-§8
-c) Kantonales Amt für Zivilschutz
+§ 81)
+Amt für Zivilschutz und Militär
 1
-Das kantonale Amt für Zivilschutz hat die beiden Bundesgesetze zu vollziehen, soweit diese Verordnung keine andere Instanz als zuständig bezeichnet.
+Das Amt für Zivilschutz und Militär vollzieht das Bundesrecht, soweit
+das kantonale Gesetz und diese Verordnung nicht anderes bestimmen.
 2
-Das Amt für Zivilschutz1)
+Es
 a) informiert die Bevölkerung über den Zivilschutz und die baulichen Massnahmen im Zivilschutz;
 b) führt Instruktionskurse durch;
 c) bildet Instruktorinnen und Instruktoren aus;
@@ -108,7 +109,7 @@ g) kontrolliert den Unterhalt der gemeindlichen Anlagen sowie die Lagerung
 und die Wartung des in den Gemeinden eingelagerten Zivilschutzmaterials;
 h) organisiert den Zivilschutz und führt die Zivilschutzstelle für Gemeinden,
 welche die Aufgaben dem Kanton übertragen haben;
-i) genehmigt Zivilschutzplanungen.
+i) genehmigt Zivilschutzplanungen;
 k) erlässt nach dem Übertritt der Gemeinden die Einteilungsverfügungen.
 3–4
 … 2)
@@ -120,7 +121,7 @@ a) der Stabschef oder die Stabschefin des kantonalen Führungsstabes für die
 gesamte Zivilschutzorganisation;
 b) der Leiter oder die Leiterin des Katastrophenstabes für Spontanhilfe für
 die gesamte Task Force und die Kader der Betreuungskompanien;
-Fassung gemäss Änderung vom 15. Jan. 2002 (G 27, 335); in Kraft am 1. Jan. 2002.
+Fassung gemäss Änderung vom 26. Sept. 2006 (G 288, 793); in Kraft am 1. Jan. 2007.
 Aufgehoben durch Änderung vom 15. Jan. 2002.
 3)
 Fassung gemäss Änderung vom 19. Nov. 2002 (GS 27, 559); in Kraft am 1. Jan. 2003.
@@ -128,7 +129,7 @@ Fassung gemäss Änderung vom 19. Nov. 2002 (GS 27, 559); in Kraft am 1. Jan. 20
 2)
 
 3
-1. 1. 2003 - 21
+2. A. – 1. 1. 2007 – 0
 
 531.11
 c) der Einsatzleiter oder die Einsatzleiterin der Zuger Polizei für die Sicherheitskompanie;
@@ -140,8 +141,8 @@ Kantons für die gesamte Task Force.
 2
 Übersteigt die Dienstdauer die mögliche Einsatzzeit gemäss Abs. 1, bietet die Sicherheitsdirektion die Zivilschutzformationen auf.
 3
-Aufgebote durch die Einsatzleitzentrale der Zuger Polizei gemäss Abs.
-1 Bst. a) bis d) erfolgen in Absprache mit dem Kommando der Zivilschutzorganisation des Kantons.
+Aufgebote durch die Einsatzleitzentrale der Zuger Polizei gemäss Abs.1
+Bst. a bis d erfolgen in Absprache mit dem Kommando der Zivilschutzorganisation des Kantons.
 
 B. Gemeinden
 § 91)
@@ -156,7 +157,8 @@ Die Zivilschutzstelle
 a) teilt die Schutzdienstpflichtigen nach den Weisungen der Kommandantin
 oder des Kommandanten der Zivilschutzorganisation ein;
 b) führt die Kontrolle über die Zivilschutzpflichtigen und das Material;
-c) organisiert die vom Bund oder Kanton den Gemeinden übertragenen Kurse, Übungen und Rapporte;
+c) organisiert die vom Bund oder Kanton den Gemeinden übertragenen
+Kurse, Übungen und Rapporte;
 d) überwacht Massnahmen in den Betrieben, die von der Hauseigentümerschaft oder von Einzelpersonen durchgeführt werden;
 e) ordnet Massnahmen an, die sich aus der Überwachung der öffentlichen
 und privaten Schutzräume durch die Zivilschutzorganisationen ergeben.
@@ -197,4 +199,4 @@ GS 18, 73
 GS 18, 77
 
 5
-1. 1. 2003 - 21
+2. A. – 1. 1. 2007 – 0
