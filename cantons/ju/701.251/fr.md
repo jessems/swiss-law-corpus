@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.251"
 title: "Ordonnance concernant la réclame extérieure et sur la voie publique"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/47224/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8873"
 format: "pdf"
 ---
@@ -94,9 +94,8 @@ dispositif, toute annonce visible ou audible en plein air, servant sous
 quelque forme que ce soit à la publicité ou à la propagande par l'écrit, la
 forme, la couleur, le son, la lumière, l'image ou par d'autres moyens
 encore.
-2
+2 Sont également considérés comme réclames tous dispositifs dépourvus
 
-Sont également considérés comme réclames tous dispositifs dépourvus
 d'allusions directes tels que drapeaux et fanions servant à la publicité,
 représentations figuratives, entourages lumineux, illuminations, etc.,
 lorsqu'ils attirent sur eux l'attention des usagers de la route ou sont de
@@ -163,24 +162,22 @@ lumineuses
 
 Art. 11 1 On entend par réclames lumineuses, les réclames éclairantes
 et les réclames éclairées.
-2
+2 Les réclames éclairantes disposent de leur propre source de lumière et
 
-Les réclames éclairantes disposent de leur propre source de lumière et
 émettent directement cette dernière.
-3
+3 Les réclames éclairées sont pourvues d'un dispositif d'éclairage installé
 
-Les réclames éclairées sont pourvues d'un dispositif d'éclairage installé
 en dehors d'elles.
-4
-
-Demeure réservé, en ce qui concerne les réclames lumineuses, un
-appendice technique que pourrait élaborer la Commission fédérale pour
-l'éclairage.
 
 3
 
 701.251
 
+4
+
+Demeure réservé, en ce qui concerne les réclames lumineuses, un
+appendice technique que pourrait élaborer la Commission fédérale pour
+l'éclairage.
 Réclames de
 toiture
 
@@ -228,14 +225,17 @@ semi-autoroutes
 Art. 18 1 Sont réputées autoroutes et semi-autoroutes les routes
 réservées à la circulation des véhicules à moteur et marquées par les
 signaux 301 (autoroute) ou 303 (semi-autoroute).
-2
+2 Les voies d'accès et de sortie font partie intégrante des autoroutes et
 
-Les voies d'accès et de sortie font partie intégrante des autoroutes et
 semi-autoroutes.
 Chaussée
 
 Art. 19 La chaussée est la partie de la route servant à la circulation des
 véhicules.
+
+4
+
+701.251
 
 Rayon
 
@@ -245,10 +245,6 @@ C'est également le cas pour les réclames sises à plus grande distance
 lorsque par leur grandeur, leur présentation, leur intensité lumineuse,
 etc., elles exercent leur effet de loin sur les usagers de la route.
 
-4
-
-701.251
-
 Entreprises
 touristiques
 
@@ -256,7 +252,7 @@ Art. 21 On entend par entreprises touristiques au sens de la présente
 ordonnance les garages et stations distributrices d'essence, de même
 que les auberges et établissements analogues mentionnés à l'article 3,
 chiffres 1 à 3, 7 et 8, de la loi sur les auberges et établissements
-analogues ainsi que sur le commerce des boissons alcooliques13), en
+analogues ainsi que sur le commerce des boissons alcooliques 13), en
 particulier les hôtels et les motels.
 SECTION 3 : Dispositions générales
 
@@ -276,7 +272,7 @@ la sécurité du trafic et ne soient pas contraires aux dispositions des
 articles 24, alinéa 1, et 25;
 b) les réclames propres non éclairées apposées a la façade sous forme
 de lettres séparées d'une hauteur ne dépassant pas 50 cm, ainsi que
-les panneaux et plaques d'une surface ne dépassant pas 0,50 m2;
+les panneaux et plaques d'une surface ne dépassant pas 0,50 m 2;
 c) par entreprise, un panneau non éclairé conforme a l'article 37,
 lettre b, indiquant les marchandises offertes;
 d) l'apposition, aux panneaux d'affichage, d'affiches admises par
@@ -298,6 +294,10 @@ naturels :
 a) les réclames qui, par leurs dimensions, leur réalisation, leur couleur,
 leur effet et leur fréquence, ne cadrent pas du tout avec le milieu où
 elles sont placées;
+
+5
+
+701.251
 b) celles qui modifient le caractère particulier d'un bien-fonds ou de ses
 alentours, ou deviennent un élément dominant du site naturel ou local
 où elles sont placées ou d'une partie de ce site;
@@ -305,20 +305,13 @@ c) celles qui ne s'intègrent pas dans le tableau d'ensemble des vieux
 quartiers, des bâtiments d'importance historique ou artistique, des
 points de vue, de la région d'un col, ainsi que des rives de lacs ou de
 rivières.
+2 Sont en outre interdites :
 
-5
-
-701.251
-
-2
-
-Sont en outre interdites :
-
-d) les réclames apposées aux ponts, candélabres, cheminées élevées,
+a) les réclames apposées aux ponts, candélabres, cheminées élevées,
 mâts, passages supérieurs, parcs et places de verdure;
-e) les réclames de tiers, pour autant qu'elles ne soient pas spécialement
+b) les réclames de tiers, pour autant qu'elles ne soient pas spécialement
 autorisées par la présente ordonnance;
-f) les panneaux d'affichage à l'extérieur des localités.
+c) les panneaux d'affichage à l'extérieur des localités.
 2. Dans l'intérêt
 du public
 
@@ -335,7 +328,7 @@ a) les réclames qui sont combinées avec des signaux ou placées à
 proximité de ceux-ci. Font exception les réclames fixées au montant
 des indicateurs lumineux de direction, pourvu qu'elles soient
 nettement distinctes de l'indicateur lui-même, qu'elles servent
-uniquement des fins touristiques et qu'elles mesurent 0,70 m2 au
+uniquement des fins touristiques et qu'elles mesurent 0,70 m 2 au
 plus; sur les routes de cols, les réclames placées en dessous du
 panneau d'indication "Téléphone" font également exception si leur
 surface ne mesure pas plus d'un tiers de celle du signal;
@@ -358,6 +351,10 @@ h) celles qui servent par leur répétition à indiquer le chemin jusqu'à un
 but déterminé (réclames en chaîne);
 i) celles qui agissent par des moyens acoustiques (haut-parleur,
 musique, jeu de cloches, etc.);
+
+6
+
+701.251
 j) celles qui sont distribuées du haut de véhicules en stationnement ou
 en marche ou à des véhicules se trouvant dans la circulation;
 k) celles qui sont jetées d'en l'air, ainsi que les réclames organisées
@@ -365,20 +362,13 @@ dans l'espace aérien au moyen d'avions, de ballons, de cerfs-volants,
 inscriptions fumigènes, etc., lorsque le vol sert principalement à des
 fins de propagande. Demeurent réservées les autorisations
 accordées dans des cas d'exception par l'Office fédéral de l'air.
+2 Sont en outre interdits :
 
-6
-
-701.251
-
-2
-
-Sont en outre interdits :
-
-l) les indicateurs de direction (art. 36, al. 2, de l’ordonnance sur la
+a) les indicateurs de direction (art. 36, al. 2, de l’ordonnance sur la
 signalisation routière);
-m) les réclames apposées à proximité des tournants, sommets de côtes,
+b) les réclames apposées à proximité des tournants, sommets de côtes,
 passages étroits, intersections ou passages à niveau;
-n) celles qui sont apposées à des véhicules en stationnement dans
+c) celles qui sont apposées à des véhicules en stationnement dans
 l'espace réservé au trafic, pour autant qu'il ne s'agit pas de réclames
 autorisées en vertu de l'ordonnance fédérale sur la construction et
 l'équipement des véhicules routiers.
@@ -397,14 +387,12 @@ Art. 28 1 Le bord inférieur des réclames placées perpendiculairement
 aux façades doit se trouver à 2,50 m au moins au-dessus du trottoir. S'il
 n'existe pas de trottoir devant le bâtiment en question, la hauteur
 minimale se mesure à partir du milieu de la route.
-2
+2 Cette hauteur minimale s'applique également aux réclames établies à
 
-Cette hauteur minimale s'applique également aux réclames établies à
 plat sur la façade, pour autant que cette dernière se dresse
 perpendiculairement à la route.
-3
+3 Pour les réclames apposées à l'intérieur d'arcades, de même que pour
 
-Pour les réclames apposées à l'intérieur d'arcades, de même que pour
 celles qui se trouvent à la partie inférieure d'avant-toits, la commune peut
 fixer des distances minimales spéciales.
 Ecart
@@ -413,14 +401,18 @@ Art. 29 1 L'écart, par rapport au bâtiment, de réclames placées
 perpendiculairement à ce dernier ne peut, dans la zone des réclames,
 comporter plus de 1,60 m et dans les autres zones plus de 1,25 m, à
 mesurer à partir de l'alignement.
-2
+2 La distance horizontale entre de telles installations doit être de 2,50 m
 
-La distance horizontale entre de telles installations doit être de 2,50 m
 au minimum.
 3
 
 Pour les bâtiments commerciaux à un étage et pour les avant-toits,
 l'écart maximum se règle selon les conditions locales.
+
+7
+
+701.251
+
 Dimensions de la
 réclame
 
@@ -428,10 +420,6 @@ Art. 30
 Les dimensions de la réclame doivent être en rapport
 convenable avec celles de la façade ou de la construction, de même
 qu'avec leur architecture.
-
-7
-
-701.251
 
 Centres
 d'achats,
@@ -453,13 +441,13 @@ localité
 Art. 32 1 Peuvent être admises, à l'intérieur des localités, les propres
 réclames suivantes :
 a) parallèlement à la façade :
-− une réclame non éclairée ou une réclame lumineuse par entreprise et
+ une réclame non éclairée ou une réclame lumineuse par entreprise et
 par façade,
-− la répétition de réclames non éclairées dans des cas spéciaux, de
+ la répétition de réclames non éclairées dans des cas spéciaux, de
 réclames lumineuses si les dimensions du bâtiment le justifient;
 b) perpendiculairement à la façade :
-− une réclame non éclairée ou une réclame lumineuse par entreprise,
-− plusieurs réclames placées perpendiculairement sous les arcades ou
+ une réclame non éclairée ou une réclame lumineuse par entreprise,
+ plusieurs réclames placées perpendiculairement sous les arcades ou
 sous les avant-toits, à condition qu'elles ne dépassent pas l'alignement
 du bâtiment ou la partie la plus avancée de l'avant-toit.
 2
@@ -480,6 +468,11 @@ industrielles désignées par les communes et dans les zones de réclames
 spécialement délimitées. L'autorisation d'apposer une réclame de toiture
 n'exclut pas qu'on place, en plus, des propres réclames sur le bâtiment
 en question.
+
+8
+
+701.251
+
 Propres
 réclames hors de
 la localité
@@ -487,21 +480,16 @@ la localité
 Art. 33 1 Peuvent être autorisées hors des localités les propres réclames
 suivantes :
 a) parallèlement à la façade :
-− une réclame non éclairée ou une réclame lumineuse par entreprise,
+ une réclame non éclairée ou une réclame lumineuse par entreprise,
 même s'il se trouve plusieurs entreprises dans le bâtiment,
-
-8
-
-701.251
-
-− plusieurs réclames non éclairées ou plusieurs réclames lumineuses par
+ plusieurs réclames non éclairées ou plusieurs réclames lumineuses par
 entreprise sur diverses façades, pour autant que chacune d'elles ne soit
 visible que d'une direction de marche;
 b) perpendiculairement à la façade :
-− une réclame non éclairée ou une réclame lumineuse d'une surface de
+ une réclame non éclairée ou une réclame lumineuse d'une surface de
 1,50 m2 par entreprise;
 c) réclames de toiture
-− une réclame non éclairée ou une réclame lumineuse par entreprise
+ une réclame non éclairée ou une réclame lumineuse par entreprise
 dans la zone industrielle spécialement délimitée.
 2
 
@@ -516,13 +504,11 @@ Art. 34 1 Dans le voisinage des autoroutes ou semi autoroutes ne sont
 admises que de simples désignations d'entreprises (nom, branche) qui
 n'attirent spécialement le regard ni par leurs dimensions, ni par leur
 conformation.
-2
+2 De chaque direction de marche ne doit être visible qu'une seule raison
 
-De chaque direction de marche ne doit être visible qu'une seule raison
 sociale par entreprise.
-3
+3 Les réclames apposées perpendiculairement à la façade ne sont pas
 
-Les réclames apposées perpendiculairement à la façade ne sont pas
 admises.
 Réclames de
 marchandises à
@@ -532,27 +518,25 @@ localités
 Art. 35 1 Peuvent être autorisées à l'intérieur des localités les réclames
 suivantes de marchandises :
 a) parallèlement à la façade :
-− une réclame lumineuse ou une réclame non éclairée par entreprise,
-− des écriteaux non éclairés appliqués à la façade principale de
+ une réclame lumineuse ou une réclame non éclairée par entreprise,
+ des écriteaux non éclairés appliqués à la façade principale de
 l'entreprise, qui touchent à la surface des devantures et l'agrandissent
 de 60 cm au plus, ainsi que des réclames sous forme de volants de 35
 cm de hauteur au plus, fixés aux stores;
 b) perpendiculairement à la façade :
-− une réclame non lumineuse ou une réclame lumineuse par entreprise,
+ une réclame non lumineuse ou une réclame lumineuse par entreprise,
 placée perpendiculairement à la façade, pour autant qu'il ne s'y trouve
 pas déjà une propre réclame apposée de la même manière,
-− des réclames établies perpendiculairement sous les arcades ou sous
-les avant-toits, pour autant qu'elles n'avancent pas au-delà de la ligne
-du bâtiment ou du bord extrême de l'avant-toit.
-2
-
-Il est possible de combiner les textes de la propre réclame avec ceux
-de la réclame de marchandises,
 
 9
 
 701.251
+ des réclames établies perpendiculairement sous les arcades ou sous
+les avant-toits, pour autant qu'elles n'avancent pas au-delà de la ligne
+du bâtiment ou du bord extrême de l'avant-toit.
+2 Il est possible de combiner les textes de la propre réclame avec ceux
 
+de la réclame de marchandises,
 3
 
 Les dispositions suivantes s'appliquent aux réclames isolées et aux
@@ -599,20 +583,19 @@ Les organisateurs de manifestations temporaires sont tenus d'enlever
 sans délai, dès la fin de la manifestation, les moyens de propagande
 utilisés. Les réclames non enlevées seront éloignées par les soins
 des autorités aux frais des organisateurs.
-b) Les panneaux, etc., pour offres spéciales de vente peuvent être
-placés parallèlement à l'entreprise, à une distance de 50 cm au plus
-de la façade. Leur surface ne doit pas dépasser 1,20 m2. La limitation
-de leur nombre se règle d'après les conditions locales. Ces
-panneaux, etc., ne doivent en aucune manière gêner le passage des
-piétons.
 
 10
 
 701.251
-
+b) Les panneaux, etc., pour offres spéciales de vente peuvent être
+placés parallèlement à l'entreprise, à une distance de 50 cm au plus
+de la façade. Leur surface ne doit pas dépasser 1,20 m 2. La limitation
+de leur nombre se règle d'après les conditions locales. Ces
+panneaux, etc., ne doivent en aucune manière gêner le passage des
+piétons.
 c) Pour la location et la vente d'immeubles ou de parties de ceux-ci, il
 peut être placé, pendant douze mois au maximum, un panneau par
-bâtiment dont la surface n'excédera pas 1,50 m2. Celui-ci sera, en
+bâtiment dont la surface n'excédera pas 1,50 m 2. Celui-ci sera, en
 règle générale, apposé à plat contre la façade, à la hauteur du rezde-chaussée du bâtiment concerné.
 Réclames de
 construction à
@@ -624,9 +607,8 @@ Art. 38 1 A l'intérieur des localités, les réclames de construction peuvent
 route principale, sous forme de panneaux non éclairés, collectifs ou
 individuels. Leur nombre et leurs dimensions se règlent d'après les
 conditions locales.
-2
+2 Les réclames en faveur de marchandises, marques, etc., ainsi qu'en
 
-Les réclames en faveur de marchandises, marques, etc., ainsi qu'en
 faveur d'entreprises ne participant pas à la construction, ne sont admises
 qu'aux installations d'affichage autorisées sur les clôtures de chantiers.
 Elles ne peuvent pas dépasser la hauteur de la paroi de la construction.
@@ -638,10 +620,9 @@ localités
 Art. 39 1 A l'extérieur des localités, une réclame de construction peut
 être autorisée sous forme d'un panneau isolé placé sur le chantier de
 construction ou de transformation; il doit être établi parallèlement à la
-route et sa surface ne doit pas dépasser 6 m2.
-2
+route et sa surface ne doit pas dépasser 6 m 2.
+2 En revanche, les panneaux de réclame d'entreprises particulières ou de
 
-En revanche, les panneaux de réclame d'entreprises particulières ou de
 produits ne sont pas autorisés.
 Places des
 panneaux
@@ -650,9 +631,8 @@ d'affichage
 Art. 40 1 L'apposition de panneaux d'affichage n'est autorisée qu'aux
 endroits prévus à cet effet par les communes avec la permission du
 Service des ponts et chaussées.
-2
+2 A l'intérieur des localités, il peut être autorisé des panneaux d'affichage
 
-A l'intérieur des localités, il peut être autorisé des panneaux d'affichage
 lumineux ou non éclairés, isolés ou fixés à des bâtiments. Ces panneaux
 doivent, en règle générale, être placés parallèlement aux routes. Pour
 fixer les dimensions d'un panneau, on tiendra compte des conditions
@@ -668,38 +648,39 @@ façades et objets analogues est interdite
 
 701.251
 
-SECTION 5 : Dispositions concernant les
+SECTION 5 : Dispositions concernant
 distributrices d'essence
 Garages et
 stations
 distributrices
 d'essence
 
+les
+
 garages
 
-et stations
+et
+
+stations
 
 Art. 42 1 La réglementation ci-après s'applique à toutes les réclames
 apposées aux garages, stations distributrices d'essence et aux
 installations de réparation, kiosques, etc. Sont exceptées les stations
 distributrices d'essence établies le long des autoroutes et semiautoroutes soumises à la législation spéciale de la Confédération.
-2
+2 Les propres réclames sont autorisées en vertu de l'article 32, alinéa 1,
 
-Les propres réclames sont autorisées en vertu de l'article 32, alinéa 1,
 lettre a.
-3
+3 Aux garages et stations distributrices d'essence ou sur leurs toitures
 
-Aux garages et stations distributrices d'essence ou sur leurs toitures
 peuvent être utilisées, à l'intention du trafic courant, les réclames
 suivantes, reconnaissables ou lisibles :
 a) deux insignes de marques, lumineuses ou non éclairées, d'une
 surface de 1,50 m2 chacune au plus;
 b) un panneau d'une surface de 0,40 m2, lumineux ou non éclairé,
 portant au choix les inscriptions "ouvert", "fermé", "automate",
-"indication de prix", etc.
-4
+"indication de prix", etc
+4 Des réclames supplémentaires telles que réclames non éclairées de
 
-Des réclames supplémentaires telles que réclames non éclairées de
 marchandises ou panneaux offrant d'autres services ne peuvent être
 placées que sur le terrain de la station distributrice ou du garage, même
 si elles n'accomplissent que des fonctions de propagande de brève
@@ -720,9 +701,8 @@ ordonnance. Cette délimitation concordera avec la répartition prévue
 dans le plan de zones. Ledit règlement sera soumis à l'approbation du
 Service des communes, qui consultera le Service de l'aménagement du
 territoire et le Service des ponts et chaussées.
-2
+2 La délimitation et la circonscription des autres zones sont réglées selon
 
-La délimitation et la circonscription des autres zones sont réglées selon
 le régime des constructions et des zones de la commune.
 
 12
@@ -737,9 +717,7 @@ protection spéciale au sens de l'alinéa 2 du fait de leur situation, de leur
 importance ou de leur nature. Une autorisation d'exception peut être
 accordée s'il se justifie d'apposer une réclame propre non éclairée ou un
 panneau d'orientation.
-2
-
-Les objets suivants jouissent d'une protection spéciale :
+2 Les objets suivants jouissent d'une protection spéciale :
 
 a) paysages, sites naturels, sites locaux, rues et agglomérations d'une
 beauté particulière ou d'importance scientifique;
@@ -760,9 +738,8 @@ caractère urbain où une série ininterrompue d'exploitations
 commerciales, de magasins, de vitrines, etc., offrent à l'observateur une
 telle accumulation de réclames qu'aucune d'entre elles, prise isolément,
 n'a plus un effet dominant.
-2
+2 Peuvent en particulier être l'objet d'une autorisation dans ces zones de
 
-Peuvent en particulier être l'objet d'une autorisation dans ces zones de
 réclames, pour autant qu'elles n'aient pas un effet préjudiciable quant
 aux zones voisines :
 a) les réclames de toitures;
@@ -772,23 +749,22 @@ d) les réclames par projection;
 e) les réclames qui exercent leur effet par le mouvement ou des jeux de
 lumière changeants, pour autant qu'elles n'incommodent pas les
 habitants du voisinage.
-3
+3 Les dispositions générales concernant l'éblouissement, la distance du
 
-Les dispositions générales concernant l'éblouissement, la distance du
 bord de la chaussée au bord extérieur des réclames et la hauteur du
 bord inférieur de ces dernières au-dessus du trottoir sont applicables
 aussi dans la zone de réclames.
+
+13
+
+701.251
+
 Zone d'habitation
 
 Art. 46 1 Dans les zones spécialement réservées aux habitations, il ne
 peut en principe être autorisé que des réclames propres non éclairées,
 en cas de circonstances spéciales des propres réclames lumineuses ou
 des réclames de marchandises non éclairées.
-
-13
-
-701.251
-
 2
 
 Les communes sont autorisées à fixer l'heure où les enseignes
@@ -822,9 +798,8 @@ spécialisés voulus.
 Les communes habilitées à délivrer des autorisations sont tenues
 d'adresser au Service des ponts et chaussées une copie de chaque
 autorisation délivrée.
-3
+3 La compétence de délivrer des autorisations peut être retirée en tout
 
-La compétence de délivrer des autorisations peut être retirée en tout
 temps si la commune n'observe pas les prescriptions de la
 réglementation cantonale ou communale ou n'offre pas toute garantie
 d'une pratique d'autorisation uniforme dans l'ensemble du canton.
@@ -834,19 +809,18 @@ Art. 50 1 La requête tendant à obtenir une autorisation doit être
 adressée, sur formule spéciale et avant que la réclame désirée soit
 établie et apposée, à l'office communal compétent du lieu envisagé pour
 la réclame requise.
-2
-
-Si le requérant n'est pas propriétaire de l'immeuble sur lequel la
-réclame doit être apposée, il joindra à sa requête le consentement écrit
-du propriétaire en question.
 
 14
 
 701.251
 
-3
+2
 
-A la requête sera jointe une esquisse graduée avec les indications de
+Si le requérant n'est pas propriétaire de l'immeuble sur lequel la
+réclame doit être apposée, il joindra à sa requête le consentement écrit
+du propriétaire en question.
+3 A la requête sera jointe une esquisse graduée avec les indications de
+
 détail concernant le genre, l'exécution, les dimensions, la couleur, le
 texte de la réclame projetée, ainsi que l'endroit où elle doit être apposée
 et un plan de situation au 1:1 000. En lieu et place de ce dernier, il peut
@@ -886,10 +860,7 @@ Art. 54 1 L'autorité compétente peut en tout temps retirer l'autorisation si
 les conditions exigées pour son octroi viennent à faire défaut ou si la
 réclame n'est pas entretenue conformément aux prescriptions de
 l'article 56.
-2
-
-Le retrait ne confère aucun droit à restitution des émoluments versés.
-
+2 Le retrait ne confère aucun droit à restitution des émoluments versés.
 3
 
 L'autorisation devient caduque si la réclame autorisée n'est pas
@@ -905,23 +876,16 @@ Art. 55 1 Pour l'octroi de l'autorisation, il est prélevé un émolument
 unique conformément à l'article 17 du décret fixant les émoluments de
 l'administration cantonale14). Le requérant supporte en outre les frais
 extraordinaires d'expertises.
-2
+2 Les communes sont en droit de percevoir un émolument convenable
 
-Les communes sont en droit de percevoir un émolument convenable
 pour l'examen préalable de la requête et pour l'autorisation si celle-ci est
 de leur compétence. Le tarif appliqué doit être soumis à l'approbation du
 Service des ponts et chaussées.
-3
+3 Demeure réservée une indemnité si la réclame emprunte la propriété
 
-Demeure réservée une indemnité si la réclame emprunte la propriété
 de l'Etat ou de la commune, y compris l'espace aérien.
-SECTION 10 : Réclames non autorisées,
+SECTION 10 : Réclames non autorisées, mal entretenues ou
 dangereuses
-
-mal entretenues
-
-ou
-
 Entretien
 
 Art. 56 La réclame doit être maintenue en bon état par le bénéficiaire de
@@ -970,9 +934,8 @@ chaussées.
 La procédure d'opposition est la condition préalable en vue d'une
 procédure de recours auprès de la Cour administrative conformément
 aux dispositions du Code de procédure administrative15).
-3
+3 Les décisions prises par les communes peuvent, dans les trente jours
 
-Les décisions prises par les communes peuvent, dans les trente jours
 dès leur notification, être portées devant le juge administratif par voie de
 recours conformément aux dispositions de la loi sur les communes16).
 SECTION 12 : Dispositions pénales
@@ -981,15 +944,15 @@ Infractions
 Art. 59 1 Sous réserve de prescriptions légales spéciales, l'inobservation
 des dispositions de la présente ordonnance, des décisions arrêtées sur
 la base de celle-ci ou encore des conditions et charges dont l'autorisation
-est assortie, sera punie des arrêts ou de l'amende.
+est assortie, sera punie de l'amende.18)
 
 Enlèvement de
 réclames
 illégales
 
-2
+2 Si une
 
-Si une réclame apposée illégalement ne peut pas faire l'objet d'une
+réclame apposée illégalement ne peut pas faire l'objet d'une
 autorisation en vertu de la présente ordonnance, le responsable sera
 invité à procéder à son enlèvement, sous commination de poursuites
 pénales. S'il ne donne pas suite à l'invitation, il sera dénoncé et la
@@ -1004,9 +967,8 @@ Art. 60 1 Les autorités de police locale contrôlent quelles réclames
 extérieures se trouvant sur leur territoire ont fait l'objet d'une autorisation.
 A cet effet, le Service des ponts et chaussées leur remet une liste des
 réclames autorisées.
-2
+2 Lesdites autorités dressent un état des réclames non consignées dans
 
-Lesdites autorités dressent un état des réclames non consignées dans
 la liste susmentionnée et remettent aux propriétaires d'entreprises ou de
 bâtiments concernés des formules de demande d'autorisation en leur
 fixant un délai précis pour déposer ces dernières au siège du service
@@ -1020,7 +982,7 @@ présente ordonnance.
 Entrée en
 vigueur
 
-Art. 61 Le Gouvernement fixe la date de l'entrée en vigueur17) de la
+Art. 61 Le Gouvernement fixe la date de l'entrée en vigueur 17) de la
 présente ordonnance.
 Delémont, le 6 décembre 1978
 
@@ -1033,37 +995,26 @@ Le secrétaire général : Joseph Boinay
 
 Ordonnance du 29 mars 1972 concernant la réclame extérieure et sur la voie
 publique (RSB 722.51)
-2)
-RS 741.01
-3)
-RS 725.11
-4)
-RS 741.21
-5)
-RS 210
-6)
-RS 311.0
-7)
-RSJU 211.1
-8)
-RSJU 722.11
-9)
-RSJU 701.1
-10)
-RSJU 701.11
-11)
-RSJU 311
-12)
-RSJU 741.41
-13)
-RSJU 935.11
-14)
-RSJU 176.21
-15)
-RSJU 175.1
-16)
-RSJU 190.11
-17) er
-1 janvier 1979
+2) RS 741.01
+3) RS 725.11
+4) RS 741.21
+5) RS 210
+6) RS 311.0
+7) RSJU 211.1
+8) RSJU 722.11
+9) RSJU 701.1
+10) RSJU 701.11
+11) RSJU 311
+12) Cette ordonnance a été remplacée par l'ordonnance fédérale du 19 juin 1995
+concernant les exigences techniques requises pour les véhicules routiers (OETV)
+(RS 741.41)
+13) RSJU 935.11
+14) RSJU 176.21
+15) RSJU 175.1
+16) RSJU 190.11
+17) 1er janvier 1979
+18) Nouvelle teneur selon le ch. Vlll de l'ordonnance du 6 mars 2007 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier
+2007
 
 18
