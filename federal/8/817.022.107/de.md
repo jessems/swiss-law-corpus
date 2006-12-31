@@ -4,19 +4,20 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Verordnung des EDI vom 23. November 2005 über Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.022.107
 Verordnung des EDI
-über Obst, Gemüse und daraus hergestellte Erzeugnisse
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+über Obst, Gemüse, Konfitüre und konfitüreähnliche
+Produkte1
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
-der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20051
+der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20052
 (LGV),
 verordnet:
 
@@ -65,6 +66,19 @@ Milchkonfitüre.
 
 der Ausgangserzeugnisse.
 
+AS 2005 6033
+1
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+2
+SR 817.02
+
+1
+
+817.022.107
+
+Lebensmittel und Gebrauchsgegenstände
+
 2. Kapitel: Obst
 Art. 2
 
@@ -74,16 +88,6 @@ Definition
 
 (Früchte) sind unverarbeitete Pflanzenerzeugnisse, die der menschlichen
 Ernährung dienen.
-
-AS 2005 6033
-1
-SR 817.02
-
-1
-
-817.022.107
-
-Lebensmittel und Gebrauchsgegenstände
 
 2 Es werden folgende Obstarten unterschieden:
 
@@ -146,6 +150,10 @@ Definition
 
 2
 
+Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte
+
+817.022.107
+
 a.
 
 Knollen- und Wurzelgemüse: Kartoffeln, Karotten, Knollensellerie, Randen,
@@ -155,10 +163,6 @@ b.
 
 Stengelgemüse: Stielmangold (Krautstiele), Rhabarber, Spargeln, Fenchel,
 Stangensellerie (Bleichsellerie) usw.;
-
-Obst, Gemüse und daraus hergestellte Erzeugnisse
-
-817.022.107
 
 c.
 
@@ -186,6 +190,10 @@ h.
 
 Küchenkräuter.
 
+3 Gemüse sind auch Algen (Grün-, Braun- und Rotalgen), welche üblicherweise wie
+
+Gemüse zubereitet oder als solche verzehrt werden, ausgenommen Mikroalgen wie
+Spirulina oder Chlorella.3
 Art. 6
 
 Anforderungen
@@ -214,11 +222,30 @@ sortenrein und möglichst frei von Erdbesatz sein.
 Beschweren von frischem Gemüse mit Wasser ist verboten. Nicht als
 Beschweren gilt das handelsübliche, ausschliesslich zur Frischhaltung erforderliche
 Befeuchten.
-Art. 7
+Art. 74
 
 Sachbezeichnung
 
-Auf den Gebinden und Packungen von Kartoffeln muss die Sorte angegeben werden.
+1 Auf den Gebinden und Packungen von Kartoffeln muss die Sorte angegeben wer-
+
+den.
+2 Auf den Packungen und Etiketten von Algen ist die Algenart anzugeben. Gibt es
+
+keine handelsübliche Bezeichnung oder ist sie nicht eindeutig, so muss die vollständige lateinische Bezeichnung des Algenstammes angegeben werden.
+
+3
+4
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+
+3
+
+817.022.107
+
+Lebensmittel und Gebrauchsgegenstände
 
 4. Kapitel: Obst- und Gemüsekonserven
 Art. 8
@@ -245,11 +272,6 @@ Tiefkühlung;
 b.
 
 Pasteurisation;
-3
-
-817.022.107
-
-Lebensmittel und Gebrauchsgegenstände
 
 c.
 
@@ -294,6 +316,12 @@ nicht übersteigen.
 salz oder Zuckerarten enthalten.
 4 Gedörrtem Gemüse darf Speisesalz zugegeben werden.
 
+4
+
+Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte
+
+817.022.107
+
 5. Kapitel:
 Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich,
 Bäckereimarmelade und Milchkonfitüre
@@ -318,13 +346,7 @@ Fruchtbestandteilen.
 5 Gelée einfach und Gelée extra sind hinreichend gelierte Mischungen von Zuckerar-
 
 ten sowie von Saft oder von wässrigen Auszügen aus einer oder mehreren Fruchtsorten.
-4
-
-Obst, Gemüse und daraus hergestellte Erzeugnisse
-
 Art. 12
-
-817.022.107
 
 Anforderungen
 
@@ -340,10 +362,8 @@ mindestens 350 g Pulpe oder Mark beziehungsweise Saft oder wässrige Auszüge
 verwendet werden.
 4 Abweichend von Absatz 3 gelten für:
 
-a.
-
-schwarze Johannisbeeren, Hagebutten und Quitten: 250 g;
-
+a.5 schwarze Johannisbeeren, rote Johannisbeeren, Vogelbeeren, Sanddorn,
+Hagebutten und Quitten: 250 g;
 b.
 
 Ingwer: 150 g;
@@ -361,10 +381,19 @@ Passionsfrüchte: 60 g.
 tens 450 g Pulpe beziehungsweise Saft oder wässrige Auszüge verwendet werden.
 6 Abweichend von Absatz 5 gelten für:
 
-a.
+5
 
-schwarze Johannisbeeren, Hagebutten und Quitten: 350 g;
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
 
+5
+
+817.022.107
+
+Lebensmittel und Gebrauchsgegenstände
+
+a.6 schwarze Johannisbeeren, rote Johannisbeeren, Vogelbeeren, Sanddorn,
+Hagebutten und Quitten: 350 g;
 b.
 
 Ingwer: 250 g;
@@ -377,9 +406,10 @@ d.
 
 Passionsfrüchte: 80 g.
 
-7 Hagebuttenkonfitüre extra kann ganz oder teilweise aus Hagebuttenmark herge-
+7 Hagenbuttenkonfitüre extra sowie kernlose Konfitüre extra von Himbeeren, Brom-
 
-stellt werden.
+beeren, schwarzen Johannisbeeren, Heidelbeeren und roten Johannisbeeren kann
+ganz oder teilweise aus nicht konzentriertem Fruchtmark hergestellt werden.7
 8 Bei der Berechnung der Mengen nach den Absätzen 3–6 wird bei Gelée einfach
 
 und Gelée extra das Gewicht des Wassers abgezogen, das für die Zubereitung der
@@ -396,13 +426,7 @@ Zuckerarten mit Pulpe, Mark, Saft, wässrigen Auszügen oder Schalen von Zitrusf
 2 Gelée-Marmelade ist Marmelade, bei der sämtliche unlöslichen Bestandteile mit
 
 Ausnahme allfälliger kleiner Anteile feingeschnittener Schale entfernt worden sind.
-
-5
-
-817.022.107
 Art. 14
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen
 
@@ -420,6 +444,20 @@ Anforderungen
 
 Für die Herstellung von 1000 g Maronencrème muss mindestens 380 g Mark der
 Edelkastanie verwendet werden.
+
+6
+7
+
+6
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+
+Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte
+
+817.022.107
 
 4. Abschnitt: Brotaufstrich, Bäckereimarmelade, Milchkonfitüre
 Art. 17
@@ -447,12 +485,6 @@ Milchkonfitüre (Confiture de lait) ist ein Erzeugnis mit karamelartigem Geschma
 das durch Eindicken von Milch und Zucker bis zu einer pastenartigen Konsistenz
 gewonnen wird.
 
-6
-
-Obst, Gemüse und daraus hergestellte Erzeugnisse
-
-817.022.107
-
 5. Abschnitt: Zulässige Zutaten
 Art. 20
 Folgende Zutaten sind erlaubt:
@@ -467,42 +499,44 @@ Artikeln 13 und 15:
 Kräuter, Gewürze,
 5. andere Zutaten, sofern sie den Geschmack beeinflussen;
 
-b.
-
-zu den Lebensmitteln nach Artikel 11 Absätze 2, 3 und 5 sowie nach Artikel 13: Erzeugnisse, die Pektin enthalten und aus getrockneten Rückständen
-ausgepresster Äpfel oder aus getrockneten Schalen von Zitrusfrüchten oder
-aus einer Mischung von beiden durch Behandlung mit verdünnter Säure und
-anschliessender teilweiser Neutralisierung mit Natrium- oder Kaliumsalzen
-gewonnen wurden;
-
+b.8 zu den Lebensmitteln nach den Artikeln 11, 13 und 15: flüssiges Pektin
+gemäss Artikel 1 Absatz 6 Buchstabe b der Zusatzstoffverordnung vom
+23. November 20059;
 c.
+
+8
+9
 
 zu den Lebensmitteln nach den Artikeln 11, 13 und 15: Vanille und Vanilleauszüge;
 
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+SR 817.022.31
+
+7
+
+817.022.107
 d.
+
+Lebensmittel und Gebrauchsgegenstände
 
 zu Konfitüre extra, Konfitüre einfach, Gelée extra und Gelée einfach, die aus
 Quitten hergestellt sind: Schalen von Zitrusfrüchten und Blätter von Pelargonium odoratissimum;
 
-e.
-
-zu aus anderen Früchten hergestellter Konfitüre extra und Konfitüre einfach:
-Zitrussaft;
-
-f.
-
-zu Konfitüre einfach und Gelée einfach, die aus Erdbeeren, Stachelbeeren,
-roten Johannisbeeren oder Pflaumen hergestellt sind: Randensaft;
-
-g.
-
-zu Konfitüre extra und Konfitüre einfach, die aus Hagebutten, Erdbeeren,
-Himbeeren, Stachelbeeren, roten Johannisbeeren oder Pflaumen hergestellt
-sind: Saft aus roten Früchten;
-
+e.10 zu Konfitüre extra, Konfitüre einfach, Gelée extra und Gelée einfach, die aus
+anderen Früchten hergestellt sind: Zitrussaft;
+f.11 zu Konfitüre einfach und Gelée einfach, die aus Erdbeeren, Himbeeren,
+Stachelbeeren, roten Johannisbeeren oder Pflaumen hergestellt sind: Randensaft;
+g.12 zu Konfitüre extra und Konfitüre einfach, die aus Hagebutten, Erdbeeren,
+Himbeeren, Stachelbeeren, roten Johannisbeeren, Rhabarber oder Pflaumen
+hergestellt sind: Saft aus roten Früchten;
 h.
 
-zu Konfitüre einfach: Fruchtsäfte.
+zu Konfitüre einfach: Fruchtsäfte;
+
+i.13
+
+zu Konfitüre extra, Konfitüre einfach, Gelée extra und Gelée einfach: Schalen von Zitrusfrüchten.
 
 6. Abschnitt:
 Behandlung und Aufbewahrung von Ausgangserzeugnissen
@@ -513,9 +547,6 @@ Fruchtpulpe, Fruchtmark, Zitrusschalen sowie wässrige Auszüge von
 Früchten, welche zur Herstellung der Lebensmittel nach den Artikeln 11, 13 und 15
 bestimmt sind, dürfen folgenden Behandlungen unterzogen werden, sofern sie sich
 technisch dafür eignen:
-7
-
-817.022.107
 a.
 
 einer Wärme- oder Kältebehandlung;
@@ -528,13 +559,35 @@ c.
 
 der Konzentrierung.
 
-Lebensmittel und Gebrauchsgegenstände
+2 Aprikosen und Pflaumen, die zur Herstellung von Konfitüre einfach bestimmt sind,
 
-2 Aprikosen, die zur Herstellung von Konfitüre einfach bestimmt sind, dürfen auch
-
-anderen Trocknungsverfahren als der Gefriertrocknung unterzogen werden.
+dürfen auch anderen Trocknungsverfahren als der Gefriertrocknung unterzogen
+werden.14
 3 Zitrusschalen dürfen in Salzlake aufbewahrt werden.
 4 Ingwer darf getrocknet oder in Sirup aufbewahrt werden.
+
+10
+11
+12
+13
+14
+
+8
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+
+Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte
+
+817.022.107
 
 7. Abschnitt: Kennzeichnung
 Art. 22
@@ -545,7 +598,7 @@ Buchstaben a Ziffern 4–5, c, d oder e in einer Menge zugegeben, dass der
 Geschmack beeinflusst wird, so ist in der Sachbezeichnung auf diese Zutaten hinzuweisen.
 2 Zusätzlich zu den Angaben nach Artikel 2 der Verordnung des EDI vom 23. No-
 
-vember 20052 über die Kennzeichnung und Anpreisung von Lebensmitteln sind
+vember 200515 über die Kennzeichnung und Anpreisung von Lebensmitteln sind
 anzugeben:
 a.
 
@@ -575,28 +628,32 @@ kann auf diese Angabe verzichtet werden.
 
 a.
 
-2
-
-8
-
 Aprikosen, die in Konfitüre einfach verwendet werden und andern Trocknungsverfahren als der Gefriertrocknung unterzogen worden sind: als
 «getrocknete Aprikosen»;
-SR 817.022.21
-
-Obst, Gemüse und daraus hergestellte Erzeugnisse
 
 b.
-
-817.022.107
 
 Randensaft, der Gelée einfach oder Konfitüre einfach aus Erdbeeren, Himbeeren, Stachelbeeren, roten Johannisbeeren oder Pflaumen zugegeben wird:
 als «Randensaft zur Verstärkung der Farbe» oder mit einer ähnlichen
 Bezeichnung.
 
-4 Bei Erzeugnissen, die aus drei oder mehr Früchten hergestellt werden, kann das
+4 Die Sachbezeichnung ist mit der Angabe der verwendeten Früchte in absteigender
 
-Verzeichnis der Zutaten ersetzt werden durch die Angabe «Mehrfrucht», die Angabe
-der Zahl der verwendeten Früchte oder den Hinweis «Früchte».
+Reihenfolge des Gewichtsanteils der verwendeten Ausgangsstoffe zu ergänzen. Die
+Angabe der verwendeten Früchte kann bei aus drei oder mehr Früchten hergestellten
+
+15
+
+SR 817.022.21
+
+9
+
+817.022.107
+
+Lebensmittel und Gebrauchsgegenstände
+
+Erzeugnissen durch den Hinweis «Mehrfrucht», eine ähnliche Angabe oder die
+Angabe der Zahl der verwendeten Früchte ersetzt werden.16
 5 Ganz oder teilweise aus getrockneten Früchten hergestellte Konfitüren müssen
 
 entsprechend bezeichnet werden.
@@ -605,10 +662,15 @@ entsprechend bezeichnet werden.
 Art. 23
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-9
+Schlussbestimmung der Änderungen vom 15. Nov. 200617
+Die von den Änderungen nach Ziffer I betroffenen Lebensmittel dürfen noch bis
+zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-817.022.107
+16
+17
 
 10
 
-Lebensmittel und Gebrauchsgegenstände
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4945).
+AS 2006 4945

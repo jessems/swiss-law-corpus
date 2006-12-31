@@ -4,21 +4,22 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Ordinanza del DFI del 23 novembre 2005 sulla frutta, la verdura, le confetture e i prodotti simili alle confetture"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza del DFI
-sulla frutta, la verdura e i loro derivati
+sulla frutta, la verdura, le confetture
+e i prodotti simili alle confetture1
 
 817.022.107
 
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 12 dicembre 2006)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
-del 23 novembre 20051 sulle derrate alimentari e gli oggetti d’uso (ODerr),
+del 23 novembre 20052 sulle derrate alimentari e gli oggetti d’uso (ODerr),
 ordina:
 
 Capitolo 1: Oggetto e campo d’applicazione
@@ -74,14 +75,11 @@ Definizione
 1 Per frutta (frutti) si intendono i prodotti vegetali, non elaborati, destinati all’ali-
 
 mentazione umana.
-2 Si distinguono le seguenti specie di frutta:
-
-a.
-
-frutta a granelli: mele, pere, cotogne, ecc.;
-
 RU 2005 6033
 1
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+2
 RS 817.02
 
 1
@@ -89,6 +87,12 @@ RS 817.02
 817.022.107
 
 Derrate alimentari e oggetti d'uso
+
+2 Si distinguono le seguenti specie di frutta:
+
+a.
+
+frutta a granelli: mele, pere, cotogne, ecc.;
 
 b.
 
@@ -159,6 +163,10 @@ c.
 verdura a foglia: ogni specie di cavoli, spinaci, lattuga, insalata cappuccio ed
 altre insalate a foglia, catalogna, ecc.;
 
+Frutta, verdura, confetture e prodotti simili alle confetture
+
+817.022.107
+
 d.
 
 verdura a frutti: cocomeri, pomodori, zucchine, melanzane, meloni, ecc.;
@@ -166,10 +174,6 @@ verdura a frutti: cocomeri, pomodori, zucchine, melanzane, meloni, ecc.;
 e.
 
 leguminose (fresche): fagiolini, piselli, taccole, soia, lenticchie, ecc.;
-
-Frutta, verdura e loro derivati
-
-817.022.107
 
 f.
 
@@ -184,6 +188,10 @@ h.
 
 erbette da cucina.
 
+3 Per verdura si intendono anche le alghe (verdi, marroni e rosse) che abitualmente si
+
+preparano o si consumano come la verdura, ad eccezione delle microalghe quali la
+Spirulina o la Clorella.3
 Art. 6
 
 Requisiti
@@ -208,11 +216,15 @@ ta ed essere il più possibile prive di terra aderente.
 3 È vietato far aumentare il peso della verdura fresca mediante bagnatura. Non è
 
 considerata bagnatura l’usuale umidificazione praticata esclusivamente per mantenere i prodotti allo stato di freschezza.
-Art. 7
+Art. 74
 
 Denominazione specifica
 
-Sui contenitori e gli imballaggi di patate deve essere indicata la varietà.
+1 Sui contenitori e gli imballaggi di patate deve essere indicata la varietà.
+2 Sugli imballaggi e sulle etichette di alghe deve esserne indicata la specie. Se non
+
+esiste una denominazione commerciale usuale o se una tale denominazione non è
+chiara, deve essere indicata la denominazione latina completa del ceppo di alga.
 
 Capitolo 4: Conserve di frutta e di verdura
 Art. 8
@@ -222,6 +234,21 @@ Definizioni
 1 Per conserve di frutta e di verdura si intendono i prodotti di frutta e di verdura le
 
 cui conservabilità e idoneità al deposito sono incrementate mediante adeguati procedimenti.
+
+3
+4
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+
+3
+
+817.022.107
+
+Derrate alimentari e oggetti d'uso
+
 2 Per specialità («delicatesse») si intendono le conserve di frutta o di verdura quali
 
 conserve di cetrioli, olive ripiene o paste di rafano, che di regola non sono consumate che in piccole quantità o unicamente quali aggiunte a cibi o bevande.
@@ -251,12 +278,6 @@ immersione in liquidi o soluzioni;
 e.
 
 essiccazione;
-
-3
-
-817.022.107
-
-Derrate alimentari e oggetti d'uso
 
 f.
 
@@ -298,6 +319,13 @@ Definizioni
 1 La confettura è una derrata alimentare ottenuta mediante cottura di frutta o di altre
 
 parti di piante appropriate con sorte di zuccheri.
+
+4
+
+Frutta, verdura, confetture e prodotti simili alle confetture
+
+817.022.107
+
 2 La confettura semplice è la mescolanza, portata alla consistenza appropriata, di
 
 sorte di zuccheri e di polpa o di purea di una o più specie di frutti.
@@ -319,12 +347,6 @@ Requisiti
 
 zati mele, pere, susine a nocciolo aderente, meloni, angurie, uva, zucche, cetrioli e
 pomodori.
-4
-
-Frutta, verdura e loro derivati
-
-817.022.107
-
 2 Per la fabbricazione di gelatina di frutti che non gelificano è ammesso aggiungere
 
 succo di mele, ma unicamente per ottenere la consistenza voluta.
@@ -334,10 +356,7 @@ essere utilizzati almeno 350 g di polpa o di purea rispettivamente di succo o di
 estratti acquosi.
 4 In deroga al capoverso 3 si applica quanto segue:
 
-a.
-
-per ribes nero, rosa canina, mele cotogne: 250 g;
-
+a.5 per ribes nero, ribes rosso, sorbola, olivella spinosa, rosa canina e mele cotogne: 250 g;
 b.
 
 per lo zenzero: 150 g;
@@ -355,9 +374,10 @@ per il frutto di granadiglia (frutto della passione): 60 g.
 utilizzati almeno 450 g di polpa rispettivamente succo od estratti acquosi.
 6 In deroga al capoverso 5 si applica quanto segue:
 
-a.
+a.6 per ribes nero, ribes rosso, sorbola, olivella spinosa, rosa canina e mele cotogne: 350 g;
 
-per ribes nero, rosa canina e mele cotogne: 350 g;
+5
+6
 
 b.
 
@@ -371,9 +391,20 @@ d.
 
 per il frutto di granadiglia (frutto della passione): 80 g.
 
-7 La confettura extra di rosa canina può essere prodotta interamente o parzialmente
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
 
-con purea di rosa canina.
+5
+
+817.022.107
+
+Derrate alimentari e oggetti d'uso
+
+7 La confettura extra di rosa canina, nonché la confettura senza semi di lamponi,
+
+more, ribes nero, mirtilli, ribes rosso possono essere prodotte interamente o parzialmente con purea di frutta non concentrata.7
 8 Per la gelatina semplice e la gelatina extra i quantitativi indicati ai capoversi 3–6
 
 sono calcolati previa deduzione del peso dell’acqua utilizzata per la preparazione
@@ -397,12 +428,6 @@ Requisiti
 La quantità di agrumi utilizzata per la fabbricazione di 1000 g di prodotto finito deve
 essere di almeno 200 g. Di essi almeno 75 g devono provenire dall’endocarpo.
 
-5
-
-817.022.107
-
-Derrate alimentari e oggetti d'uso
-
 Sezione 3: Crema di marroni
 Art. 15
 
@@ -416,6 +441,17 @@ Requisiti
 
 Per la produzione di 1000 g di crema di marroni (purea di castagne) devono essere
 utilizzati almeno 380 g di purea di castagne.
+
+7
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+
+Frutta, verdura, confetture e prodotti simili alle confetture
+
+817.022.107
 
 Sezione 4:
 Prodotto da spalmare sul pane, marmellata di panetteria,
@@ -448,60 +484,53 @@ Art. 20
 
 a.
 
-6
-
 per le derrate alimentari descritte nell’articolo 11 capoversi 2, 3 e 5, nonché
 negli articoli 13 e 15:
 1. acqua potabile,
 2. oli e grassi commestibili quali agenti antischiuma,
 3. miele, melassa di zucchero o zucchero bruno,
-
-Frutta, verdura e loro derivati
-
-4.
-5.
-
-817.022.107
-
-bevande spiritose, vino e vino liquoroso, noci, nocciole, mandorle, erbe
+4. bevande spiritose, vino e vino liquoroso, noci, nocciole, mandorle, erbe
 aromatiche, spezie,
-altri ingredienti, sempre che influiscano sul sapore;
+5. altri ingredienti, sempre che influiscano sul sapore;
 
-b.
-
-per le derrate alimentari descritte nell’articolo 11 capoversi 2, 3 e 5, nonché
-nell’articolo 13: prodotti contenenti pectina e ottenuti da residui essiccati di
-mele spremute o da bucce essiccate di agrumi oppure da loro mescolanze,
-mediante trattamento con acido diluito e successiva neutralizzazione parziale
-con sali di sodio o potassio;
-
+b.8 per le derrate alimentari descritte negli articoli 11, 13 e 15: pectina liquida
+secondo l’articolo 1 capoverso 6 lettera b dell’ordinanza del 23 novembre
+20052 sugli additivi;
 c.
+
+8
+2
 
 per le derrate alimentari descritte negli articoli 11, 13 e 15: vaniglia ed
 estratti di vaniglia;
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+RS 817.022.31
+
+7
+
+817.022.107
 d.
+
+Derrate alimentari e oggetti d'uso
 
 per la confettura extra, la confettura semplice, la gelatina extra, la gelatina
 semplice, ottenute da mele cotogne: scorze di agrumi e foglie di Pelargonium odoratissimum;
 
-e.
-
-per la confettura extra e confettura semplice ottenute da altri frutti: succo di
-agrumi;
-
-f.
-
-per la confettura semplice e gelatina semplice, fabbricate con fragole, uva
-spina, ribes rosso o susine: succo di barbabietole rosse;
-
-g.
-
-per la confettura extra e confettura semplice, fabbricate con rosa canina, fragole, lamponi, uva spina, ribes rosso o susine: succo di frutti rossi;
-
+e.9 per la confettura extra, la confettura semplice, la gelatina extra e la gelatina
+semplice, ottenute da altri frutti: succo di agrumi;
+f.10 per la confettura semplice e la gelatina semplice, fabbricate con fragole,
+lamponi, uva spina, ribes rosso o susine: succo di barbabietole rosse;
+g.11 per la confettura extra e la confettura semplice, fabbricate con rosa canina,
+fragole, lamponi, uva spina, ribes rosso, rabarbaro o susine: succo di frutti
+rossi;
 h.
 
-per la confettura semplice: succhi di frutti.
+per la confettura semplice: succhi di frutti;
+
+i.12 per la confettura extra e la confettura semplice, la gelatina extra e la gelatina
+semplice: scorze di agrumi.
 
 Sezione 6: Trattamento e conservazione dei prodotti di partenza
 Art. 21
@@ -522,17 +551,34 @@ c.
 
 concentrazione.
 
-2 Le albicocche destinate alla fabbricazione della confettura semplice possono subi-
+2 Le albicocche e le susine destinate alla fabbricazione della confettura semplice
 
-re, oltre alla liofilizzazione, altri trattamenti di disidratazione.
+possono subire, oltre alla liofilizzazione, altri trattamenti di disidratazione.13
 3 Le bucce di agrumi possono essere conservate in salamoia.
 4 Lo zenzero può essere conservato essiccato o in sciroppo.
 
-7
+9
+10
+11
+12
+13
+
+8
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945
+Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+
+Frutta, verdura, confetture e prodotti simili alle confetture
 
 817.022.107
-
-Derrate alimentari e oggetti d'uso
 
 Sezione 7: Caratterizzazione
 Art. 22
@@ -544,7 +590,7 @@ c, d o e, in quantità tale da influire sul gusto, nella denominazione specifica
 ingredienti devono essere menzionati.
 2 Oltre alle indicazioni secondo l’articolo 2 dell’ordinanza del DFI del 23 novembre
 
-20052 sulla caratterizzazione e la pubblicità delle derrate alimentari devono figurare:
+200514 sulla caratterizzazione e la pubblicità delle derrate alimentari devono figurare:
 a.
 
 l’indicazione «fabbricato con ... g di frutti per 100 g di prodotto finito», qualora siano utilizzati:
@@ -583,23 +629,26 @@ il succo di barbabietola rossa aggiunto alla gelatina semplice o alla confettura
 come «succo di barbabietola rossa per rinforzare il colore» o un’indicazione
 simile.
 
-4 Per i prodotti fabbricati con tre o più specie di frutti, la dichiarazione degli ingre-
+4 La denominazione specifica deve essere completata con l’indicazione dei frutti
 
-dienti può essere sostituita dalla menzione «più frutti» o dall’indicazione del numero
-di specie di frutti utilizzate oppure dalla menzione «frutti».
-5 Le confetture fabbricate totalmente o in parte con frutti essiccati devono essere
+utilizzati in ordine decrescente delle percentuali del peso delle sostanze di partenza.
+Per i prodotti fabbricati con tre o più specie di frutti la dichiarazione dei frutti utiliz-
 
-designate in modo corrispondente.
-
-2
-
-8
+14
 
 RS 817.022.21
 
-Frutta, verdura e loro derivati
+9
 
 817.022.107
+
+Derrate alimentari e oggetti d'uso
+
+zati può essere sostituita dalla menzione «più frutti», da un’indicazione simile o
+dall’indicazione del numero di specie di frutti utilizzate.15
+5 Le confetture fabbricate totalmente o in parte con frutti essiccati devono essere
+
+designate in modo corrispondente.
 
 Capitolo 6: Disposizioni finali
 Art. 23
@@ -607,11 +656,17 @@ Art. 23
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
+Disposizioni finali della modifica del 15 novembre 200616
+Le derrate alimentari interessate dalle modifiche di cui alla cifra I possono essere
+importate, fabbricate e caratterizzate secondo il diritto anteriore fino al 31 dicembre
+2007. Esse possono essere consegnate ai consumatori fino ad esaurimento delle
+scorte.
 
-9
-
-817.022.107
+15
+16
 
 10
 
-Derrate alimentari e oggetti d'uso
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+RU 2006 4945
