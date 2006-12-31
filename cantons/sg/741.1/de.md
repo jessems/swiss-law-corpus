@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/72681/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14389"
 format: "pdf"
 ---
@@ -260,36 +260,35 @@ die Übertragung von Vollzugsaufgaben vereinbaren.
 
 VI. Schlussbestimmungen
 Strafbestimmungen
-Art. 30.
+Art. 30.5
 1
-Mit Haft oder Busse wird bestraft, wer:
+Mit Busse bis Fr. 20 000.- wird bestraft, wer:
 a) Bauten und Anlagen ohne die erforderliche Bewilligung erstellt, ändert
 oder ersetzt;
 b) gegen eine Bewilligung verstösst.
 Aufhebung bisherigen Rechts
 Art. 31.
 1
-Das Energiegesetz vom 9. November 1989 5 wird aufgehoben.
+Das Energiegesetz vom 9. November 1989 6 wird aufgehoben.
 Vollzugsbeginn
 Art. 32.
-1
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+1 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 Der Präsident des Grossen Rates:
 Walter Hess
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 Die Regierung des Kantons St.Gallen
-erklärt:6
+erklärt:7
 Das Energiegesetz wurde am 26. Mai 2000 rechtsgültig, nachdem innerhalb
 der Referendumsfrist vom 26. April bis 25. Mai 2000 kein Begehren um
-Anordnung einer Volksabstimmung gestellt worden ist.7
+Anordnung einer Volksabstimmung gestellt worden ist.8
 St.Gallen, 13. Juni 2000
 Der Präsident der Regierung:
 Dr. Walter Kägi, Landammann
 Der Staatssekretär:
 lic. iur. Martin Gehrer
-Das Energiegesetz wird wie folgt angewendet: 8
 
+Das Energiegesetz wird wie folgt angewendet: 9
 a) Art. 14 bis 17 ab 1. Januar 2001;
 b) die übrigen Bestimmungen ab 1. Juli 2001.
 St.Gallen, 12. Dezember 2000/27. März 2001
@@ -302,11 +301,14 @@ lic. iur. Martin Gehrer
 1 Vom Grossen Rat erlassen am 11. April 2000; nach unbenützter
 Referendumsfrist rechtsgültig geworden am 26. Mai 2000; Art. 14 bis 17 in
 Vollzug ab 1. Januar 2001, übrige Bestimmungen in Vollzug ab 1. Juli
-2001.Geändert durch Nachtrag vom 29. Juni 2004, nGS 39-122.
+2001.Geändert durch Nachtrag vom 29. Juni 2004, nGS 39-122; Abschnitt II
+Ziff. 17 des III. Nachtrags zum StP vom 21. November 2006, nGS 42-30
+(sGS 962.1).
 2 ABl 1999, 2537 ff.
 3 Fassung gemäss Nachtrag.
 4 Aufgehoben durch Nachtrag.
-5 nGS 25-60 (sGS 741.1).
-6 Siehe ABl 2000, 1658.
-7 Referendumsvorlage siehe ABl 2000, 1139.
-8 Siehe ABl 2000, 9 und 844.
+5 Geändert durch III. Nachtrag zum StP.
+6 nGS 25-60 (sGS 741.1).
+7 Siehe ABl 2000, 1658.
+8 Referendumsvorlage siehe ABl 2000, 1139.
+9 Siehe ABl 2000, 9 und 844.
