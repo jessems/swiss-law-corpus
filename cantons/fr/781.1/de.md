@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23945/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -147,7 +147,9 @@ Bundesrecht und die Ausführungsbestimmungen zu diesem Gesetz
 Art. 8
 
 Kommission für administrative Massnahmen
-Kommission für administrative Massnahmen ist zuständig für die
+
+1 Die Kommission für administrative Massnahmen ist zuständig für die
+
 Entscheide über:
 a) die Verweigerung oder den Entzug des Führer- oder
 Lernfahrausweises;
@@ -162,8 +164,6 @@ Schifffahrt oder von seinem Stellvertreter präsidiert. Das Sekretariat wird
 von diesem Amt geführt.
 4 Der Staatsrat regelt die Organisation und die Arbeitsweise der
 Kommission.
-1 Die
-
 Art. 9
 ...
 
@@ -284,16 +284,18 @@ Strassenverkehr – G
 2 Für die Vortests und die Kontrolle der Alkoholkonzentration mit Hilfe
 
 einer Atem-Alkoholprobe ist die Kantonspolizei zuständig.
-3 Der Untersuchungsrichter oder ein Offizier der Gerichtspolizei ist
+Der Untersuchungsrichter oder ein Offizier der Gerichtspolizei ist
 zuständig für:
 a) die Anordnung einer Blutuntersuchung;
 b) die Anordnung der Sicherstellung von Urin;
 c) die Entbindung des Arztes von der Untersuchungspflicht in den im
 Bundesrecht vorgesehenen Fällen.
+3
+
 Art. 22
 Zuwiderhandlung gegen kantonales Recht
 1 Die Ausführungsbestimmungen zu diesem Gesetz können für die in ihnen
-bezeichneten Zuwiderhandlungen eine Busse von 20 bis 2000 Franken
+bezeichneten Widerhandlungen eine Busse von 50 bis 2000 Franken
 vorsehen.
 2 Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
 ausgesprochen.
