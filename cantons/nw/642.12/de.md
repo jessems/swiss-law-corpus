@@ -1,631 +1,625 @@
 ---
 jurisdiction: "NW"
 number: "642.12"
-title: "Reglement über die Bedingungen für die Abgabe elektrischer Energie"
+title: "Reglement über die allgemeinen Bedingungen für die Netznutzung und die Lieferung elektrischer Energie"
 lang: "de"
-version: "1986-04-01"
-source: "https://www.lexfind.ch/tolv/64974/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12565"
 format: "pdf"
 ---
 
-642.12 Reglement über die Bedingungen für die Abgabe elektrischer Energie
-vom 18. Februar 1986 1
+642.12 Reglement über die allgemeinen Bedingungen für die Netznutzung und die
+Lieferung elektrischer Energie
+vom 24. November 2006 1
 Der Verwaltungsrat,
-gestützt auf § 7 Absatz 2 Ziffer 11 der EWN-Verordnung 2 ,
+gestützt auf Art. 6 Abs. 3 sowie Art. 12a Abs. 2 Ziff. 3 des EWN-Gesetzes 2 ,
 beschliesst:
+I.
+
+ALLGEMEINE BESTIMMUNGEN
+
 Art. 1
 
-Ordnung des Lieferverhältnisses
+Grundlagen und Geltungsbereich
 
-1.1
-
-Dieses Reglement und die sich darauf stützenden Ausführungsvorschriften des Verwaltungsrates sowie die jeweils
-gültigen Tarife 3 bilden die Grundlage für das Rechtsverhältnis zwischen dem Kantonalen Elektrizitätswerk
-Nidwalden (nachstehend Werk genannt) und seinen Energiebezügern (nachstehend Bezüger genannt).
-
-1.2
-
-Der Anschluss an das Netz sowie der Bezug von Energie gelten als Anerkennung dieses Reglementes sowie der
-jeweils gültigen Ausführungsvorschriften und Tarife.
-
-1.3
-
-Liegen besondere Verhältnisse hinsichtlich der Charakteristik des Energiebezuges vor, wie zum Beispiel Lieferung
-an Grossbezüger, fakultative Lieferungen, Bereitstellung und Lieferung von Ergänzungs- oder Ersatzenergie an
-Eigenversorger, Saisonenergie, temporäre Anschlüsse (Schausteller, Ausstellungen, Festanlässe, Bauplätze usw.)
-sowie für weitere Lieferungen, die in den vorhandenen Tarifen nicht vorgesehen sind, kann der Verwaltungsrat des
-Werkes besondere Bedingungen festsetzen und spezielle Energielieferungsverträge abschliessen, die von den
-Bedingungen dieses Reglementes, der zugehörigen Ausführungsvorschriften und der allgemeinen Tarife
-abweichen.
+1 Dieses Reglement, die entsprechenden kantonal übergeordneten Gesetze, gestützt darauf erlassene
+Ausführungsvorschriften des Kantons NW und des EWN-Verwaltungsrates, die jeweils gültigen Preise 2 sowie allfällig
+spezielle Abmachungen bilden die Grundlage für die Netznutzung und die Lieferung elektrischer Energie aus dem
+Verteilnetz des Kantonalen Elektrizitätswerks Nidwalden (nachstehend EWN genannt) an die Energiebezüger
+(nachstehend Kunde genannt) sowie für Eigentümer von elektrischen Niederspannungsinstallationen, welche direkt an
+das Verteilnetz des EWN angeschlossen sind. Sie bilden zusammen mit den jeweils gültigen Preisstrukturen die
+Grundlage des Rechtsverhältnisses zwischen dem EWN und seinen Kunden.
+2 Der Anschluss an das Netz sowie der Bezug von Energie gelten als Anerkennung dieses Reglements sowie der
+jeweils gültigen Ausführungsvorschriften und Preise.
+3 In besonderen Fällen hinsichtlich der Charakteristik des Energiebezugs, wie zum Beispiel bei Lieferungen an
+Grosskunden, Bereitstellung und Lieferung von Ergänzungs- oder Ersatzenergie an Kunden mit
+Eigenerzeugungsanlagen, Saisonenergie, Installation von temporären Anschlüssen mit vorübergehender
+Energielieferung (Schausteller, Ausstellungen, Festanlässe, Baustellen usw.) sowie für weitere Lieferungen können
+fallweise besondere Lieferbedingungen vereinbart werden. In diesen abweichenden Fällen gelten die allgemeinen
+Bedingungen des vorliegenden Reglements sowie die geltenden Preisstrukturen nur insoweit, als nichts Abweichendes
+festgesetzt oder vereinbart worden ist.
+4 Jeder Kunde hat auf Verlangen Anrecht auf Aushändigung dieses Reglements sowie der für ihn zutreffenden
+Preisstrukturen. Im Übrigen können sämtliche Unterlagen sowie die auf EWN anwendbaren kantonalen Gesetze,
+Verordnungen und Ausführungsbestimmungen auf der Internet-Homepage des EWN (www.ewn.ch) eingesehen bzw.
+heruntergeladen werden.
+5 Die in diesem Reglement verwendeten Personenbezeichnungen beziehen sich sowohl auf das weibliche wie das
+männliche Geschlecht.
+6 Vorbehalten bleiben in jedem Fall die zwingenden bundesrechtlichen und kantonalen Vorschriften.
 
 Art. 2
 
-Energielieferung
+Begriffsbestimmungen
 
-2.1
+Als Kunden gelten:
+1.
 
-Das Werk liefert dem Bezüger aufgrund dieses Reglementes elektrische Energie, soweit die Anlagen dies
-erlauben.
+Bei Anschlüssen von elektrischen Installationen an die EWN-Verteilanlagen: Der Eigentümer der
+anzuschliessenden Sache; bei Baurechten oder Stockwerkeigentum: Die Baurechtsberechtigten oder
+Stockwerkeigentümer.
 
-2.2
+2.
 
-Das Werk ist berechtigt zu verlangen, dass der Energiebezug den in den Produktions- und Verteilanlagen
-herrschenden Belastungsverhältnissen angepasst wird. Das Werk ist ausserdem berechtigt, während der
-Spitzenbelastungszeit nötigenfalls die Leistung einzuschränken oder Apparate zu sperren.
+Bei Energielieferungen: Der Eigentümer, bei Miet- oder Pachtverhältnissen der Mieter bzw. der Pächter von
+Grundstücken, Häusern, gewerblichen Räumen und Wohnungen, deren Energieverbrauch über Messeinrichtungen
+erfasst oder in besonderen Fällen pauschal festgelegt wird. Für Untermieter und Kurzzeitmieter werden in der
+Regel keine eigenen Zählerabonnemente geführt. In Liegenschaften mit häufigem Benützerwechsel kann das EWN
+das Zählerabonnement auf den Liegenschaftseigentümer ausstellen. In Liegenschaften mit mehreren Benützern
+lautet das Zählerabonnement für den Allgemeinverbrauch (z.B. Treppenhausbeleuchtung, Lift usw.) auf den
+Liegenschaftseigentümer.
 
 Art. 3
 
-Regelmässigkeit der Energielieferung
+Entstehung des Rechtsverhältnisses
 
-3.1
+1 Das Rechtsverhältnis mit dem Kunden für den Energiebezug entsteht in der Regel mit dem Anschluss der
+Liegenschaft an das Verteilnetz oder mit dem Energiebezug und dauert bis zur ordentlichen Abmeldung.
+2 Die Energielieferung wird aufgenommen, sobald die Vorleistungen des Hauseigentümers und des Kunden erfüllt
+sind, wie Bezahlung der Anschlussbeiträge, Baukostenbeiträge und dergleichen.
+3 Der Kunde ist nur berechtigt die Energie zu den vertraglich bestimmten Zwecken zu verwenden.
 
-Das Werk liefert die elektrische Energie innerhalb der üblichen Toleranzen für Spannung und Frequenz.
-Vorbehalten bleiben die Ausnahmebestimmungen gemäss Ziffer 3.2.
-
-3.2
-
-Das Werk ist berechtigt, die Energielieferung einzuschränken oder ganz einzustellen bei höherer Gewalt, bei
-Betriebsstörungen oder Betriebsunterbrechungen, bei Reparaturen, Unterhalts- und Erweiterungsarbeiten usw.
-Dasselbe gilt bei Störungen der normalen Energieversorgung infolge ausserordentlicher Verhältnisse, wie Feuersnot,
-Wassernot, Eisgang, Wassermangel usw. sowie bei Massnahmen, die sich im Falle von Energieknappheit im
-Interesse der Aufrechterhaltung der Allgemeinversorgung als notwendig erweisen.
-
-3.3
-
-Das Werk wird dabei in der Regel auf die Bedürfnisse der Bezüger Rücksicht nehmen. Voraussehbare längere
-Unterbrechungen und Einschränkungen werden den Bezügern, soweit möglich, zum voraus im Amtsblatt oder
-direkt angezeigt.
-
-3.4
-
-Das Werk bemüht sich, Betriebsstörungen so rasch wie möglich zu beheben.
+4 Ohne ausdrückliche Bewilligung des EWN ist der Kunde nicht berechtigt Energie an Dritte abzugeben,
+ausgenommen an Untermieter von Wohnräumen. Auf den vom EWN erhobenen Preisen dürfen dabei keine Zuschläge
+erfolgen. Dasselbe gilt auch bei der Vermietung von Ferienhäusern, Ferienwohnungen und dergleichen.
 
 Art. 4
 
-Schadenverhütung durch die Bezüger, Haftung
+Beendigung des Rechtsverhältnisses
 
-4.1
+1 Das Rechtsverhältnis kann vom Kunden, sofern nichts anderes vereinbart ist, jederzeit mit einer Frist von 5
+Arbeitstagen durch schriftliche, elektronische oder mündliche, vom EWN bestätigte Abmeldung beendet werden. Der
+Kunde hat den Energieverbrauch sowie allfällig weitere Kosten, die bis zur Ablesung am Ende des Rechtsverhältnisses
+entstehen, zu bezahlen.
+2 Die Nichtbenützung von elektrischen Geräten oder Anlageteilen bewirkt keine Beendigung des Rechtsverhältnisses.
+3 Dem EWN ist unter Angabe des genauen Zeitpunktes Meldung zu erstatten:
 
-Die Bezüger haben von sich aus alle nötigen Vorkehrungen zu treffen, um in ihren Anlagen Schäden oder Unfälle
-zu verhüten, die durch Stromunterbruch, Wiedereinschaltung sowie aus Spannungs- oder Frequenzschwankungen
-entstehen können.
+a)
 
-4.2
+vom Verkäufer: der Eigentumswechsel einer Liegenschaft oder einer Wohnung, mit Adressangabe des Käufers;
 
-In besonderem Masse gilt diese Verpflichtung für Bezüger, welche Inhaber eines Betriebes sind, der für Schäden
-durch Stromunterbruch, Wiedereinschaltung oder Spannungs- und Frequenzschwankungen besonders anfällig ist,
-wie zum Beispiel Krankenanstalten, Datenverarbeitungsanlagen, Intensivmastbetriebe usw.
+b)
 
-4.3
+vom wegziehenden Mieter: der Wegzug aus gemieteten Räumen, mit Angabe der neuen Wohnadresse;
 
-Bezüger, die eigene Erzeugungsanlagen besitzen oder Energie von dritter Seite beziehen, haben dafür zu sorgen,
-dass bei Stromunterbrüchen im Netz des Werkes ihre Anlagen selbsttätig von diesem abgetrennt werden und nicht
-wieder zugeschaltet werden können, so lange das Netz des Werkes spannungslos ist.
+c)
 
-4.4
+vom Vermieter: der Mieterwechsel einer Wohnung oder Liegenschaft;
 
-Die Bezüger haben keinen Anspruch auf Entschädigung für mittelbaren oder unmittelbaren Schaden, der ihnen
-aus Spannungs- und Frequenzschwankungen irgendwelcher Art und Grösse sowie aus Unterbrechungen oder
+d)
 
-Einschränkung der Energielieferung erwächst.
+vom Eigentümer der verwalteten Liegenschaft: der Wechsel in der Person oder Firma, welche die
+Liegenschaftsverwaltung besorgt, mit Angabe deren Adresse.
+
+4 Energieverbrauch und allfällig weitere Kosten und Umtriebe, die nach Beendigung des Rechtsverhältnisses oder in
+leerstehenden Mieträumen und unbenutzten Anlagen entstehen, gehen zulasten des Eigentümers der entsprechenden
+Liegenschaft.
+5 Nach Beendigung des Rechtsverhältnisses kann der Liegenschaftseigentümer für leerstehende Mieträume und
+unbenutzte Anlagen die Demontage der Messeinrichtung verlangen. Die Aufwendungen für die Wiederinbetriebnahme,
+enthaltend Demontage und Montage der Messeinrichtung sowie die Inbetriebnahmeaufwendungen, werden dem
+Liegenschaftseigentümer verrechnet.
+6 Bei Ausserbetriebnahme von Messeinrichtungen behält sich das EWN vor, auf Kosten des Kunden geeignete
+Massnahmen zu treffen, um eine unbefugte oder unkontrollierte Wiederinbetriebnahme zu verhindern.
+7 Das EWN kann bei der Abmeldung eines Energiebezugs Einsicht in benötigte Unterlagen verlangen.
+
+II.
+
+NETZANSCHLUSS UND NETZNUTZUNG
+
 Art. 5
 
-Art der Energielieferung und des Bezuges
+Bewilligungen und Zulassungsanforderungen
 
-5.1
+1 Einer Bewilligung des EWN bedürfen:
 
-Das Werk setzt für die Energielieferung Stromart, Spannung, Frequenz, den Leistungsfaktor cos j sowie die Art
-der Schutzmassnahmen fest. Das Werk ist berechtigt, besondere Bedingungen festzulegen, sofern der von ihm
-vorgeschriebene Leistungsfaktor nicht eingehalten und vom Bezüger keine Abhilfe getroffen wird.
+a)
 
-5.2
+der Neuanschluss einer Liegenschaft;
 
-Die Niederspannungsnetze werden innerhalb der üblichen Toleranzgrenzen mit Wechselstrom in der
-Nennspannung von 380/220 Volt und mit der Nennfrequenz von 50 Hz betrieben.
+b)
 
-5.3
+die Änderung oder die Erweiterung eines bestehenden Anschlusses;
 
-Elektrische Geräte jeder Art werden nur zugelassen, soweit die Leistungsfähigkeit der Verteilanlagen es erlaubt
-und die Gleichmässigkeit der Spannung durch sie nicht störend beeinflusst wird. Der Bezüger oder sein Installateur
-beziehungsweise sein Apparatelieferant hat sich rechtzeitig beim Werk über die Anschlussmöglichkeit und über die
-Spannungsverhältnisse zu erkundigen.
+c)
 
-5.4
+der Anschluss von bewilligungspflichtigen Installationen und elektrischen Verbrauchern, insbesondere Anlagen, die
+Spannungseinbrüche oder Netzrückwirkungen verursachen;
 
-Das Werk schliesst Installationen oder elektrische Geräte nicht an, wenn sie den Vorschriften und Normen des
-Schweizerischen Elektrotechnischen Vereins (SEV) oder den eigenen Werkvorschriften widersprechen oder im
-normalen Betrieb die elektrischen Einrichtungen der benachbarten Energiebezüger (insbesondere Radio- und
-Fernsehempfangsanlagen usw.) sowie die Netzkommandoanlage des Werkes störend beeinflussen. Ebenso
-schliesst das Werk keine Installationen an, die von Firmen oder Personen ausgeführt wurden, welche nicht im
-Besitze einer Installationsbewilligung des Werkes sind.
-Für elektrische Geräte, die Oberwellen oder Resonanzerscheinungen verursachen, wegen rasch wechselnder Last
-die Gleichmässigkeit der Spannung stören oder sonstwie ungünstige Rückwirkungen auf den Betrieb der Anlagen
-des Werkes und dessen Bezüger ausüben, kann das Werk zulasten des Verursachers alle besonderen
-technischen Massnahmen vorschreiben, die es zur Verbesserung des Bezugsverhältnisses als notwendig erachtet,
-oder die Energielieferung verweigern. Dies gilt sinngemäss auch für die nachträgliche Änderung bereits bewilligter
-Anlagen.
+d)
 
-5.5
+der Anschluss von elektrischen Raum- und Aussenheizungen, Wärmepumpen und dergleichen;
 
-Werden solche Massnahmen gemäss Ziffer 5.4 auch auf erfolgte Mahnung hin nicht ausgeführt, ist das Werk
-berechtigt, die Energielieferung ganz oder teilweise einzustellen.
+e)
 
-5.6
+der Parallelbetrieb elektrischer Energieerzeugungsanlagen mit dem Verteilnetz;
 
-Die zulässigen Störpegel werden unter Berücksichtigung allgemein anerkannter Regeln und Empfehlungen vom
-Werk bestimmt.
+f)
 
-5.7
+der Energiebezug für vorübergehende Zwecke (Baustellen, Ausstellungen, Festanlässe, usw.).
 
-Der Bezüger darf die Engergie nur zu den im Tarif oder Energielieferungsvertrag bestimmten Zwecke verwenden.
-Der Anschluss von elektrischen Geräten an Stromkreise, die für andere Zwecke bestimmt sind, gilt als Umgehung
-der Tarifbestimmungen und wird gemäss Art. 14 Ziffer 14.6 und Art. 15 Ziffer 15.3 behandelt.
+2 Das Gesuch ist auf dem vom EWN herausgegebenen Formular einzureichen. Es sind ihm alle für die Beurteilung
+erforderlichen Pläne, Beschriebe, allfällige kantonale Sonderbewilligungen und dergleichen beizulegen, insbesondere
+Angaben über die Energieverwendung und eine fachkundige Bedarfsberechnung (Anschlussleistung,
+Gleichzeitigkeitsfaktor), bei Raumheizungen zusätzlich detaillierte Angaben über die vorgesehenen Heizgeräte.
+3 Der Kunde oder sein Installateur bzw. Gerätelieferant hat sich rechtzeitig beim EWN über die
+Anschlussmöglichkeiten zu erkundigen (Leistungsfähigkeit der Verteilanlagen, Spannungshaltung, Notwendigkeit der
+Verstärkung von Verteilanlagen, usw.).
+4 Einzelheiten sind in den Werkvorschriften und weiteren Bestimmungen des EWN geregelt.
+5 Das Netz ist grundsätzlich für die Übertragung von Daten und Signalen des EWN reserviert. Ausnahmen bedürfen
+der Bewilligung durch das EWN und sind entschädigungspflichtig.
 
-5.8
+6 Installationen und elektrische Verbraucher werden nur bewilligt und angeschlossen, wenn sie:
 
-Ohne besondere Bewilligung des Werkes darf der Bezüger nicht Energie an Dritte abgeben, ausgenommen an
-Untermieter von Wohnräumen. Solche Untermieter gelten nicht als Bezüger im Sinne dieses Reglementes.
+a)
 
-5.9
+den eidgenössischen und kantonalen Vorschriften und Ausführungsbestimmungen, den anerkannten Regeln der
+Technik und den Werkvorschriften des EWN entsprechen;
 
-Der Anschluss von elektrischen Raumheizungen, Wärmepumpen und dergleichen erfordert eine spezielle
-Bewilligung des Werkes.
-Der Bezüger hat mit seinem Anschlussgesuch eine von einer fachkundigen Firma durchgeführte
-Wärmebedarfsrechnung sowie detaillierte Angaben über die vorgesehenen Raumheizgeräte vorzulegen.
-Die Bewilligung einzelner Raumheizanschlüsse verpflichtet das Werk nicht, auch andere Anschlüsse oder
-Erweiterungen von Raumheizanlagen zuzulassen.
-Das Werk behält sich vor, Anschlüsse von elektrischen Raumheizungen zu verweigern, falls dies aus technischen
-Gründen (ungenügende Leistungsfähigkeit der Verteilanlagen des Werkes) oder aus wirtschaftlichen Gründen
-(ungenügende Wärmeisolation des zu heizenden Objektes) gerechtfertigt erscheint. In bezug auf die
-Dimensionierung und Steuerung von elektrischen Raumheizungen und anderen speziellen Wärmeanwendungen
-(z.B. Rampenheizungen usw.) kann der Verwaltungsrat des Werkes der jeweiligen Situation angepasste
-Anschlussbedingungen festsetzen.
-Über die Einzelheiten der Bedingungen und Auflagen erlässt der Verwaltungsrat Ausführungsvorschriften.
+b)
 
+im normalen Betrieb elektrische Einrichtungen benachbarter Kunden, Fernmelde- und Rundsteueranlagen nicht
+störend beeinflussen;
+
+c)
+
+von Firmen oder Personen ausgeführt werden, welche im Besitz einer Installationsbewilligung des Eidgenössischen
+Starkstrominspektorrates (EStI) gemäss Niederspannungsinstallationsverordnung (NIV) 3 sind, soweit eine solche
+Bewilligung notwendig ist.
+
+7 Das EWN kann auf Kosten des Verursachers besondere Bedingungen und Massnahmen festlegen, namentlich in
+folgenden Fällen:
+
+a)
+
+für die Dimensionierung und Steuerung von elektrischen Raum- und Aussenheizungen und anderen speziellen
+Wärmeanwendungen;
+
+b)
+
+wenn der vorgeschriebene Leistungsfaktor cos phi nicht eingehalten wird;
+
+c)
+
+für elektrische Verbraucher, die Netzrückwirkungen verursachen und damit den Betrieb der Anlagen des EWN oder
+dessen Kunden stören; insbesondere auch bei störenden Oberwellen- und Resonanzerscheinungen sowie
+Spannungsabsenkungen;
+
+d)
+
+zur rationellen Energienutzung;
+
+e)
+
+für die Rückspeisung bei Energieerzeugungsanlagen (EEA).
+
+Diese Bedingungen und Massnahmen können auch für bereits vorhandene Kunden und Anlagen angeordnet werden.
 Art. 6
-
-An- und Abmeldung
-
-6.1
-
-Das Bezugsverhältnis kann durch den Bezüger jederzeit unter Einhaltung einer Kündigungsfrist von 14 Tagen
-schriftlich gekündigt werden. Die Bezüger haften für die Bezahlung der bis zum Ende des Bezugsverhältnisses
-verbrauchten Energie und fällig gewordenen Gebühren.
-
-6.2
-
-Die Hauseigentümer sind dem Werk gegenüber haftbar, wenn für leerstehende Mieträume und unbenützte
-Anlagen Energie bezogen wird oder allfällige Gebühren fällig geworden sind.
-
-6.3
-
-Die vorübergehende Nichtbenützung von elektrischen Geräten oder Anlageteilen entbindet nicht von der
-Bezahlung der Gebühren und ist kein Grund für die Auflösung des Bezugsverhältnisses.
-Das Werk behält sich vor, auf Kosten des Bezügers Massnahmen zu treffen, um eine unkontrollierte
-Wiederinbetriebsetzung solcher Anlagen oder Geräte verhindern zu können.
-
-6.4
-
-Dem Werk sind rechtzeitig schriftlich zu melden:
-6.4.1
-
-Vom Verkäufer:
-
-Der Eigentumswechsel einer Liegenschaft oder einer Wohnung.
-6.4.2
-
-Vom Mieter:
-
-Der Zuzug in und der Wegzug aus gemieteten Räumen.
-6.4.3
-
-Vom Eigentümer einer verwalteten Liegenschaft:
-
-Der Wechsel betreffend die Person oder Firma, welche die Hausverwaltung besorgt.
-Art. 7
 
 Anschluss an die Verteilanlagen
 
-7.1
+1 Das Erstellen der Anschlussleitung ab der Netzanschlussstelle im bestehenden Verteilnetz bis zur Netzgrenzstelle
+erfolgt durch das EWN oder dessen Beauftragte. Das EWN erhebt für den Anschluss Kostenbeiträge, die in separaten
+Ausführungsvorschriften geregelt sind.
+2 Das EWN bestimmt die Art der Ausführung (Frei- oder Kabelleitung), die Leitungsführung, den Kabelquerschnitt,
+nach Massgabe der vom Kunden gewünschten Anschlussleistung, den Ort der Hauseinführung, den Standort des
+Anschlussüberstromunterbrechers sowie der Mess- und Steuergeräte. Dabei nimmt das EWN nach Absprache mit dem
+Kunden auf dessen Interessen gebührend Rücksicht. Insbesondere legt das EWN die Spannungsebene fest, ab welcher
+der Kunde angeschlossen wird.
+3 Als Grenzstelle für das Eigentum zwischen EWN-Netz und Hausinstallation gilt:
 
-Die Erstellung der Hauszuleitung von der vorhandenen Verteilleitung aus bis zur Abgabestelle erfolgt durch das
-Werk zulasten des Bezügers. Das Werk bestimmt die Art der Ausführung, die Leitungsführung, den Querschnitt
-und den Ort der Hauseinführung sowie den Standort der Anschlusssicherungen und der Mess- und
-Steuerapparate. Beim Bau beziehungsweise der Montage der Leitungen, Anschlusssicherungen, Mess- und
-Steuerapparate sowie bei deren Unterhalt, wird das Werk nach Möglichkeit auf die Interessen der
-Grundeigentümer, Mieter und Pächter Rücksicht nehmen.
+a)
 
-7.2
+bei unterirdischer Zuleitung die netzseitigen Klemmen des Anschlussüberstromunterbrechers (die Rohranlage der
+Liegenschaftszuleitung auf der Parzelle des Anschlussobjektes steht im Eigentum des Grundeigentümers, das
+Kabel im Eigentum des EWN);
 
-Das Werk erstellt und unterhält für ein und dieselbe Liegenschaft in der Regel nur einen Anschluss. Weitere
-Netzanschlüsse sowie Verbindungsleitungen zwischen den verschiedenen zu einer Liegenschaft gehörenden
-Gebäuden gehen zulasten des Grundeigentümers.
+b)
 
-7.3
+bei oberirdischer Zuleitung die Abspannisolatoren des Hausanschlusses.
 
-Das Werk ist berechtigt, mehrere Häuser über eine gemeinsame Zuleitung zu versorgen. Ferner steht ihm das
-Recht zu, an einer durch ein Grundstück führenden Zuleitung weitere Bezüger anzuschliessen, ungeachtet
-geleisteter Kostenbeiträge.
-Das Werk ist berechtigt, durch Zuleitungen und Anschlüsse bedingte Dienstbarkeiten ins Grundbuch eintragen zu
+Die Grenzstelle ist massgebend für die Zuordnung von Eigentum, Haftung und Unterhaltspflicht. Der Kunde trägt ab der
+Grenzstelle auf eigene Kosten die Verantwortung für die Installation sowie den Unterhalt seiner Anlagen.
+4 Das EWN erstellt für eine Liegenschaft und für eine zusammenhängende Baute in der Regel nur einen Anschluss.
+Weitere Anschlüsse sowie Verbindungsleitungen zwischen verschiedenen zu einer Liegenschaft gehörenden Gebäuden
+gehen voll zu Lasten des Kunden.
+5 Das EWN ist berechtigt, mehrere Liegenschaften über eine gemeinsame Zuleitung zu versorgen sowie unabhängig
+von geleisteten Kostenbeiträgen an einer Zuleitung, die durch ein Grundstück Dritter führt, weitere Kunden
+anzuschliessen.
+
+Das EWN ist berechtigt, erforderliche Dienstbarkeiten aus Zuleitungen und Anschlüssen ins Grundbuch eintragen zu
 lassen.
+6 Der Grundeigentümer sowie der Baurechtsberechtigte erteilen oder verschaffen dem EWN kostenlos das
+Durchleitungsrecht für die sie versorgende Anschlussleitung. Sie verpflichten sich, das Durchleitungsrecht auch für
+solche Leitungen zu erteilen, die für die Versorgung Dritter bestimmt sind. Ferner ist das notwendige Ausästen von
+Bäumen und Sträuchern zuzulassen. Unter Vorbehalt zwingender gesetzlicher Bestimmungen richten sich allfällige
+Entschädigungen nach den jeweils geltenden Richtlinien und Ansätzen des Schweizerischen Bauernverbandes.
 
-7.4
+7 Die Aufwendungen für die Anschlussleitung ab der vom EWN bestimmten Netzanschlussstelle gehen vollumfänglich
+zu Lasten des Auftraggebers. Für das vorgelagerte Verteilnetz sind Netzkostenbeiträge zu leisten. Die Kostenbeiträge
+sind in separaten Ausführungsvorschriften geregelt.
+8 Bei Verstärkungen, Erweiterungen oder Änderungen von Anschlussleitungen gelten sinngemäss die für die
+Neuerstellung von Anschlussleitungen festgelegten Bestimmungen.
+9 Verursacht der Kunde bzw. der Hauseigentümer infolge Um- oder Neubauten auf seiner Liegenschaft die Verlegung,
+Abänderung oder den Ersatz seines bestehenden Anschlusses, so fallen die daraus entstehenden Kosten zu dessen
+Lasten.
 
-Der Grundeigentümer beziehungsweise der Bauberechtigte erteilen oder verschaffen dem Werk unentgeltlich das
-Durchleitungsrecht für die sie versorgende Zuleitung. Sie sorgen für die Freihaltung der Trassees derselben, selbst
-wenn die Zuleitung auch andern Bezügern dient. Sie verpflichten sich, das Durchleitungsrecht auch für solche
-Leitungen zu erteilen, die nicht allein für ihre Versorgung mit elektrischer Energie bestimmt sind und zwar gegen
-ortsübliche Entschädigung.
+Wünscht der Kunde bzw. Hauseigentümer ohne Nachweis eines berechtigten Interesses den Ersatz eines bestehenden
+Freileitungsanschlusses durch einen Kabelanschluss, so hat er in der Regel einen angemessenen Beitrag an die Kosten
+zu bezahlen. Wenn das EWN auf eigene Veranlassung bestehende Freileitungen durch Kabel ersetzt, so gehen die
+Kosten zulasten des EWN.
+10 Ist zur Belieferung eines Kunden mit hohen Leistungsansprüchen eine besondere Transformatorenstation
+erforderlich, so hat der Kunde diese Transformatorenstation nach den Vorgaben des EWN in der Regel auf eigene
+Kosten zu erstellen. Der Standort solcher Transformatorenstationen wird vom EWN in Absprache mit dem Kunden
+gemeinsam festgelegt.
 
-7.5
-
-Das Werk erhebt für den Anschluss an sein Verteilnetz Kostenbeiträge. Dasselbe gilt auch, wenn bestehende
-Verteilanlagen zugunsten einzelner Bezüger geändert, verstärkt oder erweitert werden müssen.
-Der Anschluss neuer Bauten erfolgt in der Regel mit Kabel. Bei Hausrenovationen und Umbauten, die eine Verlegung
-eines bestehenden Freileitungsanschlusses zur Folge haben, ist der Freileitungsanschluss durch einen
-Kabelanschluss zu ersetzen. Das Werk erhebt dafür einen Kostenbeitrag.
-Die Einzelheiten bezüglich der Kostenbeiträge regelt der Verwaltungsrat des Werkes in Ausführungsbestimmungen.
-
-7.6
-
-Kabelgraben, Kabelschutz sowie bauliche Anschlussarbeiten sind nach den Weisungen des Werkes auszuführen
-und gehen zulasten des Bezügers.
-
-7.7
-
-Wünscht der Bezüger beziehungsweise Gebäudeeigentümer den Ersatz eines bestehenden
-Freileitungsanschlusses durch einen Kabelanschluss, hat er die damit verbundenen Kosten zu bezahlen. Liegt die
-Verkabelung auch im Interesse des Werkes, übernimmt es einen angemessenen Teil der Kosten. Wenn das Werk
-auf eigene Veranlassung bestehende Freileitungen durch Kabel ersetzt, hat das Werk die Kosten der neuen
-Zuleitung zu übernehmen.
-
-7.8
-
-Ist zur Belieferung eines Bezügers mit hohen Leistungsansprüchen eine besondere Transformatorenstation nötig,
-hat der Bezüger diese Transformatorenstation in eigenen Kosten zu erstellen. Der Standort solcher
-Transformatorenstationen wird vom Werk und vom Bezüger gemeinsam bestimmt.
-Der Bezüger hat dem Werk einen Kostenbeitrag für den Anschluss der Trafostation an das Hochspannungsnetz zu
-
-leisten.
+Der Kunde hat dem EWN einen angemessenen Kostenbeitrag für den Anschluss der Transformatorenstation an das
+Hochspannungsnetz zu leisten.
 Die Eigentumsverhältnisse an einer solchen Transformatorenstation, deren Unterhalt sowie der Kostenbeitrag werden
-jeweils zwischen dem Werk und dem Bezüger in einem separaten Vertrag geregelt.
-7.9
+jeweils zwischen dem EWN und dem Kunden vertraglich separat geregelt.
+11 Wird die Erstellung von Anlagen für eine sichere und wirtschaftliche Energieversorgung notwendig, so sind die
+Kunden und Grundeigentümer verpflichtet, dem EWN in angemessener Weise den Bau zu ermöglichen.
+12 Die Kosten für vorübergehende Anschlüsse (Leitungen oder Transformatorenstationen für Baustellen, Anschlüsse
+für Schausteller, Festbetriebe usw.) gehen vollumfänglich zu Lasten des Kunden.
+13 Anschluss, Erstellung sowie Unterhalt von Einrichtungen für die öffentliche Beleuchtung von Strassen und Plätzen
+ist Sache der zuständigen Gemeindebehörden bzw. des Kantons NW.
 
-Ist zur Erschliessung von Bauland eine besondere Transformatorenstation notwendig, hat der Grundeigentümer
-vor der Parzellierung dem Werk den erforderlichen Platz unentgeltlich zur Verfügung zu stellen und eine
-entsprechende Dienstbarkeit einzuräumen.
-Der Grundeigentümer hat ferner die Kosten der Kabelgräben und der Kabelschutzrohre für die
-Niederspannungserschliessungskabel sowie die Hälfte der Kosten der Niederspannungserschliessungskabel zu
-übernehmen. Das Werk übernimmt die Kosten der Transformatorenstation, der Hochspannungsleitung und die
-Hälfte der Kosten der Niederspannungserschliessungskabel. Der Anschluss der einzelnen Bauten an die
-Erschliessungskabel erfolgt gemäss Ziffer 7.5.
+Art. 7
 
-7.10
+Schutz von Personen und Werkanlagen
 
-Als Abgabestellen der elektrischen Energie gelten die Grenzen des
-des Werkes erstreckt sich:
+1 Wenn in der Nähe eines Freileitungsanschlusses Arbeiten ausgeführt werden müssen (Fassadenrenovationen usw.),
+bei denen Personen durch die Zuleitungen gefährdet werden könnten, besorgt das EWN die Isolierung oder Abschaltung
+der Leitung. Bei aufwendigen Arbeiten kann das EWN dem Verursacher einen angemessenen Unkostenbeitrag in
+Rechnung stellen.
+2 Wenn der Kunde bzw. Haus- oder Grundeigentümer in der Nähe von elektrischen Anlagen Arbeiten irgendwelcher
+Art vornehmen oder veranlassen will, welche die Anlagen schädigen oder gefährden könnten (z.B. Baumfällen,
+Bauarbeiten, Reisten, Sprengen usw.), so ist dies dem EWN rechtzeitig vor Beginn der Arbeiten mitzuteilen. Das EWN
+legt in Absprache mit dem Kunden die erforderlichen Sicherheitsmassnahmen fest. Befinden sich die Anlagen auf dem
+Grundeigentum des Verursachers von notwendigen Schutzmassnahmen, so übernimmt das EWN die entsprechenden
+Kosten; liegen sie ausserhalb, so können die Kosten dem Verursacher in Rechnung gestellt werden.
+3 Beabsichtigt der Kunde bzw. Haus- oder Grundeigentümer auf privatem oder öffentlichem Boden irgendwelche
+Grabarbeiten ausführen zu lassen, so hat er sich vorgängig beim EWN über die Lage allfällig im Erdboden verlegter
+Kabelleitungen zu erkundigen. Sind bei den Grabarbeiten Kabelleitungen zum Vorschein gekommen, so ist vor dem
+Zudecken das EWN zu informieren, damit die Kabelleitungen kontrolliert, eingemessen und geschützt werden können.
+4 Der Kunde hat jede Schädigung oder Gefährdung der Anlagen des EWN im Rahmen der gebotenen Sorgfaltspflicht
+zu vermeiden. Er haftet für den in Missachtung dieser Sorgfaltspflicht angerichteten Schaden.
 
-beidseitigen Eigentums. Das Eigentum
-
-7.10.1 Bei Kabelanschluss bis zu den Eingangsklemmen des Anschluss-Sicherungselementes ausschliesslich
-Hausanschlusskasten und Kabelschutzrohr mit Sickeranlage.
-7.10.2 Bei Dachständeranschluss bis und mit Dachständer, einschliesslich der Verschalung und allfälliger
-Ständeranker, jedoch ausschliesslich der Leiter im Dachständer und des Hauptsicherungskastens.
-7.10.3
-
-Bei Freileitungs-Fassadenanschluss bis und mit Abspannisolatoren an der Hausfront.
-
-Von diesen Abgabestellen an sorgt der Hauseigentümer auf seine Kosten für Erstellung und Unterhalt der
-Installationen. Dasselbe gilt für Beschaffung und Ersatz der Schmelzeinsätze für Anschlusssicherungen.
 Art. 8
-8.1
 
-Einrichtungen für die öffentliche Beleuchtung von Strassen und Plätzen
+Niederspannungsinstallationen
 
-Das Erstellen und der Unterhalt von Einrichtungen für die öffentliche Beleuchtung von Strassen und Plätzen ist
-Sache der Politischen Gemeinde, beziehungsweise des Kantons.
+1 Niederspannungsinstallationen sind nach der Elektrizitätsgesetzgebung des Bundes 4 und den darauf basierenden
+
+Vorschriften zu erstellen, zu ändern, zu erweitern und instand zu halten. Installationen dürfen nur von Personen oder
+Firmen vorgenommen werden, welche im Besitze einer vom Eidgenössischen Starkstrominspektorat (EStI) gemäss NIV
+ausgestellten oder anerkannten Installationsbewilligung sind.
+2 Die Erstellung, Ergänzung und Kontrolle solcher Installationen sowie die Montage von Zählern sind vom Eigentümer
+der elektrischen Niederspannungsinstallation bzw. vom beauftragten Installateur mit Installationsanzeige dem EWN zu
+melden. Dabei ist mit der Bestätigung eines dafür berechtigten Installateurs oder eines unabhängigen Kontrollorgans mit
+
+Kontrollbewilligung der Nachweis nach NIV zu erbringen, dass die betreffenden Installationen den geltenden Normen
+nach NIV (NIN) und den technischen Anforderungen des Netzbetreibers entsprechen.
+3 Die Installationen und die an das Netz angeschlossenen Geräte sind dauernd in gutem und gefahrlosem Zustand zu
+halten. Festgestellte Mängel sind unverzüglich zu beheben.
+
+Den Kunden wird empfohlen, bei allfällig ungewöhnlichen Erscheinungen in ihren Installationen, wie häufiges
+Durchschmelzen von Sicherungen, Knistern; Rauchentwicklung und dergleichen, den betroffenen Anlageteil
+auszuschalten und unverzüglich einen berechtigten Installateur mit der Behebung der Störung zu beauftragen.
+4 Das EWN fordert die Eigentümer von Niederspannungsinstallationen periodisch auf, den Nachweis zu erbringen,
+dass ihre Installationen den gültigen technischen und sicherheitstechnischen Anforderungen und Normen genügen. Der
+Sicherheitsnachweis ist von einem unabhängigen Kontrollorgan auszustellen, das an der Installation der betreffenden
+technischen Anlagen nicht beteiligt gewesen ist. Das EWN führt aufgrund des eingereichten Sicherheitsnachweises
+Stichprobenkontrollen nach NIV durch und fordert den Installationsinhaber auf, allfällige Mängel auf eigene Kosten
+umgehend durch einen berechtigten Installateur beheben zu lassen.
+5 Der Kunde ermöglicht den Mitarbeitern des EWN oder beauftragten Dritten zu angemessener Zeit und im Fall von
+Störungen jederzeit den Zugang zu sämtlichen Grenz- und Messstellen sowie zur Installation.
 
 Art. 9
-9.1
-
-Schutz der Werkanlagen
-
-Wenn ein Bezüger beziehungsweise Haus- oder Grundeigentümer in der Nähe von elektrischen Anlagen Arbeiten
-irgendwelcher Art vornehmen oder veranlassen will, welche diese Anlagen schädigen oder gefährden könnten (z.B.
-Baumfällen, Bauarbeiten, Reisten, Sprengen usw.), hat er dies zuvor dem Werk rechtzeitig mitzuteilen.
-Das Werk ordnet die erforderlichen Sicherheitsmassnahmen an.
-
-9.2
-
-Befinden sich die elektrischen Anlagen auf dem Grundeigentum des Verursachers von Schutzmassnahmen,
-übernimmt das Werk die entsprechenden Kosten.
-Befinden sich elektrische Anlagen ausserhalb des Grundstückes, auf dem Schutzmassnahmen erfordernde Arbeiten
-verrichtet werden, gehen die Kosten dieser Schutzmassnahmen zulasten der Verursacher.
-
-9.3
-
-Beabsichtigt ein Bezüger beziehungsweise Haus- oder Grundeigentümer auf privatem oder öffentlichem Boden
-irgendwelche Grabarbeiten ausführen zu lassen, hat er sich vorgängig beim Werk über die Lage allfällig im
-Erdboden verlegter Kabelleitungen zu erkundigen. Vor dem Zudecken hat er sich erneut mit dem Werk in
-Verbindung zu setzen, damit die zum Vorschein gekommenen Kabelleitungen kontrolliert, eingemessen und
-geschützt werden können.
-
-9.4
-
-Die Bezüger haben jede Schädigung oder Gefährdung der Anlagen des Werkes zu vermeiden. Sie haften für den
-in Missachtung dieser Sorgfaltspflicht angerichteten Schaden.
-
-Art. 10
-
-Hausinstallationen und deren Kontrolle
-
-10.1
-
-Hausinstallationen dürfen nur durch Personen beziehungsweise Firmen, welche im Besitze einer Bewilligung des
-Werkes gemäss den einschlägigen Bestimmungen der Eidgenössischen Starkstromverordnung 4 sind, erstellt,
-unterhalten, verändert oder erwei-tert werden.
-
-10.2
-
-Meldungen betreffend Erstellung, Änderung oder Ergänzung von Hausinstallationen und für die Kontrolle
-derselben sowie für die Montage von Zählern sind vom Ersteller schriftlich auf Werkformu-laren an das Werk zu
-richten.
-
-10.3
-
-Hausinstallationen sind gemäss den Vorschriften des Bundes und des Schweizerischen Elektrotechnischen
-Vereins und den spe-ziellen Werkvorschriften auszuführen und zu unterhalten.
-
-10.4
-
-Die Hausinstallationen und Apparate sind dauernd in gutem und gefahrlosem Zustand zu halten. Es ist für
-ungesäumte Beseitigung wahrgenommener Mängel zu sorgen. Den Bezügern wird empfohlen, bei allfälligen
-abnormalen Erscheinungen in ihren Installationen, wie häufiges Durchschmelzen von Sicherungen, Knistern,
-Rauchentwicklung usw. den betroffenen Anlageteil sofort auszuschalten und einem konzessionierten
-Elektrounternehmer den Auftrag für die Behebung der Störung zu erteilen.
-
-10.5
-
-Das Werk ist gemäss Bundesgesetz betreffend die elektrischen Schwach- und Starkstromanlagen 5 verpflichtet,
-Kontrollen der Hausinstallationen durchzuführen. Die Bezüger beziehungsweise Hauseigentümer haben
-festgestellte Mängel innerhalb der vorgeschriebenen Fristen auf eigene Kosten beheben zu lassen. Der Aufwand
-für Nachkontrollen betreffend die Mängelbehebung wird dem Bezüger beziehungsweise Hauseigentümer belastet.
-
-Unterlässt der Bezüger beziehungsweise Hauseigentümer die Behebung der Mängel, hat das Werk gemäss
-Bundesverordnung über die Hausinstallationskontrolle dem Eidgenössischen Starkstrominspektorat Anzeige zu
-erstatten. Bezüger mit eigenen Transformatorenstationen und Bezüger, die eine Betriebselektrikerbewilligung des
-Eidgenössischen Starkstrominspektorates besitzen, haben die Kontrolle ihrer Hausinstallationen durch das
-Eidgenössische Starkstrominspektorat durchführen zu lassen. Durch die gesetzlich vorgeschriebenen Kontrollen
-der Hausinstallationen werden weder die Installateure noch die Eigentümer der Hausinstallation von ihrer
-Haftpflicht entbunden.
-10.6
-
-Den Organen des Werkes ist zur Kontrolle der Hausinstallationen und zur Aufnahme der Zählerstände zu
-angemessener Zeit (bei Störungen jederzeit) Zutritt zu allen mit elektrischen Einrichtungen versehenen Räumen zu
-gestatten.
-
-Art. 11
 
 Messeinrichtungen
 
-11.1
+1 Die für die Messung der Energie notwendigen Zähler und anderen Einrichtungen werden vom EWN geliefert und
+montiert. Die Zähler und Messeinrichtungen bleiben im Eigentum des EWN und werden auf dessen Kosten instand
+gehalten. Der Hauseigentümer bzw. Kunde erstellt auf eigene Kosten die für den Anschluss der Messeinrichtungen
+notwendigen Installationen nach Anleitung des EWN. Überdies stellt er dem EWN den für den Einbau der
+Messeinrichtungen und der Zählapparate erforderlichen Platz kostenlos zur Verfügung. Allfällige Verschalungen,
+Nischen, Aussenkästen usw., die zum Schutze der Apparate notwendig sind, werden vom Kunden bzw. Hauseigentümer
+auf seine Kosten erstellt.
+2 Die Kosten der Montage und Demontage der im Grundangebot vorgesehenen Zähler und Messeinrichtungen gehen
+zu Lasten des EWN. Ist gemäss den Anforderungen des Kunden die Montage zusätzlicher oder besonderer
+Messeinrichtungen notwendig, so gehen die entsprechenden Mehrkosten zu dessen Lasten.
+3 Werden Zähler und andere Messeinrichtungen ohne Verschulden des EWN beschädigt, so gehen die Kosten für
+Reparatur, Ersatz und Auswechslung zu Lasten des Kunden. Zähler und Messeinrichtungen dürfen nur durch
+Beauftragte des EWN plombiert, deplombiert, entfernt oder versetzt sowie ein- oder ausgebaut werden, und nur diese
+dürfen die Energiezufuhr zu einer Anlage durch Ein- oder Ausbau der Messeinrichtungen herstellen oder unterbrechen.
+Wer unberechtigterweise Plomben an Messinstrumenten beschädigt oder entfernt oder wer Manipulationen vornimmt,
+welche die Genauigkeit der Messinstrumente beeinflussen, haftet dem EWN für den daraus entstandenen Schaden und
+trägt die Kosten der notwendigen Revisionen und Nacheichungen. Das EWN behält sich vor, in solchen Fällen
+Strafanzeige zu erstatten.
+4 Messeinrichtungen wie Unterzähler, welche sich im Eigentum des Kunden befinden und für die Weiterverrechnung
+an Dritte dienen, sind von diesem auf eigene Kosten nach den Bestimmungen des Bundesgesetzes über das
+Messwesen 5 sowie den entsprechenden Ausführungsvorschriften und Verordnungen zu unterhalten und periodisch
+amtlich prüfen zu lassen.
+5 Der Kunde kann jederzeit auf eigene Kosten eine Prüfung der Messeinrichtungen durch ein amtlich ermächtigtes
+Prüforgan verlangen. In Streitfällen ist der Befund des Bundesamtes für Metrologie und Akkreditierung massgebend.
+Werden bei den Prüfungen Fehler an den Messeinrichtungen festgestellt, so trägt das EWN die Kosten der Prüfungen
+einschliesslich der Auswechslung der Messeinrichtungen.
 
-Die für die Messung der Energie notwendigen Zähler und andern Tarifapparate werden vom Werk geliefert und
-montiert; sie bleiben dessen Eigentum und werden auf seine Kosten unterhalten. Der Hauseigentümer
-beziehungsweise Bezüger hat auf seine Kosten die für den Anschluss der Messeinrichtungen und der
-Tarifapparate notwendigen Installationen nach den Angaben des Werkes erstellen zu lassen; ebenso hat er dem
-Werk den für den Einbau der Messeinrichtungen und Tarifapparate erforderlichen Platz kostenlos zur Verfügung zu
-stellen. Allfällig zum Schutze der Apparate notwendige Verschalungen, Nischen usw. sind vom Bezüger
-beziehungsweise Hauseigentümer anzubringen.
+Messapparate, deren Abweichungen die gesetzlichen Toleranzen nicht überschreiten, gelten als korrekt messend. Dies
+gilt ebenfalls für Umschaltuhren, Sperrschalter, Rundsteuerempfänger usw. mit Differenzen bis +/- 30 Minuten auf die
+Uhrzeit.
+6 Die Kunden sind verpflichtet, festgestellte Unregelmässigkeiten in der Funktion der Mess- und Schaltapparate dem
+EWN unverzüglich anzuzeigen.
 
-11.2
+Art. 10
 
-Soweit es die Tarifbestimmungen vorsehen, kann das Werk als Beitrag an die Kosten für die Beschaffung, die
-Prüfung, den Unterhalt und die Überwachung der Zähler und sonstiger Tarifapparate eine Gebühr verlangen.
+Messung des Energieverbrauches
 
-11.3
+1 Für die Feststellung des Energieverbrauches sind die Angaben der Zähler und Messeinrichtungen massgebend. Das
+Ablesen der Zähler und die Wartung der übrigen Messeinrichtungen erfolgen durch Beauftragte des EWN. Das EWN
+kann die Kunden ersuchen, die Zähler selbst abzulesen und die Zählerstände dem EWN mit dem abgegebenen
+Formular zu melden.
+2 Bei festgestelltem Fehlanschluss oder bei Fehlanzeige einer Messeinrichtung wird der Energiebezug des Kunden
 
-Werden Zähler und andere Tarifapparate durch Verschulden des Bezügers oder von Drittpersonen beschädigt,
-gehen die Kosten für Reparatur, Ersatz und Auswechslung zulasten des Bezügers. Zähler und Tarifapparate
-dürfen nur durch Beauftragte des Werkes plombiert, deplombiert, entfernt oder versetzt werden, und nur diese
-dürfen die Energiezufuhr zu einer Anlage durch Ein- oder Ausbau der Messeinrichtungen herstellen oder
-unterbrechen. Wer unberechtigter Weise Plomben an Messinstrumenten verletzt oder entfernt oder andere
-Manipulationen vornimmt, welche die Genauigkeit der Messinstrumente beeinflussen, haftet für den entstandenen
-Schaden und trägt die Kosten der notwendigen Revisionen und Nacheichungen. Das Werk behält sich ferner
-Strafanzeige vor.
+soweit möglich aufgrund der durchgeführten Prüfung ermittelt. Lässt sich das Mass der Korrektur durch eine
+Nachprüfung nicht bestimmen, so wird der Bezug unter angemessener Berücksichtigung der Angaben des Kunden vom
+EWN festgelegt. Dabei ist vom Verbrauch in vorausgegangenen, vergleichbaren Perioden auszugehen. Die inzwischen
+eingetretenen Veränderungen der Anschlusswerte und Betriebsverhältnisse sind angemessen zu berücksichtigen.
+3 Kann die Fehlanzeige einer Messapparatur nach Grösse und Dauer einwandfrei ermittelt werden, so muss das EWN
+die Abrechnungen für diese Dauer, jedoch höchstens für die letzten 5 Jahre, entsprechend bereinigen. Kann der
+Zeitpunkt des Eintretens der Störung nicht festgestellt werden, so wird die Abrechnung für die beanstandete
+Ableseperiode angepasst. Art. 13 Abs. 3 bleibt vorbehalten.
+4 Treten in einer Installation Verluste durch Erdschluss, Kurzschluss oder andere Ursachen auf, so hat der Kunde
+keinen Anspruch auf eine Reduktion des registrierten Energieverbrauches.
 
-11.4
+III.
 
-Der Bezüger kann jederzeit eine Prüfung der Messeinrichtung durch ein amtlich ermächtigtes Prüfamt verlangen.
-In Streitfällen ist der Befund des Eidgenössischen Amtes für Messwesen massgebend. Die Kosten der Prüfung,
-einschliesslich Auswechslung der Messeinrichtung und Tarifapparate, trägt die unterliegende Partei.
+ENERGIELIEFERUNG
 
-11.5
+Art. 11
 
-Messapparate, deren Fehlgang die gesetzlichen Toleranzen nicht überschreiten, gelten als richtiggehend.
-Gangdifferenzen der Umschaltuhren, Sperrschalter usw. berechtigen nicht zu Beanstandungen.
+Art und Umfang der Energielieferung
 
-11.6
-
-Die Bezüger haben beobachtete Unregelmässigkeiten in der Funktion der Mess- und Schaltapparate dem Werk
-unverzüglich anzuzeigen.
-
-11.7
-
-Unterzähler, die sich im Besitze von Bezügern befinden und für die Weiterverrechnung an Dritte dienen,
-unterstehen der Vollziehungsverordnung über die amtliche Prüfung von Elektrizitätsverbrauchsmessern 6 . Nach
-dieser hat der Bezüger zu seinen Lasten die erforderlichen amtlichen Prüfungen und Revisionen fristgerecht
-vornehmen zu lassen.
+1 Das EWN liefert dem Kunden gestützt auf dieses Reglement Energie im Rahmen der ihm zur Verfügung stehenden
+Möglichkeiten. Das EWN ist berechtigt zu verlangen, dass der Energiebezug den in den Produktions- und Verteilanlagen
+herrschenden Belastungsverhältnissen angepasst wird. Das EWN ist ausserdem berechtigt, während der
+Spitzenbelastungszeit nötigenfalls die Leistung einzuschränken oder Geräte zu sperren.
+2 Die Verantwortung für die Einhaltung gesetzlicher Vorschriften über die Energieverwendung obliegt dem Kunden.
+3 Das EWN setzt für die Energielieferung die Energieart, Spannung, Frequenz und den Leistungsfaktor cos phi sowie
+die Art der Schutzmassnahmen fest. Das Niederspannungsnetz wird mit Wechselstrom in der Nennspannung 400/230
+Volt und mit der Nennfrequenz von 50 Hz betrieben. Das EWN ist berechtigt, besondere Bedingungen festzulegen,
+sofern der vorgeschriebene Leistungsfaktor nicht eingehalten und vom Kunden keine Abhilfe getroffen wird.
+4 Der Kunde ist nur berechtigt, die Energie zu den in den Preisstrukturen oder dem Energieliefervertrag bestimmten
+Zwecken zu verwenden. Der Anschluss von elektrischen Geräten an Stromkreise, die für andere Zwecke bestimmt sind,
+ist nicht erlaubt.
 
 Art. 12
-12.1
 
-12.2
+Regelmässigkeit der Energielieferung / Einschränkungen
 
-Messung der Energie
+1 Das EWN liefert die Energie in der Regel ununterbrochen innerhalb der üblichen Toleranzen für Spannung und
+Frequenz gemäss der Schweizer Norm EN 50160 "Merkmale der Spannung in öffentlichen
+Elektrizitätsversorgungsnetzen"; vorbehalten bleiben besondere Preis- sowie die nachstehenden
+Ausnahmebestimmungen.
+2 Das EWN hat das Recht, die Energielieferung einzuschränken oder ganz einzustellen:
 
-Für die Feststellung des Energieverbrauches sind die Angaben der Zähler massgebend. Das Ablesen der Zähler
-und die Wartung der übrigen Tarifapparate erfolgen durch Beauftragte des Werkes in einer von ihm bestimmten
-Ordnung. In besonderen Fällen können die Bezüger verpflichtet werden, die Zähler abzulesen und die
-Zählerstände dem Werk zu melden.
-Bei festgestelltem Fehlanschluss oder bei Fehlanzeige einer Messapparatur über die gesetzlich zulässige
+a)
 
-Toleranz hinaus, wird der Energiebezug, soweit möglich, aufgrund der daraufhin erfolgten Prüfung ermittelt. Lässt
-sich das Mass der Korrektur durch eine Nachprüfung nicht bestimmen, wird der Bezug unter angemessener
-Berücksichtigung der Angaben des Bezügers vom Werk festgelegt. Dabei ist bei bestehenden Anlagen vom
-Verbrauch der gleichen Zeitperiode des Vorjahres, unter Berücksichtigung der inzwischen eingetretenen
-Veränderungen der Anschlusswerte und Betriebsverhältnisse, auszugehen.
-Kann die Fehlanzeige einer Messapparatur nach Grösse und Dauer einwandfrei ermittelt werden, sind die
-Abrechnungen für diese Dauer, jedoch höchstens für die Dauer der gesetzlichen Verjährungsfrist, zu berichtigen.
-Lässt sich der Zeitpunkt für das Eintreten der Störung nicht feststellen, kann eine Berücksichtigung nur für die
-beanstandete Ableseperiode stattfinden.
-12.3
+bei höherer Gewalt, wie Krieg oder kriegsähnlichen Zuständen, inneren Unruhen, Streiks, Sabotage;
 
-Treten in einer Hausinstallation Energieverluste durch Erdschluss, Kurzschluss oder andere Ursachen auf, hat
-der Bezüger keinen Anspruch auf Reduktion des durch die Messeinrichtung registrierten Energieverbrauches.
+b)
+
+bei ausserordentlichen Vorkommnissen und Naturereignissen, wie Einwirkungen durch Feuer, Explosion, Wasser,
+Eisgang, Blitz, Windfall und Schneedruck, Erdbeben usw., Störungen und Überlastungen im Netz sowie
+Produktionseinbussen infolge Wassermangels;
+
+c)
+
+bei betriebsbedingten Unterbrechungen, wie Reparaturen, Unterhalts- und Erweiterungsarbeiten, Unterbrechung
+der Zufuhr vom Vorlieferanten oder bei Lieferengpässen;
+
+d)
+
+bei Unfällen bzw. bei Gefahr für Mensch, Tier, Umwelt oder Sachen;
+
+e)
+
+wenn die Versorgungssicherheit nicht gewährleistet werden kann;
+
+f)
+
+bei Energieknappheit im Interesse der Aufrechterhaltung der Elektrizitätsversorgung des Landes;
+
+g)
+
+aufgrund behördlich angeordneter Massnahmen.
+
+Das EWN wird dabei in der Regel auf die Bedürfnisse der Kunden Rücksicht nehmen. Voraussehbare längere
+Unterbrechungen und Einschränkungen werden den Kunden nach Möglichkeit im Voraus und in geeigneter Form
+(Amtsblatt, Zeitung, direkte Benachrichtigung usw.) angezeigt.
+3 Das EWN ist berechtigt, zur optimalen Lastbewirtschaftung, für bestimmte Gerätekategorien die Freigabezeiten
+einzuschränken oder zu verändern. Die dafür notwendigen technischen Einrichtungen gehen zu Lasten des Kunden.
+4 Die Kunden haben von sich aus alle nötigen Vorkehrungen zu treffen, um in ihren Anlagen Schäden oder Unfälle zu
+verhüten, die durch Energieunterbruch, Wiedereinschaltung sowie aus Spannungs- oder Frequenzschwankungen und
+Oberschwingungen im Netz entstehen können. In besonderem Masse gilt diese Verpflichtung für auf solche Ereignisse
+
+anfälligen Betriebe wie Krankenhäuser, Altersheime, EDV-Anlagen, Kühlanlagen, Intensivmastbetriebe und dergleichen.
+Kunden, die eigene Erzeugungsanlagen besitzen oder Energie von dritter Seite beziehen, haben die besonderen
+Bedingungen über den Parallelbetrieb mit dem Netz des EWN einzuhalten. Insbesondere ist darauf zu achten, dass im
+Falle von Stromunterbrüchen im EWN-Netz solche Anlagen automatisch von diesem abgetrennt und nicht wieder
+zugeschaltet werden können, solange das EWN-Netz spannungslos ist.
+5 Die Kunden haben unter Vorbehalt zwingender gesetzlicher Bestimmungen keinen Anspruch auf Entschädigung für
+mittelbaren oder unmittelbaren Schaden, der ihnen entsteht aus:
+
+a)
+
+Spannungs- und Frequenzschwankungen irgendwelcher Art und Grösse oder störenden Oberschwingungen im
+Netz;
+
+b)
+
+Unterbrechungen oder Einschränkungen der Energieabgabe sowie aus der Einstellung der Energielieferung oder
+aus dem Betrieb von Rundsteueranlagen, sofern die Unterbrechungen aus Gründen erfolgen, die in diesem
+Reglement vorgesehen sind.
 
 Art. 13
 
-Tarife
+Einstellung der Energielieferung infolge Kundenverhalten
 
-13.1
+1 Das EWN ist berechtigt, nach vorheriger Mahnung und entsprechend schriftlicher Anzeige die Energielieferung
+einzustellen, wenn der Kunde:
 
-Die Tarife werden vom Verwaltungsrat des Werkes unter Vorbehalt der Genehmigung durch den Landrat
-festgesetzt und können jederzeit geändert werden. Über den im Einzelfall anzuwendenden Tarif entscheidet das
-Werk.
+a)
 
-13.2
+elektrische Einrichtungen oder Geräte benutzt, die den anwendbaren Vorschriften nicht entsprechen oder aus
+anderen Gründen Personen oder Sachen gefährden;
 
-Wird die Energie ausnahmsweise mit Bewilligung des Werkes vom Bezüger an Dritte, zum Beispiel Untermieter,
-abgegeben, dürfen auf den Tarifen des Werkes keine Zuschläge erhoben werden.
+b)
 
-13.3
+rechtswidrig Energie bezieht;
 
-Falls das Werk für die Energieabgabe an seine Bezüger mit einer Steuer belastet wird (z.B. Energiesteuer), wird
-diese den Bezügern verrechnet.
+c)
+
+den Beauftragten des EWN den Zutritt zu seiner Anlage oder Messeinrichtung nicht ermöglicht;
+
+d)
+
+seinen Zahlungsverpflichtungen für den Energiebezug nicht nachgekommen ist oder keine Gewähr besteht, dass
+zukünftige Stromrechnungen bezahlt werden;
+
+e)
+
+in schwerwiegender Weise gegen wesentliche Bestimmungen dieses Reglements verstösst.
+
+2 Mangelhafte elektrische Einrichtungen oder Geräte, von denen eine beträchtliche Personen- oder Brandgefahr
+ausgeht, können durch Beauftragte des EWN oder durch das Eidgenössische Starkstrominspektorat ohne vorherige
+Mahnung vom Verteilnetz abgetrennt oder plombiert werden.
+3 Bei vorsätzlicher Umgehung der Preisbestimmungen durch den Kunden oder dessen Beauftragten sowie bei
+widerrechtlichem Energiebezug hat der Kunde die zu wenig verrechneten Beträge in vollem Umfang samt Zinsen und
+einer Entschädigung für die verursachten Umtriebe zu bezahlen. Das EWN behält sich vor, in solchen Fällen
+Strafanzeige zu erstatten.
+4 Die Einstellung der Energielieferung durch das EWN befreit den Kunden nicht von der Zahlungspflicht für
+ausgestellte Rechnungen oder von der Erfüllung anderer Verbindlichkeiten gegenüber dem EWN. Aus der
+rechtmässigen Einstellung der Energielieferung durch das EWN entsteht dem Kunden kein Anspruch auf Entschädigung
+irgendwelcher Art.
+
+IV.
+
+PREISE UND RECHNUNGSSTELLUNG
 
 Art. 14
 
+Preise
+
+Die anwendbaren Preise, die technischen Anforderungen sowie die Kostenbeiträge werden periodisch den aktuellen
+Marktverhältnissen angepasst.
+Art. 15
+
 Rechnungsstellung und Zahlung
 
-14.1
+1 Die Rechnungsstellung an die Kunden erfolgt in regelmässigen Zeitabständen. Das EWN kann zwischen den
+Zählerablesungen Teilrechnungen in der Höhe des voraussichtlichen Energiebezugs stellen. Bei wiederholtem
+Zahlungsverzug oder wenn berechtigte Zweifel an der Zahlungsfähigkeit des Kunden bestehen, kann das EWN vom
+Kunden angemessene Vorauszahlung oder Sicherstellung verlangen, Münz- oder andere Prepaymentzähler einbauen
+oder monatlich bzw. wöchentlich Rechnung stellen. Münzzähler können vom EWN so eingestellt werden, dass ein
+angemessener Teil der eingeworfenen Münzen zur Tilgung bestehender Forderungen aus Energielieferungen des EWN
+übrig bleibt. Die Kosten für den Ein- und Ausbau der entsprechenden Zähler sowie für zusätzliche Aufwendungen in
+diesem Zusammenhang gehen zu Lasten des Kunden.
+2 Sämtliche Steuern, Abgaben sowie Belastungen (wie z.B. Systemdienstleistungen, Kostenwälzungen aus
+vorgelagerten Netzebenen) aus Richtlinien von Branchenverbänden oder der Schweizerischen
+Höchstspannungsnetzbetreiberin gehen zu Lasten des Kunden. Das gleiche gilt für Kosten aus gesetzlichen
 
-Die Rechnungsstellung an die Bezüger erfolgt in regelmässigen, vom Werk zu bestimmenden Zeitabständen.
-Das Werk behält sich vor, zwischen den Zählerablesungen Teilrechnungen im Rahmen des voraussichtlichen
-Bezuges zu stellen. Das Werk ist auch berechtigt, Vorausbezahlung oder Sicherstellung zu verlangen, Münzzähler
-einzubauen oder wöchentlich Rechnung zu stellen. Münzzähler können vom Werk so eingestellt werden, dass ein
-angemessener Teil des eingeworfenen Geldes zur Tilgung bestehender Forderungen übrig bleibt. Die Kosten für
-Ein- und Ausbau der Münzzähler und deren Bedienung gehen zulasten des Bezügers.
-
-14.2
-
-Die Rechnungen sind binnen 30 Tagen nach Zustellung zu bezahlen. Säumige erhalten unter Verrechnung einer
-Gebühr eine schriftliche Mahnung mit einer weiteren Zahlungsfrist von acht Tagen; nachher ist das Werk
-berechtigt, den Bezüger in der Form einer Verfügung zu betreiben, die Energiezufuhr zu sperren oder die in Ziffer
-14.1 vorgesehenen Massnahmen zu ergreifen.
-
-14.3
-
-Bei allen Rechnungen und Zahlungen können Fehler und Irrtümer nachträglich richtiggestellt werden.
-Vorbehalten bleiben die Bestimmungen von Art. 12.
-
-14.4
-
-Wegen Beanstandungen der Messung der Energie oder der Energielieferung darf der Bezüger die Zahlung der
-Rechnungsbeträge und die Leistung von Anzahlungen nicht verweigern.
-
-14.5
-
-Bestrittene Forderungen gegenüber dem Werk dürfen nicht mit dem Guthaben des Werkes aus Stromlieferungen
-verrechnet werden.
-
-14.6
-
-Bei vorsätzlicher Umgehung der Tarifbestimmungen durch den Bezüger oder seine Beauftragten sowie bei
-widerrechtlichem oder tarifwidrigem Energiebezug hat der Bezüger die zu wenig verrechneten Beträge in vollem
-Umfang samt Zinsen und Umtrieben zu bezahlen. Das Werk behält sich Strafanzeige vor.
-
-Art. 15
-15.1
-
-Einstellung der Energielieferung
-
-Das Werk ist berechtigt, nach vorheriger Mahnung und schriftlicher Anzeige die weitere Abgabe von Energie
-ausser aus den in diesem Reglement bereits erwähnten Gründen zu verweigern, wenn der Bezüger:
-
-15.1.1 Einrichtungen und Energieverbrauchskörper benutzt, die den Vorschriften nicht entsprechen oder Personen
-oder Sachen gefährden.
-15.1.2
-
-rechts- oder tarifwidrig Energie bezieht.
-
-15.1.3
-
-dem Beauftragten des Werkes den Zutritt zu seiner Anlage verweigert oder verunmöglicht.
-
-15.1.4 seinen Zahlungsverpflichtungen für den Energiebezug nicht nachgekommen ist und keine Gewähr besteht,
-dass zukünftige Energiebezüge bezahlt werden.
-15.1.5
-
-den Bestimmungen dieses Reglementes und den sich darauf stützenden Ausführungsvorschriften in grober
-
-Weise zuwiderhandelt.
-15.2
-
-Mangelhafte elektrische Einrichtungen und Energieverbrauchskörper, die eine beträchtliche Personen- oder
-Brandgefahr darstellen, können durch Beauftragte des Werkes ohne vorherige Mahnung vom Verteilnetz
-abgetrennt oder plombiert werden.
-
-15.3
-
-Die Einstellung der Energieabgabe befreit den Bezüger nicht von der Zahlungspflicht und von der Erfüllung aller
-Verbindlichkeiten gegenüber dem Werk und begründet keinen Anspruch auf Entschädigung irgendwelcher Art.
+Förderungsmassnahmen für erneuerbare Energien.
+3 Die Rechnungen sind vom Kunden innert 30 Tagen nach Zustellung ohne jeglichen Abzug mit dem zugestellten
+Einzahlungsschein oder mit Bank- oder Postauftrag zu begleichen. Die Bezahlung der Rechnungen in Raten ist nur mit
+ausdrücklicher Zustimmung des EWN zulässig.
+4 Bei Zahlungsverzug erfolgt nach unbenutztem Ablauf der Zahlungsfrist eine erste Mahnung an den Kunden mit einer
+weiteren Zahlungsfrist von 10 Tagen und dem Hinweis auf die Verrechnung von Mahngebühren im Falle einer weiteren
+Mahnung. Wird der ersten Mahnung nicht Folge geleistet, so erfolgt eine zweite Mahnung mit einer letzten Zahlungsfrist
+von 5 Tagen und dem Hinweis der Unterbrechung der Energielieferung bei erneutem Ausbleiben der Zahlung.
+5 Mahnungen des EWN können bei Bedarf als Verfügung mit Rechtsmittelbelehrung erlassen werden.
+Rechtsmittelinstanzen und Fristen richten sich nach Art. 16 dieses Reglements. Anstelle von Mahnungen mit
+Rechtsmittelbelehrung kann das EWN bei Bedarf bereits die Rechnung als Verfügung erlassen.
+6 Nach Ablauf der Zahlungsfrist werden dem Kunden die durch den Zahlungsverzug verursachten zusätzlichen
+Aufwendungen (Mahngebühren, Porto, Inkasso, Ein- und Ausschaltungen usw.) in Rechnung gestellt.
+7 Die Mahngebühren werden wie folgt festgelegt: Bei der ersten Zahlungserinnerung oder Mahnung werden keine
+Gebühren erhoben. Für jede allfällige weitere Mahnung beträgt die Mahngebühr Fr. 40.-- plus MwSt, hinzu kommen
+allfällige Inkasso- und Betreibungskosten.
+8 Bei allen Rechnungen und Zahlungen können Fehler und Irrtümer nachträglich während 5 Jahren ab Fälligkeit
+berichtigt werden.
+9 Bei Beanstandungen der Energiemessung ist der Kunde nicht berechtigt, die Zahlung der Rechnungsbeträge und die
+Leistung von Akontozahlungen zu verweigern. Bestrittene Forderungen gegenüber dem EWN dürfen nicht mit dessen
+Guthaben aus Stromlieferungen verrechnet werden.
 
 Art. 16
 
 Rechtsmittel
 
-16.1
-
-Einsprachen gegen die Anwendung dieses Reglementes und der sich darauf stützenden
-Ausführungsvorschriften sowie der Tarife sind schriftlich bei der Direktion des Werkes einzureichen.
-
-16.2
-
-Gegen Verfügungen und Einspracheentscheide der Direktion des Werkes kann binnen 20 Tagen nach erfolgter
-Zustellung beim Verwaltungsrat des Werkes Beschwerde erhoben werden.
-
-16.3
-
-Verfügungen und Entscheide des Verwaltungsrates können binnen 20 Tagen nach erfolgter Zustellung beim
-Verwaltungsgericht angefochten werden.
-
-16.4
-
-Nach unbenütztem Ablauf der Beschwerdefrist treten die Verfügungen in Rechtskraft. Im Betreibungsverfahren
-sind sie gemäss Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs 7 vollstreckbaren
+1 Einsprachen gegen die Anwendung dieses Reglements und der sich darauf stützenden Ausführungsvorschriften
+sowie der Preise sind schriftlich bei der EWN-Direktion einzureichen.
+2 Gegen Verfügungen und Einspracheentscheide der EWN-Direktion kann binnen 20 Tagen nach erfolgter Zustellung
+beim EWN-Verwaltungsrat Beschwerde erhoben werden.
+3 Verfügungen und Entscheide des EWN-Verwaltungsrates können binnen 20 Tagen nach erfolgter Zustellung beim
+Verwaltungsgericht des Kantons NW angefochten werden.
+4 Nach unbenütztem Ablauf der Beschwerdefrist treten die Verfügungen in Rechtskraft. Im Betreibungsverfahren sind
+die Verfügungen gemäss Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs 6 vollstreckbaren
 Gerichtsurteilen gleichgestellt.
+
+V.
+
+SCHLUSSBESTIMMUNGEN
 
 Art. 17
 
-Rechtskraft
+Inkrafttreten
 
-17.1
+Das vorliegende Reglement tritt per 1. Januar 2007 in Kraft. Es ersetzt das Reglement über die Abgabe elektrischer
+Energie vom 1. April 1986 7 samt Nachträgen und Änderungen. Das vorliegende Reglement ist im Amtsblatt zu
+veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+Endnoten
+1
 
-Dieses Reglement tritt unter dem Vorbehalt der Genehmigung durch den Landrat auf den 1. April 1986 in Kraft.
-Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+A 2007, 42
 
-17.2
+2
 
-Das Reglement vom 14. April 1971 für die Abgabe elektrischer Energie und die Bestimmungen vom 4.
-September 1979 für den Anschluss von elektrischen Raumheizungen im Versorgunsgebiet des EWN treten am 1.
-April 1986 ausser Kraft.
+NG 642.1
 
-Stans, den 18. Februar 1986
-VERWALTUNGSRAT DES KANTONALEN
-ELEKTRIZITÄTSWERKES NIDWALDEN
-Der Präsident:
-Dr. Hugo Waser
-Der Vizepräsident:
-Paul Niederberger
+3
+
+SR 734.27
+
+4
+
+SR 734.0; 734.1; 734.2; 734.26; 734.27; etc.
+
+5
+
+SR 941.20
+
+6
+
+SR 281.1
+
+7
+
+A 1986, 385
