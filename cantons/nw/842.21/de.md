@@ -3,17 +3,17 @@ jurisdiction: "NW"
 number: "842.21"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/63474/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12098"
 format: "pdf"
 ---
 
 842.21 Ausführungsbestimmungen zur Vereinbarung über die Fischerei im
 Vierwaldstättersee
-vom 08. August 1994
+vom 08. August 1994 1
 Die Fischereikommission,
-gestützt auf § 2 der Interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee vom 29. September 1978 1 ,
+gestützt auf § 2 der Interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee vom 29. September 1978 2 ,
 erlässt:
 I.
 
@@ -124,7 +124,7 @@ Fang und Handel von Fischnährtieren
 Der Fang von Fischnährtieren erfordert eine Bewilligung der kantonalen Behörde.
 § 11
 
-Köderfische 5
+Köderfische 7
 
 1 Die Verwendung von lebenden Köderfischen ist ausserhalb der inneren Uferzone nach Schifffahrtsgesetzgebung
 (150 m), sowie im ganzen Urnersee südlich der Linie "Treib" – "Bahnwärterhaus" (Koord. 689 280 / 204 830) und in der
@@ -180,11 +180,11 @@ aufweisen. Anstelle der Hegene ist der Jucker erlaubt.
 verwendet werden.
 4 Bei der Schleppfischerei mit Seehunden, mit Einzelschnüren oder der Tiefseeschleike dürfen max. zehn Köder
 verwendet werden. Wird nur ein Seehund verwendet, sind max. 6 Köderschnüre zwischen Boot und Seehund erlaubt.
-5 Das Boot ist gemäss den Schifffahrtsvorschriften zu kennzeichnen 5 .
+5 Das Boot ist gemäss den Schifffahrtsvorschriften zu kennzeichnen 7 .
 
 § 17
 
-... 5
+... 7
 
 § 18
 
@@ -206,35 +206,35 @@ Schonzeiten
 Schonzeiten:
 Forellen
 
-1. Okt. - 25. Dez. 4
+1. Okt. – 25. Dez. 6
 
 Rötel (Seesaibling)
 
-1. Okt. - 25. Dez. 6
+1. Okt. – 25. Dez. 8
 
 Albeli
 
-1. Okt. - 25. Dez. 6
+1. Okt. – 25. Dez. 8
 
 Balchen/Felchen
 
-15. Okt. - 25. Dez. 6
+15. Okt. – 25. Dez. 8
 
 Edelfisch (sommerlaichender Felchen)
 
-1. Juli - 31. Dez.
+1. Juli – 31. Dez.
 
 Aesche
 
-15. Feb. - 30. April
+15. Feb. – 30. April
 
 Hecht
 
-1. März - 15. Mai
+1. März – 15. Mai
 
 Zander
 
-15. April - 31. Mai
+15. April – 31. Mai
 
 b.
 
@@ -256,11 +256,15 @@ Rötel
 
 Albeli
 
-22 cm 7
+22 cm 5
 
 Balchen/Felchen
 
 30 cm
+
+Balchen/Felchen im Alpnachersee
+
+25 cm 9
 
 Edelfisch (sommerlaichender Felchen)
 
@@ -283,11 +287,9 @@ Egli (Barsch)
 15 cm
 
 Aal
-
-50 cm
-
 c.
 
+50 cm
 Fangzahlbeschränkung
 
 § 21
@@ -313,7 +315,7 @@ b)
 
 vom 1. November bis Ende Februar in der Zeit von 20.00 Uhr bis 06.00 Uhr.
 2 Die Schleppangelfischerei ist nur bei Tageslicht gestattet.
-3 Die Nachtfischerei auf Aale und Trüschen ist von öffentlich zugängli-chen Ufern aus erlaubt.
+3 Die Nachtfischerei auf Aale und Trüschen ist von öffentlich zugänglichen Ufern aus erlaubt.
 4 Die Setzangelschnur darf nur von 18.00 Uhr bis 07.00 Uhr im See belassen werden.
 
 § 23
@@ -365,7 +367,7 @@ Gerätschaften usw.) werden mit der Erteilung der Bewilligung festgelegt.
 
 Beginn der Laichfischerei
 
-Der Beginn der Laichfischfänge wird durch die Geschäftsstelle festge-legt. Der Fang ist bis zum Ende der betreffenden
+Der Beginn der Laichfischfänge wird durch die Geschäftsstelle festgelegt. Der Fang ist bis zum Ende der betreffenden
 Schonzeit einzustellen, wenn kein Laichmaterial mehr gewonnen werden kann oder keine hinreichende Möglichkeit für
 die künstliche Erbrütung der Fischeier mehr besteht.
 § 29
@@ -392,7 +394,7 @@ Eigentum der Kantone und grundsätzlich wieder in das Stammgewässer zurückzuve
 
 Orientierung der Geschäftsstelle
 
-Die Geschäftsstelle ist über sämtliche Fischeinsätze und Veräusserun-gen von überschüssigem Brutmaterial zu
+Die Geschäftsstelle ist über sämtliche Fischeinsätze und Veräusserungen von überschüssigem Brutmaterial zu
 orientieren.
 c.
 
@@ -412,9 +414,9 @@ Fischwanderung zu erhalten, zu verbessern oder wieder herzustellen.
 
 Genehmigung, Veröffentlichung, Aufhebung bisheriger Bestimmungen
 
-1 Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidg. Departement des Innern 2 , durch
+1 Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidg. Departement des Innern 3 , durch
 
-Beschluss der Fischerei-kommission 3 auf den 1. Januar 1995 in Kraft.
+Beschluss der Fischerei-kommission 4 auf den 1. Januar 1995 in Kraft.
 2 Sie sind durch die Kantone zu veröffentlichen.
 3 Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der
 Fischereikommission aufgehoben.
@@ -422,29 +424,37 @@ Fischereikommission aufgehoben.
 Endnoten
 1
 
-NG 842.2
+A 1995, 165
 
 2
 
-7. November 1994
+NG 842.2
 
 3
 
-15. Dezember 1994
+7. November 1994
 
 4
 
-Fassung gemäss Beschluss der Fischereikommission vom 18. Juni 1998, A 1998, 2131; in Kraft seit 1. Dezember 1998
+15. Dezember 1994
 
 5
 
-Fassung gemäss Beschluss der Fischereikommission vom 13. Juni 2002, A 2002, 2039; in Kraft seit 1. Januar 2003
+Fassung gemäss Beschluss der Fischereikommission vom 03. November 1997, A 1997, 2006; in Kraft seit 1. Januar
+1998
 
 6
 
-Fassung gemäss Beschluss der Fischereikommission vom 06. Juni 2003, A 2003, 846; in Kraft seit 1. August 2003
+Fassung gemäss Beschluss der Fischereikommission vom 18. Juni 1998, A 1998, 2131; in Kraft seit 1. Dezember 1998
 
 7
 
-Fassung gemässe Beschluss der Fischereikommission vom 03. November 1997, A 1997, 2006; in Kraft seit 1. Januar
-1998
+Fassung gemäss Beschluss der Fischereikommission vom 13. Juni 2002, A 2002, 2039; in Kraft seit 1. Januar 2003
+
+8
+
+Fassung gemäss Beschluss der Fischereikommission vom 06. Juni 2003, A 2003, 846; in Kraft seit 1. August 2003
+
+9
+
+Fassung gemäss Beschluss der Fischereikommission vom 22. Juni 2006, A 2006, 1795; in Kraft seit 1. Januar 2007
