@@ -4,8 +4,8 @@ sr: "425.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1858_1858_1858"
 title: "Ordinanza del 4 ottobre 1982 sugli emolumenti dell'Istituto svizzero di diritto comparato"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1858_1858_1858/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1858_1858_1858-20030101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1858_1858_1858/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1858_1858_1858-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di diritto comparato
 
 425.15
 
-del 4 ottobre 1982 (Stato 10 dicembre 2002)
+del 4 ottobre 1982 (Stato 1° gennaio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 11 della legge federale del 6 ottobre 19781
@@ -56,20 +56,20 @@ RU 1982 1858
 1
 RS 425.1
 2
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 1995 (RU 1995
-3673).
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 1995
+(RU 1995 3673).
 3
-Nuovo testo giusta il n. I dell'O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002
-3869).
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3869).
 4
-Nuovo testo giusta il n. I dell'O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002
-3869).
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3869).
 
 1
 
 425.15
 
-Scienza e ricerca
+Diritto comparato
 
 Art. 45
 
@@ -105,7 +105,12 @@ Art. 6
 
 Servizi resi alle autorità
 
-1 I servizi resi dall’Istituto alle autorità federali sono gratuiti.
+1I
+
+servizi resi dall’Istituto alle autorità federali sono posti a carico delle stesse
+secondo i principi applicabili al computo delle prestazioni tra unità amministrative
+della Confederazione.8
+
 2 Se i pareri giuridici e le informazioni di cui agli articoli 2 e 3 sono destinati ad au-
 
 torità cantonali, le tariffe applicabili vengono dimezzate.
@@ -113,7 +118,7 @@ torità cantonali, le tariffe applicabili vengono dimezzate.
 
 amministrativo o giudiziario, sono fatturati a tariffa completa se le relative spese
 vanno a carico delle parti.
-Art. 6a8
+Art. 6a9
 
 Preventivo
 
@@ -129,20 +134,23 @@ L’Istituto può esigere un adeguato anticipo sulle spese o una cauzione.
 6
 7
 8
+9
 
 2
 
-Nuovo testo giusta il n. I dell'O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002
-3869).
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 1995 (RU 1995
-3673).
-Nuovo testo giusta il n. I dell'O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002
-3869).
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3869).
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 1995
+(RU 1995 3673).
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3869).
+Nuovo testo giusta il n. I dell’O dell’8 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006
+5703).
 Introdotto dal n.I dell’O del 3 ott. 1988, in vigore dal 1° gen. 1989 (RU 1988 1713).
 
-Emolumenti dell’Istituto svizzero di diritto comparato
+Emolumenti dell’Istituto svizzero di diritto comparato. O
 
-Art. 89
+Art. 810
 
 425.15
 
@@ -150,7 +158,7 @@ Riduzione degli emolumenti
 
 Qualora il debitore si trovi nell’indigenza o per altri giustificati motivi, l’Istituto può
 ridurre gli emolumenti o, in caso eccezionale, rinunciare alla loro riscossione.
-Art. 8a10
+Art. 8a11
 
 Decisione che fissa gli emolumenti e ricorsi
 
@@ -159,7 +167,7 @@ Decisione che fissa gli emolumenti e ricorsi
 
 Comitato dell’Istituto svizzero di diritto comparato. Sono applicabili le disposizioni
 della procedura amministrativa federale.
-Art. 8b11
+Art. 8b12
 
 Esigibilità
 
@@ -175,32 +183,33 @@ in caso di impugnazione, dal momento in cui la decisione sul ricorso è passata 
 
 2 Il termine di pagamento è di 30 giorni dal rilascio della fattura.
 
-Art. 912
+Art. 913
 
 Prescrizione
 
 1 Il credito relativo all’emolumento si prescrive in cinque anni.
-2 La prescrizione è interrotta da qualsiasi atto amministrativo inteso all’esazione
-dell’emolumento presso il debitore.
+2 La
 
+prescrizione è interrotta da qualsiasi atto amministrativo inteso all’esazione
+dell’emolumento presso il debitore.
 Art. 10
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1982.
 
-9
 10
 11
 12
+13
 
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 1995 (RU 1995
-3673).
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 1995
+(RU 1995 3673).
 Introdotto dal n. I dell’O del 3 ott. 1988 (RU 1988 1713). Nuovo testo giusta il n. I dell’O
 del 27 giu. 1995, in vigore dal 1° set. 1995 (RU 1995 3673).
 Introdotto dal n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 1995 (RU 1995 3673).
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 1995 (RU 1995
-3673).
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 1995
+(RU 1995 3673).
 
 3
 
@@ -208,4 +217,4 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 1995, in vigore dal 1° set. 199
 
 4
 
-Scienza e ricerca
+Diritto comparato
