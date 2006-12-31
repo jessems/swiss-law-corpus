@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 20 dicembre 2005)
+del 10 novembre 1993 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -582,10 +582,9 @@ Art. 15
 Importo massimo del guadagno annuo assicurato in caso di indennità
 giornaliera e in caso di rendita di invalidità
 
-1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capo-
+1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capover-
 
-verso 4 della legge necessario per determinare l’indennità giornaliera e la rendita
-d’invalidità secondo l’articolo 40 capoverso 3 della legge ammonta a 133 798 franchi.41
+so 4 della legge necessario per determinare l’indennità giornaliera e la rendita d’invalidità secondo l’articolo 40 capoverso 3 della legge ammonta a 137 545 franchi.41
 2 Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in
 
 considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro
@@ -609,7 +608,11 @@ dal reddito lordo detratti i costi di produzione e, se del caso, gli ammortament
 perdite e le riserve. Se il reddito netto, segnatamente nella fase di costituzione
 dell’impresa, è eccessivamente basso, è considerato guadagno assicurato il valore
 obiettivo della prestazione di lavoro prodotta per l’impresa dall’assicurato.
+4 Le indennità supplementari regolari come quelle per ore supplementari, lavoro
 
+domenicale, notturno o a turni, l’indennità supplementare di rischio, l’indennità di
+residenza, gli assegni familiari e per figli sono considerati. I redditi in natura e i costi
+sono valutati secondo i prontuari valevoli in materia fiscale.
 39
 40
 41
@@ -618,10 +621,10 @@ obiettivo della prestazione di lavoro prodotta per l’impresa dall’assicurato
 8
 
 RS 832.10
-Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare, in
-vigore dal 1° gen. 1996 (RS 832.102).
-Nuovo testo giusta l’art. 7 dell’OAM concernente l’adeguamento, del 27 ott. 2004,
-in vigore dal 1° gen. 2005 (RS 833.12).
+Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare,
+in vigore dal 1° gen. 1996 (RS 832.102).
+Nuovo testo giusta l’art. 7 O AM concernente l’adeguamento, del 1° nov. 2006,
+in vigore dal 1° gen. 2007 (RS 833.12).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
 
@@ -629,11 +632,6 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 
 Ordinanza
 
-4 Le indennità supplementari regolari come quelle per ore supplementari, lavoro
-
-domenicale, notturno o a turni, l’indennità supplementare di rischio, l’indennità di
-residenza, gli assegni familiari e per figli sono considerati. I redditi in natura e i costi
-sono valutati secondo i prontuari valevoli in materia fiscale.
 5 È considerato guadagno assicurato per le persone che sono a casa, i figli che collaborano all’economia domestica o nell’impresa familiare senza un salario normale, il
 salario che dovrebbe essere pagato a un lavoratore estraneo per la stessa attività in
 seno alla famiglia in questione.
@@ -675,6 +673,7 @@ Cassa federale di compensazione e li conteggia con quest’ultima.44
 194745 sull’assicurazione per la vecchiaia e per i superstiti (OAVS) concernenti i
 contributi dovuti dagli assicurati attivi dopo i 65 rispettivamente dopo i 64 anni e
 concernenti le rimunerazioni di scarsa importanza provenienti da un’attività accessoria non sono applicabili.46
+
 43
 44
 45
@@ -1068,20 +1067,19 @@ scelta.
 gratuito cui avrebbe diritto.
 Art. 3467
 
-Ricorso di diritto amministrativo interposto dall’UFSP
+Ricorso interposto dall’UFSP
 
-1 I tribunali arbitrali cantonali di cui all’articolo 27 della legge, i tribunali cantonali
+1 I tribunali arbitrali cantonali di cui all’articolo 27 della legge e i tribunali cantonali
 
-delle assicurazioni di cui all’articolo 57 LPGA68 e la Commissione federale della
-protezione dei dati comunicano le loro decisioni all’Ufficio federale della sanità
-pubblica (UFSP).
+delle assicurazioni di cui all’articolo 57 LPGA comunicano le loro decisioni
+all’Ufficio federale della sanità pubblica (UFSP).
+2 L’UFSP è legittimato a impugnare tali decisioni davanti al Tribunale federale.
 
 63
 64
 65
 66
 67
-68
 
 Originario avanti art. 33. Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal
 1° lug. 2005 (RU 2005 2885).
@@ -1090,8 +1088,9 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 (RU 2002 3937).
 Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
 Originario art. 35. Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3937). Nuovo
-testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-RS 830.1
+testo giusta il n. II 99 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore
+dal 1° gen. 2007 (RU 2006 4705).
 
 15
 
@@ -1099,11 +1098,7 @@ RS 830.1
 
 Assicurazione militare
 
-2 L’UFSP è legittimato a impugnare tali decisioni con ricorso di diritto amministra-
-
-tivo al Tribunale federale.
-
-Sezione 4a:69 Comunicazione di dati
+Sezione 4a:68 Comunicazione di dati
 Art. 34a
 
 Spese di comunicazione e di pubblicazione dei dati
@@ -1112,18 +1107,18 @@ Spese di comunicazione e di pubblicazione dei dati
 
 se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche
 particolari. L’importo di questo emolumento corrisponde a quelli fissati negli articoli
-14 e 16 dell’ordinanza del 10 settembre 196970 sulle tasse e spese nella procedura
+14 e 16 dell’ordinanza del 10 settembre 196969 sulle tasse e spese nella procedura
 amministrativa.
 2 Per le pubblicazioni di cui all’articolo 95a capoverso 4 della legge è riscosso un
 emolumento a copertura delle spese.
 3 L’emolumento può essere ridotto o condonato se l’assoggettato è indigente o per
 
 altri motivi giustificati.
-Art. 34b71
-Art. 3572
+Art. 34b70
+Art. 3571
 
-Sezione 5:73 Gestione dell’assicurazione militare74
-Art. 35a75
+Sezione 5:72 Gestione dell’assicurazione militare73
+Art. 35a74
 1 L’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) gestisce
 
 l’assicurazione militare come assicurazione sociale specifica conformemente
@@ -1135,9 +1130,11 @@ dell’accordo l’INSAI stabilisce l’organizzazione e lo statuto del
 personale.
 3 In caso di richieste di risarcimento per affezioni di civili che, secondo la legge
 
-militare del 3 febbraio 199576, sono a carico della Confederazione, l’assicurazione
+militare del 3 febbraio 199575, sono a carico della Confederazione, l’assicurazione
 militare chiarisce i fatti per il Centro danni del Dipartimento federale della difesa,
+della protezione della popolazione e dello sport e, eventualmente, effettua una valutazione medica.
 
+68
 69
 70
 71
@@ -1145,7 +1142,6 @@ militare chiarisce i fatti per il Centro danni del Dipartimento federale della d
 73
 74
 75
-76
 
 16
 
@@ -1164,47 +1160,46 @@ RS 510.10
 
 Ordinanza
 
-della protezione della popolazione e dello sport e, eventualmente, effettua una valutazione medica.
-Art. 35b77
+Art. 35b76
 
-Sezione 6:78 Disposizioni finali
+Sezione 6:77 Disposizioni finali
 Art. 36
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 20 marzo 196479 sull’assicurazione militare e il decreto federale
-dell’8 maggio 196880 che mette i civili al beneficio dell’assicurazione militare sono
+L’ordinanza del 20 marzo 196478 sull’assicurazione militare e il decreto federale
+dell’8 maggio 196879 che mette i civili al beneficio dell’assicurazione militare sono
 abrogati.
 Art. 37
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 28 ottobre 199281 concernente l’adeguamento delle
+1. L’ordinanza del 28 ottobre 199280 concernente l’adeguamento delle
 prestazioni dell’assicurazione militare all’evoluzione dei salari e dei prezzi è
 modificata come segue:
 Art. 5 e 7
 Abrogati
-2. L’ordinanza del 22 febbraio 198982 sull’impiego di personale in azioni di
+2. L’ordinanza del 22 febbraio 198981 sull’impiego di personale in azioni di
 preservazione della pace e di buoni uffici è modificata come segue:
 Art. 8 cpv. 1 e 3
 ...
-Art. 3883
+Art. 3882
 Art. 39
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
 
+76
 77
 78
 79
 80
 81
 82
-83
 
 Abrogato dal n. I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
-Originaria sez. 5.
+Originaria Sez. 5.
 [RU 1964 257, 1971 994, 1983 1826, 1992 2100]
 [RU 1968 622, 1979 14]
 [RU 1992 2101, 1994 2485 art. 6]
