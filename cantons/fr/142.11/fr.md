@@ -1,32 +1,27 @@
 ---
 jurisdiction: "FR"
 number: "142.11"
-title: "Verordnung über die Klassifikation der Gemeinden für die Jahre 2005 und 2006"
+title: "Verordnung über die Klassifikation der Gemeinden für die Jahre 2007 und 2008"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/29092/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6138"
 format: "pdf"
 ---
 
 142.11
 Ordonnance
-du 31 août 2004
+du 19 septembre 2006
 
 relative à la classification des communes pour les années
-2005 et 2006
+2007 et 2008
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 23 novembre 1989 sur le calcul de la capacité financière et la
 classification des communes ;
 Considérant :
-L’ordonnance du 16 septembre 2002 relative à la classification des
-communes pour les années 2003 et 2004 arrive à échéance le 31 décembre
-2004.
-Etant donné l’approbation de la convention de fusion par les assemblées
-communales respectives, la présente ordonnance tient déjà compte des
-nouvelles communes entrant en vigueur au 1er janvier 2005, soit Cugy et
-La Folliaz.
+L’ordonnance du 31 août 2004 relative à la classification des communes
+pour les années 2005 et 2006 arrive à échéance le 31 décembre 2006.
 Sur la proposition de la Direction des institutions, de l’agriculture et des
 forêts,
 
@@ -36,10 +31,10 @@ Les communes du canton sont réparties comme il suit en six classes :
 
 Districts
 
-Classification 2003/04
+Classification 2005/06
 (ancienne)
 
-Classification 2005/06
+Classification 2007/08
 (nouvelle)
 
 Indice total
@@ -50,18 +45,38 @@ Indice total
 
 Classe
 
+3
+6
+5
+3
+3
+
+105,39
+70,93
+84,27
+126,36
+103,85
+
+3
+6
+5
 2
-
-110,02
-
 3
 
 Communes
 
 DISTRICT DE LA SARINE
 Arconciel
+Autafond
+Autigny
+Avry
+Belfaux
 
-120,91
+110,02
+69,67
+83,86
+115,89
+106,77
 
 1
 
@@ -69,118 +84,22 @@ Arconciel
 
 Classification des communes – O
 
-Autafond
-Autigny
-Avry
-Belfaux
-La Brillaz
-Chénens
-Chésopelloz
-Corminbœuf
-Corpataux-Magnedens
-Corserey
-Cottens
-Ependes
-Farvagny
-Ferpicloz
-Fribourg
-Givisiez
-Le Glèbe
-Granges-Paccot
-Grolley
-Hauterive
-Marly
-Matran
-Le Mouret
-Neyruz
-Noréaz
-Pierrafortscha
-Ponthaux
-Prez-vers-Noréaz
-Rossens
-Senèdes
-La Sonnaz
-Treyvaux
-Villars-sur-Glâne
-Villarsel-sur-Marly
-Vuisternens-en-Ogoz
+Districts
 
-71,58
-80,22
-111,83
-101,26
-96,24
-80,14
-188,51
-118,25
-92,27
-76,07
-91,67
-95,93
-81,95
-235,95
-141,41
-138,99
-80,18
-158,51
-87,58
-86,78
-120,09
-101,28
-90,21
-102,06
-85,03
-165,21
-84,35
-85,17
-97,09
-95,91
-87,38
-75,77
-168,69
-95,02
-81,21
+Classification 2005/06
+(ancienne)
 
-6
-5
-3
-3
-4
-5
-1
-3
-4
-6
-4
-4
-5
-1
-2
-2
-5
-1
-5
-5
-3
-3
-4
-3
-5
-1
-5
-5
-4
-4
-5
-6
-1
-4
-5
+Classification 2007/08
+(nouvelle)
 
-69,67
-83,86
-115,89
-106,77
+Indice total
+
+Classe
+
+Indice total
+
+Classe
+
 94,44
 80,70
 209,82
@@ -213,10 +132,6 @@ Vuisternens-en-Ogoz
 96,87
 78,86
 
-6
-5
-3
-3
 4
 5
 1
@@ -249,26 +164,103 @@ Vuisternens-en-Ogoz
 4
 6
 
-5
+94,06
+86,26
+202,47
+125,46
+90,17
+79,13
+91,94
+97,61
+87,70
+237,62
+137,02
+147,49
+81,59
+135,83
+95,12
+86,75
+118,73
+111,03
+93,07
+111,50
+84,51
+168,48
+83,98
+93,50
+101,81
+95,21
+92,08
+76,52
+156,42
+107,17
+82,29
+
 4
 5
-
-86,13
-94,97
-81,88
-
-5
+1
+2
+4
+6
+4
 4
 5
+1
+2
+2
+5
+2
+4
+5
+2
+3
+4
+3
+5
+1
+5
+4
+3
+4
+4
+6
+1
+3
+5
 
-DISTRICT DE LA SINGINE
-Alterswil
-Bösingen
-Brünisried
+Communes
 
-84,39
-94,42
-79,82
+La Brillaz
+Chénens
+Chésopelloz
+Corminbœuf
+Corpataux-Magnedens
+Corserey
+Cottens
+Ependes
+Farvagny
+Ferpicloz
+Fribourg
+Givisiez
+Le Glèbe
+Granges-Paccot
+Grolley
+Hauterive (FR)
+Marly
+Matran
+Le Mouret
+Neyruz
+Noréaz
+Pierrafortscha
+Ponthaux
+Prez-vers-Noréaz
+Rossens
+Senèdes
+La Sonnaz
+Treyvaux
+Villars-sur-Glâne
+Villarsel-sur-Marly
+Vuisternens-en-Ogoz
 
 2
 
@@ -276,6 +268,124 @@ Brünisried
 
 Classification des communes – O
 
+Districts
+
+Classification 2005/06
+(ancienne)
+
+Classification 2007/08
+(nouvelle)
+
+Indice total
+
+Classe
+
+Indice total
+
+Classe
+
+5
+4
+5
+3
+5
+5
+6
+6
+5
+4
+5
+6
+5
+3
+3
+4
+4
+4
+6
+
+84,79
+96,44
+84,89
+105,44
+90,32
+81,81
+79,50
+77,16
+82,94
+93,48
+85,57
+81,45
+79,93
+113,29
+101,09
+99,77
+97,54
+97,25
+74,86
+
+5
+4
+5
+3
+4
+5
+6
+6
+5
+4
+5
+5
+6
+3
+3
+4
+4
+4
+6
+
+6
+5
+4
+3
+6
+5
+4
+4
+2
+4
+6
+
+78,03
+88,55
+91,58
+109,35
+69,35
+87,72
+101,99
+93,39
+117,55
+98,10
+84,20
+
+6
+5
+4
+3
+6
+5
+3
+4
+3
+4
+5
+
+Communes
+
+DISTRICT DE LA SINGINE
+Alterswil
+Bösingen
+Brünisried
 Düdingen
 Giffers
 Heitenried
@@ -293,40 +403,9 @@ Ueberstorf
 Wünnewil-Flamatt
 Zumholz
 
-101,37
-88,04
-77,92
-73,18
-75,58
-80,90
-84,79
-81,84
-76,61
-83,07
-117,24
-99,59
-100,89
-95,58
-92,46
-70,48
-
-3
-5
-6
-6
-6
-5
-5
-5
-6
-5
-3
-4
-3
-4
-4
-6
-
+86,13
+94,97
+81,88
 102,33
 88,99
 79,93
@@ -344,38 +423,18 @@ Zumholz
 93,68
 74,28
 
-3
-5
-5
-6
-6
-5
-4
-5
-6
-5
-3
-3
-4
-4
-4
-6
-
-81,35
-90,87
-92,63
-123,24
-67,72
-83,60
-94,23
-
-5
-4
-4
-2
-6
-5
-4
+DISTRICT DE LA GRUYÈRE
+Bas-Intyamon
+Botterens
+Broc
+Bulle
+Cerniat
+Charmey
+Châtel-sur-Montsalvens
+Corbières
+Crésuz
+Echarlens
+Grandvillard
 
 79,25
 86,06
@@ -384,49 +443,33 @@ Zumholz
 70,99
 83,28
 93,42
-
-6
-5
-4
-3
-6
-5
-4
-
-92,62
-139,25
-90,00
-76,40
-87,60
-82,22
-76,02
-64,84
-84,39
-99,89
-87,96
-87,01
-86,47
-92,32
-
-4
-2
-4
-6
-5
-5
-6
-6
-5
-4
-5
-5
-5
-4
-
 91,75
 126,94
 93,85
 75,90
+
+3
+
+142.11
+
+Classification des communes – O
+
+Districts
+
+Classification 2005/06
+(ancienne)
+
+Classification 2007/08
+(nouvelle)
+
+Indice total
+
+Classe
+
+Indice total
+
+Classe
+
 89,44
 81,61
 75,21
@@ -437,72 +480,6 @@ Zumholz
 85,91
 86,87
 91,69
-
-4
-2
-4
-6
-4
-5
-6
-6
-5
-4
-5
-5
-5
-4
-
-DISTRICT DE LA GRUYÈRE
-Bas-Intyamon
-Botterens
-Broc
-Bulle
-Cerniat
-Charmey
-Châtel-surMontsalvens
-Corbières
-Crésuz
-Echarlens
-Grandvillard
-Gruyères
-Hauteville
-Haut-Intyamon
-Jaun
-Marsens
-Morlon
-Le Pâquier
-Pont-en-Ogoz
-Pont-la-Ville
-Riaz
-
-3
-
-142.11
-
-Classification des communes – O
-
-La Roche
-Sâles
-Sorens
-Vaulruz
-Villarvolard
-Vuadens
-
-78,97
-80,32
-77,60
-80,94
-84,77
-84,01
-
-5
-5
-6
-5
-5
-5
-
 98,22
 80,51
 81,44
@@ -512,64 +489,54 @@ Vuadens
 
 4
 5
+6
+6
+5
+4
+5
+5
+5
+4
+4
+5
 5
 6
 5
 5
 
-93,34
-113,53
-92,31
-96,69
-111,71
-94,54
-117,89
-85,62
-88,81
-94,96
-231,94
-84,52
-124,33
-88,05
-95,70
-93,20
-79,15
-127,80
-78,30
-110,40
-152,84
-85,84
-85,36
-81,05
-85,73
-96,42
+89,04
+82,70
+75,16
+66,13
+88,07
+99,05
+88,62
+88,71
+90,84
+91,76
+107,42
+79,95
+84,53
+81,08
+85,30
+85,99
 
-4
-3
-4
-4
-3
-4
-3
 5
-4
-4
-1
 5
-2
-5
-4
-4
-5
-2
 6
-3
-2
+6
 5
-5
+4
 5
 5
 4
+4
+3
+6
+5
+5
+5
+5
 
 98,07
 109,09
@@ -587,16 +554,6 @@ Vuadens
 85,90
 95,17
 100,23
-83,52
-130,92
-77,56
-116,40
-157,82
-91,68
-83,35
-82,93
-89,70
-89,22
 
 4
 3
@@ -614,29 +571,59 @@ Vuadens
 5
 4
 3
-5
-2
-6
+
+110,01
+108,81
+112,99
+101,02
+93,42
+94,23
+138,51
+94,66
+90,45
+82,19
+232,88
+88,16
+132,89
+90,03
+97,17
+104,88
+
 3
+3
+3
+3
+4
+4
 2
 4
+4
 5
+1
 5
+2
 4
 4
+3
 
-77,26
-80,12
+Communes
 
-6
-5
-
-75,17
-79,40
-
-6
-6
-
+Gruyères
+Hauteville
+Haut-Intyamon
+Jaun
+Marsens
+Morlon
+Le Pâquier
+Pont-en-Ogoz
+Pont-la-Ville
+Riaz
+La Roche
+Sâles
+Sorens
+Vaulruz
+Villarvolard
+Vuadens
 DISTRICT DU LAC
 Barberêche
 Bas-Vully
@@ -654,20 +641,6 @@ Haut-Vully
 Jeuss
 Kerzers
 Kleinbösingen
-Lurtigen
-Meyriez
-Misery-Courtion
-Morat
-Muntelier
-Ried bei Kerzers
-Salvenach
-Ulmiz
-Villarepos
-Wallenried
-
-DISTRICT DE LA GLÂNE
-Auboranges
-Billens-Hennens
 
 4
 
@@ -675,79 +648,106 @@ Billens-Hennens
 
 Classification des communes – O
 
-Chapelle
-85,86
-Le Châtelard
-61,33
-Châtonnaye
-73,11
-Ecublens
-77,36
-Fusion 01.01.2005
-La Folliaz
-Grangettes
-65,65
-Massonnens
-71,50
-Mézières
-74,41
-Montet
-82,31
-Romont
-126,45
-Rue
-79,22
-Siviriez
-71,98
-Torny
-81,76
-Ursy
-79,66
-Villaz-Saint-Pierre
-84,63
-Villorsonnens
-73,00
-Vuarmarens
-74,15
-Vuisternens-devant-Romont 72,57
+Classification 2005/06
+(ancienne)
 
-5
-6
-6
-6
-6
-6
-6
+Classification 2007/08
+(nouvelle)
+
+Indice total
+
+Classe
+
+Indice total
+
+Classe
+
+83,52
+130,92
+77,56
+116,40
+157,82
+91,68
+83,35
+82,93
+89,70
+89,22
+
 5
 2
-5
 6
+3
+2
+4
 5
 5
-5
-6
-6
-6
+4
+4
 
+79,67
+133,94
+83,34
+114,59
+152,23
+95,94
+87,52
+76,83
+90,60
+91,75
+
+6
+2
+5
+3
+2
+4
+5
+6
+4
+4
+
+Auboranges
+75,17
+Billens-Hennens
+79,40
+Chapelle
 90,92
+Le Châtelard
 63,16
+Châtonnaye
 74,79
+Ecublens
 77,39
+La Folliaz
 77,10
+Grangettes
 67,56
+Massonnens
 72,33
+Mézières
 76,99
+Montet
 83,43
+Romont
 115,39
+Rue
 78,05
+Siviriez
 73,00
+Torny
 84,00
+Ursy
 82,09
+Villaz-Saint-Pierre
 86,76
+Villorsonnens
 73,95
+Vuarmarens
 76,00
-73,72
+Vuisternens-devant-Romont 73,72
 
+6
+6
 4
 6
 6
@@ -766,6 +766,86 @@ Vuisternens-devant-Romont 72,57
 6
 6
 6
+
+77,75
+75,95
+91,34
+63,38
+77,07
+81,33
+76,81
+68,66
+73,37
+78,02
+84,99
+102,51
+79,43
+76,42
+85,84
+89,16
+85,90
+73,92
+75,74
+76,82
+
+6
+6
+4
+6
+6
+5
+6
+6
+6
+6
+5
+3
+6
+6
+5
+5
+5
+6
+6
+6
+
+Districts
+Communes
+
+Lurtigen
+Meyriez
+Misery-Courtion
+Morat
+Muntelier
+Ried bei Kerzers
+Salvenach
+Ulmiz
+Villarepos
+Wallenried
+DISTRICT DE LA GLÂNE
+
+DISTRICT DE LA BROYE
+5
+
+142.11
+
+Classification des communes – O
+
+Districts
+
+Classification 2005/06
+(ancienne)
+
+Classification 2007/08
+(nouvelle)
+
+Indice total
+
+Classe
+
+Indice total
+
+Classe
 
 80,52
 86,86
@@ -787,6 +867,17 @@ Vuisternens-devant-Romont 72,57
 84,06
 77,04
 72,23
+77,09
+82,22
+88,79
+73,81
+88,77
+87,75
+74,77
+71,62
+77,66
+72,89
+64,42
 
 5
 5
@@ -808,8 +899,90 @@ Vuisternens-devant-Romont 72,57
 5
 6
 6
+6
+5
+5
+6
+5
+5
+6
+6
+6
+6
+6
 
-DISTRICT DE LA BROYE
+80,25
+89,59
+104,26
+73,17
+98,63
+93,89
+99,65
+93,14
+81,24
+105,56
+78,85
+96,16
+92,89
+88,07
+90,44
+84,95
+80,83
+84,01
+77,71
+73,68
+78,29
+80,52
+89,60
+79,04
+89,31
+90,50
+77,13
+76,55
+80,33
+76,01
+73,98
+
+6
+5
+3
+6
+4
+4
+4
+4
+5
+3
+6
+4
+4
+5
+4
+5
+5
+5
+6
+6
+6
+6
+5
+6
+5
+4
+6
+6
+6
+6
+6
+
+4
+
+95,50
+
+4
+
+Communes
+
 Bussy
 Châbles
 Châtillon
@@ -830,57 +1003,6 @@ Montagny
 Les Montets
 Morens
 Murist
-
-84,54
-89,57
-95,25
-69,54
-100,14
-
-5
-4
-4
-6
-3
-
-Fusion 01.01.2005
-
-–
-94,83
-80,41
-107,89
-84,46
-101,36
-94,25
-84,61
-89,90
-80,86
-80,20
-83,65
-84,02
-72,01
-
-–
-4
-5
-3
-5
-3
-4
-5
-4
-5
-5
-5
-5
-6
-
-5
-
-142.11
-
-Classification des communes – O
-
 Nuvilly
 Prévondavaux
 Rueyres-les-Prés
@@ -893,65 +1015,33 @@ Vernay
 Villeneuve
 Vuissens
 
-77,10
-85,48
-89,35
-72,21
-87,21
-87,19
-79,06
-75,29
-–
-74,28
-65,54
-
-6
-5
-4
-6
-5
-5
-6
-6
-–
-6
-6
-
-77,09
-82,22
-88,79
-73,81
-88,77
-87,75
-74,77
-71,62
-77,66
-72,89
-64,42
-
-6
-5
-5
-6
-5
-5
-6
-6
-6
-6
-6
-
-4
-5
-3
-6
-4
-5
-6
-6
-6
+DISTRICT DE LA VEVEYSE
+Attalens
 
 93,76
+
+6
+
+142.11
+
+Classification des communes – O
+
+Districts
+
+Classification 2005/06
+(ancienne)
+
+Classification 2007/08
+(nouvelle)
+
+Indice total
+
+Classe
+
+Indice total
+
+Classe
+
 85,27
 108,34
 72,39
@@ -961,7 +1051,6 @@ Vuissens
 78,79
 72,46
 
-4
 5
 3
 6
@@ -971,8 +1060,26 @@ Vuissens
 6
 6
 
-DISTRICT DE LA VEVEYSE
-Attalens
+86,10
+104,36
+74,08
+98,17
+86,35
+83,04
+79,18
+73,60
+
+5
+3
+6
+4
+5
+5
+6
+6
+
+Communes
+
 Bossonnens
 Châtel-Saint-Denis
 Le Flon
@@ -982,18 +1089,8 @@ Saint-Martin
 Semsales
 La Verrerie
 
-92,75
-87,08
-106,81
-72,08
-99,73
-86,33
-73,44
-77,99
-72,81
-
 Art. 2
-Cette classification entre en vigueur le 1er janvier 2005 pour valoir
-jusqu’au 31 décembre 2006.
+Cette ordonnance entre en vigueur le 1er janvier 2007 pour valoir jusqu’au
+31 décembre 2008.
 
-6
+7
