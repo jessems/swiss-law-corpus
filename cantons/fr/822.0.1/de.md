@@ -1,444 +1,884 @@
 ---
 jurisdiction: "FR"
 number: "822.0.1"
-title: "Spitalgesetz"
+title: "Gesetz über das Freiburger Spitalnetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25192/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/25193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5596"
 format: "pdf"
 ---
 
 822.0.1
-Spitalgesetz
-vom 23. Februar 1984
+Gesetz
+vom 27. Juni 2006
+
+über das Freiburger Spitalnetz (FSNG)
 
 Der Grosse Rat des Kantons Freiburg
-nach Einsicht in die Botschaft des Staatsrates vom 2. November 1982;
+gestützt auf den Artikel 68 der Verfassung des Kantons Freiburg vom 16.
+Mai 2004;
+nach Einsicht in die Botschaft des Staatsrats vom 13. März 2006;
 auf Antrag dieser Behörde,
 
 beschliesst:
-ERSTES KAPITEL
+1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-Geltungsbereich
-Dieses Gesetz betrifft die öffentlichen Spitäler mit Ausnahme der Artikel 5
-und 20 Abs. 1, die auch für die Privatspitäler gelten.
+Zweck
+1 Dieses Gesetz fasst die bestehenden öffentlichen Spitaleinrichtungen mit
+Ausnahme des Kantonalen Psychiatrischen Spitals Marsens im Freiburger
+Spitalnetz (FSN) zusammen, um eine gute Pflege zu gewährleisten, deren
+Kosten unter Kontrolle bleiben.
+2 Es regelt die Organisation, den Betrieb und die Finanzierung des FSN.
 Art. 2
-Begriffe
-1 Ein Spital ist eine Anstalt, die kranke und verletzte Personen zur Pflege
-aufnimmt und ärztliche Geburtshilfe gewährleistet.
-2 Ein Spital ist öffentlich, wenn es von einer öffentlich-rechtlichen
-Körperschaft getragen wird.
+Geltungsbereich
+Das Gesetz gilt für das FSN und seine Standorte sowie für das
+Interkantonale Spital der Broye; die besonderen Bestimmungen der
+interkantonalen Vereinbarung zwischen den Kantonen Freiburg und Waadt
+bleiben vorbehalten.
 Art. 3
-Verpflichtungen des Kantons und der Gemeinden
-1 Kanton und Gemeinden haben die Verpflichtung, Unterhalt und Betrieb
-der zur Deckung des Spitalpflegebedarfs der Bevölkerung notwendigen
-Spitäler zu gewährleisten.
-2 Um ihren Verpflichtungen nachzukommen, bilden die Gemeinden in
-jedem Bezirk, unter Vorbehalt von Artikel 30 und gemäss Gesetz über die
-Gemeinden, einen Gemeindeverband.
-3 Für den Unterhalt und den Betrieb eines Regionalspitals können sich die
-Gemeinden mehrerer Bezirke zu einem Verband zusammenschliessen,
-wobei die gleichen gesetzlichen Bestimmungen massgebend sind wie für
-die Bezirksspitäler.
+Vorbehalt
+Die Bestimmungen des Gesundheitsgesetzes über den Betrieb der
+Institutionen des Gesundheitswesens bleiben vorbehalten.
 
 1
 
-Spitalgesetz
+Freiburger Spitalnetz – G
 
 822.0.1
 
 Art. 4
-Spitalmedizinische Gesamtplanung
-1 Nach Anhören der interessierten Kreise stellt der Staatsrat eine
-spitalmedizinische Gesamtplanung auf.
-2 Die spitalmedizinische Gesamtplanung bezweckt die genaue Ermittlung
-des spital- und sozialmedizinischen Pflegebedarfs der Bevölkerung und die
-Bestimmung der geeigneten Mittel und Wege einer rationellen und
-wirtschaftlich bestmöglichen Bedarfsdeckung. Sie wird dem Grossen Rat
-vorgestellt.
-3 Die Träger der Spitäler haben diese zu befolgen.
-Art. 5 und 6
-...
-Art. 7
-Beratende Kommission für Verwaltungsangelegenheiten
-1 Der Staatsrat ernennt eine 13 Mitglieder umfassende, beratende
-Kommission für Spitalverwaltungsangelegenheiten; dieser Ausschuss steht
-unter dem Vorsitz des Direktionsvorstehers.
-2 Die Organisation dieser Kommission wird in der Ausführungsverordnung
-festgelegt.
-Art. 8
 
-Zuständigkeitsbereich der beratenden Kommission für
-Verwaltungsangelegenheiten
-In den Zuständigkeitsbereich der beratenden Kommission für
-Verwaltungsangelegenheiten fallen folgende Befugnisse:
-a) beratendes Organ des Staatsrates und der Direktion, die für die
-Institutionen des Gesundheitswesens zuständig ist 1) (die Direktion), für
-in Verwaltungsfragen der öffentlichen Spitäler zu treffende
-Massnahmen;
-b) Stellungnahme
-bei
-Bauprojekten,
-Vergrösserungsund
-Renovationsprojekten öffentlicher Spitäler;
-c) Stellungnahme bei Betriebskostenvoranschlag und Jahresrechnung der
-öffentlichen Spitäler;
-d) Stellungnahme zu den spitalmedizinischen Planungsgrundsätzen.
+Einsetzung des FSN
+a) Stellung und Sitz
+1
+Das FSN ist eine öffentlich-rechtliche Anstalt mit eigener
+Rechtspersönlichkeit. Es wird administrativ der für das Gesundheitswesen
+zuständigen Direktion 1) des Staatsrats zugewiesen.
+2 Es ist selbständig in den Grenzen des Gesetzes.
+3 Es hat seinen Sitz in Freiburg.
 1) Heute: Direktion für Gesundheit und Soziales.
 
+Art. 5
+b) Tätigkeiten
+1 Das FSN erteilt Leistungen auf den folgenden Gebieten:
+a) stationäre Pflege;
+b) ambulante Pflege;
+c) Notfallpflege;
+d) Prävention;
+e) Unterstützung der kranken Person in sozialen Belangen;
+f) Lehre und Forschung.
+2 Weitere Gebiete, namentlich den Ambulanzdienst, kann es nur mit der
+Zustimmung des Staatsrats übernehmen.
+3 Der Staatsrat setzt in einem Auftrag die Leistungen des FSN fest.
+4 Er setzt auch die Leistungen des Interkantonalen Spitals der Broye für
+Freiburger Patientinnen und Patienten in einem Auftrag fest; der
+Verwaltungsrat des FSN wird vorher angehört.
+Art. 6
+Pflichten gegenüber den Patientinnen und Patienten
+1 Das FSN ist verpflichtet, jederzeit alle kranken, verletzten oder
+behinderten Personen und schwangeren Frauen, die der Betreuung
+bedürfen, aufzunehmen, ärztlich zu untersuchen und wenn nötig zu
+behandeln, sofern es über das nötige Personal, die nötigen Räume und
+Anlagen verfügt.
+2 Sind die erforderlichen Voraussetzungen nicht erfüllt, so muss es sie an
+andere stationäre oder nicht stationäre Einrichtungen weiterleiten.
+3 Das FSN erteilt die Spitalpflege, indem es die Patientinnen und Patienten
+in ihrer Ganzheit berücksichtigt, ihre Freiheit, Würde, Integrität und den
+Schutz der Personendaten wahrt.
+
+2
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+4 Es stellt sicher, dass die Patientin oder der Patient durch die geeigneten
+
+Gesundheitseinrichtungen versorgt wird.
+5 Es sorgt dafür, dass die Patientin oder der Patient verstanden wird und
+
+alle Informationen, die zu ihrer oder seiner Versorgung nötig sind, erhalten
+kann.
+Art. 7
+Beziehungen zu anderen Institutionen
+1 Das FSN arbeitet mit den Universitätsspitälern, den öffentlichen und
+privaten Institutionen des Gesundheitswesens, den niedergelassenen
+Ärztinnen und Ärzten und weiteren medizinischen Diensten sowie mit den
+Ausbildungseinrichtungen zusammen.
+2 Es wendet die vom Grossen Rat oder vom Staatsrat beschlossenen
+Vereinbarungen über die interkantonale Zusammenarbeit an und kann dem
+Staatsrat Formen der Zusammenarbeit vorschlagen.
+3 Unter Vorbehalt der Genehmigung durch den Staatsrat kann es mit
+Institutionen des Gesundheitswesens Vereinbarungen abschliessen, um
+eine enge Zusammenarbeit mit ihnen zu fördern.
+Art. 8
+Beziehungen zu den Patientinnen und Patienten
+1 Die Rechte und Pflichten der Patientinnen und Patienten sowie ihre
+Beziehungen zum FSN werden im Gesundheitsgesetz geregelt.
+2 Das FSN kann diese Bestimmungen durch Einzelvorschriften
+organisatorischer Art ergänzen.
+2. KAPITEL
+Organe des FSN
 Art. 9
-Spitalmedizinische Kommission
-1 Der Staatsrat ernennt eine aus neun Mitgliedern bestehende
-spitalmedizinische Kommission, deren Vorsitz der Direktionsvorsteher hat.
-2
+Allgemeines
+1 Die Organe des FSN sind:
+a) der Verwaltungsrat;
+b) die Direktion;
+c) das Rechnungsprüfungsorgan.
+2 Der Verwaltungsrat und die Direktion sind verpflichtet, sich an die
+Spitalplanung des Staatsrats zu halten.
 
-Spitalgesetz
+3
+
+Freiburger Spitalnetz – G
 
 822.0.1
 
-2 Die Organisation dieser Kommission wird in der Ausführungsverordnung
-
-festgelegt.
 Art. 10
-Zuständigkeitsbereich der spitalmedizinischen Kommission
-Die spitalmedizinische Kommission hat folgende Befugnisse:
-a) beratendes Organ des Staatsrates und der Direktion für alle mit dem
-Betrieb
-öffentlicher
-Spitäler
-in
-Verbindung
-stehenden
-spitalmedizinischen Fragen;
-b) dem Staatsrat spitalmedizinische Massnahmen zur Neubearbeitung der
-spitalmedizinischen Planungsgrundsätze zu beantragen.
-ZWEITES KAPITEL
-Organisation der öffentlichen Spitäler
+
+Verwaltungsrat
+a) Zusammensetzung
+1 Der Verwaltungsrat besteht aus neun bis elf Mitgliedern.
+2 Diese werden nach ihren Kompetenzen und Erfahrungen im Gesundheitsoder Managementbereich gewählt.
+3 Zu den Mitgliedern zählt die Vorsteherin oder der Vorsteher der für das
+Gesundheitswesen
+zuständigen
+Direktion
+des
+Staatsrats.
+Im
+Verwaltungsrat sind auch die Regionen angemessen vertreten.
 Art. 11
-Kantonale Spitäler
-1 Kantonale Spitäler sind unter die Aufsicht des Staatsrates gestellte
-juristische Personen öffentlichen Rechts.
-2 Die Organisation der kantonalen Spitäler ist in einem besonderen Gesetz
-festgelegt.
-Art. 12
-Bezirksspitäler
-1 Die Bezirksspitäler sind insbesondere mit folgenden Fachbereichen
-ausgerüstet:
-a) medizinische Fachbereiche:
-– Innere Medizin,
-– Chirurgie,
-– Gynäkologie-Geburtshilfe;
-b) medizinisch-technische Fachbereiche:
-– Radiologie,
-– Anästhesiologie.
-2 Die Fachbereiche gewährleisten im Rahmen von Artikel 14 den
-Notfalldienst. Sie stehen unter der Verantwortung eines Facharztes.
-3 Die Gemeindeverbände können beschliessen, auf die Eröffnung eines
-Fachbereichs zu verzichten oder einen bestehenden aufzuheben.
 
-3
+b) Ernennung, Dauer des Mandats und Entschädigung
 
-Spitalgesetz
-
-822.0.1
-
-4
-
-In gegenseitigem Einvernehmen können der Kanton und der
-Gemeindeverband beschliessen, den Leistungsauftrag eines Bezirksspitals
-zu erweitern oder es zu schliessen.
-Art. 13
-Verwaltungsorganisation und Reglement
-1 Die Organisation der Bezirksspitäler wird in einem gemäss Gesetz über
-die Gemeinden erstellten Reglement festgesetzt.
-2 Das Reglement setzt wenigstens die Verwaltungsorganisation und das
-Dienstverhältnis des Personals und der Ärzte fest.
-3 Das Reglement sieht die Vertretung des Personals und der Ärzte in den
-Leitungsorganen vor.
-DRITTES KAPITEL
-Allgemeine Verpflichtungen der öffentlichen Spitäler
-Art. 14
-Aufnahme- und Pflegepflicht
-1 Die öffentlichen Spitäler sind verpflichtet, alle kranken oder verletzten
-Personen, die um Aufnahme ersuchen, aufzunehmen, sie einer ärztlichen
-Eintrittsuntersuchung zu unterziehen und, sofern das notwendige
-Pflegepersonal sowie die Räumlichkeiten und Einrichtungen vorhanden
-sind, zu pflegen.
-2 Die Bestimmungen des Schweizerischen Zivilgesetzbuches und der
-Spezialgesetzgebung über die fürsorgerische Freiheitsentziehung bleiben
-vorbehalten.
-Art. 15
-Personalausbildung
-1 Die öffentlichen Spitäler sind verpflichtet, zur Ausbildung des
-Pflegepersonals beizutragen.
-2 Damit sie über Ausbildungsstellen für das in Ausbildung befindliche
-Pflegepersonal verfügen, ist für qualifiziertes Personal gemäss Richtlinien
-der Direktion zu sorgen.
-Art. 16
-Allgemeine und Privatabteilung
-1 Die öffentlichen Spitäler müssen über eine allgemeine Abteilung
-verfügen.
-2 Alle kranken oder verletzten Personen können um Aufnahme in der
-allgemeinen Abteilung ersuchen.
-
-4
-
-Spitalgesetz
-
-822.0.1
-
-3 Die öffentlichen Spitäler können auch eine Privatabteilung führen. Diese
-
-darf aber grundsätzlich 20 % des gesamten Patientenbettenbestandes nicht
-überschreiten.
-Art. 17
-Spitaltarife
-1 Der Spitaltarif der allgemeinen Abteilung beruht auf einem zwischen dem
-Kanton, jedem öffentlichen Spital und dem Freiburgischen
-Krankenkassenverband oder den eidgenössischen Versicherungen
-abgeschlossenen Vertrag.
-2 Falls kein Vertrag besteht, setzt der Staatsrat nach Anhören der
-interessierten Kreise die Tarife für Patienten der allgemeinen Abteilung
-fest. Die medizinisch indizierten kostenintensiven Leistungen sind nicht in
-den Tarifen inbegriffen, sondern werden den Versicherungen gemäss
-einem vom Staatsrat erstellten vollständigen Verzeichnis getrennt in
-Rechnung gestellt.
-Art. 18
-Barhinterlagen
-Im Kanton wohnhafte Personen, die in der allgemeinen Abteilung der
-öffentlichen Spitäler um Aufnahme ersuchen, können nicht gezwungen
-werden, eine Barhinterlage zu leisten.
-Art. 19
-Voranschlag und Betriebsrechnung
-1 Die öffentlichen Spitäler halten die für die Erstellung des
-Staatsvoranschlages und des Voranschlages der staatlichen Betriebe
-herausgegebenen Richtlinien ein.
+1 Der Staatsrat ernennt die Mitglieder des Verwaltungsrats.
 2
-Die Bezirksspitäler unterbreiten dem Staatsrat jährlich die
-Betriebsrechnung bis zum 30. April und den Entwurf des
-Kostenvoranschlages bis zum 31. Mai zur Genehmigung.
-3
-Die Ausführungsverordnung setzt Form und Inhalt des
-Kostenvoranschlages und der Betriebsrechnung der Bezirksspitäler fest.
-4 Die Gesetzgebung über die Gemeinden bleibt vorbehalten.
-Art. 20
-Statistische Unterlagen
-1 Die Spitäler übermitteln der Direktion regelmässig die nach deren
-Weisungen erstellte Betriebsstatistik.
-2 Die Direktion kann von den öffentlichen Spitälern noch weitere Angaben
-verlangen.
 
+Die Präsidentin oder der Präsident des Verwaltungsrats wird vom
+Staatsrat auf Antrag des Verwaltungsrats ernannt.
+3 Die Dauer des Mandats und die Wiederwählbarkeit richten sich nach dem
+Gesetz betreffend die Dauer der öffentlichen Nebenämter; die
+Entschädigung der Verwaltungsratsmitglieder wird vom Staatsrat
+festgesetzt.
+Art. 12
+c) Befugnisse
+1 Der Verwaltungsrat ist das oberste Organ des FSN. Er verantwortet seine
+Geschäftsführung gegenüber dem Staatsrat.
+2 Er hat die folgenden Befugnisse:
+a) Er organisiert im Rahmen der Spitalplanung und des vom Staatsrat
+erstellten Leistungsauftrags die Spitaltätigkeiten, indem er für die
+Einsetzung rationeller und effizienter Strukturen sorgt.
+b) Er ist verantwortlich für die Entwicklung des FSN und sorgt für dessen
+guten Betrieb und, namentlich durch Weiterbildung, für die Qualität
+der Leistungen; er erlässt die nötigen Weisungen.
+c) Er legt die Organisation des FSN in einem Reglement fest.
+d) Er richtet an den Staatsrat zuhanden des Grossen Rates jährlich zur
+Genehmigung:
+1. die Bilanz und die Jahresrechnung;
+2. den Geschäftsbericht.
+e) Er wirkt mit bei der Erarbeitung des Leistungsauftrags und beantragt
+das Globalbudget.
+f) Er verteilt das gewährte Globalbudget und teilt die Mittel zu.
+g) Er schlägt dem Staatsrat das Rechnungsprüfungsorgan vor.
+4
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+h) Er trifft aufgrund des Reglements nach Artikel 37 Abs. 3 die wichtigen
+Entscheide
+auf
+dem Gebiet
+der
+Personalbewirtschaftung;
+ausgenommen sind die Einreihung der Stellen und die
+Gehaltsbedingungen, die in die Zuständigkeit des Staatsrats fallen.
+i) Er stellt die Generaldirektorin oder den Generaldirektor an;
+vorbehalten bleibt die Genehmigung des Staatsrats.
+j) Er stellt in enger Zusammenarbeit mit der Generaldirektorin oder dem
+Generaldirektor die medizinische Direktorin oder den medizinischen
+Direktor und die administrativen, medizinischen und für die Pflege
+Verantwortlichen an.
+k) Er nimmt Stellung in Haftpflichtfällen.
+l) Er wacht über die Einhaltung ethischer Regeln.
+m) Er führt ein Konzept für den Datenschutz ein und kontrolliert dessen
+Anwendung.
+n) Er übt die übrigen Befugnisse aus, die nicht in die Zuständigkeit der
+Kantonsbehörden oder eines anderen Organs fallen.
+Art. 13
+d) Sitzungen
+1 Die Präsidentin oder der Präsident beruft den Verwaltungsrat ein, so oft
+es die Geschäfte erfordern, jedoch mindestens einmal vierteljährlich.
+2 Der Verwaltungsrat tritt ausserdem auf schriftliches Verlangen dreier
+Mitglieder zusammen.
+3 Damit gültig beraten und abgestimmt werden kann, muss die Mehrheit
+der Mitglieder anwesend sein. Trifft dies nicht zu, so wird eine neue
+Sitzung einberufen. In dieser Sitzung ist der Verwaltungsrat unabhängig
+von der Zahl anwesender Mitglieder beschlussfähig.
+4 Die Beschlüsse werden mit der Mehrheit der anwesenden Stimmen
+gefasst. Bei Stimmengleichheit entscheidet die Präsidentin oder der
+Präsident.
+Art. 14
+
+e) Teilnahme an den Sitzungen
+
+1 Vertreterinnen oder Vertreter der Direktion und des Personals des FSN
+
+nehmen mit beratender Stimme an den Sitzungen des Verwaltungsrats teil.
+2 Die Delegation umfasst:
+a) die Generaldirektorin oder den Generaldirektor;
+b) zwei Personen als Vertretung der Ärzteschaft;
+c) zwei Personen als Vertretung des Personals.
 5
 
-Spitalgesetz
+Freiburger Spitalnetz – G
 
 822.0.1
 
-VIERTES KAPITEL
-Investitions- und Betriebskosten der öffentlichen Spitäler
-Art. 21
-Kantonale Spitäler
-1 Bau und Betrieb der kantonalen Spitäler werden vom Kanton
-gewährleistet.
-2 Er übernimmt die Investitionskosten und den Betriebskostenüberschuss,
-unter Vorbehalt von Artikel 30.
-Art. 22
-Bezirksspitäler
-Die Gemeindeverbände gewährleisten Bau und Betrieb der Bezirksspitäler,
-unter Vorbehalt von Artikel 30.
-Art. 23
-Baubewilligung
-1 Die Erstellung, die Erweiterung, der Umbau und der Betrieb eines Spitals
-bedürfen der Bewilligung durch die Direktion nach dem Gesundheitsgesetz
-vom 16. November 1999.
-2 Die Nichtbeachtung dieser Bestimmung hat den Verlust des
-Beitragsanrechts zur Folge.
-Art. 24
-Beiträge an Baukosten
-1 Der Beitragsansatz des Kantons beträgt für Bezirksspitäler 55 % der
-Kosten für die zwischen dem Staatsrat und dem Gemeindeverband
-vereinbarten Bau-, Vergrösserungs- und Renovationsarbeiten.
-2 Beitragsgesuche sind samt Bauplan und Kostenvoranschlag an die
-Direktion zu richten.
-3 Die Beitragsgewährung erfolgt über den Dekretsweg des Grossen Rates.
-4 Die Durchführungsverordnung bestimmt die beitragsberechtigten
-Investitionen.
-Art. 25
-Baukostenübernahme
-Die Bau-, Vergrösserungs- und Renovationskosten der Bezirksspitäler
-gehen nach Abzug der Subventionsbeiträge zu Lasten des
-Gemeindeverbandes, der sie unter seinen Verbandsmitgliedern aufteilt.
+3 Der Verwaltungsrat bestimmt in Absprache mit den Ärztekollegien und
+
+den vom Personal gebildeten Organisationen die Art und Weise, nach der
+die Personen für die Vertretung der Ärzteschaft und des Personals gewählt
+werden, und die Dauer ihres Mandats.
+4 Je nach den Beratungsthemen kann der Verwaltungsrat weitere
+Vertreterinnen und Vertreter des FSN zu seinen Sitzungen einladen.
+5 Ausnahmsweise kann der Verwaltungsrat in Abwesenheit der Delegation
+nach Absatz 2 tagen.
+Art. 15
+f) Internes Reglement
+Der Verwaltungsrat erlässt ein internes Reglement, das seine Arbeitsweise
+im Einzelnen festsetzt.
+Art. 16
+
+Leitung des FSN
+a) Organisation
+1 Der Betrieb und die Geschäftsführung des FSN werden von der
+Generaldirektorin oder dem Generaldirektor sichergestellt.
+2 Die Generaldirektorin oder der Generaldirektor wird von einem
+Direktionsrat unterstützt.
+Art. 17
+
+b) Generaldirektorin/Generaldirektor
+aa) Genehmigung der Anstellung
+Die Anstellung der Generaldirektorin oder des Generaldirektors durch den
+Verwaltungsrat bedarf der Genehmigung des Staatsrats.
+Art. 18
+bb) Aufgaben
+1 Die Aufgaben der Generaldirektorin oder des Generaldirektors werden in
+dem vom Verwaltungsrat beschlossenen Pflichtenheft festgelegt.
+2 Unter Vorbehalt der Anstellungen, die vom Verwaltungsrat genehmigt
+werden müssen, stellt die Generaldirektorin oder der Generaldirektor die
+Mitarbeiterinnen und Mitarbeiter an.
+3 Die Generaldirektorin oder der Generaldirektor untersteht der Aufsicht
+des Verwaltungsrats und muss ihm regelmässig Bericht erstatten.
+Art. 19
+c) Medizinische Direktorin/medizinischer Direktor
+Unter der Generaldirektorin oder dem Generaldirektor ist die
+medizinische Direktorin oder der medizinische Direktor hauptsächlich
+damit beauftragt, die Koordination der medizinischen Tätigkeiten des FSN
+
+1
 
 6
 
-Spitalgesetz
+Freiburger Spitalnetz – G
 
 822.0.1
 
-Art. 26
-Betriebskosten der Bezirksspitäler
-Der Betriebskostenüberschuss der Bezirksspitäler geht zu Lasten der
-Gemeindeverbände, der gesamten Gemeinden der Bezirke, die ein Spital
-führen, sowie des Kantons.
-Art. 27
-Aufteilung des Betriebskostenüberschusses
-1 Der Betriebskostenüberschuss der Bezirksspitäler wird wie folgt
-aufgeteilt:
-a) 60 % zu Lasten des Gemeindeverbandes, der das Spital führt;
-b) 40 % zu Lasten des Kantons.
-2 Die Berechnung der Aufteilung erfolgt durch die Direktion.
-Art. 28
-Vorgehen
-1 Die Aufteilung des Betriebskostenüberschusses der Bezirksspitäler
-erfolgt aufgrund der laufenden Rechnung.
-2 Eine provisorische Aufteilung wird aufgrund des Kostenvoranschlages
-bis zum 30. Juni jedes Jahres berechnet.
-3 Die definitive Aufteilung erfolgt aufgrund des Jahresabschlusses bis zum
-31. Mai des folgenden Jahres.
-Art. 29
-Überschreiten des Kostenvoranschlages
-Wenn
-die
-Jahresrechnung
-gegenüber
-dem
-entsprechenden
-Kostenvoranschlag einen höheren Betriebskostenüberschuss aufweist, geht
-dieser
-Kostenüberschuss
-vollumfänglich
-zu
-Lasten
-des
-Gemeindeverbandes, sofern es sich um:
-a) eine nicht bewilligte Ausgabe während des Rechnungsjahres handelt;
-b) eine Nichteinhaltung der in diesem Gesetz oder in dessen
-Ausführungsverordnungen enthaltenen Bestimmungen handelt;
-c) ein Einnahmendefizit gegenüber dem Voranschlag handelt, das auf
-einem Rückgang der Spitaltätigkeit beruht und nicht durch strukturelle
-Massnahmen zur Senkung der Ausgaben korrigiert wurde.
-Art. 29a 1) Globalbudget
-1 Anstelle der Deckung des Betriebskostenüberschusses nach den Artikeln
-27–29 kann der Staat den Spitälern ein Globalbudget gewähren.
-2 Die Höchstbeteiligung des Staates wird endgültig aufgrund des vom
-Staatsrat beschlossenen Globalbudgets festgesetzt. Für die Bezirksspitäler
+sicherzustellen, damit eine optimale Versorgung der Patientinnen und
+Patienten gewährleistet ist.
+2 Ihre oder seine Aufgabe besteht auch darin, die Qualität und Sicherheit
+der vom FSN angebotenen medizinischen Leistungen zu gewährleisten.
+Art. 20
 
+Ärztekollegium
+
+1 Es werden ein oder mehrere Ärztekollegien geschaffen; die Pflichtenhefte
+
+werden vom Verwaltungsrat erlassen.
+Der Hauptauftrag des Ärztekollegiums besteht darin, für einen guten
+Betrieb, einen guten Zusammenhalt und die Entwicklung der
+verschiedenen medizinischen Disziplinen beim FSN zu sorgen.
+3 Das Ärztekollegium arbeitet bei der Erfüllung seiner Aufgaben eng mit
+der medizinischen Direktorin oder dem medizinischen Direktor zusammen.
+2
+
+Art. 21
+d) Direktionsrat
+1 Unter dem Vorsitz der Generaldirektorin oder des Generaldirektors
+vereinigt ein Direktionsrat vier bis acht Mitarbeiterinnen und Mitarbeiter,
+die auf Antrag der Generaldirektorin oder des Generaldirektors vom
+Verwaltungsrat bezeichnet werden.
+2
+Der Direktionsrat unterstützt die Generaldirektorin oder den
+Generaldirektor in der Koordination der Tätigkeiten des FSN.
+Art. 22
+e) Reglement
+Der Verwaltungsrat erlässt die Einzelheiten der Organisation und der
+Arbeitsweise der Leitung des FSN in einem Reglement.
+Art. 23
+
+Rechnungsprüfungsorgan
+a) Bezeichnung und Bericht
+1 Die Jahresrechnungen des FSN werden nach den allgemein anerkannten
+Revisionsgrundsätzen von einem externen Organ überprüft, das vom
+Staatsrat bezeichnet wird.
+2 Das Rechnungsprüfungsorgan unterbreitet am Ende jedes Geschäftsjahrs
+einen Revisionsbericht, der der Rechnung beigelegt wird.
+
+Art. 24
+b) Finanzinspektion
+1 Die Finanzinspektion kann die Geschäftsführung und die Rechnung des
+FSN kontrollieren.
+2 Das Rechnungsprüfungsorgan ist gehalten, mit der Finanzinspektion
+zusammenzuarbeiten.
 7
 
-Spitalgesetz
+Freiburger Spitalnetz – G
 
 822.0.1
 
-beträgt sie höchstens 40 % des veranschlagten Betriebskostenüberschusses.
-Die Spitäler und die Versicherer werden angehört.
-1) Fassung gemäss Gesetz vom 19.9.1997. Gemäss Art. 2 dieses Gesetzes kann
+3. KAPITEL
+Organisation der Spitaltätigkeiten
+Art. 25
+Grundsatz
+1 Das FSN übt seine Spitaltätigkeiten an mehreren Standorten aus, deren
+geografische Situierung und Auftrag im Rahmen der vom Staatsrat
+erstellten Spitalplanung beschlossen werden.
+2 Die Standorte verfügen über keine Rechtspersönlichkeit. Sie können als
+Betriebseinheit organisiert werden.
+3 Die Zweisprachigkeit des Kantons muss berücksichtigt werden,
+insbesondere für die Organisation der Dienste, die aufgrund der
+Spitalplanung einen kantonalen Auftrag haben.
+Art. 26
+Organisation und Geschäftsführung der Betriebseinheiten
+1 Die Organisation und die Geschäftsführung der Betriebseinheiten werden
+vom Verwaltungsrat festgelegt.
+2 Die Personaldotierung der Betriebseinheiten wird vom Verwaltungsrat in
+den Grenzen der Gesamtdotation festgesetzt, die im Globalbudget
+berücksichtigt ist.
+4. KAPITEL
+Finanzierung
+Art. 27
+Finanzierungsgrundsätze
+1 Die Investitions- und Betriebskosten des FSN werden aus dessen
+Eigenmitteln und vom Staat finanziert.
+2 Die Bestimmungen der Übergangsregelung für die finanzielle Beteiligung
+der Gemeinden bleiben vorbehalten.
+Art. 28
 
-der Staatsrat vom 1. Januar 1999 an das Globalbudget in Form von
-Pilotprojekten in allen öffentlichen Spitälern einführen.
-
-Art. 29b 1) Berechnungsgrundlagen
-Das Globalbudget berücksichtigt die Aufgabe der Spitäler, den
-Leistungsauftrag, den Umfang der medizinischen Tätigkeit, die
-durchschnittlichen Kosten vergleichbarer Spitäler im Kanton und
-ausserhalb des Kantons und weitere relevante Faktoren, um die Qualität
-der Pflege, die Transparenz und Eindämmung der Kosten zu erreichen.
-Kosten infolge Überkapazität werden nicht berücksichtigt. Die Direktion
-erlässt die nötigen Weisungen.
-1) Fassung gemäss Gesetz vom 19.9.1997. Gemäss Art. 2 dieses Gesetzes kann
-
-der Staatsrat vom 1. Januar 1999 an das Globalbudget in Form von
-Pilotprojekten in allen öffentlichen Spitälern einführen.
-
-Art. 30
-Saanebezirk
-1 Die Gemeinden des Saanebezirks beteiligen sich an den Bau-,
-Vergrösserungs- und Renovationskosten sowie an der Übernahme des
-Betriebskostenüberschusses des Kantonsspitals, insofern dieses dem
-Bezirk als Bezirksspital dient.
-2 Die Beteiligung der Gemeinden des Saanebezirks an den Kosten des
-Kantonsspitals für seine Tätigkeit als Bezirksspital des Saanebezirks
-beträgt 60 % des Betriebskostenüberschusses und 4 % der Bau-,
-Vergrösserungs- und Renovationskosten.
-2bis
-In der Ausführungsverordnung wird geregelt, wie der
-Betriebskostenüberschuss und die Bau-, Vergrösserungs- und
-Renovationskosten, die dem Kantonsspital aus seiner Tätigkeit als
-Bezirksspital des Saanebezirks entstehen, berechnet werden.
-3 Der Betrag der finanziellen Beteiligung der Gemeinden des Saanebezirks
-ist diesen bei der bei der Finanzverwaltung laufenden Rechnung jährlich
-zu belasten.
+Finanzierung der Investitionskosten
+a) Baukosten
+1 Der Staat finanziert die Kosten für die Errichtung, die Vergrösserung und
+die Renovation der Gebäude der Standorte des FSN. Er finanziert auch die
+Ausgaben für das Mobiliar und die Ausrüstung, die direkt mit diesen
+Bauten, Vergrösserungen und Renovationen verbunden sind.
+2 Jedes Projekt muss der für das Gesundheitswesen zuständigen
+Direktion 1) des Staatsrats zur Bewilligung unterbreitet werden. Das Projekt
 
 8
 
-Spitalgesetz
+Freiburger Spitalnetz – G
 
 822.0.1
 
-FÜNFTES KAPITEL
-Schluss- und Übergangsbestimmungen
+umfasst namentlich einen allgemeinen Beschrieb, einen Bedarfsnachweis,
+Pläne sowie einen Kostenvoranschlag.
+3 Der Investitionskredit wird vom Grossen Rat nach der Gesetzgebung
+über den Finanzhaushalt des Staates erteilt.
+1) Heute: Direktion für Gesundheit und Soziales.
+
+Art. 29
+b) Ersatzinvestitionen
+Der Staatrat bestimmt, was Ersatzinvestitionen sind; diese werden über das
+jährliche Globalbudget des FSN finanziert.
+Art. 30
+c) Investitionen des Interkantonalen Spitals der Broye
+Der Staat finanziert die Investitionen des Interkantonalen Spitals der Broye
+nach den Bestimmungen der interkantonalen Vereinbarung zwischen den
+Kantonen Freiburg und Waadt.
 Art. 31
-Bilanzensanierung der Bezirksspitäler
-1 Mit dem Inkrafttreten des Gesetzes übernehmen die Gemeindeverbände
-die bestehenden Schulden der Bezirksspitäler und verteilen sie unter ihre
-Gemeinden gemäss Statuten des Verbandes.
-2 Das Dekret vom 14. November 1975 betreffend finanzschwache
-Gemeinden ist anwendbar. Jedoch ist, von Artikel 2 dieses Dekretes
-abweichend, der Beistandsbeitrag dafür bestimmt, den zu Lasten der
-finanziell schwachen Gemeinden fallenden Schuldenanteil der
-Bezirksspitäler unter einem Mal abzuschreiben.
+
+Finanzierung der Betriebskosten
+a) Grundsatz
+1 Auf Antrag des Verwaltungsrats erteilt der Staatsrat dem FSN ein
+Globalbudget.
+2 Das Globalbudget setzt die Beteiligung des Staates an den Betriebskosten
+des FSN endgültig fest.
+3 Bei Überschreitung des Globalbudgets muss das FSN für mindestens
+fünfzig Prozent der Überschreitung aufkommen, und der Restbetrag wird
+vom Staat übernommen; vorbehalten bleibt die Prüfung von Ursachen und
+Art der Überschreitung.
+4 Der nicht verwendete Teil des Globalbudgets verbleibt zur Hälfte dem
+FSN und vermehrt dessen Eigenkapital, die andere Hälfte geht an den Staat
+zurück.
+5 Auf Antrag der für das Gesundheitswesen zuständigen Direktion des
+Staatsrats wird der vom Staat übernommene Mehrbetrag nach Absatz 3
+oder der dem Staat rückerstattete Betrag nach Absatz 4 vom Staatsrat in
+einem Beschluss festgesetzt.
 Art. 32
+b) Berechnungskriterien
+Das Globalbudget berücksichtigt den Auftrag des FSN, den
+Leistungsauftrag, den Umfang der medizinischen Tätigkeit, die
+durchschnittlichen Kosten vergleichbarer Spitäler ausserhalb des Kantons,
+die finanziellen Möglichkeiten des Staates und weitere relevante Faktoren.
 
-Finanzielle Beteiligung des Kantons an der Bilanzensanierung
-der Bezirksspitäler
-1 Eine direkte Beteiligung des Kantons an der Bilanzensanierung der
-Bezirksspitäler erfolgt, indem jener Betrag übernommen wird, der den in
-der Bilanz vom 31. Dezember 1981 aufgeführten Schuldenbetrag pro
-Einwohner ab 450 Franken übersteigt.
-2 Der berücksichtigte Verschuldungsbetrag entspricht demjenigen, der in
-der Bilanz vom 31. Dezember 1981 aufgeführt ist, abzüglich aller
-verfügbaren Mittel und dem Anlagevermögen, das nicht in direkter
-Beziehung zum Spitalbetrieb steht.
-3
-Die zu berücksichtigenden Beträge für die Berechnung des
-Kantonsanteils im Rahmen der Bilanzensanierung der Bezirksspitäler sind
-in der Beilage Nr. 5bis der Botschaft zu diesem Gesetz aufgeführt.
-
-Art. 32a Gemeinsamer Topf
-1 In den Jahren 2003 bis längstens 2006 geht die Hälfte des
-Betriebskostenüberschusses, der nach Artikel 27 Abs. 1 Bst. a auf jeden
-Gemeindeverband entfällt, der ein Spital führt, zu Lasten aller für die
-Führung eines Spitals in einem Verband organisierten Gemeinden der
-sechs Bezirke (gemeinsamer Topf).
-2 Der Betriebskostenüberschuss zu Lasten des gemeinsamen Topfes wird
-wie folgt unter den Gemeinden aufgeteilt: 50 % entsprechend ihrer
-zivilrechtlichen Bevölkerung und 50 % im umgekehrten Verhältnis zu
-ihrer Klassifikation gemäss den letzten vom Staatsrat veröffentlichten
-Zahlen.
+1
 
 9
 
-Spitalgesetz
+Freiburger Spitalnetz – G
 
 822.0.1
 
-3 Der Betrag zu Lasten aller Gemeinden wird endgültig aufgrund des vom
+2 Es muss die gute Qualität der Pflege, die Transparenz und die Kontrolle
 
-Staatsrat genehmigten Jahresvoranschlags festgesetzt. Weist die
-Betriebsrechnung einen höheren Betriebskostenüberschuss als der
-Jahresvoranschlag aus, so geht der Mehrbetrag vollumfänglich zu Lasten
-des Gemeindeverbands, sofern ein Globalbudget erteilt wurde; wenn nicht,
-wird er nach den Artikeln 27–29 zwischen dem Verband und dem Staat
-aufgeteilt.
+der Kostenentwicklung ermöglichen.
+3 Die für das Gesundheitswesen zuständige Direktion des Staatsrats erlässt
+die nötigen Weisungen für die Aufstellung und Unterbreitung des
+Globalbudgets in Zusammenarbeit mit der für die Finanzen zuständigen
+Direktion 1).
+1) Heute: Finanzdirektion.
+
 Art. 33
-Ausserkraftsetzung
-Mit diesem Gesetz ist das Gesetz vom 11. Mai 1955 über die
-Krankenanstalten aufgehoben.
-Art. 34
-Durchführung Inkrafttreten
-Der Staatsrat ist mit der Durchführung dieses Gesetzes beauftragt. Er setzt
-das Datum des Inkrafttretens dieses Gesetzes fest. 1)
-1) Datum des Inkrafttretens: 1. Januar 1985 (StRG 10.7.1984).
 
+c) Beteiligung an den Betriebskosten des Interkantonalen
+Spitals der Broye
+Auf Stellungnahme der für das Gesundheitswesen zuständigen Direktion
+bestimmt der Staatsrat den Freiburger Anteil an den Betriebskosten des
+Interkantonalen Spitals der Broye nach den Regeln, die durch den
+Leistungsauftrag nach Artikel 5 Abs. 4 festgesetzt werden.
+5. KAPITEL
+Geschäftsführung
+Art. 34
+
+Grundsätze der Geschäftsführung
+a) Wirtschaftlichkeit
+Die Direktion des FSN stellt die wirtschaftliche Geschäftsführung der
+Betriebseinheiten und die rationelle Bewirtschaftung der Ressourcen
+sicher.
+Art. 35
+b) Voranschlag, Rechnung und Finanzierungsplan
+1 Die Direktion des FSN unterbreitet die Jahresrechnungen und die
+Voranschläge aufgrund des vom Staat angewandten Kontenplans und nach
+den Weisungen des Verwaltungsrats. Sie erarbeitet auch einen
+Finanzierungsplan für den Betrieb und die Investitionen für einen Zeitraum
+von fünf Jahren.
+2 Die Darstellung der Jahresrechnung des FSN muss Vergleiche zwischen
+den Spitälern in der Schweiz ermöglichen.
+Art. 36
+c) Instrumente der Geschäftsführung
+1 Die Direktion des FSN unterrichtet den Verwaltungsrat regelmässig über
+die Entwicklung der finanziellen Lage, indem sie namentlich
+Zwischenaufstellungen unterbreitet.
+2
+Um eine wirtschaftliche und rationelle Geschäftsführung zu
+gewährleisten, verwendet die Direktion des FSN Instrumente zur
 10
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+Beurteilung der Tätigkeiten der Betriebseinheiten, zum Beispiel die
+Überprüfung von Hospitalisationen.
+3 Die Direktion des FSN führt die von der für das Gesundheitswesen
+zuständigen Direktion des Staatsrats verlangten Statistiken und teilt sie
+dieser regelmässig mit.
+Art. 37
+
+Dienstverhältnis des Personals
+a) Allgemeines Dienstverhältnis
+1 Das Dienstverhältnis der im FSN arbeitenden Personen wird durch die
+Gesetzgebung über das Staatspersonal geregelt.
+2 Um den Besonderheiten in Verbindung mit der Führung und dem Betrieb
+des FSN Rechnung zu tragen, werden die folgenden Zuständigkeiten des
+Staatsrats durch den Verwaltungsrat ausgeübt:
+a) das Personalförderungssystem (Art. 19 StPG);
+b) die Förderung von Erfindungen und Vorschlägen des Personals (Art.
+23 StPG);
+c) die Modalitäten der Ausschreibung offener Stellen (Art. 25 StPG);
+d) die ärztliche Untersuchung vor dem Stellenantritt (Art. 28 StPG);
+e) die Kündigung im gegenseitigen Einvernehmen (Art. 43 StPG);
+f) die Kündigungsfrist für das Personal (Art. 37, 42 Abs. 2 und 50 Abs. 3
+StPG);
+g) die Befugnis zur Erteilung von Arbeitsmarktzulagen (Art. 84 StPG);
+h) die Befugnis zur Festsetzung des Gehalts im Rahmen der Richtlinien
+des Amtes für Personal und Organisation (Art. 86 StPG);
+i) die Gehaltserhöhung aufgrund ausserordentlicher Gehaltsskalen (Art.
+88 Abs. 4 StPG).
+3 Das Reglement, das der Verwaltungsrat aufgrund der ihm übertragenen
+Zuständigkeiten nach Absatz 2 erlässt, bedarf der Genehmigung des
+Staatsrats.
+Art. 38
+b) Besondere Bedingungen
+Besonderen Bedingungen nach Reglementen, die vom Verwaltungsrat
+erlassen und vom Staatsrat genehmigt werden, sind unterstellt:
+a) die Generaldirektorin oder der Generaldirektor, die medizinische
+Direktorin oder der medizinische Direktor;
+b) die Chefärztinnen und Chefärzte, die stellvertretenden Chefärztinnen
+und Chefärzte;
+11
+
+822.0.1
+
+Freiburger Spitalnetz – G
+
+c) die übrigen Ärztinnen und Ärzte, einschliesslich Oberärztinnen und
+Oberärzte und Assistenzärztinnen und Assistenzärzte.
+Art. 39
+c) Personalbewirtschaftung
+Die Personalbewirtschaftung wird von einer Zentraleinheit des FSN
+wahrgenommen.
+Art. 40
+Übergangsregelung
+Der
+Übergang
+zu
+diesen
+Übergangsbestimmungen geregelt.
+
+Bedingungen
+
+wird
+
+durch
+
+die
+
+6. KAPITEL
+Haftung
+Art. 41
+Grundsätze
+Die Haftung des FSN für den Schaden, den seine Angestellten in
+Ausübung ihrer Funktion Dritten widerrechtlich zufügen, sowie die
+Haftung von Angestellten für den Schaden, den sie ihrem Arbeitgeber in
+Verletzung ihrer Berufspflichten zufügen, wird durch das Gesetz über die
+Haftung der Gemeinwesen und ihrer Amtsträger geregelt.
+Art. 42
+Versicherung
+Der Verwaltungsrat schliesst eine Haftpflichtversicherung für die Deckung
+der Risiken in Verbindung mit den Tätigkeiten des FSN ab.
+7. KAPITEL
+Aufsicht
+Art. 43
+Grosser Rat
+Als öffentlich-rechtliche Anstalt untersteht das FSN der Oberaufsicht des
+Grossen Rates.
+Art. 44
+Für das Gesundheitswesen zuständige Direktion des Staatsrats
+1 Die für das Gesundheitswesen zuständige Direktion des Staatsrats nimmt
+die Aufsicht über das FSN wahr; vorbehalten bleiben die Befugnisse des
+Staatsrats nach diesem Gesetz.
+2 Sie äussert sich zuhanden des Staatsrats namentlich zum Entwurf des
+Leistungsauftrags, des Finanzierungsplans und des Globalbudgets.
+12
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+Art. 45
+Verweis auf bestehendes Recht
+Im Übrigen bestimmen sich die Modalitäten der Aufsicht nach dem
+Gesundheitsgesetz.
+8. KAPITEL
+Übergangsbestimmungen
+Art. 46
+Finanzielle Übergangsregelung für die Investitionskosten
+1 Mit der Zustimmung des Staatsrats tätigt jeder Gemeindeverband
+spätestens innert drei Jahren nach dem Inkrafttreten dieses Gesetzes die
+Investitionen, die nötig sind, damit sein Spital den durch die Spitalplanung
+erteilten Auftrag wahrnehmen kann.
+2 Die getätigten Investitionen werden zu 45 % dem Verband und zu 55 %
+dem Staat belastet.
+3 Die Gemeinden des Saanebezirks finanzieren zu 21,48 % die
+Investitionen für das Kantonsspital Bertigny, die dem Grossen Rat innert
+drei Jahren nach dem Inkrafttreten dieses Gesetzes unterbreitet werden; der
+Betrag zu Lasten der Gemeinden des Saanebezirks wird unter diesen
+aufgeteilt, zur Hälfte im Verhältnis zu ihrer zivilrechtlichen Bevölkerung
+und zur anderen Hälfte im umgekehrten Verhältnis zu ihrer Klassifikation.
+Der Rest wird vom Staat übernommen.
+4 Werden die Investitionen nicht innert der Frist von drei Jahren getätigt,
+so sind die Bestimmungen der Gesetzgebung über die Gemeinden, die sich
+auf die Aufsicht und das Einschreiten beziehen, anwendbar.
+5 Der Anteil des Staates an den Investitionen wird in einem Dekret des
+Grossen Rates festgelegt.
+Art. 47
+Arbeits- und Besoldungsbedingungen des Personals
+1 Beim Inkrafttreten dieses Gesetzes tritt das FSN als Arbeitgeber an die
+Stelle der von ihm übernommenen Spitäler.
+2 In einer ersten Zeit gelten die bisherigen Anstellungsbedingungen für das
+Personal. Danach erfolgt der Übergang zu den neuen Arbeits- und
+Besoldungsbedingungen nach diesem Gesetz.
+3 Bei diesem Übergang, dessen Zeitpunkt vom Staatsrat festgesetzt wird,
+wird allen Angestellten der Nominallohn für eine Dauer von fünf Jahren
+garantiert. Die übrigen Arbeitsbedingungen können ohne Entschädigungen
+oder Kompensationen für die Angestellten geändert werden.
+
+13
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+Art. 48
+Berufliche Vorsorge
+1 In der beruflichen Vorsorge gehen die Versicherungsverhältnisse an die
+Vorsorgeeinrichtung des FSN über. Das FSN wird der Pensionskasse des
+Staatspersonals angeschlossen.
+2 Die Überführung erfolgt nach den gesetzlichen und statutarischen
+Bestimmungen; das Kapital für die Finanzierung der von der früheren
+Vorsorgeeinrichtung erteilten überobligatorischen Leistungen wird in den
+Grenzen der Statuten und Reglemente an die neue Vorsorgeeinrichtung
+übertragen.
+Art. 49
+Übernahme der Führung der bestehenden Spitäler
+1 Zum Zeitpunkt, an dem dieses Gesetz in Kraft tritt, übernimmt das FSN
+die Führung des Kantonsspitals Bertigny.
+2 Gleichzeitig übernimmt das FSN die Führung der Spitäler, die den
+Gemeindeverbänden gehören.
+3 Das FSN tritt an die Stelle des Gemeindeverbands des Broyebezirks für
+die Führung des Interkantonalen Spitals der Broye. Der Staatsrat ernennt
+die Freiburger Mitglieder des Verwaltungsrats des Interkantonalen Spitals
+des Broyebezirks; ein Mitglied des Verwaltungsrats und ein Mitglied des
+Vorstands vertreten das FSN und zwei weitere Personen die Freiburger
+Broyeregion.
+Art. 50
+
+Übernahme des Vermögens der bestehenden Spitäler
+a) Übernahme des Vermögens des Kantonsspitals
+1 Zum Zeitpunkt, an dem dieses Gesetz in Kraft tritt, übernimmt das FSN
+das Vermögen des Kantonsspitals Bertigny.
+2 Das FSN übernimmt die Rechte und Pflichten aus den Verträgen
+zwischen dem Kantonsspital und Dritten.
+Art. 51
+b) Inbesitznahme des Spitalvermögens der Gemeindeverbände
+1 Bei der Übernahme der Tätigkeiten stellen die für die Führung eines
+Spitals geschaffenen Gemeindeverbände ihre Immobilien- und
+Fahrnisgüter, die dem Betrieb ihrer Spitäler dienen, dem FSN zur
+Verfügung.
+2 Das FSN übernimmt die Rechte und Pflichten aus den Verträgen
+zwischen den übernommenen Spitälern und Dritten.
+
+14
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+Art. 52
+c) Übernahme des Spitalvermögens der Gemeindeverbände
+1 Nach dem Inkrafttreten dieses Gesetzes, spätestens jedoch vier Jahre
+danach, übernimmt das FSN die Vermögenswerte, die dem Betrieb der
+übernommenen Spitäler dienen; ausgenommen sind die Grundstücke, die
+Eigentum der Gemeindeverbände bleiben.
+2 Für Grundstücke, die für den heutigen Betrieb und die voraussichtliche
+Entwicklung der Spitäler nötig sind, wird zugunsten des FSN ein Baurecht
+nach Artikel 779 ff. des Zivilgesetzbuchs errichtet. Das Baurecht wird
+unentgeltlich für hundert Jahre erteilt.
+3 Werden die Grundstücke vor Ablauf des Baurechts nicht mehr für
+Spitaltätigkeiten verwendet, so fallen die Gebäude auf diesen
+Grundstücken an den Gemeindeverband, der Grundeigentümer ist. Der
+vorzeitige Heimfall der Gebäude an den betroffenen Gemeindeverband
+erfolgt gegen Ausrichtung einer angemessenen Entschädigung. Diese wird
+in Berücksichtigung des Betrags der Entschädigung, die dem betreffenden
+Bezirk bei der Übernahme des Vermögens durch das FSN bezahlt wurde,
+und der Investitionen, die vom Kanton nach der Schaffung des FSN
+getätigt wurden, festgesetzt.
+Art. 53
+
+d) Übernahme des Freiburger Anteils am Interkantonalen Spital
+der Broye
+1 Nach den Modalitäten gemäss Artikel 52 Abs. 1 übernimmt das FSN die
+Eigentumsrechte am Freiburger Anteil des Interkantonalen Spitals der
+Broye; ausgenommen sind die Grundstücke, die Eigentum des für die
+Führung des Spitals geschaffenen Gemeindeverbands des Broyebezirks
+bleiben.
+2 Für die Übernahme von Grundstücken, die zum Betrieb der Spitäler nötig
+sind, gelten die Absätze 2 und 3 von Artikel 52.
+
+Art. 54
+
+e) Vereinbarungen über die Vermögensübernahme und die
+gemeinsame Nutzung von Vermögenswerten
+Das Verzeichnis der übernommenen Vermögenswerte, die Erteilung eines
+Baurechts für die Grundstücke und die gemeinsame Nutzung von
+Vermögenswerten durch das FSN und andere Institutionen, zum Beispiel
+Pflegeheime, werden in
+einer Vereinbarung zwischen den
+Gemeindeverbänden und dem FSN festgehalten. Die Vereinbarung bedarf
+der Genehmigung des Staatsrats.
+
+15
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+Art. 55
+f) Modalitäten der Übertragung
+1 Die Übernahme der Vermögenswerte durch das FSN gibt Anspruch auf
+eine Entschädigung von insgesamt 12 Millionen Franken, die zwischen den
+Bezirken aufgeteilt werden.
+2 Die Aufteilung wird im Verhältnis zu den Investitionskosten pro
+Einwohner seit dem 1. Januar 1996 oder zu den Beträgen gemacht, die von
+jedem Bezirk noch investiert werden müssen, damit sein Spital die
+Aufgabe, die ihm von der Spitalplanung zugewiesen wird, erfüllen kann.
+3 Die Gemeindeverbände werden beauftragt, den ihnen zustehenden Betrag
+der Entschädigung nach Absatz 1 unter den Gemeinden zu verteilen. Der
+Anteil der Gemeinden des Saanebezirks wird vom Staatsrat im Verhältnis
+zu ihrem Anteil an den Investitionen aufgeteilt.
+4 Das FSN übernimmt weder die Schulden der Mitgliedgemeinden der
+Gemeindeverbände noch diejenigen der Gemeindeverbände, die
+Bezirksspitäler führen.
+Art. 56
+g) Übertragung des Grundstückeigentums an das FSN
+1 Die Gemeindeverbände können jederzeit auf ihr Eigentumsrecht an den
+Grundstücken, die für den Betrieb der Spitäler nötig sind, zugunsten des
+FSN verzichten.
+2 In diesem Fall gilt nach wie vor der Artikel 55, und die übertragenen
+Immobilien müssen pfandfrei sein.
+Art. 57
+h) Stellungnahme und Anfechtung
+1 Der Staatsrat setzt eine beratende paritätische Kommission aus
+Vertreterinnen und Vertretern des Staates und der Gemeindeverbände ein,
+die zu den Vereinbarungen nach Artikel 54 und den Entscheiden nach
+Absatz 2 Stellung nimmt.
+2 Ist keine Vereinbarung innert der Frist nach Artikel 52 abgeschlossen
+worden, so entscheidet der Staatsrat über die Anfechtungen in Bezug auf
+die Übernahme der Vermögenswerte und die Modalitäten der
+Baurechtserteilung in letzter Instanz.
+Art. 58
+i) Steuerbefreiung
+Die Vermögensübertragungen sind frei von Steuern, Taxen oder Gebühren
+des Kantons und der Gemeinden.
+
+16
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+Art. 59
+j) Eintrag ins Grundbuch
+Der Eintrag der Vermögensübertragungen ins Grundbuch erfolgt auf
+einfache Vorlage der Übertragungsentscheide des Staatsrats.
+Art. 60
+k) Abschreibung
+Was die Übernahme der Spitalinfrastrukturen angeht, so werden der
+Voranschlag und die Betriebsrechnung des FSN ab dem Datum, an dem
+die Spitalvermögen vom FSN übernommen werden, während 20 Jahren mit
+einer laufenden jährlichen Abschreibung von 7,5 Millionen Franken
+belastet.
+Art. 61
+Fonds und Stiftungen
+1 Das FSN bewirtschaftet die an die Spitaltätigkeiten gebundenen Fonds.
+2 Wenn nötig werden die an die Spitaltätigkeit gebundenen Stiftungen und
+Fonds neu zugeteilt; das Amt, das für die Aufsicht über die Stiftungen und
+die Einrichtungen der beruflichen Vorsorge zuständig ist 1), wirkt dabei
+mit.
+1) Heute: Amt für die Aufsicht über die Stiftungen und die berufliche Vorsorge.
+
+Art. 62
+Erste Kassenmittel
+1 Reichen die bei der Übernahme des Vermögens der Spitäler erhaltenen
+flüssigen Mittel nicht aus, so versieht sich das FSN mit den für die
+Aufnahme seiner Tätigkeiten nötigen flüssigen Mitteln. Wenn nötig stellt
+ihm der Staat einen Umlauffonds zur Verfügung.
+2 Die Finanzierungskosten für diese flüssigen Mittel werden vom Staat
+übernommen, soweit der Staatsrat ihre Notwendigkeit anerkennt.
+9. KAPITEL
+Schlussbestimmungen
+Art. 63
+
+Finanzielle Auswirkungen und Festsetzung der Steuerfüsse
+a) Für den Kanton
+1 Für den Kanton hat die Mehrbelastung, die aus der Übernahme der
+Betriebskostenüberschüsse der Spitäler entsteht, einen Anstieg des
+Betriebsaufwands zur Folge, der sich in einer Anhebung des Steuerfusses
+für das Einkommen und Vermögen natürlicher Personen und des
+Steuerfusses für den Gewinn und das Kapital juristischer Personen
+niederschlägt.
+
+17
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+2
+
+Wie weit der Steuerfuss angehoben wird, setzt der Staatsrat in einer
+Ausführungsverordnung zu diesem Gesetz fest; hierbei berücksichtigt
+werden die Betriebskostenüberschüsse der Spitäler, die für das
+Geschäftsjahr 2006 veranschlagt werden.
+3 Das Dekret über den Steuerfuss der direkten Kantonssteuern wird dieser
+Anhebung Rechnung tragen.
+Art. 64
+b) Für die Gemeinden
+1 Für die Gemeinden haben die Einsparungen dadurch, dass der Kanton die
+gesamten Betriebskostenüberschüsse der Spitäler übernimmt, eine
+Verminderung des Betriebsaufwands zur Folge, die sich in einer Senkung
+des Steuerfusses für das Einkommen und Vermögen natürlicher Personen
+und des Steuerfusses für den Gewinn und das Kapital juristischer Personen
+niederschlägt.
+2 Der Staatsrat setzt daher in einer Ausführungsverordnung zu diesem
+Gesetz die Steuerfüsse jeder Gemeinde für das Einkommen und Vermögen
+natürlicher Personen und den Gewinn und das Kapital juristischer
+Personen entsprechend der Lastenverminderung nach Absatz 1 fest; dabei
+werden berücksichtigt:
+a) die
+für
+das
+Rechnungsjahr
+2006
+veranschlagten
+Betriebskostenüberschüsse der Spitäler;
+b) der für das Rechnungsjahr 2006 veranschlagte Gemeindesteuerertrag
+auf dem Einkommen und Vermögen natürlicher Personen und auf dem
+Gewinn und Kapital juristischer Personen; seit der letzten
+veröffentlichten Steuerstatistik 2003 eingetretene Verzerrungen, die
+sich aus einer erheblichen Zunahme oder Abnahme der
+Steuerressourcen einer Gemeinde ergeben, werden berichtigt.
+Art. 65
+
+Änderung bisherigen Rechts
+a) Subventionen
+Das Subventionsgesetz vom 17. Dezember 1999 (SGF 616.1) wird wie
+folgt geändert:
+…
+Art. 66
+b) Gesundheit
+Das Gesundheitsgesetz vom 16. November 1999 (SGF 821.0.1) wird wie
+folgt geändert:
+…
+
+18
+
+Freiburger Spitalnetz – G
+
+822.0.1
+
+Art. 67
+Aufhebung bisherigen Rechts
+Aufgehoben werden:
+a) das Spitalgesetz vom 23. Februar 1984 (SGF 822.0.1);
+b) das Gesetz vom 2. März 1999 über das Kantonsspital (SGF 822.1.1).
+Art. 68
+Inkrafttreten
+1 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes, das in Stufen
+erfolgen kann, fest. 1)
+2 Die Anpassung der Steuerfüsse für natürliche und juristische Personen
+durch die Gemeinden treten mit diesem Gesetz in Kraft.
+1) Datum des Inkrafttretens: 1. Januar 2007 (StRB 22.8.2006).
+
+Art. 69
+Referendum
+Dieses Gesetz untersteht dem fakultativen Finanzreferendum.
+
+19
