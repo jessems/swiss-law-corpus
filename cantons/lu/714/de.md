@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "714"
 title: "Verordnung zum Schutze des Eigentals"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60667/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11483"
 format: "pdf"
 ---
@@ -110,16 +110,19 @@ Durchforstung des Gehölzbestandes oder die Streuemahd, anordnen. 9
 
 Absatz 4 9
 § 6 10
-1
 
 Sperrzone
 
+1
+
 In der Sperrzone dürfen unter Vorbehalt der Absätze 2 und 3 keine baulichen Anlagen errichtet werden.
 
+2
+
 Bauliche Anlagen, die der Land- und Forstwirtschaft, der Touristik, der Erholung oder der Allgemeinheit
+
 dienen, können bewilligt werden, wenn sie einem dringenden Bedürfnis entsprechen und sich sonst ohne
 unverhältnismässigen Aufwand nicht verwirklichen lassen.
-2
 
 Die Bewilligung darf nur erteilt werden, wenn die Anlagen sich gut in das Landschafts- und Ortsbild
 einfügen, bei Aussichtspunkten die freie Sicht nicht behindern und weder Naturdenkmäler noch die
@@ -176,6 +179,7 @@ Abstand zur Naturschutzzone und zu Gewässern
 
 Hochbauten haben zur Grenze der Naturschutzzone einen Abstand von mindestens 20 m und zu Gewässern
 einen Abstand von mindestens 10 m einzuhalten.
+
 § 13 18
 
 Bedingungen und Auflagen
@@ -242,6 +246,7 @@ a.
 im Interesse der Schutzziele oder
 
 b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht
+
 zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
 2
@@ -264,9 +269,9 @@ V. Strafbestimmungen 32
 § 24 33
 § 25 34
 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
-53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Gefängnis bis
-zu einem Jahr oder mit Busse bis zu 100 000 Franken bestraft. In leichten Fällen oder wenn der Täter oder
-die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40 000 Franken.
+53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit
+Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die
+Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. 34a
 1
 
 Wer gegen die Vorschriften in den §§ 5 Absätze 1 und 2, 6 Absatz 1, 7 Absatz 1, 9 Absatz 1, 12, 14, 15 und
@@ -298,3 +303,147 @@ Luzern, 12. Oktober 1967
 Im Namen des Regierungsrates
 Der Schultheiss: Isenschmid
 Der Staatsschreiber: Krieger
+
+* V XVII 413
+1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+3 Gemäss Änderung vom 17. November 1975, in Kraft seit dem 17. November 1975 (G 1975 234), wurden die Randtitel (Marginalien) zu
+Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+4 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+5 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+6 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+7 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amt für Natur- und
+Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+8 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+9 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde Absatz 3 neu gefasst und Absatz 4
+aufgehoben.
+10 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+11 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+12 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde der Absatz 2 neu gefasst und die Absätze 3
+und 4 wurden aufgehoben.
+13 Aufgehoben durch Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+15 Aufgehoben durch Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+18 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+19 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+20 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+21 SRL Nr. 716
+22 SR 451.1
+23 SRL Nr. 715
+24 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+25 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Naturund Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+26 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+27 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+28 SRL Nr. 735
+29 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+30 SRL Nr. 736
+31 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+32 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+33 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+34 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+34a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+35 V XVI 877
+36 V XVI 877
+
+Tabelle der Änderungen der Verordnung zum Schutze des Eigentals vom 12. Oktober 1967 (V XVII
+413)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+17. 11. 75
+
+—
+
+G 1975 234
+
+geändert
+
+2.
+3.
+
+Änderung
+Änderung
+
+18. 4. 77
+19. 10. 79
+
+—
+—
+
+G 1977 41
+G 1979 125
+
+4.
+5.
+
+Änderung
+Änderung
+
+9. 4. 84
+23. 3. 04
+
+—
+—
+
+G 1984 25
+G 2004 176
+
+6.
+
+Änderung
+
+12. 12. 06
+
+—
+
+G 2006 451
+
+§ 12
+Die Randtitel
+(Marginalien) werden
+zu Sachüberschriften
+§8
+§§ 8, 10
+§§ 2, 3, 5–7, 9, 11–15,
+17–19, 21, 22
+§ 11
+§§ 20–24
+Ingress, §§ 2, 5–7, 9, 11,
+12, 14, 15, 18, 19, Titel
+vor § 24, § 25
+§ 25
+
+1
+
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+
+geändert
