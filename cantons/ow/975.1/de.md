@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "975.1"
 title: "Gesetz über das Markt- und Reisendengewerbe sowie die Geschicklichkeits- und Glücksspiele"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/66743/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/66744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12981"
 format: "pdf"
 ---
@@ -33,7 +33,6 @@ Geltungsbereich
 Dieses Gesetz regelt das Markt- und Reisendengewerbe, den Betrieb von
 Geschicklichkeitsspielautomaten und Spiellokalen sowie die Glücksspiele
 und den Betrieb von Spielbanken.
-
 2
 
 Vorbehalten bleiben:
@@ -51,7 +50,6 @@ Als Markt gilt eine von der Einwohnergemeinde angesetzte, zeitlich und
 örtlich begrenzte, öffentliche Veranstaltung, an der mehrere Personen
 ausserhalb ständiger Verkaufsräume zu Erwerbszwecken Tiere, Waren oder
 Dienstleistungen anbieten.
-
 2
 
 Nicht als Markt im Sinne dieses Gesetzes gelten auf Grund des
@@ -64,7 +62,6 @@ Aufsicht und Gebühren
 1
 
 Die Einwohnergemeinde beaufsichtigt das Marktgewerbe. Die Polizeiorgane vollziehen die Aufsicht.
-
 2
 
 Die Einwohnergemeinde
@@ -90,7 +87,6 @@ Verkaufsvorschriften
 An Märkten dürfen Waren angeboten werden, wenn deren Verkauf nicht
 durch Vorschriften des Bundes oder des Kantons verboten ist und die Art
 und Weise der Warenabgabe den Vorschriften entspricht.
-
 2
 
 Vom Verkauf auf dem Markt ausgeschlossen sind Waren, für deren
@@ -137,20 +133,16 @@ Art. 7
 Schausteller- und Zirkusgewerbe
 
 1
-
 Bieten Schausteller und Zirkusse ihre Gewerbe der Bevölkerung im Kanton
 an, so benötigen sie eine Bewilligung der Einwohnergemeinde.
-
 2
-
 Sind die Voraussetzungen für eine Bewilligung nicht mehr erfüllt, so kann
 sie entzogen werden.
-
 3
-
 Der Kanton ist befugt, die Sicherheit beim Aufstellen und beim Betrieb der
 Anlagen von Unternehmen des Schausteller- und Zirkusgewerbes zu
 überprüfen und Massnahmen anzuordnen.
+
 Art. 8
 
 Verkaufsbeschränkungen
@@ -159,7 +151,6 @@ Verkaufsbeschränkungen
 
 Die Verkaufsvorschriften für Waren auf dem Markt nach Art. 4 dieses
 Gesetzes gelten auch für das Reisendengewerbe.
-
 2
 
 Das Reisendengewerbe in der Form des Umherziehens von Haus zu Haus
@@ -172,7 +163,6 @@ Aufsicht und Gebühren
 
 Die Einwohnergemeinde beaufsichtigt das Schaustellergewerbe und die
 Zirkusse. Die Polizeiorgane vollziehen die Aufsicht.
-
 2
 
 Die Einwohnergemeinde kann weitere Vorschriften erlassen und regelt die
@@ -201,15 +191,12 @@ Art. 11
 Bewilligungspflicht
 
 1
-
 Der gewerbsmässige Betrieb von Geschicklichkeitsspielautomaten und von
 Spiellokalen bedarf einer kantonalen Bewilligung.
-
 2
 
 Keiner Bewilligung bedürfen Sportgeräte, wie Kegel- und Bowlingbahnen,
 Billarde, Fussballtische und Ähnliches.
-
 3
 
 Aus Gründen des öffentlichen Wohls und des Jugendschutzes kann die
@@ -223,11 +210,9 @@ Art und Anzahl von Geschicklichkeitsspielautomaten
 
 Es dürfen nur Geschicklichkeitsspielautomaten aufgestellt und betrieben
 werden, die vom zuständigen Bundesamt geprüft worden sind.
-
 2
 
 Je Gastwirtschaftsbetrieb dürfen höchstens vier Geschicklichkeitsspielautomaten betrieben werden.
-
 3
 
 In Gastwirtschaftsbetrieben dürfen ein Geschicklichkeitsspielautomat mit
@@ -247,12 +232,10 @@ die Spiellokale den Vorschriften entsprechen und die Gewähr besteht, dass
 eine einwandfreie Führung und Überwachung des Spielbetriebs
 sichergestellt ist und insbesondere Personen unter 16 Jahren nicht zum
 Spiel zugelassen werden.
-
 2
 
 Sind die Voraussetzungen für eine Bewilligung nicht mehr erfüllt, so kann
 sie entzogen werden.
-
 3
 
 Die Bewilligung für den Betrieb eines Geschicklichkeitsspielautomaten
@@ -288,7 +271,6 @@ Markt- und Reisendengewerbegesetz
 
 Der Abgabesatz beträgt 40 Prozent des Abgabesatzes gemäss den
 Bestimmungen des Bundesrechts.
-
 3
 
 Die Veranlagung und der Bezug der kantonalen Abgabe sowie die
@@ -328,7 +310,6 @@ Geldgewinn im Jahr
 
 Für die Verweigerung oder den Entzug von Bewilligungen wird eine
 Behandlungsgebühr nach dem Allgemeinen Gebührengesetz9 erhoben.
-
 3
 
 Der Regierungsrat erlässt im Einzelnen einen Gebührentarif.
@@ -341,9 +322,8 @@ Strafbestimmungen
 1
 
 Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die gestützt
-darauf erlassenen Vorschriften verstösst, wird mit Haft oder Busse bis
-Fr. 20 000.– bestraft.
-
+darauf erlassenen Vorschriften verstösst, wird mit Busse bis Fr. 20 000.–
+bestraft.10
 2
 
 Insbesondere wird bestraft, wer:
@@ -380,15 +360,16 @@ Art. 22
 
 Aufhebung bisherigen Rechts
 
-Das Markt- und Gewerbegesetz vom 20. Februar 199410 wird aufgehoben.
+Das Markt- und Gewerbegesetz vom 20. Februar 199411 wird aufgehoben.
 Art. 23
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.11 Es unterliegt
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.12 Es unterliegt
 dem fakultativen Referendum.
 
 1
+
 2
 3
 4
@@ -399,8 +380,11 @@ dem fakultativen Referendum.
 9
 10
 11
+12
 
-ABl 2005, 152
+ABl 2005, 152; geändert durch das Einführungsgesetz zur Änderung des
+Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
 SR 943.1
 SR 935.52
 GDB 101
@@ -410,5 +394,6 @@ Ausführungsbestimmungen über die Förderung der Tierzucht und des Viehabsatzes
 vom 13. Februar 2001 (GDB 921.111)
 SR 943.1
 GDB 643.1
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 18.)
 LB XXIII, 14, und ABl 2001, 329
 Vom Regierungsrat auf 1. April 2005 in Kraft gesetzt
