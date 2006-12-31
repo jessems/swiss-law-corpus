@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "855"
 title: "Ruhetags- und Ladenschlussgesetz"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/58431/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/58433/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11049"
 format: "pdf"
 ---
@@ -293,7 +293,7 @@ V. Strafbestimmungen
 
 Strafbestimmungen
 
-Mit Haft oder Busse wird bestraft, wer
+Mit Busse 21a wird bestraft, wer
 a. den Vorschriften der §§ 5 und 10 über die Gewährleistung der Ruhe an öffentlichen Ruhetagen und
 hohen Feiertagen zuwiderhandelt,
 b. den Vorschriften der §§ 6 Absatz 1f und g sowie 11 über die Durchführung von Schiessveranstaltungen
@@ -329,6 +329,7 @@ Folgende Erlasse werden geändert:
 1. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 23
 
 § 34: Sachüberschrift und Absatz 1
+
 b. Öffentliche Ruhetage
 
 Fällt der letzte Tag einer Frist auf einen öffentlichen Ruhetag, ausgenommen Patroziniumsfest und
@@ -375,3 +376,107 @@ Luzern, 23. November 1987
 Im Namen des Grossen Rates
 Der Präsident: Walter Brun
 Der Staatsschreiber: Franz Schwegler
+
+* K 1987 1863 und K 1987 2077; G 1988 93
+1 GR 1987 524
+2 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+3 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+4 Gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. April 2005 (G 2005 67), wurde die Sachüberschrift neu gefasst und ein
+neuer Absatz 3 wurde eingefügt. Die bisherigen Absätze 3 und 4 wurden zu den Absätzen 4 und 5.
+5 Gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 1, 8 und
+16 die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt.
+6 Eingefügt durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+7 SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+8 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+9 Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze c und d neu gefasst und
+Unterabsatz e aufgehoben.
+10 Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze e und i sowie Absatz 2
+aufgehoben.
+11 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+12 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+13 Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76).
+14 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+15 Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze b aufgehoben sowie c
+neu gefasst.
+16 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+17 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+18 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 13 und
+19 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+19 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+20 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+21 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+21a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277),
+wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+22 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+23 SRL Nr. 40
+
+24 SRL Nr. 260
+25 SRL Nr. 305
+26 G XII 277
+27 G 1975 11
+28 Dieses Gesetz trat gemäss Beschluss des Regierungsrates vom 14. Juni 1988 (K 1988 778), gestützt auf § 41 der Staatsverfassung, nicht
+am 1. März 1988, sondern am 12. Juni 1988 mit der Annahme in der Volksabstimmung in Kraft.
+29 Gegen dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 12. Juni 1988 wurde das Gesetz angenommen (K
+1988 773).
+
+Tabelle der Änderungen des Ruhetags- und Ladenschlussgesetzes vom 23. November 1987 (G
+1988 93)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+27. 1. 97
+
+K 1997 287
+
+G 1997 133
+
+aufgehoben
+geändert
+
+2.
+3.
+
+Änderung
+24. 1. 05
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+K 2005 218
+K 2006 2147
+
+G 2005 67
+G 2006 277
+
+§§ 7, 12
+Titel vor § 1, §§ 1, 3,
+5, 6, 8−10, 13−17
+§ 1a
+§1
+§ 17
+
+1
+
+eingefügt
+geändert
+geändert
