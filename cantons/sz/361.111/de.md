@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.111"
 title: "Vollzugsverordnung zum Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/81529/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16544"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Der Regierungsrat setzt auf Antrag des Departements des Innern die Richtprämie 
 zum vollendeten 25. Altersjahr sowie für Erwachsene fest (§ 8 Abs. 3 Buchst. a
 PVG).
 
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 1
 
@@ -91,6 +91,8 @@ g) für jedes weitere Kind
 3
 Bei der Festlegung des Divisors werden Familienangehörige, welche zwar
 gemeinsam besteuert werden, jedoch einen eigenen Anspruch auf Prämienverbilligung haben, nicht berücksichtigt.
+4
+Die eingetragene Partnerschaft wird der Ehe gleichgestellt.
 §6
 
 5
@@ -108,8 +110,10 @@ die Divisoren gemäss § 5 dieser Verordnung.
 2
 Das Reinvermögen per 1. Januar des massgebenden Jahres ist auszuweisen.
 3
-Bei der Festlegung des Divisors werden der Ehegatte und die Kinder berücksichtigt, die am 1. Januar des massgebenden Jahres der Versicherungspflicht
-gemäss Bundesgesetz über die Krankenversicherung unterstehen. Die Einkommen und Vermögen doppelverdienender Ehegatten werden zusammengezählt.
+Bei der Festlegung des Divisors werden der Ehegatte, der eingetragene Partner
+und die Kinder berücksichtigt, die am 1. Januar des massgebenden Jahres der
+Versicherungspflicht gemäss Bundesgesetz über die Krankenversicherung unterstehen. Die Einkommen und Vermögen doppelverdienender Ehegatten und
+eingetragener Partner werden zusammengezählt.
 § 6a
 1
 
@@ -193,7 +197,7 @@ werden die ausstehenden Prämien für die obligatorische Krankenpflegeversicheru
 6
 Die Einreichefrist für Berechtigte nach Abs. 1, 2 und 3 endet am 30. November des massgebenden Jahres. Die Frist kann nur in begründeten Fällen verlängert werden.
 
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 3
 
@@ -321,7 +325,7 @@ Krankenpflege versichert sind.
 2
 Die Einwohnerkontrolle kann diesen Nachweis für jede versicherungspflichtige
 Person, insbesondere auch für nach dem Zuzug geborene Kinder, verlangen.
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 5
 
@@ -353,8 +357,9 @@ Sie tritt rückwirkend auf den 1. Januar 1996 in Kraft.
 
 1
 
-GS 19-94, mit Änderungen vom 7. Januar 1997 (GS 19-176), vom 16. Dezember 1997 (GS 19272), vom 11. Dezember 2001 (Abl 2001 2015), vom 10. Dezember 2002 (Abl 2002 2123),
-vom 2. Dezember 2003 (Abl 2003 1984) und vom 11. Januar 2005 (Abl 2005 82).
+GS 19-94, mit Änderungen vom 7. Januar 1997 (GS 19-176), vom 16. Dezember 1997 (GS 19272), vom 11. Dezember 2001 (GS 20-188), vom 10. Dezember 2002 (GS 20-345), vom 2.
+Dezember 2003 (GS 20-469), vom 11. Januar 2005 (GS 21-5) und vom 19. Dezember 2006
+(Umsetzung Partnerschaftsgesetz, GS 21-111b).
 2
 SRSZ 361.100.
 3
@@ -364,9 +369,9 @@ Fassung vom 10. Dezember 2002.
 4
 
 Abs. 1 und 2 in der Fassung vom 11. Januar 2005; Abs. 3 neu eingefügt am 10. Dezember
-2002.
+2002 und Abs. 4 neu eingefügt am 19. Dezember 2006.
 5
-Fassung vom 10. Dezember 2002 (Abs. 3 neu).
+Abs. 3 in der Fassung vom 19. Dezember 2006.
 6
 
 Abs. 1, 3 und 4 (neu) in der Fassung vom 10. Dezember 2002 und Abs. 2 in der Fassung vom
@@ -387,9 +392,8 @@ Neu eingefügt am 10. Dezember 2002; Überschrift in der Fassung vom 2. Dezember
 
 Abs. 2 in der Fassung vom 16. Dezember 1997, Abs. 3 in der Fassung vom 10. Dezember
 2002 und Abs. 4 neu eingefügt am 11. Dezember 2001.
-Abs. 1 in der Fassung vom 10. Dezember 2002.
-
 12
+Abs. 1 in der Fassung vom 10. Dezember 2002.
 13
 14
 
@@ -397,7 +401,7 @@ Fassung vom 10. Dezember 2002.
 
 Änderungen vom 7. Januar 1997 am 1. Januar 1997 (Abl 1997 68), vom 16. Dezember 1997
 am 1. Januar 1998 (Abl 1998 3), vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2016),
-vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2125), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1985) und vom 11. Januar 2005 am 1. Januar 2005 (Abl 2005 82) in
-Kraft gesetzt.
+vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2125), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1985), vom 11. Januar 2005 am 1. Januar 2005 (Abl 2005 82) und vom
+19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51) in Kraft gesetzt.
 
 6
