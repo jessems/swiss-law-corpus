@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.700"
 title: "Gesetz über Bewuhrung und Verbauung der Flüsse und Wildbäche"
 lang: "it"
-version: "1995-06-25"
-source: "https://www.lexfind.ch/tolv/41794/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41797/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7943"
 format: "pdf"
 ---
@@ -77,15 +77,12 @@ mantenersi temporaneamente, finché vengano sostituiti da arginature sulle linee
 medesimo fissare lungo le arginature anche un tratto di terreno ripuario da piantarsi a bosco o a macchia.
 Art.
 
-8
+8 8
 
 I piani d'arginature che consisteranno quindi di piani tecnici e di una prescrizione delle determinazioni ulteriormente
 necessarie, dovranno, elaborati che siano giusta le naturali sezioni fluviali, venir presentati ai cointeressati (comuni,
 corporazioni ecc.), onde ottenere a questo scopo un accordo. In caso contrario il Governo stabilirà da sé con la maggior
-considerazione possibile dei desideri esposti il piano d'arginatura per la rispettiva sezione fluviale. Contro la
-deliberazione dello stesso si potrà da più interessati o da singoli inoltrare ricorso alla Commissione di Stato, senza
-deposito, ma osservando però il termine perentorio di tre settimane. 8
-
+considerazione possibile dei desideri esposti il piano d'arginatura per la rispettiva sezione fluviale.
 Art.
 
 9
@@ -164,9 +161,8 @@ tradotto)
 
 8
 
-Abrogata la Commissione di Stato dalla Costituzione cantonale del 1892, le sue competenze di autorità di ricorso sono
-passate al Gran Consiglio giusta l'art. 3 Disp. transitorie della Costituzione, CSC 110.110, che le detiene anche dopo
-l'entrata in vigore della LTA
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3416; entrato in vigore il
+1° gen. 2007
 
 9
 

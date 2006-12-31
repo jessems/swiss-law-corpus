@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.700"
 title: "Gesetz über Bewuhrung und Verbauung der Flüsse und Wildbäche"
 lang: "de"
-version: "1995-06-25"
-source: "https://www.lexfind.ch/tolv/41794/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7943"
 format: "pdf"
 ---
@@ -79,16 +79,14 @@ bis zu ihrer Ersetzung durch Wuhren auf den neuen Linien erhalten werden dürfen
 den Wuhren auch einen mit Wald oder Gebüsch zu bepflanzenden Vorlandstreifen festsetzen.
 Art.
 
-8
+8 8
 
 Die Wuhrpläne, welche sonach aus technischen Plänen und einer Verschreibung der weiter nötigen Festsetzungen zu
 bestehen haben, sollen, nach natürlichen Flussabteilungen angefertigt, den Interessenten an diesen (Gemeinden,
 Korporationen usw.) behufs Erzielung einer Vereinbarung darüber vorgelegt werden. Sollte dies nicht zu allseitigem
 Einverständnisse führen, so wird die Regierung mit möglichster Berücksichtigung der vorgebrachten Wünsche den
 
-Wuhrplan für die betreffende Flussabteilung von sich aus feststellen. Gegen die Bestimmungen derselben kann von
-mehreren oder einzelnen Interessenten, zwar ohne Vertröstung, jedoch mit Einhaltung der peremtorischen Frist von drei
-Wochen, der Rekurs an die Standeskommission 8 ergriffen werden.
+Wuhrplan für die betreffende Flussabteilung von sich aus feststellen.
 Art.
 
 9
@@ -152,8 +150,7 @@ heisst 20 %, aus.
 2. Wenn der Bund weniger als 32 % als ordentlichen Beitrag an die Kosten einer Flusskorrektion oder Verbauung
 bewilligt, so ist der Kantonsbeitrag in der Regel nach der Gleichung
 B
-K=
-–––– x 20 (%)
+K = –––– x 20 (%)
 32 %
 zu berechnen. Dabei bedeutet:
 K = Kantonsbeitrag
@@ -166,9 +163,8 @@ Betreffend Kostentragung für die Projektierung und die Bauleitung vgl. RB vom 2
 
 8
 
-Durch die Verfassung von 1892 ist die Standeskommission aufgehoben worden, wobei ihre Kompetenzen als
-Rekursbehörde gemäss Art. 3 der Übergangsbestimmungen zur Verfassung, BR 110.110, auf den Grossen Rat
-übergingen, der hier auch nach Inkrafttreten des Verwaltungsgerichtsgesetzes zuständig ist
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3325, am 1. Januar 2007
+in Kraft getreten.
 
 9
 
