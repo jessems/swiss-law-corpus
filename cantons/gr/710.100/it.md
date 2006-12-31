@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/43664/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43666/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -104,7 +104,6 @@ Gestione e struttura della contabilità
 Principi
 
 1 Le finanze e la contabilità vengono gestite secondo le norme riconosciute per le gestioni finanziarie pubbliche.
-
 2 La contabilità trasmette una visione chiara, completa e veritiera della situazione patrimoniale, finanziaria e del reddito,
 
 nonché dello sviluppo della situazione finanziaria.
@@ -192,10 +191,10 @@ Finanziamenti speciali
 1 Sono considerati finanziamenti speciali i mezzi, la cui destinazione vincolata è prescritta dalla legge e che sono
 
 destinati all’adempimento di un determinato compito pubblico.
+
 2 Per gli anticipi a finanziamenti speciali vengono pagati interessi e sono consentiti solo temporaneamente, qualora la
 
 legge non disponga altrimenti.
-
 Art.
 
 13
@@ -285,6 +284,7 @@ della Commissione della gestione.
 4 Se fino al 31 dicembre dell’anno precedente il Gran Consiglio non approva parti del preventivo o il preventivo nella sua
 
 totalità, per le parti non ancora approvate fa stato la proposta del Governo. Finché il preventivo non viene approvato
+
 nella sua totalità, possono venire effettuate soltanto spese necessarie e urgenti.
 Art.
 
@@ -345,9 +345,10 @@ per le spese supplementari annue fino al 20 percento di un credito d’impegno;
 
 h)
 
-per gli spostamenti di crediti all’interno di posizioni concernenti le spese per il personale e le spese materiali di un
-servizio, nonché all’interno di crediti di sviluppo delle singole categorie di strade;
+4 per gli spostamenti di crediti nell'ambito delle spese per il personale dell'Amministrazione cantonale, nonché
 
+all'interno dei crediti per le spese per il materiale di un servizio e dei crediti di sviluppo delle singole categorie di
+strade;
 i)
 
 per le spese su cui il Governo può decidere di propria competenza.
@@ -399,6 +400,7 @@ f)
 concerne le spese di pianificazione e di progettazione per la preparazione di un progetto.
 
 Sono vincolati anche tutti gli ammortamenti e interessi.
+
 2 Una spesa viene considerata nuova, se per quanto riguarda la sua entità, il suo previsto effetto, la data della sua
 
 attuazione o altre modalità essenziali vi è una libertà d’azione relativamente grande.
@@ -408,7 +410,7 @@ Art.
 
 Competenze di spesa
 
-1 Riguardo alla competenza per l’approvazione di nuove spese fanno stato le disposizioni sul referendum finanziario 4 .
+1 Riguardo alla competenza per l’approvazione di nuove spese fanno stato le disposizioni sul referendum finanziario 5 .
 
 Qualora vengano raggiunti i limiti del referendum finanziario facoltativo, deve essere allestito un messaggio speciale
 all’indirizzo del Gran Consiglio.
@@ -506,7 +508,6 @@ Spese computabili e sistema forfettario
 1 Sono computabili soltanto le spese che sono assolutamente necessarie per un adempimento dei compiti opportuno ed
 
 economico.
-
 2 Il Cantone può versare sussidi sulla base di costi standard. I costi standard devono essere fissati se possibile in
 
 anticipo.
@@ -598,6 +599,7 @@ Controllo dei sussidi
 
 Il Governo provvede ad un adeguato controllo dei sussidi. Il Gran Consiglio deve essere regolarmente informato sui
 risultati.
+
 V.
 Art.
 
@@ -728,7 +730,7 @@ il Governo nell’esercizio della vigilanza finanziaria sull'Amministrazione can
 
 delle finanze e dell’amministrazione.
 5 Dal punto di vista amministrativo esso è un servizio del Dipartimento delle finanze e militare.
-6 Il Gran Consiglio emana in un’ordinanza 5 le disposizioni dettagliate sul controllo delle finanze.
+6 Il Gran Consiglio emana in un’ordinanza 6 le disposizioni dettagliate sul controllo delle finanze.
 
 Art.
 
@@ -763,23 +765,23 @@ Art.
 
 Disposizioni esecutive
 
-Il Governo emana le disposizioni esecutive.6
+Il Governo emana le disposizioni esecutive. 7
 Art.
 
 45
 
 Abrogazioni
 
-Con l’entrata in vigore della presente legge viene abrogata la legge sulla gestione finanziaria del 7 giugno 1998 7 .
+Con l’entrata in vigore della presente legge viene abrogata la legge sulla gestione finanziaria del 7 giugno 1998 8 .
 Art.
 
 46
 
 Modifica di atti normativi
 
-La legge sui diritti d'acqua del 12 marzo 1995 8 viene modificata come segue:
-Art. 13
-Partecipazione del Cantone a società idroelettriche
+La legge sui diritti d'acqua del 12 marzo 1995 9 viene modificata come segue:
+
+Art. 13 Partecipazione del Cantone a società idroelettriche
 Sulla partecipazione del Cantone a società idroelettriche decide:
 
 Art.
@@ -806,10 +808,10 @@ Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 
-2 Il Governo stabilisce l’entrata in vigore della presente legge 9 .
+2 Il Governo stabilisce l’entrata in vigore della presente legge 10 .
 3 L’articolo 10 capoverso 2, l’articolo 18 capoverso 3, l’articolo 20 capoverso 1 e capoverso 2 lettera i), l’articolo 21 e
 
-l’articolo 46 entrano in vigore, soltanto se è stata approvata la revisione dell’articolo 35 della Costituzione cantonale 10 .
+l’articolo 46 entrano in vigore, soltanto se è stata approvata la revisione dell’articolo 35 della Costituzione cantonale 11 .
 4 Qualora la revisione dell’articolo 35 della Costituzione cantonale venga respinta, rimangono in vigore invariati l’articolo
 
 9 capoverso 3, l’articolo 18 capoverso 1 e l’articolo 20 della legge sulla gestione finanziaria del 7 giugno 1998.
@@ -828,28 +830,32 @@ PGC 2004/05, 137
 
 4
 
-Art. 16 n. 4 Cost. cant., CSC 110.100
+Testo giusta art. 71 n. 2 della legge sul personale, CSC 170.400; entrato in vigore il 1° gen. 2007
 
 5
 
-CSC 710.300
+Art. 16 n. 4 Cost. cant., CSC 110.100
 
 6
 
-CSC 710.110
+CSC 710.300
 
 7
 
-AGS 1998, 4099
+CSC 710.110
 
 8
 
-CSC 810.100
+AGS 1998, 4099
 
 9
 
-Posta in vigore il 1° gen. 2005 con DG del 14 dic. 2004.
+CSC 810.100
 
 10
+
+Posta in vigore il 1° gen. 2005 con DG del 14 dic. 2004.
+
+11
 
 La revisione dell'art. 35 Cost. cant. è stata accettata con decisione popolare del 26 set. 2004.

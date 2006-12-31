@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "rm"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/43664/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43666/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -103,7 +103,6 @@ Gestiun e structura da la contabilitad
 Princips
 
 1 Las finanzas e la contabilitad vegnan manadas tenor las normas renconuschidas per las finanzas publicas.
-
 2 La contabilitad intermediescha in maletg cler, cumplet e vardaivel davart la situaziun da la facultad, da las finanzas e da
 
 la rendita sco er davart il svilup da las finanzas.
@@ -191,10 +190,10 @@ Art.
 Finanziaziuns spezialas
 
 1 Finanziaziuns spezialas èn meds liads legalmain ad in intent per accumplir ina tscherta incumbensa publica.
+
 2 Pajaments anticipads vi da finanziaziuns spezialas vegnan tschainsids ed èn permess mo transitoriamain, premess che
 
 la lescha na disponia betg autramain.
-
 Art.
 
 13
@@ -282,6 +281,7 @@ l'approvaziun da la cumissiun da gestiun.
 4 Sch'il cussegl grond n'approvescha betg parts dal preventiv u tut il preventiv fin ils 31 da december da l'onn precedent,
 
 vala la proposta da la regenza per las parts dal preventiv che n'èn anc betg approvadas.
+
 Fin ch'il preventiv n'è betg approvà cumplettamain, dastgan vegnir fatgas mo las expensas necessarias ed urgentas.
 Art.
 
@@ -342,9 +342,10 @@ per expensas supplementaras annualas fin 20 pertschient d'in credit d'impegn;
 
 h)
 
-per spustaments da credits mintgamai entaifer ils contos "custs da persunal" e "custs reals" d'in post da servetsch
-sco er entaifer ils credits da cumplettaziun da las singulas categorias da vias;
+4 per spustaments da credits en il sectur dals custs da persunal da l'administraziun chantunala sco er mintgamai
 
+entaifer ils credits dals custs reals d'in post da servetsch ed entaifer ils credits da cumplettaziun da las singulas
+categorias da vias;
 i)
 
 per expensas che la regenza po concluder en atgna cumpetenza.
@@ -396,6 +397,7 @@ f)
 concerna ils custs da planisaziun e da projectaziun per preparar in project.
 
 Liads èn er tut las amortisaziuns e tut ils tschains.
+
 2 In'expensa vala sco nova, sch'igl exista ina libertad d'agir relativamain gronda areguard sia dimensiun, ses effect
 
 intenziunà, il termin da sia realisaziun u areguard autras modalitads essenzialas.
@@ -405,7 +407,7 @@ Art.
 
 Cumpetenzas d'expensas
 
-1 Per la cumpetenza da permetter novas incumbensas valan las disposiziuns davart il referendum da finanzas 4 . Sche
+1 Per la cumpetenza da permetter novas incumbensas valan las disposiziuns davart il referendum da finanzas 5 . Sche
 
 las limitas dal referendum facultativ da finanzas vegnan cuntanschidas, sto vegnir inoltrada ina missiva speziala al
 cussegl grond.
@@ -492,11 +494,9 @@ b)
 vegnir garantidas atgnas prestaziuns suffizientas dals retschaviders da contribuziuns;
 
 c)
-
-vegnir limitadas temporalmain las garanzias da contribuziun u las incaricas da prestaziun.
-
 Art.
 
+vegnir limitadas temporalmain las garanzias da contribuziun u las incaricas da prestaziun.
 29
 
 Custs imputabels e pauschalisaziun
@@ -596,11 +596,9 @@ Controlla da las contribuziuns
 La regenza procura per ina controlla adequata da las contribuziuns. Il cussegl grond sto vegnir orientà regularmain
 davart ils resultats.
 V.
-
-Nova gestiun publica
-
 Art.
 
+Nova gestiun publica
 35
 
 Projects da pilot
@@ -688,6 +686,7 @@ Art.
 1 Il chantun garantescha las prestaziuns assicuradas fin a la finanziaziun restanta cumpletta. A partir da quest termin
 
 conceda el a la cassa da pensiun chantunala durant maximalmain 10 onns ina garanzia da maximalmain 15 pertschient
+
 dal chapital da garanzia per crear reservas en cas da midadas da la valur. Sche las atgnas reservas da la cassa
 cuntanschan 15 pertschient dal chapital da garanzia, croda la garanzia chantunala definitivamain.
 2 Suenter che la finanziaziun restanta è succedida, transferescha il cussegl grond la cassa da pensiun chantunala en in
@@ -728,7 +727,7 @@ la regenza tar sia surveglianza da finanzas sur da l'administraziun chantunala.
 
 finanzas e da l'administraziun.
 5 Dal puntg da vista administrativ è ella in post da servetsch dal departament da finanzas e militar.
-6 Il cussegl grond relascha disposiziuns pli detagliadas davart la controlla da finanzas en in'ordinaziun 5 .
+6 Il cussegl grond relascha disposiziuns pli detagliadas davart la controlla da finanzas en in'ordinaziun 6 .
 
 Art.
 
@@ -764,21 +763,21 @@ Art.
 
 Disposiziuns executivas
 
-La regenza relascha las disposiziuns executivas 6 .
+La regenza relascha las disposiziuns executivas 7 .
 Art.
 
 45
 
 Aboliziun da relaschs
 
-Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart las finanzas dals 7 da zercladur 1998 7 .
+Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart las finanzas dals 7 da zercladur 1998 8 .
 Art.
 
 46
 
 Midada da relaschs
 
-La lescha davart il dretg da las auas dals 12 da mars 1995 8 vegn midada sco suonda:
+La lescha davart il dretg da las auas dals 12 da mars 1995 9 vegn midada sco suonda:
 Art. 13 Participaziun dal chantun ad interpresas d'ovras electricas
 Davart la participaziun dal chantun ad interpresas d'implants electricas decida:
 
@@ -805,10 +804,10 @@ Art.
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur da questa lescha. 9
+2 La regenza fixescha il termin da l'entrada en vigur da questa lescha. 10
 3 L'artitgel 10 alinea 2, l'artitgel 18 alinea 3, l'artitgel 20 alinea 1 ed alinea 2 litera i), l'artitgel 21 e l'artitgel 46 entran mo
 
-en vigur, sche la revisiun da l'artitgel 35 da la constituziun chantunala è vegnida approvada. 10
+en vigur, sche la revisiun da l'artitgel 35 da la constituziun chantunala è vegnida approvada. 11
 4 Sche la revisiun da l'artitgel 35 da la constituziun chantunala vegn refusada, restan l'artitgel 9 alinea 3, l'artitgel 18
 
 alinea 1 e l'artitgel 20 da la lescha davart las finanzas dals 7 da zercladur 1998 en vigur senza midadas.
@@ -817,38 +816,38 @@ annotaziun finala
 
 DG 110.100
 
-2
-
-pagina 93
-
 3
 
 PCG 2004/05, 137
 
 4
 
-art. 16 cifra 4 CC, DG 110.100
+versiun tenor l'art. 71 cifra 2 da la lescha dal persunal, DG 170.400; entrada en vigur il 1. da schaner 2007
 
 5
 
-DG 710.300
+art. 16 cifra 4 CC, DG 110.100
 
 6
 
-DG 710.110
+DG 710.300
 
 7
 
-CUL 1998, 4099
+DG 710.110
 
 8
 
-DG 810.100
+CUL 1998, 4099
 
 9
 
-messa en vigur cun CR dals 14 da december 2004 per il 1. da schaner 2005
+DG 810.100
 
 10
+
+messa en vigur cun CR dals 14 da december 2004 per il 1. da schaner 2005
+
+11
 
 la revisiun da l'art. 35 CC è vegnida acceptada cun il conclus dal pievel dals 26 da settember 2004
