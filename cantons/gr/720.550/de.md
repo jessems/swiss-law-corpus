@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.550"
 title: "Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/42892/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8049"
 format: "pdf"
 ---
@@ -119,12 +119,14 @@ c)
 die Erhebung der Quellensteuern nach Artikel 83, 91, 92 und 97 DBG 1);
 
 d)
-Art.
 
 die Veranlagung und der Bezug der direkten Bundessteuer in den Fällen von Artikel 161 Absatz 4 litera a DBG.
+
+Art.
+
 4
 
-3. Verwaltungs-gericht
+3. Verwaltungsgericht
 
 1 Kantonale Steuerrekurskommission für die direkte Bundessteuer ist das Verwaltungsgericht.
 2 Das Verwaltungsgericht ist die einzige kantonale Beschwerdeinstanz.
@@ -164,9 +166,11 @@ Art.
 2. Beschwerde (Art. 140 Abs. 1, Art. 144 Abs. 5 DBG)
 
 1 Beschwerden gegen Einspracheentscheide sind beim Verwaltungsgericht des Kantons Graubünden einzureichen.
-2 Die Höhe der Kosten des Beschwerdeverfahrens richtet sich nach den Bestimmungen des Gesetzes über die
+2
 
-Verwaltungsgerichtsbarkeit 12 im Kanton Graubünden.
+12 Die Höhe der Kosten des Beschwerdeverfahrens richtet sich nach den Bestimmungen des
+
+Verwaltungsrechtspflegegesetzes.
 Art.
 
 9
@@ -233,7 +237,7 @@ Art.
 
 15
 
-2. Bezugs-provision Quellensteuer (Art. 13 QStV)
+2. Bezugsprovision Quellensteuer (Art. 13 QStV)
 
 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 2 Prozent des
 abgerechneten Quellensteuerbetrages.
@@ -347,7 +351,8 @@ SR 642.11
 
 12
 
-BR 370.100
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5021; am 1. Januar 2007 in Kraft getreten.
 
 13
 
