@@ -4,8 +4,8 @@ sr: "741.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991"
 title: "Ordinanza del 19 giugno 1995 concernente gli emolumenti dell'Ufficio federale delle strade (Ordinanza sugli emolumenti USTRA)"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20061101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ delle strade
 741.091
 
 (Ordinanza sugli emolumenti USTRA)1
-del 19 giugno 1995 (Stato 9 maggio 2006)
+del 19 giugno 1995 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 della legge federale del 4 ottobre 19742
@@ -208,29 +208,25 @@ Anticipo
 In casi motivati (p. es. domicilio all’estero, arretrati), l’Ufficio federale può esigere
 dall’assoggettato un anticipo adeguato per le prestazioni o decisioni. Le prestazioni o
 le decisioni non sono effettuate, rispettivamente emanate, se l’anticipo non è pagato.
-Art. 12
-
-Decisione dell’emolumento e rimedi giuridici
-
-1 Di norma l’Ufficio federale decide l’emolumento appena la prestazione è stata
-
-effettuata.
 
 12
 
 Nuova espr. giusta l’art. 1 n. 3 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
-(RU 1998 1796). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+(RU 1998 1796). Di detta modifica è stato tenuto conto in tutto il presente testo.
 
 3
 
 741.091
+Art. 12
 
 Circolazione stradale
 
-2 La relativa decisione può essere impugnata con ricorso al Dipartimento dell’am-
+Decisione dell’emolumento13
 
-biente, dei trasporti, dell’energia e delle comunicazioni13 nei 30 giorni successivi.
-Sono applicabili le disposizioni della procedura amministrativa federale.
+1 Di norma l’Ufficio federale decide l’emolumento appena la prestazione è stata
+effettuata.
+2 ...14
+
 Art. 13
 
 Esigibilità e termine di pagamento
@@ -264,7 +260,7 @@ non viene concessa fino a quando l’emolumento non sarà pagato. Non viene effe
 devono essere pagati all’ufficio doganale al momento dell’entrata in Svizzera.
 4 Gli emolumenti di cui ai numeri 7 e 8 dell’allegato possono essere richiesti in
 
-anticipo o contro rimborso.14
+anticipo o contro rimborso.15
 Art. 15
 
 Prescrizione
@@ -279,27 +275,41 @@ Disposizione transitoria
 
 La regolamentazione previgente rimane applicabile per le prestazioni che non sono
 ancora concluse al momento dell’entrata in vigore della presente ordinanza.
+
+13
+
+14
+
+15
+
+4
+
+Nuovo testo giusta il n. II 61 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. II 61 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Introdotto dal n. I dell’O del 3 set. 2003 (RU 2003 3369). Nuovo testo giusta il n. I dell’O
+del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1673).
+
+Emolumenti dell’USTRA
+
 Art. 17
+
+741.091
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-13
-14
-
-4
-
-Nuova espressione giusta l’art. 1 n. 3 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
-(RU 1998 1796).
-Introdotto dal n. I dell’O del 3 set. 2003 (RU 2003 3369). Nuovo testo giusta il n. I dell’O
-del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1673).
+5
 
 741.091
 
-Emolumenti dell’USTRA
+Circolazione stradale
 
-Allegato15
+Allegato16
 (art. 5 cpv. 2, art. 8 e 14 cpv. 2 e 3)
 
 Tasse per prestazioni e autorizzazioni speciali
@@ -309,7 +319,7 @@ Fr.
 
 Conferimento o diniego di autorizzazioni per dimensioni e
 pesi eccezionali nel traffico internazionale (art. 78 cpv. 2,
-art. 79 cpv. 3 e art. 80 cpv. 4 dell’O del 13 nov. 196216 sulle
+art. 79 cpv. 3 e art. 80 cpv. 4 dell’O del 13 nov. 196217 sulle
 norme della circolazione stradale, ONC)
 
 1.1
@@ -371,17 +381,19 @@ ritorno)
 3
 
 Conferimento o diniego di autorizzazioni ai sensi
-dell’ordinanza del 29 novembre 200217 concernente
+dell’ordinanza del 29 novembre 200218 concernente
 il trasporto di merci pericolose su strada (SDR)
 
 3.1
 
 Per eccezioni in casi particolari (art. 5 cpv. 2 SDR)
 
-15
-
 16
+
 17
+18
+
+6
 
 400.—
 
@@ -396,11 +408,9 @@ merci su strada, in vigore dal 1° gen. 2003 (RS 741.621), giusta il n. I dell�
 RS 741.11
 RS 741.621
 
-5
+Emolumenti dell’USTRA
 
 741.091
-
-Circolazione stradale
 
 Fr.
 
@@ -550,11 +560,11 @@ dischetto, cassetta, nastro)
 
 2100.—
 
-6
-
-Emolumenti dell’USTRA
+7
 
 741.091
+
+Circolazione stradale
 
 Fr.
 
@@ -586,10 +596,4 @@ Carta di controllo (quota dell’USTRA)
 
 65.—
 
-7
-
-741.091
-
 8
-
-Circolazione stradale
