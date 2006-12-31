@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.137"
 title: "Verordnung über die Kostentragung bei Krankheit und Unfall von Angehörigen der Kantonspolizei"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/551.137-053.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/551.137-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22206"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -74,26 +74,26 @@ Die Festsetzung der Kostenübernahme nach §§ 2 und 3 obliegt im Einzelfall dem
 
 Der Staat übernimmt die über dem Deckungsbereich der obligatorischen Unfallversicherung liegenden Kosten bis zu den in dieser Verordnung festgelegten Leistungsgrenzen.
 
-###### § 9 Selbstbehalt
+###### § 9[^11] Selbstbehalt
 
-<sup>1</sup> Der Selbstbehalt bei Aufenthalt in einer Heilanstalt beträgt nach Art. 27 der Verordnung über die Unfallversicherung[^11]
+<sup>1</sup> Der Selbstbehalt bei Aufenthalt in einer Heilanstalt beträgt nach Art. 27 der Verordnung über die Unfallversicherung[^12]
 
 - a. 20% des Taggeldes, höchstens aber Fr. 20 bei Alleinstehenden ohne Unterhalts- oder Unterstützungspflichten,
-- b. 10% des Taggeldes, höchstens aber Fr. 10 bei Verheirateten und bei unterhalts- oder unterstützungspflichtigen Alleinstehenden.
+- b. 10% des Taggeldes, höchstens aber Fr. 10 bei Verheirateten, bei Personen in eingetragener Partnerschaft und bei unterhalts- oder unterstützungspflichtigen Alleinstehenden.
 
-<sup>2</sup> Bei Verheirateten oder Alleinstehenden, die für minderjährige oder in Ausbildung begriffene Kinder zu sorgen haben, wird kein Abzug vorgenommen.
+<sup>2</sup> Bei Verheirateten, bei Personen in eingetragener Partnerschaft oder bei Alleinstehenden, die für minderjährige oder in Ausbildung begriffene Kinder zu sorgen haben, wird kein Abzug vorgenommen.
 
 # IV. Leistungen im Invaliditäts- oder Todesfall
 
 ###### § 10 Krankheit
 
-Bei Invalidität oder Tod zufolge Krankheit richten sich die Leistungen unter Vorbehalt von § 11 nach den Statuten der Versicherungskasse für das Staatspersonal[^12].
+Bei Invalidität oder Tod zufolge Krankheit richten sich die Leistungen unter Vorbehalt von § 11 nach den Statuten der Versicherungskasse für das Staatspersonal[^13].
 
 ###### § 11 Unfall, Berufskrankheit
 
-<sup>1</sup> Bei Invalidität oder Tod zufolge Unfalls oder Berufskrankheit werden die Leistungen vorab nach dem Bundesgesetz über die Unfallversicherung[^8] erbracht. Bei Unfällen im Sinne von § 6 übernimmt der Staat die zusätzlichen Leistungen gemäss § 71 Abs. 3[^13] der Beamtenverordnung[^10].
+<sup>1</sup> Bei Invalidität oder Tod zufolge Unfalls oder Berufskrankheit werden die Leistungen vorab nach dem Bundesgesetz über die Unfallversicherung[^8] erbracht. Bei Unfällen im Sinne von § 6 übernimmt der Staat die zusätzlichen Leistungen gemäss § 71 Abs. 3[^14] der Beamtenverordnung[^10].
 
-<sup>2</sup> Bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die gemäss § 11 des Gesetzes betreffend das Kantonspolizeikorps[^2] auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und Weiterbildung (unter Einschluss der Unfälle gemäss § 6 dieser Verordnung) oder auf die besondere Stellung als Polizeiangehöriger zurückzuführen sind, richten sich die Leistungen nach dem Bundesgesetz über die Militärversicherung[^11]. Der Staat übernimmt die entsprechenden Mehrkosten.
+<sup>2</sup> Bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die gemäss § 11 des Gesetzes betreffend das Kantonspolizeikorps[^2] auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und Weiterbildung (unter Einschluss der Unfälle gemäss § 6 dieser Verordnung) oder auf die besondere Stellung als Polizeiangehöriger zurückzuführen sind, richten sich die Leistungen nach dem Bundesgesetz über die Militärversicherung[^12]. Der Staat übernimmt die entsprechenden Mehrkosten.
 
 # V. Gemeinsame Bestimmungen
 
@@ -114,7 +114,7 @@ Missbräuchlich geltend gemachte Kosten und den Verhältnissen des Falles nicht 
 Die Besoldungsleistungen bei Krankheit und Unfall richten sich
 
 - a. für die Angehörigen und Aspiranten des Polizeikorps und der Grenzpolizei nach der Beamtenverordnung[^10],
-- b. für die Angehörigen und Aspiranten der Sicherheitspolizei Flughafen[^5] nach dem Angestelltenreglement[^14].
+- b. für die Angehörigen und Aspiranten der Sicherheitspolizei Flughafen[^5] nach dem Angestelltenreglement[^15].
 
 # VI. Schlussbestimmungen
 
@@ -130,14 +130,15 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 1984 in Kraft. Auf den gle
 [^2]: LS 551.1.
 [^3]: Aufgehoben durch RRB vom 17. September 1987 (OS 50, 94). In Kraft seit 1. Juli 1987 (OS 50, 151).
 [^4]: LS 551.11.
-[^5]: Heute Flughafen-Sicherheitspolizei (LS 151.11 § 2 Abs. 1 lit. b).
+[^5]: Heute Flughafen-Sicherheitspolizei (LS 151.11, § 2 Abs. 1 lit. b).
 [^6]: LS 813.111.
 [^7]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
 [^8]: SR 832.20.
 [^9]: SR 833.1.
 [^10]: LS 177.11.
-[^11]: SR 832.202.
-[^12]: LS 177.21.
-[^13]: Heute § 74 Abs. 5 (LS 177.11).
-[^14]: Aufgehoben; OS 51, 569.
-[^15]: Heute § 75 Abs. 2 (LS 177.11).
+[^11]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 489; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^12]: SR 832.202.
+[^13]: LS 177.21.
+[^14]: Heute § 74 Abs. 5 (LS 177.11).
+[^15]: Aufgehoben; OS 51, 569.
+[^16]: Heute § 75 Abs. 2 (LS 177.11).
