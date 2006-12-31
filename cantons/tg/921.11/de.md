@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "921.11"
 title: "Verordnung des Regierungsrates zum Waldgesetz"
 lang: "de"
-version: "2004-10-30"
-source: "https://www.lexfind.ch/tolv/85786/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17443"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Ziffer 4 und 24 Absatz 3 vom Bund genehmigt am 11. Oktober 2004.
 
 2004.
 
-1/2005
+1/2007
 
 1
 
@@ -116,7 +116,7 @@ zwischen 450 und 750 ha anzustreben.
 
 2
 
-1/2005
+1/2007
 
 Waldgesetz - RRV
 
@@ -164,7 +164,7 @@ Ausgleich
 1) SR 921.0
 2) 921.1
 
-1/2005
+1/2007
 
 3
 
@@ -223,7 +223,7 @@ Vorbehalten bleiben die §§ 16 und 17.
 
 4
 
-1/2005
+1/2007
 
 Waldgesetz - RRV
 
@@ -276,7 +276,7 @@ der Bewilligungsund Meldepflicht
 
 2) 741.2
 
-1/2005
+1/2007
 
 5
 
@@ -340,7 +340,7 @@ wird.
 
 6
 
-1/2005
+1/2007
 
 Waldgesetz - RRV
 
@@ -394,7 +394,7 @@ Waldbau
 1) 921.1
 2) SR 921.01
 
-1/2005
+1/2007
 
 7
 
@@ -450,7 +450,7 @@ Verjüngung von Lichtbaumarten notwendig ist.
 
 8
 
-1/2005
+1/2007
 
 Waldgesetz - RRV
 
@@ -501,7 +501,7 @@ Wildschäden
 1) 921.1
 2) SR 211.412.11
 
-1/2005
+1/2007
 
 9
 
@@ -558,7 +558,7 @@ der Heimat 4).
 
 10
 
-1/2005
+1/2007
 
 Waldgesetz - RRV
 
@@ -609,7 +609,7 @@ Forstwarte
 
 2) 921.1
 
-1/2005
+1/2007
 
 11
 
@@ -635,8 +635,8 @@ Abrechnungswesen.
 
 § 31
 In Ergänzung zu den Bestimmungen der Verordnung des Regierungsrates
-über die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft 1) und nach Abzug allfälliger Beiträge des Bundes oder Dritter trägt
-der Kanton:
+über die Berufsbildung 1) und nach Abzug allfälliger Beiträge des Bundes
+oder Dritter trägt der Kanton:
 1. 30 % der Kosten der vom Kanton anerkannten Kurse im Rahmen der
 Aus-, Fort- und Weiterbildung des Forstpersonals sowie der
 Waldarbeiter und Waldarbeiterinnen einschliesslich der Prüfungskosten gemäss § 28 Absatz 2 des Gesetzes 2);
@@ -661,12 +661,15 @@ Doppelte des Gemeindebeitrags.
 Die Abgeltungen des Kantons sind so zu bemessen, dass sie zusammen
 mit jenen des Bundes und der Gemeinden höchstens 80 % der anrechenbaren Kosten erreichen.
 
-1) 412.211
+1) Fassung gemäss RRV vom 7. März 2006 betreffend die Änderung der RRV über
+
+die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft
+(Berufsbildungsverordnung I), in Kraft gesetzt auf den 1. Januar 2007; 412.211
 2) 921.1
 
 12
 
-1/2005
+1/2007
 
 Waldgesetz - RRV
 
@@ -719,7 +722,7 @@ Waldstrassen
 
 2004.
 
-1/2005
+1/2007
 
 13
 
@@ -752,4 +755,4 @@ am 1. April 1996 in Kraft.
 
 14
 
-1/2005
+1/2007
