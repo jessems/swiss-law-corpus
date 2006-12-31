@@ -3,109 +3,371 @@ jurisdiction: "VD"
 number: "173.01.6"
 title: "RÈGLEMENT concernant l'assermentation des collaborateurs de l'ordre judiciaire"
 lang: "fr"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/91838/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/91842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18416"
 format: "pdf"
 ---
 
+#*-  '. ' ./ ( -  01       .// 2     ' " 01  &
+
+ 
+       ! 
+"#$%&
+  
+ 
+
+ 
+
+
+
+
+
+
+
+
+  
+
+               
+
+
+
+    
+
+                     ! "   
+      $
+
+     
+
+  
+
+#
+
+%
+
+
+
+
+
+#
+
+'
+
+
+
+&               '! $   ! 
+
+   
+   !    *  + ,
+# '
+
+
+    !  !    (  )  
+
+'( 
+
+& !     !     
+-         .   ,
+
+ 
+
+  
+
+(  !
+
+   !  (   
+
+
+
+ 
+# 
+
+   5 ! 
+
+$)* +**
+
+( '( ( ,
+
+
+
+, / 
+ !  0    1% !$ 2 3
+4 &        (
+4    (
+4     ' (
+4   .   0   (
+4         (
+4   ! ! 5 !     (
+4     0       (
+4     0     5(
+4  ! !    
+   ,
+, / 
+ !   !       5  
+ 3
+4     (
+4     ' (
+4   .      5  
+(
+4      ! !               !       !    
+), / 
+ !  !    0        3
+4     ' (
+4   .   0       ,
+, / 
+ !  !    0     5 3
+4     ' (
+4   .   0     5,
+, / 
+ !          !
+       3
+4     (
+4              ,
+6, / 
+ !  !
+  7!!    !   3
+4     (
+4             ,
+, / 
+ !   !
+     !5 3
+4     (
+4     ' (
+4   .       !5,
+# ,
+
+'
+
+
+
+&
+  "  8  ! 
+" 
+      ,
+
+     
+
+
+
+"  /
+
+      
+
+
+
+* $   (   !     !      
+
+ 5 !     '   0   (     5  
+0     5,
+'
+
+4
+
+#
+
+
+ 
+
+  9
+
+('
+
+# 3
+
+# 
+
+,
+
+& !   $
+
+ 
+
+    
+
+
+
+,
+
+ !  !      ( 9
+(  0         
+
+Historique des modifications (RACJ)
+
 173.01.6
-RÈGLEMENT
-concernant l'assermentation des collaborateurs de l'ordre judiciaire 2
+
+en vigueur
+Etat au 01.01.2007
+
+lien vers arborescence systématique
+actes liés
+
+Règlement concernant l'assermentation des collaborateurs de l'ordre judiciaire
 (RACJ)
-du 29 décembre 1987 (état: 01.10.2005)
+lien vers acte en vigueur
+(RA/FAO 1987 638)
 
-LE TRIBUNAL CANTONAL DU CANTON DE VAUD
+du 29.12.1987
 
-vu les articles 50 et 122 de la loi du 12 décembre 1979 d'organisation judiciaire A
-vu l'article 29 de la loi du 9 juin 1947 sur le statut général des fonctions publiques
-cantonales B
-vu l'article 14 du règlement d'administration judiciaire du 24 novembre 1981 C
-arrête
+173.01.6-01
+Art.
+3
+3
+5
 
-Art. 1 2
+modif. en bloc le 21.03.2000
+
+Alinéa(s)
+1 ch.1,2,5
+1 ch.7
+
+173.01.6-02
+
+Art.
+Titre
+1
+2
+3
+3
+4
+5
+6
+
+1 ch.2,5
+1 ch.6
+
+lien vers version 3
+
+(RA/FAO 2000 132)
+
+historique article
+historique article
+historique article
+
+(RA/FAO 2004 397)
+
+ev le 01.10.2004
+
+(RA/FAO 2004 397)
+
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Abrogation
+
+modif. en bloc le 13.09.2005
+
+lien vers article
+lien vers article
+lien vers article
+lien vers article
+lien vers article
+lien vers article
+lien vers article
+lien vers article
+
+(RA/FAO 20.09.2005)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.10.2005
+
+(RA/FAO 20.09.2005)
+
+Alinéa(s)
 1
 
-Les collaborateurs de l'ordre judiciaire énumérés ci-après font la promesse solennelle prévue par l'article 17, alinéa 3 de la loi du 12 novembre 2001 sur le personnel
-de l'Etat de Vaud A.
+173.01.6-04
+lien vers version 4
 
-Art. 2 2, 3
-1
+Art.
+3
+3
 
-La promesse n'est pas renouvelée en cas de confirmation d'engagement, de déplacement ou de promotion, sauf dans le cas où un collaborateur devient chef d'office.
+ev le 01.10.2000
 
-Art. 3 1, 2, 3
-1
+Alinéa(s)
 
-1.
+173.01.6-03
 
-Sont assermentés par le Tribunal cantonal (Cour plénière) :
-Le secrétaire général et ses adjoints,
-le greffier,
-les greffiers-substituts,
-les huissiers du Tribunal cantonal,
-le tuteur général et ses adjoints,
-les préposés aux poursuites et faillites,
+Art.
+2
+3
+
+(RA/FAO 2000 132)
+
+Modification
+Abrogation
+Modification
+
+modif. en bloc le 08.06.2004
+
+lien vers version 2
+
+(RA/FAO 1987 638)
+
+Entrée en vigueur le 01.01.1988
+
+Alinéa(s)
+t,1 ch.6
+1 ch.7
+
+Modification
+Modification
+
+modif. en bloc le 18.12.2006
+
+Modification
+Introduction
+
+lien vers article
+lien vers article
+
+(RA/FAO 22.12.2006)
+
+lien vers article
+lien vers article
+
+historique article
+historique article
+
+ev le 01.01.2007
+
+(RA/FAO 22.12.2006)
+
+historique article
+historique article
 
 173.01.6
 
-2.
+Tableau des commentaires (RACJ)
 
-R. assermentation des fonctionnaires judiciaires
+en vigueur
 
-le greffier du Tribunal des mineurs,
-le greffier du Tribunal des baux,
-le préposé au registre du commerce et son substitut.
-Sont assermentés par les présidents des tribunaux d'arrondissement :
--
+actes liés
+lien vers acte en vigueur
 
-3.
+Règlement concernant l'assermentation des collaborateurs de l'ordre judiciaire
+(RACJ)
+du 29.12.1987
+Préambule
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
+Comm. B : La loi du 09.06.1947 sur le statut général des fonctions publiques cantonales (Statut) a été abrogée (à
+l'exception des art. 49, 51, 51bis, 52 et 53 al. 1 ) par la loi sur le personnel de l'État de Vaud du
+12.11.2001 (RSV 172.31), entrée en vigueur le 01.01.2003. Les adaptations législatives sont en cours et
+la présente référence n'en a pas encore fait l'objet
+Comm. C : Règlement du 07.07.1992 d'administration de l'ordre judiciaire (RSV 173.01.3)
 
-les greffiers,
-les greffiers-substituts,
-les huissiers des tribunaux d'arrondissement,
-les substituts du préposé et les collaborateurs des offices de poursuites et faillites compris dans l'arrondissement.
-Sont assermentés par le président du Tribunal des mineurs :
+Art. 1
 
-4.
-
-les greffiers-substituts,
-les huissiers du Tribunal des mineurs.
-Sont assermentés par le président du Tribunal des baux :
-
-5.
-
-6.
-
-les greffiers-substituts,
-les huissiers du Tribunal des baux.
-Sont assermentés par le juge d'instruction cantonal ou les premiers juges
-d'instruction :
-les greffiers,
-les secrétaires juristes de leur office.
-Sont assermentés par les premiers juges de paix :
--
-
-les greffiers,
-les greffiers-substituts,
-les huissiers des justices de paix.
-
-Art. 4 2
-1
-
-Le magistrat qui a reçu la promesse d'un collaborateur communique au Secrétariat
-général de l'ordre judiciaire la date à laquelle cette solennité a eu lieu.
-Art. 5 1, 2
-1
-
-En règle générale, les personnes engagées par contrat de durée déterminée ne font
-pas la promesse solennelle, à l'exception des greffiers-substituts du Tribunal cantonal, des tribunaux d'arrondissement, du Tribunal des mineurs et du Tribunal des
-baux.
-Art. 6 2
-
-...
-
-Art. 7
-1
-
-Le présent règlement entre en vigueur le 1er janvier 1988.
+lien vers article
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
