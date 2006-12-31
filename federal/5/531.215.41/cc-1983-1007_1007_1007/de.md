@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20020101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,20 +15,19 @@ von flüssigen Treib- und Brennstoffen
 
 531.215.41
 
-vom 6. Juli 1983 (Stand am 4. September 2001)
+vom 6. Juli 1983 (Stand am 2. August 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52 und 55 des Landesversorgungsgesetzes1
 sowie auf die Artikel 42 Absatz 3 und 71 Absatz 1 des Zollgesetzes2 (ZG),
 verordnet:
-
 Art. 1
 
 Grundsatz
 
-1 Zur Sicherstellung der Pflichtlagerhaltung dürfen die unten aufgeführten Waren
+1 Zur Sicherstellung der Pflichtlagerhaltung dürfen die unten aufgeführten Waren nur
 
-nur mit einer besonderen Bewilligung eingeführt werden:
+mit einer besonderen Bewilligung eingeführt werden:
 Tarifnummer3
 
 2707.
@@ -38,7 +37,6 @@ Tarifnummer3
 3010
 4010
 5010
-6010
 9110
 9910
 ex
@@ -49,12 +47,12 @@ ex
 
 ex
 ex
-ex
 
-6090
 9190
 9990
 2709.
+2710.
+
 0010
 0090
 
@@ -70,7 +68,6 @@ Bestandteile im Gewicht gegenüber den nichtaromatischen Bestandteilen überwieg
 – – andere aromatische Kohlenwasserstoffmischungen, bei deren
 Destillation nach der Methode ASTM D 86, 65 % Vol oder
 mehr (einschl. Verluste) bis 250° C übergehen
-– – Phenole
 – – Kreosotöle
 – – andere
 – zu Feuerungszwecken:
@@ -78,12 +75,16 @@ mehr (einschl. Verluste) bis 250° C übergehen
 – – andere aromatische Kohlenwasserstoffmischungen, bei deren
 Destillation nach der Methode ASTM D 86, 65 % Vol oder
 mehr (einschl. Verluste) bis 250° C übergehen
-– – Phenole
 – – Kreosotöle
 – – andere
 Erdöle oder Öle aus bituminösen Mineralien, roh:
 – zur Verwendung als Treibstoff
 – andere
+Erdöle oder Öle aus bituminösen Mineralien, andere als rohe Öle;
+anderweit weder genannte noch inbegriffene Zubereitungen mit
+einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen
+Mineralien von 70 % oder mehr, in denen diese Öle den
+wesentlichen Bestandteil bilden; Ölabfälle:
 
 AS 1983 1007
 1
@@ -98,8 +99,6 @@ Siehe SR 632.10 Anhang
 531.215.41
 
 Tarifnummer3
-
-2710.
 
 1111
 1112
@@ -135,21 +134,23 @@ ex
 9010
 2905.
 
+1110
+1210
+1410
+1610
+1920
+
 2
 
 Wirtschaftliche Verteidigung
 
 Warenbezeichnung
 
-Erdöle oder Öle aus bituminösen Mineralien, andere als rohe Öle;
-anderweit weder genannte noch inbegriffene Zubereitungen mit
-einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen
-Mineralien von 70 % oder mehr, in denen diese Öle den
-wesentlichen Bestandteil bilden; Ölabfälle:
 – Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle)
 und anderweit weder genannte noch inbegriffene Zubereitungen
 mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen
-Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden; andere als Abfälle:
+Mineralien von 70 % oder mehr, in denen diese Öle den
+wesentlichen Bestandteil bilden; andere als Abfälle:
 – – Leichtöle und Zubereitungen:
 – – – zur Verwendung als Treibstoff:
 – – – – Benzin und seine Fraktionen
@@ -193,17 +194,16 @@ Cyclische Kohlenwasserstoffe:
 Acyclische Alkohole und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate:
 – zur Verwendung als Treibstoff:
 – – gesättigte einwertige Alkohole:
+– – – Methanol (Methylalkohol)
+– – – Propan-1-ol (Propylalkohol) und Propan-2-ol (Isopropylalkohol)
+– – – andere Butanole:
+– – – Octanol (Octylalkohol) und seine Isomere
+– – andere
 
 Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen
 
 Tarifnummer3
 
-1110
-1210
-1410
-1510
-1610
-1910
 2110
 2210
 2910
@@ -212,16 +212,17 @@ Tarifnummer3
 1910
 2010
 3010
-4210
 4310
-4410
+4420
 4910
 5010
 6010
-3807.
 ex
 
+3807.
+
 0000
+
 3811.
 
 9010
@@ -229,30 +230,24 @@ ex
 0010
 3817.
 0010
+3824.
+
+9030
 
 531.215.41
 
 Warenbezeichnung
 
-– – – Methanol (Methylalkohol)
-– – – Propan-1-ol (Propylalkohol) und Propan-2-ol (Isopropyl
-alkohol)
-– – – – andere Butanole:
-– – – – Pentanol (Amylalkohol) und seine Isomere
-– – – – Octanol (Octylalkohol) und seine Isomere
-– – – – andere
-– – – ungesättigte einwertige Alkohole:
-– – – – Allylalkohol
-– – – – acyclische Terpenalkohole
-– – – – andere
+– – ungesättigte einwertige Alkohole:
+– – – Allylalkohol
+– – – acyclische Terpenalkohole
+– – – andere
 Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Ketonperoxide (auch chemisch nicht einheitlich) und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate:
 – zur Verwendung als Treibstoff:
-– – acyclische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitro
-soderivate, andere als Diethylether
+– – acyclische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate, andere als Diethylether
 – – allcyclische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate
 – – aromatische Ether und ihre Halogen-, Sulfo-, Nitro- oder
 Nitrosoderivate
-– – Monomethylether des Ethylenglycots oder des Diethylenglycols
 – – Monobutylether des Ethylenglycols oder des Diethylenglycols
 – – andere Monoalkylether des Ethylenglycols oder des Diethylenglycols
 – – andere
@@ -268,25 +263,11 @@ Antikorrosivadditive und andere zubereitete Additive für Mineralöle
 wie Mineralöle verwendete Flüssigkeiten:
 – zur Verwendung als Treibstoff
 Zusammengesetzte organische Lösungs- und Verdünnungsmittel,
-anderweit weder genannt noch inbegriffen; Zubereitungen zum Entfernen von Farben oder Lacken:
+anderweit weder genannt noch inbegriffen; Zubereitungen zum
+Entfernen von Farben oder Lacken:
 – zur Verwendung als Treibstoff
 Alkylbenzol-Gemische und Alkylnaphthalin-Gemische, ausgenommen solche der Nrn. 2707 oder 2902:
 – zur Verwendung als Treibstoff:
-
-3
-
-531.215.41
-
-Tarifnummer3
-
-3824.
-
-9030
-
-Wirtschaftliche Verteidigung
-
-Warenbezeichnung
-
 Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische
 Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter Industrien (einschliesslich Mischungen von Naturprodukten), anderweit weder genannt noch inbegriffen; Rückstände
 der chemischen Industrie oder verwandter Industrien, anderweit
@@ -297,6 +278,20 @@ weder genannt noch inbegriffen:
 
 «Carbura», ist zuständig für die Bewilligungserteilung. Sie verfügt im Auftrag des
 Bundesamtes für wirtschaftliche Landesversorgung (Bundesamt).
+
+4
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 1987 (AS 1987 2338). Bereinigt gemäss Art. 3
+Ziff. 5 der V vom 25. Okt. 1995 (AS 1995 4932), Anhang Ziff. 6 der V vom
+3. Juli 2001 (AS 2001 2091) und Anhang 4 Ziff. II 4 der V vom 28. Juni 2006, in Kraft
+seit 1. Jan. 2007 (AS 2006 2995).
+
+3
+
+531.215.41
+
+Wirtschaftliche Verteidigung
+
 3 ...5
 4 Warenmengen bis 20 kg brutto können ohne Bewilligung eingeführt werden.
 
@@ -307,45 +302,33 @@ Bewilligungsverfahren
 1 Es werden Einzelbewilligungen erteilt.
 2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann nach Anhören des
 
-Eidgenössischen Finanzdepartementes (EFD) anordnen, dass die Bewilligungen
-nach dem Generallizenzverfahren erteilt werden.
+Eidgenössischen Finanzdepartementes (EFD) anordnen, dass die Bewilligungen nach
+dem Generallizenzverfahren erteilt werden.
 Art. 3
 
 Bedingungen für die Bewilligungserteilung
 
-1 Die Erteilung von Einzelbewilligungen oder einer Generallizenz wird vom Ab-
+1 Die
 
-schluss und der Erfüllung eines Vertrages abhängig gemacht, worin sich der Importeur verpflichtet, innerhalb des schweizerischen Zollgebietes während der Vertragsdauer ein Pflichtlager an flüssigen Treib- und Brennstoffen zu halten.
-2 Für Waren, die nicht auf Pflichtlager gelegt werden müssen (Art. 5), können Einzelbewilligungen oder Generallizenzen erteilt werden, wenn sich der Importeur
+Erteilung von Einzelbewilligungen oder einer Generallizenz wird vom
+Abschluss und der Erfüllung eines Vertrages abhängig gemacht, worin sich der
+Importeur verpflichtet, innerhalb des schweizerischen Zollgebietes während der Vertragsdauer ein Pflichtlager an flüssigen Treib- und Brennstoffen zu halten.
+
+2 Für Waren, die nicht auf Pflichtlager gelegt werden müssen (Art. 5), können Ein-
+
+zelbewilligungen oder Generallizenzen erteilt werden, wenn sich der Importeur
 durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen
 Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
-
 Art. 4
 
 Entzug und Verweigerung von Einzelbewilligungen oder
 Generallizenzen
 
 Das Bundesamt kann von sich aus oder auf Antrag der Carbura Einzelbewilligungen
-oder Generallizenzen entziehen oder verweigern, wenn der Importeur die an die Bewilligung oder Generallizenz geknüpften Bedingungen betreffend Pflichtlagerhaltung6 oder die Verpflichtungen im Zusammenhang mit der Befreiung von der
+oder Generallizenzen entziehen oder verweigern, wenn der Importeur die an die
+Bewilligung oder Generallizenz geknüpften Bedingungen betreffend Pflichtlagerhaltung6 oder die Verpflichtungen im Zusammenhang mit der Befreiung von der
 Lagerhaltungspflicht verletzt oder nicht erfüllt.
-4
-
-5
-6
-
-4
-
-Warenliste gemäss Ziff. I der V vom 30. Nov. 1987 (AS 1987 2338). Bereinigt gemäss
-Art. 3 Ziff. 5 der V vom 25. Okt. 1995 (AS 1995 4932) und gemäss Anhang Ziff. 6 der V
-vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091)..
-Aufgehoben durch Ziff. I der V vom 30. Nov. 1987 (AS 1987 2338).
-AS 1983 1180
-
-Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen
-
 Art. 5
-
-531.215.41
 
 Ausmass und Qualität der Pflichtlager
 
@@ -365,7 +348,20 @@ Pflichtlagerverträge
 
 Die Einzelheiten der Pflichtlagerhaltung werden durch einheitlich lautende Verträge
 zwischen dem Bundesamt und den Pflichtlagerhaltern geordnet.
+
+5
+6
+
+4
+
+Aufgehoben durch Ziff. I der V vom 30. Nov. 1987 (AS 1987 2338).
+AS 1983 1180
+
+Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen
+
 Art. 7
+
+531.215.41
 
 Meldepflicht
 
@@ -373,7 +369,9 @@ Meldepflicht
 
 seine gesamten Lagerbestände (Pflichtlager und freiwillig angelegte Vorräte) an den
 in Artikel 1 aufgeführten Waren melden.
-2 Die Erdölraffinerien müssen, entsprechend den Weisungen der Carbura, die
+2 Die
+
+Erdölraffinerien müssen, entsprechend den Weisungen der Carbura, die
 Warenmengen je Abnehmer monatlich melden.7
 
 Art. 88
