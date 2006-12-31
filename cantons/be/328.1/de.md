@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "328.1"
 title: "Dekret betreffend die Gebühren in Strafsachen"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/119460/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21656"
 format: "pdf"
 ---
@@ -64,26 +64,10 @@ Art. 6
 In besonders umfangreichen und zeitraubenden Fällen und in Verfahren gegen mehrere Angeschuldigte
 können die vorgesehenen Höchstgebühren erhöht werden. Die Gebühr darf aber für die einzelne
 angeschuldigte Person das Doppelte der ordentlichen Höchstgebühr nicht überschreiten.
-Art. 7
-3. Ausnahmen
-In erster Instanz werden keine Gebühren erhoben für Entscheide über
-a
-
-die Ausscheidung des Strafanteils, der auf eine in der Probezeit verübte Straftat fällt (Art. 38 Ziff.
-4 Abs. 1 und Art. 45 Ziff. 3 Abs. 1 StGB [SR 311.0]);
-
-b
-
-den nachträglichen Vollzug einer Strafe, sofern diese durch den Massnahmevollzug getilgt ist
-(Art. 43 Ziff. 5 und Art. 44 Ziff. 5 StGB);
-
-c
-
-die Umwandlung einer Busse in Haft (Art. 49 Ziff. 3 StGB);
-
-d
-
-die Löschung eines Urteils im Strafregister auf Gesuch des Verurteilten (Art. 80 Ziff. 2 StGB).
+Art. 7 [Fassung vom 14. 12. 2004]
+3. Ausnahme
+In erster Instanz wird für Entscheide, mit denen einem Antrag gemäss Artikel 36 Absatz 3 StGB [SR
+311.0] stattgegeben wird, keine Gebühr erhoben.
 
 Art. 8
 Bezug der Verfahrenskosten
@@ -130,32 +114,25 @@ Haftgericht sind zu beziehen
 Art. 12
 Mitwirkung des Revisorats
 In Voruntersuchungen, in denen das Revisorat des kantonalen Untersuchungsrichteramtes mitwirkt, kann
-
 eine Gebühr bis 45 000 Taxpunkte gefordert werden.
 Art. 13
 Ausnahmen
 Bei Voruntersuchungen mit geringem Aufwand kann die Minimalgebühr bis auf die Hälfte herabgesetzt
 werden.
+
 III. Gebühren in Strafmandatsverfahren
-Art. 14
-Gebühr bei Busse oder Verweis
-Taxpunkte
-Lautet die Verurteilung auf Busse oder Verweis,
-sind zu beziehen
-
-20 bis 120
-
+Art. 14 [Fassung vom 14. 12. 2004]
+Gebühr im Strafmandatsverfahren
+Im Strafmandatsverfahren wird eine Gebühr von 30 bis 200 Taxpunkten erhoben.
 Art. 15
-Gebühr bei Freiheitsstrafe
-Taxpunkte
-Lautet die Verurteilung auf eine Freiheitsstrafe bis 50 bis 150
-zu einem Monat, sind zu beziehen
-Art. 16
+... [Aufgehoben am 14. 12. 2004]
+Art. 16 [Fassung vom 14. 12. 2004]
 Gebühr bei Beweisaufnahme
 Geht dem Strafmandatsverfahren ein Beweisverfahren (Einvernahme der angeschuldigten Person oder
-von Zeugen, Planaufnahme, fotografische Aufnahmen der Polizei usw.) voran oder wird der Einspruch erst
-nach Durchführung von Beweismassnahmen zurückgezogen, so sind die Kosten dieses Verfahrens mit 50
-bis 300 Taxpunkten gesondert zu berechnen.
+von Zeugen, Planaufnahme, fotografische Aufnahmen der Polizei, Abklärung der persönlichen und
+wirtschaftlichen Verhältnisse der Täterschaft usw.) voran oder wird der Einspruch erst nach Durchführung
+von Beweismassnahmen zurückgezogen, sind die Kosten dieses Verfahrens mit 50 bis 300 Taxpunkten
+gesondert zu berechnen.
 IV. Gebühren der Gerichtpräsidentin oder des Gerichtspräsidenten, des Kreisgerichtes und des
 Wirtschaftsstrafgerichts
 Art. 17
@@ -183,15 +160,13 @@ Wirtschaftsstrafgerichts
 
 200 bis 6000
 
-Art. 18
+Art. 18 [Fassung vom 14. 12. 2004]
 Endurteile
-1 Bei Erledigung durch Endurteil in der Hauptsache beträgt die Pauschalgebühr
-
+Bei Erledigung durch Endurteil in der Hauptsache beträgt die Pauschalgebühr
 Taxpunkte
-
 a
 
-in Fällen der Gerichtspräsidentin 250 bis 3500
+in Fällen der Gerichtspräsidentin 50 bis 300
 oder des Gerichtspräsidenten
 In Fällen mit geringem Aufwand
 kann die Minimalgebühr bis auf
@@ -210,14 +185,15 @@ Wirtschaftsstrafgerichts
 
 3000 bis 30 000
 
-2 Für den Entscheid über den Widerruf des bedingten Strafvollzuges, die Nichtlöschung des Urteils im
+IVa. Gebühren bei Widerrufsverfahren und nachträglichen richterlichen Entscheiden [Eingefügt am
+14. 12. 2004]
 
-Strafregister und dergleichen sind die Gebühren gemäss Artikel 17 zu beziehen.
 V. Gebühren im Rechtsmittelverfahren
 Art. 19
 Appellationsverfahren
 Für Beschlüsse, Verfügungen oder Entscheide im Appellationsverfahren sind zu beziehen
 Taxpunkte
+
 a
 
 in Fällen der Gerichtspräsidentin 50 bis 3500
@@ -306,6 +282,7 @@ beschliesst.
 nach Gesetz erfolgt, beträgt die Gebühr 50 bis 800 Taxpunkte. Sie ist auf Vorschlag der
 Staatsanwaltschaft durch das urteilende Gerichte festzusetzen.
 IX. Sonstige Gebühren
+
 Art. 25
 Kanzleigebühren, welche nicht in der Pauschalgebühr inbegriffen sind, werden bezogen
 Taxpunkte
@@ -314,6 +291,8 @@ a
 für die Auskunfterteilung und die
 Herausgabe von Akten an
 Versicherungsgesellschaften
+
+10 bis 80
 
 b
 
@@ -341,6 +320,10 @@ f
 für Mahnungen beim Inkasso der 20 bis 50
 Verfahrenskosten
 
+0,2 bis 2
+
+10 bis 20
+
 Art. 26
 Gebühren für Beschlüsse gemäss Art. 83 StrV
 1
@@ -358,21 +341,15 @@ Für Beschlüsse im Rekursverfahren vor der
 Anklagekammer sowie Beschwerdeverfahren
 gemäss Art. 18 Gerichtsorganisationsgesetz
 [BSG 161.1] wird eine Gebühr bezogen von
-3
 
 100 bis 400
 
-10 bis 80
-
-0,2 bis 2
-
-10 bis 20
+3
 
 Entsprechende Beschlüsse über die Berechtigung
 zur Akteneinsicht durch Behörden sowie
 öffentlichrechtliche Versicherungsinstitutionen
 erfolgen gebührenfrei.
-
 X. Zeugen-, Sachverständigen- und Übersetzungsentschädigungen
 Art. 27
 Zeugenentschädigung
@@ -435,7 +412,6 @@ Art. 29
 1 Der Übersetzerin oder dem Übersetzer ist für eine Inanspruchnahme bis zu einem halben Tag eine
 
 Entschädigung von 40 bis 195 Taxpunkten auszurichten.
-
 2 Für schriftliche Übersetzungen wird die nämliche Entschädigung und zudem für die Niederschrift 6
 
 Taxpunkte für die Seite ausgerichtet.
@@ -451,6 +427,7 @@ angemessen erhöht werden. Vor der Festsetzung der Entschädigung ist die Zustim
 Gemeinde- und Kirchendirektion einzuholen.
 XI. Übergangs- und Schlussbestimmungen
 Art. 32
+
 Übergangsbestimmung
 Die Bestimmungen dieses Dekretes finden auf alle im Zeitpunkt des Inkrafttretens hängigen Geschäfte
 Anwendung.
@@ -472,7 +449,7 @@ BAG 96–128, in Kraft am 1. 1. 1997
 BAG 03–54, in Kraft am 1. 8. 2003
 14.12.2004 D
 BAG 06–81, in Kraft am 1. 9. 2006
-RRB Nr. 1671 vom 6. September 2006 (BAG 06–89):
+RRB Nr. 1671 vom 6. September 2006:
 1. Der Regierungsratsbeschluss Nr. 1318 vom 21. Juni 2006 betreffend die Inkraftsetzung der vom
 Grossen Rat am 14. Dezember 2004/7. Juni 2006 beschlossenen Änderung des Dekrets vom 7.
 November 1996 betreffend die Gebühren in Strafsachen (GebDStr) wird aufgehoben.
@@ -482,12 +459,9 @@ Dekretes vom 17. November 1997 über die Gebühren des Verwaltungsgerichts und
 verwaltungsunabhängiger Verwaltungsjustizbehörden (GebD VJB) sowie Artikel 8 des Dekretes
 vom 7. November 1996 über die Gebühren der Zivilgerichte (GebDZiv) tritt am 1. September
 2006 in Kraft.
-
 3. Die weiteren vom Grossen Rat am 14. Dezember 2004 beschlossenen Änderungen des
 Dekretes vom 7. November 1996 betreffend die Gebühren in Strafsachen mit indirekten
 Änderungen des Dekretes vom 25. November 1876 betreffend das Begräbniswesen, des
 Dekretes vom 10. Februar 1970 über das Normalbaureglement sowie des Dekretes vom 22.
 März 1994 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD) treten am 1.
 Januar 2007 in Kraft.
-7.6.2006 D
-BAG 06–82, in Kraft am 1. 9. 2006
