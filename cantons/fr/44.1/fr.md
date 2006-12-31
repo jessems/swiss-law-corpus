@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.1"
 title: "Gesetz über die Stipendien und Ausbildungsdarlehen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29172/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6151"
 format: "pdf"
 ---
@@ -52,8 +52,8 @@ Les frais de formation comprennent les frais d’instruction et d’entretien.
 Art. 4
 Caractère subsidiaire
 Des subsides sont accordés lorsque les possibilités financières du
-requérant, de ses parents et de son conjoint ne suffisent pas à couvrir les
-frais de formation.
+requérant, de ses parents et de son conjoint ou de son partenaire enregistré
+ne suffisent pas à couvrir les frais de formation.
 Art. 5
 
 Types de subsides
@@ -115,7 +115,8 @@ Montant des subsides
 1 Le montant des subsides est calculé en tenant compte, d’une part :
 a) des frais effectifs de la formation,
 b) des possibilités financières des parents du requérant,
-c) des possibilités financières du requérant et de son conjoint,
+c) des possibilités financières du requérant et de son conjoint ou de son
+partenaire enregistré,
 et, d’autre part, des moyens de financement à disposition.
 2 Les possibilités financières sont déterminées en principe sur la base de
 tous les revenus et la fortune imposables. Toutefois, la fortune n’est prise
