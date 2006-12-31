@@ -1,0 +1,462 @@
+---
+jurisdiction: "CH"
+sr: "311.01"
+eli: "https://fedlex.data.admin.ch/eli/cc/2006/693"
+title: "Verordnung vom 19. September 2006 zum Strafgesetzbuch, zum Militärstrafgesetz und zum Jugendstrafgesetz (V-StGB-MStG-JStG)"
+short: "V-StGB-MStG-JStG"
+lang: "de"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-693-20070101-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Verordnung
+zum Strafgesetzbuch und zum Militärstrafgesetz
+
+311.01
+
+(V-StGB-MStG)
+vom 19. September 2006 (Stand am 21. November 2006)
+
+Der Schweizerische Bundesrat,
+gestützt auf Artikel 387 Absatz 1 Buchstaben a, b und e des Strafgesetzbuches
+(StGB)1
+und auf die Artikel 34b Absatz 1 und 47 des Militärstrafgesetzes vom
+13. Juni 19272 (MStG),
+verordnet:
+
+1. Abschnitt: Gegenstand
+Art. 1
+Diese Verordnung regelt:
+a.
+
+die Zuständigkeit zum Vollzug und die Kostentragung bei Gesamtstrafen,
+bei Widerruf bedingter Strafen und bei Rückversetzung;
+
+b.
+
+das Zusammentreffen mehrerer Sanktionen nach dem StGB;
+
+c.
+
+das Zusammentreffen von Sanktionen aus verschiedenen Kantonen im Vollzug;
+
+d.
+
+Massnahmen bei Anordnung von Fahrverboten sowie Höhe und Verwendung des Arbeitsentgelts Gefangener;
+
+e.
+
+die sinngemässe Anwendung der Bestimmungen dieser Verordnung auf den
+Vollzug von Urteilen der Militärgerichte oder des Bundesstrafgerichtes.
+
+AS 2006 4495
+1
+SR 311.0
+2
+SR 321.0
+
+1
+
+311.01
+
+Schweizerisches Strafgesetzbuch
+
+2. Abschnitt:
+Gesamtstrafen, Widerruf bedingter Strafen und Rückversetzung:
+Zuständigkeit zum Vollzug und Kostentragung
+Art. 2
+
+Gesamtstrafen
+
+1 Gesamtstrafen nach den Artikeln 46 Absatz 1, 62a Absatz 2 und 89 Absatz 6 StGB
+
+werden vom Kanton vollzogen, dessen Gericht die Gesamtstrafe angeordnet hat.
+2 Der für den Vollzug zuständige Kanton trägt die Vollzugskosten. Die Mittel aus
+
+den Geldstrafen fallen ihm zu.
+Art. 3
+
+Widerruf bedingter Strafen und Rückversetzung
+
+1 Wird der bedingte Vollzug einer Strafe (Geldstrafe, gemeinnützige Arbeit oder
+
+Freiheitsstrafe) widerrufen, ohne dass eine Gesamtstrafe nach Artikel 46 Absatz 1
+StGB gebildet wird, so ist der Kanton für den Vollzug der Strafe zuständig, dessen
+Gericht diese Strafe angeordnet hat.
+2 Wird die Rückversetzung einer bedingt entlassenen Person in den Strafvollzug
+
+angeordnet, ohne dass eine Gesamtstrafe nach Artikel 89 Absatz 6 StGB gebildet
+wird, so ist der Kanton für den Vollzug der Reststrafe zuständig, der die Freiheitsstrafe bis zur bedingten Entlassung vollzogen hat.
+3 Wird der Vollzug einer Freiheitsstrafe angeordnet, die zugunsten einer Massnahme
+
+aufgeschoben wurde, ohne dass eine Gesamtstrafe nach Artikel 62a Absatz 2 StGB
+gebildet wird, so ist der Kanton für den Vollzug der Reststrafe zuständig, dessen
+Gericht die Freiheitsstrafe verhängt hat.
+4 Die Vollzugskosten werden anteilsmässig auf die beteiligten Kantone verteilt.
+
+3. Abschnitt: Zusammentreffen mehrerer Sanktionen im Vollzug
+Art. 4
+
+Gleichzeitig vollziehbare Freiheitsstrafen
+
+Treffen Freiheitsstrafen im Vollzug zusammen, so sind sie gemeinsam entsprechend
+ihrer Gesamtdauer nach den Artikeln 76–79 StGB zu vollziehen.
+Art. 5
+
+Bedingte Entlassung bei gleichzeitig vollziehbaren Freiheitsstrafen
+
+1 Bei gleichzeitig vollziehbaren zeitlich beschränkten Freiheitsstrafen berechnet sich
+
+der früheste Zeitpunkt der bedingten Entlassung auf Grund der Gesamtdauer der
+Freiheitsstrafen.
+2 Trifft eine lebenslängliche Freiheitsstrafe mit zeitlich beschränkten Freiheitsstrafen
+im Vollzug zusammen, so sind zur Berechnung des frühesten Zeitpunktes der
+bedingten Entlassung im Sinne von Artikel 86 Absatz 5 StGB 15 beziehungsweise
+10 Jahre zu den zwei Dritteln beziehungsweise zur Hälfte der Gesamtdauer der
+gemeinsam zu vollziehenden zeitlich beschränkten Freiheitsstrafen hinzuzuzählen.
+
+2
+
+Strafgesetzbuch und Militärstrafgesetz. V
+
+311.01
+
+3 Bei der Berechnung nach den Absätzen 1 und 2 werden Reststrafen wegen Wider-
+
+rufs der bedingten Entlassung mitgerechnet. Nicht mitgerechnet werden die unbedingt zu vollziehenden Teile von teilbedingten Freiheitsstrafen.
+Art. 6
+
+Gleichzeitig vollziehbare therapeutische Massnahmen
+
+1 Treffen gleiche therapeutische Massnahmen nach den Artikeln 59–61 und 63 StGB
+
+im Vollzug zusammen, so gehen sie ineinander auf und werden wie eine einzige
+Massnahme vollzogen.
+2 Treffen ungleiche therapeutische Massnahmen nach den Artikeln 59–61 und 63
+
+StGB im Vollzug zusammen, so vollzieht die zuständige Behörde die dringlichste
+oder zweckmässigste Massnahme und schiebt den Vollzug der andern auf; sind
+mehrere der zusammentreffenden Massnahmen in gleicher Weise dringlich oder
+zweckmässig, so ordnet die zuständige Behörde den gleichzeitigen Vollzug an,
+wenn dafür eine geeignete Einrichtung zur Verfügung steht.
+3 Erscheinen aufgeschobene Massnahmen im Verlaufe des Vollzuges nach Absatz 2
+
+als ebenso dringlich oder zweckmässig oder als dringlicher oder zweckmässiger, so
+ordnet die zuständige Behörde deren Vollzug neben oder an Stelle der bisher vollzogenen Massnahmen an.
+4 Für die Beendigung der vollzogenen und den Vollzug der aufgeschobenen Mass-
+
+nahmen sind die Artikel 62–62d, 63a und 63b StGB sinngemäss anwendbar. Bei
+Anwendung von Artikel 62c Absätze 3, 4 und 6 und Artikel 63b Absätze 4 und 5
+StGB entscheidet das Gericht, das die vollzogene Massnahme angeordnet hat.
+Art. 7
+
+Gleichzeitig vollziehbare therapeutische Massnahmen und
+Verwahrung nach Artikel 64 Absatz 1 StGB
+
+1 Treffen
+
+therapeutische Massnahmen nach den Artikeln 59–61 und 63 StGB
+mit einer Verwahrung nach Artikel 64 Absatz 1 StGB im Vollzug zusammen, so
+vollzieht die zuständige Behörde die Verwahrung und schiebt den Vollzug der
+andern Massnahmen auf. Der Vollzug der Verwahrung richtet sich nach den Artikeln 64–65 StGB.
+
+2 Ob und wie weit die aufgeschobenen therapeutischen Massnahmen später noch
+
+vollzogen werden, entscheidet im Sinne von Artikel 65 Absatz 1 StGB das Gericht,
+das die Verwahrung angeordnet hat.
+3 Mit der Aufhebung der Verwahrung wegen Bewährung nach Artikel 64a Absatz 5
+StGB werden gleichzeitig die nach Absatz 1 aufgeschobenen therapeutischen Massnahmen aufgehoben.
+
+Art. 8
+
+Gleichzeitig vollziehbare Verwahrungen
+nach Artikel 64 Absatz 1 StGB
+
+1 Treffen
+
+mehrere Verwahrungen nach Artikel 64 Absatz 1 StGB im Vollzug
+zusammen, so gehen sie ineinander auf und werden wie eine einzige Verwahrung
+vollzogen.
+
+3
+
+311.01
+
+Schweizerisches Strafgesetzbuch
+
+2 Der Verwahrung voraus geht der Vollzug der gleichzeitig mit den Verwahrungen
+
+ausgesprochenen Freiheitsstrafen.
+3 Artikel 64 Absätze 2 und 3 StGB ist sinngemäss anwendbar. Der früheste Zeit-
+
+punkt der bedingten Entlassung nach Artikel 64 Absatz 3 StGB berechnet sich auf
+Grund der Gesamtdauer aller Freiheitsstrafen.
+Art. 9
+
+Gleichzeitig vollziehbare stationäre Massnahmen und
+Freiheitsstrafen
+
+1 Treffen stationäre therapeutische Massnahmen nach den Artikeln 59 – 61 StGB mit
+
+Freiheitsstrafen im Vollzug zusammen, so geht der Vollzug der Massnahmen dem
+Vollzug der Freiheitsstrafen voraus. Die zuständige Behörde schiebt sowohl die
+gleichzeitig mit den Massnahmen ausgesprochenen als auch die mit den Massnahmen zusammentreffenden Freiheitsstrafen auf. Für die Beendigung der Massnahmen
+und den Vollzug der aufgeschobenen Freiheitsstrafen sind die Artikel 62–62d StGB
+sinngemäss anwendbar. Bei Anwendung von Artikel 62c Absätze 3, 4 und 6 StGB
+entscheidet das Gericht, das die vollzogene Massnahme angeordnet hat.
+2 Trifft eine Verwahrung nach Artikel 64 Absatz 1 StGB mit Freiheitsstrafen im Vollzug zusammen, so geht der Vollzug der Freiheitsstrafen der Verwahrung voraus.
+
+Art. 10
+
+Gleichzeitig vollziehbare ambulante Massnahmen und
+Freiheitsstrafen
+
+1 Treffen ambulante Massnahmen nach Artikel 63 StGB mit Freiheitsstrafen im
+
+Vollzug zusammen, so vollzieht die zuständige Behörde:
+a.
+
+die ambulanten Massnahmen und Freiheitsstrafen gleichzeitig; oder
+
+b.
+
+die dringlichste oder zweckmässigste Massnahme oder Freiheitsstrafe und
+schiebt den Vollzug der andern Sanktionen auf.
+
+2 Ob und wie weit die nach Absatz 1 Buchstabe b aufgeschobenen Massnahmen
+
+oder Freiheitsstrafen später noch vollstreckt werden sollen, entscheidet das Gericht,
+das die vollzogene Massnahme oder Freiheitsstrafe angeordnet hat.
+Art. 11
+
+Gleichzeitig vollziehbare gemeinnützige Arbeiten
+
+1 Treffen gemeinnützige Arbeiten im Vollzug zusammen, so sind sie gemeinsam zu
+
+vollziehen. Die Vollzugsbehörde kann die Fristen nach Artikel 38 oder 107 Absatz 2
+StGB angemessen verlängern, wenn insgesamt mehr als 720 beziehungsweise
+360 Stunden gemeinnützige Arbeit zu leisten sind.
+2 Über die nachträgliche Umwandlung der gemeinnützigen Arbeit in Geld- oder
+
+Freiheitsstrafe nach Artikel 39 StGB oder die Vollstreckung der Busse nach Artikel 107 Absatz 3 StGB entscheidet das Gericht, das die zuerst rechtskräftig gewordene gemeinnützige Arbeit angeordnet hat.
+
+4
+
+Strafgesetzbuch und Militärstrafgesetz. V
+
+Art. 12
+
+311.01
+
+Gleichzeitig vollziehbare gemeinnützige Arbeit und
+freiheitsentziehende Sanktionen
+
+1 Treffen gemeinnützige Arbeiten mit Freiheitsstrafen im Vollzug zusammen, so
+
+vollzieht die zuständige Behörde zuerst die dringlichste oder zweckmässigste Strafe.
+2 Treffen gemeinnützige Arbeiten mit stationären Massnahmen nach den Artikeln
+
+59–61 StGB allein oder mit solchen Massnahmen und Freiheitsstrafen im Vollzug
+zusammen, so geht der Vollzug der Massnahmen dem Vollzug der Strafen voraus.
+Artikel 9 Absatz 1 ist sinngemäss anwendbar.
+
+4. Abschnitt:
+Zusammentreffen von Sanktionen aus verschiedenen Kantonen
+im Vollzug
+Art. 13
+
+Verständigung der beteiligten Kantone
+
+Wurden die im Vollzug zusammentreffenden Sanktionen durch Urteile verschiedener Kantone angeordnet, so verständigen sich die zuständigen Behörden der Urteilskantone, wenn zu entscheiden ist über:
+a.
+
+den Vollzug der dringlichsten oder zweckmässigsten Sanktionen;
+
+b.
+
+den gleichzeitigen Vollzug von Sanktionen.
+
+Art. 14
+
+Zuständigkeit
+
+Vereinbaren die beteiligten Kantone betreffend die Zuständigkeit für den Vollzug
+nichts anderes, so ist zuständig:
+a.
+
+für den gemeinsamen Vollzug zusammentreffender Freiheitsstrafen (Art. 4):
+der Kanton, dessen Gericht die längste Einzelstrafe oder Gesamtstrafe
+(Art. 46 Abs. 1, 62a Abs. 2 und 89 Abs. 6 StGB) verhängt hat;
+
+b.
+
+für den Vollzug von gleichen Massnahmen (Art. 6 Abs. 1 und Art. 8), den
+gleichzeitigen Vollzug von ungleichen therapeutischen Massnahmen (Art. 6
+Abs. 2) oder von ambulanten Massnahmen und Freiheitsstrafen (Art. 10
+Abs. 1 Bst. a) oder den gemeinsamen Vollzug von gemeinnützigen Arbeiten
+(Art. 11): der Kanton, in welchem das zuerst rechtskräftig gewordene Urteil
+gefällt wurde;
+
+c.
+
+beim Zusammentreffen von gemeinützigen Arbeiten mit Freiheitsstrafen
+(Art. 12 Abs. 1): der Kanton, dessen Gericht die als erste zum Vollzug
+gelangende Sanktion verhängt hat;
+
+d.
+
+in den Fällen von Artikel 6 Absatz 3: der Kanton, der für den Vollzug nach
+Artikel 6 Absatz 2 zuständig ist;
+
+e.
+
+in den übrigen Fällen (Art. 6 Abs. 2, Art. 7, 9, 10 Abs. 1 Bst. b): der Kanton,
+dessen Gericht die zum Vollzug gelangenden Sanktionen verhängt hat.
+
+5
+
+311.01
+
+Schweizerisches Strafgesetzbuch
+
+Art. 15
+
+Verfügungskompetenzen des zuständigen Kantons
+
+Dem Kanton, der den gemeinsamen Vollzug von Sanktionen übernommen hat,
+stehen die den Vollzug betreffenden Verfügungskompetenzen auch in Bezug auf die
+Sanktionen aus den andern Kantonen zu.
+Art. 16
+
+Kostentragung
+
+1 Die Kosten des Vollzuges von Massnahmen trägt der Kanton, der auf Grund dieser
+
+Verordnung oder einer Vereinbarung für den Vollzug zuständig ist.
+2 Die Kosten des Vollzuges von Strafen werden anteilsmässig auf die beteiligten
+
+Kantone verteilt.
+3 Die Kosten des gemeinsamen Verwahrungsvollzuges tragen die beteiligten Kan-
+
+tone zu gleichen Teilen.
+Art. 17
+
+Einnahmen aus Geldstrafen und Bussen
+
+Kommt beim gemeinsamen Vollzug gemeinnütziger Arbeiten Artikel 11 Absatz 2
+zur Anwendung, so werden die Einnahmen aus den Geldstrafen oder Bussen
+anteilsmässig auf die beteiligten Kantone verteilt.
+
+5. Abschnitt: Fahrverbot und Arbeitsentgelt
+Art. 18
+
+Fahrverbot
+
+1 Das Gericht meldet das von ihm nach Artikel 67b StGB angeordnete Fahrverbot
+
+nach dem Eintritt der Rechtskraft des Urteils umgehend der nach Artikel 4 Absatz 1
+der Verordnung vom 23. August 20003 über das Fahrberechtigungsregister zuständigen Behörde.
+2 Die zuständige Behörde:
+
+a.
+
+bestimmt das Datum, an welchem das Fahrverbot wirksam wird;
+
+b.
+
+teilt es der verurteilten Person mit und fordert sie auf, ihren Lernfahr- oder
+ihren Führerausweis einzureichen;
+
+c.
+
+trägt das Fahrverbot in das Fahrberechtigungsregister ein.
+
+Art. 19
+
+Arbeitsentgelt
+
+Die Höhe des Arbeitsentgelts nach Artikel 83 StGB und dessen Verwendung durch
+die gefangene Person werden von den Kantonen festgelegt.
+
+3
+
+6
+
+SR 741.53
+
+Strafgesetzbuch und Militärstrafgesetz. V
+
+311.01
+
+6. Abschnitt:
+Vollzug von Urteilen der Militärgerichte und des Bundesstrafgerichts
+Art. 20
+1 Diese Verordnung ist sinngemäss anwendbar auf den Vollzug von Sanktionen, die
+
+angeordnet werden durch Urteile:
+a.
+
+der Militärgerichte;
+
+b.
+
+des Bundesstrafgerichtes.
+
+2 Kommen Bestimmungen des 2. oder des 4. Abschnitts zur Anwendung, so gelten
+
+die vom Militärgericht oder vom Bundesstrafgericht angeordneten Sanktionen als
+vom Gericht des Kantons angeordnet, der nach Artikel 212 des Militärstrafprozesses
+vom 23. März 19794 beziehungsweise nach Artikel 241 des Bundesgesetzes vom
+15. Juni 19345 über die Bundesstrafrechtspflege für ihren Vollzug zuständig ist. Die
+Militärgerichte beziehungsweise das Bundesstrafgericht bleiben jedoch zuständig für
+Entscheide nach den Artikeln 6 Absatz 4 zweiter Satz, 7 Absatz 2, 9 Absatz 1 letzter
+Satz, 10 Absatz 2 und 11 Absatz 2.
+3 Besondere
+
+Regelungen in andern Bundeserlassen über die Entschädigung der
+Kantone für diesen Vollzug bleiben vorbehalten.
+
+7. Abschnitt: Schlussbestimmungen
+Art. 21
+
+Aufhebung bisherigen Rechts
+
+Folgende Verordnungen werden aufgehoben:
+1.
+
+Verordnung (1) vom 13. November 19736 zum Schweizerischen Strafgesetzbuch;
+
+2.
+
+Verordnung (2) vom 6. Dezember 19827 zum Schweizerischen Strafgesetzbuch;
+
+3.
+
+Verordnung (3) vom 16. Dezember 19858 zum Schweizerischen Strafgesetzbuch.
+
+Art. 22
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+
+4
+5
+6
+7
+8
+
+SR 322.1
+SR 312.0
+[AS 1973 1841, 1983 1616, 1990 518]
+[AS 1982 2237]
+[AS 1985 1941, 1990 519, 1995 5273, 1998 882, 2001 3307]
+
+7
+
+311.01
+
+8
+
+Schweizerisches Strafgesetzbuch
