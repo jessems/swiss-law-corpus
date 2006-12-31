@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.11.3"
 title: "RÈGLEMENT des maisons d'arrêts et de détention préventive d'Echallens, Morges, Orbe, Vevey et des salles d'arrêts de Lausanne"
 lang: "fr"
-version: "1988-03-11"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/20249fdb-490a-4294-870b-294697ff2d5f/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4289ec2e-3665-487b-add1-98328253b746/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21244"
 format: "portal-html"
 ---
@@ -31,6 +31,12 @@ arrête
 
 <sup>1</sup> Les maisons d'arrêts et de détention préventive d'Echallens, Morges, Orbe, Vevey et les salles d'arrêts de Lausanne (ci-après: les établissements) sont placées sous l'autorité du Département de la justice, de la police et des affaires militaires (ci-après: le département).
 
+###### Art. 1a Champ d'application[^2]
+
+<sup>1</sup> Le présent règlement ne s'applique qu'aux détenus avant jugement.
+
+<sup>2</sup> Le statut des condamnés détenus dans les maisons d'arrêts et de détention préventive d'Echallens, Morges, Orbe, Vevey et des salles d'arrêts de Lausanne est fixé par le règlement du 24 janvier 2007 sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables[^3] .
+
 ###### Art. 2
 
 <sup>1</sup> Le département prescrit les mesures relatives à l'organisation intérieure et à l'administration des établissements; il en contrôle l'application.
@@ -43,11 +49,11 @@ arrête
 
 <sup>1</sup> Les relations entre le département et les établissements sont assurées par le chef du Service pénitentiaire.
 
-###### Art. 5 Surveillance[^2]
+###### Art. 5 Surveillance[^4]
 
 <sup>1</sup> La surveillance des établissements est exercée par le département et par le Conseil de surveillance.
 
-###### Art. 6 Visite des établissements[^3]
+###### Art. 6 Visite des établissements[^5]
 
 <sup>1</sup> Les établissements ne peuvent être visités qu'avec l'autorisation du département.
 
@@ -65,29 +71,29 @@ arrête
 - des militaires punis d'arrêts disciplinaires à subir hors service;
 - des personnes retenues à la disposition de l'Office cantonal de surveillance antialcoolique.
 
-###### Art. 8[^4]
+###### Art. 8[^6]
 
 <sup>1</sup> Le département fixe la destination particulière de chaque établissement.
 
-###### Art. 9 Magistrats ou autorités compétentes[^5]
+###### Art. 9 Magistrats ou autorités compétentes[^7]
 
 <sup>1</sup> Les personnes détenues préventivement (ci-après, les prévenus) dépendent d'un magistrat (ci-après, le juge) qui peut être :
 
 - 1. le juge instructeur pendant l'enquête et jusqu'au moment où le président du tribunal est saisi ;
 - 2. le président du tribunal dès qu'il a reçu le dossier de la cause (art. 311, al. 2 CPP ) ;
 - 3. le président de la cour de cassation pénale dès qu'il est saisi du recours (art. 434 CPP) ;
-- 4. le juge d'instruction fédéral ou le président de la juridiction fédérale (art. 29, al. 2 de la loi de procédure pénale fédérale)[^6] ;
+- 4. le juge d'instruction fédéral ou le président de la juridiction fédérale (art. 29, al. 2 de la loi de procédure pénale fédérale)[^8] ;
 - 5. le juge d'instruction militaire ou le grand juge du Tribunal militaire.
 
-###### Art. 10[^7]
+###### Art. 10[^9]
 
 <sup>1</sup> Lorsqu'un prévenu ne dépend d'aucun des magistrats cités à l'article précédent, les dispositions nécessaires sont prises par le département.
 
-###### Art. 11[^8]
+###### Art. 11[^10]
 
 <sup>1</sup> Les personnes condamnées (ci-après, les condamnés) dépendent du département.
 
-###### Art. 12[^9]
+###### Art. 12[^11]
 
 <sup>1</sup> Les militaires punis d'arrêts disciplinaires dépendent du département.
 
@@ -95,7 +101,7 @@ arrête
 
 <sup>3</sup> Les personnes retenues à la disposition de l'Office cantonal de surveillance antialcoolique dépendent dudit office.
 
-###### Art. 13 Transfert[^10]
+###### Art. 13 Transfert[^12]
 
 <sup>1</sup> Lorsque les circonstances l'exigent, il peut être procédé, à la demande de l'administrateur (cf. art. 16) ou du juge, au transfert d'un détenu dans un autre établissement de détention.
 
@@ -104,7 +110,7 @@ arrête
 - pour les condamnés: par le département;
 - pour les prévenus: par le juge.
 
-###### Art. 14[^11]
+###### Art. 14[^13]
 
 <sup>1</sup> Lorsqu'un prévenu demande à être transféré dans un établissement pénitentiaire, l'article 66 CPP est applicable.
 
@@ -146,7 +152,7 @@ arrête
 
 <sup>1</sup> Les conditions de nomination, l'effectif et les fonctions du personnel sont déterminés par le Conseil d'Etat.
 
-###### Art. 22 …[^12]
+###### Art. 22 …[^14]
 
 ###### Art. 23 Mission
 
@@ -555,7 +561,7 @@ arrête
 
 <sup>1</sup> Ceux qui sont empêchés d'assurer leur service doivent en informer immédiatement l'administrateur.
 
-# Chapitre III Du régime applicable aux détenus[^13]
+# Chapitre III Du régime applicable aux détenus[^15]
 
 ## Section I Ecrou
 
@@ -806,7 +812,7 @@ arrête
 
 <sup>2</sup> S'il s'agit de prévenus, l'interdiction du juge est réservée.
 
-###### Art. 143 Radio/TV[^14]
+###### Art. 143 Radio/TV[^16]
 
 <sup>1</sup> Moyennant autorisation du directeur, les détenus peuvent utiliser des appareils personnels de radio ou de télévision.
 
@@ -983,7 +989,7 @@ arrête
 
 <sup>1</sup> Les condamnés ont le droit de correspondre librement, sous pli fermé, avec le département.
 
-###### Art. 174 Colis[^15]
+###### Art. 174 Colis[^17]
 
 <sup>1</sup> Les détenus peuvent recevoir des colis dont le contenu, autorisé par la direction, doit pouvoir être vérifié sans difficulté par un agent.
 
@@ -997,11 +1003,11 @@ arrête
 
 <sup>1</sup> Les objets et vêtements autorisés par les surveillants sont remis au détenu. Les autres sont inventoriés selon les dispositions des articles 107 à 110.
 
-###### Art. 176[^16]
+###### Art. 176[^18]
 
 <sup>1</sup> Les détenus peuvent expédier des colis dont le contenu est vérifié par un agent.
 
-###### Art. 177 Cantine[^17]
+###### Art. 177 Cantine[^19]
 
 <sup>1</sup> Aux conditions fixées par le directeur, les détenus peuvent se procurer les denrées alimentaires et les objets mis à leur disposition par l'établissement.
 
@@ -1055,7 +1061,7 @@ arrête
 
 ###### Art. 186
 
-<sup>1</sup> Le régime des arrêts disciplinaires est fixé par l'administrateur, avec l'approbation du département, conformément à l'article 119 de la loi sur l'exécution des condamnations pénales et de la détention préventive[^18] .
+<sup>1</sup> Le régime des arrêts disciplinaires est fixé par l'administrateur, avec l'approbation du département, conformément à l'article 119 de la loi sur l'exécution des condamnations pénales et de la détention préventive[^20] .
 
 ###### Art. 187 Plaintes
 
@@ -1107,11 +1113,11 @@ arrête
 
 ###### Art. 197 Détenus en semi-détention
 
-<sup>1</sup> Le régime des condamnés autorisés à subir une peine d'arrêts ou d'emprisonnement sous la forme de semi-détention peut être fixé par un règlement spécial arrêté par le Conseil d'Etat[^19] .
+<sup>1</sup> Le régime des condamnés autorisés à subir une peine d'arrêts ou d'emprisonnement sous la forme de semi-détention peut être fixé par un règlement spécial arrêté par le Conseil d'Etat[^21] .
 
 ###### Art. 198 Détenus autorisés à subir leur peine par journées séparées
 
-<sup>1</sup> Le régime des condamnés autorisés à subir par journées séparées une peine d'arrêts ou d'emprisonnement de deux semaines au plus peut être fixé par un règlement spécial arrêté par le Conseil d'Etat[^19] .
+<sup>1</sup> Le régime des condamnés autorisés à subir par journées séparées une peine d'arrêts ou d'emprisonnement de deux semaines au plus peut être fixé par un règlement spécial arrêté par le Conseil d'Etat[^21] .
 
 ###### Art. 199 Détenus adolescents
 
@@ -1123,7 +1129,7 @@ arrête
 
 ###### Art. 201
 
-<sup>1</sup> Le régime des militaires condamnés à une peine d'arrêts répressifs ou punis d'arrêts disciplinaires à subir hors service est fixé par un règlement spécial arrêté par le Conseil d'Etat[^20] .
+<sup>1</sup> Le régime des militaires condamnés à une peine d'arrêts répressifs ou punis d'arrêts disciplinaires à subir hors service est fixé par un règlement spécial arrêté par le Conseil d'Etat[^22] .
 
 ###### Art. 202 Personnes retenues à disposition de l'Office cantonal de surveillance antialcoolique
 
@@ -1144,25 +1150,26 @@ arrête
 <sup>1</sup> Le Département de la justice, de la police et des affaires militaires est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 1978.
 
 [^1]: Historique: Modif. 2 du 23.05.1986 (Modification Art. 1; entrée en vigueur au 23.05.1986)
-[^2]: Historique: Modif. 2 du 23.05.1986 (Modification Art. 5; entrée en vigueur au 23.05.1986) / Modif. 6 du 16.01.2008 (Abrogation Art. 5; entrée en vigueur au 18.03.2008)
-[^3]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 6; entrée en vigueur au 18.03.2008)
-[^4]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 8; entrée en vigueur au 18.03.2008)
-[^5]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 9; entrée en vigueur au 18.03.2008)
-[^6]: Loi fédérale du 15.06.1934 sur la procédure pénale (RS 312.0)
-[^7]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 10; entrée en vigueur au 18.03.2008)
-[^8]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 11; entrée en vigueur au 18.03.2008)
-[^9]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 12; entrée en vigueur au 18.03.2008)
-[^10]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 13; entrée en vigueur au 18.03.2008)
-[^11]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 14; entrée en vigueur au 18.03.2008)
-[^12]: Historique: Modif. 2 du 23.05.1986 (Abrogation Art. 22; entrée en vigueur au 23.05.1986)
-[^13]: Historique: Modif. 6 du 16.01.2008 (Abrogation ; entrée en vigueur au 18.03.2008)
-[^14]: Historique: Modif. 1 du 25.09.1985 (Modification Art. 143; entrée en vigueur au 25.09.1985)
-[^15]: Historique: Modif. 3 du 06.03.1987 (Modification Art. 174; entrée en vigueur au 06.03.1987) / Modif. 4 du 11.03.1988 (Modification Art. 174; entrée en vigueur au 11.03.1988)
-[^16]: Historique: Modif. 3 du 06.03.1987 (Modification Art. 176; entrée en vigueur au 06.03.1987)
-[^17]: Historique: Modif. 3 du 06.03.1987 (Modification Art. 177; entrée en vigueur au 06.03.1987)
-[^18]: Loi du 18.09.1973 sur l'exécution des condamnations pénales et de la détention préventive (BLV 340.01)
-[^19]: Voir règlement du 24.01.2007 sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables (BLV 340.01.1)
-[^20]: Aucun projet de règlement n'est plus à l'étude dans la mesure où il est prévu que les peines disciplinaires frappant des militaires ne seront plus exécutées dans les maisons d'arrêts
-[^21]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^22]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
-[^23]: Règlement du 24.01.2007 sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables (BLV 340.01.1)
+[^2]: Historique: Modif. 5 du 24.01.2007 (Introduction Art. 1a; entrée en vigueur au 01.01.2007)
+[^3]: Règlement du 24.01.2007 sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables (BLV 340.01.1)
+[^4]: Historique: Modif. 2 du 23.05.1986 (Modification Art. 5; entrée en vigueur au 23.05.1986) / Modif. 6 du 16.01.2008 (Abrogation Art. 5; entrée en vigueur au 18.03.2008)
+[^5]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 6; entrée en vigueur au 18.03.2008)
+[^6]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 8; entrée en vigueur au 18.03.2008)
+[^7]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 9; entrée en vigueur au 18.03.2008)
+[^8]: Loi fédérale du 15.06.1934 sur la procédure pénale (RS 312.0)
+[^9]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 10; entrée en vigueur au 18.03.2008)
+[^10]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 11; entrée en vigueur au 18.03.2008)
+[^11]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 12; entrée en vigueur au 18.03.2008)
+[^12]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 13; entrée en vigueur au 18.03.2008)
+[^13]: Historique: Modif. 6 du 16.01.2008 (Abrogation Art. 14; entrée en vigueur au 18.03.2008)
+[^14]: Historique: Modif. 2 du 23.05.1986 (Abrogation Art. 22; entrée en vigueur au 23.05.1986)
+[^15]: Historique: Modif. 6 du 16.01.2008 (Abrogation ; entrée en vigueur au 18.03.2008)
+[^16]: Historique: Modif. 1 du 25.09.1985 (Modification Art. 143; entrée en vigueur au 25.09.1985)
+[^17]: Historique: Modif. 3 du 06.03.1987 (Modification Art. 174; entrée en vigueur au 06.03.1987) / Modif. 4 du 11.03.1988 (Modification Art. 174; entrée en vigueur au 11.03.1988)
+[^18]: Historique: Modif. 3 du 06.03.1987 (Modification Art. 176; entrée en vigueur au 06.03.1987)
+[^19]: Historique: Modif. 3 du 06.03.1987 (Modification Art. 177; entrée en vigueur au 06.03.1987)
+[^20]: Loi du 18.09.1973 sur l'exécution des condamnations pénales et de la détention préventive (BLV 340.01)
+[^21]: Voir règlement du 24.01.2007 sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables (BLV 340.01.1)
+[^22]: Aucun projet de règlement n'est plus à l'étude dans la mesure où il est prévu que les peines disciplinaires frappant des militaires ne seront plus exécutées dans les maisons d'arrêts
+[^23]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^24]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
