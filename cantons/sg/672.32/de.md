@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.32"
 title: "Grossratsbeschluss über Luftreinhaltemassnahmen"
 lang: "de"
-version: "1990-01-01"
-source: "https://www.lexfind.ch/tolv/72937/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14432"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ genommen und
 erlässt
 in Anwendung von Art. 47 und 54 der Kantonsverfassung vom 16. November
 18903,
-in Vollzug von Art. 36 des Bundesgesetzes über den Umweltschutz vom 7.
-Oktober 19834 sowie von Art. 35 der eidgenössischen LuftreinhalteVerordnung (LRV) vom 16. Dezember 19855
+in Vollzug von Art. 36 des Bundesgesetzes über den Umweltschutz vom
+7. Oktober 19834 sowie von Art. 35 der eidgenössischen LuftreinhalteVerordnung (LRV) vom 16. Dezember 19855
 als Beschluss:
 
 Art. 1.
@@ -67,40 +67,36 @@ Massnahmenplanes an.
 2 Er legt einen Massnahmenplan vor Erlass in den betroffenen politischen
 Gemeinden während dreissig Tagen öffentlich auf. Wer betroffen ist, kann
 während der Auflagefrist schriftlich Einwendungen erheben.
-Art. 7.
-1
-Abfälle dürfen im Freien nicht verbrannt werden. Ausgenommen sind
-pflanzliche Abfälle aus Garten, Feld und Forst, wenn keine übermässigen
-Immissionen entstehen.
-
-2 Wer Abfälle im Freien verbrennt, wird mit Haft oder Busse bestraft. 12
-
+Art. 7.12
 Art. 8.
 Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 13 wird wie
+
 folgt geändert:
 
 Art. 59 Abs. 2 lit. b Ziff. 3 (neu).
-1 Obwohl ein ordentliches Bundesrechtsmittel offensteht, kann
+1
+Obwohl ein ordentliches Bundesrechtsmittel offensteht, kann
 beim Verwaltungsgericht Beschwerde erhoben werden gegen:
 b)Verfügungen und Entscheide des Regierungsrates in
 folgenden Angelegenheiten:
 3.Luftreinhaltemassnahmen.
 Art. 9.
-1 Der Grossratsbeschluss über Luftreinhalte-Massnahmen bei Feuerungen mit
+1
+Der Grossratsbeschluss über Luftreinhalte-Massnahmen bei Feuerungen mit
 Heizöl «Extra leicht» vom 20. Juni 1985 14 wird aufgehoben.
 Art. 10.
 1 Der Regierungsrat bestimmt den Vollzugsbeginn dieses Beschlusses.
 Art. 11.
-1
-Dieser Beschluss untersteht nach Art. 5 lit. b des Gesetzes über Referendum
+1 Dieser Beschluss untersteht nach Art. 5 lit. b des Gesetzes über Referendum
 und Initiative15 dem fakultativen Gesetzesreferendum.
 
 1 Vom Grossen Rat erlassen am 27. November 1986; nach unbenützter
 Referendumsfrist rechtsgültig geworden am 8. Januar 1987; in Vollzug ab 8.
 Januar 1987. Geändert durch Art. 19 GruSA vom 6. April 1989, nGS 24-63
-(sGS 672.53).
+(sGS 672.53); durch Abschnitt II Ziff. 13 des III. Nachtrags zum StP vom
+21. November 2006, nGS 42-30 (sGS 962.1).
 2 ABl 1986, 1478.
-3 sGS 111.1.
+3 nGS 25-61 (sGS 111.1).
 4 SR 814.01.
 5 SR 814.318.142.1.
 6 Eidg Luftreinhalte-Verordnung vom 16. Dezember 1985, SR
@@ -114,7 +110,7 @@ Vollzug des GRB über Luftreinhaltemassnahmen, sGS 672.33.
 10 Vgl. RRB über die Bezeichnung der zuständigen Stelle des Staates für
 den Vollzug des GRB über Luftreinhaltemassnahmen, sGS 672.33.
 11 Aufgehoben durch GRuSA.
-12 Eingefügt durch GRuSA.
+12 Aufgehoben durch III. Nachtrag zum StP.
 13 sGS 951.1.
 14 nGS 20-62 (sGS 672.31).
 15 sGS 125.1.
