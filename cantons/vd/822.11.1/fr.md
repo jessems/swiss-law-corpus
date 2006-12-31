@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cdc78249-03b3-48e6-8840-d67805bca1f9/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ba6895e9-839b-4a05-b635-177221febebb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "portal-html"
 ---
@@ -70,20 +70,18 @@ arrête
 
 ###### Art. 6 Organisation des ORP (Art. 14 LEmp)[^2]
 
-<sup>1</sup> Le canton compte douze offices régionaux de placement (ci-après : ORP) :
+<sup>1</sup> Le canton compte dix offices régionaux de placement (ci-après : ORP) :
 
 - l'ORP d'Aigle
 - l'ORP d'Echallens
 - l'ORP de Lausanne
 - l'ORP de Morges
-- l'ORP de Moudon
 - l'ORP de Nyon
-- l'ORP d'Orbe
 - l'ORP de l'Ouest lausannois
 - l'ORP de Payerne
 - l'ORP de Pully
 - l'ORP de la Riviera
-- l'ORP d'Yverdon-les-Bains
+- l'ORP de d'Yverdon-les-Bains
 
 <sup>2</sup> Le SDE détermine à quel ORP les communes sont rattachées.
 
@@ -189,15 +187,9 @@ arrête
 
 <sup>3</sup> Pendant cette période, le demandeur d'emploi est dispensé de l'obligation d'effectuer des recherches d'emploi et d'être disponible au placement. Cette dispense est soumise à la condition qu'il effectue toutes les démarches en vue de la réalisation de son projet professionnel conformément aux exigences de l'ORP.
 
-<sup>4</sup> La demande d'octroi d'une allocation unique doit être déposée à l'ORP pendant les 3 premiers mois du SPAI.
+<sup>4</sup> …
 
-###### Art. 20 Allocation unique (Art. 32 LEmp)[^11]
-
-<sup>1</sup> Le montant de l'allocation unique est compris entre Frs. 1'000.- et Frs. 10'000.-. Il doit être affecté à des biens d'investissement.
-
-<sup>2</sup> Le SDE institue la commission prévue à l'article 32, alinéa 2 de la loi. Ses membres sont indemnisés conformément à l'arrêté sur les commissions.
-
-<sup>3</sup> La commission détermine les éléments nécessaires à la présentation des projets, de manière à pouvoir en apprécier la viabilité économique.
+###### Art. 20 …[^11]
 
 ###### Art. 21 Allocations cantonales à l'engagement (Art. 33 LEmp)[^12]
 
