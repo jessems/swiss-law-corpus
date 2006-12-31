@@ -3,16 +3,18 @@ jurisdiction: "LU"
 number: "830"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/58805/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/58807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11117"
 format: "pdf"
 ---
 
 Heilmittelverordnung
 vom 17. Dezember 1985 *
+
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 2 Abs. 2 und § 45 Abs. 4 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 1,
+gestützt auf § 2 Abs. 2 und § 45 Abs. 4 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom
+29. Juni 1981, 1
 auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
@@ -36,23 +38,24 @@ Rechtsverweis
 Regelungen über den Verkehr mit Heilmitteln enthalten auch:
 a.
 
-die Schweizerische 2 und die Europäische Pharmakopöe 3;
+die Schweizerische 2 und die Europäische Pharmakopöe 3 ;
 
-b. die Interkantonale Vereinbarung über die Kontrolle der Heilmittel (IKV) 4;
-c. das Regulativ über die Ausführung der interkantonalen Vereinbarung über die Kontrolle der Heilmittel (IKS-Regulativ) sowie die
-entsprechenden Richtlinien der IKS;
-d. die Verordnung über die Medizinalpersonen 5;
+b. die Interkantonale Vereinbarung über die Kontrolle der Heilmittel (IKV) 4 ;
+c. das Regulativ über die Ausführung der interkantonalen Vereinbarung über die Kontrolle der Heilmittel
+(IKS-Regulativ) sowie die entsprechenden Richtlinien der IKS;
+d. die Verordnung über die Medizinalpersonen 5 ;
 e.
 
-die Verordnung über die Berufe der Gesundheitspflege 6;
+die Verordnung über die Berufe der Gesundheitspflege 6 ;
 
 f.
 
-die Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel 7;
+die Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel 7 ;
 
 g.
+.
 
-der Bundesratsbeschluss über die Kontrolle der Sera und Impfstoffe für die Verwendung am Menschen 8.
+der Bundesratsbeschluss über die Kontrolle der Sera und Impfstoffe für die Verwendung am Menschen 8
 
 §3
 
@@ -103,10 +106,9 @@ befugt sind, vermitteln.
 
 Bezeichnung und Beschriftung der Arzneimittel
 
-Für die Bezeichnung der Arzneimittel und die Beschriftung der Behälter gelten die Vorschriften der Schweizerischen und der Europäischen
-Pharmakopöe und des IKS-Regulativs. Für nicht in der Pharmakopöe enthaltene Arzneimittel sind die gebräuchlichen wissenschaftlichen
-Bezeichnungen zu verwenden.
-
+Für die Bezeichnung der Arzneimittel und die Beschriftung der Behälter gelten die Vorschriften der
+Schweizerischen und der Europäischen Pharmakopöe und des IKS-Regulativs. Für nicht in der Pharmakopöe
+enthaltene Arzneimittel sind die gebräuchlichen wissenschaftlichen Bezeichnungen zu verwenden.
 §7
 
 Räume, Einrichtungen und Ausrüstung
@@ -127,8 +129,9 @@ Dem fachlich Verantwortlichen im Arzneimittelbetrieb muss der freie Entscheid in
 sein.
 1
 
-Der Inhaber des Arzneimittelbetriebes hat dem Sanitätsdepartement auf Verlangen Auskunft zu erteilen und
-Einsicht zu gewähren in Bestimmungen des Anstellungsverhältnisses, die die Geschäftsführung betreffen.
+Der Inhaber des Arzneimittelbetriebes hat dem Gesundheits- und Sozialdepartement 8a auf Verlangen
+Auskunft zu erteilen und Einsicht zu gewähren in Bestimmungen des Anstellungsverhältnisses, die die
+Geschäftsführung betreffen.
 2
 
 §9
@@ -149,14 +152,14 @@ II. Herstellung und Grosshandel
 Begriffsbestimmungen
 
 Die Begriffsbestimmungen der IKS-Richtlinien für Herstellung und Grosshandel finden Anwendung.
-
 § 11
 
 Bewilligung
 
 Betriebe, die ihren Sitz, eine Geschäftsniederlassung oder eine Verkaufsstelle im Kanton Luzern haben und
 die im Kanton Heilmittel herstellen, vertreiben, um- oder abfüllen, etikettieren, verpacken, prüfen, lagern,
-vermitteln oder im Grosshandel abgeben, bedürfen einer Bewilligung des Sanitätsdepartementes.
+vermitteln oder im Grosshandel abgeben, bedürfen einer Bewilligung des Gesundheits- und
+Sozialdepartementes.
 1
 
 2
@@ -167,40 +170,42 @@ Die Bewilligung ist zu befristen.
 
 Inspektionen
 
-Das Sanitätsdepartement lässt vor der Erteilung der Betriebsbewilligung und in der Folge durch Inspektionen prüfen, ob der Betrieb die
-Bewilligungsvoraussetzungen erfüllt.
-
+Das Gesundheits- und Sozialdepartement lässt vor der Erteilung der Betriebsbewilligung und in der Folge
+durch Inspektionen prüfen, ob der Betrieb die Bewilligungsvoraussetzungen erfüllt.
 § 13
 
 Entzug der Bewilligung
 
-Die Bewilligung wird entzogen, wenn die Voraussetzungen hiezu nicht mehr vorhanden sind, die gestellten Auflagen nicht erfüllt werden oder
-der Inhaber der Bewilligung wiederholt oder schwerwiegend gegen die einschlägigen Vorschriften verstossen hat.
-
+Die Bewilligung wird entzogen, wenn die Voraussetzungen hiezu nicht mehr vorhanden sind, die gestellten
+Auflagen nicht erfüllt werden oder der Inhaber der Bewilligung wiederholt oder schwerwiegend gegen die
+einschlägigen Vorschriften verstossen hat.
 § 14
 
 Plangenehmigung und Meldepflicht
 
 Pläne für den Neubau, Umbau oder wesentliche betriebliche Änderungen sind vom Bauherrn dem
-Sanitätsdepartement zur Genehmigung vorzulegen.
+Gesundheits- und Sozialdepartement zur Genehmigung vorzulegen.
 1
 
 Änderungen der für die Erteilung der Bewilligung massgebenden Tatsachen, wie Wechsel des fachtechnisch
 verantwortlichen Leiters, Verlegung oder Änderung der Herstellungs-, Lager- oder Verkaufsräume, sowie
-die Aufgabe des Betriebes sind vom Betriebsinhaber dem Sanitätsdepartement zu melden.
+die Aufgabe des Betriebes sind vom Betriebsinhaber dem Gesundheits- und Sozialdepartement zu melden.
 2
 
 III. Detailhandel
 § 15
-1
 
 Abgabe
 
+1
+
 Heilmittel dürfen nur gemäss den von der IKS bestimmten Verkaufsarten abgegeben werden.
 
-Die Verkaufsart richtet sich nach der Registrierungsurkunde der IKS oder, wenn das Heilmittel von der IKS
-nicht zu begutachten ist, nach deren Abgrenzungslisten.
 2
+
+Die Verkaufsart richtet sich nach der Registrierungsurkunde der IKS oder, wenn das Heilmittel von der IKS
+
+nicht zu begutachten ist, nach deren Abgrenzungslisten.
 
 3
 
@@ -224,8 +229,6 @@ f.
 
 Abgabe durch Spezialgeschäfte.
 
-4
-
 Die von der IKS zu registrierenden Heilmittel dürfen nur abgegeben werden, wenn und solange eine solche
 Registrierung besteht.
 4
@@ -234,8 +237,8 @@ Registrierung besteht.
 
 Arzneimitteldepots
 
-Die Führung eines Arzneimitteldepots (Arzneimittelschrankes) ist mit Bewilligung des
-Sanitätsdepartementes zulässig, wenn sich eine Ortschaft mehr als 5 km von einer Apotheke oder Drogerie
+Die Führung eines Arzneimitteldepots (Arzneimittelschrankes) ist mit Bewilligung des Gesundheits- und
+Sozialdepartementes zulässig, wenn sich eine Ortschaft mehr als 5 km von einer Apotheke oder Drogerie
 befindet.
 1
 
@@ -255,8 +258,9 @@ Die Arzneimittel sind von der übrigen Ware getrennt und dem Publikum nicht zug�
 
 Hausspezialitäten
 
-Hausspezialitäten im Sinne von § 48 Abs. 3 des Gesundheitsgesetzes 9 sind dem Sanitätsdepartement
-zwecks Kontrolle hinsichtlich Zusammensetzung, Herstellung, Bezeichnung und Heilanpreisung zu melden.
+Hausspezialitäten im Sinne von § 48 Abs. 3 des Gesundheitsgesetzes 9 sind dem Gesundheits- und
+Sozialdepartement zwecks Kontrolle hinsichtlich Zusammensetzung, Herstellung, Bezeichnung und
+Heilanpreisung zu melden.
 1
 
 2
@@ -275,7 +279,6 @@ IV. Verkehr mit Tierarzneimitteln
 Tierarzneimittel
 
 Die Vorschriften über die Arzneimittel gelten sinngemäss auch für den Verkehr mit Tierarzneimitteln.
-
 § 19
 1
 
@@ -284,7 +287,7 @@ Medizinalfutterkonzentrate, Medizinalfutter
 Medizinalfutterkonzentrate und Medizinalfutter gelten als Tierarzneimittel.
 
 Wer Medizinalfutterkonzentrate oder Medizinalfutter herstellt oder vertreibt, bedarf einer Bewilligung des
-Sanitätsdepartementes.
+Gesundheits- und Sozialdepartementes.
 2
 
 Die Bewilligung wird erteilt, wenn die Voraussetzungen nach den entsprechenden Richtlinien der IKS
@@ -292,7 +295,6 @@ erfüllt sind.
 3
 
 § 20
-1
 
 Rezepte für Medizinalfutter
 
@@ -322,7 +324,8 @@ das Datum, die Praxisadresse sowie die handschriftliche Unterschrift des Tierarz
 
 Tierhalter
 
-Der Tierhalter darf ohne tierärztliche Verordnung kein rezeptpflichtiges Arzneimittel beziehen, lagern oder anwenden.
+Der Tierhalter darf ohne tierärztliche Verordnung kein rezeptpflichtiges Arzneimittel beziehen, lagern oder
+anwenden.
 
 V. Aufsicht
 § 22
@@ -330,7 +333,7 @@ V. Aufsicht
 
 Zuständigkeit
 
-Das Sanitätsdepartement übt die Aufsicht aus über den Verkehr mit Heilmitteln.
+Das Gesundheits- und Sozialdepartement übt die Aufsicht aus über den Verkehr mit Heilmitteln.
 
 Aufsichtsorgan ist der Kantonsapotheker. Bei der Kontrolle des Verkehrs mit Tierarzneimitteln wirkt der
 Kantonstierarzt mit.
@@ -361,30 +364,29 @@ sind lediglich 5 Jahre aufzubewahren.
 
 Probeentnahmen
 
-Die Aufsichtsorgane können von Arzneimitteln, Halb- und Fertigfabrikaten und Rohstoffen entschädigungslos Proben entnehmen.
+Die Aufsichtsorgane können von Arzneimitteln, Halb- und Fertigfabrikaten und Rohstoffen
+entschädigungslos Proben entnehmen.
 
 VI. Schlussbestimmungen
-§ 25
+§ 25 9a
 
 Strafbestimmungen
 
-Wer vorsätzlich oder fahrlässig die §§ 5, 6, 8, 9 Abs. 2, 14, 15 Abs. 1 und 4, 16 Abs. 4, 17, 19 Abs. 2, 20, 21 und 23 dieser Verordnung übertritt
-oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Haft oder Busse bestraft. Beide
-Strafen können miteinander verbunden werden.
-
+Wer vorsätzlich oder fahrlässig die §§ 5, 6, 8, 9 Abs. 2, 14, 15 Abs. 1 und 4, 16 Abs. 4, 17, 19 Abs. 2, 20, 21
+und 23 dieser Verordnung übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere
+Strafbestimmungen anwendbar sind, mit Busse bestraft.
 § 26
 
 Übergangsbestimmung
 
 Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen gelten bis zu deren Ablauf.
-
 § 27
 
 Aufhebung bisherigen Rechts
 
-Durch diese Verordnung wird die Verordnung über die Apotheken, den Verkehr mit Heilmitteln, Geheimmitteln, medizinischen Spezialitäten
-und Apparaten sowie mit Giften vom 24. Dezember 1951 10 aufgehoben.
-
+Durch diese Verordnung wird die Verordnung über die Apotheken, den Verkehr mit Heilmitteln,
+Geheimmitteln, medizinischen Spezialitäten und Apparaten sowie mit Giften vom 24. Dezember 1951 10
+aufgehoben.
 § 28
 1
 
@@ -401,3 +403,56 @@ Luzern, 17. Dezember 1985
 Im Namen des Regierungsrates
 Der Schultheiss: Kennel
 Der Staatsschreiber: Schwegler
+
+* G 1985 239
+1 SRL Nr. 800
+2 SR 812.2
+3 SR 0812.21
+4 SR 812.101
+5 SRL Nr. 805
+6 SRL Nr. 806
+7 SRL Nr. 833
+8 SR 812.111
+8a Departementsbezeichnung in den §§ 8, 11, 12, 14, 16, 17, 19 und 22 gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem
+1. Juli 1995 (G 1995 263).
+9 SRL Nr. 800
+9a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+10 V XIV 639
+11 Dieses Regulativ wurde im Kantonsblatt vom 11. Januar 1986 (K 1986 37) veröffentlicht.
+
+Tabelle der Änderungen der Heilmittelverordnung vom 17. Dezember 1985 (G 1985 239)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+12. 12. 06
+
+—
+
+G 2006 451
+
+§ 25
+
+geändert
+
+1
