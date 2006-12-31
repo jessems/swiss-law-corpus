@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.21"
 title: "Tarif der als Parteikosten in Zivilsachen geschuldeten Anwaltshonorare und -auslagen"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/23341/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5315"
 format: "pdf"
 ---
@@ -64,15 +64,15 @@ a) ...
 b) les affaires contentieuses de la compétence du président du tribunal
 d’arrondissement, à l’exception de celles qui lui sont attribuées par
 l’article 56 de la loi du 28 février 1986 sur le registre foncier :
-indemnité maximale de 4000 francs
+indemnité maximale de 4600 francs
 c) les affaires contentieuses de la compétence définitive du tribunal
-d’arrondissement : indemnité maximale de 4000 francs
+d’arrondissement : indemnité maximale de 4600 francs
 d) les affaires relevant de la juridiction des prud’hommes : indemnité
-maximale de 4000 francs
+maximale de 4600 francs
 e) les affaires où exceptionnellement une autorité tutélaire alloue des
-dépens : indemnité maximale de 2000 francs
-f) l’intervention civile au procès pénal : indemnité maximale de
-6500 francs
+dépens : indemnité maximale de 2300 francs
+f) l’intervention civile au procès pénal : indemnité maximale de 7480
+francs
 
 2
 
@@ -81,10 +81,10 @@ Dépens en matière civile – T
 137.21
 
 g) les recours contre les jugements du président du tribunal
-d’arrondissement selon la lettre b : indemnité maximale de 2500 francs
+d’arrondissement selon la lettre b : indemnité maximale de 2880 francs
 h) les recours contre les jugements de la juridiction des prud’hommes : la
 même indemnité maximale qu’en première instance
-i) les recours à la Cour de modération : indemnité maximale de 600
+i) les recours à la Cour de modération : indemnité maximale de 690
 francs
 j) les procès directs devant la Cour de modération : indemnité maximale,
 celle qu’aurait pu allouer le juge ordinairement compétent
@@ -98,7 +98,7 @@ Art. 4
 Base
 Dans les causes autres que celles qui sont visées à l’article 3, la fixation
 des honoraires dus à titre de dépens a lieu sur la base d’un tarif horaire de
-200 francs. L’article 6 est réservé.
+230 francs. L’article 6 est réservé.
 Art. 5
 Supplément
 1 Le juge peut allouer un supplément équitable lorsque des circonstances
@@ -106,29 +106,29 @@ particulières, qui n’ont pas influé sur le nombre d’heures de travail four
 le justifient. Ce supplément ne peut pas dépasser le montant des honoraires
 fixés selon l’article 4.
 2 Dans les causes de nature pécuniaire, les honoraires fixés conformément
-à l’article 4 sont majorés jusqu’à un maximum de 350 % selon l’échelle
+à l’article 4 sont majorés jusqu’à un maximum de 350 %, selon l’échelle
 suivante :
-a) de 15 % pour une valeur déterminante de 38 000 francs, taux qui
-progresse de 0,4 % par tranche de 1000 francs supplémentaires, jusqu’à
-125 000 francs
-b) de 50 % pour une valeur déterminante de 125 000 francs, taux qui
-progresse de 0,2 % par tranche de 1000 francs supplémentaires, jusqu’à
-600 000 francs
-c) de 150 % pour une valeur déterminante de 600 000 francs, taux qui
-progresse de 4 % par tranche de 100 000 francs supplémentaires,
-jusqu’à 2 500 000 francs
+a) 15 % pour une valeur déterminante de 42 000 francs, taux qui
+progresse par tranches de 1000 francs supplémentaires selon l’échelle
+annexée jusqu’à 140 000 francs ;
+b) 50 % pour une valeur déterminante de 140 000 francs, taux qui
+progresse par tranches de 5000 francs supplémentaires selon l’échelle
+annexée jusqu’à 700 000 francs ;
+c) 150 % pour une valeur déterminante de 700 000 francs, taux qui
+progresse par tranches de 100 000 francs supplémentaires selon
+l’échelle annexée jusqu’à 3 000 000 de francs ;
 3
 
 Dépens en matière civile – T
 
 137.21
 
-d) de 250 % pour une valeur déterminante de 2 500 000 de francs, taux
-qui progresse de 4 % par tranche de 500 000 francs supplémentaires,
-jusqu’à 15 000 000 de francs
-e) de 350 % pour une valeur déterminante de 15 000 000 de francs et audelà.
-La valeur déterminante est arrondie respectivement aux 1000, 100 000 ou
-500 000 francs inférieurs.
+d) 250 % pour une valeur déterminante de 3 000 000 de francs, taux qui
+progresse par tranches de 500 000 francs supplémentaires selon
+l’échelle annexée jusqu’à 17 000 000 de francs ;
+e) 350 % pour une valeur déterminante de 17 000 000 de francs et audelà.
+La valeur déterminante est arrondie respectivement aux 1000, 5000,
+100 000 ou 500 000 francs inférieurs.
 3 La valeur déterminante au sens de l’alinéa 2 est la valeur litigieuse
 calculée selon les règles du code de procédure civile. Toutefois, le montant
 de la demande reconventionnelle ou de la créance opposée en
@@ -138,7 +138,10 @@ mesure où elles ne s’excluent pas.
 au régime matrimonial ont fait l’objet de la procédure probatoire, l’autorité
 fixe équitablement le travail spécifique à ces conclusions et alloue la
 moitié du supplément correspondant à la valeur déterminante de ces
-conclusions.
+conclusions. Cette disposition est applicable par analogie aux procès entre
+partenaires enregistrés lorsque les partenaires ont conclu une convention
+sur les biens au sens de l’article 25 de la loi fédérale du 18 juin 2004 sur le
+partenariat enregistré entre personnes du même sexe.
 5 La modification de la valeur litigieuse entraîne la modification de la
 valeur déterminante dès le moment où la valeur litigieuse a été valablement
 modifiée en procédure.
@@ -153,11 +156,11 @@ Correspondance
 conduite du procès mais qui ne sortent pas du cadre d’une simple gestion
 administrative du dossier, notamment les lettres de transmission et les
 requêtes de prolongation de délai ou de renvoi d’audience, donnent
-exclusivement droit à un paiement forfaitaire, à titre d’honoraires, de 400
-francs au maximum.
-2 Exceptionnellement, le juge peut aller jusqu’à un maximum de 600
-francs, notamment lorsque la cause a nécessité une correspondance d’une
-ampleur extraordinaire.
+exclusivement droit à un paiement forfaitaire, à titre d’honoraires, de
+460 francs au maximum.
+2 Exceptionnellement, le juge peut aller jusqu’à un maximum de
+690 francs, notamment lorsque la cause a nécessité une correspondance
+d’une ampleur extraordinaire.
 
 4
 
@@ -170,7 +173,7 @@ Débours
 Art. 7
 1 Les débours nécessaires à la conduite du procès sont remboursés au prix
 coûtant, sous réserve de ce qui suit.
-2 Il est calculé 30 centimes par photocopie isolée ; lorsque de nombreuses
+2 Il est calculé 40 centimes par photocopie isolée ; lorsque de nombreuses
 photocopies pouvaient être réalisées ensemble, le juge peut réduire ce
 montant par copie.
 3 Les indemnités de déplacement, englobant tous les frais (transport, repas,
@@ -256,6 +259,7 @@ Dépens en matière civile – T
 2 Les décisions de fixation, sauf celles prises par le Tribunal cantonal ou
 
 l’une de ses sections, sont susceptibles de recours.
+
 Art. 15
 b) Délai et forme
 1 Le recours est adressé, en trois exemplaires, à la Cour de modération du
@@ -276,8 +280,11 @@ recours, déposer une réponse en deux exemplaires.
 4 Lorsqu’une réponse ou des observations ont été déposées, le président de
 la Cour peut ordonner un échange complémentaire d’écritures.
 Art. 17
+
 d) Arrêt
+
 1 La Cour pourvoit d’office aux vérifications qu’elle juge nécessaires et
+
 procède, au besoin, à l’administration de preuves. Elle statue en principe
 sans débats ; exceptionnellement, elle peut décider d’entendre les parties
 dans l’exposé oral de leurs moyens.
@@ -291,9 +298,9 @@ dans la mesure où la nature de la procédure de fixation le permet.
 
 7
 
-Dépens en matière civile – T
-
 137.21
+
+Dépens en matière civile – T
 
 CHAPITRE V
 Dispositions finales et transitoires
@@ -313,393 +320,1161 @@ Entrée en vigueur
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
 
-Exemples d’application de l’article 5 al. 2 1)
-1) Tableau adapté par le Département (actuellement : Service) de la justice (FO
+ANNEXE
+Tabelle concernant la majoration des honoraires dans les causes
+pécuniaires, en fonction de la valeur déterminante (art. 5 al. 2 du tarif)
 
-1995 n° 44) suite à la modification de l’art. 5 al. 2 par l’arrêté du 14.7.1995.
 Sommes
+Fr.
 
-Augmentation %
+Augmentations
+%
 
-000
-37 000
-38 000
-40 000
+Sommes
+Fr.
+
+Augmentations
+%
+
+0
+
+0,00
+
+43 000
+
+15,36
+
+41 000
+
+0,00
+
+44 000
+
+15,72
+
+42 000
+
+15,00
+
 45 000
-50 000
-55 000
-60 000
-65 000
-70 000
 
-0,0
-0,0
-15,0
-15,8
-17,8
-19,8
-21,8
-23,8
-25,8
-27,8
+16,08
 8
 
+137.21
+
 Dépens en matière civile – T
 
 Sommes
+Fr.
 
-Augmentation %
+Augmentations
+%
+
+Sommes
+Fr.
+
+Augmentations
+%
+
+46 000
+
+16,44
 
 75 000
+
+26,88
+
+47 000
+
+16,80
+
+76 000
+
+27,24
+
+48 000
+
+17,16
+
+77 000
+
+27,60
+
+49 000
+
+17,52
+
+78 000
+
+27,96
+
+50 000
+
+17,88
+
+79 000
+
+28,32
+
+51 000
+
+18,24
+
 80 000
+
+28,68
+
+52 000
+
+18,60
+
+81 000
+
+29,04
+
+53 000
+
+18,96
+
+82 000
+
+29,40
+
+54 000
+
+19,32
+
+83 000
+
+29,76
+
+55 000
+
+19,68
+
+84 000
+
+30,12
+
+56 000
+
+20,04
+
 85 000
+
+30,48
+
+57 000
+
+20,40
+
+86 000
+
+30,84
+
+58 000
+
+20,76
+
+87 000
+
+31,20
+
+59 000
+
+21,12
+
+88 000
+
+31,56
+
+60 000
+
+21,48
+
+89 000
+
+31,92
+
+61 000
+
+21,84
+
 90 000
+
+32,28
+
+62 000
+
+22,20
+
+91 000
+
+32,64
+
+63 000
+
+22,56
+
+92 000
+
+33,00
+
+64 000
+
+22,92
+
+93 000
+
+33,36
+
+65 000
+
+23,28
+
+94 000
+
+33,72
+
+66 000
+
+23,64
+
 95 000
+
+34,08
+
+67 000
+
+24,00
+
+96 000
+
+34,44
+
+68 000
+
+24,36
+
+97 000
+
+34,80
+
+69 000
+
+24,72
+
+98 000
+
+35,16
+
+70 000
+
+25,08
+
+99 000
+
+35,52
+
+71 000
+
+25,44
+
 100 000
-105 000
-110 000
-115 000
-120 000
-125 000
-130 000
-135 000
-140 000
-145 000
-150 000
-155 000
-160 000
-165 000
-170 000
-175 000
-180 000
-185 000
-190 000
-195 000
-200 000
-205 000
-210 000
-215 000
-220 000
 
-29,8
-31,8
-33,8
-35,8
-37,8
-39,8
-41,8
-43,8
-45,8
-47,8
-50,0
-51,0
-52,0
-53,0
-54,0
-55,0
-56,0
-57,0
-58,0
-59,0
-60,0
-61,0
-62,0
-63,0
-64,0
-65,0
-66,0
-67,0
-68,0
-69,0
+35,88
 
-137.21
+72 000
 
+25,80
+
+101 000
+
+36,24
+
+73 000
+
+26,16
+
+102 000
+
+36,60
+
+74 000
+
+26,52
+
+103 000
+
+36,96
 9
 
+137.21
+
 Dépens en matière civile – T
 
 Sommes
+Fr.
 
-Augmentation %
+Augmentations
+%
+
+Sommes
+Fr.
+
+Augmentations
+%
+
+104 000
+
+37,32
+
+133 000
+
+47,76
+
+105 000
+
+37,68
+
+134 000
+
+48,12
+
+106 000
+
+38,04
+
+135 000
+
+48,48
+
+107 000
+
+38,40
+
+136 000
+
+48,84
+
+108 000
+
+38,76
+
+137 000
+
+49,20
+
+109 000
+
+39,12
+
+138 000
+
+49,56
+
+110 000
+
+39,48
+
+139 000
+
+49,92
+
+111 000
+
+39,84
+
+140 000
+
+50,00
+
+112 000
+
+40,20
+
+145 000
+
+50,89
+
+113 000
+
+40,56
+
+150 000
+
+51,78
+
+114 000
+
+40,92
+
+155 000
+
+52,67
+
+115 000
+
+41,28
+
+160 000
+
+53,56
+
+116 000
+
+41,64
+
+165 000
+
+54,45
+
+117 000
+
+42,00
+
+170 000
+
+55,34
+
+118 000
+
+42,36
+
+175 000
+
+56,23
+
+119 000
+
+42,72
+
+180 000
+
+57,12
+
+120 000
+
+43,08
+
+185 000
+
+58,01
+
+121 000
+
+43,44
+
+190 000
+
+58,90
+
+122 000
+
+43,80
+
+195 000
+
+59,79
+
+123 000
+
+44,16
+
+200 000
+
+60,68
+
+124 000
+
+44,52
+
+205 000
+
+61,57
+
+125 000
+
+44,88
+
+210 000
+
+62,46
+
+126 000
+
+45,24
+
+215 000
+
+63,35
+
+127 000
+
+45,60
+
+220 000
+
+64,24
+
+128 000
+
+45,96
 
 225 000
+
+65,13
+
+129 000
+
+46,32
+
 230 000
+
+66,02
+
+130 000
+
+46,68
+
 235 000
+
+66,91
+
+131 000
+
+47,04
+
 240 000
+
+67,80
+
+132 000
+
+47,40
+
 245 000
-250 000
-255 000
-260 000
-265 000
-270 000
-275 000
-280 000
-285 000
-290 000
-295 000
-300 000
-305 000
-310 000
-315 000
-320 000
-325 000
-330 000
-335 000
-340 000
-345 000
-350 000
-355 000
-360 000
-365 000
-370 000
 
-70,0
-71,0
-72,0
-73,0
-74,0
-75,0
-76,0
-77,0
-78,0
-79,0
-80,0
-81,0
-82,0
-83,0
-84,0
-85,0
-86,0
-87,0
-88,0
-89,0
-90,0
-91,0
-92,0
-93,0
-94,0
-95,0
-96,0
-97,0
-98,0
-99,0
-
-137.21
-
+68,69
 10
 
+137.21
+
 Dépens en matière civile – T
 
 Sommes
+Fr.
 
-Augmentation %
+Augmentations
+%
+
+Sommes
+Fr.
+
+Augmentations
+%
+
+250 000
+
+69,58
+
+395 000
+
+95,39
+
+255 000
+
+70,47
+
+400 000
+
+96,28
+
+260 000
+
+71,36
+
+405 000
+
+97,17
+
+265 000
+
+72,25
+
+410 000
+
+98,06
+
+270 000
+
+73,14
+
+415 000
+
+98,95
+
+275 000
+
+74,03
+
+420 000
+
+99,84
+
+280 000
+
+74,92
+
+425 000
+
+100,73
+
+285 000
+
+75,81
+
+430 000
+
+101,62
+
+290 000
+
+76,70
+
+435 000
+
+102,51
+
+295 000
+
+77,59
+
+440 000
+
+103,40
+
+300 000
+
+78,48
+
+445 000
+
+104,29
+
+305 000
+
+79,37
+
+450 000
+
+105,18
+
+310 000
+
+80,26
+
+455 000
+
+106,07
+
+315 000
+
+81,15
+
+460 000
+
+106,96
+
+320 000
+
+82,04
+
+465 000
+
+107,85
+
+325 000
+
+82,93
+
+470 000
+
+108,74
+
+330 000
+
+83,82
+
+475 000
+
+109,63
+
+335 000
+
+84,71
+
+480 000
+
+110,52
+
+340 000
+
+85,60
+
+485 000
+
+111,41
+
+345 000
+
+86,49
+
+490 000
+
+112,30
+
+350 000
+
+87,38
+
+495 000
+
+113,19
+
+355 000
+
+88,27
+
+500 000
+
+114,08
+
+360 000
+
+89,16
+
+505 000
+
+114,97
+
+365 000
+
+90,05
+
+510 000
+
+115,86
+
+370 000
+
+90,94
+
+515 000
+
+116,75
 
 375 000
-380 000
-385 000
-390 000
-395 000
-400 000
-405 000
-410 000
-415 000
-420 000
-425 000
-430 000
-435 000
-440 000
-445 000
-450 000
-455 000
-460 000
-465 000
-470 000
-475 000
-480 000
-485 000
-490 000
-495 000
-500 000
-505 000
-510 000
-515 000
+
+91,83
+
 520 000
 
-100,0
-101,0
-102,0
-103,0
-104,0
-105,0
-106,0
-107,0
-108,0
-109,0
-110,0
-111,0
-112,0
-113,0
-114,0
-115,0
-116,0
-117,0
-118,0
-119,0
-120,0
-121,0
-122,0
-123,0
-124,0
-125,0
-126,0
-127,0
-128,0
-129,0
+117,64
 
-137.21
+380 000
 
-11
-
-Dépens en matière civile – T
-
-Sommes
-
-Augmentation %
+92,72
 
 525 000
-530 000
-535 000
-540 000
-545 000
-550 000
-555 000
-560 000
-565 000
-570 000
-575 000
-580 000
-585 000
-590 000
-595 000
-600 000
-700 000
-800 000
-900 000
-1 000 000
-1 100 000
-1 200 000
-1 300 000
-1 400 000
-1 500 000
-1 600 000
-1 700 000
-1 800 000
-1 900 000
-2 000 000
 
-130,0
-131,0
-132,0
-133,0
-134,0
-135,0
-136,0
-137,0
-138,0
-139,0
-140,0
-141,0
-142,0
-143,0
-144,0
-150,0
-154,0
-158,0
-162,0
-166,0
-170,0
-174,0
-178,0
-182,0
-186,0
-190,0
-194,0
-198,0
-202,0
-206,0
+118,53
+
+385 000
+
+93,61
+
+530 000
+
+119,42
+
+390 000
+
+94,50
+
+535 000
+
+120,31
+11
 
 137.21
-
-12
 
 Dépens en matière civile – T
 
 Sommes
+Fr.
 
-Augmentation %
+Augmentations
+%
+
+Sommes
+Fr.
+
+Augmentations
+%
+
+540 000
+
+121,20
+
+685 000
+
+147,01
+
+545 000
+
+122,09
+
+690 000
+
+147,90
+
+550 000
+
+122,98
+
+695 000
+
+148,79
+
+555 000
+
+123,87
+
+700 000
+
+150,00
+
+560 000
+
+124,76
+
+800 000
+
+154,35
+
+565 000
+
+125,65
+
+900 000
+
+158,70
+
+570 000
+
+126,54
+
+1 000 000
+
+163,05
+
+575 000
+
+127,43
+
+1 100 000
+
+167,40
+
+580 000
+
+128,32
+
+1 200 000
+
+171,75
+
+585 000
+
+129,21
+
+1 300 000
+
+176,10
+
+590 000
+
+130,10
+
+1 400 000
+
+180,45
+
+595 000
+
+130,99
+
+1 500 000
+
+184,80
+
+600 000
+
+131,88
+
+1 600 000
+
+189,15
+
+605 000
+
+132,77
+
+1 700 000
+
+193,50
+
+610 000
+
+133,66
+
+1 800 000
+
+197,85
+
+615 000
+
+134,55
+
+1 900 000
+
+202,20
+
+620 000
+
+135,44
+
+2 000 000
+
+206,55
+
+625 000
+
+136,33
 
 2 100 000
-2 200 000
-2 300 000
-2 400 000
-2 500 000
-3 000 000
-3 500 000
-4 000 000
-4 500 000
-5 000 000
-5 500 000
-6 000 000
-6 500 000
-7 000 000
-7 500 000
-8 000 000
-8 500 000
-9 000 000
-9 500 000
-10 000 000
-10 500 000
-11 000 000
-11 500 000
-12 000 000
-12 500 000
-13 000 000
-13 500 000
-14 000 000
-14 500 000
-15 000 000
 
-210,0
-214,0
-218,0
-222,0
-250,0
-254,0
-258,0
-262,0
-266,0
-270,0
-274,0
-278,0
-282,0
-286,0
-290,0
-294,0
-298,0
-302,0
-306,0
-310,0
-314,0
-318,0
-322,0
-326,0
-330,0
-334,0
-338,0
-342,0
-346,0
-350,0
+210,90
+
+630 000
+
+137,22
+
+2 200 000
+
+215,25
+
+635 000
+
+138,11
+
+2 300 000
+
+219,60
+
+640 000
+
+139,00
+
+2 400 000
+
+223,95
+
+645 000
+
+139,89
+
+2 500 000
+
+228,30
+
+650 000
+
+140,78
+
+2 600 000
+
+232,65
+
+655 000
+
+141,67
+
+2 700 000
+
+237,00
+
+660 000
+
+142,56
+
+2 800 000
+
+241,35
+
+665 000
+
+143,45
+
+2 900 000
+
+245,70
+
+670 000
+
+144,34
+
+3 000 000
+
+250,00
+
+675 000
+
+145,23
+
+3 500 000
+
+253,57
+
+680 000
+
+146,12
+
+4 000 000
+
+257,14
+12
 
 137.21
+
+Dépens en matière civile – T
+
+Sommes
+Fr.
+
+Augmentations
+%
+
+Sommes
+Fr.
+
+Augmentations
+%
+
+4 500 000
+
+260,71
+
+11 000 000
+
+307,12
+
+5 000 000
+
+264,28
+
+11 500 000
+
+310,69
+
+5 500 000
+
+267,85
+
+12 000 000
+
+314,26
+
+6 000 000
+
+271,42
+
+12 500 000
+
+317,83
+
+6 500 000
+
+274,99
+
+13 000 000
+
+321,40
+
+7 000 000
+
+278,56
+
+13 500 000
+
+324,97
+
+7 500 000
+
+282,13
+
+14 000 000
+
+328,54
+
+8 000 000
+
+285,70
+
+14 500 000
+
+332,11
+
+8 500 000
+
+289,27
+
+15 000 000
+
+335,68
+
+9 000 000
+
+292,84
+
+15 500 000
+
+339,25
+
+9 500 000
+
+296,41
+
+16 000 000
+
+342,82
+
+10 000 000
+
+299,98
+
+16 500 000
+
+346,39
+
+10 500 000
+
+303,55
+
+17 000 000
+
+350,00
 
 13
