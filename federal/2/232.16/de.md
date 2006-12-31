@@ -4,8 +4,8 @@ sr: "232.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/862_862_862"
 title: "Bundesgesetz vom 20. März 1975 über den Schutz von Pflanzenzüchtungen (Sortenschutzgesetz)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20010101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 232.16
 
 (Sortenschutzgesetz)
-vom 20. März 1975 (Stand am 3. Oktober 2000)
+vom 20. März 1975 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung1,2
@@ -31,13 +31,10 @@ Sachlicher Geltungsbereich
 1 Züchtungen neuer Pflanzensorten (Sorten) werden nach dem Internationalen Über-
 
 einkommen vom 2. Dezember 19614 zum Schutz von Pflanzenzüchtungen (Übereinkommen) sowie diesem Gesetz und dessen Ausführungsvorschriften geschützt.
-2 Als Sorten gelten Zuchtsorten, Klone, Linien, Stämme und Hybriden ohne Rück-
-
-sicht darauf, ob das Ausgangsmaterial, aus dem sie entstanden sind, künstlichen oder
+2 Als Sorten gelten Zuchtsorten, Klone, Linien, Stämme und Hybriden ohne Rücksicht darauf, ob das Ausgangsmaterial, aus dem sie entstanden sind, künstlichen oder
 natürlichen Ursprungs ist.
-3 Die geschützte neue Sorte ist
+3 Die geschützte neue Sorte ist bestimmt durch die amtliche Sortenbeschreibung
 
-bestimmt durch die amtliche Sortenbeschreibung
 sowie ihren Anbau in der Vergleichssammlung der Prüfungsstelle.
 Art. 2
 
@@ -57,11 +54,11 @@ wenn dieser die Sorten gleicher Art schützt oder wenn die Sorte zu einer in
 
 AS 1977 862
 1
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 122 und 123 der BV
-vom 18. April 1999 (SR 101).
+[BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 122 und 123 der BV vom
+18. April 1999 (SR 101).
 2
-Fassung gemäss Anhang Ziff. 12 des Gerichtsstandsgesetzes vom 24. März 2000, in
-Kraft seit 1. Jan. 2001 (SR 272).
+Fassung gemäss Anhang Ziff. 12 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
+seit 1. Jan. 2001 (SR 272).
 3
 BBl 1974 I 1469
 4
@@ -84,9 +81,10 @@ Art. 3
 Inlandsvertreter
 
 Wer in der Schweiz weder Wohnsitz noch Sitz hat, kann an einem in diesem Gesetz
-geregelten Verfahren nur teilnehmen und Rechte aus diesem Gesetz nur geltend machen, wenn er einen Vertreter in der Schweiz bestellt hat. Dieser ist im Verfahren
-vor dem Büro für Sortenschutz (Art. 23) und in Rechtsstreitigkeiten, die den Sortenschutz betreffen, zur Vertretung befugt. Vorbehalten bleiben die Bestimmungen
-über die berufsmässige Prozessvertretung.
+geregelten Verfahren nur teilnehmen und Rechte aus diesem Gesetz nur geltend
+machen, wenn er einen Vertreter in der Schweiz bestellt hat. Dieser ist im Verfahren
+vor dem Büro für Sortenschutz (Art. 23) und in Rechtsstreitigkeiten, die den Sortenschutz betreffen, zur Vertretung befugt. Vorbehalten bleiben die Bestimmungen über
+die berufsmässige Prozessvertretung.
 Art. 4
 
 Vorbehalt von Staatsverträgen
@@ -107,17 +105,11 @@ Bundesrat in das Artenverzeichnis aufgenommen hat.
 2 Eine Sorte ist neu, wenn sie sich durch ein oder mehrere wichtige Merkmale von
 
 jeder andern vorhandenen Sorte deutlich unterscheidet, die im Zeitpunkt der Anmeldung zum Sortenschutz (Anmeldung) allgemein bekannt ist.
-3 Eine allgemein bekannte Sorte gilt als neu, sofern sie nicht im Zeitpunkt der An-
+3 Eine allgemein bekannte Sorte gilt als neu, sofern sie nicht im Zeitpunkt der
 
-meldung mit Zustimmung des Züchters oder seines Rechtsnachfolgers bereits in der
-Schweiz oder seit mehr als vier Jahren im Ausland angeboten oder gewerbsmässig
-vertrieben worden ist. Der Bundesrat kann diese Dauer für einzelne Arten oder Gattungen auf höchstens sechs Jahre verlängern.6
-Art. 6
-
-Sortenbezeichnung
-
-1 Die Sorte ist mit einer Sortenbezeichnung zu versehen.
-2 Die Sortenbezeichnung darf nicht
+Anmeldung mit Zustimmung des Züchters oder seines Rechtsnachfolgers bereits in
+der Schweiz oder seit mehr als vier Jahren im Ausland angeboten oder gewerbsmässig vertrieben worden ist. Der Bundesrat kann diese Dauer für einzelne Arten
+oder Gattungen auf höchstens sechs Jahre verlängern.6
 
 5
 6
@@ -126,12 +118,19 @@ Sortenbezeichnung
 
 Siehe auch Art. 4 Abs. 2 des 1972 und 1978 revidierten Übereinkommens
 (SR 0.232.162).
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 5. April 1983 (AS 1983
-269 270; BBl 1980 I 1365).
+Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 5. April 1983
+(AS 1983 269 270; BBl 1980 I 1365).
 
 Sortenschutzgesetz
 
+Art. 6
+
 232.16
+
+Sortenbezeichnung
+
+1 Die Sorte ist mit einer Sortenbezeichnung zu versehen.
+2 Die Sortenbezeichnung darf nicht
 
 a.
 
@@ -171,11 +170,9 @@ Art. 8
 
 Benützung der Sortenbezeichnung
 
-1 Wer Vermehrungsmaterial einer geschützten Sorte anbietet
+1 Wer Vermehrungsmaterial einer geschützten Sorte anbietet oder gewerbsmässig
 
-oder gewerbsmässig
 vertreibt, muss die Sortenbezeichnung benützen, selbst wenn der Sortenschutz abgelaufen ist.
-
 2 Rechte Dritter bleiben vorbehalten.
 
 3. Abschnitt: Recht auf Sortenschutz
@@ -190,23 +187,23 @@ Die Artikel 332 des Obligationenrechts7 und 16 des Bundesgesetzes vom 30. Juni
 2 Haben mehrere die Sorte gemeinsam gezüchtet, steht ihnen das Recht gemeinsam
 
 zu.
-3 Haben mehrere die Sorte unabhängig voneinander gezüchtet, so steht das Recht
-
-demjenigen zu, der sich auf die frühere Anmeldung oder die Priorität berufen kann.
-
 7
 8
 
 SR 220
-SR 172.221.10
+SR 172.221.10. Diese Bestimmung ist aufgehoben, siehe heute das Bundespersonalgesetz
+vom 24. März 2000 (SR 172.220.1).
 
 3
 
 232.16
 
-Art. 10
-
 Gewerblicher Rechtsschutz
+
+3 Haben mehrere die Sorte unabhängig voneinander gezüchtet, so steht das Recht
+
+demjenigen zu, der sich auf die frühere Anmeldung oder die Priorität berufen kann.
+Art. 10
 
 Stellung des Sortenschutzbewerbers
 
@@ -218,9 +215,12 @@ Priorität
 
 1 Meldet jemand eine Sorte innerhalb von zwölf Monaten an, seitdem er oder sein
 
-Rechtsvorgänger sie erstmals in einem andern Verbandsstaat vorschriftsgemäss angemeldet hat, so geniesst er die Priorität der ersten Anmeldung. In diesem Fall können der Anmeldung keine Tatsachen entgegengehalten werden, die seit der ersten
-Anmeldung eingetreten sind.
+Rechtsvorgänger sie erstmals in einem andern Verbandsstaat vorschriftsgemäss
+angemeldet hat, so geniesst er die Priorität der ersten Anmeldung. In diesem Fall
+können der Anmeldung keine Tatsachen entgegengehalten werden, die seit der
+ersten Anmeldung eingetreten sind.
 2 Die Priorität muss bei der Anmeldung der Sorte geltend gemacht werden. Dem
+
 Büro für Sortenschutz sind innert drei Monaten beglaubigte Abschriften der Unterlagen, aus denen die erste Anmeldung besteht, vorzulegen. Andernfalls ist der Prioritätsanspruch verwirkt.
 
 4. Abschnitt: Wirkungen des Sortenschutzes
@@ -230,7 +230,8 @@ Allgemeines
 
 1 Der Sortenschutz bewirkt, dass niemand ohne Zustimmung des Sortenschutzinha-
 
-bers Vermehrungsmaterial der geschützten Sorte zum gewerbsmässigen Vertrieb erzeugen, anbieten oder gewerbsmässig vertreiben darf.
+bers Vermehrungsmaterial der geschützten Sorte zum gewerbsmässigen Vertrieb
+erzeugen, anbieten oder gewerbsmässig vertreiben darf.
 2 Als Vermehrungsmaterial für die Erzeugung von Pflanzen gelten:
 
 a.
@@ -253,17 +254,20 @@ Zierpflanzen
 
 1 Niemand darf ohne Zustimmung des Schutzinhabers mit Pflanzen und Pflanzentei-
 
-len, die üblicherweise nicht zu Vermehrungszwecken vertrieben werden, durch vegetative Vermehrung gewerbsmässig Zierpflanzen oder Schnittblumen erzeugen.
-2 Der Bundesrat kann diesen Schutz für einzelne Zierpflanzenarten bis auf das ge-
-
-werbsmässig vertriebene Erzeugnis ausdehnen, wenn die Interessen der Schutzinhaber es erfordern. In diesem Fall gilt der erweiterte Schutz nur für schweizerische
-Schutzinhaber und für Angehörige von Staaten, die ein gleiches Recht gewähren.
+len, die üblicherweise nicht zu Vermehrungszwecken vertrieben werden, durch
+vegetative Vermehrung gewerbsmässig Zierpflanzen oder Schnittblumen erzeugen.
 
 4
 
 Sortenschutzgesetz
 
 232.16
+
+2 Der
+
+Bundesrat kann diesen Schutz für einzelne Zierpflanzenarten bis auf das
+gewerbsmässig vertriebene Erzeugnis ausdehnen, wenn die Interessen der Schutzinhaber es erfordern. In diesem Fall gilt der erweiterte Schutz nur für schweizerische
+Schutzinhaber und für Angehörige von Staaten, die ein gleiches Recht gewähren.
 
 5. Abschnitt: Änderungen im Bestand des Sortenschutzes
 Art. 14
@@ -281,7 +285,8 @@ Vorzeitiges Erlöschen
 
 a.
 
-wenn der Inhaber dem Büro für Sortenschutz schriftlich seinen Verzicht erklärt;
+wenn der Inhaber dem Büro für Sortenschutz schriftlich seinen Verzicht
+erklärt;
 
 b.
 
@@ -299,11 +304,10 @@ Nichtigerklärung
 stellt, dass die Sorte nicht neu oder bereits aufgrund einer früheren oder prioritären
 Anmeldung geschützt ist.
 2 Klageberechtigt ist jeder, der ein Interesse an der Nichtigerklärung nachweist.
-3 Wurde der Sortenschutz in der Schweiz in Anerkennung der Priorität einer auslän-
+3 Wurde der Sortenschutz in der Schweiz in Anerkennung der Priorität einer aus-
 
-dischen Anmeldung erteilt, im Ausland aber nicht erlangt, so hat der Schutzinhaber
-die Gründe dafür zu erklären und zu belegen. Weigert er sich, so würdigt der Richter
-dies nach freiem Ermessen.
+ländischen Anmeldung erteilt, im Ausland aber nicht erlangt, so hat der Schutzinhaber die Gründe dafür zu erklären und zu belegen. Weigert er sich, so würdigt der
+Richter dies nach freiem Ermessen.
 Art. 17
 
 Aufhebung
@@ -312,9 +316,7 @@ Aufhebung
 
 a.
 
-wenn der Schutzinhaber kein Material liefern kann zur Vermehrung der
-Sorte mit den bei der Schutzerteilung festgelegten morphologischen oder
-physiologischen Merkmalen;
+wenn der Schutzinhaber kein Material liefern kann zur Vermehrung der Sorte mit den bei der Schutzerteilung festgelegten morphologischen oder physiologischen Merkmalen;
 
 b.
 
@@ -323,15 +325,15 @@ Mahnung das Vermehrungsmaterial, die Unterlagen und die Auskünfte, die
 zur Überwachung notwendig sind, nicht beibringt oder die Nachprüfung der
 zur Erhaltung der Sorte getroffenen Massnahmen nicht gestattet.
 
-2 Die Aufhebung des Sortenschutzes wird mit der Eintragung im Sortenschutzregi-
-
-ster wirksam.
-
 5
 
 232.16
 
 Gewerblicher Rechtsschutz
+
+2 Die Aufhebung des Sortenschutzes wird mit der Eintragung im Sortenschutzregi-
+
+ster wirksam.
 
 6. Abschnitt: Änderung im Recht auf Sortenschutz und im Recht
 am Sortenschutz
@@ -367,13 +369,13 @@ Enteignung
 ganz oder teilweise enteignen.
 2 Der Enteignete hat Anspruch auf volle Entschädigung. Diese wird im Streitfall
 
-vom Bundesgericht festgesetzt. Der II. Abschnitt des Enteignungsgesetzes9 gilt
-sinngemäss.
+vom Bundesgericht festgesetzt. Der II. Abschnitt des Bundesgesetzes vom 20. Juni
+19309 über die Enteignung gilt sinngemäss.
 
 7. Abschnitt: Lizenzen
 Art. 21
 
-Lizenzerteilung im allgemeinen
+Lizenzerteilung im Allgemeinen
 
 1 Der Schutzinhaber kann einen andern zur Nutzung der geschützten Sorte ermächti-
 
@@ -383,14 +385,7 @@ nur mit Zustimmung aller Beteiligten erteilt werden.
 
 genstehende Lizenzen nur wirksam, wenn sie im Sortenschutzregister eingetragen
 sind.
-Art. 22
 
-Zwangslizenz
-
-1 Jeder, dessen Lizenzgesuch vom Schutzinhaber ohne zureichende Gründe abge-
-
-lehnt wird, kann beim Richter auf Erteilung einer Lizenz klagen. Eine Zwangslizenz
-darf nur erteilt werden, wenn sie im öffentlichen Interesse geboten ist.
 9
 
 6
@@ -399,14 +394,23 @@ SR 711
 
 Sortenschutzgesetz
 
+Art. 22
+
 232.16
 
+Zwangslizenz
+
+1 Jeder, dessen Lizenzgesuch vom Schutzinhaber ohne zureichende Gründe abge-
+
+lehnt wird, kann beim Richter auf Erteilung einer Lizenz klagen. Eine Zwangslizenz
+darf nur erteilt werden, wenn sie im öffentlichen Interesse geboten ist.
 2 Der Richter setzt Umfang und Dauer der Lizenz sowie die dafür zu leistende Ent-
 
 schädigung fest. Die Zwangslizenz darf nicht ausschliesslich sein und ist nicht übertragbar.
 3 Erscheint die Klage als begründet, so kann der Richter nach Anhören des Beklag-
 
-ten die Lizenz unter Vorbehalt des Endurteils einräumen, wenn der Kläger dies beantragt und dem Beklagten angemessene Sicherheit leistet.
+ten die Lizenz unter Vorbehalt des Endurteils einräumen, wenn der Kläger dies
+beantragt und dem Beklagten angemessene Sicherheit leistet.
 
 2. Kapitel: Organisation und Verfahren
 1. Abschnitt: Organisation und Zuständigkeiten
@@ -430,21 +434,16 @@ mit der Prüfung. Vorbehalten bleiben internationale Vereinbarungen nach Artikel
 Absatz 2 des Übereinkommens10.
 2 Die Prüfungsstelle kann mit Zustimmung des Büros für Sortenschutz sachkundige
 
-Dritte zur Mitwirkung beiziehen und die Ergebnisse ausländischer Prüfungen berücksichtigen.
-Art. 2511 Beschwerdeinstanz
-1 Gegen Verfügungen des Büros für Sortenschutz ist die Beschwerde an die Rekurs-
-
-kommission für geistiges Eigentum zulässig.
-2 Über die Schutzfähigkeit einer Sorte nach Artikel 5 entscheidet die Rekurskom-
-
-mission endgültig.
+Dritte zur Mitwirkung beiziehen und die Ergebnisse ausländischer Prüfungen
+berücksichtigen.
+Art. 2511
 
 10
 11
 
 Siehe auch Art. 29 des 1972 und 1978 revidierten Übereinkommens (SR 0.232.162).
-Fassung gemäss Anhang Ziff. 11 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS
-1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+Aufgehoben durch Anhang Ziff. 24 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 7
 
@@ -478,9 +477,9 @@ Art. 28
 
 Bekanntmachung der Anmeldung
 
-1 Die ordnungsgemäss eingereichte Anmeldung wird vom Büro für Sortenschutz öf-
+1 Die ordnungsgemäss eingereichte Anmeldung wird vom Büro für Sortenschutz
 
-fentlich bekannt gemacht. Es sind mindestens zu veröffentlichen:
+öffentlich bekannt gemacht. Es sind mindestens zu veröffentlichen:
 a.
 
 Datum der Anmeldung;
@@ -507,10 +506,10 @@ f.
 
 gegebenenfalls Prioritätsland und -datum.
 
-2 Wird eine Anmeldung nach ihrer Bekanntmachung zurückgezogen oder zurückge-
+2 Wird eine Anmeldung nach ihrer Bekanntmachung zurückgezogen oder zurück-
 
-wiesen oder der bekanntgemachte Inhalt einer Anmeldung nachträglich geändert, so
-ist dies ebenfalls zu veröffentlichen.
+gewiesen oder der bekannt gemachte Inhalt einer Anmeldung nachträglich geändert,
+so ist dies ebenfalls zu veröffentlichen.
 Art. 29
 
 Einwendungen
@@ -523,9 +522,9 @@ sind schriftlich einzureichen und zu begründen. Als Beweismittel angerufene Urk
 
 sei nicht schutzfähig nach Artikel 5 oder die Sortenbezeichnung sei nach Artikel 6
 unzulässig.
-3 Der Schutzbewerber kann zu den Einwendungen Stellung nehmen. Er soll erklä-
+3 Der Schutzbewerber kann zu den Einwendungen Stellung nehmen. Er soll erklären,
 
-ren, ob er die Anmeldung aufrechterhält, ändert oder zurückzieht.
+ob er die Anmeldung aufrechterhält, ändert oder zurückzieht.
 8
 
 Sortenschutzgesetz
@@ -568,9 +567,9 @@ Art. 32
 
 Inhalt des Sortenschutzregisters
 
-1 Das Büro für Sortenschutz führt das Register, worin der Schutz mit den erforderli-
+1 Das Büro für Sortenschutz führt das Register, worin der Schutz mit den erforder-
 
-chen Angaben eingetragen wird, insbesondere:
+lichen Angaben eingetragen wird, insbesondere:
 a.
 
 die Sortenbezeichnung;
@@ -655,12 +654,13 @@ c.
 
 Jahresgebühren während der Dauer des Schutzes.
 
-2 Die Gebühren sind im voraus zu bezahlen und so anzusetzen, dass sie die Aufwen-
+2 Die Gebühren sind im Voraus zu bezahlen und so anzusetzen, dass sie die Aufwen-
 
 dungen decken.
-3 Der Bundesrat stellt Vorschriften auf über Höhe und Fälligkeit der Gebühren so-
+3 Der Bundesrat stellt Vorschriften auf über Höhe und Fälligkeit der Gebühren sowie
 
-wie über die Zahlungsfristen. Er kann weitere Verrichtungen der mit dem Sortenschutz beauftragten Stellen gebührenpflichtig erklären.
+über die Zahlungsfristen. Er kann weitere Verrichtungen der mit dem Sortenschutz
+beauftragten Stellen gebührenpflichtig erklären.
 
 10
 
@@ -674,10 +674,10 @@ Art. 37
 
 Unterlassungs-, Beseitigungs- und Schadenersatzklage
 
-1 Wer in seinem Recht aus dem Sortenschutz oder in seinem Recht an der Sortenbe-
+1 Wer in seinem Recht aus dem Sortenschutz oder in seinem Recht an der Sorten-
 
-zeichnung bedroht oder verletzt ist, kann auf Unterlassung oder auf Beseitigung des
-rechtswidrigen Zustandes klagen.
+bezeichnung bedroht oder verletzt ist, kann auf Unterlassung oder auf Beseitigung
+des rechtswidrigen Zustandes klagen.
 2 Der Verletzte hat ausserdem bei Verschulden Anspruch auf Schadenersatz; diesen
 
 braucht das Klagebegehren nicht ziffernmässig zu nennen.
@@ -737,9 +737,9 @@ Voraussetzungen
 1 Auf Antrag eines Klageberechtigen können vorsorgliche Massnahmen, insbeson-
 
 dere zur Sicherung des Beweises oder des bestehenden Zustandes oder zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen verfügt werden.
-2 Der Gesuchsteller hat glaubhaft zu machen, dass die Gegenpartei gegen dieses Ge-
+2 Der Gesuchsteller hat glaubhaft zu machen, dass die Gegenpartei gegen dieses
 
-setz verstösst oder zu verstossen beabsichtigt, und dass ihm daraus ein nicht leicht
+Gesetz verstösst oder zu verstossen beabsichtigt, und dass ihm daraus ein nicht leicht
 wieder gutzumachender Nachteil droht, der nur durch eine vorsorgliche Massnahme
 abgewendet werden kann.
 3 Die Gegenpartei ist anzuhören; bei dringender Gefahr können schon vorher einst-
@@ -769,9 +769,9 @@ Haftung des Gesuchstellers
 1 Der durch vorsorgliche Massnahmen entstandene Schaden ist zu ersetzen, wenn
 
 der Anspruch, für den sie bewilligt wurden, nicht zu Recht bestand.
-2 Der Schadenersatzanspruch verjährt innert einem Jahr seit Wegfall der vorsorgli-
+2 Der Schadenersatzanspruch verjährt innert einem Jahr seit Wegfall der vorsorg-
 
-chen Massnahme.
+lichen Massnahme.
 3 Die Sicherheit ist freizugeben, wenn feststeht, dass keine Schadenersatzklage erho-
 
 ben wird; bei Ungewissheit kann der Richter auch ohne Antrag des Gesuchstellers
@@ -849,11 +849,12 @@ Art. 52
 
 Änderung bisherigen Rechts
 
-1. Das Bundesgesetz über Schuldbetreibung und Konkurs14 wird wie folgt geändert:
+1. Das Bundesgesetz vom 11. April 188914 über Schuldbetreibung und Konkurs wird
+wie folgt geändert:
 Art. 132 Abs. 2
 ...
-2. Das Bundesgesetz über die Organisation der Bundesrechtspflege15 wird wie folgt
-geändert:
+2. Das Bundesgesetz vom 16. Dezember 194315 über die Organisation
+der Bundesrechtspflege wird wie folgt geändert:
 Art. 100 Bst. n
 ...
 Art. 53
@@ -875,11 +876,38 @@ Art. 54
 Vollzug
 
 Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+14
+15
+
+14
+
+SR 281.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42,
+1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13,
+1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II,
+1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992
+288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
+Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
+Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
+Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
+2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
+2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
+AS 2006 1205 Art. 131 Abs. 1]
+
+Sortenschutzgesetz
+
 Art. 55
+
+232.16
 
 Fachausschuss für Sortenschutz
 
-Der Bundesrat ernennt einen Fachausschuss für Sortenschutz, in dem die interessierten Kreise angemessen vertreten sind. Der Fachausschuss hat die Aufgabe, die Behörden beim Vollzug des Gesetzes zu beraten und ihnen Vorschläge zu unterbreiten.
+Der Bundesrat ernennt einen Fachausschuss für Sortenschutz, in dem die interessierten Kreise angemessen vertreten sind. Der Fachausschuss hat die Aufgabe, die
+Behörden beim Vollzug des Gesetzes zu beraten und ihnen Vorschläge zu unterbreiten.
 Art. 56
 
 Referendum und Inkrafttreten
@@ -889,12 +917,14 @@ Referendum und Inkrafttreten
 
 Datum des Inkrafttretens: 1. Juni 197716
 
-14
-15
 16
 
-14
-
-SR 281.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 173.110. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 Abs. 2 des BRB vom 11. Mai 1977 (AS 1977 879)
+
+15
+
+232.16
+
+16
+
+Gewerblicher Rechtsschutz
