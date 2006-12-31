@@ -1,33 +1,17 @@
 ---
 jurisdiction: "TI"
 number: "832.100"
-title: "Legge concernente l’ istituzione dell’ azienda cantonale dei rifiuti"
+title: "Legge concernente l’istituzione dell’azienda cantonale dei rifiuti"
 lang: "it"
-version: "2004-05-21"
-source: "https://www.lexfind.ch/tolv/108089/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108092/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20408"
 format: "pdf"
 ---
 
 9.2.1.2
-IMPORTANTE
-La nuova
-Legge concernente l’ istituzione dell’ azienda cantonale dei rifiuti (LACR)
-del 24 marzo 2004
-e
-La vecchia
-Legge concernente l’ istituzione di un
-Ente per lo smaltimento dei rifiuti del Sottoceneri
-del 20 giugno 1988
-procedono parallelamente.
-Ad entrambi è stato attribuito il medesimo
-N. 9.2.1.2
-
-Centro di legislazione e di documentazione
-
-9.2.1.2
 Legge
-concernente l’ istituzione dell’ azienda cantonale dei rifiuti (LACR)
+concernente l’istituzione dell’azienda cantonale dei rifiuti (LACR)
 (del 24 marzo 2004)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -36,101 +20,102 @@ DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 5 febbraio 2002 n. 4998A del Consiglio di Stato;
 visto il rapporto di maggioranza 10 marzo 2004 n. 4998/4998A R1 della Commissione della
 legislazione,
-decreta:
+d e c r e t a :
 Capitolo I
 Generalità
 
 Ragione sociale, personalità giuridica, sede
 1
 Art. 1
-Sotto la denominazione «ACR» è istituita un’ azienda cantonale dei rifiuti, indipendente dall’
-amministrazione dello Stato, avente personalità giuridica propria di diritto pubblico.
+Sotto la denominazione «ACR» è istituita un’azienda cantonale dei riﬁuti, indipendente
+dall’amministrazione dello Stato, avente personalità giuridica propria di diritto pubblico.
 2
 La sede è stabilita dal Consiglio di Stato.
 Scopo e compiti
 1
 Art. 2
-L’ ACR provvede all’ organizzazione e all’ attuazione dello smaltimento dei rifiuti nel Cantone,
-garantendo la gestione delle necessarie strutture, con criteri di efficienza, di economicità e di
-salvaguardia dell’ ambiente.
+L’ACR provvede all’organizzazione e all’attuazione dello smaltimento dei riﬁuti nel Cantone,
+garantendo la gestione delle necessarie strutture, con criteri di eﬃcienza, di economicità e di salvaguardia
+dell’ambiente.
 2
 Essa ha in particolare i seguenti compiti:
-a)
-smaltire i rifiuti urbani non riciclabili e quelli ad essi assimilabili dell’ intero Cantone ed
-eventualmente - mediante convenzione - quelli non provenienti dal comprensorio cantonale;
+a) smaltire i riﬁuti urbani non riciclabili e quelli ad essi assimilabili dell’intero Cantone ed eventualmente mediante convenzione - quelli non provenienti dal comprensorio cantonale;
 b)
 costruire e/o gestire gli impianti necessari allo svolgimento di questo e di altri compiti ad essa
 assegnati, conformemente ai contratti di prestazione;
-c) assistere i Comuni nell’ ambito dello svolgimento dei compiti di loro competenza;
-d) dare, d’ intesa con il Dipartimento competente, la necessaria informazione e consulenza in materia
-di smaltimento dei rifiuti.
+c) assistere i Comuni nell’ambito dello svolgimento dei compiti di loro competenza;
+d) dare, d’intesa con il Dipartimento competente, la necessaria informazione e consulenza in materia di
+smaltimento dei rifiuti.
 Contratti di prestazione
 Art. 3
-I contratti di prestazione con l’ ACR sono stipulati dal Consiglio di Stato.
+I contratti di prestazione con l’ACR sono stipulati dal Consiglio di Stato.
 Patrimonio
 1
 Art. 4
-Il Patrimonio dell’ ACR è costituito dai beni di sua proprietà.
+Il Patrimonio dell’ACR è costituito dai beni di sua proprietà.
 2
 Lo Stato ne garantisce gli impegni.
 Esenzione fiscale
 Art. 5
-L’ ACR è esente da imposte cantonali e comunali.
+L’ACR è esente da imposte cantonali e comunali.
 Rapporti di lavoro
 Art. 6
-I rapporti di lavoro dell’ ACR con i propri dipendenti sono retti dal diritto privato.
+I rapporti di lavoro dell’ACR con i propri dipendenti sono retti dal diritto privato.
 Capitolo II
 Organizzazione
 Organi
 Art. 7
-Gli organi dell’ ACR sono:
+Gli organi dell’ACR sono:
 a) il Consiglio di amministrazione;
 b) la Direzione;
-c) l’ Ufficio di revisione.
+c) l’Ufficio di revisione.
 A. Il Consiglio di amministrazione
-
 Composizione
 1
 Art. 8
 Il Consiglio di amministrazione si compone di cinque membri.
 2
+
+2
+
 Il Consiglio di amministrazione elegge tra i suoi membri il presidente e il vicepresidente.
-Incompatibilità e collisione d’ interesse
+
+Incompatibilità e collisione d’interesse
 1
 Art. 9
-I dipendenti dell’ ACR non sono eleggibili nel Consiglio di amministrazione.
+I dipendenti dell’ACR non sono eleggibili nel Consiglio di amministrazione.
 2
-Un membro del Consiglio di amministrazione non può essere presente alle discussioni e al voto su
-oggetti che riguardano il suo interesse personale, quello dei suoi parenti, ai sensi della legge organica
-comunale del 10 marzo 1987, o quello di persone giuridiche di cui è proprietario, amministratore o
-dipendente.
+Un membro del Consiglio di amministrazione non può essere presente alle discussioni e al voto su oggetti
+che riguardano il suo interesse personale, quello dei suoi parenti, ai sensi della legge organica comunale
+del 10 marzo 1987, o quello di persone giuridiche di cui è proprietario, amministratore o dipendente.
 Nomina e durata
 1
 Art. 10
 I membri del Consiglio di amministrazione sono nominati dal Gran Consiglio su proposta del
 Consiglio di Stato per un periodo di quattro anni.
 2
-Il mandato scade entro sei mesi dal rinnovo dei poteri cantonali e può essere riconfermato al massimo
-due volte.
+Il mandato scade entro sei mesi dal rinnovo dei poteri cantonali e può essere riconfermato al massimo due
+volte.
 Competenze
 Art. 11
-Il Consiglio di amministrazione esercita l’ alta direzione dell’ ACR, gestisce l’ azienda e decide
-su qualunque oggetto che la legge o i regolamenti non demandano esplicitamente ad altra autorità o ad
-altri organi dell’ azienda.
+Il Consiglio di amministrazione esercita l’alta direzione dell’ACR, gestisce l’azienda e decide su
+qualunque oggetto che la legge o i regolamenti non demandano esplicitamente ad altra autorità o ad altri
+organi dell’azienda.
 Compiti generali
 1
 Art. 12
 Il Consiglio di amministrazione in particolare:
-a) decide la politica e la strategia dell’ ACR;
-b) provvede all’ esecuzione delle decisioni del Gran Consiglio e del Consiglio di Stato;
-c) stipula, riservata l’ approvazione del Consiglio di Stato giusta l’ art. 21 lett. d), le convenzioni per lo
-smaltimento fuori Cantone dei rifiuti solidi urbani provenienti dal suo comprensorio e quelle per lo
+a) decide la politica e la strategia dell’ACR;
+b) provvede all’esecuzione delle decisioni del Gran Consiglio e del Consiglio di Stato;
+c)
+stipula, riservata l’approvazione del Consiglio di Stato giusta l’art. 21 lett. d), le convenzioni per lo
+smaltimento fuori Cantone dei riﬁuti solidi urbani provenienti dal suo comprensorio e quelle per lo
 smaltimento nel Cantone dei rifiuti urbani non provenienti dal suo comprensorio;
-d) adotta i regolamenti relativi all’ organizzazione e alla gestione dell’ ACR;
+d) adotta i regolamenti relativi all’organizzazione e alla gestione dell’ACR;
 e) stabilisce le deleghe di competenza;
-f) rappresenta l’ ACR di fronte ai terzi, stabilendo i diritti di firma.
+f) rappresenta l’ACR di fronte ai terzi, stabilendo i diritti di firma.
 2
-Esso informa periodicamente i comuni sull’ attività dell’ ACR.
+Esso informa periodicamente i comuni sull’attività dell’ACR.
 Compiti amministrativi
 Art. 13
 Il Consiglio di amministrazione in particolare:
@@ -141,19 +126,18 @@ Compiti finanziari
 Art. 14
 Il Consiglio di amministrazione in particolare:
 a) stipula con il Consiglio di Stato i contratti di prestazione;
-b) propone al Consiglio di Stato, sulla base dei contratti di prestazione, l’ ammontare annuale delle
-tasse di smaltimento;
+b) propone al Consiglio di Stato, sulla base dei contratti di prestazione, l’ammontare annuale delle tasse di
+smaltimento;
 c) elabora la relazione annuale sulla gestione e la trasmette al Gran Consiglio entro il 1. marzo;
 d) contrae i prestiti necessari;
-e)
-decide circa l’ alienazione di beni patrimoniali, riservata, per gli immobili, l’ approvazione del
-Consiglio di Stato giusta l’ art. 21 lett. i).
+e) decide circa l’alienazione di beni patrimoniali, riservata, per gli immobili, l’approvazione del Consiglio di
+Stato giusta l’art. 21 lett. i).
 Convocazione e sedute
 1
 Art. 15
 Il Consiglio di amministrazione si riunisce, su convocazione del Presidente, ogni qualvolta gli
-affari lo richiedono o a seguito di una richiesta scritta e motivata di almeno due membri del Consiglio o
-del Direttore.
+aﬀari lo richiedono o a seguito di una richiesta scritta e motivata di almeno due membri del Consiglio o del
+Direttore.
 2
 Il Consiglio può validamente deliberare se sono presenti almeno tre membri.
 3
@@ -163,141 +147,139 @@ astenersi dal voto.
 In caso di parità decide il voto del Presidente o chi ne fa le veci.
 5
 Le deliberazioni del Consiglio sono consegnate in un verbale.
-
 Responsabilità
 Art. 16
-In deroga alla legge sulla responsabilità civile dello Stato gli art. 752 a 761 CO sono applicabili
-a titolo di diritto pubblico suppletivo.
+In deroga alla legge sulla responsabilità civile dello Stato gli art. 752 a 761 CO sono applicabili a
+titolo di diritto pubblico suppletivo.
 B. La Direzione
+
 Compiti
 Art. 17
-La Direzione gestisce le attività correnti dell’ ACR e assume le funzioni che gli vengono
-affidate dal Consiglio di amministrazione. Istruisce le pratiche di competenza del Consiglio di
-amministrazione formulando il suo preavviso ed esegue le decisioni dello stesso.
-C. L’ Ufficio di revisione
+La Direzione gestisce le attività correnti dell’ACR e assume le funzioni che gli vengono aﬃdate
+dal Consiglio di amministrazione. Istruisce le pratiche di competenza del Consiglio di amministrazione
+formulando il suo preavviso ed esegue le decisioni dello stesso.
+C. L’Ufficio di revisione
 Competenze
 1
 Art. 18
-L’ organo preposto alla revisione:
-a)
-verifica la conformità della contabilità del conto annuale e delle operazioni di gestione alle
-disposizioni vigenti in materia;
+L’organo preposto alla revisione:
+a) veriﬁca la conformità della contabilità del conto annuale e delle operazioni di gestione alle disposizioni
+vigenti in materia;
 b) presenta ogni anno il suo rapporto al Gran Consiglio.
 2
-Il Consiglio di Stato ha in ogni tempo il diritto di prendere visione dei libri contabili dell’ ACR.
+Il Consiglio di Stato ha in ogni tempo il diritto di prendere visione dei libri contabili dell’ACR.
 Capitolo III
 Autorità superiori
 Autorità
 Art. 19
-Le autorità superiori dell’ ACR sono:
+Le autorità superiori dell’ACR sono:
 a) il Gran Consiglio;
 b) il Consiglio di Stato.
 Competenze del Gran Consiglio
 Art. 20
 Il Gran Consiglio, su proposta del Consiglio di Stato:
-a) nomina i membri del Consiglio di amministrazione dell’ ACR;
-b) approva i conti e la relazione annuale sulla gestione dell’ ACR.
+a) nomina i membri del Consiglio di amministrazione dell’ACR;
+b) approva i conti e la relazione annuale sulla gestione dell’ACR.
 Competenze del Consiglio di Stato
 Art. 21
 Il Consiglio di Stato:
-a) stipula i contratti di prestazione con l’ ACR;
-b)
-vigila sulle attività dell’ ACR ed in particolare sulla conformità delle stesse con le esigenze di
-efficienza, di economicità e di salvaguardia dell’ ambiente;
-c) rappresenta l’ ACR di fronte al Gran Consiglio;
-d) approva le convenzioni di cui all’ art. 12 lett. c);
+a) stipula i contratti di prestazione con l’ACR;
+b) vigila sulle attività dell’ACR ed in particolare sulla conformità delle stesse con le esigenze di eﬃcienza,
+di economicità e di salvaguardia dell’ambiente;
+c) rappresenta l’ACR di fronte al Gran Consiglio;
+d) approva le convenzioni di cui all’art. 12 lett. c);
 e) propone al Gran Consiglio la nomina dei membri del Consiglio di amministrazione;
-f) designa l’ organo di revisione;
-g) fissa gli emolumenti e le indennità dei membri del Consiglio di amministrazione e dell’ organo di
+f) designa l’organo di revisione;
+g)
+ﬁssa gli emolumenti e le indennità dei membri del Consiglio di amministrazione e dell’organo di
 revisione;
 h) designa il Dipartimento preposto al controllo dei contratti di prestazione;
-i) approva l’ alienazione dei beni immobili di cui all’ art. 14 lett. e);
-l) fissa le tasse come all’ art. 24;
-m) accorda all’ ACR le necessarie fideiussioni.
+i) approva l’alienazione dei beni immobili di cui all’art. 14 lett. e);
+l) fissa le tasse come all’art. 24;
+m) accorda all’ACR le necessarie fideiussioni.
 Capitolo IV
 Finanziamento
 Principi
 Art. 22
-Il finanziamento dell’ ACR è assicurato da tutte le entrate d’ esercizio, in particolare dall’
-incasso delle tasse.
+Il ﬁnanziamento dell’ACR è assicurato da tutte le entrate d’esercizio, in particolare dall’incasso
+delle tasse.
 Tasse
 1
 Art. 23
-Le tasse di smaltimento sono fissate annualmente sulla base dei contratti di prestazione e
-della relativa attività e nel rispetto delle disposizioni legali. La tenuta della contabilità analitica è
-obbligatoria.
-
+Le tasse di smaltimento sono ﬁssate annualmente sulla base dei contratti di prestazione e della
+relativa attività e nel rispetto delle disposizioni legali. La tenuta della contabilità analitica è obbligatoria.
 2
-
-Il fabbisogno dell’ ACR, definito in base ai contratti di prestazione, è fisso.
-
+Il fabbisogno dell’ACR, definito in base ai contratti di prestazione, è fisso.
 Limite per le tasse in regime di monopolio
 1
 Art. 24
-La tassa di smaltimento per i rifiuti urbani e quelli assimilabili non riciclabili non può superare
+La tassa di smaltimento per i riﬁuti urbani e quelli assimilabili non riciclabili non può superare
 180.-- fr/t, IVA esclusa.
 2
-La tassa è fissata dal Consiglio di Stato al di sotto di questo limite su proposta del Consiglio di
-amministrazione dell’ ACR.
+La tassa è ﬁssata dal Consiglio di Stato al di sotto di questo limite su proposta del Consiglio di
+amministrazione dell’ACR.
 3
-Il Consiglio di Stato può fissare analoghi limiti anche ai privati che consegnano rifiuti artigianali e
-industriali comparabili per genere ai rifiuti urbani e agli altri rifiuti il cui smaltimento è affidato all’ ACR.
+Il Consiglio di Stato può ﬁssare analoghi limiti anche ai privati che consegnano riﬁuti artigianali e industriali
+comparabili per genere ai rifiuti urbani e agli altri rifiuti il cui smaltimento è affidato all’ACR.
+
 Capitolo V
 Disposizioni transitorie e finali
-Costituzione dell’ ACR - Scioglimento dei Consorzi
-e dell’ Ente smaltimento dei rifiuti del Sottoceneri
+Costituzione dell’ACR - Scioglimento
+dei Consorzi e dell’Ente smaltimento
+dei rifiuti del Sottoceneri
 1
 Art. 25
-La data di costituzione dell’ ACR e dello scioglimento del Consorzio distruzione rifiuti di
-Riazzino (CIR) e dell’ Ente per lo smaltimento dei rifiuti del Sottoceneri di Bioggio (ESR) è fissata dal
-Consiglio di Stato.
+La data di costituzione dell’ACR e dello scioglimento del Consorzio distruzione riﬁuti di Riazzino
+(CIR) e dell’Ente per lo smaltimento dei riﬁuti del Sottoceneri di Bioggio (ESR) è ﬁssata dal Consiglio di
+Stato.
 2
-Il Consorzio nettezza urbana Biasca e Valli (CNU) cesserà la propria attività relativa alla gestione dei
-rifiuti contemporaneamente al CIR e all’ ESR, ritenuto che, previo le necessarie modifiche statutarie,
-procederà alla limitazione dei propri scopi alla sola organizzazione del servizio di raccolta dei rifiuti.
+Il Consorzio nettezza urbana Biasca e Valli (CNU) cesserà la propria attività relativa alla gestione dei riﬁuti
+contemporaneamente al CIR e all’ESR, ritenuto che, previo le necessarie modiﬁche statutarie, procederà
+alla limitazione dei propri scopi alla sola organizzazione del servizio di raccolta dei rifiuti.
 3
-Per il resto, il Consiglio di Stato sottopone al Gran Consiglio per approvazione un decreto legislativo per
-la liquidazione e l’ eventuale trapasso di attivi e passivi degli esistenti Consorzi (CIR e CNU) e dell’ ESR
-all’ ACR.
+Per il resto, il Consiglio di Stato sottopone al Gran Consiglio per approvazione un decreto legislativo per la
+liquidazione e l’eventuale trapasso di attivi e passivi degli esistenti Consorzi (CIR e CNU) e dell’ESR
+all’ACR.
 Impegni dello Stato - Contratti degli enti
 1
 Art. 26
-L’ ACR subentra negli impegni assunti dallo Stato nell’ ambito dei lavori preparatori per la
-realizzazione del nuovo impianto cantonale di termo-distruzione dei rifiuti urbani non riciclabili e di quelli
-ad essi assimilabili.
+L’ACR subentra negli impegni assunti dallo Stato nell’ambito dei lavori preparatori per la
+realizzazione del nuovo impianto cantonale di termo-distruzione dei riﬁuti urbani non riciclabili e di quelli ad
+essi assimilabili.
 2
-Essa subentra pure, alla data fissata dal Consiglio di Stato, nei contratti sottoscritti da CIR, CNU ed
-ESR per lo smaltimento dei rifiuti solidi urbani fino all’ entrata in esercizio dell’ impianto di
-termodistruzione.
-Rapporti d’ impiego
+Essa subentra pure, alla data ﬁssata dal Consiglio di Stato, nei contratti sottoscritti da CIR, CNU ed ESR
+per lo smaltimento dei rifiuti solidi urbani fino all’entrata in esercizio dell’impianto di termodistruzione.
+Rapporti d’impiego
 Art. 27
-L’ ACR, entro i limiti imposti dal proprio regolamento e dalle necessità aziendali, s’ impegna ad
-assumere la continuazione dei rapporti d’ impiego con gli attuali dipendenti dei Consorzi e dell’ ESR.
+L’ACR, entro i limiti imposti dal proprio regolamento e dalle necessità aziendali, s’impegna ad
+assumere la continuazione dei rapporti d’impiego con gli attuali dipendenti dei Consorzi e dell’ESR.
 Sussidio speciale
 1
 Art. 28
-Il Consiglio di Stato entro 60 giorni dall’ entrata in vigore della presente legge - con la
-presentazione dei preventivi di spesa e i piani di finanziamento per la costruzione del nuovo impianto
-cantonale di termodistruzione dei rifiuti urbani non riciclabili e di quelli ad essi assimilabili - provvederà a
-richiedere un sussidio speciale per la costruzione del nuovo impianto cantonale di termodistruzione dei
-rifiuti urbani non riciclabili e di quelli ad essi assimilabili che verrà stanziato dal Gran Consiglio con
-decreto legislativo sottoposto a referendum facoltativo.
+Il Consiglio di Stato entro 60 giorni dall’entrata in vigore della presente legge - con la
+presentazione dei preventivi di spesa e i piani di ﬁnanziamento per la costruzione del nuovo impianto
+cantonale di termodistruzione dei riﬁuti urbani non riciclabili e di quelli ad essi assimilabili - provvederà a
+richiedere un sussidio speciale per la costruzione del nuovo impianto cantonale di termodistruzione dei rifiuti
+urbani non riciclabili e di quelli ad essi assimilabili che verrà stanziato dal Gran Consiglio con decreto
+legislativo sottoposto a referendum facoltativo.
 2
-L’ inizio dei lavori dell’ impianto potrà aver luogo solo dopo lo stanziamento del sussidio speciale di cui
-al cpv. 1.
+L’inizio dei lavori dell’impianto potrà aver luogo solo dopo lo stanziamento del sussidio speciale di cui al
+cpv. 1.
 Abrogazione di legge
-Art. 29
-La legge concernente l’ istituzione di un Ente per lo smaltimento dei rifiuti del Sottoceneri del
-20 giugno 1988 è abrogata a far tempo della decisione del Consiglio di Stato di cui all’ art. 25.
+Art. 291)
+La legge concernente l’istituzione di un Ente per lo smaltimento dei riﬁuti del Sottoceneri del 20
+giugno 1988 è abrogata a far tempo della decisione del Consiglio di Stato di cui all’art. 25.
 Entrata in vigore
 Art. 30
-Trascorsi i termini per l’ esercizio del diritto di referendum, la presente legge è pubblicata nel
-Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.1)
+Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.2)
 
 Pubblicata nel BU 2004, 219.
 
 Note:
-
 1)
+Abrogazione formale con eﬀetto 1° gennaio 2007 della L conc. l’istituzione di un Ente per lo
+smaltimento dei rifiuti del Sottoceneri del 20 giugno 1988 - BU 2007, 487.
+2)
 
-Entrata in vigore: 21 maggio 2004 – BU 2004, 219.
+Entrata in vigore: 21 maggio 2004 - BU 2004, 219.
