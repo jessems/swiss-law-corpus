@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/341/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "pdf"
 ---
@@ -585,9 +585,8 @@ Strafverfahren
 
 § 36
 1
-Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42,
-Art. 43 Abs. 1–3 und Art. 44 WaG) wird mit Busse bis zu Fr. 20'000.–
-oder mit Haft bestraft,
+Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42, Art.
+43 Abs. 1–3 und Art. 44 WaG) wird mit Busse bis Fr. 20'000.– bestraft, 2)
 a) wer im Wald vorsätzlich Bäume, andere Pflanzen oder Tierbehausungen beschädigt;
 b) wer ohne Bewilligung eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt;
 c) wer sonst wie vorsätzlich oder fahrlässig einer zwingenden Vorschrift dieses Gesetzes oder eines zugehörigen Ausführungserlasses
@@ -605,18 +604,23 @@ juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
 Die Verfolgungsverjährung beträgt fünf Jahre.
 6
 Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen
-Strafgesetzbuches 2) Anwendung.
+Strafgesetzbuches 3) Anwendung.
 § 37
 Die Verwaltungsstrafe wird allein oder zusammen mit Massnahmen des
 Verwaltungszwanges ausgesprochen.
 § 38
 Für Untersuchung und Beurteilung von Übertretungstatbeständen dieses
 Gesetzes sind die strafrichterlichen Behörden zuständig.
-2
-Der Gemeinderat kann Bussen bis zu Fr. 500.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetz1
+
+1
 
 1) SAR 271.100
-2) SR 311.0
+2) Fassung des Einleitungssatzes gemäss Ziffer I./19. der Übergangsverordnung
+
+über die Umsetzung der neuen Bundesgestzgebung im Strafrecht und
+Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 332).
+3) SR 311.0
 
 12
 
@@ -624,7 +628,8 @@ Waldgesetz
 
 931.100
 
-gebung 1). Kommt eine Busse von über Fr. 500.– oder eine Haftstrafe in
+2
+Der Gemeinderat kann Bussen bis zu Fr. 500.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung 1). Kommt eine Busse von über Fr. 500.– oder eine Haftstrafe in
 Frage, erstattet der Gemeinderat beim Bezirksamt Strafanzeige.
 3
 Kanton und Gemeinden haben im Strafverfahren die Rechte einer Partei
@@ -661,8 +666,6 @@ a) das Forstgesetz vom 29. Februar 1860 3);
 bisherigen Rechts
 b) das Gesetz über Beiträge an ausserordentliche Massnahmen bei
 Waldschäden vom 14. Januar 1986 4).
-2
-Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1) wird wie folgt geändert:
 1
 
 1) SAR 171.100; SAR 171.200
@@ -675,6 +678,10 @@ Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19
 931.100
 
 Waldgesetz
+
+Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1) wird wie folgt geändert:
+
+2
 
 Text im betreffenden Erlass eingefügt.
 3
