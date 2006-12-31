@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "917.400"
 title: "Ausführungsbestimmungen zur Verordnung über den Rebbau und die Einfuhr von Wein"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/40172/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7793"
 format: "pdf"
 ---
@@ -26,11 +26,11 @@ Diese Ausführungsbestimmungen regeln den Vollzug der Weinverordnung des Bundes 
 (Weinverordnung) 3 im Kanton Graubünden.
 Art.
 
-2
+2 4
 
 Zuständige Behörden
 
-Der Vollzug obliegt dem Departement des Innern und der Volkswirtschaft (Departement), soweit er nicht der Fachstelle
+Der Vollzug obliegt dem Departement für Volkswirtschaft und Soziales (Departement), soweit er nicht der Fachstelle
 Weinbau (Fachstelle) oder dem Kantonalen Labor und Lebensmittelkontrolle (Labor) übertragen wird.
 Art.
 
@@ -179,7 +179,7 @@ Zugelassene Rebsorten
 
 1 Zum Anbau zugelassen sind nur Rebsorten, die in der Verordnung des Bundesamtes für Landwirtschaft (Bundesamt)
 
-über das Rebsortenverzeichnis und über die Prüfung der Rebsorten vom 7. Dezember 1998 4 aufgeführt sind.
+über das Rebsortenverzeichnis und über die Prüfung der Rebsorten vom 7. Dezember 1998 5 aufgeführt sind.
 2 Für Anpflanzungen von Sorten, die nicht im Rebsortenverzeichnis figurieren, ist eine Vereinbarung mit der Fachstelle
 
 zu unterzeichnen.
@@ -230,7 +230,7 @@ Kennzeichnung
 
 Produktionsgebiete
 
-5 Folgende Gemeinden werden zu einheitlichen Produktionsgebieten zu-sammengefasst:
+6 Folgende Gemeinden werden zu einheitlichen Produktionsgebieten zu-sammengefasst:
 
 a)
 
@@ -255,7 +255,7 @@ Mischverhältnisse
 wird, muss mindestens 51 Prozent betragen.
 2
 
-6 Wein, der unter dem Namen einer Gemeinde der Bündner Herrschaft in Verkehr gebracht wird, darf höchstens 10
+7 Wein, der unter dem Namen einer Gemeinde der Bündner Herrschaft in Verkehr gebracht wird, darf höchstens 10
 
 Prozent Wein aus den Gemeinden des Churer Rheintals enthalten. Diese Bestimmung gilt erstmals für den Jahrgang
 2004.
@@ -415,7 +415,7 @@ Art.
 
 In-Kraft-Treten, Aufhebung bisherigen Rechts
 
-Diese Ausführungsbestimmungen treten am 1. Juli 2002 in Kraft und ersetzen diejenigen vom 24. August 1999 7 .
+Diese Ausführungsbestimmungen treten am 1. Juli 2002 in Kraft und ersetzen diejenigen vom 24. August 1999 8 .
 Endnoten
 
 1
@@ -432,16 +432,20 @@ SR 916.140
 
 4
 
-SR 916.143.5
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4304; am 1. Januar 2007 in Kraft getreten
 
 5
 
-Fassung gemäss RB vom 2. November 2004; tritt rückwirkend auf den 1. Oktober 2004 in Kraft
+SR 916.143.5
 
 6
 
-Einfügung gemäss RB vom 2. November 2004; tritt rückwirkend auf den 1. Oktober 2004 in Kraft
+Fassung gemäss RB vom 2. November 2004; tritt rückwirkend auf den 1. Oktober 2004 in Kraft
 
 7
+
+Einfügung gemäss RB vom 2. November 2004; tritt rückwirkend auf den 1. Oktober 2004 in Kraft
+
+8
 
 AGS 1999, 4523
