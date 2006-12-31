@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.01"
 title: "Règlement général d'application de la loi sur les contributions directes"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54390/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/54391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10225"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement général d'application
 de la loi sur les contributions directes (RELCdir)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -62,8 +63,8 @@ RSN 631.0
 
 631.01
 conformément aux dispositions contenues dans la convention ratifiée par le
-juge (art. 133, al. 3 et 298a, al. 1 CC)2) ou, à défaut, par moitié entre les père et
-mère.
+juge (art. 133, al. 3, et 298a, al. 1, CC)2) ou, à défaut, par moitié entre les père
+et mère.
 
 CHAPITRE 5
 Imposition d'après la dépense
@@ -222,8 +223,7 @@ les dégâts des eaux et le bris de glaces et assurance-responsabilité civile);
 d) les frais d'administration:
 les frais de port, de téléphone, d'annonces, d'imprimés, de poursuite et les
 rétributions au gérant, etc. (seulement les dépenses effectives; les
-indemnités pour le travail effectué par le propriétaire ne sont pas
-déductibles).
+
 3)
 
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
@@ -231,6 +231,8 @@ Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 3
 
 631.01
+indemnités pour le travail effectué par le propriétaire ne sont pas
+déductibles).
 2
 
 Ne sont notamment pas déductibles les frais suivants:
@@ -297,7 +299,6 @@ b) exception
 Art. 17 Si les mesures mentionnées à l'article 16 sont subventionnées par la
 collectivité publique, le contribuable ne peut faire valoir la déduction que sur
 les frais qu'il doit lui-même supporter.
-
 4)
 5)
 
@@ -335,11 +336,10 @@ comprises dans le coût d'une nouvelle construction.
 Révision
 intermédiaire
 
-Art. 21 1La révision intermédiaire de l'estimation cadastrale sollicitée dans le
+Art. 218) 1La révision intermédiaire de l'estimation cadastrale sollicitée dans le
 cadre de l'article 209, alinéa 4, LCdir est soumise, quelle qu'en soit l'issue, à
-un émolument de base de 200 francs auquel s'ajoute un émolument calculé
-selon le temps consacré d'après un tarif de 100 francs, l'heure ou fraction
-d'heure.
+un émolument de base de 200 francs auquel s’ajoute un émolument calculé
+selon le temps consacré et d’après le tarif horaire prévu à l’article 41.
 2
 
 L'autorité saisie de la demande peut exiger une avance de frais.
@@ -360,8 +360,8 @@ après une modification survenue dans les plans cadastraux.
 b) consultation du
 fichier; frais
 
-Art. 238) 1La délivrance d'un extrait de l'état immobilier est soumise à un
-émolument de 12 francs.
+Art. 239) 1La délivrance d'un extrait de l'état immobilier est soumise à un
+émolument de 20 francs.
 2
 
 Un renseignement communiqué oralement est soumis à un émolument de 10
@@ -380,19 +380,22 @@ avec lui.
 
 Les frais que l'employeur ou qu'un tiers a pris à sa charge, les dépenses
 privées résultant de la situation professionnelle du contribuable (dépenses
-privées dites de représentation) et les frais d'entretien du contribuable et de sa
-famille ne sont pas déductibles.
 6)
 7)
 8)
+9)
 
 RS 642.116.1
 Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1er janvier 2004
-Teneur selon R du 9 février 2005 (FO 2005 N° 13)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon R du 9 février 2005 (FO 2005 N° 13) et A du 20 décembre 2006 (FO 2006 N°
+98)
 
 5
 
 631.01
+privées dites de représentation) et les frais d'entretien du contribuable et de sa
+famille ne sont pas déductibles.
 Epoux
 
 Art. 25 Les déductions pour frais professionnels sont accordées à tout époux
@@ -434,13 +437,15 @@ Forfaits
 
 – Vélos, cyclomoteurs,
 motocycles légers moins
+de 50 cm3 ........................
+
 Fr. 700.– par an
-de 50 cm3 ...................
-– Motocycles .................
+
+– Motocycles ......................
 
 Fr. 0,40 par kilomètre parcouru
 
-– Autos ..........................
+– Autos ...............................
 
 Fr. 0,65 pour les 10000 premiers km parcourus
 Fr. 0,45 pour les 5000 km suivants
@@ -455,7 +460,7 @@ Surplus de
 dépenses pour
 repas
 
-Art. 28 1Le surplus de dépenses pour repas est accordé forfaitairement (la
+Art. 2810) 1Le surplus de dépenses pour repas est accordé forfaitairement (la
 justification de frais plus élevés étant exclue) lorsque:
 a) le contribuable ne peut prendre un repas principal à la maison parce son
 domicile et son lieu de travail sont très éloignés l'un de l'autre ou parce que
@@ -467,16 +472,19 @@ Seule la demi-déduction est autorisée lorsque l'employeur contribue à
 l'abaissement du prix des repas (contribution en espèces, remise de bons,
 etc.) ou lorsque les repas peuvent être pris dans une cantine, dans un
 restaurant pour le personnel ou un restaurant de l'employeur.
+10)
+
+6
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+
+631.01
 3
 
 Aucune déduction n'est admise lorsque l'estimation des prestations en nature
 faite par l'employeur est inférieure aux taux fixés par l'administration fiscale ou
 lorsque le contribuable peut se restaurer à un prix se situant en dessous de
 ces taux.
-
-6
-
-631.01
 4
 
 Le travail à horaire irrégulier est assimilé au travail par équipe si les deux
@@ -498,22 +506,18 @@ Par jour .......................................................................
 Par an ....................................................................................
 
 Fr.
-Fr.
-
-14.–
-3.000.–
-
-Fr.
-Fr.
-
-7.–
-1.500.–
+15.—
+Fr. 3.200.—
 
 Demi-déduction pour repas principal
 Par jour ..................................................................................
 Par an ....................................................................................
 Autres frais
 personnels
+
+Fr.
+7,50
+Fr. 1.600.—
 
 Art. 29 1Sont réputés autres frais professionnels pouvant faire l'objet d'une
 déduction forfaitaire, les dépenses indispensables à l'exercice de la profession,
@@ -547,7 +551,7 @@ contribuable. Ne sont pas déductibles les frais de formation proprement dits.
 Séjour hors du
 domicile
 
-Art. 31 1Le contribuable qui, pendant les jours de travail, séjourne dans un
+Art. 3111) 1Le contribuable qui, pendant les jours de travail, séjourne dans un
 autre canton où il travaille et qui doit par conséquent y passer la nuit, mais qui,
 les jours fériés, regagne régulièrement son domicile fiscal, peut déduire
 forfaitairement le surplus de dépenses résultant de son séjour hors du lieu de
@@ -558,19 +562,29 @@ Les déductions forfaitaires pour le surplus de dépenses résultant des repas
 pris hors du domicile s'élèvent à:
 Déduction totale
 Par jour ..................................................................................
+
+11)
+
+Fr.
+
+30.—
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+
+7
+
+631.01
 Par an ....................................................................................
 
 Fr.
-Fr.
 
-28.–
-6.000.–
+6.400.—
 
 Fr.
 Fr.
 
-21.–
-4.500.–
+22,50
+4.800.—
 
 Déduction partielle
 Par jour ..................................................................................
@@ -578,9 +592,6 @@ Par an .........................................................................
 
 La déduction partielle doit être appliquée lorsque, conformément à l'article 28,
 alinéa 2, seule une demi-déduction est admise pour l'un des repas principaux.
-7
-
-631.01
 3
 
 Au titre de frais supplémentaires et nécessaires de logement, le contribuable
@@ -592,12 +603,9 @@ Au titre de frais nécessaires de déplacement, le contribuable peut déduire le
 dépenses résultant du retour régulier au domicile fiscal ainsi que les frais
 nécessités au lieu de séjour par le déplacement entre le logement et le lieu de
 travail, conformément à l'article 27.
-Activité accessoire Art. 32
+Activité accessoire Art. 3212) 1Une déduction forfaitaire est autorisée pour les frais du contribuable
 occasionnelle
 
-1
-
-Une déduction forfaitaire est autorisée pour les frais du contribuable
 qui exerce occasionnellement une activité lucrative accessoire.
 
 2
@@ -611,8 +619,8 @@ au maximum, par an .............................................................
 Fr.
 Fr.
 
-700.–
-2.200.–
+800.–
+2.400.–
 
 CHAPITRE 8
 Remploi
@@ -643,6 +651,14 @@ toutefois dépasser 30.000 francs.
 
 Si le contribuable séjourne au moins trois mois consécutifs dans une
 commune neuchâteloise autre que celle de son domicile, la fortune et le
+
+12)
+
+8
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+
+631.01
 revenu mobiliers sont répartis entre les deux communes au prorata du temps
 passé sur leurs territoires.
 Entreprise sise
@@ -658,38 +674,23 @@ propriétaires, d'associées ou de commanditaires à une entreprise ou à un
 répartis selon les règles du droit fédéral tendant à éviter la double imposition
 intercantonale sous les réserves suivantes:
 a) le bénéfice provenant de l'entreprise est réparti de la manière suivante:
-
-8
-
-631.01
 Bénéfice provenant
 de l'entreprise
 
-Part revenant à
-la commune
-de domicile
-pour chaque
-pour le bénéfice
-catégorie
-maximum
-de chaque catégorie
-
 Fr.
 de
-de
-de
-de
-de
-de
-de
-
 0.–
+de
 5.100.–
+de
 10.100.–
+de
 20.100.–
+de
 30.100.–
+de
 50.100.–
-100.000.–
+de 100.000.–
 au-dessus de
 
 à
@@ -700,7 +701,6 @@ au-dessus de
 à
 à
 
-%
 5.000.–
 10.000.–
 20.000.–
@@ -710,7 +710,27 @@ au-dessus de
 150.000.–
 150.000.–
 
+Part revenant à
+la commune
+de domicile
+pour chaque
+pour le bénéfice
+catégorie
+maximum
+de chaque catégorie
+
+Part revenant à
+la commune
+du lieu de travail
+
 %
+
+%
+
+Fr.
+
+Fr.
+
 100
 60
 40
@@ -719,7 +739,6 @@ au-dessus de
 19
 18
 
-Fr.
 100
 80
 60
@@ -737,11 +756,6 @@ Fr.
 28.500.–
 37.500.–
 
-Part revenant à
-la commune
-du lieu de travail
-
-Fr.
 –
 solde
 solde
@@ -780,20 +794,16 @@ La communication d'un renseignement donné par écrit est soumise à un
 émolument de 12 francs et par téléphone à un émolument de 10 francs pour
 chaque taxation annuelle d'un contribuable.
 
+9
+
+631.01
 CHAPITRE 11
 Frais divers de chancellerie
 Rappel
 
-Art. 379) Le rappel adressé au contribuable pour qu'il remplisse ses
+Art. 3713) Le rappel adressé au contribuable pour qu'il remplisse ses
 obligations de procédure est soumis à un émolument de 40 francs.
 
-9)
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-9
-
-631.01
 Prolongation de
 délai pour le dépôt
 de la déclaration
@@ -801,7 +811,7 @@ d'impôt
 a) demande
 individuelle
 
-Art. 3810) 1L'octroi d'une prolongation de délai pour le dépôt de la déclaration
+Art. 3814) 1L'octroi d'une prolongation de délai pour le dépôt de la déclaration
 d'impôt est soumis aux émoluments suivants:
 a) pour une prolongation de délai entre le 30 avril et le 30 juin ..
 b) pour une prolongation de délai au-delà du 30 juin .................
@@ -816,7 +826,7 @@ l'émolument.
 b) demande
 collective
 
-Art. 38a11) 1L'octroi de prolongations de délai pour le dépôt de déclarations
+Art. 38a15) 1L'octroi de prolongations de délai pour le dépôt de déclarations
 d'impôt requises par un mandataire est soumis aux conditions et émoluments
 suivants:
 a) pour une première prolongation
@@ -860,6 +870,20 @@ c) pour les personnes morales:
 30 juin ................... 25% des déclarations d'impôt des contribuables représentés
 31 août .................. 50% des déclarations d'impôt des contribuables représentés
 30 septembre ....... 75% des déclarations d'impôt des contribuables représentés
+13)
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 13 février 2002 (FO 2002 N° 14) et A du 5 mars 2003 (FO 2003 N° 20)
+avec effet rétroactif au 1er janvier 2003
+15)
+Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO
+2003 N° 20) avec effet rétroactif au 1er janvier 2003 et A du 21 décembre 2005 (FO 2005 N°
+100)
+14)
+
+10
+
+631.01
 3
 
 La date du dépôt de la déclaration d'impôt est déterminante pour fixer
@@ -870,25 +894,14 @@ Les déclarations d'impôt qui n'ont pas été déposées le 15 novembre pour le
 personnes morales, respectivement le 15 décembre pour les personnes
 physiques, font en outre l'objet d'un rappel adressé au contribuable,
 conformément à l'article 37 du présent règlement.
-10)
-
-Teneur selon A du 13 février 2002 (FO 2002 N° 14) et A du 5 mars 2003 (FO 2003 N° 20)
-avec effet rétroactif au 1er janvier 2003
-11)
-Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO
-2003 N° 20) avec effet rétroactif au 1er janvier 2003 et A du 21 décembre 2005 (FO 2005 N°
-100)
-
-10
-
-631.01
 Documents
 
-Art. 39 La délivrance d'un avis, d'une attestation, d'une copie, d'un extrait,
-effectuée à la demande du contribuable ou d'un tiers, est soumise aux
+Art. 3916) La délivrance d’une attestation, d’un extrait, d’une photocopie,
+effectuée à la demande du contribuable ou d’un tiers, est soumise aux
 émoluments suivants:
-a) par page dactylographiée 10 francs;
-b) par photocopie 1 franc jusqu'à la cinquième, puis 0 fr. 50 pour les suivantes.
+a) par attestation ou extrait: 20 francs;
+b) par photocopie: 1 franc;
+c) les divers travaux de secrétariat selon le tarif horaire prévu à l’article 41.
 
 Duplicata
 
@@ -897,15 +910,25 @@ contribuable ou à un tiers autorisé est soumise à un émolument de 10 francs.
 
 Recherches
 
-Art. 41 Les recherches effectuées hors procédure et occasionnant plus d'une
-demi-heure de travail sont soumises à un émolument de 50 francs par heure
-ou fraction d'heure.
+Art. 4117) Les études, analyses de problèmes fiscaux et recherches hors
+procédure, faites à la demande de tiers, occasionnant plus d’une demi-heure
+de travail sont soumises à un émolument calculé d’après le temps nécessaire
+au fonctionnaire et d’après la classe de traitement à laquelle il appartient:
+a) Classes de traitement 1 à 5 ............................................. 80 francs/heure
+b) Classes de traitement 6 à 9 ............................................. 120 francs/heure
+c) Classes de traitement 10 à 16 ......................................... 180 francs/heure
+
+Hypothèque légale Art. 41a18)
+et consignation
+
+La consignation selon l’article 247, al. 2, LCdir nécessitant
+l’assentiment de l’autorité fiscale est soumise à un émolument de 100 francs.
 
 CHAPITRE 12
 Autorités compétentes
 Département
 
-Art. 4212) 1Le Département de la justice, de la sécurité et des finances est
+Art. 4219) 1Le Département de la justice, de la sécurité et des finances est
 chargé de l'application de la loi sur les contributions directes.
 2
 
@@ -924,6 +947,20 @@ Département des finances et des affaires sociales, du 5 juillet 1993.
 Le service financier est chargé de la perception des impôts; il comprend les
 offices mentionnés dans le règlement du service financier, du 22 décembre
 1993.
+
+16)
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+18)
+Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
+19)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+17)
+
+11
+
+631.01
 Communes
 
 Art. 44 L'attribution aux communes de la tâche de percevoir les impôts
@@ -951,13 +988,6 @@ Art. 46 Seuls les frais d'entretien prévus à l'article 13, lettre a, sont
 considérés comme charges extraordinaires au sens de l'article 281, alinéas 5
 et 6, LCdir.
 
-12)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-11
-
-631.01
 c) impôt à la
 Art. 47 1S'agissant des contribuables assujettis à l'impôt à la source qui ont
 source; revenus
@@ -967,6 +997,7 @@ extraordinaires complémentaire, le taux minimum frappant les revenus extraordin
 
 de l'article 281, alinéa 3, LCdir est le taux déterminant retenu lors de la
 taxation ordinaire complémentaire 2000.
+
 2
 
 S'agissant des contribuables assujettis à l'impôt à la source qui n'ont pas été
@@ -983,14 +1014,14 @@ Abrogations
 
 Art. 48 Sont abrogés:
 a) le règlement d'exécution de la loi sur les contributions directes, du 30
-novembre 196513);
+novembre 196520);
 b) l'arrêté concernant le réinvestissement en matière d'impôt sur les gains
-immobiliers, du 4 février 196414).
+immobiliers, du 4 février 196421).
 
 Entrée en vigueur
 et exécution
 
-Art. 4915)
+Art. 4922)
 
 1
 
@@ -1002,13 +1033,13 @@ Le Département de la justice, de la sécurité et des finances est chargé de
 veiller à l'exécution du présent règlement qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-13)
+20)
 
 RLN III 612
 RLN III 398
-15)
+22)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-14)
+21)
 
 12
 
@@ -1036,8 +1067,7 @@ CHAPITRE 4 – Autorité parentale conjointe ...................................
 
 CHAPITRE 5 – Imposition d'après la dépense
 Bases de calcul ....................................................................................
-Calcul de contrôle avec d'autres éléments du revenu et de la fortune
-..............................................................................................................
+Calcul de contrôle avec d'autres éléments du revenu et de la fortune..
 Exclusion des déductions sociales .......................................................
 Barèmes applicables; calcul du taux. ....................................................
 Modification de l'imposition d'après la dépense selon certaines
@@ -1133,6 +1163,7 @@ b) demande collective ..........................................................
 Documents ...........................................................................................
 Duplicata ..............................................................................................
 Recherches ..........................................................................................
+Hypothèque légale et consignation ......................................................
 
 37
 38
@@ -1140,6 +1171,7 @@ Recherches .....................................................................
 39
 40
 41
+41a
 
 CHAPITRE 12 – Autorités compétentes
 Département .........................................................................................
