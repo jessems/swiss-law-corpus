@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "947.100"
 title: "Gesetz über das Berg- und Schneesportwesen"
 lang: "rm"
-version: "2000-12-11"
-source: "https://www.lexfind.ch/tolv/39372/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39374/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7715"
 format: "pdf"
 ---
@@ -12,9 +12,11 @@ format: "pdf"
 947.100 Lescha davart il sport da muntogna e da naiv
 acceptada dal pievel ils 26 da november 2000 1
 I.
-Art.
 
 Disposiziuns generalas
+
+Art.
+
 1
 
 Egualitad da las schlattainas
@@ -103,8 +105,13 @@ Art.
 
 Contribuziuns
 
-En il senn da la promoziun dal turissem po il chantun pajar contribuziuns per la scolaziun e furmaziun supplementara. En
-il singul cas fixescha il departament las contribuziuns tenor ils princips da la regenza.
+1 En il senn da la promoziun dal turissem po il chantun pajar contribuziuns per la scolaziun e furmaziun supplementara.
+
+En il singul cas fixescha il departament las contribuziuns tenor ils princips da la regenza.
+2
+
+2 Cunter decisiuns dal departament po vegnir recurrì tar la regenza. Quella decida definitivamain.
+
 II.
 Art.
 
@@ -116,6 +123,7 @@ Chasti
 1 Cuntravenziuns cunter questa lescha e cunter ils relaschs cumplementars vegnan chastiads cun ina multa fin 2 000
 
 francs, en cas da repetiziun fin 10 000 francs.
+
 2 En cas levs po vegnir dada ina reprimanda.
 
 Art.
@@ -159,7 +167,7 @@ Art.
 
 Disposiziuns executivas
 
-La regenza relascha disposiziuns executivas 2 . Ella determinescha spezialmain:
+La regenza relascha disposiziuns executivas 3 . Ella determinescha spezialmain:
 a)
 
 il territori, sin il qual las differentas scolaziuns renconuschidas legitimeschan l’activitad;
@@ -190,14 +198,14 @@ Art.
 
 Aboliziun dal dretg vertent
 
-La lescha davart ils guids da muntogna ed il sport da skis dals 2 da zercladur 1991 3 vegn abolida.
+La lescha davart ils guids da muntogna ed il sport da skis dals 2 da zercladur 1991 4 vegn abolida.
 Art.
 
 17
 
 Entrada en vigur
 
-La regenza fixescha il termin 4 da l’entrada en vigur da questa lescha.
+La regenza fixescha il termin 5 da l’entrada en vigur da questa lescha.
 annotaziun finala
 1
 
@@ -205,12 +213,17 @@ M dals 14 da december 1999, 413; PCG 1999/2000, 939
 
 2
 
-DG 947.200
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3331; entrà en vigur
+il 1. da schaner 2007
 
 3
 
-CUL 1991, 2494 e CUL 1995, 3413
+DG 947.200
 
 4
+
+CUL 1991, 2494 e CUL 1995, 3413
+
+5
 
 messa en vigur cun CR dals 27 da november 2001 per ils 11 da december 2000.
