@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "935.100"
 title: "Gesetz über die Ausübung der Fischerei"
 lang: "de"
-version: "1862-07-01"
-source: "https://www.lexfind.ch/tolv/569/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/125"
 format: "pdf"
 ---
@@ -102,15 +102,15 @@ jedoch der Familie des Pächters vorbehältlich der Bestimmungen des § 7
 lit. a–d die Fortsetzung der Pacht gestatten.
 § 12
 1
-Wer, ohne im Besitze eines Patentes (§ 8) oder eines sonstigen Rechtstitels zu sein, die Fischerei betreibt, ist, nebst Konfiskation allfällig
-vorhandener Fischergerätschaften, mit einer gerichtlichen Busse von
-Fr. 20.– bis 40.– oder mit einer entsprechenden Haftstrafe zu belegen.
+Wer, ohne im Besitze eines Patentes (§ 8) oder eines sonstigen Rechtstitels zu sein, die Fischerei betreibt, ist, nebst Konfiskation allfällig vorhandener Fischergerätschaften, mit einer gerichtlichen Busse von Fr. 20.– bis
+40.– zu belegen. 1)
 2
 Der gleichen Strafe unterliegt der Besteher, welcher ohne geleistete
 Vorausbezahlung des jährlichen Pachtzinses fischt.
-§ 13 1)
+§ 13 2)
 1
-Im besondern dann ist bei einer Busse von Fr. 15.– bis 30.– oder entsprechender Haftstrafe sowie bei Konfiskation der verwendeten Fischergeräteschaften untersagt:
+Im besondern dann ist bei einer Busse von Fr. 15.– bis 30.– sowie bei
+Konfiskation der verwendeten Fischergerätschaften untersagt 3):
 a) der Fang der Sälmlinge in den Monaten März, April und Mai,
 b) Fang und Verkauf von jungen Fischen,
 c) Schonzeiten,
@@ -126,15 +126,18 @@ der Ausübung der Fischerei nachteilig sind.
 Von den in diesem Paragrafen aufgestellten Bestimmungen sind selbst
 diejenigen nicht ausgenommen, welche sich im eigentümlichen und
 ausschliesslichen Besitze des Fischereirechts befinden.
-§ 14
-1
-Bei vorzunehmenden Veränderungen an Wässerungen und in gewerblichen Kanälen, wobei voraussichtlich die Bette ganz oder teilweise trocken
-gelegt werden, sind die Berechtigten verpflichtet, dem Fischpächter davon
-rechtzeitig Kenntnis zu geben.
-1) Heute gelten das Bundesgesetz über die Fischerei vom 21. Juni 1991 (SR 923.0)
 
+1) Fassung gemäss Ziffer I./20. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 333).
+2) Heute gelten das Bundesgesetz über die Fischerei vom 21. Juni 1991 (SR 923.0)
 und die (kantonale) Fischereiverordnung vom 26. September 1977 (SAR
 935.111).
+3) Fassung des Einleitungssatzes gemäss Ziffer I./20. der Übergangsverordnung
+über die Umsetzung der neuen Bundesgestzgebung im Strafrecht und
+Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 333).
 
 3
 
@@ -142,13 +145,17 @@ und die (kantonale) Fischereiverordnung vom 26. September 1977 (SAR
 
 Fischereigesetz
 
+§ 14
+1
+Bei vorzunehmenden Veränderungen an Wässerungen und in gewerblichen Kanälen, wobei voraussichtlich die Bette ganz oder teilweise trocken
+gelegt werden, sind die Berechtigten verpflichtet, dem Fischpächter davon
+rechtzeitig Kenntnis zu geben.
+2
 Dabei haben sie stets so viel Wasser durchzulassen, als zur Erhaltung der
 Fische und Krebse erforderlich ist.
 3
 Zuwiderhandlungen verfallen in die in § 13 angedrohte Strafe nebst
 Schadenersatz.
-2
-
 § 15
 Wo bei einer Gesetzesübertretung besondere Milderungsgründe, wie
 namentlich die Jugend des Täters, vorwalten, kann der Richter in seiner
@@ -172,18 +179,12 @@ untersagt werden.
 Die Überwachung der Fischenzen, namentlich in polizeilicher Beziehung, wird den Polizeiangestellten, Strassenwärtern und Bannwarten
 aufgetragen. Dem Pächter steht es frei, auf seine Kosten noch besondere
 Aufseher anzustellen und beeidigen 2) zu lassen.
-2
-Auf eigene Wahrnehmungen gegründete Anzeigen derselben haben
-vollgültige Beweiskraft. 3)
 1
 
 1) Heute: die Hälfte
 2) Heute: Inpflichtnahme; § 74 der Verfassung des Kantons Aargau vom 25. Juni
 
 1980 (SAR 110.000).
-3) Heute gilt das Gesetz über die Strafrechtspflege (Strafprozessordnung) vom 11.
-
-November 1958 (SAR 251.100).
 
 4
 
@@ -191,8 +192,11 @@ Fischereigesetz
 
 935.100
 
+Auf eigene Wahrnehmungen gegründete Anzeigen derselben haben
+vollgültige Beweiskraft. 1)
+2
+
 § 19
-1
 Der künstlichen Fischzucht wird da, wo sie im Kanton bereits Eingang
 gefunden oder wo sie noch weiter eingeführt wird, die Unterstützung des
 Staates zugesichert.
@@ -203,11 +207,13 @@ zugut kommt.
 3
 Die für die künstliche Fischzucht getroffenen Einrichtungen geniessen,
 gleich jenen für die natürliche, den Schutz der gegenwärtigen Verordnung
-gegen Entwendungen und Beschädigungen 1).
+gegen Entwendungen und Beschädigungen 2).
+1
+
 § 20
 Der Regierungsrat ist ermächtigt, bezüglich der Fischerei in dem Rhein,
 der Aare, Reuss und Limmat mit den benachbarten Kantonen und Staaten
-Übereinkommen zu treffen 2).
+Übereinkommen zu treffen 3).
 § 21
 Durch gegenwärtiges Gesetz werden aufgehoben die Bestimmungen der
 Verordnung vom 22. April 1841 betreffend den Salmen- und Sälmlingfang im Rhein, dagegen bleiben vorbehalten die über die Fischenzen
@@ -218,10 +224,13 @@ Gesetzes beauftragt.
 
 Inkrafttreten: 1. Juli 1862
 
-1) Heute gilt das Schweizerische Strafgesetzbuch vom 21. Dezember 1937 (SR
+1) Heute gilt das Gesetz über die Strafrechtspflege (Strafprozessordnung) vom 11.
+
+November 1958 (SAR 251.100).
+2) Heute gilt das Schweizerische Strafgesetzbuch vom 21. Dezember 1937 (SR
 
 311.0).
-2) Heute gelten die Art. 24 und 25 des Bundesgesetzes über die Fischerei vom
+3) Heute gelten die Art. 24 und 25 des Bundesgesetzes über die Fischerei vom
 
 21. Juni 1991 (SR 923.0).
 
