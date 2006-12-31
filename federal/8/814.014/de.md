@@ -5,24 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die Gebühren des Bundesamtes für Umwelt,
-Wald und Landschaft
+über die Gebühren des Bundesamtes für Umwelt
 
 814.014
 
-(Gebührenverordnung BUWAL, GebV-BUWAL)
-vom 3. Juni 2005 (Stand am 23. August 2005)
+(Gebührenverordnung BAFU; GebV-BAFU)1
+vom 3. Juni 2005 (Stand am 12. Dezember 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19831,
-auf Artikel 55 Absatz 2 des Gewässerschutzgesetzes vom 24. Januar 19912
-und auf Artikel 25 des Gentechnikgesetzes vom 21. März 20033,
+gestützt auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19832,
+auf Artikel 55 Absatz 2 des Gewässerschutzgesetzes vom 24. Januar 19913, auf
+Artikel 25 des Gentechnikgesetzes vom 21. März 20034 und
+auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes vom
+21. März 19975,6
 verordnet:
 Art. 1
 
@@ -34,12 +35,12 @@ Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen
 (Verwaltungshandlungen):
 a.
 
-des Bundesamtes für Umwelt, Wald und Landschaft (BUWAL); und
+des Bundesamtes für Umwelt (BAFU)7; und
 
 b.
 
-der vom BUWAL mit dem Vollzug betrauten Organisationen und Personen
-des öffentlichen und privaten Rechts (übrige Vollzugsorgane).
+der vom BAFU mit dem Vollzug betrauten Organisationen und Personen des
+öffentlichen und privaten Rechts (übrige Vollzugsorgane).
 
 2 Ausgenommen sind Verwaltungshandlungen, welche die Gewährung von Bundes-
 
@@ -50,36 +51,48 @@ Art. 2
 
 Allgemeine Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20044.
-Art. 3
-
-Gebührenerhebung durch übrige Vollzugsorgane
-
-1 Überträgt das BUWAL eine Aufgabe an ein übriges Vollzugsorgan, so stellt dieses
-
-Organ die Gebühren selbst in Rechnung, verfügt bei Streitigkeiten über die Rechnung und besorgt das Inkasso. Das BUWAL kann bei der Übertragung einer Vollzugsaufgabe bestimmen, dass es die Gebühren selber in Rechnung stellt, insbesondere wenn das übrige Vollzugsorgan zur Erhebung der Gebühr nicht in der Lage ist.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20048.
 
 AS 2005 2603
 1
-SR 814.01
+Fassung gemäss Anhang 2 Ziff. 5 der V vom 22. Nov. 2006 über die Gebühren und
+Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
+(SR 730.05).
 2
-SR 814.20
+SR 814.01
 3
-SR 814.91
+SR 814.20
 4
+SR 814.91
+5
+SR 172.010
+6
+Fassung gemäss Anhang 2 Ziff. 5 der V vom 22. Nov. 2006 über die Gebühren und
+Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
+(SR 730.05).
+7
+Bezeichnung gemäss Anhang 2 Ziff. 5 der V vom 22. Nov. 2006 über die Gebühren und
+Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
+(SR 730.05). Diese Änd. ist im ganzen Erlass berücksichtigt.
+8
 SR 172.041.1
 
 1
 
 814.014
+Art. 3
 
 Schutz des ökologischen Gleichgewichts
 
-2 Das
+Gebührenerhebung durch übrige Vollzugsorgane
 
-BUWAL und das übrige Vollzugsorgan vereinbaren, welche Anteile der
-Gebührenerträge das übrige Vollzugsorgan zur Deckung des eigenen Aufwands
-verwenden kann.
+1 Überträgt das BAFU eine Aufgabe an ein übriges Vollzugsorgan, so stellt dieses
+
+Organ die Gebühren selbst in Rechnung, verfügt bei Streitigkeiten über die Rechnung und besorgt das Inkasso. Das BAFU kann bei der Übertragung einer Vollzugsaufgabe bestimmen, dass es die Gebühren selber in Rechnung stellt, insbesondere wenn das übrige Vollzugsorgan zur Erhebung der Gebühr nicht in der Lage ist.
+2 Das BAFU und das übrige Vollzugsorgan vereinbaren, welche Anteile der Gebüh-
+
+renerträge das übrige Vollzugsorgan zur Deckung des eigenen Aufwands verwenden
+kann.
 Art. 4
 
 Gebührenbemessung
@@ -134,49 +147,57 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-5
-6
-
 2
+
+Gebührenverordnung BAFU
+
+814.014
 
 a.
 
-Verordnung vom 29. November 19955 über die Gebührensätze des Bundesamtes für Umwelt, Wald und Landschaft für Dienstleistungen und Verfügungen nach der Stoffverordnung;
+Verordnung vom 29. November 19959 über die Gebührensätze des Bundesamtes für Umwelt für Dienstleistungen und Verfügungen nach der Stoffverordnung;
 
 b.
 
-Verordnung vom 15. Oktober 20016 über die Gebühren für Dienstleistungen
-nach der Freisetzungsverordnung.
-
-[AS 1996 272, 2000 548]
-[AS 2001 2877]
-
-Gebührenverordnung BUWAL
+Verordnung vom 15. Oktober 200110 über die Gebühren für Dienstleistungen nach der Freisetzungsverordnung.
 
 Art. 8
-
-814.014
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Freisetzungsverordnung vom 25. August 19997
+1. Freisetzungsverordnung vom 25. August 199911
 6. Abschnitt (Art. 36–39)
 Aufgehoben
-2. Pflanzenschutzverordnung vom 28. Februar 20018
+2. Pflanzenschutzverordnung vom 28. Februar 200112
 Art. 48 Abs. 6
 ...
+Art. 8a13
+
+Übergangsbestimmung zur Änderung vom 22. November 2006
+
+Für Dienstleistungen, die vor dem Inkrafttreten der Änderung vom 22. November
+2006 dieser Verordnung erbracht, aber noch nicht in Rechnung gestellt worden sind,
+gilt das neue Recht.
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-7
-8
+9
+10
+11
+12
+13
 
+[AS 1996 272, 2000 548]
+[AS 2001 2877]
 SR 814.911
 SR 916.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Eingefügt durch Anhang 2 Ziff. 5 der V vom 22. Nov. 2006 über die Gebühren und
+Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
+(SR 730.05).
 
 3
 
@@ -184,7 +205,7 @@ SR 916.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang9
+Anhang14
 (Art. 4 Abs. 1 Bst. a und b)
 
 Feste Gebührenansätze und Gebührenrahmen
@@ -193,43 +214,54 @@ Franken
 1.
 
 Stellungnahmen bei Anhörungen sowie Zustimmungen
-nach folgenden Erlassen:
-– dem Bundesgesetz vom 1. Juli 196610 über den Naturund Heimatschutz (Art. 3 Abs. 4)
-– dem Luftfahrtgesetz vom 21. Dezember 194811
-(Art. 42 Abs. 3)
-– der Luftfahrtverordnung vom 14. November 197312
-(Art. 86 Abs. 1)
-– dem Umweltschutzgesetz vom 7. Oktober 198313
-(Art. 41 Abs. 2)
-– der Verordnung vom 19. Oktober 198814 über die
-Umweltverträglichkeitsprüfung (Art. 12 Abs. 2)
-– dem Gewässerschutzgesetz vom 24. Januar 199115
-(Art. 35 Abs. 3 und 48 Abs. 1)
-– dem Gentechnikgesetz vom 21. März 200316
-(Art. 21 Abs. 1)
-– der Freisetzungsverordnung vom 25. August 199917
-(Art. 24 Abs. 1)
-– der Einschliessungsverordnung 25. August 199918
-(Art. 17 Abs. 1 und 3 sowie Art. 18 Abs. 1)
-– der Verordnung des EDI vom 26. Juni 199519 über
-Druckgaspackungen (Art. 13 Abs. 1)
+Für Stellungnahmen und Zustimmungen nach den unten
+aufgelisteten Erlassen gelten die folgenden Gebührenansätze
+bzw. der folgende Gebührenrahmen:
+a. wenig aufwändige Stellungnahmen
 
-9
-10
-11
-12
-13
+200
+
+b. aufwändige Stellungnahmen
+c. sehr aufwändige Stellungnahmen
+
+2 000
+nach Aufwand,
+höchstens aber
+
+20°000
+
+– Bundesgesetz vom 1. Juli 196615 über den Naturund Heimatschutz (Art. 3 Abs. 4)
+– Luftfahrtgesetz vom 21. Dezember 194816
+(Art. 42 Abs. 3)
+– Luftfahrtverordnung vom 14. November 197317
+(Art. 86 Abs. 1)
+– Umweltschutzgesetz vom 7. Oktober 198318
+(Art. 41 Abs. 2)
+– Verordnung vom 19. Oktober 198819 über
+die Umweltverträglichkeitsprüfung (Art. 12 Abs. 2)
+– Gewässerschutzgesetz vom 24. Januar 199120
+(Art. 35 Abs. 3 und 48 Abs. 1)
+– Gentechnikgesetz vom 21. März 200321
+(Art. 21 Abs. 1)
+– Freisetzungsverordnung vom 25. August 199922
+(Art. 24 Abs. 1)
 14
+
 15
 16
 17
 18
 19
+20
+21
+22
 
 4
 
 Bereinigt gemäss Anhang 3 Ziff. II 3 der V vom 22. Juni 2005 über den Verkehr mit
-Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
+Abfällen (SR 814.610) und Anhang 2 Ziff. II 5 der V vom 22. Nov. 2006 über die
+Gebühren und Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
+(SR 730.05).
 SR 451
 SR 748.0
 SR 748.01
@@ -238,10 +270,8 @@ SR 814.011
 SR 814.20
 SR 814.91
 SR 814.911
-SR 814.912
-SR 817.045.1
 
-Gebührenverordnung BUWAL
+Gebührenverordnung BAFU
 
 814.014
 
@@ -249,61 +279,60 @@ Franken
 
 –
 
-der Pflanzenschutzmittel-Verordnung vom 23. Juni 199920
-(Art. 9 Abs. 5 und 10 Abs. 3)
+Einschliessungsverordnung 25. August 199923
+(Art. 17 Abs. 1 und 3 sowie Art. 18 Abs. 1)
 
-– der Dünger-Verordnung vom 10. Januar 200121
-(Art. 18 Abs. 3)
-– der Pflanzenschutzverordnung vom 28. Februar 200122
+– Pflanzenschutzmittelverordnung vom 18. Mai 200524
+(Art. 56 Abs. 1–4)
+– Dünger-Verordnung vom 10. Januar 200125
+(Art. 18 Abs. 3 und 30 Abs. 1 und 2)
+– Pflanzenschutzverordnung vom 28. Februar 200126
 (Art. 7 Abs. 2)
-– der Futtermittel-Verordnung vom 26. Mai 199923
-(Art. 26 Abs. 2)
-– der Tierseuchenverordnung vom 27. Juni 199524
+– Futtermittel-Verordnung vom 26. Mai 199927
+(Art. 26 Abs. 2 und 3)
+– Tierseuchenverordnung vom 27. Juni 199528
 (Art. 279 Abs. 1)
-– der Verordnung vom 20. April 198825 über die Ein-,
+– Verordnung vom 20. April 198829 über die Ein-,
 Durch- und Ausfuhr von Tieren und Tierprodukten
 (Art. 25 Abs. 3 Bst. e und 50 Abs. 2 Bst. c)
-– dem Waldgesetz vom 4. Oktober 199126 (Art. 49 Abs. 2)
-– dem Fischereigesetz vom 21. Juni 199127 (Art. 21 Abs. 4)
-200
-a. wenig aufwändige Stellungnahmen
-2 000
-b. aufwändige Stellungnahmen
-nach Aufwand,
-c. sehr aufwändige Stellungnahmen
-höchstens aber
-20 000
+– Waldgesetz vom 4. Oktober 199130 (Art. 49 Abs. 2)
+– Fischereigesetz vom 21. Juni 199131 (Art. 21 Abs. 4)
 2.
 
 Widerruf von Verfügungen über Bundesbeiträge
 
 2a.
 
-Verwaltungshandlungen nach der Verordnung vom 22. Juni
-200528 über den Verkehr mit Abfällen:
+Verwaltungshandlungen nach der Verordnung vom
+22. Juni 200532 über den Verkehr mit Abfällen:
 a. Bewilligung für die Ausfuhr von Abfällen
-b. Bezug von 20 oder mehr elektronischen Begleitscheinen
+
+350–2 500
+
+b. Zustimmung zur Einfuhr von Abfällen
+
+350–2 500
+
+c. Bezug von 50 oder mehr elektronischen Begleitscheinen
 pro Kalenderjahr, pro Begleitschein
 
-20
-
-21
-22
 23
 24
 25
 26
 27
 28
+29
+30
+31
+32
 
 500
 
-350–2 500
-0.90
+0.40
 
-[AS 1999 2045 2748 Anhang 5 Ziff. 4, 2003 4793 Ziff. I 6 5421 I, III, 2004 627 4089,
-2005 81. AS 2005 3035 Art. 68]. Heute: die Pflanzenschutzmittelverordnung vom
-18. Mai 2005 (SR 916.161).
+SR 814.912
+SR 916.161
 SR 916.171
 SR 916.20
 SR 916.307
@@ -324,7 +353,7 @@ Franken
 3.
 
 Verwaltungshandlungen nach der Freisetzungsverordnung
-vom 25. August 199929:
+vom 25. August 199933:
 a. Bewilligung von Freisetzungsversuchen
 
 1000–20 000
@@ -332,7 +361,7 @@ a. Bewilligung von Freisetzungsversuchen
 b. Überwachung von Freisetzungsversuchen
 pro Halbtag und Person
 
-600
+600–
 
 c. Bewilligung für das Inverkehrbringen
 
@@ -346,33 +375,62 @@ d. Verfügung weiterer Massnahmen
 
 Kontrolle der Betriebsführung im Bereich des forstlichen
 Vermehrungsguts nach der Waldverordnung
-vom 30. November 199230
+vom 30. November 199234
 
 200– 1 000
 
 5.
 
 Bewilligungen nach der Jagdverordnung vom
-29. Februar 198831
+29. Februar 198835
 
 6.
 
 Bewilligung für das Einsetzen von landes- und standortfremden Fischen und Krebsen nach der Verordnung vom
-24. November 199332 zum Bundesgesetz über die Fischerei
+24. November 199336 zum Bundesgesetz über die Fischerei
 
-500
+7.
 
 Informations- und Weiterbildungsveranstaltungen
 je Person und Tag
 
+900
+
+500
+
+500
 200
+Franken pro Station
+und Jahr
 
-7.
+8.
 
-29
-30
-31
-32
+Dienstleistungen im Bereich Hydrologie
+(Art. 57 des Gewässerschutzgesetzes vom 24. Jan. 199137,
+Art. 13 des BG vom 21. Juni 199138 über den Wasserbau
+sowie Art. 26 der Wasserbauverordnung vom 2. Nov.
+199439):
+
+8.1
+
+Lieferung von hydrologischen Messergebnissen
+
+8.1.1
+
+Abonnement
+Wöchentliche Zustellung
+– Limnigramme
+– weitere Exemplare
+Monatliche Zustellung
+– Grundgebühr
+
+33
+34
+35
+36
+37
+38
+39
 
 6
 
@@ -380,7 +438,237 @@ SR 814.911
 SR 921.01
 SR 922.01
 SR 923.01
+SR 814.20
+SR 721.100
+SR 721.100.1
 
-–900
+540
+24
+140
 
-500
+814.014
+
+Gebührenverordnung BAFU
+
+Franken pro Station
+und Jahr
+
+zusätzlich für
+– Limnigramme, Thermogramm- oder NADUF-Plots
+– weitere Exemplare
+– tägliche oder stündliche Mittelwerte oder Ganglinienwerte
+in digitaler Form
+Zustellung jeweils nach Erscheinen von Wassermessergebnissen
+– Grundgebühr
+zusätzlich pro Wassermessung
+
+96
+24
+12
+70
+15
+Franken
+
+8.1.2
+
+8.1.3
+
+8.2
+
+Einzelbezug ohne Abonnement
+Behandlungsgebühr pro Bestellung
+zusätzlich für
+– Resultattabellen P, Q, T, S
+– Beziehungstabellen Pegelstand-Abfluss,
+NADUF-Tabellen
+– Wassermessergebnisse
+– Limnigrafenaufzeichnungen pro Monat
+(ganz oder teilweise)
+– Limnigramm-, Thermogramm- oder
+NADUF-Plots
+
+70
+je Tabelle
+
+3
+
+je Tabelle
+je Messung
+
+6
+3
+
+je Monat
+
+10
+
+je Grafik
+
+3
+
+Bezug von Daten in digitaler Form oder als grafische
+Darstellung
+Bearbeitungsgebühr pro Bestellung
+zusätzlich pro Station, Messparameter und Jahr
+– für Tagesmittel, monatliche Mittel- oder Extremwerte, je
+zusätzlich pro Station, Messparameter und Monat
+– für stündliche Mittelwerte oder Ganglinienwerte, je
+zusätzlich für Extremwertstatistiken nach Standardverfahren,
+– je Zeitreihe
+zusätzlich für spezielle Auswertungen, Grafiken und
+Zusammenstellungen
+Bezug von Daten ab Messstation
+Anschluss an den Hochwasseralarm
+Abonnement pro Station und Jahr
+Bewilligung zur telefonischen Abfrage von Messwerten
+– digital (mit Modem), pro Station und Jahr
+Mitbenutzung von Messstationen mit Geräten des Kunden
+und Abgabe des Messsignals
+
+100
+1
+1
+15
+Zeitaufwand
+Zeitaufwand
+800
+540
+
+7
+
+814.014
+
+Schutz des ökologischen Gleichgewichts
+
+Franken
+
+– pro Station und Jahr
+8.3
+
+8.4
+
+1100
+
+Lieferung von Wasserstands- und Abflussvorhersagen
+Jahresabonnement für die tägliche Vorhersage per Fax
+– für die Übermittlung im Inland
+– für die Übermittlung ins angrenzende Ausland
+Jahresabonnement für die Vorhersage per Fax nur im
+definierten Hochwasserfall, je nach Anforderungen
+des Kunden
+Bezug von Vorhersagen per Fax über eine beschränkte
+Zeitperiode:
+– Bearbeitungsgebühr pro Bestellung
+– zusätzlich pro Vorhersage
+
+3980
+4160
+300–1500
+100
+15
+
+Durchführung von Wassermessungen
+Durchführung der Messung
+zusätzlich pro Wassermessung
+– Wassermessausrüstung, je nach Methode
+– Auswertung und Resultatblatt, je nach Methode
+zusätzlich pro Tag
+– Messanhänger komplett
+
+8.5
+
+Benützung der Kalibrierstelle
+
+8.5.1
+
+Kalibrierung hydrometrischer Flügel
+Befestigungsart der Flügel
+
+Zeitaufwand
+130–800
+160–450
+200
+
+in Franken, Kalibrierung bis Geschwindigkeiten von
+1,0 m/s
+
+Mikroflügel
+140.–
+an Stangenprofil
+Ø 20 mm, 40/20 mm,
+60/25 mm
+Ø 75/35 mm
+Ø 210/40 mm
+in Eichkreuz-Mittelpunkt
+der Profile
+an Kabel aufgehängt mit
+Gewicht
+oder als Schwimmflügel
+
+2,5 m/s
+
+5,0 m/s
+
+8,0 m/s
+
+10,0 m/s
+
+175.–
+204.–
+258.–
+525.–
+
+246.–
+374.–
+414.–
+726.–
+
+500.–
+540.–
+805.–
+
+562.–
+602.–
+915.–
+
+525.–
+
+726.–
+Franken
+
+8.5.2
+
+8
+
+Kalibrierung induktiver Messgeräte
+v = 3,5 m/s
+
+325
+
+Gebührenverordnung BAFU
+
+814.014
+
+Franken
+
+v < 3,5 m/s
+Für jedes zusätzliche Zertifikat
+8.5.3
+
+Benützung der Kalibrierstelle für andere Zwecke
+Benützung der Kalibrierstelle und der Einrichtungen,
+inklusive Unterstützung durch einen Mitarbeiter des
+Amtes, pro Tag (max. 9 Stunden)
+
+140–325
+9
+
+1280
+
+9
+
+814.014
+
+10
+
+Schutz des ökologischen Gleichgewichts
