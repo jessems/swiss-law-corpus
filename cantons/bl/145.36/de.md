@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.36"
 title: "Verordnung über die Gebühren der Motorfahrzeugkontrolle"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/12474/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/12475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3109"
 format: "pdf"
 ---
@@ -287,18 +287,11 @@ Ergänzung vom 21. März 2006 (GS 35.911), in Kraft seit 1. April 2006.
 20 Fr.
 20 Fr.
 
-5
-
 145.36
 
-d.
-
-30 Fr.
-
-die Parkierungsbewilligung für Gehbehinderte und Behindertentransporte (bei Vorliegen eines Verkehrssteuererlasses reduziert sich die Gebühr anteilsmässig entsprechend
-dem gewährten Steuererlass)
-1
-e. die Aufforderung zur Änderung der Adressen in Ausweisen
+5
+d.1 die Parkierungsbewilligung für Gehbehinderte und Behindertentransporte
+e. 2 die Aufforderung zur Änderung der Adressen in Ausweisen
 f. die polizeiliche Zustellung von Verfügungen
 g. Fotokopien (bis drei Stück)
 h. die schriftliche Abgabe von 1 bis 5 Adressen
@@ -315,6 +308,7 @@ q. die erste Verschiebung der periodischen Prüfung
 r. die zweite und jede weitere Verschiebung der periodischen
 Prüfung
 
+gebührenfrei
 20 Fr.
 100 Fr.
 3 Fr.
@@ -334,17 +328,25 @@ gebührenfrei
 erhoben werden.
 ³ Die Kosten für ärztliche, psychologische und andere Untersuchungen gehen zu
 Lasten der Ausweisbewerberin / des Ausweisbewerbers oder der Ausweisinhaberin / des Ausweisinhabers.
-
-d. Aufforderung zur Fahrzeugvorführung (Verfahren gemäss Artikel
+§ 10
+Gebühren für den Erlass von Verfügungen
+3
+¹ Verfügungen über den Entzug der Kontrollschilder und des Fahrzeugausweises aufgrund:
+a. Nichterfüllung der gesetzlichen Voraussetzungen (Verfahren ge- 200 Fr.
+mäss Artikel 16 Absatz 1 und 4 SVG 4 )
+b. Annullation ohne Ausserverkehrsetzung (Verfahren gemäss Artikel 200 Fr.
+74 Absatz 5 VZV 5 )
+c. Verlust von Kontrollschildern (Verfahren gemäss Artikel 87 Absatz 200 Fr.
+2 VZV)
+d. Aufforderung zur Fahrzeugvorführung (Verfahren gemäss Artikel 200 Fr.
 106 VZV)
-e. Versicherungskündigung (Verfahren gemäss Artikel 7 VVV 1 )
-f. Nichterfüllung der Bedingungen betreffend Tagesschilder (Verfahren gemäss Artikel 20 Absatz 6 VVV)
-
 1
 2
 3
 4
+5
 
+Fassung vom 21. März 2006 (GS 35.911), in Kraft seit 1. Januar 2007.
 Fassung vom 21. März 2006 (GS 35.911), in Kraft seit 1. April 2006.
 Fassung vom 21. März 2006 (GS 35.911), in Kraft seit 1. April 2006.
 Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG; SR 741.01).
@@ -352,7 +354,12 @@ Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
 
 78 - 1.1.2007
 
-200 Fr.
+145.36
+
+6
+e. Versicherungskündigung (Verfahren gemäss Artikel 7 VVV 1 )
+f. Nichterfüllung der Bedingungen betreffend Tagesschilder (Verfahren gemäss Artikel 20 Absatz 6 VVV)
+
 200 Fr.
 200 Fr.
 
@@ -380,19 +387,6 @@ c. Versicherungsprämien,
 d. besondere Leistungen der MFK.
 
 E.
-§ 10
-Gebühren für den Erlass von Verfügungen
-¹ 2 Verfügungen über den Entzug der Kontrollschilder und des Fahrzeugausweises aufgrund:
-a. Nichterfüllung der gesetzlichen Voraussetzungen (Verfahren ge- 200 Fr.
-mäss Artikel 16 Absatz 1 und 4 SVG 3 )
-b. Annullation ohne Ausserverkehrsetzung (Verfahren gemäss Artikel 200 Fr.
-74 Absatz 5 VZV 4 )
-c. Verlust von Kontrollschildern (Verfahren gemäss Artikel 87 Absatz 200 Fr.
-2 VZV)
-
-145.36
-
-6
 
 Schlussbestimmungen
 
@@ -402,7 +396,9 @@ Die Verordnung vom 19. Juni 20013 über die Gebühren der Polizei Basel-Landscha
 § 13
 Aufhebung bisherigen Rechts
 Die Verordnung vom 18. März 20035 über die Gebühren der Motorfahrzeugkontrolle wird aufgehoben.
-
+§ 14
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 1
 2
 3
@@ -416,9 +412,6 @@ GS 35.361
 GS 34.876, SGS 145.36
 
 7
-§ 14
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 78 - 1.1.2007
 
