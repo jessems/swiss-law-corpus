@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2006-01-03"
-source: "https://www.lexfind.ch/tolv/180595/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/180599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Richtpositionen.
 §§ 1 Abs. 3, 6 Abs. 2 und 3, 24 Abs. 1 sowie 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
 
 1
-1. 1. 2006 72
+1. 1. 2007 75
 
 164.100
 
@@ -128,7 +128,7 @@ und Mitarbeiter, kann der Regierungsrat ausserordentliche Einreihungen ad person
 Das Verfahren regelt der Regierungsrat in einer Verordnung.
 
 3
-1. 1. 2006 72
+1. 1. 2007 75
 
 164.100
 
@@ -209,6 +209,9 @@ Der Regierungsrat erlässt die erforderlichen Bestimmungen in einer
 Verordnung. Insbesondere regelt er die Anspruchskonkurrenz, den
 Anspruch bei Teilzeitbeschäftigten, die Nachforderung sowie die
 Rückerstattung von Kinderzulagen.
+Unterhaltszulage
+§ 17. Mitarbeiterinnen und Mitarbeiter, die gemäss § 16 dieses Gesetzes eine Kinderzulage erhalten oder eine Kinderzulage über den Alimentenweg beziehen, haben Anspruch auf eine Unterhaltszulage. Der
+Anspruch auf die Unterhaltszulage erlischt mit dem Verlust des Anspruchs auf Kinderzulage gemäss § 16 dieses Gesetzes.
 
 7)
 
@@ -218,19 +221,17 @@ Rückerstattung von Kinderzulagen.
 § 15a: Siehe Fussnote 7.
 
 5
-1. 1. 2006 72
+1. 1. 2007 75
 
 164.100
 
 Staatspersonal: Lohn und Entschädigungen
 
-Unterhaltszulage
-§ 17. Mitarbeiterinnen und Mitarbeiter, die gemäss § 16 dieses Gesetzes eine Kinderzulage erhalten oder eine Kinderzulage über den Alimentenweg beziehen, haben Anspruch auf eine Unterhaltszulage. Der
-Anspruch auf die Unterhaltszulage erlischt mit dem Verlust des Anspruchs auf Kinderzulage gemäss § 16 dieses Gesetzes.
 2
+
 Ebenfalls Anspruch auf eine Unterhaltszulage haben Mitarbeiterinnen und Mitarbeiter, wenn sie im Sinne von Art. 328 ZGB für den Unterhalt von im gleichen Haushalt lebenden Verwandten aufkommen.
 Davon ausgenommen ist die Unterhaltspflicht des Ehegatten bzw. der
-Ehegattin.
+Ehegattin und des eingetragenen Partners bzw. der eingetragenen Partnerin.8a)
 3
 In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen.
 Dienstwohnung
@@ -255,7 +256,11 @@ ausgerichtet werden.
 Nach Anhören der Begutachtungskommission der Paritätischen
 Kommission für Personalangelegenheiten kann der Regierungsrat abweichende Regelungen treffen.
 
+8a)
+
 6
+
+§ 17 Abs. 2 in der Fassung von Abschn. II., 6., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
 
 Lohngesetz
 
@@ -293,7 +298,7 @@ an deren Lebensunterhalt nicht beigetragen hat.
 § 24 Abs. 1: Siehe Fussnote 2.
 
 7
-1. 1. 2006 72
+1. 1. 2007 75
 
 164.100
 
@@ -379,7 +384,7 @@ vom 28. September 1972.
 § 32: Diese Änderungen werden hier nicht abgedruckt.
 
 9
-1. 1. 2006 72
+1. 1. 2007 75
 
 164.100
 
@@ -397,19 +402,22 @@ und wird nach Eintritt der Rechtskraft vom Regierungsrat auf den
 Lohngesetz
 
 Anhang 118)
-Lohntabelle 2006
-(Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. –.25
-Basis: Index der Basler Konsumentenpreise; Stand: 105,6 Punkte)
+Lohntabelle 2007
+(Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf CHF –.25;
+Basis: Index der Basler Konsumentenpreise; Stand: 100,5 Punkte)
 Lohnklasse
 
 Jahreslohn
 Stufe A
+CHF
 
 Jahreslohn
 Stufe 1
+CHF
 
 Jahreslohn
 Stufe 31
+CHF
 
 1
 2
@@ -440,100 +448,100 @@ Stufe 31
 27
 28
 
-36'643.75
-37'969.75
-39'367.25
-40'888.25
-42'552.25
-44'411.25
-46'497.75
-48'854.00
-51'506.00
-54'486.25
-57'833.75
-61'581.00
-65'750.75
-70'378.75
-75'494.25
-81'120.00
-87'285.25
-94'006.25
-101'309.00
-109'213.00
-117'737.75
-126'899.50
-136'701.50
-147'163.25
-158'291.25
-170'098.50
-182'588.25
-195'760.50
+36'793.25
+38'122.50
+39'526.50
+41'050.75
+42'721.25
+44'586.75
+46'683.00
+49'049.00
+51'710.75
+54'707.25
+58'061.25
+61'824.75
+66'007.50
+70'651.75
+75'783.50
+81'425.50
+87'607.00
+94'347.50
+101'669.75
+109'593.25
+118'137.50
+127'315.50
+137'137.00
+147'615.00
+158'762.50
+170'582.75
+183'088.75
+196'270.75
 
-41'642.25
-43'147.00
-44'736.25
-46'462.00
-48'353.50
-50'466.00
-52'838.50
-55'516.50
-58'529.25
-61'919.00
-65'718.25
-69'979.00
-74'717.50
-79'976.00
-85'790.25
-92'183.00
-99'186.75
-106'824.25
-115'124.75
-124'107.75
-133'792.75
-144'202.50
-155'343.50
-167'228.75
-179'877.75
-193'293.75
-207'489.75
-222'456.00
+41'808.00
+43'319.25
+44'915.00
+46'647.25
+48'548.50
+50'667.50
+53'049.75
+55'737.50
+58'763.25
+62'166.00
+65'978.25
+70'255.25
+75'010.00
+80'284.75
+86'118.50
+92'530.75
+99'554.00
+107'211.00
+115'534.25
+124'540.00
+134'244.50
+144'677.00
+155'840.75
+167'745.50
+180'410.75
+193'846.25
+208'055.25
+223'034.50
 
-59'962.50
-62'133.50
-64'421.50
-66'907.75
-69'628.00
-72'673.25
-76'089.00
-79'940.25
-84'282.25
-89'160.50
-94'633.50
-100'772.75
-107'594.50
-115'163.75
-123'539.00
-132'743.00
-142'831.00
-153'829.00
-165'782.50
-178'714.25
-192'660.00
-207'652.25
-223'694.25
-240'812.00
-259'025.00
-278'346.25
-298'782.25
-320'336.25
+60'206.25
+62'380.50
+64'678.25
+67'174.25
+69'907.50
+72'962.50
+76'391.25
+80'262.00
+84'620.25
+89'518.00
+95'010.50
+101'166.00
+108'013.75
+115'612.25
+124'010.25
+133'243.50
+143'357.50
+154'384.75
+166'370.75
+179'335.00
+193'313.25
+208'334.75
+224'409.25
+241'553.00
+259'792.00
+279'136.00
+299'601.25
+321'168.25
 
 18)
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
-(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 3. 1. 2006.
+(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 19. 12. 2006.
 
 11
-1. 1. 2006 72
+1. 1. 2007 75
 
 164.100
 
@@ -567,4 +575,4 @@ A– 1
 * alle 2 Jahre
 
 13
-1. 1. 2006 72
+1. 1. 2007 75
