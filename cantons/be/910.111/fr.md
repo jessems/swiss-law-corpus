@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.111"
 title: "Verordnung über Produktion und Vermarktung in der Landwirtschaft"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/101190/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19740"
 format: "pdf"
 ---
@@ -15,8 +15,9 @@ format: "pdf"
 Ordonnance
 sur la production et la commercialisation dans l'agriculture (OPCA)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 14, 3e alinéa et l'article 51 de la loi cantonale du 16 juin 1997 sur l'agriculture [RSB 910.1]
-(LCAB),
+vu l’article 51 de la loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) [RSB 910.1], [Teneur du 25. 10.
+2006]
+
 sur proposition de la Direction de l'économie publique,
 arrête:
 1. Objet
@@ -137,151 +138,35 @@ l’organisation du territoire. [Teneur du 19. 5. 2004]
 3 Lorsqu'il s'agit de projets d'investissement, la possibilité d'un soutien de la Fondation bernoise de crédit
 
 agricole ou d'un recours aux outils de la législation sur l'aide à l'investissement est étudiée.
-3. Assurance de la qualité dans l'économie laitière
-Art. 6
-Tâches du Service cantonal d'inspection et de consultation en matière d'économie laitière [Teneur du 6. 9.
-2000]
-1 Le conseil, le contrôle de la qualité du lait et la supervision de l'assurance de la qualité dans la
+3. Contrôle de la production de lait et consultation pour la production et la transformation laitières
+[Teneur du 25. 10. 2006]
 
-production laitière, dans la transformation du lait et dans les entreprises d'affinage du fromage incombent
-au Service cantonal d'inspection et de consultation en matière d'économie laitière (SICL) dans le rayon qui
-lui est attribué par voie contractuelle, conformément aux dispositions de l'ordonnance fédérale du 7
-décembre 1998 concernant l'assurance et le contrôle de la qualité dans l'économie laitière (ordonnance
-sur la qualité du lait, OQL) [RS 916.351.0]. [Teneur du 27. 1. 1999]
-2 ... [Abrogé le 6. 9. 2000]
-3 Le SICL est en outre investi des tâches suivantes:
+Art. 6 [Teneur du 25. 10. 2006]
+Contrôle des unités d’élevage et des animaux [Teneur du 25. 10. 2006]
+1 Les contrôles selon l’article 12, alinéa 1 de l’ordonnance fédérale du 23 novembre 2005 sur la qualité du
 
-a
+lait (OQL) [RS 916.351.0] ainsi que les sanctions selon l’article 14 OQL incombent au Laboratoire cantonal.
+Ce dernier intervient aussi à la demande des vétérinaires officiels.
+2 Le Laboratoire cantonal communique aussi les interdictions de livrer du lait selon l’article 14 OQL aux
 
-rendre compte de ses activités aux cantons intéressés, aux organisations laitières et à la
-Centrale fédérale des Services d'inspection et de consultation en matière d'économie laitière
-(Centrale fédérale),
+acheteurs et acheteuses de lait.
+3 Les contrôles par des vétérinaires officiels selon l’article 12, alinéa 2 OQL incombent aux organes
 
-b
+vétérinaires de l’Office vétérinaire cantonal. Lesdits organes procèdent aux examens vétérinaires
+nécessaires selon l’article 12, alinéa 3 OQL et interviennent aussi à la demande du Laboratoire cantonal.
+Art. 6a [Teneur du 25. 10. 2006]
+Consultation pour la production et la transformation laitières [Teneur du 25. 10. 2006]
+1 Le canton propose une consultation pour la production et la transformation laitières, au cas où une
 
-présenter chaque année son budget à l'intention de la commission de surveillance, [Teneur du 6.
-9. 2000]
+convention en la matière avec la branche et la Confédération selon l’article 13 OQL [RS 916.351.0] aboutit.
+2 ll peut prendre en charge les coûts de la consultation cantonale à concurrence de 30 pour cent au plus;
 
-c
+cette part est calculée sur la base du coût complet après déduction de la contribution fédérale selon
+l’article 13 OQL.
+3 La consultation destinée aux différents acteurs du marché a lieu sur mandat.
 
-tenir sa comptabilité,
-
-d
-
-surveiller l'activité des échantillonneurs et échantillonneuses. [Teneur du 6. 9. 2000]
-
-4 ... [Abrogé le 6. 9. 2000]
-
-Art. 6a [Introduit le 6. 9. 2000]
-Intégration organisationnelle du SICL
-1 Le contrôle de la qualité du lait commercial, l'exécution des analyses et la consultation sont assumés par
-
-l'OAN [Teneur du 19. 5. 2004] .
-2 L'inspection quant à l'assurance de la qualité est assumée par le Laboratoire cantonal.
-
-Art. 7 [Teneur du 6. 9. 2000]
-Commission de surveillance
-1. Tâches
-1 La commission de surveillance imposée par l'article 7 OQL [RS 916.351.0] adopte le budget du SICL, à
-
-l'intention de la Direction de l'économie publique et de la Direction de la santé publique et de la
-prévoyance sociale, et détermine les montants des contributions conformément aux articles 10 et 11.
-2 Elle est habilitée à soumettre des propositions à la Direction de l'économie publique ainsi qu'à la
-
-Direction de la santé publique et de la prévoyance sociale dans toutes les affaires qui concernent le SICL.
-Art. 8
-2. Composition
-1 Conformément à l'article 7 OQL [RS 916.351.0], les personnes suivantes composent la commission de
-
-surveillance: [Teneur du 6. 9. 2000]
-a
-
-le chef ou la cheffe de l'OAN [Teneur du 22. 10. 2003] , qui assure la présidence,
-
-b
-
-le vétérinaire cantonal ou la vétérinaire cantonale,
-
-c
-
-le chimiste cantonal ou la chimiste cantonale,
-
-d
-
-... [Abrogée le 22. 10. 2003]
-
-e
-
-un représentant ou une représentante des producteurs et productrices de lait, des entreprises
-artisanales de transformation du lait, de l'industrie de transformation laitière et des entreprises
-d'affinage du fromage, [Teneur du 6. 9. 2000]
-
-f
-
-le président ou la présidente du comité de coordination du SICL, [Introduite le 6. 9. 2000]
-
-g
-
-un représentant ou une représentante des producteurs et des productrices de fromages d'alpage.
-[Introduite le 6. 9. 2000]
-
-2 Si des régions d'autres cantons sont associées au SICL par voie conventionnelle ou concordataire, ces
-
-régions doivent être représentées au sein de la commission de surveillance.
-3 Un représentant ou une représentante de la Centrale fédérale peut participer aux séances avec voix
-
-consultative. Le SICL délègue la personne chargée de dresser le procès-verbal. [Teneur du 6. 9. 2000]
-Art. 9 [Teneur du 6. 9. 2000]
-3. Nomination
-Les membres de la commission de surveillance qui n'y siègent pas d'office sont nommés par le Conseilexécutif après consultation des organisations de l'économie laitière.
-Art. 9a [Introduit le 6. 9. 2000]
-Comité de coordination
-1 Le comité de coordination du SICL se compose des chefs et des cheffes responsables des services
-
-d'inspection, d'analyse et de consultation.
-2 Il coordonne les activités déployées au sein du SICL et garantit un échange d'informations approprié
-
-entre secteurs spécialisés.
-3 La commission de surveillance, sur proposition du comité de coordination, confie à l'un des membres de
-
-cet organe la fonction de président ou de présidente; ce dernier ou cette dernière représente le SICL dans
-les questions interdisciplinaires. Pour le reste, le comité de coordination se constitue lui-même.
-Art. 10
-Financement
-1. Obligation de verser une contribution
-
-1 Le canton prend en charge les frais du service d'inspection qui restent après la déduction de la
-
-subvention fédérale et des recettes provenant des émoluments perçus au titre des inspections
-supplémentaires.
-2 Les frais du service de consultation qui restent après la déduction de la subvention fédérale et des
-
-recettes provenant des émoluments sont pris en charge par le canton. [Teneur du 25. 10. 2000]
-3 Les producteurs et productrices et les transformateurs et transformatrices ou leurs organisations
-
-prennent à leur charge, de même que le canton à raison d'un quart au moins, les frais occasionnés par le
-contrôle de la qualité du lait et qui restent après la déduction de la subvention fédérale et des recettes
-provenant des émoluments et des prestations de services contractuelles (sont réservés les frais
-d'échantillonnage qui sont à la charge des acheteurs et acheteuses de lait, ainsi que des producteurs et
-productrices, qui mettent directement en vente le lait et les produits qui en sont fabriqués). [Teneur du 27.
-1. 1999]
-4 ... [Abrogé le 25. 10. 2000]
-
-Art. 11
-2. Clé de répartition
-1 La contribution versée par les personnes et organisations au sens de l'article 10, alinéa 3 est fonction du
-
-nombre d'échantillons analysés dans le cadre du contrôle de qualité. [Teneur du 25. 10. 2000]
-2 En l'absence d'une convention nationale prévoyant d'autres modalités, les entreprises d'affinage du
-
-fromage versent une contribution équivalant à 20 pour cent des frais de la consultation groupée pour les
-fromageries.
-Art. 12
-3. Comptabilité
-1 Le SICL se charge d'obtenir la subvention fédérale.
-2 Il présente chaque année une facture aux personnes et organisations tenues de verser une contribution
-
-conformément à l'article 10, 2e et 3e alinéas.
+Art. 7 à 12 [Abrogés le 25. 10. 2006]
+...
 Art. 13
 ... [Abrogé le 19. 5. 2004]
 Art. 14
@@ -310,7 +195,6 @@ cantonale conformément à l'ordonnance fédérale du 7 décembre 1998 sur l'él
 cantonales totales versées selon le 1er alinéa, aux syndicats d'élevage ainsi qu'aux sections régionales ou
 cantonales des organisations d'élevage agréées, pour des prestations de services présentant un intérêt
 particulier pour l'agriculture bernoise.
-
 4 ... [Abrogé le 19. 5. 2004]
 
 Art. 15b [Introduit le 28. 6. 2000]
@@ -346,6 +230,7 @@ décembre 1998 sur la terminologie agricole et la reconnaissance des formes d’
 
 Art. 16 [Teneur du 19. 5. 2004]
 Encouragement des marchés de bétail officiellement surveillés
+
 1. Subventions à l’encouragement de la commercialisation
 1 Les producteurs et les productrices de bétail de boucherie des espèces bovine et ovine ou d’animaux
 
@@ -402,7 +287,6 @@ d
 les procès-verbaux officiels d’admission ou de décompte.
 
 Art. 17 [Teneur du 19. 5. 2004]
-
 2. Subventions aux frais d’exploitation
 1 Des subventions peuvent être allouées aux organismes responsables de places de marché agréées au
 
@@ -438,6 +322,7 @@ Exécution
 1 L’exécution incombe à l’OAN, pour autant qu’elle n’est pas confiée à des tiers au moyen de contrats de
 
 prestations.
+
 2 Les demandes de subventions au sens des articles 15a et 17, alinéa 3 doivent être présentées à l’OAN
 
 30 jours au plus tard avant le début de l’année de la subvention ou le début de la manifestation. Les
@@ -477,7 +362,6 @@ sondages. [Teneur du 19. 5. 2004]
 dispositions fédérales en matière de protection des animaux dans les exploitations bénéficiant des
 paiements directs complémentaires de la Confédération, dont la production n'est ni intégrée ni biologique
 et qui n'ont pas déposé de demande pour que leur production soit reconnue en tant que telle.
-
 Art. 20 [Teneur du 27. 1. 1999]
 2. Versement
 1 L'OAN [Teneur du 19. 5. 2004] verse les subventions lorsque les conditions définies dans la législation
@@ -502,6 +386,7 @@ Art. 22
 2. Limitation
 Les aides financières accordées sur la base de l'article 21 ne doivent pas dépasser la somme totale de
 500 000 francs par année.
+
 Art. 23 [Teneur du 19. 5. 2004]
 Commission spécialisée des cultures fruitières [Teneur du 19. 5. 2004]
 L’OAN désigne une commission spécialisée des cultures fruitières de sept membres au plus en tant
@@ -538,22 +423,19 @@ appel des données de telle manière que les services lançant l'appel ne puisse
 dont ils ont besoin pour accomplir leurs tâches.
 Art. 25
 Voies de droit
-
 1 Les décisions de l’OAN en matière de subventions selon les articles 15 et 20 peuvent être contestées
 
 par voie d'opposition auprès de celui-ci dans les 30 jours. [Teneur du 19. 5. 2004]
-2 Les mesures administratives adoptées en application de l'article 30 OQL [RS 916.351.0] et les
+2 Les décisions du Laboratoire cantonal peuvent être contestées dans les 30 jours par voie de recours
 
-suspensions de la livraison du lait selon l'article 31 OQL peuvent être contestées par voie d'opposition
-dans les dix jours auprès du SICL. [Teneur du 27. 1. 1999]
-3 Les décisions de la Commission de surveillance du SICL ainsi que les décisions et les décisions sur
+administratif auprès de la Direction de la santé publique et de la prévoyance sociale. [Teneur du 25. 10.
+2006]
+3 Les décisions et les décisions sur opposition de l’OAN peuvent être contestées dans les 30 jours par
 
-opposition de l’OAN peuvent être contestées par voie de recours administratif dans les 30 jours auprès de
-la Direction de l'économie publique. [Teneur du 19. 5. 2004]
+voie de recours administratif auprès de la Direction de l’économie publique. [Teneur du 25. 10. 2006]
 4 La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
 
-administratives [RSB 155.21]; est réservé le recours à l'Office vétérinaire fédéral contre les décisions sur
-opposition du SICL (art. 32, 2e al. OQL). [Teneur du 27. 1. 1999]
+administratives (LPJA) [RSB 155.21]. [Teneur du 25. 10. 2006]
 7. Dispositions transitoires et finales
 Art. 26
 ... [Abrogé le 27. 1. 1999]
@@ -567,6 +449,7 @@ aux résiliations ultérieures, sauf disposition contraire des statuts.
 2 L'OAN [Teneur du 19. 5. 2004] contrôle à la demande de la direction ou d'un membre de la caisse
 
 d'assurance la comptabilité des caisses régies par le droit public.
+
 Art. 28
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
@@ -590,7 +473,6 @@ le chancelier: Nuspliger
 Appendice
 5.11.1997 O
 ROB 97–110; en vigueur dès le 1. 1. 1998
-
 Modifications
 27.1.1999 O
 ROB 99–17; en vigueur dès le 1. 1. 1999 et le 1. 5. 1999
@@ -616,5 +498,19 @@ ECO, OO ECO); en vigueur dès le 1. 5. 2003
 ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
 1. 2004
+
 19.5.2004 O
 ROB 04–41; en vigueur dès le 1. 8. 2004
+25.10.2006 O
+ROB 06–117; en vigueur dès le 1. 1. 2007
+Dispositions transitoires
+1. D’ici à la fin de l’année 2009, la part du canton selon l’article 6a, alinéa 2 pourra atteindre jusqu’à
+40 pour cent des frais de consultation après déduction de la contribution fédérale.
+2. Les données relatives aux clients du Service cantonal d’inspection et de consultation en matière
+d’économie laitière (SICL), fermé au 1er janvier 2007, sur le contrôle de la qualité du lait
+commercialisé seront transmises, en vue des contrôles prescrits par le droit fédéral, aux
+organisations succédant au SICL mandatées par la Confédération.
+3. Les données relatives aux clients du SICL sur la consultation en matière d’économie laitière
+seront transmises, en vue de la consultation pour la production et la transformation laitières, aux
+organisations succédant au SICL mandatées par l’économie laitière. Les intéressés doivent avoir
+l’opportunité d’exiger la destruction des données les concernant avant le transfert.
