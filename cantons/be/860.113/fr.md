@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/102481/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/102495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -640,32 +640,33 @@ consignes de qualité et couvrir leurs frais.
 
 repas.
 Art. 51
-Coûts normatifs 1. Prise en charge
-1 Les coûts normatifs par heure et par enfant se montent à
+Coûts normatifs
+1. Prise en charge
+1 Les coûts normatifs par heure et par enfant se montent à [Alinéa 1 selon teneur du 22. 3. 2007]
 
 a
 
-10,35 francs pour les garderies assurant une prise en charge quotidienne maximale de neuf
-heures pendant au maximum 240 jours par année,
+10.55 francs pour les garderies assurant une prise en charge quotidienne maximale de neuf
+heures par jour pendant au maximum 240 jours par année,
 
 b
 
-10,45 francs pour les écoles de jour et les écoles gardiennes assurant une prise en charge
+10.65 francs pour les écoles de jour et les écoles gardiennes assurant une prise en charge
 quotidienne maximale de sept heures pendant au maximum 195 jours par année,
 
 c
 
-5 francs pour les unités d’accueil de l’après-midi assurant une prise en charge quotidienne
+5.10 francs pour les unités d’accueil de l’après-midi assurant une prise en charge quotidienne
 maximale de quatre heures pendant au maximum 195 jours par année,
 
 d
 
-4 francs pour les cantines assurant une prise en charge quotidienne maximale de deux heures
-pendant au maximum 195 jours par année,
+4.10 francs pour les cantines assurant une prise en charge quotidienne maximale de deux
+heures pendant au maximum 195 jours par année,
 
 e
 
-8 francs pour les parents de jour.
+8.15 francs pour les parents de jour.
 
 2 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les heures d’ouverture
 
@@ -740,9 +741,9 @@ l’alinéa 2. Ces fonds doivent être affectés aux activités des structures d
 normatifs, elle peut porter à la compensation des charges au maximum la somme effectivement versée.
 Art. 57
 Aide individuelle
+
 Les frais de prise en charge dans des structures d’accueil extrafamilial non subventionnées par les
 pouvoirs publics ne peuvent être remboursés à des parents ou des répondants se trouvant dans le
-
 dénuement, dans le cadre de l’aide sociale individuelle, qu’à titre exceptionnel et moyennant approbation
 préalable de l’Office des affaires sociales
 a
@@ -770,7 +771,7 @@ informer, conseiller et soutenir les parents ou les répondants de nourrissons e
 
 b
 
-borienter les parents ou les répondants vers d’autres centres de consultation, spécialistes et
+orienter les parents ou les répondants vers d’autres centres de consultation, spécialistes et
 institutions des domaines sanitaire, éducatif et social et collaborer avec ces derniers.
 
 3 Les activités élargies englobent des cours, des groupes de parole et des projets thématiques liés à
@@ -819,6 +820,7 @@ avantageuse.
 que tous les parents ou répondants domiciliés dans le bassin de population puissent en bénéficier.
 Art. 62
 4. Personnel
+
 1 Le personnel des centres de puériculture doit disposer d’une formation d’infirmier ou infirmière en
 
 hygiène maternelle et pédiatrie.
@@ -866,6 +868,8 @@ le chancelier: Nuspliger
 Appendice
 4.5.2005 O
 ROB 05–54; en vigueur dès le 1. 8. 2005
-Modification
+Modifications
 24.8.2005 O
 ROB 05–103; en vigueur dès le 1. 8. 2005
+22.3.2007 O
+ROB 07–42; en vigueur dès le 1. 1. 2007
