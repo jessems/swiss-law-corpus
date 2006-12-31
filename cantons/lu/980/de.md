@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/57145/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10820"
 format: "pdf"
 ---
@@ -67,9 +67,11 @@ Ausnahmen
 
 Im Gastgewerbe findet das Gesetz keine Anwendung auf
 
-a. Spitäler, Heilanstalten, Heime und Internate, soweit Speisen und Getränke nicht an Dritte abgegeben
-werden; Personal und Besucher und Besucherinnen gelten nicht als Dritte,
+a.
 
+Spitäler, Heilanstalten, Heime und Internate, soweit Speisen und Getränke nicht an Dritte abgegeben
+
+werden; Personal und Besucher und Besucherinnen gelten nicht als Dritte,
 b. Personalrestaurants und Kantinen, soweit Speisen und Getränke nicht an Dritte abgegeben werden,
 c. alkoholfreie Jugendlokale, sofern sie an einem festen Standort und nicht gewinnorientiert im Auftrag der
 Einwohner- oder Kirchgemeinde durch eine Fachperson geführt werden,
@@ -119,13 +121,12 @@ Zeitspanne, in der sie durchgeführt werden dürfen. Er regelt das Bewilligungsv
 
 II. Bewilligungen
 §5
-1
 
 Bewilligungspflicht
 
 Wer eine Tätigkeit gemäss § 2 ausüben will, bedarf einer Bewilligung, soweit sie nicht unter die
-
 Ausnahmen nach § 3 fällt.
+1
 
 Die Änderung der Betriebsart, die räumliche Veränderung, die Vergrösserung oder Verkleinerung sowie die
 örtliche Verlegung sind ebenfalls bewilligungspflichtig.
@@ -265,9 +266,9 @@ durch Ausweise anderer Kantone.
 
 Der Regierungsrat regelt das Nähere der Prüfung und des Prüfungsnachweises, die Voraussetzungen für die
 Anerkennung der Abschlusszeugnisse von gastgewerblichen Fachschulen und der Ausweise anderer Kantone
+in der Verordnung.
 2
 
-in der Verordnung.
 § 12
 
 Räumlich-technische Voraussetzungen
@@ -332,6 +333,7 @@ d. wenn die Bewilligungsabgaben trotz Mahnungen nicht fristgerecht entrichtet we
 In dringenden Fällen können vorsorgliche Massnahmen angeordnet werden.
 
 V. Wirtschaftspolizeiliche Bestimmungen
+
 1. Allgemeine Bestimmungen
 
 § 16
@@ -392,6 +394,7 @@ Alkoholfreie Getränke
 
 In gastgewerblichen Betrieben mit Alkoholausschank sind mindestens drei alkoholfreie Getränke
 preisgünstiger anzubieten als die gleiche Menge des billigsten alkoholhaltigen Getränks.
+
 § 20
 
 Gästekontrolle
@@ -526,8 +529,6 @@ a.
 
 für Beherbergungsbetriebe
 
-b. für Restaurationsbetriebe
-
 Fr.
 
 300.–
@@ -536,6 +537,9 @@ bis
 
 Fr. 6 000.–
 
+b. für Restaurationsbetriebe
+c.
+
 Fr.
 
 200.–
@@ -543,11 +547,6 @@ Fr.
 bis
 
 Fr. 4 000.–
-
-c.
-
-für regelmässige Tanz- und
-Tanzdarbietungsbetriebe
 
 Fr. 1 000.–
 
@@ -574,6 +573,9 @@ Fr.
 bis
 
 Fr. 4 000.–
+
+für regelmässige Tanz- und
+Tanzdarbietungsbetriebe
 
 d. für Verpflegungsstände im Freien
 
@@ -625,15 +627,15 @@ Bewilligungsabgabe anteilsmässig.
 3
 
 VII. Zuständigkeit
-§ 31
 
+§ 31
 Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei 2a zuständig.
 
 VIII. Strafbestimmungen
 § 32
 1
 
-Strafen
+Strafe 2b
 
 Mit Busse bis 5000 Franken werden bestraft
 
@@ -641,9 +643,9 @@ a. vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 5, 8, 12 Absat
 Absätze 1 und 2, 18, 19, 20, 21 Absätze 1 und 2, 22, 23, 24 Absatz 1 und 25 Absatz 2,
 b. vorsätzliches oder fahrlässiges Nichtbeachten von Auflagen und Bedingungen in Bewilligungen.
 
-In besonders schweren Fällen und bei Rückfall kann auf Haft oder Busse bis 1 0000 Franken erkannt
-werden. Haft und Busse können miteinander verbunden werden.
 2
+
+In besonders schweren Fällen und bei Rückfall kann auf Busse bis 1 0 000 Franken erkannt werden. 2b
 
 3
 
@@ -730,3 +732,51 @@ Luzern, 15. September 1997
 Im Namen des Grossen Rates
 Der Präsident: Josef Wermelinger
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1997 2527 und G 1997 401
+1 GR 1996 1280
+2 SR 680
+2a Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+2b Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277),
+wurden die Sachüberschrift und der Absatz 2 neu gefasst.
+3 SRL Nr. 40
+4 SRL Nr. 650
+5 G XVIII 432 (SRL Nr. 980)
+6 G 1986 254 und 261 (SRL Nr. 994)
+7 Die Referendumsfrist lief am 19. November 1997 unbenützt ab (K 1997 3085).
+
+Tabelle der Änderungen des Gesetzes über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbegesetz) vom 15. September 1997 (G 1997 401)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+1.
+
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 2006 2147
+
+G 2006 277
+
+§ 32
+
+geändert
+
+1
