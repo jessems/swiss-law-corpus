@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2006-07-10"
-source: "https://www.lexfind.ch/tolv/172489/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/172490/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -246,49 +246,42 @@ Art. 30 Congés spéciaux
 1 Les membres du corps enseignant ont droit aux congés spéciaux suivants :
 a)
 
-mariage
+mariage ou partenariat enregistré
 
-1 semaine avec traitement plein
+1 semaine avec traitement plein (6)
 
-b)
+b) mariage ou partenariat enregistré d'un enfant, d'un frère, d'une sœur, d'un beau-frère, d'une belle-sœur, d'un enfant
+du conjoint ou partenaire enregistré
+Dans les autres cas d'invitation à un mariage ou à un partenariat enregistré, une retenue de la moitié du
+traitement est opérée
 
-mariage d'un enfant, d'un frère, d'une soeur, d'un beau-frère, d'une belle-soeur, d'un enfant du
-conjoint
+1 jour (6)
 
-1 jour
-
-Dans les autres cas d'invitation à un mariage, une retenue de la moitié du traitement est opérée;
 c)
-
-naissance d'un enfant
 
 5 jours
 
-d)
+naissance d'un enfant
 
-décès du conjoint, du père, de la mère, d'un enfant
+d) dècès du conjoint, du partenaire enregistré, du père, de la mère, d'un enfant
 
-1 semaine
+1 semaine (6)
 
 e)
 
-décès d'un ascendant ou d'un descendant au 2 e degré
-
 3 jours
 
-f)
+décès d'un ascendant ou d'un descendant au 2 e degré
 
-décès d'un ascendant ou d'un descendant au 1 er degré du conjoint
+f) décès d'un ascendant ou d'un descendant au 1 er degré du conjoint ou du partenaire enregistré
 
-2 jours
+2 jours (6)
 
-g)
+g) décès d'un ascendant ou descendant au 2 e degré du conjoint ou du partenaire enregistré, d'un oncle, d'une tante,
 
-décès d'un ascendant ou d'un descendant au 2 e degré du conjoint, d'un oncle, d'une tante, d'un
-neveu, d'une nièce
+1 jour (6)
 
-1 jour
-
+d'un neveu, d'une nièce
 h)
 
 décès d'un frère, d'une soeur, d'un beau-frère, d'une belle-soeur, d'un gendre, d'une bru
@@ -301,17 +294,16 @@ décès d'autres personnes : temps nécessaire pour assister aux obsèques
 
 ½ jour à 1 jour
 
-j)
+j) maladie grave de père, mère, conjoint ou partenaire enregistré, enfant ou d'une personne en faveur de laquelle le
+membre du personnel remplit une obligation d'entretien, et qui fait ménage commun avec lui
 
-maladie grave des père, mère, conjoint, enfant ou personne en faveur de laquelle l'intéressé
-remplit une obligation d'entretien et qui fait ménage commun avec lui
+3 semaines par année moyennant certificat médical dès
+le 1er jour (sauf pour les enfants jusqu'à 6 ans)
 
-3 semaines par année, moyennant certificat médical dès le 1 er
-jour (sauf pour les enfants jusqu'à 6 ans)
+ou lorsque ces personnes ne font pas ménage commun avec l'intéressé
 
-ou lorsque ces personnes ne font pas ménage commun avec le membre du personnel
-
-2 semaines par année, avec retenue d'un quart du traitement
+2 semaines par année, avec retenue d'un quart du
+traitement(6)
 
 k)
 
@@ -325,7 +317,6 @@ un congé sans retenue de traitement est accordé pour assister aux séances con
 
 2 La date du congé coïncide avec l'événement qui le justifie.
 3 L'autorité scolaire est compétente pour fixer, d'entente avec l'intéressé, les modalités du congé.
-
 Art. 31 Congé maternité et congé parental
 1 En cas de maternité, l'intéressée a droit à un congé pour son accouchement, pour autant qu'elle soit engagée pour une durée supérieure à trois mois.
 2 La durée de ce congé est fixée :
@@ -391,9 +382,6 @@ Exigence d'une expérience professionnelle ou artistique dans le domaine d'ensei
 
 Le tableau ci-après fixe le traitement initial, selon l'expérience professionnelle ou artistique acquise, sous réserve de l'article 36, alinéa 3, du présent règlement.
 Années d'expérience professionnelle ou artistique après l'obtention du diplôme HES ou équivalent Position dans la classe de traitement
-
-Art. 38(1) Titre supérieur
-
 3
 
 0
@@ -438,6 +426,7 @@ Art. 38(1) Titre supérieur
 
 10
 
+Art. 38(1) Titre supérieur
 Pour un titre d'une haute école, supérieur à celui qui est exigé à l'engagement, une annuité est octroyée à l'engagement ou dès le mois qui suit l'obtention du titre. Demeurent réservées
 les dispositions particulières relatives aux assistantes et assistants HES, selon l'article 42 du présent règlement.
 Art. 39 Transfert
@@ -565,9 +554,9 @@ ans après cette période.
 Chapitre VIII Sanctions
 Art. 48 Enumération
 Les sanctions disciplinaires sont les suivantes, par ordre croissant de gravité :
+
 a) prononcée par le supérieur hiérarchique :
 1° l'avertissement;
-
 b) prononcée par la directrice générale ou le directeur général HES :
 2° le blâme;
 c) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
@@ -651,9 +640,9 @@ personnalité et n'appartenant pas à la fonction publique le soin de procéder 
 4 A l'issue de l'enquête interne, le secrétariat général communique, à bref délai, la mesure prise à la personne plaignante et à la personne mise en cause. Cette mesure peut faire l'objet
 d'un recours au Conseil d'Etat conformément à l'article 67, alinéa 6, du présent règlement.
 Art. 58 Egalité entre femmes et hommes
+
 1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l'égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l'essai préalable de conciliation,
 conformément à la loi d'application de la loi fédérale sur l'égalité entre femmes et hommes, du 28 mai 1998.
-
 2 Les dispositions de la loi d'application de la loi cantonale sur l'égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
 3 En cas de non-conciliation, le demandeur peut recourir à la commission de recours dans les 30 jours qui suivent l'échec de la tentative de conciliation, selon l'article 67, alinéas 1 à 4,
 du présent règlement.
@@ -732,8 +721,8 @@ Art. 72 Affectation
 1 Le membre du corps professoral HES peut être appelé à exercer son activité dans d'autres écoles ou établissements de formation HES en Suisse romande. (2)
 2 Le droit du département de confier à l'intéressé une fonction ou un enseignement, le cas échéant dans un autre type ou niveau d'enseignement que celui pour lequel il a été engagé,
 demeure réservé.
-Art. 73 Contrat
 
+Art. 73 Contrat
 1 Le contrat d'engagement fait l'objet d'une lettre adressée à l'intéressé par la direction de l'école.
 2 La lettre d'engagement mentionne notamment :
 a) la délégation de pouvoirs du département à l'autorité d'engagement;
@@ -819,7 +808,6 @@ dernier traitement mensuel par période de 5 années passées au service de l'Et
 7 Les statuts de la caisse de prévoyance sont réservés.
 
 Chapitre II Professeure ou professeur HES
-
 Art. 84 Responsabilités
 1 La ou le professeur HES est responsable de l'enseignement et de la recherche, et des tâches de gestion et d'organisation qui y sont liées, dans les domaines hautement spécialisés
 qui lui sont attribués au sein de l'école.
@@ -902,6 +890,7 @@ Art. 90(1) Responsabilités
 La ou le professeur invité, chargé d'un enseignement et/ou d'une recherche, exerce des fonctions analogues à celles prévues aux articles 84 et 87 du présent règlement.
 Art. 91 Autres caractéristiques liées à la fonction
 1 Il est engagé pour une période de 3 mois à 1 an. Son engagement peut exceptionnellement être renouvelé mais en aucun cas dépasser 3 ans.
+
 2 Il est rattaché, sur le plan administratif, à une école genevoise HES.
 
 Titre III Dispositions particulières relatives au corps intermédiaire
@@ -981,10 +970,10 @@ de recours, ainsi que de toute mesure que l'expérience ou les circonstances ren
 a) veiller à la diffusion de toute information concernant les écoles HES, d'une part, et les associations professionnelles, d'autre part;
 b) favoriser l'échange de l'information entre les directions d'enseignement, d'école, ainsi qu'entre celles-ci et les administrations fédérales, régionales et cantonales; (1)
 c) examiner les problèmes généraux relatifs à la formation et au perfectionnement professionnels;
+
 d) faire toute remarque, critique ou suggestion propres à atteindre les buts assignés à l'organisation des écoles ou des sites HES; (1)
 e) s'assurer que les conditions et les procédures d'engagement, de nomination, d'affectation et de mise au concours présentent toute garantie d'objectivité;
 f) veiller au respect des autres dispositions relatives au statut des membres du corps enseignant HES;
-
 g) se prononcer sur les problèmes du cahier des charges général des membres du corps enseignant HES;
 h) se préoccuper de la salubrité, de l'hygiène des locaux et de la prévention des accidents en relation avec la commission de coordination pour la prévention des risques
 professionnels au sein de l'Etat, instituée par le règlement concernant la protection de la santé et de la sécurité du travail au sein de l'administration cantonale, du 28 juillet 1999;
@@ -1066,7 +1055,11 @@ a. : 9° cons.
 5. n. : (d.: 98/2
 98/3) 98/2;
 n.t. : 11/1-2, 33/3, 75/3, 82/3, 96/3, 97/1
+6. n.t. : 30/1a, 30/1b, 30/1d, 30/1f, 30/1g, 30/1j
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
 
 11.05.2005 01.07.2005
 23.11.2005 01.01.2006
 28.06.2006 10.07.2006
+01.11.2006 01.01.2007
