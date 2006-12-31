@@ -4,15 +4,15 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l'importation de poudre de lait entier"
 lang: "fr"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20060501-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFE
 concernant le montant des aides pour les
-produits laitiers et les dispositions relatives à
-l’importation de poudre de lait entier1
+produits laitiers et les dispositions relatives
+à l’importation de poudre de lait entier1
 
 916.350.21
 
@@ -33,7 +33,7 @@ Montant des aides
 pays et celui des aides à l’exportation de fromage sont fixés dans l’annexe.
 2 L’aide à l’exportation de produits laitiers visés à l’art. 12, al. 1, let. b, OSL s’élève
 
-à 27 centimes par équivalent lipido-protéique. Un équivalent lipido-protéique correspond à la teneur d’un kilogramme de lait en matière grasse et en protéine (73 g).6
+à 16 centimes par équivalent lipido-protéique. Un équivalent lipido-protéique correspond à la teneur d’un kilogramme de lait en matière grasse et en protéine (73 g).6
 3 ...7
 
 Art. 2 et 38
@@ -61,8 +61,8 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 10 nov. 2004, en vigueur depui
 Nouvelle teneur selon le ch. I de l’O du DFE du 21 déc. 2001, en vigueur depuis le
 1er mai 2002 (RO 2002 1100).
 6
-Nouvelle teneur selon le ch. I de l’O du DFE du 10 nov. 2004, en vigueur depuis le
-1er mai 2005 (RO 2004 4979).
+Nouvelle teneur selon le ch. I de l’O du DFE du 1er mars 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 1141).
 7
 Introduit par le ch. I de l’O du DFE du 26 nov. 2003 (RO 2003 5495). Abrogé par le ch. I
 de l’O du DFE du 10 nov. 2004, avec effet au 1er mai 2005 (RO 2004 4979).
@@ -142,7 +142,7 @@ Dénomination du produit
 
 Aide
 en fr./kg
-à partir du 1er juillet 2005
+à partir du 1er janvier 2007
 
 1
 
@@ -151,28 +151,28 @@ Promotion des ventes dans le pays
 1.1
 
 Beurre (utilisation artisanale et industrielle)
-– emballages de 1 kg (plaque)
-– emballages de 1 kg (beurre en feuille)
+– emballages de 1 kg [plaque]
+– emballages de 1 kg [beurre en feuille]
 – emballages de plus de 1 kg
 
-1.60
-1.80
-2.09
+0.40
+0.51
+0.80
 
 Beurre déshydraté
 – beurre fondu (BF) et fractions de matière grasse
 du lait
 – crème à rôtir
 
-3.30
-3.30
+1.73
+1.73
 
 1.2
 
 1.3
 
 Matière grasse du lait contenue dans les glaces
-– crème 35 % de matière grasse transformée en glaces 1.15
+– crème 35 % de matière grasse transformée en glaces 0.62
 
 1.4
 
@@ -189,30 +189,29 @@ Lait écrémé
 – Miprotein®
 – Ledor®
 
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
+0.055
+0.055
+0.055
+0.055
+0.055
+0.055
 
 Poudre de lait entier et lait concentré
 – PLE 26 % MG/ES, en cas de renonciation
 à l’importation
 
-0.67
+0.53
 
 1.5
 
 9
 
-0.07
-0.07
-0.77
+0.055
+0.055
+0.605
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 10 juin 2005 (RO 2005 2547). Mise à
-jour selon le ch. I de l’O du DFE du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 1139).
+Nouvelle teneur selon le ch. II de l’O du DFE du 1er mars 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 1141).
 
 3
 
@@ -222,19 +221,17 @@ Agriculture
 
 Dénomination du produit
 
+Aide
+en fr./kg
+à partir du 1er janvier 2007
+
 2
 
 Aides à l’exportation
 
 2.1
 
-Fromages exportés vers d’autres
-pays que ceux de l’UE
-
-Aide
-en fr./kg
-à partir du 1er juillet 2005
-
+Fromages exportés vers d’autres pays que ceux de l’UE
 Numéros du tarif
 
 – emmental
@@ -261,13 +258,13 @@ ex 0406.9099
 0406.4081, 9091
 0406.4089, 9099
 
-1.30
-1.30
-1.00
-1.30
-0.60
-0.60
-1.30
-0.60
-0.60
-0.60
+0.70
+0.70
+0.40
+0.70
+0.40
+0.40
+0.70
+0.40
+0.40
+0.40
