@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "171.1"
 title: "Gesetz über Organisation und Verwaltung der Gemeinden"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/67415/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13143"
 format: "pdf"
 ---
@@ -185,7 +185,7 @@ Art. 15
 3. Strafbestimmungen
 
 Die Gemeinden können in ihren Verordnungen und Reglementen sowie in den sich darauf stützenden ergänzenden
-Vorschriften Busse oder Haft androhen, soweit nicht eidgenössische oder kantonale Strafvorschriften anzuwenden sind.
+Vorschriften Busse 28 androhen, soweit nicht eidgenössische oder kantonale Strafvorschriften anzuwenden sind.
 Art. 16
 
 Gemeindeaufgaben
@@ -300,12 +300,12 @@ den Namen der Gemeinde;
 
 den Wortlaut des Begehrens;
 
-3.
+3. 28
 
-den Hinweis «Gemäss Art. 282 des Schweizerischen Strafgesetzbuches 2 wird mit Gefängnis oder mit Busse
-bestraft, wer unbefugt an einem Initiativ- oder Referendumsbegehren teilnimmt, oder wer das Ergebnis einer
-Unterschriftensammlung zur Ausübung der Initiative oder des Referendums fälscht, insbesondere durch
-Hinzufügen, Ändern, Weglassen oder Streichen von Unterschriften».
+den Hinweis: "Gemäss Art. 282 des Schweizerischen Strafgesetzbuches 2 wird bestraft, wer unbefugt an
+einem Initiativ- oder Referendumsbegehren teilnimmt oder wer das Ergebnis einer Unterschriftensammlung zur
+Ausübung der Initiative oder des Referendums fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder
+Streichen von Unterschriften."
 
 Art. 23
 
@@ -1102,11 +1102,8 @@ die im Einzelfall Gemeindegebiete von insgesamt bis 3000 m2 Fläche betreffen.
 
 Art. 89
 
-4. Strafkompetenz
+... 28
 
-Der administrative Rat kann durch Strafbefehle Geldbussen aussprechen, wenn ihm durch die kantonale Gesetzgebung
-hiefür eine Kompetenz eingeräumt wird; Strafbefehle sind den Betroffenen entweder durch die Post mit
-eingeschriebenem Brief oder durch Boten zuzustellen.
 Art. 90
 
 5. Rechtsstreitigkeiten
@@ -1309,14 +1306,13 @@ Art. 107
 1 Die Finanzkommission erstattet der Gemeindeversammlung Bericht.
 2 Sie stellt der Gemeindeversammlung Antrag auf Genehmigung oder Rückweisung der Rechnungen und nimmt zum
 Voranschlag und den übrigen von ihr geprüften Geschäften Stellung.
-
 3 Stellt die Finanzkommission Fehler oder Ordnungswidrigkeiten fest, hat sie der betreffenden Behörde oder
 Verwaltungsstelle unter Kenntnisgabe an den administrativen Rat Gelegenheit zu geben, den Mangel zu beheben, bevor
 sie Bericht an die Gemeindeversammlung oder die Aufsichtsbehörde erstattet.
 4 Stellt die Finanzkommission erhebliche Pflichtverletzungen, Missstände oder strafbare Handlungen fest oder besteht
+
 ein entsprechender Verdacht, erstattet sie dem administrativen Rat unverzüglich Bericht unter Mitteilung an die
 kantonale Aufsichtsbehörde.
-
 Art. 108
 
 Übrige Kommissionen
@@ -1617,8 +1613,8 @@ Wahl
 
 1 Die Mitglieder des Regierungsrates sowie des Gemeinderates dürfen dem Einwohnerrat nicht angehören.
 2 Im übrigen sind die Bestimmungen des Behördengesetzes 5 über die Wahlvoraussetzungen bei der Wahl des
-Einwohnerrates anzuwenden.
 
+Einwohnerrates anzuwenden.
 Art. 130
 
 2. Verhältniswahl
@@ -1700,8 +1696,8 @@ Ziff. 10;
 8.
 
 die Beschlussfassung über Ausgaben für den Unterhalt der im Besitz der Gemeinde stehenden Gebäude und
-
 Anlagen ohne Rücksicht auf Ziffer 4, jedoch unter Vorbehalt von Art. 88 Abs. 2 Ziff. 8;
+
 9.
 
 die Ermächtigung zur Aufnahme öffentlicher Anleihen;
@@ -1782,9 +1778,9 @@ Art. 137
 2. Öffentlichkeit
 
 1 Die Sitzungen des Einwohnerrates sind im Rahmen der Gesetzgebung öffentlich.
-2 Der Einwohnerrat kann die Durchführung der geheimen Verhandlung beschliessen, wenn dies im Interesse
-der öffentlichen Ordnung oder aus andern wichtigen Gründen als geboten erscheint; über den Antrag auf Durchführung
-der geheimen Verhandlung wird unter Ausschluss der Öffentlichkeit beraten und abgestimmt.
+2 Der Einwohnerrat kann die Durchführung der geheimen Verhandlung beschliessen, wenn dies im Interesse der
+öffentlichen Ordnung oder aus andern wichtigen Gründen als geboten erscheint; über den Antrag auf Durchführung der
+geheimen Verhandlung wird unter Ausschluss der Öffentlichkeit beraten und abgestimmt.
 3 Bild- und Tonaufnahmen dürfen nur gemacht werden, wenn es durch den Einwohnerrat bewilligt wird.
 4 Die Beschlüsse des Einwohnerrates sind zu veröffentlichen.
 
@@ -1806,6 +1802,7 @@ Aufgaben und Befugnisse
 
 1 Die Aufgaben und Befugnisse des Gemeinderates richten sich nach Art. 86 bis 90.
 2 Vorbehalten bleibt Art. 134 Ziffern 2, 5 und 8.
+
 3 Für die Erteilung der Prozessvollmacht ist anstelle der Gemeindeversammlung der Einwohnerrat zuständig.
 
 III.
@@ -1881,7 +1878,6 @@ Art. 146
 1 Der Austritt darf nicht zur Unzeit erfolgen, in Schulgemeindeverbänden nur auf das Ende eines Schuljahres, in
 andern Gemeindeverbänden nur auf das Ende eines Kalenderjahres.
 2 Gemeindeverbände, die zur Erfüllung ihrer Aufgaben kostspieliger, nach der Zahl und Grösse der
-
 Verbandsgemeinden bemessener Anlagen bedürfen, können in den Statuten den Austritt für eine bestimmte längere Zeit
 ausschliessen oder davon abhängig machen, dass die austretende Gemeinde einen ihrer Beteiligung am Verband
 entsprechenden Anteil der noch nicht getilgten Anlageschulden des Verbandes übernimmt.
@@ -1979,6 +1975,7 @@ Inhalt
 
 Die Statuten ordnen im Rahmen der Gesetzgebung die Organisation und das Verfahren des Gemeindeverbandes und
 haben Bestimmungen zu enthalten über:
+
 1.
 
 den Namen, den Zweck und die Dauer des Gemeindeverbandes;
@@ -2080,7 +2077,6 @@ Art. 160
 
 1 Die Mitglieder der Delegiertenversammlung werden von den einzelnen Gemeinden nach Massgabe der Statuten auf
 die Amtsdauer des Landrates gewählt.
-
 2 Jede Gemeinde hat Anspruch auf mindestens zwei Sitze; in Gemeindeverbänden, denen mehr als zwei Gemeinden
 angehören, darf keine Gemeinde mehr als die Hälfte aller Sitze besetzen.
 
@@ -2090,6 +2086,7 @@ Art. 161
 
 1 Die Delegiertenversammlung trifft alle Vorkehren und fasst alle Beschlüsse, die zur Erfüllung des Zweckes des
 Gemeindeverbandes notwendig sind.
+
 2 Der Delegiertenversammlung obliegen insbesondere:
 
 1.
@@ -2297,6 +2294,7 @@ Art. 171
 1 Der Gemeindeverband kann für die beanspruchten Leistungen Gebühren erheben.
 2 Weitere natürliche und juristische Personen sowie Kapitalgesellschaften, welchen die vom Gemeindeverband
 ausgeübte Tätigkeit wirtschaftliche Vorteile bringt, können zu angemessenen Beitragsleistungen herangezogen werden.
+
 3 Der Gemeindeverband kann im Rahmen der Statuten über die Gebühren und Beiträge der Begünstigten in einem
 Reglement nähere Bestimmungen aufstellen.
 
@@ -2391,6 +2389,7 @@ Art. 176d
 5. Wirtschaftlichkeit 20
 
 Für jedes Vorhaben ist bei der Ausführung jene Variante zu wählen, die bei der gegebenen Zielsetzung für die
+
 Aufgabenerfüllung die optimale kostengünstigste Kombination der personellen und sachlichen Mittel bringt.
 Art. 176e
 
@@ -2473,6 +2472,7 @@ Art. 177f
 7. Sollprinzip 20
 
 1 Die Ausgaben sind zu verbuchen, wenn sie geschuldet sind, die Einnahmen, wenn sie in Rechnung gestellt werden.
+
 2 Die Verbuchung der Guthaben und Verpflichtungen ist zusammen mit den zeitlichen Abgrenzungen spätestens am
 Ende des Rechnungsjahres vorzunehmen.
 
@@ -2535,7 +2535,6 @@ Eventualverpflichtungen 20
 
 Bürgschaften und sonstige Garantien sowie Pfandbestellungen zugunsten Dritter sind in einem Zusatz zur
 Bestandesrechnung aufzuführen.
-
 Art. 183
 
 Bewertungsgrundsätze 20
@@ -2543,6 +2542,7 @@ Bewertungsgrundsätze 20
 1 Die Aktiven werden zu ihrem Beschaffungs- oder Herstellungswert unter Berücksichtigung der den Umständen
 angemessenen Wertberichtigung bilanziert.
 2 Bei der Übertragung vom Finanz- ins Verwaltungsvermögen wird diesem der Beschaffungs- oder Herstellungswert
+
 belastet; der Übertragungswert darf jedoch den Verkehrswert nicht übersteigen.
 3 Die Verluste beziehungsweise Veräusserungsgewinne aus dem vorsorglichen Landerwerb für Spezialfinanzierungen
 sind diesen zu belasten beziehungsweise gutzuschreiben.
@@ -2607,7 +2607,6 @@ Landrat setzt die Abschreibungssätze fest und kann Ausnahmen vorsehen.
 2 Auf Darlehen und Beteiligungen des Verwaltungsvermögens sind nach kaufmännischen Grundsätzen
 Abschreibungen vorzunehmen.
 3 Der Bilanzfehlbetrag ist unter Berücksichtigung der Konjunkturlage mittelfristig abzuschreiben.
-
 4 Für die Abschreibungen der Anstalten gelten die entsprechenden Sonderbestimmungen.
 
 Art. 184d
@@ -2615,6 +2614,7 @@ Art. 184d
 Interne Verrechnungen 20
 
 1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen einzelnen Rechnungsabschnitten.
+
 2 Interne Verrechnungen sind vorzunehmen, wenn sie für die genauere Rechnungsstellung gegenüber Dritten und
 Spezialfinanzierungen, für die Sicherstellung der wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit von
 Rechnungen erforderlich sind.
@@ -2691,14 +2691,13 @@ Zusatzkredit 20
 
 1 Zeigt sich vor oder während der Ausführung eines Projektes, dass der bewilligte Verpflichtungskredit nicht ausreicht,
 ist ein Zusatzkredit vor dem Eingehen neuer Verpflichtungen einzuholen.
-
 2 Enthält der Verpflichtungskredit eine Preisstandklausel, werden die teuerungsbedingten Mehrkosten durch den
 administrativen Rat bewilligt, soweit sie effektiv ausgewiesen sind. Bei einem Preisrückgang vermindert sich der Kredit
 entsprechend.
 3 Ist das Einholen eines Zusatzkredites vor dem Eingehen von Verpflichtungen nur mit bedeutenden nachteiligen
+
 Folgen möglich, hat der administrative Rat die Aktivbürger anlässlich der nächstfolgenden Gemeindeversammlung über
 die zu erwartenden Mehrausgaben zu informieren.
-
 Art. 187d
 
 Voranschlagskredit 20
@@ -2776,6 +2775,7 @@ Rechnung 20
 1. allgemein
 
 1 Die Verwaltungsrechnung ist gleich aufgebaut und wird nach den gleichen Grundsätzen geführt wie der Voranschlag.
+
 2 Die Verwaltungsrechnung ist zu ergänzen durch:
 
 1.
@@ -2874,10 +2874,11 @@ Art. 197
 
 Mittelbeschaffung 20
 1. Gemeindesteuern
-
 a) allgemein
+
 Die Gemeinden können für die Erfüllung ihrer Aufgaben Steuern nach Massgabe der kantonalen Gesetzgebung
 erheben.
+
 Art. 197a
 
 b) Steuerfuss 20
@@ -2954,11 +2955,11 @@ Finanzkompetenz 20
 1. Höhe der Ausgaben
 
 1 Die Gemeindeordnung legt im Rahmen der Gesetzgebung fest, über welche einmalige Ausgaben und jährlich
-
 wiederkehrende Ausgaben der administrative Rat, und bei der ausserordentlichen Organisation der Einwohnerrat, frei
 bestimmen können, wobei die Höhe der Beträge nach der Art der Aufgabe abgestuft werden kann; die
 Gemeindeordnung kann bestimmen, dass auch anderen Gemeindebehörden oder -kommissionen für ihren
 Aufgabenbereich eine beschränkte Finanzkompetenz zukommt.
+
 2 Von der Finanzkompetenz darf nicht Gebrauch gemacht werden, wenn die Stimmberechtigten beziehungsweise der
 Einwohnerrat gegenteilig entschieden haben.
 3 Wo der Voranschlag für bestimmte Aufgaben Mittel bereitstellt, ist der administrative Rat beziehungsweise der
@@ -3122,8 +3123,8 @@ Art. 209
 1 Mitglieder von Behörden sowie Beamte können unabhängig von Art. 208 aus wichtigen Gründen, namentlich wegen
 Untauglichkeit zur Amtsausübung, durch den Regierungsrat ihres Amtes enthoben werden.
 2 Die Bestimmungen des Behördengesetzes 5 beziehungsweise des Beamtengesetzes 6 sind sinngemäss
-anzuwenden.
 
+anzuwenden.
 Art. 210
 
 4. Strafverfahren
@@ -3141,6 +3142,7 @@ leisten, oder bei denen aus andern Gründen, insbesondere wegen der Unmöglichke
 die finanziellen Verpflichtungen zu erfüllen, eine gesetzmässige und geordnete Verwaltung nicht mehr gewährleistet ist,
 entzieht der Regierungsrat die Selbstverwaltung ganz oder teilweise so lange, als es die Interessen des Kantons und der
 beaufsichtigten Gemeinde beziehungsweise des Gemeindeverbandes erfordern.
+
 2 Der Regierungsrat bestellt für eine solche Gemeinde oder einen solchen Gemeindeverband einen oder mehrere
 Sachverwalter, welche die Verwaltung anstelle der sonst zuständigen Organe auf Kosten der Gemeinde
 beziehungsweise des Gemeindeverbandes vorschriftsgemäss besorgen.
@@ -3161,8 +3163,8 @@ Aufsichtsbeschwerde einreichen.
 Kenntnis erhalten hat oder erhalten haben muss, mindestens aber solange der vorschriftswidrige Tatbestand besteht,
 eingereicht werden.
 3 Im übrigen finden auf sie die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege 11 sinngemäss
-Anwendung.
 
+Anwendung.
 Art. 213
 
 Verwaltungsbeschwerde
@@ -3298,19 +3300,7 @@ weitergezogen werden.
 
 Art. 223
 
-Rechtsmittel in Strafsachen
-
-1 Gegen einen Strafbefehl des administrativen Rates gemäss Art. 89 kann der Gebüsste beim administrativen Rat
-unter Ausschluss der Verwaltungsbeschwerde binnen 20 Tagen schriftlich Einsprache erheben; dadurch wird der
-Strafbefehl aufgehoben.
-2 Der administrative Rat kann auf die Einsprache eintreten und entweder auf Freispruch erkennen oder einen neuen
-Strafbefehl erlassen; für diesen gilt das Einspracheverfahren gemäss Abs. 1.
-3 Statt auf eine erste oder spätere Einsprache einzutreten, kann der administrative Rat die Sache an das Strafgericht
-
-überweisen, welches endgültig entscheidet; für Untersuchung und Urteil sind die Vorschriften über die Strafrechtspflege
-sinngemäss anzuwenden.
-4 Schuldhaft unbezahlt gebliebene Bussen werden durch jene Instanz in Haft umgewandelt, deren Strafentscheid in
-Rechtskraft erwachsen ist.
+... 28
 
 Art. 224
 
@@ -3332,8 +3322,12 @@ Art. 225
 
 Strafbestimmung
 
+Art. 225
+
+Strafbestimmung
+
 Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der sich darauf stützenden Erlasse und Verfügungen
-werden, wo nicht Strafnormen des Bundesrechtes zur Anwendung gelangen, mit Busse oder Haft bestraft.
+werden, wo nicht Strafnormen des Bundesrechtes zur Anwendung gelangen, mit Busse 28 bestraft.
 Art. 226
 
 Gemeindeordnung
@@ -3382,6 +3376,7 @@ Art. 231
 Wahlen
 
 1 Bis zum Erlass der Verfahrensvorschriften des Landrates über die Urnenabstimmung 9 hat der Regierungsrat durch
+
 verbindliche Weisungen, die nicht dem fakultativen Referendum unterstehen, die erforderlichen Vorschriften zu erlassen.
 2 Die im Jahre 1974 durchzuführenden Wahlen in den Landrat und die administrativen Räte sind bis zum 9. Juni
 vorzunehmen.
@@ -3430,7 +3425,7 @@ dem Erlass der Gemeindeordnung, spätestens aber auf den 1. Januar 1976 in Kraft
 Endnoten
 1
 
-A 1974, 776
+A 1974, 776; vom Bund genehmigt am 18. Dezember 1996
 
 2
 
@@ -3538,3 +3533,7 @@ Fassung gemäss Landratsbeschluss vom 26. Januar 2005, A 2005, 153, 1258; in Kra
 27
 
 Fassung gemäss Landratsbeschluss vom 15. Februar 2006, A 2006, 238, 666; in Kraft seit 1. Mai 2006
+
+28
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
