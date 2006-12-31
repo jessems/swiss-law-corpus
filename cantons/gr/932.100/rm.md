@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.100"
 title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
 lang: "rm"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/39864/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39865/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7760"
 format: "pdf"
 ---
@@ -274,6 +274,14 @@ Regenza
 
 L'execuziun da questa lescha è chaussa da la regenza. Ella po surdar singulas incumbensas al departament u al post da
 servetsch.
+Art.
+
+20a 4
+
+Fatgs da contribuziun
+
+Decisiuns dal departament davart contribuziuns, per las qualas i n'exista nagin dretg legal, èn suttamessas al recurs tar
+la regenza. Quella decida definitivamain.
 XII.
 
 Disposiziuns finalas
@@ -285,7 +293,7 @@ Art.
 Aboliziun dal dretg vertent
 
 Il mument che questa lescha entra en vigur vegn abolida la lescha per promover l'economia publica en il chantun
-Grischun dals 23 da settember 1990 4 .
+Grischun dals 23 da settember 1990 5 .
 Art.
 
 22
@@ -302,8 +310,8 @@ Art.
 Referendum
 Entrada en vigur
 
-1 Questa lescha è suttamessa al referendum facultativ 5 .
-2 La regenza fixescha il termin da l'entrada en vigur 6 da questa lescha.
+1 Questa lescha è suttamessa al referendum facultativ 6 .
+2 La regenza fixescha il termin da l'entrada en vigur 7 da questa lescha.
 
 annotaziun finala
 1
@@ -320,13 +328,18 @@ PCG 2003/2004, 623
 
 4
 
-CUL 1990, 2370
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3331; entrà en vigur
+il 1. da schaner 2007
 
 5
+
+CUL 1990, 2370
+
+6
 
 Suenter la reussida dal referendum (cf. publicaziun en il FUC 2004, pagina 1974) ha il pievel acceptà il project ils 26 da
 settember 2004.
 
-6
+7
 
 Messa en vigur cun CR dals 26 d'october 2004 per il 1. da november 2004.

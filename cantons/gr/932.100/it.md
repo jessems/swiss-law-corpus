@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.100"
 title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
 lang: "it"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/39864/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39865/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7760"
 format: "pdf"
 ---
@@ -49,7 +49,6 @@ Misure generali
 a)
 
 erogare sussidi
-
 1.
 
 per l’elaborazione di studi e concetti;
@@ -111,7 +110,8 @@ Art.
 Turismo e impianti sportivi
 7
 
-Grigioni vacanze
+Grigioni
+vacanze
 
 1 Sulla base di un accordo di prestazioni il Cantone eroga sussidi all’ente Grigioni vacanze.
 2 Il sussidio cantonale ammonta al massimo all’80 percento delle spese e viene stabilito annualmente.
@@ -270,6 +270,14 @@ Art.
 Governo
 
 L’esecuzione della presente legge compete al Governo. Esso può delegare singoli compiti al Dipartimento o al servizio.
+Art.
+
+20a 4
+
+Sussidi
+
+Le decisioni del Dipartimento su sussidi ai quali non esiste alcun diritto legale sono suscettibili di ricorso al Governo.
+Quest'ultimo decide in via definitiva.
 XII.
 
 Disposizioni finali
@@ -281,7 +289,7 @@ Art.
 Abrogazione del diritto previgente
 
 Al momento dell’entrata in vigore della presente legge è abrogata la legge sull’incremento economico nel Cantone dei
-Grigioni del 23 settembre 1990 4 .
+Grigioni del 23 settembre 1990 5 .
 Art.
 
 22
@@ -297,8 +305,8 @@ Art.
 
 Referendum, entrata in vigore
 
-1 La presente legge è soggetta a referendum facoltativo 5 .
-2 Il Governo stabilisce l’entrata in vigore della presente legge 6 .
+1 La presente legge è soggetta a referendum facoltativo 6 .
+2 Il Governo stabilisce l’entrata in vigore della presente legge 7 .
 
 Note finali
 1
@@ -313,15 +321,15 @@ Pagina 433
 
 PGC 2003/2004, 623
 
-4
+5
 
 AGS 1990, 2370
 
-5
+6
 
 Dopo la riuscita del referendum (cfr. pubblicazione nel FUC 2004, pagina 1974) il Popolo ha accettato la proposta il 26
 set. 2004
 
-6
+7
 
 Posta in vigore il 1° nov. 2004 con DG del 26 ott. 2004

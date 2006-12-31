@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.100"
 title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
 lang: "de"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/39864/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7760"
 format: "pdf"
 ---
@@ -277,6 +277,14 @@ Regierung
 
 Der Vollzug dieses Gesetzes obliegt der Regierung. Sie kann einzelne Aufgaben an das Departement oder an die
 Dienststelle übertragen.
+Art.
+
+20a 4
+
+Beitragswesen
+
+Entscheide des Departements über Beiträge, auf die kein gesetzlicher Anspruch besteht, unterliegen der Beschwerde an
+die Regierung. Diese entscheidet endgültig.
 XII.
 
 Schlussbestimmungen
@@ -288,7 +296,7 @@ Art.
 Aufhebung bisherigen Rechts
 
 Auf den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes wird das Gesetz über die Wirtschaftsförderung im Kanton
-Graubünden vom 23. September 1990 4 aufgehoben.
+Graubünden vom 23. September 1990 5 aufgehoben.
 Art.
 
 22
@@ -305,8 +313,8 @@ Art.
 Referendum
 In-Kraft-Treten
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum 5 .
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes 6 .
+1 Dieses Gesetz untersteht dem fakultativen Referendum 6 .
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes 7 .
 
 Endnoten
 1
@@ -323,13 +331,18 @@ GRP 2003/2004, 623
 
 4
 
-AGS 1990, 2370
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3331, am 1. Januar
+2007 in Kraft getreten.
 
 5
+
+AGS 1990, 2370
+
+6
 
 Nach dem Zustandekommen des Referendums (vgl. Publikation im KA 2004, Seite 1974), hat das Volk die Vorlage am
 26. September 2004 angenommen.
 
-6
+7
 
 Mit RB vom 26. Oktober 2004 auf den 1. November 2004 in Kraft gesetzt.
