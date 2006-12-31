@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.311.1"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/81631/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16562"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis
 nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der
 Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden
 sind.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 1
 
@@ -170,7 +170,7 @@ Wahlen und Abstimmungen:
 - Rechtsgültige Beschlüsse und Wahlen bedürfen der Anwesenheit der Hälfte
 der in der IVSE für die Besetzung der Organe vorgesehenen stimmberechtigten
 Mitglieder unter Vorbehalt von Art. 8 Bst. a.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 3
 
@@ -279,7 +279,7 @@ Die Schweizerische Konferenz der Verbindungsstellen IVSE besteht aus je zwei
 Vertretern oder Vertreterinnen der Regionalkonferenzen. Der Konferenzsekretär
 oder die Konferenzsekretärin der SODK nimmt an den Verhandlungen mit beratender Stimme teil.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 5
 
@@ -406,7 +406,7 @@ Inkasso
 Die Einrichtung des Trägerkantons kann den zahlungspflichtigen Stellen und
 Personen monatlich Rechnung stellen. Die Rechnungen sind innert 30 Tagen
 nach Eingang zu bezahlen.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 7
 
@@ -474,9 +474,6 @@ ungedeckter Betrag, so gilt der Wohnkanton diesen der Einrichtung ab.
 380.311.1
 
 Regeln für den Bereich C
-
-2
-
 Art. 30
 Für das Verfahren im Bereich C kann der Vorstand VK eine spezielle Richtlinie
 erlassen.
@@ -525,7 +522,7 @@ Die Trägerkantone sorgen dafür, dass die ihnen unterstellten Einrichtungen
 eine Kostenrechnung führen.
 2
 Der Vorstand VK erlässt Richtlinien zur Kostenrechnung.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 9
 
@@ -590,7 +587,7 @@ Inkrafttreten der IVSE
 Art. 39
 1
 
-Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt an3
+Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt an2
 schliessend den Zeitpunkt für das Inkrafttreten fest und orientiert die Kantone
 und das Fürstentum Liechtenstein.
 2
@@ -639,7 +636,7 @@ Beitritt ihre gemäss Art. 2 und 23 angepasste und bereinigte Liste der Einricht
 
 Der vorliegende Text wurde von der Plenarversammlung SODK in Basel am
 20. September 2002 genehmigt.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 11
 
@@ -666,7 +663,7 @@ BL
 SO
 LU
 OW
-4
+3
 SZ
 NE
 VD
@@ -740,13 +737,12 @@ B
 1
 
 GS 21-56.
-Der Kanton Schwyz ist Bereich C nicht beigetreten.
-3
 Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 2005 das
 Inkrafttreten der IVSE per 1. Januar 2006 festgelegt (Abl 2006 132).
-4
+3
 Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 1634 vom 30. November 2004
-den Beitritt zu den Bereichen A, B und D beschlossen.
+den Beitritt zu den Bereichen A, B und D, und der Kantonsrat des Kantons Schwyz mit Beschluss
+vom 20. September 2006 den Beitritt zum Bereich C beschlossen.
 2
 
 12
