@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "651.2"
 title: "Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/64832/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12504"
 format: "pdf"
 ---
@@ -69,12 +69,9 @@ Art. 4
 
 Betriebsmittel
 
-1 Die Vereinbarungskantone stellen dem VSZ für die Betriebsaufnahme ein Dotationskapital von je Fr. 500 000.- zur
+1 Die Vereinbarungskantone stellen dem VSZ für die Betriebsaufnahme ein Dotationskapital von je Fr. 500 000.– zur
 Verfügung, das vom VSZ mit 5.5 Prozent zu verzinsen ist.
-2 Die Vereinbarungskantone verkaufen dem VSZ auf das Datum der Betriebsaufnahme die Einrichtungen, die
-Informatikmittel und das Mobiliar, die der Erfüllung seiner Aufgaben dienen. Sachmittel mit einem Buchwert unter Fr.
-3'000.- werden kostenlos übergeben. Die Vereinbarungskantone gewähren dem VSZ in der Höhe des Kaufpreises ein
-zinsloses Darlehen, welches bis am 31. Dezember 2008 zu amortisieren ist.
+2 ... 4
 3 Die Vereinbarungskantone können dem VSZ Darlehen gewähren, die zu marktüblichen Konditionen zu verzinsen
 sind.
 
@@ -99,8 +96,8 @@ Jahresrechnung und zum Revisionsbericht nimmt;
 b)
 
 die Kantonsparlamente der Vereinbarungskantone im Rahmen der Geschäftsprüfung über die Ausführung der
-
 Aufgaben informiert;
+
 c)
 
 sich vom Verwaltungsrat über die Tätigkeit des VSZ informieren lässt.
@@ -317,7 +314,6 @@ Personal
 
 1 Das VSZ stellt sein Personal nach den Vorschriften der Gesetzgebung des Kantons Nidwalden öffentlich-rechtlich
 an. Der Verwaltungsrat nimmt die Aufgaben und Befugnisse wahr, welche die Personalgesetzgebung dem Landrat und
-
 dem Regierungsrat einräumt.
 2 Über Streitigkeiten entscheidet das Verwaltungsgericht des Kantons Nidwalden.
 
@@ -335,18 +331,49 @@ Art. 18
 
 Rechnungslegung
 
-1 Das VSZ führt eine eigene Finanzbuchhaltung mit integrierter Kosten- und Leistungsrechnung.
+1 Das VSZ führt eine Bilanz und Erfolgsrechnung sowie eine Kosten- und Leistungsrechnung, die einen
+
+Erfolgsausweis nach Abnehmergruppen und/oder Dienstleistungsgruppen ermöglicht. 4
 2 Das VSZ befolgt die Grundsätze ordnungsgemässer Rechnungslegung und nimmt Abschreibungen und
 Wertberichtigungen nach kaufmännischen Grundsätzen vor.
 
 Art. 19
 
-Verwendung des Betriebsergebnisses
+Reservenbildung und Gewinnverwendung 4
 
-1 Das VSZ äufnet mit dem Betriebsgewinn einen Reservefonds, welcher zur Deckung von Verlusten dient.
-2 Bis zur Erreichung des Betrages, der 20 Prozent des Dotationskapitals entspricht, sind dem Reservefonds 50
-Prozent des Betriebsgewinns zuzuweisen. Die restlichen Mittel stehen dem VSZ im Rahmen seiner Aufgabenerfüllung
-frei zur Verfügung.
+1 Das nach Abzug von zusätzlichen Abschreibungen auf dem Anlagevermögen sowie Rückvergütungen ermittelte
+Jahresergebnis wird verwendet für:
+
+a)
+
+die Bildung allgemeiner Reserven zur Deckung allfälliger Verluste bis zur Erreichung des Betrags, der 30 Prozent
+des Dotationskapitals entspricht,
+
+b)
+
+die Bildung freier Reserven,
+
+c)
+
+einen allfälligen Gewinnvortrag auf das nächste Rechnungsjahr.
+2 Die freien Reserven können eingesetzt werden:
+
+a)
+
+zur Finanzierung von Aktivitäten im Rahmen der Erfüllung und Verbesserung des Leistungsauftrags gemäss Art. 2
+dieser Vereinbarung,
+
+b)
+
+für Ausschüttungen von je zur Hälfte an die Vereinbarungskantone, sofern die allgemeinen und freien Reserven
+zusammen 50 Prozent des Dotationskapitals übersteigen.
+
+Art. 19a
+
+Entgelte für Dienstleistungen 4
+
+1 Für Dienstleistungen werden Marktpreise verlangt, die in der Regel kostendeckend sein müssen und einen
+angemessenen Gewinn ermöglichen.
 
 Art. 20
 
@@ -403,17 +430,9 @@ besteht aus fünf Mitgliedern. Beide Parteien bestimmen je zwei Vertreterinnen o
 einen Präsidenten bestimmen. Können sie sich nicht einigen, bestimmt die Präsidentin oder der Präsident der
 Staatsrechtlichen Kammer des Bundesgerichts das Präsidium des Schiedsgerichts. Das Verfahren richtet sich nach dem
 Zivilprozessrecht des Kantons Nidwalden 3 .
-
 Art. 27
 
-Übergangsbestimmung
-
-1 Das VSZ übernimmt ab dem 1. Januar 2003 die Aufgaben der Strassenverkehr- und Schifffahrtsämter Obwalden und
-Nidwalden sowie deren Personal; die bisherigen Anstellungsverträge sind unter Besitzstandwahrung in
-Anstellungsverträge mit dem VSZ umzuwandeln.
-2 Der Verwaltungsrat erlässt die erforderlichen Weisungen insbesondere für die Vorbereitung der betrieblichen
-Organisation, der Leistungsvereinbarung, des Globalbudgets sowie zur Einführung der Finanzbuchhaltung und der
-Kosten- und Leistungsrechnung.
+... 4
 
 Art. 28
 
@@ -432,3 +451,7 @@ NG 165.1
 3
 
 NG 262
+
+4
+
+Fassung gemäss Vereinbarung vom 27. November 2007, A 2007, 2004; in Kraft seit 1. Januar 2007
