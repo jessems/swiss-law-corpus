@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.621"
 title: "Geschäftsreglement des Verwaltungsgerichts des Kantons Bern"
 lang: "fr"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/123694/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22255"
 format: "pdf"
 ---
@@ -82,8 +82,8 @@ formuler les préavis sur des projets de loi, en se fondant sur la proposition d
 
 fonction présidentielle.
 Art. 3
-
 Vice-président/vice-présidente
+
 1 La Cour plénière élit son vice-président ou sa vice-présidente pour une période de fonction de trois ans,
 
 en choisissant parmi les juges.
@@ -124,8 +124,8 @@ cours;
 
 e
 
-déterminer le budget et l'utilisation des crédits sous réserve de l'article 2, alinéa 4, de l'article 5,
-alinéa 2 et de l'article 6, alinéa 2;
+déterminer le budget et l'utilisation des crédits, sous réserve de l'article 2, alinéa 4, de l'article 5,
+alinéa 2, de l'article 6, alinéa 2 et de l'article 7, alinéa 3; [Teneur du 9. 11. 2006]
 
 f
 
@@ -179,6 +179,7 @@ dépenses, dans le cadre du budget qui lui est attribué.
 3 Pour l'accomplissement de ses tâches, la Commission de bibliothèque peut s'attacher les services des
 
 membres du personnel de chancellerie désignés par le greffier ou la greffière du Tribunal.
+
 Art. 6
 Commission d'informatique
 1 La Commission d'informatique est composée d'un ou d'une juge qui la préside, du greffier ou de la
@@ -206,7 +207,7 @@ elle assure les relations avec l'administration centrale et de district.
 Il ou elle est compétent pour décider des dépenses liées jusqu'à concurrence d'un montant de 10 000
 francs, dans la mesure où une autorisation est requise pour ces dépenses en application de l'article 49,
 alinéa 4 de l'ordonnance du 24 août 1994 sur les finances (OF) [Abrogée par O du 3. 12. 2003 sur le pilotage
-des finances et des prestations (OFP); RSB 621.1] . [Teneur du 16. 9. 2004]
+des finances et des prestations (OFP); RSB 621.1]. [Teneur du 16. 9. 2004]
 4 Il ou elle veille à l'exécution régulière du travail de chancellerie. [Anciens alinéas 3 à 5]
 5 Il ou elle peut être appelée par le président ou la présidente du Tribunal administratif à préparer ou
 
@@ -244,8 +245,8 @@ les présidents ou les présidentes des autres cours, dans la mesure où une cou
 représentée par le président ou la présidente du Tribunal.
 
 Art. 10
-
 Votations et nominations; dispositions communes
+
 1 Les juges ainsi que les membres des commissions et des directions de cours disposent d'une voix, quel
 
 que soit leur degré d'occupation.
@@ -300,17 +301,18 @@ Comptes rendus judiciaires; accréditation de journalistes
 
 administratif pour des organes ou des agences de presse bernois de même que pour des médias
 électroniques diffusant sur le territoire bernois, et desquels l'on peut attendre un compte rendu objectif,
-seront, sur demande, accrédités pour une période déterminée.
-2 La Cour plénière édicte des directives sur l'accréditation des journalistes et sur la pratique du Tribunal
+seront, sur demande, accrédités pour la durée de la fonction présidentielle (art. 120, al. 3 LPJA [RSB
+155.21]) ou jusqu'à la fin de celle-ci. [Teneur du 9. 11. 2006]
+2 Les détails relatifs à la chronique judiciaire et à l'accréditation figurent en annexe. L'accréditation peut
 
-en matière d'information. L'accréditation peut être retirée aux journalistes qui contreviennent gravement à
-ces directives.
+être retirée aux journalistes qui enfreignent gravement ces règles. [Teneur du 9. 11. 2006]
 3 La Commission administrative est compétente pour accréditer les journalistes, ainsi que pour prononcer
 
 le retrait de l'accréditation.
 4 Le compte rendu d'audiences judiciaires au moyen de prises de son ou de vues effectuées pendant
 
 l'audience n'est pas autorisé.
+
 Art. 15
 Publicité des jugements
 1 Les cours veillent de manière appropriée à la publicité de leur jugement (art. 6, al. 1 CEDH [RS 0.101] ).
@@ -377,6 +379,7 @@ administratif rendus par une chambre de la Cour des affaires de langue français
 5 Il ou elle signe les jugements de chambre et, dans ces cas, les préavis dans les procédures de recours
 
 de droit fédéral.
+
 6 Il ou elle veille à ce que les dossiers soient correctement archivés.
 
 Art. 20
@@ -518,7 +521,6 @@ Autorités de jugement
 assume la présidence de la chambre appelée à juger la cause en question. Lorsqu'il ou elle met un projet
 de jugement en circulation, il ou elle propose dans les cas selon l'article 126, alinéa 3 LPJA [RSB 155.21]
 que la cause soit jugée dans une composition de deux juges.
-
 3 Dans les cas de la compétence d'une chambre, l'autorité de jugement est composée de juges
 
 appartenant à la Cour des assurances sociales, en tenant compte de l'alinéa 2. L'article 26, alinéa 1,
@@ -683,9 +685,48 @@ Berne, le 6 novembre 2003
 Au nom du Tribunal administratif,
 le président: Ludwig
 le greffier: Gruner
+Annexe [Introduite le 9. 11. 2006]
+Chronique judiciaire et accréditation des journalistes (art. 14, al. 2)
+1. Les journalistes qui remplissent les conditions de l'article 14, alinéa 1 du présent règlement sont
+accrédités sur demande écrite.
+La preuve de la capacité de rédiger des comptes rendus objectifs est réputée établie si le ou la
+journaliste peut justifier de connaissances juridiques suffisantes sur la base de ses études ou de
+son activité antérieure.
+2. La demande doit contenir les indications nécessaires en vue de l'examen des conditions
+d'accréditation. Un curriculum vitae détaillé accompagné d'une photo doit, dans tous les cas, être
+joint à la demande. La demande doit être présentée par l'organe de presse pour le compte
+duquel la personne intéressée travaille ou, si celle-ci est indépendante, par elle-même.
+3. Les journalistes présenteront leur demande de renouvellement de l'accréditation en temps voulu
+avant la fin de la période de fonction présidentielle (art. 14, al. 1).
+4. Les journalistes accrédités qui ne remplissent plus les conditions d'accréditation doivent le
+communiquer au Tribunal administratif.
+La Commission administrative révoque l'accréditation si le ou la journaliste ne remplit plus les
+conditions requises.
+5. Les journalistes accrédités sont informés par la chancellerie des cours concernées des dates des
+audiences et délibérations publiques et de leur ordre du jour. Ils reçoivent un résumé de l'état de
+fait des cas figurant à l'ordre du jour.
+Sur demande écrite, le président ou la présidente de cour peut aussi exceptionnellement
+transmettre ces documents à des journalistes non accrédités.
+6. Le président ou la présidente de cour peut communiquer aux journalistes accrédités une
+sélection de jugements n'ayant pas fait l'objet d'une audience ou délibération publique.
+7. En outre, si aucun intérêt prépondérant ne s'y oppose, les jugements n'ayant pas fait l'objet d'une
+audience ou délibération publique peuvent être consultés auprès de la chancellerie du Tribunal
+par les journalistes accrédités pendant trois jours ouvrables à partir du dixième jour de chaque
+mois. Ces jugements peuvent être rendus anonymes.
+8. Dans leurs comptes rendus judiciaires, les journalistes sont tenus de veiller au respect des
+intérêts dignes de protection relatifs à la vie privée des parties. En particulier, les noms des
+personnes apparaissant dans les jugements qui n'ont pas fait l'objet d'une audience ou
+délibération publique ne peuvent apparaître dans les comptes rendus.
+Le président ou la présidente de cour peut autoriser des exceptions, notamment lorsque la
+personne et la procédure en cause sont déjà connues du public.
+Les journalistes accrédités auprès du Tribunal administratif demeurent responsables du respect
+des présentes dispositions également dans les cas où des tiers, eux-mêmes non accrédités, sont
+chargés de comptes rendus à leur place.
 Appendice
 6.11.2003 R
 ROB 03–109; en vigueur dès le 1. 1. 2004
-Modification
+Modifications
 16.9.2004 R
 ROB 04–65; en vigueur dès le 1. 11. 2004
+9.11.2006 R
+ROB 07–9; en vigueur dès le 1. 1. 2007

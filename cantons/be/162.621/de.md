@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.621"
 title: "Geschäftsreglement des Verwaltungsgerichts des Kantons Bern"
 lang: "de"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/123694/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22255"
 format: "pdf"
 ---
@@ -125,7 +125,7 @@ die Zuteilung der Anzahl Kammerschreiber- und Kanzleipersonalstellen an die Abte
 e
 
 die Budgetierung und Kreditverwendung; vorbehalten bleiben Artikel 2 Absatz 4, Artikel 5 Absatz
-2 und Artikel 6 Absatz 2;
+2; Artikel 6 Absatz 2 und Artikel 7 Absatz 3; [Fassung vom 9. 11. 2006]
 
 f
 
@@ -305,11 +305,12 @@ Gerichtsberichterstattung; Akkreditierung von Medienschaffenden
 
 für bernische Presseorgane oder -agenturen sowie für elektronische Medien mit bernischen
 Sendegefässen ausüben wollen und von denen eine sachgerechte Berichterstattung erwartet werden
-kann, werden auf Gesuch hin für eine bestimmte Dauer akkreditiert.
-2 Das Plenum erlässt Richtlinien betreffend die Akkreditierung sowie die Informationstätigkeit.
+kann, werden jeweils für die Dauer einer Präsidialperiode (Art. 120 Abs. 3 VRPG) bzw. bis zu deren Ablauf
+akkreditiert. [Fassung vom 9. 11. 2006]
+2 Das Nähere zur Gerichtsberichterstattung und Akkreditierung ist im Anhang geregelt.
 
-Medienschaffenden, die in schwerwiegender Weise gegen diese Richtlinien verstossen, kann die
-Akkreditierung entzogen werden.
+Medienschaffenden, welche in schwerwiegender Weise gegen diese Regeln verstossen, kann die
+Akkreditierung entzogen werden. [Fassung vom 9. 11. 2006]
 3 Die Verwaltungskommission ist für die Akkreditierung und deren Entzug zuständig.
 4 Die Gerichtsberichterstattung mittels Bild- oder Tonaufnahmen aus der Gerichtsverhandlung ist nicht
 
@@ -702,9 +703,51 @@ Bern, 6. November 2003
 Im Namen des Verwaltungsgerichts
 Der Präsident: Ludwig
 Der Gerichtsschreiber: Gruner
-Anhang
+Anhang I [Eingefügt am 9. 11. 2006]
+Gerichtsberichterstattung und Akkreditierung von Medienschaffenden (Art. 14 Abs. 2)
+1. Medienschaffende, welche die Voraussetzungen nach Artikel 14 Absatz 1 dieses Reglements
+erfüllen, werden auf schriftliches Gesuch hin akkreditiert.
+Der Nachweis für eine sachgerechte Gerichtsberichterstattung gilt als erbracht, wenn sich die
+Medienschaffenden über genügende juristische Kenntnisse aufgrund ihrer Studien oder ihrer
+bisherigen Tätigkeit ausweisen können.
+2. Das Gesuch hat die Angaben zu enthalten, welche für eine Nachprüfung der
+Akkreditierungsvoraussetzungen nötig sind. Dem Gesuch ist in jedem Fall ein ausführlicher
+Lebenslauf mit Foto beizulegen. Das Gesuch ist durch das auftraggebende Medium, bei
+Freischaffenden durch diese selber zu stellen.
+3. Die Medienschaffenden haben rechtzeitig vor Ablauf der Präsidialperiode (Art. 14 Abs. 1) um
+Erneuerung der Akkreditierung nachzusuchen.
+4. Die akkreditierten Medienschaffenden, welche die Akkreditierungsvoraussetzungen nicht mehr
+erfüllen, haben dies dem Verwaltungsgericht mitzuteilen.
+Die Verwaltungskommission hebt die Akkreditierung auf, wenn Medienschaffende die
+Zulassungsvoraussetzungen nicht mehr erfüllen.
+5. Die akkreditierten Medienschaffenden werden durch die Abteilungskanzleien über die Daten der
+öffentlichen Urteilsberatungen bzw. -verhandlungen und die Traktanden orientiert. Sie erhalten
+eine Sachverhaltsdarstellung der traktandierten Fälle.
+Auf schriftliche Anfrage kann die Abteilungspräsidentin oder der Abteilungspräsident
+ausnahmsweise diese Unterlagen auch nicht akkreditierten Medienschaffenden herausgeben.
+6. Den akkreditierten Medienschaffenden kann eine von der Abteilungspräsidentin oder vom
+Abteilungspräsidenten getroffene Auswahl von nicht an einer öffentlichen Beratung oder
+Verhandlung gefällten Urteilen zugestellt werden.
+7. Überdies stehen die nicht an einer öffentlichen Beratung oder Verhandlung ergangenen Urteile
+den akkreditierten Medienschaffenden vom zehnten Tag eines jeden Monats an während drei
+Arbeitstagen auf der Gerichtskanzlei zur Einsichtnahme offen, wenn nicht überwiegende
+Interessen entgegenstehen. Sie können anonymisiert werden.
+8. Bei der Gerichtsberichterstattung ist auf die das Privatleben berührenden schutzwürdigen
+Interessen der Parteien Rücksicht zu nehmen. Insbesondere dürfen bei der Berichterstattung
+über Urteile, die nicht in einer öffentlichen Beratung oder Verhandlung ergangen sind, keine
+Personennamen genannt werden.
+Die Abteilungspräsidentin oder der Abteilungspräsident kann Ausnahmen gestatten,
+insbesondere wenn die betroffene Person und das konkrete Verfahren in der Öffentlichkeit
+bereits bekannt sind.
+Die beim Verwaltungsgericht akkreditierten Medienschaffenden bleiben auch dann für die
+Einhaltung dieser Bestimmung verantwortlich, wenn an ihrer Stelle Dritte, die selber nicht
+akkreditiert sind, die Urteile bearbeiten.
+Anhang II
 6.11.2003 R
 BAG 03–109, in Kraft am 1.1.2004
-Änderung
+
+Änderungen
 16.9.2004 R
 BAG 04–65, in Kraft am 1. 11. 2004
+9.11.2006 R
+BAG 07–9, in Kraft am 1. 1. 2007
