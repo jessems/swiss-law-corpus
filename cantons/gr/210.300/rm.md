@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "rm"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/49170/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49172/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ notaras cirquitalas e notars cirquitals;
 
 c)
 
-administraturas ed administraturs dal register funsil sco er lur substitutas e substituts.
+administraturas ed administraturs dal register funsil sco er lur substitutas e lur substituts.
 
 2 Il titel "notara u notar" dastga mo vegnir purtà d'ina persuna da notariat patentada ed il titel "notara cirquitala u notar
 
@@ -46,18 +46,17 @@ Art.
 
 Cumpetenza per documentaziuns
 
-1 Notaras patentadas e notars patentads èn cumpetents per tut las documentaziuns uffizialas. Els pratitgeschan lur
+1 Notaras patentadas e notars patentads èn cumpetents per tut las documentaziuns uffizialas. Ellas ed els pratitgeschan
 
-activitad sin tut il territori chantunal.
+lur activitad sin tut il territori chantunal.
 2 Notaras cirquitalas e notars cirquitals èn cumpetents per las documentaziuns che resultan en lur circul, quai vul dir per
 
 acts giuridics davart bains immobigliars che sa chattan totalmain e parzialmain en lur circul, e per autras fatschentas,
-sche almain ina part contrahenta viva u è domiciliada en il circul. Ellas respectivamain els pratitgeschan lur activitad en
-lur circul.
+sche almain ina part contrahenta viva u è domiciliada en il circul. Ellas ed els pratitgeschan lur activitad en lur circul.
 3 Administraturas ed administraturs dal register funsil èn cumpetents per documentaziuns d'acts giuridics che concernan
 
 bains immobigliars da lur circul da register funsil. Sche quellas fatschentas èn colliadas cun talas dal dretg da persunas,
-dal dretg matrimonial, dal dretg da famiglia, dal dretg d'ierta, dal dretg da societads u cun in contract da vitalizi, scada sia
+dal dretg matrimonial, dal dretg da famiglia, dal dretg d'ierta, dal dretg da societads u cun in contract da vitalizi, scada lur
 cumpetenza, cun excepziun da contracts davart la cessiun sin quint d'ina ierta futura e davart l'apport da bains
 immobigliars en societads da persunas.
 4 Sch'in bain immobigliar s'extenda sur plirs circuls da register funsil, è cumpetent l'administratura u l'administratur dal
@@ -138,7 +137,7 @@ tractar recurs cunter las disposiziuns da taxas da las persunas da notariat;
 
 f)
 
-tractar atgisas e recurs cunter las persunas da notariat;
+tractar accusaziuns e recurs cunter las persunas da notariat;
 
 g)
 
@@ -195,8 +194,8 @@ ina vischnanca;
 
 b)
 
-ch'è engaschà tar ina interpresa suttamessa a la lescha federala davart las bancas u è participà essenzialmain ad
-ina tala.
+ch'è engaschà tar ina interpresa suttamessa a la lescha federala davart las bancas u ch'è participà essenzialmain
+ad ina tala.
 
 2 Naginas incumpatibilitads tenor l'alinea 1 litera a n'existan tar las administraturas e tar ils administraturs dal register
 
@@ -205,13 +204,13 @@ funsil.
 
 Art.
 
-9
+9 3
 
 Procedura, meds legals
 
-1 Uschenavant che questa lescha na cuntegna naginas disposiziuns spezialas, vala la lescha davart la procedura en
+1 Uschenavant che questa lescha na cuntegna naginas disposiziuns spezialas, vala la lescha davart la giurisdicziun
 
-fatgs administrativs e constituziunals 3 confurm al senn.
+administrativa confurm al senn.
 2 Cunter decisiuns da la cumissiun da notariat, cun excepziun da quellas tenor l'artitgel 10 alinea 2, po vegnir fatg recurs
 
 tar la dretgira administrativa.
@@ -258,7 +257,7 @@ c)
 
 d)
 
-ha ina buna reputaziun e che garantescha in'administraziun conscienziusa da l'uffizi;
+ha ina buna reputaziun e garantescha in'administraziun conscienziusa da l'uffizi;
 
 e)
 
@@ -301,7 +300,7 @@ tras in'ordinaziun d'ina derschadra u d'in derschader tenor il cudesch penal svi
 
 b)
 
-tras in'ordinaziun administrativa da la cumissiun da notariat sch'i dat in cass tenor l'artitgel 14 alinea 2 e sche la
+tras in'ordinaziun administrativa da la cumissiun da notariat, sch'i dat in cas tenor l'artitgel 14 alinea 2 e sche la
 persuna da notariat na vul betg renunziar a sia patenta;
 
 c)
@@ -321,13 +320,12 @@ Elecziun
 1 Mintga cussegl cirquital elegia ina u duas notaras cirquitalas u in u dus notars cirquitals per ina perioda d'uffizi da
 
 quatter onns.
-2 Elegiblas èn sulettamain persunas che adempleschan las pretensiuns da l'artitgel 12 litera b fin e, e che san las linguas
 
-uffizialas da lur circul. Per regla duain vegnir elegids notaras patentadas e notars patentads che han lur lieu da domicil u
-lur domicil da fatschenta en il circul respectiv.
-3 L'elecziun ch'il cussegl cirquital ha fatg vegn communitgada da l'uffizi cirquital en scrit a la persuna elegida ed a la
+2 Elegiblas èn sulettamain persunas che adempleschan las pretensiuns da l'artitgel 12 literas b fin e, e che san las
 
-cumissiun da notariat.
+linguas uffizialas da lur circul. Per regla duain vegnir elegids notaras patentadas e notars patentads che han lur lieu da
+domicil u lur domicil da fatschenta en il circul respectiv. 3 L'elecziun ch'il cussegl cirquital ha fatg vegn communitgada da
+l'uffizi cirquital en scrit a la persuna elegida ed a la cumissiun da notariat.
 Art.
 
 17
@@ -342,7 +340,7 @@ alinea 1 è applitgabel confurm al senn.
 ordinada. Da la surdada sto vegnir fatg in protocol che sto vegnir tramess a la cumissiun da notariat.
 3 La cumissiun da notariat organisescha periodicamain curs da scolaziun per notaras cirquitalas e per notars cirquitals.
 
-La frequentaziun da quests curs è obligatoria per tut las notaras cirquitalas e per tut ils notars cirquitals che n'èn betg
+La frequentaziun da quests curs è obligatorica per tut las notaras cirquitalas e per tut ils notars cirquitals che n'èn betg
 notaras patentadas u notars patentads.
 Art.
 
@@ -432,11 +430,9 @@ a)
 ina realisaziun a temp è difficila per ella e po vegnir garantida en autra moda;
 
 b)
-
-in pajament anticipà dals custs ch'ella ha pretendì e ch'è giustifitgà na vegn betg prestà.
-
 Art.
 
+in pajament anticipà dals custs ch'ella ha pretendì e ch'è giustifitgà na vegn betg prestà.
 22
 
 Recusaziun
@@ -446,23 +442,24 @@ Recusaziun
 participada activamain u passivamain, spezialmain:
 a)
 
-sch'ella sezza, ses consort u sia consorta, sias parentas u ses parents en lingia directa, ses fragliuns u ils conjugals
-da questas persunas èn participads directamain ubain sco represchentantas u sco represchentants u sch'i vegn
-prendì ina disposiziun en lur favur;
+sch'ella sezza, sche ses consort u sche sia consorta, sche sias parentas u sche ses parents en lingia directa, sche
+ses fragliuns u sche las conjugalas e sch'ils conjugals da questas persunas èn participads directamain ubain sco
+represchentantas u sco represchentants u sch'i vegn prendida ina disposiziun en lur favur;
 
 b)
 
-sch'ina societad collectiva u ina societad commanditara, da la quala ella fa part sco commembra, è participada u
-sch'i vegn prendì ina disposiziun en favur da quella;
+sch'ina societad collectiva u sch'ina societad commanditara, da la quala ella fa part sco commembra, è participada
+u sch'i vegn prendida ina disposiziun a favur da quella;
 
 c)
 
-sch'ina corporaziun u instituziun dal dretg privat u public è participada, als organs da la quala ella appartegna;
+sch'ina corporaziun u sch'ina instituziun dal dretg privat u public è participada, als organs da la quala ella
+appartegna;
 
 d)
 
-sch'ella è malperina cun ina partida u sch'ella è autramain interessada pervi d'ina relaziun da commembranza u da
-dependenza;
+sch'ella è malperina cun ina partida u sch'ella è autramain interessada pervia d'ina relaziun da commembranza u
+da dependenza;
 
 e)
 
@@ -534,7 +531,6 @@ Suttascripziun, segn a maun
 1 Cun la legalisaziun attesta la persuna da notariat ch'ina suttascripziun u ch'il segn a maun da la persuna pertutgada
 
 saja succedì u vegnia renconuschì en sia preschientscha u che l'autenticitad da quel saja cleramain avant maun per ella
-
 en autra moda.
 2 La persuna da notariat fixescha en la furmla da legalisaziun che la persuna pertutgada saja gia enconuschenta ad ella
 
@@ -575,12 +571,12 @@ Art.
 
 Substituziun d'ina partida
 
-1 Sche la substituziun è permessa tenor il dretg federal, sto la substituta u il substitut preschentar ina plenipotenza duida
+1 Sche la substituziun è permessa tenor il dretg federal, sto la substituta u il substitut preschentar in plainpudair duì en
 
-en scrit. Davart la valaivladad da la plenipotenza decida la persuna da notariat.
-2 La persuna da notariat ha da menziunar la substituziun en la furmla da documentaziun e da prender la plenipotenza
+scrit. Davart la valaivladad dal plainpudair decida la persuna da notariat.
+2 La persuna da notariat ha da menziunar la substituziun en la furmla da documentaziun e da prender il plainpudair sco
 
-sco mussament.
+mussament.
 Art.
 
 31
@@ -598,10 +594,10 @@ Identitad e voluntad da las partidas
 1 La persuna da notariat ha da sa persvader da l'identitad da las partidas che cumparan e da menziunar il resultat en la
 
 furmla da documentaziun.
-2 Sche la persuna da notariat è da la persvasiun ch'ina persuna che duess dar ina decleraziun giuridicamain relevanta na
+2 Sche la persuna da notariat ha la persvasiun ch'ina persuna che duess dar ina decleraziun giuridicamain relevanta na
 
 saja betg abla da giuditgar, ha ella da refusar l'ulteriura cooperaziun. En cas da dubi po ella far la documentaziun e fixar
-en la furmla ina resalva en connex cun sias percepziuns e valitaziuns.
+en la furmla ina resalva en connex cun sias percepziuns e cun sias valitaziuns.
 Art.
 
 33
@@ -637,7 +633,6 @@ Art.
 Documentaziun da conclus
 
 1 La persuna da notariat sto esser preschenta a la radunanza u a la sesida e sto manar in protocol sco document public.
-
 2 Il protocol sto almain cuntegnair:
 
 a)
@@ -646,7 +641,8 @@ l'indicaziun dal lieu e da la data da la radunanza u da la sesida;
 
 b)
 
-la nominaziun da la parsura u dal parsura, da la protocollista u dal protocollist e da las u dals dumbravuschs;
+la nominaziun da la parsura u dal parsura, da la protocollista u dal protocollist e da las dumbravuschs u dals
+dumbravuschs;
 
 c)
 
@@ -666,14 +662,14 @@ Art.
 
 Autras documentaziuns da fatgs
 
-1 La persuna da notariat ha da constatar uschè exact sco pussaivel la situaziun u l'andament che sto vegnir documentà
+1 La persuna da notariat ha da constatar uschè exactamain sco pussaivel la situaziun u l'andament che sto vegnir
 
-en in protocol sco document public.
+documentà en in protocol sco document public.
 2 Il protocol sto almain cuntegnair:
 
 a)
 
-l'indicaziun da l'incumbensadra u da l'incumbensader e la funcziun d'uffizi;
+l'indicaziun da l'incumbensadra u da l'incumbensader e la fatschenta uffiziala;
 
 b)
 
@@ -708,11 +704,11 @@ Art.
 Lingua
 
 1 Il document public è permess en mintga lingua che la persuna da notariat sa suffizientamain.
-2 La persuna da notariat engascha a custs da la partida respectiva ina translatura u in translatur fidà, sche la partida na
+2 La persuna da notariat engascha a quint da la partida respectiva ina translatura fidada u in translatur fidà, sche la
 
-chapescha betg bain avunda la lingua che vegn duvrada en il document public u sch'il document vegn scrit en ina lingua
-estra u en ina lingua che n'è betg usitada en il chantun e sche la persuna da notariat sezza na sa betg translatar
-suffizientamain.
+partida na chapescha betg bain avunda la lingua che vegn duvrada en il document public u sch'il document vegn scrit en
+ina lingua estra u en ina lingua che n'è betg usitada en il chantun e sche la persuna da notariat sezza na sa betg
+translatar suffizientamain.
 3 La translatura u il translatur ha d'attestar sin il document public cun sia suttascripziun che la translaziun saja succedida
 
 cumplettamain e tenor meglier savair e pudair. Per la translatura u per il translatur valan ils medems motivs da
@@ -737,6 +733,7 @@ voluntad.
 5 Sch'ina partida è tschorva, sto ella – avant che suttascriver – declerar expressivamain a la persuna da notariat ch'ella
 
 haja chapì exactamain il cuntegn dal document public prelegì.
+
 6 Sch'ina partida ha plirs impediments surmenziunads, sto la persuna da notariat proceder en moda adattada e consultar
 
 persunas cumpetentas en cas da basegn. Per talas persunas cumpetentas vala l'artitgel 38 alineas 3 e 4 confurm al
@@ -755,7 +752,7 @@ la persuna da notariat n'è betg cumpetenta da far la documentaziun;
 
 b)
 
-la persuna da notariat violescha sia obligaziun da recusaziun tenor l'artitgel 22 alinea 1 litera a fin c;
+la persuna da notariat violescha sia obligaziun da recusaziun tenor l'artitgel 22 alinea 1 literas a fin c;
 
 c)
 
@@ -785,8 +782,8 @@ persuna da notariat, munidas cun ses bul, datadas e suttascrittas.
 vegnida fatga, po la persuna da notariat proceder tenor l'alinea 1 senza stuair consultar las partidas.
 3 Sch'i ston – suenter che la documentaziun è vegnida fatga – vegnir integradas u midadas autras indicaziuns che n'èn
 
-betg obligatorias en connex cun ina documentaziun, basegna quai ina decleraziun da consentiment en scrit da la partida
-pertutgada ed ina communicaziun a tut las partidas contrahentas.
+betg obligatoricas en connex cun ina documentaziun, basegna quai ina decleraziun da consentiment en scrit da la
+partida pertutgada ed ina communicaziun a tut las partidas contrahentas.
 VIII.
 
 Responsabladad
@@ -811,12 +808,12 @@ chanzlistas communalas e da lur chanzlists communals sa drizza tenor las prescri
 responsabladad 7 .
 2 Il chantun s'assicurescha cunter dretgs d'indemnisaziun che vegnan fatgs valair cunter el tenor la lescha chantunala da
 
-responsabladad pervi da l'activitad da las persunas da notariat. La responsabladad persunala da las notaras patentadas
-e dals notars patentads, da las administraturas e dals administraturs dal register funsil sco er da lur substitutas e da lur
-substituts vegn conassicurada.
+responsabladad pervia da l'activitad da las persunas da notariat. La responsabladad persunala da las notaras
+patentadas e dals notars patentads, da las administraturas e dals administraturs dal register funsil sco er da lur
+substitutas e da lur substituts vegn conassicurada.
 3 Ils circuls èn obligads da s'assicurar cunter dretgs d'indemnisaziun che vegnan fatgs valair cunter els tenor la lescha
 
-chantunala da responsabladad pervi da l'activitad da las notaras cirquitalas e dals notars cirquitals.
+chantunala da responsabladad pervia da l'activitad da las notaras cirquitalas e dals notars cirquitals.
 4 En l'ordinaziun executiva 8 fixescha la regenza las pretensiuns minimalas decisivas per l'assicuranza da tut las
 
 persunas da notariat.
@@ -858,12 +855,12 @@ la retratga da la patenta u la suspensiun da l'uffizi fin quatter onns;
 
 d)
 
-la retratga permanenta da la patenta u la liberaziun da l'uffizi.
+la retratga permanenta da la patenta u la destituziun da l'uffizi.
 
 2 Singulas mesiras disciplinaras pon vegnir colliadas ina cun l'autra.
 3 La cumissiun da notariat resguarda cunzunt la grevezza da la violaziun da l'obligaziun d'uffizi e da la periclitaziun che
 
-vegn chaschunada tras quai sco er la culpa da la persuna da notariat e l'administraziun da ses uffizi fin uss.
+vegn chaschunada tras quai sco er la culpa da la persuna da notariat e l'administraziun da ses uffizi fin ussa.
 Art.
 
 47
@@ -917,22 +914,23 @@ Midada dal dretg vertent
 Ils relaschs qua sutvart vegnan midads sco suonda:
 1.
 
-Lescha davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg public 9
+Lescha davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg
+public 9
 Art. 5bis
 Ils notars patentads sco er ils administraturs dal register funsil en lur funcziun sco persunas da notariat èn
 responsabels envers il chantun per mintga donn chaschunà illegalmain e culpaivlamain.
 Art. 9bis al. 1 e 3 (nov)
-1 Il chantun è obligà d'indemnisar terzas persunas per donns che notars patentads sco er ils administraturs dal
+1 Il chantun è obligà d'indemnisar terzas persunas per donns che notars patentads sco er ils administraturs dal register
 
-register funsil en lur funcziun sco persunas da notariat han chaschunà illegalmain e culpaivlamain cun far
+funsil en lur funcziun sco persunas da notariat han chaschunà illegalmain e culpaivlamain cun far
 documentaziuns.
-3 Las vischnancas stattan bunas en la medema dimensiun per legalisaziuns da lur chanzlists communals.
+3 Las vischnancas stattan bunas en la medema dimensiun per legalisaziuns da lur lur chanzlists communals.
 
 2.
 
 Lescha introductiva tar il cudesch civil svizzer 10
-titel avant l'art. 17
-2. Documentaziun publica
+Titel avant l'art. 17
+2. Publicaziuns
 Art. 17
 
 abolì
@@ -940,7 +938,7 @@ Art.
 
 52
 
-Referendum, entrada en vigur, dretg transitori
+Referendum, entrada en vigur, dretg transitoric
 
 1 Questa lescha è suttamessa al referendum facultativ.
 2 La regenza fixescha il termin da l'entrada en vigur 11 da questa lescha.
@@ -958,7 +956,8 @@ pagina 671
 
 3
 
-DG 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3312; entrà en vigur il
+1. da schaner 2007
 
 4
 
@@ -990,5 +989,5 @@ DG 210.100
 
 11
 
-il termin da referendum è scadì ils 26 da schaner 2005 senza esser vegnì duvrà; messa en vigur retroactivamain cun
-CR dal 1. da favrer 2005 per il 1. da schaner 2005
+il termin da referendum è scadì ils 26 da schaner 2005 senza esser vegnì duvrà; mess en vigur retroactivamain cun CR
+dal 1. da favrer 2005 per il 1. da schaner 2005

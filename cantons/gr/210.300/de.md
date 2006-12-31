@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/49170/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -204,30 +204,33 @@ Grundbuchverwaltern.
 
 Art.
 
-9
+9 3
 
 Verfahren, Rechtsmittel
 
-1 Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt das Gesetz über das Verfahren in Verwaltungs-
-
-und Verfassungssachen 3 sinngemäss.
-2 Entscheide der Notariatskommission, ausser diejenigen gemäss Artikel 10 Absatz 2, können mit Rekurs an das
+1 Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt das Verwaltungsrechtspflegegesetz 4 sinngemäss.
+2 Entscheide der Notariatskommission, ausser diejenigen gemäss Artikel 10 Absatz 2, können mit Beschwerde an das
 
 Verwaltungsgericht weitergezogen werden.
 II.
-Art.
 
 Patentierte Notarinnen und Notare
+
+Art.
+
 10
 
 Prüfung
 
 1 Zur Notariatsprüfung zugelassen wird, wer den Fähigkeitsausweis für Rechtsanwältinnen und Rechtsanwälte besitzt.
-2 Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird von drei Mitgliedern der
+2
 
+Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird von drei Mitgliedern der
 Notariatskommission, die über den Fähigkeitsausweis für Notariatspersonen verfügen müssen, durchgeführt und
 beurteilt.
-3 Wer die Prüfung zum dritten Mal nicht besteht, kann nicht mehr zu einer weiteren Prüfung zugelassen werden.
+3
+
+Wer die Prüfung zum dritten Mal nicht besteht, kann nicht mehr zu einer weiteren Prüfung zugelassen werden.
 
 Art.
 
@@ -298,7 +301,7 @@ Entzug des Patentes
 Das Notariatspatent kann entzogen werden:
 a)
 
-durch richterliche Anordnung gemäss Schweizerischem Strafgesetzbuch 4 ;
+durch richterliche Anordnung gemäss Schweizerischem Strafgesetzbuch 5 ;
 
 b)
 
@@ -468,7 +471,7 @@ Beurkundungsgeschäft begründen oder eine objektive Amtsführung nicht mehr gew
 
 2 Für die Anrufung oder Bestreitung eines Ausstandsgrundes gelten sinngemäss die Verfahrensbestimmungen von
 
-Artikel 19 bis 21 des Gerichtsverfassungsgesetzes 5 .
+Artikel 19 bis 21 des Gerichtsverfassungsgesetzes 6 .
 Art.
 
 23
@@ -796,7 +799,7 @@ Art.
 Strafrecht
 
 Die strafrechtliche Verantwortlichkeit der Notariatsperson richtet sich nach den Vorschriften des Schweizerischen
-Strafgesetzbuches 6 .
+Strafgesetzbuches 7 .
 Art.
 
 43
@@ -806,7 +809,7 @@ Schadenersatz
 1 Die vermögensrechtliche Verantwortlichkeit der Notariatsperson und der Gemeinden für die Beglaubigungen ihrer
 
 Gemeindeschreiberinnen und Gemeindeschreiber richtet sich nach den Bestimmungen des kantonalen
-Verantwortlichkeitsgesetzes 7 .
+Verantwortlichkeitsgesetzes 8 .
 2 Der Kanton versichert sich gegen Schadenersatzansprüche, die gemäss kantonalem Verantwortlichkeitsgesetz gegen
 
 ihn erhoben werden wegen der Tätigkeit von Notariatspersonen. Die persönliche Haftpflicht der patentierten Notarinnen
@@ -815,7 +818,7 @@ wird mitversichert.
 3 Die Kreise sind verpflichtet, sich gegen Schadenersatzansprüche zu versichern, die gemäss kantonalem
 
 Verantwortlichkeitsgesetz gegen sie wegen der Tätigkeit der Kreisnotarinnen und Kreisnotare erhoben werden.
-4 Die Regierung setzt in der Ausführungsverordnung 8 die für alle Notariatspersonen massgeblichen
+4 Die Regierung setzt in der Ausführungsverordnung 9 die für alle Notariatspersonen massgeblichen
 
 Mindestanforderungen für die Versicherung fest.
 Art.
@@ -884,9 +887,11 @@ Unbefugtes Verwenden des Titels und Ausüben der Notariatstätigkeit
 Wer unbefugterweise den Titel "Notarin oder Notar" oder "Kreisnotarin oder Kreisnotar" verwendet oder eine
 Notariatstätigkeit ausübt, wird von der Notariatskommission mit Busse bis 5'000 Franken bestraft.
 IX.
-Art.
 
 Schlussbestimmungen
+
+Art.
+
 49
 
 Gebühren
@@ -910,19 +915,15 @@ Art.
 Änderung bisherigen Rechts
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
-1. Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich-rechtlichen
-Körperschaften 9
-Art.
+1.
 
-5bis
-
+Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich-rechtlichen
+Körperschaften 10
+Art. 5bis
 Die patentierten Notarinnen und Notare sowie die Grundbuchverwalterinnen und Grundbuchverwalter in ihrer
-Eigenschaft als Notariatspersonen haften gegenüber dem Kanton für jeden widerrechtlich und schuldhaft verursachten
-Schaden.
-Art.
-
-9bis Abs. 1 und 3 (neu)
-
+Eigenschaft als Notariatspersonen haften gegenüber dem Kanton für jeden widerrechtlich und schuldhaft
+verursachten Schaden.
+Art. 9bis Abs. 1 und 3 (neu)
 1 Der Kanton ist verpflichtet, Dritten Ersatz zu leisten für Schäden, den patentierte Notarinnen und Notare sowie die
 
 Grundbuchverwalterinnen und Grundbuchverwalter in ihrer Eigenschaft als Notariatspersonen bei Beurkundungen
@@ -932,15 +933,10 @@ widerrechtlich und schuldhaft verursacht haben.
 Gemeindeschreiber.
 2.
 
-Einführungsgesetz zum Zivilgesetzbuch 10
-
+Einführungsgesetz zum Zivilgesetzbuch 11
 Titel vor Art. 17
-
-2. VERÖFFENTLICHUNGEN
-
-Art.
-
-17
+2. Veröffentlichungen
+Art. 17
 
 Aufgehoben
 Art.
@@ -950,7 +946,7 @@ Art.
 Referendum, In-Kraft-Treten, Übergangsrecht
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 11 dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 12 dieses Gesetzes.
 3 Auf hängige Verfahren vor der Notariatskommission ist neues Recht anzuwenden. Davon ausgenommen sind
 
 Disziplinarverfahren, soweit das alte Recht für die Betroffenen günstiger ist.
@@ -965,37 +961,42 @@ Seite 671
 
 3
 
-BR 370.500
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3312, am 1. Januar 2007
+in Kraft getreten.
 
 4
 
-SR 311.0
+BR 370.100
 
 5
 
-BR 310.000
+SR 311.0
 
 6
 
-SR 311.0
+BR 310.000
 
 7
 
-BR 170.050
+SR 311.0
 
 8
 
-BR 210.350
+BR 170.050
 
 9
 
-BR 170.050
+BR 210.350
 
 10
 
-BR 210.100
+BR 170.050
 
 11
+
+BR 210.100
+
+12
 
 Die Referendumsfrist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1.
 Januar 2005 in Kraft gesetzt.
