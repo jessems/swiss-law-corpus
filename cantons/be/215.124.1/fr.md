@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.124.1"
 title: "Gesetz über das bäuerliche Boden- und Pachtrecht"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/121403/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/121414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21949"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Loi
 sur le droit foncier rural et le bail à ferme agricole (LDFB)
 Le Grand Conseil du canton de Berne,
-vu les articles 5, 56, 58, 2 e alinéa et 90 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural [RS
-211.412.11] (LDFR) ainsi que les articles 2, 2 e alinéa, 3, 5 et 53 de la loi fédérale du 4 octobre 1985 sur le
+vu les articles 5, 56, 58, 2e alinéa et 90 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural [RS
+211.412.11] (LDFR) ainsi que les articles 2, 2e alinéa, 3, 5 et 53 de la loi fédérale du 4 octobre 1985 sur le
 bail à ferme agricole [RS 221.213.2] (LBFA),
 sur proposition du Conseil-exécutif,
 arrête:
@@ -36,15 +36,17 @@ droits de participation et de jouissance indépendants à des alpages divisés e
 2 Le droit de préemption ne peut être invoqué
 
 a
-b
 
 si l'acquéreur ou l'acquéreuse est déjà titulaire de droits de jouissance ou de participation sur
 l'alpage en cause et qu'il ou elle l'exploite à titre personnel et
+
+b
+
 si le droit de participation ou de jouissance est vendu conjointement avec une entreprise agricole.
 
-3 Ce droit de préemption prime celui prévu par l'article 28, 2 e alinéa de la loi du 16 juin 1997 sur la
+3 Ce droit de préemption prime celui prévu par l'article 28, 2e alinéa de la loi du 16 juin 1997 sur la
 
-procédure des améliorations foncières et forestières [RSB 913.1] . [Teneur du 16. 6. 1997]
+procédure des améliorations foncières et forestières [RSB 913.1]. [Teneur du 16. 6. 1997]
 Art. 3
 Interdiction de morcellement
 Les immeubles agricoles ne peuvent pas être partagés en parcelles de moins de 36 ares et les vignes ne
@@ -76,31 +78,38 @@ Préfecture
 1 Le préfet ou la préfète du district dans lequel se situe la majeure partie de la valeur de l'objet
 
 a
-b
-c
-d
 
 accorde des dérogations à l'interdiction de partage matériel et de morcellement prescrite aux
-articles 58ss LDFR [RS 211.412.11] ;
+articles 58ss LDFR [RS 211.412.11];
+
+b
+
 autorise l'acquisition d'entreprises et d'immeubles agricoles conformément aux articles 61ss
-LDFR [RS 211.412.11] ;
+LDFR [RS 211.412.11];
+
+c
+
 autorise le dépassement de la charge maximale en cas d'octroi d'un prêt dans les conditions
 prévues par l'article 76 LDFR [RS 211.412.11] et
-ordonne la mention au registre foncier conformément à l'article 86 LDFR [RS 211.412.11] .
 
-2 En procédure d'autorisation au sens du 1 er alinéa, lettre b et en procédure de constatation au sens de
+d
 
-l'article 84 LDFR [RS 211.412.11] , il y a lieu de remettre à la préfecture, conjointement avec les documents
-accompagnant la requête, la liste des personnes auxquelles la décision au sens de l'article 83, 2 e alinéa
+ordonne la mention au registre foncier conformément à l'article 86 LDFR [RS 211.412.11].
+
+2 En procédure d'autorisation au sens du 1er alinéa, lettre b et en procédure de constatation au sens de
+
+l'article 84 LDFR [RS 211.412.11], il y a lieu de remettre à la préfecture, conjointement avec les documents
+accompagnant la requête, la liste des personnes auxquelles la décision au sens de l'article 83, 2e alinéa
 LDFR doit être communiquée.
 Art. 7
 Direction de l'économie publique
 Le service compétent de la Direction de l'économie publique est l'autorité de surveillance au sens de
-l'article 90, lettre b LDFR [RS 211.412.11] .
+l'article 90, lettre b LDFR [RS 211.412.11].
 Art. 8
 Direction des finances
-Le service compétent de la Direction des finances est l'autorité chargée de l'estimation provisoire ainsi que
-de l'estimation et de l'approbation de la valeur de rendement au sens de l'article 87 LDFR [RS 211.412.11] .
+Le service compétent de la Direction des finances est l'autorité chargée de l'estimation provisoire ainsi
+que de l'estimation et de l'approbation de la valeur de rendement au sens de l'article 87 LDFR [RS
+211.412.11].
 II. Bail à ferme agricole
 1. Dispositions générales
 Art. 9
@@ -108,11 +117,15 @@ Champ d'application
 1 Les dispositions régissant le bail à ferme agricole ne sont pas applicables
 
 a
-b
-c
 
 aux vignes dont la superficie est inférieure à neuf ares,
+
+b
+
 aux immeubles non bâtis dont la superficie est inférieure à 25 ares, et
+
+c
+
 à l'affermage de moins de cinq droits de participation ou de jouissance sur un alpage.
 
 2 Les prescriptions du droit fédéral relatives à l'addition de plusieurs immeubles affermés ainsi qu'aux
@@ -125,17 +138,19 @@ Droit de préaffermage des descendants
 1 Si une entreprise affermée est située dans sa totalité ou pour une majeure partie de sa valeur dans le
 
 canton de Berne, les descendants du bailleur ou de la bailleuse disposent d'un droit de préaffermage au
-sens de l'article 5 LBFA [RS 221.213.2] .
 
+sens de l'article 5 LBFA [RS 221.213.2].
 2 La personne titulaire du droit de préaffermage reprend le contrat de fermage aux conditions qui avaient
 
 été conclues avec la tierce personne.
 3 Le droit de préaffermage ne peut pas être invoqué si
 
 a
-b
 
 le bailleur ou la bailleuse afferme l'entreprise à un autre descendant ou
+
+b
+
 qu'il ne peut être exigé du bailleur ou de la bailleuse qu'il ou elle afferme l'entreprise au
 descendant qui le demande.
 
@@ -174,10 +189,12 @@ Autorités ayant qualité pour former opposition
 Ont qualité pour former opposition contre l'affermage complémentaire ou contre le fermage convenu pour
 un immeuble
 a
+
+la commune sur le territoire de laquelle [Teneur du 16. 6. 1997] est sise, en tout ou partie, la
+chose affermée ainsi que
+
 b
 
-la commune sur le territoire de laquelle [Teneur du 16. 6. 1997] est sise, en tout ou partie, la chose
-affermée ainsi que
 le préfet ou la préfète du district où est sise, en tout ou partie, la chose affermée.
 
 Art. 15
@@ -185,28 +202,34 @@ Direction de l'économie publique
 1 Le service compétent de la Direction de l'économie publique
 
 a
-b
 
 délivre l'autorisation de réduire la durée légale du bail à ferme et des éventuelles prolongations;
+
+b
+
 adapte, sur demande, le fermage aux nouvelles circonstances conformément aux articles 10ss
-LBFA [RS 221.213.2] ;
+LBFA [RS 221.213.2];
 
 c
-d
-e
 
 délivre l'autorisation pour l'affermage par parcelles d'une entreprise ou de parties de celle-ci;
+
+d
+
 statue sur les oppositions contre l'affermage complémentaire d'une entreprise ou d'un immeuble;
+
+e
+
 approuve le fermage d'une entreprise et
 
 f
 
 statue sur les oppositions contre le fermage convenu pour un immeuble.
 
-2 Dans les procédures prévues au 1 er alinéa, lettres b, e et f, il peut faire appel au service compétent de la
+2 Dans les procédures prévues au 1er alinéa, lettres b, e et f, il peut faire appel au service compétent de la
 
 Direction des finances.
-3 Dans les procédures prévues au 1 er alinéa, lettres c à f, il demande une expertise de la Commission des
+3 Dans les procédures prévues au 1er alinéa, lettres c à f, il demande une expertise de la Commission des
 
 fermages.
 Art. 16
@@ -231,14 +254,16 @@ d'exploitation des personnes participant à la procédure.
 Art. 18
 Procédure et juridiction civiles
 1 Les dispositions régissant la procédure et la juridiction civiles sont applicables aux litiges de droit civil.
-2 Pour apprécier les litiges portant sur le consentement au sens de l'article 40, 2 e alinéa LDFR [RS
+2 Pour apprécier les litiges portant sur le consentement au sens de l'article 40, alinéa 2 LDFR [RS
 
-211.412.11] , il convient d'appliquer la procédure régissant l'autorisation de l'époux à disposer du logement
+211.412.11], il convient d'appliquer la procédure régissant l'autorisation de l'époux à disposer du logement
 
-familial.
+familial ou celle de la personne liée par partenariat enregistré à disposer de la demeure commune.
+[Teneur du 8. 9. 2005]
+
 Art. 19
 Procédure et juridiction administratives
-1 Sous réserve du 2 e alinéa, recours peut être formé devant la Direction de l'économie publique contre les
+1 Sous réserve du 2e alinéa, recours peut être formé devant la Direction de l'économie publique contre les
 
 décisions rendues en vertu de la présente loi.
 2 Recours peut être formé devant la Commission des recours en matière fiscale contre les décisions du
@@ -256,13 +281,13 @@ Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 IV. Dispositions finales
 Art. 21
+
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1] ;
-
+1. Loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1];
 2. Loi du 13 novembre 1978 sur les améliorations foncières et les bâtiments ruraux (Loi sur les
 améliorations foncières) [Abrogée par L du 16. 6. 1997 sur la procédure des améliorations foncières;
-RSB 913.1] .
+RSB 913.1].
 Art. 22
 Abrogation d'un acte législatif
 La loi du 5 décembre 1986 sur le droit foncier agricole est abrogée.
@@ -275,11 +300,17 @@ le président: Emmenegger
 le vice-chancelier: Krähenbühl
 Approuvée par le Département fédéral de justice et police
 le 13 novembre 1995
-ACE N o 3301 du 29 novembre 1995: entrée en vigueur
-le 1 er janvier 1996
+ACE No 3301 du 29 novembre 1995: entrée en vigueur le
+1er janvier 1996
 Appendice
-21. 6. 1995 L ROB 95-109; en vigueur dès le 1. 1. 1996
+21.6.1995 L
+ROB 95–109; en vigueur dès le 1. 1. 1996
 Modifications
-16. 6. 1997 L ROB 97-126 (art. 55); L cantonale sur l'agriculture; en vigueur dès le 1. 1. 1998
-16. 6. 1997 L ROB 97-128 (art. 35); L sur la procédure des améliorations foncières et forestières; en
-vigueur dès le 1. 1. 1998
+16.6.1997 L
+ROB 97–126 (art. 55); L cantonale sur l'agriculture; en vigueur dès le 1. 1. 1998
+16.6.1997 L
+ROB 97–128 (art. 35); L sur la procédure des améliorations foncières et forestières; en vigueur dès le 1. 1.
+1998
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
