@@ -4,8 +4,8 @@ sr: "194.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/410"
 title: "Legge federale del 24 marzo 2000 concernente la promozione dell'immagine della Svizzera all'estero"
 lang: "it"
-version: "2000-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/410/20001115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-410-20001115-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/410/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-410-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Svizzera all’estero
 
 194.1
 
-del 24 marzo 2000 (Stato 7 novembre 2000)
+del 24 marzo 2000 (Stato 27 dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 54 capoverso 1 della Costituzione federale1;
@@ -40,6 +40,7 @@ persone e le istituzioni che contribuiscono a promuovere l’immagine della Sviz
 all’estero e raccoglie le informazioni necessarie all’adempimento dei suoi compiti.
 Assume iniziative, sostiene e coordina le attività dei suoi membri e dei suoi partner.
 2 Elabora e attualizza regolarmente messaggi di base che favoriscono la diffusione di
+
 un’immagine realistica e positiva della Svizzera all’estero.
 3 Adempie i propri compiti in particolare collaborando strettamente con gli Uffici
 
@@ -64,7 +65,6 @@ FF 1999 8465
 1
 
 194.1
-
 Art. 3
 
 Promozione dell’immagine della Svizzera all’estero
@@ -115,11 +115,8 @@ c.
 
 il direttore dell’Ufficio.
 
-Art. 7
-
-Procedura amministrativa
-
-Contro le decisioni dell’Ufficio e della Commissione è ammissibile il ricorso al Dipartimento federale degli affari esteri.
+Art. 73
+...
 Art. 8
 
 Rapporti
@@ -133,21 +130,26 @@ Disposizioni d’esecuzione
 2 Esso disciplina, nei limiti delle prescrizioni legali in vigore, l’organizzazione di
 
 Presenza Svizzera nonché la sua posizione verso le autorità federali e le organizzazioni che con la loro attività assicurano la presenza della Svizzera all’estero.
-3 Esso stabilisce le condizioni per il sostegno accordato alle azioni destinate a pro-
 
-muovere l’immagine della Svizzera all’estero.
+3
 
 2
+
+Abrogato dal n. I 4 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
+disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
 
 194.1
 
 LF
 
+3 Esso stabilisce le condizioni per il sostegno accordato alle azioni destinate a promuovere l’immagine della Svizzera all’estero.
+
 Art. 10
 
 Diritto previgente: abrogazione
 
-La legge federale del 19 marzo 19763 che istituisce una Commissione di coordinamento per la presenza della Svizzera all’estero è abrogata.
+La legge federale del 19 marzo 19764 che istituisce una Commissione di coordinamento per la presenza della Svizzera all’estero è abrogata.
 Art. 11
 
 Disposizione transitoria
@@ -161,10 +163,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 15 novembre 20004
+Data dell’entrata in vigore: 15 novembre 20005
 
-3
 4
+5
 
 [RU 1976 2087]
 DCF del 25 ott. 2000 (RU 2000 2587)
