@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d'application de la loi sur l'encouragement aux études"
 lang: "fr"
-version: "2005-05-26"
-source: "https://www.lexfind.ch/tolv/176329/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/176332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur
 l'encouragement aux études
+(REE)
 
 C 1 20.01
 
@@ -19,7 +20,7 @@ du 3 juin 1991
 (Entrée en vigueur : 1 er septembre 1991)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi sur l'encouragement aux études, du 4 octobre 1989 (ci-après : la loi),
+vu la loi sur l'encouragement aux études, du 4 octobre 1989 (ci-après : la loi);
 vu les articles 2, 5A, 8, 26 et 27 de la loi sur l'enseignement professionnel supérieur, du 19 mars 1998, (6)
 arrête :
 
@@ -41,8 +42,8 @@ Deuxième formation de base
 
 1 Un étudiant commençant une deuxième formation de base est celui qui a acquis une formation de base sanctionnée par un certificat de capacité ou un diplôme professionnel de
 niveau secondaire ou supérieur au sens de la loi sur l'enseignement professionnel supérieur. Il en est de même pour celui qui a obtenu une licence ou un diplôme universitaire au sens
-de l'article 27, alinéa 1, du règlement de l'université de Genève, du 7 septembre 1988. Cette dernière disposition est applicable par analogie aux formations universitaires acquises hors
-de Genève. (6)
+de l'article 27, alinéa 1, du règlement de l'université, du 7 septembre 1988. Cette dernière disposition est applicable par analogie aux formations universitaires acquises hors de
+Genève.(6)
 2 Peut être assimilée à une personne possédant une formation de base celle qui a obtenu des qualifications en dehors du champ d'application de la loi, soit en emploi, soit dans un ou
 plusieurs établissements d'enseignement, lorsque ces qualifications permettent l'exercice d'une fonction ou d'une activité professionnelle.
 Art. 3 (6) Etendue de l'instruction et de la formation
@@ -50,9 +51,9 @@ Formation supérieure ou approfondie
 
 Un titre ou un certificat, dans le cadre de la formation supérieure ou approfondie, est constitué par :
 a) un diplôme professionnel d'une haute école spécialisée ou du niveau d'une haute école spécialisée;
-b) un certificat de spécialisation ou un diplôme d'études supérieures, au sens de l'article 27, alinéa 3, du règlement de l'université. Ces dispositions s'appliquent par analogie aux
-étudiants qui poursuivent une formation supérieure ou approfondie dans d'autres universités, au sens de l'article 6, alinéa 1, lettre c, de la loi;
-c) un diplôme décerné aux étudiants qui poursuivent une formation supérieure ou approfondie dans les secteurs de l'éducation, de la santé , du travail social et de l'art;
+b) un certificat de spécialisation ou un diplôme d'études supérieures, au sens de l'article 27, alinéa 3, du règlement de l'université, du 7 septembre 1988. Ces dispositions
+s'appliquent par analogie aux étudiants qui poursuivent une formation supérieure ou approfondie dans d'autres universités, au sens de l'article 6, alinéa 1, lettre c, de la loi;
+c) un diplôme décerné aux étudiants qui poursuivent une formation supérieure ou approfondie dans les secteurs de l'éducation, de la santé, du travail social et de l'art;
 d) un diplôme professionnel reconnu, soit par l'office fédéral de la formation professionnelle et de la technologie, soit par la conférence suisse des directeurs de l'instruction
 publique ou des affaires sanitaires, soit par le canton.
 Art. 4 Etendue de l'instruction et de la formation
@@ -104,9 +105,9 @@ d) l'école de culture générale pour adultes;
 e) les établissements de l'école commerce;
 f) l'école d'enseignement technique de l'école d'ingénieurs de Genève;
 g) les écoles techniques et de métiers du centre d'enseignement professionnel technique et artisanal;
+
 h) l'école d'arts appliqués de l'école des arts décoratifs;
 i) l'école d'horticulture et l'école pour fleuriste du centre de Lullier;
-
 j) le centre de formation professionnelle santé-social. (9)
 Enseignement privé à Genève
 
@@ -176,7 +177,8 @@ Les formations prises en considération, dispensées par les instituts universit
 a) à l'Institut universitaire des hautes études internationales :
 1° la formation préparant à la licence en relations internationales,
 2° la préparation au diplôme d'études supérieures en relations internationales;
-b) 2
+2
+b)
 c) à l'Institut universitaire d'études du développement : la formation préparant au diplôme en études du développement;
 d) à l'Institut oecuménique de Bossey : la formation préparant au certificat du « cycle universitaire d'études oecuméniques ».
 Art. 10 Etablissements d'enseignement universitaire
@@ -208,9 +210,9 @@ A l'étranger
 
 1 Dans le domaine de l'enseignement universitaire à l'étranger, sont considérés comme des établissements relevant de l'instruction publique :
 a) les établissements publics;
+
 b) les établissements à but non lucratif lorsqu'ils sont reconnus et soutenus financièrement, en partie au moins, par les pouvoirs publics du pays d'études.
 2 Ces établissements doivent en outre :
-
 a) d'une part, fixer les mêmes conditions d'admission que les universités suisses, à savoir l'exigence d'un titre de fin de scolarité secondaire supérieure tel qu'un certificat fédéral
 de maturité ou un titre assimilé;
 b) d'autre part, appliquer un dispositif permettant de suivre l'exécution des programmes d'études et d'en apprécier les résultats selon les critères communément retenus dans les
@@ -311,8 +313,8 @@ Université de Genève
 travaux prévus par son programme d'études.
 2 Est assimilée à l'étudiant de l'université la personne qui suit un enseignement de formation continue en préparant un certificat ou un diplôme de formation continue, au sens de l'article
 29, alinéa 1, du règlement de l'université.
-3 Possède la qualité d'étudiant la personne qui prépare un mémoire de licence ou de diplôme sans avoir à fréquenter des cours, ceci durant une période n'excédant pas 2 semestres.
 
+3 Possède la qualité d'étudiant la personne qui prépare un mémoire de licence ou de diplôme sans avoir à fréquenter des cours, ceci durant une période n'excédant pas 2 semestres.
 Art. 19 Etudiant
 Etudes universitaires hors de Genève
 
@@ -389,11 +391,12 @@ Taxes
 pension (repas et logement) et les frais de déplacements.
 3 Dans l'enseignement universitaire ne sont en outre pas prises en compte les taxes relatives à la commission sociale, aux sports universitaires, aux associations d'étudiants, aux
 programmes des cours, aux plans d'études et règlements des facultés, écoles, centres d'études et instituts.
-Art. 28 Définition et conditions générales
+Art. 28(11) Définition et conditions générales
 Immunités fiscales, exception
 
-Les dispositions des articles 11 et 12 de la loi sont applicables à l'étudiant dont le répondant ou son conjoint bénéficie des immunités fiscales en matière internationale, si
-l'administration fiscale genevoise perçoit un impôt pour la part des revenus du couple qui provient d'une activité rémunérée imposable, exercée de manière permanente dans le canton.
+Les dispositions des articles 11 et 12 de la loi sont applicables à l'étudiant dont le répondant, son conjoint ou son partenaire enregistré bénéficie des immunités fiscales en matière
+internationale, si l'administration fiscale genevoise perçoit un impôt pour la part des revenus du couple qui provient d'une activité rémunérée imposable, exercée de manière permanente
+dans le canton.
 
 Titre II Exonération et remboursement de taxes
 Chapitre I Formation de base, supérieure ou approfondie, deuxième formation de base
@@ -411,6 +414,7 @@ Art. 31 Exonération et remboursement de taxes
 Etablissements d'enseignement public à Genève
 
 1 Pour bénéficier de l'exonération ou du remboursement de taxes dans un établissement d'enseignement public à Genève, l'étudiant doit remplir les conditions cumulatives suivantes :
+
 a) entreprendre une formation de base, supérieure ou approfondie, ou une deuxième formation de base;
 b) suivre un enseignement durant 12 heures au minimum par semaine, conformément à l'article 1, alinéa 2, du présent règlement.
 Etablissements appartenant à la haute école spécialisée de Suisse occidentale situés hors de Genève
@@ -543,7 +547,8 @@ ce dernier en matière d'encouragement aux études. Les dispositions de l'articl
 Art. 46 Conditions générales
 Revenu déterminant du groupe familial
 
-1 Le revenu déterminant du groupe familial, défini à l'article 17 de la loi, se compose de la somme des revenus bruts et de la fortune nette du répondant et de son conjoint.
+1 Le revenu déterminant du groupe familial, défini à l'article 17 de la loi, se compose de la somme des revenus bruts et de la fortune nette du répondant et de son conjoint ou de son
+partenaire enregistré.(11)
 Revenu brut
 
 2 Les revenus bruts comprennent les revenus annuels de toute nature tels qu'ils sont déterminés par l'administration fiscale cantonale, en application de l'article 16 de la loi générale
@@ -565,7 +570,7 @@ attestation d'engagement justifiant l'origine de ses revenus, ses montants et la
 2 Si, au terme de l'année scolaire ou universitaire, ses revenus dépassent les limites fixées dans la loi, respectivement à :
 a) l'article 17, lettre b, pour l'étudiant dépendant;
 b) l'article 21 pour l'étudiant indépendant;
-c) l'article 24 pour l'étudiant marié,
+c) l'article 24 pour l'étudiant marié ou lié par un partenariat enregistré (11)
 il doit en informer le service des allocations d'études qui effectue la correction du montant de l'allocation.
 
 Chapitre II Conditions relatives à l'étudiant dépendant
@@ -615,21 +620,23 @@ Prêt de remplacement
 1 Si, en application de l'article 22 de la loi, un étudiant indépendant majeur ne peut pas bénéficier de l'allocation calculée d'après son revenu propre déterminant selon l'article 21 de la
 loi, le montant du prêt qui remplace cette allocation ne peut pas être supérieur à cette dernière.
 2 L'octroi de ce prêt est de la compétence du service des allocations d'études.
+
 3 Lorsque le revenu déterminant du répondant de l'étudiant indépendant majeur dépasse le triple de la limite établie selon l'article 18 de la loi pour l'octroi d'une allocation complète, le
 service des allocations d'études statue sur préavis de la commission des allocations spéciales.
 4 Les dispositions de l'article 31 de la loi restent réservées.
 
 Chapitre IV Conditions relatives à l'étudiant marié
-Art. 57 Conditions relatives à l'étudiant marié
-Changement d'état civil
+Art. 57(11) Conditions relatives à l'étudiant marié
+En cas de mariage ou de conclusion d'un partenariat enregistré avant ou durant la formation
 
-L'étudiant qui se marie et qui, de ce fait, entend bénéficier d'une aide financière au titre de la loi doit informer le service des allocations d'études de son changement d'état civil. Il est
-tenu de présenter toute attestation ou document justificatif utile concernant la situation financière (revenu et fortune) de son ménage. Il communique également toutes les informations
-nécessaires à l'application de la loi, ainsi que tout changement intervenant dans sa situation familiale qui est de nature à modifier le calcul de son allocation.
-Art. 58 Conditions relatives à l'étudiant marié
+L'étudiant qui se marie ou qui se lie par un partenariat enregistré et qui, de ce fait, entend bénéficier d'une aide financière au titre de la loi doit informer le service des allocations
+d'études de son changement d'état civil. Il est tenu de présenter toute attestation ou document justificatif utile concernant la situation financière (revenu et fortune) de son ménage. Il
+communique également toutes les informations nécessaires à l'application de la loi, ainsi que tout changement intervenant dans sa situation familiale qui est de nature à modifier le
+calcul de son allocation.
+Art. 58(11) Conditions relatives à l'étudiant marié
 Référence au répondant
 
-Les dispositions des articles 8 et 14 de la loi sont applicables en cas de mariage avant ou durant la formation.
+Les dispositions des articles 8 et 14 de la loi sont applicables en cas de mariage ou de conclusion d'un partenariat enregistré.
 
 Chapitre V Conditions particulières relatives aux allocations spéciales et aux prêts
 Art. 59 Allocation spéciale ou prêt de substitution
@@ -706,19 +713,19 @@ Référence fiscale
 Art. 69 Majorations pour charges de famille
 Ressources insuffisantes
 
-1 L'allocataire indépendant ou marié ne peut être considéré comme disposant de ressources insuffisantes que si son revenu propre déterminant n'atteint pas, en raison de
-circonstances indépendantes de sa volonté, la limite fixée respectivement aux articles 21 et 24 de la loi pour l'octroi d'une allocation complète.
+1 L'allocataire indépendant, marié ou lié par un partenariat enregistré ne peut être considéré comme disposant de ressources insuffisantes que si son revenu propre déterminant
+n'atteint pas, en raison de circonstances indépendantes de sa volonté, la limite fixée respectivement aux articles 21 et 24 de la loi pour l'octroi d'une allocation complète.(11)
 Prestations
 
 2 Dans l'hypothèse énoncée à l'alinéa 1, il bénéficie des prestations prévues à l'article 29, alinéa 2, de la loi.
-3 Lorsqu'il s'agit d'un couple d'étudiants mariés, tous deux allocataires, chaque conjoint reçoit la moitié de la majoration de l'allocation et la moitié du prêt complémentaire pour charge
-de famille.
+3 Lorsqu'il s'agit d'un couple d'étudiants mariés ou liés par un partenariat enregistré, tous deux allocataires, chaque conjoint ou partenaire reçoit la moitié de la majoration de l'allocation
+
+et la moitié du prêt complémentaire pour charge de famille.(11)
 Art. 70 Prêt pendant une période préparatoire
 Périodes exclues
 
 1 Les périodes préparatoires en vue de concours ou d'examens d'entrée, les tests d'aptitudes, les stages ou périodes probatoires en vue de l'admission définitive dans un établissement
 d'enseignement, ne donnent pas droit aux prestations prévues à l'article 30 de la loi.
-
 2 Il en va de même pour les cours de la classe préparatoire et pour les cours de la classe de raccordement du collège pour adultes. (2)
 Art. 71 Prêt convertible en allocation pour le premier degré
 Etablissements d'enseignement
@@ -746,8 +753,8 @@ b) il subit, de ce fait, une perte de gain;
 c) il n'est pas déjà au bénéfice d'une allocation ou d'un prêt d'études pour l'année scolaire considérée.
 Référence aux normes du barème d'octroi
 
-3 Selon que l'intéressé peut être assimilé à un étudiant dépendant, indépendant ou marié, le calcul du montant du prêt est effectué conformément aux conditions d'octroi des
-allocations, définies dans la 3e partie de la loi et pro rata temporis. L'attribution de ce prêt est du ressort du service des allocations d'études.
+3 Selon que l'intéressé peut être assimilé à un étudiant dépendant, indépendant, marié ou lié par un partenariat enregistré, le calcul du montant du prêt est effectué conformément aux
+conditions d'octroi des allocations, définies dans la 3 e partie de la loi et pro rata temporis. L'attribution de ce prêt est du ressort du service des allocations d'études. (11)
 Transformation en allocation
 
 4 Le prêt est transformé en allocation, lorsque l'étudiant fournit au service des allocations d'études la preuve qu'il a subi les examens visés à l'alinéa 1.
@@ -760,8 +767,8 @@ Art. 74 Remboursement des prêts
 1 Les prêts suivants ne peuvent pas être transformés en allocations d'études et doivent être remboursés :
 Prêts remboursables
 
-a) le prêt de remplacement pour étudiante ou étudiant indépendant (art. 22 de la loi); (6)
-b) le prêt de remplacement pour étudiante ou étudiant marié (art. 25, al. 2, de la loi); (2)
+a) le prêt de remplacement pour étudiant indépendant (art. 22 de la loi); (11)
+b) le prêt de remplacement pour étudiant marié ou lié par un partenariat enregistré (art. 25, al. 2, de la loi); (11)
 c) le prêt complémentaire pour charge de famille (art. 29 de la loi);
 d) le prêt spécial (art. 31 de la loi).
 Prêts remboursables selon décision
@@ -820,17 +827,17 @@ l'une des formations énumérées à l'article 37, alinéa 2, du présent règle
 2 Le perfectionnement professionnel ne peut donner droit à une allocation, au sens de l'article 33 de la loi, que si l'étudiant, quel que soit son état civil, remplit les conditions définies à
 l'article 19, alinéas 1 et 2 de la loi, appliqué par analogie.
 3 L'étudiant, âgé de moins de 25 ans, qui entreprend un perfectionnement professionnel en emploi, c'est-à-dire en exerçant une activité professionnelle relative à l'enseignement
+
 théorique de cette formation, peut prétendre à l'octroi d'allocations d'études. Il doit cependant remplir les conditions définies à l'article 19, alinéas 1 et 2 de la loi, appliqué par analogie.
 Art. 78 Montant des allocations
 Allocations pour la formation continue
 
 1 L'étudiant qui entreprend une formation continue au sens de l'article 4 du présent règlement, ne peut prétendre à l'octroi d'une allocation ou d'un prêt d'études que s'il suit l'une des
 formations énumérées à l'article 38 du présent règlement.
-
 2 Le calcul de l'allocation complète est déterminé par :
 a) l'article 18, alinéa 2, lettre b, de la loi, pour l'étudiant dépendant;
 b) les articles 21 et 22 de la loi, pour l'étudiant indépendant;
-c) les articles 24 et 25 de la loi, pour l'étudiant marié.
+c) les articles 24 et 25 de la loi, pour l'étudiant marié ou lié par un partenariat enregistré. (11)
 Art. 79 Montant des allocations
 Allocation complète pour le perfectionnement linguistique
 
@@ -920,6 +927,7 @@ Notification des décisions
 4 Le service des allocations d'études notifie, par écrit, à l'étudiant ou à son répondant toute décision que la commission des allocations spéciales prend en application de la loi et du
 présent règlement.
 Art. 87A(3) Aides financières en matière d'apprentissage et de perfectionnement professionnel
+
 1 La commission des allocations spéciales peut donner un préavis au service concernant certaines demandes d'aides financières adressées en application de la troisième partie, titre I,
 chapitre II, sections 4, 5 et 5A de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens ainsi que de la première partie de son règlement d'application.
 2 Lors de l'examen des demandes mentionnées à l'alinéa 1, un représentant de l'office pour l'orientation, la formation professionnelle et continue, désigné par le Conseil d'Etat sur
@@ -937,14 +945,14 @@ f) 2 représentants des étudiants.
 Art. 87C(6) Détermination des dépenses globales
 1 Les services compétents du département de l'instruction publique déterminent à la fin de chaque année les dépenses globales entraînées par le paiement des allocations
 d'encouragement à la formation prévues à l'article 36A de la loi et déterminent la part incombant au budget de l'Etat, conformément à l'article 36A, alinéa 3, lettre b, de ladite loi.
-2 Ils communiquent ces renseignements aux services financiers du département de la solidarité et de l'emploi avant le 30 juin.
+2 Ils communiquent ces renseignements aux services financiers du département de la solidarité et de l'emploi (10) avant le 30 juin.
 Art. 87D(6) Détermination des dépenses à charge des caisses d'allocations familiales
-1 Les services financiers du département de la solidarité et de l'emploi fixent la part des dépenses supportée par les caisses d'allocations familiales mentionnées à l'article 36A, alinéa 3,
-lettre b, de la loi et, le cas échéant, celle qui est à la charge des caisses visées à l'article 36A, alinéa 3, lettre c, de ladite loi. Ils reçoivent du Conseil d'Etat toute information nécessaire
-pour déterminer ces parts ainsi que les caisses concernées.
+1 Les services financiers du département de la solidarité et de l'emploi (10) fixent la part des dépenses supportée par les caisses d'allocations familiales mentionnées à l'article 36A,
+alinéa 3, lettre b, de la loi et, le cas échéant, celle qui est à la charge des caisses visées à l'article 36A, alinéa 3, lettre c, de ladite loi. Ils reçoivent du Conseil d'Etat toute information
+nécessaire pour déterminer ces parts ainsi que les caisses concernées.
 2 Les caisses d'allocations familiales concernées sont informées, par écrit, du montant à leur charge et de son calcul avant le 30 septembre.
-3 Les montants dus doivent être versés, en trois fois au plus, jusqu'au 31 décembre aux services financiers du département de la solidarité et de l'emploi qui les transfèrent sans délai
-au département de l'instruction publique.
+3 Les montants dus doivent être versés, en trois fois au plus, jusqu'au 31 décembre aux services financiers du département de la solidarité et de l'emploi (10) qui les transfèrent sans
+délai au département de l'instruction publique.
 Art. 87E (6) Information des caisses d'allocations familiales
 Régulièrement, mais au moins une fois par an, le service d'allocations d'études et d'apprentissage fournit aux caisses d'allocations familiales les renseignements concernant les
 conditions d'octroi de l'allocation d'encouragement à la formation.
@@ -977,7 +985,7 @@ majeur, lorsque celui-ci peut justifier qu'il a pris un logement séparé, ceci 
 des circonstances exceptionnelles l'exigent, après examen d'une demande motivée écrite adressée au service des allocations d'études et d'apprentissage.
 3 Les allocations sont versées personnellement :
 a) à l'étudiant indépendant au sens de la loi;
-b) à l'étudiant marié.
+b) à l'étudiant marié ou lié par un partenariat enregistré. (11)
 
 Titre II Commission des allocations spéciales
 Art. 91 Force exécutoire des décisions
@@ -1006,6 +1014,7 @@ Recours
 Titre II Dispositions finales
 Art. 94 Clause abrogatoire
 Le règlement d'application de la loi sur l'encouragement aux études, du 23 janvier 1974, est abrogé.
+
 Art. 95 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 1991.
 
@@ -1046,6 +1055,8 @@ Entrée en vigueur
 10.04.2002
 23.03.2005
 18.05.2005
+28.02.200628.02.2006
+01.11.2006
 
 18.04.2002
 02.04.2005
@@ -1061,10 +1072,16 @@ n.t. : 37/2, titre I de la quatrième partie, 88/1, 88/3, 90/1
 4. n. : titre IV de la troisième partie (87B-87D)
 5. n. : 37/2d
 6. n. : 2°cons., 7A-7C, 17A, 21A,
-(d. : 31/2-331/3-4) 31/2, 76A, 82A,
-(d. : 87B-87D87C-87E) 87B;
+(d. : 31/2-3
+31/3-4) 31/2, 76A, 82A,
+(d. : 87B-87D
+87C-87E) 87B;
 n.t. : 2/1, 3, 4/3, 4/5, 7, 12/2, 14-15,
 21/1 phr. 1, 33/1, 37/2-3, 38/2 phr. 1, 59/1, 67/2, 74/1a, titre II de la troisième partie, 85, 86/1, 90
 7. n. : 16A, 93A; n.t. : 5/2, 5/4; a. : 19/3b
 8. n.t. : 7/4, 14/2, 87A/2
 9. n.t. : 7/1j, 37/2c, 87B/d; a. : 7/1k, 7/2
+10. n.t. : rectification selon 7C/1, B 2 05 (87C, 87D)
+11. n.t. : 28, 46/1, 48/2c, 57, 58, 69/1, 69/3, 72/3, 74/1a, 74/1b, 78/2c, 90/3b
+
+01.01.2007
