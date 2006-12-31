@@ -4,8 +4,8 @@ sr: "411.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/281"
 title: "Bundesgesetz vom 14. Dezember 2001 über die Förderung der Nutzung von Informations- und Kommunikationstechnologien in den Schulen"
 lang: "de"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/281/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-281-20020801-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/281/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-281-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ in den Schulen
 
 411.4
 
-vom 14. Dezember 2001 (Stand am 23. Juli 2002)
+vom 14. Dezember 2001 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 63 der Bundesverfassung1,
 nach Einsicht in die Botschaft des Bundesrates vom 22. August 20012,
 beschliesst:
-
 Art. 1
 
 Grundsätze
@@ -68,7 +67,6 @@ BBl 2001 5957
 1
 
 411.4
-
 Art. 3
 
 Primarschule
@@ -115,9 +113,9 @@ f.
 
 die Koordination mit anderen Massnahmen und die interkantonale Zusammenarbeit.
 
-3 Der Bundesrat legt nach
+3 Der Bundesrat legt nach Anhörung der Kantone nichtdiskriminierende Bewer-
 
-Anhörung der Kantone nichtdiskriminierende Bewertungskriterien und deren Gewichtung für die Gewährung von Beiträgen fest. Dabei
+tungskriterien und deren Gewichtung für die Gewährung von Beiträgen fest. Dabei
 finden besondere Beachtung:
 a.
 
@@ -155,9 +153,8 @@ Berichterstattung und Evaluation
 1 Die Kantone erstatten dem zuständigen Bundesamt (Bundesamt)3 Bericht über die
 
 vom Bund unterstützten Massnahmen.
-2 Der Bundesrat sorgt für die wissenschaftliche Evaluation der Massnahmen nach
 
-diesem Gesetz. Das federführende Departement erstattet nach Abschluss der Eva3
+3
 
 2
 
@@ -168,7 +165,9 @@ in den Schulen
 
 411.4
 
-luation dem Bundesrat Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
+2 Der Bundesrat sorgt für die wissenschaftliche Evaluation der Massnahmen nach
+
+diesem Gesetz. Das federführende Departement erstattet nach Abschluss der Evaluation dem Bundesrat Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
 Art. 6
 
 Elektronisches Informations- und Dokumentationssystem
@@ -216,11 +215,7 @@ eine Schätzung der Kosten.
 3 Im Übrigen gelten die Bestimmungen des Subventionsgesetzes vom 5. Oktober
 
 19904.
-Art. 10
-
-Rechtsmittel
-
-Die Verfügungen des Bundesamtes unterliegen der Beschwerde an die Rekurskommission EVD.
+Art. 105
 Art. 11
 
 Vollzug
@@ -228,13 +223,15 @@ Vollzug
 Das Bundesamt vollzieht dieses Gesetz. Es kann im Rahmen seiner Zuständigkeit
 Dritte beiziehen.
 4
+5
 
 SR 616.1
+Aufgehoben durch Anhang Ziff. 34 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 3
 
 411.4
-
 Art. 12
 
 Primarschule
@@ -245,9 +242,9 @@ Schlussbestimmungen
 2 Der Bundesrat bestimmt das Inkrafttreten.
 3 Das Gesetz ist auf fünf Jahre befristet.
 
-Datum des Inkrafttretens: 1. August 20025
+Datum des Inkrafttretens: 1. August 20026
 
-5
+6
 
 4
 
