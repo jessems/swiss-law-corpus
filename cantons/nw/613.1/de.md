@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "613.1"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/65231/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12622"
 format: "pdf"
 ---
@@ -693,8 +693,9 @@ Art. 56
 
 Übertretungen
 
-1 Widerhandlungen gegen Vorschriften dieses Gesetzes und der sich darauf stützenden Erlasse werden mit Haft oder
-Busse bestraft.
+1 Widerhandlungen gegen Vorschriften dieses Gesetzes und der sich darauf stützenden Erlasse werden mit Busse 17
+
+bestraft.
 2 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
 Art. 57
@@ -715,9 +716,9 @@ Beschwerde bei der zuständigen Direktion angefochten werden.
 3 Verfügungen und Beschwerdeentscheide der zuständigen Direktion sowie Verfügungen des Regierungsrates können
 binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
 4 Streitigkeiten oder Schadenersatzansprüche von Motorfahrzeughalterinnen und -haltern oder Grundeigentümerinnen
+
 und -eigentümern gegenüber Gemeinden sowie das Rückgriffsrecht gemäss § 145 Abs. 3 der Feuerschutzverordnung 7
 unterliegen der Beurteilung durch die Zivilgerichte.
-
 V.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -901,3 +902,7 @@ Fassung gemäss Landratsbeschluss vom 26. Januar 2005, A 2005, 153, 1258; in Kra
 16
 
 Fassung gemäss Landratsbeschluss vom 23. November 2005, A 2005, 1821, A 2006, 249; in Kraft seit 1. März 2006
+
+17
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
