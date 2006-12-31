@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/284"
 title: "Ordinanza del 27 giugno 2001 sulle misure per la salvaguardia della sicurezza interna (OMSI)"
 short: "OMSI"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ format: "pdf"
 Ordinanza
 sulle misure per la salvaguardia della sicurezza interna
 (OMSI)
-del 27 giugno 2001 (Stato 28 marzo 2006)
+del 27 giugno 2001 (Stato 19 settembre 2006)
 
 Il Consiglio federale svizzero,
-visti gli articoli 5 capoverso 2, 11 capoverso 1, 17 capoverso 1, 26 capoverso 3 e 30
-della legge federale del 21 marzo 19971 sulle misure per la salvaguardia della
-sicurezza interna (legge),
+visti gli articoli 5 capoverso 2, 11 capoverso 1, 17 capoverso 1, 24a capoversi 7 e 8,
+26 capoverso 3 nonché 30 della legge federale del 21 marzo 19971 sulle misure per
+la salvaguardia della sicurezza interna (legge),2
 ordina:
 
 Sezione 1: Oggetto
@@ -42,14 +42,13 @@ siano di competenza della Confederazione e non siano attribuiti ad altri organi.
 compiti dell’Ufficio federale. Tra questi compiti si annoverano anche la preparazione o l’esecuzione di misure di respingimento fondate su considerazioni di politica
 di sicurezza. La collaborazione tra il SAP e i servizi della polizia giudiziaria attivi
 presso l’Ufficio federale, in particolare per quanto riguarda la trasmissione d’informazioni e di conoscenze, è disciplinata nelle istruzioni dell’Ufficio federale.
-3 La collaborazione dell’Ufficio federale con gli organi per la condotta in materia di
-
-politica di sicurezza del Consiglio federale è disciplinata in istruzioni comuni del
-Dipartimento federale di giustizia e polizia (Dipartimento) e del Dipartimento federale della difesa, della protezione della popolazione e dello sport.
 
 RU 2001 1829
 1
 RS 120
+2
+Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3711).
 
 1
 
@@ -57,6 +56,10 @@ RS 120
 
 Sicurezza della Confederazione
 
+3 La collaborazione dell’Ufficio federale con gli organi per la condotta in materia di
+
+politica di sicurezza del Consiglio federale è disciplinata in istruzioni comuni del
+Dipartimento federale di giustizia e polizia (Dipartimento) e del Dipartimento federale della difesa, della protezione della popolazione e dello sport.
 4 L’Ufficio federale informa il Dipartimento sulle attività di salvaguardia della sicu-
 
 rezza interna:
@@ -120,7 +123,7 @@ incaricati devono rispettare il segreto d’ufficio.
 
 2
 
-Misure per la salvaguardia della sicurezza interna - O
+Misure per la salvaguardia della sicurezza interna – O
 
 Art. 6
 
@@ -165,9 +168,11 @@ Mandati generali d’informazione
 
 1 I Cantoni nonché le autorità e gli uffici di cui all’articolo 13 della legge sono tenuti
 
-ad annunciare spontaneamente al SAP informazioni e conoscenze relative ai seguenti ambiti:
+a comunicare spontaneamente al SAP informazioni e conoscenze relative ai seguenti
+ambiti:3
 
-2
+3
+4
 
 a.
 
@@ -178,17 +183,15 @@ nonché propagando paura e timore;
 b.
 
 servizi d’informazione proibiti ai sensi degli articoli 272–274 e 301 del
-Codice penale2;
+Codice penale4;
 
 c.
 
 estremismo violento: mene di organizzazioni i cui esponenti negano la
 democrazia, i diritti dell’uomo o lo Stato di diritto e che allo scopo di raggiungere i loro obiettivi commettono, incoraggiano o approvano atti violenti;
 
-d.
-
-commercio illecito di armi e materiali radioattivi nonché trasferimento illegale di tecnologia;
-
+Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3711).
 RS 311.0
 
 3
@@ -197,10 +200,18 @@ RS 311.0
 
 Sicurezza della Confederazione
 
+d.
+
+commercio illecito di armi e materiali radioattivi nonché trasferimento illegale di tecnologia;
+
 e.
 
 altre attività nonché mene e operazioni condotte dall’interno o dall’estero,
-che compromettono la sicurezza interna o esterna.
+che compromettono la sicurezza interna o esterna;
+
+f.5
+
+atti violenti commessi in occasione di manifestazioni sportive.
 
 2 Inoltre le autorità cantonale e federali sono tenute ad annunciare spontaneamente e
 
@@ -244,31 +255,30 @@ sonore.
 3 Gli organi cantonali di sicurezza e di polizia possono consegnare al SAP altri
 
 documenti fotografici e sonori utili all’adempimento dei compiti di cui alla sezione 3
-della legge,
+della legge.
 4 Per l’elaborazione di documenti fotografici e sonori ripresi per conto del SAP o
 
 che gli sono stati consegnati, valgono le disposizioni della sezione 4. È fatta salva la
 conservazione dei documenti a fini di documentazione, purché non possano essere
 utilizzati per identificare delle persone.
-Art. 9a3
+
+5
+
+4
+
+Introdotta dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3711).
+
+Misure per la salvaguardia della sicurezza interna – O
+
+Art. 9a6
+
+120.2
 
 Esplorazione radio
 
 1 Nell’ambito dei suoi compiti legali e delle sue competenze, il SAP può rilevare e
 
 valutare le emissioni elettromagnetiche di installazioni tecniche o di sistemi di telecomunicazione provenienti dall’estero.
-
-3
-
-4
-
-Introdotto dall’art. 20 dell’O del 15 ott. 2003 concernente la condotta della guerra
-elettronica (RS 510.292).
-
-Misure per la salvaguardia della sicurezza interna - O
-
-120.2
-
 2 Le emissioni elettromagnetiche provenienti dalla Svizzera possono essere rilevate e
 valutate soltanto nella misura in cui non sono soggette al segreto delle telecomunicazioni.
 3 Per l’esecuzione dell’esplorazione radio, il SAP può collaborare con terzi oppure
@@ -276,7 +286,7 @@ valutate soltanto nella misura in cui non sono soggette al segreto delle telecom
 incaricare terzi.
 4 Le attività e i mandati nel quadro dell’esplorazione radio permanente nonché il
 
-loro controllo sono effettuati conformemente all’ordinanza del 15 ottobre 20034 concernente la condotta della guerra elettronica.
+loro controllo sono effettuati conformemente all’ordinanza del 15 ottobre 20037 concernente la condotta della guerra elettronica.
 Art. 10
 
 Forma degli annunci
@@ -298,6 +308,10 @@ Documentazione generale
 
 queste fonti non siano rese accessibili in modo appropriato da altri servizi federali,
 con
+
+6
+7
+
 a.
 
 informazioni su persone, organizzazioni e fattispecie nell’ambito dei compiti
@@ -318,14 +332,9 @@ d.
 informazioni scientifiche e tecniche nel campo d’attività delle autorità di
 sicurezza.
 
-2 Il SAP gestisce un servizio di documentazione su materiale che propugna razzismo
-
-o atti di violenza. Questo centro coadiuva procedure penali o amministrative relative
-a siffatto materiale di propaganda.
-
-4
-
-RS 510.292
+Introdotto dall’art. 20 dell’O del 15 ott. 2003 concernente la condotta della guerra
+elettronica (RS 510.292).
+RS 510.292. Attualmente l’O del 15 ott. 2003 concernente la guerra elettronica.
 
 5
 
@@ -333,10 +342,14 @@ RS 510.292
 
 Sicurezza della Confederazione
 
+2 Il SAP gestisce un servizio di documentazione su materiale che propugna razzismo
+
+o atti di violenza. Questo centro coadiuva procedure penali o amministrative relative
+a siffatto materiale di propaganda.
 3 Le informazioni sono registrate nella banca dati ISIS «Documentazione». Per la
 
 loro registrazione e ulteriori elaborazioni valgono le prescrizioni dell’ordinanza del
-1° dicembre 19995 sul sistema per il trattamento dei dati relativi alla protezione dello
+1° dicembre 19998 sul sistema per il trattamento dei dati relativi alla protezione dello
 Stato.
 Art. 12
 
@@ -378,23 +391,23 @@ perseguimento penale.
 
 Esso fissa per scritto scopo, durata e mezzi da impiegare nonché periodicità e forma
 del rapporto.
+
+8
+
+6
+
+[RU 1999 3461, 2000 1227 all. n. II 1 2027. RU 2001 3173 art. 25]. Vedi ora l’O del
+30 nov. 2001 (RS 120.3).
+
+Misure per la salvaguardia della sicurezza interna – O
+
+120.2
+
 4 Periodicamente, ma almeno una volta all’anno, il SAP dà un giudizio sulla con-
 
 formità del proseguimento delle singole operazioni preventive e dei programmi di
 ricerca. Il giudizio è registrato in un rapporto scritto.
-
-5
-
-6
-
-[RU 1999 3461, 2000 1227 allegato n. II 1 2027. RU 2001 3173 art. 25]. Vedi ora l’O del
-30 nov. 2001 (RS 120.3).
-
-Misure per la salvaguardia della sicurezza interna - O
-
 Art. 15
-
-120.2
 
 Procedura di controllo
 
@@ -450,6 +463,12 @@ sicurezza interna.
 figurano nella lista d’osservazione secondo l’articolo 17 oppure se le persone in questione possono essere collegate a una delle organizzazioni o dei gruppi che figurano
 nella suddetta lista.
 
+7
+
+120.2
+
+Sicurezza della Confederazione
+
 Art. 17
 
 Lista d’osservazione
@@ -459,12 +478,6 @@ Lista d’osservazione
 nenti di organizzazioni e gruppi, se indizi concreti inducono a sospettare con fondatezza che dette organizzazioni o gruppi mettono in pericolo la sicurezza della
 Svizzera. Il sospetto è fondato segnatamente nel caso di organizzazioni terroristiche
 attive a livello internazionale e di servizi di spionaggio nonché qualora nel corso di
-7
-
-120.2
-
-Sicurezza della Confederazione
-
 una procedura di controllo risulti che sono in corso attività che mettono in pericolo
 la sicurezza.
 2 Il SAP tratta tutte le informazioni ottenibili su tali organizzazioni e gruppi nonché
@@ -492,6 +505,21 @@ la valutazione complessiva indica che negli ultimi quattro anni non sono
 emerse informazioni di sostanziale rilievo circa un pericolo per la sicurezza
 della Svizzera.
 
+Art. 17a9
+
+Messa al sicuro, confisca e distruzione di materiale di propaganda
+
+1 L’autorità che mette al sicuro il materiale di propaganda, lo trasmette senza indu-
+
+gio al SAP e informa quest’ultimo sulle circostanze della messa al sicuro e sulle
+persone e le società coinvolte.
+2 Il materiale di propaganda è confiscato se l’incitamento alla violenza è concreto e
+
+serio.
+3 Il materiale confiscato è distrutto, salvo se può essere impiegato a scopi d’istru-
+
+zione.
+
 Sezione 5: Comunicazione di informazioni
 Art. 18
 
@@ -500,6 +528,17 @@ Comunicazione di dati personali
 1 Possono essere comunicati dati personali alle autorità e agli uffici menzionati
 
 nell’allegato 2, in quanto sia necessario per gli scopi elencativi e purché le condizioni indicatevi siano adempiute. In occasione della comunicazione il destinatario
+
+9
+
+8
+
+Introdotto dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3711).
+
+Misure per la salvaguardia della sicurezza interna – O
+
+120.2
+
 dev’essere informato sull’affidabilità e l’attualità dei dati. La comunicazione, il suo
 destinatario, l’oggetto e il motivo sono registrati.
 2 I membri degli organi di sicurezza dei Cantoni possono comunicare ai loro supe-
@@ -525,9 +564,6 @@ privati.
 3 Gli organi di sicurezza cantonali possono inoltre comunicare i dati personali rice-
 
 vuti dalla Confederazione ad altre autorità cantonali, uffici o privati solo se la comunicazione diretta s’impone per motivi d’urgenza ed è inoltre necessaria:
-
-8
-
 a.
 
 per la sicurezza dell’autorità o degli uffici in questione;
@@ -535,10 +571,6 @@ per la sicurezza dell’autorità o degli uffici in questione;
 b.
 
 per scongiurare un grave pericolo per i privati.
-
-Misure per la salvaguardia della sicurezza interna - O
-
-120.2
 
 4 La comunicazione di dati personali secondo il capoverso 3 avviene nel rispetto
 
@@ -565,11 +597,24 @@ colo 17 capoverso 3 della legge.
 
 mediante installazioni di trasmissione comuni. Può in particolare trasmettere dati
 personali all’Ufficio europeo di polizia (Europol) ai fini della cooperazione prevista
-dall’Accordo del 24 settembre 20046 tra la Confederazione Svizzera e l’Ufficio
-europeo di polizia.7
+dall’Accordo del 24 settembre 200410 tra la Confederazione Svizzera e l’Ufficio
+europeo di polizia.11
+
+10
+11
+
+RS 0.360.268.2
+Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 919).
+
+9
+
+120.2
+
+Sicurezza della Confederazione
+
 3 Per quanto concerne i rapporti con le autorità preposte al perseguimento penale,
-esso deve osservare i principi della legge federale del 20 marzo 19818 sull’assistenza
-internazionale in materia penale. Per il resto il capoverso 2 si applica per analogia.
+esso deve osservare i principi della legge federale del 20 marzo 198112 sull’assistenza internazionale in materia penale. Per il resto il capoverso 2 si applica per
+analogia.
 4 In
 
 occasione della comunicazione di dati personali, il destinatario dev’essere
@@ -580,7 +625,7 @@ sull’utilizzazione che ne è stata fatta.
 
 5 La comunicazione, il suo destinatario, l’oggetto e il motivo sono registrati.
 
-Art. 20a9
+Art. 20a13
 
 Protezione delle fonti
 
@@ -593,23 +638,7 @@ rilievo in materia di protezione dello Stato, gli organi di sicurezza con cui il
 collabora nonché l’esplorazione radio.
 3 La protezione delle fonti è adeguata alle esigenze in materia di protezione. Le fonti
 
-d’informazione particolarmente degne di protezione, quali le persone che trasmettono informazioni di rilievo in materia di protezione dello Stato, vanno protette inte6
-7
-8
-9
-
-RS 0.360.268.2
-Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 919).
-RS 351.1
-Introdotto dal n. I dell’O del 2 dic. 2005 (RU 2005 5601).
-
-9
-
-120.2
-
-Sicurezza della Confederazione
-
-gralmente per quanto riguarda l’identità, l’ubicazione, l’infrastruttura, gli accessi e
+d’informazione particolarmente degne di protezione, quali le persone che trasmettono informazioni di rilievo in materia di protezione dello Stato, vanno protette integralmente per quanto riguarda l’identità, l’ubicazione, l’infrastruttura, gli accessi e
 gli incarichi.
 4 Oltre alle fonti informative, vanno protetti la natura e l’intensità dei rapporti con le
 stesse, i mezzi di collegamento impiegati, i metodi, i mezzi e i risultati della raccolta
@@ -628,6 +657,345 @@ sono da proporre per l’archiviazione.
 3 La documentazione che l’Archivio federale non giudica degna di archiviazione è
 
 distrutta.
+
+12
+13
+
+10
+
+RS 351.1
+Introdotto dal n. I dell’O del 2 dic. 2005 (RU 2005 5601).
+
+Misure per la salvaguardia della sicurezza interna – O
+
+120.2
+
+Sezione 5a:14
+Misure contro la violenza in occasione di manifestazioni sportive
+Art. 21a
+
+Comportamento violento
+
+1 Un comportamento violento e gli atti violenti sono considerati tali segnatamente se
+
+una persona ha commesso o incitato a commettere:
+a.
+
+reati contro la vita e l’integrità della persona ai sensi degli articoli 111–113,
+117, 122, 123, 125 capoverso 2, 129, 133 e 134 del Codice penale (CP)15;
+
+b.
+
+danneggiamenti ai sensi dell’articolo 144 CP;
+
+c.
+
+coazione ai sensi dell’articolo 181 CP;
+
+d.
+
+incendio intenzionale ai sensi dell’articolo 221 CP;
+
+e.
+
+esplosione ai sensi dell’articolo 223 CP;
+
+f.
+
+pubblica istigazione a un crimine o alla violenza ai sensi dell’articolo 259
+CP;
+
+g.
+
+sommossa ai sensi dell’articolo 260 CP;
+
+h.
+
+violenza o minaccia contro le autorità e i funzionari ai sensi dell’articolo 285
+CP.
+
+2 È inoltre considerato un comportamento violento, minacciare la sicurezza pubblica,
+
+trasportando o utilizzando in stadi o padiglioni sportivi, armi, esplosivi, polvere da
+sparo o pezzi pirotecnici.
+Art. 21b
+
+Prova del comportamento violento
+
+1 Sono considerate prove di un comportamento violento ai sensi dell’articolo 21a:
+
+a.
+
+pertinenti sentenze giudiziarie o denunce della polizia;
+
+b.
+
+dichiarazioni attendibili o registrazioni visive della polizia, dell’amministrazione delle dogane, del personale addetto alla sicurezza o delle federazioni e
+delle società sportive;
+
+c.
+
+divieti di accedere a stadi pronunciati dalle federazioni e dalle società sportive;
+
+d.
+
+comunicazioni di un’autorità straniera competente in materia.
+
+2 Le dichiarazioni ai sensi del capoverso 1 lettera b sono messe per scritto e firmate.
+
+Art. 21c16
+
+Interdizione di accedere a un’area
+
+1 La
+
+decisione d’interdizione d’accesso a un’area stabilisce la durata dell’interdizione e l’area interdetta. La decisione è accompagnata da una piantina in cui sono
+indicati esattamente i luoghi interessati dall’interdizione e le relative aree interdette.
+
+14
+15
+16
+
+Introdotta dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3711).
+RS 311.0
+Questo art. è applicabile fino al 31 dic. 2009.
+
+11
+
+120.2
+
+Sicurezza della Confederazione
+
+2 Se la decisione è pronunciata dall’autorità del Cantone in cui si sono verificati gli
+
+atti violenti, quest’ultima informa senza indugio l’autorità competente del Cantone
+di domicilio della persona interessata.
+3 Per la prova della partecipazione ad atti violenti è applicabile l’articolo 21b.
+
+Art. 21d
+
+Aree interdette
+
+1 I Cantoni informano il SAP delle aree interdette sul loro territorio allegando le
+
+relative piantine. Il SAP stabilisce la scala delle piantine.
+2 Il SAP allestisce un elenco di tutte le aree interdette e lo aggiorna in base alle
+
+informazioni dei Cantoni.
+Art. 21e17
+
+Divieto limitato di lasciare la Svizzera
+
+1 Al SAP compete la decisione di un divieto limitato di lasciare la Svizzera. La
+
+decisione definisce esattamente la durata del divieto e i Paesi di destinazione interessati.
+2 Una manifestazione sportiva inizia con il primo e termina con l’ultimo evento
+
+ufficiale che ne fanno parte.
+3 Si deve presumere che una persona parteciperà ad atti violenti in occasione di
+
+manifestazioni sportive in un determinato Paese, segnatamente se:
+a.
+
+ha partecipato ad atti violenti in Svizzera;
+
+b.
+
+risulta già registrata in HOOGAN (art. 21h) in base alle informazioni dei
+servizi di polizia stranieri sulla sua partecipazione ad atti violenti all’estero;
+oppure
+
+c.
+
+è membro di un gruppo che ha già più volte partecipato ad atti violenti in
+Svizzera o all’estero.
+
+4 Per decidere un divieto limitato di lasciare la Svizzera devono inoltre sussistere
+indizi sull’intenzione della persona o del gruppo in questione di recarsi all’estero per
+seguire la manifestazione sportiva.
+5 Elementi concreti e attuali tali da giustificare un divieto limitato di lasciare la
+
+Svizzera, non preceduto da un’interdizione di accedere a un’area ai sensi dell’articolo 24c capoverso 2 della legge, sussistono se una persona:
+a.
+
+secondo le informazioni di servizi di polizia stranieri ha commesso atti violenti all’estero; e
+
+b.
+
+è membro di un gruppo che ha già più volte partecipato ad atti violenti in
+Svizzera o all’estero e risulta certo che essa o il gruppo sono intenzionati a
+recarsi all’estero per seguire una determinata manifestazione sportiva.
+
+6 Il
+
+divieto limitato di lasciare la Svizzera, oltre a essere registrato in RIPOL
+(art. 351bis CP18), è comunicato alle autorità di confine nonché alle competenti autorità doganali e di polizia straniere.
+
+17
+
+12
+
+Questo art. è applicabile fino al 31 dic. 2009.
+
+Misure per la salvaguardia della sicurezza interna – O
+
+Art. 21f19
+
+120.2
+
+Obbligo di presentarsi alla polizia
+
+1 Si deve presumere che misure diverse dall’obbligo di presentarsi alla polizia non
+
+impediscono a una persona di commettere atti violenti in occasione di manifestazioni sportive (art. 24d cpv. 1 lett. b della legge), segnatamente se:
+a.
+
+le autorità sono a conoscenza di affermazioni o attività correnti della persona
+interessata che inducono a credere che eluderebbe misure meno severe;
+oppure
+
+b.
+
+misure meno severe non le impedirebbero di commettere in futuro atti violenti a causa di circostanze personali, ad esempio perché il luogo di domicilio o di lavoro è situato nelle immediate vicinanze di uno stadio.
+
+2 Se la persona soggetta all’obbligo di presentarsi alla polizia, per motivi importanti
+
+e giustificabili non è in grado, conformemente all’articolo 24d capoverso 2 della
+legge, di presentarsi presso il servizio competente (posto di polizia), lo comunica
+senza indugio a quest’ultimo informandolo sul luogo in cui si trova. L’autorità di
+polizia competente verifica se le informazioni e il luogo indicato dalla persona
+interessata sono esatti.
+3 Il posto di polizia informa senza indugio l’autorità che ha pronunciato l’obbligo di
+
+presentarsi alla polizia se le persone interessate si sono presentate o meno.
+Art. 21g
+
+Fermo preventivo di polizia
+
+1 Sono considerate manifestazioni sportive nazionali ai sensi dell’articolo 24e capoverso 1 lettera a della legge, le manifestazioni organizzate dalle federazioni sportive
+o dalle leghe nazionali oppure a cui partecipano società che fanno parte di tali organizzazioni.
+2 Sono considerati gravi atti violenti ai sensi dell’articolo 24e capoverso 1 lettera a
+della legge segnatamente i reati di cui agli articoli 111–113, 122, 123 numero 2, 129,
+144 capoverso 3, 221, 223 o 224 CP20.
+3 L’autorità competente del luogo di domicilio della persona interessata designa il
+
+posto di polizia presso cui essa deve presentarsi e determina l’inizio e la durata del
+fermo preventivo.
+4 I Cantoni designano l’istanza giudiziaria competente per l’esame della legalità del
+
+fermo preventivo di polizia.
+5 Con la decisione s’informa la persona interessata del suo diritto di far verificare la
+
+legalità della privazione della libertà (art. 24e cpv. 5 della legge).
+6 Il
+
+posto di polizia designato per l’esecuzione del fermo preventivo informa
+l’autorità di decisione dell’esecuzione. Se la persona interessata non si presenta,
+l’informazione avviene senza indugio.
+
+18
+19
+20
+
+RS 311.0
+Questo art. è applicabile fino al 31 dic. 2009.
+RS 311.0
+
+13
+
+120.2
+
+Sicurezza della Confederazione
+
+Sezione 5b:21
+Sistema d’informazione elettronico HOOGAN
+Art. 21h
+
+Dati contenuti nel sistema d’informazione elettronico
+
+1 Nel sistema d’informazione elettronico sulle persone che hanno fatto ricorso alla
+
+violenza in occasione di manifestazioni sportive (HOOGAN) sono registrati i dati
+delle persone:
+a.
+
+contro cui è stato pronunciato un divieto di accedere a stadi e che hanno fatto ricorso alla violenza in occasione di manifestazioni sportive; oppure
+
+b. contro cui sono state adottate misure ai sensi degli articoli 24b–24e della
+legge.
+2 Nel sistema d’informazione elettronico HOOGAN sono inoltre registrate le aree
+
+interdette definite dai Cantoni.
+Art. 21i
+
+Accesso al sistema d’informazione elettronico HOOGAN
+
+1 Il Dipartimento disciplina i diritti d’accesso dei servizi dell’Ufficio federale al
+
+sistema d’informazione elettronico HOOGAN. Il capo del SAP decide in merito alle
+richieste individuali.
+2 Il Dipartimento fissa le premesse per il collegamento delle autorità doganali, degli
+
+organi cantonali competenti e del Servizio centrale svizzero in materia di tifoseria
+violenta (Servizio centrale).
+Art. 21k
+
+Utilizzazione e trasmissione dei dati da parte di organizzatori
+di manifestazioni sportive
+
+1 Gli organizzatori di manifestazioni sportive sono autorizzati a trasmettere i dati
+
+registrati in HOOGAN ai responsabili della sicurezza di queste manifestazioni
+unicamente con il consenso dell’autorità che ha fornito i dati e soltanto per eseguire
+misure contro la violenza in occasione di manifestazioni sportive.
+2 I responsabili della sicurezza sono autorizzati a trattare i dati unicamente in rela-
+
+zione alla manifestazione sportiva designata dall’autorità. È consentito trattare i dati
+in un sistema elettronico d’identificazione delle persone.
+3 Dopo la manifestazione sportiva i responsabili della sicurezza e, se del caso, gli
+
+organizzatori della manifestazione, cancellano immediatamente i dati. L’autorità che
+ha fornito i dati è informata entro 24 ore della cancellazione.
+4 Il SAP disciplina in un apposito regolamento l’utilizzazione e il trattamento dei
+
+dati da parte degli organizzatori di manifestazioni sportive e dei responsabili della
+sicurezza.
+
+21
+
+14
+
+Introdotta dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3711).
+
+Misure per la salvaguardia della sicurezza interna – O
+
+Art. 21l
+
+120.2
+
+Trasmissione dei dati ad autorità straniere
+
+1 Il SAP e il Servizio centrale sono autorizzati a trasmettere dati personali alle auto-
+
+rità doganali straniere e alle autorità straniere che sono responsabili della sicurezza
+durante manifestazioni sportive.
+2 Il SAP e il Servizio centrale coordinano la trasmissione dei dati.
+3 La trasmissione ad autorità straniere è registrata.
+4 Per il resto alla trasmissione dei dati si applica l’articolo 20 capoverso 4.
+
+Art. 21m
+
+Durata di conservazione e cancellazione dei dati
+
+I dati personali sono cancellati trascorsi tre anni dalla scadenza dell’ultima misura
+pronunciata, ma al più tardi dieci anni dopo la loro registrazione.
+Art. 21n
+
+Disposizioni organizzative
+
+La sicurezza dei dati trattati è retta per analogia dagli articoli 21–24 dell’ordinanza
+del 30 novembre 200122 sul sistema per il trattamento dei dati relativi alla protezione
+dello Stato.
 
 Sezione 6: Controllo
 Art. 22
@@ -649,17 +1017,44 @@ strative, oggetto di controllo, corrisponde alle pertinenti disposizioni legali,
 consultazione può segnatamente essere rifiutata ove lo richieda la protezione della
 fonte.
 
+22
+
+RS 120.3
+
+15
+
+120.2
+Art. 23a23
+
+Sicurezza della Confederazione
+
+Disposizioni transitorie della modifica del 30 agosto 2006
+
+1 I dati contenuti nelle collezioni di dati dei Cantoni o delle federazioni sportive al
+
+momento dell’entrata in vigore della modifica del 30 agosto 2006 sono trasferiti nel
+sistema d’informazione elettronico HOOGAN, se soddisfano i presupposti di cui
+all’articolo 24a capoversi 1 e 2 della legge.
+2 Entro il 30 giugno 2007 l’autorità cantonale competente definisce i luoghi in cui
+
+avvengono regolarmente importanti manifestazioni sportive nonché le relative aree
+interdette e li comunica al SAP, allegando un piano.
+
 Sezione 7: Entrata in vigore
 Art. 24
 La presente ordinanza entra in vigore il 1° agosto 2001.
 
-10
+23
+
+16
+
+Introdotto dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3711).
 
 120.2
 
-Misure per la salvaguardia della sicurezza interna - O
+Misure per la salvaguardia della sicurezza interna – O
 
-Allegato 110
+Allegato 124
 (art. 8 cpv. 2 lett. c)
 
 Elenco dei fatti e delle constatazioni che le autorità federali
@@ -682,36 +1077,36 @@ svizzeri all’estero nonché ad atti di violenza perpetrati sempreché presenti
 – istanze di accreditamento o di rilascio di diritti di presenza in Svizzera
 di cittadini di Stati esteri o di membri delle organizzazioni internazionali,
 – richieste del visto che devono essere sottoposte per parere al SAP conformemente all’articolo 25 capoverso 2 lettera a dell’ordinanza del
-14 gennaio 199811 concernente l’entrata e la notificazione degli stranieri.
+14 gennaio 199825 concernente l’entrata e la notificazione degli stranieri.
 
 3.
 
 Dipartimento federale dell’interno
 Ufficio federale della sanità pubblica
-– infrazioni contro la legge del 22 marzo 199112 sulla radioprotezione con
+– infrazioni contro la legge del 22 marzo 199126 sulla radioprotezione con
 un potenziale di messa in pericolo a livello nazionale.
 
 4.
 
-10
-11
-12
-13
+24
+25
+26
+27
 
 Dipartimento federale di giustizia e polizia
 a. Ufficio federale di giustizia
 – segnalazioni internazionali, arresti, estradizioni di presunti autori
 di crimini in stretto rapporto con la sicurezza.
 b. Ufficio federale della migrazione:
-– domande di naturalizzazione per parere conformemente all’articolo 14 lettera d della legge del 29 settembre 195213 sulla cittadinanza,
+– domande di naturalizzazione per parere conformemente all’articolo 14 lettera d della legge del 29 settembre 195227 sulla cittadinanza,
 
-Aggiornato giusta il n. 1 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4813).
+Aggiornato giusta il n. 1 dell’all. all’O del 3 nov. 2004 (RU 2004 4813) e giusta il n. II
+dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3711).
 RS 142.211
 RS 814.50
 RS 141.0
 
-11
+17
 
 120.2
 
@@ -724,27 +1119,27 @@ c.
 d.
 5.
 
-14
-15
-16
-17
+28
+29
+30
+31
 
-12
+18
 
 richieste da sottoporre per parere all’Ufficio federale di polizia
 conformemente all’articolo 25 capoverso 2 lettera b dell’ordinanza
-del 14 gennaio 199814 concernente l’entrata e la notificazione degli
+del 14 gennaio 199828 concernente l’entrata e la notificazione degli
 stranieri,
 – rapporti concernenti la migrazione e il fenomeno dei passatori,
 – informazioni su sviluppi che possono essere rilevanti per la sicurezza interna ed esterna della Svizzera,
 – rapporti concernenti Paesi e situazioni nonché valutazioni della
 situazione, e
 – domande d’asilo per parere giusta gli articoli 53 e 73 della legge
-del 26 giugno 199815 sull’asilo, limitato ai Paesi d’origine indicati
+del 26 giugno 199829 sull’asilo, limitato ai Paesi d’origine indicati
 dal SAP;
 Ministero pubblico della Confederazione
 – comunicazione di decisioni penali e di decreti d’abbandono concernenti cause penali il cui perseguimento e giudizio soggiace alla giurisdizione federale o che devono essergli comunicati in applicazione
-dell’ordinanza del 1° dicembre 199916 sulla comunicazione, nella
+dell’ordinanza del 1° dicembre 199930 sulla comunicazione, nella
 misura in cui siano inerenti ai compiti previsti dalla legge,
 – importazione ed esportazione nonché transito illegale di merci che
 soggiacciono alla legislazione sul materiale bellico, sull’energia
@@ -759,7 +1154,7 @@ essere rilevanti per la sicurezza interna ed esterna della Svizzera,
 – informazioni e rapporti sulla situazione di minaccia,
 – misure prese nell’ambito della sicurezza AC,
 – informazioni acquisite nell’ambito dell’esecuzione dell’ordinanza
-del 20 gennaio 199917 sui controlli di sicurezza relativi alle persone
+del 20 gennaio 199931 sui controlli di sicurezza relativi alle persone
 e che possono essere rilevanti per la sicurezza interna ed esterna della Svizzera.
 b. Servizio informazioni strategico
 – informazioni stabilite nelle istruzioni comuni del Dipartimento e del
@@ -774,9 +1169,7 @@ RS 142.31
 10 nov. 2004 (RS 312.3).
 [RU 1999 655. RU 2002 377 art. 28]. Vedi ora l’O del 19 dic. 2001 (RS 120.4).
 
-Misure per la salvaguardia della sicurezza interna - O
-
-18
+Misure per la salvaguardia della sicurezza interna – O
 
 120.2
 
@@ -788,7 +1181,9 @@ a. Organi delle guardie di confine e delle dogane
 – entrate insolitamente numerose di persone provenienti da Paesi
 d’origine indicati dal SAP,
 – informazioni su persone che importano o esportano materiale di
-propaganda dal contenuto estremistico violento o di natura razzista, su siffatto materiale nonché sui destinatari dei relativi invii.
+propaganda dal contenuto estremistico violento o di natura razzista, su siffatto materiale nonché sui destinatari dei relativi invii,
+– messa al sicuro di materiale che può servire a scopi propagandistici e il cui contenuto incita concretamente e seriamente a utilizzare
+la violenza contro persone o oggetti.
 b. Ufficio federale dell’informatica e della telecomunicazione
 – pregiudizi per la sicurezza di sistemi di EED e banche di dati della
 Confederazione causati da influenze per le quali non è possibile
@@ -797,7 +1192,7 @@ escludere una relazione con il terrorismo, lo spionaggio o l’estremismo violen
 7.
 
 Dipartimento federale dell’economia
-a. Segretariato di Stato dell’economia (Seco)
+a. Segretariato di Stato dell’economia (SECO)
 – autorizzazioni di principio e d’esportazione, negate o revocate in
 applicazione della legge sul materiale bellico o della legge sul controllo dei beni a duplice impiego,
 – imprese e persone che si trovano nel nostro Paese o all’estero
@@ -823,31 +1218,31 @@ b. Ufficio federale dell’energia
 possono essere rilevanti per la sicurezza interna ed esterna della
 Svizzera,
 – informazioni e rapporti sulla situazione di minaccia,
-– violazioni della legge del 22 marzo 199118 sulla radioprotezione
-nell’ambito degli impianti nucleari,
-– misure prese nell’ambito della sicurezza nucleare.
 
-RS 814.50
-
-13
+19
 
 120.2
 
 Sicurezza della Confederazione
 
+violazioni della legge del 22 marzo 199132 sulla radioprotezione
+nell’ambito degli impianti nucleari,
+– misure prese nell’ambito della sicurezza nucleare.
+Ufficio federale dell’ambiente33
+– incidenti giusta l’ordinanza del 27 febbraio 199134 sulla protezione
+contro gli incidenti rilevanti con un potenziale di messa in pericolo
+a livello nazionale.
+
+–
 c.
 
 9.
 
-19
+32
+33
+34
+
 20
-
-14
-
-Ufficio federale dell’ambiente19
-– incidenti giusta l’ordinanza del 27 febbraio 199120 sulla protezione
-contro gli incidenti rilevanti con un potenziale di messa in pericolo
-a livello nazionale.
 
 Autorità cantonali di polizia
 – situazioni e avvenimenti che si delineano o rispettivamente si verificano
@@ -856,17 +1251,21 @@ IKAPOL),
 – passaggio illegale della frontiera da parte di persone o gruppi di persone
 provenienti da Paesi d’origine indicati dal SAP,
 – compromissione della sicurezza lungo la frontiera,
-– identificazione di materiale di propaganda a sfondo razzista o di estremismo violento.
+– identificazione di materiale di propaganda a sfondo razzista o di estremismo violento,
+– messa al sicuro di materiale che può servire a scopi propagandistici e il
+cui contenuto incita concretamente e seriamente a utilizzare la violenza
+contro persone o oggetti.
 
+RS 814.50
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+modifica è stato tenuto conto in tutto il presente testo.
 RS 814.012
 
 120.2
 
-Misure per la salvaguardia della sicurezza interna - O
+Misure per la salvaguardia della sicurezza interna – O
 
-Allegato 221
+Allegato 235
 (art. 18 cpv. 1)
 
 Elenco delle autorità e degli uffici ai quali
@@ -874,7 +1273,7 @@ possono essere comunicati dati personali
 A sostegno dei relativi scopi e tenendo conto delle pertinenti condizioni, possono
 essere comunicati dati personali alle autorità e agli uffici seguenti:
 
-21
+35
 
 1.
 
@@ -927,7 +1326,7 @@ per il loro respingimento, e
 Aggiornato giusta il n. 1 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4813).
 
-15
+21
 
 120.2
 
@@ -946,7 +1345,7 @@ garantire la protezione dei membri del Consiglio federale, del cancelliere della
 12. Servizio informazioni strategico del Dipartimento federale della difesa, della
 protezione della popolazione e dello sport in relazione a informazioni rilevanti in materia di politica della sicurezza sull’estero e sulle fonti straniere.
 13. Centrale nazionale d’allarme in vista di ottenere, analizzare e diffondere le
-informazioni secondo l’ordinanza del 3 dicembre 199022 sulla Centrale
+informazioni secondo l’ordinanza del 3 dicembre 199036 sulla Centrale
 nazionale d’allarme.
 14. Divisione della protezione delle informazioni e delle opere del Dipartimento
 federale della difesa, della protezione della popolazione e dello sport per lo
@@ -956,9 +1355,9 @@ un’indagine di polizia giudiziaria.
 16. Organi delle guardie di confine e delle dogane:
 – per accertare il soggiorno delle persone;
 – per operare controlli di polizia di frontiera, doganali ed effettuare procedure penali amministrative.
-17. Segretariato di Stato dell’economia (Seco):
-– per l’esecuzione della legge del 13 dicembre 199623 sul materiale bello
-della legge del 13 dicembre 199624 sul controllo dei beni a duplice
+17. Segretariato di Stato dell’economia (SECO):
+– per l’esecuzione della legge del 13 dicembre 199637 sul materiale bello
+della legge del 13 dicembre 199638 sul controllo dei beni a duplice
 impiego;
 – per adottare misure nel settore del diritto riguardante l’economia esterna;
 – per preparare o attuare un’indagine di polizia giudiziaria.
@@ -966,23 +1365,22 @@ impiego;
 19. Ufficio federale dell’agricoltura e Ufficio federale di veterinaria in relazione
 all’esecuzione della legislazione sulla radioprotezione e sulla protezione
 dell’ambiente.
-22
-23
-24
+36
+37
+38
 
-16
+22
 
 RS 732.34
 RS 514.51
 RS 946.202
 
-Misure per la salvaguardia della sicurezza interna - O
+Misure per la salvaguardia della sicurezza interna – O
 
 120.2
 
 20. Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni o direttamente l’Ufficio federale dell’aviazione civile,
-l’Ufficio federale delle comunicazioni e le Ferrovie federali svizzere per
+comunicazioni o direttamente l’Ufficio federale dell’aviazione civile, l’Ufficio federale delle comunicazioni e le Ferrovie federali svizzere per
 l’esecuzione delle misure di polizia di sicurezza.
 21. Ufficio federale dell’energia
 – per l’applicazione della legislazione sull’energia nucleare e sulla radioprotezione;
@@ -994,7 +1392,7 @@ sulla radioprotezione e sulla protezione dell’ambiente.
 24 Servizi interni dell’Ufficio:
 – per preparare o attuare indagini di polizia giudiziaria;
 – per il disbrigo di compiti in conformità della legge federale del
-7 ottobre 199425 sugli Uffici centrali di polizia giudiziaria della Confederazione;
+7 ottobre 199439 sugli Uffici centrali di polizia giudiziaria della Confederazione;
 – nel quadro di un affare penale internazionale (INTERPOL);
 – per trattare richieste d’assistenza giudiziaria in materia di polizia;
 – per iscrizioni nel sistema di ricerca informatizzata di polizia RIPOL;
@@ -1005,14 +1403,14 @@ la cui sicurezza potrebbe essere minacciata;
 – per l’attuazione di misure di protezione di oggetti, informazioni e valori
 in Svizzera e all’estero.
 
-25
+39
 
 RS 360
 
-17
+23
 
 120.2
 
-18
+24
 
 Sicurezza della Confederazione
