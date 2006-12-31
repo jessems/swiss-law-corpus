@@ -3,85 +3,88 @@ jurisdiction: "AI"
 number: "270.000"
 title: "Gesetz über die Zivilprozessordnung"
 lang: "de"
-version: "2005-04-24"
-source: "https://www.lexfind.ch/tolv/187483/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/4579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1284"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-261
+270.000
 
 Gesetz
 über die Zivilprozessordnung (ZPO)
-vom 24. April 19491
+vom 24. April 1949 1
+
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
 beschliesst:
+
 l. Allgemeiner Teil
+
 1. Geltungsbereich
-Art. 13
+Art. 1 3
 Dieses Gesetz regelt das Verfahren in allen bürgerlichen Streitsachen und in Sachen der nicht streitigen Gerichtsbarkeit, soweit nicht besondere Vorschriften eine
 Ausnahme begründen.
 
 Geltungsbereich
 
 2. Die richterlichen Behörden und Beamten
-Art. 2 – Art. 184
+Art. 2 – Art. 18 4
 3. Die Gerichtsstände
-Art. 195
+Art. 19 5
 Für Streitigkeiten aus kantonalem Privatrecht gelten die Bestimmungen des Bundesgesetzes über den Gerichtsstand in Zivilsachen sinngemäss.
 
 1 Mit Revisionen vom 29. April 1956, 27. April 1969, 30. April 1972, 29. April 1973, 24. April 1977,
-30. April 1978, 26. April 1981, 27. April 1986, 26. April 1987, 25. April 1993, 28. April 1996 (Genehmigungsbeschluss EJPD am 28. Juni 1996), 25. April 1999, 29. April 2001, 28. April 2002,
-27. April 2003, 25. April 2004 und 24. April 2005.
+30. April 1978, 26. April 1981, 27. April 1986, 26. April 1987, 25. April 1993, 28. April 1996 (Genehmigungsbeschluss EJPD am 28. Juni 1996), 25. April 1999, 29. April 2001, 28. April 2002, 27. April
+2003, 25. April 2004, 24. April 2005 und 30. April 2006.
 2 Titel und Ingress abgeändert durch LdsgB vom 27. April 2003.
-3 Abgeändert (Abs. 2) durch StPO vom 27. April 1986. Aufgehoben (Abs. 2) durch LdsgB vom 29.
-April 2001.
+3 Abgeändert (Abs. 2) durch StPO vom 27. April 1986. Aufgehoben (Abs. 2) durch LdsgB vom 29. April
+2001.
 4 Aufgehoben durch GOG vom 25. April 1999.
 5 Neue Fassung durch LdsgB vom 29. April 2001.
 
 Kantonales Privatrecht
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
 
 2
 
-Art. 20 – Art. 341
+Art. 20 – Art. 34 1
 Art. 35
 Fortdauer
 
-Eine Änderung der Verhältnisse nach erfolgter Vorladung vor das Vermittleramt oder
-in Fällen, wo ein Vermittlungsvorstand nicht stattfindet, nach Einreichung der Klage
-beim Richter, ändert den Gerichtsstand nicht mehr.
-Art. 36
+Eine Änderung der Verhältnisse nach erfolgter Vorladung vor das Vermittleramt oder in Fällen, wo ein Vermittlungsvorstand nicht stattfindet, nach Einreichung der
+Klage beim Richter * , ändert den Gerichtsstand nicht mehr.
 
 Entscheid und
 Rechtsmittel
 
 1
 
+Art. 36
 Über bestrittene Zuständigkeit erkennt das Gericht selbst. Gegen solche Entscheide des Bezirksgerichtes ist die selbständige Berufung an das Kantonsgericht zulässig.
 2
 
 Entscheidungen über die Zuständigkeit des Bezirksgerichtspräsidenten sind, wenn
 die Zuständigkeit bejaht wird, nur mit der Hauptsache weiterziehbar.
 4. Sachliche Zuständigkeit
-Art. 372
+Art. 37 2
+1
+
 Vermittler
 
-1
+Der Vermittler leitet die Vermittlung in den zivilrechtlichen Streitigkeiten mit dem
+Zwecke, die Streitsache zu einem gütlichen Ausgleich zu bringen.
 
 Ausnahmen
 
 2
 
-Der Vermittler leitet die Vermittlung in den zivilrechtlichen Streitigkeiten mit dem
-Zwecke, die Streitsache zu einem gütlichen Ausgleich zu bringen.
 Ein Verfahren vor Vermittleramt findet nicht statt:
 1. ...
 2. ...
@@ -94,29 +97,37 @@ Art. 78 (Auflösung eines Vereins);
 Art. 88 Abs. 2 (Aufhebung einer Stiftung);
 Art. 106 (Eheungültigkeit);
 Art. 111 f. und 114 f. (Ehescheidung);
-Art. 117 (Ehetrennung);
-Art. 256 und 258 (Anfechtung der Vaterschaftsvermutung);
 1 Aufgehoben durch LdsgB vom 29. April 2001.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 2 Abgeändert (Abs. 2) durch LdsgB vom 30. April 1978 und (Abs. 1) durch StPO vom 27. April 1986.
-Abgeändert (Abs. 2 Ziff. 6) durch LdsgB betreffend Revision des EGZGB vom 26. April 1987. (Inkraftsetzung: 1. Januar 1988; vom Bundesrat genehmigt am 12. Mai 1987). Aufgehoben (Abs. 2
+Abgeändert (Abs. 2 Ziff. 6) durch LdsgB betreffend Revision des EG ZGB vom 26. April 1987. (Inkraftsetzung: 1. Januar 1988; vom Bundesrat genehmigt am 12. Mai 1987). Aufgehoben (Abs. 2
 Ziff. 7) durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997). Aufgehoben (Abs. 2 Ziff. 1)
 durch GOG vom 25. April 1999. Aufgehoben (Abs. 2 Ziff. 2) und abgeändert (Abs. 2 Ziff. 3 und 6)
 durch LdsgB vom 29. April 2001. Aufgehoben (Abs. 2 Ziff. 6 bisherige Alineae 2 - 4) durch LdsgB
-vom 27. April 2003.
+vom 27. April 2003. Eingefügt (Abs. 2. Ziff. 7) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 3
 
-261
+7.
 
+270.000
+
+Art. 117 (Ehetrennung);
+Art. 256 und 258 (Anfechtung der Vaterschaftsvermutung);
 Abänderung eines Scheidungs- oder Trennungsurteils.
-Art. 37a1
+in folgenden Fällen nach PartG:
+Art. 29 f. Auflösung der eingetragenen Partnerschaft;
+Abänderung eines Urteils betreffend der Unterhaltsbeiträge (Art. 34 Abs. 4
+PartG in Verbindung mit Art. 129 ZGB).
+Art. 37a 1
+
 Die Schlichtungsstelle für Miet- und nichtlandwirtschaftliche Pachtverhältnisse ist
 zuständig für Verfahren aus Miete oder nichtlandwirtschaftlicher Pacht unbeweglicher Sachen.
 
 Schlichtungsstelle
 
-Art. 382
+Art. 38 2
 Der Präsident des Bezirksgerichtes ist zuständig:
 1. Für Verfügungen nach dem Schweizerischen Zivilgesetzbuch (ZGB)
 a) als einzige Instanz in folgenden Fällen:
@@ -135,28 +146,29 @@ Art. 75 Anfechtung von Vereinsbeschlüssen;
 Art. 111 Ehescheidung;
 Art. 112 Ehescheidung: betreffend Scheidung sowie der Scheidungsfolgen,
 über die sich die Parteien geeinigt haben;
+1 Eingefügt durch LdsgB vom 24. April 2005.
+2 Ergänzt (Ziff. 9) durch LdsgB vom 29. April 1973 und 24. April 1977. Abgeändert durch LdsgB vom
+30. April 1978 (Ziff. 1 lit. b; vom BR genehmigt am 17. Mai 1978) und durch LdsgB betreffend Revision des EG ZGB vom 26. April 1987 (Ziff. 1 lit. a und b; Inkraftsetzung: 1. Januar 1988; vom Bundesrat genehmigt am 12. Mai 1987). Ergänzt (Ziff. 2) und abgeändert (Ziff. 2 und Ziff. 9) durch LdsgB
+vom 25. April 1993 (vom BR genehmigt am 21. Juni 1993). Abgeändert (Ziff. 3) durch LdsgB vom
+28. April 1996 (Inkrafttreten: 1. Januar 1997). Aufgehoben (Ziff. 4) durch GOG vom 25. April 1999.
+Abgeändert (Ziff. 1 lit. a und b, Ziff. 4 und 8) und eingefügt (Ziff. 10) durch LdsgB vom 29. April 2001.
+Abgeändert (Ziff. 1 lit. b und Ziff. 2) und aufgehoben (Ziff. 7) durch LdsgB vom 27. April 2003. Neue
+Ziff. 3 eingefügt und bisherige Ziff. 3. - 6. werden zu Ziff. 4. - 7. durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+Bezirksgerichtspräsident:
+einzelne Fälle
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+4
+
 Art. 166 Abs. 2 Ziff. 1 Erweiterung der Vertretungsbefugnis eines Ehegatten;
 Art. 169 Abs. 2 Ermächtigung eines Ehegatten zur Beendigung oder Beschränkung der Rechte an der Familienwohnung;
 Art. 170 Abs. 2 Durchsetzung der Auskunftspflicht unter Ehegatten;
 Art. 172 bis 180 Schutz der ehelichen Gemeinschaft;
 Art. 185 Anordnung der Gütertrennung auf Begehren eines Ehegatten;
-1 Eingefügt durch LdsgB vom 24. April 2005.
-2 Ergänzt (Ziff. 9) durch LdsgB vom 29. April 1973 und 24. April 1977. Abgeändert durch LdsgB vom
-30. April 1978 (Ziff. 1 lit. b; vom BR genehmigt am 17. Mai 1978) und durch LdsgB betreffend Revision des EGZGB vom 26. April 1987 (Ziff. 1 lit. a und b; Inkraftsetzung: 1. Januar 1988; vom Bundesrat genehmigt am 12. Mai 1987). Ergänzt (Ziff. 2) und abgeändert (Ziff. 2 und Ziff. 9) durch LdsgB
-vom 25. April 1993 (vom BR genehmigt am 21. Juni 1993). Abgeändert (Ziff. 3) durch LdsgB vom
-28. April 1996 (Inkrafttreten: 1. Januar 1997). Aufgehoben (Ziff. 4) durch GOG vom 25. April 1999.
-Abgeändert (Ziff. 1 lit. a und b, Ziff. 4 und 8) und eingefügt (Ziff. 10) durch LdsgB vom 29. April 2001.
-Abgeändert (Ziff. 1 lit. b und Ziff. 2) und aufgehoben (Ziff. 7) durch LdsgB vom 27. April 2003.
-
-Bezirksgerichtspräsident:
-einzelne Fälle
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-4
-
 Art. 187 Abs. 2, 191 Abs. 1 Wiederherstellung des früheren Güterstandes
 bzw. der Gütergemeinschaft;
 Art. 189 Anordnung der Gütertrennung auf Begehren der Aufsichtsbehörde
@@ -179,10 +191,9 @@ Art. 662 Abs. 3 Anordnung der Eintragung bei ausserordentlicher Ersitzung;
 Art. 712c Abs. 3 Entscheide über Einsprachen gegen die Veräusserung
 oder die Vermietung von Stockwerkeigentum oder dessen Belastung
 mit einer Nutzniessung oder einem Wohnrecht;
-Art. 712i Abs. 2 und 3 Ermächtigung zur Anmeldung und vorläufigen Eintragung des Pfandrechtes für Beitragsforderungen der Gemeinschaft der
-Stockwerkeigentümer;
-Art. 712q und 712r Abs. 2 und 3 Bestellung und Abberufung des Verwalters
-des gemeinschaftlichen Eigentums der Stockwerkeigentümer;
+Art. 712i Abs. 2 und 3 Ermächtigung zur Anmeldung und vorläufigen Eintragung des Pfandrechtes für Beitragsforderungen der Gemeinschaft
+der Stockwerkeigentümer;
+Art. 712q und 712r Abs. 2 und 3 Bestellung und Abberufung des Verwalters des gemeinschaftlichen Eigentums der Stockwerkeigentümer;
 Art. 762 Entzug des Nutzniessungsgegenstandes;
 Art. 808 Abs. 1 und 2 und 809 Sicherung des Grundpfandgläubigers;
 Art. 860 Abs. 3 Verfügung über Stellvertretung bei Pfandtiteln;
@@ -190,6 +201,12 @@ Art. 864, 870 f. und OR Art. 971 Kraftloserklärung von Pfandtiteln und
 Wertpapieren;
 Art. 194a EGZGB Gütertrennung auf Antrag der Gläubiger;
 Art. 194b EGZGB Sicherstellung des eingebrachten Frauengutes bei Güterverbindung;
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+5
+
+270.000
+
 Art. 194c EGZGB Aufhebung der fortgesetzten Gütergemeinschaft auf Begehren der Gläubiger;
 2.
 
@@ -197,12 +214,6 @@ für Begehren auf Grund folgender Bestimmungen des Obligationenrechtes (OR)
 als einzige Instanz:
 Art. 92 Abs. 2 (Hinterlegungsstelle bei Verzug);
 Art. 93 Abs. 1 und 2 (Verkauf bei Verzug);
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-5
-
-261
-
 Art. 98 Abs. 1 und 3 (Ermächtigung zur Ersatzerfüllung und zur Beseitigung des
 rechtswidrigen Zustandes);
 Art. 107 (Fristansetzung zur nachträglichen Erfüllung);
@@ -213,8 +224,7 @@ Art. 337a (Fristansetzung zur Sicherstellung des Lohnes);
 Art. 366 Abs. 2 (Fristansetzung beim Werkvertrag);
 Art. 367 (Anordnung der Befundsaufnahme);
 Art. 383 Abs. 3 (Fristansetzung zur Herstellung einer neuen Auflage);
-Art. 427, 435, 444, 445 und 453 (Mitwirkung bei der Feststellung des Tatbestandes und beim Verkauf oder bei der Hinterlegung von Kommissions- und
-Frachtgut);
+Art. 427, 435, 444, 445 und 453 (Mitwirkung bei der Feststellung des Tatbestandes und beim Verkauf oder bei der Hinterlegung von Kommissionsund Frachtgut);
 Art. 496 Abs. 2 Bewertung der Deckung von Faustpfand- und Forderungspfandrechten;
 Art. 501 Abs. 2 Einstellung der Betreibung gegen Leistung von Realsicherheit;
 Art. 565 Abs. 2, 603 und 767 Abs. 1 (Vorläufige Entziehung der Vertretungsbefugnis);
@@ -229,24 +239,40 @@ Art. 697a–g OR (Einsetzung eines Sonderprüfers);
 Art. 697h Abs. 2 OR (Einsichtnahme der Gläubiger in die Jahres- und Konzernrechnung der Aktiengesellschaft);
 Art. 706a Abs. 2 OR (Bezeichnung eines Vertreters der Gesellschaft bei der Anfechtung von Generalversammlungsbeschlüssen durch den Verwaltungsrat);
 Art. 727e Abs. 3 und 727f Abs. 2 – 4 OR (Ernennung und Abberufung der Revisionsstelle);
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+6
+
 Art. 740 Abs. 3 und 741 Abs. 2 OR (Bestellung und Abberufung von Liquidatoren);
 Art. 744 OR (Hinterlegung von Forderungsbeträgen bei der Liquidation);
 Art. 819 Abs. 1 und 857 Abs. 3 (Verfügung über Abschriften von Büchern und
 Korrespondenzen);
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-6
-
 Art. 770 Abs. 2, 823 und 826 Abs. 3 (Verfügung der Hinterlegung und Entscheid
 über die Höhe der Sicherheit);
 Art. 891 Abs. 1 (Bestimmung eines Vertreters der Genossenschaft bei Klage
 der Verwaltung);
 3.
 
-Für die im summarischen und beschleunigten Verfahren zu erledigenden Begehren nach dem Bundesgesetz über Schuldbetreibung und Konkurs als erste Instanz:
+Für Entscheide nach PartG
+Art. 3 Abs. 2 (Verweigerung der Zustimmung zur Eintragung der Partnerschaft);
+Art. 9 und 10 (Ungültigkeitserklärung der eingetragenen Partnerschaft);
+Art. 13 Abs. 2 und 3 (Unterhaltsklage);
+Art. 14 Abs. 2 (Ermächtigung eines eingetragenen Partners bei Rechtsgeschäften über die gemeinsame Wohnung);
+Art. 15 Abs. 2 lit. a und Abs. 4 (Erweiterung und Entzug der Vertretungsbefugnis eines eingetragenen Partners);
+Art. 16 Abs. 2 (Verpflichtung zur Auskunftserteilung);
+Art. 17 Abs. 2 und 4 (Massnahmen zur Aufhebung des Zusammenlebens);
+Art. 20, 22, 23, 24 (Massnahmen zum Schutz des Vermögens eines eingetragenen Partners);
+Art. 29 Abs. 1 (Auflösung der eingetragenen Partnerschaft);
+Art. 19 Abs. 3 (Auflösung der eingetragenen Partnerschaft: betreffend Auflösung sowie Wirkungen der Auflösung, über die sich die Partner geeinigt
+haben).
+
+4.
+
+Für die im summarischen und beschleunigten Verfahren zu erledigenden Begehren nach dem Bundesgesetz über Schuldbetreibung und Konkurs als erste
+Instanz:
 a) Schuldbetreibung
 Art. 57d (Aufhebung des Rechtsstillstandes);
 Art. 77 (Nachträglicher Rechtsvorschlag);
@@ -263,7 +289,24 @@ Art. 111 Abs. 5 (Privilegierter Anschluss);
 Art. 148 (Kollokationsklage).
 c) Betreibung auf Pfandverwertung
 Art. 153a Abs. 1 (Rechtsöffnung bei Betreibung auf Pfandverwertung).
-d) Betreibung auf Konkurs
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+7
+
+d)
+
+e)
+
+f)
+
+g)
+h)
+
+i)
+
+270.000
+
+Betreibung auf Konkurs
 Art. 166 (Konkursbegehren);
 Art. 170 (Vorsorgliche Anordnungen);
 Art. 171 (Ordentliche Konkurseröffnung);
@@ -274,25 +317,14 @@ Art. 190 und 191 (Konkurseröffnung ohne vorgängige Betreibung);
 Art. 193 (Konkursamtliche Liquidation);
 Art. 195 (Widerruf des Konkurses);
 Art. 196 (Einstellung der konkursamtlichen Liquidation).
-e) Konkursverfahren
+Konkursverfahren
 Art. 230 Abs. 1 (Einstellung des Konkurses mangels Aktiven);
 Art. 231 (Summarisches Konkursverfahren);
 Art. 250 (Kollokationsklage);
 Art. 265a (Feststellung des neuen Vermögens);
 Art. 268 Abs. 2 (Schluss des Konkursverfahrens).
-f) Arrest
+Arrest
 Art. 272 (Arrestbewilligung);
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-7
-
-g)
-h)
-
-i)
-
-261
-
 Art. 278 (Entscheid über Einsprache gegen den Arrestbefehl).
 Besondere Bestimmungen über Miete und Pacht
 Art. 284 (Streitigkeiten betreffend Rückschaffung von Gegenständen).
@@ -314,29 +346,31 @@ Art. 333 (Einvernehmliche private Schuldenbereinigung);
 Art. 334 (Stundung und Ernennung eines Sachwalters).
 Notstundung
 Art. 338 (Bewilligung Notstundung);
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+8
+
 Art. 341 (Aufnahme Güterverzeichnis und sichernde Massnahmen sowie
 Auftrag an einen Sachwalter);
 Art. 345 (Verfügungen in der Stundungsbewilligung);
 Art. 347 (Verlängerung der Stundung);
 Art. 348 (Widerruf der Stundung);
 Art. 350 (Gewährung Notstundung).
-
-4.
+5.
 
 für Begehren um Vollstreckbarerklärung von ausländischen Urteilen;
 
-5.
+6.
 
 für Begehren um Erlass von Amtsbefehlen und von vorsorglichen Verfügungen
 und Massnahmen, wo keine andere Behörde zuständig ist (Art. 247–253);
 
-6.
-
-für Begehren um Sicherstellung gefährdeter Beweise (Art. 254–257);
-
 7.
 
-…
+für Begehren um Sicherstellung gefährdeter Beweise (Art. 254–257);
 
 8.
 
@@ -348,14 +382,7 @@ für die Beurteilung von Forderungsstreitigkeiten bis zu einem Streitwert von
 Fr. 5'000.— unter Vorbehalt des Weiterzuges an den Kantonsgerichtspräsidenten;
 
 10. Entscheide nach Art. 40 Abs. 2 BGBB.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-8
-
-Art. 391
+Art. 39 1
 besondere bundesrechtliche
 Verfahrensvorschriften
 
@@ -374,15 +401,27 @@ werden.
 2
 
 Im Weiteren ist der Bezirksgerichtspräsident erstinstanzlich zuständig in allen Fällen, in denen das Bundesrecht das summarische oder beschleunigte Verfahren vorschreibt.
-Art. 402
-Bezirksgericht:
-allgemeine Regel
 
+1 Ergänzt durch LdsgB vom 29. April 1973. Abgeändert (Abs. 1 Ziff. 2) durch LdsgB vom 28. April
+1996; Inkrafttreten: 1. Juli 1996. Abgeändert (Abs. 1 Ziff. 2 und Abs. 2) durch LdsgB vom 29. April
+2001. Abs. 1 Ziff. 1. abgeändert, Ziff. 3. neu eingefügt und bisherige Ziff. 3. wird Ziff. 4. durch LdsgB
+vom 24. April 2005.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+9
+
+270.000
+
+Art. 40 1
 1
 
 Das Bezirksgericht entscheidet in allen übrigen bürgerlichen Rechtssachen, die
 nicht einer andern Behörde vorbehalten sind, und über alle Injuriensachen als erste
 Instanz.
+
+Bezirksgericht:
+allgemeine Regel
+
 2
 
 Es urteilt ferner in folgenden Fällen des Bundesgesetzes über Schuldbetreibung
@@ -396,22 +435,8 @@ c) Konkursverfahren
 Art. 242 Abs. 2 (Aussonderungsklage).
 d) Anfechtung
 Art. 289 (Anfechtungsklage).
-
-1 Ergänzt durch LdsgB vom 29. April 1973. Abgeändert (Abs. 1 Ziff. 2) durch LdsgB vom 28. April
-1996; Inkrafttreten: 1. Juli 1996. Abgeändert (Abs. 1 Ziff. 2 und Abs. 2) durch LdsgB vom 29. April
-2001. Abs. 1 Ziff. 1. abgeändert, Ziff. 3. neu eingefügt und bisherige Ziff. 3. wird Ziff. 4. durch LdsgB
-vom 24. April 2005.
-2 Ergänzt durch LdsgB vom 29. April 1973. Abgeändert (Abs. 2) und aufgehoben (Abs. 3) durch
-LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997).
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-9
-
-261
-
-Art. 411
-Art. 422
-Art. 433
+Art. 41 - Art. 42 2
+Art. 43 3
 1
 
 Der Kantonsgerichtspräsident entscheidet abschliessend über die Berufungen gegen Entscheide der Präsidenten der Bezirksgerichte.
@@ -429,7 +454,7 @@ Er erledigt im Weiteren internationale Rechtshilfesachen.
 4
 
 Er trifft ferner Verfügungen in den gesetzlich vorgesehenen Fällen.
-Art. 444
+Art. 44 4
 
 1
 
@@ -437,24 +462,11 @@ Das Kantonsgericht urteilt:
 1. als Berufungsgericht über Berufungen gegen Urteile und Bescheide der Bezirksgerichte.
 2. als Kassationsinstanz über Nichtigkeitsbeschwerden gegen Erkenntnisse von
 vertraglichen Schiedsgerichten.
-3. als einzige Instanz:
-a) in Streitigkeiten über das Immaterialgüterrecht;
-b) in Streitigkeiten über das Wettbewerbsrecht, soweit das Bundesrecht nicht
-ein rasches oder einfaches Verfahren vorschreibt;
-c) in Stundungs-, Konkurs- und Nachlasssachen nach dem BG über Banken
-und Sparkassen (Art. 29, 32, 34–37) und nach Art. 1177 und 1178 OR
-(Gläubigergemeinschaft bei Anleihensobligationen);
-d) ...
-e) über Revisionsgesuche gegen Erkenntnisse von vertraglichen Schiedsgerichten und über Rechtsverzögerungsbeschwerden gegen Schiedsgerichte.
-2
-
-Das Kantonsgericht ist ferner zuständig in allen Streitsachen, für deren Beurteilung
-die Bundesgesetzgebung eine einzige kantonale richterliche Instanz vorschreibt.
-
-1 Aufgehoben durch VerwGG vom 25. April 1999.
-2 Aufgehoben durch GOG vom 25. April 1999.
-3 Eingefügt (Abs. 2) durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997). Eingefügt (Abs.
-3) durch LdsgB vom 29. April 2001.
+1 Ergänzt durch LdsgB vom 29. April 1973. Abgeändert (Abs. 2) und aufgehoben (Abs. 3) durch LdsgB
+vom 28. April 1996 (Inkrafttreten: 1. Januar 1997).
+2 Aufgehoben Art. 41 durch VerwGG vom 25. April 1999 und Art 42 durch GOG vom 25. April 1999.
+3 Eingefügt (Abs. 2) durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997). Eingefügt (Abs. 3)
+durch LdsgB vom 29. April 2001.
 4 Abgeändert durch LdsgB vom 27. April 1969 und 26. April 1981 (Abs. 1, Ziff. 1 und 3). Ergänzt
 (Abs. 1, Ziff. 2 und Ziff. 3 lit. e) durch LdsgB vom 26. April 1981. Abgeändert (Ziff. 1) durch GOG vom
 25. April 1999. Aufgehoben (Ziff. 3 lit. b und d) durch VerwGG vom 25. April 1999. Abgeändert (Abs.
@@ -463,24 +475,38 @@ vom 27. April 2003.
 
 Kantonsgericht
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
+
+3.
 
 10
 
-Art. 451
-Art. 462
-Art. 473
+als einzige Instanz:
+a) in Streitigkeiten über das Immaterialgüterrecht;
+b) in Streitigkeiten über das Wettbewerbsrecht, soweit das Bundesrecht nicht
+ein rasches oder einfaches Verfahren vorschreibt;
+c) in Stundungs-, Konkurs- und Nachlasssachen nach dem BG über Banken
+und Sparkassen (Art. 29, 32, 34–37) und nach Art. 1177 und 1178 OR
+(Gläubigergemeinschaft bei Anleihensobligationen);
+d) ...
+e) über Revisionsgesuche gegen Erkenntnisse von vertraglichen Schiedsgerichten und über Rechtsverzögerungsbeschwerden gegen Schiedsgerichte.
+
+2
+
+Das Kantonsgericht ist ferner zuständig in allen Streitsachen, für deren Beurteilung
+die Bundesgesetzgebung eine einzige kantonale richterliche Instanz vorschreibt.
+Art. 45 - Art 47 1
 5. Geschäftsordnung und Kanzlei
 Art. 48
 Leitung der
 Geschäfte
 
 Der Präsident des Gerichtes bestimmt die Reihenfolge der zu beurteilenden Geschäfte. Dabei besitzen jedoch die im beschleunigten Verfahren zu erledigenden
-Streitsachen die Priorität; ferner gehen in der Regel die früher eingeleiteten Fälle den
-spätern vor.
-Art. 494
+Streitsachen die Priorität; ferner gehen in der Regel die früher eingeleiteten Fälle
+den spätern vor.
+Art. 49 2
 6. Der Streitwert
 Art. 50
 
@@ -494,34 +520,35 @@ vom Beklagten am Vermittlungsvorstande oder vor Anhebung der Klage anerkannten B
 
 Laufende Zinsen und Prozesskosten werden nicht zum Streitwerte geschlagen,
 wohl aber fällige Zinsen und andere Nebenforderungen.
-Art. 51
-Sachleistungen
-etc.
 
+1 Abgeändert (Art. 47) durch LdsgB vom 26. April 1981. Aufgehoben Art. 45 durch VerwGG vom
+25. April 1999 und Art. 47 durch GOG vom 25. April 1999. Abgeändert (Art. 46) durch LdsgB vom
+29. April 2001. Aufgehoben (Art. 46) durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni
+2002).
+2 Abgeändert durch LdsgB vom 29. April 1956. Aufgehoben durch GOG vom 25. April 1999.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+11
+
+270.000
+
+Art. 51
 1
 
 Bei Sachleistungen sind die Parteien durch den Vermittler oder das erstinstanzliche
 Gericht zur Angabe des Streitwertes zu veranlassen.
+
+Sachleistungen
+etc.
+
 2
 
 Gehen die Wertung des Klägers und diejenige des Beklagten auseinander, so ist
 der höhere Betrag massgebend.
 3
 
-Bei wiederkehrenden Leistungen ist, wenn sich der Streit auf die Leistungspflicht als
-solche, nicht nur auf eine einzelne Leistung bezieht, der mutmassliche Kapitalwert
-massgebend.
-1 Aufgehoben durch VerwGG vom 25. April 1999.
-2 Abgeändert durch LdsgB vom 29. April 2001. Aufgehoben durch Anwaltsgesetz vom 28. April 2002
-(Inkrafttreten: 1. Juni 2002).
-3 Abgeändert durch LdsgB vom 26. April 1981. Aufgehoben durch GOG vom 25. April 1999.
-4 Abgeändert durch LdsgB vom 29. April 1956. Aufgehoben durch GOG vom 25. April 1999.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-11
-
-261
-
+Bei wiederkehrenden Leistungen ist, wenn sich der Streit auf die Leistungspflicht
+als solche, nicht nur auf eine einzelne Leistung bezieht, der mutmassliche Kapitalwert massgebend.
 Art. 52
 1
 
@@ -542,14 +569,14 @@ den Ausgang des Prozesses.
 Übersetzter
 Streitwert
 
-7. Parteien1
-Art. 542
+7. Parteien 1
+Art. 54 2
 Jede handlungsfähige Person kann ihre Rechte vor dem Richter selbst verfolgen.
 
 Prozessfähigkeit:
 Regel
 
-Art. 55 - Art. 573
+Art. 55 - Art. 57 3
 Art. 58
 1
 
@@ -558,13 +585,26 @@ berücksichtigen. Kann der Mangel beseitigt werden, so darf an ihn nur dann eine
 nachteilige Rechtsfolge geknüpft werden, wenn er nicht innert einer vom Gerichte
 angesetzten Frist behoben wird.
 
+1 Titel abgeändert durch LdsgB vom 27. April 2003.
+2 Aufgehoben (Abs. 2) durch LdsgB vom 29. April 2001.
+3 Aufgehoben durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
+
 Mängel
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+12
 
 2
 
 Ist Gefahr im Verzuge, kann die prozessunfähige Partei zur Vornahme der notwendigen Prozesshandlung zugelassen werden unter der Bedingung, dass der Mangel
 innert einer anzusetzenden Frist nachträglich beseitigt werde.
 Art. 59
+Subjektive Klagenhäufung:
+Streitgenossenschaft
+
 1
 
 Mehrere Personen können gemeinsam als Kläger auftreten oder als Beklagte belangt werden, soweit ihnen das streitige Recht oder die streitige Verpflichtung gemeinsam zukommt.
@@ -572,19 +612,6 @@ Mehrere Personen können gemeinsam als Kläger auftreten oder als Beklagte belan
 
 Mehrere Personen können auch dann als Streitgenossen gemeinschaftlich klagen
 oder als Beklagte belangt werden, wenn es sich um gleichartige Rechtsansprüche
-1 Titel abgeändert durch LdsgB vom 27. April 2003.
-2 Aufgehoben (Abs. 2) durch LdsgB vom 29. April 2001.
-3 Aufgehoben durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
-
-Subjektive Klagenhäufung:
-Streitgenossenschaft
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-12
-
 handelt, die sich im wesentlichen auf die gleichen Tatsachen und Rechtsgründe
 stützen.
 3
@@ -620,20 +647,27 @@ bei Veräusserung
 
 1
 
-Bei Tod oder
-Entmündung
-
-1
-
 Wenn der Streitgegenstand während des Prozesses veräussert wird, so kann der
 Erwerber nur mit Zustimmung der Gegenpartei in den Prozess eintreten.
 2
 
 Bei Parteiwechsel haftet der Erwerber in jedem Falle neben der bisherigen Prozesspartei für die bereits erlaufenen Kosten.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+13
+
+270.000
+
 Art. 63
+1
+
 Wenn eine Partei während des Rechtsstreites stirbt oder wenn die Entmündigung
 über sie eingeleitet wird, so wird das Verfahren eingestellt, bis über den Antritt der
 Erbschaft oder über die Entmündigung entschieden ist.
+
+Bei Tod oder
+Entmündung
+
 2
 
 Erben, die die Erbschaft annehmen, treten dadurch ohne weiteres auch in den Prozess ein.
@@ -641,12 +675,6 @@ Erben, die die Erbschaft annehmen, treten dadurch ohne weiteres auch in den Proz
 
 Wenn infolge Ausschlagung der Erbschaft die konkursrechtliche Liquidation eintritt
 oder wenn die amtliche Liquidation Platz greift, so ist im ersteren Falle die Konkursverwaltung, im letzteren Falle die Erbschaftsverwaltung unter Ansetzung einer Frist
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-13
-
-261
-
 aufzufordern, sich über die Fortsetzung des Prozesses auszusprechen. Wird diese
 abgelehnt, so ist der Prozess als erledigt abzuschreiben.
 Art. 64
@@ -661,12 +689,13 @@ Konkurs
 2
 
 Wird die Fortsetzung auf Rechnung der Masse abgelehnt, so kann der Gemeinschuldner den Rechtsstreit selbständig weiter führen. Das ist jedoch ausgeschlossen, wenn im Prozesse gegen den Schuldner der Anspruch von der Konkursverwaltung anerkannt wird.
-Art. 651
+Art. 65 1
 1
 
-Wer ein rechtliches Interesse glaubhaft zu machen vermag, dass in einem zwischen andern Parteien hängigen Rechtsstreit die eine obsiege, kann sich ihr bis zum
-erstinstanzlichen Urteilsspruch zum Zwecke der Unterstützung anschliessen. Die
-Intervention ist auch dann möglich, wenn die Partei den Prozess nicht selbst fortsetzen will.
+Wer ein rechtliches Interesse glaubhaft zu machen vermag, dass in einem zwischen andern Parteien hängigen Rechtsstreit die eine obsiege, kann sich ihr bis
+zum erstinstanzlichen Urteilsspruch zum Zwecke der Unterstützung anschliessen.
+Die Intervention ist auch dann möglich, wenn die Partei den Prozess nicht selbst
+fortsetzen will.
 
 Intervention:
 Voraussetzung
@@ -683,35 +712,34 @@ Art. 66
 1
 
 Der Intervenient muss den Streit in der Lage aufnehmen, in der er denselben vorfindet. Vom Zeitpunkte der Intervention an sind ihm alle Vorladungen und Prozessmitteilungen zuzustellen.
-
-Rechtsstellung
-des Intervenienten
-
 2
 
 Er ist berechtigt, die Vorträge und die Beweisführung der unterstützten Partei zu
 ergänzen. Das Vorgebrachte gilt als von der Hauptpartei vorgebracht, soweit es
+1 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
+
+Rechtsstellung
+des Intervenienten
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+14
+
 nicht ausdrücklich abgelehnt wird oder mit ihren eigenen Erklärungen oder Handlungen in Widerspruch steht.
 Art. 67
+Streitverkündung
+Voraussetzung
+
 1
 
 Eine Partei, die für den Fall des Unterliegens im Prozesse auf einen Dritten zurückgreifen will oder den Anspruch eines Dritten befürchtet, kann diesem durch das Gericht bis zur rechtskräftigen Erledigung des Prozesses den Streit verkünden.
 2
 
 Der ins Recht Gerufene ist zu weiterer Streitverkündung berechtigt.
-
-1 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
-
-Streitverkündung
-Voraussetzung
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-14
-
 Art. 68
+
 Rechtsstellung
 des Litisdenunziaten
 
@@ -734,16 +762,15 @@ der Parteirolle
 
 Wenn der Streitverkünder den Prozess nicht weiterführen will, so hat er das dem ins
 Recht Gerufenen durch das Gericht mitteilen und ihm eine Frist ansetzen zu lassen
-zur Erklärung, ob er den Rechtsstreit ebenfalls aufgeben oder auf eigene Gefahr und
-Kosten fortsetzen wolle. Das Urteil ist jedoch auch in diesem Falle auf den Namen
-des Streitverkünders zu fällen.
+zur Erklärung, ob er den Rechtsstreit ebenfalls aufgeben oder auf eigene Gefahr
+und Kosten fortsetzen wolle. Das Urteil ist jedoch auch in diesem Falle auf den Namen des Streitverkünders zu fällen.
 Art. 70
 
 Kostenbeteiligung
 
 Der Intervenient und der ins Recht Gerufene, der sich am Prozesse beteiligt, haftet
 für die Kosten, soweit er sie verursacht hat. Der Gegenpartei dürfen wegen der Intervention oder Streitverkündung keine Mehrkosten belastet werden.
-Art. 711
+Art. 71 1
 
 Rechtsvertretung
 
@@ -752,15 +779,14 @@ Die Rechtsvertretung richtet sich nach den Art. 31 ff. des Gerichtsorganisations
 1 Abgeändert (Abs. 1) durch GOG vom 25. April 1999. Neue Fassung durch Anwaltsgesetz vom 28.
 April 2002 (Inkrafttreten: 1. Juni 2002).
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 15
 
-261
+270.000
 
-Art. 72 - Art. 781
+Art. 72 - Art. 78 1
 8. Vorladungen, Zustellungen, Fristen, Tagfahrten
-Art. 792
-Art. 803
+Art. 79 - Art. 80 2
 Art. 81
 1
 
@@ -786,8 +812,8 @@ Wenn eine gehörig vorgeladene Partei nicht innert einer halben Stunde nach der 
 der Vorladung angesetzten Zeit zum Vorstande erscheint, so kann das Gericht oder
 die gerichtliche Kommission von sich aus oder auf Antrag der erschienenen Partei
 den Vorstand als verwirkt erklären. In diesem Falle, wie auch im Falle des zu späten
-Erscheinens, hat die fehlbare Partei die dadurch entstandenen Kosten zu tragen und
-die erschienene Partei auf deren Begehren angemessen zu entschädigen ohne
+Erscheinens, hat die fehlbare Partei die dadurch entstandenen Kosten zu tragen
+und die erschienene Partei auf deren Begehren angemessen zu entschädigen ohne
 Rücksicht auf den Prozessausgang.
 
 Tagfahrten:
@@ -799,27 +825,26 @@ Art. 84
 Die Verschiebung eines Vorstandes und die Erstreckung einer vom Richter angesetzten Frist kann vom Präsidenten eines Gerichtes aus zureichenden und gehörig
 bescheinigten Gründen bewilligt werden. Gemeinsamen Gesuchen beider Parteien
 kann immer entsprochen werden. Die Kosten der Verschiebung tragen die Gesuchsteller.
-1 Aufgehoben durch Anwaltsgesetz vom 28. April 2002.
-2 Aufgehoben (Abs. 1) durch GOG vom 25. April 1999. Aufgehoben (Abs. 4) durch LdsgB vom 29.
-April 2001. Aufgehoben durch LdsgB vom 27. April 2003.
-3 Aufgehoben durch GOG vom 25. April 1999.
-
-Verschiebung
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-16
-
 2
 
 In diesem Falle gelangt Art. 81 nicht zur Anwendung.
-Art. 85 – Art. 871
-9. Prozesskosten
-Art. 882
-Art. 893
 
+1 Aufgehoben durch Anwaltsgesetz vom 28. April 2002.
+2 Aufgehoben (Art. 79 Abs. 1 und Art. 80) durch GOG vom 25. April 1999. Aufgehoben (Art. 79 Abs. 4)
+durch LdsgB vom 29. April 2001. Aufgehoben (Art. 79) durch LdsgB vom 27. April 2003.
+
+Verschiebung
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+16
+
+Art. 85 – Art. 87 1
+9. Prozesskosten
+Art. 88 2
+Art. 89 3
 Vorschusspflicht
 
 1
@@ -832,9 +857,8 @@ Im Beweisverfahren hat der Beweisführer die durch seine Beweisanträge veranlas
 3
 
 Entspricht der Betroffene trotz Hinweis auf die Säumnisfolgen der Aufforderung
-nicht, so wird auf das Verfahren nicht eingetreten oder die anbegehrte Amtshandlung
-unterbleibt.
-Art. 904
+nicht, so wird auf das Verfahren nicht eingetreten oder die anbegehrte Amtshandlung unterbleibt.
+Art. 90 4
 Kostentragung
 
 1
@@ -846,8 +870,7 @@ Dauer der Verhandlungen, den Streitwert und auf die Art der Prozessführung Rüc
 2
 
 Die unterliegende Partei hat dem Gegner alle verursachten Rechtskosten zu ersetzen und ihn auch ausserrechtlich zu entschädigen, soweit er das durch Einreichung
-einer spezifizierten Kostenrechnung verlangt. Tageskosten können mündlich geltend
-gemacht werden.
+einer spezifizierten Kostenrechnung verlangt. Tageskosten können mündlich geltend gemacht werden.
 3
 
 Fällt der Entscheid nicht ausschliesslich zu Gunsten einer Partei aus oder hat diese
@@ -858,19 +881,23 @@ das zahlenmässige Ergebnis für die Partei billig zu berücksichtigen.
 
 Unnötige Kosten hat ohne Rücksicht auf den Prozessausgang die Partei zu tragen,
 die sie verursacht hat.
+
 1 Aufgehoben durch GOG vom 25. April 1999.
 2 Aufgehoben durch LdsgB vom 29. April 2001.
 3 Neue Fassung durch LdsgB vom 29. April 2001. Abgeändert (Abs. 3) durch LdsgB vom 27. April
 2003.
 4 Neue Fassung (Abs. 1) durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 17
 
-261
+270.000
 
-Art. 91
-In Rechtsstreiten zwischen Ehegatten und nahen Verwandten kann der Richter ohne Rücksicht auf den Prozessausgang die Kosten ganz oder teilweise wettschlagen.
+Art. 91 1
+In Rechtsstreiten zwischen Personen, die verheiratet sind, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen sowie Verwandten und
+Verschwägerten in gerader Linie oder bis zum zweiten Grade in der Seitenlinie kann
+der Richter ohne Rücksicht auf den Prozessausgang die Kosten ganz oder teilweise
+wettschlagen.
 
 Verwandte
 
@@ -892,12 +919,14 @@ Bei Vergleich
 
 Vereinbarungen über die Tragung der Gerichtskosten sind wohl für die Parteien,
 nicht aber für den Richter verbindlich.
-Art. 941
+Art. 94 2
 1
 
-Der Kläger und Widerkläger hat nach Anordnung des Präsidenten auf Begehren der
-Gegenpartei für eine allfällige Parteientschädigung Sicherheit zu leisten, wenn er in
-der Schweiz keinen festen Wohnsitz hat oder erweislich zahlungsunfähig ist. Dieselbe Pflicht trifft unter den gleichen Voraussetzungen denjenigen, der ein Rechtsmittel ergreift.
+Der Kläger und Widerkläger hat nach Anordnung des Präsidenten auf Begehren
+der Gegenpartei für eine allfällige Parteientschädigung Sicherheit zu leisten, wenn
+er in der Schweiz keinen festen Wohnsitz hat oder erweislich zahlungsunfähig ist.
+Dieselbe Pflicht trifft unter den gleichen Voraussetzungen denjenigen, der ein
+Rechtsmittel ergreift.
 
 Sicherheitsleistung für Parteientschädigung:
 Voraussetzungen
@@ -905,30 +934,31 @@ Voraussetzungen
 2
 
 Diese Vorschriften finden nicht Anwendung auf das summarische Verfahren, auf
-Streitigkeiten aus dem Dienstverhältnis, auf Ehe-, Vaterschafts- und Vormundschaftsstreitsachen, sowie auf Parteien, die unentgeltliche Rechtspflege geniessen.
-Vorbehalten bleiben die Vorschriften der Bundesgesetzgebung und staatsvertraglichen Übereinkünfte. Ausserdem kann aus besondern Gründen die Sicherstellung
-ausnahmsweise ganz oder teilweise erlassen werden.
+Streitigkeiten aus dem Dienstverhältnis, auf Ehe-, eingetragene Partnerschafts-,
+Vaterschafts- und Vormundschaftsstreitsachen, sowie auf Parteien, die unentgeltliche Rechtspflege geniessen. Vorbehalten bleiben die Vorschriften der Bundesgesetzgebung und staatsvertraglichen Übereinkünfte. Ausserdem kann aus besondern
+Gründen die Sicherstellung ausnahmsweise ganz oder teilweise erlassen werden.
 Art. 95
 Der Beklagte kann zur Sicherheitsleistung angehalten werden, wenn er während der
 Dauer des Prozesses aus der Schweiz wegzieht.
 
+1 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+2 Abgeändert (Marginale und Abs. 1) durch LdsgB vom 29. April 2001. Ergänzt (Abs. 2) durch LdsgB
+vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
 Beklagter
 
-Art. 96
-1
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-Eine Sicherheitsleistung kann in jedem Stadium des Rechtsstreites durch das Gericht oder dessen Präsidenten verfügt werden. Ihre Höhe wird nach freiem Ermessen festgesetzt. Sie kann später nach Bedürfnis erhöht oder herabgesetzt werden.
-
-1 Abgeändert (Marginale und Abs. 1) durch LdsgB vom 29. April 2001.
-
-Verfahren
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
+270.000
 
 18
 
+Art. 96
+Verfahren
+
+1
+
+Eine Sicherheitsleistung kann in jedem Stadium des Rechtsstreites durch das Gericht oder dessen Präsidenten verfügt werden. Ihre Höhe wird nach freiem Ermessen festgesetzt. Sie kann später nach Bedürfnis erhöht oder herabgesetzt werden.
 2
 
 Die Sicherheit kann in bar, durch Hinterlegung solider Wertschriften oder Bürg- und
@@ -936,7 +966,7 @@ Selbstzahlerschaft geleistet werden.
 3
 
 Die Sicherstellungsverfügungen sind nur mit der Beschwerde anfechtbar.
-Art. 971
+Art. 97 1
 
 Folgen der Nichtleistung
 
@@ -951,56 +981,57 @@ Leistet der Beklagte die Sicherheit nicht, so entscheidet das Gericht auf das ei
 3
 
 Wird die Sicherheit nachträglich, spätestens innert sechs Monaten geleistet und
-werden zugleich die bisherigen Kosten bezahlt, so ist der Kläger befugt, die Fortsetzung des Verfahrens zu verlangen, sofern das Klagerecht nicht aus andern Gründen
-inzwischen verwirkt wurde.
+werden zugleich die bisherigen Kosten bezahlt, so ist der Kläger befugt, die Fortsetzung des Verfahrens zu verlangen, sofern das Klagerecht nicht aus andern Gründen inzwischen verwirkt wurde.
 4
 
 In der Sicherstellungsverfügung ist auf die Folgen der Nichtleistung hinzuweisen.
-Art. 98 – Art. 1032
+Art. 98 – Art. 103 2
 10. Allgemeine Grundsätze des Verfahrens
-Art. 1043
+Art. 104 3
 Art. 105
+
+1
 
 Klagen:
 Feststellungsklage
 
-1
+Auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältnisses
+kann geklagt werden, wenn der Kläger ein rechtliches Interesse an der sofortigen
+Feststellung hat.
 
 Teilklage
 
 2
 
-Auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältnisses
-kann geklagt werden, wenn der Kläger ein rechtliches Interesse an der sofortigen
-Feststellung hat.
 Wenn der Kläger nur einen Teil seines Anspruches einklagt, so kann der Beklagte
 durch Widerklage die Beurteilung des ganzen Anspruches verlangen.
-Art. 106
 
-Widerklage
-
-1
-
-Eine Widerklage ist zulässig, wenn es sich um gleichartige Streitobjekte handelt und
-wenn für sie nicht ein anderer Gerichtsstand oder ein anderes Verfahren vorgeschrieben ist.
-2
-
-Die Widerklage muss schon am Vermittlungsvorstande, und wo ein solcher nicht
-stattfindet, spätestens bei der Klagebeantwortung angebracht werden.
 1 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
 2 Aufgehoben durch GOG vom 25. April 1999.
 3 Aufgehoben durch GOG vom 25. April 1999.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 19
 
-261
+270.000
 
+Art. 106
+1
+
+Eine Widerklage ist zulässig, wenn es sich um gleichartige Streitobjekte handelt
+und wenn für sie nicht ein anderer Gerichtsstand oder ein anderes Verfahren vorgeschrieben ist.
+
+Widerklage
+
+2
+
+Die Widerklage muss schon am Vermittlungsvorstande, und wo ein solcher nicht
+stattfindet, spätestens bei der Klagebeantwortung angebracht werden.
 3
 
 Unter den gleichen Voraussetzungen kann bei Aberkennungsklagen und Rückforderungsklagen (Art. 83 und 86 SchKG) am Gerichtsstande der Klage ein selbständiger Gegenanspruch erhoben werden.
-Art. 1071
-Art. 1082
+Art. 107 1
+Art. 108 2
 1
 
 Eine Änderung des Klage- oder Widerklagebegehrens ist nach eingetretener
@@ -1011,7 +1042,8 @@ Klageänderung
 
 2
 
-In Ehestreitsachen ist eine Änderung bis zum Schlusse der gerichtlichen Parteiverhandlungen zulässig.
+In Streitigkeiten aus Ehe oder eingetragener Partnerschaft ist eine Änderung bis
+zum Schlusse der gerichtlichen Parteiverhandlungen zulässig.
 3
 
 Eine Partei kann ihren Anspruch jederzeit einschränken.
@@ -1028,10 +1060,22 @@ Art. 110
 Das Verfahren vor den richterlichen Behörden ist mündlich, soweit das Gesetz
 nichts anderes vorschreibt oder ausdrücklich zulässt.
 
+1 Aufgehoben durch StPO vom 27. April 1986.
+2 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 2) durch LdsgB vom
+30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
 Mündlichkeit
 
-Art. 1113
-Art. 1124
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+20
+
+Art. 111 1
+Art. 112 2
+Rechtliches Gehör
+
 1
 
 Die Parteien haben nach Massgabe des Gesetzes gleichmässigen Anspruch auf
@@ -1040,20 +1084,6 @@ volles rechtliches Gehör.
 
 Die Akten und Protokolle stehen ihnen zu bestimmter Zeit zur Einsicht offen. Sie
 können sich auf ihre Kosten davon Kopien geben lassen.
-
-1 Aufgehoben durch StPO vom 27. April 1986.
-2 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
-3 Aufgehoben durch GOG vom 25. April 1999.
-4 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
-
-Rechtliches Gehör
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-20
-
 3
 
 Den patentierten Anwälten werden die Akten auf Begehren zur Einsicht ausgehändigt. Ergeben sich daraus Missstände, so trifft der Gerichtspräsident die erforderlichen Massnahmen.
@@ -1068,39 +1098,47 @@ Formrichtigkeit der Prozesseinleitung und der Ergreifung eines Rechtsmittels zu
 prüfen und das zur Behebung verbesserlicher Mängel Erforderliche vorzukehren.
 2
 
-Derartige Verfügungen unterliegen keiner gesonderten Weiterziehung, falls sie nicht
-den Charakter von Endentscheiden tragen.
+Derartige Verfügungen unterliegen keiner gesonderten Weiterziehung, falls sie
+nicht den Charakter von Endentscheiden tragen.
 Art. 114
 Vergleichsversuche
 
 Der Richter kann während des Prozesses jederzeit versuchen, eine Verständigung
-zwischen den Parteien herbeizuführen. Es ist den Gerichten unbenommen, aus ihrer
-Mitte Ausschüsse zur gütlichen Vermittlung der Streitsache zu bestellen.
+zwischen den Parteien herbeizuführen. Es ist den Gerichten unbenommen, aus ihrer Mitte Ausschüsse zur gütlichen Vermittlung der Streitsache zu bestellen.
+Art. 115 3
 
 Urteilsgrundlagen / Tatbestandsfeststellungen
 
 1
 
-Art. 115
 Im Allgemeinen ist es Sache der Parteien, dem Richter das Tatsächliche des Falles
 darzulegen. Der Richter ist bei der Feststellung des Tatbestandes an die Behauptungen der Parteien und deren Anträge, sowie an das Beweisergebnis gebunden;
 tatsächliche Behauptungen und Einreden dürfen nicht von Amtes wegen ergänzt
 werden.
 2
 
-Vorbehalten bleiben die besonderen Vorschriften in Ehestreitsachen.
-
+Vorbehalten bleiben die besonderen Vorschriften über Streitigkeiten aus Ehe oder
+eingetragener Partnerschaft.
 3
 
 Wenn die Anbringen der Parteien der erforderlichen Klarheit, Vollständigkeit oder
-Bestimmtheit ermangeln, so ist der Richter befugt, den Mangel durch geeignete Fragen zu beheben.
+Bestimmtheit ermangeln, so ist der Richter befugt, den Mangel durch geeignete
+Fragen zu beheben.
+
+1 Aufgehoben durch GOG vom 25. April 1999.
+2 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
+3 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+21
+
+270.000
+
 4
 
 Er darf die Parteien auch veranlassen, Tatsachen und Beweismittel, die für die
 Feststellung des wahren Sachverhaltes notwendig erscheinen, vollständig anzugeben.
 Art. 116
-Rechtsanwendung
-
 1
 
 Die Rechtsgrundsätze hat der Richter von Amtes wegen anzuwenden.
@@ -1110,10 +1148,7 @@ Die Rechtsgrundsätze hat der Richter von Amtes wegen anzuwenden.
 Gelangt fremdes Recht zur Anwendung, von dessen Inhalt der Richter keine sichere Kenntnis hat, so ist dieses von der Partei, die sich darauf beruft, nachzuweisen;
 tut sie das nicht, so darf der Richter Übereinstimmung mit dem einheimischen Rechte annehmen. Das gleiche gilt für den Nachweis von Gewohnheitsrecht und Handelsusanzen.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-21
-
-261
+Rechtsanwendung
 
 Art. 117
 1
@@ -1126,9 +1161,9 @@ Dispositionsprinzip
 
 Vorbehalten sind Ehesachen, soweit nicht vermögensrechtliche Ansprüche im
 Streite stehen (Art. 158 ZGB).
-Art. 1181
+Art. 118 1
 11. Die richterlichen Erkenntnisse
-Art. 1192
+Art. 119 2
 1
 
 Ein richterliches Erkenntnis, welches über die Streitsache in der betreffenden Instanz materiell abspricht oder das Klagebegehren zurzeit abweist, heisst Urteil.
@@ -1137,78 +1172,105 @@ Arten
 
 2
 
-Bescheide sind Erkenntnisse über Prozessvoraussetzungen und prozesshindernde Einreden (Art. 152).
+Bescheide sind Erkenntnisse über Prozessvoraussetzungen und prozesshindernde
+Einreden (Art. 152).
 3
 
-Beschlüsse sind Erkenntnisse prozessleitender Natur (Beweisbeschlüsse, Kommissionsbestellungen und dergleichen).
-Art. 1203
+Beschlüsse sind Erkenntnisse prozessleitender Natur (Beweisbeschlüsse, Kommissionsbestellungen und dergleichen) sowie Abschreibungsbeschlüsse.
+Art. 120 3
 1
 
 Urteile und Bescheide sollen enthalten:
 1. die Bezeichnung des Gerichtes und das Datum des Erkenntnisses;
-2. die Bezeichnung der Parteien und allfälliger Streitbeteiligter, ihrer Vertreter und
-Rechtsbeistände, in Ehe- und Vaterschaftssachen auch die Angabe des Heimatortes und des Geburtsdatums der Parteien;
-3. die Rechtsbegehren der Parteien und Streitbeteiligten;
-4. allfällige Vereinbarungen der Parteien, die vom Gericht genehmigt wurden oder
-die einen wesentlichen und an der Rechtskraft teilnehmenden Bestandteil des
-Erkenntnisses bilden;
-5. eine gedrängte Darstellung des massgeblichen Tatbestandes einschliesslich
-des Beweisergebnisses sowie die rechtlichen Entscheidungsgründe;
-6. den Rechtsspruch (das Dispositiv) über die gerichtliche Erledigung der Streitsache in direkter Rede einschliesslich des Entscheides über die Kosten und allfällige Ordnungsbussen;
-7. die Belehrung über das zulässige ordentliche kantonale Rechtsmittel. Enthält die
-Rechtsmittelbelehrung eine unrichtige Fristangabe, so gilt diese, wenn sie länger
 
 1 Aufgehoben durch GOG vom 25. April 1999.
 2 Neue Fassung (Abs. 3) durch LdsgB vom 27. April 2003.
-3 Abgeändert durch LdsgB vom 29. April 1973.
+3 Abgeändert durch LdsgB vom 29. April 1973. Ergänzt (Abs. 1 Ziff. 2) durch LdsgB vom 30. April 2006
+(Inkrafttreten: 1. Januar 2007).
 
 Inhalt und Form:
 vollständige Ausfertigung
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
+
+2.
+
+3.
+4.
+
+5.
+6.
+
+7.
 
 8.
 9.
-schriftliches Dispositiv
+
+22
+
+die Bezeichnung der Parteien und allfälliger Streitbeteiligter, ihrer Vertreter und
+Rechtsbeistände, in Ehe-, eingetragenen Partnerschafts- und Vaterschaftssachen auch die Angabe des Heimatortes und des Geburtsdatums der Parteien;
+die Rechtsbegehren der Parteien und Streitbeteiligten;
+allfällige Vereinbarungen der Parteien, die vom Gericht genehmigt wurden oder
+die einen wesentlichen und an der Rechtskraft teilnehmenden Bestandteil des
+Erkenntnisses bilden;
+eine gedrängte Darstellung des massgeblichen Tatbestandes einschliesslich
+des Beweisergebnisses sowie die rechtlichen Entscheidungsgründe;
+den Rechtsspruch (das Dispositiv) über die gerichtliche Erledigung der Streitsache in direkter Rede einschliesslich des Entscheides über die Kosten und allfällige Ordnungsbussen;
+die Belehrung über das zulässige ordentliche kantonale Rechtsmittel. Enthält
+die Rechtsmittelbelehrung eine unrichtige Fristangabe, so gilt diese, wenn sie
+länger ist als die gesetzliche; wurde sie kürzer angegeben, so gilt trotzdem die
+gesetzliche Frist;
+die Unterschriften des Gerichtspräsidenten und des Gerichtsschreibers;
+das Zustellungsdatum.
 
 2
+
+schriftliches Dispositiv
+
+Das schriftliche Dispositiv hat die in Ziff. 1–4 und Ziff. 6–9 genannten Punkte zu
+enthalten.
 
 Beschlüsse
 
 3
 
-22
-
-ist als die gesetzliche; wurde sie kürzer angegeben, so gilt trotzdem die gesetzliche Frist;
-die Unterschriften des Gerichtspräsidenten und des Gerichtsschreibers;
-das Zustellungsdatum.
-
-Das schriftliche Dispositiv hat die in Ziff. 1–4 und Ziff. 6–9 genannten Punkte zu
-enthalten.
 Auf Beschlüsse sind die Bestimmungen von Abs. 1 und 2 sinngemäss anwendbar.
 Sie sind aber, soweit überhaupt erforderlich, in der Regel nur summarisch zu begründen.
-Art. 1211
+Art. 121 1
+1
 
 Eröffnung und
 Mitteilung:
 Dispositiv
 
-1
+Die richterlichen Erkenntnisse sind den anwesenden Parteien an Schranken mündlich im Dispositiv zu eröffnen.
 
 vollständige Ausfertigung
 
 3
 
-Die richterlichen Erkenntnisse sind den anwesenden Parteien an Schranken mündlich im Dispositiv zu eröffnen.
 2
 
-Urteile und Bescheide der Bezirksgerichte sind den Parteien schriftlich im Dispositiv mitzuteilen. Mit der Zustellung des schriftlichen Dispositivs beginnen die Rechtsmittelfristen für die Anmeldung der Berufung (Art. 268 Abs. 1) und für das Gesuch
-um Erläuterung (Art. 294 Abs. 1), bei Säumnisurteilen auch für das Reinigungsgesuch zu laufen. Bescheide, die das Prozessverfahren nicht beenden und bei deren
-mündlichen Eröffnung die unterliegende Partei ausdrücklich auf eine Berufung verzichtet hat (Art. 154 Abs. 1), müssen nicht mehr schriftlich mitgeteilt werden.
+Urteile und Bescheide der Bezirksgerichte sind den Parteien schriftlich im Dispositiv
+mitzuteilen. Mit der Zustellung des schriftlichen Dispositivs beginnen die Rechtsmittelfristen für die Anmeldung der Berufung (Art. 268 Abs. 1) und für das Gesuch um
+Erläuterung (Art. 294 Abs. 1), bei Säumnisurteilen auch für das Reinigungsgesuch
+zu laufen. Bescheide, die das Prozessverfahren nicht beenden und bei deren mündlichen Eröffnung die unterliegende Partei ausdrücklich auf eine Berufung verzichtet
+hat (Art. 154 Abs. 1), müssen nicht mehr schriftlich mitgeteilt werden.
 Nach Eingang der Berufungsanmeldung wird dem Berufungskläger das erstinstanzliche Urteil oder der Bescheid von Amtes wegen in vollständiger Ausfertigung zugestellt. Die Ausfertigungskosten werden mit den Kosten des Berufungsverfahrens
 verlegt. Setzt der Berufungskläger die Berufung nach Empfang des vollständigen
+
+1 Abgeändert durch LdsgB vom 29. April 1973. Abgeändert (Abs. 2 und 6), aufgehoben (Abs. 8) durch
+GOG vom 25. April 1999. Abgeändert (Abs. 3) durch LdsgB vom 29. April 2001. Abgeändert (Abs. 3)
+durch LdsgB vom 27. April 2003.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+23
+
+270.000
+
 Erkenntnisses nicht durch fristgerechte Einreichung der Berufungsschrift fort, so
 trägt er die Ausfertigungskosten von Gesetzes wegen.
 4
@@ -1219,18 +1281,8 @@ sofern dieses vollständig ausgefertigt wird.
 5
 
 Das erstinstanzliche Gericht kann die vollständige Ausfertigung von Erkenntnissen
-von grundsätzlicher Bedeutung oder von öffentlichem Interesse auch dann anordnen, wenn keine Berufung angemeldet oder auf das zulässige Rechtsmittel ausdrücklich verzichtet wurde. In diesem Falle erfolgt die Ausfertigung auf Staatskosten;
-doch können die Parteien eine beliebige Anzahl Exemplare gegen Entrichtung der
-entsprechenden Kanzleigebühren beziehen.
-1 Abgeändert durch LdsgB vom 29. April 1973. Abgeändert (Abs. 2 und 6), aufgehoben (Abs. 8)
-durch GOG vom 25. April 1999. Abgeändert (Abs. 3) durch LdsgB vom 29. April 2001. Abgeändert
-(Abs. 3) durch LdsgB vom 27. April 2003.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-23
-
-261
-
+von grundsätzlicher Bedeutung oder von öffentlichem Interesse auch dann anordnen, wenn keine Berufung angemeldet oder auf das zulässige Rechtsmittel ausdrücklich verzichtet wurde. In diesem Falle erfolgt die Ausfertigung auf Staatskosten; doch können die Parteien eine beliebige Anzahl Exemplare gegen Entrichtung
+der entsprechenden Kanzleigebühren beziehen.
 6
 
 Die Erkenntnisse des Kantonsgerichtes sowie der Schiedsgerichte werden in allen
@@ -1246,14 +1298,15 @@ Veröffentlichung
 8
 
 ...
-Art. 1221
+Art. 122 1
 
 Jedes Erkenntnis einer oberen Instanz, durch das eine Streitsache erledigt wird, ist
 auf Staatskosten in einer Ausfertigung der untern Instanz mitzuteilen.
 
-Mitteilung an untere Instanz
+Mitteilung an
+untere Instanz
 
-Art. 1232
+Art. 123 2
 1
 
 Erkenntnisse, die der Berufung unterliegen, treten mit dem unbenutzten Ablauf der
@@ -1266,33 +1319,33 @@ tritt die Rechtskraft schon mit dem ausdrücklichen Verzicht auf das Rechtsmitte
 Säumnisurteile erwachsen, soweit gegen sie das Rechtsmittel der Reinigung gegeben ist, mit dem unbenutzten Ablauf der Reinigungsfrist, mit dem Ausbleiben des
 Gesuchstellers von der Reinigungsverhandlung, mit dem Rückzug des Reinigungsgesuches oder mit der rechtskräftigen Abweisung des Reinigungsgesuches in
 Rechtskraft.
-3
-
-Erkenntnisse, gegen die kein kantonales Rechtsmittel oder nur die kantonalen ausserordentlichen Rechtsmittel der Nichtigkeitsbeschwerde oder der Beschwerde oder
-bundesrechtliche Rechtsmittel ohne aufschiebende Wirkung gegeben sind, treten mit
-dem Datum ihrer Ausfällung in Rechtskraft. Hiervon ausgenommen sind die Beschlüsse über Ausstandsfragen (Art. 18), über Kosten- und Bussenentscheide gegenüber ungehorsamen Zeugen (Art. 184) und über die Anordnung körperlicher oder
-psychischer Untersuchungen (Art. 199a), welche erst mit dem unbenutzten Ablauf
-der Rechtsmittelfrist oder mit dem ausdrücklichen Verzicht auf das Rechtsmittel
-rechtskräftig werden. Vorbehalten bleiben überdies anderslautende bundesrechtliche
-Vorschriften.
 
 1 Abgeändert durch LdsgB vom 29. April 1973.
 2 Abgeändert durch LdsgB vom 29. April 1973. Abgeändert (Abs. 2) durch LdsgB vom 29. April 2001.
 
 Rechtskraft
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
 
 24
 
-Art. 1241
+3
+
+Erkenntnisse, gegen die kein kantonales Rechtsmittel oder nur die kantonalen ausserordentlichen Rechtsmittel der Beschwerde oder bundesrechtliche Rechtsmittel
+ohne aufschiebende Wirkung gegeben sind, treten mit dem Datum ihrer Ausfällung
+in Rechtskraft. Hiervon ausgenommen sind die Beschlüsse über Ausstandsfragen,
+über Kosten- und Bussenentscheide gegenüber ungehorsamen Zeugen (Art. 184)
+und über die Anordnung körperlicher oder psychischer Untersuchungen (Art. 199a),
+welche erst mit dem unbenutzten Ablauf der Rechtsmittelfrist oder mit dem ausdrücklichen Verzicht auf das Rechtsmittel rechtskräftig werden. Vorbehalten bleiben
+überdies anderslautende bundesrechtliche Vorschriften.
+Art. 124 1
 Rechtskraftbescheinigung
 
 Die Bescheinigung der Rechtskraft wird durch die Gerichtskanzlei ausgestellt und
 hat die Angabe des Eintritts der Rechtskraft zu enthalten.
-Art. 1252
+Art. 125 2
 
 Ablage
 
@@ -1308,8 +1361,9 @@ Erkenntnisse sind zu den Gerichtsakten zu legen, insbesondere:
 Kopien sind vom Gerichtsschreiber zu unterzeichnen und mit dem Amtsstempel der
 Gerichtskanzlei zu versehen.
 II. Besonderer Teil
+
 1. Allgemeine Bestimmungen
-Art. 1263
+Art. 126 3
 Anhebung des
 Rechtsstreites
 
@@ -1318,28 +1372,30 @@ Rechtsstreites
 Eine Klage ist durch ein Vermittlungsbegehren beim zuständigen Vermittler anzuheben, sofern dieses Gesetz keine Ausnahme vorsieht.
 2
 
-Ausgenommen sind jene Streitsachen, wo dieses Gesetz die direkte Anhängigmachung beim Richter vorsieht (Art. 37 Abs. 2, Art. 38 Ziff. 9).
+Ausgenommen sind jene Streitsachen, wo dieses Gesetz die direkte Anhängigmachung beim Richter vorsieht (Art. 37 Abs. 2 und Art. 38 Ziff. 9).
 3
 
 Die Klage gilt als angehoben mit der Stellung des Vermittlungsbegehrens, in den
 Fällen von Abs. 2 mit der Einreichung des Klagebegehrens beim Richter.
-4
-
-Bei Streitigkeiten aus Miete oder nichtlandwirtschaftlicher Pacht unbeweglicher Sachen ist die Klage durch Stellung eines Begehrens um Durchführung einer Verhandlung vor der Schlichtungsstelle anzuheben. Die Verfahrensbestimmungen des Vermittlungsverfahrens gelten sinngemäss.
 
 1 Abgeändert durch LdsgB vom 29. April 1973.
 2 Abgeändert durch LdsgB vom 29. April 1973. Neue Fassung durch LdsgB vom 27. April 2003.
-3 Abgeändert durch StPO vom 27. April 1986 (Abs. 1) und durch LdsgB vom 28. April 1996 (Abs. 1
-und 2; in Kraft seit 1. Juli 1996). Abgeändert (Abs. 2) durch GOG vom 25. April 1999. Abgeändert
-(Abs. 2) durch LdsgB vom 27. April 2003. Neuer Abs. 4 angefügt durch LdsgB vom 24. April 2005.
+3 Abgeändert durch StPO vom 27. April 1986 (Abs. 1) und durch LdsgB vom 28. April 1996 (Abs. 1 und
+2; in Kraft seit 1. Juli 1996). Abgeändert (Abs. 2) durch GOG vom 25. April 1999. Abgeändert (Abs. 2)
+durch LdsgB vom 27. April 2003. Neuer Abs. 4 angefügt durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 25
 
-261
+270.000
 
+4
+
+Bei Streitigkeiten aus Miete oder nichtlandwirtschaftlicher Pacht unbeweglicher
+Sachen ist die Klage durch Stellung eines Begehrens um Durchführung einer Verhandlung vor der Schlichtungsstelle anzuheben. Die Verfahrensbestimmungen des
+Vermittlungsverfahrens gelten sinngemäss.
 2. Das Vermittlungsverfahren
-Art. 1271
+Art. 127 1
 Das Vermittlungsbegehren ist beim zuständigen Vermittler unter Angabe der Parteien und des Streitgegenstandes zu stellen.
 
 Einleitung
@@ -1369,7 +1425,8 @@ Wenn der Kläger auf eine peremptorische Vorladung nicht erscheint, so fällt da
 Verfahren dahin, und es gilt der Vorstand als nicht anbegehrt.
 3
 
-Wenn der peremptorisch vorgeladene Beklagte ausbleibt, kann der Kläger den Leitschein verlangen.
+Wenn der peremptorisch vorgeladene Beklagte ausbleibt, kann der Kläger den
+Leitschein verlangen.
 4
 
 Eine Partei ist als nicht erschienen zu betrachten, wenn sie nicht innerhalb einer
@@ -1392,38 +1449,37 @@ Art. 131
 
 Über die Parteivorbringen und Verhandlungen ist kein Protokoll zu führen, und es
 darf der Vermittler darüber auch nicht als Zeuge einvernommen werden. Gütliche
-Anerbieten und mündliche Zugaben einer Partei vor Vermittleramt sollen bei der
-rechtlichen Entscheidung vor Gericht keinen Einfluss ausüben.
-
 1 Abgeändert durch LdsgB vom 29. April 2001.
 
 Parteivorbringen
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
 
 26
 
+Anerbieten und mündliche Zugaben einer Partei vor Vermittleramt sollen bei der
+rechtlichen Entscheidung vor Gericht keinen Einfluss ausüben.
 Art. 132
 Ungebühr
 
 1
 
 Bei ungebührlichem Benehmen einer oder beider Parteien kann der Vermittler die
-Verhandlungen abbrechen und auf Kosten der Fehlbaren einen neuen Vorstand anordnen.
+Verhandlungen abbrechen und auf Kosten der Fehlbaren einen neuen Vorstand
+anordnen.
 2
 
-Finden strafbare Handlungen vor dem Vermittler statt, so kann er hierüber schriftlich
-oder mündlich als Zeuge einvernommen werden.
-Art. 1331
+Finden strafbare Handlungen vor dem Vermittler statt, so kann er hierüber schriftlich oder mündlich als Zeuge einvernommen werden.
+Art. 133 1
 Protokoll
 
 1
 
 Der Vermittler führt ein Protokoll und ein Geschäftsregister. Das Letztere enthält die
-Bezeichnung der Parteien, das Datum des Einganges des Begehrens, der Vorladungen, des Vorstandes und die Angabe, ob der Streitfall vermittelt wurde oder nicht,
-und ob ein Leitschein ausgestellt wurde.
+Bezeichnung der Parteien, das Datum des Einganges des Begehrens, der Vorladungen, des Vorstandes und die Angabe, ob der Streitfall vermittelt wurde oder
+nicht, und ob ein Leitschein ausgestellt wurde.
 2
 
 Das Protokoll soll enthalten:
@@ -1435,7 +1491,8 @@ widerbeklagten Partei;
 5. die Unterschrift des Vermittlers.
 3
 
-Eine Begründung der Parteibegehren darf nicht in das Protokoll aufgenommen werden.
+Eine Begründung der Parteibegehren darf nicht in das Protokoll aufgenommen
+werden.
 Art. 134
 Vergleich
 
@@ -1451,32 +1508,34 @@ Ganze oder teilweise Klageanerkennung oder Klageverzicht sind vom Anerkennenden 
 
 Derart zustande gekommene Vergleiche, Anerkennungen und Verzichte sind
 rechtskräftigen gerichtlichen Urteilen gleichzuhalten.
-Art. 1352
-Leitschein
 
+1 Abgeändert durch StPO vom 27. April 1986 (Abs. 2 Ziff. 3). Abgeändert (Abs. 2 Ziff. 3 und Abs. 3)
+durch LdsgB vom 27. April 2003.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+27
+
+270.000
+
+Art. 135 1
 1
 
 Kommt kein Vergleich zustande, so wird der klagenden Partei auf Verlangen eine
 Kopie des Protokolls als Leitschein ausgestellt. Darauf sind das zuständige Gericht,
 die Frist zur Einleitung und die Vermittlungskosten anzugeben.
-1 Abgeändert durch StPO vom 27. April 1986 (Abs. 2 Ziff. 3). Abgeändert (Abs. 2 Ziff. 3 und Abs. 3)
-durch LdsgB vom 27. April 2003.
-2 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-27
-
-261
+Leitschein
 
 2
 
-Im Einverständnis mit den Parteien kann das Protokoll noch offen gelassen werden,
-und es kann dann während der Einleitungsfrist auch eine neue Verhandlung abgehalten werden.
+Im Einverständnis mit den Parteien kann das Protokoll noch offen gelassen werden, und es kann dann während der Einleitungsfrist auch eine neue Verhandlung
+abgehalten werden.
 3
 
-Wird ein unvermittelt gebliebener Streitfall nicht innert 30 Tagen vom ersten Vermittlungsvorstande an gerechnet beim Gerichte anhängig gemacht, so verliert der Vermittlungsvorstand seine Wirkung, und es darf dann weder ein Leitschein ausgestellt,
-noch ein vorher ausgestellter zur Anhängigmachung beim Gericht benutzt werden.
-Art. 1361
+Wird ein unvermittelt gebliebener Streitfall nicht innert 30 Tagen vom ersten Vermittlungsvorstande an gerechnet beim Gerichte anhängig gemacht, so verliert der
+Vermittlungsvorstand seine Wirkung, und es darf dann weder ein Leitschein ausgestellt, noch ein vorher ausgestellter zur Anhängigmachung beim Gericht benutzt
+werden.
+Art. 136 2
 1
 
 Die Gebühren für die Vermittlung hat diejenige Partei vorzuschiessen, die den Vorstand anbegehrt. Sie sind ebenfalls Gegenstand der Vermittlung. Gelangt die Sache
@@ -1493,37 +1552,37 @@ anerkannt, oder wird auf die Klage durch Unterlassung der Einleitung verzichtet,
 sind mangels Einigung die Kosten durch den Vermittler festzusetzen. Ein solcher
 Kostenentscheid ist innert zehn Tagen an den Bezirksgerichtspräsidenten weiterziehbar, der endgültig entscheidet.
 3. Das ordentliche Verfahren vor Gericht
-Art. 1372
+Art. 137 3
 1
 
 Will eine Partei die Streitsache nach erfolglosem Vermittlungsvorstand zum gerichtlichen Entscheid bringen, so hat sie innert der Frist des Art. 135 Abs. 3 den Leitschein dem Gerichtspräsidenten einzureichen mit dem Begehren, den Prozess einzuschreiben.
-
-Anhängigmachung
-
 2
 
 Wo ein Vermittlungsverfahren nicht stattgefunden hat, wird der Prozess durch
 schriftliche Erklärung des Klägers beim Gerichtspräsidenten anhängig gemacht unter Angabe der Parteien, des Rechtsbegehrens und unter Beilage des Aktes, gegen
 den sich die Klage richtet.
-Art. 1383
-Ausgelaufene Leitscheine, sowie unrichtig oder beim offensichtlich unzuständigen
-Gericht eingeleitete Klagen sind vom Gerichtspräsidenten zurückzuweisen. Seine
-Verfügung fällt dahin, wenn der Kläger innert sieben Tagen erklärt, auf der Einschreibung zu beharren. In diesem Falle entscheidet darüber das Gericht.
 
-1 Abgeändert (Abs. 2) durch LdsgB vom 29. April 2001.
-2 Abgeändert (Abs. 1) durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997).
-3 Abgeändert durch LdsgB vom 29. April 2001.
+1 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
+2 Abgeändert (Abs. 2) durch LdsgB vom 29. April 2001.
+3 Abgeändert (Abs. 1) durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997).
 
-Verrichtungen
-des Präsidenten
+Anhängigmachung
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
 
 28
 
+Art. 138 1
+Verrichtungen
+des Präsidenten
+
+Ausgelaufene Leitscheine, sowie unrichtig oder beim offensichtlich unzuständigen
+Gericht eingeleitete Klagen sind vom Gerichtspräsidenten zurückzuweisen. Seine
+Verfügung fällt dahin, wenn der Kläger innert sieben Tagen erklärt, auf der Einschreibung zu beharren. In diesem Falle entscheidet darüber das Gericht.
 Art. 139
+
 Behebung von
 Mängeln
 
@@ -1537,15 +1596,15 @@ Schriftenwechsel
 
 1
 
-Der Kläger kann mit dem Leitschein eine Klageschrift im Doppel einreichen. In diese
-sollen nur das Rechtsbegehren, der tatsächliche Klagegrund, kurz und nur das Wesentliche enthaltend, und der Hinweis auf die angerufenen Rechtssätze durch Anführung der Gesetzesartikel aufgenommen werden. Die Beweismittel sind ebenfalls
-anzugeben. Ein Doppel wird dem Beklagten zugestellt.
+Der Kläger kann mit dem Leitschein eine Klageschrift im Doppel einreichen. In diese sollen nur das Rechtsbegehren, der tatsächliche Klagegrund, kurz und nur das
+Wesentliche enthaltend, und der Hinweis auf die angerufenen Rechtssätze durch
+Anführung der Gesetzesartikel aufgenommen werden. Die Beweismittel sind ebenfalls anzugeben. Ein Doppel wird dem Beklagten zugestellt.
 2
 
 Der Beklagte kann vor der Hauptverhandlung auf die Klageschrift eine Antwort im
 Doppel einreichen. Diese hat sich auf das Gegenrechtsbegehren einschliesslich
-allfällige Prozesseinreden, die Bestreitung oder Anerkennung der gegnerischen Behauptungen und eine kurze Tatsachendarstellung zu beschränken. Die Beweismittel
-sind ebenfalls zu bezeichnen. Die Antwortschrift wird dem Kläger zugestellt.
+allfälliger Prozesseinreden, die Bestreitung oder Anerkennung der gegnerischen
+Behauptungen und eine kurze Tatsachendarstellung zu beschränken. Die Beweismittel sind ebenfalls zu bezeichnen. Die Antwortschrift wird dem Kläger zugestellt.
 3
 
 Das Recht zur Einreichung einer Rechtsschrift steht dem Beklagten auch dann zu,
@@ -1569,27 +1628,30 @@ Für die Form der Rechtsschriften ist Art. 140 massgebend.
 3
 
 Im übrigen sind die Artikel 147 bis 151 auf den vom Gerichte angeordneten Schriftenwechsel sinngemäss anzuwenden.
-Art. 142
-Bedeutung der
-Rechtsschriften
 
+1 Abgeändert durch LdsgB vom 29. April 2001.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+29
+
+270.000
+
+Art. 142
 1
 
 Tatsachen und Anträge, die bei einem vom Gerichte angeordneten Schriftenwechsel nicht in den Rechtsschriften enthalten sind, können nachher nicht mehr vorgebracht werden.
+
+Bedeutung der
+Rechtsschriften
+
 2
 
-Ist eine Partei mit der Einreichung der Rechtsschrift säumig, so kann ihr das Gericht eine Notfrist ansetzen. Nach unbenütztem Ablauf dieser Frist ist die betreffende
-Partei mit den bis dahin nicht vorgebrachten Behauptungen und Einreden ausgeschlossen.
+Ist eine Partei mit der Einreichung der Rechtsschrift säumig, so kann ihr das Gericht eine Notfrist ansetzen. Nach unbenütztem Ablauf dieser Frist ist die betreffende Partei mit den bis dahin nicht vorgebrachten Behauptungen und Einreden ausgeschlossen.
 3
 
 Auf den Schriftenwechsel findet Art. 150 Abs. 2 Anwendung.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-29
-
-261
-
 Art. 143
+
 Steht der Anhandnahme der Klage nichts im Wege, und ist ein allfällig angeordneter
 Schriftenwechsel abgeschlossen oder bei Säumnis einer Partei die zur Einreichung
 der Rechtsschrift angesetzte Notfrist abgelaufen, so ordnet der Gerichtspräsident
@@ -1612,8 +1674,9 @@ veranlasst die Vorladungen.
 Zeugenanmeldung
 
 Art. 146
-Der Präsident eröffnet die Verhandlung mit der Verlesung des Leitscheines oder des
-der Einleitung zu Grunde liegenden Aktenstückes, der allfällig vorliegenden Vollmachten und teilt die vor der Hauptverhandlung getroffenen Verfügungen mit.
+Der Präsident eröffnet die Verhandlung mit der Verlesung des Leitscheines oder
+des der Einleitung zu Grunde liegenden Aktenstückes, der allfällig vorliegenden
+Vollmachten und teilt die vor der Hauptverhandlung getroffenen Verfügungen mit.
 
 Hauptverfahren
 Eröffnung
@@ -1621,12 +1684,20 @@ Eröffnung
 Art. 147
 In der Hauptverhandlung hat jede Partei zwei Vorträge, den ersten und dritten der
 Kläger, den zweiten und vierten der Beklagte. Die Begründung einer allfälligen Widerklage ist mit der Antwort auf die Hauptklage zu verbinden, die Antwort auf die
-Widerklage mit der Replik zur Hauptklage. Ausserdem hat der Hauptkläger noch das
-Recht auf eine Duplik zur Widerklage.
+Widerklage mit der Replik zur Hauptklage. Ausserdem hat der Hauptkläger noch
+das Recht auf eine Duplik zur Widerklage.
 
 Parteivorträge
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+30
+
 Art. 148
+Inhalt der Vorträge
+
 1
 
 In den ersten Vorträgen haben die Parteien ihre Anträge zu stellen, sowie alle tatsächlichen und rechtlichen Verhältnisse, auf die sie ihre Begehren stützen, vorzutragen. Sie haben auch ihre Beweismittel soweit möglich vorzulegen oder genau zu
@@ -1636,22 +1707,13 @@ bezeichnen.
 Verrechnungsfähige Gegenansprüche können bis zum Betrag der Klageforderung
 noch mit der Antwort auf die Klage ohne besondere Widerklage geltend gemacht
 werden.
-
-Inhalt der Vorträge
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-30
-
 Art. 149
 Beschränkung
 der Verhandlung
 
 Der Richter kann die Verhandlung, Beratung und Entscheidung vorläufig auf einzelne materielle Einreden (z.B. Verjährung, Sachlegitimation) beschränken und diese
 vorweg erledigen.
-Art. 1501
+Art. 150 1
 
 Eventualmaxime
 
@@ -1667,12 +1729,12 @@ Art. 151
 Vorfragen
 
 Vorfragen sind beim Beginn der erstinstanzlichen Verhandlung anzubringen. Nachher sind solche nur noch zulässig, wenn der Grund für die Vorfrage erst später entstanden ist.
-Art. 152
 
 Prozesseinreden
 
 1
 
+Art. 152
 Die Prozesseinreden sind durch Vorfrage zum gesonderten Entscheid zu bringen,
 so namentlich:
 1. die Einrede der abgeurteilten Sache, des Prozessvergleiches, des Abstandes
@@ -1683,26 +1745,26 @@ der Parteien und Bevollmächtigten, der Rechtsfrage, sowie die Einrede des berei
 
 Alle Vorfragen sind, soweit deren Grund bereits existiert, gleichzeitig zu stellen.
 Werden mehrere Vorfragen angemeldet, so entscheidet der Gerichtspräsident über
+
+1 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+31
+
+270.000
+
 die Reihenfolge der Behandlung, auf Verlangen einer Partei das Gericht. Jedoch ist
 die Frage der Zuständigkeit des Gerichtes zuerst zu behandeln und zu entscheiden.
 3
 
-Die blossen Einwendungen gegenüber Beweismitteln sind gleich wie die materiellen
-Einreden mit der Hauptsache zu verbinden und sind auch nur mit dieser weiterziehbar.
+Die blossen Einwendungen gegenüber Beweismitteln sind gleich wie die materiellen Einreden mit der Hauptsache zu verbinden und sind auch nur mit dieser weiterziehbar.
 Art. 153
+Wer eine Vorfrage aufwirft, tritt mit Bezug auf diese in die klägerische Stellung. Jeder Partei steht nur ein Vortrag zu.
+
 Parteistellung bei
 Vorfrage
 
-Wer eine Vorfrage aufwirft, tritt mit Bezug auf diese in die klägerische Stellung. –
-Jeder Partei steht nur ein Vortrag zu.
-1 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-31
-
-261
-
-Art. 1541
+Art. 154 1
 1
 
 Bescheide über gesondert behandelte Vorfragen sind berufungsfähig. Erklärt aber
@@ -1715,7 +1777,8 @@ Verzicht
 
 2
 
-Der Entscheid über alle materiell-rechtlichen Einreden wird mit der Hauptsache verbunden und kann auch nur mit dieser weitergezogen werden.
+Der Entscheid über alle materiell-rechtlichen Einreden wird mit der Hauptsache
+verbunden und kann auch nur mit dieser weitergezogen werden.
 Art. 155
 1
 
@@ -1733,21 +1796,32 @@ Schranken rufen.
 
 Ist die Sache spruchreif, so fällt das Gericht unverzüglich das Urteil. Andernfalls
 ordnet es das Beweisverfahren an.
-Art. 1562
+Art. 156 2
 Wo die Besonderheit des Falles, der Umfang des Prozessstoffes, die Wichtigkeit
 des Streitgegenstandes oder verwickelte Rechtsverhältnisse es erfordern, kann der
 Gerichtspräsident eine Streitsache von sich aus oder auf Parteiantrag an eine
 Kommission des Gerichts weisen. Diese kann die Parteien zur mündlichen Verhandlung vorladen.
 
+1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001.
+2 Neue Fassung durch LdsgB vom 29. April 2001.
+
 Kommissionen:
 Bestellung
 
-Art. 1573
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+32
+
+Art. 157 1
+Befugnisse
+
 1
 
-Die Kommission kann über die Abnahme der beantragten und ihr erheblich scheinenden Beweise beschliessen. Sie ist auch befugt, von den Parteien die Einreichung
-vorbereitender Schriftsätze zu verlangen, und dafür, wie für andere Prozessvorkehrungen, sowie für Vorschussleistungen zerstörliche Fristen anzusetzen mit der Androhung, dass bei Nichtbeachtung die Prozesshandlung in der betreffenden Instanz
-zum Nachteil der betreffenden Partei unterbleibe.
+Die Kommission kann über die Abnahme der beantragten und ihr erheblich scheinenden Beweise beschliessen. Sie ist auch befugt, von den Parteien die Einreichung vorbereitender Schriftsätze zu verlangen, und dafür, wie für andere Prozessvorkehrungen, sowie für Vorschussleistungen zerstörliche Fristen anzusetzen mit
+der Androhung, dass bei Nichtbeachtung die Prozesshandlung in der betreffenden
+Instanz zum Nachteil der betreffenden Partei unterbleibe.
 2
 
 Die Kommission ist befugt, jederzeit einen Versuch zur gütlichen Beilegung der
@@ -1756,19 +1830,6 @@ Streitsache zu unternehmen.
 
 Sie erstattet dem Gericht mündlich oder schriftlich Bericht über das Ergebnis der
 Kommissionsverhandlungen.
-1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001.
-2 Neue Fassung durch LdsgB vom 29. April 2001.
-3 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001. Abgeändert (Abs. 1) durch LdsgB vom 27.
-April 2003.
-
-Befugnisse
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-32
-
 Art. 158
 Schlussverhandlung
 
@@ -1804,38 +1865,41 @@ Geständnis
 Eine behauptete Tatsache gilt, sofern das Gesetz nichts anderes bestimmt, als
 wahr, wenn sie von der Gegenpartei im obwaltenden Rechtsstreite vor dem Richter
 ausdrücklich zugegeben wird.
+
+1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001. Abgeändert (Abs. 1) durch LdsgB vom 27.
+April 2003.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+33
+
+270.000
+
 Art. 161
-
-Aussergerichtliches und beschränktes Geständnis
-
 1
 
 Ein aussergerichtliches Geständnis einer Partei würdigt der Richter unter Berücksichtigung aller Verhältnisse nach freiem Ermessen.
 2
 
 Werden einem Geständnisse Zusätze oder Einschränkungen beigefügt, so entscheidet der Richter unter Würdigung der Umstände, inwiefern es dadurch unwirksam wird.
+
+Aussergerichtliches und beschränktes Geständnis
+
 Art. 162
+Soweit das Gesetz nichts anderes vorschreibt, hat derjenige das Vorhandensein
+einer behaupteten Tatsache zu beweisen, der aus ihr Rechte ableitet. Die Gegenpartei ist gleichzeitig zum Gegenbeweise zuzulassen.
 
 Beweislast
 
-Soweit das Gesetz nichts anderes vorschreibt, hat derjenige das Vorhandensein
-einer behaupteten Tatsache zu beweisen, der aus ihr Rechte ableitet. Die Gegenpartei ist gleichzeitig zum Gegenbeweise zuzulassen.
 Art. 163
-
-Beweiswürdigung
-
 Den Wert des vorliegenden Beweismaterials würdigt der Richter, soweit das Gesetz
 nichts anderes bestimmt, nach seinem Ermessen. Er hat darüber nach sorgfältiger
 Untersuchung und Gegeneinanderhaltung aller Teile der Beweisführung und aller
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-33
-
-261
-
 Umstände des Falles zu entscheiden und zu erwägen, ob er von der behaupteten
 Tatsache überzeugt sei oder nicht, und ob er sie nach dem ordentlichen Gang der
 menschlichen Dinge als gewiss ansehe.
+
+Beweiswürdigung
+
 Art. 164
 1
 
@@ -1849,24 +1913,31 @@ Gemeinschaftlichkeit der
 Beweismittel
 
 Art. 165
-Geht ein Beweismittel verloren, so trifft der Nachteil in der Regel die beweispflichtige
-Partei. Ist jedoch der Verlust auf ein Verschulden des Gegners zurückzuführen, so
-wird der dadurch verunmöglichte Beweis als erbracht angesehen.
+Geht ein Beweismittel verloren, so trifft der Nachteil in der Regel die beweispflichtige Partei. Ist jedoch der Verlust auf ein Verschulden des Gegners zurückzuführen,
+so wird der dadurch verunmöglichte Beweis als erbracht angesehen.
 
 Verlust von Beweismitteln
 
-Art. 1661
+Art. 166 1
 1
 
 Ist ein Beweisverfahren notwendig, so entscheidet das Gericht durch Beschluss,
 aber in der Regel ohne Begründung darüber, welche Beweise abzunehmen sind.
-
-Beweisverfahren
-
 2
 
 Zur Feststellung des wahren Sachverhalts kann der mit der Beweisabnahme betraute Richter oder die Kommission neue Beweisanträge zulassen (Art. 150 Abs. 2).
 Auch die gerichtlichen Kommissionen können im Beweisverfahren über die Abnahme beantragter Beweise beschliessen. Sie sind auch befugt, den Parteien für die
+
+1 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
+
+Beweisverfahren
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+34
+
 Einreichung oder Anmeldung von Beweismitteln Fristen anzusetzen, nach deren
 unbenütztem Ablauf weitere Beweismittel nicht mehr angemeldet werden können.
 3
@@ -1878,27 +1949,19 @@ Angabe der zu beweisenden Tatsachen und der bezüglichen Beweismittel anzuhalten
 Ein Beweisbeschluss kann bis zur Urteilsfällung abgeändert werden.
 Art. 167
 
-Zu der Beweisabnahme sind die Parteien einzuladen, doch findet diese auch statt,
-wenn eine oder beide Parteien ausbleiben.
-
 Parteirechte
 
+Zu der Beweisabnahme sind die Parteien einzuladen, doch findet diese auch statt,
+wenn eine oder beide Parteien ausbleiben.
 Art. 168
-Gesetzliche Beweismittel sind: Urkunden, Zeugen, Augenschein, Sachverständige
-und Parteibefragung.
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 
 Gesetzliche Beweismittel
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-34
-
+Gesetzliche Beweismittel sind: Urkunden, Zeugen, Augenschein, Sachverständige
+und Parteibefragung.
 B. Die Urkunden
 Art. 169
+
 Öffentliche
 Urkunden
 
@@ -1935,9 +1998,14 @@ Schriftproben
 1
 
 Zum Beweise der Echtheit oder Unechtheit einer Urkunde kann der Richter eine
-Schriftvergleichung anordnen und den angeblichen Aussteller der Urkunde anhalten,
-in seiner Gegenwart ein Diktat niederzuschreiben. Er kann dazu Sachverständige
-beiziehen.
+Schriftvergleichung anordnen und den angeblichen Aussteller der Urkunde anhal-
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+35
+
+270.000
+
+ten, in seiner Gegenwart ein Diktat niederzuschreiben. Er kann dazu Sachverständige beiziehen.
 2
 
 Verweigert die Partei die Schriftprobe, so wird die Tatsache, für deren Beweis die
@@ -1947,14 +2015,9 @@ Schriftprobe angeordnet wurde, zum Nachteil der sich weigernden Partei als erwie
 Bei absichtlicher und offensichtlicher Entstellung der Schrift kann der Richter die
 gleiche Rechtsfolge eintreten lassen.
 Art. 173
-Strafanzeige
-
 Bei behaupteter Fälschung kann der Richter je nach den Umständen der betreffenden Partei eine Frist zur Strafanzeige ansetzen oder von sich aus eine solche erstatten. Er kann auch den Prozess bis zur Erledigung der Strafanzeige sistieren.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-35
-
-261
+Strafanzeige
 
 Art. 174
 1
@@ -1971,7 +2034,8 @@ Art. 175
 1
 
 Urkunden, die sich im Besitze der Gegenpartei befinden, können ins Recht verlangt
-werden, wenn anzunehmen ist, dass sie für den Beweis erheblicher bestrittener Tatsachen von Einfluss sind. Der Beweisführer muss aber die betreffende Urkunde
+werden, wenn anzunehmen ist, dass sie für den Beweis erheblicher bestrittener
+Tatsachen von Einfluss sind. Der Beweisführer muss aber die betreffende Urkunde
 inhaltlich näher bezeichnen.
 
 Editionspflicht
@@ -1987,17 +2051,26 @@ Bestreitet die Partei den Besitz der herausverlangten Urkunde, so kann sie unter
 Zeugnispflicht befragt werden, ob die Urkunde noch vorhanden sei und wo sie sich
 befinde, oder ob die Partei sich ihrer zum Nachteile des Beweisführers entäussert
 habe.
-
-Bestreitung des
-Besitzes
-
 2
 
 Verweigert die Partei die Vorlegung der unbestritten in ihrem Besitze befindlichen
 Urkunde, so wird der Inhalt der Urkunde, wie ihn der Beweisführer angegeben hat,
 als erwiesen angenommen. Die gleiche Folge kann der Richter eintreten lassen,
-wenn die Partei die Auskunft verweigert oder die Vorlegung zum Nachteile des Gegners verunmöglicht hat.
-Art. 1771
+wenn die Partei die Auskunft verweigert oder die Vorlegung zum Nachteile des
+Gegners verunmöglicht hat.
+
+Bestreitung des
+Besitzes
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+36
+
+Art. 177 1
+Dritte
+
 1
 
 Auch Drittpersonen sind verpflichtet, die in ihrem Besitze befindlichen Urkunden auf
@@ -2007,31 +2080,20 @@ Zeugnis verweigern dürften.
 2
 
 Verweigert der Dritte die Vorlegung, so ist er als Zeuge vor Gericht zu laden mit der
-Auflage, die Urkunde vorzulegen. Bei Weigerung wird er der beweisführenden Partei
-schadensersatzpflichtig. Er kann auch wie ein ungehorsamer Zeuge bestraft werden.
+Auflage, die Urkunde vorzulegen. Bei Weigerung wird er der beweisführenden Partei schadensersatzpflichtig. Er kann auch wie ein ungehorsamer Zeuge bestraft
+werden.
 3
 
 Über die Herausgabe von Akten der öffentlichen Verwaltung entscheidet die Standeskommission.
-
-1 Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003.
-
-Dritte
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-36
-
 Art. 178
 Form der Vorlegung
 
 1
 
 Die Urkunden sind vollständig, und wenn sie sich auf andere beziehen, zusammen
-mit diesen vorzulegen. Es ist jedoch erlaubt, diejenigen Stellen, die ohne Einfluss auf
-den Prozess sind, unzugänglich zu machen. Das Gleiche gilt von Stellen, deren Bekanntgabe den Inhaber oder ihm nahestehende Personen gefährden oder schädigen
-könnte.
+mit diesen vorzulegen. Es ist jedoch erlaubt, diejenigen Stellen, die ohne Einfluss
+auf den Prozess sind, unzugänglich zu machen. Das Gleiche gilt von Stellen, deren
+Bekanntgabe den Inhaber oder ihm nahestehende Personen gefährden oder schädigen könnte.
 2
 
 Die Befugnis des Gerichtes, solche Stellen unter besonderer Wahrung der Geheimhaltungspflicht einzusehen oder durch ein bezeichnetes Mitglied einsehen zu
@@ -2052,54 +2114,56 @@ Vom Zeugnis sind von Amtes wegen auszuschliessen:
 erforderliche Geistes- und Sinnesvermögen zur Zeit, wo sie die Wahrnehmung
 gemacht haben sollen, gänzlich fehlte;
 2. Beichtväter über das, was ihnen in dieser Eigenschaft anvertraut worden ist;
-3. der Vermittler nach Massgabe von Art. 131, wenn nicht die an dem betreffenden
-Vorstande beteiligten Parteien sich ausdrücklich mit der Einvernahme einverstanden erklären.
+3. der Vermittler nach Massgabe von Art. 131, wenn nicht die an dem betreffenden Vorstande beteiligten Parteien sich ausdrücklich mit der Einvernahme einverstanden erklären.
 Art. 181
 
 Ablehnung
 
 Als befangen sind auf Antrag des Beweisgegners vom Zeugnis auszuschliessen:
-1. Personen, die für das abzulegende Zeugnis ein Versprechen oder eine Belohnung angenommen haben;
-2. Personen, die am Ausgange des Streites ein erhebliches Interesse haben. Ist
+1 Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+37
+
+1.
+2.
+
+270.000
+
+Personen, die für das abzulegende Zeugnis ein Versprechen oder eine Belohnung angenommen haben;
+Personen, die am Ausgange des Streites ein erhebliches Interesse haben. Ist
 das Interesse unter allen Umständen das nämliche, so kann der Zeuge nicht
 abgelehnt werden.
-Art. 1821
+Art. 182 1
+
+Das Zeugnis können verweigern:
+1. Personen, die mit ihnen verheiratet sind, in eingetragener Partnerschaft leben
+oder eine faktische Lebensgemeinschaft führen sowie die Verwandten des Beweisgegners in gerader Linie;
+2. Geistliche, Ärzte, Anwälte und öffentlich-rechtliche Angestellte und ihre beruflichen Gehilfen in Bezug auf alles, was ihnen in ihrer geistlichen, beruflichen oder amtlichen Stellung anvertraut wurde, wenn sie von Berufes oder Amtes wegen
+zum
+Stillschweigen
+darüber
+verpflichtet
+sind.
+Das
+Zeugnisverweigerungsrecht dauert solange, als die Person, die dem Zeugen
+das Geheimnis anvertraut hat, ihn nicht von der Schweigepflicht entbindet;
+3. Personen, die zur eigenen Schande oder derjenigen, die mit ihnen verheiratet
+sind, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen, sowie Verwandten in gerader Linie oder zu ihrem unmittelbaren
+Schaden aussagen müssten.
 
 Zeugnisverweigerungsrecht
 
-Das Zeugnis können verweigern:
-1. der Verlobte, der Ehegatte, sowie die Verwandten des Beweisgegners in aufund absteigender Linie;
-2. Geistliche, Ärzte, Anwälte und öffentlich-rechtliche Angestellte und ihre beruflichen Gehilfen in Bezug auf alles, was ihnen in ihrer geistlichen, beruflichen oder
-1 Abgeändert (Marginalie und Ziff. 2) durch LdsgB vom 27. April 2003.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-37
-
-3.
-
-261
-
-amtlichen Stellung anvertraut wurde, wenn sie von Berufes oder Amtes wegen
-zum Stillschweigen darüber verpflichtet sind. Das Zeugnisverweigerungsrecht
-dauert solange, als die Person, die dem Zeugen das Geheimnis anvertraut hat,
-ihn nicht von der Schweigepflicht entbindet;
-Personen, die zur eigenen Schande oder derjenigen ihres Verlobten, Ehegatten
-oder Verwandten in auf- und absteigender Linie oder zu ihrem unmittelbaren
-Schaden aussagen müssten.
 Art. 183
-
 Personen, die von Gesetzes wegen zur Ablegung eines Zeugnisses nicht verpflichtet sind, sind auf das Zeugnisverweigerungsrecht aufmerksam zu machen.
 
 Hinweis auf
 Verweigerungsrecht
 
-Art. 1841
+Art. 184 2
 1
 
 Bleibt ein Zeuge trotz gehöriger Vorladung ohne rechtzeitige und genügende Entschuldigung aus, so wird er durch den Richter zum Ersatze der durch sein Ausbleiben den Parteien verursachten Kosten verpflichtet und ausserdem mit einer Ordnungsbusse von Fr. 50.— bis Fr. 500.— bestraft.
-
-Ausbleiben
-
 2
 
 Gegen derartige Beschlüsse ist die Beschwerde zulässig.
@@ -2113,19 +2177,33 @@ Polizei an.
 
 Der ungehorsame Zeuge haftet überdies für allen Schaden, der den Parteien durch
 die Vereitelung oder Verzögerung der Beweisführung verursacht wird.
-Art. 1852
+
+1 Abgeändert (Marginalie und Ziff. 2) durch LdsgB vom 27. April 2003. Abgeändert (Ziff. 1 und 3) durch
+LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+2 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001.
+
+Ausbleiben
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+38
+
+Art. 185 1
+Grundlose Zeugnisverweigerung
+
 1
 
 Wird das Zeugnis grundlos oder zu Unrecht verweigert, so wird der Zeuge mit Ordnungsbusse von Fr. 50.— bis Fr. 500.— bestraft. Er kann auch nach vorangegangener Androhung (Art. 292 StGB) wegen Ungehorsam dem Strafrichter überwiesen
 werden und ist ausserdem dem Beweisführer für den Schaden verantwortlich.
-
-Grundlose Zeugnisverweigerung
-
 2
 
 Bei der gerichtlichen Geltendmachung der Haftbarkeit wird vermutet, das Zeugnis
 hätte für den Beweisführer günstig gelautet.
 Art. 186
+Zeugeneinvernahme
+
 1
 
 Die Zeugen werden in der Regel einzeln vor dem versammelten Gerichte oder der
@@ -2134,24 +2212,13 @@ Kommission und in Gegenwart der Parteien oder ihrer Vertreter einvernommen.
 
 Kranke, Altersschwache und solche Personen, die durch besondere Umstände
 verhindert sind, vor Gericht zu erscheinen, können durch den Gerichtspräsidenten
-1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001.
-2 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001.
-
-Zeugeneinvernahme
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-38
-
 oder ein hierfür bezeichnetes Gerichtsmitglied unter Zuzug des Gerichtsschreibers
 in ihrer Wohnung einvernommen werden.
 3
 
 Erscheint es notwendig, dass ein Zeuge bei einer bestimmten Örtlichkeit sein
 Zeugnis ablegt, so kann die Einvernahme an Ort und Stelle stattfinden.
-Art. 1871
+Art. 187 2
 Rogatorische
 Einvernahme
 
@@ -2181,29 +2248,28 @@ Die Gerichtsmitglieder und die Parteien können durch den Präsidenten Erläuter
 2
 
 Widersprechen sich die Aussagen verschiedener Zeugen, so können diese einander gegenübergestellt werden.
-Art. 190
-Protokollierung
+1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001.
+2 Aufgehoben (Abs. 2) durch LdsgB vom 29. April 2001.
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+39
+
+270.000
+
+Art. 190
 Die Aussagen der Zeugen sind in ihrem wesentlichen Inhalt zu protokollieren, dem
 Zeugen vorzulesen und von diesem bei Richtigbefund zu unterzeichnen. Allfällige
 Ergänzungen und Berichtigungen sind nachzutragen.
-Art. 1912
+
+Protokollierung
+
+Art. 191 1
+Der Richter kann von öffentlich-rechtlichen Angestellten über Tatsachen, die Gegenstand von Protokollen oder Akten der betreffenden Amtsstelle bilden, schriftliche
+Auskunft einholen. Er befindet nach freier Überzeugung, ob diese zum Beweise
+tauglich ist oder der Ergänzung durch gerichtliches Zeugnis bedarf.
 
 Schriftliches
 Zeugnis
-
-Der Richter kann von öffentlich-rechtlichen Angestellten über Tatsachen, die
-Gegenstand von Protokollen oder Akten der betreffenden Amtsstelle bilden,
-schriftliche Auskunft einholen. Er befindet nach freier Überzeugung, ob diese zum
-Beweise tauglich ist oder der Ergänzung durch gerichtliches Zeugnis bedarf.
-
-1 Aufgehoben (Abs. 2) durch LdsgB vom 29. April 2001.
-2 Abgeändert durch LdsgB vom 27. April 2003.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-39
-
-261
 
 Art. 192
 Besteht dringender Verdacht, dass ein Zeuge falsches Zeugnis abgelegt hat, so
@@ -2220,22 +2286,19 @@ Entschädigung
 
 D. Der Augenschein
 Art. 194
-Ein Augenschein wird auf Antrag einer Partei oder von Amtes wegen angeordnet zur
-Besichtigung von Gegenständen oder Örtlichkeiten, wenn es der Richter für notwendig erachtet, eine Tatsache durch eigene Wahrnehmung festzustellen.
+Ein Augenschein wird auf Antrag einer Partei oder von Amtes wegen angeordnet
+zur Besichtigung von Gegenständen oder Örtlichkeiten, wenn es der Richter für
+notwendig erachtet, eine Tatsache durch eigene Wahrnehmung festzustellen.
 
 Zweck
 
-Art. 1951
+Art. 195 2
 1
 
 Der Augenschein wird entweder durch das gesamte Gericht oder durch eine von
 ihm bestimmte Kommission oder ausnahmsweise durch ein von ihm bezeichnetes
 Mitglied unter Beizug des Gerichtsschreibers und in Gegenwart der Parteien vorgenommen. Das Ausbleiben einer Partei hindert die Vornahme des Augenscheines
 nicht.
-
-Art der
-Vornahme
-
 2
 
 Über den Augenschein ist ein Protokoll aufzunehmen, wenn nötig mit Zeichnung
@@ -2244,28 +2307,33 @@ oder Fotografie.
 
 Handelt es sich um die Wahrung von Geschäftsgeheimnissen, so kann das Gericht
 den Ausschluss des Gegners verfügen.
-Art. 196
-Zum Augenschein können auf Begehren einer Partei oder von Amtes wegen Sachverständige oder Zeugen beigezogen und diese an Ort und Stelle einvernommen
-werden. Über den Beizug entscheidet der Augenscheinsrichter.
 
-Beizug von
-Sachverständigen und Zeugen
+1 Abgeändert durch LdsgB vom 27. April 2003.
+2 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Art. 197
-Wenn die Augenscheinsverhandlung nicht gleichzeitig mit der Hauptverhandlung
-stattfindet, haben sich die Parteien in ihren Ausführungen auf jene Punkte zu beschränken, die zum richtigen Verständnis und zur richtigen Beurteilung der Augenscheinssache zu erörtern sind.
+Art der
+Vornahme
 
-1 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-Parteivorbringen
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
+270.000
 
 40
 
-Art. 1981
+Art. 196
+Beizug von
+Sachverständigen und Zeugen
+
+Zum Augenschein können auf Begehren einer Partei oder von Amtes wegen Sachverständige oder Zeugen beigezogen und diese an Ort und Stelle einvernommen
+werden. Über den Beizug entscheidet der Augenscheinsrichter.
+Art. 197
+
+Parteivorbringen
+
+Wenn die Augenscheinsverhandlung nicht gleichzeitig mit der Hauptverhandlung
+stattfindet, haben sich die Parteien in ihren Ausführungen auf jene Punkte zu beschränken, die zum richtigen Verständnis und zur richtigen Beurteilung der Augenscheinssache zu erörtern sind.
+Art. 198 1
+
 Im Berufungsverfahren
 
 Gelangt die Streitsache durch Berufung an das Kantonsgericht, so kann ein neuer
@@ -2282,24 +2350,32 @@ Sachverständige sollen auf Begehren einer Partei oder von Amtes wegen beigezoge
 2
 
 Der Richter bestimmt die Zahl der Sachverständigen und ernennt sie nach Einholung der Vorschläge der Parteien und deren Vernehmlassung. Er ist an die Vorschläge jedoch nicht gebunden.
-Art. 199a2
+Art. 199a 2
 Duldung von
 Untersuchungen
 und Blutentnahmen
 
 1
 
-Soweit es zur Abklärung einer prozessentscheidenden Tatsache erforderlich ist,
-hat jede vom Richter dazu aufgeforderte Person körperliche oder psychische Untersuchungen durch einen Sachverständigen, insbesondere auch die Entnahme von
+Soweit es zur Abklärung einer prozessentscheidenden Tatsache erforderlich ist, hat
+jede vom Richter dazu aufgeforderte Person körperliche oder psychische Untersuchungen durch einen Sachverständigen, insbesondere auch die Entnahme von
 Blutproben, zu dulden. Unzulässig sind Untersuchungen, die für den Betroffenen mit
 einem gesundheitlichen Nachteil verbunden oder aus einem andern Grunde für ihn
 unzumutbar sind.
 2
 
-Weigert sich der Betroffene, sich der Untersuchung oder Blutentnahme zu unterziehen, so kann das Gericht, der Gerichtspräsident oder die gerichtliche Kommission
-diese zwangsweise anordnen, nachdem ihm Gelegenheit gegeben wurde, seine
+Weigert sich der Betroffene, sich der Untersuchung oder Blutentnahme zu unterziehen, so kann das Gericht, der Gerichtspräsident oder die gerichtliche Kommission diese zwangsweise anordnen, nachdem ihm Gelegenheit gegeben wurde, seine
 Weigerung zu begründen. Gegen solche Verfügungen ist die Beschwerde gemäss
 Art. 296 zulässig.
+
+1 Abgeändert durch LdsgB vom 29. April 2001.
+2 Ergänzt durch LdsgB vom 29. April 1973.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+41
+
+270.000
+
 3
 
 Leistet der Betroffene der rechtskräftigen Verfügung keine Folge, so ist Art. 185
@@ -2309,26 +2385,19 @@ sinngemäss anwendbar.
 Bei Weigerung einer Prozesspartei kann das Gericht überdies die Tatsache, die
 durch die Untersuchung hätte abgeklärt werden sollen, als bewiesen annehmen.
 Art. 200
-Ausstand und
-Ablehnung
-
 1
 
 Für die Sachverständigen gelten die gleichen Ausstands- und Ablehnungsgründe
 wie für Gerichtspersonen.
+
+Ausstand und
+Ablehnung
+
 2
 
 Es ist niemand verpflichtet, den Ruf als Sachverständiger anzunehmen.
-
-1 Abgeändert durch LdsgB vom 29. April 2001.
-2 Ergänzt durch LdsgB vom 29. April 1973.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-41
-
-261
-
 Art. 201
+
 1
 
 Die Sachverständigen haben ihr Gutachten nach bestem Wissen und Gewissen
@@ -2364,7 +2433,8 @@ Gutachten
 
 Sind mehrere Sachverständige ernannt, so erstatten sie das schriftliche Gutachten
 gemeinsam, wenn ihre Ansichten übereinstimmen, sonst gesondert. Es steht ihnen
-frei, jederzeit einen Augenschein vorzunehmen unter fakultativer Zuziehung der Parteien.
+frei, jederzeit einen Augenschein vorzunehmen unter fakultativer Zuziehung der
+Parteien.
 Art. 204
 1
 
@@ -2375,23 +2445,23 @@ Mitteilung und
 Ergänzung des
 Gutachtens
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+42
+
 2
 
 Der Richter kann von Amtes wegen unvollständige, unklare oder nicht gehörig begründete Gutachten zur Ergänzung oder Erläuterung zurückweisen oder andere
 Sachverständige unter Beachtung von Art. 199 Abs. 2 beiziehen. Er kann die Sachverständigen zum gleichen Zwecke auch zur mündlichen Verhandlung vorladen.
 Art. 205
-Der Sachverständige hat Anspruch auf Ersatz seiner Auslagen und auf angemessene Entschädigung.
-
 Honorar
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-42
-
+Der Sachverständige hat Anspruch auf Ersatz seiner Auslagen und auf angemessene Entschädigung.
 F. Die Parteibefragung
 Art. 206
+
 Grundsatz
 
 1
@@ -2400,7 +2470,8 @@ Dem Richter steht es frei, zwecks Abklärung der tatsächlichen Verhältnisse ei
 Parteibefragung anzuordnen.
 2
 
-Ist die Partei eine juristische Person oder Personengesamtheit, so ist derjenige Vertreter oder Beteiligte einzuvernehmen, der die erforderlichen Kenntnisse besitzt.
+Ist die Partei eine juristische Person oder Personengesamtheit, so ist derjenige
+Vertreter oder Beteiligte einzuvernehmen, der die erforderlichen Kenntnisse besitzt.
 Art. 207
 Aussagepflicht
 
@@ -2410,7 +2481,8 @@ Art. 208
 
 Würdigung
 
-Der Richter würdigt den Beweiswert der Parteiaussage nach freiem Ermessen, desgleichen das unentschuldigte Wegbleiben der zur Parteieinvernahme persönlich vorgeladenen Partei oder die Verweigerung der Aussage ohne genügende Gründe.
+Der Richter würdigt den Beweiswert der Parteiaussage nach freiem Ermessen, desgleichen das unentschuldigte Wegbleiben der zur Parteieinvernahme persönlich
+vorgeladenen Partei oder die Verweigerung der Aussage ohne genügende Gründe.
 5. Die Erledigung des Rechtsstreites
 Art. 209
 
@@ -2418,7 +2490,7 @@ Urteil
 
 Sobald der Rechtsstreit zur Entscheidung reif ist, hat das Gericht das Endurteil zu
 fällen.
-Art. 2101
+Art. 210 1
 
 Erledigung ohne
 Urteil
@@ -2428,11 +2500,18 @@ Urteil
 Wird die Klage zurückgezogen oder vom Beklagten anerkannt, oder wird der
 Rechtsstreit gegenstandslos, so erklärt ihn das Gericht nach Einholung der Vernehmlassung der Parteien ohne Parteiverhandlung durch Beschluss als erledigt. Es
 entscheidet, wenn die Kostenfrage unerledigt ist, über diese mit summarischer Begründung.
+1 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003. Neuer Abs. 2 eingefügt durch LdsgB vom 25.
+April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+43
+
+270.000
+
 2
 
-Bei vor dem Richter abgeschlossenen Vergleichen, bei denen eine Partei anwaltlich
-vertreten ist, steht der nicht anwaltlich vertretenen Partei ein Widerrufsrecht innert 48
-Stunden nach Abschluss des Vergleiches zu.
+Bei vor dem Richter abgeschlossenen Vergleichen, bei denen eine Partei anwaltlich vertreten ist, steht der nicht anwaltlich vertretenen Partei ein Widerrufsrecht
+innert 48 Stunden nach Abschluss des Vergleiches zu.
 3
 
 Der vor dem Richter erklärte oder ihm eingereichte Vergleich ist in das richterliche
@@ -2441,20 +2520,12 @@ Erkenntnis aufzunehmen und zu den Gerichtsakten zu legen.
 
 Der Kläger kann den Abstand vom Prozess auch mit dem Vorbehalt erklären, die
 Klage später oder in anderer Form wieder einzureichen.
-1 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003. Neuer Abs. 2 eingefügt und die Zahlen vor
-den bisherigen Abs. 2 - 4 in 3 - 5 abgeändert durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-43
-
-261
-
 5
 
 Abstand und gerichtlicher Vergleich sind wie das Urteil vollstreckbar.
 6. Das Verfahren vor dem Spangericht
-Art. 211 – Art. 2141
-7. Das Verfahren in Ehestreitsachen2
+Art. 211 – Art. 214 1
+7. Das Verfahren in Streitigkeiten aus Ehe und eingetragener Partnerschaft 2
 Art. 215
 
 1
@@ -2484,32 +2555,31 @@ Das Bezirksgericht beurteilt bei Teileinigung gemäss Art. 112 ZGB die streitige
 Scheidungsfolgen und erlässt ein Endurteil einschliesslich der vom Einzelrichter
 nach Art. 38 Ziff. 1 lit. b vorweg beurteilten Scheidung und unstreitigen Scheidungsfolgen.
 
+1 Aufgehoben durch GOG vom 25. April 1999.
+2 Abschnitt (Art. 215 - Art. 221) neu gefasst durch LdsgB vom 29. April 2001. Titel abgeändert durch
+LdsgB vom 30. April 2006.
+
 b) Bezirksgericht
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+44
+
 Art. 217
-1
-
-Die Streitparteien haben zu den Verhandlungen persönlich zu erscheinen, wenn sie
-nicht durch schwere Krankheit oder längeren Aufenthalt im Ausland daran verhindert
-sind. Über Ausnahmen entscheidet das Gericht.
-2
-
-Ein Säumnisverfahren findet nicht statt. Wenn eine peremptorisch vorgeladene Partei vor Gericht nicht erscheint, so wird die Verhandlung trotzdem durchgeführt. Der
-Richter urteilt dann nach Anhörung der erschienenen Partei auf Grund der Beweisergebnisse.
-
-1 Aufgehoben durch GOG vom 25. April 1999.
-2 Neue Fassung (Art. 215 - Art. 221) durch LdsgB vom 29. April 2001.
-
 Persönliches
 Erscheinen,
 Ausbleiben
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+1
 
-261
+Die Streitparteien haben zu den Verhandlungen persönlich zu erscheinen, wenn sie
+nicht durch schwere Krankheit oder längeren Aufenthalt im Ausland daran verhindert sind. Über Ausnahmen entscheidet das Gericht.
+2
 
-44
-
+Ein Säumnisverfahren findet nicht statt. Wenn eine peremptorisch vorgeladene Partei vor Gericht nicht erscheint, so wird die Verhandlung trotzdem durchgeführt. Der
+Richter urteilt dann nach Anhörung der erschienenen Partei auf Grund der Beweisergebnisse.
 3
 
 Wenn beide Parteien nicht erscheinen, wird die Streitsache abgeschrieben.
@@ -2517,8 +2587,9 @@ Art. 218
 
 Novenrecht
 
-Neue Tatsachen und Beweismittel können im Berufungsverfahren bis zum Abschluss des Schriftenwechsels vorgebracht werden; bis zu diesem Zeitpunkt können auch neue Rechtsbegehren gestellt werden, sofern sie durch neue Tatsachen
-oder Beweismittel veranlasst worden sind.
+Neue Tatsachen und Beweismittel können im Berufungsverfahren bis zum Abschluss des Schriftenwechsels vorgebracht werden; bis zu diesem Zeitpunkt können
+auch neue Rechtsbegehren gestellt werden, sofern sie durch neue Tatsachen oder
+Beweismittel veranlasst worden sind.
 Art. 219
 
 Kosten
@@ -2529,13 +2600,17 @@ Bei Scheidung auf gemeinsames Begehren werden die amtlichen Kosten gleichmässig
 2
 
 Die Kosten der Kindesvertretung werden durch die Vormundschaftsbehörde festgelegt, vom Gericht genehmigt und auf die Parteien verlegt.
-Art. 220
-Eheungültigkeit,
-Ehetrennung sowie Abänderung
-von Urteilen
+Art. 220 1
+Weitere Anwendungen der Verfahrensbestimmungen
 
-Für das Verfahren betreffend Eheungültigkeit und Ehetrennung sowie für die gerichtliche Abänderung des rechtskräftigen Scheidungs- oder Trennungsurteils sind die
-Bestimmungen über das Scheidungsverfahren sinngemäss anwendbar.
+1
+
+Für das Verfahren betreffend Eheungültigkeit und Ehetrennung sowie für die gerichtliche Abänderung des rechtskräftigen Scheidungs- oder Trennungsurteils sind
+die Bestimmungen über das Scheidungsverfahren sinngemäss anwendbar.
+2
+
+Die Bestimmungen über das Scheidungsverfahren finden sinngemäss auch Anwendung für das Verfahren betreffend Ungültigkeit, Trennung oder Auflösung einer
+eingetragenen Partnerschaft sowie die gerichtliche Abänderung eines Auflösungsoder Trennungsurteils, mit Ausnahme der Regeln über die Kinder.
 Art. 221
 
 Ordentliches
@@ -2544,17 +2619,20 @@ Verfahren
 Soweit das Bundesrecht und dieser Abschnitt nichts anderes bestimmen, richtet
 sich das Verfahren nach den allgemeinen Vorschriften dieses Gesetzes.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+1 Angefügt (Abs. 2) und abgeändert (Marginalie) durch LdsgB vom 30. April 2006 (Inkrafttreten:
+1. Januar 2007).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 45
 
-261
+270.000
 
 8. Das Verfahren vor dem Kantonsgericht als Versicherungsgericht
-Art. 222 – Art 2261
+Art. 222 – Art 226 1
 9. Das Verfahren vor dem gesetzlichen Schiedsgericht nach KUVG
-Art. 2272
+Art. 227 2
 10. Das Verfahren in Lohnstreitigkeiten
-Art. 2283
+Art. 228 3
 1
 
 Auf das Verfahren in Lohnstreitigkeiten (Art. 39) sind die Art. 241 bis 246 sinngemäss anwendbar. Ein Vermittlungsvorstand findet nicht statt.
@@ -2577,16 +2655,16 @@ Falle ist dem Beklagten eine kurze Frist anzusetzen zur gerichtlichen Geltendmac
 
 Gegenansprüche
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
 
 46
 
 11. Das Säumnisverfahren
-Art. 230 - 2341
+Art. 230 - 234 1
 12. Das beschleunigte Verfahren
-Art. 2352
+Art. 235 2
 Fälle und
 Verfahren
 
@@ -2607,8 +2685,7 @@ dergleichen) gestattet werden;
 7. jede Vorladung ist ohne weiteres peremptorisch und es tritt in Abwesenheit der
 einen oder ändern Partei das Säumnisverfahren ein;
 8 …
-9. die genannten Rechtsfälle geniessen vor den übrigen Geschäften des Gerichtes
-die Priorität.
+9. die genannten Rechtsfälle geniessen vor den übrigen Geschäften des Gerichtes die Priorität.
 13. Das summarische Verfahren
 Art. 236
 
@@ -2618,15 +2695,15 @@ Anwendungsgebiet
 Das summarische Verfahren findet Anwendung bei Verfügungen und Entscheidungen des Bezirksgerichtspräsidenten nach Art. 38 und des Kantonsgerichtspräsidenten nach Art. 43.
 
 1 Aufgehoben durch LdsgB vom 27. April 2003.
-2 Geändert (erster Satz) durch LdsgB vom 28. April 1996; Inkrafttreten: 1. Juli 1996. Aufgehoben
+2 Abgeändert (erster Satz) durch LdsgB vom 28. April 1996; Inkrafttreten: 1. Juli 1996. Aufgehoben
 (Ziff. 6 und 8) durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 47
 
-261
+270.000
 
-Art. 2371
+Art. 237 1
 1
 
 Die Begehren können mündlich oder schriftlich angebracht werden. Mündliche Begehren sind schriftlich aufzusetzen und das Protokoll von der Partei zu unterzeichnen. Gleichzeitig sind die Urkunden einzulegen und andere Beweismittel anzumelden.
@@ -2680,24 +2757,22 @@ Vorläufige Verfügung
 Art. 241
 1
 
-Der Richter trifft seinen Entscheid mit möglichster Beförderung. Die Entscheide sind
-schriftlich auszufertigen und haben die Begehren, den Tatbestand, die Begründung
-und den Spruch zu enthalten.
-
-1 Ergänzt mit Abs. 3 durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997).
-
-Entscheid
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-48
-
+Der Richter trifft seinen Entscheid mit möglichster Beförderung. Die Entscheide
+sind schriftlich auszufertigen und haben die Begehren, den Tatbestand, die Begründung und den Spruch zu enthalten.
 2
 
 Der Gerichtspräsident führt über seine Verrichtungen ein Protokoll. Er kann dafür
 den Gerichtsschreiber beiziehen, doch dürfen dadurch die Kosten nicht erhöht werden.
+1 Ergänzt mit Abs. 3 durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997).
+
+Entscheid
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+48
+
 Art. 242
 Kosten
 
@@ -2717,7 +2792,7 @@ Prozesses
 Gegenüber den Verfügungen im summarischen Verfahren bleibt der ordentliche
 Rechtsstreit vorbehalten. Doch bleiben sie bis zur Erledigung des nachfolgenden
 Prozesses in Kraft.
-Art. 2441
+Art. 244 1
 
 Besondere Bestimmungen
 nach SchKG:
@@ -2749,15 +2824,12 @@ Weiterzug
 Wo nach SchKG ein Weiterzug des Entscheides zulässig ist, beträgt die Frist fünf
 Tage; sie wird von der Mitteilung des erstinstanzlichen Entscheides an gerechnet.
 Vorbehalten bleiben für den Weiterzug die im SchKG festgesetzten Fristen.
+Art. 247 2
 
-1 Neue Fassung (Abs. 2) durch LdsgB vom 29. April 2001.
+Befehlsverfahren
+Arten, Voraussetzungen und
+Zuständigkeit
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-49
-
-261
-
-Art. 2471
 1
 
 Im Befehlsverfahren können erlassen werden:
@@ -2766,16 +2838,24 @@ sofort feststellbaren tatsächlichen Verhältnissen;
 2. Amtsbefehle zur Erhaltung des tatsächlichen Zustandes gegen versuchte oder
 drohende unerlaubte Selbsthilfe oder gegen sonstige eigenmächtige Eingriffe
 und Störungen, insbesondere zum Schutze des Besitzes und zur Wiedererlangung verlorenen Besitzes (Art. 927 ff. ZGB);
-3. vorsorgliche Verfügungen zur Erhaltung des bestehenden Zustandes oder zu
-vorläufigen Anordnungen, die vor Anhebung oder während eines Rechtsstreites
-notwendig sind, um einer Partei die Möglichkeit der Rechtsverfolgung zu sichern
-oder sie vor einem, insbesondere durch Veränderung des bestehenden Zustandes, drohenden und nicht leicht wiedergutzumachenden Nachteil zu bewahren;
-4. vorsorgliche Verfügungen über die Hinterlegung der Entbindungskosten und
-Unterhaltsbeiträge bei ausserehelicher Vaterschaft gemäss Art. 281 ff. ZGB.
+1 Neue Fassung (Abs. 2) durch LdsgB vom 29. April 2001.
+2 Abgeändert durch LdsgB vom 29. April 1973.
 
-Befehlsverfahren
-Arten, Voraussetzungen und
-Zuständigkeit
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+49
+
+3.
+
+4.
+
+270.000
+
+vorsorgliche Verfügungen zur Erhaltung des bestehenden Zustandes oder zu
+vorläufigen Anordnungen, die vor Anhebung oder während eines Rechtsstreites
+notwendig sind, um einer Partei die Möglichkeit der Rechtsverfolgung zu sichern oder sie vor einem, insbesondere durch Veränderung des bestehenden
+Zustandes, drohenden und nicht leicht wiedergutzumachenden Nachteil zu bewahren;
+vorsorgliche Verfügungen über die Hinterlegung der Entbindungskosten und
+Unterhaltsbeiträge bei ausserehelicher Vaterschaft gemäss Art. 281 ff. ZGB.
 
 2
 
@@ -2786,7 +2866,7 @@ Schuldbetreibung und Konkurs (SchKG) unterliegen.
 Zuständig für den Erlass von Amtsbefehlen ist der Bezirksgerichtspräsident, für den
 Erlass von vorsorglichen Verfügungen der Präsident des in der Sache zuständigen
 Gerichtes.
-Art. 2482
+Art. 248 1
 1
 
 Die Amtsbefehle und vorsorglichen Verfügungen können in einem Befehl zum Tun
@@ -2801,40 +2881,42 @@ Inhalt
 In den Amtsbefehl und in die vorsorgliche Verfügung ist die Strafandrohung von Art.
 292 StGB aufzunehmen. Bei Nichtbefolgung ist der Fehlbare wegen Ungehorsams
 an den Strafrichter zu überweisen.
-Art. 2493
+Art. 249 2
 1
 
 Bei vorsorglichen Verfügungen vor Anhebung des Rechtsstreites ist dem Gesuchsteller eine angemessene Frist zur Anhebung der Klage anzusetzen mit der
 Androhung, dass sonst die Verfügung dahinfalle.
-2
-
-Vorsorgliche Verfügungen können von einer durch den Gerichtspräsidenten zu bestimmenden Sicherheitsleistung abhängig gemacht werden, wenn dem Gesuchs1 Abgeändert durch LdsgB vom 29. April 1973.
-2 Abgeändert durch LdsgB vom 29. April 1973.
-3 Abgeändert durch LdsgB vom 29. April 1973.
 
 Klagefrist und
 Sicherheitsleistung
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+2
 
-261
-
-50
-
-gegner durch sie Schaden entstehen kann. Für die Leistung der Sicherheit ist eine
+Vorsorgliche Verfügungen können von einer durch den Gerichtspräsidenten zu bestimmenden Sicherheitsleistung abhängig gemacht werden, wenn dem Gesuchsgegner durch sie Schaden entstehen kann. Für die Leistung der Sicherheit ist eine
 kurze Frist anzusetzen.
-Art. 2501
-Schadenersatz
-
+Art. 250 3
 1
 
 Der durch vorsorgliche Verfügungen entstandene Schaden ist von der anbegehrenden Partei zu ersetzen, wenn der Anspruch, für den sie bewilligt wurde, nicht zu
+
+1 Abgeändert durch LdsgB vom 29. April 1973.
+2 Abgeändert durch LdsgB vom 29. April 1973.
+3 Abgeändert durch LdsgB vom 29. April 1973.
+
+Schadenersatz
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+50
+
 Recht besteht oder nicht fällig war. Zuständig für die Beurteilung der Schadenersatzklage ist der ordentliche Richter.
 2
 
 Eine bestellte Sicherheit ist freizugeben, wenn feststeht, dass eine Schadenersatzklage nicht erhoben wird. Bei Ungewissheit kann der Gerichtspräsident Frist zur
 Klage ansetzen.
-Art. 2512
+Art. 251 1
 Rechtskraft
 
 1
@@ -2844,11 +2926,11 @@ innert fünf Tagen nach ihrer Zustellung die Berufung an den Kantonsgerichtsprä
 2
 
 Durch die vorsorgliche Verfügung wird dem gerichtlichen Entscheide im ordentlichen Verfahren nicht vorgegriffen. Sie kann vom Gerichtspräsidenten oder vom Gericht aus wichtigen Gründen abgeändert oder aufgehoben werden.
-Art. 2523
+Art. 252 2
 Vollstreckung
 
 Amtsbefehle und vorsorgliche Verfügungen werden wie Urteile vollstreckt.
-Art. 2534
+Art. 253 3
 
 Vorbehalt anderer Bestimmungen
 
@@ -2863,37 +2945,37 @@ Voraussetzungen
 Wenn Gefahr besteht, dass bei längerem Zuwarten ein Beweismittel verloren geht
 oder die Beweisführung wesentlich erschwert würde, oder wenn zur Beibringung
 eines Beweises eine gesetzliche Frist besteht, so kann eine Partei die vorsorgliche
-Beweisabnahme verlangen, wie die Einvernahme von Zeugen, Vornahme eines Augenscheines oder einer Expertise.
-
-1 Abgeändert durch LdsgB vom 29. April 1973.
-2 Abgeändert durch LdsgB vom 29. April 1973.
-3 Abgeändert durch LdsgB vom 29. April 1973.
-4 Abgeändert durch LdsgB vom 29. April 1973.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-51
-
-261
-
+Beweisabnahme verlangen, wie die Einvernahme von Zeugen, Vornahme eines
+Augenscheines oder einer Expertise.
 Art. 255
+
+Verfahren
+
 1
 
 Das Begehren ist schriftlich und mit Begründung dem Präsidenten des zuständigen
 Bezirksgerichtes einzureichen. Die Umstände, welche die Sicherung des Beweises
 notwendig machen, sind glaubhaft zu machen. Für Expertisen sind Sachverständige
 vorzuschlagen.
-
-Verfahren
-
 2
 
 Wenn es nach den Umständen tunlich ist, ist der Gegenpartei Gelegenheit zur Vernehmlassung zu geben.
+
+1 Abgeändert durch LdsgB vom 29. April 1973.
+2 Abgeändert durch LdsgB vom 29. April 1973.
+3 Abgeändert durch LdsgB vom 29. April 1973.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+51
+
+270.000
+
 3
 
 Den Parteien ist wenn möglich Gelegenheit zu geben, an der Beweisabnahme teilzunehmen. Dagegen sind alle Verhandlungen über Erheblichkeit und Beweiskraft
 der Beweismittel auf den Zeitpunkt zu verschieben, wo diese im Prozesse geltend
-gemacht werden. Dem Gerichte steht es alsdann frei, die nochmalige Abnahme oder
-die Ergänzung des Beweises anzuordnen.
+gemacht werden. Dem Gerichte steht es alsdann frei, die nochmalige Abnahme
+oder die Ergänzung des Beweises anzuordnen.
 Art. 256
 Der Gerichtsschreiber ist zur Beweisabnahme beizuziehen. Er hat darüber ein Protokoll aufzunehmen.
 
@@ -2911,7 +2993,7 @@ Rechtskraft
 Gegen eine ablehnende Verfügung ist der Weiterzug an den Präsidenten des Kantonsgerichtes zulässig.
 14. Die öffentliche Aufforderung zur Geltendmachung
 privater Rechtsansprüche
-Art. 258 - 2611
+Art. 258 - 261 1
 15. Das Verfahren in nichtstreitigen Rechtssachen
 Art. 262
 Die nichtstreitigen Rechtssachen, für die das Gericht zuständig ist, werden durch
@@ -2920,19 +3002,9 @@ schriftlichen Eingabe kann eine vom Präsidenten zu protokollierende Erklärung 
 eine kurze Begründung zu enthalten. Die Beweismittel sind anzugeben und soweit
 möglich beizulegen.
 
-1 Aufgehoben durch LdsgB vom 27. April 2003.
-
 Einleitung
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-261
-
-52
-
 Art. 263
-Tatbestandsfeststellung
-
 1
 
 Das Gericht macht die erforderlichen Erhebungen. Es kann deren Vornahme einem
@@ -2941,10 +3013,20 @@ Beteiligten und allfälliger Zeugen und die Beschaffung der notwendigen Unterlag
 2
 
 Die Vorschriften über das summarische Verfahren sind sinngemäss anwendbar.
-16. Die Rechtsmittel
-A. Die Berufung1
-Art. 2642
 
+1 Aufgehoben durch LdsgB vom 27. April 2003.
+
+Tatbestandsfeststellung
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+270.000
+
+52
+
+16. Die Rechtsmittel
+A. Die Berufung 1
+Art. 264 2
 Zulässigkeit
 
 1
@@ -2969,38 +3051,40 @@ Mit der Berufung können alle Mängel des erstinstanzlichen Verfahrens und Erken
 2
 
 Wenn die Berufung möglich ist, sind andere Rechtsmittel nicht zulässig.
-Art. 2663
+Art. 266 3
+
+1
 
 Überprüfungsbefugnis
 
-1
+Vor der Berufungsinstanz wird der Rechtsstreit innerhalb der Grenzen der Berufungsanträge von neuem verhandelt und entschieden. Der Beurteilung unterliegen
+auch jene Beschlüsse, die im erstinstanzlichen Verfahren ergangen sind, gegen die
+aber ein besonderes Rechtsmittel nicht gegeben war.
 
 Ausschluss von
 Noven
 
 2
 
-Vor der Berufungsinstanz wird der Rechtsstreit innerhalb der Grenzen der Berufungsanträge von neuem verhandelt und entschieden. Der Beurteilung unterliegen
-auch jene Beschlüsse, die im erstinstanzlichen Verfahren ergangen sind, gegen die
-aber ein besonderes Rechtsmittel nicht gegeben war.
 Neue tatsächliche Behauptungen und neue Beweismittel sind unter Vorbehalt von
 Art. 218 dieses Gesetzes nicht zulässig.
-Art. 2674
+Art. 267 4
 
 Verfahren
 
 Soweit das Gesetz nichts anderes bestimmt, richtet sich das zweitinstanzliche Verfahren nach den Vorschriften für das Verfahren vor erster Instanz.
+
 1 Abgeändert durch LdsgB vom 29. April 2001.
 2 Abgeändert (Abs. 1) durch GOG vom 25. April 1999.
 3 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 4 Aufgehoben (Abs. 2) durch GOG vom 25. April 1999.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 53
 
-261
+270.000
 
-Art. 2681
+Art. 268 1
 1
 
 Die Berufung ist innert zehn Tagen nach Zustellung des Dispositivs (Art. 121
@@ -3013,15 +3097,15 @@ Berufungsschrift
 2
 
 Innert 20 Tagen nach Zustellung der vollständigen Ausfertigung des erstinstanzlichen Erkenntnisses (Art. 121 Abs. 3) hat der Berufungskläger die Berufungsschrift
-im Doppel bei der Kantonsgerichtskanzlei einzureichen. Mit dem unbenützten Ablauf
-dieser Frist verliert die Berufungsanmeldung ihre Wirkung und es erwächst das erstinstanzliche Erkenntnis in Rechtskraft.
+im Doppel bei der Kantonsgerichtskanzlei einzureichen. Mit dem unbenützten Ablauf dieser Frist verliert die Berufungsanmeldung ihre Wirkung und es erwächst das
+erstinstanzliche Erkenntnis in Rechtskraft.
 3
 
 In der Berufungsschrift ist anzugeben, inwieweit das Erkenntnis angefochten wird,
 welche Abänderungen beantragt und welche Mängel des Verfahrens und Erkenntnisses gerügt werden. Entspricht die Berufungsschrift diesen Anforderungen nicht,
 so wird dem Berufungskläger eine kurze Frist zur Verbesserung angesetzt mit der
 Androhung, dass bei Nichtbefolgen auf die Berufung nicht eingetreten werde.
-Art. 2692
+Art. 269 2
 1
 
 Der Kantonsgerichtspräsident prüft von Amtes wegen die Frage, ob die Berufung
@@ -3041,7 +3125,7 @@ Zustellung der Präsidialverfügung den Entscheid des Gerichtes anrufen, währen
 ein zulassender Entscheid durch die Gegenpartei bei der Berufungsverhandlung
 vorfrageweise angefochten werden kann. Die unangefochtene Zurückweisung hat
 den Eintritt der Rechtskraft des erstinstanzlichen Erkenntnisses zur Folge.
-Art. 2703
+Art. 270 3
 1
 
 Vom Eingang der Berufungsanmeldung ist der Gegenpartei sofort Kenntnis zu geben.
@@ -3053,9 +3137,9 @@ Vom Eingang der Berufungsanmeldung ist der Gegenpartei sofort Kenntnis zu geben.
 
 Kenntnisgabe
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
 
 54
 
@@ -3066,7 +3150,7 @@ Ausfertigung des erstinstanzlichen Erkenntnisses mit der Angabe über die gesetz
 3
 
 Von der Vorinstanz werden die Akten eingeholt.
-Art. 2711
+Art. 271 1
 
 Berufungsantwort und Anschlussberufung
 
@@ -3077,9 +3161,8 @@ eine Berufungsantwort im Doppel einreichen. Die Unterlassung dieser schriftliche
 Stellungnahme hat für ihn keinen Rechtsnachteil zur Folge.
 2
 
-Innert der gleichen Frist kann der Berufungsbeklagtedie Anschlussberufung erklären und seinerseits selbständige Anträge stellen, wie wenn er ebenfalls die Berufung
-eingereicht hätte. Für die Anschlussberufungsschrift und deren Verbesserung gilt
-Art. 268 Abs. 3 sinngemäss.
+Innert der gleichen Frist kann der Berufungsbeklagtedie Anschlussberufung erklären und seinerseits selbständige Anträge stellen, wie wenn er ebenfalls die Berufung eingereicht hätte. Für die Anschlussberufungsschrift und deren Verbesserung
+gilt Art. 268 Abs. 3 sinngemäss.
 3
 
 Berufungsantwort und Anschlussberufungsschrift sind der Gegenpartei zuzustellen.
@@ -3087,14 +3170,15 @@ Berufungsantwort und Anschlussberufungsschrift sind der Gegenpartei zuzustellen.
 4
 
 Wird die Berufung zurückgezogen, so fällt auch die Anschlussberufung dahin.
-Art. 2722
+Art. 272 2
 
 Verhandlung
 
 Die Verhandlungen sind in der Regel mündlich. Erscheint der Berufungskläger ohne
-hinreichenden Grund nicht zur Verhandlung, so gilt die Berufung als zurückgezogen.
-Bleibt der Berufungsbeklagte aus, so ist der Berufungskläger zum einseitigen Vortrag zuzulassen. Das Gericht hat jedoch die den Akten zu entnehmenden Vorbringen der ausgebliebenen Partei und die gesetzlichen Bestimmungen von Amtes wegen zu berücksichtigen.
-Art. 2733
+hinreichenden Grund nicht zur Verhandlung, so gilt die Berufung als zurückgezogen. Bleibt der Berufungsbeklagte aus, so ist der Berufungskläger zum einseitigen
+Vortrag zuzulassen. Das Gericht hat jedoch die den Akten zu entnehmenden Vorbringen der ausgebliebenen Partei und die gesetzlichen Bestimmungen von Amtes
+wegen zu berücksichtigen.
+Art. 273 3
 
 Erkenntnis
 
@@ -3119,25 +3203,25 @@ Kostenfrage oder auf Ordnungsbussen bezieht.
 2 Abgeändert durch LdsgB vom 29. April 2001.
 3 Abgeändert (Abs. 2) durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 55
 
-261
+270.000
 
-Art. 2751
+Art. 275 1
 1
 
 Die Berufung an den Kantonsgerichtspräsidenten gegen Entscheidungen und Verfügungen der Bezirksgerichtspräsidenten ist überall dort zulässig, wo sie nicht gesetzlich ausgeschlossen ist.
-
-Kantonsgerichtspräsident:
-Allgemeine Regel
-
 2
 
 Die Berufung ist innert fünf Tagen nach Zustellung des Dispositivs bei der Kanzlei
 des erstinstanzlichen Gerichtes schriftlich anzumelden. Mit dem unbenutzten Ablauf
 dieser Frist ist das Berufungsrecht verwirkt, und es erwächst das erstinstanzliche
 Erkenntnis in Rechtskraft.
+
+Kantonsgerichtspräsident:
+Allgemeine Regel
+
 3
 
 Die Zustellung der vollständigen Ausfertigung des erstinstanzlichen Erkenntnisses
@@ -3167,29 +3251,28 @@ Im übrigen ist das erstinstanzliche Verfahren auch in der zweiten Instanz sinng
 
 Nach SchKG
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
 
 56
 
 B. Die Nichtigkeitsbeschwerde (Kassation)
-Art. 277 – Art. 2821
+Art. 277 – Art. 282 1
 C. Die Revision
 Art. 283
 Begriff
 
 Mit der Revision kann die Abänderung eines rechtskräftigen Urteils durch neue Beurteilung der Streitsache bei demjenigen Gerichte nachgesucht werden, welches
 dasselbe erlassen hat.
-Art. 2842
+Art. 284 2
 
 Voraussetzungen
 
 1
 
 Die Revision kann verlangt werden:
-1. wenn eine Partei neue und wesentliche Tatsachen oder Beweismittel vorbringen
-kann, die ihr früher nicht zu Gebote standen oder die sie nicht kannte;
+1. wenn eine Partei neue und wesentliche Tatsachen oder Beweismittel vorbringen kann, die ihr früher nicht zu Gebote standen oder die sie nicht kannte;
 2. wenn festgestellt ist, dass durch eine strafbare Handlung zum Nachteil des Gesuchstellers auf den Entscheid eingewirkt wurde. Diese Feststellung hat durch
 ein Strafurteil zu erfolgen, es sei denn, dass die Einleitung oder Durchführung
 des Strafverfahrens aus andern Gründen als wegen Mangel an Beweis nicht
@@ -3197,7 +3280,7 @@ möglich ist.
 2
 
 Auf ein Revisionsgesuch wird nur eingetreten, wenn die Gründe mit einem ordentlichen Rechtsmittel nicht geltend gemacht werden können und das auch bei zumutbarer Sorgfalt nicht möglich war.
-Art. 2853
+Art. 285 3
 Form und Frist
 
 Das Revisionsgesuch ist innert 30 Tagen nach Entdeckung des Revisionsgrundes
@@ -3216,15 +3299,15 @@ Der Gerichtspräsident kann den Vollzug des früheren Urteils für die Dauer des
 2 Ergänzt (Abs. 2) durch LdsgB vom 29. April 2001.
 3 Neue Fassung durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 57
 
-261
+270.000
 
 Art. 287
 Über die Zulässigkeit der Revision findet eine mündliche Parteiverhandlung statt.
-Gegen das die Revision zulassende oder ablehnende Erkenntnis ist ein Rechtsmittel
-nur soweit zulässig, als ein solches auch gegen das angefochtene Erkenntnis zulässig wäre.
+Gegen das die Revision zulassende oder ablehnende Erkenntnis ist ein Rechtsmittel nur soweit zulässig, als ein solches auch gegen das angefochtene Erkenntnis
+zulässig wäre.
 
 Verhandlung und
 Weiterzug
@@ -3250,16 +3333,17 @@ Zulässigkeit
 Art. 290
 1
 
-Das Reinigungsgesuch muss innert der Reinigungsfrist beim Präsidenten des Gerichtes, welches das Säumnisurteil erlassen hat, schriftlich und mit Begründung angebracht werden. Gleichzeitig hat der Gesuchsteller sämtliche Kosten, die ihm durch
-das Urteil auferlegt wurden, sicherzustellen. Er kann aus wichtigen Gründen von der
-Sicherstellung befreit werden. Vorbehalten bleiben die Bestimmungen über die unentgeltliche Rechtspflege.
+Das Reinigungsgesuch muss innert der Reinigungsfrist beim Präsidenten des Gerichtes, welches das Säumnisurteil erlassen hat, schriftlich und mit Begründung angebracht werden. Gleichzeitig hat der Gesuchsteller sämtliche Kosten, die ihm
+durch das Urteil auferlegt wurden, sicherzustellen. Er kann aus wichtigen Gründen
+von der Sicherstellung befreit werden. Vorbehalten bleiben die Bestimmungen über
+die unentgeltliche Rechtspflege.
 
 Frist und Form
 
 2
 
 Ein Doppel der Eingabe ist der Gegenpartei zuzustellen.
-Art. 2911
+Art. 291 1
 
 1
 
@@ -3268,9 +3352,8 @@ Gericht entscheidet zuerst über die Vorfrage, ob das Reinigungsgesuch begründe
 ist.
 2
 
-Ist es begründet, so hebt das Gericht das Säumnisurteil auf und tritt entweder sofort
-in die Behandlung der Hauptsache ein oder erlässt unverzüglich die Vorladung zur
-Hauptverhandlung.
+Ist es begründet, so hebt das Gericht das Säumnisurteil auf und tritt entweder sofort in die Behandlung der Hauptsache ein oder erlässt unverzüglich die Vorladung
+zur Hauptverhandlung.
 3
 
 Die Abweisung des Reinigungsgesuches ist berufungsfähig, wenn der Entscheid in
@@ -3281,9 +3364,9 @@ der Sache selbst ebenfalls der Berufung unterliegt.
 Verhandlung und
 Weiterzug
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
 
 58
 
@@ -3293,7 +3376,7 @@ Ausbleibens
 
 Erscheint am Gerichtstag der Gesuchsteller nicht, so wird das Säumnisurteil rechtskräftig; erscheint die andere Partei nicht, so wird auf das Gesuch trotzdem eingetreten.
 E. Die Erläuterung (Interpretation)
-Art. 293 – Art. 2951
+Art. 293 – Art. 295 1
 F. Die Beschwerde
 Art. 296
 
@@ -3308,13 +3391,13 @@ Amtshandlung nicht vornimmt oder deren Vornahme ungebührlich verzögert;
 ihnen nach dem Gesetz nicht zustehenden Amtshandlung missbraucht, die
 Amtsgewalt überschreitet oder willkürlich handelt;
 3. wenn durch eine Verfügung ein Dritter (Zeuge, Urkundenbesitzer usw.) in seinen Rechten verletzt wird;
-4. wenn durch den Vollzug ungerechtfertigter und nicht selbständig weiterziehbarer
-prozessleitender Verfügungen oder Beschlüsse dem Beschwerdeführer ein bedeutender und nicht leicht wieder gutzumachender Nachteil entstehen könnte.
+4. wenn durch den Vollzug ungerechtfertigter und nicht selbständig weiterziehbarer prozessleitender Verfügungen oder Beschlüsse dem Beschwerdeführer ein
+bedeutender und nicht leicht wieder gutzumachender Nachteil entstehen könnte.
 2
 
 Die Beschwerde ist ausgeschlossen, wenn ein ordentliches Rechtsmittel gegeben
 ist.
-Art. 2972
+Art. 297 2
 Frist und Form
 
 1
@@ -3331,10 +3414,10 @@ auch der Gegenpartei unter Ansetzung einer angemessenen Frist zur Vernehmlassung
 1 Aufgehoben durch GOG vom 25. April 1999.
 2 Abgeändert (Abs. 1) durch GOG vom 25. April 1999.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 59
 
-261
+270.000
 
 Art. 298
 1
@@ -3349,7 +3432,7 @@ Entscheid
 Wird die Beschwerde begründet erklärt, so können den Fehlbaren bei grober
 Pflichtverletzung auch die Verfahrenskosten überbunden werden.
 17. Das Verfahren vor den vertraglichen Schiedsgerichten
-Art. 2991
+Art. 299 1
 1
 
 Die Parteien können den Entscheid über Rechte, die ihrer freien Verfügung unterstehen, Schiedsgerichten übertragen (Art. 6 KV).
@@ -3364,14 +3447,14 @@ Auf die vertraglichen Schiedsgerichte sind die Bestimmungen des Konkordates
 3
 
 Die vertraglichen Schiedsgerichte beurteilen die ihnen gemäss Art. 5 des Konkordates überwiesenen Gegenstände.
-Art. 3002
+Art. 300 2
 Das Kantonsgericht entscheidet über Nichtigkeitsbeschwerden, über Revisionsgesuche im Sinne des siebenten Abschnittes des Konkordates sowie über Beschwerden wegen Rechtsverzögerungen gemäss Art. 17 des Konkordates. Für das Verfahren gelten die einschlägigen Bestimmungen der Zivilprozessordnung, soweit das
 Konkordat nichts anderes vorschreibt.
 
 Zuständigkeit
 des Kantonsgerichtes
 
-Art. 3013
+Art. 301 3
 Der Kantonsgerichtspräsident
 a) ernennt die Schiedsrichter, wenn diese nicht von den Parteien oder einer von
 ihnen beauftragten Stelle bezeichnet worden sind;
@@ -3381,7 +3464,7 @@ c) verlängert die Amtsdauer der Schiedsrichter;
 d) nimmt den Schiedsspruch zur Hinterlegung entgegen und stellt ihn den Parteien
 zu;
 e) bescheinigt die Vollstreckbarkeit des Schiedsspruches;
-
+f) entscheidet, inwieweit die Prozesshandlungen, bei denen ein ersetzter Schiedsrichter mitgewirkt hat, weiter gelten;
 1 Neu gefasst durch LdsgB vom 26. April 1981.
 2 Neu gefasst durch LdsgB vom 26. April 1981.
 3 Neu gefasst durch LdsgB vom 26. April 1981.
@@ -3389,28 +3472,31 @@ e) bescheinigt die Vollstreckbarkeit des Schiedsspruches;
 Zuständigkeit
 des Kantonsgerichtspräsidenten
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-261
+270.000
+
+g)
+h)
+
+i)
 
 60
 
-f)
-
-entscheidet, inwieweit die Prozesshandlungen, bei denen ein ersetzter Schiedsrichter mitgewirkt hat, weiter gelten;
-g) entscheidet über die aufschiebende Wirkung von Nichtigkeitsbeschwerden;
-h) ernennt den Obmann, wenn sich die Schiedsrichter nicht über dessen Wahl
+entscheidet über die aufschiebende Wirkung von Nichtigkeitsbeschwerden;
+ernennt den Obmann, wenn sich die Schiedsrichter nicht über dessen Wahl
 einigen und wenn die Schiedsabrede nicht eine andere Stelle für diese Wahl
 vorsieht;
-i) ordnet die notwendigen vorsorglichen Massnahmen an.
-Art. 3021
+ordnet die notwendigen vorsorglichen Massnahmen an.
+Art. 302 1
+
 Zuständigkeit
 des Bezirksgerichtspräsidenten
 
 Der Bezirksgerichtspräsident, in dessen Gerichtskreis die Amtshandlung vorzunehmen ist, wirkt auf Gesuch eines Schiedsgerichtes bei der Durchführung von Beweismassnahmen mit.
-Art. 303 – Art. 3102
+Art. 303 – Art. 310 2
 18. Gerichtspolizei und Ordnungsstrafen
-Art. 3113
+Art. 311 3
 
 Fälle
 
@@ -3421,9 +3507,9 @@ Amtes wegen zu ahnden.
 2
 
 Für die Anwälte gelten ausserdem die besondern Vorschriften der Anwaltsgesetzgebung.
-Art. 3124
+Art. 312 4
 19. Der Vollzug
-Art. 3135
+Art. 313 5
 Im Allgemeinen
 
 1
@@ -3434,6 +3520,10 @@ staatlichen Behörden in Anspruch nehmen.
 
 Lautet das Erkenntnis auf eine Geldleistung, so geschieht die Vollstreckung auf
 dem Wege der Schuldbetreibung.
+3
+
+In den andern Fällen erfolgt der Vollzug durch die Standeskommission.
+
 1 Neu gefasst durch LdsgB vom 26. April 1981.
 2 Aufgehoben durch LdsgB vom 26. April 1981.
 3 Abgeändert (Abs. 1) und aufgehoben (Abs. 2 und 3) durch GOG vom 25. April 1999. Abgeändert
@@ -3441,16 +3531,12 @@ durch LdsgB vom 27. April 2003.
 4 Aufgehoben durch LdsgB vom 27. April 2003.
 5 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 61
 
-261
+270.000
 
-3
-
-In den andern Fällen erfolgt der Vollzug durch die Standeskommission.
 Art. 314
-
 Der Vollzug ausländischer Urteile wird verweigert, wenn der ausländische Staat kein
 Gegenrecht hält.
 
@@ -3470,14 +3556,14 @@ Die Kosten des Vollzuges hat der Verurteilte der Gegenpartei zu ersetzen.
 Kosten
 
 20. Übergangs- und Schlussbestimmungen
-Art. 3171
+Art. 317 1
 Der Grosse Rat erlässt Verfahrensvorschriften, wenn durch Bundesrecht ein rasches und einfaches Verfahren vorgeschrieben wird.
 
 Ergänzende Verfahrensvorschriften
 
 Art. 318
 Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
-Art. 319 - 3202
+Art. 319 - 320 2
 
 1 Ergänzt durch LdsgB vom 30. April 1972. Aufgehoben (Ziff. 2 und 3) durch Anwaltsgesetz vom 28.
 April 2002 (Inkrafttreten: 1. Juni 2002). Neue Fassung durch LdsgB vom 27. April 2003.
