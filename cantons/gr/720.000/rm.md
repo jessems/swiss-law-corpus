@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/43167/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43192/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ acceptada dal pievel ils 8 da zercladur 1986
 Introducziun
 Art.
 
-1 2
+1 2)
 
 I. Object da la lescha
 
@@ -51,9 +51,16 @@ Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa l
 refereschan a domaduas schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da las disposiziuns.
 Art.
 
+1b 6
+
+III. Partenadi registrà
+
+Ils partenaris ch'èn registrads tenor la lescha da partenadi 7 han il medem status sco ils pajataglias maridads.
+Art.
+
 2
 
-III. Applicaziun da la lescha
+IV. Applicaziun da la lescha
 
 1 Pajataglias ed autoritads da taglia ston agir tenor buna fai faschond valair lur dretgs ed accumplind lur obligaziuns.
 2 Sche per concluder acts giuridics vegnan elegidas furmas giuridicas che na correspundan evidentamain betg als fatgs
@@ -65,7 +72,7 @@ Art.
 
 3
 
-IV. Taglia chantunala simpla e pe da taglia
+V. Taglia chantunala simpla e pe da taglia
 
 1 La taglia che vegn calculada tenor las tariffas da taglia legalas sin las entradas, la facultad, il gudogn ed il chapital sco
 
@@ -74,32 +81,33 @@ er la taglia a la funtauna valan sco taglia chantunala simpla a 100 pertschient.
 3 Per persunas giuridicas è decisiv il pe da taglia valaivel a la fin da la perioda fiscala.
 4
 
-6 Il cussegl grond fixescha annualmain il pe da taglia en pertschients da la taglia chantunala simpla per la taglia a la
+8 Il cussegl grond fixescha annualmain il pe da taglia en pertschients da la taglia chantunala simpla per la taglia a la
 
 funtauna da las vischnancas sco er da las baselgias chantunalas e da lur cumins-baselgia.
 Art.
+1
 
 4
 
-V. Midada da la valur monetara
+VI. Midada da la valur monetara
 
-7 Sche l'index naziunal dals pretschs da consum divergescha en il mais da fanadur d'in onn chalendar per diesch
+9 Sche l'index naziunal dals pretschs da consum divergescha en il mais da fanadur d'in onn chalendar per diesch
+
 pertschient u per quel import multiplitgà da quel dal stadi da la fin da december 1986, midan ils imports fixads en francs
 en l'artitgel 10 alineas 2 e 3, l'artitgel 31 litera c, l'artitgel 36 litera h, l'artitgel 38, l'artitgel 39, l'artitgel 40a, l'artitgel 52
 alineas 1 e 3, l'artitgel 63 alinea 1, l'artitgel 64 alinea 1, l'artitgel 87, l'artitgel 91, l'artitgel 97c, l'artitgel 114 alineas 1 fin 2
 e l'artitgel 120 alinea 1 per la proxima perioda fiscala resp. per il proxim onn chalendar per 10 pertschient u per l'import
 multiplitgà correspundentamain. Ils imports da las deducziuns socialas ston vegnir arrundads sin 100 francs.
-1
-
 2 Per persunas giuridicas èn decisivs ils imports valaivels a la fin da la perioda fiscala.
 
 Art.
 
 5
 
-VI. Levgiaments fiscals
+VII. Levgiaments fiscals
 
-La regenza po, suenter avair consultà las vischnancas participadas, conceder levgiaments fiscals en l'interess da
+1 La regenza po, suenter avair consultà las vischnancas participadas, conceder levgiaments fiscals en l'interess da
+
 l'economia publica grischuna per maximalmain diesch onns
 a)
 
@@ -111,11 +119,15 @@ ad interpresas existentas per lantschar novs roms da producziun,
 
 c)
 
-... 8
+... 10 )
 
 d)
 
 per levgiar la restructuraziun d'interpresas concernent il manaschi, la producziun u la vendita.
+
+2
+
+11 La decisiun da la regenza è definitiva.
 
 I.
 
@@ -132,13 +144,13 @@ Art.
 
 I. Obligaziun illimitada da pajar taglia
 
-9 Persunas natiralas èn en virtid da lur appartegnientscha persunala obligadas da pajar taglia illimitadamain, sch'ellas
+12 Persunas natiralas èn en virtid da lur appartegnientscha persunala obligadas da pajar taglia illimitadamain, sch'ellas
 
 han lur domicil fiscal u lur dimora fiscala en il chantun.
 2 Domicil fiscal ha ina persuna là, nua ch'ella dimora cun l'intenziun da restar per adina u là, nua ch'il dretg federal
 
 assegna ad ella in domicil legal.
-3 Dimora fiscala ha ina persuna, sch'ella passenta en il chantun, malgrà ina interrupziun transitoria
+3 Dimora fiscala ha ina persuna, sch'ella passenta en il chantun, malgrà ina interrupziun transitorica
 
 a)
 
@@ -174,7 +186,7 @@ han proprietad, usufruct u sumegliants dretgs a bains immobigliars en il chantun
 
 d)
 
-... 10
+... 13 )
 
 Art.
 
@@ -206,31 +218,30 @@ lavur anteriura, d'in patrun u d'ina instituziun da prevenziun cun sedia u lieu 
 
 e)
 
-11 survegnan prestaziuns d'instituziuns svizras da dretg privat da la prevenziun professiunala u da furmas
+14 survegnan prestaziuns d'instituziuns svizras da dretg privat da la prevenziun professiunala u da furmas
 
 renconuschidas da l'atgna prevenziun liada,
 f)
 
-12 retiran sco lavurant d'in patrun cun sedia u lieu da manaschi en il chantun ina paja u autras indemnisaziuns per la
+15 retiran sco lavurant d'in patrun cun sedia u lieu da manaschi en il chantun ina paja u autras indemnisaziuns per
 
-lavur en il traffic internaziunal.
+la lavur en il traffic internaziunal.
 g)
 
-13 fan commerzi cun bains immobigliars en il chantun u intermedieschan tals.
+16 fan commerzi cun bains immobigliars en il chantun u intermedieschan tals.
 
 2 Sche las remuneraziuns na pervegnan betg a las persunas surmenziunadas, mabain a terzas persunas, èn quellas
 
 obligadas da pajar taglia per quai.
 Art.
 
-9 14
+9 17)
 
 III. Calculaziun da la taglia
 
 1 Pajataglias ch'èn obligads da pajar taglia en il chantun mo per ina part da lur entradas e da lur facultad, pajan las
 
 taglias per las valurs suttamessas a la taglia en il chantun tenor la tariffa da taglia che correspunda a lur entrada e
-
 facultad totala, imports libers da taglia als vegnan concedids proporziunalmain.
 2 Pajataglias senza domicil u dimora da dretg fiscal en Svizra pajan las taglias per manaschis, lieus da manaschi e bains
 
@@ -245,28 +256,30 @@ IV. Relaziuns spezialas
 
 1 Las entradas e la facultad dals conjugals che vivan en ina lètg giuridicamain ed effectivamain nunseparada vegnan
 
-quintadas ensemen senza resguard dal stadi dals bains. 15
-2 16 La taglia sin las entradas vegn calculada sin l'entrada totala dals conjugals. Per eruir la tariffa fiscala vegnan
+quintadas ensemen senza resguard dal stadi dals bains. 18
+2 19) La taglia sin las entradas vegn calculada sin l'entrada totala dals conjugals. Per eruir la tariffa fiscala vegnan
 
 deducids da l'entrada totala suttamessa a la taglia 40 pertschient, almain 6 000 francs, dentant maximalmain 30 000
 francs. Questa deducziun vegn concedida er als pajataglias vaivs, che vivan separads, divorziads e nubils, che vivan
 sulets ensemen cun uffants u cun persunas che basegnan sustegn e che surpiglian per quels u quellas principalmain ils
 custs da mantegniment.
-17 Pajataglias als quals ina deducziun tenor l'alinea 2 na vegn betg concedida, pon deducir – per eruir la tariffa fiscala
-da l'entrada totala suttamessa a la taglia – 20 pertschient, almain 4 000 francs dentant maximalmain 20 000 francs,
-sch'els vivan ensemen cun uffants, per ils quals els surpiglian principalmain ils custs da mantegniment 18 .
 3
 
-4 19 Per applitgar la tariffa tenor ils alineas 2 e 3 èn decisivas las relaziuns persunalas a la fin da la perioda fiscala u da
+20 Pajataglias als quals ina deducziun tenor l'alinea 2 na vegn betg concedida, pon deducir – per eruir la tariffa fiscala
+
+da l'entrada totala suttamessa a la taglia – 20 pertschient, almain 4 000 francs dentant maximalmain 20 000 francs,
+sch'els vivan ensemen cun uffants, per ils quals els surpiglian principalmain ils custs da mantegniment 21 .
+4 22 Per applitgar la tariffa tenor ils alineas 2 e 3 èn decisivas las relaziuns persunalas a la fin da la perioda fiscala u da
 
 l'obligaziun da pajar taglia.
-20 L'entrada e la facultad da l'uffant, cun excepziun da las entradas sin il gudogn e substitutivas sco er sin il gudogn
-tras la vendita da bains immobigliars, vegnan attribuidas al titular da la tgira u custodia genituriala.
 5
 
+23 L'entrada e la facultad da l'uffant, cun excepziun da las entradas sin il gudogn e substitutivas sco er sin il gudogn
+
+tras la vendita da bains immobigliars, vegnan attribuidas al titular da la tgira u custodia genituriala.
 6
 
-21 Tar pajataglias cun tgira genituriala communabla suttamess separadamain a la taglia regla la regenza l'attribuziun
+24 Tar pajataglias cun tgira genituriala communabla suttamess separadamain a la taglia regla la regenza l'attribuziun
 
 da las deducziuns tenor ils alineas 2 e 3 sco er l'attribuziun dals facturs da taglia da l'uffant.
 Art.
@@ -280,10 +293,10 @@ Art.
 cuminanzas da persunas senza persunalitad giuridica vegnan messas a quint proporziunalmain als participads.
 2 Sche las participaziuns èn intschertas u na pon betg vegnir cumprovadas, vegnan las entradas e la facultad
 
-suttamessas a la taglia sco totalitad tenor las reglas che valan per persunas natiralas. 22
+suttamessas a la taglia sco totalitad tenor las reglas che valan per persunas natiralas. 25
 3
 
-23 ...
+26 …
 
 4 Societads commerzialas estras ed autras cuminanzas da persunas estras senza persunalitad giuridica ch'èn obligadas
 
@@ -299,12 +312,12 @@ Art.
 2 Ils ertavels stattan solidarmain buns per las taglias che vegnan debitadas dal testader fin a l'autezza da lur acquists da
 
 facultad inclusiv lur iertas anticipadas.
-3 24 Il conjugal survivent stat bun cun sia part da l'ierta e cun l'import ch'el survegn – sin basa dal dretg dals bains
+3 27 Il conjugal survivent stat bun cun sia part da l'ierta e cun l'import ch'el survegn – sin basa dal dretg dals bains
 
 matrimonials – da l'avanzament u dal bain da cuminanza supplementarmain a la part legitima tenor dretg svizzer.
 Art.
 
-13 25
+13 28)
 
 4. responsabladad e cunresponsabladad per la taglia
 
@@ -314,13 +327,12 @@ suttamess communablamain a la taglia. Mintga conjugal stat però bun mo per sia 
 conjugal è insolvent.
 2
 
-26 Ils titulars da la tgira genituriala stattan solidarmain buns per quella part da la taglia totala che pertutga l'entrada e la
+29 Ils titulars da la tgira genituriala stattan solidarmain buns per quella part da la taglia totala che pertutga l'entrada e la
 
 facultad da l'uffant.
 3 Cun il pajataglia stattan solidarmain buns
 
-a) 27 ils uffants che stattan sut tgira genituriala fin a l'import da la part vi da la taglia totala che pertutga els;
-
+a) 30 ils uffants che stattan sut tgira genituriala fin a l'import da la part vi da la taglia totala che pertutga els;
 b)
 
 ils participants d'ina societad simpla, collectiva u commanditara che vivan en Svizra fin a l'import da lur part da la
@@ -334,7 +346,7 @@ lur part da la societad per las taglias dals cunparticipads u usufructuaris che 
 d)
 
 las persunas ch'èn incumbensadas cun la schliaziun da manaschis commerzials u da lieus da manaschi en il
-chantun, cun l'alineaziun u l'utilisaziun dals bains immobigliars situads en il chantun e da credits garantids tras
+chantun, cun l’alienaziun u l'utilisaziun dals bains immobigliars situads en il chantun e da credits garantids tras
 tals bains immobigliars u ch'èn incumbensads da liquidar la facultad administrada en il chantun, fin a l'import dal
 retgav net,
 
@@ -344,12 +356,12 @@ l'administratur da l'ierta numnà u convocà uffizialmain e l'executur dal testa
 
 f)
 
-28 la terza persuna che cooperescha tenor l'artitgel 176 per la taglia supplementara fin a l'import da la taglia
+31 la terza persuna che cooperescha tenor l'artitgel 176 per la taglia supplementara fin a l'import da la taglia
 
 defraudada.
 Art.
 
-14 29
+14 32
 
 5. Taxaziun tenor las expensas
 a. premissas
@@ -390,18 +402,16 @@ ils bains immaterials evaluads en Svizra e lur retgav,
 
 e)
 
-las pensiuns e rentas ch'emanan da funtaunas svizras,
+las pensiuns e rentas che emanan da funtaunas svizras,
 
 f)
 
 las entradas, per las qualas il pajataglia dumonda, sin fundament d'ina cunvegna stipulada da la Svizra davart la
 taxaziun dubla, ina liberaziun totala u parziala u ina restituziun da las taglias estras incassadas a la funtauna.
 
+33 Per la taxaziun e l'incassament da las taglias tenor las expensas indemniseschan las vischnancas il chantun. La
+regenza fixescha l’import da l’indemnisaziun.
 3
-
-30 Per la taxaziun e l'incassament da las taglias tenor las expensas indemniseschan las vischnancas il chantun. Die
-
-Regierung legt die Höhe der Entschädigung fest.
 
 2.
 Art.
@@ -413,22 +423,22 @@ I. Entradas suttamessas a la taglia
 1. en general
 
 1 A la taglia sin las entradas èn suttamessas tut las entradas regularas ed unicas.
-2 Suttamessas a la taglia èn er las entradas en naturalias, spezialmain l'alimentaziun e l'alloschi gratuits, sco er la valur
+2 Suttamessas a la taglia èn er las entradas en natiralias, spezialmain l'alimentaziun e l'alloschi gratuits, sco er la valur
 
-da products e rauba da l'agen manaschi consumads sez. 31
+da products e rauba da l'agen manaschi consumads sez. 34
 3 Las entradas vegnan taxadas almain tenor las expensas da las persunas che vivan da quellas. Al pajataglia resta
 
 resalvada la cumprova che las expensas èn vegnidas cuvridas cun entradas libras da taglia u cun facultad.
+
 Art.
 
 17
 
 2. or d'activitad da gudogn dependenta
 
-Suttamessas a la taglia èn tut las entradas d'ina relaziun da lavur, cumprais las entradas accessorias sco
+Suttamessas a la taglia èn tut las entradas d'ina relaziun da lavur, cumprais las entradas accessoricas sco
 indemnisaziuns per prestaziuns spezialas, provisiuns, supplements, donaziuns per onns da servetsch e da giubileum,
-gratificaziuns, bunamans, tantiemas ed auters avantatgs pecuniars.
-
+gratificaziuns, bunamauns, tantiemas ed auters avantatgs pecuniars.
 Art.
 
 18
@@ -436,43 +446,47 @@ Art.
 3. or d'activitad da gudogn independenta
 a. princip
 
-1 Suttamessas a la taglia èn tut las entradas 32 dal manaschi d'ina interpresa sco commerzi, industria, mastergn,
+1 Suttamessas a la taglia èn tut las entradas 35 dal manaschi d'ina interpresa sco commerzi, industria, mastergn,
 
-agricultura e selvicultura, 33 d'ina professiun libra sco er da mintga autra activitad da gudogn independenta.
-2 34 Tar las entradas d'ina activitad da gudogn independenta quintan er tut ils gudogns da chapital 36 sco er il
+agricultura e selvicultura, 36 d'ina professiun libra sco er da mintga autra activitad da gudogn independenta.
+2 37 Tar las entradas d'ina activitad da gudogn independenta quintan er tut ils gudogns da chapital 39 sco er il
 
 transferiment total u parzial da l'activitad da gudogn ordaifer la Svizra. Sco facultad da fatschenta valan tut las valurs da
 facultad che servan totalmain u primarmain a l'activitad da gudogn independenta; il medem vala per participaziuns
 d'almain 20 pertschient al chapital da basa u da tschep d'ina societad da chapital u d'ina associaziun, sch'il proprietari
 declera quellas il mument da l'acquist sco facultad da fatschenta.
-37 Sche bains immobigliars vegnan transferids da la facultad investida necessaria per il manaschi 38 senza alienaziun
-successiva en la facultad privata, èn ils gudogns suttamess a la taglia sco entrada mo en quella dimensiun, en la quala
-èn vegnidas admessas amortisaziuns anteriurmain. Sche quests bains immobigliars vegnan alienads dal pajataglia u da
-ses successur legal aifer 5 onns, è il gudogn suttamess a la taglia sin las entradas. Equivalents a l'alienaziun èn ils fatgs
-enumerads en l'artitgel 42 alinea 2.
+40 Sche bains immobigliars vegnan transferids da la facultad investida necessaria per il manaschi 41 senza alienaziun
+
 3
 
+successiva en la facultad privata, èn ils gudogns imponibels sco entrada mo en quella dimensiun, en la quala èn stadas
+admessas amortisaziuns pli baud. Sche quests bains immobigliars vegnan alienads dal pajataglia u da ses successur
+legal aifer 5 onns, è il gudogn suttamess a la taglia sin las entradas. Equivalents a l'alienaziun èn ils fatgs enumerads en
+l'artitgel 42 alinea 2.
 4
 
-39 Sco activitad da gudogn independenta vala er l'alienaziun da valurs da facultad, numnadamain da vaglias e da
+42 Sco activitad da gudogn independenta vala er l'alienaziun da valurs da facultad, numnadamain da vaglias e da bains
 
-bains immobigliars, sche l'alienaziun na succeda betg en il rom da l'administraziun da l'atgna facultad.
-19 40
-
+immobigliars, sche l'alienaziun na succeda betg en il rom da l'administraziun da l'atgna facultad.
 Art.
+
+19 43
 
 b. agricultura
 
 1 Las entradas da l'agricultura ston vegnir taxadas tenor il resultat da la contabilitad u sin fundament da registraziuns en
 
 il senn da l'artitgel 127 alinea 3.
-2 ... 41
+2 ...
+
+44 )
+
 3 Ils gudogns da l'alienaziun, l'utilisaziun e la revalitaziun contabla da bains immobigliars agriculs e forestals vegnan
 
 agiuntads a las entradas suttamessas a la taglia mo fin a l'autezza dals custs d'investiziun.
 Art.
 
-20 42
+20 45
 
 1 Las reservas zuppadas d'ina interpresa da persunas (firma singula, societad da persunas) na vegnan betg
 
@@ -489,8 +503,8 @@ en cas dal transferiment d'in manaschi u d'ina part d'in manaschi ad ina persuna
 
 c)
 
-tar il barat da dretgs da participaziun u da commembranza a chaschun da restructuraziuns en il senn da l'artitgel 83
-alinea 1 u a chaschun da concentraziuns sumegliantas a fusiuns.
+tar il barat da dretgs da participaziun u da commembranza a chaschun da restructuraziuns en il senn da l'artitgel
+83 alinea 1 u a chaschun da concentraziuns sumegliantas a fusiuns.
 
 2 Las reservas zuppadas transferidas vegnan – tar ina restructuraziun tenor l'alinea 1 litera b – suttamessas
 
@@ -500,7 +514,7 @@ chapital transferì suttamess a la taglia; en quest cas po la persuna giuridica 
 correspundentas ch'èn gia vegnidas suttamessas a la taglia sco gudogn.
 3 Sche las reservas zuppadas vegnan transferidas ad ina interpresa libra da taglias u ad ina persuna giuridica
 
-suttamessa a la taglia tenor ils artitgels 89 – 89b, vegn fatg giu quint sur las reservas zuppadas. Excepidas da quai èn
+suttamessa a la taglia tenor ils artitgels 89 – 89b, vegn fatg giu quint sur las reservas zuppadas. Exceptadas da quai èn
 las reservas zuppadas sin las immobiglias.
 Art.
 
@@ -508,18 +522,21 @@ Art.
 
 4. da bains movibels
 
-1 Suttamess a la taglia èn ils retgavs da bains movibels, spezialmain
+1 Suttamess a la taglia èn ils retgavs da bains movibels, spezialmain:
 
 a)
 
-tschains da dabuns,
+46 tschains ord dabuns inclusiv las entradas or da l'alienaziun u or da la restituziun d'obligaziuns cun
+
+preponderantamain tschains unics (obligaziuns cun in tschains global, obligaziuns da discont) che resultan per il
+titular;
 
 b)
 
-43 dividendas, quotas da gudogn, surplis da liquidaziuns 44 ed avantatgs pecuniars da participaziuns da tutta
+47 dividendas, quotas da gudogn, surplis da liquidaziuns 48 ed avantatgs pecuniars da participaziuns da tutta
 
 spezia. In retgav da facultad cuntanschì a chaschun da la restituziun da dretgs da participaziun en il senn da
-l'artitgel 4a LTA 45 a la societad da chapital u associaziun vala sco realisà en quel onn, en il qual la pretensiun da
+l'artitgel 4a LTA 49 a la societad da chapital u associaziun vala sco realisà en quel onn, en il qual la pretensiun da
 taglia anticipada resulta (artitgel 12 alinea 1 ed 1bis LTA);
 c)
 
@@ -535,10 +552,11 @@ entradas da bains immaterials,
 
 f)
 
-entradas da parts da fonds d'investiziun, uschenavant ch'ils retgavs totals dal fond d'investiziun surpassan ils
-retgavs da possess funsil direct.
+50 entradas da parts da fonds d'investiziun collectiva tenor la lescha davart las investiziuns collectivas51 ,
 
-2 46 Il surpli da liquidaziun è quel import, per il qual il retgav da liquidaziun surpassa ils custs da producziun. Sco custs da
+uschenavant ch'ils retgavs totals da las investiziuns collectivas da chapital surpassan ils retgavs or dal possess
+funsil direct.
+2 52 Il surpli da liquidaziun è quel import, per il qual il retgav da liquidaziun surpassa ils custs da producziun. Sco custs da
 
 producziun valan il pretsch d'acquist, ils custs accessoris cumbinads cun l'acquist e las expensas ch'augmentan la valur.
 Sch'il pretsch d'acquist na po betg vegnir cumprovà, vala la valur nominala sco pretsch d'acquist. En cas d'in acquist
@@ -557,7 +575,7 @@ entradas da locaziun, d'affittaziun, d'usufruct u d'ina autra utilisaziun,
 
 b)
 
-la valur da locaziun d'edifizis u da parts d'edifizis ch'il pajataglia sa tegna a disposiziun per l'agen diever 47 en virtid
+la valur da locaziun d'edifizis u da parts d'edifizis ch'il pajataglia sa tegna a disposiziun per l'agen diever 53 en virtid
 da sia proprietad u d'in dretg d'utilisaziun,
 
 c)
@@ -568,16 +586,16 @@ d)
 
 entradas da l'explotaziun da forzas idraulicas, gera, sablun ed auters elements dal terren.
 
-48 Per il bain immobigliar abità permanentamain dal pajataglia a ses lieu da domicil vegnan calculads 70 pertschient da
+54 Per il bain immobigliar abità permanentamain dal pajataglia a ses lieu da domicil vegnan calculads 70 pertschient da
 la valur da locaziun. D'ina evidenta sututilisaziun stoi vegnir tegnì quint cun ina reducziun dal fit per l'atgna utilisaziun. La
-regenza regla ils detagls. 49
+regenza regla ils detagls. 55
 2
 
-3 50 La valur da locaziun tenor l'alinea 1 litera b è suttamessa a la taglia er en cas, ch'il bain immobigliar vegn allocà u
+3 56 La valur da locaziun tenor l'alinea 1 litera b è suttamessa a la taglia er en cas, ch'il bain immobigliar vegn allocà u
 
 affittà ad ina persuna parenta u amitga per in fit da locaziun che divergescha considerablamain da la valur da locaziun
 dal martgà.
-23 51
+23 57)
 
 Art.
 
@@ -588,27 +606,29 @@ Art.
 prevenziun professiunala e da furmas renconuschidas da l'atgna prevenziun liada, inclusiv las cumpensaziuns en
 chapital e las restituziuns d'apports, premias e da contribuziuns.
 2 Rentas vitalizias sco er entradas ord vitalizis èn suttamessas a la taglia per 40 pertschient.
-3 ... 52
+3 ...
+
+58
 
 Art.
 
-24 53
+24 59)
 
 Art.
 
-25 54
+25 60)
 
 Art.
 
-26 55
+26 61)
 
 Art.
 
-27 56
+27 62)
 
 Art.
 
-28 57
+28 63)
 
 Art.
 
@@ -622,31 +642,31 @@ a)
 pajaments da chapital da l'assicuranza da persunas, diminuids per ina eventuala valur da recumpra u per la summa
 d'assicuranza che resulta a la fin da la valaivladad d'ina assicuranza recumprabla sco er per las parts dal surpli,
 
-b) 58 ils retgavs d'assicuranzas da chapitals recumprablas a premia unica en cas da survivenza u da recumpra, danor
+b) 64 ils retgavs d'assicuranzas da chapitals recumprablas a premia unica en cas da survivenza u da recumpra, danor
 sche questas assicuranzas da chapital servan a la prevenziun. Sco pajament che serva a la prevenziun vala il
 pajament da la prestaziun d'assicuranza a partir dal 60avel onn accumplì da la persuna assicurada sin fundament
 d'ina relaziun contractuala d'almain tschintg onns ch'è vegnida stipulada avant il 66avel onn accumplì,
-c) 59
+c) 65
 
 ils pajaments da chapital d'autras assicuranzas, premess che la summa na servia betg per gulivar in donn da
 facultad succedì,
 
-d) 60 las prestaziuns d'instituziuns da la prevenziun professiunala, da furmas renconuschidas da l'atgna prevenziun liada
+d) 66 las prestaziuns d'instituziuns da la prevenziun professiunala, da furmas renconuschidas da l'atgna prevenziun liada
 e da polissas da libra circulaziun sco er ils pajaments da medema spezia dal patrun,
-e) 61
+e) 67
 
 tut las ulteriuras entradas che substitueschan las entradas or d'activitad da gudogn, inclusiv las prestaziuns
 tenor l'urden da cumpensaziun dal gudogn,
 
-f) 62
+f) 68
 
 las indemnisaziuns per renunziar u ometter in'activitad sco er per betg far valair in dretg,
 
-g) 63
+g) 69
 
 las entradas da concurrenzas, lottarias ed occurrenzas sumegliantas,
 
-h) 64 las contribuziuns al mantegniment ch'in conjugal che viva separà u divorzià survegn per sasez, sco er las
+h) 70 las contribuziuns al mantegniment ch'in conjugal che viva separà u divorzià survegn per sasez, sco er las
 contribuziuns al mantegniment ch'in genitur survegn per ils uffants che stattan sut sia tgira genituriala.
 Art.
 
@@ -663,46 +683,46 @@ b)
 
 il retgav da dretgs d'opziun, uschenavant ch'ils dretgs da facultad appartegnan a la facultad privata,
 
-c) 65
+c) 71
 
 entradas da dretgs parzials da corporaziuns,
 
-d) 66 entradas d'assicuranzas e cassas da provediment ch'èn destinadas cumprovadamain per cuvrir ils custs dal medi,
+d) 72 entradas d'assicuranzas e cassas da provediment ch'èn destinadas cumprovadamain per cuvrir ils custs dal medi,
 da l'ospital u da guariziun e che vegnan duvradas per quest intent,
-e) 67
+e) 73
 
 pajaments da chapital che vegnan pajads – a chaschun d'ina midada da plazza – dal patrun u d'ina instituziun
 da prevenziun en favur dal persunal, uschenavant ch'els vegnan duvrads dal retschavider aifer in onn per sa
-cumprar en en ina instituziun da prevenziun en favur dal persunal u per acquistar ina polissa da libra circulaziun,
+cumprar en ina instituziun da prevenziun en favur dal persunal u per acquistar ina polissa da libra circulaziun,
 
-f) 68
+f) 74
 
 sustegniments or da meds publics u privats ch'èn necessaris per la subsistenza,
 
-g) 69
+g) 75
 
 prestaziuns per ademplir obligaziuns dal dretg da famiglia, cun excepziun da las contribuziuns da mantegniment
 tenor l'artitgel 29 litera h,
 
-h) 70
+h) 76
 
 il sold per il servetsch militar, da protecziun civila e da pumpiers,
 
-i) 71
+i) 77
 
 pajaments per lavur en il manaschi dals geniturs che n'eran betg vegnids deducids dals geniturs u dals tats en
 las taxaziuns ordinarias da fin uss,
 
-k) 72
+k) 78
 
 pajaments da summas da satisfacziun,
 
-l) 73
+l) 79
 
 las entradas sin fundament da la legislaziun federala davart las prestaziuns supplementaras tar l'assicuranza da
 vegls, survivents ed invaliditad sco er ulteriuras prestaziuns supplementaras dal maun public,
 
-m) 74
+m) 80
 
 ils gudogns obtegnids tar gieus da fortuna en bancas da gieu en il senn da la lescha da bancas da gieu.
 
@@ -713,11 +733,12 @@ Art.
 III. Eruir l'entrada netta
 1. tar activitad da gudogn dependenta
 
-1 Persunas cun activitad da gudogn dependenta pon deducir sco expensas professiunalasa)
+1 Persunas cun activitad da gudogn dependenta pon deducir sco expensas professiunalas
 
-ils custs necessaris per
+a)
 
-viadis tranter il lieu da domicil ed il lieu da lavur,
+ils custs necessaris per viadis tranter il lieu da domicil ed il lieu da lavur,
+
 b)
 
 ils custs supplementars necessaris per alimentaziun ed alloschi ordaifer il lieu da domicil sco er tar lavur en
@@ -727,12 +748,12 @@ c)
 
 ils ulteriurs custs necessaris per exequir la professiun, inclusiv ils custs da furmaziun supplementara che han in
 connex cun questa professiun, en la dimensiun da 10 pertschient da las entradas da gudogn, minimalmain 800
-francs, maximalmain dentant 2 000 francs; empè da questa deducziun po il pajataglia far valair ils custs effectivs
-ch'el po cumprovar. 75
 
+francs, maximalmain dentant 2 000 francs; empè da questa deducziun po il pajataglia far valair ils custs effectivs
+ch'el po cumprovar. 81
 2 Per daners da sesida e sumegliantas entradas fixescha la regenza in import betg taxà sco er ina pauschala sco custs
 
-per realisar il gudogn. 76
+per realisar il gudogn 82 .
 Art.
 
 32
@@ -740,62 +761,61 @@ Art.
 2. tar activitad da gudogn independenta
 a. en general
 
-Persunas cun activitad da gudogn independenta pon deducir ils custs motivads da la fatschenta u da la professiun,
+1 Persunas cun activitad da gudogn independenta pon deducir ils custs motivads da la fatschenta u da la professiun,
+
 spezialmain
 a)
 
-las amortisaziuns cumprovadas per sminuziuns da la valur da la facultad da fatschenta, 77
+las amortisaziuns cumprovadas per sminuziuns da la valur da la facultad da fatschenta, 83
 
 b)
 
 las retenziuns per obligaziuns anc indeterminadas pertutgant l'import u per autras ristgas da perdita che
 smanatschan immediat e ch'existan l'onn da gestiun,
 
-c) 78
+c) 84
 
 las reservas per custs futurs da perscrutaziun e da svilup en il rom da las disposiziuns executivas da la regenza,
 
-d) 79
+d) 85
 
 las perditas effectivas e cudeschadas en la facultad da fatschenta,
 
-e) 80
+e) 86
 
 las contribuziuns periodicas ed unicas prestadas en il rom da la lescha federala davart la prevenziun
-professiunala per vegliadetgna, survivents ed invaliditad (LPP) 81 ad instituziuns da prevenziun en favur da l'agen
+professiunala per vegliadetgna, survivents ed invaliditad (LPP) 87 ad instituziuns da prevenziun en favur da l'agen
 persunal, uschenavant che mintga utilisaziun cuntraria a l'intent è exclusa,
 
-f) 82
+f) 88
 
 ils tschains sin debits da fatschenta sco er ils tschains che resultan da participaziuns tenor l'artitgel 18 alinea 2.
 
+89 Betg deducibels èn pajaments da daners da corrupziun en il senn dal dretg penal svizzer ad uffizials svizzers u
+esters.
 2
 
-83 Betg deducibels èn pajaments da daners da corrupziun en il senn dal dretg penal svizzer ad uffizials svizzers u
-
-esters.
 Art.
 
 33
 
 b. cumpra da cumpensaziun
 
-1 Sch'ins substituescha objects da la facultad investida 84 necessaria per il manaschi cun objects da facultad eguals, pon
+1 Sch'ins substituescha objects da la facultad investida 90 necessaria per il manaschi cun objects da facultad eguals, pon
 
 las reservas zuppadas vegnir transferidas sin l'object da cumpensaziun.
 2
 
-85 Exclus è il transferiment da reservas zuppadas ordaifer la Svizra.
+91 Exclus è il transferiment da reservas zuppadas ordaifer la Svizra.
 
 3 Sche la cumpensaziun na vegn betg acquistada il medem onn da gestiun, po vegnir furmada ina retenziun en la
 
-dimensiun da las reservas zuppadas. Quella sto vegnir duvrada per regla aifer dus onns 86 per amortisar l'object da
+dimensiun da las reservas zuppadas. Quella sto vegnir duvrada per regla aifer dus onns 92 per amortisar l'object da
 cumpensaziun u schliada en favur dal quint da gudogn e perdita.
+93 Sco necessaria per il manaschi vala mo la facultad investida che serva directamain al manaschi; exclusas èn
+spezialmain parts da facultad che servan a l'interpresa mo sco investiziun da la facultad u mo cun lur retgav.
 4
 
-87 Sco necessaria per il manaschi vala mo la facultad investida che serva directamain al manaschi; exclusas èn
-
-spezialmain parts da facultad che servan a l'interpresa mo sco investiziun da la facultad u mo cun lur retgav.
 Art.
 1
 
@@ -803,16 +823,15 @@ Art.
 
 c. deducziun da perditas
 
-88 Surplis da perditas dals set onns da gestiun precedents a la perioda fiscala pon vegnir deducids, uschenavant ch'els
+94 Surplis da perditas dals set onns da gestiun precedents a la perioda fiscala pon vegnir deducids, uschenavant ch'els
 
 n'han betg pudì vegnir resguardads per calcular l'entrada suttamessa a la taglia dals onns precedents.
-2 Cun prestaziuns da terzas persunas che vegnan fatgas per gulivar ina bilantscha deficitara en il rom d'ina sanaziun,
+2 Vegnind en possess da bains immobigliars surbajegiads po il pajataglia far valair ina deducziun pauschala fixada da la
 
-pon er vegnir scuntradas perditas ch'èn resultadas en onns da gestiun precedents e che n'han betg anc pudì vegnir
-scuntradas cun entradas.
+regenza empè da quella dals custs effectivs d'administraziun e da mantegniment 95 .
 3
 
-89 L'alinea 1 vala er en il cas d'in transferiment dal domicil fiscal u dal domicil da fatschenta entaifer la Svizra.
+96 L'alinea 1 vala er en il cas d'in transferiment dal domicil fiscal u dal domicil da fatschenta entaifer la Svizra.
 
 Art.
 
@@ -824,30 +843,30 @@ Art.
 
 a)
 
-90 ils custs da l'administraziun 91 tras terzas persunas e las taglias estras a la funtauna che na pon ni vegnir
+97 ils custs necessaris da l'administraziun 98 tras terzas persunas e las taglias estras a la funtauna che na pon ni
 
-pretendidas enavos ni ch'èn imputablas,
+vegnir pretendidas enavos ni ch'èn imputablas,
 b)
 
-ils custs dal mantegniment da bains immobigliars. 92
+ils custs dal mantegniment da bains immobigliars. 99
 
 2 Vegnind en possess da bains immobigliars surbajegiads po il pajataglia far valair ina deducziun pauschala fixada da la
 
-regenza empè da quella dals custs effectivs d'administraziun e da mantegniment. 93 Igl è permess da midar da la
+regenza empè da quella dals custs effectivs d'administraziun e da mantegniment. 100 Igl è permess da midar da la
 pauschala a la deducziun dals custs effectivs, sch'i vegn cumprovà che la deducziun pauschala na cuvra a la lunga betg
 ils custs effectivs.
+
 3 La deducziun pauschala n'è betg permessa per edifizis da fatschenta e da biro. Il medem vala per auters bains
 
 immobigliars, dals quals il retgav brut annual per bain immobigliar surpassa in import che sto vegnir fixà en l'ordinaziun
-executiva. 94
+executiva. 101
 Art.
 
-36 95
+36 102)
 
 4. deducziuns generalas
 
 Da las entradas vegnan deducids:
-
 tschains da debits
 a)
 
@@ -870,7 +889,7 @@ contribuziuns da l'assicuranza sociala
 d)
 
 las contribuziuns legalas a l'assicuranza per vegls e survivents, a l'assicuranza d'invaliditad, a l'assicuranza da
-dischoccupads, a l'urden da cumpensaziun dal gudogn sco er a l'assicuranza obligatoria cunter accidents;
+dischoccupads, a l'urden da cumpensaziun dal gudogn sco er a l'assicuranza obligatorica cunter accidents;
 
 contribuziuns da LPP
 e)
@@ -886,15 +905,15 @@ tenor LPP;
 custs da malsogna e d'accident
 g)
 
-96 ils custs da malsogna e d'accident dal pajataglia e da las persunas sustegnidas dad el, uschenavant ch'il
+103 ils custs da malsogna e d'accident dal pajataglia e da las persunas sustegnidas dad el, uschenavant ch'il
 
 pajataglia porta sez ils custs e che quels surpassan 5 pertschient da l'entrada netta da l'onn da taxaziun;
 deducziun d'invaliditad
 gbis)
 
-97 ils custs chaschunads da l'invaliditad dal pajataglia u da las persunas cun impediments en il senn da la lescha
+104 ils custs chaschunads da l'invaliditad dal pajataglia u da las persunas cun impediments en il senn da la lescha
 
-davart l'egualitad dals impedids dals 13 da december 2002 98 sustegnidas dad el, uschenavant ch'il pajataglia
+davart l'egualitad dals impedids dals 13 da december 2002 105 sustegnidas dad el, uschenavant ch'il pajataglia
 porta sez ils custs;
 deducziun per assicuranzas
 h)
@@ -927,19 +946,20 @@ pajar taglia en vista a lur intents publics u exclusivamain d'utilitad publica (
 diesch pertschient da l'entrada netta;
 
 cumpra dad onns da contribuziun
-k)
 
-Art.
+k)
 
 las contribuziuns da la persuna assicurada che vegnan prestadas – tenor lescha e tenor las disposiziuns
 reglamentaras u statutaras – per cumprar onns da contribuziun ad instituziuns renconuschidas da la prevenziun
 professiunala liada.
+
+Art.
+
 37
 
 5. expensas e custs betg deducibels
 
 Ils ulteriurs custs e las ulteriuras expensas na pon betg vegnir deducids, spezialmain
-
 a)
 
 las expensas per l'existenza dal pajataglia e da sia famiglia,
@@ -972,13 +992,13 @@ imports d'entrada libers da taglia
 
 a)
 
-99 5500 francs: fin ad in'entrada netta da 6000 francs,
+106 5 500 francs: fin ad in'entrada netta da 6 000 francs,
 
-4000 francs: fin ad in'entrada netta da 6001 fin 8000 francs,
-2000 francs: fin ad in'entrada netta da 8001 fin 10000 francs,
-700 francs: fin ad in'entrada netta da 10001 fin 12000 francs;
+4 000 francs: fin ad in'entrada netta da 6 001 fin 8 000 francs,
+2 000 francs: fin ad in'entrada netta da 8 001 fin 10 000 francs,
+700 francs: fin ad in'entrada netta da 10 001 fin 12 000 francs;
 deducziun per conjugals cun in'activitad da gudogn dubla
-b) 100
+b) 107
 
 2 500 francs, sch'ils conjugals taxads communablamain han totalmain in'activitad da gudogn da dapli che 150
 pertschient;
@@ -991,60 +1011,63 @@ vaivs, che vivan separads, divorziads e nubils, sch'els vivan en l'atgna chasada
 persunas che basegnan sustegn, per las qualas vegn concedì in import liber da taglia tenor litera d u f.
 
 deducziuns per uffants
-d) 101
+d) 108
 
 2 400 francs per mintga uffant minoren u ch'è en scolaziun professiunala, dal qual il pajataglia procura
-principalmain per il mantegniment 102 e per il qual na vegn betg concedida ina deducziun tenor l'artitgel 36 litera
-c 103 al pajataglia;
+principalmain per il mantegniment 109 e per il qual na vegn betg concedida ina deducziun tenor l'artitgel 36 litera
+c 110 al pajataglia;
 
 deducziun per la scolaziun ordaifer
-e) 104
+e) 111
 
 1 200 francs per mintga uffant ch'è sut la tgira u custodia genituriala dal pajataglia u per mintga uffant maioren
-ch'absolva ina scolaziun u furmaziun professiunala ordaifer 105 ;
+ch'absolva ina scolaziun u furmaziun professiunala ordaifer 112 ;
 
 6 000 francs per mintga uffant ch'è sut la tgira u custodia genituriala dal pajataglia u per mintga uffant maioren
-ch'absolva ina scolaziun u furmaziun professiunala ordaifer e che sto dimorar per quest inent permanentamain al
-lieu da scolaziun d'ordaifer 106 ;
+ch'absolva ina scolaziun u furmaziun professiunala ordaifer e che sto dimorar per quest intent permanentamain al
+lieu da scolaziun d'ordaifer 113 ;
 ils stipendis vegnan mess a quint mintgamai per dus terzs;
 deducziun da sustegniment
-f) 107
+f) 114
 
 2 400 francs per mintga persuna che basegna sustegn e che vegn sustegnida dal pajataglia; la deducziun na po
 betg vegnir fatga valair per il conjugal u per il partenari da concubinat e per uffants, per ils quals vegn concedida
 ina deducziun tenor litera d, sco er per prestaziuns, per las qualas vegn concedida ina deducziun tenor l'artitgel
-36 litera c 108 ,
+36 litera c 115 ,
 
 deducziun per la tgira d'uffants
-g) 109 2 000 francs per mintga uffant sut 14 onns, per il qual vegn concedida ina deducziun tenor litera d, sch'i resultan
+
+g) 116 2 000 francs per mintga uffant sut 14 onns, per il qual vegn concedida ina deducziun tenor litera d, sch'i resultan
 custs per la tgira da l'uffant tras terzas persunas durant il temp da lavur. La deducziun vegn concedida a geniturs
 ch'educheschan sulets ed a conjugals cun in'activitad da gudogn dubla da dapli che 120 pertschient.
-h) 110
+h) 117
 
 Tar pajataglias cun tgira genituriala communabla suttamess separadamain a la taglia regla la regenza
 l'attribuziun da las deducziuns tenor litera c, d, e sco er g.
 
 i)
 
-... 111
+... 118
 
 k)
 
-... 112
+... 119
 
 l)
 
-... 113
+... 120
 
 m)
 
-... 114
+... 121
 
 n)
 
-... 115
+... 122
 
-2 ... 116
+2 ...
+
+123
 
 Art.
 
@@ -1055,126 +1078,166 @@ V. Calculaziun da la taglia
 
 1 La taglia sin las entradas importa
 
-1 %
+2
+
+1
+
+%
 
 per ils emprims
 
 fr.
 
-5000.–,
-
-2 %
-
-per ils ulteriurs
-
-fr.
-
-5000.–,
-
-4 %
-
-per ils ulteriurs
-
-fr.
-
-5000.–,
-
-6 %
-
-per ils ulteriurs
-
-fr.
-
-5000.–,
-
-8,5 %
-
-per ils ulteriurs
-
-fr.
-
-5000.–,
-
-9,5 %
-
-per ils ulteriurs
-
-fr.
-
-5000.–,
-
-10,5 %
-
-per ils ulteriurs
-
-fr. 30000.–,
-
-11,0 %
-
-per ils ulteriurs
-
-fr. 40000.–,
-
-11,2 %
-
-per ils ulteriurs
-
-fr. 100000.–,
-
-11,4 %
-
-per ils ulteriurs
-
-fr. 100000.–,
-
-11,6 %
-
-per ils ulteriurs
-
-fr. 100000.–,
-
-11,7 %
-
-per ils ulteriurs
-
-fr. 100000.–,
-
-11,0 %
-
-per tut las entradas imponiblas, sche quellas
-surpassan
-
-fr. 500000.–
+5 000.–,
 
 2
 
-117 Per fixar la tariffa vegn concedida a pajataglias vaivs, che vivan separads, divorziads e nubils senza obligaziuns da
+%
+
+per ils ulteriurs
+
+fr.
+
+5 000.–,
+
+4
+
+%
+
+per ils ulteriurs
+
+fr.
+
+5 000.–,
+
+6
+
+%
+
+per ils ulteriurs
+
+fr.
+
+5 000.–,
+
+8,5
+
+%
+
+per ils ulteriurs
+
+fr.
+
+5 000.–,
+
+9,5
+
+%
+
+per ils ulteriurs
+
+fr.
+
+5 000.–,
+
+10,5
+
+%
+
+per ils ulteriurs
+
+fr.
+
+30 000.–,
+
+11,0
+
+%
+
+per ils ulteriurs
+
+fr.
+
+40 000.–,
+
+11,2
+
+%
+
+per ils ulteriurs
+
+fr.
+
+100 000.–,
+
+11,4
+
+%
+
+per ils ulteriurs
+
+fr.
+
+100 000.–,
+
+11,6
+
+%
+
+per ils ulteriurs
+
+fr.
+
+100 000.–,
+
+11,7
+
+%
+
+per ils ulteriurs
+
+fr.
+
+100 000.–,
+
+11,0
+
+%
+
+per tut las entradas imponiblas, sche quellas surpassan
+
+fr.
+
+500 000.–
+
+124) Per fixar la tariffa vegn concedida a pajataglias vaivs, che vivan separads, divorziads e nubils senza obligaziuns da
 
 mantegniment ina deducziun da 3 pertschient da l'entrada suttamessa a la taglia, maximalmain da 2 000 francs.
 3
 
-118 Sche l'entrada che fixescha la tariffa importa per persunas che vivan sulettas damain che 10 000 francs e per
+125) Sche l'entrada che fixescha la tariffa importa per persunas che vivan sulettas damain che 10 000 francs e per
 
 persunas maridadas damain che 12 000 francs, na vegn betg incassada la taglia sin las entradas. L'artitgel 4 na vegn
 betg applitgà. La limita da la grevezza fiscala per ils stgalims d'entrada successivs na dastga betg surpassar 30
 pertschient.
 4
 
-119 Ils gudogns distribuids da societads da chapital e d'associaziuns ch'èn obligadas illimitadamain da pajar taglia en
+126 Ils gudogns distribuids da societads da chapital e d'associaziuns ch'èn obligadas illimitadamain da pajar taglia en
 
 Svizra vegnan suttamess a la taglia per la mesa tariffa da l'entrada totala imputabla, sch'il pajataglia è participà cun
 almain 10 pertschient al chapital d'aczias, al chapital da basa u al chapital da tschep.
 Art.
 
-40 120 2. Cumpensaziuns en chapital
+40 127 2. Cumpensaziuns en chapital
 a. per prestaziuns regularas
 
 Sche cumpensaziuns en chapital per prestaziuns regularas tutgan tar las entradas, vegn la taglia sin las entradas
 calculada – resguardond las ulteriuras entradas e las deducziuns admessas – tenor la tariffa da taglia che resultass,
 sch'ina prestaziun correspundenta annuala vegniss concedida empè da la prestaziun unica.
-Art.
 
-40a 121
+40a 128
+
+Art.
 
 b. da prevenziun
 
@@ -1183,7 +1246,6 @@ b. da prevenziun
 restants corporals u da sanadad vegnan suttamess a la taglia separadamain per quella tariffa che resultass, sch'i
 vegniss concedida ina prestaziun annuala d'in quindeschavel da la prestaziun da chapital empè da la prestaziun da
 chapital. Las prestaziuns da chapital èn adina suttamessas ad ina taglia annuala cumplaina. La taglia annuala vegn
-
 incassada almain a la tariffa dad 1.5 pertschient da conjugals che vivan en ina lètg giuridicamain ed effectivamain
 nunseparada, ed a la tariffa da dus pertschient dals ulteriurs pajataglias. La grevezza maximala importa per conjugals
 5.2 pertschient e per ils ulteriurs pajataglias sis pertschient.
@@ -1211,7 +1273,7 @@ b)
 
 gudogns dal pur obtegnids tras l'alienaziun da bains immobigliars agriculs e forestals,
 
-122 c)
+129 c)
 
 gudogns obtegnids tras l'alienaziun da bains immobigliars da persunas giuridicas en il senn da l'artitgel 78 litera
 e-h; las disposiziuns da l'artitgel 81 litera e sco er da l'artitgel 84 vegnan applitgadas analogamain.
@@ -1238,11 +1300,11 @@ alienaziun,
 
 b)
 
-il transferiment da bains immobigliars en la facultad da fatschenta. 123
+il transferiment da bains immobigliars en la facultad da fatschenta. 130
 
 c)
 
-124 la grevezza d'in bain immobigliar cun servituts da dretg privat u cun restricziuns da proprietad da dretg public,
+131 la grevezza d'in bain immobigliar cun servituts da dretg privat u cun restricziuns da proprietad da dretg public,
 
 sche questas pregiuditgeschan permanentamain u essenzialmain la cultivaziun illimitada u la valur d'alienaziun
 dal bain immobigliar e sch'i na vegn pajada nagina indemnisaziun per quai.
@@ -1253,17 +1315,16 @@ Art.
 2. alienaziun cun effect suspensiv per la taglia
 
 L'imposiziun da taglia vegn suspendida tar:
-a) 125
+a) 132
+b)
 
 transferiment da proprietad tras ierta (successiun d'ierta, partiziun d'ierta, legat), ierta anticipada u donaziun;
 
-b) 126
+133 midada da proprietad tranter conjugals en connex cun ils bains matrimonials sco er per indemnisar
 
-transferiment da proprietad tranter conjugals en connex cun ils bains matrimonials sco er per indemnisar
 contribuziuns extraordinarias d'in conjugal al mantegniment da la famiglia (artitgel 165 CCS) e pretensiuns
-relativas al dretg da divorzi, sche domadus conjugals van d'accord;
-
-c) 127
+relativas al dretg da divorzi, sche omadus conjugals van d'accord;
+c) 134
 
 regruppament dal terren cun l'intent d'arrundar ils bains immobigliars, arrundar bains agriculs, planisar
 quartiers, rectifitgar cunfins u regruppar il terren en la procedura d'expropriaziun respectivamain en cas da
@@ -1271,30 +1332,30 @@ smanatscha d'expropriaziun;
 
 d)
 
-... 128
+... 135
 
 Art.
 
 44
 
-1
-
 III. Restituziun e liberaziun
 
-129 La taglia sin il gudogn tras la vendita da bains immobigliars vegn restituida sin dumonda senza tschains, sche:
+1
+
+136 La taglia sin il gudogn tras la vendita da bains immobigliars vegn restituida sin dumonda senza tschains, sche:
 
 a)
 
 il retgav da l'alienaziun da l'emprima immobiglia abitada permanentamain dal pajataglia a ses lieu da domicil vegn
-duvrà aifer dus onns 130 per l'acquist d'in bain immobigliar substitutiv situà en Svizra cun la medema utilisaziun;
+duvrà aifer dus onns 137 per l'acquist d'in bain immobigliar substitutiv situà en Svizra cun la medema utilisaziun;
 
 b)
 
 il retgav da l'alienaziun d'in bain immobigliar agricul u forestal vegn duvrà aifer dus onns per l'acquist d'in bain
-
 immobigliar substitutiv da la medema spezia, cultivà dal pajataglia e situà en Svizra u per meglierar bains
 immobigliars agriculs u forestals cultivads dal pajataglia e situads en Svizra.
-2 ... 131
+
+2 ... 138
 
 Art.
 
@@ -1317,7 +1378,9 @@ Art.
 V. Object da taglia
 1. gudogn d'alienaziun
 
-1 Il gudogn d'alienaziun è quel import, per il qual il retgav surpassa ils custs d'investiziun (pretsch d'acquist ed expensas).
+1 Il gudogn d'alienaziun è quel import, per il qual il retgav surpassa ils custs d'investiziun (pretsch d'acquist ed
+
+expensas).
 2 Per calcular ils custs d'investiziun è decisiva l'ultima alienaziun che ha motivà la taglia.
 3 En cas d'ina alienaziun da bains immobigliars, per ils quals è vegnida concedida ina restituziun da taglia tenor l'artitgel
 
@@ -1335,7 +1398,7 @@ valur, cun la quala l'object da facultad vegn activà en l'interpresa.
 3 Indemnisaziuns per incunvegnientschas cumprovablas resultadas en la procedura d'expropriaziun u en cas da cessiun
 
 voluntara da bains immobigliars cun in dretg d'expropriaziun, na valan betg sco retgavs, vegnan dentant suttamess a la
-taglia tenor l'artitgel 29 alinea 1 litera d 132 , sch'els èn ina substituziun per entradas persas.
+taglia tenor l'artitgel 29 alinea 1 litera d 139 , sch'els èn ina substituziun per entradas persas.
 Art.
 
 48
@@ -1383,7 +1446,6 @@ suttamessa a la taglia sco entrada, na pon betg vegnir fatgas valair.
 
 persunas, per las qualas l'alienader na presta nagina cumpensaziun u nagina restituziun, vegnan deducidas dals custs
 d'investiziun.
-
 Art.
 
 50
@@ -1412,137 +1474,222 @@ VI. Taxaziun
 
 1 La taglia sin il gudogn tras la vendita da bains immobigliars importa:
 
-5%
+5
+
+%
 
 per ils emprims
 
-fr. 6 500.–,
+fr.
 
-6%
+6 500.–,
 
-per ils ulteriurs
+6
 
-fr. 6 500.–,
-
-7%
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
 
-8%
+6 500.–,
 
-per ils ulteriurs
+7
 
-fr. 6 500.–,
-
-9%
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
 
-10 %
+6 500.–,
 
-per ils ulteriurs
+8
 
-fr. 6 500.–,
-
-11 %
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
 
-12 %
+6 500.–,
 
-per ils ulteriurs
+9
 
-fr. 6 500.–,
-
-13 %
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
 
-14 %
+6 500.–,
 
-per ils ulteriurs
+10
 
-fr. 6 500.–,
-
-15 %
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
 
-16 %
+6 500.–,
 
-per ils ulteriurs
+11
 
-fr. 6 500.–,
-
-17 %
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
 
-18 %
+6 500.–,
 
-per ils ulteriurs
+12
 
-fr. 6 500.–,
-
-19 %
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
 
-20 %
+6 500.–,
 
-per ils ulteriurs
+13
 
-fr. 6 500.–,
-
-21 %
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
 
-22 %
+6 500.–,
 
-per ils ulteriurs
+14
 
-fr. 6 500.–,
-
-23 %
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
 
-24 %
+6 500.–,
 
-per ils ulteriurs
+15
 
-fr. 6 500.–,
-
-25 %
+%
 
 per ils ulteriurs
 
-fr. 6 500.–,
+fr.
+
+6 500.–,
+
+16
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
+
+17
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
+
+18
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
+
+19
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
+
+20
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
+
+21
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
+
+22
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
+
+23
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
+
+24
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
+
+25
+
+%
+
+per ils ulteriurs
+
+fr.
+
+6 500.–,
 
 e cuntanscha tar 136 500 francs la tariffa maximala da 15 %.
 2 Sch'i vegnan realisads plirs gudogns il medem onn chalendar u sche quests ston vegnir attribuids a la medema
 
 operaziun, è decisiv lur total per la tariffa da taglia. Per gudogns gia calculads per la taglia sto vegnir pretendida
-posteriurmain la taglia debitada a norma dal gudogn total.
+posteriuramain la taglia debitada a norma dal gudogn total.
+
 3 Ils gudogns totals sut 3 000 francs per onn èn libers da taglia.
 
 Art.
@@ -1551,7 +1698,7 @@ Art.
 
 2. reducziun ed augment da taglia
 
-1 133 Sch'il bain immobigliar è sta durant pli che diesch onns en proprietad da l'alienader, vegn reducì l'import da taglia
+1 140 Sch'il bain immobigliar è sta durant pli che diesch onns en proprietad da l'alienader, vegn reducì l'import da taglia
 
 per mintga ulteriur onn cumplain per 1.5 pertschient, maximalmain dentant per 51 pertschient.
 2 Sch'il bain immobigliar è sta pli pauc che dus onns en proprietad da l'alienader, vegn augmentà l'import da taglia per
@@ -1561,7 +1708,9 @@ mintga mais, per il qual la durada da proprietad è stada pli curta, per dus per
 
 basar, per calcular la durada da proprietad, sin l'ultima alienaziun che ha motivà la taglia. A quest transferiment da
 proprietad vegn dà il medem status giuridic sco al transferiment da facultad da fatschenta en la facultad privata.
-4 ... 134
+4
+
+.... 141
 
 4.
 
@@ -1574,10 +1723,12 @@ Art.
 I. Object da la taglia
 
 1 A la taglia sin la facultad è suttamessa la facultad netta.
-2 Facultad d'usufruct vegn messa a quint a l'usufructuari. 135
-3 136 Tar parts a fonds d'investiziun en il senn da l'artitgel 74 alinea 2 è suttamessa a la taglia la differenza da la valur
+2 Facultad d'usufruct vegn messa a quint a l'usufructuari. 142
+3
 
-tranter las activas totalas dal fond d'investiziun e ses possess direct da terren.
+143 Tar parts or d'investiziuns collectivas da chapital cun possess funsil direct po vegnir suttamessa a la taglia la
+
+differenza da la valur tranter las activas totalas da las investiziuns da chapital collectivas e lur possess funsil direct.
 Art.
 
 55
@@ -1602,17 +1753,17 @@ productivitad.
 2 Chasas d'abitar e da fatschenta ston vegnir valitadas per la media da la valur commerziala e da la dubla valur da
 
 rendita dals ultims trais onns.
-3 ... 137
+3 ... 144
+
+145 Edifizis d'impurtanza istorica e da la tgira da monuments, dals quals il mantegniment pretenda tscherts sacrifizis
+dals proprietaris, vegnan suttamess a la taglia principalmain per la valur da rendita.
 4
 
-138 Edifizis d'impurtanza istorica e da la tgira da monuments, dals quals il mantegniment pretenda tscherts sacrifizis
-
-dals proprietaris, vegnan suttamess a la taglia principalmain per la valur da rendita.
 Art.
 
 57
 
-b. bains immobigliars agiculs
+b. bains immobigliars agriculs
 
 1 Bains immobigliars utilisads da durada pli lunga cun intents agriculs u forestals vegnan suttamess a la taglia per la
 
@@ -1632,10 +1783,12 @@ Art.
 1 Ils bains movibels ed ils credits ch'appartegnan a la facultad da fatschenta vegnan suttamess a la taglia per la valur
 
 decisiva per la taglia sin las entradas.
-2 ... 139
+2 ...
 3
 
-140 Rauba da chasa ed objects persunals da diever èn libers da taglia.
+146
+
+147 Rauba da chasa ed objects persunals da diever èn libers da taglia.
 
 Art.
 1
@@ -1644,12 +1797,12 @@ Art.
 
 4. vaglias e participaziuns
 
-141 Sco valur fiscala per vaglias vendidas regularmain vala la valur da bursa dal di da referenza decisiv per la taglia sin
+148 Sco valur fiscala per vaglias vendidas regularmain vala la valur da bursa dal di da referenza decisiv per la taglia sin
 
 la facultad.
 2
 
-142 Per aczias, participaziuns d'associaziun ed auters dretgs da participaziun betg vendids regularmain sto la valur
+149 Per aczias, participaziuns d'associaziun ed auters dretgs da participaziun betg vendids regularmain sto la valur
 
 commerziala vegnir eruida tenor la valur interna.
 3 Ils dretgs parzials da corporaziuns èn libers da taglia.
@@ -1702,27 +1855,27 @@ a)
 per conjugals che vivan en ina lètg nunseparada
 totalmain
 
-fr. 40000.–,
-
 b)
 
-per mintga uffant che na vegn betg suttamess
-independentamain a la taglia
+fr. 40 000.–,
 
-fr. 15000.–, 143
+per mintga uffant che na vegn betg
+suttamess independentamain a la taglia
 
 c)
 
 per tut ils auters pajataglias
 
-fr. 30000.–.
+fr. 15 000, 150
+
+fr. 30 000.–.
 
 2 Per pajataglias ch'èn retschaviders da rentas d'invaliditad cumplainas u da rentas AVS s'augmenta l'import liber da
 
 taglia per la mesadad.
 3
 
-144 Ils imports libers da taglia vegnan fixads tenor las relaziuns a la fin da la perioda fiscala u da l'obligaziun da pajar
+151 Ils imports libers da taglia vegnan fixads tenor las relaziuns a la fin da la perioda fiscala u da l'obligaziun da pajar
 
 taglia.
 4 En cas d'ina obligaziun parziala da pajar taglia vegnan ils imports libers da taglia concedids proporziunalmain.
@@ -1743,7 +1896,7 @@ per ils emprims
 
 fr.
 
-50000.–,
+50 000.–,
 
 1,2 ‰
 
@@ -1751,7 +1904,7 @@ per ils ulteriurs
 
 fr.
 
-30000.–,
+30 000.–,
 
 1,5 ‰
 
@@ -1759,7 +1912,7 @@ per ils ulteriurs
 
 fr.
 
-30000.–,
+30 000.–,
 
 1,6 ‰
 
@@ -1767,7 +1920,7 @@ per ils ulteriurs
 
 fr.
 
-40000.–,
+40 000.–,
 
 1,7 ‰
 
@@ -1775,43 +1928,48 @@ per ils ulteriurs
 
 fr.
 
-50000.–,
+50 000.–,
 
 1,95 ‰
 
 per ils ulteriurs
 
-fr. 100000.–,
+fr.
+
+100 000.–,
 
 2,25 ‰
 
 per ils ulteriurs
 
-fr. 200000.–,
+fr.
+
+200 000.–,
 
 2,65 ‰
 
 per ils ulteriurs
 
-fr. 500000.–,
+fr.
+
+500 000.–,
 
 2,25 ‰
 
-per tut las entradas imponiblas, sche quellas
-surpassan
+per tut las entradas imponiblas, sche quellas surpassan
 
-fr. 1000000.–
+fr.
+
+1 000 000.–
 
 2 Pajataglias cun obligaziun illimitada da pajar taglia, dals quals la taglia sin la facultad e sin la rendita da facultad
 
 surpassa 50 pertschient da la rendita da la facultad, pon dumandar ina reducziun correspundenta da la taglia sin la
-facultad per quest import. En mintga cas però ston els pajar ina taglia sin la facultad da 5 da la facultad suttamessa a la
-taglia. La perdita da taglias va a quint da la communitad participada en proporziun cun ses retgav da taglia brut.
-3
-
-145 Participaziuns en il senn da l'artitgel 39 alinea 4 vegnan suttamessas a la taglia per la mesa tariffa da la facultad
-
+facultad per quest import. En mintga cas però ston els pajar ina taglia sin la facultad da 5 ‰ da la facultad suttamessa a
+la taglia. La perdita da taglias va a quint da la communitad participada en proporziun cun ses retgav da taglia brut.
+152 Participaziuns en il senn da l'artitgel 39 alinea 4 vegnan suttamessas a la taglia per la mesa tariffa da la facultad
 totala imputabla.
+3
 
 5.
 
@@ -1821,13 +1979,13 @@ Art.
 
 6.
 
-65 146
+65 153
 
 VALITAZIUN TEMPORALA
 
 Art.
 
-66 147
+66 154)
 
 I. Perioda fiscala
 
@@ -1839,11 +1997,11 @@ entradas realisadas en questa perioda. La tariffa da taglia vegn fixada qua per 
 calculada sin 12 mais; las entradas irregularas na vegnan betg convertidas per fixar la tariffa.
 4 Sche l'obligaziun da pajar taglia exista mo durant ina part da la perioda fiscala, vegnan concedidas las deducziuns
 
-socialas e las deducziuns limitadas e fixadas tenor l'import per ils custs regulars mo proproziunalmain; per fixar la tariffa
+socialas e las deducziuns limitadas e fixadas tenor l'import per ils custs regulars mo proporziunalmain; per fixar la tariffa
 da taglia vegnan ellas quintadas cumplainamain.
 Art.
 
-67 148
+67 155
 
 II. Valitaziun da las entradas
 
@@ -1858,7 +2016,7 @@ smessa. Sch'ins cumenza l'activitad da gudogn independenta suenter ils 30 da zer
 bilantscha.
 Art.
 
-68 149
+68 156)
 
 III. Valitaziun da la facultad
 
@@ -1870,18 +2028,19 @@ taglia. Tar midadas da la sterzada interchantunala u internaziunala da taglia re
 tenor l'agen chapital a la fin da l'onn da gestiun terminà en la perioda fiscala.
 3
 
-150 Sche l'obligaziun da pajar taglia exista mo durant ina part da la perioda fiscala, vegn incassada la taglia che
+157 Sche l'obligaziun da pajar taglia exista mo durant ina part da la perioda fiscala, vegn incassada la taglia che
 
 correspunda a questa perioda. L'artitgel 70 alinea 2 resta resalvà.
 4 Sch'il pajataglia erta facultad durant la perioda fiscala, vala l'alinea 3 confurm al senn.
 
 Art.
 
-69 151
+69 158)
 
 IV. Valitaziun tar conjugals
 
 1 En cas da maridaglia vegnan ils conjugals suttamess communablamain a la taglia per l'entira perioda fiscala.
+
 2 En cas da divorzi e da separaziun giuridica u effectiva vegn mintga conjugal suttamess separadamain a la taglia per
 
 l'entira perioda fiscala.
@@ -1891,7 +2050,7 @@ vala sco finiziun da l'obligaziun da pajar taglia da domadus conjugals e sco cum
 dal conjugal survivent.
 Art.
 
-70 152
+70 159
 
 V. Midada da l'obligaziun da pajar taglia
 
@@ -1908,18 +2067,18 @@ repartidas l'entrada e la facultad tranter ils chantuns participads applitgond a
 davart il scumond d'ina imposiziun dubla da taglia interchantunala.
 Art.
 
-71 153
+71 160)
 
 VI. Disposiziuns executivas
 
 La regenza regla ils detagls da la valitaziun temporala.
 Art.
 
-72 154
+72 161)
 
 Art.
 
-73 155
+73 162)
 
 II.
 
@@ -1930,32 +2089,35 @@ Las taglias da las persunas giuridicas
 OBLIGAZIUN DA PAJAR TAGLIA
 
 Art.
-1
 
-74 156
+74 163
 
 I. Obligaziun illimitada da pajar taglia
 
-157 Societads da chapital, associaziuns, uniuns, fundaziuns e las ulteriuras persunas giuridicas 158 èn obligadas da
-
+164 Societads da chapital, associaziuns, uniuns, fundaziuns e las ulteriuras persunas giuridicas165 èn obligadas da
 pajar taglia, sche lur sedia u lur administraziun effectiva sa chatta en il chantun.
-1bis 159 Sch'ina persuna giuridica transferescha durant ina perioda fiscala sia sedia u l'administraziun effectiva d'in
+1
 
-chantun ad in auter chantun, è ella obligada da pajar taglia als chantuns participads per l'entira perioda fiscala.
-Veranlagungsbehörde im Sinne von Artikel 165 ist diejenige des Kantons des Sitzes oder der tatsächlichen Verwaltung
-am Ende der Steuerperiode.
-2 Il medem status giuridic sco las ulteriuras persunas giuridicas han ils fonds d'investiziun cun possess funsil direct en il
+1bis 166 Sch'ina persuna giuridica transferescha durant ina perioda fiscala sia sedia u l'administraziun effectiva d'in
 
-senn da l'artitgel 36 alinea 2 litera a da la lescha federala davart ils fonds d'investiziun dals 18 da mars 1994.
+chantun ad in auter chantun, è ella obligada da pajar taglia als chantuns participads per l'entira perioda fiscala. Autoritad
+da taxaziun en il senn da l'artitgel 165 è quella dal chantun da la sedia u da l'administraziun effectiva la fin da la perioda
+fiscala.
+2
+
+167 Il medem status giuridic sco las ulteriuras persunas giuridicas han las investiziuns collectivas da chapital cun
+
+possess funsil direct tenor l'artitgel 58 LICol 168 . Las societads d'investiziun a chapital fix tenor l'artitgel 110 LICol vegnan
+suttamessas a la taglia sco las societads da chapital.
 3 Las persunas giuridicas estras sco er las societads commerzialas estras e las collectivitads da persunas estras
 
 obligadas da pajar taglia tenor l'artitgel 11 alinea 4 han il medem status giuridic sco las persunas giuridicas indigenas, a
 las qualas ellas sumeglian il pli fitg giuridicamain u effectivamain.
-4 160 In'obligaziun da pajar taglia sin fundament da l'appartegnientscha economica en il senn da l'artitgel 75 alinea 1 ad in
+4 169 In'obligaziun da pajar taglia sin fundament da l'appartegnientscha economica en il senn da l'artitgel 75 alinea 1 ad in
 
 auter chantun che quel da la sedia u da l'administraziun effectiva vala per l'entira perioda fiscala, er sch'ella vegn
 fundada, midada u annullada durant la perioda fiscala.
-5 161 Il gudogn ed il chapital vegnan repartids tranter ils chantuns participads applitgond analogamain ils princips dal
+5 170 Il gudogn ed il chapital vegnan repartids tranter ils chantuns participads applitgond analogamain ils princips dal
 
 dretg federal davart il scumond d'ina imposiziun dubla da taglia interchantunala.
 Art.
@@ -1975,18 +2137,19 @@ b)
 
 mantegnan lieus da manaschi en il chantun,
 
+171 han proprietad, dretgs reals limitads u dretgs da giudida persunals ch'èn economicamain eguals a quels 172 vi
+
 c)
 
-162 han proprietad, dretgs reals limitads u dretgs da giudida persunals ch'èn economicamain eguals a quels 163 vi
-
 da bains immobigliars en il chantun,
+… 173
+
 d)
+
+174 Las persunas giuridicas cun sedia ed administraziun effectiva a l'exteriur èn ultra da quai obligadas da pajar taglia,
+sch'ellas
 2
 
-... 164
-165 Las persunas giuridicas cun sedia ed administraziun effectiva a l'exteriur èn ultra da quai obligadas da pajar taglia,
-
-sch'ellas
 a)
 
 èn credituras u usufructuarias da credits che vegnan garantids tras bains immobigliars situads en il chantun,
@@ -2032,7 +2195,7 @@ a)
 ils participants da societads commerzialas estras u d'autras collectivitads da persunas estras senza persunalitad
 giuridica,
 
-b) 166
+b) 175
 
 l'administraziun d'in fond d'investiziun cun possess funsil direct.
 
@@ -2063,16 +2226,21 @@ d)
 
 ils bains-pravenda ed ils bains ecclesiastics da las duas baselgias chantunalas e da lur cumins-baselgia,
 
-e) 167
+e) 176
 f)
+
+autras persunas giuridicas che persequiteschan intents da cult en l'interess chantunal u naziunal, per il gudogn
+ed il chapital che servan exclusivamain, irrevocablamain e directamain a quests intents,
 
 las persunas giuridicas cun sedia en Svizra che persequiteschan intents publics u exclusivamain d'utilitad publica en
 l'interess chantunal u naziunal, per il gudogn ed il chapital che servan exclusivamain ed irrevocablamain a quests
 intents,
 
-g) 168
+g) 177
 
 h)
+
+i) 178
 
 las cassas svizras d'assicuranza sociala e da cumpensaziun, spezialmain las cassas d'assicuranza da
 dischoccupads, da malsauns, da vegliadetgna, d'invaliditad e da survivents, uschenavant ch'il dretg federal
@@ -2081,31 +2249,34 @@ prevesa quai,
 las instituziuns da prevenziun d'interpresas cun sedia u lieu da manaschi en Svizra e da las interpresas che las
 stattan datiers, uschenavant che lur entradas e lur valurs da facultad servan permanentamain ed exclusivamain a
 la prevenziun professiunala, cun excepziun da las plivalurs che resultan da l'alienaziun d'immobiglias,
+ils stadis esters per lur immobiglias destinadas exclusivamain per il diever direct da lur represchentanzas
 
-i) 169
+diplomaticas e consularas, cun resalva dal dretg reciproc,
+179 las investiziuns collectivas da chapital cun possess funsil direct, uschenavant che lur investurs èn exclusivamain
 
+j)
+
+cassas d'assicuranza sociala e cassas da cumpensaziun svizras tenor la litera g u instituziuns libras da taglias da
+la prevenziun professiunala tenor la litera h.
 2
 
-autras persunas giuridicas che persequiteschan intents da cult en l'interess chantunal u naziunal, per il gudogn
-ed il chapital che servan exclusivamain, irrevocablamain e directamain a quests intents,
+180 Las persunas giuridicas numnadas en l'alinea 1 literas e-h ed j èn dentant suttamessas a la taglia sin il gudogn tras
 
-ils stadis esters per lur immobiglias destinadas exclusivamain per il diever direct da lur represchentanzas
-diplomaticas e consularas, cun resalva dal dretg reciproc.
-
-170 Las persunas giuridicas numnadas en l'alinea 1 literas e-h èn dentant suttamessas a la taglia sin il gudogn tras la
-
-vendita da bains immobigliars tenor l'artitgel 41 ss., uschenavant ch'il dretg federal permetta quai.
+la vendita da bains immobigliars tenor ils artitgels 41 ss., uschenavant ch'il dretg federal permetta quai.
 
 2.
-Art.
 
 TAGLIA SIN IL GUDOGN
+
+Art.
+
 79
 
 I. Object da taglia
-1. calculaziun dal gudogn net en general
+1. calculaziun dal gudogn net
+en general
 
-1 L'object da la taglia sin il gudogn 171 è il gudogn net. Quel sa cumpona da
+1 L'object da la taglia sin il gudogn 181 è il gudogn net. Quel sa cumpona da
 
 a)
 
@@ -2116,7 +2287,7 @@ b)
 tut las parts dal resultat da fatschenta zavradas avant la calculaziun dal saldo dal quint da gudogn e perdita e che
 n'èn betg vegnidas duvradas per cuvrir las expensas motivadas da la fatschenta, sco spezialmain
 
-c) 172
+c) 182
 
 –
 
@@ -2155,18 +2326,18 @@ ils retgavs betg bunifitgads al quint da gudogn e perdita, inclusiv ils gudogns 
 revalitaziun; il medem status giuridic sco la liquidaziun han, areguard las reservas zuppadas, il transferiment a
 l'exteriur da la sedia u da l'administraziun d'in manaschi commerzial u d'in lieu da manaschi;
 
-... 173
+… 183
 
 d)
 
 2 Las prestaziuns a socis u a persunas che stattan datiers ston vegnir valitadas tenor la valur reala.
 3
 
-174 Las prestaziuns ch'interpresas maschadadas d'interess public furneschan principalmain a persunas che las stattan
+184 Las prestaziuns ch'interpresas maschadadas d'interess public furneschan principalmain a persunas che las stattan
 
 datiers ston vegnir valitadas tenor lur pretsch da martgà, lur custs da producziun plus in augment adequat u tenor lur
 pretsch da vendita final main ina marscha dal gudogn commensurada; il resultat da mintga interpresa sto vegnir rectifitgà
-correspundentamain. La regenza po relaschar las disposiziuns executivas 175 correspundentas.
+correspundentamain. La regenza po relaschar las disposiziuns executivas 185 correspundentas.
 Art.
 
 80
@@ -2175,9 +2346,9 @@ Art.
 
 Tar il gudogn suttamess a la taglia da las societads da chapital e da las associaziuns appartegnan er ils tschains da
 debits da quella part dal chapital ester che sto vegnir quintada sco agen chapital.
-81 176
-
 Art.
+
+81 186)
 
 3. expensas motivadas da la fatschenta
 
@@ -2185,7 +2356,7 @@ Tar las expensas motivadas da la fatschenta appartegnan spezialmain
 a)
 
 las taglias da la confederaziun, dals chantuns, da las vischnancas e dals circuls, cun excepziun da las taglias
-penalas e da las multas da taglia 177
+penalas e da las multas da taglia 187
 
 b)
 
@@ -2194,8 +2365,8 @@ las amortisaziuns cumprovadas per sminuziuns da la valur da la facultad da fatsc
 c)
 
 las retenziuns per obligaziuns anc indeterminadas pertutgant l'import u per autras ristgas da perdita che
-smanatschan immediat e ch'existan l'onn da gestiun,
 
+smanatschan immediat e ch'existan l'onn da gestiun,
 d)
 
 las reservas per custs futurs da perscrutaziun e da svilup en il rom da las disposiziuns executivas da la regenza,
@@ -2204,17 +2375,17 @@ e)
 
 las perditas sin la facultad da fatschenta, uschenavant ch'ellas èn vegnidas cudeschadas,
 
-f) 178
+f) 188
 
 las contribuziuns periodicas ed unicas prestadas en il rom da la lescha federala davart la prevenziun
-professiunala per vegliadetgna, survivents ed invaliditad (LPP) 179 ad instituziuns da prevenziun en favur da
+professiunala per vegliadetgna, survivents ed invaliditad (LPP) 189 ad instituziuns da prevenziun en favur da
 l'agen persunal, uschenavant che mintga utilisaziun cuntraria a l'intent è exclusa,
 
 g)
 
 las assegnaziuns voluntaras a persunas giuridicas cun sedia en Svizra, las qualas èn liberadas da l'obligaziun da
 pajar taglia en vista a lur intents publics u exclusivamain d'utilitad publica (artitgel 78 litera a – d e litera f), fin 10
-pertschient dal gudogn net suttamess a la taglia, 180
+pertschient dal gudogn net suttamess a la taglia, 190
 
 h)
 
@@ -2223,12 +2394,12 @@ er ils surplis da societads d'assicuranza destinads per la repartiziun als assic
 
 2
 
-181 Las rectificaziuns da la valur sco er las amortisaziuns sin ils custs da producziun da participaziuns d'almain 20
+191 Las rectificaziuns da la valur sco er las amortisaziuns sin ils custs da producziun da participaziuns d'almain 20
 
 pertschient vegnan agiuntadas al gudogn suttamess a la taglia, uschenavant ch'ellas n'èn betg pli motivadas.
 3
 
-182 Tar ils custs motivads da la fatschenta na tutgan betg pajaments da daners da corrupziun en il senn dal dretg penal
+192 Tar ils custs motivads da la fatschenta na tutgan betg pajaments da daners da corrupziun en il senn dal dretg penal
 
 svizzer ad uffizials svizzers u esters.
 Art.
@@ -2248,7 +2419,7 @@ l'augment da chapital or d'ierta, legat e donaziun.
 
 Art.
 
-83 183
+83 193
 
 5. restructuraziuns
 
@@ -2291,16 +2462,17 @@ d'ina associaziun, pon participaziuns directas u indirectas d'almain 20 pertschi
 tschep d'ina autra societad da chapital u associaziun, da manaschis u da parts d'in manaschi sco er d'objects da la
 facultad investida dal manaschi vegnir transferidas per las valurs ch'eran fin uss decisivas per la taglia sin il gudogn.
 Resalvà resta il transferiment ad ina societad affiliada tenor l'alinea 1 litera d.
-4 Sche – durant ils tschintg onns successivs ad in transferiment tenor l'alinea 3 – las valurs da facultad tranferidas
+4 Sche – durant ils tschintg onns successivs ad in transferiment tenor l'alinea 3 – las valurs da facultad transferidas
 
 vegnan alienadas u sche la direcziun unica vegn bandunada durant quest temp, vegnan las reservas zuppadas
 transferidas suttamessas supplementarmain a la taglia en la procedura tenor ils artitgels 145 ss. En quest cas po la
 persuna giuridica benefiziada far valair reservas zuppadas correspundentas ch'èn gia vegnidas suttamessas a la taglia
+
 sco gudogn. Las societads da chapital e las associaziuns svizras concentradas sut ina direcziun unica il mument da la
 violaziun dal termin da bloccada stattan solidarmain bunas per la taglia supplementara.
 5 Sche las reservas zuppadas vegnan transferidas ad ina interpresa libra da taglias u ad ina persuna giuridica
 
-suttamessa a la taglia tenor ils artitgels 89 – 89b, vegn fatg giu quint sur las reservas zuppadas. Excepidas da quai èn
+suttamessa a la taglia tenor ils artitgels 89 – 89b, vegn fatg giu quint sur las reservas zuppadas. Exceptadas da quai èn
 las reservas zuppadas sin las immobiglias sco er sin las participaziuns tenor l'artitgel 88a.
 6 Sche – cun surpigliar las activas e las passivas d'ina societad da chapital u d'ina associaziun – la societad da chapital u
 
@@ -2316,44 +2488,44 @@ Art.
 1 Sch'ins substituescha objects da la facultad investida necessaria per il manaschi cun objects da facultad eguals, pon
 
 las reservas zuppadas vegnir transferidas sin l'object da cumpensaziun.
-
 2
 
-184 Exclus è il transferiment da reservas zuppadas ordaifer la Svizra.
+194 Exclus è il transferiment da reservas zuppadas ordaifer la Svizra.
 
-3 Sche l'object da cumpensaziun na vegn betg acquistà il medem onn da gestiun, po vegnir furmada ina retenziun mo en
+3
 
-la dimensiun da las reservas zuppadas. Quella sto vegnir duvrada per regla aifer dus onns per amortisar l'object da
-cumpensaziun u schliada en favur dal quint da gudogn e perdita.
+195 Las investiziuns collectivas da chapital cun possess funsil direct èn suttamessas a la taglia sin il gudogn per il
+
+retgav dal possess funsil direct.
 4
 
-185 Sco necessaria per il manaschi vala mo facultad investida che serva directamain al manaschi; exclusas èn
+196 Sco necessaria per il manaschi vala mo facultad investida che serva directamain al manaschi; exclusas èn
 
 spezialmain parts da facultad che servan a l'interpresa mo sco investiziun da la facultad u mo cun lur retgav.
 5
 
-186 Cun substituir participaziuns pon las reservas zuppadas vegnir transferidas sin ina nova participaziun, sche la
+197 Cun substituir participaziuns pon las reservas zuppadas vegnir transferidas sin ina nova participaziun, sche la
 
-participaziun alienada importa almain 20 pertschient dal chapital da basa u dal chapital da tschep da l'autra societad ed
-è stada sco tala almain durant in onn en possess da la societad da chapital u da l'associaziun.
+participaziun alienada importa almain 20 pertschient dal chapital da basa u dal chapital da tschep da l'autra societad
+ed è stada sco tala almain durant in onn en possess da la societad da chapital u da l'associaziun.
 Art.
 
-85
+7. 198 prescripziuns spezialas per uniuns, per fundaziuns e per investiziuns collectivas da chapital
 
-7. prescripziuns spezialas per uniuns, fundaziuns e fonds d'investiziun
+85
 
 1 Las contribuziuns statutaras dals commembers a las uniuns ed ils apports en la facultad da las fundaziuns na vegnan
 
 betg quintads tar il gudogn suttamess a la taglia.
-187 Dals retgavs suttamess a la taglia da las uniuns pon vegnir deducidas cumplainamain las expensas necessarias
+199 Dals retgavs suttamess a la taglia da las uniuns pon vegnir deducidas cumplainamain las expensas necessarias
 per als cuntanscher, autras expensas mo per l'import ch'ellas surpassan las contribuziuns da commembers.
 2
 
-3 188 Ils fonds d'investiziun èn suttamess a la taglia sin il gudogn per il retgav da possess funsil direct.
+3 200 Ils fonds d'investiziun èn suttamess a la taglia sin il gudogn per il retgav da possess funsil direct.
 
 Art.
 
-86 189
+86 201)
 
 8. deducziun da las perditas
 
@@ -2367,7 +2539,7 @@ da chapital en il senn da l'artitgel 82 litera a, pon er vegnir scuntradas perdi
 precedentas e che n'han betg anc pudì vegnir scuntradas cun gudogns.
 3
 
-190 Ils alineas 1 e 2 valan er en il cas d'in transferiment da la sedia u da l'administraziun effectiva entaifer la Svizra.
+202 Ils alineas 1 e 2 valan er en il cas d'in transferiment da la sedia u da l'administraziun effectiva entaifer la Svizra.
 
 Art.
 1
@@ -2377,103 +2549,152 @@ Art.
 II. Calculaziun da la taglia
 1. en general
 
-191 La taglia sin il gudogn importa
+203 La taglia sin il gudogn importa
 
-3,50 %
+3,50
+
+%
 
 per ils emprims
 
 fr.
 
-10000.–,
+10 000.–,
 
-6,00 %
+6,00
 
-per ils ulteriurs
-
-fr.
-
-10000.–,
-
-7,50 %
+%
 
 per ils ulteriurs
 
 fr.
 
-50000.–,
+10 000.–,
 
-9,00 %
+7,50
 
-per ils ulteriurs
-
-fr. 100000.–,
-
-10,50 %
+%
 
 per ils ulteriurs
 
-fr. 100000.–,
+fr.
 
-12,50 %
+50 000.–,
 
-per ils ulteriurs
+9,00
 
-fr. 100000.–,
-
-13,50 %
+%
 
 per ils ulteriurs
 
-fr. 100000.–,
+fr.
 
-15,00 %
+100 000.–,
 
-per ils ulteriurs
+10,50
 
-fr. 100000.–,
-
-16,50 %
+%
 
 per ils ulteriurs
 
-fr. 100000.–,
+fr.
 
-17,00 %
+100 000.–,
 
-per ils ulteriurs
+12,50
 
-fr. 100000.–,
-
-17,50 %
+%
 
 per ils ulteriurs
 
-fr. 100000.–,
+fr.
 
-18,00 %
+100 000.–,
 
-per ils ulteriurs
+13,50
 
-fr. 110000.–,
-
-20,00 %
+%
 
 per ils ulteriurs
 
-fr. 220000.–,
+fr.
 
-15,00 %
+100 000.–,
 
-per tut il gudogn suttamess a la taglia, sche
-quel surpassa
+15,00
 
-fr. 1200000.–
+%
 
-2 Uniuns, fundaziuns e las ulteriuras persunas giuridicas 192 na pajan betg ina taglia sin il gudogn, sch'il gudogn net
+per ils ulteriurs
+
+fr.
+
+100 000.–,
+
+16,50
+
+%
+
+per ils ulteriurs
+
+fr.
+
+100 000.–,
+
+17,00
+
+%
+
+per ils ulteriurs
+
+fr.
+
+100 000.–,
+
+17,50
+
+%
+
+per ils ulteriurs
+
+fr.
+
+100 000.–,
+
+18,00
+
+%
+
+per ils ulteriurs
+
+fr.
+
+110 000.–,
+
+20,00
+
+%
+
+per ils ulteriurs
+
+fr.
+
+220 000.–,
+
+15,00
+
+%
+
+per tut il gudogn suttamess a la taglia, sche quel surpassa
+
+fr.
+
+1 200 000.–
+
+2 Uniuns, fundaziuns e las ulteriuras persunas giuridicas 204 na pajan betg ina taglia sin il gudogn, sch'il gudogn net
 
 suttamess a la taglia importa damain che 20 000 francs.
-88 193 2. societads cun participaziuns
+88 205 2. societads cun participaziuns
 a. princip
 
 Art.
@@ -2483,45 +2704,46 @@ Art.
 d'autras societads u associaziuns, u da las qualas la participaziun ad in tal chapital ha ina valur commerziala d'almain
 dus milliuns francs, sa reducescha la taglia sin il gudogn en proporziun dal retgav net da questas participaziuns cun
 l'entir gudogn net.
-194 Il retgav net correspunda al retgav da questas participaziuns main ils custs da finanziaziun ed ina contribuziun da 5
+206 Il retgav net correspunda al retgav da questas participaziuns main ils custs da finanziaziun ed ina contribuziun da 5
+
+2
+
 pertschient per cuvrir ils custs d'administraziun; la cumprova dals custs d'administraziun effectivs resta resalvada. Sco
 custs da finanziaziun valan tschains da debits sco er ulteriuras expensas che han il medem status economic sco ils
 tschains da debits.
-2
-
 3 Betg sco retgavs da participaziun valan spezialmain
 
 a)
 
-... 195
+... 207
 
 b)
 
 retgavs che represchentan expensas motivadas da la fatschenta tar la societad u associaziun che las presta,
 
-c) 196
+c) 208
 d)
 
 gudogns da revalitaziun,
 
-... 197
+... 209
 
 4 Il retgav d'ina participaziun na vegn betg resguardà per calcular la reducziun, e quai per quel import, ch'i vegn fatg
 
 in'amortisaziun sin la medema participaziun a quint dal gudogn net suttamess a la taglia; in'amortisaziun che stat en
 connex cun il pajament dal gudogn.
-88a 198
-
 Art.
+
+88a 210
 
 b. gudogns da chapital sin participaziuns
 
-1 Tar il retgav da pariticipaziuns appartegnan er ils gudogns da chapital:
+1 Tar il retgav da participaziuns appartegnan er ils gudogns da chapital:
 
 a)
 
-sche la participaziun alienada importa almain 20 pertschient dal chapital da basa u da tschep da l'autra societad ed
-è stada sco tala almain durant in onn en possess da la societad da chapital u da l'associaziun e
+sche la participaziun alienada importa almain 20 pertschient dal chapital da basa u da tschep da l'autra societad
+ed è stada sco tala almain durant in onn en possess da la societad da chapital u da l'associaziun e
 
 b)
 
@@ -2534,33 +2756,33 @@ consequenza ina sminuziun da la reducziun tenor l'artitgel 88 alinea 4.
 
 gudogn, vegni sa basà sin ils custs da producziun originars.
 Art.
+1
 
 89
 
 3. societads da holding
 
-199 Las persunas giuridicas, da las qualas l'intent principal è l'administraziun permanenta da participaziuns e che n'han
+211 Las persunas giuridicas, da las qualas l'intent principal è l'administraziun permanenta da participaziuns e che n'han
+
 nagina activitad commerziala en Svizra, na pajan betg la taglia sin il gudogn, sche las participaziuns u ils retgavs da
 questas importan a lunga vista almain dus terzs da las activas totalas u dals retgavs totals.
-1
-
-2 200 La taglia sin il gudogn en atgna progressiun 201 vegn dentant incassada:
+2 212 La taglia sin il gudogn en atgna progressiun 213 vegn dentant incassada:
 
 a)
 
 sin ils retgavs da proprietad funsila svizra, resguardond las deducziuns che correspundan ad ina grevezza
-ipotecara usitada;
 
+ipotecara usitada;
 b)
 
 sin ils retgavs, per ils quals vegn fatga valair ina distgargia da la taglia a la funtauna estra e per ils quals in contract
 internaziunal premetta la taxaziun ordinaria en Svizra.
 
-3 ... 202
+3 ... 214
+
+89a 215
 
 Art.
-
-89a 203
 
 4. societads da domicil
 
@@ -2568,7 +2790,7 @@ Art.
 
 betg la taglia sin il gudogn per retgavs da participaziuns en il senn da l'artitgel 88 sco er sin il gudogn da chapital e da
 revalitaziuns da talas participaziuns.
-2 Ellas pajan dentant la taglia sin il gudogn en atgna progressiun 204 :
+2 Ellas pajan dentant la taglia sin il gudogn en atgna progressiun 216 :
 
 a)
 
@@ -2577,7 +2799,7 @@ sin ils ulteriurs retgavs da la Svizra, inclusiv ils gudogns da chapital e da re
 b)
 
 sin ina part dals ulteriurs retgavs da l'exteriur, inclusiv ils gudogns da chapital e da revalitaziun, tenor l'impurtanza
-da l'acitivitad administrativa en Svizra.
+da l’activitad administrativa en Svizra.
 
 3 Da la reducziun tenor l'alinea 2 litera b èn exclus ils retgavs, per ils quals vegn fatga valair ina distgargia da la taglia a
 
@@ -2586,7 +2808,7 @@ la funtauna estra e per ils quals in contract internaziunal premetta la taxaziun
 
 ordavant da quests. Las perditas da participaziuns tenor l'alinea 1 pon vegnir quintadas mo cun ils retgavs da questas
 participaziuns.
-89b 205
+89b 217
 
 Art.
 
@@ -2632,71 +2854,101 @@ II. Calculaziun da la taglia
 
 1 La taglia sin il chapital da las societads da chapital ed associaziuns importa
 
-2,3 ‰
+2,3
+
+‰
 
 per ils emprims
 
-2,5 ‰
+fr.
+
+2,5
+
+‰
 
 per l'import restant.
 
-fr. 4 000 000.–,
+4 000 000.–,
 
 2 La taglia sin il chapital d'uniuns, fundaziuns e da las ulteriuras persunas giuridicas importa
 
-2,3 ‰
+2,3
+
+‰
 
 per ils emprims
 
-fr. 2 000 000.–,
+fr.
 
-2,5 ‰
+2 000 000.–,
 
-per ils ulteriurs
+2,5
 
-fr. 8 000 000.–,
-
-3,7 ‰
+‰
 
 per ils ulteriurs
 
-fr. 12 000 000.–,
+fr.
 
-4,5 ‰
+8 000 000.–,
 
-per ils ulteriurs
+3,7
 
-fr. 18 000 000.–,
-
-5,0 ‰
+‰
 
 per ils ulteriurs
 
-fr. 30 000 000.–,
+fr.
 
-5,7 ‰
+12 000 000.–,
+
+4,5
+
+‰
+
+per ils ulteriurs
+
+fr.
+
+18 000 000.–,
+
+5,0
+
+‰
+
+per ils ulteriurs
+
+fr.
+
+30 000 000.–,
+
+5,7
+
+‰
 
 per l'import restant.
 
 3 Da la facultad netta d'uniuns, fundaziuns e da las ulteriuras persunas giuridicas vegnan deducids 30 000 francs.
 
 Art.
+1
 
 92
 
 2. societads da domicil e da holding
 
-206 L'agen chapital suttamess a la taglia consista tar societads da holding e da domicil dal chapital da basa u da tschep
+218 L'agen chapital suttamess a la taglia consista tar societads da holding e da domicil dal chapital da basa u da tschep
+
 pajà, da las reservas avertas e da quella part da las reservas zuppadas che fiss vegnida furmada – en cas da la taxaziun
 dal gudogn – dal gudogn ch'è gia vegnì suttamess a la taglia. La taglia sin il chapital importa 0.05 promil, dentant almain
 300 francs.
-1
-
 2
 
-207 La taglia da cultus e la taglia supplementara na vegnan betg incassadas.
+219 La taglia da cultus e la taglia supplementara na vegnan betg incassadas.
 
-3 ... 208
+3 ...
+
+220
 
 4.
 
@@ -2704,15 +2956,15 @@ TAGLIA MINIMALA
 
 Art.
 
-93 209
+93 221)
 
 Art.
 
-94 210
+94 222)
 
 Art.
 
-95 211
+95 223)
 
 5.
 
@@ -2725,15 +2977,15 @@ Art.
 
 I. Perioda fiscala
 
-212 Las taglias sin il gudogn e sin il chapital vegnan fixadas ed incassadas per mintga perioda fiscala.
+224 Las taglias sin il gudogn e sin il chapital vegnan fixadas ed incassadas per mintga perioda fiscala.
 
 2 Sco perioda fiscala vala l'onn da gestiun.
-3
 
-213 En mintga onn chalendar, cun excepziun da l'onn da fundaziun, sto vegnir fatga ina bilantscha cun in quint da
-
+225 En mintga onn chalendar, cun excepziun da l'onn da fundaziun, sto vegnir fatga ina bilantscha cun in quint da
 gudogn e perdita. Ina bilantscha è ultra da quai necessaria, sch'i vegn transferì a l'exteriur la sedia, il manaschi
 commerzial u il lieu da manaschi sco er terminada la liquidaziun.
+3
+
 Art.
 
 97
@@ -2741,26 +2993,26 @@ Art.
 II. Calculaziun dal gudogn net e dal chapital
 
 1 La taglia sin il gudogn vegn calculada tenor il gudogn net cuntanschì en la perioda fiscala.
-2 214 La taglia sin il chapital vegn calculada tenor il stadi a la fin da l'onn da gestiun.
+2 226 La taglia sin il chapital vegn calculada tenor il stadi a la fin da l'onn da gestiun.
 3 Sch'in onn da gestiun cumpiglia dapli u damain che dudesch mais, vegn
 
 a)
 
 fixada la tariffa da taglia per la taglia sin il gudogn tenor il gudogn net calculà sin dudesch mais,
 
-b) 215
+b) 227
+4
 
 calculada la taglia sin il chapital per la durada effectiva da la perioda fiscala.
 
-216 Sch'ina persuna giuridica vegn schliada, u sch'ella transferescha sia sedia, sia administraziun, in manaschi
+228 Sch'ina persuna giuridica vegn schliada, u sch'ella transferescha sia sedia, sia administraziun, in manaschi
+
 commerzial u in lieu da manaschi a l'exteriur, vegnan las reservas zuppadas – ch'èn furmadas d'in gudogn che n'è betg
 vegnì suttamess a la taglia – taxadas ensemen cun il gudogn net da l'ultim onn da gestiun.
-4
-
 5 Sche las relaziuns decisivas per la zavrada interchantunala u internaziunala da taglia sa midan, sto vegnir fatga ina
 
 taxaziun intermediara il mument da la midada.
-III. Taxa speziala sin il chapital e sin la facultad 217
+III. Taxa speziala sin il chapital e sin la facultad 229
 Art.
 
 97a
@@ -2768,30 +3020,23 @@ Art.
 I. Obligaziun da pajar taglia
 
 A la taxa speziala èn suttamess
-a) 218
-b)
+a) 230 las persunas natiralas, las uniuns, las fundaziuns, las ulteriuras persunas giuridicas ed ils fonds
+
+d'investiziun,
+b) las societads da chapital e las associaziuns senza las societads da domicil e da holding ch'èn obligadas da
+pajar taglia tenor questa lescha.
 Art.
 
-las persunas natiralas, las uniuns, las fundaziuns, las ulteriuras persunas giuridicas ed ils fonds d'investiziun,
-
-las societads da chapital e las associaziuns senza las societads da domicil e da holding ch'èn obligadas da pajar
-taglia tenor questa lescha.
 97b
 
 II. Object da taglia
 
 1 La taxa speziala vegn incassada
 
-a)
-
-da las persunas ch'èn obligadas da pajar taglia tenor l'artitgel 97a lit. a, e quai sin la facultad suttamessa a la taglia
-tenor ils artitgels 54 ss.,
-
-b)
-
-da las persunas ch'èn obligadas da pajar taglia tenor l'artitgel 97a lit. b, e quai sin il chapital suttamess a la taglia
-tenor l'artitgel 90.
-
+a) da las persunas ch'èn obligadas da pajar taglia tenor l'artitgel 97a lit. a, e quai sin la facultad suttamessa a la
+taglia tenor ils artitgels 54 ss.,
+b) da las persunas ch'èn obligadas da pajar taglia tenor l'artitgel 97a lit. b, e quai sin il chapital suttamess a la
+taglia tenor l'artitgel 90.
 Art.
 
 97c
@@ -2802,127 +3047,284 @@ III. Tariffas da taglia
 
 0,1 ‰
 
-per fr. 1 500 000.–
+per
 
-fin fr. 1 999 999.–,
+fr.
+
+1 500 000.–
+
+fin
+
+fr.
+
+1 999 999.–,
 
 0,2 ‰
 
-per fr. 2 000 000.–
+per
 
-fin fr. 2 499 999.–,
+fr.
+
+2 000 000.–
+
+fin
+
+fr.
+
+2 499 999.–,
 
 0,3 ‰
 
-per fr. 2 500 000.–
+per
 
-fin fr. 2 999 999.–,
+fr.
+
+2 500 000.–
+
+fin
+
+fr.
+
+2 999 999.–,
 
 0,4 ‰
 
-per fr. 3 000 000.–
+per
 
-fin fr. 3 999 999.–,
+fr.
+
+3 000 000.–
+
+fin
+
+fr.
+
+3 999 999.–,
 
 0,5 ‰
 
-per fr. 4 000 000.–
+per
 
-fin fr. 4 999 999.–,
+fr.
+
+4 000 000.–
+
+fin
+
+fr.
+
+4 999 999.–,
 
 0,6 ‰
 
-per fr. 5 000 000.–
+per
 
-fin fr. 5 999 999.–,
+fr.
+
+5 000 000.–
+
+fin
+
+fr.
+
+5 999 999.–,
 
 0,7 ‰
 
-per fr. 6 000 000.–
+per
 
-fin fr. 7 999 999.–,
+fr.
+
+6 000 000.–
+
+fin
+
+fr.
+
+7 999 999.–,
 
 0,8 ‰
 
-per fr. 8 000 000.–
+per
 
-fin fr. 9 999 999.–,
+fr.
+
+8 000 000.–
+
+fin
+
+fr.
+
+9 999 999.–,
 
 0,9 ‰
 
-per fr. 10 000 000.–
+per
 
-fin fr. 14 999 999.–,
+fr.
+
+10 000 000.–
+
+fin
+
+fr.
+
+14 999 999.–,
 
 1,0 ‰
 
-per fr. 15 000 000.–
+per
 
-fin fr. 19 999 999.–,
+fr.
+
+15 000 000.–
+
+fin
+
+fr.
+
+19 999 999.–,
 
 1,1 ‰
 
-per fr. 20 000 000.–
+per
 
-fin fr. 24 999 999.–,
+fr.
+
+20 000 000.–
+
+fin
+
+fr.
+
+24 999 999.–,
 
 1,2 ‰
 
-per fr. 25 000 000.–
+per
 
-fin fr. 29 999 999.–,
+fr.
+
+25 000 000.–
+
+fin
+
+fr.
+
+29 999 999.–,
 
 1,3 ‰
 
-per fr. 30 000 000.–
+per
 
-fin fr. 34 999 999.–,
+fr.
+
+30 000 000.–
+
+fin
+
+fr.
+
+34 999 999.–,
 
 1,4 ‰
 
-per fr. 35 000 000.–
+per
 
-fin fr. 39 999 999.–,
+fr.
+
+35 000 000.–
+
+fin
+
+fr.
+
+39 999 999.–,
 
 1,5 ‰
 
-per fr. 40 000 000.–
+per
 
-fin fr. 44 999 999.–,
+fr.
+
+40 000 000.–
+
+fin
+
+fr.
+
+44 999 999.–,
 
 1,6 ‰
 
-per fr. 45 000 000.–
+per
 
-fin fr. 49 999 999.–,
+fr.
+
+45 000 000.–
+
+fin
+
+fr.
+
+49 999 999.–,
 
 1,7 ‰
 
-per fr. 50 000 000.–
+per
 
-fin fr. 54 999 999.–,
+fr.
+
+50 000 000.–
+
+fin
+
+fr.
+
+54 999 999.–,
 
 1,8 ‰
 
-per fr. 55 000 000.–
+per
 
-fin fr. 59 999 999.–,
+fr.
+
+55 000 000.–
+
+fin
+
+fr.
+
+59 999 999.–,
 
 1,9 ‰
 
-per fr. 60 000 000.–
+per
 
-fin fr. 64 999 999.–,
+fr.
+
+60 000 000.–
+
+fin
+
+fr.
+
+64 999 999.–,
 
 2,0 ‰
 
-per passa 65 000 000.– francs
+per
 
+passa
+
+65 000 000.–
+
+francs
+
+231 Participaziuns en il senn da l'artitgel 39 alinea 4 vegnan suttamessas a la taglia per la mesa tariffa da la facultad
+totala imputabla.
 2
 
-219 Participaziuns en il senn da l'artitgel 39 alinea 4 vegnan suttamessas a la taglia per la mesa tariffa da la facultad
-
-totala imputabla.
 Art.
 
 97d
@@ -2934,9 +3336,10 @@ IV. Taxaziun ed incassament
 speziala.
 2 La taxa speziala vegn taxada ed incassada a medem temp cun la taglia sin la facultad resp. sin il chapital.
 
-Taglia a la funtauna 220
-
 IV.
+
+Taglia a la funtauna 232 )
+
 Art.
 
 98
@@ -2947,7 +3350,7 @@ a. senza permissiun da domicil u cun domicil a l'exteriur
 
 1 A la taxaziun a la funtauna èn suttamess
 
-a) 221
+233 )a)
 
 ils lavurants esters senza permissiun da domicil da la polizia d'esters, ils quals han domicil fiscal u dimora
 fiscala en il chantun, per lur entradas d'ina activitad da gudogn dependenta sco er per mintga entrada
@@ -2964,7 +3367,7 @@ c)
 ils lavurants domiciliads a l'exteriur che retiran in salari u in'autra indemnisaziun per lur lavur en il traffic
 internaziunal sin l'aua, en l'aria u sin la via d'in patrun cun sedia u lieu da manaschi en il chantun.
 
-2 222 Ils conjugals che vivan en ina lètg giuridicamain ed effectivamain nunseparada vegnan taxads en la procedura
+2 234 Ils conjugals che vivan en ina lètg giuridicamain ed effectivamain nunseparada vegnan taxads en la procedura
 
 ordinaria, sch'in dals conjugals posseda il dretg da burgais svizzer u la permissiun da domicil.
 Art.
@@ -2973,21 +3376,21 @@ Art.
 
 b. calculaziun da la taglia
 
-1 223 La taglia vegn calculada da las entradas bruttas, calculadas a norma da la tariffa da taglia valaivla per la taglia sin il
+1 235 La taglia vegn calculada da las entradas bruttas, calculadas a norma da la tariffa da taglia valaivla per la taglia sin il
 
 gudogn da las persunas natiralas.
-2 Bunificaziuns en natiralias e bunamans vegnan valitads tenor las tariffas che valan per l'assicuranza federala per vegls
+2 Bunificaziuns en natiralias e bunamauns vegnan valitads tenor las tariffas che valan per l'assicuranza federala per
 
-e survivents.
-3 224 Per fixar las tariffas da taglia vegnan resguardadas pauschalas per las expensas professiunalas (artitgel 31), las
+vegls e survivents.
+3 236 Per fixar las tariffas da taglia vegnan resguardadas pauschalas per las expensas professiunalas (artitgel 31), las
 
 premias d'assicuranza (artitgel 36 litera d, e, f e h) sco er per las deducziuns per grevezzas famigliaras (artitgel 38 litera
 d ed f).
-4 225 La taglia per conjugals che vivan en ina lètg nunseparada e che han domadus in'activitad da gudogn vegn
+4 237 La taglia per conjugals che vivan en ina lètg nunseparada e che han domadus in'activitad da gudogn vegn
 
 calculada tenor ina tariffa per conjugals cun dubel gudogn che resguarda las pauschalas e deducziuns tenor l'alinea 3
 sco er la deducziun per l'activitad da gudogn da domadus conjugals (artitgel 10 alinea 2, 38 litera b e c).
-5 226 La taglia per pajataglias en il senn da l'artitgel 10 alinea 3 vegn calculada tenor ina tariffa per persunas che vivan en
+5 238 La taglia per pajataglias en il senn da l'artitgel 10 alinea 3 vegn calculada tenor ina tariffa per persunas che vivan en
 
 concubinat che resguarda confurm al senn las pauschalas e deducziuns tenor l'alinea 3 sco er la deducziun tenor
 l'artitgel 10 alinea 3.
@@ -2997,20 +3400,20 @@ Art.
 
 2. artists e sportists
 
-1 227 Ils artists professiunals che vivan a l'exteriur, sco ils musicists, ils acturs ed ils auters artists, sco er ils sportists ed
+1 239 Ils artists professiunals che vivan a l'exteriur, sco ils musicists, ils acturs ed ils auters artists, sco er ils sportists ed
 
 ils referents vegnan suttamess a la taglia a la funtauna per las entradas da lur activitad persunala exercitada en il
 chantun e per las ulteriuras indemnisaziuns cumbinadas cun quai.
-2 228 La deducziun a la funtauna vegn fatga er, sche l'indemnisaziun na pervegn betg a l'artist, al sportist u al referent
+2 240 La deducziun a la funtauna vegn fatga er, sche l'indemnisaziun na pervegn betg a l'artist, al sportist u al referent
 
 preschentant, mabain ad ina terza persuna.
 3 L'organisatur da la preschentaziun en il chantun stat solidarmain bun per la taglia.
-4 229 Las taglias dal chantun e da la vischnanca importan mintgamai 6 pertschient da las entradas suttamessas a la
+4 241 Las taglias dal chantun e da la vischnanca importan mintgamai 6 pertschient da las entradas suttamessas a la
 
 taglia.
-5 230 Sco entradas suttamessas a la taglia valan las entradas bruttas, inclusiv tut ils supplements e las retratgas
+5 242 Sco entradas suttamessas a la taglia valan las entradas bruttas, inclusiv tut ils supplements e las retratgas
 
-accessorias, suenter la deducziun dals custs da producziun.
+accessoricas, suenter la deducziun dals custs da producziun.
 Art.
 
 101
@@ -3026,11 +3429,12 @@ da sesida, las indemnisaziuns fixas e per sumegliantas bunificaziuns pajadas ad 
 manaschi u manaschis commerzials en il chantun vegnan suttamess a la taglia a la funtauna per las tantiemas, las
 indemnisaziuns da sesida, las indemnisaziuns fixas e per sumegliantas bunificaziuns pajadas ad els sin donn e cust da
 las interpresas.
-3 231 Las taglias dal chantun e da la vischnanca importan mintgamai 10 pertschient da las entradas bruttas.
+
+3 243 Las taglias dal chantun e da la vischnanca importan mintgamai 10 pertschient da las entradas bruttas.
+
+102 244)
 
 Art.
-
-102 232
 
 4. crediturs ipotecars
 
@@ -3039,13 +3443,13 @@ Art.
 immobigliars sin tals bains immobigliars, vegnan suttamess a la taglia a la funtauna per ils retgavs pajads ad els.
 2 Las taglias dal chantun e da la vischnanca importan mintgamai 6 pertschient da las entradas bruttas.
 
-Art.
+103 245)
 
-103 233
+Art.
 
 5. retschaviders da prestaziuns da prevenziun
 
-1 234 Ils retschaviders domiciliads a l'exteriur da pensiuns u d'autras bunificaziuns ch'els survegnan a basa d'ina anteriura
+1 246 Ils retschaviders domiciliads a l'exteriur da pensiuns u d'autras bunificaziuns ch'els survegnan a basa d'ina anteriura
 
 relaziun da lavur da dretg public d'in patrun u d'ina cassa da prevenziun cun sedia en il chantun, èn obligads da pajar
 taglia per quai.
@@ -3053,7 +3457,7 @@ taglia per quai.
 
 furmas renconuschidas da l'atgna prevenziun liada cun sedia u lieu da manaschi en il chantun, èn obligads da pajar
 taglia per quai.
-3 235 Las taglias dal chantun e da la vischnanca importan mintgamai 6 pertschient da las entradas bruttas.
+3 247 Las taglias dal chantun e da la vischnanca importan mintgamai 6 pertschient da las entradas bruttas.
 
 Art.
 
@@ -3067,9 +3471,9 @@ facturadas ed è persuenter obligà da
 a)
 
 retegnair, tar pajaments en daner blut, la taglia debitada e d'incassar, tar autras prestaziuns (spezialmain
-prestaziuns en natiralias e bunamans), la taglia debitada dal creditur,
+prestaziuns en natiralias e bunamauns), la taglia debitada dal creditur,
 
-b) 236
+b) 248
 c)
 
 far per il pajataglia ina glista u ina conferma davart la deducziun fiscala,
@@ -3078,7 +3482,7 @@ consegnar periodicamain las taglias retegnidas u incassadas a l'administraziun c
 sias directivas; da far giu quint cun ella e da la dar invista da tut ils documents per ch'ella possia controllar
 l'incassament da la taglia.
 
-2 237 La deducziun fiscala sto vegnir fatga er, sch'il pajataglia è obligà da pajar taglia èn in auter chantun.
+2 249 La deducziun fiscala sto vegnir fatga er, sch'il pajataglia è obligà da pajar taglia èn in auter chantun.
 3 Il debitur da la prestaziun suttamessa a la taglia stat bun per il pajament da la taglia a la funtauna.
 
 Art.
@@ -3092,12 +3496,12 @@ III. Resalva da la taxaziun ordinaria
 
 procedura ordinaria per lur entradas – che n'èn betg suttamessas a la deducziun fiscala a la funtauna – sco er per lur
 facultad. Per la tariffa da taglia vala l'artitgel 9 confurm al senn.
-2 ... 238
-3 ... 239
+2 ... 250
+3 ... 251
 
 Art.
 
-105a 240
+105a 252
 
 2. taxaziun ordinaria posteriura
 
@@ -3114,22 +3518,23 @@ bruttas taxadas a la funtauna e convertidas sin dudesch mais.
 entrada e facultad er, sche l'import fixà da la regenza vegn sutpassà.
 Art.
 
-105b 241 IV. Relaziuns interchantunalas
+105b 253 IV. Relaziuns interchantunalas
 1. pajataglias extrachantunals
 
 1 Sch'il pajataglia, per il qual il debitur da la prestaziun suttamessa a la taglia che ha domicil, sedia u lieu da manaschi en
 
 il chantun ha fatg la deducziun fiscala, n'è betg obligà da pajar taglia en il chantun, surdat l'autoritad da taglia chantunala
+
 las taglias consegnadas a l'autoritad da taglia cumpetenta dal chantun ch'è autorisà da far la taxaziun.
 2
 
-242 Sch'ina persuna natirala obligada da pajar taglia transferescha tenor l'artitgel 98 alinea 1 litera a ed alinea 2 sco er
+254 Sch'ina persuna natirala obligada da pajar taglia transferescha tenor l'artitgel 98 alinea 1 litera a ed alinea 2 sco er
 
 tenor ils artitgels 99 e 105a ses domicil u sia dimora entaifer la Svizra, ha il chantun da domicil u da dimora respectiv il
 dretg d'imponer taglia proporziunalmain a la durada da l'obligaziun da pajar taglia.
 Art.
 
-105c 243
+105c 255
 
 2. debiturs extrachantunals
 
@@ -3145,14 +3550,13 @@ questa lescha.
 vegnan pretendidas posteriuramain senza tschains dad el.
 Art.
 
-105d 244
+105d 256
 
 V. Parts da las vischnancas e dals cumins-baselgia
 
 1 Las parts da las vischnancas ch'èn cuntegnidas en la deducziun fiscala pervegnan a la vischnanca, en la quala en cas
 
 da scadenza:
-
 a)
 
 il lavurant ester ch'è obligà da pajar illimitadamain taglia en il chantun ha ses domicil fiscal u sia dimora fiscala;
@@ -3183,7 +3587,7 @@ norma da lur dumber d'abitants a la fin da l'onn precedent tenor la statistica f
 en proporziun da l'appartegnientscha ecclesiastica en la vischnanca respectiva.
 Art.
 
-105e 245
+105e 257
 
 VI. Ordinaziun executiva
 
@@ -3191,7 +3595,7 @@ La regenza relascha las prescripziuns necessarias per l'execuziun da las taglias
 V.
 Art.
 
-Taglia sin l'ierta 246
+Taglia sin l'ierta 258
 106
 
 I. Object da la taglia
@@ -3215,7 +3619,7 @@ il transferiment da facultad en consequenza da donaziun al mortori,
 
 e)
 
-... 247
+... 259
 
 f)
 
@@ -3233,6 +3637,7 @@ Art.
 II. Obligaziun da pajar taglia
 
 Obligà da pajar taglia è il retschavider da l'assegnaziun, sche
+
 a)
 
 il testader aveva domicil fiscal u dimora fiscala en il chantun il mument da sia mort,
@@ -3261,7 +3666,7 @@ manaschi u al stadi cun dretg d'imponer taglias per la taxaziun.
 
 2
 
-248 Il conjugal survivent è liberà da la taglia.
+260 Il conjugal survivent è liberà da la taglia.
 
 Art.
 
@@ -3273,11 +3678,10 @@ III. Mument da la taxaziun
 2 La renunzia a l'ierta vegn taxada il mument da l'assegnaziun a norma da la facultad totala dal testader.
 3
 
-249 L'ierta anticipada vegn taxada il mument da la donaziun a norma da la facultad totala dal testader. Sche la facultad
+261 L'ierta anticipada vegn taxada il mument da la donaziun a norma da la facultad totala dal testader. Sche la facultad
 
 totala na po betg vegnir eruida, succeda la taxaziun per la tariffa maximala.
-
-4 ... 250
+4 ... 262
 
 Art.
 
@@ -3302,14 +3706,14 @@ a. activas
 a)
 
 bains immobigliars surbajegiads da la facultad da fatschenta che servan directamain a manaschis da mastergn, da
-commerzi u d'industria inclusiv lur conturns e lur plazzas da deposit necessarias per il manaschi, 251
+commerzi u d'industria inclusiv lur conturns e lur plazzas da deposit necessarias per il manaschi, 263
 
 b)
 
-bains immobigliars che vegnan durvrads per ina durada pli lunga da l'agricultura u da la selvicultura. Il medem vala
+bains immobigliars che vegnan duvrads per ina durada pli lunga da l'agricultura u da la selvicultura. Il medem vala
 per ils edifizis d'economia necessaris e per l'abitaziun ch'appartegna al manaschi agricul.
 
-c) 252
+c) 264
 
 edifizis d'impurtanza istorica e da la tgira da monuments, dals quals il mantegniment pretenda tscherts sacrifizis
 dals proprietaris.
@@ -3383,63 +3787,91 @@ las parts d'ierta da descendents u da persunas basegnusas che na surpassan betg 
 
 b)
 
-... 253
+… 265
 
 c)
 
-las parts d'ierta che na surpassan betg 35 000 francs da persunas minorenas che, tras la mort dal testader, èn
+las parts d'ierta che na surpassan betg 35 000 francs da persunas minorennas che, tras la mort dal testader, èn
 daventadas orfnas da bab e da mamma e che na disponan betg d'autra facultad.
 
-2 254 La taglia sin l'ierta vegn calculada sin l'entira successiun, inclusivamain sin l'ierta anticipada. Ella importa
+2 266 La taglia sin l'ierta vegn calculada sin l'entira successiun, inclusivamain sin l'ierta anticipada. Ella importa
 
-1%
+1
+
+%
 
 per ils emprims
 
-fr. 80 000.–,
+fr.
 
-2%
+80 000.–,
 
-per ils ulteriurs
+2
 
-fr. 20 000.–,
-
-3%
+%
 
 per ils ulteriurs
 
-fr. 40 000.–,
+fr.
 
-4%
+20 000.–,
 
-per ils ulteriurs
+3
 
-fr. 60 000.–,
-
-5%
+%
 
 per ils ulteriurs
 
-fr. 80 000.–,
+fr.
 
-6%
+40 000.–,
+
+4
+
+%
 
 per ils ulteriurs
 
-fr. 120 000.–,
+fr.
 
-4%
+60 000.–,
+
+5
+
+%
+
+per ils ulteriurs
+
+fr.
+
+80 000.–,
+
+6
+
+%
+
+per ils ulteriurs
+
+fr.
+
+120 000.–,
+
+4
+
+%
 
 per ina successiun netta da passa
 
-fr. 400 000.–.
+fr.
+
+400 000.–.
 
 3 Sche mo ina part da l'ierta vegn suttamessa a la taglia en il chantun, sto la taglia vegnir pajada per quella tariffa che
 
 correspunda a l'entira successiun.
 4
 
-255 La taglia che pertutga il conjugal survivent na vegn betg incassada.
+267 La taglia che pertutga il conjugal survivent na vegn betg incassada.
 
 Art.
 
@@ -3457,7 +3889,7 @@ responsabladad dals retschaviders da facultad domiciliads en Svizra sin quella p
 VI.
 Art.
 
-Taglia sin donaziuns 256
+Taglia sin donaziuns 268)
 116
 
 I. Object da la taglia
@@ -3510,7 +3942,7 @@ e)
 las assegnaziuns a persunas giuridicas tenor l'artitgel 78 che han lur sedia en il chantun, sche la donaziun serva ad
 in intent che benefiziescha da facilitaziuns fiscalas e na po betg vegnir alienada dad el,
 
-f) 257 il transferiment d'edifizis en il senn da l'artitgel 56 alinea 4 e dals meds necessaris per lur mantegniment ad ina
+f) 269 il transferiment d'edifizis en il senn da l'artitgel 56 alinea 4 e dals meds necessaris per lur mantegniment ad ina
 fundaziun u ad in'uniun, sche quai serva a mantegnair ils objects.
 2 La regenza po extender la liberaziun er sin donataris extrachantunals, sche ed uschenavant ch'il chantun u stadi
 
@@ -3538,11 +3970,11 @@ manaschi u al stadi cun dretg d'imponer taglias per la taxaziun.
 
 2
 
-258 Il conjugal è liberà da la taglia.
+270 Il conjugal è liberà da la taglia.
 
 3
 
-259 Il dretg da taglia nascha il mument dal transferiment da la facultad.
+271 Il dretg da taglia nascha il mument dal transferiment da la facultad.
 
 Art.
 
@@ -3563,19 +3995,18 @@ IV. Calculaziun da la taglia
 
 1 Per la calculaziun da la taglia vegnan deducids
 
-a) 260
-
+a) 272
 b)
 
-d'ina donaziun als geniturs, als descendents sco er als
-uffants adoptivs, figliasters e confidads ed a lur
+d'ina donaziun als geniturs, als descendents sco er als uffants adoptivs, figliasters e confidads ed a lur
 descendents
-
-fr. 10000.–,
+fr. 10 000.–,
 
 da mintga autra donaziun
 
-fr. 5000.–.
+fr.
+
+5 000.–.
 
 2 Sch'il donatari survegn d'in donatur pliras assegnaziuns or dal medem motiv, po el far valair l'import liber da taglia mo
 
@@ -3599,7 +4030,7 @@ la responsabladad dals donataris domiciliads en Svizra sin quella part da la tag
 
 VII.
 
-Dretg da procedura 261
+Dretg da procedura 273)
 
 1.
 
@@ -3616,26 +4047,27 @@ I. Obligaziuns d'uffizi
 
 tegnair absolutamain secret quai ch'els vegnan a savair tar lur activitad uffiziala. Per cuntravenziuns èn els responsabels
 tenor las prescripziuns legalas.
-262 Las actas fiscalas n'èn betg accessiblas a terzas persunas. Ellas stattan a disposiziun per l'invista a las autoritads
+2
+
+274 Las actas fiscalas n'èn betg accessiblas a terzas persunas. Ellas stattan a disposiziun per l'invista a las autoritads
+
 giudizialas ed administrativas svizras, sch'il dretg federal u chantunal prevesa quai u sch'igl exista in interess public
 predominant. Las actas fiscalas dals conjugals taxads communablamain stattan a disposiziun per l'invista a domadus
 conjugals.
-2
-
 3 En enclegientscha cun il pajataglia pon vegnir dadas a terzas persunas, sin ina dumonda en scrit, infurmaziuns a basa
 
 dals registers da taglia.
 Art.
 
-122a 263
+122a 275)
 
 2. agid uffizial tranter las autoritads da taglia
 
-Las autoritads da taglia dattan gratuitamain las infurmazius necessarias a las autoritads da taglia da la confederaziun,
+Las autoritads da taglia dattan gratuitamain las infurmaziuns necessarias a las autoritads da taglia da la confederaziun,
 dals chantuns, dals circuls e da las vischnancas e las concedan, sin dumonda, invista da las actas uffizialas.
 Art.
 
-122b 264
+122b 276
 
 Elavuraziun da datas
 
@@ -3671,7 +4103,7 @@ Art.
 
 3. agid uffizial d'autras autoritads
 
-265 Las autoritads da la confederaziun e dal chantun sco er dals districts, dals circuls e da las vischnancas dattan, sin
+277 Las autoritads da la confederaziun e dal chantun sco er dals districts, dals circuls e da las vischnancas dattan, sin
 dumonda, gratuitamain tut las infurmaziuns necessarias a las autoritads incumbensadas cun l'execuziun da questa
 lescha, e quai independentamain d'ina eventuala obligaziun dal secret professiunal. Ellas pon infurmar sezzas questas
 autoritads, sch'ellas supponan ch'ina taxaziun saja incumpletta.
@@ -3679,7 +4111,7 @@ autoritads, sch'ellas supponan ch'ina taxaziun saja incumpletta.
 
 2
 
-266 Ils uffizis dal register funsil annunzian a l'administraziun da taglia mintga midada da maun aifer in mais. Sch'i na
+278 Ils uffizis dal register funsil annunzian a l'administraziun da taglia mintga midada da maun aifer in mais. Sch'i na
 
 constat betg cleramain, tge causal fiscal ch'è realisà, transmettan ellas a l'administraziun da taglia ultra da quai ina copia
 dal certificat dal titel giuridic.
@@ -3688,7 +4120,7 @@ dal certificat dal titel giuridic.
 cumpetenza.
 Art.
 
-123a 267
+123a 279)
 
 II. Posiziun dals conjugals tar las taglias sin las entradas e sin la facultad
 
@@ -3697,8 +4129,9 @@ II. Posiziun dals conjugals tar las taglias sin las entradas e sin la facultad
 dretgs e las obligaziuns da procedura che pertutgan, tenor questa lescha, il pajataglia.
 2 Els suttascrivan communablamain la decleraziun da taglia. Sche la decleraziun da taglia è suttascritta mo d'in dals dus
 
-conjugals, vegn concedì in termin per l'auter conjugal. 268 Sch'il termin scada senza esser vegnì duvrà, vegn supponida
+conjugals, vegn concedì in termin per l'auter conjugal. 280 Sch'il termin scada senza esser vegnì duvrà, vegn supponida
 la represchentanza contractuala tranter conjugals.
+
 3 Ils meds legals ed autras inoltraziuns valan sco inoltrads a temp, sch'in conjugal agescha aifer il termin.
 4 Tut las communicaziuns da las autoritads da taglia a pajataglias maridads che vivan en ina lètg giuridicamain ed
 
@@ -3707,7 +4140,7 @@ en ina lètg giuridicamain u effectivamain separada succedan separadamain a mint
 vegnida communitgada a las autoritads da taglia.
 Art.
 
-123b 269
+123b 281
 
 III. Represchentanza contractuala
 
@@ -3719,7 +4152,7 @@ questa lescha, uschenavant che sia cooperaziun persunala n'è betg necessaria.
 plainpudair en scrit.
 Art.
 
-123c 270
+123c 282
 
 IV. Represchentanza necessaria
 
@@ -3738,9 +4171,11 @@ V. Termins
 2 In termin fixà d'ina autoritad po vegnir prolungà, sch'i dat motivs suffizients e sche la dumonda da prolungaziun è
 
 vegnida inoltrada aifer il termin.
-3 Per calcular e per reconstituir ils termins valan confurm al senn las prescripziuns da la procedura civila 271 , cun
+3
 
-excepziun da las disposiziuns davart las vacanzas da dretgira.
+283 Per calcular, per observar e per reconstituir ils termins valan las prescripziuns da la lescha davart la giurisdicziun
+
+administrativa 284 .
 Art.
 1
 
@@ -3749,15 +4184,14 @@ Art.
 VI. Surannaziun
 1. surannaziun da la taxaziun
 
-272 Il dretg da taxar ina taglia, surannescha per las taglias periodicas tschintg onns suenter la scadenza da la perioda
+285 Il dretg da taxar ina taglia, surannescha per las taglias periodicas 5 onns suenter la scadenza da la perioda fiscala,
 
-fiscala, per las taglias nunperiodicas tschintg onns suenter la scadenza da l'onn, en il qual è succedì il fatg che ha
-motivà la taglia.
+per las taglias nun periodicas 5 onns suenter la scadenza da l'onn, en il qual è succedì il fatg che ha motivà la taglia.
 2 La surannaziun na cumenza betg u è suspendida
 
 a)
 
-durant ina procedura da protesta, da recurs, da reclamaziun u da reponderaziun,
+286 durant ina procedura da protesta, da recurs u da revisiun,
 
 b)
 
@@ -3769,36 +4203,36 @@ fin ch'il pajataglia n'ha betg in domicil fiscal en Svizra u fin ch'el ha ina di
 
 3
 
-273 La surannaziun entschaiva da nov cun mintga act uffizial che ha l'intent da constatar u far valair il credit fiscal e che
+287 La surannaziun entschaiva da nov cun mintga act uffizial che ha l'intent da constatar u far valair il credit fiscal e che
 
 vegn communitgà al pajataglia u al cunresponsabel.
 4
 
-274 Il dretg da far ina taxaziun è surannà en mintga cas diesch onns suenter la scadenza da la perioda fiscala.
+288 Il dretg da far ina taxaziun è surannà en mintga cas 10 onns suenter la scadenza da la perioda fiscala.
 
 Art.
 
 126
 
-2. surannaziun da l'incassament
+2. surannaziun da la prelevaziun da taglia
 
-1 Las taglias taxadas suranneschan tschintg onns suenter lur entrada en vigur.
+1 Las taglias taxadas suranneschan 5 onns suenter lur entrada en vigur.
 2
 
-275 L'impediment e la suspensiun da la surannaziun sa drizzan tenor l'artitgel 125 alinea 2.
+289 L'impediment e la suspensiun da la surannaziun sa drizzan tenor l'artitgel 125 alinea 2.
 
 3
 
-276 La surannaziun cumenza da nov cun:
+290 La surannaziun cumenza da nov cun:
 
 a)
 
-mintga act uffizial che ha l'intent da constatar u da far valair il credit fiscal e che vegn communitgà al pajataglia u al
-cunresponsabel,
+mintga act uffizial che ha l'intent da constatar u da far valair il credit fiscal vegn communitgà al pajataglia u al
+cunresponsabel;
 
 b)
 
-mintga renconuschientscha explicita dal credit fiscal tras il pajataglia u il cunresponsabel,
+mintga renconuschientscha explicita dal credit fiscal tras il pajataglia u tras il cunresponsabel;
 
 c)
 
@@ -3811,7 +4245,7 @@ funtauna u pervi d'in delict fiscal.
 
 4
 
-277 La surannaziun succeda en mintga cas diesch onns suenter la scadenza da l'onn, en il qual las taglias èn vegnidas
+291 La surannaziun succeda en mintga cas 10 onns suenter la scadenza da l'onn, en il qual las taglias èn vegnidas
 
 fixadas cun vigur legala.
 
@@ -3821,7 +4255,7 @@ PROCEDURA DA TAXAZIUN
 
 Art.
 
-126a 278
+126a 292)
 
 I. Dretgs da procedura dal pajataglia
 
@@ -3843,16 +4277,16 @@ Art.
 II. Obligaziuns da procedura
 1. decleraziun da taglia
 
-279 Ils pajataglias vegnan envidads, cun ina publicaziun uffiziala u cun la consegna dal formular respectiv, d'inoltrar la
+293 Ils pajataglias vegnan envidads, cun ina publicaziun uffiziala u cun la consegna dal formular respectiv, d'inoltrar la
 
-decleraziun da taglia. 280 Pajataglias che na survegnan nagin formular ston dumandar in tal tar l'autoritad communala da
+decleraziun da taglia. 294 Pajataglias che na survegnan nagin formular ston dumandar in tal tar l'autoritad communala da
 taglia. Ina decleraziun da taglia sto vegnir inoltrada er a la fin da l'obligaziun da pajar taglia.
 2 Il pajataglia sto emplenir or la decleraziun da taglia en moda confurma a la vardad e cumpletta, el sto la suttascriver en
 
-ina furma giuridicamain valaivla e l'inoltrar a temp ensemen cun ils documents dumandads. 281
+ina furma giuridicamain valaivla e l'inoltrar a temp ensemen cun ils documents dumandads. 295
 3
 
-282 Las persunas natiralas cun entradas d'activitad da gudogn independenta e las persunas giuridicas ston agiuntar a
+296 Las persunas natiralas cun entradas d'activitad da gudogn independenta e las persunas giuridicas ston agiuntar a
 
 la decleraziun da taglia ils quints annuals suttascrits (bilantscha, quint da gudogn e perdita ed agiuntas) da la perioda da
 taxaziun u – sche, tenor il dretg d'obligaziuns, ellas n'èn betg obligadas da far ina contabilitad da fatschenta – ina glista
@@ -3873,13 +4307,13 @@ per l'examinaziun, fixond in termin adequat.
 perits e pretender che tut las indicaziuns necessarias per ina taxaziun correcta la vegnian communitgadas.
 3
 
-283 Ils custs da las acziuns tenor l'alinea 2 pon vegnir adossads totalmain u parzialmain al pajataglia u a mintga
+297 Ils custs da las acziuns tenor l'alinea 2 pon vegnir adossads totalmain u parzialmain al pajataglia u a mintga
 
 persuna obligada da dar infurmaziuns, ch'als ha chaschunà tras ina violaziun culpaivla da las obligaziuns da procedura.
-284 Persunas natiralas cun entradas d'ina activitad da gudogn independenta e persunas giuridicas ston tegnair en salv
+298 Persunas natiralas cun entradas d'ina activitad da gudogn independenta e persunas giuridicas ston tegnair en salv
 durant 10 onns cudeschs da fatschenta, glistas tenor l'artitgel 127 alinea 3 ed auters mussaments ch'han in connex cun
 lur activitad. La moda e maniera da la gestiun, dal tegnair en salv e da l'ediziun sa drizza tenor las disposiziuns dal dretg
-d'obligaziuns dals 30 da mars 1911 285 (art. 957 ed art. 963 al. 2).
+d'obligaziuns dals 30 da mars 1911 299 (art. 957 ed art. 963 al. 2).
 4
 
 Art.
@@ -3900,7 +4334,7 @@ crediturs e debiturs davart l'existenza, la summa, ils tschains e las garanzias 
 
 c)
 
-assicuraders davart la valur da recumpra d'assicuranzas e davart las pestaziuns pajadas u debitadas tenor la
+assicuraders davart la valur da recumpra d'assicuranzas e davart las prestaziuns pajadas u debitadas tenor la
 relaziun d'assicuranza,
 
 d)
@@ -3929,7 +4363,7 @@ las persunas giuridicas davart las prestaziuns pajadas als commembers da l'admin
 
 b)
 
-las fundaziuns ultra da quai davart las prestaziuns furnidas a lur beneficiaris,
+las fundaziuns ultra da quai davart las prestaziuns furnidas a lur benefiziaris,
 
 c)
 
@@ -3939,17 +4373,22 @@ participants,
 
 d)
 
-286 las instituziuns da la prevenziun professiunala e da l'atgna prevenziun liada, davart las prestaziuns furnidas als
+300 las instituziuns da la prevenziun professiunala e da l'atgna prevenziun liada, davart las prestaziuns furnidas als
 
-assicurads u benefiziaris.
-Art.
+assicurads u benefiziaris,
+e) 301
+302 las investiziuns collectivas da chapital cun possess funsil direct davart las relaziuns ch'èn decisivas per la
 
-130a 287 III. Taxaziun en general
+f)
+
+taxaziun dal possess funsil direct e davart lur retgavs.
+130a 303 III. Taxaziun en general
 1. taxaziun ordinaria
+
+Art.
 
 L'autoritad da taxaziun examinescha la decleraziun da taglia, relascha cundiziuns, pretenda mussaments, fa las
 examinaziuns necessarias e constatescha las relaziuns giuridicas ed effectivas ch'èn decisivas per ina imposiziun da
-
 taglia cumpletta e correcta.
 Art.
 
@@ -3973,12 +4412,11 @@ c)
 ils resultats cumprovads divergeschan considerablamain da las cifras d'experientscha e sch'il pajataglia na sa
 inditgar nagins motivs suffizients per quest fatg.
 
+304 La taxaziun succeda resguardond tut ils fatgs enconuschents il mument da la valitaziun e sto vegnir motivada.
+Spezialmain pon vegnir resguardadas las cifras d'experientscha, il svilup da la facultad ed ils custs da vita dal pajataglia.
 2
 
-288 La taxaziun succeda resguardond tut ils fatgs enconuschents il mument da la valitaziun e sto vegnir motivada.
-
-Spezialmain pon vegnir resguardadas las cifras d'experientscha, il svilup da la facultad ed ils custs da vita dal pajataglia.
-3 ... 289
+3 ... 305
 
 Art.
 
@@ -3987,14 +4425,14 @@ Art.
 3. communicaziun
 
 1 La decisiun da taxaziun sto vegnir communitgada al pajataglia en scrit e cun indicaziun dals meds legals.
+
+306 Cun la communicaziun ston vegnir inditgadas en detagl e motivadas curtamain las divergenzas da la decleraziun
+da taglia.
 2
 
-290 Cun la communicaziun ston vegnir inditgadas en detagl e motivadas curtamain las divergenzas da la decleraziun
-
-da taglia.
 3
 
-291 Sche pajataglias senza adressa da consegna en Svizra han tralaschà da designar, malgrà la dumonda da
+307 Sche pajataglias senza adressa da consegna en Svizra han tralaschà da designar, malgrà la dumonda da
 
 l'autoritad da taxaziun, ina persuna autorisada en Svizra, po la consegna vegnir remplazzada cun ina publicaziun en il
 fegl uffizial dal chantun che va sin donn e cust dal pajataglia.
@@ -4016,15 +4454,16 @@ deducziun da taglia.
 
 chantuns davart l'incassament da la taglia a la funtauna en las relaziuns interchantunalas.
 Art.
+1 ...
+2
 
 134
 
 2. taglia sin l'ierta
 
-1 ... 292
-2
+308
 
-293 En mancanza d'ina dumonda, ston ils ertavels u lur represchentants inoltrar ina decleraziun da taglia a
+309 En mancanza d'ina dumonda, ston ils ertavels u lur represchentants inoltrar ina decleraziun da taglia a
 
 l'administraziun da taglia aifer sis mais dapi la mort dal testader resp. dapi l'ierta anticipada.
 Art.
@@ -4040,7 +4479,7 @@ taglia aifer novanta dis dapi la retschavida da l'assegnaziun.
 
 Art.
 
-135a 294
+135a 310)
 
 4. taglia sin il gudogn tras la vendita da bains immobigliars
 
@@ -4064,33 +4503,32 @@ e vala mo per la perioda fiscala respectiva.
 MEDS LEGALS E RECTIFICAZIUN
 
 Art.
-1
 
 137
 
 I. Protesta
 1. premissas
 
-295 Cunter las decisiuns da taxaziun definitivas po il pajataglia far protesta en scrit tar l'autoritad da taxaziun aifer 30
-
+311 Cunter las decisiuns da taxaziun definitivas po il pajataglia far protesta en scrit tar l'autoritad da taxaziun aifer 30
 dis dapi la consegna da la decisiun da taxaziun.
+1
+
 2 La protesta che vegn fatga d'in cunertavel cunter ina decisiun da taxaziun concernent la taglia sin l'ierta vala er per las
 
 ulteriuras persunas pertutgadas da la decisiun.
 3
 
-296 Sch'ina protesta na cuntegna nagina proposta, sch'ella n'è betg motivada u sch'ils eventuals mussaments na
+312 Sch'ina protesta na cuntegna nagina proposta, sch'ella n'è betg motivada u sch'ils eventuals mussaments na
 
 vegnan betg numnads, po l'autoritad da taxaziun envidar il pajataglia da cumplettar sia protesta aifer in termin da 10 dis.
-4
-
-297 Ina taxaziun tenor appreziar confurm a l'obligaziun sco en l'artitgel 131 alinea 1 litera a e b po il pajataglia contestar
-
+313 Ina taxaziun tenor appreziar confurm a l'obligaziun sco en l'artitgel 131 alinea 1 litera a e b po il pajataglia contestar
 mo pervia d'ina incorrectadad evidenta. La protesta sto vegnir motivada e sto numnar ils eventuals mussaments. Na
 satisfa la protesta betg a questas pretensiuns, na vegn betg entrà en ella.
+4
+
 Art.
 
-137a 298
+137a 314
 
 2. recurs appellativ
 
@@ -4115,55 +4553,61 @@ communitgada en scrit cun l'indicaziun dals meds legals.
 d'examinaziuns spezialas ch'el ha chaschunà tras ina greva violaziun da las obligaziuns da procedura.
 4
 
-299 I na vegn betg dà suatientscha a la retratga da la protesta, sch'ins po presumar – tenor las circumstanzas – che la
+315 I na vegn betg dà suatientscha a la retratga da la protesta, sch'ins po presumar – tenor las circumstanzas – che la
 
 taxaziun saja stada nuncorrecta.
+
 Art.
-1
 
 139
 
 II. Recurs
 1. premissas
 
-300 Cunter las decisiuns da protesta po il pajataglia far recurs en scrit tar la dretgira administrativa aifer 30 dis dapi la
+316 Cunter decisiuns da protesta e cunter decisiuns davart relaschs da taglia po il pajataglia far recurs en scrit tar la
+dretgira administrativa entaifer 30 dis dapi la consegna da la decisiun.
+1
 
-consegna da la decisiun da protesta. Per calcular il termin vegnan applitgadas las disposiziuns da la lescha davart la
-dretgira administrativa 301 che concernan las vacanzas da dretgira.
-2 Il recurs sto vegnir inoltrà en dus exemplars e sto cuntegnair la pretaisa da dretg, ils fatgs, ina proposta en cifras sco er
+2
 
-ina curta motivaziun e sto vegnir suttascrit. Ils mussaments ston vegnir inditgads exactamain e sche pussaivel agiuntads.
-3 Ils recurs che na cuntegnan nagina proposta u nagina motivaziun vegnan returnads al recurrent fixond in termin
+317 Il recurs sto vegnir inoltrà en dus exemplars e sto cuntegnair la pretaisa da dretg, ils fatgs, ina proposta en cifras
 
-peremtori da 20 dis per la cumplettaziun.
-4 La dretgira administrativa na dastga ni pretender ni acceptar ils mussaments ch'èn vegnids retegnids intenziunadamain
+sco er ina curta motivaziun e sto vegnir suttascrit. Ils meds da cumprova ston vegnir inditgads exactamain e sche
+pussaivel agiuntads.
+3 … 318
+4 La dretgira administrativa na dastga ni pretender ni acceptar ils meds da cumprova ch'èn vegnids retegnids
 
-da l'autoritad da taxaziun.
+intenziunadamain da l'autoritad da taxaziun.
 Art.
 
 140
 
 2. procedura e decisiun
 
+1 319)Aifer il termin da consultaziun po la cuntrapartida far recurs adesiv e far independentamain propostas da midar la
+
+taxaziun contestada.
 1 Aifer il termin da consultaziun po la cuntrapartida far recurs adesiv e far independentamain propostas da midar la
 
 taxaziun contestada.
-2 En la procedura da recurs ha la dretgira administrativa las medemas cumpetenzas sco l'autoritad da taxaziun en la
+2
+
+320 En la procedura da recurs ha la dretgira administrativa las medemas cumpetenzas sco l'autoritad da taxaziun en la
 
 procedura da taxaziun. Ina tractativa a bucca ha lieu mo excepziunalmain.
 3 Suenter avair consultà il pajataglia po la dretgira er midar la taxaziun a disfavur da quel.
 
 Art.
 
-141 302 III. Reponderaziun
+141 321 III. Revisiun
 1. premissas
 
-1 Las decisiuns da taxaziun sco er las decisiuns da protesta e da recurs cun vigur legala pon vegnir reponderadas en
+1 Las decisiuns da taxaziun sco er las decisiuns da protesta e da recurs cun vigur legala pon vegnir revedidas en favur
 
-favur dal pajataglia, sin sia proposta u d'uffizi, sche:
+dal pajataglia, sin sia proposta u d'uffizi, sche:
 a)
 
-posteriurmain vegnan scuvrids fatgs considerabels u mussaments decisivs,
+posteriuramain vegnan scuvrids fatgs relevants u mussaments decisivs,
 
 b)
 
@@ -4174,49 +4618,39 @@ c)
 
 in crim u in delict ha influenzà la disposiziun u la decisiun.
 
-2 La reponderaziun è exclusa, sch'il petent avess pudì far valair – cun il quità ch'ins po pretender dad el – gia en la
+2 La revisiun è exclusa, sch'il petent avess pudì far valair – cun il quità ch'ins po pretender dad el – gia en la procedura
 
-procedura ordinaria quai ch'el inditgescha sco motiv da reponderaziun.
+ordinaria quai ch'el inditgescha sco motiv da revisiun.
 Art.
-1
 
-142
+142 322
 
 2. procedura
 
-303 La dumonda da reponderaziun sto vegnir fatga aifer 90 dis dapi la scuverta dal motiv da reponderaziun, il pli tard
+1 La dumonda da revisiun sto vegnir fatga aifer 90 dis dapi la scuverta dal motiv da revisiun, il pli tard dentant aifer 10
 
-dentant aifer diesch onns dapi la communicaziun da la disposiziun u da la decisiun.
-2 L'administraziun chantunala da taglia è cumpetenta per giuditgar la dumonda da reponderaziun da disposiziuns da
+onns dapi la communicaziun da la disposiziun u da la decisiun.
+2 L'administraziun chantunala da taglia è cumpetenta per giuditgar la dumonda da revisiun da disposiziuns da taxaziun e
 
-taxaziun e da decisiuns da protesta; la reponderaziun da decisiuns da recurs è chaussa da la dretgira administrativa.
-3
+da decisiuns da protesta; la revisiun da decisiuns da recurs è chaussa da la dretgira administrativa.
+3 Las prescripziuns davart la procedura ch'èn vegnidas applitgadas per la disposiziun u decisiun precedenta, ston vegnir
 
-304 Las prescripziuns davart la procedura ch'èn vegnidas applitgadas per la disposiziun u decisiun precedenta, ston
-
-vegnir applitgadas confurm al senn. Las decisiuns da reponderaziun da l'administraziun da taglia pon vegnir contestadas
-tras recurs aifer 30 dis.
+applitgadas confurm al senn. Cunter decisiuns da revisiun da l'administraziun da taglia po vegnir fatg recurs aifer 30 dis.
 Art.
 
-143
-
-IV. Recurs
-
-1 Cunter disposiziuns da natira administrativa da las autoritads da taglia po vegnir fatg recurs tar il departament da
-
-finanzas aifer 20 dis suenter la communicaziun.
-2 Las disposiziuns da la lescha davart la procedura en fatgs administrativs e constituziunals pon vegnir applitgadas.
+143 323
 
 Art.
 
 144
 
-V. Rectificaziun
-
-305 Ils sbagls da calculaziun e da scriver ch'èn cuntegnids en disposiziuns e decisiuns cun vigur legala ston vegnir
-rectifitgads sin dumonda u d'uffizi tras l'autoritad ch'als ha fatg, aifer tschintg onns dapi la communicaziun.
 1
 
+IV. Correctura 324
+
+325 Ils sbagls da calculaziun e da scriver ch'èn cuntegnids en disposiziuns e decisiuns cun vigur legala ston vegnir
+
+rectifitgads sin dumonda u d'uffizi tras l'autoritad ch'als ha fatg, aifer tschintg onns dapi la communicaziun.
 2 Cunter la rectificaziun u sia refusa pon ins contestar cun ils medems meds legals sco cunter la disposiziun u la
 
 decisiun.
@@ -4232,20 +4666,21 @@ Art.
 
 I. Premissas
 
-306 Sch'i resulta sin fundament da fatgs u da mussaments che n'èn betg stads enconuschents a l'autoritad da taxaziun,
+326 Sch'i resulta sin fundament da fatgs u da mussaments che n'èn betg stads enconuschents a l'autoritad da taxaziun,
 
-ch'ina taxaziun è vegnida tralaschada ingiustamain u ch'ina taxaziun cun vigur legala è incumpletta, u sch'i resulta ch'ina
+ch'ina taxaziun è vegnida tralaschada ingistamain u ch'ina taxaziun cun vigur legala è incumpletta, u sch'i resulta ch'ina
 taxaziun tralaschada u incumpletta sto vegnir attribuida ad in crim u ad in delict cunter l'autoritad da taxaziun, vegn
 incassada la taglia tralaschada ensemen cun il tschains sco taglia supplementara.
 2
 
-307 Sco nov fatg vala er l'inobservanza da la suspensiun tenor l'artitgel 20 e l'artitgel 83.
+327 Sco nov fatg vala er l'inobservanza da la suspensiun tenor l'artitgel 20 e l'artitgel 83.
 
-308 Sch'il pajataglia ha inoltrà ina decleraziun da taglia cumpletta ed exacta da las entradas, da la facultad, dal gudogn
-net u da l'agen chapital e sche las autoritads da taxaziun han renconuschì la valitaziun, na po betg vegnir incassada ina
-taglia supplementara, gnanc en il cas d'ina valitaziun insuffizienta.
 3
 
+328 Sch'il pajataglia ha inoltrà ina decleraziun da taglia cumpletta ed exacta da las entradas, da la facultad, dal gudogn
+
+net u da l'agen chapital e sche las autoritads da taxaziun han renconuschì la valitaziun, na po betg vegnir incassada ina
+taglia supplementara, gnanc en il cas d'ina valitaziun insuffizienta.
 Art.
 1
 
@@ -4253,7 +4688,7 @@ Art.
 
 II. Perdita
 
-309 Il dretg d'introducir ina procedura da taglia supplementara spirescha diesch onns suenter la scadenza da la perioda
+329 Il dretg d'introducir ina procedura da taglia supplementara spirescha diesch onns suenter la scadenza da la perioda
 
 fiscala, per la quala la taxaziun è vegnida tralaschada ingiustamain u la taxaziun cun vigur legala era incumpletta.
 2 La communicaziun da la persecuziun penala pervia da defraudaziun da taglia vala a medem temp sco introducziun da
@@ -4270,18 +4705,19 @@ III. Procedura
 
 1
 
-310 La procedura da taglia supplementara vegn exequida da l'administraziun chantunala da taglia.
+330 La procedura da taglia supplementara vegn exequida da l'administraziun chantunala da taglia.
 
-311 L'introducziun da la procedura da taglia supplementara vegn communitgada en scrit al pajataglia, cun indicaziun
-dals motivs. Il pajataglia ha il dretg da sa laschar consultar e da prender invista da las actas.
 2
 
+331 L'introducziun da la procedura da taglia supplementara vegn communitgada en scrit al pajataglia, cun indicaziun
+
+dals motivs. Il pajataglia ha il dretg da sa laschar consultar e da prender invista da las actas.
 3 Ina procedura che n'è betg anc introducida u terminada a la mort dal pajataglia, vegn iniziada u cuntinuada visavi ils
 
 ertavels.
 4
 
-312 Las prescripziuns davart ils princips generals da procedura, davart las proceduras da taxaziun e da meds legals
+332 Las prescripziuns davart ils princips generals da procedura, davart las proceduras da taxaziun e da meds legals
 
 sco er davart l'incassament da taglia vegnan applitgadas confurm al senn.
 
@@ -4300,7 +4736,7 @@ I. Obligaziun da far inventari e mesiras da segiranza
 pitschna facultad.
 2
 
-313 Registrada en l'inventari vegn la facultad dal testader sco er la facultad da ses conjugal che viva en lur lètg
+333 Registrada en l'inventari vegn la facultad dal testader sco er la facultad da ses conjugal che viva en lur lètg
 
 nunseparada e da ses uffants minorens che stattan sut sia tgira genituriala, e quai cun la summa existenta il di da la
 mort.
@@ -4331,11 +4767,12 @@ avrir tut las localitads e tut ils recipients che stevan a disposiziun al testad
 d)
 
 communitgar a l'autoritad d'inventari ils objects da l'ierta che n'èn betg registrads en l'inventari e dals quals els èn
-vegnids a savair posteriurmain.
+vegnids a savair posteriuramain.
 
 2 Da dar ina infurmaziun en scrit per mauns da l'autoritad d'inventari è obligà visavi ils ertavels spezialmain, tgi che tegna
 
 en salv u administrescha valurs da facultad dal testader sco er ils debiturs dal testader.
+
 Art.
 
 150
@@ -4364,13 +4801,13 @@ I. Scadenza
 
 1 I scadan
 
-a) 314
+a) 334
 
 las taglias sin las entradas e sin la facultad per la fin da december da l'onn fiscal; las taglias sin las entradas e
 sin la facultad che vegnan facturadas suenter quest termin general da scadenza scadan cun la consegna da la
-decisiun da taxaziun definitiva u provisoria.
+decisiun da taxaziun definitiva u provisorica.
 
-b) 315
+b) 335 )
 
 las taglias sin il gudogn e sin il chapital cun la consegna da la decisiun da taxaziun; la consegna sto succeder il
 pli tard dus mais suenter la fin da l'onn da gestiun,
@@ -4381,7 +4818,7 @@ las ulteriuras taglias sco er las multas cun la consegna da la decisiun da taxaz
 
 2 Las taglias e las multas scadan dentant immediat, sche
 
-a) 316
+a) 336
 
 l'obligaziun da pajar taglia en il chantun finescha u i vegn communitgà il concurs,
 
@@ -4399,16 +4836,18 @@ Art.
 152
 
 II. Incassament
-1. incassament provisori e definitiv
+1. incassament provisoric e definitiv
 
-1 Sche la taglia n'è betg anc taxada definitivamain il mument da la scadenza, vegn ella incassada provisoriamain sin
+1 Sche la taglia n'è betg anc taxada definitivamain il mument da la scadenza, vegn ella incassada provisoricamain sin
 
 fundament da la decleraziun da taglia, da l'ultima taxaziun cun vigur legala u a norma da l'import debità probablamain.
 La decisiun da taxaziun provisoria na po betg vegnir contestada.
-2 Ils imports pajads memia pauc vegnan pretendids posteriurmain, imports pajads da memia vegnan restituids ensemen
+2 Ils imports pajads memia pauc vegnan pretendids posteriuramain, imports pajads da memia vegnan restituids ensemen
 
 cun il tschains.
-3 Il departament da finanzas fixescha la tariffa da tschains per mintga onn chalendar.
+3
+
+337 Il departament da finanzas fixescha la tariffa da tschains per mintga onn chalendar. La decisiun è definitiva.
 
 Art.
 
@@ -4416,34 +4855,43 @@ Art.
 
 2. pajament
 
-1 I ston vegnir pajadas
+1 I ston vegnir pajadas:
 
 a)
 
-317 las taglias sin las entradas e sin la facultad en duas ratas cun termins fixads da la regenza,
+338 las taglias sin las entradas e sin la facultad en duas ratas cun termins fixads da la regenza,
 
 b)
 
 las ulteriuras taglias e las multas aifer 90 dis dapi la scadenza.
 
 2 Sch'i smanatscha la partenza dal chantun, ston vegnir pajadas immediat tut las taglias e multas.
-
-318 Per il pajament retardà vegn debità in tschains da retard. Il departament da finanzas fixescha la tariffa da tschains
-per mintga onn chalendar. Las disposiziuns concernent la fixaziun dals tschains da retard èn decisiuns da taxaziun en il
-senn da l'artitgel 137.
 3
 
+339 Per il pajament retardà vegn debità in tschains da retard. Il departament da finanzas fixescha la tariffa da tschains
+
+per mintga onn chalendar; la decisiun è definitiva. Las disposiziuns concernent la fixaziun dals tschains da retard èn
+decisiuns da taxaziun en il senn da l'artitgel 137.
 Art.
+1
 
 154
 
-3. levgiaments da pajament
+3. facilitaziuns da pajament
 
-1 Sch'il pajament aifer il termin fixà da la taglia, dals custs u d'ina multa è cumbinà cun ina direzza considerabla per il
+340 Sch'igl existan relaziuns spezialas po l'administraziun da taglia prolungar il termin da pajament u permetter
 
-debitur, po l'administraziun chantunala da taglia prolungar il termin da pajament u permetter pajaments en ratas. Ella po
-er desister d'incassar in tschains da retard.
+pajaments en ratas, e quai per taglias, per tschains u per multas che ston vegnir pajads. Ella po er desister d'incassar in
+tschains da retard. L'administraziun da taglia decida definitivamain.
 2 Per quest intent pon vegnir pretendidas garanzias adequatas.
+
+3
+
+341 Suenter l'introducziun da la scussiun na po betg pli vegnir entrà sin ina dumonda da facilitaziun da pajament.
+
+342 Facilitaziuns da pajament concedidas scadan, sche lur premissas scadan u sche las cundiziuns, a las qualas
+ellas èn liadas, na vegnan betg pli ademplidas.
+4
 
 Art.
 
@@ -4458,44 +4906,50 @@ senza admoniziun precedenta.
 3 Las taxaziuns, las disposiziuns e las decisiuns cun vigur legala han il medem status giuridic sco las sentenzias
 
 giudizialas executablas en il senn da l'artitgel 80 da la lescha federala davart scussiun e concurs.
-4 L'amortisaziun administrativa da taglias, custs u multas nunincassabels vegn reglada en l'ordinaziun executiva. 319
+4 L'amortisaziun administrativa da taglias, custs u multas nunincassabels vegn reglada en l'ordinaziun executiva. 343
 
 Art.
 
 156
 
-320
+344
 
-III. Relasch
+) III. Relasch
 1. en general
 
-1 Sch'il debitur è vegnì en misergia u sch'il pajament da l'import debità muntass per el ina gronda direzza ord auters
+1 Sch'il debitur è vegnì en miseria u sch'il pajament da l'import debità muntass per el ina gronda direzza ord auters
 
 motivs, pon las taglias, ils custs u las multas vegnir relaschads totalmain u parzialmain.
-2 La dumonda da relasch sto vegnir inoltrada a l'administraziun chantunala da taglia cun la motivaziun en scrit e cun
+2
 
-l'agiunta dals mussaments necessaris.
+345 La dumonda da relasch sto vegnir inoltrada a l'administraziun chantunala da taglia cun la motivaziun en scrit e cun
+
+l'agiunta dals mussaments necessaris. Sin ina dumonda da relasch ch'è vegnida inoltrada pir suenter l'introducziun da la
+scussiun na po betg pli vegnir entrà.
 3 Davart las dumondas da relasch decidan
 
-a) 321
+a)
 
-l'administraziun chantunala da taglia fin a l'import da 5 000 francs per onn chalendar;
+346 l'administraziun chantunala da taglia fin a l'import da 5 000 francs per onn chalendar;
 
-b) 322
+b)
+
+347 il departament da finanzas per ils imports che surpassan questa summa.
+
 c)
+
+... 348
+
 Art.
 
-il departament da finanzas per ils imports che surpassan questa summa.
-
-... 323
-156a 324
+156a 349
 
 2. relaziuns spezialas
 
 1 L'autoritad da taxaziun po, en cas spezials, en ils quals ina prelevaziun da taglia para invana ed in relasch da taglia
 
 pudess vegnir concedì, decretar ina taxaziun nulla.
-2 La regenza regla ils detagls.
+2 La regenza regla ils detagls 350 .
 
 Art.
 
@@ -4512,27 +4966,34 @@ Art.
 V. Garanzia
 1. disposiziun da garanzia
 
-1 Sch'il pajataglia n'ha nagin domicil en Svizra u sche la taglia u multa debitada dad el para periclitada tras ses
+351 Sch'il pajataglia n'ha nagin domicil en Svizra u sch'il pajament da la taglia u multa debitada dad el para periclità, po
+l'administraziun chantunala da taglia pretender da tut temp ina garanzia er avant la constataziun legala da l'import.
+1
 
-depurtament, po l'administraziun chantunala da taglia pretender da tut temp ina garanzia er avant la constataziun cun
-vigur legala da l'import.
 2 La disposiziun sto inditgar l'import che vegn garantì e po vegnir executada immediat. Ella ha il medem status giuridic
 
 sco ina sentenzia giudiziala en il senn da l'artitgel 80 da la lescha federala davart scussiun e concurs.
-3 La disposiziun da garanzia sto vegnir communitgada en scrit al pajataglia e po vegnir contestada cun in recurs tar la
+2bis 352 La garanzia sto vegnir prestada en daners, cun deponer vaglias segiras e vendiblas, cun agid d'in pegn
 
-dretgira administrativa.
-4 Il recurs na suspenda betg l'execuziun da la disposiziun da garanzia.
+immobigliar u per cauziun.
+353 La disposiziun da garanzia sto vegnir communitgada en scrit al pajataglia e po vegnir contestada cun in recurs tar
+la dretgira administrativa.
+3
+
+4
+
+354 Il recurs na suspenda betg l'execuziun da la disposiziun da garanzia.
 
 Art.
 
-158a 325
+158a 355)
 
 2. sequestraziun
 
 1 La disposiziun da garanzia vala sco cumond da sequestraziun tenor l'artitgel 274 da la lescha federala davart scussiun
 
-e concurs 326 . La sequestraziun vegn exequida da l'uffizi da scussiun cumpetent.
+e concurs 356 . La sequestraziun vegn exequida da l'uffizi da scussiun cumpetent.
+
 2 La protesta cunter il cumond da sequestraziun tenor l'artitgel 278 da la lescha federala davart scussiun e concurs n'è
 
 betg permessa.
@@ -4547,26 +5008,26 @@ Art.
 cun il consentiment da l'administraziun chantunala da taglia.
 2 Il consentiment vegn dà, sche tut las taglias ed eventualas multas èn pajadas u garantidas.
 
-Art.
+357 Art.
 
-160 327
+160
 
 4. dretg da pegn legal
 
 1 Per las taglias sin l'augment da valur da bains immobigliars exista in dretg da pegn legal tenor l'artitgel 130 ss. LItCCS.
 2 Il cumprader po dumandar infurmaziuns da l'administraziun da taglia davart las taglias che vegnan a resultar e dal
 
-vendader ina garanzia per quellas. Sch'il vendader na dat betg suatientscha a questa dumonda, po il cumprader garantir
+vendider ina garanzia per quellas. Sch'il vendader na dat betg suatientscha a questa dumonda, po il cumprader garantir
 la taglia probabla cun il pretsch da cumpra.
-3 Las partidas ston vegnir fatgas attentas al dretg da pegn tenor las disposiziuns da l'ordinaziun executiva 328 .
+3 Las partidas ston vegnir fatgas attentas al dretg da pegn tenor las disposiziuns da l'ordinaziun executiva 358 .
 
 Art.
 
-161 329
+161 359)
 
 Art.
 
-162 330
+162 360)
 
 Art.
 
@@ -4578,9 +5039,11 @@ Il departament da finanzas po pajar ina indemnisaziun ad uniuns per l'incassamen
 sumegliantas che garanteschan l'incassament da las taglias a temp e cumplet d'in grond dumber da pajataglias.
 
 7.
-Art.
 
 AUTORITADS
+
+Art.
+
 164
 
 I. Regenza
@@ -4595,22 +5058,22 @@ Art.
 
 II. Administraziun chantunala da taglia
 
-331 L'execuziun da questa lescha è chaussa da l'administraziun chantunala da taglia, uschenavant che las
+361 L'execuziun da questa lescha è chaussa da l'administraziun chantunala da taglia, uschenavant che las
 
 prescripziuns che suondan na disponan betg insatge auter.
-2 ... 332
+2 ... 362
 
 Art.
 
-166 333
+166 363)
 
 Art.
 
-167 334
+167 364)
 
 Art.
 
-168 335
+168 365)
 
 Art.
 
@@ -4618,23 +5081,23 @@ Art.
 
 1
 
-III. Vischnancas
-1. cooperaziun
+366 Las vischnancas èn obligadas,
 
-336 Las vischnancas èn obligadas,
-
-a) 337
+a) 367
 b)
 
-da liquidar senza indemnisaziun las lavurs preparativas ch'èn prescrittas en l'ordinaziun executiva 338 ,
+da liquidar senza indemnisaziun las lavurs preparativas ch'èn prescrittas en l'ordinaziun executiva368 ,
 
 d'incassar e da consegnar immediat las taglias taxadas ed ils tschains da retard fixads da l'administraziun
 chantunala da taglia, uschenavant ch'ellas en vegnidas incumbensadas da l'administraziun chantunala da taglia
 cun l'incassament da las taglias,
 
-c) 339
+c) 369
 
 d)
+
+III. Vischnancas
+1. cooperaziun
 
 da procurar per la taxaziun da las taglias sin las entradas e sin la facultad sco er d'incassar e da consegnar
 senza retard credits fiscals che ston anc vegnir pajads, sch'il pajataglia vul evidentamain bandunar per adina il
@@ -4642,34 +5105,37 @@ chantun (artitgel 151 alinea 2 litera a),
 
 d'incassar e da consegnar immediat las taglias a la funtauna tenor l'artitgel 98 sco er tenor l'artitgel 100.
 
-2 ... 340
+2 ...
+
+370
 
 Art.
-1
 
 170
 
 2. collavuraziun tar la taxaziun
 
-341 En enclegientscha cun l'administraziun chantunala da taglia po la vischnanca collavurar tar la taxaziun da las
-
+371 En enclegientscha cun l'administraziun chantunala da taglia po la vischnanca collavurar tar la taxaziun da las
 taglias sin las entradas e sin la facultad.
+1
+
 2
 
-342 La dimensiun da la collavuraziun 343 vegn fixada sin proposta da la vischnanca tras l'administraziun chantunala da
+372 La dimensiun da la collavuraziun 373 vegn fixada sin proposta da la vischnanca tras l'administraziun chantunala da
 
 taglia.
 Art.
 
-171 344
+171 374)
 
 3. indemnisaziun
 
 1 La vischnanca survegn per la taxaziun da las taglias sin las entradas e sin la facultad ina indemnisaziun tenor las
 
-prescripziuns da las disposiziuns executivas da la regenza. L'indemnisaziun sto vegnir calculada tenor las prestaziuns
-effectivas e resguardond las expensas effectivas da la vischnanca. La regenza po pajar per tut las vischnancas
-ensemen maximalmain 2 pertschient dal retgav da la taglia chantunala or da las taglias sin las entradas e sin la facultad.
+prescripziuns da las disposiziuns executivas da la regenza 375 . L'indemnisaziun sto vegnir calculada tenor las
+prestaziuns effectivas e resguardond las expensas effectivas da la vischnanca. La regenza po pajar per tut las
+vischnancas ensemen maximalmain 2 pertschient dal retgav da la taglia chantunala or da las taglias sin las entradas e
+sin la facultad.
 2 La vischnanca survegn:
 
 a)
@@ -4712,11 +5178,11 @@ evidenta inimicizia u en ina relaziun commerziala da concurrenza cun quel.
 
 VIII.
 
-Disposiziuns penalas 345
+Disposiziuns penalas 376
 
 Art.
 
-173 346 I. Surpassaments
+173 377) I. Surpassaments
 1. violaziun d'obligaziuns da procedura
 
 Tgi che – malgrà in'admoniziun – n'ademplescha sapientivamain u per negligientscha betg in'obligaziun che al cumpeta
@@ -4724,7 +5190,7 @@ tenor las prescripziuns da questa lescha u d'in cumond ch'al è vegnì dà sin f
 cun ina multa da fin 1 000 francs, en cas grevs u en cas da recidiva da fin 10 000 francs.
 Art.
 
-174 347 2. defraudaziun da taglia
+174 378) 2. defraudaziun da taglia
 a. defraudaziun da taglia reussida
 
 1 Cun ina multa vegn chastià:
@@ -4766,13 +5232,13 @@ c. participaziun
 1 Tgi che instighescha sapientivamain da defraudar taglia, tgi che gida u obtegna, sco represchentant dal pajataglia, ina
 
 defraudaziun da taglia u participescha ad ina tala, vegn chastià cun multa senza resguardar la punibilitad dal pajataglia.
+379 La multa importa fin 10 000 francs, en cas grevs u en cas da recidiva fin 50 000 francs.
+
 2
 
-348 La multa importa fin 10 000 francs, en cas grevs u en cas da recidiva fin 50 000 francs.
+176a 380
 
 Art.
-
-176a 349
 
 3. procedura d'inventari
 
@@ -4788,45 +5254,47 @@ b)
 
 tgi che instighescha u gida ad ina tala acziun.
 
-2 La multa importa fin 10 000 francs, en cas grevs u en cas da recidiva fin 50 000 francs.
+2
+
+La multa importa fin 10 000 francs, en cas grevs u en cas da recidiva fin 50 000 francs.
+
 3 La tentativa da zuppentar u far svanir valurs d'ierta è chastiabla. Il chasti po esser pli moderà che tar il delict reussì.
 
 Art.
 
 177
 
-3. persunas giuridicas
+4. persunas giuridicas
 
 1 Sch'i vegnan violadas obligaziuns da procedura, defraudadas taglias u sch'i vegn tentà da defraudar taglias cun effect
 
 per ina persuna giuridica, vegn chastiada la persuna giuridica.
+381 Sche en il champ commerzial d'ina persuna giuridica vegnan commess acts da participaziun (instigaziun, agid,
+participaziun) a defraudaziuns da taglias da terzas persunas, vegn applitgà l'artitgel 176 per la persuna giuridica.
 2
 
-350 Sche en il champ commerzial d'ina persuna giuridica vegnan commess acts da participaziun (instigaziun, agid,
-
-participaziun) a defraudaziuns da taglias da terzas persunas, vegn applitgà l'artitgel 176 per la persuna giuridica.
 3
 
-351 La puniziun dals organs che ageschan u dals represchentants tenor l'artitgel 176 resta resalvada.
+382 La puniziun dals organs che ageschan u dals represchentants tenor l'artitgel 176 resta resalvada.
 
 4
 
-352 Per corporaziuns ed instituts da dretg ester e per collectivitads da persunas estras senza persunalitad giuridica
+383 Per corporaziuns ed instituts da dretg ester e per collectivitads da persunas estras senza persunalitad giuridica
 
 valan ils alineas 1 fin 3 confurm al senn.
 Art.
 
 178
 
-4. ertavels
+5. ertavels
 
-1 ... 353
-2 ... 354
-3 ... 355
-
-178a 356
+1 ... 384
+2 ... 385
+3 ... 386
 
 Art.
+
+178a 387
 
 6. conjugals
 
@@ -4837,24 +5305,25 @@ agens facturs fiscals. Resalvà resta l'artitgel 176.
 
 senza ch'el sappia u ch'el n'è betg stà abel d'impedir la defraudaziun. Sche questa cumprova reussescha, vegn chastià
 l'auter conjugal sco sch'el avess defraudà agens facturs fiscals.
-187b 357
-
 Art.
+
+187b 388)
 
 3. fatgs per la suspensiun fiscala
 
 1 Las societads da domicil e da holding, a las qualas è vegnida concedida, tenor il dretg vegl, ina suspensiun fiscala
 
 tenor l'artitgel 20 alinea 3 litera d respectivamain l'artitgel 83 alinea 3 litera d, pajan ina taglia sin il gudogn da las
-reservas zuppadas realisadas ch'èn vegnidas apportadas a la persuna giuridica grazia a la suspensiun fiscala. La fin da
+reservas zuppadas realisadas ch'èn vegnidas appurtadas a la persuna giuridica grazia a la suspensiun fiscala. La fin da
 l'obligaziun da pajar taglia en il chantun ha il medem status giuridic sco ina realisaziun.
 2 L'artitgel 88a vegn applitgà confurm al senn.
 3
 
-358 Per transferiments da facultad en il concern u ad ina societad affiliada ch'èn vegnids tractads avant l'entrada en
+389 Per transferiments da facultad en il concern u ad ina societad affiliada ch'èn vegnids tractads avant l'entrada en
 
-vigur da questa revisiun parziala tenor las reglas da la lescha davart la fusiun 359 , vegn applitgà l'artitgel 83 alineas 2 e 4
+vigur da questa revisiun parziala tenor las reglas da la lescha davart la fusiun 390 , vegn applitgà l'artitgel 83 alineas 2 e 4
 confurm al senn.
+
 Art.
 
 179
@@ -4872,14 +5341,15 @@ quai en scrit a las persunas pertutgadas.
 
 adossads a l'inculpà er en cas d'ina sistida da l'inquisiziun, sch'el ha chaschunà la persecuziun penala tras in
 depurtament culpaivel u sch'el ha difficultà u retardà essenzialmain l'inquisiziun.
-360 Dal rest vegnan applitgadas confurm al senn las disposiziuns applitgablas en la procedura ordinaria davart ils
-dretgs da procedura dal pajataglia e davart las obligaziuns da cooperar da terzas persunas e d'uffizis. Cunter la
-disposiziun penala pon vegnir fatgs valair ils medems meds legals sco cunter ina decisiun da taxaziun ordinaria.
 4
 
+391 Dal rest vegnan applitgadas confurm al senn las disposiziuns applitgablas en la procedura ordinaria davart ils
+
+dretgs da procedura dal pajataglia e davart las obligaziuns da cooperar da terzas persunas e d'uffizis. Cunter la
+disposiziun penala pon vegnir fatgs valair ils medems meds legals sco cunter ina decisiun da taxaziun ordinaria.
 5
 
-361 Sche l'object da la procedura penala n'è betg in cas da bagatella e sch'el fa difficultads effectivas u giuridicas, a las
+392 Sche l'object da la procedura penala n'è betg in cas da bagatella e sch'el fa difficultads effectivas u giuridicas, a las
 
 qualas l'inculpà na tegna betg pitg, al vegn designà, sin sia dumonda, in defensur uffizial, sch'el na dispona betg dals
 meds per pajar in defensur. Davart la dumonda decida il departament da finanzas e militar.
@@ -4890,21 +5360,21 @@ Art.
 
 8. autoritads
 
-362 L'administraziun chantunala da taglia giuditgescha surpassaments pervia da violaziun da las obligaziuns da
+393 L'administraziun chantunala da taglia giuditgescha surpassaments pervia da violaziun da las obligaziuns da
 
 procedura sco er pervia da defraudaziun da taglia tentada u reussida.
-2 ... 363
+2 ... 394
 
 Art.
 1
-
-a)
 
 181
 
 9. surannaziun da la persecuziun penala
 
-364 La persecuziun penala surannescha:
+395 La persecuziun penala surannescha:
+
+a)
 
 tar violaziun da las obligaziuns da procedura dus onns e tar tentativa da defraudaziun da taglia quatter onns
 suenter la finiziun legalmain valaivla da la procedura, en la quala las obligaziuns da procedura èn vegnidas
@@ -4912,20 +5382,25 @@ violadas u en la quala la tentativa da defraudaziun da taglia è vegnida commess
 
 b)
 
-2
-
 tar defraudaziun da taglia reussida diesch onns suenter la scadenza da la perioda fiscala, per la quala il pajataglia
 n'è betg vegnì taxà u n'è betg vegnì taxà cumplettamain u per la quala la deducziun da la taglia a la funtauna n'è
 betg vegnida fatga en moda confurma a la lescha, u diesch onns suenter la finiziun da l'onn chalendar, en il qual il
 pajataglia ha obtegnì ina restituziun illegala u in relasch da taglia nungiustifitgà u en il qual valurs da facultad èn
 vegnidas zuppentadas u privadas da l'inventarisaziun.
-365 La surannaziun vegn interrutta tras mintga acziun da persecuziun penala visavi il pajataglia u visavi ina persuna
 
+396 La surannaziun vegn interrutta tras mintga acziun da persecuziun penala visavi il pajataglia u visavi ina persuna
 numnada en l'artitgel 176. L'interrupziun ha effect tant visavi il pajataglia sco er visavi questas autras persunas. Cun
 mintga interrupziun cumenza il termin da surannaziun danovamain; el na po dentant betg vegnir prolungà en total per
 dapli che la mesadad da sia durada oriunda.
-3 ... 366
-4 ... 367
+2
+
+3 ...
+
+397
+
+4 ...
+
+398
 
 Art.
 
@@ -4938,43 +5413,44 @@ Art.
 fixads cun vigur legala.
 2
 
-368 L'artitgel 126 alineas 2 fin 4 restan resalvads.
+399 L'artitgel 126 alineas 2 fin 4 restan resalvads.
 
 Art.
 
-182a 369 II. Delicts fiscals
-1. engion fiscal
+182a 400 II. Delicts
+1. fraud fiscal
 
-1 Tgi che dovra documents falsifitgads, sfalsifitgads u fauss areguard il cuntegn – sco cudeschs da fatschenta,
+1 401 Tgi che dovra documents falsifitgads, sfalsifitgads u fauss areguard il cuntegn – sco cudeschs da fatschenta,
 
 bilantschas, quints da gudogn e perdita, attests da paja u autras attestaziuns da terzas persunas – per engianar cun
-l'intent da la defraudaziun da taglia en il senn dals artitgels 174 fin 176, vegn chastià cun praschun u cun ina multa da fin
-30 000 francs.
-2 La puniziun pervi da defraudaziun da taglia resta resalvada.
+l'intent da la defraudaziun da taglia en il senn dals artitgels 174 fin 176, vegn chastià cun in chasti che privescha da la
+libertad fin trais onns u cun in chasti pecuniar.
+2 La puniziun pervia da defraudaziun da taglia resta resalvada.
 
 Art.
+1
 
-183 370
+183 402
 
 2. defraudaziun da taglias a la funtauna
 
-1 Tgi ch'è obligà da far deducziuns da la taglia a la funtauna e dovra las taglias deducidas per ses avantatg u per
+403 Tgi ch'è obligà da far deducziuns da la taglia a la funtauna e dovra las taglias deducidas per ses avantatg u per
 
-l'avantatg d'in auter, vegn chastià cun praschun u cun ina multa da fin 30 000 francs.
+l'avantatg d'in auter, vegn chastià cun in chasti che privescha da la libertad fin 3 onns u cun in chasti pecuniar.
 2 Sche las taglias a la funtauna vegnan defraudadas en il champ commerzial d'ina persuna giuridica, d'ina interpresa da
 
 persunas, d'ina corporaziun u d'in institut da dretg public, vegn applitgà l'alinea 1 per las persunas, per las qualas ellas
 han agì u avessan stuì agir.
 Art.
 
-183a 371
+183a 404 )
 
 3. procedura
 
-La procedura sa drizza tenor las prescripziuns da la lescha davart la procedura penala. 372
+La procedura sa drizza tenor las prescripziuns da la lescha davart la procedura penala. 405
 Art.
 
-183b 373
+183b 406)
 
 4. surannaziun
 
@@ -4988,17 +5464,17 @@ danovamain; el na po dentant betg vegnir prolungà en total per dapli che tschin
 IX.
 Art.
 
-Disposiziuns finalas e disposiziuns transitorias 374
+Disposiziuns finalas e disposiziuns transitoricas 407)
 184
 
 I. Adattaziun dal dretg vertent
 1. lescha davart la taglia da cultus
 
-1 En l'artitgel 2 alinea 1 da la lescha davart la taglia da cultus da las persunas giuridicas dals 26 d'october 1958 375
+1 En l'artitgel 2 alinea 1 da la lescha davart la taglia da cultus da las persunas giuridicas dals 26 d'october 1958 408
 
 vegnan substituids ils pleds «taglia sin la facultad e sin l'acquist» tras «taglia sin il gudogn e sin il chapital».
 2. lescha davart la gulivaziun da finanzas intercommunala
-376 La lescha davart la gulivaziun da finanzas intercommunala 377 dals 26 da settember 1993 vegn midada sco
+409 La lescha davart la gulivaziun da finanzas intercommunala 410 dals 26 da settember 1993 vegn midada sco
 suonda:
 2
 
@@ -5009,11 +5485,11 @@ artitgel 3 (alinea 2): senza midadas
 b)
 
 artitgel 5: Obligads da pajar taglia èn:
+
 litera a senza midadas;
 b) ils fonds d'investiziun cun possess funsil direct;
 litera c abolida;
 litera d senza midadas;
-
 c)
 
 artitgel 4 alinea 1: Il chantun incassa per las vischnancas ina taglia supplementara tar la taglia chantunala sin il
@@ -5030,20 +5506,23 @@ e)
 artitgel 22 litera a) aa: da la taglia sin las entradas e sin la facultad da las persunas natiralas e da la taglia sin il
 gudogn e sin il chapital da las persunas giuridicas per la tariffa chantunala;
 
-3 ... 378
+3 ...
+
+411
 
 4. lescha davart il dretg da las auas
 4
 
-379 La lescha davart il dretg da las auas dal chantun Grischun 380 dals 12 da mars 1995 vegn midada sco suonda:
+412 La lescha davart il dretg da las auas dal chantun Grischun413 dals 12 da mars 1995 vegn midada sco suonda:
 
 Artitgel 33 alinea 4: Il chantun incassa, per ovras cun ina prestaziun installada da passa 300 kW, ina taglia sin ovras
 idraulicas che importa la mesadad dal tschains d'aua maximal tenor il dretg federal. En cas spezials po il chantun
 renunziar da pretender il maximum.
 5. lescha introductiva tar il CCS
+
 5
 
-381 La lescha introductiva tar il cudesch civil svizzer 382 dals 12 da zercladur 1994 vegn midada sco suonda:
+414 La lescha introductiva tar il cudesch civil svizzer415 dals 12 da zercladur 1994 vegn midada sco suonda:
 
 Artitgel 130 alinea 2: Ils dretgs da pegn che han la preferenza vers tut ils auters, han il medem rang tranter els. Ils
 ulteriurs dretgs da pegn legal survegnan il rang sco quai ch'els èn vegnids constituids.
@@ -5053,7 +5532,7 @@ Art.
 
 II. Ordinaziun executiva
 
-Il cussegl grond relascha las prescripziuns 383 ch'èn necessarias per l'execuziun da questa lescha, uschenavant che la
+Il cussegl grond relascha las prescripziuns 416 ch'èn necessarias per l'execuziun da questa lescha, uschenavant che la
 lescha u in relasch dal cussegl grond n'autorisescha betg la regenza da far quai.
 Art.
 
@@ -5062,7 +5541,7 @@ Art.
 III. Restituziun en favur da reservas per procurar lavur
 
 Sche la confederaziun favurisescha la furmaziun da reservas per procurar lavur en l'economia privata cun conceder
-levgiaments fiscals, po il cussegl grond relaschar disposiziuns davart levgiaments fiscals per talas reservas. 384
+levgiaments fiscals, po il cussegl grond relaschar disposiziuns davart levgiaments fiscals per talas reservas. 417
 Art.
 
 187
@@ -5083,7 +5562,7 @@ ordinaria.
 tenor il dretg vegl, danor che questa lescha saja betg pli moderada.
 Art.
 
-187a 385
+187a 418
 
 2. liquidaziun da societads immobigliaras
 
@@ -5101,7 +5580,7 @@ dals dretgs da participaziun, na po la reducziun da taglia betg vegnir concedida
 
 Art.
 
-187b 386
+187b 419
 
 3. fatgs per la suspensiun fiscala
 
@@ -5113,13 +5592,13 @@ l'obligaziun da pajar taglia en il chantun ha il medem status giuridic sco ina r
 2 L'artitgel 88a vegn applitgà confurm al senn.
 3
 
-387 Per transferiments da facultad en il concern u ad ina societad affiliada ch'èn vegnids tractads avant l'entrada en
+420 Per transferiments da facultad en il concern u ad ina societad affiliada ch'èn vegnids tractads avant l'entrada en
 
-vigur da questa revisiun parziala tenor las reglas da la lescha davart la fusiun 388 , vegn applitgà l'artitgel 83 alineas 2 e 4
+vigur da questa revisiun parziala tenor las reglas da la lescha davart la fusiun 421 , vegn applitgà l'artitgel 83 alineas 2 e 4
 confurm al senn.
 Art.
 
-187c 389
+187c 422
 
 Intermediaturs d'immobiglias
 
@@ -5135,18 +5614,19 @@ a) en general
 1 La basa da valitaziun per la taxaziun da las entradas per la perioda fiscala 1987/1988 èn las relaziuns en ils onns
 
 chalendars 1985 e 1986.
+
 2 L'artitgel 73 da questa lescha vegn applitgà er, sche ses effect tanscha fin ils onns chalendars 1985 e 1986.
 
 Art.
 
-188a 390
+188a 423)
 
 b. midada a la metoda da preponderanza
 
 1 Sche bains immobigliars ch'appartegnan totalmain u parzialmain a la facultad da fatschenta vegnan transferids tras la
 
 midada a la metoda da preponderanza en la facultad privata, èn ils gudogns suttamess a la taglia sco entrada mo en
-quella dimensiun, en la quala èn vegnidas admessas amortisaziuns anteriurmain. Per la taglia sin il gudogn tras la
+quella dimensiun, en la quala èn vegnidas admessas amortisaziuns anteriuramain. Per la taglia sin il gudogn tras la
 vendita da bains immobigliars vegnan applitgads pia confurm al senn l'artitgel 48 alinea 3 e l'artitgel 53 alinea 3.
 2 Sche bains immobigliars ch'appartegnan totalmain u parzialmain a la facultad privata vegnan transferids tras la midada
 
@@ -5154,7 +5634,7 @@ a la metoda da preponderanza en la facultad da fatschenta, vala sco retgav en il
 quala l'object da facultad vegn activà en l'interpresa.
 Art.
 
-188b 391
+188b 424
 
 c. taglia annuala
 
@@ -5166,9 +5646,7 @@ facultad privata e per indemnisaziuns da satisfacziun.
 
 annuala, sch'ellas scadan avant il 1. da schaner 1996. Sche las cumpensaziuns en chapital scadan il 1. da schaner
 1996 u pli tard, vegn fatga la taxaziun tenor las disposiziuns da questa revisiun parziala.
-Art.
-
-188c 392
+Art. 188c 425
 
 d. prestaziuns da LPP
 
@@ -5196,7 +5674,7 @@ confamigliars; il medem vala per prestaziuns da terzas persunas, sch'il pajatagl
 l'assicuranza tras successiun d'ierta, legat u donaziun.
 Art.
 
-188d 393
+188d 426
 
 e. midada da la valitaziun temporala
 
@@ -5204,7 +5682,7 @@ e. midada da la valitaziun temporala
 2 Las entradas extraordinarias ch'èn vegnidas cuntanschidas en ils onns 1999 e 2000 u en in onn da gestiun terminà en
 
 in da quests onns, vegnan suttamessas a la taglia cun ina taglia annuala tenor las disposiziuns da la lescha da taglia
-vertenta 394 . Las expensas che stattan en in connex direct cun cuntanscher las entradas extraordinarias, pon vegnir
+vertenta 427 . Las expensas che stattan en in connex direct cun cuntanscher las entradas extraordinarias, pon vegnir
 deducidas. La taglia annuala vegn incassada a la tariffa da l'entrada totala dals onns 1999 e 2000.
 3 Sco entradas extraordinarias valan spezialmain las cumpensaziuns da chapital per prestaziuns regularas u a la fin dal
 
@@ -5217,7 +5695,7 @@ da gudogn independenta.
 
 2000 ston vegnir deducidas supplementarmain da las entradas suttamessas a la taglia che furman la basa per la perioda
 fiscala 2001 e 2002, uschenavant che l'obligaziun da pajar taglia en il chantun exista.
-4bis 395 Sch'ina persuna natirala transferescha ses domicil fiscal durant l'onn 2001 entaifer la Svizra, vegnan las expensas
+4bis 428 Sch'ina persuna natirala transferescha ses domicil fiscal durant l'onn 2001 entaifer la Svizra, vegnan las expensas
 
 extraordinarias dals onns 1999/2000 deducidas da las entradas suttamessas a la taglia en la perioda fiscala 1999/2000;
 taxaziuns ch'han gia vigur legala vegnan reponderadas.
@@ -5226,8 +5704,8 @@ taxaziuns ch'han gia vigur legala vegnan reponderadas.
 a)
 
 ils custs da mantegniment per immobiglias, uschenavant che quels surpassan la deducziun pauschala annuala ed
-uschenavant ch'il pajataglia po far valair ils custs effectivs;
 
+uschenavant ch'il pajataglia po far valair ils custs effectivs;
 b)
 
 las contribuziuns da l'assicurà ad instituziuns da la prevenziun professiunala per cumprar onns da contribuziun,
@@ -5247,7 +5725,7 @@ gudogn independenta sco er la facultad da las persunas senza activitad da gudogn
 cumpensaziun.
 Art.
 
-188e 396
+188e 429
 
 f. midada da l'obligaziun da pajar taglia
 
@@ -5257,7 +5735,7 @@ chantun Grischun e l'auter chantun, sche l'auter chantun fa ina valitaziun tempo
 prenumerando da dus onns u n'enconuscha nagina disposiziun che correspunda a l'artitgel 70.
 Art.
 
-188f 397
+188f 430
 
 g. taglia sin l'ierta: ierta anticipada
 
@@ -5270,17 +5748,15 @@ vegnidas suttamessas a la taglia, vegnan suttamessas a la taglia il mument da la
 Per la valitaziun da l'ierta anticipada èn decisivas las relaziuns il mument da ses pajament.
 Art.
 
-188g
+188g 431
 
 h. responsabladad dals ertavels
 
-1 Las multas tenor l'artitgel 178 na pon betg pli vegnir incassadas e na pon betg pli vegnir
+1 Las multas tenor l'artitgel 178 na pon betg pli vegnir incassadas e na pon betg pli vegnir pretendidas da las autoritads
 
-pretendidas da las autoritads da taglia tras scuntraziun 398 .
+da taglia tras scuntraziun.
+2 Las inscripziuns correspundentas en il register da scussiun vegnan stgassadas sin dumonda da la persuna pertutgada.
 
-2 Inscripziuns correspundentas en il register da scussiun vegnan annulladas sin proposta
-
-da la persuna pertutgada 399 .
 Art.
 
 189
@@ -5304,7 +5780,7 @@ respectiv.
 penalas da questa lescha vegnan applitgadas confurm al senn.
 Art.
 
-189a 400
+189a 432)
 
 b. taglias sco expensas
 
@@ -5316,7 +5792,7 @@ la fatschenta.
 ils onns da gestiun successivs, expensas motivadas da la fatschenta.
 Art.
 
-189b 401
+189b 433
 
 c. cuminanzas da proprietaris en condomini
 
@@ -5336,7 +5812,7 @@ che vegn incassada tenor questa lescha.
 
 Art.
 
-191 402
+191 434
 
 Art.
 
@@ -5344,7 +5820,7 @@ Art.
 
 6. disposiziuns cumplementaras
 
-La regenza po relaschar per ordinaziun ulteriuras disposiziuns transitorias, sche talas èn stringentamain inditgadas per
+La regenza po relaschar per ordinaziun ulteriuras disposiziuns transitoricas, sche talas èn stringentamain inditgadas per
 motivs giuridics u administrativs u sche l'applicaziun immediata ed illimitada dal dretg nov avess direzzas excessivas per
 consequenza.
 Art.
@@ -5357,12 +5833,12 @@ V. Entrada en vigur ed aboliziun dal dretg vertent
 2 Cun l'entrada en vigur da la lescha èn abolidas tuttas disposiziuns d'auters relaschs che stattan en cuntradicziun cun
 
 ella.
-3 Spezialmain è abolida la lescha da taglia dals 21 da zercladur 1964 403 cun las midadas dapi lezza giada, uschenavant
+3 Spezialmain è abolida la lescha da taglia dals 21 da zercladur 1964 435 cun las midadas dapi lezza giada, uschenavant
 
 che questa lescha na dispona betg autramain.
-4 Sch'i vegn rinvià en disposiziuns dal dretg chantunal a prescripziuns ch'èn vegnidas abolidas tras questa lescha, ston
+4 Sch'i vegn renvià en disposiziuns dal dretg chantunal a prescripziuns ch'èn vegnidas abolidas tras questa lescha, ston
 
-quests rinviaments sa referir a las disposiziuns correspundentas da questa lescha.
+quests renviaments sa referir a las disposiziuns correspundentas da questa lescha.
 annotaziun finala
 1
 
@@ -5376,8 +5852,8 @@ versiun tenor il conclus dal pievel dals 10 da mars 1996; M dals 11 da matg 1995
 3
 
 versiun tenor il conclus dal pievel dals 13 da zercladur 1999; M dals 17 da november 1998, 209; PCG 1998/99, 518; entrà
-
 en vigur il 1. da schaner 2001
+
 4
 
 integraziun tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
@@ -5387,13 +5863,14 @@ integraziun tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
 integraziun tenor il conclus dal pievel dals 10 da mars 1996; M dals 11 da matg 1995, 89; PCG 1995/96, 284; entrà en
 vigur il 1. da schaner 1997
 
-7
+6
+
+integraziun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR
+dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
+
+9
 
 versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-8
-
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 10
 
@@ -5401,23 +5878,20 @@ abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art
 
 11
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-12
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3319; entrà en
+vigur il 1. da schaner 2007
 
 13
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 14
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 15
 
-art. 1 OECG (ordinaziun executiva dal cussegl grond, CUL 1987, 1706)
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 16
 
@@ -5425,89 +5899,89 @@ versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 17
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 18
 
-art. 1a OECG
+art. 1 OECG (ordinaziun executiva dal cussegl grond, CUL 1987, 1706)
 
 19
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 20
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 21
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 1a OECG
 
 22
 
-art. 2 al. 1 OECG
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 23
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 24
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 25
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-26
-
 art. 2 al. 1 OECG
+
 26
 
-art. 2 al. 2 OECG; versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 27
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 28
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 29
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+art. 2 al. 1 OECG
+29
+
+art. 2 al. 2 OECG; versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 30
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+31
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+32
+
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+33
 
 versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
 dals 6 da december 2004 per il 1. da schaner 2005
 
-31
+34
 
 art. 3 OECG
 
-32
+35
 
 art. 4 OECG
 
-33
+36
 
 art. 5 OECG
 
-34
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
 37
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-38
-
-art. 7a OECG
-
-39
 
 versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
@@ -5517,72 +5991,70 @@ versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 41
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 7a OECG
 
 42
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+43
+
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+44
+
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+45
 
 versiun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun CR
 dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
 
-43
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-44
-
-art. 10a OECG
-
 46
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR
+dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
 
 47
 
-art. 11 OECG
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 48
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-49
-
-OR davart la deducziun da sututilisaziun dals 22 d'october 1996; DG 720.025
+art. 10a OECG
 
 50
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-51
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR
+dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
 
 52
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 53
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+art. 11 OECG
 
 54
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 55
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+OR davart la deducziun da sututilisaziun dals 22 d'october 1996; DG 720.025
 
 56
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 57
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 58
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 59
 
@@ -5590,19 +6062,19 @@ versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 60
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 61
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 62
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 63
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 64
 
@@ -5630,7 +6102,7 @@ versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 70
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 71
 
@@ -5646,19 +6118,19 @@ versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 74
 
-integraziun tenor l'art. 14 cifra 2 da la lescha davart ils automats da gieu ed il manaschi da gieus, DG 935.600
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 75
 
-art. 13 OECG
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 76
 
-import betg taxà fr. 500.- per onn; per summas che surpassan quel import valan 50%, maximalmain dentant fr. 500.sco custs per realisar il gudogn; custs per realisar il gudogn pli auts ston vegnir cumprovads.
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 77
 
-art. 14 OECG
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 78
 
@@ -5670,65 +6142,64 @@ versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 80
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor l'art. 14 cifra 2 da la lescha davart ils automats da gieu ed il manaschi da gieus, DG 935.600
+
+81
+
+art. 13 OECG
 
 82
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 17 DER tar la lescha da taglia; DG 720.015
 
 83
+
+art. 14 OECG
+
+84
+
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+85
+
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+86
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+88
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+89
 
 integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
 CR dals 6 da december 2004 per il 1. da schaner 2005
 
-84
+90
 
 art. 15 al. 1 OECG
 
-85
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-86
-
-art. 15 al. 2–3 OECG
-
-87
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-88
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-89
-
-versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
-dals 6 da december 2004 per il 1. da schaner 2005
-
-90
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
 91
 
-art. 16 al. 1 OECG
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 92
 
-art. 16 al. 2 OECG
+art. 15 al. 2–3 OECG
 
 93
 
-art. 16 al. 3 OECG
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 94
 
-art. 16 al. 3 OECG
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 95
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 21 DER tar la lescha da taglia; DG 720.015
 
 96
 
@@ -5737,114 +6208,114 @@ dals 6 da december 2004 per il 1. da schaner 2005
 
 97
 
-integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
-CR dals 6 da december 2004 per il 1. da schaner 2005
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+98
+
+art. 16 al. 1 OECG
 
 99
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+art. 16 al. 2 OECG
 
 100
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 16 al. 3 OECG
 
 101
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+art. 16 al. 3 OECG
 
 102
 
-art. 1a OECG
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 103
 
-art. 19 OECG
+versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
+dals 6 da december 2004 per il 1. da schaner 2005
 
 104
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
+
+106
+
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 107
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 108
 
-art. 19, 20 e 20 a OECG
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 109
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 1a OECG
 
 110
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 19 OECG
 
 111
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-112
-
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-113
-
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 114
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 115
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 19, 20 e 20 a OECG
 
 116
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 117
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 118
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 119
 
-integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
-CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 120
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 121
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1; l'art. 40a è entrà en vigur
-retroactivamain per il 1. da schaner 1996
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 122
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 123
 
-art. 22 OECG
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 124
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 125
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 126
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
+CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
 
 127
 
@@ -5852,35 +6323,36 @@ versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 128
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1; l'art. 40a è entrà en vigur
+retroactivamain per il 1. da schaner 1996
 
 129
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 130
 
-art. 23 OECG
+art. 22 OECG
 
 131
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 132
 
-recte: litera e
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 133
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 134
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 135
 
-art. 24 OECG
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 136
 
@@ -5888,45 +6360,44 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 137
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 23 OECG
 
 138
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 139
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+recte: litera e
 
 140
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 141
 
-versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
-dals 6 da december 2004 per il 1. da schaner 2005
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 142
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+art. 24 OECG
 
 143
 
-art. 28 OECG
+versiun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR
+dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
 
 144
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 145
 
-integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
-CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 146
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 147
 
@@ -5934,16 +6405,16 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 148
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
+dals 6 da december 2004 per il 1. da schaner 2005
 
 149
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 150
 
-versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
-dals 6 da december 2004 per il 1. da schaner 2005
+art. 28 OECG
 
 151
 
@@ -5951,20 +6422,20 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 152
 
-versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
-dals 6 da december 2004 per il 1. da schaner 2005
+integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
+CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
 
 153
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 154
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 155
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 156
 
@@ -5975,64 +6446,63 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
 dals 6 da december 2004 per il 1. da schaner 2005
 
+158
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
 159
 
-integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
-CR dals 6 da december 2004 per il 1. da schaner 2005
+versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
+dals 6 da december 2004 per il 1. da schaner 2005
 
 160
 
-integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
-CR dals 6 da december 2004 per il 1. da schaner 2005
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 161
 
-integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
-CR dals 6 da december 2004 per il 1. da schaner 2005
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 162
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 163
 
-art. 33a OECG
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 164
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-165
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
+dals 6 da december 2004 per il 1. da schaner 2005
 
 166
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
 
 167
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-168
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR
+dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
 
 169
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
 
 170
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
 
 171
 
-art. 34 OECG
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 172
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 33a OECG
 
 173
 
@@ -6040,80 +6510,80 @@ abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 174
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 175
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+176
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+177
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+178
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+179
+
+integraziun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun
+CR dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
+
+180
+
+versiun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR
+dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
+
+181
+
+art. 34 OECG
+
+182
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+183
+
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+184
+
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+185
 
 Cun il CR dals 19 d'avust 1997 ha la regenza mess en vigur l'al. 3 retroactivamain per il 1. da schaner 1997. Cun
 l'entrada en vigur vegn aboli l'art. 191.
 
-176
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-177
-
-art. 34a OECG
-
-178
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-181
-
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-182
-
-integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
-CR dals 6 da december 2004 per il 1. da schaner 2005
-
-183
-
-versiun ed integraziun dals alineas 5 e 6 tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG
-2005/2006, 543; mess en vigur cun CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
-
-184
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-185
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
 186
 
-integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
-CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 187
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+art. 34a OECG
 
 188
 
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+191
+
 integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
-189
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-190
+192
 
 integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
 CR dals 6 da december 2004 per il 1. da schaner 2005
 
-191
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-192
-
-art. 33 OECG
-
 193
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun ed integraziun dals alineas 5 e 6 tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG
+2005/2006, 543; mess en vigur cun CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
 
 194
 
@@ -6121,51 +6591,63 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 195
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR
+dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
 
 196
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 197
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
+CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
 
 198
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR
+dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
 
 199
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 200
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+201
+
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 202
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
 
 203
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+204
+
+art. 33 OECG
 
 205
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 206
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999, vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 207
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 208
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 209
 
@@ -6173,60 +6655,51 @@ abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art
 
 210
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 211
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 212
 
 versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
-213
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
 214
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 215
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-216
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 217
 
-integraziun da questa part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 218
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999, vesair A tar l'art. 1 lit. b
 
 219
 
-integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
-CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 220
 
-numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 221
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 222
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 223
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 224
 
@@ -6238,7 +6711,7 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 226
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 227
 
@@ -6250,19 +6723,20 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 229
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun da questa part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
 
 230
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 231
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
+CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
 
 232
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
 
 233
 
@@ -6270,11 +6744,11 @@ versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 234
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 235
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 236
 
@@ -6286,48 +6760,47 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 238
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 239
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 240
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 241
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 242
 
-integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
-CR dals 6 da december 2004 per il 1. da schaner 2005
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 243
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 244
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 245
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 246
 
-numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 247
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 248
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 249
 
@@ -6335,72 +6808,72 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 250
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 251
 
-art. 37 OECG
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 252
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 253
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 254
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-255
-
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-256
-
-numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
-
-257
-
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-258
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-259
-
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-260
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-261
-
-numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
-
-262
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-263
-
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-264
 
 integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
 CR dals 6 da december 2004 per il 1. da schaner 2005
 
-265
+255
+
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+256
+
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+257
+
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+258
+
+numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
+
+259
+
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+260
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+261
 
 versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
+262
+
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+263
+
+art. 37 OECG
+
+264
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+265
+
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
 266
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 267
 
@@ -6408,7 +6881,7 @@ integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar 
 
 268
 
-art. 39 OECG
+numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
 
 269
 
@@ -6416,11 +6889,11 @@ integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar 
 
 270
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 271
 
-art. 59 ss. PC, DG 320.00
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 272
 
@@ -6428,72 +6901,74 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 273
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
 
 274
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 275
 
-versiun tenor l'art. 163 cifra 3 LItCCS; DG 210.100
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 276
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
 
 277
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 278
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 279
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 280
 
-art. 38 OECG
+art. 39 OECG
 
 281
 
-Art. 39 GVV
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 282
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 283
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3319; entrà en vigur
+il 1. da schaner 2007
 
 284
 
-versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
-dals 6 da december 2004 per il 1. da schaner 2005
+DG 370.100
 
 285
 
-CS 220
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 286
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3319; entrà en vigur
+il 1. da schaner 2007
 
 287
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 288
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 289
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 290
 
@@ -6501,11 +6976,11 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 291
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 292
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 293
 
@@ -6513,47 +6988,53 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 294
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 38 OECG
 
 295
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+Art. 39 GVV
 
 296
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 297
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 298
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
+dals 6 da december 2004 per il 1. da schaner 2005
 
 299
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+CS 220
 
 300
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 301
 
-DG 370.100
+la lit. e vegn messa en vigur pli tard
 
 302
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun
+CR dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
 
 303
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 304
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+305
+
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 306
 
@@ -6561,11 +7042,11 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 307
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 308
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 309
 
@@ -6573,137 +7054,155 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 310
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 311
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 312
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 313
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 314
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3319; entrà en vigur
+il 1. da schaner 2007
 
 315
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 316
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3319; entrà en vigur
+il 1. da schaner 2007
 
 317
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-318
-
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3319; entrà en vigur
+il 1. da schaner 2007
 
 319
 
-art. 40 OECG
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3320; entrà en vigur il
+1. da schaner 2007
 
 320
 
-versiun da la marginalia tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess
-en vigur cun CR dals 6 da december 2004 per il 1. da schaner 2005
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3320; entrà en vigur
+il 1. da schaner 2007
 
 321
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3320; entrà en vigur
+il 1. da schaner 2007
 
 322
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3320; entrà en vigur
+il 1. da schaner 2007
 
 323
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3320; entrà en vigur il
+1. da schaner 2007
 
 324
 
-integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
-CR dals 6 da december 2004 per il 1. da schaner 2005
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3320; entrà en vigur
+il 1. da schaner 2007
 
-325
+326
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 327
 
-versiun resp. abolì tenor l'art. 163 cifra 3 LItCCS; DG 210.100
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 328
 
-art. 41 OECG
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 329
 
-art. 161 e 162 abolids tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 330
 
-art. 161 e 162 abolids tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 331
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 332
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 333
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 334
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 335
 
-abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 336
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 337
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3320; entrà en vigur
+il 1. da schaner 2007
 
-339
-
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-340
-
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-341
+338
 
 versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
+339
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3321; entrà en vigur
+il 1. da schaner 2007
+
+340
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3321; entrà en vigur
+il 1. da schaner 2007
+
+341
+
+integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3321; entrà en
+vigur il 1. da schaner 2007
+
 342
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3321; entrà en
+vigur il 1. da schaner 2007
+
+343
+
+art. 40 OECG
 
 344
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun da la marginala tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess
+en vigur cun CR dals 6 da december 2004 per il 1. da schaner 2005
 
 345
 
-numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3321; entrà en vigur
+il 1. da schaner 2007
 
 346
 
@@ -6715,66 +7214,68 @@ versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'ar
 
 348
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 349
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
 
 350
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 48a, DER tar la lescha da taglia; DG 720.015
 
 351
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun CR
+dals 6 da december 2004 per il 1. da schaner 2005
 
 352
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
 
 353
 
-questa disposiziun daventa obsoleta pervi da l'aboliziun da l'art. 57 al. 3 LATD; l'eliminaziun entra en vigur il 1. da
-mars 2005; cf. art. 10b DERtLT
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3321; entrà en vigur
+il 1. da schaner 2007
 
 354
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3321; entrà en vigur
+il 1. da schaner 2007
 
 355
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 356
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+CS 281.1
 
 357
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun resp. abolì tenor l'art. 163 cifra 3 LItCCS; DG 210.100
 
 358
 
-integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
-CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
+art. 41 OECG
 
 359
 
-lescha federala dals 3 d'october 2003 davart la fusiun, la partiziun, la transfurmaziun ed il transferiment da facultad
-(lescha davart la fusiun, LFus), CS 221.301
+art. 161 e 162 abolids tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 360
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+art. 161 e 162 abolids tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 361
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 362
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 363
 
@@ -6782,114 +7283,105 @@ abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 364
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 365
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 366
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 367
 
-abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-368
-
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 369
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 370
 
-versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 371
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
-373
-
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
-
-374
-
-numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
-
-375
-
-DG 720.400
-
-376
+372
 
 versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
+374
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+375
+
+art. 53, DER tar la lescha da taglia; DG 720.015
+
+376
+
+numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
+
 377
 
-DG 720.350
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 378
 
-abolì tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 379
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 380
 
-DG 810.100
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 381
 
-versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 382
 
-DG 210.100
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 383
 
-DG 720.010
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 384
 
-art. 45–46 OECG
+abolì tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR dals
+6 da favrer 2007 retroactivamain per il 1. da schaner 2007
 
 385
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 386
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 387
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+388
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+389
 
 integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
 CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
 
-388
-
-lescha federala dals 3 d'october 2003 davart la fusiun, la partiziun, la transfurmaziun ed il transferiment da facultad
-
-(lescha davart la fusiun, LFus), CS 221.301
-389
-
-integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
-CR dals 6 da december 2004 per il 1. da schaner 2005
-
-390
-
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
 391
 
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 392
 
@@ -6897,41 +7389,165 @@ integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar 
 
 393
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+394
+
+abolì tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
 
 395
 
-integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
-CR dals 6 da december 2004 per il 1. da schaner 2005
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 396
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 397
 
-integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 398
 
-questa disposiziun correspunda a quella da l'art. 78c al. 1 LATD; cf. art. 10b al. 2 DERtLT
+abolì tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 399
 
-questa disposiziun correspunda a quella da l'art. 78c al. 2 LATD; cf. art. 10b al. 3 DERtLT
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 400
-
-integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
-
-401
 
 integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 402
 
-cun l'entrada en vigur vegn abolì l'art. 79 al. 3; vesair A 3 da l'artitgel 79
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
 
 403
+
+versiun tenor l'artitgel 230, alinea 2, cifra 1 PP, DG 350.000
+
+404
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+406
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+407
+
+numeraziun da la part tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
+
+408
+
+DG 720.400
+
+409
+
+versiun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+410
+
+DG 720.350
+
+411
+
+abolì tenor l'art. 104 cifra 2 da la lescha davart las vias, DG 807.100
+
+412
+
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+413
+
+DG 810.100
+
+414
+
+versiun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+415
+
+DG 210.100
+
+416
+
+DG 720.010
+
+417
+
+art. 45–46 OECG
+
+418
+
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+419
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+420
+
+integraziun tenor CCG dals 18 d'october 2005; M dals 29 d'avust 2005, 947; PCG 2005/2006, 543; mess en vigur cun
+CR dals 13 da favrer 2006 retroactivamain per il 1. da schaner 2006
+
+421
+
+lescha federala dals 3 d'october 2003 davart la fusiun, la partiziun, la transfurmaziun ed il transferiment da facultad
+(lescha davart la fusiun, LFus), CS 221.301
+
+422
+
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
+
+423
+
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+424
+
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+425
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+426
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+428
+
+integraziun tenor CCG dals 18 da zercladur 2004; M dals 9 da mars 2004, 211; PCG 2004/2005, 157; mess en vigur cun
+CR dals 6 da december 2004 per il 1. da schaner 2005
+
+429
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+430
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+431
+
+versiun tenor CCG dals 17 d'october 2006; M dals 8 d'avust 2006, 1155; PCG 2006/2007, 410; mess en vigur cun CR
+dals 6 da favrer 2007 retroactivamain per il 1. da schaner 2007
+
+432
+
+integraziun tenor il conclus dal pievel dals 10 da mars 1996; vesair A tar l'art. 1
+
+433
+
+integraziun tenor il conclus dal pievel dals 13 da zercladur 1999; vesair A tar l'art. 1 lit. b
+
+434
+
+abolì cun l'entrada en vigur da l'art. 79 al. 3; vesair A da l'art. 79 al. 3
+
+435
 
 CUL 1964, 441 e midadas tenor il register da materias DG
