@@ -1,26 +1,29 @@
 ---
 jurisdiction: "NW"
 number: "642.24"
-title: "Pauschaltarif (EWN-Tarif P 2003)"
+title: "Pauschalpreis (Preis P 2003)"
 lang: "de"
-version: "2003-03-13"
-source: "https://www.lexfind.ch/tolv/64923/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12550"
 format: "pdf"
 ---
 
-642.24 Pauschaltarif (EWN-Tarif P 2003)
-vom 13. März 2003
+642.24 Pauschalpreis (Preis P 2003)
+vom 24. November 2006 1
+Der Verwaltungsrat,
+gestützt auf Art. 6 Abs. 3 sowie Art. 12a Abs. 2 Ziffer 3 und 7 des EWN-Gesetzes 2 ,
+beschliesst:
 1.
 
 Anwendung
 
-1 Der vorliegende Tarif wird dort angewendet, wo Strom ohne Messeinrichtung abgegeben wird. Ein Anspruch auf den
-Pauschaltarif kann nicht geltend gemacht werden.
+1 Der vorliegende Preis wird dort angewendet, wo Strom ohne Messeinrichtung abgegeben wird. Ein Anspruch auf den
+Pauschalpreis kann nicht geltend gemacht werden.
 2 Die Stromabgabe erfolgt nur für Beleuchtungszwecke mit maximal drei Lampen oder für geringe Strombezüge bei
 speziellen Anwendungen wie z. B. öffentliche Sirenenanlagen, deren Stromverbrauch so gering ist, dass sich der Einbau
 eines Zählers nicht lohnt.
-3 In Zweifelsfällen entscheidet das EWN über den anzuwendenden Tarif.
+3 In Zweifelsfällen entscheidet das EWN über den anzuwendenden Preis.
 
 2.
 
@@ -45,11 +48,15 @@ Fr.
 23.65
 
 Preis (ohne Mehrwertsteuer) für einzelne Strassenlampen pro Lampe und Jahr:
-75 W 100 W
+75 W
+
+100 W
 
 125 W
 
-150 W 200 W
+150 W
+
+200 W
 
 bei halbnächtigem Betrieb
 
@@ -79,9 +86,9 @@ Das EWN kann auf diese Preise oder einzelne Preiselemente generelle Rabatte gew�
 3.
 
 Allgemeine Bestimmungen
+1 Der Bezug von Energie begründet, gemäss EWN-Reglement über die allgemeinen Bedingungen für die Netznutzung
 
-1 Der Bezug von Energie begründet, gemäss Reglement über die Abgabe elektrischer Energie des EWN,
-stillschweigend einen Liefervertrag.
+und die Abgabe elektrischer Energie vom 24.11.2006 3 , stillschweigend einen Liefervertrag.
 2 Die rechtliche Grundlage für die Festlegung der Preise bildet das EWN-Gesetz (rev. 1.9.2002).
 
 4.
@@ -93,21 +100,27 @@ Voraussetzungen für die Montage der Zähler hat der Kunde auf eigene Kosten zu 
 2 Bei leerstehenden Wohnungen und Objekten hat der Gebäudeeigentümer für allfälligen Stromverbrauch
 aufzukommen.
 3 Die Mahngebühr pro Stromrechnung wird für die zweite und jede weitere Mahnung verrechnet.
-4 Jahr im Sinne dieses Tarifes kann auch ein Zeitabschnitt von der Länge eines Jahres sein.
-5 Die Strompreise gemäss Ziffer 2 werden mit dem jeweils gültigen Mehrwertsteuersatz (momentan 7.6 %) belastet.
-6 Falls der Strom während der Geltungsdauer dieses Tarifes mit einer besonderen Abgabe oder Steuer (z. B.
-Energieabgabe) belastet wird, ist das EWN berechtigt, diese dem Kunden zu verrechnen.
+4 Jahr im Sinne dieses Preises kann auch ein Zeitabschnitt von der Länge eines Jahres sein.
+5 Die Strompreise gemäss Ziffer 2 werden mit dem jeweils gültigen Mehrwertsteuersatz belastet.
+6 Falls der Strom mit einer besonderen Abgabe oder Steuer (z. B. Energieabgabe) belastet wird, ist das EWN
+berechtigt, diese dem Kunden zu verrechnen.
 
 5.
 
 Gültigkeit
-1 Dieser Tarif tritt ab Frühling 2003 in Kraft.
-2 Mit dem Inkrafttreten dieses Tarifes wird der bisherige Tarif P 94 ausser Kraft gesetzt.
 
-Oberdorf, 13. März 2003
+Dieser Einheitspreis für Pauschalkunden tritt per 1. Januar 2007 anstelle des bisherigen Einheitstarifes für
+Pauschalkunden in Kraft.
 Endnoten
+
 1
 
-A 2003, 358
+A 2007, 424
 
-Der Verwaltungsrat EWN
+2
+
+NG 642.1
+
+3
+
+NG 642.12
