@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/118503/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/118511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -20,10 +20,10 @@ gestützt auf Artikel 108 Absatz 2 der Kantonsverfassung [BSG 101.1] (KV) und Ar
 Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11] und in Berücksichtigung der
 Übereinkunft vom 23. Dezember 1958/24. September 1979 zwischen den Ständen Bern und Solothurn
 betreffend die kirchlichen Verhältnisse in den evangelisch-reformierten Kirchgemeinden des
-Bucheggberges und der Bezirke Solothurn, Lebern und Kriegstetten [BSG 411.232.12] , sowie der
+Bucheggberges und der Bezirke Solothurn, Lebern und Kriegstetten [BSG 411.232.12], sowie der
 Übereinkunft vom 22. Januar/16. Februar 1889 mit dem hohen Stande Freiburg zu näherer Bestimmung
-der kirchlichen Verhältnisse der gemischten Gemeinden Ferenbalm, Kerzers und Murten [BSG 411.231.91]
-,
+der kirchlichen Verhältnisse der gemischten Gemeinden Ferenbalm, Kerzers und Murten [BSG
+411.231.91],
 auf Antrag des Regierungsrates,
 beschliesst:
 Art. 1
@@ -97,9 +97,8 @@ Langenthal
 Langenthal
 Untersteckholz
 
-Lotzwil
+Lotzwil [Fassung vom 8. 8. 2006]
 
-Gutenburg
 Lotzwil
 Obersteckholz
 Rütschelen
@@ -179,12 +178,12 @@ Einmündung Murtenstrasse. Nun stadtwärts westlich der Murtenstrasse entlang bi
 (exkl.: Murtenstrasse 1 bis 85, Freiburgstrasse 2 + 2a plus Friedbühlstrasse 7, 11 + 36). Vom Inselplatz
 der Mitte der Ziegler- und Schwarzenburgstrasse nach bis zur Gemeindegrenze zwischen Bern und Köniz,
 derselben entlang bis zur Ecke Könizbergwald/Schalenbodenholz, Punkt 602 (Landeskarte 1:25 000), und
-
 durch den Könizbergwald der Grenze der mit der Einwohnergemeinde Bern vereinigten früheren
 Einwohnergemeinde Bümpliz folgend bis zur Weissensteinstrasse. Anschliessend am Südrand der
 Weissensteinstrasse, zwischen den Liegenschaften Freiburgstrasse Nrn. 176 und 180 hindurch, südlich
 der Bahnlinie Bern–Freiburg und der westlichen Marche der Liegenschaft BN-Depot entlang, östlich der
 Badeanstalt Weyermannshaus vorbei und an den Bremgartenwald östlich der Einmündung der
+
 Stöckackerstrasse in die Murtenstrasse. Schliesslich folgt sie dem westlichen Rand des Bremgartenwaldes
 bis in die Wohlenstrasse.
 e Kirchgemeinde Heiliggeist
@@ -241,12 +240,12 @@ Wysslochsenke und den Egelsee, südöstlich der Liegenschaft Nr. 21 quer über d
 hintern (nordwestlichen) Marchen von Muristrasse Nr. 36 und Ensingerstrasse Nrn. 3–11 und den hintern
 (nordöstlichen) Marchen Brunnadernstrasse Nrn. 4 und 2 folgend, durch Seminarstrasse,
 Habsburgstrasse, zwischen den Liegenschaften Alpenstrasse Nrn. 23 und 25 an die Jungfraustrasse,
-
 dieser entlang zum Haus Englische Anlagen Nr. 5 (westliche Marche), von hier in gerader Linie zur Aare,
 von da dem Aareufer entlang nach Schwellenmätteli, Kirchenfeldbrücke, Fricktreppe, Badgasse,
 Bubenbergrain, Junkerngasshalde, Nydeggtreppe, Nydegggasse, Schutzmühle (einschliessend Haus
 Postgasse Nr. 10), von hier in gerader Richtung über die Aare, durch die Altenbergstrasse (Gebäude Nr. 3
 bis und mit Nr. 120) nach Altenbergsteg, über die Mitte der Rabbentaltreppe, zwischen den
+
 Liegenschaften Nrn. 69 und 71 bis zur Mitte der Rabbentalstrasse, dieser Strasse in östlicher Richtung
 entlang bis vor Haus Nr. 54, an dessen westlicher March hoch (unter Ausschluss von Oberweg und
 Sonnenbergstrasse Nrn. 17–21 ) bis zur Sonnenbergstrassenmitte und durch diese, die Schänzli- und
@@ -332,12 +331,12 @@ Diese umfasst die deutschsprachigen Konfessionsangehörigen in jenem Teil der Ei
 dessen westliche Grenze von der Einwohnergemeindegrenze gebildet wird (Vingelzberg–See–Zihl–
 Aarbergstrasse–Madretsch-Schüss). Am Ort, an welchem die Einwohnergemeindegrenze die MadretschSchüss verlässt, folgt die Kirchgemeindegrenze der Madretsch-Schüss weiter bis zur Wasserteilung
 (Stelle, an der sich die Schüss in drei Arme aufteilt). Von dort verläuft die Kirchgemeindegrenze in östlicher
-
 Richtung weiter in der Schüss (Mühleinsel inbegriffen) bis zur Mühlestrasse. Die Kirchgemeindegrenze
 zieht sich dann in nordwestlicher Richtung weiter, wobei sie in der Strassenmitte folgender Strassenzüge
 verläuft: Mühlestrasse–Grünweg–Bözingenstrasse–Redernweg–Hermann-Lienhard-Strasse bis zur
 Einmündung in die Reuchenettestrasse. Von hier aus zieht sich die Grenze in nördlicher Richtung
 zwischen den Liegenschaften Reuchenette-Strasse Nrn. 65 und 67 hinauf bis zur Bahnlinie. Dann verläuft
+
 die Grenze in nordöstlicher Richtung der Bahnlinie entlang (exklusiv des zur Kirchgemeinde Biel-Bözingen
 gehörenden und nördlich der Bahnlinie gelegenen Grundstückes Reuchenettestrasse Nr. 119) bis zum
 Punkt, wo die Bahnlinie die Schüss überquert. Von dort folgt die Kirchgemeindegrenze der Schüss in
@@ -397,12 +396,12 @@ zum Schnitt mit der nördlichen Grenze dieser Bahnparzelle, sodann dieser in ös
 bis zur Schüss, von da längs der Grenze des Burgerwaldes Biel Grundbuchblätter Nrn. 5560, 5559 und
 6745 bis zum Aufstoss auf die Amtsgrenze Biel/Courtelary bzw. der Grenze zwischen den
 Einwohnergemeinden Biel und Vauffelin. Im Norden: Von diesem Punkt aus in östlicher Richtung längs der
-
 Amtsgrenze Biel/Courtelary, bzw. Einwohnergemeindegrenzen Biel/Vauffelin bis zum Aufstoss auf die
 Gemeindegrenzen Biel/Pieterlen.
 e Paroisse de Bienne-Pasquart [Fassung vom 16. 4. 2003]
 Diese umfasst den nordwestlichen Teil der Einwohnergemeinde Biel, der wie folgt umgrenzt ist: Seeufer
 bis zur Gemeindegrenze Nidau (Vingelz inbegriffen), zudem: die Murtenstrasse, der Obere Quai bis zur
+
 Fabrik Omega, die Gurzelenstrasse, die Reuchenettestrasse bis zur Pilatusstrasse, ferner das nordwärts
 der Reuchenettestrasse gelegene Gebiet und die Einwohnergemeinde Evilard (Magglingen inbegriffen).
 f Paroisse française de Bienne-Madretsch
@@ -421,14 +420,12 @@ Kirchgemeinden
 
 Einwohnergemeinden
 
-5. Amtsbezirk
-Büren
+5. Amtsbezirk Büren
 Arch
 
 Arch
 
-Büren a.d.A. und
-Meienried
+Büren a.d.A. und Meienried
 
 Büren an der Aare
 Meienried
@@ -448,10 +445,13 @@ Leuzigen
 
 Leuzigen
 
-Oberwil bei Büren Oberwil bei Büren
+Oberwil bei Büren
+
+Oberwil bei Büren
 (ferner die solothurnischen Gemeinden
 Schnottwil, Biezwil, Lüterswil, Gossliwil
 und Bibern)
+
 Pieterlen
 
 Meinisberg
@@ -465,16 +465,16 @@ Wengi b. Büren
 
 Wengi b. Büren
 
-6. Amtsbezirk
-Burgdorf
-Burgdorf
-
+6. Amtsbezirk Burgdorf
 Burgdorf
 
-Hasle bei
-Hasle bei Burgdorf und das Gebiet Hinterbiembach in der Exklave Lauterbach
-Burgdorf [Fassung der Einwohnergemeinde Lützelflüh, ohne Brüschhüsli
-vom 16. 4. 2003]
+Burgdorf
+
+Hasle bei Burgdorf [Fassung vom 16. 4. 2003]
+
+Hasle bei Burgdorf und das Gebiet
+Hinterbiembach in der Exklave Lauterbach der
+Einwohnergemeinde Lützelflüh, ohne Brüschhüsli
 
 Heimiswil
 
@@ -510,35 +510,33 @@ Krauchthal
 
 Krauchthal
 
-Oberburg
+Oberburg [Fassung vom 16. 4. 2003]
 
-Oberburg und die Exklave Lauterbach der Einwohnergemeinde Lützelflüh, ohne
+Oberburg und die Exklave Lauterbach der
+Einwohnergemeinde Lützelflüh, ohne
 Hinterbiembach, aber inkl. Brüschhüsli
-
-[Fassung vom 16.
-4. 2003]
 
 Wynigen
 
 Rumendingen
 Wynigen
 
-7. Amtsbezirk
-Courtelary
-CorgémontCortébert
+7. Amtsbezirk Courtelary
+Corgémont-Cortébert
 
 Corgémont
 Cortébert
 
-Corgémont
-Diese umfasst die deutschsprachigen Konfessionsangehörigen der
-Unteres St.
-(französischen) Kirchgemeinden Corgémont-Cortébert, Courtelary-Cormoret,
-Immertal,
-Sonceboz-Sombeval und Péry
-deutschsprachige
-Kirchgemeinde
-CourtelaryCormoret
+Corgémont Unteres St. Immertal,
+deutschsprachige Kirchgemeinde
+
+Diese umfasst die deutschsprachigen
+Konfessionsangehörigen der (französischen)
+Kirchgemeinden Corgémont-Cortébert,
+Courtelary-Cormoret, Sonceboz-Sombeval und
+Péry
+
+Courtelary-Cormoret
 
 Cormoret
 Courtelary
@@ -564,12 +562,14 @@ Saint-Imier
 
 Saint-Imier
 
-Saint-Imier,
-Diese umfasst die deutschsprachigen Konfessionsangehörigen der
-deutschsprachige (französischen) Kirchgemeinden La Ferrière, Renan BE, Sonvilier, Saint-Imier
-Kirchgemeinde
-und Villeret
-SoncebozSombeval
+Saint-Imier, deutschsprachige Kirchgemeinde
+
+Diese umfasst die deutschsprachigen
+Konfessionsangehörigen der (französischen)
+Kirchgemeinden La Ferrière, Renan BE, Sonvilier,
+Saint-Imier und Villeret
+
+Sonceboz-Sombeval
 
 Sonceboz-Sombeval
 
@@ -592,9 +592,7 @@ Villeret
 
 Villeret
 
-8. Amtsbezirk
-Erlach
-
+8. Amtsbezirk Erlach
 Erlach-Tschugg
 
 Erlach
@@ -612,34 +610,24 @@ Ins
 Müntschemier
 Treiten
 
-SiselenFinsterhennen
+Siselen-Finsterhennen
 
 Finsterhennen
 Siselen
 
-Vinelz-Lüscherz
+Vinelz-Lüscherz [Fassung vom 16. 4. 2003]
 
 Lüscherz
 Vinelz
 
-[Fassung vom 16.
-4. 2003]
-
-9. Amtsbezirk
-Fraubrunnen
+9. Amtsbezirk Fraubrunnen
 Bätterkinden
 
 Bätterkinden
 
-GrafenriedFraubrunnen
-
-Fraubrunnen
+Grafenried-Fraubrunnen [Fassung vom 16. 4. 2003] Fraubrunnen
 Grafenried
-
-[Fassung vom 16.
-4. 2003]
-
-JegenstorfUrtenen
+Jegenstorf-Urtenen
 
 Ballmoos
 Jegenstorf
@@ -658,27 +646,32 @@ Büren zum Hof
 Limpach
 Schalunen
 
-Bernisch-Messen Etzelkofen
+Bernisch-Messen
+
+Etzelkofen
 Mülchi
 Ruppoldsried
 Scheunen (ohne Oberscheunen)
-(zur bernisch-solothurnischen Kirchgemeinde Messen gehören ferner die
-solothurnischen Gemeinden Messen, Brunnental, Balm bei Messen,
-Oberramsern und Gächliwil)
-Münchenbuchsee- Deisswil bei Münchenbuchsee
-Moosseedorf
+(zur bernisch-solothurnischen Kirchgemeinde
+Messen gehören ferner die solothurnischen
+Gemeinden Messen, Brunnental, Balm bei
+Messen, Oberramsern und Gächliwil)
+
+Münchenbuchsee-Moosseedorf
+
+Deisswil bei Münchenbuchsee
 Diemerswil
 Moosseedorf
 Münchenbuchsee
 Wiggiswil
+
 Utzenstorf
 
 Utzenstorf
 Wiler bei Utzenstorf
 Zielebach
 
-10. Amtsbezirk
-Frutigen
+10. Amtsbezirk Frutigen
 Adelboden
 
 Adelboden
@@ -691,22 +684,21 @@ Krattigen
 Frutigen
 
 Frutigen
-Zur Kirchgemeinde Frutigen gehören ferner Schwandi und Wengi (Gemeinde
-Reichenbach im Kandertal)
+Zur Kirchgemeinde Frutigen gehören ferner
+Schwandi und Wengi (Gemeinde Reichenbach im
+Kandertal)
 
-KandergrundKandersteg
+Kandergrund-Kandersteg
 
 Kandergrund
 Kandersteg
 
-Reichenbach im
-Kandertal
+Reichenbach im Kandertal
 
-Reichenbach im Kandertal (ohne Schwandi und Wengi, die kirchlich zu Frutigen
-gehören)
+Reichenbach im Kandertal (ohne Schwandi und
+Wengi, die kirchlich zu Frutigen gehören)
 
-11. Amtsbezirk
-Interlaken
+11. Amtsbezirk Interlaken
 Beatenberg
 
 Beatenberg
@@ -743,9 +735,10 @@ Lauterbrunnen
 
 Lauterbrunnen
 
-LeissigenDärligen
-Därligen [Fassung Leissigen
-vom 16. 4. 2003]
+Leissigen-Därligen [Fassung vom 16. 4. 2003]
+
+Därligen
+Leissigen
 
 Ringgenberg
 
@@ -756,19 +749,21 @@ Unterseen
 
 Unterseen
 
-12. Amtsbezirk
-Konolfingen
+12. Amtsbezirk Konolfingen
 Biglen
 
 Arni
 Biglen
 Landiswil
 
-Grosshöchstetten Bowil
+Grosshöchstetten
+
+Bowil
 Grosshöchstetten
 Mirchel
 Oberthal
 Zäziwil
+
 Konolfingen
 
 Häutligen
@@ -787,9 +782,7 @@ Rubigen
 Tägertschi
 Trimstein
 
-Oberdiessbach
-[Fassung vom 26.
-11. 2003]
+Oberdiessbach [Fassung vom 26. 11. 2003]
 
 Aeschlen b. Oberdiessbach
 Bleiken bei Oberdiessbach
@@ -807,9 +800,7 @@ Walkringen
 
 Walkringen
 
-Wichtrach
-[Fassung vom 26.
-11. 2003]
+Wichtrach [Fassung vom 26. 11. 2003]
 
 Kiesen
 Oppligen
@@ -819,31 +810,29 @@ Worb
 
 Worb
 
-13. Amtsbezirk
-Laupen
-Bernisch und
-freiburgisch
-Ferenbalm
-[Fassung vom 16.
-4. 2003]
+13. Amtsbezirk Laupen
+
+Bernisch und freiburgisch Ferenbalm [Fassung
+vom 16. 4. 2003]
 
 Ferenbalm
-(ferner die freiburgischen Einwohnergemeinden Agriswil, Ried (teilweise),
-Büchslen, Gempenach, Ulmiz sowie Wallenbuch der Einwohnergemeinde
+(ferner die freiburgischen Einwohnergemeinden
+Agriswil, Ried (teilweise), Büchslen, Gempenach,
+Ulmiz sowie Wallenbuch der Einwohnergemeinde
 Gurmels)
 
 Frauenkappelen
 
 Frauenkappelen
 
-Bernisch und
-freiburgisch
-Kerzers
+Bernisch und freiburgisch Kerzers
 
 Golaten
 Gurbrü
-Wileroltigen (zur bernisch-freiburgischen Kirchgemeinde Kerzers gehören ferner
-die freiburgischen Einwohnergemeinden Fräschels und Kerzers)
+Wileroltigen (zur bernisch-freiburgischen
+Kirchgemeinde Kerzers gehören ferner die
+freiburgischen Einwohnergemeinden Fräschels
+und Kerzers)
 
 Laupen
 
@@ -854,7 +843,7 @@ Mühleberg
 
 Mühleberg
 
-MünchenwilerClavaleyres,
+Münchenwiler-Clavaleyres,
 Bernisch Murten
 
 Clavaleyres
@@ -864,8 +853,7 @@ Neuenegg
 
 Neuenegg
 
-14. Amtsbezirk
-Moutier
+14. Amtsbezirk Moutier
 Bévilard
 
 Bévilard
@@ -892,13 +880,18 @@ Moutier
 Perrefitte
 Roches BE
 
-Moutier,
-Diese umfasst die deutschsprachigen Konfessionsangehörigen der
-deutschsprachige (französischsprachigen) Kirchgemeinden Moutier, Court, Bévilard und Grandval
-Kirchgemeinde
-sowie der Einwohnergemeinden Seehof und Schelten (Schelten ist innerhalb der
-Kirchgemeinde als Unterabteilung konstituiert und durch Pastorationsvertrag mit
-der Kirchgemeinde Delémont verbunden)
+Moutier, deutschsprachige Kirchgemeinde
+
+Diese umfasst die deutschsprachigen
+Konfessionsangehörigen der
+(französischsprachigen) Kirchgemeinden Moutier,
+Court, Bévilard und Grandval sowie der
+Einwohnergemeinden Seehof und Schelten
+(Schelten ist innerhalb der Kirchgemeinde als
+Unterabteilung konstituiert und durch
+Pastorationsvertrag mit der Kirchgemeinde
+Delémont verbunden)
+
 Reconvilier
 
 Loveresse
@@ -920,13 +913,14 @@ Bellelay (Gemeinde Saicourt)
 Le Fuet (Gemeinde Saicourt)
 Tavannes
 
-Tavannes,
-Diese umfasst die deutschsprachigen Konfessionsangehörigen der
-deutschsprachige (französischsprachigen) Kirchgemeinden Tavannes, Reconvilier, Sornetan und
-Kirchgemeinde
-Tramelan.
-15. Amtsbezirk La
-Neuveville
+Tavannes, deutschsprachige Kirchgemeinde
+
+Diese umfasst die deutschsprachigen
+Konfessionsangehörigen der
+(französischsprachigen) Kirchgemeinden
+Tavannes, Reconvilier, Sornetan und Tramelan.
+
+15. Amtsbezirk La Neuveville
 Diesse
 
 Diesse
@@ -941,8 +935,7 @@ Nods
 
 Nods
 
-16. Amtsbezirk
-Nidau
+16. Amtsbezirk Nidau
 Bürglen
 
 Aegerten
@@ -982,19 +975,19 @@ Hermrigen
 Mörigen
 Täuffelen
 
-Twann, Tüscherz- Tüscherz-Alfermée
-Alfermée [Fassung Twann
-vom 16. 4. 2003]
+Twann, Tüscherz-Alfermée [Fassung vom 16. 4.
 
-Walperswil-Bühl
-[Fassung vom 16.
-4. 2003]
+Tüscherz-Alfermée
+Twann
+
+2003]
+
+Walperswil-Bühl [Fassung vom 16. 4. 2003]
 
 Bühl
 Walperswil
 
-17. Amtsbezirk
-Niedersimmental
+17. Amtsbezirk Niedersimmental
 Därstetten
 
 Därstetten
@@ -1025,8 +1018,7 @@ Wimmis
 
 Wimmis
 
-18. Amtsbezirk
-Oberhasli
+18. Amtsbezirk Oberhasli
 Gadmen
 
 Gadmen
@@ -1045,8 +1037,7 @@ Hasliberg
 Meiringen
 Schattenhalb
 
-19. Amtsbezirk
-Obersimmental
+19. Amtsbezirk Obersimmental
 Boltigen
 
 Boltigen
@@ -1063,19 +1054,20 @@ Zweisimmen
 
 Zweisimmen
 
-20. Amtsbezirk
-Saanen
-Gsteig bei Gstaad Gsteig bei Gstaad
-Lauenen
+20. Amtsbezirk Saanen
+Gsteig bei Gstaad
+
+Gsteig bei Gstaad
 
 Lauenen
 
-Saanen
+Lauenen
 
 Saanen
 
-21. Amtsbezirk
-Schwarzenburg
+Saanen
+
+21. Amtsbezirk Schwarzenburg
 Albligen
 
 Albligen
@@ -1084,21 +1076,16 @@ Guggisberg
 
 Guggisberg
 
-Rüschegg
+Rüschegg [Fassung vom 16. 4. 2003]
 
 Rüschegg
 
-[Fassung vom 16.
-4. 2003]
-
 Wahlern
-22. Amtsbezirk
-Seftigen
 
 Wahlern
 
-Belp, Belpberg
-und Toffen
+22. Amtsbezirk Seftigen
+Belp, Belpberg und Toffen
 
 Belp
 Belpberg
@@ -1108,8 +1095,11 @@ Gerzensee
 
 Gerzensee
 
-Gurzelen-Seftigen Gurzelen
+Gurzelen-Seftigen
+
+Gurzelen
 Seftigen
+
 Kehrsatz
 
 Kehrsatz
@@ -1147,21 +1137,17 @@ Wattenwil-Forst
 Forst (Amtsbezirk Thun)
 Wattenwil
 
-Zimmerwald
+Zimmerwald [Fassung vom 26. 11. 2003]
 
 Niedermuhlern
 Wald BE
 
-[Fassung vom 26.
-11. 2003]
+23. Amtsbezirk Signau
 
-23. Amtsbezirk
-Signau
-Eggiwil [Fassung
-vom 16. 4. 2003]
+Eggiwil [Fassung vom 16. 4. 2003]
 
-Eggiwil, ohne die unter Schangnau aufgeführten Teilgebiete von Pfaffenmoos
-und Siehen
+Eggiwil, ohne die unter Schangnau aufgeführten
+Teilgebiete von Pfaffenmoos und Siehen
 
 Langnau i. E.
 
@@ -1171,8 +1157,7 @@ Lauperswil
 
 Lauperswil
 
-Röthenbach im
-Emmental
+Röthenbach im Emmental
 
 Röthenbach im Emmental
 
@@ -1180,14 +1165,14 @@ Rüderswil
 
 Rüderswil
 
-Schangnau
-[Fassung vom 16.
-4. 2003]
+Schangnau [Fassung vom 16. 4. 2003]
 
-Schangnau, ferner von der Einwohnergemeinde Eggiwil die an Schangnau
-anliegenden Teilgebiete von Pfaffenmoos und Siehen mit folgenden
-Grundstücknummern: 1103, 1106, 1195, 1108, 1083, 1080, 1079, 1081, 1094,
-1093, 1097, 1089, 536, 580
+Schangnau, ferner von der Einwohnergemeinde
+Eggiwil die an Schangnau anliegenden
+Teilgebiete von Pfaffenmoos und Siehen mit
+folgenden Grundstücknummern: 1103, 1106,
+1195, 1108, 1083, 1080, 1079, 1081, 1094, 1093,
+1097, 1089, 536, 580
 
 Signau
 
@@ -1195,23 +1180,25 @@ Signau
 
 Trub
 
-Trub (ohne das zur Kirchgemeinde Trubschachen gehörende Gebiet)
+Trub (ohne das zur Kirchgemeinde Trubschachen
+gehörende Gebiet)
 
 Trubschachen
 
 Trubschachen
-Die Kirchgemeinde Trubschachen umfasst ferner von der Einwohnergemeinde
-Trub:
-–
+Die Kirchgemeinde Trubschachen umfasst ferner
+von der Einwohnergemeinde Trub:
 –
 
 das Gebiet links der Ilfis
-rechts der Ilfis das Gebiet Hämelbach-Risisegg, entsprechend der von
-den Kirchgemeinden Trub und Trubschachen im Jahre 1929
-festgelegten Grenze.
 
-24. Amtsbezirk
-Thun
+–
+
+rechts der Ilfis das Gebiet HämelbachRisisegg, entsprechend der von den
+Kirchgemeinden Trub und Trubschachen
+im Jahre 1929 festgelegten Grenze.
+
+24. Amtsbezirk Thun
 Amsoldingen
 
 Amsoldingen
@@ -1228,10 +1215,11 @@ Buchen
 
 Homberg
 Teuffenthal BE
-Horrenbach-Buchen (ohne den Bezirk Inner-Horrenbach, östlich des Hutgrabens,
-der zur Kirchgemeinde Schwarzenegg gehört)
-Dagegen gehört ferner zur Kirchgemeinde Buchen von der Einwohnergemeinde
-Sigriswil die Ortschaft Reust
+Horrenbach-Buchen (ohne den Bezirk InnerHorrenbach, östlich des Hutgrabens, der zur
+Kirchgemeinde Schwarzenegg gehört)
+Dagegen gehört ferner zur Kirchgemeinde
+Buchen von der Einwohnergemeinde Sigriswil die
+Ortschaft Reust
 
 Buchholterberg
 
@@ -1253,11 +1241,14 @@ Schwarzenegg
 Eriz
 Oberlangenegg
 Unterlangenegg
-Inner-Horrenbach östlich des Hutgrabens (zur Einwohnergemeinde HorrenbachBuchen gehörend)
+Inner-Horrenbach östlich des Hutgrabens (zur
+Einwohnergemeinde Horrenbach-Buchen
+gehörend)
 
 Sigriswil
 
-Sigriswil (ohne die Ortschaft Reust, die der Kirchgemeinde Buchen zugeteilt ist)
+Sigriswil (ohne die Ortschaft Reust, die der
+Kirchgemeinde Buchen zugeteilt ist)
 
 Steffisburg
 
@@ -1341,16 +1332,15 @@ Walterswil BE
 
 Wasen i. E.
 
-Sumiswald, ohne den unter der Kirchgemeinde Sumiswald umschriebenen
-Kirchgemeindeteil
+Sumiswald, ohne den unter der Kirchgemeinde
+Sumiswald umschriebenen Kirchgemeindeteil
 Sumiswald
 
 Wyssachen
 
 Wyssachen
 
-26. Amtsbezirk
-Wangen
+26. Amtsbezirk Wangen
 Herzogenbuchsee
 
 Berken
@@ -1386,15 +1376,13 @@ Seeberg
 
 Seeberg
 
-Wangen an der
-Aare
+Wangen an der Aare
 
 Walliswil bei Wangen
 Wangen an der Aare
 Wangenried
 
 Art. 2
-
 Gesamtkirchgemeinden
 Im Sinne von Artikel 12 des Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11]
 bestehen in Bern, Biel und Thun evangelisch-reformierte Gesamtkirchgemeinden, die in Artikel 1 näher
@@ -1422,13 +1410,15 @@ ohne weiteres auch für die Kirchgemeinden.
 2 Fällt eine Kirchgemeindegrenze nicht mit jener einer Einwohnergemeinde zusammen, gelten die
 
 folgenden Bestimmungen:
-a
 
-b
+a
 
 Durchschneidet die Grenze ein Grundstück, muss sie verlegt werden. Die neue Grenze verläuft
 entweder entlang einer Grundstückgrenze oder einer natürlichen Grenze (Bachbett, Weg,
 Strasse, Eisenbahn).
+
+b
+
 Grenzen gemäss Buchstabe a können durch Verfügung der zuständigen Stelle der Justiz-,
 Gemeinde- und Kirchendirektion verlegt werden,
 1. wenn die beteiligten Kirchgemeinden und die unmittelbar betroffenen stimmberechtigten
@@ -1445,7 +1435,12 @@ Im Namen des Grossen Rates
 Die Vizepräsidentin: Keller-Beutler
 Der Staatsschreiber: Nuspliger
 Anhang
-2. 12. 1999 GRB BAG 00–3, in Kraft am 1. 1. 2000
+2.12.1999 GRB
+BAG 00–3, in Kraft am 1. 1. 2000
 Änderungen
-16. 4. 2003 GRB BAG 03–91, in Kraft am 1. 1. 2004
-26. 11. 2003 GRB BAG 03–116, in Kraft am 1. 1. 2004
+16.4.2003 GRB
+BAG 03–91, in Kraft am 1. 1. 2004
+26.11.2003 GRB
+BAG 03–116, in Kraft am 1. 1. 2004
+8.8.2006 GRB
+BAG 06–98, in Kraft am 1. 1. 2007
