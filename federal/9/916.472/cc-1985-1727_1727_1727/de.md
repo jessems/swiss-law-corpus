@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20060801-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für Veterinärwesen
 916.472
 
 (GebV-BVET)1
-vom 30. Oktober 1985 (Stand am 4. Juli 2006)
+vom 30. Oktober 1985 (Stand am 2. August 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 5 des Tierschutzgesetzes vom 9. März 19782,
@@ -849,7 +849,7 @@ der Gebührentarif vom 1. April 197254 für die grenztierärztliche Untersuchung
 Übergangsbestimmung
 
 Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden
-sind , gilt die bisherige Gebührenverordnung55.
+sind, gilt die bisherige Gebührenverordnung55.
 Art. 27
 
 Inkrafttreten
@@ -967,8 +967,8 @@ Anhang56
 
 Landwirtschaft
 
-Eingefügt durch Ziff. II der V vom 8. März 2002 (AS 2002 1422). Bereinigt durch Ziff. II der V vom 9. April 2003 (AS 2003 1598) und Ziff. III der V vom
-23. Juni 2004 (AS 2004 3113).
+Eingefügt durch Ziff. II der V vom 8. März 2002 (AS 2002 1422). Bereinigt durch Ziff. II der V vom 9. April 2003 (AS 2003 1598), Ziff. III der V vom
+23. Juni 2004 (AS 2004 3113) sowie Anhang 4 Ziff. II 15 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2995).
 
 1100
 
@@ -1258,7 +1258,7 @@ ex 0307. 1000/2100, Weichtiere und andere wirbellose Wassertiere
 5100, 6000,
 9100
 
-0301. 9100/9990
+0301. 9100/9980
 ex 0306. 2100/2900
 
 24.—
@@ -1384,7 +1384,7 @@ Zolltarifnummer
 
 0305. 1000/6990
 
-0304. 1010/9090
+0304. 1100/9990
 
 0303. 1100/8000
 
@@ -1394,7 +1394,7 @@ Zolltarifnummer
 
 ex 0209. 0011/0020
 
-0208. 1000/9080
+0208. 1000/9090
 
 0207. 1110/3699
 
@@ -1599,8 +1599,8 @@ roh (nicht ausgeschmolzen)
 Würste und ähnliche Erzeugnisse, aus Fleisch, Schlacht48.—
 nebenprodukten oder Blut; Nahrungsmittelzubereitungen auf
 der Grundlage dieser Erzeugnisse
-Andere Zubereitungen und Konserven aus Fleisch, Schlach- 48.—
-tnebenprodukten oder Blut
+Andere Zubereitungen und Konserven aus Fleisch, Schlacht- 48.—
+nebenprodukten oder Blut
 Fischzubereitungen und Fischkonserven; Kaviar und
 48.—
 Kaviarersatz aus Fischeiern zubereitet
@@ -1855,9 +1855,6 @@ Gebühren des Bundesamtes für Veterinärwesen
 
 18
 
-1501. 0012/0013,
-0022/0023
-
 ex 0508. 0010
 0508. 0091
 ex 0508. 0099
@@ -1876,14 +1873,26 @@ ex 0511. 9190
 
 24.—
 
-—.25
-—.25
-—.25
-—.25
-
-—.25
+—
+—
+—
+—
 
 —
+—
+
+—
+
+—
+
+280.—
+
+280.—
+
+—.25
+—.25
+—.25
+—.25
 
 —.25
 —.25
@@ -1899,34 +1908,14 @@ brutto
 
 —.04
 
-—
-—
-—
-—
-
-—
-—
-
-—
-
-—
-
-280.—
-
-280.—
-
 je Ei
 
 24.—
-
 24.—
-24.—
-24.—
-24.—
-
 24.—
 24.—
 
+24.—
 24.—
 
 24.—
@@ -1935,7 +1924,7 @@ je Ei
 
 24.—
 
-—.25
+24.—
 
 —.25
 —.25
@@ -2000,11 +1989,9 @@ Garnelenschalen, auch gemahlen
 Muschelschalen
 24.—
 Waren tierischen Ursprungs, anderweit weder genannt noch 24.—
-inbegriffen; nichtlebende Tiere und Teile davon, der Tarifnummern 0101 bis 0105, andere Klauentiere, Federwild
+inbegriffen; nicht lebende Tiere und Teile davon, der Tarifnummern 0101 bis 0105, andere Klauentiere, Federwild
 sowie Tiere des Kapitels 03 sowie Mäuse, Ratten und Teile
 davon
-Fette und Öle und ihre Fraktionen (einschliesslich Schmalz- 24.—
-stearin, Schmalzöl, Oleostearin, Oleomargarin und Talgöl,
 
 Fischeier, zur menschlichen Ernährung nicht geeignet
 
@@ -2029,27 +2016,22 @@ ex 2309. 1010/1099,
 ex 3503. 0000
 ex 4205. 0090
 
-Wollfett und daraus stammende Fettstoffe, einschliesslich
-Lanolin); Zubereitungen aus solchen Fetten, Ölen,
-Fraktionen und dergleichen; Rückstände aus der
-Verarbeitung von solchen Fetten, Ölen, Fraktionen und
-dergleichen
+—
 
-1502. 0011/0019
-1503. 0010
-1505. 0011, 0091
-ex 1506. 0011/0019
-ex 1516. 1010
-1517. 1010, 9010
-1518. 0098
-ex 1522. 0000
-2301. 1011/1019,
-2010
-
+Mehl, Pulver und Agglomerate in Form von Pellets, von
+Fleisch, Schlachtnebenprodukten, Fischen, Krebstieren,
+Weichtieren oder anderen wirbellosen Wassertieren, zur
+menschlichen Ernährung nicht geeignet; Grieben
+Tierfutter mit Bestandteilen tierischer Herkunft (andere als
+Milchbestandteile)
 24.—
 24.—
 
 24.—
+
+Rindergelatine
+Kauspielzeug, aus ungegerbten Klauentierhäuten, ohne
+Zusatzstoffe, für Hunde
 
 e. Verschiedene Stoffe. die Träger von
 Seuchenerregern sein können
@@ -2062,9 +2044,30 @@ Pulver von Labmagen zur Käseherstellung
 
 —
 
-—
+Fette und Öle und ihre Fraktionen (einschliesslich Schmalz- 24.—
+stearin, Schmalzöl, Oleostearin, Oleomargarin und Talgöl,
+Wollfett und daraus stammende Fettstoffe, einschliesslich
+Lanolin); Zubereitungen aus solchen Fetten, Ölen,
+Fraktionen und dergleichen; Rückstände aus der
+Verarbeitung von solchen Fetten, Ölen, Fraktionen und
+dergleichen
+
+1501. 0012/0013,
+0022/0023
+1502. 0011/0019
+1503. 0010
+1505. 0011, 0091
+ex 1506. 0011/0019
+ex 1516. 1010
+1517. 1010, 9010
+1518. 0098
+ex 1522. 0000
+2301. 1011/1019,
+2010
+
 —
 
+—
 —
 
 —
@@ -2072,6 +2075,8 @@ Pulver von Labmagen zur Käseherstellung
 —.25
 
 —.25
+—.25
+
 —.25
 
 —.25
@@ -2081,6 +2086,8 @@ Pulver von Labmagen zur Käseherstellung
 24.—
 
 24.—
+24.—
+
 24.—
 
 24.—
@@ -2093,6 +2100,8 @@ pro Sendung
 —.25
 
 —.25
+—.25
+
 —.25
 
 —.25
@@ -2119,79 +2128,31 @@ pro Sendung
 
 Herkunft: Europäische Gemeinschaft, Norwegen
 
-Rindergelatine
-Kauspielzeug, aus ungegerbten Klauentierhäuten, ohne
-Zusatzstoffe, für Hunde
-
-Mehl, Pulver und Agglomerate in Form von Pellets, von
-Fleisch, Schlachtnebenprodukten, Fischen, Krebstieren,
-Weichtieren oder anderen wirbellosen Wassertieren, zur
-menschlichen Ernährung nicht geeignet; Grieben
-Tierfutter mit Bestandteilen tierischer Herkunft (andere als
-Milchbestandteile)
-
 Bezeichnung der Ware
 
 Zolltarifnummer
 
 Gebühren des Bundesamtes für Veterinärwesen
 
+Bezeichnung der Ware
+
 20
 
-ex 0502. 1000/9000
-ex 0503. 0010/0090
-ex 0505. 1010, 9019/
-9090
-ex 0506. 1000/9000
-ex 0507. 1000/9000
-ex 4101. 2000/9000
-ex 4102. 1000/2900
-ex 4103. 1000/9000
-ex 4301. 3000, 6000/
-9000
-ex 5101. 1100/1900
-ex 5102. 1100/2000
-ex 5103. 1000/3000
-ex 0510. 0000
-Tierische Stoffe, die zur Herstellung von Arzneiwaren
-verwendet werden
-ex 3002. 1000, 3000/ Immunbiologische Erzeugnisse zur Verwendung an Tieren
-9000
-ex 3002. 9000
-Tierpathogene Keime
-—
-—
+—.25
 
-24.—
-24.—
+—.25
 
+—.25
+20.—
 1000.—
 
-20.—
-
-—.25
-
-—.25
-
 —
 
 —
 
-—.25
-
 —
-
-24.—
-
-Waren tierischen Ursprungs, anderweit weder genannt noch 24.—
-inbegriffen; nichtlebende Tiere und Teile davon, der Tarifnummern 0101 bis 0105 sowie andere Klauentiere und
-Federwild (nichtlebende und Teile davon, zu anderen als zu
-Futterzwecken), ausgenommen Mäuse, Ratten, Meerschweinchen, Goldhamster, Kanarienvögel und Teile davon
-Rohe Häute, Felle, Borsten, Haare, Wolle, Knochen, Hufe, 24.—
-Klauen, Hörner, Trophäen von Klauentieren und Tieren der
-Pferdegattung sowie Vogelbälge, Federn
-
-ex 0511. 9990
+—
+—
 
 24.—
 
@@ -2234,33 +2195,58 @@ Landwirtschaft
 
 Herkunft: Europäische Gemeinschaft, Norwegen
 
-Bezeichnung der Ware
+Waren tierischen Ursprungs, anderweit weder genannt noch 24.—
+inbegriffen; nicht lebende Tiere und Teile davon, der Tarifnummern 0101 bis 0105 sowie andere Klauentiere und
+Federwild (nicht lebende und Teile davon, zu anderen als zu
+Futterzwecken), ausgenommen Mäuse, Ratten, Meerschweinchen, Goldhamster, Kanarienvögel und Teile davon
+ex 0502. 1000/9000 Rohe Häute, Felle, Borsten, Haare, Wolle, Knochen, Hufe, 24.—
+ex 0505. 1010, 9019/ Klauen, Hörner, Trophäen von Klauentieren und Tieren der
+Pferdegattung sowie Vogelbälge, Federn
+9090
+ex 0506. 1000/9000
+ex 0507. 1000/9000
+ex 4101. 2000/9000
+ex 4102. 1000/2900
+ex 4103. 1000/9000
+ex 4301. 3000, 6000/
+9000
+ex 5101. 1100/1900
+ex 5102. 1100/2000
+ex 5103. 1000/3000
+ex 0510. 0000
+Tierische Stoffe, die zur Herstellung von Arzneiwaren
+24.—
+verwendet werden
+ex 3002. 1000, 3000/ Immunbiologische Erzeugnisse zur Verwendung an Tieren 24.—
+9000
+ex 3002. 9000
+Tierpathogene Keime
+24.—
+
+ex 0511. 9990
 
 Zolltarifnummer
 
 916.472
 
-—
-
 24.—
-
-24.—
-
-Tierische Abfälle zur Entsorgung
 
 f. Warenkontrollen nach dem
 Artenschutz-Übereinkommen
 Fette und Öle und ihre Fraktionen von Walen, auch
 raffiniert, aber nicht chemisch modifiziert (ausgenommen
 Medizinallebertran)
+Walrat (Spermaceti)
 
-ex 0502. 1000/9000
-ex 0504. 0039/0090
-ex 0505. 9019/9090
-ex 0506. 1000/9000
-ex 0507. 1000/9000
-ex 0508. 0010, 0099
-ex 0511. 9190, 9990
+ex 1521. 9010/9020
+
+24.—
+
+—
+
+24.—
+
+Tierische Abfälle zur Entsorgung
 
 ex 1504. 3010/3099
 
@@ -2285,8 +2271,19 @@ ex 1517. 1061/1099,
 9061/9099
 ex 1518. 0099
 ex 1522. 0000
+ex 0502. 1000/9000
+ex 0504. 0039/0090
+ex 0505. 9019/9090
+ex 0506. 1000/9000
+ex 0507. 1000/9000
+ex 0508. 0010, 0099
+ex 0511. 9190, 9990
 
 —
+
+—
+
+5.—
 
 5.—
 
@@ -2300,8 +2297,12 @@ ex 1522. 0000
 
 24.—
 
+24.—
+
 Minimalgebühr
 pro Sendung
+
+5.—
 
 5.—
 
@@ -2347,8 +2348,6 @@ ex 4103. 1000/9000
 
 ex 4102. 1000/2900
 
-Walrat (Spermaceti)
-24.—
 Rohe Häute und Felle von Tieren der Rindviehgattung oder 24.—
 von Pferden oder anderen Einhufern, ausgenommen solche
 von Haustieren
@@ -2367,7 +2366,6 @@ Andere Waren, die nach der Kontrollverordnung vom
 16. Juni 197557 im Rahmen des ArtenschutzÜbereinkommens grenztierärztlich untersucht werden
 müssen
 
-ex 1521. 9010/9020
 ex 4101. 2000/9000
 
 5.—
@@ -2381,7 +2379,6 @@ ex 4101. 2000/9000
 5.—
 
 5.—
-5.—
 
 —
 
@@ -2389,7 +2386,6 @@ ex 4101. 2000/9000
 
 —
 
-—
 —
 
 24.—
@@ -2400,7 +2396,6 @@ ex 4101. 2000/9000
 
 24.—
 
-24.—
 24.—
 
 13.—
@@ -2411,7 +2406,6 @@ ex 4101. 2000/9000
 
 5.—
 
-5.—
 5.—
 
 Gebührenansatz
