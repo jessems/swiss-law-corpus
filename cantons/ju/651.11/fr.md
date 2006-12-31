@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "651.11"
 title: "Ordonnance concernant la péréquation financière"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/45547/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45548/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8495"
 format: "pdf"
 ---
@@ -182,6 +182,22 @@ qui figure dans l'annexe sous chiffre 62).
 Le montant de la prestation réduite s'obtient en multipliant la valeur de la
 prestation versée en plein par le coefficient de limitation de redistribution.
 
+Transfert de la
+charge fiscale
+ordinaire
+
+Art. 14a3) 1 Un coefficient, appelé coefficient de transfert de la charge fiscale
+(kf), peut être introduit dans le calcul de l'alimentation (art. 9), de la réduction
+des disparités (art. 12) et de la dotation minimale (art. 13).
+2
+
+Le coefficient de transfert de la charge fiscale prend en compte tous les
+transferts de la charge fiscale ordinaire entre l'Etat et les communes qui ont
+eu lieu depuis le 1er janvier 2005.
+3
+
+Le Gouvernement détermine, par voie d'arrêté, la valeur du coefficient de
+transfert de la charge fiscale.
 CHAPITRE III : Compensation des charges structurelles
 SECTION 1 : Charges structurelles topographiques
 Compensation
@@ -204,6 +220,11 @@ déneigement
 Art. 16 1 Le montant de la compensation touchée à titre de charges de
 déneigement se détermine au moyen de la formule qui figure dans l’annexe
 sous chiffre 82).
+
+4
+
+651.11
+
 2
 
 Sur proposition du Service des communes, le Gouvernement fixe
@@ -218,11 +239,6 @@ Art. 17 1 Par charges nettes de commune-centre (art. 19 de la loi concernant
 la péréquation financière1)), il faut comprendre les charges liées à des
 prestations produites par les communes de Delémont et de Porrentruy pour
 une région définie.
-
-4
-
-651.11
-
 2
 
 Sont compensées les charges nettes annuelles des prestations suivantes
@@ -256,17 +272,17 @@ Develier, Rossemaison et Soyhières;
 pour la commune de Porrentruy : Alle, Bressaucourt, Bure, Coeuve,
 Courchavon, Courgenay, Courtedoux et Fontenais.
 3. Les autres communes du district.
+
+5
+
+651.11
+
 2
 
 La clé de répartition est fonction, pour la commune-centre, des avantages
 qu’elle retire des prestations et, pour les autres communes, de l’utilisation par
 leur population et de la distance en temps qui sépare la commune de sa
 commune-centre.
-
-5
-
-651.11
-
 CHAPITRE IV : Fonds de soutien stratégique
 Nécessité de
 l'aide
@@ -383,6 +399,7 @@ Abrogation
 
 Art. 28 L’ordonnance du 13 décembre 1988 réglant le mode de calcul de la
 capacité économique et financière des communes est abrogée.
+
 7
 
 651.11
@@ -398,10 +415,14 @@ La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
 
 1)
+2)
+
+3)
 
 RSJU 651
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2006, n° 26, p. 412-416.
-2)
+se trouve dans le Journal officiel 2006, n° 26, p. 412-416
+Introduit par le ch. l de l'ordonnance du 12 décembre 2006, en vigueur depuis le 1er janvier
+2007
 
 8
