@@ -4,8 +4,8 @@ sr: "935.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/642"
 title: "Bundesgesetz vom 20. Juni 2003 über die Förderung der Beherbergungswirtschaft"
 lang: "de"
-version: "2003-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20031215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-642-20031215-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-642-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 935.12
 
-vom 20. Juni 2003 (Stand am 9. Dezember 2003)
+vom 20. Juni 2003 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 75 und 103 der Bundesverfassung1,
@@ -134,9 +134,9 @@ Art. 7
 
 Darlehens- und Haftungsgrenze
 
-1 Die gemäss Artikel 4 Absatz 1 gewährten Darlehen dürfen zusammen mit vorge-
+1 Die gemäss Artikel 4 Absatz 1 gewährten Darlehen dürfen zusammen mit vor-
 
-henden und gleichrangigen Forderungen den nach der Erneuerung zu erwartenden
+gehenden und gleichrangigen Forderungen den nach der Erneuerung zu erwartenden
 Ertragswert nicht übersteigen. Wenn besondere Umstände es rechtfertigen, kann ein
 anderer Wert zugrunde gelegt werden.
 2 Der Bundesrat bestimmt die Einzelheiten.
@@ -217,19 +217,14 @@ Verwaltungsmitglieder werden vom Eidgenössischen Volkswirtschaftsdepartement
 4 Soweit dieses Gesetz, die Ausführungsbestimmungen des Bundesrates und die
 
 Statuten nicht etwas anderes vorschreiben, finden die Bestimmungen des Obligationenrechts4 über die Genossenschaft des privaten Rechts Anwendung.
-Art. 13
+Art. 135
 
-Rechtsschutz
-
-1 Verfügungen der Gesellschaft nach diesem Gesetz unterliegen der Beschwerde an
-
-die Rekurskommission EVD; diese entscheidet endgültig, soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht unzulässig ist.
-2 Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundes-
-
-rechtspflege.
 4
+5
 
 SR 220
+Aufgehoben durch Anhang Ziff. 130 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 3
 
@@ -307,7 +302,7 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 1. Juli 19665 über die Förderung des Hotel- und Kurortkredites wird aufgehoben.
+Das Bundesgesetz vom 1. Juli 19666 über die Förderung des Hotel- und Kurortkredites wird aufgehoben.
 Art. 20
 
 Übergangsbestimmungen
@@ -323,14 +318,14 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 15. Dezember 20036
+Datum des Inkrafttretens: 15. Dezember 20037
 
-5
 6
+7
 
 [AS 1966 1658, 1976 67, 1988 884, 1992 288 Anhang Ziff. 60, 1995 3517 Ziff. I 15,
 1998 1822, 2000 187]
-BRB vom 26. Nov. 2003 (AS 2003 4315)
+BRB vom 26. Nov. 2003 (AS 2003 4315).
 
 5
 

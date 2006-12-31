@@ -4,8 +4,8 @@ sr: "935.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/642"
 title: "Loi fédérale du 20 juin 2003 sur l'encouragement du secteur de l'hébergement"
 lang: "fr"
-version: "2003-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20031215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-642-20031215-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-642-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’encouragement du secteur de l’hébergement
 
 935.12
 
-du 20 juin 2003 (Etat le 9 décembre 2003)
+du 20 juin 2003 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 75 et 103 de la Constitution1,
@@ -42,9 +42,9 @@ Art. 3
 Tâches de la société
 
 1 La société accorde des prêts conformément à la présente loi.
-2 Elle peut assumer d’autres tâches, comme le conseil en matière d’exploitation hô-
+2 Elle peut assumer d’autres tâches, comme le conseil en matière d’exploitation
 
-telière.
+hôtelière.
 Art. 4
 
 Buts des prêts
@@ -104,10 +104,10 @@ b.
 
 aux stations thermales.
 
-2 Sont réputées régions touristiques les régions et localités où le tourisme est un do-
+2 Sont réputées régions touristiques les régions et localités où le tourisme est un
 
-maine d’activité essentiel et subit de profondes fluctuations saisonnières. Le Conseil
-fédéral désigne ces régions et localités après avoir entendu les cantons.
+domaine d’activité essentiel et subit de profondes fluctuations saisonnières. Le
+Conseil fédéral désigne ces régions et localités après avoir entendu les cantons.
 3 La société peut permettre des exceptions pour des régions où les conditions sont
 
 semblables à celles des régions touristiques.
@@ -139,9 +139,9 @@ Art. 8
 
 Intérêts et amortissements
 
-1 La société fixe des intérêts aussi favorables que possible. Elle peut prévoir une par-
+1 La société fixe des intérêts aussi favorables que possible. Elle peut prévoir une
 
-ticipation au résultat de l’établissement qui a bénéficié du prêt.
+participation au résultat de l’établissement qui a bénéficié du prêt.
 2 Elle fixe les intérêts en tenant compte du rendement des emprunts de la Confédé-
 
 ration, de la situation du marché et de ses propres moyens financiers.
@@ -203,14 +203,7 @@ autres administrateurs; il peut seul les révoquer.
 
 statuts n’en disposent autrement, les dispositions du code des obligations4 sur les
 sociétés coopératives de droit privé sont applicables.
-Art. 13
-Voies de recours
-1 Les décisions prises par la société en vertu de la présente loi peuvent faire l’objet
-d’un recours devant la Commission de recours DFE; les décisions de cette dernière
-sont définitives dans la mesure où le recours de droit administratif devant le Tribunal
-fédéral n’est pas ouvert.
-2 La procédure est régie par les dispositions générales de la procédure fédérale.
-
+Art. 135
 Art. 14
 
 Financement de la société
@@ -221,9 +214,13 @@ des crédits accordés.
 2 La société peut aussi lever des fonds dans les milieux intéressés ou sur le marché
 
 des capitaux.
+
 4
+5
 
 RS 220
+Abrogé par le ch. 130 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 3
 
@@ -240,9 +237,9 @@ Art. 15
 Exonération fiscale
 
 1 La société est exonérée des impôts sur le revenu et la fortune.
-2 Les parts sociales émises par la société ne sont pas soumises au droit de timbre fé-
+2 Les parts sociales émises par la société ne sont pas soumises au droit de timbre
 
-déral.
+fédéral.
 Art. 16
 
 Surveillance et exécution
@@ -288,9 +285,9 @@ Art. 19
 Abrogation du droit en vigueur
 
 La loi fédérale du 1er juillet 1966 sur l’encouragement du crédit à l’hôtellerie et aux
-stations de villégiature5 est abrogée.
+stations de villégiature6 est abrogée.
 
-5
+6
 
 4
 
@@ -316,9 +313,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 15 décembre 20036
+Date de l’entrée en vigueur: 15 décembre 20037
 
-6
+7
 
 ACF du 26 nov. 2003 (RO 2003 4315).
 
