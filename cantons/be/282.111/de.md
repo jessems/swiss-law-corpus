@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "282.111"
 title: "Verordnung über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/120081/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/120088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21743"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 Weibelkreise
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Absatz 1 des Einführungsgesetzes vom 16. März 1995 zum Bundesgesetz über
-Schuldbetreibung und Konkurs [BSG 281.1] (EGSchKG),
+Schuldbetreibung und Konkurs (EGSchKG [BSG 281.1]),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 Art. 1
@@ -235,7 +235,7 @@ Worben
 
 Brügg
 
-II. Region EmmentalOberaargau
+II. Region Emmental-Oberaargau
 A. Aarwangen
 1. Kreis:
 
@@ -255,12 +255,11 @@ Roggwil
 Untersteckholz
 Wynau
 
-3. Kreis:
+3. Kreis: [Fassung vom 1. 11. 2006]
 
 Bleienbach
 Bützberg/Thunstetten
 Lotzwil
-Gutenburg
 Rütschelen
 
 4. Kreis:
@@ -515,13 +514,11 @@ Rubigen
 Tägertschi
 Trimstein
 
-5. Kreis: [Fassung vom 14. 1.
+5. Kreis: [Fassung vom 14. 1. 2004]
 
 Kiesen
 Oppligen
 Wichtrach
-
-2004]
 
 6. Kreis:
 
@@ -536,8 +533,8 @@ Oberdiessbach
 C. Laupen
 1. Kreis:
 
-Ferenbalm südwestlich der Bahnlinie BN/STB (ohne
-Kleingümmenen und Wittenberg)
+Ferenbalm südwestlich der Bahnlinie BN/STB
+(ohne Kleingümmenen und Wittenberg)
 Kriechenwil
 Laupen
 Neuenegg
@@ -576,12 +573,10 @@ Belpberg
 Kehrsatz
 Toffen (mit Heitern)
 
-2. Kreis: [Fassung vom 14. 1.
+2. Kreis: [Fassung vom 14. 1. 2004]
 
 Niedermuhlern
 Wald (BE)
-
-2004]
 
 3. Kreis:
 
@@ -791,14 +786,13 @@ Sigriswil
 Thun-Stadt (die Einteilung in Unterkreise
 bleibt vorbehalten; siehe Kreis 1)
 
-5. Kreis:
+5. Kreis: [Fassung vom 1. 11. 2006]
 
 Allmendingen
 Amsoldingen
 Blumenstein
-Forst
+Forst- Längenbühl
 Höfen
-Längenbühl
 Pohlern
 Thierachern
 Uebeschi
@@ -814,13 +808,15 @@ Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1997 in Kraft.
 Bern, 9. Oktober 1996
 
-Im Namen des Regierungsrats
+Im Namen des Regierungsrates
 Der Präsident: Lauri
 Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Justiz- und Polizeidepartement am 12. November 1996 genehmigt
 Anhang
 9.10.1996 V
 BAG 96–87, in Kraft am 1. 1. 1997
-Änderung
+Änderungen
 14.1.2004 V
 BAG 04–6, in Kraft am 1. 1. 2004
+1.11.2006 V
+BAG 06–127, in Kraft am 1. 1. 2007
