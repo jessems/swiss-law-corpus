@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/101279/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -580,10 +580,11 @@ Das finanzkompetente Organ entscheidet endgültig über die Beitragsgewährung u
 nicht rückzahlbaren Beiträgen an Bodenverbesserungen.
 10. Strafbestimmungen
 Art. 49
-Haft und Busse
-1 Mit Haft oder Busse bis zu 20 000 Franken wird unter Vorbehalt von Absatz 3 bestraft, wer vorsätzlich
+Busse [Fassung vom 14. 12. 2004]
+1 Mit Busse [Fassung vom 14. 12. 2004] bis zu 20 000 Franken wird unter Vorbehalt von Absatz 3 bestraft,
 
-gegen Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen verstösst, die betreffen
+wer vorsätzlich gegen Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen verstösst, die
+betreffen
 a
 
 die Erhaltung der Tiergesundheit und die Bekämpfung von Tierseuchen;
@@ -679,11 +680,11 @@ Folgende Erlasse werden aufgehoben:
 2. Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge,
 3. Einführungsgesetz vom 8. Dezember 1963 zum Bundesgesetz über Investitionskredite und
 Betriebshilfe in der Landwirtschaft,
+
 4. Gesetz vom 20. Januar 1994 über die Tierseuchenkasse,
 5. Viehversicherungsgesetz vom 5. Februar 1974,
 6. Dekret über den Naturschadenfonds,
 7. Dekret vom 14. September 1989 über Beiträge für die Umstellung auf biologischen Landbau,
-
 8. Dekret vom 8. Februar 1982 über die Kantonsbeiträge zur Förderung der anerkannten Pferde-,
 Rindvieh- und Kleinviehzucht,
 9. Grossratsbeschluss vom 14. September 1942 betreffend die Errichtung einer Stiftung «Bernische
@@ -706,6 +707,8 @@ BAG 97–126, in Kraft am 1. 1. 1998
 über die Berufsbildung und die Berufsberatung, BAG 00–137 (III.), in Kraft am 1. 8. 2001
 29.11.2000 G
 BAG 01–43, in Kraft am 1. 8. 2001
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 14.6.2005 G
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 05–142 (Art. 61), in Kraft am 1. 1.
 2006
