@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/178"
 title: "Ordonnance du 11 avril 2001 sur les émoluments du Musée national suisse (Ordonnance sur les émoluments du MNS, Ose-MNS)"
 short: "Ose-MNS"
 lang: "fr"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/178/20010501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-178-20010501-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/178/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-178-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les émoluments du Musée national suisse
 432.39
 
 (Ordonnance sur les émoluments du MNS, Ose-MNS)
-du 11 avril 2001 (Etat le 15 mai 2001)
+du 11 avril 2001 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 4 de la loi fédérale de 4 octobre 1974 instituant des mesures destinées
@@ -31,7 +31,8 @@ Art. 1
 
 Champ d’application
 
-La présente ordonnance régit les émoluments pour des prestations du Musée national suisse (ci-après: Musée national).
+La présente ordonnance régit les émoluments pour des prestations du Musée national
+suisse (ci-après: Musée national).
 Art. 2
 
 Régime des émoluments
@@ -112,8 +113,7 @@ d’objets ainsi que sur des questions muséologiques de caractère général;
 
 f.
 
-travaux de laboratoire et d’atelier pour autant qu’ils ne soient pas tarifés
-ailleurs;
+travaux de laboratoire et d’atelier pour autant qu’ils ne soient pas tarifés ailleurs;
 
 g.
 
@@ -155,25 +155,25 @@ Débours
 
 1 Aux émoluments peuvent s’ajouter les débours suivants:
 
-2
-
-2
-
 a.
+
+2
+
+2
 
 les honoraires selon l’ordonnance du 12 décembre 1996 sur les indemnités
 journalières et sur les autres indemnités versées aux membres des commissions extraparlementaires2;
-
-b.
-
-les frais occasionnés par l’administration de la preuve, par des expertises
-scientifiques, par des examens spéciaux ou par la réunion de documentation;
 
 RS 172.311
 
 Musée national suisse. Emoluments
 
 432.39
+
+b.
+
+les frais occasionnés par l’administration de la preuve, par des expertises
+scientifiques, par des examens spéciaux ou par la réunion de documentation;
 
 c.
 
@@ -195,8 +195,7 @@ la consultation de banques de données externes;
 
 g.
 
-les frais de matériel d’exploitation, de recherche et de matériel auxiliaire
-utilisé;
+les frais de matériel d’exploitation, de recherche et de matériel auxiliaire utilisé;
 
 h.
 
@@ -231,11 +230,11 @@ Confédération.
 3 Outre les rabais accordés aux enfants, aux jeunes et aux familles, aux personnes en
 
 formation, aux militaires ainsi qu’aux bénéficiaires d’AI et de PC une exemption
-d’émolument peut être accordée à certains visiteurs ou groupes de visiteurs si la visite sert à la formation et au perfectionnement professionnel ou à d’autres motifs
+d’émolument peut être accordée à certains visiteurs ou groupes de visiteurs si la
+visite sert à la formation et au perfectionnement professionnel ou à d’autres motifs
 fondés.
-4 Le Musée national peut réduire ou remettre certains émoluments à titre de contre-
+4 Le Musée national peut réduire ou remettre certains émoluments à titre de contreprestation à une institution avec laquelle il est lié par un contrat de sponsoring.
 
-prestation à une institution avec laquelle il est lié par un contrat de sponsoring.
 Art. 8
 
 Supplément d’émolument
@@ -253,16 +252,15 @@ b.
 l’exécution du mandat a contraint de faire appel à des compétences ou à des
 connaissances spéciales particulièrement précieuses;
 
-c.
-
-certaines expositions spéciales sont réalisées en collaboration avec d’autres
-institutions nationales ou internationales (annexe 1).
-
 3
 
 432.39
+c.
 
 Archives. Bibliothèques. Musées
+
+certaines expositions spéciales sont réalisées en collaboration avec d’autres
+institutions nationales ou internationales (annexe 1).
 
 2 Pour les travaux confiés à des tiers, le Musée national peut prélever en plus des
 
@@ -281,19 +279,15 @@ Avance
 
 avance appropriée, en particulier si celle-ci a des arriérés ou est domiciliée à
 l’étranger.
-2 Si la fourniture des prestations nécessite un travail de longue durée, le Musée na-
+2 Si la fourniture des prestations nécessite un travail de longue durée, le Musée
+national peut percevoir des acomptes avant de notifier la décision fixant
+l’émolument.
 
-tional peut percevoir des acomptes avant de notifier la décision fixant l’émolument.
-Art. 11
+Art. 113
 
-Décision; voies de droit
+Décision
 
-1 Le Musée national fixe l’émolument dans une décision sitôt la prestation fournie.
-2 La
-
-décision peut faire l’objet d’un recours devant le Département fédéral de
-l’intérieur dans les 30 jours. Les dispositions de la procédure administrative fédérale
-sont applicables.
+Le Musée national fixe l’émolument par voie de décision sitôt la prestation fournie.
 Art. 12
 
 Echéance
@@ -325,9 +319,15 @@ Prescription
 
 1 La créance d’émolument se prescrit par cinq ans à compter de la date d’échéance.
 2 La prescription est interrompue par tout acte administratif invoquant la créance
+
 auprès de la personne assujettie.
+3
 
 4
+
+Nouvelle teneur selon le ch. II 31 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 
 Musée national suisse. Emoluments
 
@@ -341,7 +341,7 @@ Abrogation du droit en vigueur
 
 432.39
 
-L’ordonnance du 17 mars 1986 sur les émoluments de Musée national suisse3 est
+L’ordonnance du 17 mars 1986 sur les émoluments de Musée national suisse4 est
 abrogée.
 Art. 16
 
@@ -349,7 +349,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2001.
 
-3
+4
 
 [RO 1986 570, 1995 153 annexe 1 ch. 4]
 
@@ -400,6 +400,7 @@ Association des musées suisses (AMS)
 Conseil International des Musées (ICOM)
 
 Exposition permanente
+
 Fr.
 
 Adultes
@@ -453,9 +454,9 @@ Musée national suisse. Emoluments
 2. Visites guidées
 Environ 25 personnes
 La taxe d’une visite guidée se monte à:
-Fr.
-
 Par guide et par heure
+
+Fr.
 
 particuliers
 
@@ -465,7 +466,7 @@ particuliers
 
 60.–
 
-Ne paient que la taxe d’entrée selon le chiffre 1:
+Ne paient que la taxe d’entrée selon le ch. 1:
 a.
 
 Les écoles et cours militaires
@@ -512,6 +513,7 @@ Association des musées suisses (AMS)
 Conseil International des Musées (ICOM)
 
 Exposition permanente
+
 Fr.
 
 Adultes
@@ -529,9 +531,9 @@ Groupes de plus de 15 personnes (sans guide)
 2. Visites guidées
 Environ 25 personnes
 La taxe d’une visite guidée se monte à:
-Fr.
-
 Par guide et par heure
+
+Fr.
 
 particuliers
 
@@ -547,7 +549,7 @@ particuliers
 
 Archives. Bibliothèques. Musées
 
-Ne paient que la taxe d’entrée selon le chiffre 1:
+Ne paient que la taxe d’entrée selon le ch. 1:
 a.
 
 Ecoles et cours militaires
@@ -594,6 +596,7 @@ Association des musées suisses (AMS)
 Conseil International des Musées (ICOM)
 
 Exposition permanente
+
 Fr.
 
 Adultes
@@ -627,11 +630,11 @@ Les tarifs sont affichés.
 2. Visites guidées
 Environ 25 personnes
 La taxe d’une visite guidée se monte à:
-Fr.
-
 Par guide et par heure
 
 8
+
+Fr.
 
 particuliers
 
@@ -645,7 +648,7 @@ particuliers
 
 Musée national suisse. Emoluments
 
-Ne paient que la taxe d’entrée selon le chiffre 1:
+Ne paient que la taxe d’entrée selon le ch. 1:
 a.
 
 Les écoles et cours militaires
@@ -691,9 +694,9 @@ Association des musées suisses (AMS)
 Conseil International des Musées (ICOM)
 
 Exposition permanente
-Fr.
-
 Adultes
+
+Fr.
 
 5.–
 
@@ -744,9 +747,9 @@ Archives. Bibliothèques. Musées
 2. Visites guidées
 Environ 25 personnes
 La taxe d’une visite guidée se monte à:
-Fr.
-
 Par guide et par heure
+
+Fr.
 
 particuliers
 
@@ -756,7 +759,7 @@ particuliers
 
 60.–
 
-Ne paient que la taxe d’entrée selon le chiffre 1:
+Ne paient que la taxe d’entrée selon le ch. 1:
 a.
 
 Les écoles et cours militaires
@@ -798,6 +801,7 @@ Association des musées suisses (AMS)
 Conseil International des Musées (ICOM)
 
 Exposition permanente
+
 Fr.
 
 Adultes
@@ -814,11 +818,7 @@ Groupes de plus de 15 personnes (sans guide)
 
 2. Visites guidées
 La taxe d’une visite guidée se monte à:
-Fr.
-
 Par guide et par heure
-
-particuliers
 
 130.–
 
@@ -826,9 +826,13 @@ particuliers
 
 75.–
 
-Ne paient que la taxe d’entrée selon le chiffre 1:
+Ne paient que la taxe d’entrée selon le ch. 1:
 
 10
+
+Fr.
+
+particuliers
 
 a.
 
@@ -875,6 +879,7 @@ Association des musées suisses (AMS)
 Conseil International des Musées (ICOM)
 
 Exposition permanente combinée avec exposition spéciale
+
 Fr.
 
 Adultes
@@ -896,6 +901,7 @@ Les tarifs sont affichés.
 Environ 25 personnes
 La taxe d’une visite guidée se monte à:
 Par guide et par heure
+
 Fr.
 
 Particuliers et enseignants
@@ -907,9 +913,11 @@ Par écolier/ère
 2.–
 
 Par personne accompagnant une classe
-En dehors des heures d’ouvertures
 
 3.–
+
+En dehors des heures d’ouvertures
+
 supplément
 
 Annulation (annoncée au plus tard 24 h avant)
@@ -926,7 +934,6 @@ entrée libre
 Passeport Musées AMS
 
 entrée libre
-
 11
 
 432.39
@@ -956,6 +963,7 @@ Association des musées suisses (AMS)
 Conseil International des Musées (ICOM)
 
 Exposition permanente
+
 Fr.
 
 Enfants
@@ -978,9 +986,9 @@ Groupes de plus de 15 personnes (sans guide)
 2. Visites guidées
 Environ 25 personnes
 La taxe d’une visite guidée se monte à:
-Fr.
-
 Par guide et par heure
+
+Fr.
 
 particuliers
 
@@ -990,7 +998,7 @@ particuliers
 
 75.–
 
-Ne paient que la taxe d’entrée selon le chiffre 1:
+Ne paient que la taxe d’entrée selon le ch. 1:
 
 12
 
@@ -1011,6 +1019,7 @@ Annexe 2
 
 B. Emoluments pour prestations de service
 I. Travaux exécutés par le personnel
+
 Fr.
 
 1.
@@ -1081,9 +1090,9 @@ par copie suppl.
 Aux émoluments perçus pour la prestation en tant que telle s’ajoute une taxe de base
 de 20 francs pour toute commande aux archives photographiques du Musée national.
 2.1. Agrandissements
-Fr.
-
 Tirages n/b (papier)
+
+Fr.
 
 9 x 13 cm
 
@@ -1108,11 +1117,9 @@ Tirages n/b (papier)
 
 432.39
 
-Archives. Bibliothèques. Musées
-
-Fr.
-
 Tirages couleur (papier)
+
+Archives. Bibliothèques. Musées
 
 9 x 13 cm
 
@@ -1135,9 +1142,9 @@ Tirages couleur (papier)
 50.–
 
 2.2. Prises de vues nouvelles des collections du musée
-Fr.
-
 Prises de vues nouvelles n/b ou couleur, 4:5 ou 6x6 / 6x7
+
+Fr.
 
 250.–
 
@@ -1145,6 +1152,7 @@ Autres formats: prix indiqué sur demande
 Pour les grandes commandes, le Musé applique un tarif journalier de 1400.– francs
 (sans compter les coûts de matériel).
 2.3. Droits de reproduction
+
 Fr.
 
 Première copie publiée
@@ -1158,6 +1166,7 @@ selon accord
 Des rabais allant jusqu’à 50 % peuvent être accordés pour les documents utilisés à
 des fins de recherche ou d’enseignement.
 3. Prêt de diapositives
+
 Fr.
 
 Diapositives (24 x 36 mm) pour des conférences
@@ -1185,9 +1194,9 @@ Taxe de remplacement en cas de perte
 Pour les livraisons sur supports d’images numériques (disquettes, CD-ROM ou en
 ligne), le Musée applique, selon la résolution, les tarifs pour agrandissements s’il
 s’agit de prises de vue existantes ; les frais de laboratoires (scanner, mastering) pour
-les prises de vue nouvelles. Les frais pour les supports correspondants sont perçus
-en sus. Pour les supports d’images spéciaux (photo-CD Kodak), les taxes officielles
-de mastering sont par exemple répercutées.
+les prises de vue nouvelles. Les frais pour les supports correspondants sont perçus en
+sus. Pour les supports d’images spéciaux (photo-CD Kodak), les taxes officielles de
+mastering sont par exemple répercutées.
 
 14
 
@@ -1196,6 +1205,7 @@ de mastering sont par exemple répercutées.
 Musée national suisse. Emoluments
 
 Pictoprint à partir de données numériques:
+
 Fr.
 
 – A4
@@ -1207,6 +1217,7 @@ Fr.
 40.–
 
 Photo – CD
+
 Fr.
 
 – Photo – CD amateur
