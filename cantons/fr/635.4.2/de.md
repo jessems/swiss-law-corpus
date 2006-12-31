@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.2"
 title: "Gesetz betreffend die Besteuerung der Schiffe"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/19215/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4459"
 format: "pdf"
 ---
@@ -52,6 +52,7 @@ Besteuerung der Schiffe – G
 2 Der Eigentümer haftet solidarisch mit dem Halter für die Bezahlung der
 
 Steuer.
+
 3…
 
 Art. 3
@@ -108,7 +109,7 @@ Verwaltungsgericht anfechtbar.
 Art. 10
 Strafbestimmungen
 1 Wer den Bestimmungen dieses Gesetzes zuwiderhandelt, wird mit einer
-Busse von 20 bis 100 Franken bestraft.
+Busse von 50 bis 200 Franken bestraft.
 2 Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
 ausgesprochen.
 Art. 11
@@ -138,7 +139,6 @@ Motor
 31.–
 48.50
 60.50
-
 3
 
 Besteuerung der Schiffe – G
