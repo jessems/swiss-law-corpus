@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Vollziehungsverordnung zur grossrätlichen Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2002-04-30"
-source: "https://www.lexfind.ch/tolv/40939/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40942/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -48,17 +48,20 @@ delle autorità comunali.
 altrimenti, ciò che in base alla legislazione federale rientra nella competenza di un’autorità. Ad esso compete
 anche l’incasso delle imposte sulla circolazione e della tassa sul traffico pesante.
 Art.
+1
 
 2
 
 Competenza per permessi speciali e d'eccezione
 
-1 4 L’Ufficio cantonale della circolazione autorizza veicoli speciali e trasporti speciali, nonché viaggi speciali su tratti con
+4 L’Ufficio cantonale della circolazione autorizza veicoli speciali e trasporti speciali, nonché viaggi speciali su tratti con
 
 limitazioni di peso segnalati, d’intesa con la Polizia stradale cantonale o con l'Ufficio tecnico cantonale, se si presentano
 questioni di polizia stradale o di tecnica di costruzione stradale.
-2 ... 5
-3 6 Il Comando cantonale di polizia autorizza eccezioni al divieto di circolare la domenica e di notte e, in casi singoli, al
+2 … 5
+3
+
+6 Il Comando cantonale di polizia autorizza eccezioni al divieto di circolare la domenica e di notte e, in casi singoli, al
 
 divieto di circolazione per rimorchi. Esso decide pure istanze concernenti i torpedoni in servizio di linea, le manifestazioni
 sportive, i trasporti di merci pericolose su tratti stradali vietati, nonché altre istanze per permessi speciali.
@@ -115,15 +118,9 @@ pure la rimozione di pubblicità applicata illegalmente.
 3 Fanno stato per i particolari l'articolo 6 LCS 16 e le relative disposizioni.
 
 Art.
-
-8
-
-Gravami contro decisioni dell'Amministrazione
-
-I gravami contro le decisioni prese dalle autorità amministrative nell'ambito delle competenze summenzionate si
-conformano alle disposizioni della legge sulla procedura nelle pratiche amministrative e costituzionali. 17
 II.
 
+8 17
 Imposte sulla circolazione
 
 Art.
@@ -212,9 +209,9 @@ Art.
 Calcolo degli interessi
 
 Sugli accrediti non vengono calcolati interessi.
-15 26
-
 Art.
+
+15 26
 
 Esecuzione
 
@@ -244,10 +241,11 @@ una zona limitata di un comune;
 c)
 
 dipendano dall'uso del veicolo a causa di infermità.
-32 Il Dipartimento decide circa ulteriori riduzioni nell'ambito delle aliquote massime summenzionate o l'esenzione in
-casi speciali.
 2
 
+32 Il Dipartimento decide circa ulteriori riduzioni nell'ambito delle aliquote massime summenzionate o l'esenzione in
+
+casi speciali.
 3 I veicoli, ai quali sono applicabili le diverse aliquote di riduzione, non possono venir messi in circolazione con targhe di
 
 controllo trasferibili.
@@ -273,13 +271,13 @@ Art.
 18 37
 
 Art.
-1
 
 Perdita e sostituzione di licenze e di targhe
 
 38 I titolari di licenze e i detentori di targhe di controllo devono notificarne immediatamente la perdita all'Ufficio
-
 cantonale della circolazione. Le spese di sostituzione sono a loro carico.
+1
+
 2 ... 39
 3 ... 40
 
@@ -314,6 +312,7 @@ cantonale di responsabilità civile. Esso può affidare il compito a terzi.
 
 loro a disposizione le targhe di controllo.
 5 ... 49
+
 6 ... 50
 7 I comuni devono conteggiare entro il 15 novembre le tasse riscosse e i premi incassati. Essi compilano elenchi delle
 
@@ -329,15 +328,14 @@ Art.
 
 23
 
-Assicurazione
-
 1
+
+Assicurazione
 
 53 Il Dipartimento delle finanze stipula un’assicurazione collettiva di responsabilità civile per biciclette e ciclomotori.
 
-2
+2 ... 54
 
-... 54
 24 55
 
 Art.
@@ -408,14 +406,14 @@ Art.
 
 31
 
-1 ... 67
-
 Controllo delle pene, casellario giudiziale e altre notifiche
 
+1 ... 67
 2 ... 68
 3 La Procura pubblica comunica tutte le pene pronunciate dalle competenti autorità per inosservanza della legge federale
 
 sulla circolazione stradale 69 e delle pertinenti norme di esecuzione e istruzioni federali e cantonali all'Ufficio cantonale
+
 delle circolazione mediante copia della sentenza passata in giudicato.
 4 La Polizia, la Procura pubblica e le competenti autorità penali debbono comunicare tutti i reati che potrebbero
 
@@ -496,7 +494,8 @@ RS 741.01
 
 17
 
-CSC 370.500
+Abrogazione giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa;
+AGS 2006, FUC 2006_5032; entrata in vigore il 1° gen. 2007
 
 18
 

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Vollziehungsverordnung zur grossrätlichen Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2002-04-30"
-source: "https://www.lexfind.ch/tolv/40939/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Zuständigkeit bei Sonder- und Ausnahmebewilligungen
 
 Strassenzügen mit signalisierten Gewichtsbeschränkungen nach Rücksprache mit der kantonalen Verkehrpolizei oder
 dem kantonalen Tiefbauamt, sofern sich Fragen verkehrspolizeilicher oder strassenbautechnischer Natur stellen.
-2 .... 5
+2 ... 5
 3 Das kantonale Polizeikommando bewilligt Ausnahmen vom Sonntag- und Nachtfahrverbot und von signalisierten
 
 Anhängerverboten in Einzelfällen. Es entscheidet auch über Gesuche betreffend Gesellschaftswagen im Linienverkehr,
@@ -73,9 +73,8 @@ Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer
 
 1 Die Kantonspolizei ist zuständig für den Vollzug der Verordnungen über die Arbeits- und Ruhezeit der berufsmässigen
 
-Motorfahrzeugführer und
--führerinnen (Chauffeurverordnung, ARV 1) 8 und der berufsmässigen Führer von leichten Personentransportfahrzeugen
-und schweren Personenwagen (ARV 2).
+Motorfahrzeugführer und -führerinnen (Chauffeurverordnung, ARV 1) 8 und der berufsmässigen Führer von leichten
+Personentransportfahrzeugen und schweren Personenwagen (ARV 2).
 2 Das Strassenverkehrsamt gibt die Arbeitsbücher und die weiteren Formulare ab und stellt der Kantonspolizei die
 
 notwendigen Daten zur Verfügung.
@@ -93,7 +92,7 @@ Versicherung bei Tagesbewilligungen
 10 Das Finanzdepartement schliesst eine Kollektiv-Haftpflichtversicherung für die mit Tagesausweisen versehenen
 
 Fahrzeuge ab.
-2 .... 11
+2 ... 11
 
 Art.
 
@@ -127,24 +126,18 @@ Kantonspolizei zur Verfügung.
 3 Das Nähere richtet sich nach Artikel 6 SVG 16 und den dazu erlassenen Bestimmungen.
 
 Art.
-
-8 17
-
-Beschwerde gegen Verfügungen der Verwaltung
-
-Beschwerden gegen Verfügungen von Verwaltungsbehörden im Rahmen obiger Kompetenzausscheidungen richten sich
-nach den Bestimmungen des Gesetzes über das Verfahren in Verwaltungs- und Verfassungssachen. 18
 II.
 
+8 17
 Verkehrssteuern
 
 Art.
 
-9 19
+9 18
 
 Zahlungmodus
 
-1 Die vom Grossen Rat festgesetzten Verkehrssteuern 20 werden zum voraus erhoben und sind mit der
+1 Die vom Grossen Rat festgesetzten Verkehrssteuern 19 werden zum voraus erhoben und sind mit der
 
 Rechnungsstellung fällig und innert 30 Tagen zu bezahlen.
 2 Die Fahrzeughalter sind bis zur Rückgabe der Kontrollschilder, Annullierung des Fahrzeugausweises oder steuerfreien
@@ -153,17 +146,25 @@ Ausschreibung im schweizerischen Polizeianzeiger steuerpflichtig.
 3 Zahlungen und Gutschriften werden mit der ältesten noch offenen Rechnung verrechnet.
 4
 
-21 Für die Errichtung der Schwerverkehrsabgabe gemäss Verordnung über die Schwerverkehrsabgabe vom 12.
+20 Für die Errichtung der Schwerverkehrsabgabe gemäss Verordnung über die Schwerverkehrsabgabe vom 12.
 
-September 1984 22 gelten folgende Bestimmungen:
-a) Die Rechnungsstellung für die Jahresabgabe der inverkehrstehenden Fahrzeuge erfolgt jeweils Ende Dezember für
+September 1984 21 gelten folgende Bestimmungen:
+a)
+
+Die Rechnungsstellung für die Jahresabgabe der inverkehrstehenden Fahrzeuge erfolgt jeweils Ende Dezember für
 das ganze folgende Jahr.
-b) Die Rechnung für die Jahresabgabe sowie die übrigen, bis zum 31. März erstellten Rechnungen, sind zahlbar bis
+
+b)
+
+Die Rechnung für die Jahresabgabe sowie die übrigen, bis zum 31. März erstellten Rechnungen, sind zahlbar bis
 30. April des laufenden Jahres.
+
 c)
-Art.
 
 Der Zahlungstermin für Rechnungen, die nach dem 31. März erstellt werden, beträgt 30 Tage ab Fälligkeit.
+
+Art.
+
 10
 
 Wechselschilder
@@ -175,11 +176,11 @@ Fahrzeugwechsel werden sich ergebende Änderungen verrechnet. Die Umschreibe- od
 sich nach den allgemeinen Gebührenansätzen.
 Art.
 
-11 23
+11 22
 
 Art.
 
-12 24
+12 23
 
 Berechnung der Steuern
 
@@ -195,7 +196,7 @@ Betrieb gesetzt wird, um ein Dreihundertfünfundsechzigstel pro Tag.
 
 Art.
 
-13 25
+13 24
 
 Rückvergütung
 
@@ -209,14 +210,15 @@ Annulationsdatum des Fahrzeugausweises.
 3 Werden die Kontrollschilder durch Postzustellung hinterlegt, ist der Poststempel massgebend. Ist dieser unleserlich, gilt
 
 der der Empfangnahme durch das Strassenverkehrsamt vorangehende Tag.
-14 26
+
+14 25
 
 Art.
 
 Zinsberechnung
 
 Gutschriften werden nicht verzinst.
-15 27
+15 26
 
 Art.
 
@@ -228,32 +230,32 @@ und Ölwehr und für Fahrzeuge der vom Kanton anerkannten Spitäler und karitati
 der von der Eidgenossenschaft gemeldeten Personen mit Berechtigung auf Steuererlass.
 2 Für die übrigen Fahrzeuge der Gemeinden wird eine Ermässigung von 50 Prozent gewährt.
 
-16 28
+16 27
 
 Art.
 1
 
 Ermässigung
 
-Das Strassenverkehrsamt kann auf Gesuch hin die Verkehrssteuer wie folgt ermässigen: 29
-30 50 Prozent Ermässigung für private Kranken- und Leichenwagen, die nur zu diesem Zweck verwendet werden
+Das Strassenverkehrsamt kann auf Gesuch hin die Verkehrssteuer wie folgt ermässigen: 28
+29 50 Prozent Ermässigung für private Kranken- und Leichenwagen, die nur zu diesem Zweck verwendet werden
 
 a)
 
 können;
-31 30 Prozent Ermässigung für schwere Motorwagen und Anhänger über 3,5 t Gesamtgewicht, die nur im
+30 30 Prozent Ermässigung für schwere Motorwagen und Anhänger über 3,5 t Gesamtgewicht, die nur im
 
 b)
 
 begrenzten Rayon einer Gemeinde verkehren;
-32 Erlass bzw. Ermässigung für ein Fahrzeug pro Halter und Halterin, sofern sie oder deren Angehörige infolge
+31 Erlass bzw. Ermässigung für ein Fahrzeug pro Halter und Halterin, sofern sie oder deren Angehörige infolge
 
 c)
 
 Invalidität auf ein solches angewiesen sind.
 2
 
-33 Über weitere Ermässigungen im Rahmen obiger Höchstansätze oder den Erlass in Spezialfällen entscheidet das
+32 Über weitere Ermässigungen im Rahmen obiger Höchstansätze oder den Erlass in Spezialfällen entscheidet das
 
 Departement.
 3 Fahrzeuge, für die verschiedene Ermässigungsansätze in Betracht fallen, können nicht unter Wechselschild in Verkehr
@@ -261,7 +263,7 @@ Departement.
 gesetzt werden.
 4
 
-34 Erlass und Ermässigung gelten ab Gesuchseingang. Bereits bezahlte Verkehrssteuern werden nur für das laufende
+33 Erlass und Ermässigung gelten ab Gesuchseingang. Bereits bezahlte Verkehrssteuern werden nur für das laufende
 
 Jahr und in sinngemässer Anwendung von Artikel 12 Absatz 3 erstattet.
 III.
@@ -274,64 +276,64 @@ Art.
 
 Kontrollschilder
 
-1 .... 35
-2 .... 36
+1 ... 34
+2 ... 35
 3
 
-37 Der Fahrzeughalter kann zugunsten eines Dritten auf sein Kontrollschild verzichten.
+36 Der Fahrzeughalter kann zugunsten eines Dritten auf sein Kontrollschild verzichten.
 
-18 38
+18 37
 
 Art.
 1
 
 Verlust- und Ersatz von Ausweisen und Kontrollschildern
 
-39 Die Inhaber von Ausweisen und Halter von Kontrollschildern haben deren Verlust unverzüglich dem
+38 Die Inhaber von Ausweisen und Halter von Kontrollschildern haben deren Verlust unverzüglich dem
 
 Strassenverkehrsamt zu melden. Die Ersatzkosten gehen zu ihren Lasten.
-2 .... 40
-3 .... 41
+2 ... 39
+3 ... 40
 
 Art.
 IV.
 Art.
 V.
 Art.
+1
 
-19 42
-... 43
-20 44
+19 41
+... 42
+20 43
 Fahrräder und Motorfahrräder
-21 45
+21 44
 
 Ausgabestellen für Vignetten und Kontrollschilder
 
-1
+45 Ausgabestelle für Fahrradvignetten zur kantonalen Kollektiv-Haftpflichtversicherung ist das Strassenverkehrsamt. Es
 
-46 Ausgabestelle für Fahrradvignetten zur kantonalen Kollektiv-Haftpflichtversicherung ist das Strassenverkehrsamt.
+kann diese Aufgabe an Dritte übertragen.
 
-Es kann diese Aufgabe an Dritte übertragen.
-2 .... 47
-3 .... 48
+2 ... 46
+3 ... 47
+
+48 Ausgabestellen für Motorfahrrad-Kontrollschilder sind die Gemeinden. Das Strassenverkehrsamt stellt ihnen die
+Kontrollschilder zur Verfügung.
 4
 
-49 Ausgabestellen für Motorfahrrad-Kontrollschilder sind die Gemeinden. Das Strassenverkehrsamt stellt ihnen die
-
-Kontrollschilder zur Verfügung.
-5 .... 50
-6 .... 51
+5 ... 49
+6 ... 50
 7 Die Gemeinden haben über die eingezogenen Gebühren und Prämien jeweils bis 15. November abzurechnen. Sie
 
 führen über die abgegebenen Kontrollschilder und Mutationen Verzeichnisse und halten diese dem
 Strassenverkehrsamt, welches entsprechende Formulare abgibt, zur Verfügung.
 8 ...
 
-52
+51
 
 Art.
 
-22 53
+22 52
 
 Art.
 
@@ -341,17 +343,17 @@ Art.
 
 Versicherung
 
-54 Das Finanzdepartement schliesst eine Kollektiv-Haftpflichtversicherung für Fahrräder und Motorfahrräder ab.
+53 Das Finanzdepartement schliesst eine Kollektiv-Haftpflichtversicherung für Fahrräder und Motorfahrräder ab.
 
-2 .... 55
+2 ... 54
 
-24 56
+24 55
 
 Art.
 VI.
 
 Verfahrens- und Organisationsbestimmungen
-25 57
+25 56
 
 Art.
 
@@ -363,7 +365,7 @@ Vorschriften über den Strassenverkehr ist Sache der zuständigen Polizeiorgane 
 Gemeinden.
 2 ...
 
-58
+57
 
 Art.
 
@@ -377,20 +379,20 @@ eidgenössischen und kantonalen Vorschriften sind unter Vorbehalt der Sonderbest
 Verordnung durch die zuständigen Polizeiorgane der Staatsanwaltschaft zu melden.
 2 ...
 
-59
+58
 
 3 Übertretungen der örtlichen Verkehrsregelung, deren Ahndung dem Gemeindevorstand obliegt, sind unter Vorbehalt
 
-der besonderen Bestimmungen über die Bussenerhebung auf der Stelle 60 diesem anzuzeigen.
+der besonderen Bestimmungen über die Bussenerhebung auf der Stelle 59 diesem anzuzeigen.
 Art.
 
-27 61
+27 60
 
 Zuweisung der Fälle
 
 1 Die Staatsanwaltschaft scheidet im Auftrag des Departementes die in dessen Zuständigkeit fallenden leichten Fälle von
 
-Übertretungen nach Massgabe von Artikel 50 StPO 62 und Artikel 22 Absatz 2 GAV zum SVG 63 aus und überweist sie
+Übertretungen nach Massgabe von Artikel 50 StPO 61 und Artikel 22 Absatz 2 GAV zum SVG 62 aus und überweist sie
 zur weiteren Behandlung an das Strassenverkehrsamt.
 2 In den vom Bundesgesetz über Ordnungsbussen im Strassenverkehr und der dazu erlassenen Bussenliste erfassten
 
@@ -408,32 +410,33 @@ notwendig erscheint, Beschuldigte oder Zeugen selbst einzuvernehmen oder durch V
 einvernehmen zu lassen.
 2 Die Akten stehen den Beteiligten während zwei Wochen nach Aufforderung zur Vernehmlassung zur Einsicht offen. Im
 
-übrigen gilt für dieses Verfahren Artikel 178 StPO 64 .
-Art.
-
-29 65
+übrigen gilt für dieses Verfahren Artikel 178 StPO 63 .
 
 Art.
 
-30 66
+29 64
 
 Art.
 
-31 67
+30 65
+
+Art.
+
+31 66
 
 1 ...
 
-68
+67
 
 2 ...
 
-69
+68
 
 Strafkontrolle, Strafregister und weitere Meldungen
 
 3 Sämtliche von den zuständigen Behörden ausgefällten Strafen wegen Missachtung des Bundesgesetzes über den
 
-Strassenverkehr 70 und der dazu erlassenen Ausführungsvorschriften und Weisungen des Bundes und des Kantons
+Strassenverkehr 69 und der dazu erlassenen Ausführungsvorschriften und Weisungen des Bundes und des Kantons
 sind von der Staatsanwaltschaft durch Zustellung eines Doppels des in Rechtskraft erwachsenen Urteils dem
 Strassenverkehrsamt zu melden.
 4 Die Polizei, die Staatsanwaltschaft und die zuständigen Strafbehörden haben alle Widerhandlungen, die eine der im
@@ -447,7 +450,7 @@ Art.
 Inkraftsetzung
 
 Diese revidierte Verordnung tritt auf den 1. Januar 1978 in Kraft. Sie ersetzt die regierungsrätliche
-Vollziehungsverordnung vom 25. August 1975 samt allen Zwischenrevisionen. 71
+Vollziehungsverordnung vom 25. August 1975 samt allen Zwischenrevisionen. 70
 Endnoten
 1
 
@@ -515,55 +518,56 @@ SR 741.01
 
 17
 
-Fassung gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5032; am 1. Januar 2007 in Kraft getreten.
 
 18
 
-BR 370.500
+Fassung gemäss RB vom 20. November 1989
 
 19
 
-Fassung gemäss RB vom 20. November 1989
+BR 870.120
 
 20
 
-BR 870.120
+Absatz 4 wurde bei der Teilrevision vom 20. November 1989 irrtümlich weggelassen
 
 21
 
-Absatz 4 wurde bei der Teilrevision vom 20. November 1989 irrtümlich weggelassen
+SR 741.71
 
 22
 
-SR 741.71
+Aufgehoben gemäss RB vom 30. April 2002
 
 23
 
-Aufgehoben gemäss RB vom 30. April 2002
+Fassung gemäss RB vom 15. September 1986
 
 24
 
-Fassung gemäss RB vom 15. September 1986
+Fassung gemäss RB vom 30. April 2002
 
 25
 
-Fassung gemäss RB vom 30. April 2002
+Fassung gemäss RB vom 15. September 1986
 
 26
 
-Fassung gemäss RB vom 15. September 1986
+Fassung gemäss RB vom 8. September 1986
 
 27
 
-Fassung gemäss RB vom 8. September 1986
+Fassung gemäss RB vom 20. November 1989
 
 28
 
-Fassung gemäss RB vom 20. November 1989
+Fassung Einleitungssatz gemäss RB vom 30. April 2002
 
 29
 
-Fassung Einleitungssatz gemäss RB vom 30. April 2002
+Fassung gemäss RB vom 27. Oktober 1998
 
 30
 
@@ -571,7 +575,7 @@ Fassung gemäss RB vom 27. Oktober 1998
 
 31
 
-Fassung gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 30. April 2002
 
 32
 
@@ -579,11 +583,11 @@ Fassung gemäss RB vom 30. April 2002
 
 33
 
-Fassung gemäss RB vom 30. April 2002
+Einfügung gemäss RB vom 30. April 2002
 
 34
 
-Einfügung gemäss RB vom 30. April 2002
+Aufgehoben gemäss RB vom 30. April 2002
 
 35
 
@@ -591,19 +595,19 @@ Aufgehoben gemäss RB vom 30. April 2002
 
 36
 
-Aufgehoben gemäss RB vom 30. April 2002
+Fassung gemäss RB vom 23. November 1993
 
 37
 
-Fassung gemäss RB vom 23. November 1993
+Fassung gemäss RB vom 20. November 1989
 
 38
 
-Fassung gemäss RB vom 20. November 1989
+Fassung gemäss RB vom 30. April 2002
 
 39
 
-Fassung gemäss RB vom 30. April 2002
+Aufgehoben gemäss RB vom 30. April 2002
 
 40
 
@@ -611,11 +615,11 @@ Aufgehoben gemäss RB vom 30. April 2002
 
 41
 
-Aufgehoben gemäss RB vom 30. April 2002
+Aufgehoben gemäss gemäss RB vom 30. April 2002
 
 42
 
-Aufgehoben gemäss gemäss RB vom 30. April 2002
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 43
 
@@ -623,15 +627,15 @@ Aufgehoben gemäss RB vom 27. Oktober 1998
 
 44
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 20. November 1989
 
 45
 
-Fassung gemäss RB vom 20. November 1989
+Fassung gemäss RB vom 30. April 2002
 
 46
 
-Fassung gemäss RB vom 30. April 2002
+Aufgehoben gemäss RB vom 30. April 2002
 
 47
 
@@ -639,11 +643,11 @@ Aufgehoben gemäss RB vom 30. April 2002
 
 48
 
-Aufgehoben gemäss RB vom 30. April 2002
+Fassung gemäss RB vom 30. April 2002
 
 49
 
-Fassung gemäss RB vom 30. April 2002
+Aufgehoben gemäss RB vom 30. April 2002
 
 50
 
@@ -651,19 +655,19 @@ Aufgehoben gemäss RB vom 30. April 2002
 
 51
 
-Aufgehoben gemäss RB vom 30. April 2002
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 52
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss RB vom 30. April 2002
 
 53
 
-Aufgehoben gemäss RB vom 30. April 2002
+Fassung gemäss RB vom 30. April 2002
 
 54
 
-Fassung gemäss RB vom 30. April 2002
+Aufgehoben gemäss RB vom 30. April 2002
 
 55
 
@@ -671,11 +675,11 @@ Aufgehoben gemäss RB vom 30. April 2002
 
 56
 
-Aufgehoben gemäss RB vom 30. April 2002
+Fassung gemäss RB vom 20. November 1989
 
 57
 
-Fassung gemäss RB vom 20. November 1989
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 58
 
@@ -683,39 +687,39 @@ Aufgehoben gemäss RB vom 27. Oktober 1998
 
 59
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+BR 350.100
 
 60
 
-BR 350.100
+Fassung gemäss RB vom 27. Oktober 1998
 
 61
 
-Fassung gemäss RB vom 27. Oktober 1998
+BR 350.000
 
 62
 
-BR 350.000
+BR 870.100
 
 63
 
-BR 870.100
+BR 350.000
 
 64
 
-BR 350.000
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 65
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss RB vom 30. April 2002
 
 66
 
-Aufgehoben gemäss RB vom 30. April 2002
+Fassung gemäss RB vom 20. November 1989
 
 67
 
-Fassung gemäss RB vom 20. November 1989
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 68
 
@@ -723,12 +727,8 @@ Aufgehoben gemäss RB vom 27. Oktober 1998
 
 69
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-70
-
 SR 741.01
 
-71
+70
 
 AGS 1975, 881, und AGS 1977, 149

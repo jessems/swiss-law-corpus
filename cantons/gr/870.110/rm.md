@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Vollziehungsverordnung zur grossrätlichen Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "rm"
-version: "2002-04-30"
-source: "https://www.lexfind.ch/tolv/40939/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40942/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ d)
 da las autoritads communalas.
 
 zur Verfügung.
-3 L’uffizi per il traffic sin via executescha spezialmain, sch’i n’è betg reglà explicitamain insatge auter, quai che croda
+3 L’uffizi per il traffic sin via executescha spezialmain, sch’i n è betg reglà explicitamain insatge auter, quai che croda
 tenor la legislaziun federala en la cumpetenza d’ina autoritad. El s’occupa er da l’incasso da la taglia da traffic e da la
 taxa sin il traffic da camiuns pesants.
 2
@@ -115,7 +115,7 @@ Reclamas sin las vias
 
 14 L’autoritad cumpetenta per la permissiun da reclamas sin las vias lung la via chantunala è l’uffizi chantunal da
 
-construcziun bassa. Quel dispona er da l’allontanaziun da reclamas ch’èn vegnidas plazzadas illegalmain.
+construcziun bassa. Quel dispona er da l’allontanaziun da reclamas ch èn vegnidas plazzadas illegalmain.
 15 Per giudicar fatgs che reguardan da la polizia da traffic stat a disposiziun a l’uffizi chantunal da construcziun bassa
 l’organ cumpetent da la polizia chantunala.
 2
@@ -141,7 +141,7 @@ Art.
 
 Moda da pajament
 
-1 Las taglias da traffic 20 ch’èn vegnidas fixadas dal cussegl grond vegnan incassadas anticipadamain ed ston vegnir
+1 Las taglias da traffic 20 ch èn vegnidas fixadas dal cussegl grond vegnan incassadas anticipadamain ed ston vegnir
 
 pajadas davent da la facturaziun entaifer 30 dis.
 2 Ils proprietaris da vehichels èn suttemess a la taglia enfin tar la restituziun dal numer dal vehichel, l’annullaziun dal
@@ -153,12 +153,21 @@ document dal vehichel u tar la publicaziun libra da taglia en il fegl d’avis d
 21 Per construir la taxa sin il traffic da camiuns pesants tenor l’ordinaziun davart la taxa sin il traffic da camiuns pesants
 
 dals 12 da settember 1984 22 valan las suandantas disposiziuns.
-a) La facturaziun per la taxa annuala dals vehichels immatriculats succeda mintgamai a la fin da december per tut
+a)
+
+La facturaziun per la taxa annuala dals vehichels immatriculats succeda mintgamai a la fin da december per tut
 l’onn suandant.
-b) Il quint per la taxa annunal sco er ils auters quints che ston vegnir mess enfin ils 31 da mars, pon vegnir pajads
+
+b)
+
+Il quint per la taxa annunal sco er ils auters quints che ston vegnir mess enfin ils 31 da mars, pon vegnir pajads
 enfin ils 30 d’avrigl da l’onn current.
-c) Il termin da pajament per ils quints che vegnan mess suenter ils 31 da mars, importa 30 dis davent da la
+
+c)
+
+Il termin da pajament per ils quints che vegnan mess suenter ils 31 da mars, importa 30 dis davent da la
 facturaziun.
+
 Art.
 
 10
@@ -247,7 +256,7 @@ be en ina zona limitada da la vischnanca;
 
 c)
 
-d’in tal pervi d’invaliditad.
+d’in tal pervia d’invaliditad.
 2
 
 33 Davart ulteriuras reducziuns en il rom da las tariffas maximalas menziunadas sura u davart il relasch en cas spezials
@@ -418,7 +427,7 @@ Controlla dals chastis, register penal ed ulteriuras annunzias
 
 1 ... 68
 2 ... 69
-3 Tut ils chastis che vegnan dads da las autoritads cumpetentas pervi da surpassaments da la lescha federala davart il
+3 Tut ils chastis che vegnan dads da las autoritads cumpetentas pervia da surpassaments da la lescha federala davart il
 
 traffic sin via 70 e da las prescripziuns executivas e las directivas relaschadas latiers da la confederaziun e dal chantun
 ston vegnir annunziads da la procura publica a l’uffizi per il traffic sin via cun la consegna d’in duplicat da la sentenzia
@@ -502,7 +511,8 @@ CS 741.01
 
 17
 
-formulaziun tenor CR dals 27 d’october 1998
+abolì tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5032; entrà en vigur il 1. da schaner 2007
 
 18
 
@@ -711,6 +721,10 @@ abolì tenor CR dals 27 d’october 1998
 69
 
 abolì tenor CR dals 27 d’october 1998
+
+70
+
+CS 741.01
 
 71
 
