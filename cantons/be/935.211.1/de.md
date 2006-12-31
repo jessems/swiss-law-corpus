@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.211.1"
 title: "Tourismusentwicklungsverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/99732/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19499"
 format: "pdf"
 ---
@@ -277,11 +277,16 @@ des Controllings und der Erfolgskontrollen.
 
 3 Er behandelt keine Einzelgeschäfte.
 
-Art. 14
-Wahl
-Der Regierungsrat wählt den Tourismusbeirat auf Antrag der Volkswirtschaftsdirektion für vier Jahre.
-Art. 15
+Art. 14 [Fassung vom 13. 9. 2006]
+Wahl, Wählbarkeit
+1 Der Regierungsrat wählt die Mitglieder des Tourismusbeirats auf Antrag der Volkswirtschaftsdirektion für
 
+vier Jahre.
+
+2 Nicht wählbar sind Mitglieder des Grossen Rates sowie Mitarbeiterinnen und Mitarbeiter der
+
+Kantonsverwaltung.
+Art. 15
 Zusammensetzung
 1 Der Tourismusbeirat besteht aus fünf bis neun Mitgliedern.
 2 Er setzt sich zusammen aus Personen, die Fachwissen insbesondere aus folgenden Bereichen
@@ -303,15 +308,15 @@ d
 
 Wissenschaft.
 
-3 Politische Mandatsträger sind von einer Einsitznahme im Beirat ausgeschlossen.
+3 ... [Aufgehoben am 13. 9. 2006]
 
 Art. 16
 Organisation
 1 Soweit nicht vom Regierungsrat bestimmt, konstituiert sich der Tourismusbeirat selbst.
 2 Die zuständige Stelle führt das Sekretariat.
-3 Zu den Sitzungen können Personen aus der Verwaltung sowie aussenstehende Fachleute beigezogen
+3 Zu den Sitzungen können Mitarbeiterinnen und Mitarbeiter der Kantonsverwaltung sowie
 
-werden.
+aussenstehende Fachleute beigezogen werden. [Fassung vom 13. 9. 2006]
 Art. 17
 Entschädigung
 Die Entschädigung richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und die
@@ -335,3 +340,7 @@ Der Staatsschreiber: Nuspliger
 Anhang
 19.10.2005 V
 BAG 05–118, in Kraft am 1. 1. 2006
+Änderung
+
+13.9.2006 V
+BAG 06–102, in Kraft am 1. 1. 2007
