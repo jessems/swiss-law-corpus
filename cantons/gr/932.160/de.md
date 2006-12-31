@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
 lang: "de"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/39808/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -20,12 +20,12 @@ Zuständigkeiten
 
 Art.
 
-1
+1 3
 
 Departement, Dienststelle
 
-Zuständiges Departement für die Förderung der wirtschaftlichen Entwicklung ist das Departement des Innern und der
-Volkswirtschaft (Departement). Kantonale Dienststelle ist das Amt für Wirtschaft und Tourismus (AWT).
+Zuständiges Departement für die Förderung der wirtschaftlichen Entwicklung ist das Departement für Volkswirtschaft und
+Soziales (Departement). Kantonale Dienststelle ist das Amt für Wirtschaft und Tourismus (AWT).
 II.
 
 Allgemeine Massnahmen
@@ -92,7 +92,7 @@ die jährlich zu überprüfende Leistungsvereinbarung eingehalten wird.
 besonderer Bedeutung und in der Regel international anerkannt sind.
 3 Mitgliedschaften können eingegangen werden, wenn diese in einem direkten Zusammenhang mit den Zielsetzungen
 
-des Wirtschaftsentwicklungsgesetzes 3 stehen.
+des Wirtschaftsentwicklungsgesetzes 4 stehen.
 Art.
 
 6
@@ -395,7 +395,7 @@ Investitionshilfe
 
 Der Kanton unterstützt die regionalen Organisationen bei der Überarbeitung und Umsetzung der regionalen
 Entwicklungskonzepte und der Mehrjahresprogramme gemäss Bundesgesetz über Investitionshilfe für Berggebiete
-(IHG) 4 .
+(IHG) 5 .
 Art.
 
 23
@@ -485,14 +485,14 @@ Art.
 Aufhebung bisherigen Rechts
 
 Auf den Zeitpunkt des In-Kraft-Tretens dieser Verordnung werden die Ausführungsbestimmungen zur Verordnung über
-die Wirtschaftsförderung im Kanton Graubünden vom 23. März 1998 5 aufgehoben.
+die Wirtschaftsförderung im Kanton Graubünden vom 23. März 1998 6 aufgehoben.
 Art.
 
 30
 
 In-Kraft-Treten
 
-Die Verordnung tritt mit dem Gesetz über die Förderung der wirtschaftlichen Entwicklung in Kraft 6 .
+Die Verordnung tritt mit dem Gesetz über die Förderung der wirtschaftlichen Entwicklung in Kraft 7 .
 Endnoten
 1
 
@@ -504,16 +504,20 @@ BR 932.100
 
 3
 
-BR 932.100
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4306; am 1. Januar 2007 in Kraft getreten
 
 4
 
-SR 901.1
+BR 932.100
 
 5
 
-AGS 1998_4050
+SR 901.1
 
 6
+
+AGS 1998_4050
+
+7
 
 1. November 2004
