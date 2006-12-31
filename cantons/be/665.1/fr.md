@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "665.1"
 title: "Gesetz über die Hundetaxe"
 lang: "fr"
-version: "1992-12-15"
-source: "https://www.lexfind.ch/tolv/109102/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/109107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20522"
 format: "pdf"
 ---
@@ -38,21 +38,29 @@ cette dernière.
 Art. 4
 Celui qui soustrait la taxe devra s'acquitter du montant de cette taxe ainsi que d'une amende de deux fois
 ce montant. En cas de non-paiement de l'amende, on procédera conformément aux dispositions du Code
-de procédure pénale [RSB 321.1] et le chien devra, en outre, être abattu. [Teneur du 17. 9. 1992]
+de procédure pénale [Abrogé par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de
+procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1] et le chien
+devra, en outre, être abattu. [Teneur du 17. 9. 1992]
 Art. 5
 Si, en cas d'infraction avérée aux prescriptions de la présente loi, le contrevenant paie immédiatement la
 taxe et l'amende, la poursuite pénale pourra être abandonnée.
 Art. 6
 Le Conseil-exécutif est chargé de l'exécution de la présente loi, qui abroge celle du 4 décembre 1868.
 Art. 7
-Elle entrera en vigueur le 1 er janvier 1904, après son acceptation par le peuple.
+Elle entrera en vigueur le 1er janvier 1904, après son acceptation par le peuple.
 Berne, 27 mai 1903
 Au nom du Grand Conseil,
 le président: Jacot
 le chancelier: Kistler
 Appendice
+27.5.1903 L
+BL II/33; en vigueur dès le 1. 1. 1904
+
 Modifications
-29. 9. 1968 L BL 1968/195; L concernant la compensation financière et portant modification des
-prescriptions relatives aux subventions et aux redevances (art. 34); en vigueur dès le 1. 1. 1969
-6. 5. 1985 L BL 1985/188; en vigueur dès le 1. 1. 1986
-17. 9. 1992 D BL 1992/346; en vigueur dès le 15. 12. 1992
+29.9.1968 L
+BL 1968/195; L concernant la compensation financière et portant modification des prescriptions relatives
+aux subventions et aux redevances (art. 34); en vigueur dès le 1. 1. 1969
+6.5.1985 L
+BL 1985/188; en vigueur dès le 1. 1. 1986
+17.9.1992 D
+BL 1992/346; en vigueur dès le 15. 12. 1992
