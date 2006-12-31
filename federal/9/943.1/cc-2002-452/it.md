@@ -4,8 +4,8 @@ sr: "943.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/452"
 title: "Legge federale del 23 marzo 2001 sul commercio ambulante"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20030101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul commercio ambulante
 
 943.1
 
-del 23 marzo 2001 (Stato 1° ottobre 2002)
+del 23 marzo 2001 (Stato 1° gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 e 97 della Costituzione federale1
@@ -25,7 +25,9 @@ decreta:
 
 Sezione 1: Oggetto
 Art. 1
-1 La presente legge disciplina l’attività dei commercianti ambulanti che offrono merci o servizi ai consumatori.
+1 La presente legge disciplina l’attività dei commercianti ambulanti che offrono
+
+merci o servizi ai consumatori.
 2 Essa:
 
 a.
@@ -101,10 +103,11 @@ c.
 
 esercita un’attività per la quale egli o la persona per cui opera abbia già ottenuto un’autorizzazione ufficiale.
 
-2 Il Consiglio federale può dispensare dall’obbligo d’autorizzazione l’esercizio
+2 Il
+
+Consiglio federale può dispensare dall’obbligo d’autorizzazione l’esercizio
 all’aperto di un punto vendita ambulante limitato nel tempo che offra merci quali
 prodotti agricoli di produzione propria o giornali.
-
 Art. 4
 
 Condizioni d’autorizzazione per i commercianti ambulanti
@@ -118,15 +121,13 @@ implichi un pericolo di recidiva. In caso di pena detentiva scontata, il periodo
 
 a.
 
-l’estratto del registro di commercio relativo all’impresa per la quale il
-richiedente svolge l’attività oppure un documento d’identità nei casi in cui il
+l’estratto del registro di commercio relativo all’impresa per la quale il richiedente svolge l’attività oppure un documento d’identità nei casi in cui il
 richiedente stesso o l’impresa per la quale svolge l’attività non sono soggetti
 all’obbligo di iscrizione nel registro di commercio;
 
 b.
 
-l’estratto del casellario giudiziale dell’organo federale competente, per i
-richiedenti residenti in Svizzera, oppure, per i richiedenti residenti all’estero,
+l’estratto del casellario giudiziale dell’organo federale competente, per i richiedenti residenti in Svizzera, oppure, per i richiedenti residenti all’estero,
 un equivalente documento, attestato o certificato ufficiale;
 
 c.
@@ -135,10 +136,10 @@ l’attestato di domicilio;
 
 d.
 
-l’approvazione del rappresentante legale qualora il richiedente sia minorenne o interdetto.
+l’approvazione del rappresentante legale qualora il richiedente sia minorenne
+o interdetto.
 
 3 Il limite di età per i giovani commercianti ambulanti è disciplinato negli articoli 29
-
 segg. della legge federale del 20 marzo 19984 sul lavoro nell’industria, nell’artigianato e nel commercio.
 4 Il Consiglio federale disciplina i particolari.
 4
@@ -170,15 +171,13 @@ b.
 
 a.
 
-l’estratto del registro di commercio relativo all’impresa per la quale il
-richiedente svolge l’attività oppure un documento d’identità nei casi in cui il
+l’estratto del registro di commercio relativo all’impresa per la quale il richiedente svolge l’attività oppure un documento d’identità nei casi in cui il
 richiedente stesso o l’impresa per la quale svolge l’attività non sono soggetti
 all’obbligo di iscrizione nel registro di commercio;
 
 b.
 
-l’attestato relativo alla stipulazione di un’assicurazione di responsabilità
-civile sufficiente; e
+l’attestato relativo alla stipulazione di un’assicurazione di responsabilità civile sufficiente; e
 
 c.
 
@@ -203,21 +202,22 @@ Rilascio dell’autorizzazione
 
 agli articoli 4 o 5 sono adempite. L’autorizzazione riveste la forma di una tessera di
 legittimazione, eccetto quella per baracconisti e impresari circensi.
-2 Se entra in linea di conto un rifiuto del rilascio conformemente all’articolo 4 capoverso 1, l’autorità cantonale competente chiede un preavviso all’autorità federale
+2 Se entra in linea di conto un rifiuto del rilascio conformemente all’articolo 4 capo-
+
+verso 1, l’autorità cantonale competente chiede un preavviso all’autorità federale
 designata dal Consiglio federale. Per prendere la decisione, l’autorità federale può
 consultare i documenti penali del richiedente.
-
 Art. 8
 
 Consegna di tessere di legittimazione da parte di imprese
 e associazioni di categoria
 
 1 L’autorità cantonale competente autorizza un’impresa a consegnare la tessera di
+
 legittimazione ai propri dipendenti se l’impresa garantisce che i dipendenti adempiono le condizioni definite nella presente legge. Alle stesse condizioni, l’autorità
 cantonale competente autorizza un’associazione di categoria a consegnare la tessera
 di legittimazione ai propri soci. Se il socio non è un commerciante individuale, la
 tessera è consegnata direttamente ai dipendenti del socio.
-
 3
 
 943.1
@@ -225,14 +225,16 @@ tessera è consegnata direttamente ai dipendenti del socio.
 Esercizio del commercio
 
 2 L’impresa o associazione di categoria notifica all’autorità cantonale competente i
+
 propri dipendenti, soci o dipendenti di questi ultimi che ricevono una tessera di
 legittimazione. Essa allega una copia dell’estratto del casellario giudiziale dei commercianti ambulanti. L’autorità cantonale competente controlla, mediante prove per
 sondaggio, se le imprese e associazioni di categoria autorizzate si conformano alle
 condizioni legali.
-3 Se entra in linea di conto un rifiuto del rilascio conformemente all’articolo 4 capoverso 1, l’impresa o associazione di categoria trasmette la domanda all’autorità
+3 Se entra in linea di conto un rifiuto del rilascio conformemente all’articolo 4 capo-
+
+verso 1, l’impresa o associazione di categoria trasmette la domanda all’autorità
 cantonale competente. Questa chiede il preavviso conformemente all’articolo 7
 capoverso 2 e decide.
-
 Art. 9
 
 Validità spaziale e temporale dell’autorizzazione
@@ -243,6 +245,7 @@ esercitare il commercio ambulante su tutto il territorio svizzero. La stessa cos
 per le persone munite di una tessera di legittimazione di un’impresa o associazione
 di categoria autorizzata a consegnarla.
 2 L’autorizzazione non pregiudica la competenza dei Cantoni in materia di verifica
+
 della sicurezza nel montaggio e nell’esercizio di impianti di baracconisti e impresari
 circensi.
 3 L’autorizzazione è personale e non trasferibile. Essa è valida per cinque anni.
@@ -272,8 +275,10 @@ non è più garantito il regolare esercizio del commercio ambulante.
 
 prevista dall’articolo 7 capoverso 2; questa disposizione è applicabile per analogia.
 3 Le tessere di legittimazione consegnate da un’impresa o associazione di categoria
+
 sono revocate dalla stessa.
 4 L’autorizzazione a consegnare tessere di legittimazione è revocata all’impresa o
+
 associazione di categoria che non garantisce più il rispetto delle condizioni legali.
 
 4
@@ -301,7 +306,9 @@ parte di commercianti ambulanti.
 
 Sezione 3: Tasse
 Art. 12
-1 I Cantoni riscuotono una tassa per il rilascio, il rinnovo e la revoca dell’autorizzazione.
+1 I Cantoni riscuotono una tassa per il rilascio, il rinnovo e la revoca dell’autoriz-
+
+zazione.
 2 Il Consiglio federale ne fissa l’ammontare.
 
 Sezione 4: Protezione dei dati
@@ -315,6 +322,7 @@ quadro della sua funzione di vigilanza.
 
 di categoria e imprese.
 3 L’autorità cantonale competente può comunicare a terzi, purché dimostrino un
+
 interesse giustificato, se un commerciante ambulante ha un’autorizzazione.
 4 L’autorità federale competente tratta i dati personali necessari all’adempimento dei
 
@@ -338,9 +346,8 @@ Art. 14
 
 Contravvenzioni
 
-1 È punito con la detenzione o la multa sino a 20 000 franchi chiunque intenzional-
+1 È punito con una multa sino a 20 000 franchi chiunque intenzionalmente:6
 
-mente:
 a.
 
 fornisce dati incompleti, sbagliati o ingannevoli allo scopo di ottenere
@@ -356,7 +363,8 @@ consegna tessere di legittimazione senza esservi autorizzato;
 
 d.
 
-consegna una tessera di legittimazione ai propri dipendenti, soci o dipendenti di questi ultimi, senza che essi adempiano le condizioni legali;
+consegna una tessera di legittimazione ai propri dipendenti, soci o dipendenti
+di questi ultimi, senza che essi adempiano le condizioni legali;
 
 e.
 
@@ -374,7 +382,7 @@ Art. 15
 Infrazioni commesse nell’azienda
 
 Per le infrazioni commesse nell’azienda, da mandatari e simili, sono applicabili gli
-articoli 6 e 7 della legge federale del 22 marzo 19746 sul diritto penale amministrativo.
+articoli 6 e 7 della legge federale del 22 marzo 19747 sul diritto penale amministrativo.
 Art. 16
 
 Perseguimento penale
@@ -397,12 +405,15 @@ Tessera internazionale di legittimazione industriale per viaggiatori
 grossisti
 
 Il Consiglio federale disciplina il rilascio della tessera internazionale di legittimazione industriale internazionale per viaggiatori grossisti ai sensi della Convenzione
-internazionale del 3 novembre 19237 per la semplificazione delle formalità doganali.
+internazionale del 3 novembre 19238 per la semplificazione delle formalità doganali.
 6
 7
+8
 
 6
 
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 RS 313.0
 RS 0.631.121.1
 
@@ -419,7 +430,7 @@ Art. 20
 
 Diritto previgente: abrogazione
 
-La legge federale del 4 ottobre 19308 sui viaggiatori di commercio è abrogata.
+La legge federale del 4 ottobre 19309 sui viaggiatori di commercio è abrogata.
 Art. 21
 
 Disposizioni transitorie
@@ -427,7 +438,7 @@ Disposizioni transitorie
 1 Le
 
 tessere di legittimazione e le autorizzazioni per l’esercizio del commercio
-ambulante rilasciate in virtù della legge federale del 4 ottobre 19309 sui viaggiatori
+ambulante rilasciate in virtù della legge federale del 4 ottobre 193010 sui viaggiatori
 di commercio o del diritto cantonale previgente rimangono valide fino alla loro scadenza.
 2 Il Consiglio federale disciplina i requisiti materiali e temporali per l’attestato rela-
 
@@ -440,11 +451,11 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200310
+Data dell’entrata in vigore: 1° gennaio 200311
 
-8
 9
 10
+11
 
 [CS 10 216; RU 2000 2355 all. n. 26]
 [CS 10 216; RU 2000 2355 all. n. 26]
