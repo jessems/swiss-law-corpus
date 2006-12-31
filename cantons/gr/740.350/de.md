@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.350"
 title: "Kantonale Jagdhundeverordnung"
 lang: "de"
-version: "2004-02-15"
-source: "https://www.lexfind.ch/tolv/42589/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8017"
 format: "pdf"
 ---
@@ -247,15 +247,9 @@ IV.
 Rechtsschutz
 
 Art.
-
-18
-
-Rechtsmittel
-
-Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen
-(VVG) 2 .
 V.
 
+18 2
 Schlussbestimmungen
 
 Art.
@@ -279,7 +273,7 @@ BR 740.100
 
 2
 
-BR 370.500
+Aufgehoben gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 3
 
