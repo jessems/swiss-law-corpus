@@ -4,22 +4,22 @@ sr: "721.803"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/309"
 title: "Verordnung vom 3. Juli 2001 über die Gebühren des Bundesamtes für Wasser und Geologie"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/309/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-309-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/309/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-309-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
 über die Gebühren des Bundesamtes
-für Wasser und Geologie
+für Wasser und Geologie1
 
 721.803
 
-vom 3. Juli 2001 (Stand am 14. Oktober 2003)
+vom 3. Juli 2001 (Stand am 12. Dezember 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 52a des Wasserrechtsgesetzes vom 22. Dezember 19161 (WRG)
-und auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742
+gestützt auf Artikel 52a des Wasserrechtsgesetzes vom 22. Dezember 19162 (WRG)
+und auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19743
 über Massnahmen zur Verbesserung des Bundeshaushaltes,
 verordnet:
 
@@ -47,7 +47,25 @@ die Daten an Dritte weitergegeben oder kommerziell verwertet werden.
 
 2 Keine Gebühren werden erhoben für die Konsultation von Daten via Internet.
 
+AS 2001 2133
+1
+Mit Beschluss des BR vom 26. Okt. 2005 wurde die OV-UVEK (SR 172.217.1) geändert
+(in Kraft seit 1. Jan 2006) und das Bundesamt für Wasser und Geologie (BWG) aufgehoben. Dessen Aufgaben wurden auf das Bundesamt für Landestopografie (Swisstopo), das
+Bundesamt für Verkehr (BAV), das Bundesamt für Energie (BFE) und das Bundesamt für
+Umwelt (BAFU) aufgeteilt. Diese V bleibt durch Swisstopo anwendbar bis sie mit dem
+Inkrafttreten des Geoinformationsgesetzes (BBl 2006 7887) und der dazugehörigen
+Verordnungen aufgehoben wird.
+2
+SR 721.80
+3
+SR 611.010
+
+1
+
+721.803
 Art. 3
+
+Öffentliche Werke
 
 Gebührenbemessung
 
@@ -55,19 +73,7 @@ Gebührenbemessung
 2 Für Dienstleistungen ohne Gebührenansatz werden die Gebühren nach Zeitauf-
 
 wand berechnet. Die Gebühr beträgt je nach Funktionsstufe des ausführenden Personals 75–200 Franken pro Stunde.
-
-AS 2001 2133
-1
-SR 721.80
-2
-SR 611.010
-
-1
-
-721.803
 Art. 4
-
-Öffentliche Werke
 
 Gebührenzuschlag
 
@@ -130,15 +136,19 @@ Anpassung an die Teuerung
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (Departement) passt die Gebühren an, wenn der Landesindex der Konsumentenpreise seit Inkrafttreten dieser Verordnung oder seit der letzten Anpassung um
 7 Prozent gestiegen ist.
+
+2
+
+Gebühren des Bundesamtes für Wasser und Geologie
+
 Art. 7
+
+721.803
 
 Auslagen
 
 Als Auslagen gelten die Kosten, die für Dienstleistungen oder Tätigkeiten zusätzlich
 anfallen, namentlich:
-
-2
-
 a.
 
 Honorare der Gehilfen bei Mess- und Erfassungsarbeiten sowie der Pegelbeobachter;
@@ -146,10 +156,6 @@ Honorare der Gehilfen bei Mess- und Erfassungsarbeiten sowie der Pegelbeobachter
 b.
 
 Honorare für Expertisen oder für andere Aufträge an Dritte;
-
-Gebühren des Bundesamtes für Wasser und Geologie
-
-721.803
 
 c.
 
@@ -168,106 +174,12 @@ f.
 
 Kosten für Fotokopien.
 
-2. Abschnitt: Wasserkraftnutzung
-Art. 8
+2. Abschnitt:4 ...
+Art. 8−11
 
-Konzessionsverfahren
-
-Das Bundesamt erhebt Gebühren für:
-a.
-
-die Prüfung von Gesuchen über die Erteilung, Änderung, Erneuerung oder
-Verlängerung von Wasserkraftnutzungskonzessionen oder -zusatzkonzessionen für Grenzkraftwerke;
-
-b.
-
-Verfügungen über den Entzug oder die Verwirkung solcher Konzessionen.
-
-Art. 9
-
-Bewilligungen und andere Verwaltungshandlungen
-auf der Grundlage des WRG
-
-Das Bundesamt erhebt Gebühren für Bewilligungen und andere Verwaltungshandlungen auf der Grundlage des WRG.
-Art. 10
-
-Stauanlagen
-
-1 Das Bundesamt erhebt Gebühren für die Aufsicht über die Stauanlagen und die
-
-Prüfung von Bauprojekten, die ihm zwingend vorzulegen sind.
-2 Die Aufsichtsaufgaben umfassen namentlich die Inspektionen der Stauanlagen und
-
-die Besprechungen mit den Betreiberinnen von Stauanlagen sowie die Prüfung:
-a.
-
-der Jahresberichte über die Messungen und Kontrollen;
-
-b.
-
-der Berichte über die Fünfjahreskontrollen;
-
-c.
-
-der Berichte über die Funktionsproben an den Grundablässen und den Hochwasserentlastungsorganen;
-
-d.
-
-der technischen Berichte betreffend Sicherheitsüberprüfungen;
-
-e.
-
-der Überwachungs- und Wehrreglemente.
-
-3 Bei
-
-internationalen Werken werden die Aufsichtsgebühren entsprechend dem
-schweizerischen Anteil an der Wasserkraft bemessen, vorbehältlich anders lautender
-staatsvertraglicher Vereinbarungen.
-
-3
-
-721.803
-Art. 11
-
-Öffentliche Werke
-
-Gutachten und Zustellung von statistischen oder technischen
-Unterlagen
-
-Das Bundesamt erhebt Gebühren für Gutachten, die es erstellt, und für die Zustellung von statistischen oder technischen Unterlagen.
-
-3. Abschnitt: Hydrologie und Geologie
-Art. 12
-
-Hydrologische Dienstleistungen
-
-1 Das Bundesamt erhebt Gebühren für:
-
-a.
-
-die Lieferung von hydrologischen Messergebnissen;
-
-b.
-
-den Anschluss an den Hochwasseralarm und die Abgabe der Messdaten;
-
-c.
-
-die Lieferung von Wasserstands- und Abflussvorhersagen;
-
-d.
-
-die Durchführung von Wassermessungen;
-
-e.
-
-die Benützung der Kalibrierstelle.
-
-2 Das Bundesamt kann für die in Absatz 1 aufgeführten Dienstleistungen Mengen-
-
-rabatte gewähren.
-Art. 133
+3. Abschnitt: Geologie5
+Art. 126
+Art. 137
 
 Geologische Dienstleistungen
 
@@ -277,6 +189,11 @@ Bundesamt erhebt Gebühren für geologische Dienstleistungen, die es im
 Auftrag Dritter erbringt.
 
 2 Es erhebt weiter Gebühren für die Einsichtnahme und die Kopie:
+
+4
+5
+6
+7
 
 a.
 
@@ -290,46 +207,30 @@ c.
 
 von Daten aus geologischen Informationssystemen und Datenbanken.
 
-4. Abschnitt: Schlussbestimmungen
-Art. 14
-
-Gebührenverfügung und Rechtsmittel
-
-1 Das
-
-Bundesamt verfügt die Gebühr, einschliesslich der Auslagen, unmittelbar
-nachdem es die Dienstleistung erbracht hat. Die Aufsichtsgebühren werden einmal
-pro Kalenderjahr, spätestens bis 31. März des folgenden Jahres, verfügt.
-
-3
-
-4
-
+Aufgehoben durch Anhang 2 Ziff. 1 der Gebührenverordnung BFE vom 22. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 730.05).
+Fassung gemäss Anhang 2 Ziff. 1 der Gebührenverordnung BFE vom 22. Nov. 2006,
+in Kraft seit 1. Jan. 2007 (SR 730.05).
+Aufgehoben durch Anhang 2 Ziff. 1 der Gebührenverordnung BFE vom 22. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 730.05).
 Fassung gemäss Ziff. I der V vom 26. Sept. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 3677).
 
-Gebühren des Bundesamtes für Wasser und Geologie
+3
 
 721.803
 
-2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde erhoben werden:
+Öffentliche Werke
 
-a.
-
-bei der Rekurskommission UVEK, wenn sich die Verfügung auf das WRG
-stützt;
-
-b.
-
-beim Departement in den übrigen Fällen.
-
+4. Abschnitt: Schlussbestimmungen
+Art. 148
 Art. 15
 
 Fälligkeit
 
-1 Die Gebühren und die Auslagen werden mit der Rechtskraft der Gebührenver-
+1 Die Gebühren und die Auslagen werden mit der Rechtskraft der Gebührenverfü-
 
-fügung fällig.
+gung fällig.
 2 Die Zahlungsfrist beträgt 30 Tage ab Fälligkeit.
 
 Art. 16
@@ -347,12 +248,12 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 4. November 19984 über die Gebühren des Bundesamtes
+Verordnung vom 4. November 19989 über die Gebühren des Bundesamtes
 für Wasserwirtschaft;
 
 2.
 
-Verordnung vom 17. März 19865 über die Gebühren der Landeshydrologie
+Verordnung vom 17. März 198610 über die Gebühren der Landeshydrologie
 und -geologie.
 
 Art. 18
@@ -366,318 +267,28 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-4
-5
+8
+9
+10
 
+4
+
+Aufgehoben durch Ziff. II 58 der V über die Anpassung von Bundesratsverordnungen an
+die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
 [AS 1999 12]
 [AS 1986 546, 1992 469, 1996 967]
 
-5
-
 721.803
 
-Öffentliche Werke
+Gebühren des Bundesamtes für Wasser und Geologie
 
-Anhang
+Anhang11
 (Art. 3)
 
 Gebührenansätze
-1
+1−6
 
-Aufsicht über die Stauanlagen
-
-Die Gebühren für die Aufsicht über die Stauanlagen sowie für die Genehmigung von
-Bauprojekten für Stauanlagen bemessen sich nach Zeitaufwand (Art. 3 Abs. 2). Die
-jährliche Aufsichtsgebühr, einschliesslich der Fünfjahreskontrolle, beträgt jedoch
-höchstens:
-Stauräume
-
-in Franken
-
-für Stauräume mit einem Speicherinhalt von weniger als 1 Mio. m3
-für Stauräume mit einem Speicherinhalt von weniger als 5 Mio. m3
-für Stauräume mit einem Speicherinhalt von 5 Mio. m3 oder mehr
-
-5 000.–
-7 000.–
-12 000.–
-
-2
-
-Lieferung von hydrologischen Messergebnissen
-
-2.1
-
-Abonnement
-
-Dienstleistung
-
-Wöchentliche Zustellung
-– Limnigramme
-– weitere Exemplare
-Monatliche Zustellung
-– Grundgebühr
-zusätzlich für
-– Limnigramme, Thermogramm- oder NADUF-Plots
-– weitere Exemplare
-– Resultattabellen (P, Q, T, S – inkl. definitiver Jahrestabellen)
-Jährliche Zustellung
-– Grundgebühr
-zusätzlich für
-– Limnigramme, Thermogramm- oder NADUF-Plots
-– Resultattabellen (P, Q, T, S – inkl. definitiver Tabellen)
-– Beziehungstabellen Pegelstand-Abfluss
-Zustellung jeweils nach Erscheinen von Wassermessergebnissen
-– Grundgebühr
-zusätzlich pro Wassermessung
-
-6
-
-in Franken pro
-Station und Jahr
-
-540.–
-24.–
-140.–
-96.–
-24.–
-132.–
-50.–
-55.–
-25.–
-50.–
-70.–
-15.–
-
-721.803
-
-Gebühren des Bundesamtes für Wasser und Geologie
-
-2.2
-
-Einzelbezug ohne Abonnement
-
-Dienstleistung
-
-in Franken
-
-Behandlungsgebühr pro Bestellung
-zusätzlich für
-– Resultattabellen P, Q, T, S
-– Beziehungstabellen Pegelstand-Abfluss, NADUFTabellen
-– Wassermessergebnisse
-– Limnigrafenaufzeichnungen pro Monat (ganz oder teilweise)
-– Limnigramm-, Thermogramm- oder NADUF-Plots
-
-70.–
-
-2.3
-
-je Tabelle
-
-3.–
-
-je Tabelle
-je Messung
-
-6.–
-3.–
-
-je Seite
-je Grafik
-
-10.–
-3.–
-
-Bezug auf Datenträgern oder als grafische Darstellung
-
-Dienstleistung
-
-in Franken
-
-Bearbeitungsgebühr pro Bestellung
-100.–
-zusätzlich pro Station, Messparameter und Jahr
-1.–
-– für Tagesmittel, monatliche Mittel- oder Extremwerte, je
-zusätzlich pro Station, Messparameter und Monat
-1.–
-– für stündliche Mittelwerte oder Ganglinienwerte, je
-zusätzlich für Extremwertstatistiken nach Standardverfahren,
-15.–
-– je Zeitreihe
-zusätzlich für spezielle Auswertungen, Grafiken und Zusammenstel- Zeitaufwand
-(Art. 3 Abs. 2)
-lungen
-3
-
-Anschluss an den Hochwasseralarm und Abgabe der Messdaten
-
-Dienstleistung
-
-in Franken
-
-Anschluss an den Hochwasseralarm
-
-Zeitaufwand
-(Art. 3 Abs. 2)
-
-Abonnement pro Station und Jahr
-
-150.–
-
-Bewilligung zur telefonischen Abfrage von Messwerten
-– akustisch, pro Station und Jahr
-– digital (mit Modem), pro Station und Jahr
-
-120.–
-540.–
-
-Mitbenutzung von Messstationen mit Geräten des Kunden und
-Abgabe des Messsignals
-– pro Station und Jahr
-
-1100.–
-
-7
-
-721.803
-4
-
-Öffentliche Werke
-
-Lieferung von Wasserstands- und Abflussvorhersagen
-
-Dienstleistung
-
-in Franken
-
-Jahresabonnement für die tägliche Vorhersage per Fax
-– für die Übermittlung im Inland
-– für die Übermittlung ins angrenzende Ausland
-
-3980.–
-4160.–
-
-Jahresabonnement für die Vorhersage per Fax nur im
-definierten Hochwasserfall, je nach Anforderungen
-des Kunden
-
-300.– bis
-1500.–
-
-Bezug von Vorhersagen per Fax über eine beschränkte Zeitperiode:
-– Bearbeitungsgebühr pro Bestellung
-– zusätzlich pro Vorhersage
-5
-
-100.–
-15.–
-
-Durchführung von Wassermessungen
-
-Dienstleistung
-
-in Franken
-
-Durchführung von Wassermessungen
-
-Zeitaufwand
-(Art. 3 Abs. 2)
-
-zusätzlich pro Wassermessung
-– Wassermessausrüstung, je nach Methode
-– Auswertung und Resultatblatt, je nach Methode
-zusätzlich pro Tag
-– Messanhänger komplett
-6
-
-Benützung der Kalibrierstelle
-
-6.1
-
-Kalibrierung hydrometrischer Flügel
-
-Befestigungsart der Flügel
-
-8
-
-200.–
-
-in Franken, Kalibrierung bis Geschwindigkeiten von
-1,0 m/s
-
-Mikroflügel
-an Stangenprofil
-Ø 20 mm, 40/20 mm, 60/25 mm
-Ø 75/35 mm
-Ø 210/40 mm
-in Eichkreuz-Mittelpunkt der Profile
-an Kabel aufgehängt mit Gewicht
-oder als Schwimmflügel
-
-130.– bis 800.–
-160.– bis 450.–
-
-2,5 m/s
-
-5,0 m/s
-
-8,0 m/s
-
-10,0 m/s
-
-175.–
-204.–
-258.–
-525.–
-525.–
-
-246.–
-374.–
-414.–
-726.–
-726.–
-
-500.–
-540.–
-805.–
-
-562.–
-602.–
-915.–
-
-140.–
-
-721.803
-
-Gebühren des Bundesamtes für Wasser und Geologie
-
-6.2
-
-Kalibrierung induktiver Messgeräte
-in Franken
-
-v = 3,5 m/s
-v < 3,5 m/s
-für jedes zusätzliche Zertifikat
-6.3
-
-325.–
-140.– bis 325.–
-9.–
-
-Benützung der Kalibrierstelle für andere Zwecke
-
-Dienstleistung
-
-in Franken
-
-Benützung der Kalibrierstelle und der Einrichtungen,
-inklusive Unterstützung durch einen Mitarbeiter des Amtes,
-pro Tag (max. 9 Stunden)
-
-1280.–
+...
 
 7
 
@@ -693,10 +304,15 @@ Einsichtnahme in Dokumente, pro Dokument
 60.–
 30.–
 
-9
+11
+
+Bereinigt gemäss Anhang 2 Ziff. 1 der Gebührenverordnung BFE vom 22. Nov. 2006,
+in Kraft seit 1. Jan. 2007 (SR 730.05).
+
+5
 
 721.803
 
-10
+6
 
 Öffentliche Werke
