@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV)"
 short: "BewV"
 lang: "de"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20060201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch Personen im Ausland
 211.412.411
 
 (BewV)
-vom 1. Oktober 1984 (Stand am 31. Januar 2006)
+vom 1. Oktober 1984 (Stand am 25. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes vom 16. Dezember 19831
@@ -53,8 +53,8 @@ SR 211.412.41
 2
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 3
-Fassung gemäss Anhang Ziff. 3 der Handelsregisterverordnung vom 21. April 2004, in
-Kraft seit 1. Juli 2004 (AS 2004 2669).
+Fassung gemäss Anhang Ziff. 3 der Handelsregisterverordnung vom 21. April 2004,
+in Kraft seit 1. Juli 2004 (AS 2004 2669).
 4
 SR 220
 5
@@ -155,14 +155,15 @@ Hauptwohnung
 
 (Art. 2 Abs. 2 Bst. b BewG), bestimmt sich nach den Artikeln 23, 24 Absatz 1, 25
 und 26 ZGB11.12
-2 Die Rechtmässigkeit des Wohnsitzes setzt ausserdem die gültige Aufenthaltsbe-
+2 Die
 
-willigung zur Wohnsitznahme (Ausländerausweis B, Art. 5 und 9 Abs. 1 ANAG13)
-oder eine andere entsprechende Berechtigung voraus.
-3 Eine andere Berechtigung steht zu, wenn im übrigen die Voraussetzungen des
+Rechtmässigkeit des Wohnsitzes setzt ausserdem die gültige Aufenthaltsbewilligung zur Wohnsitznahme (Ausländerausweis B, Art. 5 und 9 Abs. 1
+ANAG13) oder eine andere entsprechende Berechtigung voraus.
+
+3 Eine andere Berechtigung steht zu, wenn im Übrigen die Voraussetzungen des
 
 Wohnsitzes vorliegen, den Personen im Dienste:
-a.14 diplomatischer Missionen, konsularischer Posten, internationaler Organisationen mit Sitz in der Schweiz und ständiger Missionen bei diesen Organisationen (Legitimationskarte des Eidgenössischen Departementes für auswärtige Angelegenheiten);
+a.14 diplomatischer Missionen, konsularischer Posten, internationaler Organisationen mit Sitz in der Schweiz und ständiger Missionen bei diesen Organisationen (Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten);
 b.
 
 Art. 6
@@ -204,9 +205,9 @@ Apparthotels
 
 gestellt, indem die Stockwerkeigentümer im Begründungsakt und im Verwaltungsund Nutzungsreglement (Art. 712d ff. ZGB16) darauf verpflichtet werden; die Bewilligungen werden unter den dafür vorgeschriebenen Auflagen erteilt (Art. 11 Abs. 2
 Bst. g).
-3 Vorbehalten bleiben die nach kantonalem Recht für einen Hotelbetrieb erforderli-
+3 Vorbehalten bleiben die nach kantonalem Recht für einen Hotelbetrieb erforder-
 
-chen Bewilligungen.
+lichen Bewilligungen.
 Art. 817
 
 Erwerb einer Wohnung durch eine natürliche Person
@@ -288,9 +289,9 @@ Gesamtfläche des Grundstückes 1000 m2 in der Regel nicht übersteigen.25
 4 Ein nachträglicher Mehrerwerb darf nur im Rahmen der zulässigen Fläche erfol-
 
 gen.
-5 Führt ein Tausch von Wohnungen oder eine Grenzbereinigung dazu, dass die zu-
+5 Führt ein Tausch von Wohnungen oder eine Grenzbereinigung dazu, dass die
 
-lässige Fläche überschritten wird, so entfällt die für diesen Erwerb vorgesehene
+zulässige Fläche überschritten wird, so entfällt die für diesen Erwerb vorgesehene
 Ausnahme von der Bewilligungspflicht (Art. 7 Bst. d und g BewG); der Grundbuchverwalter verweist in diesem Falle den Erwerber an die Bewilligungsbehörde
 (Art. 18 Abs. 1 BewG).
 Art. 11
@@ -300,13 +301,13 @@ Bedingungen und Auflagen
 1 Der Erwerb einer Zweitwohnung im Sinne von Artikel 9 Absatz 1 Buchstabe c
 
 BewG, einer Ferienwohnung oder einer Wohneinheit in einem Apparthotel darf,
-wenn dem Erwerber, seinem Ehegatten oder einem Kind unter 18 Jahren bereits eine
-solche Wohnung gehört, nur unter der Bedingung bewilligt werden, dass diese
-Wohnung vorher veräussert wird (Art. 12 Bst. d BewG).26
+wenn dem Erwerber, seinem Ehegatten, seiner eingetragenen Partnerin oder seinem
+eingetragenen Partner oder einem Kind unter 18 Jahren bereits eine solche Wohnung
+gehört, nur unter der Bedingung bewilligt werden, dass diese Wohnung vorher
+veräussert wird (Art. 12 Bst. d BewG).26
 2 An die Bewilligungen sind in der Regel mindestens die folgenden, im Grundbuch
 
 anzumerkenden Auflagen zu knüpfen (Art. 14 BewG):
-a.
 
 21
 22
@@ -315,8 +316,6 @@ a.
 25
 26
 
-die Verpflichtung, das Grundstück dauernd zu dem Zwecke zu verwenden,
-für den der Erwerb bewilligt wird, und für jede Änderung des Verwendungszweckes die Einwilligung der Bewilligungsbehörde einzuholen;
 Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2117).
 Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
@@ -326,14 +325,21 @@ Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1635).
 Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1115).
-Fassung gemäss Ziff. I der V vom 4. März 2005 (AS 2005 1341).
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
 
 5
 
 211.412.411
-b.
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+a.
+
+die Verpflichtung, das Grundstück dauernd zu dem Zwecke zu verwenden,
+für den der Erwerb bewilligt wird, und für jede Änderung des Verwendungszweckes die Einwilligung der Bewilligungsbehörde einzuholen;
+
+b.
 
 bei Bauland die Verpflichtung, den Bau innert bestimmter Frist zu beginnen
 und für alle erheblichen Änderungen der Baupläne die Einwilligung der
@@ -389,10 +395,6 @@ erfolgt (Art. 14 Abs. 2 BewG).
 Bewilligungsbehörde kann diese Frist ausnahmsweise und aus wichtigen
 Gründen erstrecken, wenn der Erwerber vor Ablauf der Frist darum nachsucht.
 
-3 Die Kantone regeln den Verfall der Zusicherungen von Bewilligungen an Veräus-
-
-serer (Grundsatzbewilligungen).
-
 27
 28
 
@@ -406,6 +408,9 @@ Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
 211.412.411
 
+3 Die Kantone regeln den Verfall der Zusicherungen von Bewilligungen an Veräus-
+
+serer (Grundsatzbewilligungen).
 4 Grundsatzbewilligungen,
 
 die nicht befristet worden sind, verfallen
@@ -428,7 +433,7 @@ ligungspflicht (Art. 2 und 4–7 BewG), wenn diese sich nicht ohne weiteres auss
 Abs. 2 BewG), so richtet der Erwerber sein Gesuch an die kantonale Bewilligungsbehörde zuhanden der Bundesbehörde.
 3 Im
 
-übrigen entscheidet die Bewilligungsbehörde über die Bewilligungspflicht,
+Übrigen entscheidet die Bewilligungsbehörde über die Bewilligungspflicht,
 wenn:
 a.
 
@@ -460,7 +465,6 @@ Verordnung vorgeschriebenen Angaben in drei Exemplaren und mit den vollständige
 2 Das Eidgenössische Justiz- und Polizeidepartement kann für eine automatisierte
 
 statistische Auswertung ein ergänzendes Formular vorschreiben.
-
 29
 30
 31
@@ -593,7 +597,7 @@ handelt (Art. 4 Abs. 1 Bst. c BewG);
 b.
 
 des Bundesamtes für Privatversicherungswesen, wenn es sich um die Bewilligung für den Erwerb als Anlage ausländischer und ausländisch beherrschter Versicherungseinrichtungen (Art. 8 Abs. 1 Bst. b BewG) oder um den
-Widerruf von Auflagen (Art. 11 Abs. 4) handelt.
+Widerruf von Auflagen (Art. 11 Abs. 4) handelt;
 
 c.
 
@@ -605,7 +609,8 @@ gemeinnützigen Zwecken handelt (Art. 8 Abs. 1 Bst. c BewG);
 d.
 
 der zuständigen kantonalen Behörde, wenn das Grundstück dem sozialen
-Wohnungsbau dient oder sich darauf solche neuerstellten Wohnungen befinden (Art. 9 Abs. 1 Bst. a BewG);
+Wohnungsbau dient oder sich darauf solche neu erstellten Wohnungen
+befinden (Art. 9 Abs. 1 Bst. a BewG);
 
 e.40 der zuständigen kantonalen und Bundesbehörden darüber, ob Interessen vorliegen, die den Erwerb einer Zweitwohnung im Sinne von Artikel 9 Absatz 1
 Buchstabe c BewG rechtfertigen.
@@ -663,26 +668,20 @@ schweizerischen Rückerwerb aus (Nettozuwachs).
 
 zulässig, soweit das Gesetz es vorsieht.
 
-41
-42
-43
-
-10
-
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-Aufgehoben durch Ziff. I der V vom 23. Nov. 1988 (AS 1988 1998).
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-
-Erwerb von Grundstücken durch Personen im Ausland – Verordnung
-
-211.412.411
-
 4. Kapitel: Schlussbestimmungen
 Art. 21
 
 Aufhebung von Erlassen
 
 1 Es werden aufgehoben:
+
+41
+42
+43
+44
+45
+
+10
 
 a.
 
@@ -691,6 +690,16 @@ die Verordnung vom 21. Dezember 197344 über den Erwerb von Grundstücken durch 
 b.
 
 die Verfügung vom 25. März 196445 des Eidgenössischen Militärdepartementes betreffend den Erwerb von Grundstücken in der Nähe wichtiger militärischer Anlagen durch Personen im Ausland.
+
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
+Aufgehoben durch Ziff. I der V vom 23. Nov. 1988 (AS 1988 1998).
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
+[AS 1974 94 1010, 1976 607]
+[AS 1964 322]
+
+Erwerb von Grundstücken durch Personen im Ausland – Verordnung
+
+211.412.411
 
 2 Auflagen aufgrund von Bewilligungen, die nach dem früheren Recht (BB vom
 23. März 196146 über den Erwerb von Grundstücken durch Personen im Ausland,
@@ -707,8 +716,6 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
-44
-45
 46
 47
 48
@@ -717,8 +724,6 @@ Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 51
 52
 
-[AS 1974 94 1010, 1976 607]
-[AS 1964 322]
 [AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914.
 AS 1984 1148 Art. 37 Abs. 1]
 [AS 1972 1062. AS 1974 94 Art. 26]
@@ -770,7 +775,7 @@ Schaffhausen
 20
 
 Appenzell Ausserrhoden
-St.Gallen
+St. Gallen
 Graubünden
 Tessin
 Waadt
@@ -877,11 +882,11 @@ der Gesellschaft)
 211.412.411
 
 4
-
-Rechtsgeschäft
-
 41
 
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Rechtsgeschäft
 Form und Zeitpunkt
 
 42
@@ -895,9 +900,6 @@ Preis in Franken
 5
 
 Bewilligungspflicht
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 (Art. 4–7 BewG, Art. 1 und 2 BewV)
 
 6
@@ -914,4 +916,5 @@ Entscheidungsformel mit Bedingungen und Auflagen
 
 14
 
-Mitteilung mit Zeitpunkt, Verteiler und Rechtsmittelbelehrung
+Mitteilung mit Zeitpunkt, Verteiler und
+Rechtsmittelbelehrung
