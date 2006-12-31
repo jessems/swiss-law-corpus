@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.331"
 title: "Verordnung über die Inventaraufnahme und Schätzung im Erbgang"
 lang: "de"
-version: "1979-12-13"
-source: "https://www.lexfind.ch/tolv/76246/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/76249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15256"
 format: "pdf"
 ---
@@ -13,59 +13,72 @@ format: "pdf"
 Verordnung über die Inventaraufnahme
 und Schätzung im Erbgang
 (Inventarisations-Verordnung)
-RRB vom 18. August 1959
+Vom 18. August 1959 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 171 und 193 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954
 beschliesst:
 
-A. Grundsätze
-§ 1.
+1. Grundsätze
+§ 1
 I. Obligatorium der Inventarisation
 1
 Nach jedem Todesfall muss, wenn der Verstorbene Vermögen hinterlassen hat, ein Inventar aufgenommen werden (§ 171 EG ZGB).
 2
-Die Pflicht zur Inventaraufnahme besteht auch dann, wenn die Erben
-erklären, die Erbteilung nicht durch den zuständigen Amtschreiber vornehmen zu lassen (§ 219 EG ZGB).
-§ 2.
+Die Pflicht zur Inventaraufnahme besteht auch dann, wenn die Erben erklären, die Erbteilung nicht durch den zuständigen Amtschreiber vornehmen zu lassen (§ 219 EG ZGB).
+§ 2
+
 II. Sicherungsmassnahmen
-1
-Die zur Sicherung des Erbganges zu treffenden Massnahmen haben
-durch die Einwohnergemeinde am letzten Wohnsitz des Erblassers zu
-erfolgen.
+
+Die zur Sicherung des Erbganges zu treffenden Massnahmen haben durch
+die Einwohnergemeinde am letzten Wohnsitz des Erblassers zu erfolgen.
 2
 Solche Massnahmen sind insbesondere die Siegelung der Erbschaft und
 die Aufnahme des Inventars (Art. 551 ff. ZGB und §§ 172 ff. EG ZGB).
-§ 3.
+1
+
+§ 3
 
 III. Zuständigkeit
-1. Ammann
-Zur Aufnahme des Inventars und zur Anordnung der erforderlichen Sicherungsmassnahmen nach den Vorschriften des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches und im Rahmen der nachfolgenden Bestimmungen ist der Ammann der Einwohnergemeinde zuständig (§ 172 EG ZGB).
-§ 4.
+1. Gemeindepräsident1)
+1
+Zur Aufnahme des Inventars und zur Anordnung der erforderlichen Sicherungsmassnahmen nach den Vorschriften des Gesetzes über die Einführung
+des Schweizerischen Zivilgesetzbuches und im Rahmen der nachfolgenden
+Bestimmungen ist der Gemeindepräsident zuständig (§ 172 EG ZGB).
+§ 4
 2. Inventurbeamter
 1
-Die Einwohnergemeinde kann die Befugnisse des Ammanns einer besonderen Amtsstelle mit eigener Verantwortlichkeit übertragen (§ 172 EG
-ZGB).
+Die Einwohnergemeinde kann die Befugnisse des Gemeindepräsidenten
+einer besonderen Amtsstelle mit eigener Verantwortlichkeit übertragen
+(§ 172 EG ZGB).
 2
-Die Übertragung der Befugnisse des Ammanns an den Inventurbeamten
-hat durch Aufnahme einer entsprechenden Bestimmung in der
+Die Übertragung der Befugnisse des Gemeindepräsidenten an den Inventurbeamten hat durch Aufnahme einer entsprechenden Bestimmung in der
 Gemeindeordnung zu erfolgen.
+1)
+
+Bezeichnung "Gemeindepräsident" im ganzen Erlass gemäss § 126 des Gemeindegesetzes vom 16. Februar 1992.
+
+GS 81, 155
 
 1
 
 212.331
+Ist eine solche Ernennung erfolgt, so hat der Inventurbeamte alle zur Sicherung des Erbganges erforderlichen Massnahmen anstelle des Gemeindepräsidenten zu treffen.
 3
 
-Ist eine solche Ernennung erfolgt, so hat der Inventurbeamte alle zur
-Sicherung des Erbganges erforderlichen Massnahmen anstelle des Ammanns zu treffen.
-§ 5.
+§ 5
 3. Ausstand
-Der Ammann und der Inventurbeamte können nicht handeln:
-a) in Sachen der Ehefrau, der Verlobten, der Nachkommen, der Eltern
-und Geschwister;
-b) in Sachen, wo sie selbst oder die unter litera a genannten Personen
+1
+Der Gemeindepräsident und der Inventurbeamte können nicht handeln:
+a)*
+in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin,
+der mit dem Gemeindepräsident oder dem Inventurbeamten eine
+faktische Lebensgemeinschaft führenden Person, der Nachkommen,
+der Eltern und Geschwister;
+b)
+in Sachen, wo sie selbst oder die unter litera a genannten Personen
 Erben oder Vermächtnisnehmer sind.
-§ 6.
+§ 6
 
 4. Letzter Wohnsitz
 a) Begriff
@@ -75,109 +88,112 @@ Tode mit der Absicht dauernden Verbleibens aufgehalten hat (Art. 23
 ZGB).
 2
 Der Wohnsitz des Ehemannes gilt als Wohnsitz der Ehefrau, der Wohnsitz
-von Vater und Mutter als Wohnsitz der unter ihrer Gewalt stehenden
-Kinder, der Sitz der Vormundschaftsbehörde als Wohnsitz der bevormundeten Person. Ist die Ehefrau berechtigt, getrennt zu leben, so kann sie
-einen selbständigen Wohnsitz haben (Art. 25 ZGB).
-§ 7.
+von Vater und Mutter als Wohnsitz der unter ihrer Gewalt stehenden Kinder, der Sitz der Vormundschaftsbehörde als Wohnsitz der bevormundeten
+Person. Ist die Ehefrau berechtigt, getrennt zu leben, so kann sie einen
+selbständigen Wohnsitz haben (Art. 25 ZGB).
+§ 7
 b) Aufenthalt in Anstalten
 1
 Der Aufenthalt in einem Spital, einer Erziehungs-, Versorgungs-, Heil-,
 Pflege- oder Strafanstalt begründet keinen Wohnsitz (Art. 26 ZGB).
 2
-Hingegen darf in der Regel bei Aufenthalt in Altersheimen Wohnsitz
-angenommen werden.
-§ 8.
+Hingegen darf in der Regel bei Aufenthalt in Altersheimen Wohnsitz angenommen werden.
+§ 8
 IV. Meldepflicht des Zivilstandsbeamten
+1
 Der Zivilstandsbeamte ist verpflichtet, jeden Todesfall nach Massgabe
-spezieller Weisungen und auf besonderem Formular unverzüglich dem
-Ammann der Einwohnergemeinde zu melden (§ 14 Ziff. 12 ZVO SO).
-§ 9.
+spezieller Weisungen und auf besonderem Formular unverzüglich dem Gemeindepräsidenten zu melden (§ 14 Ziff. 12 ZVO SO).
+§ 9
 V. Tod ausserhalb des Wohnsitzes
 1
-Stirbt der Erblasser ausserhalb seines Wohnsitzes, ist der Ammann des
-Sterbeortes zur sofortigen Mitteilung an den Ammann des Wohnsitzes
-verpflichtet (§ 172 EG ZGB).
+Stirbt der Erblasser ausserhalb seines Wohnsitzes, ist der Gemeindepräsident des Sterbeortes zur sofortigen Mitteilung an den Gemeindepräsidenten des Wohnsitzes verpflichtet (§ 172 EG ZGB).
 2
-In diesem Fall hat der Ammann des Sterbeortes die zur Sicherung des
-Nachlasses notwendigen Massnahmen am Sterbeort zu treffen (§ 172 EG
-ZGB), auch wenn er keinen Auftrag vom Ammann des Wohnsitzes erhalten
-hat. Das Protokoll über die getroffenen Sicherungsmassnahmen
-(Siegelung, Inventaraufnahme mit Schätzung usw.) übermittelt er sofort
-dem Ammann des Wohnsitzes.
+In diesem Fall hat der Gemeindepräsident des Sterbeortes die zur Sicherung des Nachlasses notwendigen Massnahmen am Sterbeort zu treffen
+(§ 172 EG ZGB), auch wenn er keinen Auftrag vom Gemeindepräsidenten
+des Wohnsitzes erhalten hat. Das Protokoll über die getroffenen Sicherungsmassnahmen (Siegelung, Inventaraufnahme mit Schätzung usw.)
+übermittelt er sofort dem Gemeindepräsidenten des Wohnsitzes.
 
 2
+
+2. Sicherungsmassnahmen
 
 212.331
-B. Sicherungsmassnahmen
-§ 10. I. Im allgemeinen
+
+§ 10
+I. Im allgemeinen
 1
-Sobald der Ammann vom Tode des Erblassers Kenntnis erhalten hat, trifft
-er unverzüglich die zur Sicherung des Nachlasses notwendigen Vorkehrungen.
+Sobald der Gemeindepräsident vom Tode des Erblassers Kenntnis erhalten hat, trifft er unverzüglich die zur Sicherung des Nachlasses notwendigen Vorkehrungen.
 2
-Bei alleinstehenden Personen hat der Ammann die erforderlichen Sicherungsmassnahmen sofort vorzunehmen.
+Bei alleinstehenden Personen hat der Gemeindepräsident die erforderlichen Sicherungsmassnahmen sofort vorzunehmen.
 3
-Er kann die Verwaltungen der Altersheime anhalten, ihm den Tod der
-Insassen direkt zu melden, damit ein sofortiges Einschreiten ermöglicht
-wird.
-§ 11.
+Er kann die Verwaltungen der Altersheime anhalten, ihm den Tod der Insassen direkt zu melden, damit ein sofortiges Einschreiten ermöglicht wird.
+§ 11
 
 II. Verfügungen von Todes wegen
 1. Im Besitze der Erben
+1
 Verfügungen von Todes wegen (Testamente und Erbverträge) und auch
-Eheverträge, die sich im Nachlass vorfinden, hat der Ammann unverzüglich
-in Verwahrung zu nehmen und der Amtschreiberei zur Eröffnung abzuliefern (§ 175 EG ZGB).
-§ 12. 2. Im Besitze Dritter
+Eheverträge, die sich im Nachlass vorfinden, hat der Gemeindepräsident
+unverzüglich in Verwahrung zu nehmen und der Amtschreiberei zur Eröffnung abzuliefern (§ 175 EG ZGB).
+§ 12
+2. Im Besitze Dritter
 1
 Befinden sich Verfügungen von Todes wegen bei einem Dritten, ist dieser
-zur Ablieferung an den Ammann oder an den Amtschreiber aufzufordern.
+zur Ablieferung an den Gemeindepräsidenten oder an den Amtschreiber
+aufzufordern.
 2
-Die Amtschreiberei ist durch den Ammann auf das Bestehen solcher Verfügungen im Inventarsprotokoll aufmerksam zu machen.
+Die Amtschreiberei ist durch den Gemeindepräsidenten auf das Bestehen
+solcher Verfügungen im Inventarsprotokoll aufmerksam zu machen.
 3
-Befinden sich die Verfügungen bei einem Notar, hat der Ammann lediglich die Amtschreiberei darauf aufmerksam zu machen, die für direkte
-Zustellung sorgt.
-§ 13.
+Befinden sich die Verfügungen bei einem Notar, hat der Gemeindepräsident lediglich die Amtschreiberei darauf aufmerksam zu machen, die für
+direkte Zustellung sorgt.
+§ 13
 
 III. Siegelung
 1. Prüfung
 1
-Bei jedem Todesfall hat der Ammann zu prüfen, ob die Nachlassgegenstände unter Siegel gelegt werden sollen.
+Bei jedem Todesfall hat der Gemeindepräsident zu prüfen, ob die Nachlassgegenstände unter Siegel gelegt werden sollen.
 2
 Die Vornahme der Siegelung ist im Inventarsprotokoll zu vermerken.
-§ 14. 2. Fälle
+§ 14
+2. Fälle
 1
-Die Siegelung ) ist unverzüglich vorzunehmen:
-a) wenn das Erbrecht selbst streitig ist;
-b) wenn die Erben unbekannt sind;
-c) wenn ein Erbe dauernd und ohne Vertretung abwesend ist;
-d) wenn Gefahr besteht, dass Nachlassgegenstände beiseitegeschafft
+Die Siegelung1) ist unverzüglich vorzunehmen:
+a)
+wenn das Erbrecht selbst streitig ist;
+b)
+wenn die Erben unbekannt sind;
+c)
+wenn ein Erbe dauernd und ohne Vertretung abwesend ist;
+d)
+wenn Gefahr besteht, dass Nachlassgegenstände beiseitegeschafft
 werden;
-e) wenn es von einem der Erben verlangt wird (§ 173 EG ZGB).
+e)
+wenn es von einem der Erben verlangt wird (§ 173 EG ZGB).
 
-________________
-1
+1)
 
-)
-
-Nach den Wehrsteuervorschriften ist die Siegelung ferner erforderlich, wenn
-Anzeichen dafür vorliegen, dass der Erblasser zu Lebzeiten seine Wehrsteuerpflicht nicht richtig erfüllt hat.
+Nach den Wehrsteuervorschriften ist die Siegelung ferner erforderlich, wenn Anzeichen dafür vorliegen, dass der Erblasser zu Lebzeiten seine Wehrsteuerpflicht
+nicht richtig erfüllt hat.
 
 3
 
 212.331
-§ 15. 3. Ort
+§ 15
+3. Ort
 1
 Die Siegelung soll sich nach den örtlichen Verhältnissen richten. Ist die
 Wohnung des Erblassers unbewohnt, so kann die ganze Wohnung unter
 Siegel gelegt werden. Nötigenfalls sind die wertvolleren Gegenstände in
 ein einzelnes Zimmer zu verbringen, das zu versiegeln ist.
 2
-Ist dies nicht notwendig oder nicht möglich, sind die zu versiegelnden
-Gegenstände in verschliessbare Behältnisse (Kassenschrank, Sekretär usw.)
-zu legen, die zu versiegeln sind.
+Ist dies nicht notwendig oder nicht möglich, sind die zu versiegelnden Gegenstände in verschliessbare Behältnisse (Kassenschrank, Sekretär usw.) zu
+legen, die zu versiegeln sind.
 3
 Die Siegel sind so anzulegen, dass die Behältnisse ohne Beschädigung der
 Siegel nicht geöffnet werden können.
-§ 16. 4. Gegenstände
+§ 16
+4. Gegenstände
 1
 Unter Siegel zu legen sind hauptsächlich Wertpapiere, Schmuck, bares
 Geld sowie andere wertvolle Gegenstände, die leicht beseitigt werden
@@ -186,35 +202,31 @@ können.
 Sofern eine Beseitigung und eine Verkürzung der Erbteile nicht zu befürchten ist, kann bares Geld den Erben belassen werden.
 3
 Der den Erben überlassene Barbetrag ist besonders zu verzeichnen.
-§ 17. 5. Von der Siegelung ausgenommene Gegenstände
+§ 17
+5. Von der Siegelung ausgenommene Gegenstände
 1
 Gegenstände, die nicht versiegelt oder eingeschlossen werden können,
-sind vom Ammann zu verzeichnen.
+sind vom Gemeindepräsidenten zu verzeichnen.
 2
-Gegenstände, welche die Personen, mit denen der Verstorbene Haushaltung geführt hat, zum Gebrauche notwendig haben, sind ihnen zu überlassen, jedoch vom Ammann zu verzeichnen (§ 174 EG ZGB).
-§ 18. 6. Dauer
+Gegenstände, welche die Personen, mit denen der Verstorbene Haushaltung geführt hat, zum Gebrauche notwendig haben, sind ihnen zu überlassen, jedoch vom Gemeindepräsident zu verzeichnen (§ 174 EG ZGB).
+§ 18
+6. Dauer
 1
-Die Gegenstände sind bis zur Aufnahme des Inventars durch den Ammann unter Siegel zu belassen.
+Die Gegenstände sind bis zur Aufnahme des Inventars durch den Gemeindepräsidenten unter Siegel zu belassen.
 2
-Im Protokoll ist festzustellen, ob das Siegel bei der Inventaraufnahme
-unversehrt war.
+Im Protokoll ist festzustellen, ob das Siegel bei der Inventaraufnahme unversehrt war.
 
-C. Inventaraufnahme
-§ 19. I. Frist
+3. Inventaraufnahme
+§ 19
+I. Frist
 1
-1
-Das Inventar ) ist innert 30 Tagen nach dem Tode des Erblassers aufzunehmen.
+Das Inventar1) ist innert 30 Tagen nach dem Tode des Erblassers aufzunehmen.
 2
-Die Erben sind, soweit möglich, rechtzeitig und mit besonderem Formular zur Inventaraufnahme einzuladen. Das Erscheinen ist ihnen freigestellt (§ 177 EG ZGB).
-§ 20.
+Die Erben sind, soweit möglich, rechtzeitig und mit besonderem Formular
+zur Inventaraufnahme einzuladen. Das Erscheinen ist ihnen freigestellt
+(§ 177 EG ZGB).
 
-II. Vertretung der Erben
-1. Bei Minderjährigen und Bevormundeten
-Sind die mutmasslichen Erben minderjährig oder bevormundet, so hat der
-Ammann für die minderjährigen Kinder den Inhaber der elterlichen Ge_______________
-1
-
-)
+1)
 
 4
 
@@ -222,220 +234,233 @@ Nach den Wehrsteuervorschriften ist das Inventar innert 8 Tagen aufzunehmen;
 es muss mindestens ein Erbe bei der Inventarisation anwesend sein.
 
 212.331
-walt (Vater oder Mutter) und für den Bevormundeten den Vormund zur
-Aufnahme des Inventars einzuladen.
-§ 21. 2. Bestellung durch die Vormundschaftsbehörde
+§ 20
+
+II. Vertretung der Erben
+1. Bei Minderjährigen und Bevormundeten
+1
+Sind die mutmasslichen Erben minderjährig oder bevormundet, so hat der
+Gemeindepräsident für die minderjährigen Kinder den Inhaber der elterlichen Gewalt (Vater oder Mutter) und für den Bevormundeten den Vormund zur Aufnahme des Inventars einzuladen.
+§ 21
+2. Bestellung durch die Vormundschaftsbehörde
+1
 Wenn der überlebende Ehegatte mit eigenen minderjährigen Kindern an
 der Erbschaft beteiligt ist oder wenn die mutmasslichen Erben unbekannt
-sind, hat der Ammann die zuständige Vormundschaftsbehörde aufzufordern, die notwendige Vertretung sofort zu bestellen.
-§ 22. 3. Zuständigkeit
+sind, hat der Gemeindepräsident die zuständige Vormundschaftsbehörde
+aufzufordern, die notwendige Vertretung sofort zu bestellen.
+§ 22
+3. Zuständigkeit
 1
 Die Vormundschaftsbehörde der Einwohnergemeinde des Wohnortes des
 Erblassers ist zuständig:
-a) wenn der zu vertretende Erbe am Wohnort des Erblassers wohnt und
-nicht Ortsbürger ist (§ 113 EG ZGB);
-b) wenn der unbekannt abwesende Erbe Ausländer ist (§ 191 EG ZGB);
-c) wenn ein ausländischer Erbe nicht in der Lage ist, selber einen Vertreter zu bezeichnen (§ 191 EG ZGB);
+a)
+wenn der zu vertretende Erbe am Wohnort des Erblassers wohnt
+und nicht Ortsbürger ist (§ 113 EG ZGB);
+b)
+wenn der unbekannt abwesende Erbe Ausländer ist (§ 191 EG ZGB);
+c)
+wenn ein ausländischer Erbe nicht in der Lage ist, selber einen Vertreter zu bezeichnen (§ 191 EG ZGB);
 2
-Die Vormundschaftsbehörde der Bürgergemeinde des Wohnortes des
-Erblassers ist zuständig, wenn der zu vertretende Erbe am Wohnort des
-Erblassers wohnt und zugleich Ortsbürger ist (§ 113 EG ZGB).
+Die Vormundschaftsbehörde der Bürgergemeinde des Wohnortes des Erblassers ist zuständig, wenn der zu vertretende Erbe am Wohnort des Erblassers wohnt und zugleich Ortsbürger ist (§ 113 EG ZGB).
 3
 Die Vormundschaftsbehörde des Heimatortes des Erben ist zuständig:
-a) wenn der unbekannt abwesende Erbe Schweizer ist (§ 191 EG ZGB);
-b) wenn ein schweizerischer Erbe nicht in der Lage ist, selber einen Vertreter zu bezeichnen (§ 191 EG ZGB).
+a)
+wenn der unbekannt abwesende Erbe Schweizer ist (§ 191 EG ZGB);
+b)
+wenn ein schweizerischer Erbe nicht in der Lage ist, selber einen Vertreter zu bezeichnen (§ 191 EG ZGB).
 4
 In den Fällen von Absatz 1 literae b und c und Absatz 3 hat die Ernennung auf Antrag des Amtschreibers zu erfolgen (§ 191 EG ZGB).
-§ 23. III. Protokoll über die Inventaraufnahme
+§ 23
+III. Protokoll über die Inventaraufnahme
 1
-Der Ammann hat alle Vorkehren, die er gestützt auf die Bestimmungen
-des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches
-und diese Verordnung trifft, in dem besonderen Protokoll festzuhalten (§
-181 EG ZGB).
+Der Gemeindepräsident hat alle Vorkehren, die er gestützt auf die Bestimmungen des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches und diese Verordnung trifft, in dem besonderen Protokoll festzuhalten (§ 181 EG ZGB).
 2
-Er hat die im Protokoll über die Inventaraufnahme aufgestellten Weisungen genau zu beobachten; er hat das Protokoll vollständig und exakt
-auszufüllen.
-§ 24. IV. Erbenverzeichnis
+Er hat die im Protokoll über die Inventaraufnahme aufgestellten Weisungen genau zu beobachten; er hat das Protokoll vollständig und exakt auszufüllen.
+§ 24
+IV. Erbenverzeichnis
 1
-Mit der Inventaraufnahme erstellt der Ammann ein vorläufiges Erbenverzeichnis (§ 178 EG ZGB).
+Mit der Inventaraufnahme erstellt der Gemeindepräsident ein vorläufiges
+Erbenverzeichnis (§ 178 EG ZGB).
 2
 Das Verwandtschaftsverhältnis ist zu Beginn des Erbenverzeichnisses zu
 vermerken; die Adressen der Erben sind genau anzugeben.
 3
-Zur umfassenden Feststellung der Erben kann der Ammann beim zuständigen Zivilstandsamt (Bürgerregisterführer) Familienregisterauszüge
-verlangen; diese sind dem Erbenverzeichnis beizulegen. Sind nicht alle
-Erben bekannt, ist dies im Protokoll festzuhalten.
+Zur umfassenden Feststellung der Erben kann der Gemeindepräsident
+beim zuständigen Zivilstandsamt (Bürgerregisterführer) Familienregisterauszüge verlangen; diese sind dem Erbenverzeichnis beizulegen. Sind nicht
+alle Erben bekannt, ist dies im Protokoll festzuhalten.
 
 5
 
 212.331
-§ 25. V. Verzeichnis der Gegenstände
+§ 25
+V. Verzeichnis der Gegenstände
 1
-Der Ammann verzeichnet die zum Nachlass gehörenden Gegenstände im
-besonderen Protokoll und schätzt sie nach den hiernach aufgestellten
-1
-Bestimmungen. )
+Der Gemeindepräsident verzeichnet die zum Nachlass gehörenden Gegenstände im besonderen Protokoll und schätzt sie nach den hiernach aufgestellten Bestimmungen.1)
 2
-Die vom überlebenden Ehegatten des Erblassers zu Eigentum angesprochenen Gegenstände sind ebenfalls zu verzeichnen. Wenn zwischen den
-Ehegatten Gütertrennung bestand, kann auf die Aufzeichnung dieser
-Gegenstände verzichtet werden, sofern die Erben einverstanden sind.
+Die vom überlebenden Ehegatten oder vom überlebenden eingetragenen
+Partner oder von der überlebenden eingetragenen Partnerin des Erblassers
+zu Eigentum angesprochenen Gegenstände sind ebenfalls zu verzeichnen.*
 3
 Wird glaubhaft dargetan, dass einzelne Gegenstände Dritten gehören,
 sind sie nicht zu verzeichnen. Besteht jedoch darüber Streit, sind sie vom
-Ammann in einer besonderen Rubrik, unter Angabe der Drittansprecher,
-in das Protokoll aufzunehmen.
-§ 26. VI. Auswärts befindliche Gegenstände
+Gemeindepräsidenten in einer besonderen Rubrik, unter Angabe der Drittansprecher, in das Protokoll aufzunehmen.
+§ 26
+VI. Auswärts befindliche Gegenstände
 1
 Gegenstände, die sich in erheblicher Entfernung vom letzten Wohnsitz
 des Erblassers befinden, sind im Protokoll unter einer besonderen Rubrik
 zu erzeigen. Sie werden durch Vermittlung des Amtschreibers von der am
 Orte der gelegenen Sache zuständigen Person oder Behörde geschätzt.
 2
-Hingegen soll der Ammann des Wohnortes des Erblassers die in den
-Nachbargemeinden liegenden Grundstücke und Gegenstände unter der
-gleichen Rubrik aufnehmen. Er soll die Gegenstände auch bewerten. Den
-Grundbesitz kann er bewerten, sofern ihm seine Grösse und sein Wert
+Hingegen soll der Gemeindepräsident des Wohnortes des Erblassers die in
+den Nachbargemeinden liegenden Grundstücke und Gegenstände unter
+der gleichen Rubrik aufnehmen. Er soll die Gegenstände auch bewerten.
+Den Grundbesitz kann er bewerten, sofern ihm seine Grösse und sein Wert
 bekannt sind (§ 180 EG ZGB).
-§ 27.
+§ 27
 
 VII. Aufnahme der Aktiven
 1. Grundstücke
-Der Ammann hat die Grundstücke anhand des Gemeindegrundbuches in
-das Inventar aufzunehmen. Die auf dem Grundstück stehenden Gebäude
-sind aufzuführen. Die Grundbuchnummer, die Grösse, die Benennung
-sowie die Schätzungen sind anzugeben.
-§ 28. 2. Fahrhabe
+1
+Der Gemeindepräsident hat die Grundstücke anhand des Gemeindegrundbuches in das Inventar aufzunehmen. Die auf dem Grundstück stehenden Gebäude sind aufzuführen. Die Grundbuchnummer, die Grösse,
+die Benennung sowie die Schätzungen sind anzugeben.
+§ 28
+2. Fahrhabe
 1
 Die beweglichen Gegenstände sind nach Gruppen in das Protokoll aufzunehmen, nämlich unter:
-1. Hausrat;
-2. Betriebsinventar;
-3. Motorfahrzeuge, Wagen, Boote;
-4. Vorräte, Waren, Rohmaterial;
-5. Lebware.
+a)
+Hausrat;
+b)
+Betriebsinventar;
+c)
+Motorfahrzeuge, Wagen, Boote;
+d)
+Vorräte, Waren, Rohmaterial;
+e)
+Lebware.
 2
-Wenn zwischen den Erben kein Streit besteht, kann der Ammann Hausratsgegenstände von geringem Wert (Küchengeschirr, Weisszeug, Kleider
-usw.) summarisch erzeigen.
+Wenn zwischen den Erben kein Streit besteht, kann der Gemeindepräsident Hausratsgegenstände von geringem Wert (Küchengeschirr, Weisszeug, Kleider usw.) summarisch erzeigen.
 3
-Gehören zum Nachlass Gegenstände, die im amtlichen Formular nicht
-verzeichnet sind, so sind sie vom Ammann darin nachzutragen.
-4
-Dem Ammann ist gestattet, den Hausrat des Erblassers raumweise zu
-verzeichnen. In diesem Falle hat er das Verzeichnis dem amtlichen Formu_______________
-1
+Gehören zum Nachlass Gegenstände, die im amtlichen Formular nicht verzeichnet sind, so sind sie vom Gemeindepräsidenten darin nachzutragen.
 
-)
+1)
 
 6
 
-Nach den Wehrsteuervorschriften muss der Ammann beim Tode des Mannes
-auch das Vermögen der in Gütertrennung lebenden Ehefrau und dasjenige der
-minderjährigen Kinder in das Protokoll in besonderer Rubrik aufnehmen.
+Nach den Wehrsteuervorschriften muss der Gemeindepräsident beim Tode des
+Mannes auch das Vermögen der in Gütertrennung lebenden Ehefrau und dasjenige der minderjährigen Kinder in das Protokoll in besonderer Rubrik aufnehmen.
 
 212.331
-lar beizulegen und darauf zu verweisen. Dadurch erübrigt es sich, die
-Gegenstände im vorgedruckten Protokoll einzeln aufzuführen.
-§ 29.
+Dem Gemeindepräsidenten ist gestattet, den Hausrat des Erblassers raumweise zu verzeichnen. In diesem Falle hat er das Verzeichnis dem amtlichen
+Formular beizulegen und darauf zu verweisen. Dadurch erübrigt es sich,
+die Gegenstände im vorgedruckten Protokoll einzeln aufzuführen.
+4
+
+§ 29
 
 3. Kapitalvermögen
 a) Barschaft
 1
-Der Ammann hat die Barschaft, das Gold und andere Edelmetalle festzustellen und im Protokoll zu erzeigen.
+Der Gemeindepräsident hat die Barschaft, das Gold und andere Edelmetalle festzustellen und im Protokoll zu erzeigen.
 2
-Er kann diese Gegenstände in der Regel den Erben belassen. Besteht
-jedoch bezüglich der Erhaltung dieser Werte eine Gefahr, sollen sie durch
-den Ammann behändigt und der Amtschreiberei abgeliefert werden.
+Er kann diese Gegenstände in der Regel den Erben belassen. Besteht jedoch bezüglich der Erhaltung dieser Werte eine Gefahr, sollen sie durch
+den Gemeindepräsidenten behändigt und der Amtschreiberei abgeliefert
+werden.
 3
 Werden die Werte den Erben belassen, ist anzugeben, welcher Erbe sie
 besitzt.
-§ 30. b) Vorempfänge
+§ 30
+b) Vorempfänge
+1
 Sofern der Erblasser seinen Erben zu Lebzeiten Zuwendungen gemacht
 hat, sei es als Heiratsgut, Ausstattung oder durch Vermögensabtretung,
-Schulderlass und dergleichen, ist dies vom Ammann in der Abteilung
-Vorempfänge aufzunehmen. Dabei ist das Datum der Auszahlung anzugeben.
+Schulderlass und dergleichen, ist dies vom Gemeindepräsidenten in der Abteilung Vorempfänge aufzunehmen. Dabei ist das Datum der Auszahlung
+anzugeben.
 2
 Hingegen sind verzinsliche Darlehen des Erblassers an seine Erben in der
 Abteilung Wertpapiere aufzunehmen.
+§ 31
+c) Wertpapiere
 1
-
-§ 31. c) Wertpapiere
-1
-Unter dieser Abteilung sind alle Obligationen, Aktien, Genussscheine,
-Anteilscheine an Genossenschaften, Sparhefte, Darlehens- und Hypothekarguthaben sowie Bank- und Postscheckguthaben mit dem Nominalwert
-aufzuführen.
+Unter dieser Abteilung sind alle Obligationen, Aktien, Genussscheine, Anteilscheine an Genossenschaften, Sparhefte, Darlehens- und Hypothekarguthaben sowie Bank- und Postscheckguthaben mit dem Nominalwert aufzuführen.
 2
 Bestehen hierüber Depotscheine, Titelverzeichnisse und dergleichen,
 kann im Protokoll hierauf verwiesen werden. In diesem Fall erübrigt sich
 eine besondere Aufzeichnung der auf den Spezialscheinen erzeigten Posten.
 3
-Der Ammann hat die Wertpapiere sowie alle Forderungsurkunden, die
-Titelverzeichnisse, die Depotscheine und, sofern vorhanden, den Zinsrodel
-mit dem Inventarprotokoll der Amtschreiberei abzugeben.
-§ 32. d) Geschäfts- und Buchguthaben, Patente und ähnliche Rechte
+Der Gemeindepräsident hat die Wertpapiere sowie alle Forderungsurkunden, die Titelverzeichnisse, die Depotscheine und, sofern vorhanden, den
+Zinsrodel mit dem Inventarprotokoll der Amtschreiberei abzugeben.
+§ 32
+d) Geschäfts- und Buchguthaben, Patente und ähnliche Rechte
 1
 Sofern zur Erbschaft Geschäfts- und Buchguthaben gehören, lässt sich der
-Ammann ein spezielles Verzeichnis anfertigen, auf das im Protokoll zu
-verweisen ist. Die Guthaben sind mit dem Nominalwert zu erzeigen. Aufzunehmen sind auch alle Arten von Reserven. Dubiose Guthaben sind
-besonders aufzuführen.
+Gemeindepräsident ein spezielles Verzeichnis anfertigen, auf das im Protokoll zu verweisen ist. Die Guthaben sind mit dem Nominalwert zu erzeigen. Aufzunehmen sind auch alle Arten von Reserven. Dubiose Guthaben
+sind besonders aufzuführen.
 2
-Urkunden über Patente, Fabrikations- und ähnliche Rechte hat der Ammann mit dem Inventarprotokoll dem Amtschreiber abzugeben.
-§ 33. e) Anteile an Gesamthandverhältnissen
+Urkunden über Patente, Fabrikations- und ähnliche Rechte hat der Gemeindepräsident mit dem Inventarprotokoll dem Amtschreiber abzugeben.
+§ 33
+e) Anteile an Gesamthandverhältnissen
 1
 War der Erblasser an Kollektiv- und Kommanditgesellschaften oder an
-einfachen Gesellschaften beteiligt, so hat der Ammann die Liquidationsanteile des Erblassers an den einzelnen Gesellschaften festzustellen.
-2
-Zu diesem Zwecke sind sämtliche Aktiven und Passiven einer Gesellschaft
-auf einem besonderen Verzeichnis einzeln zu erzeigen.
+einfachen Gesellschaften beteiligt, so hat der Gemeindepräsident die Liquidationsanteile des Erblassers an den einzelnen Gesellschaften festzustellen.
 7
 
 212.331
+Zu diesem Zwecke sind sämtliche Aktiven und Passiven einer Gesellschaft
+auf einem besonderen Verzeichnis einzeln zu erzeigen.
 3
-
 Entstehen bei einer Feststellung der Liquidationsanteile Schwierigkeiten,
-soll der Ammann an den zuständigen Amtschreiber gelangen, der beratend beisteht. Ebenso können die Organe der Kantonalen Steuerverwaltung beigezogen werden.
-§ 34. f) Anteile an unverteilten Erbschaften
+soll der Gemeindepräsident an den zuständigen Amtschreiber gelangen,
+der beratend beisteht. Ebenso können die Organe der Kantonalen Steuerverwaltung beigezogen werden.
+2
+
+§ 34
+f) Anteile an unverteilten Erbschaften
 1
-Gehört zum Nachlass eine unverteilte Erbschaft, hat der Ammann den
-Anspruch des Erblassers im Protokoll anzugeben.
+Gehört zum Nachlass eine unverteilte Erbschaft, hat der Gemeindepräsident den Anspruch des Erblassers im Protokoll anzugeben.
 2
 Zu bezeichnen sind, soweit möglich, der frühere Erblasser, der Grad der
-Verwandtschaft, der letzte Wohnort sowie der Tag des Erbanfalles. Die
-Aktiven und Passiven der unverteilten Erbschaft sind einzeln aufzuführen.
+Verwandtschaft, der letzte Wohnort sowie der Tag des Erbanfalles. Die Aktiven und Passiven der unverteilten Erbschaft sind einzeln aufzuführen.
 Liegt die unverteilte Erbschaft in der Nutzniessung, ist der Nutzniesser mit
 Angabe des Alters zu bezeichnen.
 3
 Für grössere Aufzeichnungen ist ein besonderes Verzeichnis anzulegen.
 Im Inventarprotokoll ist darauf zu verweisen.
-§ 35. g) Kunst- und Schmuckgegenstände
-Wertvolle Kunst- und Schmuckgegenstände sowie Sammlungen
-(Briefmarken usw.) sind in dem im Protokoll hierfür vorgesehenen Raum
-besonders zu erzeigen.
-§ 36. h) Versicherungsansprüche
-Der Ammann hat im Protokoll besonders zu erzeigen:
-a) Lebensversicherungen;
-b) Unfall- und Invaliditätsversicherungen;
-c) Alters-, Renten- und Hinterbliebenenversicherungen.
-§ 37. i) Ausserkantonales und im Ausland liegenden Vermögen
+§ 35
+g) Kunst- und Schmuckgegenstände
+1
+Wertvolle Kunst- und Schmuckgegenstände sowie Sammlungen (Briefmarken usw.) sind in dem im Protokoll hierfür vorgesehenen Raum besonders zu erzeigen.
+§ 36
+h) Versicherungsansprüche
+1
+Der Gemeindepräsident hat im Protokoll besonders zu erzeigen:
+a)
+Lebensversicherungen;
+b)
+Unfall- und Invaliditätsversicherungen;
+c)
+Alters-, Renten- und Hinterbliebenenversicherungen.
+§ 37
+i) Ausserkantonales und im Ausland liegenden Vermögen
+1
 Vermögen ausserhalb des Kantons und im Ausland liegendes Vermögen
-hat der Ammann so genau wie möglich zu bezeichnen. Insbesondere ist
-anzugeben, wo sich dasselbe befindet und worin es besteht.
-§ 38. k) Nutzniessungsvermögen
+hat der Gemeindepräsident so genau wie möglich zu bezeichnen. Insbesondere ist anzugeben, wo sich dasselbe befindet und worin es besteht.
+§ 38
+k) Nutzniessungsvermögen
 1
-Nutzniessungsvermögen ist entweder im Protokoll oder auf einem besonderen Formular einzeln aufzuzählen. Die ausstehenden Zinsen sind
-1
-festzustellen. )
+Nutzniessungsvermögen ist entweder im Protokoll oder auf einem besonderen Formular einzeln aufzuzählen. Die ausstehenden Zinsen sind festzustellen.1)
 2
 Besteht das Nutzniessungsvermögen in Wertschriften und befinden sich
-diese noch im Nachlass, hat der Ammann die Wertschriften entgegenzunehmen und sie mit dem Inventarprotokoll und dem Verzeichnis über
-ausstehende Zinse der Amtschreiberei abzuliefern.
-§ 39. VIII. Feststellung der Passiven
+diese noch im Nachlass, hat der Gemeindepräsident die Wertschriften entgegenzunehmen und sie mit dem Inventarprotokoll und dem Verzeichnis
+über ausstehende Zinse der Amtschreiberei abzuliefern.
+§ 39
+VIII. Feststellung der Passiven
 1
-Mit der Aufnahme der Habschaft hat der Ammann gleichzeitig die Schulden festzustellen und im Protokoll wie folgt zu erzeigen:
-a) Grundpfandschulden;
-b) Geschäftsschulden;
-_______________
-1
-
-)
+Mit der Aufnahme der Habschaft hat der Gemeindepräsident gleichzeitig
+die Schulden festzustellen und im Protokoll wie folgt zu erzeigen:
+a)
+Grundpfandschulden;
+1)
 
 8
 
@@ -443,137 +468,141 @@ Nach den Wehrsteuervorschriften ist beim Tode des Ehemannes auch das Vermögen d
 besonderer Rubrik zu erzeigen.
 
 212.331
-c) andere Schulden;
-d) Beerdigungsauslagen, Grabstein undsoweiter.
+b)
+Geschäftsschulden;
+c)
+andere Schulden;
+d)
+Beerdigungsauslagen, Grabstein undsoweiter.
 2
 Bei den verzinslichen Schulden sind Zinssatz und Zinstag sowie allfällige
 rückständige Zinse anzugeben. Die letzten Zinsquittungen sind der Amtschreiberei abzuliefern.
 3
 Die Geschäfts- oder Buchschulden können auf einem besonderen Verzeichnis angegeben werden. Im Inventarprotokoll ist darauf zu verweisen.
 4
-Sind die Rechnungen noch ausstehend, so hat der Ammann die Erben
-aufzufordern, sie der Amtschreiberei zuzustellen oder an die Erbenverhandlung mitzubringen.
+Sind die Rechnungen noch ausstehend, so hat der Gemeindepräsident die
+Erben aufzufordern, sie der Amtschreiberei zuzustellen oder an die Erbenverhandlung mitzubringen.
 
-D. Schätzung
-§ 40.
+4. Schätzung
+§ 40
 
 I. Zuständigkeit
-1. Ammann
-Der Ammann hat alle im Inventarprotokoll verzeichneten Gegenstände
-einzeln zu schätzen. Festzustellen ist der Verkehrswert, also derjenige
-Wert, der in normalen Verhältnissen im Verkaufsfall erzielt werden könnte
-(§ 179 EG ZGB).
-§ 41. 2. Sachverständige
+1. Gemeindepräsident1)
+1
+Der Gemeindepräsident hat alle im Inventarprotokoll verzeichneten Gegenstände einzeln zu schätzen. Festzustellen ist der Verkehrswert, also derjenige Wert, der in normalen Verhältnissen im Verkaufsfall erzielt werden
+könnte (§ 179 EG ZGB).
+§ 41
+2. Sachverständige
 1
 Zur Schätzung können Sachverständige beigezogen werden, wenn ein
-Erbe es verlangt oder der Ammann es als notwendig erachtet.
+Erbe es verlangt oder der Gemeindepräsident es als notwendig erachtet.
 2
-Als Sachverständige für landwirtschaftliche Grundstücke ist die Kantonale Schätzungsstelle (Bauernsekretariat Solothurn) beizuziehen. Zur Schätzung aller übrigen Gegenstände ist die Wahl der Sachverständigen dem
-Ammann überlassen.
+Als Sachverständige für landwirtschaftliche Grundstücke ist die Kantonale
+Schätzungsstelle (Bauernsekretariat Solothurn) beizuziehen. Zur Schätzung
+aller übrigen Gegenstände ist die Wahl der Sachverständigen dem Gemeindepräsidenten überlassen.
 3
-Der Ammann kann auch die Organe der Kantonalen Steuerverwaltung
-beiziehen, was insbesondere bei der Feststellung von Liquidationsanteilen
-an Personengemeinschaften erforderlich sein kann.
-§ 42.
+Der Gemeindepräsident kann auch die Organe der Kantonalen Steuerverwaltung beiziehen, was insbesondere bei der Feststellung von Liquidationsanteilen an Personengemeinschaften erforderlich sein kann.
+§ 42*
 
-1
+…
 
-...)
-
-§ 43.
+§ 43
 
 III. Grundstücke
 1. Grundlage
 1
 Für die Bewertung der Grundstücke dient die heute geltende Katasterschätzung als Grundlage.
 2
-Bei der Bewertung nicht landwirtschaftlicher Gebäude ist zu berücksich1a
-tigen, dass der Katasterschätzung der Bauwert vom Jahre 1938 ) zugrunde
+Bei der Bewertung nicht landwirtschaftlicher Gebäude ist zu berücksichtigen, dass der Katasterschätzung der Bauwert vom Jahre 1938 2) zugrunde
 gelegt wurde.
-§ 44. 2. Bauland
+§ 44
+2. Bauland
+1
 Die Festsetzung des Verkehrswertes von Bauland soll sich in der Regel
 nach den ortsüblichen Preisen für Bauland richten.
-________________
-1
+1)
+2)
 
-) § 42 aufgehoben am 27. November 1979; GS 88, 254.
-) Es gilt § 17 V über die allgemeine Revision der Katasterschätzung;
-BGS 212.478.41.
-
-1a
+Bezeichnung gemäss § 126 des Gemeindegesetzes vom 16. Februar 1982.
+Es gilt § 17 V über die allgemeine Revision der Katasterschätzung; BGS
+212.478.41.
 
 9
 
 212.331
-§ 45. 3. Wohngebäude
-Bei der Schätzung von Wohnhäusern und Nebenbauten ist zur Katasterschätzung ein den heutigen Baukosten entsprechender Zuschlag oder
-Abzug zu machen, sofern der bauliche Zustand es rechtfertigt.
-§ 46. 4. Gewerbliche und industrielle Bauten
-Sind gewerbliche, industrielle und grossgewerbliche Grundstücke
-(Wirtschaften, Hotels, Kaufhäuser, Verwaltungsgebäude, Fabriken usw.)
-zu schätzen, so soll der Ammann in der Regel Sachverständige beiziehen.
-§ 47. 5. Wald, Wasserkräfte
+§ 45
+3. Wohngebäude
+1
+Bei der Schätzung von Wohnhäusern und Nebenbauten ist zur Katasterschätzung ein den heutigen Baukosten entsprechender Zuschlag oder Abzug zu machen, sofern der bauliche Zustand es rechtfertigt.
+§ 46
+4. Gewerbliche und industrielle Bauten
+1
+Sind gewerbliche, industrielle und grossgewerbliche Grundstücke (Wirtschaften, Hotels, Kaufhäuser, Verwaltungsgebäude, Fabriken usw.) zu
+schätzen, so soll der Gemeindepräsident in der Regel Sachverständige beiziehen.
+§ 47
+5. Wald, Wasserkräfte
 1
 Zur Bewertung von Wald, der nicht zu einem landwirtschaftlichen Heimwesen gehört, sollen in der Regel die Forstorgane beigezogen werden.
 2
 Wasserkräfte sind in Verbindung mit dem Kantonalen Amt für Wasserwirtschaft zu schätzen.
-§ 48.
+§ 48
 
 6. Landwirtschaftliche Grundstücke
 a) Wertarten
+1
 Bei landwirtschaftlichen Grundstücken ist nebst dem Verkehrswert auch
 der Ertragswert der einzelnen Grundstücke festzustellen.
-§ 49. aa) Verkehrswert
+§ 49
+aa) Verkehrswert
+1
 Der Verkehrswert von landwirtschaftlichen Liegenschaften ist nach Massgabe des durchschnittlich erzielten Verkaufserlöses gleichwertiger Liegenschaften festzustellen.
-§ 50. bb) Ertragswert
-Der Ertragswert des landwirtschaftlich genutzten, ausserhalb der Bauzone
-gelegenen Bodens entspricht in der Regel der heute geltenden Katasterschätzung. Bei landwirtschaftlichen Gebäuden kann der Ertragswert tiefer
-sein.
-§ 51.
+§ 50
+bb) Ertragswert
+1
+Der Ertragswert des landwirtschaftlich genutzten, ausserhalb der Bauzone gelegenen Bodens entspricht in der Regel der heute geltenden Katasterschätzung. Bei landwirtschaftlichen Gebäuden kann der Ertragswert
+tiefer sein.
+§ 51
 
 b) Bewertung durch Sachverständige
 aa) Bei nicht landwirtschaftlichen Gewerben
+1
 Handelt es sich um einzelne Grundstücke, die nicht zu einem landwirtschaftlichen Gewerbe gehören, oder um ein Bauernhaus mit höchstens 2
 Hektaren landwirtschaftlich genutztem Land, so braucht in der Regel die
 Kantonale Schätzungsstelle nicht beigezogen zu werden.
-§ 52. bb) Bei landwirtschaftlichen Heimwesen
+§ 52
+bb) Bei landwirtschaftlichen Heimwesen
 1
-Handelt es sich um ein landwirtschaftliches Heimwesen und wird die
-Kantonale Schätzungsstelle zur Bewertung beigezogen, so hat diese den
-Verkehrs- und Ertragswert jedes Grundstückes (Wald inbegriffen) zu ermitteln. Der Ertragswert ist nach den Bestimmungen des eidgenössischen
-1
-Schätzungsreglementes festzustellen ).
-_______________
-1
-
-)
+Handelt es sich um ein landwirtschaftliches Heimwesen und wird die Kantonale Schätzungsstelle zur Bewertung beigezogen, so hat diese den Verkehrs- und Ertragswert jedes Grundstückes (Wald inbegriffen) zu ermitteln.
+Der Ertragswert ist nach den Bestimmungen des eidgenössischen Schätzungsreglementes festzustellen.1)
+1)
 
 10
 
-Vgl. V des BR über die Schätzung landwirtschaftlicher Heimwesen und Liegenschaften vom 28. Dezember 1951 (SR 211.412.123) und BG über die Entschuldung landwirtschaftlicher Heimwesen vom 12. Dezember 1940 (SR 211.412.12)
-sowie RRB vom 28. Dezember 1951.
+Vgl. V des BR über die Schätzung landwirtschaftlicher Heimwesen und Liegenschaften vom 28. Dezember 1951 (SR 211.412.123) und BG über die Entschuldung
+landwirtschaftlicher Heimwesen vom 12. Dezember 1940 (SR 211.412.12) sowie
+RRB vom 28. Dezember 1951.
 
 212.331
-2
-
-In diesem Falle hat die Kantonale Schätzungsstelle gleichzeitig den
-Nutzwert der zum Nachlass gehörenden Lebware und der landwirtschaftlichen Fahrhabe zu ermitteln.
+In diesem Falle hat die Kantonale Schätzungsstelle gleichzeitig den Nutzwert der zum Nachlass gehörenden Lebware und der landwirtschaftlichen
+Fahrhabe zu ermitteln.
 3
 Das Gesuch ist an die Kantonale Schätzungsstelle in Solothurn zu richten.
 Dem Gesuch ist ein Grundbuchauszug über die zu schätzenden Liegenschaften und ein Verzeichnis der Erben mit den genauen Adressen beizulegen. Das Gesuch kann schon vor der Inventarsverhandlung gestellt werden.
-§ 53. c) Unterstellung
+2
+
+§ 53
+c) Unterstellung
 1
 Will der Übernehmer die Grundstücke zur Abfindung der Miterben oder
-aus andern Gründen grundpfändlich belasten, soll der Ammann den Miterben empfehlen, sobald wie möglich,
-schon vor der Inventarsverhandlung vor dem Amtschreiber, die Liegenschaften dem Entschuldungsgesetz unterstellen und, sofern notwendig,
-schätzen zu lassen.
+aus andern Gründen grundpfändlich belasten, soll der Gemeindepräsident
+den Miterben empfehlen, sobald wie möglich, schon vor der Inventarsverhandlung vor dem Amtschreiber, die Liegenschaften dem Entschuldungsgesetz unterstellen und, sofern notwendig, schätzen zu lassen.
 2
-Das Unterstellungsbegehren und das Begehren um Festlegung der Belastungsgrenze ist mit besonderem Formular, in Verbindung mit der Amtschreiberei, an das Landwirtschafts-Departement zu richten.
-§ 54. IV. Fahrhabe
+Das Unterstellungsbegehren und das Begehren um Festlegung der Belastungsgrenze ist mit besonderem Formular, in Verbindung mit der Amtschreiberei, an das Volkswirtschaftsdepartement1) zu richten.
+§ 54
+IV. Fahrhabe
 1
 Bei Bewertung der Lebware und der landwirtschaftlichen Fahrhabe ist
-der Nutzwert nach Artikel 620 Absatz 3 des Schweizerischen Zivilgesetzbu1
-ches vom 10. Dezember 1907 ) festzustellen.
+der Nutzwert nach Artikel 620 Absatz 3 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19072) festzustellen.
 2
 Die Vorräte an Heu, Emd, Stroh und natürlichem Dünger sind nur soweit
 zu schätzen, als sie zur Bewirtschaftung nicht erforderlich sind.
@@ -582,170 +611,222 @@ Für alle übrigen Beweglichkeiten ist der Verkehrswert festzustellen.
 4
 Für Gegenstände mit geringem Wert kann eine Gesamtbewertung vorgenommen werden, sofern die Gegenstände nicht einzeln im Inventarprotokoll verzeichnet sind.
 5
-Bietet die Schätzung gewisse Schwierigkeiten, soll der Ammann Sachverständige beiziehen.
-§ 55. V. Wertpapiere, Gold usw.
+Bietet die Schätzung gewisse Schwierigkeiten, soll der Gemeindepräsident Sachverständige beiziehen.
+§ 55
+V. Wertpapiere, Gold usw.
 1
-Der Ammann hat die Wertpapiere sowie Gold und andere Edelmetalle in
-der Regel nicht zu bewerten.
+Der Gemeindepräsident hat die Wertpapiere sowie Gold und andere
+Edelmetalle in der Regel nicht zu bewerten.
 2
 Der Kurs- und Handelswert wird durch die Amtschreiberei direkt festgestellt.
-§ 56. VI. Anteil an Gemeinschaftsvermögen
+§ 56
+VI. Anteil an Gemeinschaftsvermögen
 1
 Die zum Gemeinschaftsvermögen gehörenden Vermögensgegenstände
 sind nach den gleichen Grundsätzen einzeln zum Verkehrswert zu bewerten, wie die Gegenstände, die dem Erblasser allein gehören.
 2
-Zur Bewertung der einzelnen Vermögensgegenstände können auch
-Sachverständige beigezogen werden.
+Zur Bewertung der einzelnen Vermögensgegenstände können auch Sachverständige beigezogen werden.
 
-________________
-1
+1)
+2)
 
-)
-
-bis
-
-Heute in Art. 620 ZGB.
+Departementszusammenlegung ab 7. Juli 1995.
+Heute in Art. 620bis ZGB.
 
 11
 
 212.331
-E. Vermögenslosigkeitsbescheinigung
-§ 57.
+5. Vermögenslosigkeitsbescheinigung
+§ 57
 
 I. Ausstellung der Bescheinigung
 1. Im allgemeinen
+1
 Hinterlässt der Erblasser kein Vermögen und verlangen auch Gläubiger,
-Bürgen oder Erben die Aufnahme eines Inventars nicht, hat der Ammann
-die Vermögenslosigkeit zu bescheinigen.
+Bürgen oder Erben die Aufnahme eines Inventars nicht, hat der Gemeindepräsident die Vermögenslosigkeit zu bescheinigen.
 2
 Die Vermögenslosigkeitsbescheinigung ist der Amtschreiberei zuzustellen. Sie begründet keine Ausschlagungsvermutung (§ 183 EG ZGB).
-1
-
-§ 58. 2. Vermutung der Vermögenslosigkeit
+§ 58
+2. Vermutung der Vermögenslosigkeit
 1
 Sofern die vorhandenen Aktiven die Todfallkosten mit Einschluss des
-Grabsteins nicht übersteigen, kann nach Ermessen des Ammanns, sofern
-alle Beteiligten einverstanden sind, von der Errichtung eines Inventars
-Umgang genommen werden. In diesem Fall ist eine Vermögenslosigkeitsbescheinigung auszustellen.
+Grabsteins nicht übersteigen, kann nach Ermessen des Gemeindepräsidenten, sofern alle Beteiligten einverstanden sind, von der Errichtung eines Inventars Umgang genommen werden. In diesem Fall ist eine Vermögenslosigkeitsbescheinigung auszustellen.
 2
 Wenn eine Liegenschaft zum Nachlass des ehelichen Vermögens gehört,
 muss immer ein Inventar aufgenommen werden.
-§ 59. II. Unterzeichnung
+§ 59
+II. Unterzeichnung
 1
-Die Vermögenslosigkeitsbescheinigung ist vom Ammann und von den bei
-der ammannamtlichen Verhandlung anwesenden Erben zu unterzeichnen
-(§ 183 EG ZGB).
+Die Vermögenslosigkeitsbescheinigung ist vom Gemeindepräsidenten
+und von den bei der ammannamtlichen Verhandlung anwesenden Erben
+zu unterzeichnen (§ 183 EG ZGB).
 2
-Haben die Erben einen Vormund, Beirat oder Beistand, sind die Erben
-unbekannt abwesend oder hinterlässt der Erblasser unmündige Kinder, so
+Haben die Erben einen Vormund, Beirat oder Beistand, sind die Erben unbekannt abwesend oder hinterlässt der Erblasser unmündige Kinder, so
 hat, wenn die Vormundschaftsbehörde am Wohnsitz des Erblassers zuständig ist, auch diese Behörde die Erklärung zu unterzeichnen.
 3
 Ist keiner der Erben anwesend und hat die Vormundschaftsbehörde am
 letzten Wohnort des Erblassers keine Handlungen vorzunehmen, genügt
-die alleinige Unterzeichnung durch den Ammann. Diese Tatsache ist in der
-Vermögenslosigkeitsbescheinigung festzustellen.
+die alleinige Unterzeichnung durch den Gemeindepräsidenten. Diese Tatsache ist in der Vermögenslosigkeitsbescheinigung festzustellen.
 
-F. Kosten
-§ 60. I. Ammannamtliche Kosten 1. Auslagen und Gebühren
+6. Kosten
+§ 60
+
+I. Gemeindepräsidiale Kosten
+1. Auslagen und Gebühren
 1
-Die dem Ammann durch die getroffenen Sicherungsmassnahmen, durch
-die Inventaraufnahme und die Schätzung entstandenen Spesen und Auslagen sind ihm durch die Amtschreiberei zu Lasten der Erbschaft zurückzuvergüten.
+Die dem Gemeindepräsidenten durch die getroffenen Sicherungsmassnahmen, durch die Inventaraufnahme und die Schätzung entstandenen
+Spesen und Auslagen sind ihm durch die Amtschreiberei zu Lasten der Erbschaft zurückzuvergüten.
 2
+…*
+§ 61
+2. Taggeld
 1
-...)
-§ 61. 2. Taggeld
-Dem Ammann ist es in der Regel freigestellt, an der Erbenverhandlung
-auf der Amtschreiberei teilzunehmen.
-1
-
-_______________
-1
-
-)
-
-12
-
-Aufgehoben durch § 190 GT; vgl. BGS 615.11;
-
-212.331
+Dem Gemeindepräsidenten ist es in der Regel freigestellt, an der Erbenverhandlung auf der Amtschreiberei teilzunehmen.
 2
-
 Wenn seine Teilnahme erforderlich ist, wird die Amtschreiberei auf der
 Einladung einen entsprechenden Vermerk anbringen.
 3
-1
-...)
-2
+…*
+12
 
-§ 62. . ) 3. Vermögenslosigkeitsbescheinigung
-§ 63. II. Entschädigung an Sachverständige
+212.331
+§ 62*
+
+…
+
+§ 63
+II. Entschädigung an Sachverständige
+1
 Die Bezahlung der Auslagen und des Honorars für Sachverständige erfolgt zu Lasten der Erbschaft in der Regel durch die Amtschreiberei.
 2
-Der Ammann hat die Rechnungen der Sachverständigen dem Inventarprotokoll beizulegen. Ist dies nicht möglich, hat er dafür besorgt zu sein,
-dass die Rechnungen bis spätestens am Verhandlungstag der Amtschreiberei eingereicht werden.
+Der Gemeindepräsident hat die Rechnungen der Sachverständigen dem
+Inventarprotokoll beizulegen. Ist dies nicht möglich, hat er dafür besorgt
+zu sein, dass die Rechnungen bis spätestens am Verhandlungstag der Amtschreiberei eingereicht werden.
 3
-Bei Erbschaften mit keinem oder mit nur geringem Nachlass sollten Sachverständige nur nach Rücksprache mit dem zuständigen Amtschreiber
-beigezogen werden.
+Bei Erbschaften mit keinem oder mit nur geringem Nachlass sollten Sachverständige nur nach Rücksprache mit dem zuständigen Amtschreiber beigezogen werden.
 4
-Sofern die Sachverständigen aus der Erbschaft nicht bezahlt werden
-können, haftet der Auftraggeber. Verlangt in einem solchen Fall ein Erbe
-die Beiziehung eines Sachverständigen, kann er durch den Ammann zur
-Leistung eines Kostenvorschusses angehalten werden. Vor der Leistung des
-Vorschusses hat der Ammann einem solchen Begehren keine Folge zu
-geben.
-1
+Sofern die Sachverständigen aus der Erbschaft nicht bezahlt werden können, haftet der Auftraggeber. Verlangt in einem solchen Fall ein Erbe die
+Beiziehung eines Sachverständigen, kann er durch den Gemeindepräsidenten zur Leistung eines Kostenvorschusses angehalten werden. Vor der Leistung des Vorschusses hat der Gemeindepräsident einem solchen Begehren
+keine Folge zu geben.
 
-G. Verantwortlichkeit
-§ 64. Ammann und Gemeinde
+7. Verantwortlichkeit
+§ 64
+Gemeindepräsident und Gemeinde
 1
-Der Ammann ist den Beteiligten für die getreue Erfüllung der ihm in den
-§§ 172-183 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954 und in dieser Verordnung übertragenen
-Aufgaben verantwortlich wie die Beamten und Angestellten des
-3
-Staates ... )
+Der Gemeindepräsident ist den Beteiligten für die getreue Erfüllung der
+ihm in den §§ 172-183 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954 und in dieser Verordnung übertragenen Aufgaben verantwortlich wie die Beamten und Angestellten des
+Staates.*
 2
-Der Regierungsrat kann die dem Ammann zustehenden Aufgaben, wenn
-dieser sie nachlässig oder gar nicht ausführt, dem Amtschreiber oder einem Notar übertragen. Die Kosten für die Arbeit des Amtschreibers oder
-des Notars trägt der Ammann.
+Der Regierungsrat kann die dem Gemeindepräsidenten zustehenden Aufgaben, wenn dieser sie nachlässig oder gar nicht ausführt, dem Amtschreiber oder einem Notar übertragen. Die Kosten für die Arbeit des Amtschreibers oder des Notars trägt der Gemeindepräsident.
 3
-Die Amtschreibereien und die übrigen beteiligten Behörden und Amtsstellen sind verpflichtet, dem Regierungsrat von den festgestellten Versäumnissen eines Ammanns Kenntnis zu geben (§ 184 EG ZGB).
+Die Amtschreibereien und die übrigen beteiligten Behörden und Amtsstellen sind verpflichtet, dem Regierungsrat von den festgestellten Versäumnissen eines Gemeindepräsidenten Kenntnis zu geben (§ 184 EG ZGB).
 
-________________
+8. Schlussbestimmungen
+§ 65
+I. Gebühren
 1
+Die Bestimmungen über Gebühren und Taggeld in den §§ 60 und 61 sind
+dem Kantonsrat zur Genehmigung zu unterbreiten.1)
+§ 66
+II. Inkrafttreten
+1
+Diese Verordnung tritt nach der Genehmigung der §§ 60 und 61 durch
+den Kantonsrat, mit der Publikation im Amtsblatt in Kraft.
 
-)
-)
-)
+1)
 
-2
-3
-
-§ 61 Abs. 3 aufgehoben durch § 190 Abs. 2 GT; vgl. BGS 615.11.
-§ 62 aufgehoben durch § 190 Abs. 3 GT; vgl. BGS 615.11.
-Letzter Satz aufgehoben durch § 2 des G über die Haftung des Staates, der
-Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die
-Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und
-Arbeiter vom 26. Juni 1966 (BGS 124.21).
+Die Entschädigung der Inventurbeamten ist in der Verordnung des RR vom 21.
+März 1989 (BGS 212.331.2) geregelt.
 
 13
 
 212.331
-H. Schlussbestimmungen
-§ 65. I. Gebühren
-Die Bestimmungen über Gebühren und Taggeld in den §§ 60 und 61 sind
-1
-dem Kantonsrat zur Genehmigung zu unterbreiten. ).
-§ 66. II. Inkrafttreten
-Diese Verordnung tritt nach der Genehmigung der §§ 60 und 61 durch den
-Kantonsrat, mit der Publikation im Amtsblatt in Kraft.
-Inkrafttreten am 27. Oktober 1959
-
-_______________
-1
-
-)
+Inkrafttreten am 27. Oktober 1959.
 
 14
 
-Die Entschädigung der Inventurbeamten ist in der Verordnung des RR vom 21.
-März 1989 (BGS 212.331.2 ) geregelt.
+212.331
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.06.1966
+27.11.1979
+29.04.1985
+29.04.1985
+29.04.1985
+23.10.2006
+23.10.2006
+
+Inkrafttreten
+01.07.1966
+15.07.1979
+30.05.1985
+30.05.1985
+30.05.1985
+01.01.2007
+01.01.2007
+
+Element
+§ 64 Abs. 1
+§ 42
+§ 60 Abs. 2
+§ 61 Abs. 3
+§ 62
+§ 5 Abs. 1, a)
+§ 25 Abs. 2
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+
+GS Fundstelle
+-
+
+15
+
+212.331
+Änderungstabelle - Nach Artikel
+Element
+§ 5 Abs. 1, a)
+§ 25 Abs. 2
+§ 42
+§ 60 Abs. 2
+§ 61 Abs. 3
+§ 62
+§ 64 Abs. 1
+
+16
+
+Beschluss
+23.10.2006
+23.10.2006
+27.11.1979
+29.04.1985
+29.04.1985
+29.04.1985
+26.06.1966
+
+Inkrafttreten
+01.01.2007
+01.01.2007
+15.07.1979
+30.05.1985
+30.05.1985
+30.05.1985
+01.07.1966
+
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+GS Fundstelle
+-
