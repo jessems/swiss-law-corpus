@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "971.3"
 title: "Tourismusgesetz"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/67338/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13126"
 format: "pdf"
 ---
@@ -28,6 +28,7 @@ Art. 2
 Zweck
 
 1
+
 Kanton und Gemeinden fördern den Tourismus sowie die Zusammenarbeit
 der Tourismusträger.
 2
@@ -285,6 +286,7 @@ der
 Verwendung
 
 1
+
 Die Beherbergungsabgabe ist für Massnahmen zu verwenden, die
 überwiegend im Interesse der Abgabepflichtigen liegen, wie die
 Finanzierung von Marktbearbeitungen und Marktuntersuchungen.
@@ -395,8 +397,8 @@ Art. 24
 Strafbestimmungen
 
 Vorsätzliche oder fahrlässige Widerhandlungen gegen Vorschriften dieses
-Gesetzes sowie darauf gestützte Erlasse und Verfügungen werden mit Haft
-oder Busse bestraft. Strafbar ist insbesondere:
+Gesetzes sowie darauf gestützte Erlasse und Verfügungen werden mit
+Busse bestraft. Strafbar ist insbesondere:13
 a. wer als Beherberger oder Beherbergerin oder Gast unwahre Angaben
 über die Anzahl Unterkunftsmöglichkeiten, Übernachtungen und
 übernachtende Personen macht;
@@ -423,17 +425,18 @@ Art. 27
 Aufhebung bisherigen Rechts
 
 Art. 34a bis 36 des Gesetzes über das Gastgewerbe und den Handel mit
-geistigen Getränken (Gastwirtschaftsgesetz) vom 5. März 197213 werden
+geistigen Getränken (Gastwirtschaftsgesetz) vom 5. März 197214 werden
 aufgehoben.
 Art. 28
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.14
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.15
 
 Tourismusgesetz
 
 1
+
 2
 3
 4
@@ -447,23 +450,27 @@ Tourismusgesetz
 12
 13
 14
+15
 
 971.3
 
 LB XXIV, 361; geändert durch Nachtrag vom 29. November 2001, in Kraft seit
-1. Januar 2002 (ABl 2001, 1460)
-LB XIII, 1
-Art. 6 ff. Bundesgesetz über die Raumplanung (SR 700); Art. 8 Baugesetz (LB XXIII,
-61)
+1. Januar 2002 (ABl 2001, 1460), und das Einführungsgesetz zur Änderung des
+Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+GDB 101
+Art. 6 ff. Bundesgesetz über die Raumplanung (SR 700); Art. 8 Baugesetz (GDB
+710.1)
 Geändert durch Nachtrag vom 29. November 2001
-Art. 6 ff. Bundesgesetz über die Raumplanung (SR 700); Art. 8 Baugesetz (LB XXIII,
-61)
+Art. 6 ff. Bundesgesetz über die Raumplanung (SR 700); Art. 8 Baugesetz (GDB
+710.1)
 Art. 14 ff. Bundesgesetz über die Raumplanung (SR 700)
 Geändert durch Nachtrag vom 29. November 2001
-Art. 5 Steuergesetz (LB XXIII, 155)
+Art. 5 Steuergesetz (GDB 641.4)
 Geändert durch Nachtrag vom 29. November 2001
-Art. 5 Tourismusverordnung (LB XXIV, 369)
+Art. 5 Tourismusverordnung (GDB 971.31)
 Geändert durch Nachtrag vom 29. November 2001
 SR 281.1
+Einleitungssatz geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 17.)
 LB XIII, 373, XV, 165, und XIX, 336
 Vom Regierungsrat auf 1. Januar 1998 in Kraft gesetzt
