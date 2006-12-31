@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/107579/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ BGS 111.1
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
 
 1
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 2
@@ -148,7 +148,7 @@ Aufgehoben durch Änderung vom 26. Nov. 1992 (GS 24, 215).
 2)
 
 3
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 4. Das Obergericht 1)
@@ -237,7 +237,7 @@ Materiell aufgehoben durch § 20 des Einführungsgesetzes vom 19. Nov. 1970 zum 
 2)
 
 5
-1. 8. 2006 - 32
+2. A. – 1. 1. 2007 – 0
 
 161.1
 II. Strafrechtspflege –
@@ -301,27 +301,26 @@ Dem Einzelrichter können durch eine Verordnung des Obergerichtes gewisse Unters
 
 § 231)
 § 23bis 2)
+1
 Der Jugendanwalt führt die Untersuchung gegen Kinder und Jugendliche.
 2
 Der Jugendanwalt wird vom Obergericht gewählt.3)
 3
 Zum Stellvertreter bestimmt das Obergericht einen Einzelrichter oder
 Untersuchungsrichter.
-1
-
 § 24
-Der Staatsanwalt ist der öffentliche Ankläger. Er erhebt die Anklage auf
-Grund der ihm überwiesenen Untersuchungsakten und vertritt den Strafanspruch des Staates vor Gericht, ausgenommen bei Ehrverletzungen, die nicht
-durch das Mittel der Presse begangen wurden.
+Die Staatsanwaltschaft ist die Anklagebehörde. Sie erhebt die Anklage
+auf Grund der ihr überwiesenen Untersuchungsakten und vertritt den Strafanspruch des Staates vor Gericht, ausgenommen bei Ehrverletzungen, die
+nicht durch Veröffentlichung in einem Medium begangen wurden.4)
 2
 Nebenamtliche ordentliche Stellvertreter des Staatsanwaltes dürfen
-keine privaten Mandate zur Vertretung vor zugerischen Strafbehörden übernehmen.4)
+keine privaten Mandate zur Vertretung vor zugerischen Strafbehörden übernehmen.5 )
 3
 Das Obergericht erlässt eine Verordnung über die Organisation und die
-Amtsführung der Staatsanwaltschaft.4)
+Amtsführung der Staatsanwaltschaft.5)
 1
 
-§ 255)
+§ 256)
 Anstellungsvoraussetzung für Einzelrichter und Untersuchungsrichter
 ist eine abgeschlossene juristische Hochschuldbildung, für Staatsanwälte
 überdies ein Rechtsanwaltspatent.
@@ -330,21 +329,23 @@ Untersuchungsrichter und Einzelrichter bzw. Untersuchungsrichter und
 Jugendanwälte vertreten sich gegenseitig.
 1
 
-§ 265)
+§ 266)
 Staatsanwaltschaft, Untersuchungsrichteramt, Einzelrichteramt und Jugendanwaltschaft unterstehen der Aufsicht des Obergerichts. Sie erstatten alljährlich über ihre Tätigkeit Bericht.
 Aufgehoben durch Ziff. II. Änd. StPO vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 Eingefügt durch Änderung vom 15. März 1979 (GS 21, 235).
 3)
 Fassung gemäss Änderung vom 28. Nov. 1991 (GS 23, 911).
 4)
-Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 617).
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 5)
+Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 617).
+6)
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
 1)
 2)
 
 7
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 2. Die amtliche Verteidigung
@@ -359,8 +360,7 @@ Recht im Ordnungsbussenverfahren erledigt werden können;
 3. die Übertretungen, die in anderen Gesetzen ausdrücklich ihrer Strafkompetenz unterstellt werden;
 4. die in gemeindlichen Erlassen vorgesehenen Übertretungen.3)
 § 294)
-Die Strafkompetenz der Gemeinderäte umfasst Bussen bis zu Franken
-500.– und Haftstrafen bis zu fünf Tagen.5)
+Die Strafkompetenz der Gemeinderäte umfasst Bussen bis zu Fr. 500.–.5)
 2
 Die Gemeinderäte können ihre Strafkompetenz den Polizeiämtern übertragen.
 3
@@ -394,18 +394,21 @@ Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 297), in Kraft am 27. Febr. 
 
 161.1
 Seine Spruchkompetenz umfasst:1)
-1. Freiheitsstrafen bis zu 12 Monaten und Busse;
-2. Landesverweisung (Art. 55 StGB) und Wirtshausverbot (Art. 56 StGB);
-3. die Anordnung ambulanter oder stationärer Behandlung von geistig Abnormen (Art. 43 StGB) sowie von Trunk- und Rauschgiftsüchtigen (Art.
-44 StGB);
-4. «andere Massnahmen» im Sinne von Art. 57– 61 StGB;
-5. die Einweisung in eine Arbeitserziehungsanstalt (Art. 100bis StGB);
-6. die Anordnung des Vollzugs bedingt aufgeschobener Strafen, wenn deren
-Höhe im Rahmen seiner Kompetenz liegt;
-7. Zivilansprüche unabhängig vom Streitwert.2)
+1. Freiheitsstrafen bis zu 12 Monaten, Geldstrafen, Bussen und gemeinnützige Arbeit;
+2. therapeutische Massnahmen gemäss Art. 56–63b StGB und Art. 65 StGB,
+mit Ausnahme der Verwahrung gemäss Art. 64–64b StGB;
+3. «andere Massnahmen» im Sinne von Art. 66–73 StGB;
+4. die Anordnung des Vollzuges bedingt oder teilbedingt aufgeschobener
+Strafen, wenn deren Höhe im Rahmen seiner Kompetenz liegt;
+5. die Anordnung einer Ersatzfreiheitsstrafe gemäss Art. 36 Abs. 2 StGB und
+die Sistierung der Ersatzfreiheitsstrafe gemäss Art. 36 Abs. 3 StGB;
+6. die Umwandlung gemeinnütziger Arbeit in eine Geld- oder Freiheitsstrafe
+gemäss Art. 39 Abs. 1 StGB, soweit er die gemeinnützige Arbeit angeordnet hat;
+7. Zivilansprüche unabhängig vom Streitwert.
 4
-Für Freiheitsstrafen von über sechs Monaten und Massnahmen nach
-Art. 43, 44 oder 100bis StGB ist das Strafbefehlsverfahren ausgeschlossen.3)
+Für Freiheitsstrafen von über sechs Monaten, Geldstrafen von über 180
+Tagessätzen und therapeutische Massnahmen nach Art. 59–61 StGB ist das
+Strafbefehlsverfahren ausgeschlossen.1)
 5
 Gegen ein Urteil des Einzelrichters, mit welchem eine Übertretung mit
 einer Busse von höchstens Fr. 500.– geahndet wird, ist die Berufung ausgeschlossen, wenn das der Verurteilung zugrunde liegende Verhalten von der
@@ -413,35 +416,32 @@ Anklage ebenfalls als Übertretung qualifiziert wurde. Vorbehalten bleibt die
 Beschwerde an die Justizkommission gemäss § 80 Ziff. 11 StPO.2)
 3
 
-§ 314)
-Das Strafgericht tagt mit drei Mitgliedern.5)
+§ 313)
+Das Strafgericht tagt mit drei Mitgliedern.4)
 2
 Das Strafgericht beurteilt als erste Instanz alle Strafsachen, die ihm
-unterbreitet werden:
-1. vom Staatsanwalt,
-2. vom Untersuchungsrichter in Ehrverletzungssachen.
+unterbreitet werden:1)
+1. von der Staatsanwaltschaft,
+2. vom Untersuchungsrichteramt in Ehrverletzungssachen, soweit sie nicht
+durch Veröffentlichung in einem Medium begangen wurden.
 3
-Es überprüft als Berufungsinstanz Urteile des Einzelrichters und des
-Jugendgerichtes.
+Es überprüft als Berufungsinstanz Urteile des Einzelrichteramtes und
+des Jugendgerichtes.
 1
 
-§ 325)
-Der Jugendanwalt ist urteilende Behörde im Verfahren gegen Kinder.
-
-Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 297), in Kraft am 27. Febr. 1999.
-Fassung gemäss Ziff. II Änd. StPO vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
+§ 321)
+Die Jugendanwaltschaft ist urteilende Behörde im Verfahren gegen Jugendliche bis zum vollendeten 15. Altersjahr.
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Dez. 2007.
+Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 3)
-Fassung gemäss Änderung vom 29. März 1984 (GS 22, 481).
+Fassung gemäss Änderung vom 26. Nov. 1992.
 4)
-Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 215).
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
 1)
 2)
 
-5)
-
 9
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 § 331)
@@ -451,23 +451,28 @@ Das Obergericht wählt die Richter und die ordentlichen sowie allfällige
 ausserordentliche Ersatzrichter und bezeichnet den Vorsitzenden. Vorsitzender des Jugendgerichts ist ein vollamtlicher Strafrichter.
 1
 
-§ 341)
-Das Jugendgericht beurteilt im Verfahren gegen Jugendliche alle Strafsachen, die ihm unterbreitet werden:
-1. vom Staatsanwalt,
-2. vom Untersuchungsrichter in Ehrverletzungssachen.
+§ 342)
+Das Jugendgericht beurteilt im Verfahren gegen Jugendliche zwischen
+dem vollendeten 15. und dem vollendeten 18. Altersjahr alle Strafsachen, die
+ihm unterbreitet werden:
+1. von der Staatsanwaltschaft,
+2. vom Untersuchungsrichteramt in Ehrverletzungssachen, soweit sie nicht
+durch Veröffentlichung in einem Medium begangen wurden.
 2
-Es überprüft im Verfahren gegen Kinder als Berufungsinstanz Urteile
-des Jugendanwaltes, die Massnahmen im Sinne der Art. 84 und 85 StGB anordnen.
+Es überprüft im Verfahren gegen Jugendliche bis zum vollendeten 15.
+Altersjahr als Berufungsinstanz Urteile der Jugendanwaltschaft.
 1
 
-§ 352)
+§ 353)
 Die strafrechtliche Abteilung des Obergerichts überprüft als Berufungsinstanz erstinstanzliche Urteile des Strafgerichts.
 
-§ 363)
+§ 364)
 
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
-Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 297); in Kraft am 27. Febr. 1999.
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 3)
+Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 297); in Kraft am 27. Febr. 1999.
+4)
 Aufgehoben durch Änderung vom 15. März 1979 (GS 21, 235).
 1)
 2)
@@ -517,7 +522,7 @@ Eingefügt durch Änderung vom 28. März 1996 (GS 25, 285); in Kraft am 1. Jan. 
 2)
 
 11
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 III. Ausstand der Behörden
@@ -606,7 +611,7 @@ Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 617).
 Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 215).
 
 13
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 § 48
@@ -638,15 +643,17 @@ entschieden hat.
 Jede Gerichtsbehörde ist befugt, Amtshandlungen auf dem ganzen Kantonsgebiet vorzunehmen. Ausserhalb des Kantons können Amtshandlungen
 nur mit Bewilligung der zuständigen ausserkantonalen Behörde vorgenommen werden.
 3
-In Strafsachen darf in dringenden Fällen die Amtshandlung auch ohne
-Zustimmung der zuständigen Behörde vorgenommen werden; indessen ist
-diese unverzüglich unter Darlegung des Sachverhalts davon in Kenntnis zu
-setzen (Art. 355 StGB).
+In Strafsachen richtet sich die Vornahme von Amtshandlungen ausserhalb des Kantons durch die Strafverfolgungs- oder Gerichtsbehörden nach
+den Bestimmungen des Konkordates über die Rechtshilfe in Strafsachen2) und
+nach Art. 359 StGB.3)
 1
 
-1)
-
 Aufgehoben durch Änderung vom 28. März 1996 (GS 25, 285); in Kraft am 1. Jan. 1997.
+BGS 332.2
+3)
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+1)
+2)
 
 14
 
@@ -692,7 +699,7 @@ Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 617).
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
 
 15
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 § 56
@@ -778,7 +785,7 @@ Fassung gemäss Änderung vom 29. März 1984 (GS 22, 481).
 2)
 
 17
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 § 63
@@ -885,7 +892,7 @@ wurde § 67 Abs. 3 aufgehoben, und Abs. 4 wurde zu Abs. 3.
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
 
 19
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 3. Protokolle, Entscheide und Erläuterungsgesuche
@@ -966,7 +973,7 @@ und das Datum der Ausfällung;
 1
 
 21
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 6. den richterlichen Spruch mit der Bestimmung über die Kosten und Parteientschädigungen und die Berufungsfrist, wenn gegen das Urteil die Berufung an die obere Instanz möglich ist;
@@ -1047,7 +1054,7 @@ Fassung gemäss Änderung vom 15. März 1979 (GS 21, 235).
 Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 23
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 § 89
@@ -1139,7 +1146,7 @@ Eingefügt durch § 23 Ziff. 1 EG SchKG vom 30. Jan. 1997 (GS 25, 553); in Kraft
 Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 617).
 
 25
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 161.1
 § 97
@@ -1230,8 +1237,4 @@ Obsolete Übergangsbestimmung
 2)
 
 27
-1. 4. 2006 - 31
-
-161.1
-
-28
+2. A. – 1. 1. 2007 – 0
