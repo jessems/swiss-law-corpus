@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/2324/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "pdf"
 ---
@@ -474,11 +474,8 @@ der Bestimmungen in der Geschäftsordnung gestattet. 5)
 § 29
 1
 Mitglieder des Grossen Rates sind bei Geschäften, die sie oder ihre Ausstand;
-Ehegatten unmittelbar betreffen, im Rat und in seinen Kommissionen zum Grundsatz
-Ausstand verpflichtet.
-2
-Die gleiche Ausstandspflicht gilt für Mitglieder von leitenden Organen
-von juristischen Personen des privaten und öffentlichen Rechts mit Ausnahme der Gemeinden und der Gemeindeverbände.
+Ehegatten bzw. eingetragenen Partner unmittelbar betreffen, im Rat und Grundsatz
+in seinen Kommissionen zum Ausstand verpflichtet. 6)
 
 1) SAR 221.100
 2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
@@ -493,6 +490,11 @@ von juristischen Personen des privaten und öffentlichen Rechts mit Ausnahme der
 5) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
+gemäss Ziffer 3 der Verordnung über den Vollzug des
+Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 107).
+
+6) Fassung
 
 9
 
@@ -500,11 +502,14 @@ von juristischen Personen des privaten und öffentlichen Rechts mit Ausnahme der
 
 Geschäftsverkehrsgesetz (GVG)
 
+Die gleiche Ausstandspflicht gilt für Mitglieder von leitenden Organen
+von juristischen Personen des privaten und öffentlichen Rechts mit Ausnahme der Gemeinden und der Gemeindeverbände.
+3
 Das zum Ausstand verpflichtete Mitglied darf an der Beratung teilnehmen, hat aber vor der Abstimmung den Sitzungsraum unaufgefordert zu
 verlassen.
 4
 Für die Wahlgültigkeitsprüfung gilt § 4 Abs. 2.
-3
+2
 
 Voraussetzungen
 der Ausstandspflicht
@@ -534,8 +539,6 @@ II. Beratung und Beschlussfassung
 
 Eintretensdebatte
 
-Beratungen
-
 § 32
 1
 Vor der Detailberatung einer Vorlage findet in der Regel eine Eintretensdebatte statt.
@@ -543,10 +546,6 @@ Vor der Detailberatung einer Vorlage findet in der Regel eine Eintretensdebatte 
 Wird Nichteintreten beschlossen, ist das Geschäft erledigt. Sämtliche
 einschlägigen parlamentarischen Vorstösse sind damit abgeschrieben,
 soweit der Rat nicht anders beschliesst.
-§ 33
-1
-Jede Vorlage für eine Verfassungsänderung oder für ein Gesetz muss
-einer zweimaligen Beratung unterstellt werden.
 
 1) Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
@@ -558,6 +557,11 @@ Geschäftsverkehrsgesetz (GVG)
 
 152.200
 
+§ 33
+1
+Jede Vorlage für eine Verfassungsänderung oder für ein Gesetz muss Beratungen
+einer zweimaligen Beratung unterstellt werden.
+2
 Vorlagen, die der obligatorischen oder fakultativen Volksabstimmung
 unterliegen, werden nach der ersten Beratung dem Regierungsrat zur
 Berichterstattung übermittelt und im Amtsblatt veröffentlicht.
@@ -573,8 +577,6 @@ Frist zwischen der ersten und zweiten Gesetzesberatung verkürzen. 1)
 Nach Schluss der zweiten Beratung kann der Rat in besonderen Fällen
 mit zwei Dritteln der anwesenden Mitglieder für eine ganze Vorlage oder
 Teile davon eine dritte Beratung beschliessen.
-2
-
 § 34
 1
 Nach der ersten Beratung einer Vorlage erfolgt eine Gesamtabstimmung, Gesamt- und
@@ -594,9 +596,6 @@ redaktionellen Überprüfung an den Regierungsrat.
 Dieser hat den endgültigen Wortlaut festzulegen und Widersprüche
 formaler Natur zu beseitigen. Das Ergebnis der Überprüfung unterbreitet
 er dem Grossen Rat zur Genehmigung. Stellt der Regierungsrat in einer
-Vorlage Widersprüche, Unklarheiten oder offensichtliche Lücken fest, die
-materielle Änderungen nötig machen, unterbreitet er nach Rücksprache
-
 1) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
@@ -613,6 +612,8 @@ vom 18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002 S. 340).
 
 Geschäftsverkehrsgesetz (GVG)
 
+Vorlage Widersprüche, Unklarheiten oder offensichtliche Lücken fest, die
+materielle Änderungen nötig machen, unterbreitet er nach Rücksprache
 mit der vorberatenden Kommission dem Rat schriftlich entsprechende
 Anträge.
 
