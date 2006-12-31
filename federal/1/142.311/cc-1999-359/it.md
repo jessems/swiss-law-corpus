@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’asilo relativa a questioni procedurali
 142.311
 
 (Ordinanza 1 sull’asilo, OAsi 1)
-dell’11 agosto 1999 (Stato 28 marzo 2006)
+dell’11 agosto 1999 (Stato 12 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (legge),
@@ -44,21 +44,8 @@ d.
 
 minorenne: chi giusta l’articolo 14 del Codice civile2 non ha ancora compiuto i 18 anni;
 
-e.
-
-famiglia: i coniugi e i figli minorenni. Sono equiparate ai coniugi le persone
-che vivono in unione duratura simile a quella coniugale.
-
-Capitolo 2: Richiedenti l’asilo
-Sezione 1: Disposizioni generali
-Art. 2
-
-Consegna di documenti
-(art. 8 cpv. 1 lett. a e b)3
-
-Il richiedente l’asilo è obbligato a consegnare tutti i documenti, in particolare quelli
-che danno informazioni sulla sua identità, sulla sua provenienza e sull’itinerario
-seguito oppure consentono di dedurle.
+e.3 famiglia: i coniugi e i figli minorenni. Sono equiparati ai coniugi i partner
+registrati e le persone che vivono in unione duratura simile a quella coniugale.
 
 RU 1999 2302
 1
@@ -66,14 +53,27 @@ RS 142.31
 2
 RS 210
 3
-I rinvii che figurano dopo i tit. degli art. si riferiscono ai relativi art. della L.
+Nuovo testo giusta il n. I 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore
+della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal
+1° gen. 2007 (RU 2006 4869).
 
 1
 
 142.311
-Art. 3
 
 Cittadinanza. Domicilio. Dimora
+
+Capitolo 2: Richiedenti l’asilo
+Sezione 1: Disposizioni generali
+Art. 2
+
+Consegna di documenti
+(art. 8 cpv. 1 lett. a e b)4
+
+Il richiedente l’asilo è obbligato a consegnare tutti i documenti, in particolare quelli
+che danno informazioni sulla sua identità, sulla sua provenienza e sull’itinerario
+seguito oppure consentono di dedurle.
+Art. 3
 
 Trasmissione e notificazione di decisioni
 (art. 13 cpv. 3)
@@ -85,8 +85,8 @@ Art. 4
 Lingua della procedura
 (art. 16 cpv. 2)
 
-Ufficio federale della migrazione4 (Ufficio federale) può scostarsi eccezionalmente
-dalla norma se:5
+Ufficio federale della migrazione5 (Ufficio federale) può scostarsi eccezionalmente
+dalla norma se:6
 a.
 
 il richiedente l’asilo o il suo rappresentante legale parla un’altra lingua ufficiale;
@@ -95,16 +95,40 @@ b.
 
 in considerazione di domande entrate o della situazione a livello del personale, ciò è provvisoriamente necessario per un disbrigo efficiente e tempestivo delle domande; o
 
-c.6 il richiedente l’asilo è sentito direttamente in un centro di registrazione
+c.7 il richiedente l’asilo è sentito direttamente in un centro di registrazione
 giusta l’articolo 29 capoverso 4 della legge ed è assegnato a un Cantone con
 un’altra lingua ufficiale.
-Art. 5
+Art. 58
 
-Domande d’asilo di coniugi o famiglie
+Domande d’asilo di coniugi, partner registrati o famiglie
 (art. 17 cpv. 2)
 
-Per la domanda d’asilo di coniugi o famiglie, ciascun richiedente l’asilo capace di
-discernimento ha diritto a un esame delle proprie allegazioni in merito all’asilo.
+Per la domanda d’asilo di coniugi, partner registrati o famiglie, ciascun richiedente
+l’asilo capace di discernimento ha diritto a un esame delle proprie allegazioni in
+merito all’asilo.
+
+4
+5
+6
+7
+8
+
+2
+
+I rinvii che figurano dopo i tit. degli art. si riferiscono ai relativi art. della L.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuovo testo giusta il n. I dell’O dell’8 mag. 2002, in vigore dal 2 ago. 2002
+(RU 2002 2046).
+Introdotta dal n. I dell’O dell’8 mag. 2002, in vigore dal 2 ago. 2002 (RU 2002 2046).
+Nuovo testo giusta il n. I 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore
+della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal
+1° gen. 2007 (RU 2006 4869).
+
+142.311
+
+O 1 sull’asilo
+
 Art. 6
 
 Procedura in caso di persecuzione per appartenenza a un sesso
@@ -125,25 +149,8 @@ scientifici se l’età indicata dal richiedente l’asilo corrisponde all’et�
 
 tante legale e il cui rappresentante legale non si trova in Svizzera, l’autorità del
 Cantone o del Comune (autorità cantonale) competente secondo il diritto cantonale,
-
-4
-5
-6
-
-2
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Nuovo testo giusta il n. I dell’O dell’8 mag. 2002, in vigore dal 2 ago. 2002
-(RU 2002 2046).
-Introdotta dal n. I dell’O dell’8 mag. 2002, in vigore dal 2 ago. 2002 (RU 2002 2046).
-
-142.311
-
-O 1 sull’asilo
-
 dopo la decisione di attribuzione ai sensi dell’articolo 27 capoverso 3 della legge,
-ordina misure tutorie secondo il Codice civile7.
+ordina misure tutorie secondo il Codice civile9.
 3 Se non è possibile designare subito un curatore o un tutore secondo il capoverso 2,
 
 l’autorità cantonale nomina immediatamente una persona di fiducia per la durata
@@ -153,12 +160,53 @@ curatore o di un tutore oppure fino al raggiungimento della maggiore età.
 
 domanda d’asilo in un aeroporto svizzero, l’autorità cantonale gli nomina una persona di fiducia per la durata della procedura all’aeroporto già al momento della
 notificazione della decisione secondo l’articolo 22 della legge.
-5 La persona di fiducia di cui ai capoversi 3 o 4 accompagna e sostiene nella procedura d’asilo il richiedente l’asilo minorenne non accompagnato.
-6 L’autorità cantonale comunica senza indugio all’Ufficio federale o alla Commis-
+5 La persona di fiducia di cui ai capoversi 3 o 4 accompagna e sostiene nella proce-
 
-sione svizzera di ricorso in materia d’asilo (Commissione di ricorso) tutti i provvedimenti di cui ai capoversi 2–4.
+dura d’asilo il richiedente l’asilo minorenne non accompagnato.
+6 L’autorità cantonale comunica senza indugio all’Ufficio federale o al Tribunale
+
+amministrativo federale tutti i provvedimenti di cui ai capoversi 2–4.10
 7 Le persone incaricate dell’audizione di richiedenti l’asilo minorenni devono tenere
 conto degli aspetti specifici della minore età.
+
+Art. 7a11
+
+Emolumenti
+(art. 17b)
+
+1 L’emolumento per procedure giusta l’articolo 17b della legge ammonta a 1200
+
+franchi.
+
+9
+10
+
+11
+
+RS 210
+Nuovo testo giusta il n. II 4 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Introdotto dal n. I 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
+contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
+della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i
+superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+
+3
+
+142.311
+
+Cittadinanza. Domicilio. Dimora
+
+2 Per procedure di eccezionale entità o particolare difficoltà può essere previsto un
+
+supplemento fino al 50 per cento dell’emolumento.
+3 Le garanzie prestate giusta l’articolo 86 della legge non possono essere utilizzate
+
+per la copertura dell’anticipo dell’emolumento.
+4 Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali,
+
+vigono le disposizioni dell’ordinanza generale dell’8 settembre 200412 sugli emolumenti.
 
 Sezione 2: Domanda d’asilo ed entrata in Svizzera
 Art. 8
@@ -196,16 +244,7 @@ Autorizzazione di residenza
 
 Fatto salvo l’articolo 8 capoversi 3 e 4, il deposito della domanda presso le autorità
 cantonali presuppone un permesso di dimora o domicilio ancora valido.
-7
-
-RS 210
-
-3
-
-142.311
 Art. 10
-
-Cittadinanza. Domicilio. Dimora
 
 Procedura presso la rappresentanza svizzera all’estero
 (art. 20 cpv. 1)
@@ -219,6 +258,16 @@ scritto i motivi d’asilo.
 3 La rappresentanza svizzera trasmette all’Ufficio federale il verbale dell’interro-
 
 gatorio o la domanda d’asilo scritta, come anche altri documenti pertinenti e un rapporto completivo contenente la sua valutazione della domanda d’asilo.
+12
+
+4
+
+RS 172.041.1
+
+142.311
+
+O 1 sull’asilo
+
 Art. 11
 
 Domanda d’asilo presentata alla frontiera o all’aeroporto
@@ -266,13 +315,6 @@ tare la domanda d’asilo a una rappresentanza svizzera all’estero.
 dieci giorni dall’esecuzione dell’allontanamento, esigere la continuazione della procedura presso una rappresentanza svizzera all’estero. La procedura è retta dall’articolo 20 della legge. Se il richiedente l’asilo non si annuncia entro dieci giorni presso
 una rappresentanza svizzera all’estero, la domanda d’asilo è stralciata dai ruoli in
 quanto priva d’oggetto.
-
-4
-
-142.311
-
-O 1 sull’asilo
-
 Art. 14
 
 Allontanamento preventivo in uno Stato terzo
@@ -283,8 +325,16 @@ Allontanamento preventivo in uno Stato terzo
 dell’immediata esecutività dell’allontanamento preventivo.
 2 Se la persona colpita da una decisione d’allontanamento preventivo ha depositato
 
-una domanda per il ripristino dell’effetto sospensivo giusta l’articolo 112 capoverso
-1 della legge, la Commissione di ricorso ne informa senza indugio l’autorità cantonale competente per l’esecuzione dell’allontanamento preventivo e l’Ufficio federale.
+una domanda per il ripristino dell’effetto sospensivo giusta l’articolo 112 capoverso 1 della legge, il Tribunale amministrativo federale ne informa senza indugio
+
+5
+
+142.311
+
+Cittadinanza. Domicilio. Dimora
+
+l’autorità cantonale competente per l’esecuzione dell’allontanamento preventivo e
+l’Ufficio federale.13
 Art. 15
 
 Esecuzione dell’allontanamento nel Paese d’origine o di provenienza
@@ -296,7 +346,7 @@ merito non soggetta all’articolo 36 capoverso 1 della legge, è possibile intr
 direttamente indagini complementari per accertare il rischio di persecuzione.
 
 Sezione 3: Procedura di prima istanza
-Art. 168
+Art. 1614
 
 Soggiorno nel centro di registrazione
 (art. 26)
@@ -304,7 +354,7 @@ Soggiorno nel centro di registrazione
 1 Nel centro di registrazione, il richiedente l’asilo deve tenersi a disposizione delle
 
 autorità.
-2 La durata del soggiorno nei centri di registrazione è di al massimo 60 giorni.9 In
+2 La durata del soggiorno nei centri di registrazione è di al massimo 60 giorni.15 In
 
 presenza di motivi validi il soggiorno può essere prolungato di qualche giorno.
 Art. 17
@@ -323,19 +373,7 @@ Per garantire ai richiedenti l’asilo un alloggio prima della loro registrazion
 l’articolo 26 capoverso 2 della legge, l’Ufficio federale può gestire, oltre ai centri di
 registrazione, centri di transito e dormitori d’emergenza. Nei centri di transito e nei
 dormitori d’emergenza non possono però essere presentate domande d’asilo.
-8
-9
-
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1653).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
-(RU 2006 931).
-
-5
-
-142.311
 Art. 19
-
-Cittadinanza. Domicilio. Dimora
 
 Verifica dell’identità e interrogatorio sommario
 (art. 26 cpv. 2)
@@ -343,6 +381,24 @@ Verifica dell’identità e interrogatorio sommario
 1 Per verificare l’identità del richiedente l’asilo il centro di registrazione può effet-
 
 tuare ulteriori accertamenti.
+13
+
+14
+15
+
+6
+
+Nuovo testo giusta il n. II 4 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1653).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 931).
+
+142.311
+
+O 1 sull’asilo
+
 2 Per
 
 l’interrogatorio sommario è convocato di norma un interprete. Il verbale
@@ -364,7 +420,7 @@ custodia degli oggetti dei richiedenti l’asilo.
 Art. 21
 
 Ripartizione fra i Cantoni
-(art. 27 cpv. 2–4)10
+(art. 27 cpv. 2–4)16
 
 1 I richiedenti l’asilo registrati nei centri di registrazione o negli aeroporti svizzeri
 
@@ -427,33 +483,34 @@ Giura
 3,9
 2,4
 5,6
-1,0.11
+1,0.17
 
 2 I richiedenti l’asilo che hanno presentato una domanda giusta l’articolo 19 capo-
 
 verso 2 della legge presso un’autorità cantonale sono censiti come richiedenti l’asilo
 assegnati.
+3 Le persone il cui allontanamento è eseguito dal centro di registrazione sono attri-
 
-10
-11
+buite al Cantone d’ubicazione del centro di registrazione.18
 
-6
+16
+17
+18
 
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1653).
 Nuovo testo giusta il n. I dell’O del 13 dic. 1999 (RU 2000 64). Vedi anche la disp. fin.
 13 dic. 1999 alla fine del presente testo.
+Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1653).
+
+7
 
 142.311
-
-O 1 sull’asilo
-
-3 Le persone il cui allontanamento è eseguito dal centro di registrazione sono attri-
-
-buite al Cantone d’ubicazione del centro di registrazione.12
 Art. 22
 
+Cittadinanza. Domicilio. Dimora
+
 Ripartizione da parte dell’Ufficio federale
-(art. 27 cpv. 3 e 4)13
+(art. 27 cpv. 3 e 4)19
 
 1 L’Ufficio federale ripartisce per quanto possibile equamente tra i Cantoni i richie-
 
@@ -465,7 +522,7 @@ minaccia per il richiedente l’asilo o altre persone.
 Art. 23
 
 Annuncio nel Cantone
-(art. 27 cpv. 3 e 4)14
+(art. 27 cpv. 3 e 4)20
 
 I Cantoni designano l’ufficio presso il quale il richiedente l’asilo deve annunciarsi
 dopo aver lasciato il centro di registrazione. I richiedenti l’asilo devono annunciarsi
@@ -495,21 +552,7 @@ d’aiuto ai rifugiati o a un servizio da questa designato.
 
 presenta puntualmente all’audizione, l’audizione può iniziare ed essere svolta senza
 la sua presenza. L’audizione esplica pieno effetto giuridico.
-
-12
-13
-14
-
-Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1653).
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1653).
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1653).
-
-7
-
-142.311
 Art. 26
-
-Cittadinanza. Domicilio. Dimora
 
 Partecipazione del rappresentante dell’istituzione di soccorso
 all’audizione
@@ -522,6 +565,18 @@ regola due ore prima dell’audizione.
 2 Durante l’audizione, egli può prendere appunti manoscritti su eventuali sue osser-
 
 vazioni. Questi ultimi possono essere mostrati al richiedente l’asilo solamente dopo
+19
+20
+
+8
+
+Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1653).
+Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1653).
+
+142.311
+
+O 1 sull’asilo
+
 la conclusione della procedura di prima istanza. La consegna ad eventuali rappresentanti legali o a terzi può avvenire solo dopo la conclusione della procedura di
 prima istanza e solo con l’approvazione del richiedente l’asilo.
 3 Se con il suo comportamento impedisce un’esecuzione regolare dell’audizione, il
@@ -543,9 +598,10 @@ Preparazione delle decisioni sull’asilo da parte dei Cantoni
 
 delle decisioni sull’asilo nonché lo scambio di informazioni tra l’Ufficio federale e i
 Cantoni.
-2 Se è interposto ricorso contro una decisione preparata da un Cantone e la Commis-
+2 Se è interposto ricorso contro una decisione preparata da un Cantone e il Tribunale
 
-sione di ricorso ordina uno scambio di corrispondenza, l’Ufficio federale può chiedere un parere al Cantone.
+amministrativo federale ordina uno scambio di corrispondenza, l’Ufficio federale
+può chiedere un parere al Cantone.21
 3 Tutte le persone, a cui il Cantone affida l’approntamento delle decisioni sull’asilo,
 
 sottostanno all’obbligo di diligenza e all’obbligo del segreto che vincolano il personale federale. Per le questioni tecniche, essi si attengono alle istruzioni dell’Ufficio
@@ -558,19 +614,25 @@ Parere dell’Alto Commissariato delle Nazioni Unite per i rifugiati
 Per l’esame delle domande d’asilo, l’Ufficio federale può raccogliere il parere
 dell’Alto Commissariato delle Nazioni Unite per i rifugiati. È fatto salvo l’articolo
 23 capoverso 3 della legge.
+Art. 2922
 
-8
+21
+
+22
+
+Nuovo testo giusta il n. II 4 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. I 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
+contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
+della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i
+superstiti, con effetto dal 1° gen. 2007 (RU 2006 4739).
+
+9
 
 142.311
 
-O 1 sull’asilo
-
-Art. 29
-
-Indizi di persecuzione
-(art. 32 cpv. 2 lett. a e f, 33 cpv. 3 lett. b, 34 cpv. 2, 35)15
-
-Nel quadro di un esame preliminare è chiarito se esistono indizi di persecuzione.
+Cittadinanza. Domicilio. Dimora
 
 Sezione 4: Statuto del richiedente durante la procedura d’asilo
 Art. 30
@@ -611,17 +673,7 @@ uno Stato terzo permette alla persona di ritornarvi in base a un’autorizzazion
 
 dente l’asilo, il rimpatrio avviene subito dopo il passaggio in giudicato dell’immediata esecutività dell’allontanamento preventivo. L’articolo 14 è applicabile per
 analogia.
-
-15
-
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1653).
-
-9
-
-142.311
 Art. 32
-
-Cittadinanza. Domicilio. Dimora
 
 Allontanamento
 (art. 44 cpv. 1)
@@ -635,69 +687,55 @@ b.
 
 è colpito da una decisione di estradizione; o
 
-c.16 è colpito da una decisione d’allontanamento secondo l’articolo 121 della
-Costituzione federale17.
-Art. 33
+c.23 è colpito da una decisione d’allontanamento secondo l’articolo 121 della
+Costituzione federale24.
 
-Caso di rigore personale grave
-(art. 44 cpv. 3–5)
-
-1 È dato caso di rigore personale grave che può giustificare un’ammissione provviso-
-
-ria, segnatamente quando, in base alla durata del soggiorno e di tutte le circostanze
-personali, esiste una relazione particolarmente stretta con la Svizzera, soprattutto se
-il richiedente l’asilo:
-a.
-
-si è creato un’esistenza economica duratura in Svizzera;
-
-b.
-
-deve mantenere uno o più figli che da oltre quattro anni seguono ininterrottamente una formazione in Svizzera e nel Paese verso cui è rinviato non è
-garantita un’adeguata formazione.18
-
-2 Inoltre, può essere dato rigore personale grave se il richiedente l’asilo dipende
-
-dall’assistenza, dalla cura e dal sostegno finanziario da parte di congiunti che abitano in Svizzera e questa assistenza non è possibile all’estero.19
-3 ...20
-4 La decisione di ammissione provvisoria presuppone inoltre che il comportamento
-
-precedente generale e gli atteggiamenti del richiedente l’asilo e dei suoi familiari
-consentono di concludere che essi desiderano e sono in grado di integrarsi nel sistema giuridico vigente in Svizzera. 21
-5 Non può appellarsi a un caso di rigore personale grave chi ha rallentato in modo
-
-determinante il trattamento della domanda d’asilo, sia per scarsa collaborazione
-nella procedura d’asilo, sia per aver provocato in maniera ingiustificata importanti
-indagini.
-6 L’esame inteso ad accertare se esiste un caso di rigore personale grave avviene
-
-esclusivamente durante la procedura ordinaria.
-7 Al Cantone che dà la sua approvazione secondo l’articolo 44 capoverso 5 della
-
-legge si chiede un rapporto sull’integrazione professionale in Svizzera del richiedente l’asilo, sulle circostanze familiari e sulla situazione scolastica dei figli. Il
-
-16
-17
-18
-19
-20
-21
+23
+24
 
 10
 
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1653).
 RS 101
-Nuovo testo giusta il n. I dell’O del 3 lug. 2001 (RU 2001 1750).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2001 (RU 2001 1750).
-Abrogato dal n. I dell’O del 3 lug. 2001 (RU 2001 1750).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2001 (RU 2001 1750).
 
 142.311
 
 O 1 sull’asilo
 
-Cantone deve inoltre esprimersi in merito al comportamento generale e alle azioni
-del richiedente l’asilo e dei suoi familiari.
+Art. 3325
+
+Caso di rigore personale grave
+(art. 14 cpv. 2 lett. c)
+
+1 Per accertare un caso di rigore personale grave giusta l’articolo 14 capoverso 2
+
+lettera c LAsi occorre considerare segnatamente:
+a.
+
+il grado d’integrazione sociale del richiedente;
+
+b.
+
+il rispetto dell’ordinamento giuridico svizzero;
+
+c.
+
+il momento e la durata della scolarizzazione dei figli;
+
+d.
+
+la durata della dimora in Svizzera;
+
+e.
+
+lo stato di salute;
+
+f.
+
+le possibilità di reintegrazione nello Stato d’origine.
+
+2 I richiedenti devono dichiarare le loro generalità.
+
 Art. 34
 
 Esecuzione
@@ -707,6 +745,7 @@ Esecuzione
 
 tanamento e lasciano passare il termine di partenza senza utilizzarlo, l’esecuzione
 dell’allontanamento può all’occorrenza essere eseguita a tappe.
+1bis Il capoverso 1 è applicabile per analogia alle unioni domestiche registrate.26
 2 L’autorità cantonale comunica all’Ufficio federale, entro quattordici giorni, l’ese-
 
 cuzione dell’allontanamento, la partenza controllata, la constatazione del passaggio
@@ -718,6 +757,24 @@ Iscrizione nel sistema di ricerca automatizzato RIPOL
 
 I Cantoni indirizzano le loro richieste di iscrizione nel sistema di ricerca della polizia
 direttamente all’Ufficio federale di polizia.
+
+25
+
+26
+
+Nuovo testo giusta il n. I 1 dell’O dell’8 nov. 2006 concernente la modifica di
+ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005
+della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la
+vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+Introdotto dal n. I 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore della
+migrazione in relazione alla L sull’unione domestica registrata, in vigore dal
+1° gen. 2007 (RU 2006 4869).
+
+11
+
+142.311
+
+Cittadinanza. Domicilio. Dimora
 
 Capitolo 3: Concessione dell’asilo e statuto dei rifugiati
 Sezione 1: Concessione dell’asilo
@@ -734,15 +791,14 @@ zioni che si applicano di norma agli stranieri.
 non ha soggiornato complessivamente per più di sei mesi all’estero. Con un’assenza
 più lunga il soggiorno è considerato ininterrotto solo se motivi cogenti giustificano
 l’assenza.
-Art. 37
+Art. 3727
 
 Inclusione nella qualità di rifugiato
 (art. 17 cpv. 2 e 51)
 
-L’inclusione nella qualità di rifugiato di un coniuge o di un genitore giusta l’articolo
-51 capoverso 1 della legge avviene soltanto se, in applicazione dell’articolo 5, è
-stato stabilito che la persona interessata non otterrebbe da sola la qualità di rifugiato
-giusta l’articolo 3 della legge.
+L’inclusione nella qualità di rifugiato di un coniuge, di un partner registrato o di un
+genitore giusta l’articolo 51 capoverso 1 della legge avviene soltanto se, in applicazione dell’articolo 5, è stato stabilito che la persona interessata non otterrebbe da
+sola la qualità di rifugiato giusta l’articolo 3 della legge.
 Art. 38
 
 Asilo accordato a famiglie
@@ -750,54 +806,20 @@ Asilo accordato a famiglie
 
 Gli altri parenti prossimi entrano in considerazione, segnatamente se sono invalidi o
 hanno bisogno, per altri motivi, dell’aiuto di una persona che vive in Svizzera.
-
-11
-
-142.311
-Art. 39
-
-Cittadinanza. Domicilio. Dimora
-
-Ricongiungimento familiare di rifugiati ammessi provvisoriamente
-(art. 51 cpv. 5)
-
-1 Dopo l’inoltro di una domanda d’asilo da parte di familiari di rifugiati ammessi
-
-provvisoriamente, l’Ufficio federale, fatto salvo il capoverso 2, autorizza la loro
-entrata in Svizzera, se i rifugiati ammessi provvisoriamente non possono recarsi in
-un Paese terzo entro tre anni dalla decisione dell’ammissione provvisoria. La
-domanda d’asilo deve essere presentata presso una rappresentanza svizzera
-all’estero. Il Dipartimento disciplina i particolari in relazione all’applicazione
-dell’articolo 10.
-2 L’Ufficio federale, in base al parere dell’autorità cantonale, può negare l’entrata in
-
-Svizzera della famiglia del rifugiato ammesso provvisoriamente in Svizzera, in particolare se:
-a.
-
-quest’ultimo omette manifestamente di migliorare la propria situazione,
-segnatamente se non accetta un lavoro adeguato assegnatogli;
-
-b.
-
-senza consultare l’ufficio competente scioglie un rapporto di lavoro oppure è
-colpevole di detto scioglimento e pertanto del peggioramento della sua situazione;
-
-c.
-
-il suo comportamento generale e le sue azioni lasciano presumere che non
-desideri o non sia in grado di integrarsi nel sistema vigente in Svizzera.
-
-3 I membri della famiglia sono riconosciuti come rifugiati dopo un’eventuale entrata
-in Svizzera. L’Ufficio federale ordina l’ammissione provvisoria se i membri della
-famiglia non adempiono autonomamente le condizioni per ottenere la qualità di
-rifugiato giusta l’articolo 3 della legge.
-
+Art. 3928
 Art. 40
 
 Ammissione in un Paese terzo
 (art. 52 cpv. 1 lett. a)
 
 L’espressione «per qualche tempo» significa di norma 20 giorni. Questo periodo:
+
+27
+
+28
+
+12
+
 a.
 
 si riduce, se il richiedente l’asilo ha chiesto protezione dalla persecuzione in
@@ -807,6 +829,18 @@ ragionevolmente pretendere dallo stesso che la chiedesse;
 b.
 
 si prolunga, se il richiedente l’asilo rende verosimile di aver dovuto soggiornare più a lungo in un Paese terzo in ragione di circostanze particolari.
+
+Nuovo testo giusta il n. I 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore
+della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal
+1° gen. 2007 (RU 2006 4869).
+Abrogato dal n. I 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
+contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
+della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i
+superstiti, con effetto dal 1° gen. 2007 (RU 2006 4739).
+
+142.311
+
+O 1 sull’asilo
 
 Sezione 2: Statuto dei rifugiati
 Art. 41
@@ -818,15 +852,9 @@ Disciplinamento delle condizioni di residenza
 
 Cantone al quale la persona è stata assegnata come richiedente l’asilo dopo l’entrata
 in Svizzera. Se, durante la procedura d’asilo, l’Ufficio federale ha assegnato la persona a un altro Cantone giusta l’articolo 22 capoverso 2, la competenza spetta a questo Cantone.
-12
-
-142.311
-
-O 1 sull’asilo
-
 2 Un permesso di domicilio è negato solamente se ciò sembra giustificato in ragione
 dell’insieme delle circostanze. L’articolo 16 capoversi 2 e 3 dell’ordinanza
-d’esecuzione del 1° marzo 194922 della legge federale concernente la dimora e il
+d’esecuzione del 1° marzo 194929 della legge federale concernente la dimora e il
 domicilio degli stranieri è applicabile per analogia.
 
 Art. 42
@@ -835,7 +863,7 @@ Ammissione agli esami federali per le professioni mediche
 
 (art. 62)
 
-L’ammissione dei rifugiati agli esami federali per le professioni mediche è disciplinata dall’ordinanza generale del 19 novembre 198023 sugli esami federali per le professioni mediche e dall’ordinanza del 21 febbraio 197924 riguardante l’ammissione
+L’ammissione dei rifugiati agli esami federali per le professioni mediche è disciplinata dall’ordinanza generale del 19 novembre 198030 sugli esami federali per le professioni mediche e dall’ordinanza del 21 febbraio 197931 riguardante l’ammissione
 di rifugiati agli esami federali per le arti sanitarie.
 
 Sezione 3: Fine dell’asilo
@@ -848,20 +876,9 @@ dell’esecuzione dell’espulsione amministrativa o giudiziaria, l’autorità
 cantonale può sentire il parere dell’Ufficio federale circa eventuali impedimenti
 all’esecuzione.
 
-Capitolo 4:
-Protezione provvisoria a persone bisognose di protezione
-Sezione 1: Procedura
-Art. 44
-(art. 72)
-
-Le persone entrate in Svizzera a cui è stata garantita la protezione provvisoria
-secondo l’articolo 68 capoverso 1 o l’articolo 69 capoverso 2 della legge sono assegnate ai Cantoni in base alla chiave di riparto stabilita nell’articolo 21 capoverso 1.
-La ripartizione avviene separatamente da quella dei richiedenti l’asilo. La ripartizione e un’eventuale domanda di cambiamento di Cantone sono disciplinate per
-analogia dall’articolo 22.
-
-22
-23
-24
+29
+30
+31
 
 RS 142.201
 RS 811.112.1
@@ -872,6 +889,17 @@ RS 811.112.16
 142.311
 
 Cittadinanza. Domicilio. Dimora
+
+Capitolo 4:
+Protezione provvisoria a persone bisognose di protezione
+Sezione 1: Procedura
+Art. 44
+(art. 72)
+
+Le persone entrate in Svizzera a cui è stata garantita la protezione provvisoria
+secondo l’articolo 68 capoverso 1 o l’articolo 69 capoverso 2 della legge sono assegnate ai Cantoni in base alla chiave di riparto stabilita nell’articolo 21 capoverso 1.
+La ripartizione avviene separatamente da quella dei richiedenti l’asilo. La ripartizione e un’eventuale domanda di cambiamento di Cantone sono disciplinate per
+analogia dall’articolo 22.
 
 Sezione 2: Statuto
 Art. 45
@@ -894,7 +922,7 @@ Permesso di dimora
 
 1 Le persone bisognose di protezione con un permesso di dimora secondo l’articolo 5
 
-della legge federale del 26 marzo 193125 concernente la dimora e il domicilio degli
+della legge federale del 26 marzo 193132 concernente la dimora e il domicilio degli
 stranieri ricevono un permesso B della durata massima di un anno. Il Cantone di
 dimora lo proroga, fatto salvo il capoverso 2, di norma di un anno al massimo di
 volta in volta.
@@ -904,6 +932,16 @@ momento stabilito dal Consiglio federale per l’abrogazione della protezione pr
 3 L’ulteriore dimora dello straniero sino all’esecuzione dell’allontanamento è retta
 
 per analogia dagli articoli 42 e 43 della legge.
+
+32
+
+14
+
+RS 142.20
+
+142.311
+
+O 1 sull’asilo
 
 Sezione 3: Fine della protezione provvisoria
 Art. 47
@@ -919,17 +957,6 @@ della protezione provvisoria
 (art. 35 e 76 cpv. 2)
 
 La garanzia del diritto di essere sentito è esercitata di regola in forma scritta.
-
-25
-
-14
-
-RS 142.20
-
-142.311
-
-O 1 sull’asilo
-
 Art. 49
 
 Stralcio della procedura pendente per il riconoscimento
@@ -955,7 +982,9 @@ Art. 52
 Rinuncia all’audizione in caso di revoca della protezione provvisoria
 (art. 78 cpv. 4)
 
-Se lo straniero è già stato sentito prima della concessione della protezione provvisoria secondo gli articoli 29 e 30 della legge, gli viene concesso, invece di un’altra audizione, il diritto di essere sentito. Tale diritto è esercitato di regola in forma scritta.
+Se lo straniero è già stato sentito prima della concessione della protezione provvisoria secondo gli articoli 29 e 30 della legge, gli viene concesso, invece di un’altra
+audizione, il diritto di essere sentito. Tale diritto è esercitato di regola in forma
+scritta.
 
 Capitolo 5: Commissione consultiva
 Art. 53
@@ -964,9 +993,15 @@ Art. 53
 
 pratica d’asilo che il Dipartimento le sottopone. Ove lo decida la maggioranza dei
 membri presenti, può trattare anche altre questioni inerenti a tali settori.
+15
+
+142.311
+
+Cittadinanza. Domicilio. Dimora
+
 2 La commissione si compone del presidente e di 19 membri al massimo. La scelta e
 
-la composizione dei membri sono determinate giusta gli articoli 8 a 10 dell’ordinanza del 3 giugno 199626 sulle commissioni.
+la composizione dei membri sono determinate giusta gli articoli 8 a 10 dell’ordinanza del 3 giugno 199633 sulle commissioni.
 3 Il direttore dell’Ufficio federale presiede la commissione; il segretariato è curato
 
 dall’Ufficio federale.
@@ -977,17 +1012,6 @@ anche su richiesta di almeno otto membri.
 
 relative raccomandazioni. Il Dipartimento decide in merito alla pubblicazione dei
 rapporti e delle raccomandazioni.
-
-26
-
-RS 172.31
-
-15
-
-142.311
-
-Cittadinanza. Domicilio. Dimora
-
 6 I membri sono tenuti a mantenere il segreto sui fatti di cui vengono a conoscenza
 
 nel corso della loro attività per la commissione.
@@ -1000,7 +1024,7 @@ Art. 54
 
 Abrogazione del diritto previgente
 
-È abrogata l’ordinanza 1 del 22 maggio 199127 sull’asilo.
+È abrogata l’ordinanza 1 del 22 maggio 199134 sull’asilo.
 Art. 55
 
 Disposizione transitoria
@@ -1014,15 +1038,17 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore, eccettuato l’articolo 21, il 1° ottobre 1999.
 2 L’articolo 21 entra in vigore il 1° gennaio 2000.
 
-Disposizione finale della modifica del 13 dicembre 199928
+Disposizione finale della modifica del 13 dicembre 199935
 Nel 2000 il 5,4 per cento e l’8,6 per cento dei richiedenti l’asilo registrati nei centri
 di registrazione o negli aeroporti svizzeri sono assegnati rispettivamente al Cantone
 di Ginevra e al Cantone di Vaud.
 
-27
-28
+33
+34
+35
 
 16
 
+RS 172.31
 [RU 1991 1138, 1992 1618, 1995 5043, 1997 2775]
 RU 2000 64
