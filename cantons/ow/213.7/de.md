@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.7"
 title: "Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/66226/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/66229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12852"
 format: "pdf"
 ---
@@ -12,89 +12,73 @@ format: "pdf"
 213.7
 Gesetz
 über die amtliche Schätzung der Grundstücke und
-das Grundpfandrecht (Schätzungs- und
-Grundpfandgesetz)
-vom 8. Juni 19861
-
-Das Volk des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 5, 6, 828, 843 und 848 sowie Schlusstitel Artikel 52 des
-Schweizerischen Zivilgesetzbuches vom 10. Dezember 19072,
-als Gesetz:
-
-I. Amtliche Schätzung
-1. Allgemeines
+das Grundpfandrecht
+(Schätzungs- und Grundpfandgesetz)
+vom 26. Oktober 2006 (Stand 1. Januar 2007)
+Der Kantonsrat des Kantons Obwalden,
+in Ausführung von Artikel 5, 6, 828, 843 und 848 sowie Schlusstitel
+Artikel 52 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
+19071),
+gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 19682),
+beschliesst:
+1. Amtliche Schätzung
+1.1. Allgemeines
 Art. 1
+1
 
-Wahl
+Der Regierungsrat übt die Aufsicht über die amtlichen Schätzungen aus.
 
-Der Regierungsrat wählt auf die verfassungsmässige Amtsdauer von vier
-Jahren eine Schätzungskommission, bestehend aus dem Präsidenten, dem
-Vizepräsidenten und einem Mitglied je Einwohnergemeinde.
 Art. 2
-
-Zusammensetzung
-
 1
 
-Die Schätzungskommission amtet in Dreierbesetzung unter der Leitung
-des Präsidenten oder des Vizepräsidenten. Der Gemeindevertreter soll in
-der Regel anwesend sein.
+Regierungsrat
 
-2
+Finanzdepartement
 
-Für den Ausstand und die Ablehnung gelten die Vorschriften des Gesetzes
-über die Gerichtsorganisation3.
+Das Finanzdepartement leitet die amtlichen Schätzungen.
+
 Art. 3
-
-Aufgaben
-
 1
 
-Die Schätzungskommission schätzt den Wert von Grundstücken und
-Anlagen:
-a. für die Errichtung von Grundpfandrechten,
-b. für die Bestimmung des Perimeterkapitals von Flur- und Wuhrgenossenschaften,
-c. für die Ermittlung des Steuerwertes4,
-d. für die Feststellung des Anrechnungswertes in einer Erbteilung,
-e. für Ertragsausfallentschädigungen.
+Kantonale Steuerverwaltung
+a. Allgemeine Aufgaben
 
+Die kantonale Steuerverwaltung ist unmittelbares Organ
+Finanzdepartements in der Leitung der amtlichen Schätzungen.
 2
 
-Für die Beurteilung des zulässigen landwirtschaftlichen Pachtzinses ist die
-Bodenrechtskommission
-zuständig.
-Amtliche
-Schätzungen
-von
-Grundstücken und Anlagen, für die keine eigene Kommission vorgesehen
-ist, obliegen der Schätzungskommission.
+des
 
-3
-
-Die Schätzungskommission legt im Verfahren zur Durchführung von
-Bodenverbesserungen den vorläufigen Perimeterkreis fest.
-
-4
-
-Der Eigentümer kann eine nichtamtliche Schätzung seines Grundstückes
-durch die Schätzungskommission verlangen.
-
-Schätzungs- und Grundpfandgesetz
-
-Art. 4
+Ihr obliegt der Vollzug der amtlichen Schätzungen, soweit durch
+kantonales Recht keine andere Behörde oder Amtsstelle bezeichnet ist.
 1
+2
+
+SR 210
+GDB 101.0
+
+OGS 2006, 69
 
 213.7
+Art. 4
 
-Sekretariat für Güterschätzungen
+b. Aufgaben im Einzelnen
 
-Der Regierungsrat bestimmt ein Sekretariat für Güterschätzungen.
+1
 
-2
-
-Das Sekretariat für Güterschätzungen steht als Ausführungsorgan der
-Schätzungskommission zur Verfügung.
+Die kantonale Steuerverwaltung schätzt den Wert von Grundstücken
+und Anlagen:
+a.
+für die Errichtung von Grundpfandrechten;
+b.
+für die Bestimmung des Perimeterkapitals von Flur- und
+Wuhrgenossenschaften;
+c.
+für die Ermittlung des Steuerwertes 3) ;
+d.
+für die Feststellung des Anrechnungswertes in einer Erbteilung;
+e.
+im Auftragsverhältnis für Dritte.
 Art. 5
 
 Auskunftspflicht und Amtsgeheimnis
@@ -102,10 +86,9 @@ Auskunftspflicht und Amtsgeheimnis
 1
 
 Die Parteien sowie Dritte, die ein berechtigtes Interesse nachzuweisen
-vermögen, können beim Sekretariat für Güterschätzungen die
+vermögen, können bei der kantonalen Steuerverwaltung die
 Schätzungsakten einsehen oder eine Kopie des Schätzungsprotokolls
 verlangen.
-
 2
 
 Die mit der Schätzung beauftragten Personen haben über die bei ihrer
@@ -117,18 +100,14 @@ Amtshilfe
 
 1
 
-Die Amtsstellen des Kantons und der Gemeinden haben dem Sekretariat
-für Güterschätzungen auf Verlangen die für die Schätzungen
-zweckdienlichen Unterlagen zur Verfügung zu stellen.
-
+Die Amtsstellen des Kantons und der Gemeinden haben der kantonalen
+Steuerverwaltung auf Verlangen die für die Schätzungen zweckdienlichen
+Unterlagen zur Verfügung zu stellen.
 2
 
-Insbesondere melden die örtlichen Baubewilligungsbehörden
-Abschluss von Um-, Neu- und Erweiterungsbauten.
-
-den
-
-2. Schätzungsgrundlagen
+Insbesondere melden die Baubewilligungsbehörden den Abschluss von
+Um-, Neu- und Erweiterungsbauten.
+1.2. Schätzungsgrundlagen
 Art. 7
 
 Massgebliche Werte
@@ -136,21 +115,26 @@ Massgebliche Werte
 1
 
 Für die Schätzung sind insbesondere der Zustand, die Lage, die Grösse
-und der Ertrag des Schätzungsobjektes im Zeitpunkt der Schätzung
-massgebend (vgl. Anhang zum eidgenössischen Schätzungsreglement5).
+und der Ertrag des Schätzungsobjekts im Zeitpunkt der Schätzung
+massgebend.
+2
+
+Wo der Flächen- oder Rauminhalt eines Objekts oder der Ertrag nicht
+genau bestimmt werden kann, ist er zu schätzen.
+3
 
 2
 
-Wo der Flächen- oder Rauminhalt eines Objektes oder der Ertrag nicht
-genau bestimmt werden kann, ist er zu schätzen.
+Art. 45 ff. StG (GDB 641.4)
 
+213.7
 3
 
-Die Schätzungskommission kann im Einverständnis mit dem zuständigen
-Departement Fachgutachten einholen.
+Die kantonale Steuerverwaltung kann im Einverständnis mit dem
+Finanzdepartement Fachgutachten einholen.
 Art. 8
 
-Einteilung der Grundstücke
+Einteilung der Schätzungsobjekte
 
 1
 
@@ -164,222 +148,226 @@ in
 2
 
 Alprechte, Holzrechte, nutzbar gemachte Wasserkräfte und ähnliche
-Nutzungsrechte sind je nach ihrem Inhalt und Zweck als landwirtschaftliche
-oder nichtlandwirtschaftliche zu behandeln.
+Nutzungsrechte sind je nach ihrem Inhalt und Zweck als
+landwirtschaftliche oder nichtlandwirtschaftliche zu behandeln.
 Art. 9
 
 Zusammenfassung von Grundstücken
 
-Gehören dem gleichen Eigentümer mehrere Grundstücke, die
-betriebswirtschaftlich eine Einheit bilden oder sonst in einer engeren
-rechtlichen Verbindung stehen, so können sie als Gesamtheit geschätzt
-werden.
-Art. 10
 1
+
+Gehören dem gleichen Eigentümer oder der gleichen Eigentümerin
+mehrere Grundstücke, die betriebswirtschaftlich eine Einheit bilden oder
+sonst in einer engeren rechtlichen Verbindung stehen, so können sie als
+Gesamtheit geschätzt werden.
+Art. 10
 
 Aufteilung von Gebäuden
 
+1
+
 Für die Ermittlung der Gebäudewerte ist jedes baulich als besondere
 Einheit erkennbare Haupt- und Nebengebäude für sich zu schätzen.
-
-Schätzungs- und Grundpfandgesetz
-
 2
 
-213.7
-
-Gebäude, die im Miteigentum stehen, sind als Ganzes zu schätzen.
-
+Gebäude, die in unselbstständigem Miteigentum stehen, sind als
+Ganzes zu schätzen. Selbstständige Miteigentumsanteile sind gesondert
+zu schätzen.
 3
 
-Stockwerkeigentumseinheiten sind für jeden Eigentümer gesondert zu
-schätzen.
-3. Rechtsmittel
+Stockwerkeigentumseinheiten sind gesondert zu schätzen.
+
+1.3. Rechtsmittel
 Art. 11
 
 Einsprache
 
 1
 
-Gegen die Schätzung kann innert 20 Tagen nach der Zustellung oder
-während der Auflage des Protokolls beim Sekretariat für Güterschätzungen
+Gegen die Schätzung kann innert 30 Tagen nach der Zustellung oder
+während der Auflage des Protokolls bei der kantonalen Steuerverwaltung
 schriftlich Einsprache erhoben werden. Die Einsprache muss eine
 Begründung und einen Antrag enthalten.
-
 2
 
-Einspracheberechtigt sind der Grundeigentümer, der Nutzniesser, die Flurund Wuhrgenossenschaft sowie die weiteren Auftraggeber.
+Einspracheberechtigt sind der Grundeigentümer oder die Grundeigentümerin, der Nutzniesser oder die Nutzniesserin sowie die weiteren
+Auftraggebenden.
+
+3
+
+213.7
 Art. 12
 
 Einigungsverfahren
 
 1
 
-Die Einsprache gegen die Schätzung wird von der Dreierkommission
-behandelt, welche die Schätzung durchgeführt hat.
-
+Die kantonale Steuerverwaltung kann im Einspracheverfahren eine
+Einigungsverhandlung durchführen.
 2
 
-Kommt mit dem Einsprecher eine Einigung zustande, so ist das Ergebnis
-schriftlich festzuhalten und vom Einsprecher zu unterzeichnen.
+Kommt mit der einsprechenden Person eine Einigung zustande, so ist
+das Ergebnis schriftlich festzuhalten und von ihr zu unterzeichnen.
 3
 
 Eine Änderung der Schätzung im Einigungsverfahren ist den übrigen
 betroffenen Einspracheberechtigten schriftlich mitzuteilen und wird
 verbindlich, wenn diese gegen die Änderung nicht innert einer Frist von
-20 Tagen wiederum Einsprache erheben.
+30 Tagen wiederum Einsprache erheben.
 Art. 13
 
 Entscheid
 
-Kommt keine Einigung zustande, so ist durch die Schätzungskommission
-ein Einspracheentscheid zu treffen. Dieser ist dem Einsprecher und
-allfälligen weiteren Betroffenen schriftlich mit Begründung und
-Rechtsmittelbelehrung zuzustellen.
+1
+
+Kommt keine Einigung zustande, so ist durch die kantonale
+Steuerverwaltung ein Einspracheentscheid zu treffen. Dieser ist der
+einsprechenden Person und allfälligen weiteren Betroffenen schriftlich mit
+Begründung und Rechtsmittelbelehrung zuzustellen.
 Art. 14
 
 Beschwerde
 
-Gegen einen Einspracheentscheid kann jeder Einspracheberechtigte innert
-20 Tagen seit Eröffnung schriftlich und begründet beim Regierungsrat
-Beschwerde erheben.
-4. Kosten
+1
+
+Gegen einen Einspracheentscheid kann jede einspracheberechtigte
+Person innert 30 Tagen seit Eröffnung schriftlich und begründet beim
+Finanzdepartement Beschwerde erheben.
+1.4. Kosten
 Art. 15
 
 Kostentragung
 
 1
 
-Die Kosten von Grundpfandschätzungen sind vom Grundeigentümer zu
-tragen. Der Kantonsrat regelt den Gebührenbezug durch Verordnung6.
-
+Die Kosten von Grundpfandschätzungen sind vom Grundeigentümer
+oder von der Grundeigentümerin zu tragen. Der Kantonsrat regelt den
+Gebührenbezug durch Verordnung4).
 2
 
-Die Kosten von Perimeterschätzungen werden der zuständigen
+Die Kosten von Schätzungen für Perimeter werden der zuständigen
 Genossenschaft oder, wenn eine solche nicht besteht, dem Werkerbauer
-überbunden.
-
+oder der Werkerbauerin überbunden.
 3
 
 Die Kosten der von Amtes wegen vorgenommenen Steuerschätzungen
-werden vom Kanton getragen.7
-
+werden vom Kanton getragen.
 4
 
 Bei Schätzungen anderer Art, bei denen kein besonderer Verteiler
-vorgesehen ist, haftet der Auftraggeber für die Kosten.
+vorgesehen ist, haftet die auftraggebende Person für die Kosten.
+4
 
-5
+4
 
-Die Gebühren für das Rechtsmittelverfahren
-Gebührenordnung für die Staatsverwaltung8 erhoben.
-
-werden
-
-nach
-
-der
-
-Schätzungs- und Grundpfandgesetz
+Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren (GDB
+213.61)
 
 213.7
+5
 
-II. Grundpfandrecht
+Die Gebühren für das Rechtsmittelverfahren werden nach der
+Verwaltungsverfahrensverordnung5) erhoben.
+2. Grundpfandrecht
 Art. 16
 
 Schätzung
 
-Für die Errichtung von Gülten und Schuldbriefen ist der Bestand einer
-amtlichen Schätzung erforderlich (Art. 843 und 848 ZGB9).
+1
+
+Für die Errichtung von Schuldbriefen ist bei nichtlandwirtschaftlichen
+Grundstücken keine amtliche Schätzung erforderlich.
+2
+
+Für landwirtschaftliche Grundstücke gelten die Vorschriften gemäss dem
+Bundesgesetz über das bäuerliche Bodenrecht 6).
 Art. 17
 
 Belastungsgrenze
 
 1
 
-Die Belastungsgrenze für die Errichtung von Gülten richtet sich nach den
-Vorschriften von Art. 848 ZGB10.
-
+Die Belastungsgrenze für die Errichtung von Gülten richtet sich nach
+den Vorschriften von Art. 848 ZGB7).
 2
 
-Für die Grundpfandbelastung landwirtschaftlicher Grundstücke gelten die
-bundesrechtlichen Vorschriften über die Entschuldung landwirtschaftlicher
-Heimwesen11.
-
-3
-
-Nichtlandwirtschaftliche Grundstücke können bis zu 80 Prozent des
-Grundpfandschätzungswertes mit Schuldbriefen belastet werden. Für die
-Errichtung von Grundpfandverschreibungen gilt keine Belastungsgrenze.
+Für die Grundpfandbelastung landwirtschaftlicher Grundstücke gelten
+die Vorschriften gemäss dem Bundesgesetz über das bäuerliche
+Bodenrecht8).
 Art. 18
 
 Zinsfuss
 
-Bei der Bestellung von Kapitalhypotheken
+1
+
+Bei der Bestellung von Kapitalhypotheken ist der ins Grundbuch
 einzutragende Höchstzinsfuss anzugeben.
 Art. 19
-
-ist
-
-der
-
-ins
-
-Grundbuch
 
 Einseitige Ablösung
 
 1
 
-Die einseitige Ablösung von Grundpfandrechten durch den Erwerber ist
-gestattet (Art. 828 ZGB12).
-
+Die einseitige Ablösung von Grundpfandrechten durch den Erwerber
+oder die Erwerberin ist gestattet (Art. 828 ZGB9)).
 2
 
 Der Betrag der Ablösungssumme wird durch amtliche Schätzung
-festgesetzt (Art. 830 ZGB13).
+festgesetzt (Art. 830 ZGB10)).
+
+5
+6
+7
+8
+9
+10
+
+Art. 23a ff. VwVV (GDB 133.21)
+SR 211.412.11
+SR 210
+SR 211.412.11
+SR 210
+SR 210
+5
+
+213.7
 Art. 20
 
 Gesetzliche Pfandrechte
 
 1
 
-Ein gesetzliches Grundpfandrecht gemäss Art. 836 ZGB14, das den
-eingetragenen privatrechtlichen Pfandrechten vorgeht, besteht ohne Eintrag
-im Grundbuch:
-a. für die auf Grundstücke verlegten öffentlich-rechtlichen Beiträge an
-Bodenverbesserungsmassnahmen, Gewässerverbauungen, Strassen,
-Wasserversorgungs- und Abwasseranlagen und dergleichen auf die
-Dauer von 20 Jahren;
-b. für die aus der Handänderung anfallenden Steuern (Art. 223 StG15).
-
-2
-
-Die Gültigkeitsdauer beginnt
-veranlagten Forderung.
+Ein gesetzliches Grundpfandrecht gemäss Art. 836 ZGB11), das den
+eingetragenen privatrechtlichen Pfandrechten vorgeht, besteht ohne
+Eintrag im Grundbuch:
+a.
+für die auf Grundstücke verlegten öffentlich-rechtlichen Beiträge an
+Bodenverbesserungsmassnahmen,
+Gewässerverbauungen,
+Strassen, Wasserversorgungs- und Abwasseranlagen und
+dergleichen auf die Dauer von 20 Jahren;
+b.
+für alle aus steuerbegründenden Veräusserungen von Grundstücken
+entstehenden Steuerforderungen (Art. 262 StG 12)).
 Art. 21
-
-mit
-
-der Fälligkeit
-
-einer
-
-rechtskräftig
 
 Versicherungspflicht
 
 1
 
-Der Eigentümer eines Gebäudes ist verpflichtet, dieses bei einer in der
-Schweiz konzessionierten Versicherungsgesellschaft mindestens zum
-Zeitwert gegen Feuer- und Elementarschaden zu versichern.
-
+Der Eigentümer oder die Eigentümerin eines Gebäudes ist verpflichtet,
+dieses
+bei
+einer
+in
+der
+Schweiz
+konzessionierten
+Versicherungsgesellschaft mindestens zum Zeitwert gegen Feuer- und
+Elementarschaden zu versichern.
 2
 
-Die
-Schätzungskommission
-kann
+Die kantonale Steuerverwaltung kann
 Versicherungspolicen Einsicht nehmen.
 
 bei
@@ -390,163 +378,111 @@ in
 
 die
 
-3
-
-Soll eine Versicherung ersatzlos aufgehoben oder stark vermindert werden,
-so sind die Versicherungsgesellschaften verpflichtet, dies dem Sekretariat
-für Güterschätzungen unverzüglich zu melden.
-
-4
-
-Bei ungenügender Versicherung kann die Schätzungskommission den
-Eigentümer auf seine Versicherungspflicht aufmerksam machen.
-
-Schätzungs- und Grundpfandgesetz
-
-213.7
-
-III. Schlussbestimmungen
+3. Übergangs- und Schlussbestimmungen
 Art. 22
 
-Vollzugsvorschriften
-
-Der Kantonsrat erlässt die erforderlichen Vollzugsvorschriften durch
-Verordnung.
-Art. 23
-
-Änderung bisherigen Rechts
+Vollzug
 
 1
 
-Das Gesetz betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches vom 30. April 191116 wird wie folgt geändert:
-a. Art. 6 Abs. 1 erster Satz wird wie folgt geändert:
-«Die Entscheidungen des Einwohnergemeinderates können innert
-20 Tagen seit Zustellung an den Regierungsrat weitergezogen werden.»
-b. Art. 18 wird wie folgt geändert:
-«Gesuche um Verschollenheitserklärungen (36) sowie um Feststellung
-des Lebens oder des Todes einer Person sind unter Beilage allfälliger
-Akten an die Obergerichtskommission zu richten.»
-c. Art. 60 wird wie folgt geändert:
-«Die Entscheidungen der Vormundschaftsbehörde sind den Beteiligten
-jeweilen schriftlich zuzustellen und es kann dagegen innert zehn (420)
-Tagen der Rekurs an den Regierungsrat ergriffen werden.»
-d. Art. 67 wird wie folgt geändert:
-«Der Vormund hat Anspruch auf eine Entschädigung aus dem Vermögen
-des Bevormundeten, welche der aufgewendeten Mühewaltung und dem
-Vermögen des Bevormundeten entspricht.»
-e. Art. 89 erster Satz wird wie folgt geändert:
-«Das Gesuch um Errichtung eines öffentlichen Inventars (580) ist an die
-Obergerichtskommission zu richten.»
-f. Art. 112 wird wie folgt geändert:
-«Das Inventar, welches vom Nutzniesser oder Eigentümer verlangt wird
-(763), wird vom Notar aufgenommen, welcher auch die Urkunde hierüber
-ausstellt.»
-g. Art. 115 wird wie folgt geändert:
-«1 Die beteiligten Grundeigentümer wählen nach der Festsetzung des
-vorläufigen Perimeterkreises durch die Schätzungskommission eine
-Flurkommission, welche die Statuten, den Plan und den
-Kostenvoranschlag aufstellt.
-2
-Der Regierungsrat kann diese Aufgabe auf Ersuchen der beteiligten
-Grundeigentümer gegen entsprechende Entschädigung der kantonalen
-Verwaltung übertragen.»
-h. Art. 120 wird wie folgt geändert:
-«Festlegung der Beitragshöhe
-Die Festlegung der Grundlagen für die Berechnung der Beiträge, welche
-die Eigentümer der Grundstücke an das Unternehmen zu leisten haben,
-sowie die Feststellung des ihnen aus dem Unternehmen erwachsenden
-Nutzens obliegen der Schätzungskommission. Die Bestimmungen des
-Schätzungs- und Grundpfandgesetzes sind sinngemäss anwendbar.»
-2
+Der Kantonsrat erlässt die zum Vollzug notwendigen Vorschriften durch
+Verordnung.
+Art. 23
+1
 
-Art. 54 des Gesetzes über Wasserbaupolizei, Wasserrechte
-Gewässerkorrektionen vom 3. April 187717 wird wie folgt geändert:
+Übergangsrecht
 
-und
+Die Aufhebung der Belastungsgrenze für nichtlandwirtschaftliche
+Schuldbriefe gilt für jene, die nach dem Inkrafttreten dieses Gesetzes dem
+Grundbuch angemeldet werden.
 
-«Das Verfahren zur Gründung einer Wuhrgenossenschaft richtet sich
-sinngemäss nach Art. 114 ff. des Gesetzes betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches vom 30. April 191118.»
-3
+11
+12
 
-Art. 13 Abs. 1 des Gesetzes betreffend Zwangsenteignung vom 9. April
-187719 wird wie folgt geändert:
+6
 
-Schätzungs- und Grundpfandgesetz
+SR 210
+GDB 641.4
 
 213.7
-
-«Der Regierungsrat wählt für die Festsetzung der Entschädigungssumme im
-Enteignungsfall in erster Instanz auf eine Amtsdauer von vier Jahren eine
-Schätzungskommission von drei Mitgliedern und zwei Ersatzmitgliedern. Der
-Regierungsrat gibt der Kommission ein Sekretariat bei.»
 Art. 24
+
+Änderung bisherigen Rechts13)
+
+Art. 25
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden die ihm widersprechenden
-Bestimmungen aufgehoben, insbesondere:
-a. Abschnitt V. Grundpfandrecht (Art. 141 bis 161) und Art. 178 des
-Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 191120;
-b. Art. 43 der Verordnung zum kantonalen Einführungsgesetz des
-Schweizerischen Zivilgesetzbuches vom 16. Dezember 191121.
-Art. 25
+1
+
+Das Schätzungs- und Grundpfandgesetz vom 8. Juni 198614) wird
+aufgehoben.
+Art. 26
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt nach der Genehmigung dieses Gesetzes durch
-den Bundesrat22, wann es in Kraft tritt.23
-
 1
 
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 15) Es
+unterliegt dem fakultativen Referendum.
+
 13
+
 14
 15
-16
-17
-18
-19
-20
-21
-22
-23
 
-LB XIX, 318; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
-und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48)
-SR 210
-LB XIII, 61
-Art. 56 StG, LB XVII, 80
-SR 211.412.123
-Verordnung über die Beurkundungs-, Grundbuch- und Schatzungsgebühren, LB XVII,
-232
-Geändert durch Art. 6 des Gesetzes über die Aufgabenteilung zwischen Kanton und
-Gemeinden (Finanzpaket) vom 20. September 2001
-LB XVII, 7
-SR 210
-SR 210
-SR 211.412.12
-SR 210
-SR 210
-SR 210
-LB XVII, 80
-LB V, 17
-LB II, 259
-LB V, 17
-LB III, 84
-LB V, 17
-LB V, 85
-Vom Bundesrat genehmigt am 3. Juni 1986
-Vom Regierungsrat auf 1. Januar 1989 in Kraft gesetzt
+Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen
+nachgeführt und können unter OGS 2006, 69 konsultiert werden
+OGS 1986, 117; OGS 2001, 83
+Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt (OGS 2006, 79)
+7
+
+213.7
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+26.10.2006
+
+01.01.2007
+
+Erlass
+
+Erstfassung
+
+OGS 2006, 69
+
+8
+
+213.7
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+26.10.2006
+
+01.01.2007
+
+Erstfassung
+
+OGS 2006, 69
+
+9
