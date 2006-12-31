@@ -4,8 +4,8 @@ sr: "812.215.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/444"
 title: "Ordonnance du 28 septembre 2001 sur le personnel de l'Institut suisse des produits thérapeutiques"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20020101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des produits thérapeutiques
 
 812.215.4
 
-du 28 septembre 2001 (Etat le 11 décembre 2001)
+du 28 septembre 2001 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 2, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -50,9 +50,11 @@ fidélisation de collaborateurs compétents. Il emploie le personnel de façon a
 notamment en ce qui concerne la formation et le perfectionnement des collaborateurs. Elle assure la relève du personnel et des cadres, en y associant ses propres
 collaborateurs.
 3 La direction promeut l’égalité de droit et de fait entre femmes et hommes au sein
+
 de l’institut. Elle encourage le plurilinguisme de ses collaborateurs et veille à une
 représentation équitable des communautés linguistiques au sein de l’institut.
 4 L’institut édicte les directives nécessaires à la mise en oeuvre de sa politique du
+
 personnel et rend périodiquement compte des objectifs atteints devant le conseil de
 l’institut et le Département fédéral de l’intérieur.
 
@@ -63,7 +65,6 @@ RS 812.21
 1
 
 812.215.4
-
 Art. 3
 
 Substances thérapeutiques
@@ -80,6 +81,7 @@ Commission du personnel
 1 Le personnel élit une commission du personnel.
 2 L’institut édicte un règlement sur l’organisation de la commission.
 3 La commission encourage la collaboration entre la direction et le personnel et
+
 renforce les droits de participation des employés.
 4 Elle est consultée sur les questions ayant trait au personnel, à la formation et à la
 
@@ -97,7 +99,6 @@ qu’avant l’édiction ou la modification d’autres règlements concernant di
 personnel de l’institut. L’institut engage des négociations avec les associations du
 personnel si celles-ci en font la demande.
 3 Elles sont habilitées à représenter leurs membres dans les affaires individuelles
-
 concernant le personnel.
 
 Chapitre 2
@@ -118,13 +119,7 @@ directrice ou du directeur.
 3 Le personnel est engagé par le directeur, qui peut déléguer tout ou partie de cette
 
 compétence à ses collaborateurs.
-Art. 7
 
-Durée
-
-1 Les rapports de travail sont conclus en règle générale pour une durée indéterminée.
-2 Les rapports de travail sont réputés de durée déterminée lorsqu’ils sont conclus
-pour une durée de trois ans au maximum. S’ils durent plus de trois ans, ils sont
 2
 
 2
@@ -133,8 +128,16 @@ RS 220
 
 Personnel de l'Institut suisse des produits thérapeutiques
 
+Art. 7
+
 812.215.4
 
+Durée
+
+1 Les rapports de travail sont conclus en règle générale pour une durée indéterminée.
+2 Les rapports de travail sont réputés de durée déterminée lorsqu’ils sont conclus
+
+pour une durée de trois ans au maximum. S’ils durent plus de trois ans, ils sont
 réputés de durée indéterminée. Les rapports de travail de durée déterminée reconduits sont réputés de durée indéterminée après trois ans.
 Art. 8
 
@@ -187,9 +190,9 @@ fin d’un mois, moyennant un délai de trois mois.
 
 par contrat.
 3 L’institut ne peut résilier un contrat de travail que pour des raisons inhérentes à la
+
 personnalité de l’employé ou à l’organisation de l’institut. Il communique par écrit
 les motifs du licenciement à l’employé.
-
 Art. 11
 
 Mesures en cas de restructuration
@@ -197,13 +200,9 @@ Mesures en cas de restructuration
 1 En cas de restructuration, l’institut met tout en oeuvre pour réaffecter ses employés
 
 à d’autres emplois raisonnables.
-2 Si le licenciement est inévitable, l’employé reçoit une indemnité lorsque les rapports de travail ont duré plus de dix ans ou qu’il est âgé d’au moins 50 ans.
-3 L’indemnité équivaut au minimum à un salaire mensuel, et au maximum à un
-salaire annuel. Elle peut être versée en espèces ou sous forme de contribution au
-financement de mesures visant à éviter le chômage. L’institut règle les détails.
-4 Pour prévenir les cas de rigueur, l’institut peut aussi verser une indemnité au sens
+2 Si le licenciement est inévitable, l’employé reçoit une indemnité lorsque les rap-
 
-de l’al. 3 aux personnes qui ne satisfont pas aux conditions stipulées à l’al. 2.
+ports de travail ont duré plus de dix ans ou qu’il est âgé d’au moins 50 ans.
 
 3
 
@@ -211,19 +210,25 @@ de l’al. 3 aux personnes qui ne satisfont pas aux conditions stipulées à l�
 
 Substances thérapeutiques
 
-5 En cas de licenciement collectif, l’institut élabore un plan social d’en accord avec
-les partenaires sociaux.
+3 L’indemnité équivaut au minimum à un salaire mensuel, et au maximum à un
 
+salaire annuel. Elle peut être versée en espèces ou sous forme de contribution au
+financement de mesures visant à éviter le chômage. L’institut règle les détails.
+4 Pour prévenir les cas de rigueur, l’institut peut aussi verser une indemnité au sens
+
+de l’al. 3 aux personnes qui ne satisfont pas aux conditions stipulées à l’al. 2.
+5 En cas de licenciement collectif, l’institut élabore un plan social d’en accord avec
+
+les partenaires sociaux.
 Art. 12
 
 Prestations pour retraite anticipée en cas de restructuration
 
-1 En cas de restructuration, les employés ayant
+1 En cas de restructuration, les employés ayant 55 ans révolus peuvent se voir
 
-55 ans révolus peuvent se voir
 octroyer à titre exceptionnel une rente ainsi qu’une rente transitoire non remboursable conformément aux dispositions de la loi du 23 juin 2000 sur la CFP3.
-
 2 Les prestations sont calculées en fonction de la période d’assurance que l’employé
+
 aurait atteinte à l’âge réglementaire de la retraite.
 3 L’institut verse à la Caisse fédérale de pensions le défaut de capital de couverture
 
@@ -236,6 +241,10 @@ Résiliation abusive
 
 opposition par écrit auprès de la partie ayant signifié le congé, et ce jusqu’à expiration du délai de résiliation.
 2 La résiliation est notamment réputée abusive lorsqu’elle intervient:
+
+3
+
+4
 
 a.
 
@@ -269,36 +278,32 @@ f.
 parce que l’autre partie fait valoir de bonne foi des prétentions résultant des
 rapports de travail.
 
+RS 172.222.0
+
+Personnel de l'Institut suisse des produits thérapeutiques
+
+812.215.4
+
 3 Si, en cas de licenciement abusif, les parties ne parviennent pas à s’entendre,
 
 l’employé congédié peut exiger par voie de droit une indemnité dont le montant ne
 peut excéder son salaire annuel.
 4 Sont réservés les éventuels dommages-intérêts dus à un autre titre.
 
-3
-
-4
-
-RS 172.222.0
-
-Personnel de l'Institut suisse des produits thérapeutiques
-
 Art. 14
-
-812.215.4
 
 Résiliation en temps inopportun
 
 1 La résiliation est nulle si elle intervient pendant une période d’interdiction. Si le
 
-congé a été signifié avant une telle période, le délai de résiliation est suspendu jusqu’à la fin de cette période, puis continue de courir jusqu’à la fin du mois où il
+congé a été signifié avant une telle période, le délai de résiliation est suspendu
+jusqu’à la fin de cette période, puis continue de courir jusqu’à la fin du mois où il
 arrive à échéance.
 2 Est réputée période d’interdiction de congé:
 
 a.
 
-en cas d’accomplissement d’une obligation légale, d’un service militaire
-facultatif dans l’armée suisse, d’un service facultatif dans la protection civile
+en cas d’accomplissement d’une obligation légale, d’un service militaire facultatif dans l’armée suisse, d’un service facultatif dans la protection civile
 ou d’un service pour la Croix-Rouge: la période durant laquelle l’employé
 est empêché de travailler, ainsi que les quatre semaines qui précèdent et les
 quatre semaines qui suivent ce service lorsque celui-ci dure plus de deux
@@ -328,6 +333,7 @@ Résiliation immédiate
 
 travail pour de justes motifs. La résiliation immédiate doit être motivée par écrit.
 2 Est notamment réputée comme juste motif toute circonstance qui, selon les règles
+
 de la bonne foi, ne permet pas d’exiger de la partie qui a donné le congé de poursuivre les rapports de travail.
 3 En cas de résiliation immédiate injustifiée des rapports de travail:
 
@@ -343,6 +349,7 @@ par l’employé: celui-ci est tenu de réparer intégralement le dommage subi d
 fait de la résiliation et dûment prouvé par l’institut.
 
 4 En cas de licenciement injustifié avec effet immédiat, l’employé congédié peut
+
 exiger par voie de droit une indemnité dont le montant ne peut excéder son salaire
 annuel.
 5 Sont réservés les éventuels dommages-intérêts dus à un autre titre.
@@ -405,6 +412,7 @@ Elément de rémunération dépendant des prestations
 
 la prestation de l’employé et de la réalisation des objectifs convenus.
 2 Il est fixé chaque année sur la base de l’entretien d’évaluation au sens de l’art. 26
+
 et n’excède pas 45 % du salaire de base.
 3 Tout élément de rémunération dépendant des prestations qui a été octroyé une fois
 
@@ -417,7 +425,6 @@ Allocation d’entretien
 
 et avec lequel il a un lien de filiation. Y sont assimilés les enfants du conjoint et les
 enfants recueillis qui dépendent financièrement de l’employé.
-
 6
 
 Personnel de l'Institut suisse des produits thérapeutiques
@@ -425,10 +432,11 @@ Personnel de l'Institut suisse des produits thérapeutiques
 812.215.4
 
 2 Pour les employés à plein temps, l’allocation s’élève à 3950 francs par an et par
+
 enfant (état: janvier 2002).
 3 L’allocation est versée jusqu’à ce que l’enfant ait atteint l’âge de 18 ans révolus.
-Elle est versée au plus tard jusqu’à l’âge de 25 ans révolus pour les enfants en formation.
 
+Elle est versée au plus tard jusqu’à l’âge de 25 ans révolus pour les enfants en formation.
 Art. 21
 
 Primes
@@ -447,6 +455,7 @@ Compensation du renchérissement
 
 au sens de l’art. 16 et l’allocation d’entretien au sens de l’art. 20.
 2 Si l’institut se trouve dans une situation financière difficile, la direction peut,
+
 compte tenu de la situation conjoncturelle et de l’évolution des salaires dans le secteur public et dans le secteur privé, renoncer à compenser le renchérissement ou ne
 le compenser que partiellement. Elle peut traiter différemment les classes de salaire.
 3 La direction consulte les associations du personnel avant de statuer sur la compen-
@@ -477,7 +486,6 @@ pris immédiatement après l’accouchement.
 7
 
 812.215.4
-
 Art. 24
 
 Substances thérapeutiques
@@ -507,6 +515,7 @@ Vacances, congés et jours chômés
 
 1 Les employés ont droit à cinq semaines de vacances par année civile.
 2 Les employés âgés de 50 ans et plus et les employés âgés de moins de 20 ans ont
+
 droit à six semaines de vacances par année civile.
 3 Le samedi et le dimanche sont des jours chômés. Sont également réputés jours
 
@@ -514,8 +523,8 @@ chômés le jour de l’An, le 2 janvier, le Vendredi saint, le lundi de Pâques
 l’Ascension, le lundi de Pentecôte, le 1er août, les 24, 25 et 26 décembre ainsi que le
 31 décembre.
 4 L’institut règle l’octroi des congés payés et des congés non payés, en particulier le
-congé parental et tout autre congé pour obligations familiales.
 
+congé parental et tout autre congé pour obligations familiales.
 Art. 26
 
 Entretien d’évaluation
@@ -524,6 +533,7 @@ Entretien d’évaluation
 
 hiérarchiques et chacun de leurs collaborateurs.
 2 L’entretien d’évaluation vise à faire le bilan du travail accompli, à encourager le
+
 collaborateur et à évaluer ses prestations; il doit également permettre au collaborateur de se prononcer sur la façon dont son responsable hiérarchique dirige son unité.
 3 L’entretien porte notamment sur:
 
@@ -571,10 +581,13 @@ Principes
 1 L’institut peut exploiter des fichiers comportant les données personnelles et les
 
 données sanitaires de ses employés à des fins de gestion du personnel.
-2 Le service du personnel et les responsables hiérarchiques de l’institut sont les détenteurs des fichiers.
+2 Le service du personnel et les responsables hiérarchiques de l’institut sont les dé-
+
+tenteurs des fichiers.
 3 Ils sont responsables des données qu’ils traitent.
 4 L’institut édicte un règlement relatif aux fichiers.
 5 Le directeur tient à jour la liste des fichiers de l’institut. Cette liste est portée à la
+
 connaissance des employés.
 6 Les employés et les associations du personnel qui les représentent sont consultés
 
@@ -591,10 +604,11 @@ Ces renseignements lui sont fournis gratuitement.
 sulter son dossier ou de demander des renseignements sur les données traitées à son
 sujet.
 3 S’il appert que des données sont inexactes ou incomplètes ou qu’elles dérogent au
+
 but du traitement, le détenteur du fichier doit les rectifier ou les détruire immédiatement.
 4 Sont réservées les dispositions de la législation relative au droit d’accès en matière
-de protection des données.
 
+de protection des données.
 Art. 29
 
 Publication et communication de données
@@ -602,9 +616,6 @@ Publication et communication de données
 1 Le consentement écrit des employés concernés doit être requis avant toute publi-
 
 cation, dans Intranet, dans un organe interne ou sur un panneau d’affichage, de données relevant de la sphère privée.
-2 Aucune donnée ne peut être communiquée à des tiers, en particulier aux nouveaux
-
-employeurs, aux instituts bancaires, aux instituts de crédit et aux bailleurs, sans le
 
 9
 
@@ -612,6 +623,9 @@ employeurs, aux instituts bancaires, aux instituts de crédit et aux bailleurs, 
 
 Substances thérapeutiques
 
+2 Aucune donnée ne peut être communiquée à des tiers, en particulier aux nouveaux
+
+employeurs, aux instituts bancaires, aux instituts de crédit et aux bailleurs, sans le
 consentement écrit de l’employé. Le consentement de l’employé est réputé donné
 s’il cite l’institut comme référence pour d’éventuels renseignements à son sujet.
 3 La communication se limite aux informations nécessaires au but de la demande.
@@ -627,9 +641,11 @@ de travail, le descriptif des tâches et les formulaires d’appréciation, ains
 décisions fondées sur une appréciation, les absences du travail, les certificats médicaux, les résultats des tests de personnalité et des tests d’évaluation et les extraits de
 registres publics.
 2 Les responsables hiérarchiques traitent les données indispensables à l’exécution de
+
 leurs tâches d’évaluation, notamment les formulaires d’appréciation et les données
 relatives aux modifications de salaire opérées sur la base des prestations individuelles.
 3 L’employé ne peut être soumis à des tests de personnalité ou d’évaluation destinés
+
 à évaluer ses capacités et ses potentialités professionnelles ou personnelles que s’il a
 donné préalablement son consentement.
 4 Les délais suivants sont applicables à la conservation des données:
@@ -648,7 +664,9 @@ c.
 pour les profils de personnalité: cinq ans après le relevé des données, à
 moins que la personne concernée n’ait consenti par écrit à une durée de conservation plus longue.
 
-5 Dans des cas justifiés, le conseil de l’institut peut, à la demande du service compétent, proroger les délais prévus à l’al. 4.
+5 Dans des cas justifiés, le conseil de l’institut peut, à la demande du service com-
+
+pétent, proroger les délais prévus à l’al. 4.
 6 Après expiration du délai de conservation, les données archivées doivent être trai-
 
 tées conformément à l’art. 21 de la loi du 19 juin 1992 sur la protection des données
@@ -710,10 +728,12 @@ l’appréciation de l’aptitude de l’employé lors de l’engagement et dura
 de travail. Le dossier médical est conservé auprès du service médical.
 2 Le dossier médical doit être constitué de documents sur papier.
 3 Certaines données, telles que le nom de l’employé, peuvent être traitées de manière
+
 automatisée à des fins de facturation ou de statistique. Le système automatisé de
 traitement des données médicales doit rester un système clos; il ne doit être relié à
 aucun autre système électronique de traitement des données.
 4 Seule l’appréciation du service médical est communiquée au service du personnel.
+
 Le contenu du dossier médical n’est communiqué au service du personnel ou à des
 tiers que si l’employé a donné préalablement son consentement. Si l’employé ne
 donne pas son consentement, l’autorisation de communiquer des données sanitaires
@@ -737,7 +757,6 @@ RS 235.1
 11
 
 812.215.4
-
 Art. 35
 
 Substances thérapeutiques
@@ -747,8 +766,9 @@ Temps de travail
 1 Le temps de travail hebdomadaire moyen est de 41 heures pour les employés à
 
 plein temps.
-2 L’institut édicte un règlement sur l’aménagement du temps de travail et les modèles d’horaires.
+2 L’institut édicte un règlement sur l’aménagement du temps de travail et les modè-
 
+les d’horaires.
 Art. 36
 
 Heures d’appoint et heures supplémentaires
@@ -762,13 +782,15 @@ n’excédant pas 45 heures, à savoir la durée maximale de travail hebdomadair
 sont réputées heures supplémentaires. Le total de ces dernières ne doit pas dépasser
 170 heures par année.
 3 Les heures d’appoint et les heures supplémentaires doivent être compensées par
+
 des congés de même durée.
 4 Si les heures d’appoint ne peuvent être compensées, l’institut est tenu de les payer
+
 au tarif habituel, sans supplément. Les heures supplémentaires qui ne peuvent être
 compensées sont avec moyennant un supplément de 25 %.
 5 La non-rétribution des heures d’appoint et des heures supplémentaires peut être
-prévue dans le contrat de travail des cadres.
 
+prévue dans le contrat de travail des cadres.
 Art. 37
 
 Travail de nuit ou pendant les jours chômés
@@ -784,11 +806,13 @@ Secret professionnel, secret d’affaires et secret de fonction
 
 1 Les employés sont tenus de garder le secret sur leur profession et sur les affaires de
 
-l’institut, que cette exigence soit dictée par la nature des informations, par des dispositions particulières ou par des dispositions légales. Cette obligation subsiste
-après la fin des rapports de travail.
+l’institut, que cette exigence soit dictée par la nature des informations, par des dispositions particulières ou par des dispositions légales. Cette obligation subsiste après
+la fin des rapports de travail.
 2 Les employés ne peuvent s’exprimer à propos des affaires de l’institut en qualité de
+
 témoin, de partie ou d’expert judiciaire qu’avec l’autorisation du service compétent.
 3 Le service compétent peut refuser d’octroyer cette autorisation lorsque des intérêts
+
 publics ou privés prépondérants l’exigent.
 
 12
@@ -817,10 +841,11 @@ mêmes ou pour autrui, des dons ou autres avantages susceptibles d’être en ra
 avec leur engagement à l’institut; en sont exclus les cadeaux de courtoisie de peu de
 valeur.
 2 Ils doivent rétrocéder à l’institut tout ou partie des revenus provenant d’activités en
-faveur de tiers qu’ils exercent en vertu de leurs rapports de travail.
-3 L’exercice d’une fonction officielle pour un Etat étranger ainsi que l’acceptation
-de titres et d’ordres conférés par des ’autorités étrangères sont interdits.
 
+faveur de tiers qu’ils exercent en vertu de leurs rapports de travail.
+3 L’exercice d’une fonction officielle pour un Etat étranger ainsi que l’acceptation de
+
+titres et d’ordres conférés par des ’autorités étrangères sont interdits.
 Art. 41
 
 Récusation
@@ -846,18 +871,19 @@ d.
 si, pour d’autres raisons, ils pourraient donner l’apparence de prévention en
 faveur de l’une des parties.
 
-2 Les
-
-employés tenus de se récuser doivent signaler spontanément tout conflit
+2 Les employés tenus de se récuser doivent signaler spontanément tout conflit
 d’intérêts. En pareil cas, ils transmettent l’affaire à leur responsable hiérarchique.
+
 Art. 42
 
 Responsabilité et poursuite pénale
 
-1 La responsabilité et la poursuite pénale sont régies par la loi du 14 mars 1958 sur
+1 La responsabilité et la poursuite pénale sont régies par la loi du 14 mars 1958 sur la
 
-la responsabilité10.
-2 Si l’institut est tenu de porter plainte, il demande l’autorisation requise au Département fédéral de justice et police.
+responsabilité10.
+2 Si l’institut est tenu de porter plainte, il demande l’autorisation requise au Dépar-
+
+tement fédéral de justice et police.
 
 10
 
@@ -875,36 +901,33 @@ Juridiction
 
 Art. 43
 
-Voies de droit et procédure
+Procédure11
 
 1 Lorsque les parties ne parviennent pas à s’entendre en cas de litige, l’institut rend
 
 une décision. Les cas touchant au personnel relèvent du directeur; les cas touchant
 aux membres de la direction relèvent du conseil de l’institut.
-2 Les décisions peuvent être contestées devant la Commission fédérale de recours en
+2 et 3 ...12
 
-matière de personnel. La procédure est régie par les dispositions relatives à la procédure administrative fédérale.
-3 Aucun recours de droit administratif n’est recevable contre les décisions fondées
-
-sur la présente ordonnance, à l’exception des décisions portant sur la dissolution des
-rapports de travail.
 Art. 44
 
 Prescription et péremption
 
-1 Les créances découlant des rapports de travail se prescrivent, quelle que soit la
+1 Les créances découlant des rapports de travail se prescrivent, quelle que soit la date
 
-date où les rapports de travail ont pris fin:
+où les rapports de travail ont pris fin:
 a.
 
 en général après cinq ans, à compter de l’échéance de la prétention;
 
 b.
 
-selon les dispositions régissant le droit pénal, dans la mesure où la prétention repose sur un fait pénal pour lequel est prévu un délai de prescription
-plus long.
+selon les dispositions régissant le droit pénal, dans la mesure où la prétention
+repose sur un fait pénal pour lequel est prévu un délai de prescription plus
+long.
 
 2 Les prétentions au sens des art. 13, al. 3, et 15, al. 4, sont caduques si elles ne sont
+
 pas annoncées dans les six mois suivant la fin des rapports de travail.
 
 Chapitre 6
@@ -929,9 +952,34 @@ peut prolonger ce délai pour les personnes ayant atteint un âge déterminé ou
 2 Le calcul de la prime de fidélité tiendra compte des années de travail reconnues
 
 selon l’ancien droit.
+
+11
+
+12
+
+14
+
+Nouvelle teneur selon le ch. II 79 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+Abrogés par le ch. II 79 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+
+Personnel de l'Institut suisse des produits thérapeutiques
+
 Art. 47
+
+812.215.4
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
-14
+
+15
+
+812.215.4
+
+16
+
+Substances thérapeutiques
