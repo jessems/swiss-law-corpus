@@ -4,21 +4,21 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.023.41
 Verordnung des EDI
-über Gegenstände für den Schleimhaut-, Haut- und
-Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge
-und Scherzartikel
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und
+Scherzartikel
+(Verordnung über Gegenstände für den Humankontakt)1
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 31 Absatz 5, 38–40, 41 Absatz 2, 42 Absätze 2 und 3,
-43 Absatz 3 und 80 Absatz 9 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20051 (LGV),
+43 Absatz 3 und 80 Absatz 9 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20052 (LGV),
 verordnet:
 
 1. Kapitel: Gegenstand und Geltungsbereich
@@ -42,6 +42,9 @@ Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel.
 
 AS 2005 6487
 1
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
+2
 SR 817.02
 
 1
@@ -54,20 +57,19 @@ Lebensmittel und Gebrauchsgegenstände
 Gebrauchsgegenstände für den Schleimhaut-, Haut- und Haarkontakt
 1. Abschnitt:
 Anforderungen an nickelhaltige Gegenstände für den Hautkontakt
-Art. 2
-1 Nickelhaltige Gegenstände, die bestimmungsgemäss während längerer Zeit unmit-
+Art. 23
+1 Gegenstände, die während längerer Zeit unmittelbar mit der Haut in Berührung
 
-telbar mit der Haut in Kontakt kommen (z.B. Fingerringe, Ohrringe, Gürtelschnallen, Nieten bei Hosen oder Brillengestelle), dürfen nicht mehr als 0,5 µg Nickel pro
-cm2 und Woche abgeben.
-2 Sind solche Gegenstände mit einem Überzug versehen, so muss dieser so beschaf-
+kommen, wie Ohrringe, Brillengestelle, Halsketten, Armbänder und -ketten, Fussund Fingerringe, Gehäuse von Armbanduhren, Uhrarmbänder und deren Schliessvorrichtungen, Nieten und -knöpfe, Reissverschlüsse, Spangen und Metallmarkierungen, die in Kleidungsstücken verwendet werden, sowie Gürtelschnallen dürfen
+nicht mehr als 0,5 μg Nickel pro cm2 und Woche abgeben.
+2 Sind Gegenstände nach Absatz 1 mit einem Überzug versehen, so muss dieser so
 
-fen sein, dass der Grenzwert bei normalem Gebrauch des Gegenstandes während
-eines Zeitraums von mindestens zwei Jahren nicht überschritten wird.
-3 Stäbe, die während der Epithelisation der beim Durchstechen verursachten Wunde
+beschaffen sein, dass der Grenzwert bei normaler Verwendung des Gegenstandes
+während eines Zeitraums von 2 Jahren nicht überschritten wird.
+3 Stäbe in jedwelcher Form, die in durchstochene Ohren oder andere durchstochene
 
-in durchstochene Ohren oder andere durchstochene Körperteile eingeführt werden
-(Erstlingsstecker), sowie ihre Verschlussteile dürfen nicht mehr als 0,2 µg Nickel
-pro cm2 und Woche abgeben.
+Körperteile eingeführt werden, dürfen nicht mehr als 0,2 μg Nickel pro cm2 und
+Woche abgeben.
 
 2. Abschnitt:
 Piercing, Tätowierung, Permanent-Make-up und verwandte Praktiken
@@ -96,11 +98,14 @@ Sorgfaltspflicht
 Personen, die Piercings, Tätowierungen und Permanent-Make-up an Drittpersonen
 anbringen, haben alle zumutbaren Vorkehrungen zu treffen, damit keine Infektionen
 übertragen werden können.
+3
 
 2
 
-Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie
-Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
+
+Verordnung über Gegenstände für den Humankontakt
 
 Art. 5
 
@@ -116,10 +121,8 @@ mässer Anwendung die Gesundheit der Konsumentinnen und Konsumenten nicht
 gefährden.
 3 Sie dürfen keine der folgenden Stoffe enthalten:
 
-a.
-
-aromatische Amine gemäss Anhang 1;
-
+a.4 aromatische Amine gemäss Anhang 1 und Azofarbstoffe oder Pigmente, die
+durch reduktive Spaltung aromatische Amine bilden; Artikel 21 gilt sinngemäss;
 b.
 
 Farbstoffe gemäss Anhang 2;
@@ -127,7 +130,7 @@ Farbstoffe gemäss Anhang 2;
 c.
 
 Farbstoffe gemäss Anhang 2 Spalten 2–4 der Verordnung des EDI vom
-23. November 20052 über kosmetische Mittel (VKos);
+23. November 20055 über kosmetische Mittel (VKos);
 
 d.
 
@@ -136,30 +139,54 @@ Stoffe gemäss Anhang 4 VKos;
 e.
 
 Stoffe gemäss Artikel 5 Buchstaben g–i der Chemikalienverordnung vom
-18. Mai 20053;
+18. Mai 20056;
 
 f.
 
 Aroma- und Riechstoffe.
 
-4 In Tätowierfarben und Farben für Permanent-Make-up dürfen die in Anhang 3
+4 In Tätowierfarben und Permanent-Make-up-Farben dürfen nur Konservierungsmit-
 
-VKos festgelegten Höchstkonzentrationen an Konservierungsmitteln für Produkte,
-die auf der Haut verbleiben, nicht überschritten werden. Kombinationen von verschiedenen, in der VKos aufgeführten Konservierungsmitteln sind nicht zulässig.
+tel eingesetzt werden, welche gemäss Anhang 3 VKos für Produkte, die auf der Haut
+verbleiben, zugelassen sind. Es gelten die dort erwähnten Höchstkonzentrationen.
+Kombinationen von verschiedenen in der VKos aufgeführten Konservierungsmitteln
+sind nicht zulässig.7
 Art. 6
 
-Anforderungen an die Verpackungen von Tätowierfarben,
-Farben für Permanent-Make-up und Erstlingsstecker
+Anforderungen an die Hygiene von Tätowierfarben, Farben für
+Permanent-Make-up und Erstlingsstecker8
 
-1 Tätowier-
+1 Tätowierfarben und Permanent-Make-up-Farben müssen so hergestellt und abge-
 
-und Permanent-Make-up-Farben müssen von der Herstellerin derart
-hergestellt und abgepackt werden, dass die Sterilität bis zum erstmaligen Gebrauch
-gewährleistet ist.
-
+packt werden, dass Keimfreiheit bis zum erstmaligen Gebrauch gewährleistet ist.
+Nach dem Öffnen der Packung sind alle Vorkehrungen zu treffen, damit jegliche
+mikrobielle Kontamination ausgeschlossen bleibt.9
 2 Erstlingsstecker müssen beim erstmaligen Einführen steril sein.
 
+4
+5
+6
+7
+8
+9
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
+SR 817.023.31
+SR 813.11
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
+
+3
+
+817.023.41
 Art. 7
+
+Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen an Apparate und Instrumente für Piercing,
 Tätowierung und Permanent-Make-up
@@ -176,19 +203,6 @@ sowie von Piercing-Schmuck
 
 von Tätowier- und Permanent-Make-up-Farben müssen mindestens
 folgende Angaben aufweisen:
-
-2
-3
-
-SR 817.023.31
-SR 813.11
-
-3
-
-817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
 a.
 
 Name und Adresse der Person oder Firma, die die Farbe herstellt, einführt,
@@ -246,16 +260,19 @@ Anforderungen
 
 Von afokalen kosmetischen Kontaktlinsen, die den in Anhang 3 genannten Normen
 entsprechen, wird vermutet, dass sie die Sicherheitsanforderungen erfüllen.
+4
+
+Verordnung über Gegenstände für den Humankontakt
+
 Art. 11
+
+817.023.41
 
 Kennzeichnung
 
 1 Auf der Verpackung von afokalen kosmetischen Kontaktlinsen müssen zum Zeit-
 
 punkt der Abgabe an Konsumentinnen und Konsumenten folgende Angaben angebracht sein:
-
-4
-
 a.
 
 Name und Adresse der Person oder Firma, die die afokale kosmetische Kontaktlinse herstellt, einführt, abpackt oder abgibt;
@@ -264,12 +281,7 @@ b.
 
 das Warenlos;
 
-Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie
-Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
-
 c.
-
-817.023.41
 
 das Datum, bis zu dem die afokale kosmetische Kontaktlinse an Konsumentinnen und Konsumenten abgegeben werden darf, anzugeben mit Monat und
 Jahr.
@@ -318,6 +330,12 @@ a.
 eine Beschreibung der afokalen kosmetischen Kontaktlinse (Artikelnummer
 und weitere sachdienliche Angaben);
 
+5
+
+817.023.41
+
+Lebensmittel und Gebrauchsgegenstände
+
 b.
 
 Name und Adresse der Person, welche die Konformitätsbescheinigung
@@ -332,45 +350,85 @@ Aufbewahrungsort der Untersuchungsberichte.
 Jahren vorgelegt werden können. Bei Serienanfertigungen beginnt die Frist mit der
 Fertigstellung des letzten Exemplars zu laufen.
 
-5
-
-817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
 4. Abschnitt: Gebrauchsgegenstände für Säuglinge und Kleinkinder
 Art. 13
 
-Geltungsbereich
+Geltungsbereich und Definition10
 
-Dieser Abschnitt gilt für Gebrauchsgegenstände für Säuglinge und Kleinkinder bis
+1 Dieser Abschnitt gilt für Gebrauchsgegenstände für Säuglinge und Kleinkinder bis
+
 36 Monate.
-Art. 14
+2 Als
 
-Anforderungen
+«Babyartikel» im Sinne dieses Abschnitts gilt jedes Erzeugnis, das dazu
+bestimmt ist, bei Säuglingen den Schlaf, die Entspannung, die Hygiene oder die
+Mahlzeitenzufuhr zu fördern.11
+Art. 1412
 
-1 Flaschen- und Beruhigungssauger dürfen an ein Speichelsimulans höchstens fol-
+Anforderungen an Babyartikel im Allgemeinen
 
-gende Mengen abgeben:
+1 Babyartikel dürfen nicht mehr als 0,1 Massenprozent (Summengrenzwert) folgen-
+
+der Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP13), Dibutylphthalat
+(DBP14) und Benzylbutylphthalat (BBP15).
+2 Babyartikel, die von den Säuglingen und Kleinkindern in den Mund genommen
+
+werden können, dürfen nicht mehr als 0,1 Massenprozent (Summengrenzwert)
+folgender Phthalsäureester enthalten: Di-isononylphthalat (DINP16), Di-isodecylphthalat (DIDP17) und Di-n-octylphthalat (DNOP18).
+Art. 14a19
+
+Flaschen- und Beruhigungssauger
+
+1 Flaschen- und Beruhigungssauger dürfen an ein Speichelsimulans höchstens abge-
+
+ben:
 a.
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+
+6
 
 N-Nitrosamine: 0,01 mg pro kg Elastomer- oder Gummiteile;
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+CAS-Nr. 117-81-7; Einecs-Nr. 204-211-0
+CAS-Nr. 84-74-2; Einecs-Nr. 201-557-4
+CAS-Nr. 85-68-7; Einecs-Nr. 201-622-7
+CAS-Nrn. 28553-12-0 und 68515-48-0; Einecs-Nrn. 249-079-5 und 271-090-9
+CAS-Nrn. 26761-40-0 und 68515-49-1; Einecs-Nrn. 247-977-1 und 271-091-4
+CAS-Nr. 117-84-0; einecs-Nr. 204.214-7
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+Verordnung über Gegenstände für den Humankontakt
 
 b.
+
+817.023.41
 
 N-nitrosierbare Stoffe: 0,1 mg pro kg Elastomer- oder Gummiteile.
 
 2 Sie dürfen höchstens 0,5 Massenprozent Zink enthalten.
-3 Trinkflaschen für Säuglinge und Kleinkinder müssen eine Warnaufschrift tragen,
 
-die vor Zahnschäden durch Dauerkonsum («Dauernuckeln») gezuckerter oder süsssaurer Getränke warnt. Die Aufschrift muss in den drei Amtssprachen abgefasst
+Art. 14b20
+
+Trinkflaschen
+
+Trinkflaschen für Säuglinge und Kleinkinder müssen eine Warnaufschrift tragen, die
+vor Zahnschäden durch Dauerkonsum («Dauernuckeln») gezuckerter oder süsssaurer Getränke warnt. Die Aufschrift muss in den drei Amtssprachen abgefasst
 sein.
-4 Beruhigungssauger
-
-(«Nuggis») und Schoppensauger, Beissringe, Spielzeug aus
-Kunststoff mit Teilen, die bestimmungsgemäss oder vorhersehbar in den Mund
-genommen werden, dürfen nicht mehr als 0,1 Massenprozent Phthalsäureester
-(DEHP, DBP, BBP, DINP, DIDP und DNOP) enthalten.
 Art. 15
 
 Technische Normen
@@ -394,14 +452,6 @@ Definitionen
 1 Die Flammenausbreitungsgeschwindigkeit ist der Quotient aus der Brennstrecke
 
 und der zum Durchbrennen der Brennstrecke benötigten Zeit. Sie wird in Millimetern pro Sekunde (mm/s) angegeben.
-
-6
-
-Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie
-Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
-
-817.023.41
-
 2 Die Nachbrennzeit ist die Zeit, die nach Wegnahme der Zündflamme bis zum
 
 Erlöschen der Flamme auf dem brennbaren Material unter festgelegten Bedingungen
@@ -422,6 +472,17 @@ Anforderungen
 2 Für die nachfolgenden textilen Materialien gelten folgende maximale Flammen-
 
 ausbreitungsgeschwindigkeiten:
+20
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+7
+
+817.023.41
+
+Lebensmittel und Gebrauchsgegenstände
+
 a.
 
 Kleidungsstücke (inkl. Fasnachtskleider)
@@ -483,12 +544,6 @@ Prüfmethoden
 1 Das Brennverhalten von Textilien nach Artikel 18 ist gemäss den technischen
 
 Normen nach Anhang 5 zu prüfen.
-7
-
-817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Die Anforderungen nach Artikel 18 Absatz 2 gelten als erfüllt, wenn mindestens
 
 fünf von sechs Proben die dort aufgeführten Grenzwerte nicht überschreiten.
@@ -504,6 +559,13 @@ Azofarbstoffe
 gefärbte Teile davon dürfen keine Azofarbstoffe enthalten, die durch reduktive
 Spaltung einer oder mehrerer Azogruppen pro Kilogramm Erzeugnis mehr als 30 mg
 aromatische Amine nach Anhang 7 abgeben können.
+
+8
+
+Verordnung über Gegenstände für den Humankontakt
+
+817.023.41
+
 2 Zur Bestimmung der aromatischen Amine nach Anhang 7 sind die in Anhang 8
 
 festgelegten technischen Normen anzuwenden.
@@ -529,7 +591,7 @@ para-Phenylendiamin.
 2 Die Zulässigkeit der Verwendung von weiteren Stoffen, insbesondere von Flamm-
 
 schutzmitteln, richtet sich nach der Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 20054.
+18. Mai 200521.
 
 3. Kapitel: Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
 Art. 23
@@ -549,18 +611,6 @@ Streichhölzer
 1 Es ist verboten, Streichhölzer mit weissem Phosphor an Konsumentinnen oder
 
 Konsumenten abzugeben.
-
-4
-
-8
-
-SR 814.81
-
-Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie
-Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
-
-817.023.41
-
 2 Streichhölzer dürfen nur in Verpackungen, Paketen und Schachteln verkauft wer-
 
 den, auf welchen die Firma der Herstellerin oder ihre eingetragene Marke angegeben
@@ -580,6 +630,16 @@ che durch mechanische Reibung an einem Zündstein oder durch Ausnutzung piezoele
 2 Als Brennstoff dürfen Benzin oder Flüssiggase wie Propan oder Butan verwendet
 
 werden.
+21
+
+SR 814.81
+
+9
+
+817.023.41
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Von Feuerzeugen, die den in Anhang 9 genannten Normen entsprechen, wird
 
 vermutet, dass sie die Sicherheitsanforderungen erfüllen.
@@ -626,12 +686,6 @@ h.
 flüchtige Ester der Bromessigsäure: Methylbromacetat, Ethylbromacetat,
 Propylbromacetat, Butylbromacetat.
 
-9
-
-817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
 4. Kapitel: Schlussbestimmungen
 Art. 27
 
@@ -648,6 +702,9 @@ Art. 28
 Übergangsbestimmungen
 
 In Abweichung von Artikel 80 Absatz 7 LGV gilt:
+
+10
+
 a.
 
 nickelhaltige Gegenstände nach Artikel 2 Absatz 3 dürfen noch bis zum
@@ -661,41 +718,49 @@ eingeführt, hergestellt, gekennzeichnet und an Konsumentinnen und Konsumenten a
 c.
 
 Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel nach den Artikeln 23–26 dürfen noch bis zum 31. Dezember 2006 nach bisherigem Recht
+
+Verordnung über Gegenstände für den Humankontakt
+
+817.023.41
+
 eingeführt, hergestellt, gekennzeichnet und an Konsumentinnen und Konsumenten abgegeben werden;
-
 d.
-
-Tätowierfarben und Farben für Permanent-Make-up dürfen noch bis zum
-31. Dezember 2007 nach bisherigem Recht angewendet und an Konsumentinnen und Konsumenten abgegeben werden.
 
 Art. 29
 
+Tätowierfarben und Farben für Permanent-Make-up dürfen noch bis zum
+31. Dezember 2007 nach bisherigem Recht angewendet und an Konsumentinnen und Konsumenten abgegeben werden.
 Aufhebung bisherigen Rechts
 
-Die Brennbarkeitsverordnung vom 26. Juni 19955 wird aufgehoben.
+Die Brennbarkeitsverordnung vom 26. Juni 199522 wird aufgehoben.
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
+Übergangsbestimmung der Änderung vom 15. November 200623
+Gegenstände nach den Artikeln 14, 14a und 14b dürfen noch bis zum 16. Januar
+2007 nach bisherigem Recht hergestellt und importiert werden. Sie dürfen noch bis
+zum 31. März 2008 an Konsumentinnen und Konsumenten abgegeben werden.
 
-5
-
-10
+22
+23
 
 [AS 1995 3424, 2005 3389 Ziff. II 3]
+AS 2006 5121
+
+11
 
 817.023.41
 
-Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie
-Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
+Lebensmittel und Gebrauchsgegenstände
 
-Anhang 1
+Anhang 124
 (Art. 5 Abs. 3 Bst. a)
 
 Liste der aromatischen Amine, welche nicht in Tätowier- und
 Permanent-Make-up-Farben enthalten sein dürfen
-CAS6-Nummer
+CAS25-Nummer
 
 Index-Nummer
 
@@ -725,9 +790,15 @@ Stoff-Name
 137-17-7
 90-04-4
 60-09-3
+399-95-1
+95-68-1
+87-62-7
+293733-21-8
 
 612-072-00-6
 612-042-00-2
+
+612-035-00-4
 
 202-177-1
 202-199-1
@@ -751,6 +822,10 @@ Stoff-Name
 205-282-0
 201-963-1
 
+604-028-00-X
+
+402-230-0
+
 Biphenyl-4-ylamine
 Benzidin
 4-Chlor-o-toluidin
@@ -773,16 +848,15 @@ o-Toluidin
 2,4,5-Trimethylanilin
 o-Anisidin
 4-Aminoazobenzol
-4-Amino-3-fluorphenol
+4-Amino-3-flurophenol
 2,4’-Xylidin
 2,6’-Xylidin
 6-Amino-2-ethoxynaphthalin
 
-95-68-1
-87-62-7
-293733-21-8
+24
+25
 
-6
+12
 
 612-022-00-3
 611-006-00-3
@@ -796,22 +870,21 @@ o-Anisidin
 
 612-091-00-X
 612-099-00-3
-612-035-00-4
 
+Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
 CAS = Chemical Abstract Service of the American Chemical Society
-
-11
 
 817.023.41
 
-Lebensmittel und Gebrauchsgegenstände
+Verordnung über Gegenstände für den Humankontakt
 
 Anhang 2
 (Art. 5 Abs. 3 Bst. b)
 
 Liste der Farbstoffe, die nicht in Tätowier- und
 Permanent-Make-up-Farben enthalten sein dürfen
-CI7-Name
+CI26-Name
 
 CAS-Nummer
 
@@ -916,14 +989,15 @@ Solvent Violet 9
 45170:1
 42555:1
 
-7
-
-12
+26
 
 CI = Colour Index
 
-Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie
-Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
+13
+
+817.023.41
+
+Lebensmittel und Gebrauchsgegenstände
 
 CI-Name
 
@@ -943,18 +1017,15 @@ Solvent Yellow 3
 11020
 11160
 
+14
+
+Verordnung über Gegenstände für den Humankontakt
+
 817.023.41
-
-13
-
-817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 3
 (Art. 10, 11 Abs. 3 und 12 Abs. 1)
 
-Technische Normen für afokale kosmetische Kontaktlinsen8
+Technische Normen für afokale kosmetische Kontaktlinsen27
 Nummer
 
 Titel
@@ -967,23 +1038,22 @@ Graphische Symbole zur Kennzeichnung von Medizinprodukten
 
 SN EN 980:2003
 
-8
-
-14
+27
 
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 
-Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie
-Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
+15
 
 817.023.41
+
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 4
 (Art. 15)
 
 Technische Normen für Gebrauchsgegenstände für Säuglinge
-und Kleinkinder9
+und Kleinkinder28
 Nummer
 
 Titel
@@ -1022,7 +1092,9 @@ SN EN 12586:1999 mit
 Änderung AC:2002
 SN EN 14350-1:2004
 
-9
+28
+
+16
 
 2004/C 100/04
 
@@ -1034,17 +1106,14 @@ SN EN 14350-1:2004
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 
-15
+Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 5
+Anhang 529
 (Art. 20 Abs. 1)
 
 Technische Normen für die Bestimmung des Brennverhaltens
-von Textilien10
+von Textilien30
 Nummer
 
 Titel
@@ -1055,25 +1124,29 @@ A1:2005
 SN EN 1102:1995
 
 Textilien – Brennverhalten von Vorhängen und Gardinen – Detailliertes
-Verfahren zur Bestimmung der Entzündbarkeit von vertikal angeordneten Proben (kleine Flamme)
+Verfahren zur Bestimmung der Entzündbarkeit von vertikal
+angeordneten Proben (kleine Flamme)
 Textilien – Brennverhalten von Vorhängen und Gardinen – Detailliertes
 Verfahren zur Bestimmung der Flammenausbreitungseigenschaften
 vertikal angeordneter Proben
-Textilien – Brennverhalten – Bekleidungstextilien – Detailliertes Verfahren zur Bestimmung des Brennverhaltens von Textilien
+Textilien – Brennverhalten – Bekleidungstextilien – Detailliertes
+Verfahren zur Bestimmung des Brennverhaltens von Textilien
 
-SN EN 1103:1995
+SN EN 1103:2005
 
-10
+29
+30
 
-16
-
+Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5121).
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 
+17
+
 817.023.41
 
-Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie
-Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 6
 (Art. 21 Abs. 1)
@@ -1083,6 +1156,9 @@ Azofarbstoffe nach Artikel 21 Absatz 1 enthalten dürfen
 Folgende Textil- und Ledererzeugnisse oder gefärbte Teile davon, die mit dem
 menschlichen Körper längere Zeit in Berührung kommen können, dürfen keine
 Azofarbstoffe nach Artikel 21 Absatz 1 enthalten:
+
+18
+
 a.
 
 Kleider, Bettwäsche, Schlafsäcke, Handtücher, Haarteile, Perücken, Hüte
@@ -1101,11 +1177,9 @@ d.
 
 Garne und Gewebe, die zur Abgabe an die Konsumentinnen und Konsumenten bestimmt sind.
 
-17
-
 817.023.41
 
-Lebensmittel und Gebrauchsgegenstände
+Verordnung über Gegenstände für den Humankontakt
 
 Anhang 7
 (Art. 21 Abs. 1)
@@ -1281,19 +1355,18 @@ o-Anisidin
 
 200-453-6
 
-18
-
 612-137-00-9
 
-Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie
-Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
+19
 
 817.023.41
+
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 8
 (Art. 21 Abs. 2)
 
-Technische Normen für die Bestimmung aromatischer Amine11
+Technische Normen für die Bestimmung aromatischer Amine31
 Nummer
 
 Titel
@@ -1312,21 +1385,20 @@ mit Berichtigung AC:2005 bestimmter aromatischer Amine aus Azofarbstoffen – Te
 2004/L 57/05
 Azofarbstoffe durch Extraktion der Fasern
 
-11
+31
+
+20
 
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 
-19
+Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 9
 (Art. 25 Abs. 3)
 
-Technische Normen für Feuerzeuge12
+Technische Normen für Feuerzeuge32
 Nummer
 
 Titel
@@ -1340,9 +1412,15 @@ Feuerzeuge – Festlegungen für die Sicherheit
 
 2004/C 100/04
 
-12
-
-20
+32
 
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
+
+21
+
+817.023.41
+
+22
+
+Lebensmittel und Gebrauchsgegenstände
