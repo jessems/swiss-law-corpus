@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/81849/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16605"
 format: "pdf"
 ---
@@ -1010,9 +1010,8 @@ Lärmschutzgesetzgebung dienen.
 
 VIII. Schlussbestimmungen
 Strafbestimmung
-Art. 109.
-1
-Mit Haft oder Busse wird bestraft, wer:
+Art. 109.80
+1 Mit Busse bis Fr. 20 000.- wird bestraft, wer:
 a) ohne Bewilligung oder Konzession Strassen über den Gemeingebrauch
 hinaus benutzt;
 b) gegen Vorschriften einer Bewilligung oder einer Konzession verstösst;
@@ -1021,7 +1020,7 @@ d) ohne Bewilligung Zufahrten zu Strassen erstellt oder ändert.
 Änderung bisherigen Rechts
 a) G über Referendum und Initiative
 Art. 110.
-Das Gesetz über Referendum und Initiative vom 27. November 1967 80 wird
+Das Gesetz über Referendum und Initiative vom 27. November 1967 81 wird
 wie folgt geändert:
 
 Art. 7 Randtitel. b) fakultatives Finanzreferendum 1. im
@@ -1030,21 +1029,20 @@ allgemeinen
 Verkehrsunternehmungen
 
 Art. 7bis (neu).
-1
-Dem fakultativen Finanzreferendum unterstehen die
+1 Dem fakultativen Finanzreferendum unterstehen die
 Beschlüsse des Grossen Rates, die zulasten des Staates eine
 einmalige neue Ausgabe von mehr als Fr. 6 000 000.- zur Folge
 haben, über:
 a)Projekte für den Bau von Staatsstrassen, ausgenommen
 Nationalstrassen;
 b)Staatsbeiträge nach dem Einführungsgesetz zum
-eidgenössischen Eisenbahngesetz81.
+eidgenössischen Eisenbahngesetz82.
 2 Dem fakultativen Finanzreferendum unterstehen ferner
 Änderungen von Grossratsbeschlüssen, die dem fakultativen
 Finanzreferendum unterstanden haben.
 b) Gemeindegesetz
 Art. 111.
-Das Gemeindegesetz vom 23. August 1979 82 wird wie folgt geändert:
+Das Gemeindegesetz vom 23. August 1979 83 wird wie folgt geändert:
 
 Nach Art. 201 wird die Überschrift «V. Gemeinschaftliche
 Unternehmen» eingefügt.
@@ -1055,12 +1053,12 @@ Art. 201bis (neu).
 Grundeigentümern bestehende öffentlich-rechtliche
 Körperschaft für Bau und Unterhalt von gemeinschaftlichen
 Werken, wie Strassen und Gewässer.
-2 Für Bodenverbesserungen gilt das Meliorationsgesetz 83.
+2
+Für Bodenverbesserungen gilt das Meliorationsgesetz 84.
 Entstehung und Aufhebung
 
 Art. 201ter (neu).
-1
-Das gemeinschaftliche Unternehmen entsteht durch
+1 Das gemeinschaftliche Unternehmen entsteht durch
 einstimmigen Beschluss der Grundeigentümer und
 Genehmigung der Statuten durch die zuständige
 Gemeindebehörde.
@@ -1076,7 +1074,7 @@ Kostenverlegungsverfahren
 
 Art. 201quater (neu).
 1 Das Kostenverlegungsverfahren richtet sich sachgemäss nach
-dem Strassengesetz84, soweit keine besonderen Vorschriften
+dem Strassengesetz85, soweit keine besonderen Vorschriften
 gelten.
 Mitgliedschaft
 
@@ -1108,7 +1106,7 @@ ersatzlos aufgehoben werden, so wird ein gemeinschaftliches
 Unternehmen gebildet.
 c) Meliorationsgesetz
 Art. 112.
-Das Meliorationsgesetz vom 31. März 1977 85 wird wie folgt geändert:
+Das Meliorationsgesetz vom 31. März 1977 86 wird wie folgt geändert:
 b) Durchführung und Unterhalt
 
 Art. 3.
@@ -1144,19 +1142,19 @@ Unterhaltspflicht verfügt der Gemeinderat, wenn keine
 Meliorationsgenossenschaft besteht.
 d) G über die Strassenverkehrsabgaben
 Art. 113.
-Das Gesetz über die Strassenverkehrsabgaben vom 5. Januar 1978 86 wird wie
+Das Gesetz über die Strassenverkehrsabgaben vom 5. Januar 1978 87 wird wie
 folgt geändert:
 
 Art. 7 Abs. 1.
 1 Der Reinertrag der Steuer deckt die Aufwendungen des Staates
-für Bau und Unterhalt der Strassen nach Strassengesetz87 sowie
+für Bau und Unterhalt der Strassen nach Strassengesetz88 sowie
 für die Kontrolle des Strassenverkehrs, soweit nicht andere
 Mittel zur Verfügung stehen.
 Art. 7 Abs. 2 wird aufgehoben.
 e) EG zum eidgenössischen Eisenbahngesetz
 Art. 114.
 Das Einführungsgesetz zum eidgenössischen Eisenbahngesetz vom 7. Februar
-197188 wird wie folgt geändert:
+197189 wird wie folgt geändert:
 Zuständigkeit zur Hilfeleistung
 a) Grosser Rat
 
@@ -1169,11 +1167,11 @@ Millionen Franken belastet.
 f) Baugesetz
 Art. 115.
 Das Gesetz über die Raumplanung und das öffentliche Baurecht (Baugesetz)
-vom 6. Juni 197289 wird wie folgt geändert:
+vom 6. Juni 197290 wird wie folgt geändert:
 
 Art. 51 Abs. 5 (neu).
 1 Das Kostenverlegungsverfahren wird sachgemäss nach
-Strassengesetz90 durchgeführt, soweit keine besonderen
+Strassengesetz91 durchgeführt, soweit keine besonderen
 Vorschriften gelten.
 Art. 78 Abs. 2 lit. i.
 1 Bewilligungspflichtig sind insbesondere:
@@ -1189,14 +1187,14 @@ Art. 115 lit. b.
 b)Strassenprojekte und Strasseneinteilung,
 g) Wasserbaugesetz
 Art. 116.
-Das Wasserbaugesetz vom 23. März 1969 91 wird wie folgt geändert:
+Das Wasserbaugesetz vom 23. März 1969 92 wird wie folgt geändert:
 
 Art. 24 Abs. 2 und Art. 25 werden aufgehoben.
 h) EG zum Schweizerischen Zivilgesetzbuch
 Art. 117.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
 
-1911 / 23. Juni 194292 wird wie folgt geändert:
+1911 / 23. Juni 194293 wird wie folgt geändert:
 
 Art. 43 Abs. 1 Ziff. 5 (neu).
 1 Als öffentlich-rechtliche juristische Personen (Art. 59 Abs. 1
@@ -1205,7 +1203,7 @@ ZGB) gelten:
 Art. 43 Abs. 3 wird aufgehoben.
 i) G über die Verwaltungsrechtspflege
 Art. 118.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 196593 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 196594 wird wie
 folgt geändert:
 
 Art. 41 lit. b Ziff. 6 und lit. c Ziff. 3 werden aufgehoben.
@@ -1215,13 +1213,13 @@ angefochten werden:
 c)Schätzungen:
 4.Entscheide der zuständigen Gemeindebehörde oder der
 Schätzungskommission im Kostenverlegungsverfahren nach
-Strassengesetz94;
+Strassengesetz95;
 Art. 45 Abs. 4 (neu).
 1 In Angelegenheiten der Fuss-, Wander- und Radwege stehen
 die gesetzlichen Rechtsbehelfe und Rechtsmittel auch den
 Vereinigungen von kantonaler Bedeutung zu, die sich in ideeller
 Weise den Fuss-, Wander- und Radwegen widmen.
-Art. 59 Abs. 1 lit. c Ziff. 8bis (neu). 95
+Art. 59 Abs. 1 lit. c Ziff. 8bis (neu). 96
 cbis) solidarische Haftung
 
 Art. 96bis (neu).
@@ -1229,30 +1227,30 @@ Art. 96bis (neu).
 Mehrere für die gleiche Amtshandlung Gebührenpflichtige
 haften solidarisch, soweit die Behörde nichts anderes verfügt.
 k) G über die Strafrechtspflege
-Art. 119 96
+Art. 119 97
 Aufhebung bisherigen Rechts
 Art. 120.
 1 Es werden aufgehoben:
-a) das Gesetz über das Strassenwesen vom 17. März 193097;
+a) das Gesetz über das Strassenwesen vom 17. März 193098;
 b) der Grossratsbeschluss über Interpretation der Art. 1, 6 und 7 des
 Strassengesetzes (Zuständigkeit zum Entscheid über die Öffentlichkeit
-eines Weges) vom 25. Februar 194698;
+eines Weges) vom 25. Februar 194699;
 c) das Gesetz über die Finanzierung der Nationalstrassen vom 6. März
-196199;
+1961100;
 d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues
-vom 28. März 1949100.
+vom 28. März 1949101.
 Übergangsbestimmungen
 a) Strassenplan
 Art. 121.
 1
-Der Grossratsbeschluss über den Staatsstrassenplan 101 wird mit diesem
+Der Grossratsbeschluss über den Staatsstrassenplan 102 wird mit diesem
 Gesetz rechtsgültig.
 2 Der Gemeindestrassenplan wird innert zweier Jahre nach Vollzugsbeginn
-dieses Gesetzes öffentlich aufgelegt. Die Regierung 102 kann die Frist auf
+dieses Gesetzes öffentlich aufgelegt. Die Regierung 103 kann die Frist auf
 Gesuch verlängern.
 b) vorläufiger Strassenplan
 Art. 122.
-1 Die politische Gemeinde reicht dem zuständigen Departement 103 innert
+1 Die politische Gemeinde reicht dem zuständigen Departement 104 innert
 sechs Monaten nach Vollzugsbeginn dieses Gesetzes einen vorläufigen
 Strassenplan zur Genehmigung ein. Das Planverfahren nach diesem Gesetz
 wird nicht durchgeführt.
@@ -1298,15 +1296,15 @@ Art. 128.
 Finanzreferendum
 Art. 129.
 1 Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und
-Initiative104 dem obligatorischen Finanzreferendum.
+Initiative105 dem obligatorischen Finanzreferendum.
 
-Schlussbestimmung des Nachtragsgesetzes vom 20. Juni 1997105.
+Schlussbestimmung des Nachtragsgesetzes vom 20. Juni 1997106.
 II.
 
 Im Strassengesetz vom 12. Juni 1988 wird «Regierungsrat» unter Anpassung
 an den Text durch «Regierung» ersetzt.
 
-Schlussbestimmungen des III. Nachtrags vom 8. Januar 2004106.
+Schlussbestimmungen des III. Nachtrags vom 8. Januar 2004107.
 I.
 2.
 Im Strassengesetz vom 12. Juni 1988 werden unter Anpassung an den Text
@@ -1324,7 +1322,8 @@ II Ziff. 2 des III. NG zum BauG vom 1. Dezember 1996, nGS 32-21 (sGS
 
 34-114; Abschnitt II des IV. NG zum SVAG vom 8. November 2001, nGS
 36-87 (sGS 711.70); III. Nachtrag vom 8. Januar 2004, nGS 39-45;
-IV. Nachtrag vom 8. Januar 2004, nGS 39-46.
+IV. Nachtrag vom 8. Januar 2004, nGS 39-46; Abschnitt II Ziff. 16 des III.
+Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 2 ABl 1986, 1585 und 1706.
 3 sGS 111.1.
 4 SR 725.11.
@@ -1393,8 +1392,8 @@ Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 61 Fassung gemäss III. Nachtrag.
 62 Fassung gemäss NG.
 63 Siehe StrV, sGS 732.11.
-64 Fassung gemäss III. Nachtrag.
 
+64 Fassung gemäss III. Nachtrag.
 65 Fassung gemäss III. Nachtrag.
 66 sGS 731.1.
 67 Fassung gemäss III. Nachtrag.
@@ -1410,30 +1409,31 @@ Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 77 Fassung von Abs. 1 gemäss NG.
 78 sGS 731.1.
 79 Eingefügt durch NG.
-80 sGS 125.1.
-81 sGS 713.1.
-82 sGS 151.2.
-83 sGS 633.1.
-84 sGS 732.1.
-85 sGS 633.1.
-86 sGS 711.70.
-87 sGS 732.1.
-88 sGS 713.1.
-89 sGS 731.1.
-90 sGS 732.1.
-91 sGS 734.11.
-92 sGS 911.1.
-93 sGS 951.1.
-94 sGS 732.1.
-95 Überholt durch III. NG zum VRP, nGS 21-27 (sGS 951.1.):
-96 Überholt durch Art. 346 StP, sGS 962.1.
-97 sGS 732.1.
-98 sGS 732.11.
-99 sGS 732.3.
-100 sGS 732.5.
-101 sGS 732.15.
-102 Fassung gemäss NG.
-103 Baudepartement, Art. 25 lit. a GeschR, sGS 141.3.
-104 sGS 125.1.
-105 nGS 32-61
-106 nGS 39-45
+80 Geändert durch III. Nachtrag zum StP.
+81 sGS 125.1.
+82 sGS 713.1.
+83 sGS 151.2.
+84 sGS 633.1.
+85 sGS 732.1.
+86 sGS 633.1.
+87 sGS 711.70.
+88 sGS 732.1.
+89 sGS 713.1.
+90 sGS 731.1.
+91 sGS 732.1.
+92 sGS 734.11.
+93 sGS 911.1.
+94 sGS 951.1.
+95 sGS 732.1.
+96 Überholt durch III. NG zum VRP, nGS 21-27 (sGS 951.1.):
+97 Überholt durch Art. 346 StP, sGS 962.1.
+98 sGS 732.1.
+99 sGS 732.11.
+100 sGS 732.3.
+101 sGS 732.5.
+102 sGS 732.15.
+103 Fassung gemäss NG.
+104 Baudepartement, Art. 25 lit. a GeschR, sGS 141.3.
+105 sGS 125.1.
+106 nGS 32-61
+107 nGS 39-45
