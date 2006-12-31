@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.010"
 title: "Gesetz über die Unvereinbarkeit von Ämtern im Kanton Graubünden"
 lang: "rm"
-version: "2000-03-12"
-source: "https://www.lexfind.ch/tolv/50399/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50401/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9524"
 format: "pdf"
 ---
@@ -17,22 +17,17 @@ Art.
 
 Egualitad da las schlattainas
 
-Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa lescha sa refereschan a domaduas
+Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa lescha sa refereschan ad omaduas
 schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
 Art.
 
 1a 3
 
-Autoritads
-a) regenza
-
-Uffizis communals, cirquitals e districtuals sco er la commembranza en il cussegl grond èn incumpatibels cun l'uffizi d'in
-cusseglier guvernativ. Dal rest valan las disposiziuns d'incumpatibilitad da la constituziun chantunala. 4
 Art.
 
-2 5
+2 4
 
-b) autoritads giudizialas
+Autoritads giudizialas
 
 1 Per ils commembers da las dretgiras chantunalas e districtualas en uffizi cumplain sco er per ils presidents cirquitals en
 
@@ -44,31 +39,16 @@ l'administraziun chantunala.
 3 La commembranza en il cussegl grond è incumpatibla cun l'uffizi d'in derschader chantunal, administrativ u districtual
 
 sco er cun l'uffizi d'in president cirquital e da ses substitut.
-4 Ina persuna dastga appartegnair mo ad in'autoritad giudiziala.
+4 Ina persuna dastga appartegnair mo ad ina autoritad giudiziala.
 
 Art.
 
-3
+3 5
 
-Uffiziants ed emploiads chantunals
-a) incumpatibilitad tenor il dretg public
-
-Tgi che stat cun atgna persunalitad giuridica en ina relaziun da servetsch en uffizi cumplain tar il chantun u tar ses
-instituts, e quai tenor il dretg public u privat, na po betg esser a medem temp commember da l'assamblea federala, dal
-cussegl grond, da la regenza, da la dretgira chantunala, da la dretgira administrativa, dal cussegl da banca, da la
-cumissiun d'educaziun e da la cumissiun da sanitad.
 Art.
 
-4
+4 6
 
-b) incumpatibilitad tenor il dretg da persunal
-
-1 L'incumpatibilitad cun auters uffizis accessoris e cun occupaziuns accessorias che dovran bler temp regla il cussegl
-
-grond tras ordinaziun. 6
-2 In uffiziant u emploià en uffizi cumplain na dastga betg vegnir engrevgià cun dischavantatgs da dretg public, sche
-
-l'autoritad da permissiun al refusescha da surpigliar in uffizi accessori public.
 Art.
 
 5
@@ -76,7 +56,7 @@ Art.
 Entrada en vigur
 
 Questa lescha entra en vigur suenter l'acceptaziun dal pievel e remplazza la lescha davart l'incumpatibilitad d'uffizis e
-plazzas, promulgada ils 22 da fanadur 1836, revedida ils 19 da zercladur 1856. 7
+plazzas, promulgada ils 22 da fanadur 1836, revedida ils 19 da zercladur 1856 7 .
 annotaziun finala
 1
 
@@ -89,19 +69,19 @@ lectura), 417 (segunda lectura)
 
 3
 
-numeraziun dals artitgels tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l’art. 1
+abolì tenor l'art. 25 cifra 1 LORA, DG 170.300; entrà en vigur il 1. da schaner 2007
 
 4
 
-tenor l'art. 25 al. 3 CC, DG 110.100, na dastgan commembers da la regenza betg appartegnair a l'assamblea federala
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1
 
 5
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l’art. 1
+abolì tenor l'art. 71 cifra 3 da la lescha dal persunal, DG 170.400; entrà en vigur il 1. da schaner 2007
 
 6
 
-cf. ils art. 17 fin 17c OP, DG 170.400
+abolì tenor l'art. 71 cifra 3 da la lescha dal persunal, DG 170.400; entrà en vigur il 1. da schaner 2007
 
 7
 
