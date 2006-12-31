@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "365.11"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "1995-07-01"
-source: "https://www.lexfind.ch/tolv/9474/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/9476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2648"
 format: "pdf"
 ---
@@ -81,7 +81,7 @@ b. regelmässige Information über Ausbildungsbeiträge;
 GS 29.276, SGS 100
 GS 32.99, SGS 365
 
-55 - 1.9.1995
+78 - 1.1.2007
 
 §4
 Anmeldung
@@ -155,11 +155,29 @@ erziehungsberechtigten Elternteils bis 25'000 Fr. den Höchstbetrag erreichen un
 bei 60'000 Fr. den Mindestbetrag. Die Ermittlung erfolgt gemäss Anhang.
 3
 Einkommen und Vermögen des Bewerbers oder der Bewerberin sind angemessen zu berücksichtigten.
+1
+
+§ 91
+
+Verheiratete sowie in eingetragener Partnerschaft sich
+befindende Bewerber und Bewerberinnen
+1
+Im Rahmen der nachgewiesenen Kosten werden vom Höchstbetrag des Stipendiums in Abzug gebracht:
+a. das 12'000 Fr. übersteigende Netto-Einkommen des Bewerbers oder der
+Bewerberin und seines oder ihres Ehegatten oder seines eingetragenen
+Partners oder ihrer eingetragenen Partnerin;
+b. 5% des Grundbetrages, sofern er 90'000 Franken übersteigt.
 
 365.11
 
 4
+§ 10
 
+Bewerber und Bewerberinnen in Weiterbildung,
+Zweitausbildung oder Umschulung
+1
+Für Bewerber und Bewerberinnen in Weiterbildung, Zweitausbildung oder
+Umschulung aus wirtschaftlichen, gesundheitlichen oder anderen achtenswerten
 Gründen nach erster, anerkannter Berufsausbildung und mindestens zweijähriger
 finanzieller Unabhängigkeit durch eigene Erwerbstätigkeit oder gleichwertiger
 Familientätigkeit wird im Rahmen der nachgewiesenen Kosten aus dem betreibungsrechtlichen Grundbetrag, einem Anteil der Miete beziehungsweise des
@@ -174,17 +192,6 @@ b. 5% des Grundbetrages, sofern er 60'000 Franken übersteigt;
 
 Das Netto-Einkommen wird aus dem Bruttoeinkommen des Bewerbers oder der
 Bewerberin abzüglich allfälliger Alimente, Waisen- und Invalidenversicherungsrenten sowie der gesetzlichen Lohnabzüge ermittelt.
-
-1
-
-§9
-Verheiratete Bewerber und Bewerberinnen
-1
-Im Rahmen der nachgewiesenen Kosten werden vom Höchstbetrag des Stipendiums in Abzug gebracht:
-a. das 12'000 Fr. übersteigende Netto-Einkommen des Bewerbers oder der
-Bewerberin und seines oder ihres Ehegatten;
-b. 5% des Grundbetrages, sofern er 90'000 Franken übersteigt;
-
 C.
 
 Anerkennung
@@ -202,39 +209,37 @@ a. der Bund oder ein Kanton die Ausbildung durch die Ausrichtung von Bundesbezie
 b. die Ausbildung zu einem vom Bund oder dem Kanton Basel-Landschaft
 anerkannten Abschluss führt oder
 c. die Ausbildung sich eignet, die gesuchstellende Person zu einem bestimmten Berufsziel zu führen.
-D.
-
-Verschiedene Bestimmungen
 
 2
 
 Das Netto-Einkommen wird aus dem Bruttoeinkommen des Bewerbers oder der
-Bewerberin und seines oder ihres Ehegatten abzüglich allfälliger Alimente,
-Waisen- und Invalidenversicherungsrenten sowie Gewinnungskosten, Sozialabzüge und der gesetzlichen Lohnabzüge ermittelt.
-§ 10
+Bewerberin und seines oder ihres Ehegatten oder seines eingetragenen Partners
+oder ihrer eingetragenen Partnerin abzüglich allfälliger Alimente, Waisen- und
+Invalidenversicherungsrenten sowie Gewinnungskosten, Sozialabzüge und der
+gesetzlichen Lohnabzüge ermittelt
 
-Bewerber und Bewerberinnen in Weiterbildung,
-Zweitausbildung oder Umschulung
 1
-Für Bewerber und Bewerberinnen in Weiterbildung, Zweitausbildung oder
-Umschulung aus wirtschaftlichen, gesundheitlichen oder anderen achtenswerten
-55 - 1.9.1995
+
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+
+78 - 1.1.2007
+
+D.
+
+Verschiedene Bestimmungen
 
 § 12
 Massgeblicher Indexstand
 Massgeblich ist der Indexstand des Landesindexes der Konsumentenpreise vom
 1. Juli 1995 (Basis Mai 1993 = 100).
-§ 13
-Änderung bisherigen Rechts
-Die Dienstordnung vom 3. April 19901 des Direktionssekretariates der Erzie1
-
-GS 30.277, SGS 146.12
 
 365.11
 
 5
-hungs- und Kulturdirektion wird wie folgt geändert: ...1
 
+§ 13
+Änderung bisherigen Rechts
+Die Dienstordnung vom 3. April 1990 1 des Direktionssekretariates der Erziehungs- und Kulturdirektion wird wie folgt geändert: ...2
 § 14
 Inkrafttreten
 1
@@ -264,9 +269,11 @@ Stipmax = Stipendienmaximum
 Stipmin = Stipendienminimum
 
 1
+2
 
+GS 30.277, SGS 146.12
 GS 32.183
 
-55 - 1.9.1995
+78 - 1.1.2007
 
 + Stipmin
