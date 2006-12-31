@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "925.11"
 title: "Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/104009/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19997"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Vollziehungsverordnung
 zum eidgenössischen Tierseuchengesetz
 vom 21. November 19891)
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 49 ff. des Gesetzes über das Gesundheitswesen im Kanton Zug
-in der Fassung vom 26. Januar 19892) und in Vollziehung des eidgenössischen
-Tierseuchengesetzes vom 1. Juli 1966 (TSG)3), der eidgenössischen Tierseuchenverordnung vom 15. Dezember 1967 (TSV)4) sowie von § 32 der interkantonalen Übereinkunft über den Viehhandel vom 13. September 1943
-(Viehhandelskonkordat)5),
+gestützt auf Art. 59 des eidgenössischen Tierseuchengesetzes (TSG) vom
+1. Juli 19662), die eidgenössische Tierseuchenverordnung (TSV) vom 27. Juni
+19953) sowie § 32 der interkantonalen Übereinkunft über den Viehhandel
+(Viehhandelskonkordat) vom 13. September 19434),
 beschliesst:
 1. Abschnitt
 Organisation
@@ -27,9 +27,9 @@ Organe
 Das Tierseuchengesetz vom 1. Juli 1966 und die eidgenössische Tierseuchenverordnung vom 15. Dezember 1967 werden durch folgende Organe
 vollzogen:
 g) den Bieneninspektor
-a) die Gesundheitsdirektion6)
+a) die Gesundheitsdirektion5)
 b) den Kantonstierarzt
-h) … 7)
+h) …6)
 c) die Kontrolltierärzte
 i) den Wasenmeister
 d) die Tierärzte
@@ -38,23 +38,21 @@ e) die Fleischschauer
 l) die Polizei
 f) die Viehinspektoren
 GS 23, 467
-BGS 821.1
-3)
 SR 916.40
-4)
+3)
 SR 916.401
 1)
 2)
 
 BGS 925.21
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-7)
-Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
-5)
 6)
+Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
+4)
+5)
 
 1
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 925.11
 §2
@@ -134,7 +132,7 @@ Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 3
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 925.11
 2
@@ -188,9 +186,46 @@ BGS 925.21
 § 17
 Wanderschafherden
 Das Treiben von Wanderschafherden über das Gebiet mehrerer Gemeinden zum Zwecke der Aufätzung von Futter bedarf einer Bewilligung des Kantonstierarztes.
-§ 18
-Hundekontrolle
-Die Gemeinden beziehen bei der Staatskasse die Kontrollmarken und geben diese gegen Entrichtung einer Gebühr an die Tierhalter ab.
+§ 181)
+Kennzeichnung und Registrierung der Hunde
+1
+Alle Hunde sind nach den Vorschriften der Tierseuchengesetzgebung des
+Bundes zu kennzeichnen und zu registrieren.
+2
+Melde- und Registrierungsstelle für die mit der Kennzeichnung erhobenen Daten ist die Animal Identity Service AG (ANIS).
+§ 18a1)
+Zugriffsberechtigungen
+1
+Zum Vollzug der Tierseuchen- und Tierschutzgesetzgebung, zur Kontrolle der Hunde und Hundehaltungen, zur Erhebung der Hundesteuer sowie
+für polizeiliche Ermittlungen dürfen diejenigen registrierten Daten verwendet
+werden, welche für die jeweilige Aufgabenerfüllung erforderlich sind.
+2
+Das kantonale Veterinäramt und die Einsatzleitzentrale der Zuger Polizei erhalten kostenlosen Zugang zu den registrierten Daten über alle Hundehaltungen im Kanton, die Einwohnergemeinden über alle Hundehaltungen in
+ihrer Gemeinde.
+3
+Kostenlosen Zugang zur Datenbank für die Abfrage von einzelnen
+Kennzeichnungsnummern erhalten das kantonale Veterinäramt, das Amt für
+Fischerei und Jagd, die im Kanton tätigen Tierärztinnen und Tierärzte, die Polizeidienststellen, die Einwohnergemeinden und die kantonale Meldestelle
+für Findeltiere.
+§ 18b1)
+Gebühren
+1
+Die Kosten für die Kennzeichnung und die Registrierung trägt die Hundehalterin oder der Hundehalter.
+2
+Die Tierärztin oder der Tierarzt stellt der Halterin oder dem Halter die
+Registrierungsgebühr zusammen mit den Kosten der Kennzeichnung des
+Hundes in Rechnung. Die Registrierungsgebühr ist an die ANIS zu überweisen.
+3
+Die ANIS kann für telefonische Auskünfte an Hundehalterinnen und
+Hundehalter sowie andere Private ausserhalb der Bürozeiten eine gebührenpflichtige Telefonnummer betreiben (max. Fr. 1.50 in der Minute).
+1)
+
+Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 873); in Kraft am 1. Jan. 2007.
+
+5
+2. A. – 1. 1. 2007 – 0
+
+925.11
 § 19
 Schlachtanlagen
 Die Pläne für den Bau neuer und die erhebliche Änderung bestehender
@@ -216,14 +251,6 @@ Tierfutter
 Betriebe und Personen bedürfen einer Bewilligung des Kantonstierarztes bei folgender Abfallverwertung von Tierfutter:
 a) zum Füttern von Schweinen mit Abfällen aus Lebensmittelgschäften, Gemüsehandlungen sowie Betrieben des Gastgewerbes und anderen kollektiven Haushaltungen;
 b) zum Füttern von Fleischfressern (Hunde, Katzen, Pelztiere, Tiere in zoologischen Gärten und Menagerien sowie Mastfische) mit Tierkörpern.
-1)
-
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-
-5
-1. 4. 2006 - 31
-
-925.11
 2
 Der Kantonstierarzt kann Zentrifugier- und Butterfabrikationsbetriebe
 von der Pasteurisationspflicht befreien, wenn es die Verhältnisse rechtfertigen.
@@ -232,6 +259,13 @@ Künstliche Besamung
 Der Kantonstierarzt überwacht die Ausübung der künstlichen Besamung
 und erteilt die Bewilligungen.
 
+1)
+
+6
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+
+925.11
 § 23
 Gewerbsmässige Klauenpflege
 1
@@ -240,6 +274,7 @@ Die gewerbsmässige Ausübung des Klauenschneiders bedarf einer Bewilligung des 
 Die Bewerber müssen über einen guten Leumund verfügen, sich über
 einen Klauenpflegekurs mit erfolgreichem Prüfungsabschluss ausweisen und
 die erforderlichen Instrumente besitzen.
+
 3. Abschnitt
 Bekämpfungsmassnahmen
 § 24
@@ -260,22 +295,23 @@ Bestände oder gebietsweise, obligatorisch erklären.
 Wenn der Kantonstierarzt solche oder organisatorische Massnahmen angeordnet hat, weil dies kostengünstiger ist als die Ausmerzung der Tiere, trägt
 der Kanton die entsprechenden Kosten, sofern die Massnahmen im Zusammenhang mit Tierseuchen angeordnet wurden, bei denen gemäss eidgenössischer Tierseuchengesetzgebung Anspruch auf Entschädigungen für
 Tierverluste besteht.
-1)
-
-6
-
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-
-925.11
 3
 Laborkosten für die Abklärung von ansteckenden Krankheiten im Rahmen der Seuchenbekämpfung können vom Kanton übernommen werden. Der
 Kantonstierarzt stellt Antrag an die Gesundheitsdirektion1).
 4
 Für die Impfungen im Zusammenhang mit der Alpung wird der Impfstoff (Einstandspreis) dem Kontrolltierarzt vergütet.
+1)
 
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+
+7
+2. A. – 1. 1. 2007 – 0
+
+925.11
 § 26
 Entschädigung für Tierverluste
-Tierverluste, die auf eine in der eidgenössischen Tierseuchengesetzgebung bezeichnete Tierseuche zurückzuführen sind, werden gemäss den Bestimmungen der Gesetzgebung über den Tierseuchenfonds2) entschädigt.
+Tierverluste, die auf eine in der eidgenössischen Tierseuchengesetzgebung bezeichnete Tierseuche zurückzuführen sind, werden gemäss den Bestimmungen der Gesetzgebung über den Tierseuchenfonds1) entschädigt.
+
 4. Abschnitt
 Straf-, Rechtsschutz- und Schlussbestimmungen
 § 27
@@ -285,60 +321,58 @@ Widerhandlungen gegen die Vorschriften der Tierseuchenbekämpfung
 werden nach den Strafbestimmungen der eidgenössischen Tierseuchengesetzgebung geahndet.
 2
 Die Zuständigkeit und das Verfahren richten sich nach den entsprechenden Bestimmungen des Gesetzes über die Organisation der Gerichtsbehörden
-vom 3. Oktober 19403) und der Strafprozessordnung für den Kanton Zug vom
-3. Oktober 19404).
+vom 3. Oktober 19402) und der Strafprozessordnung für den Kanton Zug vom
+3. Oktober 19403).
 § 28
 Zustellung der Urteile
-Sämtliche im Kanton Zug in Anwendung des Tierseuchengesetzes ergangenen Urteile, Strafentscheide der Gerichtsbehörde und Einstellungsbeschlüsse sind der Bundesanwaltschaft5) und der Sanitätsdirektion zuzustellen.
+Sämtliche im Kanton Zug in Anwendung des Tierseuchengesetzes ergangenen Urteile, Strafentscheide der Gerichtsbehörde und Einstellungsbeschlüsse sind der Bundesanwaltschaft4) und der Sanitätsdirektion zuzustellen.
 § 29
 Rechtsschutz
 1
 Gegen Verfügungen der Organe der Tierseuchenbekämpfung kann innert
 20 Tagen seit der Zustellung bei der verfügenden Stelle schriftlich Einsprache
 erhoben werden.
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+2
+Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz5).
+
 BGS 925.16
-3)
 BGS 161.1
-4)
+3)
 BGS 321.1
-5)
+4)
 SR 312.3
+5)
+BGS 162.1
 1)
 2)
 
-7
-1. 4. 2006 - 31
+8
 
 925.11
-2
-Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz1).
-
 § 30
 Inkrafttreten, Aufhebung bisherigen Rechts
 1
 Diese Vollziehungsverordnung tritt nach Genehmigung durch den
 Bundesrat auf den 1. Januar 1990 in Kraft.
 2
-Auf diesen Zeitpunkt werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die kantonale Vollziehungsverordnung über die Bekämpfung von Tierseuchen vom 6. Dezember 19682) mit den
-bisherigen Änderungen vom 1. März 19763), 3. Januar 19784) und 14. November 19785) sowie die Verordnung über die Bekämpfung von Bienenseuchen
-vom 10. Januar 19616).
+Auf diesen Zeitpunkt werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die kantonale Vollziehungsverordnung über die Bekämpfung von Tierseuchen vom 6. Dezember 19681) mit den
+bisherigen Änderungen vom 1. März 19762), 3. Januar 19783) und 14. November 19784) sowie die Verordnung über die Bekämpfung von Bienenseuchen
+vom 10. Januar 19615).
 Vom Schweizerischen Bundesrat genehmigt am 29. Januar 1990
 
-BGS 162.1
 GS 19, 523
-3)
 GS 20, 643
-4)
+3)
 GS 21, 111
-5)
+4)
 GS 21, 211
-6)
+5)
 GS 18, 157
 1)
 2)
 
-8
+9
+2. A. – 1. 1. 2007 – 0
 
 925.11
 Anhang 1
@@ -376,6 +410,7 @@ Gebührentarif
 II. Verkehrsscheine
 II. Kontrollmarken
 für Hunde
+10
 
 Bundesrecht
 
@@ -407,8 +442,6 @@ Art. 47 ff. TSG
 
 Art. 11 TSV
 Art. 10.2 TSV
-9
-1. 4. 2006 - 31
 
 925.11
 Anhang 2
@@ -416,7 +449,6 @@ Anhang 2
 Gebührentarif
 zur Vollziehungsverordnung zum Tierseuchengesetz
 vom 21. November 1989
-
 I. Verkehrsscheine
 Es gelten folgende Verkehrsschein-Gebühren für den Tierhalter:
 Formular A
@@ -459,17 +491,28 @@ Bienenvölker, Schwärme, Begattungsvölkchen und Königinnen:
 Fr. 2.–
 – Taxe für jedes weitere
 Fr. –.60
+II. Registrierungsgebühren für Hunde1)
+Die Gebühr für die Registrierung eines Hundes beträgt Fr. 25.– zuzüglich Mehrwertsteuer. Die Gebühr ist indexiert und basiert auf dem Landesindex der Konsumentenpreise von 98,5 Punkten (Dezember 2005 = 100 Punkte). Sie kann jährlich an die Teuerung angepasst werden.
+1
 
-II. Kontrollmarke für Hunde
-1. Kontrollmarkengebühr pro Hund/Jahr
-2. Der Ausgabestelle (Einwohnergemeinde) verbleibt
-als Umtriebsentschädigung
-10
+1)
 
-Fr. 10.–
-Fr. 2.–
+Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 873); in Kraft am 1. Jan. 2007.
+
+11
+2. A. – 1. 1. 2007 – 0
 
 925.11
+Keine Gebühren werden erhoben für:
+a) Blindenführhunde;
+b) Hunde, die im Auftrag eines Tierheims gekennzeichnet werden;
+c) Hunde, die bei der ANIS bereits registriert sind.
+3
+Werden die Kennzeichnungsdaten von der Tierärztin oder dem Tierarzt
+der ANIS in geeigneter Form elektronisch übermittelt, erhält die Tierärztin
+oder der Tierarzt Fr. 5.– der Registrierungsgebühr.
+2
+
 III. Bewilligungen
 Für die Ausstellung nachstehender Bewilligungen werden folgende Gebühren
 erhoben:
@@ -490,8 +533,7 @@ Fr. 30.–
 Fr. 30.– bis
 Fr. 200.–
 
-11
-1. 4. 2006 - 31
+12
 
 925.11
 Anhang 3
@@ -528,4 +570,5 @@ Die Gesundheitsdirektion2) ist für den Einzug besorgt.
 BGS 925.21
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
-12
+13
+2. A. – 1. 1. 2007 – 0
