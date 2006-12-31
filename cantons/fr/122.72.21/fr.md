@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/20959/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -141,8 +141,7 @@ Justice
 Gendarmerie
 Sûreté
 Services généraux
-Prison centrale
-
+Prisons
 3
 
 Personnel de l'Etat, classification des fonctions – A
@@ -333,7 +332,6 @@ Service archéologique
 Service cantonal des contributions
 Service de l’informatique et des télécommunications
 Université
-
 ———————
 
 Classification des fonctions du personnel de l’Etat de
@@ -907,10 +905,10 @@ CL
 Chef/fe de secteur
 Chef/fe des services généraux adjoint/e
 Chef/fe des services généraux
-Prison centrale
-Surveillant/e
-Gardien/ne-chef/fe remplaçant/e
-Gardien/ienne-chef
+Prisons
+Agent/e de détention
+Surveillant/e-chef/fe remplaçant/e
+Surveillant/e-chef/fe
 Etablissements de Bellechasse (EB)
 Surveillant/e EB
 Responsable de secteur EB
@@ -1688,7 +1686,6 @@ Collaborateur/trice scientifique IAG
 15–18
 18–22
 25–26
-
 19
 
 122.72.21
@@ -1792,7 +1789,6 @@ m
 21
 22
 27–31
-
 20
 
 122.72.21
@@ -1906,7 +1902,6 @@ m
 m
 m
 m
-
 21
 
 122.72.21

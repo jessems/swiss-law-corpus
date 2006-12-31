@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/20959/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -71,13 +71,17 @@ gewisse Funktionen Selektionsklassen zuweisen, die nicht an die
 Funktionsklassen angrenzen. Die Aufstellung dieser Funktionen ist
 Gegenstand eines besonderen Beschlusses.
 Art. 5
+
 Einreihung innerhalb der Bandbreiten
+
 1 Werden einer Referenzfunktion mehrere Funktionsklassen zugewiesen,
+
 so wird die Einreihung innerhalb der Bandbreite vom Staatsrat
 vorgenommen.
 2 Diese Einreihung wird in Richtlinien festgehalten, die vom Staatsrat
 genehmigt und den Anstellungsbehörden sowie dem Amt für Personal und
 Organisation zugestellt werden.
+
 Art. 6
 Zuordnung der Arbeitsstellen
 Jede Arbeitsstelle wird einer Referenzfunktion und einer Funktionsklasse
@@ -143,7 +147,7 @@ Justiz
 Gendarmerie
 Sicherheitspolizei
 Allgemeine Dienste
-Zentralgefängnis
+Gefängnisse
 Anstalten von Bellechasse (AB)
 
 3 00
@@ -289,7 +293,6 @@ Gesetz über die Besoldungen des Staatspersonals
 Hochschulausbildung
 Hochschule für Technik und Architektur
 Höhere Technische Lehranstalt
-
 5
 
 Staatspersonal, Einreihung der Funktionen – B
@@ -723,7 +726,8 @@ Gerichtsschreiber-Adjunkt/in beim
 Bezirksgericht
 Gerichtsschreiber-Adjunkt/in beim
 Kantonsgericht oder beim Verwaltungsgericht
-Gerichtsschreiber/in bei der Jugendstrafkammer
+Gerichtsschreiber/in bei der
+Jugendstrafkammer
 Chefgerichtsschreiber/in beim Bezirksgericht
 Chefgerichtsschreiber/in beim Kantonsgericht
 oder beim Verwaltungsgericht
@@ -785,7 +789,6 @@ a
 
 22–24
 24–26
-
 10
 
 Staatspersonal, Einreihung der Funktionen – B
@@ -927,10 +930,10 @@ Sektorchef/in
 Stellvertretender Chef Allgemeine Dienste/
 Stellvertretende Chefin Allgemeine Dienste
 Chef/in Allgemeine Dienste
-Zentralgefängnis
-Aufseher/in
-Stellvertretende/r Chefgefängniswärter/in
-Chefgefängniswärter/in
+Gefängnisse
+Fachfrau/-mann für Justizvollzug
+Stellvertretende/r Oberaufseher/in
+Oberaufseher/in
 Anstalten von Bellechasse (AB)
 Aufseher/in AB
 Sektorchef/in AB
@@ -1012,19 +1015,9 @@ Sektorchef/in HTA
 Abteilungsvorsteher/in HTA
 Pädagogische Hochschule (PH)
 
-122.72.21
-KL
-
-17–20
-22–24
-29
-
-Instrumentallehrer/in PH
-
-17–18
-
 060
 
+Instrumentallehrer/in PH
 Praxisausbildner/in PH
 
 080
@@ -1069,14 +1062,21 @@ Berufsschuldirektor/in
 Mittelschuldirektor/in
 Konservatorium
 
+122.72.21
+KL
+
+17–20
+22–24
+29
+17–18
+
+a
+
 Entlöhnung
 durch
 Entschädigung
 28–29
 29–30
-
-a
-
 22–24
 25
 26–27
