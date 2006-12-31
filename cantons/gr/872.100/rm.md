@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den Öffentlichen Verkehr im Kanton Graubünden"
 lang: "rm"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/40800/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40808/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
 format: "pdf"
 ---
@@ -431,8 +431,8 @@ Art.
 
 Liberaziun da taglia
 
-1 Per la liberaziun da taglia da las viafiers federalas svizras e da la PTT 5 vala il dretg federal.
-2 La viafier retica e la viafier Furca-Alpsu 6 èn liberadas da tut las taglias chantunalas e communalas.
+1 Per la liberaziun da taglia da las viafiers federalas svizras e da la PTT5 vala il dretg federal.
+2 La viafier retica e la viafier Furca-Alpsur 6 èn liberadas da tut las taglias chantunalas e communalas.
 3 La liberaziun da taglia da las ulteriuras interpresas publicas da transport sin via sa drizza tenor lescha chantunala da
 
 taglia 7 .
@@ -451,7 +451,7 @@ Art.
 Cussegl grond
 
 1 Cun il preventiv fixescha il cussegl grond la contribuziun per promover il traffic public.
-2 Il referendum da finanzas facultativ u obligatori tenor la constituziun chantunala 8 resta resalvà per:
+2 Il referendum da finanzas facultativ u obligatoric tenor la constituziun chantunala 8 resta resalvà per:
 
 a)
 
@@ -488,11 +488,11 @@ la concessiun da contribuziuns per binaris da colliaziun (art 28 al. 1).
 
 2 Sche las vischnancas participadas na vegnan betg da sa cunvegnir davart l'introducziun e la finanziaziun da
 
-prestaziuns che na vegan sustegnidas ni dal chantun ni da la PTT 9 (art. 15 al. 2 e 3) u da manaschis d'emprova dals
+prestaziuns che na vegnan sustegnidas ni dal chantun ni da la PTT 9 (art. 15 al. 2 e 3) u da manaschis d'emprova dals
 servetschs publics da transport sin via (art. 20 al. 1), po la regenza prender las disposiziuns necessarias.
-3 La regenza segirescha il dretg da cogestiun tar interpressas da traffic sustegnidas e s'exprima davart concessiuns da
+3 La regenza segirescha il dretg da cogestiun tar interpresas da traffic sustegnidas e s'exprima davart concessiuns da las
 
-las intepresas da viafier.
+interpresas da viafier.
 Art.
 
 37
@@ -506,6 +506,19 @@ designescha el in post spezialisà.
 
 da construcziun da las interpresas da viafier e fa cunvegnas cun terzas persunas.
 3 Resalvada resta la cumpetenza da la regenza en il rom da l'urden da finanzas chantunal.
+
+Art.
+
+37a 10))
+
+Meds legals
+
+1 Cunter decisiuns dal departament davart la garanzia u davart la refusa da contribuziuns po vegnir fatg recurs
+
+administrativ tar la regenza.
+2 Davart la garanzia u davart la refusa da contribuziuns, per las qualas i n'exista nagin dretg legal, decida la regenza
+
+definitivamain.
 
 2.
 Art.
@@ -528,20 +541,20 @@ Art.
 Procedura d'urari
 
 La regenza elegia las autoritads per far la procedura d'urari, fixescha las regiuns d'urari e regla la procedura chantunala.
+
 VII.
 
-Disposiziun transitoria, aboliziun dal dretg vertent ed entrada en vigur
+Disposiziun transitorica, aboliziun dal dretg vertent ed entrada en vigur
 
 Art.
 
 40
 
-Disposiziun transitoria
+Disposiziun transitorica
 
-1 Consorzis tariffars existens pon vegnir sustegnids dal chantun, uschenavant che las interpresas da traffic participadas
+1 Consorzis tariffars existents pon vegnir sustegnids dal chantun, uschenavant che las interpresas da traffic participadas
 
 han ina tariffaziun adequata.
-
 2 Per fixar ils custs imputabels vala l'artitgel 24.
 3 Il chantun surpiglia maximalmain 50 pertschient dals custs imputabels.
 
@@ -554,21 +567,21 @@ Aboliziun dal dretg vertent
 Tut ils relaschs e conclus che cuntrafan a questa lescha vegnan abolids il mument da l'entrada en vigur, spezialmain:
 a)
 
-la lescha introductiva tar la lescha federala da viafier dals 3 d'avrigl 1960 10 ;
+la lescha introductiva tar la lescha federala da viafier dals 3 d'avrigl 1960 11 ;
 
 b)
 
 la lescha concernent la participaziun dal chantun a la cumplettaziun da la rait da viafier a binari stretg dal Grischun
-dals 20 da zercladur 1897 11 ;
+dals 20 da zercladur 1897 12 ;
 
 c)
 
 las disposiziuns executivas dal cussegl grond tar la lescha da viafier dal chantun Grischun dals 22 da matg
-1902 12 ;
+1902 13 ;
 
 d)
 
-la lescha davart l'imposiziun da taglia per las viafiers en il chantun Grischun dals 3 da november 1895 13 .
+la lescha davart l'imposiziun da taglia per las viafiers en il chantun Grischun dals 3 da november 1895 14 .
 
 Art.
 
@@ -576,11 +589,11 @@ Art.
 
 Entrada en vigur
 
-Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data da l'entrada en vigur 14 .
+Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data da l'entrada en vigur 15 .
 annotaziun finala
 1
 
-DG 110.100
+en la nova CC art. 82 al. 3; DG 110.100
 
 2
 
@@ -592,15 +605,15 @@ CS 742.101
 
 4
 
-uss "La posta svizra"
+ussa "La posta svizra"
 
 5
 
-uss "La posta svizra"
+ussa "La posta svizra"
 
 6
 
-uss "viafier Matterhorn Gottard"
+ussa "viafier Matterhorn Gottard"
 
 7
 
@@ -612,24 +625,29 @@ DG 110.100
 
 9
 
-uss "La posta svizra"
+ussa "La posta svizra"
 
 10
 
-DG 873.100; CUL 1960, 124; CUL 1977, 242
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3327; entrà en
+vigur il 1. da schaner 2007
 
 11
 
-DG 873.200; vDG 1314
+DG 873.100; CUL 1960, 124; CUL 1977, 242
 
 12
 
-DG 873.210; vDG 1317
+DG 873.200; vDG 1314
 
 13
 
-DG 873.300; vDG 1321
+DG 873.210; vDG 1317
 
 14
+
+DG 873.300; vDG 1321
+
+15
 
 messa en vigur cun CR dals 17 da matg 1993 per il 1. da schaner 1994

@@ -3,15 +3,15 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den Öffentlichen Verkehr im Kanton Graubünden"
 lang: "it"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/40800/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40808/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
 format: "pdf"
 ---
 
 872.100 Legge sui trasporti pubblici nel Cantone dei Grigioni (LTP)
 accettata dal Popolo il 3 marzo 1993 1
-in base all'art 42bis della Costituzione cantonale 2
+in base all'art. 42bis della Costituzione cantonale 2
 A.
 Art.
 
@@ -137,7 +137,7 @@ Forme di infrastruttura:
 1 In ogni comprensorio di una linea si fa la distinzione tra infrastruttura di base, infrastruttura complementare e
 
 infrastruttura dettagliata.
-2 I comuni hanno diritto a un'adeguata infrastruttura di base e complementare.
+3 I comuni hanno diritto a un'adeguata infrastruttura di base e complementare.
 3 Il Governo decide in merito al diritto d'urbanizzazione di frazioni di comuni.
 
 Art.
@@ -499,6 +499,17 @@ apposito ufficio.
 costruzione di imprese ferroviarie e stipula convenzioni con terzi.
 3 Resta riservata la competenza del Governo nell'ambito dell'ordinamento finanziario cantonale.
 
+Art.
+
+37a 9
+
+Rimedi giuridici
+
+1 Le decisioni del Dipartimento sulla garanzia o sul rifiuto di sussidi possono essere impugnate con ricorso
+
+amministrativo dinanzi al Governo.
+2 Il Governo decide in via definitiva sulla garanzia o sul rifiuto di sussidi ai quali non esiste un diritto legale.
+
 II.
 Art.
 
@@ -522,9 +533,11 @@ Procedura per l'allestimento degli orari
 Il Governo nomina l'autorità per l'esecuzione della procedura per l'allestimento degli orari, stabilisce le regioni per le quali
 viene allestito un determinato orario e ne disciplina la rispettiva procedura cantonale.
 G.
-Art.
 
 Disposizione transitoria, abrogazioni e messa in vigore
+
+Art.
+
 40
 
 Disposizione transitoria
@@ -535,7 +548,6 @@ abbiano una configurazione adeguata delle tariffe.
 2 Per la determinazione dei costi computabili fa stato l'articolo 24. Il Cantone si assume al massimo il 50 percento dei
 
 costi computabili.
-
 Art.
 
 41
@@ -546,20 +558,20 @@ Tutti gli atti legislativi e i decreti in contraddizione con la presente legge v
 segnatamente:
 a)
 
-la legge d'introduzione della legge federale sulle ferrovie del 3 aprile 1960 9 ;
+la legge d'introduzione della legge federale sulle ferrovie del 3 aprile 1960 10 ;
 
 b)
 
 la legge concernente la partecipazione del Cantone al compimento della rete delle ferrovie grigioni a scartamento
-ridotto del 20 giugno 1897 10 ;
+ridotto del 20 giugno 1897 11 ;
 
 c)
 
-le disposizioni per l'applicazione della legge sulle strade ferrate grigioni del 22 maggio 1902 11 ;
+le disposizioni per l'applicazione della legge sulle strade ferrate grigioni del 22 maggio 1902 12 ;
 
 d)
 
-la legge sull'imposizione delle ferrovie del Cantone Grigione del 3 novembre 1895 12 .
+la legge sull'imposizione delle ferrovie del Cantone Grigione del 3 novembre 1895 13 .
 
 Art.
 
@@ -567,7 +579,7 @@ Art.
 
 Messa in vigore
 
-Dopo l'accettazione della presente legge da parte del Popolo il Governo fissa la data della messa in vigore. 13
+Dopo l'accettazione della presente legge da parte del Popolo il Governo fissa la data della messa in vigore. 14
 Note finali
 1
 
@@ -603,20 +615,25 @@ CSC 110.100
 
 9
 
-CSC 873.100; RC 1960, 124
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3419; entrata in vigore il
+1° gen. 2007
 
 10
 
-CSC 873.200; PDG 491
+CSC 873.100; RC 1960, 124
 
 11
 
-CSC 873.210; RC, 290
+CSC 873.200; PDG 491
 
 12
 
-CSC 873.300; PDG 494
+CSC 873.210; RC, 290
 
 13
+
+CSC 873.300; PDG 494
+
+14
 
 Dichiarata in vigore per il 1o gen. 1994 con DG 17 mag. 1993

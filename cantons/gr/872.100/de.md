@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den Öffentlichen Verkehr im Kanton Graubünden"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/40800/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ Geltungsbereich und Zweck
 
 Geltungsbereich
 
-Diesem Gesetz unterstehen die im Kanton Graubünden unabhängig von ihrer Rechtsform auf dem Gebiete
-des öffentlichen Verkehrs tätigen Transportunternehmen.
+Diesem Gesetz unterstehen die im Kanton Graubünden unabhängig von ihrer Rechtsform auf dem Gebiete des
+öffentlichen Verkehrs tätigen Transportunternehmen.
 Art.
 
 2
@@ -204,8 +204,8 @@ Art.
 
 Ausschluss von kantonalen Beiträgen
 
-Für marktwirtschaftliche Leistungen werden keine Beiträge ausgerichtet. Sie fallen in den Verantwortungsbereich
-der öffentlichen Strassentransportdienste. Dazu gehören namentlich Skibusse und Leistungen, die vorwiegend dem
+Für marktwirtschaftliche Leistungen werden keine Beiträge ausgerichtet. Sie fallen in den Verantwortungsbereich der
+öffentlichen Strassentransportdienste. Dazu gehören namentlich Skibusse und Leistungen, die vorwiegend dem
 Tourismusverkehr dienen.
 
 Art.
@@ -512,6 +512,19 @@ bezeichnet hiefür eine Fachstelle.
 Eisenbahnunternehmen und trifft Vereinbarungen mit Dritten.
 3 Vorbehalten bleibt die Zuständigkeit der Regierung im Rahmen der kantonalen Finanzordnung.
 
+Art.
+
+37a 10
+
+Rechtsmittel
+
+1 Entscheide des Departements über die Zusicherung oder Verweigerung von Beiträgen können mit
+
+Verwaltungsbeschwerde an die Regierung weitergezogen werden.
+2 Über die Zusicherung oder Verweigerung von Beiträgen, auf die kein gesetzlicher Anspruch besteht, entscheidet die
+
+Regierung endgültig.
+
 2.
 Art.
 
@@ -523,6 +536,7 @@ Verkehrskommission
 1 Die Regierung ernennt eine aus 9 bis 11 Mitgliedern bestehende Verkehrskommission. Der Vorsitz obliegt dem
 
 zuständigen Departementsvorsteher.
+
 2 Die Verkehrskommission berät die Regierung und das Departement in wichtigen Fragen des öffentlichen Verkehrs und
 
 der Koordination zwischen öffentlichem und privatem Verkehr.
@@ -534,7 +548,6 @@ Fahrplanverfahren
 
 Die Regierung wählt die Behörden für die Durchführung des Fahrplanverfahrens, bestimmt die Fahrplanregionen und
 regelt das kantonale Verfahren.
-
 VII.
 
 Übergangsbestimmung, Aufhebung bisherigen Rechts und Inkraftsetzung
@@ -561,20 +574,20 @@ Sämtliche diesem Gesetz widersprechende Erlasse und Beschlüsse werden mit der 
 namentlich:
 a)
 
-das Einführungsgesetz zum eidgenössischen Eisenbahngesetz vom 3. April 1960 10 ;
+das Einführungsgesetz zum eidgenössischen Eisenbahngesetz vom 3. April 1960 11 ;
 
 b)
 
 das Gesetz betreffend die Beteiligung des Kantons am Ausbau des bündnerischen Schmalspurbahnnetzes vom 20.
-Juni 1897 11 ;
+Juni 1897 12 ;
 
 c)
 
-die Ausführungsbestimmungen des Grossen Rates zum kantonalen Eisenbahngesetz vom 22. Mai 1902 12 ;
+die Ausführungsbestimmungen des Grossen Rates zum kantonalen Eisenbahngesetz vom 22. Mai 1902 13 ;
 
 d)
 
-das Gesetz über die Besteuerung der Eisenbahnen im Kanton Graubünden vom 3. November 1895 13 .
+das Gesetz über die Besteuerung der Eisenbahnen im Kanton Graubünden vom 3. November 1895 14 .
 
 Art.
 
@@ -582,11 +595,11 @@ Art.
 
 Inkraftsetzung
 
-Nach Annahme dieses Gesetzes durch das Volk bestimmt die Regierung den Zeitpunkt der Inkraftsetzung. 14
+Nach Annahme dieses Gesetzes durch das Volk bestimmt die Regierung den Zeitpunkt der Inkraftsetzung. 15
 Endnoten
 1
 
-BR 110.100
+In der neuen KV Art. 82 Abs. 3; BR 110.100
 
 2
 
@@ -622,20 +635,25 @@ Nunmehr "Die Schweizerische Post"
 
 10
 
-BR 873.100; AGS 1960, 124; AGS 1977, 242
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3327, am 1. Januar
+2007 in Kraft getreten.
 
 11
 
-BR 873.200; aRB 1314
+BR 873.100; AGS 1960, 124; AGS 1977, 242
 
 12
 
-BR 873.210; aRB 1317
+BR 873.200; aRB 1314
 
 13
 
-BR 873.300; aRB 1321
+BR 873.210; aRB 1317
 
 14
+
+BR 873.300; aRB 1321
+
+15
 
 Mit RB vom 17. Mai l993 auf den 1. Januar 1994 in Kraft gesetzt
