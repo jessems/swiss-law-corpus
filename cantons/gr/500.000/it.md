@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "it"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/45880/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45888/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ Art.
 
 Parificazione dei sessi
 
-Le designazioni di persone, funzioni e professioni contenute nella presente legge si riferiscono ad entrambi i sessi, per
-quanto non risulti altrimenti dal senso della legge.
+Le designazioni di persone, funzioni e professioni contenute nella presente legge si riferiscono ad entrambi i
+sessi, per quanto non risulti altrimenti dal senso della legge.
 Art.
 
 2
@@ -110,28 +110,32 @@ dispone la chiusura e la liquidazione di studi o esercizi;
 
 e)
 
-svolge le procedure penali di polizia sanitaria.
+svolge le procedure penali di polizia sanitaria;
 
+f)
+
+8 può comunicare i dati necessari alla protezione della salute pubblica agli uffici incaricati della gestione di registri
+
+nazionali delle persone che esercitano una professione del settore sanitario.
 Art.
 
-7 8
+7 9
 
 4. Commissioni
 
 1 Per l'evasione di questioni relative all’igiene pubblica il Governo può istituire delle commissioni.
-
 2 ...
 3 ...
 
 Art.
 
-8 9
+8 10
 
 Art.
 
 9
 
-5. Medici distrettuali 10
+5. Medici distrettuali 11
 
 1 I medici distrettuali e i loro supplenti vengono nominati in servizio parziale per la durata di quattro anni dal Governo.
 
@@ -144,27 +148,28 @@ conoscenze professionali oppure se il medico distrettuale o il suo sostituto dev
 
 Art.
 
-10 11
+10 12
 
 Art.
 
-11 12
+11 13
 
 Art.
 
-12 13
+12 14
 
 Comuni e loro compiti
 
 1 I comuni sono competenti per la cura pubblica della salute e per la polizia sanitaria locali nonché per i compiti che sono
 
 loro affidati dalle leggi federali e cantonali.
-14 Essi sorvegliano in modo particolare l’igiene dell’ambiente e degli alloggi, adottano misure contro pregiudizi che
+2
+
+15 Essi sorvegliano in modo particolare l’igiene dell’ambiente e degli alloggi, adottano misure contro pregiudizi che
+
 minacciano e danneggiano generalmente la salute, attendono ai cimiteri e alle sepolture e provvedono alle offerte di
 servizi stazionari per la cura e l’assistenza di pazienti lungodegenti e persone anziane, alla cura e all’assistenza a
 domicilio, alla consulenza delle madri e dei padri, alla cura dei lattanti, al servizio medico e dentistico nelle scuole.
-2
-
 3 I comuni possono affidare questi compiti anche a istituzioni pubbliche o private adatte nonché a privati oppure
 
 assolverli nell'ambito di corporazioni di comuni.
@@ -172,13 +177,13 @@ III.
 Art.
 1
 
-Promozione della salute e prevenzione 15
+Promozione della salute e prevenzione 16
 13
 
 Competenza
 1. Cantone
 
-16 Nell'ambito della promozione della salute e della prevenzione il Cantone è competente per:
+17 Nell'ambito della promozione della salute e della prevenzione il Cantone è competente per:
 
 a)
 
@@ -194,11 +199,11 @@ il coordinamento delle attività dei comuni.
 
 2
 
-17 Esso può delegare singoli compiti a terzi.
+18 Esso può delegare singoli compiti a terzi.
 
 3
 
-18 Il Cantone può concedere sussidi:
+19 Il Cantone può concedere sussidi:
 
 a)
 
@@ -210,12 +215,12 @@ per il rilevamento di basi concernenti lo stato di salute della popolazione;
 
 c)
 
-19 a istituzioni che offrono un contributo importante alla promozione della salute della popolazione o alla
+20 a istituzioni che offrono un contributo importante alla promozione della salute della popolazione o alla
 
 prevenzione.
 Art.
 
-14 20
+14 21
 
 2. Comuni
 
@@ -229,13 +234,14 @@ b)
 l’informazione della popolazione su abitudini e condizioni di vita favorevoli alla salute.
 
 Art.
-1
 
 15
 
 Alcol e tabacco
 
-21 La pubblicità per prodotti alcolici con una gradazione di oltre il 20 percento in volume, nonché per il tabacco e i suoi
+1
+
+22 La pubblicità per prodotti alcolici con una gradazione di oltre il 20 percento in volume, nonché per il tabacco e i suoi
 
 derivati è vietata:
 a)
@@ -252,7 +258,7 @@ presso o dentro edifici pubblici di proprietà di corporazioni di diritto pubbli
 
 2
 
-22 Il tabacco e i suoi derivati non possono:
+23 Il tabacco e i suoi derivati non possono:
 
 a)
 
@@ -266,11 +272,10 @@ c)
 
 essere venduti tramite automatici accessibili a chiunque.
 
+24 I comuni provvedono al rispetto delle limitazioni alla pubblicità per l'alcol e per i derivati del tabacco, nonché delle
+limitazioni alla consegna e alla vendita di tabacco e dei suoi derivati.
 3
 
-23 I comuni provvedono al rispetto delle limitazioni alla pubblicità per l'alcol e per i derivati del tabacco, nonché delle
-
-limitazioni alla consegna e alla vendita di tabacco e dei suoi derivati.
 IV.
 
 Istituzioni della cura della salute
@@ -284,7 +289,7 @@ Ospedali, cliniche e stabilimenti termali
 1 Sono considerati ospedali, cliniche e stabilimenti termali tutte le istituzioni dirette da medici destinate ad accogliere,
 
 visitare, trattare o curare ammalati o feriti oppure all'assistenza ai parti.
-2 ... 24
+2 ... 25
 
 Art.
 
@@ -312,7 +317,7 @@ Le cliniche e gli ospedali pubblici sono obbligati ad accogliere in ogni momento
 medico.
 Art.
 
-19bis 25
+19bis 26
 
 Art.
 
@@ -337,7 +342,7 @@ Autopsia
 paziente o in sua vece i familiari prossimi vi si sono opposti.
 2 Restano riservate speciali disposizioni del Dipartimento e del medico cantonale in caso di sospetto di malattia
 
-trasmissibile nonché l'autopsia secondo le norme della legge sulla giustizia penale 26 e dei suoi atti legislativi accessori.
+trasmissibile nonché l'autopsia secondo le norme della legge sulla giustizia penale 27 e dei suoi atti legislativi accessori.
 Art.
 
 22
@@ -351,7 +356,6 @@ deceduta parti di tessuto oppure organi per il trapianto.
 3 Al prelievo o al trapianto possono partecipare di regola soltanto i medici che non hanno curato il paziente e che non
 
 hanno collaborato all'accertamento del decesso.
-
 Art.
 
 23
@@ -369,7 +373,7 @@ b) Assegnazione o ritenzione contro la volontà del colpito
 1 Contro la loro volontà i malati psichici possono essere assegnati o trattenuti soltanto giusta le disposizioni sulla
 
 privazione della libertà a scopo di assistenza.
-2 Restano riservate le norme del codice penale 27 e la legge sulla giustizia penale nonché i suoi atti legislativi accessori.
+2 Restano riservate le norme del codice penale 28 e la legge sulla giustizia penale nonché i suoi atti legislativi accessori.
 
 Art.
 1
@@ -379,7 +383,7 @@ Art.
 Ospedali privati
 1. Obbligo di autorizzazione
 
-28 L'esercizio di cliniche e ospedali privati richiede un'autorizzazione.
+29 L'esercizio di cliniche e ospedali privati richiede un'autorizzazione.
 
 2 L’autorizzazione viene rilasciata se la direzione e i collaboratori comprovano di possedere le necessarie capacità
 
@@ -391,7 +395,7 @@ Art.
 
 26
 
-2. Obbligo di assistenza 29
+2. Obbligo di assistenza 30
 
 In casi urgenti le cliniche e gli ospedali privati sono obbligati a prestare assistenza medica a chiunque.
 Art.
@@ -401,7 +405,7 @@ Art.
 
 Laboratori pubblici
 
-30 In caso di necessità il Cantone può costruire e gestire laboratori.
+31 In caso di necessità il Cantone può costruire e gestire laboratori.
 
 2 Esso può partecipare a simili istituzioni oppure appoggiarne con sussidi la costruzione e l'esercizio.
 
@@ -412,7 +416,7 @@ Art.
 
 Istituzioni private
 
-31 La costruzione e l'esercizio di laboratori privati, nonché di istituti di medicina richiedono un'autorizzazione.
+32 La costruzione e l'esercizio di laboratori privati, nonché di istituti di medicina richiedono un'autorizzazione.
 
 2 L'autorizzazione viene rilasciata, se la direzione e i collaboratori comprovano di essere in possesso delle necessarie
 
@@ -421,10 +425,10 @@ dell'esercizio.
 3 Se questi presupposti vengono meno, l'autorizzazione viene revocata dopo ammonimento infruttuoso.
 
 V. Offerte di servizi stazionari per la cura e l’assistenza di pazienti lungodegenti e persone anziane nonché
-per la cura e l’assistenza a domicilio 32
+per la cura e l’assistenza a domicilio 33
 Art.
 
-28a 33
+28a 34
 
 Obbligo di autorizzazione
 
@@ -432,7 +436,7 @@ Le offerte per la cura e l’assistenza di persone anziane e bisognose di cure n
 può stabilire deroghe.
 Art.
 
-28b 34
+28b 35
 
 Presupposti per l’autorizzazione, revoca
 
@@ -461,6 +465,7 @@ e)
 la situazione finanziaria è comprovata ed esaminata da un organo di revisione indipendente.
 
 2 L’autorizzazione deve avere una scadenza.
+
 3 L’autorizzazione è revocata, se i presupposti non sono più soddisfatti o se, nel caso di offerte di servizi stazionari,
 
 vengono superate le tariffe massime stabilite dal Cantone.
@@ -469,14 +474,14 @@ vengono superate le tariffe massime stabilite dal Cantone.
 presupposti per l’autorizzazione.
 Art.
 
-28c 35
+28c 36
 
 Rinnovo dell’autorizzazione
 
 Il rinnovo dell’autorizzazione può essere vincolato a condizioni.
 Art.
 
-28d 36
+28d 37
 
 Annotazioni
 
@@ -484,15 +489,15 @@ Per ogni persona bisognosa di cure i responsabili della cura e dell’assistenza
 contengano l’essenziale circa la cura e l’assistenza. Le annotazioni devono essere conservate per almeno 10 anni.
 VI.
 
-Professioni dell’igiene pubblica 37
+Professioni dell’igiene pubblica 38
 
 1.
 
-DISPOSIZIONI GENERALI 38
+DISPOSIZIONI GENERALI 39
 
 Art.
 
-29 39
+29 40
 
 Obbligo di autorizzazione
 
@@ -572,13 +577,14 @@ tradizionale o altre attività dell'igiene pubblica con campo di attività chiar
 professionale.
 Art.
 
-29a 40
+29a 41
 
 Attività di medicina alternativa
 
 1 Per l'esercizio dell'omeopatia, della medicina tradizionale cinese e della naturopatia tradizionale europea è necessaria
 
 un'autorizzazione quale terapeuta naturalista.
+
 2 L'autorizzazione all'esercizio della professione viene rilasciata a persone:
 
 a)
@@ -596,7 +602,7 @@ che hanno conseguito un diploma di formazione riconosciuto a livello federale.
 
 Art.
 
-29b 41
+29b 42
 
 Supplenza
 
@@ -608,7 +614,7 @@ professione necessita di un’autorizzazione.
 capoverso 1. L’autorizzazione può essere limitata nel tempo.
 Art.
 
-30 42
+30 43
 
 Presupposti per l’autorizzazione
 
@@ -641,7 +647,7 @@ anche persone in possesso di un altro diploma o attestato di capacità equivalen
 legislazione federale. Le ammissioni possono essere limitate nel tempo e vincolate ad oneri e condizioni.
 Art.
 
-30a 43
+30a 44
 
 Estinzione dell’autorizzazione
 
@@ -666,14 +672,14 @@ psichico di continuare ad esercitare la professione. La comprova deve poi essere
 Art.
 1
 
+a)
+
 31
 
 Rifiuto, revoca
 
-44 L'autorizzazione all'esercizio della professione può essere negata o revocata, se:
-45 è stata constatata da un tribunale la violazione di una fattispecie penale rilevante per l’esercizio della
-
-a)
+45 L'autorizzazione all'esercizio della professione può essere negata o revocata, se:
+46 è stata constatata da un tribunale la violazione di una fattispecie penale rilevante per l’esercizio della
 
 professione;
 b)
@@ -693,13 +699,14 @@ una persona è affetta da deficienze intellettuali o fisiche, che sono incompati
 determinato o indeterminato.
 3
 
-46 Se sussiste un fondato sospetto che vi sia un motivo di revoca dell'autorizzazione all'esercizio della professione
+47 Se sussiste un fondato sospetto che vi sia un motivo di revoca dell'autorizzazione all'esercizio della professione
 
 conformemente al capoverso 1, l'autorizzazione può essere revocata a titolo cautelativo per la protezione dell'integrità
 fisica e della vita.
+
 Art.
 
-32 47
+32 48
 
 Limitazioni delle attività che non necessitano di autorizzazione
 
@@ -756,8 +763,8 @@ secondo la presente legge non necessita di autorizzazione.
 2.
 Art.
 
-DIRITTI E DOVERI 48
-33 49
+DIRITTI E DOVERI 49
+33 50
 
 Obblighi professionali
 
@@ -794,7 +801,7 @@ per la gestione del secondo studio.
 dipendenza economica, devono assicurarsi di non venire ostacolati nelle loro decisioni relative a questioni specialistiche.
 Art.
 
-33a 50
+33a 51
 
 Delega di compiti a subalterni
 
@@ -805,7 +812,7 @@ compiti che sono essi stessi autorizzati ad eseguire e che non richiedono la lor
 
 Art.
 
-34 51
+34 52
 
 Obbligo di assistenza professionale, servizio di pronto soccorso
 
@@ -813,10 +820,9 @@ Obbligo di assistenza professionale, servizio di pronto soccorso
 2 Sono tenuti a collaborare ad un servizio regionale di pronto soccorso e a provvedere per farsi supplire durante una
 
 prolungata assenza.
-
 Art.
 
-35 52
+35 53
 
 Segreto professionale
 
@@ -857,7 +863,7 @@ MEDICI
 
 Art.
 
-37 53
+37 54
 
 Pubblicità
 
@@ -870,7 +876,7 @@ dell’autorizzazione.
 Possono essere utilizzate soltanto le denominazioni professionali e i titoli contenuti nelle relative leggi.
 Art.
 
-38 54
+38 55
 
 Annotazioni
 
@@ -881,7 +887,7 @@ contengano indicazioni relative alla persona trattata e i dati essenziali concer
 
 Art.
 
-39 55
+39 56
 
 Trattamento di pazienti bisognosi di assistenza
 
@@ -896,7 +902,7 @@ DENTISTI
 
 Art.
 
-40 56
+40 57
 
 5.
 
@@ -904,20 +910,21 @@ FARMACISTI
 
 Art.
 
-41 57
+41 58
 
 Farmacie
 
 1 L'esercizio di una farmacia pubblica necessita di un'autorizzazione.
+
 2 Alle farmacie non pubbliche è vietato dare seguito a ricette di medici o dentisti.
 
 Art.
 
-42 58
+42 59
 
 Art.
 
-43 59
+43 60
 
 Art.
 
@@ -927,28 +934,28 @@ Servizio di pronto soccorso
 
 Nelle località senza medici con facoltà di dispensazione le farmacie pubbliche sono obbligate a tener aperto un servizio
 di pronto soccorso permanente 24 ore su 24, onde garantire l'approvvigionamento farmaceutico della popolazione.
-VII. 60
+VII. 61
 Art.
 
-45 61
-
-Art.
-
-46 62
+45 62
 
 Art.
 
-47 63
+46 63
 
 Art.
 
-48 64
+47 64
 
-VII. 65
 Art.
 
-Rimedi giuridici e tasse 66
-49 67
+48 65
+
+VII. 66
+Art.
+
+Rimedi giuridici e tasse 67
+49 68
 
 Disposizioni penali
 
@@ -961,7 +968,7 @@ penali.
 
 Art.
 
-50 68
+50 69
 
 Sequestro, chiusura dell’esercizio
 
@@ -979,7 +986,7 @@ viene disposta la liquidazione dello studio rispettivamente dell’esercizio.
 dedotte dal ricavato dell'utilizzo o della liquidazione.
 Art.
 
-51 69
+51 70
 
 Rimedi giuridici
 
@@ -987,13 +994,17 @@ Rimedi giuridici
 2 Contro decisioni del Dipartimento in questioni amministrative l'interessato può presentare ricorso al Tribunale
 
 amministrativo e in questioni penali appello alla Commissione del Tribunale cantonale.
+3
+
+71 In caso di sequestri e chiusure di esercizi secondo l'articolo 50 il termine d'impugnazione è di dieci giorni.
+
 Art.
 
-52 70
+52 72
 
 VIII.
 
-Disposizioni finali 71
+Disposizioni finali 73
 
 Art.
 
@@ -1001,8 +1012,8 @@ Art.
 
 Entrata in vigore
 
-1 Il Governo stabilisce la data dell'entrata in vigore. 72
-2 ... 73
+1 Il Governo stabilisce la data dell'entrata in vigore. 74
+2 ... 75
 
 Art.
 
@@ -1013,14 +1024,13 @@ Disposizioni transitorie
 1 Le disposizioni emanate in base alla legge sull'organizzazione del servizio dell'igiene pubblica del 6 settembre 1953
 
 prima dell'entrata in vigore della presente legge rimangono valide.
-2 ... 74
-
-3 ... 75
-4 ... 76
+2 ... 76
+3 ... 77
+4 ... 78
 
 Art.
 
-55 77
+55 79
 
 Note finali
 1
@@ -1060,24 +1070,24 @@ scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG de
 
 8
 
+Testo giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo intercantonale sul riconoscimento dei
+diplomi scolastici e professionali del 25 aprile 2006, AGS 2006, FUC 2006_1799; entrato in vigore il 1° gen. 2007
+
+9
+
 Testo, nonché abrogazione dei capoversi 2 e 3 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar.
 2006
 
-9
+10
 
 Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-
-10
-
-Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 11
 
-Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 12
 
@@ -1086,16 +1096,16 @@ scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG de
 
 13
 
-Testo giusta CSC 506.000
+Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 14
 
-Testo giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
+Testo giusta CSC 506.000
 
 15
 
-Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Testo giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
 
 16
 
@@ -1115,50 +1125,50 @@ inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar
 19
 
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore retroattivamente il 1° gen. 2006 con DG del 14 mar. 2006
+inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 20
 
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+inutilizzato il 25 gen. 2006; posto in vigore retroattivamente il 1° gen. 2006 con DG del 14 mar. 2006
 
 21
 
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° lug. 2006 con DG del 14 mar. 2006
+inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 22
+
+Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posto in vigore il 1° lug. 2006 con DG del 14 mar. 2006
+
+23
 
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
 inutilizzato il 25 gen. 2006; le lett. a) e b) poste in vigore il 1° apr. 2006 e la lett. c) il 1° gen. 2008 con DG del 14 mar.
 2006
 
-23
+24
 
 Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-24
+25
 
 Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-25
+26
 
 Abrogazione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
 
-26
+27
 
 CSC 350.000
 
-27
-
-RS 311.0
-
 28
 
-Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+RS 311.0
 
 29
 
@@ -1167,25 +1177,26 @@ inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar
 
 30
 
-Testo giusta art. 25 n. 1 della legge sugli istituti di formazione in campo sanitario e sociale; CSC 432.000
+Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 31
 
-Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Testo giusta art. 25 n. 1 della legge sugli istituti di formazione in campo sanitario e sociale; CSC 432.000
 
 32
 
-Introduzione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
-
-33
-
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
 inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-34
+33
 
 Introduzione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
+
+34
+
+Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 35
 
@@ -1197,23 +1208,22 @@ Introduzione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
 
 37
 
-Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Introduzione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
 
 38
 
-Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-
-39
-
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
 inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-40
+39
 
 Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+
+40
+
+Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 41
 
@@ -1222,18 +1232,18 @@ scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG de
 
 42
 
-Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-
-43
-
 Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-44
+43
 
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
 inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+
+44
+
+Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 45
 
@@ -1242,33 +1252,33 @@ inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar
 
 46
 
-Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 47
 
-Testo, nonché introduzione del capoverso 3 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789;
-il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 48
 
+Testo, nonché introduzione del capoverso 3 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789;
+il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+
+49
+
 Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-49
+50
 
 Testo, nonché introduzione del capoverso 3 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789;
 il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-50
+51
 
 Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-
-51
-
-Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 52
 
@@ -1277,14 +1287,14 @@ inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar
 
 53
 
-Testo, nonché introduzione del capoverso 2 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789;
-il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-
-54
-
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
 inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
+54
+
+Testo, nonché introduzione del capoverso 2 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789;
+
+il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 55
 
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
@@ -1292,18 +1302,18 @@ inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar
 
 56
 
-Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 57
 
-Testo, nonché introduzione del capoverso 2 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789;
-il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 58
 
-Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Testo, nonché introduzione del capoverso 2 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789;
+il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 59
 
@@ -1337,22 +1347,22 @@ scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG de
 
 65
 
-Nuova numerazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum
-è scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 66
 
-Testo giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
+Nuova numerazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di
+referendum è scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 67
 
-Testo, nonché introduzione del capoverso 3 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789;
-il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Testo giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
 
 68
 
-Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+Testo, nonché introduzione del capoverso 3 giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789;
+il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 69
 
@@ -1361,28 +1371,28 @@ inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar
 
 70
 
+Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+
+71
+
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrata in vigore
+il 1° gen. 2007
+
+72
+
 Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-71
+73
 
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
 inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-72
+74
 
 Il Governo l'ha dichiarata in vigore, ad eccezione del capitolo VI: «Altre professioni dell'igiene pubblica», per il 1o gen.
 1985; questo capitolo è stato dichiarato in vigore per il 1o lug. 1986
-
-73
-
-Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-
-74
-
-Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 75
 
@@ -1395,6 +1405,16 @@ Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 77
+
+Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+
+78
+
+Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+
+79
 
 Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
