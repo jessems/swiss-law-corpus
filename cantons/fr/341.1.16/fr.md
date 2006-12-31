@@ -1,17 +1,17 @@
 ---
 jurisdiction: "FR"
 number: "341.1.16"
-title: "Beschluss über den Pensionspreis der Inhaftierten, Verurteilten und Eingewiesenen in den Anstalten von Bellechasse"
+title: "Verordnung über den Pensionspreis der Inhaftierten, Verurteilten und Eingewiesenen in den Anstalten von Bellechasse"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/23253/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5300"
 format: "pdf"
 ---
 
 341.1.16
-Arrêté
-du 19 décembre 2000
+Ordonnance
+du 5 décembre 2006
 
 fixant le prix de pension des détenus, des condamnés et des
 internés aux Etablissements de Bellechasse
@@ -24,85 +24,130 @@ Vu le décret du 26 septembre 1985 relatif au concordat du 22 octobre 1984
 sur l’exécution des peines et mesures concernant les adultes et les jeunes
 adultes dans les cantons romands et dans celui du Tessin (ci-après : le
 concordat) ;
-Vu la décision No B-2/11 du 17 mars 2000 de la Conférence des autorités
-cantonales compétentes en matière pénitentiaire concernant la fixation des
-prix de pension dans les établissements concordataires ;
-Vu la convention du 28 décembre 1979 réglant les obligations financières
-entre la fondation du Centre suisse de formation pour le personnel
-pénitentiaire et le canton de Fribourg ;
-Vu le préavis du 18 décembre 2000 de la commission administrative des
-Etablissements de Bellechasse ;
+Vu la décision B-2/14 du 24 mars 2005 de la Conférence des autorités
+cantonales compétentes en matière pénitentiaire, concernant la fixation des
+prix de pension dans les établissements concordataires et des frais à
+facturer pour l’application des alternatives aux peines privatives de liberté
+(EM) ;
+Vu le contrat cadre du 21 août 2006 conclu entre la CCDJP et la fondation
+Centre suisse de formation pour le personnel pénitentiaire ;
 Considérant :
-Par arrêté du 9 décembre 1998, le Conseil d’Etat a fixé, en application de
-la décision concordataire No B-2/10 du 16 octobre 1998, le prix de pension
-des détenus, des condamnés et des internés aux Etablissements de
-Bellechasse à 140 francs par jour pour les personnes placées en régime
-ordinaire et à 124 francs pour les détenus placés sous le régime de la
-section ouverte. Ce prix de pension de 140 francs est également facturé
-pour des personnes placées au foyer « La Sapinière ». Il est en revanche de
-91 francs pour les internés placés par une autorité judiciaire civile
-fribourgeoise au foyer « La Sapinière ».
-La Conférence des autorités cantonales compétentes en matière
-pénitentiaire a modifié, par décision No B-2/11 du 17 mars 2000, tous les
+Par arrêté du 19 décembre 2000, le Conseil d’Etat a fixé, en application de
+la décision concordataire B-2/11 du 17 mars 2000, le prix de pension des
+détenus, des condamnés et des internés aux Etablissements de Bellechasse à
+150 francs par jour pour les personnes placées en régime ordinaire et à 134
+francs pour les détenus placés sous le régime de la section ouverte. Le prix
+de 150 francs s’applique également aux personnes placées au foyer La
+Sapinière. Cependant, pour les personnes placées au foyer La Sapinière par
+une autorité judiciaire civile fribourgeoise, le prix de pension s’élève à
+101 francs par jour.
+Compte tenu de l’augmentation des coûts de la détention pour l’exécution
+des peines et des mesures ainsi que de la nécessité de diminuer
+progressivement l’écart existant entre les frais effectifs et les prix de
+pension perçus par les cantons, la Conférence des autorités cantonales
 1
 
-Etablissements de Bellechasse, prix de pension – A
+Etablissements de Bellechasse, prix de pension – O
 
 341.1.16
 
-prix de pension des établissements concordataires, en les augmentant de 10
-francs. Ces prix ont dès lors été fixés, pour les Etablissements de
-Bellechasse, à 150 francs par jour pour les détenus placés par une autorité
-concordataire en régime ordinaire et à 134 francs pour les condamnés
-bénéficiant du régime de fin de peine (section ouverte).
-Cette modification de prix se justifie également pour le prix de pension
-pour le foyer « La Sapinière ».
-Pour les personnes placées par une autorité judiciaire civile fribourgeoise
-en application de l’article 397 du code civil suisse (privation de liberté à
-des fins d’assistance), le prix de pension au foyer « La Sapinière » est fixé
-à 101 francs.
-Sur la proposition de la Direction de la justice, de la police et des affaires
-militaires,
+compétentes en matière pénitentiaire a décidé d’augmenter de 5 % par an
+les prix de pension journaliers dans les établissements concordataires, et
+cela pendant quatre ans, à partir du 1er janvier 2007.
+Ainsi, pour les établissements de Bellechasse, le prix de pension en régime
+ordinaire sera de 157 francs dès le 1er janvier 2007 et atteindra 182 francs
+dès le 1er janvier 2010. Pour les condamnés bénéficiant d’un régime allégé
+en section ouverte, le prix de pension sera de 141 francs dès le 1er janvier
+2007 et atteindra 163 francs dès le 1er janvier 2010.
+Cette augmentation des prix de pension se justifie également pour le foyer
+La Sapinière. Pour les personnes placées dans ce foyer par une autorité
+judiciaire civile fribourgeoise en application de l’article 397 du code civil
+suisse (privation de liberté à des fins d’assistance), le prix de pension sera
+de 106 francs dès le 1er janvier 2007 et atteindra 123 francs dès le 1er
+janvier 2010.
+Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
-1 Le prix de pension, aux Etablissements de Bellechasse, pour les
+Le prix de pension journalier, aux Etablissements de Bellechasse, pour les
 condamnés placés en application des dispositions du concordat, pour les
 condamnés et internés placés par une autorité judiciaire pénale ou civile
-d’un autre canton, pour les personnes en détention préventive et pour les
-personnes en exécution anticipée de peine est fixé à 150 francs par jour.
-2 Toutefois, le prix de pension pour les condamnés placés en section
-ouverte est fixé à 134 francs par jour ; celui pour les internés placés au
-foyer « La Sapinière » par une autorité judiciaire civile fribourgeoise est
-fixé à 101 francs par jour.
+d’un autre canton, pour les personnes en détention avant jugement et pour
+les personnes en exécution anticipée de peine est fixé de la manière
+suivante :
+Fr.
+
+dès le 1er janvier 2007
+
+a)
+b) dès le 1er janvier 2008
+c) dès le 1er janvier 2009
+d) dès le 1er janvier 2010
+
+157.–
+165.–
+174.–
+182.–
+
 Art. 2
+Pour les condamnés exécutant leur sanction privative de liberté dans une
+section ouverte, le prix de pension journalier est fixé de la manière
+suivante :
+Fr.
+
+a) dès le 1er janvier 2007
+b) dès le 1er janvier 2008
+
+141.–
+148.–
+
+2
+
+Etablissements de Bellechasse, prix de pension – O
+
+c) dès le 1er janvier 2009
+d) dès le 1er janvier 2010
+
+341.1.16
+155.–
+163.–
+
+Art. 3
+Pour les personnes placées au foyer La Sapinière par une autorité judiciaire
+civile fribourgeoise en application de l’article 397 du code civil suisse, le
+prix de pension journalier est fixé de la manière suivante :
+Fr.
+
+dès le 1er janvier 2007
+
+a)
+b) dès le 1er janvier 2008
+c) dès le 1er janvier 2009
+d) dès le 1er janvier 2010
+
+106.–
+111.–
+117.–
+123.–
+
+Art. 4
 A ces prix s’ajoute, pour chaque journée de détention exécutée par un
 détenu ou un condamné, la contribution au Centre suisse de formation pour
 le personnel pénitentiaire.
-Art. 3
-1 Le prix de pension pour le séjour au pénitencier et au foyer « La
-Sapinière » comprend les frais médicaux et pharmaceutiques inhérents à la
-visite médicale d’entrée et aux premiers soins urgents ainsi que la prime
+Art. 5
+1 Le prix de pension pour le séjour au pénitencier et au foyer La Sapinière
+
+comprend les frais médicaux et pharmaceutiques inhérents à la visite
+médicale d’entrée et aux premiers soins urgents ainsi que la prime
 d’assurance-accidents.
-
-2
-
-Etablissements de Bellechasse, prix de pension – A
-
-341.1.16
-
-2
-
-Il ne comprend pas les autres frais médicaux (y c. dentaires),
+2 Il ne comprend pas les autres frais médicaux (y c. dentaires),
 pharmaceutiques et d’hospitalisation dans un établissement non
 concordataire.
-
-Art. 4
-L’arrêté du 9 décembre 1998 fixant le prix de pension des détenus, des
+Art. 6
+L’arrêté du 19 décembre 2000 fixant le prix de pension des détenus, des
 condamnés et des internés aux Etablissements de Bellechasse (RSF
 341.1.16) est abrogé.
-Art. 5
-1 Le présent arrêté entre en vigueur le 1er janvier 2001.
-2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
+Art. 7
+La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 3
