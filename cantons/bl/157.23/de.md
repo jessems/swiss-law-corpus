@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "157.23"
 title: "Verordnung über die Mietzinse für die Dienstwohnungen und die Inkonvenienzentschädigungen der Polizeibeamten"
 lang: "de"
-version: "1998-07-01"
-source: "https://www.lexfind.ch/tolv/11773/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/11775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3018"
 format: "pdf"
 ---
@@ -17,25 +17,8 @@ Verordnung
 über die Mietzinse für die Dienstwohnungen und die
 Inkonvenienzentschädigungen der Polizeibeamten
 Vom 19. Dezember 1989
+
 GS 30.222
-
-157.23
-
-2
-
-der Kommission für Mietzinsfragen für den betreffenden Wohnungstyp übersteigt,
-so steht ihm die Differenz zum effektiv bezahlten Nettomietzins, höchstens aber
-der folgende Beitrag pro Monat zu:
-a. Ledige, Verwitwete und Geschiedene, die keinen
-Anspruch auf Familienzulage haben
-90 Fr.
-b. Verheiratete, ohne Anspruch auf Kinderzulagen
-und Ledige, Verwitwete und Geschiedene mit Anspruch
-auf Familienzulage
-120 Fr.
-c. Verheiratete mit Anspruch auf Kinderzulage
-150 Fr.
-4
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 27 Absatz 3 des
 Beamtengesetzes vom 5. Juni 1978 1 , beschliesst:
@@ -61,16 +44,35 @@ Polizeibeamte, die eine Wohnung gemäss § 1 Absatz 2 Buchstabe a benutzen,
 haben einen monatlichen Mietzins gemäss den Ansätzen der Kommission für
 Mietzinsfragen zu entrichten. Sie haben zudem für die üblichen Neben- und
 Heizungskosten aufzukommen.
-3
+3 3
 Muss ein Polizeibeamter, der gemäss § 1 Absatz 2 Buchstabe b von einem
-Dritten ein Logis selber gemietet hat, einen Mietzins entrichten, der die Ansätze
 1
 2
+3
 
 GS 26.784, SGS 150
 Fassung vom 26. Mai 1998 (GS 33.168), in Kraft seit 1. Juli 1998.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 
-61 - 1.9.1998
+78 - 1.1.2007
+
+157.23
+
+2
+
+Dritten ein Logis selber gemietet hat, einen Mietzins entrichten, der die Ansätze
+der Kommission für Mietzinsfragen für den betreffenden Wohnungstyp übersteigt,
+so steht ihm die Differenz zum effektiv bezahlten Nettomietzins, höchstens aber
+der folgende Beitrag pro Monat zu:
+a. Ledige, Verwitwete, Geschiedene und Personen in aufgelöster eingetragener
+Partnerschaft, die keinen Anspruch auf Erziehungszulage haben 90 Fr.
+b. Verheiratete und Personen in eingetragener Partnerschaft, ohne Anspruch
+auf Familienzulage (Kinder- und Ausbildungszulage), und Ledige, Verwitwete,
+Geschiedene und Personen in aufgelöster eingetragener Partnerschaft mit
+Anspruch auf Erziehungszulage 120 Fr.
+c. Verheiratete und Personen in eingetragener Partnerschaft mit Anspruch auf
+Familienzulage (Kinder- und Ausbildungszulage) 150 Fr.
+4
 
 Die Änderung der persönlichen Verhältnisse bewirkt eine Anpassung des maximalen Mietzinsbeitrages. Dabei ist gemäss § 60 Absatz 5 des Dekretes vom
 17. Mai 19791 zum Beamtengesetz zu verfahren.
@@ -78,18 +80,22 @@ Die Änderung der persönlichen Verhältnisse bewirkt eine Anpassung des maximal
 Polizeibeamte, die gemäss § 1 Absatz 2 Buchstabe c ein Eigenheim bewohnen,
 erhalten eine Entschädigung von 90 Fr. pro Monat.
 §3
+1-4
 
 Inkonvenienzentschädigung
-...2
-5
+2
+
+...
 Bei einer befohlenen Dislokation werden pauschal für die Umzugskosten und
 alle weiteren in diesem Zusammenhange entstehenden Kosten folgende Beiträge
 ausbezahlt:
-a. Verheiratete, Verwitwete und Geschiedene
-3000 Fr.
+a.3 Verheiratete, Personen in eingetragener Partnerschaft, Verwitwe- 3'000 Fr.
+te, Geschiedene und Personen in aufgelöster eingetragener
+Partnerschaft
 b. Ledige mit Wohnung
 2000 Fr.
-1-4
+
+5
 
 §4
 Anpassung an die Teuerung
@@ -97,16 +103,23 @@ Die in dieser Verordnung festgelegten Ansätze sind nicht indexiert. Der Regieru
 die Anpassung der Ansätze an die eingetretene Teuerung.
 §5
 Aufhebung bisherigen Rechts
-Die Regierungsratsverordnung vom 22. Dezember 1980 3 über die Mietzinse für
+Die Regierungsratsverordnung vom 22. Dezember 1980 4 über die Mietzinse für
 Dienstwohnungen und über die Inkonvenienzentschädigungen der Polizeibeamten wird aufgehoben.
+1
+2
+3
+4
+
+GS 27.71, SGS 150.1
+Aufgehoben am 26. Mai 1998 (GS 33.168), mit Wirkung ab 1. Juli 1998.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+GS 27.634
+
+3
 §6
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1990 in Kraft.
 
-1
-2
-3
+78 - 1.1.2007
 
-GS 27.71, SGS 150.1
-Aufgehoben am 26. Mai 1998 (GS 33.168), mit Wirkung ab 1. Juli 1998.
-GS 27.634
+157.23
