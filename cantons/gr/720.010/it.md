@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.010"
 title: "Vollziehungsverordnung zum Steuergesetz für den Kanton Graubünden"
 lang: "it"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/43157/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43162/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8090"
 format: "pdf"
 ---
@@ -29,11 +29,10 @@ I. Scioglimento del matrimonio (art. 10 cpv. 1 LIG)
 1 Il matrimonio viene considerato sciolto di diritto, se i coniugi sono stati separati o divorziati con sentenza giudiziaria.
 2
 
-4 Il matrimonio è considerato separato di fatto, se l'economia domestica comune è sciolta, se non sussiste alcuna
-
+Il matrimonio è considerato separato di fatto, se l'economia domestica comune è sciolta, se non sussiste alcuna
 comunione di mezzi dei coniugi per l'abitazione e il sostentamento e un'eventuale assistenza a uno dei coniugi da parte
 dell'altro viene prestata soltanto ancora in importi quantificati.
-1a 5
+1a 4
 
 Art.
 
@@ -49,9 +48,9 @@ III. Unioni di persone (art. 11 cpv. 2 LIG)
 
 1 Le unioni di persone senza personalità giuridica, che vengono imposte come un tutto ai sensi dell'articolo 11 capoverso
 
-2 LIG 6 , sottostanno all'obbligo fiscale nel luogo della sede, dell'amministrazione effettiva o dell'ultimo domicilio del
+2 LIG 5 , sottostanno all'obbligo fiscale nel luogo della sede, dell'amministrazione effettiva o dell'ultimo domicilio del
 testatore.
-2 ... 7
+2 ... 6
 
 2.
 
@@ -71,7 +70,7 @@ Art.
 
 2. Accertamento in caso di attività lucrativa indipendente (art. 18 cpv. 1 LIG)
 
-L'accertamento del reddito imponibile da attività lucrativa indipendente si conforma per analogia all'articolo 79 LIG. 8
+L'accertamento del reddito imponibile da attività lucrativa indipendente si conforma per analogia all'articolo 79 LIG. 7
 Art.
 1
 
@@ -79,22 +78,22 @@ Art.
 
 3. Proventi da economia forestale (art. 18 cpv. 1 LIG)
 
-9 Gli sfruttamenti persistenti di boschi devono essere imposti alla stregua di tacitamenti in capitale per prestazioni
+8 Gli sfruttamenti persistenti di boschi devono essere imposti alla stregua di tacitamenti in capitale per prestazioni
 
 ricorrenti giusta l'articolo 40 LIG. Se l'utilizzazione si estende ad almeno sei anni consecutivi, nella determinazione
-dell'aliquota d'imposta si deve tener conto del reddito medio imponibile dei sei anni precedenti. 10
+dell'aliquota d'imposta si deve tener conto del reddito medio imponibile dei sei anni precedenti. 9
 2 Un ottavo dell'intero utile netto viene considerato in ogni caso utile annuo.
 
 Art.
 
 6
 
-4. Sostanza 3 commerciale 11 (art. 18 cpv. 2 LIG)
+4. Sostanza 3 commerciale 10 (art. 18 cpv. 2 LIG)
 a. Utili di capitale
 
 1 Viene considerato utile di capitale ai sensi dell'articolo 18 capoverso 2 LIG la differenza tra il valore dell'imposta sul
 
-reddito e quello del ricavo oppure del valore venale 12 al momento della realizzazione o del trasferimento nella sostanza
+reddito e quello del ricavo oppure del valore venale 11 al momento della realizzazione o del trasferimento nella sostanza
 privata.
 2 In mancanza di libri contabili viene considerato valore dell'imposta sul reddito il prezzo di costo, dedotti gli
 
@@ -107,43 +106,43 @@ Art.
 
 7
 
-b. Sostanza commerciale 13 data in affitto ed ereditata
+b. Sostanza commerciale 12 data in affitto ed ereditata
 
 1 Il dare in affitto non solo per un periodo limitato un'azienda commerciale viene considerato trasferimento nella sostanza
 
 privata.
-2 La sostanza commerciale 14 ereditaria diventa sostanza per l'erede soltanto con l'alienazione, la realizzazione o
+2 La sostanza commerciale 13 ereditaria diventa sostanza per l'erede soltanto con l'alienazione, la realizzazione o
 
 l'affitto.
 Art.
 
-7a 15
+7a 14
 
 c. Immobilizzi necessari all'azienda (art. 18 cpv. 3 LIG)
 
-L'articolo 18 capoverso 3 LIG 16 trova applicazione anche su oggetti della sostanza commerciale 17 , che nel giorno del
+L'articolo 18 capoverso 3 LIG 15 trova applicazione anche su oggetti della sostanza commerciale 16 , che nel giorno del
 prelevamento a titolo personale servono al collocamento di capitali, i quali però precedentemente servivano all'impresa
 come immobilizzi necessari all'azienda.
 Art.
 
-8 18
+8 17
 
 Art.
 
-9 19
+9 18
 
 Art.
 
-10 20
+10 19
 
 Art.
 
-10a 21
+10a 20
 
 7. Eccedenze di liquidazione (art. 21 cpv. 1 lett. b ed art. 83 cpv. 3 lett. a LIG)
 
 Un'eccedenza di liquidazione sussiste anche dalla trasformazione di una società di capitali o di una società cooperativa
-in una società di persone. Il provento di liquidazione viene accertato in base al valore venale 22 della persona giuridica.
+in una società di persone. Il provento di liquidazione viene accertato in base al valore venale 21 della persona giuridica.
 Art.
 
 11
@@ -154,7 +153,7 @@ Viene considerato valore locativo di fabbricati e parti di fabbricati l'importo 
 percepirebbe se affittasse l'oggetto.
 Art.
 
-12 23
+12 22
 
 Art.
 
@@ -179,11 +178,11 @@ Art.
 
 3. Sostituzione di beni (art. 33 LIG)
 
-24 Su domanda motivata, il termine di due anni per l'ammortamento di un oggetto sostituito può essere prorogato di un
+23 Su domanda motivata, il termine di due anni per l'ammortamento di un oggetto sostituito può essere prorogato di un
 
 ulteriore anno. L'autorità di tassazione deve decidere in merito entro 60 giorni. Il risultato deve essere comunicato con
-una decisione, contro la quale si può presentare reclamo e ricorso. 25
-2 Le domande che non vengono accolte non sospendono il termine di due anni di cui all'articolo 33 capoverso 3 LIG. 26
+una decisione, contro la quale si può presentare reclamo e ricorso. 24
+2 Le domande che non vengono accolte non sospendono il termine di due anni di cui all'articolo 33 capoverso 3 LIG. 25
 
 Art.
 
@@ -200,15 +199,15 @@ compresi i premi di assicurazione.
 franchi per ogni fondo. Tale importo deve essere adeguato per analogia al valore monetario secondo l'articolo 4 LIG.
 Art.
 
-17 27
+17 26
 
 Art.
 
-18 28
+18 27
 
 Art.
 
-19 29
+19 28
 
 III. Deduzioni sociali
 1. Momento della determinazione (art. 38 LIG)
@@ -216,18 +215,18 @@ III. Deduzioni sociali
 Le deduzioni sociali si conformano alla situazione alla fine del periodo fiscale o dell'assoggettamento.
 Art.
 
-20 30
+20 29
 
 2. Ripartizione (art. 38 lett. d-f LIG)
 
 1 La deduzione per l'istruzione giusta l'articolo 38 lettera e) e la deduzione per assistenza giusta l'articolo 38 lettera f)
 
-LIG 31 possono essere suddivise su due contribuenti.
-2 ... 32
+LIG 30 possono essere suddivise su due contribuenti.
+2 ... 31
 
 Art.
 
-20a 33
+20a 32
 
 3. Deduzione per assistenza (art. 38 lett. f LIG)
 
@@ -238,26 +237,26 @@ Art.
 3.
 Art.
 
-21 34
+21 33
 
-IMPOSTA SUGLI UTILI DA SOSTANZA IMMOBILIARE 35
+IMPOSTA SUGLI UTILI DA SOSTANZA IMMOBILIARE 34
 22
 
 I. Donazione (art. 42 cpv. 2 lett. b LIG)
 
-La donazione di un fondo a una persona giuridica oppure a favore della sostanza commerciale 36 di una persona fisica
-viene considerata trasferimento di sostanza privata nella sostanza commerciale 37 ai sensi dell'articolo 42 capoverso 2
+La donazione di un fondo a una persona giuridica oppure a favore della sostanza commerciale 35 di una persona fisica
+viene considerata trasferimento di sostanza privata nella sostanza commerciale 36 ai sensi dell'articolo 42 capoverso 2
 lettera b) LIG.
 Art.
 
-22a 38
+22a 37
 
 II. Negozi giuridici misti (art. 43 lett. a ed art. 46 cpv. 2 LIG)
 
 1 In caso di negozi giuridici parzialmente rimunerati la tassazione viene dilazionata soltanto se il compenso non supera il
 
 valore d'investimento del proprietario attuale.
-2 Nel caso di dilazione per l'acquirente viene applicato l'articolo 46 capoverso 2 LIG. 39 In caso contrario fa stato il
+2 Nel caso di dilazione per l'acquirente viene applicato l'articolo 46 capoverso 2 LIG 38 . In caso contrario fa stato il
 
 compenso quale prezzo d'acquisto.
 3 La deduzione per durata di possesso è commisurata alla durata media del possesso in considerazione dei valori
@@ -272,11 +271,11 @@ III. Sostituzione di beni (art. 44 cpv. 1 LIG)
 1 Su domanda motivata, il termine di due anni per l'acquisto di un fondo sostitutivo può essere adeguatamente
 
 prorogato.
-2 Il disbrigo e l'effetto della domanda si conformano all'articolo 15 capoversi 2 e 3. 40
+2 Il disbrigo e l'effetto della domanda si conformano all'articolo 15 capoversi 2 e 3. 39
 
 Art.
 
-23a 41
+23a 40
 
 IV. Variazione del valore monetario (art. 50 cpv. 1 LIG)
 
@@ -294,39 +293,39 @@ I. Diritto d'abitazione (art. 54 cpv. 2 LIG)
 Il diritto d'abitazione viene parificato all'usufrutto.
 Art.
 
-25 42
+25 41
 
 Art.
 
-26 43
+26 42
 
 Art.
 
-27 44
+27 43
 
 Art.
 
-28 45
+28 44
 
 5.
 
-BASI TEMPORALI 46
+BASI TEMPORALI 45
 
 Art.
 
-29 47
+29 46
 
 Art.
 
-30 48
+30 47
 
 Art.
 
-31 49
+31 48
 
 Art.
 
-32 50
+32 49
 
 II.
 
@@ -336,12 +335,12 @@ Art.
 
 33
 
-I. Assoggetta mento 51
+I. Assoggetta mento 50
 1. Assoggettamento illimitato (art. 74 cpv. 1 LIG)
 
 Appartengono alle rimanenti persone giuridiche le corporazioni del diritto privato cantonale come pure gli enti nonché gli
 istituti e stabilimenti del diritto pubblico.
-33a 52
+33a 51
 
 Art.
 
@@ -349,7 +348,7 @@ Art.
 
 Sono soggette all'obbligo fiscale soprattutto anche le persone giuridiche che alienano individualmente o con terzi diritti di
 partecipazione, se questa alienazione equivale economicamente all'alienazione di proprietà fondiaria.
-34 53
+34 52
 
 Art.
 
@@ -359,27 +358,27 @@ II. Imposta sull'utile
 Le disposizioni della presente ordinanza determinanti per l'imposizione delle persone fisiche e concernenti gli utili di
 capitale (art. 6), gli ammortamenti (art. 14) e la sostituzione di beni (art. 15) valgono per analogia anche per l'imposta
 sull'utile.
-34a 54
+34a 53
 
 Art.
 
 2. Spese giustificate dall'uso commerciale (art. 81 lett. a LIG)
 
-Sono deducibili anche le imposte dovute per il rispettivo esercizio commerciale. 55
+Sono deducibili anche le imposte dovute per il rispettivo esercizio commerciale. 54
 Art.
 
-35 56
+35 55
 
 Art.
 
 36
 
-3. Utile delle società di domicilio 57 e holding (art. 89 e art. 89a LIG)
+3. Utile delle società di domicilio 56 e holding (art. 89 e art. 89a LIG)
 
-1... 58
+1... 57
 2
 
-59 Per le spese di amministrazione viene fatturato globalmente il 5 per cento dei proventi lordi imponibili; resta
+58 Per le spese di amministrazione viene fatturato globalmente il 5 per cento dei proventi lordi imponibili; resta
 
 riservata la comprova delle spese effettive di amministrazione.
 III.
@@ -388,9 +387,9 @@ Art.
 Imposta sulle successioni
 37
 
-Immobili della sostanza commerciale 60 (art. 110 cpv. 2 lett. a LIG)
+Immobili della sostanza commerciale 59 (art. 110 cpv. 2 lett. a LIG)
 
-Gli immobili sovraedificati della sostanza commerciale 61 inclusi le adiacenze e i depositi necessari all'esercizio vengono
+Gli immobili sovraedificati della sostanza commerciale 60 inclusi le adiacenze e i depositi necessari all'esercizio vengono
 valutati al valore di reddito, se servono direttamente a un'azienda artigianale, commerciale o industriale anche dopo la
 successione.
 IV.
@@ -405,7 +404,7 @@ La dichiarazione d'imposta deve essere presentata anche nel caso in cui una pers
 limitatamente all'obbligo fiscale nel Cantone.
 Art.
 
-39 62
+39 61
 
 II. Posizione dei coniugi (art. 123a cpv. 2 LIG)
 
@@ -414,7 +413,7 @@ accordato tramite la pubblicazione sul Foglio ufficiale cantonale e solo in casi
 coniuge interessato.
 Art.
 
-40 63
+40 62
 
 III. Stralcio amministrativo (art. 155 cpv. 4 LIG)
 
@@ -431,7 +430,7 @@ dal Dipartimento delle finanze per importi superiori.
 
 Art.
 
-41 64
+41 63
 
 IV. Rinvio al pegno legale (art. 160 cpv. 3 LIG)
 
@@ -440,15 +439,15 @@ IV. Rinvio al pegno legale (art. 160 cpv. 3 LIG)
 del valore di fondi.
 2
 
-65 In modo particolare si deve spiegare alle parti che il fondo risponde di tutte le imposte sull'aumento del valore di
+64 In modo particolare si deve spiegare alle parti che il fondo risponde di tutte le imposte sull'aumento del valore di
 
 fondi non tassate, risalenti a trapassi di diritto civile o economico avvenuti in precedenza, come pure di tutte le imposte
-scadute entro i termini fissati nell'articolo 132 LICC 66 .
+scadute entro i termini fissati nell'articolo 132 LICC 65 .
 3 Nel contratto di alienazione si deve annotare il fatto che queste spiegazioni sono state date.
 
 Art.
 
-42 67
+42 66
 
 Art.
 
@@ -464,7 +463,7 @@ pubblicare le comunicazioni e gli inviti prescritti;
 
 b)
 
-... 68
+... 67
 
 c)
 
@@ -472,36 +471,36 @@ allestire il registro fiscale secondo le istruzioni dell'Amministrazione cantona
 
 d)
 
-... 69
+... 68
 
 e)
 
-... 70
+... 69
 
 f)
 
-... 71
+... 70
 
 g)
 
-... 72
+... 71
 
 h)
 
-... 73
+... 72
 
 i)
 
-... 74
+... 73
 
 k)
 
-75 custodire gli atti fiscali secondo le istruzioni dell'Amministrazione cantonale delle imposte. L'Amministrazione
+74 custodire gli atti fiscali secondo le istruzioni dell'Amministrazione cantonale delle imposte. L'Amministrazione
 
 cantonale delle imposte può prescrivere una conservazione su base elettronica.
 Art.
 
-43a 76
+43a 75
 
 b. Competenze per riscossione e garanzia (art. 169 cpv. 1 lett. b LIG)
 
@@ -509,7 +508,7 @@ Se il comune viene incaricato della riscossione delle imposte cantonali, questa 
 decisionali necessarie alla riscossione e alla garanzia delle rispettive imposte.
 Art.
 
-44 77
+44 76
 
 c. Collaborazione alla tassazione (art. 170 LIG)
 
@@ -535,7 +534,7 @@ infrastruttura EED nonché il necessario personale qualificato per il disbrigo d
 
 Art.
 
-45 78
+45 77
 
 VI. Agevolazione fiscale per riserve di crisi (art. 186 LIG)
 1. Principio
@@ -546,22 +545,22 @@ VI. Agevolazione fiscale per riserve di crisi (art. 186 LIG)
 delle imprese aventi diritto alla costituzione di riserve di crisi.
 Art.
 
-46 79
+46 78
 
 2. Procedura ed esecuzione
 
-1 La procedura relativa a un'imposizione successiva si conforma all'articolo 73 LIG. 80
-2 Il conguaglio con perdite risultanti dall'esercizio commerciale 81 in corso o da esercizi commerciali 82 precedenti è
+1 La procedura relativa a un'imposizione successiva si conforma all'articolo 73 LIG. 79
+2 Il conguaglio con perdite risultanti dall'esercizio commerciale 80 in corso o da esercizi commerciali 81 precedenti è
 
 escluso.
-3 Il Governo emana le disposizioni di attuazione 83 necessarie per la costituzione di riserve di crisi.
+3 Il Governo emana le disposizioni di attuazione 82 necessarie per la costituzione di riserve di crisi.
 
-46a 84 I. Modifica del diritto finora vigente 85
+46a 83 I. Modifica del diritto finora vigente 84
 1. OE della legge sul conguaglio finanziario intercomunale
 
 Art.
 
-1 L'ordinanza d'esecuzione della legge sul conguaglio finanziario intercomunale del 3 marzo 1993 86 è modificata come
+1 L'ordinanza d'esecuzione della legge sul conguaglio finanziario intercomunale del 3 marzo 1993 85 è modificata come
 
 segue:
 Articolo 13: Per determinare i singoli dati indicativi servono le seguenti basi statistiche:
@@ -570,10 +569,10 @@ b)
 
 le imposte sul reddito e sulla sostanza delle persone fisiche e le imposte sull'utile e sul capitale delle persone
 giuridiche al tasso cantonale risultante dai dati disponibili degli ultimi due anni inclusi i supplementi. Vi sono
-incluse anche le imposte alla fonte, le imposte sul plusvalore di liquidazione e le imposte sul dispendio 87 ;
+incluse anche le imposte alla fonte, le imposte sul plusvalore di liquidazione e le imposte sul dispendio 86 ;
 
 lettere da c) a g) invariate.
-2 L'ordinanza sulle stime ufficiali del 28 maggio 1986 88 è modificata come segue:
+2 L'ordinanza sulle stime ufficiali del 28 maggio 1986 87 è modificata come segue:
 
 2. Ordinanza sulle stime
 Articolo 6 capoverso 4 abrogato.
@@ -587,7 +586,7 @@ Art.
 
 Entrata in vigore
 
-1 La presente ordinanza entra in vigore contemporaneamente alla legge sulle imposte dell'8 giugno 1986 89 .
+1 La presente ordinanza entra in vigore contemporaneamente alla legge sulle imposte dell'8 giugno 1986 88 .
 2 Le disposizioni transitorie e finali della legge valgono per analogia anche per la presente ordinanza.
 
 Note finali
@@ -605,40 +604,41 @@ La versione italiana adotta una nuova terminologia conforme a quella federale (�
 
 4
 
-M del 5 mar. 1985, pag. 93, fascicolo no. 3 e 3a; PGC 1985/86, 414 (1a lettura), 798 (2a lettura)
+Introduzione giusta DGC del 4 ott. 1995; M dell'11 mag. 1995, 89; PGC 1995/96, 344; entrato in vigore il 1o gen. 1997
 
 5
 
-Introduzione giusta DGC del 4 ott. 1995; M dell'11 mag. 1995, 89; PGC 1995/96, 344; entrato in vigore il 1o gen. 1997
+CSC 720.000
 
 6
 
-CSC 720.000
+Abrogazione giusta DGC del 30 mar. 1999; M del 17 nov. 1998, 209; PGC 1998/99, 518; entrato in vigore il 1o gen. 2001
 
 7
 
-Abrogazione giusta DGC del 30 mar. 1999; M del 17 nov. 1998, 209; PGC 1998/99, 518; entrato in vigore il 1o gen. 2001
+CSC 720.000
 
 8
 
-CSC 720.000
+Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 9
 
-Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
-
-10
-
 Versione italiana rettificata
 
-11
+10
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
 commerciale)
 
-12
+11
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
+
+12
+
+La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
+commerciale)
 
 13
 
@@ -647,22 +647,21 @@ commerciale)
 
 14
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
-commerciale)
+Testo giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 15
 
-Testo giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+CSC 720.000
 
 16
 
-CSC 720.000
+La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
+commerciale)
 
 17
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
+Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
-commerciale)
 18
 
 Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
@@ -673,23 +672,23 @@ Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 20
 
-Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 21
 
-Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
 
 22
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
+Abrogazione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 23
 
-Abrogazione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+Testo giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 24
 
-Testo giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+Modifica linguistica in italiano
 
 25
 
@@ -697,7 +696,7 @@ Modifica linguistica in italiano
 
 26
 
-Modifica linguistica in italiano
+Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 27
 
@@ -705,36 +704,37 @@ Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 28
 
-Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 29
 
-Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+Testo giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 30
 
-Testo giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+CSC 720.000
 
 31
 
-CSC 720.000
+Abrogazione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 32
 
-Abrogazione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 33
 
-Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 34
 
-Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+La versione italiana adotta una nuova terminologia conforme a quella federale («Grundstückgewinnsteuer» = imposta
+sugli utili da sostanza immobiliare)
 
 35
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Grundstückgewinnsteuer» = imposta
-sugli utili da sostanza immobiliare)
+La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
+commerciale)
 
 36
 
@@ -743,24 +743,23 @@ commerciale)
 
 37
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
-commerciale)
+Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 38
 
-Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+CSC 720.000
 
 39
 
-Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+Recte: capoversi 1 e 2
 
 40
 
-Recte: capoversi 1 e 2
+Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 41
 
-Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 42
 
@@ -776,12 +775,12 @@ Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 45
 
-Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+La versione italiana adotta una nuova terminologia conforme a quella federale («zeitliche Bemessung» = basi
+temporali)
 
 46
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («zeitliche Bemessung» = basi
-temporali)
+Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 47
 
@@ -797,45 +796,46 @@ Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 50
 
-Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 51
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
+Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 52
 
-Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 53
 
-Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
-
-54
-
 Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
-55
+54
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
 commerciale)
 
-56
+55
 
 Abrogazione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
-57
+56
 
 La versione italiana adotta un nuova terminologia conforme a quella federale («Domizilsgesellschaft» = società di
 domicilio)
 
-58
+57
 
 Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
-59
+58
 
 Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+
+59
+
+La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
+commerciale)
 
 60
 
@@ -844,33 +844,32 @@ commerciale)
 
 61
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
-commerciale)
+Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 62
 
-Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
-
-63
-
 Testo cpv. 2 lett. a) e b) nonché stralcio lett. c) giusta DGC del 30 set. 1988; M del 20 giu. 1988, 65; PGC 1988/89, 327
 
-64
+63
 
 Testo giusta DGC del 1o dic. 1993; M del 2 nov. 1992, 545 e del 24 mag. 1993, 175; PGC 1992/93, 812; PGC 1993/94, 318
 (1a lettura), 582 (2a lettura)
 
-65
+64
 
 Testo giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
-66
+65
 
 CSC 210.100
 
-67
+66
 
 Abrogazione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+
+67
+
+Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 68
 
@@ -898,19 +897,19 @@ Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 74
 
-Abrogazione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 75
 
-Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
 
 76
 
-Introduzione giusta DGC del 4 ott. 1995; vedi nota all'art. 1a
+Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 77
 
-Testo giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+Testo giusta DGC del 30 set. 1988; vedi nota all'art. 40
 
 78
 
@@ -918,11 +917,12 @@ Testo giusta DGC del 30 set. 1988; vedi nota all'art. 40
 
 79
 
-Testo giusta DGC del 30 set. 1988; vedi nota all'art. 40
+CSC 720.000
 
 80
 
-CSC 720.000
+La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
+commerciale)
 
 81
 
@@ -931,33 +931,28 @@ commerciale)
 
 82
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
-commerciale)
+CSC 720.000
 
 83
 
-CSC 720.000
+Introduzione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
 
 84
 
-Introduzione giusta DGC del 30 mar. 1999; vedi nota all'art. 2
+La versione italiana adotta una nuova terminologia conforme a quella federale (bisheriges Recht = diritto previgente)
 
 85
 
-La versione italiana adotta una nuova terminologia conforme a quella federale (bisheriges Recht = diritto previgente)
+CSC 720.350
 
 86
 
-CSC 720.350
+Versione italiana rettificata
 
 87
 
-Versione italiana rettificata
-
-88
-
 CSC 850.100
 
-89
+88
 
 1o gen. 1987

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.010"
 title: "Vollziehungsverordnung zum Steuergesetz für den Kanton Graubünden"
 lang: "rm"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/43157/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43162/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8090"
 format: "pdf"
 ---
@@ -67,8 +67,7 @@ Art.
 
 4
 
-2. eruir l'entrada or d'activitad da gudogn independenta
-(art. 18 al. 1 LT)
+2. eruir l'entrada or d'activitad da gudogn independenta (art. 18 al. 1 LT)
 
 Per eruir l'entrada suttamessa a la taglia or d'activitad da gudogn independenta vegn resguardà l'artitgel 79 LT 6
 confurm al senn.
@@ -103,7 +102,6 @@ las amortisaziuns ch'èn vegnidas resguardadas probablamain en las taxaziuns da 
 
 augmentada per calcular il gudogn da chapital en quella dimensiun, sco che l'anteriura perdita da sanaziun è vegnida
 purtada dal pajataglia.
-
 Art.
 
 7
@@ -173,15 +171,16 @@ Art.
 
 L'autezza da las amortisaziuns sa drizza tenor las tariffas relaschadas da la regenza.
 Art.
+1
 
 15 15
 
 3. acquists da cumpensaziun (art. 33 LT)
 
-1 Sin dumonda motivada po il termin da dus onns per l'amortisaziun da l'object da cumpensaziun vegnir prolungà per in
+16 Sin dumonda motivada po il termin da dus onns per l'amortisaziun da l'object da cumpensaziun vegnir prolungà per
 
-ulteriur onn. L'autoritad da taxaziun sto decider da quai aifer 60 dis. La decisiun sto vegnir communitgada cun ina
-disposiziun, cunter la quala po vegnir fatg protesta e recurs.
+in ulteriur onn. L'autoritad da taxaziun sto decider en chaussa entaifer 60 dis. La decisiun sto vegnir communitgada cun
+ina disposiziun, cunter la quala po vegnir fatg protesta e recurs.
 2 Las dumondas che na vegnan betg acceptadas, na suspendan betg il termin da dus onns tenor l'artitgel 33 alinea 3 LT.
 
 Art.
@@ -199,15 +198,15 @@ valur inclusiv las premias d'assicuranza.
 100 000 francs. Quest import sto vegnir adattà a la valur monetara confurm al senn tenor l'artitgel 4 LT.
 Art.
 
-17 16
+17 17
 
 Art.
 
-18 17
+18 18
 
 Art.
 
-19 18
+19 19
 
 III. Deducziuns socialas
 1. termin da valitaziun (art. 38 LT)
@@ -215,18 +214,19 @@ III. Deducziuns socialas
 Las deducziuns socialas sa drizzan tenor las relaziuns a la fin da la perioda fiscala u da l'obligaziun da pajar taglia.
 Art.
 
-20 19
+20 20
 
 2. repartiziun da las deducziuns socialas (art. 38 lit. e ed f LT)
 
 1 La deducziun da scolaziun tenor l'artitgel 38 litera e e la deducziun da sustegniment tenor l'artitgel 38 litera f LT pon
 
 vegnir repartidas sin dus pajataglias.
-2 ... 20
+
+2 ... 21
 
 Art.
 
-20a 21
+20a 22
 
 3. deducziun da sustegniment (art. 38 lit. f LT)
 
@@ -237,7 +237,7 @@ Art.
 3.
 Art.
 
-21 22
+21 23
 
 TAGLIA SIN IL GUDOGN TRAS LA VENDITA DA BAINS IMMOBIGLIARS
 22
@@ -248,14 +248,14 @@ La donaziun d'in bain immobigliar ad ina persuna giuridica u en favur da la facu
 vala sco transferiment da facultad privata en la facultad da fatschenta en il senn da l'artitgel 42 alinea 2 litera b LT.
 Art.
 
-22a 23
+22a 24
 
 II. Acts giuridics maschadads (art. 43 lit. a e 46 al. 2 LT)
 
 1 En cas d'acts giuridics che vegnan indemnisads parzialmain vegn mo suspendida l'imposiziun da taglia, sche
 
 l'indemnisaziun na surpassa betg la valur d'investiziun dal proprietari da fin uss.
-2 Per l'acquistader vegn applitgà l'artitgel 46 alinea 2 LT 24 en il cas d'ina suspensiun fiscala. Autramain vala
+2 Per l'acquistader vegn applitgà l'artitgel 46 alinea 2 LT 25 en il cas d'ina suspensiun fiscala. Autramain vala
 
 l'indemnisaziun sco pretsch d'acquist.
 3 La deducziun per la durada da possess vegn calculada tenor la durada media da la proprietad resguardond las valurs
@@ -270,11 +270,11 @@ III. Acquists da cumpensaziun (art. 44 al. 1 LT)
 1 Sin dumonda motivada po il termin da dus onns per l'acquist d'in bain immobigliar da cumpensaziun vegnir prolungà
 
 adequatamain.
-2 Il tractament e l'effect da la dumonda sa drizzan tenor l'artitgel 15 alinea 2 e 3. 25
+2 Il tractament e l'effect da la dumonda sa drizzan tenor l'artitgel 15 alinea 2 e 3. 26
 
 Art.
 
-23a 26
+23a 27
 
 IV. Midada da la valur monetara (art. 50 al. 1 LT)
 
@@ -292,19 +292,19 @@ I. Dretg d'abitar (art. 54 al. 2 LT)
 Il dretg d'abitar ha il medem status giuridic sco l'usufruct.
 Art.
 
-25 27
+25 28
 
 Art.
 
-26 28
+26 29
 
 Art.
 
-27 29
+27 30
 
 Art.
 
-28 30
+28 31
 
 5.
 
@@ -312,19 +312,20 @@ VALITAZIUN TEMPORALA
 
 Art.
 
-29 31
+29 32
 
 Art.
 
-30 32
+30 33
 
 Art.
 
-31 33
-
-32 34
+31 34
 
 Art.
+
+32 35
+
 II.
 
 Las taglias da las persunas giuridicas
@@ -338,7 +339,7 @@ I. Obligaziun da pajar taglia
 
 Tar las ulteriuras persunas giuridicas appartegnan las corporaziuns dal dretg privat chantunal sco er las corporaziuns ed
 ils instituts dal dretg public.
-33a 35
+33a 36
 
 Art.
 
@@ -347,7 +348,7 @@ Art.
 Obligadas da pajar taglia èn spezialmain er persunas giuridicas che alieneschan sulettas u ensemen cun terzas
 persunas dretgs da participaziun, sche questa alienaziun correspunda economicamain a l'alienaziun da bains
 immobigliars.
-34 36
+34 37
 
 Art.
 
@@ -357,7 +358,7 @@ II. Taglia sin il gudogn
 Las disposiziuns da questa ordinaziun davart ils gudogns da chapital (artitgel 6), davart las amortisaziuns (artitgel 14) e
 davart ils acquists da cumpensaziun (artitgel 15) ch'èn decisivas per la taxaziun da las persunas natiralas, valan confurm
 al senn er per la taglia sin il gudogn.
-34a 37
+34a 38
 
 Art.
 
@@ -366,7 +367,7 @@ Art.
 Permessas per la deducziun vegnan er las taglias debitadas per l'onn da gestiun correspundent.
 Art.
 
-35 38
+35 39
 
 Art.
 
@@ -374,10 +375,10 @@ Art.
 
 3. gudogn da las societads da domicil e da holding (art. 89 ed 89a LT)
 
-1 ... 39
+1 ... 40
 2
 
-40 Per ils custs d'administraziun vegnan facturads pauschalmain 5 pertschient dals retgavs bruts suttamess a la taglia;
+41 Per ils custs d'administraziun vegnan facturads pauschalmain 5 pertschient dals retgavs bruts suttamess a la taglia;
 
 la cumprova dals custs d'administraziun effectivs resta resalvada.
 III.
@@ -403,7 +404,7 @@ La decleraziun da taglia sto vegnir inoltrada, er sch'ina persuna natirala u giu
 taglia en il chantun.
 Art.
 
-39 41
+39 42
 
 II. Posiziun dals conjugals (art. 123a al. 2 LT)
 
@@ -411,7 +412,7 @@ Il termin per suttascriver la decleraziun da taglia tras il segund conjugal vegn
 uffizial dal chantun e mo en cas spezials tras ina invitaziun en scrit al conjugal pertutgà.
 Art.
 
-40 42
+40 43
 
 III. Amortisaziun administrativa (art. 155 al. 4 LT)
 
@@ -430,24 +431,25 @@ il departament da finanzas per imports pli auts.
 
 Art.
 
-41 43
+41 44
 
 IV. Rinviament al dretg da pegn fiscal (art. 160 al. 3 LT)
 
 1 L'uffiziant da documentaziun renda expressivamain attentas las partidas davart l'existenza dal dretg da pegn legal per
 
 las taglias sin l'augment da la valur da bains immobigliars.
+
 2
 
-44 Spezialmain sto vegnir declerà a las partidas ch'il bain immobigliar stettia bun per tut las taglias sin ils augments da
+45 Spezialmain sto vegnir declerà a las partidas ch'il bain immobigliar stettia bun per tut las taglias sin ils augments da
 
 valur betg taxadas ch'èn resultadas d'anteriuras midadas da maun da dretg civil u economic sco er per tut las taglias
-scadidas aifer ils termins inditgads en l'artitgel 132 LItCCS 45 .
+scadidas aifer ils termins inditgads en l'artitgel 132 LItCCS 46 .
 3 En il contract d'alienaziun sto vegnir constatà che questas decleraziuns èn vegnidas fatgas.
 
 Art.
 
-42 46
+42 47
 
 Art.
 
@@ -463,7 +465,7 @@ da publitgar las communicaziuns ed invitaziuns prescrittas,
 
 b)
 
-... 47
+... 48
 
 c)
 
@@ -471,36 +473,36 @@ far il register da taglia tenor las instrucziuns da l'administraziun chatunala d
 
 d)
 
-... 48
+... 49
 
 e)
 
-... 49
+... 50
 
 f)
 
-... 50
+... 51
 
 g)
 
-... 51
+... 52
 
 h)
 
-... 52
+... 53
 
 i)
 
-... 53
+... 54
 
-k) 54
+k) 55
 
 tegnair en salv las actas fiscalas tenor las instrucziuns da l'administraziun chantunala da taglia. L'administraziun
 chantunala da taglia po prescriver ina archivaziun electronica.
 
 Art.
 
-43a 55
+43a 56
 
 b. cumpetenzas per incassament e garanzia (art. 169 al. 1 lit. b LT)
 
@@ -508,7 +510,7 @@ Sche la vischnanca survegn l'incarica d'incassar las taglias chantunalas, cunteg
 cumpetenzas da disponer che stattan en connex cun l'incassament e la garanzia da las taglias respectivas.
 Art.
 
-44 56
+44 57
 
 c. collavurar tar la taxaziun (art. 170 LT)
 
@@ -533,7 +535,7 @@ EED sco er il persunal qualifitgà necessari per liquidar las lavurs da secretar
 
 Art.
 
-45 57
+45 58
 
 VI. Reducziuns da taglia per reservas per procurar lavur (art. 186 LT)
 1. princip
@@ -546,16 +548,16 @@ ch'èn mintgamai vertentas.
 interpresas cun dretg da reservas per procurar lavur.
 Art.
 
-46 58
+46 59
 
 2. procedura ed execuziun
 
-1 La procedura davart ina taxaziun posteriura sa drizza tenor l'artitgel 73 LT 59 .
-
+1 La procedura davart ina taxaziun posteriura sa drizza tenor l'artitgel 73 LT 60 .
 2 La cumpensaziun cun perditas da l'onn da gestiun current u d'onns da gestiun anteriurs è exclusa.
-3 La regenza relascha las disposiziuns executivas ch'èn necessarias per constituir reservas per procurar lavur 60 .
 
-46a 61
+3 La regenza relascha las disposiziuns executivas ch'èn necessarias per constituir reservas per procurar lavur 61 .
+
+46a 62
 
 Art.
 
@@ -589,7 +591,7 @@ Art.
 
 Entrada en vigur
 
-1 Questa ordinaziun entra en vigur il medem mument sco la lescha da taglia dals 8 da zercladur 1986 62 .
+1 Questa ordinaziun entra en vigur il medem mument sco la lescha da taglia dals 8 da zercladur 1986 63 .
 2 Las disposiziuns transitorias e finalas da la lescha valan confurm al senn er per questa ordinaziun.
 
 annotaziun finala
@@ -651,53 +653,49 @@ integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 abolì tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
-16
-
-abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
-
 17
 
 abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 18
 
-versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 19
 
-versiun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
+versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 20
 
-abolì tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
+versiun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 21
 
-integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
+abolì tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 22
 
-abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 23
 
-integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
+abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 24
 
-DG 720.000
+integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 25
 
-recte: alinea 1 e 2
+DG 720.000
 
 26
 
-integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
+recte: alinea 1 e 2
 
 27
 
-abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 28
 
@@ -729,27 +727,27 @@ abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 35
 
-integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
+abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 36
 
-versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 37
 
-integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
+versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 38
 
-abolì tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
+integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 39
 
-abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+abolì tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 40
 
-versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 41
 
@@ -757,29 +755,29 @@ versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 42
 
+versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+
+43
+
 versiun al. 2 lit. a e b sco er aboliziun lit. c tenor CCG dals 30 da settember 1988; M dals 20 da zercladur 1988, 65; PCG
 1988/89, 327
 
-43
+44
 
 versiun tenor CCG dal 1. da december 1993; M dals 2 da november 1992, 545 e dals 24 da matg 1993, 175; PCG
 1992/93, 812; PCG 1993/94, 318 (emprima lectura), 582 (segunda lectura)
 
-44
+45
 
 versiun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
-45
+46
 
 DG 210.100
 
-46
-
-abolì tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
-
 47
 
-abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+abolì tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 48
 
@@ -807,19 +805,19 @@ abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 54
 
-versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 55
 
-integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
+versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 56
 
-versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+integraziun tenor CCG dals 4 d'october 1995; vesair A tar l'art. 1a
 
 57
 
-versiun tenor CCG dals 30 da settember 1988; vesair A tar l'art. 40
+versiun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
 
 58
 
@@ -827,16 +825,20 @@ versiun tenor CCG dals 30 da settember 1988; vesair A tar l'art. 40
 
 59
 
-DG 720.000
+versiun tenor CCG dals 30 da settember 1988; vesair A tar l'art. 40
 
 60
 
-DG 720.020
+DG 720.000
 
 61
 
-integraziun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+DG 720.020
 
 62
+
+integraziun tenor CCG dals 30 da mars 1999; vesair A tar l'art. 2
+
+63
 
 1. da schaner 1987

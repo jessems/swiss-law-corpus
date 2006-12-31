@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.010"
 title: "Vollziehungsverordnung zum Steuergesetz für den Kanton Graubünden"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/43157/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8090"
 format: "pdf"
 ---
@@ -49,7 +49,9 @@ III. Personengemeinschaften (Art. 11 Abs. 2 StG)
 
 werden, sind am Orte des Sitzes, der tatsächlichen Verwaltung oder des letzten Wohnsitzes des Erblassers
 steuerpflichtig.
-2 ... 5
+2 ...
+
+5
 
 2.
 
@@ -172,22 +174,23 @@ Art.
 
 Die Höhe der Abschreibungen richtet sich nach den von der Regierung erlassenen Ansätzen.
 Art.
+1
 
 15 15
 
 3. Ersatzbeschaffungen (Art. 33 StG)
 
-1 Die zweijährige Frist für die Abschreibung auf dem Ersatzobjekt kann auf begründetes Gesuch hin um ein weiteres Jahr
+16 Die zweijährige Frist für die Abschreibung auf dem Ersatzobjekt kann auf begründetes Gesuch hin um ein weiteres
 
-erstreckt werden. Die Veranlagungsbehörde hat darüber innert 60 Tagen zu entscheiden. Der Entscheid ist mit einer
-Verfügung zu eröffnen, gegen die Einsprache und Rekurs erhoben werden kann.
+Jahr erstreckt werden. Die Veranlagungsbehörde hat darüber innert 60 Tagen zu entscheiden. Der Entscheid ist mit
+einer Verfügung zu eröffnen, gegen die Einsprache und Beschwerde erhoben werden kann.
 2 Gesuche, denen nicht entsprochen wird, hemmen den Lauf der zweijährigen Frist nach Artikel 33 Absatz 3 StG nicht.
 
 Art.
 
 16
 
-4. Verwaltungs- und Unterhaltskosten (Art. 35 StG)
+4. Verwaltungs und Unterhaltskosten (Art. 35 StG)
 
 1 Verwaltungskosten sind alle Aufwendungen, die mit der allgemeinen Verwaltung des Vermögens zusammenhängen.
 2 Zu den Unterhaltskosten gehören die jährlich oder periodisch wiederkehrenden, nicht wertvermehrenden Ausgaben, mit
@@ -198,15 +201,15 @@ Einschluss der Versicherungsprämien.
 100 000 Franken. Dieser Betrag ist sinngemäss nach Artikel 4 StG dem Geldwert anzupassen.
 Art.
 
-17 16
+17 17
 
 Art.
 
-18 17
+18 18
 
 Art.
 
-19 18
+19 19
 
 III. Sozialabzüge
 1. Bemessungszeitpunkt (Art. 38 StG)
@@ -214,18 +217,18 @@ III. Sozialabzüge
 Die Sozialabzüge richten sich nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht.
 Art.
 
-20 19
+20 20
 
 2. Aufteilung der Sozialabzüge (Art. 38 lit. e und f StG)
 
 1 Der Ausbildungsabzug gemäss Artikel 38 litera e und der Unterstützungsabzug gemäss Artikel 38 litera f StG können
 
 auf zwei Steuerpflichtige aufgeteilt werden.
-2 .... 20
+2 ... 21
 
 Art.
 
-20a 21
+20a 22
 
 3. Unterstützungsabzug (Art. 38 lit. f StG)
 
@@ -236,7 +239,7 @@ Art.
 3.
 Art.
 
-21 22
+21 23
 
 GRUNDSTÜCKGEWINNSTEUER
 22
@@ -247,14 +250,14 @@ Die Schenkung eines Grundstückes an eine juristische Person oder in das Geschä
 gilt als Überführung von Privatvermögen in das Geschäftsvermögen im Sinne von Artikel 42 Absatz 2 litera b StG.
 Art.
 
-22a 23
+22a 24
 
 II. Gemischte Rechtsgeschäfte (Art. 43 lit. a und 46 Abs. 2 StG)
 
 1 Bei teilentgeltlichen Rechtsgeschäften wird die Besteuerung nur aufgeschoben, soweit das Entgelt den Anlagewert des
 
 bisherigen Eigentümers nicht übersteigt.
-2 Für den Erwerber findet im Falle des Steueraufschubes Artikel 46 Absatz 2 StG 24 Anwendung. Andernfalls gilt das
+2 Für den Erwerber findet im Falle des Steueraufschubes Artikel 46 Absatz 2 StG 25 Anwendung. Andernfalls gilt das
 
 Entgelt als Erwerbspreis.
 3 Der Besitzesdauerabzug bemisst sich nach der mittleren Eigentumsdauer unter Berücksichtigung der Anlagewerte.
@@ -268,11 +271,11 @@ III. Ersatzbeschaffungen (Art. 44 Abs. 1 StG)
 1 Die zweijährige Frist für den Erwerb eines Ersatzgrundstückes kann auf begründetes Gesuch hin angemessen
 
 erstreckt werden.
-2 Behandlung und Wirkung des Gesuches richten sich nach Artikel 15 Absatz 2 und 3. 25
+2 Behandlung und Wirkung des Gesuches richten sich nach Artikel 15 Absatz 2 und 3. 26
 
 Art.
 
-23a 26
+23a 27
 
 IV. Geldwertveränderung (Art. 50 Abs. 1 StG)
 
@@ -289,19 +292,19 @@ I. Wohnrecht (Art. 54 Abs. 2 StG)
 Das Wohnrecht wird der Nutzniessung gleichgestellt.
 Art.
 
-25 27
+25 28
 
 Art.
 
-26 28
+26 29
 
 Art.
 
-27 29
+27 30
 
 Art.
 
-28 30
+28 31
 
 5.
 
@@ -309,19 +312,19 @@ ZEITLICHE BEMESSUNG
 
 Art.
 
-29 31
+29 32
 
 Art.
 
-30 32
+30 33
 
 Art.
 
-31 33
+31 34
 
 Art.
 
-32 34
+32 35
 
 II.
 
@@ -332,11 +335,11 @@ Art.
 33
 
 I. Steuerpflicht
-1. Unbeschränkte Steuerpflicht (Art 74 Abs. 1 StG)
+1. Unbeschränkte Steuerpflicht (Art. 74 Abs. 1 StG)
 
 Zu den übrigen juristischen Personen gehören die Korporationen des kantonalen Privatrechts sowie die Körperschaften
 und Anstalten des öffentlichen Rechts.
-33a 35
+33a 36
 
 Art.
 
@@ -344,7 +347,7 @@ Art.
 
 Steuerpflichtig sind insbesondere auch juristische Personen, die alleine oder zusammen mit Dritten Beteiligungsrechte
 veräussern, wenn diese Veräusserung wirtschaftlich der Veräusserung von Grundeigentum gleichkommt.
-34 36
+34 37
 
 Art.
 
@@ -354,7 +357,7 @@ II. Gewinnsteuer
 Die für die Besteuerung der natürlichen Personen massgebenden Bestimmungen dieser Verordnung über
 Kapitalgewinne (Artikel 6), Abschreibungen (Art. 14) und Ersatzbeschaffungen (Art. 15) gelten sinngemäss auch für die
 Gewinnsteuer.
-34a 37
+34a 38
 
 Art.
 
@@ -363,17 +366,19 @@ Art.
 Zum Abzug zugelassen werden auch die für das entsprechende Geschäftsjahr geschuldeten Steuern.
 Art.
 
-35 38
+35 39
 
 Art.
 
 36
 
+1 ...
+
 3. Gewinn der Domizil- und Holdinggesellschaften (Art. 89 und 89a StG)
 
-1 ... 39
+40
 
-40 Für Verwaltungskosten werden pauschal 5 Prozent der steuerbaren Bruttoerträge in Rechnung gestellt; der
+41 Für Verwaltungskosten werden pauschal 5 Prozent der steuerbaren Bruttoerträge in Rechnung gestellt; der
 Nachweis des effektiven Verwaltungsaufwandes bleibt vorbehalten.
 2
 
@@ -400,7 +405,7 @@ Die Steuererklärung ist auch dann einzureichen, wenn eine natürliche oder juri
 steuerpflichtig ist.
 Art.
 
-39 41
+39 42
 
 II. Stellung der Ehegatten (Art. 123a Abs. 2 StG)
 
@@ -409,7 +414,7 @@ Kantonsamtsblatt und lediglich in besonderen Fällen mittels schriftlicher Auffo
 eingeräumt.
 Art.
 
-40 42
+40 43
 
 III. Administrative Abschreibung (Art. 155 Abs. 4 StG)
 
@@ -426,23 +431,23 @@ das Finanzdepartement für höhere Beträge.
 
 Art.
 
-41 43
+41 44
 
 IV. Hinweis auf das Steuerpfandrecht (Art. 160 Abs. 3 StG)
 
 1 Die Urkundsperson macht die Parteien ausdrücklich auf den Bestand des gesetzlichen Pfandrechtes für die
 
 Wertzuwachssteuern auf Grundstücken aufmerksam.
-44 Insbesondere ist den Parteien zu erklären, dass das Grundstück für sämtliche nicht veranlagten
+45 Insbesondere ist den Parteien zu erklären, dass das Grundstück für sämtliche nicht veranlagten
 Wertzuwachssteuern aus früheren zivilrechtlichen oder wirtschaftlichen Handänderungen sowie für alle innert der in
-Artikel 132 EGzZGB 45 genannten Fristen fällig gewordenen Steuern haftet.
+Artikel 132 EGzZGB 46 genannten Fristen fällig gewordenen Steuern haftet.
 2
 
 3 Die Tatsache, dass diese Hinweise erfolgt sind, ist im Veräusserungsvertrag festzuhalten.
 
 Art.
 
-42 46
+42 47
 
 Art.
 
@@ -458,7 +463,7 @@ die vorgeschriebenen Mitteilungen und Aufforderungen zu veröffentlichen,
 
 b)
 
-... 47
+... 48
 
 c)
 
@@ -466,36 +471,36 @@ das Steuerregister nach den Weisungen der kantonalen Steuerverwaltung zu erstell
 
 d)
 
-... 48
+... 49
 
 e)
 
-... 49
+... 50
 
 f)
 
-... 50
+... 51
 
 g)
 
-... 51
+... 52
 
 h)
 
-... 52
+... 53
 
 i)
 
-... 53
+... 54
 
-k) 54
+k) 55
 
 die Steuerakten nach den Weisungen der kantonalen Steuerverwaltung aufzubewahren. Die kantonale
 Steuerverwaltung kann eine elektronische Aufbewahrung vorschreiben.
 
 Art.
 
-43a 55
+43a 56
 
 b. Kompetenzen bei Bezug und Sicherung (Art. 169 Abs. 1 lit. b StG)
 
@@ -503,7 +508,7 @@ Wird die Gemeinde mit dem Einzug der Kantonssteuern betraut, beinhaltet diese De
 und der Sicherstellung der betreffenden Steuern zusammenhängenden Verfügungskompetenzen.
 Art.
 
-44 56
+44 57
 
 c. Mitarbeit bei der Veranlagung (Art. 170 StG)
 
@@ -528,7 +533,7 @@ notwendige, qualifizierte Personal für die Erledigung der Sekretariatsarbeiten 
 
 Art.
 
-45 57
+45 58
 
 VI. Steuervergünstigung für Arbeitsbeschaffungsreserven (Art. 186 StG)
 1. Grundsatz
@@ -541,17 +546,17 @@ Bestimmungen des Bundes.
 Unternehmungen, die Anspruch auf Arbeitsbeschaffungsreserven haben, auf 10 herabsetzen.
 Art.
 
-46 58
+46 59
 
 2. Verfahren und Vollzug
 
-1 Das Verfahren über eine nachträgliche Besteuerung richtet sich nach Artikel 73 StG. 59
+1 Das Verfahren über eine nachträgliche Besteuerung richtet sich nach Artikel 73 StG. 60
 2 Die Verrechnung mit Verlusten aus dem laufenden oder aus früheren Geschäftsjahren ist ausgeschlossen.
 3 Die Regierung erlässt die für die Bildung von Arbeitsbeschaffungsreserven notwendigen
 
-Ausführungsbestimmungen 60 .
+Ausführungsbestimmungen 61 .
 
-46a 61
+46a 62
 
 Art.
 
@@ -585,7 +590,7 @@ Art.
 
 Inkrafttreten
 
-1 Diese Verordnung tritt gleichzeitig mit dem Steuergesetz vom 8. Juni 1986 in Kraft 62 .
+1 Diese Verordnung tritt gleichzeitig mit dem Steuergesetz vom 8. Juni 1986 in Kraft 63 .
 2 Die Übergangs- und Schlussbestimmungen des Gesetzes gelten sinngemäss auch für diese Verordnung.
 
 Endnoten
@@ -649,7 +654,8 @@ Aufgehoben gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 16
 
-Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5020; am 1. Januar 2007 in Kraft getreten.
 
 17
 
@@ -657,43 +663,43 @@ Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 18
 
-Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 19
 
-Fassung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
+Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 20
 
-Aufgehoben gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
+Fassung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 21
 
-Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
+Aufgehoben gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 22
 
-Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 23
 
-Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
+Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 24
 
-BR 720.000
+Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 25
 
-Recte: Absatz 1 und 2
+BR 720.000
 
 26
 
-Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
+Recte: Absatz 1 und 2
 
 27
 
-Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 28
 
@@ -725,27 +731,27 @@ Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 35
 
-Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
+Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 36
 
-Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 37
 
-Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
+Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 38
 
-Aufgehoben gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
+Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 39
 
-Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Aufgehoben gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 40
 
-Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 41
 
@@ -753,29 +759,29 @@ Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 42
 
+Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+
+43
+
 Fassung Abs. 2 lit. a und b sowie Streichung lit. c gemäss GRB vom 30. September 1988; B vom 20. Juni 1988, 65;
 GRP 1988/89, 327
 
-43
+44
 
 Fassung gemäss GRB vom 1. Dezember 1993; B vom 2. November 1992, 545 und vom 24. Mai 1993, 175; GRP 1992/93,
 812; GRP 1993/94, 318 (1. Lesung), 582 (2. Lesung)
 
-44
+45
 
 Fassung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
-45
+46
 
 BR 210.100
 
-46
-
-Aufgehoben gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
-
 47
 
-Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Aufgehoben gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 48
 
@@ -803,19 +809,19 @@ Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 54
 
-Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Aufgehoben gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 55
 
-Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
+Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 56
 
-Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+Einfügung gemäss GRB vom 4. Oktober 1995; siehe FN zu Art. 1a
 
 57
 
-Fassung gemäss GRB vom 30. September 1988; siehe FN zu Art. 40
+Fassung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
 
 58
 
@@ -823,16 +829,20 @@ Fassung gemäss GRB vom 30. September 1988; siehe FN zu Art. 40
 
 59
 
-BR 720.000
+Fassung gemäss GRB vom 30. September 1988; siehe FN zu Art. 40
 
 60
 
-BR 720.020
+BR 720.000
 
 61
 
-Einfügung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+BR 720.020
 
 62
+
+Einfügung gemäss GRB vom 30. März 1999, siehe FN zu Art. 2
+
+63
 
 1. Januar 1987
