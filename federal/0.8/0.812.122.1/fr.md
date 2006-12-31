@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 11 avril 2006)
+(Etat le 24 avril 2007)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -556,14 +556,14 @@ Dopage - conv.
 0.812.122.1
 Annexe4
 
-La liste des interdictions 2006: substances et méthodes interdites
+La liste des interdictions 2007: substances et méthodes interdites
 en permanence (en et hors compétition)
 
 4
 
 Non publiée au RO, cette annexe ne figure pas dans le présent recueil. Elle peut être
 obtenue auprès de l’Office fédéral du sport, 2532 Macolin
-(voir RO 2006 1195)
+(voir RO 2007 4465)
 
 11
 
@@ -571,80 +571,100 @@ obtenue auprès de l’Office fédéral du sport, 2532 Macolin
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application le 14 janvier 2005
+Champ d'application le 24 avril 20075
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
 
 Albanie
-Allemagne
-Arménie
-Australie
-Autriche
-Azerbaïdjan
-Belgique
-Bosnie et Herzégovine
-Bulgarie
-Canada
-Chypre
-Croatie
-Danemark*
-Espagne
-Estonie
-Finlande
-France
-Départements européens,
-départements d’outre-mer,
-territoires d’outre-mer
-Géorgie
-Grèce
-Hongrie
-Irlande
-Islande
-Italie
-Lettonie
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Monaco
-Norvège
-Pays-Bas*
-Pologne
-Portugal
-République tchèque
-Roumanie
-Royaume-Uni
-Ile de Man
-Russie
-
 15 novembre
+Allemagne
 28 avril
+Andorre
+19 septembre
+Arménie
 23 mars
+Australie
 5 octobre
+Autriche
 10 juillet
+Azerbaïdjan
 4 novembre
+Bélarus
+15 mars
+Belgique
 30 novembre
+Bosnie et Herzégovine
 29 décembre
+Bulgarie
 1er juin
+Canada
 6 mars
+Chypre
 2 février
+Croatie
 27 janvier
+Danemark
 16 novembre
+Espagne
 20 mai
+Estonie
 20 novembre
+Finlande
 26 avril
+France*
 21 janvier
+Départements européens, départements d'outre-mer, territoires
+d'outre-mer
+21 janvier
+Géorgie
+22 mai
+Grèce
+6 mars
+Hongrie
+29 janvier
+Irlande
+29 janvier
+Islande
+25 mars
+Italie
+12 février
+Lettonie
+23 janvier
+Liechtenstein
+22 mai
+Lituanie
+17 mai
+Luxembourg
+21 juin
+Macédoine
+30 mars
+Monaco
+28 novembre
+Monténégro
+6 juin
+Norvège
+16 novembre
+5
+
+12
+
+Entrée en vigueur
 
 2004
 1994
+2006
 2004
 1994 A
 1991
 2003
+2006
 2001
 1994 A
 1992
@@ -658,63 +678,40 @@ Russie
 1991
 
 1er janvier
-1er juin
-1er mai
-1er décembre
-1er septembre
-1er janvier
-1er janvier
-1er février
-1er août
-1er mai
-1er avril
-1er mars
-1er mars
-1er juillet
-1er janvier
-1er juin
-1er mars
-
 2005
 1994
+1er juin
+1er novembre 2006
+1er mai
 2004
-1994
-1991
+1er décembre 1994
+1er septembre 1991
+1er janvier
 2004
+2006
+1er mai
+1er janvier
 2002
+1er février
 1995
+1er août
 1992
+1er mai
 1996
+1er avril
 1994
 1993
+1er mars
+1er mars
 1990
+1er juillet
 1992
 1998
+1er janvier
+1er juin
 1990
+1er mars
 1991
-
-21 janvier
-22 mai
-6 mars
-29 janvier
-29 janvier
-25 mars
-12 février
-23 janvier
-22 mai
-17 mai
-21 juin
-30 mars
-28 novembre
-16 novembre
-11 avril
-7 septembre
-17 mars
-28 avril
-7 décembre
-16 novembre
-1er octobre
-12 février
 
 1991
 2003
@@ -729,15 +726,8 @@ Russie
 1996
 1994 A
 2003
+2006 S
 1989 Si
-1995
-1990
-1994
-1995 Si
-1998
-1989 Si
-1993
-1991 A
 
 1er mars
 1er juillet
@@ -752,15 +742,8 @@ Russie
 1er août
 1er mai
 1er janvier
+6 juin
 1er mars
-1er juin
-1er novembre
-1er mai
-1er juin
-1er février
-1er mars
-1er décembre
-1er avril
 
 1991
 2003
@@ -775,19 +758,11 @@ Russie
 1996
 1994
 2004
+2006
 1990
-1995
-1990
-1994
-1995
-1999
-1990
-1993
-1991
 
-12
-
-Entrée en vigueur
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.812.122.1
 
@@ -797,11 +772,22 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
 
+Pays-Bas b
+Pologne
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
+Ile de Man
+Russie
 Saint-Marin
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Suède
@@ -810,6 +796,14 @@ Tunisie
 Turquie
 Ukraine
 
+11 avril
+7 septembre
+17 mars
+28 avril
+7 décembre
+16 novembre
+1er octobre
+12 février
 31 janvier
 28 février
 6 mai
@@ -822,8 +816,19 @@ Ukraine
 
 *
 
+a
+b
+
 Entrée en vigueur
 
+1995
+1990
+1994
+1995 Si
+1998
+1989 Si
+1993
+1991 A
 1990
 2001 A
 1993 Si
@@ -834,33 +839,45 @@ Entrée en vigueur
 1993
 2001
 
+1er juin
+1995
+1er novembre 1990
+1er mai
+1994
+1995
+1er juin
+1er février
+1999
 1er mars
+1990
+1er décembre 1993
 1er avril
-1er juillet
-1er septembre
-1er août
-1er janvier
-1er avril
-1er janvier
-1er janvier
-
+1991
+1er mars
 1990
 2001
+1er avril
+1er juillet
 1993
-1992
+1er septembre 1992
 1990
+1er août
+1er janvier
 1993
+1er avril
 2004
 1994
+1er janvier
+1er janvier
 2002
 
-Déclarations, voir ci-après.
-
-Déclarations
-Danemark
-La convention ne s’applique pas au Grœnland, ni aux Iles Féroé.
-Pays-Bas
-La convention est applicable au Royaume en Europe.
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
+en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+La convention ne s’applique pas au Grœnland, ni aux Iles Féroé
+Pour le Royaume en Europe
 
 13
 
