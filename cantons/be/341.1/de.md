@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/119258/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -15,11 +15,8 @@ format: "pdf"
 Gesetz
 über den Straf- und Massnahmenvollzug (SMVG)
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 374 und 382 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB
-[SR 311.0]) sowie Artikel 4 und 6 der Verordnung (1) vom 13. November 1973 zum Schweizerischen
-Strafgesetzbuch (VStGB 1 [SR 311.01]) und Artikel 6 der Verordnung (3) vom 16. Dezember 1985 zum
-Schweizerischen Strafgesetzbuch (VStGB 3 [SR 311.03])
-auf Antrag des Regierungsrates,
+gestützt auf Artikel 375 und 380 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB
+[Sr 311.0] ), [Ingress Fassung vom 14. 12. 2004]
 beschliesst:
 1. Allgemeines
 Art. 1
@@ -160,9 +157,9 @@ Als Vollzugseinrichtungen stehen im Kanton Bern Konkordatsanstalten, Gefängniss
 Vollzugseinrichtungen zur Verfügung.
 Art. 9
 Konkordatsanstalten
-
 Kantonale Konkordatsanstalten sind die Anstalten in Hindelbank, Thorberg und Witzwil sowie das
 Massnahmenvollzugszentrum St. Johannsen. Sie dienen im Rahmen des Bundesrechts dem vorzeitigen
+
 Antritt von Strafen oder Massnahmen, dem Vollzug von Freiheitsstrafen und Massnahmen an
 Erwachsenen und allfälligen anderen Vollzugsaufgaben. Sie werden von einer Direktorin oder einem
 Direktor geführt.
@@ -240,8 +237,8 @@ können mit den Eingewiesenen und dem Vollzugspersonal Gespräche führen.
 Art. 14
 Die zuständige Stelle der Polizei- und Militärdirektion führt das Straf- und Massnahmenvollzugsregister.
 5. Vollzugsformen
-
 Art. 15
+
 Normalvollzug
 1 Freiheitsstrafen und stationäre Massnahmen werden in der Regel in einer offenen oder halboffenen
 
@@ -250,24 +247,31 @@ Vollzugseinrichtung vollzogen. Für kurze Freiheitsstrafen bleibt Artikel 10 vor
 
 ihre Behandlung erforderlich ist, in eine geschlossene Vollzugseinrichtung oder in eine geschlossene
 Abteilung einer offenen oder halboffenen Vollzugseinrichtung eingewiesen werden.
-Art. 16
-Besondere Vollzugsformen
-1 Freiheitsstrafen, die eine durch Verordnung des Regierungsrats bestimmte Dauer nicht übersteigen,
+Art. 15a [Eingefügt am 14. 12. 2004]
+Gemeinnützige Arbeit
+1 Das Gericht kann mit Zustimmung der Verurteilten an Stelle einer Freiheitsstrafe von weniger als sechs
 
-können in der Form der Halbgefangenschaft, des tageweisen Vollzugs oder der gemeinnützigen Arbeit
-vollzogen werden.
+Monaten oder einer Geldstrafe bis zu 180 Tagessätzen gemeinnützige Arbeit von höchstens 720 Stunden
+anordnen.
+2 Die gemeinnützige Arbeit ist unentgeltlich zu Gunsten von sozialen Einrichtungen, von Werken im
+
+öffentlichen Interesse, von öffentlichen Verwaltungen oder von hilfsbedürftigen Personen zu leisten.
+Art. 15b [Eingefügt am 14. 12. 2004]
+Halbgefangenschaft
+1 Freiheitsstrafen von sechs Monaten bis zueinem Jahr werden in der Form der Halbgefangenschaft
+
+vollzogen, wenn nicht zu erwarten ist, dass die eingewiesene Person flieht oder weitere Straftaten begeht.
 2 Bei der Halbgefangenschaft setzen Verurteilte ihre Arbeit oder Ausbildung ausserhalb der
 
 Vollzugseinrichtung fort und verbringen ihre Ruhe- und Freizeit in der Vollzugseinrichtung.
-3 Beim tageweisen Vollzug wird die Strafe in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- oder
+Art. 16 [Fassung vom 14. 12. 2004]
+Tageweiser Vollzug
+1 Freiheitsstrafen von nicht mehr als vier Wochen können in der Form des tageweisen Vollzugs vollzogen
+
+werden.
+2 Beim tageweisen Vollzug wird die Strafe in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- oder
 
 Ferientage der Verurteilten fallen.
-4 Gemeinnützige Arbeit wird unentgeltlich zu Gunsten von sozialen Einrichtungen, von Werken im
-
-öffentlichen Interesse, von öffentlichen Verwaltungen oder von hilfsbedürftigen Personen geleistet.
-5 Weitere besondere Vollzugsformen können im Rahmen der vom Bund erteilten Bewilligungen
-
-durchgeführt werden.
 6. Vollzugsziele und Vollzugsgrundsätze
 Art. 17
 Vollzugsziele
@@ -295,13 +299,13 @@ Rechte Eingewiesener
 2 Ihre verfassungsmässigen und gesetzlichen Rechte dürfen nur so weit beschränkt werden, als es der
 
 Entzug der Freiheit und das Zusammenleben in der Vollzugseinrichtung erfordern.
+
 3 Beschränkungen müssen in einem angemessenen Verhältnis zum verfolgten Zweck stehen.
 4 Die Eingewiesenen stehen in einem besonderen Rechtsverhältnis zum Kanton.
 5 Eingewiesenen wird das Anhörungsrecht in persönlichen und das Vorschlagsrecht in betrieblichen
 
 Angelegenheiten eingeräumt.
 Art. 20
-
 Pflichten Eingewiesener
 1 Neueingewiesene müssen sich zur Abklärung allfälliger Beeinträchtigungen ihres Gesundheitszustandes
 
@@ -358,13 +362,13 @@ Hafterstehungsfähigkeit
 2 Über die Hafterstehungsfähigkeit entscheidet die zuständige Einweisungs- und Vollzugsbehörde unter
 
 Beizug einer sachverständigen Person.
+
 3 Die Anordnung vorsorglicher Massnahmen, welche die öffentliche Sicherheit erfordert, obliegt der
 
 zuständigen Einweisungs- und Vollzugsbehörde.
 Art. 26
 Einweisung
 1 Die Einweisung erfolgt durch Verfügung der zuständigen Behörde.
-
 2 Die Einweisungsverfügung enthält folgende Angaben: den Adressaten, das Urteil, die
 
 Vollzugseinrichtung, die Vollzugsdaten, besondere Anordnungen und die Rechtsmittelbelehrung.
@@ -458,7 +462,7 @@ Gemeinschaftsvollzug,
 
 c
 
-Halbfreiheit
+... [Aufgehoben am 14. 12. 2004]
 
 d
 
@@ -484,36 +488,26 @@ Gemeinschaftsvollzug
 nachts in der Regel von den anderen Eingewiesenen getrennt untergebracht.
 2 Der Gemeinschaftsvollzug ist die ordentliche Vollzugsform.
 
-Art. 35
-Halbfreiheit
-1 Die Halbfreiheit kann nach Verbüssung eines Teils, in der Regel mindestens der Hälfte der Strafe
+Art. 35 [Fassung vom 14. 12. 2004]
+Arbeits- und Wohnexternat
+1 Das Arbeitsexternat wird nach Verbüssung eines Teils des Freiheitsentzuges gewährt, bei Strafen in der
 
-gewährt werden, wenn sich ein Versuch mit dieser Vollzugsstufe verantworten lässt. Zum Vollzug kann die
-eingewiesene Person in ein anerkanntes Übergangsheim, eine selbstständig geführte Abteilung einer
-Vollzugseinrichtung oder eine Sonderanstalt verlegt werden.
-2 Die eingewiesene Person geht in der Regel in einem nicht zur Vollzugseinrichtung gehörenden
+Regel mindestens der Hälfte der Strafe, wenn nicht zu erwarten ist, dass die eingewiesene Person flieht
+oder weitere Straftaten begeht.
+2 Im Arbeitsexternat arbeitet die eingewiesene Person ausserhalb der Vollzugsinstitution und verbringt die
 
-öffentlichen oder privaten Betrieb der Arbeit nach. Der Arbeitslohn wird durch die Vollzugseinrichtung
-verwaltet.
-3 Über die Anordnung und den Widerruf entscheidet auf Antrag der Leitung der Vollzugseinrichtung die
-
-zuständige Einweisungs- und Vollzugsbehörde. Artikel 27 Absätze 2 und 3 gelten sinngemäss.
-Art. 36
-Wohn- und Arbeitsexternat
-1 Bei stationären Massnahmen kann das Wohn- und Arbeitsexternat gewährt werden, wenn begründete
-
-Aussicht besteht, dass dies entscheidend dazu beiträgt, den Zweck der Massnahme zu erreichen. Die
-eingewiesene Person bezieht in der Regel eine private Unterkunft und geht in einem nicht zur
-Vollzugseinrichtung gehörenden öffentlichen oder privaten Betrieb der Arbeit nach. Der Arbeitslohn wird
-von der Vollzugseinrichtung verwaltet.
-2 Die Betreuung im Wohn- und Arbeitsexternat wird durch die Organe der betreffenden
-
-Vollzugseinrichtung oder durch die für die Bewährungshilfe zuständige Stelle der Polizei- und
+Ruhe- und Freizeit in der Vollzugseinrichtung. Im Wohn- und Arbeitsexternat wohnt und arbeitet die
+verurteilte Person ausserhalb der Vollzugseinrichtung, untersteht aber weiterhin der Einweisungs- und
+Vollzugsbehörde.
+3 Die Betreuung im Wohn- und Arbeitsexternat wird durch die zuständige Stelle der Polizei- und
 
 Militärdirektion sichergestellt.
-3 Über die Anordnung und den Widerruf entscheidet auf Antrag der Leitung der Vollzugseinrichtung die
+4 Über die Anordnung und den Widerruf entscheidet die zuständige Einweisungs- und Vollzugsbehörde.
 
-zuständige Einweisungs- und Vollzugsbehörde. Artikel 27 Absätze 2 und 3 gelten sinngemäss.
+Artikel 27 Absätze 2 und 3 gelten sinngemäss.
+
+Art. 36
+... [Aufgehoben am 14. 12. 2004]
 Art. 37
 Entlassung
 Die Entlassung erfolgt definitiv
@@ -536,10 +530,10 @@ mit Aufhebung der Massnahme nach einer probeweisen Entlassung.
 
 Art. 38
 Abbruch einer stationären Massnahme
-Wird eine stationäre Massnahme vor Ablauf der Dauer der im Vollzug aufgeschobenen Strafe aufgehoben,
-so wird die eingewiesene Person in einer geeigneten Vollzugseinrichtung untergebracht, bis das Gericht
-entscheidet, ob und wieweit die aufgeschobene Strafe noch vollstreckt oder eine andere sichernde
-Massnahme angeordnet werden soll.
+Wird eine stationäre Massnahme vor Ablauf der Dauer der im Vollzug aufgeschobenen Strafe
+aufgehoben, so wird die eingewiesene Person in einer geeigneten Vollzugseinrichtung untergebracht, bis
+das Gericht entscheidet, ob und wieweit die aufgeschobene Strafe noch vollstreckt oder eine andere
+sichernde Massnahme angeordnet werden soll.
 9. Durchführung des Vollzugs
 9.1 Unterkunft, Wertsachen und Gegenstände, Verpflegung, Arznei- und Genussmittel
 Art. 39
@@ -811,8 +805,8 @@ Zwangsmedikation
 bernische Vollzugseinrichtung eingewiesen worden sind, wenn
 a
 
-eine richterlich angeordnete Massnahme gemäss Artikel 43 oder Artikel 44 StGB zu vollziehen ist
-und
+eine richterlich angeordnete Massnahme gemäss Artikel 59, Artikel 60 oder Artikel 64 StGB
+[Fassung vom 14. 12. 2004] zu vollziehen ist und
 
 b
 
@@ -949,8 +943,9 @@ Darlehen gewähren und finanzielle Unterstützungen ausrichten.
 
 Art. 73
 Freie Mitarbeiterinnen und Mitarbeiter
-Die freien Mitarbeiterinnen und Mitarbeiter werden fachlich in die Betreuungsarbeit eingeführt und während
-derselben beraten und betreut. Sie leisten diese Arbeit freiwillig, ihre Auslagen werden ihnen ersetzt.
+Die freien Mitarbeiterinnen und Mitarbeiter werden fachlich in die Betreuungsarbeit eingeführt und
+während derselben beraten und betreut. Sie leisten diese Arbeit freiwillig, ihre Auslagen werden ihnen
+ersetzt.
 Art. 74
 Geheimhaltungspflicht
 1 Die in der Bewährungshilfe tätigen Mitarbeiterinnen und Mitarbeiter unterstehen der
@@ -967,8 +962,8 @@ Disziplinarvergehen
 1 Verstösse gegen dieses Gesetz, dessen Ausführungsvorschriften, die Hausordnung, zusätzliche
 
 Weisungen oder Anordnungen der Leitung der Vollzugseinrichtung können als Disziplinarvergehen
-bestraft werden, wenn sie das geordnete Zusammenleben in der Vollzugseinrichtung gefährden.
 
+bestraft werden, wenn sie das geordnete Zusammenleben in der Vollzugseinrichtung gefährden.
 2 Als Disziplinarvergehen gelten insbesondere
 
 a
@@ -1062,7 +1057,6 @@ Verjährung
 
 ruht, solange die eingewiesene Person anstaltsabwesend ist. Nach Ablauf eines Jahres kann ein
 Vergehen nicht mehr verfolgt werden.
-
 2 Der Vollzug einer disziplinarischen Sanktion verjährt sechs Monate nach Rechtskraft der Verfügung.
 
 12. Rechtsschutz
@@ -1101,7 +1095,7 @@ die Polizei- und Militärdirektion weiter.
 Verweigerung der aufschiebenden Wirkung richten.
 Art. 82
 Ergänzende Bestimmungen
-Das Verfahren richtet sich nach dem VRPG.
+Das Verfahren richtet sich nach dem VRPG [BSG 155.21].
 13. Kosten
 13.1 Kosten des Straf- und Massnahmenvollzugs
 Art. 83
@@ -1212,24 +1206,14 @@ bevorschussten Behandlungskosten direkt ausbezahlt werden.
 Art. 88
 Ordentliche Vollzugskosten während der Dauer der Untersuchungshaft
 Der Kanton trägt die ordentlichen Vollzugskosten während der Dauer der durch die bernischen
+
 Justizorgane angeordneten Untersuchungshaft.
-
-Art. 89
+Art. 89 [Fassung vom 14. 12. 2004]
 Ausserordentliche Vollzugskosten während der Dauer der Untersuchungshaft
-Der Kanton trägt die ausserordentlichen Vollzugskosten, soweit
-a
-
-sie nicht aus persönlichen Mitteln der eingewiesenen Person gedeckt werden können,
-
-b
-
-keine leistungspflichtige Krankenkasse, Versicherung oder andere Stelle für die Bezahlung
-aufkommt und
-
-c
-
-keine interkantonale Vereinbarung eine Kostenteilung vorsieht.
-
+Die ausserordentlichen Kosten während der Untersuchungshaft werden dem Lastenausgleich Sozialhilfe
+zugeführt. Sie werden vom Kanton vorfinanziert. Das zur Gewährung der Sozialhilfe zuständige
+Gemeinwesen prüft allfällige Rückerstattungsansprüche gemäss Sozialhilfegesetz und übernimmt das
+Inkasso.
 13.5 Konkordat
 Art. 90
 Der Beitritt zu einem Konkordat der Kantone über die Kostentragung beim Vollzug der Strafen und
@@ -1261,3 +1245,8 @@ Buchstabe d, Artikel 14 sowie Artikel 23.
 Anhang
 25.6.2003 G
 BAG 04–25, in Kraft am 1. 7. 2004
+RRB Nr. 2062 vom 22. November 2006:
+Artikel 14 und Artikel 23 treten am 1. Januar 2007 in Kraft
+Änderungen
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
