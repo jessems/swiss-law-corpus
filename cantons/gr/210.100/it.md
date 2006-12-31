@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/49271/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49278/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -189,7 +189,7 @@ e) Nuove proposte
 
 1 Nella procedura di prima istanza sono ammesse nuove conclusioni ai sensi dell'articolo 138 capoverso 1 CC, tuttavia
 
-devono essere fatte valere entro il termine fissato giusta l'articolo 98 cifra 1 CPC. In caso contrario la controparte può
+devono essere fatte valere entro il termine fissato giusta l'articolo 98 cifra 1 CPC 11 . In caso contrario la controparte può
 chiedere il rinvio del dibattimento principale assumendosene le spese.
 2 Nel quadro dell'autorità cantonale superiore devono essere formulate e brevemente motivate le proposte
 
@@ -197,7 +197,7 @@ accompagnate dalla dichiarazione d'appello rispettivamente entro il termine stab
 articoli 219 e 220 CPC.
 Art.
 
-5e 11
+5e 12
 
 f) Figli
 
@@ -211,7 +211,7 @@ La procedura e la normativa sui rimedi legali si conformano per analogia alle di
 alla protezione del figlio.
 Art.
 
-5f 12
+5f 13
 
 g) Rimedi legali In caso di passaggio ad azione
 
@@ -219,7 +219,7 @@ La decisione che conclude la procedura ai sensi dell'articolo 5c della presente 
 presidente del Tribunale cantonale giusta l'articolo 12 della presente legge.
 Art.
 
-5g 13
+5g 14
 
 k) In caso di accordo competo
 
@@ -228,7 +228,7 @@ tribunale distrettuale possono essere impugnate con ricorso al presidente del Tr
 della presente legge.
 Art.
 
-5h 14
+5h 15
 
 i) In caso di accordo parziale o di divorzio su azione di un coniuge
 
@@ -236,7 +236,7 @@ Sentenze nel merito che concludono la procedura pronunciate dai tribunali distre
 ricorso al Tribunale cantonale giusta l'articolo 218 sgg. CPC.
 Art.
 
-6 15
+6 16
 
 Il Contenzioso facoltativo
 1. Il tribunale distrettuale
@@ -252,7 +252,7 @@ agli articoli 546 e 548 CC.
 circolo, l'autorità di tutela e la sovrastanza del comune di domicilio o di attinenza.
 Art.
 
-7 16
+7 17
 
 2. La commissione del tribunale distrettuale
 
@@ -285,19 +285,19 @@ Art: 281, diritto alla risposta;
 
 Art. 36 cpv. 2, diffida alla notifica nella procedura per dichiarazione di scomparsa;
 
-4. 17
+4. 18
 
 Art. 111, divorzio tramite richiesta comune dei coniugi in caso 5;
 
-5. 18
+5. 19
 
 Art. 124 cpv. 2, garanzia;
 
-6. 19
+6. 20
 
 Art. 132, 291, avvisi a debitori e garanzia;
 
-7. 20
+7. 21
 
 Art. 137, misure provvisionali durante la procedura di divorzio; l'impugnazione si conforma all'art. 237 CPC;
 
@@ -332,7 +332,7 @@ Art. 195a, pronuncia della compilazione di un inventario;
 
 15.
 
-Art. 203 cpv. 2, 218, 235 cpv. 2, 250 cpv. 2, 11 Titolo finale/CC 21 , dilazione di pagamenti; in caso di procedure
+Art. 203 cpv. 2, 218, 235 cpv. 2, 250 cpv. 2, 11 Titolo finale/CC 22 , dilazione di pagamenti; in caso di procedure
 pendenti concernenti la liquidazione del regime dei beni o la consistenza del debito resta riservata la competenza
 del giudice ordinario;
 
@@ -342,11 +342,11 @@ Art. 230, autorizzazione di un coniuge alla rinuncia o accettazione di un'eredit
 
 17.
 
-Art. 284, provvedimenti cautelari nel processo relativo al mantenimento; è applicabile l'art. 237 CPC; 22
+Art. 284, provvedimenti cautelari nel processo relativo al mantenimento; è applicabile l'art. 237 CPC; 23
 
 18.
 
-23 Art. 286 cpv. 3, contributo per il mantenimento in caso di bisogni straordinari;
+24 Art. 286 cpv. 3, contributo per il mantenimento in caso di bisogni straordinari;
 
 19.
 
@@ -528,12 +528,12 @@ circolo possono essere impugnate entro 20 giorni con ricorso scritto e motivato 
 informazioni e ordinare un'udienza delle parti.
 3 Per il resto fanno stato per analogia le norme del codice di procedura civile sul ricorso per violazione di legge (art. 232
 
-sgg. CPC). 24 Per contro il presidente del Tribunale cantonale è libero nella valutazione delle prove.
+sgg. CPC). 25 Per contro il presidente del Tribunale cantonale è libero nella valutazione delle prove.
 B.
 Art.
 
 Autorità amministrative
-13 25
+13 26
 
 I. Competenza
 1. Il presidente comunale
@@ -550,7 +550,7 @@ art. 721, l'ordine di incanto pubblico;
 
 3.
 
-art. 38 OSC 26 , la ricezione di notifiche sul rinvenimento di un trovatello; egli impone al bambino un cognome e i
+art. 38 OSC 27 , la ricezione di notifiche sul rinvenimento di un trovatello; egli impone al bambino un cognome e i
 nomi e fa la notifica all'ufficio di stato civile.
 
 Art.
@@ -564,19 +564,19 @@ Art.
 comunale (art. 699). Contro tali divieti può essere presentato ricorso al Tribunale amministrativo.
 2 La sovrastanza del comune di domicilio o del comune di attinenza è competente per:
 
-1. 27
+1. 28
 
 Art. 106 cpv. 1, azione di nullità del matrimonio;
 
 2.
 
-... 28
+... 29
 
 3.
 
 Art. 259 cpv. 2 cifra 3, 260a cpv. 1, impugnazione di un riconoscimento;
 
-4. 29
+4. 30
 
 Art. 550, istanza ufficiale per la dichiarazione di scomparsa giusta l'articolo 6 capoverso 3 della presente legge.
 
@@ -586,10 +586,10 @@ dell'articolo 261 capoverso 2.
 4 La sovrastanza comunale o il servizio da questa designato nel luogo di domicilio della persona avente diritto è
 
 competente per l'aiuto all'incasso giusta l'articolo 131 capoverso 1 CC.
-5 30 La sovrastanza comunale o l'ufficio da essa designato riceve le notifiche relative ai decessi di persone nel loro luogo
+5 31 La sovrastanza comunale o l'ufficio da essa designato riceve le notifiche relative ai decessi di persone nel loro luogo
 
 di domicilio e le comunica immediatamente al competente ufficio di stato civile.
-6 31 La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo di domicilio di una persona, porta il
+6 32 La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo di domicilio di una persona, porta il
 
 Presidente di Circolo e l'Amministrazione cantonale delle imposte immediatamente a conoscenza dei decessi ad essa
 comunicati.
@@ -612,9 +612,9 @@ Art. 57 cpv. 3, 78 e 89 cpv. 1, azione di scioglimento di persona giuridica;
 
 3.
 
-... 32
+... 33
 
-4. 33
+4. 34
 
 Art. 106 cpv. 1, azione di nullità del matrimonio;
 
@@ -637,32 +637,29 @@ Art. 43 cpv. 2 e 3 LDIP, autorizzazione per stranieri a contrarre matrimonio.
 2 Il Governo può assegnare a singoli dipartimenti il disbrigo di affari di suddetta natura.
 3
 
-34 Contro le decisioni del Governo giusta il capoverso 1 cifre 1 e 5-8 può essere presentato appello al Tribunale
+35 Contro le decisioni del Governo giusta il capoverso 1 cifre 1 e 5-8 può essere presentato appello al Tribunale
 
 cantonale ai sensi dell'articolo 64 della presente legge. Lo stesso vale per decisioni dei dipartimenti, per quanto il diritto
 federale non preveda un'altra autorità.
 Art.
+1
 
 16
 
 II. Procedura
 
-1 Per la procedura dinanzi alle autorità e agli uffici cantonali fa stato la legge sulla procedura nelle pratiche
+36 La procedura si conforma alle disposizioni della legge sulla giustizia amministrativa.
 
-amministrative e costituzionali. 35
-2 I suoi principi procedurali generali valgono pure per la procedura amministrativa dinanzi alle autorità comunali e dei
+2 … 37
 
-circoli, nella misura in cui manchino norme corrispondenti.
-3
-
-36 Le decisioni del Governo, dei dipartimenti cantonali e delle altre autorità cantonali in materia di diritto civile possono
-
+38 Le decisioni del Governo, dei dipartimenti cantonali e delle altre autorità cantonali in materia di diritto civile possono
 essere impugnate con appello conformemente all'articolo 64 dinanzi al tribunale cantonale, se secondo il diritto superiore
 è necessario un giudizio di ultima istanza da parte di un tribunale cantonale.
+3
 
 2.
 
-37 pubblicazionI
+39 pubblicazionI
 
 A.
 
@@ -672,13 +669,13 @@ Art.
 B.
 Art.
 
-17 38)
+17 40)
 Pubblicazioni
 18
 
 I. Mezzi di pubblicazione
 
-1 Le pubblicazioni, gli avvisi pubblici, le diffide e notifiche prescritte dal CC 39 e dalla presente legge vengono effettuate
+1 Le pubblicazioni, gli avvisi pubblici, le diffide e notifiche prescritte dal CC 41 e dalla presente legge vengono effettuate
 
 sul Foglio Ufficiale Cantonale, se non è prescritto diversamente mediante legge o ordinanza del Gran Consiglio.
 2 La pubblicazione concernente un oggetto trovato manifestamente di poco valore (art. 720) può avvenire in altro modo
@@ -736,20 +733,25 @@ Stato civile
 
 Art.
 
-20 40)
+20 42
+
+1
 
 I. Circondari e uffici di stato civile
 
-1 I circondari di stato civile comprendono il territorio di uno o più circoli o parti di essi e vengono determinati dal Governo
+43 I circondari di stato civile comprendono il territorio di uno o più circoli o parti di essi e vengono determinati in via
 
-nell'ambito del diritto federale e dopo aver udito i circoli interessati.
-2 Il Governo definisce, dopo aver udito i circoli interessati, la sede e il nome degli uffici di stato civile.
+definitiva dal Governo nell'ambito del diritto federale e dopo aver udito i circoli interessati.
+2
+
+44 Il Governo definisce in via definitiva, dopo aver udito i circoli interessati, la sede e il nome degli uffici di stato civile.
+
 3 Sono eleggibili le persone che soddisfano i requisiti del diritto federale e che sembrano abili all'esercizio autonomo
 
 della funzione.
 Art.
 
-20a 41 )
+20a 45 )
 
 II. Ufficiale di stato civile
 
@@ -764,7 +766,7 @@ sulla procedura di nomina.
 della funzione.
 Art.
 
-20b 42
+20b 46
 
 III. Spese
 
@@ -777,7 +779,7 @@ per l'utilizzo della banca dati federale dello stato civile.
 grossolanamente errate, deve essere indennizzato dal comune del precedente ufficio di stato civile.
 Art.
 
-20c 43)
+20c 47)
 
 IV. Autorità di vigilanza
 
@@ -811,7 +813,7 @@ art. 91 OSC, pena per violazioni all'obbligo di notifica.
 
 Art.
 
-20d 44)
+20d 48)
 
 V. Rimedi giuridici
 
@@ -839,7 +841,7 @@ la sovrastanza del comune patriziale sulle fondazioni che per la destinazione ap
 
 3.
 
-45 il consiglio di circolo sulle fondazioni che per la loro destinazione appartengono a diversi comuni del medesimo
+49 il consiglio di circolo sulle fondazioni che per la loro destinazione appartengono a diversi comuni del medesimo
 
 circolo oppure al circolo stesso;
 4.
@@ -863,7 +865,7 @@ II. Vigilanza sulle fondazioni delle Chiese di Stato
 
 Art.
 
-23 46
+23 50
 
 III. Competenze dell'autorità di vigilanza
 l. Generalità
@@ -896,12 +898,12 @@ sospensione da una carica fino a 6 mesi;
 destituzione da una carica;
 
 2 Resta riservata la responsabilità civile e penale.
-3 47 In casi gravi il dipartimento designato dal Governo può, su proposta dell'autorità di vigilanza o d'ufficio, istituire un
+3 51 In casi gravi il dipartimento designato dal Governo può, su proposta dell'autorità di vigilanza o d'ufficio, istituire un
 
 commissario governativo.
 Art.
 
-25 48
+25 52
 
 IV. Trasformazione di una fondazione
 
@@ -910,7 +912,7 @@ fondazioni del diritto privato e pubblico, come pure di togliere o modificare gl
 ne pregiudicano il fine (art. 85 e 86).
 Art.
 
-25a 49
+25a 53
 
 V. Rimedi legali
 
@@ -998,17 +1000,21 @@ possono essere divisi in frazioni inferiori a un quarto.
 2 L'alienazione dei diritti a quota e la costituzione di diritti reali sugli stessi abbisognano per la loro validità dell'iscrizione a
 
 registro fondiario. Non è richiesto l'atto pubblico.
-3 Se ci sono quote date in pegno, il consorzio può costituire in pegno i beni immobili solo con l'autorizzazione del
+3
 
-Governo. Questa può essere concessa specialmente se la costituzione in pegno avviene per eseguire bonifiche, come
-miglioramenti del suolo, costruzioni e miglioramenti di edifici e strade. Il Governo può subordinare la concessione
-dell'autorizzazione all'osservanza di un piano di ammortamento.
+54 Se ci sono quote date in pegno, il consorzio può costituire in pegno i beni immobili solo con l'autorizzazione del
+
+Dipartimento competente per il registro fondiario. Questa può essere concessa specialmente se la costituzione in pegno
+avviene per eseguire bonifiche, come miglioramenti del suolo, costruzioni e miglioramenti di edifici e strade. Il
+Dipartimento può subordinare la concessione dell'autorizzazione all'osservanza di un piano di ammortamento.
 4 L'impianto e la tenuta di speciali elenchi dei diritti a quota che sono parte costitutiva del registro fondiario, verranno
 
-regolati da un'ordinanza 50 del Governo.
-5 Il Governo, quale autorità di vigilanza sul registro fondiario, decide in caso di controversia se un consorzio è soggetto a
+regolati da un'ordinanza 55 del Governo.
+5
 
-quest'articolo.
+56 Il Dipartimento, quale autorità di vigilanza sul registro fondiario, decide in caso di controversia se un consorzio è
+
+soggetto a quest'articolo.
 Art.
 
 33
@@ -1026,7 +1032,7 @@ Art.
 
 IX. Diritto sussidiario
 
-Le disposizioni del CC 51 e del CO 52 sono applicabili sussidiariamente ai consorzi del diritto cantonale.
+Le disposizioni del CC 57 e del CO 58 sono applicabili sussidiariamente ai consorzi del diritto cantonale.
 Art.
 
 35
@@ -1107,7 +1113,7 @@ presente legge).
 3 L'autorità tutoria, i servizi di assistenza sociale, le sovrastanze dei comuni e la Polizia cantonale sono tenuti a prendere
 
 in consegna simili denunce e ad inoltrare le stesse all'autorità competente.
-4 Il Governo emana prescrizioni dettagliate relative all'ordinanza federale sull'affiliazione 53 (art. 316 cpv. 2) e
+4 Il Governo emana prescrizioni dettagliate relative all'ordinanza federale sull'affiliazione 59 (art. 316 cpv. 2) e
 
 all'ordinanza sulla collaborazione in campo di aiuto alla gioventù (art. 317).
 B.
@@ -1125,7 +1131,7 @@ diritto federale prevede il consenso dell'autorità tutoria di vigilanza oppure 
 
 Art.
 
-43 54
+43 60
 
 II. Autorità tutoria
 I. Designazione
@@ -1134,6 +1140,7 @@ I. Designazione
 
 presidente, dal vicepresidente, da uno o tre membri e da due o quattro supplenti. Può essere eletto presidente soltanto
 chi non ha ancora compiuto i 70 anni.
+
 2 I consigli di circolo di due o più circoli possono decidere l'istituzione di un'autorità tutoria in comune. Tale accordo
 
 necessita dell'appriovazione da parte del Tribunale cantonale.
@@ -1233,7 +1240,11 @@ tasse.
 
 tutela e in più dal dieci al cinquanta per cento delle loro spese per i tutori d'ufficio. Questi contributi possono essere
 vincolati all'onere di designare insieme un tutore d'ufficio. I presupposti e gli importi delle erogazioni verranno stabiliti in
-un'ordinanza governativa. 55
+un'ordinanza governativa. 61
+3
+
+62 Il Governo decide in via definitiva sulla garanzia di contributi ai quali non esiste un diritto legale.
+
 Art.
 
 49
@@ -1242,7 +1253,6 @@ Art.
 
 Qualora il danno del quale sono responsabili il tutore o i membri dell'autorità tutoria non sia da loro risarcito, rispondono
 dell'ammanco in primo luogo il circolo e successivamente il Cantone (art. 427 cpv. 2).
-
 Art.
 
 50
@@ -1252,7 +1262,7 @@ III. Tutori familiari
 Le prescrizioni della presente legge vengono applicate per analogia ai tutori familiari.
 Art.
 
-51 56
+51 63
 
 IV. Tutori d'ufficio
 
@@ -1336,14 +1346,15 @@ congeda l'interessato dopo aver interpellato l'istanza di collocamento.
 3 Se viene a mancare solo più tardi il motivo della privazione della libertà a scopo di assistenza, la clinica propone
 
 all'autorità tutoria il rilascio nel caso di un collocamento disposto. Negli altri casi essa decide indipendentemente il
+
 rilascio.
 Art.
 
 57
 
 4. Decisione del l'autorità tutoria
-
 a) Inchiesta
+
 1 Il presidente dell'autorità tutoria provvede a tutti gli accertamenti del caso. In caso di tutela per infermità o debolezza di
 
 mente nonché di privazione della libertà a scopo di assistenza egli richiederà le perizie occorrenti a norma di legge (art.
@@ -1363,7 +1374,7 @@ b) Rappresentanza legale e spese delle parti
 reputazione.
 2 Se del caso può essere nominato un rappresentante legale gratuito. I presupposti, le modalità della designazione e
 
-l'addebito delle spese si conformano alle disposizioni del codice di procedura civile. 57
+l'addebito delle spese si conformano alle disposizioni del codice di procedura civile. 64
 3 Le autorità tutorie possono assegnare alle persone interessate un'identità delle parti per costi e spese subentrati in
 
 relazione diretta con la procedura.
@@ -1428,7 +1439,6 @@ b) Istruzione e dibattimento
 
 fissa agli stessi un breve termine per la presa di posizione. Su domanda motivata egli può prorogare una volta sola tale
 termine.
-
 2 Per il resto fanno stato per analogia le disposizioni sulla procedura dinanzi all'autorità tutoria.
 
 Art.
@@ -1458,7 +1468,7 @@ Esso deve essere presentato al Tribunale cantonale entro 20 giorni per iscritto 
 scritto d'appello si devono motivare brevemente i punti contestati e le modifiche proposte.
 2 E' consentito produrre nuovi fatti e mezzi di prova.
 3 Il presidente del Tribunale cantonale può, su istanza o d'ufficio, attribuire effetto sospensivo all'appello.
-4 Per il resto fanno stata per analogia le disposizioni sull'appello ai sensi degli articoli 218 sgg. CPC. 58
+4 Per il resto fanno stata per analogia le disposizioni sull'appello ai sensi degli articoli 218 sgg. CPC. 65
 
 Art.
 
@@ -1502,7 +1512,7 @@ Art.
 
 V. Disposizioni di attuazione
 
-Il Governo emana le necessarie disposizioni di attuazione per la vigilanza sulla tutela e stabilisce mediante ordinanza 59
+Il Governo emana le necessarie disposizioni di attuazione per la vigilanza sulla tutela e stabilisce mediante ordinanza 66
 gli indennizzi e le tasse.
 
 3.
@@ -1539,7 +1549,6 @@ attinente dello stesso.
 2 Se il testatore era attinente di diversi comuni grigioni, la quota spettante al comune di attinenza deve essere ripartita tra
 
 gli stessi.
-
 3 L'eredità deve essere destinata a scopi di utilità pubblica.
 
 Art.
@@ -1642,6 +1651,7 @@ se un erede chiede esplicitamente l'apposizione dei sigilli all'eredità.
 2 Nei casi elencati nel capoverso 1 cifre 1 e 2 del presente articolo gli eredi, i coinquilini del testatore e la sovrastanza del
 
 suo comune di domicilio sono tenuti a darne immediato avviso al presidente di circolo.
+
 3 L'apposizione dei sigilli viene eseguita dal presidente di circolo o da un altro funzionario di circolo.
 
 Art.
@@ -1741,7 +1751,8 @@ Art.
 
 III. Tariffa
 
-Il Governo fissa in un'ordinanza 60 le tasse per la collaborazione d'ufficio in questioni di successione.
+Il Governo fissa in un'ordinanza 67 le tasse per la collaborazione d'ufficio in questioni di successione.
+
 Art.
 
 83
@@ -1775,7 +1786,7 @@ II. Azione di divisione dell'eredità
 fattispecie.
 2 Egli può segnatamente invitare le parti a pronunciarsi ulteriormente per iscritto o a voce su determinate questioni e
 
-imporre a una delle parti di comprovare determinate asserzioni da essa presentate, per quanto il codice civile 61 non
+imporre a una delle parti di comprovare determinate asserzioni da essa presentate, per quanto il codice civile 68 non
 prescriva diversamente in merito alla ripartizione dell'onere della prova.
 3 Il tribunale può ordinare su istanza o d'ufficio ulteriori rilievi di prove.
 4 Il giudice decide in libero apprezzamento la ripartizione delle spese.
@@ -1866,9 +1877,9 @@ in cui il diritto federale non preveda altre regolamentazioni.
 3 I fondi assegnati nella procedura di raggruppamento dei terreni non possono essere nuovamente suddivisi in altre
 
 parcelle.
-4 Il Dipartimento dell'interno e dell'economia pubblica può autorizzare eccezioni per motivi importanti. Per l'autorizzazione
+4 Il Dipartimento dell'interno e dell'economia pubblica 69 può autorizzare eccezioni per motivi importanti. Per
 
-al frazionamento della foresta è competente il Dipartimento costruzioni, trasporti e foreste.
+l'autorizzazione al frazionamento della foresta è competente il Dipartimento costruzioni, trasporti e foreste.
 5 I contratti di compra-vendita, di permuta e di divisione nonché le proposte di suddivisione particellare che contraddicono
 
 questo divieto di frazionamento sono, qualora non ci sia alcuna autorizzazione d'eccezione, nulli e non possono essere
@@ -1879,31 +1890,31 @@ Dei diritti di vicinato
 
 Art.
 
-89 62
+89 70
 
 Art.
 
-90 63
+90 71
 
 Art.
 
-91 64
+91 72
 
 Art.
 
-92 65
+92 73
 
 Art.
 
-93 66
+93 74
 
 Art.
 
-94 67
+94 75
 
 Art.
 
-95 68
+95 76
 
 Art.
 
@@ -1916,8 +1927,9 @@ I. Distanza dal confine
 
 1.
 
-6 m per gli alberi di alto fusto che non appartengono agli alberi da frutta nonché noci;
+6 m per gli alberi di alto fusto che non appartengono agli alberi da
 
+frutta nonché noci;
 2.
 
 4 m per gli alberi da frutta d'alto fusto, esclusi i noci;
@@ -1965,6 +1977,7 @@ IX. Muri tagliafuoco
 
 1 Nel caso di file continue di case si dovranno erigere muri tagliafuoco per le soprastrutture.
 2 Essi possono essere eretti sul confine in modo tale che per metà vengano a trovarsi sul suolo del vicino.
+
 3 Se il vicino costruisce usando i muri tagliafuoco, egli dovrà acquistare un diritto sullo stesso mediante il pagamento di
 
 un importo il quale, di regola, sarà uguale alla metà delle spese di costruzione; quest'importo potrà essere
@@ -2001,7 +2014,7 @@ Art.
 
 X. Muri di sostegno
 
-1 69 I muri di sostegno per la salvaguardia del terreno con soprassuolo appartengono al proprietario del fondo sul quale
+1 77 I muri di sostegno per la salvaguardia del terreno con soprassuolo appartengono al proprietario del fondo sul quale
 
 vennero eretti e a lui compete la loro manutenzione.
 2 Se un muro di sostegno venne eretto sul confine, esso è da ritenersi parte costitutiva del fondo appartenente al
@@ -2023,8 +2036,8 @@ Art.
 
 XI. Recinzioni
 
-1 … 70
-2 … 71
+1 … 78
+2 … 79
 3 Le recinzioni, come pure gli alberi che stanno sul confine di due fondi, nel dubbio si considerano comproprietà dei due
 
 proprietari dei fondi.
@@ -2050,8 +2063,8 @@ XIII. Utilizzazione del suolo altrui
 
 Il vicino deve tollerare l'accesso al proprio fondo o la temporanea utilizzazione dello stesso, se ciò è indispensabile per
 erigere, riparare o ricostruire sul confine una recinzione, un edificio o un altro impianto edilizio. Egli deve essere avvisato
-tempestivamente e ha diritto al pieno risarcimento del danno.
 
+tempestivamente e ha diritto al pieno risarcimento del danno.
 Art.
 
 104
@@ -2142,8 +2155,8 @@ confine esistenti, come pure per una nuova demarcazione. Il presidente di circol
 interessati e all'occorrenza un geometra alla seduta di sopralluogo. Egli deve redigere un verbale e fissarvi in modo
 particolare il risultato della trattativa. Il verbale deve essere sottoscritto da lui e dai partecipanti alle trattative.
 L'accertamento dei confini stabiliti in tal modo è vincolante per tutti gli interessati debitamente citati, riservata la
-comprova della sua inesattezza anche per coloro che non hanno ottemperato alla citazione senza motivo sufficiente.
 
+comprova della sua inesattezza anche per coloro che non hanno ottemperato alla citazione senza motivo sufficiente.
 3 Vi è possibilità d'impugnazione ai sensi dell'articolo 12 della presente legge.
 
 Art.
@@ -2163,18 +2176,18 @@ IV. Protezione della natura e del patrimonio culturale
 
 biotopi preziosi, a tutelare le fonti d'acqua minerale nonché a conservare i monumenti di civiltà (panoramiche locali e
 itinerari, gruppi e monumenti architettonici nonché luoghi e vie storici) e a conservare i beni culturali mobili. Fatta
-eccezione per i due casi qui di seguito specificati, tale compito spetta al Gran Consiglio. 72
+eccezione per i due casi qui di seguito specificati, tale compito spetta al Gran Consiglio. 80
 2 Il Governo può vietare mediante ordinanza l'alienazione e l'esportazione di oggetti che hanno una particolare
 
 importanza per le scienze naturali o la storia delle civiltà, di oggetti d'arte e documenti storici. Esso vi può prevedere e
 regolare il diritto di prelazione ed espropriazione a favore del Cantone, dei comuni e degli enti del dritto pubblico.
-3 Il Governo può regolare mediante ordinanza 73 l'amministrazione degli archivi pubblici. Esso è autorizzato ad adottare
+3 Il Governo può regolare mediante ordinanza 81 l'amministrazione degli archivi pubblici. Esso è autorizzato ad adottare
 
 misure allo scopo di rendere accessibili alla ricerca gli archivi dei comuni nonché degli enti e delle istituzioni di diritto
 pubblico.
 4 Per le espropriazioni e restrizioni del diritto di proprietà simili alle espropriazioni fa stato la legge cantonale sulle
 
-espropriazioni. 74
+espropriazioni. 82
 E.
 Art.
 
@@ -2241,9 +2254,11 @@ loro utilizzazione.
 2 In caso di controversia decide il Governo.
 
 F.
-Art.
 
 Delle cose senza padrone e delle cose di dominio pubblico
+
+Art.
+
 116
 
 I. Terreno recuperato con correzione
@@ -2328,7 +2343,7 @@ Art.
 2. Diritto di riscatto
 
 1 Il proprietario gravato ha il diritto di riscattare il diritto di pascolo contro piena indennità.
-2 Restano riservate le disposizioni della legislazione forestale concernenti il riscatto per motivi di polizia forestale. 75
+2 Restano riservate le disposizioni della legislazione forestale concernenti il riscatto per motivi di polizia forestale. 83
 
 Art.
 
@@ -2343,6 +2358,7 @@ corrispondente porzione dell'immobile gravato.
 2 Il medesimo diritto compete inoltre ai proprietari privati di alpi, i quali abbisognano di un rifugio contro la neve per il loro
 
 bestiame.
+
 Art.
 
 125
@@ -2371,7 +2387,7 @@ Art.
 
 III. Diritto di raccogliere strame
 
-1 I diritti di raccogliere strame possono essere esercitati soltanto nei limiti delle norme della polizia forestale. 76
+1 I diritti di raccogliere strame possono essere esercitati soltanto nei limiti delle norme della polizia forestale. 84
 2 Per il riscatto di tale diritto è applicabile per analogia l'articolo 126 della presente legge.
 
 Art.
@@ -2394,11 +2410,13 @@ riscattati proteggerli mediante recinzione o altre opere dalla pascolazione pubb
 
 partecipazione al traso con quella parte del loro bestiame che corrisponde alla diminuzione del terreno soggetto al
 pascolo pubblico, avvenuta mediante il riscatto.
-5 Nei comuni dove il pascolo pubblico serve al bene comune, esso potrà essere introdotto con l'autorizzazione del
+5
 
-Governo, se e in quanto non sia già stato revocato o redento mediante riscatto. L'introduzione può essere decisa solo
-con il consenso di due terzi di tutti i proprietari di fondi, ai quali appartengono almeno i due terzi del terreno soggetto al
-pascolo pubblico.
+85 Nei comuni dove il pascolo pubblico serve al bene comune, esso potrà essere introdotto con l'autorizzazione del
+
+Governo, se e in quanto non sia già stato revocato o redento mediante riscatto. La decisione del Governo è definitiva.
+L'introduzione può essere decisa solo con il consenso di due terzi di tutti i proprietari di fondi, ai quali appartengono
+almeno i due terzi del terreno soggetto al pascolo pubblico.
 H.
 Art.
 
@@ -2407,7 +2425,7 @@ Del pegno immobiliare
 
 I. Purgazione delle ipoteche
 
-Sono applicabili le prescrizioni del CC 77 concernenti la purgazione delle ipoteche (art. 828 e 829).
+Sono applicabili le prescrizioni del CC 86 concernenti la purgazione delle ipoteche (art. 828 e 829).
 Art.
 
 130
@@ -2420,7 +2438,7 @@ l. Generalità
 prevede. L'ipoteca legale prevale sugli altri pegni soltanto nei casi citati nella legge.
 2
 
-78 I pegni che prevalgono su tutti gli altri, tra di loro occupano lo stesso rango. Le altre ipoteche legali ottengono il
+87 I pegni che prevalgono su tutti gli altri, tra di loro occupano lo stesso rango. Le altre ipoteche legali ottengono il
 
 rango secondo la loro costituzione.
 Art.
@@ -2438,26 +2456,25 @@ dei comuni e delle ulteriori corporazioni i diritto pubblico;
 
 2.
 
-79 per le spese dei provvedimenti sostitutivi del comune e del Cantone ai sensi dell'articolo 73 capoverso 3, articolo
+88 per le spese dei provvedimenti sostitutivi del comune e del Cantone ai sensi dell'articolo 73 capoverso 3, articolo
 
 79 capoverso 4, articolo 84 capoverso 3 e articolo 94 capoverso 3 della legge cantonale sulla pianificazione
-territoriale 80 .
+territoriale 89 .
+
 2 Un'ipoteca legale che prevale su tutti gli altri pegni sussiste:
 
-1. 81
-
-per i premi dell'Assicurazione fabbricati dovuti dal proprietario del fondo;
-
+1. 90
 2.
 
-82 per i contributi dovuti da immobili ed edifici a imprese di utilità pubblica (correzioni di fiumi, arginamenti di
+per i premi dell'Assicurazione fabbricati dovuti dal proprietario del fondo;
+91 per i contributi dovuti da immobili ed edifici a imprese di utilità pubblica (correzioni di fiumi, arginamenti di
 
 torrenti, impianti viari, acquedotti, canalizzazioni, impianti elettrici, pianificazioni di quartiere, ricomposizioni
 particellari e simili) fatta eccezione per le periodiche tasse di utilizzazione;
 3.
 Art.
 
-per i contributi dovuti dal proprietario del fondo giusta l'articolo 33 della legge sulle bonifiche fondiarie. 83
+per i contributi dovuti dal proprietario del fondo giusta l'articolo 33 della legge sulle bonifiche fondiarie. 92
 132
 
 3. Costituzione e durata
@@ -2512,7 +2529,7 @@ Art.
 I.
 Art.
 
-135 84
+135 93
 Del pegno mobiliare
 136
 
@@ -2537,6 +2554,11 @@ possono fondersi in un solo circondario di registro fondiario.
 2 Il Governo ha la facoltà di riunire a seconda delle necessità della tenuta del registro fondiario più comuni in un solo
 
 circondario.
+
+3
+
+94 Le decisioni del Governo secondo i capoversi 1 e 2 sono definitive.
+
 Art.
 
 138
@@ -2546,21 +2568,24 @@ II. Ufficiale di registro fondiario
 1 L'ufficiale di registro fondiario e i necessari supplenti vengono nominati dal circondario per un periodo di carica di sei
 
 anni.
-2 Possono essere nominati ufficiali di registro fondiario solo le persone in possesso di un certificato di abilitazione
+2
 
-rilasciato o riconosciuto dal Governo, il quale in casi motivati può autorizzare delle eccezioni.
-139 85
+95 Possono essere nominati ufficiali di registro fondiario solo le persone in possesso di un certificato di abilitazione
+
+rilasciato o riconosciuto dal Governo, il quale in casi motivati può autorizzare delle eccezioni. La decisione del Governo è
+definitiva.
+139 96
 
 Art.
 
 III. Vigilanza
 
-1 La vigilanza sul registro fondiario spetta al dipartimento designato dal Governo. 86
+1 La vigilanza sul registro fondiario spetta al dipartimento designato dal Governo. 97
 2 L'autorità di vigilanza ispeziona regolarmente la gestione degli uffici del registro fondiario, adotta le misure atte a
 
 prevenire ed eliminare situazioni inadeguate o irregolari e punisce le violazioni degli obblighi d'ufficio commesse dai
 funzionari e impiegati dell'ufficio del registro fondiario.
-139a 87
+139a 98
 
 Art.
 
@@ -2568,7 +2593,7 @@ IV. Ricorso in materia di registro fondiario
 
 1 Contro le decisioni dell'ufficiale del registro e la sua gestione è dato il ricorso di registro fondiario all'autorità di vigilanza
 
-conformemente all'articolo 956 capoverso 2 CC. 88
+conformemente all'articolo 956 capoverso 2 CC. 99
 2 La decisione dell'autorità di vigilanza può essere impugnata con ricorso di registro fondiario entro 30 giorni dinanzi al
 
 Tribunale cantonale. La procedura si conforma all'articolo 64.
@@ -2579,7 +2604,7 @@ Art.
 V. Tasse
 
 Il Governo è autorizzato, mediante ordinanza, a fissare le tasse per l'iscrizione nel registro fondiario e per le relative
-operazioni di misurazione. 89 Tali tasse si devolvono al circondario del registro fondiario.
+operazioni di misurazione. 100 Tali tasse si devolvono al circondario del registro fondiario.
 Art.
 
 141
@@ -2589,9 +2614,10 @@ VI. Impianto del registro fondiario
 1 Il registro fondiario viene impiantato per comune politico, anche se il circondario del registro fondiario abbraccia più
 
 comuni.
-2 Il Governo ha la facoltà di stabilire in quale ordine ed entro quali termini i singoli comuni devono eseguire le misurazioni
+101 Il Governo ha la facoltà di stabilire in quale ordine ed entro quali termini i singoli comuni devono eseguire le
+misurazioni e introdurre il registro fondiario. Entscheide der Regierung sind endgültig.
+2
 
-e introdurre il registro fondiario.
 Art.
 
 142
@@ -2617,7 +2643,7 @@ Dell'incanto publico
 
 Art.
 
-144 90
+144 102
 
 I. Direzione ufficiale
 
@@ -2642,6 +2668,7 @@ III. Incanto di fondi
 
 l'intervento del responsabile dell'incanto. Le stesse dovranno contenere una descrizione esatta degli immobili e un
 elenco completo degli oneri. Il responsabile dell'incanto deve leggere le condizioni dell'incanto prima dell'inizio dello
+
 stesso.
 2 Durante l'asta ognuno deve poter prendere visione delle condizioni dell'incanto.
 
@@ -2758,6 +2785,7 @@ Art.
 1 La moglie che dopo l'entrata in vigore il 5 ottobre 1984 del nuovo diritto matrimoniale vive sotto il regime dell'unione dei
 
 beni, può chiedere al presidente del tribunale distrettuale di disporre la garanzia dei beni da essa apportati nel caso in
+
 cui il marito rifiuti la stessa.
 2 Fanno stato le disposizioni sulla procedura per la tutela del matrimonio.
 
@@ -2769,7 +2797,6 @@ Art.
 
 Se un coniuge superstite dopo l'entrata in vigore il 5 ottobre 1984 del nuovo diritto matrimoniale vive con figli comuni in
 regime di comunione continuata dei beni, i creditori che hanno subito perdite causa l'esecuzione per pignoramento nei
-
 confronti del coniuge o di uno dei figli, possono chiedere al presidente del tribunale distrettuale la revoca della
 comunione dei beni. Se tale revoca viene pretesa dai creditori di un figlio, gli altri interessati possono chiedere che detto
 figlio si ritiri dalla comunione dei beni.
@@ -2863,7 +2890,7 @@ Art.
 
 I. Entrata in vigore
 
-Il Governo fissa la data dell'entrata in vigore 91 della presente legge dopo la sua accettazione da parte del Popolo.
+Il Governo fissa la data dell'entrata in vigore 103 della presente legge dopo la sua accettazione da parte del Popolo.
 Art.
 
 162
@@ -2872,8 +2899,7 @@ II. Abrogazioni
 
 1 A tal data sono abrogati tutti gli atti legislativi in coraddizione alla presente legge, segnatamente la legge del 5 marzo
 
-1944 92 d'introduzione al codice civile (LICC).
-
+1944 104 d'introduzione al codice civile (LICC).
 2 Se in atti legislativi vigenti è fatto riferimento a disposizioni abrogate dalla presente legge, vengono applicate le relative
 
 disposizioni della presente legge o dell'ordinanza emanata con la stessa.
@@ -2887,7 +2913,7 @@ Le leggi qui di seguito elencate vengono adeguate alla legge d'introduzione al c
 1.
 
 Legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico (legge sulla
-responsabilità delle autorità) del 29 ottobre 1944 93 (CSC 170.050)
+responsabilità delle autorità) del 29 ottobre 1944 105 (CSC 170.050)
 Art. 5bis
 Marginale: 3. Responsabilità dei funzionari notarili
 I notai con patente e gli ufficiali del registro fondiario nella loro qualità di funzionari notarili rispondono nei
@@ -2900,14 +2926,14 @@ I circoli sono responsabili in egual misura all'atto di far eseguire autenticazi
 
 2.
 
-Codice di procedura civile del Cantone dei Grigioni (CPC) del 1o dicembre 1985 94 (CSC 320.000)
+Codice di procedura civile del Cantone dei Grigioni (CPC) del 1o dicembre 1985 106 (CSC 320.000)
 Art. 139
 Titolo: IV. Procedura in caso di giurisdizione facoltativa.
 Il secondo periodo viene cancellato.
 
 3.
 
-Legge sulle imposte per il Cantone dei Grigioni dell'8 giugno 1986 95 (CSC 720.000)
+Legge sulle imposte per il Cantone dei Grigioni dell'8 giugno 1986 107 (CSC 720.000)
 Art. 160 cpv. 1:
 Le imposte sull'aumento del valore di fondi sono garantite da pegno immobiliare a norma degli articoli 130 sgg.
 LICC.
@@ -2921,29 +2947,29 @@ Gli articoli 160 capoverso 4 nonché 161 e 162 sono abrogati.
 
 4.
 
-Legge sulla pianificazione territoriale del Canton Grigione, versione del 6 dicembre 1987 96 (CSC 801.100)
+Legge sulla pianificazione territoriale del Canton Grigione, versione del 6 dicembre 1987 108 (CSC 801.100)
 Art. 60 cpv. 3:
 Per le spese dei provvedimenti sostitutivi, al comune e al Cantone spetta un'ipoteca legale ai sensi degli aricoli
 130 sgg. LICC nei confronti del proprietario fondiario.
 
 5.
 
-Legge sui comprensori del Cantone dei Grigioni del 28 settembre 1980 97 (CSC 803.200)
+Legge sui comprensori del Cantone dei Grigioni del 28 settembre 1980 109 (CSC 803.200)
 Art. 8 cpv. 1:
+
 Per i contributi esiste un diritto d'ipoteca legale ai sensi degli articoli I 30 sgg. LICC che prevale su tutti gli altri
 pegni.
 Art. 9:
 Le decisioni di cui all'art. 7 cpv. 3 possono essere impugnate con ricorso al Tribunale amministrativo entro 20
-
 giorni.
-Legge sull'Assicurazione fabbricati nel Cantone dei Grigioni del 12 aprile 1970 98 (CSC 830.100)
+Legge sull'Assicurazione fabbricati nel Cantone dei Grigioni del 12 aprile 1970 110 (CSC 830.100)
 
 6.
 
 Art. 23:
-Esiste un diritto di pegno legale sul fabbricato assicurato ai sensi degli articoli 130 sgg. LICC che prevale su
-tutti gli altri diritti di pegno.
-Legge sull'indennizzo dei danni causati dalla natura non assicurabili (LIDN) del 23 settembre 1984 99 (CSC
+Esiste un diritto di pegno legale sul fabbricato assicurato ai sensi
+degli articoli 130 sgg. LICC che prevale su tutti gli altri diritti di pegno.
+Legge sull'indennizzo dei danni causati dalla natura non assicurabili (LIDN) del 23 settembre 1984 111 (CSC
 835.100)
 
 7.
@@ -2953,14 +2979,14 @@ cancellato
 8.
 
 Legge di introduzione alla legge federale del 12 giugno 1951 sulla conservazione della proprietà fondiaria agricola
-del 27 settembre 1953 100
+del 27 settembre 1953 112
 Art. 17:
 abrogato.
 
 9.
 
 Vale solo per il testo tedesco.
-101 Legge sulle imposte per il Cantone dei Grigioni dell'8 giugno 1986
+113 Legge sulle imposte per il Cantone dei Grigioni dell'8 giugno 1986
 
 10.
 
@@ -3010,7 +3036,7 @@ Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 11
 
-Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
+CSC 320.000
 
 12
 
@@ -3026,15 +3052,15 @@ Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 15
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
+Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 16
 
-CSC 320.000
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 17
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
+CSC 320.000
 
 18
 
@@ -3046,61 +3072,61 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 20
 
-CSC 320.000
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 21
 
-RS 210
+CSC 320.000
 
 22
 
-CSC 320.000
+RS 210
 
 23
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
+CSC 320.000
 
 24
 
-CSC 320.000
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 25
+
+CSC 320.000
+
+26
 
 Testo giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è scaduto
 inutilizzato il 26 gen. 2005. Posto in vigore con DG del 1° feb. 2005 per il 1° gen. 2005.
 
-26
+27
 
 RS 211.112.2
 
-27
-
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
-
 28
 
-Abrogazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 29
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
+Abrogazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 30
+
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
+
+31
 
 Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
 scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005.
 
-32
+33
 
 Abrogazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
-33
-
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
-
 34
 
-CSC 370.500
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 35
 
@@ -3108,153 +3134,152 @@ CSC 370.500
 
 36
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3405; entrato in vigore il
+1° gen. 2007
 
 37
 
-Testo giusta art. 51 della legge sul notariato, CSC 210.300; entrato in vigore il 1° mag. 2005
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3405; entrata in vigore
+il 1° gen. 2007
 
 38
 
-Abrogazione giusta art. 51 della legge sul notariato, CSC 210.300; entrata in vigore il 1° mag. 2005
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 39
 
-RS 210
+Testo giusta art. 51 della legge sul notariato, CSC 210.300; entrato in vigore il 1° mag. 2005
 
 40
 
-Testo dei capoversi 1 e 2, nonché introduzione del capoverso 3 giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027;
-PGC 2004/2005, 606; il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posti in vigore con DG del 1° feb.
-2005 per il 1° gen. 2005.
+Abrogazione giusta art. 51 della legge sul notariato, CSC 210.300; entrata in vigore il 1° mag. 2005
 
 41
 
-Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
-scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005.
+RS 210
 
 42
 
-Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
-scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005.
+Testo dei capoversi 1 e 2, nonché introduzione del capoverso 3 giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027;
+PGC 2004/2005, 606; il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posti in vigore con DG del 1° feb.
+2005 per il 1° gen. 2005
 
 43
 
-Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
-scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005.
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3405; entrato in vigore il
+1° gen. 2007
 
 44
 
-Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
-scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005.
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3405; entrato in vigore il
+1° gen. 2007
 
 45
 
-CSC 213.100
+Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
+scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
 
 46
 
-Abrogazione art. 23 cpv. 2 e testo art. 24 cpv. 3 giusta decreto popolare del 25 giu. 1995; vedi nota all'art. 16
+Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
+scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
 
 47
 
-Testo giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
+Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
+scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
 
 48
 
-Testo giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
+Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
+scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
 
 49
 
-Introduzione giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
+CSC 213.100
 
 50
 
-CSC 217.550
+Abrogazione art. 23 cpv. 2 e testo art. 24 cpv. 3 giusta decreto popolare del 25 giu. 1995; vedi nota all'art. 16
 
 51
 
-RS 210
+Testo giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
 
 52
 
-RS 220
+Testo giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
 
 53
 
-CSC 219.200
+Introduzione giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
 
 54
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3405; entrato in vigore il
+1° gen. 2007
 
 55
 
-CSC 215.200
+CSC 217.550
 
 56
 
-Testo giusta decreto popolare dei 12 mar. 2000; vedi nota all'art. 3
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3405; entrato in vigore il
+1° gen. 2007
 
 57
 
-CSC 320.000
+RS 210
 
 58
 
-CSC 320.000
+RS 220
 
 59
 
-CSC 215.100
+CSC 219.200
 
 60
 
-CSC 219.300
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 3
 
 61
 
-RS 210
+CSC 215.200
 
 62
 
-Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
-801.100; entrata in vigore il 1° nov. 2005
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3405; entrata in vigore
+il 1° gen. 2007
 
 63
 
-Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
-801.100; entrata in vigore il 1° nov. 2005
+Testo giusta decreto popolare dei 12 mar. 2000; vedi nota all'art. 3
 
 64
 
-Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
-801.100; entrata in vigore il 1° nov. 2005
+CSC 320.000
 
 65
 
-Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
-801.100; entrata in vigore il 1° nov. 2005
+CSC 320.000
 
 66
 
-Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
-801.100; entrata in vigore il 1° nov. 2005
+CSC 215.100
 
 67
 
-Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
-801.100; entrata in vigore il 1° nov. 2005
+CSC 219.300
 
 68
 
-Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
-801.100; entrata in vigore il 1° nov. 2005
+RS 210
 
 69
 
-Testo giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC801.100;
-entrata in vigore il 1° nov. 2005
+Ora Dipartimento dell'economia pubblica e socialità
 
 70
 
@@ -3268,123 +3293,183 @@ Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Ca
 
 72
 
-Cfr. alti legislativi concernenti la protezione della natura e del patrimonio culturale, CSC 496.100
+Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
+801.100; entrata in vigore il 1° nov. 2005
 
 73
 
-CSC 490.150
+Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
+801.100; entrata in vigore il 1° nov. 2005
 
 74
 
-CSC 803.110
+Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
+801.100; entrata in vigore il 1° nov. 2005
 
 75
 
-Vedi art. 43f. legge forestale, CSC 820.100
+Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
+801.100; entrata in vigore il 1° nov. 2005
 
 76
 
-Vedi art. 42f. legge forestale, CSC 820.100
+Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
+801.100; entrata in vigore il 1° nov. 2005
 
 77
 
-RS 210
+Testo giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC801.100;
+entrata in vigore il 1° nov. 2005
 
 78
 
-Testo giusta art. 184 cpv. 5 della legge sulle imposte, CSC 720.000
+Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
+801.100; entrata in vigore il 1° nov. 2005
 
 79
 
-Testo giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC801.100;
-entrata in vigore il 1° nov. 2005
+Abrogazione giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC
+801.100; entrata in vigore il 1° nov. 2005
 
 80
 
-CSC 801.100
+Cfr. alti legislativi concernenti la protezione della natura e del patrimonio culturale, CSC 496.100
 
 81
 
-Testo giusta decreto popolare del 26 nov. 2000; M del 14 dic. 1999, 413; PGC 1999/2000, 939
+CSC 490.150
 
 82
+
+CSC 803.110
+
+83
+
+Vedi art. 43f. legge forestale, CSC 820.100
+
+84
+
+Vedi art. 42f. legge forestale, CSC 820.100
+
+85
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3405; entrato in vigore il
+1° gen. 2007
+
+86
+
+RS 210
+
+87
+
+Testo giusta art. 184 cpv. 5 della legge sulle imposte, CSC 720.000
+
+88
 
 Testo giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC801.100;
 entrata in vigore il 1° nov. 2005
 
-83
-
-CSC 915.100
-
-84
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 131 cpv. 1 cif. 1
-
-85
-
-Testo art. 139 e introduzione art. 139 a giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
-
-86
-
-Giusta DG del 12 sett. 1995 è competente il Dipartimento dell'interno e dell'economia pubblica
-
-87
-
-Testo art. 139 e introduzione art. 139 a giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
-
-88
-
-RS 210
-
 89
-
-Ordinanza sulle tasse dei registri fondiari, CSC 217.200
-
-90
-
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 9
-
-91
-
-Dichiarata in vigore per il 1o ott. 1994 con DG del 27 giu. 1994
-
-92
-
-PDG 222
-
-93
-
-CSC 170.050
-
-94
-
-CSC 320.000
-
-95
-
-CSC 720.000
-
-96
 
 CSC 801.100
 
+90
+
+Testo giusta decreto popolare del 26 nov. 2000; M del 14 dic. 1999, 413; PGC 1999/2000, 939
+
+91
+
+Testo giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei Grigioni del 6 dic. 2004; CSC801.100;
+entrata in vigore il 1° nov. 2005
+
+92
+
+CSC 915.100
+
+93
+
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 131 cpv. 1 cif. 1
+
+94
+
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3406; entrata in vigore
+il 1° gen. 2007
+
+95
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3406; entrato in vigore il
+1° gen. 2007
+
+96
+
+Testo art. 139 e introduzione art. 139 a giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
+
 97
 
-CSC 803.200
+Giusta DG del 12 sett. 1995 è competente il Dipartimento dell'economia pubblica e socialità
 
 98
 
-CSC 830.100
+Testo art. 139 e introduzione art. 139 a giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
 
 99
 
-CSC 835.100
+RS 210
 
 100
 
-CSC 910.000
+Ordinanza sulle tasse dei registri fondiari, CSC 217.200
 
 101
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3406; entrato in vigore il
+1° gen. 2007
+
+102
+
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 9
+
+103
+
+Dichiarata in vigore per il 1o ott. 1994 con DG del 27 giu. 1994
+
+104
+
+PDG 222
+
+105
+
+CSC 170.050
+
+106
+
+CSC 320.000
+
+107
+
+CSC 720.000
+
+108
+
+CSC 801.100
+
+109
+
+CSC 803.200
+
+110
+
+CSC 830.100
+
+111
+
+CSC 835.100
+
+112
+
+CSC 910.000
+
+113
 
 Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC 2004/2005, 606; il termine di referendum è
 scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005.
