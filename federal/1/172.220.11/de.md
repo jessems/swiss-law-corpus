@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20050701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 28. Juni 2005)
+vom 20. Dezember 2000 (Stand am 27. September 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
@@ -47,7 +47,29 @@ Regelung von Einzelheiten den Leitungen der ETH und der Forschungsanstalten
 3 Die Ausführungsbestimmungen des ETH-Rates nach Absatz 2 bedürfen zu ihrer
 
 Gültigkeit der Genehmigung des Bundesrates.
+4 Zusätzlich zu den in Artikel 3 Absatz 1 BPG genannten Arbeitgebern ist auch das
+
+Eidgenössische Hochschulinstitut für Berufsbildung Arbeitgeber.3
+
+AS 2001 912
+1
+SR 172.220.1
+2
+Datum des Inkrafttretens für die SBB: 1. Jan. 2001 (Art. 1 Abs. 1 der V vom
+20. Dez. 2000 – SR 172.220.112), für die Bundesverwaltung, die dezentralisierten
+Verwaltungseinheiten, die eidgenössischen Rekurs- und Schiedskommissionen,
+das Bundesgericht und die Parlamentsdienste sowie die Post: 1. Jan. 2002 (Art. 1 Abs. 1
+der V vom 3. Juli 2001 – SR 172.220.111.2 - und vom 21. Nov. 2001 – SR 172.220.116).
+3
+Eingefügt durch Anhang Ziff. 2 der EHB-Verordnung vom 14. Sept. 2005, in Kraft seit
+1. Jan. 2007 (SR 412.106.1).
+
+1
+
+172.220.11
 Art. 3
+
+Bundespersonal
 
 Controlling
 (Art. 4 und 5 BPG)
@@ -55,23 +77,6 @@ Controlling
 1 Die Arbeitgeber konkretisieren die Ziele nach Artikel 4 BPG in Ausführungs-
 
 bestimmungen (Art. 37 BPG) oder Gesamtarbeitsverträgen (Art. 38 BPG).
-
-AS 2001 912
-1
-SR 172.220.1
-2
-Datum des Inkrafttretens für die SBB: 1. Jan. 2001 (Art. 1 Abs. 1 der V
-vom 20. Dez. 2000 – SR 172.220.112), für die Bundesverwaltung, die dezentralisierten
-Verwaltungseinheiten, die eidgenössischen Rekurs- und Schiedskommissionen,
-das Bundesgericht und die Parlamentsdienste sowie die Post: 1. Jan. 2002 (Art. 1 Abs. 1
-der V vom 3. Juli 2001 – SR 172.220.111.2 - und vom 21. Nov. 2001 – SR 172.220.116).
-
-1
-
-172.220.11
-
-Bundespersonal
-
 2 Sie leiten aus den Zielen konkrete Massnahmen und Instrumente ab, die eine
 
 nachhaltige, transparente und verbindliche Personalpolitik gewährleisten, ihre Konkurrenzfähigkeit auf dem Arbeitsmarkt fördern und die Marktfähigkeit ihrer Mitarbeiterinnen und Mitarbeiter unterstützen.
@@ -126,7 +131,8 @@ der ETH-Rat dem Eidgenössischen Departement des Innern (EDI);
 
 c.
 
-die Einheiten der zentralen und der dezentralen Bundesverwaltung dem Departement, dem sie zugeordnet sind, beziehungsweise der Bundeskanzlei;
+die Einheiten der zentralen und der dezentralen Bundesverwaltung dem
+Departement, dem sie zugeordnet sind, beziehungsweise der Bundeskanzlei;
 
 d.
 
@@ -137,30 +143,26 @@ Departement, dem sie fachlich zugeordnet sind, beziehungsweise der Bundeskanzlei
 
 amt die für das Reporting nötigen Angaben. Das Personalamt wertet die Angaben
 strategieorientiert aus und schafft Bezüge zur Entwicklung in Wirtschaft und Gesellschaft, damit der Bundesrat eine vorausschauende Personalpolitik betreiben kann.
+
+2
+
+Rahmenverordnung
+
+172.220.11
+
 6 Der Bundesrat erstattet der Bundesversammlung im Rahmen der Vereinbarung
 
 nach Artikel 5 Absatz 1 BPG Bericht. Er integriert in diesen Bericht auch die mit
 den parlamentarischen Aufsichtskommissionen vereinbarten Angaben über den
-Personalbereich der eidgenössischen Gerichte und der Parlamentsdienste.3
-3
-
-2
-
-Fassung gemäss Anhang Ziff. 2 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
-des Personals, in Kraft seit 1. Nov. 2003 (SR 172.220.117).
-
-Rahmenverordnung
-
+Personalbereich der eidgenössischen Gerichte und der Parlamentsdienste.4
 Art. 5
-
-172.220.11
 
 Dem Obligationenrecht unterstelltes Personal
 (Art. 6 Abs. 5 und 6 BPG)
 
 1 Die Arbeitgeber können ihr Aushilfspersonal, ihre Praktikantinnen und Praktikan-
 
-ten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht4 unterstellen.
+ten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht5 unterstellen.
 2 Sie können ferner das Personal, das sie im Ausland rekrutieren und einsetzen, dem
 
 Obligationenrecht unterstellen, sofern das am Einsatzort geltende Recht das erlaubt.
@@ -174,7 +176,7 @@ richtet sich nach Artikel 4.
 3bis Post und SBB können Kaderangehörige bis zur zweiten Hierarchieebene oder
 Personen, an die spezielle Anforderungen gestellt werden, nach Artikel 6 Absätze 5
 und 6 BPG anstellen. Sie regeln die Anstellungsbedingungen dieser Angestellten
-unter Berücksichtigung der Verhältnisse auf dem Arbeitsmarkt und in der Bundesverwaltung in einem Reglement. Die Personalverbände sind vor Erlass des Reglements anzuhören.5
+unter Berücksichtigung der Verhältnisse auf dem Arbeitsmarkt und in der Bundesverwaltung in einem Reglement. Die Personalverbände sind vor Erlass des Reglements anzuhören.6
 4 Das Reporting über das nach dem Obligationenrecht angestellte oberste Kader des
 
 Bundes und seiner Unternehmungen wird dem Bundesrat zuhanden der Finanzdelegation der eidgenössischen Räte über das EFD/UVEK zugestellt.
@@ -198,7 +200,22 @@ Projekten, die mit Drittmitteln finanziert werden.
 2 Die Arbeitgeber führen über die Arbeitsverhältnisse nach Absatz 1 eine Liste. Sie
 
 erstatten über die Arbeitsverhältnisse nach Absatz 1 Bericht nach Artikel 4.
+
+4
+5
+6
+
+Fassung gemäss Anhang Ziff. 2 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
+des Personals, in Kraft seit 1. Nov. 2003 (SR 172.220.117).
+SR 220
+Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240).
+
+3
+
+172.220.11
 Art. 7
+
+Bundespersonal
 
 Lohn
 (Art. 15 Abs. 2 BPG)
@@ -207,18 +224,6 @@ Lohn
 
 Lohn für 18-jährige vollzeitbeschäftigte Angestellte ohne abgeschlossene
 Berufslehre beträgt mindestens 38 000 Franken brutto im Jahr.
-
-4
-5
-
-SR 220
-Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240).
-
-3
-
-172.220.11
-
-Bundespersonal
 
 2 Die Arbeitgeber können diesen Betrag wie folgt kürzen:
 
@@ -238,12 +243,12 @@ Arbeitszeit und Ferien
 1 Die
 
 Höchstarbeitszeit richtet sich nach dem Arbeitszeitgesetz vom 8. Oktober
-19716 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
-19647 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 20008 zum Arbeitsgesetz.
+19717 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
+19648 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 20009 zum Arbeitsgesetz.
 2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obliga-
 
-tionenrechts9.
-Art. 910
+tionenrechts10.
+Art. 911
 
 Mutterschaftsurlaub
 (Art. 17 Abs. 2 BPG)
@@ -263,13 +268,22 @@ mindestens 4 Monaten bei mehr als einem Dienstjahr.
 
 2 Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. Sep-
 
-tember 195211 oder kantonaler Gesetze.
+tember 195212 oder kantonaler Gesetze.
 Art. 10
 
 Betreuungszulage
 (Art. 31 Abs. 1 BPG)
 
 1 Der Arbeitgeber richtet der angestellten Person eine Betreuungszulage aus:
+
+7
+8
+9
+10
+11
+12
+
+4
 
 a.
 
@@ -278,23 +292,6 @@ für jedes leibliche oder adoptierte Kind, das sie in Obhut hat;
 b.
 
 für jedes von ihr finanziell abhängige Stief- oder Pflegekind;
-
-c.
-
-für jedes Kind, für das die angestellte Person in überwiegendem Mass aufkommt, wenn die Person, bei der das Kind in Obhut ist, keinen Anspruch auf
-eine Betreuungszulage hat.
-
-2 Der Arbeitgeber richtet die Zulage mindestens bis zum vollendeten 16. Altersjahr
-
-des Kindes und für in Ausbildung stehende Kinder bis zum vollendeten 25. Altersjahr aus.
-6
-7
-8
-9
-10
-11
-
-4
 
 SR 822.21
 SR 822.11
@@ -306,8 +303,16 @@ SR 834.1
 
 Rahmenverordnung
 
+c.
+
 172.220.11
 
+für jedes Kind, für das die angestellte Person in überwiegendem Mass aufkommt, wenn die Person, bei der das Kind in Obhut ist, keinen Anspruch auf
+eine Betreuungszulage hat.
+
+2 Der Arbeitgeber richtet die Zulage mindestens bis zum vollendeten 16. Altersjahr
+
+des Kindes und für in Ausbildung stehende Kinder bis zum vollendeten 25. Altersjahr aus.
 3 Die Zulage beträgt bei Vollzeitbeschäftigung jährlich mindestens:
 
 a.
