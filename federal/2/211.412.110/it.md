@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904"
 title: "Ordinanza del 4 ottobre 1993 sul diritto fondiario rurale (ODFR)"
 short: "ODFR"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20040201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto fondiario rurale
 211.412.110
 
 (ODFR)
-del 4 ottobre 1993 (Stato 22 dicembre 2003)
+del 4 ottobre 1993 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 7 capoverso 1, 10 capoverso 2 e 86 capoverso 2 della legge
@@ -47,8 +47,11 @@ Stima5
 1 Le
 
 istruzioni per la stima del valore di reddito agricolo figurano
-nell’allegato 1. 6
+nell’allegato 1.6
 
+2 Le norme e le aliquote dell’allegato 1 sono vincolanti per gli organi di
+
+stima.7
 RU 1993 2904
 1
 RS 211.412.11
@@ -67,16 +70,16 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 200
 6
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
 (RU 2003 4539).
+7
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
+(RU 2003 4539).
 
 1
 
 211.412.110
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
-2 Le norme e le aliquote dell’allegato 1 sono vincolanti per gli organi di
-
-stima. 7
 3 La stima deve tenere conto dell’utilizzazione, dei diritti, degli oneri e delle
 
 servitù inerenti alle aziende e ai fondi agricoli.
@@ -84,9 +87,9 @@ servitù inerenti alle aziende e ai fondi agricoli.
 
 Sezione 1a:8 Calcolo dell’unità standard di manodopera
 Art. 2a
-1 Per determinare la grandezza dell’impresa secondo le unità standard di ma-
+1 Per determinare la grandezza dell’impresa secondo le unità standard di
 
-nodopera (USM) si applicano i coefficienti menzionati nell’articolo 3
+manodopera (USM) si applicano i coefficienti menzionati nell’articolo 3
 dell’ordinanza del 7 dicembre 19989 sulla terminologia agricola.
 2 A completamento del capoverso 1 occorre tener conto dei seguenti sup-
 
@@ -122,18 +125,15 @@ pericolo.
 4 Il supplemento per la trasformazione, in impianti già esistenti del primo
 stadio di lavorazione, di prodotti abituali nella regione è calcolato in USM in
 base al lavoro effettivo.
-5 Per l’attività nelle serre, il supplemento è calcolato in USM in base al la-
+5 Per l’attività nelle serre, il supplemento è calcolato in USM in base al
 
-voro effettivo.
+lavoro effettivo.
 
-7
 8
 9
 
 2
 
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
-(RU 2003 4539).
 Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4539).
 RS 910.91
@@ -163,6 +163,7 @@ Cancellazione d’ufficio della menzione
 ordinano la cancellazione d’ufficio delle menzioni se queste diventano prive
 d’oggetto in seguito a una modifica definitiva del piano d’utilizzazione.
 2 Le autorità che accordano le autorizzazioni conformemente all’articolo 60
+
 lettera a LDFR ordinano la cancellazione d’ufficio delle menzioni per nuovi
 fondi se esse sono divenute prive d’oggetto.
 
@@ -181,8 +182,7 @@ una decisione, se su un fondo in questione esiste un edificio o un impianto e
 quest’ultimo si trova fuori della zona edificabile ai sensi del diritto in materia di pianificazione territoriale.
 2 L’autorità competente ad accordare l’autorizzazione in siffatti casi decide
 soltanto se è data una decisione in materia di pianificazione del territorio
-cresciuta in giudicato nella quale sia stata riconosciuta la legalità
-dell’utilizzazione del rispettivo edificio o impianto.
+cresciuta in giudicato nella quale sia stata riconosciuta la legalità dell’utilizzazione del rispettivo edificio o impianto.
 
 10
 11
@@ -192,8 +192,8 @@ dell’utilizzazione del rispettivo edificio o impianto.
 
 RS 700
 RS 700
-Originariamente avanti l’art. 5. Nuovo testo giusta l’art. 51 dell’O del 28 giu.
-2000 sulla pianificazione del territorio, in vigore dal 1° set. 2000 (RS 700.1).
+Originario avanti l’art. 5. Nuovo testo giusta l’art. 51 dell’O del 28 giu. 2000
+sulla pianificazione del territorio, in vigore dal 1° set. 2000 (RS 700.1).
 Introdotto dall’art. 51 dell’O del 28 giu. 2000 sulla pianificazione del territorio,
 in vigore dal 1° set. 2000 (RS 700.1).
 RS 700
@@ -202,7 +202,7 @@ RS 700
 
 211.412.110
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 3 Non è necessario procedere al coordinamento delle procedure se è palese
 
@@ -220,19 +220,11 @@ Art. 5
 
 Competenza dell’Ufficio federale di giustizia15
 
-1 L’Ufficio federale di giustizia è legittimato a impugnare:
+1 L’Ufficio federale di giustizia è autorizzato a presentare ricorso davanti al
 
-a.
-
-le decisioni su ricorso pronunciate dall’autorità cantonale di ultima
-istanza, mediante ricorso di diritto amministrativo al Tribunale federale (art. 89 LDFR);
-
-b.
-
-le decisioni su ricorso pronunciate dall’autorità cantonale di ultima
-istanza, mediante ricorso alla Commissione federale di ricorso in
-materia di affitto (art. 51 della LF del 4 ott. 198516 sull’affitto agricolo, LAAgr).
-
+Tribunale federale contro le decisioni su ricorso pronunciate dall’autorità
+cantonale di ultima istanza che si fondano sulla LDFR o la legge federale del
+4 ottobre 198516 sull’affitto agricolo.17
 2 Le decisioni pronunciate dall’autorità cantonale di ultima istanza devono
 
 essere notificate all’Ufficio federale di giustizia.
@@ -247,33 +239,38 @@ Sono abrogati:
 15
 16
 17
+
 18
 19
 20
+21
 
 4
 
 a.
 
-l’ordinanza del 28 dicembre 195117 concernente la stima dei poderi e
+l’ordinanza del 28 dicembre 195118 concernente la stima dei poderi e
 dei fondi agricoli;
 
 b.
 
-l’ordinanza del 16 novembre 194518 su lo sdebitamento di poderi
+l’ordinanza del 16 novembre 194519 su lo sdebitamento di poderi
 agricoli;
 
 c.
 
-l’ordinanza del 16 novembre 194519 intesa a prevenire l’indebitamento eccessivo dei beni immobili agricoli;
+l’ordinanza del 16 novembre 194520 intesa a prevenire l’indebitamento eccessivo dei beni immobili agricoli;
 
 d.
 
-gli articoli 37 a 44 del regolamento del 30 ottobre 191720 concernente il pegno sul bestiame.
+gli articoli 37 a 44 del regolamento del 30 ottobre 191721 concernente il pegno sul bestiame.
 
 Introdotto dall’art. 51 dell’O del 28 giu. 2000 sulla pianificazione del territorio,
 in vigore dal 1° set. 2000 (RS 700.1).
 RS 221.213.2
+Nuovo testo giusta il n. II 18 dell’O dell’8 nov. 2006 concernente l’adeguamento
+di ordinanze del Consiglio federale alla revisione totale dell’organizzazione
+giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 [RU 1951 1329,1979 804,1986 975]
 [CS 9 112; RU 1952 1152 art.1, 1962 1323 art. 54 cpv.1 n. 4]
 [CS 9 145]
@@ -287,12 +284,13 @@ Art. 7
 
 Modificazione del diritto previgente
 
-1. Il regolamento del 22 febbraio 191021 per il registro fondiario è modificato come segue:
+1. Il regolamento del 22 febbraio 191022 per il registro fondiario
+è modificato come segue:
 Art. 71 cpv. 1
 ...
-Art. 71 c
+Art. 71c
 Abrogato
-2. L’ordinanza dell’11 febbraio 198722 concernente la determinazione dei
+2. L’ordinanza dell’11 febbraio 198723 concernente la determinazione dei
 fitti agricoli è modificata come segue:
 Art. 1 cpv. 2
 ...
@@ -302,29 +300,43 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
 
-21
 22
+23
 
-RS 211.432.1. La modificazione qui appresso è stata inserita nel testo
+RS 211.432.1. La modifica qui appresso è stata inserita nel testo
 menzionato.
-RS 221.213.221. La modificazione qui appresso è stata inserita nel testo menzionato.
+RS 221.213.221. La modifica qui appresso è stata inserita nel testo menzionato.
 
 5
 
 211.412.110
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
-Allegati 123 e 224
-
-23
+Allegato 124
 
 24
 
 6
 
 L’all., e le sue modifice, non è pubblicato nella RU, ma è ottenibile presso
-l’Ufficio federale delle costruzioni e della logistica (UFCL),
-Distribuzione pubblicazioni, 3003 Berna (vedi RU 1995 1147, 2003 4539).
+l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di
+pubblicazioni federali, 3003 Berna (vedi RU 1995 1147, 2003 4539).
+
+Diritto fondiario rurale
+
+211.412.110
+Allegato 225
+
+25
+
 Introdotto dal n. II dell’O del 25 ott. 1995 (RU 1995 5147). Abrogato dal n.
 II cpv. 2 dell’O del 26 nov. 2003, con effeto il 1° gen. 2004 (RU 2003 4539).
+
+7
+
+211.412.110
+
+8
+
+Disposizioni di complemento e d’applicazione del CC
