@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.111"
 title: "Verordnung über den Vollzug der Berufsbildungsgesetzgebung"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/1135/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/385"
 format: "pdf"
 ---
@@ -95,7 +95,6 @@ werden. Der Beschwerde kommt keine aufschiebende Wirkung zu.
 1) Aufgehoben durch Verordnung vom 16. November 2005, in Kraft seit 1. Januar
 
 2006 (AGS 2005 S. 702).
-
 2
 
 V Berufsbildung
@@ -209,7 +208,6 @@ Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
 4) Fassung gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 408).
-
 4
 
 V Berufsbildung
@@ -260,7 +258,6 @@ gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 408).
 2) SR 412.10
-
 5
 
 422.111
@@ -320,7 +317,6 @@ Die Klassen von Anlehrlingen können geteilt werden, wenn die Schülerzahl 12 ü
 2) Eingefügt durch Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
 
 (AGS Bd. 12 S. 201).
-
 6
 
 V Berufsbildung
@@ -367,7 +363,6 @@ Berufsbildungszentrum Fricktal zusammen mit dem Berufs- und Weiter1) Fassung gem
 2) Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. Oktober 2006
 
 (AGS 2006 S. 51).
-
 7
 
 422.111
@@ -427,7 +422,6 @@ Im Zweifelsfall setzen die Leiter der Fachkommissionen oder die Prüfungsleiter 
 2) Fassung gemäss Verordnung vom 28. November 1988, in Kraft seit 1. Januar
 
 1993 (AGS Bd. 12 S. 715).
-
 8
 
 V Berufsbildung
@@ -593,7 +587,6 @@ Kanton hat Anspruch auf einen Anteil entsprechend seinem Baubeitrag.
 1) Fassung gemäss Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
 
 (AGS Bd. 12 S. 201).
-
 11
 
 422.111
@@ -697,7 +690,6 @@ Regierungsrat die Entschädigungen für die Experten fest.
 1) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
 
 1999 (AGS 1998 S. 310).
-
 13
 
 422.111
@@ -1036,7 +1028,6 @@ Vom Departement Bildung, Kultur und Sport genehmigte Referenteneinsätze sind be
 3) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
 
 (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 264).
-
 18
 
 V Berufsbildung
@@ -1053,7 +1044,15 @@ Einreihungsplan des LDLP.
 Die Staatsbeiträge werden nur unter Einhaltung der Rahmenbedingungen Vorbehalt der
 der kantonalen Gesetzgebung, insbesondere der Personalgesetzgebung, Staatsbeiträge
 ausbezahlt.
-§§ 68–82 3)
+§ 67a 3)
+Die Subventionierung der Besoldung und der Stellvertretungskosten für Beurlaubte
+der
+Lehrpersonen der Berufsfachschulen, die zwecks Weiterbildung beurlaubt Lehrpersonen
+Berufsfachschule
+werden, erfolgt nur unter der Voraussetzung, dass das zuständige Organ n
+der Berufsfachschule die Verordnung über die Weiterbildung der Lehrpersonen (Weiterbildungsverordnung Lehrpersonen) vom 15. November
+2006 4) für analog anwendbar erklärt.
+§§ 68–82 5)
 
 E. Schlussbestimmungen
 § 83
@@ -1062,9 +1061,41 @@ Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren.
 2
 Sie tritt am 1. Januar 1986 in Kraft, zusammen mit dem Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 8. November
-1983 4) sowie dem Berufsbildungsdekret vom 5. November 1985 5).
+1983 6) sowie dem Berufsbildungsdekret vom 5. November 1985 1).
+1) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 264).
+2) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 264).
+durch Ziffer II./1. der Verordnung über die Weiterbildung der
+Lehrpersonen (Weiterbildungsverordnung Lehrpersonen) vom 15. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 267).
+4) SAR 411.215
+5) Aufgehoben durch Verordnung über die Anstellung und Löhne der
+Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 264).
+6) SAR 422.100
+3) Eingefügt
+
+19
+
+422.111
+
+Übergangsbestimmungen
+
+Aufhebung
+bisherigen Rechts
+
+Weitergeltung
+bisherigen Rechts
+
+V Berufsbildung
+
 § 84
-Für Aufwendungen, die vor dem 1. Januar 1986 erfolgt sind, werden die ÜbergangsKantonsbeiträge nach bisheriger Gesetzgebung ausgerichtet. Beiträge an bestimmungen
+1
+Für Aufwendungen, die vor dem 1. Januar 1986 erfolgt sind, werden die
+Kantonsbeiträge nach bisheriger Gesetzgebung ausgerichtet. Beiträge an
 Bauten, die vor dem 1. Januar 1986 zugesichert worden sind, richten sich
 nach der bisherigen Gesetzgebung.
 2
@@ -1073,57 +1104,30 @@ gemäss § 34 Abs. 2 des Berufsbildungsgesetzes vom 1. Mai 1986 an.
 3
 Die Zusammensetzung des Schulvorstandes (gemäss § 21 Abs. 1 des
 Berufsbildungsdekretes) ist bis spätestens 1. Mai 1990 anzupassen.
-1
-
-1) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
-
-(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 264).
-2) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
-
-(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 264).
-durch Verordnung über die Anstellung und Löhne der
-Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
-(AGS 2004 S. 264).
-4) SAR 422.100
-5) SAR 422.110
-3) Aufgehoben
-
-19
-
-422.111
-
-V Berufsbildung
-
+4
 Die Berufsschulen haben ihre Organisationsstatute dem Regierungsrat
 bis zum 1. Mai 1987 zur Genehmigung zu unterbreiten.
 5
 Die Einrichtungen eines schulärztlichen Dienstes und die Wahl eines
 Schularztes an den Berufsschulen haben bis zum 1. Mai 1987 zu erfolgen.
-4
-
-Aufhebung
-bisherigen Rechts
-
-Weitergeltung
-bisherigen Rechts
-
 § 85
 Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
-a) die Verordnung über die Berufsbildung vom 15. April 1971 1),
+a) die Verordnung über die Berufsbildung vom 15. April 1971 2),
 b) die Verordnung über die beitragsberechtigten Besoldungen des in der
 Berufsberatung und an den Berufsschulen tätigen Personals vom
-10. April 1972 2),
-c) die Verordnung über die Beiträge des Staates an Bauten und Einrichtungen für die Berufsbildung vom 17. September 1973 3),
+10. April 1972 3),
+c) die Verordnung über die Beiträge des Staates an Bauten und Einrichtungen für die Berufsbildung vom 17. September 1973 4),
 d) die Verordnung über die Ferien für Lehrlinge vom 10. Dezember
-1971 4).
+1971 5).
 § 86
 Die Fahrtkostenbeiträge gemäss § 13 des Dekretes über die Beiträge des
-Staates an die Berufsbildung vom 16. Februar 1971 5) werden für Fahrtkosten ausgerichtet, welche bis zum Ende des Schuljahres 1985/86 entstanden sind.
+Staates an die Berufsbildung vom 16. Februar 1971 6) werden für Fahrtkosten ausgerichtet, welche bis zum Ende des Schuljahres 1985/86 entstanden sind.
 
-1) AGS Bd. 7 S. 651; Bd. 8 S. 702; Bd. 10 S. 47
-2) AGS Bd. 8 S. 117; Bd. 10 S. 21
-3) AGS Bd. 8 S. 616
-4) AGS Bd. 7 S. 764
-5) AGS Bd. 7 S. 600; Bd. 8 S. 761
+1) SAR 422.110
+2) AGS Bd. 7 S. 651; Bd. 8 S. 702; Bd. 10 S. 47
+3) AGS Bd. 8 S. 117; Bd. 10 S. 21
+4) AGS Bd. 8 S. 616
+5) AGS Bd. 7 S. 764
+6) AGS Bd. 7 S. 600; Bd. 8 S. 761
 
 20
