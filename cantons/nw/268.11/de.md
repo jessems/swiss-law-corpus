@@ -3,18 +3,18 @@ jurisdiction: "NW"
 number: "268.11"
 title: "Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung"
 lang: "de"
-version: "1998-02-04"
-source: "https://www.lexfind.ch/tolv/66803/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/66805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12993"
 format: "pdf"
 ---
 
 268.11 Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung
 (Beurkundungsverordnung)
-vom 9. November 1974 1
+vom 09. November 1974 1
 Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 5 des Gesetzes vom 27. April 1969 über
-die öffentliche Beurkundung (Beurkundungsgesetz) 2 ,
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 5 des Gesetzes vom 27. April 1969 über die
+öffentliche Beurkundung (Beurkundungsgesetz) 2 ,
 beschliesst:
 I.
 
@@ -32,9 +32,8 @@ Beurkundungskommission
 
 1 Der Regierungsrat wählt auf die verfassungsmässige Amtsdauer eine aus fünf Mitgliedern bestehende
 Beurkundungskommission, in welcher die Urkundspersonen vertreten sein müssen; das Sekretariat wird durch die
-Obergerichtskanzlei besorgt. 3
-2 Wenn zufolge Ausstandes die Kommission nicht mehr beschlussfähig ist, bezeichnet der Regierungsrat
-Stellvertreter.
+Obergerichtskanzlei besorgt. 13
+2 Wenn zufolge Ausstandes die Kommission nicht mehr beschlussfähig ist, bezeichnet der Regierungsrat Stellvertreter.
 
 § 3
 
@@ -71,15 +70,14 @@ ein Musterbuch gemäss § 45 herauszugeben.
 
 § 4
 
-Rechtsmittel 4
+Rechtsmittel 12
 
-1 Sämtliche Verfügungen der Beurkundungskommission können vom Betroffenen binnen 20 Tagen seit der
-Zustellung beim Verwaltungsgericht angefochten werden.
-2
+1 Sämtliche Verfügungen der Beurkundungskommission können vom Betroffenen binnen 20 Tagen seit der Zustellung
+beim Verwaltungsgericht angefochten werden.
+2 Das Verfahren richtet sich nach der Verwaltungsrechtspflegeverordnung 3 .
 
 § 5
 
-Das Verfahren richtet sich nach der Verwaltungsrechtspflegeverordnung 5 .
 Reglement
 
 Die Beurkundungskommission erlässt über die weitern Fragen der internen Organisation sowie über das
@@ -94,7 +92,7 @@ Begriff
 Urkundspersonen sind Personen, welche den Befähigungsausweis besitzen und tätig sind als:
 1.
 
-Landschreiber;
+Landschreiberin oder Landschreiber sowie Landratssekretärin oder Landratssekretär 14 ;
 
 2.
 
@@ -116,21 +114,10 @@ im Kanton wohnhafte frei praktizierende Rechtsanwälte.
 
 Befähigungsausweis
 
-1
-
-Um den Befähigungsausweis zu erlangen, hat der Bewerber eine Prüfung abzulegen.
-
-2
-
-Der Befähigungsausweis wird nach bestandener Prüfung durch die Beurkundungskommission ausgestellt.
-
-3
-
-Die Erteilung des Befähigungsausweises ist im Amtsblatt zu veröffentlichen.
-
-4
-
-Die Beurkundungskommission führt über die erteilten Befähigungsausweise ein Register.
+1 Um den Befähigungsausweis zu erlangen, hat der Bewerber eine Prüfung abzulegen.
+2 Der Befähigungsausweis wird nach bestandener Prüfung durch die Beurkundungskommission ausgestellt.
+3 Die Erteilung des Befähigungsausweises ist im Amtsblatt zu veröffentlichen.
+4 Die Beurkundungskommission führt über die erteilten Befähigungsausweise ein Register.
 
 § 8
 
@@ -146,13 +133,8 @@ Befähigungsprüfung zu bestehen hat, kann die Beurkundungsprüfung mit dieser B
 
 2. Aufbau
 
-1
-
-Die Beurkundungsprüfung setzt sich aus einer schriftlichen und einer mündlichen Prüfung zusammen.
-
-2
-
-Zur mündlichen Prüfung wird nur zugelassen, wer die schriftliche Prüfung bestanden hat.
+1 Die Beurkundungsprüfung setzt sich aus einer schriftlichen und einer mündlichen Prüfung zusammen.
+2 Zur mündlichen Prüfung wird nur zugelassen, wer die schriftliche Prüfung bestanden hat.
 
 § 10
 
@@ -161,24 +143,17 @@ Zur mündlichen Prüfung wird nur zugelassen, wer die schriftliche Prüfung best
 1 Ist das Prüfungsergebnis gesamthaft ungenügend, kann eine erste Wiederholung der Prüfung frühestens nach vier
 Monaten und eine zweite frühestens nach sechs weiteren Monaten stattfinden; eine dritte Wiederholung der Prüfung ist
 nicht möglich.
-2
+2 Wiederholungen der Prüfung sind ebenfalls kostenpflichtig.
 
 § 11
 
-Wiederholungen der Prüfung sind ebenfalls kostenpflichtig.
 Nebenpersonen
 
 1 Zeugen, Sachverständige und Übersetzer müssen handlungsfähig sein und die zur Wahrnehmung nötigen Sinne
 besitzen.
-2 Sie dürfen zu den Parteien und ihren Stellvertretern nicht in einer in
-§ 17 angeführten Beziehung stehen.
-3
-
-Der Übersetzer kann gleichzeitig Zeuge oder Sachverständiger sein.
-
-4
-
-Abweichende Bestimmungen des Bundesrechts bleiben vorbehalten.
+2 Sie dürfen zu den Parteien und ihren Stellvertretern nicht in einer in § 17 angeführten Beziehung stehen.
+3 Der Übersetzer kann gleichzeitig Zeuge oder Sachverständiger sein.
+4 Abweichende Bestimmungen des Bundesrechts bleiben vorbehalten.
 
 III.
 § 12
@@ -208,19 +183,16 @@ Geschäfte der nichtstreitigen Gerichtsbarkeit.
 
 1 Der Handelsregister- und Güterrechtsregisterführer sowie sein Stellvertreter dürfen keine Rechtsgeschäfte
 beurkunden, für welche der Eintrag in das Handelsregister beziehungsweise Güterrechtsregister vorgeschrieben ist.
-2
+2 Die Vornahme von Beglaubigungen ist jedoch zulässig.
 
 § 14
 
-Die Vornahme von Beglaubigungen ist jedoch zulässig.
 Örtliche Zuständigkeit
 
 1 Auf dem Gebiete des Kantons können nur die im Kanton zugelassenen Urkundspersonen Beurkundungen
 vornehmen.
-2
 
-Die im Kanton zugelassenen Urkundspersonen dürfen ausserhalb des Kantons keine Beurkundungen vornehmen.
-
+2 Die im Kanton zugelassenen Urkundspersonen dürfen ausserhalb des Kantons keine Beurkundungen vornehmen.
 3 Rechtsgeschäfte, die dingliche Rechte an ganz oder zum wertvolleren Teil im Kanton gelegenen Grundstücken
 betreffen, können nur von den im Kanton zugelassenen Urkundspersonen beurkundet werden.
 
@@ -234,13 +206,8 @@ Die Urkundsperson darf ihr Amt nur ausüben, wenn sie mindestens von einer Parte
 
 2. Ablehnung
 
-1
-
-Die Urkundsperson darf die Vornahme einer öffentlichen Beurkundung unter Angabe der Gründe ablehnen.
-
-2
-
-Die Urkundsperson muss die Vornahme einer öffentlichen Beurkundung ablehnen, wenn:
+1 Die Urkundsperson darf die Vornahme einer öffentlichen Beurkundung unter Angabe der Gründe ablehnen.
+2 Die Urkundsperson muss die Vornahme einer öffentlichen Beurkundung ablehnen, wenn:
 
 1.
 
@@ -257,10 +224,10 @@ Rechtsgeschäftes nach menschlichem Ermessen zu überblicken;
 die Handlungsfähigkeit gemäss § 23 nicht vorliegt.
 
 § 17
-1
 
 3. Ausstand
-Die Urkundsperson hat in den Ausstand zu treten:
+
+1 Die Urkundsperson hat in den Ausstand zu treten:
 
 1.
 
@@ -282,21 +249,17 @@ in Sachen der Pflegeeltern, eines Pflegekindes sowie einer Person, deren Vormund
 in Sachen einer juristischen Person des öffentlichen oder privaten Rechts, deren leitendem Organ (administrative
 Behörden, Vorstand, Verwaltung oder dergleichen) oder deren Kontrollstelle sie selbst oder eine der in Ziff. 2 und 3
 genannten Personen angehört, sowie in Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie ist.
-2
+2 Weitergehende Bestimmungen des Bundesrechts bleiben vorbehalten.
 
 § 18
 
-Weitergehende Bestimmungen des Bundesrechts bleiben vorbehalten.
 Geheimhaltung
 
-1 Die Urkundsperson sowie die von ihr beigezogenen Hilfspersonen haben Wahrnehmungen, die sie in Ausübung
-ihrer amtlichen Tätigkeit gemacht haben, und die sich auf das zu beurkundende Rechtsgeschäft beziehen, geheim zu
-halten.
+1 Die Urkundsperson sowie die von ihr beigezogenen Hilfspersonen haben Wahrnehmungen, die sie in Ausübung ihrer
+amtlichen Tätigkeit gemacht haben, und die sich auf das zu beurkundende Rechtsgeschäft beziehen, geheim zu halten.
 2 Eine Preisgabe solcher Geheimnisse ist nur zulässig, wenn der Berechtigte schriftlich einwilligt oder die
 Beurkundungskommission auf Gesuch der Urkundsperson ihre Zustimmung erteilt.
-3
-
-Das Amtsgeheimnis gilt nicht:
+3 Das Amtsgeheimnis gilt nicht:
 
 1.
 
@@ -310,15 +273,10 @@ im Rahmen der Zeugnispflicht und der übrigen durch die Gesetzgebung vorgesehene
 
 Herausgabe von Urkunden
 
-1 Öffentliche Urkunden dürfen, sofern die Gesetzgebung nicht etwas anderes vorschreibt, sowohl im Original als
-auch in Abschriften nur mit Einwilligung der Vertragsparteien beziehungsweise der Beteiligten herausgegeben werden.
-2
-
-Zur öffentlichen Urkunde gehören auch jene Belege, die als integrierende Bestandteile gelten.
-
-3
-
-Die gesetzlichen Editions- und Zeugnispflichten bleiben vorbehalten.
+1 Öffentliche Urkunden dürfen, sofern die Gesetzgebung nicht etwas anderes vorschreibt, sowohl im Original als auch
+in Abschriften nur mit Einwilligung der Vertragsparteien beziehungsweise der Beteiligten herausgegeben werden.
+2 Zur öffentlichen Urkunde gehören auch jene Belege, die als integrierende Bestandteile gelten.
+3 Die gesetzlichen Editions- und Zeugnispflichten bleiben vorbehalten.
 
 § 20
 
@@ -340,40 +298,37 @@ Feststellung der Identität
 
 1 Die Urkundsperson hat die Identität der Beteiligten festzustellen; die Feststellung hat auf Grund eines amtlichen
 Ausweises zu erfolgen.
-2 Die Feststellung kann unterbleiben, wenn der Urkundsperson die Beteiligten persönlich bekannt sind, oder wenn
-die Feststellung der Identität nicht notwendig ist, wie bei der Beurkundung von Versammlungsbeschlüssen und
+2 Die Feststellung kann unterbleiben, wenn der Urkundsperson die Beteiligten persönlich bekannt sind, oder wenn die
+Feststellung der Identität nicht notwendig ist, wie bei der Beurkundung von Versammlungsbeschlüssen und
 gesellschaftsrechtlichen Feststellungen.
 
 § 23
-1
 
 Feststellung der Geschäftsfähigkeit
-Die Urkundsperson hat festzustellen, dass die Beteiligten urteilsfähig sind.
 
+1 Die Urkundsperson hat festzustellen, dass die Beteiligten urteilsfähig sind.
 2 Ist zur verbindlichen Abgabe einer Willenserklärung die Handlungsfähigkeit notwendig oder müssen andere
-Voraussetzungen (wie Testierfähigkeit gemäss Art. 467 ZGB 6 ) erfüllt sein, ist auch das Vorhandensein dieser
-Erfordernisse zu prüfen.
 
+Voraussetzungen (wie Testierfähigkeit gemäss Art. 467 ZGB 4 ) erfüllt sein, ist auch das Vorhandensein dieser
+Erfordernisse zu prüfen.
 § 24
 
 Genehmigung, Anmeldung
 
 1 Die Urkundsperson hat von Amtes wegen in der Urkunde festzuhalten, ob das zu beurkundende Rechtsgeschäft
 durch eine Behörde zu genehmigen beziehungsweise bei einer Amtsstelle anzumelden ist.
-2 Sofern die Urkundsparteien nicht etwas anderes vereinbaren, hat sich die Urkundsperson in der Urkunde
-beauftragen zu lassen, erforderliche Genehmigungen einzuholen beziehungsweise Anmeldungen vorzunehmen.
+2 Sofern die Urkundsparteien nicht etwas anderes vereinbaren, hat sich die Urkundsperson in der Urkunde beauftragen
+zu lassen, erforderliche Genehmigungen einzuholen beziehungsweise Anmeldungen vorzunehmen.
 
 IV.
 § 25
-
-1
 
 BEURKUNDUNGSVERFAHREN
 Allgemein
 1. Einheit des Aktes
 a) Grundsatz
-Der Beurkundungsakt darf nicht unterbrochen werden.
 
+1 Der Beurkundungsakt darf nicht unterbrochen werden.
 2 Sofern mehrere Beteiligte an der Beurkundung teilnehmen, haben alle gleichzeitig anwesend zu sein oder, wo die
 Gesetzgebung dies nicht ausschliesst, sich mit schriftlicher Vollmacht vertreten zu lassen.
 
@@ -383,18 +338,15 @@ b) Ausnahmen
 
 1 In begründeten Fällen kann die Beurkundungskommission auf Gesuch hin gestatten, dass der Beurkundungsakt
 aufgeteilt wird.
-2
+2 Das Ausnahmeverfahren und die Bewilligung sind auf der Urkunde zu vermerken.
 
 § 27
 
-Das Ausnahmeverfahren und die Bewilligung sind auf der Urkunde zu vermerken.
 2. Vorlesen
 
 1 Die Urkunde ist durch die Urkundsperson den Beteiligten vorzulesen; Beilagen, auf welche die Urkunde verweist,
 müssen nicht vorgelesen werden.
-2
-
-Die Urkunde muss nicht vorgelesen werden:
+2 Die Urkunde muss nicht vorgelesen werden:
 
 1.
 
@@ -407,22 +359,17 @@ wenn das Vorlesen gemäss den Bestimmungen der besonderen Gesetzgebung unterblei
 3.
 
 wenn auf besonderes Gesuch hin die Beurkundungskommission den Verzicht auf das Vorlesen bewilligt.
-3
+3 Wird die Urkunde den Beteiligten nicht vorgelesen, ist dies auf der Urkunde zu vermerken.
 
 § 28
-1
 
-Wird die Urkunde den Beteiligten nicht vorgelesen, ist dies auf der Urkunde zu vermerken.
 3. Sprache
-Die öffentliche Urkunde ist in deutscher Sprache abzufassen.
 
-2
+1 Die öffentliche Urkunde ist in deutscher Sprache abzufassen.
+2 Es ist den Parteien gestattet, eine Übersetzung in eine andere schweizerische Amtssprache zu verlangen.
+3 Wenn die Urkundsperson die Übersetzung nicht selber vornimmt, hat sie einen Übersetzer beizuziehen, der auf jeder
 
-Es ist den Parteien gestattet, eine Übersetzung in eine andere schweizerische Amtssprache zu verlangen.
-
-3 Wenn die Urkundsperson die Übersetzung nicht selber vornimmt, hat sie einen Übersetzer beizuziehen, der auf
-jeder Seite die Richtigkeit der Übersetzung unterschriftlich bestätigt.
-
+Seite die Richtigkeit der Übersetzung unterschriftlich bestätigt.
 § 29
 
 4. Formale Bestandteile
@@ -456,9 +403,9 @@ b) Bezeichnung der Beteiligten
 1 Am Anfang der Urkunde sind alle an der öffentlichen Beurkundung Beteiligten, einschliesslich der amtierenden
 Urkundsperson, zu bezeichnen mit Name, Vorname, Geburtsjahr, Heimatort (bei Ausländern Staatszugehörigkeit) und
 der genauen Adresse.
-2 Juristische Personen sowie Kollektiv- oder Kommanditgesellschaften sind mit dem genauen Namen oder der
-Firma, ihrem Sitz, dem handelnden Organ und den für diesen handelnden Personen unter Angabe des Nachweises für
-die Vertretungsbefugnis zu bezeichnen.
+2 Juristische Personen sowie Kollektiv- oder Kommanditgesellschaften sind mit dem genauen Namen oder der Firma,
+ihrem Sitz, dem handelnden Organ und den für diesen handelnden Personen unter Angabe des Nachweises für die
+Vertretungsbefugnis zu bezeichnen.
 3 Bei bevollmächtigten Vertretungen ist auf der Urkunde zu vermerken, wie die Vertretungsbefugnis nachgewiesen
 wurde.
 
@@ -469,11 +416,10 @@ a) bei der Beurkundung
 
 1 Müssen an Urkunden Änderungen vorgenommen werden, sind diese im Text, am Rande oder am Schluss der
 Urkunde anzubringen; Änderungen dürfen nicht durch Radierungen erfolgen.
-2
+2 Jede einzelne Änderung ist von der Urkundsperson zu visieren und in die Beurkundung einzubeziehen.
 
 § 32
 
-Jede einzelne Änderung ist von der Urkundsperson zu visieren und in die Beurkundung einzubeziehen.
 b) nach der Beurkundung
 
 1 Fehlen nach vollzogener Beurkundung Angaben, die nach den Vorschriften des Zivilrechts für die Gültigkeit nicht
@@ -491,39 +437,27 @@ mit dem Stempel bescheinigen.
 
 6. Schreibmittel
 
-1 Die öffentliche Urkunde ist entweder von Hand zu schreiben oder in Maschinenschrift oder in anderer
-Vervielfältigung herzustellen.
-2
-
-Es sind Schreibmittel zu verwenden, welche die Haltbarkeit der Urkunde und der Schrift gewährleisten.
-
-3
-
-Die Datierung darf mit einem Stempel vorgenommen werden.
-
+1 Die öffentliche Urkunde ist entweder von Hand zu schreiben oder in Maschinenschrift oder in anderer Vervielfältigung
+herzustellen.
+2 Es sind Schreibmittel zu verwenden, welche die Haltbarkeit der Urkunde und der Schrift gewährleisten.
+3 Die Datierung darf mit einem Stempel vorgenommen werden.
 4 Schreibpapier, auf dem ohne ersichtliche Spuren radiert werden kann, darf für die Errichtung öffentlicher Urkunden
 nicht verwendet werden.
 
 § 34
-1
 
 7. Stempel
-Die Urkundsperson führt einen Stempel, welcher bei der Beurkundungskommission zu beziehen ist.
 
-2 Der Stempel enthält das Kantonswappen sowie den Namen, den Vornamen und den Beruf der Urkundsperson
-sowie die Bezeichnung «Urkundsperson des Kantons Nidwalden».
+1 Die Urkundsperson führt einen Stempel, welcher bei der Beurkundungskommission zu beziehen ist.
+2 Der Stempel enthält das Kantonswappen sowie den Namen, den Vornamen und den Beruf der Urkundsperson sowie
+die Bezeichnung «Urkundsperson des Kantons Nidwalden».
 
 § 35
 
 Urkundenregister
 
-1
-
-Die Urkundsperson führt auf amtlichem Formular ein Urkundenregister.
-
-2
-
-Das Urkundenregister gibt jederzeit Auskunft über die gesamte Tätigkeit einer Urkundsperson.
+1 Die Urkundsperson führt auf amtlichem Formular ein Urkundenregister.
+2 Das Urkundenregister gibt jederzeit Auskunft über die gesamte Tätigkeit einer Urkundsperson.
 
 § 36
 
@@ -540,8 +474,7 @@ Beurkundungskommission nichts anderes verfügt.
 Ordentliches Beurkundungsverfahren
 1. mehrere Urkundsparteien
 
-1 Die Amtshandlung der Beurkundung geschieht unter Vorbehalt von
-§ 25 und folgende, wie folgt:
+1 Die Amtshandlung der Beurkundung geschieht unter Vorbehalt von § 25 und folgende, wie folgt:
 
 1.
 
@@ -565,39 +498,32 @@ nach dem Vorlesen und in Gegenwart der Urkundsperson unterzeichnet haben;
 5.
 
 die Urkundsperson hat die Urkunde auf jeder Seite zu stempeln und am Schluss eigenhändig zu unterzeichnen.
-2
+2 Abweichende Vorschriften des Bundesrechts bleiben vorbehalten.
 
 § 38
 
-Abweichende Vorschriften des Bundesrechts bleiben vorbehalten.
 2. eine Urkundspartei
 
-Das Vorgehen gemäss § 37 ist sinngemäss auch dann einzuhalten, wenn die Erklärung einer einzigen
-Urkundspartei öffentlich zu beurkunden ist.
+Das Vorgehen gemäss § 37 ist sinngemäss auch dann einzuhalten, wenn die Erklärung einer einzigen Urkundspartei
+öffentlich zu beurkunden ist.
 § 39
 
 Ausserordentliches Beurkundungsverfahren
 1. Ersatz der Unterschrift
 
-1
-
-Wenn eine Urkundspartei erklärt, nicht selber unterzeichnen zu können, sind zwei Zeugen beizuziehen.
-
-2
-
-Die Urkundsperson hat die Urkunde den Parteien vorzulesen, wobei die Anwesenheit der Zeugen nicht erforderlich
+1 Wenn eine Urkundspartei erklärt, nicht selber unterzeichnen zu können, sind zwei Zeugen beizuziehen.
+2 Die Urkundsperson hat die Urkunde den Parteien vorzulesen, wobei die Anwesenheit der Zeugen nicht erforderlich
 
 ist.
 3 Hierauf hat die Urkundspartei in Gegenwart der Zeugen zu erklären, dass ihr die Urkunde von der Urkundsperson
-vorgelesen worden sei und ihren Willen enthalte; die Zeugen haben diese Erklärung der Urkunds-partei auf der Urkunde
+vorgelesen worden sei und ihren Willen enthalte; die Zeugen haben diese Erklärung der Urkundspartei auf der Urkunde
 unterschriftlich zu bestätigen.
 4 Zusätzlich zur Bescheinigung gemäss § 37 Ziff. 4 hat die Urkundsperson zu bestätigen, dass diese besondern
 Verfahrensvorschriften eingehalten wurden.
-5
+5 Abweichende Vorschriften des Bundesrechts bleiben vorbehalten.
 
 § 40
 
-Abweichende Vorschriften des Bundesrechts bleiben vorbehalten.
 2. taube Urkundspartei
 
 1 Wenn eine Urkundspartei erklärt, taub zu sein, hat sie die Urkunde selber zu lesen und darauf unterschriftlich zu
@@ -610,9 +536,7 @@ Verfahrensvorschriften eingehalten wurden.
 Besondere Beurkundungen
 1. Verträge über Grundeigentum
 
-1
-
-Verträge betreffend Übertragung von Grundeigentum haben neben den Angaben gemäss § 29 zu enthalten:
+1 Verträge betreffend Übertragung von Grundeigentum haben neben den Angaben gemäss § 29 zu enthalten:
 
 1.
 
@@ -628,15 +552,13 @@ den Preis und die Zahlungsweise, soweit es sich um ein entgeltliches Rechtsgesch
 
 2 Bei Veräusserung eines von einem Grundstück abzutrennenden Teiles ist auf den Mutationsplan zu verweisen; in
 solchen Verträgen sind überdies die beschränkten dinglichen Rechte, Vormerkungen und Anmerkungen zu bereinigen.
+3 Werden unter angrenzenden Grundstücken verschiedener Eigentümer Flächen von je nicht mehr als 300 m2
 
-Werden unter angrenzenden Grundstücken verschiedener Eigentümer Flächen von je nicht mehr als 300 m2
 abgetauscht oder erworben, kann auf Verlangen der Urkundsparteien auf die Aufführung der Dienstbarkeiten und
 Grundlasten, Vor- und Anmerkungen sowie Grundpfandrechte verzichtet werden, sofern nicht gleichzeitig
 Dienstbarkeiten, Grundlasten und Grundpfandrechte bereinigt oder errichtet werden; in solche Verträge ist die Erklärung
 der Urkundsparteien aufzunehmen, dass sie vom Grundbuchauszug Kenntnis genommen haben und auf dessen
 vollständige Wiedergabe verzichten.
-3
-
 4 Werden Dienstbarkeiten errichtet, muss aus dem Vertrag hervorgehen, in welcher Art und in welchem Umfang das
 Grundstück dem Berechtigten dienstbar gemacht werden soll; die Dienstbarkeiten sind unter Angabe des Stichwortes für
 das belastete und das berechtigte Grundstück anzumelden.
@@ -648,11 +570,9 @@ Parteien hätten davon Einsicht genommen.
 
 2. Versammlungsbeschlüsse
 
-1 Die Urkundsperson hat an der Versammlung persönlich teilzunehmen, soweit über Gegenstände verhandelt wird,
-die öffentlich zu beurkunden sind.
-2
-
-Die öffentliche Urkunde hat unter Vorbehalt abweichender Bundesvorschriften zu enthalten:
+1 Die Urkundsperson hat an der Versammlung persönlich teilzunehmen, soweit über Gegenstände verhandelt wird, die
+öffentlich zu beurkunden sind.
+2 Die öffentliche Urkunde hat unter Vorbehalt abweichender Bundesvorschriften zu enthalten:
 
 1.
 
@@ -695,8 +615,8 @@ die Unterschrift des Versammlungsvorsitzenden und des Protokollführers;
 die Unterschrift der Urkundsperson mit der Bescheinigung, dass sie der Verhandlung über die zu beurkundenden
 Gegenstände von Anfang bis Ende ununterbrochen beigewohnt hat.
 
-3 Die Urkundsperson ist berechtigt, die Urkunde erst nach Abschluss der Versammlung zu verfassen und sie nach
-dem Einholen der Unterschriften des Versammlungsvorsitzenden und des Protokollführers zu unterzeichnen; verweigern
+3 Die Urkundsperson ist berechtigt, die Urkunde erst nach Abschluss der Versammlung zu verfassen und sie nach dem
+Einholen der Unterschriften des Versammlungsvorsitzenden und des Protokollführers zu unterzeichnen; verweigern
 Vorsitzender oder Protokollführer ihre Unterschrift, hat die Urkundsperson dies am Schluss der Urkunde unter Angabe
 der ihr allenfalls genannten Gründe festzuhalten.
 
@@ -708,10 +628,10 @@ Die öffentliche Urkunde über weitere durch die Gesetzgebung vorgeschriebene ge
 besteht in der Bescheinigung der Urkundsperson, dass die vom Bundesrecht verlangten Anforderungen nach ihren
 Feststellungen oder nach den ihr unterbreiteten Unterlagen erfüllt sind.
 § 44
-1
 
 Nichtigkeit
-Eine öffentliche Urkunde ist nichtig, wenn die Vorschriften über folgende Gegenstände verletzt werden:
+
+1 Eine öffentliche Urkunde ist nichtig, wenn die Vorschriften über folgende Gegenstände verletzt werden:
 
 1.
 
@@ -733,15 +653,10 @@ Fähigkeit von Nebenpersonen (§ 11 Abs. 1);
 
 Verfahren (§ 25 bis § 30, § 33 und § 34, § 37 bis § 43).
 
-2 Bei fehlerhaften Änderungen oder Korrekturen sowie bei Rasuren
-(§ 31 und § 32) entscheidet die Beurkundungskommission, ob die öffentliche Urkunde ganz oder teilweise nichtig ist.
-3
-
-Die Nichtigkeit ist von Amtes wegen zu beachten.
-
-4
-
-Vorbehalten bleiben die Vorschriften des Bundesrechts über Form-mängel einer öffentlichen Urkunde.
+2 Bei fehlerhaften Änderungen oder Korrekturen sowie bei Rasuren (§ 31 und § 32) entscheidet die
+Beurkundungskommission, ob die öffentliche Urkunde ganz oder teilweise nichtig ist.
+3 Die Nichtigkeit ist von Amtes wegen zu beachten.
+4 Vorbehalten bleiben die Vorschriften des Bundesrechts über Formmängel einer öffentlichen Urkunde.
 
 § 45
 
@@ -755,14 +670,14 @@ BEGLAUBIGUNGEN
 
 § 45a
 
-Zuständigkeit 7
+Zuständigkeit 11
 
 1 Bei der Vornahme von Beglaubigungen gelten zudem als Urkundspersonen folgende Beamte, auch wenn sie den
 Befähigungsausweis nicht besitzen:
 
 1.
 
-Landschreiber;
+Landschreiberin oder Landschreiber sowie Landratssekretärin oder Landratssekretär;
 
 2.
 
@@ -781,33 +696,30 @@ Unterschrift
 
 1 Die Beglaubigung einer Unterschrift besteht in der Bescheinigung der Urkundsperson, dass die Unterschrift in ihrer
 Gegenwart angebracht oder von demjenigen, der die Beglaubigung verlangt, als seine Unterschrift anerkannt worden ist.
-2
-
-Die Person, deren Unterschrift zu beglaubigen ist, hat ihre Identität nachzuweisen.
-
-3 Von Personen, die bei der Beglaubigung nicht anwesend sind, kann die Unterschrift nur beglaubigt werden, wenn
-sie zuvor unter Nachweis ihrer Identität ihre Unterschrift in das Beglaubigungsbuch der Urkundsperson eingetragen
-haben und zudem die Beglaubigung ihrer Unterschrift schriftlich anfordern.
-4
+2 Die Person, deren Unterschrift zu beglaubigen ist, hat ihre Identität nachzuweisen.
+3 Von Personen, die bei der Beglaubigung nicht anwesend sind, kann die Unterschrift nur beglaubigt werden, wenn sie
+zuvor unter Nachweis ihrer Identität ihre Unterschrift in das Beglaubigungsbuch der Urkundsperson eingetragen haben
+und zudem die Beglaubigung ihrer Unterschrift schriftlich anfordern.
+4 Bei Beglaubigungen eines Handzeichens ist das Verfahren gemäss Abs. 1 und 2 einzuhalten.
 
 § 47
 
-Bei Beglaubigungen eines Handzeichens ist das Verfahren gemäss Abs. 1 und 2 einzuhalten.
 Abschrift
 
-1 Die Beglaubigung einer Abschrift oder Kopie besteht in der Bescheinigung, dass die Abschrift oder Kopie mit dem
-der Urkundsperson vorgewiesen oder von ihr selbst hergestellten Schriftstück übereinstimmt.
-2
+1 Die Beglaubigung einer Abschrift oder Kopie besteht in der Bescheinigung, dass die Abschrift oder Kopie mit dem der
+Urkundsperson vorgewiesen oder von ihr selbst hergestellten Schriftstück übereinstimmt.
+2 Bei mehrseitigen Schriftstücken ist die Beglaubigung auf jeder Seite anzubringen.
 
 § 48
-1
 
-Bei mehrseitigen Schriftstücken ist die Beglaubigung auf jeder Seite anzubringen.
 Überbeglaubigung
-Für die Überbeglaubigung sind, wenn die Gesetzgebung nichts anderes bestimmt, die Landschreiber zuständig.
 
-2 Die Urkundspersonen, deren Unterschrift überbeglaubigt werden soll, haben ihre Unterschrift im
-Beglaubigungsbuch der Landschreiber einzutragen.
+1 Für die Überbeglaubigung sind, wenn die Gesetzgebung nichts anderes bestimmt, die Landschreiberin oder der
+
+Landschreiber sowie die Landratssekretärin oder der Landratssekretär 14 zuständig.
+2 Die Urkundspersonen, deren Unterschrift überbeglaubigt werden soll, haben ihre Unterschrift im Beglaubigungsbuch
+
+14 einzutragen.
 
 VI.
 § 49
@@ -815,22 +727,17 @@ VI.
 GEBÜHREN
 Grundsatz
 
-Die Gebühren richten sich nach den Vorschriften der Verordnung über die Beurkundungsgebühren 8 .
-
+Die Gebühren richten sich nach den Vorschriften der Verordnung über die Beurkundungsgebühren 5 .
 § 50
 
 Retentionsrecht
 
 1 Die Urkundsperson besitzt an der von ihr errichteten öffentlichen Urkunde, an den ihr im Zusammenhang mit der
+
 Beurkundung anvertrauten Akten sowie an den ihr für die Vornahme einer Beglaubigung vorgelegten Dokumenten bis
 zur Bezahlung der Gebühren ein Retentionsrecht.
-2
-
-Streitigkeiten über dieses Retentionsrecht entscheidet die Beurkundungskommission endgültig.
-
-3
-
-Das Verfahren ist schriftlich.
+2 Streitigkeiten über dieses Retentionsrecht entscheidet die Beurkundungskommission endgültig.
+3 Das Verfahren ist schriftlich.
 
 VII.
 § 51
@@ -852,8 +759,8 @@ Amtspflichten ermahnen; der Betroffene ist vorher anzuhören.
 Vermögensrechtliche Verantwortlichkeit
 1. Rechtsanwälte
 
-1 Die vermögensrechtliche Haftung der Rechtsanwälte in ihrer Eigenschaft als Urkundsperson richtet sich
-sinngemäss nach den Vorschriften des Obligationenrechts 9 .
+1 Die vermögensrechtliche Haftung der Rechtsanwälte in ihrer Eigenschaft als Urkundsperson richtet sich sinngemäss
+nach den Vorschriften des Obligationenrechts 6 .
 2 Die Rechtsanwälte haben für ihre Tätigkeit als Urkundspersonen eine Haftpflichtversicherung abzuschliessen; der
 minimale Deckungsbetrag ist von der Beurkundungskommission festzulegen.
 
@@ -862,20 +769,14 @@ minimale Deckungsbetrag ist von der Beurkundungskommission festzulegen.
 2. übrige Urkundspersonen
 
 Die vermögensrechtliche Haftung der übrigen Urkundspersonen richtet sich nach den Vorschriften des Gesetzes über
-die Haftung des Gemeinwesens und seiner Funktionäre 10 .
+die Haftung des Gemeinwesens und seiner Funktionäre 7 .
 § 54
 
 Disziplinarische Verantwortlichkeit
 1. Grundsatz
 
-1
-
-Die Urkundsperson, die vorsätzlich oder fahrlässig ihre Dienstpflicht verletzt, ist disziplinarisch verantwortlich.
-
-2
-
-Die zivil- und strafrechtliche Verantwortlichkeit werden durch das Disziplinarverfahren nicht berührt.
-
+1 Die Urkundsperson, die vorsätzlich oder fahrlässig ihre Dienstpflicht verletzt, ist disziplinarisch verantwortlich.
+2 Die zivil- und strafrechtliche Verantwortlichkeit werden durch das Disziplinarverfahren nicht berührt.
 3 Die Verurteilung oder Freisprechung in einem Zivil- oder Strafprozess beeinflusst die disziplinarische
 Verantwortlichkeit nicht.
 
@@ -896,10 +797,10 @@ b) vorsorgliche Einstellung
 Die Beurkundungskommission kann in schweren Fällen die Beurkundungsbefugnis für die Dauer des Strafverfahrens
 vorsorglich entziehen.
 § 57
-1
 
 c) Disziplinarstrafen
-Es können folgende Disziplinarstrafen ausgesprochen werden:
+
+1 Es können folgende Disziplinarstrafen ausgesprochen werden:
 
 1.
 
@@ -907,37 +808,30 @@ mündlicher oder schriftlicher Verweis für nicht schwerwiegende oder erstmalige
 
 2.
 
-Ordnungsbussen bis zu Fr. 1000.- für schwerwiegende oder wiederholte Verfehlungen;
+Ordnungsbussen bis zu Fr. 1000.– für schwerwiegende oder wiederholte Verfehlungen;
 
 3.
 
 Entzug des Befähigungsausweises auf befristete oder unbefristete Zeitdauer für sehr schwere Verfehlungen, nach
 wiederholter Ausfällung von Ordnungsbussen sowie bei fruchtloser Pfändung oder Konkurs.
-2
+
+2 Disziplinarstrafen können mit Weisungen oder Auflagen verbunden werden.
 
 § 58
 
-Disziplinarstrafen können mit Weisungen oder Auflagen verbunden werden.
 d) Verfahren
 
-1
-
-Für das Verfahren gelten sinngemäss die Bestimmungen der Art. 63 bis 66 und 68 des Beamtengesetzes 11 .
-
-2
-
-Der Entzug des Befähigungsausweises gemäss § 57 Abs. 1 Ziff. 3 ist im Amtsblatt zu veröffentlichen.
+1 Für das Verfahren gelten sinngemäss die Bestimmungen der Art. 63 bis 66 und 68 des Beamtengesetzes 8 .
+2 Der Entzug des Befähigungsausweises gemäss § 57 Abs. 1 Ziff. 3 ist im Amtsblatt zu veröffentlichen.
 
 § 59
 
 e) Verfolgungsverjährung
 
-1 Disziplinartatbestände verjähren zwei Jahre nach ihrer Begehung; wo das Strafrecht für bestimmte Tatbestände
-eine längere Verjährungsfrist vorsieht, gilt diese auch für das Disziplinarrecht.
-
-Für die Dauer einer strafrechtlichen Untersuchung ruht die disziplinarische Verjährung; Art. 71 und 72 des
-Schweizerischen Strafgesetzbuches 12 sind sinngemäss anwendbar.
-2
+1 Disziplinartatbestände verjähren zwei Jahre nach ihrer Begehung; wo das Strafrecht für bestimmte Tatbestände eine
+längere Verjährungsfrist vorsieht, gilt diese auch für das Disziplinarrecht.
+2 Während der Dauer eines Disziplinarverfahrens sowie einer strafrechtlichen Untersuchung ruht die disziplinarische
+Verjährung; Art. 98 StGB 9 ist anwendbar. 15
 
 § 60
 
@@ -946,9 +840,11 @@ f) Gebühren
 Im Disziplinarverfahren können dem Betroffenen angemessene Gebühren auferlegt werden; dies gilt auch dann, wenn
 keine Disziplinarstrafe ausgefällt wird, der Betroffene jedoch zum Verfahren Anlass gegeben hat.
 VIII.
-§ 61
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+§ 61
+
 Bisherige Urkundspersonen und Rechtsanwälte
 
 Die bisherigen Urkundspersonen, die nach dem neuen Recht ebenfalls zugelassen sind, sowie die beim Inkrafttreten
@@ -959,14 +855,67 @@ Erteilung ist gebührenpflichtig.
 
 Rechtskraft
 
+1 Diese Verordnung untersteht dem fakultativen Referendum.
+2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 10 in Kraft.
+3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
+
+Endnoten
 1
 
-Diese Verordnung untersteht dem fakultativen Referendum.
+A 1974, 1674; 1975, 130
 
 2
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 13 in Kraft.
+NG 268.1
 
 3
 
-Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
+NG 265.1
+
+4
+
+SR 210
+
+5
+
+NG 268.12
+
+6
+
+SR 220
+
+7
+
+NG 161.2
+
+8
+
+NG 165.1
+
+9
+
+SR 311.0
+
+10
+
+NG 151.1 (heute aufgehoben)
+
+11
+
+Fassung gemäss Landratsbeschluss vom 16. Dezember 1983, A 1983, 1195; 1984, 260
+
+12
+
+Fassung gemäss Landratsbeschluss vom 8. Februar 1985, A 1985, 183, 489
+
+13
+
+Fassung gemäss Landratsbeschluss vom 24. Juni 1992, A 1992, 1093, 1585; in Kraft seit 1. Oktober 1992
+
+14
+
+Fassung gemäss Landratsbeschluss vom 4. Februar 1998, A 1998, 216
+
+15
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
