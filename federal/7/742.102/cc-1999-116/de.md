@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Gebührenverordnung vom 25. November 1998 für den öffentlichen Verkehr (GebV-öV)"
 short: "GebV-öV"
 lang: "de"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20010401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Bundesamtes für Verkehr 1
 742.102
 
 (Gebührenverordnung BAV, GebVBAV)
-vom 25. November 1998 (Stand am 1. Mai 2001)
+vom 25. November 1998 (Stand am 9. Januar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 94 des Eisenbahngesetzes vom 20. Dezember 19572 (EBG),
@@ -72,7 +72,6 @@ Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 1
 
 742.102
-
 c.
 
 Eisenbahnen
@@ -87,16 +86,17 @@ Gebührenpflicht
 1 Eine Gebühr muss bezahlen, wer eine Dienstleistung nach Artikel 1 veranlasst.
 
 Auslagen werden gesondert berechnet, jedoch in der Regel zusammen mit der Gebühr gefordert.
-2 Sind für eine Dienstleistung mehrere Personen gebührenpflichtig, so haften sie so-
+2 Sind für eine Dienstleistung mehrere Personen gebührenpflichtig, so haften sie
 
-lidarisch.
+solidarisch.
 3 Zur Bezahlung einer angemessenen Gebühr können auch Dritte, die sich an einem
 
 von ihnen nicht veranlassten behördlichen Verfahren beteiligen, verpflichtet werden,
-wenn sie darin unerhebliche oder zum Vornherein als aussichtslos erscheinende Begehren geltend machen.
+wenn sie darin unerhebliche oder zum Vornherein als aussichtslos erscheinende
+Begehren geltend machen.
 Art. 3
 
-Gebühren- und Abgabenfreiheit 10
+Gebühren- und Abgabenfreiheit10
 
 1 Behörden und Institutionen des Bundes sind von der Gebührenpflicht befreit, wenn
 
@@ -104,11 +104,13 @@ sie die Dienstleistung für sich selbst in Anspruch nehmen.
 2 Behörden
 
 der Kantone und der Gemeinden müssen keine Gebühren bezahlen,
-wenn sie die Dienstleistung für sich selbst in Anspruch nehmen. Sie sind jedoch gebührenpflichtig, wenn sie um eine Konzession oder Bewilligung des Bundes ersuchen oder die Dienstleistung als Inhaber der Konzession oder Bewilligung veranlassen.
+wenn sie die Dienstleistung für sich selbst in Anspruch nehmen. Sie sind jedoch
+gebührenpflichtig, wenn sie um eine Konzession oder Bewilligung des Bundes ersuchen oder die Dienstleistung als Inhaber der Konzession oder Bewilligung veranlassen.
 
 3 ...11
-4 Die Regalabgaben werden nicht erhoben für Angebote, die Abgeltungen der öffentlichen Hand erhalten oder im Konzept BAHN 2000 enthalten sind.12
+4 Die Regalabgaben werden nicht erhoben für Angebote, die Abgeltungen der öf-
 
+fentlichen Hand erhalten oder im Konzept BAHN 2000 enthalten sind.12
 Art. 4
 
 Gebühren- und Abgabenarten 13
@@ -118,9 +120,7 @@ a.14 Konzessions- bzw. Bewilligungsgebühr: die Gebühr für die Behandlung von
 Gesuchen um Erteilung, Erneuerung, Änderung oder Übertragung einer
 Konzession bzw. einer Bewilligung sowie um Erstreckung von Fristen, die
 in einer Konzession bzw. Bewilligung festgelegt sind;
-b. Aufsichtsgebühren:
-1. Plangenehmigungsgebühr: die Gebühr für die Behandlung und die Genehmigung der Pläne und Planänderungen für Bauten und Anlagen,
-einschliesslich elektrischer Anlagen und Einrichtungen, der konzessio-
+b.
 
 10
 11
@@ -129,6 +129,10 @@ einschliesslich elektrischer Anlagen und Einrichtungen, der konzessio-
 14
 
 2
+
+Aufsichtsgebühren:
+1. Plangenehmigungsgebühr: die Gebühr für die Behandlung und die Genehmigung der Pläne und Planänderungen für Bauten und Anlagen,
+einschliesslich elektrischer Anlagen und Einrichtungen, der konzessio-
 
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 Aufgehoben durch Ziff. I der V vom 16. März 2001 (AS 2001 1081).
@@ -151,10 +155,8 @@ Fahrzeugen der konzessionierten Automobil- und Trolleybusunternehmungen;
 c.17 besondere Verwaltungsgebühren: die übrigen Gebühren für Verwaltungsverfahren sowie für die übrigen Dienstleistungen und Verfügungen in Konzessions-, Genehmigungs-, Zustimmungs-, Aufsichts- und anderen Verwaltungssachen, insbesondere für schriftliche Beanstandungen bei Audits und
 für Abklärungen, Gutachten, Unfalluntersuchungen, umfangreiche Beratungen und Akteneinsicht;
 d.18 jährliche Aufsichtsabgabe: die jährlich erhobene pauschale Abgabe für technische-betriebliche Kontrollen und Audits bei Bauten, Anlagen, Fahrzeugen
-und sicherheitsrelevantem Personal der konzessionierten Eisenbahn-,
-Schifffahrts- und Seilbahnunternehmungen sowie für die Überprüfung der
-Betriebsvorschriften der Eisenbahnunternehmungen, für Audits bei Transportunternehmungen sowie für Auskünfte;
-e.19 Regalabgabe: die Abgabe für das mit der Konzession bzw. Bewilligung erteilte, erneuerte oder erweiterte Transportrecht.;
+und sicherheitsrelevantem Personal der konzessionierten Eisenbahn-, Schifffahrts- und Seilbahnunternehmungen sowie für die Überprüfung der Betriebsvorschriften der Eisenbahnunternehmungen, für Audits bei Transportunternehmungen sowie für Auskünfte;
+e.19 Regalabgabe: die Abgabe für das mit der Konzession bzw. Bewilligung erteilte, erneuerte oder erweiterte Transportrecht.
 Art. 5
 
 Auslagen
@@ -175,8 +177,7 @@ Honorare nach der Verordnung vom 12. Dezember 199620 über die Taggelder und Ver
 b.
 
 Kosten, die durch Beweiserhebung, besondere Prüfungen, wissenschaftliche
-Untersuchungen oder für die Beschaffung von Unterlagen oder Material
-verursacht werden;
+Untersuchungen oder für die Beschaffung von Unterlagen oder Material verursacht werden;
 
 Aufgehoben durch Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
@@ -222,9 +223,9 @@ Art. 7
 
 Gebühren nach Zeitaufwand
 
-Die Gebühr nach Zeitaufwand beträgt je Arbeitsstunde 100–200 Franken. Der ermittelte Gebührenansatz ist gegebenenfalls unter Berücksichtigung des Interesses
-und Nutzens des Gebührenpflichtigen sowie des öffentlichen Interesses zu erhöhen
-oder zu ermässigen.
+Die Gebühr nach Zeitaufwand beträgt je Arbeitsstunde 100–200 Franken. Der ermittelte Gebührenansatz ist gegebenenfalls unter Berücksichtigung des Interesses und
+Nutzens des Gebührenpflichtigen sowie des öffentlichen Interesses zu erhöhen oder
+zu ermässigen.
 Art. 8
 
 Gebührenzuschlag
@@ -244,7 +245,9 @@ wenn wichtige Gründe vorliegen oder der Arbeitsaufwand geringfügig ist.24
 
 und hat er daran ein wesentliches Interesse, so kann er die Gebühren und die Abgaben teilweise oder ganz erlassen.25
 3 Für die Genehmigung kantonaler Erlasse, die Gewährung finanzieller Leistungen
-sowie die Behandlung von Personalangelegenheiten von Bundesbediensteten werden in der Regel keine Gebühren erhoben.
+
+sowie die Behandlung von Personalangelegenheiten von Bundesbediensteten werden
+in der Regel keine Gebühren erhoben.
 
 21
 22
@@ -268,9 +271,9 @@ Art. 10
 
 Voranschlag
 
-1 Der Gebühren- oder Abgabenpflichtige erhält auf Begehren Auskunft über die vor-
+1 Der Gebühren- oder Abgabenpflichtige erhält auf Begehren Auskunft über die
 
-aussichtlichen Gebühren, Abgaben und Auslagen oder einen schriftlichen Voranschlag.26
+voraussichtlichen Gebühren, Abgaben und Auslagen oder einen schriftlichen Voranschlag.26
 2 Gebühren- und Abgabenpflichtige, die zum ersten Mal eine aufwendige oder mit
 
 ausserordentlichen Auslagen verbundene Dienstleistung veranlassen oder ein zum
@@ -278,9 +281,10 @@ Vornherein als aussichtslos erscheinendes Gesuch stellen, können schriftlich ü
 die voraussichtlichen Gebühren, Abgaben und Auslagen unterrichtet werden.27
 3 Für die Mitteilungen werden keine Gebühren erhoben.
 
+Art. 11
+
 Gebühren- und Abgabenbezug28
 
-Art. 11
 1 Das
 
 Bundesamt bezieht die Gebühren in der Regel unmittelbar, nachdem die
@@ -288,9 +292,10 @@ Dienstleistung ausgeführt worden ist.
 
 2 Für Gebühren oder Abgaben kann ein Vorschuss verlangt werden, wenn es beson-
 
-dere Verhältnisse rechtfertigen, namentlich wenn der Gebühren oder Abgabenpflichtige im Ausland wohnt oder mit der Bezahlung früherer Gebühren oder Abgaben im Verzug ist. Die Dienstleistung wird nicht erbracht, solange der Vorschuss
-nicht geleistet ist. Solange frühere Konzessions- und Bewilligungsgebühren nicht
-bezahlt sind, werden neue Gesuche nicht behandelt.29
+dere Verhältnisse rechtfertigen, namentlich wenn der Gebühren oder Abgabenpflichtige im Ausland wohnt oder mit der Bezahlung früherer Gebühren oder Abgaben im
+Verzug ist. Die Dienstleistung wird nicht erbracht, solange der Vorschuss nicht
+geleistet ist. Solange frühere Konzessions- und Bewilligungsgebühren nicht bezahlt
+sind, werden neue Gesuche nicht behandelt.29
 3 Die jährliche Aufsichtsabgabe wird für das laufende Jahr bis zum 30. Juni bezo-
 
 gen.30
@@ -341,9 +346,10 @@ Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 
 Eisenbahnen
 
-3 Wird die Konzession bzw. die Bewilligung wegen eines Verstosses gegen ihre Bestimmungen oder gesetzlichen Pflichten widerrufen bzw. entzogen, so werden keine
-Gebühren oder Abgaben zurückerstattet.
+3 Wird die Konzession bzw. die Bewilligung wegen eines Verstosses gegen ihre
 
+Bestimmungen oder gesetzlichen Pflichten widerrufen bzw. entzogen, so werden
+keine Gebühren oder Abgaben zurückerstattet.
 Art. 1332
 
 Gebühren- und Abgabenverfügung
@@ -353,10 +359,6 @@ Gebühren- und Abgabenverfügung
 
 Zahlungsweise sowie die Zahlungsfrist fest.
 Art. 1433
-
-Rechtsmittel
-
-Gegen die Gebühren- und die Abgabenverfügung kann innert 30 Tagen seit Eröffnung Beschwerde erhoben werden. Die Bestimmungen der Bundesverwaltungsrechtspflege sind anwendbar.
 Art. 15
 
 Fälligkeit
@@ -384,16 +386,18 @@ Fälligkeit.
 
 Gebühren- oder Abgabenforderung beim Pflichtigen geltend gemacht wird.
 
-2. Abschnitt: Konzessionen, Bewilligungen und Regalabgaben 36
+2. Abschnitt: Konzessionen, Bewilligungen und Regalabgaben36
 Art. 17
 
 Grundgebühren für Eisenbahn-Infrastrukturkonzession,
 Einheitskonzession, Seilbahnkonzession und
 Personenbeförderungskonzession mit Trolleybusbetrieb
+
 Die Grundgebühr beträgt für:
 
 32
 33
+
 34
 35
 36
@@ -415,7 +419,8 @@ Erneuerung und Änderung der Konzession
 2000
 
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
-Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
+Aufgehoben durch Ziff. II 66 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
@@ -423,6 +428,8 @@ Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 Gebührenverordnung BAV
 
 742.102
+
+Franken
 
 c.
 
@@ -441,6 +448,7 @@ Art. 18
 
 Grundgebühren für Personenbeförderungskonzession und
 -bewilligung
+
 Die Grundgebühr beträgt für:
 
 Franken
@@ -511,7 +519,6 @@ SR 742.122
 7
 
 742.102
-
 Art. 21
 
 Eisenbahnen
@@ -561,23 +568,21 @@ Art. 23
 
 Plangenehmigungsgebühr
 
-1 Die
+1 Die Gebühr für die Plangenehmigung nach Artikel 18 Absatz 1 EBG beträgt 500–
 
-Gebühr für die Plangenehmigung nach Artikel 18 Absatz 1 EBG beträgt
-500–30 000 Franken. Sie bemisst sich nach dem Zeitaufwand, der Art und der
-Dringlichkeit des Verfahrens sowie nach der Anzahl und der Komplexität der Einsprachen.
-
+30 000 Franken. Sie bemisst sich nach dem Zeitaufwand, der Art und der Dringlichkeit des Verfahrens sowie nach der Anzahl und der Komplexität der Einsprachen.
 2
 
-Die Gebühr für die Festlegung der Projektierungszonen und Baulinien beträgt
-700–20 000 Franken.
+Die Gebühr für die Festlegung der Projektierungszonen und Baulinien beträgt 700–
+20 000 Franken.
 
 3 Die Plangenehmigungsgebühr kann mit der Betriebsbewilligungsgebühr eingezo-
 
 gen werden.
 4 In vereinfachten und ordentlichen Plangenehmigungsverfahren wird keine Partei-
 
-entschädigung zugesprochen. Ausgenommen sind ordentliche Verfahren für Gesuche, welche Enteignungen erforderlich machen. Diesfalls richtet sich die Parteientschädigung nach Artikel 115 des Bundesgesetzes vom 20. Juni 193042 über die Enteignung.43
+entschädigung zugesprochen. Ausgenommen sind ordentliche Verfahren für Gesuche, welche Enteignungen erforderlich machen. Diesfalls richtet sich die Parteientschädigung nach Artikel 115 des Bundesgesetzes vom 20. Juni 193042 über die
+Enteignung.43
 
 40
 41
@@ -605,19 +610,19 @@ Art. 25
 Gebühren für Genehmigungen von Fahrzeugen, Anlagen und
 abweichende Betriebsvorschriften45
 
-1 Die
+1 Die Gebühr für die Prüfung und die Genehmigung von Pflichtenheften und Typen-
 
-Gebühr für die Prüfung und die Genehmigung von Pflichtenheften und
-Typenskizzen bei Fahrzeugen bzw. von Anlagenplänen bei Sicherungsanlagen nach
-Artikel 18w Absatz 2 EBG wird nach Zeitaufwand berechnet, beträgt jedoch mindestens 400 Franken.46
-
+skizzen bei Fahrzeugen bzw. von Anlagenplänen bei Sicherungsanlagen nach Artikel 18w Absatz 2 EBG wird nach Zeitaufwand berechnet, beträgt jedoch mindestens
+400 Franken.46
 2 ...47
 3 Die Gebühr für die Typenzulassung nach Artikel 7 der Eisenbahnverordnung vom
 
 23. November 198348 bemisst sich nach dem Zeitaufwand.
-4 Die Gebühr für die Genehmigung einer von den übergeordneten Vorschriften ab-
+4 Die
 
-weichenden Betriebsvorschrift wird nach Zeitaufwand erhoben.49
+Gebühr für die Genehmigung einer von den übergeordneten Vorschriften
+abweichenden Betriebsvorschrift wird nach Zeitaufwand erhoben.49
+
 Art. 2650
 
 Jährliche Aufsichtsabgabe
@@ -637,12 +642,11 @@ pro zusätzlichen Kilometer
 
 0
 
-270 Franken
-
 11 bis 20
 
 2 700
 
+270 Franken
 ab
 
 10 km: 180 Franken
@@ -662,14 +666,13 @@ ab
 ab
 
 40 km: 80 Franken
+80 km: 53 Franken
 
 81 bis 160
 
 10 100
 
 ab
-
-80 km: 53 Franken
 
 161 bis 1600
 
@@ -684,8 +687,8 @@ ab 160 km: 35 Franken
 ab 1600 km: 23 Franken
 
 3 Die Mindestabgabe beträgt 1800 Franken und kann bis auf 600 Franken ermässigt
-werden, wenn sie im Vergleich zum Aufsichtsaufwand unverhältnismässig wäre.
 
+werden, wenn sie im Vergleich zum Aufsichtsaufwand unverhältnismässig wäre.
 44
 45
 46
@@ -709,6 +712,7 @@ Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 Eisenbahnen
 
 4 Betriebsgemeinschaften, die im operativen Bereich weitgehend zusammenarbeiten,
+
 bezahlen für die Bahn mit dem längsten Netz die volle Aufsichtsabgabe und für jede
 weitere Bahn den halben Betrag. Gruppen von Unternehmungen mit einer Direktionsgemeinschaft bezahlen für die Bahn mit dem längsten Netz die volle Aufsichtsabgabe und für jede weitere Bahn 80 Prozent des Betrages.
 
@@ -720,6 +724,8 @@ Franken
 a.
 
 Leichter Motorwagen, Kleinbus
+
+100
 
 b.
 
@@ -746,8 +752,6 @@ Sachentransportanhänger
 70
 
 Art. 27a51
-
-100
 
 Gebühren für die Zulassung als Strassentransportunternehmung
 
@@ -791,7 +795,6 @@ Art. 2952
 Betriebsbewilligungsgebühr
 
 Die Gebühr wird nach Zeitaufwand berechnet.
-
 51
 52
 
@@ -831,7 +834,9 @@ Personentransportanhänger
 
 140
 
-2 Die Gebühr für die Kontrolle der elektrischen Einrichtungen eines Fahrzeuges beträgt je:
+2 Die Gebühr für die Kontrolle der elektrischen Einrichtungen eines Fahrzeuges
+
+beträgt je:
 Franken
 
 a.
@@ -863,17 +868,19 @@ Plangenehmigungsgebühr für die Schifffahrt
 2 Die Gebühr für die Plangenehmigung und das Ausstellen von Betriebsbewilligun-
 
 gen bei Neubauten und Abnahmen von Schiffen wird wie folgt berechnet:
+
 Franken
 
 a.
 
 Grundgebühr bei Neubauten von Schiffen
 
+5000
+
 b.
 
 Zuschlag pro zugelassenen Passagier
 
-5000
 15
 
 c.
@@ -897,36 +904,36 @@ Ausstellung der Betriebsbewilligung
 3 Die Gebühr für die Plangenehmigung und die Abnahme von Umbauten sowie für
 
 Revisionen wird nach Zeitaufwand berechnet.
-4 Die Gebühr für den Widerruf einer Betriebsbewilligung wird nach Zeitaufwand be-
+4 Die Gebühr für den Widerruf einer Betriebsbewilligung wird nach Zeitaufwand
 
-rechnet.
-Art. 3255
+berechnet.
 
-Betriebsbewilligungsgebühr
-
-Die Gebühr für die Betriebsbewilligung von Werften und Landungsanlagen wird
-nach Zeitaufwand berechnet.
 53
 54
-55
 
 Aufgehoben durch Ziff. I der V vom 16. März 2001 (AS 2001 1081).
-Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 
 11
 
 742.102
-
-Art. 3356
+Art. 3255
 
 Eisenbahnen
 
+Betriebsbewilligungsgebühr
+
+Die Gebühr für die Betriebsbewilligung von Werften und Landungsanlagen wird
+nach Zeitaufwand berechnet.
+Art. 3356
+
 Jährliche Aufsichtsabgabe
 
-1 Die jährliche Aufsichtsabgabe setzt sich zusammen aus der Grundabgabe und ei-
+1 Die
 
-nem Zuschlag. Sie beträgt mindestens 500 Franken.
+jährliche Aufsichtsabgabe setzt sich zusammen aus der Grundabgabe und
+einem Zuschlag. Sie beträgt mindestens 500 Franken.
+
 2 Die Grundabgabe beträgt pro Schiff 400 Franken, pro Autofähre 600 Franken; der
 
 Zuschlag beträgt pro zugelassenen Fahrgast 1 Franken.
@@ -945,42 +952,40 @@ bühr nach Zeitaufwand berechnet.
 
 boote, unvollständiger Boote oder Bauteile wird nach Zeitaufwand berechnet.57
 
-7. Abschnitt:
-Luftseilbahnen, Standseilbahnen, Aufzüge und Schlittenseilbahnen
+7. Abschnitt:58 Seilbahnen
 Art. 35
-1 Die Plangenehmigungsgebühr beträgt 500–30 000 Franken.
-2 Die Betriebsbewilligungsgebühr wird nach Zeitaufwand berechnet.58
-3 Die jährliche Aufsichtsabgabe wird pro Sektion berechnet. Sie beträgt für die erste
-Sektion einer Gesellschaft 700 Franken. Für jede weitere Sektion wird die Aufsichtsabgabe um 50 Franken reduziert bis zum Mindestbetrag von je 350 Franken
-für die achte und jede weitere Sektion.59
-4 Als Sektion im Sinne von Absatz 3 gilt der kleinste Teil einer Seilbahn, welcher
-eigenständig betrieben werden kann.
+Das BAV erhebt im Bereich der Seilbahnen Gebühren nach Zeitaufwand für:
+a.
+
+Verfügungen;
+
+b.
+
+Dienstleistungen.
 
 8. Abschnitt: Übrige Verkehrsmittel
 Art. 36
 1 Gebühren werden auch erhoben für Dienstleistungen in Bezug auf Verkehrsmittel,
 
 welche einer Konzession oder einer Bewilligung des Bundes bedürfen, im Geltungsbereich der vorliegenden Verordnung aber nicht ausdrücklich erwähnt sind. Dies
-betrifft insbesondere Gyrobusse, Raupenfahrzeuge oder Transportanlagen mit Seil-
-
+betrifft insbesondere Gyrobusse, Raupenfahrzeuge oder Transportanlagen mit Seilantrieb oder Seilfahrbahn, die den Standseilbahnen, Luftseilbahnen, Aufzügen oder
+Schlittenseilbahnen ähnlich sind.
+55
 56
 57
 58
-59
 
 12
 
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
+Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 Eingefügt durch Ziff. I der V vom 16. März 2001 (AS 2001 1081).
-Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
-Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
+Fassung gemäss Art. 71 Ziff. 1 der Seilbahnverordnung vom 21. Dez. 2006 (SR 743.011).
 
 Gebührenverordnung BAV
 
 742.102
 
-antrieb oder Seilfahrbahn, die den Standseilbahnen, Luftseilbahnen, Aufzügen oder
-Schlittenseilbahnen ähnlich sind.
 2 Für die Gebühren gelten je nach der Konzessions- oder der Bewilligungsart die
 
 entsprechenden Bestimmungen dieser Verordnung sinngemäss.
@@ -998,16 +1003,17 @@ sonen- und Güterbeförderung auf der Strasse werden Gebühren für die Ausstell
 die Änderung und die Kontrolle der Transportbewilligungen oder anderer Transportrechte erhoben.
 2 Die Gebühren bemessen sich nach der Geltungsdauer und der territorialen Gültig-
 
-keit der Transportbewilligung oder der anderen Transportrechte sowie nach der Anzahl der Fahrten, die mit dieser Bewilligung oder mit diesem Transportrecht ausgeführt werden können. Die Gebühr für eine Transportbewilligung oder ein anderes
+keit der Transportbewilligung oder der anderen Transportrechte sowie nach der
+Anzahl der Fahrten, die mit dieser Bewilligung oder mit diesem Transportrecht ausgeführt werden können. Die Gebühr für eine Transportbewilligung oder ein anderes
 Transportrecht für eine Hin- und Rückfahrt beträgt höchstens 70 Franken, diejenige
-für eine unbeschränkte Anzahl Fahrten während des Kalenderjahres höchstens 1000
-Franken.
+für eine unbeschränkte Anzahl Fahrten während des Kalenderjahres höchstens
+1000 Franken.
 Art. 38
 
 Fahrtenhefte
 
-Die Gebühr pro Fahrtenheft für grenzüberschreitende Pendelfahrten wird auf 60
-Franken festgesetzt
+Die Gebühr pro Fahrtenheft für grenzüberschreitende Pendelfahrten wird auf
+60 Franken festgesetzt
 Art. 39
 
 Massnahmen beim Überlaufsystem
@@ -1036,7 +1042,6 @@ bei zulässigen Einwirkungen wird die Gebühr dem Gesuchsteller auferlegt.
 13
 
 742.102
-
 Art. 41
 
 Eisenbahnen
@@ -1048,18 +1053,18 @@ Zustimmungen
 Franken.
 2 Die Gebühr für die Zustimmung nach Artikel 6 Absatz 2 der Verordnung vom
 
-26. Juni 199160 über das Plangenehmigungsverfahren für Starkstromanlagen beträgt
+26. Juni 199159 über das Plangenehmigungsverfahren für Starkstromanlagen beträgt
 100–2000 Franken.
-Art. 4261
+Art. 4260
 
 Rechnungsprüfung
 
 Für die Prüfung und die Genehmigung von Rechnungen und Bilanzen nach Artikel 70 EBG werden Gebühren nach Zeitaufwand erhoben.
-Art. 4362
+Art. 4361
 
 Streitigkeiten nach Artikel 40 EBG
 
-In Streitigkeiten nach Artikel 40 EBG richten sich die Kosten und die Entschädigungspflicht nach der Verordnung vom 10. September 196963 über Kosten und
+In Streitigkeiten nach Artikel 40 EBG richten sich die Kosten und die Entschädigungspflicht nach der Verordnung vom 10. September 196962 über Kosten und
 Entschädigungen im Verwaltungsverfahren.
 Art. 44
 
@@ -1072,16 +1077,19 @@ Anschlussgleisen beträgt für den Anschliesser 300–5000 Franken.
 
 Gebühr für die Erteilung der Betriebsbewilligung und Genehmigung von
 Dienstvorschriften beträgt 300–5000 Franken.
-Art. 4564
+Art. 4563
 Art. 46
 
 Verpfändung und Zwangsliquidation bei konzessionierten
 Eisenbahn-, Trolleybus- und Schifffahrtsunternehmungen
 
-1 Für die Bewilligung zur Bestellung und Eintragung eines Pfandrechtes in das
+1 Für
+
+die Bewilligung zur Bestellung und Eintragung eines Pfandrechtes in das
 Pfandbuch wird eine Gebühr von 200–5000 Franken erhoben. Wird eine bereits
 verpfändete Strecke erweitert, so wird die Gebühr anteilsmässig nach dem Verhältnis des neuen Streckenabschnitts zu der erweiterten Gesamtlänge der verpfändeten
 Strecke festgesetzt.
+
 2 Für die Abstempelung von Titeln wird eine Gebühr von 200–1500 Franken erho-
 
 ben.
@@ -1089,11 +1097,11 @@ ben.
 
 ken erhoben, namentlich bei Änderung der Rangverhältnisse, der Gläubiger, der
 
+59
 60
 61
 62
 63
-64
 
 14
 
@@ -1112,12 +1120,14 @@ Natur der Forderung sowie bei Umwandlung von Titeln und Löschung des Pfandrecht
 4 Für Auszüge aus dem Pfandbuch, Beglaubigungen und ähnliche Dienstleistungen
 
 wird eine Gebühr von 100–300 Franken erhoben.
-Art. 4765
+Art. 4764
 
 Audits, Gutachten, Abklärungen und umfangreiche Beratungen
 
-Für schriftliche Beanstandungen bei Audits und für Gutachten, Abklärungen, Untersuchungen und umfangreiche Beratungen werden Gebühren nach Zeitaufwand erhoben. Dabei werden der Umfang und die Bedeutung der Dienstleistung, die erforderliche Sachkunde sowie das Interesse, der Nutzen, die Höhe der bereits geleisteten
-jährlichen Aufsichtsabgabe und die finanziellen Verhältnisse des Gebührenpflichtigen berücksichtigt.
+Für schriftliche Beanstandungen bei Audits und für Gutachten, Abklärungen, Untersuchungen und umfangreiche Beratungen werden Gebühren nach Zeitaufwand
+erhoben. Dabei werden der Umfang und die Bedeutung der Dienstleistung, die
+erforderliche Sachkunde sowie das Interesse, der Nutzen, die Höhe der bereits
+geleisteten jährlichen Aufsichtsabgabe und die finanziellen Verhältnisse des Gebührenpflichtigen berücksichtigt.
 Art. 48
 
 Fristansetzung bei Nichtbeachtung von Vorschriften
@@ -1151,7 +1161,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-65
+64
 
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 1081).
 
@@ -1164,36 +1174,30 @@ Eisenbahnen
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts:
-1. Die Gebührenverordnung BAV vom 1. Juli 198766 wird aufgehoben.
-2. Die Verordnung vom 26. Juni 199167 über das Plangenehmigungsverfahren für
-Starkstromanlagen wird wie folgt geändert:
+1. Die Gebührenverordnung BAV vom 1. Juli 198765 wird aufgehoben.
+2. Die Verordnung vom 26. Juni 199166 über das Plangenehmigungsverfahren für Starkstromanlagen wird wie folgt geändert:
 Art. 32 Bst. a
 ...
-3. Verordnung vom 11. Januar 191868 betreffend Einrichtung und Führung des
-Pfandbuches über die Verpfändung von Eisenbahn- und Schifffahrtsunternehmungen wird wie folgt geändert:
+
+3. Verordnung vom 11. Januar 191867 betreffend Einrichtung und
+Führung des Pfandbuches über die Verpfändung von Eisenbahn- und
+Schifffahrtsunternehmungen wird wie folgt geändert:
 Art. 18
 ...
-4. Die Luftseilbahnverordnung vom 8. November 197869 wird wie folgt geändert:
+
+4. Die Luftseilbahnverordnung vom 8. November 197868 wird wie folgt
+geändert:
 Art. 14
 ...
-5. Seilbahnverordnung vom 10. März 198670 wird wie folgt geändert:
+
+5. Seilbahnverordnung vom 10. März 198669 wird wie folgt geändert:
 Art. 5 Abs. 4
 ...
-6. Die Trolleybus-Verordnung vom 6. Juli 195171 wird wie folgt geändert:
-Dbis
-...
-Art. 25a
-...
-7. Verordnung vom 13. Dezember 199372 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern wird wie folgt geändert:
-14.2
-...
+65
 66
 67
 68
 69
-70
-71
-72
 
 16
 
@@ -1202,7 +1206,37 @@ Art. 55 Abs. 3]
 [AS 1991 1476, 1992 2499 Art. 15 Ziff. 2, 1997 1016 Anhang Ziff. 4, 1998 54, Anhang
 Ziff. 3, 1999 Ziff. II 19 754 Anhang Ziff. 2]
 SR 742.211.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 743.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 743.12. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1978 1806, 1987 1052 Art. 52 Bst. e, 1989 342, 1996 146 Ziff I 7, 1997 2779 Ziff. II
+50, 1999 704 Ziff. II 25. AS 2007 39 Art. 70 Bst. b]
+[AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1994 1233 Art. 145, 1997 1008 Anhang Ziff. 6,
+2000 2103 Anhang Ziff. II 3 2538, 2005 4957. AS 2007 39 Art. 70 Bst. a]
+
+Gebührenverordnung BAV
+
+742.102
+
+6. Die Trolleybus-Verordnung vom 6. Juli 195170 wird wie folgt
+geändert:
+Dbis
+...
+Art. 25a
+...
+
+7. Verordnung vom 13. Dezember 199371 über die Abgasemissionen von
+Schiffsmotoren auf schweizerischen Gewässern wird wie folgt geändert:
+14.2
+...
+
+70
+71
+
 SR 744.211. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 747.201.3. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+
+17
+
+742.102
+
+18
+
+Eisenbahnen
