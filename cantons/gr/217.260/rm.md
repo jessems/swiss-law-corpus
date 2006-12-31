@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.260"
 title: "Verordnung über die Gebühren für den Bezug von Auszügen und Auswertungen der Amtlichen Vermessung"
 lang: "rm"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/48862/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48866/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9220"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ ils uffizis dal register funsil;
 
 c)
 
-l'uffizi d'agricultura, meglieraziun da structura e mesiraziun per l'utilisaziun entaifer il chantun.
+3 l'uffizi d'agricultura e da geoinfurmaziun per l'utilisaziun entaifer il chantun.
 
 2 Pajar mo las taxas d'elavuraziun dal post da consegna ston – uschenavant ch'ellas e ch'els fan diever dals extracts e
 
@@ -155,15 +155,11 @@ a)
 custs d'investiziun:
 zonas da scala
 
-utilisadras ed
-utilisaders
-permanents
-(clientella gronda)
-
-ulteriuras utilisadras ed
-ulteriurs utilisaders
-permanents sco er utilisadras
-ed utilisaders occasiunals
+utilisadras ed utilisaders
+ulteriuras utilisadras ed ulteriurs
+permanents (clientella gronda) utilisaders permanents sco er
+utilisadras ed utilisaders
+occasiunals
 
 1:250 fin 1:500
 
@@ -227,8 +223,7 @@ register
 custs da gestiun
 zonas da scala
 
-utilisadras ed
-utilisaders
+utilisadras ed utilisaders
 permanents
 
 utilisadras ed utilisaders
@@ -268,7 +263,6 @@ Art.
 2. per datas en il format da retagl
 
 Per retrair extracts en il format da retagl ston vegnir pajadas las suandantas taxas d'utilisaziun:
-
 zonas da scala
 
 per mintga zona retratga
@@ -327,12 +321,16 @@ Post da consegna
 1 Per consegnar extracts e valitaziuns da la mesiraziun uffiziala è cumpetent la geometra-revisura u il geometer-revisur
 
 ubain il post che maina il center da geodatas.
-2 Grondas retratgas da datas en il rom d'in contract d'utilisaziun permanenta succedan per regla tar l'uffizi d'agricultura,
+2
 
-meglieraziun da structura e mesiraziun u tar il center da geodatas.
-3 L'uffizi d'agricultura, meglieraziun da structura e mesiraziun è autorisà da furnir datas a terzas persunas per projects
+4 Grondas retratgas da datas en il rom d'in contract d'utilisaziun permanenta succedan per regla tar l'uffizi d'agricultura
 
-che vegnan realisads sin basa dal dretg chantunal u dal dretg federal.
+e da geoinfurmaziun u tar il center da geodatas.
+3
+
+5 L'uffizi d'agricultura e da geoinfurmaziun è autorisà da furnir datas a terzas persunas per projects che vegnan
+
+realisads sin basa dal dretg chantunal u dal dretg federal.
 Art.
 
 13
@@ -340,21 +338,23 @@ Art.
 Incassament e repartiziun da las taxas
 
 1 Il post da consegna incassescha las taxas.
-2 Las taxas d'elavuraziun tutgan al post da consegna. Sche l'uffizi d'agricultura, meglieraziun da structura e mesiraziun è
+2
 
-il post da consegna, vegn la geometra-revisura u il geometer-revisur indemnisà per ses custs e per la furniziun da las
-datas tenor l'artitgel 11 alinea 2.
+6 Las taxas d'elavuraziun tutgan al post da consegna. Sche l'uffizi d'agricultura e da geoinfurmaziun è il post da
+
+consegna, vegn la geometra-revisura u il geometer-revisur indemnisà per ses custs e per la furniziun da las datas tenor
+l'artitgel 11 alinea 2.
 3 Mintga onn assegna il post da consegna las taxas retratgas per ils custs d'investiziun e da gestiun a la vischnanca. Il
 
 rendaquint sto vegnir suttamess a las vischnancas ed al chantun.
 4
 
-3 Sch'il center da geodatas è il post da consegna, al pon vegnir concedidas las taxas che vegnan incassadas da las
+7 Sch'il center da geodatas è il post da consegna, al pon vegnir concedidas las taxas che vegnan incassadas da las
 
 utilisadras e dals utilisaders permanents en il rom dal contract d'utilisaziun permanenta per ils custs da gestiun.
 5 Las taxas d'utilisaziun per extracts e per valitaziuns or dal plan chantunal da survista sco er quellas tenor l'ordinaziun
 
-federala davart la reproducziun da datas da la mesiraziun uffiziala (ORDMU) 4 tutgan al chantun.
+federala davart la reproducziun da datas da la mesiraziun uffiziala (ORDMU) 8 tutgan al chantun.
 Art.
 
 14
@@ -367,6 +367,7 @@ communicaziun da la disposiziun da pajament.
 2 Las modalitads da pajament per utilisadras e per utilisaders permanents sco er per la clientella gronda vegnan
 
 regladas en il contract.
+
 IV.
 
 Disposiziuns penalas, transitoricas e finalas
@@ -396,7 +397,7 @@ Art.
 
 17
 
-Disposiziun transitoria
+Disposiziun transitorica
 
 Contracts generals existents cun utilisadras e cun utilisaders permanents na vegnan betg abolids. Els pon dentant vegnir
 adattads a questa ordinaziun. In rembursament da taxas gia pajadas è exclusa, sch'i n'è betg vegnida fixada en il
@@ -424,9 +425,25 @@ CS 510.622
 
 3
 
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4282; entrà en vigur il 1. da schaner 2007
+
+4
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4282; entrà en vigur il 1. da schaner 2007
+
+5
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4282; entrà en vigur il 1. da schaner 2007
+
+6
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4282; entrà en vigur il 1. da schaner 2007
+
+7
+
 quest alinea entra en vigur pir suenter ch'il center da geodatas è vegnì fundà cun la participaziun dal chantun; cf. art.
 18 al. 2
 
-4
+8
 
 CS 510.622
