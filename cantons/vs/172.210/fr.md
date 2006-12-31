@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.210"
 title: "Ausführungsreglement zum Gesetz über das Dienstverhältnis der Beamten"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/97703/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19178"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ format: "pdf"
 Règlement d'exécution
 de la loi sur le statut des fonctionnaires
 du 11 juillet 1984
-
+______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu la loi du 11 mai 1983 fixant le statut des fonctionnaires et employés de
 l'Etat du Valais;
 sur la proposition du Département des finances;
 arrête:
-
 Art. 13
 Abrogé
 Art. 21
@@ -47,13 +46,13 @@ Formation et perfectionnement professionnels à l'intérieur de
 l'administration
 1
 La formation et le perfectionnement professionnels doivent être liés à la pratique et être utiles au fonctionnaire dans son travail.
-
-172.210
--22
-
+2
 Sur la proposition d'un groupe de travail interdépartemental, le Conseil d'Etat
 adopte chaque année un programme de formation et de perfectionnement professionnels pour les fonctionnaires de l'administration cantonale.
-3
+
+172.210
+-23
+
 Le chef de département peut, sur proposition du chef de service, déclarer
 obligatoire, recommandée ou facultative, la participation à des cours internes
 de l’administration d’une durée totale de trois jours par année.
@@ -88,7 +87,7 @@ perfectionnement professionnels spécifique du personnel.
 4
 Demeure réservée l’application des conditions spécifiques concernant la
 redevance temps.
-Art. 72
+Art. 72,4
 Cessation des rapports de service pour raison d'âge
 1
 Les rapports de service cessent d’eux-mêmes à la fin du mois durant lequel
@@ -98,20 +97,18 @@ L’âge limite est fixé de la manière suivante:
 a) Pour les assurés appartenant à la catégorie 1 de la Caisse de prévoyance du
 personnel de l’Etat du Valais:
 – 65 ans pour les hommes;
-– 63 ans pour les femmes nées entre 1939 et 1941;
-– 64 ans pour les femmes nées en 1942, ou ultérieurement.
+– 64 ans pour les femmes.
 b) Pour les assurés appartenant à la catégorie 2 de la Caisse de prévoyance du
 personnel de l’Etat du Valais:
 – 63 ans pour les hommes et pour les femmes.
+c) abrogé
+3
+Pour des cas particuliers, le Conseil d'Etat peut, avec l'accord du fonctionnaire, conclure, au-delà de l'âge limite, un nouvel engagement de trois mois au
+maximum. Dans ce cas, le traitement sera réduit du montant des rentes versées
+par la Caisse de prévoyance, hormis la rente pont AVS.
 
 172.210
--3c) Pour les assurés appartenant à la catégorie 3 de la Caisse de prévoyance du
-personnel de l’Etat du Valais:
-– 60 ans pour les hommes et pour les femmes.
-3
-Pour des cas particuliers, le Conseil d’Etat peut, avec l’accord du fonctionnaire, prolonger les rapports de service de trois mois au maximum, sans que
-cette prolongation puisse s’étendre au-delà de la fin de l’année civile en cours.
-Art. 8
+-3Art. 8
 
 Renouvellement des rapports de service pour la période administrative suivante
 Le renouvellement des rapports de service du fonctionnaire pour la période
@@ -138,6 +135,8 @@ titre; n.t.: art. 7
 3
 modification du 29 juin 2005: a.: art. 1; n.t.: art.
 5, 6
+4
+modification du 28 février 2007: n.t.: art. 7
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -153,5 +152,7 @@ RO/VS 2000, 225
 1.1.2001
 
 BO No 30/2005
+BO No 13/2007
 
 1.8.2005
+1.1.2007
