@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "585"
 title: "Gesetz über das Archivwesen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/52223/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/52224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9839"
 format: "pdf"
 ---
@@ -70,7 +70,6 @@ a.
 der Sicherung der Rechtsstaatlichkeit dienen,
 
 b. die Rechte des Einzelnen sichern,
-
 c. eine umfassende Darstellung der Geschichte des Kantons sowie eine Beschreibung der Aufgaben und
 Arbeitsweisen der öffentlichen Organe ermöglichen.
 
@@ -125,9 +124,10 @@ Das Staatsarchiv kann zur Erfüllung seiner Aufgaben Weisungen erteilen.
 
 III. Sicherung der Unterlagen
 §5
-1
 
 Verwaltung von Unterlagen
+
+1
 
 Die öffentlichen Organe bewahren ihre Unterlagen bis zur Ablieferung an das Staatsarchiv auf.
 
@@ -190,19 +190,16 @@ weiterhin öffentlich zugänglich.
 2
 
 § 11
+1
 
 Verlängerte Schutzfristen und weitere Beschränkungen der Einsichtnahme
 
-1
-
 Besonders schützenswerte Personendaten unterliegen einer Schutzfrist von 50 Jahren.
 
-2
-
 Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet vorzeitig, wenn seit dem Tod
-
 der betroffenen Person 10 Jahre vergangen sind. Der entsprechende Todesnachweis ist dem Staatsarchiv von
 derjenigen Person vorzulegen, die Einsicht in das Archivgut nehmen will.
+2
 
 Das Staatsarchiv kann bei überwiegenden schutzwürdigen öffentlichen oder privaten Interessen die
 Einsichtnahme für bestimmte Kategorien oder im Einzelfall nach Ablauf der Schutzfrist für höchstens
@@ -265,9 +262,10 @@ Archivguts.
 Andere Benutzungsregeln können bei der Ablieferung der Unterlagen vertraglich vereinbart werden.
 
 § 17
-1
 
 Gebühren
+
+1
 
 Die Benutzung des Staatsarchivs ist unentgeltlich.
 
@@ -292,7 +290,7 @@ Wer vorsätzlich
 a. Informationen aus dem Archivgut, das einer Schutzfrist unterliegt oder auf andere Weise ausdrücklich
 der Öffentlichkeit entzogen ist, bekannt gibt,
 b. Archivgut beiseite schafft oder vernichtet,
-wird mit Haft oder Busse bestraft.
+wird mit Busse 3a bestraft.
 
 2
 
@@ -323,10 +321,10 @@ Unterlagen zur Archivierung.
 Das Gesetz über die Zivilprozessordnung vom 27. Juni 1994 5 wird wie folgt geändert:
 § 65 Absatz 4
 wird aufgehoben.
+
 § 22
 
 Inkrafttreten
-6
 
 Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum 6 .
 
@@ -335,3 +333,50 @@ Luzern, 16. Juni 2003
 Im Namen des Grossen Rates
 Der Präsident: Räto Camenisch
 Der Staatsschreiber: Viktor Baumeler
+
+* K 2003 1636 und G 2003 275
+1 GR 2003 516
+2 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3 SRL Nr. 40
+3a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277),
+wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+4 SR 311.0
+5 SRL Nr. 260a
+6 Die Referendumsfrist lief am 20. August 2003 unbenützt ab (K 2003 2109).
+
+Tabelle der Änderungen des Gesetzes über das Archivwesen (Archivgesetz) vom 16. Juni 2003 (G
+2003 275)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+1.
+
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 2006 2147
+
+G 2006 277
+
+§§ 13, 31
+
+geändert
+
+1
