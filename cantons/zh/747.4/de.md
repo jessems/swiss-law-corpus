@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.4"
 title: "Verordnung über das Stationieren von Schiffen"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/747.4-054.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/747.4-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22026"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -108,7 +108,7 @@ Die Gemeinden verwalten die ihnen konzessionierten Stationierungsanlagen und tei
 
 <sup>4</sup> Die Zuteilung neuer oder freigewordener Liegeplätze erfolgt in der Reihenfolge der Warteliste.
 
-<sup>5</sup> Stirbt der Benützer eines Bootsplatzes, kann der Platz auf Gesuch hin auf den Ehepartner oder auf die Kinder übertragen werden.
+<sup>5</sup> Stirbt der Benützer eines Bootsplatzes, kann der Platz auf Gesuch hin auf den Ehepartner, den eingetragenen Partner oder die Kinder übertragen werden.[^4]
 
 ###### § 17 Verzeichnis
 
@@ -124,9 +124,10 @@ Der Baudirektion obliegt die Aufsicht über das Stationierungswesen.
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 1993 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über das Stationieren von Schiffen vom 23. April 1980 aufgehoben.
 
-<sup>2</sup> § 12 ist bis zum 31. Dezember 1993 von der Inkraftsetzung ausgenommen. Während dieser Übergangszeit bleibt § 14 der Verordnung über das Stationieren von Schiffen vom 23. April 1980[^4] in Kraft.
+<sup>2</sup> § 12 ist bis zum 31. Dezember 1993 von der Inkraftsetzung ausgenommen. Während dieser Übergangszeit bleibt § 14 der Verordnung über das Stationieren von Schiffen vom 23. April 1980[^5] in Kraft.
 
 [^1]: OS 52, 265.
 [^2]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 321; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
 [^3]: LS 724.21.
-[^4]: Vgl. GS V, 662.
+[^4]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 491; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^5]: Vgl. GS V, 662.
