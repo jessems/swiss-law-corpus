@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "903"
 title: "Kantonale Landwirtschaftsverordnung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/57477/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10881"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ beschliesst:
 
 I. Zuständigkeit 2
 §13
-Das Bau-, Umwelt- und Wirtschaftsdepartement 3 a ist das zuständige Departement nach dem Kantonalen
+Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen
 Landwirtschaftsgesetz vom 12. September 1995 4 .
 1
 
@@ -97,38 +97,33 @@ Beratungszentren Hohenrain und Schüpfheim in elektronischer Form bekannt geben.
 
 Der Datenaustausch richtet sich im Übrigen nach den massgebenden Vorschriften des Datenschutzes.
 
-III. Landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung 1 0
-
-Zwischentitel 1 1
+III. Landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung 10
+Zwischentitel 11
 § 5 12
 
 Ziele und Aufgaben
 
 Ziele und Aufgaben der landwirtschaftlichen und der bäuerlich-hauswirtschaftlichen Beratung richten sich
 nach der Verordnung über die landwirtschaftliche und die bäuerlich-hauswirtschaftliche Beratung vom 26.
-November 2003 1 3.
-
-§ 6 13a
+November 2003 13 .
+§ 6 14
 
 Zuständigkeit und Koordination
 
-1 Soweit der Vollzug nicht durch Gesetz oder Verordnung des Bundes oder des Kantons andern Organen
-
+Soweit der Vollzug nicht durch Gesetz oder Verordnung des Bundes oder des Kantons andern Organen
 übertragen ist, sind für die landwirtschaftliche und die bäuerlich-hauswirtschaftliche Beratung die
 landwirtschaftlichen Bildungs- und Beratungszentren zuständig.
+1
 
-2 Die landwirtschaftlichen Bildungs- und Beratungszentren stimmen die Beratungstätigkeit mit der
-
+Die landwirtschaftlichen Bildungs- und Beratungszentren stimmen die Beratungstätigkeit mit der
 Dienststelle Landwirtschaft und Wald sowie der Landwirtschaftlichen Kreditkasse des Kantons Luzern ab.
-§§ 6a-11 14
+2
 
-Zwischentitel 15
-
-§§ 12-16 16
-
-Zwischentitel 17
-§§ 17-20 18
-
+§§ 6a–11 15
+Zwischentitel 16
+§§ 12–16 17
+Zwischentitel 18
+§§ 17–20 19
 § 21
 
 Nebenerwerbskurse
@@ -142,31 +137,22 @@ Den Absolventinnen und Absolventen der Kurse gibt das landwirtschaftliche Bildun
 Beratungszentrum eine Kursbestätigung ab.
 2
 
-§ 22 19
+§ 22 34
+
+Zusätzliche Weiterbildungsveranstaltungen und Zusatzausbildungen
+
 Die Bildungs- und Beratungszentren führen, soweit erforderlich, in Zusammenarbeit mit weiteren
 interessierten Kreisen zusätzliche Weiterbildungsveranstaltungen und Zusatzausbildungen durch, wie
 insbesondere Kurse, Arbeitstagungen, Vorführungen, Vorträge, Wettbewerbe und Ausstellungen.
-
-Zwischentitel 20
-
-§ 23 20
-
-Zwischentitel 21
-
-§§ 24-26 22
-
-Zwischentitel 23
-
-§ 27 24
-§ 28 25
-
-§ 29
-
-Milchwirtschaftlicher Beratungsdienst
-
-Der milchwirtschaftliche Beratungsdienst wird dem milchwirtschaftlichen Inspektions- und Beratungsdienst
-der Zentralschweiz übertragen.
-§ 30 26
+Zwischentitel 35
+§ 23 35
+Zwischentitel 35a
+§§ 24–26 36
+Zwischentitel 37
+§ 27 38
+§ 28 39
+§ 29 39a
+§ 30 40
 
 IV. Strukturverbesserungen
 
@@ -185,11 +171,11 @@ festgehalten.
 
 § 32
 
-Bau-, Umwelt- und Wirtschaftsdepartement
+Bau-, Umwelt- und Wirtschaftsdepartement 40a
 
-Das Bau-, Umwelt- und Wirtschaftsdepartement ist zuständig für alle Vollzugsmassnahmen im Bereich der
-Strukturverbesserungen, welche nicht durch Gesetz oder Verordnung des Bundes oder des Kantons anderen
-Organen übertragen sind. Es ist insbesondere zuständig für den Erlass von Weisungen.
+Das Bau-, Umwelt- und Wirtschaftsdepartement 40a ist zuständig für alle Vollzugsmassnahmen im Bereich
+der Strukturverbesserungen, welche nicht durch Gesetz oder Verordnung des Bundes oder des Kantons
+anderen Organen übertragen sind. Es ist insbesondere zuständig für den Erlass von Weisungen.
 § 33
 
 Dienststelle Landwirtschaft und Wald
@@ -291,6 +277,7 @@ Die Unterstützung von Strukturverbesserungen durch den Kanton richtet sich nach
 Zielen der Agrarpolitik sowie nach der Dringlichkeit, den verfügbaren Mitteln, dem Zeitpunkt der
 Gesuchstellung und der Koordinationsmöglichkeit mit anderen Massnahmen und Werken. Der Regierungsrat
 erlässt Richtlinien. Der Gemeinderat ist anzuhören.
+
 § 41
 
 Interkommunale Massnahmen und Werke
@@ -479,7 +466,10 @@ a. an Güterzusammenlegungen und Gesamtmeliorationen im Talgebiet 35 Prozent, im
 Werke mit besonderen Leistungen im öffentlichen Interesse 40 Prozent,
 b. an Entwässerungen von Kulturland, Bachverbauungen und Rekultivierungen im Talgebiet 20 Prozent
 und im Berggebiet 30 Prozent,
-c. an Massnahmen zur Verhinderung und Behebung von Verwüstungen oder von Gefährdungen des
+c.
+
+an Massnahmen zur Verhinderung und Behebung von Verwüstungen oder von Gefährdungen des
+
 Kulturlandes und landwirtschaftlicher Bauten und Anlagen durch Naturereignisse sowie an Massnahmen zur
 Verhinderung von Erosion im Talgebiet 20 Prozent, im Berggebiet 30 Prozent.
 
@@ -559,13 +549,12 @@ Wald zuständig.
 2
 
 § 57
-1
 
 Gemeindebeiträge
 
 Wenn die Voraussetzungen für die Rückforderung von Bundes- und Kantonsbeiträgen erfüllt sind, kann die
-
 Einwohnergemeinde auch die Gemeindebeiträge zurückfordern.
+1
 
 Die Dienststelle Landwirtschaft und Wald setzt den betroffenen Gemeinderat von der Rückforderung von
 Bundes- und Kantonsbeiträgen in Kenntnis.
@@ -677,9 +666,9 @@ Grundeigentümer Einsprache und gegen den Einspracheentscheid Verwaltungsgericht
 
 Bei Handänderungen vor Abschluss der Massnahmen und Werke haben die Vertragsparteien im Vertrag
 eine Regelung über bereits geleistete Beitragsraten zu treffen. Fehlt eine solche Regelung, werden die
+Beitragsraten der neuen Eigentümerin oder dem neuen Eigentümer gutgeschrieben.
 4
 
-Beitragsraten der neuen Eigentümerin oder dem neuen Eigentümer gutgeschrieben.
 § 63
 
 Kostenverteiler
@@ -715,6 +704,7 @@ Zwecke
 
 Güterzusammenlegungen bezwecken die bessere Einteilung der Bewirtschaftungsflächen und deren bessere
 Erschliessung durch Wege zur rationelleren Bewirtschaftung des Landes. Gesamtmeliorationen bezwecken
+
 darüber hinaus die Umsetzung von Zielen des Natur- und Umweltschutzes und der Raumplanung sowie
 weitere Verbesserungen von gemeinschaftlichem oder öffentlichem Interesse, welche notwendig sind, um die
 Ertragsfähigkeit des Bodens zu erhalten oder zu erhöhen und Massnahmen von öffentlichem Interesse zu
@@ -913,6 +903,7 @@ a.
 Fläche und Wert im alten Bestand,
 
 b. Abzug für allgemeine Anlagen,
+
 c.
 
 Wertanspruch,
@@ -930,12 +921,11 @@ Planausschnitt zu.
 
 Gleichzeitig legt der Genossenschaftsvorstand den Neuzuteilungsentwurf während 30 Tagen öffentlich auf.
 
-5
-
 Innert der Auflagefrist kann bei der Güterzusammenlegungskommission gegen den Neuzuteilungsentwurf
-
 Einsprache erhoben sowie die Errichtung weiterer beschränkter dinglicher Rechte auf den Grundstücken
 verlangt werden.
+5
+
 § 79
 
 Neuer Bestand
@@ -974,8 +964,9 @@ Schätzung von Mehr- und Minderwerten nach der Neuzuteilung
 
 Nach Antritt des neuen Besitzstandes fordert die Dienststelle Landwirtschaft und Wald die
 Grundeigentümerinnen und -eigentümer auf, Mehr- und Minderwerte ausserhalb des Waldes, die bei der
-Bonitierung nicht erfasst wurden, zur Schätzung anzumelden.
 1
+
+Bonitierung nicht erfasst wurden, zur Schätzung anzumelden.
 
 2
 
@@ -1027,10 +1018,12 @@ Interesse liegen, notwendig sind und sich die Grundeigentümerinnen und -eigent�
 können.
 1
 
+2
+
 Kommt nach einer verfügten Zusammenlegung die Konstituierung der Genossenschaft nicht zustande,
+
 erlässt der Regierungsrat provisorische Statuten und betraut den Gemeinderat mit der Führung der Geschäfte
 der Genossenschaft bis zu deren ordnungsgemässer Konstituierung.
-2
 
 Die Kosten der Güterzusammenlegung gehen zulasten der Rechnung der Massnahmen und Werke, welche
 die Güterzusammenlegung verursacht haben.
@@ -1050,7 +1043,6 @@ Zweck der Waldzusammenlegung
 
 Waldzusammenlegungen bezwecken die Stärkung der Waldfunktionen, insbesondere der Nutzfunktion,
 durch die Erschliessung, die Senkung der Parzellenzahl und die Anpassung der Grundstücke an die neue
-
 Erschliessung.
 § 87
 
@@ -1180,11 +1172,9 @@ f.
 
 Anmeldung des neuen Bestandes im Grundbuch.
 
-3
-
 Der Vertrag zwischen den beteiligten Grundeigentümerinnen und -eigentümern bedarf der Genehmigung
-
 des Bau-, Umwelt- und Wirtschaftsdepartementes.
+3
 
 4
 
@@ -1240,7 +1230,6 @@ seinem Ertragswert mindestens folgende verzinsliche Fremdkapitalbelastung aufwei
 100 Prozent bei konventioneller Produktion,
 75 Prozent bei Integrierter Produktion,
 65 Prozent bei Biologischem Landbau,
-
 75 Prozent bei Erfüllung der Normen für besonders tierfreundliche Stallhaltungssysteme. 56
 
 Falls die voraussichtliche finanzielle Belastung zumutbar bleibt, ist eine höhere verzinsliche
@@ -1356,14 +1345,13 @@ bestimmen, welcher von ihnen in den Pachtvertrag eintreten soll.
 3
 
 § 115
-1
 
 Folgen des Pachtantritts
 
 Eine Person, welche die Pacht angetreten hat, bevor die Nachkommen innerhalb der 30-tägigen Frist das
-
 Vorpachtrecht geltend machen konnten, muss das Gewerbe frühestens zwölf Monate nach dem Tag, an dem
 sie vom Eintritt des Nachkommen in den Pachtvertrag erfahren hat, auf den folgenden üblichen Frühjahrsoder Herbsttermin verlassen.
+1
 
 Die Verpächterin oder der Verpächter haftet der Drittperson für den Schaden, der dieser aus der vorzeitigen
 Beendigung der Pacht erwächst, nach den Bestimmungen des Zivilrechts.
@@ -1542,9 +1530,9 @@ Pflanzenschutz und Alternativkulturen.
 1
 
 Bei der Beratung sowie bei Erhebungen und Kontrollen arbeitet die Dienststelle mit den
-Landwirtschaftsbeauftragten der Gemeinden und den landwirtschaftlichen und bäuerlich2
+Landwirtschaftsbeauftragten der Gemeinden und den landwirtschaftlichen und bäuerlichhauswirtschaftlichen Beratungsdiensten zusammen.
+2
 
-hauswirtschaftlichen Beratungsdiensten zusammen.
 §§ 130 und 131 73
 Zwischentitel 74
 § 132 75
@@ -1583,6 +1571,7 @@ a. überwacht laufend die Kulturen und meldet das Auftreten und die Verbreitung 
 Krankheiten und Schädlingen an die zuständigen Forschungsanstalten des Bundes,
 b. überwacht die Massnahmen zum Schutz der Kulturen vor gemeingefährlichen Krankheiten und
 Schädlingen,
+
 c. fördert die Entwicklung, Verbreitung und Anwendung von Erkenntnissen des umweltfreundlichen,
 integrierten und biologischen Pflanzenschutzes,
 d. klärt die Produzenten und weitere interessierte Kreise nach den Richtlinien der zuständigen
@@ -1597,13 +1586,12 @@ bewilligt die gewerbsmässige Schädlingsbekämpfung.
 Zwischentitel 79
 § 137 79
 § 138
-1
 
 Alpung und Sömmerung
 
 Der Kanton unterstützt die Alpung und Sömmerung von Vieh im Rahmen der verfügbaren Mittel durch
-
 Finanzhilfen und Weiterbildungsmassnahmen.
+1
 
 Absatz 2 80
 
@@ -1648,10 +1636,7 @@ Landwirtschaft und Wald ein.
 
 4. Betriebliche Zusammenarbeit
 
-§ 142 83
-
-Anerkennung und Überprüfung von Betriebsformen, Betriebsgemeinschaften und Gemeinschaftsställen
-
+§ 142 83 Anerkennung und Überprüfung von Betriebsformen, Betriebsgemeinschaften und Gemeinschaftsställen
 Die Dienststelle Landwirtschaft und Wald entscheidet über die Anerkennung der Betriebsformen, der
 Betriebsgemeinschaften und der Gemeinschaftsställe gemäss der Verordnung über landwirtschaftliche
 Begriffe und die Anerkennung von Betriebsformen vom 7. Dezember 1998 84 . Sie überprüft mindestens alle
@@ -1686,14 +1671,14 @@ die Eintragungen im Grundbuch die bisherigen Bestimmungen.
 Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben
-Verordnung über die landwirtschaftliche Ausbildung und Beratung vom 16. Oktober 197 8 85 ,
-
 a.
 
-b. Vollzugsverordnung zum Bundesgesetz über das bäuerliche Bodenrecht vom 16. November 199 3 86 ,
-Vollzugsverordnung zum Bundesgesetz über die landwirtschaftliche Pacht vom 23. September 198 6 87 ,
+Verordnung über die landwirtschaftliche Ausbildung und Beratung vom 16. Oktober 197 8 85 ,
 
+b. Vollzugsverordnung zum Bundesgesetz über das bäuerliche Bodenrecht vom 16. November 199 3 86 ,
 c.
+
+Vollzugsverordnung zum Bundesgesetz über die landwirtschaftliche Pacht vom 23. September 198 6 87 ,
 
 d. Verordnung über die Anerkennung und Überprüfung von Betrieben, Betriebsgemeinschaften und
 Gemeinschaftsställen vom 22. Mai 1990 88 ,
@@ -1716,7 +1701,6 @@ Bodenverbesserungsverordnung vom 2. Juni 1980 93 ,
 k. Vollzugsverordnung zum Gesetz über die Förderung der Tierzucht vom 8. Januar 196 2 94 ,
 l. Vollzugsverordnung zur eidgenössischen Verordnung über die Ausrichtung von Kostenbeiträgen an
 Viehhalter im Berggebiet und in der voralpinen Hügelzone vom 13. Oktober 1980 95 ,
-
 m. Beschluss über die Beschaffung züchterisch wertvoller Zuchttiere für bergbäuerliche Klein- und
 Mittelbetriebe (Remontierung) vom 1. August 1963 96 ,
 n. Beschluss über die Förderung des Absatzes von Zucht- und Nutzvieh, von Pferden und von Schafwolle
@@ -1724,7 +1708,8 @@ vom 29. Oktober 1962 97 ,
 o. Beschluss über die Förderung der Geflügelzucht und Geflügelhaltung vom 13. März 196 4 98 ,
 p. Vollziehungsverordnung zum Bundesratsbeschluss über die Ausrichtung von Beiträgen an bäuerliche
 Kälbermäster vom 1. Mai 1972 99 ,
-q. Beschluss über die Festsetzung der Bergzuschläge für die Viehversicherung vom 23. November 195 9 100 ,
+q. Beschluss über die Festsetzung der Bergzuschläge für die Viehversicherung vom 23. November 195 9 100
+,
 r.
 
 Beschluss über die Unterstützung der Pferdeversicherung vom 3. Januar 196 3 101 ,
@@ -1746,5 +1731,310 @@ Die Verordnung tritt am 1. Dezember 1998 in Kraft. Sie ist zu veröffentlichen.
 Luzern, 3. November 1998
 
 Im Namen des Regierungsrates
+
 Der Schultheiss: Paul Huber
 Der Staatsschreiber: Viktor Baumeler
+
+* G 1998 375
+1 SRL Nr. 902
+2 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+3 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+4 SRL Nr. 902. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+5 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+6 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+7 SR 919.117.71
+8 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 2, 3, 10, 33, 35, 42–48, 50, 56–
+59, 64, 67, 68, 72, 73, 75, 77, 78, 80, 81 und 141 die Bezeichnung «Landwirtschaftsamt» durch «Dienststelle Landwirtschaft und Wald»
+ersetzt.
+9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+9a Fassung gemäss Änderung vom 24. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 126).
+10 Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+11 Der Zwischentitel «1. Organe» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben.
+12 Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+13 SRL 915.1
+14 Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+15 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+16 Der Zwischentitel «2. Grundausbildung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180),
+aufgehoben.
+17 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+18 Der Zwischentitel «3. Weiterbildung und Zusatzausbildung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006
+(G 2006 180), aufgehoben.
+19 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+34 Fassung gemäss Änderung vom 17. Dezember 2002, in Kraft seit dem 1. Januar 2003 (G 2002 669).
+35 Der Zwischentitel «4. Prüfungen» und § 23 wurden durch Änderung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 240),
+aufgehoben.
+35a Der Zwischentitel «5. Disziplinarordnung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180),
+aufgehoben.
+36 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+
+37 Der Zwischentitel «6. Beratung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben.
+38 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+39 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+39a Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. Januar 2007 (G 2006 180).
+40 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+40a Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 32,
+43, 48, 60, 65, 83, 95 und 126 die Bezeichnung «Wirtschaftsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
+41 SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+42 Aufgehoben durch Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie
+die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76).
+43 SRL Nr. 601. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+44 SRL Nr. 200. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+45 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 596).
+46 SRL Nr. 897b
+47 Fassung gemäss Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469).
+48 SRL Nr. 732. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+49 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für
+Umweltschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+50 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Vermessungsamt»
+durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+51 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 88, 90, 91 und 94 die
+Bezeichnung «Kantonsforstamt» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+52 SR 910.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+53 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+54 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 351).
+55 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+56 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+57 Fassung gemäss Änderung vom 17. Dezember 2002, in Kraft seit dem 1. Januar 2003 (G 2002 667).
+58 Der Zwischentitel «1. Bodenrechtskommission» und die §§ 103–107 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1.
+April 2004 (G 2004 254), aufgehoben.
+59 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+60 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+61 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+62 Der Zwischentitel «1. Ökologie in der Landwirtschaft» und § 116 wurden durch Änderung vom 17. Dezember 2002, in Kraft seit dem 1.
+Januar 2003 (G 2002 667), aufgehoben.
+63 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+64 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+65 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+66 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+67 Aufgehoben durch Änderung vom 18. Juni 1999, in Kraft seit dem 1. Juli 1999 (G 1999 207).
+68 Fassung gemäss Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469).
+69 SRL Nr. 938
+70 SRL Nr. 938a
+71 Der Zwischentitel «1. Pflanzenbau» wurde durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254),
+aufgehoben.
+72 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+73 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+74 Der Zwischentitel «2. Weinbau» wurde durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254), aufgehoben.
+75 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+75a Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+76 Der Zwischentitel «3. Pflanzenschutz» wurde durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254),
+aufgehoben.
+77 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+78 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+79 Der Zwischentitel «4. Beiträge für erschwerte Produktionsverhältnisse» und § 137 wurden durch Änderung vom 23. März 2004, in Kraft
+seit dem 1. April 2004 (G 2004 254), aufgehoben.
+80 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+81 SR 910.12
+82 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+83 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+84 SR 910.91
+85 G 1978 101 (SRL Nr. 430)
+
+86 G 1993 436 (SRL Nr. 906)
+87 G 1986 180 (SRL Nr. 908)
+88 G 1990 425 (SRL Nr. 909)
+89 V XVI 594 (SRL Nr. 910)
+90 G 1982 208 (SRL Nr. 915)
+91 V XIV 570 (SRL Nr. 916)
+92 V XIII 495 (SRL Nr. 917)
+93 G 1980 160 und 199 (SRL Nr. 921)
+94 V XVI 358 (SRL Nr. 924)
+95 G 1980 131 (SRL Nr. 926)
+96 V XVI 678 (SRL Nr. 927)
+97 V XVI 559 (SRL Nr. 928)
+98 V XVI 817 (SRL Nr. 930)
+99 V XVIII 314 (SRL Nr. 931)
+100 V XV 913 (SRL Nr. 939)
+101 V XVI 597 (SRL Nr. 939a)
+102 G 1984 29 (SRL Nr. 944)
+103 V XVII 307 (SRL Nr. 918)
+
+Tabelle der Änderungen der kantonalen Landwirtschaftsverordnung vom 3. November 1998 (G
+1998 375)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+
+Änderung
+Änderung
+
+4. 5. 99
+18. 6. 99
+
+—
+—
+
+G 1999 127
+G 1999 207
+
+3.
+4.
+5.
+
+Änderung
+Änderung
+Änderung
+
+17. 11. 00
+25. 9. 01
+17. 12. 02
+
+—
+—
+—
+
+G 2000 351
+G 2001 469
+G 2002 667
+
+6.
+
+Änderung
+
+17. 12. 02
+
+—
+
+G 2002 669
+
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+7.
+
+Änderung
+
+10. 6. 03
+
+—
+
+G 2003 240
+
+8.
+
+Verordnung über 13. 2. 04
+—
+die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen,
+Änderung
+Änderung
+23. 3. 04
+K 2004 854
+
+§§ 7, 10, 30
+§ 123
+§§ 121, 122
+§§ 6–10, 96, 107
+§§ 49, 60, 124
+Titel vor § 116; § 116
+§ 102
+§§ 6, 7, 9, 10, 12–14;
+Titel vor § 15; §§ 15, 16;
+Titel vor § 17; §§ 17–20,
+22, 27
+Titel vor § 23; § 23
+§§ 5, 8, 9, 12
+§ 6a
+§ 34
+
+9.
+
+G 2004 76
+
+—
+—
+
+G 2004 596
+G 2005 28
+
+12.
+
+Änderung
+7. 12. 04
+Reglement über die 15. 2. 05
+milchwirtschaftlichen Fachschulen
+Änderung
+24. 5. 05
+
+§§ 28, 30; Titel vor § 103; aufgehoben
+§§ 103–107, 122; Titel vor
+§ 129; §§ 130, 131; Titel
+vor den §§ 132 und 134;
+§§ 135, 136; Titel vor § 137;
+§ 137
+Titel vor § 1; §§ 1, 4, 27,
+geändert
+95, 99, 109, 111, 119–121,
+129, 132, 134, 138, 140, 142
+Titel nach § 1; § 1a
+eingefügt
+§ 49
+geändert
+§ 18
+geändert
+
+—
+
+G 2005 126
+
+§4
+
+13.
+
+Änderung
+
+—
+
+G 2006 180
+
+Titel vor § 5; §§ 6a−20,
+aufgehoben
+§§ 24−29; Titel III.2−6
+Titel nach § 4; §§ 5, 6, 133 geändert
+
+10.
+11.
+
+7. 7. 06
+
+G 2004 254
+
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+
+1
+
+geändert
