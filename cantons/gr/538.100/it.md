@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "538.100"
 title: "Gesetz über die Beilegung von kollektiven Arbeitsstreitigkeiten"
 lang: "it"
-version: "1995-02-28"
-source: "https://www.lexfind.ch/tolv/44956/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44958/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8371"
 format: "pdf"
 ---
@@ -12,9 +12,11 @@ format: "pdf"
 538.100 Legge sulla composizione dei conflitti collettivi del lavoro
 accettata dal Popolo il 7 aprile 1957 1
 I.
-Art.
 
 Compiti e competenze dell'Ufficio cantonale di conciliazione dei conflitti del lavoro
+
+Art.
+
 1
 
 Compiti
@@ -50,9 +52,11 @@ funzione d'ufficio solo in quei casi in cui il mantenere la pace del lavoro risp
 
 stesse dichiarino che accetteranno la sentenza arbitrale.
 II.
-Art.
 
 Organizzazione dell'Ufficio di conciliazione
+
+Art.
+
 4
 
 Composizione, nomine
@@ -79,17 +83,17 @@ Vigilanza
 
 III.
 Art.
+1
 
 Procedura di conciliazione
 6
 
 Inizio della procedura
 
-1 Il presidente inizia la procedura di conciliazione su domanda scritta di una delle parti o eventualmente di propria
+2 Il presidente inizia la procedura di conciliazione su domanda scritta di una delle parti o eventualmente di propria
 
 iniziativa. Anzitutto egli esamina la competenza dell'Ufficio di conciliazione. La relativa decisione può essere impugnata
-presso il Governo ai sensi degli articoli 45 sgg. dell'ordinanza sulla procedura del contenzioso amministrativo dinanzi al
-Piccolo Consiglio. 2
+con ricorso amministrativo presso il Governo. La decisione del Governo è definitiva.
 2 Il presidente tenta dapprima di comporre egli stesso il conflitto in via amichevole.
 3 Se questo non gli riesce, egli presenta subito il caso all'Ufficio di conciliazione, che può tentare ancora un accordo in
 
@@ -286,7 +290,8 @@ M 8 ott. 1956, 339; PGC 1956, 427
 
 2
 
-Cfr. ora l'art. 48 LPAC, CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3411; entrato in vigore il 1° gen.
+2007
 
 3
 

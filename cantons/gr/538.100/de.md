@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "538.100"
 title: "Gesetz über die Beilegung von kollektiven Arbeitsstreitigkeiten"
 lang: "de"
-version: "1995-02-28"
-source: "https://www.lexfind.ch/tolv/44956/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8371"
 format: "pdf"
 ---
@@ -12,9 +12,11 @@ format: "pdf"
 538.100 Gesetz über die Beilegung von kollektiven Arbeitsstreitigkeiten
 Vom Volke angenommen am 7. April 1957 1
 I.
-Art.
 
 Aufgabe und Zuständigkeit des kantonalen Einigungsamtes
+
+Art.
+
 1
 
 Aufgabe
@@ -49,9 +51,11 @@ Amtes wegen wird es nur in Fällen tätig, in denen die Erhaltung des Arbeitsfri
 
 voraus, worin diese ausdrücklich Annahme des Schiedsspruches erklären.
 II.
-Art.
 
 Organisation des Einigungsamtes
+
+Art.
+
 4
 
 Zusammensetzung, Wahl
@@ -78,16 +82,17 @@ Aufsicht
 
 III.
 Art.
+1
 
 Einigungsverfahren
 6
 
 Einleitung
 
-1 Der Obmann leitet auf das schriftliche Begehren einer Partei hin oder allenfalls von sich aus das Vermittlungsverfahren
+2 Der Obmann leitet auf das schriftliche Begehren einer Partei hin oder allenfalls von sich aus das
 
-ein. Er prüft zunächst die Zuständigkeit des Einigungsamtes. Sein Entscheid darüber kann nach Artikel 45 ff. der
-Verordnung über das Verfahren in Verwaltungsstreitsachen vor der Regierung 2 an diese weitergezogen werden.
+Vermittlungsverfahren ein. Er prüft zunächst die Zuständigkeit des Einigungsamtes. Sein Entscheid darüber kann mit
+Verwaltungsbeschwerde an die Regierung weitergezogen werden. Der Entscheid der Regierung ist endgültig.
 2 Der Obmann versucht vorerst, den Streitfall von sich aus gütlich beizulegen.
 3 Scheitert der Versuch, so legt er den Fall ungesäumt dem Einigungsamt vor, welches nochmals eine gütliche
 
@@ -284,7 +289,8 @@ B vom 8. Oktober 1956, 339; GRP 1956, 427
 
 2
 
-Vgl. nunmehr Art. 48 VVG, BR 370.500
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3317, am 1. Januar 2007
+in Kraft getreten.
 
 3
 
