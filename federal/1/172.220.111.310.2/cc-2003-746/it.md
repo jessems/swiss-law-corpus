@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Ordinanza del DDPS del 9 dicembre 2003 concernente il personale militare (OPers mil)"
 short: "OPers mil"
 lang: "it"
-version: "2005-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20050715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20050715-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il personale militare
 172.220.111.310.2
 
 (OPers mil)
-del 9 dicembre 2003 (Stato 12 luglio 2005)
+del 9 dicembre 2003 (Stato 19 dicembre 2006)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport (DDPS),
@@ -108,15 +108,16 @@ Condizioni per l’assunzione degli ufficiali di professione
 professione, eccettuati i piloti militari di professione, gli operatori di bordo di professione, gli operatori FLIR di professione e i fotografi di bordo di professione, le
 persone che:
 a.4 sono titolari di un diploma universitario o di un diploma di una scuola
-universitaria professionale riconosciuto dallo Stato oppure adempiono le
-condizioni del PF di Zurigo per l’ammissione al ciclo di studi di bachelor per
-ufficiali di professione;
+universitaria professionale riconosciuto dallo Stato, adempiono le condizioni
+del PF di Zurigo per l’ammissione al ciclo di studi di bachelor per ufficiali di
+professione oppure dispongono di un attestato federale di capacità ai sensi
+della legge del 13 dicembre 20025 sulla formazione professionale (LFPr);
+b.
 
 4
+5
 
 2
-
-b.
 
 possiedono conoscenze di una seconda lingua nazionale;
 
@@ -137,7 +138,8 @@ f.
 
 godono di una reputazione incensurabile;
 
-Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2005 (RU 2005 2693).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
+RS 412.10
 
 Personale militare
 
@@ -158,7 +160,7 @@ sensi del capoverso 1 lettera a nonché altre condizioni militari.
 3 Le condizioni per l’assunzione dei piloti militari di professione, degli operatori di
 
 bordo di professione, degli operatori FLIR di professione e dei fotografi di bordo di
-professione sono rette dall’ordinanza del 19 novembre 20035 sul servizio di volo
+professione sono rette dall’ordinanza del 19 novembre 20036 sul servizio di volo
 militare (OSVM).
 Art. 6
 
@@ -168,8 +170,7 @@ Possono essere assunte come ufficiali di professione specialisti le persone che:
 a.
 
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
-almeno tre anni conformemente alla legge del 13 dicembre 20026 sulla formazione professionale (LFPr) o almeno di un diploma equivalente di una
-scuola riconosciuta dallo Stato;
+almeno tre anni conformemente alla LFPr7 o almeno di un diploma equivalente di una scuola riconosciuta dallo Stato;
 
 b.
 
@@ -210,14 +211,14 @@ Condizioni per l’assunzione dei sottufficiali di professione
 essere assunte come sottufficiali di professione a partire dall’inizio
 dell’istruzione di base le persone che:
 
-5
 6
 7
+8
 
 a.
 
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
-almeno tre anni conformemente alla LFPr7 o almeno di un diploma equivalente di una scuola riconosciuta dallo Stato;
+almeno tre anni conformemente alla LFPr8 o almeno di un diploma equivalente di una scuola riconosciuta dallo Stato;
 
 b.
 
@@ -230,17 +231,13 @@ RS 412.10
 3
 
 172.220.111.310.2
+c.
 
 Personale federale
 
-c.
-
 hanno superato l’esame d’idoneità per sottufficiali di professione;
 
-d.
-
-rivestono un grado di sottufficiale superiore;
-
+d.9 rivestono un grado di sottufficiale;
 e.
 
 hanno ottenuto buone qualificazioni nei servizi militari precedenti;
@@ -269,7 +266,7 @@ Possono essere assunte come sottufficiali di professione specialisti le persone 
 a.
 
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
-almeno tre anni conformemente alla LFPr8 o almeno di un diploma equivalente di una scuola riconosciuta dallo Stato;
+almeno tre anni conformemente alla LFPr10 o almeno di un diploma equivalente di una scuola riconosciuta dallo Stato;
 
 b.
 
@@ -304,20 +301,22 @@ Sezione 3: Soldati di professione
 Art. 9
 Possono essere assunte come soldati di professione le persone che:
 
-8
 9
+10
+11
 
 4
 
 a.
 
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
-almeno tre anni conformemente alla LFPr9 o almeno di un diploma equivalente di una scuola riconosciuta dallo Stato;
+almeno tre anni conformemente alla LFPr11 o almeno di un diploma equivalente di una scuola riconosciuta dallo Stato;
 
 b.
 
 hanno superato l’esame d’idoneità per soldati di professione delle formazioni di professionisti;
 
+Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
 RS 412.10
 RS 412.10
 
@@ -376,19 +375,20 @@ Art. 11
 1 L’istruzione di base degli ufficiali di professione, eccettuati i piloti militari di
 
 professione, gli operatori di bordo di professione, gli operatori FLIR di professione e
-i fotografi di bordo di professione, comprende il corso di studi di bachelor per ufficiali di professione al PF di Zurigo o il corso di diploma dell’Accademia militare del
-PF di Zurigo conformemente all’ordinanza del 19 maggio 199310 concernente la
-Scuola militare superiore. In casi eccezionali debitamente motivati, il capo
-dell’esercito può derogare a questa regola.
+i fotografi di bordo di professione, comprende il corso di studi di bachelor per ufficiali di professione al PF di Zurigo oppure il corso di diploma o la Scuola militare 1
+dell’Accademia militare del PF di Zurigo conformemente all’ordinanza del
+24 settembre 200412 concernente l’Accademia militare presso il Politecnico federale
+di Zurigo. In casi eccezionali debitamente motivati, il capo dell’esercito può derogare a questa regola.13
 2 L’istruzione di base dei piloti militari di professione, degli operatori di bordo di
 
-professione, degli operatori FLIR di professione e dei fotografi di bordo di professione è disciplinata nell’OSVM11.
+professione, degli operatori FLIR di professione e dei fotografi di bordo di professione è disciplinata nell’OSVM14.
 
-10
-11
+12
+13
+14
 
-[RU 1993 1840. RU 2004 4319 art. 16]. Vedi ora l’O del 24 set. 2004 concernente
-l’Accademia militare presso il Politecnico federale di Zurigo (RS 414.131.1).
+RS 414.131.1
+Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
 RS 512.271
 
 5
@@ -399,7 +399,7 @@ Personale federale
 
 3 L’istruzione di base dei sottufficiali di professione consiste nel corso d’istruzione
 
-di base conformemente all’ordinanza del 9 dicembre 199612 concernente la Scuola
+di base conformemente all’ordinanza del 9 dicembre 199615 concernente la Scuola
 per sottufficiali di professione dell’esercito. In casi eccezionali debitamente motivati, il capo dell’esercito può derogare a questa regola.
 4 L’istruzione di base degli ufficiali e dei sottufficiali di professione specialisti
 nonché dei soldati di professione è orientata ai bisogni e alle funzioni. Essa si svolge
@@ -428,7 +428,7 @@ nale militare della Difesa, capo gestione impieghi e carriere della Difesa, capo
 gestione impieghi e carriere delle Forze terrestri, capo gestione impieghi e carriere
 delle Forze aeree oppure di capo di stato maggiore della Scuola di stato maggiore
 generale e capo dei corsi di formazione, mantengono le loro condizioni d’assunzione
-precedenti fintanto che esercitano la nuova funzione.13
+precedenti fintanto che esercitano la nuova funzione.16
 Art. 13
 
 Gruppi d’impiego
@@ -443,8 +443,8 @@ suddivise in gruppi d’impiego.
 disciplinate nelle prescrizioni concernenti la valutazione.
 3 Questa disposizione non si applica agli aspiranti.
 
-12
-13
+15
+16
 
 6
 
@@ -485,11 +485,11 @@ Impieghi
 momento a seconda delle esigenze del servizio. In singoli casi, in presenza di motivi
 importanti, è possibile derogare a questa regola.
 2 Gli impieghi all’estero comprendono le istruzioni nell’ambito di reparti di truppa
-nonché i servizi di promovimento della pace e i servizi d’appoggio.14
-3 Gli impieghi nel quadro di azioni di preservazione della pace e di buoni uffici
+nonché i servizi di promovimento della pace e i servizi d’appoggio.17
+3 Gli impieghi a favore del promovimento della pace si svolgono conformemente
 
-sono volontari e hanno luogo conformemente all’ordinanza del 24 aprile 199615
-sull’impiego di personale in azioni di preservazione della pace e di buoni uffici.
+all’ordinanza del 2 dicembre 200518 sul personale impiegato per la promozione della
+pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario.19
 Art. 17
 
 Trasferimenti
@@ -507,12 +507,13 @@ luogo di lavoro.
 militari. È determinante il piano dei posti in organico approvato dal capo
 dell’esercito. Gli ufficiali e i sottufficiali di professione che occupano un posto non
 militare perdono lo statuto di ufficiale o di sottufficiale di professione dopo tre anni.
-
-14
-15
+17
+18
+19
 
 Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2005 (RU 2005 2693).
-RS 172.221.104.4
+RS 172.220.111.9
+Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
 
 7
 
@@ -710,7 +711,7 @@ l’istruzione di base e il perfezionamento, il datore di lavoro assegna un allo
 appropriato e disciplina la sussistenza.
 3 Per i pasti presso la truppa necessari per ragioni di servizio sono rimborsati i costi
 
-effettivi conformemente all’ordinanza del DDPS del 12 dicembre 199516 concernente l’amministrazione dell’esercito (OAE–DDPS).
+effettivi conformemente all’ordinanza del DDPS del 12 dicembre 199520 concernente l’amministrazione dell’esercito (OAE–DDPS).
 4 Le rimanenti indennità per spese si fondano sull’OPers.
 
 Capitolo 8: Veicoli di servizio personali
@@ -733,7 +734,7 @@ Attribuzione di veicoli di servizio personali
 
 1 Un veicolo di servizio personale è attribuito alle persone seguenti:
 
-16
+20
 
 a.
 
@@ -881,17 +882,17 @@ Responsabilità
 
 1 La responsabilità del detentore in caso di utilizzazione privata del veicolo si fonda
 
-sulle disposizioni della legge federale del 19 dicembre 195817 sulla circolazione
+sulle disposizioni della legge federale del 19 dicembre 195821 sulla circolazione
 stradale.
 2 La Confederazione si assume il rischio in materia di responsabilità civile e casco
 
 per le corse di servizio e private.
 3 Durante l’utilizzazione per scopi professionali del veicolo di servizio personale, il
 
-detentore risponde nei confronti della Confederazione conformemente alle disposizioni della legge sulla responsabilità del 14 marzo 195818.
+detentore risponde nei confronti della Confederazione conformemente alle disposizioni della legge sulla responsabilità del 14 marzo 195822.
 4 In servizio di milizia, la responsabilità del detentore nei confronti della Confedera-
 
-zione si fonda sulle disposizioni della legge militare del 3 febbraio 199519.
+zione si fonda sulle disposizioni della legge militare del 3 febbraio 199523.
 
 Capitolo 9: Disposizioni finali
 Art. 39
@@ -901,16 +902,16 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del DDPS del 24 ottobre 200120 concernente il Corpo degli istruttori (OI-DDPS);
+ordinanza del DDPS del 24 ottobre 200124 concernente il Corpo degli istruttori (OI-DDPS);
 
 2.
 
-ordinanza del DDPS del 3 dicembre 199121 sulla squadra di vigilanza (O sq
+ordinanza del DDPS del 3 dicembre 199125 sulla squadra di vigilanza (O sq
 vig DDPS);
 
 3.
 
-ordinanza del DDPS del 30 novembre 199522 concernente le automobili per
+ordinanza del DDPS del 30 novembre 199526 concernente le automobili per
 istruttori (OAI-DDPS).
 
 Art. 40
@@ -931,12 +932,12 @@ servizio personali
 stata raggiunta al momento dell’entrata in vigore della presente ordinanza, il veicolo
 rimane al detentore, anche se il suo livello di attribuzione cambia. Del rimanente è
 applicabile il nuovo diritto.
-17
-18
-19
-20
 21
 22
+23
+24
+25
+26
 
 14
 
@@ -1022,9 +1023,9 @@ operatori FLIR di professione e fotografi di bordo di professione
 secondo l’articolo 26 ammonta a un importo annuale forfetario di
 
 Per le spese rimanenti sono applicabili gli articoli 41 e seguenti dell’ordinanza del
-DFF del 6 dicembre 200123 concernente l’ordinanza sul personale federale (OOPers), segnatamente:
+DFF del 6 dicembre 200127 concernente l’ordinanza sul personale federale (OOPers), segnatamente:
 
-23
+27
 
 16
 
