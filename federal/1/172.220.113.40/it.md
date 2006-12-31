@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul corpo professorale dei politecnici federali
 172.220.113.40
 
 (Ordinanza sul corpo professorale dei PF)
-del 18 settembre 2003 (Stato 1° novembre 2005)
+del 18 settembre 2003 (Stato 27 febbraio 2007)
 Approvata dal Consiglio federale il 26 novembre 2003
 
 Il Consiglio dei PF,
@@ -48,7 +48,7 @@ professori assistenti.
 
 2 L’assunzione di professori in base al diritto privato è retta dal Codice delle obbli-
 
-gazioni4.
+gazioni (CO)4.
 3 Nel contratto di lavoro di diritto privato vanno menzionate le disposizioni della
 
 LPers e della presente ordinanza applicabili anche ai professori assunti in base al
@@ -385,19 +385,19 @@ Corpo professorale dei PF
 
 172.220.113.40
 
-2 Gli stipendi minimi e massimi ammontano (stato 2005):
+2 Gli stipendi minimi e massimi ammontano (stato 2007):
 
 a.
 
-per i professori ordinari rispettivamente a 187 937 e 247 284 franchi;
+per i professori ordinari rispettivamente a 190 192 e 250 251 franchi;
 
 b.
 
-per i professori straordinari rispettivamente a 160 746 e 220 093 franchi;
+per i professori straordinari rispettivamente a 162 675 e 222 734 franchi;
 
 c.
 
-per i professori assistenti rispettivamente a 133 523 e 192 870 franchi.
+per i professori assistenti rispettivamente a 135 125 e 195 184 franchi.10
 
 3 Al momento di accordarsi sullo stipendio iniziale vanno prese in debita considera-
 
@@ -407,7 +407,7 @@ sul mercato del lavoro.
 
 Consiglio dei PF può aumentare in singoli casi lo stipendio fino al 115 per cento
 dello stipendio massimo.
-Art. 1710
+Art. 1711
 
 Evoluzione dello stipendio
 
@@ -433,11 +433,11 @@ un professore ordinario particolarmente rinomato.
 5 Lo stipendio dei professori assistenti aumenta ogni anno di un dodicesimo della
 
 differenza tra il salario minimo e quello massimo previsti dall’articolo 16 capoverso 2 lettera c.
-Art. 1811
+Art. 1812
 
 Adeguamento della scala salariale
 
-Per l’adeguamento della scala salariale si applica per analogia l’articolo 28 dell’ordinanza del 15 marzo 200112 sul personale del settore dei PF.
+Per l’adeguamento della scala salariale si applica per analogia l’articolo 28 dell’ordinanza del 15 marzo 200113 sul personale del settore dei PF.
 Art. 19
 
 Indennità di funzione
@@ -445,11 +445,15 @@ Indennità di funzione
 1 Il Consiglio dei PF può concedere indennità ai professori che esercitano funzioni
 
 con competenze decisionali in seno alla direzione del PF. Le indennità possono
-ammontare fino al 15 per cento dell’importo massimo di cui all’articolo 16 capoverso 2.
 10
+
 11
 12
+13
 
+Nuovo testo giusta l'art. 6 n. 2 dell’O del Consiglio dei PF del 14 dic. 2006 concernente il
+versamento di un’indennità al personale del settore dei PF nel 2007, approvata dal CF il
+14 feb. 2007 ed in vigore fino al 31 dic. 2007 (RS 172.220.111.82).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
@@ -462,10 +466,11 @@ RS 172.220.113
 
 Personale federale
 
+ammontare fino al 15 per cento dell’importo massimo di cui all’articolo 16 capoverso 2.
 2 Il presidente del PF può concedere indennità ai professori che hanno compiti
 
 supplementari, quali la direzione di unità d’insegnamento e di ricerca, la conduzione
-di grandi progetti o la presidenza di importanti commissioni.13 Le indennità non
+di grandi progetti o la presidenza di importanti commissioni.14 Le indennità non
 possono superare l’indennità prevista per la vicepresidenza del PF.
 3 Le indennità di funzione non sono adeguate al rincaro.
 
@@ -481,7 +486,7 @@ Rimborso delle spese
 
 1 I professori hanno diritto al rimborso delle spese legate all’attività professionale. È
 
-applicabile l’ordinanza del Consiglio dei PF dell’11 aprile 200214 sul rimborso delle
+applicabile l’ordinanza del Consiglio dei PF dell’11 aprile 200215 sul rimborso delle
 spese nel settore dei PF.
 2 Il PF può rimborsare ai professori appena nominati i costi per il trasporto della
 
@@ -509,10 +514,8 @@ Congedo a fini di ricerca
 1 Sull’arco di sette anni di attività, il professore ha diritto a un congedo a fini di
 ricerca della durata di un semestre, interamente pagato, o di un anno, parzialmente
 pagato.
-2 Il professore presenta la domanda di congedo al presidente del PF.
-
-13
 14
+15
 
 8
 
@@ -524,6 +527,7 @@ Corpo professorale dei PF
 
 172.220.113.40
 
+2 Il professore presenta la domanda di congedo al presidente del PF.
 3 La concessione di un congedo a fini di ricerca dipende dalla prestazioni fornite in
 precedenza e dalla garanzia di trovare un supplente qualificato.
 
@@ -602,7 +606,7 @@ al guadagno è totale;
 
 b.
 
-alla percentuale corrispondente al grado d’invalidità secondo la legge federale del 20 marzo 198115 sull’assicurazione contro gli infortuni (LAINF), se
+alla percentuale corrispondente al grado d’invalidità secondo la legge federale del 20 marzo 198116 sull’assicurazione contro gli infortuni (LAINF), se
 l’incapacità al guadagno è parziale.
 
 2 Le prestazioni delle assicurazioni sociali obbligatorie vengono conteggiate.
@@ -618,10 +622,10 @@ Art. 31
 
 Assegni di custodia
 
-1 Conformemente all’articolo 41 dell’ordinanza del 15 marzo 200116 sul personale
+1 Conformemente all’articolo 41 dell’ordinanza del 15 marzo 200117 sul personale
 
 del settore dei PF (OPers settore PF), i professori hanno diritto ad assegni di custodia per ogni figlio di cui hanno la custodia e con cui hanno un rapporto di filiazione
-ai sensi dell’articolo 252 del Codice civile17. I figliastri e gli affiliati che dipendono
+ai sensi dell’articolo 252 del Codice civile18. I figliastri e gli affiliati che dipendono
 finanziariamente dal professore sono equiparati ai figli di quest’ultimo.
 2 L’assegno è versato fino al compimento del 18° anno d’età del figlio. Per i figli che
 
@@ -644,9 +648,9 @@ ordine delle autorità.
 
 il grado d’occupazione è inferiore è versata la metà dell’assegno.
 
-15
 16
 17
+18
 
 10
 
@@ -667,7 +671,7 @@ Sezione 7: Previdenza professionale
 Art. 32
 1 I professori sono affiliati obbligatoriamente alla Cassa pensioni della Confedera-
 
-zione conformemente alle disposizioni della legge del 23 giugno 200018 sulla CPC.
+zione conformemente alle disposizioni della legge del 23 giugno 200019 sulla CPC.
 2 I professori devono dichiarare:
 
 a.
@@ -676,11 +680,11 @@ le prestazioni d’uscita;
 
 b.
 
-i prelievi anticipati secondo l’ordinanza del 3 ottobre 199419 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale;
+i prelievi anticipati secondo l’ordinanza del 3 ottobre 199420 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale;
 
 c.
 
-le prestazioni in seguito a divorzio (art. 22 lett. c della L del 17 dic. 199320
+le prestazioni in seguito a divorzio (art. 22 lett. c della L del 17 dic. 199321
 sul libero passaggio);
 
 d.
@@ -697,19 +701,12 @@ zione.
 Sezione 8: Protezione dei dati personali e dei dati relativi alla salute
 Art. 33
 Per la protezione dei dati personali e dei dati relativi alla salute sono applicabili gli
-articoli 59–61 dell’ordinanza del 15 marzo 200121 sul personale nel settore dei PF.
+articoli 59–61 OPers settore PF22.
 
-Sezione 9: Disposizioni procedurali
-Art. 34
-
-Prescrizione
-
-I termini di prescrizione per diritti derivanti dal rapporto di lavoro sono retti dagli
-articoli 127 e 128 del Codice delle obbligazioni (CO)22.
-18
 19
 20
 21
+22
 
 RS 172.222.0
 RS 831.411
@@ -719,9 +716,17 @@ RS 172.220.113
 11
 
 172.220.113.40
-Art. 35
 
 Personale federale
+
+Sezione 9: Disposizioni procedurali
+Art. 34
+
+Prescrizione
+
+I termini di prescrizione per diritti derivanti dal rapporto di lavoro sono retti dagli
+articoli 127 e 128 CO23.
+Art. 35
 
 Ricorsi interni
 
@@ -731,15 +736,15 @@ commissione di ricorso dei PF.
 2 Contro le decisioni del Consiglio dei PF e della commissione di ricorso dei PF
 
 concernenti il personale può essere interposto ricorso presso la commissione federale di ricorso in materia di personale.
-3 La procedura è retta dalla legge federale del 20 dicembre 196823 sulla procedura
+3 La procedura è retta dalla legge federale del 20 dicembre 196824 sulla procedura
 
 amministrativa.
-Art. 3624
+Art. 3625
 
 Violazione degli obblighi derivanti dal diritto del lavoro
 
 In caso di violazione degli obblighi derivanti dal diritto del lavoro si applicano gli
-articoli 58–58b dell’ordinanza del 15 marzo 200125 sul personale del settore dei PF.
+articoli 58–58b OPers settore PF26.
 
 Sezione 10: Disposizioni transitorie
 Art. 37
@@ -759,19 +764,13 @@ almeno due mesi per la firma.
 forma scritta ai sensi dell’articolo 7, il Consiglio dei PF risolve il rapporto di lavoro
 prima del 31 dicembre 2004 con effetto a partire al più tardi dal 30 giugno 2005. La
 risoluzione avviene mediante contratto di disdetta scritto o mediante decisione.
-L’articolo 13 non si applica.26
-Art. 38
+L’articolo 13 non si applica.27
 
-Mantenimento in vigore del diritto previgente
-
-Per i professori ordinari e straordinari pensionati il 31 marzo 2004, il rapporto di
-lavoro basato sul diritto previgente rimane in vigore fino al pensionamento.
-
-22
 23
 24
 25
 26
+27
 
 12
 
@@ -784,9 +783,15 @@ RU 2004 725
 
 Corpo professorale dei PF
 
-Art. 39
+Art. 38
 
 172.220.113.40
+
+Mantenimento in vigore del diritto previgente
+
+Per i professori ordinari e straordinari pensionati il 31 marzo 2004, il rapporto di
+lavoro basato sul diritto previgente rimane in vigore fino al pensionamento.
+Art. 39
 
 Diritti e provvedimenti secondo il diritto previgente
 
@@ -808,7 +813,7 @@ Conteggio degli anni di servizio precedenti dei professori assistenti
 
 Per il calcolo della durata massima consentita dell’impiego dei professori assistenti
 si tiene conto degli anni di servizio già prestati.
-Art. 40a27
+Art. 40a28
 
 Disposizione transitoria della modifica del 29 giugno 2005
 
@@ -824,7 +829,7 @@ Sezione 11: Entrata in vigore
 Art. 41
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-27
+28
 
 Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
