@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "721.100"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/74021/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/74023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14653"
 format: "pdf"
 ---
@@ -40,6 +40,7 @@ Art. 3
 1 Bei der Anwendung dieses Gesetzes ist darauf zu achten, dass:
 
 a) die Wasservorkommen haushälterisch genutzt und mengenmässig geschont werden;
+1/2005
 b) die Wasserqualität erhalten und wenn möglich verbessert wird;
 c) der natürliche Wasser- und Feststoffhaushalt sowie die Gewässerdynamik erhalten oder wenn möglich wiederhergestellt werden;
 d) ein angemessener Schutz vor Hochwasser und Geschiebe sichergestellt wird;
@@ -117,6 +118,8 @@ Erteilung von Konzessionen und Bewilligungen
 1 Konzessionen und Bewilligungen zur Nutzung öffentlicher Gewässer dürfen nur erteilt werden, wenn dadurch öffentliche Interessen nicht
 
 wesentlich beeinträchtigt werden.
+1/2005
+
 2 Auf die Erteilung einer Konzession oder Bewilligung besteht kein Anspruch.
 
 Art. 10
@@ -186,7 +189,11 @@ erhöht werden, auch wenn die Nutzung nachträglich konzessioniert oder bewillig
 Art. 17
 Nachträgliche Einschränkung von Nutzungsrechten
 1 Nutzungsrechte können zur Wahrung wichtiger öffentlicher Interessen nachträglich eingeschränkt werden.
-2 Vorübergehende Nutzungseinschränkungen sind zu dulden, sofern sie aus im öffentlichen Interesse liegenden Gründen notwendig werden.
+2 Vorübergehende Nutzungseinschränkungen sind zu dulden, sofern sie aus im öffentlichen Interesse liegenden Gründen notwendig
+
+1/2005
+
+werden.
 
 III.
 
@@ -222,7 +229,6 @@ Konzessionspflicht
 1 Grundwasserentnahmen sowie Eingriffe und Veränderungen innerhalb des Grundwasserleiters bedürfen einer Konzession des zuständigen
 
 Departementes.
-
 2 Vorübergehende bauliche Veränderungen im Grundwasserleiter sowie Untersuchungen, insbesondere Sondierungen und Pumpversuche, die
 
 nur geringfügige Einwirkungen auf nutzbare Wasservorkommen erwarten lassen, bedürfen einer Bewilligung.
@@ -271,6 +277,7 @@ Gemeinden, Korporationen oder Privaten, soweit solche nachgewiesen sind.
 
 auszuüben.
 3 Internationale und interkantonale Vereinbarungen bleiben vorbehalten.
+1/2005
 
 Art. 26
 Fischereiberechtigung und Gebühren
@@ -299,6 +306,7 @@ Unterhalt
 Ufer den Gemeinden. Diese können Vorschriften über den Unterhalt der Gewässer erlassen. Sie regeln insbesondere die Pflichten der
 Anstösserinnen und Anstösser und die Tragung der Unterhaltskosten.
 2 Die Unterhaltspflicht bei Gewässern längs der Kantonsgrenze obliegt - vorbehältlich den privatrechtlichen Verpflichtungen - dem Kanton.
+
 3 Zum Gewässerunterhalt gehören die zur Erhaltung des Bettes und der Ufer normalerweise erforderlichen Arbeiten, wie kleinere Reparaturen
 
 und Ufersicherungen, Pflege der Uferbestockung sowie Räumungs- und Reinigungsarbeiten.
@@ -332,6 +340,7 @@ Kantonsbeiträge
 allfälligen zusätzlichen Kosten leisten.
 3 Kein Anspruch besteht, wenn Massnahmen gesetzlich oder durch Anordnung vorgeschrieben sind.
 4 Der Regierungsrat regelt die Anspruchsvoraussetzungen, die Bei-tragssätze und die Folgen bei ungerechtfertigtem Bezug.
+1/2007
 
 Art. 32
 Aufhebung von Eindolungen
@@ -371,14 +380,14 @@ Ausführungsbestimmungen, Aufsicht
 1 Der Regierungsrat erlässt die nötigen Ausführungsvorschriften.
 2 Er setzt die Gebührentarife nach den Kriterien von Art. 15 im Rahmen von Fr. 20.-- bis Fr. 20'000.-- fest.
 3 Er übt die Aufsicht über den Vollzug dieses Gesetzes aus.
+
 4 Die zuständigen Behörden erarbeiten die für den Vollzug erforderlichen Grundlagen. Zu diesem Zweck können sie Messungen und
 
 Probeentnahmen in und an Gewässern vornehmen.
 Art. 36
 Strafbestimmung
 1 Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder Nebenbestimmungen von Konzessionen und Bewilligungen verletzt,
-
-wird mit Haft oder Busse bis Fr. 50'000.-- bestraft.
+wird mit Busse 4) bis Fr. 50'000.-- bestraft.
 2 Wer fahrlässig handelt, wird mit Busse bis Fr. 5'000.-- bestraft.
 
 VIII. Schluss- und Übergangsbestimmungen
@@ -413,3 +422,6 @@ Amtsblatt 1998, S. 1851
 2) Amtsblatt 1998, S. 1851.
 3) Fassung gemäss G vom 16. August 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1199, S. 1880).
+4) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 913, S. 1545).
+1/2007
