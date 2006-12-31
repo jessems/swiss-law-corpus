@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.124.1"
 title: "Gesetz über das bäuerliche Boden- und Pachtrecht"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/121403/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/121414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21949"
 format: "pdf"
 ---
@@ -24,9 +24,9 @@ I. Bodenrecht
 1. Allgemeine Bestimmungen
 Art. 1
 Ausdehnung des Geltungsbereichs
-In den Bergzonen nach Viehwirtschaftskataster und in der voralpinen Hügelzone finden die Bestimmungen
-des BGBB über die landwirtschaftlichen Gewerbe auch Anwendung für eine Gesamtheit von
-landwirtschaftlichen Grundstücken, Bauten und Anlagen, die als Grundlage der landwirtschaftlichen
+In den Bergzonen nach Viehwirtschaftskataster und in der voralpinen Hügelzone finden die
+Bestimmungen des BGBB über die landwirtschaftlichen Gewerbe auch Anwendung für eine Gesamtheit
+von landwirtschaftlichen Grundstücken, Bauten und Anlagen, die als Grundlage der landwirtschaftlichen
 Produktion dient und mindestens zwei Fünftel der Arbeitskraft einer bäuerlichen Familie beansprucht.
 Art. 2
 Vorkaufsrecht der Alpgenossenschaft
@@ -36,10 +36,12 @@ Nutzungsrechten an geseyeten Alpen ein Vorkaufsrecht zu.
 2 Dieses Vorkaufsrecht entfällt
 
 a
-b
 
 wenn die Käuferin oder der Käufer bereits Eigentum an Anteils- oder Nutzungsrechten der
 betreffenden Alp hat und Selbstbewirtschafterin oder Selbstbewirtschafter ist sowie
+
+b
+
 wenn das Anteils- oder Nutzungsrecht zusammen mit einem landwirtschaftlichen Gewerbe
 verkauft wird.
 
@@ -63,14 +65,14 @@ Einsichtsrecht
 Die oder der mit der Beurkundung eines Vertrags über den bewilligungspflichtigen Erwerb eines
 landwirtschaftlichen Gewerbes oder Grundstückes im Sinne von Artikel 61 ff. BGBB [SR 211.412.11]
 beauftragte Notarin oder Notar ist mit Zustimmung der Vertragsparteien berechtigt, bei der zuständigen
-Stelle der Volkswirtschaftsdirektion die vorhandenen Daten über die interessierenden Betriebsverhältnisse
 
+Stelle der Volkswirtschaftsdirektion die vorhandenen Daten über die interessierenden Betriebsverhältnisse
 einzusehen.
 Art. 5a [Eingefügt am 16. 6. 1997]
 Abgabefreiheit
-1 Bei Grenzverbesserungen gemäss Artikel 57 BGBB [SR 211.412.11] sowie beim Tausch zum Zwecke der
+1 Bei Grenzverbesserungen gemäss Artikel 57 BGBB [SR 211.412.11] sowie beim Tausch zum Zwecke
 
-Arrondierung landwirtschaftlicher Grundstücke werden keine öffentlichen Abgaben wie
+der Arrondierung landwirtschaftlicher Grundstücke werden keine öffentlichen Abgaben wie
 Handänderungssteuern, Grundbuchgebühren und dergleichen erhoben.
 2 Hinsichtlich der Vermögenssteuerpflicht gelten die Vorschriften des Steuerrechts über den
 
@@ -78,20 +80,26 @@ Steueraufschub.
 2. Vollzugsbehörden
 Art. 6
 Regierungsstatthalteramt
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter des Amtsbezirkes, in welchem der wertvollere
+1 Die Regierungsstatthalterin oder der Regierungsstatthalter des Amtsbezirkes, in welchem der
 
-Teil der Sache liegt,
+wertvollere Teil der Sache liegt,
 a
-b
-c
-d
 
 erteilt Ausnahmen vom Realteilungs- und Zerstückelungsverbot gemäss Artikel 58 ff. BGBB [SR
-211.412.11] ;
+211.412.11];
+
+b
+
 bewilligt den Erwerb landwirtschaftlicher Gewerbe und landwirtschaftlicher Grundstücke gemäss
 Artikel 61 ff. BGBB;
+
+c
+
 bewilligt die Überschreitung der Belastungsgrenze bei Aufnahme eines Darlehens gemäss Artikel
 76 BGBB und
+
+d
+
 ordnet die Anmerkung im Grundbuch gemäss Artikel 86 BGBB an.
 
 2 Im Bewilligungsverfahren gemäss Absatz 1 Buchstabe b und im Feststellungsverfahren gemäss Artikel
@@ -100,12 +108,12 @@ ordnet die Anmerkung im Grundbuch gemäss Artikel 86 BGBB an.
 Personen einzureichen, denen der Entscheid im Sinne von Artikel 83 Absatz 2 BGBB mitzuteilen ist.
 Art. 7
 Volkswirtschaftsdirektion
-Die zuständige Stelle der Volkswirtschaftsdirektion ist Aufsichtsbehörde im Sinne von Artikel 90 Buchstabe
-b BGBB [SR 211.412.11] .
+Die zuständige Stelle der Volkswirtschaftsdirektion ist Aufsichtsbehörde im Sinne von Artikel 90
+Buchstabe b BGBB [SR 211.412.11].
 Art. 8
 Finanzdirektion
 Die zuständige Stelle der Finanzdirektion ist die Behörde für die vorläufige Schätzung sowie für die
-Schätzung oder Genehmigung des Ertragswertes im Sinne von Artikel 87 BGBB [SR 211.412.11] .
+Schätzung oder Genehmigung des Ertragswertes im Sinne von Artikel 87 BGBB [SR 211.412.11].
 II. Pachtrecht
 1. Allgemeine Bestimmungen
 Art. 9
@@ -113,11 +121,15 @@ Geltungsbereich
 1 Die Bestimmungen über die landwirtschaftliche Pacht gelten nicht
 
 a
-b
-c
 
 für Rebgrundstücke unter neun Aren,
+
+b
+
 für Grundstücke ohne Gebäude unter 25 Aren sowie
+
+c
+
 für die Verpachtung von weniger als fünf Anteils- oder Nutzungsrechten an einer Alp.
 
 2 Die bundesrechtlichen Vorschriften über die Zusammenrechnung mehrerer verpachteter Grundstücke
@@ -126,6 +138,7 @@ und über Umgehungsgeschäfte gelten sinngemäss für Anteils- und Nutzungsrecht
 Art. 10
 Vorpachtrecht der Nachkommen
 1. Vorpachtberechtigung
+
 1 Wird ein Gewerbe verpachtet, das ganz oder dessen wertvollerer Teil im Kanton Bern liegt, haben die
 
 Nachkommen der Verpächterin oder des Verpächters ein Vorpachtrecht im Sinne von Artikel 5 LPG [SR
@@ -136,10 +149,12 @@ abgeschlossen worden ist.
 3 Das Vorpachtrecht entfällt, wenn
 
 a
-b
 
 die Verpächterin oder der Verpächter das Gewerbe an einen anderen Nachkommen verpachtet
 oder
+
+b
+
 die Verpachtung an den Nachkommen für die Verpächterin oder den Verpächter unzumutbar ist.
 
 Art. 11
@@ -175,10 +190,12 @@ Einspracheberechtigte Behörden
 
 Einsprache erheben
 a
-b
 
 die Gemeinde, in deren Gebiet [Fassung vom 16. 6. 1997] die Pachtsache ganz oder teilweise
 liegt, sowie
+
+b
+
 die Regierungsstatthalterin oder der Regierungsstatthalter des Amtsbezirkes, in welchem die
 Pachtsache ganz oder teilweise liegt.
 
@@ -187,16 +204,24 @@ Volkswirtschaftsdirektion
 1 Die zuständige Stelle der Volkswirtschaftsdirektion
 
 a
-b
-c
-d
-e
 
 erteilt die Bewilligung zur Abkürzung der Pacht- und Fortsetzungsdauer;
+
+b
+
 passt auf Antrag die Pachtzinse den veränderten Verhältnissen gemäss Artikel 10 ff. LPG [SR
 221.213.2] an;
+
+c
+
 erteilt die Bewilligung zur parzellenweisen Verpachtung von Gewerben oder von Teilen davon;
+
+d
+
 entscheidet über Einsprachen gegen die Zupacht eines Gewerbes oder Grundstückes;
+
+e
+
 erteilt die Pachtzinsbewilligung für Gewerbe und
 
 f
@@ -233,12 +258,13 @@ Zivilrechtspflege
 
 211.412.11] erfolgt nach den Verfahrensvorschriften betreffend die Ermächtigung des Ehegatten bei
 
-Rechtsgeschäften über die Wohnung der Familie.
+Rechtsgeschäften über die Wohnung der Familie beziehungsweise der eingetragenen Partnerin oder des
+eingetragenen Partners bei Rechtsgeschäften über die gemeinsame Wohnung. [Fassung vom 8. 9. 2005]
 Art. 19
 Verwaltungsrechtspflege
-1 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann unter Vorbehalt von Absatz 2
+1 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann unter Vorbehalt von Absatz
 
-bei der Volkswirtschaftsdirektion Beschwerde geführt werden.
+2 bei der Volkswirtschaftsdirektion Beschwerde geführt werden.
 2 Gegen Verfügungen der zuständigen Stelle der Finanzdirektion im Sinne von Artikel 8 kann bei der
 
 Steuerrekurskommission Beschwerde geführt werden. Diese entscheidet kantonal letztinstanzlich.
@@ -255,11 +281,12 @@ IV. Schlussbestimmungen
 Art. 21
 Änderung von Erlassen
 Folgende Erlasse werden geändert
+
 1. Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen
 Zivilgesetzbuches (EG ZGB): [BSG 211.1]
 2. Gesetz vom 13. November 1978 über Bodenverbesserungen und landwirtschaftliche
-Hochbauten [BSG 913.1] (Meliorationsgesetz):
-
+Hochbauten [Aufgehoben durch G vom 16. 6. 1997 über das Verfahren bei Boden- und
+Waldverbesserungen; BSG 913.1](Meliorationsgesetz):
 Art. 22
 Aufhebung bisherigen Rechts
 Das Gesetz vom 5. Dezember 1986 über das landwirtschaftliche Bodenrecht wird aufgehoben.
@@ -270,13 +297,15 @@ Bern, 21. Juni 1995
 Im Namen des Grossen Rates
 Der Präsident: Emmenegger
 Der Vizestaatsschreiber: Krähenbühl
-RRB Nr. 3301 vom 29. November 1995: Inkraftsetzung
-auf den 1. Januar 1996
-Vom Eidgenössischen Justiz- und Polizeidepartement
-genehmigt am 13. November 1995
+RRB Nr. 3301 vom 29. November 1995: Inkraftsetzung auf den 1. Januar 1996
+Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 13. November 1995
 Anhang
-21. 6. 1995 G BAG 95-109, in Kraft am 1. 1. 1996.
+21.6.1995 G
+BAG 95–109, in Kraft am 1. 1. 1996.
 Änderungen
-16. 6. 1997 G Kantonales Landwirtschaftsgesetz, BAG 97-126 (Art. 55), in Kraft am 1. 1. 1998
-16. 6. 1997 G über das Verfahren bei Boden- und Waldverbesserungen, BAG 97-128 (Art. 35), in Kraft am
-1. 1. 1998
+16.6.1997 G
+Kantonales Landwirtschaftsgesetz, BAG 97–126 (Art. 55), in Kraft am 1. 1. 1998
+16.6.1997 G
+über das Verfahren bei Boden- und Waldverbesserungen, BAG 97–128 (Art. 35), in Kraft am 1. 1. 1998
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
