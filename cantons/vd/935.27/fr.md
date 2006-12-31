@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.27"
 title: "LOI sur les entreprises de sécurité"
 lang: "fr"
-version: "2004-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f69d1c11-37d8-4ab6-a4bc-f854fca71985/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ba2f1a11-1473-491b-9dc1-c212880e95cd/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32169"
 format: "portal-html"
 ---
@@ -167,7 +167,7 @@ décrète
 
 ###### Art. 23 Disposition pénale[^17]
 
-<sup>1</sup> Les contraventions à la présente loi et à ses dispositions d'application sont punies des arrêts ou de l'amende.
+<sup>1</sup> Les contraventions à la présente loi et à ses dispositions d'application sont punies de l'amende.
 
 <sup>2</sup> La loi sur les contraventions[^18] est applicable.
 
