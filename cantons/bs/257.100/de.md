@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.100"
 title: "Strafprozessordnung des Kantons Basel-Stadt"
 lang: "de"
-version: "2003-06-29"
-source: "https://www.lexfind.ch/tolv/13869/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/13876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3351"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ Strafprozessordnung
 Strafprozessordnung des Kantons Basel-Stadt
 
 Inhalt
-
 Erster Teil: Allgemeine Bestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 7
@@ -39,9 +38,9 @@ Verfahrensleitung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 7
 7
 7
-7
 8
 8
+9
 9
 9
 9
@@ -49,11 +48,11 @@ Verfahrensleitung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 II. Rechtshilfe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-9
+10
 
 Rechtsgrundlage, Zuständigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-9
+10
 
 III. Parteien, Verteidigung, Vertretung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -74,7 +73,6 @@ ordentlichen Verfahren und der Parteien im Privatklageverfahren . . . . .
 10
 11
 11
-12
 12
 12
 
@@ -108,8 +106,10 @@ Sitzungspolizei . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 14
 14
 
+12
+
 1
-1. 10. 2003 65
+1. 1. 2007 75
 
 257.100
 
@@ -141,7 +141,7 @@ Kostenpflicht anderer Verfahrensbeteiligter . . . . . . . . . . . . . . . . . . 
 16
 16
 16
-16
+17
 
 VIII. Entschädigung wegen ungerechtfertigter Strafverfolgung, Parteientschädigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -153,18 +153,18 @@ Parteientschädigungen im Zivilpunkt . . . . . . . . . . . . . . . . . . . . . .
 
 17
 17
-17
+18
 
 IX. Beweismittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-17
+18
 
 a. protokoll, sachliche beweismittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Protokoll . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Sachliche Beweismittel, Urkunden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-17
-17
+18
+18
 18
 
 b. befragung der angeschuldigten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -173,7 +173,7 @@ Durchführung der Befragung . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 18
 18
-18
+19
 
 c. zeuginnen, zeugen und auskunftspersonen . . . . . . . . . . . . . . . . . . . . . .
 Zeugnispflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -191,8 +191,6 @@ Schriftliche Auskunft statt Befragung von Zeuginnen und Zeugen . . . . . . .
 19
 19
 19
-19
-20
 20
 20
 20
@@ -200,12 +198,14 @@ Schriftliche Auskunft statt Befragung von Zeuginnen und Zeugen . . . . . . .
 21
 21
 21
+21
+22
 
 d. augenschein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Voraussetzungen und Durchführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-21
-21
+22
+22
 
 e. sachverständige, übersetzerinnen und übersetzer . . . . . . . . . . . . . . .
 Beiziehung von Sachverständigen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -218,8 +218,8 @@ Entschädigung von Sachverständigen, Übersetzerinnen und Übersetzern
 22
 22
 22
-22
-22
+23
+23
 23
 23
 
@@ -231,7 +231,7 @@ Strafprozessordnung
 
 X. Zwangsmassnahmen, Grundrechtseingriffe . . . . . . . . . . . . . . . . . . . . . . .
 
-23
+24
 
 a. vorladung, vorführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Verpflichtende Wirkung der Vorladung . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -241,20 +241,20 @@ Hinderung, Säumnisfolgen . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Vorführung, Voraussetzungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Vorführungsbefehl und dessen Vollzug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-23
-23
-23
-23
 24
 24
 24
+24
+24
+24
+25
 
 b. vorläufige festnahme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Voraussetzungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Einvernahme, Zuführung an die Haftrichterin oder den Haftrichter . . . . .
 
-24
-24
+25
+25
 25
 
 c. untersuchungshaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -265,19 +265,19 @@ Haftdauer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Vollzug der Haft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Abwendung der Untersuchungshaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-25
-25
-25
+26
 26
 26
 26
 27
+27
+28
 
 d. vorläufiger vollzug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Vorläufiger Vollzug einer Strafe oder Massnahme . . . . . . . . . . . . . . . . . . . .
 
-27
-27
+29
+29
 
 e. andere zwangsmassnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Erkennungsdienstliche Behandlung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -291,17 +291,17 @@ Aufhebung der Beschlagnahme . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Selbständiges Verfahren auf richterliche Konfiskation . . . . . . . . . . . . . . . . .
 Zuständigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-28
-28
-28
-28
+29
 29
 29
 30
 30
+30
 31
 31
-31
+32
+32
+32
 
 f. geheime überwachung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Voraussetzungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -310,25 +310,25 @@ Dauer der Überwachung, Vernichtung von Aufzeichnungen . . . . . . . . . . . .
 Zufallsfunde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Orientierung der Betroffenen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-32
-32
-32
 33
 33
-33
+34
+34
+34
+35
 
 g. einsatz verdeckter ermittlerinnen und ermittler . . . . . . . . . . . . . . . .
 Voraussetzungen und Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Zuständigkeit und Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Geheimhaltung in der Hauptverhandlung . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-34
-34
-34
-34
+35
+35
+35
+36
 
 3
-1. 10. 2003 65
+1. 1. 2007 75
 
 257.100
 
@@ -336,15 +336,15 @@ Strafprozess · Rechtshilfe · Opferhilfe
 
 Zweiter Teil: Das Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-35
+36
 
 I. Ordentliches Verfahren auf öffentliche Klage . . . . . . . . . . . . . . . . . . . . . .
 
-35
+36
 
 Anwendungsbereich . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-35
+36
 
 a. vorverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Zweck und Zuständigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -360,7 +360,7 @@ Grundsatz und Ausnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 4. Rechte der Parteien . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Orientierung über Parteirechte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Information und Akteneinsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Recht auf Antragsellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Recht auf Antragstellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Verkehr der verhafteten Person mit ihrer Verteidigerin oder ihrem Verteidiger . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Teilnahme an Beweiserhebungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Teilnahme der Verteidigerin oder des Verteidigers an Einvernahmen der
@@ -372,11 +372,6 @@ Vorläufige Einstellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Erhebung der Anklage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Inhalt der Anklageschrift . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-35
-35
-35
-35
-35
 36
 36
 36
@@ -385,16 +380,21 @@ Inhalt der Anklageschrift . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 37
 37
 37
-37
-37
-
+38
+38
+38
+38
+38
 38
 39
-39
-39
+
 40
 40
 40
+40
+41
+41
+41
 
 b. hauptverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Vorbereitung der Hauptverhandlung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -419,10 +419,6 @@ Zustellung des Dispositivs . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Ausfertigung des begründeten Urteils . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Möglichkeit der Zweiteilung der Hauptverhandlung . . . . . . . . . . . . . . . . . .
 
-40
-40
-40
-41
 41
 41
 41
@@ -432,20 +428,24 @@ Möglichkeit der Zweiteilung der Hauptverhandlung . . . . . . . . . . . . . . . 
 43
 43
 43
-43
+44
+44
 44
 44
 45
 45
 46
 46
-46
-46
+47
+47
+47
+48
+48
 
 4
 
-38
-38
+39
+39
 
 Strafprozessordnung
 
@@ -453,7 +453,7 @@ Strafprozessordnung
 
 II. Besondere Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-47
+49
 
 a. verzeigungsverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Übermittlung von Meldungen und Anzeigen . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -467,27 +467,28 @@ Strafbefehl als Urteil . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Hauptverhandlung über die Verzeigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Verfahren vor den Einzelrichterinnen und Einzelrichtern in den Landgemeinden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-47
-47
-47
-47
-48
-48
 49
 49
 49
 49
 50
+51
+51
+51
+51
+51
+52
 
 b. direkte bussenerhebung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Direkte Bussenerhebung durch Polizeiorgane . . . . . . . . . . . . . . . . . . . . . . . .
 
-50
-50
+52
+52
 
 c. privatklageverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Anwendungsbereich . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Öffentliche Klage statt Privatklage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Verfahren auf öffentliche Klage oder Verzeigungsverfahren statt
+Privatklage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Subsidiäre Geltung der Vorschriften über das ordentliche Verfahren . . . . .
 Einreichung der Privatklage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Sicherstellungspflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -502,15 +503,6 @@ Widerklage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Nichterscheinen einer Partei zur Hauptverhandlung . . . . . . . . . . . . . . . . . .
 Verfahrenskosten, Parteientschädigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-51
-51
-51
-51
-51
-52
-52
-52
-52
 53
 53
 53
@@ -518,6 +510,15 @@ Verfahrenskosten, Parteientschädigung . . . . . . . . . . . . . . . . . . . . .
 54
 54
 54
+55
+55
+55
+56
+56
+56
+56
+56
+57
 
 d. verfahren gegen abwesende . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Ermittlungsverfahren und Anklage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -526,26 +527,26 @@ Rechtsmittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aufhebung des Kontumazurteils . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Anwendung auf Verzeigungs- und Privatklageverfahren . . . . . . . . . . . . . . .
 
-54
-54
-55
-55
-55
-55
+57
+57
+57
+57
+58
+58
 
 III. Rechtsmittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-56
+59
 
 a. allgemeine bestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Einreichung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Begrenzung und Ausdehnung des Rechtsmittelverfahrens . . . . . . . . . . . . .
 Kosten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-56
-56
-56
-56
+59
+59
+59
+59
 
 b. einsprache gegen strafverfolgungsmassnahmen und rekurs
 gegen einspracheentscheide, strafverfolgungsmassnahmen und
@@ -554,13 +555,13 @@ Einsprache . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Rekursgegenstand . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Rekurslegitimation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-57
-57
-57
-57
+60
+60
+60
+60
 
 5
-1. 10. 2003 65
+1. 1. 2007 75
 
 257.100
 
@@ -571,15 +572,15 @@ Wirkung von Einsprache und Rekurs . . . . . . . . . . . . . . . . . . . . . . . 
 Zuständigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Verfahren und Entscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-57
-58
-58
-58
+60
+61
+61
+61
 
 c. appellation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Anfechtungsgegenstand . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Legitimation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Beschränkungen der Legitimation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Beschränkungen der Appellation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Wirkung der Appellation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Frist und Form der Appellationserklärung . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Verzicht und Rückzug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -589,33 +590,33 @@ Hauptverhandlung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Ausbleiben der Parteien in der Hauptverhandlung . . . . . . . . . . . . . . . . . . . .
 Urteil des Appellationsgerichts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-59
-59
-59
-59
-59
-60
-60
-60
-60
-61
-61
-61
+62
+62
+62
+63
+63
+63
+63
+63
+64
+64
+64
+65
 
 d. beschwerden an das appellationsgericht . . . . . . . . . . . . . . . . . . . . . . . .
 Beschwerden gegen richterliche Anordnungen vor der Hauptverhandlung
 Beschwerden gegen Entscheide der Präsidentin oder des Präsidenten der
 Rekurskammer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Beschwerden gegen appellable Urteile . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Beschwerden gegen inappellable Urteile . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Beschwerdeverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Beurteilung der Beschwerde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-62
-62
-62
-62
-62
-63
+65
+65
+65
+66
+66
+66
 
 e. wiederaufnahme des verfahrens . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Voraussetzungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -626,18 +627,18 @@ Entscheidung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Anfechtung des ablehnenden Entscheides . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aufhebung des Zivilurteils . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-63
-63
-64
-64
-64
-64
-65
-65
+67
+67
+67
+67
+68
+68
+68
+68
 
 IV. Urteilsvollzug, richterliche Entscheide nach der Urteilsfällung . . . . . .
 
-65
+69
 
 Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aufschub und Unterbrechung von Strafen und Massnahmen . . . . . . . . . . .
@@ -649,27 +650,27 @@ Verfügungen über eingezogene und verfallene Gegenstände . . . . . . . . . . .
 Vollstreckung des Entschädigungsurteils und des Kostenentscheides . . . . .
 Erläuterung von Urteilen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-65
-66
-66
-66
-67
-67
-67
-68
-68
+69
+69
+69
+70
+70
+70
+71
+71
+71
 
 V. Änderung und Aufhebung bisherigen Rechts, Übergangs- und Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-68
+72
 
 Änderung und Aufhebung bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . .
 Übergangsbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-68
-69
-69
+72
+72
+72
 
 6
 
@@ -688,7 +689,7 @@ Geltungsbereich des Gesetzes
 Beurteilung von strafbaren Handlungen sowie für die Rechtshilfe in
 Strafsachen durch die Behörden des Kantons Basel-Stadt.
 2
-Das Gesetz über die Jugendstrafrechtspflege bleibt vorbehalten.
+Das Gesetz über die Jugendstrafrechtspflege1) bleibt vorbehalten.
 Örtliche und sachliche Zuständigkeit
 § 2. Die örtliche Zuständigkeit der kantonalen Behörden bestimmt
 sich nach den Vorschriften des Schweizerischen Strafgesetzbuches und
@@ -708,19 +709,22 @@ von Straftaten ermächtigt sind, sind sie auch zur Vornahme der notwendigen Mass
 2
 Im späteren Verlauf des Verfahrens kann die Kantonspolizei von den
 anderen Strafverfolgungsbehörden nach Bedarf beigezogen werden.
-Staatsanwaltschaft
-§ 4. Die Staatsanwaltschaft führt das Vorverfahren durch und entscheidet nach dessen Abschluss über Anklageerhebung oder Einstellung. Sie vertritt den Strafanspruch des Staates. Die Vorschriften über
-die besonderen Verfahren bleiben vorbehalten.
+
+1)
+
+§ 1 Abs. 2: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt die Jugendstrafprozessordnung vom 15. 11. 2006 (SG 257.500).
 
 7
-1. 10. 2003 65
+1. 1. 2007 75
 
 257.100
 
 Strafprozess · Rechtshilfe · Opferhilfe
 
+Staatsanwaltschaft
+§ 4. Die Staatsanwaltschaft führt das Vorverfahren durch und entscheidet nach dessen Abschluss über Anklageerhebung oder Einstellung. Sie vertritt den Strafanspruch des Staates. Die Vorschriften über
+die besonderen Verfahren bleiben vorbehalten.
 2
-
 Bestellung und Organisation der Staatsanwaltschaft sind im Gesetz
 über Wahl und Organisation der Gerichte und der richterlichen Beamtungen geregelt.
 Verzeigungsverfahren
@@ -731,7 +735,7 @@ Der Regierungsrat bezeichnet nach Anhörung des Gerichts für Strafsachen und de
 werden. Bei Verbrechen ist die Verfolgung im Verzeigungsverfahren
 auf die Vermögensdelikte gemäss Art. 137 StGB bis 170 StGB, mit Ausnahme des qualifizierten Diebstahls (Art. 139 Ziff. 2 und 3 StGB),
 Raub (Art. 140 StGB) und Erpressung (Art. 156 StGB), wenn diese mit
-einer Freiheitsstrafe von höchstens drei Monaten geahndet werden sollen, beschränkt.1)
+einer Freiheitsstrafe von höchstens drei Monaten geahndet werden sollen, beschränkt.2)
 3
 Die Straftaten gemäss Abs. 1 und 2 werden abweichend von den §§ 3
 und 4 von denjenigen Behörden selbständig untersucht, in deren Aufgabenbereich sie fallen. Diese Behörden entscheiden über Einstellung
@@ -745,16 +749,8 @@ Behörde das Verfahren an die Staatsanwaltschaft ab.
 5
 Der Regierungsrat bezeichnet in einer Verordnung die für die Verfolgung der Straftaten gemäss Abs. 1 und 2 zuständigen Behörden. Straftaten, für deren Verfolgung keine Behörde bezeichnet ist, werden von
 der Kantonspolizei untersucht und verzeigt.
-Haftrichterin oder Haftrichter
-§ 6. Die Haftrichterin oder der Haftrichter entscheidet auf Antrag
-der Leiterin oder des Leiters des Vorverfahrens über die Anordnung
-und die Verlängerung von Untersuchungshaft sowie über andere Massnahmen, für welche dieses Gesetz sie oder ihn zuständig erklärt.
-2
-Die Aufgabe der Haftrichterin oder des Haftrichters wird im Turnus
-von den Strafgerichtspräsidentinnen und Strafgerichtspräsidenten
-übernommen.
 
-1)
+2)
 
 8
 
@@ -764,6 +760,14 @@ Strafprozessordnung
 
 257.100
 
+Haftrichterin oder Haftrichter
+§ 6. Die Haftrichterin oder der Haftrichter entscheidet auf Antrag
+der Leiterin oder des Leiters des Vorverfahrens über die Anordnung
+und die Verlängerung von Untersuchungshaft sowie über andere Massnahmen, für welche dieses Gesetz sie oder ihn zuständig erklärt.
+2
+Die Aufgabe der Haftrichterin oder des Haftrichters wird im Turnus
+von den Strafgerichtspräsidentinnen und Strafgerichtspräsidenten
+übernommen.
 Strafbefehlsrichterin oder Strafbefehlsrichter
 § 7. Die Strafbefehlsrichterin oder der Strafbefehlsrichter entscheidet nach den Vorschriften dieses Gesetzes über Verzeigungen.
 Strafgericht
@@ -786,6 +790,13 @@ Verfahren.
 Nach einem Weiterzug des erstinstanzlichen Entscheides an das Appellationsgericht liegt die Verfahrensleitung in allen Fällen bei dessen
 Präsidentin oder Präsidenten.
 
+9
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 II. Rechtshilfe
 Rechtsgrundlage, Zuständigkeit
 § 11. Der Rechtshilfeverkehr mit anderen Kantonen, dem Bund und
@@ -796,13 +807,6 @@ Soweit nicht eine andere Regelung gesetzlich vorgesehen oder vertraglich vereinb
 3
 Wird Rechtshilfe gewährt, so sind die Verfahrensbestimmungen des
 vorliegenden Gesetzes zu beachten.
-
-9
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
 
 III. Parteien, Verteidigung, Vertretung
 Parteien
@@ -831,12 +835,6 @@ Unerfahrenheit, der schwierigen Sach- oder Rechtslage oder aus anderen Gründen 
 ist, dass weder die Verbeiständung durch die gesetzliche Vertreterin
 oder den gesetzlichen Vertreter noch der Beizug einer Übersetzerin
 oder eines Übersetzers genügt.
-2
-Wenn eine Freiheitsstrafe von mehr als 18 Monaten oder eine freiheitsentziehende Massnahme nach den Umständen zu erwarten oder
-beantragt ist, fordert die Verfahrensleitung die angeschuldigte Person
-auf, sich durch eine Verteidigerin oder einen Verteidiger verbeiständen
-zu lassen. Kommt sie dieser Aufforderung nicht nach, so gibt ihr die
-Präsidentin oder der Präsident für die Hauptverhandlung eine Verteidigerin oder einen Verteidiger bei.
 
 10
 
@@ -844,14 +842,21 @@ Strafprozessordnung
 
 257.100
 
+2
+
+Wenn eine Freiheitsstrafe von mehr als zwei Jahren oder eine freiheitsentziehende Massnahme nach den Umständen zu erwarten oder
+beantragt ist, fordert die Verfahrensleitung die angeschuldigte Person
+auf, sich durch eine Verteidigerin oder einen Verteidiger verbeiständen
+zu lassen. Kommt sie dieser Aufforderung nicht nach, so gibt ihr die
+Präsidentin oder der Präsident für die Hauptverhandlung eine Verteidigerin oder einen Verteidiger bei.3)
 Unentgeltliche Verteidigung
 § 15. Angeschuldigten, die dartun, dass sie nicht über die finanziellen
 Mittel verfügen, um für ihre Verteidigung aufzukommen, ist auf ihr Begehren eine Anwältin oder ein Anwalt zur unentgeltlichen Verteidigung beizugeben,
 a) sofern die Voraussetzungen der notwendigen Verteidigung (§ 14)
 erfüllt sind;
 b) sofern die Untersuchungshaft länger als 14 Tage dauert;
-c) sofern die zu erwartende Strafe oder Massnahme die Kompetenz
-der Einzelrichterin oder des Einzelrichters übersteigt;
+c) sofern die zu erwartende Freiheitsstrafe sechs Monate oder die zu
+erwartende Geldstrafe 180 Tagessätze übersteigt;4)
 d) sofern aus andern Gründen, namentlich wegen verwickelter Sachoder Rechtslage, eine Verbeiständung als geboten erscheint.
 2
 Im Haftverfahren ist unvermögenden Angeschuldigten im Sinne von
@@ -877,8 +882,18 @@ zuständig.
 Bei der Bezeichnung von Verteidigerinnen und Verteidigern sind
 Wünsche der Angeschuldigten nach Möglichkeit zu berücksichtigen.
 
+3)
+
+§ 14 Abs. 2 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+4)
+§ 15 Abs. 1 lit. c in der Fassung von Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr.
+05.0022.02).
+
 11
-1. 10. 2003 65
+1. 1. 2007 75
 
 257.100
 
@@ -924,15 +939,12 @@ Antragsdelikten setzt die Bestrafung einen gültigen Strafantrag voraus.
 2
 Die Vorschriften über besondere Verfahren bleiben vorbehalten.
 Beschränkungen der Ermittlungs- und Strafklagepflicht
-§ 21. Sind die Voraussetzungen von Art. 66bis StGB gegeben, so verfügt die Staatsanwältin oder der Staatsanwalt oder die für das Verfahren zuständige Behörde die Einstellung.
+§ 21.5) Sind die Voraussetzungen von Art. 52, 53 oder 54 StGB gegeben, so verfügt die Staatsanwältin oder der Staatsanwalt oder die für
+das Verfahren zuständige Behörde die Einstellung. Wird die Einstellung aufgrund von Art. 52 StGB verfügt, weil Schuld und Tatfolgen geringfügig sind, so kann die fehlbare Person verwarnt werden.
 2
-Ein Strafverfahren darf überdies eingestellt werden, wenn
-a) bei von Amtes wegen zu verfolgenden Übertretungen oder Vergehen, die gemäss § 5 Abs. 2 im Verzeigungsverfahren verfolgt werden, das Verschulden der Täterin oder des Täters oder die Folgen
-der strafbaren Handlung sehr gering sind; in solchen Fällen kann
-die fehlbare Person verwarnt werden;
-b) die strafbare Handlung für eine ohnehin zu erwartende Strafe
-oder Massnahme nicht ins Gewicht fällt oder eine weitere Strafe
-neben einer bereits rechtskräftigen Sanktion wegen Geringfügigkeit der zusätzlichen Verfehlung nicht angebracht erscheint.
+Ein Strafverfahren darf überdies eingestellt werden, wenn die strafbare Handlung für eine ohnehin zu erwartende Strafe oder Massnahme
+nicht ins Gewicht fällt oder eine weitere Strafe neben einer bereits
+rechtskräftigen Sanktion wegen Geringfügigkeit der zusätzlichen Verfehlung nicht angebracht erscheint.
 Beweisaufnahme und Beweiswürdigung
 § 22. Die Behörden der Strafrechtspflege haben zur Feststellung der
 materiellen Wahrheit die Beweisaufnahme von Amtes wegen auf alle
@@ -948,8 +960,13 @@ Beschleunigungsgebot
 Fälle von Angeschuldigten, die sich in Haft befinden, sind vordringlich
 zu behandeln.
 
+5)
+
+§ 21 in der Fassung von Abschn. II Ziff. 3 des GRB vom 15. 11. 2006 (wirksam
+seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+
 13
-1. 10. 2003 65
+1. 1. 2007 75
 
 257.100
 
@@ -977,7 +994,7 @@ Disziplinarverstoss
 oder ihm in einem Strafverfahren obliegen, ebenso wer sich ungebührlich benimmt, kann von der zuständigen Behörde mit einer Ordnungsbusse bis zu Fr. 1000.– belegt werden.
 2
 Zuständig ist die Verfahrensleiterin oder der Verfahrensleiter, während der Hauptverhandlung das Gericht. Pflichtverletzungen von Anwältinnen und Anwälten werden nach den Bestimmungen des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom
-23. Juni 2000 sowie des Advokaturgesetzes vom 15. Mai 2002 geahndet.1a)
+23. Juni 2000 sowie des Advokaturgesetzes vom 15. Mai 2002 geahndet.6)
 Sitzungspolizei
 § 28. Die Präsidentin oder der Präsident, die oder der den Vorsitz
 führt, sorgt für Ruhe und Ordnung während der Gerichtsverhandlung
@@ -988,12 +1005,12 @@ vorbehalten.
 2
 Entsprechende Befugnisse stehen im Vorverfahren der Staatsanwältin oder dem Staatsanwalt zu.
 
-1a)
-
-14
+6)
 
 § 27 Abs. 2 in der Fassung von § 29 des Advokaturgesetzes vom 15. 5. 2002
 (wirksam seit 30. 6. 2002, SG 291.100).
+
+14
 
 Strafprozessordnung
 
@@ -1033,7 +1050,7 @@ Ist die Frist für eine Einsprache oder ein Rechtsmittel versäumt worden, so mu
 Über die Wiedereinsetzung entscheidet die Behörde, für deren Verfahren die Fristbestimmung massgebend ist.
 
 15
-1. 10. 2003 65
+1. 1. 2007 75
 
 257.100
 
@@ -1057,23 +1074,29 @@ Werden mehrere Personen gemeinsam verurteilt, bestimmt das Gericht, für welchen
 Verurteilte alleine oder solidarisch mit den übrigen Verurteilten haftet.
 Das Gericht kann den Rückgriff unter Solidarschuldnerinnen und Solidarschuldnern ordnen.
 3
-Wird die angeschuldigte Person freigesprochen oder das gegen sie geführte Verfahren eingestellt, trägt in der Regel der Staat die Verfahrenskosten. Diese können ihr aber ganz oder teilweise auferlegt werden, soweit sie das Strafverfahren durch ein strafrechtlich vorwerfbares
-Verhalten veranlasst oder erschwert hat.
-Kostenpflicht anderer Verfahrensbeteiligter
-§ 36. Wer Anzeige erstattet oder Strafantrag gestellt hat, kann bei
-Freispruch oder Einstellung des Verfahrens ganz oder teilweise zur
-Übernahme der Kosten verpflichtet werden, wenn sie oder er das Verfahren durch ein strafrechtlich vorwerfbares Verhalten veranlasst oder
-erschwert hat.
-2
-Wer Zivilklage erhebt, hat, wenn diese abgewiesen oder auf den
-Zivilweg verwiesen wird, die durch die Behandlung des Zivilpunktes
-entstandenen Kosten zu tragen.
+Wird die angeschuldigte Person freigesprochen oder das gegen sie geführte Verfahren eingestellt, trägt in der Regel der Staat die Verfahrenskosten. Diese können ihr aber ganz oder teilweise auferlegt werden, soweit sie das Strafverfahren durch ein strafprozessual vorwerfbares Verhalten veranlasst oder erschwert hat.7)
+
+7)
+
+§ 35 Abs. 3 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
 
 16
 
 Strafprozessordnung
 
 257.100
+
+Kostenpflicht anderer Verfahrensbeteiligter
+§ 36. Wer Anzeige erstattet oder Strafantrag gestellt hat, kann bei
+Freispruch oder Einstellung des Verfahrens ganz oder teilweise zur
+Übernahme der Kosten verpflichtet werden, wenn sie oder er das Verfahren durch ein strafprozessual vorwerfbares Verhalten veranlasst
+oder erschwert hat.8)
+2
+Wer Zivilklage erhebt, hat, wenn diese abgewiesen oder auf den
+Zivilweg verwiesen wird, die durch die Behandlung des Zivilpunktes
+entstandenen Kosten zu tragen.
 
 VIII. Entschädigung wegen ungerechtfertigter Strafverfolgung,
 Parteientschädigung
@@ -1085,7 +1108,8 @@ Kosten für die Rechtsvertretung und allfällige anderweitige Nachteile
 zuzusprechen (Schadenersatz und angemessene Genugtuung).
 2
 Die Entschädigung kann verweigert oder herabgesetzt werden, wenn
-die oder der Angeschuldigte durch ein strafrechtlich vorwerfbares Verhalten das Strafverfahren veranlasst oder erschwert hat.
+die oder der Angeschuldigte durch ein strafprozessual vorwerfbares
+Verhalten das Strafverfahren veranlasst oder erschwert hat.9)
 Zuständigkeit und Frist
 § 38. Die Behörde, welche den das Verfahren abschliessenden Entscheid fällt, urteilt auch über das Entschädigungsbegehren der oder des
 Angeschuldigten. Bei Einstellung des Verfahrens durch die Staatsanwaltschaft oder eine andere untersuchende Behörde (§ 5) wird das Entschädigungsbegehren von der Präsidentin oder vom Präsidenten der
@@ -1094,6 +1118,24 @@ Einstellungsbehörde festgesetzte Entschädigung nicht als genügend erachtet.
 2
 Das Begehren ist binnen 30 Tagen nach Eintritt der Rechtskraft des
 Freispruches oder Einstellungsbeschlusses einzureichen.
+
+8)
+
+§ 36 Abs. 1 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+9)
+§ 37 Abs. 2 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+17
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Parteientschädigungen im Zivilpunkt
 § 39. Wird über den geltend gemachten privatrechtlichen Anspruch
 im Strafverfahren geurteilt und verlangt die Zivilklägerin oder der Zivilkläger oder die oder der Angeschuldigte von der Gegenpartei eine
@@ -1109,16 +1151,7 @@ mitwirkenden Personen sowie die wesentlichen Aussagen und Feststellungen Aufschl
 Protokolle über Befragungen im Vorverfahren sind von der oder
 dem Befragten auf ihre Richtigkeit zu prüfen und zu unterzeichnen.
 Weigert sich jemand, ein Protokoll zu unterschreiben, so ist die Weigerung und ihre Begründung festzuhalten.
-
-17
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 3
-
 Jedes Protokoll und jeder Akteneintrag über Vorgänge während des
 Strafverfahrens ist von der oder dem Protokollierenden zu unterzeichnen.
 4
@@ -1137,6 +1170,12 @@ ihnen vor der ersten Befragung mitzuteilen. Verweigert jemand die
 Aussage, so ist dies mit der allfälligen Begründung in den Akten zu vermerken. Das Verfahren wird fortgesetzt.
 2
 Die Verweigerung der Auskunft und die Erteilung unrichtiger Auskunft darf nicht als Disziplinarverstoss geahndet werden.
+18
+
+Strafprozessordnung
+
+257.100
+
 Durchführung der Befragung
 § 43. Angeschuldigte sind durch klare und unverfängliche Fragen zu
 veranlassen, den Sachverhalt wahrheitsgemäss darzustellen. Versprechungen, Drohungen, Zwangsmittel oder unwahre Angaben dürfen
@@ -1149,12 +1188,6 @@ stellen.
 3
 Wenn der Stand der Ermittlungen und die Art der in Frage stehenden
 Straftat dies rechtfertigen, sind die Angeschuldigten über ihre persönlichen Verhältnisse zu befragen.
-
-18
-
-Strafprozessordnung
-
-257.100
 
 c. zeuginnen, zeugen und auskunftspersonen
 Zeugnispflicht
@@ -1176,11 +1209,23 @@ b) die Blutsverwandten und Verschwägerten der Angeschuldigten in
 gerader Linie, ihre Geschwister, Schwägerinnen und Schwäger,
 Stiefeltern, Stiefgeschwister und Stiefkinder, Adoptiveltern und
 Adoptivkinder, Pflegeeltern und Pflegekinder;
-c) die Person, die mit der oder dem Angeschuldigten verlobt ist oder
-in eheähnlicher Partnerschaft zusammenlebt.
+c) die mit der oder dem Angeschuldigten durch Verlöbnis, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbundene Person.10)
 2
 Zeugnisverweigerungsrechte, die auf einer Ehe beruhen, bestehen
 auch nach Auflösung dieser Ehe.
+
+10)
+
+§ 45 Abs. 1 lit. c in der Fassung von Abschn. II. Ziff. 9. des GRB vom 18. 10.
+2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+
+19
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Zeugnisverweigerungsrecht zur Wahrung eines Amtsoder Berufsgeheimnisses
 § 46. Die gemäss Art. 320 und Art. 321 StGB zur Geheimhaltung
 verpflichteten Personen dürfen das Zeugnis verweigern, soweit ihnen
@@ -1196,14 +1241,6 @@ Abs. 1 fällt, geltend, sie habe ein Geheimnis zu wahren, das ihr auf
 Grund ihres Berufes anvertraut oder bekannt wurde, so kann sie von
 der Aussagepflicht entbunden werden, sofern das glaubhaft dargelegte
 Geheimhaltungsinteresse grösser ist als das Interesse an der Wahrheitsfindung. Im Vorverfahren entscheidet die Haftrichterin oder der Haftrichter über ein solches Begehren, nach Anklageerhebung das zuständige Gericht.
-
-19
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Zeugnisverweigerungsrecht zum Schutz gegen Nachteile
 § 47. Zeuginnen und Zeugen können das Zeugnis verweigern, wenn
 sie durch ihre Aussage nach glaubwürdiger Angabe sich oder in § 45 genannte Angehörige der Gefahr einer Strafverfolgung wegen eines Verbrechens oder Vergehens oder der ernstlichen Gefahr eines anderen
@@ -1216,6 +1253,13 @@ Unberechtigte Zeugnisverweigerung
 § 49. Zeuginnen und Zeugen, welche die Aussage ohne gesetzlichen
 Grund und trotz ausdrücklichem Hinweis auf die Rechtswidrigkeit
 ihres Verhaltens verweigern, können gemäss Art. 292 StGB wegen Ungehorsams gegen eine amtliche Verfügung bestraft werden.
+
+20
+
+Strafprozessordnung
+
+257.100
+
 Befragung der Zeuginnen und Zeugen
 § 50. Zeuginnen und Zeugen sind vor der Einvernahme auf die
 Pflicht zur wahrheitsgemässen Aussage und auf das Recht zur Zeugnisverweigerung, falls dieses in Frage kommt, sowie auf die Straffolgen
@@ -1233,19 +1277,25 @@ werden. In der gleichen Eigenschaft kann auch befragt werden, wer
 wegen besonders nahen Beziehungen zu der oder dem Angeschuldigten oder zum Prozessgegenstand als befangen erscheint (Geschädigte).
 2
 Die Auskunftsperson wird ohne Hinweis auf die Straffolgen des falschen Zeugnisses zur Wahrheit ermahnt. Sie kann nicht zur Aussage gezwungen werden. Im übrigen gelten die Vorschriften über das Zeugnisverweigerungsrecht und die Zeugeneinvernahme sinngemäss.
-
-20
-
-Strafprozessordnung
-
-257.100
-
 Schutz der Persönlichkeit von Kindern als Opfer im Strafverfahren
-§ 51a.2) Die Behörden beachten die besonderen Bestimmungen der
+§ 51a.11) Die Behörden beachten die besonderen Bestimmungen der
 Art. 10a–10c des Opferhilfegesetzes über den Schutz der Persönlichkeit von Kindern, die im Strafverfahren als Opfer mitwirken.
 Entschädigung von Zeuginnen, Zeugen und Auskunftspersonen
 § 52. Zeuginnen, Zeugen und Auskunftspersonen erhalten auf Begehren eine angemessene Entschädigung für ihren Zeitaufwand sowie
 die Vergütung der notwendigen Auslagen.
+
+11)
+
+§ 51a eingefügt durch GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002, publiziert
+am 17. 5. 2003).
+
+21
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Schriftliche Auskunft statt Befragung von Zeuginnen und Zeugen
 § 53. Wo es die Umstände rechtfertigen, kann ausnahmsweise, insbesondere von Behörden, von Beamtinnen und Beamten, Anwältinnen
 und Anwälten sowie Ärztinnen und Ärzten, die über eigene Wahrnehmungen in ihrer amtlichen oder beruflichen Stellung Auskunft zu
@@ -1261,22 +1311,10 @@ der strafbaren Handlung oder der Täterschaft finden.
 Wenn dies für die Beweisführung als nützlich erscheint, sind Photographien, Pläne, Zeichnungen, Modelle und dergleichen anzufertigen und
 den Akten beizufügen.
 
-2)
-
-§ 51a eingefügt durch GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002, publiziert
-am 17. 5. 2003).
-
-21
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 e. sachverständige, übersetzerinnen und übersetzer
 Beiziehung von Sachverständigen
 § 55. Sachverständige sind beizuziehen, wenn zur Feststellung oder
-Beurteilung von Tatsachen besondere Fachkenntnisse oder Fähigkeiten erforderlich sind, wie insbesondere bei Zweifeln über die Zurechnungsfähigkeit einer oder eines Angeschuldigten oder zur Beantwortung medizinischer oder technischer Fragen.
+Beurteilung von Tatsachen besondere Fachkenntnisse oder Fähigkeiten erforderlich sind, wie insbesondere bei Zweifeln über die Schuldfähigkeit einer oder eines Angeschuldigten oder zur Beantwortung medizinischer oder technischer Fragen.12)
 2
 Soweit nicht amtliche Sachverständige berufen werden können, hat
 die Behörde unbeteiligte Personen, die über die nötigen Kenntnisse
@@ -1289,6 +1327,19 @@ Wundschau
 § 56. In wichtigen Fällen können die Behörden unabhängig von
 einem Strafverfahren von sich aus oder auf Antrag der Gerichtsärztin
 oder des Gerichtsarztes das Gutachten der Wundschau einholen.
+
+12)
+
+22
+
+§ 55 Abs. 1 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+Strafprozessordnung
+
+257.100
+
 Befragung der Sachverständigen
 § 57. Sachverständige sind zu Beginn ihrer Tätigkeit darauf hinzuweisen, dass sie für alle Wahrnehmungen, die sie im Zusammenhang
 mit der Begutachtung machen, dem Amtsgeheimnis unterstehen. Sie
@@ -1305,13 +1356,6 @@ Einwendungen und Anträge der Parteien
 Persönlichkeitsschutz muss dabei gebührend beachtet werden.
 2
 Über Einwendungen gegen die Person der oder des Sachverständigen sowie über Anträge auf Erweiterung oder Änderung der Fragestellung entscheidet die das Gutachten anordnende Instanz.
-
-22
-
-Strafprozessordnung
-
-257.100
-
 Beiziehung von Übersetzerinnen und Übersetzern
 § 59. Sind Angeschuldigte, Zeuginnen und Zeugen, Auskunftspersonen oder Sachverständige des Deutschen nicht mächtig oder liegen
 Schriftstücke in fremder Sprache vor, so ist, soweit notwendig, eine
@@ -1325,6 +1369,13 @@ Entschädigung von Sachverständigen,
 Übersetzerinnen und Übersetzern
 § 60. Sachverständige, Übersetzerinnen und Übersetzer erhalten für
 ihre Mitwirkung eine angemessene Vergütung. Sind sie Staatsangestellte, so bleiben spezielle Regelungen vorbehalten.
+
+23
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
 
 X. Zwangsmassnahmen, Grundrechtseingriffe
 a. vorladung, vorführung
@@ -1346,14 +1397,6 @@ Vorladungsfrist
 wenn nicht wichtige Gründe eine Abkürzung rechtfertigen.
 2
 In dringenden Fällen kann eine Vorladung mündlich oder auf geeignetem Fernmeldeweg und kurzfristig erfolgen.
-
-23
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Hinderung, Säumnisfolgen
 § 64. Wer durch wichtige Gründe daran gehindert ist, der Vorladung
 Folge zu leisten, hat die vorladende Behörde unverzüglich unter Angabe des Hinderungsgrundes zu benachrichtigen.
@@ -1366,6 +1409,13 @@ Vorführung, Voraussetzungen
 entschuldigen, kann zwangsweise vorgeführt werden.
 2
 Ohne vorhergehende Vorladung kann Vorführung angeordnet werden, wenn die sofortige Befragung als unerlässlich erscheint.
+
+24
+
+Strafprozessordnung
+
+257.100
+
 Vorführungsbefehl und dessen Vollzug
 § 66. Zur Anordnung der polizeilichen Vorführung ist die Verfahrensleiterin oder der Verfahrensleiter zuständig.
 2
@@ -1378,19 +1428,13 @@ Befehl genannten Dienststelle zuzuführen.
 
 b. vorläufige festnahme
 Voraussetzungen
-§ 67. Die Organe der Kantonspolizei und die Strafverfolgungsbehörden sind berechtigt, Personen, welche einer mit Freiheitsstrafe bedrohten Tat dringend verdächtig sind, sofort vorläufig festzunehmen, wenn
-nach den Umständen das Vorliegen eines Haftgrundes (§ 69) angenommen werden muss und Gefahr im Verzuge ist.
+§ 67. Die Organe der Kantonspolizei und die Strafverfolgungsbehörden sind berechtigt, Personen, welche einer Straftat dringend verdächtig sind, sofort vorläufig festzunehmen, wenn nach den Umständen das
+Vorliegen eines Haftgrundes (§ 69) angenommen werden muss und
+Gefahr im Verzuge ist.13)
 2
 Werden Personen bei oder nach einem Verbrechen oder Vergehen
 auf frischer Tat betroffen oder verfolgt, so ist jede Person zur Festnahme befugt. Festgenommene sind unverzüglich der Kantonspolizei
 zu übergeben.
-
-24
-
-Strafprozessordnung
-
-257.100
-
 Einvernahme, Zuführung an die Haftrichterin oder den Haftrichter
 § 68. Festgenommene sind baldmöglichst zum Tatverdacht und zu
 den Gründen der Festnahme zu befragen.
@@ -1407,27 +1451,33 @@ welchen besondere Umstände dies rechtfertigen, kann die Haftrichterin oder der 
 Über ein derartiges Gesuch ist vor Ablauf der Frist zu entscheiden. Die
 gesamte Dauer der Frist darf 72 Stunden in keinem Fall übersteigen.
 
+13)
+
+§ 67 Abs. 1 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+25
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 c. untersuchungshaft
 Voraussetzungen der Untersuchungshaft (Haftgründe)
-§ 69. Gegen die angeschuldigte Person darf Untersuchungshaft angeordnet werden, wenn sie einer mit Freiheitsstrafe bedrohten Tat dringend verdächtigt ist und überdies konkrete Umstände vorliegen, die
-befürchten lassen, sie werde die Freiheit benützen:
+§ 69.14) Gegen die angeschuldigte Person darf Untersuchungshaft angeordnet werden, wenn sie eines Verbrechens, eines Vergehens oder
+einer wiederholten Tätlichkeit (Art. 126 Abs. 2 StGB) dringend verdächtigt ist und überdies konkrete Umstände vorliegen, die befürchten
+lassen, sie werde die Freiheit benützen:
 a) zur Flucht (Fluchtgefahr);
 b) zur Vereitelung der Untersuchung insbesondere durch Beeinflussung von Personen oder Verwischung von Spuren (Kollusionsgefahr) oder
-c) zur Begehung von Verbrechen oder Vergehen (Fortsetzungsgefahr).
+c) zur Begehung von Verbrechen, Vergehen oder wiederholten Tätlichkeiten (Fortsetzungsgefahr).
 Haftbefehl
 § 70. Die Anordnung von Untersuchungshaft erfolgt durch Haftbefehl.
 2
 Der Haftbefehl enthält ausser der genauen Bezeichnung der zu verhaftenden Person eine kurze Begründung der Anordnung (Tatverdacht, Haftgrund), die Angabe der Höchstdauer der Haft und den Hinweis auf das Recht der betroffenen Person, Beschwerde zu führen, jederzeit ein Haftentlassungsgesuch zu stellen sowie bei der Verlängerung der Haft eine erneute mündliche Verhandlung zu verlangen.
 3
 Verhafteten ist eine Ausfertigung des Haftbefehls zu übergeben.
-
-25
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Zuständigkeit und Verfahren
 § 71. Zur Anordnung der Untersuchungshaft sind zuständig:
 a) während des Vorverfahrens die Haftrichterin oder der Haftrichter
@@ -1438,10 +1488,24 @@ Präsident des Gerichtes, bei welchem die Sache hängig ist.
 Die Betroffenen werden vor dem Erlass des Haftbefehls im Beisein
 der Verfahrensleitung von der zuständigen Richterin oder vom zuständigen Richter in einer mündlichen Verhandlung zu Tatverdacht und
 Haftgrund angehört. Der Beizug einer Verteidigerin oder eines Verteidigers ist zulässig. Die Haftrichterin oder der Haftrichter kann die Verfahrensleitung von der Teilnahme befreien.
+
+14)
+
+26
+
+§ 69 in der Fassung von Abschn. II Ziff. 3 des GRB vom 15. 11. 2006 (wirksam
+seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+
+Strafprozessordnung
+
+257.100
+
 Haftdauer
-§ 72. Die verhaftete Person ist von der Verfahrensleiterin oder vom
+§ 72.15) Die verhaftete Person ist von der Verfahrensleiterin oder vom
 Verfahrensleiter freizulassen, sobald kein Haftgrund mehr vorliegt,
-spätestens aber bei Ablauf des Haftbefehls. Die Haft darf die voraussichtliche Dauer einer Freiheitsstrafe nicht übersteigen.
+spätestens aber bei Ablauf des Haftbefehls. Die Haftdauer darf das
+voraussichtliche Strafmass nicht übersteigen. Die Umrechnung erfolgt
+nach Art. 51 oder Art. 106 Abs. 3 StGB.
 2
 Die erstmalige Anordnung der Haft kann auf höchstens vier Wochen
 erfolgen. Erneuerungen des Haftbefehls sind stets zeitlich zu begrenzen und zwar auf höchstens zwei Monate.
@@ -1468,20 +1532,27 @@ Das Appellationsgericht und das Gericht für Strafsachen führen regelmässig Vi
 über die Behandlung der Verhafteten oder deren Gesundheitszustand
 übermitteln sie der zuständigen Behörde.
 
-26
+15)
 
-Strafprozessordnung
+§ 72 Abs. 1 in der Fassung von Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+27
+1. 1. 2007 75
 
 257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
 
 Abwendung der Untersuchungshaft
 § 74. Es kann von einer Verhaftung Umgang genommen oder die angeordnete Untersuchungshaft aufgehoben werden, wenn deren Zweck
 durch die Anordnung einer milderen Massnahme, wie zum Beispiel
 durch die Anweisung, sich in ärztliche Behandlung zu begeben, sich bei
 einer Amtsstelle periodisch zu melden, sich besonderen persönlichen
-Auflagen zu unterziehen oder eine Friedensbürgschaft gemäss Art. 57
+Auflagen zu unterziehen oder eine Friedensbürgschaft gemäss Art. 66
 des Schweizerischen Strafgesetzbuches zu leisten, erreicht werden
-kann.
+kann.16)
 2
 Ist Fluchtgefahr der einzige Haftgrund, so kann auf die Anordnung
 oder Weiterführung der Untersuchungshaft verzichtet werden, wenn
@@ -1499,6 +1570,18 @@ Verwendung verfallener Sicherheiten näher bestimmt und auch die
 eventuelle Abtretung an die Geschädigten geregelt werden. Die Verrechnung einer durch Dritte geleisteten, nicht verfallenen Realkaution
 mit den Verfahrenskosten oder mit der Urteilsgebühr ist ausgeschlossen.
 
+16)
+
+28
+
+§ 74 Abs. 1 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+Strafprozessordnung
+
+257.100
+
 d. vorläufiger vollzug
 Vorläufiger Vollzug einer Strafe oder Massnahme
 § 75. Vor der Fällung eines erstinstanzlichen Urteils kann der vorläufige Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden
@@ -1510,16 +1593,7 @@ Nach der erstinstanzlichen Verurteilung kann die Präsidentin oder
 der Präsident des urteilenden Gerichtes auf Verlangen der oder des
 Verurteilten den vorläufigen Vollzug der Strafe oder Massnahme anordnen. Ist die Sache beim Appellationsgericht hängig, so steht diese
 Befugnis dessen Präsidentin oder Präsidenten zu.
-
-27
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 3
-
 Die Verteidigungsrechte werden durch den vorläufigen Vollzug nicht
 eingeschränkt; die angeschuldigte Person untersteht jedoch im übrigen
 der für den Vollzug geltenden Ordnung.
@@ -1550,6 +1624,14 @@ eines schweren Verbrechens oder schweren Vergehens festzustellen.
 Das Zeugnisverweigerungsrecht schliesst die Vornahme einer körperlichen Untersuchung nicht aus.
 3
 Die körperliche Untersuchung ist durch eine Person gleichen Geschlechts, die Blutentnahme durch eine Medizinalperson durchzuführen.
+
+29
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Personendurchsuchung, Sachdurchsuchung
 § 78. Die Durchsuchung beweglicher Sachen und der Kleider darf
 gegen den Willen der Betroffenen nur vorgenommen werden, wenn
@@ -1557,13 +1639,6 @@ wahrscheinlich ist, dass dadurch Spuren oder der Beschlagnahme unterliegende Obj
 ist die Durchsuchung der Kleider stets zulässig.
 2
 Die Durchsuchung der Kleider ist von einer Person gleichen Geschlechts vorzunehmen.
-
-28
-
-Strafprozessordnung
-
-257.100
-
 Hausdurchsuchung
 § 79. Die Durchsuchung von Gebäuden oder anderen umschlossenen Räumen ist nur zulässig, wenn anzunehmen ist, dass dadurch die
 Feststellung einer strafbaren Handlung, das Auffinden einer oder eines
@@ -1581,7 +1656,15 @@ Durchsuchung von Papieren und Datenträgern
 § 80. Besteht die begründete Vermutung, dass sich unter Papieren
 oder Datenträgern solche befinden, welche der Beschlagnahme unterliegen, so sind sie zu durchsuchen oder zwecks Durchsuchung in Verwahrung zu nehmen. Erfolgt die Durchsuchung nicht im Rahmen einer
 Hausdurchsuchung, so ist mit Ausnahme dringender Fälle dafür ein besonderer, schriftlicher Befehl oder die Anwesenheit der Verfahrensleiterin oder des Verfahrensleiters erforderlich.
+
+30
+
+Strafprozessordnung
+
+257.100
+
 2
+
 Der Inhaberin oder dem Inhaber von Papieren oder Datenträgern ist
 wenn immer möglich Gelegenheit zu geben, sich vor der Durchsuchung
 über ihren Inhalt auszusprechen. Das Amtsgeheimnis und das Berufsgeheimnis (Art. 320/321 StGB) sowie das Zeugnisverweigerungsrecht
@@ -1590,14 +1673,6 @@ der Angehörigen gemäss § 45 sind zu wahren.
 Wird von der oder dem Berechtigten Einsprache erhoben, so werden
 die Durchsuchungsobjekte versiegelt und verwahrt. Die Haftrichterin
 oder der Haftrichter entscheidet über die Zulässigkeit der Durchsuchung.
-
-29
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Voraussetzungen der Beschlagnahme
 § 81. Mit Ausnahme der Gegenstände, die zur Wahrung eines Amtsgeheimnisses und eines Berufsgeheimnisses (Art. 320/321 StGB) oder
 wegen eines entgegenstehenden Zeugnisverweigerungsrechtes der Angehörigen gemäss § 45 nicht durchsucht werden dürfen, unterliegen der
@@ -1608,7 +1683,8 @@ b) Gegenstände und Vermögenswerte, die voraussichtlich der Einziehung unterlie
 Aus der Straftat stammende Vermögenswerte der oder des Angeschuldigten dürfen zur Sicherung der Schadensdeckung beschlagnahmt
 werden.
 3
-Ausserdem können zur Sicherung von Geldbusse und Verfahrenskosten pfändbare Vermögenswerte der oder des Angeschuldigten beschlagnahmt werden.
+Ausserdem können zur Sicherung von Geldstrafe, Busse und Verfahrenskosten pfändbare Vermögenswerte der oder des Angeschuldigten
+beschlagnahmt werden.17)
 Durchführung der Beschlagnahme
 § 82. Inhaberinnen und Inhaber beschlagnahmter Gegenstände und
 Vermögenswerte sind verpflichtet, sie auf Verlangen der zuständigen
@@ -1624,11 +1700,18 @@ diesem Fall unverzüglich über den Erlass eines Beschlagnahmebefehls.
 Über beschlagnahmte Gegenstände und Vermögenswerte ist ein
 Verzeichnis anzulegen. Die bisherige Besitzerin oder der bisherige Besitzer hat das Verzeichnis zu unterschreiben und erhält ein Doppel.
 
-30
+17)
 
-Strafprozessordnung
+§ 81 Abs. 3 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+31
+1. 1. 2007 75
 
 257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
 
 Aufhebung der Beschlagnahme
 § 83. Die Beschlagnahme ist aufzuheben, sobald der beschlagnahmte
@@ -1637,11 +1720,10 @@ der Beendigung des Verfahrens dahin.
 2
 Die einstellende Behörde oder das urteilende Gericht treffen über
 die beschlagnahmten Sachen und Werte die erforderlichen Verfügungen. Insbesondere ist über Einziehung und Verfall, nötigenfalls über
-die Einleitung eines selbständigen Verfahrens auf richterliche Konfiskation und über die Verwendung für Busse, Kosten und Schadenersatz
-zu entscheiden. Beschlagnahmte Sachen und Werte sind der früheren
-Besitzerin oder dem früheren Besitzer zurückzugeben, soweit sie
-weder eingezogen noch bestimmungsgemäss zur Deckung von Forderungen verwendet werden und auch nicht durch Urteil einer anderen
-Person zugesprochen sind.
+die Einleitung eines selbständigen Verfahrens auf richterliche Konfiskation und über die Verwendung für Geldstrafe, Busse, Kosten und
+Schadenersatz zu entscheiden. Beschlagnahmte Sachen und Werte sind
+der früheren Besitzerin oder dem früheren Besitzer zurückzugeben, soweit sie weder eingezogen noch bestimmungsgemäss zur Deckung von
+Forderungen verwendet werden und auch nicht durch Urteil einer anderen Person zugesprochen sind.18)
 3
 Bestehen beim Abschluss des Strafverfahrens ungeklärte Ansprüche
 Dritter auf Herausgabe beschlagnahmter Objekte, so setzt die zuständige Behörde den Drittansprecherinnen und Drittansprechern Frist
@@ -1663,12 +1745,17 @@ Zuständigkeit
 § 85. Die in diesem Abschnitt geregelten Zwangsmassnahmen sind
 von der Verfahrensleiterin oder vom Verfahrensleiter anzuordnen, soweit das Gesetz nicht ausdrücklich etwas anderes bestimmt.
 
-31
-1. 10. 2003 65
+18)
+
+32
+
+§ 83 Abs. 2 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+Strafprozessordnung
 
 257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
 
 f. geheime überwachung
 Voraussetzungen
@@ -1687,14 +1774,30 @@ Person bestimmte oder von ihr herrührende Mitteilungen entgegennehmen oder weit
 an Fernmeldeeinrichtungen kann stets überwacht werden, wenn der
 Verdacht begründet ist, dass die angeschuldigte oder verdächtige Person ihn benutzt.
 3
-Die Vorsteherin oder der Vorsteher des Polizei- und Militärdepartementes kann zur Verhinderung eines Verbrechens oder Vergehens, dessen Schwere oder Eigenart den Eingriff rechtfertigt, den Post- und
-Fernmeldeverkehr überwachen oder technische Überwachungsgeräte
-einsetzen lassen, wenn bestimmte Umstände auf die Vorbereitung
-einer solchen Tat schliessen lassen und wenn die notwendigen Ermittlungen ohne die Überwachungen wesentlich erschwert würden.
+Die Vorsteherin oder der Vorsteher des Sicherheitsdepartementes19)
+kann zur Verhinderung eines Verbrechens oder Vergehens, dessen
+Schwere oder Eigenart den Eingriff rechtfertigt, den Post- und Fernmeldeverkehr überwachen oder technische Überwachungsgeräte einsetzen lassen, wenn bestimmte Umstände auf die Vorbereitung einer
+solchen Tat schliessen lassen und wenn die notwendigen Ermittlungen
+ohne die Überwachungen wesentlich erschwert würden.
+
+19)
+
+§ 86 Abs. 3: Umbenennung «Polizei- und Militärdepartement des Kantons
+Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
+RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
+
+33
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Verfahren
 § 87. Die Staatsanwaltschaft reicht innert 24 Stunden eine Abschrift
 ihrer Verfügung samt den Akten und einer kurzen Begründung der
-Haftrichterin oder dem Haftrichter zur Genehmigung ein, wenn die geheime Überwachung nicht in der Öffentlichkeit erfolgt. Die Vorsteherin oder der Vorsteher des Polizei- und Militärdepartements verfährt in
+Haftrichterin oder dem Haftrichter zur Genehmigung ein, wenn die
+geheime Überwachung nicht in der Öffentlichkeit erfolgt. Die Vorsteherin oder der Vorsteher des Sicherheitsdepartements20) verfährt in
 gleicher Weise.
 2
 Die Haftrichterin oder der Haftrichter prüft die Verfügung anhand
@@ -1705,12 +1808,6 @@ aufgehoben bei Feststellung einer Rechtsverletzung, einschliesslich
 Der Entscheid ist summarisch zu begründen.
 4
 Das Verfahren ist auch gegenüber Betroffenen geheim.
-
-32
-
-Strafprozessordnung
-
-257.100
 
 Dauer der Überwachung, Vernichtung von Aufzeichnungen
 § 88. Die Verfügung, mit welcher die Überwachung angeordnet worden ist, bleibt höchstens drei Monate in Kraft; sie kann jeweils um weitere drei Monate verlängert werden.
@@ -1730,6 +1827,17 @@ Zufallsfunde
 bekannte Verbrechen oder Vergehen, so können diese Delikte mit
 nachträglicher Genehmigung der Haftrichterin oder des Haftrichters
 verfolgt werden, wenn auch bezüglich dieser Taten die Voraussetzungen der Überwachung gemäss § 86 gegeben sind.
+
+20)
+
+34
+
+§ 87 Abs. 1: Siehe Fussnote 19.
+
+Strafprozessordnung
+
+257.100
+
 Orientierung der Betroffenen
 § 90. Über die durchgeführte Überwachung sind die Betroffenen
 nachträglich zu orientieren, wenn dadurch nicht der Zweck der Überwachungsmassnahme gefährdet wird; die Orientierung kann insbesondere unterbleiben, solange durch sie die Ermittlungen gegen weitere
@@ -1744,13 +1852,6 @@ Nach erfolgter Mitteilung können die Betroffenen die durchgeführte
 Anträge auf Verzicht auf eine nachträgliche Orientierung der Betroffenen wegen höherwertiger öffentlicher Interessen sind zusammen mit
 den Akten der Haftrichterin oder dem Haftrichter zum Entscheid zu
 unterbreiten.
-
-33
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
 
 g. einsatz verdeckter ermittlerinnen und ermittler
 Voraussetzungen und Aufgaben
@@ -1774,6 +1875,14 @@ Aufzeichnungen und für Zufallsfunde gelten die Vorschriften über die
 geheime Überwachung (§§ 87–89).
 3
 Die Staatsanwaltschaft instruiert, begleitet und überwacht den Einsatz von verdeckten Ermittlerinnen und Ermittlern.
+
+35
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Geheimhaltung in der Hauptverhandlung
 § 93. Die Identität von verdeckten Ermittlerinnen und Ermittlern ist
 im Hauptverfahren nur der Gerichtspräsidentin oder dem Gerichtspräsidenten bekanntzugeben, im übrigen aber geheimzuhalten, wenn zu
@@ -1783,12 +1892,6 @@ b) den weiteren Einsatz für die verdeckte Ermittlung verunmöglichen würde.
 2
 Die Ergebnisse der verdeckten Ermittlung sind unter Wahrung der
 Verteidigungsrechte in die richterliche Beweiswürdigung einzubeziehen.
-
-34
-
-Strafprozessordnung
-
-257.100
 
 Zweiter Teil: Das Verfahren
 I. Ordentliches Verfahren auf öffentliche Klage
@@ -1813,6 +1916,13 @@ Die Befugnisse der übrigen Mitarbeiterinnen und Mitarbeiter richten sich nach d
 4
 Wenn die Kantonspolizei nicht mitwirkt, übernimmt die Staatsanwaltschaft bei der ersten Einvernahme die Information des Opfers und
 die Übermittlung gemäss § 97 Abs. 3.
+
+36
+
+Strafprozessordnung
+
+257.100
+
 Mitwirkung der Kantonspolizei
 § 97. Die Kantonspolizei meldet der Staatsanwaltschaft alle Feststellungen, die auf das Vorliegen von Straftaten schliessen lassen. Sie trifft
 die zur Abklärung der Tat erforderlichen, nicht aufschiebbaren Anordnungen.
@@ -1825,13 +1935,6 @@ sichern unter Einhaltung der Vorschriften dieses Gesetzes.
 Die Kantonspolizei informiert das Opfer im Sinne des Opferhilfegesetzes bei der ersten Einvernahme über die Opferberatungsstellen. Sie
 übermittelt Name und Adresse des Opfers der von diesem bezeichneten Beratungsstelle. Sie weist das Opfer vorher darauf hin, dass es die
 Übermittlung ablehnen kann.
-
-35
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
 
 2. Strafanzeige
 Einreichung der Strafanzeige
@@ -1858,6 +1961,14 @@ einer an der Straftat beteiligten oder von ihr betroffenen Person voraussetzt.
 4
 Melden Anzeigepflichtige die Straftat einer vorgesetzten Person,
 geht die Anzeigepflicht auf diese über.
+
+37
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Nichteintreten auf Anzeigen
 § 100. Die Staatsanwaltschaft tritt auf eine Anzeige nur dann nicht
 ein, wenn deren Grundlosigkeit durch einen früheren Einstellungsbeschluss oder ein Urteil festgestellt ist oder wenn offensichtlich keine
@@ -1869,12 +1980,6 @@ Opferhilfegesetzes Einsprache bei der Ersten Staatsanwältin oder
 beim Ersten Staatsanwalt erheben. Den Entscheid über die Einsprache
 kann es an die Rekurskommission des Strafgerichts weiterziehen
 (Art. 8 Abs. 1 lit. b Opferhilfegesetz).
-
-36
-
-Strafprozessordnung
-
-257.100
 
 3. Ausschluss der Öffentlichkeit
 Grundsatz und Ausnahmen
@@ -1906,20 +2011,19 @@ Die Akteneinsicht darf nur verweigert werden, wenn dadurch die Ermittlungstätig
 4
 Geschädigte sowie Anzeigestellerinnen und Anzeigesteller haben
 Anspruch auf Akteneinsicht, soweit dies für die Ausübung ihrer prozessualen Rechte erforderlich ist.
+
+38
+
+Strafprozessordnung
+
+257.100
+
 Recht auf Antragstellung
 § 104. Die Angeschuldigten und, zur Wahrung ihrer privatrechtlichen Ansprüche, auch die Zivilklägerinnen und Zivilkläger können Beweismassnahmen beantragen.
 2
 Solche Anträge sind zu protokollieren. Es ist ihnen zu entsprechen,
 wenn sie nicht von vorneherein als unerheblich erscheinen. Werden sie
 abgewiesen, so ist dies kurz zu begründen.
-
-37
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Verkehr der verhafteten Person
 mit ihrer Verteidigerin oder ihrem Verteidiger
 § 105. Die verhaftete Person darf mündlich oder schriftlich unbeaufsichtigt mit ihrer Verteidigerin oder ihrem Verteidiger verkehren.
@@ -1936,28 +2040,29 @@ Anwesenheit für die einzuvernehmende Person eine unzumutbare Belastung wäre. A
 Begegnung mit der angeschuldigten Person und tragen deren Anspruch auf rechtliches Gehör in anderer Weise Rechnung. Eine Gegenüberstellung kann angeordnet werden, wenn der Anspruch der angeschuldigten Person auf rechtliches Gehör nicht auf andere Weise gewährleistet werden kann oder wenn ein überwiegendes Interesse der
 Strafverfolgung sie zwingend erfordert (Art. 5 Abs. 4 Opferhilfegesetz). Bei Straftaten gegen die sexuelle Integrität darf eine Gegenüberstellung gegen den Willen des Opfers nur angeordnet werden, wenn der
 Anspruch der angeschuldigten Person auf rechtliches Gehör nicht auf
-andere Weise gewährleistet werden kann (Art. 5 Abs. 5 Opferhilfegesetz).3)
+andere Weise gewährleistet werden kann (Art. 5 Abs. 5 Opferhilfegesetz).21)
 3
 Geschädigten kann auf Gesuch die Teilnahme an einzelnen Einvernahmen oder Augenscheinen gestattet werden, wenn ihre Interessen
 dies rechtfertigen und keine Beeinträchtigung des Verfahrenszwecks
 zu befürchten ist.
+
+21)
+
+§ 106 Abs. 2 in der Fassung des GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002,
+publiziert am 17. 5. 2003).
+
+39
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Teilnahme der Verteidigerin oder des Verteidigers an Einvernahmen
 der angeschuldigten Person
 § 107. Die Verteidigerin oder der Verteidiger hat auf Gesuch das
 Recht, bei allen Einvernahmen der angeschuldigten Person anwesend
 zu sein.
-
-3)
-
-§ 106 Abs. 2 in der Fassung des GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002,
-publiziert am 17. 5. 2003).
-
-38
-
-Strafprozessordnung
-
-257.100
-
 Ausübung der Teilnahmerechte
 § 108. Die gemäss §§ 106/107 zur Teilnahme berechtigten Personen
 sind möglichst früh vom Termin der entsprechenden Beweiserhebung
@@ -1991,18 +2096,17 @@ des Angeschuldigten ergeben.
 5
 Ausnahmsweise verfügt die Staatsanwaltschaft die Einstellung des
 Verfahrens gestützt auf Art. 10d des Opferhilfegesetzes zum Schutz der
-Persönlichkeit von Kindern, die im Strafverfahren als Opfer mitwirken.4)
+Persönlichkeit von Kindern, die im Strafverfahren als Opfer mitwirken.22)
 
-4)
+22)
+
+40
 
 § 109 Abs. 5 beigefügt durch GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002, publiziert am 17. 5. 2003).
 
-39
-1. 10. 2003 65
+Strafprozessordnung
 
 257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
 
 Vorläufige Einstellung
 § 110. Konnte die Täterschaft nicht ermittelt werden oder bestehen
@@ -2035,11 +2139,12 @@ Zwangsmassnahmen zuständig, solange der Fall beim Gericht hängig
 ist. Während der Hauptverhandlung beschliesst das Gericht über
 Zwangsmassnahmen.
 
-40
-
-Strafprozessordnung
+41
+1. 1. 2007 75
 
 257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
 
 Beweisliste
 § 114. Nach Eingang einer Anklage trifft die Gerichtspräsidentin
@@ -2047,10 +2152,9 @@ oder der Gerichtspräsident die für die Durchführung der Hauptverhandlung erfo
 2
 Sie oder er stellt das Verzeichnis der vorzuladenden Zeuginnen und
 Zeugen, Auskunftspersonen und Sachverständigen auf und bestimmt,
-welche Aktenstücke in der Hauptverhandlung verlesen und welche
-zudem den Mitgliedern des Gerichts bereits im voraus zur Kenntnis gebracht werden sollen. Vorgängig zur Kenntnis gebracht werden können
-insbesondere Anklageschriften, umfangreichere Gutachten und dergleichen, psychiatrische Gutachten jedoch nur im Einverständnis der
-Parteien. Die Beweisliste ist den Parteien mitzuteilen.
+welche Aktenstücke, namentlich Anklageschrift, Gutachten, Rapporte
+und Berichte, den Mitgliedern des Gerichts im Voraus zur Kenntnis gebracht werden und welche Aktenstücke und weiteren Beweismittel in
+der Hauptverhandlung behandelt werden. Die Beweisliste ist den Parteien mitzuteilen.23)
 3
 Innert einer richterlich festzusetzenden Frist können die Parteien
 Anträge auf Ergänzung der Beweisliste stellen. Solchen Anträgen ist
@@ -2071,20 +2175,23 @@ sind berechtigt, in die Akten Einsicht zu nehmen. Die Präsidentin oder
 der Präsident trifft die erforderlichen Sicherheitsmassnahmen.
 3
 Die Verteidigerin und der Verteidiger sind befugt, mit den verhafteten Angeklagten unbeschränkt zu verkehren.
+
+23)
+
+42
+
+§ 114 Abs. 2 in der Fassung von Abschn. II des GRB vom 13. 9. 2006 (wirksam
+seit 1. 1. 2007; Ratschlag Nr. 05.1795.01, Kommissionsbericht Nr. 05.1795.02).
+
+Strafprozessordnung
+
+257.100
+
 Rückweisung der Akten, Änderung und Rückzug der Anklage
 § 117. Hält die Präsidentin oder der Präsident die im Vorverfahren
 getroffenen Feststellungen nicht für genügend, um den ununterbrochenen Fortgang der Hauptverhandlung zu sichern, so kann sie oder er die
 Akten zur Ergänzung der Anklage an die Staatsanwaltschaft zurückweisen.
-
-41
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 2
-
 Werden nach Eingang der Anklage neue Tatsachen bekannt, welche
 für die Beurteilung wesentlich sind, oder ergibt sich der Verdacht weiterer Straftaten, so bestimmt die Präsidentin oder der Präsident nach
 Anhörung der Staatsanwaltschaft, ob den neuen Umständen durch
@@ -2109,6 +2216,14 @@ angenommen, sie verzichteten im Strafverfahren auf die Geltendmachung einer Ford
 3
 Erscheint die Zivilpartei nicht vor Gericht und lässt sie sich nicht vertreten, so gilt dies nicht als Verzicht auf zuvor gestellte, gehörig belegte
 Entschädigungsbegehren.
+
+43
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Befreiung von der Pflicht zum Erscheinen
 § 120. Angeklagte können auf ihr Begehren und mit Zustimmung der
 Staatsanwaltschaft von der Präsidentin oder vom Präsidenten ausnahmsweise von der Pflicht zum Erscheinen in der Hauptverhandlung
@@ -2117,15 +2232,9 @@ befürchten ist, dass infolge ihrer Abwesenheit kein zuverlässiges Ergebnis err
 2
 Auf Antrag kann die Staatsanwältin oder der Staatsanwalt von der
 Präsidentin oder dem Präsidenten vom Erscheinen in der Hauptverhandlung dispensiert werden, sofern keine Freiheitsstrafe von mehr als
-18 Monaten zu erwarten ist und keine freiheitsentziehende Massnahme
+zwei Jahren zu erwarten ist und keine freiheitsentziehende Massnahme
 beantragt wird. Gleichzeitig mit dem Gesuch um Dispensation ist der
-Antrag zur Sache schriftlich zu stellen.
-
-42
-
-Strafprozessordnung
-
-257.100
+Antrag zur Sache schriftlich zu stellen.24)
 
 2. Hauptverhandlung
 Öffentlichkeit, Mündlichkeit, Unmittelbarkeit
@@ -2153,6 +2262,19 @@ dessen Einverständnis direkt zu stellen.
 Über die Verhandlung wird von der Gerichtsschreiberin oder vom
 Gerichtsschreiber ein Protokoll geführt. Die Präsidentin oder der Präsident kann in der Verhandlung anordnen, dass Protokolle der Aussagen von Sachverständigen oder Zeuginnen oder Zeugen verlesen und
 von der einvernommenen Person unterzeichnet werden.
+
+24)
+
+44
+
+§ 120 Abs. 2 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+Strafprozessordnung
+
+257.100
+
 Eröffnung der Verhandlung
 § 123. Zu Beginn der Hauptverhandlung stellt die Präsidentin oder
 der Präsident die Anwesenheit der Parteien sowie der andern auf diesen Zeitpunkt vorgeladenen Personen fest und teilt die Besetzung des
@@ -2165,16 +2287,7 @@ gleichen Geschlechts angehört (Art. 10 Opferhilfegesetz).
 Die Präsidentin oder der Präsident bestimmt die Verhandlungsordnung und gibt sie nach der Entscheidung allfälliger Vorfragen durch
 das Gericht bekannt. Über Einwendungen und Abänderungsanträge
 entscheidet das Gericht.
-
-43
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 4
-
 Die Staatsanwältin oder der Staatsanwalt verliest die Anklageschrift.
 Ist diese bereits bekanntgegeben worden, so kann das Verlesen unterbleiben. Die Präsidentin oder der Präsident stellt fest, ob eine Entschädigungsklage vorliegt, und gibt allenfalls der geschädigten Partei oder
 ihrer Vertretung Gelegenheit, ein solches Begehren anzubringen. Die
@@ -2191,6 +2304,14 @@ Anklage notwendig macht. Dauert eine Unterbrechung länger als drei
 Monate, so ist mit der Hauptverhandlung neu zu beginnen; dabei darf
 mit Zustimmung der Parteien die Wiederholung bereits erfolgter Beweisaufnahmen ganz oder teilweise durch die Verlesung des Protokolls
 der abgebrochenen Hauptverhandlung ersetzt werden.
+
+45
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Beweisverfahren
 § 125. Das Beweisverfahren beginnt in der Regel mit der einlässlichen Befragung der oder des Angeklagten zur Person und zur Anklage.
 2
@@ -2204,7 +2325,7 @@ rechtliches Gehör nicht auf andere Weise gewährleistet werden kann
 oder wenn ein überwiegendes Interesse der Strafverfolgung sie zwingend erfordert (Art. 5 Abs. 4 Opferhilfegesetz). Bei Straftaten gegen
 die sexuelle Integrität darf eine Gegenüberstellung gegen den Willen
 des Opfers nur angeordnet werden, wenn der Anspruch der angeklagten Person auf rechtliches Gehör nicht auf andere Weise gewährleistet
-werden kann (Art. 5 Abs. 5 Opferhilfegesetz).5)
+werden kann (Art. 5 Abs. 5 Opferhilfegesetz).25)
 3
 Die Präsidentin oder der Präsident bringt dem Gericht alle für die
 Entscheidfindung wesentlichen Beweise unmittelbar zur Kenntnis; ist
@@ -2212,20 +2333,7 @@ dies mit unverhältnismässigem Aufwand verbunden, bringt sie oder er
 die Beweise durch andere geeignete Massnahmen zur Kenntnis. Den
 Richterinnen und Richtern sowie den Parteien steht es frei, Anträge
 auf Ergänzung der Beweisaufnahme zu stellen.
-
-5)
-
-§ 125 Abs. 2 in der Fassung des GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002,
-publiziert am 17. 5. 2003).
-
-44
-
-Strafprozessordnung
-
-257.100
-
 4
-
 Nach Erhebung sämtlicher Beweise erklärt die Präsidentin oder der
 Präsident das Beweisverfahren als geschlossen und erteilt das Wort zu
 den Parteivorträgen. Erweist sich nachträglich eine weitere Abklärung
@@ -2248,6 +2356,17 @@ nimmt die oder der Angeklagte selbst Stellung.
 Die Staatsanwältin oder der Staatsanwalt und die Zivilpartei können
 eine Replik vortragen. Gegebenenfalls hat die oder der Angeklagte das
 Recht zur Duplik. Das letzte Wort steht immer der oder dem Angeklagten persönlich zu.
+25)
+
+46
+
+§ 125 Abs. 2 in der Fassung des GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002,
+publiziert am 17. 5. 2003).
+
+Strafprozessordnung
+
+257.100
+
 Urteilsfällung
 § 127. Nach Schluss der Parteivorträge fällt das Gericht aufgrund der
 in der Hauptverhandlung erhobenen Beweise in geheimer Beratung
@@ -2261,14 +2380,6 @@ an die rechtliche Würdigung in der Anklage gebunden. Eine Verurteilung aufgrund
 Über geltend gemachte zivilrechtliche Ansprüche entscheidet das
 Gericht, sofern diese in tatsächlicher und rechtlicher Hinsicht abgeklärt sind. Andernfalls weist es die geschädigte Partei auf den Zivilweg.
 Art. 9 des Opferhilfegesetzes bleibt vorbehalten.
-
-45
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Eröffnung des Urteils
 § 128. Sobald das Urteil gefällt ist, wird es den Parteien in öffentlicher Sitzung verkündet.
 2
@@ -2285,9 +2396,18 @@ d) die Urteilsformel (Schuldspruch, Freispruch, Einstellung oder
 Nichteintreten, Strafen, Massnahmen, Entscheid über die zivilrechtlichen Ansprüche, Kosten, allfällige Entschädigung);
 e) die Unterschrift der Präsidentin oder des Präsidenten und der Gerichtsschreiberin oder des Gerichtsschreibers;
 f) die Belehrung über die Rechtsmittel.
+
+47
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Ausfertigung des begründeten Urteils
-§ 130. Lautet das Urteil auf eine Freiheitsstrafe von mehr als 18 Monaten oder auf eine freiheitsentziehende Massnahme, so ist in jedem
-Fall von Amtes wegen ein begründeter Entscheid auszufertigen.
+§ 130. Lautet das Urteil auf eine Freiheitsstrafe von mehr als zwei
+Jahren oder auf eine freiheitsentziehende Massnahme, so ist in jedem
+Fall von Amtes wegen ein begründeter Entscheid auszufertigen.26)
 2
 Ein begründeter Entscheid ist ebenso auszufertigen, wenn gegen ein
 Urteil bereits aufgrund der mündlichen Eröffnung oder nach Zustellung des Dispositivs ein Rechtsmittel ergriffen wurde.
@@ -2304,15 +2424,7 @@ nach Anhörung der Parteien anordnen, dass über die Schuldfrage vorweg zu verha
 Die Zweiteilung ist auf Antrag der angeklagten Partei anzuordnen,
 wenn diese ein schutzwürdiges Interesse nachweist. Der begründete
 Antrag ist im Rahmen der Vorbereitung der Hauptverhandlung zu stellen.
-
-46
-
-Strafprozessordnung
-
-257.100
-
 3
-
 Im Falle der Zweiteilung werden zunächst nur jene Beweise erhoben,
 welche für die Beurteilung der Schuldfrage wesentlich sind, unter Vorbehalt der Schuldfähigkeit und unter Weglassung aller lediglich für die
 Bestimmung der Sanktion erheblichen Umstände wie persönliche Verhältnisse und Vorstrafen.
@@ -2326,15 +2438,27 @@ gefällten Schuld- oder Freispruches fortgesetzt, nötigenfalls unter Einbezug d
 Der Teilentscheid über Täterschaft und Schuld kann nicht separat,
 sondern erst nach Erlass des ganzen Urteils weitergezogen werden.
 
+26)
+
+48
+
+§ 130 Abs. 1 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+Strafprozessordnung
+
+257.100
+
 II. Besondere Verfahren
 a. verzeigungsverfahren
 Übermittlung von Meldungen und Anzeigen
 § 132. Ist aufgrund von § 5 eine Behörde zur selbständigen Untersuchung befugt, so leiten Kantonspolizei und Staatsanwaltschaft bei
 ihnen eingegangene Strafanzeigen an diese Behörde weiter.
 2
-Die zuständige Behörde kann jedoch, falls nicht der anzeigenden Privatperson nach dem Strafgesetzbuch ein Antragsrecht zusteht, das Verfahren einstellen, wenn das Verschulden der Täterin oder des Täters
-oder die Folgen der strafbaren Handlung sehr gering sind; in solchen
-Fällen kann die fehlbare Person verwarnt werden.
+Die zuständige Behörde kann jedoch das Verfahren einstellen, wenn
+das Verschulden der Täterin oder des Täters oder die Folgen der strafbaren Handlung sehr gering sind; in solchen Fällen kann die fehlbare
+Person verwarnt werden.27)
 3
 Die zuständige Behörde kann durch Dienstanweisung die Anzeigeund Ermittlungspflicht für Fälle gemäss Abs. 2 einschränken.
 Ermittlungen
@@ -2349,16 +2473,7 @@ Verzeigung
 § 134. Stellt die untersuchende Behörde den Fall nicht ein, so verzeigt
 sie die Täterin oder den Täter bei der Strafbefehlsrichterin oder beim
 Strafbefehlsrichter.
-
-47
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 2
-
 Die Verzeigung muss enthalten:
 a) die genaue Bezeichnung der verzeigten Person;
 b) die wesentlichen Umstände sowie Zeit und Ort der Straftat;
@@ -2366,43 +2481,71 @@ c) die Angabe der Beweismittel;
 d) die Angabe der anzuwendenden Gesetzesbestimmungen;
 e) die Bezeichnung der geschädigten Person mit der Angabe, welche
 Forderung diese im Strafverfahren geltend mache.
+
+27)
+
+§ 132 Abs. 2 in der Fassung von Abschn. II des GRB vom 13. 9. 2006 (wirksam
+seit 1. 1. 2007; Ratschlag Nr. 05.1795.01, Kommissionsbericht Nr. 05.1795.02).
+
+49
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 3
+
 Der verzeigenden Behörde steht es frei, den Erlass eines Strafbefehls
 durch die Strafbefehlsrichterin oder den Strafbefehlsrichter oder die
-Durchführung einer Hauptverhandlung durch das Strafgericht zu beantragen. Sie kann Anträge zur Verhängung einer bestimmten Sanktion und zum Widerruf des bedingten Vollzuges einer früher ausgesprochenen Freiheitsstrafe stellen.
+Durchführung einer Hauptverhandlung durch das Strafgericht zu beantragen. Sie kann Anträge zur Verhängung einer bestimmten Sanktion und zum Widerruf des bedingten Vollzuges einer früher ausgesprochenen Geldstrafe, gemeinnützigen Arbeit oder Freiheitsstrafe stellen.28)
 4
 Vom Erlass der Verzeigung hat die verzeigende Behörde der verzeigten Person Kenntnis zu geben.
 5
 Die verzeigende Behörde kann die Verzeigung bis zum Eintritt der
 Rechtskraft des Strafbefehls oder bis zum Urteil des Strafgerichts zurückziehen.
 Strafbefehl
-§ 135. Erscheint aufgrund des Vorverfahrens der Sachverhalt als abgeklärt und ist die Strafbarkeit nicht zweifelhaft, so erlässt die Strafbefehlsrichterin oder der Strafbefehlsrichter in der Regel an Stelle der
+§ 135.29) Erscheint aufgrund des Vorverfahrens der Sachverhalt als
+abgeklärt und ist die Strafbarkeit nicht zweifelhaft, so erlässt die Strafbefehlsrichterin oder der Strafbefehlsrichter in der Regel an Stelle der
 Weiterleitung der Verzeigung an das Gericht einen Strafbefehl, wenn
 lediglich eine oder mehrere der folgenden Sanktionen in Betracht fallen:
-a) Busse;
-b) Freiheitsstrafen bis zu drei Monaten;
-c) Nebenstrafen oder Massnahmen gemäss Art. 56 und 58 sowie
-59–61 StGB.
+a) Geldstrafe bis zu 90 Tagessätzen;
+b) gemeinnützige Arbeit bis zu 360 Stunden;
+c) Freiheitsstrafen bis zu drei Monaten (gemäss Art. 41 StGB);
+d) Massnahmen gemäss Art. 67b, 68 und 69–73 StGB.
 2
 Durch Strafbefehl kann
-a) auf den Widerruf des bedingten Vollzuges einer früher ausgesprochenen Freiheitsstrafe verzichtet werden unter allfälliger Verfügung der in Art. 41 Ziff. 2 und 3 StGB vorgesehenen Anordnungen;
+a) auf den Widerruf des bedingten Vollzuges einer früher ausgesprochenen Geldstrafe, gemeinnützigen Arbeit oder Freiheitsstrafe
+verzichtet werden unter allfälliger Verfügung der in Art. 44 Abs. 2
+und Art. 46 Abs. 2 StGB vorgesehenen Anordnungen;
 b) der bedingte Vollzug einer früher ausgesprochenen Freiheitsstrafe
-von längstens sechs Monaten widerrufen werden.
+von längstens sechs Monaten, einer Geldstrafe von höchstens 180
+Tagessätzen oder einer gemeinnützigen Arbeit widerrufen werden.
 3
 Über Zivilforderungen kann durch Strafbefehl im Rahmen der Zuständigkeit der Einzelrichterin oder des Einzelrichters entschieden
 werden.
-Entscheid der Strafbefehlsbehörde
-§ 136. Die Strafbefehlsrichterin oder der Strafbefehlsrichter entscheidet ohne mündliche Verhandlung.
-2
-Wird kein Strafbefehl erlassen, so weist die Strafbefehlsrichterin
-oder der Strafbefehlsrichter den Fall zur Einstellung an die untersuchende Behörde zurück oder leitet ihn als Verzeigung an das Strafgericht weiter.
 
-48
+28)
+
+§ 134 Abs. 3 in der Fassung von Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr.
+05.0022.02).
+29)
+§ 135 Abs. 1 und 2 in der Fassung von Abschn. II Ziff. 3 des GRB vom 15. 11.
+2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+50
 
 Strafprozessordnung
 
 257.100
 
+Entscheid der Strafbefehlsbehörde
+§ 136. Die Strafbefehlsrichterin oder der Strafbefehlsrichter entscheidet ohne mündliche Verhandlung.
+2
+Wird kein Strafbefehl erlassen, so weist die Strafbefehlsrichterin
+oder der Strafbefehlsrichter den Fall zur Einstellung an die untersuchende Behörde zurück oder leitet ihn als Verzeigung an das Strafgericht weiter.
 Inhalt des Strafbefehls
 § 137. Der Strafbefehl enthält das Datum seines Erlasses, den Namen
 der verurteilten Person sowie die Urteilsformel (§ 129 Abs. 2 lit. d)
@@ -2434,22 +2577,22 @@ Hauptverhandlung durch; dabei gelten die Bestimmungen der §§ 113ff.
 sinngemäss, soweit nichts anderes bestimmt wird.
 2
 Die Akten und die Beweisliste werden zur Einsicht der Parteien aufgelegt.
-3
-Die Verzeigung wird vor dem Strafgericht durch ein Mitglied der verzeigenden Behörde oder durch diese bezeichnete Beamtinnen oder Beamte vertreten. Auf die Vertretung der Verzeigung kann verzichtet
-werden, sofern die Strafgerichtspräsidentin oder der Strafgerichtspräsident nichts anderes verfügt.
-4
-Eine Befragung zur Person findet nur in Ausnahmefällen statt. Ein
-Beweisverfahren wird nur im Umfang der Einsprache durchgeführt.
 
-49
-1. 10. 2003 65
+51
+1. 1. 2007 75
 
 257.100
 
 Strafprozess · Rechtshilfe · Opferhilfe
 
-5
+3
 
+Die Verzeigung wird vor dem Strafgericht durch ein Mitglied der verzeigenden Behörde oder durch diese bezeichnete Beamtinnen oder Beamte vertreten. Auf die Vertretung der Verzeigung kann verzichtet
+werden, sofern die Strafgerichtspräsidentin oder der Strafgerichtspräsident nichts anderes verfügt.
+4
+Eine Befragung zur Person findet nur in Ausnahmefällen statt. Ein
+Beweisverfahren wird nur im Umfang der Einsprache durchgeführt.
+5
 Nach Schluss der Verhandlung verkündet die Präsidentin oder der
 Präsident mündlich das Urteil unter Beifügung einer kurzen Begründung. Gleichzeitig belehrt sie oder er die Parteien über das ihnen allfällig zustehende Appellationsrecht.
 6
@@ -2465,7 +2608,7 @@ Die Beifügung einer schriftlichen Begründung steht im Ermessen der
 Präsidentin oder des Präsidenten. Ist gegen das Urteil appelliert worden, so wird die Begründung nachträglich ausgefertigt.
 Verfahren vor den Einzelrichterinnen und Einzelrichtern
 in den Landgemeinden
-§ 141. Über das Verfahren vor den Einzelrichterinnen und Einzelrichtern in den Landgemeinden kann das Appellationsgericht ein Reglement erlassen.
+§ 141.30)
 
 b. direkte bussenerhebung
 Direkte Bussenerhebung durch Polizeiorgane
@@ -2476,13 +2619,16 @@ hört der Regierungsrat vor Erlass einer Verordnung das Gericht für
 Strafsachen an.
 2
 Für die Erhebung von Ordnungsbussen im Strassenverkehr gelten
-die Vorschriften des Bundesgesetzes über Ordnungsbussen im Strassenverkehr vom 24. Juni 19706).
+die Vorschriften des Bundesgesetzes über Ordnungsbussen im Strassenverkehr vom 24. Juni 197031).
 
-6)
+30)
 
+§ 141 aufgehoben durch Abschn. II des GRB vom 15. 11. 2006 (wirksam seit
+13. 7. 2006; publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
+31)
 SR 741.03.
 
-50
+52
 
 Strafprozessordnung
 
@@ -2499,8 +2645,12 @@ d) Hausfriedensbruch (Art. 186 StGB);
 e) alle auf Antrag zu verfolgenden Straftaten aus dem Gebiete des
 gewerblichen Rechtsschutzes (unlauterer Wettbewerb, Patent-,
 Marken-, Muster- und Modell- sowie Urheberrecht, Sortenschutzrecht).
-Öffentliche Klage statt Privatklage
-§ 144. Muss gegen eine Beklagte oder gegen einen Beklagten gleichzeitig öffentliche Klage erhoben werden, so kann die Staatsanwaltschaft die Privatklage übernehmen, sofern ihr die Vereinigung der beiden Verfahren angemessen erscheint.
+Verfahren auf öffentliche Klage oder Verzeigungsverfahren
+statt Privatklage32)
+§ 144.32) Wenn die Staatsanwaltschaft gegen eine Beklagte oder
+gegen einen Beklagten gleichzeitig ein Verfahren auf öffentliche Klage
+oder ein Verzeigungsverfahren durchführt, so kann sie die Privatklage
+übernehmen und mit dem von ihr geführten Verfahren vereinigen, sofern ihr dies angemessen erscheint.
 2
 Die Staatsanwaltschaft kann ferner in folgenden Fällen öffentliche
 Klage erheben, sofern es im öffentlichen Interesse geboten erscheint
@@ -2515,6 +2665,20 @@ soweit sie der Natur der Sache nach anwendbar und nicht durch die
 nachfolgenden Bestimmungen ersetzt sind.
 2
 Die Präsidentin oder der Präsident kann die Einsichtnahme in Vorakten gegenüber der Klägerin oder dem Kläger aus Gründen des Persönlichkeitsschutzes beschränken oder ausschliessen.
+
+32)
+
+§ 144 Titel und Abs. 1 in der Fassung von Abschn. II des GRB vom 13. 9. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1795.01, Kommissionsbericht
+Nr. 05.1795.02).
+
+53
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Einreichung der Privatklage
 § 146. Privatklagen sind mündlich oder schriftlich bei der Kanzlei des
 Strafgerichts anzubringen.
@@ -2523,14 +2687,6 @@ Strafanträge wegen Hausfriedensbruch, Tätlichkeit oder Sachbeschädigung könn
 werden. In diesem Falle gilt die Privatklage mit der Übergabe des über
 die Anzeige aufgenommenen Protokolls an die Strafgerichtskanzlei als
 eingereicht.
-
-51
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Sicherstellungspflicht
 § 147. Die Präsidentin oder der Präsident kann Klägerinnen oder
 Kläger in jedem Stadium des Verfahrens zu einer angemessenen Sicherheitsleistung für Verfahrenskosten und Parteientschädigung verpflichten.
@@ -2548,9 +2704,22 @@ und weiteren Abklärungen beauftragt werden.
 Bei Klagen wegen Ehrverletzung findet eine Einvernahme der Beklagten in der Regel nicht statt; dagegen ist ihnen, wenn eine ausführliche Klageschrift eingereicht wurde, unter Fristansetzung Gelegenheit
 zu schriftlicher Vernehmlassung zu geben.
 3
-Kommt die Erhebung einer öffentlichen Klage in Betracht, so ist die
-Privatklage der Staatsanwaltschaft zu überweisen zur Entscheidung
-über die Anwendung von § 144.
+Kommt die Durchführung eines Verfahrens auf öffentliche Klage
+oder eines Verzeigungsverfahrens in Betracht, so ist die Privatklage der
+Staatsanwaltschaft zu überweisen zur endgültigen Entscheidung über
+die Anwendung von § 144.33)
+
+33)
+
+54
+
+§ 148 Abs. 3 in der Fassung von Abschn. II des GRB vom 13. 9. 2006 (wirksam
+seit 1. 1. 2007; Ratschlag Nr. 05.1795.01, Kommissionsbericht Nr. 05.1795.02).
+
+Strafprozessordnung
+
+257.100
+
 Klage gegen unbekannte Täterschaft
 § 149. Vermag die Klagpartei die Person, gegen die sich ihre Anschuldigung richtet, nicht zu bezeichnen, so wird die Klage vorläufig angenommen und werden die zur Feststellung der Täterschaft notwendigen
 Ermittlungen durchgeführt. Ist eine der Tat verdächtige Person festgestellt, so hat die Klagpartei innert einer von der Präsidentin oder dem
@@ -2564,15 +2733,7 @@ das Verfahren ein.
 2
 Wegen unzureichenden Verdachts kann das Verfahren nur eingestellt werden, wenn die Klägerin oder der Kläger die Klage nicht gegen
 eine bestimmte Person gerichtet hat und die Ermittlungen ohne Ergebnis geblieben sind.
-
-52
-
-Strafprozessordnung
-
-257.100
-
 3
-
 Die Kosten sind in der Regel der Klagpartei aufzuerlegen. Diese
 kann auf Antrag der beklagten Partei zur Bezahlung einer angemessenen Parteientschädigung für die Kosten der Rechtsvertretung verurteilt werden. Klägerinnen und Kläger, die sich in entschuldbarem Irrtum über einen Umstand, der einer Verurteilung entgegensteht, befanden, können von der Kostenpflicht ganz oder teilweise befreit werden.
 4
@@ -2586,6 +2747,14 @@ Umstände es rechtfertigen, kann auf die Kostenfolge ganz oder teilweise verzich
 Über die Kostenpflicht entscheidet bis zur Hauptverhandlung die
 Präsidentin oder der Präsident und bei einem Rückzug während der
 Verhandlung das Gericht.
+
+55
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Vorbereitung der Hauptverhandlung
 § 152. Nach Abschluss der Ermittlungen erstellt die Präsidentin oder
 der Präsident die Beweisliste und lädt zur Hauptverhandlung vor.
@@ -2603,14 +2772,6 @@ Durchführung der Hauptverhandlung
 § 154. In der Hauptverhandlung erteilt die Präsidentin oder der Präsident zuerst das Wort der Klagpartei zur Begründung der Klage, darauf der beklagten Partei zu ihrer Verteidigung.
 2
 Danach werden die Beweise erhoben. Nach der Beweisaufnahme erhalten die Parteien das Wort zum Schlussvortrag.
-
-53
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Widerklage
 § 155. Über eine Privatklage der beklagten gegen die klagende Partei
 wird, wenn tunlich, in der gleichen Verhandlung entschieden.
@@ -2623,6 +2784,13 @@ oder sich mit Bewilligung der Präsidentin oder des Präsidenten vertreten läss
 Ist die oder der Beklagte unentschuldigt ausgeblieben, so wird die
 Verhandlung trotzdem durchgeführt; das Urteil gilt als Kontumazurteil. Aus besonderen Gründen kann jedoch das Gericht das Verfahren
 vorläufig einstellen.
+
+56
+
+Strafprozessordnung
+
+257.100
+
 Verfahrenskosten, Parteientschädigung
 § 157. Die unterliegende Partei hat die Verfahrenskosten zu tragen;
 es kann ihr auf Antrag der Gegenpartei auch eine angemessene Entschädigung für deren Vertretung oder Verbeiständung auferlegt werden.
@@ -2647,13 +2815,6 @@ ihr eigenes Verhalten verunmöglicht haben und wenn ein zuverlässiges
 Ergebnis der Hauptverhandlung trotz ihrer Abwesenheit als gesichert
 erscheint. Treffen diese Voraussetzungen nicht zu, so ist das Verfahren
 vorläufig einzustellen.
-
-54
-
-Strafprozessordnung
-
-257.100
-
 Hauptverhandlung und Kontumazurteil
 § 159. Können Angeklagte zur Hauptverhandlung nicht beigebracht
 werden, so urteilt das Gericht nach Anhörung der anwesenden Parteien auf Grundlage der Akten. Auf Anordnung der Präsidentin oder
@@ -2671,6 +2832,14 @@ Rechtsmitteln angefochten werden wie Urteile gegen Anwesende.
 2
 Wird das Urteil gemäss § 161 aufgehoben, so entfällt die Möglichkeit
 der Anfechtung durch ein ordentliches Rechtsmittel; ein bereits hängiges Appellationsverfahren wird abgebrochen.
+
+57
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Aufhebung des Kontumazurteils
 § 161. In Abwesenheit Verurteilten, die später beigebracht werden
 oder sich freiwillig stellen, wird das Kontumazurteil durch Übergabe
@@ -2697,12 +2866,11 @@ Anwendung auf Verzeigungs- und Privatklageverfahren
 § 162. Die vorstehenden Bestimmungen über das Verfahren gegen
 Abwesende gelten sinngemäss auch für das Verzeigungs- und Privatklageverfahren.
 
-55
-1. 10. 2003 65
+58
+
+Strafprozessordnung
 
 257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
 
 III. Rechtsmittel
 a. allgemeine bestimmungen
@@ -2740,11 +2908,12 @@ Wird ein Rechtsmittel zurückgezogen, als verwirkt erklärt, darauf
 nicht eingetreten oder fällt es nachträglich dahin, trägt die Verfahrenskosten in der Regel die Person, welche das Rechtsmittel eingelegt hat,
 im Falle eines Weiterzuges durch die Staatsanwaltschaft der Staat.
 
-56
-
-Strafprozessordnung
+59
+1. 1. 2007 75
 
 257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
 
 b. einsprache gegen strafverfolgungsmassnahmen
 und rekurs gegen einspracheentscheide,
@@ -2785,12 +2954,11 @@ Rekurs zu Protokoll geben.
 Für die Begründung kann die Präsidentin oder der Präsident der Rekursinstanz ausnahmsweise eine Nachfrist einräumen, wenn besondere
 Umstände dies rechtfertigen.
 
-57
-1. 10. 2003 65
+60
+
+Strafprozessordnung
 
 257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
 
 Wirkung von Einsprache und Rekurs
 § 170. Einsprache und Rekurs hemmen den Vollzug einer angefochtenen Verfügung nur, wenn die Erste Staatsanwältin oder der Erste
@@ -2825,11 +2993,12 @@ Erweist sich der Rekurs gegen die Einstellung des Verfahrens als begründet, so 
 weist die untersuchende Behörde oder die Staatsanwaltschaft an, innert einer bestimmten Frist zu verzeigen, Anklage zu erheben oder die
 Angelegenheit weiter abzuklären.
 
-58
-
-Strafprozessordnung
+61
+1. 1. 2007 75
 
 257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
 
 5
 
@@ -2855,25 +3024,28 @@ appelliert worden ist.
 3
 Bei Freispruch oder Einstellung im ordentlichen Verfahren können
 Beurteilte die Appellation erklären, wenn sie durch die Motive des Urteils oder die Auferlegung von Kosten beschwert sind.
+
+62
+
+Strafprozessordnung
+
+257.100
+
 Beschränkungen der Appellation
 § 175. Gegen Strafurteile können Verurteilte nur dann appellieren,
-wenn eine Freiheitsstrafe oder eine Geldbusse von wenigstens Fr. 500.–
-oder eine andere beschwerende Verfügung gegen sie ausgesprochen
-wurde.
+wenn
+a) eine Freiheitsstrafe,
+b) gemeinnützige Arbeit von wenigstens 20 Stunden,
+c) eine Geldstrafe von wenigsten 5 Tagessätzen,
+d) eine Busse von wenigstens Fr. 500.– oder
+e) eine andere in vergleichbarem Umfang beschwerende Verfügung
+gegen sie ausgesprochen wurde.34)
 2
 Der Privatklägerin oder dem Privatkläger und der untersuchenden
 Behörde steht im Verfahren vor der Einzelrichterin oder dem Einzelrichter kein Appellationsrecht zu. Bei Urteilen wegen Ehrverletzung
 durch die Presse gilt diese Beschränkung nicht.
 Wirkung der Appellation
 § 176. Die Appellation hemmt den Eintritt der Rechtskraft des Urteils.
-
-59
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Frist und Form der Appellationserklärung
 § 177. Die Appellationsfrist beträgt zehn Tage. Sie beginnt mit der
 Zustellung des Dispositivs oder mit der Zustellung der schriftlichen Urteilsbegründung gemäss § 130 Abs. 1 oder 3.
@@ -2891,6 +3063,20 @@ Mitteilung an die Parteien, Übermittlung der Akten
 andern Prozessparteien den Eingang der Appellation ohne Verzug mit,
 nimmt die Erklärung allfälliger Anschlussappellationen entgegen und
 übermittelt dann sämtliche Akten dem Appellationsgericht.
+
+34)
+
+§ 175 Abs. 1 in der Fassung von Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr.
+05.0022.02).
+
+63
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Verfahren vor Appellationsgericht
 § 180. Sofern die Appellation nicht von vornherein als unzulässig erscheint, gibt die Appellationsgerichtspräsidentin oder der Appellationsgerichtspräsident den andern Parteien Gelegenheit, von Eingaben der appellierenden Partei Kenntnis zu nehmen und Anträge zu
 stellen. Sie oder er kann die Parteien auffordern, ihre Anträge und
@@ -2903,13 +3089,6 @@ Umlauf.
 3
 Richtet sich die Appellation nur gegen die Motive oder das Kostenurteil, so entscheidet das Appellationsgericht ohne Durchführung einer
 mündlichen Verhandlung aufgrund der Akten.
-
-60
-
-Strafprozessordnung
-
-257.100
-
 Hauptverhandlung
 § 181. Sind die Parteivorbringen nicht bereits aus schriftlichen Eingaben ersichtlich, so erteilt die Präsidentin oder der Präsident in der
 Hauptverhandlung zunächst das Wort den Parteien zur Begründung
@@ -2935,6 +3114,13 @@ Erscheinen Privatklägerinnen und Privatkläger, die appelliert haben,
 ohne genügende Entschuldigung nicht zur Verhandlung, so wird sinngemäss nach Abs. 1 verfahren.
 4
 Soweit die Appellation das Entschädigungs- oder Kostenurteil betrifft, gelten beim Ausbleiben einer Partei die Vorschriften der Zivilprozessordnung.
+
+64
+
+Strafprozessordnung
+
+257.100
+
 Urteil des Appellationsgerichts
 § 183. Beim Entscheid im Strafpunkt ist das Appellationsgericht
 nicht an die Anträge der Parteien gebunden.
@@ -2949,16 +3135,7 @@ Das Urteil des Appellationsgerichtes wird mündlich eröffnet und
 kurz begründet. Den Parteien ist innert 20 Tagen ein Urteilsdispositiv
 zuzustellen. Alle Urteile, welche den erstinstanzlichen Entscheid nicht
 bestätigen, sind zudem schriftlich zu begründen, wobei eine Verweisung auf die Gründe des erstinstanzlichen Urteils zulässig ist.
-
-61
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 4
-
 Für die Berechnung der Frist zur Einreichung eines Rechtsmittels an
 das Bundesgericht ist die Zustellung des Urteilsdispositivs oder, falls
 das Urteil schriftlich begründet wird, der schriftlichen Urteilsbegründung massgebend.
@@ -2976,6 +3153,14 @@ Beschwerden gegen Entscheide der Präsidentin
 oder des Präsidenten der Rekurskammer
 § 185. Entscheide der Präsidentin oder des Präsidenten der Rekurskammer über Entschädigungsbegehren wegen ungerechtfertigter
 Strafverfolgungsmassnahmen (§ 37) sind mit Beschwerde an das Appellationsgericht weiterziehbar.
+
+65
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Beschwerden gegen inappellable Urteile
 § 186. Die Parteien können gegen inappellable Urteile der Gerichte
 erster Instanz Beschwerde einlegen:
@@ -2991,15 +3176,7 @@ kurzen Begründung beim Appellationsgericht einzureichen. Verhaftete können die
 Sofern sich die Beschwerde nicht sofort als unstatthaft erweist, holt
 die Präsidentin oder der Präsident bei der Vorinstanz und allfälligen
 Beteiligten (Gegenpartei) Vernehmlassungen ein und ordnet den Beizug der Akten an.
-
-62
-
-Strafprozessordnung
-
-257.100
-
 3
-
 Das Gericht entscheidet aufgrund dieser Unterlagen ohne mündliche Verhandlung.
 4
 Die Einreichung der Beschwerde hindert die Vollstreckung des angefochtenen Entscheids nicht, sofern nicht das Appellationsgericht oder
@@ -3011,6 +3188,12 @@ die Überprüfung auf den geltend gemachten gesetzlichen Beschwerdegrund. In all
 Wird die Beschwerde gutgeheissen, so hebt das Appellationsgericht
 den angefochtenen Entscheid auf. Es kann selber ein neues Urteil fällen, eine neue Verfügung treffen oder die Sache zu neuem Entscheid an
 die erste Instanz zurückweisen.
+
+66
+
+Strafprozessordnung
+
+257.100
 
 e. wiederaufnahme des verfahrens
 Voraussetzungen
@@ -3031,27 +3214,33 @@ f) wenn das Ausbleiben einer Partei, die appelliert, Einsprache
 gegen den Strafbefehl oder Privatklage erhoben hat, sich als entschuldbar erweist.
 2
 Die Verjährung steht einer Wiederaufnahme zu Gunsten von Verurteilten nicht entgegen.
-
-63
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Zuständigkeit
 § 190. Die Wiederaufnahme eines Strafverfahrens erfolgt durch Beschluss des Gerichtes, welches das aufzuhebende Urteil erlassen hat,
 entweder von Amtes wegen oder auf Antrag.
 Antragstellung
 § 191. Zur Antragstellung sind befugt:
-a) Beurteilte, nach deren Tod ihre Angehörigen (Art. 110 Ziff. 2
-StGB);
+a) Beurteilte, nach deren Tod ihre Angehörigen (Art. 110 Abs. 1
+StGB);35)
 b) die zur Untersuchung und Überweisung zuständige Behörde
 (Staatsanwaltschaft, untersuchende Behörde gemäss § 5);
 c) im Privatklageverfahren die Privatklägerin oder der Privatkläger.
 2
 Der Antrag ist schriftlich und mit Begründung zu stellen. Beweismittel sind vorzulegen, soweit sie für die antragstellende Person erreichbar
 sind.
+
+35)
+
+§ 191 Abs. 1 lit. a geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr.
+05.0022.02).
+
+67
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Verfahren
 § 192. Sind die geltend gemachten Tatsachen oder Beweismittel
 schon im rechtskräftigen Urteil gewürdigt, wurde die Wiederaufnahme
@@ -3071,15 +3260,7 @@ das Gericht über das Wiederaufnahmebegehren.
 2
 Lehnt das Gericht die Wiederaufnahme ab, so kann es den Antragstellerinnen und Antragstellern die Kosten des Verfahrens auferlegen,
 wenn die Art der Prozessführung dies rechtfertigt.
-
-64
-
-Strafprozessordnung
-
-257.100
-
 3
-
 Beschliesst das Gericht die Wiederaufnahme des Verfahrens, so kann
 es unverzüglich das neue Urteil fällen, sofern keine weitere Beweisaufnahme notwendig ist und keine Partei gegen die sofortige Neubeurteilung Einspruch erhebt. Sind weitere Beweise zu erheben oder beantragt eine Partei eine Unterbrechung des Verfahrens, so hat eine erneute Hauptverhandlung stattzufinden unter Wahrung des Anspruchs
 auf rechtliches Gehör.
@@ -3094,6 +3275,12 @@ ist auch über die Entschädigungsklage neu zu entscheiden. Geschädigte sind im
 2
 Für die Wiederaufnahme des Verfahrens über den Zivilanspruch allein gelten die Vorschriften der Zivilprozessordnung über die Revision.
 
+68
+
+Strafprozessordnung
+
+257.100
+
 IV. Urteilsvollzug, richterliche Entscheide
 nach der Urteilsfällung
 Grundsatz
@@ -3104,19 +3291,11 @@ die nötigen Verfügungen und stellt sie den Verurteilten sowie der für
 den Vollzug zuständigen Verwaltungsbehörde zu.
 3
 Beim Vollzug rechtskräftig gewordener Strafbefehle hat die Strafbefehlsbehörde die nach den Bestimmungen dieses Abschnitts der Gerichtspräsidentin oder dem Gerichtspräsidenten zustehenden Befugnisse.
-
-65
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Aufschub und Unterbrechung von Strafen und Massnahmen
-§ 197. Der Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme ist aufzuschieben oder zu unterbrechen, wenn
-wegen Geisteskrankheit, wegen einer andern schweren Erkrankung
-oder wegen Schwangerschaft der verurteilten Person die Sanktion
-nicht ihrem Zweck entsprechend und ohne Gefährdung vollzogen werden kann.
+§ 197. Der Vollzug gemeinnütziger Arbeit, einer Freiheitsstrafe oder
+einer freiheitsentziehenden Massnahme ist aufzuschieben oder zu unterbrechen, wenn wegen Geisteskrankheit, wegen einer andern schweren Erkrankung oder wegen Schwangerschaft der verurteilten Person
+die Sanktion nicht ihrem Zweck entsprechend und ohne Gefährdung
+vollzogen werden kann.36)
 2
 In andern Fällen ist eine Verschiebung oder Unterbrechung aus
 wichtigen Gründen zulässig, insbesondere:
@@ -3135,6 +3314,19 @@ Verhaftete, gegen die keine vollziehbare freiheitsentziehende Sanktion verhängt
 der Haft beantragt. Über einen solchen Antrag entscheidet die Präsidentin oder der Präsident des Appellationsgerichts nach Anhörung der
 Betroffenen unverzüglich. Bis zum Entscheid bleiben die Beurteilten
 in Haft.
+36)
+
+§ 197 Abs. 1 in der Fassung von Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr.
+05.0022.02).
+
+69
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 Vollzugsverfahren
 § 199. Zum Vollzug eines rechtskräftigen Urteils, das eine vollziehbare Freiheitsstrafe verhängt oder eine freiheitsentziehende Massnahme anordnet, erlässt die Präsidentin oder der Präsident des urteilenden Gerichtes einen Vollstreckungsbefehl, der das Urteilsdispositiv
 sowie die erforderlichen Angaben über Antritt und Dauer der Sanktion enthält. Der Vollstreckungsbefehl geht an die zuständige Verwaltungsbehörde zum Vollzug und an die Verurteilte oder den Verurteilten.
@@ -3142,31 +3334,20 @@ sowie die erforderlichen Angaben über Antritt und Dauer der Sanktion enthält. 
 Die zuständigen Departementsvorsteherinnen und Departementsvorsteher oder die von ihnen ermächtigte Verwaltungsabteilung sind
 befugt, den Vollzug vorübergehend aufzuschieben, wenn der Vollstrekungsbefehl dies nicht ausschliesst, oder vorübergehend zu unterbrechen (§ 197). Ein Aufschub oder eine Unterbrechung von mehr als
 60 Tagen bedarf der Genehmigung durch die Präsidentin oder den Präsidenten des urteilenden Gerichts.
-
-66
-
-Strafprozessordnung
-
-257.100
-
 3
-
 Erscheint der Vollzug einer Sanktion als dauernd ausgeschlossen, so
 hat das urteilende Gericht nach Anhörung der Gerichtsärztin oder des
 Gerichtsarztes über die Einstellung des Vollzuges zu beschliessen. Fällt
 der Grund der Einstellung weg, so erneuert das Gericht den Vollstrekungsbefehl.
 Richterliche Entscheide nach der Urteilsfällung
-§ 200. Soweit nach Bundesrecht im Rahmen des Vollzuges richterliche Entscheidungen notwendig sind (Art. 41 Ziff. 3, Art. 43 Ziff. 3, 5
-und 6, Art. 44 Ziff. 3 und 5, Art. 45 Ziff. 3 und 6, Art. 100ter Ziff. 3 und 4,
-Art. 49 Ziff. 3, Art. 42 Ziff. 5, Art. 56 Abs. 3, Art. 77–79 StGB), ist jenes
-Gericht zuständig, welches den Fall erstinstanzlich beurteilt hat, bei
-rechtskräftig gewordenen Strafbefehlen die Strafbefehlsrichterin oder
-der Strafbefehlsrichter. Vorbehalten bleibt die abweichende Regel von
-Art. 41 Ziff. 3 Abs. 3 StGB.
-2
-Hat ein Kollegialgericht das ursprüngliche Urteil gefällt, so ist jedoch
-für die richterliche Löschung des Urteils im Strafregister (Art. 41
-Ziff. 4, Art. 80 Ziff. 2 StGB) die Präsidentin oder der Präsident des urteilenden Gerichtes zuständig, vorbehältlich der Löschungskompetenzen der Strafregisterbehörden.
+§ 200.37) Soweit nach Bundesrecht im Rahmen des Vollzuges richterliche Entscheidungen notwendig sind (Art. 36 Abs. 3, Art. 39 Abs. 1, Art.
+59 Abs. 4, Art. 60 Abs. 4, Art. 62 Abs. 4, Art. 62a Abs. 3 und 5, Art. 62c,
+Art. 63 Abs. 4, Art. 63a Abs. 2 lit. b) und c) und Abs. 3, Art. 63b Abs.
+3–5, Art. 64a Abs. 2 und 3, Art. 65, Art. 67a Abs. 3–5, Art. 87 Abs. 3, Art.
+95 Abs. 4 und 5, Art. 107 Abs. 3), ist jenes Gericht zuständig, welches
+das Urteil gefällt hat, bei rechtskräftig gewordenen Strafbefehlen die
+Strafbefehlsrichterin oder der Strafbefehlsrichter. Vorbehalten bleiben
+abweichende Regeln des Schweizerischen Strafgesetzbuches.
 Grundsätze des richterlichen Verfahrens
 § 201. Die Verfahren gemäss § 200 werden von Amtes wegen eingeleitet, sofern das Gesetz nicht ein Gesuch der Betroffenen verlangt. Die
 mit dem Vollzug betraute Verwaltungsabteilung hat dem zuständigen
@@ -3174,22 +3355,26 @@ Gericht die Fälle zu unterbreiten, in denen eine richterliche Entscheidung zu t
 2
 Bei Entscheidungen von erheblicher Tragweite ist in der Regel eine
 mündliche Verhandlung durchzuführen. Die Verhandlung über ein Rehabilitationsgesuch ist nicht öffentlich.
+
+37)
+
+70
+
+§ 200 in der Fassung von Abschn. II Ziff. 3 des GRB vom 15. 11. 2006 (wirksam
+seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+
+Strafprozessordnung
+
+257.100
+
 Verfügungen über eingezogene und verfallene Gegenstände
 § 202. Wenn das urteilende Gericht nicht anders verfügt hat, lässt
 dessen Präsidentin oder Präsident die eingezogenen Gegenstände zuhanden der Staatskasse verkaufen oder versteigern; diese können auch
 an wissenschaftliche Sammlungen überwiesen werden.
 2
 Dasselbe gilt für verfallene Gegenstände und Zuwendungen. Die
-Präsidentin oder der Präsident lässt allfällige Ersatzforderungen eintreiben. Sie oder er ist für die in Art. 60 StGB geregelten Entscheidungen zuständig, soweit diese nicht schon im Urteil getroffen worden
-sind.
-
-67
-1. 10. 2003 65
-
-257.100
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
+Präsidentin oder der Präsident lässt allfällige Ersatzforderungen eintreiben. Sie oder er ist für die in Art. 73 StGB geregelten Entscheidungen zuständig, soweit diese nicht schon im Urteil getroffen worden
+sind.38)
 Vollstreckung des Entschädigungsurteils und des Kostenentscheides
 § 203. Für die Vollstreckung des Entschädigungsurteils und des Kostenentscheides gelten die Vorschriften des Bundesgesetzes über
 Schuldbetreibung und Konkurs unter Vorbehalt der Bestimmungen
@@ -3204,10 +3389,23 @@ Erläuterung von Urteilen
 Partei an das urteilende Gericht ein Erläuterungsbegehren richten.
 Das Gericht holt, wenn tunlich, vor seinem Entscheid eine Vernehmlassung der Gegenpartei ein.
 
+38)
+
+§ 202 Abs. 2 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+Nr. 05.0022.02).
+
+71
+1. 1. 2007 75
+
+257.100
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 V. Änderung und Aufhebung bisherigen Rechts,
 Übergangs- und Schlussbestimmungen
 Änderung und Aufhebung bisherigen Rechts
-§ 205.7)
+§ 205.39)
 d)
 
 Der Regierungrat wird beauftragt, die Paragraphen der vorstehenden Strafprozessordnung vor der Publikation mit neuen aufeinanderfolgenden Nummern zu versehen.
@@ -3215,18 +3413,6 @@ Der Regierungsrat wird weiter ermächtigt, Änderungen anderer
 Erlasse des kantonalen Rechts vorzunehmen, die sich aus der vorstehenden Strafprozessordnung und aus den Änderungen des Gerichtsorganisationsgesetzes ergeben.
 
 e) Die Strafprozessordnung vom 15. Oktober 1931 ist aufgehoben.
-
-7)
-
-§ 205: Die unter lit. a–c zu findenden Änderungen anderer Erlasse werden hier
-nicht abgedruckt.
-
-68
-
-Strafprozessordnung
-
-257.100
-
 Übergangsbestimmungen
 § 206. Dieses Gesetz findet unter Vorbehalt der nachfolgend bestimmten Ausnahmen auf alle im Kanton Basel-Stadt geführten und im
 Zeitpunkt seines Wirksamwerdens noch nicht abgeschlossenen Strafverfahren Anwendung.
@@ -3236,11 +3422,13 @@ beim Polizeigericht hängige Verzeigungsverfahren, auf hängige Rekursverfahren 
 Anwendung.
 Schlussbestimmungen
 § 207. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den
-Zeitpunkt der Wirksamkeit.8)
+Zeitpunkt der Wirksamkeit.40)
 
-8)
+39)
 
+§ 205: Die unter lit. a–c zu findenden Änderungen anderer Erlasse werden hier
+nicht abgedruckt.
+40)
 Wirksam seit 1. 1. 1998.
 
-69
-1. 10. 2003 65
+72
