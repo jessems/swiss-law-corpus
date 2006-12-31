@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "221.1"
 title: "Zivilprozessordnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/76222/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/76224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15247"
 format: "pdf"
 ---
 
 221.1
 Zivilprozessordnung
-Vom 11. September 1966
+Vom 11. September 1966 (Stand 1. Januar 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 17 Ziffer 1 und Artikel 40 ff. der Kantonsverfassung
@@ -205,7 +205,6 @@ Der Richter der Hauptklage ist auch zuständig für die Widerklage, sofern
 für sie kein ausschliesslicher Gerichtsstand vorgesehen ist. Seine Zuständigkeit bleibt auch bestehen, wenn die Klage dahinfällt.
 § 23. E. Vereinbarter Gerichtsstand
 Für eine bestimmte Streitsache oder für Streitigkeiten aus ei nem bestimmten Vertrag können die Parteien durch schriftliche Vereinbarung
-
 1
 
 ________________
@@ -306,16 +305,30 @@ Die strafrechtliche Verfolgung bleibt vorbehalten.
 § 32. C. Disziplinarmassnahmen
 1
 Verletzungen der Gerichtsdisziplin werden geahndet:
-a) vom Friedensrichter mit Verweis oder Busse bis 20 Franken;
-b) vom Gerichtspräsidenten, vom Amtsgericht und vom Obergericht oder
-seinem Instruktionsrichter mit Verweis, mit Busse bis 200 Franken oder
-mit Haft bis zu 4 Tagen.
+a) vom Friedensrichter mit Verweis oder Busse bis zu 100 Franken;
+b) vom Amtsgerichtspräsidenten mit Verweis oder Busse bis zu 250 Franken, im Wiederholungsfall bis zu 500 Franken;
+c) vom Amtsgericht und vom Obergericht und seinem Instruktionsrichter
+mit Verweis oder Busse bis zu 500 Franken, im Wiederholungsfall bis zu
+1
+1‘000 Franken. )
 2
-Im Wiederholungsfalle können Busse und Haftstrafe verdoppelt werden.
+2
+Artikel 106 des Schweizerischen Strafgesetzbuches ist anwendbar. )
 3
 Gegen Disziplinarmassnahmen ist der Rekurs zulässig.
 
+________________
+1
+
+)
+)
+
+2
+
 6
+
+§ 32 Absatz 1 Fassung vom 16. Mai 2006.
+§ 32 Absatz 2 Fassung vom 16. Mai 2006.
 
 221.1
 Zweiter Titel
@@ -497,6 +510,10 @@ Erster Abschnitt
 1
 Die Gerichtsverhandlungen sind öffentlich, ausgenommen:
 a) in Vaterschafts-, Verlöbnis-, Ehe- und Vormundschaftsprozessen;
+bis
+a )in Prozessen nach dem Partnerschaftsgesetz vom 18. Juni 2004
+1 2
+(PartG) ); )
 b) in Prozessen, deren öffentliche Verhandlung das Sittlichkeitsgefühl
 verletzten könnte;
 c) wenn ein berechtigtes Interesse einer Partei oder eines Zeugen es
@@ -510,6 +527,22 @@ literae a und b geheim.
 § 54. C. Akteneinsicht durch Dritte
 Das Gericht darf Dritten nur dann Einsicht in die Gerichtsakten gewähren,
 wenn ein schutzwürdiges Interesse nachgewiesen wird.
+
+________________
+1
+
+)
+)
+
+2
+
+SR 211.231.
+bis
+§ 52 Absatz 1 Buchstabe a eingefügt am 28. Juni 2006 Eingetragene Partnerschaft.
+
+11
+
+221.1
 Zweiter Abschnitt
 
 Prozessvoraussetzungen, Klageanhebung und Rechtshängigkeit
@@ -519,19 +552,10 @@ Ein Prozess darf nur zu einem Sachurteil führen, wenn die Prozessvoraussetzunge
 2
 Zu den Prozessvoraussetzungen gehören insbesondere:
 a) die Zuständigkeit des Gerichtes;
-11
-
-221.1
-b)
-c)
-d)
-e)
-
-die Zulässigkeit des Prozessverfahrens;
-die Partei- und Prozessfähigkeit;
-die Vollmacht des Vertreters;
-das Bestehen eines Rechtsschutzinteresses, wie das Fehlen der Rechtshängigkeit oder der rechtskräftigen Beurteilung des gleichen Streitgegenstandes.
-
+b) die Zulässigkeit des Prozessverfahrens;
+c) die Partei- und Prozessfähigkeit;
+d) die Vollmacht des Vertreters;
+e) das Bestehen eines Rechtsschutzinteresses, wie das Fehlen der Rechtshängigkeit oder der rechtskräftigen Beurteilung des gleichen Streitgegenstandes.
 § 56. B. Klageanhebung
 1
 Die Anhebung der Klage erfolgt durch Einreichung der Klageschrift
@@ -557,15 +581,6 @@ b) im Fall der umfassenden Einigung (Art. 111 ZGB): die vollständige
 Vereinbarung über die Scheidungsfolgen mit den nötigen Belegen und
 die gemeinsamen Anträge hinsichtlich der Kinder;
 c) im Fall der Teileinigung (Art. 112 ZGB): das gemeinsame Scheidungsbegehren, die Vereinbarung, soweit vorhanden, und die Erklärung,
-dass das Gericht die Scheidungsfolgen beurteilen soll, über die sich die
-Ehegatten nicht einig sind;
-d) das Datum und die Unterschrift beider Ehegatten.
-2
-Das gemeinsame Scheidungsbegehren wird rechtshängig mit Einreichung
-des schriftlichen Begehrens beim Gericht oder mit dessen Aufgabe bei
-einer schweizerischen Poststelle. Es kann auch beim Richter zu Protokoll
-gegeben werden.
-
 ________________
 1
 
@@ -578,6 +593,14 @@ bis
 § 57 eingefügt am 7. September 1999.
 
 221.1
+dass das Gericht die Scheidungsfolgen beurteilen soll, über die sich die
+Ehegatten nicht einig sind;
+d) das Datum und die Unterschrift beider Ehegatten.
+2
+Das gemeinsame Scheidungsbegehren wird rechtshängig mit Einreichung
+des schriftlichen Begehrens beim Gericht oder mit dessen Aufgabe bei
+einer schweizerischen Poststelle. Es kann auch beim Richter zu Protokoll
+gegeben werden.
 Dritter Abschnitt
 
 Rechte und Pflichten des Richters
@@ -617,7 +640,6 @@ Kommt ausländisches Recht zur Anwendung, so kann der Richter von den
 Parteien dessen Nachweis verlangen.
 § 61. D. Gütliche Beilegung
 Der Richter kann jederzeit eine gütliche Beilegung des Prozesses versuchen.
-
 13
 
 221.1
@@ -1158,8 +1180,8 @@ solchen Anwalt bezeichnet, so wird ihr ein Rechtsbeistand aus den Reihen
 3
 der im kantonalen Anwaltsregister eingetragenen Anwälte zugeteilt. )
 3
-Die im kantonalen Anwaltsregister eingetragenen Anwälte sind verpflich4
-tet, die unentgeltliche Prozessführung zu übernehmen. )
+Die im kantonalen Anwaltsregister eingetragenen Anwälte sind ver4
+pflichtet, die unentgeltliche Prozessführung zu übernehmen. )
 4
 Die Anwälte, die den unentgeltlichen Rechtsbeistand ausüben, müssen
 sich mit der vom Gericht zugesprochenen Entschädigung begnügen und
@@ -1281,15 +1303,24 @@ Zur Aussöhnungsverhandlung haben die Parteien persönlich zu erscheinen.
 2
 Die Parteien können sich vertreten lassen:
 a) durch den gesetzlichen Vertreter;
-b) durch den Ehegatten;
+1
+b) durch den Ehegatten oder den eingetragenen Partner; )
 c) ausserdem durch einen Bevollmächtigten, wenn sie wegen Krankheit
 oder anderer erheblicher Gründe am Erscheinen verhindert sind.
-3
-Für juristische Personen hat der Vertretungsberechtigte zu erscheinen.
+________________
+1
+
+)
+
+§ 119 Absatz 2 Buchstabe b Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
 
 25
 
 221.1
+3
+
+Für juristische Personen hat der Vertretungsberechtigte zu erscheinen.
+
 § 120. c) Aussöhnungsversuch
 1
 Der Friedensrichter hat dahin zu wirken, dass die Streitsache friedlich
@@ -1335,7 +1366,6 @@ sein Begehren eine Parteientschädigung zu. Einem weiteren Vorladungsbegehren de
 Ist die Aussöhnungsverhandlung vor dem Friedensrichter ergebnislos
 verlaufen oder ist eine solche überhaupt nicht vorgesehen, so kann der
 Kläger, solange die Streitsache nicht rechtshängig (§ 57) ist, die Gegenpartei zu einer Aussöhnungsverhandlung vor den Gerichtspräsidenten vorladen lassen. Eine solche Aussöhnungsverhandlung kann ohne Einverständnis der Gegenpartei nur einmal verlangt werden.
-
 26
 
 221.1
@@ -1358,7 +1388,6 @@ Erster Unterabschnitt
 Prozesseinleitung
 § 128. A. Schriftlichkeit
 Die Prozesseinleitung erfolgt im schriftlichen Verfahren.
-
 § 129. B. Klageschrift
 1. Inhalt und Form Im Allgemeinen
 1
@@ -1620,14 +1649,12 @@ Der Richter kann die Parteien über den Sachverhalt befragen.
 § 156. B. Verfahren
 1. Ermahnung zur Wahrheit
 Der Richter ermahnt die Partei vor der Befragung zur Wahrheit.
-
 § 157. 2. Verweigerung der Aussagen
+1
 Der Partei steht das Recht zu, über Tatsachen, die ihre Ehre oder diejenige ihrer Angehörigen (Art. 110 Ziff. 2 StGB) berühren, die Antwort zu
 verweigern.
 2
 Verweigert die Partei die Aussage ohne Berufung auf Absatz 1, so würdigt der Richter diesen Umstand nach § 153.
-1
-
 § 158. 3. Befragung
 1
 Ist die Partei nicht urteilsfähig, so wird der gesetzliche Vertreter befragt.
@@ -1730,13 +1757,13 @@ sind.
 1
 Das Zeugnis kann verweigert werden:
 a) über Fragen, deren Beantwortung dem Zeugen, seinem Verlobten,
-Ehegatten, Blutsverwandten und Verschwägerten in gerader Linie,
-34
+Ehegatten, eingetragenen Partner, der mit ihm eine faktische Lebens34
 
 221.1
-Bruder oder Schwester, Schwager oder Schwägerin, Mündel, den Adoptiveltern oder dem Adoptivkind die Gefahr strafrechtlicher Verfolgung oder einer schweren Beeinträchtigung der Ehre zuziehen kann,
-oder einen unmittelbaren vermögensrechtlichen Schaden verursachen
-würde;
+gemeinschaft führenden Person, seinem Blutsverwandten und Verschwägerten in gerader Linie, Bruder oder Schwester, Schwager oder
+Schwägerin, Mündel, den Adoptiveltern oder dem Adoptivkind die Gefahr strafrechtlicher Verfolgung oder einer schweren Beeinträchtigung
+der Ehre zuziehen kann, oder einen unmittelbaren vermögensrechtli1
+chen Schaden verursachen würde; )
 b) von Ärzten, Anwälten und freierwerbenden Notaren sowie ihren
 Hilfspersonen in Sachen, die ihnen ihrer Berufsstellung wegen anvertraut worden sind, selbst dann, wenn sie vom Berufsgeheimnis entbunden werden.
 2
@@ -1754,13 +1781,15 @@ Gegen den Entscheid kann der Zeuge Rekurs erheben.
 Wenn der Zeuge Nachschlagungen vorzunehmen hat, ist ihm mit der Vorladung vom Beweisthema Kenntnis zu geben.
 § 175. E. Folgen der Zeugnisverweigerung
 1
-Wer als Zeuge unbefugt die Aussage verweigert, ist mit Haft bis zu 10
-Tagen oder mit Busse bis 500 Franken zu bestrafen.
+Wer als Zeuge unbefugt die Aussage verweigert, ist mit Busse bis zu 500
+2
+Franken zu bestrafen. )
 2
 Gegen den Entscheid kann der Zeuge Rekurs erheben.
 3
 Der ungehorsame Zeuge haftet den Parteien für allen durch seine Weigerung entstehenden Schaden.
 § 176. F. Folgen des Ausbleibens
+1
 Zeugen, die trotz gehöriger Vorladung ohne Entschuldigung ausbleiben
 oder zu spät erscheinen, werden mit Busse bis 50 Franken bestraft.
 2
@@ -1774,19 +1803,27 @@ Vorführungsbefehl erlassen. Diese Massnahme ist in der Vorladung ausdrücklich 
 Gegen diese Entscheide ist der Rekurs zulässig.
 5
 Der Zeuge haftet den Parteien für allen durch sein Ausbleiben verschuldeten Schaden.
+________________
 1
 
+)
+
+2
+
+)
+
+§ §72 Absatz 1 Buchstabe a Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+§ 175 Absatz 1 Fassung vom 16. Mai 2006.
+
+35
+
+221.1
 § 177. G. Einvernahme
 1. Durchführung
 1
 Die Einvernahme beginnt mit der Feststellung der Personalien und mit
 dem Hinweis auf allfällige Zeugnisverweigerungsgründe.
-
-35
-
-221.1
 2
-
 Hierauf macht der Richter den Zeugen auf die Zeugnispflicht sowie auf
 die strafrechtlichen Folgen einer falschen Aussage (Art. 307 StGB) aufmerksam und ermahnt ihn zur Wahrheit.
 3
@@ -1828,7 +1865,6 @@ den Bestimmungen des kantonalen Gebührentarifs.
 Erfüllt der Zeuge seine Zeugenpflicht mangelhaft, so kann der Richter die
 Auszahlung von Vergütungen ganz oder teilweise verweigern. Gegen
 seinen Entscheid ist der Rekurs zulässig.
-
 36
 
 221.1
@@ -1842,6 +1878,7 @@ Die Partei ist verpflichtet, an ihrer Person und an den in ihrem Gewahrsam befin
 2
 Der Richter würdigt die Weigerung einer Partei nach § 153.
 § 186. 2. Dritte
+1
 Dritte sind verpflichtet, an sich und an den in ihrem Gewahrsam befindlichen Sachen den Augenschein zu dulden, soweit sie nicht in sinngemässer
 Anwendung von § 172 zur Weigerung berechtigt sind.
 2
@@ -1849,8 +1886,6 @@ Eine unberechtigte Weigerung hat die für den ungehorsamen Zeugen
 vorgesehenen Folgen.
 3
 Gegen den Entscheid kann der Dritte Rekurs erheben.
-1
-
 § 187. C. Durchführung
 1. Im Allgemeinen
 1
@@ -2182,10 +2217,8 @@ Dritter Titel
 
 Besondere Verfahren
 Erster Abschnitt
-
 Untersuchungsverfahren
 Erster Unterabschnitt
-
 Im Allgemeinen
 § 224. A. Anwendungsfälle
 Das Untersuchungsverfahren findet auf folgende Fälle Anwendung:
@@ -2198,17 +2231,19 @@ II. im Familienrecht:
 a) Beitragspflicht nach Auflösung des Verlöbnisses (Art. 92 ZGB); )
 2
 b) ... )
+c) Ungültigerklärung der Ehe (Art. 106 ZGB) und der eingetragenen
 3
-c) Ungültigerklärung der Ehe (Art. 106 ZGB) );
+Partnerschaft (Art. 9 ff. PartG); )
 4
 d) ... )
+e) Ehescheidung (Art. 111 ff. ZGB) und gerichtliche Auflösung der
 5
-e) Ehescheidung (Art. 111 ff. ZGB) );
+eingetragenen Partnerschaft (Art. 29 ff. PartG) )
 6
 f) Ehetrennung (Art. 117 f. ZGB) );
-g) Abänderung des Scheidungs- oder Trennungsurteils (Art. 129 und 134
+g) Abänderung des Scheidungs- oder Trennungsurteils (Art. 129 und
 7
-ZGB) );
+134 ZGB) );
 h) Entschädigung für ausserordentliche Beiträge eines Ehegatten (Art.
 8
 165 ZGB); )
@@ -2244,9 +2279,9 @@ ________________
 
 § 224 Ziff. II litera a Fassung vom 7. September 1999.
 § 224 litera b aufgehoben am 7. Dezember 1986; GS 90, 646.
-§ 224 Ziff. II litera d Fassung vom 7. September 1999.
+§ 224 Ziffer II litera c Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
 § 224 Ziff. II litera d aufgehoben am 7. September 1999.
-§ 224 Ziff. II litera e Fassung vom 7. September 1999.
+§ 224 Ziffer II litera e Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
 § 224 Ziff. II litera f Fassung vom 7. September 1999.
 § 224 Ziff. II litera g Fassung vom 7. September 1999.
 § 224 litera g-i Fassung nach Ziff. II/2 des G über die Änderung des EG ZGB vom
@@ -2258,8 +2293,9 @@ ________________
 k) Feststellung und Anfechtung des Kindesverhältnisses (Art. 253 ff.
 1
 ZGB); )
+l) Unterhalts- und Unterstützungsklagen (Art. 279, 286 und 329
 2
-l) Unterhalts- und Unterstützungsklagen (Art. 279, 286 und 329 ZGB); )
+ZGB); )
 3
 m) Entmündigungsklage (Art. 369 ff. ZGB); )
 4
@@ -2278,6 +2314,7 @@ Nachlassvertragsverfahren (Art. 293 ff. SchKG) und das Notstundungsverfahren (Ar
 
 § 225. ) B. Verfahren
 1. Im Allgemeinen
+1
 Für die Beurteilung der Prozesse nach dem Untersuchungsverfahren ist
 erstinstanzlich das Amtsgericht zuständig; der Amtsgerichtspräsident ist
 zuständig in Mietsachen nach § 224 Ziffer III litera b), im Schuldbetreibungs- und Konkursrecht (§ 224 Ziff. IV) sowie im Falle von § 227.
@@ -2295,9 +2332,7 @@ Familienrecht (§ 224 Ziff. I und II) ist der Amtsgerichtspräsident zuständig.
 § 228. 4. Abklärung von Amtes wegen
 Der Richter ist an die Anbringen und Beweisanträge nicht gebunden. Er
 hat die Tatsachen, die für die Streitsache von Bedeutung sind, von Amtes
-wegen abzuklären. Doch darf der Richter auch im Untersuchungsverfahren, soweit nicht besondere Gesetzesbestimmungen es erlauben, einer
-Partei nicht mehr und nicht etwas anderes zusprechen, als sie verlangt hat.
-________________
+wegen abzuklären. Doch darf der Richter auch im Untersuchungsverfah________________
 1
 
 )
@@ -2334,6 +2369,8 @@ ________________
 45
 
 221.1
+ren, soweit nicht besondere Gesetzesbestimmungen es erlauben, einer
+Partei nicht mehr und nicht etwas anderes zusprechen, als sie verlangt hat.
 Zweiter Unterabschnitt
 
 1
@@ -2362,7 +2399,7 @@ Die Parteien haben persönlich zu erscheinen, wenn sie nicht aus wichtigen Grün
 3
 Der Instruktionsrichter kann die Parteien jederzeit zum persönlichen
 Erscheinen vorladen, um sie auszusöhnen.
-1 § 230. B. Vorsorgliche Massregeln
+§ 230. B. Vorsorgliche Massregeln
 1
 Der Instruktionsrichter verfügt die für die Dauer des. Prozesses notwendigen Massregeln.
 2
@@ -2384,10 +2421,6 @@ Die Bedenkzeit von zwei Monaten (Art. 111 Abs. 2 ZGB) wird den Ehegatten in der 
 3
 Gegen die Verfügung, dass von der Anhörung des Kindes abgesehen
 wird, steht dem Kind der Rekurs zu, wenn es urteilsfähig ist.
-§ 231. C. Güterrechtliche Auseinandersetzung
-Die güterrechtliche Auseinandersetzung der Parteien soll auf Begehren
-einer Partei im Urteil geregelt werden, sofern damit keine erhebliche
-Weiterung des Verfahrens verbunden ist.
 
 ________________
 1
@@ -2413,6 +2446,10 @@ bis
 § 230 eingefügt am 7. September 1999.
 
 221.1
+§ 231. C. Güterrechtliche Auseinandersetzung
+Die güterrechtliche Auseinandersetzung der Parteien soll auf Begehren
+einer Partei im Urteil geregelt werden, sofern damit keine erhebliche
+Weiterung des Verfahrens verbunden ist.
 Dritter Unterabschnitt
 
 Vaterschaftssachen
@@ -2426,6 +2463,8 @@ Der Gerichtspräsident lädt nach Einreichung der Feststellungs- oder Unterhalts
 2
 Für den Erlass vorsorglicher Massregeln gelten die Bestimmungen des
 § 230.
+1
+
 3
 
 § 234. ) C. Parteibefragung und Beweisaussage
@@ -2446,12 +2485,12 @@ finden die §§ 175 und 176 sinngemässe Anwendung.
 4
 ... )
 § 236. E. Klage des Kindes
-1
 Getrennt angehobene Vaterschaftsprozesse der Mutter und des Kindes
 sind vom Richter zu vereinigen.
 2
 Im Vaterschaftsprozess des Kindes kann die Mutter Zeugin sein, wenn sie
 selber nicht klagt.
+1
 
 ________________
 1
@@ -2900,19 +2939,22 @@ oder Gefährdung im Besitz oder Gebrauch des Eigentums oder einer
 Dienstbarkeit durch Unberechtigte beim Gerichtspräsidenten ein allgemeines Verbot verlangen.
 2
 Wird der Rechtsgrund glaubwürdig dargetan, so ist das Verbot zu bewilligen und dem Übertreter eine Busse anzudrohen, die 100 Franken, im
-Wiederholungsfalle 500 Franken nicht übersteigen darf.
-§ 276. B. Auskündigung und Rechtskraft
+Wiederholungsfalle 500 Franken nicht übersteigen darf. Artikel 106 des
 1
+Schweizerischen Strafgesetzbuches ist anwendbar. )
+§ 276. B. Auskündigung und Rechtskraft
 Das Verbot ist durch den Verbotnehmer öffentlich bekanntzumachen.
 2
 Es bleibt solange in Kraft, bis es durch ausdrückliche Einwilligung des
 Verbotnehmers oder durch Richterspruch aufgehoben wird.
 3
 Die Aufhebung des Verbotes kann von jedem, der ein Interesse nachweist, im ordentlichen Prozessverfahren verlangt werden.
+1
+
 Dritter Abschnitt
 
 Schiedsgerichtsverfahren
-1
+2
 
 § 277. ) Anwendbares Recht
 1
@@ -2924,19 +2966,23 @@ sowie über Beschwerden nach Artikel 17 des Konkordats ist das Obergericht zust�
 3
 Für die Entscheidungen und Aufgaben nach Artikel 3 literae a-e und g
 des Konkordats ist der für den Sitz des Schiedsgerichts zuständige Gerichtspräsident kompetent. Die Vorschriften über das summarische Verfahren (§§ 239-243 ZPO) sind sinngemäss anwendbar.
-2
+3
 
-§§ 278–290 ... )
+§§ 278–290. ... )
 
 ________________
 1
 
 )
+)
 
 2
 
+3
+
 )
 
+§ 275 Absatz 2 Satz 2 angefügt am 16. Mai 2006.
 § 277 Fassung nach Ziff. I1. 2 des G über den Beitritt zum Konkordat über die
 Schiedsgerichtsbarkeit vom 6. Juni 1971; GS 85, 581.
 §§ 278-290 aufgehoben am 6. Juni 1971.
@@ -3503,7 +3549,8 @@ Das Obergericht ist ermächtigt, die zur Anwendung dieses Gesetzes erforderliche
 
 Inkrafttreten am 1. Januar 1967 )
 2
-Vom Schweizerischen Bundesrat am 1. Dezember 1967 genehmigt )
+
+Vom Schweizerischen Bundesrat am 1. Dezember 1967 genehmigt. )
 (§§ 244–249 und 337)
 
 ________________
@@ -3525,7 +3572,9 @@ im übrigen gilt § 336;
 - 3. April 1996 am 1. Januar 1997;
 - 4. Mai 1997 am 1. Juli 1997;
 - 7. September 1999 am 1. Januar 2000;
-- 10. Mai 2000 (Anwaltsgesetz) am 1. Januar 2001.
+- 10. Mai 2000 (Anwaltsgesetz) am 1. Januar 2001;
+- 16. Mai 2006 am 1. Januar 2007;
+- 28. Juni 2006 am 1. Januar 2007.
 Bundesgenehmigung der Änderungen vom:
 - 7. Dezember 1986 am 22. Januar 1987;
 - 7. September 1999 am 20.Oktober 1999.
