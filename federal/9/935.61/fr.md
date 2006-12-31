@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Loi fédérale du 23 juin 2000 sur la libre circulation des avocats (Loi sur les avocats, LLCA)"
 short: "LLCA"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la libre circulation des avocats
 935.61
 
 (Loi sur les avocats, LLCA)
-du 23 juin 2000 (Etat le 28 mars 2006)
+du 23 juin 2000 (Etat le 14 novembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 95 de la Constitution1,
@@ -63,7 +63,8 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er août 2002 (RO 2002 2134 2135; FF 2002 2477).
 5
 Nouvelle expression selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er août 2002 (RO 2002 2134 2135; FF 2002 2477). Il a été tenu compte de cette modification dans tout le présent texte.
+1er août 2002 (RO 2002 2134 2135; FF 2002 2477). Il a été tenu compte de cette
+modification dans tout le présent texte.
 
 1
 
@@ -79,7 +80,8 @@ Droit cantonal
 gences pour l’obtention du brevet d’avocat.
 2 Est réservé également le droit des cantons d’autoriser les titulaires des brevets
 
-d’avocat qu’ils délivrent à représenter des parties devant leurs propres autorités judiciaires.
+d’avocat qu’ils délivrent à représenter des parties devant leurs propres autorités
+judiciaires.
 
 Section 2
 Libre circulation entre les cantons et registre cantonal des avocats
@@ -140,28 +142,30 @@ les inscriptions au registre cantonal des avocats.
 
 Loi sur les avocats
 
-Art. 7
+Art. 76
 
 935.61
 
 Conditions de formation
 
-1 Pour être inscrit au registre, l’avocat doit être titulaire d’un brevet délivré après:
+1 Pour être inscrit au registre, l’avocat doit être titulaire d’un brevet d’avocat. Les
 
+cantons ne peuvent délivrer un tel brevet que si le titulaire a effectué:
 a.
 
-des études de droit sanctionnées soit par une licence délivrée par une université suisse, soit par un diplôme équivalent délivré par une université de l’un
-des Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle
-des diplômes;
+des études de droit sanctionnées soit par une licence ou un master délivrés
+par une université suisse, soit par un diplôme équivalent délivré par une université de l’un des Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle des diplômes;
 
 b.
 
 un stage d’une durée d’un an au moins effectué en Suisse et sanctionné par
 un examen portant sur les connaissances juridiques théoriques et pratiques.
 
-2 Les cantons dans lesquels l’italien est langue officielle peuvent reconnaître un di-
+2 Les cantons dans lesquels l’italien est langue officielle peuvent reconnaître un
 
-plôme étranger obtenu en langue italienne.
+diplôme étranger obtenu en langue italienne équivalant à une licence ou à un master.
+3 Le bachelor en droit est une condition suffisante pour l’admission au stage.
+
 Art. 8
 
 Conditions personnelles
@@ -173,11 +177,9 @@ a.
 
 avoir l’exercice des droits civils;
 
-b.
-
-ne pas avoir fait l’objet d’une condamnation pénale pour des faits incompatibles avec l’exercice de la profession, dont l’inscription n’est pas radiée du
-casier judiciaire;
-
+b.7 ne pas faire l’objet d’une condamnation pénale pour des faits incompatibles
+avec la profession d’avocat, à moins que cette condamnation ne figure plus
+sur l’extrait privé du casier judiciaire;
 c.
 
 ne pas faire l’objet d’un acte de défaut de biens;
@@ -205,9 +207,22 @@ Consultation du registre
 
 a.
 
+6
+7
+
 les autorités judiciaires et administratives fédérales et cantonales devant lesquelles l’avocat exerce son activité;
 
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4399 4401; FF 2005 6207).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4399 4401; FF 2005 6207).
+
+3
+
+935.61
 b.
+
+Services
 
 les autorités judiciaires et administratives des Etats membres de l’UE ou de
 l’AELE devant lesquelles un avocat inscrit au registre exerce ses activités;
@@ -223,12 +238,6 @@ l’avocat, pour les indications qui le concernent.
 2 Toute personne a le droit de demander si un avocat est inscrit au registre et s’il fait
 
 l’objet d’une interdiction de pratiquer.
-3
-
-935.61
-
-Services
-
 Art. 11
 
 Titre professionnel
@@ -249,6 +258,11 @@ Art. 12
 Règles professionnelles
 
 L’avocat est soumis aux règles professionnelles suivantes:
+
+8
+
+4
+
 a.
 
 il exerce sa profession avec soin et diligence;
@@ -264,19 +278,22 @@ lesquelles il est en relation sur le plan professionnel ou privé;
 
 d.
 
-il peut faire de la publicité, pour autant que celle-ci se limite à des faits objectifs et qu’elle satisfasse à l’intérêt général;
+il peut faire de la publicité, pour autant que celle-ci se limite à des faits
+objectifs et qu’elle satisfasse à l’intérêt général;
 
 e.
 
 il ne peut pas, avant la conclusion d’une affaire, passer une convention avec
 son client par laquelle ce dernier accepterait de faire dépendre les honoraires
-du résultat de l’affaire; il ne peut pas non plus s’engager à renoncer à ses honoraires en cas d’issue défavorable du procès;
+du résultat de l’affaire; il ne peut pas non plus s’engager à renoncer à ses
+honoraires en cas d’issue défavorable du procès;
 
-f.
+f.8
 
 il doit être au bénéfice d’une assurance responsabilité civile professionnelle
 offrant une couverture adaptée à la nature et à l’étendue des risques liés à
-son activité;
+son activité; la somme couvrant les événements dommageables pour une
+année doit s’élever au minimum à un million de francs; des sûretés équivalentes peuvent remplacer l’assurance responsabilité civile;
 
 g.
 
@@ -286,9 +303,17 @@ h.
 
 il conserve séparément les avoirs qui lui sont confiés et son patrimoine;
 
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4399 4401; FF 2005 6207).
+
+Loi sur les avocats
+
+935.61
+
 i.
 
-lorsqu’il accepte un mandat, il informe son client des modalités de facturation et le renseigne périodiquement ou à sa demande sur le montant des honoraires dus;
+lorsqu’il accepte un mandat, il informe son client des modalités de facturation et le renseigne périodiquement ou à sa demande sur le montant des
+honoraires dus;
 
 j.
 
@@ -302,34 +327,32 @@ Secret professionnel
 1 L’avocat est soumis au secret professionnel pour toutes les affaires qui lui sont
 
 confiées par ses clients dans l’exercice de sa profession; cette obligation n’est pas
-limitée dans le temps et est applicable à l’égard des tiers. Le fait d’être délié du secret professionnel n’oblige pas l’avocat à divulguer des faits qui lui ont été confiés.
+limitée dans le temps et est applicable à l’égard des tiers. Le fait d’être délié du
+secret professionnel n’oblige pas l’avocat à divulguer des faits qui lui ont été
+confiés.
 2 Il veille à ce que ses auxiliaires respectent le secret professionnel.
 
-4
-
-Loi sur les avocats
-
 Art. 14
-
-935.61
 
 Autorité cantonale de surveillance
 
 Chaque canton désigne une autorité chargée de la surveillance des avocats qui pratiquent la représentation en justice sur son territoire.
-Art. 15
+Art. 159
 
 Devoir de communication
 
 1 Les
 
 autorités judiciaires et administratives cantonales annoncent sans retard à
-l’autorité de surveillance de leur canton les faits susceptibles de constituer une violation des règles professionnelles.
+l’autorité de surveillance de leur canton le défaut d’une condition personnelle au
+sens de l’art. 8, ou les faits susceptibles de constituer une violation des règles professionnelles.
 
 2 Les
 
 autorités judiciaires et administratives fédérales annoncent sans retard à
-l’autorité de surveillance du canton au registre duquel l’avocat est inscrit les faits
-susceptibles de constituer une violation des règles professionnelles.
+l’autorité de surveillance du canton au registre duquel l’avocat est inscrit le défaut
+d’une condition personnelle au sens de l’art. 8, ou les faits susceptibles de constituer
+une violation des règles professionnelles.
 Art. 16
 
 Procédure disciplinaire dans un autre canton
@@ -344,6 +367,17 @@ surveillance du canton au registre duquel l’avocat est inscrit la possibilité
 ses observations sur le résultat de l’enquête.
 3 Le résultat de la procédure doit être communiqué à l’autorité de surveillance du
 canton au registre duquel l’avocat est inscrit.
+
+9
+
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4399 4401; FF 2005 6207).
+
+5
+
+935.61
+
+Services
 
 Art. 17
 
@@ -383,12 +417,7 @@ Interdiction de pratiquer
 1 L’interdiction de pratiquer a effet sur tout le territoire suisse.
 2 Elle est communiquée aux autorités de surveillance des autres cantons.
 
-5
-
-935.61
 Art. 19
-
-Services
 
 Prescription
 
@@ -412,6 +441,12 @@ prononcé.
 2 L’interdiction temporaire de pratiquer est radiée du registre dix ans après la fin de
 
 ses effets.
+
+6
+
+Loi sur les avocats
+
+935.61
 
 Section 4
 Prestation de services par les avocats des Etats membres de l’UE ou de
@@ -443,15 +478,9 @@ Art. 24
 
 Titre professionnel
 
-L’avocat prestataire de services fait usage de son titre professionnel d’origine exprimé dans la ou l’une des langues officielles de l’Etat de provenance, accompagné
-
-6
-
-Loi sur les avocats
-
-935.61
-
-du nom de l’organisme professionnel dont il relève ou de celui de la juridiction auprès de laquelle il est habilité à exercer en application de la législation de cet Etat.
+L’avocat prestataire de services fait usage de son titre professionnel d’origine
+exprimé dans la ou l’une des langues officielles de l’Etat de provenance, accompagné du nom de l’organisme professionnel dont il relève ou de celui de la juridiction
+auprès de laquelle il est habilité à exercer en application de la législation de cet Etat.
 Art. 25
 
 Règles professionnelles
@@ -465,6 +494,12 @@ Communication des mesures disciplinaires
 
 L’autorité de surveillance informe l’autorité compétente de l’Etat de provenance des
 mesures disciplinaires qu’elle a prises à l’encontre de l’avocat prestataire de services.
+
+7
+
+935.61
+
+Services
 
 Section 5
 Exercice permanent, par les avocats des Etats membres de l’UE ou de
@@ -505,13 +540,6 @@ Coopération avec l’autorité compétente de l’Etat de provenance
 membre de l’UE ou de l’AELE exerçant de manière permanente en Suisse sous son
 titre d’origine, l’autorité de surveillance informe l’autorité compétente de l’Etat de
 provenance.
-
-7
-
-935.61
-
-Services
-
 2 L’autorité de surveillance coopère avec l’autorité compétente de l’Etat de prove-
 
 nance pendant la procédure disciplinaire en lui donnant notamment la possibilité de
@@ -527,6 +555,9 @@ Principes
 1 L’avocat ressortissant d’un Etat membre de l’UE ou de l’AELE peut être inscrit à
 
 un registre cantonal des avocats sans remplir les conditions prévues à l’art. 7, let. b:
+
+8
+
 a.
 
 s’il a réussi une épreuve d’aptitude (art. 31), ou
@@ -535,9 +566,17 @@ b.
 
 s’il a été inscrit pendant trois ans au moins au tableau des avocats pratiquant
 sous leur titre professionnel d’origine et:
-1. qu’il justifie pendant cette période d’une activité effective et régulière
+
+Loi sur les avocats
+
+1.
+2.
+
+935.61
+
+qu’il justifie pendant cette période d’une activité effective et régulière
 en droit suisse, ou
-2. qu’il justifie d’une activité effective et régulière d’une durée moindre
+qu’il justifie d’une activité effective et régulière d’une durée moindre
 en droit suisse et qu’il a passé avec succès un entretien de vérification
 de ses compétences professionnelles (art. 32).
 
@@ -572,13 +611,7 @@ comprises dans le cadre de la formation suivie par le candidat dans son Etat de 
 professionnelle du candidat.
 4 L’épreuve d’aptitude peut être repassée deux fois.
 
-8
-
-Loi sur les avocats
-
 Art. 32
-
-935.61
 
 Entretien de vérification des compétences professionnelles
 
@@ -600,7 +633,13 @@ Titre professionnel
 L’avocat peut utiliser, outre le titre professionnel du canton au registre duquel il est
 inscrit, son titre professionnel d’origine.
 
+9
+
+935.61
+
 Section 7
+
+Services
 
 Procédure
 
@@ -619,7 +658,7 @@ Art. 35
 
 Modification du droit en vigueur
 
-La loi fédérale du 16 décembre 1943 d’organisation judiciaire6 est modifiée comme
+La loi fédérale du 16 décembre 1943 d’organisation judiciaire10 est modifiée comme
 suit:
 Préambule
 ...
@@ -627,17 +666,7 @@ Art. 29, al. 2
 ...
 Art. 29, al. 3
 Abrogé
-
-6
-
-RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-9
-
-935.61
 Art. 36
-
-Services
 
 Droit transitoire
 
@@ -651,20 +680,41 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur. Les art. 2, al. 2 et 3, 10, al. 1,
 
 let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si l’Accord du 21 juin
-1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses Etats membres sur la libre circulation des personnes7 entre lui-même
-en vigueur.
+10
+
+10
+
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
+ch. III. RO 2006 1205 art. 131 al. 1].
+
+Loi sur les avocats
+
+935.61
+
+1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté
+européenne et ses Etats membres sur la libre circulation des personnes11 entre luimême en vigueur.
 3 Pour les ressortissants des Etats membres de l’AELE, les art. 2, al. 2 et 3, 10, al. 1,
 
 let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si la loi fédérale du
-14 décembre 2001 relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)8 entre elle-même en vigueur. 9
-Date de l’entrée en vigueur: 1er juin 200210
+14 décembre 2001 relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)12 entre elle-même en
+vigueur.13
+Date de l’entrée en vigueur: 1er juin 200214
 
-7
-8
-9
-10
-
-10
+11
+12
+13
+14
 
 RS 0.142.112.681
 RO 2002 685. Cette loi est entrée en vigueur le 1er juin 2002.
@@ -672,11 +722,13 @@ Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 
 (RO 2002 2134 2135; FF 2002 2477).
 ACF du 24 avril 2002 (RO 2002 872)
 
+11
+
 935.61
 
-Loi sur les avocats
+Services
 
-Annexe11
+Annexe15
 (art. 21, al. 1, et 27, al. 1)
 
 Liste des titres professionnels dans les Etats membres de l’UE et
@@ -710,7 +762,9 @@ Slovaquie
 Slovénie
 Suède
 
-11
+15
+
+12
 
 Rechtsanwalt
 Rechtsanwalt
@@ -748,11 +802,3 @@ membres, d’autre part, sur la libre circulation des personnes aux nouveaux Eta
 de la CE et portant approbation de la révision des mesures d’accompagnement concernant
 la libre circulation des personnes, en vigueur depuis le 1er avril 2006
 (RO 2006 979 994; FF 2004 5523 6187).
-
-11
-
-935.61
-
-12
-
-Services
