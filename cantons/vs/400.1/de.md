@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "1997-07-01"
-source: "https://www.lexfind.ch/tolv/97280/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Gesetz
 über das öffentliche Unterrichtswesen
 vom 4. Juli 1962
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 willens, Erziehung und Ausbildung der Jugend zu fördern;
@@ -827,44 +828,51 @@ Der Staatsrat überträgt der HPL die Verantwortung für die Fort- und Weiterbil
 
 D. Besoldung
 Art. 915
+
 1. Personal der Primar- und der Sekundarschulen
+
 Die Höhe der Besoldung und der Bezahlungsmodus für die Lehrpersonen der
 Primar- und Sekundarschulen werden durch das Gesetz festgesetzt. Artikel 54
 bleibt vorbehalten.
 Art. 92
+
 Reglementarische Bestimmungen
+
 Das Reglement bestimmt, wie die Gehälter ausbezahlt werden sollen. Es regelt
 die Verteilung der Kosten regionaler Schulen zwischen den daran interessierten
 Gemeinden.
 Art. 935
+
 Personal der kantonalen Bildungsanstalten
+
 Die Gehälter des Lehrpersonals der Kollegien und der andern kantonalen Bildungsanstalten werden durch das Gesetz festgesetzt. Die mit der geistlichen
 Obrigkeit oder Ordensgesellschaften abgeschlossenen Verträge bleiben vorbehalten.
 Das Departement ist mit dem Vollzug des vorliegenden Gesetzes beauftragt.
 Art. 94
+
 Beitrag der Gemeinden
+
 Die Gemeinden, die Sitz eines Kollegiums oder einer andern kantonalen Bildungsanstalt sind, können zur Leistung eines Beitrages an die Betriebskosten
 herangezogen werden.
 Dieser Beitrag wird vom Grossen Rate festgesetzt.
 
 E. Ruhegehaltskasse
-Art. 95
+Art. 9510
+
 Lehrpersonal der Primar- und der Sekundarschulen
-Es besteht eine Ruhegehaltskasse des Lehrpersonals. Die weltlichen Lehrkräfte
-der Primar- und der Sekundarschulen sind verpflichtet, ihr beizutreten.
-Das Reglement bestimmet die übrigen Kategorien des Lehrpersonals, die in die
-Kasse aufgenommen werden können. Es regelt deren Organisation und setzt
-die Bedingungen fest, unter denen das Lehrpersonal der anerkannten Privatschulen und die an den Primar- und Sekundarschulen tätigen Hilfslehrkräfte
-Mitglied der Kasse werden können.
-Art. 96
+
+Unter Vorbehalt der gesetzlichen Spezialbestimmungen ist das Lehrpersonal
+der Primar- und Orientierungsschulen gegen die wirtschaftlichen Folgen von
+Alter, Invalidität und Tod bei der Ruhegehalts- und Vorsorgekasse des Lehrpersonals des Kantons Wallis versichert.
+Absatz 2: aufgehoben
+Art. 9610
+
 Lehrpersonal der kantonalen Bildungsanstalten
-Das Lehrpersonal der Kollegien und andern kantonalen Bildungsanstalten ist
-der Ruhegehaltskasse der Beamten und Angestellten des Staates angeschlossen.
-Art. 97
-Altersgrenze
-Das Reglement der Ruhegehaltkasse setzt das Alter für die Pensionierung des
-Lehrpersonals und die Bedingungen für den Übertritt von einer Kasse in die
-andere fest.
+
+Das Lehrpersonal der Kollegien und anderen kantonalen Bildungsanstalten ist
+der Vorsorgekasse für das Personal des Staates Wallis angeschlossen.
+Art. 9710
+Aufgehoben
 
 400.1
 - 22 -
@@ -1163,11 +1171,11 @@ a) die Aufnahmebedingungen der Orientierungsschule;
 b) die Organisation der drei Jahre der Orientierungsschule;
 c) die Schülerzahl der Klassen der Orientierungsschule;
 d) die Zulassung zu den Mittelschulen.
-Art. 1302 Reglemente
+Art. 1302,10 Reglemente
 Die im vorliegenden Gesetze erwähnten Reglemente werden vom Staatsrat
 erlassen, wenn dafür nicht ausdrücklich eine andere Behörde bezeichnet ist.
-Die Ausführungsbestimmungen zu den Artikeln 69, 77, 82, 88, 95 und 120
-werden jedoch dem Grossen Rat zur Genehmigung unterbreitet.
+Die Ausführungsbestimmungen zu den Artikeln 69, 77, 82, 88 und 120 werden
+jedoch dem Grossen Rat zur Genehmigung unterbreitet.
 Das Reglement des Staatsrates legt die Ausführungsbestimmungen betreffend
 die Orientierungsschule und/oder die Kriterien fest bezüglich:
 a) die Organisation des Religionsunterrichts;
@@ -1210,11 +1218,16 @@ Die Landesschreiber: L. Zurbriggen, J. Délèze
 - 31 -
 
 Titel und Änderungen
-G über das öffentliche Unterrichtswe sen
+
+Publikation
+
+G über das öffentliche Unterrichtswesen
 vom 4. Juli 1962.
+GS/VS 1962, 196
 1
 G über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom
 24. Juni 1980: n.: Art. 118bis.
+GS/VS 1980, 9
 2
 G zur Einfügung von Organisationsbestimmungen über die Orientierungsschule in das
 Gesetz über das öffentliche Unterrichtswesen
@@ -1222,74 +1235,60 @@ vom 16. Mai 1986: a.: Art. 2 al. 2, 5 al. 1 lit.
 c und d, 5 al. 2, 14 al. 2-5, 36-60, 128; n.:
 Art. 2bis, 3bis, 120bis, 120ter, 129bis; n.W .:
 Art. 3, 6, 8, 10, 11, 16, 35, 46-59, 75, 86, 99101, 104, 105, 120, 129-132.
+GS/VS 1986, 1
 3
 G über die Krankenversicherung vom 17.
 November 1988: a.: Art. 13 al. 1-3, 120 al. 1
+GS/VS 1989, 23
 lit. d
 4
 G über die Burgerschaften vom 28. Juni 1989:
 a.: Art. 114
+GS/VS 1990, 6
 5
 G über die Besoldung des Lehrpersonals der
 P rimar-, Orientierungs- und Mittelschulen vom
 12. November 1982 (Änderung vom 20. Juni
 1995): n.W .: Art. 91, 93
+GS/VS 1995, 45
 6
 Subventionsgesetz vom 13. November 1995:
 n.: Art.3ter.
+GS/VS 1996, 55
 7
 Änderung vom 17. November 1994: a.: Art.
 7 al. 1 lit. a, 66-69, 85; n.: Art. 74a-74e, 84a,
 84b, 89a-89e, 90a-90e; n.W .: Art. 1, 74, 83,
+GS/V 1997, 3
 84, 87, 90
 8
 G über die Höhere Pädagogische Lehranstalt
 (HPL) vom 4. Oktober 1996; n.W.: Art. 74e
+GS/VS 1997, 54
 9
 Kulturförderungsgesetz vom 15. November
 1996: a.: Art. 29, 121
+GS/VS 1997, 45
+10
+Änderung vom 12. Oktober 2006: a.: Art
+97; n.W.: Art. 95, 97, 130
+Abl. Nr. 43/2006
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Publikation
-
 In Kraft
-
-GS/VS 1962, 196
-
 1.9.1963
-
-GS/VS 1980, 9
-
 1.5.1981
 
-GS/VS 1986, 1
-
 1.9.1987
-
-GS/VS 1989, 23
-
 1.1.1990
-
-GS/VS 1990, 6
 
 1.1.1991
 
-GS/VS 1995, 45
-
 1.1.1996
-
-GS/VS 1996, 55
-
 1.5.1996
 
-GS/V 1997, 3
-
 1.7.1997
 
-GS/VS 1997, 54
-
 1.7.1997
-
-GS/VS 1997, 45
-
 1.7.1997
+1.1.2007

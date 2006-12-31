@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "1997-07-01"
-source: "https://www.lexfind.ch/tolv/97280/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur l'instruction publique
 du 4 juillet 1962
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 voulant promouvoir l'éducation et l'instruction de la jeunesse;
 considérant la nécessité d'organiser les diverses parties de l'enseignement;
@@ -35,7 +35,7 @@ Organes de direction et de surveillance
 La direction supérieure de l'instruction publique et la surveillance générale de
 l'enseignement privé relèvent du Conseil d'Etat qui les exerce par l'intermédiaire
 du Département de l'instruction publique (en abrégé: Département).
-Art. 2 bis2 Programmes
+Art. 2bis2 Programmes
 Les programmes garantissent l'enseignement de base des matières scolaires. La
 priorité est accordée aux branches principales. Ils sont élaborés et évalués par
 le Département, en veillant à assurer une harmonieuse continuité entre les divisions et degrés d'enseignement et prennent en compte l'évolution des divers
@@ -52,7 +52,7 @@ et l'instruction de la jeunesse.
 -2A cet effet, elle recherche la collaboration des Eglises reconnues de droit public
 (appelées ci-après Eglises).
 Elle s'efforce de développer le sens moral, les facultés intellectuelles et physiques de l'élève, de le préparer à sa tâche de personne humaine et de chrétien.
-Art. 3 bis2 Information, consultation, participation
+Art. 3bis2 Information, consultation, participation
 Les autorités scolaires maintiennent les relations nécessaires par l'information,
 la consultation, la participation, ou par d'autres moyens, avec les parents, les
 enseignants, leurs associations respectives, ainsi qu'avec les Eglises et les milieux concernés.
@@ -852,26 +852,21 @@ appelées à contribuer aux dépenses d'exploitation.
 - 21 Cette contribution est fixée par le Grand Conseil.
 
 E. Caisse de retraite
-Art. 95
+Art. 9510
 
-Personnel enseignant primaire et secondaire du 1er degré
+Personnel enseignant primaire et secondaire du premier degré
 
-Il existe une caisse de retraite du personnel enseignant. Le personnel laïque de
-l'enseignement primaire et des écoles secondaires du premier degré est tenu de
-s'y affilier.
-Le règlement détermine les autres catégories de maîtres qui peuvent être admis.
-Il organise la caisse et prévoit les conditions auxquelles le personnel de l'enseignement privé reconnu et les auxiliaires de l'enseignement primaire et secondaire du premier degré peuvent y être affiliés.
-Art. 96
+Le personnel enseignant de l'enseignement primaire et de l'enseignement secondaire du premier degré est assuré contres les conséquences économiques de
+la vieillesse, de l'invalidité et du décès auprès de la caisse de retraite du personnel enseignant du canton du Valais, sous réserve de dispositions légales spéciales.
+Deuxième alinéa: abrogé
+Art. 9610
 
 Personnel des établissements cantonaux
 
 Le personnel enseignant des collèges et établissements cantonaux est affilié à la
-caisse de retraite des fonctionnaires et employés de l'Etat.
-Art. 97
-
-Mise à la retraite
-
-Le règlement de la caisse de retraite fixe l'âge de la mise à la retraite et les conditions de passage d'une caisse à l'autre.
+caisse de prévoyance du personnel de l'Etat du Valais.
+Art. 9710
+Abrogé
 
 F. Sanctions disciplinaires
 Art. 98
@@ -1156,11 +1151,11 @@ a) aux conditions d'admission au cycle d'orientation;
 b) à l'organisation des trois années du cycle d'orientation;
 c) aux effectifs des classes du cycle d'orientation;
 d) à l'accès à l'enseignement secondaire du deuxième degré.
-Art. 1302 Règlements
+Art. 1302,10 Règlements
 Les règlements nécessaires à l'application de la présente loi sont élaborés par le
 Conseil d'Etat, sauf si une autre autorité est expressément désignée.
-Toutefois, les dispositions d'application des articles 69, 77, 82, 88, 95 et 120
-sont soumises à l'approbation du Grand Conseil.
+Toutefois, les dispositions d'application des articles 69, 77, 82, 88 et 120 sont
+soumises à l'approbation du Grand Conseil.
 Un règlement du Conseil d'Etat concernant le cycle d'orientation fixe les modalités et/ou critères relatifs:
 a) à l'organisation de l'enseignement religieux;
 b) aux stages préprofessionnels et aux échanges d'élèves et d'enseignants;
@@ -1194,87 +1189,79 @@ Le Conseil d'Etat arrête la date d'entrée en vigueur de la présente loi.
 Ainsi adopté, en seconds débats, par le Grand Conseil, le 4 juillet 1962.
 Le président du Grand Conseil: Ch. Dellberg
 Les secrétaires du Grand Conseil: L. Zurbriggen - J. Délèze
-Intitulé et modifications
+
+400.1
+- 31 Intitulé et modifications
 
 Publication
 
-L sur l'instruction publique du 4 juillet
+L sur l'instruction publique du 4 juillet RO/VS 1962, 196
 1962
 1
 L sur la gestion et le contrôle administratifs
 et financiers du canton du 24 juin 1980: n.:
 art. 118bis
+RO/VS 1980, 9
 2
 L introduisant les dispositions d'organisation
 du cycle d'orientation dans la loi sur l'instruction publique du 16 mai 1986: a: art. 2 al. 2,
 5 al. 1 lit c et d, 5 al. 2, 14 al. 2-5. 36, 60,
 128; n: art. 2bis, 3bis, 120bis, 120ter,
 129bis; n.t.: art. 3, 6, 8, 10, 11, 16, 35, 4659, 75, 86, 99-101, 104, 105, 120, 129-132.
+RO/VS 1986, 1
 3
 L sur l'assurance-maladie du 17 novembre
 1988: a.: art. 13, al. 1-3, 120 al. 1 lit d
+RO/VS 1989, 23
 4
 L sur les bourgeoisies du 28 juin 1989: a.:
 art. 114
+RO/VS 1990, 6
 5
 L du 20 juin 1995 modifiant la L concernant le traitement du personnel enseignant
 des écoles primaires, du cycle d'orientation et
 des écoles secondaires du deuxième degré du
 12 novembre 1982: n.t.: art. 91, 93
+RO/VS 1995, 39
 6
 L sur les subventions du 13 novembre 1995:
 n.: art. 3ter
+RO/VS 1996, 54
 7
 modification du 17 novembre 1994: a.: art.
 7, al. 1 lit a, 66-69, 85; n: art. 74a-74e, 84a,
 84b, 89a-89e, 90a-90e; n.t.: art. 1, 74, 83,
+RO/VS 1997, 2
 84, 87, 90
 8
 Loi concernant la Haute école pédagogique
 (HEP) du 4 octobre 1996: n.t.: art. 74e
+RO/VS 1997, 52
 9
 Loi sur la promotion de la culture du 15
 novembre 1996: a.: art. 29, 121
+RO/VS 1997, 43
+10
+modification du 12 octobre 2006: a.: art.
+97; n.t.: art. 95, 96, 130
+BO No 43/2006
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
-
-RO/VS 1962, 196
 
 Entrée
 en vigueur
 1.9.1963
 
-RO/VS 1980, 9
-
 1.5.1981
 
-RO/VS 1986, 1
-
 1.9.1987
-
-RO/VS 1989, 23
-
 1.1.1990
-
-RO/VS 1990, 6
-
 1.1.1991
 
-RO/VS 1995, 39
-
 1.1.1996
-
-RO/VS 1996, 54
-
 1.5.1996
 
-RO/VS 1997, 2
-
 1.7.1997
 
-RO/VS 1997, 52
-
 1.7.1997
-
-RO/VS 1997, 43
-
 1.7.1997
+1.1.2007
