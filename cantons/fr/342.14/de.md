@@ -1,173 +1,208 @@
 ---
 jurisdiction: "FR"
 number: "342.14"
-title: "Reglement über die Krankenpflegestation des Gefängnisses von La Chaux-de-Fonds"
+title: "Empfehlung über die Organisation der Grundausbildung und Fortbildung, des Studiums, der beruflichen Ausbildung und der Weiterbildung der Gefangenen"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/24539/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5499"
 format: "pdf"
 ---
 
 342.14
-Reglement
-vom 10. Oktober 1988
+Empfehlung
+vom 27. Oktober 2006
 
-über die Krankenpflegestation des Gefängnisses von La
-Chaux-de-Fonds
+über die Organisation der Grundausbildung und
+Fortbildung, des Studiums, der beruflichen Ausbildung
+und der Weiterbildung der Gefangenen
 
-Die Konferenz der für den Straf- und Massnahmenvollzug
-zuständigen kantonalen Behörden (Konferenz)
-gestützt auf das Konkordat vom 22. Oktober 1984 über den Straf- und
-Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den
-westschweizerischen Kantonen und im Kanton Tessin (Konkordat),
-
-beschliesst:
-Art. 1
-
-Zweck der Krankenpflegestation
-
-1. Die Krankenpflegestation (Pflegestation) ist zur Aufnahme Gefangener
-männlichen
-Geschlechts
-bestimmt,
-insbesondere
-wenn
-Sicherheitsmassnahmen
-erforderlich
-sind.
-Dabei darf
-der
-Gesundheitszustand der aufzunehmenden Personen keine medizinische
-Untersuchung oder Behandlung, sondern lediglich eine regelmässige
-Pflege, eine Wiedereingliederung und/oder eine ihrer Behinderung
-gemässe Umgebung erfordern. Personen, welche zu einer Massnahme
-gemäss Artikel 43 und 44 des Strafgesetzbuches verurteilt worden sind,
-werden nicht aufgenommen.
-2. Die Betreuung in der Pflegestation hat zum Ziel:
-a) zu verhindern, dass sich der Gesundheitszustand eines Gefangenen
-verschlechtert, der schon vor der Inhaftierung krank, gefährdet oder
-behindert war oder während der Haft erkrankte;
-b) eine geeignete Umgebung zu schaffen für behinderte Personen, für
-die ein normaler Strafvollzug aufgrund ihres Gesundheitszustandes
-eine unzumutbare physische Belastung darstellt;
-c) die Entlassung medizinisch Behinderter durch eine aufbauende
-medizinisch-soziale Wiedereingliederung vorzubereiten.
+Die Westschweizer Konferenz der in Straf- und
+Massnahmenvollzugsfragen zuständigen kantonalen Behörden
+gestützt auf die Artikel 82, 83 und 90 des Schweizerischen
+Strafgesetzbuches mit den Änderungen vom 13. Dezember 2002 (StGB);
+gestützt auf die Verordnung vom 29. September 2006 zum Strafgesetzbuch
+und zum Militärstrafgesetz (V-StGB-MStG);
+gestützt auf Artikel 4 des Konkordats vom 22. Oktober 1984 über den
+Straf- und Massnahmenvollzug an Erwachsenen und jungen Erwachsenen
+in den westschweizerischen Kantonen und im Kanton Tessin;
+gestützt auf den Beschluss der Westschweizer Konferenz der in Straf- und
+Massnahmenvollzugsfragen zuständigen kantonalen Behörden vom
+21. September 2006;
+in Erwägung:
+Das neue Sanktionenrecht tritt am 1. Januar 2007 in Kraft. Es führt die
+heutige Praxis weiter, wonach die gefangene Person so weit wie möglich
+eine
+ihren
+Fähigkeiten
+entsprechende
+Grundausbildung
+und
+Zusatzausbildung erwerben können soll.
+Es obliegt den zuständigen Behörden, Möglichkeiten für eine
+Grundausbildung und Weiterbildung vorzusehen und zu fördern und
+solche im Rahmen des Vollzugsplans für Strafen und Massnahmen zu
+schaffen, wobei auf die Kapazitäten der Anstalten und den Schutz der
+Öffentlichkeit Rücksicht zu nehmen ist.
+Diese Anforderungen sind an sich weder für die zu einer Strafe verurteilten
+noch für die verwahrten Personen etwas Neues. Dasselbe gilt für die
+Entschädigung dieser Tätigkeiten, die Anspruch auf eine angemessene
+Vergütung geben (Art. 83 Abs. 3 StGB).
 
 1
 
-Krankenpflegestation des Gefängnisses von La Chaux-de-Fonds – R
-
-Art. 2
+Ausbildung der Gefangenen – Empfehlung
 
 342.14
 
-Zulassungskriterien für die Pflegestation
+Diese Empfehlungen werden nach dem Inkrafttreten des Konkordats vom
+10. April 2006 so weit als nötig aufgrund der Praxis und der gemachten
+Erfahrungen angepasst.
+Auf Antrag der Konkordatskommission und der Westschweizer
+Kommission der Schutzaufsichtsämter vom 29. September 2006,
 
-1. Folgende Patientengruppen können zu einem Aufenthalt auf der
-Pflegestation zugelassen werden, insofern ihnen da die notwendige
-Pflege erteilt werden kann:
-a) körperlich behinderte Gefangene, insbesondere solche, die an
-Rheumatismus,
-Arthrose,
-Unfallfolgen, kardio-pulmonalen
-Insuffizienz, cerebral-vaskulären Unfällen, Amputationen und
-dermatologischen Krankheiten leiden;
-b) rekonvaleszente Gefangene, die nach einer Operation oder einer
-schweren Krankheit einer angemessenen Pflege bedürfen;
-c) Gefangene, die einer Diät unterstellt sind, insbesondere solche, die
-an Diabetes, einer Niereninsuffizienz, einer Herzkrankheit oder
-gastroduodenalen Geschwüren leiden.
-2. Folgende Patientengruppen können im Prinzip nicht zur Betreuung auf
-der Pflegestation zugelassen werden:
-a) Gefangene, die an einer ansteckenden Krankheit leiden;
-b) chirurgische Fälle vor der Operation;
-c) medizinische Fälle, die eingehender Untersuchungen bedürfen;
-d) Geisteskranke;
-e) Rauschgiftsüchtige, die eine Entziehungskur benötigen;
-f) Gefangene mit gestörter Persönlichkeitsstruktur, die in einer
-sozialtherapeutischen Institution betreut werden können.
+empfiehlt:
+1. ALLGEMEINE BESTIMMUNGEN
+Art. 1
+Die Grundausbildung und die Fortbildung, das Studium, die berufliche
+Ausbildung und die Weiterbildung der gefangenen Personen sind als
+Beitrag zur Wiedereingliederung und Vorbeugung gegen Rückfälle zu
+betrachten.
+Art. 2
+Diese Mittel können immer eingesetzt werden, wenn die Anstalt ein
+positives Ergebnis davon erwarten darf.
 Art. 3
-Dauer der Strafe
-Die Dauer der Strafe spielt keine Rolle für eine Zulassung in die
-Pflegestation.
+Der gefangenen Person, die als fähig betrachtet wird, die grundlegenden
+theoretischen und praktischen Kenntnisse zu erwerben, wird die
+Bewilligung erteilt, eine Grundausbildung oder Weiterbildung, eine Lehre
+oder eine berufliche Ausbildung zu absolvieren, soweit es die Umstände,
+namentlich die Dauer der Freiheitsentziehung, die Risiken einer
+Gefährdung der Öffentlichkeit sowie die Fähigkeiten und die Motivation
+der gefangenen Person erlauben.
 Art. 4
+Die Teilnahme an dieser Ausbildung oder an den Kursen muss von der
+Anstaltsdirektion, die sie in den Vollzugsplan einfügt, bewilligt werden. Ist
+der Abschluss eines Vertrages erforderlich, so verlangt die
+Anstaltsdirektion, dass dieser von der gefangenen Person und/oder
+gegebenenfalls von ihrem Vormund unterzeichnet wird.
 
-Aufnahmeverfahren
-
-1. Wird um die Aufnahme eines bereits Inhaftierten ersucht, richtet der
-Arzt der Anstalt (Anstaltsarzt), in der sich der Gefangene zu diesem
-Zeitpunkt aufhält, ein Aufnahmegesuch an den für die Pflegestation
-verantwortlichen Arzt (Pflegestationsarzt).
-2. Wird um die Aufnahme eines noch nicht Inhaftierten ersucht,
-entscheidet der vom Urteilskanton beauftragte Arzt, ob das Urteil in
-einer gewöhnlichen Vollzugsanstalt oder auf der Pflegestation
-vollzogen werden kann. Entscheidet er für den Vollzug auf der
-Pflegestation, erstattet er dem zuständigen Amt des Urteilskantons
 2
 
-Krankenpflegestation des Gefängnisses von La Chaux-de-Fonds – R
-
-3.
-
-4.
-
-5.
-
-6.
+Ausbildung der Gefangenen – Empfehlung
 
 342.14
-
-(zuständiges Amt) Bericht, und dieses richtet ein Aufnahmegesuch an
-den Pflegestationsarzt.
-Aufgrund der Auskünfte des Anstaltsarztes oder des zuständigen
-Amtes entscheidet der Pflegestationsarzt über die Aufnahme. Zu den
-Auskünften des zuständigen Amtes kann er weitere Auskünfte beim
-beauftragten Arzt einholen.
-Der Pflegestationsarzt teilt dem Anstaltsarzt oder dem zuständigen Amt
-seinen Entscheid mit. Das zuständige Amt trifft einen
-Vollzugsentscheid und im Einvernehmen mit dem Gefangenenaufseher
-des Gefängnisses von La Chaux-de-Fonds die notwendigen
-Anordnungen zur Überführung.
-Das zuständige Amt erteilt dem Justizdepartement des Kantons
-Neuenburg und dem Aufseher des Gefängnisses von La Chaux-deFonds alle notwendigen Auskünfte über die Art der Verurteilung, die
-Dauer der Inhaftierung und die Person des Gefangenen.
-Allein der Pflegestationsarzt ist zuständig, um eine Überführung in ein
-Spital anzuordnen. Der Aufseher des Gefängnisses von La Chaux-deFonds teilt dem zuständigen Amt unverzüglich mit, wenn eine solche
-Überführung stattfindet.
 
 Art. 5
-Verfahren zur Rücküberführung in die Haftanstalt
-Ist der Aufenthalt in der Pflegestation nicht mehr notwendig, so macht der
-Pflegestationsarzt dem Anstaltsarzt oder dem zuständigen Amt Mitteilung.
-Dieses ordnet die Rückführung an.
+1 Die Zustimmung der zuständigen Behörden des Urteils- oder des
+Einweisungskantons ist in allen Fällen erforderlich, in denen diese sich
+finanziell beteiligen müssen, und wenn ein Arbeitsweg ausserhalb der
+Anstalt vorzusehen ist.
+2 Die Artikel 75a und 90 Abs. 4bis StGB bleiben vorbehalten.
 Art. 6
-Disziplin
-Die auf der Pflegestation inhaftierten Patienten unterstehen den
-Disziplinarvorschriften des Gefängnisses von La Chaux-de-Fonds.
+1 Zieht die Anstaltsdirektion Fachleute zur Abklärung der nötigen
+Fähigkeiten einer gefangenen Person für den Abschluss der von ihr
+gewünschten Ausbildung bei, so gehen die Kosten zu Lasten des Urteilsoder des Einweisungskantons.
+2 Bei einer Lehre geht der Kauf des Materials, das von der Anstalt nicht
+geliefert werden kann, zu Lasten des Urteils- oder Einweisungskanton.
 Art. 7
-Urlaube
-Die Konkordatsbestimmungen über die Urlaubsgewährung sind auf die in
-der Pflegestation inhaftierten Gefangenen anwendbar.
+1 Die gefangene Person kann zur finanziellen Beteiligung an den
+Ausbildungskosten angehalten werden.
+2 Ihr Anteil wird von der zuständigen Behörde des Urteils- oder
+Einweisungskantons auf Antrag der Direktion je nach Kosten der
+Ausbildung und nach der finanziellen Situation der gefangenen Person
+festgesetzt.
 Art. 8
-Gefangenentransport
-Die Transportkosten gehen zu Lasten des Urteilskantons.
-Art. 9
+Die Bewilligung, eine Grundausbildung oder Fortbildung, Kurse, eine
+berufliche Ausbildung oder eine Weiterbildung zu absolvieren, kann von
+der Anstaltsdirektion mit der Zustimmung der Einweisungsbehörde
+entzogen werden:
+a) wenn die gefangene Person eine negative Haltung, die das Erreichen
+der Zielsetzungen fraglich erscheinen lässt, an den Tag legt;
+b) wenn es der gefangenen Person an Seriosität und am Durchhaltewillen
+mangelt;
+c) wenn sich erweist, dass die gefangene Person nicht über die nötigen
+Fähigkeiten verfügt;
+d) aus disziplinarischen oder Sicherheitsgründen.
 
-Inkrafttreten
-
-1. Das vorliegende Reglement wurde von den Mitgliedern der Konferenz
-einstimmig angenommen.
 3
 
-Krankenpflegestation des Gefängnisses von La Chaux-de-Fonds – R
+Ausbildung der Gefangenen – Empfehlung
 
 342.14
 
-2. Es tritt am 1. Januar 1989 in Kraft, nachdem es von den
-Konkordatskantonen nach der für sie massgebenden Gesetzgebung
-angenommen wurde.
+2. FERNKURSE UND AUDIOVISUELLE MITTEL
+Art. 9
+1 Die Anstaltsdirektion bewertet, ob die gefangene Person über die nötigen
+Fähigkeiten für den geplanten Besuch der Kurse verfügt.
+2 In einer ersten Phase, deren Dauer von der Anstaltsdirektion festgesetzt
+wird, verfolgt die gefangene Person ihr Studium während ihrer Freizeit.
+3 Danach kann die Anstaltsdirektion der gefangenen Person, deren seriöser
+Wille und Ausdauer zum Studium sich bestätigt hat, in dem Ausmass und
+in den Zeitabständen, die sie festlegen wird, einen oder mehrere Halbtage
+pro Woche während der Arbeitszeit gewähren, um sich namentlich im
+Hinblick auf die Prüfungen besser vorbereiten zu können.
+4 Die Direktion lässt den Lerneinsatz der gefangenen Person in dem Masse
+und auf die Art und Weise, die sie für zweckmässig erachtet, überprüfen.
+3.
 
-Genehmigung durch Beschluss vom 20.12.1988
+KURSE FÜR DIE VORBEREITUNG AUF DIE MATURA ODER
+DAS BACCALAURÉAT
 
+Art. 10
+Die Anstaltsdirektion klärt ab, ob die erworbenen Kenntnisse, die
+intellektuellen Fähigkeiten und die Erfolgschancen einer gefangenen
+Person, die die Kurse für die Vorbereitung auf die Matura oder das
+Baccalauréat besuchen möchte, vorhanden sind.
+2 Die Anstaltsdirektion räumt der gefangenen Person, der die Erlaubnis
+zum Besuch der Kurse für die Vorbereitung auf die Matura oder das
+Baccalauréat erteilt worden ist, die nötige Zeit ein, damit sie in ihren
+Studien vorankommen kann.
+3 Sie sichert ihr nach Möglichkeit die Mitwirkung von qualifizierten
+Lehrkräften, die sie unterstützen und beraten können.
+4 Artikel 9 Abs. 4 ist anwendbar.
+1
+
+4. UNIVERSITÄTSSTUDIUM
+Art. 11
+1 Die Anstaltsdirektion kann einer gefangenen Person bewilligen, in der
+Anstalt ein Universitätsstudium zu absolvieren, unter Bedingung, dass:
+a) die gefangene Person an einer anerkannten Universität immatrikuliert
+ist oder sich immatrikulieren lassen kann;
 4
+
+Ausbildung der Gefangenen – Empfehlung
+
+342.14
+
+b) ihr Studium im Einvernehmen mit den Behörden dieser Universität
+organisiert wird;
+c) die Organisation des Studiums mit der besonderen Situation der
+gefangenen Person und den anstaltsbedingten Notwendigkeiten
+vereinbar ist.
+Die Artikel 75a und 90 Abs. 4bis StGB bleiben vorbehalten.
+2 Artikel 9 Abs. 4 ist anwendbar.
+5. WIDERRUF DER BEWILLIGUNG FÜR EINE AUSBILDUNG
+Art. 12
+Wenn eine gefangene Person, die im Besitz einer Bewilligung für eine
+Ausbildung ist, die Bedingungen dafür nicht mehr erfüllt und die
+zuständigen Behörden noch keinen Entscheid treffen können, so kann die
+Anstaltsdirektion aus schwer wiegenden Gründen oder als vorsorgliche
+Massnahme den Ausgang vorläufig sperren. Sie informiert unverzüglich
+die zuständigen Behörden darüber.
+6. SCHLUSSBESTIMMUNGEN
+Art. 13
+1 Die Richtlinie E-5 vom 10. Oktober 1988 über die Organisation des
+Studiums, der beruflichen Aus- und Weiterbildung der Gefangenen wird
+aufgehoben.
+2 Die Konferenz wird nach Inkrafttreten des Konkordats vom 10. April
+2006 über den Freiheitsentzug an Erwachsenen eine neue Empfehlung
+erlassen.
+3 Die Konferenz lädt die Kantonsregierungen der lateinischen Schweiz ein,
+ihre Bestimmungen über die Organisation der Grundausbildung und
+Fortbildung, des Studiums, der beruflichen Ausbildung und der
+Weiterbildung der Gefangenen anzupassen.
+4 Diese Empfehlung tritt am 1. Januar 2007 in Kraft.
+
+Genehmigung durch Verordnung vom 19.12.2006
+
+5
