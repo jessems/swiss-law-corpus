@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/13284/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/13289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ nach § 3 EG/ELG.
 iii. mietzins/nebenkosten
 § 3.7) Gemäss Art. 3b Abs. 1 lit. b und Art. 5 Abs. 1 lit. b ELG bzw. § 6
 EG/ELG wird für den Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten höchstens ein Betrag von Fr. 13 200.– bei
-Alleinstehenden und Fr. 15 000.– bei Ehepaaren und Personen mit rentenberechtigten oder an der Rente beteiligten Kindern als Ausgabe
-anerkannt.
+Alleinstehenden und Fr. 15 000.– bei Ehepaaren, in eingetragener Partnerschaft lebenden Paaren und Personen mit rentenberechtigten oder
+an der Rente beteiligten Kindern als Ausgabe anerkannt.
 2
 Ist die Miete einer rollstuhlgängigen Wohnung notwendig, so erhöhen sich die in Abs. 1 erwähnten Höchstbeträge um Fr. 3600.–.
 
@@ -52,11 +52,11 @@ Titel II in der Fassung des RRB vom 25. 8. 1998 (wirksam seit 1. 1. 1999).
 6)
 § 2 in der Fassung des RRB vom 8. 12. 1998 (wirksam seit 1. 1. 1999).
 7)
-§ 3: Abs. 1 in der Fassung des RRB vom 28. 11. 2000 (wirksam seit 1. 1. 2001);
+§ 3: Abs. 1 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006);
 Abs. 2 in der Fassung des RRB vom 25. 8. 1998 (wirksam seit 1. 1. 1999).
 
 1
-1. 1. 2005 69
+1. 1. 2007 75
 
 832.710
 
@@ -75,7 +75,6 @@ Eigenleistung gemäss Abs. 1.
 3
 Für Behandlungen in auswärtigen Heilanstalten wird die für die
 Krankenkassen massgebende Taxe (Allgemeinabteilung) berücksichtigt.
-
 v. heimtaxen
 § 5.9) Als Heimtaxen, welche bei der Berechnung von Ergänzungsleistungen und kantonalen Beihilfen berücksichtigt werden, gelten die
 vom Regierungsrat im Rahmen eines Subventionsvertrages mit der betreffenden Institution (Vertragsheime) festgelegten oder als Höchstbetrag (Nichtvertragsheime) festgesetzten Tagestaxen.
@@ -140,7 +139,7 @@ VO über den Abzug von Krankheits- und Behindertenkosten bei den Ergänzungsleis
 § 7 Abs. 2 geändert durch RRB vom 7. 4. 1998 (wirksam seit 16. 6. 1998).
 
 3
-1. 1. 2005 69
+1. 1. 2007 75
 
 832.710
 
@@ -194,20 +193,23 @@ Vergütungen für Krankheitskosten werden in der Regel jährlich ausbezahlt. Üb
 
 viii. erhöhte beträge für den allgemeinen lebensbedarf
 für kantonale beihilfe an zu hause wohnende17)
-§ 12.17a) Personen, welche die Voraussetzungen von §§ 14ff. EG/ELG
-erfüllen, haben Anspruch auf kantonale Beihilfe an zu Hause Wohnende, soweit ihre anrechenbaren Einnahmen und allfällige Ergänzungsleistungen die anerkannten Ausgaben, unter Einbezug des nachstehenden, erhöhten Betrages für den allgemeinen Lebensbedarf nicht
-zu decken vermögen:
+§ 12.18) Personen, welche die Voraussetzungen der §§ 14ff. EG/ELG
+erfüllen, haben Anspruch auf kantonale Beihilfe an zu Hause Wohnende, soweit ihre anrechenbaren Einnahmen und allfällige
+Ergänzungsleistungen die anerkannten Ausgaben, unter Einbezug des
+nachstehenden, erhöhten Betrages für den allgemeinen Lebensbedarf,
+nicht zu decken vermögen:
 a) Alleinstehende
-ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 19 020.–
-1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 225.–
-3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 150.–
-5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . . Fr. 3 075.–
-b) Ehepaare
-ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 28 530.–
-1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 225.–
-3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 150.–
-5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . . Fr. 3 075.–
-c) Waisen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 930.–
+ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 19 500.–
+1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 480.–
+3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 320.–
+5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . Fr. 3 160.–
+b) Ehepaare und eingetragene Partnerschaften
+ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 29 250.–
+1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 480.–
+3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 320.–
+5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . Fr. 3 160.–
+c) Waisen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 10 180.–
 
 16)
 
@@ -217,18 +219,18 @@ Satz 2 geändert durch RRB vom 4. 5. 1993 (wirksam seit 1. 1. 1993, publiziert
 am 8. 5. 1993).
 17)
 Titel VIII in der Fassung des RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
-17a)
-§ 12 in der Fassung des RRB vom 23. 11. 2004 (wirksam seit 1. 1. 2005).
+18)
+§ 12 in der Fassung des RRB vom 12. 12. 2006 (wirksam seit 1. 1. 2007).
 
 5
-1. 1. 2005 69
+1. 1. 2007 75
 
 832.710
 
 AHV und IV / Alters- und Invalidenhilfe
 
 ix. pflegebeihilfe
-§ 13.18) Bei dauerndem oder längerem Aufenthalt in einem Spital, Alters-, Pflege- oder Behindertenheim wird an Pflegebedürftige eine
+§ 13.19) Bei dauerndem oder längerem Aufenthalt in einem Spital, Alters-, Pflege- oder Behindertenheim wird an Pflegebedürftige eine
 Pflegebeihilfe gemäss § 14 Abs. 2 EG/ELG ausgerichtet.
 2
 Pflegebeihilfe wird an Pflegebedürftige ausgerichtet, die wegen des
@@ -238,47 +240,46 @@ nur durch einen Heimaufenthalt gewährleistet werden kann.
 Bei Betagten muss ein Pflegebedarfsnachweis des Amtes für Alterspflege vorliegen, bei Behinderten ist die Zustimmung des Erziehungsdepartementes, Abteilung Erwachsene Behinderte, erforderlich.
 
 x. mietzinsbeihilfe
-§ 14.19) In besonderen Fällen, in denen für Beihilfeberechtigte die Belastung durch Mietzins und Mietnebenkosten zu einer offensichtlichen
+§ 14.20) In besonderen Fällen, in denen für Beihilfeberechtigte die Belastung durch Mietzins und Mietnebenkosten zu einer offensichtlichen
 Härte führt, wird nach Massgabe von § 14 Abs. 3 EG/ELG auf Antrag
 eine Mietzinsbeihilfe ausgerichtet.
 2
 Härtefälle können insbesondere sein:
 a) Der Eintritt in ein Pflegeheim oder in ein Wohnheim für Behinderte.
 b)
-c) Der Eintritt des Todes eines im gemeinsamen Haushalt lebenden
-Ehegatten.
+c) Der Eintritt des Todes einer im gemeinsamen Haushalt lebenden
+Ehegattin oder eingetragenen Partnerin oder eines im gemeinsamen Haushalt lebenden Ehegatten oder eingetragenen Partners.
 3
 Die Mietzinsbeihilfe wird während längstens insgesamt sechs Monaten ausgerichtet. Auf begründetes Gesuch hin kann sie um höchstens
 weitere sechs Monate verlängert werden.
 4
 Solange ein Anspruch auf Mietzinsbeihilfe besteht, erhöht sich der
-maximal anerkannte Mietzins einschliesslich Nebenkosten um
-höchstens Fr. 1800.– pro Jahr bei Alleinstehenden und um höchstens
-Fr. 3000.– pro Jahr bei Ehepaaren und Personen mit rentenberechtigten oder an der Rente beteiligten Kindern.
+maximal anerkannte Mietzins einschliesslich Nebenkosten um höchstens Fr. 1800.– pro Jahr bei Alleinstehenden und um höchstens
+Fr. 3000.– pro Jahr bei Ehepaaren, in eingetragener Partnerschaft lebenden Paaren und Personen mit rentenberechtigten oder an der
+Rente beteiligten Kindern.
 
-xi. beiträge an die kosten des umweltschutzabonnementes19a)
-§ 14a.19a) Die Beiträge an die Kosten des Umweltschutzabonnementes gemäss § 25a EG/ELG werden einmal jährlich in Form einer Teilrückerstattung ausgerichtet. Die Zahlung erfolgt aufgrund der von den
-Berechtigten im vergangenen Jahr gekauften Umweltschutzabonnemente.
-2
-Der Beitrag an das Monatsabonnement beträgt 6 Franken.
+19)
 
-18)
+20)
+
+6
 
 §§ 13 und 17 samt Titel in der Fassung des RRB vom 15. 10. 2002 (wirksam seit
 1. 1. 2003).
 § 14: Abs. 2 lit. b aufgehoben durch RRB vom 4. 5. 1993 (wirksam seit 1. 1.
-1993, publiziert am 8. 5. 1993); Abs. 4 in der Fassung des RRB vom 15. 10. 2002
-(wirksam seit 1. 1. 2003).
-19a)
-Titel XI und § 14a eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1.
-2003, publiziert am 21. 6. 2003).
-19)
-
-6
+1993, publiziert am 8. 5. 1993); Abs. 2 lit. c in der Fassung des RRB vom 11. 7.
+2006 (wirksam seit 10. 12. 2006); Abs. 4 in der Fassung des vorerwähnten RRB
+vom 11. 7. 2006.
 
 Ergänzungsleistungen zur AHV/ IV: V
 
 832.710
+
+xi. beiträge an die kosten des umweltschutzabonnementes21)
+§ 14a.21) Die Beiträge an die Kosten des Umweltschutzabonnementes
+gemäss § 25a EG/ELG werden einmal jährlich in Form einer Teilrückerstattung ausgerichtet. Die Zahlung erfolgt aufgrund der von den Berechtigten im vergangenen Jahr gekauften Umweltschutzabonnemente.
+2
+Der Beitrag an das Monatsabonnement beträgt 6 Franken.
 
 II. Organisation und Verfahren
 i. zuständiges amt
@@ -287,15 +288,36 @@ wird das Amt für Sozialbeiträge mit dem Vollzug der Bestimmungen
 betreffend Ergänzungsleistungen und Beihilfe betraut.
 2
 Zuständig für den Abschluss der durch den Regierungsrat zu genehmigenden Subventionsverträge sind für den Bereich der Alters- und
-Pflegeheime das Sanitätsdepartement, für den Bereich der Behindertenheime das Erziehungsdepartement20).
+Pflegeheime das Gesundheitsdepartement22), für den Bereich der Behindertenheime das Erziehungsdepartement23).
 Aufsicht
-§ 16. Das Sanitätsdepartement überwacht die Leistungen für Pflege,
-Unterkunft und Verpflegung und die Einhaltung vertraglicher Abmachungen; es kontrolliert die Voraussetzungen für Leistungen gemäss
-den Bestimmungen des EG/ELG im Bereich der Alters- und Pflegeheime, der Spitäler sowie der ambulanten Leistungen für Betagte. Das
-Erziehungsdepartement erfüllt dieselben Funktionen im Bereich der
-Behindertenheime und der ambulanten Leistungen für Behinderte.21)
-Pflegeberatung22)
-§ 17.22) Die Pflegeberatung des Amtes für Alterspflege führt eine Bedarfsabklärung über die Pflegebedürftigkeit der Betagten durch und
+§ 16. Das Gesundheitsdepartement24) überwacht die Leistungen für
+Pflege, Unterkunft und Verpflegung und die Einhaltung vertraglicher
+Abmachungen; es kontrolliert die Voraussetzungen für Leistungen gemäss den Bestimmungen des EG/ELG im Bereich der Alters- und Pflegeheime, der Spitäler sowie der ambulanten Leistungen für Betagte.
+Das Erziehungsdepartement erfüllt dieselben Funktionen im Bereich
+der Behindertenheime und der ambulanten Leistungen für Behinderte.25)
+
+21)
+
+Titel XI und § 14a eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1.
+2003, publiziert am 21. 6. 2003).
+Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
+23)
+§ 15 Abs. 2 geändert durch RRB vom 7. 4. 1998 (wirksam seit 16. 6. 1998).
+24)
+§ 16: Siehe Fussnote 22.
+25)
+§ 16 geändert durch RRB vom 7. 4. 1998 (wirksam seit 16. 6. 1998).
+22)
+
+7
+1. 1. 2007 75
+
+832.710
+
+AHV und IV / Alters- und Invalidenhilfe
+
+Pflegeberatung26)
+§ 17.26) Die Pflegeberatung des Amtes für Alterspflege führt eine Bedarfsabklärung über die Pflegebedürftigkeit der Betagten durch und
 stellt einen Pflegebedarfsnachweis aus. Für Betagte mit Wohnsitz in
 den Gemeinden Riehen und Bettingen wird der Pflegebedarfsnachweis durch deren Pflegeberatungsstelle erbracht.
 2
@@ -304,34 +326,13 @@ Betagten, die Sicherstellung der fachgerechten Betreuung und die Angemessenheit 
 
 ii. verfahren
 Anmeldung
-§ 18.23) Wer Anspruch auf Ergänzungsleistungen/Beihilfe erhebt, hat
+§ 18.27) Wer Anspruch auf Ergänzungsleistungen/Beihilfe erhebt, hat
 sich beim zuständigen Amt anzumelden und das Anmeldeformular zu
 unterzeichnen. Zur Anmeldung sind auch die in Art. 67 Abs. 1
-AHVV24) genannten Personen und Stellen befugt.
+AHVV28) genannten Personen und Stellen befugt.
 2
 Personen mit Wohnsitz in der Stadt Basel melden sich beim Amt für
 Sozialbeiträge an, ansprechende Personen mit Wohnsitz in den Gemeinden Riehen oder Bettingen bei der Gemeindekanzlei Riehen.
-
-20)
-
-§ 15 Abs. 2 geändert durch RRB vom 7. 4. 1998 (wirksam seit 16. 6. 1998).
-§ 16 geändert durch RRB vom 7. 4. 1998 (wirksam seit 16. 6. 1998).
-§ 17 samt Titel: Siehe Fussnote 18.
-23)
-§ 18 Abs. 3 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
-24)
-VO über die Alters- und Hinterlassenenversicherung vom 31. 10. 1947
-(SR 831.101).
-21)
-22)
-
-7
-1. 1. 2005 69
-
-832.710
-
-AHV und IV / Alters- und Invalidenhilfe
-
 Fristen bei Heimtaxen
 § 19. Heimtaxen können rückwirkend ab dem Tag des Heimeintrittes
 als Ausgaben berücksichtigt werden, Pflegetaxen jedoch höchstens für
@@ -342,6 +343,22 @@ innert zehn Tagen zu melden.
 Akten
 § 20. Die Akten haben über die persönlichen und wirtschaftlichen
 Verhältnisse der Berechtigten sowie über die Berechnung der Ergänzungsleistungen/Beihilfe in übersichtlicher Weise Aufschluss zu geben.
+
+26)
+
+§ 17 samt Titel: Siehe Fussnote 19.
+§ 18 Abs. 3 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
+28)
+VO über die Alters- und Hinterlassenenversicherung vom 31. 10. 1947
+(SR 831.101).
+27)
+
+8
+
+Ergänzungsleistungen zur AHV/ IV: V
+
+832.710
+
 Überprüfung der Anspruchsberechtigung
 § 21. Das Amt für Sozialbeiträge überprüft periodisch die Anspruchsberechtigung der Ergänzungsleistungs- und Beihilfebezügerinnen und -bezüger. Die massgeblichen Einkommensverhältnisse werden jährlich gegebenenfalls unter Beizug der dafür notwendigen Steuerdaten überprüft; spätestens jedes vierte Jahr findet eine Gesamtüberprüfung statt.
 2
@@ -355,12 +372,6 @@ die materielle Rechtsanwendung, die Buchhaltung und die allgemeine
 Geschäftsführung zu erstrecken. Die Durchführung der Revision obliegt der Finanzkontrolle Basel-Stadt. Die Revisionsberichte sind dem
 Bundesamt für Sozialversicherung zuzustellen.
 
-8
-
-Ergänzungsleistungen zur AHV/ IV: V
-
-832.710
-
 III. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 § 23. Diese Verordnung ersetzt die Verordnung betreffend Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (VELG) vom 16. Dezember 1986.
@@ -369,4 +380,4 @@ Publikation und Wirksamkeit
 1990 wirksam.
 
 9
-1. 1. 2005 69
+1. 1. 2007 75
