@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.311.1"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/81631/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16562"
 format: "pdf-layout"
 ---
@@ -43,17 +43,13 @@ Geltungsbereich
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
-# A Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales
-
-Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind.
+A Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind.
 
 Im Fall von jugendstrafrechtlichen Massnahmen kann der Eintritt auch nach Erreichen der Volljährigkeit erfolgen. Hier liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
 
-# B Einrichtungen für erwachsene Personen mit Behinderungen gemäss Art. 73
+B Einrichtungen für erwachsene Personen mit Behinderungen gemäss Art. 73 des Bundesgesetzes über die Invalidenversicherung. Bereiche von Einrichtungen, soweit sie Leistungen zur beruflichen Eingliederung im Sinne der Art. 16 und 17 des Bundesgesetzes über die Invalidenversicherung erbringen, fallen nicht unter diese Vereinbarung.
 
-des Bundesgesetzes über die Invalidenversicherung. Bereiche von Einrichtungen, soweit sie Leistungen zur beruflichen Eingliederung im Sinne der Art. 16 und 17 des Bundesgesetzes über die Invalidenversicherung erbringen, fallen nicht unter diese Vereinbarung.
-
-# C Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich. D Sonderschulen.
+C Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich. D Sonderschulen.
 
 <sup>2</sup> Die Vereinbarungskonferenz (VK) kann die Vereinbarung unter Vorbehalt der Art. 6 und 8 der IVSE auf weitere Bereiche sozialer Einrichtungen ausdehnen.
 
@@ -310,7 +306,7 @@ Regeln für erwachsene Personen mit Behinderungen gemäss Bereich B
 
 <sup>2</sup> Verbleibt nach Abzug der Kostenbeteiligung von der Leistungsabgeltung ein ungedeckter Betrag, so gilt der Wohnkanton diesen der Einrichtung ab.
 
-Regeln für den Bereich C[^2]
+Regeln für den Bereich C
 
 ###### Art. 30
 
@@ -392,7 +388,7 @@ Inkrafttreten der IVSE
 
 ###### Art. 39
 
-<sup>1</sup> Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten[^3] fest und orientiert die Kantone und das Fürstentum Liechtenstein.
+<sup>1</sup> Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten[^2] fest und orientiert die Kantone und das Fürstentum Liechtenstein.
 
 <sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
 
@@ -443,7 +439,7 @@ AG 04.11.2003 01.01.2006 A, D
 | SO | 24.08.2004 | 01.01.2006 | A, B, C, D |
 | LU | 07.09.2004 | 01.01.2006 | A, B, C, D |
 | OW | 19.10.2004 | 01.01.2006 | A, B, D |
-| SZ[^4] | 30.11.2004 | 01.01.2006 | A, B, D |
+| SZ[^3] | 30.11.2004 | 01.01.2006 | A, B, D |
 | NE | 22.12.2004 | 01.01.2006 | A, B, C, D |
 | VD | 19.01.2005 | 01.01.2006 | A, B, C, D |
 | TI | 05.04.2005 | 01.01.2006 | A, B, C, D |
@@ -458,6 +454,5 @@ SG 16.08.2005 01.01.2006 A, B
 FL 02.12.2005 01.01.2006 B
 
 [^1]: GS 21-56.
-[^2]: Der Kanton Schwyz ist Bereich C nicht beigetreten.
-[^3]: Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 2005 das Inkrafttreten der IVSE per 1. Januar 2006 festgelegt (Abl 2006 132).
-[^4]: Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 1634 vom 30. November 2004 den Beitritt zu den Bereichen A, B und D beschlossen.
+[^2]: Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 2005 das Inkrafttreten der IVSE per 1. Januar 2006 festgelegt (Abl 2006 132).
+[^3]: Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 1634 vom 30. November 2004 den Beitritt zu den Bereichen A, B und D, und der Kantonsrat des Kantons Schwyz mit Beschluss vom 20. September 2006 den Beitritt zum Bereich C beschlossen.
