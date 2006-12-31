@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 11. April 2006)
+(Stand am 24. April 2007)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -559,8 +559,7 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Anhang6
 
-Liste der Verbote 2006: ständig verbotene Wirkstoffe und
-Methoden (im Wettkampf und ausserhalb davon)
+Liste der Verbote 2007: ständig verbotene Wirkstoffe und Methoden (im Wettkampf und ausserhalb davon)
 
 6
 
@@ -568,137 +567,94 @@ Methoden (im Wettkampf und ausserhalb davon)
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Separatdrucke sind beim Bundesamt für Sport,
-2532 Magglingen erhältlich (siehe AS 2006 1195).
+2532 Magglingen erhältlich (siehe AS 2007 4465).
 
 0.812.122.1
 
 Übereinkommen gegen Doping
 
-Geltungsbereich am 14. Januar 2005
+Geltungsbereich am 24. April 20077
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
 Albanien
-15. November 2004
+Andorra
 Armenien
+Aserbaidschan
+Australien
+Belarus
+Belgien
+Bosnien und Herzegowina
+Bulgarien
+Dänemarka
+Deutschland
+Estland
+Finnland
+Frankreich*
+Europäische Departemente,
+Überseeische Departemente
+und Überseeische Gebiete
+Georgien
+Griechenland
+Irland
+Island
+Italien
+Kanada
+Kroatien
+Lettland
+Liechtenstein
+Litauen
+Luxemburg
+Mazedonien
+Monaco
+Montenegro
+Niederlandeb
+Norwegen
+Österreich
+Polen
+Portugal
+Rumänien
+
+15. November 2004
+19. September 2006
 23. März
 2004
-Aserbaidschan
 4. November 2003
-Australien
 5. Oktober
 1994 B
-Belgien
+15. März
+2006
 30. November 2001
-Bosnien und Herzegowina
 29. Dezember 1994 B
-Bulgarien
 1. Juni
 1992
-Dänemark*
 16. November 1989 U
-Deutschland
 28. April
 1994
-Estland
 20. November 1997
-Finnland
 26. April
 1990
-Frankreich
 21. Januar
 1991
-Europäische Departemente, Überseeische Departemente und
-Überseeische Gebiete
-21. Januar
-1991
-Georgien
-22. Mai
-2003
-Griechenland
-6. März
-1996
-Irland
-29. Januar
-2003
-Island
-25. März
-1991 U
-Italien
-12. Februar
-1996
-Kanada
-6. März
-1996 U
-Kroatien
-27. Januar
-1993 B
-Lettland
-23. Januar
-1997
-Liechtenstein
-22. Mai
-2000
-Litauen
-17. Mai
-1996
-Luxemburg
-21. Juni
-1996
-Mazedonien
-30. März
-1994 B
-Monaco
-28. November 2003
-Niederlande*
-11. April
-1995
-Norwegen
-16. November 1989 U
-Österreich
-10. Juli
-1991
-Polen
-7. September 1990
-Portugal
-17. März
-1994
-Rumänien
-7. Dezember 1998
-Russland
-12. Februar
-1991 B
-San Marino
-31. Januar
-1990
-Schweden
-29. Juni
-1990
-Schweiz
-5. November 1992
-Serbien und Montenegro
-28. Februar
-2001 B
-Slowakei
-6. Mai
-1993 U
-Slowenien
-2. Juli
-1992 B
-
-In-Kraft-Treten
 
 1. Januar
 2005
+1. November 2006
 1. Mai
 2004
 1. Januar
 2004
 1. Dezember 1994
+1. Mai
+2006
 1. Januar
 2002
 1. Februar
@@ -715,10 +671,50 @@ In-Kraft-Treten
 1990
 1. März
 1991
+
+21. Januar
+1991
+22. Mai
+2003
+6. März
+1996
+29. Januar
+2003
+25. März
+1991 U
+12. Februar
+1996
+6. März
+1996 U
+27. Januar
+1993 B
+23. Januar
+1997
+22. Mai
+2000
+17. Mai
+1996
+21. Juni
+1996
+30. März
+1994 B
+28. November 2003
+6. Juni
+2006 N
+11. April
+1995
+16. November 1989 U
+10. Juli
+1991
+7. September 1990
+17. März
+1994
+7. Dezember 1998
+
 1. März
 1991
 1. Juli
-0200
+2003
 1. Mai
 1996
 1. März
@@ -743,6 +739,8 @@ In-Kraft-Treten
 1994
 1. Januar
 2004
+6. Juni
+2006
 1. Juni
 1995
 1. März
@@ -753,19 +751,12 @@ In-Kraft-Treten
 1994
 1. Februar
 1999
-1. April
-1991
-1. März
-1990
-1. August
-1990
-1. Januar
-1993
-1. April
-2001
-1. Juli
-1993
-1. September 1992
+
+7
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 13
 
 0.812.122.1
@@ -776,11 +767,20 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Russland
+San Marino
+Schweden
+Schweiz
+Serbien
+Slowakei
+Slowenien
 Spanien
 Tschechische Republik
 Tunesien
@@ -791,6 +791,19 @@ Vereinigtes Königreich
 Insel Man
 Zypern
 
+12. Februar
+1991 B
+31. Januar
+1990
+29. Juni
+1990
+5. November 1992
+28. Februar
+2001 B
+6. Mai
+1993 U
+2. Juli
+1992 B
 20. Mai
 1992
 28. April
@@ -807,6 +820,19 @@ Zypern
 2. Februar
 1994
 
+1. April
+1991
+1. März
+1990
+1. August
+1990
+1. Januar
+1993
+1. April
+2001
+1. Juli
+1993
+1. September 1992
 1. Juli
 1992
 1. Juni
@@ -827,12 +853,15 @@ Zypern
 
 *
 
-Vorbehalte und Erklärungen siehe hiernach.
-
-Erklärungen
-Dänemark
-Das Übereinkommen gilt nicht für Grönland und die Färöer-Inseln.
-Niederlande
-Das Übereinkommen gilt für das Königreich in Europa.
+a
+b
 
 14
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+Gilt nicht für Grönland und die Färöer.
+Für das Königreich in Europa.
