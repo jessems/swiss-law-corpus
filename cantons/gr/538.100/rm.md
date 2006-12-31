@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "538.100"
 title: "Gesetz über die Beilegung von kollektiven Arbeitsstreitigkeiten"
 lang: "rm"
-version: "1995-02-28"
-source: "https://www.lexfind.ch/tolv/44956/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44958/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8371"
 format: "pdf"
 ---
@@ -12,9 +12,11 @@ format: "pdf"
 538.100 Lescha davart l'appaschentaziun da dispitas collectivas da lavur
 acceptada dal pievel ils 7 d'avrigl 1957 1
 I.
-Art.
 
 Incumbensa e cumpetenza da l'uffizi chantunal da mediaziun
+
+Art.
+
 1
 
 Incumbensa
@@ -51,9 +53,11 @@ daventa el mo activ en cas, tar ils quals il mantegniment da la pasch da lavur �
 
 domaduas partidas, en la quala ellas decleran expressivamain d'acceptar la sentenzia da cumpromiss.
 II.
-Art.
 
 Organisaziun da l'uffizi da mediaziun
+
+Art.
+
 4
 
 Cumposiziun, elecziun
@@ -83,17 +87,17 @@ Surveglianza
 
 III.
 Art.
+1
 
 Procedura da reconciliaziun
 6
 
 Introducziun
 
-1 La parsura respectivamain il parsura introducescha la procedura da reconciliaziun sin dumonda en scrit d'ina partida u
+2 La parsura respectivamain il parsura introducescha la procedura da reconciliaziun sin dumonda en scrit d'ina partida
 
-eventualmain da sasez. Ella respectivamain el examinescha l'emprim la cumpetenza da l'uffizi da mediaziun. Cunter sia
-decisiun en quel reguard po – tenor ils artitgels 45 ss. da l'ordinaziun davart la procedura penala administrativa davant la
-regenza 2 – vegnir fatg recurs tar quella.
+u eventualmain da sasez. Ella respectivamain el examinescha l'emprim la cumpetenza da l'uffizi da mediaziun. Cunter
+sia decisiun en quel reguard po vegnir fatg recurs administrativ tar la regenza. La decisiun da la regenza è definitiva.
 2 La parsura respectivamain il parsura emprova l'emprim da sasez d'appaschentar la dispita a la buna.
 
 3 Sche l'emprova fa naufragi, suttametta ella respectivamain el immediatamain il cas a l'uffizi da mediaziun che po
@@ -206,7 +210,7 @@ Art.
 Procedura da cumpromiss
 15
 
-Rinviaments da procedura
+Renviaments da procedura
 
 Las prescripziuns davart la procedura da reconciliaziun valan confurm al senn er per la procedura da cumpromiss.
 Applitgablas en moda subsidiara èn las normas da la procedura civila 7 , spezialmain quellas davart la procedura
@@ -294,7 +298,8 @@ M dals 8 d'october 1956, 339; PCG 1956, 427
 
 2
 
-cf. ussa l'art. 48 LPAC, DG 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3317; entrà en vigur il
+1. da schaner 2007
 
 3
 
