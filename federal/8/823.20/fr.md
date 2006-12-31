@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Loi fédérale du 8 octobre 1999 sur les mesures d'accompagnement applicables aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail (Loi sur les travailleurs détachés, LDét)"
 short: "LDét"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ sur les mesures d’accompagnement
 823.20
 
 (Loi sur les travailleurs détachés)
-du 8 octobre 1999 (Etat le 28 mars 2006)
+du 8 octobre 1999 (Etat le 1er janvier 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 110, al. 1, let. a et b, de la Constitution1,
@@ -126,7 +126,8 @@ le dépôt par l’employeur d’une garantie financière, ces dispositions s’
 
 Nouvelle teneur selon l’art. 2 ch. 5 de l’AF du 17 déc. 2004 portant approbation et mise
 en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
+nouveaux Etats membres de la CE et portant approbation de la révision des mesures
 d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
 Introduit par l’art. 2 ch. 5 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
@@ -150,7 +151,9 @@ Travailleurs détachés - LF
 possibilité d’infliger une peine conventionnelle, les dispositions prévues pour violation de l’art. 2 s’appliquent également aux employeurs qui ont détaché des travailleurs en Suisse.9
 3 Les allocations propres au détachement sont considérées comme faisant partie du
 
-salaire, dans la mesure où elles ne sont pas versées à titre de remboursement des dépenses directement liées au détachement, telles que les dépenses de voyage, de logement ou de nourriture.
+salaire, dans la mesure où elles ne sont pas versées à titre de remboursement des
+dépenses directement liées au détachement, telles que les dépenses de voyage, de
+logement ou de nourriture.
 4 Les conditions minimales de travail et de salaire doivent être respectées pendant
 
 toute la durée de la mission.
@@ -277,9 +280,10 @@ pour les dispositions prévues par une convention collective de travail étendue
 
 Nouvelle teneur selon l’art. 2 ch. 5 de l’AF du 17 déc. 2004 portant approbation et mise
 en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
-d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er
-avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
+nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
+1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
 
 Travailleurs détachés - LF
 
@@ -391,10 +395,10 @@ tion à la présente loi.
 
 a.
 
-en cas d’infraction de peu de gravité à l’art. 2 ou en cas d’infraction aux art.
-3 ou 6, prononcer une amende administrative de 5000 francs au plus; l’art. 7
-de la loi fédérale du 22 mars 1974 sur le droit pénal administratif16 (DPA)
-est applicable;
+en cas d’infraction de peu de gravité à l’art. 2 ou en cas d’infraction aux
+art. 3 ou 6, prononcer une amende administrative de 5000 francs au plus;
+l’art. 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif16
+(DPA) est applicable;
 
 b.17 en cas d’infractions plus graves à l’art. 2, en cas d’infraction visée à l’art. 12,
 al. 1, ou en cas de non-paiement des amendes entrées en force, interdire à
@@ -412,9 +416,10 @@ mettre tout ou partie des frais de contrôle à la charge de l’employeur fauti
 RS 313.0
 Nouvelle teneur selon l’art. 2 ch. 5 de l’AF du 17 déc. 2004 portant approbation et mise
 en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
-d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er
-avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
+nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
+1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
 
 Travailleurs détachés - LF
 
@@ -424,11 +429,7 @@ Travailleurs détachés - LF
 
 l’autorité fédérale compétente18. Celle-ci établit une liste des employeurs ayant fait
 l’objet d’une sanction entrée en force. Cette liste est publique.19
-Art. 10
-
-Voies de droit
-
-La procédure de recours est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative20 et la loi fédérale du 15 janvier 1992 d’organisation judiciaire21.
+Art. 1020
 Art. 11
 
 Droit d’action
@@ -441,7 +442,7 @@ Dispositions pénales
 
 1 Sera puni d’une amende de 40 000 francs au plus, à moins qu’il s’agisse d’un délit
 
-pour lequel le code pénal22 prévoit une peine plus lourde:
+pour lequel le code pénal21 prévoit une peine plus lourde:
 a.
 
 quiconque, en violation de l’obligation de renseigner, aura donné sciemment
@@ -457,14 +458,19 @@ rendu impossible de toute autre manière.
 
 crime ou d’un délit pour lequel le code pénal prévoit une peine plus lourde, quiconque de façon systématique et dans un esprit de lucre, en sa qualité d’employeur,
 n’aura pas garanti à un travailleur les conditions minimales prévues à l’art. 2.
-4 L’art. 59 du code pénal est applicable.
+4 Les art. 70 à 72 du code pénal sont applicables.22
 
 Art. 13
 
 Autorités de poursuite et de jugement
 
 La poursuite et le jugement des infractions à la présente loi incombent aux cantons.
+Art. 14
 
+Surveillance de l’exécution
+
+L’autorité compétente23 surveille l’exécution de la présente loi. Elle peut donner des
+instructions aux organes de contrôle conformément à l’art. 7.
 18
 19
 
@@ -472,29 +478,25 @@ La poursuite et le jugement des infractions à la présente loi incombent aux ca
 21
 22
 
-Actuellement Secrétariat d’Etat à l’économie (seco).
+Actuellement Secrétariat d’Etat à l’économie (SECO).
 Phrase introduite par l’art. 2 ch. 5 de l’AF du 17 déc. 2004 portant approbation et mise en
 œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la
 CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux
 Etats membres de la CE et portant approbation de la révision des mesures
-d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er
-avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
-RS 172.021
-RS 173.110
+d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
+1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+Abrogé par le ch. 102 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 RS 311.0
+Nouvelle teneur selon l'art. 334 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 
 7
 
 823.20
-Art. 14
+Art. 15
 
 Marché du travail et possibilité de travail
-
-Surveillance de l’exécution
-
-L’autorité compétente23 surveille l’exécution de la présente loi. Elle peut donner des
-instructions aux organes de contrôle conformément à l’art. 7.
-Art. 15
 
 Référendum et entrée en vigueur
 
@@ -504,8 +506,8 @@ Référendum et entrée en vigueur
 effet aussi longtemps que l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses Etats membres, sur la
 libre circulation des personnes24.
 Date de l’entrée en vigueur:25
-annexe ch. 2 (art. 360b et 360c CO)
-toutes les autres dispositions
+annexe ch. 2 (art. 360b et 360c CO) 1er juin 2003
+toutes les autres dispositions 1er juin 2004
 
 23
 24
@@ -513,10 +515,7 @@ toutes les autres dispositions
 
 8
 
-1er juin 2003
-1er juin 2004
-
-Actuellement Secrétariat d’Etat à l’économie (seco).
+Actuellement Secrétariat d’Etat à l’économie (SECO).
 RS 0.142.112.681
 ACF du 14 mai 2003 (RO 2003 1375)
 
@@ -527,11 +526,13 @@ Annexe
 
 Modification du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
+
 1. Loi fédérale du 18 décembre 1987 sur le droit international privé26
 Préambule
 ...
 Art. 115, al. 3
 ...
+
 2. Code des obligations27
 Art. 360a
 ...
@@ -558,10 +559,9 @@ RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit cod
 
 Marché du travail et possibilité de travail
 
-3. Loi du 28 septembre 1956 permettant d’étendre le champ d’application
-de la convention collective de travail28
+3. Loi du 28 septembre 1956 permettant d’étendre le champ
+d’application de la convention collective de travail28
 Préambule
-vu l’art. 34ter de la constitution29,
 ...
 Art. 1, titre marginal
 ...
@@ -575,10 +575,7 @@ Art. 20, al. 2
 ...
 
 28
-29
 
 10
 
 RS 221.215.311. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-Cette disposition correspond à l’art. 110 de la Constitution du 18 avril 1999
-(RS 101).

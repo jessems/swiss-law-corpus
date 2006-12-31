@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Bundesgesetz vom 8. Oktober 1999 über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz, EntsG)"
 short: "EntsG"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Arbeitnehmer und flankierende Massnahmen
 
 (Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen
 und Arbeitnehmer)
-vom 8. Oktober 1999 (Stand am 28. März 2006)
+vom 8. Oktober 1999 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 110 Absatz 1 Buchstaben a und b der Bundesverfassung1,
@@ -432,13 +432,7 @@ In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
 3 Die Behörde, die eine Sanktion ausspricht, stellt der zuständigen Bundesbehörde17
 
 eine Kopie ihres Entscheides zu. Diese führt eine Liste der Arbeitgeber, die Gegenstand einer rechtskräftigen Sanktion gewesen sind. Diese Liste ist öffentlich.18
-Art. 10
-
-Rechtsmittel
-
-Das Beschwerdeverfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom
-20. Dezember 196819 und nach dem Bundesrechtspflegegesetz vom 15. Januar
-199220.
+Art. 1019
 Art. 11
 
 Klagerecht
@@ -451,7 +445,7 @@ Strafbestimmungen
 
 1 Mit Busse bis zu 40 000 Franken wird bestraft, sofern nicht ein mit höherer Strafe
 
-bedrohtes Vergehen des Strafgesetzbuches21 vorliegt, wer:
+bedrohtes Vergehen des Strafgesetzbuches20 vorliegt, wer:
 a.
 
 in Verletzung der Auskunftspflicht wissentlich falsche Auskünfte erteilt oder
@@ -469,7 +463,7 @@ Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches vorliegt, wer in
 seiner Funktion als Arbeitgeber einer Arbeitnehmerin oder einem Arbeitnehmer die
 in Artikel 2 genannten Mindestbedingungen systematisch und in gewinnsüchtiger
 Absicht nicht garantiert.
-4 Artikel 59 des Strafgesetzbuchs ist anwendbar.
+4 Die Artikel 70–72 des Strafgesetzbuchs sind anwendbar.21
 
 Art. 13
 
@@ -485,16 +479,18 @@ beurteilt.
 20
 21
 
-Gegenwärtig Staaatssekretariat für Wirtschaft (seco).
+Gegenwärtig Staatssekretariat für Wirtschaft (SECO).
 Satz eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
 Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
 (AS 2006 979 994; BBl 2004 5891 6565).
-SR 172.021
-SR 173.110
+Aufgehoben durch Anhang Ziff. 102 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 SR 311.0
+Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 
 7
 
@@ -518,8 +514,7 @@ Abkommen vom 21. Juni 199923 zwischen der Schweizerischen Eidgenossenschaft
 einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft ist.
 Datum des Inkrafttretens:24
 Anhang Ziff. 2 (Art. 360b und 360c OR): 1. Juni 2003
-alle übrigen Bestimmungen:
-1. Juni 2004
+alle übrigen Bestimmungen: 1. Juni 2004
 
 22
 23
@@ -527,22 +522,26 @@ alle übrigen Bestimmungen:
 
 8
 
-Gegenwärtig Staatssekretariat für Wirtschaft (seco)
+Gegenwärtig Staatssekretariat für Wirtschaft (SECO).
 SR 0.142.112.681
-BRB vom 14. Mai 2003 (AS 2003 1375)
+BRB vom 14. Mai 2003 (AS 2003 1375).
+
+823.20
 
 In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
 
-823.20
 Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Bundesgesetz vom 18. Dezember 198725 über das Internationale Privatrecht
+
+1. Bundesgesetz vom 18. Dezember 198725 über das Internationale
+Privatrecht
 Ingress
 ...
 Art. 115 Absatz 3
 ...
+
 2. Obligationenrecht26
 Art. 360a
 ...

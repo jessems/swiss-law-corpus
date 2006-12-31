@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Legge federale dell' 8 ottobre 1999 concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro (Legge sui lavoratori distaccati, LDist)"
 short: "LDist"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge federale
 concernente condizioni lavorative e salariali minime
 per lavoratori distaccati in Svizzera e misure collaterali
 (Legge federale sui lavoratori distaccati in Svizzera)
-dell’8 ottobre 1999 (Stato 28 marzo 2006)
+dell’8 ottobre 1999 (Stato 1° gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 110 capoverso 1 lettere a e b della Costituzione federale1;
@@ -31,8 +31,7 @@ ratori che un datore di lavoro con domicilio o sede all’estero distacca in Svi
 affinché essi per un periodo limitato:
 a.
 
-forniscano una prestazione lavorativa per conto e sotto la sua direzione
-nell’ambito di un rapporto contrattuale concluso con il destinatario della prestazione;
+forniscano una prestazione lavorativa per conto e sotto la sua direzione nell’ambito di un rapporto contrattuale concluso con il destinatario della prestazione;
 
 b.
 
@@ -66,11 +65,11 @@ FF 1999 5092
 3
 RS 220
 4
-Per. introdotto dall'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+Per. introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
 5
 RS 220
 
@@ -126,26 +125,26 @@ sostenute come quelle per il viaggio, il vitto e l’alloggio.
 
 2
 
-Nuovo testo giusta l'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
-Introdotto dall'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
+Introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
-Introdotto dall'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
+Introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
-Introdotto dall'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
+Introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
 
 Lavoratori distaccati - LF
 
@@ -206,14 +205,16 @@ Notifica
 
 1 Prima dell’inizio dell’impiego, il datore di lavoro deve notificare all’autorità desi-
 
-gnata dal Cantone in virtù dell’articolo 7 capoverso 1 lettera d, per scritto e nella lingua ufficiale del luogo d’impiego, le indicazioni necessarie per l’esecuzione dei controlli, in particolare:
+gnata dal Cantone in virtù dell’articolo 7 capoverso 1 lettera d, per scritto e nella
+lingua ufficiale del luogo d’impiego, le indicazioni necessarie per l’esecuzione dei
+controlli, in particolare:
 10
 
-Nuovo testo giusta l'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
 
 3
 
@@ -279,19 +280,20 @@ per quanto riguarda le disposizioni degli atti legislativi federali: dalle autor
 
 d.
 
-per quanto riguarda le altre disposizioni: dalle autorità designate dai
-Cantoni.
+per quanto riguarda le altre disposizioni: dalle autorità designate dai Cantoni.
 
 2 Il datore di lavoro deve mettere a disposizione degli organi competenti secondo il
 
 capoverso 1, su richiesta, tutti i documenti che provano l’osservanza delle condizioni
-lavorative e salariali dei lavoratori distaccati. I documenti devono essere
-presentati in una lingua ufficiale.
+lavorative e salariali dei lavoratori distaccati. I documenti devono essere presentati
+in una lingua ufficiale.
 3 Se i documenti necessari non ci sono o non sono più disponibili, il datore di lavoro
 
 deve dimostrare l’osservanza delle disposizioni legali, in quanto non possa fornire la
 prova di non aver alcuna colpa nella perdita dei documenti giustificativi.
+4 Il datore di lavoro deve accordare in ogni momento agli organi di controllo il libero
 
+accesso al posto di lavoro e ai locali amministrativi.
 11
 
 4
@@ -302,12 +304,7 @@ Lavoratori distaccati - LF
 
 823.20
 
-4 Il datore di lavoro deve accordare in ogni momento agli organi di controllo il libero
-
-accesso al posto di lavoro e ai locali amministrativi.
-4bis Se i contratti collettivi di lavoro di obbligatorietà generale prevedono una disci-
-
-plina per quanto concerne l’addossamento delle spese dei controlli, le pertinenti
+4bis Se i contratti collettivi di lavoro di obbligatorietà generale prevedono una disciplina per quanto concerne l’addossamento delle spese dei controlli, le pertinenti
 disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera. In tal caso, l’articolo 9 capoverso 2 lettera c non è applicabile.12
 5 Il Consiglio federale e i Cantoni disciplinano le indennità da versare agli organi
 
@@ -342,37 +339,37 @@ in quanto necessario allo svolgimento del loro compito.
 
 biando informazioni sull’occupazione transfrontaliera di lavoratori destinate a
 evitare infrazioni alla presente legge
-
-12
-
-13
-
-14
-
-Introdotto dall'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
-Introdotto dall'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
-RS 220
-
-5
-
-823.20
 Art. 9
-
-Mercato del lavoro e occasioni di lavoro
 
 Sanzioni
 
 1 Gli organi di controllo notificano ogni infrazione alla presente legge alla compe-
 
 tente autorità cantonale.
+12
+
+13
+
+14
+
+Introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
+Introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
+RS 220
+
+5
+
+823.20
+
+Mercato del lavoro e occasioni di lavoro
+
 2 L’autorità cantonale competente ai sensi dell’articolo 7 capoverso 1 lettera d può:
 
 a.
@@ -393,51 +390,14 @@ controlli.
 
 una copia della sua decisione. Quest’ultima autorità tiene un elenco dei datori di
 lavoro che sono stati oggetto di una sanzione passata in giudicato. L’elenco è pubblico.18
-Art. 10
-
-Rimedi giuridici
-
-La procedura di ricorso è retta dalla legge federale del 20 dicembre 196819 sulla
-procedura amministrativa e dalla legge federale del 16 dicembre 194320
-sull’organizzazione giudiziaria.
+Art. 1019
 Art. 11
 
 Diritto di denuncia
 
 Le organizzazioni che in virtù dei loro statuti tutelano gli interessi sociali ed economici dei lavoratori sono legittimate a chiedere l’accertamento di una violazione della
 presente legge.
-
-15
-16
-
-17
-18
-
-19
-20
-
-6
-
-RS 313.0
-Nuovo testo giusta l'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
-Attualmente il Segretariato di Stato dell’economia (Seco).
-Per. introdotto dall'art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
-5863).
-RS 172.021
-RS 173.110
-
-Lavoratori distaccati - LF
-
 Art. 12
-
-823.20
 
 Disposizioni penali
 
@@ -453,14 +413,45 @@ b.
 si oppone al controllo dell’autorità competente o lo impedisce in altro modo,
 
 è punito con una multa sino a 40 000 franchi, sempre che non sia stato commesso un
-delitto per il quale il Codice penale21 commina una pena più grave.
+delitto per il quale il Codice penale20 commina una pena più grave.
+15
+16
+
+17
+18
+
+19
+20
+
+6
+
+RS 313.0
+Nuovo testo giusta l’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
+Attualmente la Segreteria di Stato dell’economia (SECO).
+Per. introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
+Abrogato dal n. 102 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+RS 311.0
+
+Lavoratori distaccati - LF
+
+823.20
+
 2 In casi di lieve entità, l’autorità può prescindere dal perseguimento penale.
 3 Chiunque, nella sua veste di datore di lavoro, non garantisce ai suoi lavoratori
+
 sistematicamente e per fine di lucro le condizioni minime menzionate nell’articolo 2,
-è punito con una multa sino a 1 000 000 di franchi, sempre che non sia stato
-commesso un crimine o delitto per il quale il Codice penale commina una pena più
+è punito con una multa sino a 1 000 000 di franchi, sempre che non sia stato commesso un crimine o delitto per il quale il Codice penale commina una pena più
 grave.
-4 È applicabile l’articolo 59 del Codice penale.
+4 Sono applicabili gli articoli 70–72 del Codice penale21.22
 
 Art. 13
 
@@ -471,7 +462,7 @@ Art. 14
 
 Vigilanza sull’esecuzione
 
-L’autorità federale competente22 vigila sull’esecuzione della presente legge. Essa
+L’autorità federale competente23 vigila sull’esecuzione della presente legge. Essa
 può impartire istruzioni agli organi di controllo secondo l’articolo 7.
 Art. 15
 
@@ -480,19 +471,21 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore; essa si applica finché rimane
 
-in vigore l’Accordo del 21 giugno 199923 tra la Confederazione Svizzera, da una
+in vigore l’Accordo del 21 giugno 199924 tra la Confederazione Svizzera, da una
 parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
-Data dell’entrata in vigore: 24
-1° luglio 2004
+Data dell’entrata in vigore:25 1° luglio 2004
 art. 360b e 360c CO dell’allegato n. 2: 1° giugno 2003
 
 21
 22
 23
 24
+25
 
 RS 311.0
-Attualmente il Segretariato di Stato dell’economia (Seco).
+Nuovo testo giusta l’art. 334 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Attualmente la Segreteria di Stato dell’economia (SECO).
 RS 0.142.112.681
 DCF del 14 mag. 2003 (RU 2003 1375)
 
@@ -506,13 +499,15 @@ Allegato
 
 Modifica del diritto vigente
 I seguenti atti normativi sono modificati come segue:
-1. Legge federale del 18 dicembre 198725 sul diritto internazionale privato
+
+1. Legge federale del 18 dicembre 198726 sul diritto internazionale
+privato
 Ingresso
 ...
 Art. 115 cpv. 3
 ...
 
-2. Codice delle obbligazioni26
+2. Codice delle obbligazioni27
 Art. 360a
 ...
 Art. 360b
@@ -526,19 +521,19 @@ Art. 360e
 Art. 360f
 ...
 
-25
 26
+27
 
 8
 
-RS 291. Le modificazioni qui appresso sono state inserite nella LF menzionata.
-RS 220. Le modificazioni qui appresso sono state inserite nel Codice menzionato.
+RS 291. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato.
 
 Lavoratori distaccati - LF
 
 823.20
 
-3. Legge federale del 28 settembre 195627 concernente il conferimento
+3. Legge federale del 28 settembre 195628 concernente il conferimento
 del carattere obbligatorio generale al contratto collettivo di lavoro
 Ingresso
 ...
@@ -553,9 +548,9 @@ Art. 6
 Art. 20 cpv. 2
 ...
 
-27
+28
 
-RS 221.215.311. Le modificazioni qui appresso sono state inserite nella LF menzionata.
+RS 221.215.311. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 9
 
