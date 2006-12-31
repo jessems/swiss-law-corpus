@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver"
 lang: "de"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20060501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20060501-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -30,7 +30,7 @@ Höhe der Beihilfen
 sowie die Höhe der Ausfuhrbeihilfen für Käse sind im Anhang festgelegt.
 2 Die Ausfuhrbeihilfe für Milchprodukte nach Artikel 12 Absatz 1 Buchstabe b der
 
-MSV beträgt 27 Rappen je Gehaltsäquivalent. Ein Gehaltsäquivalent entspricht dem
+MSV beträgt 16 Rappen je Gehaltsäquivalent. Ein Gehaltsäquivalent entspricht dem
 Fett- und Proteingehalt eines Kilogramms Milch (73 g).6
 3 ...7
 
@@ -58,8 +58,8 @@ Fassung gemäss Ziff. I der V des EVD vom 10. Nov. 2004, in Kraft seit 1. Mai 20
 Fassung gemäss Ziff. I der V des EVD vom 21. Dez. 2001, in Kraft seit 1. Mai 2002
 (AS 2002 1100).
 6
-Fassung gemäss Ziff. I der V des EVD vom 10. Nov. 2004, in Kraft seit 1. Mai 2005
-(AS 2004 4979).
+Fassung gemäss Ziff. I der V des EVD vom 1. März 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 1141).
 7
 Eingefügt durch Ziff. I der V des EVD vom 26. Nov. 2003 (AS 2003 5495). Aufgehoben
 durch Ziff. I der V des EVD vom 10. Nov. 2004, mit Wirkung seit 1. Mai 2005
@@ -140,7 +140,7 @@ Produktebezeichnung
 
 Beihilfe
 in Franken je Kilogramm
-ab 1. Juli 2005
+ab 1. Januar 2007
 
 1
 
@@ -153,21 +153,21 @@ Butter (Verwendung in Gewerbe und Industrie)
 – Grosspackungen 1 kg (Platten)
 – Grosspackungen grösser als 1 kg
 
-1.60
-1.80
-2.09
+0.40
+0.51
+0.80
 
 Entwässerte Butter
 – Eingesottene Butter (EB) und Milchfettfraktionen
 – Bratcrème
 
-3.30
-3.30
+1.73
+1.73
 
 Milchfett im Speiseeis
 – Zu Speiseeis verarbeiteter Rahm 35 % Fett
 
-1.15
+0.62
 
 1.2
 
@@ -183,7 +183,7 @@ Magermilch
 – Milchersatzfuttermittel
 – je kg Magermilch
 – je kg Magermilchpulver
-– je kg Magermilch bei Verarbeitung zu:
+– je Kilogramm Magermilch bei Verarbeitung zu:
 – Säurekasein
 – Labkasein
 – Kaseinaten
@@ -191,26 +191,25 @@ Magermilch
 – Miprotein®
 – Ledor®
 
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
+0.055
+0.055
+0.055
+0.055
+0.055
+0.055
 
 Vollmilchpulver und Milchkondensat
 – Vollmilchpulver (VMP) 26 % FiT
 bei Importverzicht
 
-0.67
+0.53
 
-0.07
-0.07
-0.77
+0.055
+0.055
+0.605
 
-Fassung gemäss Ziff. I der V des EVD vom 10. Juni 2005 (AS 2005 2547). Bereinigt
-gemäss Ziff I der V des EVD vom 1. März 2006, in Kraft seit 1. Mai 2006
-(AS 2006 1139).
+Fassung gemäss Ziff. II der V des EVD vom 1. März 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 1141).
 
 3
 
@@ -231,7 +230,7 @@ als jene der EU
 
 Beihilfe
 in Franken je Kilogramm
-ab 1. Juli 2005
+ab 1. Januar 2007
 
 Tarifnummern
 
@@ -259,13 +258,13 @@ ex 0406.9099
 0406.4081, 9091
 0406.4089, 9099
 
-1.30
-1.30
-1.00
-1.30
-0.60
-0.60
-1.30
-0.60
-0.60
-0.60
+0.70
+0.70
+0.40
+0.70
+0.40
+0.40
+0.70
+0.40
+0.40
+0.40
