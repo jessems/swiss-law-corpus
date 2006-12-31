@@ -4,21 +4,21 @@ sr: "817.022.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/803"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFI
-sur les boissons alcoolisées
+sur les boissons alcooliques1
 
 817.022.110
 
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 12 décembre 2006)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
-sur les denrées alimentaires et les objets usuels (ODAlOUs)1,
+sur les denrées alimentaires et les objets usuels (ODAlOUs)2,
 arrête:
 
 Chapitre 1
@@ -29,7 +29,7 @@ Art. 1
 
 Objet et champ d’application
 
-1 La présente ordonnance définit les boissons alcoolisées énoncées ci-après, fixe les
+1 La présente ordonnance définit les boissons alcooliques énoncées ci-après, fixe les
 
 exigences auxquelles elles doivent satisfaire et règle les modalités d’étiquetage et de
 publicité applicables:
@@ -49,11 +49,11 @@ la bière;
 
 d.
 
-les spiritueux;
+les boissons spiritueuses3;
 
 e.
 
-les autres boissons alcoolisées.
+les autres boissons alcooliques.
 
 2 Les dispositions de la législation sur l’alcool sont réservées.
 
@@ -61,7 +61,7 @@ Art. 2
 
 Teneur en alcool
 
-Les boissons alcoolisées visées à l’art. 1 doivent présenter une teneur en alcool
+Les boissons alcooliques visées à l’art. 1 doivent présenter une teneur en alcool
 éthylique supérieure à 0,5 % volume.
 Art. 3
 
@@ -70,13 +70,17 @@ Etiquetage
 1 La teneur en alcool doit être indiquée en «% vol.»; la marge de tolérance est de
 
 plus ou moins 0,5 % volume.
-2 Dans le cas des boissons alcoolisées sucrées de toute composition, susceptibles
-
-d’être confondues en raison de leurs propriétés organoleptiques avec des boissons sans alcool comme les limonades, les boissons de table, les nectars, les jus
-
 RO 2005 6097
 1
+Nouveau terme selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967). Il a été tenu compte de cette modification dans tout le
+présent texte.
+2
 RS 817.02
+3
+Nouveau terme selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967). Il a été tenu compte de cette modification dans tout le
+présent texte.
 
 1
 
@@ -84,6 +88,9 @@ RS 817.02
 
 Denrées alimentaires et divers objets usuels
 
+2 Dans le cas des boissons alcooliques sucrées de toute composition, susceptibles
+
+d’être confondues en raison de leurs propriétés organoleptiques avec des boissons sans alcool comme les limonades, les boissons de table, les nectars, les jus
 de fruits ou l’ice tea (p.ex. alcopops), l’étiquetage doit comporter les indications
 suivantes:
 a.
@@ -94,15 +101,18 @@ b.
 
 «contient x % vol. d’alcool».
 
+2bis Les indications visées à l’al. 2 doivent figurer dans le même champ visuel que la
+
+dénomination spécifique.4
 3 Il est interdit de faire figurer des indications faisant référence d’une quelconque
 
 manière à la santé, telles que «réconfortant», «fortifiant», «énergisant », «bénéfique
-pour la santé» ou «tonique» sur l’étiquetage des boissons alcoolisées.
+pour la santé» ou «tonique» sur l’étiquetage des boissons alcooliques.
 Art. 4
 
 Publicité
 
-1 Est interdite toute publicité visant à promouvoir les boissons alcoolisées spéciale-
+1 Est interdite toute publicité visant à promouvoir les boissons alcooliques spéciale-
 
 ment auprès des jeunes de moins de 18 ans. Une telle publicité est notamment interdite:
 a.
@@ -128,21 +138,35 @@ sur les jouets;
 
 f.
 
-sous forme de distribution gratuite de boissons alcoolisées aux jeunes;
+sous forme de distribution gratuite de boissons alcooliques aux jeunes;
 
 g.
 
 lors de manifestations culturelles, sportives ou autres, principalement fréquentées par les jeunes.
-2 Les boissons alcoolisées et leur présentation ne doivent porter aucune mention ni
+2 Les boissons alcooliques et leur présentation ne doivent porter aucune mention ni
 représentation graphique s’adressant spécialement aux jeunes âgés de moins de
 18 ans.
+
+4
+
+2
+
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4967).
+
+Boissons alcooliques
+
+817.022.110
 
 Chapitre 2
 Vin, moût de raisin en cours de fermentation, bourru, jus de raisin
 en cours de fermentation, boissons à base de vin
 Section 1
-Pratiques et traitements oenologiques admis
+Vin5
 Art. 5
+
+Pratiques et traitements oenologiques admis6
+
 1 Les produits visés dans le présent chapitre ne peuvent être élaborés ou traités qu’au
 
 moyen des pratiques et traitements oenologiques énumérés à l’annexe 1.
@@ -150,13 +174,6 @@ moyen des pratiques et traitements oenologiques énumérés à l’annexe 1.
 
 d’autres pratiques ou traitements oenologiques. Il limite l’autorisation et la publie
 dans la Feuille officielle suisse du commerce.
-
-2
-
-Boissons alcoolisées
-
-817.022.110
-
 3 Si
 
 l’annexe 1 ne correspond plus aux connaissances ni au développement de
@@ -164,10 +181,7 @@ l’oenologie et que des mesures urgentes s’imposent au nom de la protection d
 santé, l’OFSP peut donner des instructions provisoires aux autorités cantonales
 d’exécution, dans l’attente de la modification de l’annexe. L’OFSP publie ces instructions dans la Feuille officielle suisse du commerce.
 
-Section 2
-
-Vin
-
+...7
 Art. 6
 
 Définitions
@@ -190,6 +204,24 @@ provoque, à 20 °C, une surpression variant entre 1 bar minimum et 2,5 bars max
 6 Le vin mousseux est un vin contenant du dioxyde de carbone dissous qui provo-
 
 que, à 20 °C, une surpression de 3 bars au moins.
+
+5
+6
+7
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4967).
+Abrogée par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4967).
+
+3
+
+817.022.110
+
+Denrées alimentaires et divers objets usuels
+
 7 Le vin de liqueur est un vin ayant une teneur en alcool d’au moins 15 % volume et
 
 d’au plus 22 % volume, obtenu à partir de moût de raisin, de moût de raisin en cours
@@ -217,18 +249,9 @@ c.
 catégorie 3: vins sans appellation d’origine contrôlée ni indication de provenance.
 
 2 Pour la production de vins suisses, il y a lieu d’utiliser les moûts de raisin correspondants à ces catégories, conformément à l’art. 64, al. 1, de la loi du 29 avril 1998
-sur l’agriculture2.
+sur l’agriculture8.
 
-2
-
-RS 910.1
-
-3
-
-817.022.110
 Art. 8
-
-Denrées alimentaires et divers objets usuels
 
 Exigences
 
@@ -266,11 +289,24 @@ complétée par l’indication de la provenance géographique. Cette mention peu
 complétée par l’indication de la couleur du vin. La dénomination spécifique «vin de
 pays», complétée par l’indication de la provenance géographique, est également
 admise si la production du raisin est soumise à une limitation de la production en
-vertu de l’art. 14, al. 3, de l’ordonnance du 7 décembre 1998 sur le vin3.
+vertu de l’art. 14, al. 3, de l’ordonnance du 7 décembre 1998 sur le vin9.
+8
+9
+
+4
+
+RS 910.1
+RS 916.140
+
+Boissons alcooliques
+
+817.022.110
+
 3 Les vins de la catégorie 3 doivent porter la dénomination spécifique «vin». Cette
 
 mention peut être complétée par l’indication de la couleur du vin. Est interdite toute
 autre mention relative à l’origine, à la provenance, au cépage ou au millésime.
+L’art. 10, al. 1, let. c est réservé.10
 4 Si du dioxyde de carbone a été ajouté à du vin pétillant ou perlé ou à du vin mous-
 
 seux, la dénomination spécifique sera ainsi libellée: «vin pétillant gazéifié» ou «vin
@@ -278,16 +314,12 @@ perlé gazéifié» et «vin mousseux gazéifié».
 5 Les vins étrangers qui portent une appellation d’origine protégée ou une autre
 
 dénomination protégée par une législation étrangère doivent, lors de leur remise et
-en ce qui concerne le coupage et la dénomination spécifique, satisfaire aux exigences de la législation étrangère en question.
+en ce qui concerne la dénomination spécifique, satisfaire aux exigences de la législation étrangère en question.11
 Art. 10
 
-Indications complémentaires
+Etiquetage12
 
 1 L’étiquette doit mentionner les indications suivantes:
-
-3
-
-4
 
 a.
 
@@ -298,12 +330,6 @@ b.
 le nom ou la raison sociale ainsi que l’adresse du producteur, de l’encaveur,
 du négociant, de l’importateur, de l’embouteilleur ou du vendeur;
 
-RS 916.140
-
-817.022.110
-
-Boissons alcoolisées
-
 c.
 
 le pays de production, pour autant qu’il ne soit pas identifiable d’après la
@@ -312,20 +338,46 @@ dénomination spécifique, le nom ou la raison sociale et l’adresse du product
 d.
 
 les indications requises à l’art. 2, al. 1, let. i, n, o et q de l’ordonnance du
-DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)4;
+DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)13;
 
 e.
 
 la mention «contient des sulfites», «contient de l’anhydride sulfureux» ou
 «contient du dioxyde de soufre» pour les vins qui présentent une concentration supérieure à 10 mg SO2 par kilogramme ou par litre.
 
-2 L’indication requise à l’art. 2, al. 1, let. q, OEDAl, peut figurer sur la bouteille, à
+2 Les indications, à l’exception de celles requises aux art. 2, al. 1, let. q, OEDAl14
 
-un autre endroit que sur l’étiquette.
+et 10, al. 1, let. e, de la présente ordonnance doivent figurer dans le même champ
+visuel.15
 3 L’indication de l’année de récolte n’est admise que si le vin est issu à 85 % au
 
 moins de raisins récoltés dans l’année mentionnée. Les adjonctions visées à l’art. 12,
 al. 1, ne sont pas prises en considération.
+
+10
+11
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+RS 817.022.21
+RS 817.022.21
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+5
+
+817.022.110
+
+Denrées alimentaires et divers objets usuels
+
 4 L’indication du nom d’un ou de plusieurs cépages n’est admise que si le vin est
 
 issu à 85 % au moins du ou des cépages mentionnés. Les adjonctions visées à
@@ -372,9 +424,6 @@ supérieure à 50 g.
 6 Dans le cas des autres vins, les indications suivantes peuvent figurer sur l’étiquette
 
 selon la teneur en sucre résiduel par litre:
-
-4
-
 –
 
 «sec»
@@ -400,56 +449,15 @@ supérieure à 12 g et égale ou inférieure à 45 g
 
 supérieure à 45 g.
 
-RS 817.022.21
+7 En cas d’utilisation de morceaux de chêne au sens du ch. 27 de l’annexe 1, toute
 
-5
-
-817.022.110
+mention faisant allusion à un récipient en bois, tel que barrique ou fût, est exclue.16
 Art. 11
-
-Denrées alimentaires et divers objets usuels
 
 Décoloration
 
 La décoloration des vins rouges et des vins rosés est interdite.
-Art. 12
-
-Augmentation de la teneur en alcool
-
-1 Pour augmenter la teneur naturelle en alcool, le moût ou le vin en fermentation
-
-peuvent être additionnés:
-a.
-
-de sucre (sucrage à sec);
-
-b.
-
-de moût de raisin concentré;
-
-c.
-
-de moût de raisin concentré rectifié.
-
-2 La teneur naturelle en alcool des vins suisses ne doit pas, sous l’effet des adjonc-
-
-tions visées à l’al. 1, augmenter de plus de 2,5 % volume.
-3 La teneur en alcool des vins suisses des catégories 2 et 3 ne doit pas, sous l’effet
-
-des adjonctions visées à l’al. 1, dépasser:
-a.
-
-dans le cas du vin blanc: 12,0 % volume;
-
-b.
-
-dans le cas du vin rouge ou rosé: 12,5 % volume.
-
-4 L’adjonction de moût de raisin concentré ou de moût de raisin concentré rectifié ne
-
-doit pas contribuer à augmenter le volume initial de plus de 8 %.
-5 Les adjonctions visées à l’al. 1 ne sont pas considérées comme coupage.
-
+Art. 1217
 Art. 13
 
 Coupage
@@ -459,6 +467,11 @@ Coupage
 vins d’origines ou de provenances différentes.
 2 Sont interdits:
 
+16
+17
+
+6
+
 a.
 
 le coupage des vins suisses des catégories 1 et 2 avec du vin étranger;
@@ -466,6 +479,15 @@ le coupage des vins suisses des catégories 1 et 2 avec du vin étranger;
 b.
 
 le coupage des vins étrangers des catégories 1 et 2.
+
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4967).
+Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4967).
+
+Boissons alcooliques
+
+817.022.110
 
 3 Le coupage des vins suisses avec du vin suisse est soumis aux prescriptions sui-
 
@@ -486,13 +508,7 @@ jusqu’à concurrence de 15 %.
 dénomination protégée par une législation étrangère doivent, lors de leur remise,
 satisfaire aux exigences de la législation étrangère applicable au coupage.
 
-6
-
-Boissons alcoolisées
-
-817.022.110
-
-Section 3
+Section 218
 Moût de raisin en cours de fermentation, bourru, jus de raisin
 en cours de fermentation
 Art. 14
@@ -512,14 +528,27 @@ ou «moût de raisin partiellement fermenté».
 2 La dénomination spécifique doit être complétée par l’indication de la provenance
 
 géographique.
-Art. 16
+Art. 1619
 
 Indications complémentaires
 
-Dans le cas du bourru non pasteurisé, l’indication de la teneur en alcool éthylique
-doit être remplacée par la mention «contient de l’alcool».
+Dans le cas du bourru non pasteurisé, l’indication de la teneur en alcool doit être
+remplacée par la mention «contient de l’alcool».
 
-Section 4
+18
+19
+
+Anciennement Section 3.
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+7
+
+817.022.110
+
+Denrées alimentaires et divers objets usuels
+
+Section 320
 
 Boissons à base de vin
 
@@ -550,13 +579,6 @@ Cocktails aromatisés à base de vin
 de moût de raisin, aromatisées avec des arômes naturels ou identiques aux naturels,
 des préparations aromatisantes, des épices, des herbes aromatiques ou toute autre
 denrée alimentaire sapide.
-
-7
-
-817.022.110
-
-Denrées alimentaires et divers objets usuels
-
 2 Sont admises l’édulcoration au sens de l’art. 56 et l’addition d’autres ingrédients.
 3 L’addition d’autres alcools n’est pas admise.
 4 La teneur en vin ou en moût de raisin du produit fini doit être d’au moins 50 %
@@ -584,6 +606,17 @@ c.
 aromatisées avec des arômes naturels ou identiques aux naturels, des préparations aromatisantes, des épices, des herbes aromatiques ou toute autre denrée alimentaire sapide.
 
 2 Sont admises l’édulcoration au sens de l’art. 56 et l’addition d’autres ingrédients.
+
+20
+
+8
+
+Anciennement Section 4.
+
+817.022.110
+
+Boissons alcooliques
+
 3 La teneur en vin ou en moût de raisin rectifié (muté à l’alcool) du produit fini doit
 
 être d’au moins 75 % masse.
@@ -604,9 +637,6 @@ Disposition générale
 2 Les dénominations visées aux art. 17 et 19 peuvent être complétées, selon la teneur
 
 en sucre résiduel par litre, par les mentions suivantes:
-
-8
-
 –
 
 «extra-sec»
@@ -636,10 +666,6 @@ de plus de 90 à 130 g/l
 «doux»
 
 supérieure à 130 g/l.
-
-Boissons alcoolisées
-
-817.022.110
 
 3 Les mentions «demi-doux» et «doux» peuvent être remplacées par l’indication de
 
@@ -672,12 +698,14 @@ a.
 
 de jus de pomme ou de jus de poire;
 
-b.
+9
 
-de sucres pour la seconde fermentation nécessaire à l’obtention de cidre
-mousseux, selon l’ordonnance du DFI du 23 novembre 2005 sur les sucres,
-les denrées alimentaires sucrées et les produits à base de cacao5;
+817.022.110
 
+Denrées alimentaires et divers objets usuels
+
+b.21 de sucres pour la seconde fermentation nécessaire à l’obtention de cidre
+mousseux;
 c.
 
 du dioxyde de carbone.
@@ -696,17 +724,7 @@ de carbone est égale ou supérieure à 4 g par litre, la dénomination sera «c
 
 cidre de pomme Sauergrauech), la quantité de jus du fruit considéré doit être de
 80 % masse au moins dans le produit fini.
-
-5
-
-RS 817.022.101
-
-9
-
-817.022.110
 Art. 24
-
-Denrées alimentaires et divers objets usuels
 
 Indications complémentaires
 
@@ -764,6 +782,14 @@ Exigences
 1 La teneur en cidre du produit fini doit être d’au moins 70 % masse.
 2 La teneur en alcool doit être supérieure à 2 % volume.
 3 Est admise l’adjonction:
+21
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+Boissons alcooliques
 
 a.
 
@@ -774,6 +800,8 @@ b.
 de dioxyde de carbone.
 
 Art. 27
+
+817.022.110
 
 Dénomination spécifique
 
@@ -787,10 +815,6 @@ Si la densité relative (20/20) d’un cidre dilué est supérieure à 1,005, co
 une teneur en sucre inverti de 9 à 11 g par litre, la mention «partiellement fermenté»
 doit figurer à proximité de la dénomination spécifique.
 
-10
-
-Boissons alcoolisées
-
 Section 3
 
 Jus de fruits à pépins en cours de fermentation
@@ -799,12 +823,10 @@ Art. 29
 
 Définition
 
-817.022.110
-
 1 Le jus de fruits à pépins en cours de fermentation est du cidre partiellement fer-
 
 menté.
-2 Il doit avoir une teneur en alcool éthylique inférieure à 3 % volume.
+2 Il doit avoir une teneur en alcool inférieure à 3 % volume.22
 
 Art. 30
 
@@ -824,6 +846,17 @@ Indications complémentaires
 Dans le cas du jus de fruits à pépins non pasteurisé en cours de fermentation,
 l’indication de la teneur en alcool éthylique doit être remplacée par la mention
 «contient de l’alcool».
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+11
+
+817.022.110
+
+Denrées alimentaires et divers objets usuels
 
 Section 4
 
@@ -861,12 +894,7 @@ de dioxyde de carbone.
 
 5 Le mélange de différents vins de fruits est admis.
 
-11
-
-817.022.110
 Art. 34
-
-Denrées alimentaires et divers objets usuels
 
 Dénomination spécifique
 
@@ -875,17 +903,31 @@ Dénomination spécifique
 de carbone obtenue par fermentation naturelle est de 4 g par litre au moins.
 2 Si l’on a ajouté du dioxyde de carbone au vin de fruits et que la teneur totale en
 
-dioxyde de carbone est égale ou supérieure à 4 g par litre, la dénomination spécifique sera «vin mousseux de …6 additionné de gaz carbonique».
+dioxyde de carbone est égale ou supérieure à 4 g par litre, la dénomination spécifique sera «vin mousseux de …23 additionné de gaz carbonique».
 Art. 35
 
 Indications complémentaires
 
 1 Si le vin de fruits a été obtenu à partir d’un jus de baies ou d’un jus de fruits dilué,
 
-la part de jus doit figurer, en pour-cent masse, à proximité immédiate de la dénomination spécifique, de la manière suivante: «obtenu à partir de …7 % de jus de …8».
+la part de jus doit figurer, en pour-cent masse, à proximité immédiate de la dénomination spécifique, de la manière suivante: «obtenu à partir de …24 % de jus de …25».
 2 L’art. 24 est applicable par analogie.
 
+23
+24
+25
+
+12
+
+Fruit ou baie.
+Teneur minimale en jus de baies ou en jus de fruits.
+Fruit ou baie.
+
+Boissons alcooliques
+
 Section 5
+
+817.022.110
 
 Boissons à base de cidre ou de vins de fruits
 
@@ -893,8 +935,7 @@ Art. 36
 1 Les boissons à base de cidre ou de vin de fruits sont des boissons dont les compo-
 
 sants principaux sont du cidre ou du vin de fruits. Ces boissons peuvent être additionnées d’ingrédients tels qu’eau potable, eau minérale naturelle, jus de fruits,
-spiritueux, sucres, miel, extraits de plantes ou de parties de plantes aromatiques,
-arômes naturels ou identiques aux naturels.
+boisson spiritueuse, sucres, miel, extraits de plantes ou de parties de plantes aromatiques, arômes naturels ou identiques aux naturels.
 2 La teneur en cidre ou en vin de fruits du produit fini doit être d’au moins 50 %
 
 masse.
@@ -914,22 +955,7 @@ Définition
 
 L’hydromel est une boisson obtenue par la fermentation alcoolique d’un mélange de
 miel et d’eau.
-
-6
-7
-8
-
-12
-
-Fruit ou baie.
-Teneur minimale en jus de baies ou en jus de fruits.
-Fruit ou baie.
-
-Boissons alcoolisées
-
 Art. 39
-
-817.022.110
 
 Exigences
 
@@ -955,7 +981,13 @@ potable.
 3 Les produits du houblon sont la poudre de houblon, la poudre de houblon enrichie,
 
 l’extrait de houblon, la poudre d’extrait de houblon et l’extrait de houblon isomérisé.
+
+13
+
+817.022.110
 Art. 41
+
+Denrées alimentaires et divers objets usuels
 
 Exigences
 
@@ -995,13 +1027,6 @@ Dénomination spécifique
 2 Selon la teneur en moût d’origine, on peut aussi utiliser les dénominations suivan-
 
 tes:
-
-13
-
-817.022.110
-
-Denrées alimentaires et divers objets usuels
-
 a.
 
 «bière normale»
@@ -1035,7 +1060,14 @@ Indications complémentaires
 
 Les bières troubles fabriquées selon un procédé spécial doivent porter une mention
 correspondante sur l’étiquette.
+
+14
+
+Boissons alcooliques
+
 Art. 44
+
+817.022.110
 
 Débit
 
@@ -1061,13 +1093,11 @@ Art. 45
 
 Boissons spiritueuses
 
-1 Les boissons spiritueuses sont des boissons alcoolisées destinées à la consomma-
+1 Les boissons spiritueuses sont des boissons alcooliques destinées à la consomma-
 
 tion humaine et se caractérisent par des propriétés organoleptiques particulières.
 2 Elles doivent présenter un titre alcoométrique minimal de 15 % volume.
 3 Elles sont obtenues:
-
-14
 
 a.
 
@@ -1080,10 +1110,6 @@ par macération de substances végétales dans de l’alcool éthylique d’orig
 agricole, dans du distillat d’origine agricole ou dans de l’eau-de-vie au sens
 des art. 57 à 81, suivie ou non d’une distillation;
 
-Boissons alcoolisées
-
-817.022.110
-
 c.
 
 par adjonction, à de l’alcool éthylique d’origine agricole, d’arômes naturels
@@ -1094,7 +1120,7 @@ d.
 par mélange d’une boisson spiritueuse au sens des let. a et b:
 1. avec d’autres boissons spiritueuses,
 2. avec de l’alcool éthylique d’origine agricole, du distillat d’origine agricole ou avec de l’eau-de-vie au sens des art. 57 à 81,
-3. avec des boissons alcoolisées ou avec des boissons sans alcool.
+3. avec des boissons alcooliques ou avec des boissons sans alcool.
 
 Art. 46
 
@@ -1106,7 +1132,12 @@ distillation, après fermentation alcoolique, de produits agricoles.
 2 Il doit présenter les caractéristiques énumérées à l’annexe 5.
 3 L’alcool éthylique d’origine agricole n’est pas destiné à la consommation directe.
 
+15
+
+817.022.110
 Art. 47
+
+Denrées alimentaires et divers objets usuels
 
 Distillat d’origine agricole
 
@@ -1115,16 +1146,17 @@ fermentation alcoolique de produits agricoles et qui ne présente pas les caract
 arôme et un goût provenant des matières premières utilisées.
 Art. 48
 
-Catégorie de spiritueux
+Catégorie de boisson spiritueuse
 
-Par catégorie de spiritueux, on entend l’ensemble des boissons spiritueuses qui
-répondent à la même définition.
+Par catégorie de boisson spiritueuse, on entend l’ensemble des boissons spiritueuses
+qui répondent à la même définition.
 Art. 49
 
 Titre alcoométrique volumique
 
-Le titre alcoométrique volumique (teneur en alcool) d’un spiritueux est le rapport
-entre son volume d’alcool à l’état pur et le volume total, à la température de 20 °C.
+Le titre alcoométrique volumique (teneur en alcool) d’une boisson spiritueuse est le
+rapport entre son volume d’alcool à l’état pur et le volume total, à la température de
+20 °C.
 Art. 50
 
 Teneur en substances volatiles
@@ -1142,11 +1174,6 @@ par un ou plusieurs des facteurs suivants:
 a.
 
 méthodes d’élaboration;
-15
-
-817.022.110
-
-Denrées alimentaires et divers objets usuels
 
 b.
 
@@ -1168,6 +1195,9 @@ Art. 52
 Coupage
 
 Le coupage est l’opération qui consiste à ajouter à une boisson spiritueuse:
+
+16
+
 a.
 
 de l’alcool éthylique d’origine agricole;
@@ -1178,9 +1208,13 @@ du distillat d’origine agricole, ou
 
 c.
 
-un, voire plusieurs spiritueux.
+une, voire plusieurs boissons spiritueuses.
+
+Boissons alcooliques
 
 Art. 53
+
+817.022.110
 
 Maturation ou vieillissement
 
@@ -1199,14 +1233,14 @@ tueuse afin de réduire son titre alcoométrique volumique.
 
 Art. 55
 
-Titre alcoométrique volumique des spiritueux
+Titre alcoométrique volumique des boissons spiritueuses
 
-1 Les spiritueux destinés à être remis au consommateur doivent présenter le titre
+1 Les boissons spiritueuses destinées à être remises au consommateur doivent pré-
 
-alcoométrique volumique minimal (teneur en alcool minimale), exprimé en pourcent volume, défini à l’annexe 6.
-2 Les spiritueux dont le titre alcoométrique est plus élevé peuvent subir une réduc-
+senter le titre alcoométrique volumique minimal (teneur en alcool minimale), exprimé en pour-cent volume, défini à l’annexe 6.
+2 Les boissons spiritueuses dont le titre alcoométrique est plus élevé peuvent subir
 
-tion au sens de l’art. 54.
+une réduction au sens de l’art. 54.
 Art. 56
 
 Edulcoration, adjonction de bonificateurs
@@ -1215,9 +1249,6 @@ Edulcoration, adjonction de bonificateurs
 
 des boissons spiritueuses au moyen d’un ou plusieurs produits
 suivants est admise:
-
-16
-
 a.
 
 sucre: solide, liquide ou caramélisé;
@@ -1234,8 +1265,6 @@ d.
 
 dextrose;
 
-Boissons alcoolisées
-
 e.
 
 fructose;
@@ -1243,8 +1272,6 @@ fructose;
 f.
 
 moût de raisin frais ou concentré;
-
-817.022.110
 
 g.
 
@@ -1269,14 +1296,21 @@ spiritueuses; sont exceptées les eaux-de-vie de fruit.
 3 Par bonificateurs, on entend le mélange de produits édulcorants, d’extraits végé-
 
 taux, de substances colorantes, d’arômes naturels ou d’arômes identiques aux naturels.
-4 L’extrait total, après édulcoration ou adjonction de bonificateurs, ne doit pas dé-
 
-passer 10 g par litre. Pour les eaux-de-vie de fruit, il ne doit pas dépasser 3 g par
-litre.
+17
+
+817.022.110
+
+Denrées alimentaires et divers objets usuels
+
+4 L’extrait
+
+total, après édulcoration ou adjonction de bonificateurs, ne doit pas
+dépasser 10 g par litre.26
 
 Section 2
 Dispositions particulières s’appliquant aux diverses catégories
-de spiritueux
+de boissons spiritueuses
 Art. 57
 
 Eau-de-vie de vin
@@ -1293,9 +1327,9 @@ Art. 58
 
 Brandy
 
-1 Le brandy est une boisson spiritueuse obtenue à partir d’eaux-de-vie de vin, as-
+1 Le brandy est une boisson spiritueuse obtenue exclusivement à partir d’eaux-de-vie
 
-semblées ou non avec un distillat de vin.
+de vin, assemblées ou non avec un distillat de vin.27
 2 Le distillat de vin doit être distillé à moins de 94,8 % volume et sa teneur en alcool
 
 ne doit pas excéder 50 % de la teneur en alcool du produit fini.
@@ -1306,13 +1340,7 @@ matières premières mises en œuvre.
 4 Le brandy doit être vieilli en récipients de chêne pendant au moins un an, ou pen-
 
 dant six mois au minimum si la capacité des fûts de chêne est inférieure à 1000 l.
-
-17
-
-817.022.110
 Art. 59
-
-Denrées alimentaires et divers objets usuels
 
 Eau-de-vie de bière
 
@@ -1321,15 +1349,30 @@ Eau-de-vie de bière
 d’un distillat de bière fraîche, contenant moins de 86 % volume d’alcool.
 2 Le distillat doit avoir conservé les propriétés organoleptiques de la bière.
 
+26
+27
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+Boissons alcooliques
+
 Art. 60
+
+817.022.110
 
 Eau-de-vie de marc de raisin, marc, grappa
 
-1 L’eau-de-vie de marc de raisin (marc) est une boisson spiritueuse obtenue à partir
+1 L’eau-de-vie de marc de raisin (marc) est une boisson spiritueuse obtenue exclusi-
 
-de marcs de raisin fermentés, par entraînement à la vapeur ou par distillation, avec
-adjonction éventuelle d’eau ou de lie. Le distillat doit être distillé à moins de 86 %
-volume d’alcool. La redistillation au même titre alcoométrique est admise.
+vement à partir de marcs de raisin fermentés, par entraînement à la vapeur ou par
+distillation, avec adjonction éventuelle d’eau ou de lie. Le distillat doit être distillé à
+moins de 86 % volume d’alcool. La redistillation au même titre alcoométrique est
+admise.28
 2 L’eau-de-vie de marc de raisin doit avoir une teneur en substances volatiles d’au
 
 moins 1,4 g par litre d’alcool pur.
@@ -1351,10 +1394,10 @@ Art. 62
 
 Boisson spiritueuse de céréales, eau-de-vie de céréales
 
-1 La boisson spiritueuse de céréales est une boisson spiritueuse obtenue par distilla-
+1 La boisson spiritueuse de céréales est une boisson spiritueuse obtenue exclusive-
 
-tion d’un moût fermenté de céréales, présentant des propriétés organoleptiques
-provenant des matières premières utilisées.
+ment par distillation d’un moût fermenté de céréales, présentant des propriétés
+organoleptiques provenant des matières premières utilisées.29
 2 L’eau-de-vie de céréales est une boisson spiritueuse de céréales obtenue par distil-
 
 lation à moins de 95 % volume d’un moût fermenté de céréales, présentant des
@@ -1363,22 +1406,33 @@ Art. 63
 
 Whisky (whiskey)
 
-1 Le whisky (whiskey) est une boisson spiritueuse obtenue par distillation d’un moût
+1 Le whisky (whiskey) est une boisson spiritueuse obtenue exclusivement par distil-
 
-de céréales, saccharifié par la diastase du malt qu’il contient, avec ou sans autres
-enzymes naturelles, fermenté sous l’action de la levure, et distillé à moins de 94,8 %
-volume, de telle sorte que le produit de la distillation ait un arôme et un goût provenant des matières premières distillées.
+lation d’un moût de céréales, saccharifié par la diastase du malt qu’il contient, avec
+ou sans autres enzymes naturelles, fermenté sous l’action de la levure, et distillé à
+moins de 94,8 % volume, de telle sorte que le produit de la distillation ait un arôme
+et un goût provenant des matières premières distillées.30
 2 Le whisky (whiskey) doit être vieilli pendant au moins trois ans dans des fûts en
 
 bois d’une capacité inférieure ou égale à 700 l.
 
-18
+28
+29
+30
 
-Boissons alcoolisées
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
 
-Art. 64
+19
 
 817.022.110
+Art. 64
+
+Denrées alimentaires et divers objets usuels
 
 Eau-de-vie de fruit
 
@@ -1410,8 +1464,8 @@ pur.
 3 L’aromatisation peut être complétée par des arômes naturels ou identiques aux
 
 arômes naturels, autres que ceux provenant du fruit mis en oeuvre. Toutefois, le goût
-caractéristique et la couleur du spiritueux doivent provenir exclusivement du fruit
-mis en oeuvre.
+caractéristique et la couleur de la boisson spiritueuse doivent provenir exclusivement
+du fruit mis en oeuvre.
 Art. 66
 
 Eau-de-vie de cidre, eau-de-vie de poiré
@@ -1433,26 +1487,33 @@ Art. 67
 
 Eau-de-vie de marc de fruit
 
-1 L’eau-de-vie de marc de fruit est une boisson spiritueuse obtenue par fermentation
+1 L’eau-de-vie de marc de fruit est une boisson spiritueuse obtenue exclusivement
 
-et distillation de marc de fruit, à l’exclusion du marc de raisins, et distillée à moins
-de 86 % volume. La redistillation à ce même titre alcoométrique est admise.
+par fermentation et distillation de marc de fruit, à l’exclusion du marc de raisins, et
+distillée à moins de 86 % volume. La redistillation à ce même titre alcoométrique est
+admise.31
 2 Elle doit avoir une teneur en substances volatiles d’au moins 2,0 g par litre d’alcool
 
 pur.
+
+31
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+Boissons alcooliques
+
 Art. 68
+
+817.022.110
 
 Eau-de-vie de lies de fruits
 
 L’eau-de-vie de lies de fruits est une boisson spiritueuse obtenue par la distillation
 de lies de fruits ou d’un mélange de lies de fruits et de reliquats de fruits.
-
-19
-
-817.022.110
 Art. 69
-
-Denrées alimentaires et divers objets usuels
 
 Eau-de-vie de baies ou d’autres fruits
 
@@ -1513,17 +1574,17 @@ Boisson spiritueuse au genièvre, gin
 
 sation avec des baies de genièvre (Juniperus communis) d’alcool éthylique d’origine
 agricole, d’eau-de-vie de céréales ou de distillat de céréales.
+
+21
+
+817.022.110
+
+Denrées alimentaires et divers objets usuels
+
 2 D’autres arômes naturels ou identiques aux naturels, des préparations aromatisan-
 
 tes ou des plantes aromatiques peuvent être utilisés en complément. Les propriétés
 organoleptiques du genièvre doivent être perceptibles.
-
-20
-
-Boissons alcoolisées
-
-817.022.110
-
 3 Le gin est une boisson spiritueuse au genièvre obtenue par aromatisation d’un
 
 alcool éthylique d’origine agricole, ayant les propriétés organoleptiques appropriées,
@@ -1534,7 +1595,7 @@ aromatisantes. Le goût de genièvre doit être prédominant.
 nue exclusivement par redistillation d’un alcool éthylique d’origine agricole de
 qualité appropriée ayant les propriétés organoleptiques voulues en présence de baies
 de genièvre et d’autres produits végétaux naturels.
-5 Il doit satisfaire aux exigences minimales suivantes:
+5 Le gin distillé doit satisfaire aux exigences minimales suivantes:32
 
 a.
 
@@ -1586,6 +1647,17 @@ aromatisation d’alcool éthylique d’origine agricole avec du carvi (Carum ca
 D’autres arômes naturels ou identiques aux naturels ainsi que des préparations
 aromatisantes peuvent être utilisés en complément. Le goût de carvi doit rester
 prédominant.
+32
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+Boissons alcooliques
+
+817.022.110
+
 2 L’aquavit (akvavit) est un carvi dont l’aromatisation est effectuée avec un distillat
 
 d’herbes ou d’épices. En ce qui concerne la composition, les critères suivants
@@ -1594,11 +1666,6 @@ a.
 
 l’arôme de la boisson doit être dû en grande partie aux distillats de graines
 de carvi ou de grains d’aneth (Anethum graveolens L.).
-21
-
-817.022.110
-
-Denrées alimentaires et divers objets usuels
 
 b.
 
@@ -1616,11 +1683,7 @@ e.
 
 l’extrait sec ne peut dépasser 1,5 g par 100 ml.
 
-Art. 77
-
-Boisson spiritueuse d’agave
-
-La boisson spiritueuse d’agave est une boisson obtenue par distillation et rectification à partir d’au moins 51 % d’agave bleu (Agave tequilana Weber) fermenté.
+Art. 7733
 Art. 78
 
 Liqueur
@@ -1656,6 +1719,10 @@ déterminée (cognac aux œufs, liqueur de kirsch, liqueur d’eau-de-vie de poi
 4 La liqueur doit avoir une teneur en sucre minimale de 100 g par litre, exprimée en
 
 sucre inverti. Par dérogation à cette prescription, les valeurs suivantes sont valables:
+
+33
+34
+
 a.
 
 pour la «Vieille …»: 20 g par litre;
@@ -1674,34 +1741,33 @@ pour la liqueur à base d’œufs et la liqueur aux œufs: 150 g par litre;
 
 e.
 
-pour la «crème de …9»: 250 g par litre;
+pour la «crème de …34»: 250 g par litre;
 
 f.
 
 pour la crème de cassis: 400 g par litre.
 
-5 La liqueur à base d’œufs (advokat, advocaat, avocat) est une boisson spiritueuse
-
-obtenue à partir d’alcool éthylique d’origine agricole, dont les éléments sont du
-jaune d’œuf de qualité, du blanc d’œuf et du sucre ou du miel. La teneur minimale
-en jaune d’œuf doit être de 140 g par litre de produit fini.
-
-9
-
-22
-
+Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4967).
 Dénomination suivie du nom du fruit ou de la matière première, à l’exclusion des produits
 laitiers.
 
-Boissons alcoolisées
+23
 
 817.022.110
 
+Denrées alimentaires et divers objets usuels
+
+5 La liqueur à base d’œufs (advokat, advocaat, avocat) est une boisson spiritueuse
+
+obtenue à partir d’alcool éthylique d’origine agricole, qui contient notamment du
+jaune d’œuf de qualité, du blanc d’œuf et du sucre ou du miel. La teneur minimale
+en jaune d’œuf doit être de 140 g par litre de produit fini.35
 6 La liqueur aux œufs est une boisson spiritueuse obtenue à partir d’alcool éthylique
 
-d’origine agricole, dont les éléments sont du jaune d’œuf de qualité, du blanc d’œuf
-et du sucre ou du miel. La teneur minimale en jaune d’œuf doit être de 70 g par litre
-de produit fini.
+d’origine agricole, qui contient notamment du jaune d’œuf de qualité, du blanc
+d’œuf et du sucre ou du miel. La teneur minimale en jaune d’œuf doit être de 70 g
+par litre de produit fini.36
 Art. 79
 
 Apéritif, amer (bitter)
@@ -1751,6 +1817,21 @@ d’alcool éthylique d’origine agricole avec des extraits naturels d’anis �
 verum), d’anis vert (Pimpinella anisum), de fenouil (Foeniculum vulgare) ou de
 toute autre plante qui contient le même constituant aromatique principal, par l’un des
 procédés suivants:
+
+35
+36
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+Boissons alcooliques
+
+817.022.110
+
 a.
 
 macération ou distillation;
@@ -1771,13 +1852,6 @@ emploi combiné des procédés selon les let. a à c.
 2 D’autres extraits végétaux naturels ou graines aromatiques peuvent être utilisés. Le
 
 goût d’anis doit rester prédominant.
-
-23
-
-817.022.110
-
-Denrées alimentaires et divers objets usuels
-
 3 Le pastis est une boisson spiritueuse anisée qui contient, en plus, des extraits
 
 naturels issus du bois de réglisse (Glycyrrhiza glabra), impliquant la présence de
@@ -1796,7 +1870,7 @@ c.
 
 la teneur en sucre doit être inférieure à 100 g par litre.
 
-4 L’ouzo est une boisson spiritueuse anisée élaborée en Grèce.
+4 ...37
 5 L’anis est une boisson spiritueuse anisée dont l’arôme caractéristique provient
 
 exclusivement de l’anis étoilé (Illicium verum), de l’anis vert (Pimpinella anisum)
@@ -1816,16 +1890,29 @@ Dénomination spécifique
 
 1 Pour la dénomination spécifique, il y a lieu d’utiliser le nom de la catégorie de
 
-spiritueux correspondante.
-2 Les boissons spiritueuses qui ne répondent pas aux exigences d’une catégorie de
+boisson spiritueuse correspondante.
+2 Les boissons spiritueuses qui ne répondent pas aux exigences d’une des catégories
 
-spiritueux ne peuvent pas porter le nom de la catégorie correspondante. Elles doivent
-être dénommées «boisson spiritueuse», «spiritueux» ou «boisson alcoolisée».
-3 En cas de coupage, les boissons spiritueuses suivantes ne peuvent plus porter leur
-dénomination spécifique:
+spécifiques ne peuvent pas porter le nom de la catégorie correspondante. Elles
+doivent être dénommées «boisson spiritueuse», «spiritueux» ou «boisson alcoolique».38
 
-24
+37
+38
 
+Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+25
+
+817.022.110
+
+Denrées alimentaires et divers objets usuels
+
+3 En cas de mélange, les boissons spiritueuses suivantes ne peuvent plus porter leur
+
+dénomination spécifique:39
 a.
 
 eau-de-vie de vin;
@@ -1870,19 +1957,15 @@ k.
 
 eau-de-vie de pomme de terre;
 
-Boissons alcoolisées
-
 l.
-
-817.022.110
 
 eau-de-vie d’herbes;
 
 m. absinthe.
 4 L’eau-de-vie de fruit porte la dénomination «eau-de-vie de» suivie du nom du fruit
 
-utilisé (p.ex. «eau-de-vie de mirabelles«, «eau-de-vie de prunes»). Elle peut être
-également dénommée «eau de …», ce terme étant suivi du nom du fruit utilisé.
+utilisé (par ex. «eau-de-vie de mirabelles», «eau-de-vie de prunes»). Elle peut être
+également dénommée «wasser», ce terme étant associé du nom du fruit utilisé.40
 5 Lorsque deux ou plusieurs espèces de fruits sont distillées ensemble, le produit est
 
 dénommé «eau-de-vie de fruits». Cette dénomination spécifique peut être complétée
@@ -1892,6 +1975,12 @@ par le nom de chacune des espèces dans l’ordre décroissant des quantités mi
 
 les eaux-de-vie suivantes, la dénomination «eau-de-vie de …» peut être
 remplacée par le nom du fruit:
+
+39
+40
+
+26
+
 a.
 
 Mirabelle;
@@ -1924,6 +2013,15 @@ h.
 
 Coing.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+Boissons alcooliques
+
+817.022.110
+
 7 La dénomination spécifique des eaux-de-vie de marc de fruit est «eau-de-vie de
 
 marc de …» suivie du nom du fruit utilisé (p.ex. «eau-de-vie de marc de pomme»).
@@ -1948,36 +2046,42 @@ Indications complémentaires
 
 déterminant. Le terme «vieux» est interdit pour un produit dont le composant alcoolique le plus jeune remonte à moins d’un an, de même que les indications d’âge qui
 se contredisent ou prêtent à confusion.
-
-25
-
-817.022.110
-
-Denrées alimentaires et divers objets usuels
-
 2 Si des indications géographiques sont mentionnées, la phase de production au
 
 cours de laquelle la boisson spiritueuse a acquis son caractère définitif doit s’être
 déroulée dans la région indiquée. Les dispositions de l’ordonnance du 28 mai 1997
-sur les AOP et les IGP10 sont réservées. L’indication du pays de production est régie
-par l’art. 14 OEDAl11.
+sur les AOP et les IGP41 sont réservées. L’indication du pays de production est régie
+par l’art. 14 OEDAl42.
 3 Lorsque l’étiquetage indique la matière première utilisée pour la fabrication de
 
 l’alcool éthylique ou du distillat d’origine agricole, l’alcool ou le distillat doit être
 obtenu exclusivement à partir de cette matière première.
 4 La liste des ingrédients n’est pas obligatoire sur l’étiquette des boissons spiritueu-
 
-ses visées aux art. 57 à 77.
+ses visées aux art. 57 à 64 et 66 à 76. 43
 5 Sur l’étiquette des boissons spiritueuses visées à l’art. 82, al. 3, les mentions se
 
 référant à des catégories de boissons spiritueuses ne sont admises qu’en dehors de la
-dénomination spécifique. Le cas échéant, elles doivent être précédées de la dénomination «spiritueux issu d’un mélange» et présentées dans une liste énumérant les
-composants alcooliques et leur part relative en pour-cent volume par rapport à la
-teneur totale en alcool du mélange, dans l’ordre décroissant des quantités mises en
-œuvre.
+dénomination spécifique. Le cas échéant, elles doivent être précédées de la dénomination «boisson spiritueuse issue d’un mélange» et présentées dans une liste énumérant les composants alcooliques et leur part relative en pour-cent volume par rapport
+à la teneur totale en alcool du mélange, dans l’ordre décroissant des quantités mises
+en œuvre.
 6 L’édulcoration ou l’adjonction de bonificateurs doit figurer sur l’étiquette.
 
+41
+42
+43
+
+RS 910.12
+RS 817.022.21
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+27
+
+817.022.110
 Art. 84
+
+Denrées alimentaires et divers objets usuels
 
 Etiquetage dans les restaurants
 
@@ -2004,57 +2108,55 @@ Art. 85
 étrangères qui portent une appellation d’origine protégée ou toute autre indication
 protégée conformément à une législation étrangère ne peuvent être mises sur le
 marché que comme produits d’origine provenant de la région indiquée.
-
-10
-11
-
-26
-
-RS 910.12
-RS 817.022.21
-
-Boissons alcoolisées
-
-817.022.110
-
 2 Pour
 
 l’étiquetage des boissons spiritueuses étrangères, les dispositions de
-l’OEDAl12 sont réservées.
+l’OEDAl44 sont réservées.
 
 Chapitre 6
 
-Autres boissons alcoolisées
+Autres boissons alcooliques
 
 Art. 86
 
 Définition
 
-Par autres boissons alcoolisées, on entend toutes les boissons alcoolisées qui ne sont
-pas réglées aux art. 6 à 85.
+Par autres boissons alcooliques, on entend toutes les boissons alcooliques qui ne
+sont pas réglées aux art. 6 à 85.
 Art. 87
 
 Exigences applicables
-aux boissons alcoolisées contenant de la caféine et de la quinine
+aux boissons alcooliques contenant de la caféine et de la quinine
 
-1 Les
+1 Les boissons alcooliques contenant de la caféine ne peuvent contenir plus de
 
-boissons alcoolisées contenant de la caféine ne peuvent contenir plus de
 150 mg de caféine par litre.
+2 Les boissons alcooliques contenant de la quinine ne peuvent contenir plus de
 
-2 Les boissons alcoolisées contenant de la quinine ne peuvent contenir plus de 80 mg
-
-de quinine, calculée en chlorhydrate de quinine, par litre.
+80 mg de quinine, calculée en chlorhydrate de quinine, par litre.
 Art. 88
 
 Dénomination spécifique
 
-La dénomination spécifique est régie par l’art. 3 OEDAl13.
+La dénomination spécifique est régie par l’art. 3 OEDAl45.
+
+44
+45
+
+28
+
+RS 817.022.21
+RS 817.022.21
+
+Boissons alcooliques
+
 Art. 89
+
+817.022.110
 
 Indications complémentaires
 
-En sus des indications visées à l’art. 2 OEDAl14, les indications suivantes doivent
+En sus des indications visées à l’art. 2 OEDAl46, les indications suivantes doivent
 figurer dans le même champ visuel que la dénomination spécifique:
 a.
 
@@ -2074,23 +2176,10 @@ Chapitre 7
 
 Modification des annexes
 
-Art. 90
-L’OFSP adapte régulièrement les annexes de la présente ordonnance selon l’évolution des connaissances scientifiques et techniques des législations des principaux
+Art. 9047
+L’OFSP adapte régulièrement les annexes de la présente ordonnance à l’évolution
+des connaissances scientifiques et techniques, et aux législations des principaux
 partenaires commerciaux de la Suisse.
-
-12
-13
-14
-
-RS 817.022.21
-RS 817.022.21
-RS 817.022.21
-
-27
-
-817.022.110
-
-Denrées alimentaires et divers objets usuels
 
 Chapitre 8
 
@@ -2101,19 +2190,41 @@ Art. 91
 Abrogation du droit en vigueur
 
 L’ordonnance du DFI du 27 mars 2002 sur les pratiques et traitements oenologiques
-autorisés15 est abrogée.
+autorisés48 est abrogée.
 Art. 92
 
 Dispositions transitoires
 
-1 Les spiritueux et les vins aromatisés, les boissons aromatisées à base de vin et les
+1 Les boissons spiritueuses et les vins aromatisés, les boissons aromatisées à base de
 
-cocktails aromatisés à base de vin qui sont protégés en vertu de l’annexe 8 de
-l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles16 et qui ont été fabriqués, étiquetés
+vin et les cocktails aromatisés à base de vin qui sont protégés en vertu de l’annexe 8
+de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles49 et qui ont été fabriqués, étiquetés
 et emballés jusqu’au 30 juin 2002 peuvent être remis par les détaillants au sens de
-l’art. 39, al. 4, de la loi du 21 juin 1932 sur l’alcool17 jusqu’à épuisement des stocks,
+l’art. 39, al. 4, de la loi du 21 juin 1932 sur l’alcool50 jusqu’à épuisement des stocks,
 pour autant qu’ils soient conformes à l’ancien droit et à l’ordonnance du 1er mars
-1995 sur les denrées alimentaires dans sa forme révisée du 14 juin 199918.
+1995 sur les denrées alimentaires dans sa forme révisée du 14 juin 199951.
+
+46
+47
+48
+49
+50
+51
+
+RS 817.022.21
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+[RO 2002 665, 2004 1107]
+RS 0.916.026.81
+RS 680
+[RO 1999 1848]
+
+29
+
+817.022.110
+
+Denrées alimentaires et divers objets usuels
+
 2 Les vins rouges et les vins rosés suisses des catégories 1 et 2 peuvent être coupés
 
 conformément à l’ancien droit et à l’ordonnance du 1er mars 1995 sur les denrées
@@ -2135,25 +2246,26 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-15
-16
-17
-18
+Disposition finale de la modification du 15 novembre 200652
+Les boissons alcooliques touchées par les modifications des chiffres I et II peuvent
+être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 décembre
+2007. Elles peuvent être remises aux consommateurs jusqu’à épuisement des stocks.
 
-28
+52
 
-[RO 2002 665, 2004 1107]
-RS 0.916.026.81
-RS 680
-[RO 1999 1848]
+30
 
-Boissons alcoolisées
+RO 2006 4967
+
+Boissons alcooliques
 
 817.022.110
-Annexe 1
+Annexe 153
 (art. 5, al. 1)
 
-Liste des pratiques et traitements œnologiques admis
+Pratiques et traitements oenologiques admis, et leurs limites
+et conditions
+I. Liste des traitements et pratiques oenologiques admis
 1.
 
 L’aération ou le barbotage à l’aide d’argon, d’azote ou d’oxygène;
@@ -2207,27 +2319,36 @@ l’emploi d’anhydride carbonique, d’argon ou d’azote, soit seuls, soit co
 12. la clarification au moyen d’une ou de plusieurs des substances à usage œnologique suivantes:
 a. gélatine alimentaire,
 b. colle de poisson,
-c. caséine et caséinate de potassium,
-d. ovoprotéines, protéines lactiques, protéines végétales,
-e. bentonite,
-f. dioxyde de silicium sous forme de gel ou de solution colloïdale,
-29
+53
+
+Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+31
 
 817.022.110
+c.
+d.
+e.
+f.
 g.
 h.
 i.
 
 Denrées alimentaires et divers objets usuels
 
+caséine et caséinate de potassium,
+ovoprotéines, protéines lactiques, protéines végétales,
+bentonite,
+dioxyde de silicium sous forme de gel ou de solution colloïdale,
 kaolin,
 enzymes pectolytiques,
 préparation enzymatique de bétaglucanase jusqu’à concurrence de
 3 g/hl;
 
-13. pour le vin: l’addition de tanin;
-14. le traitement du moût et du vin blanc au charbon actif à usage œnologique,
-jusqu’à concurrence de 100 g de produit sec par hectolitre;
+13. l’addition de tanin;
+14. le traitement au charbon actif à usage œnologique, jusqu’à concurrence de
+100 g de produit sec par hectolitre;
 15. le traitement:
 a. des vins blancs et des vins rosés au ferrocyanure de potassium,
 b. des vins rouges au ferrocyanure de potassium ou au phytate de calcium,
@@ -2245,16 +2366,45 @@ dont le taux d’urée est supérieur à 1 mg/l;
 21. l’élimination de l’anhydride sulfureux par des procédés physiques;
 22. pour le moût: l’utilisation de résines échangeuses d’ions;
 23. pour le moût: l’enrichissement par concentration partielle, y compris par
-osmose inverse ou par évaporation sous vide; l’utilisation de cette méthode
-exclut l’enrichissement selon ch. 24 et le sucrage selon l’art. 12;
-24. l’enrichissement par cryoextraction; l’utilisation de cette méthode exclut
-l’enrichissement selon ch. 23, ainsi que le sucrage selon l’art. 12.
+osmose inverse ou par évaporation sous vide;
+24. pour le moût: l’enrichissement par cryoextraction;
+25. pour le moût: l’enrichissement par adjonction de sucre à sec, de moût de raisin concentré et de moût de raisin concentré rectifié;
+26. pour la stabilisation tartrique du vin: le traitement par électrodialyse;
+27. l’utilisation de morceaux de bois de chêne.
 
-30
+32
 
-Boissons alcoolisées
+Boissons alcooliques
 
 817.022.110
+
+II. Limites et conditions de certaines pratiques oenologiques
+1. Opérations d’enrichissement
+1 L’adjonction de moût de raisin concentré ou de moût de raisin concentré rectifié ne
+
+doit pas contribuer à augmenter le volume initial de plus de 8 %.
+2 La teneur en alcool des vins suisses des catégories 2 et 3 ne doit pas, sous l’effet de
+
+l’enrichissement, dépasser 12 % volume pour les vins blancs et 12,5 % volume pour
+les vins rosés et rouges.
+3 L’enrichissement n’est pas considéré comme coupage.
+4 Chacune des opérations d’enrichissement exclut le recours aux autres.
+
+2. Utilisation de morceaux de bois de chêne
+1 Les morceaux de bois ne doivent pas avoir subi de procédés physiques, chimiques
+
+ou enzymatiques autres que le chauffage. L’adjonction visant à influencer l’arôme
+naturel ou l’extraction des composés phénoliques est interdite.
+2 95 % en poids des morceaux de bois doivent pouvoir être retenus sur un tamis de
+
+2 millimètres (9 mesh).
+
+33
+
+817.022.110
+
+Denrées alimentaires et divers objets usuels
+
 Annexe 2
 (art. 17, al. 6)
 
@@ -2262,6 +2412,9 @@ Dénominations complémentaires pour les boissons aromatisées
 à base de vin
 La dénomination spécifique «boisson aromatisée à base de vin» peut être complétée
 par les dénominations suivantes:
+
+34
+
 a.
 
 Sangria: pour une boisson obtenue à partir de vin, ayant une teneur en alcool
@@ -2308,14 +2461,11 @@ Maiwein: pour une boisson aromatisée à base de vin, additionnée de plantes
 d’asperula odorata ou d’extraits de celle-ci de manière à ce que le goût
 d’asperula odorata soit prédominant.
 
-31
+Boissons alcooliques
 
-817.022.110
 h.
 
-32
-
-Denrées alimentaires et divers objets usuels
+817.022.110
 
 Maitrank: pour une boisson aromatisée obtenue à partir de vin blanc sec
 dans lequel ont été macérées des plantes d’asperula odorata ou des extraits
@@ -2323,9 +2473,12 @@ de celle-ci, additionnée d’oranges ou d’autres fruits et de 5 % de sucre au
 maximum. Les fruits peuvent aussi être ajoutés sous forme de jus, de
 concentrés ou d’extraits.
 
-Boissons alcoolisées
+35
 
 817.022.110
+
+Denrées alimentaires et divers objets usuels
+
 Annexe 3
 (art. 18, al. 6)
 
@@ -2333,6 +2486,9 @@ Dénominations complémentaires pour les cocktails aromatisés
 à base de vin
 La dénomination spécifique «cocktail aromatisé à base de vin» peut être complétée
 par les dénominations suivantes:
+
+36
+
 a.
 
 cocktail à base de vin: pour un cocktail aromatisé à base de vin, ne contenant
@@ -2345,20 +2501,14 @@ pétillant de raisin aromatisé: pour un cocktail aromatisé obtenu exclusivemen
 volume et dont le gaz carbonique provient exclusivement de la fermentation
 des produits mis en œuvre.
 
-33
+Boissons alcooliques
 
 817.022.110
-
-Denrées alimentaires et divers objets usuels
-
 Annexe 4
 (art. 19, al. 5)
 
 Dénominations substitutives pour les vins aromatisés
 La dénomination spécifique «vin aromatisé» peut être remplacée par les dénominations suivantes:
-
-34
-
 a.
 
 apéritif à base de vin;
@@ -2385,9 +2535,11 @@ d.
 vin aromatisé à l’œuf: pour un vin aromatisé, additionné au minimum de
 10 g de jaune d’œuf et au minimum de 200 g de sucre, exprimé en sucre inverti, par litre de produit fini.
 
+37
+
 817.022.110
 
-Boissons alcoolisées
+Denrées alimentaires et divers objets usuels
 
 Annexe 5
 (art. 46, al. 2)
@@ -2421,6 +2573,8 @@ extrait sec
 bases azotées volatiles, exprimées en azote
 furfural
 
+38
+
 0,015
 0,013
 0,005
@@ -2430,18 +2584,17 @@ furfural
 0,001
 non détectable
 
-35
-
 817.022.110
 
-Denrées alimentaires et divers objets usuels
+Boissons alcooliques
 
-Annexe 6
+Annexe 654
 (art. 55, al. 1)
 
-Titre alcoométrique volumique (teneur en alcool) des spiritueux
+Titre alcoométrique volumique (teneur en alcool) des boissons
+spiritueuses
 
-36
+54
 
 a.
 
@@ -2458,11 +2611,10 @@ eau-de-vie de lies, eau-de-vie de bière
 c.
 
 eau-de-vie de vin, eau-de-vie de marc, marc, grappa, eau-de-vie
-de fruit, eau-de-vie de cidre, eau-de-vie de poiré, eau-de-vie de
-marc de fruit, eau-de-vie de lies de fruit, eau-de-vie de baies ou
-autres fruits, boisson spiritueuse au genièvre, gin, gin distillé,
-eau-de-vie de gentiane, rhum, eau-de-vie d’herbes, vodka,
-aquavit, ouzo
+de fruit, eau-de-vie de cidre, eau-de-vie de poiré, eau-de-vie
+de marc de fruit, eau-de-vie de lies de fruit, eau-de-vie de baies
+ou autres fruits, gin, gin distillé, eau-de-vie de gentiane, rhum,
+eau-de-vie d’herbes, vodka, aquavit
 
 37,5 %
 
@@ -2474,8 +2626,7 @@ weinbrand, brandy
 
 e.
 
-boisson spiritueuse de céréales, eau-de-vie de céréales, boisson
-spiritueuse à base d’agave, anis
+boisson spiritueuse de céréales, eau-de-vie de céréales, anis
 
 35,0 %
 
@@ -2493,9 +2644,8 @@ boisson spiritueuse de fruit
 
 h.
 
-liqueurs, spiritueux anisés, amers, et tous les spiritueux sans
-dénomination de catégorie (à l’exclusion des spiritueux spécifiés
-aux autres lettres)
+liqueurs, boissons spiritueuses anisées, amers, et toutes les boissons spiritueuses sans dénomination de catégorie (à l’exclusion
+des boissons spiritueuses spécifiées aux autres lettres)
 
 15,0 %
 
@@ -2504,3 +2654,14 @@ i.
 liqueur aux œufs
 
 14,0 %
+
+Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4967).
+
+39
+
+817.022.110
+
+40
+
+Denrées alimentaires et divers objets usuels
