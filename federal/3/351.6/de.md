@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/237"
 title: "Bundesgesetz vom 22. Juni 2001 über die Zusammenarbeit mit dem Internationalen Strafgerichtshof (ZISG)"
 short: "ZISG"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20040401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit dem Internationalen Strafgerichtshof
 351.6
 
 (ZISG)
-vom 22. Juni 2001 (Stand am 22. Juli 2003)
+vom 22. Juni 2001 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 123 Absatz 1 der Bundesverfassung1,
@@ -114,7 +114,10 @@ g.
 
 Sie entscheidet über Ersuchen des Gerichtshofs um Übernahme der Strafvollstreckung.
 
-h. Sie vollstreckt Geldstrafen.
+h.
+
+Sie vollstreckt Geldstrafen.
+
 Art. 4
 
 Konsultationen
@@ -166,9 +169,10 @@ Art. 6
 
 Immunitätsfragen
 
-1 Der Bundesrat entscheidet auf Antrag des Eidgenössischen Justiz- und Polizeide-
+1 Der Bundesrat entscheidet auf Antrag des Eidgenössischen Justiz- und Polizei-
 
-partements (Departement) über Immunitätsfragen im Sinne von Artikel 98 in Verbindung mit Artikel 27 des Statuts7, die sich bei der Erledigung eines Ersuchens
+departements (Departement) über Immunitätsfragen im Sinne von Artikel 98 in
+Verbindung mit Artikel 27 des Statuts7, die sich bei der Erledigung eines Ersuchens
 ergeben.
 2 Das Departement kann in Fällen nach Absatz 1 die Festnahme oder andere vor-
 
@@ -564,7 +568,9 @@ erklärt ihr die Voraussetzungen der Überstellung und der vereinfachten Überst
 mitwirken.
 4 Gegen den Überstellungshaftbefehl kann innert zehn Tagen ab der schriftlichen
 
-Eröffnung beim Bundesstrafgericht Beschwerde geführt werden.15 Die Artikel 214 ff. des Bundesgesetzes vom 15. Juni 193416 über die Bundesstrafrechtspflege gelten sinngemäss.
+Eröffnung beim Bundesstrafgericht Beschwerde geführt werden.15 Die Beschwerde
+hat keine aufschiebende Wirkung, ausser wenn die Beschwerdekammer oder ihr
+Präsident beziehungsweise ihre Präsidentin sie anordnet.16
 Art. 20
 
 Überstellungshaft
@@ -572,7 +578,6 @@ Art. 20
 1 Die Überstellungshaft bleibt grundsätzlich während des ganzen Verfahrens auf-
 
 rechterhalten.
-
 15
 16
 
@@ -580,7 +585,8 @@ rechterhalten.
 
 Fassung gemäss Anhang Ziff. 14 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
 1. April 2004 (SR 173.71).
-SR 312.0
+Fassung des Satzes gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Zusammenarbeit mit dem Internationalen Strafgerichtshof
 
@@ -590,7 +596,9 @@ Zusammenarbeit mit dem Internationalen Strafgerichtshof
 
 wenn dies nach den Umständen angezeigt erscheint. Die verfolgte Person kann
 jederzeit ein Haftentlassungsgesuch einreichen. Vor ihrem Entscheid informiert die
-Zentralstelle den Gerichtshof und berücksichtigt dessen Empfehlungen vollumfänglich. Gegen den Entscheid der Zentralstelle kann innert zehn Tagen ab der schriftlichen Eröffnung beim Bundesstrafgericht Beschwerde geführt werden.17 Die Artikel 214 ff. des Bundesgesetzes vom 15. Juni 193418 über die Bundesstrafrechtspflege gelten sinngemäss.
+Zentralstelle den Gerichtshof und berücksichtigt dessen Empfehlungen vollumfänglich. Gegen den Entscheid der Zentralstelle kann innert zehn Tagen ab der schriftlichen Eröffnung beim Bundesstrafgericht Beschwerde geführt werden.17 Die
+Beschwerde hat keine aufschiebende Wirkung, ausser wenn die Beschwerdekammer
+oder ihr Präsident beziehungsweise ihre Präsidentin sie anordnet.18
 3 Befindet sich die verfolgte Person bereits in Untersuchungs- oder Strafhaft, so hat
 
 der Überstellungshaftbefehl, andere Anweisungen des Gerichtshofs vorbehalten, insbesondere folgende Wirkungen:
@@ -635,16 +643,15 @@ Rechtliches Gehör
 1 Das Überstellungsersuchen und die dazugehörigen Unterlagen werden der verfolg-
 
 ten Person und gegebenenfalls ihrem Rechtsbeistand vorgelegt.
-2 Die ausführende Behörde erklärt der verfolgten Person die Voraussetzungen der
 
-Überstellung sowie der vereinfachten Überstellung und weist sie auf ihr Recht hin:
 17
 18
 19
 
 Fassung des Satzes gemäss Anhang Ziff. 14 des Strafgerichtsgesetzes vom 4. Okt. 2002,
 in Kraft seit 1. April 2004 (SR 173.71).
-SR 312.0
+Fassung des Satzes gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 312.0
 
 9
@@ -653,6 +660,9 @@ SR 312.0
 
 Rechtshilfe
 
+2 Die ausführende Behörde erklärt der verfolgten Person die Voraussetzungen der
+
+Überstellung sowie der vereinfachten Überstellung und weist sie auf ihr Recht hin:
 a.
 
 die Zuständigkeit des Gerichtshofs anzufechten;
@@ -1260,11 +1270,11 @@ Erachtet die Zentralstelle das Ersuchen als ganz oder teilweise erledigt, so erl
 eine begründete Verfügung über die Gewährung und den Umfang der Zusammenarbeit.
 
 4. Abschnitt: Rechtsmittel
-Art. 49
+Art. 4927
 
-Verwaltungsgerichtsbeschwerde
+Beschwerde an das Bundesstrafgericht
 
-Die Schlussverfügung der Zentralstelle unterliegt der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+Die Schlussverfügung der Zentralstelle unterliegt der Beschwerde an die Beschwerdekammer des Bundesstrafgerichts.
 Art. 50
 
 Beschwerdelegitimation
@@ -1272,6 +1282,7 @@ Beschwerdelegitimation
 Zur Beschwerdeführung ist berechtigt, wer:
 
 26
+27
 
 18
 
@@ -1286,20 +1297,20 @@ persönlich und direkt von einer Massnahme betroffen ist;
 c.
 
 ein schutzwürdiges Interesse an der Änderung oder Aufhebung der Verfügung hat; und
-
 SR 311.0
+Fassung gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Zusammenarbeit mit dem Internationalen Strafgerichtshof
 
 d.
 
+Art. 51
+
 351.6
 
 seine Rechte vor dem Gerichtshof nicht geltend machen kann oder wem dies
 nicht zuzumuten ist.
-
-Art. 51
-
 Beschwerdegründe und -frist
 
 1 Mit Beschwerde kann die Verletzung von Bundesrecht, einschliesslich der Über-
@@ -1307,7 +1318,7 @@ Beschwerdegründe und -frist
 schreitung oder des Missbrauchs des Ermessens, gerügt werden.
 2 Macht die beschwerdeführende Person Gründe geltend, die nach den Bestimmun-
 
-gen des Statuts27 nur vom Gerichtshof beurteilt werden können, so leitet die Zentralstelle die Beschwerdeschrift an diesen weiter, sofern er noch nicht entschieden hat.
+gen des Statuts28 nur vom Gerichtshof beurteilt werden können, so leitet die Zentralstelle die Beschwerdeschrift an diesen weiter, sofern er noch nicht entschieden hat.
 3 Beschwerden gegen eine Schlussverfügung müssen innert zehn Tagen ab deren
 
 Zustellung eingereicht werden.
@@ -1319,13 +1330,12 @@ Art. 52
 Aufschiebende Wirkung
 
 1 Beschwerden haben aufschiebende Wirkung.
-2 In dringenden Fällen im Sinne von Artikel 99 Absatz 2 des Statuts28 kann die Zent-
+2 In dringenden Fällen im Sinne von Artikel 99 Absatz 2 des Statuts29 kann die Zen-
 
-ralstelle beim Bundesgericht die Aufhebung der aufschiebenden Wirkung beantragen.
-3 Hebt das Bundesgericht die aufschiebende Wirkung auf, so kann es diesen Ent-
+tralstelle beim Bundesstrafgericht und beim Bundesgericht den Entzug der aufschiebenden Wirkung beantragen.30
+3 Entzieht das Bundesstrafgericht oder das Bundesgericht der Beschwerde die auf-
 
-scheid mit der in Artikel 93 Absatz 8 Buchstabe b des Statuts genannten Bedingung
-verknüpfen.
+schiebende Wirkung, so kann dieser Entscheid mit der in Artikel 93 Absatz 8 Buchstabe b des Statuts genannten Bedingung verknüpft werden.31
 
 5. Kapitel: Vollstreckung der Sanktionen des Gerichtshofs
 1. Abschnitt: Strafentscheide
@@ -1336,6 +1346,12 @@ Voraussetzungen
 1 Die Schweiz kann die Vollstreckung eines rechtskräftigen und vollstreckbaren
 
 Strafentscheids des Gerichtshofs auf dessen Ersuchen übernehmen, wenn die verurteilte Person:
+
+28
+29
+30
+31
+
 a.
 
 Schweizer Bürgerin oder Schweizer Bürger ist; oder
@@ -1344,23 +1360,24 @@ b.
 
 in der Schweiz ihren gewöhnlichen Aufenthalt hat.
 
-2 Geldstrafen können auch vollstreckt werden, wenn die verurteilte Person ihren
-
-gewöhnlichen Aufenthalt im Ausland hat, in der Schweiz aber über Vermögenswerte
-verfügt.
-
-27
-28
-
 SR 0.312.1
 SR 0.312.1
+Fassung gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 19
 
 351.6
-Art. 54
 
 Rechtshilfe
+
+2 Geldstrafen können auch vollstreckt werden, wenn die verurteilte Person ihren
+
+gewöhnlichen Aufenthalt im Ausland hat, in der Schweiz aber über Vermögenswerte
+verfügt.
+Art. 54
 
 Entscheid über das Ersuchen des Gerichtshofs um Übernahme
 der Vollstreckung einer Freiheitsstrafe
@@ -1402,12 +1419,12 @@ Kosten
 
 1 Die Transportkosten sowie die Kosten nach Artikel 100 Absatz 1 Buchstaben c–e
 
-des Statuts29 werden vom Gerichtshof getragen.
+des Statuts32 werden vom Gerichtshof getragen.
 2 Der Bund trägt die übrigen Kosten des Strafvollzugs. Für die Berechnung der Haft-
 
 kosten sind die Ansätze massgebend, die zwischen dem Gerichtshof und dem Gaststaat nach Artikel 103 Absatz 4 des Statuts für den Strafvollzug vereinbart wurden.
 
-29
+32
 
 20
 
@@ -1420,7 +1437,7 @@ Zusammenarbeit mit dem Internationalen Strafgerichtshof
 2. Abschnitt: Einziehungsanordnungen
 Art. 58
 Auf die Vollstreckung von Einziehungsanordnungen ist Artikel 41 sinngemäss
-anwendbar, wenn der Gerichtshof nach Artikel 75 oder 79 des Statuts30 über die
+anwendbar, wenn der Gerichtshof nach Artikel 75 oder 79 des Statuts33 über die
 Verwendung der Gegenstände oder Vermögenswerte bereits entschieden hat und
 von der Schweiz die Vollstreckung verlangt.
 
@@ -1430,13 +1447,13 @@ Art. 59
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Rechtshilfegesetz vom 20. März 198131
+1. Rechtshilfegesetz vom 20. März 198134
 Ingress
 …
 Art. 1 Abs. 1 Einleitungssatz
 ...
-2. Bundesbeschluss vom 21. Dezember 199532 über die Zusammenarbeit mit
-den Internationalen Gerichten zur Verfolgung von schwerwiegenden
+2. Bundesbeschluss vom 21. Dezember 199535 über die Zusammenarbeit mit den
+Internationalen Gerichten zur Verfolgung von schwerwiegenden
 Verletzungen des humanitären Völkerrechts
 Ingress
 …
@@ -1449,23 +1466,22 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 200233
-30
-31
-32
+Datum des Inkrafttretens: 1. Juli 200236
+
+33
+34
+35
+36
 
 SR 0.312.1
 SR 351.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 351.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+BRB vom 4. Febr. 2002 (AS 2002 1513)
 
 21
 
 351.6
 
-33
-
 22
-
-BRB vom 4. Febr. 2002 (AS 2002 1513)
 
 Rechtshilfe
