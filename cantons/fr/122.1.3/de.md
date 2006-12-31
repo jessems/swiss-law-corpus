@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.1.3"
 title: "Gesetz über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/20530/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4704"
 format: "pdf"
 ---
@@ -22,8 +22,9 @@ auf Antrag dieser Behörde,
 
 beschliesst:
 1. KAPITEL
-Begriff
+Allgemeine Bestimmungen
 Art. 1
+Begriffe
 Als Magistratspersonen des Staates (Magistratspersonen) im Sinne dieses
 Gesetzes gelten die Staatsrätinnen und Staatsräte (die Staatsräte), die
 Richterinnen und Richter am Kantonsgericht und am Verwaltungsgericht
@@ -31,6 +32,17 @@ Richterinnen und Richter am Kantonsgericht und am Verwaltungsgericht
 Oberamtmänner). *
 * Die in diesem Gesetz verwendeten Personenbezeichnungen gelten
 gleichermassen für Männer und Frauen.
+
+Art. 1a
+Eingetragene Partnerschaft
+Überlebende eingetragene Partner haben die gleiche Rechtsstellung wie der
+überlebende Ehegatte.
+
+1
+
+Staatsräte, Gehälter und berufliche Vorsorge – G
+
+122.1.3
 
 2. KAPITEL
 Gehalt
@@ -40,18 +52,9 @@ Staatsräte
 Höchstgehalts der allgemeinen Gehaltsskala, erhöht um das
 13. Monatsgehalt.
 2 Der Staatsratspräsident erhält eine Jahreszulage von 5000 Franken.
-
-1
-
-Staatsräte, Gehälter und berufliche Vorsorge – G
 3
-
-122.1.3
-
-Der Staatsrat legt die pauschalen RepräsentationsReiseentschädigungen seiner Mitglieder periodisch fest.
-
-und
-
+Der Staatsrat legt die pauschalen Repräsentations- und
+Reiseentschädigungen seiner Mitglieder periodisch fest.
 Art. 3
 Oberamtmänner
 1 Das Gehalt der Oberamtmänner entspricht dem in Klasse 4 Stufe 6 der
@@ -81,6 +84,13 @@ entsprechenden Klassen und Stufen eingereiht.
 3
 Die Magistratspersonen haben Anspruch auf die in der
 Staatspersonalgesetzgebung vorgesehenen Arbeitgeberzulagen für Kinder.
+
+2
+
+Staatsräte, Gehälter und berufliche Vorsorge – G
+
+122.1.3
+
 Art. 6
 b) Feste Entschädigungen und Sitzungsgelder
 Die Magistratspersonen, die den Staat in Verwaltungsräten, Stiftungsräten
@@ -94,13 +104,6 @@ dagegen
 gehören
 den
 Magistratspersonen.
-
-2
-
-Staatsräte, Gehälter und berufliche Vorsorge – G
-
-122.1.3
-
 3. KAPITEL
 Gehaltsfortzahlung bei Krankheit oder Unfall
 Art. 7
@@ -127,15 +130,6 @@ b) ab dem 6. bis zum 10. Amtsjahr: eine Austrittsleistung von 120 % des
 Jahresgehalts, die für jedes Amtsjahr um 20 % erhöht wird bis zu
 einem Maximum von 2 Jahresgehältern, sowie ein Jahresgehalt als
 Entschädigung.
-2 Für die Berechnung der Beträge nach Absatz 1 Bst. a und b gilt jedes
-angefangene Amtsjahr als volles Jahr.
-3 Die Austrittsleistung muss einer Vorsorgeeinrichtung überwiesen oder in
-eine andere anerkannte Vorsorgeform eingezahlt werden gemäss den
-Voraussetzungen der Bundesgesetzgebung über die berufliche Vorsorge.
-4 Die Entschädigung wird in Form einer auf zwölf Monate aufgeteilten
-Rente ausbezahlt. Sie wird mit dem Erwerbseinkommen koordiniert. Die
-Koordination besteht in einer Leistungskürzung, wenn die Entschädigung
-zusammen mit dem neuen Erwerbseinkommen einen Betrag ergibt, der
 
 3
 
@@ -143,6 +137,17 @@ Staatsräte, Gehälter und berufliche Vorsorge – G
 
 122.1.3
 
+2 Für die Berechnung der Beträge nach Absatz 1 Bst. a und b gilt jedes
+
+angefangene Amtsjahr als volles Jahr.
+3 Die Austrittsleistung muss einer Vorsorgeeinrichtung überwiesen oder in
+
+eine andere anerkannte Vorsorgeform eingezahlt werden gemäss den
+Voraussetzungen der Bundesgesetzgebung über die berufliche Vorsorge.
+4 Die Entschädigung wird in Form einer auf zwölf Monate aufgeteilten
+Rente ausbezahlt. Sie wird mit dem Erwerbseinkommen koordiniert. Die
+Koordination besteht in einer Leistungskürzung, wenn die Entschädigung
+zusammen mit dem neuen Erwerbseinkommen einen Betrag ergibt, der
 über dem entsprechenden Jahresgehalt der Staatsräte liegt. Der Staatsrat
 legt die Berechnungsmodalitäten fest.
 Art. 9
@@ -161,6 +166,7 @@ Amtsjahr als volles Jahr.
 3 Die von dieser Bestimmung betroffenen Staatsräte können sich statt einer
 lebenslänglichen Pension für die in Artikel 8 vorgesehenen Leistungen
 entscheiden.
+
 Art. 10
 b) Koordination
 1 Die Pension wird mit dem Einkommen aus Erwerbstätigkeit, aus einer
@@ -174,6 +180,12 @@ Ab dem AHV-Alter wird die Pension bis zu höchstens 50 % gekürzt.
 3 Wurden anstelle der lebenslänglichen Pension die Leistungen nach
 Artikel 8 gewählt, so werden diese entsprechend den Absätzen 1 und 2
 koordiniert.
+4
+
+Staatsräte, Gehälter und berufliche Vorsorge – G
+
+122.1.3
+
 Art. 11
 Invalidität
 1 Bei Invalidität, die die Aufgabe der Amtstätigkeit zur Folge hat, haben
@@ -182,13 +194,6 @@ die Staatsräte Anspruch auf eine Pension von 60 % des letzten Gehalts.
 aufgrund eines ärztlichen Berichts, des der eidgenössischen IV
 unterbreiteten Dossiers und gegebenenfalls des Entscheids der IV
 festgestellt. Die Invaliditätsfälle, die nicht endgültig als solche eingestuft
-
-4
-
-Staatsräte, Gehälter und berufliche Vorsorge – G
-
-122.1.3
-
 worden sind, werden periodisch der vom Staatsrat bezeichneten Behörde
 zur Überprüfung vorgelegt.
 3 Die Invalidenpension wird mit der IV- oder AHV-Rente, einer Alters-,
@@ -224,12 +229,6 @@ sind oder wegen Invalidität zu mindestens zwei Dritteln arbeitsunfähig
 sind, Anspruch auf 20 % der Pension des Verstorbenen, wenn dieser
 bereits pensioniert war, und auf 20 % der nach Artikel 11 berechneten
 Pension, wenn der Verstorbene noch im Amt war.
-4 Die Pension des überlebenden Ehegatten und die Waisenpension dürfen
-zusammen nicht mehr als 100 % des letzten Gehalts des verstorbenen
-Staatsrates betragen.
-5 Der Staatsrat entscheidet über den Betrag der Pension, der anderen
-Anspruchsberechtigten auszuzahlen ist, für deren Unterhalt der verstorbene
-Staatsrat aufgekommen ist.
 
 5
 
@@ -237,6 +236,13 @@ Staatsräte, Gehälter und berufliche Vorsorge – G
 
 122.1.3
 
+4 Die Pension des überlebenden Ehegatten und die Waisenpension dürfen
+
+zusammen nicht mehr als 100 % des letzten Gehalts des verstorbenen
+Staatsrates betragen.
+5 Der Staatsrat entscheidet über den Betrag der Pension, der anderen
+Anspruchsberechtigten auszuzahlen ist, für deren Unterhalt der verstorbene
+Staatsrat aufgekommen ist.
 Art. 13
 Beteiligung
 Vom Gehalt der Staatsräte werden 4 % als Beteiligung an der Finanzierung
@@ -266,6 +272,13 @@ Koordination besteht in einer Leistungskürzung, wenn die Entschädigung
 zusammen mit dem neuen Erwerbseinkommen einen Betrag ergibt, der
 über dem entsprechenden Jahresgehalt der Oberamtmänner liegt. Der
 Staatsrat legt die Berechnungsmodalitäten fest.
+
+6
+
+Staatsräte, Gehälter und berufliche Vorsorge – G
+
+122.1.3
+
 Art. 15
 
 Rücktritt oder Nichtwiederwahl nach dem 50. Altersjahr oder
@@ -277,21 +290,11 @@ Anspruch auf eine lebenslängliche Pension von 6 % des letzten Gehalts pro
 Jahr für die ersten 5 Amtsjahre. Die Pension wird bis zum 10. Amtsjahr um
 je 4 % pro Jahr und ab dem 11. Amtsjahr um weitere 2 % pro geleistetes
 Amtsjahr erhöht, bis zum Maximum von 60 % des letzten Gehalts.
-
-6
-
-Staatsräte, Gehälter und berufliche Vorsorge – G
-
-122.1.3
-
 2 Für die Berechnung der Beträge nach Absatz 1 gilt jedes angefangene
-
 Amtsjahr als volles Jahr.
-Die von dieser Bestimmung betroffenen Oberamtmänner können sich
+3 Die von dieser Bestimmung betroffenen Oberamtmänner können sich
 statt einer lebenslänglichen Pension für die in Artikel 14 vorgesehenen
 Leistungen entscheiden.
-3
-
 Art. 16
 b) Koordination
 1 Die Pension wird mit dem Einkommen aus Erwerbstätigkeit, aus einer
@@ -317,7 +320,14 @@ unterbreiteten Dossiers und gegebenenfalls des Entscheids der IV
 festgestellt. Die Invaliditätsfälle, die nicht endgültig als solche eingestuft
 worden sind, werden periodisch der vom Staatsrat bezeichneten Behörde
 zur Überprüfung vorgelegt.
+7
+
+Staatsräte, Gehälter und berufliche Vorsorge – G
+
+122.1.3
+
 3 Die Invalidenpension wird mit der IV- oder AHV-Rente, einer Alters-,
+
 Invaliden- oder Hinterbliebenenrente einer Vorsorgeeinrichtung und mit
 dem Einkommen aus einer Erwerbstätigkeit koordiniert.
 4 Die Koordination besteht in einer entsprechenden Kürzung der Pension,
@@ -325,16 +335,9 @@ wenn diese zusammen mit einer Einkommensquelle nach Absatz 3 mehr
 als 100 % des zuletzt als Oberamtmann bezogenen indexierten Gehalts
 beträgt. Ab dem AHV-Alter wird die Pension bis zu höchstens 50 %
 gekürzt.
-
-7
-
-Staatsräte, Gehälter und berufliche Vorsorge – G
-
-122.1.3
-
 Art. 18
 Todesfall
-1 Im Todesfall eines Oberamtmanns hat der überlebende Ehegatte
+Im Todesfall eines Oberamtmanns hat der überlebende Ehegatte
 Anspruch auf 60 % der Pension des Verstorbenen, wenn dieser bereits
 pensioniert war, und auf 60 % der nach Artikel 17 berechneten Pension,
 wenn der Verstorbene noch im Amt war. Bei Wiederverheiratung hat der
@@ -360,6 +363,14 @@ Oberamtmanns betragen.
 5 Der Staatsrat entscheidet über den Betrag der Pension, der anderen
 Anspruchsberechtigten auszuzahlen ist, für deren Unterhalt der verstorbene
 Oberamtmann aufgekommen ist.
+1
+
+8
+
+Staatsräte, Gehälter und berufliche Vorsorge – G
+
+122.1.3
+
 Art. 19
 Beteiligung
 Vom Gehalt der Oberamtmänner werden 4 % als Beteiligung an der
@@ -370,13 +381,6 @@ Art. 20
 Kumulierte Pensionsansprüche
 Kumulierte Pensionsansprüche als ehemaliger Staatsrat und ehemaliger
 Oberamtmann dürfen 60 % des letzten Gehalts nicht übersteigen.
-
-8
-
-Staatsräte, Gehälter und berufliche Vorsorge – G
-
-122.1.3
-
 Art. 21
 Teuerungsanpassung
 Die Pensionen werden nach den sinngemäss geltenden Bestimmungen des
@@ -400,6 +404,13 @@ und der Verwaltung (SVOG; SGF 122.0.1) wird wie folgt geändert:
 Art. 25
 Aufhebung bisherigen Rechts
 Aufgehoben werden:
+
+9
+
+Staatsräte, Gehälter und berufliche Vorsorge – G
+
+122.1.3
+
 a) das Gesetz vom 26. November 1965 über die Besoldung und die
 Pensionen der Staatsräte und der Kantonsrichter (SGF 122.1.3);
 b) das Gesetz vom 25. September 1981 über die Besoldungen und die
@@ -411,13 +422,6 @@ a) Bei Inkrafttreten des Gesetzes Pensionierte
 Die Magistratspersonen, die bei Inkrafttreten des Gesetzes bereits
 pensioniert sind, unterstehen weiterhin den vor dem Inkrafttreten geltenden
 Bestimmungen.
-
-9
-
-Staatsräte, Gehälter und berufliche Vorsorge – G
-
-122.1.3
-
 Art. 27
 b) Staatsräte und Oberamtmänner
 1 Die Staatsräte und Oberamtmänner, die bei Inkrafttreten des Gesetzes
@@ -446,6 +450,13 @@ Sondergehaltsskala festgesetzten Betrag, erhöht um das 13. Monatsgehalt.
 3 Per 1. Januar 2007 wird der Anteil der Austrittsleistung, den die
 Kantonsrichter seit ihrem Amtsantritt mit ihren Pensionskassenbeiträgen
 gebildet haben, dem Staat ausbezahlt. Der allfällige Restbetrag wird
+
+10
+
+Staatsräte, Gehälter und berufliche Vorsorge – G
+
+122.1.3
+
 zugunsten der Kantonsrichter in eine andere anerkannte Vorsorgeform
 gemäss BVG eingezahlt.
 4 Die Artikel 7 und 12 dieses Gesetzes gelten für sie jedoch ab dem
@@ -456,4 +467,4 @@ Inkrafttreten
 Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 1)
 1) Datum des Inkrafttretens: 1. September 2004 (StRB 17.8.2004).
 
-10
+11
