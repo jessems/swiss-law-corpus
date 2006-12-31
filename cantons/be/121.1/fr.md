@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.1"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "fr"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/129614/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23067"
 format: "pdf"
 ---
@@ -92,8 +92,10 @@ sans interruption.
 
 conditions de résidence soient remplies.
 Art. 9
-Conjoints
-1 Les conjoints peuvent déposer une demande commune d'admission au droit de cité communal.
+Couples [Teneur du 8. 9. 2005]
+1 Les personnes qui sont mariées ou qui sont liées par un partenariat enregistré peuvent déposer une
+
+demande commune d'admission au droit de cité communal. [Teneur du 8. 9. 2005]
 2 Ils sont en règle générale admis simultanément au droit de cité communal.
 
 Art. 10
@@ -325,6 +327,9 @@ entrée en vigueur le 1er avril 1997
 Appendice
 9.9.1996 L
 ROB 97–23; en vigueur dès le 1. 4. 1997
-Modification
+Modifications
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
 25.9.2005 L
 ROB 05–114; en vigueur dès le 1. 6. 2006
