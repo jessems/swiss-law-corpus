@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.750"
 title: "Verordnung über die Führung von Pools an den öffentlichen Spitälern"
 lang: "it"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/45273/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45275/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8438"
 format: "pdf"
 ---
@@ -20,14 +20,14 @@ Costituzione
 
 Negli ospedali cantonali pubblici possono essere costituiti per determinati scopi pool ospedalieri e pool di clinica/istituto
 (pool di onorari in senso ampio).
-Art.
+2 2
 
-2
+Art.
 
 Approvazione
 
 Per ogni pool va emanato un regolamento proprio. I regolamenti sui pool devono essere approvati dalla commissione
-ospedaliera (commissione d'esercizio) e dal Dipartimento di giustizia, polizia e sanità.
+ospedaliera (commissione d'esercizio) e dal Dipartimento di giustizia, sicurezza e sanità.
 Art.
 
 3
@@ -38,7 +38,7 @@ Il pool serve alla compensazione facoltativa del reddito tra i medici e al finan
 possono essere posti a carico del conto dell'ospedale.
 Art.
 
-4 2
+4 3
 
 Art.
 
@@ -94,14 +94,14 @@ questo non comporti costi per l'ospedale.
 è ammesso se è in contraddizione con le finalità di politica sanitaria o di gestione oppure con gli incarichi.
 Art.
 
-6 3
+6 4
 
 Tasse e prestazioni sociali
 
-1 ... 4
+1 ... 5
 2
 
-5 Le indennità provenienti dal pool a titolo di retribuzione vengono considerate dal profilo del diritto delle assicurazioni
+6 Le indennità provenienti dal pool a titolo di retribuzione vengono considerate dal profilo del diritto delle assicurazioni
 
 sociali come reddito da attività lucrativa dipendente.
 3 L'indennità deve essere rimessa unitamente alla tassa ospedaliera all'ospedale per il pagamento.
@@ -155,9 +155,10 @@ Controllo
 finanziamenti giusta l'articolo 4 sono avvenuti in modo corretto. Essa ha diritto di consultare in ogni momento la
 contabilità.
 2 Il controllo del pool deve essere approvato dalla commissione ospedaliera (commissione d'esercizio).
-3 Il Controllo cantonale delle finanze o il Dipartimento di giustizia, polizia e sanità possono controllare periodicamente il
+3
 
-conto del pool.
+7 Il Controllo cantonale delle finanze o l'Ufficio dell'igiene pubblica possono controllare periodicamente il conto del pool.
+
 Art.
 
 12
@@ -168,7 +169,7 @@ Un pool può essere sciolto, se almeno due terzi dei suoi membri e la commission
 d'esercizio) sono favorevoli.
 Art.
 
-13 6
+13 8
 
 Pool di onorari
 
@@ -191,7 +192,7 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1o settembre 1995.
 2
 
-7 Essa vale fino al 31 dicembre 2006.
+9 Essa vale fino al 31 dicembre 2006.
 
 Note finali
 1
@@ -200,24 +201,32 @@ CSC 506.000
 
 2
 
-Abrogazione giusta DG del 17 giu. 2003; entra in vigore il 1° gen. 2004
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4296; entrato in vigore il 1° gen. 2007
 
 3
 
-Testo giusta DG del 29 mag. 2000
+Abrogazione giusta DG del 17 giu. 2003; entra in vigore il 1° gen. 2004
 
 4
 
-Abrogazione giusta DG del 17 giu. 2003; entra in vigore il 1° gen. 2004
+Testo giusta DG del 29 mag. 2000
 
 5
 
-Testo giusta DG del 17 giu. 2003; entra in vigore il 1° gen. 2004
+Abrogazione giusta DG del 17 giu. 2003; entra in vigore il 1° gen. 2004
 
 6
 
-Testo giusta DG del 29 mag. 2000
+Testo giusta DG del 17 giu. 2003; entra in vigore il 1° gen. 2004
 
 7
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4296; entrato in vigore il 1° gen. 2007
+
+8
+
+Testo giusta DG del 29 mag. 2000
+
+9
 
 Introduzione giusta DG del 17 giu. 2003; entra in vigore il 1° gen. 2004
