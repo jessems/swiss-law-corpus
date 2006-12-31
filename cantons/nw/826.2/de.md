@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "826.2"
 title: "Gesetz über die Viehversicherung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/63763/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12174"
 format: "pdf"
 ---
@@ -559,9 +559,9 @@ Art. 52
 
 1 Übertretungen dieses Gesetzes, der Vollziehungsverordnung 4 sowie der Statuten der Viehversicherungskassen
 
-werden mit Busse oder Haft bestraft.
+werden mit Busse 8 bestraft.
 2 Disziplinarvergehen kann der Vorstand der Viehversicherungskasse mit Verweis oder mit einer Ordnungsbusse bis
-zu Fr. 100.- bestrafen.
+zu Fr. 100.– bestrafen.
 3 Nach erfolgloser Mahnung kann der Vorstand die einem Säumigen obliegenden Arbeiten auf dessen Kosten durch
 Dritte besorgen lassen.
 
@@ -614,3 +614,7 @@ Fassung gemäss Landsgemeindebeschluss vom 23. Oktober 1994, A 1994, 1747; in Kr
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001 1459, A 2002, 6; in Kraft seit 1. Januar 2002; vom
 Bund genehmigt am 28. Januar 2002
+
+8
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
