@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "331.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/65866/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12770"
 format: "pdf"
 ---
@@ -265,15 +265,15 @@ Art. 13
 Schutzzonen der Gemeinden
 
 Der Erlass von Schutzzonen im Zonenplan und von Vorschriften im Bau- und Zonenreglement der Gemeinde richtet sich
-nach der Bauge-setzgebung 4 .
+nach der Baugesetzgebung 4 .
 Art. 14
 
 Schutzverordnungen des Kantons
 
 1 Schutzmassnahmen, die ein grösseres Gebiet oder mehrere Grundstücke betreffen, erlässt der Regierungsrat durch
 Verordnung.
-2 Die Schutzverordnung und die dazugehörenden Pläne sind in den betroffenen Gemeinden während 30
-Tagen öffentlich aufzulegen. Die Auflage ist im Amtsblatt bekannt zu machen und den betroffenen Eigentümerinnen und
+2 Die Schutzverordnung und die dazugehörenden Pläne sind in den betroffenen Gemeinden während 30 Tagen
+öffentlich aufzulegen. Die Auflage ist im Amtsblatt bekannt zu machen und den betroffenen Eigentümerinnen und
 Eigentümern mitzuteilen.
 3 Während der Auflagefrist kann beim Regierungsrat schriftlich und begründet Einsprache erhoben werden. Dieser
 entscheidet über die Einsprachen gleichzeitig mit dem Erlass der Verordnung.
@@ -387,7 +387,7 @@ Pflanzensammeln und Tierfang, Bewilligungspflicht
 
 1 Das Sammeln wildwachsender Pflanzen und Pilze sowie das Fangen freilebender Tiere zu Erwerbszwecken
 
-bedürfen der Bewilligung der Fachstelle für Natur- und Landschaftsschutz .
+bedürfen der Bewilligung der Fachstelle für Natur- und Landschaftsschutz.
 2 Von dieser Bewilligungspflicht ausgenommen sind die land- und forstwirtschaftliche Nutzung sowie das Sammeln von
 Pilzen, Beeren, Tee- und Heilkräutern im ortsüblichen Umfang, soweit es sich nicht um geschützte Arten handelt.
 3 Das Sammeln von Pilzen in Mengen von mehr als 1 kg je Person und Tag überschreitet den ortsüblichen Umfang
@@ -577,7 +577,7 @@ Gemeinden
 
 1 Die Gemeinden bezeichnen für ihren Bereich die mit dem Natur- und Landschaftsschutz beauftragten Organe und
 deren Aufgaben.
-2 Bezeichnen die Gemeinden keine Organe, ist der Gemeinderat zu-ständig.
+2 Bezeichnen die Gemeinden keine Organe, ist der Gemeinderat zuständig.
 
 Art. 38
 
@@ -596,7 +596,7 @@ Aufsicht und Betreuung
 1 Die zuständige Direktion beziehungsweise der Gemeinderat sorgen für die Kennzeichnung der Naturschutz- und
 Pflanzenschutzgebiete sowie der geschützten Naturobjekte, soweit sich dies als nötig erweist.
 2 Sie beaufsichtigen die geschützten Gebiete und Naturobjekte und wachen in Zusammenarbeit mit den Polizei-, Forst, Wildhut- und Fischereiaufsichtsorganen über die Einhaltung der Vorschriften dieses Gesetzes.
-3 Die Aufsichtsorgane sind zur Beschlagnahme von gesammelten, feil-gebotenen oder angeeigneten Pflanzen, Pilzen
+3 Die Aufsichtsorgane sind zur Beschlagnahme von gesammelten, feilgebotenen oder angeeigneten Pflanzen, Pilzen
 und Tieren im Sinne von Art. 68-70 der Strafprozessordnung 6 berechtigt.
 
 Art. 40
@@ -630,7 +630,7 @@ Art. 43
 Beseitigung eines rechtswidrigen Zustandes
 
 Die Beseitigung eines rechtswidrigen Zustandes im Sinne dieses Gesetzes ist durch die zuständige Direktion
-beziehungsweise den Gemeinderat nach den Vorschriften der Verwaltungsrechtspflegegesetzge-bung 7 anzuordnen.
+beziehungsweise den Gemeinderat nach den Vorschriften der Verwaltungsrechtspflegegesetzgebung 7 anzuordnen.
 VII.
 
 RECHTSSCHUTZ UND STRAFBESTIMMUNG
@@ -641,8 +641,8 @@ Beschwerde
 
 1 Verfügungen der Fachstelle sowie des Amtes können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei
 der zuständigen Direktion angefochten werden.
-2 Verfügungen der zuständigen Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter
-Zustellung mit Beschwerde beim Regierungsrat angefochten werden.
+2 Verfügungen der zuständigen Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung
+mit Beschwerde beim Regierungsrat angefochten werden.
 
 3 Beschwerdeentscheide der zuständigen Direktion sowie Verordnungen gemäss Art. 14, Verfügungen und Entscheide
 des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beziehungsweise Publikation mit Beschwerde
@@ -664,7 +664,7 @@ Art. 46
 Strafbestimmung
 
 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse, Massnahmen und
-Verfügungen werden mit Haft oder Busse bestraft.
+Verfügungen werden mit Busse 11 bestraft.
 VIII.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -750,3 +750,7 @@ A 1989, 615, 985
 10
 
 A 1989, 609, 985
+
+11
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
