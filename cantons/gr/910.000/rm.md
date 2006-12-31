@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.000"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "rm"
-version: "2000-11-26"
-source: "https://www.lexfind.ch/tolv/40559/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40565/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7829"
 format: "pdf"
 ---
@@ -48,12 +48,10 @@ Il dretg da precumpra han ils suandants:
 1.
 
 Corporaziuns, las qualas èn vegnidas fundadas per l’intent da megliuraziuns dal funs han il dretg da precumpra vi
-da bains immobigliars agriculs ch’èn situads en il territori cumpiglià, premess che l'acquist serva a l’intent da la
+da bains immobigliars agriculs ch èn situads en il territori cumpiglià, premess che l'acquist serva a l’intent da la
 corporaziun. Il dretg da precumpra exista mo fin al mument che la regenza decida davart l’acquist da proprietad.
 
-2. 3
-
-En connex cun la vendita d’alps exista in dretg da precumpra tenor la suandanta successiun:
+2. 3 En connex cun la vendita d’alps exista in dretg da precumpra tenor la suandanta successiun :
 a)
 
 corporaziuns dal dretg public ed associaziuns d’alp cun sedia en quella vischnanca che dovra las alps per
@@ -106,7 +104,7 @@ corporaziuns dal dretg public ed associaziuns d’alp privatas, premess ch’ell
 muvel da lur commembers,
 a)
 
-cun sedia en la vischnanca ch’è proprietaria da l’alp;
+cun sedia en la vischnanca ch è proprietaria da l’alp;
 
 b)
 
@@ -148,8 +146,9 @@ Art.
 
 5
 
-2. Dretg d'utilisaziun
+2.
 
+Dretg d'utilisaziun
 1 Ils proprietaris ed ils fittadins d’alps e pastgiras ston per regla surpigliar muvel da possessurs da muvel cun domicil en il
 
 chentun Grischun per l’alpegiada a cundiziuns adequatas.
@@ -199,7 +198,7 @@ Cussegliaziun
 
 1 La cussegliaziun da manaschis agriculs ha l’intent da meglierar la situaziun economica e sociala da l’agricultura. Ella
 
-sveglia ina chapientscha intensiva per ina producziun confurma al martgà ed als animals e ch’è favuraivla per l’ambient.
+sveglia ina chapientscha intensiva per ina producziun confurma al martgà ed als animals e ch è favuraivla per l’ambient.
 2 Per ademplir questas incumbensas mantegna il chantun in servetsch da cussegliaziun agricula.
 
 3.
@@ -213,11 +212,9 @@ Perscrutaziun
 Ils uffizis pon vegnir autorisads da far experiments che s’orienteschan a la pratica.
 
 4.
-
-DISPOSIZIUNS COMMUNABLAS
-
 Art.
 
+DISPOSIZIUNS COMMUNABLAS
 10
 
 Contribuziuns
@@ -241,7 +238,7 @@ Art.
 Il chantun promova sco cumplettaziun dal dretg federal:
 a)
 
-ina cultivaziun orientada al martgà ed adattada als animals e ch’è favuraivla per l’ambient, spezialmain la
+ina cultivaziun orientada al martgà ed adattada als animals e ch è favuraivla per l’ambient, spezialmain la
 producziun, l’elavuraziun e la commerzialisaziun dals products correspundents;
 
 b)
@@ -311,7 +308,7 @@ prevesa.
 per l’agid a sasez.
 3 Il fond vegn creschentà tras las contribuziuns annualas dals possessurs da muvel gross e tras ina contribuziun dal
 
-chantun ch’è maximalmain medem gronda.
+chantun ch è maximalmain medem gronda.
 Art.
 
 18 7
@@ -332,16 +329,18 @@ Art.
 
 22 11
 
+... 12
+
 4.
 Art.
+
+23 13
+
+ECONOMIA DA LATG ED ECONOMIA D’ALP 14
 
 5.
 Art.
 
-... 12
-23 13
-
-ECONOMIA DA LATG ED ECONOMIA D’ALP 14
 24 15
 
 Economia da latg ed economia d’alp
@@ -361,7 +360,7 @@ regulaziun, ch’il chantun concedia las contribuziuns ch’ins po pretender ten
 2 Il cussegl grond po fixar en il preventiv en atgna cumpetenza definitivamain mintg’onn ils credits per las contribuziuns
 
 dal chantun sin fundament da questa lescha sco er da las ordinaziuns executivas dal cussegl grond, sche questas
-contribuziuns n’èn anc betg fixadas en la lescha u en las ordinaziuns.
+contribuziuns n èn anc betg fixadas en la lescha u en las ordinaziuns.
 3 Per mesiras chantunalas independentas en il senn da questa lescha vegn fixà in import da maximalmain tschintg
 
 milliuns francs. Il cussegl grond po adattar quest import a las relaziuns economicas midadas.
@@ -387,21 +386,16 @@ b) restituziun
 
 prescripziuns colliadas cun il pajament na vegnan betg observadas. Ulteriuras mesiras pon vegnidas fixadas en las
 ordinaziuns executivas.
-2 La restituziun è en la cumpetenza da l’uffizi ch’è pertutgà da la contribuziun.
+2 La restituziun è en la cumpetenza da l’uffizi ch è pertutgà da la contribuziun.
 3 La pretensiun da restituziun surannescha tenor las prescripziuns dal dretg federal.
+1
 
-Art.
+16 L'incassament da custs sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun administrativa 17 e tenor
 
-28
-
-3. Taxas ed indemnisaziuns
-
-L'incassament da custs e taxas sa drizza tenor las disposiziuns da la lescha davart la procedura en fatgs administrativs
-e constituziunals 16 e tenor l'ordinaziun davart ils custs da la procedura en fatgs administrativs e constituziunals 17 ch'è
-vegnida decretada a basa da quella lescha.
+l'ordinaziun che vegn relaschada sin basa da quella lescha.
 2 Il cussegl grond è autorisà da fixar disposiziuns spezialas davart las taxas per l’activitad da tut las autoritads e da tut ils
 
-funcziunaris ch’èn incumbensads cun l’execuziun da questa lescha sco er cun las disposiziuns executivas
+funcziunaris ch èn incumbensads cun l’execuziun da questa lescha sco er cun las disposiziuns executivas
 correspundentas e regla l’indemnisaziun da quels, sch’i na ston betg vegnir applitgadas las disposiziuns d’indemnisaziun
 generalas. El po surdar a la regenza il relasch da tariffas da taxas inditgadas spezialmain e la regulaziun da las singulas
 indemnisaziuns.
@@ -415,18 +409,24 @@ PROTECZIUN GIURIDICA
 
 Art.
 
-29
+29 18
 
 Meds legals
 
-Sch’in uffizi sutordinà, ina persuna giuridica dal dretg public u in’organisaziun privata, cun cumpetenzas suveranas, è
-responsabel, è permess il recurs administrativ tar il departament cumpetent tenor la lescha chantunala davart la
-procedura en chaussas administrativas e constituziunalas 18 , premess ch’i na sajan betg fixadas en questa lescha u en
-las ordinaziuns executivas dal cussegl grond instanzas e proceduras spezialas da recurs.
-2 Cunter decisiuns e disposiziuns dals departaments pon ins far recurs en mintga cas tar la dretgira administrativa tenor
+1 Sche la cumpetenza è tar in uffizi subordinà, tar ina persuna giuridica dal dretg public u tar in'organisaziun privata cun
 
-la lescha chantunala davart la giurisdicziun administrativa 19 .
-3 Meds legals spezials ed instanzas e proceduras correspundentas tenor dretg federal restan resalvads.
+cumpetenzas suveranas, po vegnir fatg recurs administrativ tar il departament cumpetent.
+2 Cunter decisiuns e cunter disposiziuns dal departament po vegnir fatg recurs tar la dretgira administrativa.
+3 Resalvadas restan disposiziuns dal dretg federal e chantunal davart meds legals spezials e davart proceduras.
+
+Art.
+
+29a 19
+
+Fatgs da contribuziun
+
+Cunter decisiuns dal departament davart contribuziuns, per las qualas i n'exista nagin dretg legal, po vegnir fatg recurs
+tar la regenza. Quella decida definitivamain.
 
 2.
 Art.
@@ -437,8 +437,8 @@ DISPOSIZIUNS PENALAS
 1. Punibilitad
 a) cuntravenziuns
 
-Tgi che violescha sapientivamain u per negligenza questa lescha u decrets e disposiziuns dal chantun u da las
-vischnancas che sa basan sin quella, vegn chastià cun arrest u cun ina multa.
+Tgi che violescha sapientivamain u per negligientscha questa lescha u relaschs che sa basan sin quella e disposiziuns
+dal chantun u da las vischnancas, vegn chastià cun arrest u cun multa 20 .
 Art.
 
 31
@@ -475,7 +475,7 @@ Art.
 1 Cuntravenziuns cunter decrets e disposiziuns dal chantun vegnan giuditgadas da l’autoritad cumpetenta dal chantun,
 
 cuntravenziuns cunter tals da las vischnancas vegnan giuditgadas da las vischnancas.
-2 La cumpetenza e la procedura en detagl sa drizzan tenor las disposiziuns da la lescha davart la procedura penala 20
+2 La cumpetenza e la procedura en detagl sa drizzan tenor las disposiziuns da la lescha davart la procedura penala 21
 
 concernent la procedura penala avant las autoritads administrativas.
 VII.
@@ -497,7 +497,7 @@ Art.
 2. Regenza
 
 1 La regenza relascha las disposiziuns executivas.
-2 Dal rest ha la regenza l’incumbensa d’executar questa lescha, sch’i n’èn betg fixadas en questa lescha u en las
+2 Dal rest ha la regenza l’incumbensa d’executar questa lescha, sch’i n èn betg fixadas en questa lescha u en las
 
 ordinaziuns executivas ulteriuras cumpetenzas d’execuziun. Il cussegl grond e la regenza pon surdar las cumpetenzas
 d’execuziun per singuls champs specifics als departaments u als uffizis sutordinads a quels.
@@ -516,9 +516,10 @@ Art.
 4. Organisaziuns privatas
 
 1 Il cussegl grond e la regenza pon surdar tschertas incumbensas e cumpetenzas ad organisaziuns privatas.
+
 2 Uschenavant ch’organisaziuns privatas vegnan incumbensadas cun duairs uffizials, è la cumpetenza tar quellas. En
 
-quest connex è applitgabla confurma al senn la lescha da responsabladad 21 per questas organisaziuns e per las
+quest connex è applitgabla confurma al senn la lescha da responsabladad 22 per questas organisaziuns e per las
 persunas che ageschan en num da quellas.
 Art.
 
@@ -529,8 +530,8 @@ Art.
 1 Il chantun po sa participar ad instituziuns interchantunalas per la scolaziun e per il perfecziunament agricul sco er ad
 
 ulteriuras cunvegnas interchantunalas.
-2 El paja las contribuziuns ed ils custs da scolaziun ch’èn cumpigliads cun la commembranza.
-3 Davart la participaziun decidan las autoritads tenor l’artitgel 33 da la constituziun chantunala 22 . Sche la participaziun è
+2 El paja las contribuziuns ed ils custs da scolaziun ch èn cumpigliads cun la commembranza.
+3 Davart la participaziun decidan las autoritads tenor l’artitgel 33 da la constituziun chantunala 23 . Sche la participaziun è
 
 vegnida decidida dal pievel, decida il cussegl grond davart midadas posteriuras.
 VIII.
@@ -548,32 +549,32 @@ cuntradicziun cun questa lescha, spezialmain:
 a)
 
 la lescha introductiva tar la lescha federala dals 12 da zercladur 1951 davart il mantegniment dal terren agricul dals
-27 da settember 1953 23 ;
+27 da settember 1953 24 ;
 
 b)
 
-la lescha davart il servetsch da cussegliaziun agricula dals 2 da mars 1958 24 ;
+la lescha davart il servetsch da cussegliaziun agricula dals 2 da mars 1958 25 ;
 
 c)
 
-la lescha davart la subvenziun da maschinas agriculas ed utensils per l’agricultura dals 24 d’avrigl 1966 25 ;
+la lescha davart la subvenziun da maschinas agriculas ed utensils per l’agricultura dals 24 d’avrigl 1966 26 ;
 
 d)
 
 la lescha davart l’introducziun e la finanziaziun da la lescha federala davart ils supplements da famiglia per
-lavurants agriculs e per purs da muntogna dals 27 da settember 1953 26 ;
+lavurants agriculs e per purs da muntogna dals 27 da settember 1953 27 ;
 
 e)
 
-la lescha introductiva tar la lescha federala davart la fittanza agricula dals 5 d’avrigl 1987 27 ;
+la lescha introductiva tar la lescha federala davart la fittanza agricula dals 5 d’avrigl 1987 28 ;
 
 f)
 
-la lescha davart la promoziun da l’allevament d’animals e da la vendita da muvel dals 9 d’october 1960 28 ;
+la lescha davart la promoziun da l’allevament d’animals e da la vendita da muvel dals 9 d’october 1960 29 ;
 
 g)
 
-la lescha davart l’assicuranza da muvel en il chantun Grischun dals 4 da mars 1962 29 .
+la lescha davart l’assicuranza da muvel en il chantun Grischun dals 4 da mars 1962 30 .
 
 Art.
 
@@ -588,7 +589,7 @@ Art.
 
 Entrada en vigur
 
-Questa lescha vegn messa en vigur 30 da la regenza suenter ch'ella è vegnida acceptada dal pievel.
+Questa lescha vegn messa en vigur 31 da la regenza suenter ch'ella è vegnida acceptada dal pievel.
 annotaziun finala
 1
 
@@ -652,61 +653,68 @@ versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l’a
 
 16
 
-DG 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3327; entrà en vigur il
+1. da schaner 2007
 
 17
 
-DG 370.600
+DG 370.100
 
 18
 
-DG 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3327; entrà en vigur il
+1. da schaner 2007
 
 19
 
-DG 370.100
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3327; entrà en
+vigur il 1. da schaner 2007
 
 20
 
-DG 350.000
+il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000, (mo pli multa)
 
 21
 
-DG 170.050
+DG 350.000
 
 22
 
-DG 110.100
+DG 170.050
 
 23
 
-vDG 1457
+DG 110.100
 
 24
 
-CUL 1958, 68
+vDG 1457
 
 25
 
-CUL 1966, 160
+CUL 1958, 68
 
 26
 
-vDG 1492
+CUL 1966, 160
 
 27
 
-CUL 1987, 1785
+vDG 1492
 
 28
 
-CUL 1961, 203 e CUL1983,1195
+CUL 1987, 1785
 
 29
 
-CUL 1962, 59 e CUL 1967, 357
+CUL 1961, 203 e CUL1983,1195
 
 30
+
+CUL 1962, 59 e CUL 1967, 357
+
+31
 
 messa en vigur cun il CR dals 6 da december 1994 per il 1. da schaner 1995; publitgada en il FUC dals 23 da december
 1994

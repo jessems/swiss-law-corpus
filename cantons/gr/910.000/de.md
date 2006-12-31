@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.000"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "de"
-version: "2000-11-26"
-source: "https://www.lexfind.ch/tolv/40559/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7829"
 format: "pdf"
 ---
@@ -395,10 +395,10 @@ Art.
 
 3. Gebühren und Entschädigungen
 
-1 Die Erhebung von Kosten und Gebühren richtet sich nach den Bestimmungen des Gesetzes über das Verfahren in
+16 Die Erhebung von Kosten richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes 17 und der
+gestützt darauf erlassenen Verordnung.
+1
 
-Verwaltungs- und Verfassungssachen 16 und der gestützt darauf erlassenen Verordnung über Verfahrenskosten in
-Verwaltungs- und Verfassungssachen 17 .
 2 Der Grosse Rat ist befugt, spezielle Gebührenbestimmungen für die Tätigkeiten aller Behörden und Funktionäre
 
 festzulegen, die mit dem Vollzug dieses Gesetzes sowie den entsprechenden Vollziehungs- und
@@ -415,20 +415,26 @@ RECHTSSCHUTZ
 
 Art.
 
-29
+29 18
 
 Rechtsmittel
 
 1 Ist eine nachgeordnete Amtsstelle, eine juristische Person des öffentlichen Rechts oder eine private, mit hoheitlichen
 
-Befugnissen ausgestattete Organisation zuständig, ist die Verwaltungsbeschwerde an das zuständige Departement nach
-dem kantonalen Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen 18 zulässig, sofern nicht besondere
-Rechtsmittelinstanzen und Verfahren in diesem Gesetz oder in den grossrätlichen Vollziehungsverordnungen festgelegt
-sind.
-2 Gegen Entscheide und Verfügungen der Departemente ist in jedem Fall der Rekurs an das Verwaltungsgericht nach
+Befugnissen ausgestattete Organisation zuständig, ist die Verwaltungsbeschwerde an das zuständige Departement
+zulässig.
+2 Gegen Entscheide und Verfügungen des Departements ist die Beschwerde an das Verwaltungsgericht zulässig.
+3 Bestimmungen des Bundes- und des kantonalen Rechts über besondere Rechtsmittel und Verfahren bleiben
 
-dem kantonalen Gesetz über die Verwaltungsgerichtsbarkeit 19 zulässig.
-3 Besondere Rechtsmittel und entsprechende Instanzen und Verfahren gemäss Bundesrecht bleiben vorbehalten.
+vorbehalten.
+Art.
+
+29a 19
+
+Beitragswesen
+
+Entscheide des Departements über Beiträge, auf die kein gesetzlicher Anspruch besteht, können mittels Beschwerde an
+die Regierung weitergezogen werden. Diese entscheidet endgültig.
 
 2.
 Art.
@@ -440,7 +446,7 @@ STRAFBESTIMMUNGEN
 a) Widerhandlungen
 
 Wer vorsätzlich oder fahrlässig dieses Gesetz oder darauf beruhende Erlasse und Verfügungen des Kantons oder der
-Gemeinde verletzt, wird mit Haft oder Busse bestraft.
+Gemeinde verletzt, wird mit Haft oder Busse bestraft. 20
 Art.
 
 31
@@ -479,7 +485,7 @@ Art.
 Widerhandlungen gegen solche der Gemeinde von dieser beurteilt.
 2 Die Zuständigkeit und das Verfahren im einzelnen richten sich nach den Bestimmungen des Gesetzes über die
 
-Strafrechtspflege 20 betreffend das Strafverfahren vor Verwaltungsbehörden.
+Strafrechtspflege 21 betreffend das Strafverfahren vor Verwaltungsbehörden.
 VII.
 
 Zuständigkeit und Vollzug
@@ -523,7 +529,7 @@ Art.
 1 Der Grosse Rat und die Regierung können bestimmte Aufgaben und Befugnisse privaten Organisationen übertragen.
 2 Soweit private Organisationen mit amtlichen Aufgaben betraut werden, liegt die Zuständigkeit bei diesen. Diesbezüglich
 
-ist das Verantwortlichkeitsgesetz 21 auf sie und auf die für sie handelnden Personen sinngemäss anwendbar.
+ist das Verantwortlichkeitsgesetz 22 auf sie und auf die für sie handelnden Personen sinngemäss anwendbar.
 Art.
 
 39
@@ -534,7 +540,7 @@ Art.
 
 interkantonalen Übereinkommen beitreten.
 2 Er leistet die mit der Mitgliedschaft verbundenen Beiträge und Ausbildungskosten.
-3 Über den Beitritt befinden die Behörden gemäss Artikel 33 der Kantonsverfassung 22 . Ist der Beitritt vom Volk
+3 Über den Beitritt befinden die Behörden gemäss Artikel 33 der Kantonsverfassung 23 . Ist der Beitritt vom Volk
 
 beschlossen worden, entscheidet der Grosse Rat über spätere Änderungen.
 VIII.
@@ -552,32 +558,32 @@ Vorschriften aufgehoben, insbesondere;
 a)
 
 Einführungsgesetz zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes vom
-27. September 1953 23 ;
+27. September 1953 24 ;
 
 b)
 
-Gesetz über den landwirtschaftlichen Beratungsdienst vom 2. März 1958 24 ;
+Gesetz über den landwirtschaftlichen Beratungsdienst vom 2. März 1958 25 ;
 
 c)
 
-Gesetz über die Subventionierung landwirtschaftlicher Maschinen und Geräte vom 24. April 1966 25 ;
+Gesetz über die Subventionierung landwirtschaftlicher Maschinen und Geräte vom 24. April 1966 26 ;
 
 d)
 
 Gesetz über die Einführung und Finanzierung des Bundesgesetzes über die Familienzulagen für landwirtschaftliche
-Arbeitnehmer und Bergbauern vom 27. September 1953 26 ;
+Arbeitnehmer und Bergbauern vom 27. September 1953 27 ;
 
 e)
 
-Einführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht vom 5. April 1987 27 ;
+Einführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht vom 5. April 1987 28 ;
 
 f)
 
-Gesetz über die Förderung der Tierzucht und des Viehabsatzes vom 9. Oktober 1960 28 ;
+Gesetz über die Förderung der Tierzucht und des Viehabsatzes vom 9. Oktober 1960 29 ;
 
 g)
 
-Gesetz über die Viehversicherung im Kanton Graubünden vom 4. März 1962 29 .
+Gesetz über die Viehversicherung im Kanton Graubünden vom 4. März 1962 30 .
 
 Art.
 
@@ -592,7 +598,7 @@ Art.
 
 Inkraftsetzung
 
-Dieses Gesetz wird nach seiner Annahme durch das Volk von der Regierung in Kraft 30 gesetzt.
+Dieses Gesetz wird nach seiner Annahme durch das Volk von der Regierung in Kraft 31 gesetzt.
 Endnoten
 1
 
@@ -656,60 +662,67 @@ Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 
 16
 
-BR 370.500
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3327, am 1. Januar 2007
+in Kraft getreten.
 
 17
 
-BR 370.600
+BR 370.100
 
 18
 
-BR 370.500
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3327, am 1. Januar 2007
+in Kraft getreten.
 
 19
 
-BR 370.100
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3327, am 1. Januar
+2007 in Kraft getreten.
 
 20
 
-BR 350.000
+Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO, BR 350.000, (nur noch Busse)
 
 21
 
-BR 170.050
+BR 350.000
 
 22
 
-BR 110.100
+BR 170.050
 
 23
 
-aRB 1457
+BR 110.100
 
 24
 
-AGS 1958, 68
+aRB 1457
 
 25
 
-AGS 1966, 160
+AGS 1958, 68
 
 26
 
-aRB 1492
+AGS 1966, 160
 
 27
 
-AGS 1987, 1785
+aRB 1492
 
 28
 
-AGS 1961, 203 und AGS 1983, 1195
+AGS 1987, 1785
 
 29
 
-AGS 1962, 59 und AGS 1967, 357
+AGS 1961, 203 und AGS 1983, 1195
 
 30
+
+AGS 1962, 59 und AGS 1967, 357
+
+31
 
 Mit RB vom 6. Dezember 1994 auf den 1. Januar 1995 in Kraft gesetzt; im KA vom 23. Dezember 1994 publiziert
