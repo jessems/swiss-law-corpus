@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/122"
 title: "Ordinanza del DFGP del 14 marzo 2001 sulla gestione dei centri di registrazione"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20040401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla gestione dei centri di registrazione
 
 142.311.23
 
-del 14 marzo 2001 (Stato 6 aprile 2004)
+del 14 marzo 2001 (Stato 27 dicembre 2006)
 
 Il Dipartimento federale di giustizia e polizia,
 visto l’articolo 26 capoverso 3 della legge sull’asilo del 26 giugno 19981 (LAsi)
@@ -26,9 +26,9 @@ Campo d’applicazione
 1 La presente ordinanza si applica ai centri di registrazione, ai centri di transito e agli
 
 alloggi d’emergenza gestiti dalla Confederazione (alloggi della Confederazione).
-2 L’Ufficio federale dei rifugiati (Ufficio federale) emana in un regolamento interno
+2 Ufficio federale della migrazione2 (Ufficio federale) emana in un regolamento
 
-ulteriori disposizioni organizzative per la gestione degli alloggi della Confederazione.
+interno ulteriori disposizioni organizzative per la gestione degli alloggi della Confederazione.
 Art. 2
 
 Orario d’apertura
@@ -59,11 +59,13 @@ apparecchi elettronici che potrebbero turbare la quiete altrui, bevande alcolich
 
 essere effettuata soltanto da una persona dello stesso sesso.
 3 L’Ufficio federale versa i documenti di viaggio e di legittimazione agli atti.
-4 Negli alloggi della Confederazione è vietato consumare alcool.
 
 RU 2001 891
 1
 RS 142.31
+2
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 1
 
@@ -71,6 +73,7 @@ RS 142.31
 
 Cittadinanza. Domicilio. Dimora
 
+4 Negli alloggi della Confederazione è vietato consumare alcool.
 5 Gli oggetti ritirati sono restituiti al momento di lasciare l’alloggio della Confedera-
 
 zione. I generi alimentari messi al sicuro possono essere resi per la libera uscita. Le
@@ -83,8 +86,7 @@ Art. 5
 Alloggio
 
 I richiedenti l’asilo e le persone bisognose di protezione sono alloggiati in camere
-separate a seconda del sesso. Si tiene adeguatamente conto delle esigenze dei
-fanciulli, delle famiglie e delle persone che necessitano di assistenza.
+separate a seconda del sesso. Si tiene adeguatamente conto delle esigenze dei fanciulli, delle famiglie e delle persone che necessitano di assistenza.
 Art. 6
 
 Assistenza medica
@@ -118,32 +120,34 @@ la fine settimana, di norma, da venerdì dalle 09:00 a domenica alle 19:00.
 3 Le disposizioni concernenti il fine settimana valgono anche per i giorni festivi
 
 riconosciuti a partire dalle 09:00 della vigilia.
-4 ...2
+4 ...3
 5 L’Ufficio federale può emanare in un regolamento interno ulteriori disposizioni
 organizzative per disciplinare le uscite.
 
-Art. 8a3
+Art. 8a4
 
 Rifiuto del permesso d’uscita
 
 1 Il permesso d’uscita può essere negato ai richiedenti l’asilo e alle persone bisogno-
 
 se di protezione se:
-a.
 
-2
 3
+4
 
 2
 
-in tale giorno devono tenersi a disposizione per l’esecuzione della procedura
-d’asilo e di allontanamento;
-Abrogato dal n. I dell'O del DFGP del 24 mar. 2004 (RU 2004 1655).
-Introdotto dal n. I dell'O del DFGP del 24 mar. 2004 (RU 2004 1655).
+Abrogato dal n. I dell’O del DFGP del 24 mar. 2004 (RU 2004 1655).
+Introdotto dal n. I dell’O del DFGP del 24 mar. 2004 (RU 2004 1655).
 
 Gestione dei centri di registrazione
 
 142.311.23
+
+a.
+
+in tale giorno devono tenersi a disposizione per l’esecuzione della procedura
+d’asilo e di allontanamento;
 
 b.
 
@@ -162,7 +166,7 @@ sono generalmente accessibili ai richiedenti l’asilo e alle persone bisognose 
 
 di seguito, alla persona in questione è rilasciata, su sua espressa domanda, una
 decisione impugnabile.
-Art. 8b4
+Art. 8b5
 
 Esclusione dal centro di registrazione
 
@@ -173,12 +177,7 @@ tranquillità o si rifiutano di seguire le ingiunzioni del personale, possono es
 esclusi dal centro di registrazione per al massimo 24 ore.
 2 L’esclusione dal centro di registrazione avviene mediante decisione.
 
-Art. 8c5
-
-Ricorso contro le misure
-
-I ricorsi contro le misure giusta gli articoli 8a e 8b sono giudicati dal Dipartimento
-federale di giustizia e polizia.
+Art. 8c6
 Art. 9
 
 Contatti
@@ -189,10 +188,9 @@ telefoni pubblici.
 2 È garantito il libero contatto con un patrocinatore. Negli alloggi della Confedera-
 
 zione sono disponibili liste di patrocinatori.
-3 Le
+3 Le comunicazioni dei patrocinatori e gli invii postali per richiedenti l’asilo e per-
 
-comunicazioni dei patrocinatori e gli invii postali per richiedenti l’asilo e
-persone bisognose di protezione sono recapitati ai destinatari.
+sone bisognose di protezione sono recapitati ai destinatari.
 Art. 10
 
 Accesso
@@ -204,12 +202,12 @@ accessibili al pubblico.
 2 I richiedenti l’asilo e le persone bisognose di protezione possono ricevere visite
 
 previo consenso del personale. Condizione per il consenso è che il visitatore possa
-
-4
 5
+6
 
-Introdotto dal n. I dell'O del DFGP del 24 mar. 2004 (RU 2004 1655).
-Introdotto dal n. I dell'O del DFGP del 24 mar. 2004 (RU 2004 1655).
+Introdotto dal n. I dell’O del DFGP del 24 mar. 2004 (RU 2004 1655).
+Introdotto dal n. I dell’O del DFGP del 24 mar. 2004 (RU 2004 1655). Abrogato dal n. I
+dell’O del DFGP del 13 dic. 2006 (RU 2006 5609).
 
 3
 
@@ -217,8 +215,7 @@ Introdotto dal n. I dell'O del DFGP del 24 mar. 2004 (RU 2004 1655).
 
 Cittadinanza. Domicilio. Dimora
 
-rendere verosimile l’esistenza di un legame con determinati richiedenti l’asilo o
-persone bisognose di protezione.
+rendere verosimile l’esistenza di un legame con determinati richiedenti l’asilo o persone bisognose di protezione.
 3 Le persone che prestano assistenza spirituale hanno accesso ai centri di registra-
 
 zione negli orari di apertura, previo accreditamento.

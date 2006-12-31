@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/122"
 title: "Verordnung des EJPD vom 14. März 2001 zum Betrieb von Empfangsstellen"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20040401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ zum Betrieb von Empfangsstellen
 
 142.311.23
 
-vom 14. März 2001 (Stand am 6. April 2004)
+vom 14. März 2001 (Stand am 27. Dezember 2006)
 
 Das Eidgenössische Justiz- und Polizeidepartement,
 gestützt auf Artikel 26 Absatz 3 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -26,16 +26,17 @@ Geltungsbereich
 1 Diese Verordnung gilt für vom Bund geführte Empfangsstellen, Transitzentren und
 
 Notschlafstellen (Unterkünfte des Bundes).
-2 Das Bundesamt für Flüchtlinge (Bundesamt) hält in einer Hausordnung weitere
+2 Das Bundesamt für Migration2 (Bundesamt) hält in einer Hausordnung weitere
 
 organisatorische Bestimmungen über den Betrieb der Unterkünfte des Bundes fest.
 Art. 2
 
 Öffnungszeiten
 
-1 Die Empfangsstellen sind für die Aufnahme von Asylsuchenden und Schutzbe-
+1 Die
 
-dürftigen von Montag bis Freitag durchgehend von 08.00 bis 17.00 Uhr geöffnet.
+Empfangsstellen sind für die Aufnahme von Asylsuchenden und Schutzbedürftigen von Montag bis Freitag durchgehend von 08.00 bis 17.00 Uhr geöffnet.
+
 2 Ausserhalb der Öffnungszeiten werden Asylsuchende und Schutzbedürftige bei
 
 Vorliegen besonderer Umstände aufgenommen, insbesondere wenn sie ihr Gesuch
@@ -63,6 +64,9 @@ durchsucht werden.
 AS 2001 891
 1
 SR 142.31
+2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 1
 
@@ -118,11 +122,11 @@ an Wochenenden von Freitag um 09.00 Uhr bis Sonntag um 19.00 Uhr.
 3 Dieselben Bestimmungen wie an Wochenenden gelten an den anerkannten Feierta-
 
 gen ab 09.00 Uhr des letzten vorangehenden Arbeitstages.
-4 ...2
+4 ...3
 5 Das Bundesamt kann in einer Hausordnung weitere organisatorische Bestimmun-
 
 gen zur Ausgangsregelung festhalten.
-Art. 8a3
+Art. 8a4
 
 Verweigerung der Ausgangsbewilligung
 
@@ -130,8 +134,8 @@ Verweigerung der Ausgangsbewilligung
 
 werden, wenn sie:
 
-2
 3
+4
 
 2
 
@@ -161,7 +165,7 @@ erlegt werden, bestimmte Räume der Empfangsstelle zu betreten, die für Asylsuc
 4 Ist die Ausgangsbewilligung für mehr als einen Tag verweigert worden oder wird
 
 sie mehrmals hintereinander verweigert, so ist der betroffenen Person auf ihr Verlangen hin eine beschwerdefähige Verfügung auszustellen.
-Art. 8b4
+Art. 8b5
 
 Ausschluss aus der Empfangsstelle
 
@@ -172,12 +176,7 @@ des Personals zu befolgen, können für maximal 24 Stunden aus der Empfangsstell
 ausgeschlossen werden.
 2 Der Ausschluss aus der Empfangsstelle erfolgt mit Verfügung.
 
-Art. 8c5
-
-Beschwerde gegen Massnahmen
-
-Über Beschwerden gegen Massnahmen nach den Artikeln 8a und 8b entscheidet das
-Eidgenössische Justiz- und Polizeidepartement.
+Art. 8c6
 Art. 9
 
 Kommunikationsmöglichkeiten
@@ -200,11 +199,15 @@ Zutritt
 Unterkünfte des Bundes sind ausschliesslich für die Asylsuchenden und
 Schutzbedürftigen bestimmt. Sie sind der Öffentlichkeit grundsätzlich nicht zugänglich.
 
-4
+2 Asylsuchende und Schutzbedürftige können mit der Zustimmung des Personals
+Besucherinnen und Besucher empfangen. Voraussetzung für die Zustimmung ist,
+
 5
+6
 
 Eingefügt durch Ziff. I der V des EJPD vom 24. März 2004 (AS 2004 1655).
-Eingefügt durch Ziff. I der V des EJPD vom 24. März 2004 (AS 2004 1655).
+Eingefügt durch Ziff. I der V des EJPD vom 24. März 2004 (AS 2004 1655). Aufgehoben
+durch Ziff. I der V des EJPD vom 13. Dez. 2006 (AS 2006 5609).
 
 3
 
@@ -212,8 +215,6 @@ Eingefügt durch Ziff. I der V des EJPD vom 24. März 2004 (AS 2004 1655).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-2 Asylsuchende und Schutzbedürftige können mit der Zustimmung des Personals
-Besucherinnen und Besucher empfangen. Voraussetzung für die Zustimmung ist,
 dass die Besucherinnen und Besucher das Bestehen einer Beziehung zu bestimmten
 Asylsuchenden oder Schutzbedürftigen glaubhaft machen können.
 3 Seelsorgerinnen und Seelsorger haben nach vorgängiger Akkreditierung während
