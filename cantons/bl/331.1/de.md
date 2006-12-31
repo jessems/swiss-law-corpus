@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.1"
 title: "Dekret zum Steuergesetz"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/9989/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/9992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2759"
 format: "pdf"
 ---
@@ -14,8 +14,32 @@ format: "pdf"
 1
 
 Dekret
-zum Steuer- und Finanzgesetz1
+zum Steuergesetz1
+
+331.1
+
+2
+B.
+
+Staats- und Gemeindesteuer
+
+1.
+
+Einkommenssteuer
+
 Vom 19. September 1974
+§4
+Mietwert selbstgenutzter Liegenschaften (§ 23 11)
+Der Regierungsrat setzt zu Beginn jeder Veranlagungsperiode den Mietwert
+selbstgenutzter Liegenschaften fest.
+2
+Für die Dauer der Geltung der Katasterschätzung 1983 gemäss § 31, d.h. bis
+zum Inkrafttreten der nächsten allgemeinen Katasterneuschätzung, längstens
+aber bis zum 31. Dezember 1988, dürfen die für die Veranlagungsperiode
+1981/82 geltenden Mietwerte nicht erhöht werden. Davon ausgenommen sind
+geringfügige Erhöhungen, die sich durch erforderliche Anpassung der Mietwertansätze an den neuen Katasterwert ergeben.1
+
+1
 
 GS 25.541
 
@@ -45,41 +69,6 @@ Die Berücksichtigung des Geldwertes bei den Grundstück- und Kapitalgewinnen3
 erfolgt aufgrund des durchschnittlichen Jahresindex. Die Steuerverwaltung
 erstellt alljährlich eine Tabelle der massgebenden Umrechnungsfaktoren.
 
-1
-2
-3
-
-Fassung vom 23. Juni 1994 (GS 31.683), in Kraft seit 1. Januar 1995.
-GS 25.427, SGS 331
-Materiell aufgehoben. Durch die Änderung vom 25. Juni 1986 (GS 29.316) des Steuer- und Finanzgesetzes wurde die
-Kapitalgewinnsteuer abgeschafft.
-
-69 - 1.9.2002
-
-331.1
-
-2
-B.
-
-Staats- und Gemeindesteuer
-
-1.
-
-Einkommenssteuer
-
-§4
-Mietwert selbstgenutzter Liegenschaften (§ 23 11)
-Der Regierungsrat setzt zu Beginn jeder Veranlagungsperiode den Mietwert
-selbstgenutzter Liegenschaften fest.
-2
-Für die Dauer der Geltung der Katasterschätzung 1983 gemäss § 31, d.h. bis
-zum Inkrafttreten der nächsten allgemeinen Katasterneuschätzung, längstens
-aber bis zum 31. Dezember 1988, dürfen die für die Veranlagungsperiode
-1981/82 geltenden Mietwerte nicht erhöht werden. Davon ausgenommen sind
-geringfügige Erhöhungen, die sich durch erforderliche Anpassung der Mietwertansätze an den neuen Katasterwert ergeben.1
-
-1
-
 §5
 Abzug für Lohnausweis (§ 29 la)
 Ist ein Steuerpflichtiger sowohl selbständig als auch unselbständig erwerbstätig,
@@ -105,6 +94,16 @@ Die Finanzdirektion kann für den Spesenabzug Pauschalansätze festlegen.
 §9
 Aufwendungen für den Unterhalt von Liegenschaften (§ 29 II)
 Als Aufwendungen für den Unterhalt von Liegenschaften gelten insbesondere
+1
+2
+3
+
+Fassung vom 2. November 2006 (GS 36.11), in Kraft seit 1. Januar 2007.
+GS 25.427, SGS 331
+Materiell aufgehoben. Durch die Änderung vom 25. Juni 1986 (GS 29.316) des Steuer- und Finanzgesetzes wurde die
+Kapitalgewinnsteuer abgeschafft.
+
+78 - 1.1.2007
 
 1
 2
@@ -136,25 +135,26 @@ Unter Kinder im Sinne von § 33 Absatz 1 Buchstaben a und b 3 des Steuer- und
 Finanzgesetzes sind auch Stief- und unentgeltlich gehaltene Pflegekinder zu
 verstehen.
 § 114
-§ 11bis 5 (§ 33 Id)
-Für die Veranlagungsperiode 1999/2000 erhöht der Landrat den Abzug für Mieter
-und Pächter eines dauernd selbstbewohnten Miet- bzw. Pachtobjekts, den
-mitsteuerpflichtigen Ehegatten sowie für jedes Kind, das mit dem Steuerpflichtigen in häuslicher Gemeinschaft lebt und für das ein Kinderabzug beansprucht
-werden kann, von 400 Fr. auf 1000 Fr.
+§ 11bis 5
 § 12
 Rentensatz bei Kapitalabfindungen (§ 35)
 Die der Kapitalabfindung entsprechende Rente ist aufgrund anerkannter Lebenserwartungs- und Rententafeln zu berechnen.
+
 2.
 
 Vermögenssteuer
 
 § 13
 Begriff der landwirtschaftlichen Nutzung (§ 43)
+1
 Als landwirtschaftliche Nutzung gilt auch der Anbau von Früchten, Gemüsen
 und Medizinalpflanzen.
 2
 Nicht als landwirtschaftliche Nutzung gilt der für den Handel bestimmte Anbau
 von Blumen, Zierpflanzen und Bäumen.
+§ 14
+Begriff des landwirtschaftlichen Betriebes (§ 43)
+Als landwirtschaftlicher Betrieb gilt eine aus Land und Gebäulichkeiten beste-
 
 1
 
@@ -168,23 +168,19 @@ Fassung vom 13. Oktober 1980 (GS 27.571), in Kraft seit 1. Januar 1981.
 Heute: § 34 Absatz 1. Änderung vom 25. Juni 1986 (GS 29.316) des Steuer- und Finanzgesetzes.
 Heute: § 34 Absatz 1. Änderung vom 25. Juni 1986 (GS 29.316) des Steuer- und Finanzgesetzes.
 Aufgehoben am 8. Januar 1998 (GS 33.1), mit Wirkung ab 1. Juli 1998 (GS 33.213).
-Fassung vom 16. Dezember 1998 (GS 33.484), in Kraft seit 1. Januar 1999.
+Aufgehoben am 2. November 2006 (GS 36.11), mit Wirkung ab 1. Januar 2007.
 
-69 - 1.9.2002
+78 - 1.1.2007
 
 331.1
 
 4
 
-§ 14
-Begriff des landwirtschaftlichen Betriebes (§ 43)
-Als landwirtschaftlicher Betrieb gilt eine aus Land und Gebäulichkeiten bestehende Einheit, die geeignet ist, einem Landwirt (Eigentümer oder Pächter) und
+hende Einheit, die geeignet ist, einem Landwirt (Eigentümer oder Pächter) und
 seiner Familie als Lebenszentrum und Grundlage für den Betrieb eines landwirtschaftlichen Gewerbes zu dienen.
 2
 Als landwirtschaftlich genutzt gelten auch Grundstücke, aus deren Bewirtschaftung der Steuerpflichtige einen erheblichen Teil seines Erwerbseinkommens
 erzielt. Das Nähere bestimmt der Regierungsrat.
-1
-
 § 15
 Ertragswert von Grund und Boden (§ 43)
 Als Ertragswert der nicht landwirtschaftlich genutzten Grundstücke gilt derjenige
@@ -199,6 +195,7 @@ Der Regierungsrat setzt für die nach Absatz 2 vorzunehmende Ertragswertberechnu
 
 § 16
 Ertragswert der Gebäude (§ 43)
+1
 Als Ertragswert der Gebäude gilt der zu 6–8% kapitalisierte Bruttoertrag. In
 Ausnahmefällen kann ein höherer oder niedrigerer Kapitalisierungssatz angewendet werden. Der Kapitalisierungssatz bemisst sich nach Alter, Ausbau und
 Zustand des Gebäudes.
@@ -215,12 +212,11 @@ durch Berücksichtigung der Nutzungsintensität Rechnung zu tragen.
 Der Ertragswert landwirtschaftlicher Gebäude ist nach Zimmereinheiten (Wohngebäude) und nach Grossviehplätzen (Ökonomiegebäude) festzusetzen.
 6
 Das Nähere1 bestimmt der Regierungsrat.
-
-1
-
 § 17
 Verkehrswert von Grund und Boden (§ 43)
 Als Verkehrswert von Grund und Boden gilt der in der Flur unter normalen Umständen im Durchschnitt erzielte Preis der ersten 15 der letzten 17 Jahre vor der
+Neuschätzung. Auf die Lage und auf die Verwendungs- und Verkaufsmöglichkeiten ist Rücksicht zu nehmen.
+
 1
 
 SGS 331.11
@@ -229,49 +225,30 @@ SGS 331.11
 
 6
 
-Neuschätzung. Auf die Lage und auf die Verwendungs- und Verkaufsmöglichkeiten ist Rücksicht zu nehmen.
+§ 18
+Verkehrswert der Gebäude (§ 43)
+Als Verkehrswert der Gebäude gilt grundsätzlich der durchschnittliche Brandversicherungswert der ersten 15 der letzten 17 Jahre vor der Neuschätzung.
 
 4.
 
 5
 
-§ 18
-Verkehrswert der Gebäude (§ 43)
-Als Verkehrswert der Gebäude gilt grundsätzlich der durchschnittliche Brandversicherungswert der ersten 15 der letzten 17 Jahre vor der Neuschätzung.
 § 19
 Bewertung der Wertpapiere (§ 46)
-1
 Als Kurswert für Wertpapiere mit regelmässiger Notierung gilt der Durchschnitt
 der bezahlten Kurse oder Geldkurse im letzten Monat vor Beginn der Veranlagungsperiode.
 2
 Für die Schätzung des Verkehrswertes der nicht regelmässig vor- oder ausserbörslich gehandelten Wertpapiere sind in der Regel die in der Wegleitung der
 Eidgenössischen Steuerverwaltung aufgestellten Bewertungsrichtlinien anzuwenden.
+
+1
+
 § 20
 Schuldenabzug (§ 48)
 Besitzt der Steuerpflichtige Vermögen ausserhalb des Kantons Basel-Landschaft,
 so ist er verpflichtet, die erforderlichen Angaben für die proportionale Schuldenverteilung auf einem besonderen Formular zu machen und dieses der Steuererklärung beizulegen.
 
 3.
-
-Steuern der juristischen Personen
-
-§ 21
-Verdeckte Gewinnausschüttungen (§ 53 Ib)
-Als verdeckte Gewinnausschüttungen gelten namentlich
-a. Kapital-, Miet- und Pachtzinse, soweit sie von den landesüblichen Ansätzen
-abweichen;
-b. der Verzicht auf die übliche Gegenleistung bei Gewährung von Darlehen
-oder anderen Leistungen;
-c. übersetzte Entschädigungen für Arbeitsleistungen;
-d. vom Unternehmen ausgerichtete übersetzte Ruhegehälter;
-in allen Fällen jedoch nur, wenn der Begünstigte oder eine diesem nahestehende
-Person am Unternehmen massgeblich finanziell beteiligt ist.
-§ 22
-Buchgewinne auf Grundstücken (§§ 53 Ia und 23 IV)
-Buchgewinne, die bei der Veräusserung von zum Geschäftsbetrieb gehörenden
-Grundstücken entstehen, unterliegen in der Höhe der steuerlich anerkannten
-Abschreibungen der ordentlichen Einkommens- bzw. Ertragssteuer.
-69 - 1.9.2002
 
 331.1
 Quellensteuer1
@@ -294,6 +271,26 @@ Verteilen sich die zusammengerechneten Gewinne und Verluste auf mehrere
 Gemeinden, so hat die Steuerverwaltung den sich aus der Zusammenrechnung
 ergebenden Steuerbetrag im Verhältnis zu den Steuerbeträgen aufzuteilen, die
 sich für jede Gemeinde bei getrennter Besteuerung ergeben würden.
+
+Steuern der juristischen Personen
+
+§ 21
+Verdeckte Gewinnausschüttungen (§ 53 Ib)
+Als verdeckte Gewinnausschüttungen gelten namentlich
+a. Kapital-, Miet- und Pachtzinse, soweit sie von den landesüblichen Ansätzen
+abweichen;
+b. der Verzicht auf die übliche Gegenleistung bei Gewährung von Darlehen
+oder anderen Leistungen;
+c. übersetzte Entschädigungen für Arbeitsleistungen;
+d. vom Unternehmen ausgerichtete übersetzte Ruhegehälter;
+in allen Fällen jedoch nur, wenn der Begünstigte oder eine diesem nahestehende
+Person am Unternehmen massgeblich finanziell beteiligt ist.
+§ 22
+Buchgewinne auf Grundstücken (§§ 53 Ia und 23 IV)
+Buchgewinne, die bei der Veräusserung von zum Geschäftsbetrieb gehörenden
+Grundstücken entstehen, unterliegen in der Höhe der steuerlich anerkannten
+Abschreibungen der ordentlichen Einkommens- bzw. Ertragssteuer.
+
 § 25
 Berechnung der Besitzesdauer (§ 80 III)
 Bei der Bestimmung der Besitzesdauer ist für den Erwerb und die Veräusserung
@@ -315,6 +312,8 @@ des Steuer- und Finanzgesetzes;
 2
 3
 4
+
+78 - 1.1.2007
 
 Ergänzung vom 11. Januar 2001 (GS 34.11), rückwirkend in Kraft seit 1. Januar 2001.
 Ergänzung vom 11. Januar 2001 (GS 34.11), rückwirkend in Kraft seit 1. Januar 2001.
@@ -378,7 +377,7 @@ der kantonalen Steuerverwaltung zu bearbeiten sind.
 Ergänzung vom 23. Juni 1994 (GS 31.683), in Kraft seit 1. Januar 1995.
 Ergänzung vom 23. Juni 1994 (GS 31.683), in Kraft seit 1. Januar 1995.
 
-69 - 1.9.2002
+78 - 1.1.2007
 
 331.1
 
@@ -419,6 +418,9 @@ b. bei Gebäuden
 wenn der durchschnittliche Brandversicherungswert gemäss § 18 mehr als
 70% über oder unter dem Brandversicherungswert derjenigen Bemessungsperiode liegt, die der letzten allgemeinen Katasterschätzung zugrunde gelegt
 worden ist.
+2
+
+Eine allgemeine Neuschätzung aufgrund erheblicher Veränderung des Ver-
 
 1
 2
@@ -431,18 +433,16 @@ Fassung vom 30. Januar 1978 (GS 26.681), in Kraft seit 1. Januar 1978.
 331.1
 
 9
-2
-
-Eine allgemeine Neuschätzung aufgrund erheblicher Veränderung des Verkehrswertes ist auf den 1. Januar 1983 vorzunehmen.1
 
 10
 
 331.1
 
-Fünfter Abschnitt: Weitere Bestimmungen
+kehrswertes ist auf den 1. Januar 1983 vorzunehmen.1
 § 40
+2
 
-§ 312
+§ 31
 Katasterschätzung 1983
 1
 Die auf den 1. Januar 1983 in Kraft zu setzende Neuschätzung ist durch einen
@@ -479,7 +479,6 @@ nähere Kenntnis von den Staatssteuerakten haben, können im Hinblick auf ihre
 Parteistellung im Rechtsmittelverfahren (§§ 122–134 des Steuer- und Finanzgesetzes) in diese jederzeit Einsicht nehmen bzw. sie zur Einsichtnahme herausverlangen.
 § 41
 Interkommunale Steuerausscheidung (§ 187)
-1
 Für die Ausscheidung der Gemeindesteuern der natürlichen und juristischen
 Personen sind die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung sinngemäss anwendbar, soweit im folgenden nicht
 etwas anderes bestimmt wird.
@@ -500,8 +499,11 @@ aktenmässig feststeht, dass beide Gemeinden auf ihrem Standpunkt beharren
 und dadurch eine Doppelbesteuerung entstünde.
 5
 Der Steuerpflichtige kann sich innert 30 Tagen nach der Zustellung der Steuerrechnung durch die später veranlagende Gemeinde bei der kantonalen Steuerverwaltung beschweren, sofern eine tatsächliche Doppelbesteuerung vorliegt.
+1
+
 § 421
 
+Fünfter Abschnitt: Weitere Bestimmungen
 1
 2
 3
@@ -516,7 +518,12 @@ GS 28.20, SGS 331.13
 Aufgehoben am 19. Oktober 1981 (GS 27.772), mit Wirkung ab 1. Januar 1982.
 Aufgehoben am 23. Juni 1982 (GS 28.169), mit Wirkung ab 1. Januar 1983.
 
-69 - 1.9.2002
+78 - 1.1.2007
+
+§ 43
+b. an die Gemeinden
+1
+Der Kanton vergütet den Gemeinden
 
 1
 
@@ -528,27 +535,21 @@ Aufgehoben am 22. Februar 2001 (GS 34.207), mit Wirkung ab 1. April 2002.
 
 331.1
 
-§ 43
-b. an die Gemeinden
-Der Kanton vergütet den Gemeinden
 a.–c. ...1
 d. für die Veranlagung und den Einzug der Staats- und Wehrsteuer der ambulanten Steuerpflichtigen gemäss § 107 Absatz 3 des Steuer- und Finanzgesetzes für jede Veranlagung 1 Fr. zuzüglich 5% des eingegangenen Steuerbetrages.
 
-4.
+5.
 
-die Vollziehungsverordnung vom 21. Mai 1953/22. Juni 1959 zum kantonalen
-Gesetz vom 21. Mai 1953/22. Juni 1959 über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen finanziellen Verhältnissen
-und an Alterswohnungen ...1
 die Vollziehungsverordnung vom 21. Mai 1953 zum kantonalen Gesetz vom
 21. Mai 1953 über die Beitragsleistung an Umbauten und Sanierungen zur
-Beschaffung zusätzlichen billigen Wohnraumes ...2
+Beschaffung zusätzlichen billigen Wohnraumes ...1
 die Vollziehungsverordnung vom 8. Juni 1964 zum Gesetz vom 9. Dezember
 1963 über die Ausrichtung von Mietzinsbeiträgen an kinderreiche Familien
-und Betagte in bescheidenen finanziellen Verhältnissen ...3
+und Betagte in bescheidenen finanziellen Verhältnissen ...2
 
 11
 
-1
+6.
 
 2
 
@@ -558,10 +559,6 @@ Pflichten nicht nachkommen. Die Bestimmungen des § 15 des Gemeindegesetzes blei
 3
 Verändert sich der Geldwert in erheblichem Umfang, so ist der Regierungsrat
 befugt, die in Absatz 1 festgelegten Ansätze den neuen Verhältnissen anzupassen.
-
-5.
-
-6.
 
 § 46
 Inkrafttreten
@@ -587,6 +584,9 @@ Nachfolgende Erlasse werden wie folgt geändert
 den Zivilschutz vom 23. März 1962 ...3
 3. der Landratsbeschluss vom 10. April 1961 über die Subventionierung von
 Projektierungsarbeiten ...4
+4. die Vollziehungsverordnung vom 21. Mai 1953/22. Juni 1959 zum kantonalen
+Gesetz vom 21. Mai 1953/22. Juni 1959 über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen finanziellen Verhältnissen
+und an Alterswohnungen ...5
 
 1
 
@@ -594,18 +594,18 @@ Projektierungsarbeiten ...4
 2
 3
 4
+5
 
 Aufgehoben am 23. Juni 1982 (GS 28.169), mit Wirkung ab 1. Januar 1983.
 GS 23.411 (§ 15 Absatz 1), Verordnung aufgehoben (GS 27.259).
 GS 23.51, SGS 1150 (§ 17 Absatz 1)
 GS 21.731, SGS 1190 (§ 1 Absatz 3)
+GS 20.614, SGS 1254 (§ 10)
 
-69 - 1.9.2002
+78 - 1.1.2007
 
 1
 2
-3
 
-GS 20.614, SGS 1254 (§ 10)
 GS 20.625, SGS 1258 (§ 7)
 GS 25.554, SGS 1261 (§ 8)
