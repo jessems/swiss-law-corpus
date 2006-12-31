@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordinanza del 5 dicembre 2003 sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20050601-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione civile
 520.11
 
 (OPCi)
-del 5 dicembre 2003 (Stato 17 maggio 2005)
+del 5 dicembre 2003 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
@@ -279,8 +279,7 @@ secondo le prescrizioni emanate dall’Ufficio federale.
 2 Essi
 
 controllano periodicamente la prontezza operativa e la manutenzione del
-materiale acquisito dalla Confederazione secondo le prescrizioni emanate
-dall’Ufficio federale.
+materiale acquisito dalla Confederazione secondo le prescrizioni emanate dall’Ufficio federale.
 
 Capitolo 4: Costruzioni di protezione
 Sezione 1: Rifugi
@@ -624,14 +623,7 @@ Protezione della popolazione e protezione civile
 le condizioni non sono state rispettate; l’inosservanza dev’essere constatata
 mediante decisione passata in giudicato.
 
-4 Se rifiuta di assumere una parte o la totalità delle spese suppletive, l’Ufficio fede-
-
-rale è tenuto a motivare la sua decisione. Contro tale decisione può essere fatta
-opposizione entro trenta giorni dalla notifica.
-5 Se, in caso di opposizione, mantiene il rifiuto di assumere una parte o la totalità
-
-delle spese suppletive, l’Ufficio federale emana una nuova decisione motivata e
-indicante i rimedi giuridici.
+4 e 5 ...4
 6 Il diritto all’assunzione delle spese suppletive da parte della Confederazione deca-
 
 de se i lavori di costruzione non sono iniziati entro due anni dall’accettazione della
@@ -674,8 +666,6 @@ prontezza operativa degli impianti di protezione in caso di conflitto armato.
 forfettario può essere tenuto in sospeso fintanto che non sono stati eliminati.
 3 L’Ufficio federale può rifiutare di versare i sussidi forfettari se:
 
-10
-
 a.
 
 il Cantone non adempie i suoi doveri secondo l’articolo 35;
@@ -689,16 +679,23 @@ c.
 le condizioni non vengono rispettate; l’inosservanza dev’essere constatata
 mediante decisione passata in giudicato.
 
+4 e 5 ...5
+4
+
+5
+
+10
+
+Abrogati dal n. II 41 dell'O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. II 41 dell'O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+
 520.11
 
 Ordinanza
-
-4 Se rifiuta di versare i sussidi forfettari, l’Ufficio federale è tenuto a motivare la sua
-
-decisione. Contro il rifiuto di versare il sussidio forfettario può essere fatta opposizione entro trenta giorni dalla notifica.
-5 Se, in caso di opposizione, mantiene il rifiuto di versare il sussidio forfettario,
-
-l’Ufficio federale emana una nuova decisione motivata e indicante i rimedi giuridici.
 
 Sezione 3: Disposizioni comuni
 Art. 37
@@ -781,8 +778,6 @@ Diritto previgente: abrogazione
 
 Sono abrogate:
 
-4
-5
 6
 7
 8
@@ -790,47 +785,49 @@ Sono abrogate:
 10
 11
 12
+13
+14
 
 12
 
 a.
 
-l’ordinanza del 19 ottobre 19944 sulla protezione civile;
+l’ordinanza del 19 ottobre 19946 sulla protezione civile;
 
 b.
 
-l’ordinanza del 29 novembre 19965 concernente il personale di riserva della
+l’ordinanza del 29 novembre 19967 concernente il personale di riserva della
 protezione civile;
 
 c.
 
-l’ordinanza del 19 ottobre 19946 concernente il calcolo forfettario dei sussidi
+l’ordinanza del 19 ottobre 19948 concernente il calcolo forfettario dei sussidi
 federali per la protezione civile;
 
 d.
 
-l’ordinanza del 27 novembre 19787 sull’edilizia di protezione civile;
+l’ordinanza del 27 novembre 19789 sull’edilizia di protezione civile;
 
 e.
 
-l’ordinanza del 19 ottobre 19948 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
+l’ordinanza del 19 ottobre 199410 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
 
 f.
 
-l’ordinanza del 19 ottobre 19949 concernente le classi di funzione e il soldo
+l’ordinanza del 19 ottobre 199411 concernente le classi di funzione e il soldo
 nella protezione civile;
 
 g.
 
-l’ordinanza del 19 ottobre 199410 sui controlli nella protezione civile;
+l’ordinanza del 19 ottobre 199412 sui controlli nella protezione civile;
 
 h.
 
-l’ordinanza del 19 ottobre 199411 concernente l’esonero dal servizio di protezione civile;
+l’ordinanza del 19 ottobre 199413 concernente l’esonero dal servizio di protezione civile;
 
 i.
 
-l’ordinanza del 19 ottobre 199412 sull’elenco del materiale della protezione
+l’ordinanza del 19 ottobre 199414 sull’elenco del materiale della protezione
 civile.
 
 [RU 1994 2646, 1997 2779 n. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1,

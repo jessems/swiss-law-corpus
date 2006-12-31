@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Verordnung vom 5. Dezember 2003 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20050601-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 520.11
 
 (Zivilschutzverordnung, ZSV)
-vom 5. Dezember 2003 (Stand am 17. Mai 2005)
+vom 5. Dezember 2003 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
@@ -615,19 +615,13 @@ d.
 
 Bedingungen und Auflagen nicht eingehalten worden sind; die Nichteinhaltung muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
-4 Verweigert das Bundesamt die Übernahme der Mehrkosten ganz oder teilweise, so
-
-muss es dies begründen. Gegen den Entscheid kann innerhalb von 30 Tagen nach
-Eröffnung Einsprache erhoben werden.
-5 Wird Einsprache erhoben und hält das Bundesamt an seinem Entscheid fest, so
-
-erlässt es eine begründete und mit einer Rechtsmittelbelehrung versehene Verfügung.
+4 und 5 ...4
 6 Der Anspruch auf Übernahme der Mehrkosten durch den Bund ist verwirkt, wenn
 
 die Realisierung des Bauvorhabens nicht innerhalb von zwei Jahren seit der Zusicherung der Kostenübernahme begonnen wird.
-7 Eine Zusicherung kann vor Ablauf der Frist auf begründetes Gesuch hin um weite-
+7 Eine Zusicherung kann vor Ablauf der Frist auf begründetes Gesuch hin um wei-
 
-re zwei Jahre erneuert werden. In diesem Fall sind die zum Zeitpunkt der Verlängerung gültigen Vorgaben massgebend.
+tere zwei Jahre erneuert werden. In diesem Fall sind die zum Zeitpunkt der Verlängerung gültigen Vorgaben massgebend.
 Art. 34
 
 Schlusskontrollen bei neuen und erneuerten Schutzanlagen
@@ -664,6 +658,8 @@ Pauschalbeitrags bis zur Behebung der Mängel ausgesetzt werden.
 
 3 Das Bundesamt kann den Pauschalbeitrag verweigern, wenn:
 
+4
+
 10
 
 a.
@@ -675,6 +671,10 @@ b.
 die Eigentümer und Eigentümerinnen ihren Verpflichtungen nach Artikel 38
 nicht nachkommen;
 
+Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+
 Zivilschutzverordnung
 
 c.
@@ -684,13 +684,7 @@ c.
 Bedingungen und Auflagen nicht eingehalten werden; die Nichteinhaltung
 muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
-4 Verweigert das Bundesamt die Ausrichtung des Pauschalbeitrags, so muss es dies
-
-begründen. Gegen eine Verweigerung eines Pauschalbeitrags kann innerhalb von
-30 Tagen nach Eröffnung Einsprache erhoben werden.
-5 Wird Einsprache erhoben und hält das Bundesamt an der Verweigerung fest, so
-
-erlässt es eine begründete und mit einer Rechtsmittelbelehrung versehene Verfügung.
+4 und 5 ...5
 
 3. Abschnitt: Gemeinsame Bestimmungen
 Art. 37
@@ -735,6 +729,12 @@ Schutzbauten dürfen nur so weit zivilschutzfremd genutzt werden, als sie späte
 unmittelbar nach einem Entscheid zur Verstärkung des Bevölkerungsschutzes im
 Hinblick auf einen bewaffneten Konflikt betriebsbereit gemacht werden können.
 
+5
+
+Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+
 11
 
 520.11
@@ -774,40 +774,39 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-4
-5
 6
 7
 8
 9
+10
+11
 
 12
 
 a.
 
-die Zivilschutzverordnung vom 19. Oktober 19944;
+die Zivilschutzverordnung vom 19. Oktober 19946;
 
 b.
 
-die Verordnung vom 29. November 19965 über die Personalreserve im
+die Verordnung vom 29. November 19967 über die Personalreserve im
 Zivilschutz;
 
 c.
 
-die Verordnung vom 19. Oktober 19946 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
+die Verordnung vom 19. Oktober 19948 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
 
 d.
 
-die Schutzbautenverordnung vom 27. November 19787;
+die Schutzbautenverordnung vom 27. November 19789;
 
 e.
 
-die Verordnung vom 19. Oktober 19948 über Schutzumfang und Schutzgrad
-der Zivilschutzbauten;
+die Verordnung vom 19. Oktober 199410 über Schutzumfang und Schutzgrad der Zivilschutzbauten;
 
 f.
 
-die Verordnung vom 19. Oktober 19949 über die Funktionsstufen und Soldansätze im Zivilschutz;
+die Verordnung vom 19. Oktober 199411 über die Funktionsstufen und Soldansätze im Zivilschutz;
 
 [AS 1994 2646, 1997 2779 Ziff. II 33 2833 Art. 67, 1998 2677, 1999 4 Art. 28 Abs. 1,
 2002 723 Anhang 2 Ziff. 6]
@@ -823,15 +822,15 @@ Zivilschutzverordnung
 
 g.
 
-die Verordnung vom 19. Oktober 199410 über das Kontrollwesen im Zivilschutz;
+die Verordnung vom 19. Oktober 199412 über das Kontrollwesen im Zivilschutz;
 
 h.
 
-die Verordnung vom 19. Oktober 199411 über die Befreiung von der Schutzdienstleistung;
+die Verordnung vom 19. Oktober 199413 über die Befreiung von der Schutzdienstleistung;
 
 i.
 
-die Verordnung vom 19. Oktober 199412 über die Materialliste des Zivilschutzes.
+die Verordnung vom 19. Oktober 199414 über die Materialliste des Zivilschutzes.
 
 Art. 43
 
@@ -839,9 +838,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-10
-11
 12
+13
+14
 
 [AS 1994 2688, 1998 2678]
 [AS 1994 2741, 1995 787, 1998 220]
