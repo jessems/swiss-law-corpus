@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.3"
 title: "Gesetz über das Halten von Hunden und die Hundesteuer"
 lang: "de"
-version: "1981-01-01"
-source: "https://www.lexfind.ch/tolv/69409/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/69410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13579"
 format: "pdf"
 ---
@@ -25,24 +25,19 @@ Art. 1
 Hundehaltung
 
 1
-
 Hunde sind so zu halten, dass der Schutz von Mensch und Tier sowie der
 öffentlichen und privaten Anlagen gewährleistet ist.
-
 2
-
 Die Hundhalter haben ihre Hunde so zu beaufsichtigen, dass sie keine
 Personen und Tiere anfallen oder durch unzumutbares Gebell oder auf
 andere Weise belästigen, und so zu warten, dass sie keine Anlagen, wie
 Trottoirs, Geh- und Wanderwege, fremde Gärten, Parkanlagen, Kinderspielplätze sowie landwirtschaftliche Kulturen während der Vegetationszeit,
 verunreinigen.
-
 3
 
 Die Einwohner- bzw. Bezirksgemeinderäte können durch Verordnung
 weitergehende Vorschriften über die Hundehaltung erlassen, insbesondere
 über die Hygiene, Wartung, Beaufsichtigung und Betretverbote.
-
 4
 
 Die Vorschriften der Tierseuchen- und Jagdgesetzgebung bleiben vorbehalten.
@@ -59,13 +54,13 @@ Art. 3
 Strafbestimmungen
 
 Zuwiderhandlungen gegen dieses Gesetz oder die gestützt darauf
-erlassenen Vorschriften werden mit Haft oder Busse bestraft.
+erlassenen Vorschriften werden mit Busse bestraft.4
 Art. 4
 
 Änderung bisherigen Rechts
 
 Art. 14 des Gesetzes über den Vollzug des Bundesgesetzes betreffend die
-Bekämpfung von Tierseuchen vom 14. September 19694 wird wie folgt
+Bekämpfung von Tierseuchen vom 14. September 19695 wird wie folgt
 geändert:
 «Alle Hunde im Alter von über 5 Monaten haben ein Halsband mit der
 Kontrollmarke zu tragen. Die Hundehalter haben die Kontrollmarke alljährlich
@@ -82,7 +77,7 @@ Art. 5
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz betreffend die Erhebung einer Hundetaxe vom 28. April 18895
+Das Gesetz betreffend die Erhebung einer Hundetaxe vom 28. April 18896
 wird aufgehoben.
 Art. 6
 
@@ -91,23 +86,27 @@ Vollzugsbeginn
 1
 
 Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat,
-wann dieses Gesetz in Kraft tritt.6
-
+wann dieses Gesetz in Kraft tritt.7
 2
 
 1
+
 2
 3
 4
 5
 6
+7
 
 Er wird mit dem Vollzug beauftragt.
 
-LB XVII, 78
+LB XVII, 78; geändert durch das Einführungsgesetz zur Änderung des
+Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
 SR 916.40
-LB XIII, 1
-LB XII, 173; ersetzt durch LB XXV, 295 (Art. 12)
+GDB 101
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 14.)
+LB XII, 173; ersetzt durch Art. 12 des EG zum Tierseuchengesetz, GDB 818.1
 LB II, 244
 Der Bundesrat hat Art. 4 dieses Gesetzes am 27. Dezember 1979 genehmigt, worauf
 der Regierungsrat diesen Artikel rückwirkend ab 1. Januar 1979 in Kraft gesetzt hat. Im
