@@ -5,23 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 814.014
 Ordonnance
-sur les émoluments de l’Office fédéral de l’environnement,
-des forêts et du paysage
-(Ordonnance sur les émoluments de l’OFEFP)
-du 3 juin 2005 (Etat le 23 août 2005)
+sur les émoluments de l’Office fédéral de l’environnement
+(Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)1
+du 3 juin 2005 (Etat le 1er janvier 2007)
 
 Le Conseil fédéral suisse,
-vu l’art. 48, al. 2, de la loi fédérale du 7 octobre 1983 sur la protection
-de l’environnement1,
-vu l’art. 55, al. 2, de la loi fédérale du 24 janvier 1991 sur la protection des eaux2,
-vu l’art. 25 de la loi du 21 mars 2003 sur le génie génétique3,
+vu l’art. 48, al. 2, de la loi fédérale du 7 octobre 1983 sur la protection de
+l’environnement2,
+vu l’art. 55, al. 2, de la loi fédérale du 24 janvier 1991 sur la protection des eaux3,
+vu l’art. 25 de la loi fédérale du 21 mars 2003 sur le génie génétique4,
+vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
+l’administration5,6
 arrête:
 Art. 1
 
@@ -32,12 +33,12 @@ Objet
 décisions (actes administratifs):
 a.
 
-de l’Office fédéral de l’environnement, des forêts et du paysage (OFEFP), et
+de l’Office fédéral de l’environnement (OFEV)7; et
 
 b.
 
-des organisations et personnes de droit public ou privé chargées par
-l’OFEFP de l’exécution (autres organes d’exécution).
+des organisations et personnes de droit public ou privé chargées par l’OFEV
+de l’exécution (autres organes d’exécution).
 
 2 Les actes administratifs concernant l’octroi de subventions fédérales sont exclus.
 3 Les dispositions spéciales sur les émoluments sont réservées.
@@ -46,37 +47,47 @@ Art. 2
 
 Ordonnance générale sur les émoluments
 
-Pour autant que la présente ordonnance ne contienne aucune réglementation spéciale, l’ordonnance générale du 8 septembre 2004 sur les émoluments4 est applicable.
-Art. 3
-
-Perception d’émoluments par d’autres organes d’exécution
-
-1 Si l’OFEFP transfère une tâche à un autre organe d’exécution, ce dernier facture
-
-lui-même les émoluments, décide dans les cas de contestations relatifs aux coûts et
-se charge de l’encaissement. L’OFEFP peut décider, au moment du transfert d’une
-tâche d’exécution, qu’il facture lui-même les émoluments, notamment lorsque
-l’autre organe d’exécution n’est pas en mesure de les percevoir.
+Pour autant que la présente ordonnance ne contienne aucune réglementation spéciale, l’ordonnance générale du 8 septembre 2004 sur les émoluments8 est applicable.
 
 RO 2005 2603
 1
-RS 814.01
+Nouvelle teneur selon le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de
+l’OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05).
 2
-RS 814.20
+RS 814.01
 3
-RS 814.91
+RS 814.20
 4
+RS 814.91
+5
+RS 172.010
+6
+Nouvelle teneur selon le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de
+l’OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05).
+7
+Nouvelle expression selon le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05). Il a été tenu compte
+de cette modification dans tout le présent texte.
+8
 RS 172.041.1
 
 1
 
 814.014
+Art. 3
 
 Protection de l'équilibre écologique
 
-2 L’OFEFP et l’autre organe d’exécution conviennent de la part des émoluments que
+Perception d’émoluments par d’autres organes d’exécution
 
+1 Si l’OFEV transfère une tâche à un autre organe d’exécution, ce dernier facture lui-
+
+même les émoluments, décide dans les cas de contestations relatifs aux coûts et se
+charge de l’encaissement. L’OFEV peut décider, au moment du transfert d’une tâche
+d’exécution, qu’il facture lui-même les émoluments, notamment lorsque l’autre
+organe d’exécution n’est pas en mesure de les percevoir.
+2 L’OFEV et l’autre organe d’exécution conviennent de la part des émoluments que
 l’autre organe d’exécution peut utiliser pour couvrir ses propres investissements.
+
 Art. 4
 
 Calcul des émoluments
@@ -127,57 +138,64 @@ occasionne un investissement exceptionnel.
 l’émolument de base peut être facturé en sus des débours.
 3 Les suppléments d’émoluments doivent être motivés et indiqués séparément.
 
+2
+
+Emoluments de l'OFEV
+
 Art. 7
+
+814.014
 
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-5
-6
-
-2
-
 a.
 
 l’ordonnance du 29 novembre 1995 sur les émoluments de l’Office fédéral
 de l’environnement, des forêts et du paysage pour les prestations fournies et
-les décisions prises en relation avec l’ordonnance sur les substances5;
+les décisions prises en relation avec l’ordonnance sur les substances9;
 
 b.
 
 l’ordonnance du 15 octobre 2001 fixant les émoluments pour les prestations
-relevant de l’ordonnance sur la dissémination dans l’environnement6.
-
-[RO 1996 272, 2000 548]
-[RO 2001 2877]
-
-Emoluments de l'OFEFP
+relevant de l’ordonnance sur la dissémination dans l’environnement10.
 
 Art. 8
-
-814.014
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 25 août 1999 sur la dissémination dans l’environnement7
+1. Ordonnance du 25 août 1999 sur la dissémination dans l’environnement11
 Section 6 (art. 36 à 39)
 Abrogée
-2. Ordonnance du 28 février 2001 sur la protection des végétaux8
+2. Ordonnance du 28 février 2001 sur la protection des végétaux12
 Art. 48, al. 6
 ...
+Art. 8a13
+
+Disposition transitoire relative à la modification du 22 novembre 2006
+
+Les prestations qui ont été fournies avant l’entrée en vigueur de la modification du
+22 novembre 2006 de la présente ordonnance mais qui n’ont pas encore été facturées
+sont soumises au nouveau droit.
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-7
-8
+9
+10
+11
+12
+13
 
+[RO 1996 272, 2000 548]
+[RO 2001 2877]
 RS 814.911
 RS 916.20. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Introduit par le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
+en vigueur depuis le 1er janv. 2007 (RS 730.05).
 
 3
 
@@ -185,56 +203,70 @@ RS 916.20. La modification mentionnée ci-dessous est insérée dans ladite ordo
 
 Protection de l'équilibre écologique
 
-Annexe9
+Annexe14
 (art. 4, al. 1, let. a et b)
 
 Taux d’émoluments fixes et tarif-cadre
-Francs
+francs
 
 1.
 
-Prises de position en cas de consultation et approbations
-selon les actes législatifs suivants:
-– loi fédérale du 1er juillet 1966 sur la protection de la
-nature et du paysage10 (art. 3, al. 4)
-– loi fédérale du 21 décembre 1948 sur l’aviation11
-(art. 42, al. 3)
-– ordonnance du 14 novembre 1973 sur l’aviation12
-(art. 86, al. 1)
-– loi fédérale du 7 octobre 1983 sur la protection de
-l’environnement13 (art. 41, al. 2)
-– ordonnance du 19 octobre 1988 relative à l’étude de
-l’impact sur l’environnement14 (art. 12, al. 2)
-– loi fédérale du 24 janvier 1991 sur la protection des eaux15
-(art. 35, al. 3, et 48, al. 1)
-– loi fédérale du 21 mars 2003 sur le génie génétique16
-(art. 21, al. 1)
-– ordonnance du 25 août 1999 sur la dissémination dans
-l’environnement17 (art. 24, al. 1)
-– ordonnance du 25 août 1999 sur l’utilisation confinée18
-(art. 17, al. 1 et 3, et 18, al. 1)
-– ordonnance du DFI du 26 juin 1995 sur les générateurs
-d’aérosols19 (art. 13, al. 1)
-– ordonnance du 23 juin 1999 sur les produits
-phytosanitaires20 (art. 9, al. 5, et 10, al. 3)
+Prises de position en cas de consultations et approbations
+Le tarif et le tarif-cadre des émoluments qui s’applique aux
+prises de position et aux approbations conformes aux actes
+législatifs énumérés ci-après sont les suivants:
+a. prises de position nécessitant peut d’investissement
 
-9
-10
-11
-12
-13
+200
+
+b. prises de position nécessitant un investissement important
+
+2 000
+
+c. prises de position nécessitant
+un investissement très important
+
+20 000
+
+–
+
+selon l’investissement,
+mais au maximum
+
+loi fédérale du 1er juillet 1966 sur la protection
+de la nature et du paysage15 (art. 3, al. 4)
+
+– loi fédérale du 21 décembre 1948 sur l’aviation16
+(art. 42, al. 3)
+– ordonnance du 14 novembre 1973 sur l’aviation17
+(art. 86, al. 1)
+– loi fédérale du 7 octobre 1983 sur la protection
+de l’environnement18 (art. 41, al. 2)
+– ordonnance du 19 octobre 1988 relative à l’étude
+de l’impact sur l’environnement19 (art. 12, al. 2)
+– loi fédérale du 24 janvier 1991 sur la protection des eaux20
+(art. 35, al. 3 et 48, al. 1)
+– loi fédérale du 21 mars 2003 sur le génie génétique21
+(art. 21, al. 1)
+– ordonnance du 25 août 1999 sur la dissémination
+dans l’environnement22 (art. 24, al. 1)
+
 14
+
 15
 16
 17
 18
 19
 20
+21
+22
 
 4
 
 Mise à jour selon le ch. II 3 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de
-déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
+déchets (RS 814.610) et le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments
+de l’OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05; RO 2007 2267).
 RS 451
 RS 748.0
 RS 748.01
@@ -243,40 +275,35 @@ RS 814.011
 RS 814.20
 RS 814.91
 RS 814.911
-RS 814.912
-RS 817.045.1
-[RO 1999 2045 2748 annexe 5 ch. 4, 2003 4793 ch. I 6 5421, 2004 627 4089, 2005 81.
-RO 2005 3035 art. 68]. Voir actuellement l’O du 18 mai 2005 (RS 916.161).
 
-Emoluments de l'OFEFP
+Emoluments de l'OFEV
 
 814.014
 
-Francs
+francs
 
 –
 
-ordonnance du 10 janvier 2001 sur les engrais21
-(art. 18, al. 3)
+ordonnance du 25 août 1999 sur l’utilisation confinée23
+(art. 17, al. 1 et 3, et art. 18, al. 1)
 
+– ordonnance du 18 mai 2005 sur les produits
+phytosanitaires24 (art. 56, al. 1 à 4)
+– ordonnance du 10 janvier 2001 sur les engrais25
+(art. 18, al. 3 et 30, al. 1 et 2)
 – ordonnance du 28 février 2001 sur la protection
-des végétaux22 (art. 7, al. 2)
+des végétaux26 (art. 7, al. 2)
 – ordonnance du 26 mai 1999 sur les aliments pour
-animaux23 (art. 26, al. 2)
-– ordonnance du 27 juin 1995 sur les épizooties24
+animaux27 (art. 26, al. 2 et 3)
+– ordonnance du 27 juin 1995 sur les épizooties28
 (art. 279, al. 1)
 – ordonnance du 20 avril 1988 concernant l’importation,
 le transit et l’exportation d’animaux et de produits
-d’animaux25 (art. 25, al. 3, let. e, et 50, al. 2, let. c)
-– loi fédérale du 4 octobre 1991 sur les forêts26
+d’animaux29 (art. 25, al. 3, let. e et 50, al. 2, let. c)
+– loi fédérale du 4 octobre 1991 sur les forêts30
 (art. 49, al. 2)
-– loi fédérale du 21 juin 1991 sur la pêche27 (art. 21, al. 4)
-a. prises de position nécessitant peu d’investissement
-b. prises de position nécessitant un investissement
-important
-c. prises de position nécessitant un investissement très
-important
-
+– loi fédérale du 21 juin 1991 sur la pêche31
+(art. 21, al. 4)
 2.
 
 Révocation de décisions de subventionnement
@@ -284,31 +311,35 @@ Révocation de décisions de subventionnement
 2a.
 
 Actes administratifs selon l’ordonnance du 22 juin 2005 sur
-les mouvements de déchets28:
+les mouvements de déchets32:
 a. autorisation d’exporter des déchets
-b. retrait de 20 documents de suivi électroniques ou plus par
-an, par document de suivi
 
-21
-22
+350–2 500
+
+b. accord d’importer des déchets
+
+350–2500
+
+c. fourniture de 50 documents de suivi électroniques ou plus
+par année civile, par document de suivi
+
 23
 24
 25
 26
 27
 28
+29
+30
+31
+32
 
-200
-2000
-selon
-l’investissement, mais au
-maximum
-20 000
 500
 
-350–2 500
-0,90
+0.40
 
+RS 814.912
+RS 916.161
 RS 916.171
 RS 916.20
 RS 916.307
@@ -324,12 +355,12 @@ RS 814.610
 
 Protection de l'équilibre écologique
 
-Francs
+francs
 
 3.
 
 Actes administratifs selon l’ordonnance du 25 août 1999
-sur la dissémination dans l’environnement29:
+sur la dissémination dans l’environnement33:
 a. autorisation de disséminations expérimentales
 
 1000–20 000
@@ -337,7 +368,7 @@ a. autorisation de disséminations expérimentales
 b. surveillance de disséminations expérimentales,
 par demi-journée et par personne
 
-600
+600–
 
 c. autorisation de mise dans le commerce
 
@@ -350,14 +381,14 @@ d. décision relative à d’autres mesures
 4.
 
 Contrôle de la gestion du matériel forestier de reproduction
-selon l’ordonnance du 30 novembre 1992 sur les forêts30
+selon l’ordonnance du 30 novembre 1992 sur les forêts34
 
 200– 1 000
 
 5.
 
 Autorisations selon l’ordonnance du 29 février 1988 sur la
-chasse31
+chasse35
 
 500
 
@@ -365,7 +396,7 @@ chasse31
 
 Autorisation pour l’introduction de poissons et d’écrevisses
 étrangers au pays ou à la région selon l’ordonnance
-du 24 novembre 1993 relative à la loi fédérale sur la pêche32
+du 24 novembre 1993 relative à la loi fédérale sur la pêche36
 
 500
 
@@ -376,10 +407,41 @@ par personne et par jour
 
 7.
 
-29
-30
-31
-32
+900
+
+francs par station
+et par an
+
+8.
+
+Travaux administratifs dans le domaine de l’hydrologie
+(art. 57 de la LF du 24 janv. 1991 sur la protection des
+eaux37, art. 13 de la LF du 21 juin 1991 sur l’aménagement
+des cours d’eau38 et art. 26 de l’O du 2 nov. 1994 sur
+l’aménagement des cours d’eau39):
+
+8.1
+
+Fourniture de données hydrologiques
+
+8.1.1
+
+Abonnement
+Fourniture hebdomadaire
+– limnigrammes
+– exemplaires supplémentaires
+Fourniture mensuelle
+– émolument de base
+supplément pour
+– limnigrammes, thermogrammes ou graphiques NADUF
+
+33
+34
+35
+36
+37
+38
+39
 
 6
 
@@ -387,5 +449,213 @@ RS 814.911
 RS 921.01
 RS 922.01
 RS 923.01
+RS 814.20
+RS 721.100
+RS 721.100.1
 
-–900
+540
+24
+140
+96
+
+814.014
+
+Emoluments de l'OFEV
+
+francs par station
+et par an
+
+– exemplaires supplémentaires
+– moyennes journalières ou horaires, ou chroniques sous
+forme numérique
+Fourniture, dès qu’ils sont disponibles, de résultats
+de jaugeages
+– émolument de base
+supplément par jaugeage
+
+24
+12
+70
+15
+francs
+
+8.1.2
+
+8.1.3
+
+8.2
+
+8.3
+
+Fournitures de documents sans abonnement
+Emolument de base par commande
+supplément pour
+– tableaux de valeurs P, Q, T, S
+– tableaux hauteur-débit, tableaux NADUF
+– résultats de jaugeages
+– limnigrammes mensuels
+(mois entier ou partiel)
+– limnigrammes, thermogrammes
+ou graphiques NADUF
+
+70
+par tableau
+par tableau
+par mesure
+
+3
+6
+3
+
+par mois
+
+10
+
+par graphique
+
+3
+
+Fourniture de données sous forme numérique ou
+de représentation graphique
+Emolument de base par commande
+supplément par station, paramètre et année
+– pour moyennes journalières, moyennes mensuelles et
+valeurs extrêmes, supplément par station, paramètre et mois
+– pour moyennes horaires ou chroniques, par statistiques
+des valeurs extrêmes selon procédure standard
+– par chronique
+supplément pour traitement des données, graphiques et
+compilations
+Fourniture de données de stations de mesure
+Raccordement au système d’alarme-crue
+Abonnement par station et par an
+Abonnement téléphonique pour la transmission de mesures
+– numérique (avec modem) par station et par an
+Utilisation en commun de stations de mesure avec matériel
+du client et fourniture du signal de mesure
+– par station et par an
+Fourniture de prévisions de niveaux d’eau et de débits
+Abonnement annuel aux prévisions journalières par fax
+– pour la transmission en Suisse
+– pour la transmission vers les pays limitrophes
+
+100
+1
+1
+15
+tarif horaire
+tarif horaire
+800
+540
+1100
+
+3980
+4160
+7
+
+814.014
+
+Protection de l'équilibre écologique
+
+francs
+
+Abonnement annuel aux prévisions par fax avec
+transmission seulement en cas de crue déterminée,
+selon exigences du client
+Fourniture de prévisions par fax pour une durée limitée:
+– émolument de base par commande
+– supplément par prévision
+8.4
+
+300–1500
+tarif horaire
+100
+15
+
+Jaugeages
+Réalisation de jaugeages
+supplément par jaugeage
+– matériel de jaugeage, selon méthode
+– évaluation et tableau des résultats, selon méthode
+supplément par jour
+– remorque de jaugeage complète
+
+8.5
+
+Utilisation du canal d’étalonnage
+
+8.5.1
+
+Etalonnage de moulinets hydrométriques
+Mode de fixation du moulinet
+
+130–800
+160–450
+200
+
+en francs, étalonnage jusqu’à la vitesse de
+1,0 m/s
+
+2,5 m/s
+
+5,0 m/s
+
+8,0 m/s
+
+10,0 m/s
+
+Micromoulinet
+140.–
+sur perche profilée
+Ø 20 mm, 40/20 mm,
+60/25 mm
+Ø 75/35 mm
+Ø 210/40 mm
+au centre d’un croisillon
+profilé
+suspendu à un câble avec
+saumon ou flotteur
+
+175.–
+204.–
+258.–
+525.–
+
+246.–
+374.–
+414.–
+726.–
+
+500.–
+540.–
+805.–
+
+562.–
+602.–
+915.–
+
+525.–
+
+726.–
+francs
+
+8.5.2
+
+8.5.3
+
+8
+
+Etalonnage d’appareils de mesure à induction
+v = 3,5 m/s
+v < 3,5 m/s
+Pour chaque certificat d’étalonnage supplémentaire
+Utilisation du service d’étalonnage à d’autres fins
+Utilisation du service d’étalonnage et des installations,
+y compris l’intervention d’un collaborateur de l’office,
+par jour (9 heures max.)
+
+325
+140–325
+9
+
+1280
