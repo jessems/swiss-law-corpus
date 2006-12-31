@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/688"
 title: "Ordonnance du 27 octobre 2004 sur les produits du tabac et les produits contenant des succédanés de tabac destinés à être fumés (Ordonnance sur le tabac, OTab)"
 short: "OTab"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des succédanés de tabac destinés à être fumés
 817.06
 
 (Ordonnance sur le tabac, OTab)
-du 27 octobre 2004 (Etat le 13 décembre 2005)
+du 27 octobre 2004 (Etat le 12 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 21, al. 2, et 37, de la loi fédérale du 9 octobre 1992
@@ -30,7 +30,7 @@ Dispositions générales
 
 Art. 12
 
-Objet
+Objet et autre droit applicable3
 
 1 La présente ordonnance s’applique aux produits du tabac et aux produits contenant
 
@@ -47,10 +47,10 @@ c.
 
 la publicité et la remise aux consommateurs.
 
-2 Les chapitres 5 à 7 de l’ordonnance du 23 novembre 2005 sur les denrées alimen-
+2 A moins que la présente ordonnance n’en dispose autrement, les produits du tabac
 
-taires et les objets usuels (ODAlOUs)3 et les ordonnances du DFI afférentes sont
-applicables par analogie aux produits du tabac et aux produits contenant des succédanés de tabac.
+et les produits contenant des succédanés de tabac destinés à être fumés sont également régis par l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les
+objets usuels (ODAlOUs)4 et par les ordonnances du DFI afférentes, avec les restrictions de l’art. 1, al. 3, ODAlOUs.5
 Art. 2
 
 Définitions
@@ -61,6 +61,27 @@ a.
 tabac: les feuilles ou les parties de feuilles ou de côtes des plantes Nicotiana
 tabacum L. et Nicotiana rustica L.;
 
+RO 2004 4533
+1
+RS 817.0
+2
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
+3
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5161).
+4
+RS 817.02
+5
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5161).
+
+1
+
+817.06
+
+Police des denrées alimentaires et de divers objets usuels
+
 b.
 
 tabac brut: le tabac séché, fermenté ou traité selon d’autres procédés industriels usuels;
@@ -70,25 +91,10 @@ c.
 tabac reconstitué (ou tabac homogénéisé): les feuilles, les produits en forme
 de feuilles ou les flocons fabriqués à partir de tabac brut finement moulu
 puis aggloméré ou à partir des déchets propres de fabrication traités de la
-
-RO 2004 4533
-1
-RS 817.0
-2
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
-alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
-3
-RS 817.02
-
-1
-
-817.06
-
-Police des denrées alimentaires et de divers objets usuels
-
 même façon, dans lesquels les parties végétales ne sont plus identifiables
 macroscopiquement; le tabac reconstitué contient 70 % masse au moins de
 tabac brut dans la matière sèche;
+
 d.
 
 produits du tabac: les produits composés en tout ou en partie de tabac et
@@ -159,6 +165,13 @@ e.
 3 En vertu de l’al. 2, let c, l’OFSP peut, en accord avec le requérant et aux frais de
 
 celui-ci, faire appel à des experts externes et exiger d’autres documents d’appréciation (p. ex. un rapport d’analyse).
+
+2
+
+Ordonnance sur le tabac
+
+817.06
+
 4 L’autorisation n’est délivrée qu’à des personnes domiciliées ou ayant leur siège
 social en Suisse. D’autres personnes doivent avoir en Suisse un représentant qui se
 chargera de déposer la demande et d’assumer la responsabilité de l’application des
@@ -167,12 +180,6 @@ prescriptions.
 5 Dans le libellé de l’autorisation, l’OFSP fixe la dénomination spécifique et les
 
 mises en garde appropriées pour le produit.
-2
-
-Ordonnance sur le tabac
-
-817.06
-
 6 L’autorisation est limitée à 10 ans au maximum. Elle expire si aucune demande de
 
 renouvellement n’est déposée avant son échéance.
@@ -206,36 +213,40 @@ Substances utilisées pour la fabrication des produits du tabac
 
 brut, ne contiennent que les substances suivantes, et ce dans la limite des pourcentages indiqués (les proportions se rapportent à la matière sèche du produit fini, à
 l’exclusion d’éventuelles enveloppes en matériaux étrangers au tabac):
-a.
+a.6 ingrédients sapides: en quantité totale ne dépassant pas 15 % masse, s’il
+s’agit de tabac coupé ou roulé, 20 % masse, s’il s’agit de tabac pour pipe à
+eau, 70 % masse; sont définis comme tels:
+1. les arômes au sens de l’annexe 3, ch. 24, de l’ordonnance du DFI du
+23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)7,
+2. la Folia liatris; la teneur totale en coumarine ne peut dépasser 0,1 %
+masse,
 
-4
-5
 6
 7
 
-ingrédients sapides: en quantité totale ne dépassant pas 15 % masse et, s’il
-s’agit de tabac coupé ou roulé, 20 % masse; sont définis comme tels:
-1.4 les arômes au sens de l’annexe 3, ch. 24, de l’ordonnance du DFI du
-23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)5,
-2. la Folia liatris; la teneur totale en coumarine ne dépasse pas 0,1 %
-masse,
-3. les sortes de sucre, le miel et les épices, ainsi que toute autre partie inoffensive des plantes et leurs extraits,
-4.6 les édulcorants au sens de l’annexe 1, section c, ch. 1, de l’ordonnance
-du DFI du 23 novembre 2005 sur les additifs (OAdd)7, à l’exception du
-sucralose E955 et du sel d’aspartame-acésulfame E962;
-
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
-alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5161).
 RS 817.022.21
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
-alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
-RS 817.022.31
 
 3
 
 817.06
 
 Police des denrées alimentaires et de divers objets usuels
+
+3.
+4.
+
+8
+9
+
+4
+
+les sucres, le miel et les épices, ainsi que toute autre partie inoffensive
+des plantes et leurs extraits,
+les édulcorants au sens de l’annexe 1, section c, ch. 1, de l’ordonnance
+du DFI du 23 novembre 2005 sur les additifs (OAdd)8, à l’exception du
+sucralose E955 et du sel d’aspartame-acésulfame E962;
 
 b.
 
@@ -270,9 +281,19 @@ calcium, acide sorbique et ses sels de potassium et de calcium et
 ester éthylique ou propylique de l’acide parahydroxybenzoïque et
 ses sels de sodium, jusqu’à 5 g par kilogramme chacun
 – 2(thiazolyl-4-)-2-benzimidazole et acide formique, jusqu’à 1,5 g
-par kilogramme chacun;
+par kilogramme chacun,
+3.9 pour le tabac pour pipe à eau:
+– acide propionique jusqu’à 5 g par kilogramme;
+
+RS 817.022.31
+Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5161).
+
+Ordonnance sur le tabac
 
 e.
+
+817.06
 
 adhésifs et liants: les agents gélifiants et épaississants conformément à
 l’annexe 3 OAdd, ainsi que gélatine, gomme laque, collodion, éthylcellulose, acétylcellulose, hydroxyéthylcellulose, hydroxyéthylméthylcellulose,
@@ -280,20 +301,14 @@ hydroxypropylguar et glyoxal; en outre, pour les colles d’enveloppes: dispersi
 
 2 La proportion des substances énumérées à l’al. 1, let. a à e, rapportée à la matière
 
-sèche du produit fini, ne doit pas dépasser 25 % masse dans les cigarettes, les cigares
-et les articles similaires pour fumeurs, et 30 % masse dans les autres produits du
-tabac; les enveloppes en matériaux étrangers au tabac ne sont pas prises en compte.
+sèche du produit fini, ne peut dépasser 25 % masse dans les cigarettes, les cigares et
+les articles similaires pour fumeurs, 80 % masse dans le tabac pour pipe à eau et
+30 % masse dans les autres produits du tabac; les enveloppes en matériaux étrangers
+au tabac ne sont pas prises en compte.10
 3 Sur demande motivée, l’OFSP peut autoriser d’autres substances. L’autorisation
 
 est limitée dans le temps et publiée dans la Feuille officielle suisse du commerce.
-
-4
-
-Ordonnance sur le tabac
-
 Art. 7
-
-817.06
 
 Apprêt des cigares
 
@@ -304,7 +319,7 @@ de petites quantités d’extrait de bois de campêche, de bois jaune, de baies 
 2 En
 
 outre, les colorants admis dans les denrées alimentaires conformément à
-l’annexe 1, section a, de l’ordonnance du 27 mars 2002 sur les additifs (OAdd)8,
+l’annexe 1, section a, de l’ordonnance du 27 mars 2002 sur les additifs (OAdd)11,
 peuvent être utilisés pour égaliser la coloration.
 Art. 8
 
@@ -334,8 +349,24 @@ Laboratoire d’essais et méthodes de mesure
 cigarettes doivent être réalisées par un laboratoire d’essais:
 a.
 
+10
+11
+12
+
 accrédité en Suisse selon les dispositions de l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation9;
+sur l’accréditation et la désignation12;
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5161).
+[RO 2002 1201, 2004 1843 3039, 2005 1065. RO 2005 6191 art. 7]. Voir actuellement
+l’O du 23 nov. 2005 sur les additifs (RS 817.022.31).
+RS 946.512
+
+5
+
+817.06
+
+Police des denrées alimentaires et de divers objets usuels
 
 b.
 
@@ -366,19 +397,6 @@ reconnues.
 une liste des normes techniques susceptibles de concrétiser les exigences relatives au
 processus de mesures, avec leurs titres et la référence ou l’adresse à laquelle il est
 possible de se les procurer.
-8
-9
-
-[RO 2002 1201, 2004 1843 3039, 2005 1065. RO 2005 ... art. 7]. Voir actuellement l’O
-du 23 nov. 2005 sur les additifs (RS 817.022.31).
-RS 946.512
-
-5
-
-817.06
-
-Police des denrées alimentaires et de divers objets usuels
-
 Art. 10
 
 Obligation de déclarer
@@ -413,6 +431,13 @@ cigarette.
 2 Les données toxicologiques des additifs utilisés, avec et sans combustion, doivent
 
 être indiquées pour autant qu’elles soient connues de la personne soumise à déclaration.
+
+6
+
+Ordonnance sur le tabac
+
+817.06
+
 3 Les indications doivent être adressées à l’OFSP dans toutes les langues officielles
 
 et sous une forme électronique se prêtant à la publication, une fois par année, au plus
@@ -429,26 +454,11 @@ Indications obligatoires
 
 Lors de la remise au consommateur, chaque unité de conditionnement de produits du
 tabac doit porter les indications suivantes:
-a.10 la dénomination spécifique visée à l’art. 2, al. 1, let. a, OEDAl11;
+a.13 la dénomination spécifique visée à l’art. 2, al. 1, let. a, OEDAl14;
 b.
 
-10
-11
-12
-
-6
-
-la raison sociale du fabricant au sens de l’art. 16, al. 1, let. b, de la loi fédérale du 21 mars 1969 sur l’imposition du tabac12 ou le numéro de revers
+la raison sociale du fabricant au sens de l’art. 16, al. 1, let. b, de la loi fédérale du 21 mars 1969 sur l’imposition du tabac15 ou le numéro de revers
 attribué par la Direction générale des douanes;
-
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
-alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
-RS 817.022.21
-RS 641.31
-
-Ordonnance sur le tabac
-
-817.06
 
 c.
 
@@ -487,6 +497,10 @@ b.
 
 3 Les mises en garde complémentaires sont les suivantes:
 
+13
+14
+15
+
 a.
 
 «Fumer, c’est vivre moins longtemps.»;
@@ -507,6 +521,16 @@ d.
 e.
 
 «Protégez les enfants: ne fumez pas en leur présence.»;
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
+RS 817.022.21
+RS 641.31
+
+7
+
+817.06
+
+Police des denrées alimentaires et de divers objets usuels
 
 f.
 
@@ -551,12 +575,6 @@ cune apparaisse régulièrement sur les unités de conditionnement.
 
 phies en couleurs ou d’autres illustrations montrant et expliquant les conséquences
 du tabagisme sur la santé. Le Département fédéral de l’intérieur (DFI) fixe dans une
-7
-
-817.06
-
-Police des denrées alimentaires et de divers objets usuels
-
 ordonnance les illustrations et leur combinaison avec les mises en garde complémentaires. Il peut décider de l’obligation d’intégrer d’autres indications visuelles
 (p. ex. logos, numéros de téléphone, sites Internet) relatives à la prévention du tabagisme.
 6 Toute unité de conditionnement de produits du tabac non destinés à être fumés
@@ -586,7 +604,13 @@ substances nocives
 indiquées sur une des faces latérales du paquet de cigarettes.
 2 Ces indications couvrent au moins 15 % de cette surface.
 
+8
+
+Ordonnance sur le tabac
+
 Art. 15
+
+817.06
 
 Emplacement et taille des mises en garde
 
@@ -613,14 +637,7 @@ paquet.
 
 dont la surface la plus visible dépasse 75 cm2, la superficie des mises en garde est
 d’au moins 26,25 cm2 pour chaque face.
-
-8
-
-Ordonnance sur le tabac
-
 Art. 16
-
-817.06
 
 Présentation des indications relatives aux substances nocives et
 des mises en garde
@@ -664,6 +681,13 @@ Protection contre la tromperie
 1 Les dénominations, les indications et les illustrations figurant sur l’emballage ou
 
 utilisées dans les annonces ou la publicité pour les produits du tabac doivent correspondre aux faits. Elles ne doivent pas induire en erreur quant à la nature, à la provenance, à la fabrication, à la composition, au mode de production ou aux effets.
+
+9
+
+817.06
+
+Police des denrées alimentaires et de divers objets usuels
+
 2 Toute mention publicitaire suggérant un quelconque effet bénéfique des produits
 
 du tabac sur la santé est interdite.
@@ -691,12 +715,7 @@ c.
 
 sur le matériel scolaire (cartables, trousses, stylos, etc.);
 
-9
-
-817.06
 d.
-
-Police des denrées alimentaires et de divers objets usuels
 
 sur les supports publicitaires remis aux jeunes à titre gratuit tels que T-shirts,
 casquettes, fanions, ballons de plage;
@@ -729,9 +748,21 @@ Art. 20
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 1er mars 1995 sur le tabac13 est abrogée.
+1 L’ordonnance du 1er mars 1995 sur le tabac16 est abrogée.
 2 L’ordonnance du 1er mars 1995 concernant les émoluments perçus pour le contrôle
-des denrées alimentaires14 est modifiée comme suit:
+des denrées alimentaires17 est modifiée comme suit:
+
+16
+17
+
+10
+
+[RO 1995 1659, 1998 148]
+[RO 1995 1759, 2002 679 ch. I et II, 2004 1115. RO 2005 5451 annexe 2 ch. I 8]
+
+Ordonnance sur le tabac
+
+817.06
 
 Annexe, let. B. ch. 4
 ...
@@ -757,19 +788,7 @@ mière fois d’ici au 30 septembre 2005.
 produits destinés à être fumés et contenant des succédanés de tabac doivent faire
 l’objet d’une demande de renouvellement à déposer d’ici au 31 octobre 2005. Jusqu’à ce que la décision soit prise quant à cette autorisation, ces produits peuvent être
 remis aux consommateurs conformément au droit en vigueur jusqu’ici.
-13
-14
-
-10
-
-[RO 1995 1659, 1998 148]
-[RO 1995 1759, 2002 679 ch. I et II, 2004 1115. RO 2005 5451 annexe 2 ch. I 8]
-
-Ordonnance sur le tabac
-
 Art. 22
-
-817.06
 
 Entrée en vigueur
 
