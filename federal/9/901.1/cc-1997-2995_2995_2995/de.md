@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG)"
 short: "IHG"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,8 +19,8 @@ Bundesgesetz
 vom 21. März 1997 (Stand am 20. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 22quater und 31bis Absatz 3 Buchstabe c der
-Bundesverfassung1,
+gestützt auf die Artikel 22quater und 31bis Absatz 3 Buchstabe c
+der Bundesverfassung1,
 nach Einsicht in die Botschaft des Bundesrates vom 28. Februar 19962,
 beschliesst:
 
@@ -409,10 +409,15 @@ jenen der Regionalpolitik.
 eidgenössischen Räte darüber.
 
 5. Abschnitt: Rechtsschutz
-Art. 24
-Verfügungen des Bundesamtes sowie letztinstanzliche kantonale Entscheide unterliegen der Beschwerde an die Rekurskommission des Eidgenössischen Volkswirtschaftsdepartements.
+Art. 245
+Verfügungen des Bundesamtes sowie letztinstanzliche kantonale Entscheide unterliegen der Beschwerde an das Bundesverwaltungsgericht.
+
+5
 
 6
+
+Fassung gemäss Anhang Ziff. 122 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Investitionshilfe für Berggebiete - BG
 
@@ -423,7 +428,7 @@ Art. 25
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 28. Juni 19745 über Investitionshilfe für Berggebiete wird
+Das Bundesgesetz vom 28. Juni 19746 über Investitionshilfe für Berggebiete wird
 aufgehoben.
 Art. 26
 
@@ -432,10 +437,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 19986
+Datum des Inkrafttretens: 1. Januar 19987
 
-5
 6
+7
 
 [AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang
 Ziff. 43]
@@ -447,7 +452,7 @@ BRB vom 26. Nov. 1997; AS 1997 3001
 
 Wirtschaftliche Entwicklung
 
-Anhang7
+Anhang8
 (Art. 2)
 
 Das Berggebiet nach Artikel 2 umfasst folgende Regionen:
@@ -482,7 +487,7 @@ Kiesental
 Gemeinden: Aeschlen, Arni (BE), Biglen, Bleiken bei Oberdiessbach, Bowil, Brenzikofen,
 Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mirchel, Niederhünigen, Oberdiessbach, Oberhünigen, Oberthal, Schlosswil, Walkringen, Zäziwil.
 
-7
+8
 
 8
 
@@ -525,8 +530,6 @@ Gemeinden: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Ob
 Gruyère
 Gemeinden: Bas-Intyamon, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères, Haut-Intyamon, Hauteville, Jaun, La Roche, Le Pâquier (FR), Marsens, Morlon, Pont-en-Ogoz, Pont-la-Ville, Riaz,
 Sâles, Sorens, Vaulruz, Villarvolard, Vuadens.
-Glâne-Veveyse
-Gemeinden: Attalens, Auboranges, Billens-Hennens, Bossonnens, Chapelle (Glâne), ChâtelSt-Denis, Ecublens (FR), Granges (Veveyse), Grangettes, La Folliaz, La Verrerie, Le Châtelard, Le Flon, Massonnens, Mézières (FR), Montet (Glâne), Remaufens, Romont, Rue, Saint-
 
 9
 
@@ -534,7 +537,8 @@ Gemeinden: Attalens, Auboranges, Billens-Hennens, Bossonnens, Chapelle (Glâne),
 
 Wirtschaftliche Entwicklung
 
-Martin (FR), Semsales, Siviriez, Ursy, Villorsonnens, Vuarmarens, Vuisternens-devantRomont.
+Glâne-Veveyse
+Gemeinden: Attalens, Auboranges, Billens-Hennens, Bossonnens, Chapelle (Glâne), ChâtelSt-Denis, Ecublens (FR), Granges (Veveyse), Grangettes, La Folliaz, La Verrerie, Le Châtelard, Le Flon, Massonnens, Mézières (FR), Montet (Glâne), Remaufens, Romont, Rue, SaintMartin (FR), Semsales, Siviriez, Ursy, Villorsonnens, Vuarmarens, Vuisternens-devantRomont.
 Haute-Sarine
 Gemeinden: Arconciel, Ependes (FR), Farvagny, Ferpicloz, Le Glèbe, Le Mouret, Rossens
 (FR), Senèdes, Treyvaux, Vuisternens-en-Ogoz.
@@ -570,9 +574,6 @@ Prättigau
 Gemeinden: Conters im Prättigau, Fanas, Fideris, Furna, Grüsch, Jenaz, Klosters-Serneus,
 Küblis, Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina,
 Valzeina.
-Schanfigg
-Gemeinden: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist,
-Praden, St. Peter, Tschiertschen.
 
 10
 
@@ -580,6 +581,9 @@ Investitionshilfe für Berggebiete - BG
 
 901.1
 
+Schanfigg
+Gemeinden: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist,
+Praden, St. Peter, Tschiertschen.
 Mittelbünden
 Gemeinden: Alvaneu, Alvaschein, Bergün/Bravuogn, Bivio, Brienz/Brinzauls, Churwalden,
 Cunter, Filisur, Lantsch/Lenz, Malix, Marmorera, Mon, Mulegns, Parpan, Riom-Parsonz,
@@ -612,14 +616,6 @@ Corticiasca, Gravesano, Isone, Lugaggia, Medeglia, Mezzovico-Vira, Origlio, Pont
 Rivera, Sigirino, Sonvico, Torricella-Taverne, Valcolla, Villa Luganese.
 Pays-d’Enhaut
 Gemeinden: Château-d’Oex, Rossinière, Rougemont.
-Nord Vaudois
-Gemeinden: Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bofflens, Bonvillars, Bretonnières,
-Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Corcelles-près-Concise, Croy, Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier,
-Giez, Grandevent, Grandson, Gressy, Juriens, La Praz, L’Abergement, Les Clées, Lignerolle,
-Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens (VD),
-Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey,
-Ste-Croix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe, Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe,
-Vuiteboeuf, Yverdon-les-Bains, Yvonand.
 
 11
 
@@ -627,6 +623,13 @@ Vuiteboeuf, Yverdon-les-Bains, Yvonand.
 
 Wirtschaftliche Entwicklung
 
+Nord Vaudois
+Gemeinden: Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bofflens, Bonvillars, Bretonnières,
+Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Corcelles-près-Concise, Croy, Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier,
+Giez, Grandevent, Grandson, Gressy, Juriens, La Praz, L’Abergement, Les Clées, Lignerolle,
+Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens (VD),
+Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey, SteCroix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe,
+Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf, Yverdon-les-Bains, Yvonand.
 Vallée de Joux
 Gemeinden: L’Abbaye, Le Chenit, Le Lieu.
 Goms
@@ -660,11 +663,6 @@ Gemeinden: Aigle, Bex, Champéry, Chessel, Collombey-Muraz, Corbeyrier, Evionnaz
 Lavey-Morcles, Leysin, Massongex, Mex (VS), Monthey, Noville, Ollon, Ormont-Dessous,
 Ormont-Dessus, Port-Valais, Rennaz, Roche (VD), St-Gingolph, St-Maurice, Troistorrents,
 Val-d’Illiez, Vérossaz, Villeneuve, Vionnaz, Vouvry, Yvorne.
-Centre-Jura
-Gemeinden: Brot-Plamboz, Cormoret, Courtelary, La Brévine, La Chaux-de-Fonds, La Chauxdu-Milieu, La Ferrière, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel, Mont-Tramelan, Renan (BE), Sonvilier, St-Imier, Tramelan,
-Villeret.
-Val-de-Travers
-Gemeinden: Boveresse, Buttes, Couvet, Fleurier, La Côte-aux-Fées, Les Bayards, Les Verrières, Môtiers (NE), Noiraigue, St-Sulpice (NE), Travers.
 
 12
 
@@ -672,6 +670,11 @@ Investitionshilfe für Berggebiete - BG
 
 901.1
 
+Centre-Jura
+Gemeinden: Brot-Plamboz, Cormoret, Courtelary, La Brévine, La Chaux-de-Fonds, La Chauxdu-Milieu, La Ferrière, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel, Mont-Tramelan, Renan (BE), Sonvilier, St-Imier, Tramelan,
+Villeret.
+Val-de-Travers
+Gemeinden: Boveresse, Buttes, Couvet, Fleurier, La Côte-aux-Fées, Les Bayards, Les Verrières, Môtiers (NE), Noiraigue, St-Sulpice (NE), Travers.
 Val-de-Ruz
 Gemeinden: Boudevilliers, Brot-Dessous, Cernier, Chézard-St-Martin, Coffrane, Dombresson,
 Enges, Engollon, Fenin-Vilars-Saules, Fontainemelon, Fontaines (NE), Le Pâquier (NE), Les

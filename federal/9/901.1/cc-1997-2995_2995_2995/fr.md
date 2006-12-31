@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Loi fédérale du 21 mars 1997 sur l'aide aux investissements dans les régions de montagne (LIM)"
 short: "LIM"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20060701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -167,7 +167,7 @@ d.
 maintenir, moderniser et développer les infrastructures de base dans des
 communes ou des sous-régions désignées en vertu de l’art. 17, al. 2, let. c.
 
-Aide aux investissements dans les régions de montagne - LF
+Aide aux investissements dans les régions de montagne – LF
 
 Art. 7
 
@@ -296,7 +296,7 @@ l’organisation du Département fédéral de l’économie – RS 172.216.1)
 (voir RO 2000 187 art. 9).
 FF 1991 IV 205
 
-Aide aux investissements dans les régions de montagne - LF
+Aide aux investissements dans les régions de montagne – LF
 
 Art. 17
 
@@ -306,7 +306,8 @@ Programme d’action pluriannuel
 
 1 L’organisme de développement régional établit, sur la base du programme régional
 
-de développement, un programme d’action pluriannuel qu’il met à jour chaque année.
+de développement, un programme d’action pluriannuel qu’il met à jour chaque
+année.
 2 Le programme d’action pluriannuel:
 
 a.
@@ -342,9 +343,7 @@ confient à des experts dans le cadre de l’élaboration ou de la révision du 
 
 c.
 
-les frais de l’organisme de développement régional et de son secrétariat
-occasionnés par la mise en œuvre du programme de développement et du
-programme d’action pluriannuel;
+les frais de l’organisme de développement régional et de son secrétariat occasionnés par la mise en œuvre du programme de développement et du programme d’action pluriannuel;
 
 d.
 
@@ -423,14 +422,18 @@ Section 5
 
 Voies de droit
 
-Art. 24
-Les recours contre les décisions de l’office et contre les décisions cantonales prises
-en dernière instance sont portés devant la commission de recours du Département
-fédéral de l’économie.
+Art. 246
+Les décisions de l’office et les décisions cantonales prises en dernière instance
+peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
 
 6
 
-Aide aux investissements dans les régions de montagne - LF
+6
+
+Nouvelle teneur selon le ch. 122 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+Aide aux investissements dans les régions de montagne – LF
 
 Section 6
 
@@ -443,7 +446,7 @@ Abrogation du droit en vigueur
 901.1
 
 La loi fédérale du 28 juin 1974 relative à l’aide en matière d’investissements dans
-les régions de montagne6 est abrogée.
+les régions de montagne7 est abrogée.
 Art. 26
 
 Référendum et entrée en vigueur
@@ -451,10 +454,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 19987
+Date de l’entrée en vigueur: 1er janvier 19988
 
-6
 7
+8
 
 [RO 1975 392, 1980 1798, 1985 387, 1991 857 appendice ch. 24,
 1992 288 annexe ch. 43]
@@ -466,7 +469,7 @@ ACF du 26 nov. 1997 (RO 1997 3001).
 
 Développement économique
 
-Annexe8
+Annexe9
 (art. 2)
 
 Les régions de montagne au sens de l’art. 2 sont les régions
@@ -494,8 +497,7 @@ Communes: Adelboden, Frutigen, Kandergrund, Kandersteg, Reichenbach im Kandertal
 Thun-Innertport
 Communes: Aeschi bei Spiez, Amsoldingen, Blumenstein, Buchholterberg, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni, Forst, Heiligenschwendi, Heimberg, Hilterfingen,
 Höfen, Homberg, Horrenbach-Buchen, Kienersrüti, Krattigen, Längenbühl, Niederstocken,
-Oberhofen am Thunersee, Oberlangenegg, Oberstocken, Oberwil im Simmental, Pohlern,
-Reutigen, Schwendibach, Sigriswil, Spiez, Steffisburg, Teuffenthal (BE), Thierachern, Thun,
+Oberhofen am Thunersee, Oberlangenegg, Oberstocken, Oberwil im Simmental, Pohlern, Reutigen, Schwendibach, Sigriswil, Spiez, Steffisburg, Teuffenthal (BE), Thierachern, Thun,
 Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wimmis, Zwieselberg.
 Obersimmental-Saanenland
 Communes: Boltigen, Gsteig, Lauenen, Lenk, Saanen, St. Stephan, Zweisimmen.
@@ -503,7 +505,7 @@ Kiesental
 Communes: Aeschlen, Arni (BE), Biglen, Bleiken bei Oberdiessbach, Bowil, Brenzikofen,
 Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mirchel, Niederhünigen, Oberdiessbach, Oberhünigen, Oberthal, Schlosswil, Walkringen, Zäziwil.
 
-8
+9
 
 8
 
@@ -512,7 +514,7 @@ Mise à jour selon le ch. I des O du 13 déc. 1999 (RO 2000 179), du 9 janv. 200
 l’art. 1 des O du 30 juin 2004 (RO 2004 3439) et du 31 mai 2006, en vigueur depuis
 le 1er juillet 2006 (RO 2006 2359).
 
-Aide aux investissements dans les régions de montagne - LF
+Aide aux investissements dans les régions de montagne – LF
 
 901.1
 
@@ -544,7 +546,8 @@ Glarner Hinterland-Sernftal
 Communes: Betschwanden, Braunwald, Elm, Engi, Haslen, Leuggelbach, Linthal, Luchsingen,
 Matt, Mitlödi, Nidfurn, Rüti (GL), Schwanden (GL), Schwändi, Sool.
 Sense
-Communes: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot, Plaffeien, Plasselb, Rechthalten, Schmitten (FR), St. Antoni, St. Silvester, St. Ursen, Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
+Communes: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot, Plaffeien, Plasselb, Rechthalten, Schmitten (FR), St. Antoni, St. Silvester, St. Ursen, Tafers,
+Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
 Gruyère
 Communes: Bas-Intyamon, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-sur-Montsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville, Haut-Intyamon,
 Jaun, La Roche, Le Pâquier (FR), Marsens, Morlon, Pont-en-Ogoz, Pont-la-Ville, Riaz, Sâles,
@@ -591,16 +594,18 @@ Mutten, Nufenen, Paspels, Pignia, Portein, Pratval, Präz, Rodels, Rongellen, Ro
 Sarn, Scharans, Scheid, Sils im Domleschg, Splügen, Sufers, Tartar, Thusis, Trans, Tschappina, Tumegl/Tomils, Urmein, Zillis-Reischen.
 Prättigau
 Communes: Conters im Prättigau, Fanas, Fideris, Furna, Grüsch, Jenaz, Klosters-Serneus,
-Küblis, Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina, Valzeina.
+Küblis, Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina,
+Valzeina.
 
 10
 
-Aide aux investissements dans les régions de montagne - LF
+Aide aux investissements dans les régions de montagne – LF
 
 901.1
 
 Schanfigg
-Communes: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist, Praden, St. Peter, Tschiertschen.
+Communes: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist,
+Praden, St. Peter, Tschiertschen.
 Mittelbünden
 Communes: Alvaneu, Alvaschein, Bergün/Bravuogn, Bivio, Brienz/Brinzauls, Churwalden,
 Cunter, Filisur, Lantsch/Lenz, Malix, Marmorera, Mon, Mulegns, Parpan, Riom-Parsonz,
@@ -688,7 +693,7 @@ Villeret.
 
 12
 
-Aide aux investissements dans les régions de montagne - LF
+Aide aux investissements dans les régions de montagne – LF
 
 901.1
 
