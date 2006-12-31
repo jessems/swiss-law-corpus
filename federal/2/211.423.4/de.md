@@ -1,0 +1,739 @@
+---
+jurisdiction: "CH"
+sr: "211.423.4"
+eli: "https://fedlex.data.admin.ch/eli/cc/47/109_113_57"
+title: "Pfandbriefgesetz vom 25. Juni 1930 (PfG)"
+short: "PfG"
+lang: "de"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-47-109_113_57-20070101-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Pfandbriefgesetz
+
+211.423.4
+
+(PfG)1
+vom 25. Juni 1930 (Stand am 1. Januar 2007)
+
+Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
+gestützt auf Artikel 64 Absatz 2 der Bundesverfassung2,
+nach Einsicht in eine Botschaft des Bundesrates vom 14. Dezember 19253,
+beschliesst:
+
+Abschnitt I: Die Pfandbriefzentralen
+Art. 1
+I. Aufgabe und
+Ausgaberecht
+
+1 Die Pfandbriefzentralen haben den Zweck, dem Grundeigentümer
+
+langfristige Grundpfanddarlehen zu möglichst gleichbleibendem und
+billigem Zinsfusse zu vermitteln.
+2 Das Recht zur Ausgabe von Pfandbriefen steht zwei Anstalten zu,
+
+nämlich je einer Zentrale der Kantonalbanken und der übrigen Kreditanstalten. Es bleibt den beiden Pfandbriefzentralen vorbehalten,
+sich zu vereinigen.
+Art. 2
+II. Ermächtigung
+
+1 Zur Ausübung des Rechtes der Pfandbriefausgabe ist die Ermächti-
+
+gung des Bundesrates nötig.
+2 Um die Ermächtigung zu erhalten, muss die Zentrale als Aktienge-
+
+sellschaft oder Genossenschaft errichtet sein, mindestens fünf Mitglieder zählen, über ein einbezahltes Grund- oder Stammkapital von
+mindestens 5 Millionen Franken verfügen und ihre Statuten vom
+Bundesrate genehmigen lassen.
+Art. 34
+III. Zentrale der
+Kantonalbanken
+
+Das Recht, Mitglied der Pfandbriefzentrale der Kantonalbanken zu
+sein, hat jede Kantonalbank im Sinne von Artikel 3 Absatz 4 des
+
+BS 2 747
+1
+Fassung des Tit. gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983
+(AS 1982 1876 1878; BBl 1981 III 197).
+2
+[BS 1 3]
+3
+BBl 1925 III 527
+4
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 15. Febr. 1968 (AS 1968
+209 211; BBl 1967 I 625).
+
+1
+
+211.423.4
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Bundesgesetzes vom 8. November 19345 über die Banken und Sparkassen.
+Art. 4
+IV. Zentrale der
+übrigen Kreditanstalten
+
+1 Das Recht, Mitglied der Pfandbriefzentrale der übrigen Banken zu
+
+sein, hat jede Kreditanstalt, die ihren Hauptsitz in der Schweiz hat
+und deren Aktiven nach der letzten, entsprechend den Vorschriften
+des Bundesrates erstellten und veröffentlichten Bilanz zu mehr als 60
+vom Hundert der Bilanzsumme aus Forderungen bestehen, die im inländischen Bodenkreditgeschäft erworben worden sind.
+2 Als im inländischen Bodenkreditgeschäft erworbene Forderungen
+
+gelten inländische Grundpfandforderungen und inländische Pfandbriefe, ferner durch Faustpfand gesicherte Darlehen mit festen
+Schuldsummen und festen Verfallzeiten oder Kündigungsfristen von
+mindestens drei Monaten, sofern das Pfand ausschliesslich aus inländischen Grundpfandforderungen und Pfandbriefen besteht.
+3 Es steht der Pfandbriefzentrale frei, andere Kreditanstalten, sofern
+
+sie ihre Hauptniederlassung in der Schweiz haben, als Mitglieder
+aufzunehmen.
+4 Die Aufnahmebedingungen werden im übrigen durch die Statuten
+
+der Zentrale geregelt.
+Art. 56
+V. Geschäftskreis
+
+5
+6
+
+2
+
+Der Geschäftskreis der Pfandbriefzentralen umfasst:
+1.
+
+die Ausgabe von Pfandbriefen;
+
+2.
+
+die Anlage des Erlöses aus der Pfandbriefausgabe
+a. in Darlehen nach den Artikeln 11 und 12;
+b. bis zu höchstens einem Zehntel in Gülten;
+
+3.
+
+die Anlage des Eigenkapitals in grundpfändlich gesicherten
+Forderungen bis zu zwei Dritteln des Verkehrs-, bei Gülten
+des Ertragswertes des im Inland gelegenen Grundpfandes, in
+nationalbankfähigen Wechseln und Wertpapieren, eigenen
+Pfandbriefen, in laufender oder zeitlich gebundener Rechnung bei ihren Mitgliedern und andern inländischen Banken
+sowie in Grundeigentum für die Unterbringung der eigenen
+Geschäftsräume;
+
+4.
+
+andere kurzfristige Bankgeschäfte nur insoweit, als die Ausgabe der Pfandbriefe und die Gewährung der Darlehen es erfordern.
+
+SR 952.0
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 15. Febr. 1968 (AS 1968
+209 211; BBl 1967 I 625).
+
+Pfandbriefgesetz
+
+211.423.4
+
+Art. 6
+VI. Steuerfreiheit
+
+1 Die Pfandbriefzentralen sind von den direkten Steuern des Bundes,
+
+der Kantone und Gemeinden befreit; die Befreiung erstreckt sich
+nicht auf die direkten Steuern der Kantone und Gemeinden auf dem
+Grundeigentum.
+2 Die Darlehen, die von den Pfandbriefzentralen nach den Artikeln
+
+11 und 12 gewährt werden, und die Zinsen solcher Darlehen unterliegen keiner eidgenössischen Stempelsteuer.
+
+Abschnitt II:
+Die Ausgabe von Pfandbriefen und die Gewährung von
+Darlehen
+Art. 7
+I. Pfandbriefe
+a. Form und Inhalt
+
+1 Die Formen des Pfandbriefes werden durch den Bundesrat festge-
+
+setzt.
+2 Die Pfandbriefe lauten auf den Namen oder den Inhaber und sind
+
+mit auf den Inhaber ausgestellten Zinsscheinen versehen. Zur Übertragung des Pfandbriefes bedarf es in allen Fällen der Übergabe des
+Titels an den Erwerber. Lautet der Titel auf einen bestimmten Namen, so ist die Übertragung auf dem Titel anzumerken und der Erwerber anzugeben.
+Art. 8
+b. Laufzeit und
+Kündigung
+
+1 In jedem Pfandbrief ist die Laufzeit anzugeben. Ist der Pfandbrief
+
+Bestandteil einer durch Auslosung tilgbaren Anleihe, so ist ausserdem der Tilgungsplan anzugeben.7
+2 Die
+
+Pfandbriefzentralen können bei der Emission die vorzeitige
+Rückzahlung des Pfandbriefes vorsehen. In diesem Fall beträgt die
+Kündigungsfrist mindestens drei Monate.8
+
+3 Der Gläubiger kann die vorzeitige Rückzahlung des Pfandbriefes
+
+nicht verlangen.
+Art. 9
+c. Voraussetzung
+der Ausgabe
+
+7
+8
+
+Auf den Pfandbriefen ist vor ihrer Ausgabe von den verantwortlichen Organen zu bescheinigen, dass die gesetzliche Deckung vorhanden ist.
+
+Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982
+1876 1878; BBl 1981 III 197).
+Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982
+1876 1878; BBl 1981 III 197).
+
+3
+
+211.423.4
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Art. 109
+d. Höhe der
+Ausgabe
+
+Die Pfandbriefzentralen dürfen Pfandbriefe nur in solcher Höhe ausgeben, dass der Betrag aller bilanzmässigen Schuldverpflichtungen,
+einschliesslich der Pfandbriefe, das Fünfzigfache des Eigenkapitals
+nicht übersteigt. Die Vollziehungsverordnung umschreibt den Begriff des Eigenkapitals.
+
+II. Darlehen
+a. Bedingungen
+
+1 Die Pfandbriefzentralen gewähren ihren Mitgliedern aus dem Erlö-
+
+Art. 11
+se der Pfandbriefausgabe Darlehen mit Deckung gemäss Artikel 19.
+2 Sie dürfen auch andern Kreditanstalten Darlehen mit Deckung ge-
+
+mäss Artikel 26 gewähren.
+Art. 12
+b. Fälligkeit und
+vorzeitige Rückzahlung
+
+1 Die Fälligkeit der Darlehen muss übereinstimmen mit der Fälligkeit
+
+derjenigen Pfandbriefe, aus deren Erlös die Darlehen gewährt wurden.
+2 Diese Darlehen können vorzeitig zurückbezahlt werden unter der
+
+Bedingung, dass die schuldnerische Anstalt der Pfandbriefzentrale
+an Zahlungsstatt im entsprechenden Betrag Pfandbriefe derselben
+Gattung abliefert wie diejenigen, aus deren Erlös die Darlehen seinerzeit gewährt wurden, und dass sie gleichzeitig der Pfandbriefzentrale den darauf entfallenden, noch nicht getilgten Rest der Ausgabekosten vergütet.
+Art. 13
+III. Verpflichtung gegenüber
+den Grundpfandschuldnern
+
+Die Mitglieder und andern Kreditanstalten, denen die Pfandbriefzentralen Darlehen gewähren, sind verpflichtet, die Vorteile der Pfandbriefausgabe möglichst ihren Grundpfandschuldnern zukommen zu
+lassen.
+
+Abschnitt III: Deckung der Pfandbriefe und Darlehen
+Art. 1410
+I. Deckung der
+Pfandbriefe bei
+den Zentralen
+a. Im allgemeinen
+9
+10
+
+4
+
+Die Pfandbriefe und die darauf ausstehenden Zinsen müssen bei den
+Zentralen jederzeit durch Darlehen nach den Artikeln 11 und 12 und
+
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 15. Febr. 1968 (AS 1968
+209 211; BBl 1967 I 625).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 15. Febr. 1968 (AS 1968
+209 211; BBl 1967 I 625).
+
+Pfandbriefgesetz
+
+211.423.4
+
+für den in Artikel 5 Ziffer 2 vorbehaltenen Teil durch Gülten, die
+von den Zentralen aufbewahrt und verwaltet werden, gedeckt sein.
+Art. 15
+b. Vermehrung
+der Deckung
+
+Ist der Zinsertrag der Deckung kleiner als der Zinsertrag der Pfandbriefe, so ist die Deckung entsprechend zu vergrössern.
+Art. 16
+
+c. Pfandregister
+der Zentralen
+
+1 Die Pfandbriefzentralen haben die bei ihnen liegende Deckung der
+
+Pfandbriefe in ein Pfandregister einzutragen.
+2 Die Einzelheiten dieser Eintragung ordnet der Bundesrat.
+
+Art. 17
+d. Verwaltung
+der Deckung
+
+1 Die Zentralen haben die in ihrem Pfandregister eingetragene Dec-
+
+kung von den übrigen Vermögenswerten getrennt aufzubewahren.
+2 Sie sind verpflichtet, im Interesse der Pfandbriefgläubiger, alle An-
+
+sprüche aus dieser Deckung auf eigenen Namen geltend zu machen.
+Art. 18
+e. Pfandrecht der
+Pfandbriefe
+
+Die Pfandbriefe und die darauf ausstehenden Zinsen geniessen ein
+Pfandrecht an der im Pfandregister der Pfandbriefzentralen eingetragenen Deckung, ohne dass ein besonderer Verpfändungsvertrag und
+die Übergabe der Deckung an die Pfandbriefgläubiger oder deren
+Vertreter erforderlich wären.
+
+II. Deckung der
+Darlehen der
+Mitglieder bei
+diesen selbst
+a. Im allgemeinen
+
+1 Die Darlehen der Pfandbriefzentralen an ihre Mitglieder und die
+
+Art. 19
+darauf ausstehenden Zinsen müssen jederzeit durch Grundpfandoder Faustpfandforderungen der Mitglieder an ihre Schuldner gedeckt sein, die von den Mitgliedern verwahrt und verwaltet werden.
+2 Die Grundpfänder dieser Forderungen müssen in der Schweiz gele-
+
+gen sein, die Faustpfänder in inländischen Grundpfandforderungen
+oder Pfandbriefen bestehen.
+Art. 20
+b. Vermehrung
+der Deckung
+
+Ist der Zinsertrag der bei einem Mitgliede vorhandenen Deckung
+kleiner als der Zinsertrag der diesem Mitgliede von der Pfandbriefzentrale gewährten Darlehen, so ist die Deckung entsprechend zu
+vergrössern.
+
+5
+
+211.423.4
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Art. 21
+c. Pfandregister
+der Mitglieder
+
+1 Die Mitglieder haben die bei ihnen liegende Deckung ihrer Darle-
+
+hensbezüge in ein Pfandregister einzutragen.
+2 Die Einzelheiten dieser Eintragung ordnet der Bundesrat.
+
+Art. 22
+d. Verwaltung
+der Deckung
+
+1 Die Mitglieder haben die in ihren Pfandregistern eingetragene Dec-
+
+kung ihrer Darlehen von den übrigen Vermögenswerten getrennt
+aufzubewahren.
+2 Sie sind verpflichtet, im Intresse ihrer Zentrale, alle Ansprüche aus
+
+dieser Deckung auf eigenen Namen geltend zu machen.
+Art. 23
+e. Pfandrecht der
+Darlehen
+
+Die Darlehen der Pfandbriefzentralen und die darauf ausstehenden
+Zinsen geniessen ein Pfandrecht an der im Pfandregister der Mitglieder eingetragenen Deckung, ohne dass ein besonderer Verpfändungsvertrag und die Übergabe der Deckung an die Pfandbriefzentralen oder deren Vertreter erforderlich wären.
+
+f. Rechnungsstellung
+
+1 Das Mitglied der Pfandbriefzentrale hat ihr über die Verwaltung
+
+Art. 24
+der bei ihm liegenden Deckung alljährlich auf einen bestimmten Tag
+und ausserdem, so oft sie es verlangt, Rechnung abzulegen.
+2 Für diese Verwaltung und Rechnungsstellung bezieht das Mitglied
+
+keine Entschädigung.
+Art. 25
+III. Ergänzung
+der Deckung
+
+1 Ist die vorgeschriebene Deckung nicht vollständig vorhanden und
+
+lässt sich der Mangel nicht sofort beheben, so ist die Deckung durch
+an der Börse zugelassene Schuldverschreibungen des Bundes, der
+Kantone oder Gemeinden oder durch Geld zu ergänzen. Die Schuldverschreibungen dürfen dabei höchstens zu 95 vom Hundert des Tageskurses bewertet werden.
+2 Die Artikel 14–23 gelten auch für die Ergänzung der Deckung.
+
+Art. 26
+IV. Darlehen an
+Nichtmitglieder
+
+6
+
+1 Kreditanstalten, die nicht Mitglieder einer Pfandbriefzentrale sind,
+
+aber Darlehen beziehen wollen, müssen der Pfandbriefzentrale als
+Pfandbriefdeckung geeignet befundene Grundpfandforderungen und
+Ergänzungswerte, und zwar im Betrage von mindestens 105 vom
+
+Pfandbriefgesetz
+
+211.423.4
+
+Hundert der Darlehen nach den Artikeln 899–901 des Schweizerischen Zivilgesetzbuches11 verpfänden.
+2 Die Pfandbriefzentrale hat die ihr abgelieferten Deckungswerte in
+
+ihr Pfandregister einzutragen.
+
+Abschnitt IV: Die Befriedigung aus dem Pfande
+Art. 27
+I. Betreibungsart
+
+Für Pfandbriefforderungen der Inhaber gegenüber den Zentralen und
+für Darlehensforderungen der Zentralen gegenüber solchen Mitgliedern, die Aktiengesellschaften oder Genossenschaften sind, kann nur
+Betreibung auf Konkurs angehoben werden. Vorbehalten ist der
+Schutz der Pfandbrief- und Darlehensgläubiger nach Artikel 42.
+Art. 2812
+
+II. ...
+
+Art. 2913
+III. Rangordnung
+
+Am Pfandrecht nehmen alle Pfandbriefe einer Zentrale ohne Rücksicht auf die Reihenfolge ihrer Ausgabe im gleichen Range teil.
+Art. 30
+
+IV. Gläubigergemeinschaft
+
+Die Vorschriften über die Gläubigergemeinschaft bei Anleihensobligationen sind auf die Pfandbriefgläubiger anzuwenden. Dabei bilden
+alle diejenigen Gläubiger, deren Forderungen gleiche Zins- und
+Rückzahlungsbedingungen aufweisen, je eine Gemeinschaft.
+Art. 31
+
+V. Befriedigung
+aus Pfändern von
+Nichtmitgliedern
+
+11
+12
+13
+
+Hat eine Pfandbriefzentrale ein Darlehen nach Artikel 26 gewährt, so
+kann sie, wenn der Schuldner seine Verpflichtungen nicht pünktlich
+erfüllt und die Mahnung erfolglos geblieben ist, die verpfändeten
+Vermögenswerte bestmöglichst versilbern und sich aus dem Erlöse
+bezahlt machen.
+
+SR 210
+Aufgehoben durch Anhang Ziff. 5 des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991
+III 1).
+Fassung gemäss Anhang Ziff. 5 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+7
+
+211.423.4
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Abschnitt V:
+Die Schätzung und Belehnung der Grundpfänder
+Art. 32
+I. Schätzungsvorschriften
+
+1 Die Pfandbriefzentralen haben, unter Berücksichtigung der kanto-
+
+nalen amtlichen Schätzungen, über die möglichst zuverlässige Ermittlung des Wertes der für die Deckung pfandrechtlich haftenden
+Grundstücke Vorschriften nach Massgabe der folgenden Bestimmungen zu erlassen. Diese Vorschriften unterliegen der Genehmigung des Bundesrates.
+2 Die Eidgenössische Bankenkommission kann die Neuschätzung der
+
+Grundstücke verlangen, wenn sich der Geldwert oder die sonstigen
+allgemeinen wirtschaftlichen Verhältnisse erheblich ändern.14
+Art. 33
+II. Schätzungsgrundlagen
+
+1 Bei der Schätzung des Verkehrswertes eines Grundstückes dürfen
+
+nur seine dauernden Eigenschaften berücksichtigt werden.
+2 Dient das Grundstück überwiegend landwirtschaftlichen oder forst-
+
+wirtschaftlichen Zwecken, so ist die Schätzung nach dem durchschnittlichen Ertrage anzustreben.
+Art. 34
+III. Belehnungsgrenzen
+a. Höchstansätze
+
+Unter Berücksichtigung von vorgehenden Pfandrechten und pfandversicherten Zinsen kommen als Pfandbrief- oder Darlehensdeckung
+in Betracht:
+1.
+
+die auf Grundstücken mit überwiegend landwirtschaftlicher
+oder forstwirtschaftlicher Nutzung haftenden Grundpfandforderungen bis zu höchstens fünf Sechsteln des Ertragswertes,
+sofern eine solche Schätzung vorliegt, keinesfalls aber zu
+mehr als zwei Dritteln des Verkehrswertes;
+
+2.
+
+die auf andern Grundstücken haftenden Grundpfandforderungen bis zu höchstens zwei Dritteln des Verkehrswertes.
+
+Art. 35
+b. Tiefere Ansätze
+
+14
+
+8
+
+Für Bauland, industrielle Anlagen und andere, nach der Art des Ertrages ähnliche Grundstücke setzen die nach Artikel 32 zu erlassenden Vorschriften entsprechend niedrigere Belehnungsgrenzen und
+schützende Bestimmungen gegen eine Entwertung der Pfänder fest.
+
+Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982
+1876 1878; BBl 1981 III 197).
+
+Pfandbriefgesetz
+
+211.423.4
+
+Art. 36
+c. Ausschluss
+
+Forderungen mit Pfandrechten an Grundstücken, deren Ausbeutung
+ihren Wert aufzehrt, wie insbesondere solche an Gruben und Steinbrüchen, sind von der Verwendung als Pfandbrief- oder Darlehensdeckung ausgeschlossen.
+
+Abschnitt VI:
+Die Überwachung und der Entzug der Ermächtigung
+Art. 37
+I. Vertreter der
+Grundpfandschuldner
+
+Der Bundesrat ist befugt, in den Verwaltungsrat oder Vorstand jeder
+Pfandbriefzentrale einen Vertreter der Grundpfandschuldner als Mitglied zu ernennen.
+Art. 38
+
+II. Bilanzvorschriften
+
+Der Bundesrat bestimmt, in welcher Form die jährlichen Bilanzen
+und Gewinn- und Verlustrechnungen sowie die Zwischenbilanzen
+der Pfandbriefzentralen aufzustellen und zu veröffentlichen sind,
+welche Einzelangaben sie enthalten und über welche Einzelerscheinungen des Geschäftsbetriebes im Geschäftsberichte erläuternde
+Aufschlüsse erteilt werden müssen.
+Art. 3915
+
+III. Eidgenössische Bankenkommission
+
+1 Die Eidgenössische Bankenkommission überwacht die Einhaltung
+
+dieses Gesetzes.
+2 Die Artikel 23bis, 23ter Absätze 1–3 und 24 des Bundesgesetzes vom
+
+8. November 193416 über die Banken und Sparkassen gelten sinngemäss.
+3 Erhält
+
+die Bankenkommission Kenntnis von Widerhandlungen
+nach den Artikeln 45 und 46 dieses Gesetzes, benachrichtigt sie unverzüglich das Eidgenössische Finanzdepartement.
+Art. 4017
+
+IV. Aushändigung der
+Deckungswerte
+
+15
+16
+17
+
+1 Die
+
+Bankenkommission kann die Aushändigung der Deckungswerte verfügen, wenn eine Pfandbriefzentrale oder eine Kreditanstalt, die einer Pfandbriefzentrale Darlehen schuldet, wiederholt
+
+Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982
+1876 1878; BBl 1981 III 197).
+SR 952.0
+Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982
+1876 1878; BBl 1981 III 197).
+
+9
+
+211.423.4
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Vorschriften schwer verletzt oder wenn das Vertrauen in sie ernsthaft beeinträchtigt ist.
+2 Sie verwaltet die Deckungswerte als Treuhänder auf Kosten der
+
+Pfandbriefzentrale oder Kreditanstalt so lange, bis der ordnungsgemässe Zustand oder das Vertrauen wiederhergestellt ist.
+Art. 4118
+V. Entzug der
+Ermächtigung
+
+Widersetzt sich eine Pfandbriefzentrale wiederholt den von der Aufsichtsbehörde angeordneten Massnahmen, so kann die Bankenkommission dem Bundesrat beantragen, ihr die Ermächtigung zur Pfandbriefausgabe zu entziehen.
+Art. 4219
+
+VI. Überprüfung
+a. der Pfandbriefzentralen
+
+Das Sekretariat der Bankenkommission prüft alljährlich bei den
+Pfandbriefzentralen, ob die Jahresrechnung nach Form und Inhalt
+den gesetzlichen, statutarischen und reglementarischen Vorschriften
+entspricht und ob dieses Gesetz eingehalten worden ist.
+Art. 4320
+
+b. der Mitglieder
+
+1 Die
+
+Revisionsstellen nach dem Bundesgesetz vom 8. November
+193421 über die Banken und Sparkassen prüfen bei der Revision der
+Mitglieder der Pfandbriefzentralen das Pfandregister und die Darlehensdeckung. Sie halten das Ergebnis im Revisionsbericht fest.
+2 Kantonalbanken, die nach Artikel 18 Absatz 2 des Bundesgesetzes
+
+über die Banken und Sparkassen von der Revision durch eine ausserhalb des Unternehmens stehende Revisionsstelle befreit sind, werden
+von der eigenen Kontrollstelle geprüft.
+3 Die Revisionsstellen und die Kontrollstellen der Kantonalbanken
+
+teilen die Prüfungsergebnisse der beteiligten Pfandbriefzentrale mit.
+
+18
+19
+20
+21
+
+10
+
+Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982
+1876 1878; BBl 1981 III 197).
+Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982
+1876 1878; BBl 1981 III 197).
+Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982
+1876 1878; BBl 1981 III 197).
+SR 952.0
+
+211.423.4
+
+Pfandbriefgesetz
+
+Abschnitt VII:
+Verantwortlichkeits- und Strafbestimmungen
+Art. 44
+I. Zivilrechtliche
+Haftung
+
+Wer diesem Gesetze oder der Vollziehungsverordnung zuwiderhandelt, haftet den Pfandbrief- oder Darlehensgläubigern für den daraus
+entstandenen Schaden.
+Art. 4522
+
+II. Straftatbestände
+a. Übertretungen
+
+1.
+
+Wer als Pfandbriefe bezeichnete Schuldverschreibungen ausgibt, ohne dazu die Ermächtigung zu haben,
+wer Pfandbriefe ausgibt oder Darlehen bezieht, trotzdem er
+weiss, dass deren Deckung unvollständig ist oder fehlt,
+wird, sofern nicht nach dem Schweizerischen Strafgesetzbuch eine schwerere Strafe verwirkt ist, mit Busse bis zu
+50 000 Franken bestraft.23
+
+2.
+
+Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu
+30 000 Franken.
+
+Art. 4624
+b. Ordnungswidrigkeiten
+
+1 Wer vorsätzlich oder fahrlässig
+
+a.
+
+Pfandbriefe in einer Höhe ausgibt, die den nach Artikel 10
+zulässigen Betrag übersteigt;
+
+b.
+
+den Vorschriften über die Führung des Pfandregisters, die
+getrennte Aufbewahrung der Deckung oder über die Aufstellung der Bilanz und Gewinn- und Verlustrechnung nicht
+nachkommt oder
+
+c.
+
+die ordnungsgemässe Durchführung einer Buchprüfung oder
+andern amtlichen Kontrolle erschwert, behindert oder verunmöglicht,
+
+wird mit Ordnungsbusse bis zu 5000 Franken bestraft.
+2 Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe c bleibt
+
+die Strafverfolgung nach Artikel 285 des Schweizerischen Strafgesetzbuches25 vorbehalten.
+
+22
+23
+24
+25
+
+Fassung gemäss Ziff. 3 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Ziff. 3 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+SR 311.0
+
+11
+
+211.423.4
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Art. 4726
+III. Verwaltungs- 1 Das Bundesgesetz über das Verwaltungsstrafrecht27 ist anwendbar.
+strafrecht; Zuständigkeit
+2 Verfolgende und urteilende Verwaltungsbehörde ist das Eidgenös-
+
+sische Finanzdepartement.28
+Art. 48–4929
+
+Abschnitt VIII: Übergangs- und Schlussbestimmungen
+Art. 5030
+I. ...
+
+Art. 51
+II. Pfandbriefe
+kantonalen
+Rechtes
+
+Von diesem Gesetz werden nicht berührt die vor seinem Inkrafttreten
+auf Grund kantonalen Rechts ausgegebenen Pfandbriefe.
+Art. 52
+
+III. Inkrafttreten
+
+1 Der
+
+Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
+Gesetzes.
+
+2 Mit dem Inkrafttreten dieses Gesetzes sind die Artikel 916–918 des
+
+Schweizerischen Zivilgesetzbuches31 aufgehoben. ...32
+Datum des Inkrafttretens: 1. Februar 193133
+
+26
+27
+28
+29
+30
+31
+32
+33
+
+12
+
+Fassung gemäss Ziff. 3 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+SR 313.0
+Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982
+1876 1878; BBl 1981 III 197).
+Aufgehoben durch Ziff. 3 des Anhangs zum VStrR (SR 313.0).
+Aufgehoben durch Anhang Ziff. 5 des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991
+III 1).
+SR 210
+Satz 2 aufgehoben durch Ziff. I des BG vom 5. Okt. 1967 (AS 1968 209; BBl 1967 I
+625).
+BRB vom 23. Jan. 1931 (AS 47 120).
