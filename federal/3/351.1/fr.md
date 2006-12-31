@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/846_846_846"
 title: "Loi fédérale du 20 mars 1981 sur l'entraide internationale en matière pénale (Loi sur l'entraide pénale internationale, EIMP)"
 short: "EIMP"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20041001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur l’entraide internationale en matière pénale
 351.1
 
 (Loi sur l’entraide pénale internationale, EIMP)
-du 20 mars 1981 (Etat le 21 septembre 2004)
+du 20 mars 1981 (Etat le 5 septembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 103 et 114bis de la constitution1;2
+vu les art. 103 et 114bis de la constitution1,2
 vu le message du Conseil fédéral du 8 mars 19763,
 arrête:
 
@@ -61,8 +61,8 @@ l’Etat requérant permet de faire appel au juge.
 
 RO 1982 846
 1
-[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 54, al. 1, 164,
-al. 1, let. g et 190 de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 54 al. 1,
+164 al. 1 let. g et 190 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de la
 correspondance par poste et télécommunication, en vigueur depuis le 1er janv. 2002
@@ -189,7 +189,9 @@ a.16 si, en Suisse ou dans l’Etat où l’infraction a été commise, le juge:
 2 a renoncé à infliger une sanction ou s’est abstenu provisoirement de la
 prononcer;
 b.17 si la sanction a été exécutée ou ne peut l’être selon le droit de l’Etat qui a statué, ou;
-c.
+c.18 si l’exécution de la demande implique des mesures de contrainte et que la
+prescription absolue empêche, en droit suisse, d’ouvrir une action pénale ou
+d’exécuter une sanction.
 
 12
 13
@@ -197,10 +199,7 @@ c.
 15
 16
 17
-
-si l’exécution de la demande implique des mesures de contrainte et que la
-prescription absolue empêche, en droit suisse, d’ouvrir une action pénale ou
-d’exécuter une sanction.
+18
 
 RS 0.518.12/.23/.42/.51
 RS 0.518.521/.522
@@ -212,6 +211,8 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er
 (RO 1997 114 131; FF 1995 III 1).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
+La teneur des art. 97 ss CP (RS 311.0) contient un nouveau système de prescription
+(RO 2006 3459; FF 1999 1787).
 
 3
 
@@ -221,7 +222,7 @@ Entraide judiciaire
 
 2 L’al. 1, let. a et b, n’est pas applicable si l’Etat requérant invoque des motifs de
 nature à entraîner la révision d’un jugement exécutoire, au sens de l’art. 229 de la loi
-fédérale du 15 juin 1934 sur la procédure pénale18.
+fédérale du 15 juin 1934 sur la procédure pénale19.
 
 Art. 6
 
@@ -256,7 +257,7 @@ Réciprocité
 
 1 En règle générale, il n’est donné suite à une demande que si l’Etat requérant assure
 
-la réciprocité. L’Office de la justice19 du Département fédéral de justice et police
+la réciprocité. L’Office de la justice20 du Département fédéral de justice et police
 (office fédéral) requiert une garantie de réciprocité si les circonstances l’exigent.
 2 La réciprocité n’est pas nécessaire, en particulier, lorsqu’il s’agit d’une notification
 
@@ -266,7 +267,7 @@ a.
 paraît s’imposer en raison de la nature de l’acte commis ou de la nécessité de
 lutter contre certaines formes d’infractions;
 
-b.20 est propre à améliorer la situation de la personne poursuivie ou ses chances
+b.21 est propre à améliorer la situation de la personne poursuivie ou ses chances
 de reclassement social, ou
 c.
 
@@ -276,21 +277,21 @@ sert à élucider un acte dirigé contre un citoyen suisse.
 
 présente loi.
 
-18
 19
 20
+21
 
 4
 
 RS 312.0
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
 
 Entraide pénale internationale – LF
 
-Art. 8a21
+Art. 8a22
 
 351.1
 
@@ -298,15 +299,15 @@ Accords bilatéraux
 
 Le Conseil fédéral peut conclure avec des Etats étrangers des accords bilatéraux sur
 le transfèrement des personnes condamnées qui s’inspirent des principes établis dans
-la Convention du Conseil de l’Europe du 21 mars 1983 sur le transfèrement des personnes condamnées22.
+la Convention du Conseil de l’Europe du 21 mars 1983 sur le transfèrement des personnes condamnées23.
 Art. 9
 
 Protection du domaine secret
 
 Lors de l’exécution de la demande, la protection du domaine secret est réglée conformément aux dispositions sur le droit de refuser de témoigner. Les principes établis
-à l’art. 69 de la loi fédérale du 15 juin 1934 sur la procédure pénale23 s’appliquent à
+à l’art. 69 de la loi fédérale du 15 juin 1934 sur la procédure pénale24 s’appliquent à
 la perquisition de papiers et à leur mise sous scellés.
-Art. 1024
+Art. 1025
 Art. 11
 
 Définitions légales
@@ -326,25 +327,18 @@ Généralités
 
 1 Sauf disposition contraire de la présente loi, les autorités administratives fédérales
 
-appliquent par analogie la loi fédérale du 20 décembre 1968 sur la procédure administrative25, et les autorités cantonales leurs propres règles de procédure. Les actes de
+appliquent par analogie la loi fédérale du 20 décembre 1968 sur la procédure administrative26, et les autorités cantonales leurs propres règles de procédure. Les actes de
 procédure sont réglés par le droit de procédure applicable en matière pénale.
 2 Les dispositions cantonales et fédérales sur la suspension des délais ne sont pas
 
-applicables.26
-Art. 13
+applicables.27
 
-Interruption de la prescription. Plainte
-
-1 Sont réputés produire leurs effets en Suisse, dans les procédures prévues par la pré-
-
-sente loi:
-
-21
 22
 23
 24
 25
 26
+27
 
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er nov. 2002
 (RO 2002 3333 3334; FF 2001 4479).
@@ -361,6 +355,13 @@ Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1
 
 Entraide judiciaire
 
+Art. 13
+
+Interruption de la prescription28. Plainte
+
+1 Sont réputés produire leurs effets en Suisse, dans les procédures prévues par la pré-
+
+sente loi:
 a.
 
 les actes interruptifs de prescription selon le droit de l’Etat requérant;
@@ -379,7 +380,7 @@ Imputation de la détention
 
 La détention préventive subie à l’étranger ou la détention provoquée à l’étranger par
 l’une ou l’autre des procédures que prévoit la présente loi est imputée conformément
-à l’art. 69 du code pénal suisse27.
+à l’art. 69 du code pénal suisse29.
 Art. 15
 
 Indemnisation
@@ -395,7 +396,7 @@ demande.
 3 L’indemnité peut être réduite ou refusée si la personne poursuivie a provoqué
 
 l’instruction ou sa détention par sa faute ou a, sans raison, entravé ou prolongé la
-procédure.28
+procédure.30
 4 L’indemnité pour détention injustifiée en Suisse peut aussi être réduite ou refusée si
 
 l’Etat requérant:
@@ -405,21 +406,25 @@ retire la demande de recherche et d’arrestation aux fins d’extradition, ou
 
 b.
 
-ne présente pas la demande d’extradition et ses annexes dans les délais prévus.29
+ne présente pas la demande d’extradition et ses annexes dans les délais prévus.31
 
 5 Lorsqu’elle décide de la réduction ou du refus de l’indemnité visée à l’al. 4,
 
 l’autorité concernée tient compte des chances qu’a le lésé d’obtenir réparation dans
-l’Etat étranger.30
-
-27
+l’Etat étranger.32
 28
+
 29
 30
+31
+32
 
 6
 
-RS 311.0
+L’interruption de la prescription est abrogée par les art. 97 ss CP (RS 311.0) et remplacée
+lors de la prescription de la peine par une prolongation du délai ordinaire (RO 2006 3459;
+FF 1999 1787).
+RS 311.0. Actuellement "art. 51".
 Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
 Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
@@ -456,7 +461,8 @@ Autorités fédérales
 
 1 Le Département fédéral de justice et police (département) décide dans le cas prévu
 
-à l’art. 1a.31
+à l’art. 1a. Une décision du département peut être demandée dans les 30 jours qui
+suivent la communication écrite de la décision de clôture.33 34
 2 L’office fédéral reçoit les demandes en provenance de l’étranger et présente celles
 
 de la Suisse. Il traite les demandes d’extradition et transmet pour examen aux autorités cantonales et fédérales compétentes les demandes concernant les autres actes
@@ -468,10 +474,7 @@ a.
 
 demande d’une garantie de réciprocité (art. 8, al. 1);
 
-b.32
-
-choix de la procédure appropriée (art. 19);
-
+b.35 choix de la procédure appropriée (art. 19);
 c.
 
 recevabilité d’une demande suisse (art. 30, al. 1).
@@ -481,12 +484,15 @@ recevabilité d’une demande suisse (art. 30, al. 1).
 qui serait compétente si l’infraction avait été commise en Suisse.
 5 Il peut aussi décider de l’admissibilité de l’entraide et de l’exécution conformément
 
-à l’art. 79a.33
+à l’art. 79a.36
 
-31
-32
 33
+34
+35
+36
 
+Phrase introduite par le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
@@ -497,7 +503,7 @@ Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1
 7
 
 351.1
-Art. 17a34
+Art. 17a37
 
 Entraide judiciaire
 
@@ -510,7 +516,7 @@ fédéral peut intervenir auprès de l’autorité de surveillance compétente.
 3 Lorsque l’autorité compétente, sans motif, refuse de statuer ou tarde à se prononcer,
 
 son attitude est assimilée à une décision négative sujette à recours.
-Art. 1835
+Art. 1838
 
 Mesures provisoires
 
@@ -528,7 +534,7 @@ l’Etat étranger ne dépose pas la demande dans le délai imparti à cet effet
 3 Les recours formés contre les décisions prises en vertu du présent article n’ont pas
 
 d’effet suspensif.
-Art. 18a36
+Art. 18a39
 
 Surveillance de la correspondance par poste et télécommunication
 
@@ -541,13 +547,13 @@ lieu de séjour d’une personne poursuivie.
 chargée de traiter une demande d’entraide peut ordonner une surveillance de la correspondance par poste et télécommunication.
 3 Les conditions de la surveillance et la procédure sont régies par la loi fédérale du
 
-6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication37.
-
-34
-35
-36
+6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication40.
 
 37
+38
+39
+
+40
 
 8
 
@@ -590,7 +596,7 @@ l’exécution en Suisse ne paraît pas opportune.
 2 La procédure pénale étrangère terminée, l’autorité suisse décide s’il y a lieu de
 
 reprendre l’action pénale ou d’ordonner l’exécution de la sanction.
-Art. 20a38
+Art. 20a41
 
 Transit
 
@@ -627,7 +633,7 @@ Dispositions communes
 veut y pourvoir et que la sauvegarde de ses intérêts l’exige, un mandataire d’office
 lui est désigné.
 
-38
+41
 
 Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
@@ -641,11 +647,11 @@ Entraide judiciaire
 2 Lors du traitement de la demande, les autres personnes concernées par une mesure
 d’entraide ou le lésé qui assiste à des investigations peuvent se faire assister par un
 mandataire, si la sauvegarde de leurs intérêts l’exige, et se faire représenter par lui, si
-l’objet de l’enquête n’est pas compromis.39
+l’objet de l’enquête n’est pas compromis.42
 3 La personne visée par la procédure pénale étrangère ne peut attaquer une décision
 
 que si elle est personnellement et directement touchée par une mesure d’entraide et a
-un intérêt digne de protection à ce qu’elle soit annulée ou modifiée.40
+un intérêt digne de protection à ce qu’elle soit annulée ou modifiée.43
 4 Le recours formé contre une décision rendue en application de la présente loi n’a
 pas d’effet suspensif. Font exception:
 
@@ -657,37 +663,33 @@ b.
 
 le recours dirigé contre une décision autorisant soit la transmission à
 l’étranger de renseignements concernant le domaine secret soit le transfert
-d’objets ou de valeurs.41
+d’objets ou de valeurs.44
 
-Art. 2242
+Art. 2245
 
 Indication des voies de recours
 
 Les décisions et prononcés rendus par les autorités fédérales et cantonales doivent
 indiquer la voie de recours, l’autorité de recours et le délai imparti pour recourir.
-Art. 23
-
-Recours contre les décisions cantonales
-
-Les cantons instituent une voie de recours contre les décisions de leurs autorités
-d’exécution.
-Art. 2443
+Art. 2346
+Art. 2447
 Art. 25
 
-Recours de droit administratif
+Recours48
 
-1 A moins que la présente loi n’en dispose autrement, le recours de droit administra-
+1 Les décisions rendues en première instance par les autorités cantonales et fédérales
 
-tif au Tribunal fédéral est immédiatement ouvert contre les décisions des autorités
-fédérales de première instance et contre celles des autorités cantonales de dernière
-instance (art. 97 à 114 de la LF d’organisation judiciaire du 16 déc. 194344).
+peuvent directement faire l’objet d’un recours devant la cour des plaintes du Tribunal
+pénal fédéral, à moins que la présente loi n’en dispose autrement.49
 
-39
-40
-41
 42
 43
 44
+45
+46
+47
+48
+49
 
 10
 
@@ -699,8 +701,13 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er
 (RO 1997 114 131; FF 1995 III 1).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
+Abrogé par le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
-RS 173.110
+Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Entraide pénale internationale – LF
 
@@ -709,28 +716,27 @@ Entraide pénale internationale – LF
 2 Le recours n’est recevable contre une demande suisse adressée à un Etat étranger
 
 que si elle est présentée aux fins de lui faire assumer la poursuite pénale ou l’exécution d’un jugement. Dans ce cas, seule la personne poursuivie qui a sa résidence
-habituelle en Suisse a le droit de recourir.45
+habituelle en Suisse a le droit de recourir.50
 2bis Le recours est recevable contre une demande suisse tendant à obtenir d’un Etat
 étranger qu’il assume l’exécution d’une décision pénale en relation avec une remise
-au sens de l’art. 101, al. 2.46
-3 L’office fédéral a qualité pour recourir contre les décisions d’une autorité cantonale
+au sens de l’art. 101, al. 2.51
+3 L’office fédéral a qualité pour recourir contre les décisions des autorités cantonales
 
-de dernière instance. L’autorité cantonale peut recourir contre la décision de l’office
-fédéral de ne pas présenter une demande.
+ainsi que contre les décisions du Tribunal pénal fédéral. L’autorité cantonale peut
+recourir contre la décision de l’office fédéral de ne pas présenter une demande.52
 4 Le recours peut également porter sur l’application inadmissible ou manifestement
 
 inexacte du droit étranger.
-5 ...47
-6 Le Tribunal fédéral n’est pas lié par les conclusions des parties.
+5 ...53
+6 La cour des plaintes du Tribunal pénal fédéral n’est pas liée par les conclusions des
 
-Art. 2648
+parties.54
+Art. 2655
 
 Recours administratif
 
 Les décisions du département, au sens de l’art. 17, al. 1, peuvent faire l’objet d’un
-recours devant le Conseil fédéral. Les décisions de l’office fédéral, au sens de
-l’art. 17, al. 3, peuvent faire l’objet d’un recours administratif devant le département;
-celui-ci statue définitivement.
+recours devant le Conseil fédéral. ...56
 
 Chapitre 4
 
@@ -743,8 +749,40 @@ Règles générales concernant les demandes
 1 Les art. 27 à 31 s’appliquent à toutes les procédures visées par la présente loi. Les
 
 dispositions particulières de procédure prévues dans les autres parties de la présente
-loi sont réservées.49
+loi sont réservées.57
 2 Les demandes d’un Etat étranger sont adressées directement à l’office fédéral.
+
+50
+51
+52
+53
+54
+55
+56
+57
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Introduit par l’art. 2 de l’AF du 19 déc. 2003, en vigueur depuis le 1er oct. 2004
+(RO 2004 4161 4162; FF 2002 4036).
+Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
+Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Phrase abrogée par le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+11
+
+351.1
+
+Entraide judiciaire
+
 3 Les
 
 demandes mal adressées sont transmises d’office à l’autorité compétente.
@@ -753,28 +791,7 @@ L’autorité requérante en est avisée.
 4 Les demandes en rapport avec une arrestation doivent être traitées sans retard.
 5 Les décisions d’irrecevabilité ou de rejet d’une demande doivent être motivées.
 
-45
-46
-47
-48
-49
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Introduit par l’art. 2 de l’AF du 19 déc. 2003, en vigueur depuis le 1er oct. 2004
-(RO 2004 4161 4162; FF 2002 4036).
-Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-11
-
-351.1
 Art. 28
-
-Entraide judiciaire
 
 Forme et contenu des demandes
 
@@ -804,7 +821,7 @@ a.
 
 un bref exposé des faits essentiels, sauf s’il s’agit d’une demande de notification;
 
-b.50 le texte des dispositions légales applicables au lieu de commission de
+b.58 le texte des dispositions légales applicables au lieu de commission de
 l’infraction, sauf s’il s’agit d’une demande d’entraide visée par la troisième
 partie de la présente loi.
 4 Les documents officiels étrangers ne sont pas soumis à légalisation.
@@ -827,7 +844,19 @@ de l’Etat requérant.
 
 recourir à l’entremise de l’Organisation internationale de police criminelle (OIPCInterpol) ou de s’adresser directement à l’autorité d’exécution compétente en lui
 envoyant une copie de la demande.
+
+58
+
+12
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+Entraide pénale internationale – LF
+
 Art. 30
+
+351.1
 
 Demandes suisses
 
@@ -837,17 +866,6 @@ elles ne pourraient pas donner suite en vertu de la présente loi.
 2 La demande d’extradition, de délégation de poursuite pénale ou d’exécution res-
 
 sortit à l’office fédéral, qui agit sur requête de l’autorité cantonale.
-50
-
-12
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-Entraide pénale internationale – LF
-
-351.1
-
 3 Les autorités suisses sont tenues d’observer les conditions mises par l’Etat requis à
 
 l’exécution de la demande.
@@ -884,25 +902,14 @@ Personnes de moins de vingt ans révolus
 
 1 Le rapatriement par les soins du service de protection de la jeunesse remplacera si
 
-possible l’extradition des enfants et des adolescents au sens du code pénal suisse51.
+possible l’extradition des enfants et des adolescents au sens du code pénal suisse59.
 Cette disposition s’applique également aux personnes de dix-huit à vingt ans, si
 l’extradition peut compromettre leur développement ou leur reclassement social.
 2 Le rapatriement a les mêmes effets que l’extradition.
 
-Art. 3452
-Art. 35
-
-Infractions donnant lieu à extradition
-
-1 L’extradition peut être accordée s’il ressort des pièces jointes à la demande que
-
-l’infraction:
-
-51
-52
+59
 
 RS 311.0
-Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
 
 13
 
@@ -910,6 +917,14 @@ Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
 
 Entraide judiciaire
 
+Art. 3460
+Art. 35
+
+Infractions donnant lieu à extradition
+
+1 L’extradition peut être accordée s’il ressort des pièces jointes à la demande que
+
+l’infraction:
 a.
 
 est frappée d’une sanction privative de liberté d’un maximum d’au moins un
@@ -923,7 +938,7 @@ ne relève pas de la juridiction suisse.
 2 Pour apprécier si un acte est punissable en droit suisse, il n’y a pas lieu de tenir
 
 compte des conditions particulières de ce droit en matière de culpabilité et de répression, ni du champ d’application quant au temps ou aux personnes, défini par le code
-pénal militaire53 en ce qui concerne les infractions commises contre le droit des gens
+pénal militaire61 en ce qui concerne les infractions commises contre le droit des gens
 en cas de conflit armé, de pillage et de brigandage de guerre.
 Art. 36
 
@@ -949,26 +964,20 @@ défaut et que la procédure de jugement n’a pas satisfait aux droits minimums
 défense reconnus à toute personne accusée d’une infraction, à moins que l’Etat
 requérant ne donne des assurances jugées suffisantes pour garantir à la personne
 poursuivie le droit à une nouvelle procédure de jugement qui sauvegarde les droits de
-la défense.54
+la défense.62
 3 L’extradition est également refusée si l’Etat requérant ne donne pas la garantie que
 
 la personne poursuivie ne sera pas condamnée à mort ou, si une telle condamnation a
 été prononcée, qu’elle ne sera pas exécutée, ou que la personne poursuivie ne sera
-pas soumise à un traitement portant atteinte à son intégrité corporelle.55
-Art. 38
-
-Restrictions
-
-1 La personne poursuivie ne peut être extradée à l’Etat requérant qu’aux conditions
-
-suivantes:
-
-53
-54
-55
+pas soumise à un traitement portant atteinte à son intégrité corporelle.63
+60
+61
+62
+63
 
 14
 
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
 RS 321.0
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
@@ -977,8 +986,15 @@ Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1
 
 Entraide pénale internationale – LF
 
+Art. 38
+
 351.1
 
+Restrictions
+
+1 La personne poursuivie ne peut être extradée à l’Etat requérant qu’aux conditions
+
+suivantes:
 a.
 
 aucun acte commis antérieurement à la remise et pour lequel l’extradition n’a
@@ -1008,7 +1024,7 @@ b.
 si la personne extradée:
 1. après avoir été instruite des conséquences, n’a pas quitté le territoire de
 l’Etat requérant dans un délai de 45 jours après sa libération conditionnelle ou définitive, alors qu’elle en avait la possibilité, ou y est retournée, ou
-2. y a été ramenée par un Etat tiers.56
+2. y a été ramenée par un Etat tiers.64
 
 Art. 39
 
@@ -1030,7 +1046,7 @@ compte tenu de l’ensemble des circonstances, notamment de la gravité des infr
 la nationalité de la personne poursuivie, des perspectives de reclassement social et de
 la possibilité d’extrader à un autre Etat.
 
-56
+64
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
@@ -1085,7 +1101,7 @@ Arrestation
 
 Tout étranger peut être arrêté aux fins d’extradition, soit en vertu d’une demande
 émanant d’un bureau central national d’Interpol ou du ministère de la justice d’un
-autre Etat, soit en vertu d’un signalement international dans un système de recherche.57 L’art. 52, al. 1 et 2, est applicable par analogie.
+autre Etat, soit en vertu d’un signalement international dans un système de recherche.65 L’art. 52, al. 1 et 2, est applicable par analogie.
 Art. 45
 
 Saisie d’objets
@@ -1096,13 +1112,8 @@ dans un procès à l’étranger ou qui proviennent de l’infraction sont saisi
 2 Au besoin, les autorités cantonales ordonnent la fouille de la personne arrêtée et la
 
 perquisition des lieux.
-Art. 46
 
-Avis d’exécution. Durée des mesures
-
-1 L’office fédéral est avisé de l’arrestation et de la saisie.
-
-57
+65
 
 16
 
@@ -1111,8 +1122,13 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er
 
 Entraide pénale internationale – LF
 
+Art. 46
+
 351.1
 
+Avis d’exécution. Durée des mesures
+
+1 L’office fédéral est avisé de l’arrestation et de la saisie.
 2 Ces mesures sont maintenues jusqu’à la décision relative à la détention en vue de
 
 l’extradition, mais au plus tard jusqu’au troisième jour ouvrable à compter de l’arrestation.
@@ -1168,33 +1184,30 @@ mandataire.
 
 2 Un recours peut être déposé devant la cour des plaintes de Tribunal pénal fédéral
 
-dans un délai de dix jours dès la notification écrite du mandat d’arrêt. Les art. 214 à
-219 de la loi fédérale du 15 juin 1934 sur la procédure pénale58 sont applicables par
-analogie.59
+dans un délai de dix jours dès la notification écrite du mandat d’arrêt. Le recours n’a
+pas d’effet suspensif à moins que la cour des plaintes ou son président l’ordonne.66 67
+
+66
+67
+
+Nouvelle teneur de la phrase selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+
+17
+
+351.1
 Art. 49
+
+Entraide judiciaire
 
 Exécution
 
 1 Les autorités cantonales exécutent les décisions visées à l’art. 47.
 2 Le mandat d’arrêt aux fins d’extradition n’est pas exécutoire tant que la personne
 
-poursuivie est détenue pour les besoins d’une instruction ou l’exécution d’un jugement.60
-58
-59
-60
-
-RS 312.0
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-17
-
-351.1
-
-Entraide judiciaire
-
+poursuivie est détenue pour les besoins d’une instruction ou l’exécution d’un jugement.68
 3 La personne poursuivie ne peut être élargie ou refoulée de Suisse sans l’assenti-
 
 ment de l’office fédéral.
@@ -1213,7 +1226,7 @@ cédure, si les circonstances le justifient. La personne poursuivie peut demande
 tout temps d’être mise en liberté.
 4 Au surplus, l’élargissement est réglé par les art. 53 à 60 de la loi fédérale du 15 juin
 
-1934 sur la procédure pénale61, applicables par analogie.
+1934 sur la procédure pénale69, applicables par analogie.
 Art. 51
 
 Prolongation de la détention et réincarcération
@@ -1237,7 +1250,24 @@ Droit d’être entendu
 mandataire. En notifiant le mandat d’arrêt aux fins d’extradition, l’autorité cantonale
 vérifie si l’identité de la personne poursuivie correspond à celle qui est désignée dans
 la demande. Elle l’informe des conditions de l’extradition et de l’extradition simplifiée, ainsi que de ses droits de recours et de ses droits d’obtenir l’assistance judiciaire
-et de se faire assister par un mandataire.62
+et de se faire assister par un mandataire.70
+
+68
+69
+70
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+RS 312.0
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+Entraide pénale internationale – LF
+
+351.1
+
 2 La personne poursuivie est brièvement entendue sur sa situation personnelle, en
 
 particulier sur sa nationalité et ses rapports avec l’Etat requérant, ainsi que sur ses
@@ -1247,20 +1277,7 @@ objections éventuelles au mandat d’arrêt ou à l’extradition. Son mandatai
 Etat tiers, l’office fédéral demande qu’elle soit entendue, conformément à l’al. 2, par
 une autorité de justice de l’Etat requérant et qu’un procès-verbal de cette audition
 soit établi.
-61
-62
-
-18
-
-RS 312.0
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-Entraide pénale internationale – LF
-
 Art. 53
-
-351.1
 
 Preuve par alibi
 
@@ -1271,7 +1288,7 @@ fédéral procède aux vérifications nécessaires.
 
 preuves à décharge à l’Etat requérant et l’invite à se prononcer à bref délai sur le
 maintien de la demande.
-Art. 5463
+Art. 5471
 
 Extradition simplifiée
 
@@ -1296,18 +1313,10 @@ Autorités compétentes
 1 Après avoir accordé un délai convenable pour se déterminer à la personne poursui-
 
 vie et au tiers qui s’oppose à la remise des objets et valeurs saisis, l’office fédéral
-statue sur l’extradition ainsi que sur la remise.64
-2 Si la personne poursuivie prétend l’être pour un délit politique ou si l’instruction
+statue sur l’extradition ainsi que sur la remise.72
 
-permet sérieusement de croire que l’acte revêt un caractère politique, la décision
-incombe au Tribunal fédéral. L’office fédéral envoie le dossier au tribunal avec sa
-proposition. La personne poursuivie a la possibilité de se prononcer.
-3 La procédure prévue à l’art. 25 en matière de recours de droit administratif est
-
-applicable par analogie.
-
-63
-64
+71
+72
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
@@ -1319,6 +1328,13 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er
 351.1
 
 Entraide judiciaire
+
+2 Si la personne poursuivie prétend l’être pour un délit politique ou si l’instruction
+
+laisse apparaître des raisons sérieuses de croire que l’acte revêt un caractère politique, la décision incombe à la cour des plaintes du Tribunal pénal fédéral.73 L’office
+fédéral envoie le dossier au tribunal avec sa proposition. La personne poursuivie a la
+possibilité de se prononcer.
+3 La procédure prévue à l’art. 25 en matière de recours est applicable par analogie.74
 
 Section 6
 
@@ -1362,6 +1378,11 @@ poursuivie en Suisse pour d’autres infractions ou qu’elle doit y subir une s
 privative de liberté.
 2 Toutefois, la remise temporaire peut être accordée:
 
+73
+74
+
+20
+
 a.
 
 si elle ne nuit pas à une procédure pénale en Suisse et
@@ -1370,7 +1391,16 @@ b.
 
 si l’Etat requérant a donné l’assurance que la personne poursuivie sera détenue pendant son séjour dans cet Etat et sera restituée sans égard à sa nationalité.
 
-Art. 5965
+Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+Entraide pénale internationale – LF
+
+Art. 5975
+
+351.1
 
 Remise d’objets ou de valeurs
 
@@ -1389,18 +1419,6 @@ qui sont le produit de l’infraction.
 
 valoir des droits sur les objets ou valeurs qui peuvent servir de moyens de preuve,
 leur remise peut être subordonnée à la condition que l’Etat requérant donne la garantie de les restituer gratuitement au terme de sa procédure.
-
-65
-
-20
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-Entraide pénale internationale – LF
-
-351.1
-
 3 Les objets ou valeurs qui sont le produit de l’infraction comprennent:
 
 a.
@@ -1457,10 +1475,22 @@ si le bien-fondé de la prétention est reconnu par une autorité judiciaire sui
 7 La remise d’objets ou de valeurs est indépendante de l’extradition effective de la
 
 personne poursuivie.
+
+75
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+21
+
+351.1
+
+Entraide judiciaire
+
 8 La remise des objets ou valeurs visés à l’al. 1, let. b, qui sont attribués à la Suisse
 
 en exécution d’un accord de partage en application de la loi fédérale du 19 mars
-2004 sur le partage des valeurs patrimoniales confisquées66 ne sera pas ordonnée.67
+2004 sur le partage des valeurs patrimoniales confisquées76 ne sera pas ordonnée.77
 Art. 60
 
 Droits de gage au profit du fisc
@@ -1471,19 +1501,7 @@ douanier ou toute autre garantie réelle instituée par le droit suisse douanier
 n’est pas opposable, à moins que le propriétaire lésé par l’infraction n’en soit luimême redevable.
 2 La renonciation à ce droit de gage peut être subordonnée à réciprocité.
 
-66
-67
-
-RS 312.4
-Introduit par le ch. 2 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs
-patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
-
-21
-
-351.1
 Art. 61
-
-Entraide judiciaire
 
 Délai de prise en charge
 
@@ -1515,7 +1533,24 @@ Principe
 
 cation de renseignements, ainsi que les actes de procédure et les autres actes officiels
 admis en droit suisse, lorsqu’ils paraissent nécessaires à la procédure menée à
-l’étranger et liée à une cause pénale, ou pour récupérer le produit de l’infraction.68
+l’étranger et liée à une cause pénale, ou pour récupérer le produit de l’infraction.78
+
+76
+77
+78
+
+22
+
+RS 312.4
+Introduit par le ch. 2 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs
+patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+Entraide pénale internationale – LF
+
+351.1
+
 2 Les actes d’entraide comprennent notamment:
 
 a.
@@ -1534,14 +1569,9 @@ la remise de dossiers et de documents;
 d.
 
 la remise d’objets ou de valeurs en vue de confiscation ou de restitution à
-l’ayant droit.69
+l’ayant droit.79
 
 3 Par procédure liée à une cause pénale, il faut entendre notamment:
-
-68
-69
-
-22
 
 a.
 
@@ -1551,22 +1581,13 @@ b.
 
 les mesures administratives à l’égard de l’auteur d’une infraction;
 
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-Entraide pénale internationale – LF
-
 c.
 
 l’exécution de jugements pénaux et la grâce;
 
 d.
 
-la réparation pour détention injustifiée.70
-
-351.1
+la réparation pour détention injustifiée.80
 
 4 L’entraide peut aussi être accordée à la Cour européenne des droits de l’homme et à
 
@@ -1584,10 +1605,36 @@ Mesures de contrainte
 procédure ne peuvent être ordonnées que si l’état de fait exposé dans la demande
 correspond aux éléments objectifs d’une infraction réprimée par le droit suisse. Elles
 sont exécutées conformément au droit suisse.
-2 Ces mesures sont aussi admises en cas d’impunité de l’acte en Suisse, si elles ten-
+2 Les mesures visées à l’art. 63 et qui impliquent la contrainte prévue par le droit de
 
-dent à disculper la personne poursuivie.
-Art. 6571
+procédure sont admises en cas d’impunité de l’acte en Suisse si elles tendent:
+
+79
+80
+81
+
+a.
+
+à disculper la personne poursuivie;
+
+b.
+
+à poursuivre un acte d’ordre sexuel avec des mineurs.81
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 13 déc. 2002, en vigueur depuis le
+1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+
+23
+
+351.1
+
+Entraide judiciaire
+
+Art. 6582
 
 Application du droit étranger
 
@@ -1611,7 +1658,7 @@ causer de graves préjudices aux personnes qui participent à la procédure.
 3 Le droit de refuser de déposer est également admis si la législation de l’Etat requé-
 
 rant le prévoit ou que le fait de déposer puisse entraîner des sanctions pénales ou disciplinaires dans cet Etat ou dans l’Etat de résidence de la personne entendue.
-Art. 65a72
+Art. 65a83
 
 Présence de personnes qui participent à la procédure à l’étranger
 
@@ -1619,24 +1666,6 @@ Présence de personnes qui participent à la procédure à l’étranger
 
 participent à la procédure à l’étranger peuvent être autorisées à assister aux actes
 d’entraide et à consulter le dossier.
-
-70
-71
-72
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-23
-
-351.1
-
-Entraide judiciaire
-
 2 Cette présence peut également être admise si elle permet de faciliter considérable-
 
 ment l’exécution de la demande ou la procédure pénale étrangère.
@@ -1647,7 +1676,7 @@ domaine secret soient portés à leur connaissance avant que l’autorité comp�
 statué sur l’octroi et l’étendue de l’entraide.
 Art. 66
 
-Ne bis in idem73
+Ne bis in idem84
 
 1 L’entraide peut être refusée, si la personne poursuivie réside en Suisse et si l’in-
 
@@ -1655,8 +1684,29 @@ fraction qui motive la demande y fait déjà l’objet d’une procédure pénal
 2 L’entraide peut toutefois être accordée si la procédure ouverte à l’étranger n’est pas
 
 dirigée uniquement contre la personne poursuivie résidant en Suisse ou si l’exécution
-de la demande est de nature à la disculper.74
-Art. 6775
+de la demande est de nature à la disculper.85
+
+82
+83
+84
+85
+
+24
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+Entraide pénale internationale – LF
+
+Art. 6786
+
+351.1
 
 Règle de la spécialité
 
@@ -1680,21 +1730,13 @@ la procédure pénale étrangère est dirigée contre d’autres personnes ayant
 3 L’autorisation d’assister aux actes d’entraide et de consulter le dossier (art. 65a,
 
 al. 1) est soumise aux mêmes conditions.
-Art. 67a76
+Art. 67a87
 
 Transmission spontanée de moyens de preuve et d’informations
 
 1 L’autorité de poursuite pénale peut transmettre spontanément à une autorité étran-
 
 gère des moyens de preuve qu’elle a recueillis au cours de sa propre enquête, lorsqu’elle estime que cette transmission:
-
-73
-74
-75
-76
-
-24
-
 a.
 
 est de nature à permettre d’ouvrir une poursuite pénale, ou
@@ -1702,19 +1744,6 @@ est de nature à permettre d’ouvrir une poursuite pénale, ou
 b.
 
 peut faciliter le déroulement d’une enquête en cours.
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-Entraide pénale internationale – LF
-
-351.1
 
 2 La transmission prévue à l’al. 1 n’a aucun effet sur la procédure pénale en cours en
 
@@ -1741,6 +1770,20 @@ Notification. Généralités
 1 La notification de documents, requise des autorités suisses, peut s’exécuter par
 
 simple remise au destinataire ou par voie postale.
+86
+87
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+25
+
+351.1
+
+Entraide judiciaire
+
 2 Le Conseil fédéral peut autoriser la notification de documents étrangers directe-
 
 ment à leur destinataire en Suisse. Il en fixe les conditions.
@@ -1775,14 +1818,7 @@ sa détention et sa restitution au moment où la Suisse la demande soient garant
 remis qu’avec leur consentement écrit. Celui-ci n’est pas nécessaire lorsque la remise
 est demandée pour l’exécution d’une demande suisse ou pour une confrontation à
 l’étranger.
-
-25
-
-351.1
-
-Entraide judiciaire
-
-Art. 7177
+Art. 7188
 Art. 72
 
 Maintien de la détention
@@ -1796,7 +1832,18 @@ l’office fédéral qui l’a ordonné.
 3 Dans ces cas, l’élargissement du détenu est subordonné à l’accord de l’autorité
 
 étrangère compétente.
+
+88
+
+26
+
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
+
+Entraide pénale internationale – LF
+
 Art. 73
+
+351.1
 
 Sauf-conduit en Suisse
 
@@ -1812,7 +1859,7 @@ mentionnées dans la citation.
 3 Le sauf-conduit prévu à l’al. 1 prend fin dès que la personne quitte la Suisse, mais
 
 au plus tard trois jours après son licenciement par l’autorité qui l’a citée.
-Art. 7478
+Art. 7489
 
 Remise de moyens de preuves
 
@@ -1830,7 +1877,7 @@ garantie de les restituer gratuitement au terme de sa procédure.
 une procédure pénale pendante en Suisse.
 4 Les droits de gage au profit du fisc sont réglés par l’art. 60.
 
-Art. 74a79
+Art. 74a90
 
 Remise en vue de confiscation ou de restitution
 
@@ -1838,22 +1885,6 @@ Remise en vue de confiscation ou de restitution
 
 conservatoire peuvent lui être remis au terme de la procédure d’entraide (art. 80d), en
 vue de confiscation ou de restitution à l’ayant droit.
-77
-78
-79
-
-26
-
-Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-Entraide pénale internationale – LF
-
-351.1
-
 2 Les objets ou valeurs visés à l’al. 1 comprennent:
 
 a.
@@ -1875,7 +1906,20 @@ récompenser l’auteur de l’infraction, ainsi que la valeur de remplacement.
 
 a.
 
+89
+90
+
 si le lésé a sa résidence habituelle en Suisse et qu’ils doivent lui être restitués;
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+27
+
+351.1
+
+Entraide judiciaire
 
 b.
 
@@ -1911,20 +1955,7 @@ si le bien-fondé de la prétention est reconnu par une autorité judiciaire sui
 
 6 Les droits de gage au profit du fisc sont réglés par l’art. 60.
 7 La remise des objets ou valeurs visés à l’al. 1 qui sont attribués à la Suisse en exécution d’un accord de partage en application de la loi fédérale du 19 mars 2004 sur le
-partage des valeurs patrimoniales confisquées80 ne sera pas ordonnée.81
-
-80
-81
-
-RS 312.4
-Introduit par le ch. 2 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs
-patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
-
-27
-
-351.1
-
-Entraide judiciaire
+partage des valeurs patrimoniales confisquées91 ne sera pas ordonnée.92
 
 Chapitre 2
 Section 1
@@ -1934,7 +1965,7 @@ Demandes d’entraide
 
 Art. 75
 
-Qualité pour requérir l’entraide82
+Qualité pour requérir l’entraide93
 
 1 Peuvent requérir l’entraide les autorités appelées à poursuivre une infraction ou à se
 
@@ -1943,9 +1974,28 @@ prononcer dans d’autres procédures auxquelles la présente loi est applicable
 
 actes de procédure, les autorités suisses peuvent également donner suite à leurs
 requêtes.
-3 L’office fédéral requiert l’entraide à prêter en dehors d’une cause pénale.83
+3 L’office fédéral requiert l’entraide à prêter en dehors d’une cause pénale.94
 
-Art. 75a84
+91
+92
+93
+94
+
+28
+
+RS 312.4
+Introduit par le ch. 2 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs
+patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+Entraide pénale internationale – LF
+
+Art. 75a95
+
+351.1
 
 Demandes de la police
 
@@ -1987,36 +2037,16 @@ aux réquisitions de fouille, perquisition, saisie et remise d’objets, une att
 
 Art. 77
 
-Acheminement85
+Acheminement96
 
 1 Les demandes de l’étranger sont adressées à l’autorité cantonale compétente par
 
 l’entremise de l’office fédéral.
-82
-83
-84
-85
-
-28
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-Entraide pénale internationale – LF
-
-351.1
-
 2 Les demandes d’extraits de casier judiciaire ou de vérifications d’identité sont
 
-adressées à l’office fédéral86.
+adressées à l’office fédéral97.
 
-Section 287
+Section 298
 
 Traitement de la demande
 
@@ -2027,6 +2057,27 @@ Réception et transmission
 1 Sous réserve de la transmission directe à l’autorité d’exécution fédérale ou canto-
 
 nale compétente, l’office fédéral reçoit les demandes étrangères.
+
+95
+96
+97
+98
+
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+29
+
+351.1
+
+Entraide judiciaire
+
 2 Il examine sommairement la recevabilité de la demande quant à la forme et trans-
 
 met celle-ci à l’autorité d’exécution compétente, à moins que la requête ne paraisse
@@ -2046,7 +2097,7 @@ Délégation de l’exécution
 1 Si l’exécution d’une demande nécessite des investigations dans plusieurs cantons
 
 ou qu’elle concerne également une autorité fédérale, l’office fédéral peut charger une
-seule autorité de l’exécution. Les art. 352 à 355 du code pénal suisse88 s’appliquent
+seule autorité de l’exécution. Les art. 352 à 355 du code pénal suisse99 s’appliquent
 par analogie.
 2 L’office fédéral peut confier l’exécution partielle ou totale d’une demande à l’auto-
 
@@ -2063,23 +2114,6 @@ Décision de l’office fédéral
 
 L’office fédéral peut statuer sur l’admissibilité de l’entraide et déléguer l’exécution à
 une autorité cantonale ou statuer lui-même sur l’exécution:
-
-86
-87
-88
-
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-RS 311.0
-
-29
-
-351.1
-
-Entraide judiciaire
-
 a.
 
 lorsque la demande nécessite des investigations dans plusieurs cantons;
@@ -2103,7 +2137,18 @@ examen préliminaire de celle-ci.
 2 En cas d’irrecevabilité de la demande, l’autorité d’exécution la retourne à l’autorité
 
 requérante par la même voie que celle suivie lors de l’acheminement.
+
+99
+
+30
+
+RS 311.0. Actuellement "art. 356 à 359".
+
+Entraide pénale internationale – LF
+
 Art. 80a
+
+351.1
 
 Entrée en matière et exécution
 
@@ -2157,69 +2202,12 @@ l’accord par écrit et clôt la procédure.
 3 Si la remise ne concerne qu’une partie des documents, renseignements ou valeurs
 
 requis, la procédure ordinaire se poursuit pour le surplus.
-
-30
-
-Entraide pénale internationale – LF
-
 Art. 80d
-
-351.1
 
 Clôture de la procédure d’exécution
 
 Lorsque l’autorité d’exécution estime avoir traité la demande en totalité ou en partie,
 elle rend une décision motivée sur l’octroi et l’étendue de l’entraide.
-
-Section 389
-
-Voies de recours
-
-Art. 80e
-
-Recours contre les décisions de l’autorité cantonale d’exécution
-
-Peuvent faire l’objet d’un recours:
-a.
-
-la décision de clôture et, conjointement avec celle-ci, les décisions incidentes
-antérieures;
-
-b.
-
-les décisions incidentes antérieures à la décision de clôture, en cas de préjudice immédiat et irréparable découlant:
-1. de la saisie d’objets ou de valeurs, ou
-2. de la présence de personnes qui participent à la procédure à l’étranger.
-
-Art. 80f
-
-Recours contre les décisions de l’autorité cantonale
-de dernière instance
-
-1 La décision de l’autorité cantonale de dernière instance relative à la clôture de la
-
-procédure d’entraide et, conjointement avec celle-ci, les décisions incidentes antérieures peuvent faire l’objet d’un recours de droit administratif devant le Tribunal
-fédéral.
-2 La décision incidente antérieure à la décision de clôture, en cas de préjudice immé-
-
-diat et irréparable au sens de l’art. 80e, let. b, peut faire séparément l’objet d’un
-recours de droit administratif. L’art. 80l, al. 2 et 3, s’applique par analogie.
-Art. 80g
-
-Recours contre les décisions de l’autorité fédérale d’exécution
-
-1 La décision de l’autorité fédérale d’exécution relative à la clôture de la procédure
-
-d’entraide et, conjointement avec celle-ci, les décisions incidentes antérieures peuvent faire l’objet d’un recours de droit administratif devant le Tribunal fédéral.
-2 La décision incidente antérieure à la décision de clôture, en cas de préjudice immé-
-
-diat et irréparable au sens de l’art. 80e, let. b, peut faire séparément l’objet d’un
-recours de droit administratif. L’art. 80l, al. 2 et 3, s’applique par analogie.
-
-89
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
 
 31
 
@@ -2227,6 +2215,28 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er
 
 Entraide judiciaire
 
+Section 3100 Voies de recours
+Art. 80e101
+
+Recours contre les décisions des autorités d’exécution
+
+1 Peuvent faire l’objet d’un recours devant la cour des plaintes du Tribunal pénal
+
+fédéral, la décision de l’autorité cantonale ou fédérale d’exécution relative à la clôture de la procédure d’entraide et, conjointement, les décisions incidentes.
+2 Les décisions incidentes antérieures à la décision de clôture peuvent faire l’objet
+
+d’un recours séparé si elles causent un préjudice immédiat et irréparable en raison:
+a.
+
+de la saisie d’objets ou de valeurs, ou
+
+b.
+
+de la présence de personnes qui participent à la procédure à l’étranger.
+
+3 L’art. 80l, al. 2 et 3, est applicable par analogie.
+
+Art. 80f et 80g102
 Art. 80h
 
 Qualité pour recourir
@@ -2258,7 +2268,7 @@ b.
 pour l’application illégitime ou manifestement incorrecte du droit étranger,
 dans les cas visés par l’art. 65.
 
-2 Les motifs de recours prévus par le droit cantonal de procédure sont réservés.
+2 ...103
 
 Art. 80k
 
@@ -2266,33 +2276,43 @@ Délai de recours
 
 Le délai de recours contre la décision de clôture est de 30 jours dès la communication écrite de la décision; s’il s’agit d’une décision incidente, ce délai est de dix
 jours.
+100
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+101 Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+102 Abrogés par le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+103 Abrogé par le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+32
+
+Entraide pénale internationale – LF
+
 Art. 80l
+
+351.1
 
 Effet suspensif
 
-1 Le recours contre la décision de clôture ou toute autre décision autorisant, soit la
+1 Le recours n’a d’effet suspensif que s’il a pour objet la décision de clôture ou toute
 
-transmission à l’étranger de renseignements concernant le domaine secret, soit le
-transfert d’objets ou de valeurs, a un effet suspensif.
+autre décision qui autorise soit la transmission à l’étranger de renseignements
+concernant le domaine secret soit le transfert d’objets ou de valeurs.104
 2 Toute décision incidente antérieure à la décision de clôture est immédiatement exécutoire.
-3 Toutefois, l’autorité cantonale de recours peut accorder l’effet suspensif à la déci-
+3 La cour des plaintes du Tribunal pénal fédéral peut accorder l’effet suspensif à la
 
-sion prévue à l’al. 2 si l’ayant droit rend vraisemblable que le préjudice est immédiat
-et irréparable au sens de l’art. 80e, let. b.
+décision prévue à l’al. 2 si l’ayant droit rend vraisemblable que le préjudice est
+immédiat et irréparable au sens de l’art. 80e, al. 2.105
 
-Section 490
-
-Dispositions particulières
-
+Section 4106 Dispositions particulières
 Art. 80m
 
 Notification des décisions
 
 1 L’autorité d’exécution et l’autorité de recours notifient leurs décisions:
-
-90
-
-32
 
 a.
 
@@ -2301,13 +2321,6 @@ a.
 b.
 
 à l’ayant droit résidant à l’étranger qui a élu domicile en Suisse.
-
-Introduite par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 114 131; FF 1995 III 1).
-
-Entraide pénale internationale – LF
-
-351.1
 
 2 Le droit à la notification s’éteint lorsque la décision de clôture de la procédure
 
@@ -2336,6 +2349,21 @@ de la demande et statue sur les points qui peuvent être tranchés en l’état 
 3 L’office fédéral impartit à l’Etat requérant un délai de réponse approprié. Si le délai
 
 imparti n’est pas respecté, la demande d’entraide est examinée en l’état du dossier.
+104
+
+Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+105 Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+106 Introduite par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 114 131; FF 1995 III 1).
+
+33
+
+351.1
+
+Entraide judiciaire
+
 Art. 80p
 
 Conditions soumises à acceptation
@@ -2352,10 +2380,9 @@ conditions.
 3 L’office fédéral examine si la réponse de l’Etat requérant constitue un engagement
 
 suffisant au regard des conditions fixées.
-4 La décision de l’office fédéral peut faire l’objet d’un recours devant le Tribunal
+4 La décision de l’office fédéral peut faire l’objet d’un recours devant la cour des
 
-fédéral dans un délai de dix jours dès sa communication écrite. Le Tribunal fédéral
-statue, en règle générale, selon une procédure simplifiée.
+plaintes du Tribunal pénal fédéral dans un délai de dix jours à compter de sa communication écrite. La décision de la cour des plaintes est définitive.107
 Art. 80q
 
 Frais
@@ -2370,13 +2397,7 @@ b.
 les frais de la remise d’objets ou de valeurs aux fins de restitution à l’ayant
 droit.
 
-33
-
-351.1
-
-Entraide judiciaire
-
-Art. 81 à 8491
+Art. 81 à 84108
 
 Quatrième partie
 Délégation de la poursuite pénale
@@ -2390,6 +2411,9 @@ Principe
 1 A la demande de l’Etat où l’infraction a eu lieu, la Suisse peut réprimer à sa place
 
 un acte commis à l’étranger:
+
+107
+
 a.
 
 si l’extradition est exclue;
@@ -2404,6 +2428,16 @@ c.
 si l’Etat requérant donne la garantie de ne plus la poursuivre pour le même
 acte après qu’elle aura été acquittée ou qu’elle aura subi une sanction en
 Suisse.
+
+Nouvelle teneur selon le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+108 Abrogés par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
+
+34
+
+Entraide pénale internationale – LF
+
+351.1
 
 2 La poursuite pénale d’un étranger qui réside habituellement en Suisse peut aussi
 
@@ -2429,17 +2463,7 @@ Art. 87
 For
 
 A moins qu’un for suisse ne soit déjà constitué, il est désigné selon l’art. 348 du code
-pénal suisse92.
-
-91
-92
-
-34
-
-Abrogés par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
-RS 311.0
-
-Entraide pénale internationale – LF
+pénal suisse109.
 
 Section 2
 
@@ -2448,8 +2472,6 @@ Délégation à l’étranger
 Art. 88
 
 Conditions
-
-351.1
 
 Un Etat étranger peut être invité à assumer la poursuite pénale d’une infraction relevant de la juridiction suisse si sa législation permet de poursuivre et de réprimer
 judiciairement cette infraction et si la personne poursuivie:
@@ -2469,6 +2491,9 @@ Effets
 1 Lorsqu’un Etat étranger accepte la poursuite pénale, les autorités suisses s’abs-
 
 tiennent de toute autre mesure à raison du même fait contre la personne poursuivie:
+
+109
+
 a.
 
 tant que l’Etat requis n’a pas fait connaître qu’il lui est impossible de mener
@@ -2479,9 +2504,17 @@ b.
 s’il ressort de la décision rendue dans cet Etat que les conditions de l’art. 5,
 let. a ou b, sont remplies.
 
+RS 311.0. Actuellement "art. 342".
+
+35
+
+351.1
+
+Entraide judiciaire
+
 2 La prescription selon le droit suisse est suspendue tant que l’Etat requis n’a pas mis
 
-fin à la cause, exécution comprise.
+fin à la cause, exécution comprise.110
 3 Si la personne poursuivie a été extradée pour d’autres faits à l’Etat requis, celui-ci
 
 n’est pas tenu d’observer les restrictions prévues à l’art. 38, dans la mesure où il
@@ -2511,13 +2544,6 @@ informe l’Etat requérant, ainsi que l’intéressé.
 4 L’office fédéral peut refuser la poursuite pénale, si des raisons majeures s’y oppo-
 
 sent ou que l’importance de l’infraction ne la justifie pas.
-
-35
-
-351.1
-
-Entraide judiciaire
-
 Art. 92
 
 Actes d’instruction opérés à l’étranger
@@ -2533,10 +2559,25 @@ Frais
 cédure en Suisse et recouvrés. Ils ne sont pas remboursés à l’Etat requérant.
 2 Les cantons disposent du produit des amendes et, sous réserve de l’application de la
 
-loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées93,
-du produit des confiscations.94
+loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées111,
+du produit des confiscations.112
 3 L’Etat requis est informé des frais de procédure causés en Suisse jusqu’au moment
 où il a assumé la poursuite. Leur remboursement n’est pas exigé.
+
+110
+
+La suspension de la prescription est abrogée par les art. 97 ss CP (RS 311.0) et remplacée
+lors de la prescription de la peine par une prolongation du délai ordinaire (RO 2006 3459;
+FF 1999 1787).
+111 RS 312.4
+112 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2004 sur le partage des
+valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+
+36
+
+Entraide pénale internationale – LF
+
+351.1
 
 Cinquième partie
 Exécution des décisions
@@ -2567,38 +2608,19 @@ l’exécution paraît, soit opportune en Suisse, en particulier pour l’une de
 pas le maximum de la peine prévue par le droit suisse pour une infraction du même
 genre. La sanction peut être exécutée même si elle n’atteint pas le minimum prévu
 par le droit suisse.
-3 ...95
+3 ...113
 4 Les amendes, ainsi que les frais des procédures prévues par l’art. 63, peuvent aussi
 
 être recouvrés si le condamné réside habituellement à l’étranger, mais possède des
 biens en Suisse, et si l’Etat requérant accorde la réciprocité.
-
-93
-94
-95
-
-36
-
-RS 312.4
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2004 sur le partage des
-valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
-Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
-
-Entraide pénale internationale – LF
-
 Art. 95
-
-351.1
 
 Exclusion de l’exequatur
 
 1 Le juge doit refuser l’exequatur au cas où:
 
-a.
-
-la prescription absolue de l’action pénale aurait été acquise en droit suisse au
+a.114 la prescription absolue de l’action pénale aurait été acquise en droit suisse au
 moment de la condamnation;
-
 b.
 
 la sanction serait prescrite selon le droit suisse, à supposer qu’une autorité
@@ -2610,7 +2632,19 @@ l’infraction relève également de la juridiction suisse mais n’est passible
 
 2 La condamnation aux frais n’est déclarée exécutoire que s’ils sont dus à l’Etat.
 
+113
+114
+
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 114; FF 1995 III 1).
+La teneur des art. 97 ss CP (RS 311.0) contient un nouveau système de prescription
+(RO 2006 3459; FF 1999 1787).
+
+37
+
+351.1
 Art. 96
+
+Entraide judiciaire
 
 Refus de l’exequatur
 
@@ -2657,16 +2691,14 @@ peut l’être dans l’autre Etat.
 viduelle du condamné est la décision définitive et exécutoire prononcée à l’étranger.
 3 La personne remise à la Suisse conformément à l’al. 1 ne peut pas, sauf accords
 
-contraires conclus avec les autorités compétentes de l’Etat qui l’a remise, être pour37
-
-351.1
-
-Entraide judiciaire
-
-suivie, punie ou extradée à un Etat tiers par les autorités suisses, pour des actes
+contraires conclus avec les autorités compétentes de l’Etat qui l’a remise, être poursuivie, punie ou extradée à un Etat tiers par les autorités suisses, pour des actes
 commis avant sa remise et non visés par le jugement. Ces effets cessent dix jours
 après la libération conditionnelle ou l’élargissement définitif du condamné.
 4 Le Conseil fédéral règle les modalités.
+
+38
+
+Entraide pénale internationale – LF
 
 Section 2
 
@@ -2675,6 +2707,8 @@ Délégation à l’étranger
 Art. 100
 
 Principe
+
+351.1
 
 L’exécution d’une décision pénale suisse peut être déléguée à un Etat étranger:
 a.
@@ -2697,7 +2731,7 @@ l’office fédéral seront observées dans l’Etat requis.
 2 La remise peut avoir lieu sans le consentement du condamné, à condition qu’un
 
 accord international ratifié par la Suisse le prévoie. Dans ce cas, les conditions et les
-effets de la remise sont régis exclusivement par l’accord en question.96
+effets de la remise sont régis exclusivement par l’accord en question.115
 Art. 102
 
 Effets de la délégation
@@ -2720,20 +2754,13 @@ Art. 103
 Pièces à l’appui
 
 Sont joints à la demande, outre les documents prévus par l’art. 28, al. 3:
+
+115
+
 a.
-
-96
-
-38
 
 l’original ou la copie officiellement certifiée conforme de la décision, avec
 attestation de la force exécutoire;
-Introduit par l’art. 2 de l’AF du 19 déc. 2003, en vigueur depuis le 1er oct. 2004
-(RO 2004 4161 4162; FF 2002 4036).
-
-Entraide pénale internationale – LF
-
-351.1
 
 b.
 
@@ -2744,7 +2771,15 @@ c.
 l’original ou la copie officiellement certifiée conforme du dossier pénal, si
 l’Etat requis le demande.
 
+Introduit par l’art. 2 de l’AF du 19 déc. 2003, en vigueur depuis le 1er oct. 2004
+(RO 2004 4161 4162; FF 2002 4036).
+
+39
+
+351.1
 Art. 104
+
+Entraide judiciaire
 
 Décisions sur la demande
 
@@ -2766,7 +2801,7 @@ Art. 105
 
 Juge compétent
 
-Le juge compétent selon l’art. 348 du code pénal suisse97 renseigne le condamné sur
+Le juge compétent selon l’art. 348 du code pénal suisse116 renseigne le condamné sur
 la procédure, l’entend sur l’affaire en présence de son mandataire, puis statue sur
 l’exécution.
 Art. 106
@@ -2796,17 +2831,6 @@ Exécution de la sanction
 3 Si l’exécution ne concerne que les frais, les montants recouvrés, déduction faite des
 
 débours, sont remis à l’Etat requérant sous réserve de réciprocité.
-
-97
-
-RS 311.0
-
-39
-
-351.1
-
-Entraide judiciaire
-
 Art. 108
 
 Frais
@@ -2814,34 +2838,44 @@ Frais
 Les frais au sens de l’art. 31 comprennent, outre les frais d’exécution de la sanction,
 ceux de l’exequatur et des autres mesures d’exécution.
 
+116
+
+40
+
+RS 311.0. Actuellement "art. 342".
+
+Entraide pénale internationale – LF
+
+351.1
+
 Sixième partie
 Dispositions finales
 Art. 109
 
 Abrogation et modification du droit en vigueur
 
-1 La loi fédérale du 22 janvier 189298 sur l’extradition aux Etats étrangers est abro-
+1 La loi fédérale du 22 janvier 1892117 sur l’extradition aux Etats étrangers est abro-
 
 gée.
 2
 
 a.
 
-Le code pénal suisse99 est modifié comme suit:
-
+Le code pénal suisse118 est modifié comme suit:
 Art. 75bis
 ...
 Dispositions transitoires
 ...
+
 b.
 
-Les textes correspondants sont insérés dans le code pénal militaire100 en tant
+Les textes correspondants sont insérés dans le code pénal militaire119 en tant
 qu’art. 56bis et comme disposition transitoire.
 
-3 La loi fédérale sur l’organisation judiciaire du 16 décembre 1943101 est modifiée
-
+3 La loi fédérale sur l’organisation judiciaire du 16 décembre 1943120 est modifiée
 comme suit:
-Art. 100, let. f102
+
+Art. 100, let. f
 ...
 Art. 110
 
@@ -2849,46 +2883,61 @@ Dispositions transitoires
 
 1 Les dispositions de procédures de la loi fédérale du 22 janvier 1892 sur l’ex-
 
-tradition aux Etats étrangers103 restent applicables aux procédures d’extradition en
+tradition aux Etats étrangers121 restent applicables aux procédures d’extradition en
 cours lors de l’entrée en vigueur de la présente loi.
 2 La poursuite et l’exécution de décisions, au sens des quatrième et cinquième parties
 
 de la présente loi, ne peuvent être assumées que si la demande concerne une infraction commise postérieurement à son entrée en vigueur.
+
+117
+118
+119
+120
+
+[RS 3 501]
+RS 311.0. Ces dispositions ont actuellement une nouvelle teneur.
+RS 321.0
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
+ch. III. RO 2006 1205 art. 131 al. 1].
+121 [RS 3 501]
+
+41
+
+351.1
+
+Entraide judiciaire
+
 3 Le
 
 Conseil fédéral peut donner suite à une demande d’extradition ou à une
 demande concernant d’autres actes d’entraide, présentée en raison d’infractions dont
-
-98
-99
-100
-101
-102
-103
-
-40
-
-[RS 3 501]
-RS 311.0. Les dispositions mentionnées ci-dessous sont insérées dans ledit code.
-RS 321.0
-RS 173.110. Actuellement "LF d’organisation judiciaire".
-Cette disposition a actuellement une nouvelle teneur.
-[RS 3 501]
-
-Entraide pénale internationale – LF
-
-351.1
-
-la prescription est exclue au sens des art. 75bis du code pénal suisse104, ou 56bis du
-code pénal militaire105, même si l’action pénale ou la peine est prescrite au moment
+la prescription est exclue au sens des art. 75bis du code pénal suisse122, ou 56bis du
+code pénal militaire123, même si l’action pénale ou la peine est prescrite au moment
 de l’entrée en vigueur de ces dispositions.
-Art. 110a106
+Art. 110a124
 
 Disposition transitoire concernant la modification
-du 4 octobre 1996107
+du 4 octobre 1996125
 
 Les dispositions de la modification du 4 octobre 1996 concernant la présente loi
 s’appliquent à toutes les procédures en cours lors de son entrée en vigueur.
+Art. 110b126
+
+Disposition transitoire de la modification du 17 juin 2005
+
+Les procédures de recours contre les décisions rendues en première instance avant
+l’entrée en vigueur de la présente modification sont régies par l’ancien droit.
 Art. 111
 
 Exécution
@@ -2904,23 +2953,19 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 1983108
+Date de l’entrée en vigueur: 1er janvier 1983127
 
-104
-105
-106
+122
+123
+124
 
-RS 311.0
-RS 321.0
+RS 311.0. Correspond actuellement à l’art. 101 CP (RO 2006 3459).
+RS 321.0. Correspond actuellement à l’art. 59 CPM (RO 2006 3389).
 Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 114 131; FF 1995 III 1).
-107 RO 1997 114; FF 1995 III 1
-108 ACF du 24 fév. 1982 (RO 1982 877)
-
-41
-
-351.1
+125 RO 1997 114; FF 1995 III 1
+126 Introduit par le ch. 30 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+127 ACF du 24 fév. 1982 (RO 1982 877)
 
 42
-
-Entraide judiciaire
