@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/97043/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Loi
 fixant le traitement des fonctionnaires et employés
 de l'Etat du Valais
 du 12 novembre 1982
-
+______________________________________________________________
 vu les articles 41, chiffre 4 et 42 de la Constitution cantonale;
 vu l'article 23 de la loi fixant le statut des fonctionnaires et employés de l'Etat
 du Valais (loi sur le statut des fonctionnaires);
@@ -296,12 +296,8 @@ Le Département des finances opère, après audition du fonctionnaire concerné,
 les réductions qui s'imposent sur le traitement des fonctionnaires qui ne se
 conforment pas aux dispositions en tant qu'elles concernent les avis de congé,
 de service extérieur, de maladie ou de service militaire.
-Art. 17
-Droit au traitement du personnel retraité appelé en remplacement
-Le personnel au bénéfice d'une rente de la Caisse de prévoyance du personnel
-de l'Etat du Valais appelé à un poste de remplacement a droit au traitement
-afférent à ce poste. Demeurent réservées les dispositions statutaires de la
-Caisse de prévoyance du personnel de l'Etat du Valais.
+Art. 175
+Abrogé
 Art. 18
 Naissance et fin de droit au traitement
 Le droit au traitement prend naissance le jour de l'entrée en fonctions et s'éteint
@@ -337,16 +333,16 @@ compensation.
 Chapitre 3: Allocations sociales
 Art. 204
 Abrogé.
-
-172.4
--7Art. 214
+Art. 214
 Allocations familiales
 1
 Le fonctionnaire avec charge de famille reçoit, conformément à l'annexe 2:
 a) une allocation pour enfant, majorée pour le troisième enfant et les enfants
 suivants jusqu'à l'âge de 18 ans;
 b) une allocation de formation professionnelle en faveur des enfants de 16 à 25
-révolus qui poursuivent leurs études ou font un apprentissage;
+
+172.4
+-7révolus qui poursuivent leurs études ou font un apprentissage;
 c) une allocation de naissance ou d'accueil.
 2
 L'allocation pour enfant est servie sans limite d'âge et pendant toute la durée
@@ -391,15 +387,15 @@ Art. 27bis4 Réduction d'activité
 Par voie d'ordonnance, le Conseil d'Etat peut prévoir la possibilité pour le
 fonctionnaire de réduire, à sa demande, son taux d'activité de 20% au maximum
 dans les cinq ans précédant l'âge de la retraite statutaire.
-
-172.4
--82
-
+2
 Cette réduction entraîne une diminution correspondante du traitement.
+3
 L'Etat prend à sa charge au moins le versement des cotisations de prévoyance
 professionnelle de l'employeur afférentes à la part d'activité réduite, et
 permettant de maintenir le traitement assuré à son niveau antérieur.
-3
+
+172.4
+-8-
 
 Chapitre 6: Vacances
 Art. 28
@@ -442,9 +438,7 @@ La loi fixe le minimum et le maximum des traitements de base dans le cadre
 d'une échelle des traitements et arrête les dispositions concernant les éléments
 du traitement liés à la personne du fonctionnaire, ainsi que les allocations
 familiales, de renchérissement et autres.
-
-172.4
--9Art. 30bis4 Treizième salaire
+Art. 30bis4 Treizième salaire
 1
 Le versement du dernier sixième du treizième salaire est suspendu.
 2
@@ -453,9 +447,8 @@ du ménage financier de l'Etat le permet.
 Art. 313
 Abrogé.
 
-Situation acquise
-
-Art. 324
+172.4
+-9Art. 324
 Entrée en vigueur
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 Ainsi donné en seconds débats en séance du Grand Conseil, à Sion, le
@@ -480,6 +473,8 @@ modification du 20 juin 1995: titre, n.t.: art.
 1, 2, 3, 8, 9, 10, 21, 29, 30, 32; n.: art. 7bis,
 18bis, 19bis, 27bis, 30bis ; a.: art. 4, 20, 9bis,
 20, 22-24
+5
+modification du 12 octobre 2006: a.: art. 17
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -497,17 +492,19 @@ RO/VS 1988, 107
 1.1.1989
 
 RO/VS 1990, 57
-
-1.9.1990
-
 RO/VS 1993, 33
 
+1.9.1990
 1.1.1994
 
 RO/VS 1995, 34
 
 1.1.1996
 1.1.1999
+
+BO No 43/2006
+
+1.1.2007
 
 Annexe 1
 Echelle des traitements de l'administration cantonale
@@ -550,16 +547,30 @@ Maximum
 8
 68 998.–
 96 597.–
+9
+66 729.–
+93 421.–
+10
+63 611.–
+89 055.–
+10,5
+62 125.–
+86 975.–
+11
+60 640.–
+84 896.–
+12
+57 808.–
+80 931.–
+12,5
+56 457.–
+79 040.–
+13
+55 107.–
+77 150.–
 
 172.4
-- 10 9
-10
-10,5
-11
-12
-12,5
-13
-13,5
+- 10 13,5
 14
 15
 16
@@ -574,13 +585,6 @@ Maximum
 25
 26
 
-66 729.–
-63 611.–
-62 125.–
-60 640.–
-57 808.–
-56 457.–
-55 107.–
 53 820.–
 52 533.–
 50 079.–
@@ -596,13 +600,6 @@ Maximum
 31 039.–
 29 589.–
 
-93 421.–
-89 055.–
-86 975.–
-84 896.–
-80 931.–
-79 040.–
-77 150.–
 75 348.–
 73 546.–
 70 111.–
