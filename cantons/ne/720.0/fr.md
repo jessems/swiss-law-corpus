@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.0"
 title: "Loi sur les constructions"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/53189/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/53191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10003"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les constructions (LConstr.)
 
 Etat au
 er
-1 janvier 2006
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
@@ -442,28 +442,40 @@ spécialiste au sens de l'alinéa 1.
 Enquête publique
 et opposition
 
-Art. 34 1Tout projet de construction ou d'installation doit être mis à l'enquête
+Art. 344) 1Tout projet de construction ou d'installation doit être mis à l'enquête
 publique, de façon à permettre aux intéressés de faire opposition.
 2
 
+La procédure d'opposition est gratuite. Le Conseil communal peut toutefois
+mettre les frais de procédure à la charge de l'opposant qui a agi avec témérité
+ou légèreté, ou qui a usé de procédés de mauvaise foi.
+3
+
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19795), et ses dispositions d'exécution sont applicables par analogie.
+
+4)
+5)
+
+6
+
+Teneur selon L du 6 décembre 2006 (FO 2006 N° 95
+RSN 152.130
+
+720.0
+4
+
 Une opposition abusive peut donner lieu à des dommages-intérêts aux
-conditions prévues par les articles 41 et suivants du code des obligations4).
+conditions prévues par les articles 41 et suivants du code des obligations6).
 Perches-gabarits
 
 Art. 35 1Pendant la durée de l'enquête publique, les limites extérieures des
 constructions et installations projetées doivent être marquées par la pose de
 perches-gabarits ou par tout autre moyen adéquat.
-2
+4
 
 Le Conseil communal peut renoncer à cette exigence lorsqu'elle est
 manifestement inutile, notamment en cas d'accord des voisins.
-4)
-
-6
-
-RS 220
-
-720.0
 Sanction à deux
 degrés
 
@@ -523,20 +535,23 @@ Art. 39 Peuvent notamment être assujettis à la procédure simplifiée:
 a) les petites constructions et les agrandissements mineurs des bâtiments,
 ainsi que les ouvertures de fenêtres en façade ou en toiture;
 b) l'installation durable d'un mobilhome, d'une caravane ou d'un motorhome;
+6)
+
+RS 220
+
+7
+
+720.0
 c) les modifications mineures de terrain;
 d) les clôtures dont la hauteur dépasse 1 mètre;
 e) les routes privées et autres installations d'équipement technique
 aménagées à la surface du sol ou souterraines telles que les accès, les
 conduites, les places de stationnement isolées pour véhicules à moteur.
-
 Dérogations
 
 Art 40 1Des dérogations au plan d'aménagement et à la présente loi peuvent
 être octroyées si les trois conditions cumulatives suivantes sont remplies:
 a) elles sont justifiées par des circonstances particulières;
-7
-
-720.0
 b) elles ne portent pas atteinte à un intérêt public important, notamment à
 l'aspect historique, esthétique ou pittoresque d'une localité, d'un quartier,
 d'une rue ou d'un bâtiment;
@@ -562,7 +577,7 @@ Contrôle de
 conformité
 a) compétence
 
-Art. 425) 1Dans un délai d'un mois dès l'avis de terminaison des travaux, la
+Art. 427) 1Dans un délai d'un mois dès l'avis de terminaison des travaux, la
 commune contrôle la conformité de l'ouvrage aux plans approuvés et au
 permis de construire.
 2
@@ -572,7 +587,7 @@ même pour l’ouvrage ayant fait l’objet d’une ou de plusieurs autorisation
 spéciales de droit cantonal.
 b) conséquences
 
-Art. 436) Lorsque la construction ou l’installation n'est pas conforme aux
+Art. 438) Lorsque la construction ou l’installation n'est pas conforme aux
 exigences précitées, la commune, les départements compétents ou les
 services de l’administration cantonale pour ce qui a trait aux autorisations de
 droit cantonal (ci-après: les instances compétentes) ordonnent les mesures
@@ -587,15 +602,26 @@ notamment l'autorisation d'exploiter une entreprise industrielle, sont réservé
 Autorisations
 spéciales
 
-Art. 457)
+Art. 459)
 
+7)
+8)
+9)
+
+8
+
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+Abrogé par L du 30 août 2005 avec effet au 1er janvier 2006
+
+720.0
 Section 3: Mesures administratives
 Nature des
 mesures
 a) dans la zone
 d'urbanisation
 
-Art. 468) 1Lorsqu'une construction ou une installation n'est pas conforme aux
+Art. 4610) 1Lorsqu'une construction ou une installation n'est pas conforme aux
 prescriptions de la présente loi ou aux autorisations délivrées, les instances
 compétentes peuvent ordonner notamment les mesures suivantes:
 a) la suspension des travaux;
@@ -603,20 +629,6 @@ b) l'évacuation;
 c) l'interdiction d'occuper les locaux, de les utiliser ou de les exploiter;
 d) la remise en état, l'entretien, la modification, la suppression ou la
 démolition.
-
-5)
-6)
-7)
-8)
-
-8
-
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-Abrogé par L du 30 août 2005 avec effet au 1er janvier 2006
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-
-720.0
 2
 
 Avant de prendre de telles mesures, les instances compétentes peuvent
@@ -629,7 +641,7 @@ constatent et des mesures qu'elles entendent prendre pour y remédier.
 b) hors de la zone
 d’urbanisation
 
-Art. 46a9) Les mesures mentionnées à l’article 46 sont de la compétence du
+Art. 46a11) Les mesures mentionnées à l’article 46 sont de la compétence du
 département pour les constructions ou installations situées hors de la zone
 d’urbanisation.
 
@@ -643,7 +655,7 @@ naturelles.
 Mesures
 provisionnelles
 
-Art. 4810) 1En cas d’urgence ou si cela paraît nécessaire pour assurer la
+Art. 4812) 1En cas d’urgence ou si cela paraît nécessaire pour assurer la
 sécurité des personnes et des biens, les instances compétentes peuvent
 prendre des mesures provisionnelles sans audition préalable et sans délai
 d’exécution.
@@ -658,7 +670,7 @@ L'opposition ne suspend point l'exécution des mesures prises.
 Exécution par
 substitution
 
-Art. 4911) 1Les instances compétentes peuvent décider de faire exécuter les
+Art. 4913) 1Les instances compétentes peuvent décider de faire exécuter les
 décisions entrées en force aux frais du propriétaire, si ce dernier n'obtempère
 pas dans le délai qui lui a été imparti.
 2
@@ -669,9 +681,25 @@ Hypothèque légale Art. 50
 
 Les frais d'exécution par substitution sont garantis par une
 hypothèque légale, valable sans inscription, conformément aux articles 836 du
-code civil suisse12) et 99 de la loi concernant l'introduction du code civil suisse,
-du 22 mars 191013).
+code civil suisse14) et 99 de la loi concernant l'introduction du code civil suisse,
+du 22 mars 191015).
+10)
 
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+12)
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+13)
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+14)
+RS 210
+15)
+RSN 211.1
+11)
+
+9
+
+720.0
 Compétence du
 département
 
@@ -682,29 +710,11 @@ département est autorisé à les prendre à sa place.
 Section 4: Voies de droit
 Principes
 
-Art. 5214) 1Les décisions des communes et des autorités compétentes
+Art. 5216) 1Les décisions des communes et des autorités compétentes
 chargées de rendre les décisions spéciales en application de la présente loi
 sont susceptibles d'un recours auprès du Conseil d'Etat, puis au Tribunal
-
-9)
-
-Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-11)
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-12)
-RS 210
-13)
-RSN 211.1
-14)
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-10)
-
-9
-
-720.0
 administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197915).
+administratives (LPJA), du 27 juin 1979.
 2
 
 Lorsque la décision a été rendue après une mise à l'enquête publique, les
@@ -734,13 +744,13 @@ des raisons d'urbanisme, de sécurité ou de salubrité.
 2
 
 La procédure prévue par la loi sur l'expropriation pour cause d'utilité publique
-(LEXUP), du 26 janvier 198716), est applicable.
+(LEXUP), du 26 janvier 198717), est applicable.
 
 Section 6: Dispositions pénales
 Contraventions
 
-Art. 55 1Les infractions à la présente loi et à ses dispositions d'exécution sont
-punies des arrêts ou d'une amende d'un montant maximum de 20.000 francs.
+Art. 5518) 1Les infractions à la présente loi et à ses dispositions d'exécution
+sont punies de l'amende jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -767,6 +777,17 @@ La personne morale, la société ou le propriétaire de l'entreprise sont
 solidairement responsables de l'amende et des frais, à moins qu'ils ne
 prouvent avoir pris toute mesure utile pour assurer une gestion conforme aux
 prescriptions légales et réglementaires en vigueur.
+16)
+
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+RSN 710
+18)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+17)
+
+10
+
+720.0
 3
 
 Le jugement pénal fixe l'étendue de cette responsabilité.
@@ -783,15 +804,6 @@ l'immeuble.
 Si l'administration cantonale ou le Conseil communal en font la demande, le
 dossier doit leur être soumis.
 
-15)
-16)
-
-10
-
-RSN 152.130
-RSN 710
-
-720.0
 CHAPITRE 5
 Dispositions transitoires et finales
 Dispositions
@@ -808,7 +820,7 @@ d'application
 
 Art. 59 Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les
 arrêtés et règlements édictés par le Conseil d'Etat ainsi que les règlements
-communaux fondés sur la loi sur les constructions, du 12 février 195717),
+communaux fondés sur la loi sur les constructions, du 12 février 195719),
 demeurent en vigueur jusqu'à leur remplacement par de nouvelles
 dispositions.
 
@@ -820,79 +832,70 @@ du territoire
 Art. 60 Les articles 11, alinéas 2 et 3, 17, alinéa 3, 22, alinéas 1 et 3, 31, 51,
 alinéas 2 et 4, 59, alinéa 1, lettre c, et alinéa 3, 67, 85, alinéa 1, 89, 102, 103,
 104, 107, alinéa 2, 108 et 125 de la loi cantonale sur l'aménagement du
-territoire, du 2 octobre 199118), sont abrogés et remplacés par les dispositions
-suivantes19):
+territoire, du 2 octobre 199120), sont abrogés et remplacés par les dispositions
+suivantes21):
 
 d) loi sur les
 routes et voies
 publiques
 
 Art. 61 L'article 56a, alinéa 3, de la loi sur les routes et voies publiques, du 21
-août 184920), est abrogé et remplacé par la disposition suivante:
-Art. 56a 21)
+août 184922), est abrogé et remplacé par la disposition suivante:
+Art. 56a 23)
 
 e) loi concernant Art. 62 L'article 31 du code rural, maintenu en vigueur par l'article 68 de la loi
 l'introduction du
-concernant l'introduction du code civil suisse, du 22 mars 191022), est abrogé
+concernant l'introduction du code civil suisse, du 22 mars 191024), est abrogé
 code civil suisse
 
 et remplacé par la disposition suivante:
-Art. 3123)
+Art. 3125)
 
+19)
+
+RLN II 638
+RSN 701.0
+21)
+Texte inséré dans ladite L
+22)
+RSN 735.10
+23)
+Texte inséré dans ladite L
+24)
+RSN 211.1
+25)
+Texte inséré dans ladite L
+20)
+
+11
+
+720.0
 f) loi sur la
 protection de la
 nature
 
 Art. 63 Les articles 36 et 61 de la loi sur la protection de la nature, du 22 juin
-199424), sont abrogés et remplacés par les dispositions suivantes:
-Art. 3625)
-Art. 6126)
+199426), sont abrogés et remplacés par les dispositions suivantes:
+Art. 3627)
+Art. 6128)
 
 g) loi sur les eaux
 
-Art. 64 L'article 15 de la loi sur les eaux, du 24 mars 195327), est abrogé et
+Art. 64 L'article 15 de la loi sur les eaux, du 24 mars 195329), est abrogé et
 remplacé par la disposition suivante:
-Art. 1528)
+Art. 1530)
 
 Abrogation du droit Art. 65
 antérieur
 
 Sont abrogés, dès l'entrée en vigueur de la présente loi:
 
-17)
+a) la loi sur les constructions, du 12 février 195731);
 
-RLN II 638
-RSN 701.0
-19)
-articles insérés dans ladite loi
-20)
-RSN 735.10
-21)
-article inséré dans ladite loi
-22)
-RSN 211.1
-23)
-article inséré dans ladite loi
-24)
-RSN 461.10
-25)
-article inséré dans ladite loi
-26)
-article inséré dans ladite loi
-27)
-RSN 731.101
-28)
-article inséré dans ladite loi
-18)
-
-11
-
-720.0
-a) la loi sur les constructions, du 12 février 195729);
 b) l'article 31, lettre a, de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197930);
+(LPJA), du 27 juin 197932);
 c) l'article 61 de la loi cantonale sur l'aménagement du territoire (LCAT), du 2
-octobre 199131).
+octobre 199133).
 Dispositions
 nouvelles
 a) loi cantonale
@@ -900,34 +903,73 @@ sur
 l'aménagement
 du territoire
 
-Art. 66 La loi cantonale sur l'aménagement du territoire, du 2 octobre 199132),
+Art. 66 La loi cantonale sur l'aménagement du territoire, du 2 octobre 199134),
 est complétée par les dispositions suivantes:
 
 c) limite fictive de
 gabarits
 
-Art. 11a33)
-Art. 2234)
+Art. 11a35)
+Art. 2236)
 
 Zone d'ancienne
 localité
 
-Art. 57a35)
+Art. 57a37)
 
 d) émoluments
 
-Art. 64a36)
-Art. 6537)
-Art. 7538)
+Art. 64a38)
+Art. 6539)
+Art. 7540)
 
 b) loi sur les
 routes et voies
 publiques
 
-Art. 67 La loi sur les routes et voies publiques, du 21 août 184939), est
+Art. 67 La loi sur les routes et voies publiques, du 21 août 184941), est
 complétée par les dispositions suivantes:
-TITRE V40)
+TITRE V42)
 
+26)
+
+RSN 461.10
+Texte inséré dans ladite L
+28)
+Texte inséré dans ladite L
+29)
+RSN 731.101
+30)
+Texte inséré dans ladite L
+31)
+RLN II 638
+32)
+RSN 152.130
+33)
+RSN 701.0
+34)
+RSN 701.0
+35)
+Texte inséré dans ladite L
+36)
+Texte inséré dans ladite L
+37)
+Texte inséré dans ladite L
+38)
+Texte inséré dans ladite L
+39)
+Texte inséré dans ladite L
+40)
+Texte inséré dans ladite L
+41)
+RSN 735.10
+42)
+Texte inséré dans ladite L
+27)
+
+12
+
+720.0
 Référendum
 
 Art. 68 La présente loi est soumise au référendum facultatif.
@@ -943,33 +985,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 16 octobre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-29)
-
-RLN II 638
-RSN 152.130
-31)
-RSN 701.0
-32)
-RSN 701.0
-33)
-article inséré dans ladite loi
-34)
-article inséré dans ladite loi
-35)
-article inséré dans ladite loi
-36)
-article inséré dans ladite loi
-37)
-article inséré dans ladite loi
-38)
-article inséré dans ladite loi
-39)
-RSN 735.10
-40)
-Titre inséré dans ladite loi
-30)
-
-12
+13
 
 720.0
 
@@ -996,6 +1012,8 @@ Section 1
 Section 2
 CHAPITRE 4
 Section 1
+
+14
 
 Dispositions générales et organisation
 But et champ d'application
@@ -1085,8 +1103,6 @@ Principe ..................................................................
 Contrôle des constructions
 Permis de construire
 
-13
-
 720.0
 Caractère obligatoire du permis .............................
 Exceptions ..............................................................
@@ -1114,8 +1130,6 @@ Section 5
 Section 6
 
 CHAPITRE 5
-
-14
 
 Contrôle de conformité et autorisation d'exploiter
 Obligation d'informer ..............................................
@@ -1200,10 +1214,13 @@ f) loi sur la protection de la nature .........................
 61
 62
 63
+15
 
 720.0
 
 TITRE V
+
+16
 
 64
 65
@@ -1223,5 +1240,3 @@ Promulgation .....................................................
 
 68
 69
-
-15
