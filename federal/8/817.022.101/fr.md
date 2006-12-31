@@ -4,8 +4,8 @@ sr: "817.022.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/794"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les sucres, les denrées alimentaires sucrées et les produits à base de cacao"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et les produits à base de cacao
 
 817.022.101
 
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 12 décembre 2006)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -60,30 +60,35 @@ Art. 2
 
 Sucres
 
-1 Par sucres, on entend tous les monosaccharides et disaccharides naturellement pré-
+1 Par sucres, on entend tous les monosaccharides et disaccharides naturellement
 
-sents dans les denrées alimentaires. En font notamment partie les produits définis
+présents dans les denrées alimentaires. En font notamment partie les produits définis
 aux art. 3 à 9.
-2 Les sucres définis aux art. 3 à 7 sont soumis aux exigences de l’annexe 1.
+2 Les sucres définis aux art. 3 à 7a sont soumis aux exigences de l’annexe 1.2
 
 Art. 3
 
 Sucre et sucre brut
 
 1 Le sucre (sucre blanc) est du saccharose purifié et cristallisé.
-2 Le sucre brut est le sucre de pureté moindre, extrait prématurément du processus
 
-de cristallisation lors de la fabrication de saccharose.
 RO 2005 5909
 1
 RS 817.02
+2
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
 
 1
 
 817.022.101
-Art. 4
 
 Denrées alimentaires et divers objets usuels
+
+2 Le sucre brut est le sucre de pureté moindre, extrait prématurément du processus
+
+de cristallisation lors de la fabrication de saccharose.
+Art. 4
 
 Sucre liquide inverti, sirop de sucre inverti
 
@@ -133,6 +138,9 @@ Art. 7
 Sucre de fruits (fructose)
 
 Le sucre de fruits (D-fructose) est le sucre obtenu:
+
+2
+
 a.
 
 à partir de fruits sucrés ou d’autres végétaux par hydrolyse;
@@ -142,29 +150,38 @@ b.
 à partir de sucre inverti ou de sirop de glucose isomérisé, par des méthodes
 physico-chimiques.
 
+Sucres, denrées alimentaires sucrées et produits à base de cacao
+
+Art. 7a3
+
+817.022.101
+
+Tréhalose
+
+1 Le tréhalose est un disaccharide non réducteur constitué de deux fractions de
+
+glucose unies par une liaison glycosidique α,1,1. Il est obtenu à partir d’amidon
+liquéfié par un processus enzymatique en plusieurs stades.
+2 La dénomination «tréhalose» doit être suivie d’un renvoi à une note bien visible en
+
+bas de page, indiquant: «le tréhalose est une source de glucose».
 Art. 8
 
 Sucre de lait (lactose)
 
 Le sucre de lait (lactose) est le sucre obtenu à partir de petit-lait exempt d’albumine
 lactique.
-
-2
-
-Sucres, denrées alimentaires sucrées et produits à base de cacao
-
 Art. 9
-
-817.022.101
 
 Sucre de malt (maltose)
 
 Le sucre de malt (maltose) est le sucre obtenu par séparation enzymatique de matières premières contenant de l’amidon.
-Art. 10
+Art. 104
 
 Sucre gélifiant
 
-Le sucre gélifiant est un mélange de sucre, de pectine et d’acide citrique.
+Le sucre gélifiant est un mélange de sucre et d’additifs. Il peut contenir de l’huile
+comestible végétale en faibles quantités.
 Art. 11
 
 Sucre vanillé, sucre vanilliné
@@ -172,12 +189,12 @@ Sucre vanillé, sucre vanilliné
 1 Le sucre vanillé est un mélange de sucre et de vanille séchée. Il doit satisfaire aux
 
 exigences de l’annexe 1.
-2 Le sucre vanilliné est un mélange de sucre et de vanilline. Il doit satisfaire aux exi-
+2 Le sucre vanilliné est un mélange de sucre et de vanilline. Il doit satisfaire aux
 
-gences de l’annexe 1.
-3 Les mélanges de sucre vanillé et de sucre vanilliné ou de vanilline doivent être dé-
+exigences de l’annexe 1.
+3 Les mélanges de sucre vanillé et de sucre vanilliné ou de vanilline doivent être
 
-signés comme «sucre vanilliné».
+désignés comme «sucre vanilliné».
 Art. 12
 
 Sucre caramélisé (sucre caramel)
@@ -190,7 +207,21 @@ Sucres en morceaux
 
 Les sucres présentés en morceaux peuvent contenir du beurre de cacao et de
 l’amidon. Ils doivent satisfaire aux exigences de l’annexe 1.
+
+3
+4
+
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
+
+3
+
+817.022.101
 Art. 14
+
+Denrées alimentaires et divers objets usuels
 
 Indication du poids net
 
@@ -212,12 +243,6 @@ Art. 16
 Dénomination spécifique
 
 Le mot «miel» n’est pas admis pour désigner des mélanges de mélasse et de miel.
-
-3
-
-817.022.101
-
-Denrées alimentaires et divers objets usuels
 
 Chapitre 4
 
@@ -248,17 +273,27 @@ fraise») figure dans le même champ visuel que la représentation graphique.
 4 Les produits dont la teneur en caféine dépasse 30 mg par ration journalière doivent
 
 porter, outre les indications visées à l’art. 2 de l’ordonnance du DFI du 23 novembre
-2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)2, une indication telle que «contient de la caféine».
+2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)5, une indication telle que «contient de la caféine».
 Art. 18
 
 Massepain
 
-1 Le massepain est un mélange constitué d’amandes émondées et broyées, et de su-
+1 Le massepain est un mélange constitué d’amandes émondées et broyées, et de
 
-cres.
+sucres.
 2 Il doit satisfaire aux exigences de l’annexe 2.
 
+5
+
+4
+
+RS 817.022.21
+
+Sucres, denrées alimentaires sucrées et produits à base de cacao
+
 Art. 19
+
+817.022.101
 
 Persipan
 
@@ -283,13 +318,6 @@ Bonbons au lait et bonbons à la crème
 
 Les bonbons au lait et les et bonbons à la crème sont des bonbons qui satisfont aux
 exigences de l’annexe 2.
-2
-
-4
-
-RS 817.022.21
-
-Sucres, denrées alimentaires sucrées et produits à base de cacao
 
 Chapitre 5
 
@@ -298,8 +326,6 @@ Glace comestible
 Art. 22
 
 Dispositions générales
-
-817.022.101
 
 1 La glace comestible est une préparation gelée ou semi-gelée obtenue à partir de
 
@@ -315,6 +341,9 @@ pasteurisés avant d’être gelés. Font exception les produits visés à l’a
 5 La dénomination spécifique «glace comestible» peut être remplacée par les déno-
 
 minations spécifiques correspondantes visées aux art. 23 à 29.
+6 L’utilisation prépondérante de produits laitiers fermentés en lieu et place de lait
+
+peut être indiquée dans la dénomination spécifique.6
 Art. 23
 
 Crème glacée
@@ -322,7 +351,19 @@ Crème glacée
 1 La crème glacée (ice cream) est une glace comestible fabriquée à partir d’un
 
 mélange gelé de crème, de lait et de sucres. La crème liquide ou le lait peuvent être
-remplacés par du beurre, de la crème en poudre ou du lait en poudre. A titre de complément, d’autres produits laitiers peuvent y être incorporés.
+remplacés par du beurre, de la crème en poudre ou du lait en poudre. A titre de
+complément, d’autres produits laitiers peuvent y être incorporés.
+6
+
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
+
+5
+
+817.022.101
+
+Denrées alimentaires et divers objets usuels
+
 2 La crème glacée doit satisfaire aux exigences de l’annexe 3.
 3 La crème glacée ne peut contenir aucune matière grasse issue d’ingrédients non
 
@@ -352,12 +393,7 @@ Art. 28
 Glace
 
 La glace est une glace comestible qui satisfait aux exigences de l’annexe 3.
-5
-
-817.022.101
 Art. 29
-
-Denrées alimentaires et divers objets usuels
 
 Glace semi-gelée
 
@@ -381,6 +417,12 @@ fruits, jus de fruits, noix ou chocolat.
 
 tions que la glace comestible.
 
+6
+
+Sucres, denrées alimentaires sucrées et produits à base de cacao
+
+817.022.101
+
 Chapitre 6
 Section 1
 
@@ -397,9 +439,9 @@ cacao L.).
 2 Par cacao en grains, on entend les fèves de cacao, torréfiées ou non, nettoyées et
 
 décortiquées.
-3 Le cacao en pâte est la pâte obtenue à partir de cacao en grains par un procédé mé-
+3 Le cacao en pâte est la pâte obtenue à partir de cacao en grains par un procédé
 
-canique et de laquelle aucune matière grasse naturelle n’a été retirée.
+mécanique et de laquelle aucune matière grasse naturelle n’a été retirée.
 4 Le beurre de cacao est la matière grasse obtenue à partir de fèves de cacao ou de
 
 parties de fèves de cacao.
@@ -418,12 +460,6 @@ maigre, cacao en poudre fortement dégraissé, cacao fortement dégraissé) doit
 
 par mélange de cacao en poudre et de sucres. Il doit satisfaire aux exigences de
 l’annexe 4.
-6
-
-Sucres, denrées alimentaires sucrées et produits à base de cacao
-
-817.022.101
-
 4 Le cacao sucré en poudre pauvre en graisse ou maigre (cacao sucré pauvre en
 
 graisse ou maigre, cacao sucré en poudre fortement dégraissé, cacao sucré fortement
@@ -435,10 +471,18 @@ Cacao de ménage sucré en poudre
 
 1 Le cacao de ménage sucré en poudre (cacao de ménage sucré, chocolat de ménage
 
-en poudre) est un mélange de cacao en poudre et de sucres. Il doit satisfaire aux exigences de l’annexe 4.
+en poudre) est un mélange de cacao en poudre et de sucres. Il doit satisfaire aux
+exigences de l’annexe 4.
 2 Le cacao de ménage sucré en poudre pauvre en graisse ou maigre (cacao de
 
-ménage sucré pauvre en graisse ou maigre, cacao de ménage sucré en poudre fortement dégraissé, cacao de ménage sucré fortement dégraissé) est un mélange de cacao maigre en poudre et de sucres. Il doit satisfaire aux exigences de l’annexe 4.
+ménage sucré pauvre en graisse ou maigre, cacao de ménage sucré en poudre fortement dégraissé, cacao de ménage sucré fortement dégraissé) est un mélange de
+cacao maigre en poudre et de sucres. Il doit satisfaire aux exigences de l’annexe 4.
+
+7
+
+817.022.101
+
+Denrées alimentaires et divers objets usuels
 
 Section 2
 
@@ -461,29 +505,27 @@ Art. 36
 Chocolat au lait et chocolat de ménage au lait
 
 Le chocolat au lait et le chocolat de ménage au lait sont des denrées alimentaires
-obtenues à partir de produits dérivés du cacao, de sucres et de lait ou de produits laitiers. Ils doivent satisfaire aux exigences de l’annexe 5.
+obtenues à partir de produits dérivés du cacao, de sucres et de lait ou de produits
+laitiers. Ils doivent satisfaire aux exigences de l’annexe 5.
 Art. 37
 
 Chocolat au lait écrémé
 
 Le chocolat au lait écrémé est du chocolat contenant une part de lait écrémé (liquide
 ou déshydraté). Il doit satisfaire aux exigences de l’annexe 5.
-Art. 38
+Art. 387
 
 Chocolat à la crème et chocolat à la double crème
 
-Le chocolat à la crème et le chocolat à la double crème sont des chocolats qui doivent satisfaire aux exigences de l’annexe 5.
+Le chocolat à la crème et le chocolat à la double crème sont des chocolats au lait qui
+doivent satisfaire aux exigences de l’annexe 5.
 Art. 39
 
 Chocolat granulé, chocolat en flocons
 
-Le chocolat granulé et le chocolat en flocons sont des chocolats sous forme de granules ou de flocons. Ils doivent satisfaire aux exigences de l’annexe 5.
-7
-
-817.022.101
+Le chocolat granulé et le chocolat en flocons sont des chocolats sous forme de
+granules ou de flocons. Ils doivent satisfaire aux exigences de l’annexe 5.
 Art. 40
-
-Denrées alimentaires et divers objets usuels
 
 Chocolat au lait granulé, chocolat au lait en flocons
 
@@ -499,6 +541,17 @@ Chocolat aux noisettes gianduja
 chocolat et de noisettes finement broyées. Il doit satisfaire aux exigences de
 l’annexe 5.
 2 Peuvent être ajoutés:
+
+7
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
+
+Sucres, denrées alimentaires sucrées et produits à base de cacao
+
+817.022.101
 
 a.
 
@@ -518,7 +571,8 @@ Chocolat au lait et aux noisettes gianduja
 
 1 Le chocolat au lait et aux noisettes gianduja est une denrée alimentaire obtenue à
 
-partir de chocolat au lait et de noisettes finement broyées. Il doit satisfaire aux exigences de l’annexe 5.
+partir de chocolat au lait et de noisettes finement broyées. Il doit satisfaire aux
+exigences de l’annexe 5.
 2 Peuvent être ajoutés des amandes, des noisettes et d’autres fruits à coque, entiers
 
 ou en morceaux, dans une proportion telle que le poids de ces ingrédients, y compris
@@ -547,13 +601,7 @@ matière grasse est fixée à l’annexe 5.
 4 Le chocolat blanc de couverture (couverture blanche) est du chocolat blanc dont la
 
 teneur minimale en matière grasse est fixée à l’annexe 5.
-8
-
-Sucres, denrées alimentaires sucrées et produits à base de cacao
-
 Art. 45
-
-817.022.101
 
 Chocolat fourré
 
@@ -564,7 +612,13 @@ teneur minimale en chocolat fixée à l’annexe 5.
 2 Les articles de boulangerie, de biscuiterie et de biscotterie dont la partie extérieure
 
 est conforme à l’al. 1 ne sont pas soumis à cette disposition.
-Art. 46
+
+9
+
+817.022.101
+Art. 468
+
+Denrées alimentaires et divers objets usuels
 
 Pralinés, pralines
 
@@ -576,14 +630,19 @@ de chocolat fourré;
 
 b.
 
-de couches de chocolats mentionnés aux art. 34 à 38 et 41 à 44 et de couches
-d’autres matières comestibles; les couches de chocolats doivent être, au
-moins en partie, clairement apparentes et satisfaire à la teneur minimale
-fixée à l’annexe 5, ou
+d’une seule espèce de chocolat au sens des art. 34 à 38 et 41 à 44;
 
 c.
 
-d’un mélange de chocolats visés aux art. 34 à 38 et 43 à 44 et d’autres matières comestibles; la part des chocolats utilisés doit satisfaire à la teneur minimale fixée à l’annexe 5.
+de couches de chocolats au sens des art. 34 à 38 et 41 à 44 et de couches
+d’autres matières comestibles; la part des chocolats utilisés doit satisfaire à
+la teneur minimale fixée à l’annexe 5 ou
+
+d.
+
+d’un mélange de chocolats au sens des art. 34 à 38 et 43 à 44 et d’autres
+matières comestibles; la part des chocolats utilisés doit satisfaire à la teneur
+minimale fixée à l’annexe 5.
 
 Art. 47
 
@@ -602,10 +661,7 @@ Calcul des pourcentages
 
 visées aux art. 34 à 38 et 43, on déduira préalablement de la masse du produit fini les
 composants suivants:
-a.
-
-les ingrédients visés à l’art. 51, al. 2 et 3;
-
+a.9 les ingrédients visés à l’art. 51, al. 2;
 b.
 
 les arômes ajoutés;
@@ -622,14 +678,24 @@ Art. 49
 Produits pour la préparation de boissons au cacao
 
 Les produits pour la préparation de boissons au cacao sont des mélanges de cacao en
-poudre ou de cacao maigre en poudre, sous forme de poudre, de granulés ou de solution (concentré), et d’ingrédients tels que sucres, lait ou composants du lait.
+poudre ou de cacao maigre en poudre, sous forme de poudre, de granulés ou de
+solution (concentré), et d’ingrédients tels que sucres, lait ou composants du lait.
 
+8
 9
 
-817.022.101
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
+
+Sucres, denrées alimentaires sucrées et produits à base de cacao
+
 Art. 50
 
-Denrées alimentaires et divers objets usuels
+817.022.101
 
 Masses à glacer à l’eau et masses à glacer grasses
 
@@ -693,11 +759,9 @@ Art. 53
 
 Indications complémentaires
 
-1 Les indications requises à l’art. 2 OEDAl3 doivent être complétées par l’indication
+1 Les indications requises à l’art. 2 OEDAl10 doivent être complétées par l’indication
 
 de la teneur minimale en matière sèche de cacao, en pour-cent masse, pour:
-
-3
 
 10
 
@@ -719,7 +783,11 @@ le cacao de ménage sucré en poudre pauvre en graisse ou maigre;
 
 RS 817.022.21
 
-Sucres, denrées alimentaires sucrées et produits à base de cacao
+11
+
+817.022.101
+
+Denrées alimentaires et divers objets usuels
 
 e.
 
@@ -739,15 +807,12 @@ le chocolat de ménage au lait;
 
 i.
 
-les produits pour la préparation de boissons au cacao.
+...11
 
-817.022.101
+2 Dans le cas des produits au chocolat vendus à la pièce sous forme d’œufs, de
 
-2 Dans le cas des produits au chocolat vendus à la pièce sous forme d’œufs, de la-
-
-pins, de coccinelles, etc., des pralinés vendus en vrac et des articles de confiserie au
-chocolat vendus à la pièce, dont le poids par unité est inférieur à 50 g, les indications
-prescrites à l’al. 1 doivent figurer au moins sur un écriteau bien visible, placé à
+lapins, de coccinelles, etc., des pralinés vendus en vrac et des articles de confiserie
+au chocolat vendus à la pièce, dont le poids par unité est inférieur à 50 g, les indications prescrites à l’al. 1 doivent figurer au moins sur un écriteau bien visible, placé à
 proximité immédiate du produit correspondant.
 3 En dérogation à l’art. 15, al. 3, OEDAl:
 
@@ -788,14 +853,34 @@ Entrée en vigueur
 
 Art. 55
 La présente ordonnance entre en vigueur le 1er janvier 2006.
-
 11
+
+12
+
+Abrogée par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4913).
+
+Sucres, denrées alimentaires sucrées et produits à base de cacao
+
+817.022.101
+
+Dispositions finales de la modification du 15 novembre 200612
+Les denrées alimentaires concernées par les modifications visées aux ch. I et II
+peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
+31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
+épuisement des stocks.
+
+12
+
+RO 2006 4913
+
+13
 
 817.022.101
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 1
+Annexe 113
 (art. 2, al. 2, 11, al. 2, et 13)
 
 Exigences s’appliquant aux sucres et aux produits
@@ -827,9 +912,9 @@ max. 50
 max. 0,4
 
 % masse
-% masse1
-% masse1
-% masse1
+% massea
+% massea
+% massea
 
 4. Sirop de sucre inverti
 a. Matière sèche
@@ -839,8 +924,8 @@ c. Cendres conductimétriques
 min. 62
 % masse
 sup. 50
-% masse1
-max. 0,4 % masse1
+% massea
+max. 0,4 % massea
 
 5. Sirop de glucose
 a. Matière sèche
@@ -854,9 +939,9 @@ max. 1
 max. 5
 
 % masse
-% masse1, exprimé en D-glucose
-% masse1
-% masse1
+% massea, exprimé en D-glucose
+% massea
+% massea
 
 min. 93
 min. 20
@@ -864,9 +949,9 @@ max. 1
 max. 5
 
 % masse
-% masse1, exprimé en D-glucose
-% masse1
-% masse1
+% massea, exprimé en D-glucose
+% massea
+% massea
 
 6. Sirop de glucose déshydraté
 a. Matière sèche
@@ -878,13 +963,17 @@ d. Teneur en fructose
 a. Teneur en glucose
 b. Matière sèche
 c. Cendres sulfatées
+13
 
-12
+14
 
-min. 99,5 % masse1
+min. 99,5 % massea
 min. 90
 % masse
-max. 0,25 % masse1
+max. 0,25 % massea
+
+Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
 
 Sucres, denrées alimentaires sucrées et produits à base de cacao
 
@@ -895,10 +984,10 @@ a. Teneur en glucose
 b. Matière sèche
 c. Cendres sulfatées
 
-min. 99,5 % masse1
+min. 99,5 % massea
 min. 98
 % masse
-max. 0,25 % masse1
+max. 0,25 % massea
 
 9. Sucre de fruits (fructose)
 a. Teneur en fructose
@@ -911,9 +1000,9 @@ min. 99,5
 max. 0,1
 max. 0,5
 
-% masse1
+% massea
 % masse
-% masse1
+% massea
 % masse
 
 min. 10
@@ -935,17 +1024,26 @@ Teneur en vanille séchée
 Teneur en vanilline
 12. Sucres en morceaux
 
-1
+13. Tréhalose
+a. Teneur en tréhalose
+b. Perte au séchage (60 ºC, 5h)
+c. Teneur en cendres
+a
 
-rapporté à la matière sèche
+min. 98
+% massea
+max. 1,5 % masse
+max. 0,05 % masse
 
-13
+rapportée à la matière sèche
+
+15
 
 817.022.101
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 2
+Annexe 214
 (art. 17, al. 2, 18, al. 2, 19, al. 2, et 21)
 
 Exigences s’appliquant aux articles de pâtisserie et de confiserie
@@ -953,7 +1051,9 @@ Exigences s’appliquant aux articles de pâtisserie et de confiserie
 Teneur en caféine (y compris
 la caféine naturelle)
 
-max.250 mg par kg
+max.6
+
+g par kg
 
 2. Massepain
 a. Teneur en sucres
@@ -981,9 +1081,14 @@ Teneur en matière grasse lactique
 
 14
 
+16
+
 min. 4
 
 % masse
+
+Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
 
 Sucres, denrées alimentaires sucrées et produits à base de cacao
 
@@ -1052,13 +1157,13 @@ min. 3 % masse
 min. 8 % masse
 min. 30 % masse
 
-15
+17
 
 817.022.101
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 4
+Annexe 415
 (art. 32 et 33)
 
 Exigences s’appliquant au cacao en poudre
@@ -1072,7 +1177,7 @@ max. 9 % masse1
 2. Cacao maigre en poudre
 Teneur en beurre de cacao
 
-min. 8 % masse1
+max.20 % massea
 
 3. Cacao sucré en poudre
 Teneur en cacao en poudre
@@ -1091,13 +1196,19 @@ min. 25 % masse
 
 6. Cacao de ménage sucré en poudre maigre
 Teneur en cacao maigre en poudre
-1
-
-16
-
-rapporté à la matière sèche
 
 min. 25 % masse
+
+a
+
+rapportée à la matière sèche
+
+15
+
+Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4913).
+
+18
 
 Sucres, denrées alimentaires sucrées et produits à base de cacao
 
@@ -1115,8 +1226,7 @@ min. 35 % masse
 min. 14 % masse
 min. 18 % masse
 
-2. Chocolat de ménage (calcul selon
-l’art. 48)
+2. Chocolat de ménage (calcul selon l’art. 48)
 a. Matière sèche totale de cacao
 b. Matière sèche dégraissée de cacao
 c. Beurre de cacao
@@ -1163,7 +1273,7 @@ min. 2,5 % masse
 min. 3,5 % masse
 min. 25 % masse
 
-17
+19
 
 817.022.101
 
@@ -1232,7 +1342,7 @@ min. 20 % masse et max. 40 % masse
 a. Matière sèche lactique
 b. Noisettes finement broyées
 
-18
+20
 
 min. 10 % masse
 (rapporté à la part de chocolat)
@@ -1295,10 +1405,10 @@ min. 10 % masse
 min. 10 % masse
 min. 20 % masse
 
-19
+21
 
 817.022.101
 
-20
+22
 
 Denrées alimentaires et divers objets usuels
