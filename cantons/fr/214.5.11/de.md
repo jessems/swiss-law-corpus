@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/26456/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "pdf"
 ---
@@ -259,12 +259,9 @@ Personen vorzuweisen haben.
 Art. 25
 …
 Art. 26
-
 3. Protokoll und Sitzungsort (Art. 24 GBG)
-
 1 Die Geometerin oder der Geometer führt das Sitzungsprotokoll.
 2 Die Sitzungen werden in der Regel auf dem Grundbuchamt durchgeführt.
-
 Art. 27
 
 4. Anerkennungssitzungen (Art. 25 GBG)
@@ -586,9 +583,10 @@ Werden Eintragungen in Anwendung von Artikel 54b Abs. 2 nicht ins
 EDV-Grundbuch übernommen, so teilt die Grundbuchverwalterin oder der
 Grundbuchverwalter dies den betroffenen Personen mit.
 Art. 54e e) Aufnahme von Miteigentumsanteilen
-Miteigentumsanteile an Grundstücken im Miteigentum von Ehegattinnen
-und Ehegatten sowie für Parkplätze, Garagen, Keller oder ähnliche Lokale
-müssen nicht als Grundstücke aufgenommen werden.
+Miteigentumsanteile an Grundstücken im Miteigentum von Ehegatten oder
+von eingetragenen Partnerinnen oder Partnern sowie für Parkplätze,
+Garagen, Keller oder ähnliche Lokale müssen nicht als Grundstücke
+aufgenommen werden.
 Art. 54f f) Persönliche Daten
 Es wird ein Personenregister (Eigentümerinnen und Eigentümer sowie
 andere Berechtigte) erstellt. Dieses kann die folgenden Daten enthalten:
@@ -597,7 +595,6 @@ b) AHV-Nummer;
 c) Handelsregisternummer;
 d) Abstammung;
 e) Ledigenname;
-f) Vorname der Ehegattin oder des Ehegatten;
 
 13
 
@@ -605,6 +602,8 @@ Grundbuch – R
 
 214.5.11
 
+f) Vorname der Person, die mit der eingetragenen Person verheiratet ist
+oder in eingetragener Partnerschaft lebt;
 g) Postadresse.
 Art. 54g g) Bewilligungspflichtiger Datenzugriff
 1 Der direkte Datenzugriff erfolgt auf einer separaten Auskunftsdatenbank.
@@ -627,12 +626,8 @@ Daten über die Eigentumsverhältnisse an Grundstücken weiteren Behörden
 gestatten, sofern sie diese Daten zur Erfüllung ihrer Aufgaben benötigen.
 5 Für den indirekten Zugriff gilt der Artikel 970 des Schweizerischen
 Zivilgesetzbuchs.
-Art. 54h
-
-h) Art und Weise des Zugriffs
-
+Art. 54h h) Art und Weise des Zugriffs
 1 Der Datenzugriff erfolgt über einen informatischen Schlüssel. Es kann
-
 sich dabei um ein Passwort, eine Magnetkarte oder um ein anderes
 technisches Hilfsmittel handeln, das den direkten Zugriff auf das
 Informatiksystem ermöglicht.
@@ -642,8 +637,6 @@ automatisch aufgezeichnet und protokolliert.
 4 Für den direkten Zugriff wird eine Pauschalgebühr oder eine pro Abfrage
 speziell berechnete Gebühr erhoben. Bei der Gebühr pro Abfrage erfolgt
 die Abrechnung automatisch anhand des Zugriffsprotokolls. Die
-Verordnung vom 29. April 2002 über die Grundbuchgebühren ist
-anwendbar.
 
 14
 
@@ -651,6 +644,8 @@ Grundbuch – R
 
 214.5.11
 
+Verordnung vom 29. April 2002 über die Grundbuchgebühren ist
+anwendbar.
 Art. 54i i) Zugriffsbewilligung
 1 Die Zugriffsbewilligung wird von der Grundbuchverwalterin oder dem
 Grundbuchverwalter erteilt.
@@ -685,19 +680,18 @@ Art. 56
 
 b) Bezeichnung der natürlichen Personen
 
-Art. 57
-
-2. Aufnahme (Art. 54 GBG)
-a) Strassen und Gewässer
-1 Kantons- und Gemeindestrassen in Gemeinden oder Teilen von
-Gemeinden, die bereits Gegenstand eines Verfahrens für die Anlegung des
-
 15
 
 Grundbuch – R
 
 214.5.11
 
+Art. 57
+
+2. Aufnahme (Art. 54 GBG)
+a) Strassen und Gewässer
+1 Kantons- und Gemeindestrassen in Gemeinden oder Teilen von
+Gemeinden, die bereits Gegenstand eines Verfahrens für die Anlegung des
 eidgenössischen Grundbuches waren, werden nur durch besonderen
 Entscheid des Staatsrates aufgenommen.
 2 Die anderen Kantons- und Gemeindestrassen werden im Rahmen des
@@ -734,18 +728,19 @@ e) Teilung oder Vereinigung von Grundstücken
 Werden mehrere Grundstücke geteilt oder vereinigt, so verweist die
 Grundbuchverwalterin oder der Grundbuchverwalter auf dem neuen Blatt
 auf die alten Nummern.
-Art. 62
-3. Anzeigen (Art. 57 GBG)
-1 Die Grundbuchverwalterin oder der Grundbuchverwalter teilt lediglich
-die Änderungen am Eigentum, an der Nutzniessung, an den Wohnrechten
-und an den selbständigen und dauernden Rechten mit.
-2 Diese Änderungen werden mitgeteilt:
+
 16
 
 Grundbuch – R
 
 214.5.11
 
+Art. 62
+3. Anzeigen (Art. 57 GBG)
+1 Die Grundbuchverwalterin oder der Grundbuchverwalter teilt lediglich
+die Änderungen am Eigentum, an der Nutzniessung, an den Wohnrechten
+und an den selbständigen und dauernden Rechten mit.
+2 Diese Änderungen werden mitgeteilt:
 a) der Kantonalen Steuerverwaltung;
 b) dem Amt für Statistik;
 c) der Kantonalen Gebäudeversicherung;
@@ -782,6 +777,13 @@ Grundbuchkreisen des Kantons errichtet werden, so ist auf den der
 Grundbuchverwalterin oder dem Grundbuchverwalter übergebenen
 Urkunden auf diesen Umstand hinzuweisen.
 2 Für jeden Grundbuchkreis ist eine Urkundenausfertigung einzureichen.
+
+17
+
+Grundbuch – R
+
+214.5.11
+
 Art. 67
 bb) Verfahren
 Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder dem
@@ -792,12 +794,6 @@ die
 anderen
 betroffenen
 Grundbuchverwalterinnen und Grundbuchverwalter.
-17
-
-Grundbuch – R
-
-214.5.11
-
 Art. 68
 cc) Titel, Gebühren
 1 Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder
@@ -838,17 +834,17 @@ wurden, sowie ihrer Bevollmächtigten;
 c) die Bezeichnung des angefochtenen Entscheides;
 d) die Begehren der Beschwerde führenden Person;
 e) die festgestellten Tatsachen;
-f) die rechtlichen Erwägungen;
-g) die Entscheidformel in der Sache selbst und in bezug auf die Kosten;
-h) das Datum des Entscheides und die Unterschriften der Präsidentin oder
-des Präsidenten und der Sekretärin oder des Sekretärs, und
-i) die Rechtsmittelinstanz sowie die Rechtsmittelfrist.
 18
 
 Grundbuch – R
 
 214.5.11
 
+f) die rechtlichen Erwägungen;
+g) die Entscheidformel in der Sache selbst und in bezug auf die Kosten;
+h) das Datum des Entscheides und die Unterschriften der Präsidentin oder
+des Präsidenten und der Sekretärin oder des Sekretärs, und
+i) die Rechtsmittelinstanz sowie die Rechtsmittelfrist.
 Art. 72
 3. Kosten (Art. 75 GBG)
 1 Die Verfahrenskosten bestehen aus:
@@ -874,12 +870,6 @@ kantonale Kataster auf lose Blätter übertragen werden.
 2 Die Blätter tragen den Vermerk: kantonaler Kataster.
 3 Die Übertragung erfolgt ohne Änderung des Wortlauts.
 4…
-2. KAPITEL
-Schlussbestimmungen
-Art. 73
-1. Änderung
-Die Ausführungsverordnung vom 8. Januar und 2. März 1954 betreffend
-das Einführungsgesetz vom 25. November 1952 zum Bundesgesetz vom
 
 19
 
@@ -887,6 +877,12 @@ Grundbuch – R
 
 214.5.11
 
+2. KAPITEL
+Schlussbestimmungen
+Art. 73
+1. Änderung
+Die Ausführungsverordnung vom 8. Januar und 2. März 1954 betreffend
+das Einführungsgesetz vom 25. November 1952 zum Bundesgesetz vom
 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes wird wie
 folgt geändert:
 …
@@ -918,18 +914,18 @@ k) Beschluss vom 9. November 1923 zur Aufhebung des Grundbuchamtes
 des XII. Kreises (Surpierre),
 l) Beschluss vom 29. November 1935 zur Aufhebung des
 Grundbuchamtes Favernach,
-m) Beschluss vom 16. September 1957 betreffend die Aufsichtsbehörde
-über das Grundbuch,
-n) Beschluss vom 3. März 1967 betreffend die von den
-Grundbuchbeamten zu leistenden Sicherheiten, und
-o) Beschluss vom 13. Mai 1968 betreffend die Aufhebung des
-Grundbuchamtes Domdidier.
 20
 
 214.5.11
 
 Grundbuch – R
 
+m) Beschluss vom 16. September 1957 betreffend die Aufsichtsbehörde
+über das Grundbuch,
+n) Beschluss vom 3. März 1967 betreffend die von den
+Grundbuchbeamten zu leistenden Sicherheiten, und
+o) Beschluss vom 13. Mai 1968 betreffend die Aufhebung des
+Grundbuchamtes Domdidier.
 Art. 75
 3. Inkrafttreten
 1 Dieses Reglement tritt am 1. Januar 1987 in Kraft.
