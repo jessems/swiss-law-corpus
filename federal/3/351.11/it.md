@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/878_878_878"
 title: "Ordinanza del 24 febbraio 1982 sull'assistenza internazionale in materia penale (OAIMP)"
 short: "OAIMP"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/878_878_878/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-878_878_878-20040401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/878_878_878/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-878_878_878-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assistenza internazionale in materia penale
 351.11
 
 (OAIMP)
-del 24 febbraio 1982 (Stato 14 ottobre 2003)
+del 24 febbraio 1982 (Stato 1° gennaio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 31 capoverso 4, 68 capoverso 2 e 111 della legge federale
@@ -50,18 +50,18 @@ riceve in visione il testo integrale non modificato.
 
 porti d’informazioni.
 
+RU 1982 878
 1
-2
-3
-4
-5
-
 RS 351.1
+2
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
+3
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
+4
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+5
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 2004 4937).
 
 1
 
@@ -81,10 +81,9 @@ Art. 4
 Procedura in caso di giurisdizione penale federale
 
 Nelle cause penali di competenza del Tribunale penale federale e non delegate a
-un’autorità cantonale (art. 18 della LF6 del 15 giugno 1934 sulla procedura penale),
-la proposta di estradizione all’Ufficio federale (parte seconda della legge) e le
-domande d’«altra assistenza» a uno Stato estero (parte terza della legge) sono fatte
-dal procuratore generale della Confederazione o dal giudice istruttore federale.7
+un’autorità cantonale (art. 18 della LF del 15 giu. 19346 sulla procedura penale), la
+proposta di estradizione all’Ufficio federale (parte seconda della legge) e le domande
+d’«altra assistenza» a uno Stato estero (parte terza della legge) sono fatte dal procuratore generale della Confederazione o dal giudice istruttore federale.7
 2 La proposta di delega all’estero del perseguimento penale o dell’esecuzione (parti
 
 quarta e quinta della legge) è fatta dal procuratore generale della Confederazione.
@@ -96,37 +95,47 @@ decisa dalle autorità cantonali d’intesa con il Ministero pubblico della Conf
 delle domande estere d’assunzione del perseguimento penale o
 d’assunzione dell’esecuzione è decisa dall’Ufficio federale d’intesa con il Ministero
 pubblico della Confederazione.
-Art. 5
+Art. 58
 
 Comunicazioni all’Ufficio federale
 
-Le decisioni giudiziarie e le decisioni cantonali di ultima istanza inerenti all’assistenza giudiziaria internazionale in materia penale devono essere comunicate all’Ufficio federale.
+Le decisioni di autorità cantonali e federali inerenti all’assistenza giudiziaria internazionale in materia penale nonché decisioni della corte dei reclami penali del Tribunale penale federale devono essere comunicate all’Ufficio federale.
 Art. 6
 
 Consenso
 
 Se un provvedimento d’assistenza presuppone il consenso dell’interessato (art. 7, 54,
 70 e 101 della legge), questi dev’essere avvertito della possibilità di revocare il consenso e del termine concessogli a tal fine. Tale avvertimento è menzionato nel processo verbale.
+
+6
+
+7
+8
+
+2
+
+[CS 3 286; RU 1971 777 n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170,
+1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719
+n. II 3 2725 n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9,
+2004 1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1
+4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3. RU 2010 1881]. Vedi ora: gli art. 25 e
+26 del Codice di procedura penale del 5 ott. 2007 (RS 312.0).
+Nuovo testo giusta il n. 8 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
+personale del Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 172.220.117).
+Nuovo testo giusta il n. II 25 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+
+Assistenza internazionale in materia penale. O
+
 Art. 7
+
+351.11
 
 Trasmissione alle autorità federali
 
 Ove trattisi di decidere giusta l’articolo 17 della legge, le autorità esecutive trasmettono l’inserto alla competente autorità federale.
-
-6
-7
-
-2
-
-RS 312.0
-Nuovo testo giusta il n. 8 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
-personale del Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 172.220.117).
-
-Assistenza internazionale in materia penale – O
-
 Art. 8
-
-351.11
 
 Scelta della procedura
 
@@ -160,7 +169,7 @@ Elezione di domicilio
 La parte, o il suo patrocinatore, che abiti all’estero deve eleggere un domicilio in
 Svizzera dove possano esserle fatte le notificazioni. In caso contrario, le notificazioni
 potranno essere omesse.
-Art. 9a8
+Art. 9a9
 
 Persona toccata
 
@@ -194,7 +203,7 @@ Domande svizzere
 
 sempre che lo Stato richiesto non ponga altre esigenze.
 
-8
+9
 
 Introdotto dal n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
 
@@ -209,8 +218,7 @@ Assistenza giudiziaria
 a.
 
 siano atte ad aggravare la situazione di persone nello Stato richiesto a cagione delle loro opinioni politiche, della loro appartenenza a un determinato
-gruppo sociale o per considerazioni di razza, confessione o nazionalità;
-oppure
+gruppo sociale o per considerazioni di razza, confessione o nazionalità; oppure
 
 b.
 
@@ -234,10 +242,10 @@ Ripartizione delle spese tra Confederazione e Cantoni
 
 1 Di regola le autorità federali e cantonali non riscuotono le une dalle altre né emo-
 
-lumenti né indennità per il tempo o il lavoro dedicato al disbrigo di affari contemplati dalla legge.9
+lumenti né indennità per il tempo o il lavoro dedicato al disbrigo di affari contemplati dalla legge.10
 1bis Le spese a carico della Confederazione nell’applicazione dell’articolo 79a lettera
 
-b della legge sono assunte dal Cantone.10
+b della legge sono assunte dal Cantone.11
 2 Qualora un’autorità federale ordini l’arresto di una persona, la Confederazione
 
 assume le spese dei seguenti provvedimenti:
@@ -257,7 +265,7 @@ d.
 
 cure mediche indispensabili al carcerato.
 
-Art. 1411
+Art. 1412
 
 Esame preliminare
 
@@ -266,9 +274,9 @@ l’estero siano adempiuti (art. 78 cpv. 2, 91 cpv. 1 e 104 della legge), l’ac
 la trasmissione della domanda all’autorità esecutiva non è impugnabile a titolo
 indipendente.
 
-9
 10
 11
+12
 
 4
 
@@ -276,7 +284,7 @@ Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997
 Introdotto dal n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
 
-Assistenza internazionale in materia penale – O
+Assistenza internazionale in materia penale. O
 
 351.11
 
@@ -285,7 +293,7 @@ Sezione 1: Rimpatrio di minori di 20 anni
 Art. 15
 1 L’autorità minorile competente (art. 33 cpv. 1 della legge) è quella designata dal
 
-Cantone giusta l’articolo 369 del Codice penale svizzero12.
+Cantone giusta l’articolo 369 del Codice penale svizzero13.
 2 Le autorità cantonali, se ricevono direttamente da un’autorità estera una domanda
 
 di rimpatrio concernente uno straniero minore di 20 anni, contro cui sanno che
@@ -301,7 +309,7 @@ Comunicazione con i posti consolari stranieri
 
 Ogni straniero arrestato dev’essere informato senza indugio che ha il diritto di far
 avvertire il competente posto consolare del suo Paese d’origine e di comunicare con
-esso (art. 36 della Conv. di Vienna del 24 apr. 196313 sulle relazioni consolari).
+esso (art. 36 della Conv. di Vienna del 24 apr. 196314 sulle relazioni consolari).
 Art. 17
 
 Diritto d’essere sentiti
@@ -315,8 +323,8 @@ Processo verbale
 
 1 L’audizione è verbalizzata. Il processo verbale deve indicare:
 
-12
 13
+14
 
 a.
 
@@ -337,7 +345,8 @@ d.
 le dichiarazioni fatte dalla persona perseguita circa le sue condizioni personali, e le sue eventuali obiezioni contro l’ordine di arresto o l’estradizione
 (art. 52 cpv. 2 della legge);
 
-RS 311.0
+RS 311.0. Vedi ora l’art. 35 della LF del 20 giu. 2003 sul diritto penale minorile
+(RS 311.1).
 RS 0.191.02
 
 5
@@ -346,7 +355,7 @@ RS 0.191.02
 
 Assistenza giudiziaria
 
-e.14 se la persona perseguita acconsenta all’estradizione secondo l’articolo 7 della
+e.15 se la persona perseguita acconsenta all’estradizione secondo l’articolo 7 della
 legge o all’estradizione semplificata secondo l’articolo 54 della medesima
 (art. 6);
 f.
@@ -379,7 +388,7 @@ carcerato.
 3 Il presente articolo si applica anche quando il carcere in vista d’estradizione è
 
 ordinato in aggiunta a quello preventivo o espiatorio.
-Art. 2115
+Art. 2116
 
 Estradizione semplificata
 
@@ -391,15 +400,15 @@ Esecuzione della decisione
 Gli averi personali dell’estradando e gli oggetti e i beni sequestrati a titolo conservativo possono essere consegnati alle autorità dello Stato richiedente anche in assenza di una domanda speciale. Per gli oggetti e i beni, ciò vale anche se scoperti ad
 estradizione avvenuta ovvero quando non sia possibile eseguire l’estradizione.
 
-14
 15
+16
 
 6
 
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
 
-Assistenza internazionale in materia penale – O
+Assistenza internazionale in materia penale. O
 
 Art. 23
 
@@ -431,8 +440,8 @@ Truffa in materia di tasse
 1 Se implica l’applicazione della coercizione processuale, l’assistenza di cui all’arti-
 
 colo 3 capoverso 3 della legge è concessa ove trattisi di reati configurabili come
-truffa in materia di tasse a tenore dell’articolo 14 capoverso 2 della legge federale sul
-diritto penale amministrativo16.
+truffa in materia di tasse a tenore dell’articolo 14 capoverso 2 della legge federale del
+22 marzo 197417 sul diritto penale amministrativo.
 2 La domanda non può essere respinta per il solo motivo che il diritto svizzero non
 
 prevede lo stesso genere di tasse o disposizioni dello stesso tipo in materia di tasse.
@@ -447,24 +456,24 @@ Atto ufficiale
 espiatorio.
 Art. 26
 
-Presenza di persone che partecipano al processo all’estero17
+Presenza di persone che partecipano al processo all’estero18
 
-1 ...18
+1 …19
 2 L’autorità esecutiva decide circa il diritto dei partecipanti al processo estero di
 
-porre domande e di proporre determinati atti istruttori suppletivi.19
+porre domande e di proporre determinati atti istruttori suppletivi.20
 3 Se un’autorità penale estera chiede alle autorità svizzere il consenso per procedere
 
-autonomamente ad atti istruttori in Svizzera, s’applica il decreto del Consiglio federale del 7 luglio 197120 che dà facoltà ai Dipartimenti e alla Cancelleria federale di
-16
+autonomamente ad atti istruttori in Svizzera, s’applica il decreto del Consiglio federale del 7 luglio 197121 che dà facoltà ai Dipartimenti e alla Cancelleria federale di
 17
 18
 19
 20
+21
 
 RS 313.0
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
-Abrogato dal n. I dell’O del 9 dic. 1996 (RU 1997 132).
+Abrogato dal n. I dell’O del 9 dic. 1996, con effetto dal 1° feb. 1997 (RU 1997 132).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
 [RU 1971 1053. RU 1999 1258 art. 34]. Vedi ora art. 31 dell’O del 25 nov. 1998
 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
@@ -476,16 +485,16 @@ sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
 Assistenza giudiziaria
 
 accordare l’autorizzazione prevista dall’articolo 271 numero 1 del Codice penale
-svizzero21. L’autorizzazione è accordata previa consultazione delle autorità cantonali
+svizzero22. L’autorizzazione è accordata previa consultazione delle autorità cantonali
 interessate.
-Art. 2722
+Art. 2723
 
 Asseverazione di deposizioni
 
 Il giuramento è incompatibile con il diritto svizzero (art. 65 cpv. 2 della legge) anche
 quando la legge lascia al testimone o perito la scelta di asseverare la deposizione con
 giuramento o affermazione solenne e questi rifiuta di giurare.
-Art. 2823
+Art. 2824
 
 Sezione 2: Singoli provvedimenti d’assistenza
 Art. 29
@@ -494,7 +503,7 @@ Attestazione della notificazione
 
 A comprova della notificazione va trasmessa una ricevuta datata e firmata dal destinatario o una dichiarazione del funzionario notificante in cui sia attestata la forma e
 la data della notificazione e, se del caso, la non accettazione da parte del destinatario.
-Art. 3024
+Art. 3025
 
 Notificazione diretta
 
@@ -517,19 +526,19 @@ consegna di cose, la conferma della loro ammissibilità secondo il diritto svizz
 
 si ha per conferma dell’ammissibilità del provvedimento.
 
-21
 22
 23
 24
+25
 
 8
 
 RS 311.0
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
-Abrogato dal n. I dell’O del 9 dic. 1996 (RU 1997 132).
+Abrogato dal n. I dell’O del 9 dic. 1996, con effetto dal 1° feb. 1997 (RU 1997 132).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
 
-Assistenza internazionale in materia penale – O
+Assistenza internazionale in materia penale. O
 
 351.11
 
@@ -546,7 +555,7 @@ Consegna di valori
 L’autorità esecutiva provvede affinché gli oggetti di grande valore siano conservati al
 sicuro prima della consegna e assicurati contro i danni e contro la perdita durante il
 trasporto.
-Art. 33a25
+Art. 33a26
 
 Durata del sequestro di oggetti e di beni
 
@@ -575,7 +584,7 @@ federale.
 2 Ne va del pari allorché un’autorità estera ottiene l’autorizzazione di consultare un
 
 incartamento svizzero fuori di un procedimento di assistenza giudiziaria.
-Art. 34a26
+Art. 34a27
 
 Esecuzione di decisioni dell’Ufficio federale
 
@@ -586,16 +595,16 @@ Art. 35
 
 Assistenza tra gli organi della polizia
 
-1 ...27
+1 …28
 2 Le competenti autorità di polizia corrispondono con l’estero per mezzo dell’Ufficio
 
-centrale nazionale Interpol a Berna. In tale ambito si attengono agli statuti dell’Orga25
-26
+centrale nazionale Interpol a Berna. In tale ambito si attengono agli statuti dell’Orga26
 27
+28
 
 Introdotto dal n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
 Introdotto dal n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
-Abrogato dal n. I dell’O del 9 dic. 1996 (RU 1997 132).
+Abrogato dal n. I dell’O del 9 dic. 1996, con effetto dal 1° feb. 1997 (RU 1997 132).
 
 9
 
@@ -603,9 +612,9 @@ Abrogato dal n. I dell’O del 9 dic. 1996 (RU 1997 132).
 
 Assistenza giudiziaria
 
-nizzazione internazionale di polizia criminale (OIPC-Interpol)28. Nei casi urgenti, nei
+nizzazione internazionale di polizia criminale (OIPC-Interpol)29. Nei casi urgenti, nei
 casi di poca importanza, nei casi di contravvenzioni a norme della circolazione
-stradale o nell’ambito del traffico frontaliero possono essere fatte eccezioni.29
+stradale o nell’ambito del traffico frontaliero possono essere fatte eccezioni.30
 
 Capitolo 4: Perseguimento penale in via sostitutiva
 Art. 36
@@ -665,15 +674,15 @@ Effetti penali accessori
 L’applicazione in Svizzera di un effetto penale accessorio (art. 96 lett. b della legge)
 non è inammissibile per il solo fatto che, giusta il diritto svizzero, esso può essere
 ordinato soltanto a titolo di provvedimento amministrativo.
-28
 29
+30
 
 10
 
-RS 351.21, Allegato 1
+RS 351.21, All. 1
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 132).
 
-Assistenza internazionale in materia penale – O
+Assistenza internazionale in materia penale. O
 
 Art. 40
 

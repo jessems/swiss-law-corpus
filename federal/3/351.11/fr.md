@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/878_878_878"
 title: "Ordonnance du 24 février 1982 sur l'entraide internationale en matière pénale (Ordonnance sur l'entraide pénale internationale, OEIMP)"
 short: "OEIMP"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/878_878_878/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-878_878_878-20040401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/878_878_878/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-878_878_878-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,19 @@ sur l’entraide internationale en matière pénale
 351.11
 
 (Ordonnance sur l’entraide pénale internationale, OEIMP)
-du 24 février 1982 (Etat le 14 octobre 2003)
+du 24 février 1982 (Etat le 1er janvier 2007)
 
 Le Conseil fédéral suisse,
-vu les art. 31, al. 4, 68, al. 2, et 111 de la loi du 20 mars 19811
-sur l’entraide pénale internationale (EIMP),2
+vu les art. 31, al. 4, 68, al. 2, et 111 de la loi du 20 mars 19811 sur l’entraide
+pénale internationale (EIMP),2
 arrête:
 
-Chapitre premier: Dispositions générales
+Chapitre 1
 Section 1
+
+Dispositions générales
 Champ d’application; droit applicable
+
 Art. 1
 
 Réciprocité
@@ -62,8 +65,8 @@ Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
 5
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 1
 
@@ -104,35 +107,46 @@ troisième partie) en provenance de l’étranger.
 4 L’office fédéral statue d’entente avec le procureur général de la Confédération sur
 
 l’acceptation de demandes étrangères visant à déléguer la poursuite pénale ou l’exécution.
-Art. 5
+Art. 58
 
 Communications à l’office fédéral
 
-Les décisions judiciaires et les décisions cantonales de dernière instance rendues en
-matière d’entraide pénale internationale sont communiquées à l’office fédéral.
+Les décisions d’autorités cantonales et fédérales rendues en matière d’entraide pénale internationale ainsi que les décisions de la cour des plaintes du Tribunal pénal
+fédéral sont communiquées à l’office fédéral.
+
+6
+
+7
+
+8
+
+2
+
+[RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4,
+1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7,
+2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe
+ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19,
+2006 1205 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463
+annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement les art. 25 et 26 du code de procédure pénale suisse (RS 312.0).
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
+de travail du personnel du TPF, du TAF et du TFB en vigueur depuis le 1er avr. 2004
+(RO 2003 3669).
+Nouvelle teneur selon le ch. II 25 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4705).
+
+O sur l’entraide pénale internationale
+
 Art. 6
+
+351.11
 
 Consentement
 
 Si l’acte d’entraide est subordonné au consentement de la personne concernée (art. 7,
 54, 70 et 101 EIMP), cette dernière doit être informée de la faculté de révoquer son
 consentement et du temps dont elle dispose à cet effet. Cette indication doit être consignée au procès-verbal.
-
-6
-7
-
-2
-
-RS 312.0
-Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
-de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004
-(RS 172.220.117).
-
-Entraide pénale internationale – O
-
 Art. 7
-
-351.11
 
 Transmission aux autorités fédérales
 
@@ -172,7 +186,7 @@ Domicile de notification
 
 La partie qui habite à l’étranger ou son mandataire doit désigner un domicile de
 notification en Suisse. A défaut, la notification peut être omise.
-Art. 9a8
+Art. 9a9
 
 Personne touchée
 
@@ -198,15 +212,7 @@ Exposé des faits
 2 L’exposé des faits doit indiquer à tout le moins le lieu, la date et le mode de com-
 
 mission de l’infraction.
-Art. 11
-
-Demandes suisses
-
-1 Pour autant que l’Etat requis ne formule pas d’autres exigences, les art. 27 à 29 de
-
-l’EIMP s’appliquent par analogie aux demandes suisses.
-
-8
+9
 
 Introduit par le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
@@ -217,6 +223,13 @@ Introduit par le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 
 
 Entraide judiciaire
 
+Art. 11
+
+Demandes suisses
+
+1 Pour autant que l’Etat requis ne formule pas d’autres exigences, les art. 27 à 29 de
+
+l’EIMP s’appliquent par analogie aux demandes suisses.
 2 Les demandes et leurs annexes ne doivent contenir aucune indication:
 
 a.
@@ -247,9 +260,9 @@ Répartition des frais entre la Confédération et les cantons
 1 En règle générale, les autorités fédérales et cantonales n’exigent les unes des autres
 
 aucun débours ni aucune indemnité pour le temps ou le travail consacré à liquider les
-affaires prévues par l’EIMP.9
+affaires prévues par l’EIMP.10
 1bis Les frais incombant à la Confédération en application de l’art. 79a, let. b, EIMP
-sont mis à la charge du canton.10
+sont mis à la charge du canton.11
 2 Lorsque la détention a été ordonnée par une autorité fédérale, la Confédération
 
 assume les frais provoqués par les mesures suivantes:
@@ -270,16 +283,15 @@ d.
 
 les soins médicaux indispensables à prodiguer au détenu.
 
-Art. 1411
+Art. 1412
 
 Examen préalable
 
 Si les conditions fixées pour la coopération avec l’étranger font l’objet d’un examen
 de l’office fédéral (art. 78, al. 2, 91, al. 1, et 104, EIMP), l’acceptation ou la transmission de la demande à l’autorité d’exécution ne peut pas être attaquée séparément.
-
-9
 10
 11
+12
 
 4
 
@@ -290,7 +302,7 @@ Introduit par le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
 
-Entraide pénale internationale – O
+O sur l’entraide pénale internationale
 
 Chapitre 2
 Section 1
@@ -303,7 +315,7 @@ Rapatriement des personnes de moins de vingt ans
 Art. 15
 1 Par service compétent (art. 33, al. 1, EIMP), il faut entendre les autorités désignées
 
-par les cantons, au sens de l’art. 369 du code pénal suisse12.
+par les cantons, au sens de l’art. 369 du code pénal suisse13.
 2 Lorsque les autorités cantonales reçoivent directement d’une autorité étrangère une
 
 demande tendant à rapatrier un étranger de moins de vingt ans et qu’elles savent
@@ -324,7 +336,7 @@ Communication avec les postes consulaires étrangers
 
 Tout étranger arrêté est informé sans retard du droit qu’il a de demander que le poste
 consulaire compétent de son pays d’origine soit averti et de communiquer avec lui
-(art. 36 de la conv. de Vienne du 24 avril 196313 sur les relations consulaires).
+(art. 36 de la conv. de Vienne du 24 avril 196314 sur les relations consulaires).
 Art. 17
 
 Droit d’être entendu
@@ -336,6 +348,9 @@ Art. 18
 Procès-verbal
 
 1 L’audition est consignée dans un procès-verbal qui doit indiquer:
+
+13
+14
 
 a.
 
@@ -355,23 +370,19 @@ d.
 les déclarations faites sur ses circonstances personnelles et ses objections au
 mandat d’arrêt ou à l’extradition (art. 52, al. 2, EIMP);
 
-e.14 le consentement à l’extradition selon l’art. 7 ou à l’extradition simplifiée
-selon l’art. 54 EIMP (art. 6);
-12
-13
-
-RS 311.0
+RS 311.0. Voir actuellement l’art. 35 du droit pénal des mineurs (RS 311.1).
 RS 0.191.02
 
 5
 
 351.11
-f.
 
 Entraide judiciaire
 
-l’indication du droit de la personne poursuivie de communiquer avec un
-représentant de l’Etat dont elle est ressortissante (art. 16).
+e.15 le consentement à l’extradition selon l’art. 7 ou à l’extradition simplifiée selon l’art. 54 EIMP (art. 6);
+f.
+
+l’indication du droit de la personne poursuivie de communiquer avec un représentant de l’Etat dont elle est ressortissante (art. 16).
 
 2 Si la personne poursuivie refuse de signer, mention en est faite au procès-verbal qui
 
@@ -397,7 +408,7 @@ correspondance du détenu.
 3 Le présent article s’applique également si la détention extraditionnelle est ordonnée
 
 en plus d’une détention préventive ou répressive.
-Art. 2115
+Art. 2116
 
 Extradition simplifiée
 
@@ -416,6 +427,11 @@ Droits de gage au profit du fisc
 
 1 Les droits de gage au profit du fisc peuvent être invoqués si les objets à remettre:
 
+15
+16
+
+6
+
 a.
 
 sont susceptibles d’être confisqués dans l’Etat requérant;
@@ -425,20 +441,18 @@ b.
 appartiennent à un Etat requérant qui, dans le cas inverse, ne renonce pas à
 ses droits de gage.
 
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 132).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 132).
+
+O sur l’entraide pénale internationale
+
+351.11
+
 2 La Direction générale des douanes décide s’il y a lieu de renoncer à faire valoir les
 
 droits de gage (art. 60 EIMP).
-14
-15
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 132).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 132).
-
-Entraide pénale internationale – O
 
 Chapitre 3
 Section 1
@@ -450,13 +464,11 @@ Art. 24
 
 Escroquerie en matière fiscale
 
-351.11
-
 1 Si elle implique l’emploi de moyens coercitifs, l’entraide prévue par l’art. 3, al. 3,
 
 de l’EIMP est accordée pour les faits qui correspondent à une escroquerie en matière
 de contributions au sens de l’art. 14, al. 2, de la loi fédérale du 22 mars 1974 sur le
-droit pénal administratif16.
+droit pénal administratif17.
 2 La demande ne peut être rejetée pour le seul motif que le droit suisse n’impose pas
 le même type de contributions ou ne contient pas le même type de réglementation en
 matière de contributions.
@@ -472,31 +484,31 @@ Est aussi considérée comme acte officiel (art. 63, al. 1, EIMP), la surveillan
 personnes condamnées ou libérées sous condition.
 Art. 26
 
-Présence de personnes qui participent à la procédure à l’étranger17
+Présence de personnes qui participent à la procédure à l’étranger18
 
-1 ...18
+1 …19
 2 L’autorité d’exécution statue sur le droit des personnes qui participent à la procé-
 
-dure à l’étranger de poser des questions et de demander des suppléments d’enquête.19
-3 L’arrêté du Conseil fédéral du 7 juillet 197120 donnant pouvoir aux départements et
+dure à l’étranger de poser des questions et de demander des suppléments d’enquête.20
+3 L’arrêté du Conseil fédéral du 7 juillet 197121 donnant pouvoir aux départements et
 
 à la Chancellerie fédérale d’accorder l’autorisation prévue à l’art. 271, ch. 1, du code
-pénal suisse21 s’applique lorsque l’autorité de poursuite pénale étrangère demande
+pénal suisse22 s’applique lorsque l’autorité de poursuite pénale étrangère demande
 aux autorités suisses de lui permettre de procéder elle-même à des investigations en
 Suisse. Cette autorisation est accordée après consultation des autorités cantonales
 concernées.
 
-16
 17
 18
 19
 20
 21
+22
 
 RS 313.0
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
-Abrogé par le ch. I de l’O du 9 déc. 1996 (RO 1997 132).
+Abrogé par le ch. I de l’O du 9 déc. 1996, avec effet au 1er fév. 1997 (RO 1997 132).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
 [RO 1971 1053. RO 1999 1258 art. 34]. Voir actuellement art. 31 de l’O sur l’organisation
@@ -506,7 +518,7 @@ RS 311.0
 7
 
 351.11
-Art. 2722
+Art. 2723
 
 Entraide judiciaire
 
@@ -515,7 +527,7 @@ Déposition sous forme spéciale
 Le serment est également incompatible avec le droit suisse (art. 65, al. 2, EIMP), si
 la loi permet au témoin ou à l’expert de choisir entre le serment ou la promesse
 solennelle et qu’il refuse de prêter serment.
-Art. 2823
+Art. 2824
 
 Section 2
 
@@ -526,7 +538,7 @@ Art. 29
 Attestation de la notification
 
 Pour prouver la notification, l’autorité d’exécution doit envoyer un accusé de réception daté et signé par le destinataire ou une déclaration du fonctionnaire qui a procédé à la notification, dans laquelle ce dernier atteste la forme et la date de la notification, de même que, le cas échéant, le refus de l’accepter opposé par le destinataire.
-Art. 3024
+Art. 3025
 
 Notification directe
 
@@ -559,19 +571,19 @@ Art. 32
 Escorte du détenu
 
 Le détenu en transit peut être escorté par des fonctionnaires étrangers.
-22
 23
 24
+25
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
-Abrogé par le ch. I de l’O du 9 déc. 1996 (RO 1997 132).
+Abrogé par le ch. I de l’O du 9 déc. 1996, avec effet au 1er fév. 1997 (RO 1997 132).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
 
-Entraide pénale internationale – O
+O sur l’entraide pénale internationale
 
 Art. 33
 
@@ -581,7 +593,7 @@ Remise d’objets de valeur
 
 L’autorité d’exécution veille à ce que les objets de grande valeur soient protégés
 avant d’être remis et soient assurés contre tout dommage ou contre toute perte pendant leur transport.
-Art. 33a25
+Art. 33a26
 
 Durée de la saisie d’objets et de valeurs
 
@@ -609,7 +621,7 @@ de l’office fédéral.
 2 Il en va de même si une autorité étrangère reçoit l’autorisation de consulter un dos-
 
 sier suisse en dehors d’une procédure d’entraide.
-Art. 34a26
+Art. 34a27
 
 Exécution de la décision de l’office fédéral
 
@@ -618,25 +630,25 @@ Art. 35
 
 Actes d’entraide traités par la police
 
-1 ...27
+1 …28
 2 Les autorités de police compétentes correspondent avec l’étranger par l’entremise
 
 du Bureau central d’Interpol, à Berne. Elles observent le Statut de l’Organisation
-internationale de police criminelle (OIPC-Interpol)28. Des exceptions peuvent avoir
+internationale de police criminelle (OIPC-Interpol)29. Des exceptions peuvent avoir
 lieu en cas d’urgence, dans les cas de peu d’importance, en cas de contraventions à
-des prescriptions sur la circulation routière ou dans le trafic frontalier.29
+des prescriptions sur la circulation routière ou dans le trafic frontalier.30
 
-25
 26
 27
 28
 29
+30
 
 Introduit par le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
 Introduit par le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
-Abrogé par le ch. I de l’O du 9 déc. 1996 (RO 1997 132).
+Abrogé par le ch. I de l’O du 9 déc. 1996, avec effet au 1er fév. 1997 (RO 1997 132).
 RS 351.21, annexe 1.
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 132).
@@ -729,7 +741,7 @@ tion de l’autorité compétente du canton qui les dirige. L’autorisation peu
 portée générale ou ne viser qu’un cas particulier.
 10
 
-Entraide pénale internationale – O
+O sur l’entraide pénale internationale
 
 351.11
 
@@ -744,10 +756,10 @@ tentes pour prononcer la libération conditionnelle, à l’essai et définitive
 
 autorités reçoivent une expédition complète de la décision ordonnant l’incarcération
 dans un établissement suisse, avec attestation de la force exécutoire.
-5 En cas d’évasion, les autorités du canton où se trouve l’établissement prennent im-
+5 En cas d’évasion, les autorités du canton où se trouve l’établissement prennent
 
-médiatement les mesures nécessaires pour arrêter le fugitif en Suisse et informent les
-autorités de l’Etat qui a ordonné l’incarcération.
+immédiatement les mesures nécessaires pour arrêter le fugitif en Suisse et informent
+les autorités de l’Etat qui a ordonné l’incarcération.
 6 Les frais d’exécution sont à la charge de l’Etat qui a ordonné l’incarcération.
 
 Section 2
