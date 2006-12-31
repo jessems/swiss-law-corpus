@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/374"
 title: "Loi fédérale du 24 mars 2000 sur les fors en matière civile (Loi sur les fors, LFors)"
 short: "LFors"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/374/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-374-20040701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/374/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-374-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les fors en matière civile
 272
 
 (Loi sur les fors, LFors)
-du 24 mars 2000 (Etat le 1er juin 2004)
+du 24 mars 2000 (Etat le 19 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 30 et 122 de la Constitution1,
@@ -272,11 +272,48 @@ des actions en liquidation du régime matrimonial, sous réserve de l’art. 18;
 
 d.
 
-des actions visant à compléter ou modifier un jugement de divorce ou de séparation de corps.
+des actions visant à compléter ou modifier un jugement de divorce ou de
+séparation de corps.
 
 2 Le tribunal du domicile du débiteur est impérativement compétent pour connaître
 
 de la requête de l’autorité de surveillance de la poursuite en vue d’obtenir la séparation de biens.
+Art. 15a6
+
+Prétentions et actions fondées sur le droit du partenariat enregistré
+
+Le tribunal du domicile de l’une des parties est impérativement compétent pour
+connaître:
+
+6
+
+4
+
+a.
+
+des mesures judiciaires dans le cadre du partenariat enregistré;
+
+b.
+
+des actions en annulation du partenariat enregistré;
+
+c.
+
+des requêtes communes ou des demandes unilatérales visant la dissolution
+du partenariat enregistré;
+
+d.
+
+des actions visant à compléter ou modifier un jugement de dissolution du
+partenariat enregistré.
+
+Introduit par le ch. 14 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
+depuis le 1er janv. 2007 (RS 211.231).
+
+272
+
+Loi sur les fors
+
 Art. 16
 
 Constatation et contestation de la filiation
@@ -290,9 +327,6 @@ Entretien et dette alimentaire
 
 Le tribunal du domicile de l’une des parties est impérativement compétent pour
 connaître:
-
-4
-
 a.
 
 des actions en entretien intentées par les enfants contre leurs parents; la fixation de l’entretien en application des art. 15 et 16 est réservée;
@@ -301,10 +335,6 @@ b.
 
 des actions intentées contre des parents tenus de fournir des aliments.
 
-272
-
-Loi sur les fors
-
 Section 3
 
 Droit successoral
@@ -312,11 +342,11 @@ Droit successoral
 Art. 18
 1 Le tribunal du dernier domicile du défunt est compétent pour connaître des actions
 
-successorales ainsi que des actions en liquidation du régime matrimonial faisant
-suite au décès de l’un des conjoints. Les actions relatives à l’attribution successorale
-d’une exploitation ou d’un immeuble agricole (art. 11 ss de la LF du 4 oct. 1991 sur
-le droit foncier rural6) peuvent aussi être portées devant le tribunal du lieu où l’objet
-est situé.
+successorales ainsi que des actions en liquidation des biens faisant suite au décès de
+l’un des conjoints ou de l’un des partenaires enregistrés.7 Les actions relatives à
+l’attribution successorale d’une exploitation ou d’un immeuble agricole (art. 11 ss de
+la LF du 4 oct. 1991 sur le droit foncier rural8) peuvent aussi être portées devant le
+tribunal du lieu où l’objet est situé.
 2 Les autorités du dernier domicile du défunt sont compétentes pour prendre les
 
 mesures en rapport avec la dévolution; si le décès n’est pas survenu à ce domicile,
@@ -334,6 +364,10 @@ Immeubles
 1 Le tribunal du lieu où est situé le registre foncier dans lequel un immeuble est
 
 immatriculé ou devrait l’être est compétent pour connaître:
+
+7
+8
+
 a.
 
 des actions réelles;
@@ -341,6 +375,16 @@ des actions réelles;
 b.
 
 des actions intentées contre la communauté des propriétaires par étage;
+
+Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+RS 211.412.11
+
+5
+
+272
+
+Procédure civile
 
 c.
 
@@ -359,16 +403,6 @@ Le tribunal du domicile ou du siège du défendeur ou celui du lieu où l’obje
 est compétent pour connaître des actions relatives à des droits réels sur des biens
 meubles ou à la possession de tels biens, ainsi que des prétentions garanties par
 nantissement ou droit de rétention.
-
-6
-
-RS 211.412.11
-
-5
-
-272
-
-Procédure civile
 
 Section 5
 
@@ -425,6 +459,13 @@ Bail à loyer ou à ferme d’immeubles
 1 Les autorités de conciliation et le tribunal du lieu où est situé l’immeuble sont
 
 compétents pour connaître des actions fondées sur un bail à loyer ou à ferme.
+
+6
+
+272
+
+Loi sur les fors
+
 2 Le tribunal du domicile ou du siège du défendeur ou le tribunal du lieu où est situé
 
 l’objet affermé est compétent pour connaître des actions fondées sur un bail à ferme
@@ -441,17 +482,7 @@ actions fondées sur le droit du travail.
 
 l’établissement commercial du bailleur de services ou de l’intermédiaire avec lequel
 le contrat a été conclu, lorsque l’action du demandeur d’emploi ou celle du travailleur se fonde sur la loi du 6 octobre 1989 sur le service de l’emploi et la location de
-services7.
-7
-
-6
-
-RS 823.11
-
-272
-
-Loi sur les fors
-
+services9.
 3 Est également compétent, en plus des tribunaux visés aux al. 1 et 2, le tribunal du
 lieu où le travailleur est détaché temporairement pour autant que l’action concerne
 des prétentions nées durant cette mission.
@@ -477,7 +508,7 @@ lieu de l’accident ou du domicile ou du siège du défendeur.
 2 En plus du tribunal mentionné à l’al. 1, est également compétent pour les actions
 
 dirigées contre le bureau national d’assurance (art. 74 de la LF du 19 déc. 1958 sur
-la circulation routière, LCR8) ou contre le fonds national de garantie (art. 76 LCR),
+la circulation routière, LCR10) ou contre le fonds national de garantie (art. 76 LCR),
 le tribunal du siège d’une succursale du défendeur.
 Art. 27
 
@@ -485,6 +516,19 @@ Dommages collectifs
 
 En cas de dommages collectifs, le tribunal du lieu de l’acte est impérativement
 compétent; si ce lieu n’est pas connu, le tribunal du domicile ou du siège du défendeur est compétent.
+
+9
+10
+
+RS 823.11
+RS 741.01
+
+7
+
+272
+
+Procédure civile
+
 Art. 28
 
 Conclusions civiles
@@ -501,23 +545,12 @@ Droit des sociétés
 
 Le tribunal du domicile ou du siège du défendeur ou le tribunal du siège de la société est compétent pour connaître des actions en responsabilité fondées sur le droit des
 sociétés.
-
-8
-
-RS 741.01
-
-7
-
-272
-
-Procédure civile
-
-Art. 29a9
+Art. 29a11
 
 Fusions, scissions, transformations et transferts de patrimoine
 
 Le tribunal du siège de l’un des sujets participants est compétent pour les actions
-fondées sur la loi du 3 octobre 2003 sur la fusion10.
+fondées sur la loi du 3 octobre 2003 sur la fusion12.
 Art. 30
 
 Annulation des papiers-valeurs et interdiction de payer
@@ -538,14 +571,30 @@ Emprunt par obligations
 Le tribunal du domicile actuel ou du dernier domicile du débiteur ou, le cas échéant,
 celui du lieu de son établissement industriel ou commercial est compétent pour
 autoriser la convocation de l’assemblée des créanciers en cas d’emprunt par obligations.
-Art. 32
+Art. 3213
 
-Fonds de placement
+Placements collectifs
 
-Le tribunal du siège de la direction du fonds est impérativement compétent pour
-connaître des actions des investisseurs contre la direction, la banque dépositaire, le
-distributeur, le réviseur, le liquidateur, les experts chargés des estimations, la représentation de la communauté des investisseurs, l’observateur ou le gérant d’un fonds
-de placement.
+Le tribunal du siège de chaque titulaire d’une autorisation concerné est impérativement compétent pour connaître des actions des investisseurs contre la direction du
+fonds, la société en commandite de placements collectifs, la société d’investissement
+à capital variable ou fixe, la banque dépositaire, le gestionnaire de fortune, le distributeur, le représentant de placements collectifs étrangers de capitaux, le réviseur, le
+liquidateur, les experts chargés des estimations, le représentant des investisseurs, le
+chargé d’enquête et le gérant.
+11
+12
+13
+
+8
+
+Introduit par le ch. 3 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le
+1er juillet 2004 (RS 221.301).
+RS 221.301
+Nouvelle teneur selon le ch. II 2 de l'annexe à la loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+
+272
+
+Loi sur les fors
 
 Chapitre 4
 
@@ -553,19 +602,6 @@ Mesures provisionnelles
 
 Art. 33
 Est impérativement compétent pour ordonner des mesures provisionnelles, le tribunal du lieu dans lequel est donnée la compétence pour connaître de l’action principale ou le tribunal du lieu dans lequel la mesure devra être exécutée.
-
-9
-10
-
-8
-
-Introduit par le ch. 3 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le
-1er juillet 2004 (RS 221.301).
-RS 221.301
-
-272
-
-Loi sur les fors
 
 Chapitre 5
 
@@ -612,6 +648,12 @@ Art. 37
 Lorsqu’il s’agit de reconnaître ou d’exécuter un jugement, la compétence du tribunal
 qui l’a rendu n’est plus examinée.
 
+9
+
+272
+
+Procédure civile
+
 Chapitre 8
 
 Dispositions finales
@@ -622,13 +664,6 @@ Procédures pendantes
 
 Pour les actions pendantes lors de l’entrée en vigueur de la présente loi, le for donné
 subsiste.
-
-9
-
-272
-
-Procédure civile
-
 Art. 39
 
 Election de for
@@ -642,28 +677,27 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200111
+Date de l’entrée en vigueur: 1er janvier 200114
 
-11
+14
 
 10
 
 ACF du 7 sept. 2000 (RO 2000 2364)
 
-272
-
 Loi sur les fors
 
+272
 Annexe
 
 Modification du droit en vigueur
-1. Organisation judiciaire12
+1. Organisation judiciaire du 16 décembre 194315
 Préambule
 ...
 Art. 41, al. 2
 ...
 
-2. Code civil13
+2. Code civil16
 Préambule
 ...
 Art. 28b, 28f, al. 2, 28l, al. 2, et 35, al. 2
@@ -672,17 +706,24 @@ Art. 135, al. 1
 ...
 Art. 180 et 186
 Abrogés
-Art. 190, titre marginal et al. 2
-...
-2 Abrogé
 
-Art. 194
-Abrogé
+15
 
-12
-13
+16
 
-RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
+ch. III. RO 2006 1205 art. 131 al. 1].
 RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
 11
@@ -691,6 +732,12 @@ RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit cod
 
 Procédure civile
 
+Art. 190, titre marginal et al. 2
+...
+2 Abrogé
+
+Art. 194
+Abrogé
 Art. 220, al. 3
 ...
 Art. 253
@@ -710,32 +757,29 @@ Art. 551, al. 1 et 3
 Art. 712l, al. 2
 ...
 
-3. Loi fédérale du 4 octobre 1991 sur le droit foncier rural14
+3. Loi fédérale du 4 octobre 1991 sur le droit foncier rural17
 Préambule
 ...
 Art. 82
 Abrogé
-
-4. Loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles
-par des personnes à l’étranger15
-Préambule
-...
-14
-15
+17
 
 12
 
 RS 211.412.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 211.412.41. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 Loi sur les fors
 
 272
 
+4. Loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles
+par des personnes à l’étranger18
+Préambule
+...
 Art. 27, al. 1, phrase introductive
 ...
 
-5. Code des obligations16
+5. Code des obligations19
 Art. 40g
 Abrogé
 Art. 92, al. 2
@@ -754,9 +798,10 @@ Art. 1072, al. 1
 ...
 Art. 1165, al. 4
 Abrogé
+18
+19
 
-16
-
+RS 211.412.41. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
 13
@@ -767,34 +812,34 @@ Procédure civile
 
 6. Loi fédérale du 28 mars 1905 sur la responsabilité civile des
 entreprises de chemins de fer et de bateaux à vapeur et
-de la Poste Suisse17
+de la Poste Suisse20
 Art. 19
 Abrogé
 
-7. Loi fédérale du 4 octobre 1985 sur le bail à ferme agricole18
+7. Loi fédérale du 4 octobre 1985 sur le bail à ferme agricole21
 Préambule
 ...
 Art. 48, titre médian et al. 2
 ...
 2 Abrogé
 
-8. Loi fédérale du 2 avril 1908 sur le contrat d’assurance19
+8. Loi fédérale du 2 avril 1908 sur le contrat d’assurance22
 Préambule
 ...
 Art. 46a
 ...
 
-9. Loi fédérale du 9 octobre 1992 sur le droit d’auteur20
+9. Loi fédérale du 9 octobre 1992 sur le droit d’auteur23
 Préambule
 ...
 Art. 64, titre médian ainsi que al. 1 et 2
 ...
 1 et 2 Abrogés
 
-17
-18
-19
 20
+21
+22
+23
 
 14
 
@@ -810,7 +855,7 @@ Loi sur les fors
 Art. 65, al. 3
 Abrogé
 
-10. Loi fédérale du 28 août 1992 sur la protection des marques21
+10. Loi fédérale du 28 août 1992 sur la protection des marques24
 Préambule
 ...
 Art. 58, titre médian ainsi que al. 1 et 2
@@ -820,22 +865,22 @@ Art. 58, titre médian ainsi que al. 1 et 2
 Art. 59, al. 3
 Abrogé
 
-11. Loi fédérale du 25 juin 1954 sur les brevets22
+11. Loi fédérale du 25 juin 1954 sur les brevets25
 Préambule
 ...
 Art. 75, 78 et 86, al. 3
 Abrogés
 
 12. Loi fédérale du 20 mars 1975 sur la protection des
-obtentions végétales23
+obtentions végétales26
 Préambule
 ...
 Art. 41 et 47
 Abrogés
 
-21
-22
-23
+24
+25
+26
 
 RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
@@ -847,35 +892,35 @@ RS 232.16. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Procédure civile
 
-13. Loi fédérale du 19 juin 1992 sur la protection des données24
+13. Loi fédérale du 19 juin 1992 sur la protection des données27
 Préambule
 ...
 Art. 15, al. 4
 ...
 
-14. Loi fédérale du 19 décembre 1986 contre la concurrence déloyale25
+14. Loi fédérale du 19 décembre 1986 contre la concurrence déloyale28
 Préambule
 ...
 Art. 12, titre médian et al. 1
 ...
 1 Abrogé
 
-15. Loi du 6 octobre 1995 sur les cartels26
+15. Loi du 6 octobre 1995 sur les cartels29
 Préambule
 ...
 Art. 14, al. 2
 Abrogé
 
 16. Loi fédérale du 18 mars 1983 sur la responsabilité civile
-en matière nucléaire27
+en matière nucléaire30
 Préambule
 ...
 Art. 24
 Abrogé
-24
-25
-26
 27
+28
+29
+30
 
 16
 
@@ -888,13 +933,13 @@ Loi sur les fors
 
 272
 
-17. Loi fédérale du 19 décembre 1958 sur la circulation routière28
+17. Loi fédérale du 19 décembre 1958 sur la circulation routière31
 Préambule
 ...
 Art. 84
 Abrogé
 
-18. Loi fédérale du 20 décembre 1957 sur les chemins de fer29
+18. Loi fédérale du 20 décembre 1957 sur les chemins de fer32
 Préambule
 ...
 Art. 4
@@ -903,19 +948,20 @@ Art. 95, al. 1, première partie de la phrase
 ...
 
 19. Loi fédérale du 5 octobre 1990 sur les voies de raccordement
-ferroviaires30
+ferroviaires33
 Préambule
 ...
 Art. 21, al. 4
 ...
 
-20. Loi fédérale du 29 mars 1950 sur les entreprises de trolleybus31
+20. Loi fédérale du 29 mars 1950 sur les entreprises de trolleybus34
 Préambule
 ...
-28
-29
-30
+
 31
+32
+33
+34
 
 RS 741.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 742.101. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -932,13 +978,13 @@ Art. 15, al. 3
 Abrogé
 
 21. Loi fédérale du 4 octobre 1963 sur les installations de transport
-par conduites de combustibles ou carburants liquides ou gazeux32
+par conduites de combustibles ou carburants liquides ou gazeux35
 Préambule
 ...
 Art. 40
 Abrogé
 
-22. Loi du 30 avril 1997 sur l’organisation de la Poste33
+22. Loi du 30 avril 1997 sur l’organisation de la Poste36
 Préambule
 ...
 Titre précédant l’art. 16
@@ -948,14 +994,14 @@ Abrogé
 Art. 17
 Abrogé
 
-23. Loi fédérale du 30 avril 1997 sur la poste34
+23. Loi fédérale du 30 avril 1997 sur la poste37
 Préambule
 ...
 Art. 17, al. 2
 Abrogé
-32
-33
-34
+35
+36
+37
 
 18
 
@@ -967,14 +1013,14 @@ Loi sur les fors
 
 272
 
-24. Loi du 30 avril 1997 sur l’entreprise de télécommunications35
+24. Loi du 30 avril 1997 sur l’entreprise de télécommunications38
 Préambule
 ...
 Art. 19, al. 2 et 3
 Abrogés
 
 25. Loi fédérale du 6 octobre 1989 sur le service de l’emploi et
-la location de services36
+la location de services39
 Préambule
 ...
 Titre précédant l’art. 10
@@ -986,15 +1032,15 @@ Titre précédant l’art. 23
 Art. 23, al. 1
 Abrogé
 
-26. Loi fédérale du 4 octobre 1930 sur les voyageurs de commerce37
+26. Loi fédérale du 4 octobre 1930 sur les voyageurs de commerce40
 Préambule
 ...
 Art. 11
 Abrogé
 
-35
-36
-37
+38
+39
+40
 
 RS 784.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 823.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -1006,13 +1052,13 @@ RS 823.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Procédure civile
 
-27. Loi fédérale du 18 mars 1994 sur les fonds de placement38
+27. Loi fédérale du 18 mars 1994 sur les fonds de placement41
 Préambule
 ...
 Chapitre 9 (Art. 68)
 Abrogé
 
-28. Loi fédérale du 23 juin 1978 sur la surveillance des assurances39
+28. Loi fédérale du 23 juin 1978 sur la surveillance des assurances42
 Préambule
 ...
 Titre précédant l’art. 26
@@ -1020,10 +1066,13 @@ Titre précédant l’art. 26
 Art. 28 et 29
 Abrogés
 
-38
-39
+41
+42
 
 20
 
-RS 951.31. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1994 2523, 2000 2355 annexe ch. 27, 2004 1985 annexe ch. II 4, 2006 2197
+annexe ch. 135. RO 2006 5379 annexe ch. I]
+[RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363
+annexe ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2003 232,
+2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3]
