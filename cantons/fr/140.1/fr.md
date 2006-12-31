@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/24281/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
@@ -41,7 +41,6 @@ passée entre les communes intéressées et soumise au Conseil d’Etat pour
 approbation.
 3 A défaut de convention entre les communes, les limites communales
 peuvent être modifiées :
-
 1
 
 Communes – L
@@ -125,7 +124,6 @@ exercice, les crédits supplémentaires qui s’y rapportent, ainsi que la
 couverture de ces dépenses ;
 d) elle vote les dépenses non prévues au budget, à l’exception de celles
 dont le montant résulte de la loi ;
-
 3
 
 Communes – L
@@ -182,6 +180,7 @@ entraînées par les ententes intercommunales au sens de l’article 108 de la
 présente loi. Le règlement d’exécution précise les modalités de la
 délégation de compétence. Celle-ci expire à la fin de la période
 administrative.
+
 Art. 11
 Séances
 1 L’assemblée communale est convoquée par le conseil communal au
@@ -397,6 +396,7 @@ Communes – L
 4 Les décisions et les résultats des votes relatifs au nombre de conseillers
 
 généraux doivent être communiqués au préfet et au Service des communes.
+
 Art. 28
 Eligibilité et incompatibilités
 1 L’éligibilité au conseil général est régie par les dispositions de la loi sur
@@ -413,15 +413,10 @@ fonction des nouveaux conseillers généraux prend fin avec la période
 administrative.
 3 Le renouvellement intégral du conseil général a lieu à la même date que
 celui du conseil communal.
-Art. 29a
-
-Assermentation
-
+Art. 29a Assermentation
 1 Les conseillers généraux sont assermentés par le préfet dans les trente
-
 jours qui suivent les élections.
 2 La formule du serment est la suivante :
-
 « Je jure d’observer fidèlement la Constitution et les lois, de respecter
 les droits des citoyens et de remplir consciencieusement les devoirs de
 ma charge, aussi vrai que je veux que Dieu m’assiste. »
@@ -431,14 +426,10 @@ solennelle, la formule est la suivante :
 la Constitution et les lois, de respecter les droits des citoyens et de
 remplir consciencieusement les devoirs de ma charge. »
 Art. 30
-
 Séance constitutive
-
 1 Dans les soixante jours suivant l’élection, le conseil communal réunit les
-
 conseillers généraux en séance constitutive.
 2 Le doyen d’âge du conseil général préside la séance. Il désigne quatre
-
 scrutateurs qui forment avec lui le bureau provisoire.
 
 10
@@ -593,6 +584,7 @@ Communes – L
 2 Lors des élections, il est équitablement tenu compte des partis ou groupes
 
 représentés au conseil général.
+
 3 Le règlement d’exécution fixe les modalités des élections.
 4 Les
 
@@ -704,7 +696,7 @@ ou plus ainsi que le secrétaire et le caissier ne peuvent pas faire partie du
 conseil communal.
 3 Ne peuvent être en même temps membres du conseil communal :
 a) les parents en ligne directe ;
-b) les conjoints ;
+b) les conjoints et les partenaires enregistrés ;
 c) les alliés au premier degré (beau-père ou belle-mère et gendre ou bru) ;
 d) les frères et sœurs germains, consanguins et utérins.
 4 Si des personnes élues simultanément se trouvent dans un cas
@@ -839,8 +831,8 @@ b) lorsque deux membres en font la demande écrite ;
 c) à la demande du préfet.
 Art. 63
 b) Obligation de siéger
-1 Le conseiller communal qui, sans motif légitime, manque trois séances du
-conseil en l’espace d’un an, est dénoncé au préfet qui, après l’avoir
+1 Le conseiller communal qui, sans motif légitime, manque trois séances
+du conseil en l’espace d’un an, est dénoncé au préfet qui, après l’avoir
 entendu, lui adresse un avertissement écrit.
 2 En cas de nouvelle absence injustifiée dans l’année qui suit
 l’avertissement, le préfet déclare ce conseiller déchu de sa fonction.
@@ -870,9 +862,9 @@ communal procède au décompte des voix.
 Art. 65
 d) Récusation
 1 Un membre du conseil communal ne peut assister à la délibération d’un
-objet qui présente un intérêt spécial pour lui-même ou pour une personne
-avec laquelle il se trouve dans un rapport étroit de parenté ou d’alliance,
-d’obligation ou de dépendance.
+objet qui présente un intérêt spécial pour lui-même, son conjoint, son
+partenaire enregistré ou pour une personne avec laquelle il se trouve dans
+un rapport étroit de parenté ou d’alliance, d’obligation ou de dépendance.
 2 Cette règle ne s’applique pas aux élections et désignations auxquelles le
 conseil doit procéder parmi ses membres.
 3 Lorsque, à la suite de récusations, le quorum n’est plus atteint, la décision
@@ -954,8 +946,9 @@ Récusation
 1 Le collaborateur se récuse lorsqu'un objet qui l’intéresse directement est
 traité.
 2 Il peut se récuser ou être récusé par le conseil communal lorsqu’il s’agit
-d’un objet qui intéresse une personne avec laquelle il se trouve dans un
-rapport étroit de parenté ou d’alliance, d’obligation ou de dépendance.
+d’un objet qui intéresse son conjoint, son partenaire enregistré ou une
+personne avec laquelle il se trouve dans un rapport étroit de parenté ou
+d’alliance, d’obligation ou de dépendance.
 Art. 74 et 75
 …
 Art. 75bis Protection des données
@@ -977,13 +970,16 @@ personnel de l’Etat.
 2 Avant leur entrée en fonction, ils sont assermentés par le conseil
 communal. La formule du serment ou de la promesse solennelle est celle
 de l’article 57.
-3 Le règlement d’exécution fixe les modalités de l’entrée en fonction du
-secrétaire et du caissier.
+
 22
 
 Communes – L
 
 140.1
+
+3 Le règlement d’exécution fixe les modalités de l’entrée en fonction du
+
+secrétaire et du caissier.
 
 Art. 78
 Attributions du secrétaire
@@ -1008,26 +1004,34 @@ c) du recouvrement des créances ;
 d) de l’établissement des comptes et du bilan annuels.
 2 Le règlement d’exécution précise les attributions du caissier.
 Art. 81
+
 Formation et perfectionnement
+
 1 La formation et le perfectionnement du personnel communal relèvent du
+
 collaborateur et du conseil communal.
+
 2 L’Etat collabore avec les associations du personnel et des communes et
+
 les soutient dans leurs activités relatives à la formation et au
 perfectionnement du personnel.
+
 CHAPITRE IV
 Administration de la commune
 Art. 82
 Devoir général
 1 Le conseil communal gère les affaires de la commune en administrateur
 diligent.
-2 Il prend toutes les initiatives de nature à promouvoir le bien de la
-commune.
-
 23
 
 Communes – L
 
 140.1
+
+2
+
+Il prend toutes les initiatives de nature à promouvoir le bien de la
+commune.
 
 Art. 83
 Représentation
@@ -1064,10 +1068,6 @@ amende de 20 à 1000 francs.
 publiés de manière appropriée. Le secrétariat communal les tient à la
 disposition du public.
 3…
-Art. 84bis Enregistrement et publication des documents relatifs à la
-collaboration avec des tiers
-1 Chaque commune tient un registre de toutes les formes de collaboration
-avec des tiers qui lui imposent des obligations ou lui confèrent des droits.
 
 24
 
@@ -1075,9 +1075,11 @@ Communes – L
 
 140.1
 
-2
-
-Les statuts des associations de communes sont publiés de manière
+Art. 84bis Enregistrement et publication des documents relatifs à la
+collaboration avec des tiers
+1 Chaque commune tient un registre de toutes les formes de collaboration
+avec des tiers qui lui imposent des obligations ou lui confèrent des droits.
+2 Les statuts des associations de communes sont publiés de manière
 appropriée et peuvent être obtenus au secrétariat communal.
 3 Les conventions relatives aux ententes intercommunales et les contrats
 portant délégation de tâches communales peuvent être consultés au
@@ -1088,42 +1090,64 @@ Pour assurer l’exécution de ses décisions, l’autorité communale recourt
 aux moyens prévus par le code de procédure et de juridiction
 administrative.
 Art. 86
+
 Procédure pénale
+a) Peines et mesures
 1 Le conseil communal prononce en la forme de l’ordonnance pénale les
-amendes de droit communal. Il ne peut déléguer ce pouvoir qu’à ses
-membres. Le contenu de l’ordonnance pénale est déterminé par l’article
-187 du code de procédure pénale.
+amendes de droit communal, les peines privatives de liberté de substitution
+et, le cas échéant, l’exécution d’un travail d’intérêt général. Il ne peut
+déléguer ce pouvoir qu'à ses membres. Le contenu de l’ordonnance pénale
+est déterminé par l’article 187 du code de procédure pénale.
 2 Le condamné peut faire opposition par écrit auprès du conseil communal,
 dans les trente jours dès la notification de l’ordonnance pénale. Le
 Ministère public ne peut pas faire opposition.
 3 En cas d’opposition, le dossier est transmis au juge de police. Les articles
 189, 191 et 192 du code de procédure pénale sont applicables.
-4 Le produit de l’amende appartient à la commune. En cas d’acquittement,
-les frais sont mis à la charge de la commune si le code de procédure pénale
-ne permet pas de les faire supporter par le prévenu ou par une tierce
-personne.
-Art. 86a Principes de comptabilité publique
+Art. 86a b) Produits des amendes et frais
+1 Le produit des amendes appartient à la commune. En cas d’acquittement,
+les frais de procédure sont mis à la charge de la commune si le code de
+procédure pénale ne permet pas de les faire supporter par le prévenu ou par
+une tierce personne.
+2 Les frais d’exécution du jugement sont à la charge de la commune. Le
+condamné y participe conformément aux dispositions du droit fédéral.
+3 Les créances de frais de la commune sont soumises à la prescription
+décennale et productives d’intérêts. Les dispositions du code des
+obligations sont applicables par analogie.
+
+25
+
+Communes – L
+
+140.1
+
+4 Le conseil communal peut remettre tout ou partie des frais si le paiement
+
+de ces frais constitue une charge excessive pour le débiteur. La remise peut
+se faire sous réserve d’un recouvrement ultérieur pour le cas où le débiteur
+reviendrait à meilleure fortune.
+
+Art. 86b c) Exécution du travail d’intérêt général
+La commune édicte les dispositions nécessaires concernant l’exécution du
+travail d’intérêt général.
+Art. 86c Principes de comptabilité publique
 Dans l’établissement de leur budget et la tenue de leurs comptes, les
 communes appliquent les principes de comptabilité publique fixés par le
 Conseil d’Etat.
-Art. 86b
+Art. 86d
 
 Plan financier
 
 1 La commune établit un plan financier sur cinq ans. Le plan est mis à jour
 
 régulièrement et selon les besoins, mais au moins une fois par année.
+
 2 Le plan financier est adopté par le conseil communal, sur le préavis de la
 
 commission financière.
-3 Le plan financier et ses mises à jour sont transmis à la commission
+Le plan financier et ses mises à jour sont transmis à la commission
 financière, à l’assemblée communale ou au conseil général.
 4 Le Conseil d’Etat édicte les dispositions minimales du plan financier.
-25
-
-Communes – L
-
-140.1
+3
 
 Art. 87
 
@@ -1141,10 +1165,20 @@ dépassent les produits de plus de 5 %, la commune doit hausser les taux de
 ses impôts.
 4 Les postes budgétaires dont les montants ne sont pas épuisés ne peuvent
 pas être utilisés pour un autre objet.
+
+26
+
+Communes – L
+
 Art. 88
+
+140.1
+
 b) Procédure
+
 1 Le conseil communal prépare et adopte le projet de budget.
 2 Il l’adresse aux citoyens actifs ou aux conseillers généraux ou le dépose
+
 pour consultation au secrétariat communal, au plus tard lors de la
 convocation à la séance.
 3 L’assemblée communale ou le conseil général décide du budget sur
@@ -1165,18 +1199,12 @@ décision spéciale de l’assemblée communale ou du conseil général.
 couvertes en un seul exercice.
 2 Doivent faire l’objet d’une décision spéciale de l’assemblée communale
 ou du conseil général :
-
-26
-
-Communes – L
-
-140.1
-
 a) les dépenses qui ne peuvent être couvertes en un seul exercice, les
 crédits supplémentaires qui s’y rapportent ainsi que la couverture de
 ces dépenses ;
 b) les dépenses non prévues au budget et leur couverture, à l’exception de
 celles dont le montant résulte de la loi.
+
 Art. 90
 b) Dépenses imprévisibles et urgentes
 1 Lorsque l’assemblée communale ou le conseil général ne peut être réuni à
@@ -1185,6 +1213,13 @@ communal. Dans ce cas, la décision du conseil communal est soumise pour
 approbation à l’assemblée communale ou au conseil général lors de la
 prochaine séance.
 2 L’article 87 al. 3 est réservé.
+
+27
+
+Communes – L
+
+140.1
+
 Art. 91
 c) Compétence du conseil communal
 1 Le conseil communal peut, pour autant que le budget de fonctionnement
@@ -1211,17 +1246,9 @@ Contrôle périodique des valeurs au bilan
 1 Le conseil communal vérifie ou fait vérifier par l’organe de révision, au
 moins une fois par année, les valeurs au bilan. Le Conseil d’Etat édicte les
 dispositions minimales du contrôle périodique.
-27
-
-Communes – L
-
-140.1
-
 2 Ce contrôle fait l’objet d’un procès-verbal dont un double est transmis au
-
 Service des communes et un au préfet.
 3 Au besoin, le Service des communes procède lui-même à un contrôle.
-
 Art. 95
 Comptes
 1 La commune tient une comptabilité.
@@ -1232,7 +1259,14 @@ dépose pour consultation au secrétariat communal, au plus tard lors de la
 convocation à la séance.
 4 Les comptes sont soumis à l’assemblée communale ou au conseil général
 dans les cinq mois qui suivent la fin de l’exercice.
+28
+
+Communes – L
+
+140.1
+
 5 L’assemblée communale ou le conseil général approuve les comptes, sur
+
 le vu du rapport de l’organe de révision et sur le préavis de la commission
 financière.
 6 Un exemplaire des comptes est transmis au Service des communes en vue
@@ -1255,13 +1289,6 @@ membres du conseil général. Ne sont pas éligibles les membres du conseil
 communal et les membres du personnel communal.
 3 La commission désigne son président et un secrétaire. Pour le reste, elle
 s’organise librement.
-
-28
-
-Communes – L
-
-140.1
-
 Art. 97
 b) Attributions
 1 La commission a les attributions suivantes :
@@ -1272,16 +1299,21 @@ l’article 89 al. 2, faire l’objet d’une décision spéciale de l’assembl
 communale ou du conseil général ;
 c) elle émet une proposition de désignation de l’organe de révision à
 l’intention du conseil général ou de l’assemblée communale ;
-bis
-c ) elle prend position sur le rapport de l’organe de révision à
+cbis) elle prend position sur le rapport de l’organe de révision à
 l’intention de l’assemblée communale ou du conseil général ;
 d) elle examine les propositions de modification du taux des impôts.
 2 Dans les cas prévus à l’alinéa 1, la commission fait rapport à l’assemblée
 communale ou au conseil général et lui donne son préavis sous l’angle de
+29
+
+Communes – L
+
+140.1
+
 l’engagement financier. Le rapport et les préavis de la commission
 financière sont communiqués au conseil communal au moins trois jours
-respectivement avant l’assemblée communale ou avant la séance du conseil
-général.
+respectivement avant l’assemblée communale ou avant la séance du
+conseil général.
 3…
 4…
 5 L’assemblée communale ou le conseil général peut charger la
@@ -1302,15 +1334,7 @@ révision, sur la proposition de la commission financière.
 Son mandat prend fin avec l’approbation des derniers comptes annuels.
 Une ou plusieurs reconductions sont possibles ; toutefois, la durée du
 mandat d’un organe de révision ne peut excéder six ans consécutifs.
-29
-
-Communes – L
-
-140.1
-
-3
-
-Peuvent être désignées comme organe de révision une ou plusieurs
+3 Peuvent être désignées comme organe de révision une ou plusieurs
 personnes physiques ou morales ou des sociétés de personnes.
 4 Le conseil communal informe le Service des communes de l’entrée en
 fonction de l’organe de révision.
@@ -1323,6 +1347,13 @@ révision pour l’exercice annuel.
 Art. 98a b) Qualifications
 L’organe de révision doit avoir les qualifications professionnelles
 particulières définies par le Conseil d’Etat.
+
+30
+
+Communes – L
+
+140.1
+
 Art. 98b c) Indépendance
 L’organe de révision doit être indépendant du conseil communal et doit
 former son appréciation en toute objectivité. Le Conseil d’Etat précise les
@@ -1344,12 +1375,6 @@ informations, il en informe immédiatement le Service des communes.
 Art. 98e f) Rapport
 1 L’organe de révision présente au conseil communal et à la commission
 financière un rapport écrit sur le résultat de sa vérification. A la demande
-30
-
-Communes – L
-
-140.1
-
 du conseil communal ou de la commission financière, il délègue un
 représentant à l’assemblée communale ou à la séance du conseil général
 convoquée pour l’adoption des comptes.
@@ -1362,7 +1387,15 @@ d) une recommandation d’approuver, avec ou sans réserve, les comptes
 annuels, ou de les refuser. Dans ce dernier cas, l’organe de révision
 adresse immédiatement une copie de son rapport au Service des
 communes.
+
+31
+
+Communes – L
+
+140.1
+
 3 Le conseil communal transmet le rapport de révision aux citoyens actifs
+
 ou aux conseillers généraux, ou le dépose pour consultation au secrétariat
 communal, au plus tard lors de la convocation à la séance.
 4 Une fois les comptes approuvés par l’assemblée communale ou le conseil
@@ -1383,18 +1416,11 @@ Travaux, fournitures et services
 Les travaux de construction, les fournitures et les services pour le compte
 de la commune font l’objet d’une mise en soumission et d’une adjudication
 conformément à la législation sur les marchés publics.
-
-31
-
-Communes – L
-
-140.1
-
 Art. 100 Vente d’immeubles
 1 La vente d’immeubles communaux a lieu par mise publique, par voie de
 soumission ou de gré à gré.
-2 L’assemblée communale ou le conseil général décide du mode de vente et
-du prix minimal. Ils peuvent fixer d’autres conditions.
+2 L’assemblée communale ou le conseil général décide du mode de vente
+et du prix minimal. Ils peuvent fixer d’autres conditions.
 Art. 101
 …
 
@@ -1404,6 +1430,12 @@ Art. 102
 …
 
 Responsabilité civile
+
+32
+
+Communes – L
+
+140.1
 
 Art. 103 Archives
 1 Les communes veillent à ce que les pièces importantes de leur
@@ -1426,12 +1458,6 @@ Art. 104
 
 Conditions d’octroi du droit de cité
 
-32
-
-Communes – L
-
-140.1
-
 Art. 104bis Assemblée bourgeoisiale
 a) Composition
 1 Dans une commune qui a des biens bourgeoisiaux, il existe une
@@ -1447,9 +1473,17 @@ b) elle traite les questions relatives aux biens bourgeoisiaux
 correspondant à celles qui relèvent de l’assemblée communale pour les
 biens communaux.
 2…
+33
+
+Communes – L
+
+140.1
+
 3…
 4 Les revenus des biens bourgeoisiaux sont affectés à des fins d’utilité
+
 générale.
+
 Art. 106 Procédure et organisation
 1 L’assemblée bourgeoisiale est convoquée par le conseil communal au
 moins une fois par année, notamment pour approuver les comptes de
@@ -1465,13 +1499,6 @@ vérificatrice des comptes, composée d’au moins trois membres.
 4…
 5…
 6…
-
-33
-
-Communes – L
-
-140.1
-
 CHAPITRE VI
 Collaboration intercommunale
 Art. 107 Principe et formes
@@ -1486,6 +1513,12 @@ législation en la matière.
 Art. 107bis Conférence régionale
 1 La conférence régionale a pour but de coordonner les activités de
 plusieurs communes dans un domaine déterminé. A cet effet, elle peut
+34
+
+Communes – L
+
+140.1
+
 notamment favoriser la conclusion d’une entente intercommunale, préparer
 la constitution d’une association de communes ou d’une agglomération ou
 harmoniser les réglementations communales.
@@ -1506,20 +1539,13 @@ majorité des représentants des communes présents.
 6 Les frais découlant du fonctionnement de la conférence régionale ou des
 décisions qu’elle prend sont pris en charge par toutes les communes
 convoquées proportionnellement à leur population légale. Toutefois, la
-
-34
-
-Communes – L
-
-140.1
-
 conférence régionale peut, à l’unanimité des membres présents, prévoir
 une autre clé de répartition.
 Art. 108 Entente intercommunale
 1 L’entente intercommunale fait l’objet d’une convention écrite qui
-détermine notamment le but de l’entente, son organisation, la commune qui
-tient la comptabilité, le mode de répartition des frais, le statut des biens et
-les modalités de résiliation.
+détermine notamment le but de l’entente, son organisation, la commune
+qui tient la comptabilité, le mode de répartition des frais, le statut des biens
+et les modalités de résiliation.
 2 La convention est conclue par les conseils communaux des communes
 intéressées. Les attributions de l’assemblée communale ou du conseil
 général sont réservées.
@@ -1528,6 +1554,13 @@ un au préfet.
 4 Le Conseil d’Etat peut contraindre une ou plusieurs communes à
 participer à une entente ou à en conclure une, aux mêmes conditions et
 selon la même procédure que celles qui sont prévues à l’article 110.
+
+35
+
+Communes – L
+
+140.1
+
 Art. 109
 
 Association de communes
@@ -1550,15 +1583,7 @@ lorsqu’un intérêt régional important le justifie, le Conseil d’Etat peut
 obliger les communes à s’associer ou à adhérer à une association.
 2 Pour les mêmes motifs, il peut obliger une association à recevoir d’autres
 communes.
-35
-
-Communes – L
-
-140.1
-
-3
-
-A défaut d’entente sur les conditions d’association ou d’adhésion, le
+3 A défaut d’entente sur les conditions d’association ou d’adhésion, le
 Conseil d’Etat décide.
 4 Dans tous les cas, il entend les intéressés et prend l’avis du préfet.
 Art. 111
@@ -1573,10 +1598,15 @@ d) la représentation des communes à l’assemblée des délégués ;
 e) les règles relatives à la convocation de l’assemblée des délégués ;
 f) la composition du comité de direction ;
 g) les ressources de l’association ;
+36
+
+Communes – L
+
+140.1
+
 h) le mode de répartition des charges financières entre les communes
 associées ;
-bis
-h ) les montants respectifs à partir desquels les dépenses sont soumises
+hbis) les montants respectifs à partir desquels les dépenses sont soumises
 aux referendums obligatoire et facultatif ;
 i) les conditions de sortie d’une commune, y compris les règles
 déterminant les droits et les obligations de la commune sortante ;
@@ -1597,19 +1627,11 @@ cc) Modification
 
 trois quarts des communes, dont la population légale doit en outre être
 supérieure aux trois quarts de la population légale de toutes les communes
-membres de l’association. Sont des modifications essentielles celles qui ont
-trait aux articles 111, 112, 114 al. 2, 116 al. 1 et 121 al. 2.
-36
-
-Communes – L
-
-140.1
-
+membres de l’association. Sont des modifications essentielles celles qui
+ont trait aux articles 111, 112, 114 al. 2, 116 al. 1 et 121 al. 2.
 1bis Toutefois, l’unanimité est requise pour la reprise d’une nouvelle tâche
-
 par l’association. L’article 110 demeure réservé.
 2 La modification ne peut entrer en vigueur avant son approbation par la
-
 Direction en charge des communes 1).
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
@@ -1619,6 +1641,13 @@ a) l’assemblée des délégués ;
 b) le comité de direction ;
 c) …
 2 Les statuts peuvent prévoir d’autres organes.
+
+37
+
+Communes – L
+
+140.1
+
 Art. 115
 
 e) Assemblée des délégués
@@ -1644,13 +1673,6 @@ l’entrée en fonction de leurs successeurs.
 leur qualité de délégué.
 6 Le président de l’assemblée des délégués peut aussi être le président du
 comité de direction si les statuts le prévoient.
-
-37
-
-Communes – L
-
-140.1
-
 Art. 116 bb) Attributions
 1 L’assemblée des délégués se constitue pour la période administrative en
 élisant, sous réserve de désignations statutaires, son président, son viceprésident et son secrétaire.
@@ -1663,6 +1685,12 @@ d) elle vote les dépenses non prévues au budget ;
 e) elle adopte les règlements ;
 ebis) elle approuve les contrats conclus conformément à l’article 112 al.
 2;
+38
+
+Communes – L
+
+140.1
+
 f) elle décide des modifications de statuts et de l’admission de nouveaux
 membres ;
 g) elle désigne l’organe de révision ;
@@ -1683,20 +1711,10 @@ Art. 118
 
 f) Comité de direction
 aa) Composition et élection
-1 Le comité de direction se compose du président et d’au moins deux autres
-membres.
-
-38
-
-Communes – L
-
-140.1
-
-2
-
-Les membres du comité de direction sont élus par l’assemblée des
+1 Le comité de direction se compose du président et d’au moins deux
+autres membres.
+2 Les membres du comité de direction sont élus par l’assemblée des
 délégués pour la période administrative ou le reste de celle-ci.
-
 Art. 119 bb) Attributions
 1 Le comité de direction dirige et administre l’association. Il la représente
 envers les tiers.
@@ -1707,6 +1725,13 @@ décisions.
 celles qui ne sont pas déférées à un autre organe.
 5 Il ne peut déléguer des pouvoirs de décision que si les statuts le
 prévoient.
+
+39
+
+Communes – L
+
+140.1
+
 Art. 120 cc) Séances
 Les règles relatives aux séances du conseil communal (art. 62 à 66), et aux
 commissions (art. 67) sont applicables. Toutefois, les statuts peuvent
@@ -1727,16 +1752,9 @@ définie par les statuts.
 1ter Les frais communs sont les frais qui, par nature, ne peuvent pas être
 attribués en tout ou en partie à une tâche déterminée. Les frais financiers se
 composent de l’intérêt et de l’amortissement de la dette.
-2 Les articles 86a, 87, 88 – sous réserve de l’alinéa 3 ci-après – et 95 sont
+2 Les articles 86c, 87, 88 – sous réserve de l’alinéa 3 ci-après – et 95 sont
 applicables par analogie.
-39
-
-Communes – L
-
-140.1
-
 3 Le budget et les comptes sont communiqués aux communes membres ; la
-
 communication du budget doit avoir lieu avant novembre.
 Art. 123 i) Dépenses
 1 Les dépenses de l’association sont faites sur la base du budget ou d’une
@@ -1748,6 +1766,13 @@ rapportent, ainsi que la couverture de ces dépenses ;
 b) les dépenses non prévues au budget.
 3 Sauf disposition spéciale des statuts, les articles 90 et 91 sont applicables
 par analogie.
+
+40
+
+Communes – L
+
+140.1
+
 Art. 123a ibis) Initiative
 aa) Cas
 Le dixième du total des citoyens actifs des communes membres peut
@@ -1765,21 +1790,16 @@ secrétariat communal du lieu où l’association a son siège.
 2 Les listes de signatures sont vérifiées conformément aux règles prévues
 en matière de referendum facultatif (art. 123d al. 2 et 3).
 Art. 123c cc) Règles communes
-1 Le scrutin doit se dérouler simultanément dans toutes les communes
+Le scrutin doit se dérouler simultanément dans toutes les communes
 membres.
 2 L’initiative est acceptée si elle est approuvée par la double majorité des
 citoyens votants et des communes.
-40
-
-Communes – L
-
-140.1
-
 3 Pour le surplus, les règles de la loi sur l’exercice des droits politiques
-
 sont applicables par analogie. Les tâches attribuées par celle-ci au conseil
 communal sont exercées par le comité de direction, et celles qui sont
 confiées au conseil général sont exercées par l’assemblée des délégués.
+1
+
 Art. 123d iter) Referendum
 aa) Facultatif
 1 Le dixième du total des citoyens actifs des communes membres ou les
@@ -1789,6 +1809,13 @@ citoyens lorsqu’elle a pour objet :
 a) une dépense nette supérieure au montant fixé dans les statuts ;
 b) un cautionnement ou des sûretés analogues pouvant entraîner une telle
 dépense ;
+
+41
+
+Communes – L
+
+140.1
+
 c) l’adoption, l’abrogation ou la modification d’un règlement de portée
 générale.
 2 La demande de referendum est déposée auprès du secrétariat communal
@@ -1810,15 +1837,7 @@ Art. 123f cc) Règles communes
 membres.
 2 La décision soumise au vote est acceptée si elle est approuvée par la
 double majorité des citoyens votants et des communes.
-
-41
-
-Communes – L
-
-140.1
-
 3 Pour le surplus, les règles de la loi sur l’exercice des droits politiques
-
 sont applicables par analogie. Les tâches attribuées par celle-ci au conseil
 communal sont exercées par le comité de direction.
 Art. 124 j) Organe de révision
@@ -1832,6 +1851,12 @@ et soumis à l’assemblée des délégués pour approbation. Il est communiqué
 aux communes membres.
 3 Le conseil communal informe l’assemblée communale ou le conseil
 général de l’activité de l’association.
+42
+
+Communes – L
+
+140.1
+
 Art. 126 1) Autres règles
 Les dispositions de la présente loi relatives au personnel communal (art. 69
 à 76), à la représentation (art. 83), au secret de fonction (art. 83bis), à la
@@ -1859,12 +1884,6 @@ la Direction en charge des communes 1) pour approbation.
 une association, après avoir entendu les intéressés et pris l’avis du préfet.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
-42
-
-Communes – L
-
-140.1
-
 Art. 129 bb) Effets
 1 L’association dissoute entre en liquidation, à moins que ses biens ne
 soient repris par une commune membre ou par un tiers. Les dettes non
@@ -1881,8 +1900,17 @@ o) Surveillance
 Art. 131 p) Voies de droit
 1 Les dispositions du chapitre IX sur les voies de droit sont applicables par
 analogie aux associations de communes.
+
+43
+
+Communes – L
+
+140.1
+
 2 Toutefois, lorsque les parties ne sont pas du même district, un suppléant,
+
 désigné par le Conseil d’Etat parmi les préfets des autres districts, statue.
+
 Art. 132 Collaboration avec des communes d’autres cantons
 1 Le Conseil d’Etat encourage la collaboration intercommunale avec des
 communes d’autres cantons.
@@ -1898,13 +1926,6 @@ La fusion avec une ou plusieurs communes peut être demandée par l’Etat,
 l’assemblée communale sur l’initiative d’un citoyen (art. 17 al. 1), le
 conseil général sur l’initiative de l’un de ses membres (art. 51bis et 17 al.
 1), le conseil communal ou le dixième des citoyens actifs.
-
-43
-
-Communes – L
-
-140.1
-
 Art. 134
 
 Procédure
@@ -1921,13 +1942,24 @@ ou du conseil général
 1 Lorsque la fusion est demandée par l’assemblée communale ou le conseil
 général, le conseil communal a mandat d’entamer des négociations avec la
 ou les communes concernées.
+
+44
+
+Communes – L
+
+140.1
+
 2 L’assemblée communale ou le conseil général de la ou des communes
+
 concernées se prononce sur le principe de la fusion.
-3 Si le principe de la fusion est accepté par toutes les communes
+Si le principe de la fusion est accepté par toutes les communes
 concernées, les conseils communaux établissent une convention de fusion.
 S’ils ne parviennent pas à l’établir dans les douze mois qui suivent le vote
 le plus récent sur la question de principe, le Conseil d’Etat en arrête le
 texte.
+
+3
+
 Art. 134b c) Initiative du conseil communal
 Lorsque la fusion est demandée par le conseil communal, le vote porte
 directement sur la convention de fusion passée entre les communes
@@ -1942,14 +1974,7 @@ Art. 134d e) Règles communes
 2 Au cas où la fusion concerne plus de deux communes et que seule une
 partie des communes consultées en accepte le principe, le processus de
 fusion est interrompu.
-44
-
-Communes – L
-
-140.1
-
 3 La convention de fusion doit être approuvée par chacune des communes
-
 concernées. Les décisions des assemblées communales et conseils
 généraux des communes concernées doivent être prises simultanément
 dans toutes les communes. L’assemblée communale décide définitivement.
@@ -1962,6 +1987,13 @@ Pour le surplus, la loi sur l'exercice des droits politiques est applicable par
 analogie.
 5 Une fois acceptée, la convention de fusion est transmise au Grand
 Conseil pour approbation.
+
+45
+
+Communes – L
+
+140.1
+
 Art. 135
 
 Régime de transition
@@ -1981,7 +2013,6 @@ conseillers communaux des communes qui fusionnent peuvent entrer sans
 lieu que dans les communes où le nombre des conseillers communaux qui
 acceptent d’entrer au conseil communal de la nouvelle commune ne
 correspond pas à celui des sièges à repourvoir.
-
 Art. 136 b) Conseil général
 1 Lorsque la convention prévoit l’introduction du conseil général ou que ce
 conseil existe dans une des communes concernées, l’entrée en vigueur de
@@ -1989,16 +2020,7 @@ la décision de fusion est précédée, sous réserve de l’alinéa 3, de l’�
 du conseil général. La convention de fusion fixe le nombre de conseillers
 généraux ; à défaut, ce sont les dispositions ordinaires qui s’appliquent à la
 nouvelle commune.
-
-45
-
-Communes – L
-
-140.1
-
-1bis
-
-Lorsque la convention de fusion déroge au nombre de conseillers
+1bis Lorsque la convention de fusion déroge au nombre de conseillers
 généraux découlant de l’article 27 al. 1, l’entrée en vigueur de la fusion est
 précédée de l’élection du conseil général.
 2 Pour cette élection, les communes forment chacune un cercle électoral.
@@ -2012,6 +2034,13 @@ nombre de ces conseillers supplémentaires est déterminé sur la base du
 rapport entre le chiffre de la population de la commune qui a un conseil
 général et l’effectif de celui-ci, chaque commune ayant droit au moins à un
 siège.
+
+46
+
+Communes – L
+
+140.1
+
 Art. 137 c) Prolongation
 La convention de fusion peut prolonger le régime de transition jusqu’à la
 fin de la période administrative suivant celle où la fusion prend effet.
@@ -2032,13 +2061,6 @@ Art. 141 d) Règlements communaux
 communes fusionnées dans un délai de deux ans après l’entrée en force de
 la fusion.
 2 Les anciens règlements restent en vigueur jusqu’à leur unification.
-
-46
-
-Communes – L
-
-140.1
-
 Art. 142 e) Limites de districts
 Lorsque la fusion comprend des communes situées dans plusieurs districts,
 le Grand Conseil décide de la nouvelle délimitation de ceux-là.
@@ -2050,6 +2072,12 @@ Les communes et les associations de communes sont placées sous la haute
 surveillance de l’Etat, qui l’exerce par le Conseil d’Etat, par la Direction
 en charge des communes, par les préfets, par le Service des communes et
 par les autorités désignées par la législation spéciale.
+47
+
+Communes – L
+
+140.1
+
 Art. 144
 
 Autorités
@@ -2060,8 +2088,8 @@ a) Conseil d’Etat
 concernant les communes.
 4…
 Art. 145 b) Direction et Service
-1 La Direction en charge des communes 1) exerce toutes les tâches que la loi
-ne confère pas expressément à une autre autorité.
+1 La Direction en charge des communes 1) exerce toutes les tâches que la
+loi ne confère pas expressément à une autre autorité.
 2 Le Service des communes exerce les attributions qui lui sont conférées
 par la législation et celles que la Direction lui délègue. Il surveille
 notamment la gestion financière des communes et des associations de
@@ -2072,16 +2100,7 @@ comptes ainsi que leur équilibre financier.
 Art. 146 c) Préfet
 1 La surveillance générale des communes et des associations de communes
 incombe au préfet.
-
-47
-
-Communes – L
-
-140.1
-
-2
-
-Le préfet veille à la bonne administration des communes et des
+2 Le préfet veille à la bonne administration des communes et des
 associations de communes de son district. Il les conseille et leur prête
 assistance. Il fait preuve de célérité.
 3 Il inspecte l’administration de chaque commune au moins une fois
@@ -2095,6 +2114,13 @@ association de communes, avec voix consultative.
 6 Il est informé de toute décision prise par l’autorité cantonale à l’égard
 d’une commune ou d’une association de communes de son district. Il
 donne, s’il en est requis, son préavis à l’autorité cantonale.
+
+48
+
+Communes – L
+
+140.1
+
 Art. 147
 
 Pouvoir d’examen et d’approbation
@@ -2104,7 +2130,6 @@ l’autorité de surveillance les renseignements et les documents nécessaires �
 l’exercice de sa mission.
 2 Les contrats de droit administratif portant délégation de tâches dévolues
 par la loi doivent être transmis au préfet.
-
 Art. 148 b) Objets
 1 Doivent être approuvés par le Service des communes :
 a) une dépense qui ne peut être couverte en un seul exercice ou un crédit
@@ -2118,13 +2143,6 @@ c) le changement d’affectation de fonds spéciaux.
 Service des communes, par la Direction dont relève leur objet.
 3 Les actes communaux mentionnés ci-dessus ne peuvent entrer en vigueur
 avant leur approbation.
-
-48
-
-Communes – L
-
-140.1
-
 Art. 149 c) Etendue
 1 Dans l’exercice de son pouvoir de surveillance, l’autorité ne contrôle
 l’activité d’une commune ou d’une association de communes que sous
@@ -2135,6 +2153,13 @@ a) l’intérêt général du canton ou des intérêts légitimes d’autres com
 ou d’associations de communes se trouvent directement en cause ;
 b) la bonne administration de la commune ou de l’association de
 communes se trouve gravement menacée.
+
+49
+
+Communes – L
+
+140.1
+
 2. Mesures en cas d’irrégularités
 Art. 150
 
@@ -2161,12 +2186,6 @@ mesures suivantes :
 a) ordonner une enquête administrative ;
 b) après l’avoir entendu, décharger un conseiller communal d’un dossier
 ou de tout ou partie de son domaine de responsabilités, le temps de
-49
-
-Communes – L
-
-140.1
-
 l’enquête administrative, et confier la tâche à un autre conseiller
 communal ;
 c) requérir l’intervention de l’autorité de surveillance.
@@ -2177,6 +2196,12 @@ b) requérir l’intervention de l’autorité de surveillance.
 Art. 150b c) Information
 La commune ou l’association de communes informe le préfet :
 a) de l’ouverture de l’enquête ;
+50
+
+Communes – L
+
+140.1
+
 b) de sa clôture ;
 c) des mesures prises.
 Art. 151
@@ -2191,7 +2216,6 @@ connaissance de la situation, à remédier à cette situation.
 2 Si la commune ne donne pas suite à l’invitation, le préfet peut, après
 avoir entendu le conseil communal, agir en lieu et place de la commune et,
 dans des cas graves, annuler des décisions communales.
-
 Art. 151a b) Ouverture d’enquête
 Le préfet peut, sur dénonciation ou d’office, ouvrir une enquête à l’égard
 du conseil communal ou de l’un de ses membres :
@@ -2201,13 +2225,6 @@ lorsque sa bonne administration se trouve gravement menacée et
 b) lorsque la commune ne réagit pas conformément à l’article 150.
 Art. 151b c) Procédure d’enquête
 La procédure d’enquête est définie par le règlement d’exécution.
-
-50
-
-Communes – L
-
-140.1
-
 Art. 151c d) Mesures du préfet
 1 En cas d’urgence, le préfet prend les mesures provisoires qui permettent
 d’assurer la gestion de la commune ou de l’association de communes.
@@ -2220,11 +2237,17 @@ propres à rétablir le bon fonctionnement du conseil communal ou de
 l’administration communale ;
 d) transmission du dossier au Conseil d’Etat si l’une des mesures
 envisagées entre dans la sphère de compétences de cette autorité ;
+
+51
+
+Communes – L
+
+140.1
+
 e) fixation du montant des frais d’intervention de l’autorité de
 surveillance.
 Art. 151d e) Mesures du Service et de la Direction
 1 Le Service des communes peut prendre, dans sa sphère de compétences,
-
 les mêmes mesures que celles qui sont dévolues au préfet par l’article 151
 al. 1. Il peut proposer à la Direction en charge des communes d’autres
 mesures prévues aux articles 151 al. 2 à 151c.
@@ -2245,21 +2268,21 @@ aux injonctions du préfet ou n’est plus en mesure d’accomplir ses
 tâches. Il en nomme les membres et en désigne le président. La
 commission a les attributions du conseil communal ainsi que de
 l’assemblée communale ou du conseil général. Ses décisions sont
+attaquables conformément à l’article 153, applicable par analogie.
+Lorsque sa raison d’être a disparu, l’administration exceptionnelle est
+levée. Il est alors procédé à de nouvelles élections.
+Art. 151f g) Frais
+Les frais d’intervention de l’autorité de surveillance sont mis à la charge
+de la commune.
+Art. 152
+…
 
-51
+52
 
 Communes – L
 
 140.1
 
-attaquables conformément à l’article 153, applicable par analogie.
-Lorsque sa raison d’être a disparu, l’administration exceptionnelle est
-levée. Il est alors procédé à de nouvelles élections.
-Art. 151f g) Frais
-Les frais d’intervention de l’autorité de surveillance sont mis à la charge de
-la commune.
-Art. 152
-…
 CHAPITRE IX
 Voies de droit
 Art. 153
@@ -2285,13 +2308,6 @@ bureau peut, dans les trente jours dès la fin du délai de rédaction du
 procès-verbal, faire l’objet d’un recours au préfet.
 2 Ont qualité pour recourir les membres de l’assemblée communale ou du
 conseil général ainsi que le conseil communal.
-
-52
-
-Communes – L
-
-140.1
-
 Art. 155 c) Décision du préfet
 1 Le préfet statue dans les soixante jours suivant le dépôt du recours.
 2 Sa décision est sujette à recours conformément au code de procédure et
@@ -2302,6 +2318,12 @@ Art. 156 d) Procédure
 juridiction administrative.
 2 Toutefois, le motif de l’inopportunité ne peut être invoqué, à moins
 qu’une disposition spéciale ne le prévoie.
+53
+
+Communes – L
+
+140.1
+
 Art. 157 Différends administratifs
 1 Les conflits de compétence entre organes d’une commune et les
 difficultés administratives qui opposent une commune à une autre ou à une
@@ -2324,12 +2346,6 @@ CHAPITRE X
 Droit transitoire
 Art. 160 à 164
 …
-53
-
-Communes – L
-
-140.1
-
 Art. 165 Associations de communes
 1 Les associations de communes déjà existantes disposent d’un délai de
 deux ans à compter de l’entrée en vigueur de la présente loi 1) pour fixer le
@@ -2340,6 +2356,12 @@ facultatif qui fait foi.
 montant pour le referendum facultatif, toute nouvelle dépense
 d’investissement fait l'objet d'un vote populaire.
 1) Recte : de la loi du 16.3.2006, entrée en vigueur le 1.10.2006.
+
+54
+
+Communes – L
+
+140.1
 
 Art. 166 à 168
 …
@@ -2364,12 +2386,6 @@ Art. 172 d) de la loi sur la naturalisation
 La loi du 21 mai 1890 sur la naturalisation et la renonciation à la
 nationalité fribourgeoise est modifiée comme il suit :
 …
-54
-
-Communes – L
-
-140.1
-
 Art. 173 e) de la loi sur la police du commerce
 La loi du 29 novembre 1900 sur la police du commerce est modifiée
 comme il suit :
@@ -2377,6 +2393,13 @@ comme il suit :
 Art. 174 f) de la loi sur la police de santé
 La loi du 6 mai 1943 sur la police de santé est modifiée comme il suit :
 …
+
+55
+
+Communes – L
+
+140.1
+
 Art. 175 g) du code forestier
 Le code forestier du canton de Fribourg du 5 mai 1954 est modifié comme
 il suit :
@@ -2400,12 +2423,6 @@ Art. 180 l) de la loi en matière de travail
 La loi d’application du 8 février 1966 de la loi fédérale du 13 mars 1964
 sur le travail dans l’industrie, l’artisanat et le commerce est modifiée
 comme il suit :
-55
-
-Communes – L
-
-140.1
-
 …
 Art. 181 m) de la loi sur les routes
 La loi du 15 décembre 1967 sur les routes est modifiée comme il suit :
@@ -2413,6 +2430,12 @@ La loi du 15 décembre 1967 sur les routes est modifiée comme il suit :
 Art. 182 n) de la loi en matière de protection des eaux
 La loi d’application du 22 mai 1974 de la loi fédérale du 8 octobre 1971
 sur la protection des eaux contre la pollution est modifiée comme il suit :
+56
+
+Communes – L
+
+140.1
+
 …
 Art. 183 Abrogation
 1 La loi du 19 mai 1894 sur les communes et paroisses est abrogée.
@@ -2425,8 +2448,8 @@ c) la loi du 25 novembre 1879 créant un poste d’adjoint au secrétairerévise
 communales et paroissiales ;
 d) la loi du 3 décembre 1947 modifiant celle du 19 mai 1894 sur les
 communes et paroisses (art. 133) ;
-e) la loi du 23 mai 1957 modifiant l’article 133 de la loi sur les communes
-et paroisses ;
+e) la loi du 23 mai 1957 modifiant l’article 133 de la loi sur les
+communes et paroisses ;
 f) la loi du 14 février 1961 modifiant l’article 117 de la loi du 19 mai
 1894 sur les communes et paroisses ;
 g) la loi du 21 février 1962 modifiant l’article 129 de la loi du 19 mai
@@ -2438,13 +2461,6 @@ i) la loi du 26 novembre 1963 modifiant les articles 73, 74, 114, al. 2 et
 j) la loi du 25 novembre 1969 complétant la loi sur les communes et
 paroisses du 19 mai 1894 (régime transitoire facultatif pour les fusions
 de communes) ;
-
-56
-
-Communes – L
-
-140.1
-
 k) la loi du 6 février 1970 additive à celle du 25 novembre 1969
 complétant la loi sur les communes et paroisses du 19 mai 1894 ;
 l) l’article 4, al. 2, 2e phrase et al. 3 de la loi du 6 mars 1919 sur
@@ -2454,7 +2470,15 @@ n) l’article 236 de la loi du 18 février 1976 sur l’exercice des droits
 politiques ;
 o) la loi du 16 mai 1978 modifiant la loi du 19 mai 1894 sur les
 communes et paroisses.
+
+57
+
+Communes – L
+
+140.1
+
 3 Lorsqu’un acte législatif se réfère à des dispositions qui sont abrogées en
+
 vertu des alinéas 1 et 2, il est fait application des dispositions de la
 présente loi.
 Art. 184 Exécution
@@ -2466,4 +2490,4 @@ Approbation
 La loi du 25 septembre 1980 sur les communes a été approuvée par arrêté
 du Conseil fédéral du 7.5.1981.
 
-57
+58
