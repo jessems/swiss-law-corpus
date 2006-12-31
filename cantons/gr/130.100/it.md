@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50532/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50533/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
 format: "pdf"
 ---
@@ -368,8 +368,13 @@ Art.
 Protezione giuridica
 
 1 Le decisioni di rifiuto devono essere motivate.
-2 Decisioni del comune patriziale possono essere impugnate mediante ricorso al Tribunale amministrativo.
-3 Decisioni dell'ufficio cantonale o del Dipartimento competente possono essere impugnate mediante gravame di diritto
+2
+
+5 Decisioni del comune patriziale possono essere impugnate mediante ricorso al Tribunale amministrativo.
+
+3
+
+6 Decisioni dell'ufficio cantonale o del Dipartimento competente possono essere impugnate mediante ricorso
 
 amministrativo. Decisioni del Governo possono essere impugnate mediante ricorso al Tribunale amministrativo.
 V.
@@ -383,7 +388,7 @@ Art.
 Abrogazione del diritto previgente
 
 Con l'entrata in vigore della presente legge viene abrogata la legge sull'acquisto e la perdita della cittadinanza cantonale
-e dell'attinenza comunale del 6 giugno 1993 5 .
+e dell'attinenza comunale del 6 giugno 1993 7 .
 Art.
 
 27
@@ -408,7 +413,7 @@ Art.
 Referendum ed entrata in vigore
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore 6 della presente legge.
+2 Il Governo stabilisce l'entrata in vigore 8 della presente legge.
 
 Note finali
 1
@@ -429,9 +434,19 @@ CSC 175.050
 
 5
 
-AGS 1993, 2744 e AGS 2003, FUC 3955
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3402; entrato in vigore il 1° gen.
+2007
 
 6
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3402; entrato in vigore il 1° gen.
+2007
+
+7
+
+AGS 1993, 2744 e AGS 2003, FUC 3955
+
+8
 
 Il termine di referendum è scaduto inutilizzato il 7 dicembre 2005. Posta in vigore per il 1° gen. 2006 con DG del 13 dic.
 2005.
