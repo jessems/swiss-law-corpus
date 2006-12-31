@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "735"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60150/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11384"
 format: "pdf"
 ---
@@ -18,6 +18,7 @@ nach Einsicht in die Botschaft des Regierungsrates vom 12. August 1986 1 ,
 beschliesst:
 
 A. Planungsvorschriften
+
 I. Allgemeine Bestimmungen
 §1
 1
@@ -66,9 +67,9 @@ auf regionaler Stufe lösbar sind.
 
 Der Kanton erarbeitet die Grundlagen der kantonalen Richtplanung und erstellt den kantonalen Richtplan
 nach den Bestimmungen des Raumplanungsgesetzes. Er koordiniert die Regional- und Ortsplanungen,
+soweit es aus kantonaler Sicht nötig ist. 4
 3
 
-soweit es aus kantonaler Sicht nötig ist. 4
 §45
 
 Kommissionen
@@ -118,10 +119,9 @@ Im übrigen gilt für die Mitwirkung bei den Richtplänen § 13.
 
 II. Richtplanung
 §7
+1
 
 Kantonaler Richtplan
-
-1
 
 Der Regierungsrat erlässt den kantonalen Richtplan.
 
@@ -260,6 +260,7 @@ zuständig. Eine Genehmigung des Regierungsrates ist nicht erforderlich.
 5
 
 III. Nutzungsplanung
+
 1. Gemeinsame Bestimmungen
 
 § 15
@@ -506,7 +507,9 @@ Rücksicht zu nehmen.
 
 4. Kantonaler Nutzungsplan 27
 
-§ 33a 28 Zweck, Voraussetzungen
+§ 33a 28
+
+Zweck, Voraussetzungen
 
 Kantonale Nutzungspläne dienen der Verwirklichung öffentlicher oder im öffentlichen Interesse liegender
 Bauten und Anlagen, die nicht nur von kommunalem Interesse sind.
@@ -518,7 +521,10 @@ Verfahren nach § 13 vorgängig anzupassen, wobei die Frist für das öffentlich
 beträgt.
 2
 
-§ 33b 29 Verfahren
+§ 33b 29
+
+Verfahren
+
 Das zuständige Departement erstellt den Entwurf des kantonalen Nutzungsplanes unter Mitwirkung der
 interessierten kantonalen Stellen, der Regionalplanungsverbände, der Gemeinden und der Grundeigentümer.
 1
@@ -557,7 +563,6 @@ Für die Eröffnung des Entscheids gilt sinngemäss § 196 Absatz 3.
 5. Zonenplan, Bau- und Zonenreglement
 
 a. Allgemeine Bestimmungen 30
-
 § 34
 
 Regelungspflicht der Gemeinden
@@ -565,7 +570,6 @@ Regelungspflicht der Gemeinden
 Die Gemeinden sind verpflichtet, Zonenpläne sowie Bau- und Zonenreglemente zu erlassen. Die Pläne und
 Vorschriften dürfen nicht weniger streng sein als die Minimalvorschriften dieses Gesetzes. Vorbehalten
 bleiben die im Gesetz vorgesehenen Ausnahmemöglichkeiten.
-
 § 35 31
 
 Zonenplan
@@ -731,6 +735,7 @@ a. beim Vorliegen ausserordentlicher Verhältnisse, wenn die Anwendung der Bauvo
 unzumutbare Härte bedeuten würde,
 b. beim Umbau bestehender reglementwidriger Bauten, wenn der Umbau gesamthaft gesehen zu einer
 erheblichen Verbesserung der Verhältnisse führt und keine unzulässige Mehrausnützung entsteht,
+
 c.
 
 zur Erhaltung oder Verbesserung des Ortsbildes oder der Siedlungsqualität.
@@ -859,10 +864,7 @@ Bauzone der zweiten Etappe zuweisen.
 
 Der Gemeinderat teilt sie ganz oder teilweise der ersten Etappe zu, wenn
 
-a.
-
-die Erschliessung nach Massgabe des kommunalen Erschliessungsrichtplans erstellt oder sichergestellt
-
+a. die Erschliessung nach Massgabe des kommunalen Erschliessungsrichtplans erstellt oder sichergestellt
 ist,
 b. der Bebauungs- oder der Gestaltungsplan, wo ein solcher vorgeschrieben ist, vorliegt,
 c.
@@ -878,7 +880,6 @@ zuzustellen. 38a
 4
 
 b. Bauzonen 39
-
 § 44 40
 
 Kern- oder Dorfzone
@@ -922,9 +923,10 @@ Dienstleistungsunternehmen.
 Zulässig sind Bauten, Anlagen und Nutzungen für Dienstleistungs-, Gewerbe- und Industriebetriebe. Im
 Bau- und Zonenreglement bezeichnen die Gemeinden die zulässigen Bauten, Anlagen und Nutzungen näher.
 Sie unterscheiden dabei insbesondere zwischen güterverkehrs- und personenintensiven Betrieben, deren
+2
+
 Auswirkungen auf die Umgebung und deren Empfindlichkeit gegenüber Einwirkungen; sie können einzelne
 Betriebsarten ausschliessen oder ihren Anteil begrenzen.
-2
 
 Wohnungen dürfen nur für Betriebsinhaber und für betrieblich an den Standort gebundenes Personal erstellt
 werden. In Bebauungs- und Gestaltungsplänen können zur Schaffung harmonischer Übergänge zu
@@ -1030,7 +1032,6 @@ Zonenplanverfahren jener Zone zuzuteilen, die sich für die Nachnutzung eignet.
 §§ 52 und 53 48
 
 c. Nichtbauzonen
-
 § 54 49
 
 Landwirtschaftszone
@@ -1048,8 +1049,9 @@ landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betrie
 Die Gemeinden können im Zonenplan unter Beachtung der in den Artikeln 1 und 3 des Bundesgesetzes über
 die Raumplanung aufgeführten Ziele und Grundsätze spezielle Landwirtschaftszonen festlegen, in denen
 auch Bauten, Anlagen und Nutzungen gestattet sind, die über die innere Aufstockung eines
-landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betriebs hinausgehen.
 3
+
+landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betriebs hinausgehen.
 
 Der Regierungsrat bestimmt in der Verordnung die Anforderungen, welche die Gemeinden bei der
 Festlegung von Speziallandwirtschaftszonen gemäss Absatz 3 zu beachten haben. Unter anderem erlässt er
@@ -1117,7 +1119,6 @@ Genehmigung des Zonenplans erhalten will.
 § 59 53
 
 d. Schutzzonen
-
 § 60 54
 1
 
@@ -1144,7 +1145,6 @@ Genehmigung des Zonenplans erhalten will.
 3
 
 e. Ortsplanungsverfahren
-
 § 61 55
 
 Öffentliche Auflage, Einsprachen
@@ -1228,8 +1228,9 @@ die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3.
 
 Der Entscheid des Regierungsrates kann mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht
 angefochten werden, soweit der Regierungsrat über die Beschwerden befindet oder Anordnungen trifft, an
-deren Änderung oder Aufhebung ein schutzwürdiges Interesse besteht.
 3
+
+deren Änderung oder Aufhebung ein schutzwürdiges Interesse besteht.
 
 Der Zonenplan und das Bau- und Zonenreglement treten mit der Genehmigung durch den Regierungsrat in
 Kraft, soweit sie nach Absatz 3 nicht mit Verwaltungsgerichtsbeschwerde angefochten werden.
@@ -1297,6 +1298,7 @@ a.
 Bauziffern,
 
 b. Gebäude- und Firsthöhe, Gebäudelänge, Geschosszahl,
+
 c.
 
 Zweckbestimmung, Lage und Grundfläche der Bauten,
@@ -1490,11 +1492,12 @@ gelegene Spielplätze und andere Freizeitanlagen von der Grösse von mindestens 
 anrechenbaren Geschossflächen der Wohnbauten erstellt werden, 66
 e. die Flächen für den Fussgänger- und Fahrverkehr und die vorgeschriebenen Abstellflächen für
 Fahrzeuge, einschliesslich Garagen, zweckmässig angelegt werden,
+
 f.
 
-besondere Massnahmen zum Energiesparen getroffen werden.
-
 4
+
+besondere Massnahmen zum Energiesparen getroffen werden.
 
 Im Bau- und Zonenreglement können zusätzliche Qualitätsanforderungen gestellt werden.
 
@@ -1544,11 +1547,12 @@ Die Einsprachen sind den Grundeigentümern innert fünf Tagen nach Ablauf der Au
 Stellungnahme zuzustellen.
 5
 
-Bei geringfügigen Änderungen eines Gestaltungsplanes, die keine wesentlichen öffentlichen Interessen
-berühren und denen alle direkt betroffenen Grundeigentümer unterschriftlich zugestimmt haben, kann auf
-deren öffentliche Bekanntmachung und Auflage verzichtet werden.
 6
 
+Bei geringfügigen Änderungen eines Gestaltungsplanes, die keine wesentlichen öffentlichen Interessen
+
+berühren und denen alle direkt betroffenen Grundeigentümer unterschriftlich zugestimmt haben, kann auf
+deren öffentliche Bekanntmachung und Auflage verzichtet werden.
 § 78 68
 
 Behandlung der Einsprachen, Entscheid, grundbuchliche Behandlung
@@ -1611,10 +1615,9 @@ festzulegen.
 2
 
 § 82
+1
 
 Zuständigkeit
-
-1
 
 Der Gemeinderat kann für genau bezeichnete Gebiete der Gemeinde Planungszonen bestimmen.
 
@@ -1732,10 +1735,11 @@ Im Entscheid ist der Zweck der Landumlegung anzugeben und das Landumlegungsgebie
 umschreiben.
 2
 
-Der Entscheid ist öffentlich aufzulegen und bekanntzumachen und den beteiligten Grundeigentümern unter
-Hinweis auf das Beschwerderecht gemäss § 206 mitzuteilen.
 3
 
+Der Entscheid ist öffentlich aufzulegen und bekanntzumachen und den beteiligten Grundeigentümern unter
+
+Hinweis auf das Beschwerderecht gemäss § 206 mitzuteilen.
 § 91
 
 Planungszone
@@ -1801,9 +1805,10 @@ Fälligkeit von Ausgleichszahlungen
 
 Ausgleichszahlungen für Mehr- oder Minderwerte, die nicht durch Boden ausgeglichen werden können, für
 unüberbaubare Grundstücke und für andere Vor- und Nachteile im Sinne von § 93 werden auf den Zeitpunkt
+1
+
 des Inkrafttretens des Landumlegungsplanes fällig. Sie sind dem Gemeinderat oder der von ihm bezeichneten
 Inkassostelle zuhanden der Berechtigten zu bezahlen.
-1
 
 2
 
@@ -1864,6 +1869,7 @@ Kosten
 Die Kosten der Landumlegung, einschliesslich der Aufwendungen für Anlagen, die vorwiegend den
 allgemeinen Bedürfnissen des Landumlegungsgebietes dienen, kann der Gemeinderat soweit auf die
 Beteiligten verlegen, als ihnen Vor- und Nachteile erwachsen.
+
 § 100
 
 Ergänzendes Recht
@@ -1921,6 +1927,7 @@ Entschädigungen und die Verteilung der Kosten fest.
 Im übrigen sind die Vorschriften über die Landumlegung sinngemäss anzuwenden (§§ 86 ff.).
 
 C. Übernahmepflicht, Entschädigungen und Beiträge
+
 I. Übernahmepflicht
 § 105
 
@@ -1981,10 +1988,14 @@ Die Summe der Beiträge der Interessierten darf zusammen mit dem Gemeindeanteil 
 Leistungen von Bund, Kanton usw. die Gesamtkosten nicht übersteigen.
 2
 
-§ 111 77 Pfandrecht
+§ 111 77
+
+Pfandrecht
+
 Gemeinden, Gemeindeverbände, Genossenschaften des kantonalen Rechts und Versorgungsunternehmen
 haben für ihre Beitragsforderungen ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches
 Pfandrecht ohne Eintrag im Grundbuch, und zwar für Baukosten für die Dauer von zehn Jahren und für
+
 Betriebs- und Unterhaltskosten für die Dauer von zwei Jahren je seit Fälligkeit.
 § 112
 
@@ -1993,6 +2004,7 @@ Ergänzendes Recht
 Der Regierungsrat regelt das Nähere mit Verordnung 78 .
 
 D. Bauvorschriften
+
 I. Allgemeine Bestimmungen
 § 113
 
@@ -2111,6 +2123,7 @@ bewirken.
 4
 
 III. Abstände
+
 1. Grenzabstand
 
 § 120
@@ -2260,7 +2273,10 @@ Grenzabstand bei Bauten am Zonenrand
 
 Bauten und Anlagen am Bauzonenrand haben von der Grenze zwischen den Bauzonen und den
 Nichtbauzonen die in den §§ 122 ff. vorgeschriebenen Grenzabstände einzuhalten.
-§ 128 83 Vereinbarungen über Grenzabstände
+§ 128 83
+
+Vereinbarungen über Grenzabstände
+
 Durch öffentlich beurkundete Vereinbarungen der Grundeigentümer können die Grenzabstände unter
 Wahrung ihrer Summe abweichend von den Regelungen der §§ 122 und 124 auf die beiden Grundstücke
 verteilt werden.
@@ -2278,15 +2294,14 @@ mindestens 3,5 m von der Grenze und 7 m vom Nachbargebäude.
 
 Wo die geschlossene Bauweise oder der Grenzbau zulässig ist, können sich die Nachbarn gegenseitig das
 Recht und die Pflicht zum Zusammenbau einräumen. Ein solches gegenseitiges Grenzbaurecht bedarf der
-öffentlichen Beurkundung und der Genehmigung des Gemeinderates, die im Grundbuch als öffentlichrechtliche Eigentumsbeschränkung anzumerken ist.
 2
 
-3
+öffentlichen Beurkundung und der Genehmigung des Gemeinderates, die im Grundbuch als öffentlichrechtliche Eigentumsbeschränkung anzumerken ist.
 
 Ohne Bewilligung des Gemeinderates und gegen den Willen des Nachbarn dürfen an einer Mauer, die auf
-
 oder an der Grenze steht, keine Fenster oder Türen angebracht oder später ausgebrochen werden; das gleiche
 gilt für Mauern, die den gesetzlichen Grenzabstand nicht einhalten.
+3
 
 Dachüberlagerungen, Verbindungen nur in den Dachrändern, Weiterführung einer einzigen Hauswand und
 dergleichen gelten nicht als Zusammenbau.
@@ -2407,8 +2422,10 @@ seinem Entscheid holt er die Stellungnahme der Gebäudeversicherung ein.
 Strassenabstand
 
 Der Abstand von Strassen richtet sich nach den Vorschriften des Strassengesetzes.
+§ 136 85
 
-§ 136 85 Waldabstand
+Waldabstand
+
 Wo die Verhältnisse es erfordern, sind entlang von Wäldern im Bereich der Bauzonen Baulinien nach
 raumplanerischen und forstlichen Gesichtspunkten festzulegen. Dabei hat der Abstand der Baulinie zum
 Waldrand in der Regel mindestens 20 m zu betragen.
@@ -2513,14 +2530,13 @@ andere Regelung ersetzt werden.
 
 V. Schutz des Orts- und Landschaftsbildes
 § 140
-1
 
 Eingliederung, Begrünung
 
 Bauten und Anlagen sind in die bauliche und landschaftliche Umgebung einzugliedern. Sie sind zu
-
 untersagen, wenn sie durch ihre Grösse, Proportion, Gestaltung, Bauart, Dachform oder Farbe das Orts- und
 Landschaftsbild beeinträchtigen.
+1
 
 2
 
@@ -2549,7 +2565,10 @@ Baubewilligung für den Neubau erteilt ist. Das gleiche gilt für Gebäude, die 
 des Ortsbildes befinden.
 2
 
-§ 143 88 Antennen und vergleichbare Anlagen
+§ 143 88
+
+Antennen und vergleichbare Anlagen
+
 Die Zulässigkeit von Aussenantennen und vergleichbaren Anlagen für den Empfang von Radio- und
 Fernsehprogrammen richtet sich nach Artikel 53 des Bundesgesetzes über Radio und Fernsehen vom 21. Juni
 1991 89 .
@@ -2568,6 +2587,7 @@ nichtionisierender Strahlung vom 23. Dezember 1999 90 , zu beachten.
 § 144a 92
 
 VI. Sicherheit
+
 § 145
 
 Allgemeines
@@ -2575,9 +2595,8 @@ Allgemeines
 Alle Bauten und Anlagen müssen in Konstruktion und Material die für ihren Zweck notwendige Festigkeit
 und Feuersicherheit aufweisen. Sie sind so zu erstellen und zu unterhalten, dass weder Menschen noch
 Sachen gefährdet werden. Insbesondere haben sie genügende Sicherheit für ihre Bewohner und Benützer zu
-1
-
 bieten. Der Regierungsrat erlässt in der Vollzugsverordnung die notwendigen Vorschriften. 93
+1
 
 Durch Brand oder aus andern Gründen beschädigte oder zerstörte Bauten und Anlagen sind ganz abzutragen
 oder im Rahmen der baurechtlichen Vorschriften wiederherzustellen.
@@ -2641,7 +2660,10 @@ solchen in geeigneter Weise behandelt werden.
 Über Streitigkeiten um die zivilrechtlichen Vorschriften der Absätze 2 und 3 entscheidet der Zivilrichter.
 
 § 148 96
-§ 149 97 Seilbahnen und Skilifte
+§ 149 97
+
+Seilbahnen und Skilifte
+
 Die Errichtung, die Änderung und der Betrieb von nicht eidgenössisch konzessionspflichtigen Seilbahnen
 und Skiliften bedarf einer Bewilligung der zuständigen Dienststelle nach den Bestimmungen des
 interkantonalen Konkordats über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 15.
@@ -2649,8 +2671,8 @@ Oktober 1951 98 . Ist überdies eine Baubewilligung im Sinn von § 196 erforderl
 zum Baubewilligungsverfahren, insbesondere zur Verfahrenskoordination, Anwendung (§§ 188 ff.).
 
 VII. Schutz der Gesundheit
-a. Allgemeine Bestimmungen
 
+a. Allgemeine Bestimmungen
 § 150
 
 Baustoffe
@@ -2749,8 +2771,9 @@ Umbauten den Bedürfnissen der Behinderten anzupassen.
 
 Bei der Errichtung von Mehrfamilienhäusern, Wohnüberbauungen, grösseren industriellen und
 gewerblichen Bauten und Anlagen sowie bei deren Erweiterung und neubauähnlichem Umbau sind die
-Bedürfnisse der Behinderten angemessen zu berücksichtigen. 101
 3
+
+Bedürfnisse der Behinderten angemessen zu berücksichtigen. 101
 
 Auf Vorkehren für Behinderte darf nur verzichtet werden, wenn dadurch wesentliche betriebliche Nachteile
 oder unverhältnismässige Mehrkosten entstehen oder andere Interessen überwiegen.
@@ -2766,7 +2789,6 @@ Abzug gebracht werden können. 102
 6
 
 b. Spielplätze und Freizeitanlagen
-
 § 158
 
 Erstellung
@@ -2805,14 +2827,11 @@ Der Gemeinderat entscheidet in der Baubewilligung aufgrund der Gemeindevorschrif
 Ersatzabgabe.
 3
 
+Der Erlös der Ersatzabgaben ist zur Erstellung und zum Unterhalt von öffentlichen Spielplätzen und andern
+Freizeitanlagen zu verwenden.
 4
 
-Der Erlös der Ersatzabgaben ist zur Erstellung und zum Unterhalt von öffentlichen Spielplätzen und andern
-
-Freizeitanlagen zu verwenden.
-
 c. Immissionsschutz
-
 § 160 104
 § 161
 
@@ -2845,7 +2864,6 @@ kontrollieren.
 Die Absätze 1–5 gelten auch für Abbrucharbeiten.
 
 d. Bezug von Neubauten
-
 § 162
 
 Voraussetzungen
@@ -2913,6 +2931,7 @@ des Gemeinderates.
 4
 
 IX. Hochhäuser
+
 § 166
 
 Begriff und allgemeine Voraussetzungen
@@ -3032,9 +3051,8 @@ Einkaufszentren haben sich in die nach den Richtplänen des Kantons, der Regione
 sowie nach der kommunalen Nutzungsplanung anzustrebende Siedlungs- und Versorgungsstruktur
 einzufügen. Insbesondere haben sich ihr Standort, ihre Grösse und ihr Einzugsgebiet nach der im kantonalen
 Richtplan umschriebenen Bedeutung und Funktion der Siedlungszentren zu richten, denen sie sich zuordnen
-1
-
 lassen.
+1
 
 Einkaufszentren mit einer Nettofläche über 3000 m 2 müssen mit dem öffentlichen Verkehr gut erreichbar
 sein.
@@ -3148,6 +3166,7 @@ c. nichtlandwirtschaftlichen Nebenbetrieben (Art. 24b Bundesgesetz über die Rau
 Raumplanungsverordnung 122 ),
 d. bestehenden zonenwidrigen Bauten und Anlagen (Art. 24c Bundesgesetz über die Raumplanung, Art. 41
 und 42 Raumplanungsverordnung),
+
 e. zonenfremden gewerblichen Bauten und Anlagen (Art. 37a Bundesgesetz über die Raumplanung, Art.
 43 Raumplanungsverordnung),
 f.
@@ -3271,18 +3290,18 @@ daraus der gesamte Umfang der Baute oder Anlage ersichtlich ist; dabei ist die H
 (oberkant) zu kennzeichnen.
 1
 
+2
+
 Das Baugespann darf bis zur rechtskräftigen Erledigung des Baubewilligungs- und eines allfälligen
+
 Beschwerdeverfahrens nicht beseitigt werden. Der Gemeinderat oder, während des Beschwerdeverfahrens,
 die Beschwerdeinstanz können die vorzeitige Beseitigung des Baugespanns verfügen, wenn der Stand des
 Verfahrens es erlaubt.
-2
-
 § 192 131
 
 Einleitung des Baubewilligungsverfahrens
 
 Der Gemeinderat oder die von ihm bezeichnete Stelle prüft,
-
 a.
 
 ob das ordentliche oder das vereinfachte Baubewilligungsverfahren durchzuführen ist,
@@ -3295,10 +3314,8 @@ werde,
 c. ob neben der Baubewilligung in der gleichen Sache weitere Bewilligungen oder Verfügungen
 erforderlich sind; trifft dies zu und ist der Gemeinderat nicht Leitbehörde gemäss § 192a Absatz 2, überweist
 er oder die von ihm bezeichnete Stelle die Sache der Leitbehörde zur Erledigung.
-§ 192a 132
+§ 192a 132 Leitverfahren und Leitbehörde
 1
-
-Leitverfahren und Leitbehörde
 
 Als Leitverfahren gilt
 
@@ -3341,9 +3358,8 @@ zu koordinieren, sorgt die Leitbehörde für eine gemeinsame öffentliche Auflag
 
 Das Baugesuch ist während 20 Tagen öffentlich aufzulegen, sofern das für das Leitverfahren massgebende
 Recht oder das Bundesrecht nichts anderes vorsehen. In der Bekanntmachung ist auf die
-2
-
 Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
+2
 
 Den Anstössern ist die öffentliche Auflage des Baugesuchs mit eingeschriebenem Brief und dem Hinweis
 auf die Einsprachemöglichkeit während der Auflagefrist bekannt zu geben. Als Anstösser gelten jene
@@ -3394,18 +3410,18 @@ Entscheid und Eröffnung
 
 Der Gemeinderat entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Baugesuch und die
 öffentlich-rechtlichen Einsprachen, sobald die Stellungnahmen der interessierten kantonalen Stellen
+1
+
 vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist. Dasselbe gilt für die kantonale Behörde,
 welche in einem Entscheid die erforderlichen Bewilligungen und Verfügungen aller kantonalen Stellen
 erlässt, die mit der Baubewilligung zu koordinieren sind. 136a
-1
 
 Soweit der Gemeinderat in den gesetzlich vorgesehenen Fällen Ausnahmen von den Vorschriften dieses
 Gesetzes bewilligen will, hat er sie in der Baubewilligung einschliesslich Auflagen und Bedingungen
-2
-
 ausdrücklich festzuhalten. Er hat darzulegen, dass die Ausnahmen keine öffentlichen Interessen verletzen,
 unter angemessener Abwägung der beteiligten privaten Interessen gestattet werden können und auch
 allfällige besondere gesetzliche Voraussetzungen erfüllt sind.
+2
 
 Der Gemeinderat eröffnet der Bauherrschaft, den Grundeigentümern und den Einsprechern den Entscheid
 über das Baugesuch und die Einsprachen schriftlich durch Zustellung des Entscheids. Sind neben der
@@ -3437,10 +3453,7 @@ dem Bauvorhaben nicht durch Unterschrift zugestimmt haben, mit dem Hinweis bekan
 sie innert zehn Tagen Einsprache erheben können,
 e. der Gemeinderat oder die von ihm in einem veröffentlichten Beschluss bezeichnete Stelle über das
 Baugesuch und die öffentlich-rechtlichen Einsprachen entscheidet.
-§ 198a 139
-
-Behandlungsfristen
-
+§ 198a 139 Behandlungsfristen
 Der Regierungsrat legt in der Verordnung für alle Verfahren zur Errichtung, Änderung oder Zweckänderung
 von Bauten und Anlagen Fristen und deren Wirkungen fest.
 § 199 140
@@ -3450,9 +3463,10 @@ Baubeginn
 
 Vor dem unbenützten Ablauf der Beschwerdefrist oder vor der rechtskräftigen Erledigung eines
 ordentlichen Rechtsmittels und vor der Leistung einer allfälligen Sicherheit nach § 204 darf mit den
+1
+
 Bauarbeiten nicht begonnen werden. Die zuständige Behörde kann dem Bauherrn in begründeten Fällen die
 Ausführung von Aushubarbeiten auf sein Risiko hin bereits vorher bewilligen.
-1
 
 Die für die Bauausführung verantwortlichen Personen (Architekt, Ingenieur, Bauunternehmer usw.) sind
 verpflichtet, sich vor Beginn der Bauarbeiten zu vergewissern, ob eine rechtskräftige Baubewilligung
@@ -3514,6 +3528,7 @@ die Erstellung des Schnurgerüstes beziehungsweise der Beginn der Maurerarbeiten
 
 b. die Vollendung des Rohbaus, der Feuerungsanlagen und der Wärmeisolation (vor Beginn der
 Verputzarbeiten),
+
 c.
 
 die Fertigstellung der Kanalisationsanlagen (vor dem Eindecken der Gräben),
@@ -3576,12 +3591,12 @@ angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interess
 b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von
 Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das
 nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich
+
 gehört, 144a
 c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten
 Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
 d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes, die sich statutengemäss seit
 fünf Jahren dem Umwelt-, Natur- und Heimatschutz im Kanton Luzern widmen, im Rahmen ihres
-
 statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- und Heimatschutzes berührt werden,
 e.
 
@@ -3645,9 +3660,10 @@ Anlagen den Vorschriften oder den genehmigten Plänen nicht, verfügt die zustä
 Einstellung der Bauarbeiten.
 1
 
-Mit dem Erlass der Verfügung sind Haft und Busse gemäss Artikel 292 des Schweizerischen
-Strafgesetzbuches 147 anzudrohen.
 2
+
+Mit dem Erlass der Verfügung ist Busse gemäss Artikel 292 des Schweizerischen Strafgesetzbuches 147
+anzudrohen. 147a
 
 Baueinstellungsverfügungen sind vorläufig vollstreckbar, andere Verfügungen erst nach unbenütztem
 Ablauf der Beschwerdefrist oder gegebenenfalls nach rechtskräftiger Erledigung der Beschwerde. 148
@@ -3717,9 +3733,9 @@ Absatz 1 Satz 1, 202 Absatz 1 und 203 Absätze 1, 2 und 4 dieses Gesetzes werden
 Franken bestraft. 152
 1
 
-In besonders schweren Fällen und bei Rückfall kann auf Haft oder auf Busse bis 40 000 Franken erkannt
-werden. Beide Strafen können miteinander verbunden werden.
 2
+
+In besonders schweren Fällen und bei Rückfall kann auf Busse bis 4 0000 Franken erkannt werden. 152a
 
 Ist mit der Übertretung ein finanzieller Vorteil verbunden, soll dies als Strafschärfungsgrund berücksichtigt
 werden. Handelt der Täter aus Gewinnsucht, muss die Höhe der Busse mindestens dem erzielten Vorteil
@@ -3738,6 +3754,7 @@ Jedermann ist berechtigt und die Gemeinderäte sind verpflichtet, Übertretungen
 Amtsstatthalter anzuzeigen.
 
 H. Schlussbestimmungen
+
 I. Änderung bisherigen Rechts
 § 215
 
@@ -3803,8 +3820,9 @@ Die Gemeinde kann, wenn das öffentliche Interesse es erfordert, private Quartie
 daran Korrektionen vornehmen, falls die interessierten Grundeigentümer es nicht tun und ein Begehren
 interessierter Grundeigentümer vorliegt. Der Gemeinderat entscheidet über das Gesuch. Das Strassenprojekt
 bedarf der Genehmigung des Regierungsrates nach § 76. Die Kosten sind vom Gemeinderat nach dem
-Perimeterverfahren zu verteilen.
 2
+
+Perimeterverfahren zu verteilen.
 
 Die Gemeinde kann eine private Quartierstrasse gegen den Willen privater Grundeigentümer selber bauen
 oder korrektionieren. Der Gemeinderat verteilt die Kosten nach dem Perimeterverfahren.
@@ -3952,11 +3970,11 @@ Wasserbaugesetz
 Das Gesetz über den Wasserbau und die Wasserkraft vom 30. Januar 1979 159 wird wie folgt geändert:
 
 § 28
+
 Interessentenbeiträge
 
 Besorgt die Gemeinde den Unterhalt, kann der Gemeinderat die Unterhaltspflicht nach den §§ 109–112 des
 Planungs- und Baugesetzes ganz oder teilweise den Interessierten überbinden. In die Beitragspflicht können
-
 auch die Eigentümer künstlicher Wassereinleitungen einbezogen werden.
 
 II. Aufhebung bisherigen Rechts
@@ -4013,6 +4031,7 @@ Verordnungen für die Stadt Luzern
 
 Die vom Stadtrat erlassenen und vom Regierungsrat genehmigten Verordnungen über die Erhaltung des
 Baum- und Gehölzbestandes in der Stadt Luzern vom 13. Juni 1975 und zum Schutze der Altstadt sowie der
+
 ausserhalb gelegenen geschichtlich, kunstgeschichtlich oder architektonisch wertvollen Gebäulichkeiten und
 deren Umgebung vom 18. März 1977 bleiben in Kraft, bis sie durch Bau- und Nutzungsvorschriften sowie
 Nutzungspläne nach den §§ 35, 36 und 60 ersetzt werden.
@@ -4034,3 +4053,714 @@ Luzern, 7. März 1989
 Im Namen des Grossen Rates
 Der Präsident: Martin Senn
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1989 376 und G 1989 97; Abkürzung PBG
+1 GR 1986 725
+2 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+4 Fassung gemäss Änderung vom 24. Oktober 1994, in Kraft seit dem 1. Januar 1995 (G 1995 4).
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+6 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+7 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+8 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+9 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+10 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+11 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+11a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+12 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+13 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+14 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+15 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+16 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+17 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+18 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+19 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+20 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+21 Aufgehoben durch Änderung vom 20. März 1995, in Kraft seit dem 26. November 1995 (G 1995 449).
+22 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+23 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+24 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+25 SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+26 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
+27 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+28 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+29 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+30 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+31 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+32 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+33 Der Zwischentitel «a. Bauzonen» wurde durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201), aufgehoben.
+34 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+35 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+36 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+37 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+38 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+38a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+39 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+40 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+41 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+42 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+43 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+44 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+45 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+46 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+47 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+48 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+49 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+50 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+51 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+52 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+53 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
+54 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+55 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+56 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+57 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+58 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+59 Fassung der Unterabsätze c und h gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+60 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+61 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+62 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+63 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+64 Gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201), wurde Unterabsatz m aufgehoben und die
+Unterabsätze h und n eingefügt. Die bisherigen Unterabsätze h–l bzw. n–s wurden zu den Unterabsätzen i–m bzw. o–t.
+65 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+66 Gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201), wurden die Absätze 1, 2 und 3d neu gefasst und
+Absatz 5 aufgehoben.
+67 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+67a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+68 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+69 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+70 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+71 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+72 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+73 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+74 SRL Nr. 730. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+75 SR 210
+76 Fassung der Absätze 1 und 2 gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+77 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G
+2001 1).
+78 Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 1969 (SRL Nr. 732).
+79 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
+80 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+81 Gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001
+1), wurden die Sachüberschrift und Absatz 5 neu gefasst.
+82 SRL Nr. 200
+83 Fassung gemäss Änderung vom 11. Mai 1993, in Kraft seit dem 28. November 1993 (G 1993 427).
+84 Gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001
+1), wurde Absatz 2 neu gefasst und Absatz 5 aufgehoben.
+85 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+85a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+85b Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+86 SRL Nr. 760
+87 Aufgehoben durch Änderung vom 22. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 278).
+88 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+89 SR 784.40
+90 SR 814.710
+91 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+92 Aufgehoben durch Änderung vom 22. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 278).
+93 Die Erfordernisse der Feuersicherheit sind im Gesetz über den Feuerschutz (SRL Nr. 740) und in den dazu erlassenen Verordnungen
+festgelegt.
+94 SRL Nr. 740
+95 SRL Nr. 740a
+96 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+97 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+98 SRL Nr. 786
+99 SRL Nr. 773
+100 Aufgehoben durch Änderung vom 20. März 1995, in Kraft seit dem 26. November 1995 (G 1995 449).
+101 Fassung gemäss Änderung vom 11. Mai 1993, in Kraft seit dem 28. November 1993 (G 1993 427).
+101a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+102 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+103 Fassung der Absätze 2 und 5 gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
+103a Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+104 Aufgehoben durch Änderung vom 20. März 1995, in Kraft seit dem 26. November 1995 (G 1995 449).
+106 Fassung gemäss Änderung vom 11. Mai 1993, in Kraft seit dem 28. November 1993 (G 1993 427).
+107 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+108 Fassung gemäss Änderung vom 20. März 1995, in Kraft seit dem 26. November 1995 (G 1995 449).
+109 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+110 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+111 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+112 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+113 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+114 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+115 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+116 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+117 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+118 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+119 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+120 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+121 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+122 SR 700.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+123 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+124 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+125 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+126 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+127 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+128 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+129 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+130 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+131 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+132 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
+133 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+133a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+134 Fassung der Absätze 1 und 3 gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2001 (G 2001 201).
+135 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+136 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+136a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+137 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+138 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+139 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+140 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+141 Fassung gemäss Änderung vom 11. Mai 1993, in Kraft seit dem 28. November 1993 (G 1993 427).
+142 Fassung gemäss Änderung vom 11. Mai 1993, in Kraft seit dem 28. November 1993 (G 1993 427).
+143 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+144 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+144a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
+145 SRL Nr. 40
+146 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002
+(G 2001 1).
+147 SR 311.0
+147a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+148 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+149 § 211 Absatz 1 vom Bundesrat, gestützt auf Artikel 962 Absatz 2 ZGB, am 10. Mai 1990 genehmigt.
+150 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+151 SRL Nr. 680
+152 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+152a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+153 SRL Nr. 755
+154 SRL Nr. 945
+
+155 SRL Nr. 200
+156 SRL Nr. 620
+157 SRL Nr. 645
+158 SRL Nr. 647
+159 SRL Nr. 760
+160 G XVII 646 (SRL Nr. 735)
+161 G XVIII 98 (SRL Nr. 897i)
+162 SRL Nr. 730
+163 SRL Nr. 737 (G XVII 147); sämtliche Bestimmungen dieses Gesetzes wurden mit Beschluss des Regierungsrates vom 25. März 1997,
+in Kraft seit dem 7. April 1997 (K 1997 957), aufgehoben.
+164 Fassung gemäss Änderung vom 20. März 1995, in Kraft seit dem 26. November 1995 (G 1995 449).
+165 Das Planungs- und Baugesetz wurde am 11. März 1989 im Kantonsblatt veröffentlicht (K 1989 376). Die Referendumsfrist lief am 10.
+Mai 1989 unbenützt ab.
+
+Ausgabe vom 1. September 2002
+Skizzen
+des Bau- und Verkehrsdepartementes zur Erläuterung des
+Planungs- und Baugesetzes (PBG) vom 7. März 1989 und der
+Planungs- und Bauverordnung (PBV) vom 27. November 2001
+
+Beilage zu SRL Nrn. 735 und 736
+
+Die Erläuterungsskizzen sind nicht Bestandteil des Planungs- und Baugesetzes und der Planungs- und
+Bauverordnung und haben keine Rechtskraft
+
+2
+
+Grenzabstand bei Bauten, vorspringende Gebäudeteile (§ 120 PBG)
+
+max. 1 m für
+vorspringende
+Gebäudeteile
+(Dach, Balkon
+usw.)
+
+Fassade
+
+Grenze
+Grenzabstand
+
+Terrain
+
+3
+
+Grenzabstand bei Bauten, Fassadenhöhe (§ 122 Abs. 4 PBG)
+
+Giebeldreieck
+bleibt unberücksichtigt
+
+a
+DG
+a
+
+OG
+c
+c
+EG
+
+b
+UG
+b
+b
+
+b
+Terrain gewachsen
+oder tiefer gelegt
+
+a = Schnittpunkt Fassade mit Dachoberfläche
+b = halbe Fassadenlänge
+c = Fassadenhöhe
+
+4
+
+Grenzabstand bei Bauten, Mehrlänge (§ 122 Abs. 5 PBG, § 42 PBV)
+
+Grenze
+
+10 m-Abstandsbereich
+
+a
+
+c
+
+a
+
+b
+
+d
+
+Fassadenlänge - e
+20 m
+
+e
+f
+
+a = Mass, um das die zurückgesetzte Fassade bei der Ermittlung der gesamten Fassadenlänge unberücksichtigt bleibt (a ≤ Länge der zurückgesetzten Fassade)
+b = Mass der Zurücksetzung
+c = Mass, um das die zurückgesetzte Fassade bei der Ermittlung der gesamten Fassadenlänge unberücksichtigt bleibt (b ≥ Länge der zurückgesetzten Fassade)
+d = Fassadenabschnitt ausserhalb 10 m-Abstandsbereich, der bei Ermittlung der Fassadenlänge
+unberücksichtigt bleibt
+e = Summe der Fassadenabschnitte, die bei Ermittlung der Fassadenlänge unberücksichtigt bleiben
+(a + c + d)
+f = Mehrlänge (Mindestgrenzabstand erhöht sich um ¼ der Mehrlänge)
+
+5
+
+Grenzabstand bei Unterniveaubauten (§ 125 Abs. 1 PBG)
+
+≤1m
+≥2m
+Terrain gewachsen
+
+Grenze
+
+6
+
+Grenzabstand bei Mauern/Einfriedungen/Böschungen (§ 126 Abs. 1 - 3 PBG)
+
+Mauer/Einfriedung/
+Böschung
+
+c
+
+>2m
+
+a
+
+Grenze
+≤2m
+1,5 m
+1,5 m
+≤ 1,5 m
+
+b
+
+Terrain gewachsen
+d
+
+a = Mehrhöhe der Mauer/Einfriedung/Böschung über 1,5 m, Gesamthöhe maximal 2 m
+b = doppelte Mehrhöhe (2 x a)
+c = Mehrhöhe der Mauer/Einfriedung/Böschung über 1,5 m, Gesamthöhe über 2 m
+d = bei Einfriedungen: doppelte Mehrhöhe (2 x c), maximal 4 m;
+bei Mauern/Böschungen/Einfriedungen ohne Durchblick: gilt Grenzabstand für (Klein-) Bauten
+
+7
+
+Höhenmasse bei Bauten mit Dachgeschoss (§§ 122 Abs. 4, 138 Abs. 4 und
+139 Abs. 1, 2, 4 und 5 PBG)
+
+Schnittpunkt
+Fassade mit
+Dachoberfläche
+Dachfirsthöhe
+DG (≠ VG)
+
+Kniestock
+
+Geschosshöhe
+
+OG (= VG)
+
+Fassadenhöhe
+
+Gebäudehöhe
+
+Traufhöhe
+Geschosshöhe
+
+EG (= VG)
+
+Terrain gewachsen
+oder tiefer gelegt
+
+UG (≠ VG)
+
+Firsthöhe
+
+8
+
+Höhenmasse bei Bauten mit Attikageschoss (§§ 122 Abs. 4 und 139 Abs. 1,
+2, 4 und 5 PBG)
+
+Höhe Dachaufbau
+
+Brüstung/Geländer
+
+Höhe Attikageschoss
+Attika
+
+Geschosshöhe
+
+Firsthöhe
+
+Fassadenhöhe
+OG (= VG)
+Gebäudehöhe
+
+Geschosshöhe
+EG (= VG)
+
+Terrain gewachsen
+oder tiefer gelegt
+
+UG (≠ VG)
+
+9
+
+Gebäudelänge (§ 44 PBV)
+
+vorspringender
+Gebäudeteil
+
+1m
+nicht sichtbares
+Untergeschoss
+
+flächenkleinstes,
+umschreibendes
+Rechteck
+Gebäudelänge
+
+10
+
+Behindertengerechtes Bauen (§ 157 PBG, 50 ff. PBV)
+
+Rampen,
+max. 6%
+
+Schwellen,
+max. 2,5 cm
+
+max.
+1,4 m
+
+Türbreite,
+min. 80 cm (Lichtmass)
+
+Liftboden, min.
+110 x 140 cm
+
+11
+
+Bekanntgabe Baugesuch, Anstösser (§ 193 Abs. 3 PBG)
+
+Grundstücksgrenzen
+b
+b
+
+25 m
+
+25 m
+
+b
+
+25 m
+
+PP
+25 m
+
+25 m
+a
+
+BauvorBauvorhaben
+haben
+
+a
+
+25 m
+25 m
+25 m
+b
+a
+b
+
+a
+
+Grundstücksgrenzen
+
+a = Anstösser  Mitteilung
+b = kein Anstösser  keine Mitteilung
+
+12
+
+Untergeschosse bei gestaffelten Baukörpern (§ 10 Unterabs. b PBV)
+
+VG/DG
+VG
+
+Terrain gewachsen oder
+tiefer gelegt
+
+UG
+VG
+UG
+
+sichtbare Untergeschosse
+ Flächen nicht anrechenbar
+
+VG
+UG
+
+VG
+UG
+VG
+
+sichtbares Untergeschoss
+ Flächen nicht anrechenbar
+ein (sichtbares) Geschoss
+je Gebäudeteil  Flächen
+anrechenbar
+
+VG
+
+Terrain gewachsen oder
+tiefer gelegt
+
+13
+
+Anrechenbare Grundstücksfläche (§ 12 PBV)
+
+Grundstücksgrenze
+
+Wald
+interne Erschliessung
+Strasse
+
+a
+
+Gewässer
+
+b
+
+a
+c
+
+a = Wald, Gewässer; nicht zur anrechenbaren Grundstücksfläche zählend
+b = notwendige Zu- und Wegfahrt, Fussweg, offene Pflichtabstellplätze; zur anrechenbaren Grundstücksfläche zählend
+c = bestehende/vorgesehene Fahrbahn- und Trottoirflächen oder zu öffentlichen Zwecken abgetretene Flächen; nicht zur anrechenbaren Grundstücksfläche zählend, soweit sie 10% der vermessenen Grundstücksfläche - abzüglich a und b - übersteigen
+
+Tabelle der Änderungen des Planungs- und Baugesetzes (PBG) vom 7. März 1989 (G 1989 97)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+18. 9. 90
+
+K 1990 1866
+
+G 1990 572
+
+§ 207
+§§ 140a, 144a
+
+geändert
+eingefügt
+
+2.
+
+Gesetz über den
+Natur- und
+Landschaftsschutz
+Änderung
+
+11. 5. 93
+
+K 1993 1083
+
+G 1993 427
+
+geändert
+
+3.
+4.
+
+Änderung
+Änderung
+
+24. 10. 94
+20. 3. 95
+
+K 1994 2994
+K 1995 876
+
+G 1995 4
+G 1995 449
+
+5.
+
+13. 3. 95
+
+K 1995 769
+
+G 1995 169
+
+eingefügt
+geändert
+
+21. 3. 95
+22. 6. 98
+1. 2. 99
+20. 11. 00
+
+K 1995 949
+K 1998 1588
+K 1999 253
+K 2000 2916
+
+G 1995 207
+G 1998 278
+G 1999 257
+G 2001 1
+
+§ 171
+§§ 140a, 144a
+§ 136
+§§ 111, 126, 133, 209
+
+geändert
+aufgehoben
+geändert
+geändert
+
+10.
+
+Gesetz über
+die Verwaltungsrechtspflege
+Strassengesetz
+Änderung
+Waldgesetz
+Einführungsgesetz
+zum Schweizerischen Zivilgesetzbuch
+Änderung
+
+§§ 42, 43, 54, 78, 84,
+128, 143, 157, 164, 191,
+193, 198, 202, 203, 206
+§§ 17a, 54a
+§3
+§ 160
+§§ 24, 77, 153, 166,
+170, 182, 183, 184, 193,
+196, 212, 223
+§§ 196a–d, 198a
+§§ 206, 207
+
+8. 5. 01
+
+K 2001 1233
+
+G 2001 201
+
+11.
+
+Änderung
+
+19. 1. 04
+
+K 2004 179
+
+G 2004 103
+
+12.
+
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+K 2006 2147
+
+G 2006 277
+
+§§ 5, 17a, 33, Titel vor
+aufgehoben
+§ 39, §§ 39, 52, 53, 54a,
+55, 59, 144, 148, 175,
+176, 179, 183, 185, 189,
+190, 196a–196d, 197, 199
+§§ 2, 4, 6, 8, 9, 11–13,
+geändert
+15–17, 18–21, Titel vor
+§ 30, §§ 30, 31, 35, 38,
+40–43, Titel vor § 44,
+§§ 44–51, 54, 56, 58,
+60–64, 66, 67, 69, 70,
+72–75, 77, 78, 80, 84, 85,
+89, 91, 98, 115, 122, 136,
+143, 149, 157, 158, 165,
+Titel vor § 169, §§ 169–174,
+177, Titel vor § 178, §§ 178,
+180–182, 184, 188, 191,
+192, 193–196, 198, 198a,
+206, 207, 210, 212, 213
+Titel nach § 33, §§ 33a,
+eingefügt
+33b, Titel vor § 34, § 192a
+§§ 4, 13, 43, 77, 136, 137, geändert
+149, 157, 158, 193, 196,
+206, 207
+§§ 210, 213
+geändert
+
+6.
+7.
+8.
+9.
+
+1
+
+eingefügt
+geändert
+aufgehoben
+geändert
