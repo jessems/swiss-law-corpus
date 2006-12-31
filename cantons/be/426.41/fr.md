@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.41"
 title: "Gesetz über die Denkmalpflege"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/117179/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117187/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21329"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur la protection du patrimoine (LPat)
 Le Grand Conseil du canton de Berne,
-en application de l'article 32 de la Constitution cantonale [RSB 101.1] ,
+en application de l'article 32 de la Constitution cantonale [RSB 101.1],
 sur proposition du Conseil-exécutif,
 arrête:
 I. Dispositions générales
@@ -24,9 +24,9 @@ But et champ d'application
 1 La présente loi réglemente le recensement, la conservation et la protection du patrimoine mobilier et
 
 immobilier dans le canton de Berne.
-2 La législation sur les constructions s'applique au patrimoine immobilier, dans la mesure où la présente loi
+2 La législation sur les constructions s'applique au patrimoine immobilier, dans la mesure où la présente
 
-ne contient pas de dispositions particulières.
+loi ne contient pas de dispositions particulières.
 3 Les prescriptions relatives aux archives des services cantonaux et des communes s'appliquent au
 
 patrimoine mobilier y figurant, dans la mesure où la présente loi ne contient pas de dispositions
@@ -82,18 +82,18 @@ cantonal compétent.
 Art. 7
 Recensement et examen
 1 Les propriétaires d'un objet doivent permettre aux autorités de le recenser et de l'examiner.
-2 Si ces travaux provoquent un dommage, les propriétaires doivent être indemnisés s'il s'agit de personnes
+2 Si ces travaux provoquent un dommage, les propriétaires doivent être indemnisés s'il s'agit de
 
-privées.
+personnes privées.
 Art. 8
 Protection contre les dégâts et la destruction
-1 Les services spécialisés du canton et les communes peuvent prendre des mesures de protection comme
+1 Les services spécialisés du canton et les communes peuvent prendre des mesures de protection
 
-l'étayage ou l'installation de toitures de protection ou de garde-fous, lorsqu'un bien du patrimoine risque
-d'être endommagé ou détruit et que ses propriétaires, malgré une sommation, ne prennent pas euxmêmes les mesures nécessaires pour le protéger.
-2 La collectivité qui prend les mesures de protection en supporte les coûts pour autant qu'il ne s'agisse pas
+comme l'étayage ou l'installation de toitures de protection ou de garde-fous, lorsqu'un bien du patrimoine
+risque d'être endommagé ou détruit et que ses propriétaires, malgré une sommation, ne prennent pas euxmêmes les mesures nécessaires pour le protéger.
+2 La collectivité qui prend les mesures de protection en supporte les coûts pour autant qu'il ne s'agisse
 
-de mesures incombant aux propriétaires en vertu des prescriptions de la police des constructions ou
+pas de mesures incombant aux propriétaires en vertu des prescriptions de la police des constructions ou
 d'autres prescriptions.
 Art. 9
 Recherche et publication
@@ -144,10 +144,12 @@ protection prévues par la législation sur les constructions.
 3 Le classement vise
 
 a
-b
 
 à assurer la sauvegarde à long terme du patrimoine immobilier qui fait partie de l'héritage culturel
 du pays, du canton ou des communes en le maintenant le plus intact possible et
+
+b
+
 à garantir l'affectation à l'usage prévu des aides financières accordées par les pouvoirs publics
 pour la conservation du patrimoine.
 
@@ -169,11 +171,15 @@ décision.
 2 Le classement d'office suppose
 
 a
-b
-c
 
 que le bien figure dans un inventaire (art. 10);
+
+b
+
 que l'intérêt public à sa conservation intacte prévaut sur des intérêts privés divergents et
+
+c
+
 qu'il n'est pas possible de parvenir à un accord avec les propriétaires.
 
 3 Dans des cas exceptionnels, le Conseil-exécutif peut décider de classer un bien du patrimoine alors que
@@ -190,6 +196,7 @@ Art. 16
 1 Les classements donnent droit à une indemnisation du ou de la propriétaire par le canton s'ils sont
 
 assimilables, dans leurs effets, à une expropriation.
+
 2 La prescription est définie dans la législation sur les constructions. Au surplus, les dispositions de la loi
 
 sur l'expropriation sont applicables.
@@ -213,7 +220,7 @@ Art. 18
 Mention au registre foncier
 1 Les mesures de protection arrêtées par convention ou par décision entrée en force constituent des
 
-restrictions de droit public à la propriété foncière au sens de l'article 702 du Code civil suisse [RS 210] .
+restrictions de droit public à la propriété foncière au sens de l'article 702 du Code civil suisse [RS 210].
 2 Elles obligent le ou la propriétaire et sont mentionnées au registre foncier sur réquisition du service
 
 compétent.
@@ -273,9 +280,9 @@ publiques financent, selon leurs possibilités, entre 10 et 50 pour cent de ces 
 propriétaires du terrain concerné et qu'ils soient à l'origine de l'étude. Le Conseil-exécutif fixe les détails.
 Art. 25
 Travaux archéologiques
-1 Les travaux archéologiques ne peuvent être entrepris que par le service cantonal spécialisé, ou avec son
+1 Les travaux archéologiques ne peuvent être entrepris que par le service cantonal spécialisé, ou avec
 
-autorisation et sous sa surveillance.
+son autorisation et sous sa surveillance.
 2 L'utilisation de moyens techniques pour fouiller le sol afin d'y découvrir des objets archéologiques est
 
 soumise à l'autorisation du service cantonal spécialisé.
@@ -292,9 +299,9 @@ chargé de leur entretien, si rien d'autre n'a été convenu avec le service cha
 3 Les auteurs de la découverte ont droit à une indemnisation équitable pour autant qu'ils aient agi
 
 légalement.
-4 Au surplus, l'article 6 et les dispositions de la législation sur les constructions concernant les découvertes
+4 Au surplus, l'article 6 et les dispositions de la législation sur les constructions concernant les
 
-sont applicables.
+découvertes sont applicables.
 V. Subventions cantonales
 Art. 27
 Principes
@@ -314,14 +321,20 @@ Aides financières
 1 Des aides financières peuvent notamment être allouées pour atteindre les objectifs suivants:
 
 a
-b
-c
-d
 
 conservation et restauration du patrimoine,
+
+b
+
 recensement et examen scientifique du patrimoine et publication des résultats par des tiers,
+
+c
+
 recherche ainsi que perfectionnement et formation continue dans le domaine de la protection du
 patrimoine,
+
+d
+
 aide aux organisations privées dont les activités contribuent à réaliser les objectifs de la présente
 loi.
 
@@ -330,13 +343,13 @@ loi.
 rapport aux collectivités et établissements de droit public.
 Art. 30
 Calcul des aides financières
-1 Les aides financières sont fonction de l'importance de l'objet, de son état, de son utilité et de l'importance
+1 Les aides financières sont fonction de l'importance de l'objet, de son état, de son utilité et de
 
-de la mesure à prendre. En règle générale, l'octroi d'aides financières sera lié à l'obligation de fournir une
-prestation personnelle supportable.
-2 Les subventions accordées par des tiers, notamment par la Confédération et les communes, doivent être
+l'importance de la mesure à prendre. En règle générale, l'octroi d'aides financières sera lié à l'obligation de
+fournir une prestation personnelle supportable.
+2 Les subventions accordées par des tiers, notamment par la Confédération et les communes, doivent
 
-prises en considération.
+être prises en considération.
 Art. 31
 Charges et conditions pour l'octroi d'une aide financière
 1 L'octroi d'une aide financière pour la conservation et la restauration d'un bien du patrimoine est
@@ -355,9 +368,9 @@ depuis la date du versement lorsque les conditions et les charges auxquelles ell
 pas remplies ou que l'étendue de la protection qui a été convenue ou décidée lors du classement n'est pas
 respectée.
 2 La demande de remboursement est adressée au ou à la propriétaire actuelle du bien.
-3 Le droit au remboursement se prescrit par un an à compter du jour où le service cantonal spécialisé a eu
+3 Le droit au remboursement se prescrit par un an à compter du jour où le service cantonal spécialisé a
 
-connaissance de l'existence de ce droit, mais dans tous les cas par 30 ans à compter de sa naissance.
+eu connaissance de l'existence de ce droit, mais dans tous les cas par 30 ans à compter de sa naissance.
 4 Les dispositions pénales et les dispositions de la loi sur les subventions cantonales relatives au
 
 remboursement en cas de désaffectation et à la révocation d'une décision octroyant une subvention sont
@@ -368,22 +381,28 @@ Infractions
 1 Sera puni d'une amende de 1000 à 40 000 francs quiconque, intentionnellement,
 
 a
-b
-c
-d
-e
 
 détruit, endommage ou transforme indûment un bien du patrimoine;
+
+b
+
 entreprend sans y être autorisé une action qui, selon la présente loi, requiert une autorisation;
+
+c
+
 dépasse le cadre d'une autorisation;
+
+d
+
 néglige de signaler un fait alors que la présente loi l'y oblige;
+
+e
+
 refuse d'obtempérer aux ordres exécutoires qu'il a reçus.
 
-2 Dans les cas graves, en particulier si l'auteur a agi par cupidité, ou en cas de récidive, le maximum de
+2 Dans les cas graves, en particulier si l’auteur a agi par cupidité, ou en cas de récidive, le maximum de
 
-l'amende est de 100 000 francs et une peine d'arrêts peut être prononcée. Les deux peines peuvent être
-cumulées.
-
+l’amende est de 100 000 francs. [Teneur du 14. 12. 2004]
 3 Dans les cas de peu de gravité, l'amende est de 50 à 1000 francs.
 4 La condamnation à une peine ne dispense pas de l'obligation de rétablir l'état conforme au droit ni de
 
@@ -426,14 +445,17 @@ Voies de droit
 1 Sont habilitées à former un recours contre les décisions découlant de la présente loi
 
 a
-b
-
-c
 
 les personnes touchées dans leurs intérêts dignes de protection;
+
+b
+
 les organisations privées, constituées en personnes morales, si elles ont au moins cinq ans
 d'existence et si, en vertu de leurs statuts, la poursuite des objectifs fixés dans la présente loi est
 une de leurs tâches principales durables;
+
+c
+
 les autorités des communes et des groupements de communes, du canton et de la
 Confédération, dans la mesure où des intérêts publics de leur compétence sont touchés.
 
@@ -443,17 +465,16 @@ Confédération, dans la mesure où des intérêts publics de leur compétence s
 VIII. Dispositions transitoires et finales
 Art. 39
 Inventaire des antiquités
-1 Tous les objets qui, en vertu de la loi du 16 mars 1902 sur la conservation des objets d'art et monuments
+1 Tous les objets qui, en vertu de la loi du 16 mars 1902 sur la conservation des objets d'art et
 
-historiques, figurent dans l'inventaire des antiquités ont valeur de biens classés selon les dispositions de la
-présente loi.
-
+monuments historiques, figurent dans l'inventaire des antiquités ont valeur de biens classés selon les
+dispositions de la présente loi.
 2 La loi de coordination n'est pas applicable dans la procédure d'autorisation en vue de transformer un
 
-objet défini au 1 er alinéa.
+objet défini au 1er alinéa.
 Art. 40
 Conditions du classement d'office
-Jusqu'au 31 décembre 2004, la condition prévue à l'article 15, 2 e alinéa, lettre a pour le classement
+Jusqu'au 31 décembre 2004, la condition prévue à l'article 15, 2e alinéa, lettre a pour le classement
 d'office ne s'applique qu'aux biens du patrimoine immobilier situés dans des communes ou des zones à
 bâtir pour lesquelles des recensements architecturaux au sens de l'article 10 ont déjà été dressés.
 Art. 41
@@ -473,8 +494,12 @@ Berne, 8 septembre 1999
 Au nom du Grand Conseil,
 le président: Neuenschwander
 le vice-chancelier: Krähenbühl
-L'article 18, 2 e alinéa a été approuvé par le Département fédéral de justice et police le 11 décembre 2000.
-ACE n o 3613 du 15 novembre 2000:
-entrée en vigueur le 1 er janvier 2001
+L'article 18, 2e alinéa a été approuvé par le Département fédéral de justice et police le 11 décembre 2000.
+ACE no 3613 du 15 novembre 2000:
+entrée en vigueur le 1er janvier 2001
 Appendice
-8. 9. 1999 L ROB 00–123; en vigueur dès le 1. 1. 2001
+8.9.1999 L
+ROB 00–123; en vigueur dès le 1. 1. 2001
+Modification
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
