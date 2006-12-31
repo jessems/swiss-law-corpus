@@ -4,213 +4,119 @@ sr: "747.201.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/191_191_191"
 title: "Verordnung vom 23. Januar 1985 über die Typenprüfung von Schiffen"
 lang: "de"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/191_191_191/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-191_191_191-20010501-de-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/191_191_191/20070101/de/xml/fedlex-data-admin-ch-eli-cc-1985-191_191_191-20070101-de-xml-8.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Typenprüfung von Schiffen
-
 747.201.5
 
-vom 23. Januar 1985 (Stand am 1. Mai 2001)
+Verordnung<br>über die Typenprüfung von Schiffen
+
+vom 23. Januar 1985 (Stand am 1. Januar 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 12 und 56 Absatz 1 des Bundesgesetzes
-vom 3. Oktober 19751 über die Binnenschiffahrt,
+
+gestützt auf die Artikel 12 und 56 Absatz 1 des Bundesgesetzes vom 3. Oktober 1975[^1] über die Binnenschifffahrt,
+
 verordnet:
 
-Art. 1
+###### Art. 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> An zulassungspflichtigen Schiffen, die der Aufsicht der Kantone unterstellt sind und serienmässig hergestellt werden, wird auf Antrag eine Typenprüfung durchgeführt.
 
-1 An zulassungspflichtigen Schiffen, die der Aufsicht der Kantone unterstellt sind
+<sup>2</sup> Durch die Typenprüfung wird an einem Schiff festgestellt, ob es sich für den vorgesehenen Gebrauch eignet und den Vorschriften über die Schifffahrt auf schweizerischen Gewässern und über die Schifffahrt auf Grenzgewässern entspricht.
 
-und serienmässig hergestellt werden, wird auf Antrag eine Typenprüfung durchgeführt.
-2 Durch die Typenprüfung wird an einem Schiff festgestellt, ob es sich für den vor-
+<sup>3</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann für einzelne Bestandteile und Ausrüstungsgegenstände die Typenprüfung obligatorisch erklären.[^2]
 
-gesehenen Gebrauch eignet und den Vorschriften über die Schiffahrt auf schweizerischen Gewässern und über die Schiffahrt auf Grenzgewässern entspricht.
-3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+###### Art. 2[^3] Nichtbestehen der Typenprüfung
 
-tion (UVEK) kann für einzelne Bestandteile und Ausrüstungsgegenstände die Typenprüfung obligatorisch erklären.2
-Art. 23
+Schiffe, welche die Typenprüfung nicht bestehen, dürfen innerhalb der Schweiz nicht immatrikuliert werden, solange die beanstandeten Teile oder Eigenschaften nicht korrigiert worden sind. Das Resultat der Prüfung und die Begründung werden dem Antragsteller (Art. 4) schriftlich mitgeteilt.
 
-Nichtbestehen der Typenprüfung
+###### Art. 3 Zuständigkeit
 
-Schiffe, welche die Typenprüfung nicht bestehen, dürfen innerhalb der Schweiz
-nicht immatrikuliert werden, solange die beanstandeten Teile oder Eigenschaften
-nicht korrigiert worden sind. Das Resultat der Prüfung und die Begründung werden
-dem Antragsteller (Art. 4) schriftlich mitgeteilt.
-Art. 3
+<sup>1</sup> Die Typenprüfung wird der Vereinigung kantonaler Schifffahrtsämter (Vereinigung) übertragen.
 
-Zuständigkeit
+<sup>2</sup> Das mit der Typenprüfung beauftragte Organ der Vereinigung führt den Namen «Typenprüfstelle».[^4]
 
-1 Die Typenprüfung wird der Vereinigung kantonaler Schiffahrtsämter (Vereinigung)
+<sup>3</sup> Die Vereinigung legt die Organisation der Typenprüfstelle und das Verfahren in einem Reglement fest. Dieses ist vom Bundesamt für Verkehr zu genehmigen.[^5]
 
-übertragen.
-2 Das mit der Typenprüfung beauftragte Organ der Vereinigung führt den Namen
+<sup>4</sup> Die Typenprüfstelle trifft alle Entscheide betreffend Bau und Ausrüstung; insbesondere legt sie die Auflagen fest. Die Entscheide sind für die kantonalen Zulassungsbehörden verbindlich.[^6]
 
-„Typenprüfstelle“.4
+###### Art. 4[^7] Antrag
 
-AS 1985 191
-1
-SR 747.201
-2
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1128)
-3
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1128)
-4
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1128)
+Der Antrag auf Typenprüfung kann vom Hersteller, Vertreter oder Importeur gestellt werden. Der Antragsteller hat dafür das vorgeschriebene Formular zu benützen und alle von der Typenprüfstelle verlangten Unterlagen beizulegen. Auf Ersuchen der Typenprüfstelle muss er zusätzliche Auskünfte erteilen.
 
-1
+###### Art. 5 Durchführung
 
-747.201.5
+<sup>1</sup> Die Typenprüfstelle bezeichnet den Ort der Prüfung. Die Prüfung kann beim Antragsteller durchgeführt werden, wenn geeignete Einrichtungen für eine einwandfreie Prüfung vorhanden sind.[^8]
 
-Binnenschiffahrt
+<sup>2</sup> Für die Typenprüfung ist das Schiff in der Regel in unbeladenem Zustand vorzuführen. Es muss sauber und in allen Teilen zugänglich sein.
 
-3 Die Vereinigung legt die Organisation der Typenprüfstelle und das Verfahren in
-
-einem Reglement fest. Dieses ist vom Bundesamt für Verkehr zu genehmigen.5
-4 Die Typenprüfstelle trifft alle Entscheide betreffend Bau und Ausrüstung; insbe-
-
-sondere legt sie die Auflagen fest. Die Entscheide sind für die kantonalen Zulassungsbehörden verbindlich.6
-Art. 47
-
-Antrag
-
-Der Antrag auf Typenprüfung kann vom Hersteller, Vertreter oder Importeur gestellt
-werden. Der Antragsteller hat dafür das vorgeschriebene Formular zu benützen und
-alle von der Typenprüfstelle verlangten Unterlagen beizulegen. Auf Ersuchen der
-Typenprüfstelle muss er zusätzliche Auskünfte erteilen.
-Art. 5
-
-Durchführung
-
-1 Die Typenprüfstelle bezeichnet den Ort der Prüfung. Die Prüfung kann beim An-
-
-tragsteller durchgeführt werden, wenn geeignete Einrichtungen für eine einwandfreie
-Prüfung vorhanden sind.8
-2 Für die Typenprüfung ist das Schiff in der Regel in unbeladenem Zustand vorzu-
-
-führen. Es muss sauber und in allen Teilen zugänglich sein.
-Art. 6
-
-Protokoll
+###### Art. 6 Protokoll
 
 Über jede Typenprüfung wird ein Protokoll erstellt.
-Art. 7
 
-Typenschein
+###### Art. 7 Typenschein
 
-1 Für jedes geprüfte Schiff wird ein Typenschein ausgestellt. Dieser enthält die für
+<sup>1</sup> Für jedes geprüfte Schiff wird ein Typenschein ausgestellt. Dieser enthält die für die Zulassung notwendigen Angaben oder, wenn das Schiff die Prüfung nicht bestanden hat, die Gründe für das Nichtbestehen.
 
-die Zulassung notwendigen Angaben oder, wenn das Schiff die Prüfung nicht bestanden hat, die Gründe für das Nichtbestehen.
-2 Der Typenschein wird dem Anmelder und mit dessen Zustimmung den übrigen be-
+<sup>2</sup> Der Typenschein wird dem Anmelder und mit dessen Zustimmung den übrigen betroffenen Personen nach Artikel 4 zugestellt.
 
-troffenen Personen nach Artikel 4 zugestellt.
-3 Die kantonalen Zulassungsbehörden und die Anmelder können Kopien beziehen.
+<sup>3</sup> Die kantonalen Zulassungsbehörden und die Anmelder können Kopien beziehen.
 
-Art. 8
+###### Art. 8 Gültigkeit
 
-Gültigkeit
+Der Typenschein für ein Schiff, das die Prüfung bestanden hat, gilt so lange, als keine Änderungen vorgenommen werden, welche Hauptabmessungen, Gewicht, Schiffsform, Einteilung, Manövriereigenschaften sowie Seetüchtigkeit, insbesondere die Stabilität oder Schwimmfähigkeit, beeinflussen.
 
-Der Typenschein für ein Schiff, das die Prüfung bestanden hat, gilt so lange, als keine Änderungen vorgenommen werden, welche Hauptabmessungen, Gewicht,
+###### Art. 9[^9]
 
-5
-6
-7
-8
+###### Art. 10[^10]
 
-2
+###### Art. 11 Gebühren
 
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1128)
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1128)
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1128)
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1128)
+<sup>1</sup> Für die Typenprüfung und weitere Amtshandlungen erhebt die Typenprüfstelle Gebühren. Das UVEK legt die Gebührenordnung fest.[^11]
 
-Typenprüfung von Schiffen
+<sup>2</sup> Die Gebühr für die Typenprüfung kann im voraus verlangt werden. Die Abgabe des Typenscheines kann verweigert werden, bis die Gebühr bezahlt ist.
 
-747.201.5
+<sup>3</sup> Wird die Anmeldung innert zehn Tagen vor der Typenprüfung zurückgezogen oder wird das angemeldete Schiff nicht vorgeführt, so werden die für die Vorbereitung der Typenprüfung entstandenen Kosten in Rechnung gestellt.
 
-Schiffsform, Einteilung, Manövriereigenschaften sowie Seetüchtigkeit, insbesondere
-die Stabilität oder Schwimmfähigkeit, beeinflussen.
-Art. 9
-
-Beschwerde
-
-Hat ein Schiff die Typenprüfung nicht bestanden, so kann der Anmelder gegen diesen Entscheid innert 30 Tagen seit Eröffnung beim UVEK9 Beschwerde erheben.
-Art. 1010
-Art. 11
-
-Gebühren
-
-1 Für die Typenprüfung und weitere Amtshandlungen erhebt die Typenprüfstelle Ge-
-
-bühren. Das UVEK legt die Gebührenordnung fest.11
-2 Die Gebühr für die Typenprüfung kann im voraus verlangt werden. Die Abgabe des
-
-Typenscheines kann verweigert werden, bis die Gebühr bezahlt ist.
-3 Wird die Anmeldung innert zehn Tagen vor der Typenprüfung zurückgezogen oder
-
-wird das angemeldete Schiff nicht vorgeführt, so werden die für die Vorbereitung
-der Typenprüfung entstandenen Kosten in Rechnung gestellt.
-Art. 1212
-
-Überprüfung
+###### Art. 12[^12] Überprüfung
 
 Die Typenprüfstelle kann von sich aus oder auf Antrag einer kantonalen Zulassungsbehörde Schiffe auf Übereinstimmung mit dem Typenschein kontrollieren.
-Art. 13
 
-Übergangsbestimmungen
+###### Art. 13 Übergangsbestimmungen
 
 Typenscheine, die vor dem 1. April 1985 ausgestellt wurden, bleiben gültig, wenn:
-a.
 
-die Vorschriften über die Schiffahrt auf schweizerischen Gewässern und auf
-den Grenzgewässern erfüllt sind, und
+- a. die Vorschriften über die Schifffahrt auf schweizerischen Gewässern und auf den Grenzgewässern erfüllt sind, und
+- b. keine Änderungen nach Artikel 8 vorgenommen wurden.
 
-b.
-
-keine Änderungen nach Artikel 8 vorgenommen wurden.
-
-Art. 14
-
-Inkrafttreten
+###### Art. 14 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1985 in Kraft.
 
-9
-10
-11
-12
-
-Bezeichnung gemäss nicht veröffentlichtem BB vom 19. Dez. 1977.
-Aufgehoben durch Ziff. I der V vom 9. März 2001 (AS 2001 1128)
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1128)
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1128)
-
-3
-
-747.201.5
-
-Binnenschiffahrt
-
 Anhang
+
 (Art. 10)
 
-Typenschild
+# Typenschild
+
 Durchmesser des Schildes: 6 cm
+
+[Bild]
 
 Die Nummer des Typenscheines wird im Schweizerkreuz unaustilgbar angebracht.
 
-4
+[^1]: SR 747.201
+[^2]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1128).
+[^3]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1128).
+[^4]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1128).
+[^5]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1128).
+[^6]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1128).
+[^7]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1128).
+[^8]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1128).
+[^9]: Aufgehoben durch Ziff. II 72 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^10]: Aufgehoben durch Ziff. I der V vom 9. März 2001 (AS 2001 1128)
+[^11]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1128)
+[^12]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1128)
