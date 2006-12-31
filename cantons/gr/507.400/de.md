@@ -3,14 +3,15 @@ jurisdiction: "GR"
 number: "507.400"
 title: "Kantonale Fleischhygieneverordnung"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/45207/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8426"
 format: "pdf"
 ---
 
 507.400 Kantonale Fleischhygieneverordnung
-Gestützt auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 19922
+Gestützt auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 1 und
+auf die Eidgenössische Fleischhygieneverordnung vom 1. März 1995 2
 Vom Grossen Rat erlassen am 5. Oktober 1999 3
 I.
 Art.
@@ -38,15 +39,15 @@ Organisation und Zuständigkeit
 
 Aufsicht
 
-Dem Departement des Innern und der Volkswirtschaft obliegt die Aufsicht über den Vollzug dieser Verordnung.
+Dem Departement des Innern und der Volkswirtschaft 4 obliegt die Aufsicht über den Vollzug dieser Verordnung.
 Art.
 
 4
 
 Vollzug, Laboratorium
 
-1 Das Veterinäramt vollzieht die Vorschriften über die Fleischhygiene unter der Leitung des Kantonstierarztes durch den
-Fleischinspektor und die Fleischkontrolleure.
+1 Das Veterinäramt 5 vollzieht die Vorschriften über die Fleischhygiene unter der Leitung des Kantonstierarztes durch
+den Fleischinspektor und die Fleischkontrolleure.
 2 Es betreibt ein Laboratorium für Laboruntersuchungen. Es kann weitere Laboratorien mit Untersuchungen
 
 beauftragen.
@@ -59,14 +60,14 @@ Fleischinspektor
 1 Der Fleischinspektor wird von der Regierung gewählt und ist dem Kantonstierarzt unterstellt.
 2 Er organisiert und überwacht die Schlachttier- und Fleischuntersuchung sowie in Absprache mit dem kantonalen
 
-Laboratorium die Kontrolle von Fleischzerlegungs- und Fleischverarbeitungsbetrieben.
+Laboratorium 6 die Kontrolle von Fleischzerlegungs- und Fleischverarbeitungsbetrieben.
 Art.
 
 6
 
 Fleischkontrolleure
 
-Das Veterinäramt wählt für die Dauer von vier Jahren für die bewilligten Schlachtanlagen die erforderliche Anzahl von
+Das Veterinäramt 7 wählt für die Dauer von vier Jahren für die bewilligten Schlachtanlagen die erforderliche Anzahl von
 Fleischkontrolleuren sowie deren Stellvertreter. Sie sind dem Fleischinspektor unterstellt.
 Art.
 
@@ -109,35 +110,21 @@ Art.
 
 Entschädigung der Fleischkontrolleure
 
-Die Regierung regelt die Entschädigung der Fleischkontrolleure. 4
+Die Regierung regelt die Entschädigung der Fleischkontrolleure. 8
+IV 9 .
+Art.
 
-IV.
-
-Rechtsschutz
+12 10
 
 Art.
 
-12
+13 11
 
-Einsprache
-
-Gegen Entscheide der Fleischkontrolleure kann innert fünf Tagen bei diesen schriftlich und begründet Einsprache
-erhoben werden.
 Art.
 
-13
+14 12
 
-Beschwerde
-
-Gegen den Einspracheentscheid kann innert fünf Tagen beim Departement Beschwerde erhoben werden.
-Art.
-
-14
-
-Rekurs
-
-Gegen Entscheide des Departementes kann innert zwanzig Tagen beim Verwaltungsgericht Rekurs erhoben werden.
-V.
+IV. 13
 
 Strafverfahren
 
@@ -158,7 +145,7 @@ Zuständigkeit bei Bussen
 1 Bussen werden vom Departement ausgesprochen.
 2 Für das Verfahren gelten die Bestimmungen der Strafprozessordnung über das Strafverfahren vor
 
-Verwaltungsbehörden 5 .
+Verwaltungsbehörden 14 .
 Art.
 
 17
@@ -166,8 +153,8 @@ Art.
 Strafurteile
 
 Die Gerichte haben Urteile über Widerhandlungen gegen die Lebensmittelgesetzgebung im Bereich der Fleischhygiene
-dem kantonalen Veterinäramt zuzustellen.
-VI.
+dem kantonalen Veterinäramt 15 zuzustellen.
+V 16 .
 
 Schlussbestimmungen
 
@@ -177,31 +164,91 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Die kantonale Fleischschauverordnung vom 23. Mai 1958 6 wird aufgehoben.
+Die kantonale Fleischschauverordnung vom 23. Mai 1958 17 wird aufgehoben.
 Art.
 
 19
 
 Inkrafttreten
 
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 7 dieser Verordnung.
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 18 dieser Verordnung.
 Endnoten
+1
+
+SR 817.0
+
+2
+
+SR 817.190
+
 3
 
 B vom 16. Februar 1999, 1; GRP 1999/2000, 458
 
 4
 
-BR 507.410
+Nunmehr Departement für Volkswirtschaft und Soziales
 
 5
 
-BR 350.000, Art. 177 ff.
+Nunmehr Amt für Lebensmittelsicherheit und Tiergesundheit
 
 6
 
-AGS 1958, 200, AGS 1969, 144, AGS 1976, 70, AGS 1982, 1175, AGS 1991, 2433, AGS 1995, 3419
+Nunmehr Amt für Lebensmittelsicherheit und Tiergesundheit
 
 7
+
+Nunmehr Amt für Lebensmittelsicherheit und Tiergesundheit
+
+8
+
+BR 507.410
+
+9
+
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5018; am 1. Januar 2007 in Kraft getreten.
+
+10
+
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5018; am 1. Januar 2007 in Kraft getreten.
+
+11
+
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5018; am 1. Januar 2007 in Kraft getreten.
+
+12
+
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5018; am 1. Januar 2007 in Kraft getreten.
+
+13
+
+Nummerierung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im
+Zusammenhang mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5019; am 1. Januar 2007 in
+Kraft getreten.
+
+14
+
+BR 350.000, Art. 177 ff.
+
+15
+
+Nunmehr Amt für Lebensmittelsicherheit und Tiergesundheit
+
+16
+
+Nummerierung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im
+Zusammenhang mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5019; am 1. Januar 2007 in
+Kraft getreten.
+
+17
+
+AGS 1958, 200, AGS 1969, 144, AGS 1976, 70, AGS 1982, 1175, AGS 1991, 2433, AGS 1995, 3419
+
+18
 
 Mit RB vom 21. Dezember 1999 auf den 1. Januar 2000 in Kraft gesetzt
