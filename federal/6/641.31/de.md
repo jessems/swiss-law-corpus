@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Bundesgesetz vom 21. März 1969 über die Tabakbesteuerung (Tabaksteuergesetz, TStG)"
 short: "TStG"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20061001-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -869,47 +869,7 @@ Verfügungen der Zollämter sowie Verfügungen und Entscheide der
 Zollkreisdirektionen können durch Beschwerde gemäss den Artikeln
 109 ff. des Bundesgesetzes vom 1. Oktober 192535 über das Zollwesen
 angefochten werden.
-Art. 33
-
-III. Verwaltungs- 1 Die Einsprache- und Beschwerdeentscheide der Oberzolldirektion
-gerichtliche
-können innert 30 Tagen nach der Eröffnung angefochten werden, und
-Beschwerde
-
-zwar, wenn es sich um die Festsetzung eines Steuerbetrages handelt,
-durch Beschwerde bei der Eidgenössischen Zollrekurskommission und
-in allen anderen Fällen durch Verwaltungsgerichtsbeschwerde beim
-Bundesgericht.
-
-2 Für das Verfahren vor der Eidgenössischen Zollrekurskommission
-
-finden die in Bezug auf die Festsetzung eines Zollbetrages geltenden
-Bestimmungen, für jenes vor dem Bundesgericht die Vorschriften des
-Bundesrechtspflegegesetzes vom 16. Dezember 194336 Anwendung.37
-Richtet sich die Beschwerde an die Zollrekurskommission auch gegen
-eine gleichzeitig mit der Steuerverwaltung erfolgte Zollfestsetzung, so
-beträgt die Frist für deren Anfechtung ebenfalls 30 Tage.38
-
-35
-36
-37
-
-38
-
-14
-
-SR 631.0. Heute: gemäss Art. 109 des Zollgesetzes, in den Fassungen vom 6. Okt. 1972
-und 22. März 1974.
-SR 173.110
-Für dieses Verfahren finden heute das VwVG (SR 172.021) und die Art. 19–28 der
-V vom 3. Febr. 1993 über Organisation und Verfahren eidgenössischer Rekurs- und
-Schiedskommissionen (SR 173.31) Anwendung.
-Mit dem Inkrafttreten des VwVG, das diese Beschwerdefristen im Zollverwaltungsverfahren einheitlich auf 30 Tage festsetzt, ist dieser letzte Satz hinfällig geworden
-(SR 172.021 Art. 50).
-
-641.31
-
-Tabaksteuer – BG
+Art. 3336
 
 Siebenter Abschnitt: Strafbestimmungen
 Art. 34
@@ -919,8 +879,8 @@ amtlicher
 Banderolen
 
 Die für die Entrichtung der Steuer auf Zigarettenpapier zu verwendenden amtlichen Banderolen (Art. 20) sind amtliche Wertzeichen im
-Sinne der Artikel 245, 247, 249 und 340 des Strafgesetzbuches39. Fälschungsdelikte werden nach diesen Bestimmungen verfolgt und beurteilt.
-Art. 3540
+Sinne der Artikel 245, 247, 249 und 340 des Strafgesetzbuches37. Fälschungsdelikte werden nach diesen Bestimmungen verfolgt und beurteilt.
+Art. 3538
 
 2. Hinterziehung
 
@@ -928,7 +888,25 @@ Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines
 andern,
 a.
 
+35
+36
+37
+38
+
+14
+
 dem Bunde Steuern auf Tabakfabrikaten oder auf Zigarettenpapier vorenthält,
+
+SR 631.0. Heute: gemäss Art. 109 des Zollgesetzes, in den Fassungen vom 6. Okt. 1972
+und 22. März 1974.
+Aufgehoben durch Anhang Ziff. 53 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+SR 311.0. Dem Art. 340 entspricht heute Art. 336.
+Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+
+641.31
+
+Tabaksteuer – BG
 
 b.
 
@@ -947,15 +925,11 @@ eine ungerechtfertigte Rückerstattung oder Ermässigung von
 Steuern oder einen andern unrechtmässigen Steuervorteil
 erwirkt,
 
-wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 197441 zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen
+wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 197439 zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen
 höheren Betrag ergibt, bis zum Fünffachen der hinterzogenen Steuer
 oder des unrechtmässigen Vorteils bestraft.
 Art. 36
 3. Steuergefährdung
-
-39
-40
-41
 
 1 Wer die gesetzmässige Durchführung der Steuern auf Tabakfabrika-
 
@@ -972,21 +946,14 @@ b.
 
 in einer Anmeldung, Deklaration oder Meldung oder in einem
 Antrag auf Ermässigung oder Rückerstattung von Steuern
-unwahre Angaben macht oder erhebliche Tatsachen ver-
+unwahre Angaben macht oder erhebliche Tatsachen verschweigt oder dabei unwahre Belege über erhebliche Tatsachen vorlegt,
 
-SR 311.0
-Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-SR 313.0
-
-15
-
-641.31
-
-Steuern
-
-schweigt oder dabei unwahre Belege über erhebliche Tatsachen vorlegt,
-c.42 als Steuerpflichtiger oder als auskunftspflichtiger Dritter
+c.40 als Steuerpflichtiger oder als auskunftspflichtiger Dritter
 unrichtige Auskünfte erteilt,
+
+39
+40
+
 d.
 
 der Pflicht zur ordnungsgemässen Führung und Aufbewahrung
@@ -1003,30 +970,30 @@ f.
 Rohmaterial zur gewerbsmässigen Herstellung von Tabakfabrikaten an nicht im Register eingetragene Personen oder
 Firmen abgibt,
 
+SR 313.0
+Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+
+15
+
+641.31
+
+Steuern
+
 g.
 
 Rohmaterial zu anderen Zwecken als zur Herstellung von
 Tabakfabrikaten ohne Bewilligung der Oberzolldirektion
 abgibt oder verwendet,
 
-h.43 Tabakfabrikate über dem auf der Kleinhandelspackung angegebenen Preis verkauft;
+h.41 Tabakfabrikate über dem auf der Kleinhandelspackung angegebenen Preis verkauft;
 wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des
-Verwaltungsstrafrechtsgesetzes vom 22. März 197444 zutrifft, mit
-Busse bis zu 20 000 Franken bestraft.45
+Verwaltungsstrafrechtsgesetzes vom 22. März 197442 zutrifft, mit
+Busse bis zu 20 000 Franken bestraft.43
 2 Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe e bleibt
 
-die Strafverfolgung nach Artikel 285 des Strafgesetzbuches46 vorbehalten.
-Art. 3747
+die Strafverfolgung nach Artikel 285 des Strafgesetzbuches44 vorbehalten.
+Art. 3745
 4. Steuerhehlerei
-
-42
-43
-44
-45
-46
-47
-
-16
 
 Wer Tabakfabrikate oder Zigarettenpapiere, von denen er weiss oder
 annehmen muss, dass die auf ihnen geschuldete Steuer hinterzogen
@@ -1034,21 +1001,8 @@ worden ist, erwirbt, sich schenken lässt, zu Pfand oder sonst wie in
 Gewahrsam nimmt, verheimlicht, absetzen hilft oder in Verkehr
 bringt, wird nach der Strafandrohung, die auf den Täter Anwendung
 findet, bestraft.
-
-Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-Eingefügt durch Ziff. I der V vom 24. März 1995, in Kraft seit 1. März 1996
-(AS 1996 585 588; BBl 1995 I 89).
-SR 313.0
-Fassung des letzten Satzes gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit
-1. Jan. 1975 (SR 313.0).
-SR 311.0
-Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-
-Tabaksteuer – BG
-
-641.31
-
 Art. 38
+
 5. Unrechtmässige
 Erlangung von
 Beiträgen
@@ -1058,13 +1012,38 @@ Beiträgen
 gütung auf Grund der Tabaksteuergesetzgebung verschafft oder zu
 verschaffen sucht,
 wer den an einen Beitrag oder eine Vergütung geknüpften Bedingungen oder Auflagen zuwiderhandelt,
-wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 197448 zutrifft, mit Busse bis
+wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 197446 zutrifft, mit Busse bis
 zu 20 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis
-zum Dreifachen des unrechtmässigen Vorteils bestraft.49
+zum Dreifachen des unrechtmässigen Vorteils bestraft.47
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 10 000
 
 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Zweifachen des unrechtmässigen Vorteils.
-3 ...50
+3 ...48
+41
+42
+43
+44
+45
+46
+47
+48
+
+16
+
+Eingefügt durch Ziff. I der V vom 24. März 1995, in Kraft seit 1. März 1996
+(AS 1996 585 588; BBl 1995 I 89).
+SR 313.0
+Fassung des letzten Satzes gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit
+1. Jan. 1975 (SR 313.0).
+SR 311.0
+Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+SR 313.0
+Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Aufgehoben durch Ziff. 9 des Anhangs zum VStrR (SR 313.0).
+
+Tabaksteuer – BG
+
+641.31
 
 Art. 39
 6. Ordnungswidrigkeiten
@@ -1080,40 +1059,21 @@ einer unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichteten Einz
 wird mit Busse bis zu 5000 Franken bestraft.
 2 Strafbar ist auch die fahrlässige Begehung.
 
-Art. 40–4151
+Art. 40–4149
 Art. 42
-7.52 Zusammentreffen mehrerer
+7.50 Zusammentreffen mehrerer
 strafbarer Handlungen
-
-48
-49
-50
-51
-52
 
 Erfüllt eine Handlung gleichzeitig den Tatbestand einer Hinterziehung
 oder Gefährdung der Steuer oder eines Steuerbetruges und eines Zollvergehens, so kommt die für die schwerere Widerhandlung verwirkte
 Strafe zur Anwendung. Das Zusammentreffen gilt als erschwerender
 Umstand.
+Art. 4351
 
-SR 313.0
-Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-Aufgehoben durch Ziff. 9 des Anhangs zum VStrR (SR 313.0).
-Aufgehoben durch Ziff. 9 des Anhangs zum VStrR (SR 313.0).
-Nummerierung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
-(SR 313.0)
-
-17
-
-641.31
-
-Steuern
-
-Art. 4353
 II. Anwendbares
 Recht
 
-1 Das Verwaltungsstrafrechtsgesetz vom 22. März 197454 findet
+1 Das Verwaltungsstrafrechtsgesetz vom 22. März 197452 findet
 Anwendung.
 2 Verfolgende
 
@@ -1130,6 +1090,23 @@ III. Massnahmen
 1 In schweren Fällen von Hinterziehung oder Gefährdung der Steuer
 
 oder eines Steuerbetruges kann die Oberzolldirektion den Geschäftsbetrieb, in dem die Widerhandlung begangen worden ist, bis zu fünf
+49
+50
+51
+52
+
+Aufgehoben durch Ziff. 9 des Anhangs zum VStrR (SR 313.0).
+Nummerierung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
+(SR 313.0)
+Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+SR 313.0
+
+17
+
+641.31
+
+Steuern
+
 Jahren im Register der Hersteller, Importeure oder Rohmaterialhändler
 streichen oder von der Aufnahme in dieses Register ausschliessen.
 2 In schweren Fällen der unrechtmässigen Erlangung eines Beitrages
@@ -1137,15 +1114,38 @@ streichen oder von der Aufnahme in dieses Register ausschliessen.
 oder einer Vereitelung der Rückforderung kann die Oberzolldirektion
 den Täter und den von ihm vertretenen Geschäftsbetrieb auf die Dauer
 von höchstens fünf Jahren vom Bezug von Beiträgen ausschliessen.
-Art. 44bis55
+Art. 44bis 53
 IV. Bussenertrag
 
 Der Bussenertrag fällt in die Bundeskasse.
 
 Achter Abschnitt: Schluss- und Übergangsbestimmungen
-Art. 4556
+Art. 4554
 I. Tarif der
 Tabakzölle
+
+Kapitel 24 des dem Zolltarifgesetz 9. Oktober 198655 beigefügten
+Zolltarifs erhält die im Anhang V zu diesem Gesetz enthaltene Fassung.
+Art. 46
+
+II. Aufhebung
+bisherigen
+Rechts
+
+Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
+a.
+
+der vierte Abschnitt des zweiten Teils und der Anhang «Tarif
+der Tabakzölle» des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 194656;
+
+b.
+
+Ziffer IV Buchstabe b des Bundesgesetzes vom 19. Dezember
+196357 betreffend Änderung des Bundesgesetzes über die
+Alters- und Hinterlassenenversicherung.
+
+Art. 47
+III. Übergangsrecht
 
 53
 54
@@ -1155,54 +1155,32 @@ Tabakzölle
 
 18
 
-Kapitel 24 des dem Zolltarifgesetz 9. Oktober 198657 beigefügten
-Zolltarifs erhält die im Anhang V zu diesem Gesetz enthaltene Fassung.
-
-Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-SR 313.0
-Eingefügt durch Ziff. I der V vom 24. März 1995, in Kraft seit 1. März 1996
-(AS 1996 585 588; BBl 1995 I 89).
-Fassung gemäss Ziff. I der V vom 30. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 2324).
-SR 632.10
-
-641.31
-
-Tabaksteuer – BG
-
-Art. 46
-II. Aufhebung
-bisherigen
-Rechts
-
-Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
-a.
-
-der vierte Abschnitt des zweiten Teils und der Anhang «Tarif
-der Tabakzölle» des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 194658;
-
-b.
-
-Ziffer IV Buchstabe b des Bundesgesetzes vom 19. Dezember
-196359 betreffend Änderung des Bundesgesetzes über die
-Alters- und Hinterlassenenversicherung.
-
-Art. 47
-III. Übergangsrecht
-
 1 Im Inland hergestellte Tabakfabrikate, die vom Tage des Inkrafttre-
 
 tens dieses Gesetzes an für die Abgabe an den Verbraucher fertig verpackt werden, unterliegen der Besteuerung gemäss diesem Gesetz. Sie
 sind von den noch vorhandenen, bereits versteuerten Waren getrennt
 zu lagern und in ein besonderes Konto der Fabrikationsbuchhaltung
 einzutragen.
-2 Am Tage des Inkrafttretens dieses Gesetzes bereits entrichtete
 
-Eingangszölle auf eingeführtem Rohmaterial der Zolltarif-Nr.60
-2401.1010/309061 und Fabrikationsabgaben werden an die Hersteller
+Eingefügt durch Ziff. I der V vom 24. März 1995, in Kraft seit 1. März 1996
+(AS 1996 585 588; BBl 1995 I 89).
+Fassung gemäss Ziff. I der V vom 30. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 2324).
+SR 632.10
+SR 831.10
+AS 1964 285
+
+641.31
+
+Tabaksteuer – BG
+
+2 Am Tage des Inkrafttretens dieses Gesetzes bereits entrichtete Ein-
+
+gangszölle auf eingeführtem Rohmaterial der Zolltarif-Nr.58
+2401.1010/309059 und Fabrikationsabgaben werden an die Hersteller
 oder Importeure, bei denen sich die damit belastete Ware an diesem
 Tage befindet, vergütet. Für am Tage des Inkrafttretens auf Privatlager
-gemäss Artikel 42 des Bundesgesetzes vom 1. Oktober 192562 über
+gemäss Artikel 42 des Bundesgesetzes vom 1. Oktober 192560 über
 das Zollwesen befindliches Rohmaterial ist der Zoll nicht mehr zu
 entrichten. Herstellern, die am Tage des Inkrafttretens Vorräte an
 unversteuertem Inlandtabak besitzen, werden für die aus diesem Vorrat
@@ -1222,25 +1200,6 @@ Zigaretten:
 Die Hersteller von Tabakfabrikaten und Importeure von Rohmaterial
 haben der Oberzolldirektion gemäss deren Weisungen innert zehn
 Tagen nach dem Inkrafttreten dieses Gesetzes Inventare über die am
-58
-59
-60
-61
-62
-
-SR 831.10
-AS 1964 285
-SR 632.10 Anhang
-Nummer gemäss Ziff. I der V vom 30. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 2324).
-SR 631.0. Heute: Zollgesetz (ZG).
-
-19
-
-641.31
-
-Steuern
-
 Tage des Inkrafttretens bei ihnen befindlichen Inlandtabake, verzollten
 und versteuerten Rohmaterialien und versteuerten, noch nicht für die
 Abgabe an den Verbraucher fertig verpackten Tabakfabrikate einzusenden.
@@ -1250,13 +1209,20 @@ und Vollzug
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens. Er erlässt
 die erforderlichen Ausführungsbestimmungen.
-Datum des Inkrafttretens: 1. Januar 197063
+Datum des Inkrafttretens: 1. Januar 197061
 
-63
+58
+59
+60
+61
 
-20
+SR 632.10 Anhang
+Nummer gemäss Ziff. I der V vom 30. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 2324).
+SR 631.0. Heute: Zollgesetz (ZG).
+BRB vom 7. Aug. 1969 (AS 1969 665)
 
-BRB vom 7. Aug. 1969 (AS 1969 665).
+19
 
 3
 
@@ -1427,10 +1393,10 @@ Anhang I
 
 641.31
 
-21
+20
 
 3. In begründeten Fällen kann die Oberzolldirektion Überschreitungen des Durchschnittsgewichtes je 1000 Stück bis zu 3 Prozent bei der
-Besteuerung ausser acht lassen und für Zigarren, die wegen Fehlfarbe des Deckblattes nicht zum normalen Kleinhandelspreis verkäuflich sind,
+Besteuerung ausser Acht lassen und für Zigarren, die wegen Fehlfarbe des Deckblattes nicht zum normalen Kleinhandelspreis verkäuflich sind,
 den Steuersatz so festsetzen, dass eine unbillige Belastung vermieden wird
 
 2. Für Zigarren von über 200 Rappen das Stück im Gewicht bis 12 kg je 1000 Stück steigt der Ansatz um Fr. 2.50 je 50 Rappen Mehrpreis oder
@@ -1454,11 +1420,11 @@ Steuersatz je 1000 Stück
 
 Steuertarif für Stumpen, Zigarillos, Kiel und Kopfzigarren
 
-Tabaksteuer – BG
+Steuern
 
 641.31
 
-Steuern
+Tabaksteuer – BG
 
 Anhang II
 
@@ -1560,13 +1526,13 @@ Anmerkung
 In begründeten Fällen kann die Oberzolldirektion Überschreitungen des Durchschnittsgewichtes je 1000 Stück Toscani oder Virginia bis zu 3 Prozent bei der
 Besteuerung ausser Acht lassen.
 
-22
+21
 
 641.31
 
-Tabaksteuer – BG
+Steuern
 
-Anhang III64
+Anhang III62
 
 Steuertarif für Schnitt-, Rollen-, Kau- und Schnupftabak
 sowie Zigarrenabschnitte
@@ -1643,19 +1609,18 @@ Schnitttabak, der dieser Anforderung nicht genügt, unterliegt dem Steuersatz de
 Preisklasse 4.
 Der Bundesrat ist ermächtigt, bei Mangel an Inlandtabak die vorstehenden Mindestmengen angemessen herabzusetzen.
 
-64
+62
+
+22
 
 Bereinigt gemäss Art. 2 der V vom 2. März 1977 [AS 1977 457] und Art. 1 der V vom
 24. Sept. 2004 über die Änderung der Steuertarife für Schnitttabak sowie für Zigaretten
 und Zigarettenpapier (SR 641.310).
 
-23
+Tabaksteuer – BG
 
 641.31
-
-Steuern
-
-Anhang IV65
+Anhang IV63
 
 Steuertarif für Zigaretten und Zigarettenpapier
 Die Steuer beträgt:
@@ -1672,9 +1637,7 @@ für Zigarettenpapier
 
 Anmerkungen
 
-65
-
-24
+63
 
 1.
 
@@ -1694,23 +1657,20 @@ Bereinigt gemäss Art. 2 der V vom 24. Sept. 2004 über die Änderung der Steuer
 Schnitttabak sowie für Zigaretten und Zigarettenpapier, in der Fassung vom 6. Sept. 2006
 (SR 641.310). Siehe auch Art. 3 der genannnten V.
 
-Tabaksteuer – BG
+23
 
 641.31
+
+Steuern
+
 Anhang V
 
 Tarif der Tabakzölle
 24. Tabak
-...66
+...64
 
-66
+64
+
+24
 
 Eingefügt im Schweizerischen Zolltarif (SR 632.10 Anhang).
-
-25
-
-641.31
-
-26
-
-Steuern

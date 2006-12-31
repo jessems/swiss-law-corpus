@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab)"
 short: "LTab"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20061001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -47,7 +47,7 @@ des redevances, ainsi qu’à des fins de contrôle.
 RO 1969 665
 1
 [RS 1 3; RO 1958 371, 1973 429, 1980 380, 1996 2502]. Aux dispositions mentionnées
-correspondent actuellement les art. 95, al. 1, 131, al. 1, let. a, 134 et 164, al. 1,
+correspondent actuellement les art. 95 al. 1, 131 al. 1 let. a, 134 et 164 al. 1
 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
@@ -913,47 +913,7 @@ Les mesures des bureaux de douane ainsi que les mesures et décisions
 des directions d’arrondissement peuvent être attaquées par voie de
 recours conformément aux art. 109 ss. de la loi fédérale du 1er octobre
 1925 sur les douanes35.
-Art. 33
-
-III. Recours
-de droit
-administratif
-
-1 Les décisions de la Direction générale des douanes, prises sur récla-
-
-mation ou sur recours, peuvent être déférées, dans les trente jours suivant leur notification, à la Commission fédérale des recours en matière
-de douane s’il s’agit de la détermination d’un montant d’impôt; dans
-tous les autres cas, par la voie du recours de droit administratif au Tribunal fédéral.
-2 La procédure devant la Commission fédérale des recours en matière
-
-de douane est régie par les dispositions applicables à la détermination
-du droit de douane36; la procédure devant le Tribunal fédéral, par la loi
-fédérale d’organisation judiciaire du 16 décembre 194337. Si le recours
-à la Commission des recours en matière de douane attaque aussi une
-détermination de droits de douane opérée en même temps, le délai
-pour recourir contre cette dernière est également de trente jours.38
-
-35
-36
-
-37
-38
-
-14
-
-RS 631.0. Actuellement «conformément à l’art. 109, dans la teneur du 6 oct. 1972 et du
-22 mars 1974».
-Actuellement, cette procédure est réglée par la PA (RS 172.021) et par les art. 19 à 28 de
-l’O du 3 fév. 1993 concernant l’organisation et la procédure des commissions fédérales de
-recours et d’arbitrage (RS 173.31).
-RS 173.110
-Cette dernière phrase est devenue caduque à l’entrée en vigueur de la PA qui établit
-uniformément à 30 jours le délai de ces recours dans la procédure administrative douanière
-(RS 172.021 art. 50).
-
-Imposition du tabac – LF
-
-641.31
+Art. 3336
 
 Chapitre septième: Dispositions pénales
 Art. 34
@@ -964,16 +924,36 @@ officielles
 
 Les banderoles officielles (art. 20) servant au paiement de l’impôt sur
 le papier à cigarettes sont des timbres officiels au sens des art. 245,
-247, 249 et 340 du code pénal suisse39. Les délits de contrefaçon ou de
+247, 249 et 340 du code pénal suisse37. Les délits de contrefaçon ou de
 falsification sont poursuivis et punis conformément à ces dispositions
 légales.
-Art. 3540
+Art. 3538
 
 2. Soustraction
 d’impôt
 
+35
+36
+37
+38
+
+14
+
 Celui qui, intentionnellement ou par négligence, pour se procurer ou
 procurer à un tiers un avantage:
+
+RS 631.0. Actuellement «conformément à l’art. 109, dans la teneur du 6 oct. 1972 et du
+22 mars 1974».
+Abrogé par le ch. 53 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+RS 311.0. A l’art. 340 correspond actuellement l’art. 336.
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+
+Imposition du tabac – LF
+
+641.31
+
 a.
 
 soustrait à la Confédération des impôts grevant les tabacs
@@ -998,14 +978,10 @@ ou un autre avantage illicite en matière fiscale,
 sera puni, pour soustraction d’impôt, de l’amende jusqu’à concurrence
 de 30 000 francs ou, s’il en résulte un montant supérieur, jusqu’au
 quintuple de l’impôt soustrait ou de l’avantage illicite, à moins que
-l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif41 ne soit applicable.
+l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif39 ne soit applicable.
 Art. 36
 3. Mise en péril
 de l’impôt
-
-39
-40
-41
 
 1 Celui qui, intentionnellement ou par négligence, met en péril l’exécu-
 
@@ -1018,24 +994,16 @@ de laisser consulter ses livres, registres et pièces comptables;
 
 b.
 
-en donnant des indications inexactes ou en celant des faits
-importants dans un avis, une déclaration ou un rapport, ou dans
-
-RS 311.0
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-RS 313.0
-
-15
-
-641.31
-
-Impôts
-
+en donnant des indications inexactes ou en celant des faits importants dans un avis, une déclaration ou un rapport, ou dans
 une demande de remboursement ou de réduction d’impôt, ou
 en présentant des pièces justificatives inexactes à l’appui de faits
 importants;
-c.42 en donnant des renseignements inexacts en qualité de contribuable ou de tiers astreint à donner des renseignements;
+
+c.40 en donnant des renseignements inexacts en qualité de contribuable ou de tiers astreint à donner des renseignements;
+
+39
+40
+
 d.
 
 en contrevenant à l’obligation de tenir régulièrement et de conserver des livres, registres et pièces justificatives;
@@ -1050,51 +1018,37 @@ en remettant des matières brutes pour la fabrication industrielle
 de tabacs manufacturés, à des personnes ou des maisons non
 inscrites au registre;
 
+RS 313.0
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+
+15
+
+641.31
+
+Impôts
+
 g.
 
 en cédant ou utilisant des matières brutes à des fins autres que
 la fabrication de tabacs manufacturés, sans autorisation de la
 Direction générale des douanes;
 
-h.43 vend des tabacs manufacturés au-dessus du prix indiqué sur
+h.41 vend des tabacs manufacturés au-dessus du prix indiqué sur
 l’emballage de vente au détail,
 sera, si l’une des dispositions pénales des art. 14 à 16 de la loi fédérale
-du 22 mars 1974 sur le droit pénal administratif44 ne lui est pas applicable, puni de l’amende jusqu’à concurrence de 20 000 francs.45
+du 22 mars 1974 sur le droit pénal administratif42 ne lui est pas applicable, puni de l’amende jusqu’à concurrence de 20 000 francs.43
 2 Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. e, la poursuite
 
-pénale selon l’art. 285 du code pénal suisse46 est réservée.
-Art. 3747
+pénale selon l’art. 285 du code pénal suisse44 est réservée.
+Art. 3745
 4. Recel fiscal
-
-42
-43
-44
-45
-46
-47
-
-16
 
 Celui qui acquiert, reçoit en don ou en gage, prend sous sa garde, dissimule, écoule ou aide à écouler des tabacs manufacturés et du papier à
 cigarettes alors qu’il sait ou doit présumer que l’impôt a été soustrait,
 encourra la peine applicable à l’auteur de l’infraction.
-
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
-(RO 1996 585 588; FF 1995 I 85).
-RS 313.0
-Nouvelle teneur de la dernière phrase selon le ch. 9 de l’annexe au DPA, en vigueur depuis
-le 1er janv. 1975 (RS 313.0).
-RS 311.0
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-
-Imposition du tabac – LF
-
-641.31
-
 Art. 38
+
 5. Obtention sans 1 Celui qui, sans droit, obtient ou tente d’obtenir pour lui-même ou
 droit
 de contributions pour un tiers une contribution ou une indemnité prévue dans la législa-
@@ -1104,12 +1058,40 @@ celui qui enfreint les conditions ou obligations auxquelles sont subordonnés un
 sera puni de l’amende jusqu’à concurrence de 20 000 francs ou, s’il en
 résulte un montant supérieur, jusqu’au triple de l’avantage obtenu sans
 droit, à moins que l’art. 14 de la loi fédérale du 22 mars 1974 sur le
-droit pénal administratif48 ne soit applicable.49
+droit pénal administratif46 ne soit applicable.47
 
 2 Si l’auteur agit par négligence, il sera puni de l’amende jusqu’à
 
 10 000 francs; l’amende peut toutefois atteindre le double de l’avantage obtenu sans droit.
-3 ...50
+3 ...48
+
+41
+42
+43
+44
+45
+46
+47
+48
+
+16
+
+Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
+(RO 1996 585 588; FF 1995 I 85).
+RS 313.0
+Nouvelle teneur de la dernière phrase selon le ch. 9 de l’annexe au DPA, en vigueur depuis
+le 1er janv. 1975 (RS 313.0).
+RS 311.0
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+RS 313.0
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+Abrogé par le ch. 9 de l’annexe au DPA (RS 313.0).
+
+Imposition du tabac – LF
+
+641.31
 
 Art. 39
 6. Inobservation
@@ -1129,39 +1111,21 @@ article,
 sera puni de l’amende jusqu’à 5000 francs.
 2 Est aussi punissable celui qui aura agi par négligence.
 
-Art. 40 et 4151
-
-48
-49
-50
-51
-
-RS 313.0
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-Abrogé par le ch. 9 de l’annexe au DPA (RS 313.0).
-Abrogés par le ch. 9 de l’annexe au DPA (RS 313.0).
-
-17
-
-641.31
-
-Impôts
-
+Art. 40 et 4149
 Art. 42
 7. Concours
-d’infractions52
+d’infractions50
 
 Si un acte constitue à la fois une soustraction ou une mise en péril de
 l’impôt ou une fraude fiscale et un délit douanier, la peine applicable
 est celle qui est prévue pour le plus grave des délits commis. Le concours d’infractions constitue une circonstance aggravante.
-Art. 4353
 
 II. Droit
 applicable
 
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif54 est
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif52 est
 
+Art. 4351
 applicable.
 2 La Direction générale des douanes est l’autorité administrative com-
 
@@ -1170,6 +1134,25 @@ peut déléguer cette compétence, par échelons, aux directions d’arrondissem
 3 Sont au surplus applicables aux infractions à la législation sur le
 
 tabac les dispositions de procédure régissant les infractions douanières.
+
+49
+50
+51
+52
+
+Abrogés par le ch. 9 de l’annexe au DPA (RS 313.0).
+Nouvelle numérotation selon le ch. 9 de l’annexe au DPA, en vigueur depuis le
+1er janv. 1975 (RS 313.0).
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+RS 313.0
+
+17
+
+641.31
+
+Impôts
+
 Art. 44
 III. Mesures
 
@@ -1181,38 +1164,19 @@ registre.
 
 tution éludée, la Direction générale des douanes peut priver de contributions l’auteur et l’entreprise qu’il représente pour une durée de cinq
 ans au maximum.
-Art. 44bis 55
+Art. 44bis 53
 IV. Montant de
 l’amende
 
-52
-53
-54
-55
-
-18
-
 Le montant de l’amende est dévolu à la caisse fédérale.
 
-Nouvelle numérotation selon le ch. 9 de l’annexe au DPA, en vigueur depuis le
-1er janv. 1975 (RS 313.0).
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-RS 313.0
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
-(RO 1996 585 588; FF 1995 I 85).
-
-Imposition du tabac – LF
-
-641.31
-
 Chapitre huitième: Dispositions finales et transitoires
-Art. 4556
+Art. 4554
 I. Tarif des droits
 sur le tabac
 
 Le chapitre 24 du tarif des douanes annexé à la loi du 9 octobre 1986
-sur le tarif des douanes57 reçoit la teneur de l’annexe V de la présente
+sur le tarif des douanes55 reçoit la teneur de l’annexe V de la présente
 loi.
 Art. 46
 
@@ -1221,16 +1185,36 @@ des dispositions
 légales
 antérieures
 
+53
+54
+55
+56
+57
+
+18
+
 Sont abrogés au moment de l’entrée en vigueur de la présente loi:
 a.
 
 le chapitre IV de la deuxième partie et l’annexe «tarif des
 droits sur le tabac» de la loi fédérale du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants58;
+l’assurance-vieillesse et survivants56;
 
 b.
 
-le ch. IV, let. b, de la loi fédérale du 19 décembre 1963 modifiant celle sur l’assurance vieillesse et survivants59,
+le ch. IV, let. b, de la loi fédérale du 19 décembre 1963 modifiant celle sur l’assurance vieillesse et survivants57,
+
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
+(RO 1996 585 588; FF 1995 I 85).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 2324).
+RS 632.10
+RS 831.10
+RO 1964 277
+
+641.31
+
+Imposition du tabac – LF
 
 Art. 47
 III. Dispositions
@@ -1242,39 +1226,14 @@ de l’entrée en vigueur de la présente loi, sont emballés définitivement
 en vue de la remise au consommateur, sont soumis à l’imposition conformément à cette loi. Ils doivent être séparés des marchandises en
 stock pour lesquelles l’impôt a déjà été payé et portés sur un compte
 spécial de la comptabilité de fabrication.
-2 Les droits d’entrée grevant les matières brutes de la position60
-2401.1010/309061 et les taxes de fabrication déjà payés le jour de l’entrée en vigueur de cette loi sont remboursés aux fabricants ou importateurs auprès desquels se trouve, ce jour-là la marchandise ainsi grevée.
+2 Les droits d’entrée grevant les matières brutes de la position58
+2401.1010/309059 et les taxes de fabrication déjà payés le jour de l’entrée en vigueur de cette loi sont remboursés aux fabricants ou importateurs auprès desquels se trouve, ce jour-là la marchandise ainsi grevée.
 Les droits de douane ne sont plus exigés pour la matière brute qui, le
 jour de l’entrée en vigueur, se trouve dans un entrepôt privé au sens de
-l’art. 42 de la loi fédérale du 1er octobre 1925 sur les douanes62. Les
+l’art. 42 de la loi fédérale du 1er octobre 1925 sur les douanes60. Les
 fabricants qui, le jour de l’entrée en vigueur, possèdent des stocks de
 tabac indigène non encore imposé bénéficient des bonifications d’impôt suivantes pour les quantités tirées de ces stocks et mises en œuvre
 mensuellement:
-
-56
-57
-58
-59
-60
-61
-62
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 2324).
-RS 632.10
-RS 831.10
-RO 1964 277
-RS 632.10 annexe
-Nouveaux numéros selon le ch. I de l’O du 30 nov. 1987, en vigueur depuis le 1er janv.
-1988 (RO 1987 2324).
-RS 631.0
-
-19
-
-641.31
-
-Impôts
-
 Francs
 par 100 kg net
 
@@ -1299,13 +1258,20 @@ vigueur
 et exécution
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur. Il édicte les dispositions d’exécution nécessaires.
-Date de l’entrée en vigueur: 1er janvier 197063
+Date de l’entrée en vigueur: 1er janvier 197061
 
-63
+58
+59
+60
+61
 
-20
-
+RS 632.10 annexe
+Nouveaux numéros selon le ch. I de l’O du 30 nov. 1987, en vigueur depuis le 1er janv.
+1988 (RO 1987 2324).
+RS 631.0
 ACF du 7 août 1969 (RO 1969 685)
+
+19
 
 kg
 3,5
@@ -1449,7 +1415,7 @@ Annexe I
 
 641.31
 
-21
+20
 
 3. Dans des cas dûment motivés, la Direction générale des douanes peut, lors de l’imposition, tolérer des dépassements du poids moyen jusqu’à
 3 % par 1000 pièces. En ce qui concerne les cigares qui ne peuvent pas être vendus au prix de détail normal parce que la nuance de la
@@ -1492,11 +1458,11 @@ Taux d’impôt par 1000 pièces
 
 Tarif d’impôt pour les bouts, cigarillos, cigares à plume et bouts tournés
 
-Imposition du tabac – LF
+Steuern
 
 641.31
 
-Impôts
+Imposition du tabac – LF
 
 Annexe II
 
@@ -1597,13 +1563,13 @@ Fr.
 Remarque:
 Dans des cas dûment motivés, la Direction générale des douanes peut, lors de l’imposition, tolérer des dépassements du poids moyen jusqu’à 3 pour cent par 1000 pièces de toscani ou de virginie.
 
-22
+21
 
 641.31
 
-Imposition du tabac – LF
+Impôts
 
-Annexe III64
+Annexe III62
 
 Tarif d’impôt pour le tabac coupé, le tabac en rouleaux,
 à mâcher et à priser, ainsi que les rognures de cigares
@@ -1674,19 +1640,19 @@ la catégorie de prix 4.
 Le Conseil fédéral est habilité, en cas de pénurie de tabac indigène, à réduire dans
 une mesure appropriée les quantités minimums ci-dessus.
 
-64
+62
+
+22
 
 Mise à jour par l’art. 2 de l’O du 2 mars 1977 [RO 1977 457] et l’art. 1 de l’O du
 24 sept. 2004 modifiant les tarifs d’impôt pour le tabac coupé ainsi que pour les cigarettes
 et le papier à cigarettes (RS 641.310).
 
-23
-
 641.31
 
-Impôts
+Imposition du tabac – LF
 
-Annexe IV65
+Annexe IV63
 
 Tarif d’impôt pour les cigarettes et le papier à cigarettes
 L’impôt est de:
@@ -1702,9 +1668,7 @@ pour le papier à cigarettes
 
 Remarques
 
-65
-
-24
+63
 
 1.
 
@@ -1719,25 +1683,22 @@ de vente de détail, doit être arrondi aux cinq centimes supérieurs. Les fract
 Nouvelle teneur selon le ch. II de la LF du 21 mars 2003 (RO 2003 2460; FF 2002 2553).
 Mise à jour selon l’art. 2 de l’O du 24 sept. 2004 modifiant les tarifs d’impôt pour le tabac
 coupé ainsi que pour les cigarettes et le papier à cigarettes, dans la teneur du 6 sept. 2006
-(RS 641.310). Voir aussi l’art. 3 de ladite ordonnance.
+(RS 641.310).
 
-Imposition du tabac – LF
+23
 
 641.31
+
+Impôts
+
 Annexe V
 
 Tarif des droits sur le tabac
 24. Tabac
-...66
+...64
 
-66
+64
+
+24
 
 Texte inséré dans le tarif des douanes (RS 632.10 annexe).
-
-25
-
-641.31
-
-26
-
-Impôts
