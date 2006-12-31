@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "173.131"
 title: "Verordnung des Obergerichts über die Organisation und die Geschäftsführung der unteren gerichtlichen Behörden"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/91012/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/91015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18332"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Visitationen
 
 1) Fassung gemäss V des Obergerichts vom 23. November 1999.
 
-2/2006
+2/2007
 
 1
 
@@ -107,7 +107,7 @@ den 1. Juni 2006.
 
 2
 
-2/2006
+2/2007
 
 Geschäftsführung der unteren Gerichtsbehörden - V des Obergerichts
 
@@ -150,7 +150,7 @@ Die Gerichtskanzleien merken die Entscheide oberer Instanzen bei der
 zur Sammlung bestimmten Urteilsausfertigung an.
 1
 
-2/2006
+2/2007
 
 Sitzungstage
 
@@ -213,7 +213,7 @@ ihrer übrigen Akten und ihrer Korrespondenz.
 § 18
 Die Quartalsrechnung der Bezirksgerichtskanzlei ist von den Bezirksgerichtspräsidenten anhand der Gerichtsmanuale zu prüfen und zu visieren.
 
-2/2006
+2/2007
 
 Geschäftsführung der unteren Gerichtsbehörden - V des Obergerichts
 
@@ -253,7 +253,7 @@ Beschlusses ist zu protokollieren.
 Der Berufungsinstanz ist mit den Prozessakten ein Aktenverzeichnis und
 eine geheftete, in chronologischer Reihenfolge gefasste Zusammenstellung der in der Sache ergangenen Verhandlungsprotokolle und Beschlüsse sowie des motivierten Urteils mit Appellationsvermerk zu übersenden.
 
-2/2006
+2/2007
 
 Mitteilung in
 Strafsachen
@@ -306,7 +306,7 @@ Jedes Bezirksgericht führt ein Archiv, welches dem Gerichtsschreiber
 untersteht und vom Gerichtsweibel besorgt wird. Der Gerichtsschreiber
 hat das Archiv mindestens einmal pro Jahr zu kontrollieren.
 2
-Das Archiv ist in einem gesordneten, abschliessbaren Raum unterzubringen, der genügende Sicherheit gegen Einbruch, Feuer und Feuchtigkeit bietet.
+Das Archiv ist in einem gesonderten, abschliessbaren Raum unterzubringen, der genügende Sicherheit gegen Einbruch, Feuer und Feuchtigkeit bietet.
 1)3 Die Sammlung der Beschlüsse und Urteile sowie die Sammlung der
 Verfügungen sind zu archivieren. Diese Sammlungen sind nach dreissig
 Jahren zur Archivierung dem Staatsarchiv zu übergeben.
@@ -320,22 +320,21 @@ erstellen, welches im Archiv des Gerichts verbleibt.
 
 6
 
-2/2006
+2/2007
 
 Geschäftsführung der unteren Gerichtsbehörden - V des Obergerichts
 
+173.131
+
 § 28
-1
-Archivierte Akten dürfen nur an Amtsstellen und Anwälte ausgeliehen
-werden, die ein schutzwürdiges Interesse nachweisen.
-2
+1)1 ...
+
+Aktenausleihe
+
 Der Gerichtsweibel führt über die Benützung des Archivs eine Benützerund Ausleihekontrolle. Für jedes dem Archiv entnommene Stück ist an
 Ort und Stelle ein Hinweis einzulegen, der mit Datum und Namen die
 Entnahme und den Benützer verzeichnet.
-
-173.131
-
-Aktenausleihe
+2
 
 4. Friedensrichter
 § 29
@@ -366,11 +365,15 @@ Der Einsatz des Praktikanten ist auf diesen Ausbildungszweck auszurichten.
 Das Praktikum beim Präsidenten, Vizepräsidenten, Schreiber oder Sekretär eines Bezirksgerichts soll in der Regel nicht weniger als sechs Monate
 dauern.
 
-2/2006
-
 Zweck
 
 Dauer
+
+1) Fassung gemäss V des Obergerichts vom 24. Oktober 2006 über die Information
+
+in Zivil- und Strafgerichtsverfahren und die Akteneinsicht durch Dritte (Informationsverordnung), in Kraft gesetzt auf den 1. Januar 2007.
+
+2/2007
 
 7
 
@@ -431,4 +434,4 @@ Diese Verordnung tritt am 1. Juni 1992 in Kraft; sie ersetzt die Verordnung vom 
 
 8
 
-2/2006
+2/2007
