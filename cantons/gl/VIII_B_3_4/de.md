@@ -1,70 +1,72 @@
 ---
 jurisdiction: "GL"
 number: "VIII B/3/4"
-title: "Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen"
+title: "Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und sauberem Aushub"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36925/de"
+version: "2007-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/3/4/versions/1022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7337"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Glarus
-2003
-
 VIII B/3/4
 
-Verordnung über die Erhebung einer Abfallabgabe
-auf die Deponierung von Inertstoffen
-(Vom 1. April 2003)
+Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und sauberem Aushub \*
+
+Vom 01.04.2003 (Stand 01.01.2007)
 
 Der Regierungsrat,
-gestützt auf Artikel 35 des Kantonalen Umweltschutzgesetzes1),
+
+gestützt auf Artikel 35 des Kantonalen Umweltschutzgesetzes[^1],
+
 beschliesst:
-Art. 1
-Gegenstand
-Für die Deponierung von Inertstoffen wird eine Abfallabgabe eingefordert.
-Diese Abgabe ist zweckgebunden und dient der Bezahlung von Kosten, die
-beim Kanton zufolge der Sanierung von Deponien und andern durch Abfälle
-belastete Standorte sowie für entsprechende Abklärungen anfallen.
-Art. 2
-Abgabepflicht
-Die Abgabe ist vom Betreiber von Inertstoffdeponien geschuldet.
-Art. 3 *
-Abgabesatz
-1
-Die Abgabe beträgt 1.50 Franken (plus Mehrwertsteuer) pro losen Kubikmeter deponierten Inertstoff.
-2
-Der Abgabeschuldner ist verpflichtet, über die angelieferten Mengen Buch
-zu führen und auf Verlangen Einsicht zu gewähren.
 
-Art. 4
-Verfalltermin
-Die für das jeweilige Vorjahr geschuldete Abgabe ist bis spätestens Ende
-Februar des laufenden Jahres zu zahlen. Für verspätete Zahlungen wird ein
-Verzugszins von 5 Prozent p. a. verlangt.
-Art. 4 a
-Veranlagung und Bezug
-Veranlagungs- und Bezugsbehörde ist die Abteilung Umweltschutz und
-Energie.
+###### Art. 1 Gegenstand
 
-1) GS VIII B/1/3
+<sup>1</sup> Für die Deponierung von Inertstoffen wird eine Abfallabgabe eingefordert. Diese Abgabe ist zweckgebunden und dient der Bezahlung von Kosten, die beim Kanton zufolge der Sanierung von Deponien und andern durch Abfälle belastete Standorte sowie für entsprechende Abklärungen anfallen.
 
-7. 5. 2006 – 30/31
+###### Art. 2 Abgabepflicht
 
-11
+<sup>1</sup> Die Abgabe ist vom Betreiber von Inertstoffdeponien geschuldet.
 
-VIII B/3/4
+###### Art. 3 Abgabesatz
 
-Erhebung Abfallabgabe auf Deponierung von Inertstoffen – V
+<sup>1</sup> Die Abgabe beträgt 2 Franken (plus Mehrwertsteuer) pro losen Kubikmeter deponierten Inertstoff und 1 Franken (plus Mehrwertsteuer) pro losen Kubikmeter deponierten Aushub. \*
 
-Art. 5
-Inkrafttreten
-Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
-Änderungen der Verordnung:
-RR 23. Sept. 2003 (SBE 9. Bd. Heft 1 S. 17)
-Art. 3 Abs. 1 in Kraft ab 1. Januar 2004
-RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
-Art. 4 a (n) in Kraft ab Landsgemeinde 2006
+<sup>2</sup> Der Abgabeschuldner ist verpflichtet, über die angelieferten Mengen Buch zu führen und auf Verlangen Einsicht zu gewähren.
 
-2
+###### Art. 4 Verfalltermin
+
+<sup>1</sup> Die für das jeweilige Vorjahr geschuldete Abgabe ist bis spätestens Ende Februar des laufenden Jahres zu zahlen. Für verspätete Zahlungen wird ein Verzugszins von 5 Prozent p.a. verlangt.
+
+###### Art. 4a \* Veranlagung und Bezug
+
+<sup>1</sup> Veranlagungs- und Bezugsbehörde ist die Abteilung Umweltschutz und Energie.
+
+###### Art. 5 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
+
+SBE VIII/7 400
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 01.04.2003 | 01.01.2004 | Erlass | Erstfassung | SBE VIII/7 400 |
+| 23.09.2003 | 01.01.2004 | Art. 3 Abs. 1 | geändert | SBE IX/1 17 |
+| 21.03.2006 | 07.05.2006 | Art. 4a | eingefügt | SBE IX/7 389 |
+| 26.09.2006 | 01.01.2007 | Erlasstitel | geändert | SBE X/3 133 |
+| 26.09.2006 | 01.01.2007 | Art. 3 Abs. 1 | geändert | SBE X/3 133 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.04.2003 | 01.01.2004 | Erstfassung | SBE VIII/7 400 |
+| Erlasstitel | 26.09.2006 | 01.01.2007 | geändert | SBE X/3 133 |
+| Art. 3 Abs. 1 | 23.09.2003 | 01.01.2004 | geändert | SBE IX/1 17 |
+| Art. 3 Abs. 1 | 26.09.2006 | 01.01.2007 | geändert | SBE X/3 133 |
+| Art. 4a | 21.03.2006 | 07.05.2006 | eingefügt | SBE IX/7 389 |
+
+[^1]: GS VIII B/1/3
