@@ -4,8 +4,8 @@ sr: "916.146"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182"
 title: "Ordinanza del 28 maggio 1997 sul controllo del commercio dei vini"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul controllo del commercio dei vini
 
 916.146
 
-del 28 maggio 1997 (Stato 7 dicembre 2004)
+del 28 maggio 1997 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 68 capoverso 3, 69, 177 capoverso 1 e 180 capoverso 3 della legge del
@@ -219,7 +219,8 @@ d.
 
 vigila sulla Direzione in relazione all’esecuzione della presente ordinanza;
 
-e.12 presenta richieste in relazione alla tutela delle denominazioni ai sensi dell’articolo 67 capoverso 1 della legge del 29 aprile 199813 sull’agricoltura.
+e.12 presenta richieste in relazione alla tutela delle denominazioni ai sensi
+dell’articolo 67 capoverso 1 della legge sull’agricoltura13.
 2 Il Dipartimento può assegnare alla Commissione ulteriori compiti.
 
 Art. 9
@@ -253,8 +254,9 @@ g.17 sollecita per scritto e senza indugio le aziende notificate presso la Direz
 che non hanno presentato le notifiche del giro d’affari e dell’inventario entro i
 termini prestabiliti o che non hanno pagato gli emolumenti ed impone loro una
 tassa di ammonimento, il cui importo varia da 20 a 200 franchi;
-h.18 controlla i documenti d’accompagnamento per l’esportazione richiesti dall’Unione europea e notifica senza indugio all’Ufficio federale dell’agricoltura
-le possibili infrazioni.
+h.18 controlla i documenti d’accompagnamento per l’esportazione richiesti
+dall’Unione europea e notifica senza indugio all’Ufficio federale
+dell’agricoltura le possibili infrazioni.
 
 12
 13
@@ -306,30 +308,38 @@ allo sdoganamento necessari per l’esecuzione della presente ordinanza.
 sione e alla Direzione tutte le informazioni necessarie per la loro attività.21
 Art. 1122
 
-Sezione 4: Rimedi giuridici e vigilanza
-Art. 12
-
-Rimedi giuridici
-
-Contro la determinazione di tasse può essere presentato ricorso all’Ufficio federale
-dell’agricoltura.
+Sezione 4: Vigilanza23
+Art. 1224
 Art. 13
 
-Vigilanza
+...25
 
 La Commissione è sottoposta alla vigilanza del Dipartimento, al quale è tenuta a
 presentare, ogni anno, per approvazione, il rapporto di gestione e il conto annuale.
-
 19
 20
 21
 22
+23
+
+24
+
+25
 
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1382).
 Introdotto dal n. I 9 dell’O del 7 dic. 1998 (RU 1999 303). Nuovo testo giusta il n. I
 dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1382).
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1382).
 Abrogato dal n. I dell’O dell’8 mar. 2002 (RU 2002 1382).
+Nuovo testo giusta il n. II 102 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. II 102 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogata dal n. II 102 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
 
 5
 
@@ -345,17 +355,17 @@ Abrogazione del diritto previgente
 Sono abrogate:
 a.
 
-l’ordinanza del 12 maggio 195923 sul commercio dei vini;
+l’ordinanza del 12 maggio 195926 sul commercio dei vini;
 
 b.
 
-l’ordinanza del DFI del 1° luglio 196124 sul commercio dei vini.
+l’ordinanza del DFI del 1° luglio 196127 sul commercio dei vini.
 
 Art. 15
 
 Modifica del diritto previgente
 
-L’ordinanza del 23 dicembre 197125 concernente la viticoltura e lo smercio dei prodotti viticoli è modificata come segue:
+L’ordinanza del 23 dicembre 197128 concernente la viticoltura e lo smercio dei prodotti viticoli è modificata come segue:
 Art. 18 cpv. 1 e 2
 ...
 Art. 39 cpv. 2
@@ -366,7 +376,7 @@ Disposizione transitoria
 
 Le aziende, che al momento dell’entrata in vigore della presente ordinanza sono titolari di un permesso per l’esercizio del commercio dei vini rilasciato in virtù del vecchio diritto e sono soggette all’obbligo di notifica giusta la presente ordinanza, vengono considerate notificate ai sensi dell’articolo 1. Ciò vale anche per le aziende con
 un permesso provvisorio.
-Art. 16a26
+Art. 16a29
 
 Disposizione transitoria inerente alla modifica dell’8 marzo 2002
 
@@ -380,10 +390,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
-23
-24
-25
 26
+27
+28
+29
 
 6
 
