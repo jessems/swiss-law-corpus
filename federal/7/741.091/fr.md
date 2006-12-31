@@ -4,8 +4,8 @@ sr: "741.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991"
 title: "Ordonnance du 19 juin 1995 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU)"
 lang: "fr"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20061101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des routes
 741.091
 
 (Ordonnance sur les émoluments de l’OFROU)1
-du 19 juin 1995 (Etat le 9 mai 2006)
+du 19 juin 1995 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
@@ -35,8 +35,7 @@ a.4 les décisions rendues par l’office fédéral;
 b.
 
 l’établissement d’attestations de conformité selon l’Accord du 1er septembre
-1970 relatif aux transports internationaux de denrées périssables et aux
-engins spéciaux à utiliser pour ces transports (ATP)5;
+1970 relatif aux transports internationaux de denrées périssables et aux engins spéciaux à utiliser pour ces transports (ATP)5;
 
 c.
 
@@ -51,8 +50,7 @@ f.7
 
 la délivrance de cartes de tachygraphe propres au tachygraphe numérique
 selon les art. 13a, al. 1, et 24, al. 3, de l’ordonnance du 19 juin 1995 sur la
-durée du travail et du repos des conducteurs professionnels de véhicules
-automobiles (OTR 1)8.
+durée du travail et du repos des conducteurs professionnels de véhicules automobiles (OTR 1)8.
 
 RO 1995 3991
 1
@@ -211,13 +209,6 @@ L’office fédéral peut exiger de l’assujetti une avance appropriée pour se
 et ses décisions lorsque des circonstances particulières le justifient (p. ex. domicile à
 l’étranger, arriérés). Si l’avance n’est pas versée, la prestation ou la décision n’est
 pas fournie.
-Art. 12
-
-Décision d’émolument et voies de droit
-
-1 L’office fédéral prend en principe la décision d’émolument sitôt la prestation four-
-
-nie.
 
 12
 
@@ -228,13 +219,17 @@ présent texte.
 3
 
 741.091
+Art. 12
 
 Circulation routière
 
-2 La décision d’émolument peut être déférée dans les 30 jours au Département fédé-
+Décision d’émolument13
 
-ral de l’environnement, des transports, de l’énergie et de la communication13. Les
-dispositions de la procédure administrative fédérale sont applicables.
+1 L’office fédéral prend en principe la décision d’émolument sitôt la prestation four-
+
+nie.
+2 ...14
+
 Art. 13
 
 Echéance et délai de paiement
@@ -264,10 +259,10 @@ aussi longtemps que l’émolument n’aura pas été payé. Aucun remboursement
 sera effectué si l’autorisation spéciale n’a pas été utilisée.
 3 Les émoluments selon le ch. 1 et le ch. 2 de l’annexe doivent être payés au bureau
 
-de douane, lors de l’entrée en Suisse, sous réserve du al. 2.
+de douane, lors de l’entrée en Suisse, sous réserve de l’al. 2.
 4 Les émoluments selon les ch. 7 et 8 de l’annexe peuvent être exigés à l’avance ou
 
-contre remboursement.14
+contre remboursement.15
 Art. 15
 
 Prescription
@@ -282,27 +277,40 @@ Disposition transitoire
 
 Pour les prestations qui ne sont pas encore achevées au moment de l’entrée en
 vigueur de la présente ordonnance, la réglementation antérieure est applicable.
+
+13
+
+14
+
+15
+
+4
+
+Nouvelle teneur selon le ch. II 61 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+Abrogé par le ch. II 61 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3369). Nouvelle teneur selon le
+ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1673).
+
+Emoluments de l’OFROU
+
 Art. 17
+
+741.091
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-13
-14
-
-4
-
-Nouvelle expression selon l’art. 1 ch. 3 de l’O du 22 juin 1998, en vigueur depuis
-le 1er janv. 1998 (RO 1998 1796).
-Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3369). Nouvelle teneur selon le
-ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1673).
+5
 
 741.091
 
-Emoluments de l’OFROU
+Circulation routière
 
-Annexe15
+Annexe16
 (art. 5, al. 2, art. 8 et 14, al. 2 et 3)
 
 Emoluments pour des prestations et des autorisations spéciales
@@ -310,7 +318,7 @@ Emoluments pour des prestations et des autorisations spéciales
 
 Octroi ou refus d’autorisations pour des véhicules en circulation internationale, dont les dimensions et le poids ne répondent pas aux
 prescriptions (art. 78, al. 2, 79, al. 3 et 80, al. 4, de l’O du 13 nov. 1962
-sur les règles de la circulation routière, OCR16)
+sur les règles de la circulation routière, OCR17)
 
 1.1
 
@@ -373,12 +381,14 @@ Autorisation pour deux parcours au plus (aller et retour)
 
 Octroi ou refus d’autorisations selon l’ordonnance du
 29 novembre 2002 relative au transport des marchandises
-dangereuses par route (SDR)17
-
-15
+dangereuses par route (SDR)18
 
 16
+
 17
+18
+
+6
 
 400.––
 
@@ -391,11 +401,9 @@ marchandises dangereuses par route (SDR) (RS 741.621), le ch. II des O du
 RS 741.11
 RS 741.621
 
-5
+Emoluments de l’OFROU
 
 741.091
-
-Circulation routière
 
 Francs
 
@@ -531,14 +539,14 @@ Historique de véhicules en leasing à code bloqué
 
 Rappel de véhicules pour raisons de sécurité
 
-6
-
 18.—
 2500.—
 
-Emoluments de l’OFROU
+7
 
 741.091
+
+Circulation routière
 
 Francs
 
@@ -589,12 +597,6 @@ Carte de contrôle (part de l’OFROU)
 
 65.—
 
-65.—
-
-7
-
-741.091
-
 8
 
-Circulation routière
+65.—
