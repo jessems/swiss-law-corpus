@@ -3,18 +3,18 @@ jurisdiction: "NW"
 number: "761.11"
 title: "Vollziehungsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/180899/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/180901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
 format: "pdf"
 ---
 
 761.11 Vollziehungsverordnung zum Gesetz über die Sozialhilfe
 (Sozialhilfeverordnung 1)
-vom 2. Juli 1997 1
+vom 02. Juli 1997 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 82 des Gesetzes vom 29. Januar 1997 über die
-Sozialhilfe (Sozialhilfe-gesetz) 2 ,
+Sozialhilfe (Sozialhilfegesetz) 2
 beschliesst:
 I.
 
@@ -72,7 +72,7 @@ Abklärung zu Gesuchen betreffend fördernder Sozialhilfe gemäss Art. 20 Ziffer
 
 2.
 
-Förderung der Prävention und Mitwirkung bei kantonalen Präven-tionsvorhaben;
+Förderung der Prävention und Mitwirkung bei kantonalen Präventionsvorhaben;
 
 3.
 
@@ -91,10 +91,10 @@ Vermittlung von hilfebedürftigen und hilfeempfangenden Personen an Institutione
 Erfüllung von weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
 § 4
-1
 
 Kantonales Sozialamt
-Das kantonale Sozialamt hat insbesondere folgende Aufgaben:
+
+1 Das kantonale Sozialamt hat insbesondere folgende Aufgaben:
 
 1.
 
@@ -170,20 +170,16 @@ Vermittlung von Kindern zur späteren Adoption;
 
 Aufsicht über die Adoptionsvermittlung;
 
-18.
-
-Ausführung von Betreuungsaufgaben, die ihm von Organen der Strafrechtspflege übertragen werden, mit
-Ausnahme der Schutzaufsicht;
-
+18. 11
 19.
 
-Aufsicht über private Heime und ähnliche Einrichtungen gemäss
-Art. 44 des Sozialhilfegesetzes;
+Betreuung von Personen im Strafvollzug, die ihm von Organen der Strafrechtspflege übertragen wird;
 
-20.
+Aufsicht über private Heime und ähnliche Einrichtungen gemäss Art. 44 des Sozialhilfegesetzes;
 
-Abklärung und Antragstellung zuhanden der zuständigen kantonalen Behörde betreffend die Gewährung von
-individueller Sozialhilfe für Asylbewerber;
+20. 11
+
+...
 
 21.
 
@@ -205,9 +201,7 @@ Massnahmen und von Kindesschutzmassnahmen;
 
 Erfüllung von weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
 
-2
-
-Der Regierungsrat kann einzelne Aufgaben einem besonderen Amt zuweisen.
+2 Der Regierungsrat kann einzelne Aufgaben einem besonderen Amt zuweisen.
 
 § 5
 
@@ -253,8 +247,9 @@ Erteilung und Entzug der Bewilligung für die Aufnahme von Pflegekindern;
 
 7.
 
-Wahrnehmung der Aufgaben als zuständige Instanz der Adoptivkindervermittlung gemäss Art. 269 c des
-Schweizerischen Zivilgesetzbuches 4 , insbesondere Bewilligung der Aufnahme von Kindern zur späteren Adoption;
+Wahrnehmung der Aufgaben als zuständige Instanz der Adoptivkindervermittlung gemäss Art. 269c des
+Schweizerischen Zivilgesetzbuches 4 , insbesondere Bewilligung der Aufnahme von Kindern zur späteren
+Adoption;
 
 8.
 
@@ -333,37 +328,37 @@ Invalidenversicherung, bevorschusst, hat die hilfeempfangende Person vorgängig 
 unterzeichnen.
 2 Die Abtretungserklärung beinhaltet gleichzeitig die Ermächtigung der Sozialbehörde, von der zuständigen
 Versicherung sämtliche erforderlichen Auskünfte in Bezug auf die bevorschussten Versicherungsleistungen einzuholen.
-3
+3 Der Anspruch auf die bevorschussten Versicherungsleistungen geht auf die zuständige Sozialbehörde über.
 
 § 12
 
-Der Anspruch auf die bevorschussten Versicherungsleistungen geht auf die zuständige Sozialbehörde über.
 Anrechnung als eigene Mittel
 
-Die Anrechnung von Vermögenswerten, auf die verzichtet worden ist, erfolgt im Umfang gemäss Art. 17 a der
-eidgenössischen Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 5 .
-1
+1 Die Anrechnung von Vermögenswerten, auf die verzichtet worden ist, erfolgt im Umfang gemäss Art. 17a der
 
-2
+eidgenössischen Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 5 .
+
+2 Einkünfte, auf die verzichtet worden ist, sind vollumfänglich als eigene Mittel anrechenbar.
 
 § 13
 
-Einkünfte, auf die verzichtet worden ist, sind vollumfänglich als eigene Mittel anrechenbar.
 Stationäre Suchttherapien
 
 1 Vor dem Beschluss der Sozialbehörde der Gemeinde betreffend die Gewährung von direkter wirtschaftlicher
 Sozialhilfe zum Zwecke der Sicherung einer stationären Suchttherapie ist die Kostengutsprache gemäss Art. 56 Ziffer 5
 des Sozialhilfegesetzes einzuholen; wird diese Kostengutsprache nicht rechtzeitig eingeholt, hat die betreffende
 Gemeinde die vollen Kosten dieser direkten wirtschaftlichen Sozialhilfe selbst zu tragen.
-2 Die Rechnung für die stationäre Suchttherapie ist nach erfolgter Kontrolle durch die Sozialbehörde der Gemeinde
-der zuständigen Direktion zur Bezahlung zuzustellen.
+2 Die Rechnung für die stationäre Suchttherapie ist nach erfolgter Kontrolle durch die Sozialbehörde der Gemeinde der
+zuständigen Direktion zur Bezahlung zuzustellen.
 
 2.
 
 Sonderhilfen
 
-a) Aufnahme von Personen in Privathaushalte, Heime oder
-ähnliche Einrichtungen
+a)
+
+Aufnahme von Personen in Privathaushalte, Heime oder ähnliche Einrichtungen
+
 § 14
 
 Bewilligung
@@ -400,11 +395,10 @@ aufgenommenen Personen festzulegen.
 Voraussetzungen erteilt werden.
 
 § 15
-1
 
 2. persönliche Geltung
-Die Bewilligung lautet auf die für die Betriebsführung verantwortliche Person und ist nicht übertragbar.
 
+1 Die Bewilligung lautet auf die für die Betriebsführung verantwortliche Person und ist nicht übertragbar.
 2 Im Falle des Todes der für die Betriebsführung verantwortlichen Person kann die Weiterführung des Betriebs unter
 einer verantwortlichen Leiterin oder einem verantwortlichen Leiter für längstens zwei Jahre bewilligt werden.
 
@@ -424,8 +418,8 @@ ergänzt werden.
 
 Meldepflicht
 
-1 Die Inhaberin beziehungsweise der Inhaber der Bewilligung hat der zuständigen Direktion die Planung wesentlicher
-Änderungen in der Organisation oder an den Gebäulichkeiten und Einrichtungen rechtzeitig zu melden.
+1 Die Inhaberin beziehungsweise der Inhaber der Bewilligung hat der zuständigen Direktion die Planung
+wesentlicher Änderungen in der Organisation oder an den Gebäulichkeiten und Einrichtungen rechtzeitig zu melden.
 2 Diese Meldepflicht gilt insbesondere für eine allfällige Erweiterung oder Einstellung des Betriebes sowie für den
 Wechsel der für die Betriebsführung verantwortlichen Person.
 
@@ -433,11 +427,11 @@ Wechsel der für die Betriebsführung verantwortlichen Person.
 
 Kontrolle
 
-1 Die bewilligungspflichtigen Privathaushalte, Heime und sonstigen Einrichtungen sind durch das kantonale
-Sozialamt unter allfälligem Beizug der Kantonsärztin beziehungsweise des Kantonsarztes periodisch zu kontrollieren.
+1 Die bewilligungspflichtigen Privathaushalte, Heime und sonstigen Einrichtungen sind durch das kantonale Sozialamt
+unter allfälligem Beizug der Kantonsärztin beziehungsweise des Kantonsarztes periodisch zu kontrollieren.
 2 Durch die Kontrolle ist insbesondere abzuklären, ob die für die Erteilung der Bewilligung massgebenden
-Voraussetzungen weiterhin erfüllt sind.
 
+Voraussetzungen weiterhin erfüllt sind.
 b)
 § 20
 
@@ -482,13 +476,11 @@ ZGB);
 
 von der zuständigen Behörde genehmigte Unterhaltsverträge (Art. 287 ZGB).
 
-2 Unterhaltsbeiträge, die aufgrund einer schriftlichen Schuldanerkennung geschuldet werden, gelten ohne
-besonderes Anerkennungsverfahren als anerkannte Rechtstitel für das Alimenteninkasso.
-
-Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige
+2 Unterhaltsbeiträge, die aufgrund einer schriftlichen Schuldanerkennung geschuldet werden, gelten ohne besonderes
+Anerkennungsverfahren als anerkannte Rechtstitel für das Alimenteninkasso.
+3 Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige
 kantonale Behörde gemäss der Zivilprozessordnung 6 , der Einführungsverordnung zum Lugano-Übereinkommen 7
 sowie der Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs 8 anerkennt.
-3
 
 § 22
 
@@ -533,17 +525,16 @@ von der zuständigen Behörde genehmigte Unterhaltsverträge (Art. 287 ZGB).
 Rechtstitel für die Alimentenbevorschussung, wenn sie von der Sozialbehörde der Politischen Gemeinde anerkannt
 worden sind; vorbehalten bleibt die Zuständigkeit des Kantons gemäss Art. 48 des Sozialhilfegesetzes.
 
-Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige
-kantonale Behörde gemäss der Zivilprozessordnung 9 , der Einführungsverordnung zum Lugano-Übereinkommen 10
-sowie der Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs 11 anerkennt.
-3
+3 Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige
 
+kantonale Behörde gemäss der Zivilprozessordnung 6 , der Einführungsverordnung zum Lugano-Übereinkommen 7
+sowie der Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs 8 anerkennt.
 § 24
 
 2. Höchstbetrag
 
 Der bevorschusste Betrag darf in keinem Fall die einfache maximale Waisenrente gemäss dem Bundesgesetz über die
-Alters- und Hinterlassenenversicherung 12 übersteigen.
+Alters- und Hinterlassenenversicherung 9 übersteigen.
 § 25
 
 3. Berechnung
@@ -551,20 +542,15 @@ a) allgemein
 
 1 Die Berechnung der Alimentenbevorschussung erfolgt grundsätzlich auf der Grundlage der Richtlinien für
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (AHV-Merkblatt 5.01).
-2
-
-Massgebend sind die jeweils gegenwärtig bestehenden Verhältnisse, umgerechnet auf ein Jahr.
-
-3 Der bevorschusste Betrag entspricht der Differenz zwischen den anrechenbaren Ausgaben und dem
-anrechenbaren Einkommen; vorbehalten bleibt § 24.
+2 Massgebend sind die jeweils gegenwärtig bestehenden Verhältnisse, umgerechnet auf ein Jahr.
+3 Der bevorschusste Betrag entspricht der Differenz zwischen den anrechenbaren Ausgaben und dem anrechenbaren
+Einkommen; vorbehalten bleibt § 24.
 
 § 26
 
 b) anrechenbare Ausgaben
 
-1
-
-Als anrechenbare Ausgaben gelten:
+1 Als anrechenbare Ausgaben gelten:
 
 1.
 
@@ -589,7 +575,7 @@ berücksichtigen;
 für Inhaberinnen und Inhaber von Wohneigentum:
 a)
 
-Hypothekarzinsen, mindestens jedoch der Eigenmietwert gemäss Art. 25 des Steuergesetzes;
+Hypothekarzinsen, mindestens jedoch der Eigenmietwert gemäss Art. 25 10 des Steuergesetzes;
 
 b)
 
@@ -625,13 +611,14 @@ allgemeiner Lebensbedarf des unterhaltsberechtigten Kindes; im übrigen erfolgt 
 Ausgaben und Einnahmen der Inhaberin beziehungsweise des Inhabers der elterlichen Gewalt.
 
 § 27
-1
+
+c) anrechenbares Einkommen
+
+1 Als anrechenbares Einkommen gilt:
 
 1.
 
-c) anrechenbares Einkommen
-Als anrechenbares Einkommen gilt:
-Netto-Erwerbseinkommen, nach Abzug der Sozialversicherungs-Beiträge sowie eines Freibetrages von Fr. 1500.-;
+Netto-Erwerbseinkommen, nach Abzug der Sozialversicherungs-Beiträge sowie eines Freibetrages von Fr. 1500.–;
 
 2.
 
@@ -651,8 +638,8 @@ die Krankenversicherung;
 
 Entschädigungen gemäss Abs. 2.
 
-2 Erwerbstätige Kinder oder andere erwerbstätige Personen, die im gleichen Haushalt wie die gesuchstellende
-Person leben, haben die von ihnen verursachten Kosten und beanspruchten Dienstleistungen, insbesondere für die
+2 Erwerbstätige Kinder oder andere erwerbstätige Personen, die im gleichen Haushalt wie die gesuchstellende Person
+leben, haben die von ihnen verursachten Kosten und beanspruchten Dienstleistungen, insbesondere für die
 Haushaltführung, abzugelten; die Berechnung der Abgeltung richtet sich nach den Richtlinien der Schweizerischen
 Konferenz für Sozialhilfe.
 
@@ -675,16 +662,20 @@ Information der Wohnsitzgemeinde
 Die zuständige Direktion hat die Sozialbehörde der Wohnsitzgemeinde über die Gewährung, Anpassung oder
 Aufhebung der Leistung von direkter wirtschaftlicher Sozialhilfe für anerkannte Flüchtlinge zu informieren.
 IV.
-§ 30
 
 RÜCKERSTATTUNG
+
+§ 30
+
 Verzinsung
 
 Unrechtmässig bezogene Sozialhilfe ist ab Bezug mit 5 Prozent je Jahr zu verzinsen.
 V.
-§ 31
 
 VERFAHREN
+
+§ 31
+
 Geheimhaltungspflicht
 1. Grundsatz
 
@@ -702,21 +693,63 @@ Akontozahlungen der Gemeinden
 
 1 Die Politischen Gemeinden haben für Beiträge und Gemeindeleistungen gemäss Art. 54 Abs. 2 und Art. 57 Abs. 2
 des Sozialhilfegesetzes dem Kanton Akontozahlungen zu leisten.
-2 Die Akontozahlungen sind von den Politischen Gemeinden jeweils auf die Jahresmitte und auf das Jahresende hin
-zu leisten; die Höhe der Akontozahlungen ist von der Finanzverwaltung gestützt auf die bisherigen Aufwendungen des
+2 Die Akontozahlungen sind von den Politischen Gemeinden jeweils auf die Jahresmitte und auf das Jahresende hin zu
+leisten; die Höhe der Akontozahlungen ist von der Finanzverwaltung gestützt auf die bisherigen Aufwendungen des
 Kantons unter Berücksichtigung der Einwohnerzahlen gemäss der kantonalen Einwohnerstatistik vom 31. Dezember des
 vorangehenden Jahres zu berechnen.
 
 VI.
-§ 34
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNG
+
+§ 34
+
 Rechtskraft
 
+1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+2 Sie tritt auf den 1. Januar 1998 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+
+Endnoten
 1
 
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+A 1997, 1045, 1538
 
 2
 
-Sie tritt auf den 1. Januar 1998 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+NG 761.1
+
+3
+
+NG 151.11
+
+4
+
+SR 210
+
+5
+
+SR 831.301
+
+6
+
+NG 262.1
+
+7
+
+NG 271.5
+
+8
+
+NG 271.1
+
+9
+
+SR 831.10
+
+10
+
+heute Art. 24 des Steuergesetzes, NG 521.1
+
+11
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1736, A 2007, 5; in Kraft seit 1. Januar 2007
