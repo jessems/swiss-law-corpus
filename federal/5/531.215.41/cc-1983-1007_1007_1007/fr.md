@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de carburants et combustibles liquides"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20020101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,14 @@ de carburants et combustibles liquides
 
 531.215.41
 
-du 6 juillet 1983 (Etat le 4 septembre 2001)
+du 6 juillet 1983 (Etat le 2 août 2006)
 
 Le Conseil fédéral suisse,
-vu les art. 8, 27, 52 et 55 de la loi du 8 octobre 19821
-sur l’approvisionnement du pays (LAP);
-vu les art. 42, al. 3, et 71, al. 1, de la loi fédérale du 1er octobre 1925
-sur les douanes2 (LD),
+vu les art. 8, 27, 52 et 55 de la loi du 8 octobre 1982 sur l’approvisionnement du pays
+(LAP)1,
+vu les art. 42, al. 3, et 71, al. 1, de la loi fédérale du 1er octobre 1925 sur les douanes
+(LD)2,
 arrête:
-
 Art. 1
 
 Principe
@@ -40,7 +39,6 @@ Numéro du tarif douanier3
 3010
 4010
 5010
-6010
 9110
 9910
 ex
@@ -51,20 +49,19 @@ ex
 
 ex
 ex
-ex
 
-6090
 9190
 9990
 2709.
+
 0010
 0090
 
 Désignation de la marchandise
 
-Huiles et autres produits provenant de la distillation des goudrons
-de houille de haute température; produits analogues dans lesquels
-les constituants aromatiques prédominent en poids par rapport aux
+Huiles et autres produits provenant de la distillation des goudrons de
+houille de haute température; produits analogues dans lesquels les
+constituants aromatiques prédominent en poids par rapport aux
 constituants non aromatiques:
 – destinés à être utilisés comme carburant:
 – – benzol (benzène)
@@ -74,7 +71,6 @@ constituants non aromatiques:
 – – autres mélanges d’hydrocarbures aromatiques distillant 65 %
 ou plus de leur volume (y compris les pertes) à 250° C d’après
 la méthode ASTM D 86
-– – phénols
 – – huiles de créosote
 – – autres
 – pour le chauffage:
@@ -82,7 +78,6 @@ la méthode ASTM D 86
 – – autres mélanges d’hydrocarbures aromatiques distillant 65 %
 ou plus de leur volume (y compris les pertes) à 250° C d’après
 la méthode ASTM D 86
-– – phénols
 – – huiles de créosote
 – – autres
 Huiles brutes de pétrole ou de minéraux bitumineux:
@@ -137,7 +132,6 @@ ex
 6010
 7010
 9010
-2905.
 
 2
 
@@ -186,8 +180,8 @@ Hydrocarbures acycliques:
 Hydrocarbures cycliques:
 – destinés à être utilisés comme carburant:
 – – cyclohexane, cyclanique, cyclénique ou cycloterpénique
-– – autres hydrocarbures cyclaniques, cycléniques ou cycloterpé
-niques
+– – autres hydrocarbures cyclaniques, cycléniques ou
+cycloterpéniques
 – – benzène
 – – toluène
 – – o-xylène
@@ -197,20 +191,18 @@ niques
 – – éthylbenzène
 – – cumène
 – – autres
-Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés
-ou nitrosés:
-– destinés à être utilisés comme carburant:
 
 Réserves obligatoires de carburants et combustibles liquides
 
 Numéro du tarif douanier
 
+2905.
+
 1110
 1210
 1410
-1510
 1610
-1910
+1920
 2110
 2210
 2910
@@ -219,16 +211,17 @@ Numéro du tarif douanier
 1910
 2010
 3010
-4210
 4310
-4410
+4420
 4910
 5010
 6010
-3807.
 ex
 
+3807.
+
 0000
+
 3811.
 
 9010
@@ -241,31 +234,31 @@ ex
 
 Désignation de la marchandise
 
+Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés
+ou nitrosés:
+– destinés à être utilisés comme carburant:
 – – monoalcools saturés:
 – – – méthanol (alcool méthylique)
 – – – propane-1-ol (alcool propylique) et propane-2-ol
-(alcool iso propylique)
-– – – – autres butanols
-– – – – pentanol (alcool amylique) et ses isomères
-– – – – octanol (alcool octylique) et ses isomères
-– – – – autres
-– – – monoalcools non saturés:
-– – – – alcool allylique
-– – – – alcools terpéniques acycliques
-– – – – autres
+alcool iso propylique)
+– – – autres butanols
+– – – octanol (alcool octylique) et ses isomères
+– – – autres
+– – monoalcools non saturés:
+– – – alcool allylique
+– – – alcools terpéniques acycliques
+– – – autres
 Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols,
 peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones
 (de constitution chimique définie ou non), et leurs dérivés
 halogénés, sulfonés, nitrés ou nitrosés:
 – destinés à être utilisés comme carburant:
-– – éthers acycliques et leurs dérivés halogénés, sulfonés, nitrés ou
-nitrosés, autres que l’éther diéthylique
+– – éthers acycliques et leurs dérivés halogénés, sulfonés, nitrés
+ou nitrosés, autres que l’éther diéthylique
 – – éthers aromatiques et leurs dérivés halogénés, sulfonés, nitrés
 et nitrosés
 – – éthers cyclaniques, cycléniques, cycloterpéniques et leurs
 dérivés halogénés, sulfonés, nitrés ou nitrosés
-– – éthers monométhyliques de l’éthylène glycol ou du diéthylène
-glycol
 – – éthers monobutyliques de l’éthylène glycol ou du diéthylène
 glycol
 – – autres éthers monoalkyliques de l’éthylène glycol ou du
@@ -312,12 +305,13 @@ produits naturels), non dénommés ni compris ailleurs:
 – produits destinés à être utilisés comme carburant.4
 
 2 L’Office central suisse pour l’importation des carburants et combustibles liquides
+
 «Carbura» est compétent pour octroyer l’autorisation. Il agit sur mandat de l’Office
 fédéral pour l’approvisionnement économique du pays (Office fédéral).
 3 ...5
 4 Les quantités de marchandises n’excédant pas 20 kg bruts peuvent être importées
-sans permis.
 
+sans permis.
 Art. 2
 
 Procédure d’autorisation
@@ -334,18 +328,20 @@ Conditions dont dépend l’octroi des permis
 1 L’octroi de permis individuels ou d’une licence générale est subordonné à la con-
 
 clusion et à l’exécution d’un contrat aux termes duquel l’importateur s’engage à
-constituer à l’intérieur du territoire douanier suisse, pour la durée du contrat, une réserve obligatoire de carburants et de combustibles liquides.
+constituer à l’intérieur du territoire douanier suisse, pour la durée du contrat, une
+réserve obligatoire de carburants et de combustibles liquides.
 2 Des permis individuels ou des licences générales pour l’importation de marchan-
 
-dises non soumises au stockage obligatoire (art. 5) peuvent être octroyés si l’importateur s’engage par écrit à assumer les mêmes charges financières que celles qui résulteraient pour lui d’un contrat de stockage.
+dises non soumises au stockage obligatoire (art. 5) peuvent être octroyés si l’importateur s’engage par écrit à assumer les mêmes charges financières que celles qui
+résulteraient pour lui d’un contrat de stockage.
 Art. 4
 
 Retrait et refus de permis individuels ou de licences générales
 
 L’Office fédéral peut, de son propre chef ou sur proposition de Carbura, retirer ou
-refuser des permis individuels ou des licences générales lorsque l’importateur enfreint ou ne remplit pas les conditions liées à l’octroi du permis ou de la licence générale, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation
+refuser des permis individuels ou des licences générales lorsque l’importateur enfreint ou ne remplit pas les conditions liées à l’octroi du permis ou de la licence
+générale, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation
 de constituer de telles réserves.
-
 4
 
 5
@@ -354,11 +350,12 @@ de constituer de telles réserves.
 4
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 1987 (RO 1987 2338). Mis à jour selon
-l’art. 3 ch. 5 de l’O du 25 oct. 1995 (RO 1995 4932) et le ch. 6 de l’annexe à l’O
-du 3 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2091).
+l’art. 3 ch. 5 de l’O du 25 oct. 1995 (RO 1995 4932), le ch. 6 de l’annexe à l’O
+du 3 juillet 2001 (RO 2001 2091) et le ch. II 4 de l’annexe 4 à l’O du 28 juin 2006,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2995).
 Abrogé par le ch. I de l’O du 30 nov. 1987 (RO 1987 2338).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte
+de cette modification dans tout le présent texte.
 
 Réserves obligatoires de carburants et combustibles liquides
 
@@ -371,11 +368,11 @@ Volume et qualité des réserves obligatoires
 Après avoir consulté les milieux intéressés de l’économie, le DFE détermine:
 a.
 
-Les marchandises qui doivent être stockées;
+les marchandises qui doivent être stockées;
 
 b.
 
-Le volume et la qualité des réserves obligatoires affectées à la défense nationale économique et de celles qui sont destinées à pallier de graves pénuries,
+le volume et la qualité des réserves obligatoires affectées à la défense nationale économique et de celles qui sont destinées à pallier de graves pénuries,
 ainsi que les éléments permettant de calculer le volume des réserves obligatoires de chaque propriétaire.
 
 Art. 6
@@ -393,10 +390,10 @@ Obligation de déclarer
 
 DFE, de déclarer périodiquement la totalité de ses réserves (réserves obligatoires et
 stocks constitués sur une base volontaire) comprenant des marchandises mentionnées
-à l’article premier.
+à l’art. 1.
 2 Les raffineries doivent, conformément aux instructions de la Carbura, annoncer
-mensuellement les quantités de marchandises par preneur.7
 
+mensuellement les quantités de marchandises par preneur.7
 Art. 88
 Art. 9
 
@@ -407,12 +404,12 @@ Dispositions finales
 
 1.
 
-L’arrêté du Conseil fédéral du 7 juillet 19619 sur la constitution de réserves
-de carburants et de combustibles liquides;
+l’arrêté du Conseil fédéral du 7 juillet 19619 sur la constitution de réserves de
+carburants et de combustibles liquides;
 
 2.
 
-L’arrêté du Conseil fédéral du 8 février 195710 concernant le placement en
+l’arrêté du Conseil fédéral du 8 février 195710 concernant le placement en
 entrepôt privé, exempt d’intérêt, de carburants constituant des réserves obligatoires.
 
 3 La présente ordonnance entre en vigueur le 1er septembre 1983.

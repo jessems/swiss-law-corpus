@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20020101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,13 @@ obbligatorie di carburanti e combustibili liquidi
 
 531.215.41
 
-del 6 luglio 1983 (Stato 4 settembre 2001)
+del 6 luglio 1983 (Stato 2 agosto 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
 sull’approvvigionamento del Paese (LAP);
 visti gli articoli 42 capoverso 3 e 71 capoverso 1 della legge federale sulle dogane2 (LD),
 ordina:
-
 Art. 1
 
 Principio
@@ -39,7 +38,6 @@ Voce di tariffa3
 3010
 4010
 5010
-6010
 9110
 9910
 ex
@@ -50,12 +48,11 @@ ex
 
 ex
 ex
-ex
 
-6090
 9190
 9990
 2709.
+
 0010
 0090
 
@@ -72,7 +69,6 @@ quali i costituenti aromatici predominano in peso rispetto ai costituenti non ar
 – – altre miscele d’idrocarburi aromatici nei quali 65 per cento
 o più del loro volume (comprese le perdite) distilla a 250° C,
 secondo il metodo ASTM D 86
-– – fenoli
 – – oli di creosoto
 – – altri
 – per il riscaldamento:
@@ -80,7 +76,6 @@ secondo il metodo ASTM D 86
 – – altre miscele d’idrocarburi aromatici nei quali 65 per cento
 o più del loro volume (comprese le perdite) distilla a 250° C,
 secondo il metodo ASTM D 86
-– – fenoli
 – – oli di creosoto
 – – altri
 Oli greggi di petrolio o di minerali bituminosi:
@@ -93,7 +88,7 @@ RS 531
 2
 RS 631.0
 3
-RS 632.10 allegato
+RS 632.10, Allegato
 
 1
 
@@ -134,6 +129,7 @@ ex
 1110
 1210
 1410
+1610
 
 2
 
@@ -163,7 +159,7 @@ industriale
 – – – – petrolio
 – – – – olio Diesel
 – – – – altri
-– – – destinati ad altri usi:
+– – destinati ad altri usi:
 – – – – petrolio
 – – – – oli per il riscaldamento
 – – – – gasolio per la lavatura di gas greggi; «spikes» di gasolio
@@ -195,12 +191,11 @@ Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi:
 – – – propan-1-olo (alcole propilico) e propan-2-olo (alcole
 isopropilico)
 – – – altri butanoli
+– – – ottanolo (alcole ottilico) e suoi isomeri
 
 Scorte obbligatorie di carburanti e combustibili liquidi
 
-1510
-1610
-1910
+1920
 2110
 2210
 2910
@@ -209,16 +204,17 @@ Scorte obbligatorie di carburanti e combustibili liquidi
 1910
 2010
 3010
-4210
 4310
-4410
+4420
 4910
 5010
 6010
-3807.
 ex
 
+3807.
+
 0000
+
 3811.
 
 9010
@@ -232,8 +228,6 @@ ex
 
 531.215.41
 
-– – – pentanolo (alcole amilico) e suoi isomeri
-– – – ottanolo (alcole ottilico) e suoi isomeri
 – – – altri
 – – monoalcoli non saturi:
 – – – alcole allilico
@@ -250,7 +244,6 @@ derivati
 alogenati, solfonati, nitrati o nitrosi
 – – eteri aromatici e loro derivati alogenati, solfonati, nitrati o
 nitrosi
-– – eteri monometilici dell’etilenglicole o del dietilenglicole
 – – eteri monobulitici dell’etilenglicole o del dietilenglicole
 – – altri eteri monoalchilici dell’etilenglicole o del dietilenglicole
 – – altri
@@ -276,20 +269,19 @@ Leganti preparati per forme o per anime da fonderia; prodotti
 chimici e preparazioni delle industrie chimiche o delle industrie
 connesse (comprese quelle costituite da miscele di prodotti
 naturali), non nominati né compresi altrove:
-4
-– prodotti destinati a essere utilizzati come carburante.
+– prodotti destinati a essere utilizzati come carburante.4
 
-2 La Centrale svizzera per l’importazione di carburanti
+2 La Centrale svizzera per l’importazione di carburanti e di combustibili liquidi
 
-e di combustibili liquidi
 (CARBURA) è competente per il rilascio del permesso. Esso decide su mandato
 dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio federale).
 
 4
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 1987 (RU 1987 2338). Aggiornato giusta
-l’art. 3 n. 5 dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 4932) e il n. 6
-dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002 (RU 2001 2091).
+l’art. 3 n. 5 dell’O del 25 ott. 1995 (RU 1995 4932), il n. 6 dell’all. all’O del 3 lug. 2001
+(RU 2001 2091) ed il n. II 4 dell’all. 4 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2995).
 
 3
 
@@ -305,9 +297,10 @@ Art. 2
 Procedura
 
 1 Sono rilasciati permessi individuali.
-2 Udito il Dipartimento federale delle finanze (DFF), il Dipartimento federale del-
+2 Udito
 
-l’economia (DFE)6 può disporre che i permessi siano rilasciati giusta la procedura
+il Dipartimento federale delle finanze (DFF), il Dipartimento federale
+dell’economia (DFE)6 può disporre che i permessi siano rilasciati giusta la procedura
 della licenza generale.
 Art. 3
 
