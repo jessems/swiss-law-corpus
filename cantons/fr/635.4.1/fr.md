@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.1"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/26564/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5797"
 format: "pdf"
 ---
@@ -99,12 +99,10 @@ Imposition des véhicules – L
 4 Les minibus et les autocars sont imposés en fonction du nombre de places
 
 assises, siège du conducteur non compris.
+
 Art. 8
-
 Procédure
-
 1 La procédure de taxation et d’encaissement des impôts est déterminée par
-
 le Conseil d’Etat par voie d’ordonnance.
 2 L’Etat facture aux communes une quote-part aux frais de perception
 équivalente à celle de la rétrocession des impôts.
@@ -171,7 +169,7 @@ administratif.
 Art. 15
 Disposition pénale
 Celui qui contrevient aux dispositions des articles 13 et 14 de la présente
-loi est passible d’une amende de 10 à 1000 francs, qui est prononcée par le
+loi est passible d’une amende de 50 à 1000 francs, qui est prononcée par le
 préfet conformément à la procédure pénale.
 Art. 16
 Clause abrogatoire
@@ -402,7 +400,6 @@ assimilables
 
 12.–
 23.–
-
 7
 
 Imposition des véhicules – L
@@ -462,7 +459,6 @@ de sport :
 113.–
 158.–
 234.–
-
 8
 
 Imposition des véhicules – L
