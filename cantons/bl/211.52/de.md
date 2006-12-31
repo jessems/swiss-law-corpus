@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.52"
 title: "Vermessungs- und Kataster-Instruktion"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/10904/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/10905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2900"
 format: "pdf"
 ---
@@ -38,12 +38,11 @@ Allgem eine Bestimmungen
 
 2
 
-Weise bewirkten Eigentumsübergängen (Steigerung, Erbgang, Heirat, Expropriation usw.) im Fertigungsprotokoll Vormerkung genommen ist, soll der Gemeindeschreiber alsbald auch im Katasterbuch die erforderlichen Änderungen
-vornehmen, das heisst diejenigen Grundstücke, die ein im Katasterbuch schon
-eingetragener Eigentümer neu erworben hat, ihm zuschreiben und dabei angeben, von wem (Blattnummer des frühern Eigentümers) sie herrühren. Auf dem
-Blatt des frühern Eigentümers werden die fraglichen Grundstücke gestrichen, und
-es ist dabei anzugeben, an wen sie übergegangen sind (Blattnummer des neuen
-Eigentümers).
+Weise bewirkten Eigentumsübergängen (Steigerung, Erbgang, Heirat, Eintragung
+der Partnerschaft, Expropriation usw.) im Fertigungsprotokoll Vormerkung genommen ist, soll der Gemeindeschreiber alsbald auch im Katasterbuch die
+erforderlichen Änderungen vornehmen, das heisst diejenigen Grundstücke, die
+ein im Katasterbuch schon eingetragener Eigentümer neu erworben hat, ihm
+zuschreiben und dabei angeben, von wem (Blattnummer des frühern Eigentümers) sie herrühren.1 Auf dem Blatt des frühern Eigentümers werden die fraglichen Grundstücke gestrichen, und es ist dabei anzugeben, an wen sie übergegangen sind (Blattnummer des neuen Eigentümers).
 2
 Ist der neue Eigentümer im Katasterbuch noch nicht enthalten, so ist er bei
 diesem Anlasse neu einzutragen.
@@ -55,12 +54,12 @@ b.
 Nachführung in Gemeinden mit nachführungsfähigen Vermessungen und
 mit Grundbuch
 
-§ 671
+§ 672
 § 68
 Die Nachführung liegt folgenden Beamten ob:
 a. den Gemeindeschreibern für das Liegenschaftsverzeichnis und für das Katasterbuch, wofür die Vorschriften der §§ 69 und 70 zu beachten sind;
 b. den Grundbuchämtern für das Liegenschaftsverzeichnis und das Eigentümerverzeichnis nach Vorschrift der §§ 69 und 70;
-c. ...2
+c. ...3
 
 1
 
@@ -87,7 +86,7 @@ SR 211.432.23
 A 1913 I 535
 Aufgehoben am 12. Dezember 1995 (GS 32.364), mit Wirkung ab 1. Januar 1995 (rückwirkend).
 
-64 - 1.1.2000
+78 - 1.1.2007
 
 Die Vorschrift von lit. a gilt auch für die Gemeindeschreiber derjenigen Gemeinden, welche nachführungsfähige Vermessungen haben, für welche aber das
 Grundbuch noch nicht angelegt ist. An Hand der Eintragungen und Vormerke im
@@ -100,7 +99,9 @@ Person des Grundeigentümers vorliegt, von sich aus sofort auch nachzuführen
 
 1
 2
+3
 
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Aufgehoben am 12. Dezember 1995 (GS 32.364), mit Wirkung ab 1. Januar 1995 (rückwirkend).
 Aufgehoben am 1. Juni 1972 (GS 24.815) mit Wirkung ab 1. Januar 1973.
 
@@ -162,13 +163,6 @@ soll es den Vertrag an den Gemeindeschreiber behufs Ergänzung und Berichtigung 
 Das Grundbuchamt darf im Falle von Änderung in der Grundfläche die Eintragungen im Hauptbuch, im Liegenschaftsverzeichnis und Eigentümerverzeichnis
 erst vornehmen, wenn Mutationsplan und Mutationstabelle, ersterer von den
 Beteiligten als richtig anerkannt und unterzeichnet, vorliegen.
-§ 72
-1
-Die Vorschriften des § 71 gelten auch für die Gemeinden, welche zwar nach1
-
-Aufgehoben am 12. Dezember 1995 (GS 32.364), mit Wirkung ab 1. Januar 1995 (rückwirkend).
-
-64 - 1.1.2000
 
 § 73–771
 
@@ -189,6 +183,13 @@ Die Nachführung des Katasterbuches ist einzig Sache des Gemeindeschreibers.
 1
 
 § 80–852
+§ 72
+1
+Die Vorschriften des § 71 gelten auch für die Gemeinden, welche zwar nach1
+
+Aufgehoben am 12. Dezember 1995 (GS 32.364), mit Wirkung ab 1. Januar 1995 (rückwirkend).
+
+78 - 1.1.2007
 
 1
 2
@@ -212,4 +213,4 @@ Durch dieselbe wird die Vermessungs- und Katasterinstruktion vom 7. Mai 1913
 
 Vom Eidg. Justiz- und Polizeidepartement am 30. Juni 1920 genehmigt und im Amtsblatt vom 8. Juli 1920 veröffentlicht.
 
-64 - 1.1.2000
+78 - 1.1.2007
