@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.41"
 title: "Gesetz über die Denkmalpflege"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/117179/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21329"
 format: "pdf"
 ---
@@ -400,9 +400,9 @@ e
 
 vollstreckbaren Anordnungen, die ihr oder ihm gegenüber ergangen sind, nicht nachkommt.
 
-2 In schweren Fällen, insbesondere bei Verletzung von Vorschriften aus Gewinnsucht und bei Rückfall,
+2 In schweren Fällen, insbesondere bei Verletzung von Vorschriften aus Gewinnsucht und im
 
-kann die Busse bis auf 100 000 Franken erhöht und überdies auf Haft erkannt werden.
+Wiederholungsfall, kann auf Busse bis zu 100 000 Franken erkannt werden. [Fassung vom 14. 12. 2004]
 3 In leichten Fällen beträgt die Busse 50 Franken bis 1000 Franken.
 4 Eine Strafe entbindet nicht von der Verpflichtung zur Wiederherstellung des rechtmässigen Zustands
 
@@ -474,9 +474,9 @@ gestellt nach den Vorschriften dieses Gesetzes.
 Koordinationsgesetz keine Anwendung.
 Art. 40
 Voraussetzungen für die behördliche Unterschutzstellung
-Bis zum 31. Dezember 2004 gilt die Voraussetzung für die behördliche Unterschutzstellung gemäss Artikel
-15 Absatz 2 Buchstabe a nur für unbewegliche Denkmäler, die in Gemeinden oder Bauzonen liegen, für
-die Bauinventare gemäss Artikel 10 bereits erstellt worden sind.
+Bis zum 31. Dezember 2004 gilt die Voraussetzung für die behördliche Unterschutzstellung gemäss
+Artikel 15 Absatz 2 Buchstabe a nur für unbewegliche Denkmäler, die in Gemeinden oder Bauzonen
+liegen, für die Bauinventare gemäss Artikel 10 bereits erstellt worden sind.
 Art. 41
 Änderung eines Erlasses
 Das Baugesetz vom 9. Juni 1985 [BSG 721.0] (BauG) wird wie folgt geändert:
@@ -500,3 +500,6 @@ genehmigt
 Anhang
 8.9.1999 G
 BAG 00–123, in Kraft am 1. 1. 2001
+Änderung
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
