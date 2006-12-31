@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/114375/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/114389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -1110,7 +1110,7 @@ Verträgen der Universität.
 Art. 78
 Strafbestimmung
 Wer unbefugt eine Einrichtung als Universität bezeichnet oder einen Titel gemäss Artikel 4 führt, wird mit
-Busse oder Haft bestraft.
+Busse [Fassung vom 14. 12. 2004] bestraft.
 Art. 78a [Eingefügt am 8. 9. 2004]
 Disziplinarrecht
 1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt das Statut das Disziplinarrecht der
@@ -1250,3 +1250,5 @@ BAG 01–43, in Kraft am 1. 9. 2001
 über die deutschsprachige Pädagogische Hochschule, BAG 05–65 (Art. 81), in Kraft am 1. 9. 2005
 5.6.2005 G
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007

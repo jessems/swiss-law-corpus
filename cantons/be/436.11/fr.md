@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/114375/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/114389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -1151,7 +1151,7 @@ contrats de droit public conclus par l'Université.
 Art. 78
 Disposition pénale
 Toute personne qui confère sans autorisation le titre d'université à une institution ou s'arroge un titre
-relevant de l'article 4 est punie des arrêts ou de l'amende.
+relevant de l'article 4 est punie de l'amende [Teneur du 14. 12. 2004] .
 Art. 78a [Introduit le 8. 9. 2004]
 Droit disciplinaire
 1 Afin d’assurer le bon fonctionnement de l’Université, les statuts prévoient des règles disciplinaires.
@@ -1253,7 +1253,9 @@ l’Université n’entreront jamais en vigueur puisqu’ils sont abrogés par l
 
 4. L'article 82, chiffre 1 concernant la modification de la loi du 7 février 1954 sur l'Université entre en
 vigueur comme suit:
-a) Le 1er septembre 1997: abrogation de l'article premier et de l'article 2, 1er , 2e , 4e et 5e
+a
+
+Le 1er septembre 1997: abrogation de l'article premier et de l'article 2, 1er , 2e , 4e et 5e
 alinéas, de l'article 3 et de l'article 4, 1er et 4e alinéas, de l'article 5 à l'article 10, de
 l'article 12 à l'article 16, de l'article 18, de l'article 21 à l'article 25, de l'article 27, de
 l'article 28a, 1er et 3e alinéas, de l'article 28b, de l'article 29, de l'article 30, 1er et 3e
@@ -1261,12 +1263,19 @@ alinéas, de l'article 31, 1er alinéa, chiffres 1, 2, 4, 5 et 7 à 10, de l'art
 l'article 32 et de l'article 33, lettres a à d et f, de l'article 33a, de l'article 34 à l'article 36,
 de l'article 36a, de l'article 37, de l'article 38, de l'article 38a, de l'article 39 à l'article 43a,
 1er , 2e et 4e alinéas, de l'article 44 à l'article 48.
-b) Le 1er septembre 1998: abrogation de l'article 11, de l'article 18a, de l'article 19 et de
+
+b
+
+Le 1er septembre 1998: abrogation de l'article 11, de l'article 18a, de l'article 19 et de
 l'article 20, de l'article 28, de l'article 28a, 2e alinéa, de l'article 30, 2e alinéa, de l'article
 31, 1er alinéa, chiffre 6 et de l'article 43a, 3e alinéa.
-c) L'entrée en vigueur du nouveau titre et l'abrogation de l'article 2, 3e alinéa, de l'article 4,
+
+c
+
+L'entrée en vigueur du nouveau titre et l'abrogation de l'article 2, 3e alinéa, de l'article 4,
 2e et 3e alinéas, de l'article 31, 1er alinéa, chiffre 3 et de l'article 33, lettre e seront fixées
 par arrêté séparé.
+
 Dispositions transitoires
 1. Lors de sa séance constitutive, le sénat adopte à l'intention du Conseil-exécutif les propositions
 de nomination pour le recteur ou la rectrice et les vice-recteurs ou les vice-rectrices,
@@ -1300,5 +1309,7 @@ ROB 03–114 (art. 69); L sur la Haute école spécialisée bernoise (LHESB); en
 8.9.2004 L
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 5.6.2005 L
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
