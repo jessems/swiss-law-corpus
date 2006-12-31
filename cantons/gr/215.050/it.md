@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/49042/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49043/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -42,41 +42,43 @@ Art.
 Limite
 a) Prestazioni
 
-I contributi al mantenimento vengono anticipati al massimo fino a un importo di 708 franchi al mese per ogni figlio.
+I contributi al mantenimento vengono anticipati al massimo fino a un importo di 718 franchi al mese per ogni figlio.
 Art.
+1
 
 4 9
 
 b) Diritto
 
-1 Il diritto all'anticipo di contributi al mantenimento sussiste soltanto nella misura in cui insieme con i contributi anticipati
+10 Il diritto all'anticipo di contributi al mantenimento sussiste soltanto nella misura in cui insieme con i contributi
 
-non vengano superati i seguenti limiti di reddito:
+anticipati non vengano superati i seguenti limiti di reddito:
 a)
 
-per il genitore solo e non soggetto all'obbligo di contributo un reddito annuo lordo di 42 482 franchi più 7 089 franchi
+per il genitore solo e non soggetto all'obbligo di contributo un reddito annuo lordo di 43 092 franchi più 7 191 franchi
 per ogni altro figlio avente diritto al mantenimento;
 
 b)
 
 per il genitore non soggetto all'obbligo di contributo, coniugato o vivente in un rapporto simile al matrimonio, un
-reddito annuo lordo composto dal reddito proprio e da quello del partner di 56 661 franchi più 7 089 franchi per
+reddito annuo lordo composto dal reddito proprio e da quello del partner di 57 474 franchi più 7 191 franchi per
 ogni altro figlio avente diritto al mantenimento;
 
 c)
 
-per l'orfano di un genitore un reddito annuo lordo di 14 179 franchi.
+per l'orfano di un genitore un reddito annuo lordo di 14 382 franchi.
 
 2 Se il genitore non soggetto all'obbligo di contributo o il suo partner deve provvedere al mantenimento di figli, di cui non
 
 ha la custodia, il limite di reddito viene aumentato dell'importo degli alimenti effettivi.
-10 Un decimo di quella parte della sostanza netta complessiva che supera la franchigia di 70 841 franchi viene
-aggiunto al reddito.
 3
 
+11 Un decimo di quella parte della sostanza netta complessiva che supera la franchigia di 71 858 franchi viene
+
+aggiunto al reddito.
 Art.
 
-5 11
+5 12
 
 c) Basi di computo
 
@@ -87,7 +89,7 @@ gli utili, costi di sostentamento dei figli, esborsi professionali nell'ambito d
 d'assicurazione sociale deducibili giusta il diritto fiscale cantonale.
 2 Viene considerata sostanza netta determinante l'intera sostanza mobile e immobile dopo deduzione dei debiti.
 3 Il reddito e la sostanza del figlio vengono aggiunti a quelli del genitore non soggetto all'obbligo di contributo.
-4 Per l'interpretazione di questioni controverse giusta il capoverso 1 fa stato per analogia il diritto fiscale cantonale. 12
+4 Per l'interpretazione di questioni controverse giusta il capoverso 1 fa stato per analogia il diritto fiscale cantonale. 13
 
 Art.
 
@@ -188,11 +190,11 @@ contributi anticipati che non possono essere riscossi dall'altro genitore.
 ultimi 20 anni prima della successione, nella misura in cui egli si sia arricchito in seguito a tale eredità.
 Art.
 
-12 13
+12 14
 
 Consulenza
 
-Il Dipartimento di giustizia, polizia e sanità emana istruzioni e presta consulenza ai comuni nell'esecuzione della
+Il Dipartimento dell'economica pubblica e socialità emana direttive e offre consulenza ai comuni nell'esecuzione della
 presente ordinanza.
 Art.
 
@@ -203,7 +205,7 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1o gennaio 1987.
 2 A tal data viene abrogata l'ordinanza del 27 settembre 1977 sull'anticipazione di contributi per il mantenimento di figli
 
-minorenni. 14
+minorenni. 15
 Note finali
 1
 
@@ -235,7 +237,7 @@ RS 210
 
 8
 
-Testo giusta DG del 14 dic. 2004; entra in vigore il 1° gen. 2005
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
 9
 
@@ -243,20 +245,25 @@ Testo giusta DG del 14 dic. 2004; entra in vigore il 1° gen. 2005
 
 10
 
-Testo giusta DG del 14 dic. 2004; entra in vigore il 1° gen. 2005
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
 11
 
-Testo art. 5 e 8 cpv. 1 giusta DGC del 29 nov. 1995; vedi nota all'art. 1
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
 12
 
-CSC 720.000
+Testo art. 5 e 8 cpv. 1 giusta DGC del 29 nov. 1995; vedi nota all'art. 1
 
 13
 
-Testo giusta DGC 3 mar. 1994; M del 1o giu. 1993, 198, PGC, 1993/94, 325 e 883
+CSC 720.000
 
 14
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di atti normativi del Gran Consiglio in relazione alla
+riorganizzazione dell'Amministrazione cantonale; AGS 2006, FUC 4266; entrato in vigore il 1° gen. 2007
+
+15
 
 AGS 1977, 199 (non tradotto)
