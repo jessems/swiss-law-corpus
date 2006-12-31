@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410"
 title: "Loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)"
 short: "LDFR"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20040701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur le droit foncier rural
 211.412.11
 
 (LDFR)
-du 4 octobre 1991 (Etat le 1er juin 2004)
+du 4 octobre 1991 (Etat le 27 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 22ter, 31octies, et 64 de la constitution1, 2
+vu les art. 22ter, 31octies, et 64 de la constitution1,2
 vu le message du Conseil fédéral du 19 octobre 19883,
 arrête:
 
@@ -78,7 +78,7 @@ FF 1988 III 889
 
 211.412.11
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
 Section 2
 
@@ -219,7 +219,7 @@ le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
 211.412.11
 Art. 7
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
 Entreprise agricole; en général
 
@@ -230,7 +230,6 @@ conditions d’exploitation usuelles dans le pays, au moins trois quarts d’une
 main-d’œuvre standard. Le Conseil fédéral fixe, conformément au droit agraire, les
 facteurs et les valeurs servant au calcul de l’unité de main-d’œuvre standard.8
 2 Aux mêmes conditions, les entreprises d’horticulture productrice sont assimilées à
-
 des entreprises agricoles.
 3 Pour apprécier s’il s’agit d’une entreprise agricole, on prendra en considération les
 
@@ -311,11 +310,18 @@ applicable aux hypothèques de premier rang, correspond au revenu d’une entrep
 ou d’un immeuble agricole exploité selon les usages du pays. Le revenu et le taux
 sont fixés d’après une moyenne pluriannuelle (période de calcul).
 2 Le Conseil fédéral règle le mode et la période de calcul, ainsi que les modalités de
+
 l’estimation.
 3 Les surfaces, bâtiments et installations, ainsi que les parties de ceux-ci qui ne sont
 
 pas utilisés à des fins agricoles (parties non agricoles) sont pris en compte dans
 l’estimation à la valeur de rendement découlant de leur usage non agricole.12
+Art. 10a13
+
+Partenariat enregistré
+
+Les dispositions de la présente loi relatives aux conjoints et au logement familial
+s’appliquent par analogie aux partenaires enregistrés.
 
 Titre 2
 Restrictions de droit privé dans les rapports juridiques
@@ -335,6 +341,23 @@ en paraît capable.
 
 lui-même ou si celui qui la demande ne paraît pas capable de l’exploiter, tout héritier
 réservataire peut en demander l’attribution.
+
+12
+
+13
+
+Introduit par le ch. II de la LF du 20 mars 1998 (RO 2000 2042; FF 1996 III 485).
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
+Introduit par le ch. 9 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
+depuis le 1er janv. 2007 (RS 211.231).
+
+5
+
+211.412.11
+
+Dispositions complémentaires et d’exécution du CC
+
 3 Si l’entreprise agricole est attribuée à un héritier autre que le conjoint survivant,
 celui-ci peut demander, en l’imputant sur ses droits, la constitution d’un usufruit sur
 un appartement ou d’un droit d’habitation, si les circonstances le permettent. Les
@@ -349,18 +372,6 @@ Sursis au partage successoral
 
 maintenir la communauté héréditaire tant qu’il n’est pas possible de déterminer si un
 descendant reprend l’entreprise agricole pour l’exploiter lui-même.
-12
-
-Introduit par le ch. II de la LF du 20 mars 1998 (RO 2000 2042; FF 1996 III 485).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
-
-5
-
-211.412.11
-
-Dispositions complémentaires et d'exécution du CC
-
 2 Si, toutefois, un héritier légal remplit les conditions de l’exploitation à titre person-
 
 nel au moment de l’ouverture de la succession, l’entreprise doit lui être attribuée.
@@ -387,7 +398,8 @@ agricole.
 2 S’il existe dans une succession une participation à des rapports de propriété com-
 
 mune et que ceux-ci prennent fin par la mort d’un propriétaire commun, tout héritier
-peut demander de coopérer à la place du défunt à la liquidation de la propriété commune aux conditions auxquelles il pourrait invoquer l’attribution de l’entreprise agricole.
+peut demander de coopérer à la place du défunt à la liquidation de la propriété commune aux conditions auxquelles il pourrait invoquer l’attribution de l’entreprise
+agricole.
 Art. 15
 
 Biens meubles servant à l’exploitation; entreprise accessoire
@@ -396,11 +408,16 @@ non agricole
 1 L’héritier qui invoque l’attribution de l’entreprise agricole pour l’exploiter lui-
 
 même peut en outre demander l’attribution des biens meubles servant à l’exploitation (bétail, matériel, provisions, etc.).
-2 Si une entreprise accessoire non agricole est étroitement liée à une entreprise agri-
-
-cole, l’héritier qui invoque un droit à l’attribution peut exiger l’attribution des deux
+2 Si une entreprise accessoire non agricole est étroitement liée à une entreprise agricole, l’héritier qui invoque un droit à l’attribution peut exiger l’attribution des deux
 entreprises.
-Art. 1613
+
+6
+
+Droit foncier rural
+
+211.412.11
+
+Art. 1614
 Art. 17
 
 Imputation sur la part héréditaire
@@ -408,18 +425,6 @@ Imputation sur la part héréditaire
 1 L’entreprise agricole est imputée à la valeur de rendement sur la part de l’héritier
 
 qui exploite lui-même.
-
-13
-
-6
-
-Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4123 4126; FF 2002 4395).
-
-Droit foncier rural
-
-211.412.11
-
 2 Les biens meubles servant à l’exploitation sont imputés à la valeur qu’ils représen-
 
 tent pour ladite exploitation et l’entreprise accessoire non agricole à sa valeur
@@ -463,7 +468,18 @@ vataire prime celui des autres héritiers.
 2 Dans les autres cas, la situation personnelle des héritiers est déterminante pour
 
 l’attribution.
+
+14
+
+Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4123 4126; FF 2002 4395).
+
+7
+
+211.412.11
 Art. 21
+
+Dispositions complémentaires et d’exécution du CC
 
 Droit à l’attribution d’un immeuble agricole
 
@@ -476,14 +492,7 @@ d’exploitation de cette entreprise, usuel dans la localité.
 2 Les dispositions sur les entreprises agricoles relatives à l’augmentation de la valeur
 
 d’imputation et à la restriction de la liberté de disposer sont applicables par analogie.
-
-7
-
-211.412.11
-
-Dispositions complémentaires et d'exécution du CC
-
-Art. 2214
+Art. 2215
 Art. 23
 
 Garantie de l’exploitation à titre personnel; interdiction d’aliéner
@@ -528,13 +537,19 @@ de l’exploitation à titre personnel, mais au plus tard deux ans après qu’u
 exploitation a cessé.
 4 Le droit d’emption ne peut pas être invoqué lorsque:
 
-14
+a.
+
+15
 
 8
 
-a.
-
 un descendant entend reprendre l’entreprise agricole pour l’exploiter luimême et en paraît capable;
+Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4123 4126; FF 2002 4395).
+
+Droit foncier rural
+
+211.412.11
 
 b.
 
@@ -549,13 +564,6 @@ d.
 
 l’héritier aliène des immeubles ou parties d’immeubles agricoles avec
 l’approbation de l’autorité compétente en matière d’autorisation (art. 60).
-
-Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4123 4126; FF 2002 4395).
-
-Droit foncier rural
-
-211.412.11
 
 5 En cas de cessation de l’exploitation à titre personnel, par suite d’accident ou de
 
@@ -601,11 +609,12 @@ légal qui entend l’exploiter lui-même et en paraît capable, ou que
 b.
 
 la communauté héréditaire transfère l’entreprise agricole à un descendant du
-défunt, qui entend exploiter l’entreprise lui-même et en paraît capable ou que
+défunt, qui entend exploiter l’entreprise lui-même et en paraît capable ou
+que
 
 c.
 
-...15
+...16
 
 2 Si un droit d’emption est en concours avec un droit successoral à l’attribution
 
@@ -614,18 +623,7 @@ l’attribution.
 3 Si le défunt laisse des descendants mineurs, le droit d’emption ne peut être invoqué
 
 tant qu’il n’est pas possible de déterminer si un descendant peut reprendre l’entreprise pour l’exploiter lui-même.
-Art. 27
-
-Conditions et modalités
-
-1 Le droit d’emption peut être exercé aux conditions et modalités applicables au droit
-
-de préemption.
-2 Si le prix à payer pour exercer le droit d’emption selon les dispositions sur le droit
-
-de préemption ne suffit pas à couvrir le passif de la succession, le prix de reprise est
-augmenté en proportion, mais au maximum jusqu’à concurrence de la valeur vénale.
-15
+16
 
 Abrogée par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
 (RO 2003 4123 4126; FF 2002 4395).
@@ -633,8 +631,19 @@ Abrogée par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
 9
 
 211.412.11
+Art. 27
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
+
+Conditions et modalités
+
+1 Le droit d’emption peut être exercé aux conditions et modalités applicables au
+
+droit de préemption.
+2 Si le prix à payer pour exercer le droit d’emption selon les dispositions sur le droit
+
+de préemption ne suffit pas à couvrir le passif de la succession, le prix de reprise est
+augmenté en proportion, mais au maximum jusqu’à concurrence de la valeur vénale.
 
 Section 3
 
@@ -673,11 +682,15 @@ c.
 le classement dans une zone à bâtir, sauf s’il s’agit d’un immeuble agricole
 qui reste assujetti au droit foncier rural (art. 2, al. 2, let. a);
 
-d.16 le passage d’un usage agricole à un usage non agricole; n’est pas considéré
+d.17 le passage d’un usage agricole à un usage non agricole; n’est pas considéré
 comme tel le fait que, lors de la cessation de l’exploitation, l’héritier qui
 l’avait reprise selon l’art. 28 et exploité lui-même durant dix ans au moins
 garde un appartement faisant partie de l’entreprise.
 2 Déterminent le moment de l’aliénation:
+
+17
+
+10
 
 a.
 
@@ -692,30 +705,25 @@ c.
 l’introduction de la procédure de classement d’un immeuble agricole dans
 une zone à bâtir;
 
-d.
-
-en cas de désaffectation, l’acte qui permet à l’ayant droit un usage non agricole, ou le fait du propriétaire qui modifie l’usage.
-
-Art. 30
-
-Exigibilité
-
-Le droit au gain est exigible:
-a.
-
-16
-
-10
-
-en cas de vente ou d’expropriation, à l’exigibilité de la contreprestation que
-le vendeur ou l’exproprié peut réclamer;
-
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
 le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
 
 Droit foncier rural
 
+d.
+
+Art. 30
+
 211.412.11
+
+en cas de désaffectation, l’acte qui permet à l’ayant droit un usage non agricole, ou le fait du propriétaire qui modifie l’usage.
+Exigibilité
+
+Le droit au gain est exigible:
+a.
+
+en cas de vente ou d’expropriation, à l’exigibilité de la contreprestation que
+le vendeur ou l’exproprié peut réclamer;
 
 b.
 
@@ -765,7 +773,13 @@ ont précédé ou suivi l’aliénation ou dans les cinq ans qui ont suivi l’e
 3 Les cohéritiers conservent leur droit au gain lorsque les immeubles restants ou les
 
 immeubles acquis en remploi sont aliénés.
+
+11
+
+211.412.11
 Art. 33
+
+Dispositions complémentaires et d’exécution du CC
 
 Déduction pour les réparations et les rénovations de bâtiments
 et d’installations
@@ -777,13 +791,6 @@ qui les comprend provient de la même succession et reste sa propriété.
 2 Sont pris en considération le montant nécessaire au moment de l’aliénation, ainsi
 
 que celui que le propriétaire a dépensé dans les cinq ans qui ont précédé celle-ci.
-
-11
-
-211.412.11
-
-Dispositions complémentaires et d'exécution du CC
-
 3 Si, pour assurer le maintien de l’usage agricole, l’héritier construit un nouveau
 
 bâtiment ou une installation en remploi, il peut déduire du prix d’aliénation le montant utilisé pour les constructions.
@@ -804,18 +811,27 @@ prise ou de l’immeuble, faire annoter au registre foncier une inscription prov
 du droit de gage sans indication du montant du gage. L’inscription provisoire a pour
 effet que le droit de gage, pour le cas de sa détermination ultérieure, aura pris naissance au moment de l’annotation.
 3 L’annotation est opérée sur réquisition unilatérale de l’ayant droit. Le conservateur
-
 du registre foncier avise le propriétaire de l’annotation à laquelle il a procédé.
 4 L’inscription provisoire est caduque lorsque le cohéritier ne demande pas l’inscrip-
 
 tion définitive du droit de gage dans les trois mois qui suivent le moment où il a eu
-connaissance de l’aliénation de l’entreprise ou de l’immeuble. Pour le reste, les dispositions du code civil17 sur l’hypothèque légale des artisans et des entrepreneurs
+connaissance de l’aliénation de l’entreprise ou de l’immeuble. Pour le reste, les dispositions du code civil18 sur l’hypothèque légale des artisans et des entrepreneurs
 sont applicables.
 Art. 35
 
 Suppression ou modification du droit au gain
 
 Le droit légal au gain peut être supprimé ou modifié par convention écrite.
+
+18
+
+12
+
+RS 210
+
+Droit foncier rural
+
+211.412.11
 
 Chapitre 2
 Fin de la propriété collective (propriété de plusieurs)
@@ -828,19 +844,10 @@ Droit à l’attribution; principe
 
 prise agricole prennent fin, chacun des propriétaires communs ou des copropriétaires
 peut demander que l’entreprise agricole lui soit attribuée s’il entend l’exploiter luimême et en paraît capable.
-2 Si les rapports contractuels de propriété commune ou de copropriété sur un
+2 Si
+
+les rapports contractuels de propriété commune ou de copropriété sur un
 immeuble agricole prennent fin, chacun des propriétaires communs ou des copropriétaires peut demander que l’immeuble lui soit attribué lorsque:
-
-17
-
-12
-
-RS 210
-
-Droit foncier rural
-
-211.412.11
-
 a.
 
 il est propriétaire d’une entreprise agricole ou dispose économiquement
@@ -851,9 +858,9 @@ b.
 l’immeuble est situé dans le rayon d’exploitation de cette entreprise, usuel
 dans la localité.
 
-3 Les dispositions des art. 242 et 243 du code civil18, destinées à protéger le conjoint,
-
+3 Les dispositions des art. 242 et 243 du code civil19, destinées à protéger le conjoint,
 sont réservées.
+
 Art. 37
 
 Valeur d’imputation
@@ -872,14 +879,30 @@ b.
 pour un immeuble agricole:
 1. le double de la valeur de rendement pour le sol,
 2. les coûts de construction moins les amortissements, mais au moins le
-double de la valeur de rendement, pour les bâtiments et installations.19
+double de la valeur de rendement, pour les bâtiments et installations.20
 
 2 Lorsque les rapports de propriété commune ou de copropriété entre conjoints qui
 
-sont soumis au régime de la participation aux acquêts prennent fin, l’art. 213 du code
-civil20 sur l’augmentation de la valeur de rendement est réservé.
+sont soumis au régime de la participation aux acquêts prennent fin, l’art. 213 du
+code civil21 sur l’augmentation de la valeur de rendement est réservé.
 3 Lorsque le régime matrimonial de la communauté de biens prend fin, la valeur
 d’imputation peut être augmentée de manière appropriée si les circonstances particulières prévues à l’art. 213 du code civil le justifient.
+
+19
+20
+21
+
+RS 210
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
+RS 210
+
+13
+
+211.412.11
+
+Dispositions complémentaires et d’exécution du CC
+
 4 En cas d’aliénation ultérieure, les propriétaires communs ou les copropriétaires
 
 auxquels l’entreprise ou l’immeuble agricole n’a pas été attribué ont droit au gain
@@ -899,20 +922,6 @@ Suppression et modification
 Les conventions sur la valeur d’imputation et celles qui suppriment ou modifient le
 droit à l’attribution doivent revêtir la forme authentique. Elles peuvent être annotées
 au registre foncier en cas de copropriété.
-18
-19
-20
-
-RS 210
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
-RS 210
-
-13
-
-211.412.11
-
-Dispositions complémentaires et d'exécution du CC
 
 Chapitre 3 Contrats d’aliénation
 Section 1
@@ -928,7 +937,7 @@ conjoint.
 2 S’il ne peut obtenir ce consentement ou si ce dernier lui est refusé sans motif vala-
 
 ble, il peut saisir le juge.
-3 L’art. 169 du code civil21, destiné à protéger le logement familial, est réservé.
+3 L’art. 169 du code civil22, destiné à protéger le logement familial, est réservé.
 
 Art. 41
 
@@ -941,9 +950,22 @@ régi par les dispositions sur le droit au gain des cohéritiers.
 2 Si une entreprise ou un immeuble agricole est aliéné à un prix inférieur à la valeur
 
 vénale sans qu’un droit au gain ait été convenu, les dispositions sur les rapports et la
-réduction (art. 626 à 632 et 522 à 533 CC22 ), destinées à protéger les héritiers, sont
+réduction (art. 626 à 632 et 522 à 533 CC23 ), destinées à protéger les héritiers, sont
 réservées. Les actions correspondantes se prescrivent à partir de l’exigibilité du gain
 (art. 30).
+
+22
+23
+
+14
+
+RS 210
+RS 210
+
+Droit foncier rural
+
+211.412.11
+
 3 L’aliénateur peut convenir d’un droit de réméré avec l’acquéreur pour le cas où
 
 celui-ci cesserait d’exploiter lui-même. Si l’aliénateur décède et que l’acquéreur
@@ -959,14 +981,7 @@ Objet et rang
 
 1 En cas d’aliénation d’une entreprise agricole, les parents de l’aliénateur mention-
 
-nés ci-après ont, dans l’ordre, un droit de préemption sur celle-ci lorsqu’ils entendent
-l’exploiter eux-mêmes et en paraissent capables:
-
-21
-22
-
-14
-
+nés ci-après ont, dans l’ordre, un droit de préemption sur celle-ci lorsqu’ils entendent l’exploiter eux-mêmes et en paraissent capables:
 1.
 
 chaque descendant;
@@ -977,21 +992,14 @@ chacun des frères et sœurs et leurs enfants, lorsque l’aliénateur a acquis
 l’entreprise en totalité ou en majeure partie de ses père et mère ou dans leur
 succession depuis moins de 25 ans.
 
-RS 210
-RS 210
-
-Droit foncier rural
-
-211.412.11
-
 2 En cas d’aliénation d’un immeuble agricole, chacun des descendants de l’aliéna-
 
 teur a un droit de préemption sur l’immeuble, lorsqu’il est propriétaire d’une entreprise agricole ou qu’il dispose économiquement d’une telle entreprise et que
 l’immeuble est situé dans le rayon d’exploitation de cette entreprise, usuel dans la
 localité.
 3 Le droit de préemption ne peut pas être invoqué par celui contre qui l’aliénateur
-
 fait valoir des raisons justifiant une exhérédation.
+
 Art. 43
 
 Cas de préemption
@@ -1000,8 +1008,7 @@ Un parent peut aussi invoquer le droit de préemption lorsqu’une entreprise ou
 immeuble agricole:
 a.
 
-est constitué en apport à une communauté de biens, à une société, une
-société coopérative ou une autre corporation;
+est constitué en apport à une communauté de biens, à une société, une société coopérative ou une autre corporation;
 
 b.
 
@@ -1017,7 +1024,13 @@ Prix de reprise
 
 Les titulaires peuvent invoquer le droit de préemption sur une entreprise agricole à la
 valeur de rendement et sur un immeuble agricole au double de cette valeur.
+
+15
+
+211.412.11
 Art. 45
+
+Dispositions complémentaires et d’exécution du CC
 
 Propriété collective
 
@@ -1046,13 +1059,6 @@ Objet
 1 En cas d’aliénation d’une entreprise agricole, le fermier a un droit de préemption
 
 lorsque:
-
-15
-
-211.412.11
-
-Dispositions complémentaires et d'exécution du CC
-
 a.
 
 il entend l’exploiter lui-même et en paraît capable et que
@@ -1060,11 +1066,11 @@ il entend l’exploiter lui-même et en paraît capable et que
 b.
 
 la durée légale minimum du bail prévue par les dispositions de la loi fédérale
-du 4 octobre 1985 sur le bail à ferme agricole23 est échue.
+du 4 octobre 1985 sur le bail à ferme agricole24 est échue.
 
-2 En cas d’aliénation d’un immeuble agricole, le fermier a un droit de préemption sur
-l’objet affermé lorsque:24
+2 En cas d’aliénation d’un immeuble agricole, le fermier a un droit de préemption
 
+sur l’objet affermé lorsque:25
 a.
 
 la durée légale minimum du bail prévue par les dispositions de la loi fédérale
@@ -1077,14 +1083,32 @@ d’exploitation de cette entreprise, usuel dans la localité.
 
 3 Le droit de préemption des parents prime celui du fermier.
 
-Art. 4825
+Art. 4826
 
 Renonciation au droit de préemption
 
 1 Le fermier ne peut renoncer d’avance à son droit de préemption légal qu’en vue
 
 d’un cas de préemption imminente. Il doit y renoncer par un acte authentique comprenant les éléments essentiels du contrat qui sera conclu entre le vendeur et le tiers.
+
+24
+25
+26
+
+16
+
+RS 221.213.2
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
+
+Droit foncier rural
+
+211.412.11
+
 2 La renonciation est sans effet si le contenu du contrat de vente entre le vendeur et
+
 l’acheteur ne correspond pas aux indications données dans la déclaration de renonciation ou si le contrat est conclu après l’échéance du délai de six mois à compter de
 la date de la déclaration.
 
@@ -1096,14 +1120,6 @@ Art. 49
 1 En cas d’aliénation d’une part de copropriété sur une entreprise agricole, ont, dans
 
 l’ordre, un droit de préemption sur cette part:
-
-23
-24
-25
-26
-
-16
-
 1.
 
 tout copropriétaire qui entend exploiter l’entreprise lui-même et en paraît
@@ -1117,18 +1133,7 @@ préemption sur une entreprise agricole;
 
 3.
 
-tout autre copropriétaire selon l’art. 682 du code civil26.
-
-RS 221.213.2
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
-RS 210
-
-Droit foncier rural
-
-211.412.11
+tout autre copropriétaire selon l’art. 682 du code civil27.
 
 2 En cas d’aliénation d’une part de copropriété sur un immeuble agricole, ont, dans
 
@@ -1154,10 +1159,20 @@ ter lui-même ou un immeuble agricole situé dans un rayon d’exploitation de l
 agricole à la valeur de rendement et sur un immeuble agricole au double de cette
 valeur.
 
+27
+
+RS 210
+
+17
+
+211.412.11
+
+Dispositions complémentaires et d’exécution du CC
+
 Section 5
 Dispositions communes aux droits de préemption régis
 par le droit fédéral
-Art. 5027
+Art. 5028
 Art. 51
 
 Etendue du droit de préemption, prix de reprise
@@ -1168,9 +1183,7 @@ l’aliénateur a vendu avec l’entreprise agricole les biens meubles servant �
 l’exploitation (bétail, matériel, provisions, etc.), il peut, en cas d’exercice du droit de
 préemption, déclarer les soustraire totalement ou partiellement à la vente.
 
-2 Si une entreprise accessoire non agricole est étroitement liée à une entreprise agri-
-
-cole, le titulaire du droit de préemption peut demander l’attribution des deux entreprises.
+2 Si une entreprise accessoire non agricole est étroitement liée à une entreprise agricole, le titulaire du droit de préemption peut demander l’attribution des deux entreprises.
 3 La valeur d’imputation dans le partage (art. 17, al. 2) s’applique comme prix de
 
 reprise des biens meubles servant à l’exploitation ainsi que de l’entreprise accessoire
@@ -1186,18 +1199,6 @@ circonstances spéciales le justifient.
 
 ou des investissements importants que l’aliénateur a effectués dans les dix années
 qui ont précédé l’aliénation.
-
-27
-
-Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4123 4126; FF 2002 4395).
-
-17
-
-211.412.11
-
-Dispositions complémentaires et d'exécution du CC
-
 3 Le prix de reprise est dans tous les cas au moins égal au montant des dettes hypo-
 
 thécaires.
@@ -1208,8 +1209,7 @@ Droit de l’aliénateur au gain
 1 Si, par l’exercice d’un droit de préemption légal, le propriétaire a acquis une entre-
 
 prise ou un immeuble agricole pour un prix inférieur à la valeur vénale et qu’il
-l’aliène à son tour, l’aliénateur à l’encontre de qui le droit de préemption a été exercé
-a droit au gain.
+l’aliène à son tour, l’aliénateur à l’encontre de qui le droit de préemption a été exercé a droit au gain.
 2 Les dispositions sur le droit des cohéritiers au gain sont applicables par analogie.
 
 Art. 54
@@ -1220,6 +1220,17 @@ Garantie de l’exploitation à titre personnel; interdiction d’aliéner
 
 agricole en vue de l’exploiter lui-même, il ne peut l’aliéner dans les dix ans qui suivent l’acquisition qu’avec l’accord du vendeur.
 2 Cet accord n’est pas nécessaire lorsque:
+
+28
+
+18
+
+Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4123 4126; FF 2002 4395).
+
+Droit foncier rural
+
+211.412.11
 
 a.
 
@@ -1254,12 +1265,9 @@ réméré de manière indépendante.
 repris l’entreprise agricole. En outre, il a le droit d’être indemnisé pour les dépenses
 génératrices de plus-value; celles-ci sont comptées à leur valeur actuelle.
 4 Le droit de réméré s’éteint trois mois après que l’ayant droit a eu connaissance de
-
 la cessation de l’exploitation à titre personnel, mais au plus tard deux ans après que
 l’exploitation à titre personnel a cessé.
 5 Le droit de réméré ne peut pas être invoqué quand:
-
-18
 
 a.
 
@@ -1270,10 +1278,6 @@ b.
 
 le propriétaire meurt et qu’un héritier entend reprendre l’entreprise agricole
 pour l’exploiter lui-même et en paraît capable;
-
-Droit foncier rural
-
-211.412.11
 
 c.
 
@@ -1295,6 +1299,12 @@ Droits de préemption régis par le droit cantonal
 
 Art. 56
 1 Les cantons peuvent prévoir des droits de préemption:
+
+19
+
+211.412.11
+
+Dispositions complémentaires et d’exécution du CC
 
 a.
 
@@ -1329,12 +1339,6 @@ vue d’améliorer les limites inappropriées.
 
 de cinq ares de terrain au plus, s’il en résulte une notable amélioration des limites.
 
-19
-
-211.412.11
-
-Dispositions complémentaires et d'exécution du CC
-
 Titre 3
 Restrictions de droit public dans les rapports juridiques
 concernant les entreprises et les immeubles agricoles
@@ -1355,7 +1359,14 @@ les vignes. Les cantons peuvent fixer des surfaces minimales plus élevées.
 3 En outre, les entreprises et les immeubles agricoles ne peuvent pas être partagés en
 
 parts de copropriété inférieures à un douzième.
+
+20
+
+Droit foncier rural
+
 Art. 59
+
+211.412.11
 
 Exceptions
 
@@ -1384,13 +1395,7 @@ Autorisations exceptionnelles
 
 1 L’autorité cantonale compétente autorise des exceptions aux interdictions de par-
 
-tage matériel et de morcellement quand:28
-
-28
-29
-
-20
-
+tage matériel et de morcellement quand:29
 a.
 
 l’entreprise ou l’immeuble agricole est divisé en une partie qui relève du
@@ -1398,55 +1403,33 @@ champ d’application de la présente loi et en une autre qui n’en relève pas
 
 b.
 
-...29
+...30
 
-Nouvelle teneur selon le ch. II de la LF du 20 mars 1998, en vigueur depuis le
-1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-Abrogée par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4123 4126; FF 2002 4395).
-
-Droit foncier rural
-
-211.412.11
-
-c.30 des immeubles ou parties d’immeubles d’une entreprise agricole sont échangés, avec ou sans soulte, contre des terres, des bâtiments ou des installations
+c.31 des immeubles ou parties d’immeubles d’une entreprise agricole sont échangés, avec ou sans soulte, contre des terres, des bâtiments ou des installations
 mieux situés pour l’exploitation ou mieux adaptés à celle-ci;
 d.
 
 la partie à séparer sert à arrondir un immeuble non agricole situé en dehors
 de la zone à bâtir, si ce moyen n’a pas déjà été utilisé. L’immeuble non agricole peut être agrandi de ce fait de 1000 m2 au plus;
 
-f.31 un droit de superficie doit être constitué au bénéfice du fermier de l’entreprise agricole sur la partie à séparer;
-e.32 un bâtiment agricole, y compris l’aire environnante requise, qui n’est plus
+f.32 un droit de superficie doit être constitué au bénéfice du fermier de l’entreprise agricole sur la partie à séparer;
+e.33 un bâtiment agricole, y compris l’aire environnante requise, qui n’est plus
 nécessaire à l’exploitation d’une entreprise ou d’un immeuble agricole est
 transféré au propriétaire d’une entreprise ou d’un immeuble agricole voisin
 pour être affecté à un usage conforme à l’affectation de la zone et que ce
 transfert permet d’éviter la construction d’un bâtiment qui devrait faire
-l’objet d’une autorisation en vertu de l’art. 16a de la loi fédérale du 22 juin
-1979 sur l’aménagement du territoire33.
-g.34 la capacité financière de la famille paysanne est fortement compromise et
-qu’une menace d’exécution forcée peut être détournée par l’aliénation
-d’immeubles ou de parties d’immeubles;
-h.35 une tâche publique ou d’intérêt public doit être accomplie;
-i.36 la séparation est effectuée afin de mettre en place un bâtiment d’exploitation
-servant à une entreprise collective ou une installation équivalente.
-2 L’autorité permet en outre une exception à l’interdiction de partage matériel si les
 
-conditions suivantes sont remplies:
-a.
-
+29
 30
 31
-
 32
+
 33
-34
-35
-36
 
-le partage matériel sert principalement à améliorer les structures d’autres
-entreprises agricoles;
-
+Nouvelle teneur selon le ch. II de la LF du 20 mars 1998, en vigueur depuis le
+1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+Abrogée par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4123 4126; FF 2002 4395).
 Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 1999 (RO 1998 3009 3011; FF 1996 IV 1).
 Introduite par le ch. I de la LF du 26 juin 1998 (RO 1998 3009; FF 1996 IV 1).
@@ -1454,19 +1437,28 @@ Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
 le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
 Introduite par le ch. II de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
 (RO 2000 2042 2046; FF 1996 III 485).
-RS 700
-Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 3009 3011; FF 1996 IV 1).
-Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 3009 3011; FF 1996 IV 1).
-Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4123 4126; FF 2002 4395).
 
 21
 
 211.412.11
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
+
+l’objet d’une autorisation en vertu de l’art. 16a de la loi fédérale du 22 juin
+1979 sur l’aménagement du territoire34.
+g.35 la capacité financière de la famille paysanne est fortement compromise et
+qu’une menace d’exécution forcée peut être détournée par l’aliénation
+d’immeubles ou de parties d’immeubles;
+h.36 une tâche publique ou d’intérêt public doit être accomplie;
+i.37 la séparation est effectuée afin de mettre en place un bâtiment d’exploitation
+servant à une entreprise collective ou une installation équivalente.
+2 L’autorité permet en outre une exception à l’interdiction de partage matériel si les
+
+conditions suivantes sont remplies:
+a.
+
+le partage matériel sert principalement à améliorer les structures d’autres
+entreprises agricoles;
 
 b.
 
@@ -1479,7 +1471,7 @@ l’affermer;
 c.
 
 le conjoint qui a exploité l’entreprise avec le propriétaire approuve le partage
-matériel.37
+matériel.38
 
 Chapitre 2
 
@@ -1502,10 +1494,30 @@ Exceptions
 
 N’a pas besoin d’être autorisée l’acquisition faite:
 a.
+34
+35
+36
+37
+38
+
+22
 
 par succession et par attribution de droit successoral;
+RS 700
+Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 3009 3011; FF 1996 IV 1).
+Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 3009 3011; FF 1996 IV 1).
+Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4123 4126; FF 2002 4395).
+Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 3009 3011; FF 1996 IV 1).
+
+Droit foncier rural
 
 b.
+
+211.412.11
 
 par un descendant, le conjoint, les père et mère ou des frères ou des sœurs de
 l’aliénateur ou l’un de leurs enfants;
@@ -1527,28 +1539,11 @@ f.
 
 dans le but de rectifier des limites;
 
-g.38 lors du transfert de la propriété par fusion ou scission en vertu de la loi du
-3 octobre 2003 sur la fusion39, si les actifs du sujet transférant ou du sujet
+g.39 lors du transfert de la propriété par fusion ou scission en vertu de la loi du
+3 octobre 2003 sur la fusion40, si les actifs du sujet transférant ou du sujet
 reprenant ne consistent pas principalement en une entreprise agricole ou en
 des immeubles agricoles.
-
-37
-38
-39
-
-22
-
-Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 3009 3011; FF 1996 IV 1).
-Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis
-le 1er juillet 2004 (RS 221.301).
-RS 221.301
-
-Droit foncier rural
-
 Art. 63
-
-211.412.11
 
 Motifs de refus
 
@@ -1564,47 +1559,65 @@ le prix convenu est surfait;
 
 c.
 
-...40
+...41
 
 d.
 
 l’immeuble à acquérir est situé en dehors du rayon d’exploitation de l’entreprise de l’acquéreur, usuel dans la localité.
 
 2 Le motif de refus mentionné à l’al. 1, let. b n’est pas pertinent si une entreprise ou
-un immeuble agricole est acquis dans une procédure d’exécution forcée.41
 
+un immeuble agricole est acquis dans une procédure d’exécution forcée.42
 Art. 64
 
 Exceptions au principe de l’exploitation à titre personnel
 
-1 Lorsque
+1 Lorsque l’acquéreur n’est pas personnellement exploitant, l’autorisation lui est
 
-l’acquéreur n’est pas personnellement exploitant, l’autorisation lui est
 accordée s’il prouve qu’il y a un juste motif pour le faire; c’est notamment le cas
-lorsque:42
-a.43 l’acquisition sert à maintenir l’affermage d’une entreprise affermée en totalité depuis longtemps, à améliorer les structures d’une entreprise affermée ou
+lorsque:43
+a.44 l’acquisition sert à maintenir l’affermage d’une entreprise affermée en totalité depuis longtemps, à améliorer les structures d’une entreprise affermée ou
 à créer ou à maintenir un centre de recherches ou un établissement scolaire;
 
+39
 40
 41
 42
 43
 44
 
+Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis
+le 1er juillet 2004 (RS 221.301).
+RS 221.301
+Abrogée par le ch. I de la LF du 26 juin 1998 (RO 1998 3009; FF 1996 IV 1).
+Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 3009 3011; FF 1996 IV 1).
+Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 1999 (RO 1998 3009 3011; FF 1996 IV 1).
+Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 1999 (RO 1998 3009 3011; FF 1996 IV 1).
+
+23
+
+211.412.11
+
+Dispositions complémentaires et d’exécution du CC
+
 b.
 
 l’acquéreur dispose d’une autorisation définitive permettant, conformément
-à l’art. 24 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire44, de ne pas utiliser le sol pour l’agriculture;
+à l’art. 24 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire45, de ne pas utiliser le sol pour l’agriculture;
 
 c.
 
 l’acquisition a lieu en vue d’une exploitation des ressources du sol permise
 par le droit de l’aménagement du territoire et que la surface ne contient pas
 une réserve de matières premières supérieure aux besoins que l’on peut raisonnablement reconnaître à l’entreprise ou n’est pas supérieure à celle dont
-l’entreprise a besoin comme terrain utilisé en remploi pour une surface située
-sur le territoire d’exploitation, et ce pour quinze années au plus. Le terrain
-qui n’est pas utilisé de l’une ou l’autre façon dans les quinze ans à compter
-de son acquisition doit être aliéné conformément aux dispositions de la présente loi. Il en va de même pour le terrain qui a été remis en culture;
+l’entreprise a besoin comme terrain utilisé en remploi pour une surface
+située sur le territoire d’exploitation, et ce pour quinze années au plus. Le
+terrain qui n’est pas utilisé de l’une ou l’autre façon dans les quinze ans à
+compter de son acquisition doit être aliéné conformément aux dispositions
+de la présente loi. Il en va de même pour le terrain qui a été remis en culture;
 
 d.
 
@@ -1615,26 +1628,12 @@ e.
 
 l’acquisition permet de conserver un site, une construction ou une installation d’intérêt historique digne de protection, ou un objet relevant de la protection de la nature;
 
-Abrogée par le ch. I de la LF du 26 juin 1998 (RO 1998 3009; FF 1996 IV 1).
-Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 3009 3011; FF 1996 IV 1).
-Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 3009 3011; FF 1996 IV 1).
-Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 3009 3011; FF 1996 IV 1).
-RS 700
-
-23
-
-211.412.11
 f.
-
-Dispositions complémentaires et d'exécution du CC
 
 malgré une offre publique à un prix qui ne soit pas surfait (art. 66), aucune
 demande n’a été faite par un exploitant à titre personnel;
 
-g.45 un créancier qui détient un droit de gage sur l’entreprise ou l’immeuble
+g.46 un créancier qui détient un droit de gage sur l’entreprise ou l’immeuble
 acquiert celui-ci dans une procédure d’exécution forcée.
 2 L’autorisation peut être assortie de charges.
 
@@ -1664,7 +1663,21 @@ Prix d’acquisition surfait
 Le prix d’acquisition est surfait quand il dépasse de plus de 5 pour cent le prix payé
 en moyenne pour des entreprises ou des immeubles agricoles comparables de la
 même région au cours des cinq dernières années.
+
+45
+46
+
+24
+
+RS 700
+Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 3009 3011; FF 1996 IV 1).
+
+Droit foncier rural
+
 Art. 67
+
+211.412.11
 
 Réalisation forcée
 
@@ -1677,26 +1690,13 @@ suivent l’adjudication.
 l’office révoque l’adjudication et ordonne de nouvelles enchères.
 3 Le premier adjudicataire répond des frais des nouvelles enchères.
 
-Art. 6846
+Art. 6847
 Art. 69
 
 Illicéité des enchères volontaires
 
 Les entreprises ou les immeubles agricoles ne peuvent pas être vendus aux enchères
 volontaires.
-
-45
-46
-
-24
-
-Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 3009 3011; FF 1996 IV 1).
-Abrogé par le ch. I de la LF du 26 juin 1998 (RO 1998 3009; FF 1996 IV 1).
-
-Droit foncier rural
-
-211.412.11
 
 Chapitre 3
 
@@ -1719,9 +1719,9 @@ Révocation de l’autorisation
 compétente en matière d’autorisation révoque sa décision lorsque
 l’acquéreur l’a obtenue en fournissant de fausses indications.
 
-2 La décision n’est plus révocable lorsque dix ans se sont écoulés depuis l’inscription
+2 La décision n’est plus révocable lorsque dix ans se sont écoulés depuis
+l’inscription de l’acte juridique au registre foncier.
 
-de l’acte juridique au registre foncier.
 Art. 72
 
 Rectification du registre foncier
@@ -1735,9 +1735,19 @@ jetti à autorisation, il en informe l’autorité compétente en matière d’a
 3 La rectification du registre foncier prévue à l’al. 1 est exclue lorsque dix ans se
 
 sont écoulés depuis l’inscription de l’acte au registre foncier.
-4 La rectification du registre foncier est en outre exclue lorsqu’elle léserait des droits
 
-de tiers de bonne foi (art. 973 CC47 ). Avant de prendre sa décision, l’autorité compétente en matière d’autorisation se renseigne auprès du conservateur pour savoir
+47
+
+Abrogé par le ch. I de la LF du 26 juin 1998 (RO 1998 3009; FF 1996 IV 1).
+
+25
+
+211.412.11
+
+Dispositions complémentaires et d’exécution du CC
+
+4 La rectification du registre foncier est en outre exclue lorsqu’elle léserait des droits
+de tiers de bonne foi (art. 973 CC48 ). Avant de prendre sa décision, l’autorité compétente en matière d’autorisation se renseigne auprès du conservateur pour savoir
 s’il existe de tels droits.
 
 Titre 4
@@ -1752,11 +1762,8 @@ Charge maximale
 
 jusqu’à concurrence de la charge maximale. Celle-ci correspond à la somme de la
 valeur de rendement agricole augmentée de 35 % et de la valeur de rendement des
-parties non agricoles.48
+parties non agricoles.49
 2 La charge maximale doit être observée pour:
-
-47
-48
 
 a.
 
@@ -1766,30 +1773,21 @@ b.
 
 le nantissement d’un titre hypothécaire;
 
-RS 210
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
-
-25
-
-211.412.11
 c.
-
-Dispositions complémentaires et d'exécution du CC
 
 le remploi d’un titre hypothécaire remboursé, dont le propriétaire peut disposer (cédule hypothécaire au nom du propriétaire).
 
 3 La somme des droits de gage immobilier inscrits, annotés ou mentionnés au regis-
 
 tre foncier est déterminante pour apprécier si la charge maximale est atteinte. Les
-droits de gage immobilier visés à l’art. 75, al. 1, ne sont pas comptés.49
+droits de gage immobilier visés à l’art. 75, al. 1, ne sont pas comptés.50
 Art. 74
 
 Droits de gage collectif
 
 1 Si un gage immobilier est constitué sur plusieurs immeubles pour garantir une
 
-créance (gage collectif; art. 798, al. 1, CC50 ), chaque immeuble peut être grevé
+créance (gage collectif; art. 798, al. 1, CC51 ), chaque immeuble peut être grevé
 jusqu’à concurrence du montant qui équivaut à la somme des charges maximales des
 différents immeubles grevés collectivement.
 2 La constitution d’un droit de gage collectif grevant à la fois des immeubles assu-
@@ -1803,17 +1801,36 @@ Exceptions au régime de la charge maximale
 
 a.
 
+48
+49
+50
+51
+52
+
+26
+
 les droits de gage immobilier légaux prévus par les art. 808 et 810 du code
-civil51 , ainsi que pour les droits de gage immobilier légaux prévus par le
+civil52 , ainsi que pour les droits de gage immobilier légaux prévus par le
 droit public cantonal (art. 836 CC);
+RS 210
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
+RS 210
+RS 210
+
+Droit foncier rural
 
 b.
+
+211.412.11
 
 les droits de gage immobilier constitués par suite d’améliorations du sol
 (art. 820 et 821 CC);
 
-c.52 les droits de gage immobilier constitués pour des prêts octroyés en vertu de
-la loi du 29 avril 1998 sur l’agriculture53 au titre d’aide aux exploitations ou
+c.53 les droits de gage immobilier constitués pour des prêts octroyés en vertu de
+la loi du 29 avril 1998 sur l’agriculture54 au titre d’aide aux exploitations ou
 de crédits d’investissements;
 d.
 
@@ -1832,27 +1849,7 @@ charge maximale.
 3 L’inscription d’un droit de gage immobilier selon l’al. 1, let. a et b, ne remet pas en
 
 cause les droits de gage immobilier déjà inscrits, qui sont de rang postérieur.
-49
-50
-51
-52
-53
-
-26
-
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
-RS 210
-RS 210
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
-RS 910.1
-
-Droit foncier rural
-
 Art. 76
-
-211.412.11
 
 Dépassement de la charge maximale
 
@@ -1885,6 +1882,20 @@ Octroi des prêts garantis par gages
 1 Un prêt garanti par un droit de gage dépassant la charge maximale ne peut être
 
 accordé que:
+
+53
+54
+
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
+RS 910.1
+
+27
+
+211.412.11
+
+Dispositions complémentaires et d’exécution du CC
+
 a.
 
 s’il est utilisé par le débiteur pour acquérir, étendre, maintenir ou améliorer
@@ -1918,13 +1929,6 @@ délai de remboursement ou le libérer entièrement de l’obligation de rembour
 acomptes. Ces allégements ne peuvent être accordés qu’avec le consentement de la
 personne ou de l’institution qui cautionne le prêt ou prend ses intérêts en charge ou
 de l’autorité qui l’a contrôlé.
-
-27
-
-211.412.11
-
-Dispositions complémentaires et d'exécution du CC
-
 2 Si le prêt est utilisé pour financer des biens meubles nécessaires à l’exploitation, le
 
 délai fixé pour le remboursement doit correspondre à la durée d’amortissement de
@@ -1949,6 +1953,13 @@ et des institutions cantonales
 1 Une société coopérative ou une fondation de droit privé est reconnue lorsque ses
 
 statuts:
+
+28
+
+Droit foncier rural
+
+211.412.11
+
 a.
 
 prévoient d’accorder des prêts sans intérêts à des fins agricoles ou de cautionner de tels prêts ou de prendre en charge les intérêts lorsqu’ils sont
@@ -1965,8 +1976,7 @@ chargent de la gestion un organe qui soit composé de spécialistes;
 
 d.
 
-excluent la distribution à ses organes de prestations liées au rendement, telles
-que des tantièmes;
+excluent la distribution à ses organes de prestations liées au rendement, telles que des tantièmes;
 
 e.
 
@@ -1989,10 +1999,6 @@ s’appliquent par analogie à la reconnaissance des institutions cantonales.
 sont tenues de fournir régulièrement au Département fédéral de justice et police un
 rapport sur leur gestion.
 
-28
-
-Droit foncier rural
-
 Titre 5
 Chapitre 1
 Section 1
@@ -2005,8 +2011,6 @@ Art. 80
 
 Compétence
 
-211.412.11
-
 1 La demande tendant à l’octroi d’une autorisation, d’une décision de constatation ou
 
 à l’estimation de la valeur de rendement est adressée à l’autorité cantonale.
@@ -2018,13 +2022,20 @@ Art. 81
 
 Traitement par le conservateur du registre foncier
 
-1 L’autorisation ou les pièces démontrant qu’une autorisation n’est pas nécessaire, et,
+1 L’autorisation ou les pièces démontrant qu’une autorisation n’est pas nécessaire,
 
-le cas échéant, la décision fixant la charge maximale sont produites à l’office du
+et, le cas échéant, la décision fixant la charge maximale sont produites à l’office du
 registre foncier avec le titre justifiant l’inscription requise.
 2 S’il est manifeste que l’acte justifiant l’inscription requise est soumis à autorisa-
 
 tion, le conservateur rejette la réquisition si cette autorisation fait défaut.
+
+29
+
+211.412.11
+
+Dispositions complémentaires et d’exécution du CC
+
 3 S’il y a doute sur la soumission d’un acte à autorisation, le conservateur, après
 
 avoir porté la réquisition au journal, sursoit à sa décision sur l’inscription au grand
@@ -2033,16 +2044,14 @@ demande.
 4 Le conservateur impartit au requérant un délai de 30 jours pour demander une
 
 décision sur l’assujettissement ou la délivrance de l’autorisation. Il rejette la réquisition si le requérant n’agit pas dans ce délai ou si l’autorisation est refusée.
-Art. 8254
+Art. 8255
 Art. 83
 
 Procédure d’autorisation
 
-1 La
+1 La demande d’autorisation est adressée à l’autorité cantonale compétente en ma-
 
-demande d’autorisation est adressée à l’autorité cantonale compétente en
-matière d’autorisation (art. 90, let. a).
-
+tière d’autorisation (art. 90, let. a).
 2 Celle-ci communique sa décision aux parties contractantes, au conservateur du
 
 registre foncier, à l’autorité cantonale de surveillance (art. 90, let. b), au fermier et
@@ -2051,17 +2060,7 @@ aux titulaires du droit d’emption, du droit de préemption ou du droit à l’
 
 de recours (art. 88) contre le refus d’autorisation, l’autorité cantonale de surveillance, le fermier et les titulaires du droit d’emption, du droit de préemption ou du
 droit à l’attribution, contre l’octroi de l’autorisation.
-
-54
-
-Abrogé par le ch. 3 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-29
-
-211.412.11
 Art. 84
-
-Dispositions complémentaires et d'exécution du CC
 
 Décision de constatation
 
@@ -2081,10 +2080,20 @@ Art. 85
 Modification d’un plan d’affectation
 
 Si une procédure au sens de l’art. 21, al. 2, de la loi fédérale du 22 juin 1979 sur
-l’aménagement du territoire55, en vue de la modification d’un plan d’affectation,
+l’aménagement du territoire56, en vue de la modification d’un plan d’affectation,
 touche une entreprise ou un immeuble agricole, un procès ou une procédure en cours
 peuvent, à la demande d’un participant, être suspendus jusqu’à l’établissement du
 nouveau plan, mais au maximum durant cinq ans.
+
+55
+56
+
+30
+
+Abrogé par le ch. 3 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+RS 700
+
+Droit foncier rural
 
 Section 2
 
@@ -2093,6 +2102,8 @@ Dispositions spéciales
 Art. 86
 
 Mention au registre foncier
+
+211.412.11
 
 1 Font l’objet d’une mention au registre foncier:
 
@@ -2106,8 +2117,8 @@ les immeubles non agricoles situés en dehors de la zone à bâtir qui ne sont
 pas régis par la présente loi (art. 2).
 
 2 Le Conseil fédéral détermine les exceptions à l’obligation de mentionner et règle
-
 les conditions auxquelles une mention est radiée d’office.
+
 Art. 87
 
 Estimation de la valeur de rendement
@@ -2116,25 +2127,13 @@ Estimation de la valeur de rendement
 
 ayant droit. En ce qui concerne les projets de constructions ou d’installations, l’autorité peut procéder à une estimation provisoire.
 1bis Les personnes autorisées à demander l’estimation de la valeur de rendement
-peuvent exiger que l’inventaire soit estimé à la valeur qu’il représente pour l’exploitation.56
+peuvent exiger que l’inventaire soit estimé à la valeur qu’il représente pour l’exploitation.57
 2 La valeur de rendement peut aussi être estimée par un expert; une telle estimation a
-
 force obligatoire lorsque l’autorité l’a approuvée.
 
-55
-56
-
-30
-
-RS 700
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4123 4126; FF 2002 4395).
-
-Droit foncier rural
-
-211.412.11
-
 3 Peuvent demander l’estimation de la valeur de rendement:
+
+57
 
 a.
 
@@ -2153,11 +2152,18 @@ par un gage immobilier ou prennent à leur charge les intérêts d’un tel prê
 ou que la valeur de l’entreprise ou de l’immeuble s’est modifiée par suite
 d’un événement naturel, d’améliorations du sol, d’augmentation ou de diminution de la surface, de construction nouvelle, de transformation, de démolition ou de fermeture d’un bâtiment, de désaffectation ou pour d’autres raisons semblables.
 
-4 L’autorité communique la nouvelle valeur de rendement au propriétaire, au requé-
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4123 4126; FF 2002 4395).
 
-rant et au conservateur du registre foncier, en indiquant les montants correspondant à
+31
+
+211.412.11
+
+Dispositions complémentaires et d’exécution du CC
+
+4 L’autorité communique la nouvelle valeur de rendement au propriétaire, au requérant et au conservateur du registre foncier, en indiquant les montants correspondant à
 la valeur des parties non agricoles. Elle indique aussi la valeur que représente
-l’inventaire pour l’exploitation, si cette valeur a été estimée.57
+l’inventaire pour l’exploitation, si cette valeur a été estimée.58
 
 Chapitre 2
 
@@ -2165,7 +2171,7 @@ Voies de recours
 
 Art. 88
 
-Recours à l’autorité cantonale de recours
+...59
 
 1 Un recours peut être formé dans les 30 jours devant l’autorité cantonale de recours
 
@@ -2174,27 +2180,10 @@ Recours à l’autorité cantonale de recours
 2 Les décisions prises par une autorité cantonale de dernière instance sont communi-
 
 quées au Département fédéral de justice et police.
-Art. 89
+3 Au surplus, les voies de droit sont régies par les dispositions générales de la procé-
 
-Recours de droit administratif devant le Tribunal fédéral
-
-Les décisions sur recours prises par les autorités cantonales de dernière instance
-ainsi que les décisions du Département fédéral de justice et police en matière de
-reconnaissance des sociétés coopératives, des fondations et des institutions cantonales selon les dispositions relatives à la charge maximale sont sujettes au recours de
-droit administratif conformément aux art. 97 et suivants de la loi fédérale d’organisation judiciaire du 16 décembre 194358.
-
-57
-58
-
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
-RS 173.110
-
-31
-
-211.412.11
-
-Dispositions complémentaires et d'exécution du CC
+dure fédérale.60
+Art. 8961
 
 Titre 6
 Chapitre 1
@@ -2207,6 +2196,15 @@ Art. 90
 Compétence des cantons
 
 1 Les cantons désignent les autorités compétentes pour:
+
+58
+59
+
+60
+
+61
+
+32
 
 a.
 
@@ -2225,6 +2223,17 @@ d.
 
 requérir les mentions prévues à l’art. 86;
 
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
+Abrogé par le ch. I 5 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes
+législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
+Introduit par le ch. I 5 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes
+législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
+Abrogé par le ch. I 5 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes
+législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
+
+Droit foncier rural
+
 e.
 
 estimer ou approuver la valeur de rendement (art. 87);
@@ -2233,18 +2242,18 @@ f.
 
 statuer sur les recours (autorité de recours).
 
+211.412.11
+
 2 Les actes cantonaux qui se fondent sur la présente loi doivent être portés à la
 
-connaissance du Département fédéral de justice et police.59
+connaissance du Département fédéral de justice et police.62
 Art. 91
 
 Compétence de la Confédération
 
 1 Le Conseil fédéral édicte les dispositions d’exécution des art. 10, al. 2, et 86, al. 2.
-2 ...60
-3 Le Département fédéral de justice et police statue sur la reconnaissance des socié-
-
-tés coopératives et des fondations de droit privé ainsi que des institutions cantonales
+2 ...63
+3 Le Département fédéral de justice et police statue sur la reconnaissance des sociétés coopératives et des fondations de droit privé ainsi que des institutions cantonales
 au sens de l’art. 79.
 
 Chapitre 2
@@ -2255,27 +2264,11 @@ Art. 92
 
 Modification du droit en vigueur
 
-1. Le code civil61 est modifié comme il suit:
+1. Le code civil64 est modifié comme il suit:
 Art. 613a
 ...
 Art. 616
 Abrogé
-59
-60
-61
-
-32
-
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
-Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4123 4126; FF 2002 4395).
-RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-
-Droit foncier rural
-
-211.412.11
-
 Art. 617
 ...
 Art. 619
@@ -2286,33 +2279,37 @@ Art. 654a
 ...
 Art. 682a
 ...
-Art. 798a
-...
-Art. 848
-...
-2. Le code des obligations62 est modifié comme il suit:
-Art. 218
-...
-Art. 218bis à 218quinquies
-Abrogés
-3. La loi fédérale du 4 octobre 1985 sur le bail à ferme agricole63 est modifiée
-comme il suit:
-Art. 51, al. 1, deuxième phrase
-...
 
 62
 63
+64
 
-RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
-RS 221.213.2. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4123 4126; FF 2002 4395).
+Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4123 4126; FF 2002 4395).
+RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
 33
 
 211.412.11
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
-4. La loi du 3 octobre 1951 sur l’agriculture64 est modifiée comme il suit:
+Art. 798a
+...
+Art. 848
+...
+2. Le code des obligations65 est modifié comme il suit:
+Art. 218
+...
+Art. 218bis à 218quinquies
+Abrogés
+3. La loi fédérale du 4 octobre 1985 sur le bail à ferme agricole66
+est modifiée comme il suit:
+Art. 51, al. 1, deuxième phrase
+...
+4. La loi du 3 octobre 1951 sur l’agriculture67 est modifiée comme il suit:
 Art. 81
 Abrogé
 Art. 93
@@ -2320,14 +2317,38 @@ Art. 93
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+65
+66
+67
+
+68
+69
+
+34
+
 a.
 
 la loi fédérale du 12 juin 1951 sur le maintien de la propriété foncière
-rurale65;
+rurale68;
 
 b.
 
-la loi fédérale du 12 décembre 1940 sur le désendettement de domaines agricoles66.
+la loi fédérale du 12 décembre 1940 sur le désendettement de domaines agricoles69.
+
+RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
+RS 221.213.2. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088,
+1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640,
+1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75
+ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28,
+1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190,
+1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033
+annexe let. c].
+[RO 1952 415, 1973 93 ch. I 3, 1986 926 art. 59 ch. 2]
+[RS 9 79; RO 1955 703, 1962 1315 art. 54 al. 1 ch. 4 et al. 2, 1979 802]
+
+Droit foncier rural
 
 Chapitre 3
 
@@ -2336,6 +2357,8 @@ Droit transitoire
 Art. 94
 
 Droit privé
+
+211.412.11
 
 1 Le partage est régi par le droit applicable au moment de l’ouverture de la succes-
 
@@ -2355,28 +2378,7 @@ l’incorporation survient après l’entrée en vigueur de la présente loi.
 
 nouveau droit, lorsque le cas de préemption est survenu après l’entrée en vigueur de
 la présente loi.
-
-64
-
-65
-66
-
-34
-
-[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249
-ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c,
-1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1,
-1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837
-3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp.
-fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
-[RO 1952 415, 1973 93 ch. I 3, 1986 926 art. 59 ch. 2]
-[RS 9 79; RO 1955 703, 1962 1315 art. 54 al. 1 ch. 4 et al. 2, 1979 802]
-
-Droit foncier rural
-
 Art. 95
-
-211.412.11
 
 Autres dispositions
 
@@ -2390,13 +2392,24 @@ procédures d’autorisation et de recours qui sont en cours au moment de
 l’entrée en vigueur de la présente loi sont liquidées selon le nouveau droit si, à ce
 moment-là, l’inscription de l’acte juridique n’était pas encore requise auprès de
 l’office du registre foncier.
-Art. 95a67
+Art. 95a70
 
 Dispositions transitoires relatives à la modification du 20 juin 2003
 
 Les dispositions transitoires des art. 94 et 95 s’appliquent également à la modification du 20 juin 2003.
 
+70
+
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4123 4126; FF 2002 4395).
+
+35
+
+211.412.11
+
 Chapitre 4
+
+Dispositions complémentaires et d’exécution du CC
 
 Référendum et entrée en vigueur
 
@@ -2404,19 +2417,10 @@ Art. 96
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199468
+Date de l’entrée en vigueur: 1er janvier 199471
 
-67
-68
-
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4123 4126; FF 2002 4395).
-ACF du 3 fév. 1993 (RO 1993 1441)
-
-35
-
-211.412.11
+71
 
 36
 
-Dispositions complémentaires et d'exécution du CC
+ACF du 3 fév. 1993 (RO 1993 1441)
