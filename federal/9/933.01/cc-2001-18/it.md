@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/18"
 title: "Ordinanza del 27 novembre 2000 sui prodotti da costruzione (OProdC)"
 short: "OProdC"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20010101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui prodotti da costruzione
 933.01
 
 (OProdC)
-del 27 novembre 2000 (Stato 16 gennaio 2001)
+del 27 novembre 2000 (Stato 7 novembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 17 della legge sui prodotti da costruzione dell’8 ottobre 19991
@@ -50,10 +50,9 @@ d.
 
 ordinanza del 22 giugno 19947 sulla radioprotezione;
 
-e.
+e.8
 
-ordinanza del 1° luglio 19988 contro l’inquinamento delle acque con liquidi
-nocivi;
+ordinanza del 28 ottobre 19989 sulla protezione delle acque;
 
 RU 2001 100
 1
@@ -63,8 +62,8 @@ RS 946.51
 3
 Direttiva 89/106/CEE del Consiglio del 21.12.1988 relativa al ravvicinamento delle
 disposizioni regolamentari e amministrative degli Stati membri concernenti i prodotti da
-costruzione; GUCE n. L 40 del 12.2.1989, p. 12, modificata dalla direttiva 93/68 CEE
-del Consiglio del 22.7.1993 (GUCE n. L 220 del 30.8.1993, p. 1, http://www.europa.
+costruzione; GUCE n. L 40 del 12.2.1989, p. 12, modificata dalla direttiva 93/68 CEE del
+Consiglio del 22.7.1993 (GUCE n. L 220 del 30.8.1993, p. 1, http://www.europa.
 eu.int/eur-lex/it).
 4
 RS 822.113
@@ -75,7 +74,10 @@ RS 814.41
 7
 RS 814.501
 8
-RS 814.202
+Nuovo testo giusta il n. IV dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4291).
+9
+RS 814.201
 
 1
 
@@ -83,8 +85,7 @@ RS 814.202
 
 Industria
 
-ordinanza del 19 ottobre 19949 concernente il campo e il grado di protezione
-delle costruzioni di protezione civile.
+ordinanza del 19 ottobre 199410 concernente il campo e il grado di protezione delle costruzioni di protezione civile.
 
 f.
 
@@ -93,9 +94,10 @@ Art. 2
 Procedura di valutazione della conformità
 (art. 6 LProdC)
 
-Se un prodotto da costruzione è fabbricato secondo una specificazione tecnica, la
-sua conformità a quest’ultima dev’essere esaminata nel quadro di una valutazione
-della conformità. A seconda della specificazione tecnica occorre preferibilmente applicare una delle seguenti procedure di valutazione della conformità:
+Se un prodotto da costruzione è fabbricato secondo una specificazione tecnica, la sua
+conformità a quest’ultima dev’essere esaminata nel quadro di una valutazione della
+conformità. A seconda della specificazione tecnica occorre preferibilmente applicare
+una delle seguenti procedure di valutazione della conformità:
 a.
 
 valutazione della conformità da parte del fabbricante (allegato 1);
@@ -112,8 +114,8 @@ Dichiarazione di conformità
 
 a.
 
-egli stesso o un organo di valutazione della conformità ha controllato la
-conformità del prodotto da costruzione con le pertinenti specificazioni tecniche, secondo la procedura applicabile al prodotto in questione; e che
+egli stesso o un organo di valutazione della conformità ha controllato la conformità del prodotto da costruzione con le pertinenti specificazioni tecniche,
+secondo la procedura applicabile al prodotto in questione; e che
 
 b.
 
@@ -122,12 +124,12 @@ il prodotto da costruzione corrisponde alla specificazione tecnica.
 2 Qualora al prodotto da costruzione siano applicabili più normative che esigono una
 
 dichiarazione di conformità, il fabbricante può riassumerle in un’unica dichiarazione.
-3 La dichiarazione di
-
-conformità è redatta in una lingua ufficiale svizzera o in
-
-inglese.
+3 La dichiarazione di conformità è redatta in una lingua ufficiale svizzera o in inglese.
 4 Essa contiene le seguenti indicazioni:
+
+10
+
+2
 
 a.
 
@@ -156,20 +158,18 @@ f.
 nome e funzione della persona che firma la dichiarazione di conformità per
 il fabbricante o per il suo rappresentante domiciliato in Svizzera.
 
-5 Chi mette in commercio prodotti da costruzione conserva la dichiarazione di conformità durante dieci anni a decorrere dalla fabbricazione del prodotto da costruzione. Per le produzioni in serie il termine decorre dalla fabbricazione dell’ultimo
-esemplare.
-
-9
-
-2
-
-RS 520.23
+[RU 1994 2676. RU 2003 5147 art. 42 lett. e]. Vedi ora l’O del 5 dic. 2003 sulla
+protezione civile (RS 520.11).
 
 Prodotti da costruzione
 
-Art. 4
-
 933.01
+
+5 Chi mette in commercio prodotti da costruzione conserva la dichiarazione di con-
+
+formità durante dieci anni a decorrere dalla fabbricazione del prodotto da costruzione. Per le produzioni in serie il termine decorre dalla fabbricazione dell’ultimo
+esemplare.
+Art. 4
 
 Certificato di conformità
 
@@ -241,6 +241,12 @@ c.
 
 la documentazione necessaria per la procedura di valutazione della conformità.
 
+3
+
+933.01
+
+Industria
+
 Art. 6
 
 Organo competente per il benestare
@@ -249,12 +255,6 @@ Organo competente per il benestare
 L’organo ufficiale competente per il benestare è il Laboratorio federale di prova dei
 materiali e di ricerca (LPMR). Il Consiglio federale può designare con decisione
 organi privati competenti per il benestare.
-3
-
-933.01
-
-Industria
-
 Art. 7
 
 Scelta dell’organo competente per il benestare
@@ -273,7 +273,9 @@ tante.
 2 La domanda è redatta in una lingua ufficiale svizzera o in inglese.
 3 La domanda contiene almeno le indicazioni di cui all’allegato 3. È corredata dei
 documenti necessari al suo esame.
-4 L’organo competente per il benestare può esigere altre indicazioni, sempre che necessario per l’esame.
+4 L’organo competente per il benestare può esigere altre indicazioni, sempre che
+
+necessario per l’esame.
 5 Se necessario per giudicare il prodotto da costruzione, l’organo competente per il
 
 benestare può:
@@ -308,7 +310,13 @@ Scadenza e proroga del benestare
 1 Il benestare tecnico è di regola rilasciato per cinque anni.
 2 Su domanda scritta può essere prorogato più volte.
 
+4
+
+Prodotti da costruzione
+
 Art. 11
+
+933.01
 
 Revoca del benestare
 
@@ -317,25 +325,21 @@ Revoca del benestare
 
 risulta che esso non è idoneo.
 
-4
-
-Prodotti da costruzione
-
-933.01
-
 Sezione 2: Controllo a posteriori (Sorveglianza del mercato)
 Art. 12
 
 Organi di controllo
 (art. 11 LProdC)
 
-1 Il controllo del rispetto della LProdC e delle disposizioni
+1 Il
 
-d’esecuzione spetta
+controllo del rispetto della LProdC e delle disposizioni d’esecuzione spetta
 all’Ufficio federale delle costruzioni e della logistica (Ufficio federale). Questo può
 far capo ad organi privati e pubblici.
 
-2 L’Ufficio federale può esigere che per un determinato periodo di tempo l’Amministrazione federale delle dogane gli notifichi l’importazione di prodotti da costruzione precisamente designati.
+2 L’Ufficio federale può esigere che per un determinato periodo di tempo l’Ammi-
+
+nistrazione federale delle dogane gli notifichi l’importazione di prodotti da costruzione precisamente designati.
 3 Gli organi federali che in virtù di altri atti legislativi federali pure controllano pro-
 
 dotti da costruzione, coordinano con l’Ufficio federale le loro attività nel settore del
@@ -344,7 +348,8 @@ Art. 13
 
 Esecuzione del controllo
 
-I prodotti da costruzione possono essere controllati durante la fabbricazione, il deposito, il trasporto o sul cantiere.
+I prodotti da costruzione possono essere controllati durante la fabbricazione, il
+deposito, il trasporto o sul cantiere.
 
 Sezione 3: Emolumenti
 (art. 14 LProdC)
@@ -369,28 +374,33 @@ Esigibilità e prescrizione
 mento è di 30 giorni.
 2 Il credito dell’emolumento si prescrive in cinque anni dalla sua esigibilità.
 
+5
+
+933.01
+
+Industria
+
 Sezione 4: Esecuzione
 Art. 16
 
 Autorità esecutiva
 
 L’esecuzione della presente ordinanza spetta all’Ufficio federale.
-
-5
-
-933.01
-
 Art. 17
-
-Industria
 
 Commissione dei prodotti da costruzione
 (art. 10 LProdC)
 
 1 Il Consiglio federale nomina il presidente e i membri della Commissione.
-2 La Commissione si compone di 19 membri al massimo, rappresentanti segnatamente gli interessi dell’industria edilizia, dei committenti e dei consumatori. Il Consiglio federale provvede affinché nessun gruppo d’interesse particolare abbia una
+2 La Commissione si compone di 19 membri al massimo, rappresentanti segnata-
+
+mente gli interessi dell’industria edilizia, dei committenti e dei consumatori. Il Consiglio federale provvede affinché nessun gruppo d’interesse particolare abbia una
 posizione dominante.
-3 La Commissione emana un regolamento interno che dev’essere approvato dal Dipartimento.
+3 La
+
+Commissione emana un regolamento interno che dev’essere approvato dal
+Dipartimento.
+
 4 L’Ufficio federale gestisce la segreteria.
 
 Art. 18
@@ -446,7 +456,8 @@ Compiti dell’organo di certificazione
 4.
 
 Certificazione del controllo della produzione all’interno dell’azienda:
-– prima ispezione dell’azienda e del controllo della produzione all’interno dell’azienda;
+– prima ispezione dell’azienda e del controllo della produzione all’interno
+dell’azienda;
 – eventualmente, costante sorveglianza, giudizio e riconoscimento del
 controllo della produzione all’interno dell’azienda.
 
@@ -458,12 +469,15 @@ Controllo della produzione all’interno dell’azienda.
 
 Compiti dell’organo di collaudo
 2. Primo collaudo del prodotto da costruzione.
-
 Spiegazioni
 Primo collaudo significa che prima di essere immesso nel ciclo di produzione il
 prodotto è esaminato per valutarne la conformità alla specificazione tecnica.
 Il controllo della produzione all’interno dell’azienda significa la sorveglianza continua in proprio della produzione da parte del fabbricante o dei suoi addetti, sotto la
 responsabilità del fabbricante.
+Il controllo della produzione all’interno dell’azienda comprende tutte le attività pianificate e sistematiche necessarie per creare sufficiente fiducia che un prodotto da
+costruzione soddisfa le esigenze della pertinente specificazione tecnica. Consiste in
+sorveglianze e collaudi e nell’impiego dei relativi risultati per l’equipaggiamento, le
+materie prime e la procedura di fabbricazione.
 
 7
 
@@ -471,12 +485,9 @@ responsabilità del fabbricante.
 
 Industria
 
-Il controllo della produzione all’interno dell’azienda comprende tutte le attività pianificate e sistematiche necessarie per creare sufficiente fiducia che un prodotto da
-costruzione soddisfa le esigenze della pertinente specificazione tecnica. Consiste in
-sorveglianze e collaudi e nell’impiego dei relativi risultati per l’equipaggiamento, le
-materie prime e la procedura di fabbricazione.
 L’intensità e l’entità del controllo della produzione all’interno dell’azienda dipendono dalle caratteristiche del prodotto, dalla sua composizione e dal livello di difficoltà della sua produzione.
-Per il controllo della produzione all’interno dell’azienda il fabbricante può incaricare un’altra impresa, che mette a disposizione le necessarie installazioni, impianti e
+Per il controllo della produzione all’interno dell’azienda il fabbricante può incaricare
+un’altra impresa, che mette a disposizione le necessarie installazioni, impianti e
 personale per il controllo della produzione.
 
 8
@@ -484,7 +495,6 @@ personale per il controllo della produzione.
 Prodotti da costruzione
 
 933.01
-
 Allegato 2
 (art. 2 lett. b)
 
@@ -528,7 +538,8 @@ costruzione soddisfa le esigenze della pertinente specificazione tecnica. Consis
 sorveglianze e collaudi e nell’impiego dei relativi risultati per l’equipaggiamento, le
 materie prime e la procedura di fabbricazione.
 L’intensità e l’entità del controllo della produzione all’interno dell’azienda dipendono dalle caratteristiche del prodotto, dalla sua composizione e dal livello di difficoltà della sua produzione.
-Per il controllo della produzione all’interno dell’azienda il fabbricante può incaricare un’altra impresa, che mette a disposizione le necessarie installazioni, impianti e
+Per il controllo della produzione all’interno dell’azienda il fabbricante può incaricare
+un’altra impresa, che mette a disposizione le necessarie installazioni, impianti e
 personale per il controllo della produzione.
 
 9
@@ -543,10 +554,9 @@ Allegato 3
 Domanda di rilascio di un benestare tecnico
 La domanda di rilascio di un benestare tecnico per un prodotto da costruzione deve
 almeno contenere:
+1.
 
 10
-
-1.
 
 Nome e indirizzo dell’organo competente per il benestare.
 
