@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (OPC-AVS/AI)"
 short: "OPC-AVS/AI"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur les prestations complémentaires
 831.301
 
 (OPC-AVS/AI)1 2
-du 15 janvier 1971 (Etat le 20 décembre 2005)
+du 15 janvier 1971 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -1001,7 +1001,6 @@ ou de l’assurance-invalidité;
 
 c.86 lorsque les dépenses reconnues, les revenus déterminants et la fortune subissent une diminution ou une augmentation pour une durée qui sera vraisemblablement longue; sont déterminants les dépenses nouvelles et les revenus
 nouveaux et durables, convertis sur une année, ainsi que la fortune existant à
-la date à laquelle le changement intervient; on peut renoncer à adapter la
 82
 83
 84
@@ -1025,6 +1024,7 @@ OPC – AVS/AI
 
 831.301
 
+la date à laquelle le changement intervient; on peut renoncer à adapter la
 prestation complémentaire annuelle, lorsque la modification est inférieure à
 120 francs par an;
 d.87 lors d’un contrôle périodique, si l’on constate un changement des dépenses
@@ -1056,7 +1056,6 @@ réservée lorsque l’obligation de renseigner a été violée.
 
 mentaire annuelle ne peut être effectué qu’une fois par an.91
 4 Si une prestation complémentaire en cours doit être réduite, en raison de la prise en
-
 compte d’un revenu minimum au sens des art. 14a, al. 2, et 14b, la réduction ne
 pourra avoir lieu avant l’écoulement d’un délai de six mois dès la notification de la
 décision afférente.92
@@ -1304,33 +1303,22 @@ sont supportés par la Confédération.
 
 III. Contentieux
 Art. 38109
-1 L’office fédéral et les organes d’exécution cantonaux intéressés peuvent également
+1 L’office fédéral et les organes d’exécution cantonaux intéressés ont qualité pour
 
-former un recours de droit administratif auprès du Tribunal fédéral des assurances
-contre les jugements rendus par les tribunaux des assurances cantonaux.110
-2 Les jugements rendus par les tribunaux des assurances cantonaux doivent leur être
+recourir devant le Tribunal fédéral contre des jugements rendus par les tribunaux
+cantonaux des assurances. L’office fédéral a également qualité pour recourir contre
+les jugements rendus par le Tribunal administratif fédéral.
+2 Les jugements doivent être notifiés par lettre recommandée aux autorités ayant
 
-notifiés par lettre recommandée.111
-3 Le recours de droit administratif peut être interjeté directement contre les décisions
-
-de l’office fédéral.112
+qualité pour recourir.
 
 108
-109
-110
-111
-112
 
 Nouvelle teneur selon le ch. 3 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
 (RO 1974 1594).
-Nouvelle teneur selon le ch. V de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973
-(RO 1972 2560).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3726).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3726).
-Introduit par le ch. 3 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
-(RO 1974 1594).
+109 Nouvelle teneur selon le ch. II 93 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 
 19
 
@@ -1339,14 +1327,14 @@ Introduit par le ch. 3 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 
 Prestations complémentaires à l'AVS et à l'AI
 
 C. Les subventions fédérales
-Art 39113
+Art 39110
 
 Montants des subventions
 
-1 ...114
+1 ...111
 2 Sont déterminantes, pour l’échelonnement des subventions fédérales d’après la
 capacité financière, les dispositions de la loi fédérale du 19 juin 1959 concernant la
-péréquation financière entre les cantons115.
+péréquation financière entre les cantons112.
 
 Art. 40
 
@@ -1366,7 +1354,7 @@ détails et peut prescrire l’usage de formules obligatoires.
 complémentaires contrôleront les comptes des communes et en établiront un résumé
 à l’intention de l’office fédéral conformément à ses instructions.
 4 Le compte porte sur l’année civile; il doit être présenté à l’office fédéral d’ici au
-31 décembre de l’année courante.116
+31 décembre de l’année courante.113
 
 Art. 41
 
@@ -1389,13 +1377,13 @@ Restitution: mesure d’ordre
 la LPC ou les prescriptions d’exécution n’ont pas été respectées, les subventions
 peuvent être bloquées jusqu’à ce que la situation soit régularisée.
 
-113
+110
 
 Nouvelle teneur selon l’art. 5 ch. 6 de l’O du 21 déc. 1973 réglant l’échelonnement des
 subventions fédérales d’après la capacité financière des cantons (RS 613.12).
-114 Abrogé par le ch. I de l’O du 2 déc. 1985 (RO 1985 2019).
-115 RS 613.1
-116 Nouvelle teneur selon le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994
+111 Abrogé par le ch. I de l’O du 2 déc. 1985 (RO 1985 2019).
+112 RS 613.1
+113 Nouvelle teneur selon le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 2928).
 
 20
@@ -1405,7 +1393,7 @@ subventions fédérales d’après la capacité financière des cantons (RS 613.
 OPC – AVS/AI
 
 Chapitre II Les prestations des institutions d’utilité publique
-I. Subventions de l’assurance-vieillesse, survivants et invalidité117
+I. Subventions de l’assurance-vieillesse, survivants et invalidité114
 Art. 43
 
 Fixation et versement
@@ -1419,7 +1407,7 @@ Pro Juventute.
 
 établiront annuellement un budget pour l’utilisation des subventions fédérales et
 tiendront une comptabilité séparée des subventions et des prestations financées par
-celles-ci. D’éventuels intérêts seront affectés aux mêmes buts que les subventions.118
+celles-ci. D’éventuels intérêts seront affectés aux mêmes buts que les subventions.115
 3 Les subventions peuvent être utilisées jusqu’à concurrence de 10 % pour couvrir
 les frais d’application dont l’existence est prouvée, à condition que ces frais ne
 soient pas déjà couverts par un contrat de prestations passé avec l’AVS ou l’AI. Pour
@@ -1427,7 +1415,7 @@ celles qui dépassent le montant de 2 millions de francs, le taux maximum est de
 Sont réputés frais d’application les salaires et les charges sociales, les frais de
 locaux, de secrétariat et de transport. L’office fédéral peut déterminer les frais à
 prendre en considération et autoriser une participation aux frais plus élevée lorsque
-les preuves correspondantes sont apportées.119
+les preuves correspondantes sont apportées.116
 4 L’art. 42 est applicable par analogie.
 
 Art. 44
@@ -1438,7 +1426,7 @@ Répartition
 
 ment à l’art. 10, al. 1, LPC, cinq sixièmes sont attribués aux organes cantonaux.
 L’affectation du solde est décidée par le comité de direction après entente avec
-l’office fédéral.120
+l’office fédéral.117
 2 La
 
 subvention allouée à l’association Pro Infirmis est destinée, pour les trois
@@ -1448,19 +1436,19 @@ au secrétariat général.
 3 La subvention allouée à la fondation Pro Juventute est destinée à être utilisée pour
 
 un quart dans les cantons; les trois autres quarts sont à la disposition du secrétariat
-général.121
+général.118
 
+114
+115
+116
 117
 118
-119
-120
-121
 
 Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le
 1er janv. 1979 (RO 1978 420).
 Nouvelle teneur selon le ch. V de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973
 (RO 1972 2560).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5637).
 Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1204).
@@ -1487,7 +1475,7 @@ Art. 45
 Champ d’activité des institutions
 
 Les prestations, au sens de l’art. 11 LPC, sont accordées
-a.122 par la fondation Pro Senectute aux hommes de plus de 65 ans et aux femmes
+a.119 par la fondation Pro Senectute aux hommes de plus de 65 ans et aux femmes
 de plus de 62 ans;
 b.
 
@@ -1498,7 +1486,7 @@ c.
 par la fondation Pro Juventute aux veuves âgées de moins de 62 ans et aux
 orphelins, si ces personnes ne sont pas invalides.
 
-Art. 46123
+Art. 46120
 
 Prestations à des invalides dans le besoin
 
@@ -1514,7 +1502,7 @@ Dispositions générales sur l’octroi des prestations
 
 fournir aux organes des institutions d’utilité publique les renseignements nécessaires
 à l’examen de sa situation. Les institutions d’utilité publique vérifient la véracité des
-renseignements fournis. La décision sera communiquée par écrit au requérant.124
+renseignements fournis. La décision sera communiquée par écrit au requérant.121
 2 Les prestations en espèces seront versées par la poste ou en main propre contre
 
 quittance.
@@ -1524,13 +1512,13 @@ Directives
 
 Les directives de la fondation Pro Senectute, de l’association Pro Infirmis et de la
 fondation Pro Juventute doivent contenir des dispositions concernant:
-122
+119
 
 Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le
 1er janv. 1979 (RO 1978 420).
-123 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
+120 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3877).
-124 Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
+121 Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1204).
 
 22
@@ -1539,7 +1527,7 @@ Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le
 
 OPC – AVS/AI
 
-a.125 la répartition des subventions entre les organes dans les cantons;
+a.122 la répartition des subventions entre les organes dans les cantons;
 b.
 
 les conditions qui doivent être remplies pour bénéficier des prestations;
@@ -1564,7 +1552,7 @@ g.
 
 la restitution des prestations touchées indûment;
 
-h.126 la compétence de l’organe central de donner aux organes, dans les cantons,
+h.123 la compétence de l’organe central de donner aux organes, dans les cantons,
 des instructions sur l’application des directives en général et dans des cas
 particuliers.
 
@@ -1580,7 +1568,7 @@ sujet un rapport particulier.
 2 Les institutions d’utilité publique feront contrôler périodiquement l’emploi des
 
 fonds par leurs organes dans les cantons. Les rapports de contrôle seront adressés
-aux organes centraux des institutions d’utilité publique et à l’office fédéral.127
+aux organes centraux des institutions d’utilité publique et à l’office fédéral.124
 3 L’office fédéral peut charger un bureau de revision de travaux de contrôle détermi-
 
 nés ou exiger de lui des indications complémentaires.
@@ -1599,13 +1587,13 @@ tutions d’utilité publique.
 
 de façon erronée, l’office fédéral exigera que les insuffisances constatées soient éliminées dans un délai convenable.
 
-125
+122
 
 Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le
 1er janv. 1979 (RO 1978 420).
-126 Introduite par le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979
+123 Introduite par le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979
 (RO 1978 420).
-127 Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
+124 Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1204).
 
 23
@@ -1633,13 +1621,13 @@ d’entre eux, de prestations complémentaires à double. La subvention fédéra
 accordée que pour une seule prestation complémentaire durant la même période.
 L’office fédéral peut en outre exiger des cantons qu’ils prennent des mesures pour
 déceler et éviter des versements à double.
-2 ...128
+2 ...125
 
 Art. 53
 
 Entre les services des cantons et les institutions d’utilité publique
 
-1 et 2 ...129
+1 et 2 ...126
 3 Les cantons peuvent passer des accords avec les institutions d’utilité publique en
 
 vue de coordonner l’activité de ces dernières à celle de leurs propres services chargés de l’octroi des prestations complémentaires.
@@ -1647,11 +1635,11 @@ Art. 54
 
 Entre les caisses de compensation et les autres organes
 
-1 ...130
+1 ...127
 2 L’office fédéral peut exiger que les caisses de compensation annoncent aux orga-
 
 nes d’exécution, au fur et à mesure, les modifications du droit à la rente de personnes qu’elles savent bénéficiaires de prestations complémentaires.
-Art. 54a131
+Art. 54a128
 
 Coordination avec la réduction des primes dans l’assurance-maladie
 
@@ -1662,10 +1650,10 @@ montants des réductions de primes octroyés - en vertu des dispositions cantona
 sur les réductions de primes - aux autres bénéficiaires de réductions qui relèvent de
 catégories de revenus comparables.
 
+125
+126
+127
 128
-129
-130
-131
 
 24
 
@@ -1701,14 +1689,14 @@ le nouveau canton de domicile, à compter du début du droit à la prestation
 complémentaire mensuelle.
 
 II. Surveillance de la Confédération
-Art. 55132
+Art. 55129
 
 Office fédéral des assurances sociales
 
 La surveillance prévue à l’art. 14 LPC est exercée par l’office fédéral qui veille à
 l’application uniforme des prescriptions légales; il peut, à cet effet, et sous réserve
 de la jurisprudence, donner aux organes d’exécution des instructions sur l’application des dispositions en général et dans des cas d’espèce.
-Art. 56133
+Art. 56130
 Art. 57
 
 Approbation de prescriptions
@@ -1718,23 +1706,23 @@ Approbation de prescriptions
 vent être soumises à l’autorité fédérale conformément à l’art. 15, al. 1 LPC, ainsi que
 les autres prescriptions qui pourraient être édictées en vertu d’une délégation de
 pouvoirs; ces dispositions de prescriptions doivent être remises à la Chancellerie
-fédérale.134
+fédérale.131
 2 Les institutions d’utilité publique soumettront leurs directives à l’approbation de
 
-l’office fédéral.135
+l’office fédéral.132
 3 Toutes autres prescriptions relatives aux prestations complémentaires, notamment
 
 des instructions et directives, ainsi que des accords au sens de l’art. 53, al. 3, seront
 portés à la connaissance de l’office fédéral.
 
-132
+129
 
 Nouvelle teneur selon le ch. 3 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
 (RO 1974 1594).
-133 Abrogé par le ch. I de l’O du 24 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4369).
-134 Nouvelle teneur selon le ch. 17 de l’annexe à l’O du 30 janv. 1991 relative à l’approbation
+130 Abrogé par le ch. I de l’O du 24 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4369).
+131 Nouvelle teneur selon le ch. 17 de l’annexe à l’O du 30 janv. 1991 relative à l’approbation
 d’actes législatifs des cantons par la Confédération (RS 172.068).
-135 Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
+132 Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1204).
 
 25
@@ -1761,10 +1749,10 @@ Entrée en vigueur et exécution
 
 1 La présente ordonnance prend effet le 1er janvier 1971. L’ordonnance du 6 décem-
 
-bre 1965 relative à la loi fédérale sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité136 est abrogée à la même date.
+bre 1965 relative à la loi fédérale sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité133 est abrogée à la même date.
 2 Le département est chargé de l’exécution.
 
-Dispositions finales de la modification du 12 juin 1989137
+Dispositions finales de la modification du 12 juin 1989134
 a. Mise en œuvre du nouvel art. 17a (Dessaisissement de fortune)
 1 Si la renonciation à des parts de fortune est antérieure à l’entrée en vigueur de
 
@@ -1773,19 +1761,19 @@ l’art. 17a, les parts de fortune seront soumises à la réduction annuelle dè
 
 au plus tard lors du prochain examen périodique des conditions économiques
 (art. 30).
-b. Modifications des art. 1 et 2138
+b. Modifications des art. 1 et 2135
 Pour les prestations complémentaires en cours, les modifications intervenues aux
 art. 1 et 2 prendront effet au plus tard lors du prochain examen périodique des conditions économiques (art. 30).
 
-Disposition finale de la modification du 29 novembre 1995139
-En présence d’une rente de vieillesse en cours pour couple versée en vertu des dispositions transitoires de la dixième révision de l’AVS140, chaque époux a droit à des
+Disposition finale de la modification du 29 novembre 1995136
+En présence d’une rente de vieillesse en cours pour couple versée en vertu des dispositions transitoires de la dixième révision de l’AVS137, chaque époux a droit à des
 prestations complémentaires s’il vit séparé de son conjoint.
 
+133
+134
+135
 136
 137
-138
-139
-140
 
 26
 
@@ -1799,7 +1787,7 @@ RO 1996 2466
 
 OPC – AVS/AI
 
-Dispositions finales de la modification du 26 novembre 1997141
+Dispositions finales de la modification du 26 novembre 1997138
 a. Modification de l’art. 1a OPC
 1 La prestation complémentaire annuelle revenant à des couples ayant droit à une
 
@@ -1840,7 +1828,7 @@ Montant pour couples
 
 Couples
 
-141
+138
 
 RO 1997 2961
 

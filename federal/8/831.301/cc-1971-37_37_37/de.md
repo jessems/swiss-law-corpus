@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Verordnung vom 15. Januar 1971 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)"
 short: "ELV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenversicherung
 831.301
 
 (ELV)1
-vom 15. Januar 1971 (Stand am 20. Dezember 2005)
+vom 15. Januar 1971 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -181,8 +181,7 @@ Höchstbetrag der jährlichen Ergänzungsleistung
 Für den Ehegatten, der nicht im Heim oder Spital lebt, gilt die Begrenzung nach
 Artikel 3a Absatz 2 ELG, für denjenigen, der im Heim oder Spital lebt, diejenige
 nach Artikel 3a Absatz 3 ELG. Leben beide Ehegatten im Heim oder Spital, so ist
-für jeden einzelnen Ehegatten die Begrenzung nach Artikel 3a Absatz 3 ELG
-anwendbar.
+für jeden einzelnen Ehegatten die Begrenzung nach Artikel 3a Absatz 3 ELG anwendbar.
 Art. 216
 
 Geschiedene Personen
@@ -253,8 +252,7 @@ oder IV begründen23
 rente der Alters- und Hinterlassenenversicherung (AHV) oder der Invalidenversicherung (IV) begründen, wird wie folgt berechnet:24
 a.
 
-Leben die Kinder mit den Eltern zusammen, erfolgt eine gemeinsame
-Berechnung der Ergänzungsleistung.
+Leben die Kinder mit den Eltern zusammen, erfolgt eine gemeinsame Berechnung der Ergänzungsleistung.
 
 b.25 Leben die Kinder nur mit einem Elternteil zusammen, der rentenberechtigt
 ist oder für den Anspruch auf eine Zusatzrente der AHV oder IV besteht, so
@@ -262,8 +260,7 @@ wird die Ergänzungsleistung zusammen mit diesem Elternteil festgelegt.
 c.
 
 Lebt das Kind nicht bei den Eltern oder lebt es bei einem Elternteil, der nicht
-rentenberechtigt ist und für den auch kein Anspruch auf eine Zusatzrente
-besteht, so ist die Ergänzungsleistung gesondert zu berechnen.26
+rentenberechtigt ist und für den auch kein Anspruch auf eine Zusatzrente besteht, so ist die Ergänzungsleistung gesondert zu berechnen.26
 
 2 Bei einer Berechnung nach Absatz 1 Buchstaben b und c ist das Einkommen der
 
@@ -372,8 +369,7 @@ Mietwert und Einkommen aus Untermiete
 
 1 Für die Bemessung des Mietwertes der vom Eigentümer oder Nutzniesser bewohn-
 
-ten Wohnung sowie des Einkommens aus Untermiete sind die Grundsätze der
-Gesetzgebung über die direkte kantonale Steuer im Wohnsitzkanton massgebend.
+ten Wohnung sowie des Einkommens aus Untermiete sind die Grundsätze der Gesetzgebung über die direkte kantonale Steuer im Wohnsitzkanton massgebend.
 2 Fehlen solche Grundsätze, sind diejenigen über die direkte Bundessteuer mass-
 
 gebend.
@@ -851,8 +847,7 @@ Geltendmachung des Anspruches
 Anmeldung geltend gemacht. Artikel 67 Absatz 1 AHVV72 ist sinngemäss anwendbar.
 2 Das Anmeldeformular hat Aufschluss zu geben über die Personalien und die Ein-
 
-kommens- und Vermögensverhältnisse aller in die Berechnung der jährlichen
-Ergänzungsleistung eingeschlossenen Personen.
+kommens- und Vermögensverhältnisse aller in die Berechnung der jährlichen Ergänzungsleistung eingeschlossenen Personen.
 Art. 21
 
 Beginn und Ende des Anspruches
@@ -961,16 +956,15 @@ Vermögen
 der Regel die während des vorausgegangenen Kalenderjahres erzielten anrechenbaren Einnahmen sowie das am 1. Januar des Bezugsjahres vorhandene Vermögen.
 2 Bei Versicherten, deren anrechenbare Einnahmen und deren Vermögen im Sinne
 
-des ELG aufgrund einer Steuerveranlagung ermittelt werden kann, sind die kantonalen Durchführungsstellen befugt, als Berechnungsperiode die der letzten Steuerveranlagung zugrundeliegende Berechnungsperiode zu wählen, falls inzwischen
+des ELG aufgrund einer Steuerveranlagung ermittelt werden kann, sind die kantonalen Durchführungsstellen befugt, als Berechnungsperiode die der letzten Steuerveranlagung zugrunde liegende Berechnungsperiode zu wählen, falls inzwischen
 keine Änderung der wirtschaftlichen Verhältnisse der versicherten Person eingetreten ist.
 3 Bei der Bemessung der jährlichen Ergänzungsleistung sind die laufenden Renten,
 
 Pensionen und anderen wiederkehrenden Leistungen (Art. 3c Abs. 1 Bst. d ELG)
 anzurechnen.
-4 Kann
+4 Kann die Person, die eine jährliche Ergänzungsleistung beansprucht, mit der An-
 
-die Person, die eine jährliche Ergänzungsleistung beansprucht, mit der
-Anmeldung glaubhaft machen, dass sie während des Zeitraumes, für welchen sie die
+meldung glaubhaft machen, dass sie während des Zeitraumes, für welchen sie die
 jährliche Ergänzungsleistung begehrt, wesentlich kleinere anrechenbare Einnahmen
 erzielen werde als während der Berechnungsperiode nach Absatz 1 oder 2, so ist auf
 die mutmasslichen, auf ein Jahr umgerechneten anrechenbaren Einnahmen und auf
@@ -981,8 +975,7 @@ Meldepflicht
 
 Von jeder Änderung der persönlichen und von jeder ins Gewicht fallenden Änderung der wirtschaftlichen Verhältnisse des Anspruchsberechtigten hat dieser, sein
 gesetzlicher Vertreter oder gegebenenfalls die Drittperson oder die Behörde, welcher
-eine Ergänzungsleistung ausbezahlt wird, der kantonalen Durchführungsstelle
-unverzüglich Mitteilung zu machen. Diese Meldepflicht erstreckt sich auch auf Veränderungen, welche bei an der Ergänzungsleistung beteiligten Familiengliedern des
+eine Ergänzungsleistung ausbezahlt wird, der kantonalen Durchführungsstelle unverzüglich Mitteilung zu machen. Diese Meldepflicht erstreckt sich auch auf Veränderungen, welche bei an der Ergänzungsleistung beteiligten Familiengliedern des
 Bezugsberechtigten eintreten.
 Art. 2581
 
@@ -990,7 +983,7 @@ Art. 2581
 
 1 Die jährliche Ergänzungsleistung ist zu erhöhen, herabzusetzen oder aufzuheben:83
 
-a.84 bei jeder Veränderung der der Berechnung der jährlichen Ergänzungsleistung zugrundeliegenden Personengemeinschaft;
+a.84 bei jeder Veränderung der der Berechnung der jährlichen Ergänzungsleistung zugrunde liegenden Personengemeinschaft;
 80
 81
 82
@@ -1209,8 +1202,8 @@ Verwaltungskosten
 2 Hat ein Kanton die Festsetzung und Auszahlung der Ergänzungsleistungen seiner
 
 Ausgleichskasse übertragen, so hat er ihr die daraus erwachsenden Verwaltungskosten zu vergüten. Die Vergütungsregelung bedarf der Genehmigung des Bundesamtes
-für Sozialversicherung (Bundesamt).104
-Art. 32a105
+für Sozialversicherungen104 (Bundesamt).105
+Art. 32a106
 
 Register der Ergänzungsleistungen ohne Rente der Alters-,
 Hinterlassenen- und Invalidenversicherung
@@ -1231,7 +1224,7 @@ mindestens einmal eine Revision durchzuführen.
 Gemeinden überlassen, haben dafür zu sorgen, dass bei der ständigen Gemeindestelle in der Regel alle Jahre eine Revision durchgeführt wird.
 3 Die Revision hat sich auf die materielle Rechtsanwendung, die Buchhaltung und
 
-die Geschäftsführung zu erstrecken. Das Bundesamt kann den Revisionsstellen entsprechende Weisungen erteilen.106
+die Geschäftsführung zu erstrecken. Das Bundesamt kann den Revisionsstellen entsprechende Weisungen erteilen.107
 Art. 34
 
 Revisionsstellen
@@ -1239,28 +1232,37 @@ Revisionsstellen
 1 Die Revision einer Ausgleichskasse, die Ergänzungsleistungen festsetzt und aus-
 
 zahlt, obliegt der Revisionsstelle, welche die Ausgleichskasse gemäss Artikel 68
-AHVG107 revidiert.
-2 Für die Revision anderer Durchführungsstellen bezeichnet der Kanton die Revi-
+AHVG108 revidiert.
 
-sionsstelle. Er kann die Aufgabe einer für die Revision von Ausgleichskassen zugelassenen Revisionsstelle oder einer geeigneten kantonalen Kontrollstelle übertragen.
 103
 104
 
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3726).
-105 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 695).
-106 Fassung gemäss Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
-(AS 1974 1594).
-107 SR 831.10
+105
+106
+107
+108
 
 18
+
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3726).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 695).
+Fassung gemäss Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
+(AS 1974 1594).
+SR 831.10
 
 831.301
 
 Verordnung
 
+2 Für die Revision anderer Durchführungsstellen bezeichnet der Kanton die Revi-
+
+sionsstelle. Er kann die Aufgabe einer für die Revision von Ausgleichskassen zugelassenen Revisionsstelle oder einer geeigneten kantonalen Kontrollstelle übertragen.
 Art. 35
 
 Revisionsbericht
@@ -1270,7 +1272,7 @@ Revisionsbericht
 ist ein Bericht abzufassen.
 2 Die Berichte sind dem Bundesamt in einer von diesem zu bestimmenden Frist
 
-zuzustellen.108
+zuzustellen.109
 Art. 36
 
 Kosten
@@ -1290,33 +1292,22 @@ worden sind, so hat das Bundesamt die Behebung der Mängel innert angemessener
 Frist zu verlangen.
 
 III. Rechtspflege
-Art. 38109
-1 Das Bundesamt und die beteiligten kantonalen Durchführungsstellen sind befugt,
+Art. 38110
+1 Das Bundesamt und die beteiligten kantonalen Durchführungsstellen sind berech-
 
-gegen Entscheide des kantonalen Versicherungsgerichts Verwaltungsgerichtsbeschwerde beim Eidgenössischen Versicherungsgericht zu führen.110
-2 Die Entscheide des kantonalen Versicherungsgerichts sind ihnen mit eingeschrie-
+tigt, gegen Entscheide der kantonalen Versicherungsgerichte beim Bundesgericht
+Beschwerde zu erheben. Das Bundesamt ist auch zur Beschwerde gegen Entscheide
+des Bundesverwaltungsgerichts berechtigt.
+2 Die Entscheide sind den beschwerdeberechtigten Behörden mit eingeschriebenem
 
-benem Brief zuzustellen.111
-3 Gegen Verfügungen des Bundesamtes ist unmittelbar die Verwaltungsgerichts-
+Brief zuzustellen.
 
-beschwerde zulässig.112
-
-108
 109
-110
-111
-112
 
-Fassung gemäss Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
-(AS 1974 1594).
-Fassung gemäss Ziff. V der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
+Fassung gemäss Ziff. II 93 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+110 Fassung gemäss Ziff. V der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
 (AS 1972 2507).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3726).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3726).
-Eingefügt durch Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
-(AS 1974 1594).
 
 19
 
@@ -1325,14 +1316,14 @@ Eingefügt durch Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
 Ergänzungsleistungen zur AHV und IV
 
 C. Die Beiträge des Bundes
-Art. 39113
+Art. 39111
 
 Höhe
 
-1 ...114
+1 ...112
 2 Massgebend für die Abstufung der Bundesbeiträge nach der Finanzkraft sind die
 
-Bestimmungen des Bundesgesetzes vom 19. Juni 1959115 über den Finanzausgleich
+Bestimmungen des Bundesgesetzes vom 19. Juni 1959113 über den Finanzausgleich
 unter den Kantonen.
 Art. 40
 
@@ -1352,7 +1343,7 @@ Gemeinden überlassen, haben die Abrechnungen der Gemeinden zu überprüfen und
 zuhanden des Bundesamtes nach dessen Richtlinien zusammenzufassen.
 4 Die Abrechnung erstreckt sich jeweils auf ein Kalenderjahr und ist dem Bundesamt
 
-bis 31. Dezember des betreffenden Jahres einzureichen.116
+bis 31. Dezember des betreffenden Jahres einzureichen.114
 Art. 41
 
 Auszahlung und Vorschüsse
@@ -1373,12 +1364,12 @@ Rückerstattung und Aufschub
 des ELG oder die Ausführungsbestimmungen nicht beachtet, so können bis zur
 Behebung der Mängel Beiträge zurückbehalten werden.
 
-113
+111
 
 Fassung gemäss Art. 5 Ziff. 6 der V vom 21. Dez. 1973 über die Abstufung der Bundesbeiträge nach der Finanzkraft der Kantone (SR 613.12).
-114 Aufgehoben durch Ziff. I der V vom 2. Dez. 1985 (AS 1985 2019).
-115 SR 613.1
-116 Fassung gemäss Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994
+112 Aufgehoben durch Ziff. I der V vom 2. Dez. 1985 (AS 1985 2019).
+113 SR 613.1
+114 Fassung gemäss Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 2928).
 
 20
@@ -1388,7 +1379,7 @@ Fassung gemäss Art. 5 Ziff. 6 der V vom 21. Dez. 1973 über die Abstufung der B
 Verordnung
 
 Zweiter Abschnitt: Die Leistungen der gemeinnützigen Institutionen
-I. Beiträge der Alters-, Hinterlassenen- und Invalidenversicherung117
+I. Beiträge der Alters-, Hinterlassenen- und Invalidenversicherung115
 Art. 43
 
 Festsetzung und Auszahlung
@@ -1402,12 +1393,12 @@ aus.
 
 erstellen über die Verwendung der Bundesbeiträge jährlich einen Voranschlag. Über
 die Beiträge und die daraus gewährten Leistungen ist gesondert Buch zu führen.
-Allfällige Zinsen sind zu den gleichen Zwecken zu verwenden wie die Beiträge.118
+Allfällige Zinsen sind zu den gleichen Zwecken zu verwenden wie die Beiträge.116
 3 Zur Deckung der ausgewiesenen Durchführungskosten dürfen bis zu 10 Prozent
 
 der Beiträge verwendet werden, sofern diese Kosten nicht im Rahmen eines Leistungsvertrag mit der AHV oder der IV bereits abgegolten sind. Ab 2 Millionen
 Franken beträgt der Höchstansatz 5 Prozent. Als Durchführungskosten gelten Löhne
-und Sozialaufwendungen, Raum-, Sekretariats- und Transportkosten. Das Bundesamt kann die anrechenbaren Kosten festlegen und einen höheren Kostenanteil bewilligen, wenn der entsprechende Nachweis erbracht wird.119
+und Sozialaufwendungen, Raum-, Sekretariats- und Transportkosten. Das Bundesamt kann die anrechenbaren Kosten festlegen und einen höheren Kostenanteil bewilligen, wenn der entsprechende Nachweis erbracht wird.117
 4 Artikel 42 ist sinngemäss anwendbar.
 
 Art. 44
@@ -1416,19 +1407,19 @@ Verteilung
 
 1 Vom Beitrag an die Stiftung Pro Senectute nach Artikel 10 Absatz 1 ELG werden
 
-fünf Sechstel den kantonalen Organen zugewiesen. Den Rest verwendet das Direktionskomitee im Einvernehmen mit dem Bundesamt.120
+fünf Sechstel den kantonalen Organen zugewiesen. Den Rest verwendet das Direktionskomitee im Einvernehmen mit dem Bundesamt.118
 2 Vom Beitrag an die Vereinigung Pro Infirmis gehen drei Viertel an die von dieser
 
 Institution bezeichneten Organe in den Kantonen, während ein Viertel dem Zentralsekretariat zur Verfügung steht.
 3 Vom Beitrag an die Stiftung Pro Juventute ist ein Viertel für die Verteilung in den
 
-Kantonen bestimmt, während drei Viertel dem Zentralsekretariat zur Verfügung stehen.121
+Kantonen bestimmt, während drei Viertel dem Zentralsekretariat zur Verfügung stehen.119
 
+115
+116
 117
 118
 119
-120
-121
 
 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
@@ -1462,8 +1453,7 @@ Art. 45
 Tätigkeitsbereich der Institutionen
 
 Leistungen im Sinne von Artikel 11 ELG gewährt
-a.122 die Stiftung Pro Senectute den über 65jährigen Männern und den über
-62jährigen Frauen;
+a.120 die Stiftung Pro Senectute den über 65-jährigen Männern und den über 62jährigen Frauen;
 b.
 
 die Vereinigung Pro Infirmis den Invaliden, sofern sie nicht zu dem unter
@@ -1471,8 +1461,7 @@ Buchstabe a umschriebenen Personenkreis gehören;
 
 c.
 
-die Stiftung Pro Juventute den Witwen unter 62 Jahren und den Waisen,
-sofern sie nicht invalid sind.
+die Stiftung Pro Juventute den Witwen unter 62 Jahren und den Waisen, sofern sie nicht invalid sind.
 
 Art. 46
 
@@ -1489,16 +1478,16 @@ Allgemeine Leistungsregeln
 
 Organ der gemeinnützigen Institution die für die Prüfung der Verhältnisse nötigen
 Auskünfte zu erteilen. Die gemeinnützigen Institutionen prüfen die Richtigkeit der
-Angaben und teilen dem Gesuchsteller den Entscheid schriftlich mit.123
+Angaben und teilen dem Gesuchsteller den Entscheid schriftlich mit.121
 2 Die Geldleistungen sind durch die Post oder persönlich gegen Quittung auszurich-
 
 ten.
 
-122
+120
 
 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
-123 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
+121 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
 (AS 1986 1204).
 
 22
@@ -1511,8 +1500,8 @@ Art. 48
 
 Leitsätze
 
-Die Leitsätze der Stiftung Pro Senectute, der Vereinigung Pro Infirmis und der Stiftung Pro Juventute müssen Bestimmungen enthalten über124
-a.125 die Verteilung der Beiträge an die Organe in den einzelnen Kantonen;
+Die Leitsätze der Stiftung Pro Senectute, der Vereinigung Pro Infirmis und der Stiftung Pro Juventute müssen Bestimmungen enthalten über122
+a.123 die Verteilung der Beiträge an die Organe in den einzelnen Kantonen;
 b.
 
 die Voraussetzungen für die Gewährung der Leistungen;
@@ -1538,8 +1527,8 @@ g.
 
 die Rückerstattung zu Unrecht bezogener Leistungen;
 
-h.126 die Befugnis des Zentralorgans, den Organen in den Kantonen Weisungen
-über den Vollzug der Leitsätze im allgemeinen und im Einzelfall zu erteilen.
+h.124 die Befugnis des Zentralorgans, den Organen in den Kantonen Weisungen
+über den Vollzug der Leitsätze im Allgemeinen und im Einzelfall zu erteilen.
 
 III. Kontrollen und Berichte
 Art. 49
@@ -1553,7 +1542,7 @@ ist gesondert Bericht zu erstatten.
 2 Die gemeinnützigen Institutionen haben dafür zu sorgen, dass bei ihren Organen in
 
 den Kantonen die Verwendung der Mittel periodisch geprüft wird. Die Kontrollberichte gehen an die zentralen Organe der gemeinnützigen Institutionen und an das
-Bundesamt.127
+Bundesamt.125
 3 Das Bundesamt kann den Revisionsstellen bestimmte Revisionsaufträge erteilen
 oder von ihnen ergänzende Angaben einholen.
 
@@ -1565,15 +1554,15 @@ Kontrolle durch das Bundesamt
 
 Institutionen die gesetzmässige Verwendung der Bundesbeiträge; es kann bei den
 kantonalen Organen ergänzende Kontrollen durchführen.
-124
+122
 
 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
-125 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+123 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
-126 Eingefügt durch Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+124 Eingefügt durch Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
-127 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
+125 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
 (AS 1986 1204).
 
 23
@@ -1609,13 +1598,13 @@ leistungen durch einen oder mehrere Kantone zu verhindern. Der Bundesbeitrag
 wird für den gleichen Zeitraum jeweils nur für eine Ergänzungsleistung gewährt.
 Das Bundesamt kann überdies von den Kantonen Vorkehren zur Feststellung und
 Vermeidung von Doppelzahlungen verlangen.
-2 ...128
+2 ...126
 
 Art. 53
 
 Zwischen kantonalen Stellen und gemeinnützigen Institutionen
 
-1 und 2 ...129
+1 und 2 ...127
 3 Die Kantone können mit den gemeinnützigen Institutionen Vereinbarungen über
 
 die Koordination der Tätigkeit der für die Gewährung von Ergänzungsleistungen
@@ -1625,14 +1614,14 @@ Art. 54
 
 Zwischen den Ausgleichskassen und den übrigen Stellen
 
-1 ...130
+1 ...128
 2 Das Bundesamt kann die Ausgleichskassen verpflichten, über Änderungen, die im
 
 Rentenanspruch eines ihnen bekannten Bezügers von Ergänzungsleistungen eintreten, laufend den Durchführungsstellen Meldung zu erstatten.
 
+126
+127
 128
-129
-130
 
 24
 
@@ -1644,7 +1633,7 @@ Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
 
 Verordnung
 
-Art. 54a131
+Art. 54a129
 
 Koordination mit der Prämienverbilligung
 in der Krankenversicherung
@@ -1676,13 +1665,13 @@ auszurichtende Ergänzungsleistung.
 II. Aufsicht des Bundes
 Art. 55
 
-Bundesamt für Sozialversicherung
+Bundesamt für Sozialversicherungen
 
 Die Aufsicht gemäss Artikel 14 ELG wird durch das Bundesamt ausgeübt. Es sorgt
 für eine einheitliche Anwendung der gesetzlichen Vorschriften und kann zu diesem
 Zwecke den Durchführungsstellen vorbehältlich der Rechtsprechung Weisungen
-über den Vollzug der Bestimmungen im allgemeinen und im Einzelfalle erteilen.
-Art. 56132
+über den Vollzug der Bestimmungen im Allgemeinen und im Einzelfalle erteilen.
+Art. 56130
 Art. 57
 
 Genehmigung von Vorschriften
@@ -1690,14 +1679,14 @@ Genehmigung von Vorschriften
 1 Die Genehmigung kantonaler Erlasse nach Artikel 15 Absatz 1 ELG und allfälliger
 
 weiterer kantonaler Vorschriften, die sich auf eine gesetzliche Ermächtigung stützen,
-steht dem Bund zu; die Erlasse und Vorschriften sind der Bundeskanzlei einzureichen.133
-131
+steht dem Bund zu; die Erlasse und Vorschriften sind der Bundeskanzlei einzureichen.131
+129
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
-132 Aufgehoben durch Ziff. I der V vom 24. Sept. 2004, mit Wirkung seit 1. Jan. 2005
+130 Aufgehoben durch Ziff. I der V vom 24. Sept. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4369).
-133 Fassung gemäss Anhang Ziff. 17 der V vom 30. Jan. 1991 über die Genehmigung
+131 Fassung gemäss Anhang Ziff. 17 der V vom 30. Jan. 1991 über die Genehmigung
 kantonaler Erlasse durch den Bund (SR 172.068).
 
 25
@@ -1706,11 +1695,9 @@ kantonaler Erlasse durch den Bund (SR 172.068).
 
 Ergänzungsleistungen zur AHV und IV
 
-2 Die
+2 Die gemeinnützigen Institutionen reichen ihre Leitsätze dem Bundesamt zur Ge-
 
-gemeinnützigen Institutionen reichen ihre Leitsätze dem Bundesamt zur
-Genehmigung ein.134
-
+nehmigung ein.132
 3 Weitere
 
 Vorschriften über Ergänzungsleistungen, namentlich Weisungen und
@@ -1733,12 +1720,12 @@ Inkrafttreten und Vollzug
 
 1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1971 in Kraft. Auf den glei-
 
-chen Zeitpunkt wird die Verordnung vom 6. Dezember 1965135 zum Bundesgesetz
+chen Zeitpunkt wird die Verordnung vom 6. Dezember 1965133 zum Bundesgesetz
 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 aufgehoben.
 2 Das Departement ist mit dem Vollzug beauftragt.
 
-Schlussbestimmungen der Änderung vom 12. Juni 1989136
+Schlussbestimmungen der Änderung vom 12. Juni 1989134
 a. Anwendung des neuen Artikels 17a (Vermögensverzicht)
 1 Vermögenswerte, auf die vor Inkrafttreten von Artikel 17a verzichtet worden ist,
 
@@ -1746,17 +1733,17 @@ unterliegen erst ab 1. Januar 1990 der jährlichen Verminderung.
 2 Bei Ergänzungsleistungen, die im Zeitpunkt des Inkrafttretens schon laufen, ist der
 
 verminderte Vermögensbetrag spätestens ab der nächsten Überprüfung der wirtschaftlichen Verhältnisse (Art. 30) zu berücksichtigen.
-b. Änderung der Artikel 1 und 2137
+b. Änderung der Artikel 1 und 2135
 Die Änderungen der Artikel 1 und 2 sind bei Ergänzungsleistungen, die im Zeitpunkt des Inkrafttretens schon laufen, spätestens ab der nächsten Überprüfung der
 wirtschaftlichen Verhältnisse (Art. 30) zu berücksichtigen.
 
-134
+132
 
 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
 (AS 1986 1204).
-135 [AS 1965 1045, 1969 77 Ziff. II Bst. B Ziff. 6 125 Ziff. V Bst. a]
-136 AS 1989 1238
-137 Art. 2 hat eine neue Fassung.
+133 [AS 1965 1045, 1969 77 Ziff. II Bst. B Ziff. 6 125 Ziff. V Bst. a]
+134 AS 1989 1238
+135 Art. 2 hat eine neue Fassung.
 
 26
 
@@ -1764,12 +1751,12 @@ Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
 
 Verordnung
 
-Schlussbestimmung der Änderung vom 29. November 1995138
+Schlussbestimmung der Änderung vom 29. November 1995136
 Bei laufenden Ehepaar-Altersrenten gemäss Übergangsbestimmungen der zehnten
-AHV-Revision139 hat bei Trennung der Ehe jeder Ehegatte einen eigenen Anspruch
+AHV-Revision137 hat bei Trennung der Ehe jeder Ehegatte einen eigenen Anspruch
 auf Ergänzungsleistungen.
 
-Schlussbestimmungen der Änderung vom 26. November 1997140
+Schlussbestimmungen der Änderung vom 26. November 1997138
 a. Änderung von Artikel 1a ELV
 1 Bei Ehepaaren, die im Monat vor dem Inkrafttreten der 3. EL-Revision Anspruch
 
@@ -1806,9 +1793,9 @@ Betrag für Alleinstehende
 Betrag für Ehepaare
 +1200 Franken
 
+136
+137
 138
-139
-140
 
 AS 1996 695
 AS 1996 2466
