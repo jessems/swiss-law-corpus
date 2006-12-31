@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Legge federale del 17 dicembre 2004 sulla sorveglianza delle imprese di assicurazione (Legge sulla sorveglianza degli assicuratori, LSA)"
 short: "LSA"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla sorveglianza delle imprese di assicurazione
 961.01
 
 (Legge sulla sorveglianza degli assicuratori, LSA)
-del 17 dicembre 2004 (Stato 6 dicembre 2006)
+del 17 dicembre 2004 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 82 capoverso 1, 98 capoverso 3, 117 capoverso 1 e 122 capoverso 1
@@ -1750,17 +1750,12 @@ verifiche dirette o dell’assistenza amministrativa da parte dell’autorità d
 
 nano la cooperazione con autorità estere preposte alla sorveglianza dei mercati
 finanziari.
-Art. 83
+Art. 8313
 
-Commissione di ricorso
+Giurisdizione amministrativa
 
-1 La Commissione federale di ricorso in materia di sorveglianza delle assicurazioni
-
-private decide in prima istanza sui ricorsi contro le decisioni prese dall’autorità di
-sorveglianza in applicazione della presente legge e degli altri atti normativi inerenti
-alla sorveglianza degli assicuratori.
-2 Le decisioni della Commissione sono impugnabili con ricorso di diritto amministrativo al Tribunale federale.
-
+Le decisioni dell’autorità di sorveglianza sono impugnabili con ricorso secondo le
+disposizioni generali della procedura federale.
 Art. 84
 
 Procedura
@@ -1768,7 +1763,7 @@ Procedura
 1 Nel Foglio federale sono comunicate le decisioni prese sui tariffali concernenti
 
 contratti d’assicurazioni in corso. La comunicazione descrive sommariamente l’oggetto e il contenuto della decisione e, per gli assicurati, equivale a notificazione della
-decisione secondo l’articolo 36 della legge federale del 20 dicembre 196813 sulla
+decisione secondo l’articolo 36 della legge federale del 20 dicembre 196814 sulla
 procedura amministrativa.
 2 I ricorsi devono essere presentati entro 30 giorni dalla comunicazione della decisione.
 3 I ricorsi contro decisioni sulle tariffe non hanno effetto sospensivo.
@@ -1783,13 +1778,17 @@ assicurazione o fra queste e gli assicurati.
 2 Per
 
 le controversie relative alle assicurazioni complementari all’assicurazione
-sociale malattie secondo la legge federale del 18 marzo 199414 sull’assicurazione
+sociale malattie secondo la legge federale del 18 marzo 199415 sull’assicurazione
 malattie, i Cantoni prevedono una procedura semplice e spedita, nella quale il giudice accerta d’ufficio i fatti e valuta liberamente le prove.
+
 13
 14
+15
 
 26
 
+Nuovo testo giusta l’art. 52 della L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 172.021
 RS 832.10
 
@@ -1802,7 +1801,7 @@ Legge sulla sorveglianza degli assicuratori
 durali alle parti; tuttavia il giudice può mettere tutte o parte di queste spese a carico
 della parte temeraria.
 
-Capitolo 8: Disposizioni penali
+Capitolo 8: Disposizioni penali16
 Art. 86
 
 Contravvenzioni
@@ -1834,7 +1833,7 @@ viola l’obbligo di informare previsto dall’articolo 45;
 f.
 
 viola le disposizioni dell’articolo 79c capoverso 1 della legge federale del
-19 dicembre 195815 sulla circolazione stradale relative alla liquidazione dei
+19 dicembre 195817 sulla circolazione stradale relative alla liquidazione dei
 sinistri nel settore dell’assicurazione di responsabilità civile per i veicoli a
 motore;
 
@@ -1850,15 +1849,17 @@ viola una decisione emanata con la comminatoria della pena prevista nel presente
 2 Se l’autore ha agito per negligenza, la pena è della multa sino a 50 000 franchi.
 3 L’autorità di sorveglianza persegue e giudica tali infrazioni secondo le prescrizioni
 
-della legge federale del 22 marzo 197416 sul diritto penale amministrativo.
+della legge federale del 22 marzo 197418 sul diritto penale amministrativo.
 Art. 87
 
 Delitti
 
 1 È punito con la detenzione o con la multa sino a 1 000 000 franchi chiunque:
 
-15
 16
+
+17
+18
 
 a.
 
@@ -1869,12 +1870,9 @@ b.
 conclude contratti d’assicurazione per conto di un’impresa di assicurazione
 non autorizzata a esercitare in Svizzera oppure agisce in veste di intermediario per la conclusione di tali contratti;
 
-c.
-
-pur essendovi obbligato, non si fa iscrivere nel registro degli intermediari
-assicurativi o svolge l’attività di intermediario assicurativo dopo essere stato
-radiato dal registro;
-
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 RS 741.01
 RS 313.0
 
@@ -1883,6 +1881,12 @@ RS 313.0
 961.01
 
 Assicurazione privata
+
+c.
+
+pur essendovi obbligato, non si fa iscrivere nel registro degli intermediari
+assicurativi o svolge l’attività di intermediario assicurativo dopo essere stato
+radiato dal registro;
 
 d.
 
@@ -1936,20 +1940,20 @@ cui agli articoli 29 e 30.
 cinque anni, qualsiasi attività dirigente in un’impresa di assicurazione sottoposta alla
 presente legge. La durata dell’esecuzione di una pena o di una misura privative della
 libertà non è computata nella durata dell’interdizione. Per il rimanente si applica
-l’articolo 54 del Codice penale17.
+l’articolo 54 del Codice penale19.
 4 Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge
-federale del 22 marzo 197418 sul diritto penale amministrativo.
+federale del 22 marzo 197420 sul diritto penale amministrativo.
 5 L’istruzione
 
 e il giudizio delle fattispecie penali secondo il presente articolo
 incombono ai Cantoni.
 
-17
-18
+19
+20
 
 28
 
-RS 311.0
+RS 311.0. Ora: art. 67.
 RS 313.0
 
 Legge sulla sorveglianza degli assicuratori
@@ -2027,12 +2031,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:19
+Data dell’entrata in vigore:21
 Articolo 2 cpv. 2 lett. c della modifica della legge sul riciclaggio di denaro (cifra II n. 8
 dell’all.), entra in vigore ulteriormente.
 Tutte le rimanenti disposizioni: 1° gennaio 2006
 
-19
+21
 
 30
 
@@ -2049,45 +2053,45 @@ I
 Le seguenti leggi federali sono abrogate:
 1.
 
-legge del 4 febbraio 191920 sulle cauzioni;
+legge del 4 febbraio 191922 sulle cauzioni;
 
 2.
 
-legge federale del 25 giugno 193021 sulla garanzia degli obblighi derivanti
+legge federale del 25 giugno 193023 sulla garanzia degli obblighi derivanti
 da assicurazioni sulla vita;
 
 3.
 
-legge del 23 giugno 197822 sulla sorveglianza degli assicuratori;
+legge del 23 giugno 197824 sulla sorveglianza degli assicuratori;
 
 4.
 
-legge del 20 marzo 199223 sull’assicurazione contro i danni;
+legge del 20 marzo 199225 sull’assicurazione contro i danni;
 
 5.
 
-legge del 18 giugno 199324 sull’assicurazione vita.
+legge del 18 giugno 199326 sull’assicurazione vita.
 
 II
 Le leggi federali qui appresso sono modificate come segue:
 
-1. Codice delle obbligazioni25
+1. Codice delle obbligazioni27
 Art. 671 cpv. 6 e 860 cpv. 4
 Abrogati
 
-2. Legge del 25 giugno 197626 sul contributo alla prevenzione
+2. Legge del 25 giugno 197628 sul contributo alla prevenzione
 degli infortuni
 Art. 10
 ...
 
-20
-21
 22
-
 23
 24
+
 25
 26
+27
+28
 
 [CS 10 290; RU 1978 1836 art. 51 e all. n. 1, 1992 2363 all. n. 3, 1993 3209,
 1995 1227 all. n. 18]
@@ -2099,7 +2103,7 @@ Art. 10
 [RU 1992 2363, 1993 3247]
 [RU 1993 3221, 2004 1677 all. n. 6]
 RS 220
-RS 741.81. La modificazione qui appresso é stata inserita nella L menzionata.
+RS 741.81. La modifica qui appresso é stata inserita nella L menzionata.
 
 31
 
@@ -2107,21 +2111,21 @@ RS 741.81. La modificazione qui appresso é stata inserita nella L menzionata.
 
 Assicurazione privata
 
-3. Legge federale del 25 giugno 198227 sulla previdenza professionale
+3. Legge federale del 25 giugno 198229 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità
 Art. 68 cpv. 2
 Abrogato
 
-4. Legge federale del 18 marzo 199428 sull’assicurazione malattie
+4. Legge federale del 18 marzo 199430 sull’assicurazione malattie
 Art. 11 lett. b
 ...
 
-5. Legge federale del 20 marzo 198129 sull’assicurazione
+5. Legge federale del 20 marzo 198131 sull’assicurazione
 contro gli infortuni
 Art. 68 cpv. 1 lett. a
 ...
 
-6. Legge dell’8 novembre 193430 sulle banche
+6. Legge dell’8 novembre 193432 sulle banche
 Art. 3b a 3h
 ...
 Art. 3bis cpv. 1bis
@@ -2129,38 +2133,40 @@ Art. 3bis cpv. 1bis
 Disposizioni transitorie della modifica del 17 dicembre 2004
 ...
 
-27
-28
+7. Legge del 24 marzo 199533 sulle borse
+Art. 10 cpv. 5
+...
 29
 30
+31
+32
+33
 
 32
 
 RS 831.40
-RS 832.10. La modificazione qui appresso é stata inserita nella L menzionata.
-RS 832.20. La modificazione qui appresso é stata inserita nella L menzionata.
-RS 952.0. Le modificazioni qui appresso sono state inserite nella L menzionata.
+RS 832.10. La modifica qui appresso é stata inserita nella L menzionata.
+RS 832.20. La modifica qui appresso é stata inserita nella L menzionata.
+RS 952.0. Le modifiche qui appresso sono state inserite nella L menzionata.
+RS 954.1. Le modifiche qui appresso sono state inserite nella L menzionata.
 
 Legge sulla sorveglianza degli assicuratori
 
 961.01
 
-7. Legge del 24 marzo 199531 sulle borse
-Art. 10 cpv. 5
-...
 Art. 14
 ...
 
-8. Legge del 10 ottobre 199732 sul riciclaggio di denaro
+8. Legge del 10 ottobre 199734 sul riciclaggio di denaro
 Art. 2 cpv. 2 lett. c e 3 lett. d
 2 Sono intermediari finanziari:
 
-c.
-
-gli istituti di assicurazione secondo la legge del 17 dicembre 200433 sulla
+gli istituti di assicurazione secondo la legge del 17 dicembre 200435 sulla
 sorveglianza degli assicuratori (LSA) che praticano l’assicurazione diretta
 sulla vita oppure offrono o distribuiscono quote di fondi di investimento,
 nonché gli intermediari assicurativi secondo l’articolo 43 capoverso 1 LSA.
+
+c.
 
 3 ...
 
@@ -2173,12 +2179,10 @@ Art. 13 cpv. 2
 Art. 14 cpv. 1
 ...
 
-31
-32
-33
+34
+35
 
-RS 954.1. Le modificazioni qui appresso sono state inserite nella L menzionata.
-RS 955.0. Le modificazioni qui appresso, ad eccezione dell’art. 2 cpv. 2 lett. c e 3 lett. d,
+RS 955.0. Le modifiche qui appresso, ad eccezione dell’art. 2 cpv. 2 lett. c e 3 lett. d,
 sono state inserite nella L menzionata.
 RS 961.01
 

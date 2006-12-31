@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Bundesgesetz vom 17. Dezember 2004 betreffend die Aufsicht über Versicherungsunternehmen (Versicherungsaufsichtsgesetz, VAG)"
 short: "VAG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Bundesgesetz
 betreffend die Aufsicht über Versicherungsunternehmen
 (Versicherungsaufsichtsgesetz, VAG)
-vom 17. Dezember 2004 (Stand am 6. Dezember 2005)
+vom 17. Dezember 2004 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 82 Absatz 1, 98 Absatz 3, 117 Absatz 1 und 122 Absatz 1
@@ -127,7 +127,8 @@ die Organisation und den örtlichen Tätigkeitsbereich des Versicherungsunterneh
 
 c.
 
-bei Versicherungstätigkeit im Ausland: die Bewilligung der zuständigen ausländischen Aufsichtsbehörde oder eine gleichwertige Bescheinigung;
+bei Versicherungstätigkeit im Ausland: die Bewilligung der zuständigen
+ausländischen Aufsichtsbehörde oder eine gleichwertige Bescheinigung;
 
 d.
 
@@ -1032,9 +1033,9 @@ e.
 
 die Bearbeitung der Personendaten, insbesondere Ziel, Umfang und Empfänger der Daten sowie deren Aufbewahrung.
 
-2 Die Informationen nach Absatz 1 sind auf einem dauerhaften und für die Versi-
+2 Die Informationen nach Absatz 1 sind auf einem dauerhaften und für die Ver-
 
-cherten zugänglichen Träger abzugeben.
+sicherten zugänglichen Träger abzugeben.
 3 Der Bundesrat regelt die Einzelheiten.
 
 15
@@ -1127,9 +1128,9 @@ Art. 49
 
 Veröffentlichung von Entscheiden
 
-1 Die Aufsichtsbehörde veröffentlicht regelmässig Entscheide betreffend das Versi-
+1 Die Aufsichtsbehörde veröffentlicht regelmässig Entscheide betreffend das Ver-
 
-cherungsrecht.
+sicherungsrecht.
 2 Die schweizerischen Gerichte haben der Aufsichtsbehörde gebührenfrei eine Kopie
 
 aller Urteile auszuhändigen, welche Bestimmungen des Versicherungsvertragsrechts
@@ -1319,7 +1320,9 @@ Betreibungsort und Zwangsverwertung
 
 1 Ein ausländisches Versicherungsunternehmen ist für Forderungen aus Versiche-
 
-rungsverträgen des auf Grund dieses Gesetzes sicherzustellenden Versicherungsbestandes am Ort der schweizerischen Niederlassung auf Pfandverwertung zu betreiben (Art. 151 ff. SchKG 11 ). Gibt die Aufsichtsbehörde ein Grundstück zur Verwertung frei, so ist die Betreibung dort fortzusetzen, wo das Grundstück liegt.
+rungsverträgen des auf Grund dieses Gesetzes sicherzustellenden Versicherungsbestandes am Ort der schweizerischen Niederlassung auf Pfandverwertung zu
+betreiben (Art. 151 ff. SchKG 11 ). Gibt die Aufsichtsbehörde ein Grundstück zur
+Verwertung frei, so ist die Betreibung dort fortzusetzen, wo das Grundstück liegt.
 2 Wird ein Pfandverwertungsbegehren gestellt, so teilt das Betreibungsamt dies der
 
 Aufsichtsbehörde innerhalb von drei Tagen mit.
@@ -1419,8 +1422,8 @@ gungen fest.
 
 Versicherungsnehmerinnen und Versicherungsnehmer innerhalb von 30 Tagen nach
 der Eröffnung der Bewilligung individuell über die Bestandesübertragung sowie über
-das Kündigungsrecht zu informieren. Die Versicherungsnehmerin oder der Versicherungsnehmer hat das Recht, den Versicherungsvertrag innerhalb von drei Monaten
-nach der individuellen Information zu kündigen.
+das Kündigungsrecht zu informieren. Die Versicherungsnehmerin oder der Versicherungsnehmer hat das Recht, den Versicherungsvertrag innerhalb von drei
+Monaten nach der individuellen Information zu kündigen.
 4 Die Aufsichtsbehörde kann den Ausschluss des Kündigungsrechts verfügen, wenn
 
 die Bestandesübertragung in wirtschaftlicher Hinsicht nicht zu einem Wechsel des
@@ -1657,8 +1660,8 @@ zur direkten Beaufsichtigung in ihrem Kompetenzbereich verwenden; und
 b.
 
 mit der vorgängigen Zustimmung der schweizerischen Aufsichtsbehörde oder
-auf Grund einer generellen Ermächtigung in einem Staatsvertrag an
-zuständige Behörden und an Organe, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, weiterleiten.
+auf Grund einer generellen Ermächtigung in einem Staatsvertrag an zuständige Behörden und an Organe, die mit im öffentlichen Interesse liegenden
+Aufsichtsaufgaben betraut sind, weiterleiten.
 
 3 Die Aufsichtsbehörde verweigert die Zustimmung, wenn die Informationen an
 
@@ -1694,8 +1697,8 @@ bewilligungspflichtigen Finanzintermediären verwenden; und
 b.
 
 mit der vorgängigen Zustimmung der schweizerischen Aufsichtsbehörde oder
-auf Grund einer generellen Ermächtigung in einem Staatsvertrag an
-zuständige Behörden und an Organe, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, weiterleiten.
+auf Grund einer generellen Ermächtigung in einem Staatsvertrag an zuständige Behörden und an Organe, die mit im öffentlichen Interesse liegenden
+Aufsichtsaufgaben betraut sind, weiterleiten.
 
 3 Die Aufsichtsbehörde verweigert die Zustimmung, wenn die Informationen an
 
@@ -1767,24 +1770,12 @@ Einsicht in ihre Bücher zu gewähren.
 8 Der Bundesrat ist befugt, die Zusammenarbeit mit ausländischen Aufsichtsbehörden
 
 von Finanzmärkten in Staatsverträgen zu regeln.
-Art. 83
+Art. 8313
 
-Rekurskommission
+Verwaltungsrechtspflege
 
-1 Die Rekurskommission für die Aufsicht über die Privatversicherung entscheidet als
-
-erste Beschwerdeinstanz über Beschwerden gegen Verfügungen der Aufsichtsbehörde in Anwendung dieses Gesetzes und der anderen Erlasse über die Versicherungsaufsicht.
-2 Ihre Entscheide unterliegen der Verwaltungsgerichtsbeschwerde an das Bundes-
-
-gericht.
-
-26
-
-Versicherungsaufsichtsgesetz
-
+Verfügungen der Aufsichtsbehörde unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 Art. 84
-
-961.01
 
 Verfahren
 
@@ -1792,8 +1783,19 @@ Verfahren
 
 Versicherungsverträge berührt. Die Mitteilung enthält eine summarische Darstellung
 des Gegenstandes und des Inhalts der Verfügung und gilt für die Versicherten als
+13
+
+26
+
+Fassung gemäss Art. 52 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit
+1. Jan. 2007 (SR 173.32).
+
+Versicherungsaufsichtsgesetz
+
+961.01
+
 Eröffnung der Verfügung nach Artikel 36 des Bundesgesetzes vom 20. Dezember
-196813 über das Verwaltungsverfahren.
+196814 über das Verwaltungsverfahren.
 2 Eine Beschwerde ist innert 30 Tagen nach Mitteilung der Verfügung einzureichen.
 3 Beschwerden gegen Verfügungen über Tarife haben keine aufschiebende Wirkung.
 
@@ -1806,7 +1808,7 @@ Gerichte
 Versicherungsunternehmen und Versicherten entscheidet das Gericht.
 2 Für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach
 
-dem Bundesgesetz vom 18. März 199414 über die Krankenversicherung sehen die
+dem Bundesgesetz vom 18. März 199415 über die Krankenversicherung sehen die
 Kantone ein einfaches und rasches Verfahren vor, in dem das Gericht den Sachverhalt
 von Amtes wegen feststellt und die Beweise nach freiem Ermessen würdigt.
 3 Bei Streitigkeiten im Sinne von Absatz 2 dürfen den Parteien keine Verfahrens-
@@ -1814,16 +1816,18 @@ von Amtes wegen feststellt und die Beweise nach freiem Ermessen würdigt.
 kosten auferlegt werden; bei mutwilliger Prozessführung kann jedoch das Gericht der
 fehlbaren Partei die Kosten ganz oder teilweise auferlegen.
 
-8. Kapitel: Strafbestimmungen
+8. Kapitel: Strafbestimmungen16
 Art. 86
 
 Übertretungen
 
 1 Mit Busse bis zu 100 000 Franken wird bestraft, wer:
 
-13
 14
 15
+16
+
+17
 
 a.
 
@@ -1849,31 +1853,35 @@ eine der in Artikel 45 vorgesehenen Informationspflichten verletzt;
 f.
 
 gegen den ordnungsgemässen Vollzug der Schadenregulierung in der
-Motorfahrzeughaftpflichtversicherung nach Artikel 79c Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 195815 verstösst;
+Motorfahrzeughaftpflichtversicherung nach Artikel 79c Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 195817 verstösst;
 
 g.
 
 gegen eine Ausführungsvorschrift verstösst, deren Übertretung vom Bundesrat für strafbar erklärt wird; oder
 
+h.
+
+gegen eine unter Hinweis auf die Strafdrohung dieses Artikels erlassene
+Verfügung verstösst.
+
 SR 172.021
 SR 832.10
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 SR 741.01
 
 27
 
 961.01
-h.
 
 Privatversicherung
-
-gegen eine unter Hinweis auf die Strafdrohung dieses Artikels erlassene
-Verfügung verstösst.
 
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.
 3 Die
 
 Aufsichtsbehörde verfolgt und beurteilt diese Widerhandlungen nach den
-Vorschriften des Bundesgesetzes vom 22. März 197416 über das Verwaltungsstrafrecht.
+Vorschriften des Bundesgesetzes vom 22. März 197418 über das Verwaltungsstrafrecht.
 Art. 87
 
 Vergehen
@@ -1937,8 +1945,11 @@ l.
 als Revisor oder Revisorin bei einer Revisionsstelle den gesetzlichen Pflichten nach den Artikeln 29 und 30 nicht nachkommt.
 
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 100 000 Franken.
+3 Das Gericht kann einer zu einer Gefängnisstrafe verurteilten Person jede Tätigkeit in
 
-16
+leitender Stellung bei einem diesem Gesetz unterstellten Versicherungsunternehmen
+bis zu fünf Jahren untersagen. Die Dauer des Vollzugs einer Freiheitsstrafe oder einer
+18
 
 28
 
@@ -1948,15 +1959,11 @@ Versicherungsaufsichtsgesetz
 
 961.01
 
-3 Das Gericht kann einer zu einer Gefängnisstrafe verurteilten Person jede Tätigkeit in
-
-leitender Stellung bei einem diesem Gesetz unterstellten Versicherungsunternehmen
-bis zu fünf Jahren untersagen. Die Dauer des Vollzugs einer Freiheitsstrafe oder einer
 freiheitsentziehenden Massnahme wird auf die Dauer des Verbots nicht angerechnet.
-Im Übrigen gilt Artikel 54 des Strafgesetzbuches17.
+Im Übrigen gilt Artikel 54 des Strafgesetzbuches19.
 4 Auf Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Bundes-
 
-gesetzes vom 22. März 197418 über das Verwaltungsstrafrecht anwendbar.
+gesetzes vom 22. März 197420 über das Verwaltungsstrafrecht anwendbar.
 5 Die
 
 Untersuchung und Beurteilung der Straftatbestände nach diesem Artikel
@@ -2000,10 +2007,14 @@ Gesetzes folgt.
 3 Die Versicherungsvermittler und -vermittlerinnen nach Artikel 43 Absatz 1 haben
 
 sich innert sechs Monaten nach Inkrafttreten dieses Gesetzes bei der Aufsichtsbehörde für den Eintrag ins Register anzumelden.
-17
-18
+4 Der Bundesrat kann zum Erwerb der beruflichen Qualifikationen für die Personen
 
-SR 311.0
+nach den Artikeln 23, 28 und 44 eine Übergangsfrist vorsehen.
+
+19
+20
+
+SR 311.0. Heute: Art. 67.
 SR 313.0
 
 29
@@ -2012,16 +2023,13 @@ SR 313.0
 
 Privatversicherung
 
-4 Der Bundesrat kann zum Erwerb der beruflichen Qualifikationen für die Personen
-
-nach den Artikeln 23, 28 und 44 eine Übergangsfrist vorsehen.
 5 Versicherungsunternehmen, die über ein geringeres Kapital verfügen als in Artikel 8
-
 vorgeschrieben, müssen es innerhalb von zwei Jahren ab Inkrafttreten dieses Gesetzes
 erhöhen.
-6 Wer von der Schweiz aus tatsächlich eine Versicherungsgruppe oder ein Versi-
+6 Wer von der Schweiz aus tatsächlich eine Versicherungsgruppe oder ein Ver-
 
-cherungskonglomerat leitet, ohne in der Schweiz die Versicherungstätigkeit auszuüben, hat sich innert drei Monaten nach Inkrafttreten dieses Gesetzes bei der Aufsichtsbehörde zu melden.
+sicherungskonglomerat leitet, ohne in der Schweiz die Versicherungstätigkeit auszuüben, hat sich innert drei Monaten nach Inkrafttreten dieses Gesetzes bei der
+Aufsichtsbehörde zu melden.
 7 Bestehende
 
 Versicherungsgruppen oder Versicherungskonglomerate haben sich
@@ -2037,12 +2045,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:19
+Datum des Inkrafttretens:21
 Artikel 2 Absatz 2 Buchstabe c der Änderung des Geldwäschereigesetzes (Anhang Ziff. II 8)
 wird auf einen späteren Zeitpunkt in Kraft gesetzt
 Alle übrigen Bestimmungen: 1. Januar 2006
 
-19
+21
 
 30
 
@@ -2059,44 +2067,44 @@ I
 Folgende Bundesgesetze werden aufgehoben:
 1.
 
-Bundesgesetz vom 4. Februar 191920 über die Kautionen der ausländischen
+Bundesgesetz vom 4. Februar 191922 über die Kautionen der ausländischen
 Versicherungsgesellschaften;
 
 2.
 
-Sicherstellungsgesetz vom 25. Juni 193021;
+Sicherstellungsgesetz vom 25. Juni 193023;
 
 3.
 
-Versicherungsaufsichtsgesetz vom 23. Juni 197822;
+Versicherungsaufsichtsgesetz vom 23. Juni 197824;
 
 4.
 
-Schadenversicherungsgesetz vom 20. März 199223;
+Schadenversicherungsgesetz vom 20. März 199225;
 
 5.
 
-Lebensversicherungsgesetz vom 18. Juni 199324
+Lebensversicherungsgesetz vom 18. Juni 199326
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Obligationenrecht25
+1. Obligationenrecht27
 Art. 671 Abs. 6 und 860 Abs. 4
 Aufgehoben
 
-2. Unfallverhütungsbeitragsgesetz vom 25. Juni 197626
+2. Unfallverhütungsbeitragsgesetz vom 25. Juni 197628
 Art. 10
 ...
 
-20
-21
 22
-
 23
 24
+
 25
 26
+27
+28
 
 [BS 10 296; AS 1978 1836 Art. 51 und Anhang Ziff. 1, 1992 2363 Anhang Ziff. 3,
 1993 3209, 1995 1227 Anhang Ziff. 18]
@@ -2116,20 +2124,20 @@ SR 741.81. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Privatversicherung
 
-3. Bundesgesetz vom 25. Juni 198227 über die berufliche
+3. Bundesgesetz vom 25. Juni 198229 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge
 Art. 68 Abs. 2
 Aufgehoben
 
-4. Bundesgesetz vom 18. März 199428 über die Krankenversicherung
+4. Bundesgesetz vom 18. März 199430 über die Krankenversicherung
 Art. 11 Bst. b
 ...
 
-5. Bundesgesetz vom 20. März 198129 über die Unfallversicherung
+5. Bundesgesetz vom 20. März 198131 über die Unfallversicherung
 Art. 68 Abs. 1 Bst. a
 ...
 
-6. Bankengesetz vom 8. November 193430
+6. Bankengesetz vom 8. November 193432
 Art. 3b–3h
 ...
 Art. 3bis Abs. 1bis
@@ -2137,10 +2145,10 @@ Art. 3bis Abs. 1bis
 Übergangsbestimmungen der Änderung vom 17. Dezember 2004
 ...
 
-27
-28
 29
 30
+31
+32
 
 32
 
@@ -2153,20 +2161,22 @@ Versicherungsaufsichtsgesetz
 
 961.01
 
-7. Börsengesetz vom 24. März 199531
+7. Börsengesetz vom 24. März 199533
 Art. 10 Abs. 5
 ...
 Art. 14
 ...
 
-8. Geldwäschereigesetz vom 10. Oktober 199732
+8. Geldwäschereigesetz vom 10. Oktober 199734
 Art. 2 Abs. 2 Bst. c und 3 Bst. d
 2 Finanzintermediäre sind:
 
 c.
 
 die Versicherungseinrichtungen nach dem Versicherungsaufsichtsgesetz vom
-17. Dezember 200433 (VAG), welche die direkte Lebensversicherung betreiben oder Anteile eines Anlagefonds anbieten oder vertreiben, sowie die Versicherungsvermittlerinnen und -vermittler nach Artikel 43 Absatz 1 VAG;
+17. Dezember 2004 35 (VAG), welche die direkte Lebensversicherung
+betreiben oder Anteile eines Anlagefonds anbieten oder vertreiben, sowie die
+Versicherungsvermittlerinnen und -vermittler nach Artikel 43 Absatz 1 VAG;
 
 3 ...
 
@@ -2179,9 +2189,9 @@ Art. 13 Abs. 2
 Art. 14 Abs. 1
 ...
 
-31
-32
 33
+34
+35
 
 SR 954.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 955.0. Die hiernach aufgeführten Änd. ohne Art. 2 Abs. 2 Bst. c sind eingefügt im
