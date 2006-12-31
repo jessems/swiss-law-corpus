@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "923.12"
-title: "Reglement über die Ausübung der Patentfischerei in den Jahren 2004, 2005 und 2006"
+title: "Reglement über die Ausübung der Patentfischerei in den Jahren 2007, 2008 und 2009"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/22925/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5218"
 format: "pdf"
 ---
 
 923.12
 Règlement
-du 21 octobre 2003
+du 12 septembre 2006
 
 concernant l’exercice de la pêche concédé par permis en
-2004, 2005 et 2006
+2007, 2008 et 2009
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 21 juin 1991 sur la pêche ;
@@ -22,7 +22,7 @@ Vu l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la
 pêche ;
 Vu la loi du 15 mai 1979 sur la pêche ;
 Vu la convention des 7 août et 10 décembre 1985 entre les cantons de
-Fribourg et de Berne concernant la pêche dans les eaux limitrophes de la
+Berne et de Fribourg concernant la pêche dans les eaux limitrophes de la
 Singine et de la Sarine ;
 Vu le concordat du 24 avril 1968 sur l’exercice de la pêche ;
 Sur la proposition de la Direction des institutions, de l’agriculture et des
@@ -80,61 +80,65 @@ règlement),
 – ce groupe ne peut pêcher qu’avec le nombre d’engins autorisés au
 titulaire du permis pour l’endroit où il pêche mais avec trois lignes
 au maximum. Font exception les cours d’eau, où ce groupe ne peut
-pêcher qu’avec deux lignes au maximum.
-2 Au surplus, sont réservées les dispositions des Chapitres VI, VII et IX du
-présent règlement.
-3 La privation du droit de pêche s’étend à la pêche sans permis.
+pêcher qu’avec deux lignes au maximum,
+– pour la pêche à la gambe, ce groupe peut utiliser au maximum trois
+gambes. Toutefois, chaque membre du groupe ne peut utiliser
+qu’une seule gambe.
 2
 
 Exercice de la pêche concédé par permis – R
 
 923.12
 
+2 Au surplus, sont réservées les dispositions des Chapitres VI, VII et IX du
+
+présent règlement.
+3 La privation du droit de pêche s’étend à la pêche sans permis.
+
 Art. 3
 Pêche à permis
 1 Les permis de pêche généraux sont les suivants :
 – Permis A
-donnant le droit de pêcher à la ligne dans les cours d’eau
-et, de la rive seulement, dans les lacs ;
+donnant le droit de pêcher à la ligne dans les cours
+d’eau et, de la rive seulement, dans les lacs ;
 – Permis B
-donnant le droit de pêcher à la ligne dans les cours d’eau ;
+donnant le droit de pêcher à la ligne dans les cours
+d’eau ;
 – Permis C
-donnant le droit de pêcher à la ligne, de la rive seulement,
-dans les lacs.
+donnant le droit de pêcher à la ligne, de la rive
+seulement, dans les lacs.
 2 Les permis spéciaux sont les suivants :
 – Permis D
-donnant au titulaire d’un permis général A ou C le droit de
-pêcher à la traîne et à la ligne, d’une embarcation mue
+donnant au titulaire d’un permis général A ou C le
+droit de pêcher à la traîne et à la ligne, d’une
+embarcation
+mue
+volontairement
+ou
+non
 volontairement, dans les lacs de la Gruyère, de
-Montsalvens et de Schiffenen ainsi que dans le lac Noir ;
+Montsalvens et de Schiffenen ainsi que dans le lac
+Noir ;
 – Permis E
-donnant au titulaire d’un permis général A ou C le droit de
-pêcher à la ligne, d’une embarcation non mue
+donnant au titulaire d’un permis général A ou C le
+droit de pêcher à la ligne, d’une embarcation non mue
 volontairement, dans les lacs de la Gruyère, de
-Montsalvens et de Schiffenen ainsi que dans le lac Noir ;
+Montsalvens et de Schiffenen ainsi que dans le lac
+Noir ;
 – Permis F
-délivré sous forme de permis annuel ou de permis d’un
-jour, donnant le droit de pêcher à la ligne, de la rive
-seulement, dans la partie inférieure de la Bibera, en aval du
-pont de la route cantonale Sugiez–Ins, ainsi que dans le
-canal de la Broye, sur le parcours compris entre La
-Monnaie et le lac de Morat.
+donnant le droit de pêcher à la ligne, de la rive
+seulement, dans la partie inférieure de la Bibera, en
+aval du pont de la route cantonale Sugiez–Ins, ainsi
+que dans le canal de la Broye, sur le parcours compris
+entre La Monnaie et le lac de Morat.
 3 Le Service des forêts et de la faune (ci-après : le Service) peut délivrer
 des permis collectifs et en fixer les conditions particulières.
-
 Art. 4
 Durée de validité des permis
 1 Le permis annuel est valable pour les périodes de pêche de l’année civile
 en cours.
-2 Le demi-permis annuel A, B ou C a une période de validité de six mois.
-Le premier demi-permis annuel est valable du 1er janvier au 30 juin de
-chaque année. Le second demi-permis annuel est valable du 1er juillet au
-31 décembre de chaque année.
-3 Le permis hebdomadaire A est un permis de durée limitée à sept jours
-consécutifs, entre le 15 juin et le 30 septembre de chaque année.
-4 Le permis journalier A ou E est un permis de durée limitée à un jour. Il
-ne peut pas être délivré les quinze premiers jours des périodes d’ouverture
-de la pêche à la truite (de rivière et de lac) et de la pêche à l’ombre.
+2 Le demi-permis annuel a une période de validité de six mois. Le premier
+demi-permis annuel est valable du 1er janvier au 30 juin de chaque année.
 
 3
 
@@ -142,13 +146,20 @@ Exercice de la pêche concédé par permis – R
 
 923.12
 
+Le second demi-permis annuel est valable du 1er juillet au 31 décembre de
+chaque année.
+3 Le permis hebdomadaire A est un permis de durée limitée à sept jours
+consécutifs, entre le 16 juin et le 30 septembre de chaque année.
+4 Le permis journalier A ou E est un permis de durée limitée à un jour. Il
+ne peut pas être délivré les quinze premiers jours des périodes d’ouverture
+de la pêche à la truite (de rivière et de lac) et de la pêche à l’ombre.
 Art. 5
 Prix des permis
 1 Les prix des permis pour les pêcheurs domiciliés dans le canton de
 Fribourg sont définis dans l’annexe 1.
 2 Les personnes domiciliées dans le canton et qui sont au bénéfice d’une
-rente AVS ou d’une rente AI complète le jour où elles acquièrent le
-permis A, B ou C obtiennent ces permis à demi-tarif, à condition qu’elles
+rente AVS ou d’une rente AI complète le jour où elles acquièrent le permis
+A, B ou C obtiennent ces permis à demi-tarif, à condition qu’elles
 n’acquièrent pas de permis additionnels D ou E. Les prix y relatifs figurent
 dans l’annexe 2.
 3 Le prix de certains permis est doublé pour les pêcheurs domiciliés hors
@@ -172,7 +183,16 @@ du canton, est tenu de payer, en plus du montant du permis, une taxe de
 repeuplement qui figure à l’annexe 5.
 2 Les personnes qui acquièrent plusieurs permis ne paient qu’une seule
 taxe de repeuplement.
-3 Les personnes âgées de moins de 18 ans révolus le jour où elles
+
+4
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
+3
+
+Les personnes âgées de moins de 18 ans révolus le jour où elles
 acquièrent leur permis sont dispensées du paiement de la taxe de
 repeuplement.
 4 Les personnes au bénéfice d’une rente AVS ou d’une rente AI complète
@@ -182,33 +202,23 @@ et d’améliorations des biotopes.
 Art. 7
 Contrôle des captures et statistique
 1 Tout preneur de permis reçoit un exemplaire du présent règlement.
-4
-
-Exercice de la pêche concédé par permis – R
-
-923.12
-
 2 Tout preneur d’un permis annuel ou d’un demi-permis A, B ou C reçoit
-
-un carnet de contrôle des captures, cela contre le dépôt d’une garantie de
-50 francs.
+un carnet de contrôle des captures, cela contre le dépôt d’un montant de 50
+francs.
 3 Ce dépôt n’est restitué au titulaire du permis que s’il rend son carnet de
 contrôle dûment rempli à un office de délivrance des permis, au plus tard
 le 31 mars de l’année suivante.
 4 Le preneur d’un permis A journalier ou hebdomadaire ainsi que le
 preneur d’un permis F ne reçoivent pas de carnet de contrôle mais sont
 tenus d’inscrire leurs captures de poissons sur la feuille de statistique.
-
 Art. 8
 Délivrance des permis
 1 Les permis de pêche A, B, C, D et E sont délivrés par les préfectures de
 district.
-2 Les permis A journalier ou hebdomadaire ainsi que le permis E journalier
-sont également délivrés par les Offices de tourisme de Charmey et du LacNoir.
-3 Le permis F est délivré par la Préfecture du district du Lac ; il peut
-également être délivré en un autre endroit désigné par le Service.
-4 Les préfectures peuvent assurer la délivrance des permis A journalier ou
-hebdomadaire ainsi que du permis E journalier en d’autres endroits.
+2 Le permis F est délivré par la Préfecture du district du Lac.
+3 Les préfectures peuvent assurer la délivrance des permis A journalier ou
+hebdomadaire, du permis F ainsi que du permis E journalier en d’autres
+endroits.
 CHAPITRE III
 Cours d’eau ouverts à la pêche à permis
 Art. 9
@@ -221,20 +231,14 @@ dans les cours d’eau ou tronçons de cours d’eau entièrement situés sur
 territoire fribourgeois suivants :
 a) le canal de la Broye
 entre La Monnaie et le lac de Morat ;
-b) la Bibera
-depuis son embouchure dans le canal de la
-Broye jusqu’en aval du pont de la route
-cantonale Sugiez–Ins ;
-c) la Broye
-dans le district de la Broye, à l’exception du
-parcours de 20 mètres en amont et 20 mètres
-en aval du confluent du ruisseau de Boulex, à
-Fétigny, dans les districts de la Glâne et de la
-Veveyse (en aval du pont de la route
-cantonale Vaulruz–Semsales) ;
+
 5
 
 Exercice de la pêche concédé par permis – R
+
+b) la Bibera
+
+c) la Broye
 
 d) la Petite-Glâne
 
@@ -252,26 +256,31 @@ m) la Mortivue
 n) la Veveyse-de-Châtel
 o) la Sarine
 
-p) la Sonnaz
-
 923.12
 
+depuis son embouchure dans le canal de la
+Broye jusqu’en aval du pont de la route
+cantonale Sugiez–Ins ;
+dans le district de la Broye, à l’exception du
+parcours de 20 mètres en amont et 20
+mètres en aval du confluent du ruisseau de
+Boulex, à Fétigny, dans les districts de la
+Glâne et de la Veveyse (en aval du pont de
+la route cantonale Vaulruz–Semsales) ;
 de la limite cantonale près de la route
-Payerne–Grandcour
-jusqu’à
-la
-limite
+Payerne–Grandcour jusqu’à la limite
 cantonale près de Nuvilly ;
-entre la confluence du ruisseau du Creux-dela-Chetta et la grande chute en aval du
+entre la confluence du ruisseau du Creuxde-la-Chetta et la grande chute en aval du
 confluent du ruisseau des Pelons ;
 à Promasens ;
-de son embouchure dans la Broye jusqu’à la
-limite cantonale ;
+de son embouchure dans la Broye jusqu’à
+la limite cantonale ;
 de son embouchure dans la Broye jusqu’à
 Châtel-Saint-Denis ;
 en aval de l’autoroute entre Semsales et
 Châtel-Saint-Denis ;
-affluent de la Broye, entre Semsales et ChâtelSaint-Denis ;
+affluent de la Broye, entre Semsales et
+Châtel-Saint-Denis ;
 affluents de la Broye, à Semsales ;
 affluent de la Broye, entre Semsales et
 Progens ;
@@ -279,23 +288,20 @@ affluent de la Broye, à Semsales ;
 avec ses affluents ;
 – en aval du lac de Schiffenen,
 – en amont de la passerelle suspendue des
-Neigles jusqu’à la passerelle de la
-Maigrauge (sentier Ritter),
-– en amont du pont de Pérolles jusqu’au lac
-de la Gruyère,
-– en amont du pont de Morlon jusqu’au lac
-de Lessoc,
-– en amont du lac de Lessoc jusqu’à la
-limite cantonale, à Montbovon,
-sous réserve de l’article 18 al. 4 du présent
-règlement ;
-du pont de la route cantonale Fribourg–Morat,
-à Pensier, jusqu’au pont de la route Belfaux–
-Lossy ;
+Neigles jusqu’en aval du pied de la
+chute du déversoir situé en rive gauche
+de la Sarine de l’usine hydroélectrique
+de la Maigrauge,
 
 6
 
 Exercice de la pêche concédé par permis – R
+
+923.12
+
+–
+
+p) la Sonnaz
 
 q) la Glâne
 
@@ -310,12 +316,17 @@ v) la Trême
 
 w) l’Hongrin
 
-x) la Jogne
-
-y) le Javroz
-
-923.12
-
+en amont du pont de Pérolles jusqu’au
+lac de la Gruyère,
+– en amont du pont de Morlon jusqu’au
+lac de Lessoc,
+– en amont du lac de Lessoc jusqu’à la
+limite cantonale, à Montbovon,
+sous réserve de l’article 18 al. 4 et 5 du
+présent règlement ;
+du pont de la route cantonale Fribourg–
+Morat, à Pensier, jusqu’au pont de la route
+Belfaux–Lossy ;
 de son embouchure dans la Sarine jusqu’au
 pont de Raffour, à Prez-vers-Siviriez, sous
 réserve de l’article 18 al. 2 du présent
@@ -329,44 +340,48 @@ Villaranon, sans ses affluents ;
 de son embouchure dans la Sarine jusqu’au
 pont de Roggeli, près de Plasselb, cela à
 l’exclusion de ses affluents et canaux, sous
-réserve de l’article 18 al. 4 du présent
+réserve de l’article 18 al. 5 du présent
 règlement ;
-du dernier pont avant son embouchure dans le
-lac de la Gruyère, à Vuippens, jusqu’à
+du dernier pont avant son embouchure dans
+le lac de la Gruyère, à Vuippens, jusqu’à
 l’embouchure du Diron, à Vuadens ;
-de son embouchure dans la Sarine jusqu’à ses
-sources ainsi que ses affluents, à l’exception
-de l’Albeuve et du ruisseau dit « du MontePente », situé entre l’ancien Couvent de la
-Part-Dieu et Bulle ;
+de son embouchure dans la Sarine jusqu’à
+ses sources ainsi que ses affluents, à
+l’exception de l’Albeuve et du ruisseau dit
+« du Monte-Pente », situé entre l’ancien
+Couvent de la Part-Dieu et Bulle ;
 de son embouchure dans le lac de Lessoc
 jusqu’au pont sis en aval d’Allières, sous
-réserve de l’article 18 al. 4 du présent
+réserve de l’article 18 al. 5 du présent
 règlement ;
-du pont menant à l’usine hydroélectrique, à
-Broc, jusqu’à la frontière bernoise, y compris
-ses affluents mais à l’exclusion du Rio-duPetit-Mont, du Rio-du-Gros-Mont, du
-ruisseau dit « de la Pisciculture », en aval du
-Pont-du-Roc, du Eichbach, sous réserve des
-articles 14 let. d et 18 al. 4 du présent
-règlement ;
-de son embouchure dans le lac de
-Montsalvens jusqu’à l’ancienne passerelle
-reliant la ferme des Rocs à la Chartreuse de la
-Valsainte, en passant par la ferme de GrosseGrange, sous réserve des articles 14 let. d et
+
 7
 
 Exercice de la pêche concédé par permis – R
 
-z) la Singine chaude
-
 923.12
 
-18 al. 4 du présent règlement ;
+x) la Jogne
+
+du pont menant à l’usine hydroélectrique, à
+Broc, jusqu’à la frontière bernoise, y
+compris ses affluents mais à l’exclusion du
+Rio-du-Petit-Mont, du Rio-du-Gros-Mont,
+du ruisseau dit « de la Pisciculture », en
+aval du Pont-du-Roc, du Eichbach, sous
+réserve des articles 14 let. d et 18 al. 5 du
+présent règlement ;
+y) le Javroz
+de son embouchure dans le lac de
+Montsalvens jusqu’à l’ancienne passerelle
+reliant la ferme des Rocs à la Chartreuse de
+la Valsainte, en passant par la ferme de
+Grosse-Grange, sous réserve des articles 14
+let. d et 18 al. 5 du présent règlement ;
+z) la Singine chaude
 de la confluence avec la Singine froide, à
 Zollhaus, jusqu’au lac Noir.
-
 2 Le permis F confère à ses titulaires le droit de pêcher à la ligne, de la rive
-
 uniquement, dans les cours d’eau fribourgeois suivants :
 a) le canal de la Broye
 entre La Monnaie et le lac de Morat ;
@@ -374,7 +389,6 @@ b) la Bibera
 depuis son embouchure dans le canal de la
 Broye jusqu’en aval du pont de la route
 cantonale Sugiez–Ins.
-
 Art. 10
 Cours d’eau limitrophes du canton de Berne
 Les permis A et B confèrent à leurs titulaires le droit de pêcher à la ligne,
@@ -383,29 +397,31 @@ a) la Sarine
 de la confluence avec la Singine jusqu’à la
 limite cantonale, à Niederbösingen ;
 b) la Singine
-de son embouchure dans la Sarine, à Laupen,
-jusqu’au confluent de la Singine chaude et de
-la Singine froide, à Zollhaus, y compris son
-parcours traversant le territoire de la
-commune bernoise d’Albligen ;
+de son embouchure dans la Sarine, à
+Laupen, jusqu’au confluent de la Singine
+chaude et de la Singine froide, à Zollhaus, y
+compris son parcours traversant le territoire
+de la commune bernoise d’Albligen ;
 c) la Singine froide
 de son embouchure dans la Singine, à
-Zollhaus,
-jusqu’au
-confluent
-de
-la
+Zollhaus, jusqu’au confluent de la
 Muscherensense, à Sangernboden.
+
+8
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
 Art. 11
 
-Droit applicable à la pêche dans les cours d’eau limitrophes
-du canton de Berne
+Droit applicable à la pêche dans les cours d’eau limitrophes du
+canton de Berne
 1 Celui qui pêche dans un cours d’eau limitrophe entre les cantons de
 Fribourg et de Berne est soumis aux prescriptions légales et réglementaires
 du canton qui lui a délivré son permis.
 2 Cette règle s’applique indépendamment de la rive où se trouve le
 pêcheur.
-
 Art. 12
 Cours d’eau limitrophes du canton de Vaud
 Les permis A et B confèrent à leurs titulaires le droit de pêcher à la ligne,
@@ -414,15 +430,32 @@ a) le Chandon
 – en aval du pont de la route Faoug–
 Chandossel, sur environ 500 mètres,
 jusqu’à la limite cantonale,
-8
+– depuis la limite cantonale située entre
+Villarepos et le pont de la route
+Donatyre–Misery jusqu’à la limite
+cantonale située entre La Vossaine et
+Malforin ;
+b) la Broye
+– du pont de la route Palézieux-Gare–
+Ecoteaux–Semsales jusqu’à la limite
+cantonale, à La Rougève, sur les
+parcours limitrophes seulement,
+– sur son parcours limitrophe, à
+Auboranges, entre Fouâche et Les
+Bures,
+– du pont routier, à Granges-Marnand,
+jusqu’au pont de la voie ferrée, à
+Treize-Cantons,
+– de la limite cantonale (passerelle),
+entre Fétigny et Payerne, jusqu’à la
+limite cantonale, à Brit (Grand-Bois),
+– du pont de la route Avenches–Villarsle-Grand jusqu’au pont de la route
+Corcelles-près-Payerne–Pont-Neuf–
+Ressudens ;
+
+9
 
 Exercice de la pêche concédé par permis – R
-
-923.12
-
-–
-
-b) la Broye
 
 c) la Petite-Glâne
 
@@ -431,63 +464,56 @@ d) l’Arbogne
 e) le Parimbot
 f) le Flon
 g) la Biordaz
+
 h) le Corbéron
 i) la Veveyse-de-Châtel
 j) la Veveyse-de-Fégire
 
-depuis la limite cantonale située entre
-Villarepos et le pont de la route Donatyre–
-Misery jusqu’à la limite cantonale située
-entre La Vossaine et Malforin ;
-– du pont de la route Palézieux-Gare–
-Ecoteaux–Semsales jusqu’à la limite
-cantonale, à La Rougève, sur les parcours
-limitrophes seulement,
-– sur
+923.12
+
+entre le pont de la route Avenches–
+Villars-le-Grand et le pont de la route
+Corcelles-près-Payerne–Pont-Neuf–
+Ressudens ;
+du pont de la route Avenches–Villars-leGrand jusqu’au confluent du ruisseau du
+Creux-de-la-Chetta (limite cantonale), à
+l’exception du parcours situé entre le pont
+de Voiselien et le grand pont de la route
+Payerne–Dompierre, à Corcelles-prèsPayerne, ainsi qu’à l’exclusion du canal
+qui s’y jette ;
+sur
 son
 parcours
 limitrophe,
 à
-Auboranges, entre Fouâche et Les Bures,
-– du pont routier, à Granges-Marnand,
-jusqu’au pont de la voie ferrée, à TreizeCantons,
-– de la limite cantonale (passerelle), entre
-Fétigny et Payerne, jusqu’à la limite
-cantonale, à Brit (Grand-Bois),
-– du pont de la route Avenches–Villars-leGrand jusqu’au pont de la route Corcellesprès-Payerne–Pont-Neuf–Ressudens ;
-entre le pont de la route Avenches–Villars-leGrand et le pont de la route Corcelles-prèsPayerne–Pont-Neuf–Ressudens ;
-du pont de la route Avenches–Villars-leGrand jusqu’au confluent du ruisseau du
-Creux-de-la-Chetta (limite cantonale), à
-l’exception du parcours situé entre le pont de
-Voiselien et le grand pont de la route
-Payerne–Dompierre,
-à
-Corcelles-prèsPayerne, ainsi qu’à l’exclusion du canal qui
-s’y jette ;
-sur son parcours limitrophe, à Auboranges ;
+Auboranges ;
 sur son parcours limitrophe, à Oron ;
-de son confluent avec le Corbéron jusqu’au
-pont de la route Granges–Palézieux-Village ;
+de son confluent avec le Corbéron
+jusqu’au pont de la route Granges–
+Palézieux-Village ;
 sur son parcours limitrophe, à Granges ;
 sur son parcours limitrophe ;
 sur son parcours limitrophe.
 
-9
-
-Exercice de la pêche concédé par permis – R
-
-923.12
-
 Art. 13
 
-Droit applicable à la pêche dans les cours d’eau limitrophes
-du canton de Vaud
+Droit applicable à la pêche dans les cours d’eau limitrophes du
+canton de Vaud
 1 Les titulaires d’un permis fribourgeois sont, lorsqu’ils pêchent sur la rive
 vaudoise, soumis aux prescriptions vaudoises sur la pêche. Toutefois, les
 prescriptions de l’article 22 du présent règlement concernant le nombre de
 captures sont applicables.
 2 Les titulaires d’un permis vaudois sont, lorsqu’ils pêchent sur la rive
 fribourgeoise, soumis aux prescriptions fribourgeoises sur la pêche.
+Toutefois, les prescriptions du canton de Vaud concernant le nombre de
+captures sont applicables.
+
+10
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
 CHAPITRE IV
 Lacs fribourgeois ouverts à la pêche à permis
 Art. 14
@@ -498,44 +524,52 @@ a) le lac de Schiffenen
 en aval de la passerelle suspendue des
 Neigles ;
 b) le lac de Pérolles
-en aval du pont de Pérolles jusqu’à 5 mètres
-des grilles du barrage de la Maigrauge, de la
-rive seulement mais à l’exclusion des
-roselières ;
+en aval du pont de Pérolles jusqu’à 5
+mètres des grilles du barrage de la
+Maigrauge, de la rive seulement mais à
+l’exclusion des roselières ;
 c) le lac de la Gruyère
-– en aval du pont de Morlon et en aval du
-pont menant à l’usine hydroélectrique, à
-Broc,
-– en aval du dernier pont sur la Sionge, à
-Vuippens.
+– en aval du pont de Morlon et en aval
+du
+pont
+menant
+à
+l’usine
+hydroélectrique, à Broc,
+– en aval du dernier pont sur la Sionge,
+à Vuippens.
 Pour les autres affluents, il est considéré
 comme lac à sa cote maximale ;
 d) le lac de Lessoc
 uniquement de la rive ;
-e) le lac de Montsalvens considéré comme lac à sa cote maximale. Des
-écriteaux signalent le passage du régime
-« lac » au régime « cours d’eau » ;
+e) le lac de Montsalvens
+considéré comme lac à sa cote maximale.
+Des écriteaux signalent le passage du
+régime « lac » au régime « cours d’eau » ;
 f) le lac Noir ;
 g) le lac de Lussy
-uniquement de la rive, aux endroits indiqués.
+uniquement de la rive, aux endroits
+indiqués.
+Art. 15
+Pêche depuis une embarcation
+1 Les titulaires des permis additionnels D (pêche à la traîne et pêche depuis
+une embarcation mue volontairement ou non volontairement) et E (pêche
+depuis une embarcation non mue volontairement) ont le droit de pêcher à
+la ligne, d’une embarcation, dans les lacs suivants :
+a) lac de Schiffenen ;
+b) lac de la Gruyère ;
+c) lac de Montsalvens ;
+d) lac Noir.
 
-10
+11
 
 Exercice de la pêche concédé par permis – R
 
 923.12
 
-Art. 15
-Pêche depuis une embarcation
-1 Les titulaires des permis additionnels D (pêche à la traîne et pêche depuis
-une embarcation mue volontairement) et E (pêche depuis une embarcation
-non mue volontairement) ont le droit de pêcher à la ligne, d’une
-embarcation, dans les lacs suivants :
-a) lac de Schiffenen ;
-b) lac de la Gruyère ;
-c) lac de Montsalvens ;
-d) lac Noir.
-2 En application des dispositions de l’article 53 al. 2 de l’ordonnance
+2
+
+En application des dispositions de l’article 53 al. 2 de l’ordonnance
 fédérale sur la navigation intérieure, les titulaires d’un permis D (pêche à
 la traîne) ont le droit de naviguer parallèlement à la rive dans la zone
 riveraine intérieure et avec une embarcation portant la signalisation
@@ -555,42 +589,47 @@ La pêche est interdite :
 a) du haut des ponts et passerelles ;
 b) du haut des barrages de Lessoc, de la Maigrauge, de Montsalvens, de
 Rossens et de Schiffenen ;
-c) dans les biefs et canaux, à l’exception de ceux qui sont, selon
-l’article 9 du présent règlement, ouverts à la pêche ;
+c) dans les biefs et canaux, à l’exception de ceux qui sont, selon l’article
+9 du présent règlement, ouverts à la pêche ;
 d) dans les dépotoirs, chambres et installations de turbines des usines
 électriques ;
 e) des deux rives, à moins de 20 mètres, en amont et en aval, des échelles
 à poissons indiquées par un panneau ;
-
-11
+f) depuis les installations des ports de plaisance.
+Art. 18
+Réserves de pêche
+1 Toute pêche est interdite dans le lac de Lessoc ainsi que dans les cours
+d’eau, à l’exception du canal de la Broye, de la Singine et de la Sarine
+limitrophes du canton de Berne, du lundi suivant le premier dimanche du
+mois d’octobre jusqu’au samedi précédant le premier dimanche du mois de
+mars, à savoir :
+– du 1er janvier 2007 au 3 mars 2007,
+– du 8 octobre 2007 au 1er mars 2008,
+12
 
 Exercice de la pêche concédé par permis – R
 
 923.12
 
-f) depuis les installations des ports de plaisance.
-Art. 18
-Réserves de pêche
-1 Toute pêche est interdite dans les cours d’eau, à l’exception du canal de
-la Broye, de la Singine et de la Sarine limitrophes du canton de Berne, du
-lundi suivant le premier dimanche du mois d’octobre jusqu’au samedi
-précédant le premier dimanche du mois de mars, à savoir :
-– du 1er janvier 2004 au 6 mars 2004,
-– du 4 octobre 2004 au 5 mars 2005,
-– du 3 octobre 2005 au 4 mars 2006,
-– du 2 octobre 2006 au 31 décembre 2006,
+– du 6 octobre 2008 au 28 février 2009,
+– du 5 octobre 2009 au 31 décembre 2009,
 sauf la capture des vairons qui est permise dès le 1er février de chaque
 année. Toutefois, du 1er février jusqu’à l’ouverture de la pêche, il est
-interdit de capturer les vairons au moyen d’une ligne, à l’exclusion des
-cours d’eau limitrophes du canton de Vaud, selon l’article 12 du présent
-règlement.
+interdit de capturer les vairons au moyen d’une ligne. Dans les cours d’eau
+limitrophes du canton de Vaud, selon l’article 12 du présent règlement, il
+est interdit de capturer des vairons jusqu’à l’ouverture de la pêche dans le
+canton de Vaud (premier dimanche du mois de mars).
 2 Toute pêche est interdite dans la Glâne :
 a) de son embouchure dans la Sarine jusqu’au barrage de Matelec (SainteApolline) ;
 b) de l’embouchure du ruisseau d’Autigny (stand de tir) jusqu’au pont du
 Moulin.
 3 Toute pêche est interdite dans la Neirigue, de son embouchure dans la
 Glâne jusqu’au pont de Chavannes-sous-Orsonnens.
-4 Toute pêche est interdite du lundi suivant le premier dimanche d’octobre
+4 Toute pêche est interdite dans la Sarine depuis le côté aval du pied de la
+chute du déversoir situé en rive gauche de la Sarine de l’usine
+hydroélectrique de la Maigrauge jusqu’au pied du bâtiment de l’usine
+hydroélectrique de la Maigrauge.
+5 Toute pêche est interdite du lundi suivant le premier dimanche d’octobre
 au 31 mai de chaque année dans les réserves temporaires suivantes :
 a) la Gérine
 de son embouchure dans la Sarine jusqu’au
@@ -607,20 +646,19 @@ du lac de Lessoc jusqu’au pont situé en aval
 d’Allières ;
 e) la Sarine
 de son embouchure dans le lac de Lessoc
-jusqu’à la passerelle qui mène à la ciblerie du
-stand de tir, à Montbovon.
-12
+jusqu’à la passerelle qui mène à la ciblerie
+du stand de tir, à Montbovon.
+6 Toute pêche est interdite dans la Singine froide et la Singine limitrophe
+du canton de Berne du 1er octobre au 15 mars de chaque année.
+
+13
 
 Exercice de la pêche concédé par permis – R
 
 923.12
 
-5 Toute pêche est interdite dans la Singine froide et la Singine limitrophe
-
-du canton de Berne du 1er octobre au 15 mars de chaque année.
 CHAPITRE VI
 Périodes de protection et heures de pêche
-
 Art. 19
 Périodes de protection
 Sous réserve des dispositions particulières de l’article 18 du présent
@@ -629,28 +667,32 @@ a) Truite dans les cours d’eau et les lacs, sauf les lacs de Schiffenen et de
 la Gruyère : du lundi suivant le premier dimanche du mois d’octobre
 jusqu’au samedi précédant le premier dimanche du mois de mars, à
 savoir
-– du 1er janvier 2004 au 6 mars 2004,
-– du 4 octobre 2004 au 5 mars 2005,
-– du 3 octobre 2005 au 4 mars 2006,
-– du 2 octobre 2006 au 31 décembre 2006,
+– du 1er janvier 2007 au 3 mars 2007,
+– du 8 octobre 2007 au 1er mars 2008,
+– du 6 octobre 2008 au 28 février 2009,
+– du 5 octobre 2009 au 31 décembre 2009,
 Truite dans les lacs de Schiffenen et de la Gruyère : du lundi suivant le
 premier dimanche du mois d’octobre jusqu’au 15 janvier, à savoir
-– du 1er janvier 2004 au 15 janvier 2004,
-– du 4 octobre 2004 au 15 janvier 2005,
-– du 3 octobre 2005 au 15 janvier 2006,
-– du 2 octobre 2006 au 31 décembre 2006,
+– du 1er janvier 2007 au 15 janvier 2007,
+– du 8 octobre 2007 au 15 janvier 2008,
+– du 6 octobre 2008 au 15 janvier 2009,
+– du 5 octobre 2009 au 31 décembre 2009,
 sauf :
 – dans les eaux de la Sarine limitrophe du canton de Berne, de la
 Singine froide et de la Singine limitrophe du canton de Berne, du
 1er octobre au 15 mars de chaque année ;
 b) Ombre : du lundi suivant le premier dimanche du mois d’octobre
 jusqu’au 31 mai, à savoir
-– du 1er janvier 2004 au 31 mai 2004,
-– du 4 octobre 2004 au 31 mai 2005,
-– du 3 octobre 2005 au 31 mai 2006,
-– du 2 octobre 2006 au 31 décembre 2006,
+– du 1er janvier 2007 au 31 mai 2007,
+– du 8 octobre 2007 au 31 mai 2008,
+– du 6 octobre 2008 au 31 mai 2009,
+– du 5 octobre 2009 au 31 décembre 2009,
+sauf :
+– dans les eaux limitrophes du canton de Berne, du 1er janvier au 15
+mai de chaque année,
+– dans les eaux limitrophes du canton de Vaud
 
-13
+14
 
 Exercice de la pêche concédé par permis – R
 
@@ -663,76 +705,71 @@ e)
 f)
 
 g)
-h)
 
 923.12
 
-sauf :
-– dans les eaux limitrophes du canton de Berne, du 1er janvier au
-15 mai de chaque année,
-– dans les eaux limitrophes du canton de Vaud
-du 1er janvier 2004 au 8 mai 2004,
-du 4 octobre 2004 au 7 mai 2005,
-du 3 octobre 2005 au 13 mai 2006,
-du 2 octobre 2006 au 31 décembre 2006 ;
+du 1er janvier 2007 au 12 mai 2007,
+du 8 octobre 2007 au 10 mai 2008,
+du 6 octobre 2008 au 9 mai 2009,
+du 5 octobre 2009 au 31 décembre 2009 ;
 Brochet :
 – dans les lacs de la Gruyère, de Lussy ainsi que dans le lac Noir, du
 1er avril au 31 mai de chaque année,
 – dans le lac de Schiffenen, du 15 mars au 15 mai de chaque année,
-– dans le canal de la Broye, du 1er mars au 30 avril de chaque année,
+– dans le canal de la Broye, du 15 mars au 15 avril de chaque année,
 – dans la Broye limitrophe du canton de Vaud
-du 1er mars au 8 mai 2004,
-du 1er mars au 7 mai 2005,
-du 1er mars au 13 mai 2006 ;
+du 1er mars au 12 mai 2007,
+du 1er mars au 10 mai 2008,
+du 1er mars au 9 mai 2009 ;
 Sandre :
-– dans les lacs de la Gruyère, de Lussy ainsi que dans le lac Noir, du
-1er avril au 31 mai de chaque année,
+– dans le lac de la Gruyère, du 1er avril au 31 mai de chaque année,
 – dans le lac de Schiffenen, du 15 mars au 15 mai de chaque année ;
 Perche :
 – dans le lac de la Gruyère ainsi que dans le lac Noir, du 1er avril au
 31 mai de chaque année,
-– dans le lac de Schiffenen ainsi que dans le canal de la Broye, du
-15 mars au 15 mai de chaque année ;
+– dans le lac de Schiffenen ainsi que dans le canal de la Broye, du 15
+mars au 15 mai de chaque année ;
 Barbeau : du 1er mai au 31 juillet de chaque année,
 sauf :
 – dans la Singine froide, la Singine et la Sarine limitrophes du canton
 de Berne ;
 Nase : pêche interdite durant toute l’année ;
-Chevaine : du 15 avril au 30 juin de chaque année,
 
-14
+15
 
 923.12
 
 Exercice de la pêche concédé par permis – R
 
-i)
-
-j)
-k)
-l)
-
+h) Chevaine : du 15 avril au 30 juin de chaque année,
 sauf :
 – dans la Singine froide, la Singine et la Sarine limitrophes du canton
 de Berne,
 – dans les cours d’eau limitrophes du canton de Vaud ;
-Vairon : du 15 avril au 15 juin de chaque année,
+i) Vairon : du 15 avril au 15 juin de chaque année,
 sauf :
-– dans la Singine froide, la Singine et la Sarine limitrophes du
-canton de Berne,
+– dans la Singine froide, la Singine et la Sarine limitrophes du canton
+de Berne,
 – dans les cours d’eau limitrophes du canton de Vaud ;
-Silure dans le canal de la Broye : du 15 mai au 15 juin de chaque
+j) Silure dans le canal de la Broye : du 15 mai au 15 juin de chaque
 année ;
-Ecrevisse américaine : pas de période de protection ;
-Autres espèces d’écrevisses : pêche interdite durant toute l’année,
+k) Ecrevisse américaine : pas de période de protection ;
+l) Autres espèces d’écrevisses : pêche interdite durant toute l’année,
 sauf :
-– dans les eaux limitrophes du canton de Vaud, du 1er septembre au
-31 juillet de chaque année ; toutefois, durant la période autorisée, la
-pêche est seulement autorisée le mercredi et le samedi.
-
+– dans les eaux limitrophes du canton de Vaud, où, du 1er au 31 août,
+la pêche est autorisée seulement le mercredi et le samedi.
 Art. 20
+
 Heures de pêche
+
 1 Les heures de pêche sont les suivantes :
+
+Mois
+
+Heures HEC
+
+Heures d’été
+
 Janvier
 Février
 Mars
@@ -745,10 +782,6 @@ Septembre
 Octobre
 Novembre
 Décembre
-
-Heures HEC
-
-Heures d’été
 
 de 08 h 00 à 17 h 30
 de 07 h 00 à 18 h 30
@@ -772,7 +805,7 @@ de 06 h 00 à 21 h 30
 de 07 h 00 à 21 h 00
 de 08 h 00 à 19 h 30
 
-15
+16
 
 Exercice de la pêche concédé par permis – R
 
@@ -801,7 +834,11 @@ dans la Petite-Glâne ;
 dans l’Arbogne ;
 dans le Parimbot ;
 dans la Veveyse-de-Châtel ;
-dans la Sarine ;
+dans la Sarine en aval du barrage de Schiffenen,
+inclus le tronçon limitrophe du canton de
+Berne ;
+dans la Sarine en amont du lac de la Gruyère
+jusqu’à la limite cantonale à Montbovon ;
 dans la Sonnaz ;
 dans la Glâne ;
 dans la Neirigue ;
@@ -809,20 +846,21 @@ dans le Glâney ;
 dans la Singine chaude ;
 dans la Singine froide ;
 dans les eaux limitrophes du canton de Vaud ;
-dans la Sarine limitrophe du canton de Berne ;
-dans la Singine limitrophe du canton de Berne ;
-dans le lac de Pérolles ;
 
-16
+17
 
 Exercice de la pêche concédé par permis – R
+
+–
+
+32 centimètres
 
 –
 
 45 centimètres
 
 Ombre de rivière :
-– 33 centimètres
+– 35 centimètres
 – 32 centimètres
 –
 
@@ -831,24 +869,31 @@ Ombre de rivière :
 Brochet :
 – 45 centimètres
 
-Sandre :
-
-Perche :
-
 923.12
 
+dans la Singine limitrophe du canton de Berne ;
 dans le lac de Lessoc ;
 dans le lac de Montsalvens ;
 dans le lac Noir ;
 dans le lac de Lussy ;
+dans la Sarine en amont de la passerelle
+suspendue des Neigles jusqu’en aval du pied de
+la chute du déversoir situé en rive gauche de la
+Sarine de l’usine hydroélectrique de la
+Maigrauge ;
+dans le lac de Pérolles ;
+dans la Sarine en amont du pont de Pérolles
+jusqu’au pont en amont de l’usine
+hydroélectrique de Hauterive ;
 dans le lac de Schiffenen ;
 dans le lac de la Gruyère ;
 dans le canal de la Broye ;
 dans la Bibera ;
-dans la Petite-Sarine, depuis le pont en amont de
-l’usine hydroélectrique de Hauterive jusqu’au
-barrage de Rossens. De plus, une fenêtre de capture
-est déterminée entre 24 et 32 centimètres.
+dans la Petite-Sarine, depuis le pont en amont
+de l’usine hydroélectrique de Hauterive
+jusqu’au barrage de Rossens. De plus, une
+fenêtre de capture est déterminée entre 24 et 32
+centimètres.
 38 centimètres, sauf
 dans la Broye limitrophe du canton de Vaud ;
 dans le lac de Lessoc ;
@@ -859,72 +904,82 @@ dans la Singine limitrophe du canton de Berne.
 50 centimètres dans les lacs, sauf
 dans le canal de la Broye ;
 dans la Broye limitrophe du canton de Vaud.
-Dans les autres cours d’eau, les brochets de toute
-longueur peuvent être capturés.
-40 centimètres dans le lac de la Gruyère et dans le
-lac de Schiffenen.
-Dans les autres cours d’eau et lacs, les sandres de
-toute longueur peuvent être capturés.
-15 centimètres.
-Toutefois, le pêcheur peut capturer, par jour, au
-maximum 50 perches n’atteignant pas la longueur
-minimale de 15 centimètres dans les cours d’eau et
-les lacs cantonaux. Toutes les perches capturées en
-dehors de la période de protection doivent être
-conservées et ne peuvent en aucun cas être remises à
-17
+
+18
 
 Exercice de la pêche concédé par permis – R
+
+Sandre :
+
+Perche :
 
 Carpe :
 Silure :
 Ecrevisse :
 
-Art. 22
-
 923.12
 
-l’eau.
+Dans les autres cours d’eau, les brochets de
+toute longueur peuvent être capturés. Tous les
+brochets capturés dans ces cours d’eau doivent
+être conservés et ne peuvent en aucun cas être
+remis à l’eau.
+40 centimètres dans le lac de la Gruyère et dans
+le lac de Schiffenen.
+Dans les autres cours d’eau et lacs, les sandres
+de toute longueur peuvent être capturés. Tous
+les sandres capturés dans les cours d’eau et les
+lacs, à l’exception des lacs de la Gruyère et de
+Schiffenen, doivent être conservés et ne peuvent
+en aucun cas être remis à l’eau.
+15 centimètres.
+Toutefois, le pêcheur peut capturer, par jour, au
+maximum 50 perches n’atteignant pas la
+longueur minimale de 15 centimètres dans les
+cours d’eau et les lacs cantonaux. Toutes les
+perches capturées en dehors de la période de
+protection doivent être conservées et ne peuvent
+en aucun cas être remises à l’eau.
 Font exception le canal de la Broye et la Broye
 limitrophe du canton de Vaud, où la longueur
 minimale de 15 centimètres doit être respectée.
 40 centimètres.
 50 centimètres.
-dans les cours d’eau limitrophes du canton de Vaud :
+dans les cours d’eau limitrophes du canton de
+Vaud :
 – écrevisse à pattes blanches : 9 centimètres
 – écrevisse à pattes rouges ou à pattes grêles :
 12 centimètres.
+
+Art. 22
 Limitation du nombre des captures et interdiction de capture
-
 1 Un pêcheur ne peut capturer par jour plus de 6 poissons des espèces
-
 suivantes : truite, ombre, brochet et sandre, toutes espèces confondues.
 Toutefois, il est interdit de capturer plus de 1 ombre par jour.
 2 Dans la Singine froide et dans la Sarine et la Singine limitrophes du
 canton de Berne, un pêcheur ne peut capturer plus de 6 poissons nobles
 (truites et ombres de rivière) par jour.
+19
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
 3 Le nombre de vairons qu’un pêcheur est autorisé à capturer par jour est
+
 limité à 30. Ils sont uniquement destinés à son usage personnel.
 4 Un pêcheur ne peut, à l’année, capturer plus de 150 poissons des espèces
+
 suivantes : truite, ombre, brochet et sandre, toutes espèces confondues. La
-capture maximale d’ombres est limitée à 5 par année, à l’exception des
-ombres capturés dans les lacs de Lessoc et de Montsalvens. Pour les
-détenteurs d’un demi-permis, le nombre est limité à 75 poissons (truite,
-ombre, brochet et sandre, toutes espèces confondues) et à 2 ombres, à
-l’exception des ombres capturés dans les lacs de Lessoc et de Montsalvens.
+capture maximale d’ombres est limitée à 5 par année. Pour les détenteurs
+d’un demi-permis, le nombre est limité à 75 poissons (truite, ombre,
+brochet et sandre, toutes espèces confondues) et à 2 ombres.
 5 La capture du nase est interdite.
 6 La capture des écrevisses est interdite, à l’exception des cours d’eau
 limitrophes du canton de Vaud. Toutefois, la capture de l’écrevisse
 américaine est autorisée dans le canal de la Broye, la Bibera et les lacs de
 la Gruyère et de Schiffenen. Il est interdit de transporter les écrevisses
 vivantes.
-
-18
-
-Exercice de la pêche concédé par permis – R
-
-923.12
-
 CHAPITRE VIII
 Engins, modes de pêche, appâts
 Art. 23
@@ -941,11 +996,19 @@ poissons utilisés comme appâts) ;
 d) de capturer le poisson en l’accrochant intentionnellement au moyen
 d’une ligne par une partie du corps autre que la bouche ;
 e) d’utiliser des matières propres à étourdir le poisson, des explosifs,
-d’autres matières nocives ainsi que l’électricité ;
+d’autres matières nocives ainsi que l’électricité. Toutefois, le Service
+peut délivrer des autorisations pour pratiquer la pêche à l’électricité ;
 f) d’empêcher ou d’entraver la circulation du poisson par la pose
 d’obstacles ;
 g) de modifier le régime des eaux ou l’état des rives ou du lit des cours
 d’eau ;
+
+20
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
 h) dans les cours d’eau ainsi que dans les lacs de Pérolles, de Montsalvens
 et de Lessoc, d’utiliser du poisson vivant comme appât ;
 i) dans le canal de la Broye, les lacs de Schiffenen, de la Gruyère, de
@@ -962,12 +1025,6 @@ a) la ligne flottante, pourvue ou non d’un flotteur et d’un lest, y compris
 la ligne pour la pêche à la mouche ;
 b) la ligne plongeante, pourvue d’un lest, avec ou sans flotteur
 coulissant ;
-19
-
-Exercice de la pêche concédé par permis – R
-
-923.12
-
 c) la gambe, qui est une ligne plongeante animée à la main d’un
 mouvement vertical ;
 d) la ligne dormante dont le ou les lests reposent sur le fond ;
@@ -988,7 +1045,15 @@ lest.
 3 Pour la pêche avec le poisson mort (dandinette), les hameçons peuvent
 être simples, doubles ou triples, mais avec au maximum trois branches au
 total.
+
+21
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
 4 Dans la Sarine limitrophe du canton de Berne, le pêcheur peut utiliser
+
 deux lignes montées selon les exigences des alinéas 1 et 2 du présent
 article.
 5 Dans le canal de la Broye, les prescriptions concernant les lignes sont les
@@ -1005,46 +1070,42 @@ a) de la rive ou d’une embarcation non mue volontairement (à l’exclusion
 du canal de la Broye où la pêche depuis une embarcation est interdite),
 trois lignes simples (flottantes, plongeantes, dormantes ou au lancer, à
 l’exclusion de la gambe), tenues à la main ou surveillées de très près,
-
-20
-
-Exercice de la pêche concédé par permis – R
-
-b)
-c)
-
-d)
-e)
-
-f)
-
-923.12
-
 pourvues chacune au plus de trois hameçons simples, doubles ou
 triples.
 Fait exception le lac de Pérolles, où seule est autorisée une ligne munie
 d’un unique hameçon, simple, double ou triple ;
-de la rive ou d’une embarcation non mue volontairement, une gambe
-pourvue au plus de cinq hameçons simples ;
-pour la pêche avec des poissons utilisés comme appâts, de la rive ou
+b) de la rive ou d’une embarcation non mue volontairement, une seule
+gambe pourvue au plus de cinq hameçons simples. La personne
+pratiquant la pêche à la gambe a le droit d’utiliser en plus de la gambe
+deux autres lignes (flottantes, plongeantes ou dormantes) ;
+c) pour la pêche avec des poissons utilisés comme appâts, de la rive ou
 d’une embarcation non mue volontairement, trois lignes flottantes
-dormantes ou plongeantes mais six lignes au plus par embarcation,
-munies chacune d’un seul appât ;
-la ligne traînante, sauf
+dormantes ou plongeantes, munies chacune d’un seul appât ;
+d) six lignes au plus par embarcation si plusieurs personnes pêchent
+depuis une même embarcation non mue volontairement ;
+e) la ligne traînante, sauf
 – du 1er décembre au 15 janvier ;
-pour la pêche à la ligne traînante, cinq appâts par embarcation, sauf au
+f) pour la pêche à la ligne traînante, cinq appâts par embarcation, sauf au
 lac de Montsalvens et au lac Noir, où ne sont autorisés que deux appâts
 par embarcation.
 Chaque appât peut être pourvu au plus de trois hameçons simples,
 doubles ou triples. En dehors de l’action de pêche à la traîne, le
+
+22
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
 dispositif de signalisation (ballon blanc ou dispositif similaire) doit être
 enlevé ;
-dans les lacs de la Gruyère et de Schiffenen, toute pêche est interdite
+g) dans les lacs de la Gruyère et de Schiffenen, toute pêche est interdite
 durant la période de protection du brochet et du sandre, à l’exception
-de la pêche à la ligne munie d’un flotteur, lestée et pourvue d’un
-hameçon simple muni d’un appât naturel, à l’exclusion du poisson ou
-d’œufs de poissons ou d’amphibiens.
-
+de :
+– la pêche à la ligne munie d’un flotteur, lestée et pourvue d’un
+hameçon simple muni d’un appât naturel, à l’exclusion du poisson
+ou d’œufs de poissons ou d’amphibiens,
+– la capture de l’écrevisse américaine.
 Art. 27
 Engin auxiliaire
 Seule l’épuisette est autorisée au titre d’engin auxiliaire de la pêche.
@@ -1056,18 +1117,10 @@ a) En général
 (petits poissons blancs, vairons), à l’exception des espèces protégées selon
 l’article 19 du présent règlement.
 2 Toutefois, l’usage de perches de mesure comme appâts est admis dans le
-canal de la Broye, pour autant qu’elles soient capturées sur place. Pour les
-autres eaux cantonales, l’usage de perches n’atteignant pas la mesure
-minimale est autorisé, pour autant qu’elles soient capturées sur place.
-
-21
-
-Exercice de la pêche concédé par permis – R
-
-923.12
-
+canal de la Broye, à la condition qu’elles soient capturées sur place. Pour
+les autres eaux cantonales, l’usage de perches n’atteignant pas la mesure
+minimale est autorisé, à la condition qu’elles soient capturées sur place.
 3 Il est interdit d’utiliser comme appâts les diverses espèces de salmonidés,
-
 les poissons d’espèces étrangères, soit notamment le carassin, le poisson
 rouge et la perche soleil, ainsi que des œufs naturels ou artificiels de
 poissons ou d’amphibiens.
@@ -1081,9 +1134,16 @@ b) que depuis la rive ou d’une embarcation non mue volontairement.
 d’appât vivant est autorisée dès la fin de la période de protection du
 brochet et du sandre au 30 novembre de chaque année.
 3 Dans le lac Noir et le lac de Lussy, l’utilisation du poisson d’appât vivant
-est autorisée dès la fin de la période de protection du brochet au
-30 novembre de chaque année.
+est autorisée dès la fin de la période de protection du brochet au 30
+novembre de chaque année.
+23
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
 4 Dans le canal de la Broye, l’utilisation du poisson d’appât vivant est
+
 admise toute l’année.
 Art. 30
 Capture des poissons utilisés comme appâts
@@ -1096,23 +1156,19 @@ eaux où elle est pratiquée.
 5 Le piège à poissons peut être :
 a) une bouteille transparente à fond percé, dont la contenance n’excède
 pas 3 litres, ou
-b) une petite nasse ne dépassant pas 50 centimètres de longueur ni
-25 centimètres de largeur, hauteur ou diamètre.
+b) une petite nasse ne dépassant pas 50 centimètres de longueur ni 25
+centimètres de largeur, hauteur ou diamètre.
 6 Dans les lacs de la Gruyère et de Schiffenen, comme dans le canal de la
 Broye, le pêcheur est autorisé à remplacer le piège à poissons par un
-carrelet (filet carré maintenu tendu par un croisillon) d’au maximum
-1 mètre de côté.
+carrelet (filet carré maintenu tendu par un croisillon) d’au maximum 1
+mètre de côté.
 7 Les carrelets ne doivent pas être posés à plus de 1 mètre de profondeur.
-
-22
-
-Exercice de la pêche concédé par permis – R
-
-923.12
-
 Art. 31
+
 Capture des écrevisses
+
 1 Les écrevisses peuvent être capturées avec une balance, avec un cerceau
+
 ou avec une nasse à écrevisses. Dans le canal de la Broye, les écrevisses
 peuvent être également capturées à la main.
 2 La balance ou le cerceau ne doit pas avoir plus de 30 centimètres de
@@ -1121,18 +1177,23 @@ Ces engins doivent porter le nom et le prénom du propriétaire.
 CHAPITRE IX
 Manipulation du poisson
 Art. 32
-
 Poissons capturés
-
 1 Le pêcheur est tenu de traiter avec beaucoup de soin les poissons qu’il
-
 capture.
 2 Il lui est interdit de les laisser périr ou de les abandonner, morts ou vifs,
 au sol.
-3 L’utilisation commune, par plusieurs pêcheurs, de récipients portatifs
+24
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
+3
+
+L’utilisation commune, par plusieurs pêcheurs, de récipients portatifs
 (boille, bourriche, panier) pour conserver les captures sur les lieux de
 pêche est interdite. Toutefois, l’usage commun d’un vivier est admis pour
-la pêche exercée depuis une embarcation, pour autant que les pêcheurs
+la pêche exercée depuis une embarcation, à la condition que les pêcheurs
 pêchent depuis la même embarcation.
 4 Les poissons capturés d’une embarcation ne doivent pas, tant et aussi
 longtemps qu’ils s’y trouvent, être mutilés d’une manière ne permettant
@@ -1144,20 +1205,12 @@ les poissons et écrevisses que, en application du présent règlement, il n’a
 pas le droit de conserver, de même que ceux qu’il décide de libérer.
 2 Si l’enlèvement de l’hameçon n’est pas aisé, le pêcheur a le devoir de
 couper le bas de ligne à proximité de la bouche du poisson.
-
-23
-
-Exercice de la pêche concédé par permis – R
-
-923.12
-
 CHAPITRE X
 Exercice de la pêche
 Art. 34
 Permis et carnet de contrôle
 1 Tout titulaire d’un droit de pêche doit, pour exercer ce droit, être porteur
-de son permis ainsi que, même s’il pratique la pêche libre selon l’article 2
-du présent règlement, de son carnet de contrôle.
+de son permis ainsi que de son carnet de contrôle.
 2 Le titulaire du carnet de contrôle est tenu :
 a) d’y inscrire immédiatement chaque poisson capturé ;
 b) d’indiquer, dès la première capture, la date et le cours d’eau ou le lac
@@ -1172,6 +1225,13 @@ surveillance de la pêche qui lui en font la demande.
 façon indélébile et conformément aux instructions qui y figurent.
 4 En cas de perte du carnet de contrôle, son titulaire peut obtenir la
 délivrance d’un duplicata contre paiement d’un émolument de 50 francs.
+
+25
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
 Le carnet de remplacement porte l’inscription « duplicata », et sa
 délivrance est mentionnée sur le permis de pêche.
 5 Si le carnet de contrôle est plein, son titulaire peut en obtenir un nouveau
@@ -1185,13 +1245,6 @@ Art. 36
 Mesure graduée
 Tout pêcheur est tenu de porter sur lui une mesure graduée indiquant au
 minimum les centimètres.
-
-24
-
-Exercice de la pêche concédé par permis – R
-
-923.12
-
 CHAPITRE XI
 Dispositions finales
 Art. 37
@@ -1200,68 +1253,61 @@ Le juge pénal transmet au Service une copie du jugement dès qu’il est
 exécutoire.
 Art. 38
 Abrogation
-Le règlement du 26 septembre 2000 concernant l’exercice de la pêche
-concédé par permis en 2001, 2002 et 2003 (RSF 923.12) est abrogé.
+Le règlement du 21 octobre 2003 concernant l’exercice de la pêche
+concédé par permis en 2004, 2005 et 2006 (RSF 923.12) est abrogé.
 Art. 39
 Entrée en vigueur
-Le présent règlement entre en vigueur le 1er janvier 2004.
+Le présent règlement entre en vigueur le 1er janvier 2007.
 
 Approbation
 Les articles 1 à 3, 9 à 23 al. 1, 24 à 33 et 39 de ce règlement ont été
 approuvés par le Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication le 10.12.2003.
+de l’énergie et de la communication le 1.11.2006.
 
-25
+26
 
 923.12
+
+Exercice de la pêche concédé par permis – R
+
 ANNEXE 1
 Pêcheurs domiciliés dans le canton (art. 5 al. 1)
+
 ANNUEL
+GENRE
+DE PERMIS
+
+Adultes
 
 DEMI-PERMIS
-
-HEBDOMADAIRE
-
-GENRE DE
-PERMIS
 Adultes
 
-< 18 ans
-révolus
-Fr.
-
-Adultes
 Fr.
 
 < 18 ans
 révolus
-Fr.
-
-Adultes
-
-Fr.
-
-Fr.
-
-< 18 an
-révolu
 Fr.
 
 A (lacs et rivières)
 
 160.–
 
+B (rivières)
+
+HEBDOMADAIRE
+Adultes
+
+Fr.
+
+< 18 ans
+révolus
+Fr.
+
 80.–
 
 80.–
 
 40.–
-
-45.–
-
-22.50
-
-B (rivières)
 
 140.–
 
@@ -1283,24 +1329,22 @@ C (lacs)
 
 D (traîne)
 
-105.–
+110.–
 
-105.–
+110.–
 
-105.–
+55.–
 
-105.–
+55.–
 
 E (embarcation non
 mue volontairement)
 
-56.–
+60.–
 
-56.–
+60.–
 
-56.–
-
-56.–
+30.–
 
 F (Bibera et canal
 de la Broye)
@@ -1311,16 +1355,61 @@ de la Broye)
 
 20.–
 
+JOURNALIER
+Adultes
+
+Fr.
+
+< 18 ans
+révolus
+Fr.
+
+Fr.
+
+< 18 ans
+révolus
+Fr.
+
+45.–
+
+22.50
+
+15.–
+
+7.50
+
+30.–
+
+5.–
+
+5.–
+
 10.–
+
+5.–
+
+5.–
+
+27
+
+923.12
+
+Exercice de la pêche concédé par permis – R
 
 ANNEXE 2
 Pêcheurs domiciliés dans le canton
-au bénéfice d'une rente AVS ou AI complète (art. 5 al. 2)
+au bénéfice d’une rente AVS ou AI complète (art. 5 al. 2)
+
 ANNUEL
 
 DEMI-PERMIS
 
 HEBDOMADAIRE
+
+JOURNALIER
+
+Adultes
+Fr.
 
 Adultes
 Fr.
@@ -1338,6 +1427,8 @@ A (lacs et rivières)
 40.–
 
 22.50
+
+7.50
 
 B (rivières)
 
@@ -1368,41 +1459,39 @@ mue volontairement)
 
 (Exclus)
 
-GENRE DE
-PERMIS
+40.–
 
-26
+20.–
+
+GENRE
+DE PERMIS
+
+F (Bibera et canal
+de la Broye)
+
+(Exclus)
+
+5.–
+
+28
 
 923.12
 
 Exercice de la pêche concédé par permis – R
 
-F (Bibera et canal
-de la Broye)
-
-40.–
-
-20.–
-
 ANNEXE 3
 Pêcheurs domiciliés hors canton,
 sauf pêcheurs domiciliés dans le canton de Vaud (art. 5 al. 3)
+
 ANNUEL
+GENRE
+DE PERMIS
+
+Adultes
 
 DEMI-PERMIS
-
-HEBDOMADAIRE
-
-GENRE DE
-PERMIS
 Adultes
-Fr.
 
-< 18 ans
-révolus
-Fr.
-
-Adultes
 Fr.
 
 < 18 ans
@@ -1413,13 +1502,22 @@ A (lacs et rivières)
 
 320.–
 
+B (rivières)
+
+HEBDOMADAIRE
+Adultes
+
+Fr.
+
+< 18 ans
+révolus
+Fr.
+
 160.–
 
 160.–
 
 80.–
-
-B (rivières)
 
 280.–
 
@@ -1441,24 +1539,22 @@ C (lacs)
 
 D (traîne)
 
-210.–
+220.–
 
-210.–
+220.–
 
-105.–
+110.–
 
-105.–
+110.–
 
 E (embarcation non
 mue volontairement)
 
-112.–
+120.–
 
-112.–
+120.–
 
-56.–
-
-56.–
+60.–
 
 F (Bibera et canal
 de la Broye)
@@ -1469,67 +1565,85 @@ de la Broye)
 
 40.–
 
+JOURNALIER
 Adultes
+
 Fr.
 
-< 18 an
-révolu
+< 18 ans
+révolus
+Fr.
+
+Fr.
+
+< 18 ans
+révolus
 Fr.
 
 90.–
 
 45.–
 
+30.–
+
+15.–
+
+60.–
+
+5.–
+
+5.–
+
 20.–
+
+5.–
+
+5.–
+
+29
+
+923.12
+
+Exercice de la pêche concédé par permis – R
 
 ANNEXE 4
 Pêcheurs domiciliés dans le canton de Vaud (art. 5 al. 4)
+
 ANNUEL
+GENRE
+DE PERMIS
+
+Adultes
 
 DEMI-PERMIS
-
-HEBDOMADAIRE
-
-GENRE DE
-PERMIS
 Adultes
 
-< 18 ans
-révolus
-Fr.
-
-Adultes
 Fr.
 
 < 18 ans
 révolus
-Fr.
-
-Adultes
-
-Fr.
-
-Fr.
-
-< 18 an
-révolu
 Fr.
 
 A (lacs et rivières)
 
 170.–
 
+B (rivières)
+
+HEBDOMADAIRE
+Adultes
+
+Fr.
+
+< 18 ans
+révolus
+Fr.
+
 85.–
 
 90.–
 
 45.–
-
-55.–
-
-27.50
-
-B (rivières)
 
 150.–
 
@@ -1539,12 +1653,6 @@ B (rivières)
 
 40.–
 
-27
-
-923.12
-
-Exercice de la pêche concédé par permis – R
-
 C (lacs)
 
 220.–
@@ -1553,26 +1661,26 @@ C (lacs)
 
 110.–
 
+55.–
+
 D (traîne)
 
-210.–
+220.–
 
-210.–
+220.–
 
-105.–
+110.–
 
-105.–
+110.–
 
 E (embarcation non
 mue volontairement)
 
-112.–
+120.–
 
-112.–
+120.–
 
-56.–
-
-56.–
+60.–
 
 F (Bibera et canal
 de la Broye)
@@ -1583,12 +1691,50 @@ de la Broye)
 
 40.–
 
+JOURNALIER
+Adultes
+
+Fr.
+
+< 18 ans
+révolus
+Fr.
+
+Fr.
+
+< 18 ans
+révolus
+Fr.
+
 55.–
+
+27.50
+
+25.–
+
+12.50
+
+60.–
+
+5.–
+
+5.–
 
 20.–
 
+5.–
+
+5.–
+
+30
+
+Exercice de la pêche concédé par permis – R
+
+923.12
+
 ANNEXE 5
 Taxe de repeuplement (art. 6 al. 1)
+
 GENRE DE PERMIS
 
 Taxe de repeuplement
@@ -1614,4 +1760,4 @@ Demi-permis F
 
 5.–
 
-28
+31
