@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/108312/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ Direktion des Innern
 Die Direktion des Innern gliedert sich in folgende Ämter:
 1. Direktionssekretariat
 2. … 3)
-3. Grundbuchamt
-4. Vermessungsamt
+3. Grundbuch- und Vermessungsamt4)
+4. … 5)
 5. Sozialamt
 6. Amt für Denkmalpflege und Archäologie
 7. Kantonsforstamt
@@ -36,11 +36,15 @@ GS 26, 251
 BGS 153.1
 3)
 Aufgehoben durch Änderung V betr. Aufsicht über die Stiftungen vom 14. Nov. 2005 (GS 28, 519).
+4)
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
+5)
+Aufgehoben durch die Zusammenlegung von Grundbuch- und Vermessungsamt (GS 28, 771).
 1)
 2)
 
 1
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 153.2
 §3
@@ -102,28 +106,26 @@ Die Sicherheitsdirektion gliedert sich in folgende Ämter:
 5. Strafanstalt1)
 6. Amt für Feuerschutz
 7. Strassenverkehrsamt
-8. Amt für Militär
-9. Amt für Zivilschutz
+8. Amt für Zivilschutz und Militär2)
+9. … 3)
 2
 Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäudeversicherung.
 3
-Das Amt für Militär untersteht während der Legislaturperiode 2003/
-2006 dem Stellvertreter des Vorstehers der Sicherheitsdirektion. Dies gilt
-nicht für die Stabsstelle der Notorganisation.1)
+… 3)
 §7
 Gesundheitsdirektion
 1
 Die Gesundheitsdirektion gliedert sich in folgende Ämter:
 1. Direktionssekretariat
 2. Medizinalamt
-3. Ambulante Psychiatrische Dienste2)
+3. Ambulante Psychiatrische Dienste4)
 4. Gesundheitsamt
-5. … 2)
+5. … 4)
 6. Amt für Lebensmittelkontrolle
 7. Rettungsdienst
 8. Veterinäramt
 2
-… 2)
+… 4)
 §8
 Finanzdirektion
 1
@@ -132,17 +134,21 @@ Die Finanzdirektion gliedert sich in folgende Ämter:
 2. Finanzverwaltung
 3. Steuerverwaltung
 4. Personalamt
-5. Amt für Informatik und Organisation (AIO)3).
+5. Amt für Informatik und Organisation (AIO)5).
 Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
+Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 793); in Kraft am 1. Jan. 2007.
+Aufgehoben durch Änderung vom 26. Sept. 2006.
+4)
 Fassung resp. Aufhebung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am 1. Jan.
 2004.
-3)
+5)
 Fassung gemäss Änderung vom 6. April 2004 (GS 28, 73); in Kraft am 1. Mai 2004.
 1)
 2)
+3)
 
 3
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 153.2
 2
