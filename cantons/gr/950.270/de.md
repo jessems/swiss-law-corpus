@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.270"
 title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "de"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/39263/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
 format: "pdf"
 ---
@@ -15,14 +15,16 @@ Gestützt auf Art. 35 der grossrätlichen Vollziehungsverordnung zum Gesetz übe
 Verbesserung der Wohnverhältnisse im Berggebiet vom 5. Oktober 1984 1
 Von der Regierung erlassen am 2. Dezember 1985
 I.
-Art.
 
 Allgemeines
-1
+
+Art.
+
+1 2
 
 Zuständige kantonale Amtsstelle
 
-Zuständiges kantonales Amt ist das Meliorations- und Vermessungsamt und innerhalb diesem das Büro für
+Zuständiges kantonales Amt ist das Amt für Landwirtschaft und Geoinformation (Amt) und innerhalb diesem das Büro für
 Wohnungswesen.
 Art.
 
@@ -42,14 +44,14 @@ Baupolizei
 
 enthalten.
 Art.
+1
 
 4
 
 Änderungen
 
-1 Projektänderungen sowie nachträgliche Um- und Ausbauarbeiten bedürfen der vorgängigen Zustimmung des
+3 Projektänderungen sowie nachträgliche Um- und Ausbauarbeiten bedürfen der vorgängigen Zustimmung des Amtes.
 
-Meliorations- und Vermessungsamtes.
 2 Die Zustimmung wird erteilt, wenn die Auflagen und Bedingungen eingehalten werden.
 
 Art.
@@ -76,14 +78,15 @@ d)
 die verfügten Mietzinse überschritten werden.
 
 Art.
+1
 
 6
 
 Sistierung
 
-1 In unverschuldeten Härtefällen kann die Amortisation von Darlehen auf begründetes Gesuch hin durch das
+4 In unverschuldeten Härtefällen kann die Amortisation von Darlehen auf begründetes Gesuch hin durch das
 
-Departement des Innern und der Volkswirtschaft sistiert werden.
+Departement für Volkswirtschaft und Soziales sistiert werden.
 2 Dabei kann die Amortisationszeit auf höchstens 20 Jahre verlängert werden.
 
 Art.
@@ -135,7 +138,7 @@ Erstellungskosten
 
 4 Zimmer
 
-089 m2
+89 m2
 
 Fr. 226 000.–
 
@@ -154,9 +157,10 @@ Fr. 266 000.–
 2 Die maximalen Erstellungskosten gemäss Absatz 1 erhöhen sich bei Eigentumswohnungen um 10 Prozent und bei
 
 Einfamilienhäusern um 35 Prozent.
-3 Für halbe Zimmereinheiten erhöhen sich die Kostengrenzen gemäss Absatz 1 um Fr. 10 000.–.
-4 Die Regierung kann im Einzelfall bei Vorliegen besonderer Verhältnisse diese Kostengrenzen bis zu 10% heraufsetzen.
+3 Für halbe Zimmereinheiten erhöhen sich die Kostengrenzen gemäss Absatz 1 um 10 000 Franken.
+4 Die Regierung kann im Einzelfall bei Vorliegen besonderer Verhältnisse diese Kostengrenzen bis zu 10 Prozent
 
+heraufsetzen.
 Art.
 
 11
@@ -238,19 +242,26 @@ Erstellungskosten
 
 Die Erstellungskosten setzen sich zusammen aus den Vorbereitungsarbeiten (BKP Position 1), dem Gebäude (BKP
 Position 2), den Umgebungsarbeiten (BKP Position 4) und den Baunebenkosten (BKP Position 5).
+
 IV.
-Art.
 
 Verfahren
+
+Art.
+1
+
 18
 
 Gesuche
 
-1 Gesuche sind beim Meliorations- und Vermessungsamt zu Handen des Büros für Wohnungswesen einzureichen.
-2 Im übrigen richtet sich das Verfahren nach den bundesrechtlichen Vorschriften.
-3 Das Büro für Wohnungswesen kann Weisungen erlassen und Merkblätter herausgeben. Diese bedürfen der
+5 Gesuche sind beim Amt zu Handen des Büros für Wohnungswesen einzureichen.
 
-Genehmigung durch das Departement des Innern und der Volkswirtschaft.
+2 Im Übrigen richtet sich das Verfahren nach den bundesrechtlichen Vorschriften.
+3
+
+6 Das Büro für Wohnungswesen kann Weisungen erlassen und Merkblätter herausgeben. Diese bedürfen der
+
+Genehmigung durch das Departement für Volkswirtschaft und Soziales.
 V.
 
 Inkrafttreten
@@ -266,3 +277,23 @@ Endnoten
 1
 
 BR 950.260
+
+2
+
+Fassung gemäss Anhang 2 RVOV; AGS 2007, KA 4307; am 1. Januar 2007 in Kraft getreten
+
+3
+
+Fassung gemäss Anhang 2 RVOV; AGS 2007, KA 4307; am 1. Januar 2007 in Kraft getreten
+
+4
+
+Fassung gemäss Anhang 2 RVOV; AGS 2007, KA 4307; am 1. Januar 2007 in Kraft getreten
+
+5
+
+Fassung gemäss Anhang 2 RVOV; AGS 2007, KA 4307; am 1. Januar 2007 in Kraft getreten
+
+6
+
+Fassung gemäss Anhang 2 RVOV; AGS 2007, KA 4307; am 1. Januar 2007 in Kraft getreten
