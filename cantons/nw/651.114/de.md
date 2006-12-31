@@ -3,15 +3,15 @@ jurisdiction: "NW"
 number: "651.114"
 title: "Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege"
 lang: "de"
-version: "1972-02-07"
-source: "https://www.lexfind.ch/tolv/64849/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12513"
 format: "pdf"
 ---
 
-651.114 Verordnung über die Verwendung von Motorfahrzeugen ausserhalb
-der öffentlichen Strassen und Wege
-vom 7. Februar 1972 1
+651.114 Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der
+öffentlichen Strassen und Wege
+vom 07. Februar 1972 1
 Der Regierungsrat,
 gestützt auf Art. 64 Abs. 1 der Kantonsverfassung,
 beschliesst:
@@ -89,24 +89,22 @@ b) mit Bewilligung
 
 1 Die Polizeidirektion kann Ausnahmebewilligungen erteilen, wenn eine Notlage oder besondere Bedürfnisse dies
 rechtfertigen.
-2 Die erlaubte Strecke oder Region, der Verwendungszweck und allfällige Auflagen sind in der Bewilligung
-anzugeben.
-3
+2 Die erlaubte Strecke oder Region, der Verwendungszweck und allfällige Auflagen sind in der Bewilligung anzugeben.
+3 Bei Missbrauch ist die Bewilligung zu entziehen.
 
 § 5
 
-Bei Missbrauch ist die Bewilligung zu entziehen.
 Haftpflichtversicherung
 
 Vorbehalten bleiben die Vorschriften über die Haftpflicht und die Versicherung nach dem Bundesgesetz über den
 Strassenverkehr.
 § 6
-1
 
 Rechtsmittel
-Verfügungen der Polizeidirektion können binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat
 
-angefochten werden.
+1 Verfügungen der Polizeidirektion können binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat angefochten
+werden.
+
 2 Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht
 angefochten werden.
 
@@ -114,16 +112,27 @@ angefochten werden.
 
 Strafbestimmung
 
-Widerhandlungen gegen diese Verordnung und die sich darauf stützenden Verfügungen werden mit Haft oder Busse
-bestraft.
+Widerhandlungen gegen diese Verordnung und die sich darauf stützenden Verfügungen werden mit Busse 4 bestraft.
 § 8
 
 Rechtskraft
 
+1 Diese Verordnung untersteht dem fakultativen Referendum.
+2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 3 in Kraft.
+
+Endnoten
 1
 
-Diese Verordnung untersteht dem fakultativen Referendum.
+A 1972, 125
 
 2
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 3 in Kraft.
+SR 741.01
+
+3
+
+NG 151.1 (heute aufgehoben
+
+4
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
