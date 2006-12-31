@@ -1,21 +1,22 @@
 ---
 jurisdiction: "GR"
 number: "740.300"
-title: "Hegereglement"
+title: "Kantonale Hegeverordnung"
 lang: "de"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/42620/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8021"
 format: "pdf"
 ---
 
-740.300 Hegereglement
-Gestützt auf Art. 23 des kantonalen Jagdgesetzes vom 4. Juni 1989 1
+740.300 Kantonale Hegeverordnung (KHV) 1
+Gestützt auf Art. 23 des kantonalen Jagdgesetzes vom 4. Juni 1989 2
 von der Regierung erlassen am 14. Januar 1991
+Zweck der Hege 3
+
 I.
 Art.
 
-Zweck der Hege 2
 1
 
 Zweck
@@ -39,11 +40,11 @@ Verwendung der Hegemittel
 
 Art.
 
-2
+2 4
 
-Aufgaben des Jagd- und Fischereiinspektorates
+Aufgaben des Amtes für Jagd und Fischerei
 
-Das Jagd- und Fischereiinspektorat 3 verwendet die Hegemittel für
+Das Amt für Jagd und Fischerei verwendet die Hegemittel für
 a)
 
 die Erarbeitung und periodische Anpassung der Hegekonzepte;
@@ -76,12 +77,13 @@ III.
 Hegekonzepte und beitragsberechtigte Hegemassnahmen
 
 Art.
+1
 
 4
 
 Grundsatz
 
-1 Das Jagd- und Fischereiinspektorat 4 erarbeitet zusammen mit der Hegeorganisation des Bündner Kantonalen
+5 Das Amt für Jagd und Fischerei erarbeitet zusammen mit der Hegeorganisation des Bündner Kantonalen
 
 Patentjäger-Verbandes (BKPJV) für jeden Jagdbezirk ein Hegekonzept. In diesem werden die folgenden,
 beitragsberechtigten Massnahmen aufgeführt und nach Prioritäten festgelegt:
@@ -129,12 +131,12 @@ b)
 die Material- und Transportkosten;
 
 c)
+2
 
 die Bewirtschaftungskosten für brachliegende Wiesen nach Massgabe ihrer Fläche.
+6 Der Flächenbeitrag gemäss litera c dieses Artikels wird jährlich vom Amt für Jagd und Fischerei nach Rücksprache
 
-2 Der Flächenbeitrag gemäss litera c dieses Artikels wird jährlich vom Jagd- und Fischereiinspektorat 5 nach
-
-Rücksprache mit dem kantonalen Landwirtschaftsamt festgelegt.
+mit dem Amt für Landwirtschaft und Geoinformation festgelegt.
 Art.
 1
 
@@ -142,9 +144,9 @@ Art.
 
 Salzlecken und Fütterungsanlagen
 
-6 Salzlecken und Fütterungsanlagen dürfen nur im Rahmen der Hegekonzepte und nach Anleitung des Jagd- und
+7 Salzlecken und Fütterungsanlagen dürfen nur im Rahmen der Hegekonzepte und nach Anleitung des Amtes für Jagd
 
-Fischereiinspektorates 7 sowie mit Bewilligung des zuständigen Wildhüter-Bezirkschefs angelegt werden.
+und Fischerei sowie mit Bewilligung des zuständigen Wildhüter-Bezirkschefs angelegt werden.
 2 Die Futtermittel sind in der Regel mit der Pflege brachliegender Wiesen zu beschaffen.
 3 ... 8
 
@@ -153,14 +155,15 @@ IV.
 Verfahren
 
 Art.
+1
 
 7
 
 Beitragsgesuche
 
-1 Die kantonalen Organisationen haben für jede beitragsberechtigte Hegemassnahme bis zum 30. November dem
+9 Die kantonalen Organisationen haben für jede beitragsberechtigte Hegemassnahme bis zum 30. November dem Amt
 
-kantonalen Jagd- und Fischereiinspektorat 9 ein Gesuch einzureichen.
+für Jagd und Fischerei ein Gesuch einzureichen.
 2 Vorbehalten bleiben Massnahmen zur Durchführung von Rettungsaktionen für Wild und Vögel in ausserordentlichen
 
 Notsituationen.
@@ -180,17 +183,17 @@ Zusicherung
 Die Zusicherung der Beiträge erfolgt durch das zuständige Departement nach Anhörung der Jagdkommission.
 Art.
 
-10
+10 11
 
 Abrechnung und Auszahlung
 
-1 Die Abrechnungen sind im Jahre der Beitragszusicherung bis spätestens am 30. November dem Jagd- und
+1 Die Abrechnungen sind im Jahre der Beitragszusicherung bis spätestens am 30. November dem Amt für Jagd und
 
-Fischereiinspektorat 11 zuzustellen.
-2 Die Auszahlung der Beiträge für erbrachte Hegeleistungen erfolgt durch das Jagd- und Fischereiinspektorat aufgrund
+Fischerei zuzustellen.
+2 Die Auszahlung der Beiträge für erbrachte Hegeleistungen erfolgt durch das Amt für Jagd und Fischerei aufgrund eines
 
-eines durch den zuständigen Wildhüter-Bezirkschef bestätigten Berichtes über die Durchführung der Hegemassnahmen
-und der durch diesen geprüften Abrechnung.
+durch den zuständigen Wildhüter-Bezirkschef bestätigten Berichtes über die Durchführung der Hegemassnahmen und
+der durch diesen geprüften Abrechnung.
 Schlussbestimmungen 12
 
 V.
@@ -200,20 +203,11 @@ Art.
 
 Art.
 
-12
+12 14
 
-Rechtsschutz
-
-1 Verfügungen des Jagd- und Fischereiinspektorates 14 können gemäss Artikel 15 ff. des Gesetzes über das Verfahren
-
-in Verwaltungs- und Verfassungssachen (VVG) 15 mit Verwaltungsbeschwerde beim zuständigen Departement
-angefochten werden.
-2 Gegen Verfügungen des Departementes kann gemäss Artikel 15 ff. VVG 16 vor der Regierung Beschwerde erhoben
-
-werden.
 VI.
 
-... 17
+... 15
 
 Art.
 
@@ -221,39 +215,39 @@ Art.
 
 Inkrafttreten
 
-Dieses Reglement ersetzt das Hegereglement vom 13. Mai 1974 18 und tritt am 1. Februar 1991 in Kraft.
+Dieses Reglement ersetzt das Hegereglement vom 13. Mai 1974 16 und tritt am 1. Februar 1991 in Kraft.
 Art.
 
-14 19
+14 17
 
 Endnoten
 1
 
-BR 740.000
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 2
 
-Fassung gemäss RB vom 27. Oktober 1998
+BR 740.000
 
 3
 
-Nunmehr Amt für Jagd und Fischerei
+Fassung gemäss RB vom 27. Oktober 1998
 
 4
 
-Nunmehr Amt für Jagd und Fischerei
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 5
 
-Nunmehr Amt für Jagd und Fischerei
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 6
 
-Fassung gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 7
 
-Nunmehr Amt für Jagd und Fischerei
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 8
 
@@ -261,7 +255,7 @@ Aufgehoben gemäss RB vom 27. Oktober 1998
 
 9
 
-Nunmehr Amt für Jagd und Fischerei
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 10
 
@@ -269,7 +263,7 @@ Aufgehoben gemäss RB vom 27. Oktober 1998
 
 11
 
-Nunmehr Amt für Jagd und Fischerei
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 12
 
@@ -281,24 +275,16 @@ Aufgehoben gemäss RB vom 27. Oktober 1998
 
 14
 
-Nunmehr Amt für Jagd und Fischerei
+Aufgehoben gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 15
 
-BR 370.500
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 16
 
-BR 370.500
-
-17
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-18
-
 AGS 1974, 463
 
-19
+17
 
 Aufgehoben gemäss RB vom 27. Oktober 1998

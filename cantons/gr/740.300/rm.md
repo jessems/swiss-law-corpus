@@ -1,21 +1,22 @@
 ---
 jurisdiction: "GR"
 number: "740.300"
-title: "Hegereglement"
+title: "Kantonale Hegeverordnung"
 lang: "rm"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/42620/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42623/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8021"
 format: "pdf"
 ---
 
-740.300 Reglament da tgira
-sa basond sin l'art. 23 da la lescha chantunala da chatscha dals 4 da zercladur 1989 1
-relaschà da la regenza ils 14 da schaner 1991
+740.300 Ordinaziun chantunala davart la tgira da la selvaschina (OCTS) 1
+sa basond sin l'art. 23 da la lescha chantunala da chatscha dals 4 da zercladur 1989 2
+relaschada da la regenza ils 14 da schaner 1991
+Intent da la tgira 3
+
 I.
 Art.
 
-Intent da la tgira 2
 1
 
 Intent
@@ -31,7 +32,7 @@ la cumplettaziun da las premissas da pavel en ils temps da mancanza;
 
 c)
 
-la scolaziun e la furmaziun supplementara dals chatschadurs.
+la scolaziun e la furmaziun supplementara da las chatschaduras e dals chatschadurs.
 
 II.
 
@@ -39,11 +40,11 @@ Diever dals meds da tgira
 
 Art.
 
-2
+2 4
 
-Incumbensas da l'inspecturat da chatscha e pestga
+Incumbensas da l'uffizi da chatscha e pestga
 
-L'inspecturat da chatscha e pestga 3 dovra ils meds da tgira per
+L'uffizi da chatscha e pestga dovra ils meds da tgira per
 a)
 
 l'elavuraziun e l'adattaziun periodica dals concepts da tgira;
@@ -76,15 +77,16 @@ III.
 Concepts da tgira e mesiras da tgira cun dretg da contribuziun
 
 Art.
+1
 
 4
 
 Princip
 
-1 Ensemen cun las organisaziuns grischunas da tgira da l'associaziun grischuna da chatschadurs da patenta (AGCP)
+5 Ensemen cun las organisaziuns grischunas da tgira da l'uniun grischuna da chatschadras e da chatschaders da
 
-elavura l'inspecturat da chatscha e pestga 4 in concept da tgira per mintga district da chatscha. En quest concept
-vegnan menziunadas las suandantas mesiras cun dretg da contribuziun e determinadas tenor prioritad:
+patenta (UGCP) elavura l'uffizi da chatscha e pestga in concept da tgira per mintga district da chatscha. En quest
+concept vegnan menziunadas las suandantas mesiras cun dretg da contribuziun e determinadas tenor prioritad:
 a)
 
 segirar, tgirar, concepir e mantegnair spazis vitals impurtants per la selvaschina e per ils utschels;
@@ -128,21 +130,23 @@ ils custs da material e da transport;
 
 c)
 
-ils custs per la cultivaziun da prads nuncultivads a norma da lur surfatscha.
+ils custs per la cultivaziun da prada nuncultivada a norma da sia surfatscha.
 
-2 La contribuziun da surfatscha tenor litra c da quest artitgel vegn fixada annualmain da l'inspecturat da chatscha e
+2
 
-pestga 5 suenter avair consultà l'uffizi d'agricultura chantunal.
+6 La contribuziun da surfatscha tenor la litera c da quest artitgel vegn fixada annualmain da l'uffizi da chatscha e pestga
+
+suenter avair consultà l'uffizi d'agricultura e da geoinfurmaziun.
 Art.
-1
 
 6
 
 Litgaduiras e pavladuiras
 
-6 Litgaduiras e pavladuiras dastgan vegnir construidas mo en il rom dals concepts da tgira e mo tenor l'instrucziun da
+7 Litgaduiras e pavladuiras dastgan vegnir construidas mo en il rom dals concepts da tgira e mo tenor l'instrucziun da
+l'uffizi da chatscha e pestga sco er mo cun la permissiun dal schef-guardiaselvaschina districtual cumpetent.
+1
 
-l'inspecturat da chatscha e pestga 7 sco er mo cun la permissiun dal schef-guardiaselvaschina districtual cumpetent.
 2 Il pavel sto vegnir procurà per regla cun la tgira da la prada nuncultivada.
 3 ... 8
 
@@ -151,14 +155,15 @@ IV.
 Procedura
 
 Art.
+1
 
 7
 
 Dumondas da contribuziun
 
-1 Las organisaziuns chantunalas ston inoltrar fin ils 30 da november ina dumonda a l'inspecturat da chatscha e pestga 9
+9 Las organisaziuns chantunalas ston inoltrar fin ils 30 da november ina dumonda a l'uffizi da chatscha e pestga per
 
-per mintga mesira da tgira cun dretg da contribuziun.
+mintga mesira da tgira cun dretg da contribuziun.
 2 Resalvadas restan mesiras per exequir acziuns da salvament per selvaschina e per utschels en situaziuns d'urgenza
 
 extraordinarias.
@@ -179,17 +184,17 @@ La garanzia da las contribuziuns succeda tras il departament cumpetent suenter a
 chatscha.
 Art.
 
-10
+10 11
 
 Rendaquint e pajament
 
-1 Ils rendaquints ston vegnir tramess aifer l'onn da la garanzia da contribuziun fin il pli tard ils 30 da november a
+1 Ils rendaquints ston vegnir tramess entaifer l'onn da la garanzia da contribuziun fin il pli tard ils 30 da november a l'uffizi
 
-l'inspecturat da chatscha e pestga 11 .
-2 Il pajament da las contribuziuns per prestaziuns da tgira furnidas succeda tras l'inspecturat da chatscha e pestga sin
+da chatscha e pestga.
+2 Il pajament da las contribuziuns per las prestaziuns da tgira ch'èn vegnidas furnidas succeda tras l'uffizi da chatscha e
 
-fundament d'in rapport confermà dal schef-guardiaselvaschina districtual cumpetent davart la realisaziun da las mesiras
-da tgira e sin fundament dal rendaquint examinà d'el.
+pestga sin fundament d'in rapport confermà dal schef-guardiaselvaschina districtual cumpetent davart la realisaziun da
+las mesiras da tgira e sin fundament dal rendaquint examinà d'el.
 Disposiziuns finalas 12
 
 V.
@@ -199,17 +204,11 @@ Art.
 
 Art.
 
-12
-
-Protecziun giuridica
-
-Disposiziuns da l'inspecturat da chatscha e pestga 14 pon vegnir contestadas tenor l'artitgel 15 ss. da la lescha davart la
-procedura en fatgs administrativs e constituziunals (LPAC) 15 cun in recurs administrativ tar il departament cumpetent.
-2 Cunter disposiziuns dal departament po vegnir recurrì tenor ils artitgels 15 ss. LPAC 16 tar la regenza.
+12 14
 
 VI.
 
-... 17
+... 15
 
 Art.
 
@@ -217,39 +216,39 @@ Art.
 
 Entrada en vigur
 
-Quest reglament remplazza il reglament da tgira dals 13 da matg 1974 18 ed entra en vigur il 1. da favrer 1991.
+Quest reglament remplazza il reglament da tgira dals 13 da matg 1974 16 ed entra en vigur il 1. da favrer 1991.
 Art.
 
-14 19
+14 17
 
 annotaziun finala
 1
 
-DG 740.000
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
 
 2
 
-versiun tenor CR dals 27 d'october 1998
+DG 740.000
 
 3
 
-ussa uffizi da chatscha e pestga
+versiun tenor CR dals 27 d'october 1998
 
 4
 
-ussa uffizi da chatscha e pestga
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
 
 5
 
-ussa uffizi da chatscha e pestga
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
 
 6
 
-versiun tenor CR dals 27 d'october 1998
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
 
 7
 
-ussa uffizi da chatscha e pestga
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
 
 8
 
@@ -257,7 +256,7 @@ abolì tenor CR dals 27 d'october 1998
 
 9
 
-ussa uffizi da chatscha e pestga
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
 
 10
 
@@ -265,7 +264,7 @@ abolì tenor CR dals 27 d'october 1998
 
 11
 
-ussa uffizi da chatscha e pestga
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
 
 12
 
@@ -277,24 +276,16 @@ abolì tenor CR dals 27 d'october 1998
 
 14
 
-ussa uffizi da chatscha e pestga
+abolì tenor CR dals 7 da november 2006; entrà en vigur il 1. da schaner 2007
 
 15
 
-DG 370.500
+abolì tenor CR dals 27 d'october 1998
 
 16
 
-DG 370.500
-
-17
-
-abolì tenor CR dals 27 d'october 1998
-
-18
-
 CUL 1974, 463
 
-19
+17
 
 abolì tenor CR dals 27 d'october 1998
