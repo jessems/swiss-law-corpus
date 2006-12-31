@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Istrumento di ratificazione depositato il 20 giugno 1972
 Entrata in vigore per la Svizzera il 20 luglio 1972
 Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-(Stato 21 dicembre 2004)
+(Stato 9 gennaio 2007)
 
 Le parti contraenti,
 nell’intento di accrescere la sicurezza dei trasporti internazionali su strada,
@@ -40,7 +40,7 @@ queste Forze Armate;
 
 b.
 
-per «merci pericolose», le materie e gli oggetti dei quali gli allegati A e B3
+per «merci pericolose», le materie e gli oggetti dei quali gli allegati A e B
 proibiscono il trasporto internazionale su strada o l’autorizzano soltanto a
 determinate condizioni;
 
@@ -61,9 +61,6 @@ Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. fr
 della presente Raccolta.
 2
 RU 1972 1245
-3
-Gli allegati A e B non sono pubblicati né della RU, né nella presente Raccolta. Estratti si
-possono ottenere presso l’UFCL, Distribuzione pubblicazioni, 3000 Berna.
 
 1
 
@@ -79,7 +76,8 @@ quanto concerne l’imballaggio e l’apposizione delle etichette di pericolo;
 b.
 
 le condizioni previste nell’allegato B, specialmente per quanto concerne la
-costruzione, l’equipaggiamento e la circolazione dei veicoli adibiti al trasporto delle merci in questione, salvo quanto prescritto al paragrafo 2 dell’articolo 4.
+costruzione, l’equipaggiamento e la circolazione dei veicoli adibiti al trasporto delle merci in questione, salvo quanto prescritto al paragrafo 2
+dell’articolo 4.
 
 Art. 3
 Gli allegati al presente Accordo ne fanno parte integrante.
@@ -176,7 +174,8 @@ e i suoi allegati saranno applicabili nel territorio o nei territori indicati ne
 mese dopo il ricevimento di tale notifica da parte del Segretario generale.
 2. Ciascun Paese che avrà fatto, in conformità del paragrafo 1 del presente articolo,
 una dichiarazione che abbia per effetto di rendere il presente Accordo applicabile in
-un territorio che esso rappresenta sul piano internazionale, potrà, in conformità dell’articolo 8, denunciare l’Accordo per quanto riguarda detto territorio.
+un territorio che esso rappresenta sul piano internazionale, potrà, in conformità
+dell’articolo 8, denunciare l’Accordo per quanto riguarda detto territorio.
 Art. 11
 1. Ogni controversia fra due o più Parti contraenti circa l’interpretazione o l’applicazione del presente Accordo sarà, per quanto possibile, composta per mezzo di
 trattative tra le parti in causa.
@@ -225,7 +224,7 @@ internazionali relativi al trasporto di merci pericolose, il Segretario generale
 anche proporre modifiche agli allegati al presente Accordo.
 2. Il Segretario generale comunicherà a tutte le Parti contraenti e porterà a conoscenza degli altri Paesi indicati al paragrafo 1 dell’articolo 6 le proposte avanzate in
 conformità del paragrafo 1 del presente articolo.
-3.4 Qualsiasi progetto di emendamento degli allegati sarà ritenuto accettato a meno
+3.3 Qualsiasi progetto di emendamento degli allegati sarà ritenuto accettato a meno
 che, entro un termine di tre mesi a decorrere dalla data alla quale il Segretario generale
 lo avrà trasmesso, un terzo almeno delle Parti contraenti, o cinque di esse ove un terzo
 fosse superiore a questo numero, non abbiano notificato per scritto al Segretario
@@ -234,7 +233,7 @@ l’emendamento entrerà in vigore per tutte le Parti contraenti allo scadere di
 termine di tre mesi, salvo nei casi qui di seguito:
 a)
 
-4
+3
 
 ove emendamenti analoghi siano stati apportati o saranno presumibilmente
 apportati agli altri accordi internazionali di cui al paragrafo 1 del presente
@@ -387,130 +386,18 @@ dell’articolo 15 dell’Accordo.
 
 Trasporto internazionale delle merci pericolose Acc. europeo
 
-Campo d’applicazione dell’Accordo il 1° aprile 1993
-Stati partecipanti
+Allegati A e B4
 
-Adesione (A)
+Prescrizioni relative alle materie e agli oggetti pericolosi
 
-Austria
-Belgio
-Cecoslovacchia*
-Danimarca
-Finlandia
-Francia*
-Germania
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi*
-Polonia
-Portogallo
-Regno Unito*
-Spagna
-Svezia
-Svizzera
-Ungheria*
+4
 
-20 settembre
-25 agosto
-17 luglio
-1° gennaio
-28 febbraio
-2 febbraio
-1° dicembre
-3 giugno
-28 maggio
-21 luglio
-5 febbraio
-1° novembre
-6 maggio
-29 dicembre
-29 giugno
-22 novembre
-1° marzo
-20 giugno
-19 luglio
-
-*
-
-Entrata in vigore
-
-1973
-1960
-1986 A
-1981 A
-1979 A
-1960
-1969
-1963
-1971 A
-1970
-1976 A
-1963
-1975 A
-1967 A
-1968
-1972 A
-1974 A
-1972
-1979 A
-
-20 ottobre
-29 gennaio
-17 agosto
-1° agosto
-28 marzo
-29 gennaio
-1° gennaio
-29 gennaio
-28 giugno
-21 agosto
-5 marzo
-29 gennaio
-7 giugno
-29 gennaio
-29 luglio
-22 dicembre
-1° aprile
-20 luglio
-19 agosto
-
-1973
-1968
-1986
-1981
-1979
-1968
-1970
-1968
-1971
-1970
-1976
-1968
-1975
-1968
-1968
-1972
-1974
-1972
-1979
-
-Riserve e dichiarazioni, vedi qui appresso.
-
-Riserve e dichiarazioni
-Cecoslovacchia
-La Repubblica socialista cecoslovacca dichiara, giusta l’articolo 12 paragrafo 1, che
-non si considera vincolata dall’articolo 11 paragrafi 2 e 3 dell’accordo.
-Francia
-Vedi protocollo di firma del 30 settembre 1957, pubblicato qui avanti.
-Paesi Bassi
-L’accordo si applica unicamente al Regno in Europa.
-Regno Unito
-Vedi protocollo di firma del 30 settembre 1957, pubblicato qui avanti.
-Ungheria
-L’Ungheria non si considera vincolata dal disposto dell’articolo 11 dell’accordo
-relativo all’arbitrato obbligatorio.
+Gli allegati A e B, e le loro rispettive modificazioni, non son pubblicati né nella RU,
+né nella RS. Estratti si possono ottenere presso l’UFCL, Vendita di pubblicazioni
+federali, 3003 Berna. (vedi RU 1972 1258 1556, 1973 1339, 1974 843 1395,
+1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
+1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201, 2007
+69).
 
 9
 
@@ -518,16 +405,248 @@ relativo all’arbitrato obbligatorio.
 
 Circolazione stradale
 
-Allegati A e B5
+Campo d’applicazione dell’accordo il 24 giugno 2004
+Stati partecipanti
 
-Prescrizioni relative alle materie e agli oggetti pericolosi
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
 
-5
+Austria
+Azerbaigian
+Belarus
+Belgio
+Bosnia e Erzegovina
+Bulgaria
+Cipro
+Croazia
+Danimarca
+Estonia
+Finlandia
+Francia*
+Germania*
+Grecia
+Italia
+Kazakstan
+Lettonia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Marocco
+Moldova
+Norvegia
+Paesi Bassi*
+Polonia
+Portogallo
+Regno Unito*
+Repubblica Ceca*
+Romania
+Russia
+Serbia e Montenegro
+Slovacchia*
+Slovenia
+Spagna
+Svezia
+
+20 settembre
+28 settembre
+5 aprile
+25 agosto
+1° settembre
+12 maggio
+19 aprile
+23 novembre
+1° luglio
+25 giugno
+28 febbraio
+2 febbraio
+1° dicembre
+27 maggio
+3 giugno
+26 luglio
+11 aprile
+12 dicembre
+7 dicembre
+21 luglio
+18 aprile
+11 maggio
+14 luglio
+5 febbraio
+1° novembre
+6 maggio
+29 dicembre
+29 giugno
+2 giugno
+8 giugno
+28 aprile
+12 marzo
+28 maggio
+6 luglio
+22 novembre
+1° marzo
 
 10
 
-Gli allegati A e B, e le loro rispettive modificazioni, non son pubblicati né nella RU, né
-nella presente Raccolta. Estratti si possono ottenere presso l’FCL, Vendita di pubblicazioni
-federali, 3003 Berna. (vedi RU 1972 1258 1556, 1973 1339, 1974 843 1395,
-1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
-1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201).
+Entrata in vigore
+
+1973
+2000 A
+1993 A
+1960
+1993 S
+1995 A
+2004 A
+1992 S
+1981 A
+1996 A
+1979 A
+1960
+1969
+1988 A
+1963
+2001 A
+1996 A
+1994 A
+1995 A
+1970
+1997 S
+2001 A
+1998 A
+1976 A
+1963
+1975 A
+1967 A
+1968
+1993 S
+1994 A
+1994 A
+2001 S
+1993 S
+1992 S
+1972 A
+1974 A
+
+20 ottobre
+28 ottobre
+5 maggio
+29 gennaio
+6 marzo
+12 giugno
+19 maggio
+8 ottobre
+1° agosto
+25 luglio
+28 marzo
+29 gennaio
+1° gennaio
+27 giugno
+29 gennaio
+26 agosto
+11 maggio
+12 gennaio
+7 gennaio
+21 agosto
+17 settembre
+11 giugno
+14 agosto
+5 marzo
+29 gennaio
+6 giugno
+29 gennaio
+29 luglio
+1° gennaio
+8 luglio
+28 maggio
+27 aprile
+1° gennaio
+25 giugno
+22 dicembre
+1° aprile
+
+1973
+2000
+1993
+1968
+1992
+1995
+2004
+1991
+1981
+1996
+1979
+1968
+1970
+1988
+1968
+2001
+1996
+1995
+1996
+1970
+1991
+2001
+1998
+1976
+1968
+1975
+1968
+1968
+1993
+1994
+1994
+1992
+1993
+1991
+1972
+1974
+
+0.741.621
+
+Trasporto internazionale delle merci pericolose Acc. europeo
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Svizzera
+Ucraina
+Ungheria*
+
+20 giugno
+1° maggio
+19 luglio
+
+*
+
+Entrata in vigore
+
+1972
+2000 A
+1979 A
+
+20 luglio
+1° giugno
+19 agosto
+
+1972
+2000
+1979
+
+Riserve e dichiarazioni..
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna
+
+11
+
+0.741.621
+
+12
+
+Circolazione stradale
