@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/91305/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/91307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Entscheid
 
 1) In Kraft gesetzt auf den 1. Juni 1984.
 
-1/2005
+1/2007
 
 1
 
@@ -105,7 +105,7 @@ Verwaltungsgericht;
 
 2
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
@@ -157,7 +157,7 @@ Vertretung
 gemäss G betreffend die Abschaffung des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 
-1/2005
+1/2007
 
 3
 
@@ -218,7 +218,7 @@ den 1. August 2002.
 
 4
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
@@ -271,7 +271,7 @@ den 1. August 2002.
 
 4) SR 935.61
 
-1/2005
+1/2007
 
 5
 
@@ -337,7 +337,7 @@ von Frist und Instanz;
 
 6
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
@@ -395,7 +395,7 @@ Wiedererwägungsgesuch
 
 1994.
 
-1/2005
+1/2007
 
 7
 
@@ -455,7 +455,7 @@ Eine versäumte Frist kann auf begründetes Gesuch hin wiederhergestellt
 werden, wenn den Säumigen oder seinen Vertreter kein Verschulden trifft.
 Solche Gesuche sind innert 14 Tagen seit Wegfall des Grundes einzureichen, der die Einhaltung der Frist verhindert hat.
 
-1/2005
+1/2007
 
 170.1
 
@@ -503,7 +503,7 @@ Geschäftsgang
 gemäss G betreffend die Abschaffung des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 
-1/2005
+1/2007
 
 9
 
@@ -567,7 +567,7 @@ Fall bei Klagen und bei Beschwerden gegen den Regierungsrat.
 
 10
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
@@ -613,7 +613,7 @@ und Anstalten
 
 1) 173.21
 
-1/2005
+1/2007
 
 11
 
@@ -673,7 +673,7 @@ bäuerliche Bodenrecht 5);
 
 12
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
@@ -727,7 +727,7 @@ ber 1997.
 die Abschaffung des Beamtenstatus vom 20. Dezember 2000, in Kraft gesetzt
 auf den 1. Juni 2004.
 
-1/2005
+1/2007
 
 13
 
@@ -782,7 +782,7 @@ In Angelegenheiten des eigenen Wirkungskreises der Gemeinden, der
 3
 Neue Begehren verfahrensrechtlicher Art und neue tatsächliche Behauptungen sowie die Bezeichnung neuer Beweismittel sind zulässig.
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
@@ -845,7 +845,7 @@ Abschreibung
 gemäss G betreffend die Abschaffung des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 
-1/2005
+1/2007
 
 15
 
@@ -897,7 +897,7 @@ gesetzt auf den 1. Juli 1995.
 
 16
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
@@ -946,7 +946,7 @@ G über kirchliche Paritätsverhältnisse und Verträge vom
 23. Februar 2000, in Kraft gesetzt auf den 1. Juli 2000.
 8) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-1/2005
+1/2007
 
 17
 
@@ -1011,7 +1011,7 @@ wenn sich daraus für das Verfahren Vorteile ergeben.
 
 18
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
@@ -1066,7 +1066,7 @@ Klagefälle
 gemäss G betreffend die Umsetzung des Projektes Brevi vom
 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
 
-1/2005
+1/2007
 
 19
 
@@ -1123,7 +1123,7 @@ ber 1986; 836.1.
 
 20
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
@@ -1186,7 +1186,7 @@ gemäss G über die Krankenversicherung vom 25. Oktober 1995
 6) SR 833.1
 7) SR 831.40
 
-1/2005
+1/2007
 
 21
 
@@ -1243,7 +1243,7 @@ verfahrensleitende Mitglied einer Kollegialbehörde, ist diese zur Behandlung zu
 
 22
 
-1/2005
+1/2007
 
 170.1
 
@@ -1291,7 +1291,7 @@ wesentlicher Verfahrensvorschriften, durch nachträgliche Begehren oder
 Geltendmachung wichtiger Tatsachen oder Beweismittel, die er schon
 früher hätte vorbringen können, oder durch ungehöriges Verhalten verursacht hat.
 
-1/2005
+1/2007
 
 Grundsatz,
 amtliche Kosten
@@ -1332,12 +1332,13 @@ kann das Verfahren abgeschrieben werden oder die beantragte Amtshandlung unterbl
 1
 Im Verfahren vor dem Verwaltungsgericht oder dem Regierungsrat
 besteht in der Regel Anspruch auf Ersatz der ausseramtlichen Kosten.
-2
-Im Rekursverfahren wird Ersatz ausseramtlicher Kosten nur zugesprochen, wenn sich dies bei komplizierter Sachlage oder schwierigen
-Rechtsfragen rechtfertigt.
+2)2 Stehen sich in einem Rekursverfahren Privatparteien gegenüber, hat
+die obsiegende Privatpartei in der Regel Anspruch auf Ersatz der ausseramtlichen Kosten durch die unterliegende Privatpartei. Im Übrigen wird
+Ersatz ausseramtlicher Kosten nur zugesprochen, wenn sich dies bei
+komplizierter Sachlage oder schwierigen Rechtsfragen rechtfertigt.
 3
 Wird Ersatz ausseramtlicher Kosten zugesprochen, sind die unterliegende Partei oder das unterliegende Gemeinwesen zur Bezahlung der
-Entschädigung verpflichtet. § 75 der Zivilprozessordnung 2) wird sinngemäss angewendet.
+Entschädigung verpflichtet. § 75 der Zivilprozessordnung 3) wird sinngemäss angewendet.
 4
 In der Regel wird Gemeinwesen keine Parteientschädigung zugesprochen.
 5
@@ -1347,28 +1348,31 @@ In den übrigen Verwaltungsverfahren werden keine Parteientschädigungen zugespr
 Einem bedürftigen Beteiligten kann auf Antrag die unentgeltliche
 Rechtspflege bewilligt werden, sofern das Verfahren nicht als aussichtslos
 oder mutwillig erscheint.
-3)2 Sofern es die Umstände erfordern, namentlich im Verfahren vor
-Verwaltungsgericht, kann einem Beteiligten ein für ihn unentgeltlicher, im
-kantonalen Anwaltsregister eingetragener Anwalt bewilligt werden.
+
 1) Fassung gemäss G vom 29. September 1997, in Kraft gesetzt auf den 1. Januar
 
 1998.
 
-2) 271
-3) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
+2) Fassung gemäss G vom 16. August 2006 betreffend die Änderung des Planungs-
 
-den 1. August 2002.
+und Baugesetzes, in Kraft gesetzt auf den 1. Januar 2007.
+
+3) 271
 
 24
 
-1/2005
+1/2007
 
 Verwaltungsrechtspflegegesetz
 
-§ 82
-Das Nähere regelt der Grosse Rat durch Verordnung 1).
-
 170.1
+
+1)2 Sofern es die Umstände erfordern, namentlich im Verfahren vor
+Verwaltungsgericht, kann einem Beteiligten ein für ihn unentgeltlicher, im
+kantonalen Anwaltsregister eingetragener Anwalt bewilligt werden.
+
+§ 82
+Das Nähere regelt der Grosse Rat durch Verordnung 2).
 
 Ergänzende
 Vorschriften
@@ -1389,17 +1393,10 @@ Die amtlichen Kosten eines Rechtsmittelverfahrens werden durch die
 betreffende Rechtsmittelinstanz erhoben.
 § 85
 Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über
-Schuldbetreibung und Konkurs 2) gleichgestellt.
+Schuldbetreibung und Konkurs 3) gleichgestellt.
 § 86
 Ist der Entscheid auf Vornahme einer Handlung, auf Dulden oder Unterlassen gerichtet und ist nicht Gefahr im Verzug, muss die Zwangsvollstreckung unter Ansetzung einer angemessenen Frist zunächst angedroht
 werden. Die Androhung ist nicht anfechtbar.
-2
-Bleibt die Frist unbenützt, erfolgt die Zwangsvollstreckung, wenn nötig
-mit polizeilicher Hilfe, auf dem Weg der Ersatzvornahme oder durch
-unmittelbaren Zwang. Die Behörde kann einen Dritten mit der Ersatzvornahme beauftragen.
-3
-Der Entscheid über die Zwangsvollstreckung ist innert fünf Tagen beim
-Regierungsrat anfechtbar.
 1
 
 Voraussetzungen
@@ -1413,29 +1410,40 @@ Handlung,
 Dulden,
 Unterlassen
 
-1) 631; 638.1
-2) SR 281.1
+1) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
 
-1/2005
+den 1. August 2002.
+
+2) 631.1; 638.1
+3) SR 281.1
+
+1/2007
 
 25
 
 170.1
 
+Verwaltungsrechtspflegegesetz
+
+2
+Bleibt die Frist unbenützt, erfolgt die Zwangsvollstreckung, wenn nötig
+mit polizeilicher Hilfe, auf dem Weg der Ersatzvornahme oder durch
+unmittelbaren Zwang. Die Behörde kann einen Dritten mit der Ersatzvornahme beauftragen.
+3
+Der Entscheid über die Zwangsvollstreckung ist innert fünf Tagen beim
+Regierungsrat anfechtbar.
+
 Strafandrohung
 
 Verwaltungsgerichtliche Klagen
 
-Verwaltungsrechtspflegegesetz
-
 § 87
+1
 Neben den Zwangsmitteln gemäss § 86 kann die für den Fall des Ungehorsams vorgesehene Strafe angedroht werden.
 2
 Enthält der angewendete Erlass keine Strafbestimmung, kann die
 Bestrafung mit Haft oder Busse gemäss Artikel 292 des Schweizerischen
 Strafgesetzbuches 1) angedroht werden.
-1
-
 § 88
 Urteile des Verwaltungsgerichtes gemäss § 64 werden nach den Vorschriften der Zivilprozessordnung 2) vollzogen.
 
@@ -1445,19 +1453,6 @@ Grundsatz
 § 89 3)
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Bestimmungen aufgehoben.
-§§ 90 – 128 3)
-
-8. Abschnitt: Übergangs- und Schlussbestimmungen
-Hängige
-Verfahren
-
-Inkrafttreten
-
-§ 129 4)
-Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig
-gemacht worden sind, werden nach bisherigem Recht zu Ende geführt.
-§ 130
-Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
 
 1) SR 311.0
 2) 271
@@ -1465,10 +1460,36 @@ Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat fest
 
 874-889; § 89 wieder eingefügt durch G vom 18. August 1993.
 
-4) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+26
+
+1/2007
+
+Verwaltungsrechtspflegegesetz
+
+170.1
+
+§§ 90 – 128 1)
+
+8. Abschnitt: Übergangs- und Schlussbestimmungen
+§ 129 2)
+Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig
+gemacht worden sind, werden nach bisherigem Recht zu Ende geführt.
+§ 130
+Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
+
+Hängige
+Verfahren
+
+Inkrafttreten
+
+1) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
+
+874-889; § 89 wieder eingefügt durch G vom 18. August 1993.
+
+2) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
 1994.
 
-26
+1/2007
 
-1/2005
+27
