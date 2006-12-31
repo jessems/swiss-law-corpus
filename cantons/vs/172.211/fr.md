@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/181988/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/181989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Règlement
 sur le temps de travail dans l’administration
 cantonale
 du 14 novembre 2001
-
+______________________________________________________________
 Le Conseil d’Etat du canton du Valais
 vu la loi du 11 mai 1983 fixant le statut des fonctionnaires et employés de
 l’Etat du Valais (loi sur le statut des fonctionnaires);
@@ -28,9 +28,12 @@ extérieures,
 arrête:
 
 Section 1: Dispositions générales
-Article premier Champ d’application
+Art. 11
+Champ d’application
 1
-Le présent règlement est applicable aux fonctionnaires, employés et auxiliaires de l’administration cantonale ainsi qu’au personnel administratif des tribunaux, établissements et écoles cantonales (ci-après fonctionnaires)
+Le présent règlement est applicable aux fonctionnaires, employés, auxiliaires
+et apprenants de l’administration cantonale ainsi qu’au personnel administratif
+de la police cantonale, des tribunaux, établissements et écoles cantonales (ciaprès fonctionnaires).
 2
 Demeurent réservées les dispositions spéciales du Conseil d’Etat, là où la
 bonne marche des services et établissements l’exige.
@@ -65,7 +68,7 @@ Les horaires possibles sont les suivants:
 a) Horaire de travail mobile (horaire standard)
 b) Durée annuelle du travail
 c) Horaire de travail en groupe
-Art. 5
+Art. 51
 Principes et compétences
 1
 L’horaire de travail mobile est instauré dans les unités d’organisation où la
@@ -95,6 +98,9 @@ Les fonctionnaires concernés doivent être consultés avant la mise en vigueur
 de la durée annuelle du travail ou de l'horaire de travail en groupe.
 8
 Pour tous les modèles d'horaires, demeurent réservées les directives spécifiques du Conseil d'Etat.
+9
+Les chefs de service sont tenus de fournir, sur demande du Service du personnel et de l’organisation, la situation des heures supplémentaires, du temps
+de travail mobile et des reliquats de vacances pour tous leurs fonctionnaires.
 
 Section 3: Dispositions communes aux divers modèles d'horaires
 Art. 6
@@ -105,12 +111,13 @@ du week-end, de jours fériés ou chômés) au moyen du dispositif électronique
 central ou de tout autre dispositif agréé par le Service du personnel et de l'organisation.
 2
 Il est interdit de faire enregistrer le temps de travail par des tiers.
-3
-Il faut enregistrer
-a) chaque début du travail
 
 172.211
--3b) chaque fin du travail
+-33
+
+Il faut enregistrer
+a) chaque début du travail
+b) chaque fin du travail
 c) chaque interruption du travail (sans les pauses de courte durée)
 d) chaque absence comptant comme temps de travail
 4
@@ -158,13 +165,16 @@ Une pause de 15 minutes (y compris le temps de déplacement) comptant
 comme temps de travail est accordée au personnel le matin et l’après-midi.
 2
 En principe, ces pauses doivent être prises dans les locaux aménagés à cet
-effet et ne peuvent être prises dans les établissements p ublics.
+effet et ne peuvent être prises dans les établissements publics.
 
 172.211
--4Art. 10 Service extérieur
+-41
+
+Art. 10 Service extérieur
 1
 En cas de service extérieur, le temps de travail déterminant comprend, en
-principe, les heures de travail effectivement accomplies et le temps de déplacement comptant comme temps de travail.
+principe, les heures de travail effectivement accomplies et le temps de déplacement comptant comme temps de travail, et ce jusqu’à concurrence de la
+durée maximale d’une journée de travail (10 h 24).
 2
 Le temps de déplacement comptant comme temps de travail est calculé en
 fonction de la durée du trajet entre le lieu d’intervention et le lieu de service
@@ -177,45 +187,115 @@ jours de service extérieur, le temps de travail déterminant est de 8 h 24 par
 jour entier.
 4
 Aucune heure ne peut cependant être comptabilisée sous forme d'heure supplémentaire
-Art. 11
+5
+La pause de midi ne compte pas comme temps de travail.
+Art. 111
 Cours de formation
 1
 La durée de travail déterminante d’un cours de formation est de 8 h 24 par
-jour et de 4 h 12 par demi-jour.
+jour et de 4 h 12 par demi-jour. En cas de présence sur le lieu de travail avant
+et/ou après le cours, le temps enregistré sera complété par le temps effectif du
+cours jusqu’à concurrence de la durée maximale d’une journée de travail (10 h
+24).
 2
 Lorsque le lieu de cours est différent du lieu de service habituel, la durée du
 trajet entre le lieu de cours et le lieu de service, voire le lieu de domicile, dans
-le cas ou celui-ci est plus proche du lieu de cours, peut être prise en considération en sus de la journée normale de travail.
+le cas où celui-ci est plus proche du lieu de cours, peut être prise en considération en sus de la journée normale de travail. Toutefois, le temps total enregistré ne pourra pas dépasser la durée maximale d’une journée de travail (10 h
+24).
 3
 Ne sont pas considérés comme cours de formation les séances de travail,
 d'information, de service, etc. pour lesquelles reste déterminant le temps effectif.
 4
 Aucune heure ne peut cependant être comptabilisée sous forme d'heure supplémentaire.
-Art. 12
+5
+La pause de midi ne compte pas comme temps de travail.
+Art. 121
 Absences
 1
 Selon les droits légaux, les absences suivantes comptent comme temps de
 travail:
-a) Maladie et accident
-b) Maternité
-c) Service militaire et service de la protection civile
-d) Vacances, congés spéciaux et congés non payés
-e) autres absences sur préavis du Service du personnel et de l’organisation
+a) Maladie et accident;
+b) Maternité et adoption;
+c) Service militaire et service de la protection civile;
+d) Vacances, congés spéciaux et congés non payés;
+e) autres absences sur préavis du Service du personnel et de l’organisation.
 2
-En cas de maladie ou d’accident survenant pendant la journée de travail, le
-temps enregistré sera complété jusqu'à concurrence de la durée réglementaire
-d’une journée de travail.
+Abrogé
 3
 Les jours entiers d’absence comptent pour 8 h 24, les demi-jours pour 4 h 12.
-4
-Toutes les absences doivent faire l’objet d’une demande ou d’une justification écrite approuvée par le chef de service.
-Art. 13
-Cessation des rapports de service
-En cas de cessation des rapports de service, le fonctionnaire doit égaliser, jusqu'à son départ, le temps de travail dû et le temps de travail effectivement
 
 172.211
--5réalisé, vacances et compensation d'heures supplémentaires comprises. Un
-solde positif ne peut pas être indemnisé en espèces. Un débit éventuel est déduit du salaire.
+-54
+
+Toutes les absences doivent faire l’objet d’une demande ou d’une justification écrite approuvée par le chef de service.
+Art. 12bis1 Certificat médical
+1
+En principe, les absences pour cause de maladie ou d’accident doivent être
+justifiées par un certificat médical:
+a) après trois jours successifs pour les fonctionnaires à temps plein;
+b) après trois jours ouvrables successifs (sans samedi et jours chomés) pour
+les fonctionnaires à temps partiel.
+2
+Exceptionnellement, le chef de service peut réclamer un certificat médical
+dès le premier jour d’absence pour autant qu’il en ait préalablement informé le
+fonctionnaire.
+3
+En cas de maladie ou d’accident survenant durant les vacances, le certificat
+médical doit être établi dès le premier jour de maladie ou d’accident pour
+permettre la récupération des jours de vacances.
+4
+En cas d’absence prolongée, le fonctionnaire doit présenter chaque mois un
+nouveau certificat médical.
+5
+L’avis du médecin-conseil peut en tout temps être requis.
+Art. 12ter1 Visites médicales
+1
+Les visites médicales doivent être fixées en dehors du temps de travail.
+2
+Toutefois, une heure (temps de déplacement inclus) de visite médicale par
+jour de travail est autorisée entre 7 h et 18 h, indépendamment de la durée de
+la visite et du degré d’occupation. En cas d’urgence survenant durant la journée de travail, le temps effectif de l’absence compte comme temps de travail
+jusqu’à concurrence de la durée ordinaire d’une journée de travail (8 h 24).
+3
+En cas de maladie ou d’accident survenant pendant la journée de travail, le
+temps de travail enregistré pourra être complété jusqu’à concurrence de la
+durée ordinaire d’une journée de travail (8 h 24).
+4
+Pour les visites médicales à l’extérieur du canton, il est accordé, sur autorisation préalable du chef de service, le temps nécessaire à la visite et au déplacement, jusqu’à concurrence de la durée ordinaire d’une journée de travail (8
+h 24).
+5
+Les traitements récurrents feront l’objet d’un accord avec le chef de service
+en collaboration avec le Service du personnel et de l’organisation.
+6
+Sont considérés comme visites médicales, les rendez-vous ponctuels pour
+effectuer des examens médicaux, des traitements ou des soins, qui sont pris en
+charge par les assurances maladies, et qui sont dispensés par des médecins,
+des dentistes, des chiropraticiens, ou toute autre personne fournissant des prestations sur prescription médicale. Le don de sang sur appel est assimilé à une
+visite médicale.
+7
+Le Service du personnel et de l’organisation est l’organe de référence en
+matière de visites médicales.
+
+172.211
+-61
+
+Art. 13
+Cessation des rapports de service
+1
+En cas de cessation des rapports de service, le fonctionnaire doit régulariser
+les soldes du temps de travail mobile, des vacances et des heures supplémentaires. Un solde positif ne peut pas être indemnisé en espèces. Un solde négatif est déduit du salaire. Le chef de service, respectivement le chef de département pour les chefs de service, veille à ce que les conditions soient réunies
+pour permettre au fonctionnaire de compenser intégralement avant son départ
+les soldes du temps de travail mobile, des vacances et des heures supplémentaires.
+2
+Restent réservées les dispositions y relatives sur le traitement des fonctionnaires.
+Art. 13bis1 Evénements particuliers
+1
+Lors d’absences en raison de catastrophes et de situations extraordinaires,
+une décision pourra être prise par le Conseil d’Etat fixant les règles de comptabilisation des absences liées à ces événements.
+2
+Pour les autres situations (voie de communication coupée, éboulement, avalanche, etc.) le chef de service, en collaboration avec le Service du personnel
+et de l’organisation, est chargé de définir les modalités de comptabilisation de
+l’absence.
 
 Section 4: Horaire de travail mobile (horaire standard)
 Art. 14
@@ -247,7 +327,9 @@ de travail. Restent réservés les services extérieurs, formations et absences
 autorisées.
 6
 Le fonctionnaire peut fixer lui-même chaque jour le début et la fin du travail,
-ainsi que la pause de midi, dans les limites du temps de travail mobile et sous
+
+172.211
+-7ainsi que la pause de midi, dans les limites du temps de travail mobile et sous
 réserve de la bonne marche du service qui reste déterminante.
 7
 Si le volume du travail ou les nécessités du service l’exigent ou le permettent, le chef de service peut demander l’accomplissement des heures de travail
@@ -263,9 +345,7 @@ Entre 11 h et 14 h, le travail sera interrompu par une pause obligatoire de
 Elle doit être prise en dehors de la place de travail.
 3
 La pause de midi ne compte pas comme temps de travail.
-
-172.211
--6Art. 17
+Art. 17
 Report du temps de travail
 1
 La différence entre les heures de travail dues quotidiennement et celles réellement effectuées peut s’exprimer en un crédit (solde positif) ou un débit
@@ -274,8 +354,7 @@ La différence entre les heures de travail dues quotidiennement et celles réell
 Le solde positif ne peut, en aucun cas, dépasser 60 heures et le solde négatif
 20 heures, même pendant le mois.
 3
-Les heures excédant 60 heures sont abandonnées quotidiennement, sans
-indemnités ni compensation d’aucune sorte, sauf si elles sont admises après
+Les heures excédant 60 heures sont abandonnées quotidiennement, sans indemnités ni compensation d’aucune sorte, sauf si elles sont admises après
 coup comme heures supplémentaires par le supérieur et qu’il est démontré
 que, pour des raisons de service, le fonctionnaire n’a pu compenser son solde
 auparavant.
@@ -299,6 +378,10 @@ maximum dix fois le même mois. Une compensation durant les temps de présence d
 Lorsque le volume de travail le permet, le chef de service peut demander au
 fonctionnaire de diminuer son solde positif par le biais de compensations ou
 par l'application d'un horaire réduit.
+
+172.211
+-81
+
 Art. 19
 Heures supplémentaires
 1
@@ -316,12 +399,9 @@ service extérieur et de cours de formation)
 Les heures supplémentaires sont ordonnées ou admises après coup par le
 chef de service qui vise les justificatifs s’y rapportant.
 4
-Les heures supplémentaires peuvent être compensées en jours, demi-jours ou
+Les heures supplémentaires doivent être compensées en jours, demi-jour ou
 sous forme d’heures éparses.
-
-172.211
--75
-
+5
 En cas de compensation en jour ou en demi-jour, il sera déduit 8 h 24 resp.
 4 h 12 du solde des heures supplémentaires. Pour une compensation en heures
 éparses, seule la durée pour compléter le temps de présence obligatoire sera
@@ -331,13 +411,24 @@ Le fonctionnaire peut utiliser des heures supplémentaires pour compenser un
 solde négatif de l’horaire de travail mobile.
 7
 Le système tient un contrôle des heures supplémentaires et de leur compensation.
-Art. 20
-Compensation des heures supplémentaires des chefs de service
+8
+Le chef de service veille, en collaboration avec le Service du personnel et de
+l’organisation, à ce que les heures supplémentaires soient compensées. Les
+heures supplémentaires excédant 100 heures sont abandonnées, sans indemnisation ni recomptabilisation, au 31 décembre de chaque année.
+Art. 201
+Règles particulières pour les chefs de service
 1
+Les chefs de service gèrent librement leur temps de travail.
+2
+Ils bénéficient de l’horaire de travail mobile, et ne sont pas soumis au dispositif de contrôle de cet horaire.
+3
+Les heures de travail effectuées par les chefs de service en sus de la durée du
+travail de référence ne donnent droit à aucune compensation financière.
+4
 Le chef de département peut, afin de compenser les éventuelles heures supplémentaires effectuées par les chefs de service non soumis au dispositif de
 contrôle et sur demande dûment motivée de ceux-ci, leur accorder jusqu’à
 concurrence de cinq jours de vacances supplémentaires par année civile.
-2
+5
 Dans ce cas, le chef du département transmettra la demande approuvée au
 Service du personnel et de l’organisation pour enregistrement.
 Art. 21
@@ -348,7 +439,9 @@ est fixée au prorata du degré d’occupation. Le chef de service, en accord av
 le fonctionnaire, détermine la répartition hebdomadaire du travail.
 2
 Le solde positif et le solde négatif autorisés sont également fixés selon le
-degré d’occupation. Toutefois, pour des raisons techniques, le solde positif
+
+172.211
+-9degré d’occupation. Toutefois, pour des raisons techniques, le solde positif
 appliqué sera au minimum de 30 heures et le solde négatif de 20 heures.
 3
 Pour le personnel engagé à temps partiel, le nombre possible de compensations selon art. 18, al. 3, est calculé au prorata du taux d'occupation.
@@ -374,9 +467,7 @@ Demeurent réservées les dispositions spéciales du Conseil d’Etat.
 Art. 23
 Répartition du temps de travail
 La durée hebdomadaire du travail est effectuée en principe du lundi au vendredi, voire au samedi, avec l'autorisation du chef de service.
-
-172.211
--8Art. 24
+Art. 24
 Cadre-horaire journalier
 1
 Le cadre horaire journalier débute à 6 h au plus tôt et prend fin à 19 h au plus
@@ -402,7 +493,9 @@ Interruption de travail
 1
 Une activité de 6 heures et plus sera interrompue par une pause obligatoire
 de 30 minutes au minimum. Les interruptions de moins de 30 minutes sont
-automatiquement comptées pour 30 minutes.
+
+172.211
+- 10 automatiquement comptées pour 30 minutes.
 2
 Elle doit être prise en dehors de la place de travail.
 3
@@ -428,9 +521,7 @@ débit.
 Si les conditions de service l’exigent, le chef de département peut, pour certaines unités d’organisation, fixer au préalable et le Service du personnel et de
 l’organisation entendu, une autre date que le 31 décembre pour ramener une
 fois par année les soldes dans les limites autorisées selon les alinéas 1 et 2.
-
-172.211
--9Art. 27
+Art. 27
 Compensation du solde positif
 1
 Avec l’accord du chef de service, le solde peut être compensé en jours ou
@@ -442,7 +533,7 @@ entre le temps réellement effectué et le temps réglementaire quotidien de tra
 Lorsque le volume de travail le permet ou dans le cadre de la planification
 annuelle ou régulière des activités, le chef de service peut demander au fonctionnaire de diminuer son solde positif par le biais de compensations sur un ou
 plusieurs jours ou par l'application d'horaires réduits.
-Art. 28
+Art. 281
 Heures supplémentaires
 1
 La durée du temps de travail doit être adaptée au volume de travail, compte
@@ -456,11 +547,14 @@ service extérieur et de cours de formation)
 durant la journée dépassent la durée de travail réglementaire (sauf en cas de
 service extérieur et de cours de formation)
 – les heures accomplies le dimanche, les jours fériés et chômés (8 h 24).
-3
+
+172.211
+- 11 3
+
 Les heures supplémentaires sont ordonnées ou admises après coup par le
 chef de service qui vise les justificatifs s’y rapportant.
 4
-Les heures supplémentaires peuvent être compensées en jours, demi-jours ou
+Les heures supplémentaires doivent être compensées en jours, demi-jours ou
 sous forme d’heures éparses.
 5
 En cas de compensation en jour ou en demi-jour, il sera déduit 8 h 24 resp.
@@ -472,9 +566,16 @@ Le fonctionnaire peut utiliser des heures supplémentaires pour compenser un
 solde négatif de la durée annuelle du travail.
 7
 Le système tient un contrôle des heures supplémentaires et de leur compensation.
+8
+Le chef de service veille, en collaboration avec le Service du personnel et de
+l’organisation, à ce que les heures supplémentaires soient compensées. Les
+heures supplémentaires excédant 100 heures sont abandonnées, sans indemnisation ni recomptabilisation, au 31 décembre de chaque année.
 Art. 29
+
 Personnel engagé à temps partiel
+
 1
+
 La durée annuelle de travail pour le personnel engagé à temps partiel est
 fixée au prorata du degré d’occupation.
 2
@@ -484,12 +585,10 @@ le plan de travail annuel approuvé par le Conseil d’Etat.
 Le chef de service, en accord avec le fonctionnaire détermine la répartition
 hebdomadaire du travail.
 
-172.211
-- 10 -
-
 Section 6: Horaire de travail de groupe
 Art. 30
 1
+
 L’horaire de travail de groupe est destiné à des groupes ayant des besoins
 spécifiques n'entrant pas dans le cadre des dispositions de l'horaire de travail
 mobile ou de la durée annuelle du travail.
@@ -506,6 +605,9 @@ temps de travail, les limites du cadre horaire journalier, les éventuelles heur
 obligatoires, les limites supérieures et inférieures du solde de l'horaire, les
 possibilités de compensation, les dispositions relatives aux congés, heures
 supplémentaires, etc.
+
+172.211
+- 12 -
 
 Section 7: Dispositions transitoires et finales
 Art. 31
@@ -526,3 +628,23 @@ Le présent règlement entre en vigueur le 1er janvier 2002.
 Ainsi arrêté en Conseil d’Etat à Sion, le 14 novembre 2001.
 Le président du Conseil d'Etat: Wilhelm Schnyder
 Le chancelier d'Etat: Henri v. Roten
+Intitulé et modifications
+R sur le temps de travail dans l’administration
+cantonale du 14 novembre 2001
+1
+modification du 24 janvier 2007: n.: art. 12bis,
+12ter, 13bis; n.T. : art. 1, 5, 10-13, 19, 20, 28
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Publication
+
+Entrée en
+vigueur
+
+RO/VS 2001, 252
+
+1.1.2002
+
+BO No 6/2007
+
+1.1.2007
