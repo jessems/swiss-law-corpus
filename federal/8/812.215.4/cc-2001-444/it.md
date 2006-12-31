@@ -4,8 +4,8 @@ sr: "812.215.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/444"
 title: "Ordinanza del 28 settembre 2001 sul personale dell'Istituto svizzero per gli agenti terapeutici"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20020101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ per gli agenti terapeutici
 
 812.215.4
 
-del 28 settembre 2001 (Stato 11 dicembre 2001)
+del 28 settembre 2001 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
-visto l’articolo 75 capoverso 2 della Legge federale del 15 dicembre 20001
+visto l’articolo 75 capoverso 2 della legge federale del 15 dicembre 20001
 sugli agenti terapeutici (LATer),
 ordina:
 
@@ -32,8 +32,7 @@ Campo d’applicazione
 terapeutici (Istituto).
 2 Si applica per analogia anche alle persone incaricate dall’Istituto e al personale
 
-ausiliario, a quello in formazione nonché ai praticanti dell’Istituto, salvo altri
-accordi.
+ausiliario, a quello in formazione nonché ai praticanti dell’Istituto, salvo altri accordi.
 Art. 2
 
 Principi della politica del personale
@@ -48,11 +47,10 @@ mazione e il perfezionamento dei collaboratori. Assicura l’avvicendamento gene
 3 La direzione promuove all’interno dell’Istituto il principio delle pari opportunità e
 
 l’uguaglianza effettiva tra uomo e donna. Promuove il plurilinguismo dei suoi collaboratori e vigila affinché le diverse comunità linguistiche siano adeguatamente rappresentate nell’Istituto.
-4 L’Istituto emana direttive per l’attuazione della politica del
+4 L’Istituto emana direttive per l’attuazione della politica del personale e rende conto
 
-personale e rende
-conto periodicamente al Consiglio d’Istituto e al Dipartimento federale dell’interno
-in merito agli obiettivi raggiunti.
+periodicamente al Consiglio d’Istituto e al Dipartimento federale dell’interno in
+merito agli obiettivi raggiunti.
 
 RU 2001 3010
 1
@@ -61,7 +59,6 @@ RS 812.21
 1
 
 812.215.4
-
 Art. 3
 
 Sostanze terapeutiche
@@ -76,9 +73,12 @@ Commissione del personale
 
 1 Il personale elegge una Commissione del personale (Commissione).
 2 L’Istituto emana un regolamento per la Commissione.
-3 La Commissione promuove la collaborazione tra la Direzione e il personale e rafforza i diritti di partecipazione dei collaboratori.
-4 La Commissione fornisce consulenza su questioni relative al personale, alla formazione e alla salute, e può fare proposte in merito.
+3 La Commissione promuove la collaborazione tra la Direzione e il personale e raf-
 
+forza i diritti di partecipazione dei collaboratori.
+4 La Commissione fornisce consulenza su questioni relative al personale, alla forma-
+
+zione e alla salute, e può fare proposte in merito.
 Art. 5
 
 Associazioni del personale
@@ -87,6 +87,7 @@ Associazioni del personale
 
 nei confronti dell’Istituto.
 2 Le associazioni del personale sono consultate prima di modifiche della presente
+
 ordinanza e prima dell’emanazione o della modifica di altre regolamentazioni che
 interessano direttamente il personale dell’Istituto. Se esse lo richiedono, l’Istituto
 avvia trattative con le associazioni del personale.
@@ -105,16 +106,17 @@ lavoro scritto tra l’Istituto e i suoi collaboratori.
 2 Il Consiglio d’Istituto esegue la decisione del Consiglio federale sulla nomina del
 
 Direttore e assume, su proposta del Direttore, gli altri membri della Direzione.
-3 Il Direttore assume il personale. Può delegare totalmente o parzialmente tale competenza ad altri collaboratori dell’Istituto.
+3 Il Direttore assume il personale. Può delegare totalmente o parzialmente tale com-
 
+petenza ad altri collaboratori dell’Istituto.
 Art. 7
 
 Durata
 
 1 Il rapporto di lavoro è di regola di durata indeterminata.
 2 I rapporti di lavoro di durata determinata possono essere conclusi al massimo per
-un periodo di tre anni. Se la durata è superiore, i rapporti sono considerati di durata
 
+un periodo di tre anni. Se la durata è superiore, i rapporti sono considerati di durata
 2
 
 2
@@ -175,22 +177,23 @@ preavviso di tre mesi per la fine di un mese.
 2 In casi fondati possono essere pattuiti contrattualmente termini di preavviso più
 
 lunghi.
-3 La risoluzione del contratto di lavoro da parte dell’Istituto presuppone motivi oggettivi, inerenti alla persona del collaboratore o all’organizzazione dell’Istituto.
-L’Istituto comunica al collaboratore i motivi della disdetta per scritto.
+3 La risoluzione del contratto di lavoro da parte dell’Istituto presuppone motivi og-
 
+gettivi, inerenti alla persona del collaboratore o all’organizzazione dell’Istituto.
+L’Istituto comunica al collaboratore i motivi della disdetta per scritto.
 Art. 11
 
 Misure in caso di ristrutturazioni
 
-1 In
+1 In caso di ristrutturazioni, l’Istituto esamina tutte le opportunità e possibilità ragio-
 
-caso di ristrutturazioni, l’Istituto esamina tutte le opportunità e possibilità
-ragionevolmente esigibili per continuare ad impiegare i suoi collaboratori.
+nevolmente esigibili per continuare ad impiegare i suoi collaboratori.
 2 Qualora la disdetta non possa tuttavia essere evitata, il collaboratore interessato
 
 riceve un’indennità, se il rapporto di lavoro è durato almeno 10 anni o la persona ha
 almeno 50 anni.
 3 L’indennità ammonta al minimo all’importo di uno stipendio mensile e al massimo
+
 allo stipendio di un anno. Può essere versata in contanti o sotto forma di contributo
 al finanziamento di provvedimenti atti a evitare la disoccupazione. L’Istituto disciplina i dettagli.
 
@@ -200,12 +203,13 @@ al finanziamento di provvedimenti atti a evitare la disoccupazione. L’Istituto
 
 Sostanze terapeutiche
 
-4 L’Istituto può versare un’indennità secondo il capoverso 3 anche a persone che
-non soddisfano le condizioni di cui al capoverso 2, nella misura in cui in questo
-modo si possano evitare casi di rigore.
-5 Se devono essere disdetti i contratti di lavoro di un’ingente quantità di persone,
+4 L’Istituto può versare un’indennità secondo il capoverso 3 anche a persone che non
 
+soddisfano le condizioni di cui al capoverso 2, nella misura in cui in questo modo si
+possano evitare casi di rigore.
+5 Se devono essere disdetti i contratti di lavoro di un’ingente quantità di persone,
 l’Istituto, d’intesa con gli interlocutori sociali, emana un piano sociale.
+
 Art. 12
 
 Prestazioni in caso di pensionamento anticipato dovuto a
@@ -219,8 +223,8 @@ secondo le disposizioni della legge federale del 23 giugno 20003 sulla Cassa pen
 
 l’impiegato avrebbe raggiunto fino al pensionamento regolamentare.
 3 L’Istituto paga alla Cassa pensioni della Confederazione il disavanzo di copertura
-dovuto al pensionamento anticipato.
 
+dovuto al pensionamento anticipato.
 Art. 13
 
 Disdetta abusiva
@@ -236,9 +240,8 @@ controparte può fare opposizione per scritto presso l’altra entro la scadenza
 
 a.
 
-per ragioni intrinseche alla personalità dell’impiegato, sempre che tali
-ragioni non siano connesse con il rapporto di lavoro e non lo pregiudichino
-in modo essenziale;
+per ragioni intrinseche alla personalità dell’impiegato, sempre che tali ragioni non siano connesse con il rapporto di lavoro e non lo pregiudichino in
+modo essenziale;
 
 b.
 
@@ -291,15 +294,12 @@ nel quale giunge a scadenza il termine di disdetta protratto.
 a.
 
 in caso di adempimento di obblighi legali, nonché di servizio volontario
-svizzero, militare o di protezione civile, o della Croce Rossa: durante il
-periodo dell’impedimento al lavoro nonché, qualora tale periodo duri più di
+svizzero, militare o di protezione civile, o della Croce Rossa: durante il periodo dell’impedimento al lavoro nonché, qualora tale periodo duri più di
 due settimane lavorative, nelle quattro settimane precedenti e seguenti;
 
 b.
 
-in caso di malattia o d’infortunio non imputabile a colpa dell’impiegato:
-durante tre mesi sino al quinto anno d’impiego compreso, e per sei mesi in
-seguito;
+in caso di malattia o d’infortunio non imputabile a colpa dell’impiegato: durante tre mesi sino al quinto anno d’impiego compreso, e per sei mesi in seguito;
 
 c.
 
@@ -315,10 +315,11 @@ Art. 15
 
 Risoluzione immediata
 
-1 Le parti contraenti possono in ogni tempo recedere immediatamente dal rapporto
+1 Le parti contraenti possono in ogni tempo recedere immediatamente dal rapporto di
 
-di lavoro per cause gravi. La risoluzione immediata deve essere motivata per scritto.
+lavoro per cause gravi. La risoluzione immediata deve essere motivata per scritto.
 2 È considerata causa grave, in particolare, ogni circostanza che non permetta per
+
 ragioni di buona fede di esigere da chi dà la disdetta che abbia a continuare nel contratto.
 3 Nel caso di risoluzione immediata ingiustificata:
 
@@ -326,15 +327,14 @@ a.
 
 l’Istituto che ha dato la disdetta è tenuto a versare lo stipendio dovuto sino
 alla scadenza ordinaria del termine di disdetta, dedotte le entrate che
-l’impiegato ha conseguito o ha intenzionalmente omesso di conseguire in
-altro modo;
+l’impiegato ha conseguito o ha intenzionalmente omesso di conseguire in altro modo;
 
 b.
 
-l’impiegato che ha dato la disdetta deve il pieno risarcimento del danno
-cagionato dalla disdetta e comprovato dall’Istituto.
+l’impiegato che ha dato la disdetta deve il pieno risarcimento del danno cagionato dalla disdetta e comprovato dall’Istituto.
 
 4 Chi è stato licenziato senza preavviso in modo ingiustificato può inoltre chiedere
+
 per via giudiziaria il versamento di un’indennità che ammonti al massimo ad uno
 stipendio annuo.
 5 Sono fatte salve le pretese di risarcimento dei danni fondate su altri titoli.
@@ -355,8 +355,11 @@ Principi
 
 alla prestazione. Si compongono dello stipendio di base e di una componente individuale di stipendio.
 2 La componente individuale dello stipendio si compone di una parte indipendente e
+
 di una parte dipendente dalla prestazione.
-3 La somma dello stipendio di base e della componente individuale ammonta al massimo a 280 000 franchi lordi all’anno (stato gennaio 2002). Per i diciottenni impiegati a pieno tempo senza un diploma professionale, lo stipendio minimo ammonta a
+3 La somma dello stipendio di base e della componente individuale ammonta al mas-
+
+simo a 280 000 franchi lordi all’anno (stato gennaio 2002). Per i diciottenni impiegati a pieno tempo senza un diploma professionale, lo stipendio minimo ammonta a
 38 000 franchi lordi all’anno (stato gennaio 2002).
 4 Gli stipendi del personale in formazione sono stabiliti in base alle raccomandazioni
 
@@ -370,8 +373,8 @@ Stipendio di base
 
 secondo una procedura di valutazione uniforme.
 2 Eccezionalmente, una funzione può essere retribuita con uno stipendio di base più
-elevato, se per la stessa sul mercato del lavoro sono assegnati stipendi sostanzialmente maggiori.
 
+elevato, se per la stessa sul mercato del lavoro sono assegnati stipendi sostanzialmente maggiori.
 Art. 18
 
 Componente dello stipendio indipendente dalla prestazione
@@ -396,6 +399,7 @@ zione del collaboratore nonché dal raggiungimento degli obiettivi convenuti.
 base del colloquio con il personale di cui all’articolo 26 e ammonta al massimo al
 45 per cento dello stipendio di base.
 3 Una volta assegnata, la componente dello stipendio legata alla prestazione diviene
+
 parte integrante dello stipendio dell’anno successivo.
 
 6
@@ -415,9 +419,9 @@ ad essi equiparati se dipendono finanziariamente dal collaboratore.
 2 In caso di attività a pieno tempo, l’assegno ammonta annualmente a 3950 franchi
 
 per figlio (stato gennaio 2002).
-3 L’assegno è versato fino al compimento del diciottesimo anno d’età del figlio. Per
-i figli in formazione è versato al massimo fino al compimento del 25° anno di età.
+3 L’assegno è versato fino al compimento del diciottesimo anno d’età del figlio. Per i
 
+figli in formazione è versato al massimo fino al compimento del 25° anno di età.
 Art. 21
 
 Premi
@@ -452,8 +456,11 @@ Continuazione del versamento dello stipendio
 
 hanno diritto alla continuazione del pagamento dell’ultimo stipendio e dell’ultimo
 assegno di custodia fino al riacquisto della capacità lavorativa, per un periodo massimo di 730 giorni.
-2 Il diritto allo stipendio può essere limitato se un collaboratore ha provocato intenzionalmente o per negligenza grave una malattia o un infortunio, si è esposto scientemente a un pericolo straordinario o ha compiuto atti temerari.
+2 Il diritto allo stipendio può essere limitato se un collaboratore ha provocato inten-
+
+zionalmente o per negligenza grave una malattia o un infortunio, si è esposto scientemente a un pericolo straordinario o ha compiuto atti temerari.
 3 In caso d’interruzione del lavoro per servizio obbligatorio svizzero, militare o di
+
 protezione civile, o per servizio civile sostitutivo, le persone soggette all’obbligo di
 servizio hanno diritto al pagamento dello stipendio completo e dell’assegno di
 custodia.
@@ -468,8 +475,8 @@ prevista per il parto. Le restanti settimane sono prese immediatamente dopo il p
 Sostanze terapeutiche
 
 5 Le prestazioni assicurative sono computate alla continuazione del versamento dello
-stipendio.
 
+stipendio.
 Art. 24
 
 Previdenza professionale
@@ -478,8 +485,10 @@ Previdenza professionale
 
 razione conformemente alle disposizioni della legge del 23 giugno 20004 sulla CPC.
 2 Lo stipendio determinante per l’assicurazione corrisponde allo stipendio di cui
+
 all’articolo 16.
 3 I collaboratori sono assicurati secondo le disposizioni dell’ordinanza del 25 aprile
+
 20015 concernente l’assicurazione nel piano di base della Cassa pensioni della
 Confederazione (OCPC 1) con il sistema del primato di prestazioni ed eventualmente secondo le disposizioni dell’ordinanza del 25 aprile 20016 concernente
 l’assicurazione nel piano complementare della Cassa pensioni della Confederazione
@@ -495,11 +504,13 @@ Vacanze, congedo e giorni non lavorativi
 2 I collaboratori di 50 e più anni e i giovani sotto i 20 anni hanno diritto a sei setti-
 
 mane di vacanze per anno civile.
-3 Il sabato e la domenica sono giorni non lavorativi. Sono inoltre giorni non lavorativi: Capodanno, 2 gennaio, venerdì santo, lunedì di Pasqua, Ascensione, lunedì di
+3 Il sabato e la domenica sono giorni non lavorativi. Sono inoltre giorni non lavora-
+
+tivi: Capodanno, 2 gennaio, venerdì santo, lunedì di Pasqua, Ascensione, lunedì di
 Pentecoste, 1° agosto, dal 24 al 26 dicembre e 31 dicembre.
 4 L’Istituto disciplina la concessione di congedi pagati e non pagati, segnatamente in
-relazione con le responsabilità genitoriali e altri obblighi familiari.
 
+relazione con le responsabilità genitoriali e altri obblighi familiari.
 Art. 26
 
 Colloquio con il personale
@@ -508,6 +519,7 @@ Colloquio con il personale
 
 duale con i suoi collaboratori.
 2 Il colloquio serve a fare il punto della situazione e a promuovere lo sviluppo del
+
 collaboratore, nonché a valutare le sue prestazioni; offre inoltre l’opportunità al
 collaboratore di pronunciarsi sul modo in cui il suo superiore dirige l’unità.
 3 Oggetto del colloquio sono in particolare:
@@ -553,10 +565,12 @@ Principi
 
 personali e concernenti la salute dei suoi collaboratori.
 2 Detentori delle collezioni di dati sono il Servizio del personale e i responsabili
+
 gerarchici dell’Istituto.
 3 Questi sono responsabili dei dati che trattano.
 4 L’Istituto emana un regolamento sulle collezioni di dati.
 5 La direzione tiene l’elenco delle collezioni di dati dell’Istituto. L’elenco è reso
+
 noto ai collaboratori.
 6 I Collaboratori o le associazioni del personale che li rappresentano sono sentiti
 
@@ -587,8 +601,8 @@ Pubblicazione e trasmissione di dati
 rete interna (intranet), in un organo di pubblicazione interno o su un albo soltanto
 con il consenso scritto dell’interessato.
 2 È lecito trasmettere dati a terzi, segnatamente a nuovi datori di lavoro, a istituti
-bancari o di credito o a locatori, soltanto con il consenso scritto del collaboratore
 
+bancari o di credito o a locatori, soltanto con il consenso scritto del collaboratore
 9
 
 812.215.4
@@ -598,8 +612,8 @@ Sostanze terapeutiche
 interessato. Si considera che il consenso è fornito se il collaboratore ha designato
 l’Istituto quale referenza per eventuali informazioni sul proprio conto.
 3 La trasmissione di dati si limita alle informazioni necessarie per lo scopo della
-domanda.
 
+domanda.
 Art. 30
 
 Principi per il trattamento dei dati
@@ -615,9 +629,7 @@ e gli estratti di registri pubblici.
 
 valutazione, segnatamente i moduli per la valutazione del personale e i dati relativi
 agli adeguamenti salariali effettuati in base alle prestazioni individuali.
-3 I collaboratori possono essere sottoposti a test della personalità o a test di valuta-
-
-zione delle potenzialità destinati a stimarne le capacità e il potenziale professionale e
+3 I collaboratori possono essere sottoposti a test della personalità o a test di valutazione delle potenzialità destinati a stimarne le capacità e il potenziale professionale e
 personale soltanto se vi acconsentono.
 4 Per la conservazione dei dati sono applicabili i seguenti termini:
 
@@ -643,6 +655,7 @@ d’Istituto può prorogare i termini di cui al capoverso 4.
 all’articolo 21 della legge federale del 19 giugno 19927 sulla protezione dei dati
 (LPD).
 7 I dati relativi alle candidature respinte, ad eccezione della lettera di candidatura,
+
 sono restituiti ai candidati al termine della procedura di selezione, sempre che non
 sia stato convenuto altrimenti. Possono essere conservati più a lungo se sono necessari al trattamento dei ricorsi secondo l’articolo 13 capoverso 2 della legge federale
 del 24 marzo 19958 sulla parità dei sessi.
@@ -701,6 +714,7 @@ pio il nome della persona impiegata, possono essere trattati in forma automatizz
 Il sistema automatico di trattamento di dati medici deve essere un sistema chiuso;
 non può essere connesso con nessun altro sistema elettronico di trattamento di dati.
 4 Al servizio del personale è trasmessa soltanto la valutazione del servizio medico. Il
+
 contenuto degli incarti medici è trasmesso al servizio del personale o a terzi soltanto
 se la persona interessata ha dato il suo consenso. Se manca il consenso della persona
 interessata, l’autorizzazione per la trasmissione di dati concernenti la salute può
@@ -721,7 +735,6 @@ RS 235.1
 11
 
 812.215.4
-
 Art. 35
 
 Sostanze terapeutiche
@@ -730,8 +743,8 @@ Tempo di lavoro
 
 1 La durata normale di lavoro settimanale a tempo pieno è di 41 ore.
 2 L’Istituto emana un regolamento sull’organizzazione del tempo di lavoro e sui
-modelli di orario lavorativo.
 
+modelli di orario lavorativo.
 Art. 36
 
 Ore e lavoro straordinari
@@ -742,11 +755,14 @@ possono ordinare o autorizzare ore o lavoro straordinari nel rispetto di un cong
 termine. Stabiliscono con i loro collaboratori un piano per lo smaltimento delle ore o
 del lavoro straordinari che hanno ordinato o autorizzato.
 2 Le ore straordinarie sono ore di lavoro che superano il totale delle ore lavorative
+
 stabilite per le persone impiegate a tempo pieno o a tempo parziale, ma che non
 oltrepassano il limite legale massimo di 45 ore settimanali di lavoro. Si ha lavoro
-straordinario quando il limite legale massimo di 45 ore settimanali fissato è superato. All’anno sono ammesse al massimo 170 ore di lavoro straordinario.
+straordinario quando il limite legale massimo di 45 ore settimanali fissato è superato.
+All’anno sono ammesse al massimo 170 ore di lavoro straordinario.
 3 Le ore straordinarie vanno compensate con tempo libero di durata equivalente.
 4 Se non è possibile compensare le ore straordinarie, l’Istituto versa per il lavoro
+
 effettuato lo stipendio ordinario senza supplemento. Il lavoro straordinario che non
 può essere compensato è remunerato con un supplemento del 25 per cento.
 5 Per i quadri il pagamento di ore e di lavoro straordinari può essere escluso nel
@@ -771,6 +787,7 @@ Segreto professionale, di affari e d’ufficio
 loro natura o in virtù disposizioni particolari o legali, devono restare segreti. Tale
 obbligo sussiste anche dopo la cessazione del rapporto di lavoro.
 2 Su tali affari gli impiegati possono deporre come testimoni, parti o periti giudiziari,
+
 solo previa autorizzazione del servizio competente.
 3 L’autorizzazione può essere negata soltanto per interessi pubblici o privati prepon-
 
@@ -802,10 +819,11 @@ Accettazione di regali, reddito da attività a favore di terzi
 volazioni, per sé o per altri, che potrebbero essere in relazione con l’impiego presso
 l’Istituto; fanno eccezione i regali di cortesia di poco valore.
 2 I collaboratori consegnano all’Istituto la totalità o parte del reddito ricavato da
+
 attività a favore di terzi, esercitate grazie al rapporto di lavoro.
 3 Sono vietati l’esercizio di una funzione ufficiale per uno Stato estero nonché
-l’accettazione di titoli e insegne cavalleresche da parte di autorità estere.
 
+l’accettazione di titoli e insegne cavalleresche da parte di autorità estere.
 Art. 41
 
 Obbligo di ricusazione
@@ -824,8 +842,7 @@ direttamente interessata dalla decisione;
 
 c.
 
-hanno svolto attività in favore di una parte direttamente interessata dalla
-decisione nell’affare in questione;
+hanno svolto attività in favore di una parte direttamente interessata dalla decisione nell’affare in questione;
 
 d.
 
@@ -841,16 +858,9 @@ Responsabilità e perseguimento penale
 1 La responsabilità e il perseguimento penale sono retti dalla legge del 14 marzo
 
 195810 sulla responsabilità.
-2 Qualora l’Istituto sia obbligato a sporgere denuncia penale, richiede l’autorizzazione necessaria al Dipartimento federale di giustizia e polizia.
+2 Qualora
 
-Capitolo 5: Protezione giuridica
-Art. 43
-
-Protezione giuridica e procedura
-
-1 Se in caso di lite le parti non si accordano l’Istituto emette una decisione formale
-
-in merito. La competenza spetta al direttore, per i membri della Direzione al Consiglio d’Istituto.
+l’Istituto sia obbligato a sporgere denuncia penale, richiede l’autorizzazione necessaria al Dipartimento federale di giustizia e polizia.
 
 10
 
@@ -862,14 +872,17 @@ RS 170.32
 
 Sostanze terapeutiche
 
-2 Contro le decisioni formali può essere interposto ricorso presso la Commissione
+Capitolo 5: Protezione giuridica
+Art. 43
 
-federale di ricorso in materia di personale. La procedura è retta dalle disposizioni
-sull’organizzazione giudiziaria federale.
-3 Il ricorso di diritto amministrativo non è ammissibile contro decisioni secondo la
+Procedura11
 
-presente ordinanza, salvo contro decisioni concernenti la risoluzione del rapporto di
-lavoro.
+1 Se in caso di lite le parti non si accordano l’Istituto emette una decisione formale in
+
+merito. La competenza spetta al direttore, per i membri della Direzione al Consiglio
+d’Istituto.
+2 e 3 ...12
+
 Art. 44
 
 Prescrizione e perenzione
@@ -888,6 +901,7 @@ fondi su una fattispecie penale per la quale è prevista una prescrizione più
 lunga.
 
 2 Le pretese di cui agli articoli 13 capoverso 3 e 15 capoverso 4 si estinguono se non
+
 sono fatte valere entro sei mesi dalla fine del rapporto di lavoro.
 
 Capitolo 6: Disposizioni finali
@@ -908,12 +922,35 @@ vigore della presente ordinanza, allo stipendio precedente. L’Istituto può pr
 questo termine per le persone che hanno raggiunto una certa età o per evitare casi di
 rigore.
 2 Per il versamento di premi di fedeltà gli anni di servizio riconosciuti secondo il
+
 diritto anteriore sono computati come anni d’impiego presso l’Istituto.
 
+11
+
+12
+
+14
+
+Nuovo testo giusta il n. II 79 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. II 79 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
 Art. 47
+
+812.215.4
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-14
+15
+
+812.215.4
+
+16
+
+Sostanze terapeutiche

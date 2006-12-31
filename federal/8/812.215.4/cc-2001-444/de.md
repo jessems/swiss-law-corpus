@@ -4,8 +4,8 @@ sr: "812.215.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/444"
 title: "Verordnung vom 28. September 2001 über das Personal des Schweizerischen Heilmittelinstituts"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20020101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Schweizerischen Heilmittelinstituts
 
 812.215.4
 
-vom 28. September 2001 (Stand am 11. Dezember 2001)
+vom 28. September 2001 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 2 des Heilmittelgesetzes vom 15. Dezember 20001
@@ -47,13 +47,12 @@ zweckmässige, wirtschaftliche und sozial verantwortungsbewusste Weise ein.
 Weiterbildung der Mitarbeiterinnen und Mitarbeiter. Sie sichert den Personal- und
 Kadernachwuchs unter Einbezug des eigenen Personals.
 3 Sie fördert im Institut die Chancengleichheit und die tatsächliche Gleichstellung
-
 von Frau und Mann. Sie fördert die Mehrsprachigkeit ihrer Mitarbeiterinnen und
-Mitarbeiter und achtet darauf, dass die verschiedenen Sprachgemeinschaften im Institut angemessen vertreten sind.
+Mitarbeiter und achtet darauf, dass die verschiedenen Sprachgemeinschaften im
+Institut angemessen vertreten sind.
 4 Das Institut erlässt Richtlinien zur Umsetzung der Personalpolitik und erstattet
 
-dem Institutsrat und dem Eidgenössischen Departement des Innern periodisch
-Bericht über die erreichten Ziele.
+dem Institutsrat und dem Eidgenössischen Departement des Innern periodisch Bericht über die erreichten Ziele.
 
 AS 2001 3010
 1
@@ -62,7 +61,6 @@ SR 812.21
 1
 
 812.215.4
-
 Art. 3
 
 Heilmittel
@@ -80,9 +78,9 @@ Personalkommission
 3 Die Kommission fördert die Zusammenarbeit zwischen der Direktion und dem
 
 Personal und stärkt die Mitwirkungsrechte der Mitarbeiterinnen und Mitarbeiter.
-4 Sie berät Personal-, Ausbildungs- und Gesundheitsfragen und kann dazu Vor-
+4 Sie berät Personal-, Ausbildungs- und Gesundheitsfragen und kann dazu Vorschlä-
 
-schläge machen.
+ge machen.
 Art. 5
 
 Personalverbände
@@ -95,6 +93,7 @@ Personalverbände
 Regelungen erlassen oder geändert werden, die das Personal des Instituts unmittelbar betreffen. Das Institut führt mit den Personalverbänden auf deren Verlangen
 Verhandlungen.
 3 Sie sind zur Vertretung ihrer Mitglieder in individuellen Personalangelegenheiten
+
 berechtigt.
 
 2. Kapitel:
@@ -108,11 +107,13 @@ Entstehung und Zuständigkeit
 öffentlich-rechtliche Arbeitsverhältnis entsteht durch den Abschluss eines
 schriftlichen Arbeitsvertrags zwischen dem Institut und seiner Mitarbeiterin oder
 seinem Mitarbeiter.
+
 2 Der Institutsrat vollzieht den Beschluss des Bundesrates über die Ernennung der
 
 Direktorin oder des Direktors und stellt auf Antrag der Direktorin oder des Direktors
 die weiteren Direktionsmitglieder an.
 3 Das Personal wird von der Direktorin oder dem Direktor angestellt. Sie oder er
+
 kann diese Kompetenz ganz oder teilweise an weitere Mitarbeiterinnen und Mitarbeiter des Instituts delegieren.
 
 2
@@ -130,9 +131,9 @@ Art. 7
 Dauer
 
 1 Das Arbeitsverhältnis ist in der Regel unbefristet.
-2 Befristete Arbeitsverhältnisse dürfen für eine Vertragsdauer von längstens drei Jah-
+2 Befristete Arbeitsverhältnisse dürfen für eine Vertragsdauer von längstens drei
 
-ren abgeschlossen werden. Dauern sie länger, so gelten sie als unbefristet. Aneinander gereihte befristete Arbeitsverhältnisse gelten nach drei Jahren als unbefristet.
+Jahren abgeschlossen werden. Dauern sie länger, so gelten sie als unbefristet. Aneinander gereihte befristete Arbeitsverhältnisse gelten nach drei Jahren als unbefristet.
 Art. 8
 
 Beendigung
@@ -196,19 +197,25 @@ Massnahmen bei Umstrukturierungen
 1 Im Falle von Umstrukturierungen schöpft das Institut alle sinnvollen und zumut-
 
 baren Möglichkeiten der Weiterbeschäftigung seiner Mitarbeiterinnen und Mitarbeiter aus.
-2 Ist eine Kündigung dennoch unvermeidbar, so erhält die betroffene Person eine
 
-Entschädigung, wenn das Arbeitsverhältnis mehr als zehn Jahre gedauert oder die
-Person mindestens 50 Jahre alt ist.
 3
 
 812.215.4
 
 Heilmittel
 
-3 Die Entschädigung beträgt mindestens einen Monatslohn und höchstens einen Jahreslohn. Sie kann in bar oder als Beitrag zur Finanzierung von Massnahmen zur
+2 Ist eine Kündigung dennoch unvermeidbar, so erhält die betroffene Person eine
+
+Entschädigung, wenn das Arbeitsverhältnis mehr als zehn Jahre gedauert oder die
+Person mindestens 50 Jahre alt ist.
+3 Die
+
+Entschädigung beträgt mindestens einen Monatslohn und höchstens einen
+Jahreslohn. Sie kann in bar oder als Beitrag zur Finanzierung von Massnahmen zur
 Vermeidung von Arbeitslosigkeit ausgerichtet werden. Das Institut regelt die Einzelheiten.
+
 4 Eine Entschädigung nach Absatz 3 kann das Institut auch an Personen ausrichten,
+
 die die Voraussetzungen nach Absatz 2 nicht erfüllen, sofern damit Härtefälle verhindert werden.
 5 Muss grösseren Personalbeständen gekündigt werden, so erlässt das Institut im
 
@@ -219,9 +226,11 @@ Leistungen bei vorzeitiger Pensionierung
 im Falle von Umstrukturierungen
 
 1 Im Falle von Umstrukturierungen kann den Mitarbeiterinnen und Mitarbeitern ab
+
 dem vollendeten 55. Altersjahr ausnahmsweise eine Rente und eine nichtrückzahlbare Überbrückungsrente nach den Bestimmungen des PKB-Gesetzes vom 23. Juni
 20003 ausgerichtet werden.
 2 Der Berechnung der Leistungen wird die Versicherungsdauer zu Grunde gelegt,
+
 die die angestellte Person bis zum reglementarischen Altersrücktritt erreicht hätte.
 3 Das Institut bezahlt der Pensionskasse des Bundes die durch die vorzeitige Pensio-
 
@@ -232,7 +241,8 @@ Missbräuchliche Kündigung
 
 1 Wird der Arbeitsvertrag ohne sachliche Gründe oder missbräuchlich gekündigt, so
 
-kann die Gegenpartei bis zum Ablauf der Kündigungsfrist bei der kündigenden Partei schriftlich Einsprache erheben.
+kann die Gegenpartei bis zum Ablauf der Kündigungsfrist bei der kündigenden
+Partei schriftlich Einsprache erheben.
 2 Die Kündigung ist namentlich missbräuchlich, wenn sie ausgesprochen wird:
 
 3
@@ -254,6 +264,12 @@ c.
 weil die angestellte Person gesetzliche Pflichten erfüllt oder weil sie freiwilligen schweizerischen Militär- oder Zivilschutzdienst oder Rotkreuzdienst
 leistet;
 
+SR 172.222.0
+
+Personal des Schweizerischen Heilmittelinstituts
+
+812.215.4
+
 d.
 
 ohne begründeten Anlass während der Dauer, in der die angestellte Person
@@ -264,29 +280,27 @@ e.
 
 ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus
 dem Arbeitsverhältnis zu vereiteln;
-SR 172.222.0
-
-Personal des Schweizerischen Heilmittelinstituts
 
 f.
 
-812.215.4
-
 weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht.
 
-3 Erzielen die Parteien keine Einigung, so kann die gekündigte Partei auf dem
+3 Erzielen
+
+die Parteien keine Einigung, so kann die gekündigte Partei auf dem
 Rechtsweg eine Entschädigung verlangen. Die Entschädigung entspricht maximal
 einem Jahreslohn der Mitarbeiterin oder des Mitarbeiters.
+
 4 Schadenersatzansprüche aus einem anderen Rechtstitel bleiben vorbehalten.
 
 Art. 14
 
 Kündigung zur Unzeit
 
-1 Die Kündigung während einer Sperrfrist ist nichtig. Die Frist einer vorgängig aus-
+1 Die Kündigung während einer Sperrfrist ist nichtig. Die Frist einer vorgängig
 
-gesprochenen Kündigung steht während einer Sperrfrist still und erstreckt sich bis
-zum Ende des Monats, in dem die so verlängerte Kündigungsfrist endet.
+ausgesprochenen Kündigung steht während einer Sperrfrist still und erstreckt sich
+bis zum Ende des Monats, in dem die so verlängerte Kündigungsfrist endet.
 2 Sperrfristen bestehen:
 
 a.
@@ -330,7 +344,12 @@ das kündigende Institut: den Lohn, der bis zum Ablauf der ordentlichen
 Kündigungsfrist geschuldet wäre, abzüglich Einkünfte, die die betroffene
 Mitarbeiterin oder der betroffene Mitarbeiter anderweitig erzielt oder absichtlich zu erzielen unterlassen hat;
 
+5
+
+812.215.4
 b.
+
+Heilmittel
 
 die kündigende Mitarbeiterin oder der kündigende Mitarbeiter: den vollen
 Ersatz des durch die Kündigung entstandenen und vom Institut bewiesenen
@@ -340,12 +359,6 @@ Schadens.
 
 eine Entschädigung von maximal einem Jahreslohn verlangen.
 5 Schadenersatzansprüche aus einem anderen Rechtstitel bleiben vorbehalten.
-
-5
-
-812.215.4
-
-Heilmittel
 
 3. Kapitel: Rechte der Mitarbeiterinnen und Mitarbeiter
 1. Abschnitt: Lohn, Zulagen und Sozialleistungen
@@ -362,13 +375,12 @@ leistungsabhängigen Anteil zusammen.
 3 Die
 
 Summe von Grundlohn und individuellem Lohnanteil beträgt höchstens
-280 000 Franken brutto im Jahr (Stand Januar 2002). Für 18-jährige vollzeitbeschäftigte Mitarbeiterinnen und Mitarbeiter ohne abgeschlossene Berufslehre beträgt
-der Lohn mindestens 38 000 Franken brutto im Jahr (Stand Januar 2002).
-
+280 000 Franken brutto im Jahr (Stand Januar 2002). Für 18-jährige vollzeitbeschäftigte Mitarbeiterinnen und Mitarbeiter ohne abgeschlossene Berufslehre beträgt der
+Lohn mindestens 38 000 Franken brutto im Jahr (Stand Januar 2002).
 4 Die Löhne des Personals in Ausbildung richten sich nach den Empfehlungen der
-entsprechenden Berufsverbände und nach der regionalen Praxis. Das Institut kann
-zu Gunsten des Personals in Ausbildung davon abweichen.
 
+entsprechenden Berufsverbände und nach der regionalen Praxis. Das Institut kann zu
+Gunsten des Personals in Ausbildung davon abweichen.
 Art. 17
 
 Grundlohn
@@ -384,9 +396,8 @@ Art. 18
 
 Leistungsunabhängiger Lohnanteil
 
-1 Der
+1 Der leistungsunabhängige Lohnanteil bestimmt sich nach dem Lebensalter der
 
-leistungsunabhängige Lohnanteil bestimmt sich nach dem Lebensalter der
 Mitarbeiterin oder des Mitarbeiters.
 2 Er wird jährlich angepasst, bis er die Höhe von 15 Prozent des Grundlohns er-
 
@@ -398,18 +409,19 @@ Leistungsabhängiger Lohnanteil
 1 Der leistungsabhängige Lohnanteil bestimmt sich nach der Leistung der Mitarbei-
 
 terin oder des Mitarbeiters sowie dem Erreichen der vereinbarten Ziele.
-2 Er wird jährlich auf der Grundlage des Personalgesprächs nach Artikel 26 festgelegt und beträgt höchstens 45 Prozent des Grundlohns.
-3 Ein einmal ausgerichteter leistungsabhängiger Lohnanteil wird im folgenden Jahr
-
-zu einem festen Bestandteil des Lohns.
-
 6
 
 Personal des Schweizerischen Heilmittelinstituts
 
-Art. 20
-
 812.215.4
+
+2 Er wird jährlich auf der Grundlage des Personalgesprächs nach Artikel 26 fest-
+
+gelegt und beträgt höchstens 45 Prozent des Grundlohns.
+3 Ein einmal ausgerichteter leistungsabhängiger Lohnanteil wird im folgenden Jahr
+
+zu einem festen Bestandteil des Lohns.
+Art. 20
 
 Betreuungszulage
 
@@ -422,6 +434,7 @@ oder dem Mitarbeiter finanziell abhängig sind.
 
 Zulage beträgt bei Vollzeitbeschäftigung jährlich 3950 Franken pro Kind
 (Stand Januar 2002).
+
 3 Die Zulage wird bis zum vollendeten 18. Altersjahr des Kindes ausgerichtet. Für
 
 Kinder in Ausbildung wird sie längstens bis zum vollendeten 25. Altersjahr ausgerichtet.
@@ -430,7 +443,9 @@ Art. 21
 Prämien
 
 1 Nach je fünf Anstellungsjahren beim Institut wird eine Treueprämie ausgerichtet.
-2 Zur Auszeichnung von ausserordentlichen Leistungen können einzelnen Mitarbeiterinnen und Mitarbeitern oder Gruppen Leistungsprämien ausgerichtet werden.
+2 Zur Auszeichnung von ausserordentlichen Leistungen können einzelnen Mitarbei-
+
+terinnen und Mitarbeitern oder Gruppen Leistungsprämien ausgerichtet werden.
 3 Die Prämien können voll oder teilweise in bezahlten Urlaub umgewandelt werden.
 
 Art. 22
@@ -441,6 +456,7 @@ Teuerungsausgleich
 
 Direktion passt jeweils per 1. Januar die Löhne nach Artikel 16 und die
 Betreuungszulage nach Artikel 20 der Teuerung an.
+
 2 Bei schwieriger finanzieller Lage des Instituts kann die Direktion vom Teuerungs-
 
 ausgleich ganz oder teilweise absehen; sie berücksichtigt dabei die Konjunkturlage
@@ -459,19 +475,20 @@ Krankheit oder Unfall bis zur Wiedererlangung der Arbeitsfähigkeit während lä
 
 arbeiter eine Krankheit oder einen Unfall absichtlich oder grobfahrlässig herbeigeführt hat, sich bewusst einer aussergewöhnlichen Gefahr ausgesetzt hat oder ein
 Wagnis eingegangen ist.
-3 Bei
-
-Arbeitsaussetzung wegen obligatorischem schweizerischem Militär- oder
-Zivilschutzdienst oder wegen des zivilen Ersatzdienstes haben die Dienstpflichtigen
-Anspruch auf Fortzahlung des vollen Lohnes und der Betreuungszulage.
-
 7
 
 812.215.4
 
 Heilmittel
 
+3 Bei
+
+Arbeitsaussetzung wegen obligatorischem schweizerischem Militär- oder
+Zivilschutzdienst oder wegen des zivilen Ersatzdienstes haben die Dienstpflichtigen
+Anspruch auf Fortzahlung des vollen Lohnes und der Betreuungszulage.
+
 4 Die Mitarbeiterinnen haben bei Mutterschaft Anspruch auf vier Monate bezahlten
+
 Mutterschaftsurlaub. Davon können sie höchstens vier Wochen unmittelbar vor der
 Niederkunft beziehen. Der Rest ist unmittelbar nach der Niederkunft zu beziehen.
 5 Leistungen von Versicherungen werden an die Lohnfortzahlung angerechnet.
@@ -484,9 +501,12 @@ Berufliche Vorsorge
 
 Gesetzes vom 23. Juni 20004 bei der Pensionskasse des Bundes versichert.
 2 Der für die Versicherung massgebende Lohn entspricht dem Lohn nach Artikel 16.
-3 Die Mitarbeiterinnen und Mitarbeiter sind nach den Bestimmungen der Verordnung vom 25. April 20015 über die Versicherung im Kernplan der Pensionskasse
-des Bundes (PKBV 1) im Leistungsprimat und gegebenenfalls nach den Bestimmungen der Verordnung vom 25. April 20016 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes (PKBV 2) im Beitragsprimat versichert.
-Befristet angestellte Personen können im Beitragsprimat versichert werden.
+3 Die Mitarbeiterinnen und Mitarbeiter sind nach den Bestimmungen der Verord-
+
+nung vom 25. April 20015 über die Versicherung im Kernplan der Pensionskasse des
+Bundes (PKBV 1) im Leistungsprimat und gegebenenfalls nach den Bestimmungen
+der Verordnung vom 25. April 20016 über die Versicherung im Ergänzungsplan der
+Pensionskasse des Bundes (PKBV 2) im Beitragsprimat versichert. Befristet angestellte Personen können im Beitragsprimat versichert werden.
 
 2. Abschnitt: Ferien und Personalgespräch
 Art. 25
@@ -497,23 +517,21 @@ Ferien, Urlaub und arbeitsfreie Tage
 
 Kalenderjahr.
 2 Mitarbeiterinnen und Mitarbeiter von 50 und mehr Altersjahren und Jugendliche
+
 unter 20 Jahren haben Anspruch auf sechs Wochen Ferien pro Kalenderjahr.
 3 Samstag und Sonntag sind arbeitsfrei. Arbeitsfrei sind ferner: 1. und 2. Januar,
+
 Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, 1. August, 24.–26. Dezember
 und 31. Dezember.
-4 Das Institut regelt die Gewährung von bezahltem und unbezahltem Urlaub, insbe-
+4 Das Institut regelt die Gewährung von bezahltem und unbezahltem Urlaub, insbesondere im Zusammenhang mit Elternschaft und andern familiären Verpflichtungen.
 
-sondere im Zusammenhang mit Elternschaft und andern familiären Verpflichtungen.
 Art. 26
 
 Personalgespräch
 
-1 Zwischen der vorgesetzten Person und der Mitarbeiterin oder dem Mitarbeiter fin-
+1 Zwischen der vorgesetzten Person und der Mitarbeiterin oder dem Mitarbeiter
 
-det mindestens einmal jährlich ein Personalgespräch statt.
-2 Das Gespräch dient der Standortbestimmung und der Förderung der Mitarbeiterin
-oder des Mitarbeiters und der Beurteilung ihrer Leistung und bietet Gelegenheit für
-Rückmeldungen zum Führungsverhalten der Vorgesetzten.
+findet mindestens einmal jährlich ein Personalgespräch statt.
 
 4
 5
@@ -529,12 +547,16 @@ Personal des Schweizerischen Heilmittelinstituts
 
 812.215.4
 
+2 Das Gespräch dient der Standortbestimmung und der Förderung der Mitarbeiterin
+
+oder des Mitarbeiters und der Beurteilung ihrer Leistung und bietet Gelegenheit für
+Rückmeldungen zum Führungsverhalten der Vorgesetzten.
 3 Gegenstand des Gesprächs sind insbesondere:
 
 a.
 
-die Vereinbarung von Zielen der Mitarbeiterin oder des Mitarbeiters und
-von Kriterien der Überprüfung der Zielerreichung;
+die Vereinbarung von Zielen der Mitarbeiterin oder des Mitarbeiters und von
+Kriterien der Überprüfung der Zielerreichung;
 
 b.
 
@@ -584,17 +606,17 @@ kostenlos erteilt.
 
 der Bearbeitung nicht entsprechen, so müssen die Inhaber der Datensammlung sie
 umgehend berichtigen oder vernichten.
-4 Die Bestimmungen der Datenschutzgesetzgebung über das Auskunftsrecht bleiben
-
-vorbehalten.
 
 9
 
 812.215.4
 
-Art. 29
-
 Heilmittel
+
+4 Die Bestimmungen der Datenschutzgesetzgebung über das Auskunftsrecht bleiben
+
+vorbehalten.
+Art. 29
 
 Veröffentlichung und Weitergabe von Daten
 
@@ -602,6 +624,7 @@ Veröffentlichung und Weitergabe von Daten
 
 Intranet, in einem internen Publikationsorgan oder am Anschlagbrett nur veröffentlicht werden, wenn eine schriftliche Zustimmung der Mitarbeiterin oder des Mitarbeiters vorliegt.
 2 An Dritte, insbesondere an neue Arbeitgeber, an Bank- und Kreditinstitute oder an
+
 Vermieterinnen und Vermieter dürfen Daten nur mit schriftlicher Zustimmung der
 betreffenden Mitarbeiterin oder des betreffenden Mitarbeiters weitergegeben werden. Die Zustimmung gilt als gegeben, wenn die Mitarbeiterin oder der Mitarbeiter
 das Institut als Referenz zur Auskunftserteilung bezeichnet hat.
@@ -615,9 +638,7 @@ Bearbeitungsgrundsätze
 1 Der Personaldienst bearbeitet die zur Erfüllung seiner Aufgaben erforderlichen
 
 Daten, insbesondere Informationen aus den Bewerbungsunterlagen, dem Arbeitsvertrag, der Stellenbeschreibung und den Personalbeurteilungsformularen, sowie die
-auf einer Personalbeurteilung beruhenden Entscheide, die Abwesenheiten, die
-Arztzeugnisse, die Ergebnisse von Persönlichkeitstests und Abklärungstests zur
-Potenzialerfassung und die Auszüge aus öffentlichen Registern.
+auf einer Personalbeurteilung beruhenden Entscheide, die Abwesenheiten, die Arztzeugnisse, die Ergebnisse von Persönlichkeitstests und Abklärungstests zur Potenzialerfassung und die Auszüge aus öffentlichen Registern.
 2 Die Vorgesetzten bearbeiten die zur Erfüllung ihrer Beurteilungsaufgaben notwen-
 
 digen Daten, insbesondere die Personalbeurteilungsformulare und die Daten zu
@@ -630,8 +651,7 @@ werden.
 
 a.
 
-für die allgemeinen Personaldossiers: zehn Jahre nach Beendigung des
-Arbeitsverhältnisses;
+für die allgemeinen Personaldossiers: zehn Jahre nach Beendigung des Arbeitsverhältnisses;
 
 b.
 
@@ -645,21 +665,19 @@ betroffene Person nicht einer längeren Aufbewahrungsfrist schriftlich zugestimm
 5 In begründeten Einzelfällen kann der Institutsrat auf Antrag der zuständigen Stelle
 
 die Fristen nach Absatz 4 verlängern.
-6 Nach Ablauf der Aufbewahrungsfrist ist nach Artikel 21 des Datenschutzgesetzes
-
-vom 19. Juni 19927 (DSG) zu verfahren.
-
-7
 
 10
-
-SR 235.1
 
 Personal des Schweizerischen Heilmittelinstituts
 
 812.215.4
 
-7 Daten von nicht berücksichtigten Stellenbewerberinnen und Stellenbewerbern
+6 Nach Ablauf der Aufbewahrungsfrist ist nach Artikel 21 des Datenschutzgesetzes
+
+vom 19. Juni 19927 (DSG) zu verfahren.
+7 Daten
+
+von nicht berücksichtigten Stellenbewerberinnen und Stellenbewerbern
 werden mit Ausnahme des Bewerbungsschreibens ohne anders lautende Vereinbarung nach Beendigung des Bewerbungsverfahrens zurückgesandt. Sie können länger
 aufbewahrt werden, wenn sie für die Behandlung von Beschwerden nach Artikel 13
 Absatz 2 des Gleichstellungsgesetzes vom 24. März 19958 benötigt werden.
@@ -698,23 +716,21 @@ Gesundheitsdaten
 
 1 Die medizinischen Akten enthalten den Anstellungsfragebogen, die Arztberichte
 
-und -zeugnisse sowie die Beurteilungen des ärztlichen Dienstes, die für die
-Eignungsbeurteilung der Mitarbeiterinnen und Mitarbeiter bei der Anstellung und
+und -zeugnisse sowie die Beurteilungen des ärztlichen Dienstes, die für die Eignungsbeurteilung der Mitarbeiterinnen und Mitarbeiter bei der Anstellung und
 während des Arbeitsverhältnisses notwendig sind. Die medizinischen Akten werden
 beim ärztlichen Dienst aufbewahrt.
 2 Die medizinischen Akten werden in Papierform gesammelt.
-3 Zur Fakturierung oder im Hinblick auf die Erhebung statistischer Daten können
-die dafür nötigen Daten, beispielsweise der Name der angestellten Person, in automatisierter Form bearbeitet werden. Das automatisierte Bearbeitungssystem medizinischer Daten muss ein geschlossenes System sein; es darf an kein anderes elektronisches Datenverarbeitungssystem angeschlossen sein.
+3 Zur Fakturierung oder im Hinblick auf die Erhebung statistischer Daten können die
+
+dafür nötigen Daten, beispielsweise der Name der angestellten Person, in automatisierter Form bearbeitet werden. Das automatisierte Bearbeitungssystem medizinischer Daten muss ein geschlossenes System sein; es darf an kein anderes elektronisches Datenverarbeitungssystem angeschlossen sein.
 4 Dem Personaldienst wird nur die Beurteilung des ärztlichen Dienstes weitergege-
 
 ben. Der Inhalt der medizinischen Akten wird dem Personaldienst oder Dritten nur
-dann weitergegeben, wenn die betroffene Person ihre Einwilligung erteilt hat. Der
-Institutsrat kann die Ermächtigung zur Weitergabe von Gesundheitsdaten erteilen,
-wenn keine Zustimmung der betroffenen Person vorliegt.
-
+7
 8
 9
 
+SR 235.1
 SR 151.1
 SR 235.1
 
@@ -724,13 +740,18 @@ SR 235.1
 
 Heilmittel
 
+dann weitergegeben, wenn die betroffene Person ihre Einwilligung erteilt hat. Der
+Institutsrat kann die Ermächtigung zur Weitergabe von Gesundheitsdaten erteilen,
+wenn keine Zustimmung der betroffenen Person vorliegt.
+
 4. Kapitel: Pflichten der Mitarbeiterinnen und Mitarbeiter
 Art. 34
 
 Sorgfalts- und Treuepflicht
 
-Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, die ihnen übertragenen Aufgaben sorgfältig auszuführen und die berechtigten Interessen des Instituts in guten
-Treuen und nach bestem Wissen und Können zu wahren.
+Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, die ihnen übertragenen
+Aufgaben sorgfältig auszuführen und die berechtigten Interessen des Instituts in
+guten Treuen und nach bestem Wissen und Können zu wahren.
 Art. 35
 
 Arbeitszeit
@@ -761,8 +782,8 @@ kompensieren.
 Normallohn ohne Zuschlag. Überzeit, die nicht kompensiert werden kann, wird mit
 einem Zuschlag von 25 Prozent vergütet.
 5 Bei Angehörigen des Kaders kann die Auszahlung von Überstunden und Überzeit
-im Arbeitsvertrag wegbedungen werden.
 
+im Arbeitsvertrag wegbedungen werden.
 Art. 37
 
 Nachtarbeit, Arbeit an arbeitsfreien Tagen
@@ -772,7 +793,13 @@ Nachtarbeit, Arbeit an arbeitsfreien Tagen
 zeit mit dem Faktor 1,25 multipliziert; sie wird durch Freizeit ausgeglichen.
 2 Als Nachtarbeit gilt die zwischen 22 und 6 Uhr geleistete Arbeit.
 
+12
+
+Personal des Schweizerischen Heilmittelinstituts
+
 Art. 38
+
+812.215.4
 
 Berufs-, Geschäfts- und Amtsgeheimnis
 
@@ -780,14 +807,9 @@ Berufs-, Geschäfts- und Amtsgeheimnis
 
 und geschäftliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss
 besonderer oder spezialgesetzlicher Vorschrift geheim zu halten sind. Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
+2 Sie dürfen über solche Angelegenheiten als Zeugen, Partei oder gerichtliche Sach-
 
-12
-
-Personal des Schweizerischen Heilmittelinstituts
-
-812.215.4
-
-2 Sie dürfen über solche Angelegenheiten als Zeugen, Partei oder gerichtliche Sachverständige nur aussagen, wenn die zuständige Stelle sie dazu ermächtigt.
+verständige nur aussagen, wenn die zuständige Stelle sie dazu ermächtigt.
 3 Die zuständige Stelle darf die Ermächtigung nur verweigern, wenn überwiegende
 
 öffentliche oder private Interessen es verlangen.
@@ -808,8 +830,10 @@ Annahme von Geschenken, Einkommen aus Tätigkeiten
 zu Gunsten Dritter
 
 1 Die Mitarbeiterinnen und Mitarbeiter dürfen für sich oder andere keine Geschenke
+
 oder Vergünstigungen annehmen oder sich versprechen lassen, die im Zusammenhang mit der Anstellung beim Institut stehen könnten; ausgenommen sind Höflichkeitsgeschenke von geringem Wert.
 2 Sie haben Einkommen aus Tätigkeiten zu Gunsten Dritter, welche sie auf Grund
+
 des Arbeitsverhältnisses ausüben, ganz oder teilweise dem Institut abzuliefern.
 3 Die Ausübung einer amtlichen Funktion für einen ausländischen Staat sowie die
 
@@ -842,11 +866,9 @@ sie aus anderen Gründen in der Sache befangen sein könnten.
 2 Ausstandspflichtige müssen von sich aus ihre Interessenbindungen offenlegen. Sie
 
 überweisen in diesen Fällen die Angelegenheit ihrer direkt vorgesetzten Person.
-
 13
 
 812.215.4
-
 Art. 42
 
 Heilmittel
@@ -863,19 +885,13 @@ Justiz- und Polizeidepartement die erforderliche Ermächtigung ein.
 5. Kapitel: Rechtspflege
 Art. 43
 
-Rechtsschutz und Verfahren
+Verfahren11
 
 1 Einigen sich die Parteien im Streitfall nicht, so erlässt das Institut eine Verfügung.
 
 Zuständig ist die Direktorin oder der Direktor, für Direktionsmitglieder der Institutsrat.
-2 Die Verfügungen können bei der eidgenössischen Personalrekurskommission an-
+2-3 ... 12
 
-gefochten werden. Das Verfahren richtet sich nach den Bestimmungen über die
-Bundesrechtspflege.
-3
-
-Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen Verfügungen nach dieser
-Verordnung, ausser gegen Verfügungen über die Auflösung des Arbeitsverhältnisses.
 Art. 44
 
 Verjährung und Verwirkung
@@ -893,6 +909,7 @@ nach den Bestimmungen des Strafrechts, soweit der Anspruch auf einem
 Straftatbestand beruht, für den eine längere Verjährungsfrist vorgesehen ist.
 
 2 Ansprüche nach den Artikeln 13 Absatz 3 und 15 Absatz 4, die nicht innert sechs
+
 Monaten nach Beendigung des Arbeitsverhältnisses geltend gemacht werden, verwirken.
 
 6. Kapitel: Schlussbestimmungen
@@ -904,10 +921,17 @@ Die Direktorin oder der Direktor erlässt die Ausführungsreglemente zu dieser V
 Instituts.
 
 10
+11
+
+12
 
 14
 
 SR 170.32
+Fassung gemäss Ziff. II 79 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Aufgehoben durch Ziff. II 79 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
 
 Personal des Schweizerischen Heilmittelinstituts
 
