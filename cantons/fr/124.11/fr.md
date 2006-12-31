@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.11"
 title: "Reglement über die Veröffentlichung der Erlasse"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21984/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5020"
 format: "pdf"
 ---
@@ -31,11 +31,13 @@ la législation fribourgeoise (RSF) et celle de la Banque de données de la
 législation fribourgeoise (BDLF).
 Art. 2
 Concours des Directions
-1 Les Directions concourent à la publication des actes législatifs
+Les Directions concourent à la publication des actes législatifs
 conformément aux instructions de la Chancellerie d’Etat et du Service de
 législation.
 2 Elles utilisent une application informatique commune de suivi des
 processus législatifs.
+1
+
 Art. 3
 Elaboration des actes
 L’élaboration des actes législatifs est régie par un règlement séparé.
@@ -54,8 +56,10 @@ d’application des conventions intercantonales qui concernent leurs
 domaines de compétence.
 Art. 5
 Actes non législatifs (art. 4 LPAL)
-Les décrets sans portée générale sont insérés dans le Recueil officiel
+1 Les décrets soumis au referendum sont insérés dans le Recueil officiel
 fribourgeois (ROF) selon les règles applicables aux actes législatifs.
+2 Un décret simple n’est publié dans le ROF que si la législation spéciale le
+prévoit ou si le décret le mentionne explicitement.
 Art. 6
 
 RSF (art. 7 LPAL)
@@ -69,11 +73,12 @@ partie et qui ont une portée générale ;
 d) d’autres actes dans la mesure où ils présentent un intérêt général
 suffisant.
 2 Ne sont, en principe, pas publiés dans le RSF :
-a) les décrets sans portée générale ;
+a) les décrets ;
 b) les actes internes tels que directives et instructions, plans d’études ou
 règlements de maison ;
 c) les actes qui sont pris par les organes d’établissements ou de
 corporations.
+
 Art. 7
 b) Dates de référence
 Les dates ordinaires de référence pour les mises à jour du RSF sont le 1er
@@ -84,11 +89,6 @@ Publications électroniques (art. 8 LPAL)
 a) ROF
 La version électronique du ROF est disponible sur Internet, autant que
 possible le jour de parution de la version imprimée.
-Art. 9
-b) BDLF
-1 La BDLF permet de trouver la version consolidée d’un acte législatif dans
-sa teneur à la date de départ de cette banque de données (1er juillet 1996) et
-à chaque modification juridique ultérieure.
 
 2
 
@@ -96,8 +96,12 @@ Publication des actes législatifs – R
 
 124.11
 
+Art. 9
+b) BDLF
+1 La BDLF permet de trouver la version consolidée d’un acte législatif
+dans sa teneur à la date de départ de cette banque de données (1er juillet
+1996) et à chaque modification juridique ultérieure.
 2 Elle contient également les versions des actes législatifs qui ne sont pas
-
 publiées dans le RSF en raison de leur faible durée de validité.
 3 La BDLF est mise à jour autant que possible en continu, mais au moins
 six fois par an.
@@ -110,15 +114,18 @@ Art. 11
 
 Formes des actes
 a) du Grand Conseil
-La forme des actes du Grand Conseil est fixée par la Constitution et par la
-loi portant règlement du Grand Conseil.
+La forme des actes du Grand Conseil est fixée par la Constitution
+cantonale et par les articles 87 et 88 de la loi du 6 septembre 2006 sur le
+Grand Conseil.
 Art. 12
 b) des autorités administratives
-1 Les actes législatifs du Conseil d’Etat, des Directions et des autres
+actes législatifs du Conseil d’Etat, des Directions et des autres
 autorités administratives revêtent la forme d’une ordonnance.
 2 Les actes du Conseil d’Etat peuvent toutefois revêtir la forme d’un
 règlement, notamment lorsqu’ils groupent les dispositions d’exécution
 d’une loi.
+1 Les
+
 Art. 13
 c) des autorités judiciaires
 Les actes législatifs des autorités judiciaires revêtent, en principe, la forme
@@ -132,17 +139,17 @@ Art. 15
 Prix des publications (art. 11 LPAL)
 Le prix des publications officielles des actes législatifs est fixé par une
 ordonnance séparée.
-Art. 16
-Publication extraordinaire (art. 15 LPAL)
-1 La publication extraordinaire peut prendre notamment les formes
-suivantes :
-a) dépôt d’une copie de l’acte auprès des préfectures et des communes ;
 3
 
 Publication des actes législatifs – R
 
 124.11
 
+Art. 16
+Publication extraordinaire (art. 15 LPAL)
+1 La publication extraordinaire peut prendre notamment les formes
+suivantes :
+a) dépôt d’une copie de l’acte auprès des préfectures et des communes ;
 b) affichage public ou circulaires ;
 c) envoi d’une copie de l’acte aux personnes concernées, pour autant que
 l’on puisse les désigner nommément ;
@@ -153,8 +160,8 @@ f) communications aux médias.
 en donne un résumé.
 Art. 17
 b) Choix des formes
-1 A défaut de mention particulière dans l’acte, la Chancellerie d’Etat choisit
-les formes de la publication extraordinaire.
+1 A défaut de mention particulière dans l’acte, la Chancellerie d’Etat
+choisit les formes de la publication extraordinaire.
 2 Si les circonstances le justifient, elle est habilitée à utiliser d’autres
 formes en complément de celles qui sont mentionnées dans l’acte.
 Art. 18
