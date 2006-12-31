@@ -1,0 +1,55 @@
+---
+jurisdiction: "GE"
+number: "E 4 58.0"
+title: "Loi autorisant le Conseil d'Etat à adhérer au concordat sur l'exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin)"
+lang: "fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/178859/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31745"
+format: "pdf"
+---
+
+Loi autorisant le Conseil d'Etat à adhérer au
+concordat sur l'exécution de la détention pénale
+des personnes mineures des cantons romands
+(et partiellement du Tessin)
+(L-CEDPM)
+
+E 4 58.0
+
+Tableau historique
+du 22 septembre 2006
+(Entrée en vigueur : 1 er janvier 2007)
+
+Le GRAND CONSEIL de la République et canton de Genève,
+vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847;
+vu l'article 2, lettre f, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,
+décrète ce qui suit :
+Art. 1 Approbation
+Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat sur l'exécution de la détention pénale des personnes mineures des cantons
+romands (et partiellement du Tessin), adopté par la conférence latine des chefs des départements de justice et police le 24 mars 2005.
+Art. 2 Exécution
+Le Conseil d'Etat édicte, par voie réglementaire, toutes les dispositions complémentaires nécessaires.
+Art. 3 Compétence
+Le département des institutions est chargé des relations avec les cantons concordataires.
+Art. 4 Entrée en vigueur
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+
+RSG
+
+Intitulé
+
+E 4 58.0
+
+L autorisant le Conseil d’Etat à adhérer au concordat sur l’exécution de la détention pénale des personnes
+mineures des cantons romands (et partiellement du Tessin)
+
+Modification : néant
+
+Date
+d'adoption
+22.09.2006
+
+Entrée en
+vigueur
+01.01.2007
