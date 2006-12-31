@@ -3,680 +3,703 @@ jurisdiction: "GR"
 number: "815.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "rm"
-version: "2002-09-01"
-source: "https://www.lexfind.ch/tolv/41639/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41648/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7932"
 format: "pdf"
 ---
 
-815.100 Lescha introductiva tar la lescha federala davart la protecziun da las auas (lescha chantunala davart la
+815.100
+
+Lescha introductiva tar la lescha federala davart la
+protecziun da las auas (lescha chantunala davart la
 protecziun da las auas, LCPA)
-sa basond sin l'artitgel 45 da la lescha federala davart la protecziun da las auas, LPA) dals 24 da schaner 1991 1
-acceptada dal pievel ils 8 da zercladur 1997 2
+sa basond sin l'art. 45 da la lescha federala dals 24 da schaner 1991 davart
+la protecziun da las auas (LPAuas) 1)
+acceptada dal pievel ils 8 da zercladur 1997 2)
+
 I.
-Art.
 
 Disposiziuns generalas
+
+Art. 1
+Questa lescha ha l'intent da garantir l'execuziun dal dretg federal davart la Intent
+protecziun da las auas. Ella regla en spezial la repartiziun da las
+incumbensas tranter las vischnancas ed il chantun.
+Art. 2
+1
+Uschenavant che las vischnancas u ils organs da la confederaziun n'èn Cumpetenza
+betg cumpetents, exequescha il chantun la lescha federala davart la
+protecziun da las auas 3) (lescha federala).
+2
+Las vischnancas han la surveglianza e la controlla directa ch'i vegnian
+resguardadas las prescripziuns da la protecziun da las auas da la
+confederaziun e dal chantun sco er las disposiziuns ch'èn vegnidas
+relaschadas e che sa basan sin quellas.
+3
+Il cussegl grond numna il departament cumpetent (departament) ed il
+post spezialisà per dumondas da la protecziun da las auas (post
+spezialisà).
+Art. 3
+1
+Per exequir adequatamain la lescha federala 4) pon, a norma da la lescha Corporaziuns da
+communala, sa colliar duas u pliras vischnancas ad ina corporaziun da vischnancas
+vischnancas.
+2
+Las prescripziuns da questa lescha che pertutgan las vischnancas vegnan
+applitgadas analogamain per las corporaziuns da vischnancas.
+
+1) CS 814.20
+2) M dals 27 d'avust 1996, pagina 399; PCG 1996/97, 652
+3) CS 814.20
+4) CS 814.20
+
+1-1-2010
+
 1
 
-Intent
+815.100
 
-Questa lescha ha l'intent da garantir l'execuziun dal dretg federal davart la protecziun da las auas. Ella regla spezialmain
-la repartiziun da las incumbensas tranter las vischnancas ed il chantun.
-Art.
+Delegaziun da
+cumpetenzas dal
+post spezialisà
 
+Lescha chantunala davart la protecziun da las auas
+
+Art. 4
+1
+Sch'ina vischnanca dispona, suletta u colliada cun in'autra, dal servetsch
+tecnic necessari, la po il departament surdar sin dumonda cumpetenzas dal
+post spezialisà.
 2
+Las disposiziuns che las vischnancas han relaschà sa basond sin las
+cumpetenzas surdadas ston vegnir communitgadas al post spezialisà.
 
-Cumpetenza
+Consultaziun da
+corporaziuns e da
+persunas privatas
 
-1 Uschenavant che las vischnancas u ils organs da la confederaziun n'èn betg cumpetents, exequescha il chantun la
+Art. 5
+Las autoritads executivas pon consultar corporaziuns da dretg public e
+persunas privatas qualifitgadas per ademplir lur incumbensas.
 
-lescha federala davart la protecziun da las auas 1) (lescha federala).
-2 Las vischnancas han la surveglianza e la controlla directa ch'i vegnian resguardadas las ordinaziuns da la protecziun
+Princip da la
+chaschunadra u
+dal chaschunader
 
-da las auas da la confederaziun e dal chantun sco er las disposiziuns relaschadas che sa basan sin quella.
-3 Il cussegl grond numna il departament cumpetent (departament) ed il post spezialisà cumpetent per la protecziun da
-
-las auas (post spezialisà).
-Art.
-
-3
-
-Corporaziuns da vischnancas
-
-1 Per exequir adequatamain la lescha federala 1) pon, a norma da la lescha communala, sa colliar duas u er pliras
-
-vischnancas ad ina corporaziun da vischnancas.
-2 Las prescripziuns da questa lescha che pertutgan las vischnancas vegnan applitgadas analogamain per las
-
-corporaziuns da vischnancas.
-Art.
-
-4
-
-Surdar cumpetenzas al post spezialisà
-
-1 Sch'ina vischnanca dispona, suletta u colliada cun in'autra, dal servetsch tecnic pretais, la po il departament sin
-
-dumonda surdar cumpetenzas dal post spezialisà.
-2 Las disposiziuns che las vischnancas han relaschà sa basond sin las cumpetenzas surdadas, ston vegnir
-
-communitgadas al post spezialisà.
-Art.
-
-5
-
-Consultaziun da corporaziuns e da persunas privatas
-
-Las autoritads executivas pon consultar corporaziuns da dretg public e persunas privatas qualifitgadas per accumplir lur
-incumbensas.
-Art.
-
-6
-
-Princip dal chaschunader
-
-Tgi che chaschuna mesiras tenor questa lescha u tenor la lescha federala 3 , porta ils custs respectivs.
-Art.
-
-7
+Art. 6
+Tgi che chaschuna mesiras tenor questa lescha u tenor la lescha
+federala 1), porta ils custs respectivs.
 
 Infurmaziun
 
-Las autoritads chantunalas cumpetentas e las vischnancas infurmeschan la publicitad davart la protecziun da las auas e
-davart lur stadi. Ellas proponan mesiras per impedir e sminuir influenzas nuschaivlas en las auas.
-Art.
+Mesiras
+repressivas
 
-8
+Taxas per
+prestaziuns da
+servetsch
 
-Mesiras repressivas
+Art. 7
+Las autoritads chantunalas cumpetentas e las vischnancas infurmeschan la
+publicitad davart la protecziun da las auas e davart lur stadi. Ellas
+proponan mesiras per impedir e per sminuir influenzas nuschaivlas sin las
+auas.
+Art. 8
+Las autoritads disponentas pon far valair per forza las mesiras ch'ellas han
+ordinà. La procedura sa drizza tenor ils artitgels 41 ss. da la lescha
+federala davart la procedura administrativa 2).
+Art. 9
+1
+Il chantun e las vischnancas pretendan, tenor questa lescha e tenor la
+lescha federala 3), taxas per disposiziuns, per controllas e per servetschs
+spezials.
+2
+L'ordinaziun da taxas vegn relaschada en il chantun da la regenza, en las
+vischnancas da l'autoritad ch'è cumpetenta tenor il dretg communal.
 
-Las autoritads disponiblas pon far valair per forza las mesiras ch'els han ordinà. La procedura sa drizza tenor l'artitgel 41
-ss. da la lescha federala davart la procedura administrativa 4 .
-Art.
+1) CS 814.20
+2) CS 172.021
+3) CS 814.20
 
-9
+2
 
-Taxas per servetschs
+1-1-2010
 
-1 Il chantun e las vischnancas pretendan, tenor questa lescha e la lescha federala 1), taxas per disposiziuns, controllas e
+Lescha chantunala davart la protecziun da las auas
 
-servetschs spezials.
-2 L'ordianziun da taxas vegn relaschada en il chantun da la regenza, en las vischnancas da l'autoritad cumpetenta tenor
-
-il dretg communal.
 II.
 
 Inducziun e tractament da l'aua persa
 
 1.
-Art.
 
-PLAN GENERAL PER ALLONTANAR L'AUA
-10
+PLAN GENERAL D'ALLONTANAMENT D'AUA
 
-Plan general per allontanar l'aua
+815.100
 
-Las vischnancas fan in plan general per allontanar l'aua. Quel sto vegnir approvà dal post spezialisà.
+Art. 10
+Las vischnancas fan in plan general d'allontanament d'aua. Quel sto vegnir Plan general
+d'allontanament
+approvà dal post spezialisà.
+d'aua
 
 2.
-Art.
 
-AUA PERSA MALNETTA ED AUA NETTA
-11
+AUA PERSA SMERDADA ED AUA PERSA
+NUNSMERDADA
 
-Princips
+Art. 11
+L'inducziun ed il tractament da l'aua persa sa drizza tenor ils suandants Princips
+princips:
+a) aua persa smerdada sto vegnir tractada;
+b) aua persa tractada pon ins inducir en in aual u laschar sfundrar mo
+cun la permissiun da l'autoritad chantunala;
+c) en las sereneras po vegnir manada mo aua persa smerdada;
+d) aua persa nunsmerdada ston ins laschar sfundrar; sche las relaziuns
+localas na permettan betg quai, sto ella vegnir manada – a norma dal
+plan general d'allontanament d'aua u cun la permissiun da l'autoritad
+chantunala – en in'aua sur terra.
+Art. 12
+Las vischnancas procuran che l'aua persa smerdada che sa chatta en Aua persa
+vischinanza da la chanalisaziun publica vegnia inducida en la smerdada
+1. cumpetenza da
+chanalisaziun e manada en la serenera.
+las vischnancas
+2
+Ellas procuran che l'aua persa smerdada che deriva d'edifizis e da
+stabiliments pli pitschens, che na pon – per motivs stringents – anc betg
+vegnir colliads cun la chanalisaziun, vegnia allontanada en moda
+cuntentaivla; il post spezialisà sto vegnir consultà.
+3
+En cas da manaschis agriculs decidan las vischnancas a norma da la
+lescha federala 1) sche l'aua persa smerdada da la chasa po vegnir utilisada
+cun la puschina.
+4
+Ordaifer il sectur da la chanalisaziun publica procuran las vischnancas –
+cun proceduras spezialas – per l'allontanament adequat da l'aua persa
+smerdada; il post spezialisà sto vegnir consultà.
+1
 
-L'inducziun ed il tractament da l'aua persa sa drizza tenor ils suandants princips:
-a)
+1) CS 814.20
 
-aua persa malnetta sto vegnir tractada;
+1-1-2010
 
-b)
+3
 
-aua persa tractada pon ins inducir en in ual u laschar sfundrar mo cun la permissiun da l'autoritad chantunala;
+815.100
 
-c)
+Lescha chantunala davart la protecziun da las auas
 
-en las sereneras po vegnir manada be aua persa malnetta;
+Art. 13
+2. cumpetenza dal 1 Il post spezialisà examinescha tar l'inducziun da l'aua persa smerdada
+post spezialisà
+che deriva da l'industria e dal mastergn, sche las pretensiuns dal dretg
+federal èn ademplidas.
+2
+En ils suandants cas ordinescha el il tractament preliminar u
+l'allontanament da l'aua persa smerdada:
+a) per aua persa che na correspunda betg a las pretensiuns per l'inducir
+en la chanalisaziun;
+b) per aua persa che n'è betg adattada da vegnir tractada en ina serenera
+centrala.
+3
+Il post spezialisà ordinescha il tractament per l'aua persa d'ina
+chanalisaziun publica che na po anc betg vegnir tractada en ina serenera
+centrala.
 
-d)
+Aua persa
+nunsmerdada
 
-aua netta ston ins laschar sfundrar; sche las relaziuns localas na permettan betg quai, sto ella vegnir manada, a
-norma dal plan gerneral per allontanar l'aua u cun permissiun da l'autoritad chantunala, en in'aua sur terra.
-
-Art.
-
-12
-
-Aua persa malnetta
-1. Cumpetenza da las vischnancas
-
-1 Las vischnancas procuran che l'aua persa malnetta che sa chatta en vischinanza da la chanalisaziun publica vegnia
-
-inducida en la chanalisaziun e manada en la serenera.
-2 Ellas procuran che l'aua persa malnetta che deriva d'edifizis e da stabiliments pli pitschens che na po per motivs
-
-stringents anc betg vegnir colliada a la chanalisaziun vegnia allontanada a moda cuntentaivla; ins duai consultar il post
-spezialisà.
-3 Tar manaschis agriculs decidan las vischnancas a basa da la lescha federala 5 sche l'aua persa malnetta da la chasa
-
-po vegnir utilisada cun la puschina.
-4 Ordaifer il spazi da la chanalisaziun publica procuran las vischnancas per l'allontanament adequat da l'aua persa
-
-malnetta cun proceduras spezialas; ins duai consultar il post spezialisà.
-Art.
-
-13
-
-2. Cumpetenza dal post spezialisà
-
-1 Il post spezialisà examinescha tar l'inducziun da l'aua persa malnetta che deriva da l'industria e dal mastergn, sche las
-
-pretensiuns dal dretg federal èn accumplidas.
-2 En ils suandants cas ordinescha el il tractament preliminar u l'allontanament da l'aua persa malnettas:
-
-a)
-
-per aua persa che na correspunda betg a las pretensiuns per inducir en la chanalisaziun;
-
-b)
-
-per aua persa che n'è betg adattada da vegnir tractada en ina serenera centrala.
-
-3 Il post spezialisà ordinescha il tractament per l'aua persa d'ina chanalisaziun publica che na po anc betg vegnir
-
-tractada en ina serenera centrala.
-Art.
-
-14
-
-Aua persa netta
-
-1 Las vischnancas procuran che l'aua persa netta vegnia allontanada a norma dal plan general per allontanar l'aua.
-2 Inducziuns d'aua persa netta en in'aua sur terra che n'èn betg previsas en il plan general per allontanar l'aua dovran la
-
-permissiun da las autoritads chantunalas.
-Art.
-
-15
-
-Premissas tecnicas da l'aua persa per conceder la permissiun da construcziun
-
-1 Las vischnancas examineschan en il rom da la procedura da permissiun da construcziun, sche las premissas tecnicas
-
-da l'aua persa èn accumplidas.
-2 Sch'i fa basegn da consultar il post spezialisà per il project da construcziun u sch'igl è avan maun ina cumpetenza dal
-
-post spezialisà tenor l'artitgel 13, ston las examinaziuns da la permissiuna da construcziun vegnir transmessas a quel.
-3 Las pretensiuns e las cundiziuns dal post spezialisà ston vegnir integradas en la permissiun da construcziun. Las
-
-disposiziuns dal post spezialisà ston vegnir communitgadas als petents tras las vischnancas ensemen cun la permissiun
-da construcziun.
-
-Art.
-
-16
+Premissas
+tecnicas da l'aua
+persa per
+conceder la
+permissiun da
+construcziun
 
 Sanaziun
 
-En cas d'inducziuns u sfundradas illegalas tras persunas privatas, disponan las vischnancas d'uffizi u sin dumonda dal
-post spezialisà ch'il stadi prescrit legal vegna stgaffì.
+4
+
+Art. 14
+1
+Las vischnancas procuran che l'aua persa nunsmerdada vegnia
+allontanada a norma dal plan general d'allontanament d'aua.
+2
+Inducziuns d'aua persa nunsmerdada en in'aua sur terra che n'èn betg
+previsas en il plan general d'allontanament d'aua dovran la permissiun da
+las autoritads chantunalas.
+Art. 15
+1
+Las vischnancas examineschan en il rom da la procedura da permissiun
+da construcziun, sche las premissas tecnicas da l'aua persa èn ademplidas.
+2
+Sch'i fa basegn da consultar il post spezialisà per il project da
+construcziun u sch'igl è avant maun ina cumpetenza dal post spezialisà
+tenor l'artitgel 13, ston ils documents da la dumonda da construcziun
+vegnir transmess a quel.
+3
+Las pretensiuns e las cundiziuns dal post spezialisà ston vegnir
+integradas en la permissiun da construcziun. Las disposiziuns dal post
+spezialisà ston vegnir communitgadas a las petentas ed als petents tras las
+vischnancas ensemen cun la permissiun da construcziun.
+Art. 16
+En cas d'inducziuns u da sfundradas illegalas tras persunas privatas,
+disponan las vischnancas d'uffizi u sin dumonda dal post spezialisà ch'il
+stadi prescrit legal vegnia stgaffì.
+
+1-1-2010
+
+Lescha chantunala davart la protecziun da las auas
 
 3.
-Art.
 
-SERENERA
-17
+815.100
 
-Construcziun e manaschi da stabiliments publics per l'aua persa
+SERENERAS
 
-1 La construcziun ed il manaschi dals stabiliments publics per l'aua persa è chaussa da las vischnancas.
-2 Ellas pon surdar quest'incumbensa ad in'autra corporaziun da dretg public, ad in'instituziun da dretg public u a
+Art. 17
+1
+La construcziun ed il manaschi da sereneras publicas è chaussa da las Construcziun e
+manaschi da
+vischnancas.
+sereneras
+2
+Ellas pon surdar questa incumbensa ad in'autra corporaziun da dretg publicas
+public, ad ina instituziun da dretg public u a persunas privatas.
+3
+La regenza po obligar las vischnancas:
+a) da construir entaifer in termin adequat ina serenera centrala e la rait
+da chanalisaziun necessaria e da manar quella adequatamain;
+b) da sa colliar cun ina serenera existenta pajond ina indemnisaziun
+adequata;
+c) da construir e da manar sereneras cun autras vischnancas en la
+medema situaziun geografica ed economica.
+Art. 18
+La regenza po obligar possessuras e possessurs da sereneras publicas da Diever
+da
+permetter a vischnancas ed a persunas privatas ordaifer lur intschess da cuminaivel
+sereneras
+duvrar quellas per ina indemnisaziun adequata, sche quai è d'interess publicas
+public.
+2
+Sche las parts participadas na vegnan betg da sa cunvegnir davart la
+participaziun als custs, decida la regenza.
+1
 
-persunas privatas.
-3 La regenza po obligar las vischnancas:
+Art. 19
+1
+Las vischnancas pon obligar possessuras e possessurs da sereneras Diever
+da
+privatas da permetter da duvrar quellas tras terzas persunas per ina cuminaivel
+sereneras privatas
+indemnisaziun adequata.
+2
+Davart il diever cuminaivel d'ina serenera privata sur ils cunfins da la
+vischnanca ora decida, en cas da dispita, la regenza.
+3
+Sche las parts n'èn betg ablas da decider davart l'import da
+l'indemnisaziun, decida l'autoritad disponenta.
+Art. 20
+1
+Surveglianza e
+Las vischnancas surveglian las sereneras privatas.
+scolaziun
+2
+Il post spezialisà procura per las controllas periodicas da las sereneras
+publicas e privatas e per la scolaziun dal persunal spezialisà.
+Art. 21
+1
+Las vischnancas pretendan contribuziuns e taxas che cuvran ils custs e Contribuziuns e
+che correspundan al princip da la chaschunadra u dal chaschunader per la taxas
+construcziun, per il manaschi, per il mantegniment, per la sanaziun ed per
+il remplazzament da sereneras publicas.
 
-a)
+1-1-2010
 
-da construir entaifer in termin adequat ina serenera centrala e la rait da chanalisaziun necessaria e da manar quella
-adequatamain;
+5
 
-b)
+815.100
 
-da sa colliar cun in stabiliment existent pajond in'indemnisaziun adequata;
+Lescha chantunala davart la protecziun da las auas
+Uschenavant ch'igl existan circumstanzas spezialas, pajan las
+vischnancas ils custs restants or da meds generals.
+3
+Las possessuras ed ils possessurs da las sereneras fan retenziuns
+adequatas per mantegnair, per sanar e per remplazzar quellas.
+2
 
-c)
+Reglaments
+davart las auas
+persas
 
-da construir e manar sereneras cun autras vischnancas en la medema situaziun geografica ed economica.
+Art. 22
+La construcziun ed il manaschi da sereneras publicas e privatas,
+l'obligaziun da colliaziun, las premissas da colliaziun, la procedura e la
+finanziaziun dals custs da construcziun e da manaschi ston vegnir
+ordinads da las vischnancas en la lescha da construcziun ed en in
+reglament davart las auas persas.
 
-Art.
-
-18
-
-Diever cuminaivel da stabiliments
-
-1 La regenza po obligar possessuras e possessurs sereneras da permetter a vischnancas e persunas privatas ordaifer
-
-lur intschess da duvrar quella per ina indemnisaziun adequata, sche quai è d'interess general.
-2 Sche las persunas respectivas na vegnan betg perina arreguard la participaziun dals custs, decida la regenza.
-
-Art.
-
-19
-
-Diever cuminaivel da stabiliments privats
-
-1 Las vischnancas pon obligar possessuras e possessurs da sereneras privatas da permetter da duvrar quellas a terzas
-
-persunas per ina indemnisaziun adequata.
-2 Davart il diever cuminaivel d'ina serenera privata situada ordaifer il territori communal decida, en cas da dispita, la
-
-regenza.
-3 Sche las partidas n'èn betg ablas da decider davart l'import da l'indemnisaziun, decida l'autoritad disponibla.
-
-Art.
-
-20
-
-Surveglianza ed instrucziun
-
-1 Las vischnancas suveglian las sereneras privatas.
-2 Il post spezialisà procura per las controllas periodicas da las sereneras publicas e privatas e per l'instrucziun dal
-
-persunal spezialisà.
-Art.
-
-21
-
-Contribuziuns e taxas
-
-1 Las vischnancas pretendan contribuziuns e taxas che cuvran ils custs e ch'èn confurmas al chaschunader per la
-
-construcziun, il manaschi, il mantegniment, la sanaziun ed il remplazzament da sereneras publicas .
-2 Uschenavant ch'i existan circumstanzas spezialas, portan las vischnancas ils custs restants cun meds generals.
-3 Las possessuras ed ils possesurs da las sereneras fan retensiuns adequatas per mantegnair, remplazzar e sanar
-
-quellas.
-Art.
-
-22
-
-Reglaments per l'aua persa
-
-La construcziun ed il manaschi da sereneras publica e privata, l'obligaziun da colliaziun, las premissas da colliaziun, la
-procedura e la finanziaziun dals custs da construcziun e da manaschi ston vegnir ordinadas da las vischnancas en la
-lescha da construcziun ed en in reglament per l'aua persa.
 III.
-Art.
+Secturs per la
+protecziun da las
+auas e dals areals
+per la protecziun
+da l'aua sutterrana
 
-Protecziun tras la planisaziun
-23
-
-Champs da la protecziun da las auas e dals areals da protecziun da l'aua sutterrana
-
-La regenza reparta, suenter avair consultà las vischnancas, il territori chantunal en champs da protecziun da las auas e
-zavra areals da protecziun per l'aua sutterrana.
-
-Art.
-
-24
-
-Zonas da protecziun per l'aua sutterrana
-
-1 Las suprastanzas communalas zavran, suenter avair consultà las possessuras ed ils possessurs sco er sin dumonda
-
-dal post spezialisà, las zonas da protecziun enturn ils enchaschaments d'aua sutterrana e da funtauna. Ellas fixeschan
-las restricziuns da proprietad necessarias.
-2 Ils plans da las zonas da protecziun ed ils reglaments correspundents ston vegnir approvads da la regenza per esser
-
-valaivels.
-Art.
-
-25
+Zonas per la
+protecziun da
+l'aua sutterrana
 
 Procedura
 
-1 Ils plans da las zonas da protecziun ed ils reglaments correspundents vegnan exponids durant 20 dis publicamain en
+Protecziun en dumondas da planisaziun
 
-las vischnancas pertutgadas. A las proprietarias ed als proprietaris dal terren pertutgads vegn communitgada
-l'exposiziun publica cun in'annunzia persunala.
-2 Tgi ch'è pertutgà da la zavrada da las zonas da protecziun e crai d'avair in interess degn da protecziun a l'aboliziun u a
+Art. 23
+La regenza reparta – suenter avair consultà las vischnancas – il territori
+chantunal en secturs per la protecziun da las auas e zavra areals per la
+protecziun da l'aua sutterrana.
+Art. 24
+1
+Las suprastanzas communalas zavran – suenter avair consultà las
+possessuras ed ils possessurs sco er sin dumonda dal post spezialisà – las
+zonas da protecziun enturn ils enchaschaments d'aua sutterrana ed enturn
+las tschiffadas da funtauna. Ellas fixeschan las restricziuns da la
+proprietad necessarias.
+2
+Ils plans da las zonas da protecziun ed ils reglaments correspundents
+ston vegnir approvads da la regenza per esser valaivels.
+Art. 25
+1 1)
+Ils plans da las zonas da protecziun ed ils reglaments correspundents
+vegnan exponids publicamain en las vischnancas pertutgadas durant 30
+dis. A las proprietarias ed als proprietaris da bains immobigliars
+pertutgads vegn communitgada l'exposiziun publica cun in'annunzia
+persunala.
+2
+Tgi ch'è pertutgà da la zavrada da las zonas da protecziun e crai d'avair
+in interess degn da vegnir protegì vi da l'aboliziun u vi da la midada da
+quella, po far protesta entaifer il termin d'exposiziun. Davart las protestas
+decida la suprastanza communala.
 
-la midada da quella, po far recurs entaifer il termin d'exposiziun. Davart ils recurs decida la suprastanza communala.
-3 Encunter decisiuns da la suprastanza communala po vegnir fatg recurs tar la regenza entaifer 20 dis suenter la
+1) versiun
 
-communicaziun.
-4 Davart recurs decida la regenza ensemen cun l'approvaziun dals plans da las zonas da protecziun e dals reglaments
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3326; entrà en vigur il 1. da schaner 2007
 
-correspundents.
-Art.
+6
 
-26
+1-1-2010
 
-Indemnisaziun
+Lescha chantunala davart la protecziun da las auas
 
-1 Eventualas pretensiuns d'indemnisaziun en connex cun la zavrada da las zonas da protecziun enturn enchaschaments
+815.100
 
-d'aua sutterrana e da funtaunas vegnan giuditgadas analogamain a las disposiziuns da la lescha davart la planisaziun
-dal territori per il chantun Grischun 6
-2 Per cas che la sterzada vegn fatga preventivamain, pon ils custs vegnir indossads a quels che dovran l'aua en avegnir.
+1)Cunter decisiuns da protesta da la suprastanza communala po vegnir
+fatg recurs tar la regenza entaifer 30 dis suenter la communicaziun.
+4
+Davart recurs decida la regenza ensemen cun l'approvaziun dals plans da
+las zonas da protecziun e dals reglaments correspundents.
+3
+
+Art. 26
+1
+Eventuals dretgs d'indemnisaziun en connex cun la zavrada da las zonas Indemnisaziun
+da protecziun enturn enchaschaments d'aua sutterrana ed enturn
+tschiffadas da funtauna vegnan giuditgads con furm al senn tenor las
+disposiziuns da la lescha davart la planisaziun dal territori per il chantun
+Grischun 2).
+2
+Per cas che la zavrada vegn fatga preventivamain, pon ils custs vegnir
+indossads a quellas parts che dovran l'aua en l'avegnir.
 
 IV.
-Art.
 
 Tractament da liquids privlus per las auas
-27
 
-Deposit
+Art. 27
+L'indriz da centers da rimnada per liquids privlus per las auas sco er Center da
+l'utilisaziun u l'allontanament betg nuschaivel da quels liquids sa drizza rimnada
+tenor las prescripziuns davart l'allontanament da ruments spezials da la
+legislaziun chantunala davart la gestiun da ruments.
+Art. 28
+Implants da manaschi e circulaziuns cun liquids privlus per las auas che Implants da
+e
+retiran u che portan chalur al terren ston avair ina permissiun dal chantun. manaschi
+circulaziuns cun
 
-Ils indrizs da deposit per liquids privlus per las auas sco er l'economisaziun u allontanament betg nuschaivel da quels sa
-drizza tenor las prescripziuns davart l'allontanament da ruments spezials da la legislaziun chantunala per economisar ils
-ruments.
-Art.
+liquids privlus per
+las auas
 
-28
-
-Implants da manaschi e circulaziuns cun liquids privlus per las auas
-
-Indrizs da manaschi e circulaziuns cun liquids privlus per las auas e che retiran u portan chalur al terren ston avair ina
-permissiun dal chantun.
 V.
-Art.
 
 Prevenziun e reparaziun da donns
-29
 
-Servetsch cunter donns
-
-1 Las vischnancas ed il chantun organiseschan e mantegnan communablamain in servetsch cunter donns che
-
-correspunda a las relaziuns localas.
-2 Manaschis privats che produceschan, elavureschan, depositeschan u transportan substanzas liquidas u solidas
-
-privlusas per las auas pon vegnir obligadas da la regenza d'organisar in agen servetsch cunter donns per mesiras
-urgentas.
-3 Servetschs cunter donns privats pon, per indemnisaziun dals custs, vegnir consultads da tut temp da las autoritads
-
-communalas u chantunalas cumpetentas per l'agid en cas d'accidents cun substanzas privlusas per las auas.
-4 La regenza relascha tras in'ordinaziun 7 las prescripziuns detagliadas davart il servetsch cunter donns.
-
-Art.
-
-30
-
-Mesiras preventivas
-
-Per prevegnir ad in privel che smanatscha directamain las auas pon las autoritads cumpetentas per il servetsch cunter
-donns ordinar mesiras preventivas en il rom da lur cumpetenza.
-VI.
-Art.
-
-Contribuziuns chantunalas
-31
-
-Projects sustegnids da la confederaziun
-
-1 Il chantun paja contribuziuns da maximal 30 pertschient als projects sustegnids da la confederaziun.
-
+Art. 29
+1
+Las vischnancas ed il chantun organiseschan e mantegnan Servetsch cunter
+communablamain in servetsch cunter donns che correspunda a las donns
+relaziuns localas.
 2
+Manaschis privats che produceschan, elavureschan, depositeschan u
+transportan substanzas liquidas u substanzas solidas privlusas per las auas
+pon vegnir obligads da la regenza d'organisar – per mesiras urgentas – in
+agen servetsch cunter donns.
+3
+Servetschs cunter donns privats pon, per indemnisaziun dals custs,
+vegnir consultads da tut temp da las autoritads communalas u chantunalas
+1) versiun
 
-8 Per ils stabiliments per dismetter ils ruments e per ils indrizs per proteger las auas tar deponias da ruments
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3326; entrà en vigur il 1. da schaner 2007
+2) DG 801.100
+1-1-2010
 
-sustegnids da la confederaziun importa la tariffa da contribuziun dal chantun maximal 25 pertschient.
-Art.
+7
 
-32
+815.100
+
+Lescha chantunala davart la protecziun da las auas
+cumpetentas per l'agid en cas d'accidents cun substanzas privlusas per las
+auas.
+4
+La regenza relascha tras in'ordinaziun 1) las prescripziuns detagliadas
+davart il servetsch cunter donns.
+
+Mesiras
+preventivas
+
+Art. 30
+Per prevegnir ad in privel che smanatscha directamain las auas pon las
+autoritads ch'èn cumpetentas per il servetsch cunter donns ordinar mesiras
+preventivas en il rom da lur cumpetenzas.
+
+VI.
+Projects
+sustegnids da la
+confederaziun
 
 Ulteriurs projects
 
-1 Il chantun paja ultra da quai contribuziuns da maximalmain 30 pertschient als suandant projects:
+Premissas ed
+import
 
-a)
+Contribuziuns chantunalas
 
-construir ed engrondir sereneras centralas;
+Art. 31
+1
+Il chantun paja contribuziuns da maximalmain 30 pertschient als projects
+sustegnids da la confederaziun.
+2 2)
+Per ils stabiliments per dismetter ils ruments e per ils indrizs per
+proteger las auas tar deponias da ruments che vegnan sustegnids da la
+confederaziun importa la tariffa da contribuziun dal chantun maximalmain
+25 pertschient.
+Art. 32
+1
+Il chantun paja ultra da quai contribuziuns da maximalmain 30
+pertschient als suandants projects:
+a) construir ed engrondir sereneras centralas;
+b) mesiras supplementaras per ademplir las pretensiuns a la qualitad da
+l'aua tar sereneras centralas;
+c) planisaziun generala per allontanar l'aua;
+d) conducts collectivs che sa chattan ordaifer la zona da construcziun;
+e) conducts collectivs che vegnan duvrads almain da duas vischnancas;
+f) batschigls per l'aua da plievgia;
+g) stabiliments per tractar u per utilisar la glitta da serenera sientada e
+smarschida.
+2
+Per stabiliments per tractar u per utilisar ruments chasans paja il chantun
+contribuziuns da maximalmain 25 pertschient.
+Art. 33
+Contribuziuns vegnan pajadas mo, sche la schliaziun previsa sa basa sin
+ina planisaziun cunvegnenta, garantescha ina protecziun adequata da las
+auas, correspunda al stadi da la tecnica ed è economica.
+1
 
-b)
+1) DG 815.500
+2) versiun tenor l'art. 59 da la LI tar la LF davart la protecziun da l'ambient
 
-ulteriuras mesiras per accumplir las pretaisas da la qualitad da l'aua tar sereneras centralas;
+8
 
-c)
+1-1-2010
 
-planisaziun generala per allontanar l'aua;
+Lescha chantunala davart la protecziun da las auas
 
-d)
+815.100
 
-conducts collectivs che sa chattan ordaifer la zona da construcziun;
+2
+Las contribuziuns vegnan pajadas als custs renconuschids e graduadas
+tenor la forza finanziala da las vischnancas. La regenza relascha
+prescripziuns davart ils custs imputabels, davart il resguard da la forza
+finanziala da las vischnancas e davart la procedura da contribuziun.
+3
+Sch'ina serenera serva er per deviar u per purifitgar l'aua persa da
+singulas interpresas industrialas, po la contribuziun vegnir scursanida.
+4
+Il manaschi, il mantegniment e la sanaziun sco er il remplazzament da
+stabiliments u da parts da stabiliments, als quals igl èn vegnidas pajadas
+contribuziuns per lur construcziun, n'han betg il dretg da survegnir
+contribuziuns.
+5
+Sche las lavurs da construcziun vegnan cumenzadas u sche
+l'empustaziun vegn fatga avant che la disposiziun da contribuziun saja
+relaschada, croda il dretg da survegnir contribuziuns.
 
-e)
+Art. 34
+Ils meds finanzials dal chantun vegnan mess a disposiziun dal cussegl Finanziaziun,
+urden da
+grond en il rom dal preventiv.
+prioritads
+2
+Sche las dumondas ch'èn entradas u che pon vegnir spetgadas surpassan
+ils meds finanzials disponibels, fa il post spezialisà in urden da prioritad
+tenor il qual las dumondas vegnan tractadas.
+1
 
-conducts collectivs che vegnan duvrads almain da duas vischnancas;
-
-f)
-
-batschigls per l'aua da plievgia;
-
-g)
-
-stabiliments per tractar u utilisar la glitta da serenera sientada e smarschida.
-
-2 Per stabiliments per tractar u utilisar ruments d'abitadi paja il chantun ina contribuziun da maximalmain 25 pertschient.
-
-Art.
-
-33
-
-Premissas ed import
-
-1 Contribuziuns vegnan pajadas mo, sche la schliaziun previsa sa basa sin ina planisaziun cunvegnenta, garantescha ina
-
-protecziun adequata da las auas, correspunda al stadi da la tecnica ed è economica.
-2 Las contribuziuns vegnan pajadas vi dals custs renconuschids e graduadas tenor la forza finanziala da las
-
-vischnancas. La regenza relascha prescripziuns davart ils custs imputabels, davart il resguard da la forza finanziala da
-las vischnancas e davart la procedura da contribuziun.
-3 Sch'ina serenera serva er per deviar u per purifitgar l'aua persa da singulas interpresas industrialas, po la contribuziun
-
-vegnir scursanida.
-4 Il manaschi, il mantegniment e la sanaziun sco er il remplazzament da stabiliments u parts da stabiliments, als quals igl
-
-è vegnì pajà contribuziuns per lur construcziun, n'han betg il dretg da contribuziuns.
-5 Sche las lavurs da construcziun u l'empustaziun succedan avant che la disposiziun da contribuziun saja relaschada,
-
-scroda il dretg da contribuziuns.
-Art.
-
-34
-
-Finanziaziun, urden da prioritads
-
-1 Ils meds finanzials dal chantun vegnan mess a disposiziun dal cussegl grond en il rom dal preventiv.
-2 Sche las dumondas entradas u supponidas surpassan ils meds disponibels, fa il post spezialisà in urden da prioritad
-
-tenor il qual las dumondas ston vegnir tractadas.
-Art.
-
-35
-
-Restituziun
-
-1 Contribuziuns retratgas nungiustifitgadamain ston vegnir restituidas, spezialmain er, sche las cundiziuns e pretensiuns
-
+Art. 35
+1
+Contribuziuns ch'èn vegnidas retratgas nungiustifitgadamain ston vegnir Restituziun
+restituidas, en spezial er, sche las cundiziuns e sche las pretensiuns ch'èn
 colliadas cun il pajament na vegnan betg observadas.
-2 La pretensiun da restituziun suranneschan tenor las prescripziuns da la lescha federala.
+2
+Il dretg da restituziun surannescha tenor las prescripziuns da la lescha
+federala.
 
 VII.
 
 Giurisdicziun
 
-Art.
+Art. 36
+1 1)
+Cunter disposiziuns da vischnancas, da corporaziuns da vischnancas Procedura da
+sco er dal post spezialisà che stattan en connex cun ina permissiun da con- meds legals
+strucziun poi vegnir fatg recurs tar la dretgira administrativa entaifer 30
+dis.
+2 2)
+Autras disposiziuns dal post spezialisà suttastattan al recurs
+administrativ tenor la lescha davart la giurisdicziun administrativa 3).
+1) versiun
 
-36
-
-Procedura da meds legals
-
-1 Cunter disposiziuns da las vischnancas, da corporaziuns da vischnancas, sco er dal post spezialisà che stattan en
-
-connex cun ina permissiun da construcziun pon ins far recurs entaifer 20 dis tar la dretgira administrativa.
-2 Disposiziuns dal post spezialisà che na stattan betg en connex cun ina permissiun da construcziun èn suttamessas al
-
-recurs administrativ tenor la lescha davart la procedura en fatgs administrativs e constituziunals 9 .
-3 Cunter disposiziuns e decisiuns da la regenza e dal departament po vegnir fatg recurs tar la dretgira administrativa
-
-entaifer 20 dis, sch'i fa basegn d'ina sentenzia en davos'instanza d'ina dretgira chantunala tenor l'artitgel 98a da la
-lescha federala davart la giurisdicziun federala 10 .
-VIII.
-
-Disposiziuns penalas
-
-Art.
-
-37
-
-Autoritad cumpetenta
-
-1 La persecuziun ed il giudicament dals delicts numnads en la lescha federala è chaussa da las autoritads penalas
-
-regularas.
-2 Per la persecuziun ed il giudicament dals surpassaments numnads en la lescha federala 11 è cumpetent il
-
-departament.
-Art.
-
-38
-
-Consultaziun dal post spezialisà
-
-Las autoritads d'inquisiziun e da dretgira cumpetentas pon consultar organs dal post spezialisà sco experts en
-dumondas da la protecziun da las auas.
-Art.
-
-39
-
-Communicaziun
-
-Sentenzias penalas, disposiziuns da refusa e disposiziuns da suspensiun ston er vegnir communitgadas al post
-spezialisà.
-IX.
-
-Disposiziuns finalas
-
-Art.
-
-40
-
-Ordinaziun executiva
-
-Il cussegl grond relascha in'ordinaziun executiva tar questa lescha 12 .
-Art.
-
-41
-
-Aboliziun dal dretg vertent
-
-Cun l'entrada en vigur da questa lescha èn abolidas tut las prescripziuns che stattan en cuntradicziun cun ella,
-spezialmain la lescha introductiva a la lescha federala davart la protecziun da las auas encunter contaminaziun dals 4
-d'october 1959 13 .
-Art.
-
-42
-
-Disposiziuns transitorias
-1. mancanza d'in plan general per allontanar l'aua
-
-1 Uscheditg ch'ina vischnanca na dispona betg d'in plan general per allontanar l'aua, procura ella, tenor las ordinaziuns
-
-da post spezialisà, che l'aua persa netta vegnia tractada suandantamain tenor las relaziuns localas:
-a)
-
-sche las relaziuns idrologicas e geologicas permettan, duain ins las laschar sfundrar;
-
-b)
-
-sch'i n'e betg pussaivel da la laschar sfundrar, ston ins inducir quella avertamain u tras conducts per l'aua da
-plievgia en in'aua sur terra e quai cun la permissiun da l'autoritad chantunala;
-
-c)
-
-sche naginas da las metodas da tractament menziunadas n'èn pussaivlas, po l'aua persa netta vegnir manada en
-la serenera.
-
-Art.
-
-43
-
-2. aua persa netta che resulta parmenentamain
-
-Las vischnancas procuran, a norma da la lescha federala 14 , ch'ils disturbis da l'effect da lur serenera vegnian reparads
-tras l'aua persa netta che resulta permanentamain.
-Art.
-
-44
-
-3. adattaziuns da decrets communals
-
-Ils decrets communals ston vegnir adattads a las prescripziun novas da questa lescha entaifer tschintg onns suenter
-l'entrada en vigur.
-Art.
-
-45
-
-Entrada en vigur
-
-Questa lescha vegn messa en vigur 15 da la regenza suenter ch'ella è vegnida acceptada dal pievel.
-annotaziun finala
-1
-
-CS 814.20
-
-3
-
-CS 814.20
-
-4
-
-CS 172.021
-
-5
-
-CS 814.20
-
-6
-
-DG 801.100
-
-7
-
-DG 815.500
-
-8
-
-versiun tenor l'art. 59 da la LI tar la LF davart la protecziun da l'ambient
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3326; entrà en vigur il 1. da schaner 2007
+2) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3326; entrà en vigur il 1. da schaner 2007
+3) DG 370.100
+1-1-2010
 
 9
 
-DG 370.500
+815.100
+
+Lescha chantunala davart la protecziun da las auas
+
+3
+
+… 1)
+
+VIII. Disposiziuns penalas
+Autoritad
+cumpetenta
+
+Art. 37
+1
+La persecuziun ed il giudicament dals delicts che vegnan numnads en la
+lescha federala è chaussa da las autoritads penalas ordinarias.
+2
+Per la persecuziun e per il giudicament dals surpassaments che vegnan
+numnads en la lescha federala 2)è cumpetent il departament.
+
+Consultaziun dal
+post spezialisà
+
+Art. 38
+Las autoritads d'inquisiziun e da dretgira cumpetentas pon consultar
+organs dal post spezialisà sco expertas u sco experts en dumondas da la
+protecziun da las auas.
+
+Communicaziun
+
+Art. 39
+Sentenzias penalas, disposiziuns da refusa e disposiziuns da sistida ston er
+vegnir communitgadas al post spezialisà.
+
+IX.
+Ordinaziun
+executiva
+
+Aboliziun dal
+dretg vertent
+
+Disposiziuns
+transitoricas
+1. mancanza d'in
+plan general
+d'allontanament
+d'aua
+
+Disposiziuns finalas
+
+Art. 40
+Il cussegl grond relascha in'ordinaziun executiva tar questa lescha 3).
+Art. 41
+Cun l'entrada en vigur da questa lescha èn abolidas tut las prescripziuns
+che stattan en cuntradicziun cun ella, en spezial la lescha introductiva tar
+la lescha federala davart la protecziun da las auas encunter contaminaziun
+dals 4 d'october 1959 4).
+Art. 42
+2
+Uscheditg ch'ina vischnanca na dispona betg d'in plan general
+d'allontanament d'aua, procura ella, tenor las ordinaziuns dal post
+spezialisà, che l'aua persa nunsmerdada vegnia tractada suandantamain tut
+tenor las relaziuns localas:
+
+1) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
+
+CUL 2006, FUC 3326; entrà en vigur il 1. da schaner 2007
+2) CS 814.20
+3) DG 815.200
+4) CUL 1960, 93 e CUL 1995, 3411
 
 10
 
-CS 173.110
+1-1-2010
+
+Lescha chantunala davart la protecziun da las auas
+a)
+b)
+c)
+
+815.100
+
+sche las relaziuns idrologicas e geologicas permettan quai, duain ins
+la laschar sfundrar;
+sch'i n'è betg pussaivel da la laschar sfundrar, ston ins inducir ella
+avertamain u tras conducts per l'aua da plievgia en in'aua sur terra, e
+quai cun la permissiun da l'autoritad chantunala;
+sche naginas da las metodas da tractament menziunadas n'èn
+pussaivlas, po l'aua persa nunsmerdada vegnir manada en la serenera.
+
+Art. 43
+Las vischnancas procuran, a norma da la lescha federala 1), ch'ils disturbis 2. aua persa
+che
+da l'effect da lur serenera che derivan da l'aua persa nunsmerdada, che nunsmerdada
+resulta
+permanentamain
+resulta permanentamain, vegnian reparads.
+Art. 44
+Ils relaschs communals ston vegnir adattads a las novas prescripziuns 3. Adattaziun da
+relaschs
+entaifer 5 onns suenter l'entrada en vigur da questa lescha.
+communals
+Art. 45
+Questa lescha vegn messa en vigur 2) da la regenza suenter ch'ella è Entrada en vigur
+vegnida acceptada dal pievel.
+
+1) CS 814.20
+2) messa en vigur cun CR dal 1. da fanadur 1997 per il 1. d'october 1997
+
+1-1-2010
 
 11
-
-CS 814.20
-
-12
-
-DG 815.200
-
-13
-
-CUL 1960, 93 e CUL 1995, 3411
-
-14
-
-CS 814.20
-
-15
-
-Messa en vigur cun CR dal 1. da fanadur 1997 per il 1. d'october 1997.
