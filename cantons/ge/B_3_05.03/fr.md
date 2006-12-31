@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "B 3 05.03"
 title: "Règlement relatif aux documents d'identité"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/176363/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/176366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31506"
 format: "pdf"
 ---
 
 Règlement relatif aux documents d'identité
+(RDId)
 
 B 3 05.03
 
@@ -18,8 +19,8 @@ du 5 février 2003
 (Entrée en vigueur : 1 er janvier 2003)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur les documents d'identité des ressortissants suisses (LDI), du 22 juin 2001;
-vu l'ordonnance sur les documents d'identité des ressortissants suisses (OLDI), du 20 septembre 2002 (ci-après : ordonnance),
+vu la loi fédérale sur les documents d'identité des ressortissants suisses, du 22 juin 2001;
+vu l'ordonnance sur les documents d'identité des ressortissants suisses, du 20 septembre 2002 (ci-après : ordonnance),
 arrête :
 Art. 1 Définition
 Le passeport et la carte d'identité sont les deux types de document d'identité auxquels a droit tout citoyen suisse.
@@ -29,10 +30,10 @@ une demande d'établissement de document d'identité.
 Art. 3 Dépôt de la demande
 Tout citoyen suisse domicilié dans le canton désirant déposer une demande d'établissement de document d'identité doit, sauf dérogation exceptionnelle prévue à l'article 10 de
 l'ordonnance, se présenter en personne auprès de sa commune de domicile ou du service des passeports et de la nationalité et produire :
-a) pour les Genevois : livret de famille personnel ou des parents (ou duplicata) ou acte de famille ou acte d'origine ou certificat individuel d'état civil ; une photographie récente, de
-face et sans chapeau (format 4 x 6 cm), en noir et blanc ou en couleurs.
+a) pour les Genevois : livret de famille personnel ou des parents (ou duplicata) ou acte de famille ou acte d'origine ou certificat individuel d'état civil; une photographie récente, de
+face et sans chapeau (format 4 x 6 cm), en noir et blanc ou en couleurs;
 b) pour les Confédérés : livret de famille personnel ou des parents (ou duplicata) ou acte de famille ou certificat individuel d'état civil et attestation d'établissement ou de séjour
-ou, à défaut, attestation de résidence de l'office cantonal de la population ; une photographie récente, de face et sans chapeau (format 4 x 6 cm), en noir et blanc ou en couleurs.
+ou, à défaut, attestation de résidence de l'office cantonal de la population; une photographie récente, de face et sans chapeau (format 4 x 6 cm), en noir et blanc ou en couleurs.
 Art. 4 Autorité d'établissement
 L'autorité cantonale d'établissement des documents d'identité est le service des passeports et de la nationalité.
 Art. 5 Délivrance du document d'identité
@@ -55,6 +56,7 @@ Art. 10 Vol, perte ou destruction
 de la nationalité.
 2 La commune de domicile transmet la déclaration de vol, de perte ou de destruction au service des passeports et de la nationalité.
 3 Le service des passeports et de la nationalité annonce le vol, la perte ou la destruction du document d'identité au commissariat de police et au service cantonal des objets trouvés.
+4 Tous les documents ayant été déclarés perdus ou volés et retrouvés ne peuvent en aucun cas être réutilisés. Ils doivent impérativement être restitués pour être détruits. (2)
 Art. 11 Tarifs
 1 La commune de domicile ou le service des passeports et de la nationalité perçoivent les émoluments suivants :
 1. Passeport
@@ -87,14 +89,22 @@ b) enfants jusqu'à 18 ans
 
 63 F
 
+4. Passeports biométriques
+a) adultes, dès 18 ans révolus 200 F
+b) enfants jusqu'à 18 ans
+
+130 F
+
+Un émolument de 50 F pour l'enregistrement biométrique est en outre perçu par l'autorité compétente. (2)
 2 La moitié de la part des émoluments attribuée au canton est acquise à la commune de domicile, lorsque la demande de document d'identité est déposée auprès d'elle.
 Art. 12 Exonération
 1 Les personnes indigentes sont exonérées du paiement des taxes, moyennant la présentation d'une justification.
-2 Les cas non prévus par le présent règlement sont tranchés par le département des institutions.
+2 Les cas non prévus par le présent règlement sont tranchés par le département des institutions. (1)
 Art. 13 Recours
 Toute décision prise en application du présent règlement peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès son prononcé.
 Art. 14 Clause abrogatoire
 Le règlement relatif aux passeports et cartes d'identité, du 27 mars 1985, est abrogé.
+
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2003.
 
@@ -106,10 +116,20 @@ B 3 05.03
 
 R relatif aux documents d'identité
 
-Modification : néant
-
 Date d'adoption
-05.02.2003
 
 Entrée en vigueur
+
+05.02.2003
+
 01.01.2003
+
+28.02.2006
+13.12.2006
+
+28.02.2006
+01.01.2007
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (12)
+2. n. : 10/4, 11/1 ch. 4
