@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387"
 title: "Ordonnance du 28 août 1978 concernant la remise de moyens auxiliaires par l'assurance-vieillesse (OMAV)"
 short: "OMAV"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20030101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,20 +17,18 @@ par l’assurance-vieillesse
 831.135.1
 
 (OMAV)
-du 28 août 1978 (Etat le 3 décembre 2002)
+du 28 août 1978 (Etat le 27 décembre 2006)
 
 Le Département fédéral de l’intérieur,
-vu l’art. 66ter du règlement du 31 octobre 19471 sur l’assurance-vieillesse
-et survivants (RAVS),
+vu l’art. 66ter du règlement du 31 octobre 1947 sur l’assurance-vieillesse
+et survivants (RAVS)1,
 arrête:
-
 Art. 1
 
 Champ d’application
 
 La présente ordonnance définit le droit des assurés à l’octroi de moyens auxiliaires,
-conformément à l’art. 43ter de la loi fédérale sur l’assurance-vieillesse et survivants
-(LAVS)2.
+conformément à l’art. 43ter de la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants (LAVS)2.
 Art. 2
 
 Droit aux moyens auxiliaires3
@@ -51,8 +49,8 @@ Naissance et extinction du droit aux prestations
 
 Le droit aux prestations prend naissance au plus tôt le premier jour du mois pour
 lequel une rente de vieillesse est versée, mais au plus tard à l’âge de la retraite fixé à
-l’art. 21, al. 1, LAVS5.6 Il s’éteint lorsque les conditions dont dépend l’octroi ne
-sont plus remplies.
+l’art. 21, al. 1, LAVS5.6 Il s’éteint lorsque les conditions dont dépend l’octroi ne sont
+plus remplies.
 
 RO 1978 1387
 1
@@ -74,7 +72,6 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 11 sept. 2002, en vigueur depu
 1
 
 831.135.1
-
 Art. 47
 
 Assurance-vieillesse et survivants
@@ -84,33 +81,33 @@ ont déjà été accordés par l’AI
 
 Les bénéficiaires d’une rente de vieillesse domiciliés en Suisse qui bénéficient de
 moyens auxiliaires ou de contributions aux frais au sens des art. 21 et 21bis de la loi
-fédérale sur l’assurance-invalidité (LAI)8 au moment où ils peuvent prétendre une
-rente AVS, continuent d’avoir droit à ces prestations dans la même mesure, tant que
-les conditions qui présidaient à leur octroi sont remplies et autant que la présente
-ordonnance n’en dispose pas autrement. Pour le reste, les dispositions de l’assurance-invalidité relatives aux moyens auxiliaires sont applicables par analogie.
-Art. 5
+fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)8 au moment où ils peuvent
+prétendre une rente AVS, continuent d’avoir droit à ces prestations dans la même
+mesure, tant que les conditions qui présidaient à leur octroi sont remplies et autant
+que la présente ordonnance n’en dispose pas autrement. Pour le reste, les dispositions de l’assurance-invalidité relatives aux moyens auxiliaires sont applicables par
+analogie.
+Art. 59
 
 Conventions avec les fournisseurs de moyens auxiliaires
 
 L’Office fédéral des assurances sociales peut conclure avec les institutions d’aide à
 la vieillesse ou avec les fournisseurs de moyens auxiliaires, des conventions réglant
-la remise ou la location de ceux-ci.
-Art. 69
+la remise de ceux-ci.
+Art. 610
 
 Procédure
 
-1 Pour la procédure, les art. 65 à 79bis du règlement du 17 janvier 196110sur l’as-
+1 Pour la procédure, les art. 65 à 79bis du règlement du 17 janvier 1961 sur l’as-
 
-surance-invalidité (RAI) s’appliquent par analogie. La demande doit être adressée à
-la caisse de compensation qui est compétente pour verser la rente de vieillesse.
-2 Le droit à la prise en charge des frais de location d’un fauteuil roulant doit être
-annoncé à l’office AI compétent (art. 40 RAI). L’Office fédéral des assurances
-sociales peut édicter des règles de procédure spéciales sur la remise des fauteuils
-roulants à des personnes vivant dans des homes.11
-3 L’office AI examine le droit aux prestations. Si la demande est traitée selon la procédure simplifiée prévue par l’art. 51 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales12, il adresse une communication. Si une
+surance-invalidité (RAI)11 s’appliquent par analogie. La demande doit être adressée
+à la caisse de compensation qui est compétente pour verser la rente de vieillesse.
+2 ...12
+3 L’office AI examine le droit aux prestations. Si la demande est traitée selon la pro-
+
+cédure simplifiée prévue par l’art. 51 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales13, il adresse une communication. Si une
 décision doit être notifiée, cette tâche est du ressort de la caisse de compensation du
-canton où l’office AI a son siège.13
-4 ...14
+canton où l’office AI a son siège.14
+4 ...15
 
 7
 8
@@ -120,17 +117,18 @@ canton où l’office AI a son siège.13
 12
 13
 14
+15
 
 2
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 21 sept. 1982, en vigueur depuis le
 1er janv. 1983 (RO 1982 1930).
 RS 831.20
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 déc. 2006 (RO 2006 5765).
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 nov. 1985, en vigueur depuis le
 1er janv. 1986 (RO 1985 2007).
 RS 831.201
-Nouvelle teneur selon le ch. I de l’O du DFI du 25 mai 1992, en vigueur depuis le
-1er juillet 1992 (RO 1992 1249).
+Abrogé par le ch. I de l’O du DFI du 20 déc. 2006 (RO 2006 5765).
 RS 830.1
 Nouvelle teneur selon le ch. I de l’O du DFI du 11 sept. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3718).
@@ -140,36 +138,41 @@ Remise de moyens auxiliaires
 
 831.135.1
 
-Art. 715
+Art. 716
 Art. 8
 
 Modification d’une autre ordonnance
 
-L’ordonnance du 29 novembre 197616 concernant la remise de moyens auxiliaires
-par l’assurance-invalidité (OMA) est modifiée comme il suit:
+L’ordonnance du 29 novembre 1976 concernant la remise de moyens auxiliaires par
+l’assurance-invalidité (OMA)17 est modifiée comme il suit:
 Abréviation du titre:
 ...
-Annexe ch. 14.04:17
+Annexe ch. 14.04:18
 ...
 Art. 9
 
 Dispositions finales
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1979.
-2 à 4 ...18
+2 à 4 ...19
 
-Disposition finale de la modification du 25 mai 199219
+Disposition finale de la modification du 25 mai 199220
 La présente modification s’applique aux offices AI et aux caisses de compensation
-concernés dès l’entrée en vigueur de la loi cantonale d’introduction (disposition
-transitoire de la modification de la LAI du 22 mars 199120, en vigueur dès le
-1er janv. 1992).
+concernés dès l’entrée en vigueur de la loi cantonale d’introduction (disp. trans. de la
+modification de la LAI du 22 mars 199121, en vigueur dès le 1er janv. 1992).
 
-15
+Disposition transitoire de la modification du 20 décembre 200622
+Pour les fauteuils roulants loués avant le 1er janvier 2007, l’assurance prend en
+charge les frais aux conditions actuelles, mais au plus tard jusqu’au 31 décembre
+2007.
+
 16
 17
 18
 19
 20
+21
+22
 
 Abrogé par le ch. I de l’O du DFI du 13 nov. 1985 (RO 1985 2007).
 RS 831.232.51. Actuellement: OMAI. Les modifications mentionnées ci-dessous sont
@@ -178,6 +181,7 @@ Cette disposition a actuellement une nouvelle teneur.
 Abrogés par le ch. I de l’O du DFI du 25 mai 1992 (RO 1992 1249).
 RO 1992 1249
 RS 831.20 in fine
+RO 2006 5765
 
 3
 
@@ -185,7 +189,7 @@ RS 831.20 in fine
 
 Assurance-vieillesse et survivants
 
-Annexe21
+Annexe23
 (art. 2)
 
 Liste des moyens auxiliaires
@@ -251,13 +255,13 @@ Appareils orthophoniques après opération du larynx
 La prestation de l’assurance peut être revendiquée au maximum tous les
 cinq ans.
 
-21
+23
 
 4
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 9 oct. 1992, en vigueur depuis le
 1er janv. 1993 (RO 1992 2402). Mise à jour selon le ch. I des O du DFI du 6 nov. 1998
-(RO 1998 3023) et du 16 déc. 1999, en vigueur depuis le 1er fév. 2000 (RO 2000 615).
+(RO 1998 3023), du 16 déc. 1999 (RO 2000 615) et du 20 déc. 2006 (RO 2006 5765).
 
 Remise de moyens auxiliaires
 
@@ -271,8 +275,12 @@ Fauteuils roulants
 
 Fauteuils roulants sans moteur,
 lorsqu’il est probable qu’ils seront utilisés continuellement et durablement.
-L’assurance prend en charge la totalité des frais de location d’un fauteuil
-roulant.
+La contribution de l’assurance est de 900 francs et la prestation peut être
+revendiquée au maximum tous les cinq ans. La participation aux coûts
+pour un équipement spécial nécessité par l’invalidité s’élève à 1840 francs.
+Si, en plus, un coussin anti-escarres est nécessaire, la participation s’élève
+à 2200 francs. Les équipements spéciaux doivent être remis par des centres
+reconnus par l’Office fédéral des assurances sociales.
 
 11
 
@@ -282,9 +290,13 @@ Moyens auxiliaires pour handicapés de la vue
 
 Lunettes-loupes,
 destinées aux assurés gravement handicapés de la vue qui ne peuvent lire
-que par ce moyen.
-La prestation de l’assurance peut être revendiquée au maximum tous les
-cinq ans.
+que par ce moyen. L’assurance participe aux coûts à raison de 590 francs
+au plus pour des lunettes loupes monoculaires, de 900 francs au plus pour
+des lunettes loupes binoculaires, de 1334 francs au plus pour des téléloupes
+monoculaires et de 2048 francs au plus pour des téléloupes binoculaires.
+La prestation peut être revendiquée au maximum tous les cinq ans, à moins
+que des raisons médicales ne justifient un nouvel achat avant l’expiration
+de ce délai.
 
 5
 
