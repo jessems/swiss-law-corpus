@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG)"
 short: "MSchG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 232.11
 
 (Markenschutzgesetz, MSchG)
-vom 28. August 1992 (Stand am 21. Dezember 2004)
+vom 28. August 1992 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung1,2
@@ -89,7 +89,8 @@ mit einer älteren Marke identisch und für die gleichen Waren oder Dienstleistu
 
 b.
 
-mit einer älteren Marke identisch und für gleichartige Waren oder Dienstleistungen bestimmt sind, so dass sich daraus eine Verwechslungsgefahr ergibt;
+mit einer älteren Marke identisch und für gleichartige Waren oder Dienstleistungen bestimmt sind, so dass sich daraus eine Verwechslungsgefahr
+ergibt;
 
 c.
 
@@ -137,7 +138,6 @@ Priorität nach der Pariser Verbandsübereinkunft
 1 Ist eine Marke erstmals in einem anderen Mitgliedstaat der Pariser Verbandsüber-
 
 einkunft5 oder mit Wirkung für einen solchen Staat vorschriftsgemäss hinterlegt
-worden, so kann der Hinterleger oder sein Rechtsnachfolger für die Hinterlegung der
 4
 5
 
@@ -150,6 +150,7 @@ Markenschutzgesetz
 
 232.11
 
+worden, so kann der Hinterleger oder sein Rechtsnachfolger für die Hinterlegung der
 gleichen Marke in der Schweiz das Datum der Ersthinterlegung beanspruchen,
 sofern die Hinterlegung in der Schweiz innerhalb von sechs Monaten nach der Ersthinterlegung erfolgt.
 2 Die Ersthinterlegung in einem Staat, welcher der Schweiz Gegenrecht hält, hat die
@@ -185,9 +186,10 @@ Art. 10
 Gültigkeitsdauer und Verlängerung der Eintragung
 
 1 Die Eintragung ist während zehn Jahren vom Hinterlegungsdatum an gültig.
-2 Die Eintragung wird jeweils um zehn Jahre verlängert, wenn ein Verlängerungsan-
+2 Die Eintragung wird jeweils um zehn Jahre verlängert, wenn ein Verlängerungs-
 
-trag vorliegt und die in der Verordnung dafür vorgesehenen Gebühren bezahlt sind.9
+antrag vorliegt und die in der Verordnung dafür vorgesehenen Gebühren bezahlt
+sind.9
 
 6
 7
@@ -290,7 +292,7 @@ unter dem Zeichen Waren ein- oder auszuführen;
 
 e.
 
-das Zeichen auf Geschäftspapieren, in der Werbung oder sonstwie im
+das Zeichen auf Geschäftspapieren, in der Werbung oder sonst wie im
 geschäftlichen Verkehr zu gebrauchen.
 
 3 Diese Ansprüche stehen dem Markeninhaber auch gegenüber Nutzungsberechtig-
@@ -342,9 +344,9 @@ sie beansprucht wird, ganz oder teilweise übertragen.
 
 Gewerblicher Rechtsschutz
 
-3 Klagen nach diesem Gesetz können bis zur Eintragung der Übertragung im Regi-
+3 Klagen nach diesem Gesetz können bis zur Eintragung der Übertragung im Regis-
 
-ster gegen den bisherigen Inhaber gerichtet werden.
+ter gegen den bisherigen Inhaber gerichtet werden.
 4 Ohne gegenteilige Vereinbarung werden mit der Übertragung eines Unternehmens
 
 auch seine Marken übertragen.
@@ -459,7 +461,7 @@ Frist Abhilfe, so ist die Eintragung der Marke nach Ablauf dieser Frist nichtig.
 13
 
 Ausdruck gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 1028 1030; BBl 1996 II 1425). Diese Änderung wird im ganzen Erlass
+(AS 1997 1028 1030; BBl 1996 II 1425). Diese Änd. wird im ganzen Erlass
 berücksichtigt.
 
 7
@@ -499,7 +501,8 @@ die Wiedergabe der Marke;
 
 c.
 
-das Verzeichnis der Waren oder Dienstleistungen, für welche die Marke beansprucht wird.
+das Verzeichnis der Waren oder Dienstleistungen, für welche die Marke
+beansprucht wird.
 
 3 Für die Hinterlegung müssen die in der Verordnung dafür vorgesehenen Gebühren
 
@@ -614,24 +617,11 @@ c.
 die Eintragung durch ein rechtskräftiges richterliches Urteil nichtig erklärt
 wird.
 
-4. Abschnitt: Beschwerde an die Rekurskommission
+4. Abschnitt:16 ...
 Art. 36
-1 Verfügungen
-
-des Institutes in Markensachen können mit Beschwerde bei der
-Rekurskommission für geistiges Eigentum angefochten werden.
-
-2 Der gleiche Beschwerdeweg gilt für Verfügungen des Eidgenössischen Amtes für
-
-das Handelsregister über die Unzulässigkeit einer Firmenbezeichnung und des
-Namens von Vereinen oder Stiftungen.
-3 Die
-
-Rekurskommission entscheidet im Rahmen des Widerspruchsverfahrens
-(Art. 31 ff.) endgültig.
 
 5. Abschnitt:
-Register, Veröffentlichungen und elektronischer Behördenverkehr16
+Register, Veröffentlichungen und elektronischer Behördenverkehr17
 Art. 37
 
 Führung des Registers
@@ -660,33 +650,40 @@ d.
 die Löschung von Markeneintragungen (Art. 35).
 
 2 Der Bundesrat legt fest, welche weiteren Eintragungen veröffentlicht werden.
-3 Das Institut bestimmt das Publikationsorgan.17
-
-16
-
-10
-
-Fassung gemäss Anhang Ziff. 4 des BG vom 19. Dez. 2003 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
-
-Markenschutzgesetz
+3 Das Institut bestimmt das Publikationsorgan.18
 
 Art. 39
-
-232.11
 
 Öffentlichkeit des Registers; Akteneinsicht
 
 1 Jede Person kann in das Register Einsicht nehmen, über dessen Inhalt Auskünfte
 
 einholen und Auszüge verlangen.
+
+16
+17
+18
+
+10
+
+Aufgehoben durch Anhang Ziff. 21 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 4 des BG vom 19. Dez. 2003 über die elektronische
+Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+Fassung gemäss Anhang Ziff. II 3 des Designgesetzes vom 5. Okt. 2001, in Kraft seit
+1. Juli 2002 (SR 232.12).
+
+Markenschutzgesetz
+
+232.11
+
 2 Sie hat zudem das Recht, in das Aktenheft eingetragener Marken Einsicht zu neh-
 
 men.
 3 Der Bundesrat regelt die Fälle, in denen schon vor der Eintragung Einsicht in das
 
 Aktenheft gewährt wird.
-Art. 4018
+Art. 4019
 
 Elektronischer Behördenverkehr
 
@@ -710,26 +707,30 @@ elektronisch veröffentlicht werden.
 Art. 41
 1 Weist das Institut in Markensachen ein Gesuch zurück, weil eine Frist versäumt
 
-wurde, so kann der Gesuchsteller schriftlich die Weiterbehandlung beantragen.
-Vorbehalten bleibt Artikel 24 Absatz 1 des Verwaltungsverfahrensgesetzes vom
-20. Dezember 196819.
+wurde, so kann der Gesuchsteller die Weiterbehandlung beantragen.20 Vorbehalten
+bleibt Artikel 24 Absatz 1 des Verwaltungsverfahrensgesetzes vom 20. Dezember
+196821.
 2 Der Antrag muss innerhalb von zwei Monaten, nachdem der Gesuchsteller von der
 
 Fristversäumnis Kenntnis erhalten hat, spätestens jedoch innerhalb von sechs Monaten nach Ablauf der versäumten Frist eingereicht werden; innerhalb dieser Frist
 müssen zudem die unterbliebene Handlung vollständig nachgeholt und die in der
-Verordnung dafür vorgesehenen Gebühren bezahlt werden.20
-17
-18
+Verordnung dafür vorgesehenen Gebühren bezahlt werden.22
+3 Wird dem Antrag entsprochen, so wird dadurch der Zustand hergestellt, der bei
+
+rechtzeitiger Handlung eingetreten wäre.
 
 19
-20
 
-Fassung gemäss Anhang Ziff. II 3 des Designgesetzes vom 5. Okt. 2001, in Kraft seit
-1. Juli 2002 (SR 232.12).
+20
+21
+22
+
 Aufgehoben durch Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben
 des Eidgenössischen Instituts für Geistiges Eigentum (SR 172.010.31). Fassung gemäss
 Anhang Ziff. 4 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit
 1. Jan. 2005 (SR 943.03).
+Fassung gemäss Anhang Ziff. 21 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 172.021
 Fassung gemäss Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben
 des Eidgenössischen Instituts für Geistiges Eigentum, in Kraft seit 1. Jan. 1996
@@ -741,9 +742,6 @@ des Eidgenössischen Instituts für Geistiges Eigentum, in Kraft seit 1. Jan. 19
 
 Gewerblicher Rechtsschutz
 
-3 Wird dem Antrag entsprochen, so wird dadurch der Zustand hergestellt, der bei
-
-rechtzeitiger Handlung eingetreten wäre.
 4 Die Weiterbehandlung ist ausgeschlossen bei Versäumnis:
 
 a.
@@ -771,24 +769,27 @@ Art. 43
 1 Ausser in den in diesem Gesetz genannten Fällen sind Gebühren zu entrichten für
 
 Amtshandlungen, die durch einen besonderen Antrag veranlasst werden.
-2 ...21
+2 ...23
 
-4. Kapitel:22 Internationale Markenregistrierung
+4. Kapitel:24 Internationale Markenregistrierung
 Art. 44
 
 Anwendbares Recht
 
 1 Dieses Kapitel gilt für internationale Registrierungen nach dem Madrider Abkom-
 
-men vom 14. Juli 196723 über die internationale Registrierung von Marken (Madrider Markenabkommen) und dem Protokoll vom 27. Juni 198924 zum Madrider
+men vom 14. Juli 196725 über die internationale Registrierung von Marken (Madrider Markenabkommen) und dem Protokoll vom 27. Juni 198926 zum Madrider
 Abkommen über die internationale Registrierung von Marken (Madrider Protokoll),
 die durch Vermittlung des Instituts veranlasst werden oder die für die Schweiz
 wirksam sind.
+2 Die übrigen Bestimmungen dieses Gesetzes gelten, soweit sich aus dem Madrider
 
-21
-22
+Markenabkommen, aus dem Madrider Protokoll oder aus diesem Kapitel nichts
+anderes ergibt.
 23
 24
+25
+26
 
 12
 
@@ -801,13 +802,9 @@ SR 0.232.112.4
 
 Markenschutzgesetz
 
-232.11
-
-2 Die übrigen Bestimmungen dieses Gesetzes gelten, soweit sich aus dem Madrider
-
-Markenabkommen, aus dem Madrider Protokoll oder aus diesem Kapitel nichts
-anderes ergibt.
 Art. 45
+
+232.11
 
 Gesuche um Registrierungen im internationalen Register
 
@@ -815,8 +812,8 @@ Gesuche um Registrierungen im internationalen Register
 
 a.
 
-die internationale Registrierung einer Marke, wenn die Schweiz Ursprungsland im Sinne von Artikel 1 Absatz 3 des Madrider Markenabkommens25
-oder von Artikel 2 Absatz 1 des Madrider Protokolls26 ist;
+die internationale Registrierung einer Marke, wenn die Schweiz Ursprungsland im Sinne von Artikel 1 Absatz 3 des Madrider Markenabkommens27
+oder von Artikel 2 Absatz 1 des Madrider Protokolls28 ist;
 
 b.
 
@@ -852,10 +849,6 @@ Eintragungsgesuch
 1 Eine internationale Registrierung kann in ein nationales Eintragungsgesuch umge-
 
 wandelt werden, wenn:
-
-25
-26
-
 a.
 
 das Gesuch innerhalb von drei Monaten nach Löschung der internationalen
@@ -868,18 +861,10 @@ Marke betreffen;
 
 c.
 
-die im Gesuch aufgeführten Waren und Dienstleistungen in bezug auf die
+die im Gesuch aufgeführten Waren und Dienstleistungen in Bezug auf die
 Schutzwirkung für die Schweiz tatsächlich von der internationalen Registrierung erfasst waren;
 
-SR 0.232.112.3
-SR 0.232.112.4
-
-13
-
-232.11
 d.
-
-Gewerblicher Rechtsschutz
 
 das nationale Eintragungsgesuch den übrigen Vorschriften dieses Gesetzes
 entspricht.
@@ -887,6 +872,17 @@ entspricht.
 2 Widersprüche gegen die Eintragung von Marken, die nach Absatz 1 hinterlegt
 
 wurden, sind unzulässig.
+27
+28
+
+SR 0.232.112.3
+SR 0.232.112.4
+
+13
+
+232.11
+
+Gewerblicher Rechtsschutz
 
 2. Titel: Herkunftsangaben
 Art. 47
@@ -935,18 +931,13 @@ lich die Einhaltung ortsüblicher oder am Ort vorgeschriebener Herstellungsgrund
 
 betreffenden Waren zu bestimmen; entspricht eine Herkunftsangabe den Usanzen, so
 wird ihre Richtigkeit vermutet.
-
-14
-
-Markenschutzgesetz
-
 Art. 49
-
-232.11
 
 Herkunft von Dienstleistungen
 
 1 Die Herkunft einer Dienstleistung bestimmt sich nach:
+
+14
 
 a.
 
@@ -961,6 +952,10 @@ c.
 
 dem Wohnsitz der Personen, welche die tatsächliche Kontrolle über die
 Geschäftspolitik und Geschäftsführung ausüben.
+
+Markenschutzgesetz
+
+232.11
 
 2 Zusätzlich kann die Erfüllung weiterer Voraussetzungen verlangt werden, nament-
 
@@ -1003,13 +998,6 @@ Klage auf Übertragung der Marke
 2 Der Anspruch erlischt zwei Jahre nach Veröffentlichung der Eintragung oder nach
 
 Wegfall der Zustimmung des Markeninhabers gemäss Artikel 4.
-
-15
-
-232.11
-
-Gewerblicher Rechtsschutz
-
 Art. 54
 
 Mitteilung von Urteilen
@@ -1023,6 +1011,12 @@ Leistungsklage
 1 Wer in seinem Recht an der Marke oder an einer Herkunftsangabe verletzt oder
 
 gefährdet wird, kann vom Richter verlangen:
+15
+
+232.11
+
+Gewerblicher Rechtsschutz
+
 a.
 
 eine drohende Verletzung zu verbieten;
@@ -1036,7 +1030,7 @@ c.
 den Beklagten zu verpflichten, die Herkunft der in seinem Besitz befindlichen, widerrechtlich mit der Marke oder der Herkunftsangabe versehenen
 Gegenstände anzugeben.
 
-2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht27 auf Schadenersatz,
+2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht29 auf Schadenersatz,
 auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
 3 Als
 
@@ -1074,26 +1068,32 @@ Beklagten befinden.
 
 machen ist oder ob die Gegenstände unbrauchbar zu machen, zu vernichten oder in
 einer bestimmten Weise zu verwenden sind.
+Art. 58
 
-27
+Einzige kantonale Instanz30
+
+1–2 ...31
+3 Die Kantone bezeichnen das Gericht, das für das ganze Kantonsgebiet als einzige
+
+Instanz für Zivilklagen zuständig ist.
+
+29
+30
+31
 
 16
 
 SR 220
+Fassung gemäss Anhang Ziff. 10 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
+seit 1. Jan. 2001 (SR 272).
+Aufgehoben durch Anhang Ziff. 10 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
 
 Markenschutzgesetz
 
-Art. 58
+Art. 59
 
 232.11
-
-Einzige kantonale Instanz28
-
-1–2 ...29
-3 Die Kantone bezeichnen das Gericht, das für das ganze Kantonsgebiet als einzige
-
-Instanz für Zivilklagen zuständig ist.
-Art. 59
 
 Vorsorgliche Massnahmen
 
@@ -1106,8 +1106,8 @@ Anordnung vorsorglicher Massnahmen beantragen.
 
 rung, zur Ermittlung der Herkunft widerrechtlich mit der Marke oder der Herkunftsangabe versehener Gegenstände, zur Wahrung des bestehenden Zustandes oder zur
 vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen anordnet.
-3 ...30
-4 Im übrigen gelten die Artikel 28c–28f des Zivilgesetzbuches31 sinngemäss.
+3 ...32
+4 Im übrigen gelten die Artikel 28c–28f des Zivilgesetzbuches33 sinngemäss.
 
 Art. 60
 
@@ -1117,7 +1117,7 @@ Der Richter kann auf Antrag der obsiegenden Partei anordnen, dass das Urteil auf
 Kosten der anderen Partei veröffentlicht wird. Er bestimmt Art und Umfang der
 Veröffentlichung.
 
-2. Kapitel: Strafbestimmungen
+2. Kapitel: Strafbestimmungen34
 Art. 61
 
 Markenrechtsverletzung
@@ -1126,12 +1126,6 @@ Markenrechtsverletzung
 
 bis zu 100 000 Franken bestraft, wer vorsätzlich das Markenrecht eines anderen
 verletzt, indem er:
-
-28
-29
-30
-31
-
 a.
 
 sich die Marke des anderen anmasst oder diese nachmacht oder nachahmt;
@@ -1141,27 +1135,29 @@ b.
 unter der angemassten, nachgemachten oder nachgeahmten Marke Waren in
 Verkehr setzt oder Dienstleistungen erbringt, solche Waren oder Dienstleistungen anbietet oder für sie wirbt.
 
-Fassung gemäss Anhang Ziff. 10 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 272).
-Aufgehoben durch Anhang Ziff. 10 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-Aufgehoben durch Anhang Ziff. 10 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-SR 210
-
-17
-
-232.11
-
-Gewerblicher Rechtsschutz
-
 2 Ebenso wird auf Antrag des Verletzten bestraft, wer sich weigert, die Herkunft von
 
 Gegenständen anzugeben, die mit einer angemassten, nachgemachten oder nachgeahmten Marke versehen sind und sich in seinem Besitz befinden.
 3 Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe
 ist Gefängnis und Busse bis zu 100 000 Franken.
 
+32
+33
+34
+
+Aufgehoben durch Anhang Ziff. 10 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+SR 210
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+17
+
+232.11
 Art. 62
+
+Gewerblicher Rechtsschutz
 
 Betrügerischer Markengebrauch
 
@@ -1211,9 +1207,6 @@ Gebrauch unzutreffender Herkunftsangaben
 1 Auf Antrag des Verletzten wird mit Gefängnis bis zu einem Jahr oder mit Busse
 
 bis zu 100 000 Franken bestraft, wer vorsätzlich:
-
-18
-
 a.
 
 eine unzutreffende Herkunftsangabe gebraucht;
@@ -1223,11 +1216,7 @@ b.
 eine mit einer unzutreffenden Herkunftsangabe verwechselbare Bezeichnung
 gebraucht;
 
-Markenschutzgesetz
-
 c.
-
-232.11
 
 eine Täuschungsgefahr schafft, indem er einen Namen, eine Adresse oder
 eine Marke im Zusammenhang mit Waren oder Dienstleistungen fremder
@@ -1236,7 +1225,13 @@ Herkunft gebraucht.
 2 Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe
 ist Gefängnis und Busse bis zu 100 000 Franken.
 
+18
+
+Markenschutzgesetz
+
 Art. 65
+
+232.11
 
 Widerhandlungen betreffend das Produzentenkennzeichen
 
@@ -1263,12 +1258,12 @@ Widerhandlungen in Geschäftsbetrieben
 
 Bei Widerhandlungen in Geschäftsbetrieben, durch Untergebene, Beauftragte oder
 Vertreter gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom
-22. März 197432.
+22. März 197435.
 Art. 68
 
 Einziehung im Strafverfahren
 
-Artikel 58 des Strafgesetzbuches33 ist anwendbar; der Richter kann jedoch ungeachtet des Absatzes 2 dieser Bestimmung anordnen, dass ein widerrechtlich mit einer
+Artikel 58 des Strafgesetzbuches36 ist anwendbar; der Richter kann jedoch ungeachtet des Absatzes 2 dieser Bestimmung anordnen, dass ein widerrechtlich mit einer
 Marke oder einer Herkunftsangabe versehener Gegenstand als Ganzes einzuziehen
 ist.
 Art. 69
@@ -1282,20 +1277,20 @@ Art. 70
 
 Anzeige verdächtiger Sendungen
 
-Die Zollverwaltung ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder einen nach Artikel 56 klageberechtigten Berufs- oder Wirt32
-33
+Die Zollverwaltung ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder einen nach Artikel 56 klageberechtigten Berufs- oder Wirtschaftsverband auf bestimmte Sendungen aufmerksam zu machen, wenn der Verdacht besteht, dass widerrechtlich mit einer Marke oder einer Herkunftsangabe versehene Waren ein- oder ausgeführt werden sollen.
+
+35
+36
 
 SR 313.0
-SR 311.0
+SR 311.0. Heute: Art. 69.
 
 19
 
 232.11
+Art. 71
 
 Gewerblicher Rechtsschutz
-
-schaftsverband auf bestimmte Sendungen aufmerksam zu machen, wenn der Verdacht besteht, dass widerrechtlich mit einer Marke oder einer Herkunftsangabe versehene Waren ein- oder ausgeführt werden sollen.
-Art. 71
 
 Antrag auf Hilfeleistung
 
@@ -1321,21 +1316,26 @@ Marke oder einer Herkunftsangabe versehen ist, so teilt sie dies dem Antragstell
 mit.
 2 Die Zollverwaltung behält die betreffenden Waren bis zu zehn Arbeitstagen vom
 
-Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.34
+Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.37
 2bis In begründeten Fällen kann die Zollverwaltung die betreffenden Waren während
-höchstens zehn weiteren Arbeitstagen zurückbehalten.35
+höchstens zehn weiteren Arbeitstagen zurückbehalten.38
 2ter Ist durch das Zurückbehalten von Waren ein Schaden zu befürchten, so kann die
 
 Zollverwaltung das Zurückbehalten von einer angemessenen Sicherheitsleistung des
-Antragstellers abhängig machen.36
+Antragstellers abhängig machen.39
 3 Der Antragsteller muss den durch das Zurückbehalten von Waren entstandenen
 
 Schaden ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder
 sich als unbegründet erweisen.
 
-34
-35
-36
+4. Titel: Schlussbestimmungen
+1. Kapitel: Vollzug
+Art. 73
+Der Bundesrat erlässt die Ausführungsbestimmungen.
+
+37
+38
+39
 
 20
 
@@ -1350,43 +1350,51 @@ Markenschutzgesetz
 
 232.11
 
-4. Titel: Schlussbestimmungen
-1. Kapitel: Vollzug
-Art. 73
-Der Bundesrat erlässt die Ausführungsbestimmungen.
-
 2. Kapitel: Aufhebung und Änderung von Bundesrecht
 Art. 74
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 26. September 189037 betreffend den Schutz der Fabrik- und
+Das Bundesgesetz vom 26. September 189040 betreffend den Schutz der Fabrik- und
 Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen
 Auszeichnungen wird aufgehoben. Jedoch ist Artikel 16bis Absatz 2 bis zum Inkrafttreten von Artikel 36 dieses Gesetzes weiterhin anwendbar.
 Art. 75
 
 Änderung bisherigen Rechts
 
-1. Das Bundesrechtspflegegesetz vom 16. Dezember 194338
-wird wie folgt geändert:
+1. Das Bundesrechtspflegegesetz vom 16. Dezember 194341 wird wie folgt geändert:
 Art 100 Einleitungssatz und Bst. w
 ...
-2. Das Bundesgesetz vom 20. Juni 193339 über die Kontrolle des Verkehrs
-mit Edelmetallen und Edelmetallwaren wird wie folgt geändert:
+2. Das Bundesgesetz vom 20. Juni 193342 über die Kontrolle des Verkehrs mit
+Edelmetallen und Edelmetallwaren wird wie folgt geändert:
 Titel
-Beifügen des Kurztitels und der Abkürzung
 ...
 Art. 10
 ...
 Art. 12 Abs. 1bis und Abs. 2 erster Satz
 ...
+Art. 22 Abs. 1
+...
 
-37
-38
-39
+40
+41
+
+42
 
 [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1988 1776 Anhang Ziff. I Bst. e]
-SR 173.110. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
+Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
+1992 288 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508
+Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6
+2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang
+Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang
+Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35
+1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543
+Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
+Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
 SR 941.31. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 21
@@ -1395,8 +1403,6 @@ SR 941.31. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Gewerblicher Rechtsschutz
 
-Art. 22 Abs. 1
-...
 Art. 22a
 ...
 Art. 47
@@ -1405,7 +1411,7 @@ Art. 44–46 und 48–50
 ...
 3. Der Ausdruck «Fabrik- und Handelsmarken» wird in sämtlichen Erlassen durch
 «Marken» ersetzt; davon ausgenommen sind die Artikel 1 und 2 des Bundesgesetzes
-vom 5. Juni 193140 zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
+vom 5. Juni 193143 zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
 
 3. Kapitel: Übergangsbestimmungen
 Art. 76
@@ -1416,10 +1422,6 @@ Hinterlegte oder eingetragene Marken
 
 unterstehen von diesem Zeitpunkt an dem neuen Recht.
 2 Davon abweichend gelten jedoch folgende Bestimmungen:
-
-40
-
-22
 
 a.
 
@@ -1444,13 +1446,7 @@ e.
 Die erste Verlängerung der Eintragung von Kollektivmarken unterliegt den
 gleichen Formvorschriften wie eine Hinterlegung.
 
-SR 232.21
-
-Markenschutzgesetz
-
 Art. 77
-
-232.11
 
 Bisher nicht eintragbare Marken
 
@@ -1463,6 +1459,16 @@ Gebrauchspriorität
 1 Wer eine Marke vor dem Inkrafttreten dieses Gesetzes auf Waren oder deren Ver-
 
 packung oder zur Kennzeichnung von Dienstleistungen zuerst gebraucht hat, ist
+43
+
+22
+
+SR 232.21
+
+Markenschutzgesetz
+
+232.11
+
 gegenüber dem ersten Hinterleger besser berechtigt, sofern er die Marke innerhalb
 von zwei Jahren nach Inkrafttreten dieses Gesetzes hinterlegt und zugleich den Zeitpunkt angibt, in dem die Marke in Gebrauch genommen wurde.
 2 Widersprüche gegen die Eintragung von Marken, die nach Absatz 1 hinterlegt
@@ -1474,11 +1480,11 @@ Art. 79
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 199341.
-Art. 36: 1 Januar 199442.
+Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 199344
+Art. 36: 1. Januar 199445
 
-41
-42
+44
+45
 
 BRB vom 23. Dez. 1992 (AS 1992 295)
 V vom 26. April 1993 (SR 232.110)

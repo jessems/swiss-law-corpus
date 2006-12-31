@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Legge federale del 28 agosto 1992 sulla protezione dei marchi e delle indicazioni di provenienza (Legge sulla protezione dei marchi, LPM)"
 short: "LPM"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di provenienza
 232.11
 
 (Legge sulla protezione dei marchi, LPM)
-del 28 agosto 1992 (Stato 21 dicembre 2004)
+del 28 agosto 1992 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 64bis della Costituzione federale1,2
@@ -332,7 +332,10 @@ titolare fino alla registrazione del trasferimento.
 4 Salvo convenzione contraria, il trasferimento dell’azienda implica il trasferimento
 
 del relativo diritto al marchio.
-Art. 17a12 Divisione della domanda o della registrazione
+Art. 17a12
+
+Divisione della domanda o della registrazione
+
 1 Il titolare del marchio può chiedere per scritto in ogni tempo la divisione della regi-
 
 strazione o della domanda di registrazione.
@@ -457,12 +460,11 @@ Art. 28
 Deposito
 
 1 Chiunque può depositare un marchio.
-2 Per il deposito si deve inviare all’Istituto:
 
 13
 
 Nuovo termine giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997
-(RU 1997 1028 1030; FF 1996 II 1273). Di detta modificazione è stato tenuto conto in
+(RU 1997 1028 1030; FF 1996 II 1273). Di detta modifica è stato tenuto conto in
 tutto il presente testo.
 
 7
@@ -470,6 +472,8 @@ tutto il presente testo.
 232.11
 
 Proprietà industriale
+
+2 Per il deposito si deve inviare all’Istituto:
 
 a.
 
@@ -534,10 +538,7 @@ Opposizione
 1 Il titolare di un marchio anteriore può opporsi ad una nuova registrazione in virtù
 
 dell’articolo 3 capoverso 1.
-2 L’opposizione deve essere motivata e inviata per scritto all’Istituto entro tre mesi
 
-dalla pubblicazione della registrazione. La tassa di opposizione deve essere pagata
-durante questo medesimo termine.
 14
 
 15
@@ -552,9 +553,13 @@ dell’Istituto federale della proprietà intellettuale (RS 172.010.31).
 
 Protezione dei marchi e delle indicazioni di provenienza – LF
 
-Art. 32
-
 232.11
+
+2 L’opposizione deve essere motivata e inviata per scritto all’Istituto entro tre mesi
+
+dalla pubblicazione della registrazione. La tassa di opposizione deve essere pagata
+durante questo medesimo termine.
+Art. 32
 
 Plausibilità dell’uso
 
@@ -588,18 +593,13 @@ c.
 
 la registrazione è dichiarata nulla con decisione giudiziale cresciuta in giudicato.
 
-Sezione 4: Rimedi giuridici
+Sezione 4:16 ...
 Art. 36
-1 Le decisioni dell’Istituto in materia di marchi possono essere impugnate davanti
 
-alla Commissione di ricorso in materia di proprietà intellettuale.
-2 Lo stesso rimedio giuridico è dato contro le decisioni dell’Istituto federale del
+16
 
-registro di commercio relative all’inammissibilità di una denominazione dell’azienda
-e del nome di associazioni o fondazioni.
-3 La Commissione di ricorso statuisce definitivamente nell’ambito della procedura di
-
-opposizione (art. 31 segg.).
+Abrogata dal n. 21 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 
 9
 
@@ -608,7 +608,7 @@ opposizione (art. 31 segg.).
 Proprietà industriale
 
 Sezione 5:
-Registro, pubblicazioni e comunicazione elettronica con le autorità16
+Registro, pubblicazioni e comunicazione elettronica con le autorità17
 Art. 37
 
 Tenuta del registro
@@ -637,7 +637,7 @@ d.
 la cancellazione della registrazione del marchio (art. 35).
 
 2 Il Consiglio federale fissa quali altre iscrizioni debbano essere pubblicate.
-3 L’Istituto designa l’organo di pubblicazione.17
+3 L’Istituto designa l’organo di pubblicazione.18
 
 Art. 39
 
@@ -650,7 +650,7 @@ ottenere estratti.
 3 Il Consiglio federale fissa i casi nei quali il fascicolo può essere consultato prima
 
 della registrazione del marchio.
-Art. 4018
+Art. 4019
 
 Comunicazione elettronica con le autorità
 
@@ -665,19 +665,19 @@ giustizia federale.
 procedura elettronica di richiamo; esso può esigere una rimunerazione per questo
 servizio.
 
-16
 17
 18
+19
 
 10
 
-Nuovo testo giusta il n. 4 dell'all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore
+Nuovo testo giusta il n. 4 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore
 dal 1° gen. 2005 (RS 934.03).
 Nuovo testo giusta il n. II 3 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal
 1° lug. 2002 (RS 232.12).
 Abrogato dal n. 2 dell’app. alla LF del 24 mar. 1995 sullo statuto e sui compiti
 dell’Istituto federale della proprietà intellettuale (RS 172.010.31). Nuovo testo giusta il
-n. 4 dell'all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005
+n. 4 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005
 (RS 934.03).
 
 Protezione dei marchi e delle indicazioni di provenienza – LF
@@ -694,13 +694,14 @@ Proseguimento della procedura in caso d’inosservanza dei termini
 Art. 41
 1 Se l’Istituto respinge una domanda in materia di marchi perché non è stato osser-
 
-vato un termine, il richiedente può chiedere per scritto il proseguimento della procedura. È fatto salvo l’articolo 24 capoverso 1 della legge federale del 20 dicembre
-196819 sulla procedura amministrativa.
+vato un termine, il richiedente può chiedere il proseguimento della procedura.20 È
+fatto salvo l’articolo 24 capoverso 1 della legge federale del 20 dicembre 196821
+sulla procedura amministrativa.
 2 La domanda dev’essere presentata entro due mesi a contare dal momento in cui il
 
 richiedente ha avuto conoscenza dell’inosservanza del termine, ma al più tardi sei
 mesi dopo lo scadere del termine inosservato; entro lo stesso termine dev’essere
-compiuto integralmente l’atto omesso e devono essere versate le tasse previste nell’ordinanza.20
+compiuto integralmente l’atto omesso e devono essere versate le tasse previste nell’ordinanza.22
 3 L’accettazione della richiesta reintegra la situazione che sarebbe risultata dal com-
 
 pimento tempestivo dell’atto.
@@ -727,9 +728,12 @@ e non ha né sede né domicilio in Svizzera deve designare un rappresentante ivi
 
 se.
 
-19
 20
+21
+22
 
+Nuovo testo giusta il n. 21 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 172.021
 Nuovo testo giusta il n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui
 compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996
@@ -746,22 +750,22 @@ Art. 43
 1 Oltre alle tasse previste dalla presente legge, devono essere versate tasse per le pre-
 
 stazioni compiute dall’Istituto in seguito a una domanda speciale.
-2 ...21
+2 ...23
 
 Capitolo 4: Registrazione internazionale dei marchi
-Art. 4422
+Art. 4424
 
 Diritto applicabile
 
 1 Il presente capitolo si applica alle registrazioni internazionali ai sensi dell’Accordo
 
-di Madrid del 14 luglio 196723 per la registrazione internazionale dei marchi (Accordo di Madrid) e del Protocollo relativo all’Accordo di Madrid per la registrazione
-internazionale dei marchi del 27 giugno 198924 (Protocollo di Madrid) effettuate
+di Madrid del 14 luglio 196725 per la registrazione internazionale dei marchi (Accordo di Madrid) e del Protocollo relativo all’Accordo di Madrid per la registrazione
+internazionale dei marchi del 27 giugno 198926 (Protocollo di Madrid) effettuate
 tramite l’Istituto o che esplicano effetto in Svizzera.
 2 Le altre disposizioni della presente legge sono applicabili, salvo che l’Accordo di
 
 Madrid o il Protocollo di Madrid o il presente capitolo non dispongano altrimenti.
-Art. 4525
+Art. 4527
 
 Domande di registrazione nel registro internazionale
 
@@ -769,8 +773,8 @@ Domande di registrazione nel registro internazionale
 
 a.
 
-la registrazione internazionale di un marchio, se la Svizzera è il Paese d’origine ai sensi dell’articolo 1 capoverso 3 dell’Accordo di Madrid26 oppure
-dell’articolo 2 capoverso 1 del Protocollo di Madrid27;
+la registrazione internazionale di un marchio, se la Svizzera è il Paese d’origine ai sensi dell’articolo 1 capoverso 3 dell’Accordo di Madrid28 oppure
+dell’articolo 2 capoverso 1 del Protocollo di Madrid29;
 
 b.
 
@@ -787,13 +791,13 @@ d’origine ai sensi dell’articolo 2 capoverso 1 del Protocollo di Madrid.
 
 o di modifica di una registrazione internazionale devono essere pagate le tasse previste nell’Accordo di Madrid, nel Protocollo di Madrid e nell’ordinanza pertinente.
 
-21
-22
 23
 24
 25
 26
 27
+28
+29
 
 12
 
@@ -818,11 +822,11 @@ Effetto della registrazione internazionale in Svizzera
 
 1 Una registrazione internazionale con effetto di protezione per la Svizzera ha lo
 
-stesso effetto del deposito presso l’Istituto e dell’iscrizione nel registro svizzero.28
+stesso effetto del deposito presso l’Istituto e dell’iscrizione nel registro svizzero.30
 2 Tale effetto è considerato non intervenuto se e nella misura in cui al marchio ogget-
 
 to di registrazione internazionale è negata la protezione per la Svizzera.
-Art. 46a29
+Art. 46a31
 
 Trasformazione di una registrazione internazionale in una domanda
 di registrazione nazionale
@@ -866,8 +870,8 @@ qualità in rapporto con la provenienza.
 grafici che non sono considerati dalle cerchie interessate un riferimento alla provenienza dei prodotti o servizi.
 3 È vietato l’uso di:
 
-28
-29
+30
+31
 
 a.
 
@@ -1002,7 +1006,7 @@ c.
 di ingiungere al convenuto di indicare la provenienza degli oggetti in suo
 possesso, muniti illecitamente di un marchio o di un’indicazione di provenienza.
 
-2 Sono fatte salve le azioni secondo il Codice delle obbligazioni30 volte a ottenere il
+2 Sono fatte salve le azioni secondo il Codice delle obbligazioni32 volte a ottenere il
 risarcimento, la riparazione del torto morale o la restituzione di un utile, giusta le
 disposizioni sulla gestione d’affari senza mandato.
 3 L’uso, contrario al regolamento, di un marchio di garanzia o di un marchio collettivo costituisce pure una violazione del diritto al marchio.
@@ -1017,7 +1021,7 @@ consumatori
 in materia di protezione d’indicazioni di provenienza da parte:
 a.
 
-30
+32
 
 delle associazioni professionali o economiche autorizzate dagli statuti a
 difendere gli interessi economici dei membri;
@@ -1050,9 +1054,9 @@ irriconoscibili o se gli oggetti debbano essere resi inutilizzabili, distrutti o
 in un determinata maniera.
 Art. 58
 
-Istanza cantonale unica31
+Istanza cantonale unica33
 
-1 e 2 ...32
+1 e 2 ...34
 3 I Cantoni designano per l’insieme del loro territorio un tribunale competente come
 
 istanza unica per le azioni civili.
@@ -1070,8 +1074,8 @@ provvedimenti cautelari.
 curare le prove, ricercare l’origine degli oggetti muniti illecitamente del marchio o
 dell’indicazione di provenienza, salvaguardare la situazione attuale o assicurare a
 titolo provvisorio l’esecuzione delle pretese di omissione o cessazione del danno.
-3 ...33
-4 Per il resto si applicano per analogia gli articoli 28c a 28f del Codice civile svizzero34.
+3 ...35
+4 Per il resto si applicano per analogia gli articoli 28c a 28f del Codice civile svizzero36.
 
 Art. 60
 
@@ -1079,10 +1083,10 @@ Pubblicazione della decisione
 
 Su richiesta della parte vincente, il giudice può ordinare la pubblicazione della decisione a spese dell’altra parte. Egli determina tipo e portata della pubblicazione.
 
-31
-32
 33
 34
+35
+36
 
 16
 
@@ -1096,7 +1100,7 @@ Protezione dei marchi e delle indicazioni di provenienza – LF
 
 232.11
 
-Capitolo 2: Disposizioni penali
+Capitolo 2:37 Disposizioni penali
 Art. 61
 
 Violazione del diritto al marchio
@@ -1156,18 +1160,25 @@ marchio collettivo in modo contrario al regolamento.
 
 nienza degli oggetti muniti di un marchio di garanzia o di un marchio collettivo
 apposti in modo contrario al regolamento e che sono in suo possesso.
-3 Se sono toccate disposizioni poco importanti del regolamento, il giudice può rinun-
 
-ciare a qualsiasi pena.
-4 Se l’autore del reato agisce per mestiere, è perseguito d’ufficio. La pena è la deten-
+37
 
-zione e la multa fino a 100 000 franchi.
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+
 17
 
 232.11
 
 Proprietà industriale
 
+3 Se sono toccate disposizioni poco importanti del regolamento, il giudice può rinun-
+
+ciare a qualsiasi pena.
+4 Se l’autore del reato agisce per mestiere, è perseguito d’ufficio. La pena è la deten-
+
+zione e la multa fino a 100 000 franchi.
 Art. 64
 
 Uso di indicazioni di provenienza non pertinenti
@@ -1212,23 +1223,18 @@ Art. 67
 
 Infrazioni commesse nell’azienda
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 197435 sul diritto penale amministrativo si applicano alle infrazioni commesse nella gestione di un’azienda, da un
+Gli articoli 6 e 7 della legge federale del 22 marzo 197438 sul diritto penale amministrativo si applicano alle infrazioni commesse nella gestione di un’azienda, da un
 subordinato, da un mandatario o da un rappresentante.
 Art. 68
 
 Confisca nel procedimento penale
 
-L’articolo 58 del Codice penale36 è applicabile; nonostante il capoverso 2 di detta
+L’articolo 58 del Codice penale39 è applicabile; nonostante il capoverso 2 di detta
 disposizione, il giudice può però ordinare la confisca di un oggetto in quanto tale,
 munito illecitamente di un marchio o di un’indicazione di provenienza.
-Art. 69
 
-Competenze delle autorità cantonali
-
-Il perseguimento penale spetta ai Cantoni.
-
-35
-36
+38
+39
 
 18
 
@@ -1237,7 +1243,13 @@ RS 311.0
 
 Protezione dei marchi e delle indicazioni di provenienza – LF
 
+Art. 69
+
 232.11
+
+Competenze delle autorità cantonali
+
+Il perseguimento penale spetta ai Cantoni.
 
 Capitolo 3: Intervento dell’Amministrazione delle dogane
 Art. 70
@@ -1274,22 +1286,18 @@ Ritenzione
 ha motivi fondati di sospettare l’importazione o l’esportazione di prodotti muniti
 illecitamente di un marchio o di un’indicazione di provenienza, lo comunica al
 richiedente.
-2 L’Amministrazione delle dogane trattiene i prodotti in questione al massimo du-
+2 L’Amministrazione
 
-rante dieci giorni feriali dal momento della comunicazione al richiedente secondo il
-capoverso 1, per consentire a quest’ultimo di chiedere provvedimenti cautelari.37
-2bis In casi motivati l’Amministrazione delle dogane può trattenere i prodotti in questione durante altri dieci giorni feriali al massimo.38
-2ter L’Amministrazione delle dogane può vincolare la ritenzione alla prestazione di
-un’adeguata cauzione da parte del richiedente, nella misura in cui si debba temere un
-danno dovuto alla ritenzione.39
+delle dogane trattiene i prodotti in questione al massimo
+durante dieci giorni feriali dal momento della comunicazione al richiedente secondo
+il capoverso 1, per consentire a quest’ultimo di chiedere provvedimenti cautelari.40
 
-37
-38
-39
+2bis In casi motivati l’Amministrazione delle dogane può trattenere i prodotti in questione durante altri dieci giorni feriali al massimo.41
+
+40
+41
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 1781 1782; FF 1994 IV 923).
-Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 (RU 1995 1781 1782; FF 1994 IV 923).
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 (RU 1995 1781 1782; FF 1994 IV 923).
@@ -1300,6 +1308,9 @@ Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 
 Proprietà industriale
 
+2ter L’Amministrazione delle dogane può vincolare la ritenzione alla prestazione di
+un’adeguata cauzione da parte del richiedente, nella misura in cui si debba temere un
+danno dovuto alla ritenzione.42
 3 Il richiedente deve risarcire il danno causato dalla ritenzione nel caso non abbiano
 
 potuto essere ordinati provvedimenti cautelari o questi si rivelino immotivati.
@@ -1315,40 +1326,50 @@ Art. 74
 
 Diritto previgente: abrogazione
 
-La legge federale del 26 settembre 189040 concernente la protezione delle marche di
+La legge federale del 26 settembre 189043 concernente la protezione delle marche di
 fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni
 industriali è abrogata. L’articolo 16bis capoverso 2 rimane tuttavia applicabile sino
 all’entrata in vigore dell’articolo 36 della presente legge.
-
 Art. 75
 
 Modificazione del diritto in vigore
 
-1. La legge federale del 16 dicembre 194341 sull’organizzazione giudiziaria
+1. La legge federale del 16 dicembre 194344 sull’organizzazione giudiziaria
 è modificata come segue:
 Art. 100 periodo introduttivo e lett. w
 ...
-2. La legge federale del 20 giugno 193342 sul controllo del commercio in metalli
-preziosi e in lavori di metalli preziosi è modificata come segue:
-Titolo
-Aggiungere il titolo abbreviato e l’abbreviazione:
-...
-Art. 10
-...
-40
-41
+
 42
+43
+44
 
 20
 
+Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 1781 1782; FF 1994 IV 923).
 [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e].
-RS 173.110. La modificazione qui appresso è inserita nella LF menzionata.
-RS 941.31. Le modificazioni qui appresso sono inserite nella LF menzionata.
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
+1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36
+n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504
+art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 1945 all. n. 1, 1995 1227 all. n. 3
+4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
+2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
+art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
+all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
+2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
 
 Protezione dei marchi e delle indicazioni di provenienza – LF
 
 232.11
 
+2. La legge federale del 20 giugno 193345 sul controllo del commercio in metalli
+preziosi e in lavori di metalli preziosi è modificata come segue:
+Titolo
+Aggiungere il titolo abbreviato e l’abbreviazione:
+Art. 10
+...
 Art. 12 cpv. 1bis e 2 primo periodo
 ...
 Art. 22 cpv. 1
@@ -1361,7 +1382,7 @@ Art. 44 a 46 e 48 a 50
 Tutti gli importi in franchi delle multe devono essere cancellati.
 3. In tutti gli atti legislativi, l’espressione «marchio di fabbrica e di commercio» è
 sostituita con il termine «marchio», fatti salvi gli articoli 1 e 2 della legge federale
-del 5 giugno 193143 per la protezione degli stemmi pubblici e di altri segni pubblici.
+del 5 giugno 193146 per la protezione degli stemmi pubblici e di altri segni pubblici.
 Gli atti legislativi rispettivi saranno adattati alla prossima occasione.
 
 Capitolo 3: Disposizioni transitorie
@@ -1374,7 +1395,8 @@ Marchi depositati o registrati
 presente legge sono retti a partire da tale data dal nuovo diritto.
 2 In deroga al capoverso 1, sono tuttavia applicabili le disposizioni seguenti:
 
-43
+45
+46
 
 a.
 
@@ -1387,6 +1409,14 @@ i motivi che giustificano il rigetto delle domande di registrazione, ad eccezion
 c.
 
 le opposizioni alla registrazione di marchi già depositati al momento dell’entrata in vigore della presente legge sono irricevibili;
+RS 941.31. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 232.21
+
+21
+
+232.11
+
+Proprietà industriale
 
 d.
 
@@ -1399,14 +1429,7 @@ e.
 la prima proroga della registrazione di un marchio collettivo sottostà, quanto
 alla forma, alle stesse prescrizioni del deposito.
 
-RS 232.21
-
-21
-
-232.11
 Art. 77
-
-Proprietà industriale
 
 Marchi che finora non potevano essere registrati
 
@@ -1431,11 +1454,11 @@ Art. 79
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 199344
-Art. 36: 1° gennaio 199445
+Data dell’entrata in vigore: 1° aprile 199347
+Art. 36: 1° gennaio 199448
 
-44
-45
+47
+48
 
 22
 
