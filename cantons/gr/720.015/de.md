@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zum Steuergesetz für den Kanton Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/43087/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -73,6 +73,8 @@ Art.
 
 5.
 Art.
+II.
+Art.
 
 … 18
 10 19
@@ -82,23 +84,7 @@ Art.
 
 STRAFBESTIMMUNGEN 22
 10b 23
-
-Erbenhaftung
-
-1 Artikel 178 des Gesetzes wird infolge der Aufhebung von Artikel 57 Absatz 3 des Bundesgesetzes über die
-
-Harmonisierung der direkten Steuern der Kantone und Gemeinden 24 hinfällig 25 .
-2 Bussen nach Artikel 178 des Gesetzes sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr
-
-verrechnungsweise geltend gemacht werden 26 .
-3 Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht 27 .
-
-II.
-
 Gemeinsame elterliche Sorge (Art. 10 Abs. 6 StG)
-
-Art.
-
 11
 
 Gemeinsame elterliche Sorge: Getrennt besteuerte Pflichtige
@@ -110,6 +96,7 @@ Gesetzes zusteht.
 2 Die Steuerfaktoren des Kindes im Sinne von Artikel 10 Absatz 5 des Gesetzes werden demjenigen Elternteil
 
 zugerechnet, dem der Kinderabzug gemäss Artikel 38 Litera d des Gesetzes zusteht.
+
 III.
 Art.
 
@@ -169,10 +156,10 @@ nicht beansprucht werden.
 4 In der Regel soll der Unternutzungsabzug nach der folgenden Formel berechnet werden:
 
 Mietwert ohne Garage x Anzahl nicht genutzte Räume
-Abzug =
-
-––––––––––––––––––––––––––––––––––––––––––––––
+––––––––––––––––––––––––––––––––––––––––––––
 Anzahl Zimmer + 2 oder 3 (Nebenräume)
+
+Abzug =
 
 Für Wohnungen gelangt grundsätzlich der Faktor 2, für Einfamilienhäuser der Faktor 3 zur Anwendung.
 Art.
@@ -188,12 +175,10 @@ ist.
 
 gewährt werden.
 IV.
-
-Gewinnungskosten: Sitzungsgelder (Art. 31 Abs. 2 StG)
-
 Art.
 
-17 28
+Gewinnungskosten: Sitzungsgelder (Art. 31 Abs. 2 StG)
+17 24
 
 Sitzungsgelder
 
@@ -208,11 +193,9 @@ Für darüber hinausgehende Beträge gelten 50 Prozent, höchstens aber 700 Fran
 Gewinnungskosten. Höhere Gewinnungskosten sind insgesamt nachzuweisen.
 
 V.
-
-Rücklagen für Forschungs- und Entwicklungskosten (Art. 32 Lit. c und Art. 81 Lit. d StG)
-
 Art.
 
+Rücklagen für Forschungs- und Entwicklungskosten (Art. 32 Lit. c und Art. 81 Lit. d StG)
 18
 
 Grundsatz
@@ -269,24 +252,23 @@ VII.
 
 Art.
 
-Freiwillige Zuwendungen (Art. 36 lit. i und Art. 81 Abs. 1 lit. g StG) 29
+Freiwillige Zuwendungen (Art. 36 lit. i und Art. 81 Abs. 1 lit. g StG) 25
 
-22a 30
+22a 26
 
 Geld und übrige Vermögenswerte
 
 Als freiwillige Zuwendungen im Sinne von Artikel 36 Litera i und Artikel 81 Absatz 1 Litera g des Gesetzes gelten neben
-Geldleistungen auch Leistungen übriger Vermögenswerte 31 .
+Geldleistungen auch Leistungen übriger Vermögenswerte 27 .
 VIII.
 
-Einkommenssteuer: Zeitliche Bemessung 32
+Einkommenssteuer: Zeitliche Bemessung 28
 
 Art.
 
 23
 
-Ausserordentliche Einkünfte: Satzbestimmung
-(Art. 188d StG)
+Ausserordentliche Einkünfte: Satzbestimmung (Art. 188d StG)
 
 1 Bei der Besteuerung der ausserordentlichen Einkünfte im Sinne von Artikel 188d des Gesetzes wird satzbestimmend
 
@@ -301,7 +283,6 @@ Steuerpflichtigen zu erbringen.
 
 Veranlagungsbehörde das für die Satzbestimmung massgebende Einkommen gemäss Absatz 2 von sich aus ermitteln.
 Der Steuerpflichtige ist zur Mitwirkung verpflichtet.
-
 Art.
 
 24
@@ -316,6 +297,7 @@ Satzbestimmung auf zwölf Monate umgerechnet; die Umrechnung erfolgt auf Grund d
 Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht, können die
 ordentlichen Gewinne für die Satzbestimmung nur auf Grund der Dauer des Geschäftsjahres auf zwölf Monate
 umgerechnet werden.
+
 2 Die ordentlichen Gewinne eines Geschäftsjahres, das zwölf oder mehr Monate umfasst, werden für die
 
 Satzbestimmung auch bei unterjähriger Steuerpflicht nicht umgerechnet.
@@ -328,7 +310,7 @@ Art.
 Der Zeitpunkt des Geschäftsabschlusses darf nicht überwiegend aus steuerlichen Gründen verschoben werden.
 IX.
 
-Quellensteuern (Art. 98 - 105e StG) 33
+Quellensteuern (Art. 98 - 105e StG) 29
 
 1.
 
@@ -367,8 +349,9 @@ e)
 Steuerpflichtige, auf welche der Tarif B keine Anwendung findet, und die mit Kindern, deren Unterhalt sie zur
 Hauptsache bestreiten, im eigenen Haushalt zusammenleben (Tarif K).
 
-2 Die kantonale Steuerverwaltung berechnet die Monatstarife gemäss Absatz 1 Litera a - c und e mit und ohne
+2 Die kantonale Steuerverwaltung
 
+berechnet die Monatstarife gemäss Absatz 1 Litera a - c und e mit und ohne
 Berücksichtigung der Kirchensteuer entsprechend den bei ordentlicher Veranlagung geltenden Abzügen und Tarifen.
 3 Für die Satzbestimmung werden die ordentlichen Einkünfte auf ein Jahr umgerechnet. Für die Ermittlung des
 
@@ -383,8 +366,9 @@ Ermittlung des Steuerabzuges
 1 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder
 
 Verrechnung der steuerbaren Leistung.
-2 Für die Ermittlung des Steuerabzuges bei hauptberuflicher Tätigkeit werden der effektive Bruttolohn für die volle
+2 Für die Ermittlung des Steuerabzuges bei hauptberuflicher
 
+Tätigkeit werden der effektive Bruttolohn für die volle
 Zahltagsperiode von einem Monat (30 Tage), zuzüglich weitere in der betreffenden Zahltagsperiode ausbezahlte,
 überwiesene, gutgeschriebene oder verrechnete steuerbare Leistungen berücksichtigt. Unvollständige Zahltagsperioden
 (Eintritts- und Austrittsmonate) werden zur Satzbestimmung auf Monatsbasis umgerechnet.
@@ -399,7 +383,6 @@ oder aber aufgrund des 180fachen branchenüblichen Stundenansatzes ermittelt.
 5 Bei Ersatzeinkünften, welche vom Arbeitgeber direkt an den Steuerpflichtigen ausbezahlt werden, sind zur Bestimmung
 
 des Steuerabzuges die rückwirkend ausbezahlten Einkünfte auf die entsprechenden Monate aufzuteilen.
-
 Art.
 
 28
@@ -614,7 +597,6 @@ Tarif mit Kirchensteuer zur Anwendung.
 3 Der Schuldner der steuerbaren Leistung ist verpflichtet, der Bezugsbehörde jeweils gesonderte Abrechnungen für
 
 Steuerpflichtige mit und ohne Kirchensteuer sowie auf Nebenerwerb erhobene Steuern einzureichen.
-
 Art.
 
 43
@@ -634,8 +616,9 @@ Art.
 1 Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, wird er zur
 
 Nachzahlung nebst Zins verpflichtet. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt vorbehalten.
-2 Das Recht, die Nachforderung geltend zu machen, erlischt 10 Jahre nach Ablauf des Kalenderjahres, in dem der
+2 Das Recht, die Nachforderung geltend zu machen, erlischt 10 Jahre
 
+nach Ablauf des Kalenderjahres, in dem der
 Steuerabzug hätte erfolgen müssen. Das Verfahren wird durch die kantonale Steuerverwaltung durchgeführt. Im Übrigen
 sind die Artikel 145 - 147 StG sinngemäss anwendbar.
 3 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, so muss er dem
@@ -673,7 +656,7 @@ Gemeinden.
 X.
 Art.
 
-Zahlungstermine (Art. 153 StG) 34
+Zahlungstermine (Art. 153 StG) 30
 48
 
 Steuerbezug
@@ -689,21 +672,21 @@ folgenden Jahres zu bezahlen.
 Steuerjahr folgenden Jahres.
 4 Die Steuerverwaltung kann bei tiefen Beträgen darauf verzichten, eine provisorischen Steuerrechnung zu stellen.
 
+Nullveranlagung (Art. 156a StG) 31
+
 XI.
 
 Art.
 
-Nullveranlagung (Art. 156a StG) 35
-
-48a 36
+48a 32
 
 Voraussetzungen
 
 1 Für Rentenbezüger im Sinne von Artikel 3 des Gesetzes über kantonale Ergänzungsleistungen zur Alters-,
 
-Hinterlassenen- und Invalidenversicherung 37 ) mit monatlichen Ergänzungsleistungen sowie für Bezüger von
+Hinterlassenen- und Invalidenversicherung 33) mit monatlichen Ergänzungsleistungen sowie für Bezüger von
 monatlichen Unterstützungsleistungen im Sinne von Artikel 1 des kantonalen Gesetzes über die Unterstützung
-Bedürftiger 38 kann auf Antrag hin eine Nullveranlagung erlassen werden, sofern das massgebende Vermögen weniger
+Bedürftiger 34 kann auf Antrag hin eine Nullveranlagung erlassen werden, sofern das massgebende Vermögen weniger
 als 25 000 Franken (Alleinstehende) beziehungsweise 40 000 Franken (Verheiratete) beträgt.
 2 Das massgebende Vermögen setzt sich zusammen aus dem Reinvermögen plus der Differenz zwischen dem
 
@@ -711,10 +694,9 @@ Steuerwert von Liegenschaften und deren Verkehrswert gemäss letzter amtlicher S
 3 Mit dem Antrag gemäss Absatz 1 verzichtet der Steuerpflichtige auf die Geltendmachung seines
 
 Verrechnungssteueranspruchs.
-
 XII.
 
-Entschädigung der Gemeinden (Art. 169 - 171 StG) 39
+Entschädigung der Gemeinden (Art. 169 - 171 StG) 35
 
 Art.
 
@@ -725,9 +707,10 @@ Eingangskontrolle
 1 Wird die elektronische Archivierung vorgeschrieben, erfolgt die Eingangskontrolle zusammen mit der Archivierung.
 2
 
-40 Die Gemeinde erhält für die Eingangskontrolle eine Entschädigung von 7 Franken pro Fall am Register, mindestens
+36 Die Gemeinde erhält für die Eingangskontrolle eine Entschädigung von 7 Franken pro Fall am Register, mindestens
 
 jedoch 1 000 Franken.
+
 3 Für die elektronische Archivierung erhält die Gemeinde zusätzlich 2 Franken pro Fall am Register.
 
 Art.
@@ -799,11 +782,11 @@ bei 80% der Fälle
 bei 90% der Fälle
 
 2 Die prozentuale Quote ist zu berechnen vom Total der Steuerpflichtigen abzüglich der Selbständigerwerbenden.
+
+37 Übersteigen die nach Absatz 1 auszurichtenden Entschädigungen den nach Artikel 171 Absatz 1 StG zur Verfügung
+stehenden Betrag, sind die Ansätze nach Absatz 1 prozentual zu kürzen.
 3
 
-41 Übersteigen die nach Absatz 1 auszurichtenden Entschädigungen den nach Artikel 171 Absatz 1 StG zur Verfügung
-
-stehenden Betrag, sind die Ansätze nach Absatz 1 prozentual zu kürzen.
 Art.
 
 54
@@ -818,7 +801,7 @@ Gemeinden keine Entschädigungen verlangt.
 pro Fall.
 XIII.
 
-Arbeitsbeschaffungsreserven (Art. 45 und 46 VVzStG) 42
+Arbeitsbeschaffungsreserven (Art. 45 und 46 VVzStG) 38
 
 Art.
 
@@ -838,7 +821,7 @@ Die Regierung ist zuständig für
 a)
 
 Stellungnahmen gestützt auf Artikel 8 Absatz 1 sowie Artikel 12 Absatz 1 des Bundesgesetzes über die Bildung
-steuerbegünstigter Arbeitsbeschaffungsreserven (ABRG) 43 ,
+steuerbegünstigter Arbeitsbeschaffungsreserven (ABRG) 39 ,
 
 b)
 
@@ -853,10 +836,10 @@ Zuständigkeit des Departements des Innern
 
 Das Departement des Innern und der Volkswirtschaft ist zuständig für die Entgegennahme von Gesuchen der
 Unternehmungen an den Bund auf Freigabe des vorhandenen Reservevermögens gestützt auf Artikel 9 Absatz 1
-ABRG 44 .
+ABRG 40 .
 XIV
 
-Pauschale Steueranrechnung 45
+Pauschale Steueranrechnung 41
 
 Art.
 
@@ -876,15 +859,16 @@ Die anrechenbaren Beträge werden dem Antragsteller in bar ausbezahlt. Wenn beso
 ist die zuständige Behörde zur Verrechnung mit den laufenden oder früher fällig gewordenen Kantons- und
 Gemeindesteuern ermächtigt.
 Art.
+1
 
 60
 
 Belastung von Kanton und Gemeinden
 
-1 Der dem Bund gemäss Artikel 20 des Bundesratsbeschlusses 46 nicht zu belastende Teilbetrag der pauschalen
+42 Der dem Bund gemäss Artikel 20 des Bundesratsbeschlusses 43 nicht zu belastende Teilbetrag der pauschalen
 
 Steueranrechnung wird zwischen Kanton und Wohnsitzgemeinde des Antragstellers zu gleichen Teilen aufgeteilt. Das
-Finanz- und Militärdepartement kann im Einzelfall eine abweichende Verteilung anordnen.
+Departement für Finanzen und Gemeinden kann im Einzelfall eine abweichende Verteilung anordnen.
 2 Die Gemeinden haben die zu ihren Lasten gehenden Rückerstattungsanteile innert Monatsfrist seit Rechnungstellung
 
 an die Finanzverwaltung des Kantons Graubünden zu überweisen. Im Säumnisfalle ist das Finanzdepartement
@@ -900,10 +884,10 @@ Organisation und Verfahren
 natürliche Personen, Steuerrevisorat für juristische Personen) einzureichen.
 2 Im Übrigen sind auf Organisation und Verfahren die Bestimmungen der grossrätlichen Vollziehungsverordnung vom 30.
 
-März 1999 zum Bundesgesetz über die Verrechnungssteuer 47 sinngemäss anwendbar.
+März 1999 zum Bundesgesetz über die Verrechnungssteuer 44 sinngemäss anwendbar.
 XV.
 
-Rückerstattung und Verrechnung des zusätzlichen Steuerrückbehalts USA 48
+Rückerstattung und Verrechnung des zusätzlichen Steuerrückbehalts USA 45
 
 Art.
 
@@ -921,7 +905,7 @@ Rückerstattung oder Verrechnung
 
 Der zusätzliche Steuerrückbehalt USA wird den Berechtigten entweder in bar zurückerstattet oder nach Massgabe von
 Artikel 7 der grossrätlichen Vollziehungsverordnung vom 30. März 1999 zum Bundesgesetz über die
-Verrechnungssteuer 49 mit geschuldeten Kantons- oder Gemeindesteuern verrechnet.
+Verrechnungssteuer 46 mit geschuldeten Kantons- oder Gemeindesteuern verrechnet.
 Art.
 
 64
@@ -937,10 +921,10 @@ Art.
 Organisation
 
 Für Organisation und Verfahren finden im Übrigen die Bestimmungen der grossrätlichen Vollziehungsverordnung vom
-30. März 1999 zum Bundesgesetz über die Verrechnungssteuer 50 sinngemäss Anwendung.
+30. März 1999 zum Bundesgesetz über die Verrechnungssteuer 47 sinngemäss Anwendung.
 XVI.
 
-Schlussbestimmungen 51
+Schlussbestimmungen 48
 
 Art.
 
@@ -951,42 +935,42 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden aufgehoben:
 a)
 
-Verordnung über den Unternutzungsabzug vom 22. Oktober 1996 52 ;
+Verordnung über den Unternutzungsabzug vom 22. Oktober 1996 49 ;
 
 b)
 
-Regierungsbeschluss betreffend Sitzungsgelder und ähnliche Einkünfte vom 3. September 1996 53 .
+Regierungsbeschluss betreffend Sitzungsgelder und ähnliche Einkünfte vom 3. September 1996 50 .
 
 c)
 
-Verordnung über die Rücklagen für künftige Forschungs- und Entwicklungskosten vom 12. November 1996 54 ;
+Verordnung über die Rücklagen für künftige Forschungs- und Entwicklungskosten vom 12. November 1996 51 ;
 
 d)
 
 Regierungsbeschluss betreffend Pauschale für die Verwaltungs- und Unterhaltskosten der überbauten Grundstücke
-vom 22. Oktober 1996 55 ;
+vom 22. Oktober 1996 52 ;
 
 e)
 
-Vollziehungsverordnung über die Quellensteuer vom 3. Dezember 1996 56 ;
+Vollziehungsverordnung über die Quellensteuer vom 3. Dezember 1996 53 ;
 
 f)
 
-Regierungsbeschluss betreffend Zahlungstermine vom 2. Dezember 1997 57 ;
+Regierungsbeschluss betreffend Zahlungstermine vom 2. Dezember 1997 54 ;
 
 g)
 
 Ausführungsbestimmungen über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven vom 3. Oktober
-1988 58 ;
+1988 55 ;
 
 h)
 
-Vollziehungsverordnung über die pauschale Steueranrechnung vom 4. März 1968 59 ;
+Vollziehungsverordnung über die pauschale Steueranrechnung vom 4. März 1968 56 ;
 
 i)
 
 Verordnung über Rückerstattung und Verrechnung des zusätzlichen Steuerrückbehalts USA vom 15. Dezember
-1952 60 .
+1952 57 .
 
 Art.
 
@@ -997,7 +981,7 @@ In-Kraft-Treten
 1 Diese Ausführungsbestimmungen treten unter Vorbehalt von Absatz 2 rückwirkend auf den 1. Januar 2001 in Kraft.
 2 Die Artikel 3 bis 9 treten mit dem Bundesgesetz zur Koordination und Vereinfachung der Veranlagungsverfahren für die
 
-direkten Steuern im interkantonalen Verhältnis in Kraft 61 .
+direkten Steuern im interkantonalen Verhältnis in Kraft 58 .
 Endnoten
 1
 
@@ -1018,10 +1002,6 @@ BR 720.000
 5
 
 BR 720.010
-
-6
-
-Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG; SR 642.14)
 
 7
 
@@ -1089,96 +1069,91 @@ Einfügung gemäss RB vom 6. Dezember 2004; am 1. Januar 2005 in Kraft getreten
 
 23
 
-Einfügung gemäss RB vom 6. Dezember 2004; diese Bestimmung tritt mit dem Bundesgesetz über die Aufhebung der
-Haftung der Erben für Steuerbussen und Artikel 22a tritt mit den steuerrechtlichen Bestimmungen der Teilrevision des
-Schweizerischen Zivilgesetzbuches (Stiftungsrecht) in Kraft;
-Das Bundesgesetz über die Aufhebung der Haftung der Erben für Steuerbussen tritt, sofern kein Referendum
-zustande kommt (Ablauf Referendumsfrist: 27. Januar 2005), auf den 1. März 2005 in Kraft.
+Aufgehoben gemäss RB vom 6. Februar 2007; am 1. Januar 2007 in Kraft getreten
 
 24
 
-SR 642.14.
+Fassung gemäss RB vom 13. Februar 2006; am 1. Januar 2006 in Kraft getreten.
 
 25
 
-Art. 57 Abs. 3 StHG wurde mit dem Bundesgesetz über die Aufhebung der Haftung der Erben für Steuerbussen
-aufgehoben.
+Einfügung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 26
 
-Diese Bestimmung entspricht jener von Art. 78c Abs. 1 StHG und wird zu Art. 188g Abs. 1 StG.
+Einfügung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 27
 
-Diese Bestimmung entspricht jener von Art. 78c Abs. 2 StHG und wird zu Art. 188g Abs. 2 StG.
+Diese Bestimmung ist ein Ausfluss der Änderungen in Art. 9 Abs. 2 lit. i und Art. 25 Abs. 1 lit. c StHG.
 
 28
 
-Fassung gemäss RB vom 13. Februar 2006; am 1. Januar 2006 in Kraft getreten.
+Neue Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 29
 
-Einfügung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten.
+Neue Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 30
 
-Einfügung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten.
+Neue Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 31
 
-Diese Bestimmung ist ein Ausfluss der Änderungen in Art. 9 Abs. 2 lit. i und Art. 25 Abs. 1 lit. c StHG.
+Einfügung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 32
 
-Neue Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
+Einfügung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 33
 
-Neue Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
+BR 544.300.
 
 34
 
-Neue Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
+BR 546.250.
 
 35
 
-Einfügung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
+Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 36
 
-Einfügung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
+Fassung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 37
 
-BR 544.300.
+Einfügung gemäss RB vom 17. Dezember 2002
 
 38
 
-BR 546.250.
+Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 39
 
-Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
+SR 823.33
 
 40
 
-Fassung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
+SR 823.33
 
 41
 
-Einfügung gemäss RB vom 17. Dezember 2002
+Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
 
 42
 
-Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4299; am 1. Januar 2007 in Kraft getreten
 
 43
 
-SR 823.33
+SR 672.201
 
 44
 
-SR 823.33
+BR 720.430
 
 45
 
@@ -1186,7 +1161,7 @@ Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getrete
 
 46
 
-SR 672.201
+BR 720.430
 
 47
 
@@ -1198,52 +1173,40 @@ Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getrete
 
 49
 
-BR 720.430
+AGS 1996, 3738
 
 50
 
-BR 720.430
+RB Protokoll Nr. 2016
 
 51
 
-Nummerierung gemäss RB vom 6. Dezember 2004, am 1. Januar 2005 in Kraft getreten
+AGS 1996, 3746
 
 52
 
-AGS 1996, 3738
+RB Protokoll Nr. 2340
 
 53
 
-RB Protokoll Nr. 2016
+AGS 1996, 3756
 
 54
 
-AGS 1996, 3746
+RB Protokoll Nr. 2380
 
 55
 
-RB Protokoll Nr. 2340
+AGS 1988, 2091
 
 56
 
-AGS 1996, 3756
+AGS 1968, 33, AGS 1975, 927 und AGS 1989, 2120
 
 57
 
-RB Protokoll Nr. 2380
-
-58
-
-AGS 1988, 2091
-
-59
-
-AGS 1968, 33, AGS 1975, 927 und AGS 1989, 2120
-
-60
-
 aRB 1229
 
-61
+58
 
 Tritt nach Ablauf der Referendumsfrist (7. April 2001) rückwirkend auf 1. Januar 2001 in Kraft.

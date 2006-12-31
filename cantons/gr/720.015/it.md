@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zum Steuergesetz für den Kanton Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/43087/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43092/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Adeguamento alla legge sull'armonizzazione (LAID) 6
 
 Art.
 
-1 8
+18
 
 Art.
 
@@ -73,6 +73,8 @@ Art.
 
 5.
 Art.
+II.
+Art.
 
 … 18
 10 19
@@ -82,23 +84,7 @@ Art.
 
 DISPOSIZIONI PENALI 22
 10b 23
-
-Responsabilità degli eredi
-
-1 L'articolo 178 della legge diviene nullo in seguito all'abrogazione dell'articolo 57 capoverso 3 24 della legge federale
-
-sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni 25 .
-2 Le multe ai sensi dell'articolo 178 della legge non sono più esecutive e le autorità fiscali non possono più riscuoterle in
-
-via di compensazione 26 ).
-3 A richiesta degli interessati, le iscrizioni relative a queste multe sono cancellate dal registro delle esecuzioni 27 .
-
-II.
-
 Autorità parentale in comune (art. 10 cpv. 6 LIG)
-
-Art.
-
 11
 
 Autorità parentale in comune: contribuenti tassati separatamente
@@ -110,6 +96,7 @@ d) della legge.
 2 I fattori fiscali del figlio ai sensi dell'articolo 10 capoverso 5 della legge sono aggiunti al genitore cui spetta la deduzione
 
 per i figli giusta l'articolo 38 lettera d) della legge.
+
 III.
 Art.
 
@@ -169,6 +156,7 @@ non può essere avanzata la pretesa di una deduzione per sottoutilizzazione.
 4 Di regola la deduzione per sottoutilizzazione deve essere calcolata giusta la seguente formula:
 
 valore locativo senza il garage x numero dei locali inutilizzati
+–––––––––––––––––––––––––––––––––––––––––––––––––––––
 numero dei locali + 2 o 3 (locali accessori)
 
 deduzione =
@@ -191,7 +179,7 @@ IV.
 Art.
 
 Spese di conseguimento: gettoni di presenza (art. 31 cpv. 2 LIG)
-17 28
+17 24
 
 Gettoni di presenza
 
@@ -208,11 +196,9 @@ per importi superiori il 50 percento, tuttavia al massimo 700 franchi, fa stato 
 forfettaria. Spese di conseguimento superiori devono essere complessivamente comprovate.
 
 V.
-
-Riserve per spese di ricerca e di sviluppo (art. 32 lett. c ed art. 81 lett. d LIG)
-
 Art.
 
+Riserve per spese di ricerca e di sviluppo (art. 32 lett. c ed art. 81 lett. d LIG)
 18
 
 Possono essere costituite riserve per la ricerca e lo sviluppo soltanto se si riferiscono a progetti o prodotti concreti.
@@ -271,17 +257,17 @@ VII.
 
 Art.
 
-Versamenti volontari (art. 36 lett. i e art. 81 cpv. 1 lett. g LIG) 29)
+Versamenti volontari (art. 36 lett. i e art. 81 cpv. 1 lett. g LIG) 25)
 
-22a 30
+22a 26
 
 Denaro e altri valori patrimoniali
 
 Quali versamenti volontari ai sensi dell'articolo 36 lettera i e dell'articolo 81 capoverso 1 lettera g della legge valgono
-oltre alle prestazioni di denaro anche le prestazioni di altri valori patrimoniali 31 .
+oltre alle prestazioni di denaro anche le prestazioni di altri valori patrimoniali 27 .
 VIII.
 
-Imposta sul reddito: basi temporali 32
+Imposta sul reddito: basi temporali 28
 
 Art.
 
@@ -306,8 +292,8 @@ Art.
 24
 
 Attività lucrativa indipendente
-
 1. Determinazione dell'aliquota d'imposta (art. 66 cpv. 3 LIG)
+
 1 In caso di assoggettamento annuale, per la determinazione dell'aliquota d'imposta deve essere computato il risultato
 
 alla chiusura dei conti, senza conversione. Se l'assoggettamento e l'esercizio commerciale sono inferiori a un anno, gli
@@ -315,6 +301,7 @@ utili ordinari sono calcolati su dodici mesi per la determinazione dell'aliquota
 durata dell'assoggettamento. Se tuttavia, nel caso summenzionato, la durata dell'esercizio commerciale supera quella
 dell'assoggettamento, gli utili ordinari per la determinazione dell'aliquota d'imposta possono essere riportati a dodici mesi
 solo in base alla durata dell'esercizio commerciale.
+
 2 Gli utili ordinari di un esercizio commerciale che comprende dodici mesi o più non sono convertiti per il calcolo
 
 dell'aliquota d'imposta, nemmeno in caso di assoggettamento inferiore a un anno.
@@ -327,7 +314,7 @@ Art.
 La data della chiusura dei conti non deve essere spostata prevalentemente per motivi fiscali.
 IX.
 
-Imposte alla fonte (art. 98 – 105e LIG) 33
+Imposte alla fonte (art. 98 – 105e LIG) 29
 
 1.
 
@@ -504,7 +491,6 @@ Rendite
 1 Per quanto non sussistano disposizioni derogatorie di accordi internazionali, le rendite di cui all'articolo 103 LIG
 
 soggiacciono all'imposta alla fonte.
-
 2 Se l'imposta alla fonte non viene riscossa perché l'imposizione spetta all'altro stato contraente, il debitore della
 
 prestazione imponibile deve farsi confermare per scritto che il domicilio del beneficiario è all'estero e verificare
@@ -518,6 +504,7 @@ Beneficiari di prestazioni in capitale
 1 Nonostante disposizioni di accordi internazionali, le prestazioni in capitale di cui all'articolo 103 LIG soggiacciono
 
 sempre all'imposta alla fonte, se il beneficiario al momento del pagamento, del versamento, dell'accreditamento o della
+
 compensazione della prestazione imponibile non ha domicilio in Svizzera.
 2 L'imposta riscossa alla fonte è rimborsata dall'Amministrazione cantonale delle imposte, se il beneficiario della
 
@@ -671,7 +658,7 @@ comuni.
 X.
 Art.
 
-Scadenze per i pagamenti (art. 153 LIG) 34
+Scadenze per i pagamenti (art. 153 LIG) 30
 48
 
 Riscossione delle imposte
@@ -690,16 +677,16 @@ dell'anno successivo all'anno fiscale.
 XI.
 Art.
 
-Tassazione zero (art. 156a LIG) 35
-48a 36
+Tassazione zero (art. 156a LIG) 31
+48a 32
 
 Presupposti
 
 1 Per i beneficiari di rendite ai sensi dell'articolo 3 della legge concernente le prestazioni complementari cantonali
 
-all'assicurazione per la vecchiaia, i superstiti e l'invalidità 37 ) con prestazioni complementari mensili, nonché per i
+all'assicurazione per la vecchiaia, i superstiti e l'invalidità 33 ) con prestazioni complementari mensili, nonché per i
 beneficiari di prestazioni assistenziali mensili ai sensi dell'articolo 1 della legge cantonale sull'assistenza alle persone
-nel bisogno 38 può essere emanata su richiesta una tassazione zero, se la sostanza determinante ammonta a meno di
+nel bisogno 34 può essere emanata su richiesta una tassazione zero, se la sostanza determinante ammonta a meno di
 25 000 franchi (persone sole) rispettivamente 40 000 franchi (coniugati).
 2 La sostanza determinante si compone della sostanza netta più la differenza tra il valore fiscale degli immobili e del loro
 
@@ -708,7 +695,7 @@ valore venale secondo l'ultima stima ufficiale.
 
 XII.
 
-Indennità dei comuni (art. 169 – 171 LIG) 39
+Indennità dei comuni (art. 169 – 171 LIG) 35
 
 Art.
 
@@ -717,7 +704,7 @@ Art.
 Controllo degli incartamenti in arrivo
 
 1 Se è prescritta l'archiviazione elettronica, il controllo degli incartamenti in arrivo ha luogo unitamente all'archiviazione.
-2 40 Per il controllo degli incartamenti in arrivo il comune percepisce un'indennità di 7 franchi per ogni caso iscritto a
+2 36 Per il controllo degli incartamenti in arrivo il comune percepisce un'indennità di 7 franchi per ogni caso iscritto a
 
 registro, tuttavia almeno 1 000 franchi.
 3 Per l'archiviazione elettronica il comune riceve in aggiunta 2 franchi per ogni caso iscritto a registro.
@@ -773,32 +760,51 @@ Art.
 
 45 franchi
 
-per il 50% dei casi
+per il
+
+50%
+
+dei casi
 
 50 franchi
 
-per il 60% dei casi
+per il
+
+60%
+
+dei casi
 
 55 franchi
 
-per il 70% dei casi
+per il
+
+70%
+
+dei casi
 
 60 franchi
 
-per il 80% dei casi
+per il
+
+80%
+
+dei casi
 
 65 franchi
 
-per il 90% dei casi.
+per il
+
+90%
+
+dei casi.
 
 2 La quota percentuale dev'essere calcolata deducendo dal totale dei contribuenti coloro che esercitano un'attività
 
 lucrativa indipendente.
+37 Qualora le indennità da versare secondo il capoverso 1 superino l'importo a disposizione secondo l'articolo 171
+capoverso 1 LIG, le aliquote ai sensi del capoverso 1 devono essere ridotte proporzionalmente.
 3
 
-41 Qualora le indennità da versare secondo il capoverso 1 superino l'importo a disposizione secondo l'articolo 171
-
-capoverso 1 LIG, le aliquote ai sensi del capoverso 1 devono essere ridotte proporzionalmente.
 Art.
 
 54
@@ -812,7 +818,7 @@ sostanza non si richiede ai comuni alcuna indennità.
 
 XIII.
 
-Riserve di crisi (art. 45 e 46 OELIG) 42
+Riserve di crisi (art. 45 e 46 OELIG) 38
 
 Art.
 
@@ -821,7 +827,6 @@ Art.
 Numero minimo di lavoratori
 
 Il numero minimo di lavoratori per imprese aventi diritto a riserve di crisi beneficianti di sgravi fiscali è ridotto da 20 a 10.
-
 Art.
 
 56
@@ -832,25 +837,23 @@ Il Governo è competente per:
 a)
 
 prese di posizione giusta l'articolo 8 capoverso 1 nonché articolo 12 capoverso 1 della legge federale sulla
-costituzione di riserve di crisi beneficianti di sgravi fiscali (LCRC) 43 ;
+costituzione di riserve di crisi beneficianti di sgravi fiscali (LCRC) 39 ;
 
 b)
+Art.
 
 la proposta di liberazione generale dei fondi di riserva sul territorio del Cantone giusta l'articolo 8 capoverso 2
 LCRC.
-
-Art.
-
 57
 
 Competenza del Dipartimento dell'interno
 
 Il Dipartimento dell'interno e dell'economia pubblica è competente per la presa in consegna di domande, inoltrate dalle
 imprese e rivolte alla Confederazione, miranti a liberare i fondi di riserva esistenti ai sensi dell'articolo 9 capoverso 1
-LCRC 44 .
+LCRC 40 .
 XIV.
 
-Computo globale d‘imposta 45
+Computo globale d‘imposta 41
 
 Art.
 
@@ -875,10 +878,10 @@ Art.
 
 Addebito al Cantone e ai comuni
 
-1 La quota del computo globale d'imposta che non è a carico della Confederazione a norma dell'articolo 20 del decreto
+1 42 La quota del computo globale d'imposta che non è a carico della Confederazione a norma dell'articolo 20 del decreto
 
-del Consiglio federale 46 viene addebitata in parti uguali al Cantone e al comune di domicilio del richiedente. In casi
-particolari il Dipartimento delle finanze e militare può ordinare una diversa ripartizione.
+del Consiglio federale 43 viene addebitata in parti uguali al Cantone e al comune di domicilio del richiedente. In casi
+particolari il Dipartimento delle finanze e dei comuni può ordinare una diversa ripartizione.
 2 I comuni devono versare all'Amministrazione delle finanze del Cantone dei Grigioni, entro un mese dalla presentazione
 
 del conto, le quote di rimborso a loro carico. In casi di inadempienza il Dipartimento delle finanze è autorizzato ad
@@ -894,10 +897,10 @@ Organizzazione e procedura
 addetta all‘imposta preventiva per persone fisiche, Revisorato fiscale per persone giuridiche).
 2 Per il resto, all'organizzazione e alla procedura è applicabile per analogia l'ordinanza d'esecuzione, emanata dal Gran
 
-Consiglio il 30 marzo 1999, della legge federale sull'imposta preventiva 47 .
+Consiglio il 30 marzo 1999, della legge federale sull'imposta preventiva 44 .
 XV.
 
-Rimborso e computo della trattenuta supplementare d'imposta USA 48
+Rimborso e computo della trattenuta supplementare d'imposta USA 45
 
 Art.
 
@@ -914,7 +917,7 @@ Art.
 Rimborso e computo
 
 La trattenuta supplementare d'imposta USA viene o rimborsata agli aventi diritto in contanti oppure, giusta l'articolo 7
-dell'ordinanza d'esecuzione della legge federale sull'imposta preventiva 49 , emanata dal Gran Consiglio il 30 marzo
+dell'ordinanza d'esecuzione della legge federale sull'imposta preventiva 46 , emanata dal Gran Consiglio il 30 marzo
 1999, computata con le imposte cantonali o comunali dovute.
 Art.
 
@@ -931,11 +934,10 @@ Art.
 Organizzazione
 
 Quanto al resto, per l'organizzazione e la procedura sono applicate per analogia le disposizioni dell'ordinanza
-d'esecuzione, emanata dal Gran Consiglio il 30 marzo 1999, della legge federale sull'imposta preventiva 50 .
-
+d'esecuzione, emanata dal Gran Consiglio il 30 marzo 1999, della legge federale sull'imposta preventiva 47 .
 XVI.
 
-Disposizioni finali 51
+Disposizioni finali 48
 
 Art.
 
@@ -946,40 +948,40 @@ Abrogazione del diritto previgente
 Con l'entrata in vigore delle presenti disposizioni esecutive sono abrogati:
 a)
 
-l'ordinanza sulla deduzione per sottoutilizzazione del 22 ottobre 1996 52 ;
+l'ordinanza sulla deduzione per sottoutilizzazione del 22 ottobre 1996 49 ;
 
 b)
 
-il decreto governativo concernente i gettoni di presenza e le entrate analoghe del 3 settembre 1996 53 ;
+il decreto governativo concernente i gettoni di presenza e le entrate analoghe del 3 settembre 1996 50 ;
 
 c)
 
-l'ordinanza sulle riserve per future spese di ricerca e sviluppo del 12 novembre 1996 54 ;
+l'ordinanza sulle riserve per future spese di ricerca e sviluppo del 12 novembre 1996 51 ;
 
 d)
 
 il decreto governativo concernente gli importi forfettari per spese di amministrazione e manutenzione dei fondi
-sovraedificati del 22 ottobre 1996 55 ;
+sovraedificati del 22 ottobre 1996 52 ;
 
 e)
 
-l'ordinanza d'esecuzione sull'imposta alla fonte del 3 dicembre 1996 56 ;
+l'ordinanza d'esecuzione sull'imposta alla fonte del 3 dicembre 1996 53 ;
 
 f)
 
-il decreto governativo concernente le scadenze di pagamento del 2 dicembre 1997 57 ;
+il decreto governativo concernente le scadenze di pagamento del 2 dicembre 1997 54 ;
 
 g)
 
-le disposizioni di attuazione sulla costituzione di riserve di crisi fiscalmente agevolate del 3 ottobre 1988 58 ;
+le disposizioni di attuazione sulla costituzione di riserve di crisi fiscalmente agevolate del 3 ottobre 1988 55 ;
 
 h)
 
-l'ordinanza d'esecuzione sul computo globale d'imposta del 4 marzo 1968 59 ;
+l'ordinanza d'esecuzione sul computo globale d'imposta del 4 marzo 1968 56 ;
 
 i)
 
-l'ordinanza sul rimborso e sul conteggio della trattenuta supplementare d'imposta U.S.A. del 15 dicembre 1952 60 .
+l'ordinanza sul rimborso e sul conteggio della trattenuta supplementare d'imposta U.S.A. del 15 dicembre 1952 57 .
 
 Art.
 
@@ -990,7 +992,7 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, le presenti disposizioni esecutive entrano in vigore retroattivamente il 1° gennaio 2001.
 2 Gli articoli 3 – 9 entrano in vigore con la legge federale sul coordinamento e la semplificazione delle procedure di
 
-imposizione delle imposte dirette nei rapporti intercantonali 61 .
+imposizione delle imposte dirette nei rapporti intercantonali 58 .
 Note finali
 1
 
@@ -1082,96 +1084,91 @@ Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 23
 
-Introduzione giusta DG del 6 dic. 2004; questa disposizione entra in vigore con la legge federale che sopprime la
-responsabilità degli eredi per le multe fiscali e l'articolo 22a con le disposizioni di diritto fiscale della revisione parziale
-del Codice civile svizzero (diritto delle fondazioni);
-la legge federale che sopprime la responsabilità degli eredi per le multe fiscali entra in vigore il 1° marzo 2005, se non
-riesce un referendum (termine di referendum: 27 gen. 2005).
+Abrogazione giusta DG del 6 feb. 2007; entrata in vigore il 1° gen. 2007
 
 24
 
-L'art. 57 cpv. 3 LAID è stato abrogato con la legge federale che sopprime la responsabilità degli eredi per multe fiscali.
+Testo giusta DG del 13 feb. 2006; entrato in vigore il 1° gen. 2006
 
 25
 
-RS 642.14
+Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 26
 
-Questa disposizione corrisponde a quella dell'art. 78c cpv. 1 LAID e diventa l'art. 188g cpv. 1 LIG.
+Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 27
 
-Questa disposizione corrisponde a quella dell'art. 78c cpv. 2 LAID e diventa l'art. 188g cpv. 2 LIG.
+La presente disposizione è una conseguenza delle modifiche nell'art. 9 cpv. 2 lett. i e nell'art. 25 cpv. 1 lett. c LAID.
 
 28
 
-Testo giusta DG del 13 feb. 2006; entrato in vigore il 1° gen. 2006
+Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 29
 
-Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 30
 
-Introduzione giusta DG del 6 dic. 2004; la presente disposizione entra in vigore con le disposizioni di diritto fiscale
-della revisione del Codice civile svizzero (diritto delle fondazioni) dell'8 ott. 2004.
+Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 31
 
-La presente disposizione è una conseguenza delle modifiche nell'art. 9 cpv. 2 lett. i e nell'art. 25 cpv. 1 lett. c LAID.
+Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 32
 
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 33
 
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 544.300.
 
 34
 
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 546.250.
 
 35
 
-Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 36
 
-Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+Testo giusta DG del 6 dic. 2004; entrato in vigore il 1° gen. 2005
 
 37
 
-CSC 544.300.
+Introduzione giusta DG del 17 dic. 2002
 
 38
 
-CSC 546.250.
+Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 39
 
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+RS 823.33
 
 40
 
-Testo giusta DG del 6 dic. 2004; entrato in vigore il 1° gen. 2005
+RS 823.33
 
 41
 
-Introduzione giusta DG del 17 dic. 2002
+Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 42
 
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4299; entrato in vigore il 1° gen. 2007
 
 43
 
-RS 823.33
+RS 672.201
 
 44
 
-RS 823.33
+CSC 720.430
 
 45
 
@@ -1179,7 +1176,7 @@ Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 46
 
-RS 672.201
+CSC 720.430
 
 47
 
@@ -1191,53 +1188,41 @@ Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
 
 49
 
-CSC 720.430
+CSC 720.030
 
 50
 
-CSC 720.430
+DG prot. no. 2016
 
 51
 
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.025
 
 52
 
-CSC 720.030
+DG prot. no. 2340
 
 53
 
-DG prot. no. 2016
+CSC 720.040
 
 54
 
-CSC 720.025
+DG prot. no. 2380
 
 55
 
-DG prot. no. 2340
+CSC 720.020
 
 56
 
-CSC 720.040
+CSC 720.150
 
 57
 
-DG prot. no. 2380
-
-58
-
-CSC 720.020
-
-59
-
-CSC 720.150
-
-60
-
 CSC 720.500
 
-61
+58
 
 Suddetta legge federale entra in vigore, una volta decorso il termine di referendum (7 aprile 2001), retroattivamente il
 1° gen. 2001.
