@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 lang: "it"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20030601-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700
 
 (Legge sulla pianificazione del territorio, LPT)1
-del 22 giugno 1979 (Stato 13 maggio 2003)
+del 22 giugno 1979 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22quater e 34sexies della Costituzione federale2;3
@@ -59,10 +59,9 @@ Art. 2
 
 Obbligo di pianificare
 
-1 Confederazione,
+1 Confederazione, Cantoni e Comuni elaborano e coordinano le pianificazioni neces-
 
-Cantoni e Comuni elaborano e coordinano le pianificazioni
-necessarie ai loro compiti d’incidenza territoriale.
+sarie ai loro compiti d’incidenza territoriale.
 2 Essi tengono conto delle incidenze territoriali della loro altra attività.
 
 RU 1979 1573
@@ -85,8 +84,8 @@ FF 1978 I 959
 Sistemazione del territorio
 
 3 Le autorità incaricate di compiti pianificatori badano di lasciare alle autorità loro
-subordinate il margine d’apprezzamento necessario per adempiere i loro compiti.
 
+subordinate il margine d’apprezzamento necessario per adempiere i loro compiti.
 Art. 3
 
 Principî pianificatori
@@ -165,6 +164,7 @@ Informazione e partecipazione
 
 e sullo sviluppo delle pianificazioni previste dalla presente legge.
 2 Esse provvedono per un’adeguata partecipazione della popolazione al processo
+
 pianificatorio.
 3 I piani previsti dalla presente legge sono pubblici.
 
@@ -189,7 +189,7 @@ cazioni secondo la presente legge, è dovuta piena indennità.
 proprietà sia menzionato nel registro fondiario.
 
 Titolo secondo: Misure pianificatorie
-Capitolo 1: Piani direttori dei Catoni
+Capitolo 1: Piani direttori dei Cantoni
 Art. 6
 
 Fondamenti
@@ -210,8 +210,7 @@ quali basi naturali della vita;
 
 c.
 
-sono minacciati in misura rilevante da pericoli naturali o da immissioni
-nocive.
+sono minacciati in misura rilevante da pericoli naturali o da immissioni nocive.
 
 3 Essi informano sullo stato e lo sviluppo auspicabile:
 
@@ -235,15 +234,15 @@ Collaborazione tra autorità
 tivi compiti interferiscono.
 2 Se i Cantoni non si accordano tra di loro, oppure con la Confederazione, sulla
 
-coordinazione delle loro attività d’incidenza territoriale, può essere richiesta la procedura di conciliazione prevista dall’articolo 12.
-3 I Cantoni di frontiera si adoperano per collaborare con le autorità regionali dei Pae-
+coordinazione delle loro attività d’incidenza territoriale, può essere richiesta la
+procedura di conciliazione prevista dall’articolo 12.
+3 I Cantoni di frontiera si adoperano per collaborare con le autorità regionali dei
 
-si limitrofi in quanto i loro provvedimenti possano ripercuotersi oltre confine.
+Paesi limitrofi in quanto i loro provvedimenti possano ripercuotersi oltre confine.
 
 3
 
 700
-
 Art. 8
 
 Sistemazione del territorio
@@ -265,7 +264,9 @@ Art. 9
 Obbligatorietà e adattamento
 
 1 I piani direttori vincolano le autorità.
-2 In caso di mutate condizioni o di nuovi compiti o quando sia possibile una soluzione complessivamente migliore, i piani direttori sono riesaminati e, se necessario,
+2 In caso di mutate condizioni o di nuovi compiti o quando sia possibile una solu-
+
+zione complessivamente migliore, i piani direttori sono riesaminati e, se necessario,
 adattati.
 3 Di regola, i piani direttori sono riesaminati globalmente ogni 10 anni e, se necessario, rielaborati.
 
@@ -275,8 +276,8 @@ Competenza e procedura
 
 1 I Cantoni disciplinano competenza e procedura.
 2 Essi regolano, per l’elaborazione dei piani direttori, il modo di collaborazione dei
-Comuni e degli altri enti ai quali incombono compiti d’incidenza territoriale.
 
+Comuni e degli altri enti ai quali incombono compiti d’incidenza territoriale.
 Art. 11
 
 Approvazione del Consiglio federale
@@ -284,9 +285,9 @@ Approvazione del Consiglio federale
 1 Il Consiglio federale approva i piani direttori e le loro modificazioni, se gli stessi
 
 sono conformi alla presente legge, segnatamente se tengono conto in modo appropriato dei compiti d’incidenza territoriale della Confederazione e dei Cantoni vicini.
-2 I piani direttori vincolano la Confederazione e i Cantoni vicini soltanto dopo la
-loro approvazione da parte del Consiglio federale.
+2 I piani direttori vincolano la Confederazione e i Cantoni vicini soltanto dopo la loro
 
+approvazione da parte del Consiglio federale.
 Art. 12
 
 Conciliazione
@@ -295,8 +296,10 @@ Conciliazione
 
 gli interessati, ordina una procedura di conciliazione.
 2 Per la durata della procedura di conciliazione, il Consiglio federale vieta quanto
+
 possa influire negativamente sull’esito della stessa.
 3 Mancando ogni accordo, il Consiglio federale decide il più tardi entro tre anni dal
+
 momento in cui ha ordinato la procedura di conciliazione.
 
 4
@@ -350,15 +353,16 @@ mento alimentare, a salvaguardare il paesaggio e lo spazio per lo svago o ad ass
 costruzioni, in sintonia con le loro differenti funzioni e comprendono:
 a.
 
-i terreni idonei alla coltivazione agricola o all’orticoltura produttiva necessari all’adempimento dei vari compiti dell’agricoltura;
+i terreni idonei alla coltivazione agricola o all’orticoltura produttiva necessari
+all’adempimento dei vari compiti dell’agricoltura;
 
 b.
 
 i terreni che, nell’interesse generale, devono essere coltivati dall’agricoltura.
 
 2 Per quanto possibile, devono essere delimitate ampie superfici contigue.
-3 Nelle loro pianificazioni, i Cantoni tengono conto in maniera adeguata delle
-diverse funzioni della zona agricola.
+3 Nelle loro pianificazioni, i Cantoni tengono conto in maniera adeguata delle diverse
+funzioni della zona agricola.
 
 5
 
@@ -380,6 +384,7 @@ Edifici e impianti conformi alla zona agricola
 coltivazione agricola o all’orticoltura. È fatta salva una descrizione più restrittiva
 della conformità alla zona ai sensi dell’articolo 16 capoverso 3.
 2 Edifici e impianti che servono all’ampliamento interno di un’azienda agricola o
+
 orticola produttiva rimangono in ogni caso conformi alla zona.
 3 Edifici e impianti che vanno al di là di un ampliamento interno dell’azienda pos-
 
@@ -450,10 +455,12 @@ Pianificazione del territorio – LF
 
 2 Le zone edificabili sono equipaggiate dall’ente pubblico nei termini previsti dal
 
-programma di urbanizzazione.8 Il diritto cantonale disciplina i contributi dei proprietari fondiari.
-3 Se l’ente pubblico non urbanizza le zone edificabili nei termini previsti, deve permettere ai proprietari fondiari di provvedere da sé all’urbanizzazione dei fondi
-secondo i piani approvati dall’ente pubblico oppure di anticipare le spese d’urbanizzazione giusta il diritto cantonale.9
+programma di urbanizzazione.8 Il diritto cantonale disciplina i contributi dei
+proprietari fondiari.
+3 Se l’ente pubblico non urbanizza le zone edificabili nei termini previsti, deve per-
 
+mettere ai proprietari fondiari di provvedere da sé all’urbanizzazione dei fondi
+secondo i piani approvati dall’ente pubblico oppure di anticipare le spese d’urbanizzazione giusta il diritto cantonale.9
 Art. 20
 
 Ricomposizione particellare
@@ -467,8 +474,9 @@ Art. 21
 Obbligatorietà e adattamento
 
 1 I piani d’utilizzazione vincolano ognuno.
-2 In caso di notevole cambiamento delle circostanze, i piani d’utilizzazione sono riesaminati e, se necessario, adattati.
+2 In caso di notevole cambiamento delle circostanze, i piani d’utilizzazione sono rie-
 
+saminati e, se necessario, adattati.
 Art. 22
 
 Autorizzazione edilizia
@@ -528,8 +536,8 @@ Cambiamenti di destinazione senza lavori di trasformazione
 fuori delle zone edificabili
 
 1 Quando il cambiamento di destinazione di un edificio o di un impianto fuori delle
-zone edificabili non necessita lavori di trasformazione ai sensi dell’articolo 22 capoverso 1, l’autorizzazione è rilasciata se:
 
+zone edificabili non necessita lavori di trasformazione ai sensi dell’articolo 22 capoverso 1, l’autorizzazione è rilasciata se:
 a.
 
 non ne deriva alcuna nuova ripercussione sul territorio, sull’urbanizzazione e
@@ -539,9 +547,9 @@ b.
 
 esso non contravviene ad alcun altro atto normativo federale.
 
-2 L’autorizzazione eccezionale è rilasciata con la riserva di una nuova decisione, pre-
+2 L’autorizzazione eccezionale è rilasciata con la riserva di una nuova decisione,
 
-sa d’ufficio, in caso di mutate condizioni.
+presa d’ufficio, in caso di mutate condizioni.
 Art. 24b12
 
 mAziende accessorie non agricole fuori delle zone edificabili
@@ -550,13 +558,18 @@ mAziende accessorie non agricole fuori delle zone edificabili
 
 mentare, è possibile autorizzare lavori di trasformazione degli edifici e impianti esistenti per installare un’azienda accessoria affine non agricola. Il requisito giusta
 l’articolo 24 lettera a non dev’essere soddisfatto.
-2 L’azienda accessoria può essere utilizzata soltanto dal gestore dell’azienda agricola.
+2 L’azienda accessoria può essere utilizzata soltanto dal gestore dell’azienda agri-
+
+cola.
 3 L’esistenza dell’azienda accessoria è menzionata nel registro fondiario.
-4 Le aziende accessorie non agricole costituiscono parte integrante dell’azienda agricola e soggiacciono al divieto di divisione materiale e di frazionamento a tenore
-degli articoli 58-60 della legge federale del 4 ottobre 199113 sul diritto fondiario
+4 Le aziende accessorie non agricole costituiscono parte integrante dell’azienda agri-
+
+cola e soggiacciono al divieto di divisione materiale e di frazionamento a tenore
+degli articoli 58–60 della legge federale del 4 ottobre 199113 sul diritto fondiario
 rurale.
-5 Le disposizioni della legge federale sul diritto fondiario rurale concernenti le
-aziende accessorie non agricole non sono applicabili alle aziende accessorie di cui al
+5 Le disposizioni della legge federale sul diritto fondiario rurale concernenti le azien-
+
+de accessorie non agricole non sono applicabili alle aziende accessorie di cui al
 presente articolo.
 
 10
@@ -583,9 +596,7 @@ Art. 24c14
 Edifici e impianti esistenti fuori delle zone edificabili,
 non conformi alla destinazione della zona
 
-1 Fuori delle zone edificabili, gli edifici e impianti utilizzabili in base alla loro desti-
-
-nazione ma non più conformi alla destinazione della zona, sono per principio protetti
+1 Fuori delle zone edificabili, gli edifici e impianti utilizzabili in base alla loro destinazione ma non più conformi alla destinazione della zona, sono per principio protetti
 nella propria situazione di fatto.
 2 Con l’autorizzazione dell’autorità competente, tali edifici e impianti possono essere
 rinnovati, trasformati parzialmente, ampliati con moderazione o ricostruiti, purché
@@ -598,7 +609,6 @@ Eccezioni di diritto cantonale per edifici e impianti
 fuori delle zone edificabili
 
 1 In edifici abitativi agricoli, conservati nella loro sostanza, il diritto cantonale può
-
 autorizzare un’utilizzazione a scopi abitativi extra-agricoli.
 2 Il diritto cantonale può inoltre autorizzare il cambiamento totale di destinazione di
 
@@ -659,8 +669,7 @@ Competenze cantonali
 
 1 I Cantoni disciplinano competenza e procedura.
 1bis Essi stabiliscono i termini per le procedure necessarie a erigere, trasformare,
-
-mutare di destinazione edifici e impianti e ne disciplinano gli effetti. 16
+mutare di destinazione edifici e impianti e ne disciplinano gli effetti.16
 2 Per tutti i progetti edilizi fuori delle zone edificabili, l’autorità cantonale competente decide se siano conformi alla zona o se un’eccezione possa essere autorizzata.17
 
 Art. 25a18
@@ -693,15 +702,18 @@ provvede alla concordanza materiale e se possibile alla notificazione comune
 o simultanea delle decisioni.
 
 3 Le decisioni non devono contenere contraddizioni.
-4 Questi principi sono applicabili per analogia alla procedura dei piani d’utilizzazione.
+4 Questi principi sono applicabili per analogia alla procedura dei piani d’utilizza-
 
+zione.
 Art. 26
 
 Approvazione dei piani d’utilizzazione da parte dell’autorità
 cantonale
 
 1 Un’autorità cantonale approva i piani d’utilizzazione e le loro modificazioni.
-2 Essa esamina se sono conformi con i piani direttori cantonali approvati dal Consiglio federale.
+2 Essa esamina se sono conformi con i piani direttori cantonali approvati dal Con-
+
+siglio federale.
 3 I piani d’utilizzazione diventano vincolanti approvati che siano dall’autorità cantonale.
 
 16
@@ -749,7 +761,8 @@ Art. 30
 Presupposto per altri sussidi
 
 I sussidi della Confederazione, previsti da altre leggi federali, per provvedimenti
-d’incidenza territoriale sono subordinati alla congruenza di questi con i piani direttori approvati.
+d’incidenza territoriale sono subordinati alla congruenza di questi con i piani direttori
+approvati.
 
 Titolo quarto: Organizzazione
 Art. 31
@@ -767,8 +780,8 @@ L’Ufficio federale dello sviluppo territoriale è il servizio competente della
 20
 
 Abrogato dal n. I della LF del 13 dic. 2002 (RU 2003 1021; FF 2002 6208).
-Nuova denominazione giusta il DCF non pubblicato del 17 mag. 2000. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 17 mag. 2000. Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 
 11
 
@@ -782,33 +795,31 @@ Art. 33
 Diritto cantonale
 
 1 I piani d’utilizzazione sono pubblicati.
-2 Il diritto cantonale prevede almeno un rimedio di diritto contro le decisioni e i piani di utilizzazione fondati sulla presente legge e sulle sue disposizioni di applicazione cantonali e federali.
+2 Il diritto cantonale prevede almeno un rimedio di diritto contro le decisioni e i piani
+
+di utilizzazione fondati sulla presente legge e sulle sue disposizioni di applicazione
+cantonali e federali.
 3 Il diritto cantonale garantisce:
 
-a.
-
-la legittimazione a ricorrere, per lo meno nella stessa misura di quella prevista per il ricorso di diritto amministrativo al Tribunale federale;
-
+a.21 la legittimazione a ricorrere, per lo meno nella stessa misura di quella prevista per il ricorso al Tribunale federale in materia di diritto pubblico;
 b.
 
 il riesame completo da parte di almeno una istanza.
 
 4 Per l’impugnazione di decisioni pronunciate da autorità cantonali e alle quali è
 
-applicabile l’articolo 25a capoverso 1, occorre prevedere autorità di ricorso uniche.21
-Art. 34
+applicabile l’articolo 25a capoverso 1, occorre prevedere autorità di ricorso uniche.22
+Art. 3423
 
 Diritto federale
 
-1 Il ricorso di diritto amministrativo al Tribunale federale è ammesso contro le deci-
+1 I rimedi giuridici proponibili dinanzi alle autorità federali sono retti dalle disposi-
 
-sioni cantonali di ultima istanza concernenti indennità per restrizioni della proprietà
-(art. 5), conformità alla destinazione della zona di edifici o impianti fuori della zona
-edificabile nonché autorizzazioni ai sensi degli articoli 24–24d.22
-2 Cantoni e Comuni sono legittimati a ricorrere.
-3 Le altre decisioni cantonali di ultima istanza sono definitive; è riservato il ricorso
+zioni generali sull’amministrazione della giustizia federale.
+2 I Cantoni e i Comuni sono legittimati a ricorrere contro le decisioni cantonali di
 
-di diritto pubblico al Tribunale federale.
+ultima istanza concernenti indennità per restrizioni della proprietà (art. 5), la conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile
+nonché autorizzazioni ai sensi degli articoli 24–24d.
 
 Titolo sesto: Disposizioni finali
 Art. 35
@@ -819,8 +830,8 @@ Termini per i piani direttori e d’utilizzazione
 
 a.
 
-i piani direttori siano al più tardi presenti cinque anni dopo l’entrata in
-vigore della legge;
+i piani direttori siano al più tardi presenti cinque anni dopo l’entrata in vigore
+della legge;
 
 b.
 
@@ -828,19 +839,22 @@ i piani d’utilizzazione siano elaborati in tempo utile, o comunque presenti
 otto anni dopo l’entrata in vigore della legge.
 
 2 Il Consiglio federale può eccezionalmente prorogare il termine per i piani direttori.
-3 I piani direttori e i piani d’utilizzazione cantonali vigenti al momento dell’entrata
-in vigore della presente legge rimangono validi secondo il diritto cantonale fintanto
-che non saranno approvati dall’autorità competente.
+3 I piani direttori e i piani d’utilizzazione cantonali vigenti al momento dell’entrata in
 
+vigore della presente legge rimangono validi secondo il diritto cantonale fintanto che
+non saranno approvati dall’autorità competente.
 21
 22
+23
 
 12
 
+Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997
 (RU 1996 965 966; FF 1994 III 971).
-Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
-(RU 2000 2042 2046; FF 1996 III 457).
+Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Pianificazione del territorio – LF
 
@@ -867,9 +881,9 @@ federale non siano presi i provvedimenti necessari, il Consiglio federale può s
 zone d’utilizzazione transitorie. Entro tali zone nulla può essere intrapreso che possa
 influire negativamente sulla pianificazione dell’utilizzazione.
 2 Appena i piani d’utilizzazione sono presenti, il Consiglio federale abroga le zone di
-
 utilizzazione transitorie.
-Art. 37a23
+
+Art. 37a24
 
 Edifici e impianti utilizzati a scopi commerciali, esterni alla zona
 edificabile e non conformi alla destinazione della zona
@@ -882,14 +896,15 @@ Art. 38
 Modificazione della legge federale contro l’inquinamento delle
 acque
 
-La legge federale dell’8 ottobre 197124 contro l’inquinamento delle acque è modificata come segue:
+La legge federale dell’8 ottobre 197125 contro l’inquinamento delle acque
+è modificata come segue:
 Art. 19
 ...
 Art. 20
 ...
 
-23
 24
+25
 
 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
 (RU 2000 2042 2046; FF 1996 III 457).
@@ -909,9 +924,9 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198025
+Data dell’entrata in vigore: 1° gennaio 198026
 
-25
+26
 
 14
 
