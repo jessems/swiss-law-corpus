@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.100"
 title: "Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/40987/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40993/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7867"
 format: "pdf"
 ---
@@ -281,9 +281,9 @@ Art.
 
 19 17
 
-Gravami nella procedura amministrativa
+Ricorsi nella procedura amministrativa
 
-1 Le decisioni dell'Ufficio della circolazione possono essere impugnate dalla persona interessata con gravame di diritto
+1 Le decisioni dell'Ufficio della circolazione possono essere impugnate dalla persona interessata con ricorso
 
 amministrativo al Dipartimento di giustizia, polizia e sanità.
 2 Contro le decisioni del Dipartimento la persona interessata può interporre appello alla Commissione del Tribunale
@@ -384,11 +384,14 @@ della legge sulla giustizia penale sulla procedura penale dinanzi ad autorità a
 
 amministrativo. Questo esamina liberamente la decisione dal profilo dei fatti e del diritto.
 27 Le decisioni amministrative sui regolamenti di circolazione stradale possono essere fatte proseguire al Dipartimento
-di giustizia e polizia se emanate dalla Polizia cantonale, e al Governo se emanate dai comuni, dopo lo svolgimento di
+se emanate dalla Polizia cantonale.
 4
 
-una procedura d'opposizione nel comune e l'approvazione da parte del Dipartimento di giustizia e polizia. Viene
-applicata la legge sulla procedura nelle pratiche amministrative e costituzionali. 28
+5
+
+28 Le decisioni amministrative sui regolamenti di circolazione stradale necessitano, se emanate dai comuni, dopo lo
+
+svolgimento di una procedura d'opposizione nel comune, dell'approvazione del Dipartimento.
 Art.
 
 26
@@ -484,8 +487,8 @@ RS 741.51
 
 17
 
-Testo giusta revisione tramite art. 1 cif. 25 dell'ordinanza del Gran Consiglio sull'adeguamento di atti legislativi del
-Gran Consiglio all'art. 6 cif. 1 CEDU e art. 98a OG
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa del 31 ago. 2006; entrato in vigore il 1° gen. 2007
 
 18
 
@@ -526,13 +529,14 @@ Gran Consiglio all'art. 6 cif. 1 CEDU e art. 98a OG
 
 27
 
-Testo giusta art. 1 cifra 5 dell'ordinanza sull'adeguamento di atti legislativi del Gran Consiglio alla LPAC, CSC 370.550,
-AGS 1982, 1030
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5022; entrato in vigore il 1° gen. 2007
 
 28
 
-CSC 370.500
+Introduzione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
 
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5022; entrata in vigore il 1° gen. 2007
 29
 
 RS 741.51
