@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der direkten Bundessteuer
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 22. November 2005)
+vom 10. Dezember 1992 (Stand am 28. November 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
@@ -49,7 +49,7 @@ Ratenweiser Vorausbezug
 
 Eidgenössische Steuerverwaltung kann die kantonale Verwaltung für die
 direkte Bundessteuer auf deren Antrag hin ermächtigen, die direkte Bundessteuer
-ratenweise im voraus zu beziehen.
+ratenweise im Voraus zu beziehen.
 
 2 Für Ratenzahlungen ist ein Vergütungszins nach Artikel 4 zu gewähren.
 3 Ein Verzugszins ist bei ratenweisem Vorausbezug nicht geschuldet.
@@ -118,7 +118,7 @@ lungseingang erfolgt.
 3 Das
 
 Eidgenössische Finanzdepartement setzt den Vergütungszinssatz für jedes
-Kalenderjahr fest und gibt ihn in einem Anhang zu dieser Verordnung bekannt. Kantone, welche die Steuer ratenweise im voraus beziehen, können diesen Zinssatz über
+Kalenderjahr fest und gibt ihn in einem Anhang zu dieser Verordnung bekannt. Kantone, welche die Steuer ratenweise im Voraus beziehen, können diesen Zinssatz über
 das Kalenderjahr hinaus bis zur Fälligkeit der Steuer anwenden.
 Art. 5
 
@@ -148,7 +148,7 @@ Fälligkeit und Verzinsung der direkten Bundessteuer
 
 Anhang4
 (Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
-Für das Kalenderjahr 2006 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
+Für das Kalenderjahr 2007 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
 Gültig für
 
 Verzugs- und
@@ -159,18 +159,24 @@ Vergütungszins
 für Vorauszahlungen
 (in Prozenten)
 
-2006
-20056
-20047
-20038
-20029
-200110
-200011
-199912
-199813
-199714
-199615
-199516
+2007
+
+3,5
+
+1,0
+
+20066
+20057
+20048
+20039
+200210
+200111
+200012
+199913
+199814
+199715
+199616
+199517
 
 3,5
 3,5
@@ -212,23 +218,25 @@ für Vorauszahlungen
 14
 15
 16
+17
 
 Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
-gemäss Ziff. I der V des EFD vom 21. Okt. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5027).
+gemäss Ziff. I der V des EFD vom 9. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4661).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
-Änd. vom 2. Nov. 2004, AS 2004 4621
-Änd. vom 19. Nov. 2003, AS 2003 4287
-Änd. vom 19. Nov. 2002, AS 2002 4055
-Änd. vom 28. Nov. 2001, AS 2001 3088
-Änd. vom 27. Nov. 2000, AS 2000 2862
-Änd. vom 26. Nov. 1999, AS 1999 3136
-Änd. vom 3. Nov. 1998, AS 1998 2724
-Änd. vom 8. Dez. 1997, AS 1997 3015
-Änd. vom 4. Dez. 1996, AS 1996 3430
-Änd. vom 7. Dez. 1995, AS 1995 5460
-Änd. vom 29. Nov. 1994, AS 1994 2786
+Änd. vom 21. Okt. 2005 (AS 2005 5027)
+Änd. vom 2. Nov. 2004 (AS 2004 4621)
+Änd. vom 19. Nov. 2003 (AS 2003 4287)
+Änd. vom 19. Nov. 2002 (AS 2002 4055)
+Änd. vom 28. Nov. 2001 (AS 2001 3088)
+Änd. vom 27. Nov. 2000 (AS 2000 2862)
+Änd. vom 26. Nov. 1999 (AS 1999 3136)
+Änd. vom 3. Nov. 1998 (AS 1998 2724)
+Änd. vom 8. Dez. 1997 (AS 1997 3015)
+Änd. vom 4. Dez. 1996 (AS 1996 3430)
+Änd. vom 7. Dez. 1995 (AS 1995 5460)
+Änd. vom 29. Nov. 1994 (AS 1994 2786)
 
 3
 
