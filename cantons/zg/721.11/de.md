@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2003-06-07"
-source: "https://www.lexfind.ch/tolv/105436/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/105440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "pdf"
 ---
@@ -35,12 +35,12 @@ SR 700
 3)
 BGS 111.1
 4)
-Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juli 2003
+Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juli 2003.
 1)
 2)
 
 1
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 §3
@@ -73,10 +73,10 @@ Die Baudirektion fördert und überwacht den Vollzug des Gesetzes.
 2
 Die Baudirektion
 a) beschliesst kleine Änderungen von kantonalen Zonen- und Sondernutzungsplänen;
-Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003
-Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991 (SR 814.20), Art. 19 ff.
+Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003.
+Bundesgesetz über den Schutz der Gewässer vom 24. Jan. 1991 (SR 814.20), Art. 19 ff.
 3)
-Fassung gemäss § 7 Bst. a) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000
+Fassung gemäss § 7 Bst. a DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 1)
 2)
 
@@ -117,10 +117,10 @@ Der Gemeinderat kann seine Befugnisse als Baubewilligungs- und Baupolizeibehörd
 1)
 
 Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am
-8. März 1999 (Art. 52 Bundesgesetz über den Wald vm 4. Oktober 1991; SR 921.0).
+8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
 
 3
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 2. Abschnitt
@@ -137,8 +137,11 @@ d) für die Erschliessung, Ver- und Entsorgung des ganzen Raums.
 Der kantonale Richtplan enthält Standorte von öffentlichen Bauten und
 Anlagen.
 3
-Als Gesamtrichtplan koordiniert er die Planungen und umfasst die Teilrichtpläne gemäss der Spezialgesetzgebung, namentlich jene über den Verkehr, die kantonalen Naturschutzgebiete und die Abfallanlagen, über die Abbau- und Rekultivierungsgebiete, sowie den Teilrichtplan Naturgefahren und
-den Teilrichtplan Gewässer.1)
+Als Gesamtrichtplan koordiniert er die Planungen und umfasst die
+Teilrichtpläne gemäss der Spezialgesetzgebung, namentlich jene über den
+Verkehr, die kantonalen Naturschutzgebiete und die Abfallanlagen, über die
+Abbau- und Rekultivierungsgebiete, sowie den Teilrichtplan Naturgefahren
+und den Teilrichtplan Gewässer.1)
 §9
 Kantonale Nutzungspläne (Zonen)
 Kantonale Zonen sind
@@ -159,7 +162,7 @@ Bewilligung des Gemeinderates.
 
 Fassung gemäss § 97 Bst. g GewG vom 25. Nov. 1999 (GS 26, 591); in Kraft am 1. Mai 2000.
 Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1) und Bundesgesetz über den
-Schutz der Gewässer vom 24. Januar 1991, §§ 20 und 21 (SR 814.20)
+Schutz der Gewässer vom 24. Jan. 1991, §§ 20 und 21 (SR 814.20).
 
 721.11
 2
@@ -196,18 +199,18 @@ b) dem Kanton jährlich die abgebauten Kubaturen, die verkauften Kiesmengen sowi
 3
 Der Kanton kann nach Anhörung der Betroffenen das Einzugsgebiet von
 Material für die Auffüllung und Rekultivierung einer Kiesgrube festlegen.3)
-Denkmalschutzgesetz vom 26. April 1990 (BGS 423.11)
-Bundesgesetz über die Raumplanung, Änderung vom 20. März 1998, Art. 24d (SR 700)
+Denkmalschutzgesetz vom 26. April 1990 (BGS 423.11).
+Bundesgesetz über die Raumplanung, Änderung vom 20. März 1998, Art. 24d (SR 700).
 3)
-Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003
+Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003.
 4)
 Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am
-8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Oktober 1991; SR 921.0).
+8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
 1)
 2)
 
 5
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 § 14
@@ -247,7 +250,7 @@ Verzinsung der von Dritten bevorschussten Erschliessungskosten.
 6
 
 Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am
-8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Oktober 1991; SR 921.0).
+8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
 
 721.11
 § 18
@@ -288,7 +291,7 @@ Die Reserve-Bauzonen sind den Bauzonen gleichgestellt. Sie umfassen
 Land, dessen künftige Nutzung bestimmt und dessen Erschliessung etappiert
 ist.
 7
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 2
@@ -308,7 +311,8 @@ kantonale Richtplan und der gemeindliche Zonenplan ermöglichen.
 1
 Weilerzonen dienen der Erhaltung von Kleinsiedlungen. Sie lassen eine
 massvolle Entwicklung zu, sofern die Erschliessung und die Übernahme der
-Erschliessungskosten durch die Grundeigentümer gewährleistet sind. Sie umfassen mindestens fünf Gebäude, davon mindestens drei Wohngebäude, in enger räumlicher Beziehung.
+Erschliessungskosten durch die Grundeigentümer gewährleistet sind. Sie umfassen mindestens fünf Gebäude, davon mindestens drei Wohngebäude, in
+enger räumlicher Beziehung.
 2
 Der kantonale Richtplan weist die möglichen Gebiete für Weilerzonen
 aus.
@@ -330,7 +334,7 @@ Golfplätze.
 
 8
 
-Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003
+Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003.
 
 721.11
 § 28
@@ -368,10 +372,10 @@ Planungsarbeit.
 1)
 
 Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 1990 (BGS 423.11); Gesetz
-über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 423.1)
+über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 423.1).
 
 9
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 § 311)
@@ -411,7 +415,7 @@ Im Baulinienraum sind von der öffentlichen Planauflage an Neu- und
 wesentliche Umbauten sowie mit dem späteren Zweck des Landes in Widerspruch stehende Änderungen unzulässig.
 1)
 
-Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003
+Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003.
 
 10
 
@@ -455,7 +459,7 @@ Die Beschwerdemöglichkeit gemäss § 41 entfällt.
 SR 700
 
 11
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 § 38
@@ -515,7 +519,8 @@ Genehmigung von gemeindlichen Bauvorschriften,
 Zonen- und Bebauungsplänen sowie Baulinien- und Strassenplänen
 1
 Die Genehmigung von neuen, geänderten oder aufgehobenen gemeindlichen Bauvorschriften, Zonen- oder Bebauungsplänen sowie Baulinien- und
-Strassenplänen erfolgt grundsätzlich im Sinne der Vorschriften der Spezialgesetzgebung1). Die Prüfung durch den Regierungsrat erstreckt sich auf Übereinstimmung der gemeindlichen Bauvorschriften und Pläne mit dem eidgenössischen und kantonalen Recht, insbesondere mit dem Raumplanungsgesetz2), dem Planungs- und Baugesetz und dem kantonalen Richtplan. Der Ermessensspielraum der Einwohnergemeinden muss gewahrt bleiben.
+Strassenplänen erfolgt grundsätzlich im Sinne der Vorschriften der Spezialgesetzgebung1). Die Prüfung durch den Regierungsrat erstreckt sich auf Übereinstimmung der gemeindlichen Bauvorschriften und Pläne mit dem eidgenössischen und kantonalen Recht, insbesondere mit dem Raumplanungsgesetz2), dem Planungs- und Baugesetz und dem kantonalen Richtplan. Der
+Ermessensspielraum der Einwohnergemeinden muss gewahrt bleiben.
 2
 Der Regierungsrat koordiniert seine Genehmigungen mit allfälligen Beschwerdeentscheiden in der gleichen Sache.
 3
@@ -527,11 +532,11 @@ Der Gemeinderat unterbreitet gemeindliche Richtpläne, ohne die Quartiergestaltu
 1)
 2)
 
-Art. 26 RPG; § 36 Abs. 1 Ziff. 2 Gemeindegesetz vom 4. September 1980 (BGS 171.1)
+Art. 26 RPG; § 36 Abs. 1 Ziff. 2 Gemeindegesetz vom 4. Sept. 1980 (BGS 171.1).
 SR 700
 
 13
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 2
@@ -604,11 +609,10 @@ Das bäuerliche Bodenrecht1) bleibt insbesondere für Grenzverbesserungen bei la
 
 1)
 
-Bundesgesetz über des bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991 (SR 211.412.11); Bodenverbesserungs-Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom 27. Oktober 1960 (BGS
-923.1)
+Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Okt. 1991 (SR 211.412.11); Bodenverbesserungs-Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom 27. Okt. 1960 (BGS 923.1).
 
 15
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 § 49
@@ -649,7 +653,7 @@ die Einleitung des Verfahrens, über die Neuzuteilung samt Entschädigungen
 und Kostenverteilung sowie über eine allfällige Bauverpflichtung1).
 1)
 
-Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (SR 843; WEG), Art. 9
+Wohnbau- und Eigentumsförderungsgesetz vom 4. Okt. 1974 (SR 843; WEG), Art. 9.
 
 16
 
@@ -690,10 +694,10 @@ Enteignete können die Ausdehnung der Enteignung verlangen
 a) auf das ganze Recht, wenn die angestrebte flächenmässige oder inhaltliche Teilenteignung die bestimmungsgemässe Verwendung des verbleibenden Teiles verunmöglicht oder unverhältnismässig erschwert;
 1)
 
-Fassung gemäss Änderung durch § 97 Bst. g GewG vom 25. Nov. 1999 (GS 26, 591); in Kraft am 1. Mai 2000
+Fassung gemäss Änderung durch § 97 Bst. g GewG vom 25. Nov. 1999 (GS 26, 591); in Kraft am 1. Mai 2000.
 
 17
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 b) auf unbeschränkte Dauer, wenn das Recht durch die angestrebte vorübergehende Enteignung seinen Hauptwert verliert.
@@ -771,7 +775,7 @@ Schätzungskommission
 Der Regierungsrat wählt auf die Dauer seiner Amtsperiode eine Schätzungskommission, bestehend aus der Präsidentin oder dem Präsidenten, der
 Stellvertreterin oder dem Stellvertreter, drei Mitgliedern und zwei Ersatzmitgliedern.
 19
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 2
@@ -843,13 +847,13 @@ b) Beschwerden gegen Entscheide des Gemeinderates über Baugesuche und
 Baueinsprachen sind als Verwaltungsgerichtsbeschwerden zu behandeln,
 wenn in derselben Sache ein kantonaler Entscheid vom Verwaltungsgericht zu beurteilen ist;
 1)
-1)
+2)
 
 BGS 211.1
 BGS 162.1
 
 21
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 c) die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung und
@@ -900,7 +904,7 @@ und Schadenersatzansprüche ein gesetzliches Grundpfandrecht im Sinne von
 Strafbestimmungen
 1
 Wer diesem Gesetz und seinen Ausführungsbestimmungen zuwiderhandelt, insbesondere wer Bauten und Anlagen ohne Bauanzeige oder ohne Bewilligung, bzw. unter Verletzung einer solchen erstellt, wird mit Busse bis
-Fr. 100 000.– oder Haft bestraft.
+Fr. 100 000.– bestraft.3)
 2
 Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen
 durch Bauherrin oder Bauherr, durch Eigentümerin oder Eigentümer, sonstige Berechtigte, Projektverfasserin oder Projektverfasser, Unternehmerin oder
@@ -914,18 +918,20 @@ Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der
 Widerhandlung. Die absolute Verjährung tritt fünf Jahre nach Begehung der
 Tat ein.
 5
-Im übrigen finden die allgemeinen Bestimmungen des Schweizerischen
-Strafgesetzbuches3) Anwendung.
+Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen
+Strafgesetzbuches4) Anwendung.
 
 BGS 162.1
 BGS 211.1
 3)
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+4)
 SR 311.0
 1)
 2)
 
 23
-1. 8. 2003 - 23
+2. A. – 1. 1. 2007 – 0
 
 721.11
 10. Abschnitt
@@ -954,12 +960,13 @@ Ausserhalb der Bauzonen gilt für die Bestandesgarantie das Bundesgesetz über d
 § 73
 Hängige Verfahren vor der Schätzungskommission
 Die beim Inkrafttreten dieses Gesetzes hängigen Verfahren vor der Schätzungskommission gemäss Baugesetz für den Kanton Zug4) oder gemäss Gesetz über die Gewässer5) werden erstinstanzlich von der bisher zuständigen
-Behörde, im übrigen jedoch nach neuem Recht weitergeführt.
+Behörde, im Übrigen jedoch nach neuem Recht weitergeführt.
 § 74
 Verwaltung und Nachführung von raumbezogenen Daten
 1
-Der Regierungsrat lässt durch eine Dienststelle der kantonalen Verwaltung oder durch Dritte die kantonalen und gemeindlichen raumbezogenenGS 20, 373
-Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003
+Der Regierungsrat lässt durch eine Dienststelle der kantonalen Verwaltung oder durch Dritte die kantonalen und gemeindlichen raumbezogenen
+GS 20, 373
+Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003.
 3)
 SR 700
 4)
@@ -982,103 +989,26 @@ Vorprüfungs- oder Genehmigungsverfahrens bilden.1)
 Der Regierungsrat kann Dritten gestatten, ihre den Kanton oder die Einwohnergemeinden berührenden raumbezogenen Daten der kantonalen
 Dienststelle zur Bewirtschaftung einzureichen.
 § 75
-Änderung bisherigen Rechts
-a) Das Gesetz über den Rechtsschutz in Verwaltungssachen vom 1. April
-19762) wird wie folgt geändert:
-§ 24 Absatz 3 (neu):
-3
-Die aus der Geltendmachung des Enteignungsrechts entstehenden
-Kosten trägt der Enteigner. Bei offensichtlich missbräuchlichen Begehren
-oder bei offensichtlich übersetzten Forderungen können die Kosten ganz
-oder teilweise den Enteigneten auferlegt werden.
-§ 28 Absatz 4 (neu):
-4
-Der Enteigner hat für die notwendigen aussergerichtlichen Kosten der
-Enteigneten im Einsprache-, im Einigungs- und im Schätzungsverfahren
-eine angemessene Entschädigung zu bezahlen. Werden die Begehren der
-Enteigneten ganz oder zum grösseren Teil abgewiesen, so kann von der
-Zusprechung einer Parteientschädigung ganz oder teilweise abgesehen
-werden. Bei offensichtlich missbräuchlichen Begehren oder bei offensichtlich übersetzten Forderungen können die Enteigneten zur Bezahlung
-einer Parteientschädigung an den Enteigner verhalten werden.
-§ 33:
-… bis zu Fr. 5000.– geahndet werden.
-§ 76 Ziffer 2 (neu):
-2. Beschwerden gegen Entscheide der Schätzungskommission nach dem
-Planungs- und Baugesetz3).
-Die bisherigen Ziffern 3, 4 und 5 entfallen.
-b) Das Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz
-(Denkmalschutzgesetz) vom 26. April 1990 4) wird wie folgt geändert:
-Fassung gemäss Änderung vom 27. Juni 2003 (GS 27, 759); in Kraft am 7. Juni 2003
-BGS 162.1
-3)
-BGS 721.11
-4)
-BGS 423.11
-1)
-2)
-
-25
-1. 8. 2003 - 23
-
-721.11
-§ 32 Absatz 1:
-1
-… zu leisten. Im Streitfall wird die Entschädigung von der Schätzungskommission nach den Bestimmungen des Planungs- und Baugesetzes festgesetzt.
-c) Das Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 1)
-wird wie folgt geändert:
-§ 19 Absatz 2:
-2
-Kann die Entschädigung nicht gütlich geregelt werden, ist sie im
-Schätzungsverfahren gemäss Planungs- und Baugesetz festzusetzen.
-d) Das Gesetz über die Gewässer vom 22. Dezember 19692) wird wie folgt
-geändert:
-§ 13
-IV. Planerischer Schutz des Grundwassers
-1
-Für den planerischen Schutz des Grundwassers erlässt der Regierungsrat die Vollzugsvorschriften zum Bundesrecht3).
-2
-Er kann die Baudirektion mit Vollzugsaufgaben betrauen.
-
-§ 122
-II. Schätzungskommission
-Über Entschädigungsansprüche nach diesem Gesetz entscheidet die
-Schätzungskommission gemäss Planungs- und Baugesetz.
-e) Der Kantonsratsbeschluss über den Beitritt zum Konkordat über die nichteidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai
-19664) wird wie folgt geändert:
-§ 2 Absatz 2 (neu):
-2
-Er kann diese Aufgabe einer Direktion übertragen.
+Änderung bisherigen Rechts2)
 § 76
 Aufhebung bisherigen Rechts
-Das Baugesetz für den Kanton Zug vom 18. Mai 19675) wird aufgehoben.
-
-BGS 432.1
-BGS 731.1
-3)
-Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991 (GSchG; SR 814.20), Art. 19 bis 21
-4)
-BGS 752.5
-5)
-GS 19, 349
-1)
-2)
-
-26
-
-721.11
+Das Baugesetz für den Kanton Zug vom 18. Mai 19673) wird aufgehoben.
 § 77
 Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung1).
+Kantonsverfassung.
 2
-Der Regierungsrat bestimmt das Inkrafttreten.2)
+Der Regierungsrat bestimmt das Inkrafttreten.4)
 
+Fassung gemäss Änderung vom 27. Juni 2003 (GS 27, 759); in Kraft am 7. Juni 2003.
+Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr veröffentlicht.
+3)
+GS 19, 349
+4)
+Inkrafttreten am 1. Januar 2000
 1)
 2)
 
-BGS 111.1
-Inkrafttreten am 1. Januar 2000
-
-27
-1. 8. 2003 - 23
+25
+2. A. – 1. 1. 2007 – 0
