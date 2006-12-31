@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.03"
 title: "Règlement concernant la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57817/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57819/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10943"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ de l'impôt communal direct
 et de leurs contributions annexes
 
 Etat au
-24 mai 2006
+er
+1 janvier 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -102,10 +103,10 @@ de trente jours à compter de l'expédition des bordereaux.
 Montant des
 tranches
 
-Art. 8 1Le montant des tranches correspond au dixième du montant total des
-impôts dus, le cas échéant après déduction de l'impôt anticipé, selon la
-dernière décision de taxation ou au montant d'impôt probable pour la période
-fiscale en cours.
+Art. 83) 1Le montant des tranches correspond au dixième du montant total
+des impôts dus, le cas échéant après déduction de 70% de l'impôt anticipé,
+selon la dernière décision de taxation ou au montant d'impôt probable pour la
+période fiscale en cours.
 2
 
 Le calcul du montant des tranches tient compte de la situation personnelle et
@@ -143,8 +144,11 @@ décider par voie d'arrêté d'augmenter ou de diminuer d'un pourcentage le
 montant des tranches de novembre et décembre de la période fiscale en cours
 pour les contribuables dont la taxation relative à la période fiscale précédente
 n'est pas encore entrée en force au moment de l'expédition de ces tranches.
+3)
 
 2
+
+Teneur selon A du 13 décembre 2006 (FO 2006 N° 96)
 
 631.03
 Suppression des
@@ -239,7 +243,7 @@ l'office de perception compétent pour l'ensemble de la période fiscale.
 e) frais de
 perception
 
-Art. 203) 1Les sommations adressées conformément à l'article 241 LCdir sont
+Art. 204) 1Les sommations adressées conformément à l'article 241 LCdir sont
 soumises à un émolument de 15 francs.
 2
 
@@ -289,7 +293,7 @@ Au besoin, la commune prend préalablement contact avec l'office de
 perception compétent.
 e) indemnités
 
-Art. 254) 1La commune dont la perception des impôts directs est effectuée par
+Art. 255) 1La commune dont la perception des impôts directs est effectuée par
 l'Etat au moyen du bordereau unique verse chaque année à l'Etat une
 indemnité de 18 fr. 80 par contribuable (personne physique) et de 18 francs
 par contribuable (personne morale), dont le nombre est déterminé par la
@@ -301,8 +305,8 @@ Ce montant sera revu périodiquement en fonction de l'évolution des frais de
 gestion du bordereau unique et des modifications qui pourraient intervenir
 dans le système de perception.
 
-3)
 4)
+5)
 
 4
 
@@ -366,7 +370,7 @@ communal dus jusqu'au jour du départ.
 f) couverture des
 frais
 
-Art. 315) 1Lorsque la commune est chargée de la perception du bordereau
+Art. 316) 1Lorsque la commune est chargée de la perception du bordereau
 unique, le Conseil d'Etat arrête la répartition des frais entre l'Etat et la
 commune concernée.
 2
@@ -380,7 +384,7 @@ frais de
 développement
 informatique
 
-Art. 326) La commune participe aux frais de développement initial de
+Art. 327) La commune participe aux frais de développement initial de
 l'application informatique du bordereau unique de l'impôt des personnes
 physiques par un montant forfaitaire unique de 10 francs par contribuable, dont
 le nombre est déterminé par la statistique figurant dans le rapport de gestion
@@ -392,11 +396,11 @@ Abrogations
 
 Art. 33 Sont abrogés:
 a) l'arrêté concernant la perception de l'impôt cantonal direct, de l'impôt
-communal direct et de leurs contributions annexes, du 26 novembre 19977);
+communal direct et de leurs contributions annexes, du 26 novembre 19978);
 
-5)
 6)
 7)
+8)
 
 Teneur selon A du 26 novembre 2003 (FO 2003 N° 92)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -406,23 +410,23 @@ FO 1997 N° 92
 
 631.03
 b) l'arrêté concernant l'échéance de l'impôt direct communal lorsque l'impôt
-direct cantonal est perçu en plusieurs tranches, du 17 décembre 19848);
+direct cantonal est perçu en plusieurs tranches, du 17 décembre 19849);
 c) l'arrêté concernant la perception par l'Etat des impôts directs cantonaux et
-communaux au moyen d'un bordereau unique, du 21 août 19859);
+communaux au moyen d'un bordereau unique, du 21 août 198510);
 d) l'arrêté concernant la perception par les communes des impôts directs
 cantonaux et communaux au moyen d'un bordereau unique, du 21 août
-198510);
+198511);
 e) l'arrêté concernant la perception des impôts cantonal et communal directs
 et de leurs contributions annexes dus par les personnes morales, du 21
-décembre 199411);
+décembre 199412);
 f) les arrêtés concernant l'adhésion de communes au système de perception
 des impôts directs cantonaux et communaux au moyen d'un bordereau
-unique antérieurs au présent arrêté12);
+unique antérieurs au présent arrêté13);
 g) toute convention contraire passée entre l'Etat et certaines communes.
 Entrée en vigueur
 et exécution
 
-Art. 3413)
+Art. 3414)
 
 1
 
@@ -434,19 +438,19 @@ Le Département de la justice, de la sécurité et des finances est chargé de
 veiller à l'exécution du présent règlement, qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-Disposition transitoire à la modification du 20 février 200614)
+Disposition transitoire à la modification du 20 février 200615)
 Cette modification (art. 25) est applicable à toutes les indemnités facturées aux
 communes après l'entrée en vigueur de l'arrêté.
 
-8)
+9)
 
 RLN X 448
 RLN XI 191
-10)
-RLN XI 194
 11)
-FO 1994 N° 100
+RLN XI 194
 12)
+FO 1994 N° 100
+13)
 RLN XI 308
 RLN XII 178
 RLN XIII 212
@@ -463,10 +467,10 @@ FO 1997 N° 4
 FO 1998 N° 6
 FO 1998 N° 28
 FO 1999 N° 9
-13)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 14)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+15)
 Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1er janvier 2006
-9)
+10)
 
 6
