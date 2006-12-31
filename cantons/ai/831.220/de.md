@@ -3,25 +3,26 @@ jurisdiction: "AI"
 number: "831.220"
 title: "Verordnung über ausserordentliche Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2005-10-31"
-source: "https://www.lexfind.ch/tolv/187812/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/736"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-926a
+831.220
 
 Verordnung über ausserordentliche
 Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung
-vom 28. November 19891
+vom 28. November 1989 1
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf das Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 19. März 1965 (ELG) sowie Art. 27 Abs. 1 der
-Kantonsverfassung vom 24. Wintermonat 1872,2
+Kantonsverfassung vom 24. Wintermonat 1872, 2
 beschliesst:
-Art. 13
+Art. 1 3
 1
 
 Anspruch auf ausserordentliche Ergänzungsleistungen haben Personen, die trotz
@@ -31,38 +32,38 @@ in Pflegeheimen oder Kliniken nicht zu decken vermögen.
 
 Anerkannt werden im Maximum jene Kosten, die bei einem notwendigen Aufenthalt
 in einem öffentlichen Pflegeheim oder in einer öffentlichen Klinik entstehen.
-Art. 24
+Art. 2 4
 Liegt das Reinvermögen bei alleinstehenden Personen über Fr. 10'000.— und bei
-Ehepaaren über Fr. 20'000.—, besteht kein Anspruch auf ausserordentliche Ergänzungsleistungen.
-Art. 35
+verheirateten oder in eingetragener Partnerschaft lebenden Personen über Fr.
+20'000.—, besteht kein Anspruch auf ausserordentliche Ergänzungsleistungen.
+Art. 3 5
 Anspruch auf ausserordentliche Ergänzungsleistungen haben nur Personen, welche
 mindestens fünf Jahre im Kanton Appenzell I. Rh. zivilrechtlichen Wohnsitz hatten.
-Art. 46
+Art. 4 6
 Der Vollzug obliegt der Ausgleichskasse des Kantons Appenzell I. Rh.
 
-1 Mit Revisionen vom 28. Oktober 1996, 7. Oktober 2002 und 31. Oktober 2005.
+1 Mit Revisionen vom 28. Oktober 1996, 7. Oktober 2002, 31. Oktober 2005 und 20. November 2006.
 2 Ingress abgeändert durch GrRB vom 31. Oktober 2005.
 3 Abgeändert (Abs. 2) durch GrRB vom 7. Oktober 2002 (Inkrafttreten: 1. Januar 2003).
-4 Abgeändert (Abs. 2) durch GrRB vom 7. Oktober 2002 (Inkrafttreten: 1. Januar 2003) und 31. Oktober 2005.
+4 Abgeändert (Abs. 2) durch GrRB vom 7. Oktober 2002 (Inkrafttreten: 1. Januar 2003) und 31. Oktober 2005. Abgeändert durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 5 Abgeändert durch GrRB vom 31. Oktober 2005.
-6 Abssatzzahl 1 gestrichen und bisherige Abs. 2 aufgehoben durch GrRB vom 31. Oktober 2005.
+6 Abgeändert durch GrRB vom 31. Oktober 2005.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-926a
+831.220
 
 2
 
-Art. 51
-Art. 62
-Die Aufwendungen für die ausserordentlichen Ergänzungsleistungen gehen zulasten
-des Kantons.
-Art. 73
+Art. 5 1
+Art. 6 2
+Die Aufwendungen für die ausserordentlichen Ergänzungsleistungen gehen zulasten des Kantons.
+Art. 7 3
 Zu Unrecht bezogene ausserordentliche Ergänzungsleistungen sind zurückzuerstatten.
-Art. 84
+Art. 8 4
 Soweit diese Verordnung keine abweichenden Regelungen vorsieht, gelten die Bestimmungen der Verordnung zum Bundesgesetz über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung sinngemäss.
-Art. 95
+Art. 9 5
 Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1990 in
 Kraft.
 
