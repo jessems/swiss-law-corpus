@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "440.000"
 title: "Gesetz über die Förderung von Menschen mit Behinderungen"
 lang: "it"
-version: "2000-11-26"
-source: "https://www.lexfind.ch/tolv/46412/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46414/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8698"
 format: "pdf"
 ---
@@ -134,11 +134,10 @@ analogia la legge per le scuole popolari del Cantone dei Grigioni nonché la leg
 dei Grigioni.
 
 2.
+Art.
 
 OBBLIGO SCOLASTICO SPECIALE E ORGANIZZAZIONE DELL'INSEGNAMENTO 13
 6 14
-
-Art.
 
 Obbligo scolastico speciale
 
@@ -462,9 +461,10 @@ pedagogico-terapeutici.
 2 Il dipartimento può delegare l'esame del conto d'esercizio delle scuole speciali al Controllo cantonale delle finanze.
 
 III.
-Art.
 
 50
+
+Art.
 
 34 51
 
@@ -674,26 +674,26 @@ Art.
 Obblighi per la prestazione
 
 Il Governo può impartire obblighi per la prestazione alle istituzioni riconosciute.
-Art.
-
 51 68
+
+Art.
 
 Enti responsabili del Cantone
 
 Il Cantone in caso di necessità può costruire e gestire istituzioni proprie per l'integrazione professionale e sociale di adulti
 andicappati.
-Art.
-
 52 69
+
+Art.
 
 Autorizzazione d'esercizio
 a) Obbligo d'autorizzazione
 
 Per la gestione di istituzioni per l'integrazione professionale e sociale di adulti andicappati occorre un'autorizzazione del
 dipartimento competente. L'autorizzazione deve essere limitata nel tempo.
-Art.
-
 53 70
+
+Art.
 
 b) Presupposti per l'autorizzazione
 
@@ -731,15 +731,15 @@ persone adulte andicappate.
 Art.
 1
 
-55 73
+55
 
 Rimedi giuridici
 
-74
+73 Le decisioni dell'Ufficio sull'ordine e sulla revoca dell'istruzione speciale possono essere impugnate con ricorso al
 
-2 Contro le decisioni ai sensi degli articoli 12, 13, 42, 45 e 52 l'interessato può presentare ricorso al Tribunale
+Tribunale amministrativo.
+2 ... 74
 
-amministrativo.
 Art.
 
 56 75
@@ -1133,11 +1133,13 @@ Abrogazione giusta decreto popolare del 26 nov. 2000; vedi la nota al titolo
 
 73
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi la nota al titolo
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrato in vigore il
+1° gen. 2007
 
 74
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi la nota al titolo
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrata in vigore
+il 1° gen. 2007
 
 75
 
