@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.3.1"
 title: "Gesetz über die Oberamtmänner"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/21559/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4918"
 format: "pdf"
 ---
@@ -77,22 +77,24 @@ zugewiesen sind.
 Art. 8
 Unvereinbarkeiten, Nebenbeschäftigungen
 1 Das Amt des Oberamtmanns ist unvereinbar mit der Ausübung eines
-öffentlichen Amtes in einer Gemeinde oder in einer Pfarrei.
+öffentlichen Amtes in einer Gemeinde oder in einer Pfarrei. Es ist zudem
+unvereinbar mit einem Mandat in der Bundesversammlung; ausgenommen
+ist die Beendigung der laufenden kantonalen Amtszeit.
 2 Im Übrigen sind das Gesetz über die Ausübung der politischen Rechte
 und das Gesetz über das Dienstverhältnis des Staatspersonals anwendbar.
-Art. 9
-Ausstand und Aufsicht
-1 In Bezug auf die richterliche Tätigkeit sind Ausstand und Aufsicht durch
-die Gesetze über die Gerichtsorganisation und die Prozessordnung
-geregelt.
+
 2
 
 Oberamtmänner – G
 
 122.3.1
 
+Art. 9
+Ausstand und Aufsicht
+1 In Bezug auf die richterliche Tätigkeit sind Ausstand und Aufsicht durch
+die Gesetze über die Gerichtsorganisation und die Prozessordnung
+geregelt.
 2 In den anderen Fällen kann der Oberamtmann aus persönlichen Gründen
-
 in Ausstand treten, oder der Ausstand kann durch die Direktion, der die
 Oberämter zugewiesen sind, verfügt werden. Sie bezeichnet nötigenfalls
 den Stellvertreter.
@@ -125,15 +127,16 @@ Amtsübergabe
 1 Wenn ein Oberamtmann sein Amt antritt, erfolgt die Amtsübergabe unter
 Aufsicht von Vertretern der Direktion, der die Oberämter zugewiesen sind,
 und der für die Staatsbuchhaltung zuständigen Direktion.
-2 Es wird ein Inventar und ein Protokoll erstellt.
-3 Zuhanden der für die Staatsbuchhaltung zuständigen Direktion ist ein
-Bericht über den Stand der Buchhaltung zu erstellen.
 
 3
 
 Oberamtmänner – G
 
 122.3.1
+
+2 Es wird ein Inventar und ein Protokoll erstellt.
+3 Zuhanden der für die Staatsbuchhaltung zuständigen Direktion ist ein
+Bericht über den Stand der Buchhaltung zu erstellen.
 
 KAPITEL III
 Die Aufgaben und Befugnisse des Oberamtmanns
@@ -168,10 +171,6 @@ Aufsicht über die Verwaltung
 Der Oberamtmann übt die Oberaufsicht über die Beamten in seinem Bezirk
 aus; wenn notwendig berichtet er dem Staatsrat oder der zuständigen
 Direktion über Mängel, die in ihrem Verhalten festgestellt wurden.
-Art. 19
-Öffentliche Ordnung
-1 Der Oberamtmann ist für die Aufrechterhaltung der öffentlichen Ordnung
-verantwortlich.
 
 4
 
@@ -179,8 +178,11 @@ Oberamtmänner – G
 
 122.3.1
 
+Art. 19
+Öffentliche Ordnung
+1 Der Oberamtmann ist für die Aufrechterhaltung der öffentlichen Ordnung
+verantwortlich.
 2 Er verfügt für den Vollzug der Anordnungen, die er zu diesem Zwecke
-
 trifft, über die Kantonspolizei.
 3 Er wird von ihr über alles informiert, was die öffentliche Ordnung im
 Bezirk betrifft.
