@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.100"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2005-03-06"
-source: "https://www.lexfind.ch/tolv/16373/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/16379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3807"
 format: "pdf"
 ---
@@ -17,38 +17,33 @@ Gesetz betreffend die Einführung
 des Schweizerischen Zivilgesetzbuches
 
 Inhalt
-Einleitung
-I. Veröffentlichungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Gerichtliche Zuständigkeit und gerichtliches Verfahren. Rekurs gegen
-Verfügungen des Erbschaftsamtes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
+Einleitung
+I. Veröffentlichungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Gerichtliche Zuständigkeit und gerichtliches Verfahren . . . . . . . . . .
+Rekurs gegen Verfügungen des Erbschaftsamtes . . . . . . . . . . . . . . . .
+
+11
 11
 11
 
 I. Teil: Das Personenrecht
 Erster Titel: Die natürlichen Personen
-I. Ehrenfähigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Mündigerklärung (ZGB 15, 422 Ziff. 6, 431) . . . . . . . . . . . . . . . . . . . . . . .
-III. Namensrecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Namensschutz (ZGB 29) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Namensänderung (ZGB 30 Abs. 1 und 2) . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Anfechtung der Namensänderung (ZGB 30 Abs. 3) . . . . . . . . . . . . . . . . .
-IV. Verschollenheit (ZGB 35–38) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-V. Organisation des Zivilstandswesens . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Zivilstandsamt (ZGB 40) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Kantonale Aufsichtsbehörde (ZGB 45, 47) . . . . . . . . . . . . . . . . . . . . . . . .
-VI. Bereinigungen (ZGB 42, 43) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-VII. Findelkind . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-VIII. Leichenfund . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-IX. Gerichtliche Feststellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-X. Kantonale Zivilstandsverordnung (ZGB 49, 103) . . . . . . . . . . . . . . . . . .
-Zweiter Titel: Die juristischen Personen
-I. Auflösung von Vereinen durch Richterspruch (ZGB 78) . . . . . . . . . . . . .
-II. Aufsicht über die Stiftungen (ZGB 84) . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Die Aufsichtsbehörde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Die Ausübung der Aufsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-III. Umwandlung der Stiftung (ZGB 85, 86) . . . . . . . . . . . . . . . . . . . . . . . . . .
-IV. Richterliche Aufhebung der Stiftung (ZGB 88, 89) . . . . . . . . . . . . . . . . .
+I. Ehrenfähigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Mündigerklärung (ZGB 15, 422 Ziff. 6, 431) . . . . . . . . . . . . . . . . . . . .
+III. Namensrecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Namensschutz (ZGB 29) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Namensänderung (ZGB 30 Abs. 1 und 2) . . . . . . . . . . . . . . . . . . . . .
+3. Anfechtung der Namensänderung (ZGB 30 Abs. 3) . . . . . . . . . . . .
+IV. Verschollenheit (ZGB 35–38) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V. Organisation des Zivilstandswesens . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Zivilstandsamt (ZGB 40) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Kantonale Aufsichtsbehörde (ZGB 45, 47) . . . . . . . . . . . . . . . . . . .
+VI. Bereinigungen (ZGB 42, 43) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VII. Findelkind . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VIII. Leichenfund . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IX. Gerichtliche Feststellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+X. Kantonale Zivilstandsverordnung (ZGB 49, 103) . . . . . . . . . . . . . . . .
 
 12
 12
@@ -65,6 +60,15 @@ IV. Richterliche Aufhebung der Stiftung (ZGB 88, 89) . . . . . . . . . . . . . .
 14
 14
 14
+
+Zweiter Titel: Die juristischen Personen
+I. Auflösung von Vereinen durch Richterspruch (ZGB 78) . . . . . . . . . .
+II. Aufsicht über die Stiftungen (ZGB 84) . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Die Aufsichtsbehörde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Die Ausübung der Aufsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+III. Umwandlung der Stiftung (ZGB 85, 86) . . . . . . . . . . . . . . . . . . . . . . . .
+IV. Richterliche Aufhebung der Stiftung (ZGB 88, 89) . . . . . . . . . . . . . . .
+
 15
 15
 15
@@ -73,59 +77,57 @@ IV. Richterliche Aufhebung der Stiftung (ZGB 88, 89) . . . . . . . . . . . . . .
 16
 
 1
-1. 5. 2005 70
+1. 10. 2007 77
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
 
 II. Teil: Das Familienrecht
-Erste Abteilung: Das Eherecht
-Dritter Titel: Die Eheschliessung
+Erste Abteilung: Das Eherecht und das Recht der eingetragenen Partnerschaft
+Dritter Titel: Die Eheschliessung und die eingetragene Partnerschaft
 I. Verweigerung der Zustimmung des gesetzlichen Vertreters (ZGB 94
-Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Ehe eines Verschollenen, Auflösung; Wartefristen, Abkürzung; zuständiger Richter und Verfahren (ZGB 102–104) . . . . . . . . . . . . . . . . . . . . . . .
+Abs. 2; PartG 3 Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Ehe eines Verschollenen, Auflösung; Wartefristen, Abkürzung;
+zuständiger Richter und Verfahren (ZGB 102–104) . . . . . . . . . . . . . .
 III. Eheeinspruch, zuständiger Einsprecher bei Nichtigkeitsgrund
-(ZGB 109) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(ZGB 109) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 IV. Trauungsbewilligung und Befreiung vom Ehefähigkeitszeugnis für
-Ausländer (ZGB SchlT 59. NAG 7e) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-V. Eheungültigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Zuständiger Kläger bei unbefristeter Eheungültigkeit (ZGB 106 Abs. 1)
-2. Zuständigkeit zur Eheungültigkeitserklärung (ZGB 110) . . . . . . . . . . . .
-Vierter Titel: Die Ehescheidung
-I. Zuständigkeit zur Aussprechung der Scheidung oder Trennung auf gemeinsames Begehren und auf Klage (ZGB 111–116) . . . . . . . . . . . . . . . .
-II. Vorsorgliche Massnahmen bei Trennung, Scheidung, Ungültigerklärung
-der Ehe (ZGB 137; vgl. ZGB 110) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-III. Rechte der Eltern und der Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Abklärung der Verhältnisse (ZBB 133, 134, 135) . . . . . . . . . . . . . . . . . . . .
-2. Anhörung der Kinder (ZGB 144) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Zeitpunkt der Befragung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Vertretung des Kindes (ZGB 146, 147) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5. Ausbildung der mit der Kindesanhörung und Kindesvertretung beauftragten Personen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-IV. Prozessverfahren (ZGB 135–149) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-V. Urteilsänderung, Vollstreckung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Urteilsänderung (ZGB 129, 134) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Vollstreckung (ZGB 132) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Ausländer (ZGB SchlT 59. NAG 7e) . . . . . . . . . . . . . . . . . . . . . . . . . .
+V. Ungültigkeit einer Ehe oder eingetragenen Partnerschaft . . . . . . . . .
+1. Zuständiger Kläger bei unbefristeter Ungültigkeit
+(ZGB 106 Abs. 1; PartG 9 Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Zuständigkeit zur Ungültigkeitserklärung einer Ehe oder
+eingetragenen Partnerschaft (ZGB 110; PartG 9 und 10) . . . . . . . .
+Vierter Titel: Die Ehescheidung und die Auflösung einer eingetragenen
+Partnerschaft
+I. Zuständigkeit zur Aussprechung der Scheidung, Trennung und
+Auflösung einer eingetragenen Partnerschaft auf gemeinsames
+Begehren und auf Klage (ZGB 111–116; PartG 29–34) . . . . . . . . . . .
+II. Vorsorgliche Massnahmen bei Trennung, Scheidung, Ungültigerklärung der Ehe und Trennung oder Auflösung der eingetragenen
+Partnerschaft (ZGB 137; vgl. ZGB 110; PartG 17 Abs. 2 und 4) . . . . .
+III. Rechte der Eltern und der Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Abklärung der Verhältnisse (ZBB 133, 134, 145) . . . . . . . . . . . . . .
+2. Anhörung der Kinder (ZGB 144) . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Zeitpunkt der Befragung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Vertretung des Kindes (ZGB 146, 147) . . . . . . . . . . . . . . . . . . . . . . .
+5. Ausbildung der mit der Kindesanhörung und Kindesvertretung
+beauftragten Personen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IV. Prozessverfahren (ZGB 135–149) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V. Urteilsänderung, Vollstreckung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Urteilsänderung (ZGB 129, 134) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Vollstreckung (ZGB 132) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Fünfter Titel: Die Wirkungen der Ehe im allgemeinen
-I. Ausgleich für ausserordentliche Beiträge eines Ehegatten (ZGB 165) . .
-II. Allgemeine richterliche Massnahmen, Massnahmen zum Schutze der
-ehelichen Gemeinschaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Zuständiger Richter (ZGB 166 Abs. 2 Ziff. 1, 169 Abs. 2, 170 Abs. 2, 172,
-173 Abs. 1–2, 174, 176, 177, 178, 179 Abs. 1) . . . . . . . . . . . . . . . . . . . . . . . .
-2. Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Sechster Titel: Das Güterrecht der Ehegatten
-I. Allgemeine Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Präsidialzuständigkeit ohne Rücksicht auf den Streitwert (ZGB 185, 187
-Abs. 2, 189, 191 Abs. 1, 195a, 203 Abs. 2, 218, 235 Abs. 2, 250 Abs. 2,
-ZGBSchlT 11, SchKG 68b Abs. 5) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Auseinandersetzung bei Eintritt der Gütertrennung (ZGB 192) . . . . . . .
-3. Inventarerrichtung: Zuständigkeit (ZGB 195a) . . . . . . . . . . . . . . . . . . . . .
-4. Streitigkeiten über die güterrechtliche Auseinandersetzung: Zuständigkeit (ZGB 194) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Errungenschaftsbeteiligung, Klage gegen Dritte (ZGB 208, 220) . . . . . .
-III. Gütergemeinschaft, Ausschlagung und Annahme der Erbschaft
-(ZGB 230) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-IV. Gütertrennung, Zuweisung von Miteigentum (ZGB 251) . . . . . . . . . . .
-V. Güterrechtsregisterführung (ZGBSchlT 9e, 10b, 10e) . . . . . . . . . . . . . . .
+I. Ausgleich für ausserordentliche Beiträge eines Ehegatten
+(ZGB 165) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Allgemeine richterliche Massnahmen, Massnahmen zum Schutze
+der ehelichen Gemeinschaft oder der Gemeinschaft der
+eingetragenen Partnerschaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Zuständiger Richter (ZGB 166 Abs. 2 Ziff. 1, 169 Abs. 2,
+170 Abs. 2, 172, 173 Abs. 1, 174, 176, 177, 178, 179 Abs. 1;
+PartG 13 Abs. 2 und 3, 14 Abs. 2, 15 Abs. 2 und 4, 16 Abs. 2,
+20, 22–24) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 2
 
@@ -133,88 +135,102 @@ V. Güterrechtsregisterführung (ZGBSchlT 9e, 10b, 10e) . . . . . . . . . . . . 
 17
 17
 17
-17
-17
+18
+18
 18
 
 18
-18
 19
 19
 19
 20
 20
 20
-20
 21
 21
 21
 21
+21
+
 22
 22
+
+22
 23
-23
-23
-24
-24
-24
-24
-24
-25
-25
 
 Einführungsgesetz zum ZGB
+Sechster Titel: Das Güterrecht der Ehegatten
+I. Allgemeine Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Präsidialzuständigkeit ohne Rücksicht auf den Streitwert
+(ZGB 185, 187 Abs. 2, 189, 191 Abs. 1, 195a, 203 Abs. 2, 218,
+235 Abs. 2, 250 Abs. 2, ZGBSchlT 11, SchKG 68b Abs. 5) . . . . . . . .
+2. Auseinandersetzung bei Eintritt der Gütertrennung (ZGB 192) .
+3. Inventarerrichtung: Zuständigkeit (ZGB 195a, Art. 20 PartG) . . .
+4. Streitigkeiten über die güterrechtliche Auseinandersetzung:
+Zuständigkeit (ZGB 194) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Errungenschaftsbeteiligung, Klage gegen Dritte (ZGB 208, 220) . . .
+III. Gütergemeinschaft, Ausschlagung und Annahme der Erbschaft
+(ZGB 230) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IV. Gütertrennung, Zuweisung von Miteigentum (ZGB 251) . . . . . . . . .
+V. Güterrechtsregisterführung (ZGBSchlT 9e, 10b, 10e) . . . . . . . . . . . .
 
 211.100
+24
+24
+24
+24
+24
+25
+25
+25
+25
 
 Zweite Abteilung: Die Verwandtschaft
 Siebenter Titel: Die Entstehung des Kindesverhältnisses
-I. Die Vaterschaft des Ehemannes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Anfechtung der Vaterschaft des Ehemannes an einem vor Abschluss der
-Ehe erzeugten Kinde: Anfechtungsberechtigte Behörde (ZGB 259) . . .
-II. Anerkennung und Vaterschaftsurteil . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Klagerecht (ZGB 260a, 261) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-III. Adoption . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Zuständige Behörde (ZGB 264–268b, 422 Ziff. 1) . . . . . . . . . . . . . . . . . . .
-2. Adoptivkindervermittlung (ZGB 269c) . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-25
-25
-25
-26
-26
-26
-
+I. Die Vaterschaft des Ehemannes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Anfechtung der Vaterschaft des Ehemannes an einem vor Abschluss
+der Ehe erzeugten Kinde: Anfechtungsberechtigte Behörde
+(ZGB 259) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Anerkennung und Vaterschaftsurteil . . . . . . . . . . . . . . . . . . . . . . . . . .
+Klagerecht (ZGB 260a, 261) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+III. Adoption . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Zuständige Behörde (ZGB 264–268b, 422 Ziff. 1) . . . . . . . . . . . . . .
+2. Adoptivkindervermittlung (ZGB 269c) . . . . . . . . . . . . . . . . . . . . . .
 Achter Titel: Die Wirkungen des Kindesverhältnisses
-I. Die Unterhaltspflicht der Eltern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Streitigkeiten (ZGB 279, 280) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Vorsorgliche Massregeln (ZGB 281–284) . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Vollstreckung und Inkassohilfe (ZGB 290, 131) . . . . . . . . . . . . . . . . . . . .
-4. Anweisungen an die Schuldner (ZGB 291) . . . . . . . . . . . . . . . . . . . . . . . .
-5. Sicherstellung (ZGB 292) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Die elterliche Sorge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Unterstützung und behördliches Einschreiten (ZGB 307–310, 313) . . . .
-2. Entziehung der elterlichen Sorge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-a) durch die vormundschaftliche Aufsichtsbehörde (ZGB 311, 313) . . . . . .
-b) durch die Vormundschaftsbehörde (ZGB 312, 313) . . . . . . . . . . . . . . . . .
-c) Verfahren (ZGB 314) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Aufsicht über Pflegekinder und Hüteplätze (ZGB 316) . . . . . . . . . . . . . .
-III. Das Kindesvermögen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Streitigkeiten über den Kostenbeitrag des Kindes (ZGB 323 Abs. 2) . . .
-2. Anzeigepflicht der Gerichte und Behörden . . . . . . . . . . . . . . . . . . . . . . . .
-3. Pflicht zur Inventur des Kindesvermögens . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Inventar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5. Ordnungsbusse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+I. Die Unterhaltspflicht der Eltern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Streitigkeiten (ZGB 279, 280) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Vorsorgliche Massregeln (ZGB 281–284) . . . . . . . . . . . . . . . . . . . .
+3. Vollstreckung und Inkassohilfe (ZGB 290, 131) . . . . . . . . . . . . . . .
+4. Anweisungen an die Schuldner (ZGB 291) . . . . . . . . . . . . . . . . . . .
+5. Sicherstellung (ZGB 292) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Die elterliche Sorge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Unterstützung und behördliches Einschreiten (ZGB 307–310,
+313) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Entziehung der elterlichen Sorge . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a) durch die vormundschaftliche Aufsichtsbehörde (ZGB 311,
+313) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+b) durch die Vormundschaftsbehörde (ZGB 312, 313) . . . . . . . . . .
+c) Verfahren (ZGB 314) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Aufsicht über Pflegekinder und Hüteplätze (ZGB 316) . . . . . . . . .
+III. Das Kindesvermögen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Streitigkeiten über den Kostenbeitrag des Kindes (ZGB 323
+Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Anzeigepflicht der Gerichte und Behörden . . . . . . . . . . . . . . . . . . .
+3. Pflicht zur Inventur des Kindesvermögens . . . . . . . . . . . . . . . . . . . .
+4. Inventar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5. Ordnungsbusse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 26
 26
+26
+26
+27
 27
 27
 28
-29
-29
-29
-29
+28
+28
+28
 29
 30
 30
@@ -224,120 +240,90 @@ III. Das Kindesvermögen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 31
 31
 31
-31
+32
+32
+32
+32
+33
+33
+
+3
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 Neunter Titel: Die Familiengemeinschaft
-I. Unterstützungspflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Zwischen Verwandten (ZGB 329) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Unterhalt von Findelkindern (ZGB 330) . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Hausgewalt. Verantwortlichkeit für Geisteskranke (ZGB 333) . . . . . . .
-III. Das Familienvermögen. Familienheimstätten (ZGB 349) . . . . . . . . . . .
+I. Unterstützungspflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Zwischen Verwandten (ZGB 329) . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Unterhalt von Findelkindern (ZGB 330) . . . . . . . . . . . . . . . . . . . . .
+II. Hausgewalt. Verantwortlichkeit für Geisteskranke (ZGB 333) . . . .
+III. Das Familienvermögen. Familienheimstätten (ZGB 349) . . . . . . . . .
 
-32
-32
-32
-32
-32
-
-25
+34
+34
+34
+34
+34
 
 Dritte Abteilung: Die Vormundschaft
 Zehnter Titel: Die allgemeine Ordnung der Vormundschaft
 Erster Abschnitt: Die vormundschaftlichen Organe
-I. Vormundschaftsbehörde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Vormund und Beistand (ZGB 311, 324 Abs. 2, 325 Abs. 3, 326 Abs. 2) . .
+I. Vormundschaftsbehörde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Vormund und Beistand (ZGB 311, 324 Abs. 2, 325 Abs. 3, 326 Abs. 2)
 Zweiter Abschnitt: Die Bevormundungsfälle
-I. Entmündigung, Zuständigkeit und Verfahren . . . . . . . . . . . . . . . . . . . . . .
-1. Entmündigung wegen Geisteskrankheit, Geistesschwäche, Verschwendung, Trunksucht, lasterhaften Lebenswandels, Misswirtschaft
-(ZGB 369, 370, 373) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Entmündigung wegen Freiheitsstrafe (ZGB 371) . . . . . . . . . . . . . . . . . . .
-3. Entmündigung auf eigenes Begehren (ZGB 372) . . . . . . . . . . . . . . . . . . .
-II. Veröffentlichung und Kosten der Entmündigung (ZGB 375) . . . . . . . . .
+I. Entmündigung, Zuständigkeit und Verfahren . . . . . . . . . . . . . . . . . . .
+1. Entmündigung wegen Geisteskrankheit, Geistesschwäche,
+Verschwendung, Trunksucht, lasterhaften Lebenswandels,
+Misswirtschaft (ZGB 369, 370, 373) . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Entmündigung wegen Freiheitsstrafe (ZGB 371) . . . . . . . . . . . . . .
+3. Entmündigung auf eigenes Begehren (ZGB 372) . . . . . . . . . . . . . .
+II. Veröffentlichung und Kosten der Entmündigung (ZGB 375) . . . . . .
 Dritter Abschnitt: Die Zuständigkeit
-Wohnsitzwechsel (ZGB 377) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-32
-33
-33
-33
-34
-34
-34
-34
-
-3
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
+Wohnsitzwechsel (ZGB 377) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Vierter Abschnitt: Die Bestellung des Vormunds
-I. Anstalts- und Amtsvormund (ZGB 380, 381) . . . . . . . . . . . . . . . . . . . . . . .
-II. Vorläufige Entziehung der Handlungsfähigkeit (ZGB 386) . . . . . . . . . .
-III. Mitteilung der Ernennung zum Vormund (ZGB 387) . . . . . . . . . . . . . . .
-IV. Ablehnung und Anfechtung (ZGB 388, 390) . . . . . . . . . . . . . . . . . . . . . .
-V. Übergabe des Amtes (ZGB 391) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+I. Anstalts- und Amtsvormund (ZGB 380, 381) . . . . . . . . . . . . . . . . . . .
+II. Vorläufige Entziehung der Handlungsfähigkeit (ZGB 386) . . . . . . .
+III. Mitteilung der Ernennung zum Vormund (ZGB 387) . . . . . . . . . . . . .
+IV. Ablehnung und Anfechtung (ZGB 388, 390) . . . . . . . . . . . . . . . . . . . .
+V. Übergabe des Amtes (ZGB 391) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Fünfter Abschnitt: Die Beistandschaft
-I. Beistandschaft behufs Vermögensfürsorge (ZGB 393) . . . . . . . . . . . . . . .
-II. Beschränkung der Handlungsfähigkeit; Beirat (ZGB 395) . . . . . . . . . . .
-III. Beistandbestellung (ZGB 397) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+I. Beistandschaft behufs Vermögensfürsorge (ZGB 393) . . . . . . . . . . .
+II. Beschränkung der Handlungsfähigkeit; Beirat (ZGB 395) . . . . . . . .
+III. Beistandbestellung (ZGB 397) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Elfter Titel: Die Führung der Vormundschaft
 Erster Abschnitt: Das Amt des Vormunds
-I. Übernahme des Amtes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Inventaraufnahme (ZGB 398) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Verwahrung von Wertsachen (ZGB 399, 425) . . . . . . . . . . . . . . . . . . . . . .
-A. Regel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-B. Ausnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-C. Aufsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+I. Übernahme des Amtes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Inventaraufnahme (ZGB 398) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Verwahrung von Wertsachen (ZGB 399, 425) . . . . . . . . . . . . . . . . .
+A. Regel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+B. Ausnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+C. Aufsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3. Versteigerungen von beweglichen Sachen und Grundstücken
-(ZGB 400, 404) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Anlage von Barschaft (ZGB 401, 425) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-A. Neuanlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-B. Vermögensanfall . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Eigenes Handeln des Bevormundeten (ZGB 410) . . . . . . . . . . . . . . . . . .
-III. Jahresbericht und Jahresrechnung (ZGB 413, 425) . . . . . . . . . . . . . . . . .
-1. Termin . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Rechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Persönliche Verhältnisse des Mündels . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Gemeinsame Vorschrift für Rechnung und Bericht . . . . . . . . . . . . . . . . . .
-IV. Amtsdauer (ZGB 415) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-V. Entschädigung der Amts- und Anstaltsvormünder (ZGB 416) . . . . . . . .
-Zweiter Abschnitt: Das Amt des Beistandes (ZGB 417–419)
-Dritter Abschnitt: Die Mitwirkung der vormundschaftlichen Behörden
-I. Beschwerden und Zustimmungsgesuch (ZGB 420–422, 425) . . . . . . . . . .
-II. Prüfung von Bericht und Rechnung (ZGB 423, 425) . . . . . . . . . . . . . . . .
-III. Verwaltungsvorschriften und Gebühren . . . . . . . . . . . . . . . . . . . . . . . . .
-Vierter Abschnitt: Die Verantwortlichkeit der vormundschaftlichen Organe
-Haftung des Kantons (ZGB 427) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Zwölfter Titel: Das Ende der Vormundschaft
-I. Das Ende der Bevormundung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Bei Unmündigen (ZGB 431) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Bei Verurteilten (ZGB 432, 434) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Bei den auf eigenes Begehren Entmündigten (ZGB 433–435, 438) . . . . .
-4. Bei andern Bevormundeten (ZGB 433–437) . . . . . . . . . . . . . . . . . . . . . . .
-5. Endigung der Beschränkung der Handlungsfähigkeit (Beirat)
-(ZGB 439 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-6. Veröffentlichung und Kosten der Aufhebung der Entmündigung und
-Beistandschaft (ZGB 435, 440) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Das Ende des vormundschaftlichen Amtes . . . . . . . . . . . . . . . . . . . . . . . .
-III. Die Folgen der Beendigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Schlussbericht und -rechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-A. Dreifache Einreichung (ZGB 451) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-B. Prüfung (ZGB 452) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Aushingabe des Vermögens . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(ZGB 400, 404) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Anlage von Barschaft (ZGB 401, 425) . . . . . . . . . . . . . . . . . . . . . . .
+A. Neuanlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+B. Vermögensanfall . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Eigenes Handeln des Bevormundeten (ZGB 410) . . . . . . . . . . . . . . .
+III. Jahresbericht und Jahresrechnung (ZGB 413, 425) . . . . . . . . . . . . . . .
+1. Termin . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Rechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Persönliche Verhältnisse des Mündels . . . . . . . . . . . . . . . . . . . . . . .
+4. Gemeinsame Vorschrift für Rechnung und Bericht . . . . . . . . . . . .
+IV. Amtsdauer (ZGB 415) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V. Entschädigung der Amts- und Anstaltsvormünder (ZGB 416) . . . . .
 
 4
 
-34
-35
-35
 35
 35
 36
 36
 36
-
+36
+37
+37
 37
 37
 38
@@ -346,17 +332,12 @@ B. Prüfung (ZGB 452) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 38
 39
 39
-39
-39
-39
-40
-40
-40
-41
-41
-41
-41
 
+40
+40
+41
+41
+41
 41
 42
 42
@@ -366,10 +347,6 @@ B. Prüfung (ZGB 452) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 43
 43
 43
-43
-43
-44
-44
 44
 44
 44
@@ -379,176 +356,209 @@ Einführungsgesetz zum ZGB
 
 211.100
 
+Zweiter Abschnitt: Das Amt des Beistandes (ZGB 417–419)
+Dritter Abschnitt: Die Mitwirkung der vormundschaftlichen Behörden
+I. Beschwerden und Zustimmungsgesuch (ZGB 420–422, 425) . . . . . .
+II. Prüfung von Bericht und Rechnung (ZGB 423, 425) . . . . . . . . . . . . . .
+III. Verwaltungsvorschriften und Gebühren . . . . . . . . . . . . . . . . . . . . . . .
+Vierter Abschnitt: Die Verantwortlichkeit der vormundschaftlichen Organe
+Haftung des Kantons (ZGB 427) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+45
+45
+45
+
+Zwölfter Titel: Das Ende der Vormundschaft
+I. Das Ende der Bevormundung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Bei Unmündigen (ZGB 431) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Bei Verurteilten (ZGB 432, 434) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Bei den auf eigenes Begehren Entmündigten (ZGB 433–435, 438)
+4. Bei andern Bevormundeten (ZGB 433–437) . . . . . . . . . . . . . . . . . .
+5. Endigung der Beschränkung der Handlungsfähigkeit (Beirat)
+(ZGB 439 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+6. Veröffentlichung und Kosten der Aufhebung der Entmündigung
+und Beistandschaft (ZGB 435, 440) . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Das Ende des vormundschaftlichen Amtes . . . . . . . . . . . . . . . . . . . . .
+III. Die Folgen der Beendigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Schlussbericht und -rechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+A. Dreifache Einreichung (ZGB 451) . . . . . . . . . . . . . . . . . . . . . . .
+B. Prüfung (ZGB 452) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Aushingabe des Vermögens . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+45
+46
+46
+46
+46
+46
+46
+47
+47
+47
+47
+47
+47
+47
+
 III. Teil: Das Erbrecht
 Dreizehnter Titel: Die gesetzlichen Erben . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Sicherstellung, zuständiger Richter (ZGB 463 Abs. 2, 464) . . . . . . . . . . . . . .
+Sicherstellung, zuständiger Richter (ZGB 463 Abs. 2, 464) . . . . . . . .
 Vierzehnter Titel: Die Verfügungen von Todes wegen
-I. Pflichtteil der Geschwister (ZGB 470–472, SchlT 61 Abs. 2) . . . . . . . . . . .
-II. Sicherungsmittel bei Nacherbenfolge (ZGB 490) . . . . . . . . . . . . . . . . . . .
-III. Verfügungsformen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Urkundsperson und Aufbewahrung öffentlicher letztwilliger Verfügungen (ZGB 499, 504) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Aufbewahrung eigenhändiger letztwilliger Verfügungen (ZGB 505) . . .
-3. Mündliche letztwillige Verfügungen, Beurkundung (ZGB 507) . . . . . . .
-4. Erbverträge, Urkundspersonen (ZGB 512) . . . . . . . . . . . . . . . . . . . . . . . .
-IV. Inventarisierung bei Ausrichtung des Vermögens zu Lebzeiten des Erblassers aus Erbvertrag (ZGB 534) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+I. Pflichtteil der Geschwister (ZGB 470–472, SchlT 61 Abs. 2) . . . . . . .
+II. Sicherungsmittel bei Nacherbenfolge (ZGB 490) . . . . . . . . . . . . . . . .
+III. Verfügungsformen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Urkundsperson und Aufbewahrung öffentlicher letztwilliger
+Verfügungen (ZGB 499, 504) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Aufbewahrung eigenhändiger letztwilliger Verfügungen
+(ZGB 505) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Mündliche letztwillige Verfügungen, Beurkundung (ZGB 507) . .
+4. Erbverträge, Urkundspersonen (ZGB 512) . . . . . . . . . . . . . . . . . . .
+IV. Inventarisierung bei Ausrichtung des Vermögens zu Lebzeiten des
+Erblassers aus Erbvertrag (ZGB 534) . . . . . . . . . . . . . . . . . . . . . . . . .
 Fünfzehnter Titel: Die Eröffnung des Erbgangs
-I. Auslieferung der Erbschaft eines Verschollenen gegen Sicherheitsleistung. Erbrecht des Verschollenen (ZGB 546, 548) . . . . . . . . . . . . . . . . . .
+I. Auslieferung der Erbschaft eines Verschollenen gegen Sicherheitsleistung. Erbrecht des Verschollenen (ZGB 546, 548) . . . . . . . . . . . .
 II. Verschollenerklärung von Amts wegen, antragsberechtigte Behörde
-(ZGB 550) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Sechzehnter Titel: Die Wirkungen des Erbgangs
-I. Sicherungsmassregeln . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Zuständige Behörde (ZGB 551) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Sieglung (ZGB 552) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Inventur (ZGB 553) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-A. Die Fälle und die zuständige Behörde . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-B. Aufschlusspflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-C. Inhalt des Inventars . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Erbschaftsverwaltung (ZGB 554, 555) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5. Eröffnung letztwilliger Verfügungen (ZGB 556–558) . . . . . . . . . . . . . . . .
-II. Erwerb der Erbschaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Ausschlagung (ZGB 570) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Fristverlängerung und Restitution gegen Fristversäumnisse (ZGB 576)
-III. Das öffentliche Inventar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Zuständige Behörde. Rechnungsruf (ZGB 580, 582, 592) . . . . . . . . . . . . .
-2. Sicherstellungsbegehren (ZGB 585) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Erklärungsfristen (ZGB 587) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-IV. Die amtliche Liquidation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Begehren der Gläubiger des Erblassers (ZGB 594) . . . . . . . . . . . . . . . . . .
-2. Liquidationsbehörde (ZGB 595) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-V. Erbschaftsklage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Sicherstellungsmassregeln (ZGB 598 Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . .
-Siebzehnter Titel: Die Teilung der Erbschaft
-I. Die Gemeinschaft vor der Teilung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Vertretung der Erbengemeinschaft (ZGB 602) . . . . . . . . . . . . . . . . . . . . .
-2. Teilungsanspruch (ZGB 604) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Die Teilungsart . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Mitwirkung der Behörde bei der Ordnung der Teilung (ZGB 609) . . . . .
-2. Losbildung; Verkauf einzelner Sachen usw. (ZGB 611–613) . . . . . . . . . .
-3. Schätzung von Grundstücken und Verfahren bei Anständen wegen landwirtschaftlicher und anderer Gewerbe (ZGB 618–622, 624, 625) . . . . . . .
+(ZGB 550) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-45
-45
-45
-45
-45
-45
-45
-46
-46
-46
+48
+48
+48
+48
+48
+48
+48
+49
+49
+49
 
-46
-46
-47
-47
-47
-47
-47
-47
-48
-48
-48
 49
 49
-49
-49
-49
-49
-50
-50
-50
-50
-50
-50
-51
-51
-51
-51
-51
-52
-52
 
 5
-1. 5. 2005 70
+1. 10. 2007 77
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
+
+Sechzehnter Titel: Die Wirkungen des Erbgangs
+I. Sicherungsmassregeln . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Zuständige Behörde (ZGB 551) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Sieglung (ZGB 552) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Inventur (ZGB 553) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+A. Die Fälle und die zuständige Behörde . . . . . . . . . . . . . . . . . . . . .
+B. Aufschlusspflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+C. Inhalt des Inventars . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Erbschaftsverwaltung (ZGB 554, 555) . . . . . . . . . . . . . . . . . . . . . . .
+5. Eröffnung letztwilliger Verfügungen (ZGB 556–558) . . . . . . . . . .
+II. Erwerb der Erbschaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Ausschlagung (ZGB 570) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Fristverlängerung und Restitution gegen Fristversäumnisse
+(ZGB 576)
+III. Das öffentliche Inventar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Zuständige Behörde. Rechnungsruf (ZGB 580, 582, 592) . . . . . . .
+2. Sicherstellungsbegehren (ZGB 585) . . . . . . . . . . . . . . . . . . . . . . . .
+3. Erklärungsfristen (ZGB 587) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IV. Die amtliche Liquidation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Begehren der Gläubiger des Erblassers (ZGB 594) . . . . . . . . . . . .
+2. Liquidationsbehörde (ZGB 595) . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V. Erbschaftsklage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Sicherstellungsmassregeln (ZGB 598 Abs. 2) . . . . . . . . . . . . . . . . . . .
+Siebzehnter Titel: Die Teilung der Erbschaft
+I. Die Gemeinschaft vor der Teilung . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Vertretung der Erbengemeinschaft (ZGB 602) . . . . . . . . . . . . . . . .
+2. Teilungsanspruch (ZGB 604) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Die Teilungsart . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Mitwirkung der Behörde bei der Ordnung der Teilung (ZGB 609)
+2. Losbildung; Verkauf einzelner Sachen usw. (ZGB 611–613) . . . . .
+3. Schätzung von Grundstücken und Verfahren bei Anständen
+wegen landwirtschaftlicher und anderer Gewerbe (ZGB 618–622,
+624, 625) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6
+
+50
+50
+50
+50
+50
+50
+51
+51
+52
+52
+52
+52
+52
+52
+53
+53
+53
+53
+53
+54
+54
+54
+54
+54
+55
+55
+55
+55
+
+Einführungsgesetz zum ZGB
+
+211.100
 
 IV. Teil: Das Sachenrecht
 Erste Abteilung: Das Eigentum
 Achtzehnter Titel: Allgemeine Bestimmungen
-Miteigentum, richterliche Teilung (ZGB 651 Abs. 2) . . . . . . . . . . . . . . . . . . .
+Miteigentum, richterliche Teilung (ZGB 651 Abs. 2) . . . . . . . . . . . . .
 Neunzehnter Titel: Das Grundeigentum
-I. Aneignung derelinquierter Grundstücke (ZGB 658) . . . . . . . . . . . . . . . .
-II. Ausserordentliche Ersitzung (ZGB 662) . . . . . . . . . . . . . . . . . . . . . . . . . .
-III. Herrenlose und öffentliche Sachen (ZGB 664) . . . . . . . . . . . . . . . . . . . .
+I. Aneignung derelinquierter Grundstücke (ZGB 658) . . . . . . . . . . . . .
+II. Ausserordentliche Ersitzung (ZGB 662) . . . . . . . . . . . . . . . . . . . . . . .
+III. Herrenlose und öffentliche Sachen (ZGB 664) . . . . . . . . . . . . . . . . . .
 IV. Beschränkungen des Grundeigentums durch das Bergbauregal
-(ZGB 667) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-V. Nachbarrecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Gruben, Stützmauern, allgemeine Bauvorschriften (ZGB 686) . . . . . . . .
-2. Öffnungen in Scheidemauern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Öffnungen in Hinterfassaden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Recht der halben Hofstatt (ZGB 686) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-A. Gebäude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-B. Bestehende Scheidemauern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-C. Umbau von Scheidemauern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-a) Gegenseitige Verpflichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-b) Grenzverlegung statt Umbau . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-c) Einkauf in umgebaute Mauern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-D. Halbe Hofstatt, Eigentum und Benützung . . . . . . . . . . . . . . . . . . . . . . . .
-E. Nichtbenützung des Rechts der halben Hofstatt . . . . . . . . . . . . . . . . . . . .
-F. Abscheidungsmauern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5. Pflanzen (ZGB 688) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-6. Durchleitungen (ZGB 691–693) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-7. Wegrechte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-A. Notweg (ZGB 694) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-B. Streck- oder Tretrecht (ZGB 695) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-C. Benützung von Nachbarland bei Bauten (ZGB 695) . . . . . . . . . . . . . . . .
-8. Einfriedigungen (ZGB 697) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-VI. Zutritt Jagd- und Fischereiberechtigter (ZGB 699) . . . . . . . . . . . . . . . .
-VII. Öffentlich-rechtliche Beschränkungen (ZGB 702) . . . . . . . . . . . . . . . .
-1. Allgemeine Vorbehalte des kantonalen Rechts. Lage der Parzellen an
-öffentlichen Fahrwegen. Bauten an der Kantonsgrenze und an den Gemeindegrenzen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Heimatschutz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Vermessungen und Vermarkungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Bodenverbesserung und dauernde Bodenverschiebungen (ZGB 703) . .
-A. Anlage von Feldwegen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-B. Zusammenlegungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-a) Wald und landwirtschaftliche Grundstücke . . . . . . . . . . . . . . . . . . . . . . . .
-b) Baugebiet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-c) Rutschungsgebiet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(ZGB 667) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V. Nachbarrecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Gruben, Stützmauern, allgemeine Bauvorschriften (ZGB 686) . .
+2. Öffnungen in Scheidemauern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Öffnungen in Hinterfassaden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Recht der halben Hofstatt (ZGB 686) . . . . . . . . . . . . . . . . . . . . . . .
+A. Gebäude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+B. Bestehende Scheidemauern . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+C. Umbau von Scheidemauern . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a) Gegenseitige Verpflichtungen . . . . . . . . . . . . . . . . . . . . . . . . .
+b) Grenzverlegung statt Umbau . . . . . . . . . . . . . . . . . . . . . . . . .
+c) Einkauf in umgebaute Mauern . . . . . . . . . . . . . . . . . . . . . . . .
+D. Halbe Hofstatt, Eigentum und Benützung . . . . . . . . . . . . . . . . .
+E. Nichtbenützung des Rechts der halben Hofstatt . . . . . . . . . . . .
+F. Abscheidungsmauern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5. Pflanzen (ZGB 688) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+6. Durchleitungen (ZGB 691–693) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7. Wegrechte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+A. Notweg (ZGB 694) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+B. Streck- oder Tretrecht (ZGB 695) . . . . . . . . . . . . . . . . . . . . . . . .
+C. Benützung von Nachbarland bei Bauten (ZGB 695) . . . . . . . . .
+8. Einfriedigungen (ZGB 697) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VI. Zutritt Jagd- und Fischereiberechtigter (ZGB 699) . . . . . . . . . . . . . .
+VII. Öffentlich-rechtliche Beschränkungen (ZGB 702) . . . . . . . . . . . . . . .
+1. Allgemeine Vorbehalte des kantonalen Rechts. Lage der
+Parzellen an öffentlichen Fahrwegen. Bauten an der Kantonsgrenze und an den Gemeindegrenzen . . . . . . . . . . . . . . . . . . . . . . . .
+2. Heimatschutz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Vermessungen und Vermarkungen . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Bodenverbesserung und dauernde Bodenverschiebungen
+(ZGB 703) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+A. Anlage von Feldwegen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+B. Zusammenlegungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a) Wald und landwirtschaftliche Grundstücke . . . . . . . . . . . . . .
+b) Baugebiet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+c) Rutschungsgebiet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 VIII. Quellen und Brunnen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Fortleitung von Quellen (ZGB 705) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Notbrunnen (ZGB 710) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Pflicht zur Abtretung von Wasser und Boden für Trinkwasserversorgungen usw. (ZGB 711, 712) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Zwanzigster Titel: Das Fahrniseigentum
-I. Eigentumsvorbehalt (ZGB 715) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Fund (ZGB 720–722, 725) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Fortleitung von Quellen (ZGB 705) . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Notbrunnen (ZGB 710) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Pflicht zur Abtretung von Wasser und Boden für Trinkwasserversorgungen usw. (ZGB 711, 712) . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-6
-
-53
-53
-53
-53
-53
-54
-54
-54
-55
-55
-55
-55
-55
-55
-55
-55
-55
-55
-55
-56
-56
 56
 56
 56
@@ -556,7 +566,9 @@ II. Fund (ZGB 720–722, 725) . . . . . . . . . . . . . . . . . . . . . . . . . 
 57
 57
 57
-57
+58
+58
+58
 58
 58
 58
@@ -567,121 +579,108 @@ II. Fund (ZGB 720–722, 725) . . . . . . . . . . . . . . . . . . . . . . . . . 
 59
 59
 59
+59
+59
+59
 60
 60
 60
 60
-
-Einführungsgesetz zum ZGB
-
-211.100
-
-Zweite Abteilung: Die beschränkten dinglichen Rechte
-Einundzwanzigster Titel: Die Dienstbarkeiten und Grundlasten
-I. Sicherstellung des Eigentümers durch den Nutzniesser (ZGB 760–762) .
-II. Öffentlich-rechtliche Grundlasten (ZGB 784) . . . . . . . . . . . . . . . . . . . . .
-Zweiundzwanzigster Titel: Das Grundpfand
-I. Unverpfändbare Grundstücke (ZGB 796) . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Massregeln bei Wertverminderung des Grundpfandes . . . . . . . . . . . . . .
-1. Verbotsverfahren und richterliche Ermächtigung zu zweckdienlichen
-Vorkehrungen (ZGB 808) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Sicherung und Wiederherstellung (ZGB 809) . . . . . . . . . . . . . . . . . . . . . .
-3. Unverschuldete Wertverminderungen (ZGB 810) . . . . . . . . . . . . . . . . . .
-III. Einseitige Ablösung von Grundpfandverschreibungen (ZGB 828–830)
-IV. Amtliche Schätzung (ZGB 843 Abs. 1, 848) . . . . . . . . . . . . . . . . . . . . . . .
-V. Ausfertigung von Schuldbrief und Gült (ZGB 857) . . . . . . . . . . . . . . . . .
-VI. Stellvertreter des Gläubigers bei Schuldbrief und Gült
-(ZGB 860 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-VII. Zahlungsort (ZGB 861) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-VIII. Kraftloserklärung von Titeln und Coupons bei Gült und Schuldbrief
-(ZGB 870, 871) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-IX. Überwachung der Auslosung und Tilgung bei Anleihensobligationen
-mit Gültsicherung und bei Seriengülten (ZGB 882) . . . . . . . . . . . . . . . . .
-Dreiundzwanzigster Titel: Das Fahrnispfand
-I. Viehverpfändung (ZGB 885) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Versatzanstalten (ZGB 907–915) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-III. Pfandbriefe (ZGB 916–918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
+61
+61
 61
 61
 62
 62
 62
+62
 63
 63
 63
-64
-64
-65
-65
-65
-65
-66
-66
-66
-
-Dritte Abteilung: Besitz und Grundbuch
-Vierundzwanzigster Titel: Der Besitz
-Keine Bestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fünfundzwanzigster Titel: Das Grundbuch
-I. Gegenstand der Aufnahme im Grundbuch (ZGB 944, 949) . . . . . . . . . . .
-II. Grundbuchorganisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Grundbuchkreis (ZGB 951) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Grundbuchverwaltung und Aufsicht (ZGB 953–957) . . . . . . . . . . . . . . . .
-III. Vorläufige Eintragung auf richterlichen Befehl (ZGB 961, 966) . . . . . .
-IV. Anmerkung öffentlich-rechtlicher Beschränkungen (ZGB 962) . . . . . .
-V. Anmeldungen (ZGB 963, Grundbuchverordnung Art. 20) . . . . . . . . . . .
-Va. Aufhebung und Veränderung der Einträge (ZGB 975, 976) . . . . . . . . .
-VI. Gerichtliche Anfechtung versehentlicher Grundbucheinträge
-(ZGB 977. Grundbuchverordnung Art. 98 Abs. 4) . . . . . . . . . . . . . . . . . .
-
-66
-67
-67
-67
-67
-67
-67
-68
-68
-68
+63
+63
+63
 
 7
-1. 5. 2005 70
+1. 10. 2007 77
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
 
-V. Teil: Das Obligationenrecht
-I. Wildschaden (OR 56 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Verjährung (OR 127f.) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-III. Kauf geistiger Getränke (OR 186) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-IV. Miete und Pacht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Kündigung, ortsüblicher Termin (OR 266b–d, 296 Abs. 2) . . . . . . . . . . . .
-2. Schlichtungsbehörde und Hinterlegungsstelle (OR 274a, 259g) . . . . . . .
-3. Formulare (OR 266l Abs. 3, 269d Abs. 1, Abs. 2, 298) . . . . . . . . . . . . . . . .
-V. Normalarbeitsvertrag, Warenpapiere (OR 324, 482) . . . . . . . . . . . . . . . .
-Vbis. Ehe- und Partnerschaftsvermittlung (OR 406c Abs. 1) . . . . . . . . . . . .
-VI. Pfrundanstalten (OR 522, 524 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-VII. Depositenstellen (OR 633, 764) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-VIII. Handelsregister (OR 927f.) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-IX. Gerichtszuständigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Regel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Ausnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-a) Zuständigkeit des Einzelrichters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-b) Zuständigkeit des Dreiergerichts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Zwanzigster Titel: Das Fahrniseigentum
+I. Eigentumsvorbehalt (ZGB 715) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Fund (ZGB 720–722, 725) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+64
+64
+
+Zweite Abteilung: Die beschränkten dinglichen Rechte
+Einundzwanzigster Titel: Die Dienstbarkeiten und Grundlasten
+I. Sicherstellung des Eigentümers durch den Nutzniesser
+(ZGB 760–762) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Öffentlich-rechtliche Grundlasten (ZGB 784) . . . . . . . . . . . . . . . . . .
+
+65
+65
+
+Zweiundzwanzigster Titel: Das Grundpfand
+I. Unverpfändbare Grundstücke (ZGB 796) . . . . . . . . . . . . . . . . . . . . .
+II. Massregeln bei Wertverminderung des Grundpfandes . . . . . . . . . . .
+1. Verbotsverfahren und richterliche Ermächtigung zu zweckdienlichen Vorkehrungen (ZGB 808) . . . . . . . . . . . . . . . . . . . . . . . .
+2. Sicherung und Wiederherstellung (ZGB 809) . . . . . . . . . . . . . . . . .
+3. Unverschuldete Wertverminderungen (ZGB 810) . . . . . . . . . . . . .
+III. Einseitige Ablösung von Grundpfandverschreibungen
+(ZGB 828–830) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IV. Amtliche Schätzung (ZGB 843 Abs. 1, 848) . . . . . . . . . . . . . . . . . . . . .
+V. Ausfertigung von Schuldbrief und Gült (ZGB 857) . . . . . . . . . . . . . .
+VI. Stellvertreter des Gläubigers bei Schuldbrief und Gült
+(ZGB 860 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VII. Zahlungsort (ZGB 861) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VIII. Kraftloserklärung von Titeln und Coupons bei Gült und Schuldbrief
+(ZGB 870, 871) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IX. Überwachung der Auslosung und Tilgung bei Anleihensobligationen mit Gültsicherung und bei Seriengülten (ZGB 882) . . .
 
 69
+
+Dreiundzwanzigster Titel: Das Fahrnispfand
+I. Viehverpfändung (ZGB 885) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Versatzanstalten (ZGB 907–915) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+III. Pfandbriefe (ZGB 916–918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+70
+70
+70
+
+66
+66
+66
+67
+67
+67
+68
+68
 69
 69
 69
-69
-70
-70
-70
-70
-70
+
+Dritte Abteilung: Besitz und Grundbuch
+Vierundzwanzigster Titel: Der Besitz
+Keine Bestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fünfundzwanzigster Titel: Das Grundbuch
+I. Gegenstand der Aufnahme im Grundbuch (ZGB 944, 949) . . . . . . . .
+II. Grundbuchorganisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Grundbuchkreis (ZGB 951) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Grundbuchverwaltung und Aufsicht (ZGB 953–957) . . . . . . . . . . .
+III. Vorläufige Eintragung auf richterlichen Befehl (ZGB 961, 966) . . . .
+IV. Anmerkung öffentlich-rechtlicher Beschränkungen (ZGB 962) . . .
+V. Anmeldungen (ZGB 963, Grundbuchverordnung Art. 20) . . . . . . . .
+Va. Aufhebung und Veränderung der Einträge (ZGB 975, 976) . . . . . . .
+VI. Gerichtliche Anfechtung versehentlicher Grundbucheinträge
+(ZGB 977. Grundbuchverordnung Art. 98 Abs. 4) . . . . . . . . . . . . . . .
+
+8
+
 71
 71
 71
@@ -689,100 +688,143 @@ b) Zuständigkeit des Dreiergerichts . . . . . . . . . . . . . . . . . . . . . .
 71
 71
 72
+72
+72
+72
 
-Schlusstitel des ZGB
-I. Anwendungs- und Einführungsbestimmungen des ZGB
-I. Eheliches Güterrecht, Übergangsbestimmungen und Bürgerrecht . . . . .
-1. Eheliches Güterrecht, Übergangsbestimmungen . . . . . . . . . . . . . . . . . . .
-2. Bürgerrecht (ZGBSchlT 8b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-II. Eltern- und Kindesrecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Allgemeines (ZGBSchlT 12 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Altrechtliche Kindesannahmen (ZGBSchlT 12a) . . . . . . . . . . . . . . . . . . .
-3. Unterstellung unter das neue Adoptionsrecht (ZGBSchlT 12b) . . . . . . .
-4. Adoption mündiger oder entmündigter Personen (ZGBSchlT 12c) . . . .
-III. Vormundschaft (ZGBSchlT 14 Abs. 2 und 3) . . . . . . . . . . . . . . . . . . . . . .
-IV. Erbrecht (ZGBSchlT 15, 16) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-V. Grundpfandrechte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Anerkennung der bestehenden Pfandtitel (ZGBSchlT 22 Abs. 2) . . . . . .
-2. Gleichstellung bisheriger Pfandrechte mit solchen des neuen Rechts
-(ZGBSchlT 33) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-VI. Einführung des Grundbuchs (ZGBSchlT 38, 46) . . . . . . . . . . . . . . . . . .
-VII. Grundbüchliche Behandlung aufgehobener Rechte (ZGBSchlT 45) .
-VIII. Öffentliche Beurkundung und Beglaubigung (ZGBSchlT 55) . . . . . .
-1. Zuständige Stelle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Verfahren bei der Vornahme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-A. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-B. Im einzelnen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-a) Taube, Blinde, Stumme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-b) Austritt bei Folge gänzlicher Nichtigkeit . . . . . . . . . . . . . . . . . . . . . . . . . .
-c) Austritt bei Folge teilweiser Nichtigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . .
-d) Zeugen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-e) Urkunde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-aa) Inhalt und Sprache . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-bb) Vorlesung und Unterschrift . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-f) Dolmetscher . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-g) Beglaubigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Einführungsgesetz zum ZGB
 
-8
+211.100
 
+V. Teil: Das Obligationenrecht
+I. Wildschaden (OR 56 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Verjährung (OR 127f.) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+III. Kauf geistiger Getränke (OR 186) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IV. Miete und Pacht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Kündigung, ortsüblicher Termin (OR 266b–d, 296 Abs. 2) . . . . . . .
+2. Schlichtungsbehörde und Hinterlegungsstelle (OR 274a, 259g) . .
+3. Formulare (OR 266l Abs. 3, 269d Abs. 1, Abs. 2, 298) . . . . . . . . . . .
+V. Normalarbeitsvertrag, Warenpapiere (OR 324, 482) . . . . . . . . . . . . .
+Vbis. Ehe- und Partnerschaftsvermittlung (OR 406c Abs. 1) . . . . . . . . . . . .
+VI. Pfrundanstalten (OR 522, 524 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . . .
+VII. Depositenstellen (OR 633, 764) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VIII. Handelsregister (OR 927f.) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IX. Gerichtszuständigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Regel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Ausnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a) Zuständigkeit des Einzelrichters . . . . . . . . . . . . . . . . . . . . . . . . .
+b) Zuständigkeit des Dreiergerichts . . . . . . . . . . . . . . . . . . . . . . . . .
+
+73
+73
+73
+73
+73
 74
 74
 74
 74
 74
 75
+75
+75
+75
+75
+75
 76
-76
-77
-77
-77
-77
-77
-77
-78
-78
-78
-79
-79
-79
-79
-79
-80
-80
-80
-80
-81
-81
-82
 
-Einführungsgesetz zum ZGB
-IX. Sicherung der Sparkasseneinlagen (ZGBSchlT 57) . . . . . . . . . . . . . . . .
-X. Verkündungs- und Trauungserlaubnis an Ausländer
-(ZGBSchlT 59 Ziff. 7e) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+1. 10. 2007 77
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
+Schlusstitel des ZGB
+I. Anwendungs- und Einführungsbestimmungen des ZGB
+I. Eheliches Güterrecht, Übergangsbestimmungen und Bürgerrecht .
+1. Eheliches Güterrecht, Übergangsbestimmungen . . . . . . . . . . . . . .
+2. Bürgerrecht (ZGBSchlT 8b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+II. Eltern- und Kindesrecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Allgemeines (ZGBSchlT 12 Abs. 3) . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Altrechtliche Kindesannahmen (ZGBSchlT 12a) . . . . . . . . . . . . . .
+3. Unterstellung unter das neue Adoptionsrecht (ZGBSchlT 12b) . .
+4. Adoption mündiger oder entmündigter Personen
+(ZGBSchlT 12c) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+III. Vormundschaft (ZGBSchlT 14 Abs. 2 und 3) . . . . . . . . . . . . . . . . . . . .
+IV. Erbrecht (ZGBSchlT 15, 16) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V. Grundpfandrechte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Anerkennung der bestehenden Pfandtitel (ZGBSchlT 22 Abs. 2)
+2. Gleichstellung bisheriger Pfandrechte mit solchen des neuen
+Rechts (ZGBSchlT 33) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VI. Einführung des Grundbuchs (ZGBSchlT 38, 46) . . . . . . . . . . . . . . . .
+VII. Grundbüchliche Behandlung aufgehobener Rechte (ZGBSchlT 45)
+VIII. Öffentliche Beurkundung und Beglaubigung (ZGBSchlT 55) . . . . .
+1. Zuständige Stelle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Verfahren bei der Vornahme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+A. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+B. Im einzelnen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a) Taube, Blinde, Stumme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+b) Austritt bei Folge gänzlicher Nichtigkeit . . . . . . . . . . . . . . . .
+c) Austritt bei Folge teilweiser Nichtigkeit . . . . . . . . . . . . . . . . .
+d) Zeugen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+e) Urkunde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+aa) Inhalt und Sprache . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+bb) Vorlesung und Unterschrift . . . . . . . . . . . . . . . . . . . . . . .
+f) Dolmetscher . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+g) Beglaubigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IX. Sicherung der Sparkasseneinlagen (ZGBSchlT 57) . . . . . . . . . . . . . .
+X. Verkündungs- und Trauungserlaubnis an Ausländer
+(ZGBSchlT 59 Ziff. 7e) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+78
+78
+78
+78
+78
+79
+79
+80
+80
+80
+80
+80
+80
+81
+81
+81
+81
 82
 82
+82
+82
+82
+83
+83
+83
+83
+84
+84
+85
+85
+85
 
 II. Aufhebung und Änderung kantonalen Rechts
-1. Allgemeines. Gänzliche Aufhebung kantonaler Erlasse . . . . . . . . . . . . . .
-2. Teilweise Aufhebung und Änderung kantonaler Erlasse . . . . . . . . . . . . .
+1. Allgemeines. Gänzliche Aufhebung kantonaler Erlasse . . . . . . . .
+2. Teilweise Aufhebung und Änderung kantonaler Erlasse . . . . . . . .
 
-82
-82
+86
+86
 
 III. Neue kantonale Gesetze . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-83
+86
 
 IV. Inkrafttreten dieses Gesetzes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-83
+86
 
-9
-1. 5. 2005 70
-
-leer
+10
 
 Einführungsgesetz zum ZGB
 
@@ -801,7 +843,6 @@ i. veröffentlichungen
 Vorbehalten bleiben die Bestimmungen des Einführungsgesetzes,
 welche mehrfache Anzeige und neben dem Kantonsblatt auch andere
 Publikationsmittel vorsehen, sowie die Vorschriften über Veröffentlichung im Schweizerischen Handelsamtsblatt.
-
 ii. gerichtliche zuständigkeit und gerichtliches verfahren
 Rekurs gegen Verfügungen des Erbschaftsamtes
 § 2. Für die gerichtliche Zuständigkeit und für das gerichtliche Verfahren in Angelegenheiten, welche vom ZGB und vom Einführungsgesetz geordnet werden, gelten, unter Vorbehalt der Sondervorschriften
@@ -824,7 +865,7 @@ Jetzt: § 19 des Gerichtsorganisationsgesetzes.
 2)
 
 11
-1. 5. 2005 70
+1. 10. 2007 77
 
 211.100
 
@@ -840,12 +881,10 @@ verloren.
 2
 Entmündigte sind während ihrer Bevormundung in den bürgerlichen
 Rechten stillgestellt.
-
 ii. mündigerklärung
 ZGB 15, 422 Ziff. 6, 431
 
 § 4.4)
-
 iii. namensrecht
 1. Namensschutz
 ZGB 29
@@ -889,7 +928,6 @@ Die Klage ist gegen den, dessen Name geändert wurde, zu richten.
 Das Gericht hat der bewilligenden Behörde Gelegenheit zur Vernehmlassung zu geben, ihr das Urteil mitzuteilen und dieses, wenn es
 den Bewilligungsentscheid aufhebt, nach erlangter Rechtskraft in der
 für die Namensänderung vorgeschriebenen Weise im Dispositiv zu veröffentlichen.
-
 iv. verschollenheit
 ZGB 35–38
 
@@ -926,7 +964,7 @@ Abschn. V–XI (§§ 9–15) aufgehoben und durch neugefasste Abschn. V–X
 durch den erstgenannten GRB vom 8. 12. 1999.
 
 13
-1. 5. 2005 70
+1. 10. 2007 77
 
 211.100
 
@@ -1042,7 +1080,7 @@ Betr. Aufsicht über Personalvorsorgestiftungen: Siehe V über die berufliche
 Vorsorge vom 22. 2. 2005 (SG 833.100).
 
 15
-1. 5. 2005 70
+1. 10. 2007 77
 
 211.100
 
@@ -1085,72 +1123,76 @@ Einführungsgesetz zum ZGB
 211.100
 
 II. Teil: Das Familienrecht
-Erste Abteilung: Das Eherecht
-Dritter Titel: Die Eheschliessung
+Erste Abteilung: Das Eherecht und das Recht der eingetragenen
+Partnerschaft1)
+Dritter Titel: Die Eheschliessung und die eingetragene Partnerschaft1)
 
-i. verweigerung der zustimmung des gesetzlichen vertreters
-ZGB 94 Abs. 2
+i. verweigerung der zustimmung des gesetzlichen vertreters2)
+ZGB 94 Abs. 2; PartG 3 Abs. 2
 
-§ 21.1) Für Klagen gegen die Verweigerung der Zustimmung des gesetzlichen Vertreters zur Eheschliessung ist der Zivilgerichtspräsident
-zuständig.
+§ 21.2) Für Klagen gegen die Verweigerung der Zustimmung des gesetzlichen Vertreters zur Eheschliessung oder zur Eintragung einer
+Partnerschaft ist der Zivilgerichtspräsident zuständig.
 
 ii. ehe eines verschollenen, auflösung;
 wartefristen, abkürzung; zuständiger richter und verfahren
 ZGB 102–104
 
-§ 22.2)
+§ 22.3)
 
 iii. eheeinspruch, zuständiger einsprecher
 bei nichtigkeitsgrund
 ZGB 109
 
-§ 23.3)
+§ 23.4)
 
 iv. trauungsbewilligung und befreiung
 vom ehefähigkeitszeugnis für ausländer
 ZGB SchlT 59 (NAG 7e)
 
-§ 24.4)
-
-v. eheungültigkeit
-1. Zuständiger Kläger bei unbefristeter Eheungültigkeit
-ZGB 106 Abs. 1
-
-§ 25.5) Die Ungültigkeit einer Ehe ist von der Staatsanwaltschaft gerichtlich geltend zu machen.
+§ 24.5)
 
 1)
 
-§§ 21, 25, 26 und 29 jeweils samt Titel in der Fassung des GRB vom 8. 12. 1999
-(wirksam seit 1. 1. 2000).
-§§ 22 und 23 aufgehoben durch GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+Titel «Erste Abteilung» und «Dritter Titel» in der Fassung des GRB vom
+18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+§ 21 samt Untertitel I. in der Fassung des GRB vom 18. 10. 2006 (wirksam seit
+1. 1. 2007; Ratschlag Nr. 05.1156.01).
 3)
-§ 23: Siehe Fussnote 2.
+§§ 22 und 23 aufgehoben durch GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
 4)
-§ 24 aufgehoben durch GRB vom 14. 12. 1995 (wirksam seit 1. 1. 1996).
+§ 23: Siehe Fussnote 3.
 5)
-§ 25 samt Titel: Siehe Fussnote 1.
+§ 24 aufgehoben durch GRB vom 14. 12. 1995 (wirksam seit 1. 1. 1996).
 2)
 
 17
-1. 5. 2005 70
+1. 10. 2007 77
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
 
-2. Zuständigkeit zur Eheungültigkeitserklärung
-ZGB 110
+v. ungültigkeit einer ehe oder eingetragenen partnerschaft6)
+1. Zuständiger Kläger bei unbefristeter Ungültigkeit6)
+ZGB 106 Abs. 1; PartG 9 Abs. 2
 
-§ 25a.6) Für die Erklärung der Eheungültigkeit ist das Zivilgericht in
-erster Instanz zuständig.
+§ 25.6) Die Ungültigkeit einer Ehe oder eingetragenen Partnerschaft
+ist von der Staatsanwaltschaft gerichtlich geltend zu machen.
+2. Zuständigkeit zur Ungültigkeitserklärung einer Ehe oder
+eingetragenen Partnerschaft7)
+ZGB 110; PartG 9 und 10
 
-Vierter Titel: Die Ehescheidung
+§ 25a.7) Für die Erklärung der Ungültigkeit einer Ehe oder eingetragenen Partnerschaft ist das Zivilgericht in erster Instanz zuständig.
 
-i. zuständigkeit zur aussprechung der scheidung oder trennung
-auf gemeinsames begehren und auf klage
-ZGB 111–116
+Vierter Titel: Die Ehescheidung und die Auflösung einer eingetragenen
+Partnerschaft 8)
 
-§ 26.7) Zur Scheidung oder Trennung auf gemeinsames Begehren bei
+i. zuständigkeit zur aussprechung der scheidung, trennung und
+auflösung einer eingetragenen partnerschaft auf gemeinsames
+begehren und auf klage9)
+ZGB 111–116; PartG 29–34
+
+§ 26.9) Zur Scheidung oder Trennung auf gemeinsames Begehren bei
 umfassender Einigung ist der Zivilgerichtspräsident als Einzelrichter in
 erster Instanz zuständig.
 2
@@ -1167,28 +1209,24 @@ die übrigen Folgen gerichtlich zu beurteilen sind, an.
 Erzielen die Parteien in den Verfahren auf Scheidung oder Trennung
 mit Teileinigung oder auf Klage eine Einigung über die Scheidung und
 sämtliche Scheidungsfolgen, so spricht der instruierende Zivilgerichtspräsident die Scheidung als Einzelrichter aus.
-
-ii. vorsorgliche massnahmen bei trennung, scheidung,
-ungültigerklärung der ehe8)
-ZGB 137; vgl. ZGB 110
-
-§ 27.8) Nach Einreichung der Klage auf Trennung, Scheidung oder
-Ungültigerklärung der Ehe oder des Gesuchs um Scheidung oder Trennung auf gemeinsames Begehren trifft der instruierende Zivilgerichtspräsident die für die Dauer des Prozesses erforderlichen vorsorglichen
-Massnahmen. Er hat die Parteien anzuhören, wenn sie im Kanton anwesend sind und keine Gefahr im Verzug ist.
-2
-Gegenüber seiner Verfügung kann binnen zehn Tagen nach erfolgter
-Mitteilung ohne Suspensivwirkung der Entscheid der Kammer schriftlich angerufen werden; ausnahmsweise kann der Präsident der Kammer die aufschiebende Wirkung bewilligen. Die Kammer fällt einen
-begründeten Entscheid nach kontradiktorischer Verhandlung. Eine
-Weiterziehung findet nicht statt.
+5
+Die Abs. 1–4 gelten sinngemäss auch für die Auflösung einer eingetragenen Partnerschaft.
 
 6)
 
-§ 25a samt Titel eingefügt durch GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
-§ 26 samt Titel: Siehe Fussnote 1.
-8)
-§ 27: Titel und Abs. 1 und 2 in der Fassung des GRB vom 8. 12. 1999 (wirksam
-seit 1. 1. 2000); Abs. 3 beigefügt durch G vom 11. 2. 1954.
+§ 25 samt Untertitel V. und Titel 1 in der Fassung des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
 7)
+§ 25a samt Titel 2 (eingefügt durch GRB vom 8. 12. 1999) in der Fassung des
+GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+8)
+Titel «Vierter Titel» in der Fassung des GRB vom 18. 10. 2006 (wirksam seit
+1. 1. 2007; Ratschlag Nr. 05.1156.01).
+9)
+§ 26: Untertitel I. in der Fassung des GRB vom 18. 10. 2006 (wirksam seit 1. 1.
+2007; Ratschlag Nr. 05.1156.01); Abs. 1–4 in der Fassung des GRB vom 8. 12.
+1999 (wirksam seit 1. 1. 2000); Abs. 5 beigefügt durch den erstgenannten GRB
+vom 18. 10. 2006.
 
 18
 
@@ -1196,13 +1234,27 @@ Einführungsgesetz zum ZGB
 
 211.100
 
-3
+ii. vorsorgliche massnahmen bei trennung, scheidung,
+ungültigerklärung der ehe und trennung oder auflösung
+der eingetragenen partnerschaft 10)
+ZGB 137; vgl. ZGB 110; PartG 17 Abs. 2 und 4
 
+§ 27.10) Nach Einreichung der Klage auf Trennung, Scheidung oder
+Ungültigerklärung der Ehe oder des Gesuchs um Scheidung oder Trennung auf gemeinsames Begehren trifft der instruierende Zivilgerichtspräsident die für die Dauer des Prozesses erforderlichen vorsorglichen
+Massnahmen. Er hat die Parteien anzuhören, wenn sie im Kanton anwesend sind und keine Gefahr im Verzug ist.
+2
+Gegenüber seiner Verfügung kann binnen zehn Tagen nach erfolgter
+Mitteilung ohne Suspensivwirkung der Entscheid der Kammer schriftlich angerufen werden; ausnahmsweise kann der Präsident der Kammer die aufschiebende Wirkung bewilligen. Die Kammer fällt einen
+begründeten Entscheid nach kontradiktorischer Verhandlung. Eine
+Weiterziehung findet nicht statt.
+3
 Bei Appellationen gegen Scheidungsurteile entscheidet der Appellationsgerichtspräsident endgültig über den Prozesskostenvorschuss,
 welchen der eine Ehegatte an den andern zu leisten hat.
+4
+Die Abs. 1–3 gelten sinngemäss auch für die Auflösung der eingetragenen Partnerschaft.
 
-iii. rechte der eltern und der kinder9)
-1. Abkärung der Verhältnisse9)
+iii. rechte der eltern und der kinder11)
+1. Abkärung der Verhältnisse11)
 ZGB 133, 134, 145
 
 § 28. Sind in einem Scheidungs-, Trennungs- oder Eheungültigkeitsprozess die Elternrechte und die persönlichen Beziehungen der Eltern
@@ -1217,11 +1269,28 @@ Die Vormundschaftsbehörde hat die Sachlage zu prüfen und die Interessen der Ki
 3
 Urteilsfähige Kinder sind vom Gericht in geeigneter Weise über ihre
 Rechte im Scheidungs-, Trennungs- oder Eheungültigkeitsverfahren zu
-informieren.9)
+informieren.11)
+
+10)
+
+§ 27: Untertitel II. in der Fassung des GRB vom 18. 10. 2006 (wirksam seit 1. 1.
+2007; Ratschlag Nr. 05.1156.01); Abs. 1 und 2 in der Fassung des GRB vom
+8. 12. 1999 (wirksam seit 1. 1. 2000); Abs. 3 beigefügt durch G vom 11. 2. 1954;
+Abs. 4 beigefügt durch den erstgenannten GRB vom 18. 10. 2006.
+11)
+§ 28: Untertitel III. und 1. Titel in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000); Abs. 3 beigefügt durch denselben GRB.
+
+19
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 2. Anhörung der Kinder
 ZGB 144
 
-§ 28a.10) Sind im Scheidungs-, Trennungs- oder Eheungültigkeitsverfahren Anordnungen über Kinder zu treffen, so hört ein Zivilgerichtspräsident oder ein Richter des Zivilgerichts die Kinder persönlich an.
+§ 28a.12) Sind im Scheidungs-, Trennungs- oder Eheungültigkeitsverfahren Anordnungen über Kinder zu treffen, so hört ein Zivilgerichtspräsident oder ein Richter des Zivilgerichts die Kinder persönlich an.
 Über dieses Gespräch wird anstelle eines Protokolls eine Gesprächsnotiz verfasst.
 2
 Anstelle dieses Gesprächs kann mit Verfügung des Präsidenten ausnahmsweise der Bericht der Vormundschaftsbehörde oder einer Drittperson, über die von ihnen durchgeführte Anhörung, eingeholt werden.
@@ -1231,24 +1300,8 @@ Soll auf eine Anhörung der Kinder verzichtet werden, so stellt der instruierend
 Die Verfügung betreffend Verzicht auf die Anhörung des Kindes
 oder deren Delegation an die Vormundschaftsbehörde oder an eine
 Drittperson ist auch dem urteilsfähigen Kind zuzustellen.
-
-9)
-
-§ 28: Titel in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000);
-Abs. 3 beigefügt durch denselben GRB.
-10)
-§§ 28a–28d jeweils samt Titel beigefügt durch GRB vom 8. 12. 1999 (wirksam
-seit 1. 1. 2000).
-
-19
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 3. Zeitpunkt der Befragung
-§ 28b.11) Die Anhörung erfolgt im Verfahren der Scheidung auf gemeinsames Begehren grundsätzlich nach Anhörung der Scheidungsparteien. Die Frist gemäss Art. 111 Abs. 2 ZGB beginnt erst nach deren
+§ 28b.13) Die Anhörung erfolgt im Verfahren der Scheidung auf gemeinsames Begehren grundsätzlich nach Anhörung der Scheidungsparteien. Die Frist gemäss Art. 111 Abs. 2 ZGB beginnt erst nach deren
 Durchführung zu laufen.
 2
 Im Verfahren der Scheidung auf Klage erfolgt die Anhörung grundsätzlich nach dem Abschluss des Schriftenwechsels.
@@ -1260,7 +1313,7 @@ instruierende Präsident im Hinblick auf das Scheidungsurteil eine weitere Befra
 4. Vertretung des Kindes
 ZGB 146, 147
 
-§ 28c.12) Der instruierende Präsident ordnet in den gesetzlich vorgesehenen Fällen die Vertretung des Kindes durch einen Beistand an und
+§ 28c.14) Der instruierende Präsident ordnet in den gesetzlich vorgesehenen Fällen die Vertretung des Kindes durch einen Beistand an und
 erteilt der Vormundschaftsbehörde den Auftrag zu dessen Bestellung.
 2
 Als Beistand des Kindes kann jede unabhängige, in fürsorgerischen
@@ -1272,25 +1325,15 @@ Kind zuzustellen.
 Das Gericht setzt die Höhe der Vertretungskosten fest und befindet
 über deren Verteilung. Die Kosten dürfen nicht dem Kind auferlegt
 werden.
-5. Ausbildung der mit der Kindesanhörung und Kindesvertretung
-beauftragten Personen
-§ 28d.13) Die mit der Kindesanhörung und Kindesvertretung beauftragten Personen haben eine geeignete Ausbildung zu absolvieren.
-Dies wird durch eine Verordnung geregelt.
 
-iv. prozessverfahren
-ZGB 135–149
-
-§ 29.14) Für das Verfahren über Scheidung, Trennung oder Ungültigerklärung einer Ehe sind die §§ 183, 185–188 sowie 190–192 der Zivilprozessordnung vom 8. Februar 1875 massgebend.
-
-11)
-
-§ 28b samt Titel: Siehe Fussnote 10.
-§ 28c samt Titel: Siehe Fussnote 10.
-13)
-§ 28d samt Titel: Siehe Fussnote 10.
-14)
-§ 29 samt Titel (Verweis): Siehe Fussnote 1
 12)
+
+§§ 28a–28d jeweils samt Titel beigefügt durch GRB vom 8. 12. 1999 (wirksam
+seit 1. 1. 2000).
+13)
+§ 28b samt Titel: Siehe Fussnote 12.
+14)
+§ 28c samt Titel: Siehe Fussnote 12.
 
 20
 
@@ -1298,11 +1341,21 @@ Einführungsgesetz zum ZGB
 
 211.100
 
-v. urteilsänderung, vollstreckung15)
+5. Ausbildung der mit der Kindesanhörung und Kindesvertretung
+beauftragten Personen
+§ 28d.15) Die mit der Kindesanhörung und Kindesvertretung beauftragten Personen haben eine geeignete Ausbildung zu absolvieren.
+Dies wird durch eine Verordnung geregelt.
+
+iv. prozessverfahren
+ZGB 135–149
+
+§ 29.16) Für das Verfahren über Scheidung, Trennung oder Ungültigerklärung einer Ehe sind die §§ 183, 185–188 sowie 190–192 der Zivilprozessordnung vom 8. Februar 1875 massgebend.
+
+v. urteilsänderung, vollstreckung17)
 1. Urteilsänderung
 ZGB 129, 134
 
-§ 29a.15) Für Klagen auf Abänderung des Scheidungsurteils ist das
+§ 29a.17) Für Klagen auf Abänderung des Scheidungsurteils ist das
 Zivilgericht in erster Instanz zuständig.
 2
 Haben sich die Parteien über die Abänderung der Rente oder die
@@ -1311,7 +1364,7 @@ erster Instanz zuständig.
 2. Vollstreckung
 ZGB 132
 
-§ 29b.16) Für Klagen auf Anweisung an die Schuldner oder auf Sicherstellung der Unterhaltsbeiträge ist ohne Rücksicht auf den Streitwert
+§ 29b.18) Für Klagen auf Anweisung an die Schuldner oder auf Sicherstellung der Unterhaltsbeiträge ist ohne Rücksicht auf den Streitwert
 der Zivilgerichtspräsident als Einzelrichter zuständig.
 2
 Gegen den Entscheid des Präsidenten kann binnen zehn Tagen nach
@@ -1325,39 +1378,41 @@ Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wir
 5
 Dasselbe Verfahren gilt bei Wiederaufhebung der vorerwähnten
 richterlichen Verfügungen.
-
-Fünfter Titel: Die Wirkungen der Ehe im allgemeinen17)
-
-i. ausgleich für ausserordentliche beiträge eines ehegatten
-ZGB 165
-
-§ 30.17) Streitigkeiten über die Entschädigung für ausserordentliche
-Beiträge eines Ehegatten werden im ordentlichen Verfahren entschieden.
-
 15)
 
-Abschn. V mit §§ 29a und 29b jeweils samt Titel beigefügt durch GRB vom
-8. 12. 1999 (wirksam seit 1. 1. 2000).
-§ 29b samt Titel: Siehe Fussnote 15.
+§ 28d samt Titel: Siehe Fussnote 12.
+§ 29 samt Titel (Verweis) in der Fassung des GRB vom 8. 12. 1999 (wirksam
+seit 1. 1. 2000).
 17)
-Fünfter Titel (§§ 30–32) in der Fassung des GRB vom 21. 10. 1987 (wirksam
-seit 1. 1. 1988).
+Untertitel V. mit §§ 29a und 29b jeweils samt Titel beigefügt durch GRB vom
+8. 12. 1999 (wirksam seit 1. 1. 2000).
+18)
+§ 29b samt Titel: Siehe Fussnote 17.
 16)
 
 21
-1. 5. 2005 70
+1. 10. 2007 77
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
 
-ii. allgemeine richterliche massnahmen,
-massnahmen zum schutze der ehelichen gemeinschaft
-1. Zuständiger Richter
-ZGB 166 Abs. 2 Ziff. 1, 169 Abs. 2, 170 Abs. 2, 172, 173 Abs. 1–2, 174, 176, 177, 178,
-179 Abs. 1
+Fünfter Titel: Die Wirkungen der Ehe im allgemeinen19)
 
-§ 31.18) Erfüllt ein Ehegatte seine Pflichten gegenüber der Familie
+i. ausgleich für ausserordentliche beiträge eines ehegatten
+ZGB 165
+
+§ 30.19) Streitigkeiten über die Entschädigung für ausserordentliche
+Beiträge eines Ehegatten werden im ordentlichen Verfahren entschieden.
+
+ii. allgemeine richterliche massnahmen, massnahmen
+zum schutze der ehelichen gemeinschaft oder der gemeinschaft
+der eingetragenen partnerschaft 20)
+1. Zuständiger Richter20)
+ZGB 166 Abs. 2 Ziff. 1, 169 Abs. 2, 170 Abs. 2, 172, 173 Abs. 1, 174, 176, 177, 178,
+179 Abs. 1; PartG 13 Abs. 2 und 3, 14 Abs. 2, 15 Abs. 2 und 4, 16 Abs. 2, 20, 22–24
+
+§ 31.20) Erfüllt ein Ehegatte seine Pflichten gegenüber der Familie
 nicht oder sind sich die Ehegatten in einer für die eheliche Gemeinschaft wichtigen Angelegenheit uneinig, vermittelt ein Zivilgerichtspräsident als Einzelrichter auf einseitigen oder gemeinsamen Antrag
 zwischen den Parteien (ZGB 172 Abs. 1–2). Er kann diese an eine Eheberatungsstelle weisen.
 2
@@ -1376,6 +1431,23 @@ Familie zu leisten hat, sowie den Umfang des Betrages, der dem
 haushaltführenden Ehegatten zur freien Verfügung zu stellen ist
 (ZGB 173 Abs. 1–2);
 5. die Anweisung an die Schuldner bei Vernachlässigung der Unterhaltspflicht eines Ehegatten (ZGB 177);
+
+19)
+
+20)
+
+22
+
+Fünfter Titel sowie §§ 30 und 32 in der Fassung des GRB vom 21. 10. 1987
+(wirksam seit 1. 1. 1988).
+§ 31: Untertitel II. und Titel 1. in der Fassung des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01); Abs. 1 und 2 in der Fassung des
+GRB vom 21., 10. 1987 (wirksam seit 1. 1. 1988; Abs. 3 beigefügt durch den
+erstgenannten GRB vom 18. 10. 2006.
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 6. die Beschränkung der Verfügungsbefugnis eines Ehegatten über
 bestimmte Vermögenswerte und die entsprechenden Durchsetzungsanordnungen (ZGB 178);
 7. die Berechtigung zur Aufhebung des gemeinsamen Haushaltes
@@ -1383,19 +1455,18 @@ und die im Falle des Getrenntlebens zu treffenden Massnahmen
 (ZGB 176);
 8. die Modifikation oder Aufhebung der getroffenen Massnahmen
 (ZGB 179 Abs. 1).
-
-18)
-
-22
-
-§ 31: Siehe Fussnote 17.
-
-Einführungsgesetz zum ZGB
-
-211.100
-
+3
+Weiter entscheidet der Zivilgerichtspräsident als Einzelrichter über:
+1. Unterhaltspflicht eines eingetragenen Partners (PartG 13 Abs. 2
+und 3);
+2. Ermächtigung eines eingetragenen Partners bei Rechtsgeschäften
+über die gemeinsame Wohnung (PartG 14 Abs. 2);
+3. Erweiterung und Entzug der Vertretungsbefugnis eines eingetragenen Partners (PartG 15 Abs. 2 und 4);
+4. Verpflichtung zur Auskunftserteilung (PartG 16 Abs. 2);
+5. Massnahmen zum Schutz des Vermögens eines eingetragenen
+Partners (PartG 20, 22–24).20)
 2. Verfahren
-§ 32.19) Über Begehren nach § 31 Einführungsgesetz entscheidet der
+§ 32.21) Über Begehren nach § 31 Einführungsgesetz entscheidet der
 Richter im mündlichen Verfahren. Wo es die Umstände rechtfertigen,
 ordnet er einen Schriftenwechsel an.
 2
@@ -1413,14 +1484,25 @@ zulässig.
 5
 Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wirkung. Ausnahmsweise kann der Präsident der angerufenen Instanz dem Rechtsmittel die aufschiebende Wirkung bewilligen.
 
-Sechster Titel: Das Güterrecht der Ehegatten20)
+21)
+
+§ 32: Siehe Fussnote 19.
+
+23
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
+Sechster Titel: Das Güterrecht der Ehegatten22)
 
 i. allgemeine vorschriften
 1. Präsidialzuständigkeit ohne Rücksicht auf den Streitwert
 ZGB 185, 187 Abs. 2, 189, 191 Abs. 1, 195a, 203 Abs. 2, 218, 235 Abs. 2, 250 Abs. 2,
 ZGBSchlT 11, SchKG 68b Abs. 5
 
-§ 33.20) Ohne Rücksicht auf den Streitwert ist ein Zivilgerichtspräsident als Einzelrichter zuständig für Gesuche um:
+§ 33.22) Ohne Rücksicht auf den Streitwert ist ein Zivilgerichtspräsident als Einzelrichter zuständig für Gesuche um:
 1. Anordnung der Gütertrennung nach ZGB 185 oder 189 und
 SchKG 68b Abs. 5;
 2. Wiederherstellung des früheren Güterstandes nach ZGB 187 Abs.
@@ -1433,62 +1515,32 @@ ZGBSchlT 11. Wird das Begehren im Rahmen eines Verfahrens
 sich gestellt, so findet das ordentliche Verfahren Anwendung.
 2
 Das Verfahren richtet sich nach § 32 des Einführungsgesetzes.
-
-19)
-20)
-
-§ 32: Siehe Fussnote 17.
-Sechster Titel (§§ 33–40) in der Fassung des GRB vom 21. 10. 1987 (wirksam
-seit 1. 1. 1988).
-
-23
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 2. Auseinandersetzung bei Eintritt der Gütertrennung
 ZGB 192
 
-§ 34.21) Tritt während der Ehe Gütertrennung ein, so vollzieht auf Begehren eines Ehegatten die Zivilgerichtsschreiberei die Auseinandersetzung, unter Vorbehalt richterlicher Erledigung der Streitpunkte, für
+§ 34.23) Tritt während der Ehe Gütertrennung ein, so vollzieht auf Begehren eines Ehegatten die Zivilgerichtsschreiberei die Auseinandersetzung, unter Vorbehalt richterlicher Erledigung der Streitpunkte, für
 deren Anrufung sie angemessene Frist ansetzt.
 3. Inventarerrichtung: Zuständigkeit
-ZGB 195a
+ZGB 195a, Art. 20 PartG
 
-§ 35.22) Für die Inventarisierung der Vermögenswerte ist bei übereinstimmender Wahl beider Teile ein Notar oder die Zivilgerichtsschreiberei, wenn sie aber verschieden wählen, auf Begehren eines Ehegatten
-bloss die Zivilgerichtsschreiberei zuständig.
+§ 35.24) Für die Inventarisierung der Vermögenswerte ist bei übereinstimmender Wahl beider Teile ein Notar oder die Zivilgerichtsschreiberei, wenn sie aber verschieden wählen, auf Begehren eines Ehegatten
+oder eingetragenen Partners bloss die Zivilgerichtsschreiberei zuständig.
 4. Streitigkeiten über die güterrechtliche Auseinandersetzung:
 Zuständigkeit
 ZGB 194
 
-§ 36.23) Streitigkeiten zwischen den Ehegatten oder deren Erben über
+§ 36.25) Streitigkeiten zwischen den Ehegatten oder deren Erben über
 die güterrechtliche Auseinandersetzung werden im ordentlichen Verfahren entschieden.
-
-ii. errungenschaftsbeteiligung, klage gegen dritte
-ZGB 208, 220
-
-§ 37.24) Klagen gegen Dritte, die der Errungenschaft hinzuzurechnende Vermögenswerte gemäss ZGB 208 und 220 erhalten haben, werden im ordentlichen Verfahren entschieden.
-
-iii. gütergemeinschaft, ausschlagung und annahme
-der erbschaft
-ZGB 230
-
-§ 38.25) Über das Begehren eines Ehegatten um Ermächtigung zur
-Ausschlagung oder Annahme einer Erbschaft entscheidet, ohne Rücksicht auf den Streitwert, ein Zivilgerichtspräsident als Einzelrichter.
-2
-Das Verfahren richtet sich nach § 32 des Einführungsgesetzes.
-
-21)
-
-§ 34: Siehe Fussnote 20.
-§ 35: Siehe Fussnote 20.
-§ 36: Siehe Fussnote 20.
-24)
-§ 37: Siehe Fussnote 20.
-25)
-§ 38: Siehe Fussnote 20.
 22)
+
+Sechster Titel sowie §§ 33, 34, 36, 37, 38, 39 und 40 in der Fassung des GRB vom
+21. 10. 1987 (wirksam seit 1. 1. 1988).
+§ 34: Siehe Fussnote 22.
+24)
+§ 35 samt Titel in der Fassung des GRB vom 18. 10. 2006 (wirksam seit 1. 1.
+2007; Ratschlag Nr. 05.1156.01).
+25)
+§ 36: Siehe Fussnote 22.
 23)
 
 24
@@ -1497,20 +1549,51 @@ Einführungsgesetz zum ZGB
 
 211.100
 
+ii. errungenschaftsbeteiligung, klage gegen dritte
+ZGB 208, 220
+
+§ 37.26) Klagen gegen Dritte, die der Errungenschaft hinzuzurechnende Vermögenswerte gemäss ZGB 208 und 220 erhalten haben, werden im ordentlichen Verfahren entschieden.
+
+iii. gütergemeinschaft, ausschlagung und annahme
+der erbschaft
+ZGB 230
+
+§ 38.27) Über das Begehren eines Ehegatten um Ermächtigung zur
+Ausschlagung oder Annahme einer Erbschaft entscheidet, ohne Rücksicht auf den Streitwert, ein Zivilgerichtspräsident als Einzelrichter.
+2
+Das Verfahren richtet sich nach § 32 des Einführungsgesetzes.
+
 iv. gütertrennung, zuweisung von miteigentum
 ZGB 251
 
-§ 39.26) Streitigkeiten zwischen Ehegatten betreffend die Zuweisung
+§ 39.28) Streitigkeiten zwischen Ehegatten betreffend die Zuweisung
 von im Miteigentum stehenden Vermögenswerten werden im ordentlichen Verfahren entschieden.
 
 v. güterrechtsregisterführung
 ZGBSchlT 9e, 10b, 10e
 
-§ 40.27) Das Güterrechtsregister wird für den ganzen Kanton in Basel
+§ 40.29) Das Güterrechtsregister wird für den ganzen Kanton in Basel
 durch das Grundbuchamt unter Aufsicht des Justizdepartements geführt.
 
+26)
+
+§ 37: Siehe Fussnote 22.
+§ 38: Siehe Fussnote 22.
+28)
+§ 39: Siehe Fussnote 22.
+29)
+§ 40: Siehe Fussnote 22.
+27)
+
+25
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 Zweite Abteilung: Die Verwandtschaft
-Siebenter Titel: Die Entstehung des Kindesverhältnisses28)
+Siebenter Titel: Die Entstehung des Kindesverhältnisses30)
 
 i. die vaterschaft des ehemannes
 Anfechtung der Vaterschaft des Ehemannes
@@ -1518,7 +1601,7 @@ an einem vor Abschluss der Ehe erzeugten Kinde:
 Anfechtungsberechtigte Behörde
 ZGB 259
 
-§ 41.28) Die Vormundschaftsbehörde ist zuständig, die Anerkennung
+§ 41.30) Die Vormundschaftsbehörde ist zuständig, die Anerkennung
 der Vaterschaft eines Einwohners an einem vor Abschluss der Ehe erzeugten Kinde anzufechten.
 2
 Für ausserhalb des Kantons wohnhafte Baslerbürger ist die Exekutive der Bürgergemeinde zur Anfechtung zuständig.
@@ -1527,7 +1610,7 @@ ii. anerkennung und vaterschaftsurteil
 Klagerecht
 ZGB 260a, 261
 
-§ 42.29) Die Vormundschaftsbehörde ist zuständig, die Anerkennung
+§ 42.31) Die Vormundschaftsbehörde ist zuständig, die Anerkennung
 der Vaterschaft eines Einwohners an einem Kinde anzufechten.
 2
 Für ausserhalb des Kantons wohnhafte Baslerbürger ist die Exekutive der Bürgergemeinde zur Anfechtung zuständig.
@@ -1537,28 +1620,23 @@ hinterlässt er weder Nachkommen, Eltern noch Geschwister, so richtet
 sich die Klage gegen das Departement, welchem das Fürsorgewesen
 untersteht.
 
-26)
+30)
+31)
 
-§ 39: Siehe Fussnote 20.
-§ 40: Siehe Fussnote 20.
-28)
+26
+
 Siebenter Titel (§§ 41–44) in der Fassung des G vom 15. 9. 1977.
-29)
-§ 42: Siehe Fussnote 28.
-27)
+§ 42: Siehe Fussnote 30.
 
-25
-1. 5. 2005 70
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 iii. adoption
 1. Zuständige Behörde
 ZGB 264–268b, 422 Ziff. 1
 
-§ 43.30) Adoptionsgesuche sind dem vom Regierungsrat als zuständig
+§ 43.32) Adoptionsgesuche sind dem vom Regierungsrat als zuständig
 bezeichneten Departement schriftlich begründet einzureichen. Beizulegen sind amtliche Nachweise über Handlungsfähigkeit, Familienverhältnisse, Alter und Wohnsitz des Adoptierenden und des zu Adoptierenden.
 2
 Das Departement nimmt die erforderlichen Erhebungen vor und
@@ -1573,45 +1651,43 @@ Das Departement setzt die Kosten fest; es veranlasst die in der bundesrätlichen
 2. Adoptivkindervermittlung
 ZGB 269c
 
-§ 44.31) Das vom Regierungsrat als zuständig bezeichnete Departement erteilt, nach Vornahme der erforderlichen Erhebungen, die Bewilligung zur berufsmässigen Vermittlung von Kindern zur späteren
+§ 44.33) Das vom Regierungsrat als zuständig bezeichnete Departement erteilt, nach Vornahme der erforderlichen Erhebungen, die Bewilligung zur berufsmässigen Vermittlung von Kindern zur späteren
 Adoption.
 2
 Die Bewilligung ist kurz zu begründen, unter Festsetzung einer Gebühr.
 
-Achter Titel: Die Wirkungen des Kindesverhältnisses32)
+32)
+33)
+
+§ 43: Siehe Fussnote 30.
+§ 44: Siehe Fussnote 30.
+
+27
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
+Achter Titel: Die Wirkungen des Kindesverhältnisses34)
 
 i. die unterhaltspflicht der eltern
 1. Streitigkeiten
 ZGB 279, 280
 
-§ 45.32) Die Streitigkeiten über Unterhaltsansprüche von Kindern
+§ 45.34) Die Streitigkeiten über Unterhaltsansprüche von Kindern
 gegen ihre Eltern entscheidet das Zivilgericht.
-
-30)
-
-§ 43: Siehe Fussnote 28.
-§ 44: Siehe Fussnote 28.
-32)
-Achter Titel (§§ 45, 46, 48–59) in der Fassung des G vom 15. 9. 1977.
-31)
-
-26
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 2. Vorsorgliche Massregeln
 ZGB 281–284
 
-§ 46.33) Der instruierende Zivilgerichtspräsident entscheidet als Einzelrichter über Anträge auf Hinterlegung oder vorläufige Zahlung angemessener Beiträge. Er hat die Parteien anzuhören, wenn sie im Kanton anwesend sind und keine Gefahr im Verzuge ist.
+§ 46.35) Der instruierende Zivilgerichtspräsident entscheidet als Einzelrichter über Anträge auf Hinterlegung oder vorläufige Zahlung angemessener Beiträge. Er hat die Parteien anzuhören, wenn sie im Kanton anwesend sind und keine Gefahr im Verzuge ist.
 2
 Gegen die Verfügung des Präsidenten kann binnen zehn Tagen nach
 Eröffnung schriftlich der Entscheid des Zivilgerichts angerufen werden. Das Zivilgericht fällt einen begründeten Entscheid nach kontradiktorischer Verhandlung. Eine Weiterziehung findet nicht statt.
 3. Vollstreckung und Inkassohilfe
 ZGB 290, 131
 
-§ 47.34)
+§ 47.36)
 1. Kommt ein Elternteil seiner Unterhaltspflicht gegenüber seinem
 unmündigen Kind nicht nach, so werden diesem auf Gesuch des
 obhutberechtigten Elternteils unentgeltliche Inkassohilfe und
@@ -1625,6 +1701,24 @@ eine entsprechende, vorsorgliche richterliche Verfügung vorliegt.
 3
 Kommt ein geschiedener oder getrennt lebender Ehegatte seiner Unterhaltspflicht gegenüber dem anderen Ehegatten nicht
 nach, so wird diesem auf Gesuch unentgeltliche Inkassohilfe gewährt, wenn die unterhaltsberechtigte Person Wohnsitz im Kanton hat und sich dauernd in der Schweiz aufhält.
+
+34)
+35)
+36)
+
+28
+
+Achter Titel sowie §§ 45, 46, 48–59 in der Fassung des G vom 15. 9. 1977.
+§ 46: Siehe Fussnote 34.
+§ 47: Titel (Verweis) geändert durch GRB vom 8. 12. 1999 (wirksam seit 1. 1.
+2000); Ziff. 1 Abs. 1 und 2, Ziff, 2, 3 und 5 (bisher 4) in der Fassung des GRB
+vom 16. 6. 1988 (wirksam seit 1. 5. 1989); Ziff. 1 Abs. 3 in der Fassung des erstgenannten GRB vom 8. 12. 1999; Ziff. 4 in der Fassung des GRB vom 14. 12.
+1995 (wirksam seit 1. 1. 1996); durch den letztgenannten GRB wurde die bisherige Ziff. 4 zu Ziff. 5.
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 2. Die Bevorschussung erfolgt bis zu einem durch Verordnung festzusetzenden Höchstbetrag.
 2
 Vorschüsse werden nur ausgerichtet, sofern Einkommen und
@@ -1633,23 +1727,6 @@ festzulegenden Beträge nicht übersteigt.
 3
 Die Vorschüsse werden unabhängig von der Einbringlichkeit
 der Forderung ausgerichtet.
-
-33)
-34)
-
-§ 46: Siehe Fussnote 32.
-§ 47: Titel (Verweis) geändert durch GRB vom 8. 12. 1999 (wirksam seit 1. 1.
-2000); Ziff. 1 Abs. 1 und 2, Ziff, 2, 3 und 5 (bisher 4) in der Fassung des GRB
-vom 16. 6. 1988 (wirksam seit 1. 5. 1989); Ziff. 1 Abs. 3 in der Fassung des erstgenannten GRB vom 8. 12. 1999; Ziff. 4 in der Fassung des GRB vom 14. 12.
-1995 (wirksam seit 1. 1. 1996); durch den letztgenannten GRB wurde die bisherige Ziff. 4 zu Ziff. 5.
-
-27
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 3. Inkassohilfe und Vorschüsse werden durch die Vormundschaftsbehörde geleistet.
 2
 Betreut oder unterstützt die öffentliche Fürsorge die Familie des
@@ -1667,7 +1744,7 @@ Vollmacht erteilt.
 4. Anweisungen an die Schuldner
 ZGB 291
 
-§ 48.35) Vernachlässigen die Eltern die Unterhaltspflicht für das Kind,
+§ 48.37) Vernachlässigen die Eltern die Unterhaltspflicht für das Kind,
 so kann ein Zivilgerichtspräsident als Einzelrichter ihre Schuldner anweisen, die Zahlungen ganz oder zum Teil an den gesetzlichen Vertreter zu leisten.
 2
 Gegen die Verfügung des Präsidenten kann binnen zehn Tagen nach
@@ -1678,21 +1755,22 @@ zulässig.
 4
 Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wirkung. Ausnahmsweise kann der Präsident der angerufenen Instanz dem Rechtsmittel die aufschiebende Wirkung bewilligen.
 
-35)
+37)
 
-28
-
-§ 48: Siehe Fussnote 32. Abs. 2 und 3 in der Fassung des GRB vom 8. 12. 1999
+§ 48: Siehe Fussnote 34. Abs. 2 und 3 in der Fassung des GRB vom 8. 12. 1999
 (wirksam seit 1. 1. 2000); Abs. 4 beigefügt durch denselben GRB.
 
-Einführungsgesetz zum ZGB
+29
+1. 10. 2007 77
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 5. Sicherstellung
 ZGB 292
 
-§ 49.36) Ein Zivilgerichtspräsident ist als Einzelrichter ohne Rücksicht auf den Streitwert für die Sicherstellung der Unterhaltspflicht
+§ 49.38) Ein Zivilgerichtspräsident ist als Einzelrichter ohne Rücksicht auf den Streitwert für die Sicherstellung der Unterhaltspflicht
 pflichtvergessener Eltern zuständig. Seine Verfügung erfolgt auf einseitiges Begehren, jedoch soll er beide Parteien anhören, wenn sie im Kanton anwesend sind und keine Gefahr im Verzuge ist.
 2
 Gegen die Verfügung des Präsidenten kann die unterliegende Partei
@@ -1706,51 +1784,50 @@ Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wir
 Dasselbe Verfahren gilt bei Wiederaufhebung der vorerwähnten
 richterlichen Verfügung.
 
-ii. die elterliche sorge37)
+ii. die elterliche sorge39)
 1. Unterstützung und behördliches Einschreiten
 ZGB 307–310, 313
 
-§ 50.37) Das behördliche Einschreiten zum Schutze der Kinder und
+§ 50.39) Das behördliche Einschreiten zum Schutze der Kinder und
 zur Unterstützung der elterlichen Sorge wird durch das Gesetz über die
 Vormundschaftsbehörde und den behördlichen Jugendschutz geregelt.
-2. Entziehung der elterlichen Sorge38)
+2. Entziehung der elterlichen Sorge40)
 a) durch die vormundschaftliche Aufsichtsbehörde
 ZGB 311, 313
 
-§ 51.38) Der Vorsteher des zuständigen Departements entzieht auf
+§ 51.40) Der Vorsteher des zuständigen Departements entzieht auf
 schriftlich begründeten Antrag der Vormundschaftsbehörde den Eltern die elterliche Sorge über ihre Kinder.
 2
 Die Eltern sind, wenn immer möglich, anzuhören.
 
-36)
-
-§ 49: Siehe Fussnote 32. Abs. 2 und 4 in der Fassung des GRB vom 8. 12. 1999
-(wirksam seit 1. 1. 2000); dadurch wurde der bisherige Abs. 4 zu Abs. 5.
-§ 50 samt Abschnittstitel in der Fassung des GRB vom 8. 12. 1999 (wirksam seit
-1. 1. 2000). Siehe im übrigen auch Fussnote 32.
 38)
-§ 51: Titel (2.) und Abs. 1 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit
-1. 1. 2000). Siehe auch Fussnote 32.
-37)
 
-29
-1. 5. 2005 70
+§ 49: Siehe Fussnote 34. Abs. 2 und 4 in der Fassung des GRB vom 8. 12. 1999
+(wirksam seit 1. 1. 2000); dadurch wurde der bisherige Abs. 4 zu Abs. 5.
+§ 50 samt Untertitel II. in der Fassung des GRB vom 8. 12. 1999 (wirksam seit
+1. 1. 2000). Siehe im übrigen auch Fussnote 34.
+40)
+§ 51: Titel (2.) und Abs. 1 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit
+1. 1. 2000). Siehe auch Fussnote 34.
+39)
+
+30
+
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 b) durch die Vormundschaftsbehörde
 ZGB 312, 313
 
-§ 52.39) Die Vormundschaftsbehörde entzieht den Eltern die elterliche Sorge, wenn sie darum nachsuchen oder wenn sie in die Adoption
+§ 52.41) Die Vormundschaftsbehörde entzieht den Eltern die elterliche Sorge, wenn sie darum nachsuchen oder wenn sie in die Adoption
 eines unter ihrer Sorge stehenden Kindes durch ungenannte Dritte eingewilligt haben.
 2
 Die Eltern sind, soweit tunlich, anzuhören.
 c) Verfahren
 ZGB 314
 
-§ 53.40) Für das Verfahren gilt das Gesetz betreffend die Organisation
+§ 53.42) Für das Verfahren gilt das Gesetz betreffend die Organisation
 des Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom
 22. April 1976.
 2
@@ -1759,7 +1836,7 @@ dem Kinde einen Beistand.
 3. Aufsicht über Pflegekinder und Hüteplätze
 ZGB 316
 
-§ 54.41) Die Aufnahme von Pflegekindern sowie das Führen von Hüteplätzen bedürfen einer Bewilligung.
+§ 54.43) Die Aufnahme von Pflegekindern sowie das Führen von Hüteplätzen bedürfen einer Bewilligung.
 2
 Personen und Institutionen, die Kinder zur Pflege oder zum Hüten
 aufnehmen, müssen dafür Gewähr bieten, dass die Pflege oder das
@@ -1767,11 +1844,27 @@ Hüten dem Wohle des Kindes dient.
 3
 Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen auf dem Verordnungswege.
 
+41)
+
+§ 52: Abs. 1 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+Siehe auch Fussnote 34.
+§ 53: Siehe Fussnote 34. Abs. 2 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000); Abs. 3 durch denselben GRB aufgehoben.
+43)
+§ 54: Siehe Fussnote 34.
+42)
+
+31
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 iii. das kindesvermögen
 1. Streitigkeiten über den Kostenbeitrag des Kindes
 ZGB 323 Abs. 2
 
-§ 55.42) Ein Zivilgerichtspräsident ist als Einzelrichter ohne Rücksicht auf den Streitwert zur Festsetzung des angemessenen Beitrages
+§ 55.44) Ein Zivilgerichtspräsident ist als Einzelrichter ohne Rücksicht auf den Streitwert zur Festsetzung des angemessenen Beitrages
 des in häuslicher Gemeinschaft lebenden Kindes zuständig. Seine Verfügung erfolgt auf Begehren der Eltern, jedoch soll er auch das Kind
 anhören.
 2
@@ -1781,25 +1874,8 @@ Zivilgerichts anrufen.
 3
 Gegen den Entscheid des Zivilgerichts ist bei Vorhandensein des appellabeln Betrages binnen zehn Tagen nach Eröffnung die Appellation
 zulässig.
-39)
-
-§ 52: Abs. 1 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
-Siehe auch Fussnote 32.
-§ 53: Siehe Fussnote 32. Abs. 2 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000); Abs. 3 durch denselben GRB aufgehoben.
-41)
-§ 54: Siehe Fussnote 32.
-42)
-§ 55: Siehe Fussnote 32.
-40)
-
-30
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 2. Anzeigepflicht der Gerichte und Behörden
-§ 56.43) Wird im Kanton Basel-Stadt eine Ehe, aus der Kinder vorhanden sind, aufgelöst, so haben der Vormundschaftsbehörde davon
+§ 56.45) Wird im Kanton Basel-Stadt eine Ehe, aus der Kinder vorhanden sind, aufgelöst, so haben der Vormundschaftsbehörde davon
 Kenntnis zu geben:
 1. bei Scheidung und Ungültigerklärung der Ehe sowie bei gerichtlicher Todesfeststellung: das Gericht, dessen Urteil in Rechtskraft
 erwachsen ist;
@@ -1810,11 +1886,27 @@ Zuwendungen an im Kanton wohnhafte Kinder haben zu melden:
 4. durch Schenkung, welche der Schenkungssteuer unterliegt: die
 Steuerverwaltung.
 3. Pflicht zur Inventur des Kindesvermögens
-§ 57.44) Die Vormundschaftsbehörde veranlasst nach Auflösung der
+§ 57.46) Die Vormundschaftsbehörde veranlasst nach Auflösung der
 Ehe den Ehegatten, welchem die elterliche Sorge zusteht, zur Erklärung, ob Kindesvermögen vorhanden ist, und, wenn dies zutrifft, zur
 Einreichung eines Inventars dieses Vermögens.
+
+44)
+
+§ 55: Siehe Fussnote 34.
+§ 56: Siehe Fussnote 34.
+46)
+§ 57 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000). Siehe im
+Übrigen auch Fussnote 34.
+45)
+
+32
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 4. Inventar
-§ 58.45) Für das Inventar des Kindesvermögens findet § 95 Abs. 1 und
+§ 58.47) Für das Inventar des Kindesvermögens findet § 95 Abs. 1 und
 2 des Einführungsgesetzes entsprechende Anwendung.
 2
 Der Inhaber der elterlichen Sorge hat das Inventar mit der Versicherung der Richtigkeit und Vollständigkeit und mit seiner Unterschrift zu
@@ -1826,32 +1918,28 @@ zweifelt, mit Genehmigung der Aufsichtsbehörde die Inventaraufnahme durch die Z
 des Kindesvermögens anordnen, und, wenn sich eine grobe Unrichtigkeit des eingereichten Inventars ergibt, dem Inhaber der elterlichen
 Sorge die Kosten auferlegen.
 5. Ordnungsbusse
-§ 59.46) Die Vormundschaftsbehörde kann bei pflichtwidrigem Verhalten der Eltern diese verwarnen oder mit einer Ordnungsbusse bis zu
+§ 59.48) Die Vormundschaftsbehörde kann bei pflichtwidrigem Verhalten der Eltern diese verwarnen oder mit einer Ordnungsbusse bis zu
 Fr. 100.– belegen.
 2
 Für das Verfahren gilt das Gesetz über die Vormundschaftsbehörde
 und den behördlichen Jugendschutz.
+§§ 60–68.49)
 
-43)
+47)
 
-§ 56: Siehe Fussnote 32.
-§ 57 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000). Siehe im
-Übrigen auch Fussnote 32.
-45)
-§ 58: Siehe Fussnote 32. Abs. 2 und 3 in der Fassung des GRB vom 8. 12. 1999
+§ 58: Siehe Fussnote 34. Abs. 2 und 3 in der Fassung des GRB vom 8. 12. 1999
 (wirksam seit 1. 1. 2000).
-46)
-§ 59: Siehe Fussnote 32.
-44)
+48)
+§ 59: Siehe Fussnote 34.
+49)
+§§ 60–68 aufgehoben durch G vom 15. 9. 1977.
 
-31
-1. 5. 2005 70
+33
+1. 10. 2007 77
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
-
-§§ 60–68.47)
 
 Neunter Titel: Die Familiengemeinschaft
 
@@ -1859,7 +1947,7 @@ i. unterstützungspflicht
 1. Zwischen Verwandten
 ZGB 329
 
-§ 69.47a) Das Zivilgericht beurteilt in erster Instanz Klagen auf Unterstützung durch Verwandte.
+§ 69.50) Das Zivilgericht beurteilt in erster Instanz Klagen auf Unterstützung durch Verwandte.
 2. Unterhalt von Findelkindern
 ZGB 330
 
@@ -1868,39 +1956,34 @@ ZGB 330
 ii. hausgewalt. verantwortlichkeit für geisteskranke
 ZGB 333
 
-§ 71. Auf Anzeige des Familienhauptes trifft das Sicherheitsdepartement48) gegenüber Geisteskranken und Geistesschwachen die erforderlichen Schutzmassregeln.
+§ 71. Auf Anzeige des Familienhauptes trifft das Sicherheitsdepartement51) gegenüber Geisteskranken und Geistesschwachen die erforderlichen Schutzmassregeln.
 
 iii. das familienvermögen. familienheimstätten
 ZGB 349
 
 § 72. Die Gründung von Familienheimstätten ist nicht gestattet.
 
+50)
+51)
+
+34
+
+§ 69 samt Titel in der Fassung des G vom 15. 9. 1977.
+§ 71: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom
+14. 9. 2004 (wirksam seit 1. 1. 2005).
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 Dritte Abteilung: Die Vormundschaft
 Zehnter Titel: Die allgemeine Ordnung der Vormundschaft
 
 Erster Abschnitt: Die vormundschaftlichen Organe
 i. vormundschaftsbehörde
-§ 73.49) Die Organisation der Vormundschaftsbehörde, die Mitwirkung des Vormundschafts- und Jugendrates bei ihren Verfügungen und
+§ 73.52) Die Organisation der Vormundschaftsbehörde, die Mitwirkung des Vormundschafts- und Jugendrates bei ihren Verfügungen und
 ihre Beaufsichtigung werden durch besonderes Gesetz geregelt.
-§§ 74–81a.50)
-47)
-
-§§ 60–68 aufgehoben durch G vom 15. 9. 1977.
-§ 69 samt Überschrift in der Fassung des G vom 15. 9. 1977.
-§ 71: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom
-14. 9. 2004 (wirksam seit 1. 1. 2005).
-49)
-§ 73 samt Überschrift in der Fassung des G vom 13. 4. 1944.
-
-47a)
-
-48)
-
-32
-
-Einführungsgesetz zum ZGB
-
-211.100
+§§ 74–81a.53)
 
 ii. vormund und beistand
 ZGB 311, 324 Abs. 2, 325 Abs. 3, 326 Abs. 2
@@ -1915,14 +1998,29 @@ Zum Beistand und Vormund eines unehelichen Kindes soll vorbehältlich der Bestim
 Amtsvormund ernannt werden. Mangels geeigneter anderer Personen
 kann den Amtsvormündern auch die Vormundschaft oder Beistandschaft über sonstige Fürsorgebedürftige übertragen werden, wenn sie
 vermögenslos sind oder nur unzureichendes Vermögen besitzen, sowie
-über Kinder, deren Eltern die elterliche Sorge entzogen worden ist.51)
+über Kinder, deren Eltern die elterliche Sorge entzogen worden ist.54)
+
+52)
+
+§ 73 samt Titel in der Fassung des G vom 13. 4. 1944.
+§§ 74–81a aufgehoben durch G vom 13. 4. 1944.
+54)
+§ 82 Abs. 3 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+53)
+
+35
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 Zweiter Abschnitt: Die Bevormundungsfälle
 i. entmündigung, zuständigkeit und verfahren
 1. Entmündigung wegen Geisteskrankheit, Geistesschwäche, Verschwendung, Trunksucht, lasterhaften Lebenswandels, Misswirtschaft
 ZGB 369, 370, 373
 
-§ 83.52) Die Entmündigung wegen Geisteskrankheit, Geistesschwäche, Verschwendung, Trunksucht, lasterhaften Lebenswandels oder
+§ 83.55) Die Entmündigung wegen Geisteskrankheit, Geistesschwäche, Verschwendung, Trunksucht, lasterhaften Lebenswandels oder
 Misswirtschaft erfolgt durch Urteil des Zivilgerichts.
 2
 Klagberechtigt ist die Vormundschaftsbehörde; ausserdem sind es
@@ -1939,22 +2037,6 @@ die Klagerhebung frei.
 Die Vormundschaftsbehörde kann auch in Fällen, in denen sie nicht
 zur Klage verpflichtet ist, auf Ansuchen eines privaten Klagberechtigten die Klagerhebung übernehmen, wenn ihr für die ordentlichen und
 ausserordentlichen Kosten Sicherheit geleistet wird.
-
-50)
-
-§§ 74–81a aufgehoben durch G vom 13. 4. 1944.
-§ 82 Abs. 3 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
-52)
-§ 83 in der Fassung des G vom 13. 4. 1944.
-51)
-
-33
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 2. Entmündigung wegen Freiheitsstrafe
 ZGB 371
 
@@ -1968,6 +2050,16 @@ ZGB 372
 Vorsteher des Vormundschaftswesens nach Feststellung der Voraussetzungen und nach Einvernahme des Gesuchstellers.
 2
 Bei Abweisung des Begehrens ist der Vorsteher des Justizdepartements einzige kantonale Rekursinstanz.
+
+55)
+
+36
+
+§ 83 in der Fassung des G vom 13. 4. 1944.
+
+Einführungsgesetz zum ZGB
+
+211.100
 
 ii. veröffentlichung und kosten der entmündigung
 ZGB 375
@@ -1991,12 +2083,6 @@ ZGB 380, 381
 
 § 88. Für die Anstalts- und die Amtsvormundschaft gelten die Bestimmungen von § 82 des Einführungsgesetzes.
 
-34
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 ii. vorläufige entziehung der handlungsfähigkeit
 ZGB 386
 
@@ -2009,6 +2095,13 @@ Handlungsfähigkeit das Entmündigungsverfahren nicht in erster Instanz erledigt
 Justizdepartement den Sachverhalt unter Darlegung der Gründe der
 Verzögerung mitzuteilen.
 
+37
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 iii. mitteilung der ernennung zum vormund
 ZGB 387
 
@@ -2020,24 +2113,13 @@ Instruktion über die Obliegenheiten des Vormunds zuzustellen.
 iv. ablehnung und anfechtung
 ZGB 388, 390
 
-§ 91.53) Die Ablehnung und die Anfechtung einer Wahl zum Vormund sind unter Beilegung der Beweismittel schriftlich bei der Vormundschaftsbehörde geltend zu machen.
+§ 91.56) Die Ablehnung und die Anfechtung einer Wahl zum Vormund sind unter Beilegung der Beweismittel schriftlich bei der Vormundschaftsbehörde geltend zu machen.
 
 v. übergabe des amtes
 ZGB 391
 
 § 92. Bei der Übergabe des Amtes bespricht die Vormundschaftsbehörde die Sachlage mit dem Vormund und nimmt ihm ein Handgelübde ab, dass er die Vormundschaft nach bestem Wissen und Gewissen
 führen werde.
-
-53)
-
-§ 91: Ein zweiter Absatz gestrichen durch G vom 13. 4. 1944.
-
-35
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 Fünfter Abschnitt: Die Beistandschaft
 i. beistandschaft behufs vermögensfürsorge
@@ -2051,6 +2133,17 @@ Amtstätigkeit von der Sachlage Kenntnis erhalten;
 2. bei Ungewissheit der Erbfolge und zur Wahrung der Interessen
 des Kindes vor der Geburt: die in Ziff. 1 bezeichneten Behörden
 und Verwandten des Erblassers und des Kindes;
+
+56)
+
+38
+
+§ 91: Ein zweiter Absatz gestrichen durch G vom 13. 4. 1944.
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 3. bei einer Körperschaft oder Stiftung, solange die ordentlichen Organe mangeln und nicht auf andere Weise für die Verwaltung gesorgt ist: die letzten Organspersonen sowie die in Ziff. 1 bezeichneten Behörden;
 4. bei öffentlicher Sammlung von Geldern für wohltätige oder andere dem öffentlichen Wohl dienende Zwecke, solange für die
 Verwaltung oder Verwendung nicht gesorgt ist: die Initianten
@@ -2068,27 +2161,27 @@ Einführungsgesetzes entsprechend anwendbar.
 iii. beistandbestellung
 ZGB 397
 
-§ 94a.54) Ist einer Person, die auf Klage der Vormundschaftsbehörde
+§ 94a.57) Ist einer Person, die auf Klage der Vormundschaftsbehörde
 entmündigt werden soll oder die gegenüber der Vormundschaftsbehörde auf Aufhebung der Entmündigung klagen will, ein Beistand zu
 bestellen, weil das Gericht sie als unfähig erachtet, den Prozess richtig
 zu führen oder einen Vertreter gehörig zu instruieren, so ist die Vormundschaftsbehörde bei der Bezeichnung des Beistandes an den Vorschlag des prozessleitenden Gerichtspräsidenten gebunden. Sie kann
 in diesem Fall den Beistand nicht ohne Zustimmung des Gerichtspräsidenten vor Abschluss des Prozesses von seinem Amte entheben.
-54)
-
-36
-
-§ 94a samt Überschrift eingefügt durch G vom 13. 4. 1944.
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 2
-
 Hält die Vormundschaftsbehörde die Vorschläge des Präsidenten
 oder die Verweigerung der Zustimmung für unvereinbar mit dem Interesse des Beistandsbedürftigen, so entscheidet auf ihr Ansuchen das
 Justizdepartement nach Anhörung des Gerichtspräsidenten; wenn es
 einen Vorschlag ablehnt, so ist ein neuer Vorschlag einzureichen.
+
+57)
+
+§ 94a samt Titel eingefügt durch G vom 13. 4. 1944.
+
+39
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 Elfter Titel: Die Führung der Vormundschaft
 
@@ -2116,12 +2209,11 @@ Verfügt die Aufsichtsbehörde die Aufnahme eines öffentlichen Inventars, so te
 5
 Ist bereits ein öffentliches Inventar vorhanden, so kann die Vormundschaftsbehörde von der Anordnung einer erneuten Inventaraufnahme absehen.
 
-37
-1. 5. 2005 70
+40
+
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 2. Verwahrung von Wertsachen
 ZGB 399, 425
@@ -2154,11 +2246,12 @@ die Buchführung über diese Wertbestände zu revidieren oder revidieren zu lass
 Die nähere Regelung der Revision erfolgt durch eine Verordnung
 des Regierungsrates.
 
-38
-
-Einführungsgesetz zum ZGB
+41
+1. 10. 2007 77
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 3. Versteigerungen von beweglichen Sachen und Grundstücken
 ZGB 400, 404
@@ -2166,7 +2259,7 @@ ZGB 400, 404
 § 99. Die Versteigerung von beweglichen Gegenständen und von
 Grundstücken erfolgt unter den vom ZGB vorgesehenen Vorbehalten
 nach den Vorschriften des Gesetzes betreffend freiwillige Ganten vom
-13. Dezember 1894 (EG §257).55)
+13. Dezember 1894 (EG §257).58)
 4. Anlage von Barschaft
 ZGB 401, 425
 
@@ -2196,16 +2289,15 @@ dem Vormund eines urteilsfähigen Bevormundeten, der ohne vorgängige Zustimmung
 Rechte aufgegeben hat, auf Begehren des andern Teils eine angemessene Frist zur Erklärung seiner Genehmigung oder Nichtgenehmigung
 jener Handlung anzusetzen.
 
-55)
+58)
+
+42
 
 Jetzt gilt das G betreffend das Gantwesen vom 8. 10. 1936.
 
-39
-1. 5. 2005 70
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 iii. jahresbericht und jahresrechnung
 ZGB 413, 425
@@ -2215,7 +2307,7 @@ ZGB 413, 425
 Zwischenaufforderungen vorbehalten, einen einlässlichen schriftlichen Rechenschaftsbericht über das abgelaufene Berichtsjahr in zwei
 Exemplaren zu erstatten; er hat denselben, unter Versicherung der
 Richtigkeit und Vollständigkeit, zu datieren und mit seinem Namen zu
-unterzeichnen. In begründeten Fällen kann die Vormundschaftsbehörde dem Vormund gestatten, nur alle zwei Jahre Rechenschaft abzulegen.56)
+unterzeichnen. In begründeten Fällen kann die Vormundschaftsbehörde dem Vormund gestatten, nur alle zwei Jahre Rechenschaft abzulegen.59)
 2
 Die Vormundschaftsbehörde fordert den Vormund mindestens vierzehn Tage vor dem Termin, an welchem die Einlieferung spätestens erfolgen soll, zur Berichterstattung auf; sie bestimmt das Rechnungsjahr
 und bezeichnet damit den Tag, auf den der Bericht abzuschliessen ist.
@@ -2234,22 +2326,25 @@ Die Rechnung soll einen Abschluss enthalten, der über Zu- oder Abnahme des Verm
 Wird ein Erwerbsgeschäft mit kaufmännischer Buchführung betrieben, so genügt als Rechnung eine aus den Büchern gezogene Bilanz.
 Die Vormundschaftsbehörde kann jedoch die Vorlegung der Bücher
 und sonstigen Belege verlangen.
-4
-Erachtet der Vormund die Zuziehung des urteilsfähigen, wenigstens
-sechzehn Jahre alten Mündels zur Rechnungsablegung nicht für tunlich, so hat er dies anzugeben und zu begründen. Legt er dem Mündel
-die Rechnung vor, so hat dieses sie mit den Bemerkungen zu versehen,
-zu denen ihm die Prüfung Anlass gibt.
-56)
 
-40
+59)
 
 § 103 Abs. 1: Vorausgehender Satz beigefügt durch GRB vom 15. 9. 1983
 (wirksam seit 23. 11. 1983).
 
-Einführungsgesetz zum ZGB
+43
+1. 10. 2007 77
 
 211.100
 
+Ergänzungserlasse zum Bundeszivilrecht
+
+4
+
+Erachtet der Vormund die Zuziehung des urteilsfähigen, wenigstens
+sechzehn Jahre alten Mündels zur Rechnungsablegung nicht für tunlich, so hat er dies anzugeben und zu begründen. Legt er dem Mündel
+die Rechnung vor, so hat dieses sie mit den Bemerkungen zu versehen,
+zu denen ihm die Prüfung Anlass gibt.
 3. Persönliche Verhältnisse des Mündels
 § 105. Der Rechnung ist ein einlässlicher Bericht über die persönlichen Verhältnisse des Mündels im Berichtsjahr beizufügen, insbesondere über sein körperliches und geistiges Befinden, seine Tätigkeit und
 seinen Aufenthaltsort.
@@ -2271,7 +2366,17 @@ staatlichen Anstaltsvorsteher fallen an den Staat, Entschädigungen der
 Vorsteher anderer Anstalten an die Anstalt, an der sie tätig sind.
 
 Zweiter Abschnitt: Das Amt des Beistandes
-ZGB 417–41957)
+ZGB 417–41960)
+
+60)
+
+44
+
+Das EG enthält zu ZGB 417–419 keine Bestimmungen.
+
+Einführungsgesetz zum ZGB
+
+211.100
 
 Dritter Abschnitt: Die Mitwirkung der vormundschaftlichen Behörden
 i. beschwerden und zustimmungsgesuch
@@ -2279,17 +2384,6 @@ ZGB 420–422, 425
 
 § 109. Beschwerden gegen den Vormund und gegen die Vormundschaftsbehörde sowie Gesuche um die gesetzlich vorgeschriebene Zustimmung der vormundschaftlichen Behörden zu Rechtshandlungen
 des Vormunds sind schriftlich einzureichen.
-
-57)
-
-Das EG enthält zu ZGB 417–419 keine Bestimmungen.
-
-41
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 ii. prüfung von bericht und rechnung
 ZGB 423, 425
@@ -2317,24 +2411,20 @@ Die Haftung des Staates für die von der Vormundschaftsbehörde in
 Verwahrung genommenen oder in sichere Dritthand übergebenen
 Wertsachen bestimmt sich nach § 96 des Einführungsgesetzes.
 
+45
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 Zwölfter Titel: Das Ende der Vormundschaft
 
 i. das ende der bevormundung
 1. Bei Unmündigen
 ZGB 431
 
-§ 113.58)
-
-58)
-
-42
-
-§ 113 aufgehoben durch GRB vom 14. 12. 1995 (wirksam seit 1. 1. 1996).
-
-Einführungsgesetz zum ZGB
-
-211.100
-
+§ 113.61)
 2. Bei Verurteilten
 ZGB 432, 434
 
@@ -2363,6 +2453,17 @@ gegen die Vormundschaftsbehörde zu richten.
 ZGB 439 Abs. 3
 
 § 117. Die Vorschriften von Einführungsgesetz § 116 finden entsprechende Anwendung auf die Aufhebung der Beschränkung der Handlungsfähigkeit und der Bestellung eines Beirats.
+
+61)
+
+46
+
+§ 113 aufgehoben durch GRB vom 14. 12. 1995 (wirksam seit 1. 1. 1996).
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 6. Veröffentlichung und Kosten der Aufhebung der Entmündigung und
 Beistandschaft
 ZGB 435, 440
@@ -2371,15 +2472,8 @@ ZGB 435, 440
 der Beschränkung der Handlungsfähigkeit und der Bestellung eines
 Beirats sowie für die Kosten des Verfahrens findet § 86 des Einführungsgesetzes entsprechende Anwendung.
 
-43
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 ii. das ende des vormundschaftlichen amtes
-§§ 119, 120.59)
+§§ 119, 120.62)
 
 iii. die folgen der beendigung
 1. Schlussbericht und -rechnung
@@ -2405,16 +2499,17 @@ Schlussberichts und der Schlussrechnung händigt sie dem vormaligen
 Bevormundeten, dessen Erben, dem neuen Vormund oder der neuen
 Vormundschaftsbehörde aus.
 
-59)
-
-44
+62)
 
 §§ 119 und 120 gestrichen durch § 53 Ziff. 15 des Organisationsgesetzes vom
 22. 4. 1976.
 
-Einführungsgesetz zum ZGB
+47
+1. 10. 2007 77
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 III. Teil: Das Erbrecht
 Dreizehnter Titel: Die gesetzlichen Erben
@@ -2455,14 +2550,14 @@ Erbschaftsamt zu hinterlegen.
 
 1)
 
-§§ 124, 125 aufgehoben durch GRB vom 21. 10. 1987 (wirksam seit 1. 1. 1988).
+§§ 124 und 125 aufgehoben durch GRB vom 21. 10. 1987 (wirksam seit 1. 1.
+1988).
 
-45
-1. 5. 2005 70
+48
+
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 3. Mündliche letztwillige Verfügungen, Beurkundung
 ZGB 507
@@ -2507,11 +2602,12 @@ ZGB 550
 
 § 132 Abs. 1: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
-46
-
-Einführungsgesetz zum ZGB
+49
+1. 10. 2007 77
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 Sechzehnter Titel: Die Wirkungen des Erbgangs
 
@@ -2554,12 +2650,11 @@ welche Vermögensstücke des Verstorbenen verwalten oder innehaben.
 
 § 134 Abs. 2 in der Fassung des G vom 9. 5. 1957.
 
-47
-1. 5. 2005 70
+50
+
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 C. Inhalt des Inventars
 § 138. Das Inventar enthält ein Verzeichnis der einzelnen Vermögensstücke und der einzelnen Schulden des Erblassers; die Vermögensstücke sind mit Schätzung zu versehen. Über die Wertansätze soll vor
@@ -2571,7 +2666,7 @@ Kurswert anzugeben. In Inventurfällen, die nicht vom ZGB selber
 Regierungsrates eine abgekürzte oder zusammenfassende Beschreibung und Schätzung der Inventurobjekte angeordnet oder zulässig erklärt werden, insbesondere bei Fahrnisgegenständen eine Zählung und
 Schätzung nach Kategorien.
 2
-Im Inventar ist anzugeben, ob Eheverträge oder letztwillige Verfügungen vorhanden sind.
+Im Inventar ist anzugeben, ob Ehe-, Vermögensverträge oder letztwillige Verfügungen vorhanden sind.4)
 3
 Der inventierende Beamte oder Notar hat das Inventar zu unterzeichnen.
 4
@@ -2592,6 +2687,19 @@ Unterlassungen ist jederzeit Beschwerde zulässig.
 Unbekannte Erben sind zweimal im Kantonsblatt aufzurufen, sich zu
 melden; überdies bleibt anderweitige angemessene Veröffentlichung
 vorbehalten.
+
+4)
+
+§ 138 Abs. 2 in der Fassung des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007;
+Ratschlag Nr. 05.1156.01).
+
+51
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 5. Eröffnung letztwilliger Verfügungen
 ZGB 556–558
 
@@ -2599,15 +2707,7 @@ ZGB 556–558
 hinterlegt sind, sind ihm nach dem Tode des Erblassers unverweilt einzuliefern.
 2
 Die letztwilligen Verfügungen eröffnet der Vorsteher des Erbschaftsamtes, sofern die Erbfolge im Kanton eröffnet wird. Sie bleiben im Original beim Erbschaftsamte verwahrt.
-
-48
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 3
-
 An Bedachte unbekannten Aufenthalts erfolgt die wörtliche oder
 auszugsweise Mitteilung des sie angehenden Inhalts der eröffneten
 Verfügung durch zweimalige Veröffentlichung im Kantonsblatt; überdies bleibt anderweitige angemessene Veröffentlichung vorbehalten.
@@ -2633,6 +2733,13 @@ dasselbe hat das zur Sicherung und Verwaltung der Aktiven Erforderliche vorzukeh
 2
 Der Rechnungsruf ist zweimal im Kantonsblatt zu veröffentlichen;
 überdies bleibt anderweitige angemessene Veröffentlichung vorbehalten.
+
+52
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 2. Sicherstellungsbegehren
 ZGB 585
 
@@ -2640,20 +2747,8 @@ ZGB 585
 des Geschäftes des Erblassers durch einen Erben und verlangt infolgedessen ein Miterbe Sicherstellung, so ist hiefür ohne Rücksicht auf den
 Streitwert ein Zivilgerichtspräsident als Einzelrichter zuständig. Seine
 Verfügung erfolgt auf einseitiges Begehren; wenn aber keine Gefahr im
-Verzug ist und die Parteien ortsanwesend sind, sollen sie angehört werden. Die unterliegende Partei kann binnen zehn4) Tagen nach erfolgter
+Verzug ist und die Parteien ortsanwesend sind, sollen sie angehört werden. Die unterliegende Partei kann binnen zehn5) Tagen nach erfolgter
 Präsidialverfügung ohne Suspensivwirkung den Entscheid des Zivilgerichts schriftlich verlangen. Dieser Entscheid ist endgültig.
-
-4)
-
-§ 144: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
-
-49
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 3. Erklärungsfristen
 ZGB 587
 
@@ -2665,7 +2760,7 @@ iv. die amtliche liquidation
 1. Begehren der Gläubiger des Erblassers
 ZGB 594
 
-§ 146.5) Streitigkeiten über die dem Gläubiger oder Vermächtnisnehmer zu leistende Sicherheit und darüber, ob ein Gläubiger oder Vermächtnisnehmer berechtigt sei, die amtliche Liquidation zu verlangen,
+§ 146.6) Streitigkeiten über die dem Gläubiger oder Vermächtnisnehmer zu leistende Sicherheit und darüber, ob ein Gläubiger oder Vermächtnisnehmer berechtigt sei, die amtliche Liquidation zu verlangen,
 entscheidet das Dreiergericht endgültig.
 2. Liquidationsbehörde
 ZGB 595
@@ -2678,30 +2773,30 @@ Der Rechnungsruf ist zweimal im Kantonsblatt zu veröffentlichen;
 3
 Für Beschwerden gegen Massnahmen des vom Erbschaftsamt ernannten Liquidators ist § 139 Abs. 2 des Einführungsgesetzes anwendbar.
 
+5)
+6)
+
+§ 144: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
+§ 146 in der Fassung des G vom 11. 2. 1954.
+
+53
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 v. erbschaftsklage
 Sicherstellungsmassregeln
 ZGB 598 Abs. 2
 
-§ 148.6) Für die Sicherstellungsbegehren des Erbschaftsklägers ist ein
+§ 148.7) Für die Sicherstellungsbegehren des Erbschaftsklägers ist ein
 Zivilgerichtspräsident als Einzelrichter zuständig.
 2
 Der Einzelrichter entscheidet auf einseitiges Begehren; wenn aber
 keine Gefahr im Verzuge ist und die Parteien ortsanwesend sind, sollen
 sie angehört werden. Die unterliegende Partei kann binnen zehn Tagen
 nach erfolgter Präsidialverfügung ohne Suspensivwirkung den Entscheid des Zivilgerichts schriftlich verlangen. Dieser Entscheid ist endgültig.
-
-5)
-6)
-
-§ 146 in der Fassung des G vom 11. 2. 1954.
-§ 148 in der Fassung des G vom 8. 12. 1966; Abs. 2 erneut geändert durch G vom
-15. 9. 1977.
-
-50
-
-Einführungsgesetz zum ZGB
-
-211.100
 
 Siebzehnter Titel: Die Teilung der Erbschaft
 
@@ -2714,7 +2809,7 @@ bestellen.
 2. Teilungsanspruch
 ZGB 604
 
-§ 150.7) Verlangt ein Erbe vorübergehend eine Verschiebung der
+§ 150.8) Verlangt ein Erbe vorübergehend eine Verschiebung der
 Erbschaftsteilung oder der Teilung einzelner Erbschaftssachen, weil
 deren sofortige Vornahme den Wert der Erbschaft erheblich schädigen
 würde, oder verlangen Miterben eines zahlungsunfähigen Erben zur Sicherung ihrer Ansprüche vorsorgliche Massregeln, so ist ein Zivilgerichtspräsident als Einzelrichter zuständig.
@@ -2723,6 +2818,20 @@ Der Einzelrichter entscheidet auf einseitiges Begehren; wenn aber
 keine Gefahr im Verzuge ist und die Parteien ortsanwesend sind, sollen
 sie angehört werden. Die unterliegende Partei kann binnen zehn Tagen
 nach erfolgter Präsidialverfügung ohne Suspensivwirkung den Entscheid des Zivilgerichts schriftlich verlangen. Dieser Entscheid ist endgültig.
+
+7)
+
+§ 148 in der Fassung des G vom 8. 12. 1966; Abs. 2 erneut geändert durch G vom
+15. 9. 1977.
+8)
+§ 150 in der Fassung des G vom 8. 12. 1966; Abs. 2 erneut geändert durch G vom
+15. 9. 1977.
+
+54
+
+Einführungsgesetz zum ZGB
+
+211.100
 
 ii. die teilungsart
 1. Mitwirkung der Behörde bei der Ordnung der Teilung
@@ -2738,19 +2847,6 @@ besitzt;
 Auf Verlangen eines Erben hat das Erbschaftsamt die Liquidation
 und die Teilung selbst zu besorgen, unter Vorbehalt richterlicher Erledigung der Streitpunkte, für deren Anrufung es eine angemessene Frist
 ansetzt. Mit Zustimmung der Erben kann das Erbschaftsamt die Besorgung einem Notar übertragen.
-
-7)
-
-§ 150 in der Fassung des G vom 8. 12. 1966; Abs. 2 erneut geändert durch G vom
-15. 9. 1977.
-
-51
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 2. Losbildung; Verkauf einzelner Sachen usw.
 ZGB 611–613
 
@@ -2766,21 +2862,22 @@ ZGB 618–622, 624, 625
 bestellte Sachverständige festgestellt werden und können sich die Parteien über deren Person nicht einigen, so hat das Erbschaftsamt in
 erster Linie eines oder mehrere Mitglieder derjenigen Kommission,
 welcher die Schätzung für die Gülten obliegt, mit der Schätzung zu beauftragen (EG § 195); daneben können andere Sachverständige zugezogen werden. Die Wahl ist den Erben mitzuteilen. Einsprachen sind
-binnen zehn8) Tagen vor Dreiergericht geltend zu machen.
+binnen zehn9) Tagen vor Dreiergericht geltend zu machen.
 2
 Anstände betreffend die Übernahme oder die Verschiebung der Teilung eines landwirtschaftlichen Gewerbes (ZGB 621, 622), wegen der
 Abfindung mit Erbengülten (ZGB 624) und wegen der Zuweisung anderer Gewerbe (ZGB 625) entscheidet der Vorsteher des Erbschaftsamtes unter Vorbehalt richterlicher Erledigung der Streitpunkte, für
 deren Anrufung er eine angemessene Frist ansetzt.
 
-8)
+9)
 
 § 153 Abs. 1: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
-52
-
-Einführungsgesetz zum ZGB
+55
+1. 10. 2007 77
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 IV. Teil: Das Sachenrecht
 Erste Abteilung: Das Eigentum
@@ -2813,21 +2910,18 @@ ZGB 664
 sowie für die Ausbeutung und den Gemeingebrauch der öffentlichen
 Sachen werden die kantonalen Gebräuche und Vorschriften vorbehalten.
 
+56
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 iv. beschränkungen des grundeigentums
 durch das bergbauregal
 ZGB 667
 
 § 158. Das Bergbauregal steht dem Kanton zu. Es umfasst alle in der
-Erde befindlichen nutzbaren metallischen Erze, Salze, Solen, Mineralwasser, fossile Brenn- und Leuchtstoffe, wie Stein-, Braun-, Schiefer-
-
-53
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
-kohle, Erdöle und die Erdwärme, dagegen nicht Baumaterialien,
+Erde befindlichen nutzbaren metallischen Erze, Salze, Solen, Mineralwasser, fossile Brenn- und Leuchtstoffe, wie Stein-, Braun-, Schieferkohle, Erdöle und die Erdwärme, dagegen nicht Baumaterialien,
 Steine, Sand, Lehm, Salpeter, in der Landwirtschaft zu verwertende
 Erden und diejenige Erdwärme, die durch kürzere Erdsonden, die zur
 Gewinnung von Erdwärme für den Eigengebrauch dienen, gewonnen
@@ -2855,10 +2949,25 @@ Der Eigentümer einer obern Liegenschaft ist verpflichtet, die zur
 Stützung des Erdreichs notwendigen Mauern auf seinem eigenen
 Boden zu errichten und instand zu halten. Nur wenn die Mauern zu gemeinschaftlichem Gebrauch beider Nachbarn bestimmt sind, kann
 dafür die halbe Hofstatt in Anspruch genommen werden und sind die
-Bau- und Unterhaltungskosten gemeinsam zu bestreiten. Der Eigentümer des untern Grundstücks ist berechtigt, die Errichtung von Stützmauern zu verlangen, wenn er die Gefahr eines Erdrutsches dartut.1a)
+Bau- und Unterhaltungskosten gemeinsam zu bestreiten. Der Eigentümer des untern Grundstücks ist berechtigt, die Errichtung von Stützmauern zu verlangen, wenn er die Gefahr eines Erdrutsches dartut.2)
+
+1)
+2)
+
+§ 158 Abs. 1 in der Fassung des GRB vom 2. 6. 2004 (wirksam seit 18. 7. 2004).
+§ 159 Abs. 2 geändert durch § 187 des Bau- und Planungsgesetzes vom 17. 11.
+1999 (wirksam seit 1. 1. 2001, SG 730.100).
+
+57
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 2. Öffnungen in Scheidemauern
 § 160. Bei Giebellichtern, welche aus der Zeit vor dem Inkrafttreten
-des Nachbarrechtsgesetzes vom 26. September 18812) stammen und
+des Nachbarrechtsgesetzes vom 26. September 18813) stammen und
 sich in der Scheidemauer zwischen Gebäuden oder in der dem Nachbar
 zugekehrten Seite eines, sei es frei auf der nachbarlichen Grenze, sei es
 weniger als 2 m von derselben entfernt, errichteten Gebäudes befinden, hat der Nachbar jederzeit das Recht, Vergitterung durch ein festes
@@ -2866,25 +2975,8 @@ Drahtgitter und überdies durch eiserne senkrechte Stäbe, die je 15 cm
 von Mitte zu Mitte abstehen, sowie, nach Erfordernis der Grösse der
 Fenster, durch eiserne Querstäbe zu verlangen. Auch ist er berechtigt,
 durch eine Baute die Giebellichter völlig zuzudecken.
-
-1)
-
-§ 158 Abs. 1 in der Fassung des GRB vom 2. 6. 2004 (wirksam seit 18. 7. 2004).
-§ 159 Abs. 2 geändert durch § 187 des Bau- und Planungsgesetzes vom 17. 11.
-1999 (wirksam seit 1. 1. 2001, SG 730.100).
-2)
-Dieses G ist aufgehoben.
-
-1a)
-
-54
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 3. Öffnungen in Hinterfassaden
-§ 161. Solange in einer hintern Fassade Fenster bestehen, die vor Inkrafttreten des Hochbautengesetzes vom Jahr 18643) angebracht wurden, darf der Nachbar gegen den Willen des Eigentümers jenes Gebäudes nur in einer Entfernung von mindestens 2 m von jener Hinterfassade bauen. Dabei ist es gleichgültig, ob die Mauer der Hinterfassade
+§ 161. Solange in einer hintern Fassade Fenster bestehen, die vor Inkrafttreten des Hochbautengesetzes vom Jahr 18644) angebracht wurden, darf der Nachbar gegen den Willen des Eigentümers jenes Gebäudes nur in einer Entfernung von mindestens 2 m von jener Hinterfassade bauen. Dabei ist es gleichgültig, ob die Mauer der Hinterfassade
 eine gemeinschaftliche ist oder nicht. Doch gilt als hintere Fassade hier
 nur die Seite eines Hauses, welche mit der Strassenfassade durch denselben Giebel und First verbunden ist, nicht die hintere Seite eines
 durch einen Hof vom Vorderhause getrennten Hinterhauses.
@@ -2892,54 +2984,48 @@ durch einen Hof vom Vorderhause getrennten Hinterhauses.
 ZGB 686
 
 A. Gebäude
-§ 162.4)
+§ 162.5)
 B. Bestehende Scheidemauern
-§ 163.5)
+§ 163.6)
 C. Umbau von Scheidemauern
 a) Gegenseitige Verpflichtungen
 
-§ 164.6)
+§ 164.7)
 b) Grenzverlegung statt Umbau
 
-§ 164a.7)
+§ 164a.8)
 c) Einkauf in umgebaute Mauern
 
-§ 164b.8)
-D. Halbe Hofstatt, Eigentum und Benützung
-§ 165.9)
-E. Nichtbenützung des Rechts der halben Hofstatt
-§ 166.10)
-F. Abscheidungsmauern
-§ 167.11)
-
+§ 164b.9)
 3)
 
+Dieses G ist aufgehoben.
 G vom 4. 4. 1864.
 §§ 162–167 und 172 aufgehoben durch § 187 des Bau- und Planungsgesetzes
 vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100).
-5)
-§ 163: Siehe Fussnote 4.
 6)
-§ 164: Siehe Fussnote 4.
+§ 163: Siehe Fussnote 5.
 7)
-§ 164a: Siehe Fussnote 4.
+§ 164: Siehe Fussnote 5.
 8)
-§ 164b: Siehe Fussnote 4.
+§ 164a: Siehe Fussnote 5.
 9)
-§ 165: Siehe Fussnote 4.
-10)
-§ 166: Siehe Fussnote 4.
-11)
-§ 167: Siehe Fussnote 4.
+§ 164b: Siehe Fussnote 5.
 4)
+5)
 
-55
-1. 5. 2005 70
+58
+
+Einführungsgesetz zum ZGB
 
 211.100
 
-Ergänzungserlasse zum Bundeszivilrecht
-
+D. Halbe Hofstatt, Eigentum und Benützung
+§ 165.10)
+E. Nichtbenützung des Rechts der halben Hofstatt
+§ 166.11)
+F. Abscheidungsmauern
+§ 167.12)
 5. Pflanzen
 ZGB 688
 
@@ -2959,7 +3045,26 @@ ZGB 694
 2
 Der Eigentümer eines Grundstücks, das bei Inkrafttreten des Nachbarrechtsgesetzes vom 26. September 1881 an keinem Wege lag, ist
 auch fernerhin berechtigt, den Zugang und die Zufahrt zu demselben
-in dem durch Herkommen festgesetzten Umfange über die Grundstücke der Nachbarn zu nehmen.12)
+in dem durch Herkommen festgesetzten Umfange über die Grundstücke der Nachbarn zu nehmen.13)
+
+10)
+
+§ 165: Siehe Fussnote 5.
+§ 166: Siehe Fussnote 5.
+§ 167: Siehe Fussnote 5.
+13)
+§ 170 Abs. 2: Vorschrift unhaltbar gemäss Entscheid des Appellationsgerichts
+vom 3. 7. 1923 (Entscheidungen des Appellationsgerichts Bd. 4 S. 112).
+11)
+12)
+
+59
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 B. Streck- oder Tretrecht
 ZGB 695
 
@@ -2972,25 +3077,11 @@ Ersatz zu leisten.
 C. Benützung von Nachbarland bei Bauten
 ZGB 695
 
-§ 172.13)
-
-12)
-
-§ 170 Abs. 2: Vorschrift unhaltbar gemäss Entscheid des Appellationsgerichts
-vom 3. 7. 1923 (Entscheidungen des Appellationsgerichts Bd. 4 S. 112).
-13)
-§ 172: Siehe Fussnote 4.
-
-56
-
-Einführungsgesetz zum ZGB
-
-211.100
-
+§ 172.14)
 8. Einfriedigungen
 ZGB 697
 
-§ 173.14) Der Eigentümer einer bebauten Liegenschaft im offenen
+§ 173.15) Der Eigentümer einer bebauten Liegenschaft im offenen
 Feld hat seine Liegenschaft einzufriedigen, wenn es zum Schutze der
 benachbarten Kulturen nötig ist.
 2
@@ -3004,42 +3095,36 @@ ZGB 699
 Grundeigentum zu betreten, sind die Vorschriften der kantonalen
 Jagd- und Fischereiverordnungen massgebend.
 
+14)
+15)
+
+60
+
+§ 172: Siehe Fussnote 5.
+§ 173: Abs. 1 (früher Abs. 4) in der Fassung des HBG vom 11. 5. 1939; Abs. 2
+(früher Abs. 5) in der Fassung von § 187 des Bau- und Planungsgesetzes vom
+17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100); Abs. 1–3 aufgehoben durch
+das letztgenannte G, weshalb die bisherigen Abs. 4 und 5 zu Abs. 1 und 2 wurden.
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 vii. öffentlich-rechtliche beschränkungen
 ZGB 702
 
 1. Allgemeine Vorbehalte des kantonalen Rechts.
 Lage der Parzellen an öffentlichen Fahrwegen.
-Bauten an der Kantonsgrenze und an den Gemeindegrenzen15)
-§ 175.16) Die Beschränkung des Grundeigentums durch die kantonalen Erlasse über Bau-, Feuer- und Gesundheitspolizei, Forst- und Strassenwesen usw. bleiben vorbehalten.
+Bauten an der Kantonsgrenze und an den Gemeindegrenzen16)
+§ 175.17) Die Beschränkung des Grundeigentums durch die kantonalen Erlasse über Bau-, Feuer- und Gesundheitspolizei, Forst- und Strassenwesen usw. bleiben vorbehalten.
 2
 Jede neu zu bildende Parzelle muss mit dem öffentlichen Strassennetz in fahrbarer Verbindung stehen. Ausnahmen kann der Vorsteher
 des Justizdepartements bewilligen, wenn die Terraingestaltung die Anlage eines öffentlichen Fahrweges nicht ermöglicht und die Parzelle an
 einem genügenden Servitutfussweg oder einem genügenden öffentlichen Fussweg liegt; ferner im Interesse der landwirtschaftlichen Benützung, wenn die Parzelle an einem genügenden Servitutfahrweg oder,
 falls es sich um Reben handelt, an einem genügenden Servitutfussweg
 oder einem genügenden öffentlichen Fussweg liegt.
-
-14)
-
-§ 173: Abs. 1 (früher Abs. 4) in der Fassung des HBG vom 11. 5. 1939; Abs. 2
-(früher Abs. 5) in der Fassung von § 187 des Bau- und Planungsgesetzes vom
-17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100); Abs. 1–3 aufgehoben durch
-das letztgenannte G, weshalb die bisherigen Abs. 4 und 5 zu Abs. 1 und 2 wurden.
-15)
-Titel ergänzt durch G vom 11. 2. 1954.
-16)
-§ 175: Abs. 2 in der Fassung des G vom 19. 7. 1951; Abs. 3 aufgehoben durch
-§ 187 des Bau- und Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001,
-SG 730.100).
-
-57
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 2. Heimatschutz
-§ 176.16a)
+§ 176.18)
 3. Vermessungen und Vermarkungen
 § 177. Die Grundeigentümer haben dem Vermessungs- und Vermarkungspersonal das Betreten ihrer Grundstücke zu Vermessungs- und
 Vermarkungszwecken zu gestatten. Hiebei ist tunlichst auf die Interessen der Grundeigentümer Rücksicht zu nehmen.
@@ -3050,11 +3135,29 @@ angebracht und dass die Grenzen ihrer Liegenschaften mit Grenzzeichen vermarkt w
 Grundbuchamte Mitteilung zu machen.
 3
 Das Bestehen von Vermessungszeichen kann aufgrund eines Regierungsratsbeschlusses im Grundbuch angemerkt werden.
-4. Bodenverbesserung und dauernde Bodenverschiebungen16b)
+
+16)
+
+Titel ergänzt durch G vom 11. 2. 1954.
+§ 175: Abs. 2 in der Fassung des G vom 19. 7. 1951; Abs. 3 aufgehoben durch
+§ 187 des Bau- und Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001,
+SG 730.100).
+18)
+§ 176 aufgehoben durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+17)
+
+61
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
+4. Bodenverbesserung und dauernde Bodenverschiebungen19)
 ZGB 703
 
 A. Anlage von Feldwegen
-§ 178.17) Feldwege sind wenigstens 2,5 m und höchstens 3,5 m breit anzulegen. Einfriedungen müssen einen Mindestabstand von 2,5 m zur
+§ 178.20) Feldwege sind wenigstens 2,5 m und höchstens 3,5 m breit anzulegen. Einfriedungen müssen einen Mindestabstand von 2,5 m zur
 Wegmitte einhalten.
 2
 Können sich die beteiligten Grundeigentümer nicht einigen, werden
@@ -3067,31 +3170,10 @@ Die Beteiligten tragen sämtliche Kosten.
 B. Zusammenlegungen
 a) Wald und landwirtschaftliche Grundstücke
 
-§ 179.18) Die Vorschriften des Bau- und Planungsgesetzes sind auf die
+§ 179.21) Die Vorschriften des Bau- und Planungsgesetzes sind auf die
 Zusammenlegung von Wald und landwirtschaftlichen Gütern (Äcker,
 Wiesen, Pflanzland und Rebstücke) mit folgenden Abweichungen entsprechend anwendbar:
-
-16a)
-
-§ 176 aufgehoben durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
-16b)
-4. Titel in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15. 7.
-2001).
-17)
-§ 178 in der Fassung von § 187 des Bau- und Planungsgesetzes vom 17. 11. 1999
-(wirksam seit 1. 1. 2001, SG 730.100).
-18)
-§ 179: Abs. 1 in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit
-15. 7. 2001); Abs. 2–4 in der Fassung von § 57 des G über Bodenordnungsmassnahmen vom 20. 11. 1969: Änderung vom 21. 5. 1981, in Kraft seit 14. 8. 1981.
-
-58
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 2
-
 Wird die Zusammenlegung von landwirtschaftlichen Gütern vom
 Gemeinderat der Gemeinde, in welcher die zusammenzulegenden
 Grundstücke liegen, oder von einem Sechstel der beteiligten Grundeigentümer oder von Grundeigentümern, die zusammen wenigstens
@@ -3109,13 +3191,31 @@ der Gesetzgebung über die Forstpolizei.
 Von der Übernahme einer neuen Parzelle sind die Grundeigentümer
 ausgeschlossen, die bei der Verteilung ein Stück unter fünf Aren erhalten würden. Für Reben und Pflanzland beträgt das Mindestmass
 1½Aren und für Waldgrundstücke 18 Aren.
+
+19)
+
+4. Titel in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15. 7.
+2001).
+§ 178 in der Fassung von § 187 des Bau- und Planungsgesetzes vom 17. 11. 1999
+(wirksam seit 1. 1. 2001, SG 730.100).
+21)
+§ 179: Abs. 1 in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit
+15. 7. 2001); Abs. 2–4 in der Fassung von § 57 des G über Bodenordnungsmassnahmen vom 20. 11. 1969: Änderung vom 21. 5. 1981, in Kraft seit 14. 8. 1981.
+20)
+
+62
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 b) Baugebiet
 
-§ 180.19) Für das Umlegungsverfahren zur Herbeiführung einer günstigeren Parzelleneinteilung in bebauten oder unbebauten Gebieten
+§ 180.22) Für das Umlegungsverfahren zur Herbeiführung einer günstigeren Parzelleneinteilung in bebauten oder unbebauten Gebieten
 gelten die Vorschriften des kantonalen Bau- und Planungsgesetzes.
 c) Rutschungsgebiet
 
-§ 180a.20) Die Zugehörigkeit von Grundstücken zu einem dauernd
+§ 180a.23) Die Zugehörigkeit von Grundstücken zu einem dauernd
 rutschungsgefährdeten Gebiet ist auf Anmeldung des zuständigen Departementes im Grundbuch anzumerken und den Grundeigentümern
 geeignet mitzuteilen.
 2
@@ -3126,26 +3226,7 @@ viii. quellen und brunnen
 1. Fortleitung von Quellen
 ZGB 705
 
-§ 181.21)
-
-19)
-
-§ 180 in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15. 7.
-2001).
-§ 180a eingefügt durch Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15. 7.
-2001).
-21)
-§ 181 aufgehoben durch § 9 des Wassernutzungsgesetzes vom 15. 12. 1983
-(wirksam seit 29. 1. 1984).
-20)
-
-59
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
+§ 181.24)
 2. Notbrunnen
 ZGB 710
 
@@ -3158,6 +3239,24 @@ ZGB 711, 712
 § 183. Für den Anspruch auf Abtretung von Quellen und dergleichen
 zu Wasserversorgungen oder andern Unternehmungen des allgemeinen Wohls sind die Grundsätze und das Verfahren des kantonalen Enteignungsrechts massgebend.
 
+22)
+
+§ 180 in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15. 7.
+2001).
+§ 180a eingefügt durch Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15. 7.
+2001).
+24)
+§ 181 aufgehoben durch § 9 des Wassernutzungsgesetzes vom 15. 12. 1983
+(wirksam seit 29. 1. 1984).
+23)
+
+63
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 Zwanzigster Titel: Das Fahrniseigentum
 
 i. eigentumsvorbehalt
@@ -3169,32 +3268,31 @@ vom Zivilgericht zu erlassendes Reglement geordnet.
 ii. fund
 ZGB 720–722, 725
 
-§ 185. Zur Entgegennahme von Fundanzeigen sind in den Landgemeinden die Polizeiposten, in der Stadt das Fundbüro des Sicherheitsdepartements21a) zuständig.
+§ 185. Zur Entgegennahme von Fundanzeigen sind in den Landgemeinden die Polizeiposten, in der Stadt das Fundbüro des Sicherheitsdepartements25) zuständig.
 2
 Wer eine verlorene Sache anderswo als in einem bewohnten Haus
 oder in einer dem öffentlichen Gebrauch oder Verkehr dienenden
 Anstalt findet (ZGB 720 Abs. 3), ist berechtigt und auf Anordnung der
-Polizeibehörde verpflichtet, den Fundgegenstand auf Kosten des Eigentümers beim Fundbüro des Sicherheitsdepartements21a) zu hinterlegen.
+Polizeibehörde verpflichtet, den Fundgegenstand auf Kosten des Eigentümers beim Fundbüro des Sicherheitsdepartements25) zu hinterlegen.
 3
-Die nähern Obliegenheiten der Polizei in Fundsachen und ihre Gebühren werden durch Reglement des Sicherheitsdepartements21a) 22)
-festgesetzt.
+Die nähern Obliegenheiten der Polizei in Fundsachen und ihre Gebühren werden durch Reglement25) des Sicherheitsdepartements26) festgesetzt.
 4
 Die Bewilligung zur Versteigerung von Fundgegenständen ist beim
-zuständigen Departementsvorsteher oder bei einer von diesem bezeichneten Verwaltungseinheit nachzusuchen.23)
+zuständigen Departementsvorsteher oder bei einer von diesem bezeichneten Verwaltungseinheit nachzusuchen.27)
 5
 Den Steigerungserlös verwahrt die Zivilgerichtsschreiberei.
 
-21a)
+25)
 
+§ 185 Abs. 3: Jetzt: Fundsachenverordnung vom 2. 7. 2007 (SG 214.200).
 § 185: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom
 14. 9. 2004 (wirksam seit 1. 1. 2005).
-22)
-Vgl. R über die Behandlung von Fundsachen vom 21. 10. 1931.
-23)
+27)
 § 185 Abs. 4 in der Fassung von § 53 Ziff. 15 des Organisationsgesetzes vom
 22. 4. 1976.
+26)
 
-60
+64
 
 Einführungsgesetz zum ZGB
 
@@ -3211,16 +3309,16 @@ dem Nutzniesser sowie für die Anordnung der Besitzentziehung und
 der Beistandschaft sind die Zivilgerichtspräsidenten als Einzelrichter
 zuständig.
 2
-Gegenüber der Präsidialverfügung kann binnen zehn24) Tagen nach
+Gegenüber der Präsidialverfügung kann binnen zehn28) Tagen nach
 erfolgter Mitteilung ohne Suspensivwirkung der Entscheid der Kammer angerufen werden. Die Kammer fällt einen begründeten Entscheid nach kontradiktorischer Verhandlung.
 3
-Gegen den Entscheid der Kammer ist binnen zehn25) Tagen nach Eröffnung Appellation zulässig.
+Gegen den Entscheid der Kammer ist binnen zehn29) Tagen nach Eröffnung Appellation zulässig.
 
 ii. öffentlich-rechtliche grundlasten
 ZGB 784
 
-§ 187.26)
-§ 188.27) Ohne Eintragung im Grundbuch sind öffentlich-rechtliche
+§ 187.30)
+§ 188.31) Ohne Eintragung im Grundbuch sind öffentlich-rechtliche
 Grundlasten die Ansprüche auf:
 1. die Prämien und die Schatzungsgebühren der kantonalen Gebäudeversicherung;
 2. Die Kosten von Landumlegungen und von Grenzregulierungen;
@@ -3232,22 +3330,22 @@ Nachführung der Pläne sowie für die Vermarkung der Liegenschaften;
 verpflichtet;
 7. Abgaben, Ersatzabgaben und Kosten für Ersatzvornahmen gemäss Baumgesetz.
 
-24)
+28)
 
 § 186 Abs. 2 und 3: Die Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
-§ 186 Abs. 3: Siehe Fussnote 24.
-26)
+§ 186 Abs. 3: Siehe Fussnote 28.
+30)
 § 187 samt Untertitel 1. aufgehoben durch § 187 des Bau- und Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100).
-27)
+31)
 § 188: Abs. 1 Ziff. 2, 3, 4 und 6 in der Fassung von § 187 des Bau- und Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG. 730.100); Abs. 1 Ziff. 5
 (beigefügt durch G vom 1. 9. 1949) in der Fassung von Ziff. II des GRB vom
 24. 1. 2001 (wirksam seit 15. 7. 2001); Abs. 1 Ziff. 7 eingefügt durch § 27 des
 Baumgesetzes vom 16. 10. 1980; Abs. 2 und 3 beigefügt durch das erstgenannte
 G vom 17. 11. 1999.
-25)
+29)
 
-61
-1. 5. 2005 70
+65
+1. 10. 2007 77
 
 211.100
 
@@ -3259,15 +3357,15 @@ Die Grundlasten umfassen auch Verzugszinsen und Betreibungskosten. Sie gehen den
 3
 Bei Stundung, Zahlungsverzug oder aufgrund besonderer Vorschrift
 sind die Grundlasten im Grundbuch anzumerken. Bei fehlender Anmerkung erlischt der Anspruch, wenn das Grundstück nach sechs Monaten die Hand ändert.
-§ 189.28)
-§ 189a.29)
+§ 189.32)
+§ 189a.33)
 
 Zweiundzwanzigster Titel: Das Grundpfand
 
 i. unverpfändbare grundstücke
 ZGB 796
 
-§ 190.30) Nicht verpfändet werden dürfen diejenigen Grundstücke des
+§ 190.34) Nicht verpfändet werden dürfen diejenigen Grundstücke des
 Staates, der Einwohner- und der Bürgergemeinden, welche den Zwekken dieser Körperschaften unmittelbar mit ihrem Gebrauchswert dienen, sei es, dass sie kraft besonderer Widmung der zuständigen Behörde zur allgemeinen und unentgeltlichen Benützung offenstehen
 (Sachen im Gemeingebrauch), sei es, dass sie ohne Gemeingebrauch
 dem öffentlichen Dienst als Verwaltungsvermögen direkt gewidmet
@@ -3279,22 +3377,22 @@ zu zweckdienlichen Vorkehrungen
 ZGB 808
 
 § 191. Vermindert der Eigentümer den Wert der Pfandsache, so kann
-ihm der Gläubiger nach Massgabe der Bestimmungen der Zivilprozessordnung über die Verbote31) jede weitere schädliche Einwirkung untersagen lassen.
+ihm der Gläubiger nach Massgabe der Bestimmungen der Zivilprozessordnung über die Verbote35) jede weitere schädliche Einwirkung untersagen lassen.
 2
 Der Verbotsrichter kann den Gläubiger ermächtigen, die zweckdienlichen Vorkehrungen zu treffen.
 
-28)
+32)
 
 §§ 189 und 189a aufgehoben durch § 187 des Bau- und Planungsgesetzes vom
 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100).
-§ 189a (eingefügt durch G vom 7. 4. 1927): Siehe Fussnote 28.
-30)
+§ 189a (eingefügt durch G vom 7. 4. 1927): Siehe Fussnote 32.
+34)
 § 190 in der Fassung des G vom 11. 2. 1932.
-31)
+35)
 Jetzt: Vorsorgliche Verfügungen.
-29)
+33)
 
-62
+66
 
 Einführungsgesetz zum ZGB
 
@@ -3308,7 +3406,7 @@ oder drohender Wertverminderung sowie für das Begehren des Gläubigers um Wiede
 keine Gefahr im Verzug ist und die Parteien ortsanwesend sind, sollen
 sie angehört werden.
 2
-Die unterliegende Partei kann binnen zehn32) Tagen nach erfolgter
+Die unterliegende Partei kann binnen zehn36) Tagen nach erfolgter
 Präsidialverfügung ohne Suspensivwirkung den Entscheid des Zivilgerichts schriftlich verlangen. Für die Weiterziehung dieses Entscheids
 gelten die allgemeinen Vorschriften.
 3. Unverschuldete Wertverminderungen
@@ -3323,12 +3421,12 @@ ZGB 828–830
 § 194. Die einseitige Ablösung von Grundpfandverschreibungen
 (ZGB 828–830) ist nicht zulässig.
 
-32)
+36)
 
 § 192 Abs. 2: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
-63
-1. 5. 2005 70
+67
+1. 10. 2007 77
 
 211.100
 
@@ -3352,7 +3450,7 @@ Die Schätzer beziehen die für die Expropriationskommission vorgesehenen Gebüh
 v. ausfertigung von schuldbrief und gült
 ZGB 857
 
-§ 196.33) Schuldbrief und Gült bedürfen der Unterschrift des Grundbuchverwalters und eines baselstädtischen Notars.
+§ 196.37) Schuldbrief und Gült bedürfen der Unterschrift des Grundbuchverwalters und eines baselstädtischen Notars.
 2
 Der Notar, welcher die Pfandurkunde ausgestellt oder den Eigentümer- oder Inhaberschuldbrief oder die Eigentümer- oder Inhabergült
 angemeldet hat, gilt als ermächtigt, das Formular des Schuldbrief- oder
@@ -3370,9 +3468,9 @@ und wenn richtig befunden zu unterzeichnen und zu siegeln.
 Meinungsverschiedenheiten zwischen dem Grundbuchverwalter
 und dem Notar entscheidet der Vorsteher des Justizdepartements.
 
-33)
+37)
 
-64
+68
 
 § 196: Aufgrund des revidierten Art. 857 Abs. 2 ZGB (wirksam seit 1. 1. 1994)
 entfällt die Prüfung und Unterzeichnung des Schuldbriefes bzw. des Gülttitels
@@ -3422,8 +3520,8 @@ Das Justizdepartement kann einen Notar oder einen andern Sachverständigen mit d
 3
 Die Kosten trägt der Schuldner.
 
-65
-1. 5. 2005 70
+69
+1. 10. 2007 77
 
 211.100
 
@@ -3445,32 +3543,32 @@ ii. versatzanstalten
 ZGB 907–915
 
 § 202. Für den Betrieb des Pfandleihgewerbes gelten neben den Vorschriften des ZGB die §§ 10a folgende des Gesetzes über das Hausierwesen usw. das Trödel- und Pfandleihgewerbe vom 13. November 1882
-mit den durch Einführungsgesetz § 252 getroffenen Abänderungen.34)
+mit den durch Einführungsgesetz § 252 getroffenen Abänderungen.38)
 
 iii. pfandbriefe
-ZGB 916–91835)
+ZGB 916–91839)
 
-§ 203.36)
+§ 203.40)
+
+38)
+
+Siehe jetzt die §§ 26–41 des G über das Hausierwesen, die Wanderlager, den
+zeitweiligen Gewerbebetrieb, die öffentlichen Aufführungen und Schaustellungen sowie das Trödel- und Pfandleihgewerbe vom 7. 12. 1933.
+39)
+ZGB 916–918 aufgehoben durch BG vom 25. 6. 1930.
+40)
+§ 203 aufgehoben durch G vom 19. 5. 1938.
+
+70
+
+Einführungsgesetz zum ZGB
+
+211.100
 
 Dritte Abteilung: Besitz und Grundbuch
 Vierundzwanzigster Titel: Der Besitz
 
 Keine Bestimmungen.
-
-34)
-
-Siehe jetzt die §§ 26–41 des G über das Hausierwesen, die Wanderlager, den
-zeitweiligen Gewerbebetrieb, die öffentlichen Aufführungen und Schaustellungen sowie das Trödel- und Pfandleihgewerbe vom 7. 12. 1933.
-35)
-ZGB 916–918 aufgehoben durch BG vom 25. 6. 1930.
-36)
-§ 203 aufgehoben durch G vom 19. 5. 1938.
-
-66
-
-Einführungsgesetz zum ZGB
-
-211.100
 
 Fünfundzwanzigster Titel: Das Grundbuch
 
@@ -3485,12 +3583,12 @@ ii. grundbuchorganisation
 1. Grundbuchkreis
 ZGB 951
 
-§ 205.37) Der Kanton Basel-Stadt bildet einen Grundbuchkreis mit
+§ 205.41) Der Kanton Basel-Stadt bildet einen Grundbuchkreis mit
 Sitz in Basel.
 2. Grundbuchverwaltung und Aufsicht
 ZGB 953–957
 
-§ 206.38) Die Vorschriften über die Einrichtung des Grundbuchamtes
+§ 206.42) Die Vorschriften über die Einrichtung des Grundbuchamtes
 und des Vermessungsamtes sowie die Vorschriften über die Beaufsichtigung dieser Ämter werden durch besonderes Gesetz getroffen.
 
 iii. vorläufige eintragung auf richterlichen befehl
@@ -3498,41 +3596,39 @@ ZGB 961, 966
 
 § 207. Für die Anordnung vorläufiger Eintragungen ist ein Zivilgerichtspräsident als Einzelrichter zuständig.
 
-iv. anmerkung öffentlich-rechtlicher beschränkungen
-ZGB 962
+41)
+42)
 
-§ 208.39) Für die Anmerkung der Bauverbote und anderer öffentlichrechtlicher Beschränkungen gelten die Vorschriften der Spezialgesetze
-und Verordnungen.
+§§ 205 und 206 jeweils samt Titel in der Fassung des G vom 11. 4. 1929.
+§ 206: Siehe Fussnote 41.
 
-37)
-
-§§ 205 und 206 samt Überschriften in der Fassung des G vom 11. 4. 1929.
-§ 206: Siehe Fussnote 37.
-39)
-§ 208 in der Fassung des G vom 15. 12. 1949.
-38)
-
-67
-1. 5. 2005 70
+71
+1. 10. 2007 77
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
 
+iv. anmerkung öffentlich-rechtlicher beschränkungen
+ZGB 962
+
+§ 208.43) Für die Anmerkung der Bauverbote und anderer öffentlichrechtlicher Beschränkungen gelten die Vorschriften der Spezialgesetze
+und Verordnungen.
+
 v. anmeldungen
 ZGB 963; Grundbuchverordnung Art. 20
 
-§ 209.40) Die mit der öffentlichen Beurkundung betrauten Notare
+§ 209.44) Die mit der öffentlichen Beurkundung betrauten Notare
 sind verpflichtet, die von ihnen beurkundeten Geschäfte zur Eintragung ins Grundbuch anzumelden.
 2
 Sie können die Urkunden in zwei Exemplaren oder neben dem Original eine beglaubigte Abschrift einreichen, in der Meinung, dass ihnen
 das Doppel mit dem grundbuchlichen Visum der Anmeldung zurückzugeben ist. Der Notar haftet für die wörtliche Übereinstimmung der
 beiden Exemplare.
 
-va. aufhebung und veränderung der einträge41)
+va. aufhebung und veränderung der einträge45)
 ZGB 975, 976
 
-§ 209a.41) Für Klagen auf Löschung oder Abänderung eines Grundpfandrechts ist ohne Rücksicht auf den Streitbetrag das Dreiergericht
+§ 209a.45) Für Klagen auf Löschung oder Abänderung eines Grundpfandrechts ist ohne Rücksicht auf den Streitbetrag das Dreiergericht
 zuständig, wenn die Klage sich auf eine Quittung des Gläubigers über
 die pfandgesicherte Forderung nebst Zinsen stützt oder der Betrag der
 Forderung und der Zinsen bei der Gerichtskasse hinterlegt ist.
@@ -3546,14 +3642,16 @@ ZGB 977. Grundbuchverordnung Art. 98 Abs. 4
 § 210. Beruht die Unrichtigkeit eines Grundbucheintrages auf einem
 Versehen eines Grundbuchbeamten, und muss der Grundbuchverwalter dafür um richterliche Berichtigung nachsuchen, so ist ohne Rücksicht auf den Streitwert das Dreiergericht zuständig.
 
-40)
+43)
 
+§ 208 in der Fassung des G vom 15. 12. 1949.
 § 209: Abs. 3, wonach die Anmeldung von Eigentümer- oder Inhaberschuldbriefen und von Eigentümer- oder Inhabergülten durch einen Notar zu erfolgen habe, wird hier nicht mehr abgedruckt, da das Bundesgericht, II. Zivilabteilung, in seinem Urteil vom 16. 2. 1995 festgestellt hat, dass Art. 20 Abs. 2
 Grundbuchverordnung, auf den sich die Bestimmung abstützt, bundesrechtswidrig ist.
-41)
-Abschn. Va mit § 209a eingefügt durch G vom 9. 10. 1924.
+45)
+Untertitel Va. mit § 209a eingefügt durch G vom 9. 10. 1924.
+44)
 
-68
+72
 
 Einführungsgesetz zum ZGB
 
@@ -3598,13 +3696,13 @@ Monats; hierbei fallen Sonntage und Festtage nicht in Betracht.
 
 1)
 
-Titel IV und § 214 samt Titel in der Fassung des GRB vom 8. 2. 1995 (wirksam
-seit 1. 6. 1995).
+Untertitel IV. und § 214 samt Titel in der Fassung des GRB vom 8. 2. 1995
+(wirksam seit 1. 6. 1995).
 2)
 § 214 samt Titel: Siehe Fussnote 1.
 
-69
-1. 5. 2005 70
+73
+1. 10. 2007 77
 
 211.100
 
@@ -3653,7 +3751,7 @@ Abs. 1 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 26. 12. 2004, Ratsc
 § 215a samt Titel beigefügt durch GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
 4)
 
-70
+74
 
 Einführungsgesetz zum ZGB
 
@@ -3698,7 +3796,7 @@ Diese Entscheidungen sind endgültig.
 6)
 
 § 216a aufgehoben durch GRB vom 17. 9. 1992 (wirksam seit 1. 11. 1992).
-Überschrift in der Fassung des G vom 8. 7. 1937.
+Untertitel VIII. in der Fassung des G vom 8. 7. 1937.
 § 217 Abs. 2 in der Fassung von § 53 Ziff. 15 des Organisationsgesetzes vom
 22. 4. 1976.
 9)
@@ -3708,8 +3806,8 @@ Diese Entscheidungen sind endgültig.
 7)
 8)
 
-71
-1. 5. 2005 70
+75
+1. 10. 2007 77
 
 211.100
 
@@ -3754,7 +3852,7 @@ GRB vom 17. 9. 1992 (wirksam seit 1. 11. 1992).
 12)
 13)
 
-72
+76
 
 Einführungsgesetz zum ZGB
 
@@ -3801,8 +3899,8 @@ Fr. 2000.– auf Fr. 3000.– erhöht durch GRB vom 12. 1. 1984 (wirksam seit 1.
 1984); Ziff. II des GRB enthält folgende Übergangsbestimmung: Die bei Wirksamkeit dieser Änderung bereits eingereichten Klagen sind nach bisherigem
 Recht zu beurteilen.
 
-73
-1. 5. 2005 70
+77
+1. 10. 2007 77
 
 211.100
 
@@ -3846,7 +3944,7 @@ Gewalt zu ersetzen.
 Überschrift zu § 223 eingefügt durch G vom 8. 2. 1973.
 2)
 
-74
+78
 
 Einführungsgesetz zum ZGB
 
@@ -3863,6 +3961,17 @@ nach Durchführung der erforderlichen Erhebungen erteilt.
 3
 Für das Verfahren gilt im übrigen § 43 in der Fassung vom 8. Februar
 1973.
+3. Unterstellung unter das neue Adoptionsrecht
+ZGBSchlT 12b
+
+§ 223b.8) Begehren um Unterstellung einer nach dem bisherigen
+Recht ausgesprochenen Kindesannahme einer unmündigen Person
+unter die neuen Bestimmungen sind bis zum 31. März 1978 dem vom
+Regierungsrat als zuständig bezeichneten Departement schriftlich begründet einzureichen. Beizulegen sind amtliche Nachweise über Handlungsfähigkeit, Familienverhältnisse und Wohnsitz der Adoptiveltern
+und des Adoptivkindes.
+2
+Das Departement erlässt, nach Durchführung der allenfalls erforderlichen Erhebungen, die entsprechende Verfügung. Für das Verfahren
+gilt § 43 subsidiär.
 
 5)
 
@@ -3885,26 +3994,17 @@ Der Regierungsrat entscheidet endgültig unter Begründung und Kostenfestsetzung
 2. Aufhebung, zuständige Behörde
 ZGB 269
 § 44. Die Vorschriften des § 43 finden bei der Aufhebung der Kindesannahme entsprechende Anwendung.
+8)
+§ 223b samt Überschrift in der Fassung des G vom 15. 9. 1977.
 6)
 
-75
-1. 5. 2005 70
+79
+1. 10. 2007 77
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
 
-3. Unterstellung unter das neue Adoptionsrecht
-ZGBSchlT 12b
-
-§ 223b.8) Begehren um Unterstellung einer nach dem bisherigen
-Recht ausgesprochenen Kindesannahme einer unmündigen Person
-unter die neuen Bestimmungen sind bis zum 31. März 1978 dem vom
-Regierungsrat als zuständig bezeichneten Departement schriftlich begründet einzureichen. Beizulegen sind amtliche Nachweise über Handlungsfähigkeit, Familienverhältnisse und Wohnsitz der Adoptiveltern
-und des Adoptivkindes.
-2
-Das Departement erlässt, nach Durchführung der allenfalls erforderlichen Erhebungen, die entsprechende Verfügung. Für das Verfahren
-gilt § 43 subsidiär.
 4. Adoption mündiger oder entmündigter Personen
 ZGBSchlT 12c
 
@@ -3912,18 +4012,6 @@ ZGBSchlT 12c
 Schweizerischen ZGB gilt § 43.
 2
 Solche Gesuche sind bis zum 31. März 1978 einzureichen.
-
-8)
-9)
-
-§ 223b samt Überschrift in der Fassung des G vom 15. 9. 1977.
-§ 223c samt Überschrift eingefügt durch G vom 8. 2. 1973.
-
-76
-
-Einführungsgesetz zum ZGB
-
-211.100
 
 iii. vormundschaft
 ZGBSchlT 14 Abs. 2 und 3
@@ -3956,22 +4044,23 @@ ZGBSchlT 33
 § 227. Die unter der Herrschaft des baselstädtischen Rechts errichteten grundversicherten Obligationen unterliegen vom 1. Januar 1912 an
 den Grundsätzen des neuen Rechts über die Grundpfandverschreibung.
 
+9)
+
+§ 223c samt Titel eingefügt durch G vom 8. 2. 1973.
+
+80
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 vi. einführung des grundbuchs
 ZGBSchlT 38, 46
 
 § 228. Das beim Inkrafttreten des ZGB vorhandene kantonale
 Grundbuch wird unter möglichster Anpassung an die Formvorschriften des neuen Rechts weitergeführt. Die völlige Durchführung der
 neuen Bestimmungen kann durch den Regierungsrat im Verordnungswege verfügt werden.
-
-77
-1. 5. 2005 70
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 2
-
 Das bisherige Lagerbuch wird zum Hauptbuch; die Liegenschaftsbeschreibungen werden im Hauptbuchblatt aufgenommen. Neben den
 aufbewahrten Belegen wird das Grundprotokoll wie bisher weitergeführt und kann auch als Urkundenprotokoll benützt werden; in dasselbe werden unter anderem die Zessionen aufgenommen. Das bisherige Personenregister wird zum Eigentümerverzeichnis.
 3
@@ -4003,16 +4092,16 @@ wenn das Erbschaftsamt die Erbschaft liquidiert oder geteilt hat.
 Für die amtliche Beglaubigung von Unterschriften oder Handzeichen
 sind die Notare und die Staatskanzlei zuständig. Unterschriften von
 Einwohnern einer Landgemeinde können ferner durch den Präsidenten der Einwohnergemeinde oder durch den Gemeindeschreiber beglaubigt werden; der Gemeinderat ist ermächtigt, diese Befugnis weiteren Gemeindebeamten zu übertragen. Beglaubigungen von im Handelsregister einzutragenden Unterschriften können auch vom Handelsregisterführer sowie von dessen Substituten vorgenommen werden.10)
-
 10)
-
-78
 
 § 230 Abs. 4 in der Fassung des GRB vom 24. 6. 1993 (wirksam seit 8. 8. 1993).
 
-Einführungsgesetz zum ZGB
+81
+1. 10. 2007 77
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 2. Verfahren bei der Vornahme
 A. Allgemeines
@@ -4056,12 +4145,11 @@ an gerechnet, da der Kläger von dem Anfechtungsgrund Kenntnis erhielt, jedenfal
 Beurkundung. Anerkennung des Geschäftes schliesst die Anfechtung
 aus.
 
-79
-1. 5. 2005 70
+82
+
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 c) Austritt bei Folge teilweiser Nichtigkeit
 
@@ -4105,11 +4193,12 @@ Sprache mächtig zu sein. Die Urkundsperson hat sich zu überzeugen,
 dass dies zutrifft; das Begehren und diese Feststellung sollen in die Urkunde aufgenommen werden. Bei Missachtung dieser Vorschriften
 kann die Beurkundung nach den Bestimmungen von Einführungsgesetz § 233 Abs. 3 angefochten werden.
 
-80
-
-Einführungsgesetz zum ZGB
+83
+1. 10. 2007 77
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 bb) Vorlesung und Unterschrift
 
@@ -4152,12 +4241,11 @@ Missachtung dieser Vorschriften können jene Partei oder ihre Rechtsnachfolger d
 Auf den Dolmetscher finden die nach den §§ 233 Abs. 1, 234 und 235
 des Einführungsgesetzes für die Urkundsperson und die Zeugen geltenden Vorschriften Anwendung.
 
-81
-1. 5. 2005 70
+84
+
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 g) Beglaubigung
 
@@ -4183,6 +4271,22 @@ ZGBSchlT 59 Ziff. 7e
 
 § 242.13)
 
+11)
+
+ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
+§§ 240 und 241 aufgehoben durch G über das Pfandrecht für Spareinlagen vom
+19. 5. 1938.
+13)
+§ 242 aufgehoben durch G vom 9. 5. 1957.
+12)
+
+85
+1. 10. 2007 77
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 II. Aufhebung und Änderung kantonalen Rechts
 1. Allgemeines. Gänzliche Aufhebung kantonaler Erlasse
 § 243. Mit dem Inkrafttreten des Schweizerischen Zivilgesetzbuches
@@ -4192,23 +4296,6 @@ eidgenössischen und kantonalen Einführungs- und Übergangsbestimmungen ausdrü
 Insbesondere werden vollständig aufgehoben:14)
 2. Teilweise Aufhebung und Änderung kantonaler Erlasse
 §§ 244–276.15)
-11)
-
-ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
-§§ 240 und 241 aufgehoben durch G über das Pfandrecht für Spareinlagen vom
-19. 5. 1938.
-13)
-§ 242 aufgehoben durch G vom 9. 5. 1957.
-14)
-Die Liste der durch § 243 aufgehobenen Erlasse wird hier nicht abgedruckt.
-15)
-§§ 244–276: Die Abänderungen anderer Gesetze werden hier nicht abge12)
-
-82
-
-Einführungsgesetz zum ZGB
-
-211.100
 
 III. Neue kantonale Gesetze
 § 277. Gesetz betreffend die kantonalen Versorgungs- und Erziehungsanstalten für Jugendliche.16)
@@ -4221,15 +4308,18 @@ durchgeführt werden müssen.18)
 unterbreiten.19) Nach erfolgter Genehmigung ist es zu publizieren; es
 unterliegt dem Referendum.
 
-druckt.
+14)
+
+Die Liste der durch § 243 aufgehobenen Erlasse wird hier nicht abgedruckt.
+§§ 244–276: Die Abänderungen anderer Gesetze werden hier nicht abgedruckt.
+16)
 Aufgehoben durch § 55 Ziff. 7 des Organisationsgesetzes vom 22. 4. 1976.
+17)
 Das Notariatsgesetz wird hier nicht abgedruckt.
 18)
 Zwei nachfolgende Absätze werden, weil bedeutungslos, hier nicht abgedruckt.
 19)
 Vom BR genehmigt am 26. 5. 1911.
-16)
-17)
+15)
 
-83
-1. 5. 2005 70
+86
