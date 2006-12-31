@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/18735/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ h) die Fahrzeugsteuer;
 i) die Feuerpolizei und die Brandbekämpfung;
 j) die Gebäudeversicherung;
 k) die Beziehungen zu den Gerichtsbehörden und der Staatsanwaltschaft;
-l) den Strafvollzug und die Haftanstalten;
+l) den Vollzug und die Vollstreckung der strafrechtlichen Sanktionen;
 lbis) die Schutzaufsicht;
 m) die Advokatur und das Notariat;
 
@@ -162,7 +162,6 @@ i) die Sozialhilfe;
 j) die Sozialversicherungen;
 k) das Wohl betagter Personen;
 l) die Integration behinderter Personen;
-
 4
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
