@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/105837/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/105852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -679,31 +679,20 @@ directement concernées n'en ont pas décidé autrement.
 
 de la santé publique et de la prévoyance sociale destinées à garantir le diagnostic sont réservées.
 Art. 35a [Introduit le 6. 2. 2001]
-14. Prélèvement d'organes
-14.1 Sur des personnes décédées
-1 Le prélèvement sur une personne décédée d'organes et de tissus à des fins de transplantation ou de
+14. Prélèvement d'organes et de tissus [Teneur du 28. 11. 2006]
+1 Le prélèvement d’organes et de tissus à des fins de transplantation est régi par la législation fédérale
 
-tissus à des fins de recherche est autorisé lorsque ni la personne décédée, ni sa famille, ni ses proches
-n'en ont disposé autrement.
-2 Le prélèvement d'organes et de tissus à d'autres fins est autorisé uniquement si la personne décédée,
+sur la transplantation. [Teneur du 28. 11. 2006]
+2 Le prélèvement de tissus à des fins de recherche est autorisé lorsque ni la personne décédée, ni sa
 
-sa famille ou ses proches ont donné leur consentement exprès.
-3 Le décès doit avoir été constaté par un médecin qui ne prend part ni au prélèvement ou à la
+famille, ni ses proches n’en ont disposé autrement. [Teneur du 28. 11. 2006]
+3 Le prélèvement d’organes et de tissus à d’autres fins est autorisé uniquement si la personne décédée,
 
-transplantation, ni au traitement du receveur ou de la receveuse.
+sa famille ou ses proches ont donné leur consentement exprès. [Teneur du 28. 11. 2006]
 4 La population doit être dûment informée des droits et devoirs régissant le prélèvement d'organes.
 
-Art. 35b [Introduit le 6. 2. 2001]
-14.2 Sur des personnes vivantes
-1 Le prélèvement d'organes et de tissus sur une personne vivante à des fins de transplantation est
-
-autorisé uniquement si elle a donné son consentement écrit.
-2 Le consentement doit être demandé par une personne autre que celle qui traite le receveur ou la
-
-receveuse.
-3 Le prélèvement d'organes vitaux qui ne se régénèrent pas est interdit.
-4 Le prélèvement de tissus fœtaux est autorisé uniquement si la mère donne son consentement écrit.
-
+Art. 35b
+... [Abrogé le 28. 11. 2006]
 Art. 36 [Teneur du 6. 2. 2001]
 15. Traitement de personnes en fin de vie
 1 Les professionnels de la santé doivent apporter les soins nécessaires aux personnes en fin de vie en
@@ -714,12 +703,9 @@ de tout traitement ou de toute mesure visant à le maintenir en vie doit être r
 
 l'ensemble de la Suisse les conditions médicales requises pour, à titre exceptionnel, renoncer aux
 mesures visant à maintenir un patient ou une patiente en vie même sans son consentement exprès.
-Art. 37 [Teneur du 6. 2. 2001]
+Art. 37 [Teneur du 28. 11. 2006]
 16. Diagnostic de la mort
-1 Le décès doit être constaté par un médecin selon les règles de l'art.
-2 Le Conseil-exécutif détermine en se fondant sur les normes reconnues dans l'ensemble de la Suisse
-
-comment définir le moment du décès dans l'optique d'une transplantation.
+La constatation du décès est régie par la législation fédérale sur la transplantation.
 Art. 38 [Teneur du 6. 2. 2001]
 17. Dispositions d'exécution
 Le Conseil-exécutif édicte par voie d'ordonnance des dispositions d'exécution sur les droits et les devoirs
@@ -728,7 +714,6 @@ concernant l'exercice de la profession ainsi que la formation postgrade à des i
 des personnes ou organisations privées ou à la Direction de la santé publique et de la prévoyance sociale.
 III. Droits et devoirs des patients et des patientes [Teneur du 6. 2. 2001]
 1. Dispositions générales [Introduit le 6. 2. 2001]
-
 Art. 39 [Teneur du 6. 2. 2001]
 1. Informations
 1 Les professionnels de la santé sont tenus de fournir à leurs patients et patientes des informations
@@ -816,6 +801,7 @@ discernement.
 lorsqu'il ou elle apprend que le patient ou la patiente a changé d'avis.
 Art. 40c [Introduit le 6. 2. 2001]
 4. Dispositions d'exécution
+
 Le Conseil-exécutif édicte des dispositions d'exécution concernant les droits et les devoirs des patients.
 2. Mesures médicales de contrainte [Introduit le 6. 2. 2001]
 Art. 41 [Teneur du 6. 2. 2001]
@@ -871,7 +857,6 @@ due forme.
 2 Les dispositions des patients et patientes doivent être prises en compte conformément aux normes
 
 légales pour autant que le but visé par la mesure médicale de contrainte puisse être atteint.
-
 Art. 41d [Introduit le 6. 2. 2001]
 5. Recours
 La personne qui s'est vu ordonner une mesure médicale de contrainte ou un proche peut former un
@@ -881,6 +866,7 @@ privation de liberté à des fins d'assistance et sur d'autres mesures de l'assi
 Art. 41e [Introduit le 6. 2. 2001]
 6. Dispositions d'exécution
 Le Conseil-exécutif édicte par voie d'ordonnance les dispositions d'exécution requises pour ordonner,
+
 exécuter et lever les mesures médicales de contrainte.
 IV. Aspects financiers [Teneur du 6. 2. 2001]
 Art. 42
@@ -912,7 +898,7 @@ dispositions de la loi sur les communes [RSB 170.11].
 Art. 47 [Teneur du 6. 2. 2001]
 2. Dispositions pénales
 2.1. Violation des dispositions légales
-Est puni(e) de l'amende ou des arrêts
+Est puni(e) d’une amende de 50 000 francs au plus [Teneur du 14. 12. 2004]
 a
 
 celui ou celle qui, sans autorisation ou en vertu d'une autorisation obtenue au moyen
@@ -933,10 +919,11 @@ d
 celui ou celle qui exerce une activité sanitaire en dépit d'une interdiction ou d'une charge au sens
 de l'article 19a.
 
-Art. 48
+Art. 48 [Teneur du 14. 12. 2004]
 2.2 Autres infractions
-Celui qui enfreint d'autres dispositions de la présente loi ou des actes législatifs s'y rapportant est puni de
-l'amende; les infractions graves ou répétées sont punies de l'amende ou des arrêts.
+Celui qui enfreint d’autres dispositions de la présente loi ou des actes législatifs s’y rapportant est puni de
+l’amende. Les infractions graves ou répétées peuvent être punies d’une amende de 50 000 francs au plus.
+
 Art. 49
 2.3 Infractions commises dans une entreprise par un mandataire
 1 Lorsqu'une infraction est commise dans la gestion d'une personne morale, d'une société en nom collectif
@@ -983,7 +970,6 @@ Autorisations
 Les autorisations obtenues avant l'entrée en vigueur de la présente loi gardent leur validité pour la durée
 prévue. Les révocations ou retraits sont régis par les dispositions de la présente loi.
 Art. 52
-
 Pharmacies privées
 1 Les médecins qui tiennent une pharmacie privée au moment où la présente loi entre en vigueur, sans
 
@@ -998,6 +984,7 @@ publique dans l'année qui suit l'entrée en vigueur de la présente loi.
 supplémentaire entraîne la suppression des conditions ayant déterminé l'autorisation de tenir une
 pharmacie privée existante, le médecin a le droit de maintenir cette dernière pendant 10 ans au plus.
 3. Dispositions finales
+
 Art. 53
 Entrée en vigueur
 Le Conseil-exécutif fixe la date de l'entrée en vigueur [ACE no 4718 du 19 décembre 1984:
@@ -1027,15 +1014,15 @@ BL 1992/346; en vigueur dès le 15. 12. 1992
 10.3.1993 O
 BL 1993/224; en vigueur dès le 1. 1. 1993
 16.3.1993 L
-BL 1993/245; en vigueur dès le 1. 1. 1994 Le Fonds de lutte contre les maladies sera dissous le 1er janvier
-1994. Son solde créditeur ou débiteur sera pris en compte en 1994 dans la répartition des charges entre
-l'Etat et les communes conformément à l'article 43 de la loi sur la santé publique.
+BL 1993/245; en vigueur dès le 1. 1. 1994
+Le Fonds de lutte contre les maladies sera dissous le 1er janvier 1994. Son solde créditeur ou débiteur
+sera pris en compte en 1994 dans la répartition des charges entre l'Etat et les communes conformément à
+l'article 43 de la loi sur la santé publique.
 25.6.1996 L
 ROB 97–3; en vigueur dès le 1. 2. 1997
 29.10.1997 O
 ROB 97–95; en vigueur dès le 1. 1. 1998
 9.9.1997 L
-
 ROB 98–12 (II.); L sur les uvres sociales; en vigueur dès le 1. 7. 1998
 27.11.2000 L
 ROB 01–48 (art. 53); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur
@@ -1046,6 +1033,7 @@ vigueur dès le 1. 8. 2001
 6.2.2001 L
 ROB 01–83; en vigueur dès le 1. 1. 2002
 Dispositions transitoires
+
 1. Les dispositions de la présente loi et de ses textes d'exécution valables pour les médecins
 s'appliquent par analogie aux vétérinaires, aussi longtemps que ces derniers ne seront pas
 soumis à une législation spéciale du canton ou de la Confédération.
@@ -1061,5 +1049,7 @@ b
 les autorisations pour lesquelles le Conseil-exécutif a prévu une durée limitée par voie
 d'ordonnance.
 
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 5.6.2005 L
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
