@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.111"
 title: "Vollzugsverordnung zum Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/81529/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16544"
 format: "pdf-layout"
 ---
@@ -58,13 +58,15 @@ Der Regierungsrat setzt auf Antrag des Departements des Innern die Richtprämie 
 
 <sup>3</sup> Bei der Festlegung des Divisors werden Familienangehörige, welche zwar gemeinsam besteuert werden, jedoch einen eigenen Anspruch auf Prämienverbilligung haben, nicht berücksichtigt.
 
+<sup>4</sup> Die eingetragene Partnerschaft wird der Ehe gleichgestellt.
+
 ###### § 6[^5] Sonderfälle – a) Quellenbesteuerte
 
 <sup>1</sup> Das anrechenbare Einkommen von Personen, welche sich am 1. Januar des massgebenden Jahres als Jahresaufenthalter im Kanton Schwyz aufhalten und die an der Quelle besteuert werden, beträgt 80 % des der Quellensteuer zugrundeliegenden, auf ein Jahr aufgerechneten aktuellen Bruttolohnes. Dieses wird erhöht um einen Zehntel des Reinvermögens und gesamthaft geteilt durch die Divisoren gemäss § 5 dieser Verordnung.
 
 <sup>2</sup> Das Reinvermögen per 1. Januar des massgebenden Jahres ist auszuweisen.
 
-<sup>3</sup> Bei der Festlegung des Divisors werden der Ehegatte und die Kinder berücksichtigt, die am 1. Januar des massgebenden Jahres der Versicherungspflicht gemäss Bundesgesetz über die Krankenversicherung unterstehen. Die Einkommen und Vermögen doppelverdienender Ehegatten werden zusammengezählt.
+<sup>3</sup> Bei der Festlegung des Divisors werden der Ehegatte, der eingetragene Partner und die Kinder berücksichtigt, die am 1. Januar des massgebenden Jahres der Versicherungspflicht gemäss Bundesgesetz über die Krankenversicherung unterstehen. Die Einkommen und Vermögen doppelverdienender Ehegatten und eingetragener Partner werden zusammengezählt.
 
 ###### § 6a[^6] b) Änderung der wirtschaftlichen Verhältnisse
 
@@ -176,11 +178,11 @@ Für die Berechnung der Treffnisse der einzelnen Gemeinden ist die Einwohnerzahl
 
 <sup>2</sup> Sie tritt rückwirkend auf den 1. Januar 1996 in Kraft.[^14]
 
-[^1]: GS 19-94, mit Änderungen vom 7. Januar 1997 (GS 19-176), vom 16. Dezember 1997 (GS 19-272), vom 11. Dezember 2001 (Abl 2001 2015), vom 10. Dezember 2002 (Abl 2002 2123), vom 2. Dezember 2003 (Abl 2003 1984) und vom 11. Januar 2005 (Abl 2005 82).
+[^1]: GS 19-94, mit Änderungen vom 7. Januar 1997 (GS 19-176), vom 16. Dezember 1997 (GS 19-272), vom 11. Dezember 2001 (GS 20-188), vom 10. Dezember 2002 (GS 20-345), vom 2. Dezember 2003 (GS 20-469), vom 11. Januar 2005 (GS 21-5) und vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111b).
 [^2]: SRSZ 361.100.
 [^3]: Fassung vom 10. Dezember 2002.
-[^4]: Abs. 1 und 2 in der Fassung vom 11. Januar 2005; Abs. 3 neu eingefügt am 10. Dezember 2002.
-[^5]: Fassung vom 10. Dezember 2002 (Abs. 3 neu).
+[^4]: Abs. 1 und 2 in der Fassung vom 11. Januar 2005; Abs. 3 neu eingefügt am 10. Dezember 2002 und Abs. 4 neu eingefügt am 19. Dezember 2006.
+[^5]: Abs. 3 in der Fassung vom 19. Dezember 2006.
 [^6]: Abs. 1, 3 und 4 (neu) in der Fassung vom 10. Dezember 2002 und Abs. 2 in der Fassung vom 11. Dezember 2001.
 [^7]: Neu eingefügt am 11. Dezember 2001.
 [^8]: Neu eingefügt am 2. Dezember 2003.
@@ -189,4 +191,4 @@ Für die Berechnung der Treffnisse der einzelnen Gemeinden ist die Einwohnerzahl
 [^11]: Abs. 2 in der Fassung vom 16. Dezember 1997, Abs. 3 in der Fassung vom 10. Dezember 2002 und Abs. 4 neu eingefügt am 11. Dezember 2001.
 [^12]: Abs. 1 in der Fassung vom 10. Dezember 2002.
 [^13]: Fassung vom 10. Dezember 2002.
-[^14]: Änderungen vom 7. Januar 1997 am 1. Januar 1997 (Abl 1997 68), vom 16. Dezember 1997 am 1. Januar 1998 (Abl 1998 3), vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2016), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2125), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1985) und vom 11. Januar 2005 am 1. Januar 2005 (Abl 2005 82) in Kraft gesetzt.
+[^14]: Änderungen vom 7. Januar 1997 am 1. Januar 1997 (Abl 1997 68), vom 16. Dezember 1997 am 1. Januar 1998 (Abl 1998 3), vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2016), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2125), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1985), vom 11. Januar 2005 am 1. Januar 2005 (Abl 2005 82) und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51) in Kraft gesetzt.
