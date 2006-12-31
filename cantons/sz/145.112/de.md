@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.112"
 title: "Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/82153/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16669"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ unbefristet angestellt werden und ein Pensum im Umfang von 50 bis 100 Prozent un
 2
 Lehrpersonen an der Landwirtschaftlichen Schule sind sowohl im Unterricht
 als auch in der Beratung tätig.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 1
 
@@ -93,8 +93,7 @@ Das unbefristete Arbeitsverhältnis kann seitens der Lehrpersonen und der
 Anstellungsbehörde mit einer Kündigungsfrist von drei Monaten auf das Ende
 des jeweiligen Semesters schriftlich gekündigt werden.
 2
-Das befristete Arbeitsverhältnis endigt ohne Kündigung durch Ablauf der
-Vertragsdauer.
+Das befristete Arbeitsverhältnis endigt ohne Kündigung durch Ablauf der Vertragsdauer.
 §9
 
 Pensionierung
@@ -182,7 +181,7 @@ Altersentlastung
 
 Die Unterrichtsverpflichtung für Lehrpersonen an Mittel- und Berufsschulen gemäss § 12 wird ab erfülltem 60. Altersjahr im Sinne einer Entlastung um drei
 Lektionen pro Woche reduziert.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 3
 
@@ -248,6 +247,14 @@ Der Ferienanspruch richtet sich nach den Schulferien.
 4
 
 145.112
+§ 22a
+
+4
+
+Mutterschaftsurlaub
+
+Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezogen
+werden.
 IV. Besoldung
 § 23
 
@@ -282,28 +289,26 @@ Das Dienstaltersgeschenk kann ganz oder teilweise in einen besoldeten Urlaub
 umgewandelt werden. Ein entsprechendes Gesuch ist dem Rektor einzureichen.
 § 26
 
-4
+5
 
 V. Übergangs- und Schlussbestimmungen
-
 § 27
 
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Reglementes wird das Personal- und Besoldungsregle5
+Mit Inkrafttreten dieses Reglementes wird das Personal- und Besoldungsregle6
 ment für die Lehrkräfte an Mittel- und Berufsschulen vom 7. Juli 1992 aufgehoben.
-
 § 28
 1
 2
 
 Inkrafttreten, Veröffentlichung
-6
+7
 
 Dieses Reglement tritt am 1. August 2000 in Kraft.
 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 5
 
@@ -324,8 +329,7 @@ Lehrdiplom für Maturitätsschulen oder einer abgeschlossener Hochschulausbildun
 Verbindung mit einer pädagogischen Zusatzausbildung für die Sekundarstufe II,
 Lehrer für Musik, Bildnerisches Gestalten und Technisches Gestalten mit abgeschlossener Tertiärausbildung (Hochschule oder vergleichbares Ausbildungsinstitut) in Verbindung mit einer pädagogischen Zusatzausbildung für die Sekundarstufe II,
 Seminarlehrer mit mehreren anerkannten Lehrdiplomen (z.B. Diplom für die
-Primarstufe und die Sekundarstufe I) und langjähriger Lehrtätigkeit in der
-Lehrerbildung,
+Primarstufe und die Sekundarstufe I) und langjähriger Lehrtätigkeit in der Lehrerbildung,
 Lehrer für Turnen (Turnlehrer II) mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der Mittelschule.
 
 Lohnklasse 21
@@ -393,7 +397,7 @@ Lohnklasse 20
 –
 –
 
-7
+8
 
 Lehrer ohne die erforderliche Hochschulausbildung und ohne gleichwertige
 Ausbildung gemäss eidgenössischer Verordnung über die Berufsbildung (BBV),
@@ -433,7 +437,7 @@ anerkannter pädagogischer Ausbildung,
 Turnlehrer II mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der
 Berufsschule.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 7
 
@@ -447,7 +451,7 @@ Lohnklasse 20
 –
 –
 
-8
+9
 
 Lehrer ohne SIBP-Diplom und ohne gleichwertige Ausbildung gemäss Art. 30 der
 Verordnung über Berufsbildung (BBV), jedoch mit anerkannter pädagogischer
@@ -493,7 +497,7 @@ Lohnklasse 19
 –
 –
 
-9
+10
 
 Reallehrer,
 Handarbeitslehrerinnen und Hauswirtschaftslehrerinnen,
@@ -523,30 +527,35 @@ Lehrer für den Praxisunterricht an der Landwirtschaftlichen Schule.
 
 1
 
-Abl 2000 993 mit Änderungen vom 22. Januar 2002 (Abl 2002 211) und vom 14. Dezember
-2004 (Abl 2004 2103).
+GS 19-624 mit Änderungen vom 22. Januar 2002 (GS 20-197), vom 14. Dezember 2004 (GS
+20-606) und vom 7. November 2006 (GS 21-94a).
 2
 SRSZ 145.110.
 3
 4
 5
-
-SRSZ 622.110.
-Aufgehoben am 14. Dezember 2004 (Abl 2004 2103).
-GS 18-249.
-
 6
 
-Änderungen vom 22. Januar 2002 sind am 1. August 2001 (Abl 2002 212) und vom 14.
-Dezember 2004 am 1. April 2005 (Abl 2004 2103) in Kraft getreten.
+SRSZ 622.110.
+Neu eingefügt am 7. November 2006.
+Aufgehoben am 14. Dezember 2004.
+GS 18-249.
+
 7
-Fassung vom 22. Januar 2002.
+
+Änderungen vom 22. Januar 2002 sind am 1. August 2001 (Abl 2002 212), vom 14. Dezember
+2004 am 1. April 2005 (Abl 2004 2103) und vom 7. November 2006 am 1. Januar 2007 (Abl
+2006 1995) in Kraft getreten.
 8
+Fassung vom 22. Januar 2002.
 9
 
 Fassung vom 22. Januar 2002.
+
+10
+
 Fassung vom 22. Januar 2002.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 9
