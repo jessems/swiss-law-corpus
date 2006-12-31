@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "833.13"
 title: "Kinderzulagengesetz Erhöhung des Beitragssatzes der Familienausgleichskasse des Kantons Solothurn sowie teuerungsbedingte Erhöhung der Kinderzulage für Arbeitnehmer Ausrichtung der höheren Kinderzulage für Arbeitnehmer und Arbeitnehmerinnen"
 lang: "de"
-version: "1995-09-28"
-source: "https://www.lexfind.ch/tolv/79502/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/79504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16025"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Beitragssatzes der Familienausgleichskasse des Kantons Solothurn sowie
 teuerungsbedingte Erhöhung der
 Kinderzulage für Arbeitnehmer Ausrichtung der höheren Kinderzulage für
 Arbeitnehmer und Arbeitnehmerinnen
-RRB vom 28. September 1995
+RRB vom 28. September 1995 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 13 Absatz 2 und 26 des Kinderzulagengesetzes (KZG) vom
@@ -26,7 +26,7 @@ Der ab dem 1. Januar 1996 neu geltende Betrag der monatlichen Kinderzulage für 
 Durchführungsorganen des KZG sowie von den von der Unterstellung
 unter das Gesetz befreiten Arbeitgebern zu beachten.
 1. Die Beiträge an die Familienausgleichskasse des Kantons Solothurn
-werden mit Wirkung ab dem 1. Januar 1998 auf 1,9% der AHVpflichtigen Lohnsumme bzw. des AHV-pflichtigen Erwerbseinkommens
+werden mit Wirkung ab dem 1. Januar 2007 auf 1,8% der AHVpflichtigen Lohnsumme bzw. des AHV-pflichtigen Erwerbseinkommens
 2
 festgesetzt. )
 2. Die Kinderzulage für Arbeitnehmer und Arbeitnehmerinnen wird mit
@@ -46,6 +46,6 @@ ________________
 2
 
 BGS 833.11.
-Ziff. 1 Fassung vom 20. Oktober 1997
+Ziffer 1 Fassung vom 28. März 2006.
 
 1
