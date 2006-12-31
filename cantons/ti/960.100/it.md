@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "960.100"
 title: "Legge sulla Banca dello Stato del Cantone Ticino"
 lang: "it"
-version: "2005-04-22"
-source: "https://www.lexfind.ch/tolv/104101/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104113/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20008"
 format: "pdf"
 ---
@@ -103,11 +103,11 @@ I regolamenti interni limitano i crediti all’estero ad una percentuale delle v
 La Banca può favorire, sempre nei termini fissati dai regolamenti interni, il credito di carattere sociale.
 Custodia di valori
 Art. 138)
-La Banca è l’istituto autorizzato ed obbligato a ricevere i depositi delle autorità esecutive,
+L a Banca è l’istituto autorizzato ed obbligato a ricevere i depositi delle autorità esecutive,
 amministrative e giudiziarie.
 Partecipazioni ad imprese private 9)
 Art. 1410)
-La Banca può assumere partecipazioni ad imprese private, se ritenute d’interesse per
+L a Banca può assumere partecipazioni ad imprese private, se ritenute d’interesse per
 l’economia cantonale o per la Banca stessa.
 Crediti agli organi della Banca
 Art. 1511)
@@ -136,21 +136,23 @@ Art. 20
 
 governativi, i magistrati di qualsiasi ordine eccettuati i giudici di pace, i direttori, gli amministratori e gli
 impiegati di altri istituti di credito, ad eccezione dei membri degli organi della Banca Nazionale Svizzera.
-2I parenti ed i congiunti in linea diretta, i coniugi, i fratelli ed i cognati, i soci e gli impiegati di una medesima
-ditta non possono far parte simultaneamente del Consiglio di amministrazione.
+2
+I parenti e i congiunti in linea diretta, i coniugi, i partner registrati, i conviventi di fatto, i fratelli ed i cognati, i
+soci e gli impiegati di una medesima ditta non possono far parte simultaneamente del Consiglio di
+amministrazione.14)
 Nomina, durata e rinnovo della carica
 1
-Art. 2114)
+Art. 2115)
 I membri del Consiglio di amministrazione sono nominati dal Consiglio di Stato.
 2
 Stanno in carica 3 anni, con scadenza il 30 giugno. I membri uscenti sono rieleggibili.
 3
-A scadenze annuali il Consiglio di Stato rinnova, rispettivamente due, due e tre mandati. 15)
+A scadenze annuali il Consiglio di Stato rinnova, rispettivamente due, due e tre mandati. 16)
 4
 Veriﬁcandosi una vacanza tra i membri del Consiglio di amministrazione, il Consiglio di Stato provvede
 all’elezione complementare. Il periodo di nomina dell’eletto coincide con quello del suo predecessore.
 Criteri di nomina
-Art. 2216)
+Art. 2217)
 La formazione, la competenza e l’esperienza professionale sono criteri determinanti per la
 nomina dei membri del Consiglio di amministrazione.
 Ufficio presidenziale
@@ -159,7 +161,7 @@ Il Consiglio di amministrazione elegge tra i suoi membri il presidente, il vicep
 segretario.
 Competenze
 1
-Art. 2417)
+Art. 2418)
 Il Consiglio di amministrazione esercita l’alta direzione della Banca e decide validamente su
 qualunque oggetto che la legge o i regolamenti non demandino esplicitamente ad altro organo della Banca
 o ad altra autorità.
@@ -192,38 +194,39 @@ amministrazione, dipendenti o altri procuratori speciali.
 3
 Il regolamento d’esercizio precisa le competenze del Consiglio di amministrazione.
 Commissioni
-Art. 2518)
+Art. 2519)
 Il Consiglio di amministrazione può prevedere nel regolamento d’esercizio la possibilità di
 delegare parte delle sue attribuzioni a Commissioni permanenti o ad hoc composte da membri del Consiglio
 o, per quanto concerne la gestione degli affari, alla Direzione Generale.
 Convocazione
-Art. 2619)
+Art. 2620)
 
 Il regolamento d’esercizio stabilisce le modalità di convocazione del Consiglio.
 
 Costituzione. Deliberazioni
-Art. 2720) Il Consiglio di amministrazione è validamente costituito con la presenza di almeno 5 membri.
+Art. 2721) Il Consiglio di amministrazione è validamente costituito con la presenza di almeno 5 membri.
 Esso delibera a maggioranza semplice dei presenti. In caso di parità di voti, decide il Presidente.
 Verbale
+
 Art. 28
 
 Le decisioni del Consiglio devono essere verbalizzate. Il verbale è diramato a tutti i membri.
 
-Dimissioni21)
-Art. 2922)
+Dimissioni22)
+Art. 2923)
 I membri del Consiglio di amministrazione possono dimettersi dalla carica mediante un
 preavviso di due mesi diretto al Consiglio di Stato.
-B. Commissione del Consiglio23)
+B. Commissione del Consiglio24)
 Art. 30
 Art. 31
 
-…24)
 …25)
-C. Direzione generale26)
+…26)
+C. Direzione generale27)
 
-Composizione e competenze27)
+Composizione e competenze28)
 1
-Art. 3228)
+Art. 3229)
 La Direzione Generale si compone del Presidente e dei suoi membri.
 2
 La gestione degli aﬀari correnti della Banca spetta alla Direzione Generale. Il Presidente e i membri della
@@ -234,10 +237,10 @@ consenso del Consiglio di amministrazione. Non possono coprire cariche pubbliche
 Valgono per essi le incompatibilità dell’art. 20 cpv. 2.
 4
 I regolamenti interni stabiliscono le attribuzioni e le competenze della Direzione Generale.
-D. Vigilanza e revisione29)
-Vigilanza30)
+D. Vigilanza e revisione30)
+Vigilanza31)
 1
-Art. 3331)
+Art. 3332)
 Il Gran Consiglio e il Consiglio di Stato veriﬁcano che la legge sia rispettata, come pure che la
 politica generale della Banca corrisponda allo scopo previsto nella legge.
 2
@@ -248,24 +251,24 @@ Il Consiglio di Stato trasmette inoltre al Gran Consiglio il rapporto annuale sp
 Banca, dopo averlo esaminato e dopo aver formulato le proprie osservazioni in merito,
 contemporaneamente al messaggio sul conto perdite e profitti e sul bilancio della Banca.
 Commissione del controllo del mandato pubblico:
-a) composizione32)
+a) composizione33)
 1
-Art. 3433)
+Art. 3434)
 Il Gran Consiglio esercita la vigilanza sull’adempimento del mandato pubblico tramite la
 Commissione di controllo del mandato pubblico, composta da cinque membri, nominati dal Gran Consiglio
 per un periodo di tre anni.
 2
-I membri sono rieleggibili.34)
+I membri sono rieleggibili.35)
 3
 Ai membri della Commissione si applicano i motivi di incompatibilità di cui all’art. 20.
-b) competenze35)
+b) competenze36)
 1
-Art. 3536)
+Art. 3537)
 La Commissione del controllo del mandato pubblico:
 a) verifica il corretto adempimento del mandato pubblico;
 b)
 allestisce un rapporto speciﬁco all’attenzione della Commissione della gestione e delle ﬁnanze sul
-conseguimento del mandato pubblico.37)
+conseguimento del mandato pubblico.38)
 2
 Il rapporto allestito dalla Commissione si deve esprimere sul grado di raggiungimento degli obbiettivi
 generali e speciﬁci contenuti nel documento strategico, analizzando in particolare il bilancio sociale e
@@ -275,16 +278,16 @@ La Commissione può esigere in ogni tempo dagli organi della Banca le spiegazion
 occorrono per l’esecuzione dei compiti, di cui al cpv. 1.
 4
 Il regolamento precisa le competenze della Commissione.
-Vigilanza secondo il diritto federale 38)
-Art. 3639)
-La Banca è sottoposta alla vigilanza totale della Commissione federale delle banche
+Vigilanza secondo il diritto federale 39)
+Art. 3640)
+L a Banca è sottoposta alla vigilanza totale della Commissione federale delle banche
 conformemente alla legislazione federale.
 Revisione
-a) Ufficio di revisione esterno40)
-1
-Art. 3741)
-La Banca dispone di un uﬃcio di revisione esterno ai sensi della legislazione federale
 
+a) Ufficio di revisione esterno41)
+1
+Art. 3742)
+La Banca dispone di un uﬃcio di revisione esterno ai sensi della legislazione federale
 applicabile alla Banca.
 2
 Il Consiglio di amministrazione nomina quale uﬃcio di revisione una società di revisione riconosciuta dalla
@@ -293,7 +296,7 @@ Commissione federale delle banche.
 Le competenze dell’Ufficio di revisione sono stabilite dalla legislazione federale applicabile alla Banca.
 Rapporto
 1
-Art. 37a42) L’Uﬃcio di revisione allestisce e trasmette entro il 31 marzo un rapporto annuale sull’esercizio
+Art. 37a43) L’Uﬃcio di revisione allestisce e trasmette entro il 31 marzo un rapporto annuale sull’esercizio
 della Banca all’indirizzo del Consiglio di Stato e del Gran Consiglio.
 2
 In tale rapporto, l’ufficio di revisione:
@@ -307,9 +310,9 @@ dei principi di valutazione utilizzati nei conti pubblicati;
 f)
 si pronuncia sull’adempimento delle condizioni dell’autorizzazione bancaria, speciﬁcando eventuali
 riserve e/o irregolarità.
-b) Ufficio di revisione interno (Ispettorato) 43)
+b) Ufficio di revisione interno (Ispettorato) 44)
 1
-Art. 3844)
+Art. 3845)
 L’Ispettorato è un Ufficio di revisione interno.
 2
 L’Uﬃcio di revisione interno è indipendente dalla Direzione Generale. Esso dipende direttamente dal
@@ -322,7 +325,7 @@ Capitolo IV
 Conti annuali
 Chiusura e approvazione dei conti
 1
-Art. 3945)
+Art. 3946)
 L’esercizio della Banca chiude il 31 dicembre di ogni anno.
 2
 Entro il 31 marzo il Consiglio di amministrazione deve trasmettere al Consiglio di Stato:
@@ -338,7 +341,7 @@ La Commissione che preavvisa il dibattito parlamentare sui documenti di cui al c
 commissionale, ha il diritto di visionare tutta la documentazione e di sentire i rappresentanti della banca
 compatibilmente con il rispetto del segreto bancario.
 Ripartizione dell’utile netto
-Art. 4046)
+Art. 4047)
 1L’utile netto d’esercizio, dopo opportuni ammortamenti ed accantonamenti, serve a pagare
 l’interesse sul capitale di dotazione e, in misura non superiore, un dividendo-base sul capitale di
 partecipazione.
@@ -354,35 +357,36 @@ partecipazione.
 4Se le condizioni di mercato lo esigono, il dividendo complessivo sul capitale di partecipazione può al
 massimo essere arrotondato all’1% superiore rispetto alla rimunerazione percentuale complessiva
 riconosciuta sul capitale di dotazione.
+
 5Il fondo di riserva è destinato a coprire eventuali perdite d’esercizio. Nel caso in cui vi si dovesse attingere,
+
 esso deve venir ricostituito nell’importo primitivo con gli utili netti degli anni successivi eccedenti la somma
 dovuta per interessi sul capitale di dotazione e per il dividendo-base sul capitale di partecipazione.
-
-Indennità47)
-Art. 4148)
+Indennità48)
+Art. 4149)
 Il Consiglio di Stato ﬁssa le indennità del Presidente e dei membri del Consiglio di
 amministrazione, come pure della Commissione del controllo del mandato pubblico.
 Capitolo V
 Liquidazione della Banca e disposizioni abrogative
 Liquidazione
-Art. 4249)
+Art. 4250)
 
 La liquidazione della Banca è decisa dal Gran Consiglio.
 
 Disposizioni abrogative
-Art. 4350) La presente legge abroga quella del 6 maggio 1915 e successive modifiche.
+Art. 4351) La presente legge abroga quella del 6 maggio 1915 e successive modifiche.
 Entrata in vigore
-Art. 4451) Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
-Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.52)
+Art. 4452) Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.53)
 Norma transitoria
 1
-Art. 4553)
+Art. 4554)
 Il 30 giugno decadono tutti i mandati dei membri del Consiglio di amministrazione.
 2
 I mandati a partire dal 1° luglio 2004 vengono attribuiti con scadenza differenziata nel modo seguente:
 a) 2 mandati per la durata di 1 anno fino al 30 giugno 2005
 b) 2 mandati per la durata di 2 anni fino al 30 giugno 2006
-c) 3 mandati per la durata di 3 anni fino al 30 giugno 2007. 54)
+c) 3 mandati per la durata di 3 anni fino al 30 giugno 2007. 55)
 3
 Successivamente i mandati vengono attribuiti in base all’art. 21.
 
@@ -428,32 +432,32 @@ BU 1999, 13.
 11)
 Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
 BU 1999, 13.
+
 12)
 Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
 BU 1999, 13.
-
 13)
 
 Art. modificato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
 
 14)
 
-Art. modificato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
+Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
 
 15)
 
-Cpv. modificato dalla L 20.4.2004; in vigore dal 30.6.2004 - BU 2004, 246.
-
-16)
-Art. introdotto dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente
-abrogazione: BU 1999, 13.
-17)
-Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
-BU 1999, 13.
-18)
-
 Art. modificato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
 
+16)
+
+Cpv. modificato dalla L 20.4.2004; in vigore dal 30.6.2004 - BU 2004, 246.
+
+17)
+Art. introdotto dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente
+abrogazione: BU 1999, 13.
+18)
+Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
+BU 1999, 13.
 19)
 
 Art. modificato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
@@ -464,106 +468,105 @@ Art. modificato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
 
 21)
 
-Nota marginale modificata dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
+Art. modificato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
 
 22)
 
-Art. modificato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
+Nota marginale modificata dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
 
 23)
 
-Sottotitolo modificato dalla L 30.11.1998; in vigore dal 29.1.1999 - BU 1999, 13.
+Art. modificato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
 
 24)
-Art. abrogato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
-BU 1999, 13.
+
+Sottotitolo modificato dalla L 30.11.1998; in vigore dal 29.1.1999 - BU 1999, 13.
+
 25)
 Art. abrogato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
 BU 1999, 13.
 26)
+Art. abrogato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
+BU 1999, 13.
+27)
 Sottotitolo modﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente
 modifica: BU 1999, 13.
-27)
+28)
 
 Nota marginale modificata dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
 
-28)
+29)
 Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
 BU 1999, 13.
-29)
+30)
 
 Sottotitolo introdotto dalla L 30.11.1998; in vigore dal 29.1.1999 - BU 1999, 13.
 
-30)
-Nota marginale modiﬁcata dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246;
-precedente modifica: BU 1999, 13.
 31)
-Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
-BU 1999, 13.
-32)
 Nota marginale modiﬁcata dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246;
 precedente modifica: BU 1999, 13.
-33)
+32)
 Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
 BU 1999, 13.
+33)
+Nota marginale modiﬁcata dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246;
+precedente modifica: BU 1999, 13.
 34)
+Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
+BU 1999, 13.
+35)
 
 Cpv. modificato dalla L 21.2.2005; in vigore dal 22.4.2005 - BU 2005, 145.
 
-35)
+36)
 
 Nota marginale modificata dalla L 30.11.1998, in vigore dal 29.1.1999 - BU 1999, 13.
 
-36)
+37)
 Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
 BU 1999, 13.
-37)
-
-Lett. modificata dalla L 21.2.2005; in vigore dal 22.4.2005 - BU 2005, 145.
 
 38)
 
-Nota marginale modificata dalla L 30.11.1998, in vigore dal 29.1.1999 - BU 1999, 13.
+Lett. modificata dalla L 21.2.2005; in vigore dal 22.4.2005 - BU 2005, 145.
 
 39)
 
-Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
+Nota marginale modificata dalla L 30.11.1998, in vigore dal 29.1.1999 - BU 1999, 13.
 
-BU 1999, 13.
 40)
+Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
+BU 1999, 13.
+41)
 Nota marginale modiﬁcata dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246;
 precedente modifica: BU 1999, 13.
-41)
+42)
 Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
 BU 1999, 13.
-42)
+43)
 
 Art. introdotto dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
 
-43)
+44)
 Nota marginale modiﬁcata dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246;
 precedente modifica: BU 1999, 13.
-44)
-Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
-BU 1999, 13.
 45)
 Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
 BU 1999, 13.
 46)
-
-Numero dell' art. modificato dalla L 30.11.1998; in vigore dal 29.1.1999 - BU 1999, 13.
-
+Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; precedente modiﬁca:
+BU 1999, 13.
 47)
+
+Numero dell'art. modificato dalla L 30.11.1998; in vigore dal 29.1.1999 - BU 1999, 13.
+
+48)
 
 Nota marginale introdotta dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
 
-48)
+49)
 Art. modiﬁcato dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246; introdotto dalla L
 30.11.1998 - BU 1999, 13.
-49)
-
-Numero dell’art. modificato dalla L 30.11.1998; in vigore dal 29.1.1999 - BU 1999, 13.
-
 50)
 
 Numero dell’art. modificato dalla L 30.11.1998; in vigore dal 29.1.1999 - BU 1999, 13.
@@ -574,12 +577,16 @@ Numero dell’art. modificato dalla L 30.11.1998; in vigore dal 29.1.1999 - BU 1
 
 52)
 
-Entrata in vigore: 9 dicembre 1988 - BU 1988, 339.
+Numero dell’art. modificato dalla L 30.11.1998; in vigore dal 29.1.1999 - BU 1999, 13.
 
 53)
 
-Art. introdotto dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
+Entrata in vigore: 9 dicembre 1988 - BU 1988, 339.
 
 54)
+
+Art. introdotto dalla L 10.3.2003; in vigore dal 30.6.2004 - BU 2004, 246.
+
+55)
 
 Cpv. modificato dalla L 20.4.2004; in vigore dal 30.6.2004 - BU 2004, 246.
