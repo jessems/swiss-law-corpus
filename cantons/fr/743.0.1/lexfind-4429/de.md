@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "743.0.1"
 title: "Gesetz über den Wasserbau"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/19087/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4429"
 format: "pdf"
 ---
@@ -117,12 +117,9 @@ Wasserbauunternehmens ist.
 2 Die Eingliederung der Ufer in die öffentlichen Sachen des Staates heben
 die in diesem Artikel enthaltene Pflicht nicht auf.
 Art. 8
-
 b) Pflichten des Wasserbauunternehmens
-
-1 Das Wasserbauunternehmen übernimmt ebenfalls den Unterhalt von nicht
-
-ausgebauten Wasserläufen, wenn die Kosten dieser Arbeiten die
+Das Wasserbauunternehmen übernimmt ebenfalls den Unterhalt von
+nicht ausgebauten Wasserläufen, wenn die Kosten dieser Arbeiten die
 finanziellen Möglichkeiten der Anstösser übersteigen oder wenn diese
 Handlungsweise eine rationellere und wirtschaftlichere Ausführung der
 Arbeiten ermöglicht.
@@ -131,6 +128,8 @@ Wasserbauunternehmens ist, werden von diesem Unternehmen
 übernommen.
 3 Die Ausbauarbeiten im Sinne von Artikel 6 obliegen dem
 Wasserbauunternehmen.
+1
+
 Art. 9
 c) Pflicht der Bauwerkeigentümer
 Die Pflicht der Erhaltungs- und Ausbauarbeiten, die zufolge des Bestehens
@@ -191,6 +190,7 @@ Wasserbau – G
 
 welche Gegenstand von Arbeiten waren, wie auch jene Grundstücke, die
 Arbeiten notwendig machten.
+
 Art. 14
 Dringliche Massnahmen
 1 Im Falle einer unmittelbaren Gefahr trifft die Gemeinde die den
@@ -249,10 +249,12 @@ verteuern.
 Anlagen verursachten Kostenüberschuss nicht übersteigen.
 Art. 19
 Beschluss zur Bildung eines Wasserbauunternehmens
-1 Die Bildung eines Wasserbauunternehmens wird nach Anhören der
+Die Bildung eines Wasserbauunternehmens wird nach Anhören der
 Gemeinden vom Staatsrat beschlossen.
 2 Die Gemeinden, die Eigentümer und andere interessierte Dritte können
 dem Staatsrat die Bildung eines Wasserbauunternehmens vorschlagen.
+1
+
 Art. 20
 Rechtspersönlichkeit
 Der Entscheid zur Bildung eines Wasserbauunternehmens verleiht diesem
@@ -273,6 +275,7 @@ Gemeinderates vertreten.
 4 Die Kommission ist mit der Ausführung der Aufgaben betraut, welche
 dem Wasserbauunternehmen obliegen, unter Vorbehalt der der
 Schätzungskommission übertragenen Kompetenzen.
+
 Art. 22
 b) Klassifikationskommission
 1 Der Staatsrat bestellt eine Klassifikationskommission von drei bis fünf
@@ -340,6 +343,7 @@ Wasserbau – G
 
 werden durch die Anmerkung «Korrektion von Wasserläufen» kostenlos
 vermerkt.
+
 Art. 27
 Teilung von Grundstücken
 1 Bei der Teilung von Grundstücken wird der darauf lastende
@@ -385,6 +389,7 @@ Wasserbau – G
 
 Gemeinden oder Eigentümer. In jedem Fall sind die Gemeinden
 anzuhören.
+
 Art. 31
 Kosten des Vorprojekts
 1
@@ -527,6 +532,7 @@ Wasserbau – G
 
 die Naturgewalten, der Art des Wasserlaufes und den Schwierigkeiten der
 Finanzierung der Arbeiten festgelegt.
+
 Art. 41bis B. Andere Erhaltungsarbeiten
 Der Staat kann die andern Erhaltungsarbeiten zum Höchstsatz von 20 %
 subventionieren, sofern diese nach einem Gesamtplan und auf
@@ -535,10 +541,10 @@ Art. 42
 
 Subventionsberechtigte Mindestkosten / Zuständigkeit des
 Staatsrates
-1 Die Mindestkosten der subventionsberechtigten Arbeiten werden durch
-Dekret des Grossen Rates festgelegt.
-2 Der Grosse Rat setzt ebenfalls durch Dekret den Betrag fest, unter
-welchem der Beitrag vom Staatsrat gewährt wird.
+1 Die Mindestkosten der subventionsberechtigten Arbeiten werden vom
+Grossen Rat in einer Parlamentsverordnung festgelegt.
+2 Der Grosse Rat setzt ebenfalls in einer Parlamentsverordnung den Betrag
+fest, unterhalb dem der Staatsrat für die Gewährung zuständig ist.
 Art. 43
 Beteiligung der Gemeinde
 1 Übersteigen die Kosten der Erhaltungs- und Ausbauarbeiten die
@@ -668,6 +674,7 @@ Wasserbau – G
 
 Die Molen, Dämme, Bauwerke und Arbeiten zur Sicherung der
 Schiffbarkeit der Wasserwege sind den Häfen gleichgestellt.
+
 Art. 51
 Vorbehalt der interkantonalen Vereinbarungen
 Die interkantonalen Vereinbarungen über die Erneuerung und die
@@ -778,21 +785,26 @@ Bestimmungen
 dieses
 Gesetzes
 oder
-dessen
-Ausführungsbestimmungen zuwiderhandelt, wird mit einer Busse von 20
+den
+Ausführungsbestimmungen zuwiderhandelt, wird mit einer Busse von 50
 bis 10 000 Franken bestraft.
 2 Anstifter und Mittäter sind ebenfalls strafbar.
-3 Wurde die Widerhandlung durch eine juristische Person, eine Kollektivoder Kommanditgesellschaft begangen, so wird die Busse über jene
-Personen verhängt, die in ihrem Namen gehandelt haben oder hätten
-handeln müssen.
+3…
 4 Alle anderen Bestimmungen sowohl des Bundes- wie des kantonalen
 Rechtes bleiben vorbehalten.
 Art. 64
 Verfahren
-1 Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
+Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
 ausgesprochen.
 2 Die Pflicht zur Wiedergutmachung des angerichteten Schadens bleibt in
 jedem Fall vorbehalten.
+
+1
+
+KAPITEL V
+Übergangs- und Schlussbestimmungen
+Art. 65
+...
 
 17
 
@@ -800,10 +812,6 @@ jedem Fall vorbehalten.
 
 Wasserbau – G
 
-KAPITEL V
-Übergangs- und Schlussbestimmungen
-Art. 65
-...
 Art. 66
 Ausserkraftsetzung
 Alle diesem Gesetze entgegenstehenden Bestimmungen sind aufgehoben,

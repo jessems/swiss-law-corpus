@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "743.0.1"
 title: "Gesetz über den Wasserbau"
 lang: "fr"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/19087/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4429"
 format: "pdf"
 ---
@@ -46,11 +46,11 @@ Service) .
 Aménagement des eaux – L
 1) Actuellement :
 
+constructions.
+
 743.0.1
 
 Direction de l’aménagement, de l’environnement et des
-
-constructions.
 
 CHAPITRE II
 Conservation et aménagement des cours d’eau et des lacs
@@ -146,6 +146,7 @@ Conseil d’Etat, des travaux prévus à l’article 8, en lieu et place d’une
 entreprise d’endiguement. Dans ce cas, les articles 17, 18, 22 à 29 sont
 applicables, le conseil communal exerçant les fonctions de la commission
 exécutive.
+
 Art. 10bis Compétences de l’entreprise d’améliorations foncières
 1 Lorsque les travaux d’aménagement et de conservation de cours d’eau se
 révèlent nécessaires dans un périmètre d’améliorations foncières, le
@@ -189,7 +190,6 @@ Aménagement des eaux – L
 
 d’endiguement.
 3 A défaut d’une prise en charge par l’Etablissement cantonal d’assurance
-
 des bâtiments ou par un tiers, les frais d’intervention sont réglés par la
 commune qui peut les répartir, en tout ou partie, entre les propriétaires
 touchés. ...
@@ -233,6 +233,7 @@ Aménagement des eaux – L
 2 Dans ce dernier cas, la contribution de périmètre ne peut dépasser le
 
 surcroît de dépenses occasionnées par les ouvrages et installations.
+
 Art. 19
 Décision de constitution d’une entreprise d’endiguement
 1 La constitution d’une entreprise d’endiguement est décidée par le Conseil
@@ -257,6 +258,7 @@ administrative communale.
 4 La commission est chargée de l’exécution des tâches qui incombent à
 l’entreprise d’endiguement, sous réserve des compétences dévolues à la
 commission de classification.
+
 Art. 22
 b) Commission de classification
 1 Le Conseil d’Etat nomme une commission de classification de trois à
@@ -281,8 +283,9 @@ Aménagement des eaux – L
 
 chaque commune touchée par le périmètre et à la préfecture.
 3 L’avis d’enquête est publié par une insertion dans la Feuille officielle.
-4 La commission exécutive informe les intéressés de la mise à l’enquête par
-une lettre recommandée.
+4 La commission exécutive informe les intéressés de la mise à l’enquête
+par une lettre recommandée.
+
 Art. 24
 Opposition
 1 Pendant le délai d’enquête, tout intéressé peut déposer, par lettre
@@ -351,12 +354,9 @@ provisoire, établi par le Service.
 ou de propriétaires intéressés. Dans tous les cas, les communes sont
 entendues.
 Art. 31
-
 Frais de l’avant-projet
-
 1 Les frais de l’avant-projet sont à la charge de l’entreprise d’endiguement.
 2 Si l’avant-projet n’est pas suivi de l’établissement d’un projet, les frais en
-
 sont répartis par moitié entre l’Etat et les communes intéressées.
 3 Si l’établissement du projet est retardé, l’Etat et les communes intéressées
 font l’avance des frais de l’avant-projet dans la proportion indiquée cidessus.
@@ -458,6 +458,7 @@ Aménagement des eaux – L
 
 La mention est radiée d’office par le conservateur au moment de
 l’inscription du transfert de propriété.
+
 5. Coût des travaux
 Art. 40
 Charge des frais
@@ -480,16 +481,17 @@ maximal de 5 % du coût effectif des travaux.
 4 Le taux de la subvention complémentaire est fixé selon l’exposition aux
 forces de la nature, le caractère du cours d’eau et les difficultés de
 financement des travaux.
+
 Art. 41bis B. Autres travaux de conservation
 L’Etat peut subventionner au taux maximal de 20 % les autres travaux de
 conservation, pour autant que ceux-là soient exécutés selon un plan
 d’ensemble et de façon systématique et rationnelle.
 Art. 42
 Coût minimal subventionnable – Compétence du Conseil d’Etat
-Le coût minimal des travaux subventionnables est fixé par décret du
-Grand Conseil.
-2 Le Grand Conseil fixe, également par décret, le montant en dessous
-duquel la subvention est accordée par le Conseil d’Etat.
+Le coût minimal des travaux subventionnables est fixé par le Grand
+Conseil sous la forme d'une ordonnance parlementaire.
+2 Le Grand Conseil fixe, également par ordonnance parlementaire, le
+montant en dessous duquel la subvention est accordée par le Conseil d'Etat.
 1
 
 Art. 43
@@ -595,6 +597,7 @@ Aménagement des eaux – L
 totales de cours d’eau qui ne sont plus utilisées à leurs fins, la remise en
 état des lieux et le rétablissement du cours d’eau, selon les nécessités, en
 son emplacement antérieur.
+
 CHAPITRE III
 Installations, ouvrages pour la navigation
 1. Obligation de construire et de conserver
@@ -654,15 +657,15 @@ débarcadères prévus à l’article 50.
 Art. 57
 Subvention de l’Etat
 1 L’Etat peut subventionner le coût de ces travaux de construction et de
-reconstruction à un taux maximal de 50 % selon la classe de la commune et
-l’importance des travaux.
+reconstruction à un taux maximal de 50 % selon la classe de la commune
+et l’importance des travaux.
 2 Il peut subventionner, au même taux, les travaux importants de réfection
 dont le coût dépasse un montant fixé par le Conseil d’Etat.
 Art. 58
 Participation d’autres communes et de tiers
 Lorsqu’un port ou débarcadère prévu à l’article 50 représente un intérêt
-dûment établi pour d’autres communes ou entreprises privées ou publiques,
-celles-là sont appelées à participer financièrement aux frais de
+dûment établi pour d’autres communes ou entreprises privées ou
+publiques, celles-là sont appelées à participer financièrement aux frais de
 construction, de reconstruction et de réfections importantes. Ces
 participations sont fixées selon le degré d’intérêt. Pour les communes, il
 est en outre tenu compte de leur classe.
@@ -706,25 +709,21 @@ administratif.
 Art. 63
 Contraventions
 1 Celui qui contrevient aux prescriptions de la présente loi ou à ses
-dispositions d’exécution est passible d’une amende de 20 francs à 10 000
-francs.
+dispositions d’exécution est passible d’une amende de 50 à 10 000 francs.
 2 L’instigateur et le complice sont également punissables.
-3 Si l’infraction a été commise par une personne morale, une société en
-nom collectif ou en commandite, la sanction s’applique aux personnes qui
-ont agi ou auraient dû agir pour elle.
+3…
 4 Toutes autres dispositions tant fédérales que cantonales sont réservées.
-
+Art. 64
+Procédure
+1 L’amende est prononcée par le préfet conformément au code de
+procédure pénale.
+2 L’obligation de réparer le dommage causé est réservée dans tous les cas.
 16
 
 743.0.1
 
 Aménagement des eaux – L
 
-Art. 64
-Procédure
-1 L’amende est prononcée par le préfet conformément au code de
-procédure pénale.
-2 L’obligation de réparer le dommage causé est réservée dans tous les cas.
 CHAPITRE V
 Dispositions transitoires et finales
 Art. 65
@@ -756,9 +755,3 @@ Approbation
 Cette loi a été approuvée par le Conseil fédéral le 13.2.1976.
 
 17
-
-Aménagement des eaux – L
-
-743.0.1
-
-18
