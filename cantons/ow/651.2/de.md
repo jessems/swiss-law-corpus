@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.2"
 title: "Fischereigesetz"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/68700/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13411"
 format: "pdf"
 ---
@@ -28,13 +28,14 @@ Fischereihoheit
 Der Kanton ist, unter dem Vorbehalt nachgewiesener Sonderrechte,
 Inhaber des Fischereiregals.
 2
+
 Er vollzieht die Vorschriften der Bundesgesetzgebung über die Fischerei
 sowie jene interkantonaler Vereinbarungen über die Fischerei.
 3
 
-Der Kantonsrat kann durch Verordnung die Übertragung der
-fischereilichen Teilnutzung einzelner Seen an die Einwohnergemeinden, in
-deren Hoheitsgebiet sie liegen, vorsehen.
+Der Kantonsrat kann durch Verordnung die Übertragung der fischereilichen
+Teilnutzung einzelner Seen an die Einwohnergemeinden, in deren
+Hoheitsgebiet sie liegen, vorsehen.
 Art. 2
 
 Patentpflicht
@@ -92,14 +93,14 @@ Fischereigesetz
 
 651.2
 
-Bundesrecht oder interkantonale Bestimmungen anwendbar sind, mit Haft
-oder Busse bestraft. Strafbar sind insbesondere Verstösse gegen die
-Vorschriften über die zulässigen Fanggeräte und Fangmethoden, die
-Schontage und Schonzeiten, die Fangzahl sowie die Schutzvorschriften.
+Bundesrecht oder interkantonale Bestimmungen anwendbar sind, mit Busse
+bestraft. Strafbar sind insbesondere Verstösse gegen die Vorschriften über
+die zulässigen Fanggeräte und Fangmethoden, die Schontage und
+Schonzeiten, die Fangzahl sowie die Schutzvorschriften.5
 2
 
 Zuständigkeit und Verfahren richten sich nach dem Gesetz über die
-Gerichtsorganisation5 und der Strafprozessordnung6.
+Gerichtsorganisation6 und der Strafprozessordnung7.
 Art. 6
 
 Schadenersatz
@@ -113,15 +114,16 @@ die
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Fischerei
-vom 7. Dezember 19757 aufgehoben.
+vom 7. Dezember 19758 aufgehoben.
 Art. 8
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bund8, wann
-dieses Gesetz in Kraft tritt.9
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bund9, wann
+dieses Gesetz in Kraft tritt.10
 
 1
+
 2
 3
 4
@@ -130,13 +132,17 @@ dieses Gesetz in Kraft tritt.9
 7
 8
 9
+10
 
-LB XXIV, 423
+LB XXIV, 423; geändert durch das Einführungsgesetz zur Änderung des
+Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
 SR 923.0
-LB XIII, 1
+GDB 101
 Art. 131 EG zum ZGB, (LB V, 17)
-LB XIII, 185, XVIII, 132, XXI, 121, XXII, 193 und XXIV, 76
-LB XXIV, 181
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 9.)
+GDB 134.1
+GDB 320.11
 LB XV, 261
 Vom Eidgenössischen Departement des Innern am 7. November 1997 genehmigt
 Vom Regierungsrat auf 1. Januar 1998 in Kraft gesetzt
