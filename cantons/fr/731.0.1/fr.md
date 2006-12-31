@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.1"
 title: "Gesetz betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/18336/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4289"
 format: "pdf"
 ---
@@ -40,21 +40,19 @@ Art. 3
 Organes d’application
 Les autorités chargées de l’application de la loi sont :
 a) le Conseil d’Etat ;
-
+abis) la Direction en charge de la police du feu et de la protection contre les
+éléments naturels 1) (ci-après : la Direction compétente) ;
 1
 
 Police du feu – L
-
-731.0.1
-
-abis) la Direction en charge de la police du feu et de la protection contre les
-éléments naturels 1) (ci-après : la Direction compétente) ;
 1)
 
 b)
 c)
 d)
 e)
+
+731.0.1
 
 Actuellement : Direction de la sécurité et de la justice.
 
@@ -92,6 +90,7 @@ d) il ordonne les mesures de coordination entre les communes ;
 e) il ordonne les mesures de protection à prendre par des particuliers ;
 f) ...
 g) il statue dans les cas de contravention prévus par la loi.
+
 2
 
 Police du feu – L
@@ -170,7 +169,7 @@ rochers, de chutes de pierres, d’inondations, de hautes eaux et autres
 éléments naturels.
 Art. 12
 Prescriptions réglementaires
-1 Le règlement détermine les prescriptions régissant la construction,
+Le règlement détermine les prescriptions régissant la construction,
 l’équipement et l’utilisation des bâtiments et autres ouvrages ou
 installations nouveaux ou existants, en particulier en fonction du genre, de
 l’affectation et de l’importance de ceux-ci.
@@ -178,6 +177,8 @@ l’affectation et de l’importance de ceux-ci.
 a) la situation et l’accessibilité des bâtiments ;
 b) les matériaux, les parties de construction et les systèmes porteurs ;
 c) les compartiments coupe-feu ;
+1
+
 4
 
 Police du feu – L
@@ -229,8 +230,11 @@ Police du feu – L
 2 L’intéressé peut, dans les dix jours, recourir au préfet. Le recours n’a pas
 
 d’effet suspensif, sauf décision contraire de l’autorité.
-3 Le règlement cantonal fixe les prescriptions de détail concernant
+Le règlement cantonal fixe les prescriptions de détail concernant
 l’interdiction de faire du feu.
+
+3
+
 Art. 25
 Travaux d’amélioration et de consolidation des bâtiments
 1 A la requête de la commune ou de l’Etablissement, le préfet peut
@@ -365,8 +369,11 @@ d’exécution.
 3 Le maître ramoneur fournit à l’Etablissement une copie du contrat
 d’assurance.
 Art. 32
+
 Tarif de ramonage
+
 1 Le Conseil d’Etat fixe le tarif de ramonage après avoir pris l’avis de
+
 l’Etablissement. L’Association des maîtres ramoneurs du canton de
 Fribourg est consultée.
 2 Les factures de ramonage sont sujettes à réclamation, dans les vingt
@@ -551,25 +558,21 @@ n’est pas ou n’est qu’insuffisamment couverte par la commune.
 CHAPITRE Vbis
 Voies de droit
 Art. 49a
-Les décisions prises en application de la présente loi sont sujettes à
+1 Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
 2 Les articles 24 al. 2 et 32 al. 2 sont réservés.
-1
-
 CHAPITRE VI
 Dispositions pénales
 Art. 50
 Contraventions
-1 Est puni d’une amende de 20 à 2000 francs celui qui contrevient aux
+1 Est puni d’une amende de 50 à 2000 francs celui qui contrevient aux
 prescriptions de la présente loi ou des dispositions d’exécution.
-2 Est puni d’une amende de 20 à 500 francs celui qui refuse de servir dans
+2 Est puni d’une amende de 50 à 500 francs celui qui refuse de servir dans
 un corps de sapeurs-pompiers.
 3 L’instigateur et le complice sont punissables comme l’auteur de
 l’infraction.
-4 Si l’infraction a été commise par une personne morale, une société en
-nom collectif ou en commandite, les sanctions pénales s’appliquent aux
-personnes qui ont agi ou auraient dû agir par elle.
+4…
 Art. 51
 Procédure
 L’amende est prononcée par le préfet conformément au code de procédure
