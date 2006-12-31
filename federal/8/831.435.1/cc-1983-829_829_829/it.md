@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/829_829_829"
 title: "Ordinanza del 29 giugno 1983 concernente la vigilanza sugli istituti di previdenza e la loro registrazione (OPP1)"
 short: "OPP 1"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/829_829_829/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-829_829_829-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/829_829_829/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-829_829_829-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di previdenza e la loro registrazione
 831.435.1
 
 (OPP 1)
-del 29 giugno 1983 (Stato 23 novembre 2004)
+del 29 giugno 1983 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 97 della legge federale del 25 giugno 19821 sulla previdenza
@@ -53,7 +53,9 @@ RU 1983 829
 1
 RS 831.40
 2
-RS 961.01
+[RU 1978 1837, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2, 1993
+3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all n. 28, 2003 232, 2004 1677 all. n. 4
+2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la LF del del 17 dic. 2004 sulla sorveglianza degli assicuratori (RS 961.01).
 
 1
 
@@ -140,17 +142,15 @@ Art. 4a8
 
 831.435.1
 
-Ricorso di diritto amministrativo
+Ricorso e comunicazione della decisione
 
 1 Le decisioni dei tribunali cantonali giusta gli articoli 73 capoverso 1 LPP o 89bis
 
-capoverso 6 del Codice civile svizzero9 e le decisioni della commissione federale di
-ricorso giusta l’articolo 74 capoverso 2 LPP devono essere comunicate gratuitamente
-e senza indugio all’Ufficio federale delle assicurazioni sociali.
-2 L’Ufficio federale delle assicurazioni sociali è legittimato a interporre ricorso di
-diritto amministrativo al Tribunale federale delle assicurazioni contro le decisioni dei
-tribunali cantonali (art. 73 LPP) e al Tribunale federale contro le decisioni della
-commissione federale di ricorso (art. 74 LPP).
+capoverso 6 del Codice civile9 e le decisioni del Tribunale amministrativo federale
+concernenti l’ambito della previdenza professionale devono essere comunicate
+gratuitamente e senza indugio all’Ufficio federale delle assicurazioni sociali.
+2 L’Ufficio federale delle assicurazioni sociali è legittimato a interporre ricorso al
+Tribunale federale contro le decisioni dei tribunali cantonali e del Tribunale amministrativo federale.
 
 Art. 4b10
 
@@ -169,6 +169,7 @@ Condizioni per la registrazione
 Gli istituti di previdenza che vogliono farsi registrare devono dimostrare che:
 
 8
+
 9
 10
 11
@@ -193,11 +194,14 @@ i principi dell’organizzazione interna e la loro adeguatezza in relazione
 all’attività pianificata, in particolare anche il sistema di controllo interno e i
 punti principali delle attività pianificate.
 
-Introdotto dal n. I dell’O del 18 ago 1993, in vigore dal 1° gen. 1994 (RU 1993 2475).
+Introdotto dal n. I dell’O del 18 ago 1993 (RU 1993 2475). Nuovo testo giusta il n. II 94
+dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale
+alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007
+(RU 2006 4705).
 RS 210
-Introdotto dal il n. 3 dell’all. all’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+Introdotto dal n. 3 dell’all. all’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
-Abrogato dal n. 3 dell’all. all’O del 118 ago. 2004, con effetto dal 1° gen. 2005
+Abrogato dal n. 3 dell’all. all’O del 18 ago. 2004, con effetto dal 1° gen. 2005
 (RU 2004 4279 4653).
 Nuovo testo giusta il n. 3 dell’all. all’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
@@ -274,7 +278,7 @@ comunica all’autorità di vigilanza i datori di lavoro affiliati.17
 
 Nuovo testo giusta il n. 3 dell’all. all’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
-Introdotto dal il n. 3 dell’all. all’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+Introdotto dal n. 3 dell’all. all’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
 Abrogati dal n. 3 dell’all. all’O del 18 ago. 2004, con effetto dal 1° gen. 2005
 (RU 2004 4279 4653).
