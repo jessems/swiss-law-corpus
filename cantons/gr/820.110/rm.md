@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "rm"
-version: "2002-09-01"
-source: "https://www.lexfind.ch/tolv/41323/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41326/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -14,17 +14,19 @@ sa basond sin l’art. 57 da la lescha introductiva davart la protecziun da l’
 da l’ambient, LCPAmb) dals 2 da december 2001 1
 relaschada da la regenza ils 13 d’avust 2002
 I.
-Art.
 
 Disposiziuns generalas
+
+Art.
+
 1
 
 Cumpetenza
 
-1 Il departament cumpetent per la protecziun da l’ambient è il departament d’educaziun, cultura e protecziun da
+1 Il departament cumpetent per la protecziun da l'ambient è il departament d'educaziun, cultura e protecziun da l'ambient.
+2
 
-l’ambient.
-2 Il post spezialisà per la protecziun da l’ambient è l’uffizi per l’ambient.
+2 Il post spezialisà per la protecziun da l'ambient è l'uffizi per la natira e l'ambient.
 
 Art.
 
@@ -58,7 +60,7 @@ reconstituziun dal stadi legal e fa valair quel.
 3 En connex cun stadis illegals che violeschan il medem mument la legislaziun davart la protecziun da l’ambient e la
 
 legislaziun davart la planisaziun dal territori, sa drizza la reconstituziun dal stadi legal tenor la lescha davart la
-planisaziun dal territori per il chantun Grischun 2), premess ch’igl existia en emprima lingia ina cuntravenziun cunter il
+planisaziun dal territori per il chantun Grischun 3 , premess ch’igl existia en emprima lingia ina cuntravenziun cunter il
 dretg da construcziun e da planisaziun. Sche la cuntravenziun pertutga per gronda part prescripziuns davart la
 protecziun da l’ambient, vegn la reconstituziun ordinada e fatga valair da l’autoritad cumpetenta tenor la legislaziun
 davart la protecziun da l’ambient. En cas da dubi sa cunvegnan las autoritads probablamain cumpetentas davart la
@@ -214,7 +216,7 @@ Art.
 
 1 Avant che l’autoritad communala cumpetenta concedia, en connex cun la sanaziun d’in stabiliment existent stabel che
 
-chaschuna canera facilitaziuns en il senn da l’art. 14 da l’ordinaziun davart la protecziun cunter canera 3 , expona ella
+chaschuna canera facilitaziuns en il senn da l’art. 14 da l’ordinaziun davart la protecziun cunter canera 4 , expona ella
 publicamain ils documents en la vischnanca.
 2 La procedura d’exposiziun sa drizza tenor las prescripziuns davart l’exposiziun da dumondas da construcziun. Durant
 
@@ -250,7 +252,7 @@ Substanzas privlusas per l’ambient
 
 Execuziun da l’ordinaziun davart las substanzas
 
-La regenza regla las cumpetenzas per l’execuziun da l’ordinaziun davart las substanzas 4 tras las autoritads
+La regenza regla las cumpetenzas per l’execuziun da l’ordinaziun davart las substanzas 5 tras las autoritads
 chantunalas en in conclus separà.
 IV.
 Art.
@@ -288,7 +290,7 @@ Art.
 Vehichels ord diever
 1. noziuns
 
-1 Sco vehichels valan vehichels a motor en il senn da la lescha federala davart il traffic sin via 5 sco er vehichels betg
+1 Sco vehichels valan vehichels a motor en il senn da la lescha federala davart il traffic sin via 6 sco er vehichels betg
 
 motorisads sco velos e chars annexs.
 2 Sco vehichels ord diever valan vehichels che na vegnan constantamain betg pli duvrads confurm a lur intent. Vehichels
@@ -308,8 +310,8 @@ adequat. Sche la vischnanca na s’occupa betg da la chaussa, succeda l’invita
 2 Sch’i na vegn betg dà suatientscha a l’invitaziun, infurmescha la vischnanca il post spezialisà. Quel fixescha in davos
 
 termin per l’allontanament cun smanatschar il medem mument in chasti ed ina execuziun d’uffizi sin donn e cust da la
-
 possessura u dal possessur. Suenter ch’il termin è scrudà senza ch’i saja vegnì fatg diever dad el, ordinescha il post
+
 spezialisà l’execuziun d’uffizi ed adossescha ils custs a la possessura u al possessur.
 3 Sch’ins na po betg eruir la possessura u il possessur u sch’els èn insolvents, vegnan ils custs adossads a la
 
@@ -344,7 +346,7 @@ intervenziuns en bains immobigliars ch’èn menziunads en il cataster dals lieu
 2 Sch’in lieu menziunà en il cataster è pertutgà, suttametta l’autoritad da construcziun la dumonda al post spezialisà,
 
 avant ch’ella l’expona publicamain. Questa autoritad examinescha aifer trais emnas, sch’ils documents per giuditgar il
-project tenor l’artitgel 3 da l’ordinaziun davart deponias veglias 6 èn suffizients. Sch’ins basegna ulteriuras indicaziuns,
+project tenor l’artitgel 3 da l’ordinaziun davart deponias veglias 7 èn suffizients. Sch’ins basegna ulteriuras indicaziuns,
 rinviescha la vischnanca la dumonda da construcziun per la cumplettaziun.
 3 Il consentiment dal post spezialisà per la permissiun da construcziun succeda tenor ils artitgels 33 e 34.
 
@@ -581,7 +583,7 @@ Approvaziun da la permissiun da construcziun
 
 1 Sche la concessiun d’ina permissiun da construcziun communala dovra il consentiment dal post spezialisà (artitgel 13
 
-alinea 1, artitgel 25 alinea 2, artitgel 42 alinea 2, artitgel 48 alinea 1 ed artitgel 52 alinea 2 LCPAmb 7 ), consegna la
+alinea 1, artitgel 25 alinea 2, artitgel 42 alinea 2, artitgel 48 alinea 1 ed artitgel 52 alinea 2 LCPAmb 8 ), consegna la
 vischnanca suenter il retschaviment da la dumonda ils documents da la dumonda da construcziun sco er ils ulteriurs
 documents necessaris al post spezialisà. Resalvà resta l’artitgel 22.
 2 Eventualas protestas encunter l’intenziun ston er vegnir consegnadas al post spezialisà, sche quellas pertutgan
@@ -608,6 +610,7 @@ construcziun.
 
 legislaziun per protecziun da las auas u per protecziun da l’ambient da la confederaziun, po il consentiment vegnir
 consegnà en quella pemissiun.
+
 Art.
 
 35
@@ -620,7 +623,7 @@ necessaris la vischnanca.
 2 La procedura per la concessiun da la permissiun sa drizza tenor las prescripziuns per la concessiun da permissiun
 
 legalas da la protecziun da las auas che stattan en connex cun ina dumonda da construcziun, tenor l’ordinaziun
-chantunala davart la protecziun da las auas 8 .
+chantunala davart la protecziun da las auas 9 .
 Art.
 
 36
@@ -631,7 +634,7 @@ Dumondas per ina permissiun da manaschi per in stabiliment per dismetter il rume
 documents da dumonda necessaris a la vischnanca per las transmetter al post spezalisà.
 2 Il post spezialisà consegna la permissiun da manaschi, sche la dismessa da rument adattada a l’ambient è garantida
 
-sin fundament d’in concept davart las mesiras tecnicas ed organisatorias tar il manaschi dal stabiliment e sche las
+sin fundament d’in concept davart las mesiras tecnicas ed organisatoricas tar il manaschi dal stabiliment e sche las
 pretensiuns legalas èn vegnidas observadas.
 VII.
 
@@ -675,9 +678,9 @@ Art.
 
 Entrada en vigur
 
-1 Quest’ordinaziun entra en vigur 9 cun la lescha introductiva da la lescha federala davart la protecziun da l’ambient
+1 Quest’ordinaziun entra en vigur 10 cun la lescha introductiva da la lescha federala davart la protecziun da l’ambient
 
-(lescha chantunala davart la protecziun da l’ambient LCPAmb dals 2 da december 2001 10 .
+(lescha chantunala davart la protecziun da l’ambient LCPAmb dals 2 da december 2001 11 .
 Agiunta 1: Stabiliments da mastergn e d’industria (art. 4 al. 1 lit. f)
 L’enumeraziun suandanta n’è betg a la fin. Ulteriurs stabiliments, dals quals ins sto spetgar emissiuns d’ina sumeglianta
 sort e d’ina sumeglianta dimensiun, dovran er il consentiment dal post spezialisà e ston er vegnir annunziads a quel.
@@ -706,10 +709,7 @@ ufficina da splaunar
 scrinaria
 ufficinas d’empizzida e da polier
 
-elavuraziun da materia
-artificiala
-
-ufficina da surtratgas da pulvra
+elavuraziun da materia artificiala ufficina da surtratgas da pulvra
 ufficinas d’injecziuns da plastic
 stabiliment per producir materia artificiala u rauba da
 gumma
@@ -741,8 +741,8 @@ energia
 
 stabiliments per producir biogas, gas da serenera e
 raubas sumegliantas
-stabiliments per l’utilisaziun energetica da biogas, da gas
-da serenera e raubas sumegliantas
+stabiliments per l’utilisaziun energetica da biogas, da
+gas da serenera e raubas sumegliantas
 
 allontanament dal rument
 
@@ -750,8 +750,8 @@ stabiliment per dismetter rument
 
 commerzi
 
-stabiliments per il commerzi cun ieli da stgaudar, diesel,
-benzin u gas liquid
+stabiliments per il commerzi cun ieli da stgaudar,
+diesel, benzin u gas liquid
 tancadi
 stabiliments per transtgargiar rauba che fa pulvra
 
@@ -785,36 +785,40 @@ DG 820.100
 
 2
 
-DG 801.100
+versiun tenor l'agiunta 2 OORA; CUL 2006, FUC 4301; entrà en vigur il 1. da schaner 2007
 
 3
 
-CS 814.41
+DG 801.100
 
 4
 
-CS 814.013
+CS 814.41
 
 5
 
-CS 741.01
+CS 814.013
 
 6
 
-CS 814.680
+CS 741.01
 
 7
 
-DG 820.100
+CS 814.680
 
 8
 
-DG 815.200
+DG 820.100
 
 9
 
-DG 820.100 messa en vigur cun CR dals 13 d’avust 2002 per il 1. da settember 2002.
+DG 815.200
 
 10
+
+DG 820.100 messa en vigur cun CR dals 13 d’avust 2002 per il 1. da settember 2002.
+
+11
 
 DG 820.100

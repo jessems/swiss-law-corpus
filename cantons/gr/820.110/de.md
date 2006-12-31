@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "de"
-version: "2002-09-01"
-source: "https://www.lexfind.ch/tolv/41323/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -14,15 +14,19 @@ Gestützt auf Art. 57 des Einführungsgesetzes über den Umweltschutz (Kantonale
 Dezember 2001 1
 vom der Regierung erlassen am 13. August 2002
 I.
-Art.
 
 Allgemeine Bestimmungen
+
+Art.
+
 1
 
 Zuständigkeit
 
 1 Zuständiges Departement für den Umweltschutz ist das Erziehungs-, Kultur- und Umweltschutzdepartement.
-2 Fachstelle für den Umweltschutz ist das Amt für Umwelt.
+2
+
+2 Fachstelle für den Umweltschutz ist das Amt für Natur und Umwelt.
 
 Art.
 
@@ -56,7 +60,7 @@ Wiederherstellung des rechtmässigen Zustandes an und setzt sie durch.
 3 Bei vorschriftswidrigen Zuständen, die gleichzeitig die Umweltschutzgesetzgebung und die
 
 Raumplanungsgesetzgebung verletzen, richtet sich die Wiederherstellung des rechtmässigen Zustandes nach dem
-kantonalen Raumplanungsgesetz 2 , sofern in erster Linie ein Verstoss gegen das Bau- und Planungsrecht vorliegt.
+kantonalen Raumplanungsgesetz 3 , sofern in erster Linie ein Verstoss gegen das Bau- und Planungsrecht vorliegt.
 Betrifft der Verstoss überwiegend Vorschriften zum Schutz der Umwelt, wird die Wiederherstellung von der gemäss
 Umweltschutzgesetzgebung zuständigen Behörde angeordnet und durchgesetzt. In Zweifelsfällen einigen sich die
 möglicherweise zuständigen Behörden über die Zuständigkeit.
@@ -209,7 +213,7 @@ Art.
 
 1 Bevor die zuständige kommunale Behörde bei der Sanierung einer lärmverursachenden bestehenden ortsfesten
 
-Anlage Erleichterungen gemäss Artikel 14 der Lärmschutz-Verordnung 3 gewährt, legt sie die Unterlagen in der
+Anlage Erleichterungen gemäss Artikel 14 der Lärmschutz-Verordnung 4 gewährt, legt sie die Unterlagen in der
 Gemeinde öffentlich auf.
 
 2 Das Auflageverfahren richtet sich nach den Vorschriften über die Auflage von Baugesuchen. Während der öffentlichen
@@ -246,7 +250,7 @@ Umweltgefährdende Stoffe
 
 Vollzug der Stoffverordnung
 
-Die Regierung regelt die Zuständigkeiten für den Vollzug der Stoffverordnung 4 durch die kantonalen Behörden in einem
+Die Regierung regelt die Zuständigkeiten für den Vollzug der Stoffverordnung 5 durch die kantonalen Behörden in einem
 separaten Beschluss.
 IV.
 
@@ -273,11 +277,11 @@ Baubewilligung.
 
 Art.
 
-17
+17 6
 
 Getränkeverpackungen
 
-Das Kantonale Labor und Lebensmittelkontrolle Graubünden vollzieht die Artikel 4 - 6 der Verordnung über
+Das Amt für Lebensmittelsicherheit und Tiergesundheit vollzieht die Artikel 4 - 6 der Verordnung über
 Getränkeverpackungen.
 Art.
 
@@ -286,7 +290,7 @@ Art.
 Ausgediente Fahrzeuge
 1. Begriffe
 
-1 Als Fahrzeuge gelten Motorfahrzeuge im Sinne des Bundesgesetzes über den Strassenverkehr 5 sowie nicht
+1 Als Fahrzeuge gelten Motorfahrzeuge im Sinne des Bundesgesetzes über den Strassenverkehr 7 sowie nicht
 
 motorbetriebene Fahrzeuge wie Fahrräder und Anhänger.
 2 Als ausgedient gelten Fahrzeuge, die dauernd nicht mehr bestimmungsgemäss verwendet werden. Nicht mehr
@@ -342,7 +346,7 @@ belasteten Standorte aufgeführt sind, verbunden sind.
 2 Ist ein im Kataster aufgeführter Standort betroffen, unterbreitet die Baubehörde das Gesuch der Fachstelle, bevor sie
 
 es öffentlich auflegt. Diese prüft innert drei Wochen, ob die Unterlagen für die Beurteilung des Vorhabens gemäss Artikel
-3 der Altlasten-Verordnung 6 genügen. Sind zusätzliche Angaben erforderlich, weist die Gemeinde das Baugesuch zur
+3 der Altlasten-Verordnung 8 genügen. Sind zusätzliche Angaben erforderlich, weist die Gemeinde das Baugesuch zur
 Ergänzung zurück.
 3 Die Zustimmung der Fachstelle zur Baubewilligung erfolgt gemäss den Artikeln 33 und 34.
 
@@ -529,37 +533,26 @@ Abstufung nach Finanzkraft, Zuständigkeit, Beitragsverfahren
 Finanzkraft der Gemeinden wie folgt abgestuft:
 Finanzkraftgruppe 1:
 
-8
-
-Prozent
+8 Prozent
 
 Finanzkraftgruppe 2:
 
-16
-
-Prozent
+16 Prozent
 
 Finanzkraftgruppe 3:
 
-24
-
-Prozent
+24 Prozent
 
 Finanzkraftgruppe 4:
 
-32
-
-Prozent
+32 Prozent
 
 Finanzkraftgruppe 5:
 
-40
+40 Prozent
 
-Prozent
+2 Zuständigkeit und Beitragsverfahren richten sich nach den Artikeln 16 - 20 der Beitragsverordnung.
 
-2 Zuständigkeit und Beitragsverfahren richten sich nach den Artikeln
-
-16 - 20 der Beitragsverordnung.
 VI.
 Art.
 
@@ -579,16 +572,16 @@ des Bundes betreffen.
 Ergebnis ihrer Beurteilung der Gemeinde mit; wenn nötig beantragt sie Auflagen und Bedingungen.
 Art.
 
-32
+32 9
 
 2. Ausserhalb der Bauzone
 
-1 Bei Bauten und Anlagen ausserhalb von Bauzonen, die der Prüfung des Departementes des Innern und der
+1 Bei Bauten und Anlagen ausserhalb von Bauzonen, die der Prüfung des Departementes für Volkswirtschaft und
 
-Volkswirtschaft (BAB-Verfügung) bedürfen, erfolgt die Anhörung der Fachstelle im Rahmen des BAB-Verfahrens.
-2 Das Departement des Innern und der Volkswirtschaft übermittelt die Beurteilung der Fachstelle zusammen mit der
+Soziales (BAB-Verfügung) bedürfen, erfolgt die Anhörung der Fachstelle im Rahmen des BAB-Verfahrens.
+2 Das Departement für Volkswirtschaft und Soziales übermittelt die Beurteilung der Fachstelle zusammen mit der BAB-
 
-BAB-Verfügung der Gemeinde.
+Verfügung der Gemeinde.
 Art.
 
 33
@@ -598,13 +591,15 @@ Zustimmung zur Baubewilligung
 
 1 Bedarf die Erteilung einer kommunalen Baubewilligung der Zustimmung der Fachstelle (Artikel 13 Absatz 1, Artikel 25
 
-Abs. 2, Artikel 42 Absatz 2, Artikel 48 Abs. 1 und Artikel 52 Absatz 2 KUSG 7 ), stellt die Gemeinde der Fachstelle die
+Abs. 2, Artikel 42 Absatz 2, Artikel 48 Abs. 1 und Artikel 52 Absatz 2 KUSG 10 ), stellt die Gemeinde der Fachstelle die
 Baugesuchsunterlagen sowie die weiteren erforderlichen Unterlagen nach Gesuchseingang zu. Vorbehalten ist
 Artikel 22.
 2 Allfällige Einsprachen gegen das Vorhaben sind der Fachstelle ebenfalls zuzustellen, sofern sie die Anwendung der
 
 Umweltschutz- oder der Gewässerschutzgesetzgebung des Bundes betreffen.
-3 Ist zusätzlich eine BAB-Verfügung notwendig, sind die Unterlagen über das Amt für Raumplanung einzureichen.
+3
+
+11 Ist zusätzlich eine BAB-Verfügung notwendig, sind die Unterlagen über das Amt für Raumentwicklung einzureichen.
 
 Art.
 
@@ -633,7 +628,8 @@ der Gemeinde einzureichen.
 2 Das Verfahren für die Erteilung der Bewilligung richtet sich nach den Vorschriften für die Erteilung von
 
 gewässerschutzrechtlichen Bewilligungen, welche im Zusammenhang mit einem Baugesuch stehen, gemäss der
-kantonalen Gewässerschutzverordnung 8 .
+kantonalen Gewässerschutzverordnung 12 .
+
 Art.
 
 36
@@ -691,7 +687,7 @@ In-Kraft-Treten
 
 1 Diese Verordnung tritt mit dem Einführungsgesetz zum Bundesgesetz über den Umweltschutz (Kantonales
 
-Umweltschutzgesetz, KUSG) vom 2. Dezember 2001 9 in Kraft 10 .
+Umweltschutzgesetz, KUSG) vom 2. Dezember 2001 13 in Kraft 14 .
 Anhang 1: Gewerbe- und Industrieanlagen (Art. 4 Abs. 1 Lit. f)
 Die nachfolgende Aufzählung ist nicht abschliessend. Weitere Anlagen, von denen Emissionen in ähnlicher Art
 und ähnlichem Umfang zu erwarten sind, bedürfen ebenfalls der Zustimmung der Fachstelle und sind dieser ebenfalls zu
@@ -700,8 +696,11 @@ Branche
 
 Art der Anlage bzw. des Betriebs
 
-Nahrungsmittelindustrie Fleischräucherei
+Nahrungsmittelindustrie
+
+Fleischräucherei
 Kaffeerösterei
+
 Landwirtschaft
 
 Grastrocknerei
@@ -722,11 +721,10 @@ Kunststoffverarbeitung
 
 Pulverbeschichtungswerk
 Spritzgusswerk
-Anlage zur Herstellung von
-Kunststoffen oder Gummiwaren
+Anlage zur Herstellung von Kunststoffen oder
+Gummiwaren
 
-Abbau und
-Verarbeitung von
+Abbau und Verarbeitung von
 Steinen und Erden
 
 Steinbruch
@@ -754,10 +752,9 @@ Grössere Baustellen
 
 Energie
 
-Anlagen zur Herstellung von
-Biogas, Klärgas und dgl.
-Anlagen zur energetische Nutzung
-von Biogas, Klärgas und dgl.
+Anlagen zur Herstellung von Biogas, Klärgas und dgl.
+Anlagen zur energetische Nutzung von Biogas, Klärgas
+und dgl.
 
 Abfallentsorgung
 
@@ -765,19 +762,18 @@ Abfallverbrennungsanlage
 
 Handel
 
-Anlagen zum Handel mit Heizöl,
-Diesel, Benzin oder Flüssiggas
+Anlagen zum Handel mit Heizöl, Diesel, Benzin oder
+Flüssiggas
 Tankstelle
-Anlagen für den Umschlag
-staubende Güter
+Anlagen für den Umschlag staubende Güter
 
 Dienstleistungen
 
 Pizzaofen
 Spritzwerke
 Reparaturwerkstätte für Autos
-Reparaturwerkstätte für andere
-Fahrzeuge oder Maschinen
+Reparaturwerkstätte für andere Fahrzeuge oder
+Maschinen
 Textilreinigung
 Tankreinigung
 Krematorium
@@ -787,8 +783,8 @@ Anhang 2: Tierhaltungsanlagen (Art. 4 Abs. 1 Lit. g)
 Innerhalb von Bauzonen
 Als Tierhaltungsanlagen, die erhebliche Luftverunreinigungen verursachen, gelten Anlagen zur Tierhaltung mit einer
 Kapazität für so viele Tiere, dass diese insgesamt eine Geruchsbelastung (GB) von mehr als 4 verursachen.
-
 Ausserhalb von Bauzonen
+
 Als Tierhaltungsanlagen, die erhebliche Luftverunreinigungen verursachen, gelten Anlagen zur Tierhaltung mit einer
 Kapazität für so viele Tiere, dass diese insgesamt eine Geruchsbelastung (GB) von mehr als 6 verursachen.
 Die Geruchsbelastung (GB) wird gemäss den geltenden Empfehlungen über Mindestabstände von Tierhaltungsbetrieben
@@ -801,36 +797,52 @@ BR 820.100
 
 2
 
-BR 801.100
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4301; am 1. Januar 2007 in Kraft getreten
 
 3
 
-SR 814.41
+BR 801.100
 
 4
 
-SR 814.013
+SR 814.41
 
 5
 
-SR 741.01
+SR 814.013
 
 6
 
-SR 814.680
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4301; am 1. Januar 2007 in Kraft getreten
 
 7
 
-BR 820.100
+SR 741.01
 
 8
 
-BR 815.200
+SR 814.680
 
 9
 
-BR 820.100
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4301; am 1. Januar 2007 in Kraft getreten
 
 10
+
+BR 820.100
+
+11
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+
+12
+
+BR 815.200
+
+13
+
+BR 820.100
+
+14
 
 Mit RB vom 13. August 2002 auf den 1. September 2002 in Kraft gesetzt.
