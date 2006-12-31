@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "6"
 title: "Vollziehungsverordnung zum Gesetz über die Niederlassung und den Aufenthalt"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/52108/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/52110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9824"
 format: "pdf"
 ---
@@ -53,18 +53,16 @@ Niederlassungsbewilligung der Heimatschein einzulegen.
 2
 
 § 4a 6
-1
 
 Die Gemeinden können die in Artikel 30 Absatz 1 der Verordnung über die eidgenössische Volkszählung
-7
-
 2000 vom 13. Januar 1999 7 aufgeführten Merkmale und Identifikatoren aus der Strukturerhebung der
 Schweiz in ihren Einwohnerregistern zur Nachführung, Korrektur und Harmonisierung der
 Einwohnerregister verwenden.
+1
 
 Informationen, die sich aus der Nachführung und der Korrektur der Einwohnerregister ergeben, dürfen
-gemäss Artikel 4 Absatz 4 des Bundesgesetzes über die eidgenössische Volkszählung vom 26. Juni 1998
-8 nicht als Grundlage für Verfügungen und Massnahmen zum Nachteil der betroffenen Personen verwendet
+gemäss Artikel 4 Absatz 4 des Bundesgesetzes über die eidgenössische Volkszählung vom 26. Juni 1998 8
+nicht als Grundlage für Verfügungen und Massnahmen zum Nachteil der betroffenen Personen verwendet
 werden.
 2
 
@@ -120,7 +118,7 @@ Geburtsdatum,
 k. zivilrechtliche Handlungsfähigkeit,
 l.
 
-Namen der Eltern, des Ehegatten und der Kinder,
+Namen der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder, 10
 
 m. Name des Arbeitgebers.
 
@@ -161,3 +159,74 @@ Luzern, 23. Dezember 1954
 Im Namen des Regierungsrates
 Der Schultheiss: Emmenegger
 Der Staatsschreiber: Düring
+
+* V XV 116
+1 SRL Nr. 5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 SRL Nr. 38
+3 Fassung des Ingresses gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 293).
+4 SRL Nr. 400
+5 SRL Nr. 10
+6 Eingefügt durch Änderung vom 19. Juni 2001, in Kraft seit dem 1. Juli 2001 (G 2001 166).
+7 SR 431.112.1
+8 SR 431.112
+9 Eingefügt durch Änderung vom 2. September 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 293).
+10 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+Tabelle der Änderungen der Vollziehungsverordnung zum Gesetz über das Niederlassungswesen
+vom 1. Dezember 1948, vom 23. Dezember 1954 (V XV 116)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+
+Änderung
+Änderung
+
+19. 6. 01
+2. 9. 03
+
+K 2001 1643
+—
+
+G 2001 166
+G 2003 293
+
+3.
+
+Änderung
+
+1. 12. 06
+
+—
+
+G 2006 377
+
+§ 4a
+Ingress
+§ 6a
+§ 6a
+
+eingefügt
+geändert
+eingefügt
+geändert
+
+1
