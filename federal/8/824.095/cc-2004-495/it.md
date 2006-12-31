@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Ordinanza del 30 giugno 2004 sul sistema d'informazione del servizio civile"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20040901-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul sistema d’informazione del servizio civile
 
 824.095
 
-del 30 giugno 2004 (Stato 10 agosto 2004)
+del 30 giugno 2004 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 80 capoverso 4 e 80a capoverso 4 della legge del 6 ottobre 19951
@@ -217,7 +217,8 @@ Art. 7
 
 Comunicazione di dati personali
 
-L’organo d’esecuzione comunica dati personali ai seguenti organi per gli scopi sottoelencati:
+L’organo d’esecuzione comunica dati personali ai seguenti organi per gli scopi
+sottoelencati:
 a.
 
 agli istituti d’impiego, per l’occupazione di persone soggette all’obbligo di
@@ -581,91 +582,19 @@ Organi interessati
 
 7
 
-Cognome
-
-Nome
-
-Indirizzo
-
-2
-
-3
-
-4
-
-9
-
-Numero di sistema del richiedente/ della persona soggetta
-all’obbligo di prestare servizio civile
-
-1
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-A
-
-Allegato
-(art. 6 cpv. 2)
-
-824.095
-
 8
 
 9
 
+9
+
+B
+
 A
+B
+
+A
+B
 
 A
 
@@ -673,11 +602,15 @@ A
 
 A
 
-A
+B
 
 A
 
+B
+
 A
+
+B
 
 A
 
@@ -698,14 +631,6 @@ A
 A
 
 B
-
-B
-
-B
-
-A
-
-A
 
 A
 
@@ -723,14 +648,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
 14 15
 
 16 = Assicurazione militare
@@ -739,11 +656,26 @@ A
 
 A
 
-A
-
-A
-
 16
+
+Aggiornato dal n. II 90 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione
+giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+
+Cognome
+
+2
+
+12
+
+Numero di sistema del richiedente/ della persona soggetta
+all’obbligo di prestare servizio civile
+
+1
+
+Allegato12
+(art. 6 cpv. 2)
+
+824.095
 
 10 = Servizio giuridico dell’organo d’esecuzione
 11 = Pianificazione delle audizioni
@@ -766,28 +698,32 @@ Dati personali nel sistema ZIVI+: utenti e diritto di trattamento
 
 Sistema d’informazione del servizio civile
 
+Stato civile
+
+Cantone d’origine
+
 Numero AVS
+
+7
+
+8
 
 9
 
 B
+
 B
 
 B
+
 B
+
 B
 B
 
 17 Documentazione completa alla ricezione della domanda
 
 18 Osservazioni relative alla sospensione
-
-19 Status al momento dell’ammissione: soggetto all’obbligo di
-prestare servizio militare, reclutando, membro di una comunità
-religiosa
-
-20 Riconsiderazione di una non entrata in materia o di un rigetto
-della domanda
 
 10
 
@@ -813,28 +749,29 @@ B
 richiedente/ la persona soggetta all’obbligo di prestare servizio
 civile
 
-2.Procedura d’ammissione
+2. Procedura d’ammissione
 
 B
-
-Cantone d’origine
-
-8
-
-B
-B
-
-B
-
-Stato civile
-
-7
-
-11 Campo annotazioni per informazioni e contatti
 
 Titolo
 
 6
+
+B
+
+B
+
+Data di nascita
+
+5
+
+B
+
+11 Campo annotazioni per informazioni e contatti
+
+Indirizzo
+
+4
 
 B
 
@@ -843,6 +780,10 @@ B
 A
 
 A
+
+B
+
+B
 
 B
 
@@ -895,6 +836,10 @@ B
 B
 
 3
+
+A
+
+A
 
 A
 
@@ -922,15 +867,43 @@ Organi interessati
 
 10 Attività professionali
 
-Data di nascita
+Nome
 
-5
+3
 
 Dati
 
 Prestazione di lavoro di pubblico interesse
 
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
 5
+
+B
+
+B
 
 B
 
@@ -974,39 +947,51 @@ B
 
 B
 
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
 7
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
-B
+A
 
 8
 
@@ -1075,7 +1060,6 @@ A
 A
 
 A
-A
 
 A
 
@@ -1101,29 +1085,9 @@ A
 
 A
 
-A
+B
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+B
 
 B
 
@@ -1174,7 +1138,11 @@ A
 A
 
 10 11 12 13
+
 A
+
+A
+
 A
 
 A
@@ -1226,59 +1194,51 @@ A
 A
 
 14 15
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 16
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 824.095
 
-A
+11
 
 B
+
+B
+
+31 Collaboratore responsabile delle iscrizioni
+
+B
+
+A
 
 30 Tipo di servizio della persona soggetta a prestare servizio civile, B
 della persona soggetta a prestare servizio civile astretta al lavoro,
 della persona astretta al lavoro o della persona che ha rifiutato il
 servizio d’avanzamento di sottufficiale
 
-31 Collaboratore responsabile delle iscrizioni
-B
-B
-B
-
-33 Numero di giorni supplementari di servizio prestati
-volontariamente
-
-34 Esonero dal servizio ai sensi dell’art. 13 LSC
-
-35 Foto formato passaporto per carta d’identità e biglietti FFS
-della persona soggetta all’obbligo di prestare servizio civile
-
-11
-
-B
-
 32 Status dei militari in ferma continuata
-
-B
 
 B
 
@@ -1327,14 +1287,13 @@ B
 
 B
 
-B
-
-B
-
 A
 
 B
 
+B
+
+B
 B
 
 B
@@ -1346,7 +1305,14 @@ B
 22 Data della ricezione della domanda d’ammissione e della
 documentazione complementare
 
+B
+
+20 Riconsiderazione di una non entrata in materia o di un rigetto
+della domanda
+
 2
+
+21 Questionario concernente la procedura d’ammissione
 
 B
 
@@ -1360,17 +1326,13 @@ A
 
 A
 
-A
-
-A
-
-A
-
 4
 
 Organi interessati
 
-21 Questionario concernente la procedura d’ammissione
+19 Status al momento dell’ammissione: soggetto all’obbligo di
+prestare servizio militare, reclutando, membro di una comunità
+religiosa
 
 Dati
 
@@ -1382,15 +1344,7 @@ A
 
 A
 
-A
-
 5
-
-B
-
-B
-
-B
 
 B
 
@@ -1424,9 +1378,11 @@ B
 
 B
 
-7
+B
 
-A
+B
+
+7
 
 A
 
@@ -1486,8 +1442,6 @@ A
 
 A
 
-A
-
 9
 
 A
@@ -1500,12 +1454,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
 B
 
 A
@@ -1522,11 +1470,9 @@ A
 
 A
 
-B
+A
 
-B
-
-B
+A
 
 B
 
@@ -1535,6 +1481,10 @@ B
 A
 
 B
+
+A
+
+A
 
 A
 
@@ -1588,11 +1538,9 @@ A
 
 A
 
+A
+
 14 15
-
-A
-
-A
 
 A
 
@@ -1603,6 +1551,8 @@ A
 16
 
 824.095
+
+2
 
 B
 B
@@ -1632,9 +1582,6 @@ B
 B
 A
 B
-B
-B
-B
 
 46 Indirizzo
 
@@ -1643,14 +1590,6 @@ B
 48 Numero di sistema
 
 49 Ambito d’attività dell’istituto d’impiego secondo l’art. 4 LSC
-
-50 Elenco dei capitolati d’onere e delle rispettive attività
-
-51 Dati interni: forma giuridica, valutazione finanziaria,
-aiuto finanziario, verifiche, status, descrizione, destinatario della
-decisione
-
-52 Dati necessari per il trattamento della domanda
 
 12
 
@@ -1661,10 +1600,20 @@ B
 4. Istituti richiedenti/ istituti d’impiego
 
 B
+B
 
 37 Riesame dell’idoneità al servizio militare
 
-2
+35 Foto formato passaporto per carta d’identità e biglietti FFS
+della persona soggetta all’obbligo di prestare servizio civile
+
+36 Osservazioni sulla persona soggetta a prestare servizio civile
+
+B
+B
+
+34 Esonero dal servizio ai sensi dell’art. 13 LSC
+
 B
 
 1
@@ -1687,13 +1636,13 @@ A
 
 A
 
+A
+
+A
+
+A
+
 4
-
-B A
-
-B A
-
-B A
 
 B A
 
@@ -1723,11 +1672,18 @@ B
 
 B
 
+B
+
+B
+
+B
+
 3
 
 Organi interessati
 
-36 Osservazioni sulla persona soggetta a prestare servizio civile
+33 Numero di giorni supplementari di servizio prestati
+volontariamente
 
 Dati
 
@@ -1735,16 +1691,12 @@ Prestazione di lavoro di pubblico interesse
 
 A
 
+A
+
 5
 
 B
 
-B
-
-B
-
-B
-
 A
 
 B
@@ -1758,6 +1710,12 @@ B
 B
 
 A
+
+B
+
+B
+
+B
 
 B
 
@@ -1861,12 +1819,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
 B
 
 A
@@ -1881,11 +1833,11 @@ A
 
 A
 
-B
+A
 
-B
+A
 
-B
+A
 
 B
 
@@ -1902,6 +1854,12 @@ B
 B
 
 A
+
+B
+
+B
+
+B
 
 B
 
@@ -1917,7 +1875,15 @@ B
 
 10 11 12 13
 
+A
+
+A
+
 14 15
+
+A
+
+A
 
 A
 
@@ -1929,37 +1895,22 @@ A
 
 824.095
 
-2
-
 B
 
 61 Incartamento con la documentazione completa concernente
 l’istituto d’impiego
 
 B
-
-68 Decisione della commissione di ricorso
-
-13
-
 B
-
-B
-
-65 Istituto che ha preso la decisione impugnata
-B
-
-B
-
-64 Dispositivo della decisione impugnata
-
-67 Parere della commissione d’ammissione
-
 B
 
 63 Oggetto d’impugnazione del ricorso
 
-66 Parere dell’organo d’esecuzione
+64 Dispositivo della decisione impugnata
+
+65 Istituto che ha preso la decisione impugnata
+
+13
 
 B
 
@@ -1982,31 +1933,40 @@ l’istituto d’impiego
 59 Dati concernenti le ispezioni
 
 B
+
+55 Decisione di riconoscimento
 B
+
+B
+
+54 Assoggettamento alla tassa
 
 57 Incartamento dell’istituto d’impiego con la documentazione
 completa
 
-55 Decisione di riconoscimento
+B
+
+53 Questionario
 
 56 Dati per la domanda di aiuto finanziario
 
 B
 B
 
-54 Assoggettamento alla tassa
+52 Dati necessari per il trattamento della domanda
 
+B
+
+51 Dati interni: forma giuridica, valutazione finanziaria,
+aiuto finanziario, verifiche, status, descrizione, destinatario della
+decisione
+
+2
 B
 
 1
 
 4
-
-B
-
-B
-
-B
 
 B
 
@@ -2034,11 +1994,17 @@ B A
 
 B A
 
+B A
+
+B A
+
+B A
+
 3
 
 Organi interessati
 
-53 Questionario
+50 Elenco dei capitolati d’onere e delle rispettive attività
 
 Dati
 
@@ -2068,7 +2034,7 @@ B
 
 B
 
-A
+B
 
 B
 
@@ -2149,6 +2115,7 @@ A
 A
 
 9
+
 A
 
 A
@@ -2197,11 +2164,11 @@ B
 
 B
 
-A
+B
 
-A
+B
 
-A
+B
 
 A
 
@@ -2222,19 +2189,18 @@ A
 
 A
 
-A
-
-A
-
-A
-
 14 15
 
 16
 
 824.095
 
-1
+B
+B
+
+67 Parere della commissione d’ammissione
+
+68 Decisione del Tribunale amministrativo federale
 
 B
 B
@@ -2247,7 +2213,7 @@ B
 
 73 Parere dell’organo d’esecuzione
 
-74 Decisione della commissione di ricorso
+74 Decisione del Tribunale amministrativo federale
 
 B
 B
@@ -2299,6 +2265,12 @@ B
 
 B
 
+B
+
+B
+
+B
+
 3
 
 75 Competenza del centro regionale per i membri della commissione B
@@ -2313,9 +2285,15 @@ B
 
 B
 
+2
+
 69 Ricorrente (persona soggetta all’obbligo di prestare servizio civile oppure istituto d’impiego)
 
-2
+5.2 Procedura di ricorso in materia d’impiego e di riconoscimento
+
+B
+
+1
 
 A
 
@@ -2323,7 +2301,7 @@ A
 
 Organi interessati
 
-5.2 Procedura di ricorso in materia d’impiego e di riconoscimento
+66 Parere dell’organo d’esecuzione
 
 Dati
 
@@ -2361,7 +2339,19 @@ B
 
 B
 
+B
+
+A
+
+B
+
 7
+
+A
+
+A
+
+A
 
 A
 
@@ -2417,6 +2407,12 @@ A
 
 A
 
+A
+
+A
+
+A
+
 9
 
 A
@@ -2445,6 +2441,12 @@ A
 
 A
 
+A
+
+A
+
+A
+
 B
 
 B
@@ -2476,6 +2478,12 @@ A
 A
 
 B
+
+A
+
+A
+
+A
 
 A
 
@@ -2484,6 +2492,12 @@ A
 A
 
 10 11 12 13
+
+A
+
+A
+
+A
 
 A
 

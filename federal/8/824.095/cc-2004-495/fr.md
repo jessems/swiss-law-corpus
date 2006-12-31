@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Ordonnance du 30 juin 2004 sur le système d'information du service civil"
 lang: "fr"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20040901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20040901-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le système d’information du service civil
 
 824.095
 
-du 30 juin 2004 (Etat le 10 août 2004)
+du 30 juin 2004 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 80, al. 4, et 80a, al. 4, de la loi fédérale du 6 octobre 1995 sur le service
@@ -619,47 +619,12 @@ Organes concernés
 
 8
 
-Nom
-
-Prénom
-
-Adresse
-
-2
-
-3
-
-4
-
 9
 
-Numéro de système du requérant/ de la personne astreinte au
-service civil
+12
 
 1
 
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
 A
 
 A
@@ -669,43 +634,6 @@ A
 A
 
 A
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Annexe
-(art. 6, al. 2)
-
-824.095
 
 A
 
@@ -716,48 +644,6 @@ A
 A
 
 9
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -776,6 +662,17 @@ A
 10 11 12 13 14 15 16
 
 16 = Assurance militaire
+
+Mise à jour selon selon le ch. II 90 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en
+vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+
+Numéro de système du requérant/ de la personne astreinte au
+service civil
+
+Annexe12
+(art. 6, al. 2)
+
+824.095
 
 10 = Service juridique de l’organe d’exécution
 11 = Planification des auditions
@@ -798,7 +695,19 @@ Données personnelles figurant dans le système ZIVI+: utilisateurs et droit de 
 
 Système d'information du service civil
 
+Titre
+
+Etat civil
+
+Canton d’origine
+
 Numéro AVS
+
+6
+
+7
+
+8
 
 9
 
@@ -806,22 +715,9 @@ B
 
 B
 
-A
-
 B
 
 B
-B
-
-19 Statut lors de l’admission: astreint au service militaire, conscrit, B
-membre d’une communauté religieuse
-
-20 Reconsidération d’une demande de non-entrée en matière ou de B
-rejet de la demande
-
-21 Questionnaire relatif à la procédure d’admission
-
-10
 
 B
 
@@ -829,8 +725,12 @@ B
 
 18 Remarques relatives à la suspension
 
-B
+19 Statut lors de l’admission: astreint au service militaire, conscrit, B
+membre d’une communauté religieuse
 
+10
+
+B
 B
 
 B
@@ -848,7 +748,35 @@ B
 
 B
 
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
 A
+
+A
+
+B
+
+B
 
 B
 
@@ -867,29 +795,15 @@ B
 B
 
 3
+B
 
 16 Membres d’une communauté religieuse
 
 14 Dernier grade militaire obtenu par la personne astreinte
 au service civil
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
 2
+B
 
 15 Inscription au casier judiciaire oui/non, date de l’inscription
 
@@ -907,29 +821,35 @@ le requérant / la personne astreinte au service civil
 
 B
 
-Canton d’origine
+Date de naissance
 
-8
-
-B
+5
 
 B
 
-Etat civil
+B
 
-7
+Adresse
+
+4
 
 B
 
 11 Informations utiles pour tout contact
 
-Titre
+Prénom
 
-6
+3
 
 B
 
 1
+
+A
+
+A
+
+A
 
 A
 
@@ -957,35 +877,21 @@ Organes concernés
 
 10 Activités professionnelles
 
-Date de naissance
+Nom
 
-5
+2
 
 Données
 
 Travail d'intérêt général
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
 5
+
+B
+
+B
+
+B
 
 B
 
@@ -1035,51 +941,47 @@ B
 
 B
 
-B
-
-B
-
-B
-
-B
-
 7
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B
+
+B
 
 8
+
+A
 
 A
 
@@ -1171,7 +1073,47 @@ A
 
 A
 
-B
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 B
 
@@ -1186,6 +1128,30 @@ B
 B
 
 B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -1294,6 +1260,7 @@ A
 A
 
 10 11 12 13 14 15 16
+A
 
 824.095
 
@@ -1303,13 +1270,6 @@ B
 d’admission
 
 B
-B
-B
-
-35 Photo passeport pour carte d’identité et billets CFF
-de la personne astreinte au service civil
-
-36 Remarques au sujet de la personne astreinte au service civil
 
 11
 
@@ -1334,8 +1294,6 @@ B
 au service civil, personne astreinte au service civil provenant
 de l’astreinte au travail, astreinte au travail ou personne ayant
 refusé le service d’avancement de sous-officier
-
-2
 
 32 Statut militaire en service long
 
@@ -1367,12 +1325,6 @@ B
 
 B
 
-1
-
-B
-
-B
-
 B
 
 B
@@ -1398,12 +1350,22 @@ B
 B
 
 B
+
+B
+
+B
+
+22 Date du dépôt de la demande d’admission et des documents
+complémentaires
 
 3
 
-A
+21 Questionnaire relatif à la procédure d’admission
 
-A
+2
+B
+
+1
 
 A
 
@@ -1421,8 +1383,8 @@ A
 
 Organes concernés
 
-22 Date du dépôt de la demande d’admission et des documents
-complémentaires
+20 Reconsidération d’une demande de non-entrée en matière ou de B
+rejet de la demande
 
 Données
 
@@ -1434,15 +1396,7 @@ A
 
 A
 
-A
-
-A
-
 5
-
-B
-
-B
 
 B
 
@@ -1469,6 +1423,10 @@ B
 B
 
 A
+
+B
+
+B
 
 B
 
@@ -1543,11 +1501,6 @@ A
 A
 
 A
-A
-
-A
-
-A
 
 A
 
@@ -1573,7 +1526,11 @@ A
 
 A
 
-B
+A
+
+A
+
+A
 
 B
 
@@ -1585,7 +1542,13 @@ B
 
 B
 
-B
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -1657,40 +1620,29 @@ B
 44 Dossier contenant tous les documents de la personne astreinte
 au service civil, sans les documents d’admission
 
-53 Questionnaire
-
-12
-
 B
 B
-
-52 Données pour le traitement de la demande
-
-B
-
-49 Domaine d’activité de l’établissement d’affectation selon
-l’art. 4 LSC
-B
-
 A
+B
+B
+B
+
+46 Adresse
+
+47 Personne de contact
 
 48 Numéro de système
 
-B
+49 Domaine d’activité de l’établissement d’affectation selon
+l’art. 4 LSC
 
-B
-
-47 Personne de contact
+50 Répertoire des cahiers des charges avec leurs activités
 
 51 Données internes: forme juridique, évaluation financière,
 aide financière, réexamen, statuts, description, destinataire
 de la décision
 
-B
-
-46 Adresse
-
-50 Répertoire des cahiers des charges avec leurs activités
+12
 
 B
 
@@ -1704,19 +1656,27 @@ B
 42 Procédure disciplinaire avec décision
 
 B
+
 B
+
+39 Examen médical effectué par le médecin-conseil
+B
+
+B
+
+38 Remarques sur l’aptitude au service militaire
 
 41 Motif du congé
 
 B
 
-39 Examen médical effectué par le médecin-conseil
+37 Nouvel examen de l’aptitude au service militaire
 
 40 Convocation d’office
 
 B
 
-38 Remarques sur l’aptitude au service militaire
+36 Remarques au sujet de la personne astreinte au service civil
 
 2
 B
@@ -1729,10 +1689,6 @@ B
 
 B
 
-B
-
-B
-
 A
 
 B
@@ -1746,6 +1702,10 @@ B
 B
 
 A
+
+B
+
+B
 
 B
 
@@ -1797,7 +1757,8 @@ A
 
 Organes concernés
 
-37 Nouvel examen de l’aptitude au service militaire
+35 Photo passeport pour carte d’identité et billets CFF
+de la personne astreinte au service civil
 
 Données
 
@@ -1805,77 +1766,47 @@ Travail d'intérêt général
 
 5
 
-B
-
-B
-
-B
-
-B
-
-B
-
 A
 
-B
-
-B
-
-B
-
-B
-
-B
-
 A
-
-B
-
-B
-
-B
-
-B
-
-B
 
 6
 
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
 7
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 8
 
@@ -1937,7 +1868,25 @@ A
 
 A
 
-B
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -1951,7 +1900,17 @@ A
 
 B
 
-B
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 B
 
@@ -1972,6 +1931,10 @@ B
 B
 
 A
+
+B
+
+B
 
 B
 
@@ -1990,13 +1953,9 @@ A
 A
 
 10 11 12 13 14 15 16
+A
 
 824.095
-
-B
-
-61 Dossier avec tous les documents concernant l’établissement
-d’affectation
 
 B
 B
@@ -2014,7 +1973,63 @@ B
 
 67 Prise de position de la commission d’admission
 
-68 Décision de la commission de recours
+68 Décision du Tribunal administratif fédéral
+
+13
+
+B
+B
+
+62 Recourant (PASC ou service juridique du DFE)
+
+5.1 Procédure de recours en matière d’admission
+
+5. Procédure de recours
+
+B
+
+61 Dossier avec tous les documents concernant l’établissement
+d’affectation
+
+58 Compétence du centre régional ou de l’organe central pour
+l’établissement d’affectation
+B
+
+B
+
+57 Dossier de l’établissement d’affectation avec tous les documents
+
+B
+
+B
+
+56 Données pour la demande d’aide financière
+
+60 Contenu du questionnaire de satisfaction de la clientèle
+
+B
+
+55 Décision de reconnaissance
+
+59 Données concernant les inspections
+
+B
+B
+
+54 Assujetissement à la contribution
+
+B
+
+53 Questionnaire
+
+2
+B
+
+1
+
+B
+
+B
 
 B
 
@@ -2048,64 +2063,15 @@ B
 
 3
 
-70 Objet de la contestation contenue dans le recours
-
-13
-
-B
-B
-
-69 Recourant (PASC ou EA)
-
-B
-
-B
-
-5.2 Procédure de recours en matière d’affectation et de reconnaissance
-
-B
-B
-
-62 Recourant (PASC ou service juridique du DFE)
-
-5.1 Procédure de recours en matière d’admission
-
-5. Procédure de recours
-
-B
-
-B
-
-58 Compétence du centre régional ou de l’organe central pour
-l’établissement d’affectation
-B
-
-B
-
-57 Dossier de l’établissement d’affectation avec tous les documents
-
-60 Contenu du questionnaire de satisfaction de la clientèle
-
-B
-
-56 Données pour la demande d’aide financière
-
-59 Données concernant les inspections
-
-B
-
-55 Décision de reconnaissance
-
-2
-B
-
-1
-
 A
 
 A
 
 B
+
+A
+
+A
 
 A
 
@@ -2121,7 +2087,7 @@ A
 
 Organes concernés
 
-54 Assujetissement à la contribution
+52 Données pour le traitement de la demande
 
 Données
 
@@ -2129,27 +2095,27 @@ Système d'information du service civil
 
 5
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
 6
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
 
 B
 
@@ -2166,40 +2132,6 @@ B
 B
 
 7
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 8
 
@@ -2238,6 +2170,38 @@ A
 A
 
 9
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -2322,12 +2286,29 @@ A
 A
 
 10 11 12 13 14 15 16
+A
 
 824.095
 
+1
+
+2
+
+3
+
+B
+B
 B
 
-74 Décision de la commission de recours
+71 Dispositif de la décision attaquée
+
+72 Institution qui a pris la décision attaquée
+
+73 Prise de position de l’organe d’exécution
+
+74 Décision du Tribunal administratif fédéral
+
+B
 
 B
 
@@ -2373,7 +2354,7 @@ B
 
 B
 
-3
+B
 
 75 Compétence du centre régional pour les membres de la commis- B
 sion d’admission
@@ -2381,18 +2362,14 @@ B
 
 B
 
-73 Prise de position de l’organe d’exécution
+70 Objet de la contestation contenue dans le recours
 
 6. Commissions
 
 B
-
-72 Institution qui a pris la décision attaquée
-
-2
 B
 
-1
+69 Recourant (PASC ou EA)
 
 A
 
@@ -2400,13 +2377,29 @@ A
 
 Organes concernés
 
-71 Dispositif de la décision attaquée
+5.2 Procédure de recours en matière d’affectation et de reconnaissance
 
 Données
 
 Travail d'intérêt général
 
 5
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
 
 6
 
@@ -2422,21 +2415,39 @@ B
 
 B
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
 7
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 8
+
+A
+
+A
 
 A
 
@@ -2488,21 +2499,9 @@ A
 
 A
 
-A
+B
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+B
 
 B
 
@@ -2545,6 +2544,5 @@ A
 A
 
 10 11 12 13 14 15 16
-A
 
 824.095
