@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/467"
 title: "Bundesgesetz vom 6. Oktober 2000 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)"
 short: "BÜPF"
 lang: "de"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20061201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -138,7 +138,7 @@ Fassung gemäss Ziff. I 2 des BG vom 21. März 2003 (Finanzierung des Terrorismu
 in Kraft seit 1. Okt. 2003 (AS 2003 3043 3047; BBl 2002 5390).
 SR 321.0
 
-Post- und Fernmeldeverkehr - BG
+Post- und Fernmeldeverkehr – BG
 
 780.1
 
@@ -249,9 +249,10 @@ auf Grund bestimmter Tatsachen angenommen werden muss, dass die verdächtigte Pe
 4 Ergeben die Ermittlungen, dass eine verdächtigte Person in rascher Folge den
 
 Fernmeldeanschluss wechselt, kann die Genehmigungsbehörde ausnahmsweise
-erlauben, dass alle identifizierten Anschlüsse, welche die verdächtigte Person benutzt, ohne Genehmigung im Einzelfall überwacht werden können. Jeder Wechsel
-muss dem Dienst durch eine Überwachungsanordnung mitgeteilt werden. Die anordnende Behörde unterbreitet der Genehmigungsbehörde (Art. 7 Abs. 1) monatlich
-und nach Abschluss der Überwachung einen Bericht zur Genehmigung.
+erlauben, dass alle identifizierten Anschlüsse, welche die verdächtigte Person
+benutzt, ohne Genehmigung im Einzelfall überwacht werden können. Jeder Wechsel
+muss dem Dienst durch eine Überwachungsanordnung mitgeteilt werden. Die
+anordnende Behörde unterbreitet der Genehmigungsbehörde (Art. 7 Abs. 1) monatlich und nach Abschluss der Überwachung einen Bericht zur Genehmigung.
 5 Bei Überwachungen nach den Absätzen 1–4 trifft die anordnende Behörde geeig-
 
 nete Vorkehren, damit die mit den Ermittlungen befassten Personen nicht von Informationen Kenntnis nehmen können, die mit dem Gegenstand der Ermittlungen nicht
@@ -291,14 +292,15 @@ a.
 zur Verfolgung einer strafbaren Handlung:
 1. durch die Bundesanwältin oder den Bundesanwalt,
 2. durch die eidgenössischen Untersuchungsrichterinnen oder Untersuchungsrichter,
-3. durch die militärischen Untersuchungsrichter,
 
-Post- und Fernmeldeverkehr - BG
+Post- und Fernmeldeverkehr – BG
 
+3.
 4.
 
 780.1
 
+durch die militärischen Untersuchungsrichter,
 durch die nach kantonalem Recht zuständigen Behörden;
 
 b.
@@ -350,9 +352,10 @@ Vorkehren zum Schutz der Persönlichkeit treffen. Die Genehmigung wird für höc
 migung eingeholt, so muss die anordnende Behörde sämtliche entsprechenden
 Dokumente und Datenträger sofort aus den Strafverfahrensakten aussondern und
 vernichten. Postsendungen sind sofort den Adressaten zuzustellen. Durch die Überwachung gewonnene Erkenntnisse dürfen weder für die Ermittlung noch zu Beweiszwecken verwendet werden.
-5 Ist eine Verlängerung der Überwachung notwendig, so stellt die anordnende Be-
+5 Ist
 
-hörde vor Ablauf der bewilligten Überwachung einen Verlängerungsantrag für je
+eine Verlängerung der Überwachung notwendig, so stellt die anordnende
+Behörde vor Ablauf der bewilligten Überwachung einen Verlängerungsantrag für je
 höchstens drei Monate. Sie berichtet über die Ergebnisse der Ermittlungen und
 begründet den Antrag. Dieser ist auch dem Dienst mitzuteilen.
 
@@ -433,7 +436,7 @@ Personen mit:
 
 6
 
-Post- und Fernmeldeverkehr - BG
+Post- und Fernmeldeverkehr – BG
 
 780.1
 
@@ -445,9 +448,9 @@ b.
 
 den Personen, deren Postadresse oder Fernmeldeanschluss überwacht worden ist, ausgenommen bei öffentlichen Sprechstellen.
 
-3 Mit Zustimmung der Genehmigungsbehörde kann die Mitteilung länger aufge-
+3 Mit Zustimmung der Genehmigungsbehörde kann die Mitteilung länger aufgeschoben oder kann von ihr abgesehen werden, wenn die Erkenntnisse nicht zu
+Beweiszwecken verwendet werden und:
 
-schoben oder kann von ihr abgesehen werden, wenn die Erkenntnisse nicht zu Beweiszwecken verwendet werden und:
 a.
 
 dies wegen überwiegender öffentlicher Interessen, insbesondere für die innere oder äussere Sicherheit oder zur Bekämpfung des organisierten Verbrechens erforderlich ist;
@@ -466,11 +469,8 @@ Verfahren, so macht sie die Mitteilung.
 5 Die Person, gegen die sich die Überwachung gerichtet hat, kann innert 30 Tagen
 
 nach der Mitteilung Beschwerde wegen fehlender Rechtmässigkeit und Verhältnismässigkeit der Überwachung erheben:
-a.
-
-gegen Überwachungsanordnungen der zivilen Behörden des Bundes: bei der
-Anklagekammer des Bundesgerichts;
-
+a.19 gegen Überwachungsanordnungen der zivilen Behörden des Bundes: bei der
+Beschwerdekammer des Bundesstrafgerichts;
 b.
 
 gegen Überwachungsanordnungen der militärischen Untersuchungsrichter:
@@ -495,8 +495,20 @@ Aufgaben des Dienstes
 
 a.
 
+19
+
 Er prüft, ob die Überwachung eine Straftat nach Artikel 3 Absätze 2 oder 3
-betrifft und von einer zuständigen Behörde angeordnet wurde; bei klar unrichtigen oder unbegründeten Anordnungen nimmt er mit der Genehmigungsbehörde Kontakt auf, bevor die Anbieterin eines Postdienstes Sendungen oder Informationen an die anordnende Behörde weiterleitet.
+betrifft und von einer zuständigen Behörde angeordnet wurde; bei klar
+unrichtigen oder unbegründeten Anordnungen nimmt er mit der Genehmigungsbehörde Kontakt auf, bevor die Anbieterin eines Postdienstes Sendungen oder Informationen an die anordnende Behörde weiterleitet.
+
+Fassung gemäss Anhang Ziff. 84 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+7
+
+780.1
+
+Überwachung
 
 b.
 
@@ -505,11 +517,6 @@ Er weist die Anbieterin eines Postdienstes an, wie die Überwachung durchzuführ
 c.
 
 Er teilt der Genehmigungsbehörde unverzüglich die Einstellung der Überwachung mit.
-7
-
-780.1
-
-Überwachung
 
 d.
 
@@ -547,7 +554,7 @@ einer Person.
 sowie die Verkehrs- und Rechnungsdaten während mindestens sechs Monaten aufzubewahren.
 3 Die Tatsache der Überwachung und alle sie betreffenden Informationen unterlie-
 
-gen gegenüber Dritten dem Post- und Fernmeldegeheimnis (Art. 321ter StGB19).
+gen gegenüber Dritten dem Post- und Fernmeldegeheimnis (Art. 321ter StGB20).
 
 4. Abschnitt: Überwachung des Fernmeldeverkehrs
 Art. 13
@@ -556,29 +563,30 @@ Aufgaben des Dienstes
 
 1 Bei einer Überwachung des Fernmeldeverkehrs hat der Dienst folgende Aufgaben:
 
-19
+20
 
 8
 
 a.
 
 Er prüft, ob die Überwachung eine Straftat nach Artikel 3 Absätze 2 oder 3
-betrifft und von einer zuständigen Behörde angeordnet wurde; bei klar unrichtigen oder unbegründeten Anordnungen nimmt er mit der Genehmigungsbehörde Kontakt auf, bevor er Informationen an die anordnende Behörde weiterleitet.
+betrifft und von einer zuständigen Behörde angeordnet wurde; bei klar unrichtigen oder unbegründeten Anordnungen nimmt er mit der Genehmigungsbehörde Kontakt auf, bevor er Informationen an die anordnende
+Behörde weiterleitet.
 
 b.
 
 Er weist die Anbieterinnen von Fernmeldediensten an, die für die Überwachung notwendigen Massnahmen zu treffen.
 
+SR 311.0
+
+Post- und Fernmeldeverkehr – BG
+
+780.1
+
 c.
 
 Er nimmt von den Anbieterinnen den umgeleiteten Fernmeldeverkehr der
 überwachten Person entgegen, zeichnet diesen auf und liefert der anordnenden Behörde die Dokumente und Datenträger aus.
-
-SR 311.0
-
-Post- und Fernmeldeverkehr - BG
-
-780.1
 
 d.
 
@@ -587,7 +595,8 @@ Dienst nicht aufgezeichnet.
 
 e.
 
-Er nimmt von den Anbieterinnen Teilnehmeridentifikationen sowie Verkehrs- und Rechnungsdaten entgegen und leitet diese an die anordnende Behörde weiter.
+Er nimmt von den Anbieterinnen Teilnehmeridentifikationen sowie Verkehrs- und Rechnungsdaten entgegen und leitet diese an die anordnende
+Behörde weiter.
 
 f.
 
@@ -648,6 +657,9 @@ Auskünfte über Fernmeldeanschlüsse
 1 Die Anbieterinnen von Fernmeldediensten liefern dem Dienst folgende Daten über
 
 bestimmte Fernmeldeanschlüsse:
+
+21
+
 a.
 
 Name, Adresse und, sofern vorhanden, Beruf der Teilnehmerin oder des
@@ -656,17 +668,11 @@ Teilnehmers;
 b.
 
 Adressierungselemente nach Artikel 3 Buchstabe f des Fernmeldegesetzes
-vom 30. April 199720;
+vom 30. April 199721;
 
 c.
 
 Art der Anschlüsse.
-
-2 Auf Gesuch hin erteilt der Dienst ausschliesslich den folgenden Behörden Aus-
-
-künfte über die in Absatz 1 genannten Daten:
-
-20
 
 SR 784.10
 
@@ -676,6 +682,9 @@ SR 784.10
 
 Überwachung
 
+2 Auf Gesuch hin erteilt der Dienst ausschliesslich den folgenden Behörden Aus-
+
+künfte über die in Absatz 1 genannten Daten:
 a.
 
 den eidgenössischen und kantonalen Behörden, welche eine Überwachung
@@ -710,9 +719,10 @@ Vornahme der Überwachung notwendigen Informationen zu erteilen.
 2 Sind an der zu überwachenden Fernmeldedienstleistung mehrere Anbieterinnen
 
 beteiligt, so erteilt der Dienst derjenigen Anbieterin den Überwachungsauftrag, die
-für die Verwaltung der Nummer zuständig ist oder die Überwachung mit dem geringsten technischen Aufwand vollziehen kann. Alle beteiligten Anbieterinnen sind
-verpflichtet, ihre Daten der beauftragten Anbieterin zu liefern. Die Entschädigung
-nach Artikel 16 Absatz 1 wird an die beauftragte Anbieterin entrichtet. Die Aufteilung unter den Beteiligten ist Sache der Anbieterinnen.
+für die Verwaltung der Nummer zuständig ist oder die Überwachung mit dem
+geringsten technischen Aufwand vollziehen kann. Alle beteiligten Anbieterinnen
+sind verpflichtet, ihre Daten der beauftragten Anbieterin zu liefern. Die Entschädigung nach Artikel 16 Absatz 1 wird an die beauftragte Anbieterin entrichtet. Die
+Aufteilung unter den Beteiligten ist Sache der Anbieterinnen.
 3 Die Anbieterinnen sind verpflichtet, die für die Teilnehmeridentifikation notwendigen Daten sowie die Verkehrs- und Rechnungsdaten während sechs Monaten aufzubewahren.
 4 Sie liefern die verlangten Teilnehmeridentifikationen sowie Verkehrs- und Rech-
 
@@ -723,26 +733,21 @@ entfernen.
 
 Diese Daten können dem Dienst auch durch ein Abrufverfahren zugänglich gemacht
 werden.
-5bis Die Anbieterinnen müssen während mindestens zwei Jahren nach Aufnahme der
-Kundenbeziehung die Auskünfte nach Artikel 14 auch über Personen erteilen können, welche die Kundenbeziehung für Mobiltelefone nicht über ein Abonnementsverhältnis aufgenommen haben.21
-
-21
 
 10
 
-Eingefügt durch Ziff. I 2 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
-in Kraft seit 1. Aug. 2004 (AS 2003 3043, 2004 3693; BBl 2002 5390).
-
-Post- und Fernmeldeverkehr - BG
+Post- und Fernmeldeverkehr – BG
 
 780.1
 
+5bis Die Anbieterinnen müssen während mindestens zwei Jahren nach Aufnahme der
+Kundenbeziehung die Auskünfte nach Artikel 14 auch über Personen erteilen können, welche die Kundenbeziehung für Mobiltelefone nicht über ein Abonnementsverhältnis aufgenommen haben.22
 6 Der Bundesrat bestimmt die Einzelheiten. Wenn erforderlich kann er vorsehen,
 
 dass die Mitteilung kostenlos und rund um die Uhr zu erfolgen hat.
 7 Die Tatsache der Überwachung und alle sie betreffenden Informationen unterlie-
 
-gen gegenüber Dritten dem Post- und Fernmeldegeheimnis (Art. 321ter StGB22).
+gen gegenüber Dritten dem Post- und Fernmeldegeheimnis (Art. 321ter StGB23).
 8 Die Betreiber von internen Fernmeldenetzen und Hauszentralen müssen den vom
 
 Dienst beauftragten Personen Zutritt gewähren und die notwendigen Auskünfte erteilen.
@@ -768,33 +773,43 @@ Art. 18
 
 Eine Überwachung, die vor dem Inkrafttreten dieses Gesetzes richterlich genehmigt
 worden ist, kann nach dem dafür angewendeten Verfahrensrecht abgeschlossen werden. Eine Verlängerung kann nur angeordnet werden, wenn die Anforderungen dieses Gesetzes erfüllt sind.
+
+22
+23
+
+Eingefügt durch Ziff. I 2 des BG vom 21. März 2003 (Finanzierung des Terrorismus),
+in Kraft seit 1. Aug. 2004 (AS 2003 3043, 2004 3693; BBl 2002 5390).
+SR 311.0
+
+11
+
+780.1
 Art. 19
+
+Überwachung
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200223
+Datum des Inkrafttretens: 1. Januar 200224
 
-22
-23
+24
 
-SR 311.0
-BRB vom 31. Okt. 2001 (AS 2001 3106)
+12
 
-11
+BRB vom 31. Okt. 2001 (AS 2001 3106).
+
+Post- und Fernmeldeverkehr – BG
 
 780.1
-
-Überwachung
-
 Anhang
 
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Strafgesetzbuch24
+1. Strafgesetzbuch25
 Ingress
 ...
 Art. 179octies
@@ -802,7 +817,7 @@ Art. 179octies
 Art. 400bis
 Aufgehoben
 
-2. Bundesgesetz vom 15. Juni 193425 über die Bundesstrafrechtspflege
+2. Bundesgesetz vom 15. Juni 193426 über die Bundesstrafrechtspflege
 Ingress
 ...
 Art. 66
@@ -812,19 +827,19 @@ Aufgehoben
 Art. 72
 Aufgehoben
 
-24
 25
-
-12
+26
 
 SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 312.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-Post- und Fernmeldeverkehr - BG
+13
 
 780.1
 
-3. Militärstrafprozess26
+Überwachung
+
+3. Militärstrafprozess vom 23. März 197927
 Ingress
 ...
 Art. 70
@@ -832,30 +847,24 @@ Art. 70
 Art. 71–73
 Aufgehoben
 
-4. Rechtshilfegesetz vom 20. März 198127
+4. Rechtshilfegesetz vom 20. März 198128
 Ingress
 ...
 Art. 18a
 ...
 
-5. Fernmeldegesetz vom 30. April 199728
+5. Fernmeldegesetz vom 30. April 199729
 Ingress
 ...
 Art. 44
 ...
 
-26
 27
 28
+29
+
+14
 
 SR 322.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 351.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 784.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-13
-
-780.1
-
-14
-
-Überwachung
