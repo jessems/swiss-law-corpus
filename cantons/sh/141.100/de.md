@@ -3,11 +3,13 @@ jurisdiction: "SH"
 number: "141.100"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/71322/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14120"
 format: "pdf"
 ---
+
+141.100
 
 Bürgerrechtsgesetz
 vom 23. September 1991
@@ -17,53 +19,72 @@ beschliesst als Gesetz:
 
 I.
 
-Erwerb und Verlust des Bürgerrechts von Gesetzes wegen
+Erwerb und Verlust des Bürgerrechts von
+Gesetzes wegen
 
 1.
 
 Erwerb
 
 Art. 1
-Bundesrecht
-
-Erwerb und Verlust des Gemeinde- und Kantonsbürgerrechts von Gesetzes wegen richten sich nach den Vorschriften des Bundesrechts 1).
-Art. 2
-Feststellung und Anerkennung
-
-Dem vom Regierungsrat bezeichneten Departement 2) obliegt die Feststellung des Bürgerrechts im Sinne von Art. 49 und die Anerkennung als
-Schweizer oder Schweizerinnen gemäss Art. 57, 57a und 57b des eidgenössischen Bürgerrechtsgesetzes 1).
+Erwerb und Verlust des Gemeinde- und Kantonsbürgerrechts von Bundesrecht
+Gesetzes wegen richten sich nach den Vorschriften des Bundesrechts 1).
+Art. 2 12)
+Für Entscheide und Stellungnahmen des Kantons aufgrund des Zuständigkeit 12)
+Bundesrechts und dieses Gesetzes ist das für das Bürgerrecht zuständige Departement zuständig, soweit keine besondere Zuständigkeit vorgesehen ist.
 Art. 3
-Findelkinder
-1 Findelkinder erhalten das Bürgerrecht derjenigen Gemeinde, in welcher sie gefunden werden, und damit gleichzeitig das Kantonsbürgerrecht.
-2 Wird ihre Abstammung nachträglich festgestellt, verlieren sie das aufgrund von Abs. 1 erworbene Bürgerrecht, sofern sie noch nicht mündig
+Findelkinder erhalten das Bürgerrecht derjenigen Gemeinde, in Findelkinder
+welcher sie gefunden werden, und damit gleichzeitig das Kantonsbürgerrecht.
+2
+Wird ihre Abstammung nachträglich festgestellt, verlieren sie das
+aufgrund von Abs. 1 erworbene Bürgerrecht, sofern sie noch nicht
+mündig sind und dadurch nicht staatenlos werden.
+1
 
-sind und dadurch nicht staatenlos werden.
+Amtsblatt 1992, S. 16; Rechtsbuch 1964, Nr. 10a.
+Schaffhauser Rechtsbuch 1997
+
+1/2007
+
+1
+
+141.100
+
+Gemeindezusammenschluss
+
+Bürgerrechtsgesetz
+Art. 4 12)
+Schliessen sich Gemeinden zusammen, erhalten die Bürgerinnen
+und Bürger von Gesetzes wegen das Bürgerrecht der neuen Gemeinde.
 
 2.
 
-Verlust
+Verlust durch
+Erwerb eines
+anderen
+12)
+Bürgerrechts
 
-Art. 4
-Unmündige Kinder von Ausländern
-1 Die unmündigen Kinder eines Ausländers verlieren das Kantons- und Gemeindebürgerrecht, wenn sie zusammen mit dem Vater das
+Eignung
 
-Bürgerrecht eines andern Kantons erwerben.
-2 Sie verlieren das bisherige Gemeindebürgerrecht, wenn sie zusammen mit dem Vater das Bürgerrecht einer anderen Gemeinde des Kantons
+2
 
-Schaffhausen erwerben.
-Art. 5
-Verlust durch Erwerb eines anderen Bürgerrechts
-1 Kantonsbürger oder Kantonsbürgerinnen,
+12)
 
-die das Bürgerrecht eines andern Kantons erwerben, verlieren das Kantons- und
-Gemeindebürgerrecht, wenn sie auf Mitteilung des zuständigen Departements 3) hin nicht binnen eines Monats eine schriftliche
-Beibehaltserklärung abgeben.
-2 Die Bestimmung in Abs. 1 gilt auch für das bisherige Gemeindebürgerrecht von Kantonsbürgern oder Kantonsbürgerinnen, welche das
+Verlust 12)
 
-Bürgerrecht einer weiteren Schaffhauser Gemeinde erworben haben.
-3 Mehr als zwei Bürgerrechte sind nicht zulässig.
-4 Die Absätze 1 und 2 finden auf das Ehrenbürgerrecht keine Anwendung.
-5 Der Verlust des Bürgerrechts aufgrund von Abs. 1-3 wird durch das zuständige Departement 3) und mitgeteilt.
+Art. 5 12)
+1
+Wer das Kantonsbürgerrecht besitzt und das Bürgerrecht eines
+anderen Kantons erwirbt, verliert das Kantonsbürgerrecht und die
+Bürgerrechte der Schaffhauser Gemeinden, wenn auf Mitteilung
+des zuständigen Departements hin nicht binnen eines Monates eine schriftliche Beibehaltungserklärung abgegeben wird.
+2
+Abs. 1 gilt sinngemäss auch für das bisherige Gemeindebürgerrecht von Kantonsbürgerinnen oder -bürgern, die das Bürgerrecht
+einer anderen Schaffhauser Gemeinde erwerben.
+3
+Die Erteilung des Ehrenbürgerrechts bewirkt nicht den Verlust der
+bisherigen Bürgerrechte.
 
 II.
 
@@ -73,199 +94,310 @@ Erwerb durch Einbürgerung
 
 Allgemeine Bestimmungen
 
-Art. 6
-Zuständigkeit
+Art. 6 12)
+1
+Wer sich um die Erteilung des Gemeinde- und Kantonsbürgerrechts bewirbt, muss aufgrund seiner persönlichen Verhältnisse
+hierzu geeignet sein.
+2
+Geeignet ist insbesondere, wer
+a) in die kommunalen, kantonalen und schweizerischen Verhältnissen eingegliedert ist;
+b) mit den Lebensgewohnheiten, Sitten und Gebräuchen des Landes vertraut ist;
+c) die schweizerische Rechtsordnung beachtet und die innere und
+äussere Sicherheit der Schweiz nicht gefährdet;
+d) die mit dem Bürgerrecht verbundenen Rechte und Pflichten
+kennt;
+e) ausreichende Sprachkenntnisse zur Verständigung mit Behörden, Mitbürgerinnen und Mitbürgern besitzt;
+f) geordnete persönliche und finanzielle Verhältnisse aufweist.
+Schaffhauser Rechtsbuch 1997
 
-Die Gemeinde regelt die Zuständigkeit zur Erteilung des Gemeindebürgerrechts. Das Kantonsbürgerrecht wird durch den Kantonsrat 11) erteilt.
-8)
+141.100
 
-Art. 7
-Zeitpunkt des Erwerbs
-1 Der Erwerb des Gemeindebürgerrechts bildet die Voraussetzung für die Verleihung des Kantonsbürgerrechts.
-2 Das Gemeindebürgerrecht wird mit der Verleihung des Kantonsbürgerrechts durch den Kantonsrat 11) rechtswirksam.
-3 Besitzen die Bewerberinnen oder Bewerber bereits das Kantonsbürgerrecht, so wird das Gemeindebürgerrecht mit dessen Verleihung
-rechtswirksam. 8)
+Bürgerrechtsgesetz
+Aus achtenswerten Gründen kann das Bürgerrecht auch erteilt
+werden, wenn die lit. e und f nur teilweise erfüllt sind.
 
-Art. 8
-Eignung
-1 Die Einbürgerung setzt die Eignung der Bewerber oder Bewerberinnen voraus.
-2 Vor der Erteilung des Gemeindebürgerrechts ist bei Ausländern oder Ausländerinnen insbesondere zu prüfen, ob sie:
+3
 
-a) in die kommunalen, kantonalen und schweizerischen Verhältnisse eingegliedert sind,
-b) mit den Lebensgewohnheiten, Sitten und Gebräuchen des Landes vertraut sind,
-c) die schweizerische Rechtsordnung beachten und die innere und äussere Sicherheit der Schweiz nicht gefährden.
-Art. 9
-Ehegatten
-
+Art. 7 12)
+1
+Wer das Gesuch um Aufnahme ins Bürgerrecht stellt, muss seit Weitere Voraus12)
+mindestens zwei Jahren und ohne Unterbruch Wohnsitz in der ent- setzungen
+sprechenden Gemeinde nachweisen.
+2
+Bei ausländischen Staatsangehörigen wird der Einbürgerungsentscheid erst wirksam, wenn sie die eidgenössische Einbürgerungsbewilligung erhalten haben.
+Art. 8 12)
+1
+Ehegatten und
 Jeder Ehegatte kann das Gesuch um Einbürgerung stellen.
-Art. 10
 Kinder
-1 Die unter der elterlichen Gewalt des Vaters oder der Mutter stehenden unmündigen Kinder werden in die Einbürgerung einbezogen.
-2 Abs. 1 gilt nicht für Kinder der mit dem schweizerischen Vater verheirateten Mutter, die das Kantons- und Gemeindebürgerrecht erwirbt.
-
-Art. 11
-Unmündige und Entmündigte
-1 Bei Unmündigen oder Entmündigten ist das Gesuch um selbständige Einbürgerung vom gesetzlichen Vertreter oder der Vertreterin zu stellen.
-2 Haben die Bewerber oder Bewerberinnen das 16. Altersjahr vollendet und sind sie urteilsfähig, ist das Gesuch von ihnen mitzuunterzeichnen.
-3 Bei Bevormundeten ist die Zustimmung der vormundschaftlichen Behörden erforderlich; vorbehalten bleibt Art. 34 Abs. 1 des
-eidgenössischen Bürgerrechtsgesetzes 1).
-
-Art. 12
-Mehrfaches Bürgerrecht
-
-Bewerber oder Bewerberinnen, welche nach Erwerb des neuen Bürgerrechts mehr als zwei Bürgerrechte besitzen würden, haben vor der
-Einbürgerung dem zuständigen kantonalen Departement 3) oder der zuständigen Gemeindebehörde schriftlich zu erklären, auf welche sie
-verzichten.
-Art. 13
-Reglement 8)
-1 Die Einwohnergemeinde stellt innerhalb der Schranken der eidgenössischen und kantonalen Gesetze ein Reglement über den Erwerb des
-Gemeindebürgerrechts auf. 8)
-2 Es bedarf zu seiner Gültigkeit der Genehmigung durch den Regierungsrat.
-
-Art. 14
-Verordnung
-
-Die näheren Verfahrensvorschriften, die von den Bewerbern oder Bewerberinnen beizubringenden Unterlagen sowie weitere Einzelheiten
-werden in einer Verordnung des Regierungsrates festgelegt 4).
+2
+Die unter der elterlichen Sorge stehenden unmündigen Kinder
+werden in der Regel in die Einbürgerung einbezogen; Art. 9 Abs. 2
+ist sinngemäss anwendbar. Nicht einbezogen werden Kinder der
+mit dem schweizerischen Vater verheirateten Mutter, welche das
+Kantons- und Gemeindebürgerrecht erwirbt.
+Art. 9 12)
+1
+Für Unmündige oder Entmündigte ist das Gesuch um selbständi- Unmündige und
+12)
+ge Einbürgerung von der Person zu stellen, der die gesetzliche Entmündigte
+Vertretung zusteht.
+2
+Wer das 16. Altersjahr vollendet hat und urteilsfähig ist, hat zudem seinen eigenen Willen auf Erwerb des Bürgerrechts schriftlich
+zu erklären.
+3
+Wer unter Vormundschaft steht, bedarf unter Vorbehalt von Art.
+34 Abs. 1 des eidgenössischen Bürgerrechtsgesetzes der Zustimmung der vormundschaftlichen Behörden.
 
 2.
 
-Gemeindebürgerrecht
+Ordentliches Verfahren 13)
 
-Art. 15
-Wohnsitzerfordernis
-1 Schweizer oder Schweizerinnen können ein Gesuch um Aufnahme in das Gemeindebürgerrecht stellen, wenn sie ohne Unterbruch seit
+Art. 10 12)
+1
+Die Gemeinde bestimmt in ihrer Verfassung das für die Erteilung Zuständigkeit
+des Gemeindebürgerrechts zuständige Organ. Wird das Bürgerrecht nicht vom Gemeinderat erteilt, stellt dieser Antrag.
+2
+Das Kantonsbürgerrecht wird durch den Regierungsrat erteilt.
 
-mindestens zwei Jahren ihren Wohnsitz in der Gemeinde hatten.
-2 Ausländer oder Ausländerinnen können das Gesuch um Aufnahme in das Gemeindebürgerrecht stellen, wenn sie die eidgenössische
+Schaffhauser Rechtsbuch 1997
 
-Einbürgerungsbewilligung besitzen sowie ohne Unterbruch mindestens zwei Jahre Wohnsitz im Kanton und in der Einbürgerungsgemeinde
-hatten.
+1/2007
+
+3
+
+141.100
+
+Zeitpunkt des
+Bürgerrechts12)
+erwerbes
+
+Bürgerrechtsgesetz
+Art. 11 12)
+Das Gemeindebürgerrecht wird mit der Erteilung des Kantonsbürgerrechts rechtswirksam.
 
 3.
 
-Kantonsbürgerrecht
+Zuständigkeit 12)
 
-Art. 16
-Voraussetzungen
+Anwendungsbereich 12)
 
-Das Kantonsbürgerrecht kann erteilt werden, wenn die Voraussetzungen der Art. 8 und 15 erfüllt sind und wenn das Bürgerrecht einer
-Schaffhauser Gemeinde zugesichert worden ist.
+Art. 12 12)
+1
+Für den Entscheid im vereinfachten Verfahren ist der Gemeinderat zuständig.
+2
+Wer im vereinfachten Verfahren eingebürgert wird und das Kantonsbürgerrecht noch nicht besitzt, erhält das Kantonsbürgerrecht
+mit der Erteilung des Gemeindebürgerrechts.
+
+Art. 13 12)
+1
+Das vereinfachte Verfahren ist anwendbar bei
+a) Schweizerinnen und Schweizern;
+b) Ausländerinnen und Ausländern, die nachweisen, dass sie acht
+Jahre der obligatorischen Schulpflicht in der Schweiz erfüllt und
+überwiegend in der Schweiz gelebt haben. Vorbehalten bleibt
+die Zustimmung des Kantons.
+2
+Stellen ausländische Ehegatten oder ausländische Personen in
+eingetragener Partnerschaft gemeinsam das Gesuch um Erteilung
+des Bürgerrechts, muss jeder von ihnen die Voraussetzungen gemäss Abs. 1 erfüllen, andernfalls ist das ordentliche Verfahren anwendbar.
+
+4.
+
+Verfahren
+
+4
+
+12)
+
+Vereinfachtes Verfahren 13)
+
+Ergänzende Verfahrensvorschriften 13)
+
+Art. 14 12)
+1
+Für das Verfahren gilt das Verwaltungsrechtspflegegesetz. Wird
+das Einbürgerungsgesuch abgelehnt, ist der Entscheid zu begründen.
+2
+Entscheidet die Gemeinde- oder Bürgerversammlung oder der
+Einwohnerrat über das Gesuch, gilt der Antrag des Gemeinderates
+als angenommen, wenn kein begründeter Gegenantrag gestellt
+wird. Wird das Gesuch abgelehnt, legt das für den Entscheid zuständige Gremium die Begründung fest.
+3
+Die weiteren Verfahrensvorschriften sowie die von den Gesuchstellenden beizubringenden Unterlagen regelt der Regierungsrat.
+Schaffhauser Rechtsbuch 1997
+
+141.100
+
+Bürgerrechtsgesetz
 
 III.
 
-Einbürgerungsgebühren
+Gebühren 13)
 
-Art. 17 9)
-Gebühren
-1 Die Gebühr für die Erteilung des Kantonsbürgerrechts und der Rahmen, innerhalb dessen die Gemeinden ihre Einbürgerungsgebühren
-
-festzulegen haben, beträgt:
-a) für Schweizerinnen oder Schweizer 500 bis 1'000 Fr.;
-b) für Ausländerinnen oder Ausländer 750 bis 5'000 Fr.
-2 Werden Ehegatten gleichzeitig eingebürgert oder Kinder in die Einbürgerung einbezogen, wird die Gebühr nur einmal erhoben.
-Art. 17a 10)
-Gebührenermässigung
-1 Die Einbürgerungsgebühr des Kantons und der Gemeinden wird ermässigt:
-
-a) auf die Hälfte, wenn die Bewerberin oder der Bewerber seit mindestens 20 Jahren im Kanton wohnt;
-b) auf die Minimalgebühr, wenn Ausländerinnen oder Ausländer das Gesuch vor dem Erreichen des 22. Altersjahres stellen.
-2 Die Ermässigung erfolgt, wenn ein Ehegatte die Voraussetzungen erfüllt.
-3 In sozialen Härtefällen kann die Gebühr ermässigt oder ganz erlassen werden.
+Art. 15 12)
+1
+Der Entscheid über die Erteilung des Kantons- und Gemeindebür- Grundsatz 15)
+gerrechts ist gebührenpflichtig, wenn die Gebührenfreiheit nicht
+ausdrücklich vorgesehen ist.
+2
+Allfällige Barauslagen können separat verrechnet werden.
+3
+Werden Ehegatten oder Personen in eingetragener Partnerschaft
+gemeinsam und im gleichen Verfahren eingebürgert oder Kinder in
+die Einbürgerung einbezogen, wird die Gebühr nur einmal erhoben.
+4
+Wird das Gesuch zurückgezogen, stellt die mit der Bearbeitung
+befasste Behörde den Rückzug fest und erhebt eine Kanzleigebühr
+entsprechend dem entstandenen Aufwand, höchstens aber in der
+Höhe der Gebühr für den Endentscheid.
+5
+In sozialen Härtefällen können die Gebühren ganz oder teilweise
+erlassen werden.
+Art. 16 12)
+Die Gebühr für den Entscheid über die Erteilung des Gemeinde- Ordentliches
+12)
+bürgerrechts und des Kantonsbürgerrechts im ordentlichen Verfah- Verfahren
+ren beträgt für Kanton und Gemeinde je 1'000 Franken.
+Art. 17 12)
+1
+Für den Entscheid über die Erteilung des Bürgerrechts im verein- Vereinfachtes
+Verfahren 12)
+fachten Verfahren beträgt die Gebühr:
+a) Für Schweizerinnen und Schweizer 250 Franken für die Gemeinde.
+b) Für Ausländerinnen und Ausländer je 500 Franken für den Kanton und die Gemeinde.
+2
+Für die Erteilung des Gemeinde- und Kantonsbürgerrechts an
+Schweizerinnen und Schweizer, die seit mehr als 12 Jahren im
+Kanton wohnhaft sind, wird keine Gebühr erhoben. Ortsabwesenheit zur beruflichen Ausbildung unterbricht die Aufenthaltsdauer
+nicht.
+Art. 17a 14)
+12)
 
 Art. 18
-Ausnahmen
-1 Schweizern oder Schweizerinnen, welche die Voraussetzungen hinsichtlich Eignung nach Art. 8 Abs. 1 erfüllen und mindestens zwölf Jahre
+Wer sich um das Bürgerrecht bewirbt, kann verpflichtet werden, die Vorschusspflicht 12)
+Verfahrenskosten sicherzustellen.
 
-ununterbrochen in der Gemeinde gewohnt haben, ist auf Gesuch hin das Bürgerrecht der Wohngemeinde unentgeltlich zu erteilen.
-2 Schweizern oder Schweizerinnen, denen nach Abs. 1 ein Anspruch auf unentgeltliche Erteilung des Gemeindebürgerrechts zusteht, ist auch
+Schaffhauser Rechtsbuch 1997
 
-das Kantonsbürgerrecht unentgeltlich zu erteilen.
-3 Ortsabwesenheit zur beruflichen Ausbildung unterbricht die vorgeschriebene Aufenthaltsdauer nicht.
+1/2007
+
+5
+
+141.100
+
+Bürgerrechtsgesetz
 
 IV.
 
-Ehrenbürgerrecht
+Allgemeines
+
+Ausländer oder
+Ausländerinnen
 
 Art. 19
-Allgemeines
-1 Personen, welche sich um die Öffentlichkeit oder das Gemeinwohl besondere Verdienste erworben haben, kann das Gemeindebürgerrecht
-
-ehrenhalber verliehen werden. Sie erwerben damit auch das Kantonsbürgerrecht.
-2 Das Ehrenbürgerrecht steht ausschliesslich jenen Personen zu, denen es verliehen wird.
-
+1
+Personen, welche sich um die Öffentlichkeit oder das Gemeinwohl
+besondere Verdienste erworben haben, kann das Gemeindebürgerrecht ehrenhalber verliehen werden. Sie erwerben damit auch das
+Kantonsbürgerrecht.
+2
+Das Ehrenbürgerrecht steht ausschliesslich jenen Personen zu,
+denen es verliehen wird.
 Art. 20
-Ausländer oder Ausländerinnen
-
-Für Ausländer oder Ausländerinnen bleiben die Bestimmungen in Art. 16 des eidgenössischen Bürgerrechtsgesetzes 1) vorbehalten.
+Für Ausländer oder Ausländerinnen bleiben die Bestimmungen in
+Art. 16 des eidgenössischen Bürgerrechtsgesetzes 1) vorbehalten.
 
 V.
+Voraussetzung
+
+Ehegatten
+
+Unmündige und
+Entmündigte
+
+6
+
+Ehrenbürgerrecht
 
 Entlassung aus dem Bürgerrecht
 
 Art. 21
-Voraussetzung
-1 Voraussetzung für die Entlassung aus dem Gemeinde- oder Kantonsbürgerrecht ist der Nachweis, dass die Gesuchsteller oder
-
-Gesuchstellerinnen sowie die in die Entlassung miteinbezogenen Personen ein anderes Bürgerrecht besitzen oder zugesichert erhalten haben.
-2 Die Entlassung wird nicht gewährt, solange die Gesuchsteller oder Gesuchstellerinnen im Kanton und in der Gemeinde Wohnsitz haben.
-
+1
+Voraussetzung für die Entlassung aus dem Gemeinde- oder Kantonsbürgerrecht ist der Nachweis, dass die Gesuchsteller oder Gesuchstellerinnen sowie die in die Entlassung miteinbezogenen Personen ein anderes Bürgerrecht besitzen oder zugesichert erhalten
+haben.
+2
+Die Entlassung wird nicht gewährt, solange die Gesuchsteller oder
+Gesuchstellerinnen im Kanton und in der Gemeinde Wohnsitz haben.
 Art. 22
-Ehegatten
-
 Jeder Ehegatte kann das Gesuch um Entlassung aus dem Gemeinde- oder Kantonsbürgerrecht stellen.
-Art. 23
-Unmündige und Entmündigte
-1 Die unter der elterlichen Gewalt des Vaters oder der nicht verheirateten Mutter stehenden unmündigen Kinder werden in die Entlassung
+Art. 23 12)
+1
+Unter den Voraussetzungen von Art. 9 können Unmündige oder
+Entmündigte aus dem Kantons- und Gemeindebürgerrecht entlassen werden.
+2
+Die unter elterlicher Sorge des Vaters oder der nicht verheirateten
+Mutter stehenden Kinder werden unter Vorbehalt von Art. 9 Abs. 2
+in die Entlassung einbezogen, ebenso die Kinder einer mit einem
+Ausländer verheirateten Schweizerin, die das Gesuch um Entlassung aus dem Kantons- und Gemeindebürgerrecht stellt.
 
-einbezogen. Nach vollendetem 16. Altersjahr ist deren schriftliche Zustimmung erforderlich.
-2 Abs. 1 gilt auch für Kinder einer mit einem Ausländer verheirateten Schweizerin, die das Gesuch um Entlassung aus dem Kantons- oder
+Schaffhauser Rechtsbuch 1997
 
-Gemeindebürgerrecht stellt.
-3 Unter den Voraussetzungen von Art. 11 können Unmündige oder Entmündigte aus dem Kantons- und Gemeindebürgerrecht entlassen werden.
-4 Bei Bevormundeten ist die Zustimmung der vormundschaftlichen Behörden erforderlich.
+141.100
 
-Art. 24
-Zuständigkeit
-1 Der Regierungsrat entscheidet auf Antrag der zuständigen Gemeindebehörde über Gesuche um Entlassung aus dem Gemeinde- und
+Bürgerrechtsgesetz
 
-Kantonsbürgerrecht.
-2 Die zuständige Gemeindebehörde entscheidet über Gesuche um Entlassung aus dem Gemeindebürgerrecht, sofern die Gesuchsteller oder
-
-Gesuchstellerinnen über ein weiteres Gemeindebürgerrecht des Kantons verfügen und dieses beibehalten.
+Art. 24 12)
+Das zuständige Departement entscheidet über die Entlassung aus Zuständigkeit
+dem Gemeinde- und Kantonsbürgerrecht.
 
 VI.
 
 Übergangs- und Schlussbestimmungen
 
 Art. 25
-Hängige Verfahren
-
-Die beim Inkrafttreten dieses Gesetzes hängigen Verfahren werden nach dem für die Gesuchsteller und Gesuchstellerinnen günstigeren Recht
-beurteilt.
+Die beim Inkrafttreten dieses Gesetzes hängigen Verfahren werden Hängige
+nach dem für die Gesuchsteller und Gesuchstellerinnen günstige- Verfahren
+ren Recht beurteilt.
 Art. 26
-Aufhebung bisherigen Rechts
-
-Durch dieses Gesetz wird das Gesetz betreffend Erwerb und Verlust des Gemeinde- und Kantonsbürgerrechts vom 2. Juni 1969 aufgehoben.
+Durch dieses Gesetz wird das Gesetz betreffend Erwerb und Ver- Aufhebung
+lust des Gemeinde- und Kantonsbürgerrechts vom 2. Juni 1969 bisherigen
+Rechts
+aufgehoben.
 Art. 27
-Inkrafttreten
-1 Dieses Gesetz tritt nach der Annahme durch das Volk auf einen vom Regierungsrat festzulegenden Zeitpunkt in Kraft 6).
-2 Es ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
-
+1
+Dieses Gesetz tritt nach der Annahme durch das Volk auf einen Inkrafttreten
+vom Regierungsrat festzulegenden Zeitpunkt in Kraft 6).
+2
+Es ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
 Fussnoten:
-Amtsblatt 1992, S. 16; Rechtsbuch 1964, Nr. 10a
 1) SR 141.0.
 2) Zuständig ist das Volkswirtschaftsdepartement, siehe 172.101, § 5.
-3) Zuständig ist das Volkswirtschaftsdepartement, siehe SHR 172.101, § 5.
+3) Zuständig ist das Volkswirtschaftsdepartement, siehe SHR 172.101,
+§ 5.
 4) SR 141.111.
 5) SHR 141.110.
 6) In Kraft getreten am 1. Januar 1992 (Amtsblatt 1992, S. 16).
 7) Amtsblatt 1992, S. 9.
-8) Fassung gemäss G vom 17. August 1998, in Kraft getreten am 1. Februar
-1999 (Amtsblatt 1999, S. 1123).
-9) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
-(Amtsblatt 2004, S. 699, S. 1263).
-10) Eingefügt durch G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
-(Amtsblatt 2004, S. 699, S. 1263).
-11) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
-(Amtsblatt 2004, S. 707, S. 1263).
+8) Fassung gemäss G vom 17. August 1998, in Kraft getreten am 1.
+Februar 1999 (Amtsblatt 1999, S. 1123).
+9) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 699, S. 1263).
+10) Eingefügt durch G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 699, S. 1263).
+11) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
+12) Fassung gemäss G vom 22. Mai 2006, in Kraft getreten am 1. Januar 2007 (Amtsblatt 2006, S. 1481).
+13) Eingefügt durch G vom 22. Mai 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1481).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2007
+
+7
+
+141.100
+
+Bürgerrechtsgesetz
+14) Aufgehoben durch G vom 22. Mai 2006, in Kraft getreten am 1. Januar 2007 (Amtsblatt 2006, S. 1481).
+
+8
+
+Schaffhauser Rechtsbuch 1997
