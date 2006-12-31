@@ -3,356 +3,382 @@ jurisdiction: "GR"
 number: "470.150"
 title: "Ausführungsverordnung über die Förderung von Turnen und Sport"
 lang: "rm"
-version: "1994-05-24"
-source: "https://www.lexfind.ch/tolv/46338/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46349/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8672"
 format: "pdf"
 ---
 
-470.150 Ordinaziun executiva davart la promoziun da gimnastica e sport
-sa basond sin l'art. 71 al. 2 da la lescha da scola dals 19 da november 1961 1 e sin l'art. 10 da l'ordinaziun davart la
-promoziun da gimnastica e sport dals 21 da november 1974 2
+470.150
+
+Ordinaziun executiva davart la promoziun da
+gimnastica e sport
+1)sa basond sin l'art. 10 da l'ordinaziun davart la promoziun da gimnastica
+
+e sport 2)
 relaschada da la regenza ils 16 da december 1974
+
 I.
-Art.
 
 En general
-1
 
-Finamira
+Art. 1
+Il chantun procura per l'instrucziun suffizienta da gimnastica e da sport en Finamira
+tut las scolas popularas, medias e professiunalas inclusivamain en ils
+seminaris. En collavuraziun cun las federaziuns ed instituziuns
+interessadas promova el il sport da scola voluntar e maina tras il program
+"giuventetgna + sport".
 
-Il chantun procura per l'instrucziun suffizienta da gimnastica e da sport en tut las scolas popularas, medias e
-professiunalas inclusivamain en ils se–inaris. En collavuraziun cun las federaziuns ed instituziuns interessadas proova el
-il sport da scola voluntari e maina tras il program "giuventetgna + sport".
 II.
-Art.
 
 Gimnastica e sport en scola
-2
 
-Instrucziun obligatoria da gimnastica e sport
-
-L'instrucziun da gimnastica e sport per mattas e mats è ina part da l'entira intrucziun e vegn instruida tenor las
-prescripziuns da la legislaziun federala e chantunala.
-Art.
-
+Art. 2
+L'instrucziun da gimnastica e da sport per mattas e per mats è ina part da Instrucziun
+da
+l'entira instrucziun e vegn instruida tenor las prescripziuns da la obligatorica
+gimnastica e da
+legislaziun federala e chantunala.
+sport
+Art. 3
+1
+Mattas e mats ston far avant la scadenza dal temp da scola in examen da Examinaziun da
+las prestaziuns
+prestaziuns.
+2 3)
+Sin dumonda da la cumissiun per la gimnastica da scola fixescha
+l'uffizi ils detagls dals examens.
 3
+Ils resultats vegnan inscrits en il carnet da giuventetgna + sport.
+4
+Per bunas prestaziuns po vegnir surdada in'ensaina.
 
-Examen da prestaziuns
+1) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il
 
-1 Mattas e mats ston far avant la scadenza dal temp da scola in examen da prestaziuns.
-2 Sin dumonda da la cumissiun per la gimnastica da scola fixescha l'uffizi da sport ils detagls dals examens.
-3 Ils resultats vegnan inscrits en il carnet da giuventetgna + sport.
-4 Per bunas prestaziuns po vegnir surdada in'ensaina.
+1. da schaner 2007
+2) DG 470.100
+3) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il
 
-Art.
+1. da schaner 2007
+1.1.2011
 
-4 3
+1
 
-Sport da scola voluntari
+470.150
 
-Supplementarmain tar l'instrucziun obligatoria da gimnastica e sport vegn manà tras in sport da scola voluntari sut la
-responsabladad da las scolas u da las federaziuns da sport.
-Art.
+Ordinaziun executiva davart la promoziun da gimnastica e sport
 
-5 4
+Sport da scola
+voluntar
+
+Art. 4 1)
+Supplementarmain tar l'instrucziun obligatorica da gimnastica e da sport
+vegn manà tras in sport da scola voluntar sut la responsabladad da las
+scolas u da las federaziuns da sport.
 
 Indemnisaziun
 
-L'indemnisaziun per las manadras e per ils manaders dal sport da scola voluntari sa drizza tenor las tariffas da
-giuventetgna + sport.
-Art.
+Art. 5 2)
+L'indemnisaziun per las manadras e per ils manaders dal sport da scola
+voluntar sa drizza tenor las tariffas da giuventetgna + sport.
 
-6 5
-
-Part dals custs da las vischnancas u da las federaziuns da sport
-
-La part dals custs da las vischnancas u da las federaziuns da sport a l'in–demnisaziun da las manadras e dals
-manaders en il sport da scola voluntari importa 75 pertschient.
-Art.
-
-7 6
+Part dals custs da
+las vischnancas u
+da las federaziuns
+da sport
 
 Assicuranza
 
-L'assicuranza è chaussa da las participantas e dals participants. Las mana–dras ed ils manaders responsabels dal curs
-èn obligads da far ils scleriments correspundents avant il cumenzament dal curs.
-Art.
-
-8
-
-Perfecziunament da las persunas d'instrucziun
-
-1 En collavuraziun cun las organisaziuns spezialisadas procura il chantun per il perfecziunament da las magistras e dals
-
-magisters che instrueschan gimnastica e sport.
-2 Ils curs vegnan tschentads en il rom dal perfecziunament general da las magistras e dals magisters. Il departament
-
-d'educaziun po declerar curs sco obligatoris.
-Art.
-
-9
+Perfecziunament
+da las persunas
+d'instrucziun
 
 Organs
 
-Per promover l'intrucziun da gimnastica e sport, dal sport da scola voluntari e dal perfecziunament da las magistras e
-dals magister s'engaschan ultra dals organs da la scola particularmain:
-a)
+Art. 6 3)
+La part dals custs da las vischnancas u da las federaziuns da sport a
+l'indemnisaziun da las manadras e dals manaders en il sport da scola
+voluntar importa 75 pertschient.
+Art. 7 4)
+L'assicuranza è chaussa da las participantas e dals participants. Las
+manadras ed ils manaders responsabels dal curs èn obligads da far ils
+scleriments correspundents avant il cumenzament dal curs.
+Art. 8
+1
+En collavuraziun cun las organisaziuns spezialisadas procura il chantun
+per il perfecziunament da las magistras e dals magisters che instrueschan
+gimnastica e sport.
+2 5)
+Ils curs vegnan tschentads en il rom dal perfecziunament general da las
+magistras e dals magisters. Il departament d'educaziun po declerar curs
+sco obligatorics.
+Art. 9
+Per promover l'instrucziun da gimnastica e da sport, dal sport da scola
+voluntar e dal perfecziunament da las magistras e dals magisters
+s'engaschan ultra dals organs da la scola particularmain:
+a) la cumissiun per la gimnastica da scola;
+b) las cussegliadras ed ils cussegliaders da gimnastica;
+c) 6)l'uffizi.
+1) versiun tenor CR dals 13 da december 1989
+2) versiun tenor CR dals 13 da december 1989
+3) versiun tenor CR dals 24 da matg 1994
+4) versiun tenor CR dals 24 da matg 1994
+5) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il
 
-la cumissiun per la gimnastica da scola
+1. da schaner 2007
+6) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il
 
-b)
+1. da schaner 2007
 
-las cussegliadras ed ils cussegliaders da gimnastica
+2
 
-c)
+1.1.2011
 
-l'uffizi da sport.
+Ordinaziun executiva davart la promoziun da gimnastica e sport
 
-Art.
+470.150
 
-10
-
-Cumissiun per la gimnastica da scola
-
-1 La cumissiun per la gimnastica da scola sa cumpona da tschintg fin set commembras e commembers. La scheffa u il
-
-schef da l'uffizi da sport appartegn d'uffizi a quella sco commembra u sco commember.
-2 La cumissiun sa constituescha sezza.
-
-Art.
-
-11
-
+Art. 10
+1 1)
+La cumissiun per la gimnastica da scola sa cumpona da tschintg fin set Cumissiun per la
+da
+commembras e commembers. La scheffa u il schef da l'uffizi appartegna gimnastica
+scola
+d'uffizi a quella sco commembra u sco commember.
+2
+La cumissiun sa constituescha sezza.
+Art. 11
+La cumissiun per la gimnastica da scola ademplescha las incumbensas Incumbensas
+delegadas ad ella tras la lescha da scola. Ella ha cunzunt l'incumbensa da:
+1. 2)far propostas per directivas e per mussavias per l'instrucziun da
+gimnastica e da sport sco er per il sport da scola voluntar en
+collavuraziun cun l'uffizi;
+2. cussegliar las magistras ed ils magisters en dumondas professiunalas,
+metodicas, pedagogicas ed organisatoricas da l'instrucziun da
+gimnastica e da sport;
+3. instruir e perfecziunar las cussegliadras ed ils cussegliaders da
+gimnastica;
+4. collavurar tar l'organisaziun e tar la realisaziun da curs da
+perfecziunament per las magistras e per ils magisters.
+Art. 12 3)
+Il departament elegia cussegliadras e cussegliaders da gimnastica per ils Cussegliadras e
+da
+circuls da cussegliadras e da cussegliaders da gimnastica fixads dad el. cussegliaders
+gimnastica
+Las conferenzas da las magistras e dals magisters dal circul han il dretg da
+proposta.
+Art. 13
 Incumbensas
-
-La cumissiun per la gimnastica da scola ademplescha las incumbensas de–legadas ad ella tras la lescha da scola. Ella
-ha cunzunt l'incumbensa da:
-1.
-
-far propostas per directivas e per mussavias per l'instrucziun da gimnastica e sport sco er per il sport da scola
-voluntari en collavuraziun cun l'uffizi da sport;
-
-2.
-
-cussegliar las magistras ed ils magisters en dumondas professiunalas, metodicas, pedagogicas ed organisatorias
-da l'instrucziun da gimnastica e da sport;
-
-3.
-
-instruir e perfecziunar las cussegliadras ed ils cussegliaders da gimnastica;
-
-4.
-
-collavurar tar l'organisaziun e la realisaziun da curs da perfecziunament per las magistras e per ils magisters.
-
-Art.
-
-12
-
-Cussegliadras e cussegliaders da gimnastica
-
-Il departament d'educaziun e da sanitad elegia cussegliadras e cussegliaders da gimnastica per ils circuls da
-cussegliadras e cussegliaders da gimnastica fixads dad el. Las conferenzas da las magistras ed dals magisters dal circul
-han il dretg da proposta.
-Art.
-
-13
-
-Incumbensas
-
 Chaussa da las cussegliadras e dals cussegliaders è particularmain da:
-a)
+a) cussegliar la magistraglia da lur circul en dumondas da l'instrucziun
+da gimnastica e da sport e dal sport da scola voluntar sco er en fatgs
+da giuventetgna + sport;
+b) 4)organisar e manar tras curs dal circul en collavuraziun cun l'uffizi
+en il rom d'in perfecziunament general da las magistras e dals
+magisters;
 
-cussegliar la magistraglia da lur circul en dumondas da l'instrucziun da gimnastica e sport e dal sport da scola
-voluntari sco er en fatgs da giuventetgna + sport;
+1) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il
 
-b)
+1. da schaner 2007
+2) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il
 
-organisar e manar tras curs dal circul en collavuraziun cun l'uffizi da sport en il rom d'in perfecziunament general da
-las magistras e dals magisters;
+1. da schaner 2007
+3) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il
 
+1. da schaner 2007
+4) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il
+
+1. da schaner 2007
+1.1.2011
+
+3
+
+470.150
+
+Ordinaziun executiva davart la promoziun da gimnastica e sport
 c)
 
-organisar e manar tras ils examens da prestaziun, inscriver ils resultats en il carnet da giuventetgna + sport, surdar
-ils premis;
+organisar e manar tras ils examens da prestaziun, inscriver ils
+resultats en il carnet da giuventetgna + sport, surdar ils premis;
+1)rapportar annualmain al departament.
 
 d)
-
-rapportar annualmain al departament d'educaziun e da sanitad.
 
 III.
 
 Giuventetgna + sport
 
-Art.
-
-14
-
 Realisaziun
 
-La direcziun, l'organisaziun e la realisaziun da giuventetgna + sport tenor las prescripziuns da la confederaziun vegn
-delegada a l'uffizi da sport.
-Art.
+Art. 14 2)
+La direcziun, l'organisaziun e la realisaziun da giuventetgna + sport tenor
+las prescripziuns da la confederaziun vegn delegada a l'uffizi.
 
-15
+Scolaziun
+d'expertas e
+d'experts
 
-Scolaziun d'expertas e d'experts
+Art. 15 3)
+L'uffizi annunzia las candidatas ed ils candidats per la scolaziun d'expertas
+e d'experts a la scola federala da gimnastica e da sport. La cumissiun da
+giuventetgna + sport e las federaziuns chantunalas da gimnastica e da
+sport han il dretg da proposta.
 
-L'uffizi da sport annunzia las candidatas ed ils candidats per la scolaziun d'expertas e d'experts a la scola federala da
-gimnastica e sport. La cumissiun da giuventetgna + sport e las federaziuns chantunalas da gimnastica e sport han il
-dretg da proposta.
-Art.
+Contribuziuns
+federalas
 
-16
+Art. 16
+Las contribuziuns federalas vegnan pajadas al chantun che paja da sia vart
+las contribuziuns per la scolaziun da manadras e da manaders per
+l'activitad d'experta e d'expert.
 
-Contribuziuns federalas
+Contribuziuns
+chantunalas
 
-Las contribuziuns federalas vegnan pajadas al chantun che paja da sia vart las contribuziuns per la scolaziun da
-manadras e da manaders per l'activitad d'experta e d'expert.
-Art.
+Art. 17 4)
+Il departament d'educaziun, cultura e protecziun da l'ambient relascha en
+enclegientscha cun il departament da finanzas e vischnancas in reglament
+davart la tariffa e davart la calculaziun da la contribuziun chantunala a las
+federaziuns chantunalas da gimnastica e da sport sco er ad autras
+organisaziuns, da las qualas las uniuns, ils clubs e las secziuns surpiglian
+incumbensas en il rom da giuventetgna + sport 5).
 
-17
+1) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4287; entrà en vigur il
 
-Contribuziuns chantunalas
+1. da schaner 2007
+2) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4288; entrà en vigur il
 
-Il departament d'educaziun e da sanitad relascha en enclegientscha cun il departament da finanzas e militar in reglament
-davart la tariffa e la calculaziun da la contribuziun chantunala a las federaziuns chantunalas da gimnastica e sport sco er
-ad autras organisaziuns, da las qualas las uniuns, ils clubs e las secziuns surpiglian incumbensas en il rom da
-giuventetgna + sport. 7
-Art.
+1. da schaner 2007
+3) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4288; entrà en vigur il
 
-18
+1. da schaner 2007
+4) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4288; entrà en vigur il
 
-Assicuranza da responsabladad
+1. da schaner 2007
+5) vesair l'ordinaziun per las contribuziuns a las organisaziuns chantunalas da sport
 
-1 Il chantun fa in'assicuranza da responsabladad per manar tras curs, exer–cizis ed examens da giuventetgna + sport
-
-sco er ulteriuras occurrenzas or–ganisadas da l'uffizi chantunal da sport.
-2 L'assicuranza cumpiglia er la responsabladad legala persunala en la funcziun sco participanta u participant a las
-
-occurrenzas numnadas.
-Art.
-
-19
-
-Organs
-
-Ils organs da giuventetgna + sport èn:
-a)
-
-l'uffizi da sport
-
-b)
-
-la cumissiun da giuventetgna + sport
-
-c)
-
-las expertas ed ils experts da giuventetgna + sport.
-
-Art.
-
-20
-
-Cumissiun per il sport da skis
-
-La cumissiun da giuventetgna + sport consista da maximalmain indesch commembras e commembers. La scheffa u il
-schef da l'uffizi da sport appartegna d'uffizi a quella sco commembra u sco commember. La regenza designescha la
-presidenta u il president. Dal rest sa constituescha la cumi–ssiun sezza.
-Art.
-
-21
-
-Incumbensas
-
-La cumissiun da giuventetgna + sport è l'organ consultativ per giuventetgna + sport. Ella sa fatschenta en spezial cun la
-planisaziun da la scolaziun e dal perfecziunament da manadras e da manaders en il chantun en collavuraziun cun las
-federaziuns. Ella promova l'integraziun da las insti–tuziuns da giuventetgna + sport en l'activitad da las federaziuns. Ella
-pla–nisescha occurrenzas da giuventetgna + sport, champs da scolaziun e centers da trenament en collavuraziun cun
-las federaziuns chantunalas da gimnastica e sport. Ella cusseglia l'uffizi chantunal da sport per eleger las novas expertas
-ed ils novs experts che ston vegnir scolads e las manadras ed ils manaders da giuventetgna + sport.
-Art.
-
-22
-
-Experts
-
-1 En collavuraziun cun las incumbensadas e c un ils incumbensads da las federaziuns regla l'uffizi da sport
-
-l'engaschament da las expertas e dals experts per survegliar ils curs professiunals da sport.
-2 L'uffizi da sport envida regularmain las expertas ed ils experts per ina conferenza d'expertas e d'experts. En questa
-
-conferenza vegnan fixads la moda da lavurar, l'engaschament e l'administraziun ed experientschas vegnan evaluadas.
-IV.
-
-Indemnisaziuns
-
-Art.
-
-23
-
-Indemnisaziuns
-
-1 La regenza fixescha l'indemnisaziun da las commembras e dals com–members da la cumissiun per la gimnastica da
-
-scola e da la cumissiun da giuventetgna + sport en l'ordinaziun per l'indemnisaziun dals collavuraturs en uffizi accessori
-dal chantun Grischun. 8
-2 Il departament d'educaziun e da sanitad fixescha en enclegientscha cun il departament da finanzas e militar
-
-l'indemnisaziun per las cussegliadras ed ils cussegliaders da gimnastica sco er per las expertas e per ils experts a
-chaschun da las conferenzas d'expertas e d'experts.
-V.
-
-Disposiziuns finalas
-
-Art.
-
-24
-
-Entrada en vigur, aboliziun da relaschs
-
-Questa ordinaziun entra en vigur il 1. da schaner 1975. Per quest termin vegnan abolidas l'ordinaziun davart la
-gimnastica da scola e l'instrucziun preliminara da gimnastica e sport en il chantun Grischun dals 29 da mars 1965 9 sco
-er il reglament davart l'instrucziun preliminara da gimnastica e sport dals 14 da favrer 1966 10 .
-annotaziun finala
-1
-
-DG 421.000
-
-2
-
-DG 470.100
-
-3
-
-versiun tenor CR dals 13 da december 1989
+per "giuventetgna + sport", DG 470.300
 
 4
 
-versiun tenor CR dals 13 da december 1989
+1.1.2011
+
+Ordinaziun executiva davart la promoziun da gimnastica e sport
+
+470.150
+
+Art. 18
+1 1)
+Il chantun fa in'assicuranza da responsabladad per manar tras curs, Assicuranza da
+exercizis ed examens da giuventetgna + sport sco er ulteriuras occurrenzas responsabladad
+organisadas da l'uffizi.
+2
+L'assicuranza cumpiglia er la responsabladad legala persunala en la
+funcziun sco participanta u sco participant a las occurrenzas numnadas.
+Art. 19
+Ils organs da giuventetgna + sport èn:
+a) 2)l'uffizi;
+b) la cumissiun da giuventetgna + sport;
+c) las expertas ed ils experts da giuventetgna + sport.
+
+Organs
+
+Art. 20 3)
+La cumissiun da giuventetgna + sport consista da maximalmain indesch Cumissiun da
++
+commembras e commembers. La scheffa u il schef da l'uffizi appartegna giuventetgna
+sport
+d'uffizi a quella sco commembra u sco commember. La regenza
+designescha la presidenta u il president. Dal rest sa constituescha la
+cumissiun sezza.
+Art. 21 4)
+La cumissiun da giuventetgna + sport è l'organ consultativ per Incumbensas
+giuventetgna + sport. Ella sa fatschenta en spezial cun la planisaziun da la
+scolaziun e dal perfecziunament da manadras e da manaders en il chantun
+en collavuraziun cun las federaziuns. Ella promova l'integraziun da las
+instituziuns da giuventetgna + sport en l'activitad da las federaziuns. Ella
+planisescha occurrenzas da giuventetgna + sport, champs da scolaziun e
+centers da trenament en collavuraziun cun las federaziuns chantunalas da
+gimnastica e da sport. Ella cusseglia l'uffizi per eleger las novas expertas
+ed ils novs experts che ston vegnir scolads e las manadras ed ils manaders
+da giuventetgna + sport.
+
+1) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4288; entrà en vigur il
+
+1. da schaner 2007
+2) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4288; entrà en vigur il
+
+1. da schaner 2007
+3) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4288; entrà en vigur il
+
+1. da schaner 2007
+4) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4288; entrà en vigur il
+
+1. da schaner 2007
+1.1.2011
 
 5
 
-versiun tenor CR dals 24 da matg 1994
+470.150
+
+Expertas ed
+experts
+
+Ordinaziun executiva davart la promoziun da gimnastica e sport
+
+Art. 22 1)
+1
+En collavuraziun cun las incumbensadas e cun ils incumbensads da las
+federaziuns regla l'uffizi l'engaschament da las expertas e dals experts per
+survegliar ils curs professiunals da sport.
+2
+L'uffizi envida regularmain las expertas ed ils experts ad ina conferenza
+d'expertas e d'experts. En questa conferenza vegnan fixads la moda da
+lavurar, l'engaschament e l'administraziun ed experientschas vegnan
+evaluadas.
+
+IV.
+Indemnisaziuns
+
+Art. 23
+1
+La regenza fixescha l'indemnisaziun da las commembras e dals
+commembers da la cumissiun per la gimnastica da scola e da la cumissiun
+da giuventetgna + sport en l'ordinaziun per l'indemnisaziun dals
+collavuraturs en uffizi accessori dal chantun Grischun 2).
+2 3)
+Il departament d'educaziun, cultura e protecziun da l'ambient fixescha
+en enclegientscha cun il departament da finanzas e vischnancas
+l'indemnisaziun per las cussegliadras e per ils cussegliaders da gimnastica
+sco er per las expertas e per ils experts a chaschun da las conferenzas
+d'expertas e d'experts.
+
+V.
+Entrada en vigur,
+aboliziun da
+relaschs
+
+Indemnisaziuns
+
+Disposiziuns finalas
+
+Art. 24
+Questa ordinaziun entra en vigur il 1. da schaner 1975. Per quest termin
+vegnan abolidas l'ordinaziun davart la gimnastica da scola e l'instrucziun
+preliminara da gimnastica e sport en il chantun Grischun dals 29 da mars
+1965 4) sco er il reglament davart l'instrucziun preliminara da gimnastica e
+sport dals 14 da favrer 1966 5).
+
+1) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4288; entrà en vigur il
+
+1. da schaner 2007
+2) DG 170.420, part III (educaziun publica) cifras 3 resp. 18
+3) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4288; entrà en vigur il
+
+1. da schaner 2007
+4) CUL 1965, 22
+5) CUL 1966, 129
 
 6
 
-versiun tenor CR dals 24 da matg 1994
-
-7
-
-vesair l'ordinaziun per las contribuziuns a las organisaziuns chantunalas da sport per "giuventetgna + sport", DG
-
-470.300
-8
-
-DG 170.420, part III (educaziun publica) cifras 3 resp. 18
-
-9
-
-CUL 1965, 22
-
-10
-
-CUL 1966, 129
+1.1.2011
