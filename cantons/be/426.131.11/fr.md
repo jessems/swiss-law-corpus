@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.131.11"
 title: "Verordnung über den Schutz des Grossen Moossees (Naturschutzgebiet)"
 lang: "fr"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/117280/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21346"
 format: "pdf"
 ---
@@ -16,14 +16,14 @@ Ordonnance
 portant mise sous protection du Grand Moossee (réserve naturelle)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 83 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse [RSB 211.1] et l'article 5 de la
-loi du 6 octobre 1940 sur l'introduction du Code pénal suisse [RSB 311] ,
+loi du 6 octobre 1940 sur l'introduction du Code pénal suisse [RSB 311.1],
 sur proposition de la Direction des forêts,
 arrête:
 I. Champ d'application
-Article premier
-1 Le Grand Moossee et ses rives, au sens de l'article 3, propriété de l'Etat de Berne, sont déclarés
+Art. 1
+1 Le Grand Moossee et ses rives, au sens de l'article 3, propriété du canton de Berne [Teneur du 26. 4.
 
-domaine protégé.
+2006], sont déclarés domaine protégé.
 2 Celui-ci se divise en deux zones.
 
 Art. 2
@@ -32,53 +32,72 @@ Art. 3
 La réserve comprend:
 Zone A
 a
-b
 
 Le Grand Moossee, ainsi que ses rives et berges sur une largeur de 3 m;
+
+b
+
 l'embouchure et la sortie de l'Urtenen, ainsi que ses rives et berges jusqu'à la limite extérieure de
 la zone B.
 
 Zone B
 Délimitation: du pont de l'Urtenen à l'ouest du lac le long de la route communale jusqu'à la route cantonale
-Lyss-Schönbühl, longeant cette dernière jusqu'à la route d'accès à l'autoroute, puis suivant celle-ci en
+Lyss–Schönbühl, longeant cette dernière jusqu'à la route d'accès à l'autoroute, puis suivant celle-ci en
 direction sud et enjambant l'Urtenen jusqu'au projet de collecteur pour la station d'épuration du syndicat de
-communes ARA Moossee-Urtenenbach, longeant ce canal vers l'aval jusqu'à son intersection avec la
-route communale Moosseedorf-Wiggiswil et suivant cette route en direction nord jusqu'au pont de
+communes ARA Moossee–Urtenenbach, longeant ce canal vers l'aval jusqu'à son intersection avec la
+route communale Moosseedorf–Wiggiswil et suivant cette route en direction nord jusqu'au pont de
 l'Urtenen, sans la zone A.
 II. Dispositions de protection
 Art. 4
 Dans la zone A, il est interdit:
 a
-b
-c
-d
-e
-f
-g
-h
 
 d'apporter des modifications quelconques à l'état actuel;
+
+b
+
 de sillonner le lac avec des bateaux de tout genre;
+
+c
+
 de se baigner en dehors de l'établissement balnéaire de Moosseedorf;
+
+d
+
 de déverser des eaux usées, de déposer des matériaux, des ordures, des décombres ou autres
 objets de ce genre, ou d'allumer des feux;
+
+e
+
 de circuler avec des véhicules à moteur ou à bicyclette, de faire de l'équitation, de pénétrer dans
 les roseaux et les broussailles;
+
+f
+
 de camper ou de dresser des tentes, de stationner avec des caravanes ou d'autres véhicules;
+
+g
+
 de cueillir ou de s'approprier d'autre façon des plantes, ou de commettre toute autre déprédation
 dans le monde des plantes;
+
+h
+
 de troubler le règne animal, d'endommager ou d'enlever les nids et les gîtes, de laisser vaguer
 les chiens.
 
 Art. 5
-
 Demeurent réservés:
 a
-b
-c
 
 l'exercice de la chasse et de la pêche dans les limites des dispositions légales;
+
+b
+
 l'utilisation du chemin pédestre;
+
+c
+
 l'exploitation agricole usuelle.
 
 Art. 6
@@ -86,10 +105,12 @@ Dans la zone B, les constructions de tout genre sont interdites.
 Art. 7
 Demeurent réservées:
 a
-b
 
 des constructions nouvelles ou des transformations à destination agricole et en harmonie avec le
 paysage;
+
+b
+
 d'autres constructions et ouvrages qui, en plus des permis nécessaires usuellement, doivent être
 approuvés par l'Inspection de la protection de la nature [Teneur du 30. 6. 1993] .
 
@@ -106,19 +127,25 @@ registre foncier sur les feuillets des biens-fonds sis dans les deux zones, sous
 naturelle du Grand Moossee, ordonnance du 23 août 1963»
 Art. 11
 En cas d'inobservation des prescriptions de la présente ordonnance, l'Inspection de la protection de la
-nature [Teneur du 30. 6. 1993] peut ordonner le rétablissement de l'état de droit dans un délai approprié. S'il
-n'est pas donné suite à une telle injonction, l'Inspection de la protection de la nature [Teneur du 30. 6. 1993]
-est autorisée à faire procéder aux mesures nécessaires aux frais du coupable.
-Art. 12
-Les contrevenants à la présente ordonnance sont passibles d'amende ou d'arrêts.
+nature [Teneur du 30. 6. 1993] peut ordonner le rétablissement de l'état de droit dans un délai approprié.
+S'il n'est pas donné suite à une telle injonction, l'Inspection de la protection de la nature [Teneur du 30. 6.
+1993] est autorisée à faire procéder aux mesures nécessaires aux frais du coupable.
+Art. 12 [Teneur du 26. 4. 2006]
+Les contrevenants à la présente ordonnance sont passibles d'amende.
 Art. 13
 La présente ordonnance sera publiée dans la Feuille officielle du canton de Berne, ainsi que dans les
-Feuilles d'avis officielles des districts d'Aarberg, Berne et Fraubrunnen. Elle entrera en vigueur [21. 9. 1963]
-dès sa publication et sera insérée au Bulletin des lois.
+Feuilles d'avis officielles des districts d'Aarberg, Berne et Fraubrunnen. Elle entrera en vigueur [21. 9.
+1963] dès sa publication et sera insérée au Bulletin des lois.
 Berne, 23 août 1963
 Au nom du Conseil-exécutif,
 le président: Moine
 le chancelier: Hof
 Appendice
+23.8.1963 O
+
+BL 1963/149; en vigueur dès le 21. 9. 1963
 Modifications
-30. 6. 1993 O BL 1993/504; en vigueur dès le 1. 1. 1993
+30.6.1993 O
+BL 1993/504; en vigueur dès le 1. 1. 1993
+26.4.2006 O
+ROB 06–53; en vigueur dès le 1. 1. 2007
