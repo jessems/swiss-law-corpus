@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/52737/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/52739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "pdf"
 ---
@@ -512,7 +512,7 @@ c. Institute
 Organisation und Aufgaben
 
 Die Institute regeln ihre Organisation und die Wahl der Institutsleitung in einem Reglement. Reglement und
-Wahl der Leitung bedürfen der Genehmigung durch die Dekanin oder den Dekan.
+Wahl der Leitung bedürfen der Genehmigung durch die Rektorin oder den Rektor. 2a
 1
 
 2
@@ -684,6 +684,17 @@ Luzern verpflichtet.
 Der Universitätsrat erlässt für die Berufung von Professorinnen und Professoren Rahmenbestimmungen
 
 zuhanden der Fakultäten.
+
+Für externe Gutachten, welche im Zusammenhang mit Berufungen oder Beförderungen auf eine Professur
+erstellt werden, gilt folgende Anforderung: Sie müssen über Beziehungen zwischen Gutachterin und
+begutachteter Person Auskunft geben. Offenzulegen sind insbesondere Verhältnisse Lehrerin/Schüler
+beziehungsweise solche der Promotionsbetreuung, die gemeinsame Tätigkeit im Vorstand einer
+wissenschaftlichen Vereinigung, die gemeinsame Herausgeberschaft von Sammelbänden oder
+wissenschaftlichen Zeitschriften, häufige gemeinsame Auftritte und biologische oder soziale Verwandtschaft.
+4
+
+4a
+
 § 28
 
 Privatdozentinnen und -dozenten
@@ -796,10 +807,11 @@ Sie unterliegen an der Universität Luzern den gleichen Regelungen wie Mobilitä
 Herkunftsuniversität Studierenden der Universität Luzern Gegenrecht bietet.
 2
 
-Gaststudierende werden im Nebenfach zu den Abschlussprüfungen zugelassen und erhalten ein
-entsprechendes Zertifikat.
 3
 
+Gaststudierende werden im Nebenfach zu den Abschlussprüfungen zugelassen und erhalten ein
+
+entsprechendes Zertifikat.
 § 35
 1
 
@@ -916,12 +928,13 @@ einschlägigen wissenschaftsethischen Richtlinien.
 3
 
 § 44
+1
 
 Forschungsfonds
 
 Die Universität Luzern führt einen Forschungsfonds, aus dem ausgewählte Forschungsprojekte von
+
 Angehörigen der Universität finanziert oder teilfinanziert werden können.
-1
 
 Die Mittel aus dem Forschungsfonds werden auf der Grundlage der Qualität der bisher erzielten sowie der
 zu erwartenden Ergebnisse verteilt. Bei der Verteilung der Mittel ist auch der Förderung des
@@ -1043,6 +1056,7 @@ Vorlesungsverzeichnis
 
 Alle Lehrveranstaltungen eines Semesters sind im Vorlesungsverzeichnis anzukündigen, das von der
 Rektorin oder vom Rektor publiziert wird.
+
 § 54
 
 Semester
@@ -1056,7 +1070,6 @@ schweizerischen Universitäten festgesetzt.
 Besondere Veranstaltungen können auch in der lehrveranstaltungsfreien Zeit durchgeführt werden.
 
 V. Drittmittel und Eigenfinanzierung
-
 § 55
 
 Drittmittel
@@ -1138,3 +1151,64 @@ Luzern, 12. Dezember 2001
 Im Namen des Universitätsrates
 Der Präsident: Dr. Ulrich Fässler
 Der Rektor: Prof. Dr. Markus Ries
+
+* G 2002 65. Vom Senat genehmigt am 28. Oktober 2002.
+1 SRL Nr. 539
+2 SRL Nr. 539
+2a Fassung gemäss Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 411).
+3 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 319).
+4 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 319).
+4a Eingefügt durch Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 411).
+5 SRL Nr. 539
+6 G 1996 210 (SRL Nr. 540)
+
+Tabelle der Änderungen des Statuts der Universität Luzern vom 12. Dezember 2001 (G 2002 65)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+21. 9. 05
+
+—
+
+G 2005 319
+
+2.
+
+Änderung
+
+6. 12. 06
+
+—
+
+G 2006 411
+
+§ 23
+§ 23a
+§§ 21, 27
+
+geändert
+eingefügt
+geändert
+
+1
