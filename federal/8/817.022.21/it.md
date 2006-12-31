@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/805"
 title: "Ordinanza del DFI del 23 novembre 2005 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr)"
 short: "OCDerr"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle derrate alimentari
 817.022.21
 
 (OCDerr)
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 12 dicembre 2006)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -88,12 +88,12 @@ il Paese di produzione (art. 15 e 16);
 
 h.
 
-un’indicazione quale «contiene alcol» per le derrate che presentano un tenore di alcol etilico superiore a 0,5 per cento in massa;
+...2
 
 i.
 
 il tenore alcolico per le bevande alcoliche (art. 3 cpv. 1 dell’O del DFI del
-23 nov. 20052 sulle bevande alcoliche);
+23 nov. 20053 sulle bevande alcoliche);
 
 j.
 
@@ -122,7 +122,7 @@ o.
 un’indicazione per le derrate alimentari, gli additivi e le sostanze ausiliarie
 per la lavorazione che sono organismi geneticamente modificati (OGM),
 contengono OGM o sono ottenuti da OGM (art. 7 dell’O del DFI del 23 nov.
-20053 concernente le derrate alimentari geneticamente modificate);
+20054 concernente le derrate alimentari geneticamente modificate);
 
 p.
 
@@ -151,27 +151,29 @@ etichette da apporsi sull’imballaggio.
 
 nuovo imballaggio) è consentito tralasciare sull’imballaggio esterno le indicazioni
 prescritte se le stesse:
+a.
 
 2
 3
+4
 
 2
 
-a.
-
 figurano sui singoli imballaggi contenuti all’interno; e
 
-b.
-
-sono leggibili dall’esterno per i consumatori oppure nel punto di vendita si
-provvede a informare in altro modo.
-
+Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4981).
 RS 817.022.110
 RS 817.022.51
 
 Caratterizzazione e pubblicità
 
+b.
+
 817.022.21
+
+sono leggibili dall’esterno per i consumatori oppure nel punto di vendita si
+provvede a informare in altro modo.
 
 4 Se la superficie singola stampabile più grande è inferiore a 10 cm2, è consentito
 
@@ -184,7 +186,7 @@ o all’invio.
 6 Le
 
 quantità devono essere indicate secondo le prescrizioni dell’ordinanza
-dell’8 giugno 19984 sulle dichiarazioni.
+dell’8 giugno 19985 sulle dichiarazioni.
 
 Sezione 2: Denominazione specifica
 Art. 3
@@ -225,7 +227,7 @@ maniera di», «tipo», «genere».
 riconoscere senza difficoltà la natura, il genere, la sorta, la specie e la costituzione
 della derrata alimentare.
 
-4
+5
 
 RS 941.281
 
@@ -243,7 +245,7 @@ Denominazioni protette
 a.
 
 una denominazione di origine protetta ai sensi dell’ordinanza del 28 maggio
-19975 sulle DOP/IGP;
+19976 sulle DOP/IGP;
 
 b.
 
@@ -262,13 +264,13 @@ a.
 
 le denominazioni specifiche riguardanti carne, preparazioni a base di carne o
 prodotti a base di carne, secondo l’articolo 8 dell’ordinanza del DFI del
-23 novembre 20056 sulle derrate alimentari di origine animale; è fatto salvo
+23 novembre 20057 sulle derrate alimentari di origine animale; è fatto salvo
 l’articolo 8 capoverso 4 della presente ordinanza;
 
 b.
 
 le denominazioni specifiche riguardanti vino, secondo gli articolo 6 e 9
-dell’ordinanza del DFI del 23 novembre 20057 sulle bevande alcoliche.
+dell’ordinanza del DFI del 23 novembre 20058 sulle bevande alcoliche.
 
 Sezione 3: Elenco degli ingredienti
 Art. 5
@@ -283,9 +285,9 @@ lavorazione.
 
 2 In deroga al capoverso 1 vale quanto segue:
 
-5
 6
 7
+8
 
 4
 
@@ -354,7 +356,7 @@ i.
 
 fatto salvo l’articolo 8, non occorre indicare gli ingredienti seguenti:
 1. additivi trasferiti, secondo l’articolo 3 dell’ordinanza del DFI del
-23 novembre 20058 sugli additivi ammessi nelle derrate alimentari
+23 novembre 20059 sugli additivi ammessi nelle derrate alimentari
 (OAdd), se tecnologicamente non hanno più alcun effetto sul prodotto
 finito,
 2. le sostanze di supporto e i solventi veicolati presenti nei preparati di
@@ -370,7 +372,7 @@ Modalità per l’indicazione degli ingredienti
 
 Sono eccettuati gli additivi.
 
-8
+9
 
 RS 817.022.31
 
@@ -412,6 +414,8 @@ l’indicazione dell’origine vegetale specifica (p. es. «amido di frumento mo
 succedanei dello zucchero aggiunti allo scopo di edulcorare possono essere
 indicati anche omettendo la designazione della categoria di «edulcorante».
 
+7bis L’etanolo (alcol o alcol etilico) aggiunto a scopo di conservazione può essere
+indicato anche senza la denominazione specifica «conservanti».10
 8 Fatto salvo l’articolo 8, gli aromi devono essere indicati mediante il termine «aro-
 
 ma» o una denominazione più precisa o una descrizione dell’aroma. Vale inoltre
@@ -434,19 +438,24 @@ derrata alimentare o dal supporto dell’aroma in questione.
 
 derrate alimentari che contengono aspartame (E 951) oppure aspartameacesulfame (E 962) devono recare l’indicazione «contiene una fonte di fenilalanina».
 
+10
+
+6
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+
+Caratterizzazione e pubblicità
+
+817.022.21
+
 10 Le derrate alimentari che presentano un tenore di succedanei dello zucchero
 superiore a 100 g per kg o litro devono recare l’indicazione «un consumo eccessivo
 può avere effetti lassativi».
 11 Le derrate alimentari la cui conservabilità è prolungata mediante gas d’imballaggio devono recare un’indicazione quale «confezionato in atmosfera protettiva».
 12 È vietato usare nomi di fantasia o nomi di produttore.
 
-6
-
-Caratterizzazione e pubblicità
-
 Art. 7
-
-817.022.21
 
 Indicazione degli ingredienti composti
 
@@ -488,21 +497,19 @@ d’orzo», «emulsionante (lecitina di soia)», «aroma naturale di arachidi»)
 
 zione, alle sostanze di supporto e ai solventi veicolati, agli antiossidanti e ai conservanti autorizzati negli aromi, così come agli additivi trasferiti (p. es. «colorante E
 129 (su amido di frumento)»).
-3 Gli ingredienti ai sensi dei capoversi 1 e 2 devono essere indicati anche se sono
-
-stati mescolati inavvertitamente in un’altra derrata alimentare o ne hanno contaminato il contenuto, purché il loro tenore, riferito al prodotto finale, superi o possa superare le quantità seguenti:
-a.
-
-10 mg di SO2 per kg o l, nel caso dei solfiti;
-
 7
 
 817.022.21
 
 Derrate alimentari e oggetti d'uso
 
+3 Gli ingredienti ai sensi dei capoversi 1 e 2 devono essere indicati anche se sono
+
+stati mescolati inavvertitamente in un’altra derrata alimentare o ne hanno contaminato il contenuto, purché il loro tenore, riferito al prodotto finale, superi o possa superare le quantità seguenti:
+a.
 b.
 
+10 mg di SO2 per kg o l, nel caso dei solfiti;
 10 mg di prolamina (gliadina) per 100 g in massa liofilizzata di derrata alimentare, nel caso di cereali contenenti glutine;
 
 c.
@@ -563,6 +570,10 @@ c.
 casi nei quali, in base ad altre prescrizioni della presente ordinanza, occorre
 indicare la presenza di edulcoranti, alcol, caffeina, chinina, anidride carbonica o zucchero (p. es. «con zucchero ed edulcoranti», «contiene alcol», «contiene anidride carbonica», «zuccherato»);
 
+Caratterizzazione e pubblicità
+
+817.022.21
+
 d.
 
 ingredienti le cui quantità devono figurare conformemente a un’altra prescrizione;
@@ -574,17 +585,14 @@ determinanti per la scelta dei consumatori, dato che la loro variazione di
 quantità non è essenziale per caratterizzare la derrata alimentare o non la
 distingue da altre derrate simili;
 
-Caratterizzazione e pubblicità
-
 f.
-
-Art. 10
-
-817.022.21
 
 vitamine, sali minerali o altre sostanze essenziali o fisiologicamente utili, nei
 casi in cui figurino nell’ambito della caratterizzazione del valore nutritivo
 (art. 22–29).
+
+Art. 10
+
 Modalità per l’indicazione quantitativa
 
 1 La quantità degli ingredienti deve essere indicata in per cento in massa. È determi-
@@ -628,6 +636,13 @@ Definizioni
 1 La data minima di conservabilità è la data fino alla quale la derrata alimentare
 
 conserva le sue qualità specifiche in adeguate condizioni di conservazione.
+
+9
+
+817.022.21
+
+Derrate alimentari e oggetti d'uso
+
 2 La data di consumo è la data entro la quale una derrata alimentare dev’essere
 
 consumata. Dopo tale data la derrata alimentare non può più essere consegnata come
@@ -637,16 +652,9 @@ Art. 12
 Principi
 
 1 Sulle derrate alimentari deve essere indicata la data minima di conservabilità.
-
-9
-
-817.022.21
-
-Derrate alimentari e oggetti d'uso
-
 2 Nel caso delle derrate alimentari che devono essere conservate al freddo ai sensi
 
-dell’articolo 25 dell’ordinanza del DFI del 23 novembre 20059 sui requisiti igienici,
+dell’articolo 25 dell’ordinanza del DFI del 23 novembre 200511 sui requisiti igienici,
 al posto della data minima di conservabilità deve essere indicata la data di consumo.
 Art. 13
 
@@ -658,11 +666,10 @@ a.
 frutti e verdure freschi che non siano stati sbucciati, tagliati o manipolati analogamente; l’indicazione è invece necessaria per i semi germinali e altri
 prodotti simili (germogli di leguminose ecc.);
 
-b.
-
-bevande alcoliche che presentano un tenore alcolico superiore al 7 per cento
-in volume;
-
+abis.12 vini, vini liquorosi, vivi spumanti, vini aromatizzati e prodotti simili ottenuti da frutti diversi dall’uva nonché di bevande alcoliche ottenute da uva o
+mosto di uva;
+b.13 bevande alcoliche che presentano un tenore alcolico uguale o superiore al
+10 per cento in volume;
 c.
 
 aceto;
@@ -681,7 +688,7 @@ prodotti di confetteria costituiti esclusivamente da sorte di zuccheri con sosta
 
 g.
 
-miele;
+...14
 
 h.
 
@@ -693,9 +700,33 @@ gelati in imballaggi-porzioni;
 
 j.
 
-derrate alimentari che sono consegnate per il consumo entro le 24 ore.
+derrate alimentari che sono consegnate per il consumo entro le 24 ore;
+
+k.15 bevande alcoliche o non alcoliche in recipienti singoli di oltre 5 litri, distribuite in ristoranti, ospedali, mense e istituti simili.
+
+11
+12
+13
+14
+15
+
+10
+
+RS 817.024.1
+Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4981).
+Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+
+Caratterizzazione e pubblicità
 
 Art. 14
+
+817.022.21
 
 Modalità per la datazione
 
@@ -703,10 +734,9 @@ Modalità per la datazione
 
 a.
 
-la data di consumo:
-
 b.
 
+la data di consumo:
 1.
 
 in tedesco: «verbrauchen bis … »,
@@ -731,16 +761,6 @@ il giorno; «da consumare preferibilmente entro fine …», negli altri casi.
 2 Unitamente alle diciture di cui al capoverso 1, deve essere indicata la data stessa,
 
 oppure il punto dell’imballaggio in cui essa figura.
-9
-
-10
-
-RS 817.024.1
-
-Caratterizzazione e pubblicità
-
-817.022.21
-
 3 La data consiste nell’indicazione esplicita, nell’ordine, del giorno, del mese e
 
 dell’anno.
@@ -788,6 +808,12 @@ b.
 
 i prodotti vegetali raccolti in Svizzera;
 
+11
+
+817.022.21
+
+Derrate alimentari e oggetti d'uso
+
 c.
 
 la carne di animali allevati in Svizzera, il cui ingrasso è avvenuto principalmente in Svizzera o che in Svizzera hanno trascorso la maggior parte della
@@ -819,13 +845,6 @@ quello da cui provengono le materie prime o gli ingredienti, deve essere indicat
 più piccola zona geografica di provenienza della derrata alimentare, delle materie
 prime o degli ingredienti (p. es. «lattuga da taglio dell’Unione Europea», «pesce del
 Mar Baltico»).
-
-11
-
-817.022.21
-
-Derrate alimentari e oggetti d'uso
-
 6 È consentito rinunciare all’indicazione del Paese di produzione, se questo risulta
 
 dalla denominazione specifica o dall’indirizzo di cui all’articolo 2 capoverso 1
@@ -863,7 +882,15 @@ più come riferimento a una determinata provenienza e che per questo sono
 divenute denominazioni della categoria del prodotto.
 
 3 Se, in caso di obbligo di caratterizzazione ai sensi del capoverso 1, non può essere
-indicato un determinato Paese di produzione (p. es. i Paesi di produzione che cambiano secondo la stagione o una materia prima proveniente da diversi Paesi di produzione) o se non è possibile stabilire in modo univoco il Paese dal quale proviene la
+indicato un determinato Paese di produzione (p. es. i Paesi di produzione che cambiano secondo la stagione o una materia prima proveniente da diversi Paesi di pro-
+
+12
+
+Caratterizzazione e pubblicità
+
+817.022.21
+
+duzione) o se non è possibile stabilire in modo univoco il Paese dal quale proviene la
 materia prima, va indicata la più piccola zona geografica da cui proviene la materia
 prima (p. es. «SEE», «Mar Baltico»).
 4 Per le derrate alimentari prive di elenco degli ingredienti, l’indicazione di cui al
@@ -873,9 +900,6 @@ capoverso 1 va riportata nello stesso campo visivo della denominazione specifica
 Sezione 8: Indicazioni concernenti lo stato fisico
 Art. 17
 Se l’omissione di un’indicazione può trarre in inganno, occorre specificare:
-
-12
-
 a.
 
 lo stato fisico della derrata alimentare (p. es. in polvere, liquido); oppure
@@ -884,15 +908,11 @@ b.
 
 lo speciale trattamento tecnologico subito dalla derrata alimentare (p. es. liofilizzazione, concentrazione, affumicatura, trattamento con ozono).
 
-Caratterizzazione e pubblicità
-
-817.022.21
-
 Sezione 9: Derrate alimentari refrigerate e surgelate
 Art. 18
 1 Le derrate alimentari che devono essere conservate al freddo ai sensi dell’artico-
 
-lo 25 dell’ordinanza del DFI del 23 novembre 200510 sui requisiti igienici o secondo
+lo 25 dell’ordinanza del DFI del 23 novembre 200516 sui requisiti igienici o secondo
 le prescrizioni termiche specifiche della stessa ordinanza devono essere munite di
 un’indicazione sulla temperatura di conservazione.
 2 Per le derrate alimentari surgelate le indicazioni di cui al capoverso 1 devono
@@ -922,7 +942,17 @@ Definizione
 Per partita s’intende un insieme di unità di produzione o di vendita di una derrata
 alimentare che sono state prodotte, fabbricate o imballate in condizioni praticamente
 uguali.
+
+16
+
+RS 817.024.1
+
+13
+
+817.022.21
 Art. 20
+
+Derrate alimentari e oggetti d'uso
 
 Principio ed eccezioni
 
@@ -930,8 +960,6 @@ Principio ed eccezioni
 
 stabilire la partita alla quale appartengono.
 2 Non è necessario indicare la partita:
-
-10
 
 a.
 
@@ -956,14 +984,7 @@ d.
 sulle porzioni individuali di gelato, per le quali è sufficiente l’indicazione
 sull’imballaggio collettivo.
 
-RS 817.024.1
-
-13
-
-817.022.21
 Art. 21
-
-Derrate alimentari e oggetti d'uso
 
 Modalità per l’indicazione della partita
 
@@ -984,8 +1005,6 @@ suo tenore di sostanze nutritive.
 
 2 Per la caratterizzazione del valore nutritivo sono considerati:
 
-11
-
 14
 
 a.
@@ -1004,15 +1023,16 @@ b.
 proteine: il tenore proteico, calcolato con la formula: proteine = azoto totale
 (secondo Kjeldahl) × 6,25;
 
-c.
+Caratterizzazione e pubblicità
 
-carboidrati: ogni carboidrato metabolizzato dall’organismo umano, compresi
-i polialcoli;
+817.022.21
 
+c.17 carboidrati: ogni carboidrato metabolizzato dall’organismo umano, compresi
+i polialcoli, senza tuttavia le fibre alimentari di cui alla lettera i;
 d.
 
 zuccheri: le sorte di zuccheri ai sensi dell’articolo 2 dell’ordinanza del DFI
-del 23 novembre 200511 sulle sorte di zuccheri, le derrate alimentari dolci e i
+del 23 novembre 200518 sulle sorte di zuccheri, le derrate alimentari dolci e i
 prodotti di cacao;
 
 e.
@@ -1038,19 +1058,13 @@ fibre alimentari: sostanze di origine prevalentemente vegetale, che non sono
 idrolizzate dagli enzimi endogeni del tratto digestivo umano, ma che sono
 parzialmente fermentati da microbi nell’intestino retto.
 
-RS 817.022.101
-
-Caratterizzazione e pubblicità
-
 Art. 23
-
-817.022.21
 
 Principio
 
 1 La caratterizzazione del valore nutritivo è facoltativa. Sono fatti salvi il capover-
 
-so 2 e le disposizioni dell’ordinanza del DFI del 23 novembre 200512 sugli alimenti
+so 2 e le disposizioni dell’ordinanza del DFI del 23 novembre 200519 sugli alimenti
 speciali.
 2 Se l’imballaggio, la confezione, l’etichetta, la pubblicità o la caratterizzazione di
 
@@ -1070,6 +1084,11 @@ Indicazioni necessarie
 1 La caratterizzazione del valore nutritivo deve recare le seguenti indicazioni, rias-
 
 sunte possibilmente in una tabella e nell’ordine seguente:
+
+17
+18
+19
+
 a.
 
 valore energetico (valore calorico) e tenore di proteine, carboidrati e grassi;
@@ -1079,6 +1098,17 @@ b.
 
 valore energetico (valore calorico) e tenore di proteine, carboidrati, zuccheri,
 grassi, acidi grassi saturi, fibre alimentari e sodio.
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+RS 817.022.101
+RS 817.022.104
+
+15
+
+817.022.21
+
+Derrate alimentari e oggetti d'uso
 
 2 Il tenore di zucchero, di polialcoli o di amido deve figurare immediatamente dopo
 
@@ -1105,16 +1135,8 @@ grassi, di cui
 4 Le indicazioni prescritte devono basarsi su valori medi desunti:
 
 a.
-12
 
 dall’analisi della derrata alimentare;
-RS 817.022.104
-
-15
-
-817.022.21
-
-Derrate alimentari e oggetti d'uso
 
 b.
 
@@ -1142,9 +1164,15 @@ consentito indicare il tenore di vitamine o di sali minerali, se la derrata ne c
 in quantità significative.
 2 Una derrata alimentare contiene quantità significative di vitamine o di sali minerali
 
-se il 15 per cento della dose giornaliera ai sensi dell’allegato 1 dell’ordinanza del
-DFI del 23 novembre 200513 sull’aggiunta di sostanze essenziali o fisiologicamente
-utili a derrate alimentari è contenuto:
+se alla fine del termine di conservabilità il 15 per cento della dose giornaliera ai
+sensi dell’allegato 1 dell’ordinanza del DFI del 23 novembre 200520 sull’aggiunta di
+sostanze essenziali o fisiologicamente utili a derrate alimentari è contenuto:21
+
+20
+21
+
+16
+
 a.
 
 in 100 g o in 100 ml di derrata alimentare; oppure
@@ -1153,11 +1181,20 @@ b.
 
 in una confezione contenente una sola porzione.
 
+RS 817.022.32
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+
+Caratterizzazione e pubblicità
+
+817.022.21
+
 3 Una derrata alimentare può far riferimento a un tenore particolarmente alto con
 
-espressioni quali «ricco di vitamina C», se nella razione giornaliera ai sensi
-dell’allegato 3 dell’ordinanza del DFI del 23 novembre 2005 sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari è contenuta la razione
-giornaliera ai sensi dell’allegato 1 della stessa ordinanza.
+espressioni quali «ricco di vitamina C», se alla fine del termine di conservabilità
+nella razione giornaliera ai sensi dell’allegato 3 dell’ordinanza del DFI del 23 novembre 2005 sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate
+alimentari è contenuta la razione giornaliera ai sensi dell’allegato 1 della stessa
+ordinanza.22
 4 Per indicare il tenore di vitamine o di sali minerali vanno utilizzate le denomina-
 
 zioni di cui all’allegato 1 dell’ordinanza del DFI del 23 novembre 2005 sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari. Inoltre, la
@@ -1176,17 +1213,6 @@ figurare le indicazioni di cui all’articolo 25 capoverso 1 lettera b.
 una derrata alimentare ne sottolineano il particolare tenore di vitamine, sali minerali,
 amido, polialcoli o colesterolo, oppure di acidi grassi mono- e poliinsaturi, nella
 caratterizzazione del valore nutritivo deve figurare il loro tenore.
-
-13
-
-16
-
-RS 817.022.32
-
-817.022.21
-
-Caratterizzazione e pubblicità
-
 3 Se l’imballaggio, la confezione, l’etichetta, la pubblicità o la caratterizzazione di
 
 una derrata alimentare indicano il tenore di acidi grassi mono- e poliinsaturi o di
@@ -1206,6 +1232,18 @@ Unità di misura, indicazioni di quantità
 2 Per indicare il tenore di sostanze nutritive o di loro componenti si devono usare le
 
 seguenti unità:
+
+22
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+
+17
+
+817.022.21
+
+Derrate alimentari e oggetti d'uso
+
 proteine
 carboidrati
 grassi (eccettuato il colesterolo)
@@ -1234,8 +1272,8 @@ Principio ed eccezioni
 1 Alle derrate alimentari di origine animale che provengono da un’azienda sottoposta
 
 ad autorizzazione ai sensi dell’articolo 13 ODerr e non sono munite di un bollo di
-attitudine al consumo (art. 8 dell’O del DFE del 23 nov. 200514 concernente l’igiene
-nella macellazione), va applicato un marchio d’identificazione. L’obbligo di caratterizzazione per le uova è sancito dall’ordinanza del 26 novembre 200315 concernente
+attitudine al consumo (art. 8 dell’O del DFE del 23 nov. 200523 concernente l’igiene
+nella macellazione), va applicato un marchio d’identificazione. L’obbligo di caratterizzazione per le uova è sancito dall’ordinanza del 26 novembre 200324 concernente
 il mercato delle uova.
 2 Il bollo di attitudine al consumo può essere rimosso dalla carne solo se questa
 
@@ -1243,19 +1281,11 @@ viene fatta a pezzi, trasformata o elaborata in altra maniera.
 3 Il marchio d’identificazione può essere apposto soltanto se la derrata alimentare è
 
 stata fabbricata secondo le disposizioni vigenti in materia.
+3bis Se un’azienda produce, oltre alle derrate alimentari cui si applica un marchio
 
-14
-15
-
-RS 817.190.1
-RS 916.371
-
-17
-
-817.022.21
-
-Derrate alimentari e oggetti d'uso
-
+d’identificazione, derrate alimentari cui non si applica il marchio d’identificazione,
+l’azienda può applicare il marchio d’identificazione a quest’ultimo tipo di derrate
+alimentari.25
 4 Nel caso dei prodotti di origine animale liquidi, in granulato o in polvere, che sono
 
 trasportati sfusi, e dei prodotti della pesca, trasportati sfusi, il marchio
@@ -1267,7 +1297,23 @@ collagene a un servizio di raccolta o a una conceria, come pure per la consegna 
 un’azienda per la lavorazione della gelatina o del collagene, in luogo del marchio
 d’identificazione occorre allegare un documento di accompagnamento che indichi
 l’azienda di provenienza e le informazioni di cui all’allegato 5.
+
+23
+24
+25
+
+18
+
+RS 817.190.1
+RS 916.371
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+
+Caratterizzazione e pubblicità
+
 Art. 31
+
+817.022.21
 
 Indicazioni necessarie
 
@@ -1289,7 +1335,7 @@ Disposizioni speciali
 marchio d’identificazione deve essere applicato prima che il prodotto lasci
 l’azienda.
 
-2 Deve essere indelebile.
+2 Deve avere una forma ovale ed essere indelebile.26
 3 Nel caso degli imballaggi contenenti carne a pezzi o sottoprodotti secondari della
 
 macellazione, il marchio d’identificazione deve essere fissato o stampato
@@ -1307,9 +1353,6 @@ Art. 33
 «Vegetariano», «vegetaliano»
 
 Le derrate alimentari possono essere designate come:
-
-18
-
 a.
 
 «vegetariane» o «ovo-latto-vegetariane» o «ovo-latto-vegetaliane», se non
@@ -1319,10 +1362,6 @@ b.
 
 «ovo-vegetariane» o «ovo-vegetaliane», se non contengono ingredienti di
 origine animale, eccezion fatta per uova, componenti dell’uovo o miele;
-
-Caratterizzazione e pubblicità
-
-817.022.21
 
 c.
 
@@ -1342,10 +1381,20 @@ Derrate alimentari aromatizzate
 organolettiche provengono prevalentemente da aromi, l’indicazione deve essere
 «con aroma di X» o «con gusto di X» (p. es. «con aroma di fragola», «con gusto di
 vaniglia»).
-2 Non è consentito rappresentare graficamente gli ingredienti le cui caratteristiche
+26
 
-organolettiche provengono prevalentemente da aromi di cui al capoverso 1. Sono
-fatte salve le prescrizioni specifiche per un determinato prodotto.
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+
+19
+
+817.022.21
+
+Derrate alimentari e oggetti d'uso
+
+2 Non è consentito rappresentare graficamente gli ingredienti di cui al capoverso 1.
+
+Sono fatte salve le prescrizioni specifiche per un determinato prodotto.27
 Art. 35
 
 Indicazione del tenore complessivo di sale da cucina
@@ -1358,6 +1407,12 @@ sotto forma di «tenore complessivo di sale: x % oppure x g per 100 g oppure
 
 diatamente dopo l’elenco degli ingredienti, non è necessaria una caratterizzazione
 completa del valore nutritivo ai sensi dell’articolo 25 capoverso 1 lettera b.
+Art. 35a28
+
+Derrate alimentari contenenti liquirizia o suoi estratti
+
+La caratterizzazione di derrate alimentari contenenti liquirizia o suoi estratti è retta
+dall’allegato 6.
 
 Capitolo 3: Derrate alimentari consegnate sfuse
 Art. 36
@@ -1371,13 +1426,10 @@ a.
 
 le indicazioni di cui all’articolo 2 capoverso 1 lettere n e o;
 
-b.
-
-il Paese di produzione della carne di animali secondo l’articolo 2 lettere a e b
-dell’ordinanza del DFI del 23 novembre 200516 sulle derrate alimentari di
+b.29 il Paese di produzione della carne di animali secondo l’articolo 2 lettere a e d
+dell’ordinanza del DFI del 23 novembre 200530 sulle derrate alimentari di
 origine animale, nonché delle preparazioni e dei prodotti di tale carne. Sono
-applicabili gli articoli 15 e 16.
-
+applicabili gli articoli 15 e 16;
 3 Le indicazioni di cui al capoverso 2 devono essere fornite in forma appropriata.
 
 Nei ristoranti, negli ospedali, nelle mense e in stabilimenti simili esse possono
@@ -1385,15 +1437,25 @@ figurare, in particolare, nella carta delle vivande o su di un cartello.
 4 La partita deve figurare sul contenitore o descritta sulla carta intestata della ditta
 
 relativa.
-16
 
+27
+28
+29
+30
+
+20
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
 RS 817.022.108
 
-19
+Caratterizzazione e pubblicità
 
 817.022.21
-
-Derrate alimentari e oggetti d'uso
 
 Capitolo 4:
 Prodotti intermedi, semilavorati, additivi e preparati di additivi
@@ -1446,9 +1508,6 @@ Preparati edulcoranti consegnati come tali ai consumatori
 
 Sugli imballaggi o sulle etichette dei preparati edulcoranti (edulcoranti da tavola)
 devono figurare le seguenti indicazioni:
-
-20
-
 a.
 
 la denominazione specifica «edulcorante (edulcorante da tavola) a base di
@@ -1473,11 +1532,12 @@ e.
 le indicazioni di cui all’articolo 38 lettere c–g; per i preparati edulcoranti
 sotto forma di pastiglie, l’indicazione del contenuto effettivo netto può essere sostituita dall’indicazione del numero di pastiglie per unità d’imballaggio.
 
-Caratterizzazione e pubblicità
-
-Art. 40
+21
 
 817.022.21
+Art. 40
+
+Derrate alimentari e oggetti d'uso
 
 Additivi o preparati di additivi non consegnati come tali
 ai consumatori
@@ -1526,50 +1586,68 @@ Diritto vigente: abrogazione
 
 Sono abrogate:
 
-17
-18
+31
+32
+
+22
 
 1.
 
-l’ordinanza del 6 marzo 200017 relativa all’indicazione del Paese di produzione delle materie prime contenute nelle derrate alimentari nonché della
+l’ordinanza del 6 marzo 200031 relativa all’indicazione del Paese di produzione delle materie prime contenute nelle derrate alimentari nonché della
 carne venduta sfusa;
 
 2.
 
-l’ordinanza del DFI del 26 giugno 1995 sul valore nutritivo18.
+l’ordinanza del DFI del 26 giugno 1995 sul valore nutritivo32.
 
 [RU 2000 674]
 [RU 1995 3329, 1997 1482, 1998 294, 2002 777, 2004 1095 3043]
 
-21
+Caratterizzazione e pubblicità
+
+Art. 4333
 
 817.022.21
-Art. 43
-
-Derrate alimentari e oggetti d'uso
 
 Disposizioni transitorie
 
 1 In deroga all’articolo 80 capoverso 7 ODerr, per la caratterizzazione di additivi che
 
 potrebbero provocare allergie o altre reazioni indesiderate secondo l’articolo 8 della
-presente ordinanza, è applicato un termine transitorio fino al 31 dicembre 2006.
+presente ordinanza, è applicato un termine transitorio fino al 31 dicembre 2006. Ne
+sono eccettuate la caratterizzazione del malto e dell’estratto di malto ottenuto da
+orzo, nonché le designazioni «farina bianca» e «farina semibianca»; ad esse è applicato un termine transitorio fino al 31 dicembre 2007.
 2 Alle
 
 derrate alimentari di origine animale deve essere applicato il marchio
 d’identificazione di cui all’articolo 30 della presente ordinanza, al più tardi entro il
-1° gennaio 2007.
+1° gennaio 2008. Se tali derrate alimentari sono destinate all’esportazione verso uno
+Stato membro dell’Unione europea oppure verso lo Spazio economico europeo, è
+applicato un termine transitorio fino al 31 dicembre 2006. A partire da questa data
+tali derrate alimentari non possono più essere esportate senza marchio d’identificazione in questi Paesi.
 Art. 44
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006
+Disposizione transitoria della modifica del 15 novembre 200634
+Le derrate alimentari interessate dalle modifiche alle cifre I e II potranno continuare
+ad essere caratterizzate e pubblicizzate secondo il diritto anteriore fino al 31 dicembre 2007. Potranno essere consegnate ai consumatori fino all’esaurimento delle
+scorte.
 
-22
+33
+34
 
-Caratterizzazione e pubblicità
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+RU 2006 4981
+
+23
 
 817.022.21
+
+Derrate alimentari e oggetti d'uso
+
 Allegato 1
 (art. 8 cpv. 1 e 7)
 
@@ -1626,6 +1704,9 @@ l.
 mandorle (Amygdalus communis);
 
 m. noci del Brasile (Bertholletia excelsa);
+
+24
+
 n.
 
 noci di pecan (Carya illinoiesis);
@@ -1651,11 +1732,9 @@ s.
 solfiti (E 220–224, 226–228) in una concentrazione superiore a 10 mg di
 SO2 per chilogrammo o litro riferita alla derrata alimentare pronta per il consumo.
 
-23
-
 817.022.21
 
-Derrate alimentari e oggetti d'uso
+Caratterizzazione e pubblicità
 
 Allegato 2
 (art. 6 cpv. 2)
@@ -1727,11 +1806,11 @@ Pane grattugiato di qualsiasi provenienza
 
 «Pane grattugiato»
 
-24
+25
 
 817.022.21
 
-Caratterizzazione e pubblicità
+Derrate alimentari e oggetti d'uso
 
 Denominazione della classe
 
@@ -1783,11 +1862,11 @@ rossa in polvere ecc., come colorante
 «Succo di ortaggio colorante» o «succo
 colorante di ortaggio»
 
-25
+26
+
+Caratterizzazione e pubblicità
 
 817.022.21
-
-Derrate alimentari e oggetti d'uso
 
 Allegato 3
 (art. 5 cpv. 2 lett. i n. 3, art. 6 cpv. 3 lett. a, cpv. 8 lett. a e b e art. 38 lett. a)
@@ -1860,11 +1939,11 @@ conferiscono una forma indurita alle derrate alimentari.
 Gli «agenti di rivestimento» (lubrificanti compresi) sono sostanze che conferiscono un aspetto lucente alla superficie esterna di una derrata alimentare,
 oppure che formano uno strato protettivo.
 
-26
-
-Caratterizzazione e pubblicità
+27
 
 817.022.21
+
+Derrate alimentari e oggetti d'uso
 
 14.
 
@@ -1927,11 +2006,12 @@ quali paprica, curcuma o zafferano;
 b. i coloranti per la colorazione di superfici di derrate alimentari non
 destinate al consumo, quali i rivestimenti dei formaggi e gli involucri
 delle salsicce.
-27
+
+28
+
+Caratterizzazione e pubblicità
 
 817.022.21
-
-Derrate alimentari e oggetti d'uso
 
 23.
 
@@ -1968,24 +2048,23 @@ un periodo di 15 minuti al massimo e a una temperatura non superiore a
 180 °C; i prodotti iniziali non possiedono necessariamente proprietà aromatiche; almeno uno di questi prodotti contiene azoto (gruppo amminico) e un altro è uno zucchero riducente;
 f. gli aromatizzanti di affumicatura, ovvero i preparati a base di fumo, utilizzato nel procedimento abituale di affumicatura delle derrate alimentari.
 
-28
-
-Caratterizzazione e pubblicità
-
-817.022.21
-
-Non sono considerati aromi:
-1. le derrate alimentari quali spezie e altre componenti o materie vegetali, cacao,
-caffé, miele e frutta;
-2. materie con un gusto esclusivamente dolce, acido o salato.
-
 29
 
 817.022.21
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 4
+Non sono considerati aromi:
+1. le derrate alimentari quali spezie e altre componenti o materie vegetali, cacao,
+caffé, miele e frutta;
+2. materie con un gusto esclusivamente dolce, acido o salato.
+
+30
+
+Caratterizzazione e pubblicità
+
+817.022.21
+Allegato 435
 (art. 28)
 
 Fattori di conversione per il calcolo del valore energetico
@@ -2000,7 +2079,7 @@ Polialcoli
 
 Polidestrosio
 
-4,2 kJ/g corrispondono a 1 kcal/g
+4 kJ/g corrispondono a 1 kcal/g
 
 Proteine
 
@@ -2026,11 +2105,17 @@ Inulina
 
 4 kJ/g corrispondono a 1 kcal/g
 
-30
+35
 
-Caratterizzazione e pubblicità
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen.
+2007 (RU 2006 4981).
+
+31
 
 817.022.21
+
+Derrate alimentari e oggetti d'uso
+
 Allegato 5
 (art. 30 cpv. 5)
 
@@ -2066,10 +2151,76 @@ Nome e indirizzo del mittente:
 Nome e indirizzo del destinatario:
 .......................................................................................................................................
 
-31
+32
 
 817.022.21
 
-32
+Caratterizzazione e pubblicità
+
+Allegato 636
+(art. 35a)
+
+Caratterizzazione di derrate alimentari contenenti liquirizia o
+suoi estratti
+Derrata alimentare
+
+Tenore di acido glicirrizinico1
+
+Derrata alimentare
+solida
+
+≥ 100 mg/kg < 4 g/kg
+
+«contiene liquirizia»
+
+Bevanda non alcolica ≥ 10 mg/l < 50 mg/l
+Bevanda alcolica
+
+≥ 10 mg/l < 300 mg/l
+
+Derrata alimentare
+solida
+
+≥ 4 g/kg
+
+Bevanda non alcolica ≥ 50 mg/l
+Bevanda alcolica
+
+Caratterizzazione
+
+≥ 300 mg/l
+
+La caratterizzazione deve figurare dopo l’elenco degli ingredienti, a condizione che il termine
+«liquirizia» non sia già contenuto
+in tale elenco, nella denominazione specifica o nella designazione di fantasia. In assenza di un
+elenco degli ingredienti, la caratterizzazione deve figurare vicino
+alla denominazione specifica o
+alla designazione di fantasia.
+«contiene liquirizia – in caso di
+ipertensione va evitato un consumo eccessivo di questo
+prodotto»
+La caratterizzazione deve
+avvenire secondo l’elenco degli
+ingredienti. In assenza di tale
+elenco, la caratterizzazione deve
+figurare vicino alla denominazione specifica o alla
+designazione di fantasia.
+
+1
+
+Il tenore di acido glicirrizinico, ingrediente naturale della liquirizia, si riferisce al prodotto
+pronto al consumo oppure alla composizione del prodotto fornita dal fabbricante nelle
+indicazioni.
+
+36
+
+Introdotto dal n. II cpv. 2 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4981).
+
+33
+
+817.022.21
+
+34
 
 Derrate alimentari e oggetti d'uso

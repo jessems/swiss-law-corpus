@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/805"
 title: "Verordnung des EDI vom 23. November 2005 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV)"
 short: "LKV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Lebensmitteln
 817.022.21
 
 (LKV)
-vom 23. November 2005 (Stand am 21. Februar 2006)
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -84,13 +84,12 @@ das Produktionsland (Art. 15 und 16);
 
 h.
 
-«alkoholhaltig» bei Nahrungsmitteln mit einem Ethylalkoholgehalt von
-mehr als 0,5 Massenprozent;
+... 2
 
 i.
 
 Alkoholgehalt bei alkoholischen Getränken (Art. 3 Abs. 1 der V des EDI
-vom 23. Nov. 20052 über alkoholische Getränke);
+vom 23. Nov. 20053 über alkoholische Getränke);
 
 j.
 
@@ -117,7 +116,7 @@ o.
 
 Hinweis bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen, die
 gentechnisch veränderte Organismen (GVO) sind, GVO enthalten oder aus
-GVO gewonnen wurden (Art. 7 der V des EDI vom 23. Nov. 20053 über
+GVO gewonnen wurden (Art. 7 der V des EDI vom 23. Nov. 20054 über
 gentechnisch veränderte Lebensmittel);
 
 p.
@@ -152,12 +151,14 @@ a.
 
 2
 3
+4
 
 2
 
 die Angaben auf den darin enthaltenen Einzelpackungen angebracht sind;
 und
-
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4981).
 SR 817.022.110
 SR 817.022.51
 
@@ -178,7 +179,7 @@ gen abgegeben werden, können die Angaben nach Absatz 1 Buchstaben b, g–i, k
 und n–p auf einem Geschäftspapier erfolgen, welches den Lieferschein, die Rechnung oder die Sendung begleitet.
 6 Die Mengenangaben sind nach den Vorschriften der Deklarationsverordnung vom
 
-8. Juni 19984 zu machen.
+8. Juni 19985 zu machen.
 
 2. Abschnitt: Sachbezeichnung
 Art. 3
@@ -220,7 +221,7 @@ bezeichnung sind verboten.
 
 Beschaffenheit des betreffenden Lebensmittels ohne weiteres erkennbar ist.
 
-4
+5
 
 SR 941.281
 
@@ -238,7 +239,7 @@ Geschützte Bezeichnungen
 a.
 
 eine geschützte Ursprungsbezeichnung nach der GUB/GGA-Verordnung
-vom 28. Mai 19975;
+vom 28. Mai 19976;
 
 b.
 
@@ -254,14 +255,14 @@ Angaben ersetzt werden:
 
 a.
 
-Sachbezeichnungen für Fleisch, Fleischzubereitungen und Fleischerzeugnisse nach Artikel 8 der Verordnung des EDI vom 23. November 20056 über
+Sachbezeichnungen für Fleisch, Fleischzubereitungen und Fleischerzeugnisse nach Artikel 8 der Verordnung des EDI vom 23. November 20057 über
 Lebensmittel tierischer Herkunft; vorbehalten bleibt Artikel 8 Absatz 4 der
 genannten Verordnung.
 
 b.
 
 Sachbezeichnungen für Wein nach den Artikeln 6 und 9 der Verordnung des
-EDI vom 23. November 20057 über alkoholische Getränke.
+EDI vom 23. November 20058 über alkoholische Getränke.
 
 3. Abschnitt: Verzeichnis der Zutaten
 Art. 5
@@ -276,9 +277,9 @@ Zeitpunkt der Verarbeitung.
 
 2 Abweichend von Absatz 1 gilt Folgendes:
 
-5
 6
 7
+8
 
 4
 
@@ -299,21 +300,20 @@ Die in konzentrierter oder getrockneter Form verwendeten und bei der Herstellung
 nach Massgabe ihres Massenanteils vor dem Eindicken oder dem Trocknen
 angegeben werden.
 
+d.
+
+Bei konzentrierten oder getrockneten Lebensmitteln, denen bei der Zubereitung Wasser zugefügt werden muss, können Zutaten nach ihrem Massenan-
+
 SR 910.12
 SR 817.022.108
 SR 817.022.110
 
 Kennzeichnung und Anpreisung
 
-8
-
 817.022.21
 
-d.
-
-Bei konzentrierten oder getrockneten Lebensmitteln, denen bei der Zubereitung Wasser zugefügt werden muss, können Zutaten nach ihrem Massenanteil am genussfertigen Lebensmittel angegeben werden; in diesem Fall muss
+teil am genussfertigen Lebensmittel angegeben werden; in diesem Fall muss
 dem Verzeichnis der Zutaten ein Hinweis vorausgehen wie: «Zusammensetzung der genussfertigen Zubereitung: …».
-
 e.
 
 Obst, Gemüse oder Pilze, von denen keines nach seinem Massenanteil deutlich dominiert und die, wenn sie in einer Mischung als Zutat eingesetzt werden, mit potenziell veränderlichen Anteilen verwendet werden, können im
@@ -347,26 +347,30 @@ i.
 Nicht angegeben werden müssen folgende Zusatzstoffe, unter Vorbehalt von
 Artikel 8:
 1. übertragene Zusatzstoffe nach Artikel 3 der Zusatzstoffverordnung des
-EDI vom 23. November 20058 (ZuV), wenn sie im Endprodukt technologisch nicht mehr wirksam sind;
+EDI vom 23. November 20059 (ZuV), wenn sie im Endprodukt technologisch nicht mehr wirksam sind;
 2. die in Zusatzstoffpräparaten nach Artikel 4 ZuV mitverwendeten Trägerstoffe und Trägerlösungsmittel sowie die in Aromen zulässigen
 Antioxidantien und Konservierungsmittel;
 3. Packgase nach Anhang 3 Ziffer 16;
 4. Zusatzstoffe, die als Verarbeitungshilfsstoffe verwendet werden.
 
-SR 817.022.31
-
-5
-
-817.022.21
 Art. 6
-
-Lebensmittel und Gebrauchsgegenstände
 
 Ausgestaltung der Angabe der Zutaten
 
 1 Zutaten müssen mit ihrer Sachbezeichnung angegeben werden. Davon ausgenom-
 
 men sind Zusatzstoffe.
+
+9
+
+SR 817.022.31
+
+5
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Gehören Zutaten zu einer der in Anhang 2 aufgeführten Klassen, so dürfen sie mit
 
 der Bezeichnung dieser Klasse angegeben werden. Artikel 8 bleibt vorbehalten.
@@ -394,6 +398,9 @@ Stärke Gluten enthalten, so ist die Gattungsbezeichnung mit der Angabe der spez
 7 Zuckeraustauschstoffe, die zu Süssungszwecken zugesetzt werden, können auch
 
 ohne Angabe der Gattungsbezeichnung «Süssungsmittel» angegeben werden.
+7bis Ethanol (Alkohol oder Ethylalkohol), das zu Konservierungszwecken zugesetzt
+
+wird, kann auch ohne Angabe der Gattungsbezeichnung «Konservierungsmittel/Konservierungsstoff» angegeben werden.10
 8 Aromen müssen, unter Vorbehalt von Artikel 8, entweder mit dem Wort «Aroma»
 
 oder mit einer genaueren Bezeichnung oder einer Beschreibung des Aromas angegeben werden. Zusätzlich gilt:
@@ -413,16 +420,20 @@ und d bestehen und ausschliesslich oder fast ausschliesslich aus dem betreffende
 9 Lebensmittel, die Aspartam (E 951) oder Aspartam-Acesulfamsalz (E 962) enthal-
 
 ten, müssen den Hinweis «enthält eine Phenylalaninquelle» tragen.
-10 Lebensmittel mit einem Gehalt an Zuckeraustauschstoffen von mehr als 100 g pro
 
-Kilogramm oder Liter müssen den Hinweis «kann bei übermässigem Verzehr abführend wirken» tragen.
+10
 
 6
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
 
 Kennzeichnung und Anpreisung
 
 817.022.21
 
+10 Lebensmittel mit einem Gehalt an Zuckeraustauschstoffen von mehr als 100 g pro
+Kilogramm oder Liter müssen den Hinweis «kann bei übermässigem Verzehr abführend wirken» tragen.
 11 Bei Lebensmitteln, deren Haltbarkeit durch Packgase verlängert wurde, muss ein
 Hinweis wie «unter Schutzatmosphäre verpackt» angegeben werden.
 12 Phantasie- und Markennamen dürfen nicht verwendet werden.
@@ -464,6 +475,13 @@ wurden und die, wenn auch möglicherweise in veränderter Form, im Endprodukt
 vorhanden bleiben, müssen in jedem Fall im Verzeichnis der Zutaten deutlich
 bezeichnet werden (z.B. «Gerstenmalz», «Emulgator (Sojalecithin)», «natürliches
 Erdnussaroma»).
+
+7
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Absatz 1 gilt sinngemäss auch für Verarbeitungshilfsstoffe, Trägerstoffe, Träger-
 
 lösungsmittel, in Aromen zulässige Antioxidantien und Konservierungsmittel sowie
@@ -471,12 +489,6 @@ lösungsmittel, in Aromen zulässige Antioxidantien und Konservierungsmittel sow
 3 Auf Zutaten nach den Absätzen 1 und 2 muss auch dann hingewiesen werden,
 
 wenn sie nicht absichtlich zugesetzt werden, sondern unbeabsichtigt in ein anderes
-7
-
-817.022.21
-
-Lebensmittel und Gebrauchsgegenstände
-
 Lebensmittel gelangt sind (unbeabsichtigte Vermischungen oder Kontaminationen),
 sofern ihr Anteil folgendes Mass übersteigt oder übersteigen könnte:
 a.
@@ -529,11 +541,15 @@ grafische Darstellungen hervorgehoben wird (z.B. «mit Butter zubereitet»,
 
 2 Absatz 1 gilt nicht:
 
-8
-
 a.
 
+8
+
 für Zutaten, deren Abtropfgewicht angegeben ist;
+
+Kennzeichnung und Anpreisung
+
+817.022.21
 
 b.
 
@@ -544,10 +560,6 @@ c.
 für Zutaten wie Süssungsmittel, Alkohol, Coffein, Chinin, Kohlensäure oder
 Zucker, auf die auf Grund anderer Vorschriften hingewiesen werden muss
 (z.B. «mit Zucker und Süssungsmitteln», «alkoholhaltig», «kohlensäurehaltig», «gezuckert»);
-
-Kennzeichnung und Anpreisung
-
-817.022.21
 
 d.
 
@@ -600,6 +612,12 @@ Massenanteil am genussfertigen Lebensmittel angegeben werden.
 
 Verzeichnis der Zutaten bei der betreffenden Zutat zu erfolgen.
 
+9
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 6. Abschnitt:
 Mindesthaltbarkeits- und Verbrauchsdatum (Datierung)
 Art. 11
@@ -609,13 +627,6 @@ Definitionen
 1 Das Mindesthaltbarkeitsdatum ist das Datum, bis zu dem ein Lebensmittel unter
 
 angemessenen Aufbewahrungsbedingungen seine spezifischen Eigenschaften behält.
-
-9
-
-817.022.21
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Das Verbrauchsdatum ist das Datum, bis zu welchem ein Lebensmittel zu verbrau-
 
 chen ist. Nach diesem Datum darf das Lebensmittel nicht mehr als solches an Konsumentinnen oder Konsumenten abgegeben werden.
@@ -626,7 +637,7 @@ Grundsätze
 1 Auf Lebensmitteln muss das Mindesthaltbarkeitsdatum angegeben werden.
 2 Auf Lebensmitteln, die nach Artikel 25 der Hygieneverordnung des EDI vom
 
-23. November 20059 oder nach spezifischen Temperaturanforderungen der Hygieneverordnung kühl gehalten werden müssen, muss an Stelle des Mindesthaltbarkeitsdatums das Verbrauchsdatum angegeben werden.
+23. November 200511 oder nach spezifischen Temperaturanforderungen der Hygieneverordnung kühl gehalten werden müssen, muss an Stelle des Mindesthaltbarkeitsdatums das Verbrauchsdatum angegeben werden.
 Art. 13
 
 Ausnahmen
@@ -638,9 +649,16 @@ frischem Obst und Gemüse, die nicht geschält, geschnitten oder in ähnlicher
 Weise behandelt worden sind; sie ist jedoch erforderlich bei Keimen von
 Samen und ähnlichen Erzeugnissen (Sprossen von Hülsenfrüchten usw.);
 
-b.
+abis.12 Wein, Likörwein, Schaumwein, aromatisiertem Wein und ähnlichen
+Erzeugnissen aus andern Früchten als Weintrauben sowie bei aus Weintrauben oder Traubenmost hergestellten alkoholischen Getränken;
+b.13 alkoholischen Getränken mit einem Alkoholgehalt von 10 oder mehr Volumenprozent;
 
-alkoholischen Getränken mit einem Alkoholgehalt von mehr als 7 Volumenprozent;
+11
+12
+13
+14
+
+10
 
 c.
 
@@ -660,11 +678,23 @@ Zuckerwaren, die fast nur aus Zuckerarten mit Aromastoffen und Farbstoffen beste
 
 g.
 
-Honig;
+... 14
 
 h.
 
 Kaugummi und ähnlichen Erzeugnissen zum Kauen;
+
+SR 817.024.1
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4981).
+
+Kennzeichnung und Anpreisung
+
+817.022.21
 
 i.
 
@@ -673,8 +703,10 @@ Speiseeis in Portionenpackungen;
 j.
 
 Lebensmitteln, welche zum Verzehr innerhalb von 24 Stunden abgegeben
-werden.
+werden;
 
+k.15 alkoholfreien und alkoholischen Getränken in Einzelbehältnissen von mehr
+als 5 Litern, die an Restaurants, Spitäler, Kantinen und ähnliche Einrichtungen geliefert werden.
 Art. 14
 
 Ausgestaltung der Datierung
@@ -683,22 +715,12 @@ Ausgestaltung der Datierung
 
 a.
 
-9
-
-10
-
 das Verbrauchsdatum:
 1. deutsch: «verbrauchen bis …»;
 2. französisch: «à consommer jusqu’au …»;
 3. italienisch: «da consumare entro il …»;
 
-SR 817.024.1
-
-Kennzeichnung und Anpreisung
-
 b.
-
-817.022.21
 
 das Mindesthaltbarkeitsdatum:
 1. deutsch: «mindestens haltbar bis …», wenn der Tag genannt wird;
@@ -734,6 +756,17 @@ mehr als 18 Monate: Angabe des Jahres.
 5 Die Datierung ist, soweit erforderlich, durch einen Hinweis auf die Aufbewah-
 
 rungsbedingungen zu ergänzen.
+
+15
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+
+11
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
 
 7. Abschnitt: Produktionsland
 Art. 15
@@ -775,12 +808,7 @@ e.
 
 Jagdbeute und Fischfänge, die in der Schweiz erzielt worden sind;
 
-11
-
-817.022.21
 f.
-
-Lebensmittel und Gebrauchsgegenstände
 
 Lebensmittel, die in der Schweiz ausschliesslich aus Erzeugnissen nach den
 Buchstaben a–e hergestellt worden sind.
@@ -807,6 +835,9 @@ Bei Rohstoffen
 
 Produktionsland von Rohstoffen in Lebensmitteln ist im Verzeichnis der
 Zutaten des Lebensmittels anzugeben, wenn:
+
+12
+
 a.
 
 der Anteil des Rohstoffs am Enderzeugnis mehr als 50 Massenprozent
@@ -816,7 +847,11 @@ b.
 
 das Produktionsland des Rohstoffs nicht mit dem für das Lebensmittel angegebenen Produktionsland übereinstimmt; und
 
+Kennzeichnung und Anpreisung
+
 c.
+
+817.022.21
 
 in der Sachbezeichnung oder der übrigen Kennzeichnung des Lebensmittels
 ein Hinweis enthalten ist, der darauf schliessen lässt, dass der Rohstoff aus
@@ -845,12 +880,6 @@ der Rohstoff stammt, nicht eindeutig bestimmen, so ist der kleinstmögliche geog
 
 selben Sichtfeld wie die Sachbezeichnung anzugeben.
 
-12
-
-Kennzeichnung und Anpreisung
-
-817.022.21
-
 8. Abschnitt: Hinweise auf den physikalischen Zustand
 Art. 17
 Könnte die Unterlassung einer entsprechenden Angabe zu einer Täuschung führen,
@@ -870,7 +899,17 @@ Art. 18
 1 Lebensmittel,
 
 die nach Artikel 25 der Hygieneverordnung des EDI vom
-23. November 200510 oder nach spezifischen Temperaturanforderungen der Hygieneverordnung kühl gehalten werden müssen, sind mit einer Angabe über die Aufbewahrungstemperatur zu versehen.
+23. November 200516 oder nach spezifischen Temperaturanforderungen der Hygieneverordnung kühl gehalten werden müssen, sind mit einer Angabe über die Aufbewahrungstemperatur zu versehen.
+
+16
+
+SR 817.024.1
+
+13
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
 
 2 Bei
 
@@ -907,17 +946,6 @@ Grundsatz und Ausnahmen
 1 Lebensmittel sind mit einer Bezeichnung zu versehen, mit der sich das Warenlos,
 
 zu dem sie gehören, feststellen lässt.
-
-10
-
-SR 817.024.1
-
-13
-
-817.022.21
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Die Warenlosbezeichnung ist nicht erforderlich:
 
 a.
@@ -948,6 +976,12 @@ Ausgestaltung der Warenlosangabe
 
 Die Bezeichnung des Warenloses ist auf der Verpackung anzubringen. Der Bezeichnung muss der Buchstabe «L» vorausgehen, es sei denn, sie unterscheide sich deutlich von den anderen Kennzeichnungsangaben.
 
+14
+
+Kennzeichnung und Anpreisung
+
+817.022.21
+
 11. Abschnitt: Nährwertkennzeichnung
 Art. 22
 
@@ -958,8 +992,6 @@ Definitionen
 führten Angaben über den Energiewert des Lebensmittels und über seinen Gehalt an
 Nährstoffen.
 2 Im Rahmen einer Nährwertkennzeichnung gelten als:
-
-14
 
 a.
 
@@ -976,19 +1008,12 @@ b.
 
 Eiweiss: der nach der Formel Eiweiss = Gesamtstickstoff (nach Kjeldahl) × 6,25 berechnete Eiweissgehalt;
 
-c.
-
-Kohlenhydrat: jegliches Kohlenhydrat, das im menschlichen Stoffwechsel
-umgesetzt wird, einschliesslich mehrwertiger Alkohole;
-
-Kennzeichnung und Anpreisung
-
-817.022.21
-
+c.17 Kohlenhydrat: jegliches Kohlenhydrat, das im menschlichen Stoffwechsel
+umgesetzt wird, einschliesslich mehrwertiger Alkohole, jedoch ohne Nahrungsfasern (Ballaststoffe) gemäss Buchstabe i;
 d.
 
 Zucker: Zuckerarten nach Artikel 2 der Verordnung des EDI vom
-23. November 200511 über Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse;
+23. November 200518 über Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse;
 
 e.
 
@@ -1018,7 +1043,20 @@ Grundsatz
 
 1 Die Nährwertkennzeichnung erfolgt freiwillig. Vorbehalten bleiben Absatz 2 und
 
-die Bestimmungen der Verordnung des EDI vom 23. November 200512 über Speziallebensmittel.
+die Bestimmungen der Verordnung des EDI vom 23. November 200519 über Speziallebensmittel.
+17
+18
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+SR 817.022.101
+
+15
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Wird auf der Verpackung, der Umhüllung, der Etikette oder in der Anpreisung
 
 eines Lebensmittels auf dessen besondere Nährwerteigenschaften hingewiesen, so ist
@@ -1053,18 +1091,7 @@ Fett, gesättigten Fettsäuren, Nahrungsfasern und Natrium.
 
 müssen diese Angaben unmittelbar nach der Angabe des Kohlenhydratgehalts in
 folgender Weise aufgeführt werden:
-11
-12
-
-SR 817.022.101
-SR 817.022.104
-
-15
-
-817.022.21
 –
-
-Lebensmittel und Gebrauchsgegenstände
 
 Kohlenhydrate
 davon
@@ -1089,7 +1116,17 @@ davon
 
 a.
 
+19
+
+16
+
 aus der Lebensmittelanalyse;
+
+SR 817.022.104
+
+Kennzeichnung und Anpreisung
+
+817.022.21
 
 b.
 
@@ -1119,14 +1156,9 @@ Mineralstoffen hingewiesen werden, wenn ein Lebensmittel signifikante Mengen
 davon enthält.
 2 Ein Lebensmittel enthält signifikante Mengen an Vitaminen oder Mineralstoffen,
 
-wenn 15 Prozent der Tagesdosis nach Anhang 1 der Verordnung des EDI vom
-23. November 200513 über den Zusatz essenzieller oder ernährungsphysiologisch
-nützlicher Stoffe zu Lebensmitteln enthalten sind in:
-
-13
-
-16
-
+wenn am Ende der Haltbarkeitsfrist 15 Prozent der Tagesdosis nach Anhang 1 der
+Verordnung des EDI vom 23. November 200520 über den Zusatz essenzieller oder
+ernährungsphysiologisch nützlicher Stoffe zu Lebensmitteln enthalten sind in:21
 a.
 
 100 g oder 100 ml des Lebensmittels; oder
@@ -1135,18 +1167,11 @@ b.
 
 einer Packung, sofern sie nur eine einzige Portion enthält.
 
-SR 817.022.32
-
-817.022.21
-
-Kennzeichnung und Anpreisung
-
 3 Bei einem Lebensmittel darf auf einen besonders hohen Gehalt wie «reich an
 
-Vitamin C» hingewiesen werden, wenn in der Tagesration nach Anhang 3 der
-Verordnung des EDI vom 23. November 2005 über den Zusatz essenzieller oder
-ernährungsphysiologisch nützlicher Stoffe zu Lebensmitteln die Tagesdosis nach
-Anhang 1 derselben Verordnung enthalten ist.
+Vitamin C» hingewiesen werden, wenn am Ende der Haltbarkeitsfrist in der Tagesration nach Anhang 3 der Verordnung des EDI vom 23. November 2005 über den
+Zusatz essenzieller oder ernährungsphysiologisch nützlicher Stoffe zu Lebensmitteln
+die Tagesdosis nach Anhang 1 derselben Verordnung enthalten ist.22
 4 Bei der Angabe des Vitamin- oder des Mineralstoffgehalts sind die in Anhang 1
 
 der Verordnung des EDI vom 23. November 2005 über den Zusatz essenzieller oder
@@ -1160,6 +1185,22 @@ Besondere Bestimmungen
 
 eines Lebensmittels dessen besonderer Gehalt an Zucker, gesättigten Fettsäuren,
 Nahrungsfasern oder Natrium hervorgehoben, so sind in der Nährwertkennzeichnung die in Artikel 25 Absatz 1 Buchstabe b genannten Angaben aufzuführen.
+20
+21
+22
+
+SR 817.022.32
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+
+17
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Wird auf der Verpackung, der Umhüllung, der Etikette oder in der Anpreisung
 
 eines Lebensmittels dessen besonderer Gehalt an Vitaminen, Mineralstoffen, Stärke,
@@ -1198,12 +1239,6 @@ g
 g
 mg (Milligramm)
 
-17
-
-817.022.21
-
-Lebensmittel und Gebrauchsgegenstände
-
 3 Der Energiewert und der Gehalt an Nährstoffen oder Nährstoffbestandteilen ist je
 
 100 g oder 100 ml anzugeben. Zusätzlich kann diese Angabe je Portion erfolgen,
@@ -1211,21 +1246,35 @@ wenn diese mengenmässig auf der Etikette festgelegt oder wenn die Anzahl der in
 der Packung enthaltenen Portionen angegeben ist.
 
 12. Abschnitt: Identitätskennzeichen
+Art. 30
+
 Grundsatz und Ausnahmen
 
-Art. 30
 1 Auf
 
 Lebensmitteln tierischer Herkunft, die aus einem nach Artikel 13 LGV
-bewilligungspflichtigen Betrieb stammen und nicht mit einem Genusstauglichkeitskennzeichen (Art. 8 der V des EVD vom 23. Nov. 200514 über die Hygiene beim
+bewilligungspflichtigen Betrieb stammen und nicht mit einem Genusstauglichkeitskennzeichen (Art. 8 der V des EVD vom 23. Nov. 200523 über die Hygiene beim
 Schlachten) versehen sind, ist ein Identitätskennzeichen anzubringen. Die Kennzeichnungspflicht für Eier richtet sich nach der Eierverordnung vom 26. November
-200315.
+200324.
+23
+24
+
+18
+
+SR 817.190.1
+SR 916.371
+
+Kennzeichnung und Anpreisung
+
+817.022.21
+
 2 Ein Genusstauglichkeitskennzeichen darf nur dann vom Fleisch entfernt werden,
 
 wenn das Fleisch zerlegt, verarbeitet oder in anderer Weise bearbeitet wird.
 3 Das Identitätskennzeichen darf nur dann angebracht werden, wenn das Lebensmit-
 
 tel nach den einschlägigen lebensmittelrechtlichen Bestimmungen hergestellt worden ist.
+3bis Erzeugt ein Betrieb nebst Lebensmitteln, für die ein Identitätskennzeichen anzubringen ist, auch Lebensmittel, für die das Identitätskennzeichen nicht vorgeschrieben ist, so kann er auf diesen Lebensmitteln das Identitätskennzeichen anbringen.25
 4 Werden
 
 flüssige, granulat- oder pulverförmige Erzeugnisse tierischer Herkunft
@@ -1259,19 +1308,7 @@ Besondere Bestimmungen
 Identitätskennzeichen muss angebracht werden, bevor das Erzeugnis den
 Betrieb verlässt.
 
-14
-15
-
-18
-
-SR 817.190.1
-SR 916.371
-
-Kennzeichnung und Anpreisung
-
-817.022.21
-
-2 Es muss unauslöschlich sein.
+2 Es muss eine ovale Form haben und unauslöschlich sein.26
 3 Bei
 
 Verpackungen, die zerlegtes Fleisch oder Nebenprodukte der Schlachtung
@@ -1284,6 +1321,20 @@ nicht erforderlich, wenn die Verpackung beim Öffnen zerstört wird.
 entfernt oder wurde es in einem anderen Betrieb verarbeitet, so muss ein neues
 Identitätskennzeichen angebracht werden; dieses muss die Bewilligungsnummer des
 Betriebs enthalten, in dem diese Arbeitsgänge stattgefunden haben.
+
+25
+26
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+
+19
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
 
 13. Abschnitt: Weitere Angaben
 Art. 33
@@ -1320,10 +1371,9 @@ Aromatisierte Lebensmittel
 
 leptische Eigenschaften vorwiegend durch Zusatz von Aromen erzeugt, so muss der
 Hinweis «mit X-Aroma» oder «mit X-Geschmack» lauten (z.B. «mit ErdbeerAroma», «mit Vanille-Geschmack»).
-2 Bei Zusätzen nach Absatz 1 sind Abbildungen der Zutat, deren organoleptische
+2 Abbildungen von Zutaten nach Absatz 1 sind nicht erlaubt. Vorbehalten bleiben
 
-Eigenschaften durch die Aromen erzeugt werden, nicht erlaubt. Vorbehalten bleiben
-produktspezifische Vorschriften.
+produktspezifische Vorschriften.27
 Art. 35
 
 Angabe des Gesamtkochsalzgehaltes
@@ -1334,12 +1384,26 @@ insgesamt: x % oder x g pro 100 g oder 100 ml» ist zulässig.
 2 Wird der Kochsalzgehalt nicht werbemässig hervorgehoben und unmittelbar nach
 
 dem Verzeichnis der Zutaten angegeben, so ist eine vollständige Nährwertkennzeichnung nach Artikel 25 Absatz 1 Buchstabe b nicht notwendig.
+Art. 35a28
 
-19
+Lebensmittel, die Süssholz (Lakritze) oder dessen Extrakt enthalten
+
+Die Kennzeichnung von Lebensmitteln, die Süssholz (Lakritze) oder dessen Extrakt
+enthalten, richtet sich nach Anhang 6.
+
+27
+28
+
+20
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+
+Kennzeichnung und Anpreisung
 
 817.022.21
-
-Lebensmittel und Gebrauchsgegenstände
 
 3. Kapitel: Offen angebotene Lebensmittel
 Art. 36
@@ -1358,7 +1422,7 @@ die Angaben nach Artikel 2 Absatz 1 Buchstaben n und o:
 b.
 
 das Produktionsland von Fleisch von Tieren nach Artikel 2 Buchstaben a
-und d der Verordnung des EDI vom 23. November 200516 über Lebensmittel
+und d der Verordnung des EDI vom 23. November 200529 über Lebensmittel
 tierischer Herkunft sowie von Fleischzubereitungen und Fleischerzeugnissen
 aus solchem Fleisch; die Artikel 15 und 16 sind anwendbar.
 
@@ -1388,9 +1452,7 @@ Werden Zusatzstoffe oder Zusatzstoffpräparate als solche an Konsumentinnen oder
 Konsumenten abgegeben, so müssen auf der Packung oder der Etikette folgende
 Angaben angebracht werden:
 
-16
-
-20
+29
 
 a.
 
@@ -1412,9 +1474,11 @@ das Mindesthaltbarkeitsdatum;
 
 SR 817.022.108
 
-Kennzeichnung und Anpreisung
+21
 
 817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
 
 e.
 
@@ -1497,11 +1561,11 @@ die Angaben nach Artikel 38 Buchstaben c–g; für Zusatzstoffe sind die Einzelb
 gut sichtbarer Stelle die Angabe «für die Herstellung von Lebensmitteln bestimmt,
 nicht für den Verkauf im Einzelhandel», so können die Angaben nach Absatz 1
 Buchstaben c und d sowie nach Artikel 38 Buchstaben c und e auch in den Begleitpapieren stehen.
-21
+22
+
+Kennzeichnung und Anpreisung
 
 817.022.21
-
-Lebensmittel und Gebrauchsgegenstände
 
 5. Kapitel: Anpassung der Anhänge
 Art. 41
@@ -1516,36 +1580,59 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 1.
 
-Rohstoffdeklarationsverordnung vom 6. März 200017;
+Rohstoffdeklarationsverordnung vom 6. März 200030;
 
 2.
 
-Nährwertverordnung des EDI vom 26. Juni 199518.
+Nährwertverordnung des EDI vom 26. Juni 199531.
 
-Art. 43
+Art. 4332
 
 Übergangsbestimmungen
 
 1 In Abweichung von Artikel 80 Absatz 7 LGV gilt für die Kennzeichnung von
 
 Zutaten nach Artikel 8, die Allergien oder andere unerwünschte Reaktionen auslösen
-können, eine Übergangsfrist bis zum 31. Dezember 2006.
-2 Das Identitätskennzeichen nach Artikel 30 muss spätestens ab dem 1. Januar 2007
+können, eine Übergangsfrist bis zum 31. Dezember 2006. Ausgenommen sind die
+Kennzeichnung von Malz oder Malzextrakt aus Gerste sowie die Bezeichnungen
+«Weissmehl» und «Halbweissmehl»; für sie gilt eine Übergangsfrist bis zum
+31. Dezember 2007.
+2 Das Identitätskennzeichen nach Artikel 30 muss spätestens ab dem 1. Januar 2008
 
-auf allen Lebensmitteln tierischer Herkunft angebracht sein.
+auf allen Lebensmitteln tierischer Herkunft angebracht sein. Sind diese zur Ausfuhr
+in einen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums bestimmt, so gilt eine Übergangsfrist bis zum 31. Dezember 2006. Ab diesem
+Zeitpunkt dürfen solche Lebensmittel nicht mehr ohne Identitätskennzeichen in
+diese Länder ausgeführt werden.
 Art. 44
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-17
-18
-
-22
+30
+31
+32
 
 [AS 2000 674]
 [AS 1995 3329, 1997 1482, 1998 294, 2002 777, 2004 1095 3043]
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+
+23
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Schlussbestimmung der Änderungen vom 15. Nov. 200633
+Die von den Änderungen nach den Ziffern I und II betroffenen Lebensmittel dürfen
+noch bis zum 31. Dezember 2007 nach bisherigem Recht gekennzeichnet und angepriesen werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+33
+
+24
+
+AS 2006 4981
 
 817.022.21
 
@@ -1633,7 +1720,7 @@ s.
 Sulfite (E 220–224, 226–228) in einer Konzentration von mehr als 10 mg
 SO2 pro Kilogramm oder Liter, bezogen auf das genussfertige Lebensmittel.
 
-23
+25
 
 817.022.21
 
@@ -1713,7 +1800,7 @@ Saccharose
 
 «Zucker»
 
-24
+26
 
 817.022.21
 
@@ -1762,7 +1849,7 @@ zum Färben
 
 «färbender Gemüsesaft» oder «Gemüsefärbesaft»
 
-25
+27
 
 817.022.21
 
@@ -1841,7 +1928,7 @@ Lebensmittels verstärken.
 «Feuchthaltemittel» sind Stoffe, die das Austrocknen von Lebensmitteln
 verhindern, indem sie die Auswirkungen einer Atmosphäre mit geringem
 
-26
+28
 
 Kennzeichnung und Anpreisung
 
@@ -1906,7 +1993,7 @@ von Lebensmitteln, wie Käseüberzüge und Wursthüllen.
 
 «Süssungsmittel/Süssstoffe» sind Zusatzstoffe, die dazu verwendet werden,
 Lebensmitteln einen süssen Geschmack zu verleihen. Nicht kalorigene Süssungsmittel sind chemische Verbindungen ausserhalb der Gruppe der Kohlenhydrate, die eine wesentlich grössere Süsskraft als Saccharose aufweisen,
-27
+29
 
 817.022.21
 
@@ -1943,7 +2030,7 @@ f. Raucharomen als Zubereitungen aus Rauch, der bei den herkömmlichen Verfahren
 
 Nicht als Aromen gelten:
 
-28
+30
 
 1.
 
@@ -1957,7 +2044,7 @@ Stoffe mit ausschliesslich süssem, saurem oder salzigem Geschmack.
 Kennzeichnung und Anpreisung
 
 817.022.21
-Anhang 4
+Anhang 434
 (Art. 28)
 
 Umrechnungsfaktoren zur Berechnung des Energiewerts
@@ -1966,13 +2053,13 @@ Alkohole und Polydextrose)
 
 17 kJ/g entspricht 4 kcal/g
 
-mehrwertige Alkohole19
+mehrwertige Alkohole
 
 10 kJ/g entspricht 2,4 kcal/g
 
 Polydextrose
 
-4,2 kJ/g entspricht 1 kcal/g
+4 kJ/g entspricht 1 kcal/g
 
 Eiweiss
 
@@ -1992,17 +2079,18 @@ organische Säuren
 
 Fructooligosaccharide
 
-4 kJ/g entspricht 1 kcal/g
+8 kJ/g entspricht 2 kcal/g
 
 Inulin
 
 4 kJ/g entspricht 1 kcal/g
 
-19
+34
 
-AS 2006 733
+Fassung gemäss Ziff. II Abs. 1 der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
 
-29
+31
 
 817.022.21
 
@@ -2042,4 +2130,93 @@ Name und Adresse des Versenders:
 .......................................................................................................................................
 Name und Adresse des Empfängers:
 
-30
+32
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Anhang 635
+(Art. 35a)
+
+Kennzeichnung von Lebensmitteln, die Süssholz (Lakritze)
+oder dessen Extrakt enthalten
+Lebensmittel
+
+Gehalt an Glycyrrhizinsäurea
+
+Kennzeichnung
+
+feste
+Lebensmittel
+
+≥ 100 mg/kg < 4 g/kg
+
+«enthält Süssholz » oder «enthält
+Lakritze»
+
+alkoholfreie
+Getränke
+
+≥ 10 mg/l < 50 mg/l
+
+alkoholische
+Getränke
+
+≥ 10 mg/l < 300 mg/l
+
+feste
+Lebensmittel
+
+≥ 4 g/kg
+
+alkoholfreie
+Getränke
+
+≥ 50 mg/l
+
+alkoholische
+Getränke
+
+≥ 300 mg/l
+
+Die Kennzeichnung ist nach dem
+Verzeichnis der Zutaten
+anzugeben, sofern die Begriffe
+«Süssholz» oder «Lakritze» nicht
+bereits in der Zutatenliste oder in
+der Sach- oder Fantasiebezeichnung enthalten sind. Fehlt eine
+Zutatenliste, so ist die Angabe in
+der Nähe der Sach- oder
+Fantasiebezeichnung anzubringen.
+«enthält Süssholz –
+bei hohem Blutdruck sollte ein
+übermässiger Verzehr dieses
+Erzeugnisses vermieden werden»
+oder «enthält Lakritze – bei
+hohem Blutdruck sollte ein
+übermässiger Verzehr dieses
+Erzeugnisses vermieden werden»
+Die Kennzeichnung ist nach dem
+Verzeichnis der Zutaten
+anzugeben. Fehlt eine Zutatenliste, so ist die Angabe in der
+Nähe der Sach- oder Fantasiebezeichnung anzubringen.
+
+a
+
+Der Gehalt an Glycyrrhizinsäure, einem natürlichen Bestandteil von Süssholz oder
+Lakritze, bezieht sich auf das konsumfertige oder gemäss Anweisungen des Herstellers
+rekonstituierte Erzeugnis.
+
+35
+
+Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 15. Nov. 2006, in Kraft seit
+1. Jan. 2007 (AS 2006 4981).
+
+33
+
+817.022.21
+
+34
+
+Lebensmittel und Gebrauchsgegenstände
