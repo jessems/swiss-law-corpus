@@ -3,24 +3,25 @@ jurisdiction: "BL"
 number: "261.31"
 title: "Verordnung über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/10348/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/10349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2805"
 format: "pdf"
 ---
 
-1
-
 261.31
+
+1
 
 Verordnung
 über die Kosten des Straf- und Massnahmenvollzugs
 sowie von Untersuchungsgefangenen
 Vom 15. Januar 2002
+
 GS 34.0399
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung1, beschliesst:
+Kantonsverfassung 1 , beschliesst:
 §1
 Geltungsbereich
 1
@@ -43,25 +44,23 @@ Grundsätze
 Die Kosten für den Vollzug von Freiheitsstrafen und von strafrechtlichen Massnahmen trägt vorbehältlich der Bestimmungen der §§ 3 Absatz 3, 4 und 5 die
 Staatskasse.
 2
-Die staatliche Kostentragung ist gegenüber allen gesetzlichen oder vertraglichen
-Leistungen Dritter subsidiär.
-
+Die staatliche Kostentragung ist gegenüber allen gesetzlichen oder vertraglichen Leistungen Dritter subsidiär.
+3
+...2
 1
+2
 
 GS 29.276, SGS 100
+Aufgehoben am 5. September 2006 (GS 35.981), mit Wirkung ab 1. Januar 2007.
 
-71 - 1.9.2003
-
-2
+78 - 1.1.2007
 
 261.31
 
-3
+2
 
-Die Kostentragung von persönlichen Aufwendungen während der Untersuchungshaft oder des Vollzugs richtet sich nach den Bestimmungen der Sozialhilfegesetzgebung.
 §3
 Kostgelder
-1
 Die Tagessätze für die Unterbringung, Verpflegung und Betreuung von Straf-,
 Massnahme- und Untersuchungsgefangenen richten sich nach den Ansätzen der
 Konkordatskonferenz über die Planung im Strafvollzugswesen der Nordwest- und
@@ -73,6 +72,8 @@ Pro Einzelverpflegung werden 15 Franken in Rechnung gestellt.
 Der von der verurteilten Person zu tragende Kostenanteil beträgt für die Halbgefangenschaft pro Tag 20 Franken. Die Justiz-, Polizei- und Militärdirektion kann
 diesen Kostenanteil ganz oder teilweise erlassen, soweit dies unter Berücksichtigung der persönlichen und finanziellen Verhältnisse der verurteilten Person
 geboten ist.
+1
+
 §4
 Erwachsenenstrafrecht: ambulante Massnahmen, Weisungen
 1
@@ -83,50 +84,49 @@ Die Justiz-, Polizei- und Militärdirektion kann Beiträge ausrichten, wenn die
 finanzielle Lage der betroffenen Person dies erfordert und keine anderen Kostenträger Leistungen erbringen.
 §5
 Kinder und Jugendliche
-1
 Die Kosten von kinder- und jugendstrafrechtlich angeordneten Beobachtungsaufenthalten, des jugendstrafrechtlichen Massnahmevollzuges, der Weisungen
 sowie des Strafvollzugs trägt der Kanton.
 2
-Die Unterhaltspflichtigen, die Betroffenen selbst sowie die Gemeinden beteiligen
-sich analog den Bestimmungen der Sozialhilfegesetzgebung an diesen Kosten.
-Die Kostenbeteiligung der Unterhaltspflichtigen oder der Betroffenen an den
-Vollzugskosten beträgt 520 Fr. pro Kalendermonat oder, bei stationären Vollzügen mit einer Vollzugsdauer von weniger als 60 Tagen, 20 Fr. pro Tag.
+Die Betroffenen oder ihre Unterhaltspflichtigen haben sich nach Massgabe von
+§ 28 Absatz 3 des Sozialhilfegesetzes an den Kosten zu beteiligen.1
 2bis
-Können die Unterhaltspflichtigen die Kostenbeteiligung nicht oder nicht vollständig aufbringen, erhalten sie nach Massgabe der erweiterten Bedarfsberechnung gemäss § 14c der Sozialhilfeverordnung vom 25. September 20011 Unterstützungen an die Aufwendungen für die Kostenbeteiligung.2
+...2
+3
+Die Justiz-, Polizei- und Militärdirektion (Generalsekretariat) wickelt die Kosten
+gemäss Absatz 1 ab. Bei Aufenthalten in anerkannten Wohnheimen besorgt die
+Erziehungs- und Kulturdirektion, Fachstelle für Sonderschulung, Jugend- und
+Behindertenhilfe die Abwicklung der Kostenübernahmegarantien und der Rechnungen.
+
+1
+
+§6
+Änderung bisherigen Rechts
+Die Verordnung vom 11. Juni 1991 3 über den Straf- und Massnahmevollzug wird
+wie folgt geändert: ...4
 
 1
 2
-
-GS 34.262, SGS 850.11
-Ergänzung vom 3. Juni 2003 (GS 34.1070), in Kraft seit 1. Juli 2003.
-
 3
+4
+
+Fassung vom 5. September 2006 (GS 35.981), in Kraft seit 1. Januar 2007.
+Aufgehoben am 5. September 2006 (GS 35.981), mit Wirkung ab 1. Januar 2007.
+GS 30.578, SGS 261.41
+GS 34.401
 
 261.31
 
 3
 
-Die Justiz-, Polizei- und Militärdirektion (Generalsekretariat) wickelt die Kosten
-gemäss Absatz 1 ab. Bei Aufenthalten in anerkannten Wohnheimen besorgt die
-Erziehungs- und Kulturdirektion, Fachstelle für Sonderschulung, Jugend- und
-Behindertenhilfe die Abwicklung der Kostenübernahmegarantien und der Rechnungen.
-§6
-Änderung bisherigen Rechts
-Die Verordnung vom 11. Juni 19911 über den Straf- und Massnahmevollzug wird
-wie folgt geändert: ...2
 §7
 Aufhebung bisherigen Rechts
-Die Verordnung vom 26. Oktober 19823 über die Kosten von Straf- und Untersuchungsgefangenen wird aufgehoben.
+Die Verordnung vom 26. Oktober 1982 1 über die Kosten von Straf- und Untersuchungsgefangenen wird aufgehoben.
 §8
 Inkrafttreten
 Diese Verordnung tritt am 1. Februar 2002 in Kraft.
 
 1
-2
-3
 
-GS 30.578, SGS 261.41
-GS 34.401
 GS 28.212, SGS 261.31
 
-71 - 1.9.2003
+78 - 1.1.2007
