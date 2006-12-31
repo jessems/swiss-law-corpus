@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "820.100"
 title: "Gesetz über Kinderzulagen für Arbeitnehmende"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/10688/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/10695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2865"
 format: "pdf"
 ---
@@ -46,9 +46,6 @@ e) Nachforderung und Rückerstattung . . . . . . . . . . . . . . . . . . . . . .
 5
 5
 5
-6
-6
-6
 
 II. Gesamtarbeitsverträge und Familienausgleichskassen . . . . . . . . . . . . . . .
 
@@ -110,8 +107,12 @@ IV. Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 12
 
+6
+6
+6
+
 1
-1. 10. 2003 65
+1. 1. 2007 75
 
 Kinderzulagen für Arbeitnehmende: G
 
@@ -161,7 +162,7 @@ seit 1. 1. 1984); Ziff. 6 gestrichen durch GRB vom 7. 2. 2001 (wirksam seit 1. 4
 Siehe im übrigen Fussnote 1.
 
 3
-1. 10. 2003 65
+1. 1. 2007 75
 
 820.100
 
@@ -213,10 +214,11 @@ Der Anspruch auf Zulagen für Kinder in Ausbildung beginnt mit
 dem Monat, der auf die Vollendung des 16. Altersjahres folgt, und erlischt mit dem Monat, in welchem das Kind das 25. Altersjahr vollendet
 oder stirbt.
 b) Kinderzulagen
-§ 5.11) Die Kinderzulage beträgt im Monat mindestens Fr. 170.– für
+§ 5.11) Die Kinderzulage beträgt im Monat mindestens CHF 200 für
 jedes Kind.
 2
-Die Kinderzulage für Kinder in Ausbildung beträgt im Monat mindestens Fr. 190.– für jedes Kind.
+Die Kinderzulage für Kinder in Ausbildung beträgt im Monat
+mindestens CHF 220 für jedes Kind.
 c) Dauer des Anspruchs12)
 § 6.13) Der Anspruch auf Kinderzulagen entsteht und endigt gleichzeitig mit dem Anspruch auf Lohn.
 2
@@ -236,7 +238,8 @@ Abschn. 4: Titel in der Fassung des GRB vom 10. 3. 1983 (wirksam seit 1. 1.
 Abs. 2 in der Fassung des G vom 28. 6. 1979; Abs. 3 beigefügt durch G vom
 28. 6. 1979.
 11)
-§ 5 in der Fassung des GRB vom 22. 1. 2003 (wirksam seit 1. 7. 2003).
+§ 5 in der Fassung des GRB vom 20. 9. 2006 (wirksam seit 1. 1. 2007; Ratschlag
+Nr. 06.0983.01).
 12)
 Titel c) über § 6 eingefügt durch GRB vom 10. 3. 1983 (wirksam seit 1. 1. 1984).
 13)
@@ -244,7 +247,7 @@ Titel c) über § 6 eingefügt durch GRB vom 10. 3. 1983 (wirksam seit 1. 1. 198
 Abs. 3 beigefügt durch denselben GRB. Siehe im übrigen Fussnote 1.
 
 5
-1. 10. 2003 65
+1. 1. 2007 75
 
 820.100
 
@@ -340,7 +343,7 @@ seit 1. 1. 1984). Siehe im übrigen Fussnote 1.
 19)
 
 7
-1. 10. 2003 65
+1. 1. 2007 75
 
 820.100
 
@@ -425,7 +428,7 @@ durch unerlaubte Handlungen ihrer Organe oder ihres Personals entsteht.
 § 15: Siehe Fussnote 1.
 
 9
-1. 10. 2003 65
+1. 1. 2007 75
 
 820.100
 
@@ -479,6 +482,7 @@ der Familienausgleichskassen, sowie die Entscheide des kantonalen
 Sozialversicherungsgerichts sind vollstreckbaren gerichtlichen Urteilen gleichgestellt.
 
 III. Überwachung und Sanktionen
+
 1. Vollzug
 § 22.29) Der Vollzug dieses Gesetzes obliegt dem Departement.
 Es lässt sich dabei beraten durch eine vom Regierungsrat auf seine
@@ -517,7 +521,7 @@ und Kosten.
 29)
 
 11
-1. 10. 2003 65
+1. 1. 2007 75
 
 820.100
 
